@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-11-29",
   "models": [
     {
       "company": "Supersonic Labs",
@@ -364,11 +364,11 @@
       "model": "Mistral Large 3",
       "type": "open-weight",
       "release_date": "2025-12",
-      "status": "superseded",
+      "status": "deprecated",
       "superseded_by": "Mistral Large 4",
       "source_url": "https://docs.mistral.ai/models/overview",
-      "verified_date": "2026-10-18",
-      "notes": "Superseded by Mistral Large 4 (v26.10, released 2026-10-06 per mistral.ai/news). Was version tag v25.12."
+      "verified_date": "2026-11-29",
+      "notes": "Deprecated per docs.mistral.ai/models/overview (2026-11-29 fetch); October 31, 2026 cutoff has now passed. Superseded by Mistral Large 4 (v26.10, released 2026-10-06). Was version tag v25.12."
     },
     {
       "company": "Mistral AI",
@@ -4149,6 +4149,66 @@
       "source_url": "https://mistral.ai/news/magistral",
       "verified_date": "2026-11-22",
       "notes": "Confirmed on mistral.ai/news/magistral (2026-11-22 fetch). Released 2025-06-10. Mistral's first reasoning model in a small form factor, 24B parameters, Apache 2.0. Available on AWS Bedrock as 'Magistral Small 2509' (a date-tagged variant). Co-developed for step-by-step reasoning at a local/edge-deployable size. Added this cycle as a gap — this is an older release that was never entered in the registry."
+    },
+    {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Mistral Small 3.2",
+      "type": "open-weight",
+      "release_date": null,
+      "status": "deprecated",
+      "superseded_by": "Mistral Small 4",
+      "source_url": "https://docs.mistral.ai/models/overview",
+      "verified_date": "2026-11-29",
+      "notes": "Deprecated per docs.mistral.ai/models/overview (2026-11-29 fetch); October 31, 2026 cutoff has now passed. Superseded by Mistral Small 4. First registry entry for this model — added as deprecated per deprecation notice. Release date unverified from official source."
+    },
+    {
+      "company": "Cohere",
+      "family": "Command",
+      "model": "Command R7B",
+      "type": "closed",
+      "release_date": "2024-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.cohere.com/docs/command-r7b",
+      "verified_date": "2026-11-29",
+      "notes": "Confirmed on docs.cohere.com (2026-11-29 fetch). API ID: command-r7b-12-2024. 128K context, optimized for RAG and tool use at a smaller, faster scale than Command R+. Added this cycle as a gap."
+    },
+    {
+      "company": "Cohere",
+      "family": "Command",
+      "model": "Command A Translate",
+      "type": "closed",
+      "release_date": "2025-08",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.cohere.com/docs/command-a",
+      "verified_date": "2026-11-29",
+      "notes": "Confirmed on docs.cohere.com (2026-11-29 fetch). API ID: command-a-translate-08-2025. Specialized Command A variant for translation across 23 languages. Added this cycle as a gap."
+    },
+    {
+      "company": "Cohere",
+      "family": "Command",
+      "model": "Command A Reasoning",
+      "type": "closed",
+      "release_date": "2025-08",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.cohere.com/docs/command-a",
+      "verified_date": "2026-11-29",
+      "notes": "Confirmed on docs.cohere.com (2026-11-29 fetch). API ID: command-a-reasoning-08-2025. Specialized Command A variant with extended 256K context for multi-step reasoning tasks. Added this cycle as a gap."
+    },
+    {
+      "company": "Cohere",
+      "family": "Command",
+      "model": "Command A Vision",
+      "type": "closed",
+      "release_date": "2025-07",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.cohere.com/docs/command-a",
+      "verified_date": "2026-11-29",
+      "notes": "Confirmed on docs.cohere.com (2026-11-29 fetch). API ID: command-a-vision-07-2025. Specialized Command A variant with image input (multimodal) capability. Added this cycle as a gap."
     }
   ],
   "sources": [
