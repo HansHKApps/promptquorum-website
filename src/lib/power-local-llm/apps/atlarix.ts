@@ -23,6 +23,14 @@
 // live. 2026-11-07 (owner rule "Founder re-review"): the second round of comments is integrated
 // one-to-one, so founderReviewedDate is bumped to 2026-11-07 and the round is logged in
 // founderReviewDates (shown as "reviewed 2 times" on the tile, drawer and review banner).
+//
+// 2026-11-29 founder update (third round): file edits inside the project apply at once and
+// Revert undoes them (writes outside the project and to .git/.vscode still ask); command
+// sandbox off by default; free plan renamed Hobby, auto-approve + cloud agent need Pro or
+// credit, credit from $10, Pro $19/month; free Auto one-time OK removed; two modes (Build,
+// Plan). The founder replaced the first quote paragraph. Amariah wrote "15.22.0"; the
+// releases page showed v15.22.1 the same day, so the page states v15.22.1. Facts checked
+// against atlarix.dev pricing/docs/privacy/changelog on 2026-11-29.
 
 import type { ToolRecord } from './types'
 
@@ -67,15 +75,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'atlarix-review',
   pqReview: {
-    date: '2026-11-07',
-    version: '15.13.3',
+    date: '2026-11-29',
+    version: '15.22.1',
     versionSourceUrl: 'https://github.com/AmariahAK/atlarix-releases/releases',
   },
   // Amariah (founder) replied by email 2026-09-25 with corrections to PromptQuorum's
   // initial review — see the header comment above for the fact list. Badge is
   // self-expiring (FOUNDER_STAR_VALID_DAYS) — no separate cleanup needed later.
-  founderReviewedDate: '2026-11-07',
-  founderReviewDates: ['2026-09-25', '2026-11-07'],
+  founderReviewedDate: '2026-11-29',
+  founderReviewDates: ['2026-09-25', '2026-11-07', '2026-11-29'],
   // Verified against the founder's own words (local model: prompts/code go only to that model;
   // managed models: hybrid) and the product's stated feature set, 2026-09-25, re-checked
   // 2026-11-07: editor extension for VS Code/Cursor/Kiro/Windsurf/VSCodium, Zed + JetBrains
@@ -93,10 +101,10 @@ export const app: ToolRecord = {
       ar: 'أماريا أبيشاي، مؤسس Norah Labs',
       ko: '아마리아 아비샤이, Norah Labs 창립자',
     },
-    why: 'Built Atlarix to be an AI coding agent trustworthy with a real codebase: one that plans, edits, runs the project\'s own tests, and never changes a file until the diff is approved — with Ollama or LM Studio your prompts and code go only to that local model.',
+    why: 'Built Atlarix to be an AI coding agent trustworthy with a real codebase: one that plans, edits and runs the project\'s own tests, and asks before it runs a command — with Ollama or LM Studio your prompts and code go only to that local model.',
     providedDate: '2026-09-25',
     fullQuote: [
-      '"I built Atlarix because I wanted an AI agent I could trust with a real codebase: one that plans, edits, runs the project\'s own tests, and never changes a file until I approve the diff."',
+      '"I built Atlarix because I wanted an AI agent I could trust with a real codebase: one that plans, edits and runs the project\'s own tests, and asks before it runs a command."',
       '"With Ollama or LM Studio, your prompts and code go only to that local model. Atlarix itself is still contacted for sign-in, updates and catalogs, and there\'s no index and no embeddings."',
       '"I\'d rather state that clearly than have anyone assume more privacy than they\'re getting."',
     ],
@@ -109,7 +117,7 @@ export const app: ToolRecord = {
       website: 'https://atlarix.dev',
     },
   },
-  lastVerifiedDate: '2026-11-07',
-  lastUpstreamUpdate: '2026-11-07', // GitHub API: pushed_at 2026-11-07, latest release v15.13.3 2026-11-06; read 2026-11-07
-  lastUpstreamUpdateSource: 'https://github.com/AmariahAK/atlarix-releases',
+  lastVerifiedDate: '2026-11-29',
+  lastUpstreamUpdate: '2026-11-29', // GitHub releases: v15.22.1 published 2026-11-29; read 2026-11-29
+  lastUpstreamUpdateSource: 'https://github.com/AmariahAK/atlarix-releases/releases',
 }
