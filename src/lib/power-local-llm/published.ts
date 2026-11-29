@@ -847,6 +847,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'llmfit-review',
   'orca-review',
   'valo-review',
+  'webbrain-review',
 
 ])
 

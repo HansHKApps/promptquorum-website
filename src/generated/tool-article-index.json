@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "webbrain-review",
+        "title": "WebBrain Review: An Open-Source Browser Agent With a Local Model Option",
+        "url": "/power-local-llm/webbrain-review",
+        "dateModified": "2026-11-29",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-local-llm-guide-2026",
         "title": "Apple Silicon for Local LLMs 2026: M1 to M6 Complete Guide",
@@ -72,17 +80,9 @@
         "url": "/local-llms/local-llm-pc-build-1000",
         "dateModified": "2026-11-28",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-pc-build-2000",
-        "title": "Dual-GPU Local LLM PC Build (2026): 2x RTX 5060 Ti 16GB, About $2,700",
-        "url": "/local-llms/local-llm-pc-build-2000",
-        "dateModified": "2026-11-28",
-        "tier": "about"
       }
     ],
-    "totalCount": 398,
+    "totalCount": 399,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 205,
+    "totalCount": 206,
     "capped": true
   },
   "vLLM": {
@@ -956,7 +956,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 194,
+    "totalCount": 195,
     "capped": true
   },
   "Atomic Chat": {
@@ -13643,6 +13643,28 @@
     "totalCount": 8,
     "capped": false
   },
+  "WebBrain": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "webbrain-review",
+        "title": "WebBrain Review: An Open-Source Browser Agent With a Local Model Option",
+        "url": "/power-local-llm/webbrain-review",
+        "dateModified": "2026-11-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Reactive Resume": {
     "articles": [
       {
@@ -14638,6 +14660,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "webbrain-review",
+        "title": "WebBrain Review: An Open-Source Browser Agent With a Local Model Option",
+        "url": "/power-local-llm/webbrain-review",
+        "dateModified": "2026-11-29",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-m5-local-llm",
         "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
@@ -14700,17 +14730,9 @@
         "url": "/power-local-llm/weesper-neon-flow-review",
         "dateModified": "2026-11-27",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "weesper-transcribe-review",
-        "title": "Weesper Transcribe Review: Offline File Transcription for Mac",
-        "url": "/power-local-llm/weesper-transcribe-review",
-        "dateModified": "2026-11-27",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 297,
+    "totalCount": 298,
     "capped": true
   },
   "Qdrant": {

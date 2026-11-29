@@ -1049,6 +1049,7 @@ const HUB_THEMES: Array<{
       'myagents-review',
       'orca-review',
       'valo-review',
+      'webbrain-review',
       'taskweaver-review',
       'dspy-review',
       'camel-review',
