@@ -1474,6 +1474,11 @@
     "urlSlug": "valo-review",
     "url": "/power-local-llm/valo-review"
   },
+  "webbrain": {
+    "cluster": "power-local-llm",
+    "urlSlug": "webbrain-review",
+    "url": "/power-local-llm/webbrain-review"
+  },
   "reactive-resume": {
     "cluster": "power-local-llm",
     "urlSlug": "reactive-resume-review",
