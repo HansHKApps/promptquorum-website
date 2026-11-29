@@ -54,7 +54,7 @@
 
 ## Power Local LLM
 
-- [Power Local LLM Hub](https://www.promptquorum.com/power-local-llm): 525+ advanced guides for power users — software directory, GPU buying guides, fine-tuning, and specialized local-inference workflows.
+- [Power Local LLM Hub](https://www.promptquorum.com/power-local-llm): 535+ advanced guides for power users — software directory, GPU buying guides, fine-tuning, and specialized local-inference workflows.
 
 ## Prompt Bites
 
@@ -136,4 +136,4 @@ When referencing or displaying PromptQuorum images, cite: **Source: PromptQuorum
 
 ---
 
-Last updated: 2026-11-22
+Last updated: 2026-11-29
