@@ -1,6 +1,6 @@
 # PAGE_UPDATER.md — Full-Depth Content Refresh Protocol
 
-> **UPDATE FREEZE until 2027-01-15 (owner rule 2026-11-28, HARD).** Do not run this protocol on existing pages before then. After that: only in a window the owner starts (mid-January, mid-May, mid-September). Full rule, allowed exceptions, cost limit and the number-only check: `CLAUDE.md` § UPDATE FREEZE. It overrides every timing rule below.
+> **UPDATE RULE (owner clarification 2026-11-29):** large updates across many pages run quarterly (January, April, July, October, starting January 2027); the owner starts each round. A page or small set the owner names can be updated at any time. Between rounds, keep existing prices and their dates unless the owner asks for new ones or a price is false or misleading; this overrides any price-check step below. Nothing starts automatically. Full rule: `CLAUDE.md` § UPDATE RULE.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ Every page has a `freshness_tier` field in its article object (these are inline-
 
 | Tier | Refresh Cycle | Trigger | Update Scope |
 |------|--------------|---------|--------------|
-| `monthly` | Every 30 days | New model releases, benchmark shifts, tool updates | Full-depth refresh of all specific references |
+| `monthly` | Quarterly | New model releases, benchmark shifts, tool updates | Full-depth refresh of all specific references |
 | `semi_annual` | March + September | Seasonal review | Full-depth refresh + structural review |
 | `annual` | January | Year rollover | Full rewrite or archive decision |
 | `evergreen` | Every 24 months | Conceptual accuracy check | Light review — no specific model/tool/version references should exist |
@@ -55,29 +55,29 @@ These are fields in the EN block of the article object (illustrative values — 
 
 ```ts
 freshness_tier: 'monthly',
-next_refresh_due: '2027-01-15',        // content/facts — next update window (every 4 months)
+next_refresh_due: '2027-01-01',        // content/facts — quarterly round (Jan / Apr / Jul / Oct)
 last_full_refresh: '2026-05-05',
-next_seo_review_due: '2026-07-01',     // title/meta/intent — QUARTERLY (Jul 1 / Oct 1 / Jan 1 / Apr 1)
+next_seo_review_due: '2027-01-01',     // title/meta/intent — QUARTERLY (Jul 1 / Oct 1 / Jan 1 / Apr 1)
 last_seo_review: '2026-04-01',
 current_models_mentioned: ['<model>', '<model>', '<model>'],   // e.g. the models the page currently features
 current_benchmarks_used: ['<benchmark>', '<benchmark>'],        // e.g. SWE-bench, LiveCodeBench
 current_hardware_mentioned: ['<gpu>', '<gpu>', '<apple-silicon>'],
 ```
 
-### Two Review Types: Facts and SEO (both only in the four-month update windows)
+### Two Review Types: Facts and SEO (both quarterly)
 
-A `monthly` page has **two review types**. Do not conflate them. Since 2026-11-28 both run only in the update windows (every four months); the tier name `monthly` no longer means a 30-day cycle.
+A `monthly` page has **two review types**. Do not conflate them. Both run in the quarterly rounds; the tier name `monthly` no longer means a 30-day cycle.
 
 | Cadence | Field | Frequency | Scope |
 |---------|-------|-----------|-------|
-| **Content / facts** | `next_refresh_due` | Every 4 months (update windows) | Models, benchmarks, VRAM, ollama commands, ranking order, prices, speed tables — everything in the Type A–E checklists |
-| **SEO review** | `next_seo_review_due` | Every 4 months, in the same update window | Title tag, meta description, OG/Twitter description, H2 intent-alignment to top GSC queries, structural ordering |
+| **Content / facts** | `next_refresh_due` | Quarterly (Jan / Apr / Jul / Oct) | Models, benchmarks, VRAM, ollama commands, ranking order, prices, speed tables — everything in the Type A–E checklists |
+| **SEO review** | `next_seo_review_due` | Quarterly, in the same round | Title tag, meta description, OG/Twitter description, H2 intent-alignment to top GSC queries, structural ordering |
 
-**Why two types:** Dated facts age but stay readable until the next window; false, unsafe or legally risky statements are fixed when found. Title/meta tags are different: every change forces Google to re-crawl and re-evaluate, and the SERP needs weeks to settle a new title. Changing titles monthly creates ranking volatility and destroys any clean read on whether a change helped CTR. A quarter accumulates enough CTR/position data to judge. So title/meta tuning is **scheduled quarterly, not monthly**.
+**Why two types:** Dated facts age but stay readable until the next quarterly round; false, unsafe or legally risky statements are fixed when found. Title/meta tags are different: every change forces Google to re-crawl and re-evaluate, and the SERP needs weeks to settle a new title. Changing titles monthly creates ranking volatility and destroys any clean read on whether a change helped CTR. A quarter accumulates enough CTR/position data to judge. So title/meta tuning is **scheduled quarterly, not monthly**.
 
 **Rules:**
-- The monthly content refresh is **facts-only**. It does **not** rewrite the title/meta/descriptions.
-- **Exception (always allowed):** if a monthly fact refresh makes the title or meta *contradict* the updated body (Anti-Pattern #6), fix it on the spot — a forced correction is not a scheduled SEO change.
+- The quarterly content refresh is **facts-only**. It does **not** rewrite the title/meta/descriptions.
+- **Exception (always allowed):** if a fact refresh makes the title or meta *contradict* the updated body (Anti-Pattern #6), fix it on the spot — a forced correction is not a scheduled SEO change.
 - The quarterly SEO review **prefers GSC data** (Step 0) — it is the heaviest consumer of per-page query/CTR/position signal. Without GSC, do NOT skip the review: run the **Data-Free Meta Review** (see Step 0) instead — full field review (length, language, topic match, staleness, completeness) plus judgment optimization across all 9 locale blocks, labeled as data-free in the report. Never invent query data; fields that pass every check get `NO CHANGE`.
 - When `next_refresh_due` and `next_seo_review_due` both fall in the same month, do them together: facts first, then meta.
 - Set `last_seo_review` to the date a review actually ran, and roll `next_seo_review_due` to the next fixed quarter anchor.
@@ -575,16 +575,16 @@ A common mistake: a page starts as a workflow article (evergreen) and gains spec
 
 ---
 
-## Monthly Refresh Workflow (for `monthly` tier pages)
+## Quarterly Refresh Workflow (for `monthly` tier pages)
 
-> Superseded schedule (2026-11-28): run this only inside an update window (mid-January, mid-May, mid-September), never monthly.
+> Run as a round in January, April, July or October, started by the owner.
 
-### Start of an update window
+### Start of a quarterly round
 
-1. Run freshness audit: identify all pages with `next_refresh_due` in current month
+1. Run freshness audit: identify all pages with `next_refresh_due` due by the current month
 2. For each page, check: have new models/tools/benchmarks been released since `last_full_refresh`?
 3. If yes: run full-depth refresh process (Steps 1-6 above)
-4. If no: in batch triage (page not opened for a full run), update `next_refresh_due` to next month — no content changes and no `dateModified` touch. But once a full refresh run has been started on a page, this shortcut no longer applies: the Step 2.5 "Nothing to Update" Gate governs, and the run must end in either real updates or a Freshness Expansion Block
+4. If no: in batch triage (page not opened for a full run), update `next_refresh_due` to the next quarterly round — no content changes and no `dateModified` touch. But once a full refresh run has been started on a page, this shortcut no longer applies: the Step 2.5 "Nothing to Update" Gate governs, and the run must end in either real updates or a Freshness Expansion Block
 
 ### Batch Efficiency
 

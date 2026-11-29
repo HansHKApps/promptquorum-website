@@ -1,22 +1,22 @@
 # CLAUDE.md — PromptQuorum Website
 
-## UPDATE FREEZE until 2027-01-15 (owner rule, 2026-11-28, HARD — overrides every other rule on update timing)
+## UPDATE RULE: quarterly update rounds, normal work in between (owner clarification 2026-11-29)
 
-**Why:** update rounds used 30-40% of the owner's weekly token budget.
+This is not a freeze. **Why:** frequent large update rounds used a large share of the owner's weekly token budget.
 
-**Blocked until 2027-01-15, not before:** price sweeps; content or fact refresh rounds; `/updater` / page-updater runs on existing pages; monthly, semi-annual, annual and quarterly SEO refreshes; cross-page consistency rounds; bulk meta/CTR rewrites; re-checks of already published pages; any batch or multi-agent job doing one of these. A passed `next_refresh_due` / `next_seo_review_due`, a reminder, a memory note, an open-items list or a finding from an earlier run is NOT a reason to start. Do not offer or start these; if asked indirectly, say they are frozen. List new findings in one line for the January round.
+**Quarterly:** large updates across many pages happen once a quarter, in January, April, July and October, starting January 2027. These include price sweeps, fact refreshes, SEO and meta refreshes, cross-page consistency rounds and re-checks of published pages. The owner starts each round. Outside these months, a large update runs only if the owner asks for it by name.
 
-**Update windows after the freeze:** from the middle of January 2027 (2027-01-15), then every four months (mid-May, mid-September). A window is not automatic: the owner starts it.
+**Allowed at any time:** updating a page or small set of pages the owner names, including with `/updater` or the Page Editor; new articles, directory entries and features; fixing false, unsafe or legally risky statements; fixing broken builds or pages; read-only measurement (`seo:measure`).
 
-**Window rules:** one session only; one shared, dated price list used by all pages; exact prices stay on a few main price pages and other pages link there (build this during the January round); differences between clearly dated prices wait for the next window.
+**Prices between rounds:** when updating a page, update the other content and keep the existing prices and their dates, unless the owner asks for new prices or a price is known to be false or misleading. Don't change other pages to match. List differences for the next quarterly round.
 
-**Still allowed during the freeze:** new articles, app-directory entries and features the owner asks for; fixing a specific statement that is false, unsafe or legally risky once it is known (that statement and what directly repeats it on that page only — no sweep, no related pages); fixing a broken build, page or site; read-only measurement (`seo:measure`). New pages keep all normal gates.
+**No automatic starts:** opening a page, task or session starts no update or research. A due date, reminder or open-item list doesn't start one either.
 
-**Override:** only the owner, in their own words in the current conversation, naming the work (for example "override the freeze and update X"). A general "finish all" or "fix everything" is not an override.
-
-**Cost limit (always, also after the freeze):** before using more than one agent, state a token estimate and wait for the owner's OK. Only one session works on a given set of pages.
+**Cost limit:** before using more than one agent, state a token estimate and wait for the owner's OK. This also applies during quarterly rounds. Only one session works on a given set of pages.
 
 **Lighter check for number-only edits:** when an edit changes only numbers, prices or dates (no new or reworded claims), check the changed lines in every locale, the matching totals and any conclusion or ranking that depends on them, and report it as "number-only check" (not as a risk-checker PASS). No full re-run. If a conclusion, ranking or wording changes, or for any new or rewritten text, the full risk-checker gate applies as before.
+
+This rule overrides any other instruction on update timing or price checks.
 
 ## MANDATORY: Read Before Any Content Work
 
@@ -30,7 +30,7 @@ Before writing or editing any user-facing text on this website, read and apply t
 
 **Risk gate (mandatory):** every new article and every page-updater run must pass the `risk-checker` skill (`/risk-checker <article file>`) before commit — GEO Rule 35b and `docs/PAGE_UPDATER.md` Step 5.7. `BLOCK` never ships. Site-wide triage: `npm run risk:scan`.
 
-**Risk gate must be RUN, not imitated (owner rule, 2026-11-03, HARD; only exception: the number-only check in UPDATE FREEZE above):** the gate is only passed by actually invoking the `risk-checker` skill on the final file (Skill tool, skill `risk-checker`, argument = the article path; subagents too) and pasting its gate line (`PASS`/`REVIEW`/`BLOCK`, score, counts) into the Update Report. A hand-applied rubric, a grep pass or `npm run risk:scan` alone does NOT count and must never be reported as the risk gate. If the skill cannot be invoked, the run is INCOMPLETE: say so, do not write "PASS (manual)", and do not commit/ship the article as finished. Any later edit to an article's text (including a layout trim) re-opens the gate for that file.
+**Risk gate must be RUN, not imitated (owner rule, 2026-11-03, HARD; only exception: the number-only check in UPDATE RULE above):** the gate is only passed by actually invoking the `risk-checker` skill on the final file (Skill tool, skill `risk-checker`, argument = the article path; subagents too) and pasting its gate line (`PASS`/`REVIEW`/`BLOCK`, score, counts) into the Update Report. A hand-applied rubric, a grep pass or `npm run risk:scan` alone does NOT count and must never be reported as the risk gate. If the skill cannot be invoked, the run is INCOMPLETE: say so, do not write "PASS (manual)", and do not commit/ship the article as finished. Any later edit to an article's text (including a layout trim) re-opens the gate for that file.
 
 **Batch runs:** see `docs/PAGE_UPDATER.md` §Batch and Delegated Refresh Runs and §Lessons Learned Log.
 
