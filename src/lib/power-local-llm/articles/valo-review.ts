@@ -2,6 +2,7 @@
 // Slug: valo-review
 // Companion to: orca-review, openwork-review, openmausbot-review, myagents-review
 // Facts verified 2026-11-28 against getvalo.dev (home, download, features, pricing, faq, about, privacy, terms); v1.4.2 (2026-11-26).
+// 2026-11-29: maker (Ben) sent two corrections (MCP, Ollama) + a comment; rechecked against privacy policy updated 2026-11-29, FAQ, pricing, blog.
 // Not hands-on tested. Stale-project warning is OFF.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -12,15 +13,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-en.webp',
     title: 'Valo Review: One Desktop Workspace for Claude, Codex and Local AI',
     seoTitle: 'Valo Review: Desktop Workspace for Claude and Local AI',
-    intro: 'Valo is a desktop app that puts hosted AI assistants and local models into one workspace. This review separates what stays on your computer from what goes to a provider, and flags where the maker’s own pages do not match.',
-    metaDescription: 'Valo review: a closed-source desktop workspace for Claude, Codex and local models. Hybrid privacy, free and Pro tiers, open questions. Not hands-on tested.',
-    twitterDescription: 'Valo review: one desktop workspace for hosted assistants and local models. What stays local, what goes to a provider, and what is still unclear.',
+    intro: 'Valo is a desktop app that puts hosted AI assistants and local models into one workspace. This review separates what stays on your computer from what goes to a provider, and includes two corrections and a comment from its maker.',
+    metaDescription: 'Valo review: a closed-source desktop workspace for Claude, Codex and local models. Hybrid privacy, free and Pro tiers, maker comment. Not hands-on tested.',
+    twitterDescription: 'Valo review: one desktop workspace for hosted assistants and local models. What stays local, what goes to a provider, and what the maker says.',
     audience: 'People who use several AI assistants for code or other project work and want them in one desktop app.',
     readTime: '6 min read',
     educationalLevel: 'Beginner',
@@ -44,10 +45,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Only partly. It can be set up around local models, but its main use is hosted assistants, so check which one a chat uses.',
         bullets: [
           'For sensitive work, check the provider of each chat before you type.',
-          'If you want only local models, confirm Ollama support in your installed version first.',
+          'For a chat answered on your computer, pick a local model; the maker says it runs through Ollama, which you install separately.',
           'If you want open source, pick one of the alternatives below.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -72,7 +73,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: 'Data and Open Questions',
+        label: 'What Leaves Your Computer',
         anchor: 'data',
       },
       {
@@ -82,6 +83,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: 'Alternatives',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: 'From the Maker',
+        anchor: 'from-the-maker',
       },
       {
         label: 'FAQ',
@@ -117,7 +122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Price model: a free plan plus an optional Pro subscription.',
-          'Local route: the maker names Ollama; no other local runtime is named on the pages checked.',
+          'Local route: Ollama, a separate free program, according to the privacy policy.',
           'Accounts: hosted assistants need your own plan or API credits.',
           'Maker: the website footer names Charm Works Ltd, registered in the United Kingdom.',
           'Source code: closed, according to the terms of service.',
@@ -179,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribute: 'Works with local LLMs',
-            Valo: 'Yes via Ollama, per maker; see below',
+            Valo: 'Yes, via Ollama, per maker',
           },
           {
             Attribute: 'Code editing and terminal',
@@ -187,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribute: 'MCP support',
-            Valo: 'Not stated',
+            Valo: 'Yes, per maker; servers a project declares need your approval',
           },
           {
             Attribute: 'RAM / VRAM requirement',
@@ -203,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'What Valo Is',
         content: [
-          '**It is a front end over assistants you already use, not a model of its own.** The terms say it connects to supported AI engines through their command-line tools. The maker names Claude, Codex, Gemini, Cursor, GLM and local models, chosen per chat.',
+          '**It is a front end over assistants you already use, not a model of its own.** The terms say it connects to supported AI engines through their command-line tools. The maker names Claude, Codex, Gemini, Cursor, GLM and local models, chosen per chat. On Claude, the developer says Valo runs Anthropic’s official Claude Code on your own account and plan, under the same rules. Valo’s [blog post on this](https://getvalo.dev/blog/same-engine-our-tuning) also says Valo rewrites the instructions and tool descriptions Claude reads before a request leaves your computer.',
           'The features the maker describes include:',
         ],
         items: [
@@ -220,20 +225,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local vs. Cloud: What Runs Where',
         content: [
           '**Storage is local by the maker’s account; the AI answer is local only if the chat runs on a local model.** The terms say project data, conversations and files stay on your machine and are not uploaded to Valo’s servers. A prompt to Claude, Codex, GLM or another hosted assistant is processed by that provider, under its terms.',
-          '**The pages disagree on local models.** The pricing page and FAQ say local models run through Ollama on your computer. The privacy policy, dated 25 November 2026, says "when local-model support is enabled" and adds that this support is in active development. This review did not run version 1.4.2, so check that Ollama works for you before you rely on it.',
+          '**Local models run through Ollama, the maker says.** The privacy policy says that when you choose a local model, requests go to Ollama on your own machine, not to an AI provider. This review did not run version 1.4.2, so check that Ollama works on your computer before you rely on it.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: 'What Leaves Your Computer, and Open Questions',
+        title: 'What Leaves Your Computer',
         content: [
           '**The privacy policy lists a launch ping, update checks and licence checks as the app’s own traffic to the maker.** It says the ping carries app version, platform, processor type, a random install ID, the furthest setup step and the setup route. Activating Pro also involves your email address, licence key and a machine identifier. The policy says there is no ongoing in-app usage analytics. The FAQ says the Claude command-line tool also sends Anthropic’s own telemetry, which you can switch off with the setting CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1. Website advertising cookies are described separately from the desktop app.',
-          'These are the maker’s statements; this review did not inspect network traffic. Points to check:',
+          'These are the maker’s statements; this review did not inspect network traffic. The privacy policy also describes these flows:',
         ],
         items: [
-          'The privacy policy’s list of AI providers names Anthropic, OpenAI and Z.AI. We found no entry for Gemini, Cursor, Seedance or Telegram, which other Valo pages mention.',
-          'The FAQ says bug reports are sent encrypted through Valo Mail after you review them. We found no description of that feature in the privacy policy.',
-          'The FAQ points questions to YouTube, while the privacy policy gives Discord for privacy requests.',
+          'It lists Anthropic, OpenAI, Z.AI, Google, Cursor and local models through Ollama as AI services. An MCP server you connect or allow receives what your assistant sends it.',
+          'Project indexing sends each file to a fast model from your connected provider, which writes a summary and tags; the finished index is stored on your computer.',
+          'If you use them, Telegram messages pass through Telegram’s servers, and video prompts and reference images go to BytePlus ModelArk for Seedance.',
         ],
       },
       pricing: {
@@ -291,6 +296,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Third-party details come from our directory entries and can change; check each project.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: 'From the Maker',
+        content: [
+          'Ben, who makes Valo, replied to this review with two corrections: MCP is supported, and local models work through Ollama. Both are applied, and the privacy policy on Valo’s website now covers both. The comment below is the maker’s own words, not PromptQuorum’s independent assessment.',
+          '"Every AI tool I tried was built for programmers. Valo is for everyone else: one window for Claude, Codex or a local model, passwords encrypted on your computer, and you decide what the AI can touch. Next: making the first five minutes even easier."',
+        ],
+        note: '— Ben, maker of Valo',
+      },
       faq: {
         id: 'faq',
         title: 'Frequently Asked Questions',
@@ -318,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'Valo looks worth a trial if you switch between several coding assistants and want one place for chats, permissions and stored credentials. The free plan lets you judge that before paying.',
-          'Be careful if your reason is privacy: the app is closed source, hosted assistants receive your prompts, and the maker’s pages do not agree on how ready local model support is. For a strictly local setup, verify that route first or compare the alternatives.',
+          'Be careful if your reason is privacy: the app is closed source, and hosted assistants receive your prompts. For a strictly local setup, check the local route and project indexing on your own computer, or compare the alternatives.',
         ],
       },
       sources: {
@@ -330,8 +344,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Valo features](https://getvalo.dev/features) — feature descriptions.',
           '[Valo pricing](https://getvalo.dev/pricing) — free and Pro split, price, trial.',
           '[Valo FAQ](https://getvalo.dev/faq) — connections, local models, bug reports.',
-          '[Valo privacy policy](https://getvalo.dev/privacy) — data handling and providers.',
+          '[Valo privacy policy](https://getvalo.dev/privacy) — data handling, providers, local models and MCP.',
           '[Valo terms of service](https://getvalo.dev/terms) — licence and closed-source statement.',
+          '[Valo blog: Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — the maker on how Valo uses Claude Code.',
         ],
       },
       relatedReading: {
@@ -350,15 +365,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-de.webp',
     title: 'Valo Rezension: Ein Desktop-Arbeitsbereich für Claude, Codex und lokale KI',
     seoTitle: 'Valo Rezension: Desktop-App für Claude und lokale KI',
-    intro: 'Valo ist eine Desktop-App, die gehostete KI-Assistenten und lokale Modelle in einem Arbeitsbereich bündelt. Diese Rezension trennt, was auf Ihrem Rechner bleibt und was an einen Anbieter geht, und zeigt, wo die Seiten des Herstellers nicht übereinstimmen.',
-    metaDescription: 'Valo Rezension: Desktop-Arbeitsbereich für Claude, Codex und lokale Modelle, mit geschlossenem Code. Hybrid, Gratis und Pro, offene Fragen. Ungetestet.',
-    twitterDescription: 'Valo Rezension: ein Desktop-Arbeitsbereich für gehostete Assistenten und lokale Modelle. Was lokal bleibt, was zum Anbieter geht und was unklar ist.',
+    intro: 'Valo ist eine Desktop-App, die gehostete KI-Assistenten und lokale Modelle in einem Arbeitsbereich bündelt. Diese Rezension trennt, was auf Ihrem Rechner bleibt und was an einen Anbieter geht, und enthält zwei Korrekturen und einen Kommentar des Herstellers.',
+    metaDescription: 'Valo Rezension: Desktop-Arbeitsbereich für Claude, Codex und lokale Modelle, mit geschlossenem Code. Hybrid, Gratis und Pro, Herstellerwort. Ungetestet.',
+    twitterDescription: 'Valo Rezension: ein Desktop-Arbeitsbereich für gehostete Assistenten und lokale Modelle. Was lokal bleibt, was zum Anbieter geht, was der Hersteller sagt.',
     audience: 'Personen, die mehrere KI-Assistenten für Code oder Projektarbeit nutzen und sie in einer Desktop-App bündeln möchten.',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Beginner',
@@ -382,10 +397,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Nur teilweise. Sie lässt sich mit lokalen Modellen nutzen, ist aber vor allem für gehostete Assistenten gedacht. Prüfen Sie also, welches Modell ein Chat verwendet.',
         bullets: [
           'Prüfen Sie bei sensiblen Aufgaben vor dem Tippen den Anbieter jedes Chats.',
-          'Wenn Sie nur lokale Modelle wollen, testen Sie zuerst die Ollama-Anbindung in Ihrer Version.',
+          'Soll ein Chat auf Ihrem Rechner beantwortet werden, wählen Sie ein lokales Modell; laut Hersteller läuft es über Ollama, das Sie separat installieren.',
           'Wenn Sie Open Source wollen, wählen Sie eine der Alternativen unten.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -410,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: 'Daten und offene Fragen',
+        label: 'Was Ihren Rechner verlässt',
         anchor: 'data',
       },
       {
@@ -420,6 +435,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: 'Alternativen',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Vom Entwickler',
+        anchor: 'from-the-maker',
       },
       {
         label: 'FAQ',
@@ -455,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Preismodell: ein Gratis-Tarif und ein optionales Pro-Abo.',
-          'Lokaler Weg: Der Anbieter nennt Ollama; eine andere lokale Laufzeit wird auf den geprüften Seiten nicht genannt.',
+          'Lokaler Weg: Ollama, laut Datenschutzerklärung ein separates, kostenloses Programm.',
           'Zugänge: Für gehostete Assistenten brauchen Sie einen eigenen Tarif oder API-Guthaben.',
           'Hersteller: Die Fußzeile der Website nennt Charm Works Ltd, registriert im Vereinigten Königreich.',
           'Quellcode: laut Nutzungsbedingungen nicht offen.',
@@ -517,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Merkmal: 'Lokale LLMs',
-            Valo: 'Ja, laut Anbieter über Ollama; siehe unten',
+            Valo: 'Ja, laut Anbieter über Ollama',
           },
           {
             Merkmal: 'Code-Bearbeitung und Terminal',
@@ -525,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Merkmal: 'MCP-Unterstützung',
-            Valo: 'Nicht angegeben',
+            Valo: 'Ja, laut Anbieter; von Projekten deklarierte Server brauchen Ihre Freigabe',
           },
           {
             Merkmal: 'RAM-/VRAM-Bedarf',
@@ -541,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'Was Valo ist',
         content: [
-          '**Valo ist eine Oberfläche für Assistenten, die Sie bereits nutzen, kein eigenes Modell.** Laut Nutzungsbedingungen verbindet sich die App über Kommandozeilenwerkzeuge mit unterstützten KI-Engines. Der Anbieter nennt Claude, Codex, Gemini, Cursor, GLM und lokale Modelle, wählbar pro Chat.',
+          '**Valo ist eine Oberfläche für Assistenten, die Sie bereits nutzen, kein eigenes Modell.** Laut Nutzungsbedingungen verbindet sich die App über Kommandozeilenwerkzeuge mit unterstützten KI-Engines. Der Anbieter nennt Claude, Codex, Gemini, Cursor, GLM und lokale Modelle, wählbar pro Chat. Zu Claude erklärt der Entwickler: Valo führt das offizielle Claude Code von Anthropic mit Ihrem eigenen Konto und Tarif aus, nach denselben Regeln. Laut dem [Blogbeitrag von Valo](https://getvalo.dev/blog/same-engine-our-tuning) schreibt Valo zudem die Anweisungen und Werkzeugbeschreibungen, die Claude liest, um, bevor eine Anfrage Ihren Rechner verlässt.',
           'Zu den Funktionen, die der Anbieter beschreibt, gehören:',
         ],
         items: [
@@ -558,20 +577,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lokal vs. Cloud: Was wo läuft',
         content: [
           '**Die Speicherung ist nach Angaben des Anbieters lokal; die KI-Antwort ist nur dann lokal, wenn der Chat mit einem lokalen Modell läuft.** Laut Nutzungsbedingungen bleiben Projektdaten, Unterhaltungen und Dateien auf Ihrem Rechner und werden nicht auf Server von Valo geladen. Eine Eingabe an Claude, Codex, GLM oder einen anderen gehosteten Assistenten verarbeitet der jeweilige Anbieter zu seinen Bedingungen.',
-          '**Bei lokalen Modellen widersprechen sich die Seiten.** Preisseite und FAQ sagen, lokale Modelle laufen über Ollama auf Ihrem Rechner. Die Datenschutzerklärung vom 25. November 2026 schreibt "when local-model support is enabled" (wenn die Unterstützung für lokale Modelle aktiviert ist) und ergänzt, diese sei in aktiver Entwicklung. Version 1.4.2 wurde für diese Rezension nicht ausgeführt; prüfen Sie daher, ob Ollama bei Ihnen funktioniert, bevor Sie sich darauf verlassen.',
+          '**Lokale Modelle laufen laut Hersteller über Ollama.** Laut der aktuellen Datenschutzerklärung gehen Anfragen bei einem lokalen Modell an Ollama auf Ihrem eigenen Rechner, nicht an einen KI-Anbieter. Version 1.4.2 wurde für diese Rezension nicht ausgeführt; prüfen Sie daher, ob Ollama bei Ihnen funktioniert, bevor Sie sich darauf verlassen.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: 'Was Ihren Rechner verlässt – und offene Fragen',
+        title: 'Was Ihren Rechner verlässt',
         content: [
           '**Als eigenen Datenverkehr der App an den Hersteller nennt die Datenschutzerklärung ein Signal beim Start, Update-Prüfungen und Lizenzprüfungen.** Laut Erklärung enthält das Startsignal App-Version, Plattform, Prozessortyp, eine zufällige Installations-ID, den am weitesten erreichten Einrichtungsschritt und den Einrichtungsweg. Bei der Pro-Aktivierung kommen E-Mail-Adresse, Lizenzschlüssel und eine Gerätekennung hinzu. Eine laufende Nutzungsanalyse in der App gibt es laut Erklärung nicht. Laut FAQ sendet das Claude-Kommandozeilenwerkzeug zusätzlich Telemetrie von Anthropic, die sich mit der Einstellung CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 abschalten lässt. Werbe-Cookies der Website werden getrennt von der Desktop-App beschrieben.',
-          'Das sind Angaben des Herstellers; der Netzwerkverkehr wurde für diese Rezension nicht untersucht. Diese Punkte sollten Sie prüfen:',
+          'Das sind Angaben des Herstellers; der Netzwerkverkehr wurde für diese Rezension nicht untersucht. Die aktuelle Datenschutzerklärung beschreibt außerdem diese Datenflüsse:',
         ],
         items: [
-          'Die Liste der KI-Anbieter in der Datenschutzerklärung nennt Anthropic, OpenAI und Z.AI. Einen Eintrag zu Gemini, Cursor, Seedance oder Telegram, die andere Valo-Seiten erwähnen, haben wir nicht gefunden.',
-          'Laut FAQ werden Fehlerberichte nach Ihrer Prüfung verschlüsselt über Valo Mail gesendet. Eine Beschreibung dieser Funktion haben wir in der Datenschutzerklärung nicht gefunden.',
-          'Die FAQ verweist Fragen an YouTube, die Datenschutzerklärung nennt für Datenschutzanliegen Discord.',
+          'Als KI-Dienste nennt sie Anthropic, OpenAI, Z.AI, Google, Cursor und lokale Modelle über Ollama. Ein MCP-Server, den Sie verbinden oder zulassen, erhält, was Ihr Assistent ihm sendet.',
+          'Die Projektindexierung sendet jede Datei an ein schnelles Modell Ihres verbundenen Anbieters, das Zusammenfassung und Schlagwörter schreibt; der fertige Index liegt auf Ihrem Rechner.',
+          'Falls Sie diese Funktionen nutzen: Telegram-Nachrichten laufen über die Server von Telegram, Video-Prompts und Referenzbilder gehen für Seedance an BytePlus ModelArk.',
         ],
       },
       pricing: {
@@ -629,6 +648,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Angaben zu anderen Apps stammen aus unseren Verzeichniseinträgen und können sich ändern; prüfen Sie das jeweilige Projekt.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: 'Vom Entwickler',
+        content: [
+          'Ben, der Valo entwickelt, hat auf diese Rezension mit zwei Korrekturen geantwortet: MCP wird unterstützt, und lokale Modelle funktionieren über Ollama. Beide sind eingearbeitet, und die Datenschutzerklärung auf der Valo-Website behandelt inzwischen beides. Der folgende Kommentar gibt die Worte des Herstellers wieder, nicht die unabhängige Bewertung von PromptQuorum.',
+          '„Jedes KI-Tool, das ich ausprobiert habe, war für Programmierer gebaut. Valo ist für alle anderen: ein Fenster für Claude, Codex oder ein lokales Modell, Passwörter verschlüsselt auf Ihrem Rechner, und Sie entscheiden, was die KI anfassen darf. Als Nächstes: die ersten fünf Minuten noch einfacher machen.“',
+        ],
+        note: '— Ben, Entwickler von Valo',
+      },
       faq: {
         id: 'faq',
         title: 'Häufige Fragen',
@@ -656,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit',
         content: [
           'Ein Versuch mit Valo lohnt sich offenbar, wenn Sie zwischen mehreren Coding-Assistenten wechseln und Chats, Berechtigungen und gespeicherte Zugangsdaten an einem Ort haben möchten. Mit dem Gratis-Tarif können Sie das vor dem Bezahlen beurteilen.',
-          'Seien Sie vorsichtig, wenn Datenschutz Ihr Grund ist: Der Quellcode ist geschlossen, gehostete Assistenten erhalten Ihre Eingaben, und die Seiten des Herstellers sind sich nicht einig, wie weit die Unterstützung lokaler Modelle ist. Für einen streng lokalen Aufbau prüfen Sie diesen Weg zuerst oder vergleichen Sie die Alternativen.',
+          'Seien Sie vorsichtig, wenn Datenschutz Ihr Grund ist: Der Quellcode ist geschlossen, und gehostete Assistenten erhalten Ihre Eingaben. Für einen streng lokalen Aufbau prüfen Sie den lokalen Weg und die Projektindexierung auf Ihrem Rechner oder vergleichen Sie die Alternativen.',
         ],
       },
       sources: {
@@ -668,8 +696,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Valo-Funktionen](https://getvalo.dev/features) — Funktionsbeschreibungen.',
           '[Valo-Preise](https://getvalo.dev/pricing) — Gratis-/Pro-Aufteilung, Preis, Testphase.',
           '[Valo-FAQ](https://getvalo.dev/faq) — Verbindungen, lokale Modelle, Fehlerberichte.',
-          '[Datenschutzerklärung von Valo](https://getvalo.dev/privacy) — Datenverarbeitung und Anbieter.',
+          '[Datenschutzerklärung von Valo](https://getvalo.dev/privacy) — Datenverarbeitung, Anbieter, lokale Modelle und MCP.',
           '[Nutzungsbedingungen von Valo](https://getvalo.dev/terms) — Lizenz und Angabe zum geschlossenen Quellcode.',
+          '[Valo-Blog: Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — der Hersteller dazu, wie Valo Claude Code nutzt.',
         ],
       },
       relatedReading: {
@@ -688,15 +717,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-fr.webp',
     title: 'Test de Valo : un seul espace de bureau pour Claude, Codex et l’IA locale',
     seoTitle: 'Test de Valo : un bureau pour Claude et l’IA locale',
-    intro: 'Valo est une application de bureau qui réunit des assistants IA hébergés et des modèles locaux. Ce test distingue ce qui reste sur votre ordinateur de ce qui part chez un fournisseur, et signale les pages de l’éditeur qui ne concordent pas.',
+    intro: 'Valo est une application de bureau qui réunit des assistants IA hébergés et des modèles locaux. Ce test distingue ce qui reste sur votre ordinateur de ce qui part chez un fournisseur, et reprend deux corrections et un commentaire de son créateur.',
     metaDescription: 'Test de Valo : un espace de bureau propriétaire pour Claude, Codex et des modèles locaux. Fonctionnement hybride, offres gratuite et Pro. Non testé.',
-    twitterDescription: 'Test de Valo : un espace de bureau pour assistants hébergés et modèles locaux. Ce qui reste local, ce qui part chez un fournisseur et ce qui reste flou.',
+    twitterDescription: 'Test de Valo : un espace de bureau pour assistants hébergés et modèles locaux. Ce qui reste local, ce qui part chez un fournisseur et ce que dit l’éditeur.',
     audience: 'Les personnes qui utilisent plusieurs assistants IA pour du code ou des projets et les veulent dans une seule application de bureau.',
     readTime: '6 min de lecture',
     educationalLevel: 'Beginner',
@@ -720,10 +749,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Seulement en partie. Elle peut fonctionner avec des modèles locaux, mais sert surtout aux assistants hébergés : vérifiez le modèle utilisé par chaque conversation.',
         bullets: [
           'Pour un travail sensible, vérifiez le fournisseur de la conversation avant de saisir.',
-          'Pour des modèles uniquement locaux, testez d’abord Ollama dans votre version.',
+          'Pour qu’une réponse soit produite sur votre ordinateur, choisissez un modèle local ; selon l’éditeur, il passe par Ollama, à installer à part.',
           'Si vous voulez de l’open source, choisissez une alternative ci-dessous.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -748,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: 'Données et questions ouvertes',
+        label: 'Ce qui quitte votre ordinateur',
         anchor: 'data',
       },
       {
@@ -758,6 +787,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: 'Alternatives',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Le mot du développeur',
+        anchor: 'from-the-maker',
       },
       {
         label: 'FAQ',
@@ -793,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modèle tarifaire : une offre gratuite et un abonnement Pro facultatif.',
-          'Voie locale : l’éditeur cite Ollama ; aucun autre moteur local n’est nommé sur les pages consultées.',
+          'Voie locale : Ollama, un programme gratuit distinct, selon la politique de confidentialité.',
           'Accès : les assistants hébergés exigent votre propre abonnement ou des crédits API.',
           'Éditeur : le pied de page du site cite Charm Works Ltd, société immatriculée au Royaume-Uni.',
           'Code source : fermé, selon les conditions d’utilisation.',
@@ -855,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Critère: 'LLM locaux',
-            Valo: 'Oui via Ollama, selon l’éditeur ; voir plus bas',
+            Valo: 'Oui via Ollama, selon l’éditeur',
           },
           {
             Critère: 'Édition de code et terminal',
@@ -863,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Critère: 'Prise en charge de MCP',
-            Valo: 'Non indiquée',
+            Valo: 'Oui, selon l’éditeur ; les serveurs déclarés par un projet demandent votre accord',
           },
           {
             Critère: 'RAM / VRAM requise',
@@ -879,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'Qu’est-ce que Valo',
         content: [
-          '**C’est une interface pour des assistants que vous utilisez déjà, pas un modèle en soi.** Selon les conditions d’utilisation, elle se connecte aux moteurs d’IA pris en charge par leurs outils en ligne de commande. L’éditeur cite Claude, Codex, Gemini, Cursor, GLM et des modèles locaux, au choix par conversation.',
+          '**C’est une interface pour des assistants que vous utilisez déjà, pas un modèle en soi.** Selon les conditions d’utilisation, elle se connecte aux moteurs d’IA pris en charge par leurs outils en ligne de commande. L’éditeur cite Claude, Codex, Gemini, Cursor, GLM et des modèles locaux, au choix par conversation. Au sujet de Claude, le développeur indique que Valo exécute le Claude Code officiel d’Anthropic avec votre compte et votre abonnement, selon les mêmes règles. D’après le [billet de blog de Valo](https://getvalo.dev/blog/same-engine-our-tuning), Valo réécrit aussi les instructions et descriptions d’outils que lit Claude avant qu’une requête ne quitte votre ordinateur.',
           'Fonctions décrites par l’éditeur :',
         ],
         items: [
@@ -896,20 +929,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local ou cloud : ce qui s’exécute où',
         content: [
           '**D’après l’éditeur, le stockage est local ; la réponse de l’IA ne l’est que si la conversation utilise un modèle local.** Les conditions indiquent que données de projet, conversations et fichiers restent sur votre machine et ne sont pas envoyés aux serveurs de Valo. Une requête à Claude, Codex, GLM ou un autre assistant hébergé est traitée par ce fournisseur, selon ses conditions.',
-          '**Les pages divergent sur les modèles locaux.** La page des tarifs et la FAQ disent que les modèles locaux s’exécutent via Ollama sur votre ordinateur. La politique de confidentialité du 25 novembre 2026 écrit "when local-model support is enabled" (quand la prise en charge des modèles locaux est activée) et précise qu’elle est en cours de développement. La version 1.4.2 n’a pas été exécutée pour ce test : vérifiez qu’Ollama fonctionne chez vous avant de vous y fier.',
+          '**Selon l’éditeur, les modèles locaux fonctionnent via Ollama.** La politique de confidentialité indique qu’avec un modèle local, les requêtes vont à Ollama sur votre machine, et non chez un fournisseur d’IA. La version 1.4.2 n’a pas été exécutée pour ce test : vérifiez qu’Ollama fonctionne chez vous avant de vous y fier.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: 'Ce qui quitte votre ordinateur, et les questions ouvertes',
+        title: 'Ce qui quitte votre ordinateur',
         content: [
           '**Comme trafic propre à l’application vers l’éditeur, la politique de confidentialité cite un signal au lancement, la recherche de mises à jour et la vérification de licence.** Selon elle, ce signal contient la version, la plateforme, le type de processeur, un identifiant d’installation aléatoire, l’étape de configuration la plus avancée et la voie de configuration. L’activation de Pro implique aussi votre adresse e-mail, la clé de licence et un identifiant de machine. Elle indique qu’il n’y a pas d’analyse d’usage continue dans l’application. D’après la FAQ, l’outil en ligne de commande de Claude envoie en plus la télémétrie d’Anthropic, désactivable avec le réglage CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1. Les cookies publicitaires du site sont décrits séparément de l’application.',
-          'Il s’agit des déclarations de l’éditeur ; le trafic réseau n’a pas été inspecté pour ce test. Points à vérifier :',
+          'Il s’agit des déclarations de l’éditeur ; le trafic réseau n’a pas été inspecté pour ce test. La politique de confidentialité décrit aussi ces flux :',
         ],
         items: [
-          'La liste des fournisseurs d’IA de la politique de confidentialité cite Anthropic, OpenAI et Z.AI. Nous n’y avons trouvé aucune entrée pour Gemini, Cursor, Seedance ou Telegram, mentionnés sur d’autres pages de Valo.',
-          'Selon la FAQ, les rapports de bogue sont envoyés chiffrés via Valo Mail après votre relecture. Nous n’avons pas trouvé de description de cette fonction dans la politique de confidentialité.',
-          'La FAQ renvoie les questions vers YouTube, tandis que la politique de confidentialité indique Discord pour les demandes relatives aux données.',
+          'Elle cite comme services d’IA Anthropic, OpenAI, Z.AI, Google, Cursor et les modèles locaux via Ollama. Un serveur MCP que vous connectez ou autorisez reçoit ce que votre assistant lui envoie.',
+          'L’indexation de projet envoie chaque fichier à un modèle rapide de votre fournisseur connecté, qui rédige un résumé et des étiquettes ; l’index terminé est stocké sur votre ordinateur.',
+          'Si vous les utilisez, les messages Telegram passent par les serveurs de Telegram, et les requêtes vidéo et images de référence vont à BytePlus ModelArk pour Seedance.',
         ],
       },
       pricing: {
@@ -967,6 +1000,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Les informations sur les autres apps proviennent de nos fiches d’annuaire et peuvent changer ; vérifiez chaque projet.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: 'Le mot du développeur',
+        content: [
+          'Ben, qui développe Valo, a répondu à ce test avec deux corrections : MCP est pris en charge et les modèles locaux fonctionnent via Ollama. Elles sont intégrées, et la politique de confidentialité du site de Valo couvre désormais les deux points. Le commentaire ci-dessous reprend les propos du créateur, et non l’évaluation indépendante de PromptQuorum.',
+          '« Tous les outils d’IA que j’ai essayés étaient conçus pour les programmeurs. Valo est pour tous les autres : une seule fenêtre pour Claude, Codex ou un modèle local, des mots de passe chiffrés sur votre ordinateur, et c’est vous qui décidez de ce que l’IA peut toucher. Prochaine étape : rendre les cinq premières minutes encore plus simples. »',
+        ],
+        note: '— Ben, créateur de Valo',
+      },
       faq: {
         id: 'faq',
         title: 'Questions fréquentes',
@@ -994,7 +1036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'Valo semble mériter un essai si vous passez d’un assistant de code à l’autre et voulez regrouper conversations, autorisations et identifiants. L’offre gratuite permet d’en juger avant de payer.',
-          'Soyez prudent si la confidentialité motive votre choix : le code est fermé, les assistants hébergés reçoivent vos requêtes et les pages de l’éditeur ne s’accordent pas sur la maturité de la prise en charge des modèles locaux. Pour une installation strictement locale, vérifiez d’abord cette voie ou comparez les alternatives.',
+          'Soyez prudent si la confidentialité motive votre choix : le code est fermé et les assistants hébergés reçoivent vos requêtes. Pour une installation strictement locale, vérifiez sur votre ordinateur la voie locale et l’indexation de projet, ou comparez les alternatives.',
         ],
       },
       sources: {
@@ -1006,8 +1048,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Fonctions de Valo](https://getvalo.dev/features) — description des fonctions.',
           '[Tarifs de Valo](https://getvalo.dev/pricing) — répartition gratuit/Pro, prix, essai.',
           '[FAQ de Valo](https://getvalo.dev/faq) — connexions, modèles locaux, rapports de bogue.',
-          '[Politique de confidentialité](https://getvalo.dev/privacy) — traitement des données et fournisseurs.',
+          '[Politique de confidentialité](https://getvalo.dev/privacy) — traitement des données, fournisseurs, modèles locaux et MCP.',
           '[Conditions d’utilisation](https://getvalo.dev/terms) — licence et mention du code fermé.',
+          '[Blog de Valo : Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — l’éditeur sur l’usage de Claude Code par Valo.',
         ],
       },
       relatedReading: {
@@ -1026,15 +1069,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-es.webp',
     title: 'Reseña de Valo: un solo espacio de escritorio para Claude, Codex e IA local',
     seoTitle: 'Reseña de Valo: escritorio para Claude e IA local',
-    intro: 'Valo es una app de escritorio que reúne asistentes de IA alojados y modelos locales en un solo espacio de trabajo. Esta reseña separa lo que se queda en tu equipo de lo que llega a un proveedor y señala dónde las páginas del creador no coinciden.',
+    intro: 'Valo es una app de escritorio que reúne asistentes de IA alojados y modelos locales en un solo espacio de trabajo. Esta reseña separa lo que se queda en tu equipo de lo que llega a un proveedor e incluye dos correcciones y un comentario de su creador.',
     metaDescription: 'Reseña de Valo: espacio de escritorio de código cerrado para Claude, Codex y modelos locales. Funciona en híbrido, con planes gratis y Pro. Sin probar.',
-    twitterDescription: 'Reseña de Valo: un espacio de escritorio para asistentes alojados y modelos locales. Qué se queda en local, qué va al proveedor y qué no está claro.',
+    twitterDescription: 'Reseña de Valo: un espacio de escritorio para asistentes alojados y modelos locales. Qué se queda en local, qué va al proveedor y qué dice el creador.',
     audience: 'Quienes usan varios asistentes de IA para programar o llevar proyectos y los quieren en una sola app de escritorio.',
     readTime: '6 min de lectura',
     educationalLevel: 'Beginner',
@@ -1058,10 +1101,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Solo en parte. Puede usarse con modelos locales, pero su uso principal son los asistentes alojados, así que comprueba cuál usa cada chat.',
         bullets: [
           'Si el trabajo es sensible, revisa el proveedor de cada chat antes de escribir.',
-          'Si solo quieres modelos locales, prueba primero Ollama en tu versión.',
+          'Para que un chat se responda en tu equipo, elige un modelo local; según el creador, funciona con Ollama, que se instala aparte.',
           'Si quieres código abierto, elige una de las alternativas de abajo.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -1086,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: 'Datos y dudas abiertas',
+        label: 'Qué sale de tu equipo',
         anchor: 'data',
       },
       {
@@ -1096,6 +1139,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: 'Alternativas',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: 'La palabra del desarrollador',
+        anchor: 'from-the-maker',
       },
       {
         label: 'FAQ',
@@ -1131,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelo de precio: un plan gratis y una suscripción Pro opcional.',
-          'Vía local: el creador menciona Ollama; las páginas revisadas no nombran otro motor local.',
+          'Vía local: Ollama, un programa gratuito aparte, según la política de privacidad.',
           'Cuentas: los asistentes alojados requieren tu propio plan o créditos de API.',
           'Creador: el pie de la web nombra a Charm Works Ltd, registrada en el Reino Unido.',
           'Código fuente: cerrado, según los términos del servicio.',
@@ -1193,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Característica: 'LLM locales',
-            Valo: 'Sí con Ollama, según el creador; ver abajo',
+            Valo: 'Sí con Ollama, según el creador',
           },
           {
             Característica: 'Edición de código y terminal',
@@ -1201,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Característica: 'Compatibilidad con MCP',
-            Valo: 'No indicada',
+            Valo: 'Sí, según el creador; los servidores que declara un proyecto requieren tu aprobación',
           },
           {
             Característica: 'RAM / VRAM necesaria',
@@ -1217,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'Qué es Valo',
         content: [
-          '**Es una interfaz para asistentes que ya usas, no un modelo propio.** Según los términos, se conecta a los motores de IA compatibles mediante sus herramientas de línea de comandos. El creador nombra Claude, Codex, Gemini, Cursor, GLM y modelos locales, a elegir en cada chat.',
+          '**Es una interfaz para asistentes que ya usas, no un modelo propio.** Según los términos, se conecta a los motores de IA compatibles mediante sus herramientas de línea de comandos. El creador nombra Claude, Codex, Gemini, Cursor, GLM y modelos locales, a elegir en cada chat. Sobre Claude, el desarrollador afirma que Valo ejecuta el Claude Code oficial de Anthropic con tu propia cuenta y plan, bajo las mismas reglas. Según la [entrada del blog de Valo](https://getvalo.dev/blog/same-engine-our-tuning), Valo además reescribe las instrucciones y descripciones de herramientas que lee Claude antes de que la petición salga de tu equipo.',
           'Entre las funciones que describe el creador están:',
         ],
         items: [
@@ -1234,20 +1281,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local o nube: qué se ejecuta dónde',
         content: [
           '**Según el creador, el almacenamiento es local; la respuesta de la IA solo es local si el chat usa un modelo local.** Los términos indican que los datos de proyecto, las conversaciones y los archivos se quedan en tu equipo y no se suben a los servidores de Valo. Una petición a Claude, Codex, GLM u otro asistente alojado la procesa ese proveedor según sus condiciones.',
-          '**Las páginas no coinciden sobre los modelos locales.** La página de precios y las FAQ dicen que los modelos locales se ejecutan con Ollama en tu equipo. La política de privacidad, del 25 de noviembre de 2026, escribe "when local-model support is enabled" (cuando la compatibilidad con modelos locales esté activada) y añade que está en desarrollo activo. Para esta reseña no se ejecutó la versión 1.4.2, así que comprueba que Ollama te funcione antes de depender de él.',
+          '**Según el creador, los modelos locales funcionan con Ollama.** La política de privacidad dice que, al elegir un modelo local, las peticiones van a Ollama en tu propio equipo y no a un proveedor de IA. Para esta reseña no se ejecutó la versión 1.4.2, así que comprueba que Ollama te funcione antes de depender de él.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: 'Qué sale de tu equipo y qué queda por aclarar',
+        title: 'Qué sale de tu equipo',
         content: [
           '**Como tráfico propio de la app hacia el creador, la política de privacidad cita un aviso al arrancar, la búsqueda de actualizaciones y la comprobación de licencias.** Según la política, ese aviso incluye versión, plataforma, tipo de procesador, un ID de instalación aleatorio, el paso de configuración más avanzado y la ruta de configuración. Activar Pro implica además tu correo, la clave de licencia y un identificador del equipo. La política afirma que no hay analítica de uso continua dentro de la app. Según las FAQ, la herramienta de línea de comandos de Claude envía además telemetría propia de Anthropic, que puedes desactivar con el ajuste CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1. Las cookies publicitarias de la web se describen aparte de la app.',
-          'Son declaraciones del creador; para esta reseña no se inspeccionó el tráfico de red. Puntos que conviene revisar:',
+          'Son declaraciones del creador; para esta reseña no se inspeccionó el tráfico de red. La política de privacidad describe además estos flujos:',
         ],
         items: [
-          'La lista de proveedores de IA de la política de privacidad nombra Anthropic, OpenAI y Z.AI. No encontramos ninguna entrada sobre Gemini, Cursor, Seedance ni Telegram, que sí aparecen en otras páginas de Valo.',
-          'Las FAQ dicen que los informes de errores se envían cifrados por Valo Mail después de que los revises. No encontramos una descripción de esa función en la política de privacidad.',
-          'Las FAQ dirigen las preguntas a YouTube, mientras que la política de privacidad indica Discord para las solicitudes de privacidad.',
+          'Nombra como servicios de IA a Anthropic, OpenAI, Z.AI, Google, Cursor y los modelos locales con Ollama. Un servidor MCP que conectes o autorices recibe lo que tu asistente le envíe.',
+          'La indexación del proyecto envía cada archivo a un modelo rápido de tu proveedor conectado, que escribe un resumen y etiquetas; el índice terminado se guarda en tu equipo.',
+          'Si usas estas funciones, los mensajes de Telegram pasan por los servidores de Telegram, y las peticiones de vídeo y las imágenes de referencia van a BytePlus ModelArk para Seedance.',
         ],
       },
       pricing: {
@@ -1305,6 +1352,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Los datos de terceros proceden de nuestras fichas del directorio y pueden cambiar; revisa cada proyecto.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: 'La palabra del desarrollador',
+        content: [
+          'Ben, quien desarrolla Valo, respondió a esta reseña con dos correcciones: MCP es compatible y los modelos locales funcionan con Ollama. Ambas están aplicadas, y la política de privacidad de la web de Valo ya cubre los dos puntos. El comentario siguiente son palabras del propio creador, no la valoración independiente de PromptQuorum.',
+          '«Todas las herramientas de IA que probé estaban hechas para programadores. Valo es para todos los demás: una sola ventana para Claude, Codex o un modelo local, contraseñas cifradas en tu equipo, y tú decides qué puede tocar la IA. Lo siguiente: hacer aún más fáciles los primeros cinco minutos».',
+        ],
+        note: '— Ben, creador de Valo',
+      },
       faq: {
         id: 'faq',
         title: 'Preguntas frecuentes',
@@ -1332,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           'Valo parece merecer una prueba si saltas entre varios asistentes de programación y quieres chats, permisos y credenciales en un mismo lugar. El plan gratis permite valorarlo antes de pagar.',
-          'Ten cuidado si lo eliges por privacidad: el código es cerrado, los asistentes alojados reciben tus peticiones y las páginas del creador no coinciden sobre el estado de la compatibilidad con modelos locales. Para una instalación estrictamente local, comprueba primero esa vía o compara las alternativas.',
+          'Ten cuidado si lo eliges por privacidad: el código es cerrado y los asistentes alojados reciben tus peticiones. Para una instalación estrictamente local, comprueba en tu equipo la vía local y la indexación del proyecto, o compara las alternativas.',
         ],
       },
       sources: {
@@ -1344,8 +1400,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Funciones de Valo](https://getvalo.dev/features) — descripción de las funciones.',
           '[Precios de Valo](https://getvalo.dev/pricing) — reparto gratis/Pro, precio, prueba.',
           '[FAQ de Valo](https://getvalo.dev/faq) — conexiones, modelos locales, informes de errores.',
-          '[Política de privacidad](https://getvalo.dev/privacy) — tratamiento de datos y proveedores.',
+          '[Política de privacidad](https://getvalo.dev/privacy) — tratamiento de datos, proveedores, modelos locales y MCP.',
           '[Términos del servicio](https://getvalo.dev/terms) — licencia y declaración de código cerrado.',
+          '[Blog de Valo: Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — el creador sobre cómo Valo usa Claude Code.',
         ],
       },
       relatedReading: {
@@ -1364,15 +1421,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-pt.webp',
     title: 'Análise do Valo: um só ambiente de desktop para Claude, Codex e IA local',
     seoTitle: 'Análise do Valo: app desktop para Claude e IA local',
-    intro: 'O Valo é um aplicativo de desktop que reúne assistentes de IA hospedados e modelos locais em um só ambiente. Esta análise separa o que fica no seu computador do que vai para um provedor e mostra onde as páginas do fabricante não batem.',
+    intro: 'O Valo é um aplicativo de desktop que reúne assistentes de IA hospedados e modelos locais em um só ambiente. Esta análise separa o que fica no seu computador do que vai para um provedor e inclui duas correções e um comentário do criador.',
     metaDescription: 'Análise do Valo: ambiente de desktop de código fechado para Claude, Codex e modelos locais. Funciona em modo híbrido, com grátis e Pro. Sem teste.',
-    twitterDescription: 'Análise do Valo: um ambiente de desktop para assistentes hospedados e modelos locais. O que fica local, o que vai ao provedor e o que não está claro.',
+    twitterDescription: 'Análise do Valo: um ambiente de desktop para assistentes hospedados e modelos locais. O que fica local, o que vai ao provedor e o que diz o fabricante.',
     audience: 'Quem usa vários assistentes de IA para código ou projetos e quer todos em um só aplicativo de desktop.',
     readTime: '6 min de leitura',
     educationalLevel: 'Beginner',
@@ -1396,10 +1453,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Só em parte. Dá para usá-lo com modelos locais, mas o uso principal são assistentes hospedados; confira qual deles cada chat usa.',
         bullets: [
           'Em trabalhos sensíveis, confira o provedor de cada chat antes de digitar.',
-          'Se você quer só modelos locais, teste primeiro o Ollama na sua versão.',
+          'Para que um chat seja respondido no seu computador, escolha um modelo local; segundo o fabricante, ele roda pelo Ollama, instalado à parte.',
           'Se quer código aberto, escolha uma das alternativas abaixo.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -1424,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: 'Dados e dúvidas em aberto',
+        label: 'O que sai do seu computador',
         anchor: 'data',
       },
       {
@@ -1434,6 +1491,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: 'Alternativas',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: 'A palavra do desenvolvedor',
+        anchor: 'from-the-maker',
       },
       {
         label: 'FAQ',
@@ -1469,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelo de preço: um plano grátis e uma assinatura Pro opcional.',
-          'Caminho local: o fabricante cita o Ollama; as páginas consultadas não nomeiam outro motor local.',
+          'Caminho local: o Ollama, um programa gratuito separado, segundo a política de privacidade.',
           'Contas: assistentes hospedados exigem seu próprio plano ou créditos de API.',
           'Fabricante: o rodapé do site cita a Charm Works Ltd, registrada no Reino Unido.',
           'Código-fonte: fechado, segundo os termos de serviço.',
@@ -1531,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'LLMs locais',
-            Valo: 'Sim via Ollama, segundo o fabricante; veja abaixo',
+            Valo: 'Sim via Ollama, segundo o fabricante',
           },
           {
             Atributo: 'Edição de código e terminal',
@@ -1539,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Suporte a MCP',
-            Valo: 'Não informado',
+            Valo: 'Sim, segundo o fabricante; servidores declarados por um projeto exigem sua aprovação',
           },
           {
             Atributo: 'RAM / VRAM necessária',
@@ -1555,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'O que é o Valo',
         content: [
-          '**É uma interface para assistentes que você já usa, e não um modelo próprio.** Segundo os termos, ele se conecta aos motores de IA compatíveis pelas ferramentas de linha de comando deles. O fabricante cita Claude, Codex, Gemini, Cursor, GLM e modelos locais, escolhidos por chat.',
+          '**É uma interface para assistentes que você já usa, e não um modelo próprio.** Segundo os termos, ele se conecta aos motores de IA compatíveis pelas ferramentas de linha de comando deles. O fabricante cita Claude, Codex, Gemini, Cursor, GLM e modelos locais, escolhidos por chat. Sobre o Claude, o desenvolvedor afirma que o Valo roda o Claude Code oficial da Anthropic na sua própria conta e no seu plano, sob as mesmas regras. Segundo o [post no blog do Valo](https://getvalo.dev/blog/same-engine-our-tuning), o Valo também reescreve as instruções e descrições de ferramentas que o Claude lê antes de o pedido sair do seu computador.',
           'Entre os recursos descritos pelo fabricante estão:',
         ],
         items: [
@@ -1572,20 +1633,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local ou nuvem: o que roda onde',
         content: [
           '**Segundo o fabricante, o armazenamento é local; a resposta da IA só é local se o chat usar um modelo local.** Os termos dizem que dados de projeto, conversas e arquivos ficam na sua máquina e não são enviados aos servidores do Valo. Um pedido ao Claude, ao Codex, ao GLM ou a outro assistente hospedado é processado por aquele provedor, nos termos dele.',
-          '**As páginas divergem sobre modelos locais.** A página de preços e o FAQ dizem que os modelos locais rodam pelo Ollama no seu computador. A política de privacidade, de 25 de novembro de 2026, diz "when local-model support is enabled" (quando o suporte a modelos locais estiver ativado) e acrescenta que ele está em desenvolvimento ativo. A versão 1.4.2 não foi executada nesta análise, então confirme que o Ollama funciona para você antes de depender dele.',
+          '**Segundo o fabricante, os modelos locais rodam pelo Ollama.** A política de privacidade diz que, ao escolher um modelo local, os pedidos vão para o Ollama na sua própria máquina, e não para um provedor de IA. A versão 1.4.2 não foi executada nesta análise, então confirme que o Ollama funciona para você antes de depender dele.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: 'O que sai do seu computador e dúvidas em aberto',
+        title: 'O que sai do seu computador',
         content: [
           '**Como tráfego do próprio aplicativo para o fabricante, a política de privacidade cita um aviso na inicialização, a busca por atualizações e a verificação de licença.** Segundo a política, o aviso leva versão, plataforma, tipo de processador, um ID de instalação aleatório, a etapa de configuração mais avançada e o caminho de configuração. Ativar o Pro envolve ainda seu e-mail, a chave de licença e um identificador da máquina. A política afirma que não há análise de uso contínua dentro do aplicativo. Segundo o FAQ, a ferramenta de linha de comando do Claude envia também telemetria da própria Anthropic, que você pode desligar com a configuração CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1. Os cookies de publicidade do site são descritos separadamente do aplicativo.',
-          'São declarações do fabricante; o tráfego de rede não foi inspecionado nesta análise. Pontos a conferir:',
+          'São declarações do fabricante; o tráfego de rede não foi inspecionado nesta análise. A política de privacidade descreve ainda estes fluxos:',
         ],
         items: [
-          'A lista de provedores de IA da política de privacidade cita Anthropic, OpenAI e Z.AI. Não encontramos entrada para Gemini, Cursor, Seedance ou Telegram, mencionados em outras páginas do Valo.',
-          'O FAQ diz que relatórios de erro são enviados criptografados pelo Valo Mail depois que você os revisa. Não encontramos descrição desse recurso na política de privacidade.',
-          'O FAQ direciona perguntas ao YouTube, enquanto a política de privacidade indica o Discord para pedidos sobre privacidade.',
+          'Ela cita como serviços de IA Anthropic, OpenAI, Z.AI, Google, Cursor e modelos locais via Ollama. Um servidor MCP que você conectar ou permitir recebe o que seu assistente enviar a ele.',
+          'A indexação do projeto envia cada arquivo a um modelo rápido do provedor conectado, que escreve um resumo e etiquetas; o índice pronto fica no seu computador.',
+          'Se você usar esses recursos, as mensagens do Telegram passam pelos servidores do Telegram, e os pedidos de vídeo e as imagens de referência vão para o BytePlus ModelArk no caso do Seedance.',
         ],
       },
       pricing: {
@@ -1643,6 +1704,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Os dados de terceiros vêm das nossas fichas no diretório e podem mudar; confira cada projeto.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: 'A palavra do desenvolvedor',
+        content: [
+          'Ben, que desenvolve o Valo, respondeu a esta análise com duas correções: há suporte a MCP, e os modelos locais funcionam pelo Ollama. Ambas foram aplicadas, e a política de privacidade no site do Valo agora trata das duas. O comentário abaixo são palavras do próprio criador, não a avaliação independente do PromptQuorum.',
+          '“Toda ferramenta de IA que testei foi feita para programadores. O Valo é para todo o resto: uma única janela para o Claude, o Codex ou um modelo local, senhas criptografadas no seu computador, e você decide no que a IA pode mexer. Próximo passo: deixar os primeiros cinco minutos ainda mais fáceis.”',
+        ],
+        note: '— Ben, criador do Valo',
+      },
       faq: {
         id: 'faq',
         title: 'Perguntas frequentes',
@@ -1670,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito',
         content: [
           'O Valo parece valer um teste se você alterna entre vários assistentes de código e quer chats, permissões e credenciais em um só lugar. O plano grátis permite avaliar antes de pagar.',
-          'Tenha cautela se o seu motivo for privacidade: o código é fechado, os assistentes hospedados recebem seus pedidos e as páginas do fabricante não concordam sobre o estágio do suporte a modelos locais. Para um uso estritamente local, verifique primeiro esse caminho ou compare as alternativas.',
+          'Tenha cautela se o seu motivo for privacidade: o código é fechado e os assistentes hospedados recebem seus pedidos. Para um uso estritamente local, verifique no seu computador o caminho local e a indexação do projeto, ou compare as alternativas.',
         ],
       },
       sources: {
@@ -1682,8 +1752,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Recursos do Valo](https://getvalo.dev/features) — descrição dos recursos.',
           '[Preços do Valo](https://getvalo.dev/pricing) — divisão grátis/Pro, preço, teste.',
           '[FAQ do Valo](https://getvalo.dev/faq) — conexões, modelos locais, relatórios de erro.',
-          '[Política de privacidade](https://getvalo.dev/privacy) — tratamento de dados e provedores.',
+          '[Política de privacidade](https://getvalo.dev/privacy) — tratamento de dados, provedores, modelos locais e MCP.',
           '[Termos de serviço](https://getvalo.dev/terms) — licença e declaração de código fechado.',
+          '[Blog do Valo: Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — o fabricante sobre como o Valo usa o Claude Code.',
         ],
       },
       relatedReading: {
@@ -1702,15 +1773,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-ja.webp',
     title: 'Valoレビュー：Claude・Codex・ローカルAIを一つにまとめるデスクトップ作業環境',
     seoTitle: 'Valoレビュー：ClaudeとローカルAIのデスクトップ環境',
-    intro: 'Valoは、ホスト型のAIアシスタントとローカルモデルを一つの作業環境にまとめるデスクトップアプリです。このレビューでは、パソコンに残るものとプロバイダーに送られるものを分けて整理し、開発元のページ間で食い違う点も示します。',
-    metaDescription: 'ValoはClaude・Codex・ローカルモデルをまとめる非公開ソースのデスクトップアプリです。ハイブリッド構成、無料版とPro版、未解決の点を整理します。実機テストは未実施。',
-    twitterDescription: 'Valoレビュー：ホスト型アシスタントとローカルモデルをまとめるデスクトップ環境。何がローカルに残り、何が送られ、何が不明かを整理します。',
+    intro: 'Valoは、ホスト型のAIアシスタントとローカルモデルを一つの作業環境にまとめるデスクトップアプリです。このレビューでは、パソコンに残るものとプロバイダーに送られるものを分けて整理し、開発者からの2点の訂正とコメントも掲載します。',
+    metaDescription: 'ValoはClaude・Codex・ローカルモデルをまとめる非公開ソースのデスクトップアプリです。ハイブリッド構成、無料版とPro版、開発者のコメントを紹介。実機テストは未実施。',
+    twitterDescription: 'Valoレビュー：ホスト型アシスタントとローカルモデルをまとめるデスクトップ環境。何がローカルに残り、何が送られ、開発者が何と述べているかを整理します。',
     audience: 'コードやプロジェクト作業で複数のAIアシスタントを使い、一つのデスクトップアプリにまとめたい人。',
     readTime: '6分で読める',
     educationalLevel: 'Beginner',
@@ -1734,10 +1805,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '一部だけです。ローカルモデルでも使える設計ですが、主な用途はホスト型アシスタントなので、各チャットがどれを使うか確認してください。',
         bullets: [
           '機密性の高い作業では、入力前に各チャットのプロバイダーを確認しましょう。',
-          'ローカルモデルだけを使いたい場合は、まず手元のバージョンでOllama対応を確認してください。',
+          '回答を手元の端末で生成したい場合はローカルモデルを選びます。開発元によると、別途インストールするOllama経由で動きます。',
           'オープンソースを重視するなら、下の代替アプリを選んでください。',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -1762,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: '送信データと未解決の点',
+        label: '端末の外に出るデータ',
         anchor: 'data',
       },
       {
@@ -1772,6 +1843,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: '代替アプリ',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: '開発者より',
+        anchor: 'from-the-maker',
       },
       {
         label: 'FAQ',
@@ -1807,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '料金体系：無料プランと任意のProサブスクリプション。',
-          'ローカル利用：開発元が挙げるのはOllamaです。確認したページに他のローカル実行環境の記載はありません。',
+          'ローカル利用：プライバシーポリシーによると、別の無料プログラムであるOllamaを使います。',
           'アカウント：ホスト型アシスタントには自分の契約かAPIクレジットが必要です。',
           '開発元：サイトのフッターは英国で登記されたCharm Works Ltdを記載しています。',
           'ソースコード：利用規約によると非公開です。',
@@ -1869,7 +1944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'ローカルLLM',
-            Valo: '開発元によるとOllamaで対応（下記参照）',
+            Valo: '開発元によるとOllamaで対応',
           },
           {
             '項目': 'コード編集とターミナル',
@@ -1877,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'MCP対応',
-            Valo: '記載なし',
+            Valo: '開発元によると対応。プロジェクトが指定するサーバーは承認が必要',
           },
           {
             '項目': '必要RAM／VRAM',
@@ -1893,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'Valoとは',
         content: [
-          '**Valoは独自モデルではなく、すでに使っているアシスタントの操作画面です。** 利用規約によると、対応するAIエンジンにコマンドラインツール経由で接続します。開発元はClaude、Codex、Gemini、Cursor、GLM、ローカルモデルを挙げ、チャットごとに選べるとしています。',
+          '**Valoは独自モデルではなく、すでに使っているアシスタントの操作画面です。** 利用規約によると、対応するAIエンジンにコマンドラインツール経由で接続します。開発元はClaude、Codex、Gemini、Cursor、GLM、ローカルモデルを挙げ、チャットごとに選べるとしています。Claudeについて開発者は、ValoはAnthropic公式のClaude Codeをあなた自身のアカウントとプランで、同じルールのもとで実行すると述べています。[Valoのブログ記事](https://getvalo.dev/blog/same-engine-our-tuning)によると、Valoはリクエストが端末を出る前に、Claudeが読む指示やツールの説明も書き換えます。',
           '開発元が説明する主な機能は次のとおりです。',
         ],
         items: [
@@ -1910,20 +1985,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ローカルとクラウド：どこで何が動くか',
         content: [
           '**開発元の説明では保存はローカルですが、AIの回答がローカルになるのはチャットがローカルモデルで動く場合だけです。** 利用規約は、プロジェクトのデータ、会話、ファイルは端末に残り、Valoのサーバーにはアップロードされないとしています。Claude、Codex、GLMなどホスト型アシスタントへの入力は、各プロバイダーがその規約のもとで処理します。',
-          '**ローカルモデルについてはページ間で説明が異なります。** 料金ページとFAQは、ローカルモデルはOllamaを通じて端末上で動くとしています。一方、2026年11月25日付のプライバシーポリシーは「when local-model support is enabled」（ローカルモデル対応が有効になった場合）と書き、この対応は開発中だと述べています。このレビューではバージョン1.4.2を実行していないため、頼る前にOllamaが手元で動くか確認してください。',
+          '**開発元によると、ローカルモデルはOllamaを通じて動きます。** 現在のプライバシーポリシーは、ローカルモデルを選ぶと、リクエストはAIプロバイダーではなく自分の端末上のOllamaに送られるとしています。このレビューではバージョン1.4.2を実行していないため、頼る前にOllamaが手元で動くか確認してください。',
         ],
       },
       dataSent: {
         id: 'data',
-        title: '端末の外に出るデータと未解決の点',
+        title: '端末の外に出るデータ',
         content: [
           '**アプリから開発元への通信としてプライバシーポリシーが挙げるのは、起動時の通知、更新確認、ライセンス確認です。** ポリシーによると、起動時の通知にはアプリのバージョン、OS、CPUの種類、ランダムなインストールID、到達した設定ステップ、設定経路が含まれます。Proの有効化では、メールアドレス、ライセンスキー、端末識別子も扱われます。アプリ内の継続的な利用分析はないとしています。FAQによると、ClaudeのコマンドラインツールはAnthropic独自のテレメトリーも送信し、CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1の設定で無効にできます。サイトの広告Cookieはデスクトップアプリとは別に説明されています。',
-          'これらは開発元の説明で、このレビューでは通信内容を調べていません。確認したい点は次のとおりです。',
+          'これらは開発元の説明で、このレビューでは通信内容を調べていません。現在のプライバシーポリシーは、次のデータの流れも説明しています。',
         ],
         items: [
-          'プライバシーポリシーのAIプロバイダー一覧はAnthropic、OpenAI、Z.AIを挙げています。Valoの他のページに登場するGemini、Cursor、Seedance、Telegramの項目は見つかりませんでした。',
-          'FAQによると、バグ報告は内容を確認した後、Valo Mailで暗号化して送られます。この機能の説明はプライバシーポリシーに見つかりませんでした。',
-          'FAQは質問先をYouTubeとし、プライバシーポリシーはプライバシー関連の窓口をDiscordとしています。',
+          'AIサービスとして、Anthropic、OpenAI、Z.AI、Google、Cursor、Ollama経由のローカルモデルを挙げています。接続または許可したMCPサーバーは、アシスタントが送る内容を受け取ります。',
+          'プロジェクトの索引作成では、各ファイルが接続中のプロバイダーの高速モデルに送られ、要約とタグが作られます。完成した索引は端末に保存されます。',
+          '該当機能を使う場合、TelegramのメッセージはTelegramのサーバーを経由し、動画の指示文と参照画像はSeedance用にBytePlus ModelArkへ送られます。',
         ],
       },
       pricing: {
@@ -1981,6 +2056,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '他アプリの情報は当サイトのディレクトリ掲載内容に基づき、変わることがあります。各プロジェクトで確認してください。',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: '開発者より',
+        content: [
+          'Valoの開発者Ben氏は、このレビューに2点の訂正を寄せました。MCPに対応していること、ローカルモデルがOllama経由で動くことです。どちらも反映済みで、Valoサイトのプライバシーポリシーも現在は両方を扱っています。以下のコメントは開発者自身の言葉（英語からの翻訳）であり、PromptQuorumの独立した評価ではありません。',
+          '「私が試したAIツールはどれもプログラマー向けに作られていました。Valoはそれ以外のすべての人のためのものです。Claude、Codex、ローカルモデルを一つの画面で使え、パスワードは端末内で暗号化され、AIが何に触れてよいかはあなたが決めます。次の目標は、最初の5分間をさらに簡単にすることです。」',
+        ],
+        note: '— Valo開発者 Ben',
+      },
       faq: {
         id: 'faq',
         title: 'よくある質問',
@@ -2008,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '結論',
         content: [
           '複数のコーディングアシスタントを行き来し、チャット・権限・認証情報を一か所にまとめたいなら、Valoは試す価値がありそうです。支払う前に無料プランで判断できます。',
-          'プライバシー目的の場合は注意してください。ソースは非公開で、ホスト型アシスタントには入力内容が届き、ローカルモデル対応の完成度についてページ間の説明が一致しません。完全にローカルな構成が必要なら、先にその経路を確認するか、代替アプリと比べてください。',
+          'プライバシー目的の場合は注意してください。ソースは非公開で、ホスト型アシスタントには入力内容が届きます。完全にローカルな構成が必要なら、ローカル経路とプロジェクトの索引作成を手元の端末で確認するか、代替アプリと比べてください。',
         ],
       },
       sources: {
@@ -2020,8 +2104,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[機能ページ](https://getvalo.dev/features) — 機能の説明。',
           '[料金ページ](https://getvalo.dev/pricing) — 無料とProの区分、料金、試用。',
           '[FAQ](https://getvalo.dev/faq) — 接続先、ローカルモデル、バグ報告。',
-          '[プライバシーポリシー](https://getvalo.dev/privacy) — データの扱いとプロバイダー。',
+          '[プライバシーポリシー](https://getvalo.dev/privacy) — データの扱い、プロバイダー、ローカルモデル、MCP。',
           '[利用規約](https://getvalo.dev/terms) — ライセンスと非公開ソースの記載。',
+          '[Valoブログ：Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — ValoのClaude Codeの使い方についての開発元の説明。',
         ],
       },
       relatedReading: {
@@ -2040,15 +2125,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-zh.webp',
     title: 'Valo评测：把Claude、Codex和本地AI放进同一个桌面工作台',
     seoTitle: 'Valo评测：整合Claude与本地AI的桌面工作台应用',
-    intro: 'Valo是一款桌面应用，把云端AI助手和本地模型放进同一个工作台。本评测分清哪些内容留在你的电脑上、哪些会发给服务商，并指出开发者各页面说法不一致的地方。',
-    metaDescription: 'Valo评测：闭源桌面工作台，整合Claude、Codex与本地模型。采用混合模式，提供免费版和Pro版。本文说明数据去向、价格和待确认的问题，未做实机测试。',
-    twitterDescription: 'Valo评测：整合云端助手与本地模型的桌面工作台。哪些留在本地、哪些发给服务商、哪些还不清楚。',
+    intro: 'Valo是一款桌面应用，把云端AI助手和本地模型放进同一个工作台。本评测分清哪些内容留在你的电脑上、哪些会发给服务商，并收录开发者的两处更正和一段评论。',
+    metaDescription: 'Valo评测：闭源桌面工作台，整合Claude、Codex与本地模型。采用混合模式，提供免费版和Pro版。本文说明数据去向、价格并附开发者评论，未做实机测试。',
+    twitterDescription: 'Valo评测：整合云端助手与本地模型的桌面工作台。哪些留在本地、哪些发给服务商、开发者怎么说。',
     audience: '在编程或项目工作中使用多个AI助手、希望集中到一个桌面应用里的用户。',
     readTime: '阅读约6分钟',
     educationalLevel: 'Beginner',
@@ -2072,10 +2157,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '只能算一部分。它可以配合本地模型使用，但主要用途是云端助手，请确认每个聊天用的是哪一个。',
         bullets: [
           '处理敏感内容时，输入前先确认该聊天的服务商。',
-          '如果只想用本地模型，先在你安装的版本上验证Ollama支持。',
+          '若希望回答在本机生成，请选择本地模型；开发者称它通过需单独安装的Ollama运行。',
           '如果你看重开源，请选择下文的替代方案。',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -2100,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: '数据去向与待确认问题',
+        label: '哪些数据会离开电脑',
         anchor: 'data',
       },
       {
@@ -2110,6 +2195,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: '替代方案',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: '来自开发者',
+        anchor: 'from-the-maker',
       },
       {
         label: '常见问题',
@@ -2145,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '收费方式：有免费方案，另有可选的Pro订阅。',
-          '本地途径：开发者提到的是Ollama，所查页面未列出其他本地运行环境。',
+          '本地途径：据隐私政策，使用独立的免费程序Ollama。',
           '账户要求：使用云端助手需要你自己的订阅或API额度。',
           '开发者：网站页脚标明在英国注册的Charm Works Ltd。',
           '源代码：服务条款称不开源。',
@@ -2207,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '项目': '本地LLM',
-            Valo: '开发者称通过Ollama支持，见下文',
+            Valo: '开发者称通过Ollama支持',
           },
           {
             '项目': '代码编辑与终端',
@@ -2215,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '项目': 'MCP支持',
-            Valo: '未说明',
+            Valo: '开发者称支持；项目声明的服务器需经你批准',
           },
           {
             '项目': '内存／显存要求',
@@ -2231,7 +2320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'Valo是什么',
         content: [
-          '**它是你现有助手的操作界面，本身并不是模型。** 服务条款称它通过命令行工具连接受支持的AI引擎。开发者列出Claude、Codex、Gemini、Cursor、GLM和本地模型，可按聊天选择。',
+          '**它是你现有助手的操作界面，本身并不是模型。** 服务条款称它通过命令行工具连接受支持的AI引擎。开发者列出Claude、Codex、Gemini、Cursor、GLM和本地模型，可按聊天选择。关于Claude，开发者称Valo在你自己的账户和订阅下运行Anthropic官方的Claude Code，适用相同规则。[Valo的博客文章](https://getvalo.dev/blog/same-engine-our-tuning)还说明，请求离开电脑之前，Valo会改写Claude读到的指令和工具说明。',
           '开发者介绍的主要功能包括：',
         ],
         items: [
@@ -2248,20 +2337,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '本地与云端：哪些在哪里运行',
         content: [
           '**按开发者的说法，存储在本地；只有当聊天使用本地模型时，AI回答才在本地生成。** 服务条款称项目数据、对话和文件留在你的电脑上，不会上传到Valo的服务器。发给Claude、Codex、GLM或其他云端助手的内容，由相应服务商按其条款处理。',
-          '**关于本地模型，各页面说法不一。** 价格页和常见问题称本地模型通过Ollama在你的电脑上运行。2026年11月25日的隐私政策则写着“when local-model support is enabled”（当本地模型支持启用时），并称该功能仍在积极开发中。本评测没有运行1.4.2版本，依赖该功能前请先确认Ollama在你的电脑上可用。',
+          '**开发者称本地模型通过Ollama运行。** 现行隐私政策称，选择本地模型后，请求发往你本机上的Ollama，而不是AI服务商。本评测没有运行1.4.2版本，依赖该功能前请先确认Ollama在你的电脑上可用。',
         ],
       },
       dataSent: {
         id: 'data',
-        title: '哪些数据会离开电脑，以及待确认问题',
+        title: '哪些数据会离开电脑',
         content: [
           '**隐私政策列出的应用发往开发者的自身流量是启动上报、更新检查和许可证校验。** 政策称启动上报包含应用版本、系统平台、处理器架构、随机安装ID、已到达的最远设置步骤和设置途径。激活Pro还涉及邮箱、许可证密钥和设备标识。政策称应用内没有持续的使用分析。常见问题称Claude命令行工具还会发送Anthropic自己的遥测数据，可通过设置CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1关闭。网站广告Cookie与桌面应用分开说明。',
-          '以上均为开发者的说法，本评测未检查网络流量。建议核实以下几点：',
+          '以上均为开发者的说法，本评测未检查网络流量。现行隐私政策还说明了以下数据流向：',
         ],
         items: [
-          '隐私政策的AI服务商清单列出了Anthropic、OpenAI和Z.AI。Valo其他页面提到的Gemini、Cursor、Seedance和Telegram，我们在其中未找到对应条目。',
-          '常见问题称错误报告在你审阅后通过Valo Mail加密发送。我们在隐私政策中未找到对该功能的说明。',
-          '常见问题让用户到YouTube提问，隐私政策则指定通过Discord处理隐私请求。',
+          '政策列出的AI服务包括Anthropic、OpenAI、Z.AI、Google、Cursor，以及通过Ollama运行的本地模型。你连接或批准的MCP服务器会收到助手发给它的内容。',
+          '项目索引会把每个文件发送给你已连接服务商的快速模型，由其生成摘要和标签；完成的索引保存在你的电脑上。',
+          '如使用相应功能，Telegram消息会经过Telegram的服务器，视频提示词和参考图片会发送到BytePlus ModelArk供Seedance使用。',
         ],
       },
       pricing: {
@@ -2319,6 +2408,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '其他应用的信息来自本站目录条目，可能变化，请以各项目为准。',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: '来自开发者',
+        content: [
+          'Valo的开发者Ben就本评测提出两处更正：支持MCP，本地模型通过Ollama运行。两处均已采纳，Valo网站上的隐私政策目前也涵盖了这两点。以下评论是开发者本人的话（译自英文），并非PromptQuorum的独立评价。',
+          '“我试过的每一款AI工具都是为程序员打造的。Valo面向其他所有人：Claude、Codex或本地模型集中在一个窗口里，密码在你的电脑上加密保存，AI能碰什么由你决定。下一步：让最初的五分钟更轻松。”',
+        ],
+        note: '— Valo开发者 Ben',
+      },
       faq: {
         id: 'faq',
         title: '常见问题',
@@ -2346,7 +2444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论',
         content: [
           '如果你经常在多个编程助手之间切换，又希望把聊天、权限和凭据集中管理，Valo看起来值得一试。付费前可先用免费版判断。',
-          '如果你是出于隐私考虑，请谨慎：应用闭源，云端助手会收到你的输入，而开发者各页面对本地模型支持的成熟度说法不一。如需完全本地的方案，请先验证该途径，或比较替代方案。',
+          '如果你是出于隐私考虑，请谨慎：应用闭源，云端助手会收到你的输入。如需完全本地的方案，请先在自己的电脑上核实本地途径和项目索引，或比较替代方案。',
         ],
       },
       sources: {
@@ -2358,8 +2456,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[功能页](https://getvalo.dev/features) — 功能说明。',
           '[价格页](https://getvalo.dev/pricing) — 免费版与Pro划分、价格、试用。',
           '[常见问题页](https://getvalo.dev/faq) — 连接对象、本地模型、错误报告。',
-          '[隐私政策](https://getvalo.dev/privacy) — 数据处理与服务商。',
+          '[隐私政策](https://getvalo.dev/privacy) — 数据处理、服务商、本地模型与MCP。',
           '[服务条款](https://getvalo.dev/terms) — 许可和闭源声明。',
+          '[Valo博客：Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — 开发者介绍Valo如何使用Claude Code。',
         ],
       },
       relatedReading: {
@@ -2378,15 +2477,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-ar.webp',
     title: 'مراجعة Valo: مساحة عمل مكتبية واحدة لـ Claude وCodex والذكاء الاصطناعي المحلي',
     seoTitle: 'مراجعة Valo: مساحة عمل لـ Claude والنماذج المحلية',
-    intro: 'Valo تطبيق مكتبي يجمع المساعدين المستضافين والنماذج المحلية في مساحة عمل واحدة. تفصل هذه المراجعة بين ما يبقى على حاسوبك وما يصل إلى مزوّد خارجي، وتشير إلى المواضع التي لا تتطابق فيها صفحات المطوّر.',
-    metaDescription: 'مراجعة Valo: مساحة عمل مكتبية مغلقة المصدر لـ Claude وCodex والنماذج المحلية. عمل هجين وخطتان مجانية وPro وأسئلة مفتوحة. لم نختبر التطبيق عمليًا.',
-    twitterDescription: 'مراجعة Valo: مساحة عمل مكتبية للمساعدين المستضافين والنماذج المحلية. ما يبقى محليًا وما يُرسل إلى المزوّد وما يظل غير واضح.',
+    intro: 'Valo تطبيق مكتبي يجمع المساعدين المستضافين والنماذج المحلية في مساحة عمل واحدة. تفصل هذه المراجعة بين ما يبقى على حاسوبك وما يصل إلى مزوّد خارجي، وتتضمن تصحيحين وتعليقًا من مطوّره.',
+    metaDescription: 'مراجعة Valo: مساحة عمل مكتبية مغلقة المصدر لـ Claude وCodex والنماذج المحلية. عمل هجين وخطتان مجانية وPro وتعليق المطوّر. لم نختبر التطبيق عمليًا.',
+    twitterDescription: 'مراجعة Valo: مساحة عمل مكتبية للمساعدين المستضافين والنماذج المحلية. ما يبقى محليًا وما يُرسل إلى المزوّد وما يقوله المطوّر.',
     audience: 'من يستخدمون عدة مساعدين بالذكاء الاصطناعي للبرمجة أو المشاريع ويريدون جمعهم في تطبيق مكتبي واحد.',
     readTime: '6 دقائق للقراءة',
     educationalLevel: 'Beginner',
@@ -2410,10 +2509,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'جزئيًا فقط. يمكن استخدامه مع نماذج محلية، لكن استخدامه الأساسي هو المساعدون المستضافون، فتحقّق مما تستخدمه كل محادثة.',
         bullets: [
           'في الأعمال الحساسة، تحقّق من مزوّد كل محادثة قبل الكتابة.',
-          'إذا أردت نماذج محلية فقط، فتأكد أولًا من دعم Ollama في إصدارك.',
+          'لتُنتَج إجابة المحادثة على حاسوبك، اختر نموذجًا محليًا؛ ويقول المطوّر إنه يعمل عبر Ollama الذي تثبّته بشكل منفصل.',
           'إذا أردت برنامجًا مفتوح المصدر، فاختر أحد البدائل أدناه.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -2438,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: 'البيانات والأسئلة المفتوحة',
+        label: 'ما يغادر حاسوبك',
         anchor: 'data',
       },
       {
@@ -2448,6 +2547,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: 'البدائل',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: 'من مطوّر التطبيق',
+        anchor: 'from-the-maker',
       },
       {
         label: 'الأسئلة الشائعة',
@@ -2483,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'نموذج التسعير: خطة مجانية واشتراك Pro اختياري.',
-          'المسار المحلي: يذكر المطوّر Ollama، ولا تسمّي الصفحات التي راجعناها محرّكًا محليًا آخر.',
+          'المسار المحلي: Ollama، وهو برنامج مجاني منفصل وفق سياسة الخصوصية.',
           'الحسابات: يحتاج المساعدون المستضافون إلى خطتك الخاصة أو رصيد API.',
           'المطوّر: يذكر تذييل الموقع شركة Charm Works Ltd المسجّلة في المملكة المتحدة.',
           'الشيفرة المصدرية: مغلقة وفق شروط الخدمة.',
@@ -2545,7 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخاصية': 'النماذج المحلية',
-            Valo: 'نعم عبر Ollama حسب المطوّر، انظر أدناه',
+            Valo: 'نعم عبر Ollama حسب المطوّر',
           },
           {
             'الخاصية': 'تحرير الشيفرة والطرفية',
@@ -2553,7 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخاصية': 'دعم MCP',
-            Valo: 'غير مذكور',
+            Valo: 'نعم حسب المطوّر، والخوادم التي يعلنها المشروع تتطلب موافقتك',
           },
           {
             'الخاصية': 'متطلبات RAM / VRAM',
@@ -2569,7 +2672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'ما هو Valo',
         content: [
-          '**هو واجهة لمساعدين تستخدمهم بالفعل، وليس نموذجًا بحد ذاته.** تقول شروط الخدمة إنه يتصل بمحرّكات الذكاء الاصطناعي المدعومة عبر أدوات سطر الأوامر الخاصة بها. يذكر المطوّر Claude وCodex وGemini وCursor وGLM والنماذج المحلية، مع الاختيار لكل محادثة.',
+          '**هو واجهة لمساعدين تستخدمهم بالفعل، وليس نموذجًا بحد ذاته.** تقول شروط الخدمة إنه يتصل بمحرّكات الذكاء الاصطناعي المدعومة عبر أدوات سطر الأوامر الخاصة بها. يذكر المطوّر Claude وCodex وGemini وCursor وGLM والنماذج المحلية، مع الاختيار لكل محادثة. وبشأن Claude، يقول المطوّر إن Valo يشغّل Claude Code الرسمي من Anthropic على حسابك وخطتك أنت، وفق القواعد نفسها. وتذكر [تدوينة Valo](https://getvalo.dev/blog/same-engine-our-tuning) أيضًا أن Valo يعيد صياغة التعليمات وأوصاف الأدوات التي يقرؤها Claude قبل أن يغادر الطلب حاسوبك.',
           'من الميزات التي يصفها المطوّر:',
         ],
         items: [
@@ -2586,20 +2689,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'محلي أم سحابي: ماذا يعمل وأين',
         content: [
           '**التخزين محلي حسب المطوّر، أما إجابة الذكاء الاصطناعي فلا تكون محلية إلا إذا عملت المحادثة بنموذج محلي.** تنص الشروط على أن بيانات المشاريع والمحادثات والملفات تبقى على جهازك ولا تُرفع إلى خوادم Valo. أما ما تكتبه إلى Claude أو Codex أو GLM أو أي مساعد مستضاف آخر فيعالجه ذلك المزوّد وفق شروطه.',
-          '**تختلف الصفحات بشأن النماذج المحلية.** تقول صفحة الأسعار والأسئلة الشائعة إن النماذج المحلية تعمل عبر Ollama على حاسوبك. أما سياسة الخصوصية المؤرخة في 25 نوفمبر 2026 فتقول "when local-model support is enabled" (عند تفعيل دعم النماذج المحلية) وتضيف أن هذا الدعم قيد التطوير النشط. لم نشغّل الإصدار 1.4.2 في هذه المراجعة، فتأكد من أن Ollama يعمل لديك قبل الاعتماد عليه.',
+          '**يقول المطوّر إن النماذج المحلية تعمل عبر Ollama.** تنص سياسة الخصوصية الحالية على أنه عند اختيار نموذج محلي تذهب الطلبات إلى Ollama على جهازك أنت، لا إلى مزوّد ذكاء اصطناعي. لم نشغّل الإصدار 1.4.2 في هذه المراجعة، فتأكد من أن Ollama يعمل لديك قبل الاعتماد عليه.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: 'ما يغادر حاسوبك والأسئلة المفتوحة',
+        title: 'ما يغادر حاسوبك',
         content: [
           '**تذكر سياسة الخصوصية أن اتصالات التطبيق الخاصة بالمطوّر هي إشعار عند التشغيل وفحص التحديثات والتحقق من الترخيص.** ووفق السياسة يتضمن الإشعار إصدار التطبيق والمنصة ومعمارية المعالج ومعرّف تثبيت عشوائيًا وأبعد خطوة إعداد بلغتَها ومسار الإعداد. ويشمل تفعيل Pro أيضًا بريدك الإلكتروني ومفتاح الترخيص ومعرّف الجهاز. وتقول السياسة إنه لا توجد تحليلات استخدام مستمرة داخل التطبيق. وتقول الأسئلة الشائعة إن أداة Claude لسطر الأوامر ترسل كذلك بيانات قياس خاصة بشركة Anthropic، ويمكن إيقافها بالإعداد CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1. وتوصف ملفات تعريف الارتباط الإعلانية للموقع بمعزل عن التطبيق المكتبي.',
-          'هذه تصريحات المطوّر، ولم نفحص حركة الشبكة في هذه المراجعة. نقاط ينبغي التحقق منها:',
+          'هذه تصريحات المطوّر، ولم نفحص حركة الشبكة في هذه المراجعة. وتصف سياسة الخصوصية الحالية أيضًا مسارات البيانات التالية:',
         ],
         items: [
-          'تسمّي قائمة مزوّدي الذكاء الاصطناعي في سياسة الخصوصية Anthropic وOpenAI وZ.AI. ولم نجد فيها بندًا عن Gemini أو Cursor أو Seedance أو Telegram المذكورة في صفحات أخرى من Valo.',
-          'تقول الأسئلة الشائعة إن تقارير الأخطاء تُرسل مشفّرة عبر Valo Mail بعد أن تراجعها. ولم نجد وصفًا لهذه الميزة في سياسة الخصوصية.',
-          'توجّه الأسئلة الشائعة الاستفسارات إلى YouTube، بينما تحدد سياسة الخصوصية Discord لطلبات الخصوصية.',
+          'تذكر ضمن خدمات الذكاء الاصطناعي Anthropic وOpenAI وZ.AI وGoogle وCursor والنماذج المحلية عبر Ollama. ويتلقى خادم MCP الذي تربطه أو تسمح به ما يرسله إليه مساعدك.',
+          'ترسل فهرسة المشروع كل ملف إلى نموذج سريع لدى المزوّد المتصل ليكتب ملخصًا ووسومًا، ويُحفظ الفهرس النهائي على حاسوبك.',
+          'إذا استخدمت هذه الميزات، تمر رسائل Telegram عبر خوادم Telegram، وتُرسل أوامر الفيديو والصور المرجعية إلى BytePlus ModelArk من أجل Seedance.',
         ],
       },
       pricing: {
@@ -2657,6 +2760,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'معلومات التطبيقات الأخرى مأخوذة من مداخل دليلنا وقد تتغير، فتحقّق من كل مشروع.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: 'من مطوّر التطبيق',
+        content: [
+          'ردّ Ben، مطوّر Valo، على هذه المراجعة بتصحيحين: بروتوكول MCP مدعوم، والنماذج المحلية تعمل عبر Ollama. وقد طُبّق التصحيحان، وباتت سياسة الخصوصية في موقع Valo تغطي الأمرين. التعليق التالي هو كلام المطوّر نفسه (مترجم عن الإنجليزية)، وليس تقييم PromptQuorum المستقل.',
+          '«كل أداة ذكاء اصطناعي جرّبتها كانت مصممة للمبرمجين. أما Valo فهو لكل من سواهم: نافذة واحدة لـ Claude أو Codex أو نموذج محلي، وكلمات مرور مشفّرة على حاسوبك، وأنت من يقرر ما يمكن للذكاء الاصطناعي أن يمسّه. الخطوة التالية: جعل الدقائق الخمس الأولى أسهل.»',
+        ],
+        note: '— Ben، مطوّر Valo',
+      },
       faq: {
         id: 'faq',
         title: 'الأسئلة الشائعة',
@@ -2684,7 +2796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة',
         content: [
           'يبدو Valo جديرًا بالتجربة إذا كنت تتنقل بين عدة مساعدين للبرمجة وتريد المحادثات والأذونات وبيانات الاعتماد في مكان واحد. وتتيح لك الخطة المجانية الحكم قبل الدفع.',
-          'توخَّ الحذر إذا كانت الخصوصية دافعك: الشيفرة مغلقة، والمساعدون المستضافون يتلقون ما تكتبه، وصفحات المطوّر لا تتفق على مدى جاهزية دعم النماذج المحلية. وإذا أردت إعدادًا محليًا خالصًا فتحقّق من هذا المسار أولًا أو قارن البدائل.',
+          'توخَّ الحذر إذا كانت الخصوصية دافعك: الشيفرة مغلقة، والمساعدون المستضافون يتلقون ما تكتبه. وإذا أردت إعدادًا محليًا خالصًا فتحقّق على حاسوبك من المسار المحلي ومن فهرسة المشروع، أو قارن البدائل.',
         ],
       },
       sources: {
@@ -2696,8 +2808,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[صفحة الميزات](https://getvalo.dev/features) — وصف الميزات.',
           '[صفحة الأسعار](https://getvalo.dev/pricing) — توزيع المجاني وPro والسعر والتجربة.',
           '[الأسئلة الشائعة](https://getvalo.dev/faq) — الاتصالات والنماذج المحلية وتقارير الأخطاء.',
-          '[سياسة الخصوصية](https://getvalo.dev/privacy) — معالجة البيانات والمزوّدون.',
+          '[سياسة الخصوصية](https://getvalo.dev/privacy) — معالجة البيانات والمزوّدون والنماذج المحلية وMCP.',
           '[شروط الخدمة](https://getvalo.dev/terms) — الترخيص وبيان المصدر المغلق.',
+          '[مدونة Valo: Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — المطوّر يشرح كيف يستخدم Valo أداة Claude Code.',
         ],
       },
       relatedReading: {
@@ -2716,15 +2829,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-28',
+    dateModified: '2026-11-29',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-ko.webp',
     title: 'Valo 리뷰: Claude, Codex, 로컬 AI를 한곳에 모은 데스크톱 작업 공간',
     seoTitle: 'Valo 리뷰: Claude와 로컬 AI 데스크톱 작업 공간',
-    intro: 'Valo는 호스팅 AI 어시스턴트와 로컬 모델을 하나의 작업 공간에 모은 데스크톱 앱입니다. 이 리뷰는 컴퓨터에 남는 것과 제공업체로 전송되는 것을 구분하고, 개발사 페이지끼리 설명이 어긋나는 부분을 짚습니다.',
-    metaDescription: 'Valo 리뷰: Claude, Codex, 로컬 모델을 묶는 비공개 소스 데스크톱 작업 공간입니다. 하이브리드 구조, 무료와 Pro, 확인할 점을 정리했습니다. 직접 테스트하지 않았습니다.',
-    twitterDescription: 'Valo 리뷰: 호스팅 어시스턴트와 로컬 모델용 데스크톱 작업 공간. 로컬에 남는 것, 전송되는 것, 불분명한 점을 정리합니다.',
+    intro: 'Valo는 호스팅 AI 어시스턴트와 로컬 모델을 하나의 작업 공간에 모은 데스크톱 앱입니다. 이 리뷰는 컴퓨터에 남는 것과 제공업체로 전송되는 것을 구분하며, 개발자가 보낸 정정 두 가지와 코멘트도 싣습니다.',
+    metaDescription: 'Valo 리뷰: Claude, Codex, 로컬 모델을 묶는 비공개 소스 데스크톱 작업 공간입니다. 하이브리드 구조, 무료와 Pro, 개발자 코멘트를 정리했습니다. 직접 테스트하지 않았습니다.',
+    twitterDescription: 'Valo 리뷰: 호스팅 어시스턴트와 로컬 모델용 데스크톱 작업 공간. 로컬에 남는 것, 전송되는 것, 개발자의 설명을 정리합니다.',
     audience: '코드나 프로젝트 작업에 여러 AI 어시스턴트를 쓰며 하나의 데스크톱 앱으로 모으려는 사용자.',
     readTime: '6분 읽기',
     educationalLevel: 'Beginner',
@@ -2748,10 +2861,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '일부만 그렇습니다. 로컬 모델로도 쓸 수 있지만 주 용도는 호스팅 어시스턴트이므로, 각 채팅이 무엇을 사용하는지 확인하십시오.',
         bullets: [
           '민감한 작업은 입력하기 전에 채팅별 제공업체를 확인하십시오.',
-          '로컬 모델만 원한다면 설치한 버전에서 Ollama 지원부터 확인하십시오.',
+          '답변을 내 컴퓨터에서 생성하려면 로컬 모델을 선택하십시오. 개발사에 따르면 따로 설치하는 Ollama를 통해 실행됩니다.',
           '오픈 소스를 원한다면 아래 대안 중에서 고르십시오.',
         ],
-        updatedDate: '2026-11-28',
+        updatedDate: '2026-11-29',
       },
     },
     toc: [
@@ -2776,7 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: 'local-vs-cloud',
       },
       {
-        label: '전송 데이터와 남은 의문',
+        label: '컴퓨터 밖으로 나가는 데이터',
         anchor: 'data',
       },
       {
@@ -2786,6 +2899,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: '대안 앱',
         anchor: 'vs-alternatives',
+      },
+      {
+        label: '개발자의 말',
+        anchor: 'from-the-maker',
       },
       {
         label: '자주 묻는 질문',
@@ -2821,7 +2938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '요금 방식: 무료 플랜과 선택형 Pro 구독.',
-          '로컬 경로: 개발사는 Ollama를 언급합니다. 확인한 페이지에는 다른 로컬 런타임이 나오지 않습니다.',
+          '로컬 경로: 개인정보처리방침에 따르면 별도의 무료 프로그램인 Ollama를 사용합니다.',
           '계정: 호스팅 어시스턴트는 본인의 요금제나 API 크레딧이 필요합니다.',
           '개발사: 웹사이트 하단에는 영국에 등록된 Charm Works Ltd가 표기되어 있습니다.',
           '소스 코드: 이용약관에 따르면 비공개입니다.',
@@ -2883,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': '로컬 LLM',
-            Valo: '개발사에 따르면 Ollama로 지원, 아래 참고',
+            Valo: '개발사에 따르면 Ollama로 지원',
           },
           {
             '항목': '코드 편집과 터미널',
@@ -2891,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': 'MCP 지원',
-            Valo: '명시되지 않음',
+            Valo: '개발사에 따르면 지원. 프로젝트가 선언한 서버는 승인이 필요',
           },
           {
             '항목': 'RAM/VRAM 요구량',
@@ -2907,7 +3024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-valo',
         title: 'Valo란',
         content: [
-          '**Valo는 자체 모델이 아니라 이미 쓰는 어시스턴트를 위한 인터페이스입니다.** 이용약관에 따르면 지원하는 AI 엔진에 명령줄 도구를 통해 연결합니다. 개발사는 Claude, Codex, Gemini, Cursor, GLM, 로컬 모델을 언급하며 채팅별로 선택할 수 있다고 설명합니다.',
+          '**Valo는 자체 모델이 아니라 이미 쓰는 어시스턴트를 위한 인터페이스입니다.** 이용약관에 따르면 지원하는 AI 엔진에 명령줄 도구를 통해 연결합니다. 개발사는 Claude, Codex, Gemini, Cursor, GLM, 로컬 모델을 언급하며 채팅별로 선택할 수 있다고 설명합니다. Claude에 대해 개발자는 Valo가 Anthropic의 공식 Claude Code를 사용자 본인의 계정과 요금제로, 같은 규칙 아래 실행한다고 말합니다. [Valo 블로그 글](https://getvalo.dev/blog/same-engine-our-tuning)에 따르면 Valo는 요청이 컴퓨터를 떠나기 전에 Claude가 읽는 지시문과 도구 설명도 다시 씁니다.',
           '개발사가 설명하는 주요 기능은 다음과 같습니다.',
         ],
         items: [
@@ -2924,20 +3041,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '로컬과 클라우드: 어디서 무엇이 실행되나',
         content: [
           '**개발사 설명상 저장은 로컬이며, AI 답변은 채팅이 로컬 모델로 실행될 때만 로컬입니다.** 이용약관은 프로젝트 데이터, 대화, 파일이 사용자 컴퓨터에 남고 Valo 서버로 업로드되지 않는다고 밝힙니다. Claude, Codex, GLM 등 호스팅 어시스턴트에 입력한 내용은 해당 제공업체가 자체 약관에 따라 처리합니다.',
-          '**로컬 모델에 대해서는 페이지마다 설명이 다릅니다.** 가격 페이지와 FAQ는 로컬 모델이 Ollama를 통해 사용자 컴퓨터에서 실행된다고 합니다. 2026년 11월 25일자 개인정보처리방침은 "when local-model support is enabled"(로컬 모델 지원이 활성화되면)라고 쓰고, 이 지원이 개발 중이라고 덧붙입니다. 이 리뷰에서는 버전 1.4.2를 실행하지 않았으므로, 의존하기 전에 Ollama가 실제로 작동하는지 확인하십시오.',
+          '**개발사에 따르면 로컬 모델은 Ollama를 통해 실행됩니다.** 현재 개인정보처리방침은 로컬 모델을 선택하면 요청이 AI 제공업체가 아니라 사용자 컴퓨터의 Ollama로 간다고 밝힙니다. 이 리뷰에서는 버전 1.4.2를 실행하지 않았으므로, 의존하기 전에 Ollama가 실제로 작동하는지 확인하십시오.',
         ],
       },
       dataSent: {
         id: 'data',
-        title: '컴퓨터 밖으로 나가는 데이터와 남은 의문',
+        title: '컴퓨터 밖으로 나가는 데이터',
         content: [
           '**개인정보처리방침이 앱에서 개발사로 가는 자체 통신으로 드는 것은 실행 시 신호, 업데이트 확인, 라이선스 확인입니다.** 방침에 따르면 실행 신호에는 앱 버전, 플랫폼, CPU 아키텍처, 임의 설치 ID, 가장 멀리 도달한 설정 단계, 설정 경로가 담깁니다. Pro를 활성화하면 이메일 주소, 라이선스 키, 기기 식별자도 처리됩니다. 앱 안의 지속적인 사용 분석은 없다고 밝힙니다. FAQ에 따르면 Claude 명령줄 도구는 Anthropic 자체 원격 측정 데이터도 보내며, CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 설정으로 끌 수 있습니다. 웹사이트 광고 쿠키는 데스크톱 앱과 별도로 설명됩니다.',
-          '이는 개발사의 설명이며, 이 리뷰에서는 네트워크 통신을 검사하지 않았습니다. 확인할 점은 다음과 같습니다.',
+          '이는 개발사의 설명이며, 이 리뷰에서는 네트워크 통신을 검사하지 않았습니다. 현재 개인정보처리방침은 다음 데이터 흐름도 설명합니다.',
         ],
         items: [
-          '개인정보처리방침의 AI 제공업체 목록에는 Anthropic, OpenAI, Z.AI가 있습니다. 다른 Valo 페이지에 나오는 Gemini, Cursor, Seedance, Telegram 항목은 찾지 못했습니다.',
-          'FAQ는 버그 보고가 사용자의 검토 후 Valo Mail로 암호화되어 전송된다고 합니다. 개인정보처리방침에서는 이 기능에 대한 설명을 찾지 못했습니다.',
-          'FAQ는 질문 창구로 YouTube를 안내하고, 개인정보처리방침은 개인정보 요청 창구로 Discord를 안내합니다.',
+          'AI 서비스로 Anthropic, OpenAI, Z.AI, Google, Cursor, Ollama를 통한 로컬 모델을 듭니다. 사용자가 연결하거나 허용한 MCP 서버는 어시스턴트가 보내는 내용을 받습니다.',
+          '프로젝트 인덱싱은 각 파일을 연결된 제공업체의 빠른 모델로 보내 요약과 태그를 만들며, 완성된 인덱스는 컴퓨터에 저장됩니다.',
+          '해당 기능을 쓰면 Telegram 메시지는 Telegram 서버를 거치고, 동영상 프롬프트와 참조 이미지는 Seedance를 위해 BytePlus ModelArk로 전송됩니다.',
         ],
       },
       pricing: {
@@ -2995,6 +3112,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '다른 앱의 정보는 이 사이트 디렉터리 항목에 근거하며 바뀔 수 있으니 각 프로젝트에서 확인하십시오.',
       },
+      fromTheMaker: {
+        id: 'from-the-maker',
+        title: '개발자의 말',
+        content: [
+          'Valo를 만든 Ben은 이 리뷰에 두 가지 정정을 보냈습니다. MCP를 지원하며, 로컬 모델은 Ollama를 통해 작동한다는 내용입니다. 두 가지 모두 반영했고, Valo 웹사이트의 개인정보처리방침도 현재 두 항목을 다룹니다. 아래 코멘트는 개발자 본인의 말(영어에서 번역)이며, PromptQuorum의 독립적인 평가가 아닙니다.',
+          '"제가 써 본 AI 도구는 모두 프로그래머를 위해 만들어져 있었습니다. Valo는 그 밖의 모든 사람을 위한 것입니다. Claude, Codex, 로컬 모델을 한 창에서 쓰고, 비밀번호는 컴퓨터에 암호화해 보관하며, AI가 무엇을 건드릴 수 있는지는 직접 정합니다. 다음 목표는 처음 5분을 더 쉽게 만드는 것입니다."',
+        ],
+        note: '— Ben, Valo 개발자',
+      },
       faq: {
         id: 'faq',
         title: '자주 묻는 질문',
@@ -3022,7 +3148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '결론',
         content: [
           '여러 코딩 어시스턴트를 오가며 채팅, 권한, 자격 증명을 한곳에 두고 싶다면 Valo는 써 볼 만해 보입니다. 결제 전에 무료 플랜으로 판단할 수 있습니다.',
-          '개인정보 보호가 선택 이유라면 주의하십시오. 소스는 비공개이고, 호스팅 어시스턴트는 입력 내용을 받으며, 로컬 모델 지원 수준에 대한 개발사 페이지의 설명이 서로 다릅니다. 완전한 로컬 구성이 필요하다면 그 경로를 먼저 확인하거나 대안을 비교하십시오.',
+          '개인정보 보호가 선택 이유라면 주의하십시오. 소스는 비공개이고, 호스팅 어시스턴트는 입력 내용을 받습니다. 완전한 로컬 구성이 필요하다면 로컬 경로와 프로젝트 인덱싱을 내 컴퓨터에서 확인하거나 대안을 비교하십시오.',
         ],
       },
       sources: {
@@ -3034,8 +3160,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[기능 페이지](https://getvalo.dev/features) — 기능 설명.',
           '[가격 페이지](https://getvalo.dev/pricing) — 무료와 Pro 구분, 가격, 체험.',
           '[FAQ](https://getvalo.dev/faq) — 연결 대상, 로컬 모델, 버그 보고.',
-          '[개인정보처리방침](https://getvalo.dev/privacy) — 데이터 처리와 제공업체.',
+          '[개인정보처리방침](https://getvalo.dev/privacy) — 데이터 처리, 제공업체, 로컬 모델, MCP.',
           '[이용약관](https://getvalo.dev/terms) — 라이선스와 비공개 소스 명시.',
+          '[Valo 블로그: Same Engine, Our Tuning](https://getvalo.dev/blog/same-engine-our-tuning) — Valo의 Claude Code 사용 방식에 대한 개발사 설명.',
         ],
       },
       relatedReading: {
