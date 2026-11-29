@@ -30,6 +30,9 @@ const plain = [
   '/power-local-llm/runpod-review',
   '#vs-g3-plus',
   'not a url',
+  // a bare network address is a programme sign-up page, not a commission link
+  'https://runpod.partnerstack.com/',
+  'https://www.awin.com/',
 ]
 for (const u of plain) check(`plain stays plain: ${u}`, !isMonetisedUrl(u) && affiliateRelFor(u) === 'nofollow noopener noreferrer')
 

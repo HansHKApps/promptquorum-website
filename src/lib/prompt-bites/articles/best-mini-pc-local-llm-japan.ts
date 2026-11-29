@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC Local LLM Japan 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Best mini PCs for local LLMs in Japan: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~¥65,000–85,000). Plus Geekom/Acemagic and a Ryzen AI Max+ 395 step-up for 70B and light fine-tuning.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     last_full_refresh: '2026-08-26',
@@ -69,15 +69,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — Best Overall',
-            text: 'Best for: most users wanting reliable 7B inference in a compact, quiet machine. The SER7 idles under 30 dB — suitable for Japanese apartment use. Skip if: you need to run 13B+ models regularly; upgrade to the 64 GB RAM variant instead. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Check on Amazon.co.jp</a>',
+            text: 'Best for: most users wanting reliable 7B inference in a compact, quiet machine. The SER7 idles under 30 dB — suitable for Japanese apartment use. Skip if: you need to run 13B+ models regularly; upgrade to the 64 GB RAM variant instead. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Check on Amazon.co.jp</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — Power Pick',
-            text: 'Best for: power users who want the headroom to expand to 64 GB DDR5 for 13B and 30B models. The Ryzen 9 7940HS delivers ~12 tok/s on a 7B Q4 model — the fastest of the three. Skip if: budget is the primary concern; the ¥15,000 premium over the Beelink buys speed but not dramatically more at 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Check on Amazon.co.jp</a>',
+            text: 'Best for: power users who want the headroom to expand to 64 GB DDR5 for 13B and 30B models. The Ryzen 9 7940HS delivers ~12 tok/s on a 7B Q4 model — the fastest of the three. Skip if: budget is the primary concern; the ¥15,000 premium over the Beelink buys speed but not dramatically more at 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Check on Amazon.co.jp</a>',
           },
           {
             title: 'GMKtec NucBox K6 — Budget Pick',
-            text: 'Best for: budget buyers who want the same Ryzen 7 7840HS platform as the Beelink SER7 for ¥5,000 less. Skip if: you plan frequent heavy LLM sessions — the NucBox K6 runs noticeably hotter than the Beelink SER7 under sustained inference load. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Check on Amazon.co.jp</a>',
+            text: 'Best for: budget buyers who want the same Ryzen 7 7840HS platform as the Beelink SER7 for ¥5,000 less. Skip if: you plan frequent heavy LLM sessions — the NucBox K6 runs noticeably hotter than the Beelink SER7 under sustained inference load. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Check on Amazon.co.jp</a>',
           },
           {
             title: 'Skip: Any Model with 16 GB RAM',
@@ -98,7 +98,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vulkan acceleration: The AMD Radeon 780M iGPU on all three supports Vulkan. Ollama on Linux uses Vulkan to offload inference to the iGPU, increasing throughput from ~4 tok/s (CPU only) to ~10 tok/s (iGPU via Vulkan). On Windows, Ollama uses DirectML for the same iGPU — performance is similar.',
           'Decision matrix: budget buyer → GMKtec NucBox K6 (~¥65,000); most users → Beelink SER7 (~¥70,000); power users wanting 64 GB expansion → MINISFORUM UM790 Pro (~¥85,000).',
           'Where to buy in Japan: Amazon.co.jp stocks all three with Prime delivery. Yodobashi Camera (ヨドバシカメラ) online carries the Beelink SER7 and MINISFORUM UM790 Pro. Use Kakaku.com (価格.com) for real-time price comparison across Japanese retailers before ordering.',
-          '<em>Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no extra cost to you.</em>',
           'See the full hardware comparison at the parent guide: <a href="/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">Best Mini PC for Local LLM</a>. For GPU-only setups, see <a href="/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">Best Budget GPUs for Local LLM</a>.',
         ],
       },
@@ -142,7 +141,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini-PC lokale LLMs Japan 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Beste Mini-PCs für lokale LLMs in Japan: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Dazu Geekom/Acemagic und ein Ryzen AI Max+ 395 als Upgrade für 70B und leichtes Fine-Tuning.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -198,15 +197,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — Beste Gesamtwahl',
-            text: 'Empfohlen für: die meisten Nutzer, die zuverlässige 7B-Inferenz in einem kompakten, leisen Gehäuse suchen. Der SER7 läuft im Leerlauf unter 30 dB — geeignet für japanische Wohnungsnutzung. Überspringen wenn: Sie regelmäßig 13B+-Modelle benötigen; kaufen Sie dann die 64 GB RAM-Variante. <a href="[www.amazon.de/s?k=Beelink](https://www.amazon.de/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.de ansehen</a>',
+            text: 'Empfohlen für: die meisten Nutzer, die zuverlässige 7B-Inferenz in einem kompakten, leisen Gehäuse suchen. Der SER7 läuft im Leerlauf unter 30 dB — geeignet für japanische Wohnungsnutzung. Überspringen wenn: Sie regelmäßig 13B+-Modelle benötigen; kaufen Sie dann die 64 GB RAM-Variante. <a href="[www.amazon.de/s?k=Beelink](https://www.amazon.de/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Amazon.de ansehen</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — Power-Wahl',
-            text: 'Empfohlen für: Power-Nutzer, die Headroom für 64 GB DDR5-Erweiterung für 13B- und 30B-Modelle benötigen. Der Ryzen 9 7940HS liefert ~12 tok/s auf einem 7B-Q4-Modell — das schnellste der drei. Überspringen wenn: Budget die erste Priorität ist; der Aufpreis von ~€160 gegenüber dem Beelink bringt Geschwindigkeit, aber bei 7B keinen dramatischen Unterschied. <a href="[www.amazon.de/s?k=MINISFORUM](https://www.amazon.de/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.de ansehen</a>',
+            text: 'Empfohlen für: Power-Nutzer, die Headroom für 64 GB DDR5-Erweiterung für 13B- und 30B-Modelle benötigen. Der Ryzen 9 7940HS liefert ~12 tok/s auf einem 7B-Q4-Modell — das schnellste der drei. Überspringen wenn: Budget die erste Priorität ist; der Aufpreis von ~€160 gegenüber dem Beelink bringt Geschwindigkeit, aber bei 7B keinen dramatischen Unterschied. <a href="[www.amazon.de/s?k=MINISFORUM](https://www.amazon.de/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Amazon.de ansehen</a>',
           },
           {
             title: 'GMKtec NucBox K6 — Budget-Wahl',
-            text: 'Empfohlen für: Budget-Käufer, die dieselbe Ryzen-7-7840HS-Plattform wie der Beelink SER7 für ~€40 weniger möchten. Überspringen wenn: Sie häufig intensive LLM-Sitzungen planen — der NucBox K6 läuft unter Dauerlast merklich wärmer als der Beelink SER7. <a href="[www.amazon.de/s?k=GMKtec](https://www.amazon.de/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.de ansehen</a>',
+            text: 'Empfohlen für: Budget-Käufer, die dieselbe Ryzen-7-7840HS-Plattform wie der Beelink SER7 für ~€40 weniger möchten. Überspringen wenn: Sie häufig intensive LLM-Sitzungen planen — der NucBox K6 läuft unter Dauerlast merklich wärmer als der Beelink SER7. <a href="[www.amazon.de/s?k=GMKtec](https://www.amazon.de/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Amazon.de ansehen</a>',
           },
           {
             title: 'Überspringen: Modelle mit nur 16 GB RAM',
@@ -227,7 +226,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vulkan-Beschleunigung: Die AMD Radeon 780M iGPU auf allen dreien unterstützt Vulkan. Ollama unter Linux nutzt Vulkan, um Inferenz auf die iGPU auszulagern und erhöht den Durchsatz von ~4 tok/s (nur CPU) auf ~10 tok/s (iGPU via Vulkan). Unter Windows verwendet Ollama DirectML für dieselbe iGPU — Leistung ist ähnlich.',
           'Entscheidungsmatrix: Budget-Käufer → GMKtec NucBox K6 (~€540); die meisten Nutzer → Beelink SER7 (~€580); Power-Nutzer mit 64-GB-Erweiterungsbedarf → MINISFORUM UM790 Pro (~€700).',
           'Wo in Japan kaufen: Amazon.co.jp führt alle drei mit Prime-Lieferung. Yodobashi Camera (ヨドバシカメラ) online führt den Beelink SER7 und MINISFORUM UM790 Pro. Nutzen Sie Kakaku.com (価格.com) für den Echtzeit-Preisvergleich vor der Bestellung.',
-          '<em>Hinweis: Dieser Artikel enthält Affiliate-Links. Bei einem Kauf über diese Links erhalten wir eine Provision – für Sie entstehen keine zusätzlichen Kosten. (§ 6 TMG Kennzeichnungspflicht)</em>',
           'Die vollständige Hardware-Übersicht finden Sie im übergeordneten Leitfaden: <a href="/de/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">Bester Mini-PC für lokale LLMs</a>. Für GPU-Setups, siehe <a href="/de/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">Beste Budget-GPUs für lokale LLMs</a>.',
         ],
       },
@@ -271,7 +269,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC LLM local Japon 2026 : Beelink, Minisforum, GMKtec',
     metaDescription: 'Meilleurs mini PC pour LLM locaux au Japon : Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Plus Geekom/Acemagic et un Ryzen AI Max+ 395 pour le 70B et le fine-tuning léger.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -327,15 +325,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — Meilleur choix global',
-            text: 'Recommandé pour : la plupart des utilisateurs cherchant une inférence 7B fiable dans une machine compacte et silencieuse. Le SER7 tourne en dessous de 30 dB en veille — adapté aux appartements japonais. À éviter si : vous avez besoin de modèles 13B+ régulièrement ; passez plutôt au variant 64 Go de RAM. <a href="[www.amazon.fr/s?k=Beelink](https://www.amazon.fr/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Voir sur Amazon.fr</a>',
+            text: 'Recommandé pour : la plupart des utilisateurs cherchant une inférence 7B fiable dans une machine compacte et silencieuse. Le SER7 tourne en dessous de 30 dB en veille — adapté aux appartements japonais. À éviter si : vous avez besoin de modèles 13B+ régulièrement ; passez plutôt au variant 64 Go de RAM. <a href="[www.amazon.fr/s?k=Beelink](https://www.amazon.fr/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Voir sur Amazon.fr</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — Choix puissance',
-            text: 'Recommandé pour : les utilisateurs puissance qui veulent la capacité d\'extension à 64 Go DDR5 pour les modèles 13B et 30B. Le Ryzen 9 7940HS délivre ~12 tok/s sur un modèle 7B Q4 — le plus rapide des trois. À éviter si : le budget est la préoccupation principale ; la prime de ~€120 par rapport au Beelink apporte de la vitesse mais pas de différence dramatique en 7B. <a href="[www.amazon.fr/s?k=MINISFORUM](https://www.amazon.fr/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Voir sur Amazon.fr</a>',
+            text: 'Recommandé pour : les utilisateurs puissance qui veulent la capacité d\'extension à 64 Go DDR5 pour les modèles 13B et 30B. Le Ryzen 9 7940HS délivre ~12 tok/s sur un modèle 7B Q4 — le plus rapide des trois. À éviter si : le budget est la préoccupation principale ; la prime de ~€120 par rapport au Beelink apporte de la vitesse mais pas de différence dramatique en 7B. <a href="[www.amazon.fr/s?k=MINISFORUM](https://www.amazon.fr/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Voir sur Amazon.fr</a>',
           },
           {
             title: 'GMKtec NucBox K6 — Choix budget',
-            text: 'Recommandé pour : les acheteurs budget qui veulent la même plateforme Ryzen 7 7840HS que le Beelink SER7 pour ~€40 de moins. À éviter si : vous prévoyez des sessions LLM intensives fréquentes — le NucBox K6 chauffe nettement plus que le Beelink SER7 sous charge d\'inférence soutenue. <a href="[www.amazon.fr/s?k=GMKtec](https://www.amazon.fr/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Voir sur Amazon.fr</a>',
+            text: 'Recommandé pour : les acheteurs budget qui veulent la même plateforme Ryzen 7 7840HS que le Beelink SER7 pour ~€40 de moins. À éviter si : vous prévoyez des sessions LLM intensives fréquentes — le NucBox K6 chauffe nettement plus que le Beelink SER7 sous charge d\'inférence soutenue. <a href="[www.amazon.fr/s?k=GMKtec](https://www.amazon.fr/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Voir sur Amazon.fr</a>',
           },
           {
             title: 'À éviter : tout modèle avec seulement 16 Go de RAM',
@@ -356,7 +354,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Accélération Vulkan : L\'iGPU AMD Radeon 780M sur les trois supporte Vulkan. Ollama sous Linux utilise Vulkan pour décharger l\'inférence vers l\'iGPU, augmentant le débit de ~4 tok/s (CPU seul) à ~10 tok/s (iGPU via Vulkan). Sous Windows, Ollama utilise DirectML pour le même iGPU — les performances sont similaires.',
           'Matrice de décision : acheteur budget → GMKtec NucBox K6 (~€540) ; la plupart des utilisateurs → Beelink SER7 (~€580) ; utilisateurs puissance voulant 64 Go → MINISFORUM UM790 Pro (~€700).',
           'Où acheter au Japon : Amazon.co.jp stocke les trois avec livraison Prime. Yodobashi Camera (ヨドバシカメラ) en ligne propose le Beelink SER7 et le MINISFORUM UM790 Pro. Utilisez Kakaku.com (価格.com) pour comparer les prix en temps réel chez les distributeurs japonais avant de commander.',
-          '<em>Divulgation : Cet article contient des liens d\'affiliation. Nous pouvons percevoir une commission si vous achetez via ces liens, sans frais supplémentaires pour vous.</em>',
           'Voir le comparatif matériel complet dans le guide parent : <a href="/fr/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">Meilleur Mini PC pour LLM Local</a>. Pour les configurations GPU, voir <a href="/fr/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">Meilleures GPU budget pour LLM local</a>.',
         ],
       },
@@ -400,7 +397,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本ローカルLLMミニPC 2026：Beelink・Minisforum・GMKtec',
     metaDescription: '日本でローカルLLMに最適なミニPC：Beelink SER7、MINISFORUM UM790 Pro、GMKtec NucBox K6（約¥65,000〜85,000）。GeekomやAcemagic、さらに70Bや軽いファインチューニング向けにRyzen AI Max+ 395へのステップアップも。',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -456,15 +453,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — 総合最良選択',
-            text: 'おすすめ：コンパクトで静かなマシンで信頼性の高い7B推論を求めるほとんどのユーザー向け。SER7はアイドル時30 dB以下で動作 — 日本のアパートでの使用に適しています。スキップすべき場合：定期的に13B+モデルを実行する必要がある場合は、代わりに64 GB RAMバリアントにアップグレードしてください。<a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.co.jpで確認</a>',
+            text: 'おすすめ：コンパクトで静かなマシンで信頼性の高い7B推論を求めるほとんどのユーザー向け。SER7はアイドル時30 dB以下で動作 — 日本のアパートでの使用に適しています。スキップすべき場合：定期的に13B+モデルを実行する必要がある場合は、代わりに64 GB RAMバリアントにアップグレードしてください。<a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Amazon.co.jpで確認</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — パワーユーザー選択',
-            text: 'おすすめ：13Bや30Bモデル向けに64 GB DDR5への拡張ヘッドルームが必要なパワーユーザー向け。Ryzen 9 7940HSは7B Q4モデルで約12 tok/sを提供 — 3機種中最速。スキップすべき場合：予算が最優先の場合。Beelinkとの¥15,000の差額は速度をもたらしますが、7Bでは劇的な違いはありません。<a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.co.jpで確認</a>',
+            text: 'おすすめ：13Bや30Bモデル向けに64 GB DDR5への拡張ヘッドルームが必要なパワーユーザー向け。Ryzen 9 7940HSは7B Q4モデルで約12 tok/sを提供 — 3機種中最速。スキップすべき場合：予算が最優先の場合。Beelinkとの¥15,000の差額は速度をもたらしますが、7Bでは劇的な違いはありません。<a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Amazon.co.jpで確認</a>',
           },
           {
             title: 'GMKtec NucBox K6 — バジェット選択',
-            text: 'おすすめ：Beelink SER7と同じRyzen 7 7840HSプラットフォームを¥5,000安く手に入れたいバジェット購入者向け。スキップすべき場合：頻繁な高負荷LLMセッションを予定している場合 — NucBox K6は持続的な推論負荷下でBeelink SER7より著しく熱くなります。<a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.co.jpで確認</a>',
+            text: 'おすすめ：Beelink SER7と同じRyzen 7 7840HSプラットフォームを¥5,000安く手に入れたいバジェット購入者向け。スキップすべき場合：頻繁な高負荷LLMセッションを予定している場合 — NucBox K6は持続的な推論負荷下でBeelink SER7より著しく熱くなります。<a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Amazon.co.jpで確認</a>',
           },
           {
             title: 'スキップ：16 GB RAMのみのモデル',
@@ -485,7 +482,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vulkanアクセラレーション：3機種すべてのAMD Radeon 780M iGPUはVulkanをサポートしています。Linux上のOllamaはVulkanを使用して推論をiGPUにオフロードし、スループットを約4 tok/s（CPU のみ）から約10 tok/s（iGPU via Vulkan）に向上させます。Windows上でのOllamaは同じiGPUにDirectMLを使用 — 性能は同等です。',
           '選択の判断基準：バジェット購入者 → GMKtec NucBox K6（約¥65,000）；ほとんどのユーザー → Beelink SER7（約¥70,000）；64 GB拡張が必要なパワーユーザー → MINISFORUM UM790 Pro（約¥85,000）。',
           '日本での購入先：Amazon.co.jpでは3機種すべてをプライム配送で取り扱っています。ヨドバシカメラオンラインではBeelink SER7とMINISFORUM UM790 Proを取り扱っています。注文前に価格.com（Kakaku.com）で日本の小売業者間のリアルタイム価格比較を行うことを推奨します。',
-          '<em>開示：このページはアフィリエイトリンクを含みます。リンク経由での購入により収益が発生することがあります。特定商取引法に基づく表記に準じています。</em>',
           '完全なハードウェア比較は親ガイドをご覧ください：<a href="/ja/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">ローカルLLMに最適なミニPC</a>。GPU専用セットアップについては<a href="/ja/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">ローカルLLM向けバジェットGPU</a>をご覧ください。',
         ],
       },
@@ -529,7 +525,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC LLMs locales Japón 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Mejores mini PC para LLMs locales en Japón: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Más Geekom/Acemagic y un Ryzen AI Max+ 395 para 70B y fine-tuning ligero.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -585,15 +581,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — Mejor opción global',
-            text: 'Ideal para: la mayoría de usuarios que buscan inferencia 7B confiable en una máquina compacta y silenciosa. El SER7 funciona por debajo de 30 dB en reposo — adecuado para uso en apartamentos japoneses. Evitar si: necesitas ejecutar modelos de 13B+ regularmente; en ese caso, opta por la variante de 64 GB de RAM. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Ver en Amazon.co.jp</a>',
+            text: 'Ideal para: la mayoría de usuarios que buscan inferencia 7B confiable en una máquina compacta y silenciosa. El SER7 funciona por debajo de 30 dB en reposo — adecuado para uso en apartamentos japoneses. Evitar si: necesitas ejecutar modelos de 13B+ regularmente; en ese caso, opta por la variante de 64 GB de RAM. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Ver en Amazon.co.jp</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — Opción de potencia',
-            text: 'Ideal para: usuarios avanzados que quieren margen para expandir a 64 GB DDR5 para modelos de 13B y 30B. El Ryzen 9 7940HS entrega ~12 tok/s en un modelo 7B Q4 — el más rápido de los tres. Evitar si: el presupuesto es la principal preocupación; el sobreprecio de ~€120 respecto al Beelink aporta velocidad pero no una diferencia dramática en 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Ver en Amazon.co.jp</a>',
+            text: 'Ideal para: usuarios avanzados que quieren margen para expandir a 64 GB DDR5 para modelos de 13B y 30B. El Ryzen 9 7940HS entrega ~12 tok/s en un modelo 7B Q4 — el más rápido de los tres. Evitar si: el presupuesto es la principal preocupación; el sobreprecio de ~€120 respecto al Beelink aporta velocidad pero no una diferencia dramática en 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Ver en Amazon.co.jp</a>',
           },
           {
             title: 'GMKtec NucBox K6 — Opción económica',
-            text: 'Ideal para: compradores con presupuesto ajustado que quieren la misma plataforma Ryzen 7 7840HS que el Beelink SER7 por ~€40 menos. Evitar si: planeas sesiones de LLM intensivas frecuentes — el NucBox K6 se calienta notablemente más que el Beelink SER7 bajo carga de inferencia sostenida. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Ver en Amazon.co.jp</a>',
+            text: 'Ideal para: compradores con presupuesto ajustado que quieren la misma plataforma Ryzen 7 7840HS que el Beelink SER7 por ~€40 menos. Evitar si: planeas sesiones de LLM intensivas frecuentes — el NucBox K6 se calienta notablemente más que el Beelink SER7 bajo carga de inferencia sostenida. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Ver en Amazon.co.jp</a>',
           },
           {
             title: 'Evitar: cualquier modelo con solo 16 GB de RAM',
@@ -614,7 +610,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Aceleración Vulkan: La iGPU AMD Radeon 780M en los tres soporta Vulkan. Ollama en Linux usa Vulkan para descargar la inferencia a la iGPU, aumentando el rendimiento de ~4 tok/s (solo CPU) a ~10 tok/s (iGPU via Vulkan). En Windows, Ollama usa DirectML para la misma iGPU — el rendimiento es similar.',
           'Matriz de decisión: comprador con presupuesto ajustado → GMKtec NucBox K6 (~€540); la mayoría de usuarios → Beelink SER7 (~€580); usuarios avanzados que quieren expansión a 64 GB → MINISFORUM UM790 Pro (~€700).',
           'Dónde comprar en Japón: Amazon.co.jp tiene los tres con entrega Prime. Yodobashi Camera (ヨドバシカメラ) online tiene el Beelink SER7 y el MINISFORUM UM790 Pro. Usa Kakaku.com (価格.com) para comparar precios en tiempo real entre retailers japoneses antes de pedir.',
-          '<em>Divulgación: Este artículo contiene enlaces de afiliado. Podemos ganar una comisión si compras a través de estos enlaces, sin costo adicional para ti.</em>',
           'Consulta la comparativa completa de hardware en la guía principal: <a href="/es/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">Mejor Mini PC para LLM Local</a>. Para configuraciones solo GPU, consulta <a href="/es/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">Mejores GPU económicas para LLM local</a>.',
         ],
       },
@@ -658,7 +653,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC LLMs locais Japão 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Melhores mini PCs para LLMs locais no Japão: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~R$ 3.200–4.200). Mais Geekom/Acemagic e um Ryzen AI Max+ 395 para 70B e fine-tuning leve.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -714,15 +709,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — Melhor opção geral',
-            text: 'Ideal para: a maioria dos usuários que buscam inferência 7B confiável em uma máquina compacta e silenciosa. O SER7 fica abaixo de 30 dB em repouso — adequado para uso em apartamentos japoneses. Evite se: precisar executar modelos 13B+ regularmente; nesse caso, opte pela variante de 64 GB de RAM. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Ver na Amazon.co.jp</a>',
+            text: 'Ideal para: a maioria dos usuários que buscam inferência 7B confiável em uma máquina compacta e silenciosa. O SER7 fica abaixo de 30 dB em repouso — adequado para uso em apartamentos japoneses. Evite se: precisar executar modelos 13B+ regularmente; nesse caso, opte pela variante de 64 GB de RAM. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Ver na Amazon.co.jp</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — Opção de potência',
-            text: 'Ideal para: usuários avançados que querem margem para expandir para 64 GB DDR5 para modelos de 13B e 30B. O Ryzen 9 7940HS entrega ~12 tok/s em um modelo 7B Q4 — o mais rápido dos três. Evite se: o orçamento for a principal preocupação; o sobrecusto de ~R$ 700 sobre o Beelink traz velocidade, mas não uma diferença dramática em 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Ver na Amazon.co.jp</a>',
+            text: 'Ideal para: usuários avançados que querem margem para expandir para 64 GB DDR5 para modelos de 13B e 30B. O Ryzen 9 7940HS entrega ~12 tok/s em um modelo 7B Q4 — o mais rápido dos três. Evite se: o orçamento for a principal preocupação; o sobrecusto de ~R$ 700 sobre o Beelink traz velocidade, mas não uma diferença dramática em 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Ver na Amazon.co.jp</a>',
           },
           {
             title: 'GMKtec NucBox K6 — Opção econômica',
-            text: 'Ideal para: compradores com orçamento que querem a mesma plataforma Ryzen 7 7840HS do Beelink SER7 por ~R$ 250 menos. Evite se: planeja sessões de LLM intensivas frequentes — o NucBox K6 esquenta notavelmente mais do que o Beelink SER7 sob carga de inferência contínua. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Ver na Amazon.co.jp</a>',
+            text: 'Ideal para: compradores com orçamento que querem a mesma plataforma Ryzen 7 7840HS do Beelink SER7 por ~R$ 250 menos. Evite se: planeja sessões de LLM intensivas frequentes — o NucBox K6 esquenta notavelmente mais do que o Beelink SER7 sob carga de inferência contínua. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Ver na Amazon.co.jp</a>',
           },
           {
             title: 'Pule: qualquer modelo com apenas 16 GB de RAM',
@@ -743,7 +738,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Aceleração Vulkan: a iGPU AMD Radeon 780M nos três suporta Vulkan. O Ollama no Linux usa Vulkan para descarregar a inferência para a iGPU, aumentando o throughput de ~4 tok/s (somente CPU) para ~10 tok/s (iGPU via Vulkan). No Windows, o Ollama usa DirectML para a mesma iGPU — o desempenho é semelhante.',
           'Matriz de decisão: comprador com orçamento → GMKtec NucBox K6 (~R$ 3.200); a maioria dos usuários → Beelink SER7 (~R$ 3.500); usuários avançados que precisam de expansão para 64 GB → MINISFORUM UM790 Pro (~R$ 4.200).',
           'Onde comprar no Japão: a Amazon.co.jp tem os três com entrega Prime. A Yodobashi Camera (ヨドバシカメラ) online tem o Beelink SER7 e o MINISFORUM UM790 Pro. Use o Kakaku.com (価格.com) para comparação de preços em tempo real entre varejistas japoneses antes de pedir.',
-          '<em>Divulgação: Este artigo contém links de afiliado. Podemos ganhar uma comissão se você comprar por meio desses links, sem custo adicional para você.</em>',
           'Consulte a comparação completa de hardware no guia principal: <a href="/pt/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">Melhor Mini PC para LLM Local</a>. Para configurações somente de GPU, consulte <a href="/pt/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">Melhores GPUs econômicas para LLM local</a>.',
         ],
       },
@@ -787,7 +781,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本本地LLM迷你电脑2026：Beelink、Minisforum、GMKtec',
     metaDescription: '日本本地LLM最佳迷你电脑：Beelink SER7、MINISFORUM UM790 Pro、GMKtec NucBox K6（约$420–540）。另有Geekom/Acemagic，以及面向70B和轻量微调的Ryzen AI Max+ 395进阶之选。',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -843,15 +837,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — 综合最佳',
-            text: '适合：大多数希望在紧凑静音机器中获得可靠7B推理的用户。SER7空闲时噪音低于30分贝 — 适合日本公寓使用。不适合：需要定期运行13B+模型的情况；请改选64 GB RAM版本。<a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">在亚马逊查看</a>',
+            text: '适合：大多数希望在紧凑静音机器中获得可靠7B推理的用户。SER7空闲时噪音低于30分贝 — 适合日本公寓使用。不适合：需要定期运行13B+模型的情况；请改选64 GB RAM版本。<a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">在亚马逊查看</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — 性能之选',
-            text: '适合：需要64 GB DDR5扩展空间运行13B和30B模型的高级用户。Ryzen 9 7940HS在7B Q4模型上提供约12 tok/s — 三款中最快。不适合：预算是首要考虑因素的情况；相比Beelink约$90 USD的溢价带来速度提升，但在7B模型上差异不显著。<a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">在亚马逊查看</a>',
+            text: '适合：需要64 GB DDR5扩展空间运行13B和30B模型的高级用户。Ryzen 9 7940HS在7B Q4模型上提供约12 tok/s — 三款中最快。不适合：预算是首要考虑因素的情况；相比Beelink约$90 USD的溢价带来速度提升，但在7B模型上差异不显著。<a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">在亚马逊查看</a>',
           },
           {
             title: 'GMKtec NucBox K6 — 预算之选',
-            text: '适合：想以低约$30 USD获得与Beelink SER7相同Ryzen 7 7840HS平台的预算购买者。不适合：计划频繁进行高强度LLM会话的情况 — NucBox K6在持续推理负载下温度明显高于Beelink SER7。<a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">在亚马逊查看</a>',
+            text: '适合：想以低约$30 USD获得与Beelink SER7相同Ryzen 7 7840HS平台的预算购买者。不适合：计划频繁进行高强度LLM会话的情况 — NucBox K6在持续推理负载下温度明显高于Beelink SER7。<a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">在亚马逊查看</a>',
           },
           {
             title: '跳过：仅有16 GB RAM的型号',
@@ -872,7 +866,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vulkan加速：三款均配备支持Vulkan的AMD Radeon 780M iGPU。Linux上的Ollama使用Vulkan将推理卸载到iGPU，将吞吐量从约4 tok/s（仅CPU）提升到约10 tok/s（iGPU via Vulkan）。Windows上的Ollama对同一iGPU使用DirectML — 性能相近。',
           '决策矩阵：预算购买者 → GMKtec NucBox K6（约$420 USD）；大多数用户 → Beelink SER7（约$450 USD）；需要64 GB扩展的高级用户 → MINISFORUM UM790 Pro（约$540 USD）。',
           '日本购买渠道：亚马逊日本（Amazon.co.jp）均有三款产品，提供Prime配送。ヨドバシカメラ网店提供Beelink SER7和MINISFORUM UM790 Pro。下单前请使用価格.com（Kakaku.com）进行日本零售商实时价格比较。',
-          '<em>披露：本文包含联盟链接。通过这些链接购买，我们可能获得佣金，您不会产生额外费用。</em>',
           '在父级指南中查看完整硬件对比：<a href="/zh/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">本地LLM最佳迷你电脑</a>。GPU专用配置请参阅<a href="/zh/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">本地LLM最佳预算GPU</a>。',
         ],
       },
@@ -916,7 +909,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل جهاز مصغر لـ⁨LLM⁩ في اليابان ⁨2026⁩: ⁨Beelink⁩، ⁨Minisforum⁩، ⁨GMKtec⁩',
     metaDescription: 'أفضل الأجهزة المصغرة لنماذج ⁨LLM⁩ المحلية في اليابان: ⁨Beelink SER7⁩، ⁨MINISFORUM UM790 Pro⁩، ⁨GMKtec NucBox K6⁩ (~⁨$420–540⁩). إضافة إلى ⁨Geekom/Acemagic⁩ وترقية ⁨Ryzen AI Max+ 395⁩ لنماذج ⁨70B⁩ والضبط الدقيق الخفيف.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -972,15 +965,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — الأفضل عموماً',
-            text: 'مناسب لـ: معظم المستخدمين الذين يبحثون عن استدلال 7B موثوق في جهاز مضغوط وهادئ. SER7 يعمل دون 30 dB في وضع الخمول — مناسب للاستخدام في شقق اليابان. تجنّبه إذا: كنت تحتاج لتشغيل نماذج 13B+ بانتظام؛ في هذه الحالة انتقل للإصدار بـ64 GB RAM. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">عرض على Amazon.co.jp</a>',
+            text: 'مناسب لـ: معظم المستخدمين الذين يبحثون عن استدلال 7B موثوق في جهاز مضغوط وهادئ. SER7 يعمل دون 30 dB في وضع الخمول — مناسب للاستخدام في شقق اليابان. تجنّبه إذا: كنت تحتاج لتشغيل نماذج 13B+ بانتظام؛ في هذه الحالة انتقل للإصدار بـ64 GB RAM. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">عرض على Amazon.co.jp</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — خيار الأداء',
-            text: 'مناسب لـ: المستخدمين المتقدمين الذين يريدون مساحة للتوسع إلى 64 GB DDR5 لنماذج 13B و30B. Ryzen 9 7940HS يحقق ~12 رمز/ثانية على نموذج 7B Q4 — الأسرع بين الثلاثة. تجنّبه إذا: كانت الميزانية الاعتبار الرئيسي؛ الفرق بـ~$90 USD عن Beelink يضيف سرعة لكن ليس فارقاً كبيراً في نماذج 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">عرض على Amazon.co.jp</a>',
+            text: 'مناسب لـ: المستخدمين المتقدمين الذين يريدون مساحة للتوسع إلى 64 GB DDR5 لنماذج 13B و30B. Ryzen 9 7940HS يحقق ~12 رمز/ثانية على نموذج 7B Q4 — الأسرع بين الثلاثة. تجنّبه إذا: كانت الميزانية الاعتبار الرئيسي؛ الفرق بـ~$90 USD عن Beelink يضيف سرعة لكن ليس فارقاً كبيراً في نماذج 7B. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">عرض على Amazon.co.jp</a>',
           },
           {
             title: 'GMKtec NucBox K6 — الخيار الاقتصادي',
-            text: 'مناسب لـ: المشترين ذوي الميزانية المحدودة الذين يريدون نفس منصة Ryzen 7 7840HS كـBeelink SER7 بـ~$30 USD أقل. تجنّبه إذا: كنت تخطط لجلسات نماذج لغة كبيرة مكثفة ومتكررة — NucBox K6 يسخن بشكل ملحوظ أكثر من Beelink SER7 تحت حمل الاستدلال المستمر. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">عرض على Amazon.co.jp</a>',
+            text: 'مناسب لـ: المشترين ذوي الميزانية المحدودة الذين يريدون نفس منصة Ryzen 7 7840HS كـBeelink SER7 بـ~$30 USD أقل. تجنّبه إذا: كنت تخطط لجلسات نماذج لغة كبيرة مكثفة ومتكررة — NucBox K6 يسخن بشكل ملحوظ أكثر من Beelink SER7 تحت حمل الاستدلال المستمر. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">عرض على Amazon.co.jp</a>',
           },
           {
             title: 'تجنّب: أي طراز بـ16 GB RAM فقط',
@@ -1001,7 +994,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'تسريع Vulkan: iGPU AMD Radeon 780M في الأجهزة الثلاثة تدعم Vulkan. Ollama على Linux يستخدم Vulkan لتفريغ الاستدلال إلى iGPU، مما يرفع الإنتاجية من ~4 رمز/ثانية (CPU فقط) إلى ~10 رمز/ثانية (iGPU عبر Vulkan). Ollama على Windows يستخدم DirectML لنفس iGPU — الأداء مماثل.',
           'مصفوفة القرار: المشتري ذو الميزانية → GMKtec NucBox K6 (~$420 USD)؛ معظم المستخدمين → Beelink SER7 (~$450 USD)؛ المستخدمون المتقدمون الذين يحتاجون التوسع إلى 64 GB → MINISFORUM UM790 Pro (~$540 USD).',
           'أماكن الشراء في اليابان: Amazon.co.jp تتوفر فيها الأجهزة الثلاثة مع توصيل Prime. Yodobashi Camera (ヨドバシカメラ) أونلاين يحمل Beelink SER7 وMINISFORUM UM790 Pro. استخدم Kakaku.com (価格.com) لمقارنة الأسعار الفورية بين تجار التجزئة اليابانيين قبل الطلب.',
-          '<em>إفصاح: تحتوي هذه المقالة على روابط تابعة. قد نحصل على عمولة إذا اشتريت عبر هذه الروابط، دون تكلفة إضافية عليك.</em>',
           'راجع المقارنة الشاملة للعتاد في الدليل الرئيسي: <a href="/ar/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">أفضل جهاز مصغر لنماذج اللغة الكبيرة المحلية</a>. للإعدادات القائمة على GPU فقط، راجع <a href="/ar/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">أفضل بطاقات GPU الاقتصادية لنماذج اللغة الكبيرة المحلية</a>.',
         ],
       },
@@ -1045,7 +1037,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '일본 로컬 LLM 미니 PC 2026: Beelink, Minisforum, GMKtec',
     metaDescription: '일본 로컬 LLM용 최고의 미니 PC: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~$420–540). Geekom/Acemagic 대안과 70B 및 경량 파인튜닝용 Ryzen AI Max+ 395 상위 옵션도 포함.',
     publishDate: '2026-05-27',
-    dateModified: '2026-08-26',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -1145,15 +1137,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         subsections: [
           {
             title: 'Beelink SER7 — 전체 최고 선택',
-            text: '추천 대상: 소형의 조용한 기기에서 안정적인 7B 추론을 원하는 대부분의 사용자. SER7은 유휴 시 30 dB 미만으로 작동합니다 — 일본 아파트 사용에 적합합니다. 비권장 경우: 13B+ 모델을 정기적으로 실행해야 하는 경우, 64 GB RAM 변형으로 업그레이드하십시오. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.co.jp에서 확인하기</a>',
+            text: '추천 대상: 소형의 조용한 기기에서 안정적인 7B 추론을 원하는 대부분의 사용자. SER7은 유휴 시 30 dB 미만으로 작동합니다 — 일본 아파트 사용에 적합합니다. 비권장 경우: 13B+ 모델을 정기적으로 실행해야 하는 경우, 64 GB RAM 변형으로 업그레이드하십시오. <a href="[www.amazon.co.jp/s?k=Beelink](https://www.amazon.co.jp/s?k=Beelink)+SER7" class="text-primary hover:underline" rel="nofollow">Amazon.co.jp에서 확인하기</a>',
           },
           {
             title: 'MINISFORUM UM790 Pro — 고성능 선택',
-            text: '추천 대상: 13B 및 30B 모델을 위해 64 GB DDR5로 확장할 여유를 원하는 고급 사용자. Ryzen 9 7940HS는 7B Q4 모델에서 ~12 tok/s를 제공합니다 — 세 제품 중 가장 빠릅니다. 비권장 경우: 예산이 주요 고려 사항인 경우, Beelink 대비 ¥15,000 프리미엄은 속도를 제공하지만 7B에서 극적인 차이는 없습니다. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.co.jp에서 확인하기</a>',
+            text: '추천 대상: 13B 및 30B 모델을 위해 64 GB DDR5로 확장할 여유를 원하는 고급 사용자. Ryzen 9 7940HS는 7B Q4 모델에서 ~12 tok/s를 제공합니다 — 세 제품 중 가장 빠릅니다. 비권장 경우: 예산이 주요 고려 사항인 경우, Beelink 대비 ¥15,000 프리미엄은 속도를 제공하지만 7B에서 극적인 차이는 없습니다. <a href="[www.amazon.co.jp/s?k=MINISFORUM](https://www.amazon.co.jp/s?k=MINISFORUM)+UM790+Pro" class="text-primary hover:underline" rel="nofollow">Amazon.co.jp에서 확인하기</a>',
           },
           {
             title: 'GMKtec NucBox K6 — 예산 선택',
-            text: '추천 대상: Beelink SER7과 동일한 Ryzen 7 7840HS 플랫폼을 ¥5,000 적은 가격에 원하는 예산 구매자. 비권장 경우: 빈번한 집중 LLM 세션을 계획하는 경우 — NucBox K6은 지속적인 추론 부하 하에서 Beelink SER7보다 현저히 더 뜨거워집니다. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow sponsored">Amazon.co.jp에서 확인하기</a>',
+            text: '추천 대상: Beelink SER7과 동일한 Ryzen 7 7840HS 플랫폼을 ¥5,000 적은 가격에 원하는 예산 구매자. 비권장 경우: 빈번한 집중 LLM 세션을 계획하는 경우 — NucBox K6은 지속적인 추론 부하 하에서 Beelink SER7보다 현저히 더 뜨거워집니다. <a href="[www.amazon.co.jp/s?k=GMKtec](https://www.amazon.co.jp/s?k=GMKtec)+NucBox+K6" class="text-primary hover:underline" rel="nofollow">Amazon.co.jp에서 확인하기</a>',
           },
           {
             title: '건너뛰기: 16 GB RAM만 탑재한 모델',
@@ -1174,7 +1166,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vulkan 가속: 세 제품 모두의 AMD Radeon 780M iGPU는 Vulkan을 지원합니다. Linux의 Ollama는 Vulkan을 사용하여 iGPU에 추론을 오프로드하여 처리량을 ~4 tok/s (CPU만)에서 ~10 tok/s (iGPU via Vulkan)로 높입니다. Windows의 Ollama는 동일한 iGPU에 DirectML을 사용합니다 — 성능은 유사합니다.',
           '결정 매트릭스: 예산 구매자 → GMKtec NucBox K6 (~¥65,000); 대부분의 사용자 → Beelink SER7 (~¥70,000); 64 GB 확장이 필요한 고급 사용자 → MINISFORUM UM790 Pro (~¥85,000).',
           '일본에서 구매처: Amazon.co.jp는 세 제품 모두를 Prime 배송으로 재고합니다. Yodobashi Camera (ヨドバシカメラ) 온라인에서는 Beelink SER7과 MINISFORUM UM790 Pro를 판매합니다. 주문 전 일본 소매점 간 실시간 가격 비교를 위해 Kakaku.com (価格.com)을 사용하십시오.',
-          '<em>공개: 이 기사에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 구매하시면 추가 비용 없이 수수료를 받을 수 있습니다.</em>',
           '상위 가이드에서 전체 하드웨어 비교를 확인하십시오: <a href="/ko/prompt-bites/best-mini-pc-for-local-llm" class="text-primary hover:underline">로컬 LLM용 최고의 미니 PC</a>. GPU 전용 설정에 대해서는 <a href="/ko/local-llms/best-budget-gpus-local-llm" class="text-primary hover:underline">로컬 LLM용 최고의 저예산 GPU</a>를 참조하십시오.',
         ],
       },

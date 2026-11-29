@@ -11,7 +11,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekit merges local model weights on CPU with 18 methods (SLERP, TIES, DARE). Compare it with PEFT and mergoo, plus RAM needs and license.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -120,7 +120,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'A CPU-only merge of two 7B models is comfortable on a machine with 32 GB of RAM. Merging larger models (30B+) or several sources at once can exceed typical desktop RAM, since Mergekit needs to hold each source model in memory during the merge — renting a high-RAM cloud instance for the merge step alone is often cheaper than buying additional local RAM for an occasional task.',
           'Treat the figures above as conservative planning numbers. The README describes lazy tensor loading and an out-of-core approach, and says merges can run entirely on CPU or be accelerated with as little as 8 GB of VRAM (the --cuda flag), so real peak memory can be lower than the combined size of the source models.',
-          '<em>Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no extra cost to you.</em>',
         ],
         affiliateLinks: [
           {
@@ -184,7 +183,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekit führt lokale Modellgewichte per CPU mit 18 Methoden zusammen (SLERP, TIES, DARE). Vergleich mit PEFT und mergoo, plus RAM-Bedarf und Lizenz.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -293,7 +292,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Ein reiner CPU-Merge zweier 7B-Modelle ist auf einer Maschine mit 32 GB RAM problemlos möglich. Das Mergen größerer Modelle (30B+) oder mehrerer Quellen gleichzeitig kann den typischen Desktop-RAM überschreiten, da Mergekit jedes Quellmodell während des Merges im Speicher halten muss — das Mieten einer Cloud-Instanz mit viel RAM nur für den Merge-Schritt ist für gelegentliche Aufgaben oft günstiger als der Kauf zusätzlichen lokalen RAMs.',
           'Betrachten Sie die obigen Angaben als vorsichtige Planungswerte. Die README beschreibt lazy Tensor-Loading und einen Out-of-Core-Ansatz und nennt, dass Merges vollständig auf der CPU laufen oder mit nur 8 GB VRAM beschleunigt werden können (Flag --cuda); der tatsächliche Spitzenverbrauch kann daher unter der Gesamtgröße der Quellmodelle liegen.',
-          '<em>Hinweis: Dieser Artikel enthält Affiliate-Links. Wir erhalten möglicherweise eine Provision, wenn Sie über diese Links einkaufen — ohne Mehrkosten für Sie.</em>',
         ],
         affiliateLinks: [
           {
@@ -357,7 +355,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekit fusionne des poids de modèles locaux sur CPU avec 18 méthodes (SLERP, TIES, DARE). Comparaison avec PEFT et mergoo, RAM requise et licence.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -466,7 +464,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "Une fusion uniquement CPU de deux modèles 7B est confortable sur une machine avec 32 Go de RAM. Fusionner des modèles plus grands (30B et plus) ou plusieurs sources à la fois peut dépasser la RAM habituelle d'un ordinateur de bureau, car Mergekit doit conserver chaque modèle source en mémoire pendant la fusion — louer une instance cloud à forte capacité de RAM uniquement pour l'étape de fusion est souvent moins cher que d'acheter de la RAM locale supplémentaire pour une tâche occasionnelle.",
           'Considérez les chiffres ci-dessus comme des valeurs de planification prudentes. Le README décrit un chargement paresseux des tenseurs et une approche out-of-core, et indique que les fusions peuvent s\'exécuter entièrement sur CPU ou être accélérées avec seulement 8 Go de VRAM (option --cuda) ; le pic de mémoire réel peut donc être inférieur à la taille cumulée des modèles sources.',
-          '<em>Divulgation : Cet article contient des liens affiliés. Nous pouvons percevoir une commission si vous effectuez un achat via ces liens, sans coût supplémentaire pour vous.</em>',
         ],
         affiliateLinks: [
           {
@@ -530,7 +527,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekitは18のマージ手法(SLERP、TIES、DARE)でローカルモデルの重みをCPU上でマージします。PEFT・mergooとの比較、必要RAM、ライセンスも解説。',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -639,7 +636,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '2つの7BモデルのCPUのみでのマージは、32GBのRAMを搭載したマシンで問題なく行えます。より大きなモデル(30B以上)や複数ソースの同時マージは典型的なデスクトップのRAMを超える場合があります。Mergekitはマージのためにソースモデルごとにメモリへ保持する必要があるためです。マージのステップだけのために高RAMのクラウドインスタンスをレンタルする方が、たまにしか行わない作業のために追加のローカルRAMを購入するよりも安く済むことがよくあります。',
           '上記の数値は保守的な計画値として扱ってください。READMEには、テンソルの遅延読み込みとアウトオブコア方式が記載されており、マージはCPUのみで実行することも、最小8GBのVRAMで高速化すること(--cudaフラグ)もできるとされています。そのため、実際のピークメモリはソースモデルの合計サイズより小さくなる場合があります。',
-          '<em>開示:この記事にはアフィリエイトリンクが含まれています。これらのリンク経由で購入された場合、追加費用なしで当サイトが手数料を得ることがあります。</em>',
         ],
         affiliateLinks: [
           {
@@ -703,7 +699,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekit可在CPU上用18种方法(SLERP、TIES、DARE)合并本地模型权重。对比PEFT与mergoo,并说明内存需求和许可证。',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -812,7 +808,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '在拥有32GB内存的机器上,仅用CPU合并两个7B模型是轻松可行的。合并更大的模型(30B以上)或同时合并多个来源可能会超出典型桌面的内存容量,因为Mergekit在合并过程中需要将每个源模型保留在内存中——仅为合并步骤租用高内存云实例,通常比为偶尔的任务购买额外的本地内存更划算。',
           '请将上述数字视为保守的规划值。README介绍了张量延迟加载和out-of-core方式,并指出合并可完全在CPU上运行,也可用低至8 GB的显存加速(--cuda参数),因此实际峰值内存可能低于各源模型大小之和。',
-          '<em>披露:本文包含联盟链接。如果你通过这些链接购买商品,我们可能会获得佣金,你无需为此支付额外费用。</em>',
         ],
         affiliateLinks: [
           {
@@ -876,7 +871,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekit fusiona pesos de modelos locales en CPU con 18 métodos (SLERP, TIES, DARE). Compáralo con PEFT y mergoo, con requisitos de RAM y licencia.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -985,7 +980,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Una fusión solo con CPU de dos modelos de 7B es cómoda en una máquina con 32 GB de RAM. Fusionar modelos más grandes (30B o más) o varias fuentes a la vez puede superar la RAM típica de un escritorio, ya que Mergekit necesita mantener cada modelo de origen en memoria durante la fusión — alquilar una instancia en la nube con mucha RAM solo para el paso de fusión suele ser más barato que comprar RAM local adicional para una tarea ocasional.',
           'Toma las cifras anteriores como valores de planificación prudentes. El README describe una carga perezosa de tensores y un enfoque out-of-core, e indica que las fusiones pueden ejecutarse por completo en CPU o acelerarse con tan solo 8 GB de VRAM (opción --cuda), por lo que el pico real de memoria puede ser inferior al tamaño combinado de los modelos de origen.',
-          '<em>Divulgación: Este artículo contiene enlaces de afiliados. Podemos ganar una comisión si compras a través de estos enlaces, sin costo adicional para ti.</em>',
         ],
         affiliateLinks: [
           {
@@ -1049,7 +1043,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'O Mergekit funde pesos de modelos locais na CPU com 18 métodos (SLERP, TIES, DARE). Compare com PEFT e mergoo, veja requisitos de RAM e licença.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -1158,7 +1152,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Uma fusão apenas com CPU de dois modelos de 7B é tranquila em uma máquina com 32 GB de RAM. Fundir modelos maiores (30B+) ou várias fontes de uma vez pode exceder a RAM típica de um desktop, já que o Mergekit precisa manter cada modelo de origem na memória durante a fusão — alugar uma instância na nuvem com RAM alta apenas para a etapa de fusão costuma ser mais barato do que comprar RAM local adicional para uma tarefa ocasional.',
           'Trate os números acima como valores de planejamento conservadores. O README descreve carregamento preguiçoso de tensores e uma abordagem out-of-core, e diz que as fusões podem rodar inteiramente na CPU ou ser aceleradas com apenas 8 GB de VRAM (opção --cuda); por isso, o pico real de memória pode ficar abaixo do tamanho combinado dos modelos de origem.',
-          '<em>Divulgação: Este artigo contém links de afiliados. Podemos ganhar uma comissão se você comprar através desses links, sem custo adicional para você.</em>',
         ],
         affiliateLinks: [
           {
@@ -1222,7 +1215,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'يدمج Mergekit أوزان النماذج المحلية على المعالج بـ 18 طريقة (SLERP وTIES وDARE). قارنه مع PEFT وmergoo، مع متطلبات الذاكرة والترخيص.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -1331,7 +1324,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'الدمج القائم على المعالج المركزي فقط لنموذجين بحجم 7B مريح على جهاز يحتوي على 32 جيجابايت من الذاكرة العشوائية (RAM). دمج نماذج أكبر (30B فأكثر) أو عدة مصادر في آن واحد قد يتجاوز ذاكرة RAM المعتادة لجهاز مكتبي، لأن Mergekit يحتاج إلى الاحتفاظ بكل نموذج مصدري في الذاكرة أثناء الدمج — استئجار مثيل سحابي بذاكرة كبيرة لخطوة الدمج فقط غالبًا ما يكون أرخص من شراء ذاكرة RAM محلية إضافية لمهمة عرضية.',
           'تعامل مع الأرقام أعلاه على أنها قيم تخطيط متحفظة. يصف ملف README تحميلًا كسولًا للمصفوفات (tensors) ونهجًا خارج الذاكرة (out-of-core)، ويذكر أن عمليات الدمج يمكن أن تعمل بالكامل على المعالج أو أن تُسرَّع بذاكرة فيديو لا تقل عن 8 جيجابايت (الخيار --cuda)، لذا قد يكون الحد الأقصى الفعلي للذاكرة أقل من مجموع أحجام النماذج المصدر.',
-          '<em>إفصاح: يحتوي هذا المقال على روابط تابعة (affiliate). قد نحصل على عمولة إذا اشتريت عبر هذه الروابط، دون أي تكلفة إضافية عليك.</em>',
         ],
         affiliateLinks: [
           {
@@ -1395,7 +1387,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription:
       'Mergekit은 18가지 방법(SLERP, TIES, DARE)으로 로컬 모델 가중치를 CPU에서 병합합니다. PEFT·mergoo와 비교하고 RAM 요구 사항과 라이선스도 설명합니다.',
     publishDate: '2026-07-14',
-    dateModified: '2026-10-17',
+    dateModified: '2026-11-29',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     last_full_refresh: '2026-10-17',
@@ -1504,7 +1496,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '두 개의 7B 모델을 CPU만으로 병합하는 작업은 RAM 32GB를 갖춘 시스템에서 무리 없이 수행됩니다. 더 큰 모델(30B 이상)이나 여러 소스를 동시에 병합하는 경우 일반적인 데스크톱 RAM을 초과할 수 있습니다. Mergekit은 병합 중 각 소스 모델을 메모리에 유지해야 하기 때문입니다. 병합 단계만을 위해 고용량 RAM 클라우드 인스턴스를 대여하는 것이, 가끔 있는 작업을 위해 추가 로컬 RAM을 구매하는 것보다 저렴한 경우가 많습니다.',
           '위 수치는 보수적인 계획용 값으로 보세요. README는 텐서 지연 로딩과 out-of-core 방식을 설명하며, 병합을 CPU만으로 실행하거나 최소 8GB VRAM으로 가속할 수 있다고 밝힙니다(--cuda 플래그). 따라서 실제 최대 메모리 사용량은 원본 모델 크기의 합보다 작을 수 있습니다.',
-          '<em>공개: 이 글에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 구매하시면 추가 비용 없이 저희가 수수료를 받을 수 있습니다.</em>',
         ],
         affiliateLinks: [
           {

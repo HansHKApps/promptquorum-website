@@ -66,7 +66,8 @@ const isMonetised = (url) => {
   let u
   try { u = new URL(url) } catch { return false }
   const host = u.hostname.toLowerCase().replace(/^www\./, '')
-  if (signals.redirectHosts.some((h) => host === h || host.endsWith('.' + h))) return true
+  const isBareHome = u.pathname === '/' && u.search === ''
+  if (!isBareHome && signals.redirectHosts.some((h) => host === h || host.endsWith('.' + h))) return true
   for (const [key, value] of u.searchParams) {
     const k = key.toLowerCase()
     if (k === 'utm_medium') { if (signals.utmMediumValues.includes(value.toLowerCase())) return true; continue }
