@@ -113,7 +113,10 @@ export const isMonetisedUrl = (url: string): boolean => {
     return false
   }
   const host = u.hostname.toLowerCase().replace(/^www\./, '')
-  if (signals.redirectHosts.some((h) => host === h || host.endsWith(`.${h}`))) return true
+  // A network address with no path and no query is a programme's own home or sign-up page (for example
+  // https://runpod.partnerstack.com/), not a tracking link: it carries nothing that could credit a commission.
+  const isBareHome = u.pathname === '/' && u.search === ''
+  if (!isBareHome && signals.redirectHosts.some((h) => host === h || host.endsWith(`.${h}`))) return true
   for (const [key, value] of u.searchParams) {
     const k = key.toLowerCase()
     if (k === 'utm_medium') {
