@@ -82,8 +82,9 @@
 
 PromptQuorum runs a live, public, read-only [Model Context Protocol](https://modelcontextprotocol.io) server exposing the site's own content and software directory to any MCP-compatible client. No account, API key, or authentication required.
 
-- **Transport**: Streamable HTTP — `POST`/`GET` to `https://www.promptquorum.com/api/mcp`
-- **Server version**: 2.2.0 — 21 tools, 5 resources, 4 prompts; rate limit 120 requests/minute/IP
+- **Transport**: Streamable HTTP — `POST` to `https://www.promptquorum.com/api/mcp`
+- **Spec**: MCP 2026-07-28 and older `initialize`-based clients. Tasks, change subscriptions, Roots, Sampling and Logging are not implemented. What changed: https://www.promptquorum.com/power-local-llm/mcp-spec-changes-local-ai
+- **Server version**: 2.3.0 — 27 tools, 5 resources, 5 prompts; rate limit 120 requests/minute/IP
 - **Discovery manifest**: [https://www.promptquorum.com/mcp.json](https://www.promptquorum.com/mcp.json)
 - **Documentation**: [https://www.promptquorum.com/mcp-stats](https://www.promptquorum.com/mcp-stats)
 - **Tools** (find apps):

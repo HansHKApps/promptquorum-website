@@ -1021,6 +1021,7 @@ const HUB_THEMES: Array<{
     colorDot: 'bg-orange-400',
     slugs: [
       'local-ai-agents-with-mcp',
+      'mcp-spec-changes-local-ai',
       'best-local-models-tool-calling-2026',
       'autonomous-local-agents-actually-work',
       'replace-zapier-with-local-ai-agents',

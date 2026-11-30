@@ -66,6 +66,8 @@ function localizedPath(lang: Language, path: string): string {
   return lang === 'en' ? path : `/${lang}${path}`
 }
 
+// Date the compatibility statements below were last checked against the server.
+const SPEC_VERIFIED = '2026-11-30'
 const MAX_WIDTH = 'mx-auto max-w-[1120px] px-6'
 const ENDPOINT = 'https://www.promptquorum.com/api/mcp'
 const GROUP_TONE: Record<ToolGroup, HubTone> = { find: 'azure', decide: 'violet', learn: 'orchid', profile: 'rose' }
@@ -192,6 +194,13 @@ export function McpStatsContent({ lang, snapshot, report }: { lang: Language; sn
               <h3 className={`mb-2 text-lg font-bold ${HUB_TONES.violet.ink}`}>{tDocs('howHeading', lang)}</h3>
               <p className="text-sm leading-relaxed text-text-secondary">{tDocs('howBody', lang)}</p>
             </div>
+          </div>
+          <div className={`mt-4 rounded-[14px] border p-6 ${HUB_TONES.indigo.tint} ${HUB_TONES.indigo.edge}`}>
+            <h3 className={`mb-2 text-lg font-bold ${HUB_TONES.indigo.ink}`}>{tDocs('compatHeading', lang)}</h3>
+            <p className="text-sm leading-relaxed text-text-primary">{tDocs('compatBody', lang)}</p>
+            <p className="mt-2 text-sm leading-relaxed text-text-secondary">{tDocs('compatSkipped', lang)}</p>
+            <p className="mt-2 text-xs text-text-secondary">{tDocs('compatVerified', lang)} {formatDisplayDate(SPEC_VERIFIED, lang)}</p>
+            <Link href={localizedPath(lang, '/power-local-llm/mcp-spec-changes-local-ai')} className={`mt-3 inline-block text-sm font-semibold underline ${HUB_TONES.indigo.ink}`}>{tDocs('compatLink', lang)}</Link>
           </div>
         </div>
       </section>
