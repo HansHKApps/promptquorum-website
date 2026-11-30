@@ -10,7 +10,12 @@
 // itself.
 
 import { createMcpHandler } from 'mcp-handler'
-import { ResourceTemplate } from '@modelcontextprotocol/server'
+import {
+  ResourceTemplate,
+  ResourceNotFoundError,
+  SUPPORTED_PROTOCOL_VERSIONS,
+  type CacheHint,
+} from '@modelcontextprotocol/server'
 import { createHash } from 'crypto'
 import { SafeRatelimit } from '@/lib/safe-ratelimit'
 import { getSiteOverview } from '@/lib/home/overview'
@@ -89,7 +94,32 @@ function run(toolName: McpToolName, fn: () => unknown) {
 }
 
 const OS_ENUM = z.enum(['mac', 'win', 'linux', 'ios', 'ipados', 'watchos', 'android', 'web'])
-const SERVER_VERSION = '2.2.0'
+const SERVER_VERSION = '2.3.0'
+
+// --- MCP 2026-07-28 ---
+// The SDK serves both eras on this one endpoint: a request carrying
+// _meta["io.modelcontextprotocol/protocolVersion"] takes the stateless path,
+// anything else (initialize, bare tools/list) is served as before.
+// resultType, header/body checks, -32022 and Mcp-Method/Mcp-Name validation
+// come from the SDK.
+const MODERN_VERSION = '2026-07-28'
+// ASSUMPTION: the TTL values are starting points, not measured; tune later.
+// ttlMs/cacheScope only reach 2026-07-28 responses. Nothing cached here
+// depends on a profile (profile data is only returned by tools/call, which
+// carries no cache fields). HTTP caching stays no-store.
+const LIST_HINT: CacheHint = { ttlMs: 3_600_000, cacheScope: 'public' }
+const DATA_HINT: CacheHint = { ttlMs: 900_000, cacheScope: 'public' }
+const METHODOLOGY_HINT: CacheHint = { ttlMs: 86_400_000, cacheScope: 'public' }
+// An unknown slug on a resource template is "resource not found" (-32602),
+// not an internal error.
+async function readOr404<T>(uri: URL, fn: () => T): Promise<T> {
+  try {
+    return fn()
+  } catch (err) {
+    if (err instanceof AppNotFoundError || err instanceof ArticleNotFoundError) throw new ResourceNotFoundError(uri.href, err.message)
+    throw err
+  }
+}
 const SITE = 'https://www.promptquorum.com'
 const mdResource = (uri: URL, text: string) => ({ contents: [{ uri: uri.href, mimeType: 'text/markdown', text }] })
 const jsonResource = (uri: URL, data: unknown) => ({ contents: [{ uri: uri.href, mimeType: 'application/json', text: JSON.stringify(data, null, 2) }] })
@@ -122,6 +152,19 @@ async function runStart(toolName: McpToolName, fn: (deps: StartDeps) => Promise<
 
 const handler = createMcpHandler(
   (server) => {
+    // The SDK's own server/discover lists only modern revisions. We also name
+    // the initialize-based versions this endpoint really serves (the spec's
+    // UnsupportedProtocolVersionError example lists both). 2026-07-28 stays
+    // first. The SDK installs its discover handler after this callback, and
+    // that handler calls _ondiscover(), so we wrap that method. It is private
+    // SDK API: `npm run test:mcp-spec` fails if an SDK upgrade breaks this.
+    const lowLevel = server.server as unknown as { _ondiscover: () => { supportedVersions: string[] } }
+    const sdkDiscover = lowLevel._ondiscover.bind(server.server)
+    lowLevel._ondiscover = () => {
+      const result = sdkDiscover()
+      return { ...result, supportedVersions: [...result.supportedVersions, ...SUPPORTED_PROTOCOL_VERSIONS] }
+    }
+
     // Anonymous "what was asked about" counters (apps, directory categories, languages): wrap every tool handler once
     // so each call also records those, validated against closed lists (see usage-dimensions.ts).
     const registerTool = server.registerTool.bind(server) as (name: string, config: unknown, cb: (...a: unknown[]) => unknown) => unknown
@@ -592,21 +635,21 @@ const handler = createMcpHandler(
     server.registerResource(
       'categories',
       'promptquorum://categories',
-      { title: 'Directory categories, use cases and operating systems', description: 'Valid filter values for search_apps with app counts per category.', mimeType: 'application/json' },
+      { title: 'Directory categories, use cases and operating systems', description: 'Valid filter values for search_apps with app counts per category.', mimeType: 'application/json', cacheHint: DATA_HINT },
       async (uri) => jsonResource(uri, listCategories())
     )
 
     server.registerResource(
       'stacks',
       'promptquorum://stacks',
-      { title: 'Common real-world local-AI stacks', description: 'Goal → app combination → hardware floor, with directory slugs.', mimeType: 'application/json' },
+      { title: 'Common real-world local-AI stacks', description: 'Goal → app combination → hardware floor, with directory slugs.', mimeType: 'application/json', cacheHint: DATA_HINT },
       async (uri) => jsonResource(uri, STACK_RECIPES)
     )
 
     server.registerResource(
       'methodology',
       'promptquorum://methodology',
-      { title: 'How to read PromptQuorum directory data', description: 'What verified, unknown and estimate mean in directory and tool results.', mimeType: 'text/markdown' },
+      { title: 'How to read PromptQuorum directory data', description: 'What verified, unknown and estimate mean in directory and tool results.', mimeType: 'text/markdown', cacheHint: METHODOLOGY_HINT },
       async (uri) =>
         mdResource(
           uri,
@@ -627,15 +670,16 @@ const handler = createMcpHandler(
     server.registerResource(
       'app',
       new ResourceTemplate('promptquorum://app/{slug}', { list: undefined }),
-      { title: 'Directory app entry', description: 'Full directory record for one app, by slug.', mimeType: 'application/json' },
-      async (uri, variables) => jsonResource(uri, getAppDetails({ slug: String(variables.slug) }))
+      { title: 'Directory app entry', description: 'Full directory record for one app, by slug.', mimeType: 'application/json', cacheHint: DATA_HINT },
+      async (uri, variables) => jsonResource(uri, await readOr404(uri, () => getAppDetails({ slug: String(variables.slug) })))
     )
 
     server.registerResource(
       'article',
       new ResourceTemplate('promptquorum://article/{cluster}/{slug}', { list: undefined }),
-      { title: 'PromptQuorum article', description: 'Full article content (English) by cluster and slug.', mimeType: 'application/json' },
-      async (uri, variables) => jsonResource(uri, getArticle({ cluster: String(variables.cluster), slug: String(variables.slug) }))
+      { title: 'PromptQuorum article', description: 'Full article content (English) by cluster and slug.', mimeType: 'application/json', cacheHint: DATA_HINT },
+      async (uri, variables) =>
+        jsonResource(uri, await readOr404(uri, () => getArticle({ cluster: String(variables.cluster), slug: String(variables.slug) })))
     )
 
     // --- Prompts: reusable user journeys the host can offer as templates ---
@@ -713,6 +757,18 @@ const handler = createMcpHandler(
   },
   {
     serverInfo: { name: 'promptquorum', version: SERVER_VERSION },
+    // Tool, resource and prompt lists only change on deploy and this server is
+    // stateless, so it never sends list_changed notifications.
+    capabilities: { tools: { listChanged: false }, resources: { listChanged: false }, prompts: { listChanged: false } },
+    // No subscriptions: never hold a long-lived stream open.
+    maxSubscriptions: 0,
+    cacheHints: {
+      'server/discover': LIST_HINT,
+      'tools/list': LIST_HINT,
+      'prompts/list': LIST_HINT,
+      'resources/list': LIST_HINT,
+      'resources/templates/list': LIST_HINT,
+    },
   }
 )
 
@@ -721,13 +777,17 @@ const handler = createMcpHandler(
 // against real production (confirmed by testing the live URL, not just
 // `next start`) — Vercel's docs point at the Response object itself as the
 // reliable mechanism, so wrap the handler to add it directly. Every call is
-// a live tool invocation or protocol handshake; none of it is cacheable.
+// a live tool invocation or protocol request; none of it is HTTP-cacheable.
+// (MCP-level ttlMs/cacheScope hints are for clients, not for the CDN.)
 // Generous per-IP limit: this server stays public and free; the limit only
 // protects against runaway loops and scraping. The limiter key is a salted
 // SHA-256 of the IP (never the raw IP), kept for the 1-minute window only and
 // never stored with the usage counters.
 // A Redis outage must never take the server down, so failures fail open.
 const mcpLimiter = new SafeRatelimit(120, '1 m', 'rl:mcp:ip')
+// 2026-07-28 reserves -32020..-32099 for the spec; -32000..-32019 stays
+// implementation-defined.
+const RATE_LIMIT_ERROR_CODE = -32010
 
 async function rateLimited(request: Request): Promise<Response | null> {
   if (request.method !== 'POST') return null
@@ -738,7 +798,7 @@ async function rateLimited(request: Request): Promise<Response | null> {
     if (success) return null
     const retryAfter = Math.max(1, Math.ceil((reset - Date.now()) / 1000))
     return new Response(
-      JSON.stringify({ jsonrpc: '2.0', error: { code: -32029, message: `Rate limit exceeded (120 requests/minute). Retry in ${retryAfter}s.` }, id: null }),
+      JSON.stringify({ jsonrpc: '2.0', error: { code: RATE_LIMIT_ERROR_CODE, message: `Rate limit exceeded (120 requests/minute). Retry in ${retryAfter}s.` }, id: null }),
       { status: 429, headers: { 'Content-Type': 'application/json', 'Retry-After': String(retryAfter), 'Cache-Control': 'no-store' } },
     )
   } catch (err) {
