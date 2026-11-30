@@ -1,0 +1,4 @@
+{
+  "_help": "Corrections by page path, for example \"/prompt-bites/some-page\": { \"role\": \"content\", \"format\": \"explainer\" }",
+  "pages": {}
+}
