@@ -9,9 +9,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'What Is the Best Value GPU for Local LLMs in Japan?',
     seoTitle: 'Best Value GPU for Local LLM Japan 2026: RTX 3060–3090',
     metaDescription:
-      'RTX 3060 12 GB is the best-value GPU for local LLMs in Japan (~¥45,000). Used RTX 3090 ~¥130,000–180,000 but 30-series were mining-abused — a new RTX 5060 Ti 16 GB is safer value.',
+      'RTX 3060 12 GB is the best-value GPU for local LLMs in Japan (~¥45,000). Used RTX 3090 ~¥130,000–180,000 may have a mining history; a new RTX 5060 Ti 16 GB carries less risk.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: ['best-ollama-models-rtx-3060-12gb', 'best-egpu-ollama-macbook'],
     is_living_page: false,
     leadAnswerBlock:
-      'In Japan, the RTX 3060 12 GB offers the best price-performance for local LLMs (new ~¥45,000, used ~¥27,000): 12 GB VRAM runs 7B models at 20–25 tok/s, sold at Tsukumo and Dospara in Akihabara. A used RTX 3090 24 GB now runs ~¥130,000–180,000 — but most 30-series cards were heavily used in the 2021–22 mining boom, so for cost-performance a new RTX 5060 Ti 16 GB (~¥100,000) or a used RX 7800 XT (~¥54,000) is the safer value pick.',
+      'In Japan, the RTX 3060 12 GB offers the best price-performance for local LLMs (new ~¥45,000, used ~¥27,000): 12 GB VRAM runs 7B models at 20–25 tok/s, sold at Tsukumo and Dospara in Akihabara. A used RTX 3090 24 GB now runs ~¥130,000–180,000 — but the 30 series was on sale during the 2021–22 mining boom and a used card may have been mined on, so for cost-performance a new RTX 5060 Ti 16 GB (~¥100,000) or a used RX 7800 XT (~¥54,000) is the safer value pick.',
     toc: [
       { label: 'GPUs by Price Range in Japan', anchor: '#gpus-by-price' },
       { label: 'Japan Buying Guide', anchor: '#buying-guide' },
@@ -39,8 +39,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12GB: ¥40K new / ¥25K used — best value for 7B models at 20-25 tok/s.',
           'RTX 4060 Ti 16GB: ¥65K new / ¥50K used — step up for 13B models at 18-22 tok/s.',
-          'RTX 3090 24GB used ~¥150K — mostly mining-abused 30-series; skip for apartments (340W ~¥2,604/month) unless inspected.',
-          'Safer コスパ pick: new RTX 5060 Ti 16GB (~¥90K) or used RX 7800 XT (~¥30Ks) — avoids the mining-abuse risk.',
+          'RTX 3090 24GB used ~¥150K — may have a mining history; skip for apartments (340W ~¥2,604/month) unless inspected.',
+          'Safer コスパ pick: new RTX 5060 Ti 16GB (~¥90K) or used RX 7800 XT (~¥30Ks) — lower mining-history risk.',
         ],
         updatedDate: '2026-07',
       },
@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24GB',
             'New / Used Price (¥)': '— / ~¥130,000–180,000',
-            'Best for': '30B+ models (CAUTION: mostly mining-abused; 340W, too hot for apartments)',
+            'Best for': '30B+ models (CAUTION: check mining history; 340W, too hot for apartments)',
           },
         ],
         callouts: [
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24GB — used ~¥130,000–180,000 in August 2026, but most 30-series cards (3080/3090) were run 24/7 during the 2021–22 mining boom, so used stock is a gamble. It also draws 340W (~¥2,604/month at ¥31/kWh). Buy only if you can inspect the card and have a dedicated, ventilated room — otherwise a new RTX 5060 Ti 16GB (~¥100,000) is the safer value.',
+            text: 'RTX 3090 24GB — used ~¥130,000–180,000 in August 2026, but the 30 series (3080/3090) was on sale during the 2021–22 mining boom, so a used card may have been used for mining. It also draws 340W (~¥2,604/month at ¥31/kWh). Buy only if you can inspect the card and have a dedicated, ventilated room — otherwise a new RTX 5060 Ti 16GB (~¥100,000) is the safer value.',
           },
         ],
         items: [
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Japan offers two reliable buying channels for GPUs: new from authorized retailers (Amazon.co.jp, Tsukumo, Dospara, Yodobashi Camera) and used from Mercari, Yahoo Auctions, or Janpara in Akihabara.</strong> For first-time buyers, Akihabara has a decisive advantage: you can inspect the card in person, ask staff about compatibility, and walk out same day.',
           'New GPU retailers in Japan (August 2026 prices): Amazon.co.jp ships nationwide with next-day Prime delivery. Tsukumo (ツクモ) at 1-chome, Akihabara has the broadest stock and knowledgeable staff for LLM builds. Dospara (ドスパラ) Akihabara is strong on NVIDIA cards. Yodobashi Camera (ヨドバシカメラ) Multi Akiba carries all major brands with Yodobashi points.',
-          'Used GPU sources: Mercari (メルカリ) and Yahoo! Auctions (Yahoo!オークション) offer the widest selection and lowest prices. Janpara (じゃんぱら) in Akihabara is a trusted used specialist with 30-day returns. When buying used on Mercari: check the listing for 保証 (warranty) status, ask the seller if the GPU was used for マイニング (mining), and avoid listings without multiple clear photos of the actual card. Mining GPUs run 24/7 under load — their lifespan is significantly shorter.',
+          'Used GPU sources: Mercari (メルカリ) and Yahoo! Auctions (Yahoo!オークション) offer the widest selection and lowest prices. Janpara (じゃんぱら) in Akihabara is a trusted used specialist with 30-day returns. When buying used on Mercari: check the listing for 保証 (warranty) status, ask the seller if the GPU was used for マイニング (mining), and avoid listings without multiple clear photos of the actual card. A card used for mining may have run under load around the clock, so ask about its history and check fans and temperatures.',
           'Budget decision matrix: Under ¥30,000 → used RTX 3060 12GB on Mercari. ¥30,000–50,000 → new RTX 3060 12GB at Tsukumo or Dospara. ¥55,000–70,000 → RTX 4060 Ti 16GB (used) or RX 7800 XT (new). Over ¥70,000 → RX 7800 XT new or RTX 3090 used (only if you have a separate room and good ventilation).',
           'Japan electricity cost note: Japan averages ¥31/kWh (as of 2026). At 8 hours of daily inference use: RTX 3060 12GB (170W) costs ~¥1,265/month. RTX 4060 Ti 16GB (165W) costs ~¥1,229/month. RTX 3090 24GB (350W) costs ~¥2,604/month. That is about ¥1,340/month more than the 3060 at the same usage; over a year of daily use the gap alone adds up to roughly ¥16,000, which is worth weighing against the RTX 3090\'s higher upfront price and used-market risk.',
           'For the broader context on GPU choices across all budgets, see our [best budget GPUs for local LLM guide](/local-llms/best-budget-gpus-local-llm). For AMD-specific GPU picks, see [best AMD GPUs for local LLM](/local-llms/best-amd-gpus-local-llm).',
@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Which GPU is the best コスパ (value) for local LLMs in Japan in 2026?',
-            a: 'For most people the RTX 3060 12GB (~¥45,000 new, ~¥27,000 used) is the best コスパ pick — 12 GB of VRAM runs every 7B model at 20–25 tok/s with zero CUDA setup. Step up to the RTX 4060 Ti 16GB (~¥72,000) for 13B models. A used RTX 3090 24GB (~¥130,000–180,000) gives you 24 GB for 30B-class models, but most 30-series cards were mining-abused in 2021–22 and draw 340W — so unless you can inspect the card, a new RTX 5060 Ti 16GB (~¥100,000) or a used RX 7800 XT (~¥54,000) is the safer value.',
+            a: 'For most people the RTX 3060 12GB (~¥45,000 new, ~¥27,000 used) is the best コスパ pick — 12 GB of VRAM runs every 7B model at 20–25 tok/s with zero CUDA setup. Step up to the RTX 4060 Ti 16GB (~¥72,000) for 13B models. A used RTX 3090 24GB (~¥130,000–180,000) gives you 24 GB for 30B-class models, but a used one may have a mining history from 2021–22, and it draws 340W — so unless you can inspect the card, a new RTX 5060 Ti 16GB (~¥100,000) or a used RX 7800 XT (~¥54,000) is the safer value.',
           },
           {
             q: 'What is the difference between the RTX 3060 12GB and 8GB versions?',
@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What should I check when buying a GPU on Mercari (メルカリ)?',
-            a: 'Check the listing for 保証 (warranty) status — ideally you want at least one month of remaining manufacturer warranty. Ask the seller directly whether the GPU was used for マイニング (mining). Mining GPUs run at full load 24/7, which significantly shortens their lifespan. Verify the seller\'s rating is above 95%, and only buy from listings with multiple clear photos showing the actual card (not stock photos). Avoid listings that say "動作確認済" (operation confirmed) without accompanying photos or any warranty details.',
+            a: 'Check the listing for 保証 (warranty) status — ideally you want at least one month of remaining manufacturer warranty. Ask the seller directly whether the GPU was used for マイニング (mining). A mining card may have run at high load around the clock. Verify the seller\'s rating is above 95%, and only buy from listings with multiple clear photos showing the actual card (not stock photos). Avoid listings that say "動作確認済" (operation confirmed) without accompanying photos or any warranty details.',
           },
           {
             q: 'Can you use an eGPU with a MacBook for local LLM inference in Japan?',
@@ -299,9 +299,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'Welche GPU bietet in Japan das beste Preis-Leistungs-Verhältnis für lokale LLMs?',
     seoTitle: 'Beste Preis-Leistungs-GPU für LLMs Japan 2026',
     metaDescription:
-      'RTX 3060 12 GB ist die Preis-Leistungs-Königin für lokale LLMs in Japan (~245 €). Gebrauchte RTX 3090 ~700–970 €, aber 30er-Serie war Mining-belastet — neue RTX 5060 Ti 16 GB ist die sicherere Wahl.',
+      'RTX 3060 12 GB ist die Preis-Leistungs-Königin für lokale LLMs in Japan (~245 €). Gebrauchte RTX 3090 ~700–970 €, eventuell mit Mining-Vorgeschichte; eine neue RTX 5060 Ti 16 GB ist risikoärmer.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '5 Min. Lesezeit',
     leadAnswerBlock:
-      'In Japan bietet die RTX 3060 12 GB das beste Preis-Leistungs-Verhältnis (neu ~245 €, gebraucht ~145 €; japanische Straßenpreise). 12 GB VRAM für 7B-Modelle bei 20–25 tok/s, erhältlich bei Tsukumo und Dospara in Akihabara. Eine gebrauchte RTX 3090 24 GB kostet mittlerweile ~700–970 € — die meisten 30er-Karten wurden jedoch im Mining-Boom 2021–22 stark belastet, daher sind eine neue RTX 5060 Ti 16 GB (~540 €) oder eine gebrauchte RX 7800 XT (~295 €) die sicherere Preis-Leistungs-Wahl.',
+      'In Japan bietet die RTX 3060 12 GB das beste Preis-Leistungs-Verhältnis (neu ~245 €, gebraucht ~145 €; japanische Straßenpreise). 12 GB VRAM für 7B-Modelle bei 20–25 tok/s, erhältlich bei Tsukumo und Dospara in Akihabara. Eine gebrauchte RTX 3090 24 GB kostet mittlerweile ~700–970 € — die 30er-Serie war jedoch im Mining-Boom 2021–22 im Handel, eine gebrauchte Karte kann also zum Mining genutzt worden sein; daher sind eine neue RTX 5060 Ti 16 GB (~540 €) oder eine gebrauchte RX 7800 XT (~295 €) die sicherere Preis-Leistungs-Wahl.',
     toc: [
       { label: 'GPUs nach Preisklasse in Japan', anchor: '#gpus-by-price' },
       { label: 'Einkaufsführer für Japan', anchor: '#buying-guide' },
@@ -330,8 +330,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB: ~245 € neu / ~145 € gebraucht — bestes Preis-Leistungs-Verhältnis für 7B-Modelle.',
           'RTX 4060 Ti 16 GB: ~390 € neu / ~295 € gebraucht — Upgrade für 13B-Modelle bei 18–22 tok/s.',
-          'RTX 3090 24 GB gebraucht ~700–970 € — meist Mining-belastete 30er-Serie, für japanische Apartments meiden (340 W).',
-          'Sicherere Preis-Leistungs-Wahl: neue RTX 5060 Ti 16 GB (~540 €) oder gebrauchte RX 7800 XT (~295 €) — vermeidet das Mining-Risiko.',
+          'RTX 3090 24 GB gebraucht ~700–970 € — Mining-Vorgeschichte möglich, für japanische Apartments meiden (340 W).',
+          'Sicherere Preis-Leistungs-Wahl: neue RTX 5060 Ti 16 GB (~540 €) oder gebrauchte RX 7800 XT (~295 €) — geringeres Risiko durch Mining-Vorgeschichte.',
         ],
         updatedDate: '2026-07',
       },
@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Beste Wahl: RTX 3060 12 GB für ~245 € neu / ~145 € gebraucht (August 2026) — 7B-Modelle bei 20–25 tok/s',
           'Mittelklasse: RTX 4060 Ti 16 GB für ~390 € neu — 13B-Modelle bei 18–22 tok/s, 16 GB Kontextspielraum',
           'AMD-Alternative: RX 7800 XT 16 GB für ~375 € — 16 GB VRAM, Vulkan/ROCm, ideal für Linux',
-          'Vorsicht: gebrauchte RTX 3090 24 GB (~700–970 €) meist Mining-belastet; neue RTX 5060 Ti 16 GB (~540 €) ist die sicherere Wahl',
+          'Vorsicht: gebrauchte RTX 3090 24 GB (~700–970 €) Mining-Vorgeschichte möglich; neue RTX 5060 Ti 16 GB (~540 €) ist die sicherere Wahl',
           'Gebrauchtmarkt: Mercari (メルカリ), Yahoo Auctions (Yahoo!オークション), Janpara (じゃんぱら) in Akihabara',
         ],
         snippetBlocks: [
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24 GB',
             'Neu / Gebraucht (€)': '— / ~700–970 €',
-            'Geeignet für': '30B+-Modelle (VORSICHT: meist Mining-belastet; 340 W, zu heiß für Apartments)',
+            'Geeignet für': '30B+-Modelle (VORSICHT: Mining-Vorgeschichte prüfen; 340 W, zu heiß für Apartments)',
           },
         ],
         callouts: [
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — gebraucht ~700–970 € (August 2026), aber die meisten 30er-Karten (3080/3090) liefen im Mining-Boom 2021–22 rund um die Uhr; Gebrauchtware ist daher ein Glücksspiel. Zudem 340 W (~6.600 ¥/Monat bei ¥31/kWh in Japan). Nur kaufen, wenn Sie die Karte prüfen können und ein separates, belüftetes Zimmer haben — sonst ist eine neue RTX 5060 Ti 16 GB (~540 €) die sicherere Wahl.',
+            text: 'RTX 3090 24 GB — gebraucht ~700–970 € (August 2026), aber die 30er-Serie (3080/3090) war im Mining-Boom 2021–22 im Handel; eine gebrauchte Karte kann also zum Mining genutzt worden sein. Zudem 340 W (~6.600 ¥/Monat bei ¥31/kWh in Japan). Nur kaufen, wenn Sie die Karte prüfen können und ein separates, belüftetes Zimmer haben — sonst ist eine neue RTX 5060 Ti 16 GB (~540 €) die sicherere Wahl.',
           },
         ],
         items: [
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Japan bietet zwei zuverlässige Kaufkanäle für GPUs: neu bei autorisierten Händlern (Amazon.co.jp, Tsukumo, Dospara, Yodobashi Camera) und gebraucht bei Mercari, Yahoo Auctions oder Janpara in Akihabara.</strong> Für Erstkäufer hat Akihabara einen entscheidenden Vorteil: Sie können die Karte persönlich begutachten, das Personal zu Kompatibilität befragen und noch am selben Tag ausliefern lassen.',
           'Neue GPU-Händler in Japan (August 2026): Amazon.co.jp liefert bundesweit per Prime am nächsten Tag. Tsukumo (ツクモ) in der 1-chome Akihabara hat das breiteste Sortiment und kenntnisreiches Personal für LLM-Builds. Dospara (ドスパラ) Akihabara ist stark bei NVIDIA-Karten. Yodobashi Camera (ヨドバシカメラ) Multi Akiba führt alle großen Marken mit Yodobashi-Punkten.',
-          'Gebraucht-Quellen: Mercari (メルカリ) und Yahoo! Auctions (Yahoo!オークション) bieten die größte Auswahl und niedrigsten Preise. Janpara (じゃんぱら) in Akihabara ist ein bewährter Gebrauchtspezialist mit 30 Tagen Rückgaberecht. Beim Kauf auf Mercari: Listing auf 保証 (Garantie)-Status prüfen, Verkäufer fragen, ob die GPU für マイニング (Mining) verwendet wurde, und Listings ohne mehrere klare Fotos der tatsächlichen Karte meiden. Mining-GPUs laufen 24/7 unter Volllast — ihre Lebensdauer ist deutlich kürzer.',
+          'Gebraucht-Quellen: Mercari (メルカリ) und Yahoo! Auctions (Yahoo!オークション) bieten die größte Auswahl und niedrigsten Preise. Janpara (じゃんぱら) in Akihabara ist ein bewährter Gebrauchtspezialist mit 30 Tagen Rückgaberecht. Beim Kauf auf Mercari: Listing auf 保証 (Garantie)-Status prüfen, Verkäufer fragen, ob die GPU für マイニング (Mining) verwendet wurde, und Listings ohne mehrere klare Fotos der tatsächlichen Karte meiden. Eine Mining-Karte kann rund um die Uhr unter Last gelaufen sein; fragen Sie nach der Vorgeschichte und prüfen Sie Lüfter und Temperaturen.',
           'Budget-Entscheidungsmatrix (EUR-Äquivalente): Unter ~160 € → gebrauchte RTX 3060 12 GB auf Mercari. ~160–295 € → neue RTX 3060 12 GB bei Tsukumo oder Dospara. ~295–540 € → RTX 4060 Ti 16 GB (gebraucht) oder RX 7800 XT (neu). Über ~540 € → RX 7800 XT neu oder RTX 3090 gebraucht (nur bei separatem, belüftetem Zimmer und wenn Sie die Karte prüfen können).',
           'Stromkosten in Japan: Japan durchschnittlich ¥31/kWh (2026). Bei 8 Stunden täglicher Inferenz: RTX 3060 12 GB (170 W) ~¥3.200/Monat. RTX 4060 Ti 16 GB (165 W) ~¥3.100/Monat. RTX 3090 24 GB (350 W) ~¥6.600/Monat. Der höhere Stromverbrauch einer gebrauchten RTX 3090 frisst die anfängliche Ersparnis gegenüber einer 3060 innerhalb weniger Monate auf.',
           'Für die Übersicht aller GPU-Klassen: [Beste Budget-GPUs für lokale LLMs](/local-llms/best-budget-gpus-local-llm). Für AMD-spezifische Auswahl: [Beste AMD-GPUs für lokale LLMs](/local-llms/best-amd-gpus-local-llm).',
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Welche GPU bietet 2026 das beste Preis-Leistungs-Verhältnis für lokale LLMs in Japan?',
-            a: 'Für die meisten ist die RTX 3060 12 GB (~245 € neu, ~145 € gebraucht) die Preis-Leistungs-Königin — 12 GB VRAM führen jeden 7B-Modell bei 20–25 tok/s ohne CUDA-Einrichtung aus. Für 13B-Modelle lohnt der Umstieg auf die RTX 4060 Ti 16 GB (~390 €). Eine gebrauchte RTX 3090 24 GB (~700–970 €) bietet 24 GB für Modelle der 30B-Klasse, aber die meisten 30er-Karten wurden 2021–22 im Mining stark belastet und ziehen 340 W — können Sie die Karte nicht prüfen, sind eine neue RTX 5060 Ti 16 GB (~540 €) oder eine gebrauchte RX 7800 XT (~295 €) die sicherere Wahl. (Preise als EUR-Äquivalent japanischer Straßenpreise.)',
+            a: 'Für die meisten ist die RTX 3060 12 GB (~245 € neu, ~145 € gebraucht) die Preis-Leistungs-Königin — 12 GB VRAM führen jeden 7B-Modell bei 20–25 tok/s ohne CUDA-Einrichtung aus. Für 13B-Modelle lohnt der Umstieg auf die RTX 4060 Ti 16 GB (~390 €). Eine gebrauchte RTX 3090 24 GB (~700–970 €) bietet 24 GB für Modelle der 30B-Klasse, aber eine gebrauchte Karte kann eine Mining-Vorgeschichte aus 2021–22 haben, und sie zieht 340 W — können Sie die Karte nicht prüfen, sind eine neue RTX 5060 Ti 16 GB (~540 €) oder eine gebrauchte RX 7800 XT (~295 €) die sicherere Wahl. (Preise als EUR-Äquivalent japanischer Straßenpreise.)',
           },
           {
             q: 'Was ist der Unterschied zwischen RTX 3060 12 GB und 8 GB?',
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Worauf achten beim Kauf auf Mercari (メルカリ)?',
-            a: 'Listing auf 保証 (Garantie)-Status prüfen — mindestens ein Monat Herstellergarantie ist wünschenswert. Den Verkäufer direkt fragen, ob die GPU für マイニング (Mining) genutzt wurde. Mining-GPUs laufen 24/7 unter Volllast und haben eine deutlich kürzere Lebensdauer. Verkäuferbewertung sollte über 95 % liegen; nur bei Listings mit mehreren klaren Fotos der echten Karte kaufen.',
+            a: 'Listing auf 保証 (Garantie)-Status prüfen — mindestens ein Monat Herstellergarantie ist wünschenswert. Den Verkäufer direkt fragen, ob die GPU für マイニング (Mining) genutzt wurde. Eine Mining-Karte kann rund um die Uhr unter hoher Last gelaufen sein. Verkäuferbewertung sollte über 95 % liegen; nur bei Listings mit mehreren klaren Fotos der echten Karte kaufen.',
           },
           {
             q: 'Kann man ein eGPU mit einem MacBook für lokale LLM-Inferenz nutzen?',
@@ -532,9 +532,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'Quel est le GPU au meilleur rapport qualité-prix pour LLM locaux au Japon ?',
     seoTitle: 'Meilleur GPU qualité-prix LLM Japon 2026 : RTX 3060–3090',
     metaDescription:
-      'RTX 3060 12 Go, le meilleur rapport qualité-prix pour LLM local au Japon (~245 €). RTX 3090 d\'occasion ~700–970 €, mais la série 30 a été usée par le minage — la RTX 5060 Ti 16 Go neuve est plus sûre.',
+      'RTX 3060 12 Go, le meilleur rapport qualité-prix pour LLM local au Japon (~245 €). RTX 3090 d\'occasion ~700–970 €, au passé de minage possible ; la RTX 5060 Ti 16 Go neuve est moins risquée.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '5 min de lecture',
     leadAnswerBlock:
-      'Au Japon, la RTX 3060 12 Go offre le meilleur rapport qualité-prix (neuve ~245 €, occasion ~145 € ; prix de rue japonais). 12 Go VRAM pour les modèles 7B à 20–25 tok/s, disponible chez Tsukumo et Dospara à Akihabara. Une RTX 3090 24 Go d\'occasion coûte désormais ~700–970 € — mais la plupart des cartes de la série 30 ont été fortement sollicitées pendant le boom du minage 2021–22, donc pour le rapport qualité-prix une RTX 5060 Ti 16 Go neuve (~540 €) ou une RX 7800 XT d\'occasion (~295 €) est le choix le plus sûr.',
+      'Au Japon, la RTX 3060 12 Go offre le meilleur rapport qualité-prix (neuve ~245 €, occasion ~145 € ; prix de rue japonais). 12 Go VRAM pour les modèles 7B à 20–25 tok/s, disponible chez Tsukumo et Dospara à Akihabara. Une RTX 3090 24 Go d\'occasion coûte désormais ~700–970 € — mais la série 30 était en vente pendant le boom du minage 2021–22 et une carte d\'occasion peut avoir servi au minage ; donc pour le rapport qualité-prix une RTX 5060 Ti 16 Go neuve (~540 €) ou une RX 7800 XT d\'occasion (~295 €) est le choix le plus sûr.',
     toc: [
       { label: 'GPU par gamme de prix au Japon', anchor: '#gpus-by-price' },
       { label: 'Guide d\'achat au Japon', anchor: '#buying-guide' },
@@ -563,8 +563,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 Go : ~245 € neuve / ~145 € occasion — meilleur rapport qualité-prix pour 7B.',
           'RTX 4060 Ti 16 Go : ~390 € neuve / ~295 € occasion — passage aux modèles 13B à 18–22 tok/s.',
-          'RTX 3090 24 Go d\'occasion ~700–970 € — série 30 souvent usée par le minage, à éviter en appartement (340 W).',
-          'Choix qualité-prix plus sûr : RTX 5060 Ti 16 Go neuve (~540 €) ou RX 7800 XT d\'occasion (~295 €) — évite le risque minage.',
+          'RTX 3090 24 Go d\'occasion ~700–970 € — passé de minage possible, à éviter en appartement (340 W).',
+          'Choix qualité-prix plus sûr : RTX 5060 Ti 16 Go neuve (~540 €) ou RX 7800 XT d\'occasion (~295 €) — moins de risque lié au minage.',
         ],
         updatedDate: '2026-07',
       },
@@ -577,7 +577,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Meilleur choix : RTX 3060 12 Go à ~245 € neuve / ~145 € occasion (août 2026) — modèles 7B à 20–25 tok/s',
           'Gamme intermédiaire : RTX 4060 Ti 16 Go à ~390 € neuve — modèles 13B à 18–22 tok/s, 16 Go de marge',
           'Alternative AMD : RX 7800 XT 16 Go à ~375 € — 16 Go VRAM, Vulkan/ROCm, idéal sous Linux',
-          'Attention : RTX 3090 24 Go d\'occasion (~700–970 €) souvent usée par le minage ; la RTX 5060 Ti 16 Go neuve (~540 €) est plus sûre',
+          'Attention : RTX 3090 24 Go d\'occasion (~700–970 €) au passé de minage possible ; la RTX 5060 Ti 16 Go neuve (~540 €) est plus sûre',
           'Occasion : Mercari (メルカリ), Yahoo Auctions (Yahoo!オークション), Janpara (じゃんぱら) à Akihabara',
         ],
         snippetBlocks: [
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24 Go',
             'Neuve / Occasion (€)': '— / ~700–970 €',
-            'Idéal pour': 'Modèles 30B+ (ATTENTION : souvent usée par le minage ; 340 W, trop chaude pour les appartements)',
+            'Idéal pour': 'Modèles 30B+ (ATTENTION : vérifiez le passé de minage ; 340 W, trop chaude pour les appartements)',
           },
         ],
         callouts: [
@@ -645,7 +645,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 Go — d\'occasion ~700–970 € (août 2026), mais la plupart des cartes de la série 30 (3080/3090) ont tourné 24h/24 pendant le boom du minage 2021–22 ; l\'occasion est donc un pari. Elle consomme aussi 340 W (~6 600 ¥/mois à ¥31/kWh au Japon). N\'achetez que si vous pouvez inspecter la carte et disposez d\'une pièce dédiée et ventilée — sinon une RTX 5060 Ti 16 Go neuve (~540 €) est plus sûre.',
+            text: 'RTX 3090 24 Go — d\'occasion ~700–970 € (août 2026), mais la série 30 (3080/3090) était en vente pendant le boom du minage 2021–22 ; une carte d\'occasion peut donc avoir servi au minage. Elle consomme aussi 340 W (~6 600 ¥/mois à ¥31/kWh au Japon). N\'achetez que si vous pouvez inspecter la carte et disposez d\'une pièce dédiée et ventilée — sinon une RTX 5060 Ti 16 Go neuve (~540 €) est plus sûre.',
           },
         ],
         items: [
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Le Japon offre deux canaux d\'achat fiables pour les GPU : neufs chez des revendeurs agréés (Amazon.co.jp, Tsukumo, Dospara, Yodobashi Camera) et d\'occasion sur Mercari, Yahoo Auctions ou chez Janpara à Akihabara.</strong> Pour les primo-acheteurs, Akihabara présente un avantage décisif : vous pouvez inspecter la carte en personne, interroger le personnel sur la compatibilité et repartir le jour même.',
           'Revendeurs de GPU neufs au Japon (août 2026) : Amazon.co.jp livre partout au Japon en Prime J+1. Tsukumo (ツクモ) au 1-chome d\'Akihabara propose le plus grand stock et un personnel expert pour les builds LLM. Dospara (ドスパラ) Akihabara est fort sur les cartes NVIDIA. Yodobashi Camera (ヨドバシカメラ) Multi Akiba couvre toutes les grandes marques avec des points Yodobashi.',
-          'Sources d\'occasion : Mercari (メルカリ) et Yahoo! Auctions (Yahoo!オークション) offrent le plus grand choix aux prix les plus bas. Janpara (じゃんぱら) à Akihabara est un spécialiste de l\'occasion fiable avec 30 jours de retour. Lors d\'un achat sur Mercari : vérifiez le statut 保証 (garantie) dans l\'annonce, demandez au vendeur si le GPU a été utilisé pour le マイニング (minage), et évitez les annonces sans photos claires et multiples de la carte réelle. Les GPU de minage fonctionnent 24h/24 en pleine charge — leur durée de vie est nettement réduite.',
+          'Sources d\'occasion : Mercari (メルカリ) et Yahoo! Auctions (Yahoo!オークション) offrent le plus grand choix aux prix les plus bas. Janpara (じゃんぱら) à Akihabara est un spécialiste de l\'occasion fiable avec 30 jours de retour. Lors d\'un achat sur Mercari : vérifiez le statut 保証 (garantie) dans l\'annonce, demandez au vendeur si le GPU a été utilisé pour le マイニング (minage), et évitez les annonces sans photos claires et multiples de la carte réelle. Une carte ayant servi au minage peut avoir tourné en charge en continu : demandez son historique et vérifiez ventilateurs et températures.',
           'Matrice de décision budgétaire (équivalents EUR) : Moins de ~160 € → RTX 3060 12 Go d\'occasion sur Mercari. ~160–295 € → RTX 3060 12 Go neuve chez Tsukumo ou Dospara. ~295–540 € → RTX 4060 Ti 16 Go (d\'occasion) ou RX 7800 XT (neuve). Plus de ~540 € → RX 7800 XT neuve ou RTX 3090 d\'occasion (uniquement avec une pièce dédiée bien ventilée et si vous pouvez inspecter la carte).',
           'Coût de l\'électricité au Japon : moyenne ¥31/kWh (2026). À 8 heures d\'inférence quotidienne : RTX 3060 12 Go (170 W) ~¥3 200/mois. RTX 4060 Ti 16 Go (165 W) ~¥3 100/mois. RTX 3090 24 Go (350 W) ~¥6 600/mois. La surconsommation d\'une RTX 3090 d\'occasion efface toute économie initiale face à une 3060 en quelques mois.',
           'Pour la vue d\'ensemble de toutes les gammes de GPU : [meilleurs GPU budget pour LLM local](/local-llms/best-budget-gpus-local-llm). Pour les GPU AMD : [meilleurs GPU AMD pour LLM local](/local-llms/best-amd-gpus-local-llm).',
@@ -739,7 +739,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Que vérifier lors d\'un achat sur Mercari (メルカリ) ?',
-            a: 'Vérifiez le statut 保証 (garantie) dans l\'annonce — au moins un mois de garantie fabricant est souhaitable. Demandez directement au vendeur si le GPU a été utilisé pour le マイニング (minage). Les GPU de minage fonctionnent 24h/24 en pleine charge et ont une durée de vie nettement réduite. La note du vendeur doit dépasser 95 % ; n\'achetez qu\'aux annonces avec plusieurs photos nettes de la vraie carte.',
+            a: 'Vérifiez le statut 保証 (garantie) dans l\'annonce — au moins un mois de garantie fabricant est souhaitable. Demandez directement au vendeur si le GPU a été utilisé pour le マイニング (minage). Une carte de minage peut avoir tourné en continu à forte charge. La note du vendeur doit dépasser 95 % ; n\'achetez qu\'aux annonces avec plusieurs photos nettes de la vraie carte.',
           },
           {
             q: 'Peut-on utiliser un eGPU avec un MacBook pour l\'inférence LLM locale au Japon ?',
@@ -761,9 +761,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: '日本でコスパ最強のローカルLLM用GPUは？',
     seoTitle: '日本のローカルLLMコスパ最強GPU 2026：RTX 3060〜3090',
     metaDescription:
-      'RTX 3060 12GBが日本のローカルLLMでコスパ最強（新品~¥45,000）。中古RTX 3090は~¥130,000–180,000だが30系はマイニング酷使が多く、新品RTX 5060 Ti 16GBのほうが安全なコスパ。',
+      'RTX 3060 12GBが日本のローカルLLMでコスパ最強（新品~¥45,000）。中古RTX 3090は~¥130,000–180,000だがマイニング使用歴の可能性があり、新品RTX 5060 Ti 16GBのほうが低リスク。',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '5分で読める',
     leadAnswerBlock:
-      '日本ではRTX 3060 12 GBがコスパ最強（新品~¥45,000、中古~¥27,000）。12 GB VRAMで7Bモデルを20~25 tok/sで実行でき、秋葉原のツクモ・ドスパラで購入できます。中古のRTX 3090 24 GBは現在~¥130,000–180,000ですが、30系カードの多くは2021〜22年のマイニングブームで酷使されているため、コスパを重視するなら新品のRTX 5060 Ti 16 GB（~¥100,000）か中古のRX 7800 XT（~¥54,000）のほうが安全な選択です。',
+      '日本ではRTX 3060 12 GBがコスパ最強（新品~¥45,000、中古~¥27,000）。12 GB VRAMで7Bモデルを20~25 tok/sで実行でき、秋葉原のツクモ・ドスパラで購入できます。中古のRTX 3090 24 GBは現在~¥130,000–180,000ですが、30系は2021〜22年のマイニングブーム期に販売されていたため、中古品はマイニングに使われた可能性があります。そのため、コスパを重視するなら新品のRTX 5060 Ti 16 GB（~¥100,000）か中古のRX 7800 XT（~¥54,000）のほうが安全な選択です。',
     toc: [
       { label: '価格帯別GPU一覧（日本）', anchor: '#gpus-by-price' },
       { label: '日本での購入ガイド', anchor: '#buying-guide' },
@@ -792,8 +792,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB：新品¥40K/中古¥25K — 7Bモデルに最高のコスパ（20~25 tok/s）。',
           'RTX 4060 Ti 16 GB：新品¥65K/中古¥50K — 13Bモデルへのステップアップ（18~22 tok/s）。',
-          'RTX 3090 24 GB 中古~¥150K — 30系はマイニング酷使が多く見送り推奨。340Wで日本のアパートでは非推奨（電気代約¥2,604/月）。',
-          '安全なコスパ枠：新品RTX 5060 Ti 16 GB（~¥90K）または中古RX 7800 XT（~¥30K台）— マイニング酷使リスクを回避。',
+          'RTX 3090 24 GB 中古~¥150K — マイニング使用歴の可能性があり見送り推奨。340Wで日本のアパートでは非推奨（電気代約¥2,604/月）。',
+          '安全なコスパ枠：新品RTX 5060 Ti 16 GB（~¥90K）または中古RX 7800 XT（~¥30K台）— マイニング使用歴のリスクを抑えます。',
         ],
         updatedDate: '2026-07',
       },
@@ -852,7 +852,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24 GB',
             '新品 / 中古価格（¥）': '— / ~¥130,000–180,000',
-            '最適な用途': '30B+モデル（要注意：マイニング酷使が多い。340W、アパートには不向き）',
+            '最適な用途': '30B+モデル（要注意：マイニング使用歴を確認。340W、アパートには不向き）',
           },
         ],
         callouts: [
@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — 中古で2026年8月時点~¥130,000–180,000。ただし30系カード（3080/3090）の多くは2021〜22年のマイニングブームで24時間フル稼働されており、中古在庫はギャンブルです。340W（¥31/kWhで月約¥2,604）も消費します。実機を確認でき、専用の換気された部屋がある場合のみ購入してください。それ以外は新品のRTX 5060 Ti 16 GB（~¥100,000）のほうが安全なコスパです。',
+            text: 'RTX 3090 24 GB — 中古で2026年8月時点~¥130,000–180,000。ただし30系（3080/3090）は2021〜22年のマイニングブーム期に販売されていたため、中古品はマイニングに使われた可能性があります。340W（¥31/kWhで月約¥2,604）も消費します。実機を確認でき、専用の換気された部屋がある場合のみ購入してください。それ以外は新品のRTX 5060 Ti 16 GB（~¥100,000）のほうが安全なコスパです。',
           },
         ],
         items: [
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>日本のGPU購入には2つの信頼できるチャネルがあります：正規販売店での新品（Amazon.co.jp、ツクモ、ドスパラ、ヨドバシカメラ）と、メルカリ・Yahoo!オークション・秋葉原のじゃんぱらでの中古購入です。</strong>初めて買う方には秋葉原に大きなメリットがあります：実機を手に取って確認でき、スタッフに互換性を相談でき、当日持ち帰れます。',
           '新品GPUの販売店（2026年8月時点の価格）：Amazon.co.jpは全国にPrime翌日配送。秋葉原の1丁目にあるツクモ（ツクモ）はLLMビルドに詳しいスタッフが揃い、最も豊富な在庫を誇ります。ドスパラ（ドスパラ）秋葉原店はNVIDIAカードが充実。ヨドバシカメラ マルチメディアAkibaは全主要ブランドを扱い、ヨドバシポイントも貯まります。',
-          '中古GPUの購入先：メルカリ（メルカリ）とYahoo!オークション（Yahoo!オークション）は最大の品揃えと最低価格が魅力です。秋葉原のじゃんぱら（じゃんぱら）は30日返品保証付きの信頼できる中古専門店です。メルカリで購入する際のチェックポイント：出品ページの保証ステータスを確認し、マイニング（マイニング）使用歴を必ず確認、販売者評価は95%以上のもの、実際のカードが複数枚鮮明に写った写真があるものを選んでください。マイニングGPUは24時間フル負荷で動作しており、寿命が大幅に短くなっています。',
+          '中古GPUの購入先：メルカリ（メルカリ）とYahoo!オークション（Yahoo!オークション）は最大の品揃えと最低価格が魅力です。秋葉原のじゃんぱら（じゃんぱら）は30日返品保証付きの信頼できる中古専門店です。メルカリで購入する際のチェックポイント：出品ページの保証ステータスを確認し、マイニング（マイニング）使用歴を必ず確認、販売者評価は95%以上のもの、実際のカードが複数枚鮮明に写った写真があるものを選んでください。マイニングに使われたカードは長時間の高負荷で稼働した可能性があるため、使用歴を確認し、ファンと温度をチェックしてください。',
           '予算別購入フローチャート：¥30,000以下 → メルカリで中古RTX 3060 12 GB。¥30,000〜50,000 → ツクモまたはドスパラで新品RTX 3060 12 GB。¥55,000〜70,000 → RTX 4060 Ti 16 GB（中古）またはRX 7800 XT（新品）。¥70,000超 → RX 7800 XT新品、またはRTX 3090中古（専用部屋と良好な換気がある場合のみ）。',
           '日本の電気代：日本の平均電気代は¥31/kWh（2026年）。1日8時間の推論使用で：RTX 3060 12 GB（170W）は月約¥1,265。RTX 4060 Ti 16 GB（165W）は月約¥1,229。RTX 3090 24 GB（350W）は月約¥2,604。これは同じ使用時間で3060より月約¥1,340高い計算です。毎日使用した場合、この差だけで年間約¥16,000に達するため、RTX 3090の高い初期費用や中古市場のリスクと合わせて検討する価値があります。',
           '全予算帯のGPU選び概要：[ローカルLLM向けベストバジェットGPUガイド](/local-llms/best-budget-gpus-local-llm)。AMD GPU特化の選び方：[ローカルLLM向けベストAMD GPUガイド](/local-llms/best-amd-gpus-local-llm)。',
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '2026年、日本のローカルLLMでコスパ最強のGPUはどれですか？',
-            a: 'ほとんどの方にはRTX 3060 12 GB（新品~¥45,000、中古~¥27,000）がコスパ最強です。12 GBのVRAMで全7BモデルをCUDA設定なしに20〜25 tok/sで動かせます。13Bモデルを狙うならRTX 4060 Ti 16 GB（~¥72,000）へステップアップ。中古のRTX 3090 24 GB（~¥130,000–180,000）は30B級モデル向けに24 GBを確保できますが、30系カードの多くは2021〜22年にマイニングで酷使され340Wを消費します。実機を確認できないなら、新品のRTX 5060 Ti 16 GB（~¥100,000）か中古のRX 7800 XT（~¥54,000）のほうが安全なコスパです。',
+            a: 'ほとんどの方にはRTX 3060 12 GB（新品~¥45,000、中古~¥27,000）がコスパ最強です。12 GBのVRAMで全7BモデルをCUDA設定なしに20〜25 tok/sで動かせます。13Bモデルを狙うならRTX 4060 Ti 16 GB（~¥72,000）へステップアップ。中古のRTX 3090 24 GB（~¥130,000–180,000）は30B級モデル向けに24 GBを確保できますが、中古品には2021〜22年のマイニング使用歴がある可能性があり、340Wを消費します。実機を確認できないなら、新品のRTX 5060 Ti 16 GB（~¥100,000）か中古のRX 7800 XT（~¥54,000）のほうが安全なコスパです。',
           },
           {
             q: 'RTX 3060の12 GB版と8 GB版の違いは何ですか？',
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'メルカリ（メルカリ）で購入する際に確認すべき点は？',
-            a: '出品ページの保証（保証）ステータスを確認してください。できればメーカー保証が1ヶ月以上残っているものが理想です。マイニング（マイニング）使用歴を必ず出品者に直接確認してください。マイニングGPUは24時間フル負荷で動くため、寿命が大幅に短くなっています。販売者評価は95%以上のものを選び、実際のカードの鮮明な写真が複数枚掲載されている出品のみ購入してください。',
+            a: '出品ページの保証（保証）ステータスを確認してください。できればメーカー保証が1ヶ月以上残っているものが理想です。マイニング（マイニング）使用歴を必ず出品者に直接確認してください。マイニングに使われたカードは、長時間の高負荷で稼働した可能性があります。販売者評価は95%以上のものを選び、実際のカードの鮮明な写真が複数枚掲載されている出品のみ購入してください。',
           },
           {
             q: 'MacBookにeGPUを接続してローカルLLM推論に使えますか？',
@@ -1008,9 +1008,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: '在日本性价比最高的本地LLM显卡是什么？',
     seoTitle: '日本本地LLM性价比最高显卡2026：RTX 3060 12 GB',
     metaDescription:
-      'RTX 3060 12 GB是日本本地LLM性价比最高的显卡（新品约$285）。二手RTX 3090约$820–1,130，但30系多为挖矿酷卡，新品RTX 5060 Ti 16 GB是更稳妥的性价比之选。',
+      'RTX 3060 12 GB是日本本地LLM性价比最高的显卡（新品约$285）。二手RTX 3090约$820–1,130，但可能有挖矿使用史，新品RTX 5060 Ti 16 GB风险更低。',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '阅读约5分钟',
     leadAnswerBlock:
-      '在日本，RTX 3060 12 GB性价比最高（新品约$285，二手约$170）。12 GB VRAM可运行7B模型达20-25 tok/s，可在秋叶原的Tsukumo（ツクモ）和Dospara（ドスパラ）购买。二手RTX 3090 24 GB现在约$820–1,130——但大多数30系显卡在2021–22挖矿热潮中被重度使用，因此从性价比考虑，新品RTX 5060 Ti 16 GB（约$630）或二手RX 7800 XT（约$345）是更稳妥的选择。',
+      '在日本，RTX 3060 12 GB性价比最高（新品约$285，二手约$170）。12 GB VRAM可运行7B模型达20-25 tok/s，可在秋叶原的Tsukumo（ツクモ）和Dospara（ドスパラ）购买。二手RTX 3090 24 GB现在约$820–1,130——但30系在2021–22年挖矿热潮期间在售，二手卡可能被用于挖矿，因此从性价比考虑，新品RTX 5060 Ti 16 GB（约$630）或二手RX 7800 XT（约$345）是更稳妥的选择。',
     toc: [
       { label: '日本各价位显卡一览', anchor: '#gpus-by-price' },
       { label: '日本购买指南', anchor: '#buying-guide' },
@@ -1039,8 +1039,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB：新品约$285/二手约$170 — 7B模型最佳性价比（20-25 tok/s）。',
           'RTX 4060 Ti 16 GB：新品约$450/二手约$345 — 升级13B模型（18-22 tok/s）。',
-          'RTX 3090 24 GB二手约$820–1,130 — 多为挖矿酷卡的30系；340W在日本公寓不推荐（每月电费约¥2,604）——除非可当面验卡。',
-          '更稳妥的性价比之选：新品RTX 5060 Ti 16 GB（约$630）或二手RX 7800 XT（约$345）——规避挖矿酷卡风险。',
+          'RTX 3090 24 GB二手约$820–1,130 — 可能有挖矿使用史；340W在日本公寓不推荐（每月电费约¥2,604）——除非可当面验卡。',
+          '更稳妥的性价比之选：新品RTX 5060 Ti 16 GB（约$630）或二手RX 7800 XT（约$345）——挖矿使用史风险更低。',
         ],
         updatedDate: '2026-07',
       },
@@ -1053,7 +1053,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '性价比最优：RTX 3060 12 GB新品约$285/二手约$170（2026年8月）— 7B模型20-25 tok/s',
           '中端选择：RTX 4060 Ti 16 GB新品约$450 — 13B模型18-22 tok/s，16 GB上下文余量充足',
           'AMD替代：RX 7800 XT 16 GB约$345 — 16 GB显存，Vulkan/ROCm，适合Linux用户',
-          '需注意：二手RTX 3090 24 GB（约$820–1,130）多为挖矿酷卡；新品RTX 5060 Ti 16 GB（约$630）更稳妥',
+          '需注意：二手RTX 3090 24 GB（约$820–1,130）可能有挖矿使用史；新品RTX 5060 Ti 16 GB（约$630）更稳妥',
           '二手渠道：Mercari（メルカリ）、Yahoo拍卖（Yahoo!オークション）、秋叶原Janpara（じゃんぱら）',
         ],
         snippetBlocks: [
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '显卡 + 显存': 'RTX 3090 24 GB',
             '新品 / 二手价格（USD）': '— / 约$820–1,130',
-            '最适用途': '30B+模型（注意：多为挖矿酷卡；340W，公寓不适合）',
+            '最适用途': '30B+模型（注意：请核实挖矿使用史；340W，公寓不适合）',
           },
         ],
         callouts: [
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — 二手2026年8月约$820–1,130，但大多数30系显卡（3080/3090）在2021–22挖矿热潮中24小时满负荷运行，二手货源存在风险。功耗340W（以¥31/kWh计每月约¥2,604电费）。仅在可当面验卡且有专用通风房间时购买——否则新品RTX 5060 Ti 16 GB（约$630）是更稳妥的性价比之选。',
+            text: 'RTX 3090 24 GB — 二手2026年8月约$820–1,130，但30系（3080/3090）在2021–22年挖矿热潮期间在售，二手卡可能被用于挖矿。功耗340W（以¥31/kWh计每月约¥2,604电费）。仅在可当面验卡且有专用通风房间时购买——否则新品RTX 5060 Ti 16 GB（约$630）是更稳妥的性价比之选。',
           },
         ],
         items: [
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>在日本购买显卡有两条可靠渠道：从正规授权零售商购买新品（Amazon.co.jp、Tsukumo、Dospara、Yodobashi Camera），或从Mercari、Yahoo拍卖或秋叶原Janpara购买二手。</strong>对于首次购买者，秋叶原有决定性优势：可以亲手检查显卡、向店员咨询兼容性，并当天带走。',
           '日本新品显卡零售商（2026年8月价格）：Amazon.co.jp全国Prime次日达。秋叶原1丁目的Tsukumo（ツクモ）库存最丰富，员工具备LLM构建专业知识。Dospara（ドスパラ）秋叶原店NVIDIA显卡品类强大。Yodobashi Camera（ヨドバシカメラ）Multi Akiba覆盖所有主要品牌并可积累Yodobashi积分。',
-          '二手显卡渠道：Mercari（メルカリ）和Yahoo! Auctions（Yahoo!オークション）提供最广泛的选择和最低价格。秋叶原的Janpara（じゃんぱら）是信誉良好的二手专卖店，提供30天退货保障。在Mercari购买时：检查清单中的保证（保証）状态，直接询问卖家显卡是否用于マイニング（挖矿），卖家评级需高于95%，并且只购买有多张真实显卡清晰照片的清单。挖矿显卡24小时满负荷运行，寿命大幅缩短。',
+          '二手显卡渠道：Mercari（メルカリ）和Yahoo! Auctions（Yahoo!オークション）提供最广泛的选择和最低价格。秋叶原的Janpara（じゃんぱら）是信誉良好的二手专卖店，提供30天退货保障。在Mercari购买时：检查清单中的保证（保証）状态，直接询问卖家显卡是否用于マイニング（挖矿），卖家评级需高于95%，并且只购买有多张真实显卡清晰照片的清单。用于挖矿的显卡可能长时间高负载运行，请询问使用经历并检查风扇和温度。',
           '预算决策矩阵：不足约$170 → Mercari购买二手RTX 3060 12 GB。约$170-285 → Tsukumo或Dospara购买新品RTX 3060 12 GB。约$345-630 → RTX 4060 Ti 16 GB（二手）或RX 7800 XT（新品）。约$450以上 → 新品RTX 5060 Ti 16 GB，或RTX 3090二手（仅在可当面验卡、有专用房间且通风良好时）。',
           '日本电费说明：日本2026年平均约¥31/kWh。每日8小时推理使用：RTX 3060 12 GB（170W）约¥1,265/月。RTX 4060 Ti 16 GB（165W）约¥1,229/月。RTX 3090 24 GB（350W）约¥2,604/月。RTX 3090功耗更高，多出的电费会在数月内抵消其相对3060的价差。',
           '全预算显卡选购概览：[本地LLM最佳预算显卡指南](/local-llms/best-budget-gpus-local-llm)。AMD显卡专项指南：[本地LLM最佳AMD显卡](/local-llms/best-amd-gpus-local-llm)。',
@@ -1214,7 +1214,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '2026年，在日本运行本地LLM性价比（コスパ）最高的显卡是哪款？',
-            a: '对大多数人来说，RTX 3060 12 GB（新品约$285，二手约$170）性价比最高——12 GB显存无需配置CUDA即可将所有7B模型运行到20-25 tok/s。若需13B模型，可升级到RTX 4060 Ti 16 GB（约$450）。二手RTX 3090 24 GB（约$820–1,130）可提供24 GB以运行30B级模型，但大多数30系显卡在2021–22年被挖矿酷卡且功耗达340W——除非可当面验卡，否则新品RTX 5060 Ti 16 GB（约$630）或二手RX 7800 XT（约$345）是更稳妥的性价比之选。',
+            a: '对大多数人来说，RTX 3060 12 GB（新品约$285，二手约$170）性价比最高——12 GB显存无需配置CUDA即可将所有7B模型运行到20-25 tok/s。若需13B模型，可升级到RTX 4060 Ti 16 GB（约$450）。二手RTX 3090 24 GB（约$820–1,130）可提供24 GB以运行30B级模型，但二手卡可能有2021–22年的挖矿使用史，且功耗达340W——除非可当面验卡，否则新品RTX 5060 Ti 16 GB（约$630）或二手RX 7800 XT（约$345）是更稳妥的性价比之选。',
           },
           {
             q: 'RTX 3060 12 GB和8 GB版本有什么区别？',
@@ -1226,7 +1226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '在Mercari（メルカリ）购买显卡时需要检查什么？',
-            a: '检查清单中的保証（保证）状态——最好还有至少一个月的制造商保修。直接询问卖家显卡是否用于マイニング（挖矿）。挖矿显卡24小时满负荷运行，寿命大幅缩短。卖家评级需高于95%，只购买有多张清晰实物照片的清单（而非产品图）。',
+            a: '检查清单中的保証（保证）状态——最好还有至少一个月的制造商保修。直接询问卖家显卡是否用于マイニング（挖矿）。挖矿显卡可能长时间高负载运行过。卖家评级需高于95%，只购买有多张清晰实物照片的清单（而非产品图）。',
           },
           {
             q: '可以在日本用eGPU连接MacBook进行本地LLM推理吗？',
@@ -1248,9 +1248,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: '¿Cuál es la mejor GPU por precio para LLMs locales en Japón?',
     seoTitle: 'Mejor GPU por precio para LLM local Japón 2026: RTX 3060',
     metaDescription:
-      'RTX 3060 12 GB es la mejor GPU por precio para LLM local en Japón (~245 €). La RTX 3090 usada ~700–970 €, pero la serie 30 sufrió minería — la RTX 5060 Ti 16 GB nueva es más segura.',
+      'RTX 3060 12 GB es la mejor GPU por precio para LLM local en Japón (~245 €). La RTX 3090 usada (~700–970 €) puede haberse usado para minería; la RTX 5060 Ti 16 GB nueva tiene menos riesgo.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -1263,7 +1263,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '5 min de lectura',
     leadAnswerBlock:
-      'En Japón, la RTX 3060 12 GB ofrece el mejor precio/rendimiento (nueva ~245 €, de segunda mano ~145 €). 12 GB VRAM ejecuta modelos 7B a 20–25 tok/s, disponible en Tsukumo y Dospara en Akihabara. Una RTX 3090 24 GB de segunda mano cuesta ahora ~700–970 €, pero la mayoría de las tarjetas de la serie 30 se usaron intensamente en el boom de minería de 2021–22, así que por relación calidad-precio una RTX 5060 Ti 16 GB nueva (~540 €) o una RX 7800 XT usada (~295 €) es la opción más segura. (En Latinoamérica suma aranceles e IVA locales; los precios importados suelen ser más altos.)',
+      'En Japón, la RTX 3060 12 GB ofrece el mejor precio/rendimiento (nueva ~245 €, de segunda mano ~145 €). 12 GB VRAM ejecuta modelos 7B a 20–25 tok/s, disponible en Tsukumo y Dospara en Akihabara. Una RTX 3090 24 GB de segunda mano cuesta ahora ~700–970 €, pero la serie 30 estaba a la venta durante el boom de minería de 2021–22 y una tarjeta usada puede haberse dedicado a minar, así que por relación calidad-precio una RTX 5060 Ti 16 GB nueva (~540 €) o una RX 7800 XT usada (~295 €) es la opción más segura. (En Latinoamérica suma aranceles e IVA locales; los precios importados suelen ser más altos.)',
     toc: [
       { label: 'GPUs por rango de precio en Japón', anchor: '#gpus-by-price' },
       { label: 'Guía de compra en Japón', anchor: '#buying-guide' },
@@ -1309,8 +1309,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB: ~245 € nueva / ~145 € segunda mano — mejor valor para modelos 7B a 20-25 tok/s.',
           'RTX 4060 Ti 16 GB: ~390 € nueva / ~295 € segunda mano — acceso a modelos 13B a 18-22 tok/s.',
-          'RTX 3090 24 GB segunda mano ~700–970 € — serie 30 mayormente desgastada por minería; 340W, evitar en apartamentos japoneses (~¥2,604/mes) salvo que puedas inspeccionarla.',
-          'Opción más segura por relación calidad-precio: RTX 5060 Ti 16 GB nueva (~540 €) o RX 7800 XT usada (~295 €) — evita el riesgo de minería.',
+          'RTX 3090 24 GB segunda mano ~700–970 € — posible historial de minería; 340W, evitar en apartamentos japoneses (~¥2,604/mes) salvo que puedas inspeccionarla.',
+          'Opción más segura por relación calidad-precio: RTX 5060 Ti 16 GB nueva (~540 €) o RX 7800 XT usada (~295 €) — menor riesgo por uso en minería.',
         ],
         updatedDate: '2026-07',
       },
@@ -1323,7 +1323,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Mejor valor: RTX 3060 12 GB a ~245 € nueva / ~145 € de segunda mano (mayo 2026) — modelos 7B a 20-25 tok/s',
           'Gama media: RTX 4060 Ti 16 GB a ~390 € nueva — modelos 13B a 18-22 tok/s, 16 GB de margen',
           'Alternativa AMD: RX 7800 XT 16 GB a ~375 € — 16 GB VRAM, Vulkan/ROCm, ideal para Linux',
-          'Precaución: RTX 3090 24 GB usada (~700–970 €) mayormente desgastada por minería; la RTX 5060 Ti 16 GB nueva (~540 €) es más segura',
+          'Precaución: RTX 3090 24 GB usada (~700–970 €) con posible historial de minería; la RTX 5060 Ti 16 GB nueva (~540 €) es más segura',
           'Segunda mano: Mercari (メルカリ), Yahoo Auctions (Yahoo!オークション), Janpara (じゃんぱら) en Akihabara',
         ],
         snippetBlocks: [
@@ -1369,7 +1369,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24 GB',
             'Precio nueva / segunda mano (€)': '— / ~700–970 €',
-            'Mejor para': 'Modelos 30B+ (PRECAUCIÓN: mayormente desgastada por minería; 340W, demasiado caliente para apartamentos)',
+            'Mejor para': 'Modelos 30B+ (PRECAUCIÓN: revisa el historial de minería; 340W, demasiado caliente para apartamentos)',
           },
         ],
         callouts: [
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — usada ~700–970 € en agosto de 2026, pero la mayoría de las tarjetas de la serie 30 (3080/3090) funcionaron 24/7 durante el boom de minería de 2021–22, así que el stock usado es una apuesta. Además consume 340W (~¥2,604/mes a ¥31/kWh en Japón). Cómprala solo si puedes inspeccionar la tarjeta y tienes una habitación dedicada con buena ventilación — de lo contrario, una RTX 5060 Ti 16 GB nueva (~540 €) es la opción más segura.',
+            text: 'RTX 3090 24 GB — usada ~700–970 € en agosto de 2026, pero la serie 30 (3080/3090) estaba a la venta durante el boom de minería de 2021–22, así que una tarjeta usada puede haberse dedicado a minar. Además consume 340W (~¥2,604/mes a ¥31/kWh en Japón). Cómprala solo si puedes inspeccionar la tarjeta y tienes una habitación dedicada con buena ventilación — de lo contrario, una RTX 5060 Ti 16 GB nueva (~540 €) es la opción más segura.',
           },
         ],
         items: [
@@ -1476,7 +1476,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Cuál es la GPU con mejor relación calidad-precio (コスパ) para LLMs locales en Japón en 2026?',
-            a: 'Para la mayoría, la RTX 3060 12 GB (~245 € nueva, ~145 € de segunda mano) es la mejor opción por precio: 12 GB de VRAM ejecutan cualquier modelo 7B a 20–25 tok/s sin configurar CUDA. Para modelos 13B, sube a la RTX 4060 Ti 16 GB (~390 €). Una RTX 3090 24 GB de segunda mano (~700–970 €) da 24 GB para modelos de clase 30B, pero la mayoría de las tarjetas de la serie 30 se desgastaron con la minería en 2021–22 y consumen 340W — así que, salvo que puedas inspeccionar la tarjeta, una RTX 5060 Ti 16 GB nueva (~540 €) o una RX 7800 XT usada (~295 €) es la opción más segura. (En Latinoamérica, suma aranceles e IVA locales al importar.)',
+            a: 'Para la mayoría, la RTX 3060 12 GB (~245 € nueva, ~145 € de segunda mano) es la mejor opción por precio: 12 GB de VRAM ejecutan cualquier modelo 7B a 20–25 tok/s sin configurar CUDA. Para modelos 13B, sube a la RTX 4060 Ti 16 GB (~390 €). Una RTX 3090 24 GB de segunda mano (~700–970 €) da 24 GB para modelos de clase 30B, pero una usada puede tener historial de minería de 2021–22 y consume 340W — así que, salvo que puedas inspeccionar la tarjeta, una RTX 5060 Ti 16 GB nueva (~540 €) o una RX 7800 XT usada (~295 €) es la opción más segura. (En Latinoamérica, suma aranceles e IVA locales al importar.)',
           },
           {
             q: '¿Cuál es la diferencia entre la RTX 3060 12 GB y la versión de 8 GB?',
@@ -1509,9 +1509,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'ما أفضل معالج رسومات من حيث السعر لتشغيل النماذج اللغوية الكبيرة محلياً في اليابان؟',
     seoTitle: 'أفضل ⁨GPU⁩ قيمةً للـ ⁨LLMs⁩ المحلية في اليابان ⁨2026⁩: ⁨RTX 3060⁩',
     metaDescription:
-      'RTX 3060 12 GB (~$285) أفضل GPU قيمةً في اليابان لـ LLMs. RTX 3090 مستعمل ~$820–1,130 لكن سلسلة 30 أُنهكت بالتعدين — RTX 5060 Ti 16 GB الجديد خيار أأمن.',
+      'RTX 3060 12 GB (~$285) أفضل GPU قيمةً في اليابان لـ LLMs. RTX 3090 مستعمل ~$820–1,130 قد يكون استُخدم في التعدين؛ RTX 5060 Ti 16 GB الجديد أقل مخاطرة.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: 'قراءة 5 دقائق',
     leadAnswerBlock:
-      'في اليابان، يقدم RTX 3060 12 GB أفضل أداء مقابل السعر (جديد ~$285، مستعمل ~$170). 12 جيجابايت VRAM يشغّل نماذج 7B بـ20–25 رمز/ثانية، ومتاح في Tsukumo وDospara في أكيهابارا. أصبح RTX 3090 24 GB المستعمل الآن ~$820–1,130 — لكن معظم بطاقات سلسلة 30 أُنهكت بشدة في طفرة التعدين 2021–22، لذا من حيث القيمة يُعدّ RTX 5060 Ti 16 GB الجديد (~$630) أو RX 7800 XT المستعمل (~$345) الخيار الأأمن.',
+      'في اليابان، يقدم RTX 3060 12 GB أفضل أداء مقابل السعر (جديد ~$285، مستعمل ~$170). 12 جيجابايت VRAM يشغّل نماذج 7B بـ20–25 رمز/ثانية، ومتاح في Tsukumo وDospara في أكيهابارا. أصبح RTX 3090 24 GB المستعمل الآن ~$820–1,130 — لكن سلسلة 30 كانت معروضة للبيع خلال طفرة التعدين 2021–22، وقد تكون البطاقة المستعملة استُخدمت في التعدين، لذا من حيث القيمة يُعدّ RTX 5060 Ti 16 GB الجديد (~$630) أو RX 7800 XT المستعمل (~$345) الخيار الأأمن.',
     toc: [
       { label: 'معالجات الرسومات حسب الفئة السعرية في اليابان', anchor: '#gpus-by-price' },
       { label: 'دليل الشراء في اليابان', anchor: '#buying-guide' },
@@ -1540,8 +1540,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB: ~$285 جديد / ~$170 مستعمل — أفضل قيمة لنماذج 7B بـ20-25 رمز/ثانية.',
           'RTX 4060 Ti 16 GB: ~$450 جديد / ~$345 مستعمل — الوصول إلى نماذج 13B بـ18-22 رمز/ثانية.',
-          'RTX 3090 24 GB مستعمل ~$820–1,130 — سلسلة 30 غالباً منهكة بالتعدين؛ 340 واط، تجنّب في الشقق اليابانية (~¥2,604/شهر) إلا إذا أمكن فحصها.',
-          'الخيار الأأمن قيمةً: RTX 5060 Ti 16 GB الجديد (~$630) أو RX 7800 XT المستعمل (~$345) — يتجنّب مخاطر التعدين.',
+          'RTX 3090 24 GB مستعمل ~$820–1,130 — ربما استُخدم في التعدين؛ 340 واط، تجنّب في الشقق اليابانية (~¥2,604/شهر) إلا إذا أمكن فحصها.',
+          'الخيار الأأمن قيمةً: RTX 5060 Ti 16 GB الجديد (~$630) أو RX 7800 XT المستعمل (~$345) — مخاطر أقل مرتبطة بالتعدين.',
         ],
         updatedDate: '2026-07',
       },
@@ -1554,7 +1554,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'الأفضل قيمةً: RTX 3060 12 GB بـ~$285 جديد / ~$170 مستعمل (أغسطس 2026) — نماذج 7B بـ20-25 رمز/ثانية',
           'الفئة المتوسطة: RTX 4060 Ti 16 GB بـ~$450 جديد — نماذج 13B بـ18-22 رمز/ثانية، هامش 16 جيجابايت',
           'بديل AMD: RX 7800 XT 16 GB بـ~$440 — 16 جيجابايت VRAM، Vulkan/ROCm، مثالي لنظام Linux',
-          'انتبه: RTX 3090 24 GB المستعمل (~$820–1,130) غالباً منهك بالتعدين؛ RTX 5060 Ti 16 GB الجديد (~$630) أأمن',
+          'انتبه: RTX 3090 24 GB المستعمل (~$820–1,130) ربما استُخدم في التعدين؛ RTX 5060 Ti 16 GB الجديد (~$630) أأمن',
           'مستعملة: Mercari (メルカリ)، Yahoo Auctions (Yahoo!オークション)، Janpara (じゃんぱら) في أكيهابارا',
         ],
         snippetBlocks: [
@@ -1600,7 +1600,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'معالج الرسومات + VRAM': 'RTX 3090 24 GB',
             'السعر جديد / مستعمل (USD)': '— / ~$820–1,130',
-            'الأفضل لـ': 'نماذج 30B+ (انتبه: غالباً منهك بالتعدين؛ 340 واط، حرارة زائدة للشقق)',
+            'الأفضل لـ': 'نماذج 30B+ (انتبه: تحقق من سجل التعدين؛ 340 واط، حرارة زائدة للشقق)',
           },
         ],
         callouts: [
@@ -1622,7 +1622,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — مستعمل ~$820–1,130 في أغسطس 2026، لكن معظم بطاقات سلسلة 30 (3080/3090) عملت 24/7 خلال طفرة التعدين 2021–22، لذا فالمخزون المستعمل مقامرة. كما يستهلك 340 واط (~¥2,604/شهر بـ¥31/كيلوواط ساعة في اليابان). اشترِه فقط إذا أمكنك فحص البطاقة ولديك غرفة مخصصة بتهوية جيدة — وإلا فإن RTX 5060 Ti 16 GB الجديد (~$630) هو الخيار الأأمن.',
+            text: 'RTX 3090 24 GB — مستعمل ~$820–1,130 في أغسطس 2026، لكن سلسلة 30 (3080/3090) كانت معروضة للبيع خلال طفرة التعدين 2021–22، لذا قد تكون البطاقة المستعملة استُخدمت في التعدين. كما يستهلك 340 واط (~¥2,604/شهر بـ¥31/كيلوواط ساعة في اليابان). اشترِه فقط إذا أمكنك فحص البطاقة ولديك غرفة مخصصة بتهوية جيدة — وإلا فإن RTX 5060 Ti 16 GB الجديد (~$630) هو الخيار الأأمن.',
           },
         ],
         items: [
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'ما أفضل معالج رسومات من حيث القيمة (コスパ) للنماذج اللغوية الكبيرة المحلية في اليابان عام 2026؟',
-            a: 'بالنسبة لمعظم الناس، يُعدّ RTX 3060 12 GB (~$285 جديداً، ~$170 مستعملاً) أفضل خيار من حيث القيمة — 12 جيجابايت VRAM تشغّل كل نموذج 7B بـ20–25 رمز/ثانية بدون إعداد CUDA. للانتقال إلى نماذج 13B، ارتقِ إلى RTX 4060 Ti 16 GB (~$450). يوفّر RTX 3090 24 GB المستعمل (~$820–1,130) سعة 24 جيجابايت لنماذج فئة 30B، لكن معظم بطاقات سلسلة 30 أُنهكت بالتعدين في 2021–22 وتستهلك 340 واط — لذا ما لم تتمكن من فحص البطاقة، فإن RTX 5060 Ti 16 GB الجديد (~$630) أو RX 7800 XT المستعمل (~$345) هو الخيار الأأمن.',
+            a: 'بالنسبة لمعظم الناس، يُعدّ RTX 3060 12 GB (~$285 جديداً، ~$170 مستعملاً) أفضل خيار من حيث القيمة — 12 جيجابايت VRAM تشغّل كل نموذج 7B بـ20–25 رمز/ثانية بدون إعداد CUDA. للانتقال إلى نماذج 13B، ارتقِ إلى RTX 4060 Ti 16 GB (~$450). يوفّر RTX 3090 24 GB المستعمل (~$820–1,130) سعة 24 جيجابايت لنماذج فئة 30B، لكن البطاقة المستعملة قد يكون لها سجل تعدين من 2021–22، وهي تستهلك 340 واط — لذا ما لم تتمكن من فحص البطاقة، فإن RTX 5060 Ti 16 GB الجديد (~$630) أو RX 7800 XT المستعمل (~$345) هو الخيار الأأمن.',
           },
           {
             q: 'ما الفرق بين RTX 3060 12 GB وإصدار 8 جيجابايت؟',
@@ -1740,9 +1740,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'Qual é a melhor GPU por custo-benefício para LLMs locais no Japão?',
     seoTitle: 'Melhor GPU custo-benefício para LLM local Japão 2026: RTX 3060',
     metaDescription:
-      'RTX 3060 12 GB é a melhor GPU por custo-benefício no Japão (~R$1.450). RTX 3090 usada ~R$4.180–5.790, mas a série 30 sofreu mineração — a RTX 5060 Ti 16 GB nova é mais segura.',
+      'RTX 3060 12 GB é a melhor GPU por custo-benefício no Japão (~R$1.450). A RTX 3090 usada (~R$4.180–5.790) pode ter sido usada em mineração; a RTX 5060 Ti 16 GB nova tem menos risco.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -1755,7 +1755,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '5 min de leitura',
     leadAnswerBlock:
-      'No Japão, a RTX 3060 12 GB oferece o melhor custo-benefício (nova ~R$1.450, usada ~R$870). 12 GB VRAM executa modelos 7B a 20–25 tok/s, disponível na Tsukumo e Dospara em Akihabara. Uma RTX 3090 24 GB usada custa agora ~R$4.180–5.790 — mas a maioria das placas da série 30 foi muito usada no boom de mineração de 2021–22, então, por custo-benefício, uma RTX 5060 Ti 16 GB nova (~R$3.220) ou uma RX 7800 XT usada (~R$1.740) é a escolha mais segura. (Preços em reais convertidos; importar ao Brasil ainda soma frete e impostos.)',
+      'No Japão, a RTX 3060 12 GB oferece o melhor custo-benefício (nova ~R$1.450, usada ~R$870). 12 GB VRAM executa modelos 7B a 20–25 tok/s, disponível na Tsukumo e Dospara em Akihabara. Uma RTX 3090 24 GB usada custa agora ~R$4.180–5.790 — mas a série 30 estava à venda no boom de mineração de 2021–22 e uma placa usada pode ter sido usada para minerar; então, por custo-benefício, uma RTX 5060 Ti 16 GB nova (~R$3.220) ou uma RX 7800 XT usada (~R$1.740) é a escolha mais segura. (Preços em reais convertidos; importar ao Brasil ainda soma frete e impostos.)',
     toc: [
       { label: 'GPUs por faixa de preço no Japão', anchor: '#gpus-by-price' },
       { label: 'Guia de compra no Japão', anchor: '#buying-guide' },
@@ -1800,7 +1800,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'La RTX 3060 12 GB (~R$1.450 nueva) es la mejor GPU por custo-benefício no Japón.',
         bullets: [
           'RTX 3060 12 GB: ~R$1.450 nueva / ~R$870 usada — melhor valor para modelos 7B.',
-          'RTX 3090 24 GB usada ~R$4.180–5.790 — série 30 desgastada por mineração; RTX 5060 Ti 16 GB nova é mais segura.',
+          'RTX 3090 24 GB usada ~R$4.180–5.790 — possível histórico de mineração; RTX 5060 Ti 16 GB nova é mais segura.',
         ],
         updatedDate: '2026-07',
       },
@@ -1811,8 +1811,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB: ~R$1.450 nova / ~R$870 usada — melhor valor para modelos 7B a 20-25 tok/s.',
           'RTX 4060 Ti 16 GB: ~R$2.320 nova / ~R$1.770 usada — acesso a modelos 13B a 18-22 tok/s.',
-          'RTX 3090 24 GB usada ~R$4.180–5.790 — série 30 majoritariamente desgastada por mineração; 340W, evitar em apartamentos japoneses (~¥8.000/mês) a menos que possa inspecioná-la.',
-          'Escolha mais segura por custo-benefício: RTX 5060 Ti 16 GB nova (~R$3.220) ou RX 7800 XT usada (~R$1.740) — evita o risco de mineração.',
+          'RTX 3090 24 GB usada ~R$4.180–5.790 — possível histórico de mineração; 340W, evitar em apartamentos japoneses (~¥8.000/mês) a menos que possa inspecioná-la.',
+          'Escolha mais segura por custo-benefício: RTX 5060 Ti 16 GB nova (~R$3.220) ou RX 7800 XT usada (~R$1.740) — menor risco de uso em mineração.',
         ],
         updatedDate: '2026-07',
       },
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Melhor valor: RTX 3060 12 GB a ~R$1.450 nova / ~R$870 usada (maio 2026) — modelos 7B a 20-25 tok/s',
           'Médio alcance: RTX 4060 Ti 16 GB a ~R$2.320 nova — modelos 13B a 18-22 tok/s, 16 GB de margem de contexto',
           'Alternativa AMD: RX 7800 XT 16 GB a ~R$2.250 — 16 GB VRAM, Vulkan/ROCm, ideal para Linux',
-          'Cuidado: RTX 3090 24 GB usada (~R$4.180–5.790) majoritariamente desgastada por mineração; a RTX 5060 Ti 16 GB nova (~R$3.220) é mais segura',
+          'Cuidado: RTX 3090 24 GB usada (~R$4.180–5.790) com possível histórico de mineração; a RTX 5060 Ti 16 GB nova (~R$3.220) é mais segura',
           'Usados: Mercari (メルカリ), Yahoo Auctions (Yahoo!オークション), Janpara (じゃんぱら) em Akihabara',
         ],
         snippetBlocks: [
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24 GB',
             'Preço nova / usada (R$)': '— / ~R$4.180–5.790',
-            'Melhor para': 'Modelos 30B+ (CUIDADO: majoritariamente desgastada por mineração; 340W, quente demais para apartamentos)',
+            'Melhor para': 'Modelos 30B+ (CUIDADO: verifique o histórico de mineração; 340W, quente demais para apartamentos)',
           },
         ],
         callouts: [
@@ -1893,7 +1893,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — usada ~R$4.180–5.790 em agosto de 2026, mas a maioria das placas da série 30 (3080/3090) rodou 24/7 durante o boom de mineração de 2021–22, então o estoque usado é uma aposta. Também consome 340W (~¥8.000/mês a ¥31/kWh no Japão). Compre somente se puder inspecionar a placa e tiver um quarto dedicado e bem ventilado — caso contrário, uma RTX 5060 Ti 16 GB nova (~R$3.220) é a opção mais segura.',
+            text: 'RTX 3090 24 GB — usada ~R$4.180–5.790 em agosto de 2026, mas a série 30 (3080/3090) estava à venda durante o boom de mineração de 2021–22, então uma placa usada pode ter sido usada para minerar. Também consome 340W (~¥8.000/mês a ¥31/kWh no Japão). Compre somente se puder inspecionar a placa e tiver um quarto dedicado e bem ventilado — caso contrário, uma RTX 5060 Ti 16 GB nova (~R$3.220) é a opção mais segura.',
           },
         ],
         items: [
@@ -1978,7 +1978,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Qual é a GPU com melhor custo-benefício (コスパ) para LLMs locais no Japão em 2026?',
-            a: 'Para a maioria das pessoas, a RTX 3060 12 GB (~R$1.450 nova, ~R$870 usada) é a melhor escolha por custo-benefício — 12 GB de VRAM executam qualquer modelo 7B a 20–25 tok/s sem configurar CUDA. Para modelos 13B, suba para a RTX 4060 Ti 16 GB (~R$2.320). Uma RTX 3090 24 GB usada (~R$4.180–5.790) oferece 24 GB para modelos da classe 30B, mas a maioria das placas da série 30 foi desgastada por mineração em 2021–22 e consome 340W — então, a menos que você possa inspecionar a placa, uma RTX 5060 Ti 16 GB nova (~R$3.220) ou uma RX 7800 XT usada (~R$1.740) é a opção mais segura. (Preços em reais convertidos; importar ao Brasil ainda soma frete e impostos.)',
+            a: 'Para a maioria das pessoas, a RTX 3060 12 GB (~R$1.450 nova, ~R$870 usada) é a melhor escolha por custo-benefício — 12 GB de VRAM executam qualquer modelo 7B a 20–25 tok/s sem configurar CUDA. Para modelos 13B, suba para a RTX 4060 Ti 16 GB (~R$2.320). Uma RTX 3090 24 GB usada (~R$4.180–5.790) oferece 24 GB para modelos da classe 30B, mas uma usada pode ter histórico de mineração de 2021–22 e consome 340W — então, a menos que você possa inspecionar a placa, uma RTX 5060 Ti 16 GB nova (~R$3.220) ou uma RX 7800 XT usada (~R$1.740) é a opção mais segura. (Preços em reais convertidos; importar ao Brasil ainda soma frete e impostos.)',
           },
           {
             q: 'Qual é a diferença entre a RTX 3060 12 GB e a versão de 8 GB?',
@@ -2011,9 +2011,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: '일본에서 로컬 LLM용 최고의 가성비 GPU는 무엇입니까?',
     seoTitle: '일본 로컬 LLM 가성비 최고 GPU 2026: RTX 3060',
     metaDescription:
-      'RTX 3060 12 GB는 일본 로컬 LLM 가성비 최고 GPU(~$285)입니다. 중고 RTX 3090은 ~$820–1,130이지만 30 시리즈는 채굴로 혹사됨 — 신품 RTX 5060 Ti 16 GB가 더 안전한 선택입니다.',
+      'RTX 3060 12 GB는 일본 로컬 LLM 가성비 최고 GPU(~$285)입니다. 중고 RTX 3090은 ~$820–1,130이지만 채굴 이력이 있을 수 있으며, 신품 RTX 5060 Ti 16 GB가 위험이 더 낮습니다.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     current_models_mentioned: [],
@@ -2026,7 +2026,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '5분 분량',
     leadAnswerBlock:
-      '일본에서 RTX 3060 12 GB는 최고의 가격 대비 성능을 제공합니다 (신품 ~$285, 중고 ~$170). 12 GB VRAM으로 7B 모델을 20-25 tok/s로 실행할 수 있으며, 아키하바라의 Tsukumo 및 Dospara에서 구입 가능합니다. 중고 RTX 3090 24 GB는 현재 ~$820–1,130이지만, 대부분의 30 시리즈 카드는 2021–22년 채굴 붐에서 심하게 사용되었으므로, 가성비 측면에서는 신품 RTX 5060 Ti 16 GB(~$630) 또는 중고 RX 7800 XT(~$345)가 더 안전한 선택입니다.',
+      '일본에서 RTX 3060 12 GB는 최고의 가격 대비 성능을 제공합니다 (신품 ~$285, 중고 ~$170). 12 GB VRAM으로 7B 모델을 20-25 tok/s로 실행할 수 있으며, 아키하바라의 Tsukumo 및 Dospara에서 구입 가능합니다. 중고 RTX 3090 24 GB는 현재 ~$820–1,130이지만, 30 시리즈는 2021–22년 채굴 붐 당시 판매 중이었으므로 중고 카드는 채굴에 사용되었을 수 있습니다. 따라서 가성비 측면에서는 신품 RTX 5060 Ti 16 GB(~$630) 또는 중고 RX 7800 XT(~$345)가 더 안전한 선택입니다.',
     toc: [
       { label: '일본의 가격대별 GPU', anchor: '#gpus-by-price' },
       { label: '일본 구매 가이드', anchor: '#buying-guide' },
@@ -2042,8 +2042,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'RTX 3060 12 GB: 신품 ~$285 / 중고 ~$170 — 7B 모델 20-25 tok/s 최고 가성비',
           'RTX 4060 Ti 16 GB: 신품 ~$450 / 중고 ~$345 — 13B 모델 18-22 tok/s 지원',
-          'RTX 3090 24 GB 중고 ~$820–1,130 — 채굴로 혹사된 30 시리즈가 대부분; 340W로 일본 원룸에서는 비추천(전기료 ~¥2,604/월), 직접 검수 가능한 경우에만',
-          '더 안전한 가성비 선택: 신품 RTX 5060 Ti 16 GB(~$630) 또는 중고 RX 7800 XT(~$345) — 채굴 혹사 위험 회피',
+          'RTX 3090 24 GB 중고 ~$820–1,130 — 채굴 이력 가능성; 340W로 일본 원룸에서는 비추천(전기료 ~¥2,604/월), 직접 검수 가능한 경우에만',
+          '더 안전한 가성비 선택: 신품 RTX 5060 Ti 16 GB(~$630) 또는 중고 RX 7800 XT(~$345) — 채굴 이력 위험 감소',
         ],
         updatedDate: '2026-07',
       },
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '최고 가성비: RTX 3060 12 GB 신품 ~$285 / 중고 ~$170 (2026년 8월) — 7B 모델 20-25 tok/s',
           '중급형: RTX 4060 Ti 16 GB 신품 ~$450 — 13B 모델 18-22 tok/s, 16 GB 여유',
           'AMD 대안: RX 7800 XT 16 GB ~$345 — 16 GB VRAM, Vulkan/ROCm, Linux에 최적',
-          '주의: 중고 RTX 3090 24 GB(~$820–1,130)는 채굴로 혹사된 경우가 대부분; 신품 RTX 5060 Ti 16 GB(~$630)가 더 안전',
+          '주의: 중고 RTX 3090 24 GB(~$820–1,130)는 채굴 이력이 있을 수 있음; 신품 RTX 5060 Ti 16 GB(~$630)가 더 안전',
           '중고 구입처: Mercari (メルカリ), Yahoo Auctions (Yahoo!オークション), Janpara (じゃんぱら) — 아키하바라',
         ],
         snippetBlocks: [
@@ -2102,7 +2102,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             'GPU + VRAM': 'RTX 3090 24 GB',
             '신품 / 중고 가격 (USD)': '— / ~$820–1,130',
-            '추천 용도': '30B+ 모델 (주의: 채굴 혹사가 대부분; 340W, 원룸에서 발열 과다)',
+            '추천 용도': '30B+ 모델 (주의: 채굴 이력 확인; 340W, 원룸에서 발열 과다)',
           },
         ],
         callouts: [
@@ -2124,7 +2124,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'warning',
-            text: 'RTX 3090 24 GB — 2026년 8월 기준 중고 ~$820–1,130이지만, 대부분의 30 시리즈 카드(3080/3090)는 2021–22년 채굴 붐에서 24시간 가동되어 중고 재고는 도박에 가깝습니다. 또한 340W(¥31/kWh 기준 월 ~¥2,604 전기료)를 소비합니다. 카드를 직접 검수할 수 있고 전용 환기 공간이 있는 경우에만 구입하십시오 — 그렇지 않다면 신품 RTX 5060 Ti 16 GB(~$630)가 더 안전한 가성비 선택입니다.',
+            text: 'RTX 3090 24 GB — 2026년 8월 기준 중고 ~$820–1,130이지만, 30 시리즈(3080/3090)는 2021–22년 채굴 붐 당시 판매 중이었으므로 중고 카드는 채굴에 사용되었을 수 있습니다. 또한 340W(¥31/kWh 기준 월 ~¥2,604 전기료)를 소비합니다. 카드를 직접 검수할 수 있고 전용 환기 공간이 있는 경우에만 구입하십시오 — 그렇지 않다면 신품 RTX 5060 Ti 16 GB(~$630)가 더 안전한 가성비 선택입니다.',
           },
         ],
         items: [
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '2026년 일본에서 로컬 LLM용으로 가성비(コスパ)가 가장 좋은 GPU는 무엇입니까?',
-            a: '대부분의 사용자에게는 RTX 3060 12 GB(신품 ~$285, 중고 ~$170)가 가성비 최고입니다 — 12 GB VRAM으로 CUDA 설정 없이 모든 7B 모델을 20–25 tok/s로 실행합니다. 13B 모델이 필요하면 RTX 4060 Ti 16 GB(~$450)로 업그레이드하십시오. 중고 RTX 3090 24 GB(~$820–1,130)는 30B급 모델용 24 GB를 제공하지만, 대부분의 30 시리즈 카드는 2021–22년 채굴로 혹사되었고 340W를 소비합니다 — 따라서 카드를 직접 검수할 수 없다면 신품 RTX 5060 Ti 16 GB(~$630) 또는 중고 RX 7800 XT(~$345)가 더 안전한 선택입니다.',
+            a: '대부분의 사용자에게는 RTX 3060 12 GB(신품 ~$285, 중고 ~$170)가 가성비 최고입니다 — 12 GB VRAM으로 CUDA 설정 없이 모든 7B 모델을 20–25 tok/s로 실행합니다. 13B 모델이 필요하면 RTX 4060 Ti 16 GB(~$450)로 업그레이드하십시오. 중고 RTX 3090 24 GB(~$820–1,130)는 30B급 모델용 24 GB를 제공하지만, 중고 카드는 2021–22년 채굴 이력이 있을 수 있으며 340W를 소비합니다 — 따라서 카드를 직접 검수할 수 없다면 신품 RTX 5060 Ti 16 GB(~$630) 또는 중고 RX 7800 XT(~$345)가 더 안전한 선택입니다.',
           },
           {
             q: 'RTX 3060 12 GB와 8 GB 버전의 차이점은 무엇입니까?',

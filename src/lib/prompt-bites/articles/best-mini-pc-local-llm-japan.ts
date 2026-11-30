@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC Local LLM Japan 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Best mini PCs for local LLMs in Japan: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~¥65,000–85,000). Plus Geekom/Acemagic and a Ryzen AI Max+ 395 step-up for 70B and light fine-tuning.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     last_full_refresh: '2026-08-26',
@@ -58,7 +58,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Top 3 Mini PCs Available in Japan',
         content: [
           '<strong>Three AMD-based mini PCs with 32 GB DDR5 RAM are the best options for local LLM inference available through Amazon.co.jp and major Japanese retailers — all priced between ¥65,000 and ¥85,000.</strong> Each carries a Ryzen 7000-series APU with AMD Radeon 780M integrated graphics. Ollama supports Vulkan acceleration on the Radeon 780M, meaning all three run GPU-accelerated inference without a discrete GPU or special driver setup on Linux.',
-          'The table below compares the three models on CPU, RAM, Japan price, and measured inference speed on a 7B Q4 model. Prices — verify before purchase.',
+          'The table below compares the three models on CPU, RAM, Japan price, and approximate inference speed on a 7B Q4 model. No test setup is documented for the speed figures, so treat them as unverified. Prices — verify before purchase.',
         ],
         columns: ['Model', 'CPU + RAM', 'Japan Price', 'LLM Speed (7B Q4)'],
         rows: [
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini-PC lokale LLMs Japan 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Beste Mini-PCs für lokale LLMs in Japan: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Dazu Geekom/Acemagic und ein Ryzen AI Max+ 395 als Upgrade für 70B und leichtes Fine-Tuning.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -186,7 +186,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Die 3 besten Mini-PCs (in Japan erhältlich)',
         content: [
           '<strong>Stand Mai 2026 sind drei AMD-basierte Mini-PCs mit 32 GB DDR5 RAM die besten Optionen für lokale LLM-Inferenz in Japan — erhältlich über Amazon.co.jp und japanische Großhändler zu Preisen zwischen ¥65.000 und ¥85.000 (€540–€700 auf Amazon.de).</strong> Alle drei verfügen über einen Ryzen-7000er-APU mit AMD Radeon 780M integrierter Grafik. Ollama unterstützt Vulkan-Beschleunigung auf dem Radeon 780M, das heißt alle drei laufen GPU-beschleunigte Inferenz ohne diskrete GPU.',
-          'Die folgende Tabelle vergleicht die drei Modelle nach CPU, RAM, Japan-Preis und gemessener Inferenzgeschwindigkeit bei einem 7B-Q4-Modell. Preise Stand Mai 2026 — vor dem Kauf prüfen.',
+          'Die folgende Tabelle vergleicht die drei Modelle nach CPU, RAM, Japan-Preis und ungefährer Inferenzgeschwindigkeit bei einem 7B-Q4-Modell. Für die Geschwindigkeitswerte ist kein Testaufbau dokumentiert; betrachten Sie sie als nicht verifiziert. Preise Stand Mai 2026 — vor dem Kauf prüfen.',
         ],
         columns: ['Modell', 'CPU + RAM', 'Preis Japan', 'LLM-Geschwindigkeit (7B Q4)'],
         rows: [
@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC LLM local Japon 2026 : Beelink, Minisforum, GMKtec',
     metaDescription: 'Meilleurs mini PC pour LLM locaux au Japon : Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Plus Geekom/Acemagic et un Ryzen AI Max+ 395 pour le 70B et le fine-tuning léger.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Les 3 meilleurs mini PC disponibles au Japon',
         content: [
           '<strong>En mai 2026, trois mini PC AMD avec 32 Go de RAM DDR5 sont les meilleures options pour l\'inférence LLM locale disponibles via Amazon.co.jp et les principaux distributeurs japonais — tous entre ¥65 000 et ¥85 000 (environ €540–€700).</strong> Chacun intègre un APU Ryzen série 7000 avec iGPU AMD Radeon 780M. Ollama supporte l\'accélération Vulkan sur le Radeon 780M, ce qui signifie que les trois exécutent l\'inférence accélérée par GPU sans GPU discret.',
-          'Le tableau ci-dessous compare les trois modèles sur CPU, RAM, prix au Japon et vitesse d\'inférence mesurée sur un modèle 7B Q4. Prix en mai 2026 — vérifiez avant achat.',
+          'Le tableau ci-dessous compare les trois modèles sur CPU, RAM, prix au Japon et vitesse d\'inférence approximative sur un modèle 7B Q4. Aucune configuration de test n\'est documentée pour ces vitesses : considérez-les comme non vérifiées. Prix en mai 2026 — vérifiez avant achat.',
         ],
         columns: ['Modèle', 'CPU + RAM', 'Prix Japon', 'Vitesse LLM (7B Q4)'],
         rows: [
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本ローカルLLMミニPC 2026：Beelink・Minisforum・GMKtec',
     metaDescription: '日本でローカルLLMに最適なミニPC：Beelink SER7、MINISFORUM UM790 Pro、GMKtec NucBox K6（約¥65,000〜85,000）。GeekomやAcemagic、さらに70Bや軽いファインチューニング向けにRyzen AI Max+ 395へのステップアップも。',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '日本で買えるおすすめミニPC 3選',
         content: [
           '<strong>2026年5月時点で、32 GB DDR5 RAMを搭載したAMDベースのミニPC 3機種が、Amazon.co.jpや主要な日本の小売店を通じて入手可能なローカルLLM推論向けの最良選択肢です — 価格はいずれも¥65,000〜¥85,000です。</strong>各機種はRyzen 7000シリーズAPUにAMD Radeon 780Mの統合グラフィックスを搭載しています。OllamaはRadeon 780MのVulkanアクセラレーションをサポートしており、専用GPUや特別なドライバーセットアップなしでGPUアクセラレーション推論を実行できます。',
-          '以下の表では、CPU、RAM、日本での価格、7B Q4モデルでの測定済み推論速度の観点で3機種を比較します。価格は2026年5月時点 — 購入前に必ずご確認ください。',
+          '以下の表では、CPU、RAM、日本での価格、7B Q4モデルでのおおよその推論速度の観点で3機種を比較します。速度の数値はテスト構成が記載されていないため、未検証の目安としてご覧ください。価格は2026年5月時点 — 購入前に必ずご確認ください。',
         ],
         columns: ['モデル', 'CPU + RAM', '日本価格', 'LLM速度（7B Q4）'],
         rows: [
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC LLMs locales Japón 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Mejores mini PC para LLMs locales en Japón: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Más Geekom/Acemagic y un Ryzen AI Max+ 395 para 70B y fine-tuning ligero.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Los 3 mejores mini PC disponibles en Japón',
         content: [
           '<strong>A mayo de 2026, tres mini PC AMD con 32 GB de RAM DDR5 son las mejores opciones para inferencia de LLM local disponibles en Amazon.co.jp y los principales retailers japoneses — todos con precios entre ¥65.000 y ¥85.000 (~€540–€700 en Amazon.es).</strong> Cada uno incluye un APU de la serie Ryzen 7000 con gráficos integrados AMD Radeon 780M. Ollama soporta aceleración Vulkan en el Radeon 780M, lo que significa que los tres ejecutan inferencia acelerada por GPU sin GPU dedicada ni configuración especial de drivers en Linux.',
-          'La tabla a continuación compara los tres modelos en CPU, RAM, precio en Japón y velocidad de inferencia medida en un modelo 7B Q4. Precios a mayo de 2026 — verifica antes de comprar.',
+          'La tabla a continuación compara los tres modelos en CPU, RAM, precio en Japón y velocidad de inferencia aproximada en un modelo 7B Q4. No hay una configuración de prueba documentada para estas velocidades, así que considéralas no verificadas. Precios a mayo de 2026 — verifica antes de comprar.',
         ],
         columns: ['Modelo', 'CPU + RAM', 'Precio en Japón', 'Velocidad LLM (7B Q4)'],
         rows: [
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mini PC LLMs locais Japão 2026: Beelink, Minisforum, GMKtec',
     metaDescription: 'Melhores mini PCs para LLMs locais no Japão: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~R$ 3.200–4.200). Mais Geekom/Acemagic e um Ryzen AI Max+ 395 para 70B e fine-tuning leve.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Os 3 melhores mini PCs disponíveis no Japão',
         content: [
           '<strong>Em maio de 2026, três mini PCs AMD com 32 GB de RAM DDR5 são as melhores opções para inferência de LLM local disponíveis na Amazon.co.jp e nos principais varejistas japoneses — todos com preços entre ¥65.000 e ¥85.000 (~R$ 3.200–R$ 4.200 no varejo brasileiro).</strong> Cada um inclui um APU da série Ryzen 7000 com gráficos integrados AMD Radeon 780M. O Ollama suporta aceleração Vulkan no Radeon 780M, o que significa que os três executam inferência acelerada por GPU sem GPU dedicada nem configuração especial de drivers no Linux.',
-          'A tabela abaixo compara os três modelos em CPU, RAM, preço no Japão e velocidade de inferência medida em um modelo 7B Q4. Preços em maio de 2026 — verifique antes de comprar.',
+          'A tabela abaixo compara os três modelos em CPU, RAM, preço no Japão e velocidade de inferência aproximada em um modelo 7B Q4. Não há configuração de teste documentada para essas velocidades; considere-as não verificadas. Preços em maio de 2026 — verifique antes de comprar.',
         ],
         columns: ['Modelo', 'CPU + RAM', 'Preço no Japão', 'Velocidade LLM (7B Q4)'],
         rows: [
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本本地LLM迷你电脑2026：Beelink、Minisforum、GMKtec',
     metaDescription: '日本本地LLM最佳迷你电脑：Beelink SER7、MINISFORUM UM790 Pro、GMKtec NucBox K6（约$420–540）。另有Geekom/Acemagic，以及面向70B和轻量微调的Ryzen AI Max+ 395进阶之选。',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '日本可购买的前三名迷你电脑',
         content: [
           '<strong>截至2026年5月，三款搭载32 GB DDR5内存的AMD迷你电脑是通过亚马逊和主要日本零售商可获取的本地LLM推理最佳选择 — 价格在¥65,000至¥85,000日元（约$420至$540 USD）之间。</strong>三款均搭载Ryzen 7000系列APU与AMD Radeon 780M集成显卡。Ollama支持Radeon 780M的Vulkan加速，即三款均可在无独立GPU的情况下运行GPU加速推理。',
-          '下表从CPU、内存、日本价格和7B Q4模型测量推理速度四个维度比较三款产品。价格为2026年5月数据——购买前请核实最新价格。',
+          '下表从CPU、内存、日本价格和7B Q4模型大致推理速度四个维度比较三款产品。速度数据没有记录测试环境，请视为未经验证的参考值。价格为2026年5月数据——购买前请核实最新价格。',
         ],
         columns: ['型号', 'CPU + 内存', '日本价格', 'LLM速度（7B Q4）'],
         rows: [
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل جهاز مصغر لـ⁨LLM⁩ في اليابان ⁨2026⁩: ⁨Beelink⁩، ⁨Minisforum⁩، ⁨GMKtec⁩',
     metaDescription: 'أفضل الأجهزة المصغرة لنماذج ⁨LLM⁩ المحلية في اليابان: ⁨Beelink SER7⁩، ⁨MINISFORUM UM790 Pro⁩، ⁨GMKtec NucBox K6⁩ (~⁨$420–540⁩). إضافة إلى ⁨Geekom/Acemagic⁩ وترقية ⁨Ryzen AI Max+ 395⁩ لنماذج ⁨70B⁩ والضبط الدقيق الخفيف.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -954,7 +954,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'أفضل 3 أجهزة مصغرة متاحة في اليابان',
         content: [
           '<strong>اعتباراً من مايو 2026، ثلاثة أجهزة مصغرة AMD بـ32 GB DDR5 RAM هي أفضل خيارات الاستدلال المحلي على نماذج اللغة الكبيرة المتاحة عبر Amazon.co.jp وكبار تجار التجزئة اليابانيين — بأسعار تتراوح بين ¥65.000 و¥85.000 (~$420–$540 USD).</strong> كل منها يحتوي APU من سلسلة Ryzen 7000 مع رسوميات مدمجة AMD Radeon 780M. Ollama يدعم تسريع Vulkan على Radeon 780M، أي الأجهزة الثلاثة تشغّل الاستدلال المسرّع بـGPU دون GPU مخصصة أو إعداد خاص للتعريفات.',
-          'الجدول أدناه يقارن الأجهزة الثلاثة من حيث CPU، وRAM، والسعر في اليابان، وسرعة الاستدلال المقاسة على نموذج 7B Q4. الأسعار كما في مايو 2026 — تحقق قبل الشراء.',
+          'الجدول أدناه يقارن الأجهزة الثلاثة من حيث CPU، وRAM، والسعر في اليابان، وسرعة الاستدلال التقريبية على نموذج 7B Q4. لا يوجد إعداد اختبار موثّق لأرقام السرعة، لذا تعامل معها على أنها غير متحقق منها. الأسعار كما في مايو 2026 — تحقق قبل الشراء.',
         ],
         columns: ['الطراز', 'CPU + RAM', 'السعر في اليابان', 'سرعة النموذج (7B Q4)'],
         rows: [
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '일본 로컬 LLM 미니 PC 2026: Beelink, Minisforum, GMKtec',
     metaDescription: '일본 로컬 LLM용 최고의 미니 PC: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~$420–540). Geekom/Acemagic 대안과 70B 및 경량 파인튜닝용 Ryzen AI Max+ 395 상위 옵션도 포함.',
     publishDate: '2026-05-27',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-27',
     current_models_mentioned: [],
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '일본에서 구입 가능한 상위 3개 미니 PC',
         content: [
           '<strong>2026년 5월 현재, 32 GB DDR5 RAM을 탑재한 세 종류의 AMD 기반 미니 PC가 Amazon.co.jp 및 일본 주요 소매점에서 구입할 수 있는 로컬 LLM 추론의 최고 선택입니다 — 모두 ¥65,000에서 ¥85,000 사이의 가격입니다.</strong> 각 제품에는 AMD Radeon 780M 통합 그래픽이 탑재된 Ryzen 7000 시리즈 APU가 포함되어 있습니다. Ollama는 Radeon 780M에서 Vulkan 가속을 지원하므로, 세 제품 모두 전용 GPU나 Linux에서의 특별한 드라이버 설정 없이 GPU 가속 추론을 실행할 수 있습니다.',
-          '아래 표는 CPU, RAM, 일본 가격 및 7B Q4 모델에서 측정된 추론 속도 기준으로 세 모델을 비교합니다. 가격은 2026년 5월 기준입니다 — 구매 전 확인하십시오.',
+          '아래 표는 CPU, RAM, 일본 가격 및 7B Q4 모델의 대략적인 추론 속도 기준으로 세 모델을 비교합니다. 속도 수치는 테스트 환경이 기록되어 있지 않으므로 검증되지 않은 참고값으로 보십시오. 가격은 2026년 5월 기준입니다 — 구매 전 확인하십시오.',
         ],
         columns: ['모델', 'CPU + RAM', '일본 가격', 'LLM 속도 (7B Q4)'],
         rows: [
