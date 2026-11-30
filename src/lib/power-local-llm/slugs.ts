@@ -614,6 +614,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'zero1llm-review':                          'zero1llm-review',
   'speechbrain-review':                       'speechbrain-review',
   'localmcp-review':                          'localmcp-review',
+  'mcp-spec-changes-local-ai':                'mcp-spec-changes-local-ai',
   'libredb-studio-review':                    'libredb-studio-review',
   'openrag-review':                           'openrag-review',
   'arynwood-mcp-review':                      'arynwood-mcp-review',

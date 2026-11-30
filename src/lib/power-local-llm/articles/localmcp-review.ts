@@ -296,6 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
+          '[MCP 2026-07-28: What Changed and What It Means for Local AI Users](/power-local-llm/mcp-spec-changes-local-ai)',
           '[Jarvis Review](/power-local-llm/jarvis-mac-review) — an offline-first macOS voice assistant.',
           '[nanobot Review](/power-local-llm/nanobot-review) — a self-hosted personal agent with MCP tools.',
           '[Odysseus Review](/power-local-llm/odysseus-review) — a local-first workspace for chat, agents and documents.',
@@ -621,6 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
+          '[MCP 2026-07-28: Was sich ändert und was das für lokale KI bedeutet](/de/power-local-llm/mcp-spec-changes-local-ai)',
           '[Jarvis-Rezension](/de/power-local-llm/jarvis-mac-review) — ein offline-orientierter Sprachassistent für macOS.',
           '[nanobot-Rezension](/de/power-local-llm/nanobot-review) — ein selbst gehosteter persönlicher Agent mit MCP-Werkzeugen.',
           '[Odysseus-Rezension](/de/power-local-llm/odysseus-review) — ein Local-First-Arbeitsbereich für Chat, Agenten und Dokumente.',
@@ -914,6 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
+          '[MCP 2026-07-28: qué cambió y qué significa para la IA local](/es/power-local-llm/mcp-spec-changes-local-ai)',
           '[Reseña de Jarvis](/es/power-local-llm/jarvis-mac-review) — un asistente de voz para macOS orientado al uso sin conexión.',
           '[Reseña de nanobot](/es/power-local-llm/nanobot-review) — un agente personal autoalojado con herramientas MCP.',
           '[Reseña de Odysseus](/es/power-local-llm/odysseus-review) — un espacio de trabajo local para chat, agentes y documentos.',
@@ -1207,6 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
+          '[MCP 2026-07-28 : ce qui change pour l’IA locale](/fr/power-local-llm/mcp-spec-changes-local-ai)',
           '[Test de Jarvis](/fr/power-local-llm/jarvis-mac-review) — un assistant vocal macOS orienté hors ligne.',
           '[Test de nanobot](/fr/power-local-llm/nanobot-review) — un agent personnel auto-hébergé avec outils MCP.',
           '[Test d\'Odysseus](/fr/power-local-llm/odysseus-review) — un espace de travail local pour le chat, les agents et les documents.',
@@ -1500,6 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          '[MCP 2026-07-28：変更点とローカルAIユーザーへの影響](/ja/power-local-llm/mcp-spec-changes-local-ai)',
           '[Jarvisレビュー](/ja/power-local-llm/jarvis-mac-review) — オフライン重視のmacOS向け音声アシスタント。',
           '[nanobotレビュー](/ja/power-local-llm/nanobot-review) — MCPツールを備えたセルフホスト型のパーソナルエージェント。',
           '[Odysseusレビュー](/ja/power-local-llm/odysseus-review) — チャット・エージェント・文書のためのローカルファーストなワークスペース。',
@@ -1793,6 +1798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
+          '[MCP 2026-07-28: o que mudou e o que isso significa para IA local](/pt/power-local-llm/mcp-spec-changes-local-ai)',
           '[Análise do Jarvis](/pt/power-local-llm/jarvis-mac-review) — um assistente de voz para macOS voltado ao uso offline.',
           '[Análise do nanobot](/pt/power-local-llm/nanobot-review) — um agente pessoal auto-hospedado com ferramentas MCP.',
           '[Análise do Odysseus](/pt/power-local-llm/odysseus-review) — um espaço de trabalho local para chat, agentes e documentos.',
@@ -2086,6 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
+          '[MCP 2026-07-28: ما الذي تغيّر وماذا يعني لمستخدمي الذكاء الاصطناعي المحلي](/ar/power-local-llm/mcp-spec-changes-local-ai)',
           '[مراجعة Jarvis](/ar/power-local-llm/jarvis-mac-review) — مساعد صوتي لـ macOS يركّز على العمل دون اتصال.',
           '[مراجعة nanobot](/ar/power-local-llm/nanobot-review) — وكيل شخصي مستضاف ذاتيًا بأدوات MCP.',
           '[مراجعة Odysseus](/ar/power-local-llm/odysseus-review) — مساحة عمل محلية أولًا للدردشة والوكلاء والمستندات.',
@@ -2379,6 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
+          '[MCP 2026-07-28：有哪些变化，对本地 AI 用户意味着什么](/zh/power-local-llm/mcp-spec-changes-local-ai)',
           '[Jarvis 评测](/zh/power-local-llm/jarvis-mac-review) — 以离线为主的 macOS 语音助手。',
           '[nanobot 评测](/zh/power-local-llm/nanobot-review) — 带 MCP 工具的自托管个人智能体。',
           '[Odysseus 评测](/zh/power-local-llm/odysseus-review) — 面向聊天、智能体和文档的本地优先工作区。',
@@ -2672,6 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
+          '[MCP 2026-07-28: 변경 사항과 로컬 AI 사용자에게 미치는 영향](/ko/power-local-llm/mcp-spec-changes-local-ai)',
           '[Jarvis 리뷰](/ko/power-local-llm/jarvis-mac-review) — 오프라인 중심의 macOS 음성 어시스턴트.',
           '[nanobot 리뷰](/ko/power-local-llm/nanobot-review) — MCP 도구를 갖춘 셀프호스팅 개인 에이전트.',
           '[Odysseus 리뷰](/ko/power-local-llm/odysseus-review) — 채팅, 에이전트, 문서를 위한 로컬 우선 워크스페이스.',

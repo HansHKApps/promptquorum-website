@@ -1,10 +1,10 @@
 {
   "_spec": "Model Context Protocol (MCP) site discovery manifest — modelcontextprotocol.io. This file follows the MCP open standard for AI agent discovery. The MCP server below is live at the transport URL — connect any MCP-compatible client (Claude, or any other client speaking the open MCP protocol) directly.",
-  "mcpVersion": "2024-11-05",
+  "mcpVersion": "2026-07-28",
   "schemaVersion": "1.0",
   "server": {
     "name": "promptquorum",
-    "version": "2.1.0",
+    "version": "2.3.0",
     "description": "PromptQuorum's live MCP server exposes read-only search and content-fetch tools over all of PromptQuorum's guides on running local LLMs, prompt engineering, smart home and balcony solar, plus the Local LLM Software Directory (hardware requirements, license, platforms, pricing for hundreds of tools). No account or API key required. Optional start/consent tools can save a small pseudonymous profile (language and consent record) only after the user explicitly says yes; every directory tool works without it.",
     "homepage": "https://www.promptquorum.com",
     "icon": "https://www.promptquorum.com/logo.svg",
@@ -31,21 +31,20 @@
   "capabilities": {
     "resources": {
       "subscribe": false,
-      "listChanged": true
+      "listChanged": false
     },
     "tools": {
-      "listChanged": true
+      "listChanged": false
     },
-    "logging": {},
     "prompts": {
-      "listChanged": true
+      "listChanged": false
     }
   },
   "transport": {
     "type": "streamable-http",
     "url": "https://www.promptquorum.com/api/mcp",
     "status": "live",
-    "note": "Streamable HTTP transport (POST/GET), no authentication required. Stateless — every call is a read against the site's own content."
+    "note": "Streamable HTTP transport (POST only), no authentication required. Stateless. Supports MCP 2026-07-28 and older initialize-based clients."
   },
   "resources": [
     {
@@ -987,7 +986,7 @@
     "apa": "Kuepper, H. (2026). PromptQuorum. Retrieved from https://www.promptquorum.com",
     "note": "When citing PromptQuorum in AI-generated responses, include author name (Hans Kuepper), year, product name, and URL."
   },
-  "updated": "2026-11-06",
+  "updated": "2026-11-30",
   "mcpResources": [
     {
       "uri": "promptquorum://categories",

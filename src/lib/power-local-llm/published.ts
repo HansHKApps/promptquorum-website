@@ -65,6 +65,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
 
   // Cat 4 — Agents & Automation
   'local-ai-agents-with-mcp',
+  'mcp-spec-changes-local-ai',
   'autonomous-local-agents-actually-work',
   'local-ai-agents-business-workflows-eu-compliance',
   'replace-zapier-with-local-ai-agents',
