@@ -14,11 +14,11 @@ Full list: `data/page-classification.csv`. One label per page, covering all its 
 | balcony-solar | 11 | 46 | 0 | 57 |
 | local-llms | 32 | 130 | 0 | 162 |
 | other | 0 | 63 | 7 | 70 |
-| power-local-llm | 62 | 474 | 0 | 536 |
+| power-local-llm | 62 | 475 | 0 | 537 |
 | prompt-bites | 51 | 76 | 0 | 127 |
 | prompt-engineering | 0 | 82 | 0 | 82 |
 | smart-home | 14 | 37 | 0 | 51 |
-| **All** | **170** | **908** | **7** | **1085** |
+| **All** | **170** | **909** | **7** | **1086** |
 
 ## By format
 
@@ -36,13 +36,13 @@ Full list: `data/page-classification.csv`. One label per page, covering all its 
 | hub | 0 | 7 | 0 | 7 |
 | ranking | 74 | 65 | 0 | 139 |
 | reference | 3 | 16 | 0 | 19 |
-| review | 18 | 420 | 0 | 438 |
+| review | 18 | 421 | 0 | 439 |
 | site-page | 0 | 10 | 0 | 10 |
 | tool | 0 | 5 | 0 | 5 |
 | utility | 0 | 0 | 7 | 7 |
-| **All** | **170** | **908** | **7** | **1085** |
+| **All** | **170** | **909** | **7** | **1086** |
 
-Pages with commission-carrying links: 1
+Pages with commission-carrying links: 0
 
 ## Warning problems
 

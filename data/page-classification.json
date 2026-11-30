@@ -3264,7 +3264,7 @@
       "warnings": [
         "article warning"
       ],
-      "paidLinks": true,
+      "paidLinks": false,
       "notes": []
     },
     {
@@ -8223,6 +8223,16 @@
     },
     {
       "path": "/power-local-llm/web-search-mcp-review",
+      "cluster": "power-local-llm",
+      "role": "content",
+      "format": "review",
+      "size": "full",
+      "warnings": [],
+      "paidLinks": false,
+      "notes": []
+    },
+    {
+      "path": "/power-local-llm/webbrain-review",
       "cluster": "power-local-llm",
       "role": "content",
       "format": "review",
