@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mcp tasks extension',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28 makes the protocol stateless: the `initialize` handshake and protocol sessions are gone, and each request states its own protocol version. If your client or server supports only one of the two styles, check that the other side still speaks it.**',
+    leadAnswerBlock: 'PromptQuorum runs its own free, public MCP server: [see its tools and how to connect](/mcp-stats). **MCP 2026-07-28 makes the protocol stateless: the `initialize` handshake and protocol sessions are gone, and each request states its own protocol version. If your client or server supports only one of the two styles, check that the other side still speaks it.**',
     quickAnswerTop: {
       en: {
         question: 'What changed in MCP 2026-07-28?',
@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mcp tasks erweiterung',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28 macht das Protokoll zustandslos: Der `initialize`-Handshake und die Protokollsitzungen entfallen, und jede Anfrage nennt ihre Protokollversion selbst. Unterstützt Ihr Client oder Server nur einen der beiden Stile, prüfen Sie, ob die Gegenseite ihn noch spricht.**',
+    leadAnswerBlock: 'PromptQuorum betreibt einen eigenen kostenlosen, öffentlichen MCP-Server: [Tools und Verbindung ansehen](/de/mcp-stats). **MCP 2026-07-28 macht das Protokoll zustandslos: Der `initialize`-Handshake und die Protokollsitzungen entfallen, und jede Anfrage nennt ihre Protokollversion selbst. Unterstützt Ihr Client oder Server nur einen der beiden Stile, prüfen Sie, ob die Gegenseite ihn noch spricht.**',
     quickAnswerTop: {
       de: {
         question: 'Was hat sich mit MCP 2026-07-28 geändert?',
@@ -652,7 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'extensión tasks mcp',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28 hace que el protocolo no tenga estado: desaparecen el saludo `initialize` y las sesiones, y cada solicitud indica su propia versión del protocolo. Si tu cliente o servidor solo admite uno de los dos estilos, comprueba que el otro lado aún lo hable.**',
+    leadAnswerBlock: 'PromptQuorum tiene su propio servidor MCP público y gratuito: [ver sus herramientas y cómo conectarse](/es/mcp-stats). **MCP 2026-07-28 hace que el protocolo no tenga estado: desaparecen el saludo `initialize` y las sesiones, y cada solicitud indica su propia versión del protocolo. Si tu cliente o servidor solo admite uno de los dos estilos, comprueba que el otro lado aún lo hable.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué cambió en MCP 2026-07-28?',
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'extension tasks mcp',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28 rend le protocole sans état : la poignée de main `initialize` et les sessions disparaissent, et chaque requête indique sa version du protocole. Si votre client ou serveur ne gère qu’un des deux styles, vérifiez que l’autre côté le parle encore.**',
+    leadAnswerBlock: 'PromptQuorum exploite son propre serveur MCP public et gratuit : [voir ses outils et comment s’y connecter](/fr/mcp-stats). **MCP 2026-07-28 rend le protocole sans état : la poignée de main `initialize` et les sessions disparaissent, et chaque requête indique sa version du protocole. Si votre client ou serveur ne gère qu’un des deux styles, vérifiez que l’autre côté le parle encore.**',
     quickAnswerTop: {
       fr: {
         question: 'Qu’est-ce qui change avec MCP 2026-07-28 ?',
@@ -1272,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mcp tasks 拡張',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28ではプロトコルがステートレスになりました。`initialize`ハンドシェイクとセッションがなくなり、各リクエストが自分のプロトコルバージョンを示します。クライアントかサーバーが片方の方式にしか対応していない場合は、相手がその方式に対応しているか確認してください。**',
+    leadAnswerBlock: 'PromptQuorumは独自の無料公開MCPサーバーを運営しています：[ツール一覧と接続方法を見る](/ja/mcp-stats)。**MCP 2026-07-28ではプロトコルがステートレスになりました。`initialize`ハンドシェイクとセッションがなくなり、各リクエストが自分のプロトコルバージョンを示します。クライアントかサーバーが片方の方式にしか対応していない場合は、相手がその方式に対応しているか確認してください。**',
     quickAnswerTop: {
       ja: {
         question: 'MCP 2026-07-28で何が変わりましたか？',
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'extensão tasks mcp',
       'server/discover',
     ],
-    leadAnswerBlock: '**O MCP 2026-07-28 torna o protocolo sem estado: o handshake `initialize` e as sessões deixam de existir, e cada requisição informa sua própria versão do protocolo. Se o seu cliente ou servidor só aceita um dos dois estilos, confira se o outro lado ainda fala esse estilo.**',
+    leadAnswerBlock: 'O PromptQuorum tem seu próprio servidor MCP público e gratuito: [veja as ferramentas e como conectar](/pt/mcp-stats). **O MCP 2026-07-28 torna o protocolo sem estado: o handshake `initialize` e as sessões deixam de existir, e cada requisição informa sua própria versão do protocolo. Se o seu cliente ou servidor só aceita um dos dois estilos, confira se o outro lado ainda fala esse estilo.**',
     quickAnswerTop: {
       pt: {
         question: 'O que mudou no MCP 2026-07-28?',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'امتداد tasks',
       'server/discover',
     ],
-    leadAnswerBlock: '**يجعل MCP 2026-07-28 البروتوكول عديم الحالة: أُلغيت مصافحة `initialize` وجلسات البروتوكول، وصار كل طلب يذكر إصدار البروتوكول بنفسه. إذا كان عميلك أو خادمك يدعم أسلوبًا واحدًا فقط، فتأكد من أن الطرف الآخر ما زال يدعمه.**',
+    leadAnswerBlock: 'يشغّل PromptQuorum خادم MCP خاصًا به، عامًا ومجانيًا: [اطّلع على أدواته وطريقة الاتصال](/ar/mcp-stats). **يجعل MCP 2026-07-28 البروتوكول عديم الحالة: أُلغيت مصافحة `initialize` وجلسات البروتوكول، وصار كل طلب يذكر إصدار البروتوكول بنفسه. إذا كان عميلك أو خادمك يدعم أسلوبًا واحدًا فقط، فتأكد من أن الطرف الآخر ما زال يدعمه.**',
     quickAnswerTop: {
       ar: {
         question: 'ما الذي تغيّر في MCP 2026-07-28؟',
@@ -2202,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mcp tasks 扩展',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28 让协议变为无状态：`initialize` 握手和协议会话被取消，每个请求自行声明协议版本。如果你的客户端或服务器只支持其中一种方式，请确认另一端是否仍支持它。**',
+    leadAnswerBlock: 'PromptQuorum 运营着自己的免费公开 MCP 服务器：[查看工具和连接方法](/zh/mcp-stats)。**MCP 2026-07-28 让协议变为无状态：`initialize` 握手和协议会话被取消，每个请求自行声明协议版本。如果你的客户端或服务器只支持其中一种方式，请确认另一端是否仍支持它。**',
     quickAnswerTop: {
       zh: {
         question: 'MCP 2026-07-28 改了什么？',
@@ -2512,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mcp tasks 확장',
       'server/discover',
     ],
-    leadAnswerBlock: '**MCP 2026-07-28에서 프로토콜은 무상태가 되었습니다. `initialize` 핸드셰이크와 프로토콜 세션이 사라지고, 각 요청이 자체 프로토콜 버전을 알립니다. 클라이언트나 서버가 한 가지 방식만 지원한다면 상대편이 그 방식을 아직 지원하는지 확인하십시오.**',
+    leadAnswerBlock: 'PromptQuorum은 자체 무료 공개 MCP 서버를 운영합니다: [도구 목록과 연결 방법 보기](/ko/mcp-stats). **MCP 2026-07-28에서 프로토콜은 무상태가 되었습니다. `initialize` 핸드셰이크와 프로토콜 세션이 사라지고, 각 요청이 자체 프로토콜 버전을 알립니다. 클라이언트나 서버가 한 가지 방식만 지원한다면 상대편이 그 방식을 아직 지원하는지 확인하십시오.**',
     quickAnswerTop: {
       ko: {
         question: 'MCP 2026-07-28에서 무엇이 바뀌었습니까?',
