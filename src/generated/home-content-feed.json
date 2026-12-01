@@ -22357,6 +22357,87 @@
   },
   {
     "lang": "en",
+    "title": "MCP 2026-07-28: What Changed and What It Means for Local AI Users",
+    "excerpt": "MCP 2026-07-28 removes the handshake and sessions and moves Tasks to an extension. What changes for local AI apps and Claude, and what our server does.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "MCP 2026-07-28: Was sich ändert und was das für lokale KI bedeutet",
+    "excerpt": "MCP 2026-07-28 streicht Handshake und Sitzungen und lagert Tasks aus. Was sich für lokale KI-Apps und Claude ändert und was unser MCP-Server umsetzt.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/de/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "MCP 2026-07-28 : ce qui change pour l’IA locale",
+    "excerpt": "MCP 2026-07-28 supprime la poignée de main et les sessions et fait de Tasks une extension. L’effet sur votre IA locale et Claude, et notre serveur.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/fr/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "MCP 2026-07-28：変更点とローカルAIユーザーへの影響",
+    "excerpt": "MCP 2026-07-28はハンドシェイクとセッションを廃止し、Tasksを拡張機能に移しました。ローカルAIアプリやClaudeへの影響と、当サイトのMCPサーバーの対応を解説します。",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/ja/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "MCP 2026-07-28：有哪些变化，对本地 AI 用户意味着什么",
+    "excerpt": "MCP 2026-07-28 取消握手和会话，并将 Tasks 移为扩展。了解它对本地 AI 应用和 Claude 的影响，以及 PromptQuorum MCP 服务器实现了哪些部分、跳过了哪些部分。",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/zh/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "MCP 2026-07-28: qué cambió y qué significa para la IA local",
+    "excerpt": "MCP 2026-07-28 elimina el saludo inicial y las sesiones y convierte Tasks en extensión. Qué cambia para tu IA local y Claude y qué hace nuestro servidor.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/es/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "MCP 2026-07-28: o que mudou e o que isso significa para IA local",
+    "excerpt": "O MCP 2026-07-28 remove o handshake e as sessões e transforma Tasks em extensão. Veja o que muda para sua IA local e o Claude e o que nosso servidor faz.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/pt/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "MCP 2026-07-28: ما الذي تغيّر وماذا يعني لمستخدمي الذكاء الاصطناعي المحلي",
+    "excerpt": "يلغي MCP 2026-07-28 المصافحة والجلسات وينقل Tasks إلى امتداد. تعرّف على أثر ذلك على تطبيقات الذكاء الاصطناعي المحلي وClaude وعلى ما ينفذه خادمنا.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/ar/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "MCP 2026-07-28: 변경 사항과 로컬 AI 사용자에게 미치는 영향",
+    "excerpt": "MCP 2026-07-28은 핸드셰이크와 세션을 없애고 Tasks를 확장으로 옮겼습니다. 로컬 AI 앱과 Claude에 미치는 영향과 PromptQuorum MCP 서버의 구현 범위를 설명합니다.",
+    "publishDate": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "/ko/power-local-llm/mcp-spec-changes-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
     "excerpt": "LM Studio vs Jan vs GPT4All compared: model library, privacy and telemetry, licenses, platforms and maintenance status. Which local AI app in 2026?",
     "publishDate": "2026-05-07",
@@ -22762,8 +22843,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 428 Tools for Running AI Locally (2026)",
-    "excerpt": "Compare 428 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 429 Tools for Running AI Locally (2026)",
+    "excerpt": "Compare 429 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/directory",
@@ -22771,8 +22852,8 @@
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 428 Apps zum lokalen Ausführen (2026)",
-    "excerpt": "Vergleichen Sie 428 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 429 Apps zum lokalen Ausführen (2026)",
+    "excerpt": "Vergleichen Sie 429 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/de/directory",
@@ -22780,8 +22861,8 @@
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 428 apps pour exécuter l'IA en local (2026)",
-    "excerpt": "Comparez 428 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 429 apps pour exécuter l'IA en local (2026)",
+    "excerpt": "Comparez 429 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/fr/directory",
@@ -22789,8 +22870,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす428のアプリ＆ツール（2026年版）",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを428件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす429のアプリ＆ツール（2026年版）",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを429件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/ja/directory",
@@ -22798,8 +22879,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：428款软件，在本地运行AI（2026）",
-    "excerpt": "对比428款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
+    "title": "本地AI工具与LLM应用目录：429款软件，在本地运行AI（2026）",
+    "excerpt": "对比429款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/zh/directory",
@@ -22807,8 +22888,8 @@
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 428 apps para ejecutar IA en local (2026)",
-    "excerpt": "Compara 428 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 429 apps para ejecutar IA en local (2026)",
+    "excerpt": "Compara 429 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/es/directory",
@@ -22816,8 +22897,8 @@
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 428 apps e ferramentas para executar IA localmente (2026)",
-    "excerpt": "Explore 428 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 429 apps e ferramentas para executar IA localmente (2026)",
+    "excerpt": "Explore 429 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/pt/directory",
@@ -22825,8 +22906,8 @@
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 428 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
-    "excerpt": "تصفّح 428 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 429 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
+    "excerpt": "تصفّح 429 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/ar/directory",
@@ -22834,8 +22915,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 428개 앱과 도구 (2026)",
-    "excerpt": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 428개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 429개 앱과 도구 (2026)",
+    "excerpt": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 429개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-11-22",
     "url": "/ko/directory",
@@ -34429,7 +34510,7 @@
     "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
     "excerpt": "Atlarix is a free AI coding agent for desktop, editor and CLI that works with local models via Ollama or LM Studio. Pricing, data flow, and who it fits.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34438,7 +34519,7 @@
     "title": "Atlarix Review: Ein kostenloser, lokal-first KI-Coding-Agent",
     "excerpt": "Atlarix ist ein kostenloser KI-Coding-Agent für Desktop, Editor und CLI mit lokalen Modellen über Ollama oder LM Studio. Preise, Datenfluss, Eignung.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/de/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34447,7 +34528,7 @@
     "title": "Atlarix : un agent de codage IA gratuit et local-first",
     "excerpt": "Atlarix : agent de codage IA gratuit (bureau, éditeur, CLI) utilisable avec des modèles locaux via Ollama ou LM Studio. Tarifs et flux de données.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/fr/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34456,7 +34537,7 @@
     "title": "Atlarixレビュー:無料でローカルファーストなAIコーディングエージェント",
     "excerpt": "Atlarixはデスクトップ・エディタ・CLIで使える無料のAIコーディングエージェントで、OllamaやLM Studio経由のローカルモデルに対応。価格、データフロー、向いている人を解説します。",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/ja/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34465,7 +34546,7 @@
     "title": "Atlarix评测:免费的本地优先AI编程代理",
     "excerpt": "Atlarix是一款免费AI编程代理,提供桌面、编辑器和CLI版本,可通过Ollama或LM Studio使用本地模型。了解其定价、数据流及适用人群。",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/zh/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34474,7 +34555,7 @@
     "title": "Atlarix: un agente de codificación IA gratuito y local-first",
     "excerpt": "Atlarix es un agente de codificación IA gratuito para escritorio, editor y CLI con modelos locales vía Ollama o LM Studio. Precio, datos y para quién es.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/es/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34483,7 +34564,7 @@
     "title": "Atlarix: um agente de codificação de IA gratuito e local-first",
     "excerpt": "Agente de IA gratuito para desktop, editor e CLI que usa modelos locais via Ollama ou LM Studio. Veja preço, fluxo de dados e para quem serve.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/pt/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34492,7 +34573,7 @@
     "title": "مراجعة Atlarix: وكيل برمجة بالذكاء الاصطناعي مجاني ومحلي أولًا",
     "excerpt": "Atlarix وكيل برمجة مجاني بالذكاء الاصطناعي لسطح المكتب والمحرر وCLI، يعمل مع النماذج المحلية عبر Ollama أو LM Studio. التسعير وتدفق البيانات ومن يناسبه.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/ar/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -34501,7 +34582,7 @@
     "title": "Atlarix 리뷰: 무료 로컬 우선 AI 코딩 에이전트",
     "excerpt": "Atlarix는 Ollama나 LM Studio의 로컬 모델과 함께 쓸 수 있는 데스크톱·에디터·CLI용 무료 AI 코딩 에이전트입니다. 가격, 데이터 흐름, 적합한 사용자를 확인하세요.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-11-29",
     "url": "/ko/power-local-llm/atlarix-review",
     "cluster": "power-local-llm"
   },
@@ -35237,7 +35318,7 @@
   {
     "lang": "en",
     "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-    "excerpt": "Compare 87 local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.",
+    "excerpt": "Compare 88 local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35246,7 +35327,7 @@
   {
     "lang": "de",
     "title": "Lokale Wissens- und Retrieval-Tools im Vergleich (2026): RAG, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche",
-    "excerpt": "87 lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.",
+    "excerpt": "88 lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/de/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35255,7 +35336,7 @@
   {
     "lang": "fr",
     "title": "Outils locaux de connaissance et de recherche comparés (2026) : RAG, chat avec documents, bases vectorielles, notes et recherche",
-    "excerpt": "Comparez 87 outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.",
+    "excerpt": "Comparez 88 outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/fr/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35264,7 +35345,7 @@
   {
     "lang": "ja",
     "title": "ローカル知識・検索ツール比較(2026):RAG、ドキュメントチャット、ベクトルデータベース、ノート、検索",
-    "excerpt": "ローカルの知識・検索ツール87種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。",
+    "excerpt": "ローカルの知識・検索ツール88種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ja/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35273,7 +35354,7 @@
   {
     "lang": "zh",
     "title": "本地知识与检索工具对比(2026):RAG、文档对话、向量数据库、笔记与搜索",
-    "excerpt": "并排对比87款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。",
+    "excerpt": "并排对比88款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/zh/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35282,7 +35363,7 @@
   {
     "lang": "es",
     "title": "Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda",
-    "excerpt": "Compara 87 herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.",
+    "excerpt": "Compara 88 herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/es/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35291,7 +35372,7 @@
   {
     "lang": "pt",
     "title": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca",
-    "excerpt": "Compare 87 ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.",
+    "excerpt": "Compare 88 ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/pt/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35300,7 +35381,7 @@
   {
     "lang": "ar",
     "title": "مقارنة أدوات المعرفة والاسترجاع المحلية (2026): RAG ومحادثة المستندات وقواعد البيانات المتجهية والملاحظات والبحث",
-    "excerpt": "قارن 87 أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.",
+    "excerpt": "قارن 88 أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ar/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35309,7 +35390,7 @@
   {
     "lang": "ko",
     "title": "로컬 지식·검색 도구 비교(2026): RAG, 문서 채팅, 벡터 데이터베이스, 노트, 검색",
-    "excerpt": "로컬 지식·검색 도구 87개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 지식·검색 도구 88개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ko/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -53219,81 +53300,81 @@
   {
     "lang": "en",
     "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
-    "excerpt": "PocketLLM Lite review: free, MIT-licensed Android app that runs models on the phone or uses your own Ollama server. Untested; sources checked.",
+    "excerpt": "PocketLLM Lite review: free, MIT-licensed Android app that runs GGUF models on the phone or uses your Ollama server. Untested; sources checked.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "PocketLLM Lite im Test: Lokale KI-Chat-App für Android",
-    "excerpt": "PocketLLM Lite im Test: kostenlose Android-App (MIT), die Modelle auf dem Telefon ausführt oder Ihren Ollama-Server nutzt. Ungetestet; Quellen geprüft.",
+    "excerpt": "PocketLLM Lite im Test: kostenlose Android-App (MIT), die GGUF-Modelle auf dem Telefon ausführt oder Ihren Ollama-Server nutzt. Ungetestet.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/de/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Test de PocketLLM Lite : appli de chat IA locale pour Android",
-    "excerpt": "Test de PocketLLM Lite : appli Android gratuite (MIT) exécutant des modèles sur le téléphone ou via votre serveur Ollama. Non testée ; sources vérifiées.",
+    "excerpt": "Test de PocketLLM Lite : appli Android gratuite (MIT) qui exécute des modèles GGUF sur le téléphone ou utilise votre serveur Ollama. Non testée.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/fr/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "PocketLLM Liteレビュー：Android向けローカルAIチャットアプリ",
-    "excerpt": "PocketLLM Liteレビュー：Cactus形式モデルを端末上で実行、または自分のOllamaサーバーを使えるMITライセンスの無料Androidアプリ。未テストで出典を確認済み。",
+    "excerpt": "PocketLLM Liteレビュー：GGUFモデルを端末上で実行でき、自分のOllamaサーバーも使える無料のMITライセンスAndroidアプリ。実機未検証、公開情報を確認。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/ja/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "PocketLLM Lite 评测：Android 本地优先 AI 聊天应用",
-    "excerpt": "PocketLLM Lite 评测：免费、MIT 许可的 Android 应用，可在手机上运行 Cactus 格式模型或使用你自己的 Ollama 服务器。未实测，已核对来源。",
+    "excerpt": "PocketLLM Lite 评测：免费、MIT 许可的 Android 应用，可在手机上运行 GGUF 模型，或使用您的 Ollama 服务器。未经实测，已核对公开资料。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/zh/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de PocketLLM Lite: app de chat con IA local para Android",
-    "excerpt": "Reseña de PocketLLM Lite: app Android gratuita (MIT) que ejecuta modelos en el teléfono o usa tu servidor Ollama. Sin probar; fuentes revisadas.",
+    "excerpt": "Reseña de PocketLLM Lite: app Android gratis (MIT) que ejecuta modelos GGUF en el teléfono o usa tu servidor Ollama. Sin probar; fuentes revisadas.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/es/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do PocketLLM Lite: app de chat com IA local para Android",
-    "excerpt": "Análise do PocketLLM Lite: app Android gratuito (MIT) que executa modelos no celular ou usa o seu servidor Ollama. Não testado; fontes conferidas.",
+    "excerpt": "Análise do PocketLLM Lite: app Android grátis (MIT) que executa modelos GGUF no celular ou usa seu servidor Ollama. Não testado; fontes checadas.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/pt/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة PocketLLM Lite: تطبيق دردشة بالذكاء الاصطناعي المحلي لـ Android",
-    "excerpt": "مراجعة PocketLLM Lite: تطبيق Android مجاني بترخيص MIT يشغّل نماذج بصيغة Cactus على الهاتف أو يستخدم خادم Ollama لديك. لم يُختبر؛ المصادر راجعناها.",
+    "excerpt": "مراجعة PocketLLM Lite: تطبيق Android مجاني برخصة MIT يشغّل نماذج GGUF على الهاتف أو يستخدم خادم Ollama الخاص بك. لم يُختبر؛ المصادر مُراجَعة.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/ar/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "PocketLLM Lite 리뷰: Android용 로컬 우선 AI 채팅 앱",
-    "excerpt": "PocketLLM Lite 리뷰: Cactus 형식 모델을 휴대폰에서 실행하거나 자체 Ollama 서버를 쓰는 무료 MIT 라이선스 Android 앱. 미테스트, 출처 확인 완료.",
+    "excerpt": "PocketLLM Lite 리뷰: GGUF 모델을 휴대폰에서 실행하거나 내 Ollama 서버를 쓰는 무료 MIT 라이선스 Android 앱. 직접 테스트하지 않았으며 공개 자료를 확인했습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-01",
     "url": "/ko/power-local-llm/pocketllm-lite-review",
     "cluster": "power-local-llm"
   },
@@ -62534,18 +62615,18 @@
   {
     "lang": "en",
     "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
-    "excerpt": "Valo review: a closed-source desktop workspace for Claude, Codex and local models. Hybrid privacy, free and Pro tiers, open questions. Not hands-on tested.",
+    "excerpt": "Valo review: a closed-source desktop workspace for Claude, Codex and local models. Hybrid privacy, free and Pro tiers, maker comment. Not hands-on tested.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Valo Rezension: Ein Desktop-Arbeitsbereich für Claude, Codex und lokale KI",
-    "excerpt": "Valo Rezension: Desktop-Arbeitsbereich für Claude, Codex und lokale Modelle, mit geschlossenem Code. Hybrid, Gratis und Pro, offene Fragen. Ungetestet.",
+    "excerpt": "Valo Rezension: Desktop-Arbeitsbereich für Claude, Codex und lokale Modelle, mit geschlossenem Code. Hybrid, Gratis und Pro, Herstellerwort. Ungetestet.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/de/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
@@ -62554,25 +62635,25 @@
     "title": "Test de Valo : un seul espace de bureau pour Claude, Codex et l’IA locale",
     "excerpt": "Test de Valo : un espace de bureau propriétaire pour Claude, Codex et des modèles locaux. Fonctionnement hybride, offres gratuite et Pro. Non testé.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/fr/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Valoレビュー：Claude・Codex・ローカルAIを一つにまとめるデスクトップ作業環境",
-    "excerpt": "ValoはClaude・Codex・ローカルモデルをまとめる非公開ソースのデスクトップアプリです。ハイブリッド構成、無料版とPro版、未解決の点を整理します。実機テストは未実施。",
+    "excerpt": "ValoはClaude・Codex・ローカルモデルをまとめる非公開ソースのデスクトップアプリです。ハイブリッド構成、無料版とPro版、開発者のコメントを紹介。実機テストは未実施。",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/ja/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Valo评测：把Claude、Codex和本地AI放进同一个桌面工作台",
-    "excerpt": "Valo评测：闭源桌面工作台，整合Claude、Codex与本地模型。采用混合模式，提供免费版和Pro版。本文说明数据去向、价格和待确认的问题，未做实机测试。",
+    "excerpt": "Valo评测：闭源桌面工作台，整合Claude、Codex与本地模型。采用混合模式，提供免费版和Pro版。本文说明数据去向、价格并附开发者评论，未做实机测试。",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/zh/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
@@ -62581,7 +62662,7 @@
     "title": "Reseña de Valo: un solo espacio de escritorio para Claude, Codex e IA local",
     "excerpt": "Reseña de Valo: espacio de escritorio de código cerrado para Claude, Codex y modelos locales. Funciona en híbrido, con planes gratis y Pro. Sin probar.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/es/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
@@ -62590,25 +62671,25 @@
     "title": "Análise do Valo: um só ambiente de desktop para Claude, Codex e IA local",
     "excerpt": "Análise do Valo: ambiente de desktop de código fechado para Claude, Codex e modelos locais. Funciona em modo híbrido, com grátis e Pro. Sem teste.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/pt/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Valo: مساحة عمل مكتبية واحدة لـ Claude وCodex والذكاء الاصطناعي المحلي",
-    "excerpt": "مراجعة Valo: مساحة عمل مكتبية مغلقة المصدر لـ Claude وCodex والنماذج المحلية. عمل هجين وخطتان مجانية وPro وأسئلة مفتوحة. لم نختبر التطبيق عمليًا.",
+    "excerpt": "مراجعة Valo: مساحة عمل مكتبية مغلقة المصدر لـ Claude وCodex والنماذج المحلية. عمل هجين وخطتان مجانية وPro وتعليق المطوّر. لم نختبر التطبيق عمليًا.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/ar/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Valo 리뷰: Claude, Codex, 로컬 AI를 한곳에 모은 데스크톱 작업 공간",
-    "excerpt": "Valo 리뷰: Claude, Codex, 로컬 모델을 묶는 비공개 소스 데스크톱 작업 공간입니다. 하이브리드 구조, 무료와 Pro, 확인할 점을 정리했습니다. 직접 테스트하지 않았습니다.",
+    "excerpt": "Valo 리뷰: Claude, Codex, 로컬 모델을 묶는 비공개 소스 데스크톱 작업 공간입니다. 하이브리드 구조, 무료와 Pro, 개발자 코멘트를 정리했습니다. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-01",
     "url": "/ko/power-local-llm/valo-review",
     "cluster": "power-local-llm"
   },
@@ -62691,6 +62772,87 @@
     "publishDate": "2026-11-29",
     "dateModified": "2026-11-29",
     "url": "/ko/power-local-llm/webbrain-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+    "excerpt": "Atomic review: an open-source knowledge base for Markdown notes with AI search and chat. Cloud AI by default, local with Ollama. Not hands-on tested.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Atomic Review: Selbstorganisierende Wissensdatenbank mit lokaler KI-Option",
+    "excerpt": "Atomic Review: quelloffene Wissensdatenbank für Markdown-Notizen mit KI-Suche und Chat. Standard ist Cloud-KI, lokal mit Ollama. Nicht selbst getestet.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/de/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Avis Atomic : une base de connaissances auto-organisée avec option d’IA locale",
+    "excerpt": "Avis Atomic : base de connaissances open source pour notes Markdown, recherche et chat IA. IA cloud par défaut, locale avec Ollama. Non testé par nous.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/fr/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Atomicレビュー：ローカルAIも選べる自己整理型ナレッジベース",
+    "excerpt": "Atomicレビュー：MarkdownノートをAIで検索・対話できるオープンソースのナレッジベース。初期設定はクラウドAIで、Ollamaならローカル利用可。実機テストはしていません。",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/ja/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Atomic评测：可选本地AI的自组织知识库",
+    "excerpt": "Atomic评测：开源的Markdown笔记知识库，支持AI搜索与对话。默认使用云端AI，改用Ollama可在本地运行。本站未做实机测试，结论基于公开页面和源代码。",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/zh/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Atomic: base de conocimiento que se organiza sola, con opción de IA local",
+    "excerpt": "Reseña de Atomic: base de conocimiento abierta para notas Markdown con búsqueda y chat de IA. IA en la nube por defecto, local con Ollama. Sin pruebas.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/es/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Atomic: base de conhecimento que se organiza sozinha, com opção de IA local",
+    "excerpt": "Análise do Atomic: base de conhecimento aberta para notas Markdown com busca e chat de IA. IA na nuvem por padrão, local com Ollama. Sem testes nossos.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/pt/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Atomic: قاعدة معرفة تنظّم نفسها مع خيار الذكاء الاصطناعي المحلي",
+    "excerpt": "مراجعة Atomic: قاعدة معرفة مفتوحة المصدر لملاحظات Markdown مع بحث ودردشة بالذكاء الاصطناعي. الافتراضي سحابي، والخيار المحلي Ollama. لم نختبره عمليًا.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/ar/power-local-llm/atomic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Atomic 리뷰: 로컬 AI도 선택할 수 있는 자동 정리형 지식 베이스",
+    "excerpt": "Atomic 리뷰: Markdown 노트를 AI로 검색하고 대화하는 오픈소스 지식 베이스입니다. 기본은 클라우드 AI이며 Ollama로 로컬 사용이 가능합니다. 직접 테스트하지 않았습니다.",
+    "publishDate": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "url": "/ko/power-local-llm/atomic-review",
     "cluster": "power-local-llm"
   },
   {
@@ -68368,7 +68530,7 @@
     "title": "Best Mini PC for Local LLMs in Japan (2026): Beelink, Minisforum, GMKtec",
     "excerpt": "Best mini PCs for local LLMs in Japan: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~¥65,000–85,000). Plus Geekom/Acemagic and a Ryzen AI Max+ 395 step-up for 70B and light fine-tuning.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68377,7 +68539,7 @@
     "title": "Bester Mini-PC für lokale LLMs in Japan (2026): Beelink, Minisforum, GMKtec",
     "excerpt": "Beste Mini-PCs für lokale LLMs in Japan: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Dazu Geekom/Acemagic und ein Ryzen AI Max+ 395 als Upgrade für 70B und leichtes Fine-Tuning.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/de/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68386,7 +68548,7 @@
     "title": "Meilleur mini PC pour LLM locaux au Japon (2026) : Beelink, Minisforum, GMKtec",
     "excerpt": "Meilleurs mini PC pour LLM locaux au Japon : Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Plus Geekom/Acemagic et un Ryzen AI Max+ 395 pour le 70B et le fine-tuning léger.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/fr/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68395,7 +68557,7 @@
     "title": "日本のローカルLLM向けベストミニPC（2026）：Beelink・Minisforum・GMKtec",
     "excerpt": "日本でローカルLLMに最適なミニPC：Beelink SER7、MINISFORUM UM790 Pro、GMKtec NucBox K6（約¥65,000〜85,000）。GeekomやAcemagic、さらに70Bや軽いファインチューニング向けにRyzen AI Max+ 395へのステップアップも。",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/ja/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68404,7 +68566,7 @@
     "title": "日本最适合本地LLM的迷你电脑（2026）：Beelink、Minisforum、GMKtec",
     "excerpt": "日本本地LLM最佳迷你电脑：Beelink SER7、MINISFORUM UM790 Pro、GMKtec NucBox K6（约$420–540）。另有Geekom/Acemagic，以及面向70B和轻量微调的Ryzen AI Max+ 395进阶之选。",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/zh/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68413,7 +68575,7 @@
     "title": "Mejor mini PC para LLMs locales en Japón (2026): Beelink, Minisforum, GMKtec",
     "excerpt": "Mejores mini PC para LLMs locales en Japón: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~€540–700). Más Geekom/Acemagic y un Ryzen AI Max+ 395 para 70B y fine-tuning ligero.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/es/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68422,7 +68584,7 @@
     "title": "Melhor mini PC para LLMs locais no Japão (2026): Beelink, Minisforum, GMKtec",
     "excerpt": "Melhores mini PCs para LLMs locais no Japão: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~R$ 3.200–4.200). Mais Geekom/Acemagic e um Ryzen AI Max+ 395 para 70B e fine-tuning leve.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/pt/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68431,7 +68593,7 @@
     "title": "أفضل جهاز مصغر لنماذج اللغة الكبيرة المحلية في اليابان (2026): Beelink، Minisforum، GMKtec",
     "excerpt": "أفضل الأجهزة المصغرة لنماذج ⁨LLM⁩ المحلية في اليابان: ⁨Beelink SER7⁩، ⁨MINISFORUM UM790 Pro⁩، ⁨GMKtec NucBox K6⁩ (~⁨$420–540⁩). إضافة إلى ⁨Geekom/Acemagic⁩ وترقية ⁨Ryzen AI Max+ 395⁩ لنماذج ⁨70B⁩ والضبط الدقيق الخفيف.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/ar/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
@@ -68440,88 +68602,88 @@
     "title": "일본 로컬 LLM용 최고의 미니 PC (2026): Beelink, Minisforum, GMKtec",
     "excerpt": "일본 로컬 LLM용 최고의 미니 PC: Beelink SER7, MINISFORUM UM790 Pro, GMKtec NucBox K6 (~$420–540). Geekom/Acemagic 대안과 70B 및 경량 파인튜닝용 Ryzen AI Max+ 395 상위 옵션도 포함.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "url": "/ko/prompt-bites/best-mini-pc-local-llm-japan",
     "cluster": "prompt-bites"
   },
   {
     "lang": "en",
     "title": "What Is the Best Value GPU for Local LLMs in Japan?",
-    "excerpt": "RTX 3060 12 GB is the best-value GPU for local LLMs in Japan (~¥45,000). Used RTX 3090 ~¥130,000–180,000 but 30-series were mining-abused — a new RTX 5060 Ti 16 GB is safer value.",
+    "excerpt": "RTX 3060 12 GB is the best-value GPU for local LLMs in Japan (~¥45,000). Used RTX 3090 ~¥130,000–180,000 may have a mining history; a new RTX 5060 Ti 16 GB carries less risk.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Welche GPU bietet in Japan das beste Preis-Leistungs-Verhältnis für lokale LLMs?",
-    "excerpt": "RTX 3060 12 GB ist die Preis-Leistungs-Königin für lokale LLMs in Japan (~245 €). Gebrauchte RTX 3090 ~700–970 €, aber 30er-Serie war Mining-belastet — neue RTX 5060 Ti 16 GB ist die sicherere Wahl.",
+    "excerpt": "RTX 3060 12 GB ist die Preis-Leistungs-Königin für lokale LLMs in Japan (~245 €). Gebrauchte RTX 3090 ~700–970 €, eventuell mit Mining-Vorgeschichte; eine neue RTX 5060 Ti 16 GB ist risikoärmer.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/de/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Quel est le GPU au meilleur rapport qualité-prix pour LLM locaux au Japon ?",
-    "excerpt": "RTX 3060 12 Go, le meilleur rapport qualité-prix pour LLM local au Japon (~245 €). RTX 3090 d'occasion ~700–970 €, mais la série 30 a été usée par le minage — la RTX 5060 Ti 16 Go neuve est plus sûre.",
+    "excerpt": "RTX 3060 12 Go, le meilleur rapport qualité-prix pour LLM local au Japon (~245 €). RTX 3090 d'occasion ~700–970 €, au passé de minage possible ; la RTX 5060 Ti 16 Go neuve est moins risquée.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/fr/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "日本でコスパ最強のローカルLLM用GPUは？",
-    "excerpt": "RTX 3060 12GBが日本のローカルLLMでコスパ最強（新品~¥45,000）。中古RTX 3090は~¥130,000–180,000だが30系はマイニング酷使が多く、新品RTX 5060 Ti 16GBのほうが安全なコスパ。",
+    "excerpt": "RTX 3060 12GBが日本のローカルLLMでコスパ最強（新品~¥45,000）。中古RTX 3090は~¥130,000–180,000だがマイニング使用歴の可能性があり、新品RTX 5060 Ti 16GBのほうが低リスク。",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/ja/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "在日本性价比最高的本地LLM显卡是什么？",
-    "excerpt": "RTX 3060 12 GB是日本本地LLM性价比最高的显卡（新品约$285）。二手RTX 3090约$820–1,130，但30系多为挖矿酷卡，新品RTX 5060 Ti 16 GB是更稳妥的性价比之选。",
+    "excerpt": "RTX 3060 12 GB是日本本地LLM性价比最高的显卡（新品约$285）。二手RTX 3090约$820–1,130，但可能有挖矿使用史，新品RTX 5060 Ti 16 GB风险更低。",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/zh/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "¿Cuál es la mejor GPU por precio para LLMs locales en Japón?",
-    "excerpt": "RTX 3060 12 GB es la mejor GPU por precio para LLM local en Japón (~245 €). La RTX 3090 usada ~700–970 €, pero la serie 30 sufrió minería — la RTX 5060 Ti 16 GB nueva es más segura.",
+    "excerpt": "RTX 3060 12 GB es la mejor GPU por precio para LLM local en Japón (~245 €). La RTX 3090 usada (~700–970 €) puede haberse usado para minería; la RTX 5060 Ti 16 GB nueva tiene menos riesgo.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/es/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Qual é a melhor GPU por custo-benefício para LLMs locais no Japão?",
-    "excerpt": "RTX 3060 12 GB é a melhor GPU por custo-benefício no Japão (~R$1.450). RTX 3090 usada ~R$4.180–5.790, mas a série 30 sofreu mineração — a RTX 5060 Ti 16 GB nova é mais segura.",
+    "excerpt": "RTX 3060 12 GB é a melhor GPU por custo-benefício no Japão (~R$1.450). A RTX 3090 usada (~R$4.180–5.790) pode ter sido usada em mineração; a RTX 5060 Ti 16 GB nova tem menos risco.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/pt/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "ما أفضل معالج رسومات من حيث السعر لتشغيل النماذج اللغوية الكبيرة محلياً في اليابان؟",
-    "excerpt": "RTX 3060 12 GB (~$285) أفضل GPU قيمةً في اليابان لـ LLMs. RTX 3090 مستعمل ~$820–1,130 لكن سلسلة 30 أُنهكت بالتعدين — RTX 5060 Ti 16 GB الجديد خيار أأمن.",
+    "excerpt": "RTX 3060 12 GB (~$285) أفضل GPU قيمةً في اليابان لـ LLMs. RTX 3090 مستعمل ~$820–1,130 قد يكون استُخدم في التعدين؛ RTX 5060 Ti 16 GB الجديد أقل مخاطرة.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/ar/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "일본에서 로컬 LLM용 최고의 가성비 GPU는 무엇입니까?",
-    "excerpt": "RTX 3060 12 GB는 일본 로컬 LLM 가성비 최고 GPU(~$285)입니다. 중고 RTX 3090은 ~$820–1,130이지만 30 시리즈는 채굴로 혹사됨 — 신품 RTX 5060 Ti 16 GB가 더 안전한 선택입니다.",
+    "excerpt": "RTX 3060 12 GB는 일본 로컬 LLM 가성비 최고 GPU(~$285)입니다. 중고 RTX 3090은 ~$820–1,130이지만 채굴 이력이 있을 수 있으며, 신품 RTX 5060 Ti 16 GB가 위험이 더 낮습니다.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-11-30",
     "url": "/ko/prompt-bites/best-gpu-local-llm-japan-price",
     "cluster": "prompt-bites"
   },
@@ -70879,7 +71041,7 @@
     "title": "Mergekit and Alternatives for Merging Local Model Weights",
     "excerpt": "Mergekit merges local model weights on CPU with 18 methods (SLERP, TIES, DARE). Compare it with PEFT and mergoo, plus RAM needs and license.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70888,7 +71050,7 @@
     "title": "Mergekit und Alternativen zum Zusammenführen lokaler Modellgewichte",
     "excerpt": "Mergekit führt lokale Modellgewichte per CPU mit 18 Methoden zusammen (SLERP, TIES, DARE). Vergleich mit PEFT und mergoo, plus RAM-Bedarf und Lizenz.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/de/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70897,7 +71059,7 @@
     "title": "Mergekit et alternatives pour fusionner des poids de modèles locaux",
     "excerpt": "Mergekit fusionne des poids de modèles locaux sur CPU avec 18 méthodes (SLERP, TIES, DARE). Comparaison avec PEFT et mergoo, RAM requise et licence.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/fr/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70906,7 +71068,7 @@
     "title": "ローカルモデルの重みをマージするMergekitと代替ツール",
     "excerpt": "Mergekitは18のマージ手法(SLERP、TIES、DARE)でローカルモデルの重みをCPU上でマージします。PEFT・mergooとの比較、必要RAM、ライセンスも解説。",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/ja/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70915,7 +71077,7 @@
     "title": "Mergekit及合并本地模型权重的替代方案",
     "excerpt": "Mergekit可在CPU上用18种方法(SLERP、TIES、DARE)合并本地模型权重。对比PEFT与mergoo,并说明内存需求和许可证。",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/zh/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70924,7 +71086,7 @@
     "title": "Mergekit y alternativas para fusionar pesos de modelos locales",
     "excerpt": "Mergekit fusiona pesos de modelos locales en CPU con 18 métodos (SLERP, TIES, DARE). Compáralo con PEFT y mergoo, con requisitos de RAM y licencia.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/es/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70933,7 +71095,7 @@
     "title": "Mergekit e alternativas para fundir pesos de modelos locais",
     "excerpt": "O Mergekit funde pesos de modelos locais na CPU com 18 métodos (SLERP, TIES, DARE). Compare com PEFT e mergoo, veja requisitos de RAM e licença.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/pt/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70942,7 +71104,7 @@
     "title": "Mergekit والبدائل لدمج أوزان النماذج المحلية",
     "excerpt": "يدمج Mergekit أوزان النماذج المحلية على المعالج بـ 18 طريقة (SLERP وTIES وDARE). قارنه مع PEFT وmergoo، مع متطلبات الذاكرة والترخيص.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/ar/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -70951,7 +71113,7 @@
     "title": "로컬 모델 가중치를 병합하는 Mergekit과 대안 도구",
     "excerpt": "Mergekit은 18가지 방법(SLERP, TIES, DARE)으로 로컬 모델 가중치를 CPU에서 병합합니다. PEFT·mergoo와 비교하고 RAM 요구 사항과 라이선스도 설명합니다.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/ko/prompt-bites/best-model-merging-tool-mergekit",
     "cluster": "prompt-bites"
   },
@@ -71041,7 +71203,7 @@
     "title": "Best-Value GPU for Local LLMs at UAE/Gulf Pricing in 2026",
     "excerpt": "The RTX 3060 12GB is the best-value GPU for local LLMs in the UAE (approx. AED 1,000-1,600 new); the RTX 5060 Ti 16GB (approx. AED 2,400-2,500) is the 16GB pick. Compare real AED prices, not converted USD.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71050,7 +71212,7 @@
     "title": "Die beste Preis-Leistungs-GPU für lokale LLMs zu VAE-/Golf-Preisen 2026",
     "excerpt": "Die RTX 3060 12GB ist die beste Preis-Leistungs-GPU für lokale LLMs in den VAE (AED 1.000–1.600, ca. 235–380 € neu); die RTX 5060 Ti 16GB (AED 2.400–2.500, ca. 565–590 €) ist die 16-GB-Wahl. Vergleichen Sie reale AED-Preise, nicht umgerechnete USD.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/de/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71059,7 +71221,7 @@
     "title": "Le meilleur GPU qualité-prix pour LLM locaux aux prix du Golfe/EAU en 2026",
     "excerpt": "La RTX 3060 12 Go est le GPU au meilleur rapport qualité-prix pour LLM locaux aux EAU (AED 1 000–1 600, env. 235–380 € neuve) ; la RTX 5060 Ti 16 Go (AED 2 400–2 500, env. 565–590 €) est le choix 16 Go. Comparez de vrais prix en AED, pas des USD convertis.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/fr/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71068,7 +71230,7 @@
     "title": "UAE・湾岸地域価格で選ぶ、ローカルLLM向けコスパ最強GPU（2026年）",
     "excerpt": "RTX 3060 12GBはUAEでのローカルLLM向けコスパ最強GPUです（新品AED 1,000〜1,600, 約¥41,000〜66,000）。16GBならRTX 5060 Ti 16GB（AED 2,400〜2,500, 約¥98,000〜102,000）。換算USDではなく実際のAED価格で比較しましょう。",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/ja/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71077,7 +71239,7 @@
     "title": "2026年阿联酋/海湾地区最具性价比的本地 LLM 显卡",
     "excerpt": "RTX 3060 12GB 是阿联酋运行本地 LLM 最具性价比的显卡(新品AED 1,000–1,600, 约$270–435);16GB 之选是 RTX 5060 Ti 16GB(AED 2,400–2,500, 约$655–680)。请比较真实的 AED 价格,而非换算后的美元价格。",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/zh/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71086,7 +71248,7 @@
     "title": "La GPU con mejor relación calidad-precio para LLMs locales a precios de EAU/Golfo en 2026",
     "excerpt": "La RTX 3060 12 GB es la GPU con mejor relación calidad-precio para LLMs locales en los EAU (AED 1.000–1.600, aprox. 235–380 € nueva); la RTX 5060 Ti 16 GB (AED 2.400–2.500, aprox. 565–590 €) es la opción de 16 GB. Compara precios reales en AED, no dólares convertidos.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/es/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71095,7 +71257,7 @@
     "title": "A GPU com melhor custo-benefício para LLMs locais a preços dos EAU/Golfo em 2026",
     "excerpt": "A RTX 3060 12GB é a GPU com melhor custo-benefício para LLMs locais nos EAU (AED 1.000–1.600, aprox. R$1.550–2.500 nova); a RTX 5060 Ti 16GB (AED 2.400–2.500, aprox. R$3.700–3.900) é a opção de 16GB. Compare preços reais em AED, não valores convertidos em dólar.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/pt/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71104,7 +71266,7 @@
     "title": "أفضل معالج رسومات من حيث القيمة للنماذج اللغوية الكبيرة المحلية بأسعار الإمارات/الخليج لعام 2026",
     "excerpt": "تُعد RTX 3060 12GB أفضل معالج رسومات من حيث القيمة للنماذج اللغوية الكبيرة المحلية في الإمارات (نحو 1,000-1,600 درهم جديداً)، وRTX 5060 Ti 16GB (نحو 2,400-2,500 درهم) هي خيار 16GB. قارن أسعار الدرهم الحقيقية لا الدولار المحوَّل.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/ar/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
@@ -71113,7 +71275,7 @@
     "title": "2026년 UAE·걸프 지역 가격 기준 로컬 LLM 최고 가성비 GPU",
     "excerpt": "RTX 3060 12GB는 UAE 로컬 LLM용 최고 가성비 GPU입니다(신품 AED 1,000–1,600, 약 $270–435). 16GB를 원하면 RTX 5060 Ti 16GB(AED 2,400–2,500, 약 $655–680)입니다. 환산된 달러가 아닌 실제 AED 가격을 비교하십시오.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-11-29",
     "url": "/ko/prompt-bites/best-gpu-local-llm-uae-price",
     "cluster": "prompt-bites"
   },
