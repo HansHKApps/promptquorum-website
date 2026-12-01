@@ -6282,6 +6282,24 @@
         }
       ]
     },
+    "mcp-spec-changes-local-ai": {
+      "dateModified": "2026-11-30",
+      "lastFactChecked": null,
+      "publishDate": "2026-11-30",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "lm-studio-vs-jan-vs-gpt4all-2026": {
       "dateModified": "2026-11-03",
       "lastFactChecked": null,
@@ -9387,7 +9405,7 @@
       "images": []
     },
     "atlarix-review": {
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-11-29",
       "lastFactChecked": null,
       "publishDate": "2026-09-25",
       "hasSections": true,
@@ -13563,7 +13581,7 @@
       "images": []
     },
     "pocketllm-lite-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -15633,7 +15651,7 @@
       "images": []
     },
     "valo-review": {
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-11-29",
       "lastFactChecked": null,
       "publishDate": "2026-11-28",
       "hasSections": true,
@@ -17004,7 +17022,7 @@
       "images": []
     },
     "bestMiniPcLocalLlmJapan": {
-      "dateModified": "2026-08-26",
+      "dateModified": "2026-11-30",
       "lastFactChecked": null,
       "publishDate": "2026-05-27",
       "hasSections": true,
@@ -17022,7 +17040,7 @@
       "images": []
     },
     "bestGpuLocalLlmJapanPrice": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-11-30",
       "lastFactChecked": null,
       "publishDate": "2026-05-27",
       "hasSections": true,
@@ -17562,7 +17580,7 @@
       "images": []
     },
     "bestModelMergingToolMergekit": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-11-29",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17598,7 +17616,7 @@
       "images": []
     },
     "bestGpuLocalLlmUaePrice": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-11-29",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,

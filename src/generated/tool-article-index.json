@@ -11,6 +11,38 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pocketllm-lite-review",
+        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
+        "url": "/power-local-llm/pocketllm-lite-review",
+        "dateModified": "2026-12-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "mcp-spec-changes-local-ai",
+        "title": "MCP 2026-07-28: What Changed and What It Means for Local AI Users",
+        "url": "/power-local-llm/mcp-spec-changes-local-ai",
+        "dateModified": "2026-11-30",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2026-11-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "valo-review",
+        "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
+        "url": "/power-local-llm/valo-review",
+        "dateModified": "2026-11-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "webbrain-review",
         "title": "WebBrain Review: An Open-Source Browser Agent With a Local Model Option",
         "url": "/power-local-llm/webbrain-review",
@@ -48,41 +80,9 @@
         "url": "/local-llms/best-mini-pcs-local-llm",
         "dateModified": "2026-11-28",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-models-apple-silicon-2026",
-        "title": "Best Ollama Models for Apple Silicon 2026: Recommendations for 16GB, 36GB, 64GB, 128GB",
-        "url": "/local-llms/best-models-apple-silicon-2026",
-        "dateModified": "2026-11-28",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "future-of-local-llms",
-        "title": "Local LLM Trends 2026–2027: 5 Key Predictions for Enterprise Adoption and On-Device AI",
-        "url": "/local-llms/future-of-local-llms",
-        "dateModified": "2026-11-28",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-cost-calculator-build-vs-rent-2026",
-        "title": "Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026",
-        "url": "/local-llms/local-llm-cost-calculator-build-vs-rent-2026",
-        "dateModified": "2026-11-28",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-pc-build-1000",
-        "title": "Local LLM PC Build Under $1,000 With a Used GPU (2026)",
-        "url": "/local-llms/local-llm-pc-build-1000",
-        "dateModified": "2026-11-28",
-        "tier": "about"
       }
     ],
-    "totalCount": 399,
+    "totalCount": 400,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-11-14",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "pocketllm-lite-review",
+        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
+        "url": "/power-local-llm/pocketllm-lite-review",
+        "dateModified": "2026-12-01",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/local-llms/local-llm-hardware-guide",
         "dateModified": "2026-11-27",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "mac-vs-windows-vs-linux-local-llm",
-        "title": "Mac vs Windows vs Linux for Local LLMs 2026: Apple M5, RTX 5090, and Linux Server Compared",
-        "url": "/local-llms/mac-vs-windows-vs-linux-local-llm",
-        "dateModified": "2026-11-27",
-        "tier": "about"
       }
     ],
-    "totalCount": 206,
+    "totalCount": 207,
     "capped": true
   },
   "vLLM": {
@@ -884,6 +884,22 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "mcp-spec-changes-local-ai",
+        "title": "MCP 2026-07-28: What Changed and What It Means for Local AI Users",
+        "url": "/power-local-llm/mcp-spec-changes-local-ai",
+        "dateModified": "2026-11-30",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2026-11-29",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-local-llm-guide-2026",
         "title": "Apple Silicon for Local LLMs 2026: M1 to M6 Complete Guide",
@@ -938,25 +954,9 @@
         "url": "/power-local-llm/vllm-explained",
         "dateModified": "2026-11-22",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "genoffice-review",
-        "title": "GenOffice Review: Open-Source AI Office Suite for Word, Excel and PowerPoint Files",
-        "url": "/power-local-llm/genoffice-review",
-        "dateModified": "2026-11-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 195,
+    "totalCount": 196,
     "capped": true
   },
   "Atomic Chat": {
@@ -2962,7 +2962,7 @@
         "slug": "atlarix-review",
         "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-07",
+        "dateModified": "2026-11-29",
         "tier": "about"
       },
       {
@@ -3051,6 +3051,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2026-11-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "continue-dev-vs-cline-vs-aider-local",
         "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
         "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
@@ -3063,14 +3071,6 @@
         "title": "SoloMD Review: Free Markdown Notes App with AI Chat for Local Models and MCP",
         "url": "/power-local-llm/solomd-review",
         "dateModified": "2026-11-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-07",
         "tier": "mentioned"
       },
       {
@@ -8553,6 +8553,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2026-11-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "stratosort-review",
         "title": "StratoSort Review: Local AI File Organizer for Mac, Windows and Linux",
         "url": "/power-local-llm/stratosort-review",
@@ -8565,14 +8573,6 @@
         "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
         "url": "/power-local-llm/nativ-review",
         "dateModified": "2026-11-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-07",
         "tier": "mentioned"
       }
     ],
@@ -8752,7 +8752,7 @@
         "slug": "atlarix-review",
         "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-07",
+        "dateModified": "2026-11-29",
         "tier": "mentioned"
       }
     ],
@@ -12168,7 +12168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 113,
+    "totalCount": 114,
     "capped": true
   },
   "Sokuji": {
@@ -12515,6 +12515,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pocketllm-lite-review",
+        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
+        "url": "/power-local-llm/pocketllm-lite-review",
+        "dateModified": "2026-12-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -12530,7 +12538,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "Linkwarden": {
@@ -13580,7 +13588,7 @@
         "slug": "valo-review",
         "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
         "url": "/power-local-llm/valo-review",
-        "dateModified": "2026-11-28",
+        "dateModified": "2026-11-29",
         "tier": "about"
       },
       {
@@ -14661,6 +14669,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2026-11-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "valo-review",
+        "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
+        "url": "/power-local-llm/valo-review",
+        "dateModified": "2026-11-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "webbrain-review",
         "title": "WebBrain Review: An Open-Source Browser Agent With a Local Model Option",
         "url": "/power-local-llm/webbrain-review",
@@ -14701,14 +14725,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "valo-review",
-        "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
-        "url": "/power-local-llm/valo-review",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "vultr-digitalocean-upcloud-gpu-cloud",
         "title": "Vultr vs DigitalOcean vs UpCloud for GPU Workloads (2026)",
         "url": "/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud",
@@ -14720,14 +14736,6 @@
         "slug": "local-ai-workstation-build-guide",
         "title": "Local AI Workstation Build Guide 2026: 3 Budget Tiers",
         "url": "/power-local-llm/local-ai-workstation-build-guide",
-        "dateModified": "2026-11-27",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "weesper-neon-flow-review",
-        "title": "Weesper Neon Flow Review: Offline Dictation for Mac and Windows",
-        "url": "/power-local-llm/weesper-neon-flow-review",
         "dateModified": "2026-11-27",
         "tier": "mentioned"
       }
@@ -16722,7 +16730,7 @@
         "slug": "pocketllm-lite-review",
         "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
         "url": "/power-local-llm/pocketllm-lite-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-01",
         "tier": "about"
       },
       {

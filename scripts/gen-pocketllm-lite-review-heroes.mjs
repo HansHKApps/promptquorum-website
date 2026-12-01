@@ -19,15 +19,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: { hl: ['Android chat app, on-device or your server', 'Free, MIT-licensed, no account', 'Debug-signed APK builds'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Android', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Android-Chat auf dem Gerät oder Ihrem Server', 'Gratis, MIT-Lizenz, ohne Konto', 'APK mit Debug-Signatur'], price: 'Preis', priceV: 'Gratis', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Android', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Chat Android sur l’appareil ou votre serveur', 'Gratuit, licence MIT, sans compte', 'APK signés en débogage'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Android', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Chat Android en el móvil o tu servidor', 'Gratis, licencia MIT, sin cuenta', 'APK con firma de depuración'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Android', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['AndroidのAIチャット', '無料・MIT・登録不要', 'デバッグ署名APK'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Android', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['Android 本地 AI 聊天', '免费、MIT、无需账号', '调试签名 APK'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Android', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Chat Android no aparelho ou no seu servidor', 'Grátis, licença MIT, sem conta', 'APK com assinatura de depuração'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Android', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['دردشة Android على الجهاز أو خادمك', 'مجاني، MIT، دون حساب', 'APK بتوقيع التصحيح'], price: 'السعر', priceV: 'مجاني', lic: 'الرخصة', licV: 'MIT', plat: 'المنصات', platV: 'Android', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['Android 로컬 AI 채팅', '무료, MIT, 계정 불필요', '디버그 서명 APK'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Android', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['Android chat app, on-device or your server', 'Free, MIT-licensed, no account', 'GGUF models on the phone'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Android', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Android-Chat auf dem Gerät oder Ihrem Server', 'Gratis, MIT-Lizenz, ohne Konto', 'GGUF-Modelle auf dem Telefon'], price: 'Preis', priceV: 'Gratis', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Android', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Chat Android sur l’appareil ou votre serveur', 'Gratuit, licence MIT, sans compte', 'Modèles GGUF sur le téléphone'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Android', footer: 'Guide PromptQuorum' },
+  es: { hl: ['Chat Android en el móvil o tu servidor', 'Gratis, licencia MIT, sin cuenta', 'Modelos GGUF en el teléfono'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Android', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['AndroidのAIチャット', '無料・MIT・登録不要', '端末上でGGUF'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Android', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['Android 本地 AI 聊天', '免费、MIT、无需账号', '手机运行 GGUF 模型'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Android', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['Chat Android no aparelho ou no seu servidor', 'Grátis, licença MIT, sem conta', 'Modelos GGUF no celular'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Android', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['دردشة Android على الجهاز أو خادمك', 'مجاني، MIT، دون حساب', 'نماذج GGUF على الهاتف'], price: 'السعر', priceV: 'مجاني', lic: 'الرخصة', licV: 'MIT', plat: 'المنصات', platV: 'Android', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['Android 로컬 AI 채팅', '무료, MIT, 계정 불필요', '휴대폰에서 GGUF 실행'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Android', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0

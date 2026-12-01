@@ -1,9 +1,9 @@
 // PocketLLM Lite Review: Local-First AI Chat App for Android
 // Slug: pocketllm-lite-review
 // Companion to: pocketpal-ai-review, maid-review, local-llm-chat-assistants-compared
-// Sources: pocketllm-lite.vercel.app (product site), github.com/PocketLLM/pocketllm-lite (README, docs/KNOWN_LIMITATIONS.md, SECURITY.md) and the
-// GitHub release v1.0.40 (published 2026-10-15), all checked 2026-10-24 — no hands-on testing. The site says "On-device GGUF"; the README says
-// GGUF cannot be loaded on the phone (Cactus bundles only) — the review follows the README and states the conflict.
+// Sources: pocketllm-lite.vercel.app, github.com/PocketLLM/pocketllm-lite (README, AUTHORS.md, SECURITY.md, docs/*) and GitHub release v1.0.61
+// (published 2026-11-30), checked 2026-12-01 after corrections from the maintainer (Prashant C) — no hands-on testing. Conflicts: README and
+// KNOWN_LIMITATIONS still say debug-signed; SECURITY.md and the v1.0.60 notes disagree on whether Android 7/8 needs a reinstall.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -13,18 +13,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-en.webp',
     title: 'PocketLLM Lite Review: Local-First AI Chat App for Android',
     seoTitle: 'PocketLLM Lite Review: Local-First AI Chat for Android',
     intro:
-      'PocketLLM Lite is a free, MIT-licensed Android chat app that runs compatible models on the phone or connects to your own Ollama or OpenAI-compatible server. No developer is named; the code lives in the [PocketLLM GitHub organisation](https://github.com/PocketLLM/pocketllm-lite) and the product has its own site at [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). This review is based on that site, GitHub release v1.0.40 and the repository documents, checked on 24 October 2026; PromptQuorum has not installed or tested the app.',
+      "PocketLLM Lite is a free, MIT-licensed Android chat app that runs GGUF models on the phone or connects to your own Ollama or OpenAI-compatible server. It is created and maintained by Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); the code lives in the [PocketLLM GitHub organisation](https://github.com/PocketLLM/pocketllm-lite) and the product has its own site at [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). This review is based on that site, GitHub release v1.0.61 and the repository documents, checked on 1 December 2026 after the maintainer sent PromptQuorum corrections; PromptQuorum has not installed or tested the app.",
     metaDescription:
-      'PocketLLM Lite review: free, MIT-licensed Android app that runs models on the phone or uses your own Ollama server. Untested; sources checked.',
+      "PocketLLM Lite review: free, MIT-licensed Android app that runs GGUF models on the phone or uses your Ollama server. Untested; sources checked.",
     twitterDescription:
-      'PocketLLM Lite review: a local-first Android chat app, on-device or via your own server. Free and MIT-licensed; what the sources confirm and what they do not.',
+      "PocketLLM Lite review: a local-first Android chat app, on-device or via your own server. Free and MIT-licensed; what the sources confirm and what they do not.",
     audience:
       'Android users and tinkerers who want a local-first chat and document app and need to know what the project documents, what it admits is unverified and what it costs.',
     readTime: '6 min read',
@@ -40,22 +40,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'open source android llm app',
       'on-device llm android apk',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite (version 1.0.40, released on 15 October 2026) is a free, open-source Android chat app that runs models on the phone or on a server you control.** On-device inference loads only Cactus-format model bundles, not GGUF files, and the project labels its APKs as debug-signed engineering builds.',
+      "**PocketLLM Lite (version 1.0.61, released on 30 November 2026) is a free, open-source Android chat app that runs models on the phone or on a server you control.** On-device inference runs GGUF models through llama.cpp, and since v1.0.60 the APKs are signed with a production key; the release notes say v1.0.61 was not tested on a physical phone.",
     quickAnswerTop: {
       en: {
         question: 'Does PocketLLM Lite run AI models on the phone itself?',
         answer:
-          'Per the project, yes, but only in the arm64-v8a APK and only with Cactus-format bundles; the release notes say on-device token generation has not been verified on a physical phone. Other builds, and anything else such as GGUF files, work through a server like Ollama.',
+          "Per the project, yes: GGUF models run through llama.cpp in the arm64-v8a APK and in the x86_64 build used for emulators. The maintainer reports on-device speeds from one phone, a Pixel 10, measured before v1.0.61. The 32-bit armeabi-v7a build works only through a server such as Ollama.",
         bullets: [
           'Chat keeps history, branches, personas and per-chat system prompts.',
           'PDF, TXT, Markdown and CSV files can be searched by keyword, semantic or hybrid retrieval.',
           'Strict Offline Mode blocks the app\'s non-loopback traffic, and an audit log lists network destinations.',
           'A web edition runs in the browser against your own Ollama or OpenAI-compatible endpoint.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -82,23 +82,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite is an MIT-licensed Android app that chats with models running on the phone or on your own Ollama or OpenAI-compatible server.' },
   { type: 'plain-terms', text: 'You install an APK from GitHub, download a small model into the app or point it at a server at home, and then chat or ask questions about your own documents without an account.' },
 ],
-        items: [
-  'Maintenance: the repository was last pushed on 15 October 2026 and several releases have followed since August, so no stale-project warning applies.',
-  'Cost: free, with no account, and per the README no ads or analytics SDKs.',
-  'Runtimes: on-device Cactus bundles, an Ollama server or any OpenAI-compatible endpoint.',
-  'Signing: release APKs are debug-signed, and the maintainers call them engineering builds.',
-  'Maker: no named developer; the project is run by a GitHub organisation.',
-],
+        items: ["Maintenance: version 1.0.61 was released on 30 November 2026, so no stale-project warning applies.","Cost: free, with no account, and per the README no ads or analytics SDKs.","Runtimes: GGUF models on the phone through llama.cpp, an Ollama server or any OpenAI-compatible endpoint; older Cactus bundles still load.","Signing: since v1.0.60 the APKs are signed with a production key; releases up to v1.0.58 used a debug certificate.","Maker: Prashant C, who is named as creator and lead maintainer."],
         callouts: [
-  { type: 'note', text: 'This review is based on the project\'s website, GitHub release v1.0.40 and repository documents, checked on 24 October 2026. PromptQuorum has not installed or tested the app, so speed, answer quality and stability are not assessed.' },
+  { type: 'note', text: "This review is based on the project's website, GitHub release v1.0.61 and repository documents, checked on 1 December 2026, after corrections from the maintainer. PromptQuorum has not installed or tested the app, so speed, answer quality and stability are not assessed." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'What Is PocketLLM Lite?',
         content: [
-  '**PocketLLM Lite is a local-first AI workspace for Android, built with Flutter, with a companion web edition.** The project describes it as an app where chats, documents, memories and models stay under the user\'s control; the GitHub repository was created on 9 December 2025.',
-  'It separates the app from the inference backend and offers three routes: on-device models through the Cactus runtime, an Ollama server on loopback or a trusted local network, and any configurable OpenAI-compatible endpoint.',
+  "**PocketLLM Lite is a local-first AI workspace for Android, built with Flutter, with a companion web edition.** The project describes it as an app where chats, documents, memories and models stay under the user's control; the GitHub repository was created on 9 December 2025, and the AUTHORS file names Prashant C as creator and lead maintainer.",
+  "It separates the app from the inference backend and offers three routes: GGUF models on the phone through llama.cpp (via the llamadart package), an Ollama server on loopback or a trusted local network, and any configurable OpenAI-compatible endpoint.",
 ],
       },
       getIt: {
@@ -109,13 +103,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['Option', 'How to get it'],
         rows: [
-  { 'Option': 'Android, most phones', 'How to get it': '[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40), about 60 MB, includes the on-device runtime' },
-  { 'Option': 'Android, older or x86', 'How to get it': '[armeabi-v7a and x86_64 APKs](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40); servers, OCR and documents only' },
+  { 'Option': 'Android, most phones', 'How to get it': "[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), about 161 MB, includes on-device inference" },
+  { 'Option': 'Android, older or x86', 'How to get it': "[armeabi-v7a and x86_64 APKs](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); the 32-bit armeabi-v7a build has no on-device inference, while x86_64 includes llama.cpp and is meant for emulators" },
   { 'Option': 'Web edition', 'How to get it': '[Open the web app](https://pocketllm-lite.vercel.app/#/app); needs your own Ollama or OpenAI-compatible endpoint' },
   { 'Option': 'Website', 'How to get it': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { 'Option': 'Source code', 'How to get it': '[GitHub repository](https://github.com/PocketLLM/pocketllm-lite), MIT license' },
 ],
-        note: 'Version reviewed: 1.0.40, published on 15 October 2026 with a SHA256SUMS file; Android 7.0 (API 24) or newer is required. The APKs are debug-signed, so Android shows no verified publisher, and installing needs permission for unknown sources. According to the README, a 1B-parameter model at Q4 takes roughly 0.7 to 1 GB.',
+        note: "Version reviewed: 1.0.61, published on 30 November 2026 with a SHA256SUMS file; Android 7.0 (API 24) or newer is required. Since v1.0.60 the APKs are signed with a production key, certificate SHA-256 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, as published in [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). If you have a build up to v1.0.58 on Android 7 or 8, back up first: SECURITY.md says an uninstall is needed there, while the v1.0.60 release notes say it updates in place. The README and known-limitations file still carry older debug-signing wording. Installing needs permission for unknown sources. According to the README, a 0.6B to 1.7B model at Q4 is roughly a 0.4 to 1.2 GB download.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -126,7 +120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'Install the APK',
-    whyItMatters: 'Download the arm64-v8a file from the release page, compare it with SHA256SUMS.txt and install it.',
+    whyItMatters: "Download the arm64-v8a file from the release page, compare it with SHA256SUMS.txt, check the signing certificate against SECURITY.md and install it.",
   },
   {
     title: 'Finish onboarding',
@@ -148,24 +142,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**Every item below comes from the README or the release notes; none has been independently tested.**',
 ],
-        items: [
-  '**Chat workspace.** Streaming chat with history, branches, tags, personas, prompts, skills and per-chat system prompts.',
-  '**Documents and memory.** PDF, TXT, Markdown and CSV import with source references; semantic search needs an installed embedding model, and local memories can be inspected, pinned and disabled.',
-  '**Voice and OCR.** On-device Whisper transcription after a checksum-verified model install, text-to-speech, and Android OCR for Latin text.',
-  '**Tools.** Validated JSON tool calls such as math, notes, reminders, clipboard and policy-gated web search; state-changing tools ask first.',
-  '**Developer features.** Prompt Lab, side-by-side model comparison, on-device benchmarks and an authenticated OpenAI-compatible server inside the app, bound to loopback by default.',
-],
-        note: 'Version 1.0.40 added a share-to-PocketLLM flow for text, links and files and fixed model-load errors for catalog bundles. The interface is English only.',
+        items: ["**Chat workspace.** Streaming chat with history, branches, tags, personas, prompts, skills and per-chat system prompts.","**Models.** A starter catalog of GGUF models ranked by device memory, Hugging Face search and import of local .gguf files.","**Web search.** Works without an API key through DuckDuckGo, Wikipedia and arXiv, or with your own providers such as Tavily, Brave, Exa or a self-hosted SearXNG server; the v1.0.60 notes say providers that need a key were tested only with simulated responses.","**Tools and reasoning.** Per v1.0.61, each message is checked first, tools are offered only when a message asks for them, and reasoning models think only on harder questions within a 512-token budget.","**Documents, voice and developer features.** PDF, TXT, Markdown and CSV search with source references, local memories, Whisper transcription, text-to-speech, Android OCR for Latin text, Prompt Lab, benchmarks and an OpenAI-compatible server bound to loopback by default."],
+        note: "Version 1.0.61 was verified on an Android emulator with Qwen3 0.6B, not on a physical phone. The README lists interface options for English, Spanish, Hindi, Japanese, Korean and Chinese on core screens; other settings stay in English and the non-English text is marked unreviewed.",
       },
       privacy: {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
   '**The README says chats, documents, indexes and memories stay in the app sandbox, on-device inference sends nothing out, and no ads, analytics or tracking SDKs are included.** A regression test in the repository is said to fail the build if such SDKs appear.',
-  'Network use is meant to be explicit: model discovery and downloads, update checks, web search through Tavily with your own key and remote runtimes you configure contact their displayed destinations. Strict Offline Mode blocks non-loopback traffic from the app, an audit log lists destinations, and backups use AES-256-GCM with a password-derived key. A prompt sent to an Ollama or OpenAI-compatible server leaves the phone for that server.',
+  "Network use is meant to be explicit: model discovery and downloads, update checks, web search, page reading and remote runtimes you configure contact their displayed destinations. Strict Offline Mode blocks non-loopback traffic from the app, an audit log lists destinations, and backups use AES-256-GCM with a password-derived key. A prompt sent to an Ollama or OpenAI-compatible server leaves the phone for that server, and a web search query goes to the search provider used.",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline is an application-level boundary, not a device firewall, and the project\'s security notes say the optional in-app API server has no TLS and no CORS allowlist, so it belongs on loopback or a trusted network. These are the project\'s own statements; PromptQuorum has not inspected network traffic.' },
+  { type: 'note', text: "Strict Offline is an application-level boundary, not a device firewall, and the security file warns that the optional in-app API server has no TLS or CORS allowlist, so it belongs on loopback or a trusted network. These are the project's own statements; PromptQuorum has not inspected network traffic." },
 ],
       },
       whoShouldUse: {
@@ -174,19 +162,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**Android users who already run Ollama** and want a phone client with document search and an audit log.',
   '**Tinkerers who want an MIT-licensed codebase** they can read, build with Flutter and adapt.',
-  '**People curious about on-device models** who accept sideloaded, debug-signed builds and an unproven runtime.',
+  "**People curious about on-device models** who accept a sideloaded app with speed figures from only one phone.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'What We Could Not Verify',
-        items: [
-  '**On-device inference.** The release notes say token generation was not verified on a physical phone and model loading only on an emulator, so speed, memory fit and stability are unknown.',
-  '**Site versus repository.** The website lists "On-device GGUF", while the README says GGUF files cannot run on the phone; the repository description also mentions iOS although the README covers Android only. This review follows the README.',
-  '**Signing and publisher.** Debug-signed APKs give no publisher identity, and no developer is named.',
-  '**Runtime upkeep.** The known-limitations file says the Cactus Flutter package is archived upstream as of July 2026 and lists that as a maintenance risk.',
-  '**Privacy and quality.** The no-tracking claim, the audit log and backup encryption were not inspected, and answer quality was not assessed.',
-],
+        items: ["**On-device performance.** The only phone figures are the maintainer's own, from a Pixel 10 (Tensor G5, 12 GB), CPU only, on 26 November 2026: medians of about 15 to 28 tokens per second across five models of 360M to 1.7B parameters. No other phone has been measured.","**Current release.** The v1.0.61 notes report testing on an emulator only.","**Documentation lag.** The README and known-limitations file still describe debug-signed builds, and the README table names only Tavily for web search; this review follows the newer release notes and SECURITY.md.","**Older components.** The known-limitations file says the Cactus Flutter package, kept for older model bundles and Whisper transcription, was archived upstream as of July 2026.","**Privacy and quality.** The no-tracking claim, the audit log and backup encryption were not inspected, the signing certificate was not checked against a downloaded APK, and answer quality was not assessed."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -194,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
-  { 'App': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)', 'Platforms': 'iOS, Android', 'Price / license': 'Free / MIT', 'Key difference': 'Runs GGUF models on the phone and lists App Store and Google Play versions' },
+  { 'App': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)', 'Platforms': 'iOS, Android', 'Price / license': 'Free / MIT', 'Key difference': 'Lists App Store and Google Play versions' },
   { 'App': '[Maid](/power-local-llm/maid-review)', 'Platforms': 'Android, iOS', 'Price / license': 'Free / MIT', 'Key difference': 'Open-source Flutter app that also works with Ollama and OpenAI-compatible APIs' },
   { 'App': '[MLC Chat](/power-local-llm/mlc-chat-review)', 'Platforms': 'iOS, Android', 'Price / license': 'Free / Apache 2.0', 'Key difference': 'Cross-platform mobile runtime built on MLC LLM' },
 ],
@@ -210,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'Which APK should I download?',
-    a: 'Use arm64-v8a for most phones from 2017 onward. The armeabi-v7a and x86_64 builds cannot run on-device models because the runtime library is packaged for arm64-v8a only.',
+    a: "Use arm64-v8a for most phones from 2017 onward. x86_64 is meant for emulators and includes llama.cpp; the 32-bit armeabi-v7a build has no on-device inference.",
   },
   {
     q: 'Does it work without internet?',
@@ -218,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'Is the app available in other languages?',
-    a: 'No. The README says the interface is English only today; translation files for six languages exist but hold 15 strings and are not wired in.',
+    a: "Partly. The README says the language picker covers English, Spanish, Hindi, Japanese, Korean and Chinese on core screens, other settings stay in English and the non-English text is unreviewed.",
   },
 ],
       },
@@ -226,16 +208,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-  'PocketLLM Lite is an actively updated, MIT-licensed way to put a documented local-first chat and document workspace on an Android phone, with a clear choice between on-device models and your own server. Against that, it has no named developer, ships debug-signed engineering builds, depends on an upstream runtime package it lists as archived, and its authors say on-device generation has not been verified on a real phone. It suits technical Android users who can sideload, read the repository and test the app themselves; anyone who needs a signed, store-distributed app with verified performance should wait for those to appear.',
+  "PocketLLM Lite is an actively updated, MIT-licensed way to put a documented local-first chat and document workspace on an Android phone, with a clear choice between GGUF models on the device and your own server. It now has a named maintainer and production-signed APKs. It is still distributed outside Google Play, its speed figures come from one phone and the maintainer's own tests, and v1.0.61 was checked only on an emulator. It suits Android users who are comfortable sideloading an APK and testing it themselves; anyone who needs a store-distributed app with performance verified on their own kind of phone should wait.",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
-        items: [
-  '[PocketLLM Lite website](https://pocketllm-lite.vercel.app) — features, runtimes and download overview, checked 24 October 2026.',
-  '[PocketLLM Lite v1.0.40 release](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — APK list, signing notice and verification notes, published 15 October 2026.',
-  '[PocketLLM Lite repository](https://github.com/PocketLLM/pocketllm-lite) — README, known-limitations file and security notes, checked 24 October 2026.',
-],
+        items: ["[PocketLLM Lite website](https://pocketllm-lite.vercel.app) — features, privacy policy, FAQ, benchmarks and changelog, checked 1 December 2026.","[PocketLLM Lite v1.0.61 release](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK list and verification notes, published 30 November 2026.","[PocketLLM Lite repository](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [device compatibility](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) and [known limitations](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), checked 1 December 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -253,11 +231,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'PocketLLM Lite Review: Local-First AI Chat App for Android',
       description:
-        'PocketLLM Lite review: a free, MIT-licensed Android chat app that runs Cactus-format models on the phone or uses your own Ollama or OpenAI-compatible server. Requirements, privacy and what the sources leave unconfirmed.',
+        "PocketLLM Lite review: a free, MIT-licensed Android chat app that runs GGUF models on the phone or uses your own Ollama or OpenAI-compatible server. Requirements, privacy and what the sources leave unconfirmed.",
       url: 'https://www.promptquorum.com/power-local-llm/pocketllm-lite-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: "2026-12-01",
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -285,18 +263,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-de.webp',
     title: 'PocketLLM Lite im Test: Lokale KI-Chat-App für Android',
     seoTitle: 'PocketLLM Lite im Test: Lokale KI-Chat-App für Android',
     intro:
-      'PocketLLM Lite ist eine kostenlose Android-Chat-App unter MIT-Lizenz, die kompatible Modelle auf dem Telefon ausführt oder sich mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server verbindet. Ein Entwickler wird nicht genannt; der Code liegt in der [GitHub-Organisation PocketLLM](https://github.com/PocketLLM/pocketllm-lite), und das Produkt hat eine eigene Website unter [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Diese Rezension stützt sich auf diese Website, die GitHub-Version v1.0.40 und die Dokumente im Repository, geprüft am 24. Oktober 2026; PromptQuorum hat die App weder installiert noch getestet.',
+      "PocketLLM Lite ist eine kostenlose Android-Chat-App unter MIT-Lizenz, die GGUF-Modelle auf dem Telefon ausführt oder sich mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server verbindet. Entwickelt und gepflegt wird sie von Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); der Code liegt in der [GitHub-Organisation PocketLLM](https://github.com/PocketLLM/pocketllm-lite), und die Website ist [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Diese Rezension stützt sich auf die Website, die GitHub-Version v1.0.61 und die Dokumente im Repository, geprüft am 1. Dezember 2026, nachdem der Maintainer PromptQuorum Korrekturen geschickt hatte; PromptQuorum hat die App weder installiert noch getestet.",
     metaDescription:
-      'PocketLLM Lite im Test: kostenlose Android-App (MIT), die Modelle auf dem Telefon ausführt oder Ihren Ollama-Server nutzt. Ungetestet; Quellen geprüft.',
+      "PocketLLM Lite im Test: kostenlose Android-App (MIT), die GGUF-Modelle auf dem Telefon ausführt oder Ihren Ollama-Server nutzt. Ungetestet.",
     twitterDescription:
-      'PocketLLM Lite im Test: lokale Android-Chat-App, auf dem Gerät oder über Ihren eigenen Server. Gratis, MIT-Lizenz; was die Quellen bestätigen und was nicht.',
+      "PocketLLM Lite im Test: lokale Android-Chat-App, auf dem Gerät oder über Ihren eigenen Server. Gratis, MIT-Lizenz; was die Quellen bestätigen und was nicht.",
     audience:
       'Android-Nutzer und Tüftler, die eine lokale Chat- und Dokument-App suchen und wissen müssen, was das Projekt dokumentiert, was es selbst als ungeprüft einräumt und was es kostet.',
     readTime: '6 Min. Lesezeit',
@@ -312,22 +290,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'open source llm app android',
       'on-device llm android apk',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite (Version 1.0.40, veröffentlicht am 15. Oktober 2026) ist eine kostenlose Open-Source-Chat-App für Android, die Modelle auf dem Telefon oder auf einem Server unter Ihrer Kontrolle ausführt.** Die Inferenz auf dem Gerät lädt nur Modellpakete im Cactus-Format, keine GGUF-Dateien, und das Projekt bezeichnet seine APKs als mit dem Debug-Zertifikat signierte Entwicklungs-Builds.',
+      "**PocketLLM Lite (Version 1.0.61, veröffentlicht am 30. November 2026) ist eine kostenlose Open-Source-Chat-App für Android, die Modelle auf dem Telefon oder auf einem Server unter Ihrer Kontrolle ausführt.** Auf dem Gerät laufen GGUF-Modelle über llama.cpp, und seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert; laut Versionshinweisen wurde v1.0.61 nicht auf einem echten Telefon getestet.",
     quickAnswerTop: {
       de: {
         question: 'Führt PocketLLM Lite KI-Modelle auf dem Telefon selbst aus?',
         answer:
-          'Laut Projekt ja, aber nur in der APK für arm64-v8a und nur mit Paketen im Cactus-Format; die Versionshinweise sagen, dass die Token-Erzeugung auf dem Gerät nicht auf einem echten Telefon geprüft wurde. Andere Builds und alles übrige, etwa GGUF-Dateien, laufen über einen Server wie Ollama.',
+          "Laut Projekt ja: GGUF-Modelle laufen über llama.cpp in der APK für arm64-v8a und im x86_64-Build für Emulatoren. Der Maintainer nennt Geschwindigkeiten von nur einem Telefon, einem Pixel 10, gemessen vor v1.0.61. Der 32-Bit-Build armeabi-v7a funktioniert nur über einen Server wie Ollama.",
         bullets: [
           'Der Chat bietet Verlauf, Verzweigungen, Personas und Systemprompts pro Chat.',
           'PDF-, TXT-, Markdown- und CSV-Dateien lassen sich per Stichwort-, semantischer oder hybrider Suche durchsuchen.',
           'Der Strict-Offline-Modus blockiert den Netzwerkverkehr der App außerhalb von Loopback, ein Protokoll listet die Netzwerkziele.',
           'Eine Web-Edition läuft im Browser mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Endpunkt.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -354,23 +332,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite ist eine Android-App unter MIT-Lizenz, die mit Modellen chattet, die auf dem Telefon oder auf Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server laufen.' },
   { type: 'plain-terms', text: 'Sie installieren eine APK von GitHub, laden ein kleines Modell in die App oder verweisen auf einen Server zu Hause und chatten dann oder stellen Fragen zu Ihren eigenen Dokumenten, ohne Konto.' },
 ],
-        items: [
-  'Pflege: Das Repository wurde zuletzt am 15. Oktober 2026 aktualisiert, und seit August sind mehrere Versionen erschienen; ein Warnhinweis auf ein verwaistes Projekt entfällt.',
-  'Kosten: kostenlos, ohne Konto und laut README ohne Werbung oder Analyse-SDKs.',
-  'Laufzeiten: Cactus-Pakete auf dem Gerät, ein Ollama-Server oder ein beliebiger OpenAI-kompatibler Endpunkt.',
-  'Signatur: Die Release-APKs sind mit dem Debug-Zertifikat signiert, und die Betreuer nennen sie Entwicklungs-Builds.',
-  'Hersteller: kein genannter Entwickler; das Projekt wird von einer GitHub-Organisation betrieben.',
-],
+        items: ["Pflege: Version 1.0.61 erschien am 30. November 2026; ein Warnhinweis auf ein verwaistes Projekt entfällt.","Kosten: kostenlos, ohne Konto und laut README ohne Werbung oder Analyse-SDKs.","Laufzeiten: GGUF-Modelle auf dem Telefon über llama.cpp, ein Ollama-Server oder ein beliebiger OpenAI-kompatibler Endpunkt; ältere Cactus-Pakete laden weiterhin.","Signatur: Seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert; Versionen bis v1.0.58 nutzten ein Debug-Zertifikat.","Hersteller: Prashant C, laut Projekt Urheber und leitender Maintainer."],
         callouts: [
-  { type: 'note', text: 'Diese Rezension stützt sich auf die Website des Projekts, die GitHub-Version v1.0.40 und Dokumente im Repository, geprüft am 24. Oktober 2026. PromptQuorum hat die App weder installiert noch getestet; Geschwindigkeit, Antwortqualität und Stabilität sind daher nicht bewertet.' },
+  { type: 'note', text: "Diese Rezension stützt sich auf die Website des Projekts, die GitHub-Version v1.0.61 und Dokumente im Repository, geprüft am 1. Dezember 2026 nach Korrekturen des Maintainers. PromptQuorum hat die App weder installiert noch getestet; Geschwindigkeit, Antwortqualität und Stabilität sind daher nicht bewertet." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'Was ist PocketLLM Lite?',
         content: [
-  '**PocketLLM Lite ist ein lokal ausgerichteter KI-Arbeitsbereich für Android, mit Flutter entwickelt und ergänzt durch eine Web-Edition.** Das Projekt beschreibt die App als Ort, an dem Chats, Dokumente, Erinnerungen und Modelle unter der Kontrolle der Nutzer bleiben; das GitHub-Repository wurde am 9. Dezember 2025 angelegt.',
-  'Die App trennt sich vom Inferenz-Backend und bietet drei Wege: Modelle auf dem Gerät über die Cactus-Laufzeit, einen Ollama-Server per Loopback oder in einem vertrauenswürdigen lokalen Netz sowie einen frei konfigurierbaren OpenAI-kompatiblen Endpunkt.',
+  "**PocketLLM Lite ist ein lokal ausgerichteter KI-Arbeitsbereich für Android, mit Flutter entwickelt und ergänzt durch eine Web-Edition.** Das Projekt beschreibt die App als Ort, an dem Chats, Dokumente, Erinnerungen und Modelle unter der Kontrolle der Nutzer bleiben; das GitHub-Repository wurde am 9. Dezember 2025 angelegt, und die Datei AUTHORS nennt Prashant C als Urheber und leitenden Maintainer.",
+  "Die App trennt sich vom Inferenz-Backend und bietet drei Wege: GGUF-Modelle auf dem Telefon über llama.cpp (per Paket llamadart), einen Ollama-Server per Loopback oder in einem vertrauenswürdigen lokalen Netz sowie einen frei konfigurierbaren OpenAI-kompatiblen Endpunkt.",
 ],
       },
       getIt: {
@@ -381,13 +353,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['Option', 'Bezug'],
         rows: [
-  { 'Option': 'Android, die meisten Telefone', 'Bezug': '[APK für arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40), rund 60 MB, mit Laufzeit für das Gerät' },
-  { 'Option': 'Android, ältere Geräte oder x86', 'Bezug': '[APKs für armeabi-v7a und x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40); nur Server, OCR und Dokumente' },
+  { 'Option': 'Android, die meisten Telefone', 'Bezug': "[APK für arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), rund 161 MB, mit Inferenz auf dem Gerät" },
+  { 'Option': 'Android, ältere Geräte oder x86', 'Bezug': "[APKs für armeabi-v7a und x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); der 32-Bit-Build armeabi-v7a hat keine Inferenz auf dem Gerät, x86_64 enthält llama.cpp und ist für Emulatoren gedacht" },
   { 'Option': 'Web-Edition', 'Bezug': '[Web-App öffnen](https://pocketllm-lite.vercel.app/#/app); braucht Ihren eigenen Ollama- oder OpenAI-kompatiblen Endpunkt' },
   { 'Option': 'Website', 'Bezug': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { 'Option': 'Quellcode', 'Bezug': '[GitHub-Repository](https://github.com/PocketLLM/pocketllm-lite), MIT-Lizenz' },
 ],
-        note: 'Geprüfte Version: 1.0.40, veröffentlicht am 15. Oktober 2026 mit einer Datei SHA256SUMS; erforderlich ist Android 7.0 (API 24) oder neuer. Die APKs sind mit dem Debug-Zertifikat signiert, Android zeigt daher keinen geprüften Herausgeber an, und die Installation verlangt die Erlaubnis für unbekannte Quellen. Laut README belegt ein Modell mit 1 Mrd. Parametern bei Q4 etwa 0,7 bis 1 GB.',
+        note: "Geprüfte Version: 1.0.61, veröffentlicht am 30. November 2026 mit einer Datei SHA256SUMS; erforderlich ist Android 7.0 (API 24) oder neuer. Seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert, Zertifikat-SHA-256 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, veröffentlicht in [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Wer auf Android 7 oder 8 eine Version bis v1.0.58 nutzt, sollte zuerst sichern: Laut SECURITY.md ist dort eine Deinstallation nötig, laut den Versionshinweisen zu v1.0.60 gelingt das Update direkt. README und Datei zu bekannten Einschränkungen enthalten noch ältere Angaben zur Debug-Signatur. Die Installation verlangt die Erlaubnis für unbekannte Quellen. Laut README ist ein Modell mit 0,6 bis 1,7 Mrd. Parametern bei Q4 ein Download von etwa 0,4 bis 1,2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -398,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'APK installieren',
-    whyItMatters: 'Laden Sie die Datei für arm64-v8a von der Release-Seite herunter, vergleichen Sie sie mit SHA256SUMS.txt und installieren Sie sie.',
+    whyItMatters: "Laden Sie die Datei für arm64-v8a von der Release-Seite herunter, vergleichen Sie sie mit SHA256SUMS.txt, prüfen Sie das Signaturzertifikat anhand von SECURITY.md und installieren Sie sie.",
   },
   {
     title: 'Einrichtung abschließen',
@@ -420,24 +392,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**Jeder Punkt stammt aus der README oder den Versionshinweisen; keiner wurde unabhängig getestet.**',
 ],
-        items: [
-  '**Chat-Arbeitsbereich.** Streaming-Chat mit Verlauf, Verzweigungen, Tags, Personas, Prompts, Skills und Systemprompts pro Chat.',
-  '**Dokumente und Gedächtnis.** Import von PDF, TXT, Markdown und CSV mit Quellenangaben; die semantische Suche braucht ein installiertes Embedding-Modell, und lokale Erinnerungen lassen sich einsehen, anheften und deaktivieren.',
-  '**Sprache und OCR.** Whisper-Transkription auf dem Gerät nach einer per Prüfsumme verifizierten Modellinstallation, Sprachausgabe und Android-OCR für lateinische Schrift.',
-  '**Werkzeuge.** Validierte JSON-Werkzeugaufrufe wie Rechnen, Notizen, Erinnerungen, Zwischenablage und richtliniengesteuerte Websuche; Aktionen, die etwas ändern, fragen vorher nach.',
-  '**Entwicklerfunktionen.** Prompt Lab, Modellvergleich nebeneinander, Benchmarks auf dem Gerät und ein authentifizierter OpenAI-kompatibler Server in der App, standardmäßig nur an Loopback gebunden.',
-],
-        note: 'Version 1.0.40 brachte einen Teilen-Weg an PocketLLM für Text, Links und Dateien und behob Ladefehler bei Katalogpaketen. Die Oberfläche gibt es nur auf Englisch.',
+        items: ["**Chat-Arbeitsbereich.** Streaming-Chat mit Verlauf, Verzweigungen, Tags, Personas, Prompts, Skills und Systemprompts pro Chat.","**Modelle.** Ein Startkatalog mit GGUF-Modellen, sortiert nach Gerätespeicher, Suche auf Hugging Face und Import lokaler .gguf-Dateien.","**Websuche.** Funktioniert ohne API-Schlüssel über DuckDuckGo, Wikipedia und arXiv oder mit eigenen Anbietern wie Tavily, Brave, Exa oder einem selbst betriebenen SearXNG-Server; laut den Hinweisen zu v1.0.60 wurden Anbieter mit Schlüsselpflicht nur mit simulierten Antworten getestet.","**Werkzeuge und Reasoning.** Laut v1.0.61 wird jede Nachricht zuerst geprüft, Werkzeuge werden nur angeboten, wenn eine Nachricht sie verlangt, und Reasoning-Modelle denken nur bei schwierigeren Fragen innerhalb eines Budgets von 512 Token nach.","**Dokumente, Sprache und Entwicklerfunktionen.** Suche in PDF, TXT, Markdown und CSV mit Quellenangaben, lokale Erinnerungen, Whisper-Transkription, Sprachausgabe, Android-OCR für lateinische Schrift, Prompt Lab, Benchmarks und ein OpenAI-kompatibler Server, standardmäßig nur an Loopback gebunden."],
+        note: "Version 1.0.61 wurde auf einem Android-Emulator mit Qwen3 0.6B geprüft, nicht auf einem echten Telefon. Laut README gibt es für die wichtigsten Ansichten Englisch, Spanisch, Hindi, Japanisch, Koreanisch und Chinesisch; übrige Einstellungen bleiben englisch, und die nicht englischen Texte gelten als ungeprüft.",
       },
       privacy: {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
   '**Laut README bleiben Chats, Dokumente, Indizes und Erinnerungen in der App-Sandbox, die Inferenz auf dem Gerät sendet nichts nach außen, und es sind keine Werbe-, Analyse- oder Tracking-SDKs enthalten.** Ein Regressionstest im Repository soll den Build scheitern lassen, falls solche SDKs auftauchen.',
-  'Netzwerkzugriffe sollen ausdrücklich erfolgen: Modellsuche und Downloads, Update-Prüfungen, Websuche über Tavily mit Ihrem eigenen Schlüssel und von Ihnen konfigurierte entfernte Laufzeiten kontaktieren die angezeigten Ziele. Der Strict-Offline-Modus blockiert Datenverkehr der App außerhalb von Loopback, ein Protokoll listet die Ziele, und Backups nutzen AES-256-GCM mit einem aus dem Passwort abgeleiteten Schlüssel. Ein Prompt, der an einen Ollama- oder OpenAI-kompatiblen Server geht, verlässt das Telefon in Richtung dieses Servers.',
+  "Netzwerkzugriffe sollen ausdrücklich erfolgen: Modellsuche und Downloads, Update-Prüfungen, Websuche, das Lesen von Webseiten und von Ihnen konfigurierte entfernte Laufzeiten kontaktieren die angezeigten Ziele. Der Strict-Offline-Modus blockiert Datenverkehr der App außerhalb von Loopback, ein Protokoll listet die Ziele, und Backups nutzen AES-256-GCM mit einem aus dem Passwort abgeleiteten Schlüssel. Ein Prompt an einen Ollama- oder OpenAI-kompatiblen Server verlässt das Telefon in Richtung dieses Servers, eine Suchanfrage geht an den genutzten Suchanbieter.",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline ist eine Grenze auf Anwendungsebene und keine Geräte-Firewall, und laut den Sicherheitshinweisen des Projekts hat der optionale API-Server in der App weder TLS noch eine CORS-Freigabeliste; er gehört daher an Loopback oder in ein vertrauenswürdiges Netz. Das sind Aussagen des Projekts selbst; PromptQuorum hat den Netzwerkverkehr nicht untersucht.' },
+  { type: 'note', text: "Strict Offline ist eine Grenze auf Anwendungsebene und keine Geräte-Firewall, und laut Sicherheitsdatei hat der optionale API-Server in der App weder TLS noch eine CORS-Freigabeliste; er gehört daher an Loopback oder in ein vertrauenswürdiges Netz. Das sind Aussagen des Projekts selbst; PromptQuorum hat den Netzwerkverkehr nicht untersucht." },
 ],
       },
       whoShouldUse: {
@@ -446,19 +412,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**Android-Nutzer, die bereits Ollama betreiben** und einen Client für das Telefon mit Dokumentensuche und Protokoll wollen.',
   '**Tüftler, die eine Codebasis unter MIT-Lizenz möchten**, die sie lesen, mit Flutter bauen und anpassen können.',
-  '**Neugierige auf Modelle direkt auf dem Gerät**, die nachinstallierte, mit dem Debug-Zertifikat signierte Builds und eine unerprobte Laufzeit in Kauf nehmen.',
+  "**Neugierige auf Modelle direkt auf dem Gerät**, die eine nachinstallierte App mit Geschwindigkeitswerten von nur einem Telefon in Kauf nehmen.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Was wir nicht überprüfen konnten',
-        items: [
-  '**Inferenz auf dem Gerät.** Die Versionshinweise sagen, dass die Token-Erzeugung nicht auf einem echten Telefon und das Laden von Modellen nur auf einem Emulator geprüft wurde; Geschwindigkeit, Speicherbedarf und Stabilität sind daher unbekannt.',
-  '**Website gegenüber Repository.** Die Website nennt „On-device GGUF“, die README dagegen sagt, GGUF-Dateien ließen sich nicht auf dem Telefon ausführen; die Repository-Beschreibung erwähnt außerdem iOS, obwohl die README nur Android behandelt. Diese Rezension folgt der README.',
-  '**Signatur und Herausgeber.** Mit dem Debug-Zertifikat signierte APKs geben keine Herausgeber-Identität an, und ein Entwickler wird nicht genannt.',
-  '**Pflege der Laufzeit.** Laut der Datei zu bekannten Einschränkungen ist das Cactus-Flutter-Paket seit Juli 2026 im Upstream archiviert; das Projekt führt dies als Wartungsrisiko auf.',
-  '**Datenschutz und Qualität.** Die Aussage zum fehlenden Tracking, das Protokoll und die Backup-Verschlüsselung wurden nicht geprüft, die Antwortqualität ebenfalls nicht.',
-],
+        items: ["**Leistung auf dem Gerät.** Die einzigen Telefonwerte stammen vom Maintainer selbst, von einem Pixel 10 (Tensor G5, 12 GB), nur CPU, am 26. November 2026: Mediane von etwa 15 bis 28 Token pro Sekunde bei fünf Modellen mit 360 Mio. bis 1,7 Mrd. Parametern. Kein anderes Telefon wurde gemessen.","**Aktuelle Version.** Die Hinweise zu v1.0.61 nennen nur Tests auf einem Emulator.","**Veraltete Dokumentation.** README und Datei zu bekannten Einschränkungen beschreiben noch debug-signierte Builds, und die README-Tabelle nennt für die Websuche nur Tavily; diese Rezension folgt den neueren Versionshinweisen und SECURITY.md.","**Ältere Komponenten.** Laut der Datei zu bekannten Einschränkungen ist das Cactus-Flutter-Paket, das für ältere Modellpakete und die Whisper-Transkription erhalten bleibt, seit Juli 2026 im Upstream archiviert.","**Datenschutz und Qualität.** Die Aussage zum fehlenden Tracking, das Protokoll und die Backup-Verschlüsselung wurden nicht geprüft, das Signaturzertifikat wurde nicht an einer heruntergeladenen APK kontrolliert, und die Antwortqualität wurde nicht bewertet."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -466,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wettbewerber und Alternativen',
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
-  { 'App': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)', 'Plattformen': 'iOS, Android', 'Preis / Lizenz': 'Gratis / MIT', 'Wichtigster Unterschied': 'Führt GGUF-Modelle auf dem Telefon aus und hat Versionen für App Store und Google Play' },
+  { 'App': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)', 'Plattformen': 'iOS, Android', 'Preis / Lizenz': 'Gratis / MIT', 'Wichtigster Unterschied': 'Hat Versionen für App Store und Google Play' },
   { 'App': '[Maid](/de/power-local-llm/maid-review)', 'Plattformen': 'Android, iOS', 'Preis / Lizenz': 'Gratis / MIT', 'Wichtigster Unterschied': 'Quelloffene Flutter-App, die auch mit Ollama und OpenAI-kompatiblen APIs arbeitet' },
   { 'App': '[MLC Chat](/de/power-local-llm/mlc-chat-review)', 'Plattformen': 'iOS, Android', 'Preis / Lizenz': 'Gratis / Apache 2.0', 'Wichtigster Unterschied': 'Plattformübergreifende mobile Laufzeit auf Basis von MLC LLM' },
 ],
@@ -482,7 +442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'Welche APK sollte ich herunterladen?',
-    a: 'Für die meisten Telefone ab 2017 passt arm64-v8a. Die Builds für armeabi-v7a und x86_64 können keine Modelle auf dem Gerät ausführen, weil die Laufzeitbibliothek nur für arm64-v8a verpackt ist.',
+    a: "Für die meisten Telefone ab 2017 passt arm64-v8a. x86_64 ist für Emulatoren gedacht und enthält llama.cpp; der 32-Bit-Build armeabi-v7a hat keine Inferenz auf dem Gerät.",
   },
   {
     q: 'Funktioniert die App ohne Internet?',
@@ -490,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'Gibt es die App in anderen Sprachen?',
-    a: 'Nein. Laut README ist die Oberfläche derzeit nur auf Englisch verfügbar; Übersetzungsdateien für sechs Sprachen existieren, enthalten aber 15 Texte und sind nicht eingebunden.',
+    a: "Teilweise. Laut README deckt die Sprachauswahl Englisch, Spanisch, Hindi, Japanisch, Koreanisch und Chinesisch in den wichtigsten Ansichten ab; übrige Einstellungen bleiben englisch, und die nicht englischen Texte sind ungeprüft.",
   },
 ],
       },
@@ -498,16 +458,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-  'PocketLLM Lite ist ein aktiv gepflegter Weg unter MIT-Lizenz, einen dokumentierten, lokal ausgerichteten Chat- und Dokumentenarbeitsbereich auf ein Android-Telefon zu bringen, mit klarer Wahl zwischen Modellen auf dem Gerät und Ihrem eigenen Server. Dagegen stehen: kein genannter Entwickler, mit dem Debug-Zertifikat signierte Entwicklungs-Builds, die Abhängigkeit von einem Laufzeitpaket, das das Projekt selbst als archiviert aufführt, und die Angabe der Autoren, die Erzeugung auf dem Gerät sei auf einem echten Telefon nicht geprüft. Die App passt zu technisch versierten Android-Nutzern, die Apps nachinstallieren, das Repository lesen und selbst testen können; wer eine signierte, über einen Store verteilte App mit geprüfter Leistung braucht, sollte warten, bis es sie gibt.',
+  "PocketLLM Lite ist ein aktiv gepflegter Weg unter MIT-Lizenz, einen dokumentierten, lokal ausgerichteten Chat- und Dokumentenarbeitsbereich auf ein Android-Telefon zu bringen, mit klarer Wahl zwischen GGUF-Modellen auf dem Gerät und Ihrem eigenen Server. Inzwischen gibt es einen namentlich genannten Maintainer und produktionssignierte APKs. Die App wird weiterhin außerhalb von Google Play verteilt, die Geschwindigkeitswerte stammen von einem Telefon aus eigenen Tests des Maintainers, und v1.0.61 wurde nur auf einem Emulator geprüft. Sie passt zu Android-Nutzern, die eine APK selbst installieren und testen; wer eine über einen Store verteilte App mit geprüfter Leistung auf dem eigenen Telefontyp braucht, sollte warten.",
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
-        items: [
-  '[Website von PocketLLM Lite](https://pocketllm-lite.vercel.app) — Funktionen, Laufzeiten und Download-Überblick, geprüft am 24. Oktober 2026.',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — APK-Liste, Signaturhinweis und Prüfvermerke, veröffentlicht am 15. Oktober 2026.',
-  '[Repository von PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, Datei zu bekannten Einschränkungen und Sicherheitshinweise, geprüft am 24. Oktober 2026.',
-],
+        items: ["[Website von PocketLLM Lite](https://pocketllm-lite.vercel.app) — Funktionen, Datenschutzerklärung, FAQ, Benchmarks und Änderungsprotokoll, geprüft am 1. Dezember 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK-Liste und Prüfvermerke, veröffentlicht am 30. November 2026.","[Repository von PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [Gerätekompatibilität](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) und [bekannte Einschränkungen](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), geprüft am 1. Dezember 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -525,18 +481,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-es.webp',
     title: 'Reseña de PocketLLM Lite: app de chat con IA local para Android',
     seoTitle: 'Reseña de PocketLLM Lite: chat con IA local en Android',
     intro:
-      'PocketLLM Lite es una app de chat para Android, gratuita y con licencia MIT, que ejecuta modelos compatibles en el teléfono o se conecta a tu propio servidor Ollama o compatible con OpenAI. No se nombra a ningún desarrollador; el código está en la [organización PocketLLM de GitHub](https://github.com/PocketLLM/pocketllm-lite) y el producto tiene su propio sitio en [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Esta reseña se basa en ese sitio, la versión v1.0.40 de GitHub y los documentos del repositorio, consultados el 24 de octubre de 2026; PromptQuorum no ha instalado ni probado la app.',
+      "PocketLLM Lite es una app de chat para Android, gratuita y con licencia MIT, que ejecuta modelos GGUF en el teléfono o se conecta a tu propio servidor Ollama o compatible con OpenAI. La crea y mantiene Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); el código está en la [organización PocketLLM de GitHub](https://github.com/PocketLLM/pocketllm-lite) y el producto tiene su sitio en [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Esta reseña se basa en ese sitio, la versión v1.0.61 de GitHub y los documentos del repositorio, revisados el 1 de diciembre de 2026 después de que el responsable enviara correcciones a PromptQuorum; PromptQuorum no ha instalado ni probado la app.",
     metaDescription:
-      'Reseña de PocketLLM Lite: app Android gratuita (MIT) que ejecuta modelos en el teléfono o usa tu servidor Ollama. Sin probar; fuentes revisadas.',
+      "Reseña de PocketLLM Lite: app Android gratis (MIT) que ejecuta modelos GGUF en el teléfono o usa tu servidor Ollama. Sin probar; fuentes revisadas.",
     twitterDescription:
-      'Reseña de PocketLLM Lite: app de chat local para Android, en el dispositivo o con tu propio servidor. Gratis y con licencia MIT; qué confirman las fuentes y qué no.',
+      "Reseña de PocketLLM Lite: chat local para Android, en el dispositivo o con tu servidor. Gratis y con licencia MIT; qué confirman las fuentes y qué no.",
     audience:
       'Usuarios de Android y aficionados que quieren una app de chat y documentos local y necesitan saber qué documenta el proyecto, qué admite que no está verificado y cuánto cuesta.',
     readTime: '6 min de lectura',
@@ -552,22 +508,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app llm de código abierto android',
       'llm en el dispositivo apk android',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite (versión 1.0.40, publicada el 15 de octubre de 2026) es una app de chat para Android, gratuita y de código abierto, que ejecuta modelos en el teléfono o en un servidor que controlas.** La inferencia en el dispositivo carga solo paquetes de modelos en formato Cactus, no archivos GGUF, y el proyecto califica sus APK como compilaciones de ingeniería firmadas con el certificado de depuración.',
+      "**PocketLLM Lite (versión 1.0.61, publicada el 30 de noviembre de 2026) es una app de chat para Android, gratuita y de código abierto, que ejecuta modelos en el teléfono o en un servidor que tú controlas.** En el dispositivo ejecuta modelos GGUF con llama.cpp y, desde la v1.0.60, los APK se firman con una clave de producción; según las notas de la versión, la v1.0.61 no se probó en un teléfono físico.",
     quickAnswerTop: {
       es: {
         question: '¿PocketLLM Lite ejecuta modelos de IA en el propio teléfono?',
         answer:
-          'Según el proyecto, sí, pero solo en la APK arm64-v8a y solo con paquetes en formato Cactus; las notas de la versión indican que la generación de tokens en el dispositivo no se ha verificado en un teléfono físico. Las demás compilaciones, y cualquier otra cosa como los archivos GGUF, funcionan mediante un servidor como Ollama.',
+          "Según el proyecto, sí: los modelos GGUF funcionan con llama.cpp en el APK arm64-v8a y en la compilación x86_64 para emuladores. El responsable publica velocidades de un solo teléfono, un Pixel 10, medidas antes de la v1.0.61. La compilación de 32 bits armeabi-v7a solo funciona con un servidor como Ollama.",
         bullets: [
           'El chat guarda historial, ramas, personas e indicaciones de sistema por chat.',
           'Los archivos PDF, TXT, Markdown y CSV se pueden consultar con búsqueda por palabras clave, semántica o híbrida.',
           'El modo Strict Offline bloquea el tráfico de la app fuera de loopback y un registro de auditoría lista los destinos de red.',
           'Una edición web funciona en el navegador con tu propio endpoint de Ollama o compatible con OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -594,23 +550,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite es una app de Android con licencia MIT que conversa con modelos que se ejecutan en el teléfono o en tu propio servidor Ollama o compatible con OpenAI.' },
   { type: 'plain-terms', text: 'Instalas una APK desde GitHub, descargas un modelo pequeño en la app o la apuntas a un servidor en casa, y después chateas o haces preguntas sobre tus propios documentos sin cuenta.' },
 ],
-        items: [
-  'Mantenimiento: el repositorio recibió su último cambio el 15 de octubre de 2026 y desde agosto han salido varias versiones, así que no se aplica aviso de proyecto abandonado.',
-  'Coste: gratis, sin cuenta y, según el README, sin anuncios ni SDK de analítica.',
-  'Entornos de ejecución: paquetes Cactus en el dispositivo, un servidor Ollama o cualquier endpoint compatible con OpenAI.',
-  'Firma: las APK de la versión están firmadas con el certificado de depuración y los responsables las llaman compilaciones de ingeniería.',
-  'Autor: no se nombra a ningún desarrollador; el proyecto lo gestiona una organización de GitHub.',
-],
+        items: ["Mantenimiento: la versión 1.0.61 se publicó el 30 de noviembre de 2026, así que no procede ningún aviso de proyecto abandonado.","Coste: gratis, sin cuenta y, según el README, sin publicidad ni SDK de analítica.","Motores: modelos GGUF en el teléfono con llama.cpp, un servidor Ollama o cualquier endpoint compatible con OpenAI; los paquetes Cactus antiguos siguen cargando.","Firma: desde la v1.0.60 los APK se firman con una clave de producción; las versiones hasta la v1.0.58 usaban un certificado de depuración.","Autoría: Prashant C figura como creador y responsable principal."],
         callouts: [
-  { type: 'note', text: 'Esta reseña se basa en el sitio web del proyecto, la versión v1.0.40 de GitHub y los documentos del repositorio, consultados el 24 de octubre de 2026. PromptQuorum no ha instalado ni probado la app, por lo que no se evalúan la velocidad, la calidad de las respuestas ni la estabilidad.' },
+  { type: 'note', text: "Esta reseña se basa en el sitio del proyecto, la versión v1.0.61 de GitHub y documentos del repositorio, revisados el 1 de diciembre de 2026 tras las correcciones del responsable. PromptQuorum no ha instalado ni probado la app, así que no se evalúan velocidad, calidad de las respuestas ni estabilidad." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: '¿Qué es PocketLLM Lite?',
         content: [
-  '**PocketLLM Lite es un espacio de trabajo de IA local para Android, creado con Flutter y con una edición web complementaria.** El proyecto lo describe como una app donde los chats, los documentos, las memorias y los modelos quedan bajo el control del usuario; el repositorio de GitHub se creó el 9 de diciembre de 2025.',
-  'Separa la app del motor de inferencia y ofrece tres vías: modelos en el dispositivo mediante el entorno Cactus, un servidor Ollama en loopback o en una red local de confianza y cualquier endpoint configurable compatible con OpenAI.',
+  "**PocketLLM Lite es un espacio de trabajo de IA para Android centrado en lo local, creado con Flutter y acompañado de una edición web.** El proyecto la describe como una app en la que chats, documentos, memorias y modelos quedan bajo el control del usuario; el repositorio de GitHub se creó el 9 de diciembre de 2025 y el archivo AUTHORS nombra a Prashant C como creador y responsable principal.",
+  "Separa la app del motor de inferencia y ofrece tres vías: modelos GGUF en el teléfono con llama.cpp (mediante el paquete llamadart), un servidor Ollama en loopback o en una red local de confianza y cualquier endpoint compatible con OpenAI que configures.",
 ],
       },
       getIt: {
@@ -621,13 +571,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['Opción', 'Cómo conseguirlo'],
         rows: [
-  { 'Opción': 'Android, la mayoría de teléfonos', 'Cómo conseguirlo': '[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40), unos 60 MB, incluye el entorno en el dispositivo' },
-  { 'Opción': 'Android, antiguos o x86', 'Cómo conseguirlo': '[APK armeabi-v7a y x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40); solo servidores, OCR y documentos' },
+  { 'Opción': 'Android, la mayoría de teléfonos', 'Cómo conseguirlo': "[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), unos 161 MB, con inferencia en el dispositivo" },
+  { 'Opción': 'Android, antiguos o x86', 'Cómo conseguirlo': "[APK armeabi-v7a y x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); la compilación de 32 bits armeabi-v7a no tiene inferencia en el dispositivo, mientras que x86_64 incluye llama.cpp y está pensada para emuladores" },
   { 'Opción': 'Edición web', 'Cómo conseguirlo': '[Abrir la app web](https://pocketllm-lite.vercel.app/#/app); requiere tu propio endpoint de Ollama o compatible con OpenAI' },
   { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[Repositorio de GitHub](https://github.com/PocketLLM/pocketllm-lite), licencia MIT' },
 ],
-        note: 'Versión revisada: 1.0.40, publicada el 15 de octubre de 2026 con un archivo SHA256SUMS; se requiere Android 7.0 (API 24) o posterior. Las APK están firmadas con el certificado de depuración, por lo que Android no muestra un editor verificado, y la instalación necesita permiso para orígenes desconocidos. Según el README, un modelo de 1B de parámetros en Q4 ocupa aproximadamente de 0.7 a 1 GB.',
+        note: "Versión revisada: 1.0.61, publicada el 30 de noviembre de 2026 con un archivo SHA256SUMS; requiere Android 7.0 (API 24) o posterior. Desde la v1.0.60 los APK se firman con una clave de producción, SHA-256 del certificado C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publicado en [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Si tienes una versión hasta la v1.0.58 en Android 7 u 8, haz antes una copia: SECURITY.md dice que hay que desinstalar, mientras que las notas de la v1.0.60 dicen que se actualiza sin hacerlo. El README y el archivo de limitaciones conocidas aún mencionan la firma de depuración. La instalación exige permitir orígenes desconocidos. Según el README, un modelo de 0,6 a 1,7 mil millones de parámetros en Q4 supone una descarga de unos 0,4 a 1,2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -638,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'Instala la APK',
-    whyItMatters: 'Descarga el archivo arm64-v8a de la página de la versión, compáralo con SHA256SUMS.txt e instálalo.',
+    whyItMatters: "Descarga el archivo arm64-v8a de la página de la versión, compáralo con SHA256SUMS.txt, comprueba el certificado de firma con SECURITY.md e instálalo.",
   },
   {
     title: 'Completa la configuración inicial',
@@ -660,24 +610,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**Cada punto procede del README o de las notas de la versión; ninguno se ha probado de forma independiente.**',
 ],
-        items: [
-  '**Espacio de chat.** Chat con respuesta en streaming, historial, ramas, etiquetas, personas, prompts, skills e indicaciones de sistema por chat.',
-  '**Documentos y memoria.** Importación de PDF, TXT, Markdown y CSV con referencias a las fuentes; la búsqueda semántica necesita un modelo de embeddings instalado, y las memorias locales se pueden revisar, fijar y desactivar.',
-  '**Voz y OCR.** Transcripción con Whisper en el dispositivo tras una instalación de modelo verificada por suma de comprobación, síntesis de voz y OCR de Android para texto latino.',
-  '**Herramientas.** Llamadas a herramientas en JSON validadas, como cálculo, notas, recordatorios, portapapeles y búsqueda web controlada por políticas; las que cambian algo piden confirmación.',
-  '**Funciones para desarrolladores.** Prompt Lab, comparación de modelos en paralelo, pruebas de rendimiento en el dispositivo y un servidor autenticado compatible con OpenAI dentro de la app, enlazado solo a loopback por defecto.',
-],
-        note: 'La versión 1.0.40 añadió un flujo para compartir con PocketLLM texto, enlaces y archivos, y corrigió errores de carga de los paquetes del catálogo. La interfaz solo está en inglés.',
+        items: ["**Espacio de chat.** Chat en streaming con historial, ramas, etiquetas, personas, prompts, habilidades y prompts de sistema por chat.","**Modelos.** Un catálogo inicial de modelos GGUF ordenados según la memoria del dispositivo, búsqueda en Hugging Face e importación de archivos .gguf locales.","**Búsqueda web.** Funciona sin clave de API con DuckDuckGo, Wikipedia y arXiv, o con tus propios proveedores como Tavily, Brave, Exa o un servidor SearXNG propio; según las notas de la v1.0.60, los proveedores con clave solo se probaron con respuestas simuladas.","**Herramientas y razonamiento.** Según la v1.0.61, cada mensaje se analiza primero, las herramientas solo se ofrecen cuando el mensaje las pide y los modelos de razonamiento piensan solo en preguntas difíciles, con un presupuesto de 512 tokens.","**Documentos, voz y funciones para desarrolladores.** Búsqueda en PDF, TXT, Markdown y CSV con referencias a las fuentes, memorias locales, transcripción con Whisper, texto a voz, OCR de Android para alfabeto latino, Prompt Lab, benchmarks y un servidor compatible con OpenAI limitado por defecto a loopback."],
+        note: "La versión 1.0.61 se verificó en un emulador de Android con Qwen3 0.6B, no en un teléfono físico. El README indica inglés, español, hindi, japonés, coreano y chino en las pantallas principales; el resto de ajustes sigue en inglés y los textos no ingleses figuran como no revisados.",
       },
       privacy: {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
   '**El README afirma que los chats, documentos, índices y memorias permanecen en el sandbox de la app, que la inferencia en el dispositivo no envía nada al exterior y que no incluye SDK de anuncios, analítica ni seguimiento.** Según se indica, una prueba de regresión del repositorio hace fallar la compilación si aparecen.',
-  'El uso de la red pretende ser explícito: el descubrimiento y la descarga de modelos, las comprobaciones de actualización, la búsqueda web con Tavily y tu propia clave, y los entornos remotos que configures contactan con los destinos mostrados. El modo Strict Offline bloquea el tráfico de la app fuera de loopback, un registro de auditoría lista los destinos y las copias de seguridad usan AES-256-GCM con una clave derivada de una contraseña. Un prompt enviado a un servidor Ollama o compatible con OpenAI sale del teléfono hacia ese servidor.',
+  "El uso de la red pretende ser explícito: la búsqueda y descarga de modelos, las comprobaciones de actualizaciones, la búsqueda web, la lectura de páginas y los motores remotos que configures contactan con los destinos mostrados. El modo Strict Offline bloquea el tráfico de la app fuera de loopback, un registro lista los destinos y las copias usan AES-256-GCM con una clave derivada de la contraseña. Un prompt enviado a un servidor Ollama o compatible con OpenAI sale del teléfono hacia ese servidor, y una consulta de búsqueda va al proveedor utilizado.",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline es un límite a nivel de aplicación, no un cortafuegos del dispositivo, y las notas de seguridad del proyecto indican que el servidor de API opcional de la app no tiene TLS ni lista de permitidos CORS, por lo que debe limitarse a loopback o a una red de confianza. Son declaraciones del propio proyecto; PromptQuorum no ha inspeccionado el tráfico de red.' },
+  { type: 'note', text: "Strict Offline es un límite a nivel de aplicación, no un cortafuegos del dispositivo, y el archivo de seguridad advierte que el servidor de API opcional de la app no tiene TLS ni lista de permitidos CORS, por lo que debe quedar en loopback o en una red de confianza. Son afirmaciones del propio proyecto; PromptQuorum no ha inspeccionado el tráfico de red." },
 ],
       },
       whoShouldUse: {
@@ -686,19 +630,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**Usuarios de Android que ya usan Ollama** y quieren un cliente para el teléfono con búsqueda en documentos y registro de auditoría.',
   '**Aficionados que quieren una base de código con licencia MIT** que puedan leer, compilar con Flutter y adaptar.',
-  '**Curiosos de los modelos en el dispositivo** que aceptan compilaciones instaladas manualmente y firmadas con el certificado de depuración, y un entorno sin contrastar.',
+  "**Curiosos de los modelos en el dispositivo** que acepten una app instalada fuera de tiendas con cifras de velocidad de un solo teléfono.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Lo que no pudimos verificar',
-        items: [
-  '**Inferencia en el dispositivo.** Las notas de la versión indican que la generación de tokens no se verificó en un teléfono físico y la carga de modelos solo en un emulador, así que se desconocen la velocidad, el ajuste de memoria y la estabilidad.',
-  '**Sitio frente a repositorio.** El sitio web indica «On-device GGUF», mientras que el README dice que los archivos GGUF no se pueden ejecutar en el teléfono; además, la descripción del repositorio menciona iOS aunque el README solo trata Android. Esta reseña sigue el README.',
-  '**Firma y editor.** Las APK firmadas con el certificado de depuración no dan una identidad de editor, y no se nombra a ningún desarrollador.',
-  '**Mantenimiento del entorno.** El archivo de limitaciones conocidas dice que el paquete Cactus para Flutter está archivado en origen desde julio de 2026 y lo enumera como riesgo de mantenimiento.',
-  '**Privacidad y calidad.** No se inspeccionaron la afirmación de que no hay seguimiento, el registro de auditoría ni el cifrado de las copias, y tampoco se evaluó la calidad de las respuestas.',
-],
+        items: ["**Rendimiento en el dispositivo.** Las únicas cifras en un teléfono son del propio responsable, en un Pixel 10 (Tensor G5, 12 GB), solo CPU, el 26 de noviembre de 2026: medianas de unos 15 a 28 tokens por segundo en cinco modelos de 360 millones a 1,7 mil millones de parámetros. No se ha medido ningún otro teléfono.","**Versión actual.** Las notas de la v1.0.61 solo informan de pruebas en emulador.","**Documentación atrasada.** El README y el archivo de limitaciones conocidas aún describen compilaciones con firma de depuración, y la tabla del README solo cita Tavily para la búsqueda web; esta reseña sigue las notas más recientes y SECURITY.md.","**Componentes antiguos.** Según el archivo de limitaciones conocidas, el paquete Cactus Flutter, que se mantiene para paquetes de modelos antiguos y la transcripción con Whisper, está archivado en origen desde julio de 2026.","**Privacidad y calidad.** No se inspeccionaron la ausencia de rastreo, el registro ni el cifrado de las copias, no se comprobó el certificado de firma en un APK descargado y no se evaluó la calidad de las respuestas."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -706,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
-  { 'App': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)', 'Plataformas': 'iOS, Android', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Ejecuta modelos GGUF en el teléfono y tiene versiones en App Store y Google Play' },
+  { 'App': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)', 'Plataformas': 'iOS, Android', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Tiene versiones en App Store y Google Play' },
   { 'App': '[Maid](/es/power-local-llm/maid-review)', 'Plataformas': 'Android, iOS', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'App de código abierto en Flutter que también funciona con Ollama y APIs compatibles con OpenAI' },
   { 'App': '[MLC Chat](/es/power-local-llm/mlc-chat-review)', 'Plataformas': 'iOS, Android', 'Precio / licencia': 'Gratis / Apache 2.0', 'Diferencia clave': 'Entorno móvil multiplataforma basado en MLC LLM' },
 ],
@@ -722,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: '¿Qué APK debo descargar?',
-    a: 'Usa arm64-v8a en la mayoría de los teléfonos desde 2017. Las compilaciones armeabi-v7a y x86_64 no pueden ejecutar modelos en el dispositivo porque la biblioteca del entorno solo se empaqueta para arm64-v8a.',
+    a: "Usa arm64-v8a en la mayoría de teléfonos desde 2017. x86_64 está pensado para emuladores e incluye llama.cpp; la compilación de 32 bits armeabi-v7a no tiene inferencia en el dispositivo.",
   },
   {
     q: '¿Funciona sin internet?',
@@ -730,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: '¿Está disponible en otros idiomas?',
-    a: 'No. El README indica que la interfaz solo está en inglés por ahora; existen archivos de traducción para seis idiomas, pero contienen 15 textos y no están conectados.',
+    a: "En parte. Según el README, el selector de idioma cubre inglés, español, hindi, japonés, coreano y chino en las pantallas principales; el resto de ajustes sigue en inglés y los textos no ingleses no están revisados.",
   },
 ],
       },
@@ -738,16 +676,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-  'PocketLLM Lite es una forma activa y con licencia MIT de llevar a un teléfono Android un espacio de chat y documentos local bien documentado, con una elección clara entre modelos en el dispositivo y tu propio servidor. En contra: no se nombra a ningún desarrollador, distribuye compilaciones de ingeniería firmadas con el certificado de depuración, depende de un paquete de entorno que el propio proyecto lista como archivado, y sus autores dicen que la generación en el dispositivo no se ha verificado en un teléfono real. Encaja con usuarios técnicos de Android que pueden instalar manualmente, leer el repositorio y probar la app por su cuenta; quien necesite una app firmada, distribuida en una tienda y con rendimiento verificado debería esperar a que existan.',
+  "PocketLLM Lite es una forma activamente actualizada y con licencia MIT de llevar a un teléfono Android un espacio de chat y documentos documentado y centrado en lo local, con una elección clara entre modelos GGUF en el dispositivo y tu propio servidor. Ahora tiene un responsable con nombre y APK firmados en producción. Se sigue distribuyendo fuera de Google Play, sus cifras de velocidad proceden de un solo teléfono y de pruebas del responsable, y la v1.0.61 solo se comprobó en un emulador. Encaja con usuarios de Android dispuestos a instalar un APK y probarlo ellos mismos; quien necesite una app de tienda con rendimiento verificado en su tipo de teléfono debería esperar.",
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        items: [
-  '[Sitio web de PocketLLM Lite](https://pocketllm-lite.vercel.app) — funciones, entornos de ejecución y resumen de descargas, consultado el 24 de octubre de 2026.',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — lista de APK, aviso de firma y notas de verificación, publicada el 15 de octubre de 2026.',
-  '[Repositorio de PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, archivo de limitaciones conocidas y notas de seguridad, consultados el 24 de octubre de 2026.',
-],
+        items: ["[Sitio de PocketLLM Lite](https://pocketllm-lite.vercel.app) — funciones, política de privacidad, preguntas frecuentes, benchmarks y registro de cambios, revisado el 1 de diciembre de 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — lista de APK y notas de verificación, publicada el 30 de noviembre de 2026.","[Repositorio de PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [compatibilidad de dispositivos](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) y [limitaciones conocidas](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), revisados el 1 de diciembre de 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -765,18 +699,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-fr.webp',
     title: 'Test de PocketLLM Lite : appli de chat IA locale pour Android',
     seoTitle: 'Test de PocketLLM Lite : chat IA locale sur Android',
     intro:
-      'PocketLLM Lite est une appli de chat pour Android, gratuite et sous licence MIT, qui exécute des modèles compatibles sur le téléphone ou se connecte à votre propre serveur Ollama ou compatible OpenAI. Aucun développeur n’est nommé ; le code se trouve dans l’[organisation GitHub PocketLLM](https://github.com/PocketLLM/pocketllm-lite) et le produit dispose de son propre site sur [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Ce test s’appuie sur ce site, la version v1.0.40 sur GitHub et les documents du dépôt, consultés le 24 octobre 2026 ; PromptQuorum n’a ni installé ni testé l’appli.',
+      "PocketLLM Lite est une appli de chat Android gratuite sous licence MIT qui exécute des modèles GGUF sur le téléphone ou se connecte à votre propre serveur Ollama ou compatible OpenAI. Elle est créée et maintenue par Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)) ; le code se trouve dans l’[organisation GitHub PocketLLM](https://github.com/PocketLLM/pocketllm-lite) et le produit a son site, [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Ce test s’appuie sur ce site, la version GitHub v1.0.61 et les documents du dépôt, vérifiés le 1er décembre 2026 après des corrections envoyées à PromptQuorum par le mainteneur ; PromptQuorum n’a ni installé ni testé l’appli.",
     metaDescription:
-      'Test de PocketLLM Lite : appli Android gratuite (MIT) exécutant des modèles sur le téléphone ou via votre serveur Ollama. Non testée ; sources vérifiées.',
+      "Test de PocketLLM Lite : appli Android gratuite (MIT) qui exécute des modèles GGUF sur le téléphone ou utilise votre serveur Ollama. Non testée.",
     twitterDescription:
-      'Test de PocketLLM Lite : appli de chat locale pour Android, sur l’appareil ou via votre serveur. Gratuite, licence MIT ; ce que les sources confirment ou non.',
+      "Test de PocketLLM Lite : une appli de chat Android locale, sur l’appareil ou via votre serveur. Gratuite, sous licence MIT ; ce que les sources confirment ou non.",
     audience:
       'Utilisateurs Android et bricoleurs qui cherchent une appli de chat et de documents locale et veulent savoir ce que le projet documente, ce qu’il admet ne pas avoir vérifié et ce qu’il coûte.',
     readTime: '6 min de lecture',
@@ -792,22 +726,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'appli llm open source android',
       'llm sur l’appareil apk android',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite (version 1.0.40, publiée le 15 octobre 2026) est une appli de chat Android gratuite et open source qui exécute des modèles sur le téléphone ou sur un serveur que vous contrôlez.** L’inférence sur l’appareil ne charge que des paquets de modèles au format Cactus, pas de fichiers GGUF, et le projet qualifie ses APK de versions d’ingénierie signées avec le certificat de débogage.',
+      "**PocketLLM Lite (version 1.0.61, publiée le 30 novembre 2026) est une appli de chat Android gratuite et open source qui exécute des modèles sur le téléphone ou sur un serveur que vous contrôlez.** Sur l’appareil, les modèles GGUF tournent avec llama.cpp, et depuis la v1.0.60 les APK sont signés avec une clé de production ; selon les notes de version, la v1.0.61 n’a pas été testée sur un téléphone réel.",
     quickAnswerTop: {
       fr: {
         question: 'PocketLLM Lite exécute-t-elle des modèles d’IA sur le téléphone lui-même ?',
         answer:
-          'Selon le projet, oui, mais uniquement dans l’APK arm64-v8a et uniquement avec des paquets au format Cactus ; les notes de version précisent que la génération de jetons sur l’appareil n’a pas été vérifiée sur un téléphone physique. Les autres versions, et tout le reste comme les fichiers GGUF, passent par un serveur tel qu’Ollama.',
+          "Selon le projet, oui : les modèles GGUF tournent avec llama.cpp dans l’APK arm64-v8a et dans la version x86_64 destinée aux émulateurs. Le mainteneur publie des vitesses mesurées sur un seul téléphone, un Pixel 10, avant la v1.0.61. La version 32 bits armeabi-v7a ne fonctionne qu’avec un serveur comme Ollama.",
         bullets: [
           'Le chat conserve l’historique, les branches, les personas et des prompts système par conversation.',
           'Les fichiers PDF, TXT, Markdown et CSV peuvent être interrogés par recherche par mots-clés, sémantique ou hybride.',
           'Le mode Strict Offline bloque le trafic de l’appli hors loopback, et un journal d’audit liste les destinations réseau.',
           'Une édition web fonctionne dans le navigateur avec votre propre point d’accès Ollama ou compatible OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -834,23 +768,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite est une appli Android sous licence MIT qui dialogue avec des modèles exécutés sur le téléphone ou sur votre propre serveur Ollama ou compatible OpenAI.' },
   { type: 'plain-terms', text: 'Vous installez un APK depuis GitHub, téléchargez un petit modèle dans l’appli ou la dirigez vers un serveur chez vous, puis vous discutez ou posez des questions sur vos propres documents, sans compte.' },
 ],
-        items: [
-  'Maintenance : le dépôt a reçu son dernier envoi le 15 octobre 2026 et plusieurs versions ont paru depuis août, donc aucun avertissement de projet abandonné ne s’applique.',
-  'Coût : gratuit, sans compte et, selon le README, sans publicité ni SDK d’analyse.',
-  'Moteurs d’exécution : paquets Cactus sur l’appareil, serveur Ollama ou tout point d’accès compatible OpenAI.',
-  'Signature : les APK de la version sont signés avec le certificat de débogage, et les mainteneurs les appellent des versions d’ingénierie.',
-  'Éditeur : aucun développeur nommé ; le projet est géré par une organisation GitHub.',
-],
+        items: ["Maintenance : la version 1.0.61 est parue le 30 novembre 2026 ; aucun avertissement de projet délaissé ne s’applique.","Coût : gratuit, sans compte et, selon le README, sans publicité ni SDK d’analyse.","Moteurs : modèles GGUF sur le téléphone avec llama.cpp, serveur Ollama ou tout point d’accès compatible OpenAI ; les anciens paquets Cactus se chargent toujours.","Signature : depuis la v1.0.60, les APK sont signés avec une clé de production ; les versions jusqu’à la v1.0.58 utilisaient un certificat de débogage.","Auteur : Prashant C, désigné comme créateur et mainteneur principal."],
         callouts: [
-  { type: 'note', text: 'Ce test s’appuie sur le site du projet, la version v1.0.40 sur GitHub et les documents du dépôt, consultés le 24 octobre 2026. PromptQuorum n’a ni installé ni testé l’appli : la vitesse, la qualité des réponses et la stabilité ne sont donc pas évaluées.' },
+  { type: 'note', text: "Ce test s’appuie sur le site du projet, la version GitHub v1.0.61 et les documents du dépôt, vérifiés le 1er décembre 2026 après des corrections du mainteneur. PromptQuorum n’a ni installé ni testé l’appli : la vitesse, la qualité des réponses et la stabilité ne sont pas évaluées." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'Qu’est-ce que PocketLLM Lite ?',
         content: [
-  '**PocketLLM Lite est un espace de travail IA local pour Android, développé avec Flutter et complété par une édition web.** Le projet le décrit comme une appli où les conversations, documents, mémoires et modèles restent sous le contrôle de l’utilisateur ; le dépôt GitHub a été créé le 9 décembre 2025.',
-  'Elle sépare l’appli du moteur d’inférence et propose trois voies : des modèles sur l’appareil via l’environnement Cactus, un serveur Ollama en loopback ou sur un réseau local de confiance, et tout point d’accès configurable compatible OpenAI.',
+  "**PocketLLM Lite est un espace de travail d’IA axé sur le local pour Android, développé avec Flutter et accompagné d’une édition web.** Le projet la présente comme une appli où discussions, documents, souvenirs et modèles restent sous le contrôle de l’utilisateur ; le dépôt GitHub a été créé le 9 décembre 2025, et le fichier AUTHORS désigne Prashant C comme créateur et mainteneur principal.",
+  "L’appli est séparée du moteur d’inférence et propose trois voies : des modèles GGUF sur le téléphone avec llama.cpp (via le paquet llamadart), un serveur Ollama en boucle locale ou sur un réseau local de confiance, et tout point d’accès compatible OpenAI configurable.",
 ],
       },
       getIt: {
@@ -861,13 +789,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['Option', 'Comment l’obtenir'],
         rows: [
-  { 'Option': 'Android, la plupart des téléphones', 'Comment l’obtenir': '[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40), environ 60 Mo, avec l’environnement sur l’appareil' },
-  { 'Option': 'Android, anciens ou x86', 'Comment l’obtenir': '[APK armeabi-v7a et x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) ; serveurs, OCR et documents uniquement' },
+  { 'Option': 'Android, la plupart des téléphones', 'Comment l’obtenir': "[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), environ 161 Mo, avec inférence sur l’appareil" },
+  { 'Option': 'Android, anciens ou x86', 'Comment l’obtenir': "[APK armeabi-v7a et x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) ; la version 32 bits armeabi-v7a n’a pas d’inférence sur l’appareil, tandis que x86_64 inclut llama.cpp et vise les émulateurs" },
   { 'Option': 'Édition web', 'Comment l’obtenir': '[Ouvrir l’appli web](https://pocketllm-lite.vercel.app/#/app) ; nécessite votre propre point d’accès Ollama ou compatible OpenAI' },
   { 'Option': 'Site web', 'Comment l’obtenir': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { 'Option': 'Code source', 'Comment l’obtenir': '[Dépôt GitHub](https://github.com/PocketLLM/pocketllm-lite), licence MIT' },
 ],
-        note: 'Version testée : 1.0.40, publiée le 15 octobre 2026 avec un fichier SHA256SUMS ; Android 7.0 (API 24) ou plus récent est requis. Les APK sont signés avec le certificat de débogage, Android n’affiche donc aucun éditeur vérifié, et l’installation exige l’autorisation des sources inconnues. Selon le README, un modèle de 1 Md de paramètres en Q4 occupe environ 0.7 à 1 Go.',
+        note: "Version examinée : 1.0.61, publiée le 30 novembre 2026 avec un fichier SHA256SUMS ; Android 7.0 (API 24) ou plus récent est requis. Depuis la v1.0.60, les APK sont signés avec une clé de production, SHA-256 du certificat C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publié dans [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Avec une version jusqu’à la v1.0.58 sur Android 7 ou 8, sauvegardez d’abord : SECURITY.md indique qu’une désinstallation est nécessaire, alors que les notes de la v1.0.60 annoncent une mise à jour directe. Le README et le fichier des limites connues mentionnent encore la signature de débogage. L’installation exige l’autorisation des sources inconnues. Selon le README, un modèle de 0,6 à 1,7 milliard de paramètres en Q4 représente un téléchargement d’environ 0,4 à 1,2 Go.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -878,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'Installer l’APK',
-    whyItMatters: 'Téléchargez le fichier arm64-v8a depuis la page de la version, comparez-le à SHA256SUMS.txt puis installez-le.',
+    whyItMatters: "Téléchargez le fichier arm64-v8a depuis la page de la version, comparez-le à SHA256SUMS.txt, vérifiez le certificat de signature avec SECURITY.md et installez-le.",
   },
   {
     title: 'Terminer la configuration initiale',
@@ -900,24 +828,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**Chaque point provient du README ou des notes de version ; aucun n’a été testé de façon indépendante.**',
 ],
-        items: [
-  '**Espace de chat.** Chat en continu avec historique, branches, étiquettes, personas, prompts, skills et prompts système par conversation.',
-  '**Documents et mémoire.** Import de PDF, TXT, Markdown et CSV avec renvois aux sources ; la recherche sémantique nécessite un modèle d’embeddings installé, et les mémoires locales peuvent être consultées, épinglées et désactivées.',
-  '**Voix et OCR.** Transcription Whisper sur l’appareil après une installation de modèle vérifiée par somme de contrôle, synthèse vocale et OCR Android pour l’écriture latine.',
-  '**Outils.** Appels d’outils JSON validés comme le calcul, les notes, les rappels, le presse-papiers et la recherche web encadrée par des règles ; les actions qui modifient quelque chose demandent confirmation.',
-  '**Fonctions pour développeurs.** Prompt Lab, comparaison de modèles côte à côte, tests de performance sur l’appareil et serveur authentifié compatible OpenAI intégré, lié à loopback par défaut.',
-],
-        note: 'La version 1.0.40 a ajouté un partage vers PocketLLM pour le texte, les liens et les fichiers, et corrigé des erreurs de chargement des paquets du catalogue. L’interface n’existe qu’en anglais.',
+        items: ["**Espace de discussion.** Chat en continu avec historique, branches, étiquettes, personas, prompts, compétences et prompts système par discussion.","**Modèles.** Un catalogue de départ de modèles GGUF classés selon la mémoire de l’appareil, la recherche sur Hugging Face et l’import de fichiers .gguf locaux.","**Recherche web.** Fonctionne sans clé d’API via DuckDuckGo, Wikipédia et arXiv, ou avec vos propres fournisseurs tels que Tavily, Brave, Exa ou un serveur SearXNG auto-hébergé ; selon les notes de la v1.0.60, les fournisseurs à clé n’ont été testés qu’avec des réponses simulées.","**Outils et raisonnement.** Selon la v1.0.61, chaque message est d’abord analysé, les outils ne sont proposés que si le message les demande, et les modèles de raisonnement ne réfléchissent que sur les questions difficiles, dans un budget de 512 jetons.","**Documents, voix et fonctions développeur.** Recherche dans les PDF, TXT, Markdown et CSV avec références aux sources, souvenirs locaux, transcription Whisper, synthèse vocale, OCR Android pour l’alphabet latin, Prompt Lab, benchmarks et serveur compatible OpenAI limité par défaut à la boucle locale."],
+        note: "La version 1.0.61 a été vérifiée sur un émulateur Android avec Qwen3 0.6B, pas sur un téléphone réel. Le README annonce l’anglais, l’espagnol, l’hindi, le japonais, le coréen et le chinois sur les écrans principaux ; les autres réglages restent en anglais et les textes non anglais sont signalés comme non relus.",
       },
       privacy: {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
   '**Le README indique que les conversations, documents, index et mémoires restent dans le bac à sable de l’appli, que l’inférence sur l’appareil n’envoie rien à l’extérieur et qu’aucun SDK publicitaire, d’analyse ou de suivi n’est inclus.** Un test de non-régression du dépôt ferait échouer la compilation si de tels SDK apparaissaient.',
-  'L’usage du réseau se veut explicite : la recherche et le téléchargement de modèles, les vérifications de mises à jour, la recherche web via Tavily avec votre propre clé et les moteurs distants que vous configurez contactent les destinations affichées. Le mode Strict Offline bloque le trafic de l’appli hors loopback, un journal d’audit liste les destinations et les sauvegardes utilisent AES-256-GCM avec une clé dérivée d’un mot de passe. Un prompt envoyé à un serveur Ollama ou compatible OpenAI quitte le téléphone vers ce serveur.',
+  "L’usage du réseau se veut explicite : recherche et téléchargement de modèles, vérification des mises à jour, recherche web, lecture de pages et moteurs distants que vous configurez contactent les destinations affichées. Le mode Strict Offline bloque le trafic de l’appli hors boucle locale, un journal liste les destinations et les sauvegardes utilisent AES-256-GCM avec une clé dérivée du mot de passe. Un prompt envoyé à un serveur Ollama ou compatible OpenAI quitte le téléphone vers ce serveur, et une requête de recherche part vers le fournisseur utilisé.",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline est une limite au niveau de l’application, pas un pare-feu de l’appareil, et les notes de sécurité du projet indiquent que le serveur d’API facultatif intégré n’a ni TLS ni liste d’autorisation CORS ; il doit rester sur loopback ou sur un réseau de confiance. Ce sont les déclarations du projet lui-même ; PromptQuorum n’a pas inspecté le trafic réseau.' },
+  { type: 'note', text: "Strict Offline est une limite au niveau de l’application, pas un pare-feu de l’appareil, et le fichier de sécurité prévient que le serveur d’API intégré facultatif n’a ni TLS ni liste d’autorisation CORS : il doit rester en boucle locale ou sur un réseau de confiance. Ce sont les déclarations du projet ; PromptQuorum n’a pas inspecté le trafic réseau." },
 ],
       },
       whoShouldUse: {
@@ -926,19 +848,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**Aux utilisateurs Android qui font déjà tourner Ollama** et veulent un client pour le téléphone avec recherche dans les documents et journal d’audit.',
   '**Aux bricoleurs qui veulent une base de code sous licence MIT** qu’ils peuvent lire, compiler avec Flutter et adapter.',
-  '**Aux curieux des modèles sur l’appareil** qui acceptent des versions installées hors boutique, signées avec le certificat de débogage, et un moteur non éprouvé.',
+  "**Les curieux des modèles sur l’appareil** qui acceptent une appli installée hors boutique, avec des chiffres de vitesse issus d’un seul téléphone.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Ce que nous n’avons pas pu vérifier',
-        items: [
-  '**Inférence sur l’appareil.** Les notes de version indiquent que la génération de jetons n’a pas été vérifiée sur un téléphone physique et le chargement de modèles seulement sur un émulateur ; vitesse, tenue en mémoire et stabilité sont donc inconnues.',
-  '**Site contre dépôt.** Le site mentionne « On-device GGUF », alors que le README dit que les fichiers GGUF ne peuvent pas s’exécuter sur le téléphone ; la description du dépôt évoque aussi iOS alors que le README ne traite qu’Android. Ce test suit le README.',
-  '**Signature et éditeur.** Les APK signés avec le certificat de débogage n’indiquent aucune identité d’éditeur, et aucun développeur n’est nommé.',
-  '**Entretien du moteur.** Le fichier des limites connues indique que le paquet Cactus pour Flutter est archivé en amont depuis juillet 2026 et le classe parmi les risques de maintenance.',
-  '**Confidentialité et qualité.** L’affirmation d’absence de suivi, le journal d’audit et le chiffrement des sauvegardes n’ont pas été inspectés, et la qualité des réponses n’a pas été évaluée.',
-],
+        items: ["**Performances sur l’appareil.** Les seuls chiffres sur téléphone sont ceux du mainteneur, sur un Pixel 10 (Tensor G5, 12 Go), processeur seul, le 26 novembre 2026 : des médianes d’environ 15 à 28 jetons par seconde sur cinq modèles de 360 millions à 1,7 milliard de paramètres. Aucun autre téléphone n’a été mesuré.","**Version actuelle.** Les notes de la v1.0.61 ne font état que de tests sur émulateur.","**Documentation en retard.** Le README et le fichier des limites connues décrivent encore des versions signées en débogage, et le tableau du README ne cite que Tavily pour la recherche web ; ce test suit les notes de version plus récentes et SECURITY.md.","**Composants anciens.** Selon le fichier des limites connues, le paquet Cactus Flutter, conservé pour les anciens paquets de modèles et la transcription Whisper, est archivé en amont depuis juillet 2026.","**Confidentialité et qualité.** L’absence de suivi, le journal et le chiffrement des sauvegardes n’ont pas été inspectés, le certificat de signature n’a pas été contrôlé sur un APK téléchargé et la qualité des réponses n’a pas été évaluée."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -946,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
-  { 'Application': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)', 'Plateformes': 'iOS, Android', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Exécute des modèles GGUF sur le téléphone, avec des versions App Store et Google Play' },
+  { 'Application': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)', 'Plateformes': 'iOS, Android', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Propose des versions App Store et Google Play' },
   { 'Application': '[Maid](/fr/power-local-llm/maid-review)', 'Plateformes': 'Android, iOS', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Appli Flutter open source qui fonctionne aussi avec Ollama et les API compatibles OpenAI' },
   { 'Application': '[MLC Chat](/fr/power-local-llm/mlc-chat-review)', 'Plateformes': 'iOS, Android', 'Prix / licence': 'Gratuit / Apache 2.0', 'Différence clé': 'Environnement mobile multiplateforme fondé sur MLC LLM' },
 ],
@@ -962,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'Quel APK télécharger ?',
-    a: 'Prenez arm64-v8a pour la plupart des téléphones depuis 2017. Les versions armeabi-v7a et x86_64 ne peuvent pas exécuter de modèles sur l’appareil, car la bibliothèque du moteur n’est empaquetée que pour arm64-v8a.',
+    a: "Choisissez arm64-v8a pour la plupart des téléphones depuis 2017. x86_64 vise les émulateurs et inclut llama.cpp ; la version 32 bits armeabi-v7a n’a pas d’inférence sur l’appareil.",
   },
   {
     q: 'Fonctionne-t-elle sans internet ?',
@@ -970,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'L’appli existe-t-elle dans d’autres langues ?',
-    a: 'Non. Le README indique que l’interface n’est disponible qu’en anglais pour l’instant ; des fichiers de traduction pour six langues existent, mais ils contiennent 15 textes et ne sont pas branchés.',
+    a: "En partie. Selon le README, le sélecteur de langue couvre l’anglais, l’espagnol, l’hindi, le japonais, le coréen et le chinois sur les écrans principaux ; les autres réglages restent en anglais et les textes non anglais ne sont pas relus.",
   },
 ],
       },
@@ -978,16 +894,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-  'PocketLLM Lite est une façon active et sous licence MIT d’installer sur un téléphone Android un espace de chat et de documents local bien documenté, avec un choix clair entre modèles sur l’appareil et votre propre serveur. En face : aucun développeur nommé, des versions d’ingénierie signées avec le certificat de débogage, la dépendance à un paquet que le projet lui-même classe comme archivé, et des auteurs qui disent que la génération sur l’appareil n’a pas été vérifiée sur un vrai téléphone. Elle convient aux utilisateurs Android techniques qui savent installer hors boutique, lire le dépôt et tester l’appli eux-mêmes ; qui a besoin d’une appli signée, distribuée par une boutique et aux performances vérifiées devrait attendre qu’elle existe.',
+  "PocketLLM Lite est une solution activement mise à jour, sous licence MIT, pour installer sur Android un espace de chat et de documents axé sur le local et documenté, avec un choix clair entre des modèles GGUF sur l’appareil et votre propre serveur. Le projet a désormais un mainteneur nommé et des APK signés en production. L’appli reste distribuée hors de Google Play, ses chiffres de vitesse viennent d’un seul téléphone et des tests du mainteneur, et la v1.0.61 n’a été vérifiée que sur émulateur. Elle convient aux utilisateurs Android prêts à installer un APK et à le tester eux-mêmes ; ceux qui veulent une appli de boutique aux performances vérifiées sur leur type de téléphone devraient attendre.",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
-        items: [
-  '[Site de PocketLLM Lite](https://pocketllm-lite.vercel.app) — fonctions, moteurs d’exécution et aperçu des téléchargements, consulté le 24 octobre 2026.',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — liste des APK, avis de signature et notes de vérification, publiée le 15 octobre 2026.',
-  '[Dépôt de PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, fichier des limites connues et notes de sécurité, consultés le 24 octobre 2026.',
-],
+        items: ["[Site de PocketLLM Lite](https://pocketllm-lite.vercel.app) — fonctions, politique de confidentialité, FAQ, benchmarks et journal des versions, vérifié le 1er décembre 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — liste des APK et notes de vérification, publiée le 30 novembre 2026.","[Dépôt PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [compatibilité des appareils](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) et [limites connues](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), vérifiés le 1er décembre 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1005,18 +917,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-ja.webp',
     title: 'PocketLLM Liteレビュー：Android向けローカルAIチャットアプリ',
     seoTitle: 'PocketLLM Liteレビュー：AndroidローカルAI',
     intro:
-      'PocketLLM Liteは、対応モデルを端末上で実行するか、自分のOllamaまたはOpenAI互換サーバーに接続する、無料でMITライセンスのAndroid用チャットアプリです。開発者名は公表されておらず、コードは[GitHub組織PocketLLM](https://github.com/PocketLLM/pocketllm-lite)にあり、製品専用サイトは[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)です。このレビューは、そのサイト、GitHubのリリースv1.0.40、リポジトリの文書に基づき、2026年10月24日に確認しました。PromptQuorumはアプリをインストールもテストもしていません。',
+      "PocketLLM Liteは無料でMITライセンスのAndroid用チャットアプリです。GGUFモデルを端末上で実行するほか、自分のOllamaやOpenAI互換サーバーにも接続できます。作者兼メンテナーはPrashant C（[@Mr-Dark-debug](https://github.com/Mr-Dark-debug)）です。コードは[GitHubのPocketLLM組織](https://github.com/PocketLLM/pocketllm-lite)にあり、公式サイトは[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)です。本レビューは、メンテナーからPromptQuorumに訂正が届いた後の2026年12月1日に確認した公式サイト、GitHubのv1.0.61、リポジトリの文書に基づきます。PromptQuorumはアプリのインストールもテストもしていません。",
     metaDescription:
-      'PocketLLM Liteレビュー：Cactus形式モデルを端末上で実行、または自分のOllamaサーバーを使えるMITライセンスの無料Androidアプリ。未テストで出典を確認済み。',
+      "PocketLLM Liteレビュー：GGUFモデルを端末上で実行でき、自分のOllamaサーバーも使える無料のMITライセンスAndroidアプリ。実機未検証、公開情報を確認。",
     twitterDescription:
-      'PocketLLM Liteレビュー：端末上でも自分のサーバーでも使えるAndroid用ローカルチャットアプリ。無料でMIT。出典で確認できた点とできなかった点。',
+      "PocketLLM Liteレビュー：端末上でも自分のサーバーでも使えるAndroidのローカルAIチャット。無料・MIT。情報源で確認できる点とできない点を整理。",
     audience:
       'ローカル志向のチャット・文書アプリを探すAndroidユーザーや技術愛好家向けに、プロジェクトが文書化していること、未検証と認めていること、費用を整理します。',
     readTime: '6分で読める',
@@ -1032,22 +944,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'オープンソース llm アプリ android',
       'オンデバイス llm apk',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite（バージョン1.0.40、2026年10月15日公開）は、モデルを端末上または自分で管理するサーバーで動かす、無料のオープンソースAndroidチャットアプリです。** 端末上の推論が読み込むのはCactus形式のモデルのみでGGUFファイルは不可、APKはデバッグ署名のエンジニアリングビルドとプロジェクト自身が説明しています。',
+      "**PocketLLM Lite（バージョン1.0.61、2026年11月30日公開）は、端末上または自分が管理するサーバー上でモデルを実行できる、無料のオープンソースAndroidチャットアプリです。** 端末上の推論はllama.cppでGGUFモデルを実行し、v1.0.60以降のAPKは本番用の鍵で署名されています。リリースノートによると、v1.0.61は実機ではテストされていません。",
     quickAnswerTop: {
       ja: {
         question: 'PocketLLM Liteは端末上でAIモデルを実行できますか。',
         answer:
-          'プロジェクトによれば可能ですが、arm64-v8aのAPKで、Cactus形式のモデルに限られます。リリースノートには、端末上のトークン生成は実機で検証されていないとあります。ほかのビルドやGGUFファイルなどは、Ollamaなどのサーバー経由で使います。',
+          "プロジェクトによれば可能です。arm64-v8a版APKと、エミュレーター向けのx86_64版で、llama.cppを使ってGGUFモデルが動きます。速度の数値はメンテナーがv1.0.61より前にPixel 10の1台で測定したものだけです。32ビットのarmeabi-v7a版はOllamaなどのサーバー経由でのみ使えます。",
         bullets: [
           'チャットは履歴、分岐、ペルソナ、チャットごとのシステムプロンプトに対応。',
           'PDF、TXT、Markdown、CSVをキーワード・セマンティック・ハイブリッドで検索可能。',
           'Strict Offlineモードはアプリのループバック以外の通信を遮断し、監査ログが通信先を一覧表示。',
           'ブラウザ版は自分のOllamaまたはOpenAI互換エンドポイントに接続して動作。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -1074,23 +986,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Liteは、端末上または自分のOllama・OpenAI互換サーバー上のモデルとチャットする、MITライセンスのAndroidアプリです。' },
   { type: 'plain-terms', text: 'GitHubからAPKを入れ、小さなモデルをアプリに取り込むか自宅のサーバーを指定すれば、アカウントなしでチャットや自分の文書への質問ができます。' },
 ],
-        items: [
-  '保守：リポジトリの最終更新は2026年10月15日で、8月以降に複数回リリースされているため、放置プロジェクトの警告は付きません。',
-  '費用：無料でアカウント不要。READMEによれば広告や分析SDKもありません。',
-  '実行環境：端末上のCactusモデル、Ollamaサーバー、OpenAI互換エンドポイントのいずれか。',
-  '署名：リリースAPKはデバッグ署名で、開発側もエンジニアリングビルドと呼んでいます。',
-  '開発元：開発者名は非公開で、GitHub組織が運営しています。',
-],
+        items: ["保守状況：バージョン1.0.61は2026年11月30日に公開されており、放置プロジェクトの警告は当たりません。","費用：無料でアカウント不要。READMEによると広告や解析用SDKはありません。","実行方式：llama.cppによる端末上のGGUFモデル、Ollamaサーバー、任意のOpenAI互換エンドポイント。従来のCactus形式も引き続き読み込めます。","署名：v1.0.60以降のAPKは本番用の鍵で署名。v1.0.58までのリリースはデバッグ証明書でした。","開発者：作者兼主任メンテナーはPrashant C氏です。"],
         callouts: [
-  { type: 'note', text: 'このレビューは、プロジェクトのサイト、GitHubのリリースv1.0.40、リポジトリの文書に基づき、2026年10月24日に確認しました。PromptQuorumはインストールもテストもしていないため、速度、回答品質、安定性は評価していません。' },
+  { type: 'note', text: "本レビューは、メンテナーからの訂正を受けて2026年12月1日に確認した公式サイト、GitHubのv1.0.61、リポジトリの文書に基づきます。PromptQuorumはインストールもテストもしていないため、速度、回答の質、安定性は評価していません。" },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'PocketLLM Liteとは',
         content: [
-  '**PocketLLM Liteは、Flutterで作られたAndroid向けのローカル志向AIワークスペースで、Web版も用意されています。** プロジェクトは、チャット、文書、メモリ、モデルを利用者の管理下に置くアプリと説明しています。GitHubリポジトリは2025年12月9日に作成されました。',
-  'アプリと推論バックエンドを分け、Cactusランタイムによる端末上のモデル、ループバックまたは信頼できるローカルネットワーク上のOllamaサーバー、設定可能なOpenAI互換エンドポイントの3つの経路を用意しています。',
+  "**PocketLLM LiteはFlutterで開発された、ローカル重視のAndroid向けAIワークスペースで、Web版もあります。** プロジェクトは、チャット、文書、メモリー、モデルを利用者の管理下に置くアプリと説明しています。GitHubリポジトリは2025年12月9日に作成され、AUTHORSファイルはPrashant C氏を作者兼主任メンテナーとしています。",
+  "アプリと推論バックエンドは分離されており、3つの方法があります。llama.cpp（llamadartパッケージ経由）で端末上のGGUFモデルを動かす方法、ループバックまたは信頼できるLAN上のOllamaサーバー、設定可能な任意のOpenAI互換エンドポイントです。",
 ],
       },
       getIt: {
@@ -1101,13 +1007,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['項目', '入手方法'],
         rows: [
-  { '項目': 'Android（多くの端末）', '入手方法': '[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40)。約60 MBで端末上のランタイムを含む' },
-  { '項目': 'Android（旧型・x86）', '入手方法': '[armeabi-v7aとx86_64のAPK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40)。サーバー、OCR、文書のみ' },
+  { '項目': 'Android（多くの端末）', '入手方法': "[arm64-v8a版APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)、約161 MB、端末上の推論に対応" },
+  { '項目': 'Android（旧型・x86）', '入手方法': "[armeabi-v7a版とx86_64版APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)。32ビットのarmeabi-v7a版は端末上の推論に非対応で、x86_64版はllama.cppを含むエミュレーター向けです" },
   { '項目': 'Web版', '入手方法': '[Webアプリを開く](https://pocketllm-lite.vercel.app/#/app)。自分のOllamaまたはOpenAI互換エンドポイントが必要' },
   { '項目': '公式サイト', '入手方法': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { '項目': 'ソースコード', '入手方法': '[GitHubリポジトリ](https://github.com/PocketLLM/pocketllm-lite)、MITライセンス' },
 ],
-        note: '確認したバージョンは1.0.40で、2026年10月15日にSHA256SUMSファイル付きで公開されました。Android 7.0（API 24）以降が必要です。APKはデバッグ署名のため、Androidには検証済みの発行元が表示されず、インストールには提供元不明アプリの許可が必要です。READMEによれば、1BパラメータのモデルはQ4でおよそ0.7〜1 GBです。',
+        note: "確認したバージョンは1.0.61で、2026年11月30日にSHA256SUMSファイルとともに公開されました。Android 7.0（API 24）以降が必要です。v1.0.60以降のAPKは本番用の鍵で署名され、証明書のSHA-256はC8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64で、[SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)に掲載されています。Android 7または8でv1.0.58以前を使っている場合は、先にバックアップしてください。SECURITY.mdはアンインストールが必要としていますが、v1.0.60のリリースノートは上書き更新できるとしています。READMEと既知の制限の文書には、デバッグ署名の古い記述が残っています。インストールには提供元不明のアプリの許可が必要です。READMEによると、0.6B〜1.7BのQ4モデルのダウンロードは約0.4〜1.2 GBです。",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1118,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'APKをインストールする',
-    whyItMatters: 'リリースページからarm64-v8aのファイルをダウンロードし、SHA256SUMS.txtと照合してインストールします。',
+    whyItMatters: "リリースページからarm64-v8a版を入手し、SHA256SUMS.txtと照合し、署名証明書をSECURITY.mdで確認してからインストールします。",
   },
   {
     title: '初期設定を終える',
@@ -1140,24 +1046,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**以下はすべてREADMEまたはリリースノートの記載で、独自には検証していません。**',
 ],
-        items: [
-  '**チャット環境。** ストリーミング表示、履歴、分岐、タグ、ペルソナ、プロンプト、スキル、チャットごとのシステムプロンプト。',
-  '**文書とメモリ。** PDF、TXT、Markdown、CSVを出典付きで取り込み。セマンティック検索には埋め込みモデルのインストールが必要で、ローカルメモリは確認・固定・無効化できます。',
-  '**音声とOCR。** チェックサム検証済みモデルの導入後に端末上でWhisper文字起こし、音声読み上げ、ラテン文字向けのAndroid OCR。',
-  '**ツール。** 計算、メモ、リマインダー、クリップボード、ポリシー制御付きWeb検索などの検証済みJSONツール呼び出し。状態を変える操作は事前に確認します。',
-  '**開発者向け機能。** Prompt Lab、モデルの並べて比較、端末上のベンチマーク、アプリ内の認証付きOpenAI互換サーバー（既定はループバックのみ）。',
-],
-        note: 'バージョン1.0.40では、テキスト・リンク・ファイルをPocketLLMへ共有する機能を追加し、カタログモデルの読み込みエラーを修正しました。画面は英語のみです。',
+        items: ["**チャット機能。** 履歴、分岐、タグ、ペルソナ、プロンプト、スキル、チャットごとのシステムプロンプトに対応するストリーミングチャット。","**モデル。** 端末のメモリーに応じて並ぶGGUFモデルの初期カタログ、Hugging Face検索、ローカルの.ggufファイルの読み込み。","**Web検索。** DuckDuckGo、Wikipedia、arXivならAPIキー不要で使え、Tavily、Brave、Exa、自前のSearXNGサーバーなども利用できます。v1.0.60のノートによると、キーが必要なプロバイダーは模擬応答でのみテストされています。","**ツールと推論。** v1.0.61によると、各メッセージは最初に判定され、ツールはメッセージが求める場合にだけ提示されます。推論モデルは難しい質問でのみ、512トークンの上限内で思考します。","**文書・音声・開発者向け機能。** 出典付きのPDF・TXT・Markdown・CSV検索、ローカルメモリー、Whisper文字起こし、読み上げ、ラテン文字のAndroid OCR、Prompt Lab、ベンチマーク、初期設定でループバック限定のOpenAI互換サーバー。"],
+        note: "バージョン1.0.61はQwen3 0.6Bを使ったAndroidエミュレーターで確認されたもので、実機では確認されていません。READMEによると、主要画面は英語、スペイン語、ヒンディー語、日本語、韓国語、中国語に対応し、その他の設定は英語のままで、英語以外の文面は未レビューとされています。",
       },
       privacy: {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
   '**READMEによれば、チャット、文書、インデックス、メモリはアプリのサンドボックス内にあり、端末上の推論は外部に何も送らず、広告・分析・トラッキングのSDKは含まれません。** そうしたSDKが追加されるとビルドが失敗する回帰テストがリポジトリにあるとされています。',
-  '通信は明示的に行う設計です。モデルの検索とダウンロード、更新確認、自分のキーによるTavily経由のWeb検索、設定したリモート環境は、表示された宛先に接続します。Strict Offlineモードはアプリのループバック以外の通信を遮断し、監査ログが宛先を一覧表示し、バックアップはパスワード由来の鍵でAES-256-GCMにより暗号化されます。OllamaやOpenAI互換サーバーに送ったプロンプトは、そのサーバーに向けて端末の外へ出ます。',
+  "通信は明示的に行う設計とされ、モデルの検索とダウンロード、更新確認、Web検索、ページの読み取り、設定したリモート実行先は、表示される宛先に接続します。Strict Offlineモードはループバック以外のアプリ通信を遮断し、監査ログに宛先が記録され、バックアップはパスワード由来の鍵によるAES-256-GCMを使います。OllamaやOpenAI互換サーバーに送るプロンプトは端末外のそのサーバーへ送られ、検索クエリは使用する検索プロバイダーに送られます。",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offlineはアプリ単位の境界で、端末のファイアウォールではありません。プロジェクトのセキュリティ文書によれば、任意のアプリ内APIサーバーにはTLSもCORS許可リストもないため、ループバックか信頼できるネットワークに限るべきです。これらはプロジェクト自身の記述で、PromptQuorumは通信を検査していません。' },
+  { type: 'note', text: "Strict Offlineはアプリレベルの境界であり、端末のファイアウォールではありません。また、セキュリティ文書は、任意で使えるアプリ内APIサーバーにTLSもCORS許可リストもないと注意しているため、ループバックか信頼できるネットワークで使うべきです。これらはプロジェクト自身の説明で、PromptQuorumは通信を調査していません。" },
 ],
       },
       whoShouldUse: {
@@ -1166,19 +1066,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**すでにOllamaを使っているAndroidユーザー**で、文書検索と監査ログ付きのスマートフォン用クライアントがほしい人。',
   '**MITライセンスのコードベースがほしい技術愛好家**で、読んで、Flutterでビルドし、改造したい人。',
-  '**端末上のモデルに関心がある人**で、サイドロードのデバッグ署名ビルドと未検証のランタイムを受け入れられる人。',
+  "**端末上のモデルに関心がある人**で、ストア外から入れるアプリと、1台の端末だけの速度データを受け入れられる人。",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '確認できなかった点',
-        items: [
-  '**端末上の推論。** リリースノートには、トークン生成は実機で、モデル読み込みはエミュレーターでのみ検証したとあり、速度、メモリ適合、安定性は不明です。',
-  '**サイトとリポジトリの食い違い。** サイトは「On-device GGUF」としていますが、READMEはGGUFファイルを端末上で実行できないとしています。リポジトリの説明文はiOSにも触れますが、READMEはAndroidのみです。このレビューはREADMEに従います。',
-  '**署名と発行元。** デバッグ署名のAPKは発行元の身元を示さず、開発者名も公表されていません。',
-  '**ランタイムの保守。** 既知の制限の文書によれば、Cactus用Flutterパッケージは2026年7月時点で上流でアーカイブ済みで、保守リスクとして挙げられています。',
-  '**プライバシーと品質。** 追跡なしという主張、監査ログ、バックアップの暗号化は検査しておらず、回答品質も評価していません。',
-],
+        items: ["**端末上の性能。** 実機の数値はメンテナー自身が2026年11月26日にPixel 10（Tensor G5、12 GB）でCPUのみを使って測ったものだけで、360M〜1.7Bの5モデルで中央値は毎秒約15〜28トークンです。ほかの端末は測定されていません。","**現行版。** v1.0.61のノートが報告するのはエミュレーターでのテストのみです。","**文書の更新遅れ。** READMEと既知の制限の文書には今もデバッグ署名の記述があり、READMEの表はWeb検索にTavilyしか挙げていません。本レビューはより新しいリリースノートとSECURITY.mdに従います。","**古い構成要素。** 既知の制限の文書によると、従来のモデル形式とWhisper文字起こしのために残るCactus Flutterパッケージは、2026年7月時点で上流がアーカイブされています。","**プライバシーと品質。** トラッキングがないという説明、監査ログ、バックアップの暗号化は調査しておらず、署名証明書はダウンロードしたAPKで照合していません。回答の質も評価していません。"],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1186,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合と代替ツール',
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
-  { 'アプリ': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)', '対応プラットフォーム': 'iOS、Android', '価格／ライセンス': '無料／MIT', '主な違い': 'GGUFモデルを端末上で実行し、App StoreとGoogle Play版がある' },
+  { 'アプリ': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)', '対応プラットフォーム': 'iOS、Android', '価格／ライセンス': '無料／MIT', '主な違い': 'App StoreとGoogle Play版がある' },
   { 'アプリ': '[Maid](/ja/power-local-llm/maid-review)', '対応プラットフォーム': 'Android、iOS', '価格／ライセンス': '無料／MIT', '主な違い': 'オープンソースのFlutterアプリで、OllamaやOpenAI互換APIにも対応' },
   { 'アプリ': '[MLC Chat](/ja/power-local-llm/mlc-chat-review)', '対応プラットフォーム': 'iOS、Android', '価格／ライセンス': '無料／Apache 2.0', '主な違い': 'MLC LLMをベースにしたクロスプラットフォームのモバイルランタイム' },
 ],
@@ -1202,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'どのAPKをダウンロードすべきですか。',
-    a: '2017年以降の多くの端末にはarm64-v8aを使います。armeabi-v7aとx86_64のビルドは、ランタイムのライブラリがarm64-v8aにしか含まれないため、端末上のモデルを実行できません。',
+    a: "2017年以降のほとんどの端末ではarm64-v8a版です。x86_64版はエミュレーター向けでllama.cppを含みます。32ビットのarmeabi-v7a版は端末上の推論に対応しません。",
   },
   {
     q: 'インターネットなしで使えますか。',
@@ -1210,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'ほかの言語に対応していますか。',
-    a: 'いいえ。READMEによれば、画面は今のところ英語のみです。6言語分の翻訳ファイルはありますが15文字列しかなく、組み込まれていません。',
+    a: "一部対応しています。READMEによると、言語選択は主要画面で英語、スペイン語、ヒンディー語、日本語、韓国語、中国語に対応し、その他の設定は英語のままで、英語以外の文面は未レビューです。",
   },
 ],
       },
@@ -1218,16 +1112,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-  'PocketLLM Liteは、文書化されたローカル志向のチャット・文書ワークスペースをAndroid端末に導入できる、活発に更新されるMITライセンスの選択肢で、端末上のモデルと自分のサーバーのどちらを使うかを明確に選べます。一方で、開発者名がなく、デバッグ署名のエンジニアリングビルドで配布され、プロジェクト自身がアーカイブ済みと記す上流のランタイムパッケージに依存し、端末上の生成が実機で検証されていないと開発側が述べています。サイドロードができ、リポジトリを読み、自分でテストできる技術志向のAndroidユーザー向けです。署名済みでストア配布され、性能が検証されたアプリが必要な人は、それが登場するのを待つのが適切です。',
+  "PocketLLM Liteは、文書化されたローカル重視のチャット兼文書ワークスペースをAndroid端末に導入できる、活発に更新中のMITライセンスの選択肢です。端末上のGGUFモデルか自分のサーバーかを明確に選べます。現在はメンテナー名が公開され、APKも本番用の鍵で署名されています。一方で配布は今もGoogle Play外で、速度の数値は1台の端末でのメンテナー自身のテストに限られ、v1.0.61はエミュレーターでしか確認されていません。APKを自分で入れて試せるAndroidユーザーに向いています。自分の機種に近い端末で性能が確認されたストア配布アプリが必要な人は、待つのがよいでしょう。",
       },
       sources: {
         id: 'sources',
         title: '情報源',
-        items: [
-  '[PocketLLM Liteのサイト](https://pocketllm-lite.vercel.app) — 機能、実行環境、ダウンロードの概要。2026年10月24日確認。',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — APK一覧、署名に関する注意、検証メモ。2026年10月15日公開。',
-  '[PocketLLM Liteのリポジトリ](https://github.com/PocketLLM/pocketllm-lite) — README、既知の制限の文書、セキュリティ文書。2026年10月24日確認。',
-],
+        items: ["[PocketLLM Lite公式サイト](https://pocketllm-lite.vercel.app) — 機能、プライバシーポリシー、FAQ、ベンチマーク、変更履歴。2026年12月1日確認。","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK一覧と検証メモ。2026年11月30日公開。","[PocketLLM Liteリポジトリ](https://github.com/PocketLLM/pocketllm-lite) — README、[AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md)、[SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)、[端末互換性](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md)、[既知の制限](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md)。2026年12月1日確認。"],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1245,18 +1135,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-pt.webp',
     title: 'Análise do PocketLLM Lite: app de chat com IA local para Android',
     seoTitle: 'Análise do PocketLLM Lite: chat com IA local no Android',
     intro:
-      'O PocketLLM Lite é um app de chat para Android, gratuito e com licença MIT, que executa modelos compatíveis no celular ou se conecta ao seu próprio servidor Ollama ou compatível com OpenAI. Nenhum desenvolvedor é citado; o código fica na [organização PocketLLM no GitHub](https://github.com/PocketLLM/pocketllm-lite) e o produto tem site próprio em [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Esta análise se baseia nesse site, na versão v1.0.40 do GitHub e nos documentos do repositório, consultados em 24 de outubro de 2026; a PromptQuorum não instalou nem testou o app.',
+      "O PocketLLM Lite é um app de chat para Android, gratuito e com licença MIT, que executa modelos GGUF no celular ou se conecta ao seu próprio servidor Ollama ou compatível com OpenAI. Ele é criado e mantido por Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); o código está na [organização PocketLLM no GitHub](https://github.com/PocketLLM/pocketllm-lite) e o produto tem site próprio em [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Esta análise se baseia no site, na versão v1.0.61 do GitHub e nos documentos do repositório, verificados em 1 de dezembro de 2026 depois que o mantenedor enviou correções ao PromptQuorum; o PromptQuorum não instalou nem testou o app.",
     metaDescription:
-      'Análise do PocketLLM Lite: app Android gratuito (MIT) que executa modelos no celular ou usa o seu servidor Ollama. Não testado; fontes conferidas.',
+      "Análise do PocketLLM Lite: app Android grátis (MIT) que executa modelos GGUF no celular ou usa seu servidor Ollama. Não testado; fontes checadas.",
     twitterDescription:
-      'Análise do PocketLLM Lite: app de chat local para Android, no aparelho ou no seu servidor. Gratuito e com licença MIT; o que as fontes confirmam e o que não.',
+      "Análise do PocketLLM Lite: chat local para Android, no aparelho ou pelo seu servidor. Grátis e com licença MIT; o que as fontes confirmam e o que não.",
     audience:
       'Usuários de Android e entusiastas que querem um app local de chat e documentos e precisam saber o que o projeto documenta, o que admite não ter verificado e quanto custa.',
     readTime: '6 min de leitura',
@@ -1272,22 +1162,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app llm de código aberto android',
       'llm no aparelho apk android',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**O PocketLLM Lite (versão 1.0.40, lançada em 15 de outubro de 2026) é um app de chat para Android, gratuito e de código aberto, que executa modelos no celular ou em um servidor que você controla.** A inferência no aparelho carrega apenas pacotes de modelo no formato Cactus, não arquivos GGUF, e o projeto descreve seus APKs como builds de engenharia assinados com o certificado de depuração.',
+      "**O PocketLLM Lite (versão 1.0.61, lançada em 30 de novembro de 2026) é um app de chat para Android, gratuito e de código aberto, que executa modelos no celular ou em um servidor sob seu controle.** No aparelho, ele roda modelos GGUF com llama.cpp e, desde a v1.0.60, os APKs são assinados com uma chave de produção; segundo as notas da versão, a v1.0.61 não foi testada em um celular físico.",
     quickAnswerTop: {
       pt: {
         question: 'O PocketLLM Lite executa modelos de IA no próprio celular?',
         answer:
-          'Segundo o projeto, sim, mas só no APK arm64-v8a e só com pacotes no formato Cactus; as notas da versão dizem que a geração de tokens no aparelho não foi verificada em um celular físico. Os outros builds, e o restante, como arquivos GGUF, funcionam por meio de um servidor como o Ollama.',
+          "Segundo o projeto, sim: modelos GGUF rodam com llama.cpp no APK arm64-v8a e na compilação x86_64 voltada a emuladores. O mantenedor divulga velocidades de um único celular, um Pixel 10, medidas antes da v1.0.61. A compilação de 32 bits armeabi-v7a só funciona com um servidor como o Ollama.",
         bullets: [
           'O chat guarda histórico, ramificações, personas e prompts de sistema por conversa.',
           'Arquivos PDF, TXT, Markdown e CSV podem ser consultados por busca por palavras-chave, semântica ou híbrida.',
           'O modo Strict Offline bloqueia o tráfego do app fora do loopback, e um registro de auditoria lista os destinos de rede.',
           'Uma edição web roda no navegador com o seu próprio endpoint Ollama ou compatível com OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -1314,23 +1204,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'O PocketLLM Lite é um app Android com licença MIT que conversa com modelos executados no celular ou no seu próprio servidor Ollama ou compatível com OpenAI.' },
   { type: 'plain-terms', text: 'Você instala um APK do GitHub, baixa um modelo pequeno no app ou o aponta para um servidor em casa e então conversa ou faz perguntas sobre os seus próprios documentos, sem conta.' },
 ],
-        items: [
-  'Manutenção: o repositório recebeu o último envio em 15 de outubro de 2026 e várias versões saíram desde agosto, então não se aplica aviso de projeto parado.',
-  'Custo: gratuito, sem conta e, segundo o README, sem anúncios nem SDKs de análise.',
-  'Ambientes de execução: pacotes Cactus no aparelho, um servidor Ollama ou qualquer endpoint compatível com OpenAI.',
-  'Assinatura: os APKs da versão são assinados com o certificado de depuração, e os mantenedores os chamam de builds de engenharia.',
-  'Autor: nenhum desenvolvedor citado; o projeto é mantido por uma organização do GitHub.',
-],
+        items: ["Manutenção: a versão 1.0.61 saiu em 30 de novembro de 2026, portanto não cabe aviso de projeto abandonado.","Custo: grátis, sem conta e, segundo o README, sem anúncios nem SDKs de análise.","Motores: modelos GGUF no celular com llama.cpp, um servidor Ollama ou qualquer endpoint compatível com OpenAI; pacotes Cactus antigos continuam carregando.","Assinatura: desde a v1.0.60 os APKs usam uma chave de produção; versões até a v1.0.58 usavam um certificado de depuração.","Autoria: Prashant C é apontado como criador e mantenedor principal."],
         callouts: [
-  { type: 'note', text: 'Esta análise se baseia no site do projeto, na versão v1.0.40 do GitHub e nos documentos do repositório, consultados em 24 de outubro de 2026. A PromptQuorum não instalou nem testou o app, portanto velocidade, qualidade das respostas e estabilidade não foram avaliadas.' },
+  { type: 'note', text: "Esta análise se baseia no site do projeto, na versão v1.0.61 do GitHub e em documentos do repositório, verificados em 1 de dezembro de 2026 após correções do mantenedor. O PromptQuorum não instalou nem testou o app, então velocidade, qualidade das respostas e estabilidade não foram avaliadas." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'O que é o PocketLLM Lite?',
         content: [
-  '**O PocketLLM Lite é um espaço de trabalho de IA com foco local para Android, feito em Flutter e acompanhado de uma edição web.** O projeto o descreve como um app em que conversas, documentos, memórias e modelos ficam sob o controle do usuário; o repositório do GitHub foi criado em 9 de dezembro de 2025.',
-  'Ele separa o app do mecanismo de inferência e oferece três caminhos: modelos no aparelho pelo ambiente Cactus, um servidor Ollama em loopback ou em uma rede local confiável e qualquer endpoint configurável compatível com OpenAI.',
+  "**O PocketLLM Lite é um espaço de trabalho de IA para Android com foco local, feito em Flutter e acompanhado de uma edição web.** O projeto o descreve como um app em que conversas, documentos, memórias e modelos ficam sob controle do usuário; o repositório no GitHub foi criado em 9 de dezembro de 2025, e o arquivo AUTHORS aponta Prashant C como criador e mantenedor principal.",
+  "Ele separa o app do motor de inferência e oferece três caminhos: modelos GGUF no celular com llama.cpp (pelo pacote llamadart), um servidor Ollama em loopback ou em uma rede local confiável e qualquer endpoint compatível com OpenAI configurável.",
 ],
       },
       getIt: {
@@ -1341,13 +1225,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['Opção', 'Onde obter'],
         rows: [
-  { 'Opção': 'Android, a maioria dos celulares', 'Onde obter': '[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40), cerca de 60 MB, inclui o ambiente no aparelho' },
-  { 'Opção': 'Android, antigos ou x86', 'Onde obter': '[APKs armeabi-v7a e x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40); só servidores, OCR e documentos' },
+  { 'Opção': 'Android, a maioria dos celulares', 'Onde obter': "[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), cerca de 161 MB, com inferência no aparelho" },
+  { 'Opção': 'Android, antigos ou x86', 'Onde obter': "[APKs armeabi-v7a e x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); a compilação de 32 bits armeabi-v7a não tem inferência no aparelho, já a x86_64 inclui o llama.cpp e é voltada a emuladores" },
   { 'Opção': 'Edição web', 'Onde obter': '[Abrir o app web](https://pocketllm-lite.vercel.app/#/app); exige o seu próprio endpoint Ollama ou compatível com OpenAI' },
   { 'Opção': 'Site', 'Onde obter': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { 'Opção': 'Código-fonte', 'Onde obter': '[Repositório no GitHub](https://github.com/PocketLLM/pocketllm-lite), licença MIT' },
 ],
-        note: 'Versão analisada: 1.0.40, publicada em 15 de outubro de 2026 com um arquivo SHA256SUMS; é preciso Android 7.0 (API 24) ou mais recente. Os APKs são assinados com o certificado de depuração, então o Android não mostra um editor verificado, e a instalação exige permissão para fontes desconhecidas. Segundo o README, um modelo de 1B de parâmetros em Q4 ocupa cerca de 0.7 a 1 GB.',
+        note: "Versão analisada: 1.0.61, publicada em 30 de novembro de 2026 com um arquivo SHA256SUMS; requer Android 7.0 (API 24) ou posterior. Desde a v1.0.60 os APKs são assinados com uma chave de produção, SHA-256 do certificado C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publicado no [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Se você usa uma versão até a v1.0.58 no Android 7 ou 8, faça backup antes: o SECURITY.md diz que é preciso desinstalar, enquanto as notas da v1.0.60 dizem que a atualização é direta. O README e o arquivo de limitações conhecidas ainda citam a assinatura de depuração. A instalação exige permitir fontes desconhecidas. Segundo o README, um modelo de 0,6 a 1,7 bilhão de parâmetros em Q4 é um download de cerca de 0,4 a 1,2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1358,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'Instale o APK',
-    whyItMatters: 'Baixe o arquivo arm64-v8a na página da versão, compare-o com o SHA256SUMS.txt e instale.',
+    whyItMatters: "Baixe o arquivo arm64-v8a na página da versão, compare com o SHA256SUMS.txt, confira o certificado de assinatura com o SECURITY.md e instale.",
   },
   {
     title: 'Conclua a configuração inicial',
@@ -1380,24 +1264,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**Cada item abaixo vem do README ou das notas da versão; nenhum foi testado de forma independente.**',
 ],
-        items: [
-  '**Espaço de chat.** Chat com resposta em streaming, histórico, ramificações, etiquetas, personas, prompts, skills e prompts de sistema por conversa.',
-  '**Documentos e memória.** Importação de PDF, TXT, Markdown e CSV com referências às fontes; a busca semântica exige um modelo de embeddings instalado, e as memórias locais podem ser vistas, fixadas e desativadas.',
-  '**Voz e OCR.** Transcrição com Whisper no aparelho após uma instalação de modelo verificada por checksum, síntese de voz e OCR do Android para texto latino.',
-  '**Ferramentas.** Chamadas de ferramentas em JSON validadas, como cálculo, notas, lembretes, área de transferência e busca web controlada por políticas; ações que alteram algo pedem confirmação antes.',
-  '**Recursos para desenvolvedores.** Prompt Lab, comparação de modelos lado a lado, benchmarks no aparelho e um servidor autenticado compatível com OpenAI dentro do app, ligado só ao loopback por padrão.',
-],
-        note: 'A versão 1.0.40 acrescentou um fluxo de compartilhamento com o PocketLLM para texto, links e arquivos e corrigiu erros de carregamento dos pacotes do catálogo. A interface existe só em inglês.',
+        items: ["**Espaço de chat.** Chat em streaming com histórico, ramificações, tags, personas, prompts, habilidades e prompts de sistema por conversa.","**Modelos.** Um catálogo inicial de modelos GGUF ordenados pela memória do aparelho, busca no Hugging Face e importação de arquivos .gguf locais.","**Busca na web.** Funciona sem chave de API com DuckDuckGo, Wikipédia e arXiv, ou com seus próprios provedores, como Tavily, Brave, Exa ou um servidor SearXNG próprio; segundo as notas da v1.0.60, provedores que exigem chave só foram testados com respostas simuladas.","**Ferramentas e raciocínio.** Segundo a v1.0.61, cada mensagem é verificada antes, as ferramentas só são oferecidas quando a mensagem as pede e modelos de raciocínio pensam apenas em perguntas mais difíceis, com orçamento de 512 tokens.","**Documentos, voz e recursos para desenvolvedores.** Busca em PDF, TXT, Markdown e CSV com referências às fontes, memórias locais, transcrição com Whisper, conversão de texto em fala, OCR do Android para alfabeto latino, Prompt Lab, benchmarks e um servidor compatível com OpenAI limitado por padrão ao loopback."],
+        note: "A versão 1.0.61 foi verificada em um emulador Android com Qwen3 0.6B, não em um celular físico. O README lista inglês, espanhol, híndi, japonês, coreano e chinês nas telas principais; as demais configurações continuam em inglês e os textos não ingleses são marcados como não revisados.",
       },
       privacy: {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
   '**O README afirma que conversas, documentos, índices e memórias ficam na sandbox do app, que a inferência no aparelho não envia nada para fora e que não há SDKs de anúncios, análise ou rastreamento.** Segundo o projeto, um teste de regressão no repositório faz a compilação falhar se tais SDKs aparecerem.',
-  'O uso da rede pretende ser explícito: descoberta e download de modelos, verificações de atualização, busca web via Tavily com a sua própria chave e ambientes remotos que você configurar contatam os destinos exibidos. O modo Strict Offline bloqueia o tráfego do app fora do loopback, um registro de auditoria lista os destinos e os backups usam AES-256-GCM com uma chave derivada de senha. Um prompt enviado a um servidor Ollama ou compatível com OpenAI sai do celular rumo a esse servidor.',
+  "O uso de rede deve ser explícito: busca e download de modelos, checagem de atualizações, busca na web, leitura de páginas e motores remotos configurados por você contatam os destinos exibidos. O modo Strict Offline bloqueia o tráfego do app fora do loopback, um registro lista os destinos e os backups usam AES-256-GCM com chave derivada da senha. Um prompt enviado a um servidor Ollama ou compatível com OpenAI sai do celular para esse servidor, e uma consulta de busca vai para o provedor usado.",
 ],
         callouts: [
-  { type: 'note', text: 'O Strict Offline é um limite no nível do aplicativo, não um firewall do aparelho, e as notas de segurança do projeto dizem que o servidor de API opcional do app não tem TLS nem lista de permissão CORS, devendo ficar no loopback ou em uma rede confiável. São declarações do próprio projeto; a PromptQuorum não inspecionou o tráfego de rede.' },
+  { type: 'note', text: "O Strict Offline é um limite no nível do aplicativo, não um firewall do aparelho, e o arquivo de segurança avisa que o servidor de API opcional do app não tem TLS nem lista de permissões CORS, por isso deve ficar em loopback ou em rede confiável. São declarações do próprio projeto; o PromptQuorum não inspecionou o tráfego de rede." },
 ],
       },
       whoShouldUse: {
@@ -1406,19 +1284,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**Usuários de Android que já rodam Ollama** e querem um cliente para o celular com busca em documentos e registro de auditoria.',
   '**Entusiastas que querem uma base de código com licença MIT** que possam ler, compilar com Flutter e adaptar.',
-  '**Curiosos por modelos no aparelho** que aceitam builds instalados manualmente e assinados com o certificado de depuração, e um ambiente ainda não comprovado.',
+  "**Curiosos sobre modelos no aparelho** que aceitem um app instalado fora de lojas, com números de velocidade de um único celular.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'O que não conseguimos verificar',
-        items: [
-  '**Inferência no aparelho.** As notas da versão dizem que a geração de tokens não foi verificada em um celular físico e o carregamento de modelos só em um emulador, então velocidade, uso de memória e estabilidade são desconhecidos.',
-  '**Site versus repositório.** O site indica "On-device GGUF", enquanto o README diz que arquivos GGUF não rodam no celular; a descrição do repositório também menciona iOS, embora o README trate só de Android. Esta análise segue o README.',
-  '**Assinatura e editor.** APKs assinados com o certificado de depuração não indicam a identidade do editor, e nenhum desenvolvedor é citado.',
-  '**Manutenção do ambiente de execução.** O arquivo de limitações conhecidas diz que o pacote Cactus para Flutter está arquivado no repositório de origem desde julho de 2026 e o lista como risco de manutenção.',
-  '**Privacidade e qualidade.** A alegação de ausência de rastreamento, o registro de auditoria e a criptografia dos backups não foram inspecionados, e a qualidade das respostas não foi avaliada.',
-],
+        items: ["**Desempenho no aparelho.** Os únicos números em celular são do próprio mantenedor, em um Pixel 10 (Tensor G5, 12 GB), só CPU, em 26 de novembro de 2026: medianas de cerca de 15 a 28 tokens por segundo em cinco modelos de 360 milhões a 1,7 bilhão de parâmetros. Nenhum outro celular foi medido.","**Versão atual.** As notas da v1.0.61 relatam testes apenas em emulador.","**Documentação atrasada.** O README e o arquivo de limitações conhecidas ainda descrevem compilações com assinatura de depuração, e a tabela do README cita só o Tavily para busca na web; esta análise segue as notas mais novas e o SECURITY.md.","**Componentes antigos.** Segundo o arquivo de limitações conhecidas, o pacote Cactus Flutter, mantido para pacotes de modelos antigos e a transcrição com Whisper, está arquivado na origem desde julho de 2026.","**Privacidade e qualidade.** A ausência de rastreamento, o registro e a criptografia dos backups não foram inspecionados, o certificado de assinatura não foi conferido em um APK baixado e a qualidade das respostas não foi avaliada."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1426,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
-  { 'App': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)', 'Plataformas': 'iOS, Android', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'Executa modelos GGUF no celular e tem versões na App Store e no Google Play' },
+  { 'App': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)', 'Plataformas': 'iOS, Android', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'Tem versões na App Store e no Google Play' },
   { 'App': '[Maid](/pt/power-local-llm/maid-review)', 'Plataformas': 'Android, iOS', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'App Flutter de código aberto que também funciona com Ollama e APIs compatíveis com OpenAI' },
   { 'App': '[MLC Chat](/pt/power-local-llm/mlc-chat-review)', 'Plataformas': 'iOS, Android', 'Preço / licença': 'Grátis / Apache 2.0', 'Diferença principal': 'Ambiente móvel multiplataforma baseado no MLC LLM' },
 ],
@@ -1442,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'Qual APK devo baixar?',
-    a: 'Use arm64-v8a na maioria dos celulares a partir de 2017. Os builds armeabi-v7a e x86_64 não executam modelos no aparelho, porque a biblioteca do ambiente só é empacotada para arm64-v8a.',
+    a: "Use arm64-v8a na maioria dos celulares a partir de 2017. A x86_64 é voltada a emuladores e inclui o llama.cpp; a compilação de 32 bits armeabi-v7a não tem inferência no aparelho.",
   },
   {
     q: 'Funciona sem internet?',
@@ -1450,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'O app está disponível em outros idiomas?',
-    a: 'Não. O README diz que a interface por enquanto é só em inglês; existem arquivos de tradução para seis idiomas, mas com 15 textos e ainda não conectados.',
+    a: "Em parte. Segundo o README, o seletor de idioma cobre inglês, espanhol, híndi, japonês, coreano e chinês nas telas principais; as demais configurações continuam em inglês e os textos não ingleses não foram revisados.",
   },
 ],
       },
@@ -1458,16 +1330,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-  'O PocketLLM Lite é um caminho ativo e com licença MIT para levar a um celular Android um espaço de chat e documentos local e bem documentado, com escolha clara entre modelos no aparelho e o seu próprio servidor. Em contrapartida, não cita desenvolvedor, distribui builds de engenharia assinados com o certificado de depuração, depende de um pacote de ambiente que o próprio projeto lista como arquivado, e os autores dizem que a geração no aparelho não foi verificada em um celular real. Serve para usuários técnicos de Android que sabem instalar manualmente, ler o repositório e testar o app por conta própria; quem precisa de um app assinado, distribuído em loja e com desempenho verificado deve esperar até que exista.',
+  "O PocketLLM Lite é uma forma ativamente atualizada e com licença MIT de levar ao Android um espaço de chat e documentos documentado e com foco local, com escolha clara entre modelos GGUF no aparelho e seu próprio servidor. Agora há um mantenedor identificado e APKs assinados para produção. Ele continua distribuído fora do Google Play, os números de velocidade vêm de um único celular e de testes do mantenedor, e a v1.0.61 só foi conferida em emulador. Serve para usuários de Android dispostos a instalar um APK e testar por conta própria; quem precisa de um app de loja com desempenho verificado no seu tipo de celular deve esperar.",
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
-        items: [
-  '[Site do PocketLLM Lite](https://pocketllm-lite.vercel.app) — recursos, ambientes de execução e visão geral dos downloads, consultado em 24 de outubro de 2026.',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — lista de APKs, aviso de assinatura e notas de verificação, publicada em 15 de outubro de 2026.',
-  '[Repositório do PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, arquivo de limitações conhecidas e notas de segurança, consultados em 24 de outubro de 2026.',
-],
+        items: ["[Site do PocketLLM Lite](https://pocketllm-lite.vercel.app) — recursos, política de privacidade, perguntas frequentes, benchmarks e histórico de mudanças, verificado em 1 de dezembro de 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — lista de APKs e notas de verificação, publicada em 30 de novembro de 2026.","[Repositório do PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [compatibilidade de aparelhos](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) e [limitações conhecidas](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), verificados em 1 de dezembro de 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1485,18 +1353,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-ar.webp',
     title: 'مراجعة PocketLLM Lite: تطبيق دردشة بالذكاء الاصطناعي المحلي لـ Android',
     seoTitle: 'مراجعة PocketLLM Lite: دردشة AI محلية لـ Android',
     intro:
-      'PocketLLM Lite تطبيق دردشة لنظام Android، مجاني وبترخيص MIT، يشغّل نماذج متوافقة على الهاتف أو يتصل بخادم Ollama أو خادم متوافق مع OpenAI تملكه. لا يُذكر اسم مطوّر؛ فالشيفرة في [منظمة PocketLLM على GitHub](https://github.com/PocketLLM/pocketllm-lite) وللمنتج موقع خاص على [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). تستند هذه المراجعة إلى ذلك الموقع وإصدار GitHub رقم v1.0.40 ووثائق المستودع، وقد جرى التحقق منها في 24 أكتوبر 2026؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره.',
+      "PocketLLM Lite تطبيق دردشة لـ Android، مجاني وبرخصة MIT، يشغّل نماذج GGUF على الهاتف أو يتصل بخادم Ollama أو خادم متوافق مع OpenAI تملكه. يطوّره ويتولى صيانته Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug))، والشيفرة موجودة في [منظمة PocketLLM على GitHub](https://github.com/PocketLLM/pocketllm-lite)، وللمنتج موقع خاص هو [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). تستند هذه المراجعة إلى ذلك الموقع وإصدار GitHub v1.0.61 ووثائق المستودع، وقد جرى التحقق منها في 1 ديسمبر 2026 بعد أن أرسل المشرف على المشروع تصحيحات إلى PromptQuorum؛ ولم تثبّت PromptQuorum التطبيق أو تختبره.",
     metaDescription:
-      'مراجعة PocketLLM Lite: تطبيق Android مجاني بترخيص MIT يشغّل نماذج بصيغة Cactus على الهاتف أو يستخدم خادم Ollama لديك. لم يُختبر؛ المصادر راجعناها.',
+      "مراجعة PocketLLM Lite: تطبيق Android مجاني برخصة MIT يشغّل نماذج GGUF على الهاتف أو يستخدم خادم Ollama الخاص بك. لم يُختبر؛ المصادر مُراجَعة.",
     twitterDescription:
-      'مراجعة PocketLLM Lite: تطبيق دردشة محلي لـ Android على الجهاز أو عبر خادمك. مجاني وبترخيص MIT؛ ما تؤكده المصادر وما لا تؤكده.',
+      "مراجعة PocketLLM Lite: تطبيق دردشة محلي أولاً لـ Android، على الجهاز أو عبر خادمك. مجاني وبرخصة MIT؛ ما تؤكده المصادر وما لا تؤكده.",
     audience:
       'مستخدمو Android والمهتمون بالتجريب الذين يريدون تطبيق دردشة ومستندات محلي الطابع ويحتاجون إلى معرفة ما يوثّقه المشروع وما يقرّ بأنه لم يُتحقق منه وكم يكلّف.',
     readTime: '6 دقائق للقراءة',
@@ -1512,22 +1380,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق llm مفتوح المصدر android',
       'llm على الجهاز apk',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite (الإصدار 1.0.40، صدر في 15 أكتوبر 2026) تطبيق دردشة مجاني ومفتوح المصدر لنظام Android يشغّل النماذج على الهاتف أو على خادم تتحكم به.** يحمّل الاستدلال على الجهاز حزم نماذج بصيغة Cactus فقط، لا ملفات GGUF، ويصف المشروع ملفات APK الخاصة به بأنها إصدارات هندسية موقّعة بشهادة التصحيح.',
+      "**PocketLLM Lite (الإصدار 1.0.61، الصادر في 30 نوفمبر 2026) تطبيق دردشة لـ Android مجاني ومفتوح المصدر يشغّل النماذج على الهاتف أو على خادم تتحكم به.** يعمل الاستدلال على الجهاز بنماذج GGUF عبر llama.cpp، ومنذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج؛ وتفيد ملاحظات الإصدار بأن v1.0.61 لم يُختبر على هاتف حقيقي.",
     quickAnswerTop: {
       ar: {
         question: 'هل يشغّل PocketLLM Lite نماذج الذكاء الاصطناعي على الهاتف نفسه؟',
         answer:
-          'بحسب المشروع نعم، لكن فقط في ملف APK الخاص بـ arm64-v8a ومع حزم بصيغة Cactus؛ وتذكر ملاحظات الإصدار أن توليد الرموز على الجهاز لم يُتحقق منه على هاتف فعلي. أما الإصدارات الأخرى وأي شيء آخر مثل ملفات GGUF فتعمل عبر خادم مثل Ollama.',
+          "بحسب المشروع، نعم: تعمل نماذج GGUF عبر llama.cpp في ملف APK لمعمارية arm64-v8a وفي نسخة x86_64 المخصصة للمحاكيات. وأرقام السرعة التي نشرها المشرف تخص هاتفًا واحدًا هو Pixel 10 وقيست قبل v1.0.61. أما نسخة armeabi-v7a ذات 32 بت فلا تعمل إلا عبر خادم مثل Ollama.",
         bullets: [
           'تحفظ الدردشة السجل والتفرعات والشخصيات وتعليمات النظام لكل محادثة.',
           'يمكن البحث في ملفات PDF وTXT وMarkdown وCSV بالكلمات المفتاحية أو دلاليًا أو بطريقة هجينة.',
           'يحظر وضع Strict Offline حركة مرور التطبيق خارج loopback، ويسرد سجل التدقيق وجهات الشبكة.',
           'تعمل نسخة ويب في المتصفح مع نقطة Ollama أو نقطة متوافقة مع OpenAI تملكها.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -1554,23 +1422,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite تطبيق Android بترخيص MIT يدردش مع نماذج تعمل على الهاتف أو على خادم Ollama أو خادم متوافق مع OpenAI تملكه.' },
   { type: 'plain-terms', text: 'تثبّت ملف APK من GitHub، وتنزّل نموذجًا صغيرًا إلى التطبيق أو توجّهه إلى خادم في منزلك، ثم تدردش أو تسأل عن مستنداتك دون حساب.' },
 ],
-        items: [
-  'الصيانة: آخر دفع إلى المستودع كان في 15 أكتوبر 2026 وصدرت عدة إصدارات منذ أغسطس، لذا لا ينطبق تحذير المشروع المتوقف.',
-  'التكلفة: مجاني ودون حساب، وبحسب README دون إعلانات أو حزم SDK للتحليلات.',
-  'بيئات التشغيل: حزم Cactus على الجهاز أو خادم Ollama أو أي نقطة متوافقة مع OpenAI.',
-  'التوقيع: ملفات APK الخاصة بالإصدار موقّعة بشهادة التصحيح، ويسميها المشرفون إصدارات هندسية.',
-  'الجهة المطوّرة: لا يُذكر اسم مطوّر؛ ويديره منظمة على GitHub.',
-],
+        items: ["الصيانة: صدر الإصدار 1.0.61 في 30 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المهمل.","التكلفة: مجاني ودون حساب، ووفق ملف README لا إعلانات ولا حزم تحليلات.","طرق التشغيل: نماذج GGUF على الهاتف عبر llama.cpp، أو خادم Ollama، أو أي نقطة نهاية متوافقة مع OpenAI؛ ولا تزال حزم Cactus القديمة تُحمَّل.","التوقيع: منذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج؛ أما الإصدارات حتى v1.0.58 فاستخدمت شهادة تصحيح.","المطوّر: Prashant C، المذكور بوصفه منشئ المشروع والمشرف الرئيسي عليه."],
         callouts: [
-  { type: 'note', text: 'تستند هذه المراجعة إلى موقع المشروع وإصدار GitHub رقم v1.0.40 ووثائق المستودع، وقد جرى التحقق منها في 24 أكتوبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره، لذلك لم تُقيَّم السرعة ولا جودة الإجابات ولا الاستقرار.' },
+  { type: 'note', text: "تستند هذه المراجعة إلى موقع المشروع وإصدار GitHub v1.0.61 ووثائق المستودع، وقد جرى التحقق منها في 1 ديسمبر 2026 بعد تصحيحات من المشرف. لم تثبّت PromptQuorum التطبيق أو تختبره، لذا لم تُقيَّم السرعة أو جودة الإجابات أو الاستقرار." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'ما هو PocketLLM Lite؟',
         content: [
-  '**PocketLLM Lite مساحة عمل ذكاء اصطناعي محلية الطابع لنظام Android، مبنية بـ Flutter ومعها نسخة ويب مرافقة.** يصفه المشروع بأنه تطبيق تبقى فيه المحادثات والمستندات والذكريات والنماذج تحت سيطرة المستخدم؛ وأُنشئ مستودع GitHub في 9 ديسمبر 2025.',
-  'يفصل التطبيق عن محرك الاستدلال ويقدّم ثلاثة مسارات: نماذج على الجهاز عبر بيئة Cactus، وخادم Ollama على loopback أو على شبكة محلية موثوقة، وأي نقطة قابلة للضبط متوافقة مع OpenAI.',
+  "**PocketLLM Lite مساحة عمل للذكاء الاصطناعي على Android تعطي الأولوية للتشغيل المحلي، مبنية بـ Flutter ومعها نسخة ويب.** يصفه المشروع بأنه تطبيق تبقى فيه المحادثات والمستندات والذكريات والنماذج تحت سيطرة المستخدم؛ وقد أُنشئ مستودع GitHub في 9 ديسمبر 2025، ويذكر ملف AUTHORS أن Prashant C هو منشئ المشروع والمشرف الرئيسي عليه.",
+  "يفصل التطبيق عن محرك الاستدلال ويتيح ثلاث طرق: نماذج GGUF على الهاتف عبر llama.cpp (من خلال حزمة llamadart)، وخادم Ollama على الاسترجاع المحلي أو على شبكة محلية موثوقة، وأي نقطة نهاية متوافقة مع OpenAI يمكن إعدادها.",
 ],
       },
       getIt: {
@@ -1581,13 +1443,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['الخيار', 'كيف تحصل عليه'],
         rows: [
-  { 'الخيار': 'Android، معظم الهواتف', 'كيف تحصل عليه': '[ملف APK لـ arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40)، نحو 60 MB، يتضمن بيئة التشغيل على الجهاز' },
-  { 'الخيار': 'Android، الأقدم أو x86', 'كيف تحصل عليه': '[ملفا APK لـ armeabi-v7a وx86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40)؛ خوادم وOCR ومستندات فقط' },
+  { 'الخيار': 'Android، معظم الهواتف', 'كيف تحصل عليه': "[ملف APK لمعمارية arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)، نحو 161 MB، ويتضمن الاستدلال على الجهاز" },
+  { 'الخيار': 'Android، الأقدم أو x86', 'كيف تحصل عليه': "[ملفا APK لمعماريتي armeabi-v7a وx86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)؛ نسخة armeabi-v7a ذات 32 بت بلا استدلال على الجهاز، أما x86_64 فتتضمن llama.cpp وهي مخصصة للمحاكيات" },
   { 'الخيار': 'نسخة الويب', 'كيف تحصل عليه': '[افتح تطبيق الويب](https://pocketllm-lite.vercel.app/#/app)؛ يتطلب نقطة Ollama أو نقطة متوافقة مع OpenAI تملكها' },
   { 'الخيار': 'الموقع', 'كيف تحصل عليه': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { 'الخيار': 'الشيفرة المصدرية', 'كيف تحصل عليه': '[مستودع GitHub](https://github.com/PocketLLM/pocketllm-lite)، ترخيص MIT' },
 ],
-        note: 'الإصدار الذي رُوجع: 1.0.40، نُشر في 15 أكتوبر 2026 مع ملف SHA256SUMS؛ ويلزم Android 7.0 (API 24) أو أحدث. ملفات APK موقّعة بشهادة التصحيح، لذلك لا يعرض Android ناشرًا موثّقًا، ويتطلب التثبيت السماح بالمصادر غير المعروفة. بحسب README يشغل نموذج بمليار معامل بصيغة Q4 نحو 0.7 إلى 1 GB.',
+        note: "الإصدار المُراجَع: 1.0.61، نُشر في 30 نوفمبر 2026 مع ملف SHA256SUMS؛ ويتطلب Android 7.0 (API 24) أو أحدث. منذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج، وبصمة SHA-256 للشهادة هي C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64 كما وردت في [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). إذا كنت تستخدم إصدارًا حتى v1.0.58 على Android 7 أو 8 فخذ نسخة احتياطية أولًا: يقول SECURITY.md إن إلغاء التثبيت لازم، بينما تقول ملاحظات v1.0.60 إن التحديث يتم مباشرة. ولا يزال ملف README وملف القيود المعروفة يتضمنان العبارات القديمة عن توقيع التصحيح. يتطلب التثبيت السماح بالمصادر غير المعروفة. ووفق README، فإن تنزيل نموذج من 0.6B إلى 1.7B بصيغة Q4 يبلغ نحو 0.4 إلى 1.2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1598,7 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'ثبّت ملف APK',
-    whyItMatters: 'نزّل ملف arm64-v8a من صفحة الإصدار وقارنه بملف SHA256SUMS.txt ثم ثبّته.',
+    whyItMatters: "نزّل ملف arm64-v8a من صفحة الإصدار، وقارنه بملف SHA256SUMS.txt، وتحقق من شهادة التوقيع وفق SECURITY.md ثم ثبّته.",
   },
   {
     title: 'أكمل الإعداد الأولي',
@@ -1620,24 +1482,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**كل بند أدناه مأخوذ من README أو ملاحظات الإصدار، ولم يُختبر أي منها بصورة مستقلة.**',
 ],
-        items: [
-  '**مساحة الدردشة.** دردشة متدفقة مع السجل والتفرعات والوسوم والشخصيات والمطالبات والمهارات وتعليمات النظام لكل محادثة.',
-  '**المستندات والذاكرة.** استيراد PDF وTXT وMarkdown وCSV مع إشارات إلى المصادر؛ ويتطلب البحث الدلالي نموذج تضمين مثبّتًا، ويمكن عرض الذكريات المحلية وتثبيتها وتعطيلها.',
-  '**الصوت وOCR.** نسخ صوتي بـ Whisper على الجهاز بعد تثبيت نموذج مُتحقَّق منه بمجموع اختباري، وتحويل النص إلى كلام، وOCR في Android للنص اللاتيني.',
-  '**الأدوات.** استدعاءات أدوات بصيغة JSON مُتحقَّق منها مثل الحساب والملاحظات والتذكيرات والحافظة والبحث على الويب الخاضع لسياسات؛ وتطلب الأدوات التي تغيّر الحالة تأكيدًا أولًا.',
-  '**ميزات المطورين.** Prompt Lab ومقارنة النماذج جنبًا إلى جنب واختبارات أداء على الجهاز وخادم متوافق مع OpenAI ومزوّد بمصادقة داخل التطبيق، مرتبط بـ loopback افتراضيًا.',
-],
-        note: 'أضاف الإصدار 1.0.40 مسار مشاركة النصوص والروابط والملفات إلى PocketLLM وأصلح أخطاء تحميل حزم الفهرس. الواجهة بالإنجليزية فقط.',
+        items: ["**مساحة الدردشة.** دردشة متدفقة مع السجل والتفرعات والوسوم والشخصيات والمطالبات والمهارات ومطالبات النظام لكل محادثة.","**النماذج.** فهرس أولي لنماذج GGUF مرتّب حسب ذاكرة الجهاز، وبحث في Hugging Face، واستيراد ملفات .gguf المحلية.","**البحث على الويب.** يعمل دون مفتاح API عبر DuckDuckGo وWikipedia وarXiv، أو مع مزوّدين تختارهم مثل Tavily أو Brave أو Exa أو خادم SearXNG تستضيفه بنفسك؛ وتفيد ملاحظات v1.0.60 بأن المزوّدين الذين يتطلبون مفتاحًا اختُبروا بردود محاكاة فقط.","**الأدوات والاستدلال المنطقي.** وفق v1.0.61، تُفحص كل رسالة أولًا، ولا تُعرض الأدوات إلا حين تطلبها الرسالة، ولا تفكر نماذج الاستدلال إلا في الأسئلة الأصعب ضمن حد 512 رمزًا.","**المستندات والصوت وميزات المطورين.** بحث في ملفات PDF وTXT وMarkdown وCSV مع الإشارة إلى المصادر، وذكريات محلية، ونسخ صوتي بـ Whisper، وتحويل النص إلى كلام، وOCR من Android للنص اللاتيني، وPrompt Lab، واختبارات أداء، وخادم متوافق مع OpenAI مقيّد افتراضيًا بالاسترجاع المحلي."],
+        note: "جرى التحقق من الإصدار 1.0.61 على محاكي Android بنموذج Qwen3 0.6B، لا على هاتف حقيقي. ويذكر README أن الشاشات الأساسية تدعم الإنجليزية والإسبانية والهندية واليابانية والكورية والصينية، بينما تبقى بقية الإعدادات بالإنجليزية، وتُوصف النصوص غير الإنجليزية بأنها غير مُراجَعة.",
       },
       privacy: {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
   '**يذكر README أن المحادثات والمستندات والفهارس والذكريات تبقى داخل صندوق عزل التطبيق، وأن الاستدلال على الجهاز لا يرسل شيئًا إلى الخارج، وأنه لا تتضمن حزم SDK للإعلانات أو التحليلات أو التتبع.** ويقال إن اختبار انحدار في المستودع يُفشل البناء إذا ظهرت مثل هذه الحزم.',
-  'يُراد لاستخدام الشبكة أن يكون صريحًا: اكتشاف النماذج وتنزيلها، والتحقق من التحديثات، والبحث على الويب عبر Tavily بمفتاحك، وبيئات التشغيل البعيدة التي تضبطها، كلها تتصل بالوجهات المعروضة. يحظر وضع Strict Offline حركة مرور التطبيق خارج loopback، ويسرد سجل التدقيق الوجهات، وتستخدم النسخ الاحتياطية AES-256-GCM بمفتاح مشتق من كلمة مرور. وأي مطالبة ترسل إلى خادم Ollama أو خادم متوافق مع OpenAI تغادر الهاتف إلى ذلك الخادم.',
+  "يُفترض أن يكون استخدام الشبكة صريحًا: فالبحث عن النماذج وتنزيلها وفحص التحديثات والبحث على الويب وقراءة الصفحات والمشغّلات البعيدة التي تُعدّها تتصل بالوجهات المعروضة. ويحجب وضع Strict Offline حركة التطبيق خارج الاسترجاع المحلي، ويعرض سجل التدقيق الوجهات، وتستخدم النسخ الاحتياطية AES-256-GCM بمفتاح مشتق من كلمة المرور. والمطالبة المرسلة إلى خادم Ollama أو خادم متوافق مع OpenAI تغادر الهاتف إلى ذلك الخادم، ويُرسل استعلام البحث إلى مزوّد البحث المستخدم.",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline حدّ على مستوى التطبيق وليس جدارًا ناريًا للجهاز، وتذكر ملاحظات الأمان في المشروع أن خادم API الاختياري داخل التطبيق لا يوفر TLS ولا قائمة سماح CORS، لذا ينبغي إبقاؤه على loopback أو على شبكة موثوقة. هذه أقوال المشروع نفسه؛ ولم تفحص PromptQuorum حركة الشبكة.' },
+  { type: 'note', text: "Strict Offline حدّ على مستوى التطبيق وليس جدارًا ناريًا للجهاز، وينبّه ملف الأمان إلى أن خادم API الاختياري داخل التطبيق بلا TLS ولا قائمة سماح CORS، لذا ينبغي إبقاؤه على الاسترجاع المحلي أو شبكة موثوقة. هذه أقوال المشروع نفسه، ولم تفحص PromptQuorum حركة الشبكة." },
 ],
       },
       whoShouldUse: {
@@ -1646,19 +1502,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**مستخدمو Android الذين يشغّلون Ollama أصلًا** ويريدون عميلًا للهاتف مع بحث في المستندات وسجل تدقيق.',
   '**المهتمون بالتجريب الذين يريدون شيفرة بترخيص MIT** يمكنهم قراءتها وبناءها بـ Flutter وتعديلها.',
-  '**الفضوليون تجاه النماذج على الجهاز** ممن يقبلون إصدارات مثبّتة يدويًا وموقّعة بشهادة التصحيح وبيئة تشغيل لم تثبت بعد.',
+  "**المهتمون بالنماذج على الجهاز** ممن يقبلون تطبيقًا مثبتًا من خارج المتاجر وأرقام سرعة من هاتف واحد فقط.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'ما لم نتمكن من التحقق منه',
-        items: [
-  '**الاستدلال على الجهاز.** تقول ملاحظات الإصدار إن توليد الرموز لم يُتحقق منه على هاتف فعلي وإن تحميل النموذج جُرّب على محاكٍ فقط، لذا فالسرعة وملاءمة الذاكرة والاستقرار غير معروفة.',
-  '**الموقع مقابل المستودع.** يذكر الموقع "On-device GGUF" بينما يقول README إن ملفات GGUF لا تعمل على الهاتف؛ كما يذكر وصف المستودع نظام iOS مع أن README يتناول Android فقط. تتبع هذه المراجعة README.',
-  '**التوقيع والناشر.** ملفات APK الموقّعة بشهادة التصحيح لا تعطي هوية ناشر، ولا يُذكر اسم مطوّر.',
-  '**صيانة بيئة التشغيل.** يقول ملف القيود المعروفة إن حزمة Cactus لـ Flutter مؤرشفة في المصدر الأصلي اعتبارًا من يوليو 2026، ويعدّ ذلك خطرًا على الصيانة.',
-  '**الخصوصية والجودة.** لم تُفحص دعوى عدم التتبع ولا سجل التدقيق ولا تشفير النسخ الاحتياطية، ولم تُقيَّم جودة الإجابات.',
-],
+        items: ["**الأداء على الجهاز.** أرقام الهاتف الوحيدة هي قياسات المشرف نفسه على Pixel 10 (Tensor G5 و12 GB) بالمعالج المركزي فقط في 26 نوفمبر 2026: وسيط يتراوح بين نحو 15 و28 رمزًا في الثانية على خمسة نماذج من 360M إلى 1.7B معامل. ولم يُقَس أي هاتف آخر.","**الإصدار الحالي.** لا تذكر ملاحظات v1.0.61 سوى اختبارات على محاكي.","**تأخر الوثائق.** لا يزال README وملف القيود المعروفة يصفان نسخًا موقّعة بشهادة تصحيح، ولا يذكر جدول README للبحث على الويب سوى Tavily؛ وتتبع هذه المراجعة ملاحظات الإصدار الأحدث وملف SECURITY.md.","**مكونات قديمة.** وفق ملف القيود المعروفة، فإن حزمة Cactus Flutter المُبقاة لحزم النماذج القديمة وللنسخ الصوتي بـ Whisper مؤرشفة من مصدرها منذ يوليو 2026.","**الخصوصية والجودة.** لم يُفحص ادعاء عدم التتبع ولا سجل التدقيق ولا تشفير النسخ الاحتياطية، ولم تُطابق شهادة التوقيع مع ملف APK منزَّل، ولم تُقيَّم جودة الإجابات."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1666,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
-  { 'التطبيق': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)', 'المنصات': 'iOS وAndroid', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'يشغّل نماذج GGUF على الهاتف وله إصدارات في App Store وGoogle Play' },
+  { 'التطبيق': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)', 'المنصات': 'iOS وAndroid', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'له إصدارات في App Store وGoogle Play' },
   { 'التطبيق': '[Maid](/ar/power-local-llm/maid-review)', 'المنصات': 'Android وiOS', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'تطبيق Flutter مفتوح المصدر يعمل أيضًا مع Ollama وواجهات متوافقة مع OpenAI' },
   { 'التطبيق': '[MLC Chat](/ar/power-local-llm/mlc-chat-review)', 'المنصات': 'iOS وAndroid', 'السعر / الرخصة': 'مجاني / Apache 2.0', 'الفرق الأبرز': 'بيئة تشغيل للجوال متعددة المنصات مبنية على MLC LLM' },
 ],
@@ -1682,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'أي ملف APK أنزّل؟',
-    a: 'استخدم arm64-v8a لمعظم الهواتف منذ 2017. لا تستطيع نسختا armeabi-v7a وx86_64 تشغيل النماذج على الجهاز لأن مكتبة بيئة التشغيل مُحزَّمة لـ arm64-v8a فقط.',
+    a: "استخدم arm64-v8a لمعظم الهواتف منذ 2017. أما x86_64 فمخصصة للمحاكيات وتتضمن llama.cpp، ونسخة armeabi-v7a ذات 32 بت بلا استدلال على الجهاز.",
   },
   {
     q: 'هل يعمل دون إنترنت؟',
@@ -1690,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: 'هل التطبيق متاح بلغات أخرى؟',
-    a: 'لا. يذكر README أن الواجهة بالإنجليزية فقط حاليًا؛ توجد ملفات ترجمة لست لغات لكنها تضم 15 نصًا ولم تُربط بالتطبيق.',
+    a: "جزئيًا. وفق README، يشمل اختيار اللغة الإنجليزية والإسبانية والهندية واليابانية والكورية والصينية في الشاشات الأساسية، وتبقى بقية الإعدادات بالإنجليزية، والنصوص غير الإنجليزية غير مُراجَعة.",
   },
 ],
       },
@@ -1698,16 +1548,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-  'PocketLLM Lite طريق نشط وبترخيص MIT لوضع مساحة دردشة ومستندات محلية موثقة جيدًا على هاتف Android، مع خيار واضح بين النماذج على الجهاز وخادمك الخاص. في المقابل لا يُذكر مطوّر، ويوزّع إصدارات هندسية موقّعة بشهادة التصحيح، ويعتمد على حزمة بيئة تشغيل يدرجها المشروع نفسه على أنها مؤرشفة، ويقول مؤلفوه إن التوليد على الجهاز لم يُتحقق منه على هاتف حقيقي. يناسب مستخدمي Android التقنيين القادرين على التثبيت اليدوي وقراءة المستودع واختبار التطبيق بأنفسهم؛ ومن يحتاج تطبيقًا موقّعًا وموزّعًا عبر متجر وبأداء مُتحقَّق منه فعليه الانتظار حتى يتوفر ذلك.',
+  "PocketLLM Lite خيار يُحدَّث بنشاط وبرخصة MIT يضع على هاتف Android مساحة دردشة ومستندات موثّقة تعطي الأولوية للتشغيل المحلي، مع خيار واضح بين نماذج GGUF على الجهاز وخادمك الخاص. وبات له الآن مشرف معلن الاسم وملفات APK موقّعة بمفتاح إنتاج. لكنه لا يزال يُوزَّع خارج Google Play، وأرقام سرعته تأتي من اختبارات المشرف على هاتف واحد، ولم يُفحص v1.0.61 إلا على محاكي. وهو يناسب مستخدمي Android المستعدين لتثبيت ملف APK واختباره بأنفسهم؛ أما من يحتاج إلى تطبيق من متجر بأداء متحقق منه على نوع هاتفه فالأفضل أن ينتظر.",
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
-        items: [
-  '[موقع PocketLLM Lite](https://pocketllm-lite.vercel.app) — الميزات وبيئات التشغيل ونظرة عامة على التنزيل، جرى التحقق منها في 24 أكتوبر 2026.',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — قائمة APK وتنبيه التوقيع وملاحظات التحقق، نُشر في 15 أكتوبر 2026.',
-  '[مستودع PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README وملف القيود المعروفة وملاحظات الأمان، جرى التحقق منها في 24 أكتوبر 2026.',
-],
+        items: ["[موقع PocketLLM Lite](https://pocketllm-lite.vercel.app) — الميزات وسياسة الخصوصية والأسئلة الشائعة واختبارات الأداء وسجل التغييرات، جرى التحقق في 1 ديسمبر 2026.","[إصدار PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — قائمة ملفات APK وملاحظات التحقق، نُشر في 30 نوفمبر 2026.","[مستودع PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — ملف README و[AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md) و[SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md) و[توافق الأجهزة](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) و[القيود المعروفة](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md)، جرى التحقق في 1 ديسمبر 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1725,18 +1571,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-zh.webp',
     title: 'PocketLLM Lite 评测：Android 本地优先 AI 聊天应用',
     seoTitle: 'PocketLLM Lite 评测：Android 本地AI聊天',
     intro:
-      'PocketLLM Lite 是一款免费、采用 MIT 许可的 Android 聊天应用，可在手机上运行兼容模型，或连接你自己的 Ollama 或兼容 OpenAI 的服务器。项目未公布开发者姓名，代码位于 [GitHub 组织 PocketLLM](https://github.com/PocketLLM/pocketllm-lite)，产品另有专属网站 [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)。本评测基于该网站、GitHub 发布版 v1.0.40 和仓库文档，核查日期为 2026 年 10 月 24 日；PromptQuorum 未安装也未测试该应用。',
+      "PocketLLM Lite 是一款免费、采用 MIT 许可的 Android 聊天应用，可在手机上运行 GGUF 模型，也可连接您自己的 Ollama 或兼容 OpenAI 的服务器。它由 Prashant C（[@Mr-Dark-debug](https://github.com/Mr-Dark-debug)）创建和维护；代码位于 [GitHub 上的 PocketLLM 组织](https://github.com/PocketLLM/pocketllm-lite)，产品网站为 [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)。本评测依据该网站、GitHub v1.0.61 版本和仓库文档，在维护者向 PromptQuorum 发来更正后于 2026 年 12 月 1 日核对；PromptQuorum 未安装或测试该应用。",
     metaDescription:
-      'PocketLLM Lite 评测：免费、MIT 许可的 Android 应用，可在手机上运行 Cactus 格式模型或使用你自己的 Ollama 服务器。未实测，已核对来源。',
+      "PocketLLM Lite 评测：免费、MIT 许可的 Android 应用，可在手机上运行 GGUF 模型，或使用您的 Ollama 服务器。未经实测，已核对公开资料。",
     twitterDescription:
-      'PocketLLM Lite 评测：本地优先的 Android 聊天应用，可在设备上运行或连接自己的服务器。免费、MIT 许可；来源证实了什么、没证实什么。',
+      "PocketLLM Lite 评测：本地优先的 Android 聊天应用，可在手机上运行或连接自有服务器。免费、MIT 许可；哪些信息有来源支持，哪些没有。",
     audience:
       '想要本地优先聊天与文档应用的 Android 用户和技术爱好者，需要了解项目记录了什么、承认哪些尚未验证，以及费用如何。',
     readTime: '阅读约6分钟',
@@ -1752,22 +1598,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '开源 llm 应用 android',
       '设备端 llm apk',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite（版本 1.0.40，2026 年 10 月 15 日发布）是一款免费开源的 Android 聊天应用，可在手机上或你掌控的服务器上运行模型。** 设备端推理只加载 Cactus 格式的模型包，不支持 GGUF 文件，项目自己也把 APK 称为使用调试证书签名的工程构建。',
+      "**PocketLLM Lite（1.0.61 版，2026 年 11 月 30 日发布）是一款免费开源的 Android 聊天应用，可在手机上或您掌控的服务器上运行模型。** 设备端推理通过 llama.cpp 运行 GGUF 模型，自 v1.0.60 起 APK 使用正式发布密钥签名；版本说明称 v1.0.61 未在实体手机上测试。",
     quickAnswerTop: {
       zh: {
         question: 'PocketLLM Lite 能在手机本机运行 AI 模型吗？',
         answer:
-          '据项目所述可以，但仅限 arm64-v8a 的 APK 和 Cactus 格式的模型包；发布说明称设备端生成 token 尚未在真机上验证。其他构建以及 GGUF 文件等，需要通过 Ollama 之类的服务器使用。',
+          "据项目介绍，可以：arm64-v8a 版 APK 以及用于模拟器的 x86_64 版通过 llama.cpp 运行 GGUF 模型。维护者公布的速度数据仅来自一部手机（Pixel 10），且测于 v1.0.61 之前。32 位的 armeabi-v7a 版只能通过 Ollama 等服务器使用。",
         bullets: [
           '聊天支持历史记录、分支、人设和每个聊天独立的系统提示词。',
           'PDF、TXT、Markdown 和 CSV 可用关键词、语义或混合检索。',
           'Strict Offline 模式会阻止应用的非回环流量，审计日志列出网络目的地。',
           '网页版在浏览器中运行，连接你自己的 Ollama 或兼容 OpenAI 的端点。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -1794,23 +1640,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite 是采用 MIT 许可的 Android 应用，可与运行在手机上或你自己的 Ollama、兼容 OpenAI 的服务器上的模型聊天。' },
   { type: 'plain-terms', text: '你从 GitHub 安装 APK，把一个小模型下载进应用，或让它指向家中的服务器，然后无需账号即可聊天，或就自己的文档提问。' },
 ],
-        items: [
-  '维护：仓库最近一次推送是 2026 年 10 月 15 日，8 月以来已发布多个版本，因此不适用“项目停滞”警告。',
-  '费用：免费、无需账号，据 README 也没有广告或分析 SDK。',
-  '运行环境：设备端 Cactus 模型包、Ollama 服务器或任何兼容 OpenAI 的端点。',
-  '签名：发布版 APK 使用调试证书签名，维护者称其为工程构建。',
-  '开发者：未公布开发者姓名，项目由一个 GitHub 组织运营。',
-],
+        items: ["维护：1.0.61 版于 2026 年 11 月 30 日发布，因此不适用项目停滞警告。","费用：免费，无需账号；据 README，不含广告或分析 SDK。","运行方式：通过 llama.cpp 在手机上运行 GGUF 模型、使用 Ollama 服务器或任意兼容 OpenAI 的端点；旧版 Cactus 模型包仍可加载。","签名：自 v1.0.60 起 APK 使用正式发布密钥签名；v1.0.58 及之前的版本使用调试证书。","开发者：Prashant C，项目列明其为创建者和主要维护者。"],
         callouts: [
-  { type: 'note', text: '本评测基于项目网站、GitHub 发布版 v1.0.40 和仓库文档，核查日期为 2026 年 10 月 24 日。PromptQuorum 未安装也未测试该应用，因此速度、回答质量和稳定性均未评估。' },
+  { type: 'note', text: "本评测依据项目网站、GitHub v1.0.61 版本和仓库文档，在维护者提出更正后于 2026 年 12 月 1 日核对。PromptQuorum 未安装或测试该应用，因此未评估速度、回答质量和稳定性。" },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'PocketLLM Lite 是什么？',
         content: [
-  '**PocketLLM Lite 是一个用 Flutter 构建的 Android 本地优先 AI 工作空间，并配有网页版。** 项目将其描述为让聊天、文档、记忆和模型保持在用户掌控之中的应用；GitHub 仓库创建于 2025 年 12 月 9 日。',
-  '它把应用与推理后端分开，提供三条路径：通过 Cactus 运行时在设备上运行模型、使用回环或可信局域网上的 Ollama 服务器，以及任何可配置的兼容 OpenAI 的端点。',
+  "**PocketLLM Lite 是一款以本地优先的 Android AI 工作区，使用 Flutter 开发，另有网页版。** 项目称该应用让聊天、文档、记忆和模型始终由用户掌控；GitHub 仓库创建于 2025 年 12 月 9 日，AUTHORS 文件列明 Prashant C 为创建者和主要维护者。",
+  "它将应用与推理后端分离，提供三种方式：通过 llama.cpp（借助 llamadart 软件包）在手机上运行 GGUF 模型；使用本机回环或可信局域网中的 Ollama 服务器；以及任意可配置的兼容 OpenAI 的端点。",
 ],
       },
       getIt: {
@@ -1821,13 +1661,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['选项', '获取方式'],
         rows: [
-  { '选项': 'Android，多数手机', '获取方式': '[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40)，约 60 MB，含设备端运行时' },
-  { '选项': 'Android，旧机型或 x86', '获取方式': '[armeabi-v7a 与 x86_64 APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40)；仅支持服务器、OCR 和文档' },
+  { '选项': 'Android，多数手机', '获取方式': "[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)，约 161 MB，支持设备端推理" },
+  { '选项': 'Android，旧机型或 x86', '获取方式': "[armeabi-v7a 和 x86_64 APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)；32 位 armeabi-v7a 版不支持设备端推理，x86_64 版包含 llama.cpp，面向模拟器" },
   { '选项': '网页版', '获取方式': '[打开网页应用](https://pocketllm-lite.vercel.app/#/app)；需要你自己的 Ollama 或兼容 OpenAI 的端点' },
   { '选项': '官方网站', '获取方式': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { '选项': '源代码', '获取方式': '[GitHub 仓库](https://github.com/PocketLLM/pocketllm-lite)，MIT 许可' },
 ],
-        note: '评测版本：1.0.40，2026 年 10 月 15 日发布，附 SHA256SUMS 文件；需要 Android 7.0（API 24）或更高版本。APK 使用调试证书签名，因此 Android 不显示已验证的发布者，安装时需允许未知来源。据 README，1B 参数的模型在 Q4 下约占 0.7 至 1 GB。',
+        note: "评测版本：1.0.61，2026 年 11 月 30 日发布并附 SHA256SUMS 文件；需要 Android 7.0（API 24）或更高版本。自 v1.0.60 起 APK 使用正式发布密钥签名，证书 SHA-256 为 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64，公布于 [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)。如果您在 Android 7 或 8 上使用 v1.0.58 及更早版本，请先备份：SECURITY.md 称需要卸载重装，而 v1.0.60 版本说明称可直接覆盖更新。README 和已知限制文件中仍保留调试签名的旧表述。安装需要允许未知来源。据 README，0.6B 至 1.7B 的 Q4 模型下载量约为 0.4 至 1.2 GB。",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1838,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: '安装 APK',
-    whyItMatters: '从发布页下载 arm64-v8a 文件，与 SHA256SUMS.txt 核对后安装。',
+    whyItMatters: "从发布页面下载 arm64-v8a 文件，与 SHA256SUMS.txt 比对，按 SECURITY.md 核对签名证书后安装。",
   },
   {
     title: '完成首次引导',
@@ -1860,24 +1700,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**以下每一项都来自 README 或发布说明，未经独立测试。**',
 ],
-        items: [
-  '**聊天工作区。** 流式聊天，含历史记录、分支、标签、人设、提示词、技能和每个聊天独立的系统提示词。',
-  '**文档与记忆。** 导入 PDF、TXT、Markdown 和 CSV 并给出来源引用；语义检索需要安装嵌入模型，本地记忆可查看、置顶和停用。',
-  '**语音与 OCR。** 经校验和验证安装模型后可在设备端用 Whisper 转写，另有文字转语音和针对拉丁文字的 Android OCR。',
-  '**工具。** 经校验的 JSON 工具调用，如计算、笔记、提醒、剪贴板和受策略控制的网络搜索；会改变状态的操作会先征求确认。',
-  '**开发者功能。** Prompt Lab、模型并排对比、设备端基准测试，以及应用内带认证的兼容 OpenAI 的服务器，默认仅绑定回环地址。',
-],
-        note: '1.0.40 版新增了向 PocketLLM 分享文本、链接和文件的流程，并修复了目录模型包的加载错误。界面仅有英文。',
+        items: ["**聊天工作区。** 流式聊天，支持历史记录、分支、标签、角色、提示词、技能和单独的系统提示词。","**模型。** 按设备内存排序的 GGUF 入门模型目录、Hugging Face 搜索，以及导入本地 .gguf 文件。","**网页搜索。** 通过 DuckDuckGo、Wikipedia 和 arXiv 无需 API 密钥即可使用，也可使用 Tavily、Brave、Exa 或自托管 SearXNG 等自选服务；v1.0.60 版本说明称，需要密钥的服务仅用模拟响应测试过。","**工具与推理。** 据 v1.0.61，每条消息会先经过判断，仅当消息需要时才提供工具，推理模型只在较难的问题上思考，且上限为 512 个 token。","**文档、语音与开发者功能。** 带来源引用的 PDF、TXT、Markdown、CSV 搜索，本地记忆，Whisper 转写，文字转语音，拉丁文字的 Android OCR，Prompt Lab，基准测试，以及默认仅绑定本机回环的兼容 OpenAI 服务器。"],
+        note: "1.0.61 版仅在运行 Qwen3 0.6B 的 Android 模拟器上验证过，未在实体手机上验证。README 称主要界面支持英语、西班牙语、印地语、日语、韩语和中文；其他设置仍为英语，非英语文本标记为未经审校。",
       },
       privacy: {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
   '**README 称，聊天、文档、索引和记忆都保存在应用沙盒内，设备端推理不向外发送任何内容，也不含广告、分析或追踪 SDK。** 据称仓库中有一项回归测试，一旦出现此类 SDK 就会让构建失败。',
-  '网络使用被设计为明确可见：模型发现与下载、更新检查、使用你自己密钥的 Tavily 网络搜索，以及你配置的远程运行环境，都会连接所显示的目的地。Strict Offline 模式会阻止应用的非回环流量，审计日志列出目的地，备份使用由密码派生的密钥以 AES-256-GCM 加密。发送给 Ollama 或兼容 OpenAI 的服务器的提示词会离开手机，前往该服务器。',
+  "联网行为按设计是显式的：模型搜索与下载、更新检查、网页搜索、网页读取以及您配置的远程运行端会连接界面显示的目标。Strict Offline 模式会阻止应用的非回环流量，审计日志列出目标地址，备份使用由密码派生密钥的 AES-256-GCM。发送给 Ollama 或兼容 OpenAI 服务器的提示词会离开手机到达该服务器，搜索请求会发送给所用的搜索服务商。",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline 是应用层面的边界，不是设备防火墙；项目的安全说明称，应用内可选的 API 服务器没有 TLS 和 CORS 允许列表，因此应只在回环或可信网络中使用。这些是项目自己的说法，PromptQuorum 未检查网络流量。' },
+  { type: 'note', text: "Strict Offline 是应用层面的限制，并非设备防火墙；安全文件还提醒，可选的应用内 API 服务器没有 TLS 或 CORS 许可名单，因此应仅在本机回环或可信网络中使用。以上是项目自身的说法，PromptQuorum 未检查网络流量。" },
 ],
       },
       whoShouldUse: {
@@ -1886,19 +1720,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**已经在运行 Ollama 的 Android 用户**，想要带文档检索和审计日志的手机客户端。',
   '**想要 MIT 许可代码库的技术爱好者**，可以阅读、用 Flutter 构建并改造。',
-  '**对设备端模型感兴趣的人**，能接受侧载的调试签名构建和尚未验证的运行时。',
+  "**对设备端模型感兴趣的人**，且能接受侧载应用、以及仅来自一部手机的速度数据。",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '我们未能核实的内容',
-        items: [
-  '**设备端推理。** 发布说明称，token 生成未在真机上验证，模型加载仅在模拟器上验证，因此速度、内存适配和稳定性均未知。',
-  '**网站与仓库不一致。** 网站写的是“On-device GGUF”，而 README 称 GGUF 文件无法在手机上运行；仓库简介还提到 iOS，但 README 只涉及 Android。本评测以 README 为准。',
-  '**签名与发布者。** 调试签名的 APK 不提供发布者身份，也未公布开发者姓名。',
-  '**运行时维护。** 已知限制文件称 Cactus 的 Flutter 包截至 2026 年 7 月已在上游归档，并将其列为维护风险。',
-  '**隐私与质量。** 未检查“无追踪”的说法、审计日志和备份加密，也未评估回答质量。',
-],
+        items: ["**设备端性能。** 仅有的手机数据来自维护者本人于 2026 年 11 月 26 日在 Pixel 10（Tensor G5，12 GB）上仅用 CPU 的测量：五个 360M 至 1.7B 参数模型的中位数约为每秒 15 至 28 个 token。其他手机均未测量。","**当前版本。** v1.0.61 版本说明仅报告了模拟器测试。","**文档滞后。** README 和已知限制文件仍描述调试签名版本，README 表格中网页搜索也只提到 Tavily；本评测以较新的版本说明和 SECURITY.md 为准。","**旧组件。** 已知限制文件称，为旧模型包和 Whisper 转写保留的 Cactus Flutter 软件包，截至 2026 年 7 月已在上游归档。","**隐私与质量。** 未检查无跟踪声明、审计日志和备份加密，未用下载的 APK 核对签名证书，也未评估回答质量。"],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1906,7 +1734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
-  { '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '平台': 'iOS、Android', '价格 / 许可证': '免费 / MIT', '主要区别': '在手机上运行 GGUF 模型，并有 App Store 和 Google Play 版本' },
+  { '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '平台': 'iOS、Android', '价格 / 许可证': '免费 / MIT', '主要区别': '提供 App Store 和 Google Play 版本' },
   { '应用': '[Maid](/zh/power-local-llm/maid-review)', '平台': 'Android、iOS', '价格 / 许可证': '免费 / MIT', '主要区别': '开源 Flutter 应用，也支持 Ollama 和兼容 OpenAI 的 API' },
   { '应用': '[MLC Chat](/zh/power-local-llm/mlc-chat-review)', '平台': 'iOS、Android', '价格 / 许可证': '免费 / Apache 2.0', '主要区别': '基于 MLC LLM 的跨平台移动运行时' },
 ],
@@ -1922,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: '应该下载哪个 APK？',
-    a: '2017 年以后的多数手机请用 arm64-v8a。armeabi-v7a 和 x86_64 构建无法运行设备端模型，因为运行时库只为 arm64-v8a 打包。',
+    a: "2017 年以后的大多数手机请选择 arm64-v8a。x86_64 版面向模拟器并包含 llama.cpp；32 位 armeabi-v7a 版不支持设备端推理。",
   },
   {
     q: '没有网络能用吗？',
@@ -1930,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: '有其他语言版本吗？',
-    a: '没有。README 称界面目前只有英文；六种语言的翻译文件虽然存在，但只有 15 条文本，且尚未接入。',
+    a: "部分支持。据 README，语言选择器在主要界面支持英语、西班牙语、印地语、日语、韩语和中文；其他设置仍为英语，非英语文本未经审校。",
   },
 ],
       },
@@ -1938,16 +1766,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-  'PocketLLM Lite 是一个更新活跃、采用 MIT 许可的选择，可把文档完备的本地优先聊天与文档工作区装进 Android 手机，并能在设备端模型和你自己的服务器之间做出清晰选择。另一方面，它没有公布开发者姓名，发布的是调试签名的工程构建，依赖一个项目自己列为已归档的上游运行时包，作者也表示设备端生成尚未在真机上验证。它适合能侧载安装、阅读仓库并自行测试的技术型 Android 用户；需要已签名、通过应用商店分发且性能经过验证的应用的人，应等这些条件具备后再考虑。',
+  "PocketLLM Lite 是一个持续积极更新、采用 MIT 许可的选择，可在 Android 手机上使用文档齐全、本地优先的聊天与文档工作区，并能在设备端 GGUF 模型与自有服务器之间清晰选择。现在它有署名的维护者，APK 也使用正式密钥签名。但它仍在 Google Play 之外分发，速度数据来自维护者在一部手机上的自测，v1.0.61 仅在模拟器上检查过。它适合愿意自行侧载并测试的 Android 用户；如果您需要经应用商店分发、且在同类手机上性能经过验证的应用，建议再等等。",
       },
       sources: {
         id: 'sources',
         title: '来源',
-        items: [
-  '[PocketLLM Lite 网站](https://pocketllm-lite.vercel.app) — 功能、运行环境和下载概览，核查于 2026 年 10 月 24 日。',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — APK 列表、签名说明和验证备注，发布于 2026 年 10 月 15 日。',
-  '[PocketLLM Lite 仓库](https://github.com/PocketLLM/pocketllm-lite) — README、已知限制文件和安全说明，核查于 2026 年 10 月 24 日。',
-],
+        items: ["[PocketLLM Lite 网站](https://pocketllm-lite.vercel.app) — 功能、隐私政策、常见问题、基准测试和更新日志，2026 年 12 月 1 日核对。","[PocketLLM Lite v1.0.61 版本](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK 列表和验证说明，2026 年 11 月 30 日发布。","[PocketLLM Lite 仓库](https://github.com/PocketLLM/pocketllm-lite) — README、[AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md)、[SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)、[设备兼容性](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md)和[已知限制](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md)，2026 年 12 月 1 日核对。"],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1965,18 +1789,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: "2026-12-01",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketllm-lite-review-hero-ko.webp',
     title: 'PocketLLM Lite 리뷰: Android용 로컬 우선 AI 채팅 앱',
     seoTitle: 'PocketLLM Lite 리뷰: Android 로컬 AI 채팅 앱',
     intro:
-      'PocketLLM Lite는 호환 모델을 휴대폰에서 실행하거나 직접 운영하는 Ollama 또는 OpenAI 호환 서버에 연결하는, 무료 MIT 라이선스 Android 채팅 앱입니다. 개발자 이름은 공개되어 있지 않으며, 코드는 [GitHub 조직 PocketLLM](https://github.com/PocketLLM/pocketllm-lite)에 있고 제품 전용 사이트는 [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)입니다. 이 리뷰는 해당 사이트, GitHub 릴리스 v1.0.40, 저장소 문서를 바탕으로 2026년 10월 24일에 확인했습니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았습니다.',
+      "PocketLLM Lite는 무료이며 MIT 라이선스인 Android 채팅 앱으로, GGUF 모델을 휴대폰에서 실행하거나 직접 운영하는 Ollama 또는 OpenAI 호환 서버에 연결합니다. Prashant C([@Mr-Dark-debug](https://github.com/Mr-Dark-debug))가 만들고 유지보수합니다. 코드는 [GitHub의 PocketLLM 조직](https://github.com/PocketLLM/pocketllm-lite)에 있고 제품 사이트는 [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)입니다. 이 리뷰는 메인테이너가 PromptQuorum에 정정 사항을 보낸 뒤 2026년 12월 1일에 확인한 해당 사이트, GitHub v1.0.61 릴리스, 저장소 문서를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았습니다.",
     metaDescription:
-      'PocketLLM Lite 리뷰: Cactus 형식 모델을 휴대폰에서 실행하거나 자체 Ollama 서버를 쓰는 무료 MIT 라이선스 Android 앱. 미테스트, 출처 확인 완료.',
+      "PocketLLM Lite 리뷰: GGUF 모델을 휴대폰에서 실행하거나 내 Ollama 서버를 쓰는 무료 MIT 라이선스 Android 앱. 직접 테스트하지 않았으며 공개 자료를 확인했습니다.",
     twitterDescription:
-      'PocketLLM Lite 리뷰: 기기 또는 자체 서버로 쓰는 로컬 우선 Android 채팅 앱. 무료, MIT 라이선스. 출처가 확인한 것과 확인하지 못한 것.',
+      "PocketLLM Lite 리뷰: 기기에서 또는 내 서버로 쓰는 로컬 우선 Android 채팅 앱. 무료, MIT 라이선스. 자료로 확인되는 것과 아닌 것을 정리했습니다.",
     audience:
       '로컬 우선 채팅·문서 앱을 찾는 Android 사용자와 기술 애호가를 위해, 프로젝트가 문서화한 내용과 미검증으로 인정한 내용, 비용을 정리합니다.',
     readTime: '6분 읽기',
@@ -1992,22 +1816,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '오픈소스 llm 앱 android',
       '온디바이스 llm apk',
     ],
-    current_models_mentioned: ['Whisper'],
+    current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      '**PocketLLM Lite(버전 1.0.40, 2026년 10월 15일 출시)는 모델을 휴대폰이나 직접 관리하는 서버에서 실행하는 무료 오픈소스 Android 채팅 앱입니다.** 기기 내 추론은 Cactus 형식 모델 번들만 불러오며 GGUF 파일은 지원하지 않고, 프로젝트는 자사 APK를 디버그 서명된 엔지니어링 빌드라고 밝힙니다.',
+      "**PocketLLM Lite(버전 1.0.61, 2026년 11월 30일 출시)는 휴대폰이나 직접 관리하는 서버에서 모델을 실행하는 무료 오픈 소스 Android 채팅 앱입니다.** 기기 내 추론은 llama.cpp로 GGUF 모델을 실행하며, v1.0.60부터 APK는 프로덕션 키로 서명됩니다. 릴리스 노트에 따르면 v1.0.61은 실제 휴대폰에서 테스트되지 않았습니다.",
     quickAnswerTop: {
       ko: {
         question: 'PocketLLM Lite는 AI 모델을 휴대폰에서 직접 실행합니까?',
         answer:
-          '프로젝트에 따르면 그렇지만, arm64-v8a APK와 Cactus 형식 번들에 한정됩니다. 릴리스 노트는 기기 내 토큰 생성을 실제 휴대폰에서 검증하지 않았다고 밝힙니다. 다른 빌드와 GGUF 파일 등은 Ollama 같은 서버를 통해 사용합니다.',
+          "프로젝트에 따르면 가능합니다. arm64-v8a APK와 에뮬레이터용 x86_64 빌드에서 llama.cpp로 GGUF 모델이 실행됩니다. 메인테이너가 공개한 속도는 v1.0.61 이전에 Pixel 10 한 대에서 측정한 것뿐입니다. 32비트 armeabi-v7a 빌드는 Ollama 같은 서버를 통해서만 작동합니다.",
         bullets: [
           '채팅은 기록, 분기, 페르소나, 채팅별 시스템 프롬프트를 지원합니다.',
           'PDF, TXT, Markdown, CSV를 키워드·시맨틱·하이브리드 검색으로 찾을 수 있습니다.',
           'Strict Offline 모드는 앱의 루프백 외 트래픽을 차단하고, 감사 로그가 네트워크 대상을 나열합니다.',
           '웹 버전은 브라우저에서 직접 운영하는 Ollama 또는 OpenAI 호환 엔드포인트와 연결해 동작합니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: "2026-12",
       },
     },
     toc: [
@@ -2034,23 +1858,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   { type: 'one-sentence', text: 'PocketLLM Lite는 휴대폰 또는 직접 운영하는 Ollama·OpenAI 호환 서버에서 실행되는 모델과 대화하는 MIT 라이선스 Android 앱입니다.' },
   { type: 'plain-terms', text: 'GitHub에서 APK를 설치하고 작은 모델을 앱에 내려받거나 집의 서버를 지정하면, 계정 없이 채팅하거나 자신의 문서에 대해 질문할 수 있습니다.' },
 ],
-        items: [
-  '유지 관리: 저장소의 마지막 푸시는 2026년 10월 15일이며 8월 이후 여러 차례 릴리스되어 방치 프로젝트 경고는 해당되지 않습니다.',
-  '비용: 무료이며 계정이 필요 없고, README에 따르면 광고나 분석 SDK도 없습니다.',
-  '실행 환경: 기기 내 Cactus 번들, Ollama 서버 또는 OpenAI 호환 엔드포인트.',
-  '서명: 릴리스 APK는 디버그 서명이며 관리자들도 엔지니어링 빌드라고 부릅니다.',
-  '제작자: 개발자 이름은 공개되지 않았고 GitHub 조직이 운영합니다.',
-],
+        items: ["유지보수: 버전 1.0.61이 2026년 11월 30일에 출시되어 방치 프로젝트 경고는 해당하지 않습니다.","비용: 무료이며 계정이 필요 없고, README에 따르면 광고나 분석 SDK가 없습니다.","실행 방식: llama.cpp를 통한 휴대폰 내 GGUF 모델, Ollama 서버 또는 임의의 OpenAI 호환 엔드포인트. 기존 Cactus 번들도 계속 불러옵니다.","서명: v1.0.60부터 APK는 프로덕션 키로 서명됩니다. v1.0.58까지의 릴리스는 디버그 인증서를 사용했습니다.","개발자: Prashant C가 제작자이자 수석 메인테이너로 명시되어 있습니다."],
         callouts: [
-  { type: 'note', text: '이 리뷰는 프로젝트 웹사이트, GitHub 릴리스 v1.0.40, 저장소 문서를 바탕으로 2026년 10월 24일에 확인했습니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았으므로 속도, 답변 품질, 안정성은 평가하지 않았습니다.' },
+  { type: 'note', text: "이 리뷰는 메인테이너의 정정 후 2026년 12월 1일에 확인한 프로젝트 사이트, GitHub v1.0.61 릴리스, 저장소 문서를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았으므로 속도, 답변 품질, 안정성은 평가하지 않았습니다." },
 ],
       },
       overview: {
         id: 'what-is-pocketllm-lite',
         title: 'PocketLLM Lite란?',
         content: [
-  '**PocketLLM Lite는 Flutter로 만든 Android용 로컬 우선 AI 작업 공간이며 웹 버전도 함께 제공됩니다.** 프로젝트는 채팅, 문서, 메모리, 모델을 사용자의 통제 아래 두는 앱이라고 설명합니다. GitHub 저장소는 2025년 12월 9일에 만들어졌습니다.',
-  '앱과 추론 백엔드를 분리하여 세 가지 경로를 제공합니다. Cactus 런타임을 통한 기기 내 모델, 루프백 또는 신뢰할 수 있는 로컬 네트워크의 Ollama 서버, 설정 가능한 OpenAI 호환 엔드포인트입니다.',
+  "**PocketLLM Lite는 Flutter로 만든 로컬 우선 Android AI 작업 공간이며 웹 에디션도 있습니다.** 프로젝트는 채팅, 문서, 메모리, 모델이 사용자의 통제 아래에 남는 앱이라고 설명합니다. GitHub 저장소는 2025년 12월 9일에 생성되었고, AUTHORS 파일은 Prashant C를 제작자이자 수석 메인테이너로 명시합니다.",
+  "앱과 추론 백엔드를 분리해 세 가지 방식을 제공합니다. llama.cpp(llamadart 패키지)를 통한 휴대폰 내 GGUF 모델, 루프백 또는 신뢰할 수 있는 로컬 네트워크의 Ollama 서버, 설정 가능한 임의의 OpenAI 호환 엔드포인트입니다.",
 ],
       },
       getIt: {
@@ -2061,13 +1879,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
         columns: ['옵션', '입수 방법'],
         rows: [
-  { '옵션': 'Android, 대부분의 휴대폰', '입수 방법': '[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40), 약 60 MB, 기기 내 런타임 포함' },
-  { '옵션': 'Android, 구형 또는 x86', '입수 방법': '[armeabi-v7a·x86_64 APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40). 서버, OCR, 문서만 가능' },
+  { '옵션': 'Android, 대부분의 휴대폰', '입수 방법': "[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), 약 161 MB, 기기 내 추론 포함" },
+  { '옵션': 'Android, 구형 또는 x86', '입수 방법': "[armeabi-v7a 및 x86_64 APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61). 32비트 armeabi-v7a 빌드는 기기 내 추론이 없고, x86_64는 llama.cpp를 포함한 에뮬레이터용입니다" },
   { '옵션': '웹 버전', '입수 방법': '[웹 앱 열기](https://pocketllm-lite.vercel.app/#/app). 직접 운영하는 Ollama 또는 OpenAI 호환 엔드포인트 필요' },
   { '옵션': '웹사이트', '입수 방법': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
   { '옵션': '소스 코드', '입수 방법': '[GitHub 저장소](https://github.com/PocketLLM/pocketllm-lite), MIT 라이선스' },
 ],
-        note: '확인한 버전은 1.0.40이며 2026년 10월 15일에 SHA256SUMS 파일과 함께 공개되었습니다. Android 7.0(API 24) 이상이 필요합니다. APK는 디버그 서명이라 Android가 검증된 게시자를 표시하지 않으며, 설치하려면 출처를 알 수 없는 앱 허용이 필요합니다. README에 따르면 1B 파라미터 모델은 Q4에서 대략 0.7~1 GB입니다.',
+        note: "검토 버전: 1.0.61, SHA256SUMS 파일과 함께 2026년 11월 30일에 게시되었으며 Android 7.0(API 24) 이상이 필요합니다. v1.0.60부터 APK는 프로덕션 키로 서명되며, 인증서 SHA-256은 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64이고 [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)에 공개되어 있습니다. Android 7 또는 8에서 v1.0.58 이하를 사용 중이라면 먼저 백업하세요. SECURITY.md는 앱 삭제가 필요하다고 하지만 v1.0.60 릴리스 노트는 그대로 업데이트된다고 합니다. README와 알려진 제한 사항 파일에는 디버그 서명에 관한 이전 표현이 남아 있습니다. 설치하려면 출처를 알 수 없는 앱 설치를 허용해야 합니다. README에 따르면 0.6B~1.7B Q4 모델의 다운로드 크기는 약 0.4~1.2 GB입니다.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2078,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
   {
     title: 'APK 설치',
-    whyItMatters: '릴리스 페이지에서 arm64-v8a 파일을 내려받아 SHA256SUMS.txt와 대조한 뒤 설치합니다.',
+    whyItMatters: "릴리스 페이지에서 arm64-v8a 파일을 내려받아 SHA256SUMS.txt와 비교하고, SECURITY.md로 서명 인증서를 확인한 뒤 설치하세요.",
   },
   {
     title: '초기 설정 마치기',
@@ -2100,24 +1918,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
   '**아래 항목은 모두 README 또는 릴리스 노트에서 가져온 것이며 독립적으로 테스트하지 않았습니다.**',
 ],
-        items: [
-  '**채팅 작업 공간.** 스트리밍 채팅, 기록, 분기, 태그, 페르소나, 프롬프트, 스킬, 채팅별 시스템 프롬프트.',
-  '**문서와 메모리.** PDF, TXT, Markdown, CSV를 출처 표시와 함께 가져오기. 시맨틱 검색에는 임베딩 모델 설치가 필요하며, 로컬 메모리는 확인·고정·비활성화할 수 있습니다.',
-  '**음성과 OCR.** 체크섬으로 검증한 모델 설치 후 기기에서 Whisper 받아쓰기, 음성 읽기, 라틴 문자용 Android OCR.',
-  '**도구.** 계산, 메모, 알림, 클립보드, 정책으로 제어되는 웹 검색 등 검증된 JSON 도구 호출. 상태를 바꾸는 도구는 먼저 확인을 요청합니다.',
-  '**개발자 기능.** Prompt Lab, 모델 나란히 비교, 기기 내 벤치마크, 앱 내 인증형 OpenAI 호환 서버(기본값은 루프백에만 바인딩).',
-],
-        note: '버전 1.0.40에서는 텍스트, 링크, 파일을 PocketLLM으로 공유하는 기능이 추가되고 카탈로그 번들의 로드 오류가 수정되었습니다. 인터페이스는 영어만 제공됩니다.',
+        items: ["**채팅 작업 공간.** 기록, 분기, 태그, 페르소나, 프롬프트, 스킬, 채팅별 시스템 프롬프트를 지원하는 스트리밍 채팅.","**모델.** 기기 메모리에 따라 정렬되는 GGUF 시작 모델 카탈로그, Hugging Face 검색, 로컬 .gguf 파일 가져오기.","**웹 검색.** DuckDuckGo, Wikipedia, arXiv는 API 키 없이 작동하며 Tavily, Brave, Exa, 자체 호스팅 SearXNG 서버 등도 사용할 수 있습니다. v1.0.60 노트에 따르면 키가 필요한 제공업체는 모의 응답으로만 테스트되었습니다.","**도구와 추론.** v1.0.61에 따르면 각 메시지를 먼저 판별해 메시지가 요구할 때만 도구를 제공하며, 추론 모델은 어려운 질문에서만 512토큰 한도 안에서 사고합니다.","**문서, 음성, 개발자 기능.** 출처를 표시하는 PDF·TXT·Markdown·CSV 검색, 로컬 메모리, Whisper 전사, 텍스트 음성 변환, 라틴 문자용 Android OCR, Prompt Lab, 벤치마크, 기본적으로 루프백에만 바인딩되는 OpenAI 호환 서버."],
+        note: "버전 1.0.61은 Qwen3 0.6B를 사용한 Android 에뮬레이터에서 검증되었으며 실제 휴대폰에서는 검증되지 않았습니다. README에 따르면 핵심 화면은 영어, 스페인어, 힌디어, 일본어, 한국어, 중국어를 지원하고, 나머지 설정은 영어이며 비영어 문구는 미검수로 표시됩니다.",
       },
       privacy: {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
   '**README에 따르면 채팅, 문서, 색인, 메모리는 앱 샌드박스 안에 남고, 기기 내 추론은 아무것도 외부로 보내지 않으며, 광고·분석·추적 SDK는 포함되지 않습니다.** 그런 SDK가 나타나면 빌드가 실패하도록 하는 회귀 테스트가 저장소에 있다고 합니다.',
-  '네트워크 사용은 명시적으로 이루어지도록 설계되었습니다. 모델 검색과 다운로드, 업데이트 확인, 직접 발급한 키를 쓰는 Tavily 웹 검색, 사용자가 설정한 원격 런타임은 표시된 대상에 연결합니다. Strict Offline 모드는 앱의 루프백 외 트래픽을 차단하고, 감사 로그가 대상을 나열하며, 백업은 비밀번호에서 파생한 키로 AES-256-GCM 암호화합니다. Ollama나 OpenAI 호환 서버로 보낸 프롬프트는 휴대폰을 떠나 해당 서버로 전달됩니다.',
+  "네트워크 사용은 명시적으로 이루어지도록 설계되었습니다. 모델 검색과 다운로드, 업데이트 확인, 웹 검색, 페이지 읽기, 사용자가 설정한 원격 런타임은 표시된 대상에 접속합니다. Strict Offline 모드는 앱의 루프백 외 트래픽을 차단하고, 감사 로그는 접속 대상을 보여 주며, 백업은 비밀번호에서 파생한 키로 AES-256-GCM을 사용합니다. Ollama나 OpenAI 호환 서버로 보낸 프롬프트는 휴대폰을 떠나 그 서버로 전송되고, 검색어는 사용하는 검색 제공업체로 전송됩니다.",
 ],
         callouts: [
-  { type: 'note', text: 'Strict Offline은 앱 수준의 경계이며 기기 방화벽이 아닙니다. 프로젝트의 보안 안내에 따르면 선택 사항인 앱 내 API 서버에는 TLS와 CORS 허용 목록이 없으므로 루프백이나 신뢰할 수 있는 네트워크에서만 써야 합니다. 이는 프로젝트 자체의 설명이며 PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다.' },
+  { type: 'note', text: "Strict Offline은 앱 수준의 경계이지 기기 방화벽이 아니며, 보안 파일은 선택 사항인 앱 내 API 서버에 TLS나 CORS 허용 목록이 없다고 경고하므로 루프백이나 신뢰할 수 있는 네트워크에서만 사용해야 합니다. 이는 프로젝트 측의 설명이며 PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다." },
 ],
       },
       whoShouldUse: {
@@ -2126,19 +1938,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   '**이미 Ollama를 운영하는 Android 사용자**로서 문서 검색과 감사 로그가 있는 휴대폰용 클라이언트를 원하는 분.',
   '**MIT 라이선스 코드베이스를 원하는 기술 애호가**로서 읽고, Flutter로 빌드하고, 수정하려는 분.',
-  '**기기 내 모델에 관심이 있는 분**으로서 직접 설치하는 디버그 서명 빌드와 검증되지 않은 런타임을 감수할 수 있는 분.',
+  "**기기 내 모델에 관심 있는 사람** 중 스토어 밖에서 설치하는 앱과 휴대폰 한 대의 속도 수치를 감수할 수 있는 사람.",
 ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '확인하지 못한 사항',
-        items: [
-  '**기기 내 추론.** 릴리스 노트에 따르면 토큰 생성은 실제 휴대폰에서, 모델 로드는 에뮬레이터에서만 검증되었으므로 속도, 메모리 적합성, 안정성은 알 수 없습니다.',
-  '**사이트와 저장소의 불일치.** 사이트는 "On-device GGUF"라고 하지만 README는 GGUF 파일을 휴대폰에서 실행할 수 없다고 합니다. 저장소 설명은 iOS도 언급하지만 README는 Android만 다룹니다. 이 리뷰는 README를 따릅니다.',
-  '**서명과 게시자.** 디버그 서명 APK는 게시자 신원을 제공하지 않으며 개발자 이름도 공개되지 않았습니다.',
-  '**런타임 유지 관리.** 알려진 제한 사항 문서에 따르면 Cactus Flutter 패키지는 2026년 7월 기준 업스트림에서 보관(archived) 처리되었으며, 프로젝트는 이를 유지 관리 위험으로 꼽습니다.',
-  '**개인정보와 품질.** 추적이 없다는 주장, 감사 로그, 백업 암호화는 검사하지 않았고 답변 품질도 평가하지 않았습니다.',
-],
+        items: ["**기기 내 성능.** 휴대폰 수치는 메인테이너가 2026년 11월 26일 Pixel 10(Tensor G5, 12 GB)에서 CPU만으로 직접 측정한 것뿐입니다. 3억 6천만~17억 파라미터 모델 5개의 중앙값은 초당 약 15~28토큰입니다. 다른 휴대폰은 측정되지 않았습니다.","**현재 버전.** v1.0.61 노트는 에뮬레이터 테스트만 보고합니다.","**문서 지연.** README와 알려진 제한 사항 파일은 아직 디버그 서명 빌드를 설명하고, README 표는 웹 검색으로 Tavily만 언급합니다. 이 리뷰는 더 최신인 릴리스 노트와 SECURITY.md를 따릅니다.","**오래된 구성 요소.** 알려진 제한 사항 파일에 따르면 기존 모델 번들과 Whisper 전사를 위해 유지되는 Cactus Flutter 패키지는 2026년 7월 기준 업스트림에서 보관 처리되었습니다.","**개인정보와 품질.** 추적이 없다는 주장, 감사 로그, 백업 암호화는 조사하지 않았고, 내려받은 APK로 서명 인증서를 확인하지 않았으며, 답변 품질도 평가하지 않았습니다."],
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -2146,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 제품과 대안',
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [
-  { '앱': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)', '플랫폼': 'iOS, Android', '가격 / 라이선스': '무료 / MIT', '핵심 차이점': 'GGUF 모델을 휴대폰에서 실행하며 App Store와 Google Play 버전이 있음' },
+  { '앱': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)', '플랫폼': 'iOS, Android', '가격 / 라이선스': '무료 / MIT', '핵심 차이점': 'App Store와 Google Play 버전이 있음' },
   { '앱': '[Maid](/ko/power-local-llm/maid-review)', '플랫폼': 'Android, iOS', '가격 / 라이선스': '무료 / MIT', '핵심 차이점': 'Ollama와 OpenAI 호환 API도 지원하는 오픈소스 Flutter 앱' },
   { '앱': '[MLC Chat](/ko/power-local-llm/mlc-chat-review)', '플랫폼': 'iOS, Android', '가격 / 라이선스': '무료 / Apache 2.0', '핵심 차이점': 'MLC LLM 기반의 크로스플랫폼 모바일 런타임' },
 ],
@@ -2162,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: '어떤 APK를 받아야 합니까?',
-    a: '2017년 이후 대부분의 휴대폰에는 arm64-v8a를 사용하십시오. armeabi-v7a와 x86_64 빌드는 런타임 라이브러리가 arm64-v8a용으로만 패키징되어 있어 기기 내 모델을 실행할 수 없습니다.',
+    a: "2017년 이후의 대부분 휴대폰에는 arm64-v8a를 사용하세요. x86_64는 llama.cpp를 포함한 에뮬레이터용이며, 32비트 armeabi-v7a 빌드는 기기 내 추론이 없습니다.",
   },
   {
     q: '인터넷 없이 작동합니까?',
@@ -2170,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     q: '다른 언어로도 제공됩니까?',
-    a: '아닙니다. README에 따르면 현재 인터페이스는 영어뿐입니다. 6개 언어의 번역 파일이 있지만 15개 문자열만 담고 있으며 연결되어 있지 않습니다.',
+    a: "일부 지원합니다. README에 따르면 언어 선택기는 핵심 화면에서 영어, 스페인어, 힌디어, 일본어, 한국어, 중국어를 지원하며, 나머지 설정은 영어이고 비영어 문구는 검수되지 않았습니다.",
   },
 ],
       },
@@ -2178,16 +1984,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-  'PocketLLM Lite는 잘 문서화된 로컬 우선 채팅·문서 작업 공간을 Android 휴대폰에 들이는, 활발히 업데이트되는 MIT 라이선스 선택지이며 기기 내 모델과 자체 서버 중 하나를 분명하게 고를 수 있습니다. 반면 개발자 이름이 없고, 디버그 서명된 엔지니어링 빌드로 배포되며, 프로젝트 스스로 보관 처리되었다고 적은 업스트림 런타임 패키지에 의존하고, 기기 내 생성이 실제 휴대폰에서 검증되지 않았다고 제작진이 밝힙니다. 직접 설치하고 저장소를 읽고 스스로 테스트할 수 있는 기술 지향 Android 사용자에게 맞으며, 서명되고 스토어로 배포되며 성능이 검증된 앱이 필요한 분은 그런 앱이 나올 때까지 기다리는 것이 좋습니다.',
+  "PocketLLM Lite는 문서화된 로컬 우선 채팅·문서 작업 공간을 Android 휴대폰에서 쓸 수 있는, 활발히 업데이트되는 MIT 라이선스 선택지이며 기기 내 GGUF 모델과 자체 서버 중 명확히 고를 수 있습니다. 이제 메인테이너 이름이 공개되었고 APK는 프로덕션 키로 서명됩니다. 다만 여전히 Google Play 밖에서 배포되고, 속도 수치는 메인테이너가 휴대폰 한 대에서 직접 테스트한 것이며, v1.0.61은 에뮬레이터에서만 확인되었습니다. APK를 직접 설치해 시험할 수 있는 Android 사용자에게 적합합니다. 자신과 같은 유형의 휴대폰에서 성능이 검증된 스토어 배포 앱이 필요하다면 기다리는 편이 좋습니다.",
       },
       sources: {
         id: 'sources',
         title: '출처',
-        items: [
-  '[PocketLLM Lite 웹사이트](https://pocketllm-lite.vercel.app) — 기능, 실행 환경, 다운로드 개요. 2026년 10월 24일 확인.',
-  '[PocketLLM Lite v1.0.40](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.40) — APK 목록, 서명 관련 안내, 검증 메모. 2026년 10월 15일 공개.',
-  '[PocketLLM Lite 저장소](https://github.com/PocketLLM/pocketllm-lite) — README, 알려진 제한 사항 문서, 보안 안내. 2026년 10월 24일 확인.',
-],
+        items: ["[PocketLLM Lite 웹사이트](https://pocketllm-lite.vercel.app) — 기능, 개인정보처리방침, FAQ, 벤치마크, 변경 기록. 2026년 12월 1일 확인.","[PocketLLM Lite v1.0.61 릴리스](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK 목록과 검증 노트. 2026년 11월 30일 게시.","[PocketLLM Lite 저장소](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [기기 호환성](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md), [알려진 제한 사항](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md). 2026년 12월 1일 확인."],
       },
       relatedReading: {
         id: 'related-reading',
