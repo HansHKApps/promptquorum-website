@@ -1,5 +1,5 @@
 // Local AI App Directory — Atomic (layer: self-organizing knowledge base; desktop app, self-hosted server, iOS client).
-// Added 2026-12-01 from the owner's request (not hands-on tested). No maker outreach; no founder-review badge.
+// Added 2026-12-01 from the owner's request (not hands-on tested). Review: atomic-review. No maker outreach; no founder-review badge.
 // Not related to Atomic Chat, Atomic Bot or Atomic Agent (AtomicBot-ai).
 // Sources read 2026-12-01: atomicapp.ai (home, /privacy, /terms, /cloud/, /getting-started/, installation, ai-providers),
 // github.com/kenforthewin/atomic (README, LICENSE, source at 04672c9, GitHub API, Releases, release workflow), Apple iTunes lookup id6759266634.
@@ -11,7 +11,8 @@
 // - Price: desktop and self-hosted free (MIT); optional Atomic Cloud has a $0 tier and Pro $12/month.
 // - macOS: the v1.46.0 macOS build job failed in both release runs, and the release lists only Windows and Linux files.
 //   v1.45.0, v1.44.0 and v1.40.0 include a universal .dmg. Re-check at the next touch.
-// - iOS "Atomic KB" (seller Foldspace Labs LLC, links to atomicapp.ai, free, 2.2.0, 2026-07-13) requires a self-hosted server.
+// - iOS "Atomic KB" (seller Foldspace Labs LLC, links to atomicapp.ai, free, 2.2.0, 2026-07-13): the listing says a self-hosted server is required;
+//   atomicapp.ai/cloud/ says it also works with Atomic Cloud.
 // - HQ: the terms name Virginia (USA) as governing law.
 // Last upstream update: 2026-12-01 (v1.46.0) -> NOT stale (3-month rule).
 
@@ -40,7 +41,7 @@ export const app: ToolRecord = {
     appStore: 'https://apps.apple.com/us/app/atomic-kb/id6759266634',
   },
   installEffort: 'installer',
-  installOn: ['mac', 'win', 'linux'], // the iOS app alone is only a client for a self-hosted server
+  installOn: ['mac', 'win', 'linux'], // the iOS app alone is only a client for an Atomic server
   installEvidence: 'GitHub Releases checked 2026-12-01: v1.46.0 has .exe, .msi, .AppImage, .deb and .rpm but no macOS file (macOS build job failed); the newest macOS file seen is the universal .dmg in v1.45.0. The AI features need a configured provider; a local one needs separate software such as Ollama.',
   tagline: {
     en: 'Open-source knowledge base that tags, links and searches your Markdown notes with AI; OpenRouter (cloud) is the default provider, so switch to Ollama to use local models.',
@@ -56,6 +57,8 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://atomicapp.ai/terms',
   mcpSupport: true,
+  compare: { noteApp: 'Atomic (own notes)', localLlm: true, semanticSearch: true, chatNotes: true }, // verified against the README and provider docs on 2026-12-01
+  reviewSlug: 'atomic-review',
   pqReview: {
     date: '2026-12-01',
     version: '1.46.0',

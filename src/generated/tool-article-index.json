@@ -11,9 +11,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
+        "dateModified": "2026-12-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pocketllm-lite-review",
         "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
         "url": "/power-local-llm/pocketllm-lite-review",
+        "dateModified": "2026-12-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "valo-review",
+        "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
+        "url": "/power-local-llm/valo-review",
         "dateModified": "2026-12-01",
         "tier": "about"
       },
@@ -30,14 +46,6 @@
         "slug": "atlarix-review",
         "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "valo-review",
-        "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
-        "url": "/power-local-llm/valo-review",
         "dateModified": "2026-11-29",
         "tier": "about"
       },
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-budget-gpus-local-llm",
         "dateModified": "2026-11-28",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-mini-pcs-local-llm",
-        "title": "Best Mini PCs for Local LLMs 2026: Mac Mini M6, M5 Pro, and Framework Desktop Compared",
-        "url": "/local-llms/best-mini-pcs-local-llm",
-        "dateModified": "2026-11-28",
-        "tier": "about"
       }
     ],
-    "totalCount": 400,
+    "totalCount": 401,
     "capped": true
   },
   "llama.cpp": {
@@ -987,6 +987,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
+        "dateModified": "2026-12-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -1010,7 +1018,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Jan": {
@@ -8689,6 +8697,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
+        "dateModified": "2026-12-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
@@ -8696,7 +8712,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "dograh": {
@@ -9031,6 +9047,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
+        "dateModified": "2026-12-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -9062,7 +9086,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Odysseus": {
@@ -13588,7 +13612,7 @@
         "slug": "valo-review",
         "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
         "url": "/power-local-llm/valo-review",
-        "dateModified": "2026-11-29",
+        "dateModified": "2026-12-01",
         "tier": "about"
       },
       {
@@ -13672,6 +13696,92 @@
     ],
     "totalCount": 2,
     "capped": false
+  },
+  "Atomic": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
+        "dateModified": "2026-12-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-11-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-11-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-app-non-technical-users",
+        "title": "Best Local AI App for Non-Technical Users (2026)",
+        "url": "/power-local-llm/local-ai-app-non-technical-users",
+        "dateModified": "2026-10-28",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "atomic-agent-review",
+        "title": "Atomic Agent Review: Local AI Agent CLI, Free & MIT-Licensed",
+        "url": "/power-local-llm/atomic-agent-review",
+        "dateModified": "2026-09-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "atomic-bot-review",
+        "title": "Atomic Bot Review: A Packaged OpenClaw Agent App, Free Locally or Paid in the Cloud",
+        "url": "/power-local-llm/atomic-bot-review",
+        "dateModified": "2026-09-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-on-android-guide",
+        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-android-guide",
+        "dateModified": "2026-11-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 13,
+    "capped": true
   },
   "Reactive Resume": {
     "articles": [
@@ -14669,10 +14779,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
+        "dateModified": "2026-12-01",
         "tier": "mentioned"
       },
       {
@@ -14680,6 +14790,14 @@
         "slug": "valo-review",
         "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
         "url": "/power-local-llm/valo-review",
+        "dateModified": "2026-12-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "url": "/power-local-llm/atlarix-review",
         "dateModified": "2026-11-29",
         "tier": "mentioned"
       },
@@ -14730,17 +14848,9 @@
         "url": "/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud",
         "dateModified": "2026-11-28",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-workstation-build-guide",
-        "title": "Local AI Workstation Build Guide 2026: 3 Budget Tiers",
-        "url": "/power-local-llm/local-ai-workstation-build-guide",
-        "dateModified": "2026-11-27",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 298,
+    "totalCount": 299,
     "capped": true
   },
   "Qdrant": {

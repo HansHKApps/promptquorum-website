@@ -1051,6 +1051,7 @@ const HUB_THEMES: Array<{
       'orca-review',
       'valo-review',
       'webbrain-review',
+      'atomic-review',
       'taskweaver-review',
       'dspy-review',
       'camel-review',

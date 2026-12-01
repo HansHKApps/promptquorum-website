@@ -1479,6 +1479,11 @@
     "urlSlug": "webbrain-review",
     "url": "/power-local-llm/webbrain-review"
   },
+  "atomic": {
+    "cluster": "power-local-llm",
+    "urlSlug": "atomic-review",
+    "url": "/power-local-llm/atomic-review"
+  },
   "reactive-resume": {
     "cluster": "power-local-llm",
     "urlSlug": "reactive-resume-review",
