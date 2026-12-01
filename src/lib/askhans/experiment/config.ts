@@ -66,6 +66,12 @@ export const CTA_EVENTS = {
 } as const
 export type CtaEvent = keyof typeof CTA_EVENTS
 
+/**
+ * Events that go to Umami only and must never cost a Redis command. The impression fires a few thousand times a day;
+ * sent through /api/ask/exp it cost about 8-12 commands each and helped exhaust the monthly Upstash quota (500,000).
+ */
+export const CTA_UMAMI_ONLY: readonly CtaEvent[] = ['ask_hans_button_impression']
+
 export const CTA_LANGS = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko'] as const
 export const CTA_DEVICES = ['mobile', 'desktop'] as const
 export const CTA_CATEGORIES = [
