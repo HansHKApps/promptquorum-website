@@ -1,4 +1,4 @@
-// Local AI App Directory — Valo: closed-source desktop workspace for hosted coding assistants and local models (Charm Works Ltd)
+// Local AI App Directory — Valo: closed-source desktop workspace for hosted coding assistants and local models (maker: Ben)
 // Added 2026-11-28. Facts verified 2026-11-28 against getvalo.dev (home, /download, /features, /pricing, /faq, /about, /privacy
 // last updated 2026-11-25, /terms last updated 2026-07-18): v1.4.2 "released November 26, 2026". Stale warning OFF.
 // /impressum, /changelog and /docs returned 404; no source repository link found.
@@ -28,8 +28,7 @@ export const app: ToolRecord = {
   url: 'getvalo.dev',
   installEffort: 'installer',
   installEvidence: 'getvalo.dev/download checked 2026-11-28, v1.4.2: Valo-Setup-1.4.2.exe, Valo-1.4.2-arm64.dmg, Valo-1.4.2-x64.dmg, Valo-1.4.2.AppImage, valo_1.4.2_amd64.deb, valo-1.4.2.x86_64.rpm on updates.getvalo.dev (files not downloaded or run)',
-  hqCountry: 'GB',
-  hqCountrySource: 'https://getvalo.dev/', // footer: "Charm Works Ltd · Registered in the United Kingdom · Company number 17489768"; privacy policy and terms name no country
+  // hqCountry unset (2026-12-01): maker says Charm Works Ltd only signs builds; privacy policy and terms name no country.
   tagline: {
     en: 'Closed-source desktop workspace that runs Claude, Codex, Gemini, Cursor, GLM and, per the maker, Ollama local models side by side',
     de: 'Desktop-Arbeitsbereich mit geschlossenem Quellcode für Claude, Codex, Gemini, Cursor, GLM und laut Anbieter lokale Ollama-Modelle',
@@ -45,7 +44,8 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, agentMode: true },
   reviewSlug: 'valo-review',
   mcpSupport: true, // features page + privacy policy 2026-11-29
-  founderReviewedDate: '2026-11-29', // owner instruction 2026-11-29 after the maker's reply with corrections + comment
+  founderReviewedDate: '2026-12-01', // second round of maker fixes integrated 2026-12-01
+  founderReviewDates: ['2026-11-29', '2026-12-01'],
   founder: {
     who: {
       en: 'Ben, maker of Valo',
@@ -99,7 +99,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://getvalo.dev/download',
   },
   verdict: 'Best for people who already pay for Claude, ChatGPT or GLM access and want those assistants in one desktop app with saved chats, per-tool permissions and a credential vault; limited by closed source and hosted models sending requests to their providers; local models run through Ollama per the maker, not tested by PromptQuorum.',
-  lastVerifiedDate: '2026-11-29',
-  lastUpstreamUpdate: '2026-11-26', // download page: "Version 1.4.2 · released November 26, 2026"
+  lastVerifiedDate: '2026-12-01',
+  lastUpstreamUpdate: '2026-12-01', // download page: "Version 2.0.2 · released December 1, 2026"
   lastUpstreamUpdateSource: 'https://getvalo.dev/download',
 }
