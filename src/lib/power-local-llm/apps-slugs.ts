@@ -349,6 +349,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'orca':                                   'orca',
   'valo':                                   'valo',
   'webbrain':                               'webbrain',
+  'atomic':                                 'atomic',
   'reactive-resume':                        'reactive-resume',
   'paperclip':                              'paperclip',
   'next-ai-draw-io':                        'next-ai-draw-io',
