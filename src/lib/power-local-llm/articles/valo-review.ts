@@ -1,8 +1,9 @@
-// Valo Review: closed-source desktop workspace for hosted AI assistants and local models (Charm Works Ltd)
+// Valo Review: closed-source desktop workspace for hosted AI assistants and local models (maker: Ben)
 // Slug: valo-review
 // Companion to: orca-review, openwork-review, openmausbot-review, myagents-review
 // Facts verified 2026-11-28 against getvalo.dev (home, download, features, pricing, faq, about, privacy, terms); v1.4.2 (2026-11-26).
 // 2026-11-29: maker (Ben) sent two corrections (MCP, Ollama) + a comment; rechecked against privacy policy updated 2026-11-29, FAQ, pricing, blog.
+// 2026-12-01: maker fixes applied (Charm Works Ltd only signs builds; no Node.js pre-install). 2.0.2 listed, not reviewed.
 // Not hands-on tested. Stale-project warning is OFF.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -13,13 +14,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-en.webp',
     title: 'Valo Review: One Desktop Workspace for Claude, Codex and Local AI',
     seoTitle: 'Valo Review: Desktop Workspace for Claude and Local AI',
-    intro: 'Valo is a desktop app that puts hosted AI assistants and local models into one workspace. This review separates what stays on your computer from what goes to a provider, and includes two corrections and a comment from its maker.',
+    intro: 'Valo is a desktop app that puts hosted AI assistants and local models into one workspace. This review separates what stays on your computer from what goes to a provider, and includes corrections and a comment from its maker.',
     metaDescription: 'Valo review: a closed-source desktop workspace for Claude, Codex and local models. Hybrid privacy, free and Pro tiers, maker comment. Not hands-on tested.',
     twitterDescription: 'Valo review: one desktop workspace for hosted assistants and local models. What stays local, what goes to a provider, and what the maker says.',
     audience: 'People who use several AI assistants for code or other project work and want them in one desktop app.',
@@ -38,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo is a closed-source desktop workspace for Windows, macOS and Linux that is hybrid: the maker says projects and chats are stored on your computer, while requests to hosted assistants go to their providers.** This review covers version 1.4.2, released on 26 November 2026, and rests on public pages, not on hands-on testing.',
+    leadAnswerBlock: '**Valo is a closed-source desktop workspace for Windows, macOS and Linux that is hybrid: the maker says projects and chats are stored on your computer, while requests to hosted assistants go to their providers.** This review covers version 1.4.2, released on 26 November 2026, and rests on public pages, not on hands-on testing. The download page lists a newer version, 2.0.2, released on 1 December 2026, which this review does not cover.',
     quickAnswerTop: {
       en: {
         question: 'Is Valo a local AI app?',
@@ -124,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Price model: a free plan plus an optional Pro subscription.',
           'Local route: Ollama, a separate free program, according to the privacy policy.',
           'Accounts: hosted assistants need your own plan or API credits.',
-          'Maker: the website footer names Charm Works Ltd, registered in the United Kingdom.',
+          'Maker: Ben. Charm Works Ltd only signs the app builds and does not make or sell Valo, the maker says.',
           'Source code: closed, according to the terms of service.',
         ],
       },
@@ -160,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: '[Valo privacy policy](https://getvalo.dev/privacy)',
           },
         ],
-        note: 'The maker says Mac and Windows builds are signed by CHARM WORKS LTD. The pages checked state no hardware requirements. The privacy policy mentions a setup step for installing Node.js, so first-run setup may need more than the installer.',
+        note: 'The maker says CHARM WORKS LTD only signs the Mac and Windows builds; it does not make or sell Valo. The maker also says you do not need to install Node.js first, because Valo sets it up for you; the privacy policy says setup downloads it from nodejs.org. The pages checked state no hardware requirements.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -172,7 +173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Attribute: 'Version',
-            Valo: '1.4.2 (last update 26 November 2026)',
+            Valo: '2.0.2 (last update 1 December 2026); review based on 1.4.2',
           },
           {
             Attribute: 'Type',
@@ -300,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'From the Maker',
         content: [
-          'Ben, who makes Valo, replied to this review with two corrections: MCP is supported, and local models work through Ollama. Both are applied, and the privacy policy on Valo’s website now covers both. The comment below is the maker’s own words, not PromptQuorum’s independent assessment.',
+          'Ben, who makes Valo, replied to this review with two corrections: MCP is supported, and local models work through Ollama. Both are applied, and the privacy policy on Valo’s website now covers both. On 1 December 2026, Ben sent two more fixes, on who makes Valo and on Node.js; both are applied. The comment below is the maker’s own words, not PromptQuorum’s independent assessment.',
           '"Every AI tool I tried was built for programmers. Valo is for everyone else: one window for Claude, Codex or a local model, passwords encrypted on your computer, and you decide what the AI can touch. Next: making the first five minutes even easier."',
         ],
         note: '— Ben, maker of Valo',
@@ -339,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Valo website](https://getvalo.dev/) — product summary and company footer.',
+          '[Valo website](https://getvalo.dev/) — product summary and build-signing footer.',
           '[Valo download page](https://getvalo.dev/download) — version, release date, installers.',
           '[Valo features](https://getvalo.dev/features) — feature descriptions.',
           '[Valo pricing](https://getvalo.dev/pricing) — free and Pro split, price, trial.',
@@ -365,13 +366,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-de.webp',
     title: 'Valo Rezension: Ein Desktop-Arbeitsbereich für Claude, Codex und lokale KI',
     seoTitle: 'Valo Rezension: Desktop-App für Claude und lokale KI',
-    intro: 'Valo ist eine Desktop-App, die gehostete KI-Assistenten und lokale Modelle in einem Arbeitsbereich bündelt. Diese Rezension trennt, was auf Ihrem Rechner bleibt und was an einen Anbieter geht, und enthält zwei Korrekturen und einen Kommentar des Herstellers.',
+    intro: 'Valo ist eine Desktop-App, die gehostete KI-Assistenten und lokale Modelle in einem Arbeitsbereich bündelt. Diese Rezension trennt, was auf Ihrem Rechner bleibt und was an einen Anbieter geht, und enthält Korrekturen und einen Kommentar des Herstellers.',
     metaDescription: 'Valo Rezension: Desktop-Arbeitsbereich für Claude, Codex und lokale Modelle, mit geschlossenem Code. Hybrid, Gratis und Pro, Herstellerwort. Ungetestet.',
     twitterDescription: 'Valo Rezension: ein Desktop-Arbeitsbereich für gehostete Assistenten und lokale Modelle. Was lokal bleibt, was zum Anbieter geht, was der Hersteller sagt.',
     audience: 'Personen, die mehrere KI-Assistenten für Code oder Projektarbeit nutzen und sie in einer Desktop-App bündeln möchten.',
@@ -390,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo ist ein Desktop-Arbeitsbereich für Windows, macOS und Linux mit geschlossenem Quellcode und arbeitet hybrid: Laut Anbieter liegen Projekte und Chats auf Ihrem Rechner, während Anfragen an gehostete Assistenten an deren Anbieter gehen.** Diese Rezension bezieht sich auf Version 1.4.2, veröffentlicht am 26. November 2026, und stützt sich auf öffentliche Seiten, nicht auf einen eigenen Praxistest.',
+    leadAnswerBlock: '**Valo ist ein Desktop-Arbeitsbereich für Windows, macOS und Linux mit geschlossenem Quellcode und arbeitet hybrid: Laut Anbieter liegen Projekte und Chats auf Ihrem Rechner, während Anfragen an gehostete Assistenten an deren Anbieter gehen.** Diese Rezension bezieht sich auf Version 1.4.2, veröffentlicht am 26. November 2026, und stützt sich auf öffentliche Seiten, nicht auf einen eigenen Praxistest. Die Downloadseite führt mit Version 2.0.2 vom 1. Dezember 2026 eine neuere Version, die diese Rezension nicht behandelt.',
     quickAnswerTop: {
       de: {
         question: 'Ist Valo eine App für lokale KI?',
@@ -476,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preismodell: ein Gratis-Tarif und ein optionales Pro-Abo.',
           'Lokaler Weg: Ollama, laut Datenschutzerklärung ein separates, kostenloses Programm.',
           'Zugänge: Für gehostete Assistenten brauchen Sie einen eigenen Tarif oder API-Guthaben.',
-          'Hersteller: Die Fußzeile der Website nennt Charm Works Ltd, registriert im Vereinigten Königreich.',
+          'Hersteller: Ben. Laut Ben signiert Charm Works Ltd nur die App-Builds und entwickelt oder verkauft Valo nicht.',
           'Quellcode: laut Nutzungsbedingungen nicht offen.',
         ],
       },
@@ -512,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: '[Datenschutzerklärung von Valo](https://getvalo.dev/privacy)',
           },
         ],
-        note: 'Laut Anbieter sind die Mac- und Windows-Builds von CHARM WORKS LTD signiert. Die geprüften Seiten nennen keine Hardwareanforderungen. Die Datenschutzerklärung erwähnt einen Einrichtungsschritt zur Installation von Node.js; für die Ersteinrichtung kann also mehr als das Installationsprogramm nötig sein.',
+        note: 'Laut Hersteller signiert CHARM WORKS LTD nur die Mac- und Windows-Builds und entwickelt oder verkauft Valo nicht. Außerdem müssen Sie laut Hersteller Node.js nicht vorab installieren, weil Valo das für Sie einrichtet; laut Datenschutzerklärung wird es bei der Einrichtung von nodejs.org heruntergeladen. Die geprüften Seiten nennen keine Hardwareanforderungen.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -524,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Merkmal: 'Version',
-            Valo: '1.4.2 (letztes Update 26. November 2026)',
+            Valo: '2.0.2 (letztes Update 1. Dezember 2026); Rezension auf Basis von 1.4.2',
           },
           {
             Merkmal: 'Typ',
@@ -652,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Vom Entwickler',
         content: [
-          'Ben, der Valo entwickelt, hat auf diese Rezension mit zwei Korrekturen geantwortet: MCP wird unterstützt, und lokale Modelle funktionieren über Ollama. Beide sind eingearbeitet, und die Datenschutzerklärung auf der Valo-Website behandelt inzwischen beides. Der folgende Kommentar gibt die Worte des Herstellers wieder, nicht die unabhängige Bewertung von PromptQuorum.',
+          'Ben, der Valo entwickelt, hat auf diese Rezension mit zwei Korrekturen geantwortet: MCP wird unterstützt, und lokale Modelle funktionieren über Ollama. Beide sind eingearbeitet, und die Datenschutzerklärung auf der Valo-Website behandelt inzwischen beides. Am 1. Dezember 2026 schickte Ben zwei weitere Korrekturen, zum Hersteller von Valo und zu Node.js; beide sind eingearbeitet. Der folgende Kommentar gibt die Worte des Herstellers wieder, nicht die unabhängige Bewertung von PromptQuorum.',
           '„Jedes KI-Tool, das ich ausprobiert habe, war für Programmierer gebaut. Valo ist für alle anderen: ein Fenster für Claude, Codex oder ein lokales Modell, Passwörter verschlüsselt auf Ihrem Rechner, und Sie entscheiden, was die KI anfassen darf. Als Nächstes: die ersten fünf Minuten noch einfacher machen.“',
         ],
         note: '— Ben, Entwickler von Valo',
@@ -691,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Valo-Website](https://getvalo.dev/) — Produktübersicht und Firmenangabe in der Fußzeile.',
+          '[Valo-Website](https://getvalo.dev/) — Produktübersicht und Signaturhinweis in der Fußzeile.',
           '[Valo-Download-Seite](https://getvalo.dev/download) — Version, Veröffentlichungsdatum, Installationsdateien.',
           '[Valo-Funktionen](https://getvalo.dev/features) — Funktionsbeschreibungen.',
           '[Valo-Preise](https://getvalo.dev/pricing) — Gratis-/Pro-Aufteilung, Preis, Testphase.',
@@ -717,13 +718,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-fr.webp',
     title: 'Test de Valo : un seul espace de bureau pour Claude, Codex et l’IA locale',
     seoTitle: 'Test de Valo : un bureau pour Claude et l’IA locale',
-    intro: 'Valo est une application de bureau qui réunit des assistants IA hébergés et des modèles locaux. Ce test distingue ce qui reste sur votre ordinateur de ce qui part chez un fournisseur, et reprend deux corrections et un commentaire de son créateur.',
+    intro: 'Valo est une application de bureau qui réunit des assistants IA hébergés et des modèles locaux. Ce test distingue ce qui reste sur votre ordinateur de ce qui part chez un fournisseur, et reprend des corrections et un commentaire de son créateur.',
     metaDescription: 'Test de Valo : un espace de bureau propriétaire pour Claude, Codex et des modèles locaux. Fonctionnement hybride, offres gratuite et Pro. Non testé.',
     twitterDescription: 'Test de Valo : un espace de bureau pour assistants hébergés et modèles locaux. Ce qui reste local, ce qui part chez un fournisseur et ce que dit l’éditeur.',
     audience: 'Les personnes qui utilisent plusieurs assistants IA pour du code ou des projets et les veulent dans une seule application de bureau.',
@@ -742,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo est un espace de travail de bureau propriétaire pour Windows, macOS et Linux, au fonctionnement hybride : selon l’éditeur, projets et conversations sont stockés sur votre ordinateur, tandis que les requêtes aux assistants hébergés partent chez leurs fournisseurs.** Ce test porte sur la version 1.4.2, publiée le 26 novembre 2026, et s’appuie sur des pages publiques, non sur un essai pratique.',
+    leadAnswerBlock: '**Valo est un espace de travail de bureau propriétaire pour Windows, macOS et Linux, au fonctionnement hybride : selon l’éditeur, projets et conversations sont stockés sur votre ordinateur, tandis que les requêtes aux assistants hébergés partent chez leurs fournisseurs.** Ce test porte sur la version 1.4.2, publiée le 26 novembre 2026, et s’appuie sur des pages publiques, non sur un essai pratique. La page de téléchargement propose une version plus récente, la 2.0.2, publiée le 1er décembre 2026, que ce test ne couvre pas.',
     quickAnswerTop: {
       fr: {
         question: 'Valo est-elle une application d’IA locale ?',
@@ -828,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modèle tarifaire : une offre gratuite et un abonnement Pro facultatif.',
           'Voie locale : Ollama, un programme gratuit distinct, selon la politique de confidentialité.',
           'Accès : les assistants hébergés exigent votre propre abonnement ou des crédits API.',
-          'Éditeur : le pied de page du site cite Charm Works Ltd, société immatriculée au Royaume-Uni.',
+          'Éditeur : Ben. Selon lui, Charm Works Ltd signe uniquement les versions de l’application et ne développe ni ne vend Valo.',
           'Code source : fermé, selon les conditions d’utilisation.',
         ],
       },
@@ -864,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Lien: '[Politique de confidentialité de Valo](https://getvalo.dev/privacy)',
           },
         ],
-        note: 'Selon l’éditeur, les versions Mac et Windows sont signées par CHARM WORKS LTD. Les pages consultées n’indiquent aucune configuration matérielle requise. La politique de confidentialité mentionne une étape d’installation de Node.js : la première configuration peut donc demander plus que le seul installateur.',
+        note: 'Selon le créateur, CHARM WORKS LTD signe uniquement les versions Mac et Windows ; la société ne développe ni ne vend Valo. Toujours selon lui, il n’est pas nécessaire d’installer Node.js au préalable, car Valo le met en place pour vous ; la politique de confidentialité indique que la configuration le télécharge depuis nodejs.org. Les pages consultées n’indiquent aucune configuration matérielle requise.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -876,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Critère: 'Version',
-            Valo: '1.4.2 (dernière mise à jour : 26 novembre 2026)',
+            Valo: '2.0.2 (dernière mise à jour : 1er décembre 2026) ; test basé sur la 1.4.2',
           },
           {
             Critère: 'Type',
@@ -1004,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Le mot du développeur',
         content: [
-          'Ben, qui développe Valo, a répondu à ce test avec deux corrections : MCP est pris en charge et les modèles locaux fonctionnent via Ollama. Elles sont intégrées, et la politique de confidentialité du site de Valo couvre désormais les deux points. Le commentaire ci-dessous reprend les propos du créateur, et non l’évaluation indépendante de PromptQuorum.',
+          'Ben, qui développe Valo, a répondu à ce test avec deux corrections : MCP est pris en charge et les modèles locaux fonctionnent via Ollama. Elles sont intégrées, et la politique de confidentialité du site de Valo couvre désormais les deux points. Le 1er décembre 2026, Ben a envoyé deux autres corrections, sur l’éditeur de Valo et sur Node.js ; elles sont intégrées. Le commentaire ci-dessous reprend les propos du créateur, et non l’évaluation indépendante de PromptQuorum.',
           '« Tous les outils d’IA que j’ai essayés étaient conçus pour les programmeurs. Valo est pour tous les autres : une seule fenêtre pour Claude, Codex ou un modèle local, des mots de passe chiffrés sur votre ordinateur, et c’est vous qui décidez de ce que l’IA peut toucher. Prochaine étape : rendre les cinq premières minutes encore plus simples. »',
         ],
         note: '— Ben, créateur de Valo',
@@ -1043,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site de Valo](https://getvalo.dev/) — présentation du produit et mention de la société en pied de page.',
+          '[Site de Valo](https://getvalo.dev/) — présentation du produit et mention de signature en pied de page.',
           '[Page de téléchargement](https://getvalo.dev/download) — version, date de publication, installateurs.',
           '[Fonctions de Valo](https://getvalo.dev/features) — description des fonctions.',
           '[Tarifs de Valo](https://getvalo.dev/pricing) — répartition gratuit/Pro, prix, essai.',
@@ -1069,13 +1070,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-es.webp',
     title: 'Reseña de Valo: un solo espacio de escritorio para Claude, Codex e IA local',
     seoTitle: 'Reseña de Valo: escritorio para Claude e IA local',
-    intro: 'Valo es una app de escritorio que reúne asistentes de IA alojados y modelos locales en un solo espacio de trabajo. Esta reseña separa lo que se queda en tu equipo de lo que llega a un proveedor e incluye dos correcciones y un comentario de su creador.',
+    intro: 'Valo es una app de escritorio que reúne asistentes de IA alojados y modelos locales en un solo espacio de trabajo. Esta reseña separa lo que se queda en tu equipo de lo que llega a un proveedor e incluye correcciones y un comentario de su creador.',
     metaDescription: 'Reseña de Valo: espacio de escritorio de código cerrado para Claude, Codex y modelos locales. Funciona en híbrido, con planes gratis y Pro. Sin probar.',
     twitterDescription: 'Reseña de Valo: un espacio de escritorio para asistentes alojados y modelos locales. Qué se queda en local, qué va al proveedor y qué dice el creador.',
     audience: 'Quienes usan varios asistentes de IA para programar o llevar proyectos y los quieren en una sola app de escritorio.',
@@ -1094,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo es un espacio de trabajo de escritorio de código cerrado para Windows, macOS y Linux que funciona en modo híbrido: según el creador, los proyectos y chats se guardan en tu equipo, mientras que las peticiones a asistentes alojados van a sus proveedores.** Esta reseña trata la versión 1.4.2, publicada el 26 de noviembre de 2026, y se basa en páginas públicas, no en pruebas propias.',
+    leadAnswerBlock: '**Valo es un espacio de trabajo de escritorio de código cerrado para Windows, macOS y Linux que funciona en modo híbrido: según el creador, los proyectos y chats se guardan en tu equipo, mientras que las peticiones a asistentes alojados van a sus proveedores.** Esta reseña trata la versión 1.4.2, publicada el 26 de noviembre de 2026, y se basa en páginas públicas, no en pruebas propias. La página de descarga ofrece una versión más reciente, la 2.0.2, publicada el 1 de diciembre de 2026, que esta reseña no cubre.',
     quickAnswerTop: {
       es: {
         question: '¿Es Valo una app de IA local?',
@@ -1180,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelo de precio: un plan gratis y una suscripción Pro opcional.',
           'Vía local: Ollama, un programa gratuito aparte, según la política de privacidad.',
           'Cuentas: los asistentes alojados requieren tu propio plan o créditos de API.',
-          'Creador: el pie de la web nombra a Charm Works Ltd, registrada en el Reino Unido.',
+          'Creador: Ben. Según Ben, Charm Works Ltd solo firma las versiones de la app y no desarrolla ni vende Valo.',
           'Código fuente: cerrado, según los términos del servicio.',
         ],
       },
@@ -1216,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Enlace: '[Política de privacidad de Valo](https://getvalo.dev/privacy)',
           },
         ],
-        note: 'Según el creador, las versiones para Mac y Windows están firmadas por CHARM WORKS LTD. Las páginas revisadas no indican requisitos de hardware. La política de privacidad menciona un paso para instalar Node.js, así que la primera configuración puede requerir algo más que el instalador.',
+        note: 'Según el creador, CHARM WORKS LTD solo firma las versiones para Mac y Windows; no desarrolla ni vende Valo. También según el creador, no hace falta instalar Node.js antes, porque Valo lo configura por ti; la política de privacidad dice que la configuración lo descarga de nodejs.org. Las páginas revisadas no indican requisitos de hardware.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1228,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Característica: 'Versión',
-            Valo: '1.4.2 (última actualización: 26 de noviembre de 2026)',
+            Valo: '2.0.2 (última actualización: 1 de diciembre de 2026); reseña basada en la 1.4.2',
           },
           {
             Característica: 'Tipo',
@@ -1356,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'La palabra del desarrollador',
         content: [
-          'Ben, quien desarrolla Valo, respondió a esta reseña con dos correcciones: MCP es compatible y los modelos locales funcionan con Ollama. Ambas están aplicadas, y la política de privacidad de la web de Valo ya cubre los dos puntos. El comentario siguiente son palabras del propio creador, no la valoración independiente de PromptQuorum.',
+          'Ben, quien desarrolla Valo, respondió a esta reseña con dos correcciones: MCP es compatible y los modelos locales funcionan con Ollama. Ambas están aplicadas, y la política de privacidad de la web de Valo ya cubre los dos puntos. El 1 de diciembre de 2026, Ben envió otras dos correcciones, sobre quién desarrolla Valo y sobre Node.js; ambas están aplicadas. El comentario siguiente son palabras del propio creador, no la valoración independiente de PromptQuorum.',
           '«Todas las herramientas de IA que probé estaban hechas para programadores. Valo es para todos los demás: una sola ventana para Claude, Codex o un modelo local, contraseñas cifradas en tu equipo, y tú decides qué puede tocar la IA. Lo siguiente: hacer aún más fáciles los primeros cinco minutos».',
         ],
         note: '— Ben, creador de Valo',
@@ -1395,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Web de Valo](https://getvalo.dev/) — resumen del producto y dato de la empresa en el pie.',
+          '[Web de Valo](https://getvalo.dev/) — resumen del producto y nota de firma en el pie.',
           '[Página de descarga](https://getvalo.dev/download) — versión, fecha de publicación, instaladores.',
           '[Funciones de Valo](https://getvalo.dev/features) — descripción de las funciones.',
           '[Precios de Valo](https://getvalo.dev/pricing) — reparto gratis/Pro, precio, prueba.',
@@ -1421,13 +1422,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-pt.webp',
     title: 'Análise do Valo: um só ambiente de desktop para Claude, Codex e IA local',
     seoTitle: 'Análise do Valo: app desktop para Claude e IA local',
-    intro: 'O Valo é um aplicativo de desktop que reúne assistentes de IA hospedados e modelos locais em um só ambiente. Esta análise separa o que fica no seu computador do que vai para um provedor e inclui duas correções e um comentário do criador.',
+    intro: 'O Valo é um aplicativo de desktop que reúne assistentes de IA hospedados e modelos locais em um só ambiente. Esta análise separa o que fica no seu computador do que vai para um provedor e inclui correções e um comentário do criador.',
     metaDescription: 'Análise do Valo: ambiente de desktop de código fechado para Claude, Codex e modelos locais. Funciona em modo híbrido, com grátis e Pro. Sem teste.',
     twitterDescription: 'Análise do Valo: um ambiente de desktop para assistentes hospedados e modelos locais. O que fica local, o que vai ao provedor e o que diz o fabricante.',
     audience: 'Quem usa vários assistentes de IA para código ou projetos e quer todos em um só aplicativo de desktop.',
@@ -1446,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**O Valo é um ambiente de trabalho para desktop, de código fechado, para Windows, macOS e Linux, e funciona em modo híbrido: segundo o fabricante, projetos e chats ficam no seu computador, enquanto os pedidos a assistentes hospedados vão para os provedores deles.** Esta análise trata da versão 1.4.2, lançada em 26 de novembro de 2026, e se baseia em páginas públicas, não em testes práticos.',
+    leadAnswerBlock: '**O Valo é um ambiente de trabalho para desktop, de código fechado, para Windows, macOS e Linux, e funciona em modo híbrido: segundo o fabricante, projetos e chats ficam no seu computador, enquanto os pedidos a assistentes hospedados vão para os provedores deles.** Esta análise trata da versão 1.4.2, lançada em 26 de novembro de 2026, e se baseia em páginas públicas, não em testes práticos. A página de download traz uma versão mais nova, a 2.0.2, lançada em 1º de dezembro de 2026, que esta análise não cobre.',
     quickAnswerTop: {
       pt: {
         question: 'O Valo é um aplicativo de IA local?',
@@ -1532,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelo de preço: um plano grátis e uma assinatura Pro opcional.',
           'Caminho local: o Ollama, um programa gratuito separado, segundo a política de privacidade.',
           'Contas: assistentes hospedados exigem seu próprio plano ou créditos de API.',
-          'Fabricante: o rodapé do site cita a Charm Works Ltd, registrada no Reino Unido.',
+          'Fabricante: Ben. Segundo ele, a Charm Works Ltd apenas assina as versões do aplicativo e não desenvolve nem vende o Valo.',
           'Código-fonte: fechado, segundo os termos de serviço.',
         ],
       },
@@ -1568,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: '[Política de privacidade do Valo](https://getvalo.dev/privacy)',
           },
         ],
-        note: 'Segundo o fabricante, as versões para Mac e Windows são assinadas pela CHARM WORKS LTD. As páginas consultadas não informam requisitos de hardware. A política de privacidade menciona uma etapa de instalação do Node.js, então a primeira configuração pode exigir mais do que o instalador.',
+        note: 'Segundo o fabricante, a CHARM WORKS LTD apenas assina as versões para Mac e Windows; ela não desenvolve nem vende o Valo. Ainda segundo o fabricante, não é preciso instalar o Node.js antes, porque o Valo o configura para você; a política de privacidade diz que a configuração o baixa de nodejs.org. As páginas consultadas não informam requisitos de hardware.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1580,7 +1581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Atributo: 'Versão',
-            Valo: '1.4.2 (última atualização: 26 de novembro de 2026)',
+            Valo: '2.0.2 (última atualização: 1º de dezembro de 2026); análise baseada na 1.4.2',
           },
           {
             Atributo: 'Tipo',
@@ -1708,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'A palavra do desenvolvedor',
         content: [
-          'Ben, que desenvolve o Valo, respondeu a esta análise com duas correções: há suporte a MCP, e os modelos locais funcionam pelo Ollama. Ambas foram aplicadas, e a política de privacidade no site do Valo agora trata das duas. O comentário abaixo são palavras do próprio criador, não a avaliação independente do PromptQuorum.',
+          'Ben, que desenvolve o Valo, respondeu a esta análise com duas correções: há suporte a MCP, e os modelos locais funcionam pelo Ollama. Ambas foram aplicadas, e a política de privacidade no site do Valo agora trata das duas. Em 1º de dezembro de 2026, Ben enviou mais duas correções, sobre quem desenvolve o Valo e sobre o Node.js; ambas foram aplicadas. O comentário abaixo são palavras do próprio criador, não a avaliação independente do PromptQuorum.',
           '“Toda ferramenta de IA que testei foi feita para programadores. O Valo é para todo o resto: uma única janela para o Claude, o Codex ou um modelo local, senhas criptografadas no seu computador, e você decide no que a IA pode mexer. Próximo passo: deixar os primeiros cinco minutos ainda mais fáceis.”',
         ],
         note: '— Ben, criador do Valo',
@@ -1747,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Valo](https://getvalo.dev/) — resumo do produto e dado da empresa no rodapé.',
+          '[Site do Valo](https://getvalo.dev/) — resumo do produto e aviso de assinatura no rodapé.',
           '[Página de download](https://getvalo.dev/download) — versão, data de lançamento, instaladores.',
           '[Recursos do Valo](https://getvalo.dev/features) — descrição dos recursos.',
           '[Preços do Valo](https://getvalo.dev/pricing) — divisão grátis/Pro, preço, teste.',
@@ -1773,13 +1774,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-ja.webp',
     title: 'Valoレビュー：Claude・Codex・ローカルAIを一つにまとめるデスクトップ作業環境',
     seoTitle: 'Valoレビュー：ClaudeとローカルAIのデスクトップ環境',
-    intro: 'Valoは、ホスト型のAIアシスタントとローカルモデルを一つの作業環境にまとめるデスクトップアプリです。このレビューでは、パソコンに残るものとプロバイダーに送られるものを分けて整理し、開発者からの2点の訂正とコメントも掲載します。',
+    intro: 'Valoは、ホスト型のAIアシスタントとローカルモデルを一つの作業環境にまとめるデスクトップアプリです。このレビューでは、パソコンに残るものとプロバイダーに送られるものを分けて整理し、開発者からの訂正とコメントも掲載します。',
     metaDescription: 'ValoはClaude・Codex・ローカルモデルをまとめる非公開ソースのデスクトップアプリです。ハイブリッド構成、無料版とPro版、開発者のコメントを紹介。実機テストは未実施。',
     twitterDescription: 'Valoレビュー：ホスト型アシスタントとローカルモデルをまとめるデスクトップ環境。何がローカルに残り、何が送られ、開発者が何と述べているかを整理します。',
     audience: 'コードやプロジェクト作業で複数のAIアシスタントを使い、一つのデスクトップアプリにまとめたい人。',
@@ -1798,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**ValoはWindows・macOS・Linux向けの非公開ソースのデスクトップ作業環境で、構成はハイブリッドです。開発元によるとプロジェクトとチャットはパソコンに保存され、ホスト型アシスタントへのリクエストは各プロバイダーに送られます。** このレビューは2026年11月26日公開のバージョン1.4.2が対象で、公開ページに基づくものです。実機テストは行っていません。',
+    leadAnswerBlock: '**ValoはWindows・macOS・Linux向けの非公開ソースのデスクトップ作業環境で、構成はハイブリッドです。開発元によるとプロジェクトとチャットはパソコンに保存され、ホスト型アシスタントへのリクエストは各プロバイダーに送られます。** このレビューは2026年11月26日公開のバージョン1.4.2が対象で、公開ページに基づくものです。実機テストは行っていません。ダウンロードページには2026年12月1日公開の新しいバージョン2.0.2が掲載されていますが、このレビューの対象外です。',
     quickAnswerTop: {
       ja: {
         question: 'ValoはローカルAIアプリですか？',
@@ -1884,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '料金体系：無料プランと任意のProサブスクリプション。',
           'ローカル利用：プライバシーポリシーによると、別の無料プログラムであるOllamaを使います。',
           'アカウント：ホスト型アシスタントには自分の契約かAPIクレジットが必要です。',
-          '開発元：サイトのフッターは英国で登記されたCharm Works Ltdを記載しています。',
+          '開発者：Ben氏。同氏によると、Charm Works Ltdはアプリのビルドに署名するだけで、Valoの開発や販売はしていません。',
           'ソースコード：利用規約によると非公開です。',
         ],
       },
@@ -1920,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'リンク': '[Valoのプライバシーポリシー](https://getvalo.dev/privacy)',
           },
         ],
-        note: '開発元によると、Mac版とWindows版はCHARM WORKS LTDの署名付きです。確認したページにハードウェア要件の記載はありません。プライバシーポリシーはNode.jsをインストールするセットアップ手順に触れているため、初回設定にはインストーラー以外の作業が必要になる可能性があります。',
+        note: '開発者によると、CHARM WORKS LTDはMac版とWindows版に署名するだけで、Valoの開発や販売はしていません。また開発者によると、Node.jsを事前にインストールする必要はなく、Valoがセットアップします。プライバシーポリシーには、セットアップ時にnodejs.orgからダウンロードすると記載されています。確認したページにハードウェア要件の記載はありません。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1932,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '項目': 'バージョン',
-            Valo: '1.4.2（最終更新：2026年11月26日）',
+            Valo: '2.0.2（最終更新：2026年12月1日）、レビューは1.4.2が対象',
           },
           {
             '項目': '種類',
@@ -2060,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '開発者より',
         content: [
-          'Valoの開発者Ben氏は、このレビューに2点の訂正を寄せました。MCPに対応していること、ローカルモデルがOllama経由で動くことです。どちらも反映済みで、Valoサイトのプライバシーポリシーも現在は両方を扱っています。以下のコメントは開発者自身の言葉（英語からの翻訳）であり、PromptQuorumの独立した評価ではありません。',
+          'Valoの開発者Ben氏は、このレビューに2点の訂正を寄せました。MCPに対応していること、ローカルモデルがOllama経由で動くことです。どちらも反映済みで、Valoサイトのプライバシーポリシーも現在は両方を扱っています。2026年12月1日には、Valoの開発者表記とNode.jsについてさらに2点の訂正が寄せられ、どちらも反映しました。以下のコメントは開発者自身の言葉（英語からの翻訳）であり、PromptQuorumの独立した評価ではありません。',
           '「私が試したAIツールはどれもプログラマー向けに作られていました。Valoはそれ以外のすべての人のためのものです。Claude、Codex、ローカルモデルを一つの画面で使え、パスワードは端末内で暗号化され、AIが何に触れてよいかはあなたが決めます。次の目標は、最初の5分間をさらに簡単にすることです。」',
         ],
         note: '— Valo開発者 Ben',
@@ -2099,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Valo公式サイト](https://getvalo.dev/) — 製品概要とフッターの会社表記。',
+          '[Valo公式サイト](https://getvalo.dev/) — 製品概要とフッターの署名表記。',
           '[ダウンロードページ](https://getvalo.dev/download) — バージョン、公開日、インストーラー。',
           '[機能ページ](https://getvalo.dev/features) — 機能の説明。',
           '[料金ページ](https://getvalo.dev/pricing) — 無料とProの区分、料金、試用。',
@@ -2125,13 +2126,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-zh.webp',
     title: 'Valo评测：把Claude、Codex和本地AI放进同一个桌面工作台',
     seoTitle: 'Valo评测：整合Claude与本地AI的桌面工作台应用',
-    intro: 'Valo是一款桌面应用，把云端AI助手和本地模型放进同一个工作台。本评测分清哪些内容留在你的电脑上、哪些会发给服务商，并收录开发者的两处更正和一段评论。',
+    intro: 'Valo是一款桌面应用，把云端AI助手和本地模型放进同一个工作台。本评测分清哪些内容留在你的电脑上、哪些会发给服务商，并收录开发者的更正和一段评论。',
     metaDescription: 'Valo评测：闭源桌面工作台，整合Claude、Codex与本地模型。采用混合模式，提供免费版和Pro版。本文说明数据去向、价格并附开发者评论，未做实机测试。',
     twitterDescription: 'Valo评测：整合云端助手与本地模型的桌面工作台。哪些留在本地、哪些发给服务商、开发者怎么说。',
     audience: '在编程或项目工作中使用多个AI助手、希望集中到一个桌面应用里的用户。',
@@ -2150,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo是一款面向Windows、macOS和Linux的闭源桌面工作台，采用混合模式：开发者称项目和聊天保存在你的电脑上，而发给云端助手的请求会传到各自的服务商。** 本评测针对2026年11月26日发布的1.4.2版本，依据公开网页撰写，未做实机测试。',
+    leadAnswerBlock: '**Valo是一款面向Windows、macOS和Linux的闭源桌面工作台，采用混合模式：开发者称项目和聊天保存在你的电脑上，而发给云端助手的请求会传到各自的服务商。** 本评测针对2026年11月26日发布的1.4.2版本，依据公开网页撰写，未做实机测试。下载页面已列出2026年12月1日发布的新版本2.0.2，本评测未涵盖该版本。',
     quickAnswerTop: {
       zh: {
         question: 'Valo算本地AI应用吗？',
@@ -2236,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '收费方式：有免费方案，另有可选的Pro订阅。',
           '本地途径：据隐私政策，使用独立的免费程序Ollama。',
           '账户要求：使用云端助手需要你自己的订阅或API额度。',
-          '开发者：网站页脚标明在英国注册的Charm Works Ltd。',
+          '开发者：Ben。据其说明，Charm Works Ltd只为应用安装包签名，并不开发或销售Valo。',
           '源代码：服务条款称不开源。',
         ],
       },
@@ -2272,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '链接': '[Valo隐私政策](https://getvalo.dev/privacy)',
           },
         ],
-        note: '开发者称Mac和Windows版本由CHARM WORKS LTD签名。所查页面未说明硬件要求。隐私政策提到安装Node.js的设置步骤，因此首次配置可能不只是运行安装包。',
+        note: '开发者称CHARM WORKS LTD只为Mac和Windows版本签名，并不开发或销售Valo。开发者还称无需事先安装Node.js，Valo会为你完成配置；隐私政策称设置过程会从nodejs.org下载它。所查页面未说明硬件要求。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2284,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '项目': '版本',
-            Valo: '1.4.2（最近更新：2026年11月26日）',
+            Valo: '2.0.2（最近更新：2026年12月1日）；评测基于1.4.2',
           },
           {
             '项目': '类型',
@@ -2412,7 +2413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '来自开发者',
         content: [
-          'Valo的开发者Ben就本评测提出两处更正：支持MCP，本地模型通过Ollama运行。两处均已采纳，Valo网站上的隐私政策目前也涵盖了这两点。以下评论是开发者本人的话（译自英文），并非PromptQuorum的独立评价。',
+          'Valo的开发者Ben就本评测提出两处更正：支持MCP，本地模型通过Ollama运行。两处均已采纳，Valo网站上的隐私政策目前也涵盖了这两点。2026年12月1日，Ben又就Valo的开发者归属和Node.js提出两处更正，均已采纳。以下评论是开发者本人的话（译自英文），并非PromptQuorum的独立评价。',
           '“我试过的每一款AI工具都是为程序员打造的。Valo面向其他所有人：Claude、Codex或本地模型集中在一个窗口里，密码在你的电脑上加密保存，AI能碰什么由你决定。下一步：让最初的五分钟更轻松。”',
         ],
         note: '— Valo开发者 Ben',
@@ -2451,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Valo官网](https://getvalo.dev/) — 产品概述和页脚公司信息。',
+          '[Valo官网](https://getvalo.dev/) — 产品概述和页脚签名信息。',
           '[下载页](https://getvalo.dev/download) — 版本、发布日期、安装包。',
           '[功能页](https://getvalo.dev/features) — 功能说明。',
           '[价格页](https://getvalo.dev/pricing) — 免费版与Pro划分、价格、试用。',
@@ -2477,13 +2478,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-ar.webp',
     title: 'مراجعة Valo: مساحة عمل مكتبية واحدة لـ Claude وCodex والذكاء الاصطناعي المحلي',
     seoTitle: 'مراجعة Valo: مساحة عمل لـ Claude والنماذج المحلية',
-    intro: 'Valo تطبيق مكتبي يجمع المساعدين المستضافين والنماذج المحلية في مساحة عمل واحدة. تفصل هذه المراجعة بين ما يبقى على حاسوبك وما يصل إلى مزوّد خارجي، وتتضمن تصحيحين وتعليقًا من مطوّره.',
+    intro: 'Valo تطبيق مكتبي يجمع المساعدين المستضافين والنماذج المحلية في مساحة عمل واحدة. تفصل هذه المراجعة بين ما يبقى على حاسوبك وما يصل إلى مزوّد خارجي، وتتضمن تصحيحات وتعليقًا من مطوّره.',
     metaDescription: 'مراجعة Valo: مساحة عمل مكتبية مغلقة المصدر لـ Claude وCodex والنماذج المحلية. عمل هجين وخطتان مجانية وPro وتعليق المطوّر. لم نختبر التطبيق عمليًا.',
     twitterDescription: 'مراجعة Valo: مساحة عمل مكتبية للمساعدين المستضافين والنماذج المحلية. ما يبقى محليًا وما يُرسل إلى المزوّد وما يقوله المطوّر.',
     audience: 'من يستخدمون عدة مساعدين بالذكاء الاصطناعي للبرمجة أو المشاريع ويريدون جمعهم في تطبيق مكتبي واحد.',
@@ -2502,7 +2503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo مساحة عمل مكتبية مغلقة المصدر لأنظمة Windows وmacOS وLinux تعمل بنمط هجين: يقول المطوّر إن المشاريع والمحادثات تُحفظ على حاسوبك، بينما تذهب الطلبات الموجّهة إلى المساعدين المستضافين إلى مزوّديهم.** تتناول هذه المراجعة الإصدار 1.4.2 الصادر في 26 نوفمبر 2026، وتستند إلى صفحات منشورة لا إلى اختبار عملي.',
+    leadAnswerBlock: '**Valo مساحة عمل مكتبية مغلقة المصدر لأنظمة Windows وmacOS وLinux تعمل بنمط هجين: يقول المطوّر إن المشاريع والمحادثات تُحفظ على حاسوبك، بينما تذهب الطلبات الموجّهة إلى المساعدين المستضافين إلى مزوّديهم.** تتناول هذه المراجعة الإصدار 1.4.2 الصادر في 26 نوفمبر 2026، وتستند إلى صفحات منشورة لا إلى اختبار عملي. تعرض صفحة التنزيل إصدارًا أحدث هو 2.0.2 صدر في 1 ديسمبر 2026، ولا تشمله هذه المراجعة.',
     quickAnswerTop: {
       ar: {
         question: 'هل Valo تطبيق ذكاء اصطناعي محلي؟',
@@ -2588,7 +2589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'نموذج التسعير: خطة مجانية واشتراك Pro اختياري.',
           'المسار المحلي: Ollama، وهو برنامج مجاني منفصل وفق سياسة الخصوصية.',
           'الحسابات: يحتاج المساعدون المستضافون إلى خطتك الخاصة أو رصيد API.',
-          'المطوّر: يذكر تذييل الموقع شركة Charm Works Ltd المسجّلة في المملكة المتحدة.',
+          'المطوّر: Ben. ويقول إن Charm Works Ltd توقّع نسخ التطبيق فقط، ولا تطوّر Valo ولا تبيعه.',
           'الشيفرة المصدرية: مغلقة وفق شروط الخدمة.',
         ],
       },
@@ -2624,7 +2625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الرابط': '[سياسة خصوصية Valo](https://getvalo.dev/privacy)',
           },
         ],
-        note: 'يقول المطوّر إن نسختي Mac وWindows موقّعتان من CHARM WORKS LTD. لا تذكر الصفحات التي راجعناها متطلبات للعتاد. تشير سياسة الخصوصية إلى خطوة إعداد لتثبيت Node.js، فقد يتطلب الإعداد الأول أكثر من ملف التثبيت.',
+        note: 'يقول المطوّر إن CHARM WORKS LTD توقّع نسختي Mac وWindows فقط، ولا تطوّر Valo ولا تبيعه. ويقول أيضًا إنك لا تحتاج إلى تثبيت Node.js مسبقًا لأن Valo يتولى إعداده؛ وتذكر سياسة الخصوصية أن الإعداد ينزّله من nodejs.org. لا تذكر الصفحات التي راجعناها متطلبات للعتاد.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2636,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'الخاصية': 'الإصدار',
-            Valo: '1.4.2 (آخر تحديث: 26 نوفمبر 2026)',
+            Valo: '2.0.2 (آخر تحديث: 1 ديسمبر 2026)؛ المراجعة تستند إلى 1.4.2',
           },
           {
             'الخاصية': 'النوع',
@@ -2764,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'من مطوّر التطبيق',
         content: [
-          'ردّ Ben، مطوّر Valo، على هذه المراجعة بتصحيحين: بروتوكول MCP مدعوم، والنماذج المحلية تعمل عبر Ollama. وقد طُبّق التصحيحان، وباتت سياسة الخصوصية في موقع Valo تغطي الأمرين. التعليق التالي هو كلام المطوّر نفسه (مترجم عن الإنجليزية)، وليس تقييم PromptQuorum المستقل.',
+          'ردّ Ben، مطوّر Valo، على هذه المراجعة بتصحيحين: بروتوكول MCP مدعوم، والنماذج المحلية تعمل عبر Ollama. وقد طُبّق التصحيحان، وباتت سياسة الخصوصية في موقع Valo تغطي الأمرين. وفي 1 ديسمبر 2026 أرسل Ben تصحيحين آخرين بشأن مطوّر Valo وNode.js، وقد طُبّق كلاهما. التعليق التالي هو كلام المطوّر نفسه (مترجم عن الإنجليزية)، وليس تقييم PromptQuorum المستقل.',
           '«كل أداة ذكاء اصطناعي جرّبتها كانت مصممة للمبرمجين. أما Valo فهو لكل من سواهم: نافذة واحدة لـ Claude أو Codex أو نموذج محلي، وكلمات مرور مشفّرة على حاسوبك، وأنت من يقرر ما يمكن للذكاء الاصطناعي أن يمسّه. الخطوة التالية: جعل الدقائق الخمس الأولى أسهل.»',
         ],
         note: '— Ben، مطوّر Valo',
@@ -2803,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Valo](https://getvalo.dev/) — ملخص المنتج وبيان الشركة في التذييل.',
+          '[موقع Valo](https://getvalo.dev/) — ملخص المنتج وبيان التوقيع في التذييل.',
           '[صفحة التنزيل](https://getvalo.dev/download) — الإصدار وتاريخه وملفات التثبيت.',
           '[صفحة الميزات](https://getvalo.dev/features) — وصف الميزات.',
           '[صفحة الأسعار](https://getvalo.dev/pricing) — توزيع المجاني وPro والسعر والتجربة.',
@@ -2829,13 +2830,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-28',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-01',
     next_refresh_due: '2027-05-28',
     theme: 'Overview & Reference',
     heroImage: '/images/valo-review-hero-ko.webp',
     title: 'Valo 리뷰: Claude, Codex, 로컬 AI를 한곳에 모은 데스크톱 작업 공간',
     seoTitle: 'Valo 리뷰: Claude와 로컬 AI 데스크톱 작업 공간',
-    intro: 'Valo는 호스팅 AI 어시스턴트와 로컬 모델을 하나의 작업 공간에 모은 데스크톱 앱입니다. 이 리뷰는 컴퓨터에 남는 것과 제공업체로 전송되는 것을 구분하며, 개발자가 보낸 정정 두 가지와 코멘트도 싣습니다.',
+    intro: 'Valo는 호스팅 AI 어시스턴트와 로컬 모델을 하나의 작업 공간에 모은 데스크톱 앱입니다. 이 리뷰는 컴퓨터에 남는 것과 제공업체로 전송되는 것을 구분하며, 개발자가 보낸 정정 사항과 코멘트도 싣습니다.',
     metaDescription: 'Valo 리뷰: Claude, Codex, 로컬 모델을 묶는 비공개 소스 데스크톱 작업 공간입니다. 하이브리드 구조, 무료와 Pro, 개발자 코멘트를 정리했습니다. 직접 테스트하지 않았습니다.',
     twitterDescription: 'Valo 리뷰: 호스팅 어시스턴트와 로컬 모델용 데스크톱 작업 공간. 로컬에 남는 것, 전송되는 것, 개발자의 설명을 정리합니다.',
     audience: '코드나 프로젝트 작업에 여러 AI 어시스턴트를 쓰며 하나의 데스크톱 앱으로 모으려는 사용자.',
@@ -2854,7 +2855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Mac',
     ],
-    leadAnswerBlock: '**Valo는 Windows, macOS, Linux용 비공개 소스 데스크톱 작업 공간이며 하이브리드 방식입니다. 개발사에 따르면 프로젝트와 채팅은 컴퓨터에 저장되고, 호스팅 어시스턴트로 보내는 요청은 각 제공업체로 전송됩니다.** 이 리뷰는 2026년 11월 26일 출시된 버전 1.4.2를 다루며, 직접 테스트가 아닌 공개 페이지를 바탕으로 합니다.',
+    leadAnswerBlock: '**Valo는 Windows, macOS, Linux용 비공개 소스 데스크톱 작업 공간이며 하이브리드 방식입니다. 개발사에 따르면 프로젝트와 채팅은 컴퓨터에 저장되고, 호스팅 어시스턴트로 보내는 요청은 각 제공업체로 전송됩니다.** 이 리뷰는 2026년 11월 26일 출시된 버전 1.4.2를 다루며, 직접 테스트가 아닌 공개 페이지를 바탕으로 합니다. 다운로드 페이지에는 2026년 12월 1일 출시된 새 버전 2.0.2가 올라와 있으며, 이 리뷰는 이 버전을 다루지 않습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Valo는 로컬 AI 앱입니까?',
@@ -2940,7 +2941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '요금 방식: 무료 플랜과 선택형 Pro 구독.',
           '로컬 경로: 개인정보처리방침에 따르면 별도의 무료 프로그램인 Ollama를 사용합니다.',
           '계정: 호스팅 어시스턴트는 본인의 요금제나 API 크레딧이 필요합니다.',
-          '개발사: 웹사이트 하단에는 영국에 등록된 Charm Works Ltd가 표기되어 있습니다.',
+          '개발사: Ben. 그의 설명에 따르면 Charm Works Ltd는 앱 빌드에 서명만 하며 Valo를 개발하거나 판매하지 않습니다.',
           '소스 코드: 이용약관에 따르면 비공개입니다.',
         ],
       },
@@ -2976,7 +2977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '링크': '[Valo 개인정보처리방침](https://getvalo.dev/privacy)',
           },
         ],
-        note: '개발사에 따르면 Mac과 Windows 빌드는 CHARM WORKS LTD가 서명했습니다. 확인한 페이지에는 하드웨어 요구 사항이 없습니다. 개인정보처리방침에 Node.js를 설치하는 설정 단계가 언급되므로, 첫 설정에는 설치 파일 외의 작업이 필요할 수 있습니다.',
+        note: '개발자에 따르면 CHARM WORKS LTD는 Mac과 Windows 빌드에 서명만 하며 Valo를 개발하거나 판매하지 않습니다. 또한 Node.js를 미리 설치할 필요가 없고 Valo가 대신 설정해 준다고 합니다. 개인정보처리방침에는 설정 과정에서 nodejs.org에서 내려받는다고 나와 있습니다. 확인한 페이지에는 하드웨어 요구 사항이 없습니다.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2988,7 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '항목': '버전',
-            Valo: '1.4.2 (마지막 업데이트: 2026년 11월 26일)',
+            Valo: '2.0.2 (마지막 업데이트: 2026년 12월 1일), 리뷰 기준은 1.4.2',
           },
           {
             '항목': '유형',
@@ -3116,7 +3117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '개발자의 말',
         content: [
-          'Valo를 만든 Ben은 이 리뷰에 두 가지 정정을 보냈습니다. MCP를 지원하며, 로컬 모델은 Ollama를 통해 작동한다는 내용입니다. 두 가지 모두 반영했고, Valo 웹사이트의 개인정보처리방침도 현재 두 항목을 다룹니다. 아래 코멘트는 개발자 본인의 말(영어에서 번역)이며, PromptQuorum의 독립적인 평가가 아닙니다.',
+          'Valo를 만든 Ben은 이 리뷰에 두 가지 정정을 보냈습니다. MCP를 지원하며, 로컬 모델은 Ollama를 통해 작동한다는 내용입니다. 두 가지 모두 반영했고, Valo 웹사이트의 개인정보처리방침도 현재 두 항목을 다룹니다. 2026년 12월 1일 Ben은 Valo의 개발 주체와 Node.js에 관한 정정 두 가지를 추가로 보냈으며, 모두 반영했습니다. 아래 코멘트는 개발자 본인의 말(영어에서 번역)이며, PromptQuorum의 독립적인 평가가 아닙니다.',
           '"제가 써 본 AI 도구는 모두 프로그래머를 위해 만들어져 있었습니다. Valo는 그 밖의 모든 사람을 위한 것입니다. Claude, Codex, 로컬 모델을 한 창에서 쓰고, 비밀번호는 컴퓨터에 암호화해 보관하며, AI가 무엇을 건드릴 수 있는지는 직접 정합니다. 다음 목표는 처음 5분을 더 쉽게 만드는 것입니다."',
         ],
         note: '— Ben, Valo 개발자',
@@ -3155,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Valo 웹사이트](https://getvalo.dev/) — 제품 개요와 하단의 회사 표기.',
+          '[Valo 웹사이트](https://getvalo.dev/) — 제품 개요와 하단의 서명 표기.',
           '[다운로드 페이지](https://getvalo.dev/download) — 버전, 출시일, 설치 파일.',
           '[기능 페이지](https://getvalo.dev/features) — 기능 설명.',
           '[가격 페이지](https://getvalo.dev/pricing) — 무료와 Pro 구분, 가격, 체험.',
