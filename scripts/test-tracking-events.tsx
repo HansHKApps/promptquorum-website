@@ -46,6 +46,13 @@ function stubBrowser(pathname: string, search = '', host = 'www.promptquorum.com
 }
 
 async function main() {
+  // Experiment on, ASK_HANS on, and a Redis URL nothing listens on. Set before the first import (read at module load).
+  process.env.NEXT_PUBLIC_ASK_HANS_CTA_EXPERIMENT = 'true'
+  process.env.NEXT_PUBLIC_ASK_HANS_ENABLED = 'true'
+  process.env.ASK_HANS_ENABLED = 'true'
+  process.env.UPSTASH_REDIS_REST_URL = 'https://redis.invalid'
+  process.env.UPSTASH_REDIS_REST_TOKEN = 'test'
+
   // ---- item 1: ask_hans_button_impression is registered again (consent:false, like click) ----
   const { CTA_EVENTS } = await import('../src/lib/askhans/experiment/config')
   t('CTA_EVENTS carries ask_hans_button_impression, anonymous like the click event', () => {
@@ -53,6 +60,36 @@ async function main() {
     assert.deepEqual((CTA_EVENTS as any).ask_hans_button_impression, { consent: false })
     assert.deepEqual((CTA_EVENTS as any).ask_hans_button_click, { consent: false })
   })
+
+  // ---- 2026-12-01: the impression goes to Umami only and costs no Redis command (client and server) ----
+  {
+    const realFetch = globalThis.fetch
+    const posted: string[] = []
+    globalThis.fetch = (async (url: unknown) => {
+      posted.push(String(url))
+      return new Response('{"result":null}', { status: 200 })
+    }) as typeof fetch
+    const { attachUmami, calls } = stubBrowser('/directory')
+    attachUmami()
+    const { trackCta } = await import('../src/lib/askhans/experiment/track')
+    trackCta('ask_hans_button_impression', false, { via: 'header' })
+    const afterImpression = posted.length
+    trackCta('ask_hans_button_click', false, { via: 'header' })
+    t('impression: sent to Umami, not posted to /api/ask/exp; the click still is', () => {
+      assert.deepEqual(calls.map((c) => c.name), ['ask_hans_button_impression', 'ask_hans_button_click'])
+      assert.equal(afterImpression, 0)
+      assert.deepEqual(posted, ['/api/ask/exp'])
+    })
+
+    posted.length = 0
+    const { POST } = await import('../src/app/api/ask/exp/route')
+    const res = await POST(new Request('https://x/api/ask/exp', { method: 'POST', body: JSON.stringify({ ev: 'ask_hans_button_impression' }) }) as never)
+    t('impression from an old cached page: 204 with no database request', () => {
+      assert.equal(res.status, 204)
+      assert.deepEqual(posted, [])
+    })
+    globalThis.fetch = realFetch
+  }
 
   // ---- item 4: adblock sample rate halved to 0.025 (2,000/28 days ~ 71/day) ----
   t('adblock SAMPLE_RATE is 0.025, not the old 0.05', () => {

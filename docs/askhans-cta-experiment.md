@@ -17,7 +17,7 @@ Copy: `src/components/askhans/copy/*.ts` → `ctaVariants` (9 locales, the exist
 ## Assignment
 `src/lib/askhans/experiment/variant.ts`. Uniform random A/B/C (`crypto.getRandomValues`, rejection sampling), held in memory only (a module variable): nothing is written to cookies, localStorage, sessionStorage or IndexedDB. Stable across client-side navigation; every full page load draws again, so no visitor or session can be linked. Automated browsers (`navigator.webdriver`, bot user agents) and visitors sending Do-Not-Track / Global Privacy Control still see a wording but are never counted. Before the variant is known (server render) the original "Ask Hans" text stays in the DOM, invisible, inside a box reserved for the longest variant, so nothing shifts.
 
-## Events (`src/lib/askhans/experiment/track.ts` → `/api/ask/exp`, mirrored to Umami under the same name)
+## Events (`src/lib/askhans/experiment/track.ts` → `/api/ask/exp`, mirrored to Umami under the same name; the impression goes to Umami only)
 Every event carries: experiment id, variant, language, device (mobile/desktop), page category.
 | Event | Fires when | Consent |
 |---|---|---|
@@ -65,6 +65,7 @@ Exposure limits: Umami pageviews may include visitors the experiment never track
 3. Test: `npm run test:askhans-experiment` and `npm run test:tracking-events` (impression event registration, Umami-ready retry, promo prop completeness).
 
 ## Impression event history
+- **2026-12-01**: fixed: although restored as "Umami only", `trackCta` still posted the impression to `/api/ask/exp`, so each one cost Redis commands (Umami showed about 2,600-4,300 a day from 2026-11-19). It is now in `CTA_UMAMI_ONLY`: the client does not post it, and the route answers 204 before the rate limiter for pages still running the old code. Redis impression counts stop with this deploy; Umami is the only impression source.
 - **2026-11-14** (`9e91d0ccb`): `ask_hans_button_impression` removed from `useCta.tsx` and `CTA_EVENTS` (Umami event quota).
 - **2026-11-16**: this doc recorded an owner decision to keep it removed permanently, including as a Redis-only counter (cost analysis below).
 - **2026-11-19**: restored (Umami only) after the removal was identified as the cause of the click/impression funnel going dark — impressions fell to single digits per day within days of the removal while clicks kept firing at the usual 22-46/day, so clicks could no longer be read against a visible-exposure baseline. Still **not** a Redis-only counter — the cost reasoning below is why.

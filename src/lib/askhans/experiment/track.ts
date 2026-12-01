@@ -3,7 +3,7 @@
 // Event sender for the Ask Hans button experiment. Client only. Every function swallows its own errors:
 // analytics must never stop the assistant from opening.
 
-import { CTA_EVENTS, CTA_EXPERIMENT_ENABLED, CTA_EXPERIMENT_ID, pageCategory, type CtaEvent, type CtaPlacement } from './config'
+import { CTA_EVENTS, CTA_UMAMI_ONLY, CTA_EXPERIMENT_ENABLED, CTA_EXPERIMENT_ID, pageCategory, type CtaEvent, type CtaPlacement } from './config'
 import { getAssignment } from './variant'
 
 export interface CtaEventExtra {
@@ -41,7 +41,7 @@ function langOf(pathname: string): string {
 /**
  * Sends one experiment event. `consentYes` is the caller's current Ask Hans consent: events marked consent-only in
  * CTA_EVENTS are dropped unless it is true. Counters go to /api/ask/exp (Redis, no visitor ID); the same event is
- * mirrored to Umami (cookieless) under the same name.
+ * mirrored to Umami (cookieless) under the same name. Events in CTA_UMAMI_ONLY go to Umami only.
  */
 export function trackCta(event: CtaEvent, consentYes: boolean, extra: CtaEventExtra = {}): void {
   try {
@@ -56,6 +56,7 @@ export function trackCta(event: CtaEvent, consentYes: boolean, extra: CtaEventEx
     } catch {
       // ignore
     }
+    if (CTA_UMAMI_ONLY.includes(event)) return
     void fetch('/api/ask/exp', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
