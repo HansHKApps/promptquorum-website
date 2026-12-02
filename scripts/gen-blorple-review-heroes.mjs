@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Hero generator for pocketllm-lite-review (all 9 locales). Sparse poster: localized title + 3 hand-written highlights + facts
-// (price, license, platforms) taken from src/lib/power-local-llm/apps/pocketllm-lite.ts.
+// Hero generator for blorple-review (all 9 locales). Sparse poster: localized title + 3 hand-written highlights + facts
+// (price, license, platforms) taken from src/lib/power-local-llm/apps/blorple.ts.
 import fs from 'fs'
 import path from 'path'
 import sharp from 'sharp'
@@ -8,7 +8,7 @@ import ts from 'typescript'
 
 const BASE = process.env.HERO_BASE || 'http://localhost:3440'
 const IMAGES_DIR = path.join(process.cwd(), 'public/images')
-const SLUG = 'pocketllm-lite-review'
+const SLUG = 'blorple-review'
 const SRC = path.join(process.cwd(), `src/lib/power-local-llm/articles/${SLUG}.ts`)
 const js = ts.transpileModule(fs.readFileSync(SRC, 'utf8'), {
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
