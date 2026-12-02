@@ -3,18 +3,20 @@
 Owner: Hans. Brief: `affiliate-banner-pilot-brief-2026-11-08.md`. Config and data: `src/lib/affiliate-banners/`. Checks: `npm run test:affiliate-banner-assignment`, `npm run test:aff-banner-report`, `npm run check:affiliate-banner-links`.
 
 ## What it is
-Until real affiliate contracts exist, 60 affiliate-regime page groups carry one banner with **plain product links: no affiliate tag, no commission, no payment**. The banner says so openly. The goal is to learn from outbound-click data which format, merchant count, placement, merchant and regional setup works best, so a proven setup exists when contracts do. The pilot cannot measure conversions, order value or EPC.
+Until real affiliate contracts exist, 72 affiliate-regime page groups carry one banner with **plain product links: no affiliate tag, no commission, no payment**. The banner says so openly. The goal is to learn from outbound-click data which format, merchant count, placement, merchant and regional setup works best, so a proven setup exists when contracts do. The pilot cannot measure conversions, order value or EPC.
 
 ## Switches
 | Switch | Effect |
 |---|---|
 | `NEXT_PUBLIC_AFF_BANNERS=false` | Kill switch. Banners are ON by default everywhere (owner decision 2026-11-08, shipped live). Set this to `false` in Vercel (Production) and redeploy to switch the pilot off; it is a build-time variable. |
-| `AFF_BANNER_PHASE` in `config.ts` | 1 = all treated groups at AP2. 2 = placement rotates AP1/AP2/AP3 within each cell. Bump to start the next phase, then deploy. |
+| `AFF_BANNER_PHASE` in `config.ts` | 1 = all treated groups at AP2. 2 = every treated group at AP1, no rotation. Bump to start the next phase, then deploy. |
+| `AFF_BANNER_PHASE2_START` in `config.ts` | First full Berlin day of phase 2. Used by the reading side only (Heisenberg 13.4, `phases.ts`): numbers of days before it use the frozen phase 1 lists (`AFF_BANNER_GROUPS_PHASE1`, `AFF_BANNER_CONTROLS_PHASE1`: 52 treated, 20 controls), numbers from it the phase 2 lists (72 treated, 27 controls). The site switches when the code is deployed, not at this date: deploy on the evening of the day BEFORE it; that deploy day is a transition day, read as neither phase. Banner events carry a `phase` property, so 13.4 can check the date against the events. |
 | `AFF_BANNER_OPT_OUT` in `config.ts` | English paths to switch off (stop rule or manual pause). |
 
 ## Design
 - **Unit** = page group (English path; all 9 locales share the arm). Static assignment in `assignment.ts`, seed 20261108, stratified by cluster x traffic tier. No cookies, no storage, no per-visitor randomisation.
-- **Arms:** A1 single card / 1 merchant, A3 single card / 3 merchants, B1 compare banner / 1 merchant per option, B3 compare banner / 3 merchants per option, 15 groups each. Control: 20 groups, no banner.
+- **Arms:** A1 single card / 1 merchant, A3 single card / 3 merchants, B1 compare banner / 1 merchant per option, B3 compare banner / 3 merchants per option. Phase 1: 13 / 14 / 13 / 12 groups, 20 controls. Phase 2: 18 groups per cell (every treated group at AP1), 27 controls.
+- **Expansion 2026-12-01:** +20 treated, +7 controls, drawn by `scripts/assign-affiliate-banner-expansion.mjs` from `scripts/data/aff-banner-expansion-2026-12-01.json` (same seed; the validator compares). The earlier 52 treated groups keep their cell and the earlier 20 controls stay controls; two controls moved to their current URLs. The page pool is the published `affiliateDisclosure: true` articles, not the 142-page live list. The new groups have no phase 1 baseline: their days before the start date are a clean no-banner baseline. The generator can still take pages out after the draw (`removedAfterDraw` in the input); none is used.
 - **No overlap** with the promo pilot (`PILOT_GROUPS`, `PILOT_CONTROLS`): enforced by the validator.
 - **The uncensored creative-writing page** is its own stratum (tier `solo`, cell B1: hardware vs cloud GPU). It is 25% of site clicks, so every report shows results **with and without it**.
 - **Offers** (`copy.ts`, `offers.ts`, `page-offers.ts`): 13 category-level offers, copy in 9 locales, merchants per locale market (`markets.ts`: en US, de DE, fr FR, ja JP, ko KR, es ES, pt BR; zh and ar use the US list until decided). No prices are shown (a price needs `verifiedAt` within 30 days).
@@ -50,3 +52,17 @@ Banners do **not** fire `affiliate_click`; that event stays for in-text links so
 - The 60 URLs a bot cannot confirm (shops answering 403 or resetting connections) were not verified in a browser: `npm run check:affiliate-banner-links`.
 - Search queries are English product terms on every shop; localized queries may convert better.
 - zh and ar markets (D2), lawyer review of the disclosure wording (D4), real merchant logos (D8), country routing (D7), loud-vs-calm sub-test (D9) are Hans decisions.
+
+## Known offer mismatches (owner decision 2026-12-02: all 72 pages stay treated)
+Compared on 2026-12-02 (FACT): the page's own affiliate-link categories in `docs/affiliate_links_inventory.csv` (scan of 2026-11-29) against the banner offer's category. These 7 pages have a main offer that does not fit the topic (my reading, ASSUMPTION); read their banner numbers with this caveat. The banner copy of the other pages was not judged.
+
+| Page | Cell | Status | Banner offer(s) | The page's own link categories | Why it does not fit |
+|---|---|---|---|---|---|
+| `/power-local-llm/elevenlabs-vs-local-tts-piper-xtts` | A3 | live | software | voice tools | LLM apps (Ollama, LM Studio, Jan) on a text-to-speech page |
+| `/power-local-llm/chatterbox-vs-elevenlabs` | B3 | live | software + GPU budget | voice tools | both offers off topic |
+| `/power-local-llm/kokoro-vs-elevenlabs` | B3 | live | software + laptop | voice tools | both offers off topic |
+| `/power-local-llm/aquavoice-review` | B1 | live | software + laptop | none in the inventory (dictation app) | LLM apps on a dictation app review |
+| `/power-local-llm/local-llm-voice-audio-compared` | B3 | new | software + laptop | none in the inventory (voice tools by title) | LLM apps on a voice tools page |
+| `/local-llms/enterprise-gpu-server-buying-guide` | A1 | new | cloud GPU | server | renting cloud GPUs on a page about buying servers |
+| `/prompt-bites/best-local-llm-macbook-air-no-egpu` | A3 | live | Mac (shop search "Mac mini M4") | laptop | a desktop Mac offer on a MacBook Air page |
+

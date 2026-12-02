@@ -12,14 +12,10 @@ export function bannerGroupKey(pathname: string): string {
   return pathname.split('?')[0].split('#')[0].replace(LOCALE_PREFIX, '').replace(/\/+$/, '')
 }
 
-const PHASE2_ROTATION: BannerPlacement[] = ['AP1', 'AP2', 'AP3']
-const treatedKeys = Object.keys(AFF_BANNER_GROUPS).sort()
-
-/** Phase 1: every treated group at AP2. Phase 2: placement rotates AP1/AP2/AP3 within each cell (thirds). Later phases keep phase 2's rotation until set. */
-export function placementFor(group: string, phase: number): BannerPlacement {
-  if (phase <= 1) return 'AP2'
-  const inCell = treatedKeys.filter((k) => AFF_BANNER_GROUPS[k].cell === AFF_BANNER_GROUPS[group]?.cell)
-  return PHASE2_ROTATION[Math.max(0, inCell.indexOf(group)) % 3]
+/** Phase 1 (the baseline): every treated group at AP2. Phase 2 (owner decision 2026-12-02): EVERY treated page at AP1, right after the intro; no
+ *  rotation. The group argument is kept so a later phase can choose per page again. */
+export function placementFor(_group: string, phase: number): BannerPlacement {
+  return phase <= 1 ? 'AP2' : 'AP1'
 }
 
 export interface BannerPlan {

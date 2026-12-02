@@ -1,13 +1,23 @@
 // Banner pilot assignment: static, no per-visitor randomisation. Stratified-random (cluster x traffic tier), seed 20261108,
-// from GSC 28 days to 2026-11-06. 52 treated groups (A1 x 13, A3 x 14, B1 x 13, B3 x 12) and 20 matched controls. Keys are English paths;
-// all 9 locale versions share the arm. Phase 1: every treated group at AP2. offerIds are filled in when offers are written.
+// from GSC 28 days to 2026-11-06. Keys are English paths; all 9 locale versions share the arm. offerIds are in page-offers.ts.
+// PHASE 1 (until AFF_BANNER_PHASE2_START, config.ts): the 52 treated groups (A1 x 13, A3 x 14, B1 x 13, B3 x 12) and 20 matched controls,
+// every treated group at AP2. PHASE 2 (from that day): the phase 1 groups plus the 2026-12-01 expansion (20 treated, 7 controls), every treated
+// group at AP1 (no rotation). AFF_BANNER_GROUPS / AFF_BANNER_CONTROLS are the phase 2 lists; the phase 1 lists stay frozen so the
+// numbers of each phase can be read separately (phases.ts picks the list of a day; Heisenberg 13.4 does the same).
 // 2026-11-22: 7 pages that also sit in the promo pilot were removed from this pilot (promo pilot keeps them, owner decision).
 // 2026-11-22: the uncensored creative-writing page (former solo stratum, B1) was removed from the affiliate programme at the owner's request.
+// 2026-12-01: expansion drawn by scripts/assign-affiliate-banner-expansion.mjs (same seed; checked by the validator). Two controls moved to
+// their current URLs (the -2026 addresses redirect; the cells of the 52 treated groups did not change).
+// 2026-12-02: owner decision: all 20 drawn expansion pages stay treated, including two whose offer does not fit the topic
+// (local-llm-voice-audio-compared, enterprise-gpu-server-buying-guide): see the known mismatches in docs/affiliate-banner-pilot.md.
+// Totals: 72 treated (18 per cell), 27 controls. 2026-12-02: no further pages could be added: every other affiliate-regime page is in the promo pilot,
+// is one of the excluded pages, or is not published (see scripts/data/aff-banner-expansion-2026-12-01.json).
 import type { BannerCell } from './types'
 
 export interface AssignmentEntry { cell: BannerCell; tier: 'high' | 'medium' | 'solo' }
 
-export const AFF_BANNER_GROUPS: Readonly<Record<string, AssignmentEntry>> = {
+/** Phase 1 treated groups (frozen). */
+export const AFF_BANNER_GROUPS_PHASE1: Readonly<Record<string, AssignmentEntry>> = {
   '/balcony-solar/best-balcony-solar-microinverters': { cell: 'A1', tier: 'high' },
   '/local-llms/rtx-5090-vs-rtx-4090-local-llm': { cell: 'A1', tier: 'high' },
   '/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies': { cell: 'A1', tier: 'medium' },
@@ -62,14 +72,41 @@ export const AFF_BANNER_GROUPS: Readonly<Record<string, AssignmentEntry>> = {
   '/smart-home/best-zigbee-thread-dongles-2027': { cell: 'B3', tier: 'high' },
 }
 
-/** Matched controls: no banner. */
-export const AFF_BANNER_CONTROLS: readonly string[] = [
+/** Expansion treated groups: banners start with phase 2. */
+export const AFF_BANNER_EXPANSION_GROUPS: Readonly<Record<string, AssignmentEntry>> = {
+  '/local-llms/enterprise-gpu-server-buying-guide': { cell: 'A1', tier: 'high' },
+  '/power-local-llm/asus-mini-pc-local-ai': { cell: 'A1', tier: 'high' },
+  '/prompt-bites/best-gpu-under-600-local-llm': { cell: 'A1', tier: 'high' },
+  '/prompt-bites/best-local-llm-reasoning-ui': { cell: 'A1', tier: 'medium' },
+  '/prompt-bites/fine-tuning-7b-model-locally-hardware': { cell: 'A1', tier: 'medium' },
+  '/power-local-llm/vast-ai-review': { cell: 'A3', tier: 'high' },
+  '/prompt-bites/best-gpu-under-1000-local-llm': { cell: 'A3', tier: 'medium' },
+  '/prompt-bites/cursor-pro-vs-continue-dev': { cell: 'A3', tier: 'medium' },
+  '/smart-home/best-energy-monitoring-smart-plugs-2027': { cell: 'A3', tier: 'high' },
+  '/local-llms/local-llm-pc-build-1000': { cell: 'B1', tier: 'medium' },
+  '/local-llms/local-llm-pc-build-2000': { cell: 'B1', tier: 'high' },
+  '/power-local-llm/cursor-vs-windsurf-vs-copilot-cline': { cell: 'B1', tier: 'high' },
+  '/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart': { cell: 'B1', tier: 'medium' },
+  '/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud': { cell: 'B1', tier: 'medium' },
+  '/local-llms/best-llm-fine-tuning-framework': { cell: 'B3', tier: 'high' },
+  '/power-local-llm/local-llm-voice-audio-compared': { cell: 'B3', tier: 'high' },
+  '/power-local-llm/novita-ai-review': { cell: 'B3', tier: 'medium' },
+  '/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour': { cell: 'B3', tier: 'medium' },
+  '/prompt-bites/best-gpu-local-llm-uae-price': { cell: 'B3', tier: 'medium' },
+  '/prompt-bites/best-windows-laptop-local-llm-under-1500': { cell: 'B3', tier: 'high' },
+}
+
+/** Phase 2 treated groups: phase 1 plus the expansion. */
+export const AFF_BANNER_GROUPS: Readonly<Record<string, AssignmentEntry>> = { ...AFF_BANNER_GROUPS_PHASE1, ...AFF_BANNER_EXPANSION_GROUPS }
+
+/** Phase 1 matched controls (frozen): no banner. */
+export const AFF_BANNER_CONTROLS_PHASE1: readonly string[] = [
   '/balcony-solar/best-balcony-solar-kits-2026',
   '/balcony-solar/jackery-balcony-solar',
   '/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise',
   '/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai',
-  '/power-local-llm/backyard-ai-review-local-roleplay-2026',
-  '/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026',
+  '/power-local-llm/backyard-ai-review-local-roleplay',
+  '/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim',
   '/power-local-llm/local-ai-image-generation-vs-cloud',
   '/power-local-llm/local-llm-chat-assistants-compared',
   '/power-local-llm/local-llm-code-development-compared',
@@ -85,3 +122,17 @@ export const AFF_BANNER_CONTROLS: readonly string[] = [
   '/smart-home/best-smart-home-devices-2026',
   '/smart-home/best-smart-locks-local-control-2027',
 ]
+
+/** Expansion controls: no banner. */
+export const AFF_BANNER_EXPANSION_CONTROLS: readonly string[] = [
+  '/local-llms/local-ai-code-review-vs-coderabbit',
+  '/power-local-llm/best-cloud-gpu-providers',
+  '/power-local-llm/local-llm-train-operate-compared',
+  '/power-local-llm/runpod-review',
+  '/prompt-bites/best-ai-text-to-speech-for-content-creators',
+  '/prompt-bites/best-deepseek-distill-for-your-gpu',
+  '/prompt-bites/sglang-vs-vllm-local-serving',
+]
+
+/** Phase 2 controls: phase 1 plus the expansion. */
+export const AFF_BANNER_CONTROLS: readonly string[] = [...AFF_BANNER_CONTROLS_PHASE1, ...AFF_BANNER_EXPANSION_CONTROLS]
