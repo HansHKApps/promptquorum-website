@@ -316,6 +316,7 @@ https://www.promptquorum.com/power-local-llm/best-web-hosting
 https://www.promptquorum.com/power-local-llm/best-workstation-build-local-ai-2026
 https://www.promptquorum.com/power-local-llm/blackbox-ai-cli-review
 https://www.promptquorum.com/power-local-llm/blinko-review
+https://www.promptquorum.com/power-local-llm/blorple-review
 https://www.promptquorum.com/power-local-llm/bmo-chatbot-review
 https://www.promptquorum.com/power-local-llm/bobe-hands-on-test
 https://www.promptquorum.com/power-local-llm/bobe-review
@@ -657,7 +658,6 @@ https://www.promptquorum.com/power-local-llm/pixafind-review
 https://www.promptquorum.com/power-local-llm/pixlstash-review
 https://www.promptquorum.com/power-local-llm/plano-review
 https://www.promptquorum.com/power-local-llm/pocket-ai-review
-https://www.promptquorum.com/power-local-llm/pocketllm-lite-review
 https://www.promptquorum.com/power-local-llm/pocketpal-ai-review
 https://www.promptquorum.com/power-local-llm/pooled-review
 https://www.promptquorum.com/power-local-llm/presenton-review
