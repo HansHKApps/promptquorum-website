@@ -51,7 +51,12 @@ export const app: ToolRecord = {
     version: '1.8.8',
     versionSourceUrl: 'https://apps.apple.com/us/app/whisper-notes-speech-to-text/id6447090616',
   },
-  lastVerifiedDate: '2026-10-18',
-  lastUpstreamUpdate: '2026-10-06', // Mac DMG v1.6.3 per whispernotes.app/changelog, read 2026-10-17 (iOS app 1.8.8 on 18 Sep)
-  lastUpstreamUpdateSource: 'https://whispernotes.app/changelog',
+  lastVerifiedDate: '2026-12-02',
+  lastUpstreamUpdate: '2026-11-20', // iOS 1.9.6 per the App Store lookup API (currentVersionReleaseDate 2026-11-20), read 2026-12-02; Mac DMG v1.6.9 on 19 Nov per whispernotes.app/changelog
+  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/whisper-notes-speech-to-text/id6447090616',
+  // Maker round 2026-12-02: Ke (maker, by email) said the review's "no live transcription" was out of date (iPhone 1.9.4, 6 Nov 2026: live text in
+  // English + 24 other European languages; Mac meeting recorder shows a live transcript). Confirmed against the App Store description (1.9.6) and the
+  // Mac changelog (1.6.6, 3 Nov: live transcript panel for meetings). Review corrected in all 9 locales; prices confirmed unchanged by the maker.
+  // Badge set on the owner's explicit instruction (2026-12-02): the maker read the review closely (table, FAQ, verdict) and confirmed the prices.
+  founderReviewedDate: '2026-12-02',
 }

@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-en.webp',
@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is Whisper Notes worth buying for offline transcription on an iPhone or Mac?',
         answer:
-          'Probably, if you own a recent iPhone or an Apple silicon Mac and want private transcripts with speaker labels without a subscription. Check three things first: it is Apple-only, it is closed source, and it does not transcribe live while you speak.',
+          'Probably, if you own a recent iPhone or an Apple silicon Mac and want private transcripts with speaker labels without a subscription. Check three things first: it is Apple-only, it is closed source, and it transcribes live while you speak only in English and 24 other European languages.',
         bullets: [
           'One-time $7.99 App Store purchase for iPhone, iPad and the Mac App Store build; a separate Mac download is free up to 5,000 words a week or $14 once.',
           'Three models (Parakeet, Whisper, SenseVoice) with 100+ languages claimed.',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The Mac download adds voice typing, meeting recording and an on-device AI assistant.',
           'Needs an iPhone 12 or newer on iOS 18, or an Apple silicon Mac; no Intel Mac, Windows or Android.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version reviewed: iOS 1.8.8 (18 September 2026) and Mac direct download 1.6.3 (6 October 2026); the newest update is under two weeks old, so no stale-project warning applies.',
+          'Version reviewed: iOS 1.8.8 (18 September 2026) and Mac direct download 1.6.3 (6 October 2026), with live-transcription details checked against iOS 1.9.6 (20 November 2026) and Mac 1.6.9 (19 November 2026); the newest update is under two weeks old, so no stale-project warning applies.',
           'License and price: proprietary, closed source; $7.99 once on the US App Store, and a Mac download that is free up to 5,000 words a week or $14 once.',
           'Platforms: iPhone 12 or newer on iOS 18, iPad, and Apple silicon Macs.',
           'Standout features: speaker labels, three model families, voice typing and meeting recording on the Mac.',
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribute': 'License', 'Whisper Notes': 'Proprietary, closed source' },
           { 'Attribute': 'Runs', 'Whisper Notes': 'On the device, offline; models download in the app' },
           { 'Attribute': 'Languages', 'Whisper Notes': '100+ claimed; Parakeet covers 25 European ones' },
-          { 'Attribute': 'Real-time transcription', 'Whisper Notes': 'No; text streams in after you stop recording' },
+          { 'Attribute': 'Real-time transcription', 'Whisper Notes': 'Yes in 25 European languages; others after you stop' },
           { 'Attribute': 'Speaker labels', 'Whisper Notes': 'Yes, on iPhone and Mac' },
           { 'Attribute': 'Usable on CPU only', 'Whisper Notes': 'No; needs Apple silicon or a recent iPhone' },
           { 'Attribute': 'Local API server', 'Whisper Notes': 'No; Mac download has a CLI and MCP server' },
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Native Apple app',
             'What it means in real use': 'Lock Screen, Shortcuts and Voice Memos integration.',
-            'Limitation / caveat': 'No live transcription, and no Windows, Android or Intel Mac.',
+            'Limitation / caveat': 'Live transcription only in English and 24 other European languages, and no Windows, Android or Intel Mac.',
           },
         ],
       },
@@ -292,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Windows, Android and Intel Mac users.** None is supported or planned.',
           '**Owners of older iPhones.** The iPhone 11 and older are not supported.',
-          '**Anyone who needs live captions.** It transcribes after you stop recording.',
+          '**Anyone who needs live captions in Chinese, Japanese, Korean or other non-European languages.** Those are transcribed after you stop recording.',
           '**People who require open source.** The code is closed; look at the open alternatives in the table.',
         ],
       },
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does it transcribe in real time?',
-            a: 'No. Text appears gradually during transcription, but only after you finish recording.',
+            a: 'Yes, in English and 24 other European languages. The developer says that since iPhone version 1.9.4 (6 November 2026) text appears as you speak while the app is on screen, and the Mac meeting recorder shows a live transcript. Chinese, Japanese, Korean and other languages are transcribed after you stop recording.',
           },
           {
             q: 'Who makes it?',
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'Whisper Notes is a good fit if you want private, subscription-free transcription on an iPhone or Apple silicon Mac: it installs like any app, labels speakers and keeps the audio on the device, by its own account.',
-          'The caveats are transparency and scope: closed source, no named maker on the website, speed and accuracy figures that are the vendor\'s own, and no live transcription or non-Apple platforms. Try the free Mac tier before buying.',
+          'The caveats are transparency and scope: closed source, no named maker on the website, speed and accuracy figures that are the vendor\'s own, and live transcription only in 25 European languages and no non-Apple platforms. Try the free Mac tier before buying.',
         ],
       },
       sources: {
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-de.webp',
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Lohnt sich der Kauf von Whisper Notes für Offline-Transkription auf iPhone oder Mac?',
         answer:
-          'Wahrscheinlich, wenn Sie ein aktuelles iPhone oder einen Apple-silicon-Mac besitzen und private Transkripte mit Sprecherzuordnung ohne Abo wünschen. Prüfen Sie vorher drei Dinge: Die App gibt es nur für Apple-Geräte, sie ist nicht quelloffen, und sie transkribiert nicht live während des Sprechens.',
+          'Wahrscheinlich, wenn Sie ein aktuelles iPhone oder einen Apple-silicon-Mac besitzen und private Transkripte mit Sprecherzuordnung ohne Abo wünschen. Prüfen Sie vorher drei Dinge: Die App gibt es nur für Apple-Geräte, sie ist nicht quelloffen, und sie transkribiert nur in Englisch und 24 weiteren europäischen Sprachen live während des Sprechens.',
         bullets: [
           'Einmalkauf im App Store für 8,99 € (deutscher Store) für iPhone, iPad und die Mac-App-Store-Version; ein separater Mac-Download ist bis 5.000 Wörter pro Woche kostenlos oder einmalig 14 $ (USD) teuer.',
           'Drei Modelle (Parakeet, Whisper, SenseVoice) mit angeblich über 100 Sprachen.',
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der Mac-Download ergänzt Sprachtippen, Besprechungsaufnahme und einen KI-Assistenten auf dem Gerät.',
           'Benötigt ein iPhone 12 oder neuer mit iOS 18 oder einen Apple-silicon-Mac; kein Intel-Mac, Windows oder Android.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -436,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Geprüfte Version: iOS 1.8.8 (18. September 2026) und Mac-Direkt-Download 1.6.3 (6. Oktober 2026); das neueste Update ist weniger als zwei Wochen alt, daher gilt keine Warnung vor einem ruhenden Projekt.',
+          'Geprüfte Version: iOS 1.8.8 (18. September 2026) und Mac-Direkt-Download 1.6.3 (6. Oktober 2026), wobei die Angaben zur Live-Transkription gegen iOS 1.9.6 (20. November 2026) und Mac 1.6.9 (19. November 2026) geprüft wurden; das neueste Update ist weniger als zwei Wochen alt, daher gilt keine Warnung vor einem ruhenden Projekt.',
           'Lizenz und Preis: proprietär, nicht quelloffen; 8,99 € einmalig im deutschen App Store sowie ein Mac-Download, der bis 5.000 Wörter pro Woche kostenlos ist oder einmalig 14 $ (USD) kostet.',
           'Plattformen: iPhone 12 oder neuer mit iOS 18, iPad und Macs mit Apple silicon.',
           'Besondere Funktionen: Sprecherzuordnung, drei Modellfamilien, Sprachtippen und Besprechungsaufnahme auf dem Mac.',
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Merkmal': 'Lizenz', 'Whisper Notes': 'Proprietär, nicht quelloffen' },
           { 'Merkmal': 'Ausführung', 'Whisper Notes': 'Auf dem Gerät, offline; Modelle werden in der App geladen' },
           { 'Merkmal': 'Sprachen', 'Whisper Notes': 'Über 100 angegeben; Parakeet deckt 25 europäische ab' },
-          { 'Merkmal': 'Echtzeit-Transkription', 'Whisper Notes': 'Nein; der Text erscheint nach dem Ende der Aufnahme' },
+          { 'Merkmal': 'Echtzeit-Transkription', 'Whisper Notes': 'Ja in 25 europäischen Sprachen; andere nach der Aufnahme' },
           { 'Merkmal': 'Sprecherzuordnung', 'Whisper Notes': 'Ja, auf iPhone und Mac' },
           { 'Merkmal': 'Nur mit CPU nutzbar', 'Whisper Notes': 'Nein; braucht Apple silicon oder ein aktuelles iPhone' },
           { 'Merkmal': 'Lokaler API-Server', 'Whisper Notes': 'Nein; der Mac-Download hat CLI und MCP-Server' },
@@ -572,7 +572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vorteil': 'Native Apple-App',
             'Bedeutung im Alltag': 'Anbindung an Sperrbildschirm, Kurzbefehle und Sprachmemos.',
-            'Einschränkung / Hinweis': 'Keine Live-Transkription und kein Windows, Android oder Intel-Mac.',
+            'Einschränkung / Hinweis': 'Live-Transkription nur in Englisch und 24 weiteren europäischen Sprachen, kein Windows, Android oder Intel-Mac.',
           },
         ],
       },
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Nutzer von Windows, Android und Intel-Macs.** Nichts davon wird unterstützt oder ist geplant.',
           '**Besitzer älterer iPhones.** Das iPhone 11 und ältere Modelle werden nicht unterstützt.',
-          '**Alle, die Live-Untertitel brauchen.** Die App transkribiert nach dem Ende der Aufnahme.',
+          '**Alle, die Live-Untertitel auf Chinesisch, Japanisch, Koreanisch oder in anderen nichteuropäischen Sprachen brauchen.** Diese Sprachen werden nach dem Ende der Aufnahme transkribiert.',
           '**Menschen, die Open Source verlangen.** Der Code ist geschlossen; schauen Sie sich die offenen Alternativen in der Tabelle an.',
         ],
       },
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Transkribiert es in Echtzeit?',
-            a: 'Nein. Der Text erscheint während der Transkription nach und nach, aber erst nachdem Sie die Aufnahme beendet haben.',
+            a: 'Ja, in Englisch und 24 weiteren europäischen Sprachen. Laut Entwickler erscheint der Text seit iPhone-Version 1.9.4 (6. November 2026) beim Sprechen, solange die App sichtbar ist, und der Mac-Meeting-Recorder zeigt ein Live-Transkript. Chinesisch, Japanisch, Koreanisch und andere Sprachen werden nach dem Ende der Aufnahme transkribiert.',
           },
           {
             q: 'Wer steckt dahinter?',
@@ -674,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit',
         content: [
           'Whisper Notes passt gut, wenn Sie auf dem iPhone oder einem Apple-silicon-Mac privat und ohne Abo transkribieren möchten: Es lässt sich wie jede App installieren, ordnet Sprecher zu und hält das Audio nach eigener Angabe auf dem Gerät.',
-          'Die Vorbehalte betreffen Transparenz und Umfang: nicht quelloffen, kein genannter Hersteller auf der Website, Tempo- und Genauigkeitsangaben nur vom Hersteller selbst sowie keine Live-Transkription und keine Nicht-Apple-Plattformen. Probieren Sie die kostenlose Mac-Stufe aus, bevor Sie kaufen.',
+          'Die Vorbehalte betreffen Transparenz und Umfang: nicht quelloffen, kein genannter Hersteller auf der Website, Tempo- und Genauigkeitsangaben nur vom Hersteller selbst sowie Live-Transkription nur in 25 europäischen Sprachen und keine Nicht-Apple-Plattformen. Probieren Sie die kostenlose Mac-Stufe aus, bevor Sie kaufen.',
         ],
       },
       sources: {
@@ -704,7 +704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-fr.webp',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Whisper Notes vaut-il l’achat pour une transcription hors ligne sur iPhone ou Mac ?',
         answer:
-          'Probablement, si vous avez un iPhone récent ou un Mac Apple silicon et voulez des transcriptions privées avec étiquettes de locuteurs sans abonnement. Vérifiez d’abord trois points : elle ne fonctionne que sur Apple, son code est fermé et elle ne transcrit pas en direct pendant que vous parlez.',
+          'Probablement, si vous avez un iPhone récent ou un Mac Apple silicon et voulez des transcriptions privées avec étiquettes de locuteurs sans abonnement. Vérifiez d’abord trois points : elle ne fonctionne que sur Apple, son code est fermé et elle ne transcrit en direct pendant que vous parlez qu’en anglais et dans 24 autres langues européennes.',
         bullets: [
           'Achat unique de 8,99 € sur l’App Store français pour iPhone, iPad et la version Mac App Store ; un téléchargement Mac séparé est gratuit jusqu’à 5 000 mots par semaine ou 14 $ (USD) une fois.',
           'Trois modèles (Parakeet, Whisper, SenseVoice) avec plus de 100 langues annoncées.',
@@ -746,7 +746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le téléchargement Mac ajoute la saisie vocale, l’enregistrement de réunions et un assistant IA sur l’appareil.',
           'Il faut un iPhone 12 ou plus récent sous iOS 18, ou un Mac Apple silicon ; ni Mac Intel, ni Windows, ni Android.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version testée : iOS 1.8.8 (18 septembre 2026) et téléchargement direct Mac 1.6.3 (6 octobre 2026) ; la mise à jour la plus récente date de moins de deux semaines, l’avertissement de projet peu actif ne s’applique donc pas.',
+          'Version testée : iOS 1.8.8 (18 septembre 2026) et téléchargement direct Mac 1.6.3 (6 octobre 2026), les informations sur la transcription en direct ayant été vérifiées d’après iOS 1.9.6 (20 novembre 2026) et Mac 1.6.9 (19 novembre 2026) ; la mise à jour la plus récente date de moins de deux semaines, l’avertissement de projet peu actif ne s’applique donc pas.',
           'Licence et prix : propriétaire, code fermé ; 8,99 € une fois sur l’App Store français et un téléchargement Mac gratuit jusqu’à 5 000 mots par semaine ou 14 $ (USD) une fois.',
           'Plateformes : iPhone 12 ou plus récent sous iOS 18, iPad et Mac Apple silicon.',
           'Points forts : étiquettes de locuteurs, trois familles de modèles, saisie vocale et enregistrement de réunions sur Mac.',
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribut': 'Licence', 'Whisper Notes': 'Propriétaire, code fermé' },
           { 'Attribut': 'Exécution', 'Whisper Notes': 'Sur l’appareil, hors ligne ; modèles téléchargés dans l’app' },
           { 'Attribut': 'Langues', 'Whisper Notes': 'Plus de 100 annoncées ; Parakeet en couvre 25 européennes' },
-          { 'Attribut': 'Transcription en temps réel', 'Whisper Notes': 'Non ; le texte apparaît après l’arrêt de l’enregistrement' },
+          { 'Attribut': 'Transcription en temps réel', 'Whisper Notes': 'Oui en 25 langues européennes ; autres après l’arrêt' },
           { 'Attribut': 'Étiquettes de locuteurs', 'Whisper Notes': 'Oui, sur iPhone et Mac' },
           { 'Attribut': 'Utilisable sur processeur seul', 'Whisper Notes': 'Non ; exige Apple silicon ou un iPhone récent' },
           { 'Attribut': 'Serveur d’API local', 'Whisper Notes': 'Non ; le téléchargement Mac a une CLI et un serveur MCP' },
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Avantage': 'Application Apple native',
             'En pratique': 'Intégration à l’écran verrouillé, Raccourcis et Dictaphone.',
-            'Limite / réserve': 'Pas de transcription en direct, ni Windows, ni Android, ni Mac Intel.',
+            'Limite / réserve': 'Transcription en direct seulement en anglais et dans 24 autres langues européennes, ni Windows, ni Android, ni Mac Intel.',
           },
         ],
       },
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Les utilisateurs de Windows, Android et Mac Intel.** Aucune de ces plateformes n’est prise en charge ni prévue.',
           '**Les propriétaires d’anciens iPhone.** L’iPhone 11 et les modèles plus anciens ne sont pas pris en charge.',
-          '**Ceux qui ont besoin de sous-titres en direct.** L’application transcrit après l’arrêt de l’enregistrement.',
+          '**Ceux qui ont besoin de sous-titres en direct en chinois, japonais, coréen ou dans d’autres langues non européennes.** Ces langues sont transcrites après l’arrêt de l’enregistrement.',
           '**Ceux qui exigent l’open source.** Le code est fermé ; regardez les alternatives ouvertes du tableau.',
         ],
       },
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Transcrit-elle en temps réel ?',
-            a: 'Non. Le texte apparaît progressivement pendant la transcription, mais seulement après la fin de l’enregistrement.',
+            a: 'Oui, en anglais et dans 24 autres langues européennes. Selon le développeur, depuis la version 1.9.4 de l’iPhone (6 novembre 2026), le texte apparaît pendant que vous parlez tant que l’application est à l’écran, et l’enregistreur de réunions sur Mac affiche une transcription en direct. Le chinois, le japonais, le coréen et d’autres langues sont transcrits après l’arrêt de l’enregistrement.',
           },
           {
             q: 'Qui la développe ?',
@@ -1021,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'Whisper Notes convient si vous voulez transcrire en privé et sans abonnement sur un iPhone ou un Mac Apple silicon : elle s’installe comme n’importe quelle application, identifie les locuteurs et garde l’audio sur l’appareil, selon ses propres dires.',
-          'Les réserves tiennent à la transparence et au périmètre : code fermé, aucun éditeur nommé sur le site, chiffres de vitesse et de précision fournis par l’éditeur lui-même, pas de transcription en direct et aucune plateforme hors Apple. Essayez l’offre gratuite sur Mac avant d’acheter.',
+          'Les réserves tiennent à la transparence et au périmètre : code fermé, aucun éditeur nommé sur le site, chiffres de vitesse et de précision fournis par l’éditeur lui-même, transcription en direct limitée à 25 langues européennes et aucune plateforme hors Apple. Essayez l’offre gratuite sur Mac avant d’acheter.',
         ],
       },
       sources: {
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-ja.webp',
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'iPhoneやMacでオフライン文字起こしをするために、Whisper Notesは買う価値がありますか？',
         answer:
-          '最近のiPhoneかApple silicon搭載Macをお持ちで、サブスクなしで話者ラベル付きのプライベートな文字起こしが欲しいなら、おそらく向いています。先に3点を確認してください。Apple製品専用であること、クローズドソースであること、話している最中のリアルタイム文字起こしはしないことです。',
+          '最近のiPhoneかApple silicon搭載Macをお持ちで、サブスクなしで話者ラベル付きのプライベートな文字起こしが欲しいなら、おそらく向いています。先に3点を確認してください。Apple製品専用であること、クローズドソースであること、話している最中のリアルタイム文字起こしは英語とヨーロッパの24言語に限られることです。',
         bullets: [
           '日本のApp Storeで800円の買い切り。iPhone、iPad、Mac App Store版で使え、別配布のMac版は週5,000語まで無料、または14ドル（USD）の買い切りです。',
           '3つのモデル（Parakeet、Whisper、SenseVoice）で100以上の言語をうたっています。',
@@ -1093,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac版（直接ダウンロード）には、音声入力、会議の録音、端末上のAIアシスタントが加わります。',
           'iOS 18のiPhone 12以降またはApple silicon搭載Macが必要で、Intel Mac、Windows、Androidは非対応です。',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -1130,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '確認したバージョン：iOS版1.8.8（2026年9月18日）とMac直接ダウンロード版1.6.3（2026年10月6日）。最新の更新は2週間以内のため、更新停止の警告は当てはまりません。',
+          '確認したバージョン：iOS版1.8.8（2026年9月18日）とMac直接ダウンロード版1.6.3（2026年10月6日）。ライブ文字起こしに関する記述はiOS版1.9.6（2026年11月20日）とMac版1.6.9（2026年11月19日）で確認しています。最新の更新は2週間以内のため、更新停止の警告は当てはまりません。',
           'ライセンスと価格：プロプライエタリでクローズドソース。日本のApp Storeで800円の買い切りで、別配布のMac版は週5,000語まで無料、または14ドル（USD）の買い切りです。',
           '対応環境：iOS 18のiPhone 12以降、iPad、Apple silicon搭載Mac。',
           '主な特長：話者ラベル、3つのモデルファミリー、Macでの音声入力と会議録音。',
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'ライセンス', 'Whisper Notes': 'プロプライエタリ、クローズドソース' },
           { '項目': '実行場所', 'Whisper Notes': '端末上でオフライン。モデルはアプリ内でダウンロード' },
           { '項目': '対応言語', 'Whisper Notes': '100以上をうたう。Parakeetは欧州の25言語' },
-          { '項目': 'リアルタイム文字起こし', 'Whisper Notes': '非対応。録音停止後にテキストが流れて表示される' },
+          { '項目': 'リアルタイム文字起こし', 'Whisper Notes': 'ヨーロッパ25言語で対応。他は録音停止後' },
           { '項目': '話者ラベル', 'Whisper Notes': '対応（iPhoneとMac）' },
           { '項目': 'CPUのみで利用可能', 'Whisper Notes': '不可。Apple siliconまたは新しいiPhoneが必要' },
           { '項目': 'ローカルAPIサーバー', 'Whisper Notes': 'なし。Mac直接版にCLIとMCPサーバーあり' },
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': 'ネイティブのApple製アプリ',
             '実際の使い勝手': 'ロック画面、ショートカット、ボイスメモと連携します。',
-            '制限・注意点': 'ライブ文字起こしはなく、Windows、Android、Intel Macも非対応です。',
+            '制限・注意点': 'ライブ文字起こしは英語とヨーロッパの24言語のみで、Windows、Android、Intel Macも非対応です。',
           },
         ],
       },
@@ -1333,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Windows、Android、Intel Macのユーザー。** いずれも非対応で、予定もありません。',
           '**古いiPhoneをお使いの人。** iPhone 11以前は非対応です。',
-          '**ライブ字幕が必要な人。** 文字起こしは録音停止後に行われます。',
+          '**中国語、日本語、韓国語などヨーロッパ以外の言語でライブ字幕が必要な人。** これらの言語の文字起こしは録音停止後に行われます。',
           '**オープンソースが必須の人。** コードは非公開です。表のオープンな代替ツールを検討してください。',
         ],
       },
@@ -1355,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'リアルタイムで文字起こしできますか？',
-            a: 'いいえ。文字起こし中にテキストが少しずつ表示されますが、録音を終えた後に行われます。',
+            a: 'はい、英語とヨーロッパの24言語で可能です。開発者によると、iPhone版1.9.4（2026年11月6日）以降は、アプリを表示している間、話すそばからテキストが表示され、Macの会議レコーダーもライブ文字起こしを表示します。中国語、日本語、韓国語などは録音停止後に文字起こしされます。',
           },
           {
             q: '誰が作っていますか？',
@@ -1368,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '総評',
         content: [
           'iPhoneやApple silicon搭載Macで、サブスクなしでプライベートに文字起こししたい方には、Whisper Notesは向いています。通常のアプリと同じようにインストールでき、話者にラベルを付け、提供元の説明では音声を端末内にとどめます。',
-          '懸念点は透明性と対応範囲です。クローズドソースであること、サイトに制作者の記載がないこと、速度や精度の数値が提供元自身のものであること、ライブ文字起こしやApple以外のプラットフォームに対応しないことです。購入前にMacの無料枠で試してください。',
+          '懸念点は透明性と対応範囲です。クローズドソースであること、サイトに制作者の記載がないこと、速度や精度の数値が提供元自身のものであること、ライブ文字起こしが英語とヨーロッパの24言語に限られ、Apple以外のプラットフォームに対応しないことです。購入前にMacの無料枠で試してください。',
         ],
       },
       sources: {
@@ -1398,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-zh.webp',
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: 'Whisper Notes值得购买，用来在iPhone或Mac上离线转录吗？',
         answer:
-          '如果你有较新的iPhone或Apple芯片Mac，想要不订阅、带说话人标注的私密转录，那大概值得一试。请先确认三点：它只支持苹果设备、是闭源的，而且不会在你说话时实时转录。',
+          '如果你有较新的iPhone或Apple芯片Mac，想要不订阅、带说话人标注的私密转录，那大概值得一试。请先确认三点：它只支持苹果设备、是闭源的，而且只有英语和另外24种欧洲语言能在你说话时实时转录。',
         bullets: [
           'App Store一次性买断7.99美元，可用于iPhone、iPad和Mac App Store版；另有单独的Mac下载版，每周5,000词内免费，或一次性14美元。',
           '三种模型（Parakeet、Whisper、SenseVoice），官方称支持100多种语言。',
@@ -1440,7 +1440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac下载版另有语音输入、会议录制和设备端AI助手。',
           '需要iOS 18的iPhone 12或更新机型，或Apple芯片Mac；不支持Intel版Mac、Windows或Android。',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -1477,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '评测版本：iOS版1.8.8（2026年9月18日）和Mac直接下载版1.6.3（2026年10月6日）；最新更新不到两周，因此不适用项目沉寂警告。',
+          '评测版本：iOS版1.8.8（2026年9月18日）和Mac直接下载版1.6.3（2026年10月6日），实时转录相关内容已对照iOS版1.9.6（2026年11月20日）和Mac版1.6.9（2026年11月19日）核实；最新更新不到两周，因此不适用项目沉寂警告。',
           '许可证与价格：专有、闭源；美国App Store一次性7.99美元，另有Mac下载版，每周5,000词内免费，或一次性14美元。',
           '平台：iOS 18的iPhone 12或更新机型、iPad，以及Apple芯片Mac。',
           '亮点：说话人标注、三个模型系列，Mac上的语音输入和会议录制。',
@@ -1511,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '许可证', 'Whisper Notes': '专有，闭源' },
           { '属性': '运行位置', 'Whisper Notes': '在设备上离线运行；模型在应用内下载' },
           { '属性': '语言', 'Whisper Notes': '官方称100多种；Parakeet覆盖25种欧洲语言' },
-          { '属性': '实时转录', 'Whisper Notes': '不支持；停止录音后文字逐步出现' },
+          { '属性': '实时转录', 'Whisper Notes': '支持25种欧洲语言；其他语言停止录音后' },
           { '属性': '说话人标注', 'Whisper Notes': '支持，iPhone和Mac均可' },
           { '属性': '仅用CPU即可运行', 'Whisper Notes': '不可以；需要Apple芯片或较新的iPhone' },
           { '属性': '本地API服务器', 'Whisper Notes': '没有；Mac直接下载版提供命令行和MCP服务器' },
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优势': '原生苹果应用',
             '实际使用中的意义': '集成锁屏、快捷指令和语音备忘录。',
-            '限制 / 注意事项': '没有实时转录，也不支持Windows、Android或Intel版Mac。',
+            '限制 / 注意事项': '实时转录仅限英语和另外24种欧洲语言，也不支持Windows、Android或Intel版Mac。',
           },
         ],
       },
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Windows、Android和Intel版Mac用户。** 均不支持，也没有计划。',
           '**使用旧款iPhone的人。** 不支持iPhone 11及更早机型。',
-          '**需要实时字幕的人。** 它在你停止录音后才转录。',
+          '**需要中文、日语、韩语或其他非欧洲语言实时字幕的人。** 这些语言在你停止录音后才转录。',
           '**要求开源的人。** 代码是闭源的；请看表中的开放替代工具。',
         ],
       },
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '它支持实时转录吗？',
-            a: '不支持。转录过程中文字会逐渐出现，但要在你结束录音之后。',
+            a: '支持，限英语和另外24种欧洲语言。开发者表示，自iPhone版1.9.4（2026年11月6日）起，应用在屏幕上时文字会随你说话出现，Mac会议录音器也会显示实时转录。中文、日语、韩语等语言在停止录音后转录。',
           },
           {
             q: '它是谁做的？',
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论',
         content: [
           '如果你想在iPhone或Apple芯片Mac上私密、免订阅地转录，Whisper Notes很合适：它像普通应用一样安装，能标注说话人，并且据其自述把音频留在设备上。',
-          '需要保留的是透明度和适用范围：闭源，官网没有注明开发者，速度和准确率数据均来自厂商自己，没有实时转录，也不支持非苹果平台。购买前先试用Mac免费额度。',
+          '需要保留的是透明度和适用范围：闭源，官网没有注明开发者，速度和准确率数据均来自厂商自己，实时转录仅限25种欧洲语言，也不支持非苹果平台。购买前先试用Mac免费额度。',
         ],
       },
       sources: {
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-es.webp',
@@ -1779,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Vale la pena comprar Whisper Notes para transcribir sin conexión en iPhone o Mac?',
         answer:
-          'Probablemente, si tienes un iPhone reciente o un Mac con Apple silicon y quieres transcripciones privadas con etiquetas de hablante sin suscripción. Antes comprueba tres cosas: es solo para Apple, es de código cerrado y no transcribe en directo mientras hablas.',
+          'Probablemente, si tienes un iPhone reciente o un Mac con Apple silicon y quieres transcripciones privadas con etiquetas de hablante sin suscripción. Antes comprueba tres cosas: es solo para Apple, es de código cerrado y solo transcribe en directo mientras hablas en inglés y otros 24 idiomas europeos.',
         bullets: [
           'Compra única de 8,99 € en la App Store de España para iPhone, iPad y la versión de la Mac App Store; una descarga aparte para Mac es gratis hasta 5.000 palabras por semana o 14 $ (USD) una vez.',
           'Tres modelos (Parakeet, Whisper, SenseVoice) con más de 100 idiomas anunciados.',
@@ -1787,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La descarga para Mac añade dictado por voz, grabación de reuniones y un asistente de IA en el dispositivo.',
           'Requiere un iPhone 12 o posterior con iOS 18, o un Mac con Apple silicon; no hay Mac con Intel, Windows ni Android.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -1824,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Versión revisada: iOS 1.8.8 (18 de septiembre de 2026) y descarga directa para Mac 1.6.3 (6 de octubre de 2026); la actualización más reciente tiene menos de dos semanas, así que no se aplica la advertencia de proyecto parado.',
+          'Versión revisada: iOS 1.8.8 (18 de septiembre de 2026) y descarga directa para Mac 1.6.3 (6 de octubre de 2026), con los datos de transcripción en directo comprobados con iOS 1.9.6 (20 de noviembre de 2026) y Mac 1.6.9 (19 de noviembre de 2026); la actualización más reciente tiene menos de dos semanas, así que no se aplica la advertencia de proyecto parado.',
           'Licencia y precio: propietaria, código cerrado; 8,99 € una vez en la App Store de España y una descarga para Mac que es gratis hasta 5.000 palabras por semana o 14 $ (USD) una vez.',
           'Plataformas: iPhone 12 o posterior con iOS 18, iPad y Mac con Apple silicon.',
           'Funciones destacadas: etiquetas de hablante, tres familias de modelos, dictado por voz y grabación de reuniones en Mac.',
@@ -1858,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Licencia', 'Whisper Notes': 'Propietaria, código cerrado' },
           { 'Atributo': 'Ejecución', 'Whisper Notes': 'En el dispositivo, sin conexión; modelos descargados en la app' },
           { 'Atributo': 'Idiomas', 'Whisper Notes': 'Más de 100 anunciados; Parakeet cubre 25 europeos' },
-          { 'Atributo': 'Transcripción en tiempo real', 'Whisper Notes': 'No; el texto aparece al terminar la grabación' },
+          { 'Atributo': 'Transcripción en tiempo real', 'Whisper Notes': 'Sí en 25 idiomas europeos; los demás al terminar' },
           { 'Atributo': 'Etiquetas de hablante', 'Whisper Notes': 'Sí, en iPhone y Mac' },
           { 'Atributo': 'Utilizable solo con CPU', 'Whisper Notes': 'No; necesita Apple silicon o un iPhone reciente' },
           { 'Atributo': 'Servidor de API local', 'Whisper Notes': 'No; la descarga para Mac tiene CLI y servidor MCP' },
@@ -1960,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Ventaja': 'App nativa de Apple',
             'Qué significa en el uso real': 'Integración con pantalla de bloqueo, Atajos y Notas de voz.',
-            'Limitación / salvedad': 'Sin transcripción en directo y sin Windows, Android ni Mac con Intel.',
+            'Limitación / salvedad': 'Transcripción en directo solo en inglés y otros 24 idiomas europeos, y sin Windows, Android ni Mac con Intel.',
           },
         ],
       },
@@ -2027,7 +2027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Usuarios de Windows, Android y Mac con Intel.** Ninguno está admitido ni previsto.',
           '**Dueños de iPhone antiguos.** El iPhone 11 y los anteriores no están admitidos.',
-          '**Quienes necesiten subtítulos en directo.** Transcribe después de que termines de grabar.',
+          '**Quienes necesiten subtítulos en directo en chino, japonés, coreano u otros idiomas no europeos.** Esos idiomas se transcriben después de que termines de grabar.',
           '**Quienes exijan código abierto.** El código es cerrado; mira las alternativas abiertas de la tabla.',
         ],
       },
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Transcribe en tiempo real?',
-            a: 'No. El texto aparece poco a poco durante la transcripción, pero solo después de terminar la grabación.',
+            a: 'Sí, en inglés y otros 24 idiomas europeos. Según el desarrollador, desde la versión 1.9.4 de iPhone (6 de noviembre de 2026) el texto aparece mientras hablas con la app en pantalla, y la grabadora de reuniones de Mac muestra una transcripción en directo. El chino, el japonés, el coreano y otros idiomas se transcriben al terminar la grabación.',
           },
           {
             q: '¿Quién está detrás?',
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           'Whisper Notes encaja si quieres transcribir de forma privada y sin suscripción en un iPhone o un Mac con Apple silicon: se instala como cualquier app, etiqueta a los hablantes y, según su propia versión, mantiene el audio en el dispositivo.',
-          'Las salvedades son la transparencia y el alcance: código cerrado, ningún fabricante nombrado en el sitio, cifras de velocidad y precisión que son del propio fabricante, y sin transcripción en directo ni plataformas ajenas a Apple. Prueba el nivel gratis de Mac antes de comprar.',
+          'Las salvedades son la transparencia y el alcance: código cerrado, ningún fabricante nombrado en el sitio, cifras de velocidad y precisión que son del propio fabricante, transcripción en directo solo en 25 idiomas europeos y sin plataformas ajenas a Apple. Prueba el nivel gratis de Mac antes de comprar.',
         ],
       },
       sources: {
@@ -2092,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-pt.webp',
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Vale a pena comprar o Whisper Notes para transcrição offline no iPhone ou no Mac?',
         answer:
-          'Provavelmente, se você tem um iPhone recente ou um Mac com Apple silicon e quer transcrições privadas com rótulos de falante sem assinatura. Antes, confira três coisas: ele é só para Apple, é de código fechado e não transcreve ao vivo enquanto você fala.',
+          'Provavelmente, se você tem um iPhone recente ou um Mac com Apple silicon e quer transcrições privadas com rótulos de falante sem assinatura. Antes, confira três coisas: ele é só para Apple, é de código fechado e só transcreve ao vivo enquanto você fala em inglês e outros 24 idiomas europeus.',
         bullets: [
           'Compra única de R$ 19,90 na App Store brasileira para iPhone, iPad e a versão da Mac App Store; um download separado para Mac é grátis até 5.000 palavras por semana ou US$ 14 (USD) uma vez.',
           'Três modelos (Parakeet, Whisper, SenseVoice) com mais de 100 idiomas anunciados.',
@@ -2134,7 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O download para Mac acrescenta ditado por voz, gravação de reuniões e um assistente de IA no dispositivo.',
           'Exige um iPhone 12 ou mais novo com iOS 18, ou um Mac com Apple silicon; sem Mac com Intel, Windows ou Android.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -2171,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Versão analisada: iOS 1.8.8 (18 de setembro de 2026) e download direto para Mac 1.6.3 (6 de outubro de 2026); a atualização mais recente tem menos de duas semanas, então o aviso de projeto parado não se aplica.',
+          'Versão analisada: iOS 1.8.8 (18 de setembro de 2026) e download direto para Mac 1.6.3 (6 de outubro de 2026), com os dados de transcrição ao vivo conferidos no iOS 1.9.6 (20 de novembro de 2026) e no Mac 1.6.9 (19 de novembro de 2026); a atualização mais recente tem menos de duas semanas, então o aviso de projeto parado não se aplica.',
           'Licença e preço: proprietária, código fechado; R$ 19,90 uma vez na App Store brasileira e um download para Mac que é grátis até 5.000 palavras por semana ou US$ 14 (USD) uma vez.',
           'Plataformas: iPhone 12 ou mais novo com iOS 18, iPad e Macs com Apple silicon.',
           'Destaques: rótulos de falante, três famílias de modelos, ditado por voz e gravação de reuniões no Mac.',
@@ -2205,7 +2205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Licença', 'Whisper Notes': 'Proprietária, código fechado' },
           { 'Atributo': 'Execução', 'Whisper Notes': 'No dispositivo, offline; modelos baixados no app' },
           { 'Atributo': 'Idiomas', 'Whisper Notes': 'Mais de 100 anunciados; o Parakeet cobre 25 europeus' },
-          { 'Atributo': 'Transcrição em tempo real', 'Whisper Notes': 'Não; o texto aparece depois de parar a gravação' },
+          { 'Atributo': 'Transcrição em tempo real', 'Whisper Notes': 'Sim em 25 idiomas europeus; os demais depois de parar' },
           { 'Atributo': 'Rótulos de falante', 'Whisper Notes': 'Sim, no iPhone e no Mac' },
           { 'Atributo': 'Utilizável só com CPU', 'Whisper Notes': 'Não; exige Apple silicon ou um iPhone recente' },
           { 'Atributo': 'Servidor de API local', 'Whisper Notes': 'Não; o download para Mac tem CLI e servidor MCP' },
@@ -2307,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vantagem': 'App nativo da Apple',
             'O que significa no uso real': 'Integração com tela de bloqueio, Atalhos e Gravador de Voz.',
-            'Limitação / ressalva': 'Sem transcrição ao vivo e sem Windows, Android ou Mac com Intel.',
+            'Limitação / ressalva': 'Transcrição ao vivo só em inglês e outros 24 idiomas europeus, e sem Windows, Android ou Mac com Intel.',
           },
         ],
       },
@@ -2374,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Usuários de Windows, Android e Mac com Intel.** Nenhum é suportado nem planejado.',
           '**Donos de iPhones antigos.** O iPhone 11 e os anteriores não são suportados.',
-          '**Quem precisa de legendas ao vivo.** Ele transcreve depois que você para de gravar.',
+          '**Quem precisa de legendas ao vivo em chinês, japonês, coreano ou outros idiomas não europeus.** Esses idiomas são transcritos depois que você para de gravar.',
           '**Quem exige código aberto.** O código é fechado; veja as alternativas abertas da tabela.',
         ],
       },
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ele transcreve em tempo real?',
-            a: 'Não. O texto aparece aos poucos durante a transcrição, mas só depois que você termina a gravação.',
+            a: 'Sim, em inglês e outros 24 idiomas europeus. Segundo o desenvolvedor, desde a versão 1.9.4 do iPhone (6 de novembro de 2026) o texto aparece enquanto você fala, com o app na tela, e o gravador de reuniões do Mac mostra uma transcrição ao vivo. Chinês, japonês, coreano e outros idiomas são transcritos depois que você para de gravar.',
           },
           {
             q: 'Quem faz o app?',
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito',
         content: [
           'O Whisper Notes serve se você quer transcrever com privacidade e sem assinatura em um iPhone ou em um Mac com Apple silicon: ele se instala como qualquer app, identifica os falantes e, pela própria descrição, mantém o áudio no dispositivo.',
-          'As ressalvas são transparência e alcance: código fechado, nenhum fabricante nomeado no site, números de velocidade e precisão que são do próprio fabricante e nenhuma transcrição ao vivo ou plataforma fora da Apple. Teste o nível grátis do Mac antes de comprar.',
+          'As ressalvas são transparência e alcance: código fechado, nenhum fabricante nomeado no site, números de velocidade e precisão que são do próprio fabricante transcrição ao vivo só em 25 idiomas europeus e nenhuma plataforma fora da Apple. Teste o nível grátis do Mac antes de comprar.',
         ],
       },
       sources: {
@@ -2439,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-ar.webp',
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يستحق Whisper Notes الشراء للنسخ دون اتصال على iPhone أو Mac؟',
         answer:
-          'غالبًا نعم، إن كان لديك iPhone حديث أو Mac بمعالج Apple silicon وتريد نسخًا خاصًا مع تمييز المتحدثين ودون اشتراك. تحقق أولًا من ثلاثة أمور: هو لأجهزة Apple فقط، ومغلق المصدر، ولا ينسخ مباشرة أثناء حديثك.',
+          'غالبًا نعم، إن كان لديك iPhone حديث أو Mac بمعالج Apple silicon وتريد نسخًا خاصًا مع تمييز المتحدثين ودون اشتراك. تحقق أولًا من ثلاثة أمور: هو لأجهزة Apple فقط، ومغلق المصدر، ولا ينسخ مباشرة أثناء حديثك إلا بالإنجليزية و24 لغة أوروبية أخرى.',
         bullets: [
           'شراء لمرة واحدة بسعر 7.99 دولار في App Store لأجهزة iPhone وiPad ونسخة Mac App Store؛ وتنزيل Mac منفصل مجاني حتى 5,000 كلمة أسبوعيًا أو 14 دولارًا لمرة واحدة.',
           'ثلاثة نماذج (Parakeet وWhisper وSenseVoice) مع أكثر من 100 لغة بحسب الموقع.',
@@ -2481,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يضيف تنزيل Mac الكتابة الصوتية وتسجيل الاجتماعات ومساعد ذكاء اصطناعي على الجهاز.',
           'يتطلب iPhone 12 أو أحدث مع iOS 18، أو Mac بمعالج Apple silicon؛ ولا يدعم Mac بمعالج Intel ولا Windows ولا Android.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الإصدار الذي راجعناه: iOS 1.8.8 (18 سبتمبر 2026) وتنزيل Mac المباشر 1.6.3 (6 أكتوبر 2026)؛ وأحدث تحديث عمره أقل من أسبوعين، لذا لا ينطبق تحذير المشروع الهادئ.',
+          'الإصدار الذي راجعناه: iOS 1.8.8 (18 سبتمبر 2026) وتنزيل Mac المباشر 1.6.3 (6 أكتوبر 2026)، مع التحقق من تفاصيل النسخ المباشر على iOS 1.9.6 (20 نوفمبر 2026) وMac 1.6.9 (19 نوفمبر 2026)؛ وأحدث تحديث عمره أقل من أسبوعين، لذا لا ينطبق تحذير المشروع الهادئ.',
           'الترخيص والسعر: مملوك ومغلق المصدر؛ 7.99 دولار لمرة واحدة في App Store الأمريكي، وتنزيل لـ Mac مجاني حتى 5,000 كلمة أسبوعيًا أو 14 دولارًا لمرة واحدة.',
           'المنصات: iPhone 12 أو أحدث مع iOS 18، وiPad، وأجهزة Mac بمعالج Apple silicon.',
           'أبرز الميزات: تمييز المتحدثين وثلاث عائلات نماذج، والكتابة الصوتية وتسجيل الاجتماعات على Mac.',
@@ -2552,7 +2552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'الترخيص', 'Whisper Notes': 'مملوك، مغلق المصدر' },
           { 'الخاصية': 'مكان التشغيل', 'Whisper Notes': 'على الجهاز دون اتصال؛ تُنزَّل النماذج داخل التطبيق' },
           { 'الخاصية': 'اللغات', 'Whisper Notes': 'أكثر من 100 بحسب الموقع؛ ويغطي Parakeet 25 لغة أوروبية' },
-          { 'الخاصية': 'النسخ في الوقت الحقيقي', 'Whisper Notes': 'لا؛ يظهر النص بعد إيقاف التسجيل' },
+          { 'الخاصية': 'النسخ في الوقت الحقيقي', 'Whisper Notes': 'نعم في 25 لغة أوروبية؛ والباقي بعد إيقاف التسجيل' },
           { 'الخاصية': 'تمييز المتحدثين', 'Whisper Notes': 'نعم، على iPhone وMac' },
           { 'الخاصية': 'يعمل على CPU فقط', 'Whisper Notes': 'لا؛ يحتاج Apple silicon أو iPhone حديثًا' },
           { 'الخاصية': 'خادم API محلي', 'Whisper Notes': 'لا؛ وتنزيل Mac يضم أداة CLI وخادم MCP' },
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'تطبيق أصيل لأجهزة Apple',
             'ما تعنيه في الاستخدام الفعلي': 'تكامل مع شاشة القفل والاختصارات والمذكرات الصوتية.',
-            'القيد / تنبيه': 'لا نسخ مباشر، ولا Windows أو Android أو Mac بمعالج Intel.',
+            'القيد / تنبيه': 'النسخ المباشر أثناء الحديث بالإنجليزية و24 لغة أوروبية أخرى فقط، ولا Windows أو Android أو Mac بمعالج Intel.',
           },
         ],
       },
@@ -2721,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**مستخدمو Windows وAndroid وMac بمعالج Intel.** لا شيء منها مدعوم أو مخطط له.',
           '**أصحاب أجهزة iPhone القديمة.** لا يُدعم iPhone 11 وما قبله.',
-          '**من يحتاجون ترجمات مباشرة.** ينسخ التطبيق بعد أن توقف التسجيل.',
+          '**من يحتاجون ترجمات مباشرة بالصينية أو اليابانية أو الكورية أو لغات غير أوروبية أخرى.** تُنسخ هذه اللغات بعد أن توقف التسجيل.',
           '**من يشترطون المصدر المفتوح.** الشيفرة مغلقة؛ راجع البدائل المفتوحة في الجدول.',
         ],
       },
@@ -2743,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ينسخ في الوقت الحقيقي؟',
-            a: 'لا. يظهر النص تدريجيًا أثناء النسخ، لكن بعد أن تنهي التسجيل.',
+            a: 'نعم، بالإنجليزية و24 لغة أوروبية أخرى. يقول المطوّر إنه منذ إصدار iPhone 1.9.4 (6 نوفمبر 2026) يظهر النص أثناء حديثك ما دام التطبيق على الشاشة، ويعرض مسجّل الاجتماعات على Mac نصًا مباشرًا. أما الصينية واليابانية والكورية وغيرها فتُنسخ بعد أن توقف التسجيل.',
           },
           {
             q: 'من يقف خلفه؟',
@@ -2756,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة',
         content: [
           'يناسب Whisper Notes من يريد نسخًا خاصًا ودون اشتراك على iPhone أو Mac بمعالج Apple silicon: يُثبَّت مثل أي تطبيق، ويميّز المتحدثين، ويبقي الصوت على الجهاز بحسب وصفه هو.',
-          'التحفظات تتعلق بالشفافية والنطاق: مغلق المصدر، ولا اسم صانع على الموقع، وأرقام السرعة والدقة من الصانع نفسه، ولا نسخ مباشر ولا منصات غير Apple. جرّب الشريحة المجانية على Mac قبل الشراء.',
+          'التحفظات تتعلق بالشفافية والنطاق: مغلق المصدر، ولا اسم صانع على الموقع، وأرقام السرعة والدقة من الصانع نفسه، والنسخ المباشر مقتصر على 25 لغة أوروبية، ولا منصات غير Apple. جرّب الشريحة المجانية على Mac قبل الشراء.',
         ],
       },
       sources: {
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-02',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-notes-review-hero-ko.webp',
@@ -2820,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'iPhone이나 Mac에서 오프라인 전사를 하려고 Whisper Notes를 구매할 만한가요?',
         answer:
-          '최신 iPhone이나 Apple silicon Mac이 있고 구독 없이 화자 구분이 되는 비공개 전사를 원한다면 아마도 그렇습니다. 먼저 세 가지를 확인하십시오. Apple 기기 전용이고, 비공개 소스이며, 말하는 동안 실시간으로 전사하지 않는다는 점입니다.',
+          '최신 iPhone이나 Apple silicon Mac이 있고 구독 없이 화자 구분이 되는 비공개 전사를 원한다면 아마도 그렇습니다. 먼저 세 가지를 확인하십시오. Apple 기기 전용이고, 비공개 소스이며, 말하는 동안의 실시간 전사는 영어와 다른 유럽 언어 24개에 한정된다는 점입니다.',
         bullets: [
           '한국 App Store에서 6,000원 일회성 구매로 iPhone, iPad, Mac App Store 버전에 쓸 수 있고, 별도로 배포되는 Mac 버전은 주당 5,000단어까지 무료이거나 14달러(USD) 일회성입니다.',
           '세 가지 모델(Parakeet, Whisper, SenseVoice)로 100개 이상의 언어를 지원한다고 합니다.',
@@ -2828,7 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac 내려받기 버전에는 음성 입력, 회의 녹음, 기기 내 AI 어시스턴트가 추가됩니다.',
           'iOS 18의 iPhone 12 이상 또는 Apple silicon Mac이 필요하며 Intel Mac, Windows, Android는 지원하지 않습니다.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-02',
       },
     },
     toc: [
@@ -2865,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '검토한 버전: iOS 1.8.8(2026년 9월 18일)과 Mac 직접 내려받기 1.6.3(2026년 10월 6일)입니다. 최신 업데이트가 2주 이내이므로 업데이트 정체 경고는 적용되지 않습니다.',
+          '검토한 버전: iOS 1.8.8(2026년 9월 18일)과 Mac 직접 내려받기 1.6.3(2026년 10월 6일)이며, 실시간 전사 관련 내용은 iOS 1.9.6(2026년 11월 20일)과 Mac 1.6.9(2026년 11월 19일)로 확인했습니다. 최신 업데이트가 2주 이내이므로 업데이트 정체 경고는 적용되지 않습니다.',
           '라이선스와 가격: 독점, 비공개 소스이며 한국 App Store에서 6,000원 일회성입니다. 별도 배포되는 Mac 버전은 주당 5,000단어까지 무료이거나 14달러(USD) 일회성입니다.',
           '플랫폼: iOS 18의 iPhone 12 이상, iPad, Apple silicon Mac.',
           '주요 기능: 화자 구분, 세 가지 모델 계열, Mac의 음성 입력과 회의 녹음.',
@@ -2899,7 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '라이선스', 'Whisper Notes': '독점, 비공개 소스' },
           { '항목': '실행 위치', 'Whisper Notes': '기기에서 오프라인 실행. 모델은 앱에서 내려받음' },
           { '항목': '언어', 'Whisper Notes': '100개 이상이라고 안내. Parakeet은 유럽 25개 언어' },
-          { '항목': '실시간 전사', 'Whisper Notes': '미지원. 녹음을 멈춘 뒤 텍스트가 나타남' },
+          { '항목': '실시간 전사', 'Whisper Notes': '유럽 언어 25개 지원. 그 밖은 녹음 후' },
           { '항목': '화자 구분', 'Whisper Notes': '지원(iPhone과 Mac)' },
           { '항목': 'CPU만으로 사용 가능', 'Whisper Notes': '불가. Apple silicon 또는 최신 iPhone 필요' },
           { '항목': '로컬 API 서버', 'Whisper Notes': '없음. Mac 직접 버전에 CLI와 MCP 서버 있음' },
@@ -3001,7 +3001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '네이티브 Apple 앱',
             '실제 사용에서의 의미': '잠금 화면, 단축어, 음성 메모와 연동됩니다.',
-            '한계 / 유의 사항': '실시간 전사가 없고 Windows, Android, Intel Mac은 지원하지 않습니다.',
+            '한계 / 유의 사항': '실시간 전사는 영어와 다른 유럽 언어 24개에서만 되고 Windows, Android, Intel Mac은 지원하지 않습니다.',
           },
         ],
       },
@@ -3068,7 +3068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Windows, Android, Intel Mac 사용자.** 어느 것도 지원하거나 계획되어 있지 않습니다.',
           '**오래된 iPhone 사용자.** iPhone 11 이하는 지원하지 않습니다.',
-          '**실시간 자막이 필요한 사람.** 녹음을 멈춘 뒤에 전사합니다.',
+          '**중국어, 일본어, 한국어 등 유럽 외 언어로 실시간 자막이 필요한 사람.** 이 언어들은 녹음을 멈춘 뒤에 전사합니다.',
           '**오픈소스가 필수인 사람.** 코드가 비공개이니 표의 오픈소스 대안을 살펴보십시오.',
         ],
       },
@@ -3090,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '실시간으로 전사하나요?',
-            a: '아니요. 전사하는 동안 텍스트가 조금씩 나타나지만, 녹음을 끝낸 뒤의 일입니다.',
+            a: '예, 영어와 다른 유럽 언어 24개에서 가능합니다. 개발자에 따르면 iPhone 버전 1.9.4(2026년 11월 6일)부터 앱이 화면에 있는 동안 말하는 대로 텍스트가 나타나고, Mac 회의 녹음기도 실시간 전사를 보여 줍니다. 중국어, 일본어, 한국어 등은 녹음을 멈춘 뒤에 전사됩니다.',
           },
           {
             q: '누가 만들었나요?',
@@ -3103,7 +3103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '결론',
         content: [
           'iPhone이나 Apple silicon Mac에서 구독 없이 비공개로 전사하고 싶다면 Whisper Notes가 잘 맞습니다. 일반 앱처럼 설치되고, 화자를 구분하며, 자체 설명에 따르면 오디오를 기기에 둡니다.',
-          '유의할 점은 투명성과 범위입니다. 비공개 소스이고, 사이트에 제작자가 없으며, 속도와 정확도 수치가 제공자 자체의 것이고, 실시간 전사와 Apple 외 플랫폼이 없습니다. 구매 전에 Mac 무료 구간으로 먼저 써 보십시오.',
+          '유의할 점은 투명성과 범위입니다. 비공개 소스이고, 사이트에 제작자가 없으며, 속도와 정확도 수치가 제공자 자체의 것이고, 실시간 전사가 유럽 언어 25개에 한정되며 Apple 외 플랫폼이 없습니다. 구매 전에 Mac 무료 구간으로 먼저 써 보십시오.',
         ],
       },
       sources: {
