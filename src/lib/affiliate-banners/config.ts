@@ -2,8 +2,18 @@
 // To switch the pilot off: set NEXT_PUBLIC_AFF_BANNERS=false in Vercel (Production) and redeploy; or add groups to AFF_BANNER_OPT_OUT.
 export const AFF_BANNERS_ON = process.env.NEXT_PUBLIC_AFF_BANNERS !== 'false'
 
-/** Current pilot phase (brief 5.3): 1 = all treated groups at AP2, 2 = placement rotation, 3+ = merchant tests. Bump to start the next phase. */
-export const AFF_BANNER_PHASE = 1
+/** Current pilot phase (brief 5.3): 1 = all treated groups at AP2, 2 = every treated group at AP1 (no rotation), 3+ = merchant tests. Bump to start the next phase. */
+export const AFF_BANNER_PHASE = 2
+
+/**
+ * First FULL Berlin day of phase 2 (YYYY-MM-DD). Before it the phase 1 assignment applies (AFF_BANNER_GROUPS_PHASE1 / AFF_BANNER_CONTROLS_PHASE1, every
+ * treated group at AP2); from it the phase 2 assignment (AFF_BANNER_GROUPS / AFF_BANNER_CONTROLS, every treated page at AP1). Used by the
+ * reading side (Heisenberg OS 13.4, phases.ts, the report): it decides which list of groups a day's numbers belong to.
+ * The SITE itself switches when this code is deployed, not at this date (the pages are static). So: deploy on the evening of the day BEFORE this date;
+ * that deploy day is a transition day and is read as neither phase. Set this date in the same commit that ships phase 2.
+ * Check: banner events carry a `phase` property; Heisenberg 13.4 warns when the phases seen in the events contradict this date.
+ */
+export const AFF_BANNER_PHASE2_START = '2026-12-03'
 
 /** Page groups opted out (stop rule or manual pause). English paths. */
 export const AFF_BANNER_OPT_OUT: ReadonlySet<string> = new Set<string>([])

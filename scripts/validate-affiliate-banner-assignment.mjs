@@ -1,15 +1,19 @@
 #!/usr/bin/env node
-// Checks the affiliate-banner pilot assignment (src/lib/affiliate-banners/assignment.ts): 52 treated groups (A1 13, A3 14,
-// B1 13, B3 12), 20 controls, no overlap with the promo pilot (groups or controls), every page exists and is an
+// Checks the affiliate-banner pilot assignment (src/lib/affiliate-banners/assignment.ts): 72 treated groups (18 per
+// cell), 27 controls, current URLs only, expansion reproducible from its seed, no overlap with the promo pilot (groups or controls), every page exists and is an
 // affiliate-regime page (affiliateDisclosure: true), controls are not treated. Run: npm run test:affiliate-banner-assignment
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createJiti } from 'jiti'
+import { assignExpansion, INPUT_FILE } from './assign-affiliate-banner-expansion.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const jiti = createJiti(import.meta.url, { tsconfigPaths: true })
-const { AFF_BANNER_GROUPS, AFF_BANNER_CONTROLS } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/assignment.ts'))
+const { AFF_BANNER_GROUPS, AFF_BANNER_CONTROLS, AFF_BANNER_GROUPS_PHASE1, AFF_BANNER_CONTROLS_PHASE1, AFF_BANNER_EXPANSION_GROUPS, AFF_BANNER_EXPANSION_CONTROLS } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/assignment.ts'))
+const { AFF_BANNER_PHASE2_START } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/config.ts'))
+const { phaseOfDay, assignmentOfPhase } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/phases.ts'))
+const { placementFor } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/lookup.ts'))
 const { PILOT_GROUPS, PILOT_CONTROLS } = await jiti.import(path.join(ROOT, 'src/lib/promo/pilot.ts'))
 const maps = {
   'local-llms': (await jiti.import(path.join(ROOT, 'src/lib/local-llms/slugs.ts'))).LLM_SLUG_TO_KEY,
@@ -22,12 +26,12 @@ const errors = []
 const fail = (m) => errors.push(m)
 
 const treated = Object.entries(AFF_BANNER_GROUPS)
-if (treated.length !== 52) fail(`expected 52 treated groups, got ${treated.length}`)
+if (treated.length !== 72) fail(`expected 72 treated groups, got ${treated.length}`)
 const per = {}
 for (const [, e] of treated) per[e.cell] = (per[e.cell] ?? 0) + 1
-const EXPECT = { A1: 13, A3: 14, B1: 13, B3: 12 }
+const EXPECT = { A1: 18, A3: 18, B1: 18, B3: 18 }
 for (const c of Object.keys(EXPECT)) if (per[c] !== EXPECT[c]) fail(`${c}: expected ${EXPECT[c]} groups, got ${per[c] ?? 0}`)
-if (AFF_BANNER_CONTROLS.length !== 20) fail(`expected 20 controls, got ${AFF_BANNER_CONTROLS.length}`)
+if (AFF_BANNER_CONTROLS.length !== 27) fail(`expected 27 controls, got ${AFF_BANNER_CONTROLS.length}`)
 if (new Set(AFF_BANNER_CONTROLS).size !== AFF_BANNER_CONTROLS.length) fail('duplicate controls')
 
 const promo = new Set([...Object.keys(PILOT_GROUPS), ...Object.values(PILOT_CONTROLS)])
@@ -35,6 +39,41 @@ const all = [...treated.map(([k]) => k), ...AFF_BANNER_CONTROLS]
 const treatedSet = new Set(treated.map(([k]) => k))
 for (const k of AFF_BANNER_CONTROLS) if (treatedSet.has(k)) fail(`${k}: is both treated and control`)
 for (const k of all) if (promo.has(k)) fail(`${k}: overlaps the promo pilot (groups or controls)`)
+
+// Phases: the frozen phase 1 lists (52 treated, 20 controls) plus the expansion (18 treated, 7 controls) are the phase 2 lists; the start day is a real date.
+{
+  const c1 = {}
+  for (const e of Object.values(AFF_BANNER_GROUPS_PHASE1)) c1[e.cell] = (c1[e.cell] ?? 0) + 1
+  if (Object.keys(AFF_BANNER_GROUPS_PHASE1).length !== 52 || JSON.stringify(c1) !== JSON.stringify({ A1: 13, A3: 14, B1: 13, B3: 12 })) fail(`phase 1 must stay 52 treated groups (A1 13, A3 14, B1 13, B3 12), got ${JSON.stringify(c1)}`)
+  if (AFF_BANNER_CONTROLS_PHASE1.length !== 20) fail(`phase 1 must stay 20 controls, got ${AFF_BANNER_CONTROLS_PHASE1.length}`)
+  if (Object.keys(AFF_BANNER_EXPANSION_GROUPS).length !== 20 || AFF_BANNER_EXPANSION_CONTROLS.length !== 7) fail('the expansion must be 20 treated groups and 7 controls')
+  for (const k of Object.keys(AFF_BANNER_EXPANSION_GROUPS)) if (AFF_BANNER_GROUPS_PHASE1[k]) fail(`${k}: in the phase 1 list and in the expansion`)
+  for (const k of AFF_BANNER_EXPANSION_CONTROLS) if (AFF_BANNER_CONTROLS_PHASE1.includes(k)) fail(`${k}: control in phase 1 and in the expansion`)
+  for (const [k, e] of Object.entries(AFF_BANNER_GROUPS_PHASE1)) if (AFF_BANNER_GROUPS[k]?.cell !== e.cell) fail(`${k}: the cell changed between phase 1 and phase 2`)
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(AFF_BANNER_PHASE2_START) || Number.isNaN(Date.parse(AFF_BANNER_PHASE2_START))) fail(`AFF_BANNER_PHASE2_START is not a date: ${AFF_BANNER_PHASE2_START}`)
+  else {
+    const d = new Date(AFF_BANNER_PHASE2_START + 'T00:00:00Z'); const before = new Date(d); before.setUTCDate(d.getUTCDate() - 1); const long = new Date(d); long.setUTCDate(d.getUTCDate() - 5)
+    const at = phaseOfDay(AFF_BANNER_PHASE2_START), tr = phaseOfDay(before.toISOString().slice(0, 10)), old = phaseOfDay(long.toISOString().slice(0, 10))
+    if (at.phase !== 2 || tr.phase !== null || !tr.transition || old.phase !== 1) fail('phaseOfDay: start day must be phase 2, the day before the transition day, earlier days phase 1')
+    if (assignmentOfPhase(1).controls.length !== 20 || assignmentOfPhase(2).controls.length !== 27) fail('assignmentOfPhase returns the wrong lists')
+  }
+}
+
+// Placement: phase 1 = every treated group at AP2, phase 2 = every treated group at AP1 (owner decision 2026-12-02, no rotation).
+for (const k of Object.keys(AFF_BANNER_GROUPS)) {
+  if (placementFor(k, 1) !== 'AP2') fail(`${k}: phase 1 must be AP2`)
+  if (placementFor(k, 2) !== 'AP1') fail(`${k}: phase 2 must be AP1`)
+}
+
+// A key must be the page's current URL: an old slug redirects, so its views and events are recorded under the new one.
+for (const k of all) {
+  const [, c, slug] = k.split('/')
+  if (maps[c] && !(slug in maps[c])) fail(`${k}: not a current URL slug`)
+}
+
+// A redirected address never renders the page, so it can neither show a banner nor serve as a control.
+const redirected = new Set([...fs.readFileSync(path.join(ROOT, 'next.config.ts'), 'utf8').matchAll(/source:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]))
+for (const k of all) if (redirected.has(k)) fail(`${k}: this address is redirected in next.config.ts`)
 
 const file = (k) => {
   const [, c, slug] = k.split('/')
@@ -46,6 +85,17 @@ for (const k of all) {
   if (!fs.existsSync(f)) { fail(`${k}: article file not found (${path.relative(ROOT, f)})`); continue }
   if (!fs.readFileSync(f, 'utf8').includes('affiliateDisclosure: true')) fail(`${k}: not an affiliate-regime page`)
 }
+// The 2026-12-01 expansion must match what the seeded script draws from its frozen input.
+const input = JSON.parse(fs.readFileSync(INPUT_FILE, 'utf8'))
+const drawn = assignExpansion(input)
+for (const k of input.removedAfterDraw ?? []) if (AFF_BANNER_GROUPS[k] || AFF_BANNER_PAGE_OFFERS[k]) fail(`${k}: removed after the draw but still treated or has offers`)
+if (Object.keys(AFF_BANNER_EXPANSION_GROUPS).length !== drawn.treated.length) fail('the expansion groups differ in number from the seeded draw')
+for (const r of drawn.treated) {
+  const e = AFF_BANNER_GROUPS[r.key]
+  if (!e || e.cell !== r.cell || e.tier !== r.tier) fail(`${r.key}: differs from the seeded draw (expected ${r.cell}, ${r.tier})`)
+  if (JSON.stringify(AFF_BANNER_PAGE_OFFERS[r.key]) !== JSON.stringify(r.offers)) fail(`${r.key}: offers differ from the expansion input`)
+}
+for (const r of drawn.controls) if (!AFF_BANNER_CONTROLS.includes(r.key)) fail(`${r.key}: should be a control (seeded draw)`)
 const u = '/power-local-llm/uncensored-local-llm-creative-writing-ethics'
 if (AFF_BANNER_GROUPS[u]) fail('the uncensored page was removed from the affiliate programme and must not be a treated group')
 

@@ -1,0 +1,447 @@
+{
+ "_note": "Frozen input of the 2026-12-01 expansion. Source of the page pool: article files with affiliateDisclosure: true (NOT the 142-page live list, which was not available). GSC clicks/impressions 2026-11-02..2026-11-29, all locales per English path. Offers and exclusions are editorial judgement.",
+ "seed": 20261108,
+ "controlShare": 0.275,
+ "candidates": [
+  {
+   "key": "/power-local-llm/asus-mini-pc-local-ai",
+   "clicks": 40,
+   "impressions": 1816,
+   "offers": [
+    "mini-pc",
+    "laptop"
+   ]
+  },
+  {
+   "key": "/power-local-llm/local-llm-voice-audio-compared",
+   "clicks": 38,
+   "impressions": 1916,
+   "offers": [
+    "software",
+    "laptop"
+   ]
+  },
+  {
+   "key": "/local-llms/enterprise-gpu-server-buying-guide",
+   "clicks": 18,
+   "impressions": 5735,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/power-local-llm/best-cloud-gpu-providers",
+   "clicks": 15,
+   "impressions": 2252,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-windows-laptop-local-llm-under-1500",
+   "clicks": 14,
+   "impressions": 970,
+   "offers": [
+    "laptop",
+    "mini-pc"
+   ]
+  },
+  {
+   "key": "/local-llms/best-llm-fine-tuning-framework",
+   "clicks": 13,
+   "impressions": 1157,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/local-llms/local-llm-pc-build-2000",
+   "clicks": 13,
+   "impressions": 761,
+   "offers": [
+    "gpu-24gb",
+    "gpu-budget"
+   ]
+  },
+  {
+   "key": "/local-llms/local-ai-code-review-vs-coderabbit",
+   "clicks": 11,
+   "impressions": 671,
+   "offers": [
+    "software",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-gpu-under-600-local-llm",
+   "clicks": 11,
+   "impressions": 657,
+   "offers": [
+    "gpu-budget",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/local-llms/local-llm-pc-build-1000",
+   "clicks": 10,
+   "impressions": 598,
+   "offers": [
+    "gpu-budget",
+    "mini-pc"
+   ]
+  },
+  {
+   "key": "/power-local-llm/runpod-review",
+   "clicks": 10,
+   "impressions": 1661,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-deepseek-distill-for-your-gpu",
+   "clicks": 10,
+   "impressions": 919,
+   "offers": [
+    "gpu-budget",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/smart-home/best-energy-monitoring-smart-plugs-2027",
+   "clicks": 10,
+   "impressions": 1507,
+   "offers": [
+    "smart-hub",
+    "mini-pc"
+   ]
+  },
+  {
+   "key": "/power-local-llm/vast-ai-review",
+   "clicks": 9,
+   "impressions": 4198,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/cursor-pro-vs-continue-dev",
+   "clicks": 7,
+   "impressions": 229,
+   "offers": [
+    "software",
+    "laptop"
+   ]
+  },
+  {
+   "key": "/prompt-bites/sglang-vs-vllm-local-serving",
+   "clicks": 7,
+   "impressions": 415,
+   "offers": [
+    "gpu-24gb",
+    "cloud-gpu"
+   ]
+  },
+  {
+   "key": "/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart",
+   "clicks": 5,
+   "impressions": 231,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/power-local-llm/local-llm-train-operate-compared",
+   "clicks": 4,
+   "impressions": 339,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+   "clicks": 3,
+   "impressions": 997,
+   "offers": [
+    "software",
+    "laptop"
+   ]
+  },
+  {
+   "key": "/power-local-llm/novita-ai-review",
+   "clicks": 3,
+   "impressions": 262,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-local-llm-reasoning-ui",
+   "clicks": 3,
+   "impressions": 376,
+   "offers": [
+    "software",
+    "mac"
+   ]
+  },
+  {
+   "key": "/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud",
+   "clicks": 2,
+   "impressions": 154,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-gpu-under-1000-local-llm",
+   "clicks": 2,
+   "impressions": 222,
+   "offers": [
+    "gpu-budget",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-ai-text-to-speech-for-content-creators",
+   "clicks": 1,
+   "impressions": 534,
+   "offers": [
+    "software",
+    "laptop"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour",
+   "clicks": 1,
+   "impressions": 402,
+   "offers": [
+    "cloud-gpu",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/best-gpu-local-llm-uae-price",
+   "clicks": 1,
+   "impressions": 153,
+   "offers": [
+    "gpu-budget",
+    "gpu-24gb"
+   ]
+  },
+  {
+   "key": "/prompt-bites/fine-tuning-7b-model-locally-hardware",
+   "clicks": 1,
+   "impressions": 203,
+   "offers": [
+    "gpu-24gb",
+    "cloud-gpu"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "key": "/local-llms/best-llm-api-gateway",
+   "clicks": 32,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/best-web-hosting",
+   "clicks": 23,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/local-llms/best-ai-agent-framework",
+   "clicks": 16,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/local-llms/best-ai-code-review-tools",
+   "clicks": 14,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/prompt-bites/best-local-llm-legal-medical-privacy",
+   "clicks": 11,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/best-pii-redaction-tool-local-llm",
+   "clicks": 11,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/local-llms/best-llm-evaluation-tools",
+   "clicks": 9,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/best-affiliate-tools-ai-developers-2026",
+   "clicks": 8,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/best-ai-marketing-software-enterprise",
+   "clicks": 8,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/smart-home/best-smart-thermostats-local-ai-2027",
+   "clicks": 8,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/local-llms/best-vector-database",
+   "clicks": 5,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
+   "clicks": 4,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/best-ai-courses-certifications-2026",
+   "clicks": 4,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/local-llms/best-llm-observability-tools",
+   "clicks": 3,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
+   "clicks": 3,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+   "clicks": 3,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/prompt-bites/best-model-merging-tool-mergekit",
+   "clicks": 3,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/arbiter-local-ai-chat-review",
+   "clicks": 2,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/enterprise-rag-vector-database-deployment-guide",
+   "clicks": 2,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/local-llm-software-directory",
+   "clicks": 2,
+   "reason": "address redirects to /directory (not an article page)"
+  },
+  {
+   "key": "/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma",
+   "clicks": 2,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-new-york",
+   "clicks": 2,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/power-local-llm/best-ai-hr-software-enterprise",
+   "clicks": 1,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/power-local-llm/local-pdf-parsers-compared",
+   "clicks": 1,
+   "reason": "none of the 13 offers fits the topic (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-california",
+   "clicks": 1,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-colorado",
+   "clicks": 1,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-new-jersey",
+   "clicks": 1,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-utah",
+   "clicks": 1,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/power-local-llm/aori-ai-personal-agent-review",
+   "clicks": 0,
+   "reason": "0 GSC clicks in 28 days"
+  },
+  {
+   "key": "/power-local-llm/clore-ai-review",
+   "clicks": 0,
+   "reason": "0 GSC clicks in 28 days"
+  },
+  {
+   "key": "/power-local-llm/local-llm-electricity-cost-balcony-solar",
+   "clicks": 0,
+   "reason": "0 GSC clicks in 28 days"
+  },
+  {
+   "key": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+   "clicks": 0,
+   "reason": "0 GSC clicks in 28 days"
+  },
+  {
+   "key": "/power-local-llm/voice-ai-writers-cloud-vs-local",
+   "clicks": 0,
+   "reason": "0 GSC clicks in 28 days"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-connecticut",
+   "clicks": 0,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-maine",
+   "clicks": 0,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-maryland",
+   "clicks": 0,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-new-hampshire",
+   "clicks": 0,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-vermont",
+   "clicks": 0,
+   "reason": "legal topic: no shop banner (judgement)"
+  },
+  {
+   "key": "/prompt-bites/is-balcony-solar-legal-virginia",
+   "clicks": 0,
+   "reason": "legal topic: no shop banner (judgement)"
+  }
+ ]
+}
