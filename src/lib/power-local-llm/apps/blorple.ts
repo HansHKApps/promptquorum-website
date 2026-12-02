@@ -1,19 +1,20 @@
-// Local AI App Directory — PocketLLM Lite (layer: mobile / Android, plus a browser edition)
+// Local AI App Directory — Blorple, formerly PocketLLM Lite until 2026-12-02 (layer: mobile / Android, plus a browser edition)
 // Added 2026-10-24. Re-verified 2026-12-01 after corrections from the maintainer (Prashant C), against GitHub release v1.0.61 (published
 // 2026-11-30T23:57Z; arm64-v8a / armeabi-v7a / x86_64 APKs + SHA256SUMS.txt), AUTHORS.md, SECURITY.md, README.md, docs/KNOWN_LIMITATIONS.md,
-// docs/DEVICE_COMPATIBILITY.md and pocketllm-lite.vercel.app.
+// docs/DEVICE_COMPATIBILITY.md and www.blorple.app.
 //  * GGUF runs on the phone via llama.cpp (llamadart): arm64-v8a and x86_64; armeabi-v7a is servers/OCR/documents only. Legacy Cactus still loads.
 //  * Production-signed since v1.0.60 (fingerprint in SECURITY.md); README/KNOWN_LIMITATIONS still carry the old debug-signed wording.
 //  * Only a Pixel 10 benchmarked (maintainer's own, 2026-11-26); v1.0.61 emulator-tested only. Not on Google Play.
 //  * HQ: IN — no address is stated; /terms section 16 names the laws and courts of India (owner HQ-flag rule 2026-11-15).
+// Renamed 2026-12-02 (maintainer email + blorple.app/blog/pocketllm-lite-is-now-blorple): same app/code/developer/package/signing key; repo now blorpleapp/blorple, site www.blorple.app; in-app name still PocketLLM Lite in v1.0.63. Old slugs 301 in next.config.ts.
 // founderReviewedDate: set on owner instruction 2026-12-01 after the maintainer's correction email. The email held no quote for publication,
 // so there is no `founder` record. Not tested hands-on.
 
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
-  slug: 'pocketllm-lite',
-  name: 'PocketLLM Lite',
+  slug: 'blorple',
+  name: 'Blorple (formerly PocketLLM Lite)',
   categories: ['general-chat-clients'],
   interfaces: ['mobile'], // the repo also ships a Next.js web edition (data in IndexedDB, needs your own Ollama/OpenAI-compatible endpoint); mobile is the primary product
   locality: 'hybrid', // on-device GGUF via llama.cpp OR your own Ollama / OpenAI-compatible endpoint; optional web search and model downloads
@@ -23,14 +24,14 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // README: memory is the limit; a 0.6B-1.7B Q4 model is roughly 0.4-1.2 GB; no fixed requirement
-  stars: 31, // GitHub API 2026-12-01
+  stars: 35, // GitHub API 2026-12-02
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['chat', 'phone'],
-  url: 'pocketllm-lite.vercel.app',
+  url: 'www.blorple.app',
   storeLinks: {
-    web: 'https://pocketllm-lite.vercel.app',
-    github: 'https://github.com/PocketLLM/pocketllm-lite',
+    web: 'https://www.blorple.app',
+    github: 'https://github.com/blorpleapp/blorple',
   },
   installEffort: 'installer',
   installOn: ['android'],
@@ -50,17 +51,17 @@ export const app: ToolRecord = {
   // leaves the phone), importModels (local folder import), modelDownloads (in-app catalog), voice (Whisper transcription + text-to-speech).
   // visionInput is only available when the selected model confirms it — left unset, never false.
   hqCountry: 'IN',
-  hqCountrySource: 'https://pocketllm-lite.vercel.app/terms',
+  hqCountrySource: 'https://www.blorple.app/terms',
   compare: { offline: true, importModels: true, modelDownloads: true, voice: true },
-  reviewSlug: 'pocketllm-lite-review',
+  reviewSlug: 'blorple-review',
   pqReview: {
     date: '2026-12-01',
     version: '1.0.61',
-    versionSourceUrl: 'https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61',
+    versionSourceUrl: 'https://github.com/blorpleapp/blorple/releases/tag/v1.0.61',
   },
   verdict: 'Worth a look for Android users who can sideload an APK and want an MIT-licensed, local-first chat and document app with GGUF models on the phone or their own server; held back by distribution outside Google Play, speed figures from a single phone measured by the maintainer and a current release tested only on an emulator.',
-  lastVerifiedDate: '2026-12-01',
+  lastVerifiedDate: '2026-12-02',
   founderReviewedDate: '2026-12-01',
-  lastUpstreamUpdate: '2026-12-01', // last push to main 2026-12-01T00:07Z; release v1.0.61 published 2026-11-30
-  lastUpstreamUpdateSource: 'https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61',
+  lastUpstreamUpdate: '2026-12-02', // last push to main 2026-12-02T02:34Z; release v1.0.63 published 2026-12-02T01:49Z
+  lastUpstreamUpdateSource: 'https://github.com/blorpleapp/blorple/releases/tag/v1.0.63',
 }

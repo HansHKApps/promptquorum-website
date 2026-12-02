@@ -1,7 +1,7 @@
-// PocketLLM Lite Review: Local-First AI Chat App for Android
-// Slug: pocketllm-lite-review
+// Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android
+// Slug: blorple-review
 // Companion to: pocketpal-ai-review, maid-review, local-llm-chat-assistants-compared
-// Sources: pocketllm-lite.vercel.app, github.com/PocketLLM/pocketllm-lite (README, AUTHORS.md, SECURITY.md, docs/*) and GitHub release v1.0.61
+// Sources: www.blorple.app, github.com/blorpleapp/blorple (README, AUTHORS.md, SECURITY.md, docs/*) and GitHub release v1.0.61
 // (published 2026-11-30), checked 2026-12-01 after corrections from the maintainer (Prashant C) — no hands-on testing. Conflicts: README and
 // KNOWN_LIMITATIONS still say debug-signed; SECURITY.md and the v1.0.60 notes disagree on whether Android 7/8 needs a reinstall.
 
@@ -13,26 +13,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-en.webp',
-    title: 'PocketLLM Lite Review: Local-First AI Chat App for Android',
-    seoTitle: 'PocketLLM Lite Review: Local-First AI Chat for Android',
+    heroImage: '/images/blorple-review-hero-en.webp',
+    title: 'Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android',
+    seoTitle: 'Blorple (formerly PocketLLM Lite): Android Local AI Review',
     intro:
-      "PocketLLM Lite is a free, MIT-licensed Android chat app that runs GGUF models on the phone or connects to your own Ollama or OpenAI-compatible server. It is created and maintained by Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); the code lives in the [PocketLLM GitHub organisation](https://github.com/PocketLLM/pocketllm-lite) and the product has its own site at [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). This review is based on that site, GitHub release v1.0.61 and the repository documents, checked on 1 December 2026 after the maintainer sent PromptQuorum corrections; PromptQuorum has not installed or tested the app.",
+      "Blorple is a free, MIT-licensed Android chat app that runs GGUF models on the phone or connects to your own Ollama or OpenAI-compatible server. It is created and maintained by Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); the code lives in the [blorpleapp GitHub organisation](https://github.com/blorpleapp/blorple) and the product has its own site at [www.blorple.app](https://www.blorple.app). This review is based on that site, GitHub release v1.0.61 and the repository documents, checked on 1 December 2026 after the maintainer sent PromptQuorum corrections; PromptQuorum has not installed or tested the app. Blorple was renamed from PocketLLM Lite on 2 December 2026; the maintainer says it is the same app, code and developer, and the old website and GitHub addresses redirect. The reviewed version is 1.0.61; version 1.0.63, released on 2 December 2026, is newer, was not reviewed and, according to the project, still shows the name PocketLLM Lite inside the app.",
     metaDescription:
-      "PocketLLM Lite review: free, MIT-licensed Android app that runs GGUF models on the phone or uses your Ollama server. Untested; sources checked.",
+      "Blorple review: free, MIT-licensed Android app that runs GGUF models on the phone or uses your Ollama server. Untested; sources checked.",
     twitterDescription:
-      "PocketLLM Lite review: a local-first Android chat app, on-device or via your own server. Free and MIT-licensed; what the sources confirm and what they do not.",
+      "Blorple review: a local-first Android chat app, on-device or via your own server. Free and MIT-licensed; what the sources confirm and what they do not.",
     audience:
       'Android users and tinkerers who want a local-first chat and document app and need to know what the project documents, what it admits is unverified and what it costs.',
     readTime: '6 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'PocketLLM Lite review',
+    primaryTerm: 'Blorple review',
     targetKeywords: [
       'pocketllm lite review',
+      'blorple android',
       'pocketllm lite android',
       'local ai chat app android',
       'offline llm app android',
@@ -43,10 +44,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite (version 1.0.61, released on 30 November 2026) is a free, open-source Android chat app that runs models on the phone or on a server you control.** On-device inference runs GGUF models through llama.cpp, and since v1.0.60 the APKs are signed with a production key; the release notes say v1.0.61 was not tested on a physical phone.",
+      "**Blorple (version 1.0.61, released on 30 November 2026) is a free, open-source Android chat app that runs models on the phone or on a server you control.** On-device inference runs GGUF models through llama.cpp, and since v1.0.60 the APKs are signed with a production key; the release notes say v1.0.61 was not tested on a physical phone.",
     quickAnswerTop: {
       en: {
-        question: 'Does PocketLLM Lite run AI models on the phone itself?',
+        question: 'Does Blorple run AI models on the phone itself?',
         answer:
           "Per the project, yes: GGUF models run through llama.cpp in the arm64-v8a APK and in the x86_64 build used for emulators. The maintainer reports on-device speeds from one phone, a Pixel 10, measured before v1.0.61. The 32-bit armeabi-v7a build works only through a server such as Ollama.",
         bullets: [
@@ -60,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Quick Answer', anchor: 'quick-answer' },
-      { label: 'What Is PocketLLM Lite?', anchor: 'what-is-pocketllm-lite' },
+      { label: 'What Is Blorple?', anchor: 'what-is-blorple' },
       { label: 'Get It', anchor: 'get-it' },
       { label: 'How to Get Started', anchor: 'getting-started' },
       { label: 'Features Confirmed by the Sources', anchor: 'key-features' },
@@ -79,7 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite is an MIT-licensed Android app that chats with models running on the phone or on your own Ollama or OpenAI-compatible server.' },
+  { type: 'one-sentence', text: 'Blorple is an MIT-licensed Android app that chats with models running on the phone or on your own Ollama or OpenAI-compatible server.' },
   { type: 'plain-terms', text: 'You install an APK from GitHub, download a small model into the app or point it at a server at home, and then chat or ask questions about your own documents without an account.' },
 ],
         items: ["Maintenance: version 1.0.61 was released on 30 November 2026, so no stale-project warning applies.","Cost: free, with no account, and per the README no ads or analytics SDKs.","Runtimes: GGUF models on the phone through llama.cpp, an Ollama server or any OpenAI-compatible endpoint; older Cactus bundles still load.","Signing: since v1.0.60 the APKs are signed with a production key; releases up to v1.0.58 used a debug certificate.","Maker: Prashant C, who is named as creator and lead maintainer."],
@@ -88,10 +89,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'What Is PocketLLM Lite?',
+        id: 'what-is-blorple',
+        title: 'What Is Blorple?',
         content: [
-  "**PocketLLM Lite is a local-first AI workspace for Android, built with Flutter, with a companion web edition.** The project describes it as an app where chats, documents, memories and models stay under the user's control; the GitHub repository was created on 9 December 2025, and the AUTHORS file names Prashant C as creator and lead maintainer.",
+  "**Blorple is a local-first AI workspace for Android, built with Flutter, with a companion web edition.** The project describes it as an app where chats, documents, memories and models stay under the user's control; the GitHub repository was created on 9 December 2025, and the AUTHORS file names Prashant C as creator and lead maintainer.",
   "It separates the app from the inference backend and offers three routes: GGUF models on the phone through llama.cpp (via the llamadart package), an Ollama server on loopback or a trusted local network, and any configurable OpenAI-compatible endpoint.",
 ],
       },
@@ -99,17 +100,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Get It',
         content: [
-  '**PocketLLM Lite is distributed as APK files on GitHub Releases, plus a browser edition; no store listing is linked and no iOS app is offered.**',
+  '**Blorple is distributed as APK files on GitHub Releases, plus a browser edition; no store listing is linked and no iOS app is offered.**',
 ],
         columns: ['Option', 'How to get it'],
         rows: [
-  { 'Option': 'Android, most phones', 'How to get it': "[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), about 161 MB, includes on-device inference" },
-  { 'Option': 'Android, older or x86', 'How to get it': "[armeabi-v7a and x86_64 APKs](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); the 32-bit armeabi-v7a build has no on-device inference, while x86_64 includes llama.cpp and is meant for emulators" },
-  { 'Option': 'Web edition', 'How to get it': '[Open the web app](https://pocketllm-lite.vercel.app/#/app); needs your own Ollama or OpenAI-compatible endpoint' },
-  { 'Option': 'Website', 'How to get it': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { 'Option': 'Source code', 'How to get it': '[GitHub repository](https://github.com/PocketLLM/pocketllm-lite), MIT license' },
+  { 'Option': 'Android, most phones', 'How to get it': "[arm64-v8a APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61), about 161 MB, includes on-device inference" },
+  { 'Option': 'Android, older or x86', 'How to get it': "[armeabi-v7a and x86_64 APKs](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61); the 32-bit armeabi-v7a build has no on-device inference, while x86_64 includes llama.cpp and is meant for emulators" },
+  { 'Option': 'Web edition', 'How to get it': '[Open the web app](https://www.blorple.app/#/app); needs your own Ollama or OpenAI-compatible endpoint' },
+  { 'Option': 'Website', 'How to get it': '[www.blorple.app](https://www.blorple.app)' },
+  { 'Option': 'Source code', 'How to get it': '[GitHub repository](https://github.com/blorpleapp/blorple), MIT license' },
 ],
-        note: "Version reviewed: 1.0.61, published on 30 November 2026 with a SHA256SUMS file; Android 7.0 (API 24) or newer is required. Since v1.0.60 the APKs are signed with a production key, certificate SHA-256 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, as published in [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). If you have a build up to v1.0.58 on Android 7 or 8, back up first: SECURITY.md says an uninstall is needed there, while the v1.0.60 release notes say it updates in place. The README and known-limitations file still carry older debug-signing wording. Installing needs permission for unknown sources. According to the README, a 0.6B to 1.7B model at Q4 is roughly a 0.4 to 1.2 GB download.",
+        note: "Version reviewed: 1.0.61, published on 30 November 2026 with a SHA256SUMS file; Android 7.0 (API 24) or newer is required. Since v1.0.60 the APKs are signed with a production key, certificate SHA-256 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, as published in [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md). If you have a build up to v1.0.58 on Android 7 or 8, back up first: SECURITY.md says an uninstall is needed there, while the v1.0.60 release notes say it updates in place. The README and known-limitations file still carry older debug-signing wording. Installing needs permission for unknown sources. According to the README, a 0.6B to 1.7B model at Q4 is roughly a 0.4 to 1.2 GB download.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -208,12 +209,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-  "PocketLLM Lite is an actively updated, MIT-licensed way to put a documented local-first chat and document workspace on an Android phone, with a clear choice between GGUF models on the device and your own server. It now has a named maintainer and production-signed APKs. It is still distributed outside Google Play, its speed figures come from one phone and the maintainer's own tests, and v1.0.61 was checked only on an emulator. It suits Android users who are comfortable sideloading an APK and testing it themselves; anyone who needs a store-distributed app with performance verified on their own kind of phone should wait.",
+  "Blorple is an actively updated, MIT-licensed way to put a documented local-first chat and document workspace on an Android phone, with a clear choice between GGUF models on the device and your own server. It now has a named maintainer and production-signed APKs. It is still distributed outside Google Play, its speed figures come from one phone and the maintainer's own tests, and v1.0.61 was checked only on an emulator. It suits Android users who are comfortable sideloading an APK and testing it themselves; anyone who needs a store-distributed app with performance verified on their own kind of phone should wait.",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
-        items: ["[PocketLLM Lite website](https://pocketllm-lite.vercel.app) — features, privacy policy, FAQ, benchmarks and changelog, checked 1 December 2026.","[PocketLLM Lite v1.0.61 release](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK list and verification notes, published 30 November 2026.","[PocketLLM Lite repository](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [device compatibility](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) and [known limitations](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), checked 1 December 2026."],
+        items: ["[Blorple website](https://www.blorple.app) — features, privacy policy, FAQ, benchmarks and changelog, checked 1 December 2026.","[Blorple v1.0.61 release](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — APK list and verification notes, published 30 November 2026.","[Blorple repository](https://github.com/blorpleapp/blorple) — README, [AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md), [SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md), [device compatibility](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md) and [known limitations](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md), checked 1 December 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -229,25 +230,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'PocketLLM Lite Review: Local-First AI Chat App for Android',
+      headline: 'Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android',
       description:
-        "PocketLLM Lite review: a free, MIT-licensed Android chat app that runs GGUF models on the phone or uses your own Ollama or OpenAI-compatible server. Requirements, privacy and what the sources leave unconfirmed.",
-      url: 'https://www.promptquorum.com/power-local-llm/pocketllm-lite-review',
+        "Blorple review: a free, MIT-licensed Android chat app that runs GGUF models on the phone or uses your own Ollama or OpenAI-compatible server. Requirements, privacy and what the sources leave unconfirmed.",
+      url: 'https://www.promptquorum.com/power-local-llm/blorple-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: "2026-12-01",
+      dateModified: "2026-12-02",
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
       audience: { '@type': 'Audience', audienceType: 'Android users and developers evaluating a local-first AI chat app' },
       about: [
-        { '@type': 'Thing', name: 'PocketLLM Lite' },
+        { '@type': 'Thing', name: 'Blorple' },
         { '@type': 'Thing', name: 'On-device AI' },
         { '@type': 'Thing', name: 'Ollama' },
         { '@type': 'Thing', name: 'Android' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/pocketllm-lite-review' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/blorple-review' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
@@ -255,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: 'PocketLLM Lite Review', item: 'https://www.promptquorum.com/power-local-llm/pocketllm-lite-review' },
+        { '@type': 'ListItem', position: 3, name: 'Blorple Review', item: 'https://www.promptquorum.com/power-local-llm/blorple-review' },
       ],
     },
   },
@@ -263,26 +264,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-de.webp',
-    title: 'PocketLLM Lite im Test: Lokale KI-Chat-App für Android',
-    seoTitle: 'PocketLLM Lite im Test: Lokale KI-Chat-App für Android',
+    heroImage: '/images/blorple-review-hero-de.webp',
+    title: 'Blorple im Test (früher PocketLLM Lite): Lokale KI-Chat-App für Android',
+    seoTitle: 'Blorple im Test (früher PocketLLM Lite): Lokale KI-Chat-App für Android',
     intro:
-      "PocketLLM Lite ist eine kostenlose Android-Chat-App unter MIT-Lizenz, die GGUF-Modelle auf dem Telefon ausführt oder sich mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server verbindet. Entwickelt und gepflegt wird sie von Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); der Code liegt in der [GitHub-Organisation PocketLLM](https://github.com/PocketLLM/pocketllm-lite), und die Website ist [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Diese Rezension stützt sich auf die Website, die GitHub-Version v1.0.61 und die Dokumente im Repository, geprüft am 1. Dezember 2026, nachdem der Maintainer PromptQuorum Korrekturen geschickt hatte; PromptQuorum hat die App weder installiert noch getestet.",
+      "Blorple ist eine kostenlose Android-Chat-App unter MIT-Lizenz, die GGUF-Modelle auf dem Telefon ausführt oder sich mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server verbindet. Entwickelt und gepflegt wird sie von Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); der Code liegt in der [GitHub-Organisation blorpleapp](https://github.com/blorpleapp/blorple), und die Website ist [www.blorple.app](https://www.blorple.app). Diese Rezension stützt sich auf die Website, die GitHub-Version v1.0.61 und die Dokumente im Repository, geprüft am 1. Dezember 2026, nachdem der Maintainer PromptQuorum Korrekturen geschickt hatte; PromptQuorum hat die App weder installiert noch getestet. Blorple hieß bis zum 2. Dezember 2026 PocketLLM Lite; laut Entwickler sind App, Code und Entwickler gleich geblieben, und die alten Website- und GitHub-Adressen leiten weiter. Geprüft wurde Version 1.0.61; die neuere Version 1.0.63 vom 2. Dezember 2026 wurde nicht geprüft und zeigt in der App laut Projekt noch den Namen PocketLLM Lite.",
     metaDescription:
-      "PocketLLM Lite im Test: kostenlose Android-App (MIT), die GGUF-Modelle auf dem Telefon ausführt oder Ihren Ollama-Server nutzt. Ungetestet.",
+      "Blorple im Test: kostenlose Android-App (MIT), die GGUF-Modelle auf dem Telefon ausführt oder Ihren Ollama-Server nutzt. Ungetestet.",
     twitterDescription:
-      "PocketLLM Lite im Test: lokale Android-Chat-App, auf dem Gerät oder über Ihren eigenen Server. Gratis, MIT-Lizenz; was die Quellen bestätigen und was nicht.",
+      "Blorple im Test: lokale Android-Chat-App, auf dem Gerät oder über Ihren eigenen Server. Gratis, MIT-Lizenz; was die Quellen bestätigen und was nicht.",
     audience:
       'Android-Nutzer und Tüftler, die eine lokale Chat- und Dokument-App suchen und wissen müssen, was das Projekt dokumentiert, was es selbst als ungeprüft einräumt und was es kostet.',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'PocketLLM Lite Test',
+    primaryTerm: 'Blorple Test',
     targetKeywords: [
       'pocketllm lite test',
+      'blorple android',
       'pocketllm lite android',
       'lokale ki chat app android',
       'offline llm app android',
@@ -293,10 +295,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite (Version 1.0.61, veröffentlicht am 30. November 2026) ist eine kostenlose Open-Source-Chat-App für Android, die Modelle auf dem Telefon oder auf einem Server unter Ihrer Kontrolle ausführt.** Auf dem Gerät laufen GGUF-Modelle über llama.cpp, und seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert; laut Versionshinweisen wurde v1.0.61 nicht auf einem echten Telefon getestet.",
+      "**Blorple (Version 1.0.61, veröffentlicht am 30. November 2026) ist eine kostenlose Open-Source-Chat-App für Android, die Modelle auf dem Telefon oder auf einem Server unter Ihrer Kontrolle ausführt.** Auf dem Gerät laufen GGUF-Modelle über llama.cpp, und seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert; laut Versionshinweisen wurde v1.0.61 nicht auf einem echten Telefon getestet.",
     quickAnswerTop: {
       de: {
-        question: 'Führt PocketLLM Lite KI-Modelle auf dem Telefon selbst aus?',
+        question: 'Führt Blorple KI-Modelle auf dem Telefon selbst aus?',
         answer:
           "Laut Projekt ja: GGUF-Modelle laufen über llama.cpp in der APK für arm64-v8a und im x86_64-Build für Emulatoren. Der Maintainer nennt Geschwindigkeiten von nur einem Telefon, einem Pixel 10, gemessen vor v1.0.61. Der 32-Bit-Build armeabi-v7a funktioniert nur über einen Server wie Ollama.",
         bullets: [
@@ -310,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Kurzantwort', anchor: 'quick-answer' },
-      { label: 'Was ist PocketLLM Lite?', anchor: 'what-is-pocketllm-lite' },
+      { label: 'Was ist Blorple?', anchor: 'what-is-blorple' },
       { label: 'Bezugsquelle', anchor: 'get-it' },
       { label: 'So gelingt der Einstieg', anchor: 'getting-started' },
       { label: 'Von den Quellen bestätigte Funktionen', anchor: 'key-features' },
@@ -329,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite ist eine Android-App unter MIT-Lizenz, die mit Modellen chattet, die auf dem Telefon oder auf Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server laufen.' },
+  { type: 'one-sentence', text: 'Blorple ist eine Android-App unter MIT-Lizenz, die mit Modellen chattet, die auf dem Telefon oder auf Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server laufen.' },
   { type: 'plain-terms', text: 'Sie installieren eine APK von GitHub, laden ein kleines Modell in die App oder verweisen auf einen Server zu Hause und chatten dann oder stellen Fragen zu Ihren eigenen Dokumenten, ohne Konto.' },
 ],
         items: ["Pflege: Version 1.0.61 erschien am 30. November 2026; ein Warnhinweis auf ein verwaistes Projekt entfällt.","Kosten: kostenlos, ohne Konto und laut README ohne Werbung oder Analyse-SDKs.","Laufzeiten: GGUF-Modelle auf dem Telefon über llama.cpp, ein Ollama-Server oder ein beliebiger OpenAI-kompatibler Endpunkt; ältere Cactus-Pakete laden weiterhin.","Signatur: Seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert; Versionen bis v1.0.58 nutzten ein Debug-Zertifikat.","Hersteller: Prashant C, laut Projekt Urheber und leitender Maintainer."],
@@ -338,10 +340,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'Was ist PocketLLM Lite?',
+        id: 'what-is-blorple',
+        title: 'Was ist Blorple?',
         content: [
-  "**PocketLLM Lite ist ein lokal ausgerichteter KI-Arbeitsbereich für Android, mit Flutter entwickelt und ergänzt durch eine Web-Edition.** Das Projekt beschreibt die App als Ort, an dem Chats, Dokumente, Erinnerungen und Modelle unter der Kontrolle der Nutzer bleiben; das GitHub-Repository wurde am 9. Dezember 2025 angelegt, und die Datei AUTHORS nennt Prashant C als Urheber und leitenden Maintainer.",
+  "**Blorple ist ein lokal ausgerichteter KI-Arbeitsbereich für Android, mit Flutter entwickelt und ergänzt durch eine Web-Edition.** Das Projekt beschreibt die App als Ort, an dem Chats, Dokumente, Erinnerungen und Modelle unter der Kontrolle der Nutzer bleiben; das GitHub-Repository wurde am 9. Dezember 2025 angelegt, und die Datei AUTHORS nennt Prashant C als Urheber und leitenden Maintainer.",
   "Die App trennt sich vom Inferenz-Backend und bietet drei Wege: GGUF-Modelle auf dem Telefon über llama.cpp (per Paket llamadart), einen Ollama-Server per Loopback oder in einem vertrauenswürdigen lokalen Netz sowie einen frei konfigurierbaren OpenAI-kompatiblen Endpunkt.",
 ],
       },
@@ -349,17 +351,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Bezugsquelle',
         content: [
-  '**PocketLLM Lite wird als APK-Datei über GitHub Releases verteilt, dazu gibt es eine Browser-Edition; ein Store-Eintrag ist nicht verlinkt, und eine iOS-App gibt es nicht.**',
+  '**Blorple wird als APK-Datei über GitHub Releases verteilt, dazu gibt es eine Browser-Edition; ein Store-Eintrag ist nicht verlinkt, und eine iOS-App gibt es nicht.**',
 ],
         columns: ['Option', 'Bezug'],
         rows: [
-  { 'Option': 'Android, die meisten Telefone', 'Bezug': "[APK für arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), rund 161 MB, mit Inferenz auf dem Gerät" },
-  { 'Option': 'Android, ältere Geräte oder x86', 'Bezug': "[APKs für armeabi-v7a und x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); der 32-Bit-Build armeabi-v7a hat keine Inferenz auf dem Gerät, x86_64 enthält llama.cpp und ist für Emulatoren gedacht" },
-  { 'Option': 'Web-Edition', 'Bezug': '[Web-App öffnen](https://pocketllm-lite.vercel.app/#/app); braucht Ihren eigenen Ollama- oder OpenAI-kompatiblen Endpunkt' },
-  { 'Option': 'Website', 'Bezug': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { 'Option': 'Quellcode', 'Bezug': '[GitHub-Repository](https://github.com/PocketLLM/pocketllm-lite), MIT-Lizenz' },
+  { 'Option': 'Android, die meisten Telefone', 'Bezug': "[APK für arm64-v8a](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61), rund 161 MB, mit Inferenz auf dem Gerät" },
+  { 'Option': 'Android, ältere Geräte oder x86', 'Bezug': "[APKs für armeabi-v7a und x86_64](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61); der 32-Bit-Build armeabi-v7a hat keine Inferenz auf dem Gerät, x86_64 enthält llama.cpp und ist für Emulatoren gedacht" },
+  { 'Option': 'Web-Edition', 'Bezug': '[Web-App öffnen](https://www.blorple.app/#/app); braucht Ihren eigenen Ollama- oder OpenAI-kompatiblen Endpunkt' },
+  { 'Option': 'Website', 'Bezug': '[www.blorple.app](https://www.blorple.app)' },
+  { 'Option': 'Quellcode', 'Bezug': '[GitHub-Repository](https://github.com/blorpleapp/blorple), MIT-Lizenz' },
 ],
-        note: "Geprüfte Version: 1.0.61, veröffentlicht am 30. November 2026 mit einer Datei SHA256SUMS; erforderlich ist Android 7.0 (API 24) oder neuer. Seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert, Zertifikat-SHA-256 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, veröffentlicht in [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Wer auf Android 7 oder 8 eine Version bis v1.0.58 nutzt, sollte zuerst sichern: Laut SECURITY.md ist dort eine Deinstallation nötig, laut den Versionshinweisen zu v1.0.60 gelingt das Update direkt. README und Datei zu bekannten Einschränkungen enthalten noch ältere Angaben zur Debug-Signatur. Die Installation verlangt die Erlaubnis für unbekannte Quellen. Laut README ist ein Modell mit 0,6 bis 1,7 Mrd. Parametern bei Q4 ein Download von etwa 0,4 bis 1,2 GB.",
+        note: "Geprüfte Version: 1.0.61, veröffentlicht am 30. November 2026 mit einer Datei SHA256SUMS; erforderlich ist Android 7.0 (API 24) oder neuer. Seit v1.0.60 sind die APKs mit einem Produktionsschlüssel signiert, Zertifikat-SHA-256 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, veröffentlicht in [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md). Wer auf Android 7 oder 8 eine Version bis v1.0.58 nutzt, sollte zuerst sichern: Laut SECURITY.md ist dort eine Deinstallation nötig, laut den Versionshinweisen zu v1.0.60 gelingt das Update direkt. README und Datei zu bekannten Einschränkungen enthalten noch ältere Angaben zur Debug-Signatur. Die Installation verlangt die Erlaubnis für unbekannte Quellen. Laut README ist ein Modell mit 0,6 bis 1,7 Mrd. Parametern bei Q4 ein Download von etwa 0,4 bis 1,2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -458,12 +460,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-  "PocketLLM Lite ist ein aktiv gepflegter Weg unter MIT-Lizenz, einen dokumentierten, lokal ausgerichteten Chat- und Dokumentenarbeitsbereich auf ein Android-Telefon zu bringen, mit klarer Wahl zwischen GGUF-Modellen auf dem Gerät und Ihrem eigenen Server. Inzwischen gibt es einen namentlich genannten Maintainer und produktionssignierte APKs. Die App wird weiterhin außerhalb von Google Play verteilt, die Geschwindigkeitswerte stammen von einem Telefon aus eigenen Tests des Maintainers, und v1.0.61 wurde nur auf einem Emulator geprüft. Sie passt zu Android-Nutzern, die eine APK selbst installieren und testen; wer eine über einen Store verteilte App mit geprüfter Leistung auf dem eigenen Telefontyp braucht, sollte warten.",
+  "Blorple ist ein aktiv gepflegter Weg unter MIT-Lizenz, einen dokumentierten, lokal ausgerichteten Chat- und Dokumentenarbeitsbereich auf ein Android-Telefon zu bringen, mit klarer Wahl zwischen GGUF-Modellen auf dem Gerät und Ihrem eigenen Server. Inzwischen gibt es einen namentlich genannten Maintainer und produktionssignierte APKs. Die App wird weiterhin außerhalb von Google Play verteilt, die Geschwindigkeitswerte stammen von einem Telefon aus eigenen Tests des Maintainers, und v1.0.61 wurde nur auf einem Emulator geprüft. Sie passt zu Android-Nutzern, die eine APK selbst installieren und testen; wer eine über einen Store verteilte App mit geprüfter Leistung auf dem eigenen Telefontyp braucht, sollte warten.",
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
-        items: ["[Website von PocketLLM Lite](https://pocketllm-lite.vercel.app) — Funktionen, Datenschutzerklärung, FAQ, Benchmarks und Änderungsprotokoll, geprüft am 1. Dezember 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK-Liste und Prüfvermerke, veröffentlicht am 30. November 2026.","[Repository von PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [Gerätekompatibilität](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) und [bekannte Einschränkungen](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), geprüft am 1. Dezember 2026."],
+        items: ["[Website von Blorple](https://www.blorple.app) — Funktionen, Datenschutzerklärung, FAQ, Benchmarks und Änderungsprotokoll, geprüft am 1. Dezember 2026.","[Blorple v1.0.61](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — APK-Liste und Prüfvermerke, veröffentlicht am 30. November 2026.","[Repository von Blorple](https://github.com/blorpleapp/blorple) — README, [AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md), [SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md), [Gerätekompatibilität](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md) und [bekannte Einschränkungen](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md), geprüft am 1. Dezember 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -481,26 +483,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-es.webp',
-    title: 'Reseña de PocketLLM Lite: app de chat con IA local para Android',
-    seoTitle: 'Reseña de PocketLLM Lite: chat con IA local en Android',
+    heroImage: '/images/blorple-review-hero-es.webp',
+    title: 'Reseña de Blorple (antes PocketLLM Lite): app de chat con IA local para Android',
+    seoTitle: 'Blorple (antes PocketLLM Lite): reseña de IA local en Android',
     intro:
-      "PocketLLM Lite es una app de chat para Android, gratuita y con licencia MIT, que ejecuta modelos GGUF en el teléfono o se conecta a tu propio servidor Ollama o compatible con OpenAI. La crea y mantiene Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); el código está en la [organización PocketLLM de GitHub](https://github.com/PocketLLM/pocketllm-lite) y el producto tiene su sitio en [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Esta reseña se basa en ese sitio, la versión v1.0.61 de GitHub y los documentos del repositorio, revisados el 1 de diciembre de 2026 después de que el responsable enviara correcciones a PromptQuorum; PromptQuorum no ha instalado ni probado la app.",
+      "Blorple es una app de chat para Android, gratuita y con licencia MIT, que ejecuta modelos GGUF en el teléfono o se conecta a tu propio servidor Ollama o compatible con OpenAI. La crea y mantiene Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); el código está en la [organización blorpleapp de GitHub](https://github.com/blorpleapp/blorple) y el producto tiene su sitio en [www.blorple.app](https://www.blorple.app). Esta reseña se basa en ese sitio, la versión v1.0.61 de GitHub y los documentos del repositorio, revisados el 1 de diciembre de 2026 después de que el responsable enviara correcciones a PromptQuorum; PromptQuorum no ha instalado ni probado la app. Blorple se llamaba PocketLLM Lite hasta el 2 de diciembre de 2026; según el desarrollador, la app, el código y el desarrollador son los mismos, y las direcciones antiguas del sitio web y de GitHub redirigen. La versión revisada es la 1.0.61; la 1.0.63, del 2 de diciembre de 2026, es más reciente, no se ha revisado y, según el proyecto, dentro de la app aún muestra el nombre PocketLLM Lite.",
     metaDescription:
-      "Reseña de PocketLLM Lite: app Android gratis (MIT) que ejecuta modelos GGUF en el teléfono o usa tu servidor Ollama. Sin probar; fuentes revisadas.",
+      "Reseña de Blorple: app Android gratis (MIT) que ejecuta modelos GGUF en el teléfono o usa tu servidor Ollama. Sin probar; fuentes revisadas.",
     twitterDescription:
-      "Reseña de PocketLLM Lite: chat local para Android, en el dispositivo o con tu servidor. Gratis y con licencia MIT; qué confirman las fuentes y qué no.",
+      "Reseña de Blorple: chat local para Android, en el dispositivo o con tu servidor. Gratis y con licencia MIT; qué confirman las fuentes y qué no.",
     audience:
       'Usuarios de Android y aficionados que quieren una app de chat y documentos local y necesitan saber qué documenta el proyecto, qué admite que no está verificado y cuánto cuesta.',
     readTime: '6 min de lectura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'reseña de PocketLLM Lite',
+    primaryTerm: 'reseña de Blorple',
     targetKeywords: [
       'reseña pocketllm lite',
+      'blorple android',
       'pocketllm lite android',
       'app de chat con ia local android',
       'app llm sin conexión android',
@@ -511,10 +514,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite (versión 1.0.61, publicada el 30 de noviembre de 2026) es una app de chat para Android, gratuita y de código abierto, que ejecuta modelos en el teléfono o en un servidor que tú controlas.** En el dispositivo ejecuta modelos GGUF con llama.cpp y, desde la v1.0.60, los APK se firman con una clave de producción; según las notas de la versión, la v1.0.61 no se probó en un teléfono físico.",
+      "**Blorple (versión 1.0.61, publicada el 30 de noviembre de 2026) es una app de chat para Android, gratuita y de código abierto, que ejecuta modelos en el teléfono o en un servidor que tú controlas.** En el dispositivo ejecuta modelos GGUF con llama.cpp y, desde la v1.0.60, los APK se firman con una clave de producción; según las notas de la versión, la v1.0.61 no se probó en un teléfono físico.",
     quickAnswerTop: {
       es: {
-        question: '¿PocketLLM Lite ejecuta modelos de IA en el propio teléfono?',
+        question: '¿Blorple ejecuta modelos de IA en el propio teléfono?',
         answer:
           "Según el proyecto, sí: los modelos GGUF funcionan con llama.cpp en el APK arm64-v8a y en la compilación x86_64 para emuladores. El responsable publica velocidades de un solo teléfono, un Pixel 10, medidas antes de la v1.0.61. La compilación de 32 bits armeabi-v7a solo funciona con un servidor como Ollama.",
         bullets: [
@@ -528,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Respuesta rápida', anchor: 'quick-answer' },
-      { label: '¿Qué es PocketLLM Lite?', anchor: 'what-is-pocketllm-lite' },
+      { label: '¿Qué es Blorple?', anchor: 'what-is-blorple' },
       { label: 'Dónde conseguirlo', anchor: 'get-it' },
       { label: 'Cómo empezar', anchor: 'getting-started' },
       { label: 'Funciones confirmadas por las fuentes', anchor: 'key-features' },
@@ -547,7 +550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Puntos clave',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite es una app de Android con licencia MIT que conversa con modelos que se ejecutan en el teléfono o en tu propio servidor Ollama o compatible con OpenAI.' },
+  { type: 'one-sentence', text: 'Blorple es una app de Android con licencia MIT que conversa con modelos que se ejecutan en el teléfono o en tu propio servidor Ollama o compatible con OpenAI.' },
   { type: 'plain-terms', text: 'Instalas una APK desde GitHub, descargas un modelo pequeño en la app o la apuntas a un servidor en casa, y después chateas o haces preguntas sobre tus propios documentos sin cuenta.' },
 ],
         items: ["Mantenimiento: la versión 1.0.61 se publicó el 30 de noviembre de 2026, así que no procede ningún aviso de proyecto abandonado.","Coste: gratis, sin cuenta y, según el README, sin publicidad ni SDK de analítica.","Motores: modelos GGUF en el teléfono con llama.cpp, un servidor Ollama o cualquier endpoint compatible con OpenAI; los paquetes Cactus antiguos siguen cargando.","Firma: desde la v1.0.60 los APK se firman con una clave de producción; las versiones hasta la v1.0.58 usaban un certificado de depuración.","Autoría: Prashant C figura como creador y responsable principal."],
@@ -556,10 +559,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: '¿Qué es PocketLLM Lite?',
+        id: 'what-is-blorple',
+        title: '¿Qué es Blorple?',
         content: [
-  "**PocketLLM Lite es un espacio de trabajo de IA para Android centrado en lo local, creado con Flutter y acompañado de una edición web.** El proyecto la describe como una app en la que chats, documentos, memorias y modelos quedan bajo el control del usuario; el repositorio de GitHub se creó el 9 de diciembre de 2025 y el archivo AUTHORS nombra a Prashant C como creador y responsable principal.",
+  "**Blorple es un espacio de trabajo de IA para Android centrado en lo local, creado con Flutter y acompañado de una edición web.** El proyecto la describe como una app en la que chats, documentos, memorias y modelos quedan bajo el control del usuario; el repositorio de GitHub se creó el 9 de diciembre de 2025 y el archivo AUTHORS nombra a Prashant C como creador y responsable principal.",
   "Separa la app del motor de inferencia y ofrece tres vías: modelos GGUF en el teléfono con llama.cpp (mediante el paquete llamadart), un servidor Ollama en loopback o en una red local de confianza y cualquier endpoint compatible con OpenAI que configures.",
 ],
       },
@@ -567,17 +570,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Dónde conseguirlo',
         content: [
-  '**PocketLLM Lite se distribuye como archivos APK en GitHub Releases, más una edición para el navegador; no se enlaza ninguna ficha de tienda y no hay app para iOS.**',
+  '**Blorple se distribuye como archivos APK en GitHub Releases, más una edición para el navegador; no se enlaza ninguna ficha de tienda y no hay app para iOS.**',
 ],
         columns: ['Opción', 'Cómo conseguirlo'],
         rows: [
-  { 'Opción': 'Android, la mayoría de teléfonos', 'Cómo conseguirlo': "[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), unos 161 MB, con inferencia en el dispositivo" },
-  { 'Opción': 'Android, antiguos o x86', 'Cómo conseguirlo': "[APK armeabi-v7a y x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); la compilación de 32 bits armeabi-v7a no tiene inferencia en el dispositivo, mientras que x86_64 incluye llama.cpp y está pensada para emuladores" },
-  { 'Opción': 'Edición web', 'Cómo conseguirlo': '[Abrir la app web](https://pocketllm-lite.vercel.app/#/app); requiere tu propio endpoint de Ollama o compatible con OpenAI' },
-  { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[Repositorio de GitHub](https://github.com/PocketLLM/pocketllm-lite), licencia MIT' },
+  { 'Opción': 'Android, la mayoría de teléfonos', 'Cómo conseguirlo': "[APK arm64-v8a](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61), unos 161 MB, con inferencia en el dispositivo" },
+  { 'Opción': 'Android, antiguos o x86', 'Cómo conseguirlo': "[APK armeabi-v7a y x86_64](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61); la compilación de 32 bits armeabi-v7a no tiene inferencia en el dispositivo, mientras que x86_64 incluye llama.cpp y está pensada para emuladores" },
+  { 'Opción': 'Edición web', 'Cómo conseguirlo': '[Abrir la app web](https://www.blorple.app/#/app); requiere tu propio endpoint de Ollama o compatible con OpenAI' },
+  { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[www.blorple.app](https://www.blorple.app)' },
+  { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[Repositorio de GitHub](https://github.com/blorpleapp/blorple), licencia MIT' },
 ],
-        note: "Versión revisada: 1.0.61, publicada el 30 de noviembre de 2026 con un archivo SHA256SUMS; requiere Android 7.0 (API 24) o posterior. Desde la v1.0.60 los APK se firman con una clave de producción, SHA-256 del certificado C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publicado en [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Si tienes una versión hasta la v1.0.58 en Android 7 u 8, haz antes una copia: SECURITY.md dice que hay que desinstalar, mientras que las notas de la v1.0.60 dicen que se actualiza sin hacerlo. El README y el archivo de limitaciones conocidas aún mencionan la firma de depuración. La instalación exige permitir orígenes desconocidos. Según el README, un modelo de 0,6 a 1,7 mil millones de parámetros en Q4 supone una descarga de unos 0,4 a 1,2 GB.",
+        note: "Versión revisada: 1.0.61, publicada el 30 de noviembre de 2026 con un archivo SHA256SUMS; requiere Android 7.0 (API 24) o posterior. Desde la v1.0.60 los APK se firman con una clave de producción, SHA-256 del certificado C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publicado en [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md). Si tienes una versión hasta la v1.0.58 en Android 7 u 8, haz antes una copia: SECURITY.md dice que hay que desinstalar, mientras que las notas de la v1.0.60 dicen que se actualiza sin hacerlo. El README y el archivo de limitaciones conocidas aún mencionan la firma de depuración. La instalación exige permitir orígenes desconocidos. Según el README, un modelo de 0,6 a 1,7 mil millones de parámetros en Q4 supone una descarga de unos 0,4 a 1,2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -676,12 +679,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-  "PocketLLM Lite es una forma activamente actualizada y con licencia MIT de llevar a un teléfono Android un espacio de chat y documentos documentado y centrado en lo local, con una elección clara entre modelos GGUF en el dispositivo y tu propio servidor. Ahora tiene un responsable con nombre y APK firmados en producción. Se sigue distribuyendo fuera de Google Play, sus cifras de velocidad proceden de un solo teléfono y de pruebas del responsable, y la v1.0.61 solo se comprobó en un emulador. Encaja con usuarios de Android dispuestos a instalar un APK y probarlo ellos mismos; quien necesite una app de tienda con rendimiento verificado en su tipo de teléfono debería esperar.",
+  "Blorple es una forma activamente actualizada y con licencia MIT de llevar a un teléfono Android un espacio de chat y documentos documentado y centrado en lo local, con una elección clara entre modelos GGUF en el dispositivo y tu propio servidor. Ahora tiene un responsable con nombre y APK firmados en producción. Se sigue distribuyendo fuera de Google Play, sus cifras de velocidad proceden de un solo teléfono y de pruebas del responsable, y la v1.0.61 solo se comprobó en un emulador. Encaja con usuarios de Android dispuestos a instalar un APK y probarlo ellos mismos; quien necesite una app de tienda con rendimiento verificado en su tipo de teléfono debería esperar.",
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        items: ["[Sitio de PocketLLM Lite](https://pocketllm-lite.vercel.app) — funciones, política de privacidad, preguntas frecuentes, benchmarks y registro de cambios, revisado el 1 de diciembre de 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — lista de APK y notas de verificación, publicada el 30 de noviembre de 2026.","[Repositorio de PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [compatibilidad de dispositivos](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) y [limitaciones conocidas](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), revisados el 1 de diciembre de 2026."],
+        items: ["[Sitio de Blorple](https://www.blorple.app) — funciones, política de privacidad, preguntas frecuentes, benchmarks y registro de cambios, revisado el 1 de diciembre de 2026.","[Blorple v1.0.61](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — lista de APK y notas de verificación, publicada el 30 de noviembre de 2026.","[Repositorio de Blorple](https://github.com/blorpleapp/blorple) — README, [AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md), [SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md), [compatibilidad de dispositivos](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md) y [limitaciones conocidas](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md), revisados el 1 de diciembre de 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -699,26 +702,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-fr.webp',
-    title: 'Test de PocketLLM Lite : appli de chat IA locale pour Android',
-    seoTitle: 'Test de PocketLLM Lite : chat IA locale sur Android',
+    heroImage: '/images/blorple-review-hero-fr.webp',
+    title: 'Test de Blorple (anciennement PocketLLM Lite) : appli de chat IA locale pour Android',
+    seoTitle: 'Blorple (anciennement PocketLLM Lite) : test IA locale Android',
     intro:
-      "PocketLLM Lite est une appli de chat Android gratuite sous licence MIT qui exécute des modèles GGUF sur le téléphone ou se connecte à votre propre serveur Ollama ou compatible OpenAI. Elle est créée et maintenue par Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)) ; le code se trouve dans l’[organisation GitHub PocketLLM](https://github.com/PocketLLM/pocketllm-lite) et le produit a son site, [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Ce test s’appuie sur ce site, la version GitHub v1.0.61 et les documents du dépôt, vérifiés le 1er décembre 2026 après des corrections envoyées à PromptQuorum par le mainteneur ; PromptQuorum n’a ni installé ni testé l’appli.",
+      "Blorple est une appli de chat Android gratuite sous licence MIT qui exécute des modèles GGUF sur le téléphone ou se connecte à votre propre serveur Ollama ou compatible OpenAI. Elle est créée et maintenue par Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)) ; le code se trouve dans l’[organisation GitHub blorpleapp](https://github.com/blorpleapp/blorple) et le produit a son site, [www.blorple.app](https://www.blorple.app). Ce test s’appuie sur ce site, la version GitHub v1.0.61 et les documents du dépôt, vérifiés le 1er décembre 2026 après des corrections envoyées à PromptQuorum par le mainteneur ; PromptQuorum n’a ni installé ni testé l’appli. Blorple s’appelait PocketLLM Lite jusqu’au 2 décembre 2026 ; selon le développeur, l’appli, le code et le développeur sont les mêmes, et les anciennes adresses du site et de GitHub redirigent. La version examinée est la 1.0.61 ; la 1.0.63, publiée le 2 décembre 2026, est plus récente, n’a pas été examinée et affiche encore le nom PocketLLM Lite dans l’appli, d’après le projet.",
     metaDescription:
-      "Test de PocketLLM Lite : appli Android gratuite (MIT) qui exécute des modèles GGUF sur le téléphone ou utilise votre serveur Ollama. Non testée.",
+      "Test de Blorple : appli Android gratuite (MIT) qui exécute des modèles GGUF sur le téléphone ou utilise votre serveur Ollama. Non testée.",
     twitterDescription:
-      "Test de PocketLLM Lite : une appli de chat Android locale, sur l’appareil ou via votre serveur. Gratuite, sous licence MIT ; ce que les sources confirment ou non.",
+      "Test de Blorple : une appli de chat Android locale, sur l’appareil ou via votre serveur. Gratuite, sous licence MIT ; ce que les sources confirment ou non.",
     audience:
       'Utilisateurs Android et bricoleurs qui cherchent une appli de chat et de documents locale et veulent savoir ce que le projet documente, ce qu’il admet ne pas avoir vérifié et ce qu’il coûte.',
     readTime: '6 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'test PocketLLM Lite',
+    primaryTerm: 'test Blorple',
     targetKeywords: [
       'test pocketllm lite',
+      'blorple android',
       'pocketllm lite android',
       'appli chat ia locale android',
       'appli llm hors ligne android',
@@ -729,10 +733,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite (version 1.0.61, publiée le 30 novembre 2026) est une appli de chat Android gratuite et open source qui exécute des modèles sur le téléphone ou sur un serveur que vous contrôlez.** Sur l’appareil, les modèles GGUF tournent avec llama.cpp, et depuis la v1.0.60 les APK sont signés avec une clé de production ; selon les notes de version, la v1.0.61 n’a pas été testée sur un téléphone réel.",
+      "**Blorple (version 1.0.61, publiée le 30 novembre 2026) est une appli de chat Android gratuite et open source qui exécute des modèles sur le téléphone ou sur un serveur que vous contrôlez.** Sur l’appareil, les modèles GGUF tournent avec llama.cpp, et depuis la v1.0.60 les APK sont signés avec une clé de production ; selon les notes de version, la v1.0.61 n’a pas été testée sur un téléphone réel.",
     quickAnswerTop: {
       fr: {
-        question: 'PocketLLM Lite exécute-t-elle des modèles d’IA sur le téléphone lui-même ?',
+        question: 'Blorple exécute-t-elle des modèles d’IA sur le téléphone lui-même ?',
         answer:
           "Selon le projet, oui : les modèles GGUF tournent avec llama.cpp dans l’APK arm64-v8a et dans la version x86_64 destinée aux émulateurs. Le mainteneur publie des vitesses mesurées sur un seul téléphone, un Pixel 10, avant la v1.0.61. La version 32 bits armeabi-v7a ne fonctionne qu’avec un serveur comme Ollama.",
         bullets: [
@@ -746,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Réponse rapide', anchor: 'quick-answer' },
-      { label: 'Qu’est-ce que PocketLLM Lite ?', anchor: 'what-is-pocketllm-lite' },
+      { label: 'Qu’est-ce que Blorple ?', anchor: 'what-is-blorple' },
       { label: 'Où l’obtenir', anchor: 'get-it' },
       { label: 'Premiers pas', anchor: 'getting-started' },
       { label: 'Fonctions confirmées par les sources', anchor: 'key-features' },
@@ -765,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite est une appli Android sous licence MIT qui dialogue avec des modèles exécutés sur le téléphone ou sur votre propre serveur Ollama ou compatible OpenAI.' },
+  { type: 'one-sentence', text: 'Blorple est une appli Android sous licence MIT qui dialogue avec des modèles exécutés sur le téléphone ou sur votre propre serveur Ollama ou compatible OpenAI.' },
   { type: 'plain-terms', text: 'Vous installez un APK depuis GitHub, téléchargez un petit modèle dans l’appli ou la dirigez vers un serveur chez vous, puis vous discutez ou posez des questions sur vos propres documents, sans compte.' },
 ],
         items: ["Maintenance : la version 1.0.61 est parue le 30 novembre 2026 ; aucun avertissement de projet délaissé ne s’applique.","Coût : gratuit, sans compte et, selon le README, sans publicité ni SDK d’analyse.","Moteurs : modèles GGUF sur le téléphone avec llama.cpp, serveur Ollama ou tout point d’accès compatible OpenAI ; les anciens paquets Cactus se chargent toujours.","Signature : depuis la v1.0.60, les APK sont signés avec une clé de production ; les versions jusqu’à la v1.0.58 utilisaient un certificat de débogage.","Auteur : Prashant C, désigné comme créateur et mainteneur principal."],
@@ -774,10 +778,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'Qu’est-ce que PocketLLM Lite ?',
+        id: 'what-is-blorple',
+        title: 'Qu’est-ce que Blorple ?',
         content: [
-  "**PocketLLM Lite est un espace de travail d’IA axé sur le local pour Android, développé avec Flutter et accompagné d’une édition web.** Le projet la présente comme une appli où discussions, documents, souvenirs et modèles restent sous le contrôle de l’utilisateur ; le dépôt GitHub a été créé le 9 décembre 2025, et le fichier AUTHORS désigne Prashant C comme créateur et mainteneur principal.",
+  "**Blorple est un espace de travail d’IA axé sur le local pour Android, développé avec Flutter et accompagné d’une édition web.** Le projet la présente comme une appli où discussions, documents, souvenirs et modèles restent sous le contrôle de l’utilisateur ; le dépôt GitHub a été créé le 9 décembre 2025, et le fichier AUTHORS désigne Prashant C comme créateur et mainteneur principal.",
   "L’appli est séparée du moteur d’inférence et propose trois voies : des modèles GGUF sur le téléphone avec llama.cpp (via le paquet llamadart), un serveur Ollama en boucle locale ou sur un réseau local de confiance, et tout point d’accès compatible OpenAI configurable.",
 ],
       },
@@ -785,17 +789,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Où l’obtenir',
         content: [
-  '**PocketLLM Lite est distribuée sous forme de fichiers APK sur GitHub Releases, plus une édition pour navigateur ; aucune fiche de boutique n’est liée et il n’existe pas d’appli iOS.**',
+  '**Blorple est distribuée sous forme de fichiers APK sur GitHub Releases, plus une édition pour navigateur ; aucune fiche de boutique n’est liée et il n’existe pas d’appli iOS.**',
 ],
         columns: ['Option', 'Comment l’obtenir'],
         rows: [
-  { 'Option': 'Android, la plupart des téléphones', 'Comment l’obtenir': "[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), environ 161 Mo, avec inférence sur l’appareil" },
-  { 'Option': 'Android, anciens ou x86', 'Comment l’obtenir': "[APK armeabi-v7a et x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) ; la version 32 bits armeabi-v7a n’a pas d’inférence sur l’appareil, tandis que x86_64 inclut llama.cpp et vise les émulateurs" },
-  { 'Option': 'Édition web', 'Comment l’obtenir': '[Ouvrir l’appli web](https://pocketllm-lite.vercel.app/#/app) ; nécessite votre propre point d’accès Ollama ou compatible OpenAI' },
-  { 'Option': 'Site web', 'Comment l’obtenir': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { 'Option': 'Code source', 'Comment l’obtenir': '[Dépôt GitHub](https://github.com/PocketLLM/pocketllm-lite), licence MIT' },
+  { 'Option': 'Android, la plupart des téléphones', 'Comment l’obtenir': "[APK arm64-v8a](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61), environ 161 Mo, avec inférence sur l’appareil" },
+  { 'Option': 'Android, anciens ou x86', 'Comment l’obtenir': "[APK armeabi-v7a et x86_64](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) ; la version 32 bits armeabi-v7a n’a pas d’inférence sur l’appareil, tandis que x86_64 inclut llama.cpp et vise les émulateurs" },
+  { 'Option': 'Édition web', 'Comment l’obtenir': '[Ouvrir l’appli web](https://www.blorple.app/#/app) ; nécessite votre propre point d’accès Ollama ou compatible OpenAI' },
+  { 'Option': 'Site web', 'Comment l’obtenir': '[www.blorple.app](https://www.blorple.app)' },
+  { 'Option': 'Code source', 'Comment l’obtenir': '[Dépôt GitHub](https://github.com/blorpleapp/blorple), licence MIT' },
 ],
-        note: "Version examinée : 1.0.61, publiée le 30 novembre 2026 avec un fichier SHA256SUMS ; Android 7.0 (API 24) ou plus récent est requis. Depuis la v1.0.60, les APK sont signés avec une clé de production, SHA-256 du certificat C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publié dans [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Avec une version jusqu’à la v1.0.58 sur Android 7 ou 8, sauvegardez d’abord : SECURITY.md indique qu’une désinstallation est nécessaire, alors que les notes de la v1.0.60 annoncent une mise à jour directe. Le README et le fichier des limites connues mentionnent encore la signature de débogage. L’installation exige l’autorisation des sources inconnues. Selon le README, un modèle de 0,6 à 1,7 milliard de paramètres en Q4 représente un téléchargement d’environ 0,4 à 1,2 Go.",
+        note: "Version examinée : 1.0.61, publiée le 30 novembre 2026 avec un fichier SHA256SUMS ; Android 7.0 (API 24) ou plus récent est requis. Depuis la v1.0.60, les APK sont signés avec une clé de production, SHA-256 du certificat C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publié dans [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md). Avec une version jusqu’à la v1.0.58 sur Android 7 ou 8, sauvegardez d’abord : SECURITY.md indique qu’une désinstallation est nécessaire, alors que les notes de la v1.0.60 annoncent une mise à jour directe. Le README et le fichier des limites connues mentionnent encore la signature de débogage. L’installation exige l’autorisation des sources inconnues. Selon le README, un modèle de 0,6 à 1,7 milliard de paramètres en Q4 représente un téléchargement d’environ 0,4 à 1,2 Go.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -894,12 +898,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-  "PocketLLM Lite est une solution activement mise à jour, sous licence MIT, pour installer sur Android un espace de chat et de documents axé sur le local et documenté, avec un choix clair entre des modèles GGUF sur l’appareil et votre propre serveur. Le projet a désormais un mainteneur nommé et des APK signés en production. L’appli reste distribuée hors de Google Play, ses chiffres de vitesse viennent d’un seul téléphone et des tests du mainteneur, et la v1.0.61 n’a été vérifiée que sur émulateur. Elle convient aux utilisateurs Android prêts à installer un APK et à le tester eux-mêmes ; ceux qui veulent une appli de boutique aux performances vérifiées sur leur type de téléphone devraient attendre.",
+  "Blorple est une solution activement mise à jour, sous licence MIT, pour installer sur Android un espace de chat et de documents axé sur le local et documenté, avec un choix clair entre des modèles GGUF sur l’appareil et votre propre serveur. Le projet a désormais un mainteneur nommé et des APK signés en production. L’appli reste distribuée hors de Google Play, ses chiffres de vitesse viennent d’un seul téléphone et des tests du mainteneur, et la v1.0.61 n’a été vérifiée que sur émulateur. Elle convient aux utilisateurs Android prêts à installer un APK et à le tester eux-mêmes ; ceux qui veulent une appli de boutique aux performances vérifiées sur leur type de téléphone devraient attendre.",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
-        items: ["[Site de PocketLLM Lite](https://pocketllm-lite.vercel.app) — fonctions, politique de confidentialité, FAQ, benchmarks et journal des versions, vérifié le 1er décembre 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — liste des APK et notes de vérification, publiée le 30 novembre 2026.","[Dépôt PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [compatibilité des appareils](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) et [limites connues](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), vérifiés le 1er décembre 2026."],
+        items: ["[Site de Blorple](https://www.blorple.app) — fonctions, politique de confidentialité, FAQ, benchmarks et journal des versions, vérifié le 1er décembre 2026.","[Blorple v1.0.61](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — liste des APK et notes de vérification, publiée le 30 novembre 2026.","[Dépôt Blorple](https://github.com/blorpleapp/blorple) — README, [AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md), [SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md), [compatibilité des appareils](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md) et [limites connues](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md), vérifiés le 1er décembre 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -917,26 +921,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-ja.webp',
-    title: 'PocketLLM Liteレビュー：Android向けローカルAIチャットアプリ',
-    seoTitle: 'PocketLLM Liteレビュー：AndroidローカルAI',
+    heroImage: '/images/blorple-review-hero-ja.webp',
+    title: 'Blorpleレビュー（旧PocketLLM Lite）：Android向けローカルAIチャットアプリ',
+    seoTitle: 'Blorpleレビュー（旧PocketLLM Lite）：AndroidローカルAI',
     intro:
-      "PocketLLM Liteは無料でMITライセンスのAndroid用チャットアプリです。GGUFモデルを端末上で実行するほか、自分のOllamaやOpenAI互換サーバーにも接続できます。作者兼メンテナーはPrashant C（[@Mr-Dark-debug](https://github.com/Mr-Dark-debug)）です。コードは[GitHubのPocketLLM組織](https://github.com/PocketLLM/pocketllm-lite)にあり、公式サイトは[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)です。本レビューは、メンテナーからPromptQuorumに訂正が届いた後の2026年12月1日に確認した公式サイト、GitHubのv1.0.61、リポジトリの文書に基づきます。PromptQuorumはアプリのインストールもテストもしていません。",
+      "Blorpleは無料でMITライセンスのAndroid用チャットアプリです。GGUFモデルを端末上で実行するほか、自分のOllamaやOpenAI互換サーバーにも接続できます。作者兼メンテナーはPrashant C（[@Mr-Dark-debug](https://github.com/Mr-Dark-debug)）です。コードは[GitHubのblorpleapp組織](https://github.com/blorpleapp/blorple)にあり、公式サイトは[www.blorple.app](https://www.blorple.app)です。本レビューは、メンテナーからPromptQuorumに訂正が届いた後の2026年12月1日に確認した公式サイト、GitHubのv1.0.61、リポジトリの文書に基づきます。PromptQuorumはアプリのインストールもテストもしていません。Blorpleは2026年12月2日までPocketLLM Liteという名称でした。開発者によると、アプリ・コード・開発者は同じで、旧サイトと旧GitHubのアドレスは転送されます。確認したバージョンは1.0.61です。2026年12月2日公開の1.0.63はより新しく、未確認で、プロジェクトによればアプリ内の名称はまだPocketLLM Liteのままです。",
     metaDescription:
-      "PocketLLM Liteレビュー：GGUFモデルを端末上で実行でき、自分のOllamaサーバーも使える無料のMITライセンスAndroidアプリ。実機未検証、公開情報を確認。",
+      "Blorpleレビュー：GGUFモデルを端末上で実行でき、自分のOllamaサーバーも使える無料のMITライセンスAndroidアプリ。実機未検証、公開情報を確認。",
     twitterDescription:
-      "PocketLLM Liteレビュー：端末上でも自分のサーバーでも使えるAndroidのローカルAIチャット。無料・MIT。情報源で確認できる点とできない点を整理。",
+      "Blorpleレビュー：端末上でも自分のサーバーでも使えるAndroidのローカルAIチャット。無料・MIT。情報源で確認できる点とできない点を整理。",
     audience:
       'ローカル志向のチャット・文書アプリを探すAndroidユーザーや技術愛好家向けに、プロジェクトが文書化していること、未検証と認めていること、費用を整理します。',
     readTime: '6分で読める',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'PocketLLM Liteレビュー',
+    primaryTerm: 'Blorpleレビュー',
     targetKeywords: [
       'pocketllm lite レビュー',
+      'blorple android',
       'pocketllm lite android',
       'ローカル ai チャット android',
       'オフライン llm アプリ android',
@@ -947,10 +952,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite（バージョン1.0.61、2026年11月30日公開）は、端末上または自分が管理するサーバー上でモデルを実行できる、無料のオープンソースAndroidチャットアプリです。** 端末上の推論はllama.cppでGGUFモデルを実行し、v1.0.60以降のAPKは本番用の鍵で署名されています。リリースノートによると、v1.0.61は実機ではテストされていません。",
+      "**Blorple（バージョン1.0.61、2026年11月30日公開）は、端末上または自分が管理するサーバー上でモデルを実行できる、無料のオープンソースAndroidチャットアプリです。** 端末上の推論はllama.cppでGGUFモデルを実行し、v1.0.60以降のAPKは本番用の鍵で署名されています。リリースノートによると、v1.0.61は実機ではテストされていません。",
     quickAnswerTop: {
       ja: {
-        question: 'PocketLLM Liteは端末上でAIモデルを実行できますか。',
+        question: 'Blorpleは端末上でAIモデルを実行できますか。',
         answer:
           "プロジェクトによれば可能です。arm64-v8a版APKと、エミュレーター向けのx86_64版で、llama.cppを使ってGGUFモデルが動きます。速度の数値はメンテナーがv1.0.61より前にPixel 10の1台で測定したものだけです。32ビットのarmeabi-v7a版はOllamaなどのサーバー経由でのみ使えます。",
         bullets: [
@@ -964,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'クイックアンサー', anchor: 'quick-answer' },
-      { label: 'PocketLLM Liteとは', anchor: 'what-is-pocketllm-lite' },
+      { label: 'Blorpleとは', anchor: 'what-is-blorple' },
       { label: '入手方法', anchor: 'get-it' },
       { label: '始め方', anchor: 'getting-started' },
       { label: '情報源で確認できた機能', anchor: 'key-features' },
@@ -983,7 +988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要ポイント',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Liteは、端末上または自分のOllama・OpenAI互換サーバー上のモデルとチャットする、MITライセンスのAndroidアプリです。' },
+  { type: 'one-sentence', text: 'Blorpleは、端末上または自分のOllama・OpenAI互換サーバー上のモデルとチャットする、MITライセンスのAndroidアプリです。' },
   { type: 'plain-terms', text: 'GitHubからAPKを入れ、小さなモデルをアプリに取り込むか自宅のサーバーを指定すれば、アカウントなしでチャットや自分の文書への質問ができます。' },
 ],
         items: ["保守状況：バージョン1.0.61は2026年11月30日に公開されており、放置プロジェクトの警告は当たりません。","費用：無料でアカウント不要。READMEによると広告や解析用SDKはありません。","実行方式：llama.cppによる端末上のGGUFモデル、Ollamaサーバー、任意のOpenAI互換エンドポイント。従来のCactus形式も引き続き読み込めます。","署名：v1.0.60以降のAPKは本番用の鍵で署名。v1.0.58までのリリースはデバッグ証明書でした。","開発者：作者兼主任メンテナーはPrashant C氏です。"],
@@ -992,10 +997,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'PocketLLM Liteとは',
+        id: 'what-is-blorple',
+        title: 'Blorpleとは',
         content: [
-  "**PocketLLM LiteはFlutterで開発された、ローカル重視のAndroid向けAIワークスペースで、Web版もあります。** プロジェクトは、チャット、文書、メモリー、モデルを利用者の管理下に置くアプリと説明しています。GitHubリポジトリは2025年12月9日に作成され、AUTHORSファイルはPrashant C氏を作者兼主任メンテナーとしています。",
+  "**BlorpleはFlutterで開発された、ローカル重視のAndroid向けAIワークスペースで、Web版もあります。** プロジェクトは、チャット、文書、メモリー、モデルを利用者の管理下に置くアプリと説明しています。GitHubリポジトリは2025年12月9日に作成され、AUTHORSファイルはPrashant C氏を作者兼主任メンテナーとしています。",
   "アプリと推論バックエンドは分離されており、3つの方法があります。llama.cpp（llamadartパッケージ経由）で端末上のGGUFモデルを動かす方法、ループバックまたは信頼できるLAN上のOllamaサーバー、設定可能な任意のOpenAI互換エンドポイントです。",
 ],
       },
@@ -1003,17 +1008,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '入手方法',
         content: [
-  '**PocketLLM LiteはGitHub ReleasesのAPKファイルとブラウザ版で配布されています。ストアの掲載ページへのリンクはなく、iOSアプリもありません。**',
+  '**BlorpleはGitHub ReleasesのAPKファイルとブラウザ版で配布されています。ストアの掲載ページへのリンクはなく、iOSアプリもありません。**',
 ],
         columns: ['項目', '入手方法'],
         rows: [
-  { '項目': 'Android（多くの端末）', '入手方法': "[arm64-v8a版APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)、約161 MB、端末上の推論に対応" },
-  { '項目': 'Android（旧型・x86）', '入手方法': "[armeabi-v7a版とx86_64版APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)。32ビットのarmeabi-v7a版は端末上の推論に非対応で、x86_64版はllama.cppを含むエミュレーター向けです" },
-  { '項目': 'Web版', '入手方法': '[Webアプリを開く](https://pocketllm-lite.vercel.app/#/app)。自分のOllamaまたはOpenAI互換エンドポイントが必要' },
-  { '項目': '公式サイト', '入手方法': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { '項目': 'ソースコード', '入手方法': '[GitHubリポジトリ](https://github.com/PocketLLM/pocketllm-lite)、MITライセンス' },
+  { '項目': 'Android（多くの端末）', '入手方法': "[arm64-v8a版APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61)、約161 MB、端末上の推論に対応" },
+  { '項目': 'Android（旧型・x86）', '入手方法': "[armeabi-v7a版とx86_64版APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61)。32ビットのarmeabi-v7a版は端末上の推論に非対応で、x86_64版はllama.cppを含むエミュレーター向けです" },
+  { '項目': 'Web版', '入手方法': '[Webアプリを開く](https://www.blorple.app/#/app)。自分のOllamaまたはOpenAI互換エンドポイントが必要' },
+  { '項目': '公式サイト', '入手方法': '[www.blorple.app](https://www.blorple.app)' },
+  { '項目': 'ソースコード', '入手方法': '[GitHubリポジトリ](https://github.com/blorpleapp/blorple)、MITライセンス' },
 ],
-        note: "確認したバージョンは1.0.61で、2026年11月30日にSHA256SUMSファイルとともに公開されました。Android 7.0（API 24）以降が必要です。v1.0.60以降のAPKは本番用の鍵で署名され、証明書のSHA-256はC8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64で、[SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)に掲載されています。Android 7または8でv1.0.58以前を使っている場合は、先にバックアップしてください。SECURITY.mdはアンインストールが必要としていますが、v1.0.60のリリースノートは上書き更新できるとしています。READMEと既知の制限の文書には、デバッグ署名の古い記述が残っています。インストールには提供元不明のアプリの許可が必要です。READMEによると、0.6B〜1.7BのQ4モデルのダウンロードは約0.4〜1.2 GBです。",
+        note: "確認したバージョンは1.0.61で、2026年11月30日にSHA256SUMSファイルとともに公開されました。Android 7.0（API 24）以降が必要です。v1.0.60以降のAPKは本番用の鍵で署名され、証明書のSHA-256はC8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64で、[SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md)に掲載されています。Android 7または8でv1.0.58以前を使っている場合は、先にバックアップしてください。SECURITY.mdはアンインストールが必要としていますが、v1.0.60のリリースノートは上書き更新できるとしています。READMEと既知の制限の文書には、デバッグ署名の古い記述が残っています。インストールには提供元不明のアプリの許可が必要です。READMEによると、0.6B〜1.7BのQ4モデルのダウンロードは約0.4〜1.2 GBです。",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1112,12 +1117,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-  "PocketLLM Liteは、文書化されたローカル重視のチャット兼文書ワークスペースをAndroid端末に導入できる、活発に更新中のMITライセンスの選択肢です。端末上のGGUFモデルか自分のサーバーかを明確に選べます。現在はメンテナー名が公開され、APKも本番用の鍵で署名されています。一方で配布は今もGoogle Play外で、速度の数値は1台の端末でのメンテナー自身のテストに限られ、v1.0.61はエミュレーターでしか確認されていません。APKを自分で入れて試せるAndroidユーザーに向いています。自分の機種に近い端末で性能が確認されたストア配布アプリが必要な人は、待つのがよいでしょう。",
+  "Blorpleは、文書化されたローカル重視のチャット兼文書ワークスペースをAndroid端末に導入できる、活発に更新中のMITライセンスの選択肢です。端末上のGGUFモデルか自分のサーバーかを明確に選べます。現在はメンテナー名が公開され、APKも本番用の鍵で署名されています。一方で配布は今もGoogle Play外で、速度の数値は1台の端末でのメンテナー自身のテストに限られ、v1.0.61はエミュレーターでしか確認されていません。APKを自分で入れて試せるAndroidユーザーに向いています。自分の機種に近い端末で性能が確認されたストア配布アプリが必要な人は、待つのがよいでしょう。",
       },
       sources: {
         id: 'sources',
         title: '情報源',
-        items: ["[PocketLLM Lite公式サイト](https://pocketllm-lite.vercel.app) — 機能、プライバシーポリシー、FAQ、ベンチマーク、変更履歴。2026年12月1日確認。","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK一覧と検証メモ。2026年11月30日公開。","[PocketLLM Liteリポジトリ](https://github.com/PocketLLM/pocketllm-lite) — README、[AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md)、[SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)、[端末互換性](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md)、[既知の制限](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md)。2026年12月1日確認。"],
+        items: ["[Blorple公式サイト](https://www.blorple.app) — 機能、プライバシーポリシー、FAQ、ベンチマーク、変更履歴。2026年12月1日確認。","[Blorple v1.0.61](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — APK一覧と検証メモ。2026年11月30日公開。","[Blorpleリポジトリ](https://github.com/blorpleapp/blorple) — README、[AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md)、[SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md)、[端末互換性](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md)、[既知の制限](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md)。2026年12月1日確認。"],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1135,26 +1140,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-pt.webp',
-    title: 'Análise do PocketLLM Lite: app de chat com IA local para Android',
-    seoTitle: 'Análise do PocketLLM Lite: chat com IA local no Android',
+    heroImage: '/images/blorple-review-hero-pt.webp',
+    title: 'Análise do Blorple (antes PocketLLM Lite): app de chat com IA local para Android',
+    seoTitle: 'Blorple (antes PocketLLM Lite): análise de IA local no Android',
     intro:
-      "O PocketLLM Lite é um app de chat para Android, gratuito e com licença MIT, que executa modelos GGUF no celular ou se conecta ao seu próprio servidor Ollama ou compatível com OpenAI. Ele é criado e mantido por Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); o código está na [organização PocketLLM no GitHub](https://github.com/PocketLLM/pocketllm-lite) e o produto tem site próprio em [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). Esta análise se baseia no site, na versão v1.0.61 do GitHub e nos documentos do repositório, verificados em 1 de dezembro de 2026 depois que o mantenedor enviou correções ao PromptQuorum; o PromptQuorum não instalou nem testou o app.",
+      "O Blorple é um app de chat para Android, gratuito e com licença MIT, que executa modelos GGUF no celular ou se conecta ao seu próprio servidor Ollama ou compatível com OpenAI. Ele é criado e mantido por Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug)); o código está na [organização blorpleapp no GitHub](https://github.com/blorpleapp/blorple) e o produto tem site próprio em [www.blorple.app](https://www.blorple.app). Esta análise se baseia no site, na versão v1.0.61 do GitHub e nos documentos do repositório, verificados em 1 de dezembro de 2026 depois que o mantenedor enviou correções ao PromptQuorum; o PromptQuorum não instalou nem testou o app. O Blorple se chamava PocketLLM Lite até 2 de dezembro de 2026; segundo o desenvolvedor, o app, o código e o desenvolvedor são os mesmos, e os endereços antigos do site e do GitHub redirecionam. A versão analisada é a 1.0.61; a 1.0.63, de 2 de dezembro de 2026, é mais recente, não foi analisada e, segundo o projeto, ainda mostra o nome PocketLLM Lite dentro do app.",
     metaDescription:
-      "Análise do PocketLLM Lite: app Android grátis (MIT) que executa modelos GGUF no celular ou usa seu servidor Ollama. Não testado; fontes checadas.",
+      "Análise do Blorple: app Android grátis (MIT) que executa modelos GGUF no celular ou usa seu servidor Ollama. Não testado; fontes checadas.",
     twitterDescription:
-      "Análise do PocketLLM Lite: chat local para Android, no aparelho ou pelo seu servidor. Grátis e com licença MIT; o que as fontes confirmam e o que não.",
+      "Análise do Blorple: chat local para Android, no aparelho ou pelo seu servidor. Grátis e com licença MIT; o que as fontes confirmam e o que não.",
     audience:
       'Usuários de Android e entusiastas que querem um app local de chat e documentos e precisam saber o que o projeto documenta, o que admite não ter verificado e quanto custa.',
     readTime: '6 min de leitura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'análise PocketLLM Lite',
+    primaryTerm: 'análise Blorple',
     targetKeywords: [
       'análise pocketllm lite',
+      'blorple android',
       'pocketllm lite android',
       'app de chat com ia local android',
       'app llm offline android',
@@ -1165,10 +1171,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**O PocketLLM Lite (versão 1.0.61, lançada em 30 de novembro de 2026) é um app de chat para Android, gratuito e de código aberto, que executa modelos no celular ou em um servidor sob seu controle.** No aparelho, ele roda modelos GGUF com llama.cpp e, desde a v1.0.60, os APKs são assinados com uma chave de produção; segundo as notas da versão, a v1.0.61 não foi testada em um celular físico.",
+      "**O Blorple (versão 1.0.61, lançada em 30 de novembro de 2026) é um app de chat para Android, gratuito e de código aberto, que executa modelos no celular ou em um servidor sob seu controle.** No aparelho, ele roda modelos GGUF com llama.cpp e, desde a v1.0.60, os APKs são assinados com uma chave de produção; segundo as notas da versão, a v1.0.61 não foi testada em um celular físico.",
     quickAnswerTop: {
       pt: {
-        question: 'O PocketLLM Lite executa modelos de IA no próprio celular?',
+        question: 'O Blorple executa modelos de IA no próprio celular?',
         answer:
           "Segundo o projeto, sim: modelos GGUF rodam com llama.cpp no APK arm64-v8a e na compilação x86_64 voltada a emuladores. O mantenedor divulga velocidades de um único celular, um Pixel 10, medidas antes da v1.0.61. A compilação de 32 bits armeabi-v7a só funciona com um servidor como o Ollama.",
         bullets: [
@@ -1182,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Resposta rápida', anchor: 'quick-answer' },
-      { label: 'O que é o PocketLLM Lite?', anchor: 'what-is-pocketllm-lite' },
+      { label: 'O que é o Blorple?', anchor: 'what-is-blorple' },
       { label: 'Onde obter', anchor: 'get-it' },
       { label: 'Como começar', anchor: 'getting-started' },
       { label: 'Recursos confirmados pelas fontes', anchor: 'key-features' },
@@ -1201,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pontos principais',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'O PocketLLM Lite é um app Android com licença MIT que conversa com modelos executados no celular ou no seu próprio servidor Ollama ou compatível com OpenAI.' },
+  { type: 'one-sentence', text: 'O Blorple é um app Android com licença MIT que conversa com modelos executados no celular ou no seu próprio servidor Ollama ou compatível com OpenAI.' },
   { type: 'plain-terms', text: 'Você instala um APK do GitHub, baixa um modelo pequeno no app ou o aponta para um servidor em casa e então conversa ou faz perguntas sobre os seus próprios documentos, sem conta.' },
 ],
         items: ["Manutenção: a versão 1.0.61 saiu em 30 de novembro de 2026, portanto não cabe aviso de projeto abandonado.","Custo: grátis, sem conta e, segundo o README, sem anúncios nem SDKs de análise.","Motores: modelos GGUF no celular com llama.cpp, um servidor Ollama ou qualquer endpoint compatível com OpenAI; pacotes Cactus antigos continuam carregando.","Assinatura: desde a v1.0.60 os APKs usam uma chave de produção; versões até a v1.0.58 usavam um certificado de depuração.","Autoria: Prashant C é apontado como criador e mantenedor principal."],
@@ -1210,10 +1216,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'O que é o PocketLLM Lite?',
+        id: 'what-is-blorple',
+        title: 'O que é o Blorple?',
         content: [
-  "**O PocketLLM Lite é um espaço de trabalho de IA para Android com foco local, feito em Flutter e acompanhado de uma edição web.** O projeto o descreve como um app em que conversas, documentos, memórias e modelos ficam sob controle do usuário; o repositório no GitHub foi criado em 9 de dezembro de 2025, e o arquivo AUTHORS aponta Prashant C como criador e mantenedor principal.",
+  "**O Blorple é um espaço de trabalho de IA para Android com foco local, feito em Flutter e acompanhado de uma edição web.** O projeto o descreve como um app em que conversas, documentos, memórias e modelos ficam sob controle do usuário; o repositório no GitHub foi criado em 9 de dezembro de 2025, e o arquivo AUTHORS aponta Prashant C como criador e mantenedor principal.",
   "Ele separa o app do motor de inferência e oferece três caminhos: modelos GGUF no celular com llama.cpp (pelo pacote llamadart), um servidor Ollama em loopback ou em uma rede local confiável e qualquer endpoint compatível com OpenAI configurável.",
 ],
       },
@@ -1221,17 +1227,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Onde obter',
         content: [
-  '**O PocketLLM Lite é distribuído como arquivos APK no GitHub Releases, além de uma edição para navegador; nenhuma página de loja é indicada e não há app para iOS.**',
+  '**O Blorple é distribuído como arquivos APK no GitHub Releases, além de uma edição para navegador; nenhuma página de loja é indicada e não há app para iOS.**',
 ],
         columns: ['Opção', 'Onde obter'],
         rows: [
-  { 'Opção': 'Android, a maioria dos celulares', 'Onde obter': "[APK arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), cerca de 161 MB, com inferência no aparelho" },
-  { 'Opção': 'Android, antigos ou x86', 'Onde obter': "[APKs armeabi-v7a e x86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61); a compilação de 32 bits armeabi-v7a não tem inferência no aparelho, já a x86_64 inclui o llama.cpp e é voltada a emuladores" },
-  { 'Opção': 'Edição web', 'Onde obter': '[Abrir o app web](https://pocketllm-lite.vercel.app/#/app); exige o seu próprio endpoint Ollama ou compatível com OpenAI' },
-  { 'Opção': 'Site', 'Onde obter': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { 'Opção': 'Código-fonte', 'Onde obter': '[Repositório no GitHub](https://github.com/PocketLLM/pocketllm-lite), licença MIT' },
+  { 'Opção': 'Android, a maioria dos celulares', 'Onde obter': "[APK arm64-v8a](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61), cerca de 161 MB, com inferência no aparelho" },
+  { 'Opção': 'Android, antigos ou x86', 'Onde obter': "[APKs armeabi-v7a e x86_64](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61); a compilação de 32 bits armeabi-v7a não tem inferência no aparelho, já a x86_64 inclui o llama.cpp e é voltada a emuladores" },
+  { 'Opção': 'Edição web', 'Onde obter': '[Abrir o app web](https://www.blorple.app/#/app); exige o seu próprio endpoint Ollama ou compatível com OpenAI' },
+  { 'Opção': 'Site', 'Onde obter': '[www.blorple.app](https://www.blorple.app)' },
+  { 'Opção': 'Código-fonte', 'Onde obter': '[Repositório no GitHub](https://github.com/blorpleapp/blorple), licença MIT' },
 ],
-        note: "Versão analisada: 1.0.61, publicada em 30 de novembro de 2026 com um arquivo SHA256SUMS; requer Android 7.0 (API 24) ou posterior. Desde a v1.0.60 os APKs são assinados com uma chave de produção, SHA-256 do certificado C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publicado no [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). Se você usa uma versão até a v1.0.58 no Android 7 ou 8, faça backup antes: o SECURITY.md diz que é preciso desinstalar, enquanto as notas da v1.0.60 dizem que a atualização é direta. O README e o arquivo de limitações conhecidas ainda citam a assinatura de depuração. A instalação exige permitir fontes desconhecidas. Segundo o README, um modelo de 0,6 a 1,7 bilhão de parâmetros em Q4 é um download de cerca de 0,4 a 1,2 GB.",
+        note: "Versão analisada: 1.0.61, publicada em 30 de novembro de 2026 com um arquivo SHA256SUMS; requer Android 7.0 (API 24) ou posterior. Desde a v1.0.60 os APKs são assinados com uma chave de produção, SHA-256 do certificado C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64, publicado no [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md). Se você usa uma versão até a v1.0.58 no Android 7 ou 8, faça backup antes: o SECURITY.md diz que é preciso desinstalar, enquanto as notas da v1.0.60 dizem que a atualização é direta. O README e o arquivo de limitações conhecidas ainda citam a assinatura de depuração. A instalação exige permitir fontes desconhecidas. Segundo o README, um modelo de 0,6 a 1,7 bilhão de parâmetros em Q4 é um download de cerca de 0,4 a 1,2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1330,12 +1336,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-  "O PocketLLM Lite é uma forma ativamente atualizada e com licença MIT de levar ao Android um espaço de chat e documentos documentado e com foco local, com escolha clara entre modelos GGUF no aparelho e seu próprio servidor. Agora há um mantenedor identificado e APKs assinados para produção. Ele continua distribuído fora do Google Play, os números de velocidade vêm de um único celular e de testes do mantenedor, e a v1.0.61 só foi conferida em emulador. Serve para usuários de Android dispostos a instalar um APK e testar por conta própria; quem precisa de um app de loja com desempenho verificado no seu tipo de celular deve esperar.",
+  "O Blorple é uma forma ativamente atualizada e com licença MIT de levar ao Android um espaço de chat e documentos documentado e com foco local, com escolha clara entre modelos GGUF no aparelho e seu próprio servidor. Agora há um mantenedor identificado e APKs assinados para produção. Ele continua distribuído fora do Google Play, os números de velocidade vêm de um único celular e de testes do mantenedor, e a v1.0.61 só foi conferida em emulador. Serve para usuários de Android dispostos a instalar um APK e testar por conta própria; quem precisa de um app de loja com desempenho verificado no seu tipo de celular deve esperar.",
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
-        items: ["[Site do PocketLLM Lite](https://pocketllm-lite.vercel.app) — recursos, política de privacidade, perguntas frequentes, benchmarks e histórico de mudanças, verificado em 1 de dezembro de 2026.","[PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — lista de APKs e notas de verificação, publicada em 30 de novembro de 2026.","[Repositório do PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [compatibilidade de aparelhos](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) e [limitações conhecidas](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md), verificados em 1 de dezembro de 2026."],
+        items: ["[Site do Blorple](https://www.blorple.app) — recursos, política de privacidade, perguntas frequentes, benchmarks e histórico de mudanças, verificado em 1 de dezembro de 2026.","[Blorple v1.0.61](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — lista de APKs e notas de verificação, publicada em 30 de novembro de 2026.","[Repositório do Blorple](https://github.com/blorpleapp/blorple) — README, [AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md), [SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md), [compatibilidade de aparelhos](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md) e [limitações conhecidas](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md), verificados em 1 de dezembro de 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1353,26 +1359,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-ar.webp',
-    title: 'مراجعة PocketLLM Lite: تطبيق دردشة بالذكاء الاصطناعي المحلي لـ Android',
-    seoTitle: 'مراجعة PocketLLM Lite: دردشة AI محلية لـ Android',
+    heroImage: '/images/blorple-review-hero-ar.webp',
+    title: 'مراجعة Blorple (سابقًا PocketLLM Lite): تطبيق دردشة بالذكاء الاصطناعي المحلي لـ Android',
+    seoTitle: 'مراجعة Blorple (سابقًا PocketLLM Lite): دردشة AI محلية لـ Android',
     intro:
-      "PocketLLM Lite تطبيق دردشة لـ Android، مجاني وبرخصة MIT، يشغّل نماذج GGUF على الهاتف أو يتصل بخادم Ollama أو خادم متوافق مع OpenAI تملكه. يطوّره ويتولى صيانته Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug))، والشيفرة موجودة في [منظمة PocketLLM على GitHub](https://github.com/PocketLLM/pocketllm-lite)، وللمنتج موقع خاص هو [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app). تستند هذه المراجعة إلى ذلك الموقع وإصدار GitHub v1.0.61 ووثائق المستودع، وقد جرى التحقق منها في 1 ديسمبر 2026 بعد أن أرسل المشرف على المشروع تصحيحات إلى PromptQuorum؛ ولم تثبّت PromptQuorum التطبيق أو تختبره.",
+      "Blorple تطبيق دردشة لـ Android، مجاني وبرخصة MIT، يشغّل نماذج GGUF على الهاتف أو يتصل بخادم Ollama أو خادم متوافق مع OpenAI تملكه. يطوّره ويتولى صيانته Prashant C ([@Mr-Dark-debug](https://github.com/Mr-Dark-debug))، والشيفرة موجودة في [منظمة blorpleapp على GitHub](https://github.com/blorpleapp/blorple)، وللمنتج موقع خاص هو [www.blorple.app](https://www.blorple.app). تستند هذه المراجعة إلى ذلك الموقع وإصدار GitHub v1.0.61 ووثائق المستودع، وقد جرى التحقق منها في 1 ديسمبر 2026 بعد أن أرسل المشرف على المشروع تصحيحات إلى PromptQuorum؛ ولم تثبّت PromptQuorum التطبيق أو تختبره. كان Blorple يحمل اسم PocketLLM Lite حتى 2 ديسمبر 2026؛ ويقول المطوّر إن التطبيق والشيفرة والمطوّر هم أنفسهم، وإن عناوين الموقع وGitHub القديمة تعيد التوجيه. النسخة التي جرت مراجعتها هي 1.0.61؛ أما 1.0.63 الصادرة في 2 ديسمبر 2026 فهي أحدث ولم تُراجَع، ووفق المشروع ما زال الاسم PocketLLM Lite يظهر داخل التطبيق.",
     metaDescription:
-      "مراجعة PocketLLM Lite: تطبيق Android مجاني برخصة MIT يشغّل نماذج GGUF على الهاتف أو يستخدم خادم Ollama الخاص بك. لم يُختبر؛ المصادر مُراجَعة.",
+      "مراجعة Blorple: تطبيق Android مجاني برخصة MIT يشغّل نماذج GGUF على الهاتف أو يستخدم خادم Ollama الخاص بك. لم يُختبر؛ المصادر مُراجَعة.",
     twitterDescription:
-      "مراجعة PocketLLM Lite: تطبيق دردشة محلي أولاً لـ Android، على الجهاز أو عبر خادمك. مجاني وبرخصة MIT؛ ما تؤكده المصادر وما لا تؤكده.",
+      "مراجعة Blorple: تطبيق دردشة محلي أولاً لـ Android، على الجهاز أو عبر خادمك. مجاني وبرخصة MIT؛ ما تؤكده المصادر وما لا تؤكده.",
     audience:
       'مستخدمو Android والمهتمون بالتجريب الذين يريدون تطبيق دردشة ومستندات محلي الطابع ويحتاجون إلى معرفة ما يوثّقه المشروع وما يقرّ بأنه لم يُتحقق منه وكم يكلّف.',
     readTime: '6 دقائق للقراءة',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'مراجعة PocketLLM Lite',
+    primaryTerm: 'مراجعة Blorple',
     targetKeywords: [
       'مراجعة pocketllm lite',
+      'blorple android',
       'pocketllm lite android',
       'تطبيق دردشة ذكاء اصطناعي محلي android',
       'تطبيق llm بدون إنترنت android',
@@ -1383,10 +1390,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite (الإصدار 1.0.61، الصادر في 30 نوفمبر 2026) تطبيق دردشة لـ Android مجاني ومفتوح المصدر يشغّل النماذج على الهاتف أو على خادم تتحكم به.** يعمل الاستدلال على الجهاز بنماذج GGUF عبر llama.cpp، ومنذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج؛ وتفيد ملاحظات الإصدار بأن v1.0.61 لم يُختبر على هاتف حقيقي.",
+      "**Blorple (الإصدار 1.0.61، الصادر في 30 نوفمبر 2026) تطبيق دردشة لـ Android مجاني ومفتوح المصدر يشغّل النماذج على الهاتف أو على خادم تتحكم به.** يعمل الاستدلال على الجهاز بنماذج GGUF عبر llama.cpp، ومنذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج؛ وتفيد ملاحظات الإصدار بأن v1.0.61 لم يُختبر على هاتف حقيقي.",
     quickAnswerTop: {
       ar: {
-        question: 'هل يشغّل PocketLLM Lite نماذج الذكاء الاصطناعي على الهاتف نفسه؟',
+        question: 'هل يشغّل Blorple نماذج الذكاء الاصطناعي على الهاتف نفسه؟',
         answer:
           "بحسب المشروع، نعم: تعمل نماذج GGUF عبر llama.cpp في ملف APK لمعمارية arm64-v8a وفي نسخة x86_64 المخصصة للمحاكيات. وأرقام السرعة التي نشرها المشرف تخص هاتفًا واحدًا هو Pixel 10 وقيست قبل v1.0.61. أما نسخة armeabi-v7a ذات 32 بت فلا تعمل إلا عبر خادم مثل Ollama.",
         bullets: [
@@ -1400,7 +1407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'إجابة سريعة', anchor: 'quick-answer' },
-      { label: 'ما هو PocketLLM Lite؟', anchor: 'what-is-pocketllm-lite' },
+      { label: 'ما هو Blorple؟', anchor: 'what-is-blorple' },
       { label: 'كيف تحصل عليه', anchor: 'get-it' },
       { label: 'كيف تبدأ', anchor: 'getting-started' },
       { label: 'الميزات التي أكدتها المصادر', anchor: 'key-features' },
@@ -1419,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النقاط الرئيسية',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite تطبيق Android بترخيص MIT يدردش مع نماذج تعمل على الهاتف أو على خادم Ollama أو خادم متوافق مع OpenAI تملكه.' },
+  { type: 'one-sentence', text: 'Blorple تطبيق Android بترخيص MIT يدردش مع نماذج تعمل على الهاتف أو على خادم Ollama أو خادم متوافق مع OpenAI تملكه.' },
   { type: 'plain-terms', text: 'تثبّت ملف APK من GitHub، وتنزّل نموذجًا صغيرًا إلى التطبيق أو توجّهه إلى خادم في منزلك، ثم تدردش أو تسأل عن مستنداتك دون حساب.' },
 ],
         items: ["الصيانة: صدر الإصدار 1.0.61 في 30 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المهمل.","التكلفة: مجاني ودون حساب، ووفق ملف README لا إعلانات ولا حزم تحليلات.","طرق التشغيل: نماذج GGUF على الهاتف عبر llama.cpp، أو خادم Ollama، أو أي نقطة نهاية متوافقة مع OpenAI؛ ولا تزال حزم Cactus القديمة تُحمَّل.","التوقيع: منذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج؛ أما الإصدارات حتى v1.0.58 فاستخدمت شهادة تصحيح.","المطوّر: Prashant C، المذكور بوصفه منشئ المشروع والمشرف الرئيسي عليه."],
@@ -1428,10 +1435,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'ما هو PocketLLM Lite؟',
+        id: 'what-is-blorple',
+        title: 'ما هو Blorple؟',
         content: [
-  "**PocketLLM Lite مساحة عمل للذكاء الاصطناعي على Android تعطي الأولوية للتشغيل المحلي، مبنية بـ Flutter ومعها نسخة ويب.** يصفه المشروع بأنه تطبيق تبقى فيه المحادثات والمستندات والذكريات والنماذج تحت سيطرة المستخدم؛ وقد أُنشئ مستودع GitHub في 9 ديسمبر 2025، ويذكر ملف AUTHORS أن Prashant C هو منشئ المشروع والمشرف الرئيسي عليه.",
+  "**Blorple مساحة عمل للذكاء الاصطناعي على Android تعطي الأولوية للتشغيل المحلي، مبنية بـ Flutter ومعها نسخة ويب.** يصفه المشروع بأنه تطبيق تبقى فيه المحادثات والمستندات والذكريات والنماذج تحت سيطرة المستخدم؛ وقد أُنشئ مستودع GitHub في 9 ديسمبر 2025، ويذكر ملف AUTHORS أن Prashant C هو منشئ المشروع والمشرف الرئيسي عليه.",
   "يفصل التطبيق عن محرك الاستدلال ويتيح ثلاث طرق: نماذج GGUF على الهاتف عبر llama.cpp (من خلال حزمة llamadart)، وخادم Ollama على الاسترجاع المحلي أو على شبكة محلية موثوقة، وأي نقطة نهاية متوافقة مع OpenAI يمكن إعدادها.",
 ],
       },
@@ -1439,17 +1446,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'كيف تحصل عليه',
         content: [
-  '**يُوزَّع PocketLLM Lite بوصفه ملفات APK على GitHub Releases مع نسخة للمتصفح؛ ولا يوجد رابط لصفحة متجر ولا تطبيق لنظام iOS.**',
+  '**يُوزَّع Blorple بوصفه ملفات APK على GitHub Releases مع نسخة للمتصفح؛ ولا يوجد رابط لصفحة متجر ولا تطبيق لنظام iOS.**',
 ],
         columns: ['الخيار', 'كيف تحصل عليه'],
         rows: [
-  { 'الخيار': 'Android، معظم الهواتف', 'كيف تحصل عليه': "[ملف APK لمعمارية arm64-v8a](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)، نحو 161 MB، ويتضمن الاستدلال على الجهاز" },
-  { 'الخيار': 'Android، الأقدم أو x86', 'كيف تحصل عليه': "[ملفا APK لمعماريتي armeabi-v7a وx86_64](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)؛ نسخة armeabi-v7a ذات 32 بت بلا استدلال على الجهاز، أما x86_64 فتتضمن llama.cpp وهي مخصصة للمحاكيات" },
-  { 'الخيار': 'نسخة الويب', 'كيف تحصل عليه': '[افتح تطبيق الويب](https://pocketllm-lite.vercel.app/#/app)؛ يتطلب نقطة Ollama أو نقطة متوافقة مع OpenAI تملكها' },
-  { 'الخيار': 'الموقع', 'كيف تحصل عليه': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { 'الخيار': 'الشيفرة المصدرية', 'كيف تحصل عليه': '[مستودع GitHub](https://github.com/PocketLLM/pocketllm-lite)، ترخيص MIT' },
+  { 'الخيار': 'Android، معظم الهواتف', 'كيف تحصل عليه': "[ملف APK لمعمارية arm64-v8a](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61)، نحو 161 MB، ويتضمن الاستدلال على الجهاز" },
+  { 'الخيار': 'Android، الأقدم أو x86', 'كيف تحصل عليه': "[ملفا APK لمعماريتي armeabi-v7a وx86_64](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61)؛ نسخة armeabi-v7a ذات 32 بت بلا استدلال على الجهاز، أما x86_64 فتتضمن llama.cpp وهي مخصصة للمحاكيات" },
+  { 'الخيار': 'نسخة الويب', 'كيف تحصل عليه': '[افتح تطبيق الويب](https://www.blorple.app/#/app)؛ يتطلب نقطة Ollama أو نقطة متوافقة مع OpenAI تملكها' },
+  { 'الخيار': 'الموقع', 'كيف تحصل عليه': '[www.blorple.app](https://www.blorple.app)' },
+  { 'الخيار': 'الشيفرة المصدرية', 'كيف تحصل عليه': '[مستودع GitHub](https://github.com/blorpleapp/blorple)، ترخيص MIT' },
 ],
-        note: "الإصدار المُراجَع: 1.0.61، نُشر في 30 نوفمبر 2026 مع ملف SHA256SUMS؛ ويتطلب Android 7.0 (API 24) أو أحدث. منذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج، وبصمة SHA-256 للشهادة هي C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64 كما وردت في [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md). إذا كنت تستخدم إصدارًا حتى v1.0.58 على Android 7 أو 8 فخذ نسخة احتياطية أولًا: يقول SECURITY.md إن إلغاء التثبيت لازم، بينما تقول ملاحظات v1.0.60 إن التحديث يتم مباشرة. ولا يزال ملف README وملف القيود المعروفة يتضمنان العبارات القديمة عن توقيع التصحيح. يتطلب التثبيت السماح بالمصادر غير المعروفة. ووفق README، فإن تنزيل نموذج من 0.6B إلى 1.7B بصيغة Q4 يبلغ نحو 0.4 إلى 1.2 GB.",
+        note: "الإصدار المُراجَع: 1.0.61، نُشر في 30 نوفمبر 2026 مع ملف SHA256SUMS؛ ويتطلب Android 7.0 (API 24) أو أحدث. منذ v1.0.60 تُوقَّع ملفات APK بمفتاح إنتاج، وبصمة SHA-256 للشهادة هي C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64 كما وردت في [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md). إذا كنت تستخدم إصدارًا حتى v1.0.58 على Android 7 أو 8 فخذ نسخة احتياطية أولًا: يقول SECURITY.md إن إلغاء التثبيت لازم، بينما تقول ملاحظات v1.0.60 إن التحديث يتم مباشرة. ولا يزال ملف README وملف القيود المعروفة يتضمنان العبارات القديمة عن توقيع التصحيح. يتطلب التثبيت السماح بالمصادر غير المعروفة. ووفق README، فإن تنزيل نموذج من 0.6B إلى 1.7B بصيغة Q4 يبلغ نحو 0.4 إلى 1.2 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1548,12 +1555,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-  "PocketLLM Lite خيار يُحدَّث بنشاط وبرخصة MIT يضع على هاتف Android مساحة دردشة ومستندات موثّقة تعطي الأولوية للتشغيل المحلي، مع خيار واضح بين نماذج GGUF على الجهاز وخادمك الخاص. وبات له الآن مشرف معلن الاسم وملفات APK موقّعة بمفتاح إنتاج. لكنه لا يزال يُوزَّع خارج Google Play، وأرقام سرعته تأتي من اختبارات المشرف على هاتف واحد، ولم يُفحص v1.0.61 إلا على محاكي. وهو يناسب مستخدمي Android المستعدين لتثبيت ملف APK واختباره بأنفسهم؛ أما من يحتاج إلى تطبيق من متجر بأداء متحقق منه على نوع هاتفه فالأفضل أن ينتظر.",
+  "Blorple خيار يُحدَّث بنشاط وبرخصة MIT يضع على هاتف Android مساحة دردشة ومستندات موثّقة تعطي الأولوية للتشغيل المحلي، مع خيار واضح بين نماذج GGUF على الجهاز وخادمك الخاص. وبات له الآن مشرف معلن الاسم وملفات APK موقّعة بمفتاح إنتاج. لكنه لا يزال يُوزَّع خارج Google Play، وأرقام سرعته تأتي من اختبارات المشرف على هاتف واحد، ولم يُفحص v1.0.61 إلا على محاكي. وهو يناسب مستخدمي Android المستعدين لتثبيت ملف APK واختباره بأنفسهم؛ أما من يحتاج إلى تطبيق من متجر بأداء متحقق منه على نوع هاتفه فالأفضل أن ينتظر.",
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
-        items: ["[موقع PocketLLM Lite](https://pocketllm-lite.vercel.app) — الميزات وسياسة الخصوصية والأسئلة الشائعة واختبارات الأداء وسجل التغييرات، جرى التحقق في 1 ديسمبر 2026.","[إصدار PocketLLM Lite v1.0.61](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — قائمة ملفات APK وملاحظات التحقق، نُشر في 30 نوفمبر 2026.","[مستودع PocketLLM Lite](https://github.com/PocketLLM/pocketllm-lite) — ملف README و[AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md) و[SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md) و[توافق الأجهزة](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md) و[القيود المعروفة](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md)، جرى التحقق في 1 ديسمبر 2026."],
+        items: ["[موقع Blorple](https://www.blorple.app) — الميزات وسياسة الخصوصية والأسئلة الشائعة واختبارات الأداء وسجل التغييرات، جرى التحقق في 1 ديسمبر 2026.","[إصدار Blorple v1.0.61](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — قائمة ملفات APK وملاحظات التحقق، نُشر في 30 نوفمبر 2026.","[مستودع Blorple](https://github.com/blorpleapp/blorple) — ملف README و[AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md) و[SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md) و[توافق الأجهزة](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md) و[القيود المعروفة](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md)، جرى التحقق في 1 ديسمبر 2026."],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1571,26 +1578,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-zh.webp',
-    title: 'PocketLLM Lite 评测：Android 本地优先 AI 聊天应用',
-    seoTitle: 'PocketLLM Lite 评测：Android 本地AI聊天',
+    heroImage: '/images/blorple-review-hero-zh.webp',
+    title: 'Blorple 评测（原 PocketLLM Lite）：Android 本地优先 AI 聊天应用',
+    seoTitle: 'Blorple（原 PocketLLM Lite）评测：Android 本地AI聊天',
     intro:
-      "PocketLLM Lite 是一款免费、采用 MIT 许可的 Android 聊天应用，可在手机上运行 GGUF 模型，也可连接您自己的 Ollama 或兼容 OpenAI 的服务器。它由 Prashant C（[@Mr-Dark-debug](https://github.com/Mr-Dark-debug)）创建和维护；代码位于 [GitHub 上的 PocketLLM 组织](https://github.com/PocketLLM/pocketllm-lite)，产品网站为 [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)。本评测依据该网站、GitHub v1.0.61 版本和仓库文档，在维护者向 PromptQuorum 发来更正后于 2026 年 12 月 1 日核对；PromptQuorum 未安装或测试该应用。",
+      "Blorple 是一款免费、采用 MIT 许可的 Android 聊天应用，可在手机上运行 GGUF 模型，也可连接您自己的 Ollama 或兼容 OpenAI 的服务器。它由 Prashant C（[@Mr-Dark-debug](https://github.com/Mr-Dark-debug)）创建和维护；代码位于 [GitHub 上的 blorpleapp 组织](https://github.com/blorpleapp/blorple)，产品网站为 [www.blorple.app](https://www.blorple.app)。本评测依据该网站、GitHub v1.0.61 版本和仓库文档，在维护者向 PromptQuorum 发来更正后于 2026 年 12 月 1 日核对；PromptQuorum 未安装或测试该应用。Blorple 在 2026 年 12 月 2 日之前名为 PocketLLM Lite；开发者表示应用、代码和开发者均未改变，旧网站和旧 GitHub 地址会跳转。本文评测的版本是 1.0.61；2026 年 12 月 2 日发布的 1.0.63 更新，尚未评测，据项目称应用内仍显示 PocketLLM Lite 这一名称。",
     metaDescription:
-      "PocketLLM Lite 评测：免费、MIT 许可的 Android 应用，可在手机上运行 GGUF 模型，或使用您的 Ollama 服务器。未经实测，已核对公开资料。",
+      "Blorple 评测：免费、MIT 许可的 Android 应用，可在手机上运行 GGUF 模型，或使用您的 Ollama 服务器。未经实测，已核对公开资料。",
     twitterDescription:
-      "PocketLLM Lite 评测：本地优先的 Android 聊天应用，可在手机上运行或连接自有服务器。免费、MIT 许可；哪些信息有来源支持，哪些没有。",
+      "Blorple 评测：本地优先的 Android 聊天应用，可在手机上运行或连接自有服务器。免费、MIT 许可；哪些信息有来源支持，哪些没有。",
     audience:
       '想要本地优先聊天与文档应用的 Android 用户和技术爱好者，需要了解项目记录了什么、承认哪些尚未验证，以及费用如何。',
     readTime: '阅读约6分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'PocketLLM Lite 评测',
+    primaryTerm: 'Blorple 评测',
     targetKeywords: [
       'pocketllm lite 评测',
+      'blorple android',
       'pocketllm lite android',
       '本地 ai 聊天应用 android',
       '离线 llm 应用 android',
@@ -1601,10 +1609,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite（1.0.61 版，2026 年 11 月 30 日发布）是一款免费开源的 Android 聊天应用，可在手机上或您掌控的服务器上运行模型。** 设备端推理通过 llama.cpp 运行 GGUF 模型，自 v1.0.60 起 APK 使用正式发布密钥签名；版本说明称 v1.0.61 未在实体手机上测试。",
+      "**Blorple（1.0.61 版，2026 年 11 月 30 日发布）是一款免费开源的 Android 聊天应用，可在手机上或您掌控的服务器上运行模型。** 设备端推理通过 llama.cpp 运行 GGUF 模型，自 v1.0.60 起 APK 使用正式发布密钥签名；版本说明称 v1.0.61 未在实体手机上测试。",
     quickAnswerTop: {
       zh: {
-        question: 'PocketLLM Lite 能在手机本机运行 AI 模型吗？',
+        question: 'Blorple 能在手机本机运行 AI 模型吗？',
         answer:
           "据项目介绍，可以：arm64-v8a 版 APK 以及用于模拟器的 x86_64 版通过 llama.cpp 运行 GGUF 模型。维护者公布的速度数据仅来自一部手机（Pixel 10），且测于 v1.0.61 之前。32 位的 armeabi-v7a 版只能通过 Ollama 等服务器使用。",
         bullets: [
@@ -1618,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '快速回答', anchor: 'quick-answer' },
-      { label: 'PocketLLM Lite 是什么？', anchor: 'what-is-pocketllm-lite' },
+      { label: 'Blorple 是什么？', anchor: 'what-is-blorple' },
       { label: '获取方式', anchor: 'get-it' },
       { label: '上手步骤', anchor: 'getting-started' },
       { label: '来源已证实的功能', anchor: 'key-features' },
@@ -1637,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite 是采用 MIT 许可的 Android 应用，可与运行在手机上或你自己的 Ollama、兼容 OpenAI 的服务器上的模型聊天。' },
+  { type: 'one-sentence', text: 'Blorple 是采用 MIT 许可的 Android 应用，可与运行在手机上或你自己的 Ollama、兼容 OpenAI 的服务器上的模型聊天。' },
   { type: 'plain-terms', text: '你从 GitHub 安装 APK，把一个小模型下载进应用，或让它指向家中的服务器，然后无需账号即可聊天，或就自己的文档提问。' },
 ],
         items: ["维护：1.0.61 版于 2026 年 11 月 30 日发布，因此不适用项目停滞警告。","费用：免费，无需账号；据 README，不含广告或分析 SDK。","运行方式：通过 llama.cpp 在手机上运行 GGUF 模型、使用 Ollama 服务器或任意兼容 OpenAI 的端点；旧版 Cactus 模型包仍可加载。","签名：自 v1.0.60 起 APK 使用正式发布密钥签名；v1.0.58 及之前的版本使用调试证书。","开发者：Prashant C，项目列明其为创建者和主要维护者。"],
@@ -1646,10 +1654,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'PocketLLM Lite 是什么？',
+        id: 'what-is-blorple',
+        title: 'Blorple 是什么？',
         content: [
-  "**PocketLLM Lite 是一款以本地优先的 Android AI 工作区，使用 Flutter 开发，另有网页版。** 项目称该应用让聊天、文档、记忆和模型始终由用户掌控；GitHub 仓库创建于 2025 年 12 月 9 日，AUTHORS 文件列明 Prashant C 为创建者和主要维护者。",
+  "**Blorple 是一款以本地优先的 Android AI 工作区，使用 Flutter 开发，另有网页版。** 项目称该应用让聊天、文档、记忆和模型始终由用户掌控；GitHub 仓库创建于 2025 年 12 月 9 日，AUTHORS 文件列明 Prashant C 为创建者和主要维护者。",
   "它将应用与推理后端分离，提供三种方式：通过 llama.cpp（借助 llamadart 软件包）在手机上运行 GGUF 模型；使用本机回环或可信局域网中的 Ollama 服务器；以及任意可配置的兼容 OpenAI 的端点。",
 ],
       },
@@ -1657,17 +1665,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '获取方式',
         content: [
-  '**PocketLLM Lite 通过 GitHub Releases 分发 APK 文件，另有浏览器版；未链接任何应用商店页面，也没有 iOS 应用。**',
+  '**Blorple 通过 GitHub Releases 分发 APK 文件，另有浏览器版；未链接任何应用商店页面，也没有 iOS 应用。**',
 ],
         columns: ['选项', '获取方式'],
         rows: [
-  { '选项': 'Android，多数手机', '获取方式': "[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)，约 161 MB，支持设备端推理" },
-  { '选项': 'Android，旧机型或 x86', '获取方式': "[armeabi-v7a 和 x86_64 APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61)；32 位 armeabi-v7a 版不支持设备端推理，x86_64 版包含 llama.cpp，面向模拟器" },
-  { '选项': '网页版', '获取方式': '[打开网页应用](https://pocketllm-lite.vercel.app/#/app)；需要你自己的 Ollama 或兼容 OpenAI 的端点' },
-  { '选项': '官方网站', '获取方式': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { '选项': '源代码', '获取方式': '[GitHub 仓库](https://github.com/PocketLLM/pocketllm-lite)，MIT 许可' },
+  { '选项': 'Android，多数手机', '获取方式': "[arm64-v8a APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61)，约 161 MB，支持设备端推理" },
+  { '选项': 'Android，旧机型或 x86', '获取方式': "[armeabi-v7a 和 x86_64 APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61)；32 位 armeabi-v7a 版不支持设备端推理，x86_64 版包含 llama.cpp，面向模拟器" },
+  { '选项': '网页版', '获取方式': '[打开网页应用](https://www.blorple.app/#/app)；需要你自己的 Ollama 或兼容 OpenAI 的端点' },
+  { '选项': '官方网站', '获取方式': '[www.blorple.app](https://www.blorple.app)' },
+  { '选项': '源代码', '获取方式': '[GitHub 仓库](https://github.com/blorpleapp/blorple)，MIT 许可' },
 ],
-        note: "评测版本：1.0.61，2026 年 11 月 30 日发布并附 SHA256SUMS 文件；需要 Android 7.0（API 24）或更高版本。自 v1.0.60 起 APK 使用正式发布密钥签名，证书 SHA-256 为 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64，公布于 [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)。如果您在 Android 7 或 8 上使用 v1.0.58 及更早版本，请先备份：SECURITY.md 称需要卸载重装，而 v1.0.60 版本说明称可直接覆盖更新。README 和已知限制文件中仍保留调试签名的旧表述。安装需要允许未知来源。据 README，0.6B 至 1.7B 的 Q4 模型下载量约为 0.4 至 1.2 GB。",
+        note: "评测版本：1.0.61，2026 年 11 月 30 日发布并附 SHA256SUMS 文件；需要 Android 7.0（API 24）或更高版本。自 v1.0.60 起 APK 使用正式发布密钥签名，证书 SHA-256 为 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64，公布于 [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md)。如果您在 Android 7 或 8 上使用 v1.0.58 及更早版本，请先备份：SECURITY.md 称需要卸载重装，而 v1.0.60 版本说明称可直接覆盖更新。README 和已知限制文件中仍保留调试签名的旧表述。安装需要允许未知来源。据 README，0.6B 至 1.7B 的 Q4 模型下载量约为 0.4 至 1.2 GB。",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1766,12 +1774,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-  "PocketLLM Lite 是一个持续积极更新、采用 MIT 许可的选择，可在 Android 手机上使用文档齐全、本地优先的聊天与文档工作区，并能在设备端 GGUF 模型与自有服务器之间清晰选择。现在它有署名的维护者，APK 也使用正式密钥签名。但它仍在 Google Play 之外分发，速度数据来自维护者在一部手机上的自测，v1.0.61 仅在模拟器上检查过。它适合愿意自行侧载并测试的 Android 用户；如果您需要经应用商店分发、且在同类手机上性能经过验证的应用，建议再等等。",
+  "Blorple 是一个持续积极更新、采用 MIT 许可的选择，可在 Android 手机上使用文档齐全、本地优先的聊天与文档工作区，并能在设备端 GGUF 模型与自有服务器之间清晰选择。现在它有署名的维护者，APK 也使用正式密钥签名。但它仍在 Google Play 之外分发，速度数据来自维护者在一部手机上的自测，v1.0.61 仅在模拟器上检查过。它适合愿意自行侧载并测试的 Android 用户；如果您需要经应用商店分发、且在同类手机上性能经过验证的应用，建议再等等。",
       },
       sources: {
         id: 'sources',
         title: '来源',
-        items: ["[PocketLLM Lite 网站](https://pocketllm-lite.vercel.app) — 功能、隐私政策、常见问题、基准测试和更新日志，2026 年 12 月 1 日核对。","[PocketLLM Lite v1.0.61 版本](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK 列表和验证说明，2026 年 11 月 30 日发布。","[PocketLLM Lite 仓库](https://github.com/PocketLLM/pocketllm-lite) — README、[AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md)、[SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)、[设备兼容性](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md)和[已知限制](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md)，2026 年 12 月 1 日核对。"],
+        items: ["[Blorple 网站](https://www.blorple.app) — 功能、隐私政策、常见问题、基准测试和更新日志，2026 年 12 月 1 日核对。","[Blorple v1.0.61 版本](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — APK 列表和验证说明，2026 年 11 月 30 日发布。","[Blorple 仓库](https://github.com/blorpleapp/blorple) — README、[AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md)、[SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md)、[设备兼容性](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md)和[已知限制](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md)，2026 年 12 月 1 日核对。"],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1789,26 +1797,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-02",
     next_refresh_due: '2027-04-24',
     theme: 'Mobile & Edge LLMs',
-    heroImage: '/images/pocketllm-lite-review-hero-ko.webp',
-    title: 'PocketLLM Lite 리뷰: Android용 로컬 우선 AI 채팅 앱',
-    seoTitle: 'PocketLLM Lite 리뷰: Android 로컬 AI 채팅 앱',
+    heroImage: '/images/blorple-review-hero-ko.webp',
+    title: 'Blorple 리뷰(이전 PocketLLM Lite): Android용 로컬 우선 AI 채팅 앱',
+    seoTitle: 'Blorple 리뷰(이전 PocketLLM Lite): Android 로컬 AI 채팅',
     intro:
-      "PocketLLM Lite는 무료이며 MIT 라이선스인 Android 채팅 앱으로, GGUF 모델을 휴대폰에서 실행하거나 직접 운영하는 Ollama 또는 OpenAI 호환 서버에 연결합니다. Prashant C([@Mr-Dark-debug](https://github.com/Mr-Dark-debug))가 만들고 유지보수합니다. 코드는 [GitHub의 PocketLLM 조직](https://github.com/PocketLLM/pocketllm-lite)에 있고 제품 사이트는 [pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)입니다. 이 리뷰는 메인테이너가 PromptQuorum에 정정 사항을 보낸 뒤 2026년 12월 1일에 확인한 해당 사이트, GitHub v1.0.61 릴리스, 저장소 문서를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았습니다.",
+      "Blorple는 무료이며 MIT 라이선스인 Android 채팅 앱으로, GGUF 모델을 휴대폰에서 실행하거나 직접 운영하는 Ollama 또는 OpenAI 호환 서버에 연결합니다. Prashant C([@Mr-Dark-debug](https://github.com/Mr-Dark-debug))가 만들고 유지보수합니다. 코드는 [GitHub의 blorpleapp 조직](https://github.com/blorpleapp/blorple)에 있고 제품 사이트는 [www.blorple.app](https://www.blorple.app)입니다. 이 리뷰는 메인테이너가 PromptQuorum에 정정 사항을 보낸 뒤 2026년 12월 1일에 확인한 해당 사이트, GitHub v1.0.61 릴리스, 저장소 문서를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았습니다. Blorple는 2026년 12월 2일까지 PocketLLM Lite라는 이름이었습니다. 개발자에 따르면 앱, 코드, 개발자는 그대로이며 이전 웹사이트와 GitHub 주소는 새 주소로 연결됩니다. 검토한 버전은 1.0.61입니다. 2026년 12월 2일에 나온 1.0.63은 더 최신이며 검토하지 않았고, 프로젝트에 따르면 앱 안에서는 아직 PocketLLM Lite라는 이름이 표시됩니다.",
     metaDescription:
-      "PocketLLM Lite 리뷰: GGUF 모델을 휴대폰에서 실행하거나 내 Ollama 서버를 쓰는 무료 MIT 라이선스 Android 앱. 직접 테스트하지 않았으며 공개 자료를 확인했습니다.",
+      "Blorple 리뷰: GGUF 모델을 휴대폰에서 실행하거나 내 Ollama 서버를 쓰는 무료 MIT 라이선스 Android 앱. 직접 테스트하지 않았으며 공개 자료를 확인했습니다.",
     twitterDescription:
-      "PocketLLM Lite 리뷰: 기기에서 또는 내 서버로 쓰는 로컬 우선 Android 채팅 앱. 무료, MIT 라이선스. 자료로 확인되는 것과 아닌 것을 정리했습니다.",
+      "Blorple 리뷰: 기기에서 또는 내 서버로 쓰는 로컬 우선 Android 채팅 앱. 무료, MIT 라이선스. 자료로 확인되는 것과 아닌 것을 정리했습니다.",
     audience:
       '로컬 우선 채팅·문서 앱을 찾는 Android 사용자와 기술 애호가를 위해, 프로젝트가 문서화한 내용과 미검증으로 인정한 내용, 비용을 정리합니다.',
     readTime: '6분 읽기',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'PocketLLM Lite 리뷰',
+    primaryTerm: 'Blorple 리뷰',
     targetKeywords: [
       'pocketllm lite 리뷰',
+      'blorple android',
       'pocketllm lite android',
       '로컬 ai 채팅 앱 android',
       '오프라인 llm 앱 android',
@@ -1819,10 +1828,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ["Whisper","Qwen3","Gemma 3","Llama 3.2","SmolLM2"],
     current_hardware_mentioned: ['Android phone', 'arm64-v8a'],
     leadAnswerBlock:
-      "**PocketLLM Lite(버전 1.0.61, 2026년 11월 30일 출시)는 휴대폰이나 직접 관리하는 서버에서 모델을 실행하는 무료 오픈 소스 Android 채팅 앱입니다.** 기기 내 추론은 llama.cpp로 GGUF 모델을 실행하며, v1.0.60부터 APK는 프로덕션 키로 서명됩니다. 릴리스 노트에 따르면 v1.0.61은 실제 휴대폰에서 테스트되지 않았습니다.",
+      "**Blorple(버전 1.0.61, 2026년 11월 30일 출시)는 휴대폰이나 직접 관리하는 서버에서 모델을 실행하는 무료 오픈 소스 Android 채팅 앱입니다.** 기기 내 추론은 llama.cpp로 GGUF 모델을 실행하며, v1.0.60부터 APK는 프로덕션 키로 서명됩니다. 릴리스 노트에 따르면 v1.0.61은 실제 휴대폰에서 테스트되지 않았습니다.",
     quickAnswerTop: {
       ko: {
-        question: 'PocketLLM Lite는 AI 모델을 휴대폰에서 직접 실행합니까?',
+        question: 'Blorple는 AI 모델을 휴대폰에서 직접 실행합니까?',
         answer:
           "프로젝트에 따르면 가능합니다. arm64-v8a APK와 에뮬레이터용 x86_64 빌드에서 llama.cpp로 GGUF 모델이 실행됩니다. 메인테이너가 공개한 속도는 v1.0.61 이전에 Pixel 10 한 대에서 측정한 것뿐입니다. 32비트 armeabi-v7a 빌드는 Ollama 같은 서버를 통해서만 작동합니다.",
         bullets: [
@@ -1836,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '빠른 답변', anchor: 'quick-answer' },
-      { label: 'PocketLLM Lite란?', anchor: 'what-is-pocketllm-lite' },
+      { label: 'Blorple란?', anchor: 'what-is-blorple' },
       { label: '입수 방법', anchor: 'get-it' },
       { label: '시작하는 방법', anchor: 'getting-started' },
       { label: '출처로 확인된 기능', anchor: 'key-features' },
@@ -1855,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용',
         isTldr: true,
         snippetBlocks: [
-  { type: 'one-sentence', text: 'PocketLLM Lite는 휴대폰 또는 직접 운영하는 Ollama·OpenAI 호환 서버에서 실행되는 모델과 대화하는 MIT 라이선스 Android 앱입니다.' },
+  { type: 'one-sentence', text: 'Blorple는 휴대폰 또는 직접 운영하는 Ollama·OpenAI 호환 서버에서 실행되는 모델과 대화하는 MIT 라이선스 Android 앱입니다.' },
   { type: 'plain-terms', text: 'GitHub에서 APK를 설치하고 작은 모델을 앱에 내려받거나 집의 서버를 지정하면, 계정 없이 채팅하거나 자신의 문서에 대해 질문할 수 있습니다.' },
 ],
         items: ["유지보수: 버전 1.0.61이 2026년 11월 30일에 출시되어 방치 프로젝트 경고는 해당하지 않습니다.","비용: 무료이며 계정이 필요 없고, README에 따르면 광고나 분석 SDK가 없습니다.","실행 방식: llama.cpp를 통한 휴대폰 내 GGUF 모델, Ollama 서버 또는 임의의 OpenAI 호환 엔드포인트. 기존 Cactus 번들도 계속 불러옵니다.","서명: v1.0.60부터 APK는 프로덕션 키로 서명됩니다. v1.0.58까지의 릴리스는 디버그 인증서를 사용했습니다.","개발자: Prashant C가 제작자이자 수석 메인테이너로 명시되어 있습니다."],
@@ -1864,10 +1873,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ],
       },
       overview: {
-        id: 'what-is-pocketllm-lite',
-        title: 'PocketLLM Lite란?',
+        id: 'what-is-blorple',
+        title: 'Blorple란?',
         content: [
-  "**PocketLLM Lite는 Flutter로 만든 로컬 우선 Android AI 작업 공간이며 웹 에디션도 있습니다.** 프로젝트는 채팅, 문서, 메모리, 모델이 사용자의 통제 아래에 남는 앱이라고 설명합니다. GitHub 저장소는 2025년 12월 9일에 생성되었고, AUTHORS 파일은 Prashant C를 제작자이자 수석 메인테이너로 명시합니다.",
+  "**Blorple는 Flutter로 만든 로컬 우선 Android AI 작업 공간이며 웹 에디션도 있습니다.** 프로젝트는 채팅, 문서, 메모리, 모델이 사용자의 통제 아래에 남는 앱이라고 설명합니다. GitHub 저장소는 2025년 12월 9일에 생성되었고, AUTHORS 파일은 Prashant C를 제작자이자 수석 메인테이너로 명시합니다.",
   "앱과 추론 백엔드를 분리해 세 가지 방식을 제공합니다. llama.cpp(llamadart 패키지)를 통한 휴대폰 내 GGUF 모델, 루프백 또는 신뢰할 수 있는 로컬 네트워크의 Ollama 서버, 설정 가능한 임의의 OpenAI 호환 엔드포인트입니다.",
 ],
       },
@@ -1875,17 +1884,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '입수 방법',
         content: [
-  '**PocketLLM Lite는 GitHub Releases의 APK 파일과 브라우저 버전으로 배포됩니다. 스토어 페이지 링크는 없으며 iOS 앱도 없습니다.**',
+  '**Blorple는 GitHub Releases의 APK 파일과 브라우저 버전으로 배포됩니다. 스토어 페이지 링크는 없으며 iOS 앱도 없습니다.**',
 ],
         columns: ['옵션', '입수 방법'],
         rows: [
-  { '옵션': 'Android, 대부분의 휴대폰', '입수 방법': "[arm64-v8a APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61), 약 161 MB, 기기 내 추론 포함" },
-  { '옵션': 'Android, 구형 또는 x86', '입수 방법': "[armeabi-v7a 및 x86_64 APK](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61). 32비트 armeabi-v7a 빌드는 기기 내 추론이 없고, x86_64는 llama.cpp를 포함한 에뮬레이터용입니다" },
-  { '옵션': '웹 버전', '입수 방법': '[웹 앱 열기](https://pocketllm-lite.vercel.app/#/app). 직접 운영하는 Ollama 또는 OpenAI 호환 엔드포인트 필요' },
-  { '옵션': '웹사이트', '입수 방법': '[pocketllm-lite.vercel.app](https://pocketllm-lite.vercel.app)' },
-  { '옵션': '소스 코드', '입수 방법': '[GitHub 저장소](https://github.com/PocketLLM/pocketllm-lite), MIT 라이선스' },
+  { '옵션': 'Android, 대부분의 휴대폰', '입수 방법': "[arm64-v8a APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61), 약 161 MB, 기기 내 추론 포함" },
+  { '옵션': 'Android, 구형 또는 x86', '입수 방법': "[armeabi-v7a 및 x86_64 APK](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61). 32비트 armeabi-v7a 빌드는 기기 내 추론이 없고, x86_64는 llama.cpp를 포함한 에뮬레이터용입니다" },
+  { '옵션': '웹 버전', '입수 방법': '[웹 앱 열기](https://www.blorple.app/#/app). 직접 운영하는 Ollama 또는 OpenAI 호환 엔드포인트 필요' },
+  { '옵션': '웹사이트', '입수 방법': '[www.blorple.app](https://www.blorple.app)' },
+  { '옵션': '소스 코드', '입수 방법': '[GitHub 저장소](https://github.com/blorpleapp/blorple), MIT 라이선스' },
 ],
-        note: "검토 버전: 1.0.61, SHA256SUMS 파일과 함께 2026년 11월 30일에 게시되었으며 Android 7.0(API 24) 이상이 필요합니다. v1.0.60부터 APK는 프로덕션 키로 서명되며, 인증서 SHA-256은 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64이고 [SECURITY.md](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md)에 공개되어 있습니다. Android 7 또는 8에서 v1.0.58 이하를 사용 중이라면 먼저 백업하세요. SECURITY.md는 앱 삭제가 필요하다고 하지만 v1.0.60 릴리스 노트는 그대로 업데이트된다고 합니다. README와 알려진 제한 사항 파일에는 디버그 서명에 관한 이전 표현이 남아 있습니다. 설치하려면 출처를 알 수 없는 앱 설치를 허용해야 합니다. README에 따르면 0.6B~1.7B Q4 모델의 다운로드 크기는 약 0.4~1.2 GB입니다.",
+        note: "검토 버전: 1.0.61, SHA256SUMS 파일과 함께 2026년 11월 30일에 게시되었으며 Android 7.0(API 24) 이상이 필요합니다. v1.0.60부터 APK는 프로덕션 키로 서명되며, 인증서 SHA-256은 C8:E8:E1:21:98:BC:B2:A4:6D:DF:EA:C5:33:5F:C6:E3:34:22:D0:C0:E8:C4:1F:80:DE:1D:49:E3:F0:8F:80:64이고 [SECURITY.md](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md)에 공개되어 있습니다. Android 7 또는 8에서 v1.0.58 이하를 사용 중이라면 먼저 백업하세요. SECURITY.md는 앱 삭제가 필요하다고 하지만 v1.0.60 릴리스 노트는 그대로 업데이트된다고 합니다. README와 알려진 제한 사항 파일에는 디버그 서명에 관한 이전 표현이 남아 있습니다. 설치하려면 출처를 알 수 없는 앱 설치를 허용해야 합니다. README에 따르면 0.6B~1.7B Q4 모델의 다운로드 크기는 약 0.4~1.2 GB입니다.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1984,12 +1993,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-  "PocketLLM Lite는 문서화된 로컬 우선 채팅·문서 작업 공간을 Android 휴대폰에서 쓸 수 있는, 활발히 업데이트되는 MIT 라이선스 선택지이며 기기 내 GGUF 모델과 자체 서버 중 명확히 고를 수 있습니다. 이제 메인테이너 이름이 공개되었고 APK는 프로덕션 키로 서명됩니다. 다만 여전히 Google Play 밖에서 배포되고, 속도 수치는 메인테이너가 휴대폰 한 대에서 직접 테스트한 것이며, v1.0.61은 에뮬레이터에서만 확인되었습니다. APK를 직접 설치해 시험할 수 있는 Android 사용자에게 적합합니다. 자신과 같은 유형의 휴대폰에서 성능이 검증된 스토어 배포 앱이 필요하다면 기다리는 편이 좋습니다.",
+  "Blorple는 문서화된 로컬 우선 채팅·문서 작업 공간을 Android 휴대폰에서 쓸 수 있는, 활발히 업데이트되는 MIT 라이선스 선택지이며 기기 내 GGUF 모델과 자체 서버 중 명확히 고를 수 있습니다. 이제 메인테이너 이름이 공개되었고 APK는 프로덕션 키로 서명됩니다. 다만 여전히 Google Play 밖에서 배포되고, 속도 수치는 메인테이너가 휴대폰 한 대에서 직접 테스트한 것이며, v1.0.61은 에뮬레이터에서만 확인되었습니다. APK를 직접 설치해 시험할 수 있는 Android 사용자에게 적합합니다. 자신과 같은 유형의 휴대폰에서 성능이 검증된 스토어 배포 앱이 필요하다면 기다리는 편이 좋습니다.",
       },
       sources: {
         id: 'sources',
         title: '출처',
-        items: ["[PocketLLM Lite 웹사이트](https://pocketllm-lite.vercel.app) — 기능, 개인정보처리방침, FAQ, 벤치마크, 변경 기록. 2026년 12월 1일 확인.","[PocketLLM Lite v1.0.61 릴리스](https://github.com/PocketLLM/pocketllm-lite/releases/tag/v1.0.61) — APK 목록과 검증 노트. 2026년 11월 30일 게시.","[PocketLLM Lite 저장소](https://github.com/PocketLLM/pocketllm-lite) — README, [AUTHORS](https://github.com/PocketLLM/pocketllm-lite/blob/main/AUTHORS.md), [SECURITY](https://github.com/PocketLLM/pocketllm-lite/blob/main/SECURITY.md), [기기 호환성](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/DEVICE_COMPATIBILITY.md), [알려진 제한 사항](https://github.com/PocketLLM/pocketllm-lite/blob/main/docs/KNOWN_LIMITATIONS.md). 2026년 12월 1일 확인."],
+        items: ["[Blorple 웹사이트](https://www.blorple.app) — 기능, 개인정보처리방침, FAQ, 벤치마크, 변경 기록. 2026년 12월 1일 확인.","[Blorple v1.0.61 릴리스](https://github.com/blorpleapp/blorple/releases/tag/v1.0.61) — APK 목록과 검증 노트. 2026년 11월 30일 게시.","[Blorple 저장소](https://github.com/blorpleapp/blorple) — README, [AUTHORS](https://github.com/blorpleapp/blorple/blob/main/AUTHORS.md), [SECURITY](https://github.com/blorpleapp/blorple/blob/main/SECURITY.md), [기기 호환성](https://github.com/blorpleapp/blorple/blob/main/docs/DEVICE_COMPATIBILITY.md), [알려진 제한 사항](https://github.com/blorpleapp/blorple/blob/main/docs/KNOWN_LIMITATIONS.md). 2026년 12월 1일 확인."],
       },
       relatedReading: {
         id: 'related-reading',

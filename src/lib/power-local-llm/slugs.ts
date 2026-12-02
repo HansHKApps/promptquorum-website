@@ -690,7 +690,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'kai-9000-review':                          'kai-9000-review',
   'laria-review':                             'laria-review',
   'compactifai-app-review':                   'compactifai-app-review',
-  'pocketllm-lite-review':                    'pocketllm-lite-review',
+  'blorple-review':                           'blorple-review',
   'ensu-review':                              'ensu-review',
   'obscurify-review':                         'obscurify-review',
   'genva-review':                             'genva-review',

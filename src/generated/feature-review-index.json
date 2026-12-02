@@ -1944,10 +1944,10 @@
     "urlSlug": "compactifai-app-review",
     "url": "/power-local-llm/compactifai-app-review"
   },
-  "pocketllm-lite": {
+  "blorple": {
     "cluster": "power-local-llm",
-    "urlSlug": "pocketllm-lite-review",
-    "url": "/power-local-llm/pocketllm-lite-review"
+    "urlSlug": "blorple-review",
+    "url": "/power-local-llm/blorple-review"
   },
   "obscurify": {
     "cluster": "power-local-llm",

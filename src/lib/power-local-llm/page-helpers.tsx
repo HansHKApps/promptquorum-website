@@ -1174,7 +1174,7 @@ const HUB_THEMES: Array<{
       'phantasm-review',
       'compass-local-ai-review',
       'cloak-local-ai-review',
-      'pocketllm-lite-review',
+      'blorple-review',
       'ensu-review',
       'compactifai-app-review',
       'llm-hub-review',
