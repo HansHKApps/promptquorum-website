@@ -10,7 +10,7 @@ import { assignExpansion, INPUT_FILE } from './assign-affiliate-banner-expansion
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const jiti = createJiti(import.meta.url, { tsconfigPaths: true })
-const { AFF_BANNER_GROUPS, AFF_BANNER_CONTROLS, AFF_BANNER_GROUPS_PHASE1, AFF_BANNER_CONTROLS_PHASE1, AFF_BANNER_EXPANSION_GROUPS, AFF_BANNER_EXPANSION_CONTROLS } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/assignment.ts'))
+const { AFF_BANNER_GROUPS, AFF_BANNER_CONTROLS, AFF_BANNER_GROUPS_PHASE1, AFF_BANNER_CONTROLS_PHASE1, AFF_BANNER_EXPANSION_GROUPS, AFF_BANNER_EXPANSION_CONTROLS, AFF_BANNER_NOFIT_CONTROLS } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/assignment.ts'))
 const { AFF_BANNER_PHASE2_START } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/config.ts'))
 const { phaseOfDay, assignmentOfPhase } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/phases.ts'))
 const { placementFor } = await jiti.import(path.join(ROOT, 'src/lib/affiliate-banners/lookup.ts'))
@@ -35,10 +35,23 @@ if (AFF_BANNER_CONTROLS.length !== 27) fail(`expected 27 controls, got ${AFF_BAN
 if (new Set(AFF_BANNER_CONTROLS).size !== AFF_BANNER_CONTROLS.length) fail('duplicate controls')
 
 const promo = new Set([...Object.keys(PILOT_GROUPS), ...Object.values(PILOT_CONTROLS)])
-const all = [...treated.map(([k]) => k), ...AFF_BANNER_CONTROLS]
+const all = [...treated.map(([k]) => k), ...AFF_BANNER_CONTROLS, ...AFF_BANNER_NOFIT_CONTROLS]
 const treatedSet = new Set(treated.map(([k]) => k))
 for (const k of AFF_BANNER_CONTROLS) if (treatedSet.has(k)) fail(`${k}: is both treated and control`)
 for (const k of all) if (promo.has(k)) fail(`${k}: overlaps the promo pilot (groups or controls)`)
+
+// No-fit controls: exactly the 21 excluded pages with the reason "none of the 13 offers fits", never treated, never a random control, no banner.
+{
+  const frozen = JSON.parse(fs.readFileSync(INPUT_FILE, 'utf8'))
+  const want = frozen.excluded.filter((e) => e.reason.startsWith('none of the 13 offers fits')).map((e) => e.key).sort()
+  if (want.length !== 21) fail(`the frozen input must hold 21 no-fit pages, got ${want.length}`)
+  if (JSON.stringify([...AFF_BANNER_NOFIT_CONTROLS].sort()) !== JSON.stringify(want)) fail('AFF_BANNER_NOFIT_CONTROLS differs from the no-fit pages of the frozen input')
+  if (new Set(AFF_BANNER_NOFIT_CONTROLS).size !== AFF_BANNER_NOFIT_CONTROLS.length) fail('duplicate no-fit controls')
+  for (const k of AFF_BANNER_NOFIT_CONTROLS) {
+    if (AFF_BANNER_GROUPS[k]) fail(`${k}: a no-fit control must never be treated`)
+    if (AFF_BANNER_CONTROLS.includes(k)) fail(`${k}: is both a random control and a no-fit control`)
+  }
+}
 
 // Phases: the frozen phase 1 lists (52 treated, 20 controls) plus the expansion (18 treated, 7 controls) are the phase 2 lists; the start day is a real date.
 {
@@ -131,4 +144,4 @@ for (const l of LOCALES) {
 }
 
 if (errors.length) { console.error('affiliate-banner assignment: FAIL\n' + errors.map((e) => ' - ' + e).join('\n')); process.exit(1) }
-console.log(`affiliate-banner assignment: OK (${treated.length} treated, ${AFF_BANNER_CONTROLS.length} controls, ${JSON.stringify(per)})`)
+console.log(`affiliate-banner assignment: OK (${treated.length} treated, ${AFF_BANNER_CONTROLS.length} random controls + ${AFF_BANNER_NOFIT_CONTROLS.length} no-fit controls, ${JSON.stringify(per)})`)

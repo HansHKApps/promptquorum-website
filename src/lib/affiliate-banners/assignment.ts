@@ -136,3 +136,33 @@ export const AFF_BANNER_EXPANSION_CONTROLS: readonly string[] = [
 
 /** Phase 2 controls: phase 1 plus the expansion. */
 export const AFF_BANNER_CONTROLS: readonly string[] = [...AFF_BANNER_CONTROLS_PHASE1, ...AFF_BANNER_EXPANSION_CONTROLS]
+
+/**
+ * NO-FIT CONTROLS (owner decision 2026-12-02): the 21 affiliate-regime pages for which none of the 13 banner offers fits the topic (the "excluded" pages of
+ * scripts/data/aff-banner-expansion-2026-12-01.json with that reason). They get NO banner, in every phase, so they act as a second control group.
+ * They are NOT random controls: they were chosen because no offer fits, so they differ from the treated pages in topic. The lift is read against
+ * AFF_BANNER_CONTROLS (the random controls) only; these pages are shown next to it for context and tagged "no-fit control".
+ */
+export const AFF_BANNER_NOFIT_CONTROLS: readonly string[] = [
+  '/local-llms/best-ai-agent-framework',
+  '/local-llms/best-ai-code-review-tools',
+  '/local-llms/best-llm-api-gateway',
+  '/local-llms/best-llm-evaluation-tools',
+  '/local-llms/best-llm-observability-tools',
+  '/local-llms/best-vector-database',
+  '/local-llms/soc2-iso27001-self-hosted-llm-compliance',
+  '/power-local-llm/arbiter-local-ai-chat-review',
+  '/power-local-llm/best-affiliate-tools-ai-developers-2026',
+  '/power-local-llm/best-ai-courses-certifications-2026',
+  '/power-local-llm/best-ai-hr-software-enterprise',
+  '/power-local-llm/best-ai-marketing-software-enterprise',
+  '/power-local-llm/best-local-llms-customer-support-call-centers-enterprise',
+  '/power-local-llm/best-web-hosting',
+  '/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
+  '/power-local-llm/enterprise-rag-vector-database-deployment-guide',
+  '/power-local-llm/local-pdf-parsers-compared',
+  '/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
+  '/prompt-bites/best-model-merging-tool-mergekit',
+  '/prompt-bites/best-pii-redaction-tool-local-llm',
+  '/smart-home/best-smart-thermostats-local-ai-2027',
+]
