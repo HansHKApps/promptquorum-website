@@ -638,12 +638,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Three cautions. First, the server must be on and reachable, so the setup fails away from home unless you add a VPN such as WireGuard or Tailscale. Second, Ollama listens on the local machine only by default, and exposing it to your network, for example by setting its host address, gives anyone on that network access because it has no built-in login; use a reverse proxy with authentication or a VPN. Third, a cloud API key inside the same app is a different data path, so keep local and cloud profiles clearly separate.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Android apps such as LocalMind, PocketLLM Lite, AnythingLLM Mobile, AnyLLM and RikkaHub let the phone act as a client to your own Ollama or LM Studio server on your network.` },
+          { type: 'one-sentence', text: `Android apps such as LocalMind, Blorple, AnythingLLM Mobile, AnyLLM and RikkaHub let the phone act as a client to your own Ollama or LM Studio server on your network.` },
           { type: 'plain-terms', text: `The phone is the screen and keyboard; the heavy thinking happens on your computer at home.` },
         ],
         items: [
           `[LocalMind](/power-local-llm/localmind-review): free, MIT-licensed chat app for Android and iPhone that sends prompts to a model on the phone or to Ollama, LM Studio, OpenRouter or any OpenAI-compatible endpoint, with MCP tools. Limit: independent developer; the remote path sends text to whichever endpoint you pick.`,
-          `[PocketLLM Lite](/power-local-llm/pocketllm-lite-review): MIT-licensed Android app that runs GGUF models on the phone or connects to your own Ollama or OpenAI-compatible server. Limit: not on Google Play, and PromptQuorum has not installed it.`,
+          `[Blorple](/power-local-llm/blorple-review): MIT-licensed Android app that runs GGUF models on the phone or connects to your own Ollama or OpenAI-compatible server. Limit: not on Google Play, and PromptQuorum has not installed it.`,
           `[AnythingLLM Mobile](/power-local-llm/anythingllm-mobile-review): connected mode pairs with AnythingLLM Desktop or Cloud over the local network by QR code. Limit: Android only.`,
           `[AnyLLM](/power-local-llm/anyllm-review): Android client for your own API keys (OpenAI, Anthropic, Google, Groq) that can also connect an Ollama server, with MCP tools and AI-versus-AI debates. Limit: closed source, and cloud keys mean prompts leave your network.`,
           `[RikkaHub](/power-local-llm/rikkahub-review): open-source Android client for cloud providers that can reach a self-hosted Ollama or LM Studio server through its custom-endpoint field. Limit: it does not run models on the phone, so it is not an offline app by itself.`,
@@ -1548,12 +1548,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Drei Warnhinweise. Erstens muss der Server eingeschaltet und erreichbar sein, das Setup scheitert also außer Haus, wenn Sie kein VPN wie WireGuard oder Tailscale ergänzen. Zweitens lauscht Ollama standardmäßig nur auf dem lokalen Rechner, und wenn Sie es Ihrem Netzwerk zugänglich machen, etwa über die Host-Adresse, erhält jeder in diesem Netzwerk Zugriff, weil es keine eingebaute Anmeldung hat; nutzen Sie einen Reverse-Proxy mit Authentifizierung oder ein VPN. Drittens ist ein Cloud-API-Schlüssel in derselben App ein anderer Datenweg, halten Sie lokale und Cloud-Profile also klar getrennt.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Android-Apps wie LocalMind, PocketLLM Lite, AnythingLLM Mobile, AnyLLM und RikkaHub lassen das Telefon als Client für Ihren eigenen Ollama- oder LM-Studio-Server in Ihrem Netzwerk arbeiten.` },
+          { type: 'one-sentence', text: `Android-Apps wie LocalMind, Blorple, AnythingLLM Mobile, AnyLLM und RikkaHub lassen das Telefon als Client für Ihren eigenen Ollama- oder LM-Studio-Server in Ihrem Netzwerk arbeiten.` },
           { type: 'plain-terms', text: `Das Telefon ist Bildschirm und Tastatur; das schwere Denken geschieht auf Ihrem Computer zu Hause.` },
         ],
         items: [
           `[LocalMind](/de/power-local-llm/localmind-review): kostenlose Chat-App unter MIT-Lizenz für Android und iPhone, die Prompts an ein Modell auf dem Telefon oder an Ollama, LM Studio, OpenRouter oder einen beliebigen OpenAI-kompatiblen Endpunkt sendet, mit MCP-Werkzeugen. Grenze: unabhängiger Entwickler; der Remote-Weg sendet Text an den Endpunkt, den Sie wählen.`,
-          `[PocketLLM Lite](/de/power-local-llm/pocketllm-lite-review): Android-App unter MIT-Lizenz, die GGUF-Modelle auf dem Telefon ausführt oder sich mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server verbindet. Grenze: nicht bei Google Play, und PromptQuorum hat sie nicht installiert.`,
+          `[Blorple](/de/power-local-llm/blorple-review): Android-App unter MIT-Lizenz, die GGUF-Modelle auf dem Telefon ausführt oder sich mit Ihrem eigenen Ollama- oder OpenAI-kompatiblen Server verbindet. Grenze: nicht bei Google Play, und PromptQuorum hat sie nicht installiert.`,
           `[AnythingLLM Mobile](/de/power-local-llm/anythingllm-mobile-review): Der verbundene Modus koppelt sich per QR-Code über das lokale Netzwerk mit AnythingLLM Desktop oder Cloud. Grenze: nur Android.`,
           `[AnyLLM](/de/power-local-llm/anyllm-review): Android-Client für Ihre eigenen API-Schlüssel (OpenAI, Anthropic, Google, Groq), der auch einen Ollama-Server anbinden kann, mit MCP-Werkzeugen und KI-gegen-KI-Debatten. Grenze: Closed Source, und Cloud-Schlüssel bedeuten, dass Prompts Ihr Netzwerk verlassen.`,
           `[RikkaHub](/de/power-local-llm/rikkahub-review): quelloffener Android-Client für Cloud-Anbieter, der über sein Feld für eigene Endpunkte einen selbst gehosteten Ollama- oder LM-Studio-Server erreichen kann. Grenze: Er führt keine Modelle auf dem Telefon aus und ist daher allein keine Offline-App.`,
@@ -2458,12 +2458,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Trois précautions. Premièrement, le serveur doit être allumé et joignable, donc la configuration échoue hors de chez vous sauf si vous ajoutez un VPN comme WireGuard ou Tailscale. Deuxièmement, Ollama n'écoute par défaut que sur la machine locale, et l'exposer à votre réseau, par exemple en définissant son adresse d'hôte, donne accès à toute personne de ce réseau car il n'a pas de connexion intégrée ; utilisez un reverse proxy avec authentification ou un VPN. Troisièmement, une clé d'API cloud dans la même application est un autre chemin de données ; gardez donc clairement séparés les profils locaux et cloud.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Des applications Android comme LocalMind, PocketLLM Lite, AnythingLLM Mobile, AnyLLM et RikkaHub permettent au téléphone d'agir comme client de votre propre serveur Ollama ou LM Studio sur votre réseau.` },
+          { type: 'one-sentence', text: `Des applications Android comme LocalMind, Blorple, AnythingLLM Mobile, AnyLLM et RikkaHub permettent au téléphone d'agir comme client de votre propre serveur Ollama ou LM Studio sur votre réseau.` },
           { type: 'plain-terms', text: `Le téléphone est l'écran et le clavier ; le gros du travail de réflexion se fait sur votre ordinateur à la maison.` },
         ],
         items: [
           `[LocalMind](/fr/power-local-llm/localmind-review) : application de chat gratuite sous licence MIT pour Android et iPhone qui envoie les prompts à un modèle sur le téléphone ou à Ollama, LM Studio, OpenRouter ou n'importe quel point d'accès compatible OpenAI, avec outils MCP. Limite : développeur indépendant ; la voie distante envoie du texte au point d'accès que vous choisissez.`,
-          `[PocketLLM Lite](/fr/power-local-llm/pocketllm-lite-review) : application Android sous licence MIT qui exécute des modèles GGUF sur le téléphone ou se connecte à votre propre serveur Ollama ou compatible OpenAI. Limite : absente de Google Play, et PromptQuorum ne l'a pas installée.`,
+          `[Blorple](/fr/power-local-llm/blorple-review) : application Android sous licence MIT qui exécute des modèles GGUF sur le téléphone ou se connecte à votre propre serveur Ollama ou compatible OpenAI. Limite : absente de Google Play, et PromptQuorum ne l'a pas installée.`,
           `[AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) : le mode connecté s'associe à AnythingLLM Desktop ou Cloud sur le réseau local par code QR. Limite : Android uniquement.`,
           `[AnyLLM](/fr/power-local-llm/anyllm-review) : client Android pour vos propres clés d'API (OpenAI, Anthropic, Google, Groq) qui peut aussi se connecter à un serveur Ollama, avec outils MCP et débats entre IA. Limite : code fermé, et les clés cloud signifient que les prompts quittent votre réseau.`,
           `[RikkaHub](/fr/power-local-llm/rikkahub-review) : client Android open source pour fournisseurs cloud qui peut joindre un serveur Ollama ou LM Studio auto-hébergé via son champ de point d'accès personnalisé. Limite : il n'exécute pas de modèles sur le téléphone, ce n'est donc pas une application hors ligne en soi.`,
@@ -3368,12 +3368,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `注意点が3つあります。第一に、サーバーの電源が入っていて到達可能である必要があるため、WireGuardやTailscaleなどのVPNを加えない限り、外出先では動きません。第二に、Ollamaはデフォルトではローカルマシンのみで待ち受けます。ホストアドレスを設定するなどしてネットワークに公開すると、内蔵のログインがないため、そのネットワーク上の誰でもアクセスできます。認証付きのリバースプロキシまたはVPNを使ってください。第三に、同じアプリ内のクラウドAPIキーは別のデータ経路となるため、ローカルとクラウドのプロファイルははっきり分けておいてください。`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `LocalMind、PocketLLM Lite、AnythingLLM Mobile、AnyLLM、RikkaHubなどのAndroidアプリは、スマホを、ネットワーク上の自分のOllamaまたはLM Studioサーバーのクライアントとして動かします。` },
+          { type: 'one-sentence', text: `LocalMind、Blorple、AnythingLLM Mobile、AnyLLM、RikkaHubなどのAndroidアプリは、スマホを、ネットワーク上の自分のOllamaまたはLM Studioサーバーのクライアントとして動かします。` },
           { type: 'plain-terms', text: `スマホは画面とキーボードで、重い思考は自宅のコンピューターで行われます。` },
         ],
         items: [
           `[LocalMind](/ja/power-local-llm/localmind-review)：AndroidとiPhone向けの無料でMITライセンスのチャットアプリで、プロンプトをスマホ上のモデル、またはOllama、LM Studio、OpenRouter、任意のOpenAI互換エンドポイントに送り、MCPツールにも対応します。限界：個人の開発者による製品で、リモート経路は選んだエンドポイントにテキストを送信します。`,
-          `[PocketLLM Lite](/ja/power-local-llm/pocketllm-lite-review)：GGUFモデルをスマホ上で動かすか、自分のOllamaまたはOpenAI互換サーバーに接続するMITライセンスのAndroidアプリ。限界：Google Playにはなく、PromptQuorumはインストールしていません。`,
+          `[Blorple](/ja/power-local-llm/blorple-review)：GGUFモデルをスマホ上で動かすか、自分のOllamaまたはOpenAI互換サーバーに接続するMITライセンスのAndroidアプリ。限界：Google Playにはなく、PromptQuorumはインストールしていません。`,
           `[AnythingLLM Mobile](/ja/power-local-llm/anythingllm-mobile-review)：接続モードでは、ローカルネットワーク経由でQRコードによりAnythingLLM DesktopまたはCloudとペアリングします。限界：Android専用です。`,
           `[AnyLLM](/ja/power-local-llm/anyllm-review)：自分のAPIキー（OpenAI、Anthropic、Google、Groq）向けのAndroidクライアントで、Ollamaサーバーにも接続でき、MCPツールとAI同士のディベートを備えます。限界：クローズドソースで、クラウドのキーを使うとプロンプトが自分のネットワークの外へ出ます。`,
           `[RikkaHub](/ja/power-local-llm/rikkahub-review)：クラウドプロバイダー向けのオープンソースのAndroidクライアントで、カスタムエンドポイントの欄から、セルフホストのOllamaまたはLM Studioのサーバーに接続できます。限界：スマホ上でモデルを動かさないため、それだけではオフラインのアプリではありません。`,
@@ -4278,12 +4278,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `有三点需要注意。第一，服务器必须开机且可访问，所以离开家之后，除非加上 WireGuard 或 Tailscale 这类 VPN，否则这套方案就会失效。第二，Ollama 默认只监听本机，而把它暴露给您的网络（例如通过设置其主机地址），会让该网络中的任何人都能访问它，因为它没有内置登录；请使用带认证的反向代理或 VPN。第三，同一款应用里的云端 API 密钥是另一条数据路径，所以请把本地和云端配置清楚地分开。`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `LocalMind、PocketLLM Lite、AnythingLLM Mobile、AnyLLM 和 RikkaHub 等安卓应用，让手机充当您网络中自有 Ollama 或 LM Studio 服务器的客户端。` },
+          { type: 'one-sentence', text: `LocalMind、Blorple、AnythingLLM Mobile、AnyLLM 和 RikkaHub 等安卓应用，让手机充当您网络中自有 Ollama 或 LM Studio 服务器的客户端。` },
           { type: 'plain-terms', text: `手机是屏幕和键盘；繁重的思考发生在您家里的电脑上。` },
         ],
         items: [
           `[LocalMind](/zh/power-local-llm/localmind-review)：免费、MIT 许可的聊天应用，支持安卓和 iPhone，把提示词发送给手机上的模型，或发送给 Ollama、LM Studio、OpenRouter 或任何兼容 OpenAI 的端点，并带有 MCP 工具。局限：独立开发者；远程路径会把文本发送给您选择的任意端点。`,
-          `[PocketLLM Lite](/zh/power-local-llm/pocketllm-lite-review)：MIT 许可的安卓应用，在手机上运行 GGUF 模型，或连接到您自己的 Ollama 或兼容 OpenAI 的服务器。局限：未上架 Google Play，且 PromptQuorum 没有安装过它。`,
+          `[Blorple](/zh/power-local-llm/blorple-review)：MIT 许可的安卓应用，在手机上运行 GGUF 模型，或连接到您自己的 Ollama 或兼容 OpenAI 的服务器。局限：未上架 Google Play，且 PromptQuorum 没有安装过它。`,
           `[AnythingLLM Mobile](/zh/power-local-llm/anythingllm-mobile-review)：连接模式通过二维码在本地网络上与 AnythingLLM Desktop 或 Cloud 配对。局限：仅限安卓。`,
           `[AnyLLM](/zh/power-local-llm/anyllm-review)：使用您自己 API 密钥（OpenAI、Anthropic、Google、Groq）的安卓客户端，也能连接 Ollama 服务器，带有 MCP 工具和AI对AI辩论。局限：闭源，且云端密钥意味着提示词会离开您的网络。`,
           `[RikkaHub](/zh/power-local-llm/rikkahub-review)：开源的安卓云端提供商客户端，可通过自定义端点字段连接自托管的 Ollama 或 LM Studio 服务器。局限：它不在手机上运行模型，所以它本身不是离线应用。`,
@@ -5188,12 +5188,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Tres precauciones. Primero, el servidor debe estar encendido y accesible, así que la configuración falla fuera de casa a menos que añadas una VPN como WireGuard o Tailscale. Segundo, Ollama escucha solo en la máquina local por defecto, y exponerlo a tu red, por ejemplo cambiando su dirección de host, da acceso a cualquiera de esa red porque no tiene inicio de sesión integrado; usa un proxy inverso con autenticación o una VPN. Tercero, una clave de API en la nube dentro de la misma app es una vía de datos distinta, así que mantén claramente separados los perfiles locales y los de la nube.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Apps de Android como LocalMind, PocketLLM Lite, AnythingLLM Mobile, AnyLLM y RikkaHub permiten que el teléfono actúe como cliente de tu propio servidor Ollama o LM Studio en tu red.` },
+          { type: 'one-sentence', text: `Apps de Android como LocalMind, Blorple, AnythingLLM Mobile, AnyLLM y RikkaHub permiten que el teléfono actúe como cliente de tu propio servidor Ollama o LM Studio en tu red.` },
           { type: 'plain-terms', text: `El teléfono es la pantalla y el teclado; el trabajo pesado lo hace tu ordenador en casa.` },
         ],
         items: [
           `[LocalMind](/es/power-local-llm/localmind-review): app de chat gratuita con licencia MIT para Android e iPhone que envía los prompts a un modelo del teléfono o a Ollama, LM Studio, OpenRouter o cualquier endpoint compatible con OpenAI, con herramientas MCP. Límite: desarrollador independiente; la vía remota envía texto al endpoint que elijas.`,
-          `[PocketLLM Lite](/es/power-local-llm/pocketllm-lite-review): app de Android con licencia MIT que ejecuta modelos GGUF en el teléfono o se conecta a tu propio servidor Ollama o compatible con OpenAI. Límite: no está en Google Play, y PromptQuorum no la ha instalado.`,
+          `[Blorple](/es/power-local-llm/blorple-review): app de Android con licencia MIT que ejecuta modelos GGUF en el teléfono o se conecta a tu propio servidor Ollama o compatible con OpenAI. Límite: no está en Google Play, y PromptQuorum no la ha instalado.`,
           `[AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review): el modo conectado se empareja con AnythingLLM Desktop o Cloud por la red local mediante código QR. Límite: solo Android.`,
           `[AnyLLM](/es/power-local-llm/anyllm-review): cliente de Android para tus propias claves de API (OpenAI, Anthropic, Google, Groq) que también puede conectar un servidor Ollama, con herramientas MCP y debates entre IA. Límite: código cerrado, y las claves en la nube implican que los prompts salen de tu red.`,
           `[RikkaHub](/es/power-local-llm/rikkahub-review): cliente de Android de código abierto para proveedores en la nube que puede llegar a un servidor Ollama o LM Studio autoalojado mediante su campo de endpoint personalizado. Límite: no ejecuta modelos en el teléfono, así que por sí sola no es una app sin conexión.`,
@@ -6098,12 +6098,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Três cuidados. Primeiro, o servidor precisa estar ligado e acessível, então a configuração falha fora de casa, a menos que você adicione uma VPN como WireGuard ou Tailscale. Segundo, o Ollama escuta apenas na máquina local por padrão, e expô-lo à sua rede, por exemplo definindo o endereço de host, dá acesso a qualquer pessoa nessa rede, porque ele não tem login integrado; use um proxy reverso com autenticação ou uma VPN. Terceiro, uma chave de API de nuvem dentro do mesmo app é um caminho de dados diferente, então mantenha os perfis local e de nuvem claramente separados.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Apps Android como LocalMind, PocketLLM Lite, AnythingLLM Mobile, AnyLLM e RikkaHub deixam o celular atuar como cliente do seu próprio servidor Ollama ou LM Studio na sua rede.` },
+          { type: 'one-sentence', text: `Apps Android como LocalMind, Blorple, AnythingLLM Mobile, AnyLLM e RikkaHub deixam o celular atuar como cliente do seu próprio servidor Ollama ou LM Studio na sua rede.` },
           { type: 'plain-terms', text: `O celular é a tela e o teclado; o trabalho pesado acontece no seu computador em casa.` },
         ],
         items: [
           `[LocalMind](/pt/power-local-llm/localmind-review): app de chat gratuito, com licença MIT, para Android e iPhone que envia prompts a um modelo no celular ou ao Ollama, LM Studio, OpenRouter ou qualquer endpoint compatível com OpenAI, com ferramentas MCP. Limite: desenvolvedor independente; o caminho remoto envia texto ao endpoint que você escolher.`,
-          `[PocketLLM Lite](/pt/power-local-llm/pocketllm-lite-review): app Android com licença MIT que executa modelos GGUF no celular ou se conecta ao seu próprio servidor Ollama ou compatível com OpenAI. Limite: não está no Google Play, e o PromptQuorum não o instalou.`,
+          `[Blorple](/pt/power-local-llm/blorple-review): app Android com licença MIT que executa modelos GGUF no celular ou se conecta ao seu próprio servidor Ollama ou compatível com OpenAI. Limite: não está no Google Play, e o PromptQuorum não o instalou.`,
           `[AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review): o modo conectado se pareia com o AnythingLLM Desktop ou Cloud pela rede local por QR code. Limite: apenas Android.`,
           `[AnyLLM](/pt/power-local-llm/anyllm-review): cliente Android para as suas próprias chaves de API (OpenAI, Anthropic, Google, Groq) que também pode se conectar a um servidor Ollama, com ferramentas MCP e debates entre IAs. Limite: código fechado, e chaves de nuvem significam que os prompts saem da sua rede.`,
           `[RikkaHub](/pt/power-local-llm/rikkahub-review): cliente Android de código aberto para provedores de nuvem que pode alcançar um servidor Ollama ou LM Studio auto-hospedado pelo campo de endpoint personalizado. Limite: não executa modelos no celular, então não é um app offline por si só.`,
@@ -7008,12 +7008,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ثلاثة تحذيرات. أولاً، يجب أن يكون الخادم قيد التشغيل ويمكن الوصول إليه، فيفشل الإعداد خارج المنزل ما لم تضف VPN مثل WireGuard أو Tailscale. ثانياً، يستمع Ollama إلى الجهاز المحلي فقط افتراضياً، وكشفه لشبكتك، مثلاً بضبط عنوان المضيف فيه، يمنح أي شخص على تلك الشبكة وصولاً لأنه بلا تسجيل دخول مدمج؛ فاستخدم وكيلاً عكسياً بمصادقة أو VPN. ثالثاً، مفتاح API سحابي داخل التطبيق نفسه مسار بيانات مختلف، فأبقِ ملفات التعريف المحلية والسحابية منفصلة بوضوح.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `تتيح تطبيقات Android مثل LocalMind وPocketLLM Lite وAnythingLLM Mobile وAnyLLM وRikkaHub للهاتف أن يعمل عميلاً لخادم Ollama أو LM Studio الخاص بك على شبكتك.` },
+          { type: 'one-sentence', text: `تتيح تطبيقات Android مثل LocalMind وBlorple وAnythingLLM Mobile وAnyLLM وRikkaHub للهاتف أن يعمل عميلاً لخادم Ollama أو LM Studio الخاص بك على شبكتك.` },
           { type: 'plain-terms', text: `الهاتف هو الشاشة ولوحة المفاتيح؛ أما التفكير الثقيل فيجري على حاسوبك في المنزل.` },
         ],
         items: [
           `[LocalMind](/ar/power-local-llm/localmind-review): تطبيق دردشة مجاني برخصة MIT لنظامَي Android وiPhone يرسل الموجهات إلى نموذج على الهاتف أو إلى Ollama أو LM Studio أو OpenRouter أو أي نقطة نهاية متوافقة مع OpenAI، مع أدوات MCP. الحد: مطوّر مستقل؛ ويرسل المسار البعيد النص إلى أي نقطة نهاية تختارها.`,
-          `[PocketLLM Lite](/ar/power-local-llm/pocketllm-lite-review): تطبيق Android برخصة MIT يشغّل نماذج GGUF على الهاتف أو يتصل بخادم Ollama أو خادم متوافق مع OpenAI خاص بك. الحد: غير متاح على Google Play، ولم تثبّته PromptQuorum.`,
+          `[Blorple](/ar/power-local-llm/blorple-review): تطبيق Android برخصة MIT يشغّل نماذج GGUF على الهاتف أو يتصل بخادم Ollama أو خادم متوافق مع OpenAI خاص بك. الحد: غير متاح على Google Play، ولم تثبّته PromptQuorum.`,
           `[AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review): يقترن الوضع المتصل مع AnythingLLM Desktop أو Cloud عبر الشبكة المحلية برمز QR. الحد: لنظام Android فقط.`,
           `[AnyLLM](/ar/power-local-llm/anyllm-review): عميل Android لمفاتيح API الخاصة بك (OpenAI وAnthropic وGoogle وGroq) يمكنه أيضاً الاتصال بخادم Ollama، مع أدوات MCP ومناظرات بين الذكاءات الاصطناعية. الحد: مغلق المصدر، وتعني مفاتيح السحابة أن الموجهات تغادر شبكتك.`,
           `[RikkaHub](/ar/power-local-llm/rikkahub-review): عميل Android مفتوح المصدر لمزوّدي السحابة يمكنه الوصول إلى خادم Ollama أو LM Studio مستضاف ذاتياً عبر حقل نقطة النهاية المخصصة. الحد: لا يشغّل نماذج على الهاتف، فليس تطبيقاً يعمل دون اتصال بمفرده.`,
@@ -7918,12 +7918,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `세 가지 주의점이 있습니다. 첫째, 서버가 켜져 있고 접근 가능해야 하므로 WireGuard나 Tailscale 같은 VPN을 추가하지 않으면 집 밖에서는 구성이 실패합니다. 둘째, Ollama는 기본적으로 로컬 머신에서만 수신하며, 호스트 주소를 설정하는 등으로 네트워크에 노출하면 내장 로그인이 없으므로 그 네트워크의 누구나 접근할 수 있게 됩니다. 인증이 있는 리버스 프록시나 VPN을 사용하십시오. 셋째, 같은 앱 안의 클라우드 API 키는 다른 데이터 경로이므로 로컬과 클라우드 프로필을 명확히 분리하십시오.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `LocalMind, PocketLLM Lite, AnythingLLM Mobile, AnyLLM, RikkaHub 같은 Android 앱은 스마트폰이 네트워크의 자신의 Ollama 또는 LM Studio 서버에 대한 클라이언트로 동작하게 합니다.` },
+          { type: 'one-sentence', text: `LocalMind, Blorple, AnythingLLM Mobile, AnyLLM, RikkaHub 같은 Android 앱은 스마트폰이 네트워크의 자신의 Ollama 또는 LM Studio 서버에 대한 클라이언트로 동작하게 합니다.` },
           { type: 'plain-terms', text: `스마트폰은 화면과 키보드이고, 무거운 생각은 집의 컴퓨터에서 이뤄집니다.` },
         ],
         items: [
           `[LocalMind](/ko/power-local-llm/localmind-review): Android와 iPhone용 무료 MIT 라이선스 채팅 앱으로, 스마트폰의 모델 또는 Ollama, LM Studio, OpenRouter, 모든 OpenAI 호환 엔드포인트에 프롬프트를 보내며 MCP 도구를 지원합니다. 한계: 독립 개발자이며, 원격 경로는 선택한 엔드포인트에 텍스트를 보냅니다.`,
-          `[PocketLLM Lite](/ko/power-local-llm/pocketllm-lite-review): 스마트폰에서 GGUF 모델을 실행하거나 자신의 Ollama 또는 OpenAI 호환 서버에 연결하는 MIT 라이선스 Android 앱입니다. 한계: Google Play에 없으며 PromptQuorum은 설치해 보지 않았습니다.`,
+          `[Blorple](/ko/power-local-llm/blorple-review): 스마트폰에서 GGUF 모델을 실행하거나 자신의 Ollama 또는 OpenAI 호환 서버에 연결하는 MIT 라이선스 Android 앱입니다. 한계: Google Play에 없으며 PromptQuorum은 설치해 보지 않았습니다.`,
           `[AnythingLLM Mobile](/ko/power-local-llm/anythingllm-mobile-review): 연결 모드는 QR 코드로 로컬 네트워크를 통해 AnythingLLM Desktop 또는 Cloud와 페어링합니다. 한계: Android 전용입니다.`,
           `[AnyLLM](/ko/power-local-llm/anyllm-review): 자신의 API 키(OpenAI, Anthropic, Google, Groq)용 Android 클라이언트이며 Ollama 서버도 연결할 수 있고, MCP 도구와 AI 대 AI 토론을 제공합니다. 한계: 클로즈드 소스이며 클라우드 키를 쓰면 프롬프트가 네트워크를 벗어납니다.`,
           `[RikkaHub](/ko/power-local-llm/rikkahub-review): 클라우드 제공자용 오픈소스 Android 클라이언트로, 사용자 지정 엔드포인트 필드로 셀프 호스팅 Ollama 또는 LM Studio 서버에 접근할 수 있습니다. 한계: 스마트폰에서 모델을 실행하지 않으므로 그 자체로는 오프라인 앱이 아닙니다.`,

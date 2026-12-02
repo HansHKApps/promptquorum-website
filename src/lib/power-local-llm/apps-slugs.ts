@@ -251,7 +251,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'cloak-local-ai':                          'cloak-local-ai',
   'greencube':                               'greencube',
   'laria':                                   'laria',
-  'pocketllm-lite':                          'pocketllm-lite',
+  'blorple':                                 'blorple',
   'obscurify':                               'obscurify',
   'genva':                                   'genva',
   'strata':                                  'strata',

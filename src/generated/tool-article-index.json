@@ -11,17 +11,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "atomic-review",
-        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
-        "url": "/power-local-llm/atomic-review",
-        "dateModified": "2026-12-01",
+        "slug": "blorple-review",
+        "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
+        "url": "/power-local-llm/blorple-review",
+        "dateModified": "2026-12-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pocketllm-lite-review",
-        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
-        "url": "/power-local-llm/pocketllm-lite-review",
+        "slug": "atomic-review",
+        "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
+        "url": "/power-local-llm/atomic-review",
         "dateModified": "2026-12-01",
         "tier": "about"
       },
@@ -97,10 +97,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pocketllm-lite-review",
-        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
-        "url": "/power-local-llm/pocketllm-lite-review",
-        "dateModified": "2026-12-01",
+        "slug": "blorple-review",
+        "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
+        "url": "/power-local-llm/blorple-review",
+        "dateModified": "2026-12-02",
         "tier": "about"
       },
       {
@@ -12539,10 +12539,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pocketllm-lite-review",
-        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
-        "url": "/power-local-llm/pocketllm-lite-review",
-        "dateModified": "2026-12-01",
+        "slug": "blorple-review",
+        "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
+        "url": "/power-local-llm/blorple-review",
+        "dateModified": "2026-12-02",
         "tier": "mentioned"
       },
       {
@@ -16833,14 +16833,14 @@
     "totalCount": 3,
     "capped": false
   },
-  "PocketLLM Lite": {
+  "Blorple (formerly PocketLLM Lite)": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "pocketllm-lite-review",
-        "title": "PocketLLM Lite Review: Local-First AI Chat App for Android",
-        "url": "/power-local-llm/pocketllm-lite-review",
-        "dateModified": "2026-12-01",
+        "slug": "blorple-review",
+        "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
+        "url": "/power-local-llm/blorple-review",
+        "dateModified": "2026-12-02",
         "tier": "about"
       },
       {
@@ -16850,17 +16850,9 @@
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-11-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 2,
     "capped": false
   },
   "Obscurify.ai": {

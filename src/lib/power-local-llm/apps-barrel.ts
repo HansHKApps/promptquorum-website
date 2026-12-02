@@ -161,7 +161,7 @@ import { app as app_cloak_local_ai } from './apps/cloak-local-ai'
 import { app as app_greencube } from './apps/greencube'
 import { app as app_kai_9000 } from './apps/kai-9000'
 import { app as app_laria } from './apps/laria'
-import { app as app_pocketllm_lite } from './apps/pocketllm-lite'
+import { app as app_blorple } from './apps/blorple'
 import { app as app_obscurify } from './apps/obscurify'
 import { app as app_genva } from './apps/genva'
 import { app as app_whisper_notes } from './apps/whisper-notes'
@@ -832,7 +832,7 @@ export const localAiApps: ToolRecord[] = [
   app_kai_9000,
   app_laria,
   app_compactifai_app,
-  app_pocketllm_lite,
+  app_blorple,
   app_obscurify,
   app_genva,
   app_whisper_notes,

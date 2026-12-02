@@ -198,7 +198,7 @@ import { article as a_greencube_review } from './articles/greencube-review'
 import { article as a_kai_9000_review } from './articles/kai-9000-review'
 import { article as a_laria_review } from './articles/laria-review'
 import { article as a_compactifai_app_review } from './articles/compactifai-app-review'
-import { article as a_pocketllm_lite_review } from './articles/pocketllm-lite-review'
+import { article as a_blorple_review } from './articles/blorple-review'
 import { article as a_obscurify_review } from './articles/obscurify-review'
 import { article as a_genva_review } from './articles/genva-review'
 import { article as a_anyllm_review } from './articles/anyllm-review'
@@ -1002,7 +1002,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'kai-9000-review':                               a_kai_9000_review,
   'laria-review':                                  a_laria_review,
   'compactifai-app-review':                        a_compactifai_app_review,
-  'pocketllm-lite-review':                         a_pocketllm_lite_review,
+  'blorple-review':                                a_blorple_review,
   'obscurify-review':                              a_obscurify_review,
   'genva-review':                                  a_genva_review,
   'anyllm-review':                                 a_anyllm_review,
