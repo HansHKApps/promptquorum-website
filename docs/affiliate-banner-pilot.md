@@ -66,3 +66,5 @@ Compared on 2026-12-02 (FACT): the page's own affiliate-link categories in `docs
 | `/local-llms/enterprise-gpu-server-buying-guide` | A1 | new | cloud GPU | server | renting cloud GPUs on a page about buying servers |
 | `/prompt-bites/best-local-llm-macbook-air-no-egpu` | A3 | live | Mac (shop search "Mac mini M4") | laptop | a desktop Mac offer on a MacBook Air page |
 
+## No-fit controls (owner decision 2026-12-02)
+The 21 affiliate-regime pages for which none of the 13 banner offers fits (`AFF_BANNER_NOFIT_CONTROLS` in `assignment.ts`; the list is checked against the frozen input) get no banner in any phase and are tagged "no-fit control". **They are not random controls**: they were picked because no offer fits, so their topics differ from the treated pages (mostly developer tools and enterprise software). **The lift is read against the random controls only** (`AFF_BANNER_CONTROLS`, 20 in phase 1, 27 in phase 2). Heisenberg 13.4 shows the no-fit controls in a separate column for context and does not use them in any verdict.
