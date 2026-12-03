@@ -1072,6 +1072,7 @@ const HUB_THEMES: Array<{
       'openmausbot-review',
       'skales-review',
       'halo-review',
+      'sentient-os-review',
       'metagpt-review',
       'nvidia-g-assist-review',
       'odysseus-review',
