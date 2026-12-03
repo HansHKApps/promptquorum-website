@@ -191,6 +191,12 @@ export const copy: AskCopy = {
         'gp-can': { title: '我的电脑能运行吗？', description: '自行检查兼容性' },
       },
     },
+    "mac-local-ai": { "label": "本地 AI 适用的 Mac", "links": { "mc-best": { "title": "本地 AI 最佳 Mac", "description": "选购指南" }, "mc-server": { "title": "用 Mac mini 搭建本地 AI 服务器", "description": "设置与性能" }, "mc-mem": { "title": "需要多少统一内存？", "description": "本地大模型的内存需求" } } },
+    "cloud-gpu": { "label": "云 GPU", "links": { "cg-compare": { "title": "云 GPU 租用对比", "description": "服务商与价格一览" }, "cg-providers": { "title": "云 GPU 服务商", "description": "主要服务商概览" }, "cg-cost": { "title": "本地还是云端：成本对比", "description": "哪种更划算" } } },
+    "memory-storage": { "label": "内存与存储", "links": { "ms-hw": { "title": "硬件指南", "description": "本地大模型的需求" }, "ms-vram": { "title": "需要多少内存？", "description": "按模型大小估算显存需求" }, "ms-quant": { "title": "量化详解", "description": "用更少内存运行模型" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "本地大模型用户的 VPN", "description": "何时需要 VPN" }, "vp-best": { "title": "AI 隐私最佳 VPN", "description": "服务商对比" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "本地大模型适用的 NAS", "description": "存放模型与数据" }, "na-best": { "title": "AI 模型最佳 NAS", "description": "产品对比" } } },
+    "laptop": { "label": "笔记本电脑", "links": { "lp-best": { "title": "本地大模型最佳笔记本", "description": "机型对比" }, "lp-guide": { "title": "笔记本选购指南", "description": "关键考量因素" }, "lp-vs": { "title": "笔记本还是台式机？", "description": "两种形态对比" } } },
     'smart-home': {
       label: '智能家居',
       links: {

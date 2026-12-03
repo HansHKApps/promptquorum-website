@@ -192,6 +192,12 @@ export const copy: AskCopy = {
         "gp-can": { title: "هل يعمل ذلك على حاسوبي؟", description: "افحصوا التوافق بأنفسكم" },
       },
     },
+    "mac-local-ai": { "label": "Mac للذكاء الاصطناعي المحلي", "links": { "mc-best": { "title": "أفضل Mac للذكاء الاصطناعي المحلي", "description": "دليل الشراء" }, "mc-server": { "title": "Mac mini كخادم ذكاء اصطناعي محلي", "description": "الإعداد والأداء" }, "mc-mem": { "title": "كم تحتاج من الذاكرة الموحدة؟", "description": "متطلبات نماذج LLM المحلية" } } },
+    "cloud-gpu": { "label": "GPU السحابي", "links": { "cg-compare": { "title": "مقارنة تأجير GPU السحابي", "description": "المزوّدون والأسعار" }, "cg-providers": { "title": "مزوّدو GPU السحابي", "description": "نظرة على أبرز المزوّدين" }, "cg-cost": { "title": "محلي أم سحابي: التكلفة", "description": "أيهما أجدى؟" } } },
+    "memory-storage": { "label": "الذاكرة والتخزين", "links": { "ms-hw": { "title": "دليل العتاد", "description": "ما تحتاجه نماذج LLM المحلية" }, "ms-vram": { "title": "كم من الذاكرة أحتاج؟", "description": "احتياج VRAM حسب حجم النموذج" }, "ms-quant": { "title": "شرح التكميم (Quantization)", "description": "تشغيل النماذج بذاكرة أقل" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "VPN لمستخدمي نماذج LLM المحلية", "description": "متى يفيد استخدام VPN" }, "vp-best": { "title": "أفضل خدمات VPN لخصوصية الذكاء الاصطناعي", "description": "مقارنة بين المزوّدين" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "NAS لنماذج LLM المحلية", "description": "تخزين النماذج والبيانات" }, "na-best": { "title": "أفضل أجهزة NAS لنماذج الذكاء الاصطناعي", "description": "مقارنة بين الأنظمة" } } },
+    "laptop": { "label": "الحواسيب المحمولة", "links": { "lp-best": { "title": "أفضل الحواسيب المحمولة لنماذج LLM المحلية", "description": "مقارنة بين الأجهزة" }, "lp-guide": { "title": "دليل شراء حاسوب محمول", "description": "ما يجب الانتباه إليه" }, "lp-vs": { "title": "حاسوب محمول أم مكتبي؟", "description": "مقارنة بين نوعين" } } },
     "smart-home": {
       label: "المنزل الذكي",
       links: {

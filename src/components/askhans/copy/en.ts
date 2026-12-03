@@ -191,6 +191,12 @@ export const copy: AskCopy = {
         'gp-can': { title: 'Will it run on my PC?', description: 'Check compatibility yourself' },
       },
     },
+    "mac-local-ai": { "label": "Mac for Local AI", "links": { "mc-best": { "title": "Best Mac for local AI", "description": "Buying guide" }, "mc-server": { "title": "Mac mini as a local AI server", "description": "Setup and performance" }, "mc-mem": { "title": "How much unified memory?", "description": "Memory needs for local LLMs" } } },
+    "cloud-gpu": { "label": "Cloud GPU", "links": { "cg-compare": { "title": "Cloud GPU rental compared", "description": "Providers and prices at a glance" }, "cg-providers": { "title": "Cloud GPU providers", "description": "The main providers at a glance" }, "cg-cost": { "title": "Local or cloud: cost", "description": "Which option pays off" } } },
+    "memory-storage": { "label": "Memory and Storage", "links": { "ms-hw": { "title": "Hardware guide", "description": "What local LLMs need" }, "ms-vram": { "title": "How much memory do I need?", "description": "VRAM needs by model size" }, "ms-quant": { "title": "Quantization explained", "description": "Run models with less memory" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "VPN for local LLM users", "description": "When a VPN makes sense" }, "vp-best": { "title": "Best VPNs for AI privacy", "description": "Providers compared" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "NAS for local LLMs", "description": "Storage for models and data" }, "na-best": { "title": "Best NAS for AI models", "description": "Systems compared" } } },
+    "laptop": { "label": "Laptops", "links": { "lp-best": { "title": "Best laptops for local LLMs", "description": "Devices compared" }, "lp-guide": { "title": "Laptop buying guide", "description": "What matters most" }, "lp-vs": { "title": "Laptop or desktop?", "description": "Two form factors compared" } } },
     'smart-home': {
       label: 'Smart Home',
       links: {

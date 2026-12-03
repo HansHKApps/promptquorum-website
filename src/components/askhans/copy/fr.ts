@@ -227,6 +227,12 @@ export const copy: AskCopy = {
         }
       }
     },
+    "mac-local-ai": { "label": "Mac pour l’IA locale", "links": { "mc-best": { "title": "Le meilleur Mac pour l’IA locale", "description": "Guide d’achat" }, "mc-server": { "title": "Mac mini en serveur d’IA locale", "description": "Configuration et performances" }, "mc-mem": { "title": "Combien de mémoire unifiée ?", "description": "Besoins pour les LLM locaux" } } },
+    "cloud-gpu": { "label": "GPU cloud", "links": { "cg-compare": { "title": "Location de GPU cloud comparée", "description": "Fournisseurs et tarifs" }, "cg-providers": { "title": "Fournisseurs de GPU cloud", "description": "Les principaux acteurs" }, "cg-cost": { "title": "Local ou cloud : le coût", "description": "Quelle option est rentable ?" } } },
+    "memory-storage": { "label": "Mémoire et stockage", "links": { "ms-hw": { "title": "Guide du matériel", "description": "Ce dont les LLM locaux ont besoin" }, "ms-vram": { "title": "De combien de mémoire ai-je besoin ?", "description": "Besoins en VRAM selon la taille du modèle" }, "ms-quant": { "title": "La quantification expliquée", "description": "Exécuter des modèles avec moins de mémoire" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "VPN pour les LLM locaux", "description": "Quand un VPN est utile" }, "vp-best": { "title": "Meilleurs VPN pour la confidentialité de l’IA", "description": "Fournisseurs comparés" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "NAS pour les LLM locaux", "description": "Stockage des modèles et des données" }, "na-best": { "title": "Meilleurs NAS pour les modèles d’IA", "description": "Systèmes comparés" } } },
+    "laptop": { "label": "Ordinateurs portables", "links": { "lp-best": { "title": "Meilleurs portables pour les LLM locaux", "description": "Appareils comparés" }, "lp-guide": { "title": "Guide d’achat d’un portable", "description": "Les critères qui comptent" }, "lp-vs": { "title": "Portable ou fixe ?", "description": "Deux formats comparés" } } },
     "smart-home": {
       "label": "Maison connectée",
       "links": {

@@ -1,4 +1,4 @@
-// Validates src/lib/askhans/categories.json: schema, 21 categories + default, picture files exist,
+// Validates src/lib/askhans/categories.json: schema, 26 categories + default, picture files exist,
 // icon names are registered in the widget, and every internal link points at a real route/slug.
 // Run: npm run askhans:check
 import fs from 'node:fs'
@@ -20,7 +20,7 @@ const CLUSTERS = {
 const STATIC = new Set(['directory', 'about', 'pq-apps', 'local-llms', 'power-local-llm', 'prompt-engineering', 'smart-home', 'balcony-solar', 'tools/what-can-i-run', 'tools/can-i-run-this'])
 const ASK_LANGS = new Set(['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko'])
 
-if (categories.length !== 21) errors.push(`expected 21 categories (20 + default), found ${categories.length}`)
+if (categories.length !== 27) errors.push(`expected 27 categories (26 + default), found ${categories.length}`)
 if (!categories.some((c) => c.key === 'default')) errors.push('missing "default" category')
 
 const seen = new Set()

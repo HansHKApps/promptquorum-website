@@ -227,6 +227,12 @@ export const copy: AskCopy = {
         }
       }
     },
+    "mac-local-ai": { "label": "Mac für lokale KI", "links": { "mc-best": { "title": "Der beste Mac für lokale KI", "description": "Kaufberatung" }, "mc-server": { "title": "Mac mini als lokaler KI-Server", "description": "Einrichtung und Leistung" }, "mc-mem": { "title": "Wie viel Unified Memory?", "description": "Speicherbedarf für lokale LLMs" } } },
+    "cloud-gpu": { "label": "Cloud-GPU", "links": { "cg-compare": { "title": "Cloud-GPU-Miete im Vergleich", "description": "Anbieter und Preise im Überblick" }, "cg-providers": { "title": "Cloud-GPU-Anbieter", "description": "Die wichtigsten Anbieter im Überblick" }, "cg-cost": { "title": "Lokal oder Cloud: Kosten", "description": "Was sich eher rechnet" } } },
+    "memory-storage": { "label": "Arbeitsspeicher & Speicher", "links": { "ms-hw": { "title": "Hardware-Leitfaden", "description": "Was lokale LLMs benötigen" }, "ms-vram": { "title": "Wie viel Speicher brauche ich?", "description": "VRAM-Bedarf nach Modellgröße" }, "ms-quant": { "title": "Quantisierung erklärt", "description": "Modelle mit weniger Speicher ausführen" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "VPN für lokale LLMs", "description": "Wann ein VPN sinnvoll ist" }, "vp-best": { "title": "Die besten VPNs für KI-Datenschutz", "description": "Anbieter im Vergleich" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "NAS für lokale LLMs", "description": "Speicher für Modelle und Daten" }, "na-best": { "title": "Die besten NAS für KI-Modelle", "description": "Systeme im Vergleich" } } },
+    "laptop": { "label": "Laptops", "links": { "lp-best": { "title": "Beste Laptops für lokale LLMs", "description": "Geräte im Vergleich" }, "lp-guide": { "title": "Laptop-Kaufberatung", "description": "Worauf es ankommt" }, "lp-vs": { "title": "Laptop oder Desktop?", "description": "Zwei Bauformen im Vergleich" } } },
     "smart-home": {
       "label": "Smart Home",
       "links": {

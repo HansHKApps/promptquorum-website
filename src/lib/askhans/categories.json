@@ -6,7 +6,7 @@
       "label_de": "Prompt Engineering",
       "label_en": "Prompt Engineering",
       "icon": "TerminalSquare",
-      "image": "/askhans/prompt-engineering.svg",
+      "image": "/askhans/prompt-engineering.webp",
       "alt": "Prompt Engineering",
       "affiliate": false,
       "links": [
@@ -47,7 +47,7 @@
       "label_de": "Lokale LLMs",
       "label_en": "Local LLMs",
       "icon": "Brain",
-      "image": "/askhans/local-llms.svg",
+      "image": "/askhans/local-llms.webp",
       "alt": "Lokale LLMs",
       "affiliate": false,
       "links": [
@@ -197,7 +197,7 @@
       "label_de": "Smart Home",
       "label_en": "Smart Home",
       "icon": "HousePlug",
-      "image": "/askhans/smart-home.svg",
+      "image": "/askhans/smart-home.webp",
       "alt": "Smart Home",
       "affiliate": false,
       "pictureLink": {
@@ -251,7 +251,7 @@
       "label_de": "Balkonkraftwerk",
       "label_en": "Balcony solar",
       "icon": "Sun",
-      "image": "/askhans/balcony-solar.svg",
+      "image": "/askhans/balcony-solar.webp",
       "alt": "Balkonkraftwerk",
       "affiliate": false,
       "pictureLink": {
@@ -305,7 +305,7 @@
       "label_de": "App finden",
       "label_en": "Find an app",
       "icon": "LayoutGrid",
-      "image": "/askhans/find-app.svg",
+      "image": "/askhans/find-app.webp",
       "alt": "App finden",
       "affiliate": false,
       "links": [
@@ -346,7 +346,7 @@
       "label_de": "Chat-Clients",
       "label_en": "Chat clients",
       "icon": "MessageCircle",
-      "image": "/askhans/chat-clients.svg",
+      "image": "/askhans/chat-clients.webp",
       "alt": "Chat-Clients",
       "affiliate": false,
       "links": [
@@ -387,7 +387,7 @@
       "label_de": "Inferenz-Engines",
       "label_en": "Inference engines",
       "icon": "Zap",
-      "image": "/askhans/inference-engines.svg",
+      "image": "/askhans/inference-engines.webp",
       "alt": "Inferenz-Engines",
       "affiliate": false,
       "links": [
@@ -428,7 +428,7 @@
       "label_de": "Agent-Frameworks",
       "label_en": "Agent frameworks",
       "icon": "Bot",
-      "image": "/askhans/agent-frameworks.svg",
+      "image": "/askhans/agent-frameworks.webp",
       "alt": "Agent-Frameworks",
       "affiliate": false,
       "links": [
@@ -469,7 +469,7 @@
       "label_de": "Code-Assistenten",
       "label_en": "Code assistants",
       "icon": "Code",
-      "image": "/askhans/code-assistants.svg",
+      "image": "/askhans/code-assistants.webp",
       "alt": "Code-Assistenten",
       "affiliate": false,
       "links": [
@@ -510,7 +510,7 @@
       "label_de": "Dokumente & PDF-Chat",
       "label_en": "Document and PDF chat",
       "icon": "FileText",
-      "image": "/askhans/document-pdf-chat.svg",
+      "image": "/askhans/document-pdf-chat.webp",
       "alt": "Dokumente & PDF-Chat",
       "affiliate": false,
       "links": [
@@ -551,7 +551,7 @@
       "label_de": "RAG & Vektordatenbanken",
       "label_en": "RAG and vector databases",
       "icon": "Database",
-      "image": "/askhans/rag-vector-databases.svg",
+      "image": "/askhans/rag-vector-databases.webp",
       "alt": "RAG & Vektordatenbanken",
       "affiliate": false,
       "links": [
@@ -592,7 +592,7 @@
       "label_de": "Bildgenerierung",
       "label_en": "Image generation",
       "icon": "Image",
-      "image": "/askhans/image-generation.svg",
+      "image": "/askhans/image-generation.webp",
       "alt": "Bildgenerierung",
       "affiliate": false,
       "links": [
@@ -633,7 +633,7 @@
       "label_de": "Spracherkennung",
       "label_en": "Speech-to-text",
       "icon": "Mic",
-      "image": "/askhans/speech-to-text.svg",
+      "image": "/askhans/speech-to-text.webp",
       "alt": "Spracherkennung",
       "affiliate": false,
       "links": [
@@ -674,7 +674,7 @@
       "label_de": "Sprachausgabe & Stimme",
       "label_en": "Text-to-speech and voice",
       "icon": "Volume2",
-      "image": "/askhans/text-to-speech-voice.svg",
+      "image": "/askhans/text-to-speech-voice.webp",
       "alt": "Sprachausgabe & Stimme",
       "affiliate": false,
       "links": [
@@ -715,7 +715,7 @@
       "label_de": "Persönliche Assistenten",
       "label_en": "Personal assistants",
       "icon": "CircleUser",
-      "image": "/askhans/personal-assistants.svg",
+      "image": "/askhans/personal-assistants.webp",
       "alt": "Persönliche Assistenten",
       "affiliate": false,
       "links": [
@@ -756,7 +756,7 @@
       "label_de": "Bilderkennung & OCR",
       "label_en": "Vision and OCR",
       "icon": "Eye",
-      "image": "/askhans/vision-ocr.svg",
+      "image": "/askhans/vision-ocr.webp",
       "alt": "Bilderkennung & OCR",
       "affiliate": false,
       "links": [
@@ -797,7 +797,7 @@
       "label_de": "Workflows & Automatisierung",
       "label_en": "Workflow and automation",
       "icon": "Workflow",
-      "image": "/askhans/workflow-automation.svg",
+      "image": "/askhans/workflow-automation.webp",
       "alt": "Workflows & Automatisierung",
       "affiliate": false,
       "links": [
@@ -838,7 +838,7 @@
       "label_de": "PQ Apps",
       "label_en": "PromptQuorum apps",
       "icon": "AppWindow",
-      "image": "/askhans/promptquorum-apps.svg",
+      "image": "/askhans/promptquorum-apps.webp",
       "alt": "PQ Apps",
       "affiliate": false,
       "links": [
@@ -875,11 +875,277 @@
       ]
     },
     {
+      "key": "mac-local-ai",
+      "label_de": "Mac für lokale KI",
+      "label_en": "Mac for Local AI",
+      "icon": "Monitor",
+      "image": "/askhans/mac-local-ai.webp",
+      "alt": "Mac für lokale KI",
+      "affiliate": false,
+      "links": [
+        {
+          "id": "mc-best",
+          "title": "Der beste Mac für lokale KI",
+          "description": "Kaufberatung",
+          "url": "/de/power-local-llm/best-mac-for-local-ai-2026",
+          "icon": "Monitor",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "mc-server",
+          "title": "Mac mini als lokaler KI-Server",
+          "description": "Einrichtung und Leistung",
+          "url": "/de/local-llms/mac-mini-m5-local-ai-server",
+          "icon": "Monitor",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "mc-mem",
+          "title": "Wie viel Unified Memory?",
+          "description": "Speicherbedarf für lokale LLMs",
+          "url": "/de/local-llms/how-much-unified-memory-for-local-llm",
+          "icon": "Monitor",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        }
+      ],
+      "pictureLink": {
+        "id": "pic-mac-local-ai",
+        "offerId": "mac",
+        "urls": {
+          "default": "https://www.apple.com/shop/buy-mac/mac-mini"
+        },
+        "affiliate": false
+      }
+    },
+    {
+      "key": "cloud-gpu",
+      "label_de": "Cloud-GPU",
+      "label_en": "Cloud GPU",
+      "icon": "Cpu",
+      "image": "/askhans/cloud-gpu.webp",
+      "alt": "Cloud-GPU",
+      "affiliate": false,
+      "links": [
+        {
+          "id": "cg-compare",
+          "title": "Cloud-GPU-Miete im Vergleich",
+          "description": "Anbieter und Preise im Überblick",
+          "url": "/de/local-llms/cloud-gpu-rental-comparison-2026",
+          "icon": "Cpu",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "cg-providers",
+          "title": "Cloud-GPU-Anbieter",
+          "description": "Die wichtigsten Anbieter im Überblick",
+          "url": "/de/power-local-llm/best-cloud-gpu-providers",
+          "icon": "Cpu",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "cg-cost",
+          "title": "Lokal oder Cloud: Kosten",
+          "description": "Was sich eher rechnet",
+          "url": "/de/local-llms/local-llm-vs-cloud-gpu-cost",
+          "icon": "Cpu",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        }
+      ],
+      "pictureLink": {
+        "id": "pic-cloud-gpu",
+        "offerId": "cloud-gpu",
+        "urls": {
+          "default": "https://www.runpod.io/"
+        },
+        "affiliate": false
+      }
+    },
+    {
+      "key": "memory-storage",
+      "label_de": "Arbeitsspeicher & Speicher",
+      "label_en": "Memory and Storage",
+      "icon": "Database",
+      "image": "/askhans/memory-storage.webp",
+      "alt": "Arbeitsspeicher & Speicher",
+      "affiliate": false,
+      "links": [
+        {
+          "id": "ms-hw",
+          "title": "Hardware-Leitfaden",
+          "description": "Was lokale LLMs benötigen",
+          "url": "/de/local-llms/local-llm-hardware-guide",
+          "icon": "Database",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "ms-vram",
+          "title": "Wie viel Speicher brauche ich?",
+          "description": "VRAM-Bedarf nach Modellgröße",
+          "url": "/de/local-llms/how-much-vram-local-llm",
+          "icon": "Database",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "ms-quant",
+          "title": "Quantisierung erklärt",
+          "description": "Modelle mit weniger Speicher ausführen",
+          "url": "/de/local-llms/llm-quantization-explained",
+          "icon": "Database",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        }
+      ]
+    },
+    {
+      "key": "vpn",
+      "label_de": "VPN",
+      "label_en": "VPN",
+      "icon": "ShieldCheck",
+      "image": "/askhans/vpn.webp",
+      "alt": "VPN",
+      "affiliate": false,
+      "links": [
+        {
+          "id": "vp-guide",
+          "title": "VPN für lokale LLMs",
+          "description": "Wann ein VPN sinnvoll ist",
+          "url": "/de/local-llms/vpn-for-local-llm-users",
+          "icon": "ShieldCheck",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "vp-best",
+          "title": "Die besten VPNs für KI-Datenschutz",
+          "description": "Anbieter im Vergleich",
+          "url": "/de/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
+          "icon": "ShieldCheck",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        }
+      ],
+      "pictureLink": {
+        "id": "pic-vpn",
+        "offerId": "vpn",
+        "urls": {
+          "default": "https://protonvpn.com/"
+        },
+        "affiliate": false
+      }
+    },
+    {
+      "key": "nas",
+      "label_de": "NAS",
+      "label_en": "NAS",
+      "icon": "Database",
+      "image": "/askhans/nas.webp",
+      "alt": "NAS",
+      "affiliate": false,
+      "links": [
+        {
+          "id": "na-guide",
+          "title": "NAS für lokale LLMs",
+          "description": "Speicher für Modelle und Daten",
+          "url": "/de/local-llms/best-nas-storage-local-llm",
+          "icon": "Database",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "na-best",
+          "title": "Die besten NAS für KI-Modelle",
+          "description": "Systeme im Vergleich",
+          "url": "/de/power-local-llm/best-nas-storage-local-ai-models-2026",
+          "icon": "Database",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        }
+      ],
+      "pictureLink": {
+        "id": "pic-nas",
+        "offerId": "nas",
+        "urls": {
+          "default": "https://www.amazon.com/s?k=NAS+4-bay"
+        },
+        "affiliate": false
+      }
+    },
+    {
+      "key": "laptop",
+      "label_de": "Laptops",
+      "label_en": "Laptops",
+      "icon": "Monitor",
+      "image": "/askhans/laptop.webp",
+      "alt": "Laptops",
+      "affiliate": false,
+      "links": [
+        {
+          "id": "lp-best",
+          "title": "Beste Laptops für lokale LLMs",
+          "description": "Geräte im Vergleich",
+          "url": "/de/local-llms/best-laptops-local-llm",
+          "icon": "Monitor",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "lp-guide",
+          "title": "Laptop-Kaufberatung",
+          "description": "Worauf es ankommt",
+          "url": "/de/power-local-llm/best-laptop-for-local-llm",
+          "icon": "Monitor",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        },
+        {
+          "id": "lp-vs",
+          "title": "Laptop oder Desktop?",
+          "description": "Zwei Bauformen im Vergleich",
+          "url": "/de/local-llms/laptop-vs-desktop-local-llm",
+          "icon": "Monitor",
+          "placeholder": true,
+          "external": false,
+          "affiliate": false
+        }
+      ],
+      "pictureLink": {
+        "id": "pic-laptop",
+        "offerId": "laptop",
+        "urls": {
+          "default": "https://www.amazon.com/s?k=laptop+RTX+16GB"
+        },
+        "affiliate": false
+      }
+    },
+    {
       "key": "default",
       "label_de": "Allgemein",
       "label_en": "General (fallback)",
       "icon": "Compass",
-      "image": "/askhans/default.svg",
+      "image": "/askhans/default.webp",
       "alt": "Allgemein",
       "affiliate": false,
       "links": [

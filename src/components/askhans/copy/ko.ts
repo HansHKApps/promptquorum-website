@@ -227,6 +227,12 @@ export const copy: AskCopy = {
         }
       }
     },
+    "mac-local-ai": { "label": "로컬 AI용 Mac", "links": { "mc-best": { "title": "로컬 AI에 가장 좋은 Mac", "description": "구매 가이드" }, "mc-server": { "title": "로컬 AI 서버로서의 Mac mini", "description": "설정과 성능" }, "mc-mem": { "title": "통합 메모리는 얼마나 필요합니까?", "description": "로컬 LLM 요구 사항" } } },
+    "cloud-gpu": { "label": "클라우드 GPU", "links": { "cg-compare": { "title": "클라우드 GPU 임대 비교", "description": "제공업체와 가격 한눈에 보기" }, "cg-providers": { "title": "클라우드 GPU 제공업체", "description": "주요 업체 개요" }, "cg-cost": { "title": "로컬과 클라우드: 비용 비교", "description": "어느 쪽이 더 경제적인가" } } },
+    "memory-storage": { "label": "메모리 & 스토리지", "links": { "ms-hw": { "title": "하드웨어 가이드", "description": "로컬 LLM에 필요한 사양" }, "ms-vram": { "title": "메모리는 얼마나 필요합니까?", "description": "모델 크기별 VRAM 요구량" }, "ms-quant": { "title": "양자화(quantization) 설명", "description": "더 적은 메모리로 모델 실행" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "로컬 LLM 사용자를 위한 VPN", "description": "VPN이 유용한 경우" }, "vp-best": { "title": "AI 개인정보 보호에 좋은 VPN", "description": "서비스 비교" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "로컬 LLM용 NAS", "description": "모델과 데이터 저장" }, "na-best": { "title": "AI 모델용 최고의 NAS", "description": "제품 비교" } } },
+    "laptop": { "label": "노트북", "links": { "lp-best": { "title": "로컬 LLM용 최고의 노트북", "description": "기기 비교" }, "lp-guide": { "title": "노트북 구매 가이드", "description": "살펴볼 핵심 요소" }, "lp-vs": { "title": "노트북 또는 데스크톱", "description": "두 형태 비교" } } },
     "smart-home": {
       "label": "스마트 홈",
       "links": {

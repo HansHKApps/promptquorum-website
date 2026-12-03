@@ -227,6 +227,12 @@ export const copy: AskCopy = {
         },
       },
     },
+    "mac-local-ai": { "label": "Mac para IA local", "links": { "mc-best": { "title": "O melhor Mac para IA local", "description": "Guia de compra" }, "mc-server": { "title": "Mac mini como servidor de IA local", "description": "Configuração e desempenho" }, "mc-mem": { "title": "Quanta memória unificada você precisa?", "description": "Requisitos para LLMs locais" } } },
+    "cloud-gpu": { "label": "GPU na nuvem", "links": { "cg-compare": { "title": "Aluguel de GPU na nuvem comparado", "description": "Provedores e preços" }, "cg-providers": { "title": "Provedores de GPU na nuvem", "description": "Os principais em resumo" }, "cg-cost": { "title": "Local ou nuvem: o custo", "description": "O que compensa mais?" } } },
+    "memory-storage": { "label": "Memória e armazenamento", "links": { "ms-hw": { "title": "Guia de hardware", "description": "O que LLMs locais exigem" }, "ms-vram": { "title": "De quanta memória preciso?", "description": "VRAM por tamanho de modelo" }, "ms-quant": { "title": "Quantização explicada", "description": "Rode modelos com menos memória" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "VPN para quem usa LLMs locais", "description": "Quando uma VPN faz sentido" }, "vp-best": { "title": "Melhores VPNs para privacidade com IA", "description": "Provedores comparados" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "NAS para LLMs locais", "description": "Armazenamento de modelos e dados" }, "na-best": { "title": "Melhores NAS para modelos de IA", "description": "Sistemas comparados" } } },
+    "laptop": { "label": "Notebooks", "links": { "lp-best": { "title": "Melhores notebooks para LLMs locais", "description": "Modelos comparados" }, "lp-guide": { "title": "Guia para escolher um notebook", "description": "O que observar" }, "lp-vs": { "title": "Notebook ou desktop?", "description": "Dois formatos comparados" } } },
     'smart-home': {
       label: 'Casa inteligente',
       links: {

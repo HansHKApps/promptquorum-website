@@ -227,6 +227,12 @@ export const copy: AskCopy = {
         }
       }
     },
+    "mac-local-ai": { "label": "ローカルAI向けMac", "links": { "mc-best": { "title": "ローカルAIに最適なMac", "description": "選び方ガイド" }, "mc-server": { "title": "ローカルAIサーバーとしてのMac mini", "description": "セットアップと性能" }, "mc-mem": { "title": "ユニファイドメモリはどれくらい必要?", "description": "ローカルLLMに必要な容量" } } },
+    "cloud-gpu": { "label": "クラウドGPU", "links": { "cg-compare": { "title": "クラウドGPUレンタルの比較", "description": "事業者と料金の一覧" }, "cg-providers": { "title": "クラウドGPU事業者", "description": "主な事業者の概要" }, "cg-cost": { "title": "ローカルかクラウドか:コスト", "description": "どちらが割に合うか" } } },
+    "memory-storage": { "label": "メモリとストレージ", "links": { "ms-hw": { "title": "ハードウェアガイド", "description": "ローカルLLMに必要なもの" }, "ms-vram": { "title": "どれくらいのメモリが必要?", "description": "モデルサイズ別のVRAM目安" }, "ms-quant": { "title": "量子化とは", "description": "少ないメモリでモデルを動かす" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "ローカルLLM利用者向けVPN", "description": "VPNが役立つ場面" }, "vp-best": { "title": "AIのプライバシー向けVPNのおすすめ", "description": "サービスの比較" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "ローカルLLM向けNAS", "description": "モデルとデータの保存先" }, "na-best": { "title": "AIモデル向けNASのおすすめ", "description": "製品の比較" } } },
+    "laptop": { "label": "ノートPC", "links": { "lp-best": { "title": "ローカルLLM向けノートPCのおすすめ", "description": "機種の比較" }, "lp-guide": { "title": "ノートPCの選び方", "description": "重視すべきポイント" }, "lp-vs": { "title": "ノートPCかデスクトップか", "description": "2つの形態を比較" } } },
     "smart-home": {
       "label": "スマートホーム",
       "links": {

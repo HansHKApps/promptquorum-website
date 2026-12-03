@@ -227,6 +227,12 @@ export const copy: AskCopy = {
         }
       }
     },
+    "mac-local-ai": { "label": "Mac para IA local", "links": { "mc-best": { "title": "El mejor Mac para IA local", "description": "Guía de compra" }, "mc-server": { "title": "Mac mini como servidor de IA local", "description": "Configuración y rendimiento" }, "mc-mem": { "title": "¿Cuánta memoria unificada necesitas?", "description": "Requisitos para LLM locales" } } },
+    "cloud-gpu": { "label": "GPU en la nube", "links": { "cg-compare": { "title": "Alquiler de GPU en la nube comparado", "description": "Proveedores y precios" }, "cg-providers": { "title": "Proveedores de GPU en la nube", "description": "Los principales, de un vistazo" }, "cg-cost": { "title": "Local o nube: el coste", "description": "¿Qué sale más a cuenta?" } } },
+    "memory-storage": { "label": "Memoria y almacenamiento", "links": { "ms-hw": { "title": "Guía de hardware", "description": "Lo que necesitan los LLM locales" }, "ms-vram": { "title": "¿Cuánta memoria necesito?", "description": "VRAM según el tamaño del modelo" }, "ms-quant": { "title": "La cuantización, explicada", "description": "Ejecuta modelos con menos memoria" } } },
+    "vpn": { "label": "VPN", "links": { "vp-guide": { "title": "VPN para usuarios de LLM locales", "description": "Cuándo tiene sentido una VPN" }, "vp-best": { "title": "Las mejores VPN para la privacidad con IA", "description": "Proveedores comparados" } } },
+    "nas": { "label": "NAS", "links": { "na-guide": { "title": "NAS para LLM locales", "description": "Almacenamiento de modelos y datos" }, "na-best": { "title": "Los mejores NAS para modelos de IA", "description": "Sistemas comparados" } } },
+    "laptop": { "label": "Portátiles", "links": { "lp-best": { "title": "Los mejores portátiles para LLM locales", "description": "Equipos comparados" }, "lp-guide": { "title": "Guía para elegir un portátil", "description": "En qué fijarse" }, "lp-vs": { "title": "¿Portátil o sobremesa?", "description": "Dos formatos comparados" } } },
     "smart-home": {
       "label": "Smart Home",
       "links": {
