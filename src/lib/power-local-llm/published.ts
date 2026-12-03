@@ -839,6 +839,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'ultimate-vocal-remover-review',
   'oriveo-review',
   'open-paper-review',
+  'sentient-os-review',
   'pyvideotrans-review',
   'myagents-review',
   'libretranslate-review',

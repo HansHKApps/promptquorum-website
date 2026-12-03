@@ -956,7 +956,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 196,
+    "totalCount": 197,
     "capped": true
   },
   "Atomic Chat": {
@@ -3458,7 +3458,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 41,
+    "totalCount": 42,
     "capped": true
   },
   "ShellGPT": {
@@ -15094,9 +15094,17 @@
         "url": "/power-local-llm/lastbrowser-review",
         "dateModified": "2026-11-06",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sentient-os-review",
+        "title": "Sentient OS Review: Local-First Mac AI With Your Choice of Model",
+        "url": "/power-local-llm/sentient-os-review",
+        "dateModified": "2026-12-03",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "SiYuan": {
@@ -16906,7 +16914,7 @@
         "slug": "whisper-notes-review",
         "title": "Whisper Notes Review: Offline Speech-to-Text for iPhone, iPad and Mac",
         "url": "/power-local-llm/whisper-notes-review",
-        "dateModified": "2026-10-18",
+        "dateModified": "2026-12-02",
         "tier": "about"
       },
       {
@@ -18035,6 +18043,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Sentient OS": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sentient-os-review",
+        "title": "Sentient OS Review: Local-First Mac AI With Your Choice of Model",
+        "url": "/power-local-llm/sentient-os-review",
+        "dateModified": "2026-12-03",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "pyVideoTrans": {

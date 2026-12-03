@@ -2134,6 +2134,11 @@
     "urlSlug": "open-paper-review",
     "url": "/power-local-llm/open-paper-review"
   },
+  "sentient-os": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sentient-os-review",
+    "url": "/power-local-llm/sentient-os-review"
+  },
   "pyvideotrans": {
     "cluster": "power-local-llm",
     "urlSlug": "pyvideotrans-review",

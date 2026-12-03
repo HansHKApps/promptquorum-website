@@ -362,6 +362,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'oriveo':                                 'oriveo',
   'open-paper':                             'open-paper',
   'genoffice':                              'genoffice',
+  'sentient-os':                            'sentient-os',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
