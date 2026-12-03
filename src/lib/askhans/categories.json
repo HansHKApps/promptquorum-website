@@ -147,6 +147,7 @@
       "affiliate": false,
       "pictureLink": {
         "id": "pic-gpus-vram",
+        "offerId": "gpu-24gb",
         "urls": {
           "default": "https://www.amazon.com/s?k=graphics+card",
           "en": "https://www.amazon.com/s?k=graphics+card",

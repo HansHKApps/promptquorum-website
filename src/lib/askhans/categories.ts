@@ -2,6 +2,8 @@
 // Hans edits the JSON file; nothing here needs to change when categories, pictures or links do.
 
 import raw from './categories.json'
+import { getBannerOffer } from '@/lib/affiliate-banners/offers'
+import { buildMerchantUrl } from '@/lib/affiliate-banners/link'
 import type { AskLang } from '@/components/askhans/copy/types'
 
 export interface AskHansLink {
@@ -23,6 +25,12 @@ export interface AskHansLink {
 export interface AskHansPictureLink {
   id: string
   /**
+   * Optional: id of an affiliate banner offer (src/lib/affiliate-banners/offers.ts). When set, the destination is that
+   * offer's primary merchant for the visitor's language/market, passed through buildMerchantUrl() — so the picture
+   * uses the same single source (and the same future affiliate tagging) as the banners. `urls` stays as the fallback.
+   */
+  offerId?: string
+  /**
    * Per-language destination. `default` is the required global fallback (a generic, country-neutral
    * page, e.g. amazon.com) used for any language with no entry of its own — never another language's
    * local page. See `pictureLinkUrl()`.
@@ -34,6 +42,10 @@ export interface AskHansPictureLink {
 
 /** Resolves a topic-picture link to the visitor's own language, falling back to the global default. */
 export function pictureLinkUrl(link: AskHansPictureLink, lang: AskLang): string {
+  if (link.offerId) {
+    const primary = getBannerOffer(link.offerId)?.merchantsByLocale[lang]?.[0]
+    if (primary) return buildMerchantUrl(primary)
+  }
   return link.urls[lang] ?? link.urls.default
 }
 
