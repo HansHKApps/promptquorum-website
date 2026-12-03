@@ -2139,6 +2139,11 @@
     "urlSlug": "sentient-os-review",
     "url": "/power-local-llm/sentient-os-review"
   },
+  "rowboat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rowboat-review",
+    "url": "/power-local-llm/rowboat-review"
+  },
   "pyvideotrans": {
     "cluster": "power-local-llm",
     "urlSlug": "pyvideotrans-review",
