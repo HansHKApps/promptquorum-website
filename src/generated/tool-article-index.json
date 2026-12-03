@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 401,
+    "totalCount": 402,
     "capped": true
   },
   "llama.cpp": {
@@ -956,7 +956,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 197,
+    "totalCount": 198,
     "capped": true
   },
   "Atomic Chat": {
@@ -14779,6 +14779,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "rowboat-review",
+        "title": "Rowboat Review: An AI Coworker With a Local Knowledge Graph",
+        "url": "/power-local-llm/rowboat-review",
+        "dateModified": "2026-12-03",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "atomic-review",
         "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
         "url": "/power-local-llm/atomic-review",
@@ -14840,17 +14848,9 @@
         "url": "/power-local-llm/rtx-3090-local-llm-buy-or-rent",
         "dateModified": "2026-11-28",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vultr-digitalocean-upcloud-gpu-cloud",
-        "title": "Vultr vs DigitalOcean vs UpCloud for GPU Workloads (2026)",
-        "url": "/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 299,
+    "totalCount": 300,
     "capped": true
   },
   "Qdrant": {
@@ -14951,6 +14951,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "rowboat-review",
+        "title": "Rowboat Review: An AI Coworker With a Local Knowledge Graph",
+        "url": "/power-local-llm/rowboat-review",
+        "dateModified": "2026-12-03",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -14982,7 +14990,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Self-hosted AI Starter Kit": {
@@ -18052,6 +18060,20 @@
         "slug": "sentient-os-review",
         "title": "Sentient OS Review: Local-First Mac AI With Your Choice of Model",
         "url": "/power-local-llm/sentient-os-review",
+        "dateModified": "2026-12-03",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Rowboat": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "rowboat-review",
+        "title": "Rowboat Review: An AI Coworker With a Local Knowledge Graph",
+        "url": "/power-local-llm/rowboat-review",
         "dateModified": "2026-12-03",
         "tier": "about"
       }

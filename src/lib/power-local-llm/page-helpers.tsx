@@ -1073,6 +1073,7 @@ const HUB_THEMES: Array<{
       'skales-review',
       'halo-review',
       'sentient-os-review',
+      'rowboat-review',
       'metagpt-review',
       'nvidia-g-assist-review',
       'odysseus-review',

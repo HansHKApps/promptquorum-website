@@ -718,5 +718,6 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'oriveo-review':                            'oriveo-review',
   'open-paper-review':                        'open-paper-review',
   'sentient-os-review':                       'sentient-os-review',
+  'rowboat-review':                           'rowboat-review',
   'pyvideotrans-review':                      'pyvideotrans-review',
 }

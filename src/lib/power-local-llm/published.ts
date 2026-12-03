@@ -840,6 +840,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'oriveo-review',
   'open-paper-review',
   'sentient-os-review',
+  'rowboat-review',
   'pyvideotrans-review',
   'myagents-review',
   'libretranslate-review',
