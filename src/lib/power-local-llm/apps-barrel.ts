@@ -440,6 +440,7 @@ import { app as app_openmontage } from './apps/openmontage'
 import { app as app_ecc } from './apps/ecc'
 import { app as app_oriveo } from './apps/oriveo'
 import { app as app_open_paper } from './apps/open-paper'
+import { app as app_sentient_os } from './apps/sentient-os'
 import { app as app_pyvideotrans } from './apps/pyvideotrans'
 
 export const localAiApps: ToolRecord[] = [
@@ -871,6 +872,7 @@ export const localAiApps: ToolRecord[] = [
   app_ecc,
   app_oriveo,
   app_open_paper,
+  app_sentient_os,
   app_pyvideotrans,
 ]
 
