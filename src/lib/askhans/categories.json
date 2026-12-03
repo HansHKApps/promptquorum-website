@@ -142,7 +142,7 @@
       "label_de": "Grafikkarten & VRAM",
       "label_en": "GPUs and VRAM",
       "icon": "Cpu",
-      "image": "/askhans/gpus-vram.svg",
+      "image": "/askhans/gpus-vram.webp",
       "alt": "Grafikkarten & VRAM",
       "affiliate": false,
       "pictureLink": {
