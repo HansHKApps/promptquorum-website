@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Wafflenote Review: Local or Cloud Meeting Notes?',
     intro: 'Wafflenote is a meeting notetaker for Windows and Mac that records from your own computer, with no bot in the call. This review covers what the maker documents, where audio goes on the free and Pro plans, what stays unclear, and which other meeting-notes apps to compare it with.',
     metaDescription: 'Wafflenote records meetings on your PC or Mac with no bot. The free plan keeps transcription and notes on your computer; Pro adds cloud. Untested.',
-    twitterDescription: 'Wafflenote review: bot-free meeting notes for Windows and Mac, local by default, cloud only in Pro. Privacy, pricing and alternatives from public pages.',
+    twitterDescription: 'Wafflenote review: bot-free meeting notes for Windows and Mac, local by default, cloud options in Pro. Privacy, pricing and alternatives from public pages.',
     audience: 'Windows and Mac users who record meetings and want notes without a bot in the call and without an upload by default.',
     readTime: '5 min read',
     educationalLevel: 'Beginner',
@@ -37,7 +37,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ai notetaker windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote is a closed-source meeting notetaker for Windows and Mac that, by default, transcribes and writes notes on your own computer, and sends audio to the cloud only if you choose the paid Pro cloud options.** It records from your computer, so no bot joins the call. This review covers version 1.1.15 from the download page; the maker’s changelog ends at version 1.1.5, dated 26 November 2026. It rests on public pages, not on hands-on testing.',
+    leadAnswerBlock: '**Wafflenote is a closed-source meeting notetaker for Windows and Mac that, by default, transcribes and writes notes on your own computer, and, according to its privacy policy, sends audio to the cloud only if you choose the paid Pro cloud options.** It records from your computer, so no bot joins the call. This review covers version 1.1.15 from the download page; the maker’s changelog ends at version 1.1.5, dated 26 November 2026. It rests on public pages, not on hands-on testing.',
     quickAnswerTop: {
       en: {
         question: 'Is Wafflenote worth trying if you want meeting notes that stay on your own computer?',
@@ -73,7 +73,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'It listens to your microphone and to what your computer plays, and by default your own computer turns that into text and notes, according to the maker.' },
         ],
         items: [
-          'Price model: Free at $0 with transcription and notes on your computer; Pro at $12 per person per month, with a 7-day trial, adds cloud features.',
+          'Price model, per the pricing page: Free at $0 with transcription and notes on your computer; Pro at $12 per person per month, with a 7-day trial, adds cloud features.',
           'Where it runs: on your own computer by default; cloud transcription and cloud notes are opt-in and Pro-only, per the privacy policy.',
           'Speech models: the docs name Whisper Large v3 Turbo (about 100 languages) and Parakeet (English plus 24 European languages).',
           'Speaker labels: your lines are "You", the others are "Them", and an optional model splits other voices into Speaker 1, Speaker 2 and so on.',
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'Does a bot join my meetings?', a: 'No. The maker says it listens from your own computer, using your microphone and what the computer plays.' },
-          { q: 'Does my audio leave my computer?', a: 'Not by default on the Free plan, per the privacy policy. Audio is sent out only if you choose Pro cloud transcription, and Offline mode in Settings stops cloud transcription entirely.' },
+          { q: 'Does my audio leave my computer?', a: 'Not by default on the Free plan, per the privacy policy. The policy says audio is sent out only if you choose Pro cloud transcription, and Offline mode in Settings stops cloud transcription entirely.' },
           { q: 'Does it need a graphics card?', a: 'The download page says no and adds that the app uses one when your PC has it. The docs say Whisper works best with a graphics card, and that on an Intel Mac notes written on the computer take longer.' },
           { q: 'Which languages can it transcribe?', a: 'Whisper covers about a hundred languages and Parakeet covers English plus 24 other European languages, per the docs. The docs give no exact count.' },
         ],
@@ -211,7 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Wafflenote Rezension: Meeting-Notizen lokal oder Cloud?',
     intro: 'Wafflenote ist eine Meeting-Notizen-App für Windows und Mac, die auf Ihrem eigenen Computer aufzeichnet, ohne Bot im Gespräch. Diese Rezension zeigt, was der Anbieter dokumentiert, wohin das Audio im kostenlosen und im Pro-Tarif gelangt, was unklar bleibt und mit welchen anderen Meeting-Apps Sie sie vergleichen sollten.',
     metaDescription: 'Wafflenote zeichnet Meetings auf PC oder Mac ohne Bot auf. Der Gratis-Tarif hält Transkription und Notizen lokal; Pro ergänzt die Cloud. Ungetestet.',
-    twitterDescription: 'Wafflenote Rezension: Meeting-Notizen ohne Bot für Windows und Mac, standardmäßig lokal, Cloud nur in Pro. Datenschutz, Preise, Alternativen aus öffentlichen Seiten.',
+    twitterDescription: 'Wafflenote Rezension: Meeting-Notizen ohne Bot für Windows und Mac, standardmäßig lokal, Cloud-Optionen in Pro. Datenschutz, Preise, Alternativen aus öffentlichen Seiten.',
     audience: 'Windows- und Mac-Nutzer, die Meetings aufzeichnen und Notizen ohne Bot im Gespräch und standardmäßig ohne Upload wünschen.',
     readTime: '5 Min. Lesezeit',
     educationalLevel: 'Beginner',
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ki notizen app windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote ist eine Meeting-Notizen-App mit geschlossenem Quellcode für Windows und Mac, die standardmäßig auf Ihrem eigenen Computer transkribiert und Notizen schreibt und Audio nur dann in die Cloud schickt, wenn Sie die kostenpflichtigen Pro-Cloud-Optionen wählen.** Sie zeichnet von Ihrem Computer aus auf, sodass kein Bot dem Gespräch beitritt. Diese Rezension bezieht sich auf Version 1.1.15 von der Download-Seite; das Änderungsprotokoll des Anbieters endet bei Version 1.1.5 vom 26. November 2026. Sie stützt sich auf öffentliche Seiten, nicht auf eigene Tests.',
+    leadAnswerBlock: '**Wafflenote ist eine Meeting-Notizen-App mit geschlossenem Quellcode für Windows und Mac, die standardmäßig auf Ihrem eigenen Computer transkribiert und Notizen schreibt und laut Datenschutzerklärung Audio nur dann in die Cloud schickt, wenn Sie die kostenpflichtigen Pro-Cloud-Optionen wählen.** Sie zeichnet von Ihrem Computer aus auf, sodass kein Bot dem Gespräch beitritt. Diese Rezension bezieht sich auf Version 1.1.15 von der Download-Seite; das Änderungsprotokoll des Anbieters endet bei Version 1.1.5 vom 26. November 2026. Sie stützt sich auf öffentliche Seiten, nicht auf eigene Tests.',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich ein Versuch mit Wafflenote, wenn Meeting-Notizen auf dem eigenen Computer bleiben sollen?',
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Die App hört Ihr Mikrofon und das, was Ihr Computer abspielt, und laut Anbieter macht Ihr eigener Computer daraus standardmäßig Text und Notizen.' },
         ],
         items: [
-          'Preismodell: Gratis für 0 $ mit Transkription und Notizen auf Ihrem Computer; Pro für 12 $ pro Person und Monat, mit 7 Tagen Test, ergänzt Cloud-Funktionen.',
+          'Preismodell laut Preisseite: Gratis für 0 $ mit Transkription und Notizen auf Ihrem Computer; Pro für 12 $ pro Person und Monat, mit 7 Tagen Test, ergänzt Cloud-Funktionen.',
           'Ausführungsort: standardmäßig auf Ihrem eigenen Computer; Cloud-Transkription und Cloud-Notizen sind laut Datenschutzerklärung optional und nur in Pro verfügbar.',
           'Sprachmodelle: Die Dokumentation nennt Whisper Large v3 Turbo (rund 100 Sprachen) und Parakeet (Englisch plus 24 europäische Sprachen).',
           'Sprecherzuordnung: Ihre Beiträge heißen „You“, die anderen „Them“, und ein optionales Modell teilt weitere Stimmen in Speaker 1, Speaker 2 usw. auf.',
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Tritt ein Bot meinen Meetings bei?', a: 'Nein. Laut Anbieter hört die App von Ihrem eigenen Computer aus mit, über Ihr Mikrofon und das, was der Computer abspielt.' },
-          { q: 'Verlässt mein Audio meinen Computer?', a: 'Laut Datenschutzerklärung standardmäßig nicht, solange Sie den Gratis-Tarif nutzen. Audio wird nur gesendet, wenn Sie die Pro-Cloud-Transkription wählen, und der Offline-Modus in den Einstellungen stoppt die Cloud-Transkription vollständig.' },
+          { q: 'Verlässt mein Audio meinen Computer?', a: 'Laut Datenschutzerklärung standardmäßig nicht, solange Sie den Gratis-Tarif nutzen. Laut Erklärung wird Audio nur gesendet, wenn Sie die Pro-Cloud-Transkription wählen, und der Offline-Modus in den Einstellungen stoppt die Cloud-Transkription vollständig.' },
           { q: 'Braucht die App eine Grafikkarte?', a: 'Die Download-Seite sagt nein und ergänzt, dass die App eine nutzt, wenn Ihr PC eine hat. Laut Dokumentation arbeitet Whisper mit Grafikkarte am besten, und auf einem Intel-Mac dauert das Schreiben der Notizen auf dem Computer länger.' },
           { q: 'Welche Sprachen kann sie transkribieren?', a: 'Laut Dokumentation deckt Whisper rund hundert Sprachen ab und Parakeet Englisch plus 24 weitere europäische Sprachen. Eine genaue Zahl nennt die Dokumentation nicht.' },
         ],
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Test de Wafflenote : notes de réunion locales ou cloud ?',
     intro: 'Wafflenote est une application de notes de réunion pour Windows et Mac qui enregistre depuis votre propre ordinateur, sans robot dans l’appel. Ce test présente ce que documente l’éditeur, où va l’audio dans les offres gratuite et Pro, ce qui reste flou et avec quelles autres applications de réunion la comparer.',
     metaDescription: 'Wafflenote enregistre vos réunions sur PC ou Mac sans robot. L’offre gratuite garde transcription et notes en local ; Pro ajoute le cloud. Non testé.',
-    twitterDescription: 'Test de Wafflenote : notes de réunion sans robot pour Windows et Mac, en local par défaut, cloud seulement en Pro. Confidentialité, prix, alternatives.',
+    twitterDescription: 'Test de Wafflenote : notes de réunion sans robot pour Windows et Mac, en local par défaut, options cloud en Pro. Confidentialité, prix, alternatives.',
     audience: 'Utilisateurs de Windows et de Mac qui enregistrent des réunions et veulent des notes sans robot dans l’appel et, par défaut, sans envoi de données.',
     readTime: '5 min de lecture',
     educationalLevel: 'Beginner',
@@ -415,7 +415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'prise de notes ia windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote est une application de notes de réunion à code fermé pour Windows et Mac qui, par défaut, transcrit et rédige les notes sur votre propre ordinateur, et n’envoie l’audio vers le cloud que si vous choisissez les options cloud payantes de Pro.** Elle enregistre depuis votre ordinateur, donc aucun robot ne rejoint l’appel. Ce test porte sur la version 1.1.15 indiquée sur la page de téléchargement ; le journal des modifications de l’éditeur s’arrête à la version 1.1.5, datée du 26 novembre 2026. Il repose sur des pages publiques, pas sur des essais pratiques.',
+    leadAnswerBlock: '**Wafflenote est une application de notes de réunion à code fermé pour Windows et Mac qui, par défaut, transcrit et rédige les notes sur votre propre ordinateur, et, selon sa politique de confidentialité, n’envoie l’audio vers le cloud que si vous choisissez les options cloud payantes de Pro.** Elle enregistre depuis votre ordinateur, donc aucun robot ne rejoint l’appel. Ce test porte sur la version 1.1.15 indiquée sur la page de téléchargement ; le journal des modifications de l’éditeur s’arrête à la version 1.1.5, datée du 26 novembre 2026. Il repose sur des pages publiques, pas sur des essais pratiques.',
     quickAnswerTop: {
       fr: {
         question: 'Wafflenote vaut-elle un essai si vous voulez des notes de réunion qui restent sur votre propre ordinateur ?',
@@ -451,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Elle écoute votre micro et ce que lit votre ordinateur, et, selon l’éditeur, c’est par défaut votre propre ordinateur qui en fait du texte et des notes.' },
         ],
         items: [
-          'Modèle de prix : gratuit à 0 $ avec transcription et notes sur votre ordinateur ; Pro à 12 $ par personne et par mois, avec 7 jours d’essai, ajoute des fonctions cloud.',
+          'Modèle de prix, selon la page des tarifs : gratuit à 0 $ avec transcription et notes sur votre ordinateur ; Pro à 12 $ par personne et par mois, avec 7 jours d’essai, ajoute des fonctions cloud.',
           'Où elle s’exécute : par défaut sur votre propre ordinateur ; la transcription cloud et les notes cloud sont facultatives et réservées à Pro, selon la politique de confidentialité.',
           'Modèles de parole : la documentation cite Whisper Large v3 Turbo (environ 100 langues) et Parakeet (anglais plus 24 langues européennes).',
           'Étiquettes de locuteurs : vos propos sont « You », les autres « Them », et un modèle facultatif répartit les autres voix en Speaker 1, Speaker 2, etc.',
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Un robot rejoint-il mes réunions ?', a: 'Non. Selon l’éditeur, l’application écoute depuis votre propre ordinateur, via votre micro et ce que lit l’ordinateur.' },
-          { q: 'Mon audio quitte-t-il mon ordinateur ?', a: 'Pas par défaut avec l’offre gratuite, selon la politique de confidentialité. L’audio n’est envoyé que si vous choisissez la transcription cloud de Pro, et le mode hors ligne dans les réglages arrête entièrement la transcription cloud.' },
+          { q: 'Mon audio quitte-t-il mon ordinateur ?', a: 'Pas par défaut avec l’offre gratuite, selon la politique de confidentialité. Selon la politique, l’audio n’est envoyé que si vous choisissez la transcription cloud de Pro, et le mode hors ligne dans les réglages arrête entièrement la transcription cloud.' },
           { q: 'Faut-il une carte graphique ?', a: 'La page de téléchargement répond non et précise que l’application en utilise une si votre PC en possède. La documentation indique que Whisper fonctionne mieux avec une carte graphique, et que sur un Mac Intel la rédaction des notes sur l’ordinateur prend plus de temps.' },
           { q: 'Quelles langues peut-elle transcrire ?', a: 'Selon la documentation, Whisper couvre une centaine de langues et Parakeet l’anglais plus 24 autres langues européennes. La documentation ne donne pas de nombre exact.' },
         ],
@@ -589,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Reseña de Wafflenote: notas de reuniones locales o nube',
     intro: 'Wafflenote es una app de notas de reuniones para Windows y Mac que graba desde tu propio ordenador, sin un bot en la llamada. Esta reseña repasa lo que documenta el desarrollador, adónde va el audio en los planes gratuito y Pro, qué sigue sin estar claro y con qué otras apps de reuniones compararla.',
     metaDescription: 'Wafflenote graba reuniones en tu PC o Mac sin bot. El plan gratuito mantiene transcripción y notas en tu equipo; Pro añade la nube. Sin probar.',
-    twitterDescription: 'Reseña de Wafflenote: notas de reuniones sin bot para Windows y Mac, locales por defecto, nube solo en Pro. Privacidad, precios y alternativas.',
+    twitterDescription: 'Reseña de Wafflenote: notas de reuniones sin bot para Windows y Mac, locales por defecto, opciones de nube en Pro. Privacidad, precios y alternativas.',
     audience: 'Usuarios de Windows y Mac que graban reuniones y quieren notas sin un bot en la llamada y, por defecto, sin subir nada.',
     readTime: '5 min de lectura',
     educationalLevel: 'Beginner',
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app de notas con ia windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote es una app de notas de reuniones de código cerrado para Windows y Mac que, por defecto, transcribe y redacta las notas en tu propio ordenador, y solo envía audio a la nube si eliges las opciones de nube de pago de Pro.** Graba desde tu ordenador, así que ningún bot se une a la llamada. Esta reseña cubre la versión 1.1.15 de la página de descarga; el registro de cambios del desarrollador termina en la versión 1.1.5, del 26 de noviembre de 2026. Se basa en páginas públicas, no en pruebas propias.',
+    leadAnswerBlock: '**Wafflenote es una app de notas de reuniones de código cerrado para Windows y Mac que, por defecto, transcribe y redacta las notas en tu propio ordenador, y, según su política de privacidad, solo envía audio a la nube si eliges las opciones de nube de pago de Pro.** Graba desde tu ordenador, así que ningún bot se une a la llamada. Esta reseña cubre la versión 1.1.15 de la página de descarga; el registro de cambios del desarrollador termina en la versión 1.1.5, del 26 de noviembre de 2026. Se basa en páginas públicas, no en pruebas propias.',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena probar Wafflenote si quieres notas de reuniones que se queden en tu propio ordenador?',
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Escucha tu micrófono y lo que reproduce tu ordenador, y, según el desarrollador, por defecto es tu propio ordenador quien lo convierte en texto y notas.' },
         ],
         items: [
-          'Modelo de precio: gratis a 0 $ con transcripción y notas en tu ordenador; Pro a 12 $ por persona y mes, con 7 días de prueba, añade funciones en la nube.',
+          'Modelo de precio, según la página de precios: gratis a 0 $ con transcripción y notas en tu ordenador; Pro a 12 $ por persona y mes, con 7 días de prueba, añade funciones en la nube.',
           'Dónde se ejecuta: por defecto en tu propio ordenador; la transcripción en la nube y las notas en la nube son opcionales y exclusivas de Pro, según la política de privacidad.',
           'Modelos de voz: la documentación nombra Whisper Large v3 Turbo (unos 100 idiomas) y Parakeet (inglés más 24 idiomas europeos).',
           'Etiquetas de hablante: tus intervenciones son "You", las de los demás "Them", y un modelo opcional separa otras voces en Speaker 1, Speaker 2 y así sucesivamente.',
@@ -728,7 +728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Se une un bot a mis reuniones?', a: 'No. Según el desarrollador, escucha desde tu propio ordenador, usando tu micrófono y lo que reproduce el ordenador.' },
-          { q: '¿Sale mi audio de mi ordenador?', a: 'Por defecto no con el plan gratuito, según la política de privacidad. El audio solo se envía si eliges la transcripción en la nube de Pro, y el modo sin conexión en los ajustes detiene por completo la transcripción en la nube.' },
+          { q: '¿Sale mi audio de mi ordenador?', a: 'Por defecto no con el plan gratuito, según la política de privacidad. Según la política, el audio solo se envía si eliges la transcripción en la nube de Pro, y el modo sin conexión en los ajustes detiene por completo la transcripción en la nube.' },
           { q: '¿Necesita tarjeta gráfica?', a: 'La página de descarga dice que no y añade que la app usa una si tu PC la tiene. La documentación indica que Whisper rinde mejor con tarjeta gráfica y que en un Mac Intel las notas escritas en el propio ordenador tardan más.' },
           { q: '¿Qué idiomas puede transcribir?', a: 'Según la documentación, Whisper cubre unos cien idiomas y Parakeet inglés más otros 24 idiomas europeos. La documentación no da una cifra exacta.' },
         ],
@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Análise do Wafflenote: notas de reunião locais ou nuvem?',
     intro: 'O Wafflenote é um app de notas de reuniões para Windows e Mac que grava a partir do seu próprio computador, sem um bot na chamada. Esta análise mostra o que o desenvolvedor documenta, para onde vai o áudio nos planos gratuito e Pro, o que continua pouco claro e com quais outros apps de reuniões compará-lo.',
     metaDescription: 'O Wafflenote grava reuniões no PC ou Mac sem bot. O plano gratuito mantém transcrição e notas no seu computador; o Pro adiciona nuvem. Não testado.',
-    twitterDescription: 'Análise do Wafflenote: notas de reuniões sem bot para Windows e Mac, locais por padrão, nuvem só no Pro. Privacidade, preços e alternativas.',
+    twitterDescription: 'Análise do Wafflenote: notas de reuniões sem bot para Windows e Mac, locais por padrão, opções de nuvem no Pro. Privacidade, preços e alternativas.',
     audience: 'Usuários de Windows e Mac que gravam reuniões e querem notas sem um bot na chamada e, por padrão, sem envio de dados.',
     readTime: '5 min de leitura',
     educationalLevel: 'Beginner',
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app de notas com ia windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**O Wafflenote é um app de notas de reuniões de código fechado para Windows e Mac que, por padrão, transcreve e escreve as notas no seu próprio computador, e só envia áudio para a nuvem se você escolher as opções de nuvem pagas do Pro.** Ele grava a partir do seu computador, então nenhum bot entra na chamada. Esta análise cobre a versão 1.1.15 da página de download; o registro de alterações do desenvolvedor termina na versão 1.1.5, de 26 de novembro de 2026. Ela se baseia em páginas públicas, não em testes próprios.',
+    leadAnswerBlock: '**O Wafflenote é um app de notas de reuniões de código fechado para Windows e Mac que, por padrão, transcreve e escreve as notas no seu próprio computador, e, segundo a política de privacidade, só envia áudio para a nuvem se você escolher as opções de nuvem pagas do Pro.** Ele grava a partir do seu computador, então nenhum bot entra na chamada. Esta análise cobre a versão 1.1.15 da página de download; o registro de alterações do desenvolvedor termina na versão 1.1.5, de 26 de novembro de 2026. Ela se baseia em páginas públicas, não em testes próprios.',
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena testar o Wafflenote se você quer notas de reuniões que fiquem no seu próprio computador?',
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Ele ouve seu microfone e o que o computador reproduz e, segundo o desenvolvedor, por padrão é o seu próprio computador que transforma isso em texto e notas.' },
         ],
         items: [
-          'Modelo de preço: grátis por US$ 0 com transcrição e notas no seu computador; o Pro, por US$ 12 por pessoa ao mês, com 7 dias de teste, adiciona recursos de nuvem.',
+          'Modelo de preço, segundo a página de preços: grátis por US$ 0 com transcrição e notas no seu computador; o Pro, por US$ 12 por pessoa ao mês, com 7 dias de teste, adiciona recursos de nuvem.',
           'Onde roda: por padrão no seu próprio computador; a transcrição na nuvem e as notas na nuvem são opcionais e exclusivas do Pro, segundo a política de privacidade.',
           'Modelos de fala: a documentação cita Whisper Large v3 Turbo (cerca de 100 idiomas) e Parakeet (inglês mais 24 idiomas europeus).',
           'Rótulos de falante: suas falas aparecem como "You", as dos outros como "Them", e um modelo opcional separa as demais vozes em Speaker 1, Speaker 2 e assim por diante.',
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'Um bot entra nas minhas reuniões?', a: 'Não. Segundo o desenvolvedor, o app ouve a partir do seu próprio computador, usando seu microfone e o que o computador reproduz.' },
-          { q: 'Meu áudio sai do meu computador?', a: 'Por padrão não, no plano gratuito, segundo a política de privacidade. O áudio só é enviado se você escolher a transcrição na nuvem do Pro, e o modo offline nas configurações interrompe totalmente a transcrição na nuvem.' },
+          { q: 'Meu áudio sai do meu computador?', a: 'Por padrão não, no plano gratuito, segundo a política de privacidade. Segundo a política, o áudio só é enviado se você escolher a transcrição na nuvem do Pro, e o modo offline nas configurações interrompe totalmente a transcrição na nuvem.' },
           { q: 'Precisa de placa de vídeo?', a: 'A página de download diz que não e acrescenta que o app usa uma quando o seu PC tem. A documentação diz que o Whisper funciona melhor com placa de vídeo e que, em um Mac Intel, as notas escritas no próprio computador demoram mais.' },
           { q: 'Quais idiomas ele consegue transcrever?', a: 'Segundo a documentação, o Whisper cobre cerca de cem idiomas e o Parakeet, inglês mais outros 24 idiomas europeus. A documentação não dá um número exato.' },
         ],
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Wafflenote レビュー:会議ノートはローカル?クラウド?',
     intro: 'Wafflenote は、通話にボットを入れず、自分のパソコンから録音する Windows・Mac 向けの会議ノートアプリです。このレビューでは、開発元が公開している内容、無料プランと Pro プランで音声がどこへ送られるか、不明な点、比較したい他の会議ノートアプリを整理します。',
     metaDescription: 'Wafflenote はボットなしで PC や Mac の会議を録音します。無料プランは文字起こしとノートを手元で処理し、Pro はクラウドを追加。料金とプライバシーも整理しました。未検証です。',
-    twitterDescription: 'Wafflenote レビュー:Windows・Mac 向けのボット不要の会議ノート。標準はローカル、クラウドは Pro のみ。プライバシー、料金、代替アプリを公開情報から整理。',
+    twitterDescription: 'Wafflenote レビュー:Windows・Mac 向けのボット不要の会議ノート。標準はローカル、クラウドのオプションは Pro。プライバシー、料金、代替アプリを公開情報から整理。',
     audience: '会議を録音し、通話にボットを入れず、標準ではアップロードもしないノートを求める Windows・Mac ユーザー。',
     readTime: '5分で読める',
     educationalLevel: 'Beginner',
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AI ノートアプリ windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote は、Windows と Mac 向けのクローズドソースの会議ノートアプリで、標準では自分のパソコン上で文字起こしとノート作成を行い、有料の Pro のクラウド機能を選んだ場合にのみ音声をクラウドへ送ります。** 自分のパソコンから録音するため、通話にボットは参加しません。このレビューはダウンロードページに表示されたバージョン 1.1.15 が対象で、開発元の変更履歴はバージョン 1.1.5(2026年11月26日付)で止まっています。公開ページに基づくもので、実機での検証は行っていません。',
+    leadAnswerBlock: '**Wafflenote は、Windows と Mac 向けのクローズドソースの会議ノートアプリで、標準では自分のパソコン上で文字起こしとノート作成を行い、プライバシーポリシーによれば、有料の Pro のクラウド機能を選んだ場合にのみ音声をクラウドへ送ります。** 自分のパソコンから録音するため、通話にボットは参加しません。このレビューはダウンロードページに表示されたバージョン 1.1.15 が対象で、開発元の変更履歴はバージョン 1.1.5(2026年11月26日付)で止まっています。公開ページに基づくもので、実機での検証は行っていません。',
     quickAnswerTop: {
       ja: {
         question: '会議ノートを自分のパソコンに残したい場合、Wafflenote は試す価値がありますか?',
@@ -1018,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'マイクとパソコンから出る音を聞き取り、開発元によれば、標準では自分のパソコンがそれをテキストとノートに変えます。' },
         ],
         items: [
-          '料金モデル:無料プランは 0 ドルで、文字起こしとノート作成を自分のパソコンで実行。Pro は 1 人あたり月 12 ドル(7 日間の無料体験付き)で、クラウド機能が加わります。',
+          '料金モデル(料金ページによる):無料プランは 0 ドルで、文字起こしとノート作成を自分のパソコンで実行。Pro は 1 人あたり月 12 ドル(7 日間の無料体験付き)で、クラウド機能が加わります。',
           '動作場所:標準では自分のパソコン上。クラウド文字起こしとクラウドノートは任意で、プライバシーポリシーによれば Pro 限定です。',
           '音声認識モデル:ドキュメントには Whisper Large v3 Turbo(約 100 言語)と Parakeet(英語と欧州 24 言語)が挙げられています。',
           '話者ラベル:自分の発言は「You」、相手は「Them」で、任意のモデルを使うと他の声が Speaker 1、Speaker 2 などに分かれます。',
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: '会議にボットは参加しますか?', a: 'いいえ。開発元によれば、自分のパソコンから、マイクとパソコンの再生音を使って聞き取ります。' },
-          { q: '音声は自分のパソコンの外へ出ますか?', a: 'プライバシーポリシーによれば、無料プランでは標準では出ません。音声が送られるのは Pro のクラウド文字起こしを選んだ場合のみで、設定のオフラインモードはクラウド文字起こしを完全に止めます。' },
+          { q: '音声は自分のパソコンの外へ出ますか?', a: 'プライバシーポリシーによれば、無料プランでは標準では出ません。ポリシーによれば、音声が送られるのは Pro のクラウド文字起こしを選んだ場合のみで、設定のオフラインモードはクラウド文字起こしを完全に止めます。' },
           { q: 'グラフィックカードは必要ですか?', a: 'ダウンロードページでは不要とされ、PC に搭載されていれば使うと書かれています。ドキュメントでは、Whisper はグラフィックカードがあると最も良く動作し、Intel Mac ではパソコン上でのノート作成に時間がかかるとされています。' },
           { q: 'どの言語を文字起こしできますか?', a: 'ドキュメントによれば、Whisper は約 100 言語、Parakeet は英語と他の欧州 24 言語に対応します。正確な言語数は記載されていません。' },
         ],
@@ -1156,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Wafflenote 评测：无需机器人，会议笔记在本地还是云端？',
     intro: 'Wafflenote 是一款面向 Windows 和 Mac 的会议笔记应用，从你自己的电脑录音，通话中没有机器人。本文梳理开发者公开的信息、免费版与 Pro 版的音频去向、仍不清楚的地方，以及可以拿来比较的其他会议笔记应用。',
     metaDescription: 'Wafflenote 在 PC 或 Mac 上无需机器人录制会议。免费版默认在你自己的电脑上完成转录和笔记，Pro 版增加云端功能。隐私、价格与替代品，基于公开页面，未经实测。',
-    twitterDescription: 'Wafflenote 评测：Windows 和 Mac 上无需机器人的会议笔记，默认本地，云端仅限 Pro。基于公开页面梳理隐私、价格与替代品。',
+    twitterDescription: 'Wafflenote 评测：Windows 和 Mac 上无需机器人的会议笔记，默认本地，Pro 提供云端选项。基于公开页面梳理隐私、价格与替代品。',
     audience: '录制会议、希望通话中没有机器人且默认不上传音频的 Windows 和 Mac 用户。',
     readTime: '阅读约5分钟',
     educationalLevel: 'Beginner',
@@ -1171,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AI 笔记应用 windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote 是一款面向 Windows 和 Mac 的闭源会议笔记应用，默认在你自己的电脑上转录并生成笔记，只有在你选择付费 Pro 的云端选项时才会把音频发送到云端。** 它从你的电脑录音，因此不会有机器人加入通话。本文评测的是下载页显示的 1.1.15 版；开发者的更新日志停在 1.1.5 版，日期为 2026年11月26日。内容基于公开页面，并非亲自实测。',
+    leadAnswerBlock: '**Wafflenote 是一款面向 Windows 和 Mac 的闭源会议笔记应用，默认在你自己的电脑上转录并生成笔记，据隐私政策，只有在你选择付费 Pro 的云端选项时才会把音频发送到云端。** 它从你的电脑录音，因此不会有机器人加入通话。本文评测的是下载页显示的 1.1.15 版；开发者的更新日志停在 1.1.5 版，日期为 2026年11月26日。内容基于公开页面，并非亲自实测。',
     quickAnswerTop: {
       zh: {
         question: '如果希望会议笔记留在自己的电脑上，Wafflenote 值得一试吗？',
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '它收听你的麦克风和电脑播放的声音，据开发者称，默认由你自己的电脑把这些内容转成文字和笔记。' },
         ],
         items: [
-          '价格模式：免费版 0 美元，转录和笔记在你的电脑上完成；Pro 版每人每月 12 美元，含 7 天试用，增加云端功能。',
+          '价格模式（据价格页）：免费版 0 美元，转录和笔记在你的电脑上完成；Pro 版每人每月 12 美元，含 7 天试用，增加云端功能。',
           '运行位置：默认在你自己的电脑上；云端转录和云端笔记为可选项，据隐私政策仅限 Pro。',
           '语音模型：文档列出 Whisper Large v3 Turbo（约 100 种语言）和 Parakeet（英语加 24 种欧洲语言）。',
           '说话人标签：你的发言标为“You”，其他人标为“Them”，可选模型会把其他声音分成 Speaker 1、Speaker 2 等。',
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: '会有机器人加入我的会议吗？', a: '不会。据开发者称，它从你自己的电脑收听，使用你的麦克风和电脑播放的声音。' },
-          { q: '我的音频会离开我的电脑吗？', a: '据隐私政策，免费版默认不会。只有选择 Pro 的云端转录时才会发送音频，设置中的离线模式会完全停止云端转录。' },
+          { q: '我的音频会离开我的电脑吗？', a: '据隐私政策，免费版默认不会。据政策，只有选择 Pro 的云端转录时才会发送音频，设置中的离线模式会完全停止云端转录。' },
           { q: '需要显卡吗？', a: '下载页说不需要，并补充说如果你的 PC 有显卡，应用会使用它。文档称 Whisper 配合显卡效果最好，在 Intel Mac 上，在电脑本机生成笔记会更慢。' },
           { q: '它能转录哪些语言？', a: '据文档，Whisper 覆盖约一百种语言，Parakeet 覆盖英语加另外 24 种欧洲语言。文档没有给出确切数字。' },
         ],
@@ -1345,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Wafflenote 리뷰: 회의 노트, 로컬일까 클라우드일까?',
     intro: 'Wafflenote는 통화에 봇을 넣지 않고 내 컴퓨터에서 직접 녹음하는 Windows·Mac용 회의 노트 앱입니다. 이 리뷰에서는 개발사가 공개한 내용, 무료 요금제와 Pro 요금제에서 오디오가 어디로 가는지, 불분명한 점, 비교할 만한 다른 회의 노트 앱을 정리합니다.',
     metaDescription: 'Wafflenote는 봇 없이 PC나 Mac에서 회의를 녹음합니다. 무료 요금제는 전사와 노트를 내 컴퓨터에서 처리하고 Pro는 클라우드를 더합니다. 미검증.',
-    twitterDescription: 'Wafflenote 리뷰: Windows·Mac용 봇 없는 회의 노트. 기본은 로컬, 클라우드는 Pro 전용. 공개 페이지 기준으로 개인정보, 가격, 대안을 정리했습니다.',
+    twitterDescription: 'Wafflenote 리뷰: Windows·Mac용 봇 없는 회의 노트. 기본은 로컬, 클라우드 옵션은 Pro에서 제공. 공개 페이지 기준으로 개인정보, 가격, 대안을 정리했습니다.',
     audience: '회의를 녹음하면서 통화에 봇을 넣지 않고 기본적으로 업로드도 하지 않는 노트를 원하는 Windows·Mac 사용자.',
     readTime: '5분 읽기',
     educationalLevel: 'Beginner',
@@ -1360,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AI 노트 앱 windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote는 Windows와 Mac용 비공개 소스 회의 노트 앱으로, 기본적으로 내 컴퓨터에서 전사하고 노트를 작성하며, 유료 Pro의 클라우드 옵션을 선택할 때만 오디오를 클라우드로 보냅니다.** 내 컴퓨터에서 녹음하므로 통화에 봇이 참여하지 않습니다. 이 리뷰는 다운로드 페이지에 표시된 버전 1.1.15를 다루며, 개발사의 변경 내역은 2026년 11월 26일자 버전 1.1.5에서 끝납니다. 공개 페이지를 근거로 하며 직접 테스트한 결과는 아닙니다.',
+    leadAnswerBlock: '**Wafflenote는 Windows와 Mac용 비공개 소스 회의 노트 앱으로, 기본적으로 내 컴퓨터에서 전사하고 노트를 작성하며, 개인정보 처리방침에 따르면 유료 Pro의 클라우드 옵션을 선택할 때만 오디오를 클라우드로 보냅니다.** 내 컴퓨터에서 녹음하므로 통화에 봇이 참여하지 않습니다. 이 리뷰는 다운로드 페이지에 표시된 버전 1.1.15를 다루며, 개발사의 변경 내역은 2026년 11월 26일자 버전 1.1.5에서 끝납니다. 공개 페이지를 근거로 하며 직접 테스트한 결과는 아닙니다.',
     quickAnswerTop: {
       ko: {
         question: '회의 노트를 내 컴퓨터에 남기고 싶다면 Wafflenote를 써볼 만합니까?',
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '마이크와 컴퓨터에서 나오는 소리를 듣고, 개발사에 따르면 기본적으로 내 컴퓨터가 이를 텍스트와 노트로 바꿉니다.' },
         ],
         items: [
-          '가격 모델: 무료 요금제는 0달러로 전사와 노트를 내 컴퓨터에서 처리하고, Pro는 1인당 월 12달러(7일 무료 체험)로 클라우드 기능을 더합니다.',
+          '가격 모델(가격 페이지 기준): 무료 요금제는 0달러로 전사와 노트를 내 컴퓨터에서 처리하고, Pro는 1인당 월 12달러(7일 무료 체험)로 클라우드 기능을 더합니다.',
           '실행 위치: 기본적으로 내 컴퓨터이며, 클라우드 전사와 클라우드 노트는 선택 사항으로 개인정보 처리방침상 Pro 전용입니다.',
           '음성 모델: 문서에는 Whisper Large v3 Turbo(약 100개 언어)와 Parakeet(영어와 유럽 24개 언어)이 나옵니다.',
           '화자 라벨: 내 발언은 "You", 상대는 "Them"으로 표시되며, 선택 모델을 쓰면 다른 목소리가 Speaker 1, Speaker 2 등으로 나뉩니다.',
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: '회의에 봇이 참여합니까?', a: '아닙니다. 개발사에 따르면 내 컴퓨터에서 마이크와 컴퓨터 재생음을 사용해 직접 듣습니다.' },
-          { q: '오디오가 내 컴퓨터 밖으로 나갑니까?', a: '개인정보 처리방침에 따르면 무료 요금제에서는 기본적으로 나가지 않습니다. 오디오는 Pro의 클라우드 전사를 선택할 때만 전송되며, 설정의 오프라인 모드는 클라우드 전사를 완전히 중단시킵니다.' },
+          { q: '오디오가 내 컴퓨터 밖으로 나갑니까?', a: '개인정보 처리방침에 따르면 무료 요금제에서는 기본적으로 나가지 않습니다. 방침에 따르면 오디오는 Pro의 클라우드 전사를 선택할 때만 전송되며, 설정의 오프라인 모드는 클라우드 전사를 완전히 중단시킵니다.' },
           { q: '그래픽 카드가 필요합니까?', a: '다운로드 페이지는 필요 없다고 하면서, PC에 있으면 앱이 사용한다고 덧붙입니다. 문서에는 Whisper가 그래픽 카드와 함께 가장 잘 동작하고, Intel Mac에서는 컴퓨터에서 직접 작성하는 노트에 시간이 더 걸린다고 나와 있습니다.' },
           { q: '어떤 언어를 전사할 수 있습니까?', a: '문서에 따르면 Whisper는 약 100개 언어를, Parakeet는 영어와 다른 유럽 24개 언어를 지원합니다. 정확한 언어 수는 문서에 나와 있지 않습니다.' },
         ],
@@ -1534,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'مراجعة Wafflenote: ملاحظات اجتماعات محلية أم سحابية؟',
     intro: 'Wafflenote تطبيق لملاحظات الاجتماعات على Windows وMac يسجّل من حاسوبك أنت دون روبوت في المكالمة. تعرض هذه المراجعة ما يوثّقه المطوّر، وإلى أين يذهب الصوت في الخطة المجانية وخطة Pro، وما يظل غير واضح، وأي تطبيقات اجتماعات أخرى تستحق المقارنة.',
     metaDescription: 'يسجّل Wafflenote الاجتماعات على Windows وMac بلا روبوت. الخطة المجانية تُبقي النسخ والملاحظات على جهازك وPro تضيف السحابة. من صفحات عامة، ولم يُختبر.',
-    twitterDescription: 'مراجعة Wafflenote: ملاحظات اجتماعات بلا روبوت لنظامي Windows وMac، محلية افتراضيًا والسحابة في Pro فقط. الخصوصية والأسعار والبدائل من صفحات عامة.',
+    twitterDescription: 'مراجعة Wafflenote: ملاحظات اجتماعات بلا روبوت لنظامي Windows وMac، محلية افتراضيًا وخيارات السحابة في Pro. الخصوصية والأسعار والبدائل من صفحات عامة.',
     audience: 'مستخدمو Windows وMac الذين يسجّلون الاجتماعات ويريدون ملاحظات بلا روبوت في المكالمة وبلا رفع للملفات افتراضيًا.',
     readTime: '5 دقائق للقراءة',
     educationalLevel: 'Beginner',
@@ -1549,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق ملاحظات بالذكاء الاصطناعي windows mac',
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac'],
-    leadAnswerBlock: '**Wafflenote تطبيق مغلق المصدر لملاحظات الاجتماعات على Windows وMac، ينسخ الصوت ويكتب الملاحظات افتراضيًا على حاسوبك، ولا يرسل الصوت إلى السحابة إلا إذا اخترت خيارات السحابة المدفوعة في Pro.** يسجّل من حاسوبك، فلا ينضم أي روبوت إلى المكالمة. تغطي هذه المراجعة الإصدار 1.1.15 كما يظهر في صفحة التنزيل؛ أما سجل التغييرات لدى المطوّر فينتهي عند الإصدار 1.1.5 بتاريخ 26 نوفمبر 2026. وهي تستند إلى صفحات عامة لا إلى اختبار مباشر.',
+    leadAnswerBlock: '**Wafflenote تطبيق مغلق المصدر لملاحظات الاجتماعات على Windows وMac، ينسخ الصوت ويكتب الملاحظات افتراضيًا على حاسوبك، ولا يرسل الصوت إلى السحابة، وفق سياسة الخصوصية، إلا إذا اخترت خيارات السحابة المدفوعة في Pro.** يسجّل من حاسوبك، فلا ينضم أي روبوت إلى المكالمة. تغطي هذه المراجعة الإصدار 1.1.15 كما يظهر في صفحة التنزيل؛ أما سجل التغييرات لدى المطوّر فينتهي عند الإصدار 1.1.5 بتاريخ 26 نوفمبر 2026. وهي تستند إلى صفحات عامة لا إلى اختبار مباشر.',
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق Wafflenote التجربة إذا أردت ملاحظات اجتماعات تبقى على حاسوبك؟',
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'يستمع إلى الميكروفون وإلى ما يشغّله حاسوبك، ووفق المطوّر يحوّل حاسوبك نفسه ذلك افتراضيًا إلى نص وملاحظات.' },
         ],
         items: [
-          'نموذج السعر: خطة مجانية بسعر 0 دولار مع النسخ والملاحظات على حاسوبك؛ وPro بسعر 12 دولارًا للشخص شهريًا مع تجربة 7 أيام تضيف ميزات سحابية.',
+          'نموذج السعر وفق صفحة الأسعار: خطة مجانية بسعر 0 دولار مع النسخ والملاحظات على حاسوبك؛ وPro بسعر 12 دولارًا للشخص شهريًا مع تجربة 7 أيام تضيف ميزات سحابية.',
           'مكان التشغيل: على حاسوبك افتراضيًا؛ والنسخ السحابي والملاحظات السحابية اختياريان ومقصوران على Pro وفق سياسة الخصوصية.',
           'نماذج الكلام: تذكر الوثائق Whisper Large v3 Turbo (نحو 100 لغة) وParakeet (الإنجليزية و24 لغة أوروبية).',
           'وسوم المتحدثين: تظهر عباراتك باسم "You" وعبارات الآخرين باسم "Them"، ويقسّم نموذج اختياري الأصوات الأخرى إلى Speaker 1 وSpeaker 2 وهكذا.',
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل ينضم روبوت إلى اجتماعاتي؟', a: 'لا. وفق المطوّر، يستمع التطبيق من حاسوبك أنت، مستخدمًا الميكروفون وما يشغّله الحاسوب.' },
-          { q: 'هل يغادر صوتي حاسوبي؟', a: 'ليس افتراضيًا في الخطة المجانية وفق سياسة الخصوصية. لا يُرسل الصوت إلا إذا اخترت النسخ السحابي في Pro، ويوقف وضع عدم الاتصال في الإعدادات النسخ السحابي كليًا.' },
+          { q: 'هل يغادر صوتي حاسوبي؟', a: 'ليس افتراضيًا في الخطة المجانية وفق سياسة الخصوصية. وفق السياسة لا يُرسل الصوت إلا إذا اخترت النسخ السحابي في Pro، ويوقف وضع عدم الاتصال في الإعدادات النسخ السحابي كليًا.' },
           { q: 'هل يحتاج إلى بطاقة رسوميات؟', a: 'تقول صفحة التنزيل لا، وتضيف أن التطبيق يستخدمها إذا كانت في حاسوبك. وتذكر الوثائق أن Whisper يعمل أفضل مع بطاقة رسوميات، وأن كتابة الملاحظات على الحاسوب نفسه تستغرق وقتًا أطول على Mac بمعالج Intel.' },
           { q: 'ما اللغات التي يمكنه نسخها؟', a: 'وفق الوثائق، يغطي Whisper نحو مئة لغة ويغطي Parakeet الإنجليزية و24 لغة أوروبية أخرى. ولا تذكر الوثائق عددًا دقيقًا.' },
         ],
