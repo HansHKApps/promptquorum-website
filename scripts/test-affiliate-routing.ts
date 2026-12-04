@@ -35,6 +35,10 @@ r = R('mini-pc', 'MX', 'es'); check('MX on es page -> ES (related)', r.step === 
 r = R('mini-pc', 'BE', 'fr'); check('BE on fr page -> FR (related)', r.step === 'related' && r.merchant === 'Cybertek', JSON.stringify(r))
 r = R('mini-pc', 'LI', 'de'); check('LI -> CH row first (own row of CH)', r.step === 'related' && r.host === 'mediamarkt.ch', JSON.stringify(r))
 r = R('gpu-24gb', 'LI', 'de'); check('LI -> CH has no gpu-24gb row -> DE', r.step === 'related' && r.merchant === 'Mindfactory', JSON.stringify(r))
+// South America (Hans 2026-12-04): Spanish pages -> ES, Portuguese pages -> BR, other languages -> global
+r = R('mini-pc', 'AR', 'es'); check('AR on es page -> ES (related)', r.step === 'related' && r.merchant === 'PcComponentes', JSON.stringify(r))
+r = R('mini-pc', 'CL', 'pt'); check('CL on pt page -> BR (related)', r.step === 'related' && r.merchant === 'KaBuM!', JSON.stringify(r))
+r = R('mini-pc', 'CO', 'en'); check('CO on en page -> global', r.step === 'global', JSON.stringify(r))
 // 7. missing global row -> error
 const noGlobal: RoutingData = { ...ROUTING_DATA, global: ROUTING_DATA.global.filter((g) => g.offer !== 'vpn') }
 let threw = false; try { R('vpn', 'NG', 'en', noGlobal) } catch (e) { threw = e instanceof RoutingError }

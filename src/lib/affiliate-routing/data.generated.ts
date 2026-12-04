@@ -1707,6 +1707,18 @@ export const ROUTING_DATA: RoutingData = {
  ],
  "fallback": [
   {
+   "country": "AR",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "AR",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
    "country": "AT",
    "position": 1,
    "fallback": "DE",
@@ -1716,6 +1728,18 @@ export const ROUTING_DATA: RoutingData = {
    "country": "BE",
    "position": 1,
    "fallback": "FR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "BO",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "BO",
+   "position": 2,
+   "fallback": "ES",
    "sameLanguageOnly": true
   },
   {
@@ -1735,6 +1759,42 @@ export const ROUTING_DATA: RoutingData = {
    "position": 1,
    "fallback": "DE",
    "sameLanguageOnly": false
+  },
+  {
+   "country": "CL",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "CL",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "CO",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "CO",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "EC",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "EC",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
   },
   {
    "country": "LI",
@@ -1761,8 +1821,56 @@ export const ROUTING_DATA: RoutingData = {
    "sameLanguageOnly": true
   },
   {
+   "country": "PE",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "PE",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
    "country": "PT",
    "position": 1,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "PY",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "PY",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "UY",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "UY",
+   "position": 2,
+   "fallback": "ES",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "VE",
+   "position": 1,
+   "fallback": "BR",
+   "sameLanguageOnly": true
+  },
+  {
+   "country": "VE",
+   "position": 2,
    "fallback": "ES",
    "sameLanguageOnly": true
   }

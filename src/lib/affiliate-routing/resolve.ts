@@ -7,6 +7,7 @@ export class RoutingError extends Error {}
 export const COUNTRY_LANG: Record<string, RoutingLang> = {
   US: 'en', CA: 'en', GB: 'en', DE: 'de', AT: 'de', CH: 'de', LI: 'de', FR: 'fr', BE: 'fr', LU: 'fr', ES: 'es', MX: 'es', PT: 'pt', BR: 'pt',
   JP: 'ja', KR: 'ko', CN: 'zh', AE: 'ar', SA: 'ar', EG: 'ar',
+  AR: 'es', CL: 'es', CO: 'es', PE: 'es', UY: 'es', PY: 'es', BO: 'es', EC: 'es', VE: 'es',
 }
 /** Existing behaviour: the page language decides the market (src/lib/affiliate-banners/markets.ts). zh and ar have no country market. */
 const LANG_COUNTRY: Record<string, string | null> = { en: 'US', de: 'DE', fr: 'FR', ja: 'JP', ko: 'KR', es: 'ES', pt: 'BR', zh: null, ar: null }
