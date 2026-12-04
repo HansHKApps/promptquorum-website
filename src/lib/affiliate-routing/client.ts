@@ -1,7 +1,7 @@
 'use client'
 // Client side of the country routing: a link that goes through /go, plus the facts the Umami event needs (derived country code only).
 // ONE event per click: Ask Hans pictures count as `askhans_link_click`, banners as `aff_banner_click`; both now carry the routing
-// properties. /go itself writes no event. Consent gating is unchanged (window.umami only exists for visitors who accepted statistics).
+// properties. /go itself writes no event. Umami here is cookieless and not consent-gated (privacy policy: legitimate interest); blockers mean some clicks are not counted.
 import { useEffect, useState } from 'react'
 import type { ClickSource } from './route'
 
