@@ -1344,6 +1344,7 @@ const HUB_THEMES: Array<{
       'whispy-review',
       'sablate-review',
       'meetini-review',
+      'wafflenote-review',
       'lyonesse-review',
       'willow-inference-server-review',
       'ultimate-vocal-remover-review',

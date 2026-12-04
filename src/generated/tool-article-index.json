@@ -12192,7 +12192,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 114,
+    "totalCount": 115,
     "capped": true
   },
   "Sokuji": {
@@ -14779,6 +14779,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "wafflenote-review",
+        "title": "Wafflenote Review: Bot-Free Meeting Notes, Local by Default",
+        "url": "/power-local-llm/wafflenote-review",
+        "dateModified": "2026-12-04",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "rowboat-review",
         "title": "Rowboat Review: An AI Coworker With a Local Knowledge Graph",
         "url": "/power-local-llm/rowboat-review",
@@ -14840,17 +14848,9 @@
         "url": "/power-local-llm/local-ai-video-generation-vs-cloud",
         "dateModified": "2026-11-28",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "rtx-3090-local-llm-buy-or-rent",
-        "title": "RTX 3090 for Local LLMs in 2026: Should You Buy One or Rent One?",
-        "url": "/power-local-llm/rtx-3090-local-llm-buy-or-rent",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 300,
+    "totalCount": 301,
     "capped": true
   },
   "Qdrant": {
@@ -16995,6 +16995,28 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Wafflenote": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "wafflenote-review",
+        "title": "Wafflenote Review: Bot-Free Meeting Notes, Local by Default",
+        "url": "/power-local-llm/wafflenote-review",
+        "dateModified": "2026-12-04",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Amical": {
