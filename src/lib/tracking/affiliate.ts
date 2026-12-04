@@ -181,6 +181,12 @@ export function trackAffiliateClick(p: AffiliateClickParams): void {
     product: p.productName.slice(0, 80),
     placement: p.placement || 'inline',
     page: typeof window !== 'undefined' ? window.location.pathname : '',
+    // Added 2026-12-04 (additive). has_tag is true ONLY when the URL itself carries the partner's own
+    // referral/affiliate code or an affiliate-network redirect (isMonetisedUrl); every other external click is a
+    // plain link and must not be counted as an affiliate click in reports (filter on has_tag = true).
+    // program = destination host while the host-to-provider lookup lives in Heisenberg OS (13.2); 'none' without a tag.
+    has_tag: isMonetisedUrl(p.url),
+    program: isMonetisedUrl(p.url) ? affiliateDestinationDomain(p.url) : 'none',
     ...localeAndCluster(typeof window !== 'undefined' ? window.location.pathname : '/'),
   }
 

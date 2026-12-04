@@ -15,6 +15,7 @@
 // for every locale; a language with no entry of its own falls back to the global `urls.default`.
 
 import Link from 'next/link'
+import { pictureHrefFor, trackAskHansLink } from '@/lib/tracking/askhans-links'
 import { getCategory, pictureLinkUrl, type AskHansLink, type AskHansPictureLink } from '@/lib/askhans/categories'
 import { useAskCopy, useAskLang, localizeAskPath } from './copy'
 import { AskIcon } from './icons'
@@ -47,7 +48,7 @@ function LinkCard({ link, categoryKey, onLinkClick, compact }: { link: AskHansLi
   const lang = useAskLang()
   const text = useAskCopy().categories[categoryKey]?.links[link.id]
   return (
-    <Link href={localizeAskPath(link.url, lang)} onClick={() => onLinkClick(categoryKey, link)} className={`${CARD} ${compact ? 'w-52 flex-shrink-0 p-1.5' : 'p-1.5'}`}>
+    <Link href={localizeAskPath(link.url, lang)} onClick={() => { trackAskHansLink({ source: 'link_card', category: categoryKey, linkId: link.id, lang, url: localizeAskPath(link.url, lang) }); onLinkClick(categoryKey, link) }} className={`${CARD} ${compact ? 'w-52 flex-shrink-0 p-1.5' : 'p-1.5'}`}>
       <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded bg-secondary text-primary" aria-hidden="true">
         <AskIcon name={link.icon} className="h-3.5 w-3.5" />
       </span>
@@ -79,12 +80,13 @@ function PictureLink({ cat, label, onPictureClick }: { cat: ReturnType<typeof ge
   const lang = useAskLang()
   const link = cat.pictureLink
   if (!link) return null
+  // Untagged shop or comparison URLs are never a destination (owner order 2026-12-04): fall back to the category's own page.
+  const dest = pictureHrefFor(pictureLinkUrl(link, lang), localizeAskPath(cat.links[0]?.url ?? '/', lang))
   return (
     <a
-      href={pictureLinkUrl(link, lang)}
-      target="_blank"
-      rel="noopener noreferrer nofollow"
-      onClick={() => onPictureClick(cat.key, link)}
+      href={dest.href}
+      {...(dest.external ? { target: '_blank', rel: 'noopener noreferrer nofollow sponsored' } : {})}
+      onClick={() => { trackAskHansLink({ source: 'picture', category: cat.key, linkId: link.id, lang, url: dest.href }); onPictureClick(cat.key, link) }}
       aria-label={tx.panel.pictureLinkLabel(label)}
       className="group relative block h-full w-full overflow-hidden rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-primary"
     >
@@ -106,12 +108,13 @@ function PictureThumbLink({ cat, label, onPictureClick }: { cat: ReturnType<type
   const lang = useAskLang()
   const link = cat.pictureLink
   if (!link) return null
+  // Untagged shop or comparison URLs are never a destination (owner order 2026-12-04): fall back to the category's own page.
+  const dest = pictureHrefFor(pictureLinkUrl(link, lang), localizeAskPath(cat.links[0]?.url ?? '/', lang))
   return (
     <a
-      href={pictureLinkUrl(link, lang)}
-      target="_blank"
-      rel="noopener noreferrer nofollow"
-      onClick={() => onPictureClick(cat.key, link)}
+      href={dest.href}
+      {...(dest.external ? { target: '_blank', rel: 'noopener noreferrer nofollow sponsored' } : {})}
+      onClick={() => { trackAskHansLink({ source: 'picture', category: cat.key, linkId: link.id, lang, url: dest.href }); onPictureClick(cat.key, link) }}
       aria-label={tx.panel.pictureLinkLabel(label)}
       className="h-14 w-14 flex-shrink-0 overflow-hidden rounded-md outline-none focus-visible:ring-2 focus-visible:ring-primary"
     >
