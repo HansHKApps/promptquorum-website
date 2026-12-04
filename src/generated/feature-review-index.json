@@ -1974,6 +1974,11 @@
     "urlSlug": "weesper-transcribe-review",
     "url": "/power-local-llm/weesper-transcribe-review"
   },
+  "wafflenote": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wafflenote-review",
+    "url": "/power-local-llm/wafflenote-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",
