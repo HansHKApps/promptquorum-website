@@ -54,6 +54,12 @@ export function useRouteMeta(offer: string | undefined, lang: string, src: Click
 }
 
 /** Properties added to the existing click events. Counting rule: only has_tag = true is an affiliate click. */
+/** ONE property that holds the whole combination, so Umami can count it with a single event-data/values request:
+ *  country|offer|route_step|destination_host|tag|notag. Umami cannot return several properties together. */
+export function comboOf(p: Record<string, unknown>): string {
+  return [p.visitor_country ?? '-', p.offer ?? '-', p.route_step ?? 'fixed', p.destination_host ?? p.vendor_domain ?? '-', p.has_tag === true ? 'tag' : 'notag'].join('|')
+}
+
 export function routeProps(meta: RouteMeta | null, offer: string): Record<string, string | boolean> {
   return {
     offer,

@@ -1,5 +1,6 @@
 // Umami events for affiliate banners: aff_banner_view, aff_banner_click. Cookieless, anonymous, no free text.
 // Banners do NOT fire `affiliate_click` (kept for in-text links so cannibalization stays measurable).
+import { comboOf } from '@/lib/affiliate-routing/client'
 import { affiliateDestinationDomain, isMonetisedUrl } from '@/lib/tracking/affiliate'
 import { clusterFromPath, deviceKind, localeFromPath } from '@/lib/tracking/promo'
 import type { BannerCell, BannerCategory, BannerFormat, BannerPlacement, MerchantCount, Market } from '@/lib/affiliate-banners/types'
@@ -63,6 +64,7 @@ export function trackAffBanner(event: AffBannerEvent, ctx: AffBannerContext, cli
         route_step: 'fixed',
         ...(click.route ?? {}),
       })
+      Object.assign(props, { combo: comboOf(props) })
     }
     window.umami?.track(event, props)
   } catch {
