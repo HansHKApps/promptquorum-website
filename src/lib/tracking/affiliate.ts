@@ -186,6 +186,7 @@ export function trackAffiliateClick(p: AffiliateClickParams): void {
     // plain link and must not be counted as an affiliate click in reports (filter on has_tag = true).
     // program = destination host while the host-to-provider lookup lives in Heisenberg OS (13.2); 'none' without a tag.
     has_tag: isMonetisedUrl(p.url),
+    route_step: 'fixed', // in-text link, not routed by country
     program: isMonetisedUrl(p.url) ? affiliateDestinationDomain(p.url) : 'none',
     ...localeAndCluster(typeof window !== 'undefined' ? window.location.pathname : '/'),
   }

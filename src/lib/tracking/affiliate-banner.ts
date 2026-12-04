@@ -1,6 +1,6 @@
 // Umami events for affiliate banners: aff_banner_view, aff_banner_click. Cookieless, anonymous, no free text.
 // Banners do NOT fire `affiliate_click` (kept for in-text links so cannibalization stays measurable).
-import { affiliateDestinationDomain } from '@/lib/tracking/affiliate'
+import { affiliateDestinationDomain, isMonetisedUrl } from '@/lib/tracking/affiliate'
 import { clusterFromPath, deviceKind, localeFromPath } from '@/lib/tracking/promo'
 import type { BannerCell, BannerCategory, BannerFormat, BannerPlacement, MerchantCount, Market } from '@/lib/affiliate-banners/types'
 
@@ -57,6 +57,10 @@ export function trackAffBanner(event: AffBannerEvent, ctx: AffBannerContext, cli
         market: click.market,
         product_key: click.productKey,
         price_shown: click.priceShown,
+        // Counting rule: only has_tag = true is an affiliate click. Fixed (not routed) buttons are route_step 'fixed'.
+        has_tag: isMonetisedUrl(click.url),
+        program: isMonetisedUrl(click.url) ? affiliateDestinationDomain(click.url) : 'none',
+        route_step: 'fixed',
         ...(click.route ?? {}),
       })
     }

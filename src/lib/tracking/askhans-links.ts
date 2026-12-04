@@ -33,6 +33,7 @@ export function trackAskHansLink(e: AskHansLinkEvent): void {
     program: hasTag ? affiliateDestinationDomain(e.url) : 'none',
     has_tag: hasTag,
     source: e.source,
+    route_step: 'fixed', // fixed link, not routed by country (routed clicks overwrite this below)
     // Routed clicks (picture via /go): the routing facts replace the plain link facts, so each click is still ONE event.
     ...(e.route ?? {}),
   }
