@@ -93,6 +93,7 @@
       "affiliate": false,
       "pictureLink": {
         "id": "pic-mini-pcs",
+        "offerId": "mini-pc",
         "urls": {
           "default": "https://www.amazon.com/s?k=mini+pc",
           "en": "https://www.amazon.com/s?k=mini+pc",
@@ -202,6 +203,7 @@
       "affiliate": false,
       "pictureLink": {
         "id": "pic-smart-home",
+        "offerId": "smart-hub",
         "urls": {
           "default": "https://www.amazon.com/s?k=smart+home+hub",
           "en": "https://www.amazon.com/s?k=smart+home+hub",
@@ -256,6 +258,7 @@
       "affiliate": false,
       "pictureLink": {
         "id": "pic-balcony-solar",
+        "offerId": "solar-kit",
         "urls": {
           "default": "https://www.amazon.com/s?k=balcony+solar+panel",
           "en": "https://www.amazon.com/s?k=balcony+solar+panel",

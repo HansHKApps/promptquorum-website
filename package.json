@@ -78,6 +78,7 @@
     "seo:measure": "node scripts/seo-measure.mjs",
     "test:article-skin": "npx -y tsx@4.21.0 scripts/test-article-skin.tsx",
     "test:affiliate-monetised": "npx -y tsx@4.21.0 scripts/test-affiliate-monetised.ts",
+    "test:affiliate-routing": "npx -y tsx@4.21.0 scripts/test-affiliate-routing.ts",
     "classify:pages": "npx -y tsx@4.21.0 scripts/classify-pages.ts",
     "check:page-types": "npx -y tsx@4.21.0 scripts/classify-pages.ts --check",
     "check:page-updater": "node scripts/check-page-updater-complete.mjs && node scripts/validate-localized-titles.mjs --changed && node scripts/validate-edit-history-phrases.mjs || true",

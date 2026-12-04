@@ -24,6 +24,8 @@ export interface AffBannerClick {
   market: Market
   productKey: string
   priceShown: boolean
+  /** routing facts (visitor_country, route_step, has_tag, ...) when the click went through /go */
+  route?: Record<string, string | boolean>
 }
 
 export function affBannerProps(ctx: AffBannerContext): Record<string, string | number | boolean> {
@@ -55,6 +57,7 @@ export function trackAffBanner(event: AffBannerEvent, ctx: AffBannerContext, cli
         market: click.market,
         product_key: click.productKey,
         price_shown: click.priceShown,
+        ...(click.route ?? {}),
       })
     }
     window.umami?.track(event, props)

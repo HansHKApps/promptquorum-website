@@ -11,6 +11,8 @@ export interface AskHansLinkEvent {
   linkId: string
   lang: string
   url: string
+  /** routing facts from /api/go-meta (visitor_country, route_step, ...). Only set for clicks that go through /go. */
+  route?: Record<string, string | boolean>
 }
 
 /** Destination of a topic picture: the affiliate URL only when it carries a partner tag, else the internal page. */
@@ -31,6 +33,8 @@ export function trackAskHansLink(e: AskHansLinkEvent): void {
     program: hasTag ? affiliateDestinationDomain(e.url) : 'none',
     has_tag: hasTag,
     source: e.source,
+    // Routed clicks (picture via /go): the routing facts replace the plain link facts, so each click is still ONE event.
+    ...(e.route ?? {}),
   }
   try {
     window.umami?.track('askhans_link_click', props)

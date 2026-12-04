@@ -28,6 +28,12 @@ export function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
+  // Affiliate country routing (/go/<offer>?lang=xx): the ?lang= there is an input of the route, not a page language. Without this
+  // bail-out the ?lang redirect would turn /go/mac?lang=de into /de/go/mac (404) and Accept-Language detection would redirect it too.
+  if (url.pathname.startsWith('/go/')) {
+    return NextResponse.next()
+  }
+
   // /impressum is single-canonical — a German-law legal notice with no per-locale
   // translation and no /<locale>/impressum route built. Crawlers and the language
   // switcher's URL pattern still generate /<locale>/impressum by analogy with every
@@ -155,5 +161,5 @@ export function middleware(request: NextRequest) {
 // robots.txt, sitemap.xml, version.json, OG images, …). None need locale
 // handling, and all were paying an Edge Middleware invocation per request.
 export const config = {
-  matcher: ['/((?!api/|cron/|_next/|lib/|\\.well-known/|.*\\.[a-zA-Z0-9]+$).*)'],
+  matcher: ['/((?!api/|cron/|go/|_next/|lib/|\\.well-known/|.*\\.[a-zA-Z0-9]+$).*)'],
 }

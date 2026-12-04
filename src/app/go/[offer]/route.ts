@@ -1,0 +1,24 @@
+// /go/<offer>?lang=<xx>&page=<slug>&src=<picture|link_card|banner>&internal=</path>
+// Country routing for affiliate offers (order 2026-12-04). Reads the visitor country from the Vercel header (derived code only),
+// resolves the destination and answers HTTP 302. The IP address is never read, stored or logged; no event is written here
+// (events stay client-side and consent-gated, see src/lib/affiliate-routing/client.ts). A missing header means "unknown country".
+import { NextRequest, NextResponse } from 'next/server'
+import { CLICK_SOURCES, decideRoute, safeInternalPath, type ClickSource } from '@/lib/affiliate-routing/route'
+import { ROUTING_DATA } from '@/lib/affiliate-routing/data.generated'
+
+export const dynamic = 'force-dynamic'
+
+const LANGS = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
+
+export async function GET(req: NextRequest, ctx: { params: Promise<{ offer: string }> }) {
+  const { offer } = await ctx.params
+  const sp = req.nextUrl.searchParams
+  const lang = LANGS.includes(sp.get('lang') ?? '') ? (sp.get('lang') as string) : 'en'
+  const src = (CLICK_SOURCES as readonly string[]).includes(sp.get('src') ?? '') ? (sp.get('src') as ClickSource) : 'banner'
+  const internal = safeInternalPath(sp.get('internal'))
+  const headers = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' }
+  if (!ROUTING_DATA.offers.includes(offer)) return NextResponse.redirect(new URL(internal ?? '/', req.nextUrl.origin), { status: 302, headers })
+  const d = decideRoute({ offer, country: req.headers.get('x-vercel-ip-country'), lang, src, internal })
+  const to = d.kind === 'internal' ? new URL(d.target, req.nextUrl.origin) : new URL(d.target)
+  return NextResponse.redirect(to, { status: 302, headers })
+}

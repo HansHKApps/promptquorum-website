@@ -1013,6 +1013,17 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Country routing (order 2026-12-04): the answer depends on the visitor's country header, so it must NEVER be edge- or browser-cached.
+        // Without this the catch-all `/:path*` rule above (s-maxage=86400) would let the CDN serve one country's redirect to everyone.
+        // Last matching rule wins, so these two stay after the catch-all.
+        source: '/go/:path*',
+        headers: [{ key: 'Cache-Control', value: 'private, no-store' }, { key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+      {
+        source: '/api/go-meta',
+        headers: [{ key: 'Cache-Control', value: 'private, no-store' }],
+      },
+      {
         // Live Academy programme total for the static homepage tile. The catch-all `/:path*` above would cache it for
         // a day in the browser and at the edge; last matching rule wins, so this one keeps it to one minute.
         source: '/api/academy/totals',

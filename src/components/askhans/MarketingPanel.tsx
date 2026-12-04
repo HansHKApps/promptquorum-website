@@ -16,6 +16,8 @@
 
 import Link from 'next/link'
 import { pictureHrefFor, trackAskHansLink } from '@/lib/tracking/askhans-links'
+import { goHref, routeProps, useRouteMeta } from '@/lib/affiliate-routing/client'
+import { usePathname } from 'next/navigation'
 import { getCategory, pictureLinkUrl, type AskHansLink, type AskHansPictureLink } from '@/lib/askhans/categories'
 import { useAskCopy, useAskLang, localizeAskPath } from './copy'
 import { AskIcon } from './icons'
@@ -74,19 +76,37 @@ function RelatedCard({ link, onClick, compact }: { link: RelatedLink; onClick: (
   )
 }
 
+
+/**
+ * Destination of a topic picture. With an offerId the link goes through /go (country routing); /go sends an untagged external
+ * destination to the internal page (routing_live_untagged_external = false), so nothing untagged is ever a live Ask Hans link.
+ * Without an offerId: as before (affiliate URL only when it carries a partner tag, else the internal page).
+ */
+function pictureDest(link: AskHansPictureLink, cat: ReturnType<typeof getCategory>, lang: ReturnType<typeof useAskLang>, routing: ReturnType<typeof useRouteMeta>, pathname: string): { href: string; external: boolean; rel: string } {
+  const internal = localizeAskPath(cat.links[0]?.url ?? '/', lang)
+  if (link.offerId) {
+    const live = routing?.live === true
+    return { href: goHref(link.offerId, lang, 'picture', pathname, internal), external: live, rel: routing?.has_tag ? 'noopener noreferrer nofollow sponsored' : 'noopener noreferrer nofollow' }
+  }
+  const d = pictureHrefFor(pictureLinkUrl(link, lang), internal)
+  return { ...d, rel: 'noopener noreferrer nofollow sponsored' }
+}
+
 /** Side-panel picture: full-size clickable image with a "compare prices" chip and a hover/focus shine sweep. */
 function PictureLink({ cat, label, onPictureClick }: { cat: ReturnType<typeof getCategory>; label: string; onPictureClick: Props['onPictureClick'] }) {
   const tx = useAskCopy()
   const lang = useAskLang()
+  const pathname = usePathname() ?? ''
   const link = cat.pictureLink
+  const routing = useRouteMeta(link?.offerId, lang, 'picture', localizeAskPath(cat.links[0]?.url ?? '/', lang))
   if (!link) return null
   // Untagged shop or comparison URLs are never a destination (owner order 2026-12-04): fall back to the category's own page.
-  const dest = pictureHrefFor(pictureLinkUrl(link, lang), localizeAskPath(cat.links[0]?.url ?? '/', lang))
+  const dest = pictureDest(link, cat, lang, routing, pathname)
   return (
     <a
       href={dest.href}
-      {...(dest.external ? { target: '_blank', rel: 'noopener noreferrer nofollow sponsored' } : {})}
-      onClick={() => { trackAskHansLink({ source: 'picture', category: cat.key, linkId: link.id, lang, url: dest.href }); onPictureClick(cat.key, link) }}
+      {...(dest.external ? { target: '_blank', rel: dest.rel } : {})}
+      onClick={() => { trackAskHansLink({ source: 'picture', category: cat.key, linkId: link.id, lang, url: dest.href, route: link.offerId ? routeProps(routing, link.offerId) : undefined }); onPictureClick(cat.key, link) }}
       aria-label={tx.panel.pictureLinkLabel(label)}
       className="group relative block h-full w-full overflow-hidden rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-primary"
     >
@@ -106,15 +126,17 @@ function PictureLink({ cat, label, onPictureClick }: { cat: ReturnType<typeof ge
 function PictureThumbLink({ cat, label, onPictureClick }: { cat: ReturnType<typeof getCategory>; label: string; onPictureClick: Props['onPictureClick'] }) {
   const tx = useAskCopy()
   const lang = useAskLang()
+  const pathname = usePathname() ?? ''
   const link = cat.pictureLink
+  const routing = useRouteMeta(link?.offerId, lang, 'picture', localizeAskPath(cat.links[0]?.url ?? '/', lang))
   if (!link) return null
   // Untagged shop or comparison URLs are never a destination (owner order 2026-12-04): fall back to the category's own page.
-  const dest = pictureHrefFor(pictureLinkUrl(link, lang), localizeAskPath(cat.links[0]?.url ?? '/', lang))
+  const dest = pictureDest(link, cat, lang, routing, pathname)
   return (
     <a
       href={dest.href}
-      {...(dest.external ? { target: '_blank', rel: 'noopener noreferrer nofollow sponsored' } : {})}
-      onClick={() => { trackAskHansLink({ source: 'picture', category: cat.key, linkId: link.id, lang, url: dest.href }); onPictureClick(cat.key, link) }}
+      {...(dest.external ? { target: '_blank', rel: dest.rel } : {})}
+      onClick={() => { trackAskHansLink({ source: 'picture', category: cat.key, linkId: link.id, lang, url: dest.href, route: link.offerId ? routeProps(routing, link.offerId) : undefined }); onPictureClick(cat.key, link) }}
       aria-label={tx.panel.pictureLinkLabel(label)}
       className="h-14 w-14 flex-shrink-0 overflow-hidden rounded-md outline-none focus-visible:ring-2 focus-visible:ring-primary"
     >

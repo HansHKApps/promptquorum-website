@@ -11,6 +11,9 @@
 // - aff_banner_view fires once per page view at >=50% visible for >=1 s; aff_banner_click fires before navigation.
 
 import { useEffect, useRef, useState } from 'react'
+import { usePathname } from 'next/navigation'
+import { AFF_ROUTING_BANNER_ENABLED } from '@/lib/affiliate-routing/config'
+import { goHref, routeProps, useRouteMeta, type RouteMeta } from '@/lib/affiliate-routing/client'
 import { AFF_RESERVED_HEIGHT, AFF_VIEW_MIN_MS, AFF_VIEW_THRESHOLD } from '@/lib/affiliate-banners/config'
 import { BANNER_UI, type OfferId } from '@/lib/affiliate-banners/copy'
 import { BANNER_IMAGES, PHOTO_CREDIT } from '@/lib/affiliate-banners/images'
@@ -37,7 +40,7 @@ interface OfferBlockProps {
   count: 1 | 3
   compare: boolean
   played: boolean
-  onClick: (offer: BannerOffer, link: MerchantLink, slot: number) => void
+  onClick: (offer: BannerOffer, link: MerchantLink, slot: number, route?: Record<string, string | boolean>) => void
 }
 
 /** The product photo (real, freely licensed, credited) on a white stage; offers without a photo get a large category symbol. */
@@ -80,19 +83,24 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
   const ui = BANNER_UI[locale]
   const copy = offer.copy[locale]
   const links = offer.merchantsByLocale[locale].slice(0, count)
+  // Country routing (flag AFF_ROUTING_BANNER_ENABLED, default off): once the routing facts are loaded, the PRIMARY button goes through /go
+  // and its label names the shop the visitor will really reach. Until then (and for buttons 2 and 3) the fixed shop of the page language stays.
+  const pathname = usePathname() ?? ''
+  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', undefined, AFF_ROUTING_BANNER_ENABLED)
   const anyPrice = links.find((l) => priceIsShowable(l))
   const buttons = (
     <div className="flex flex-wrap gap-2">
       {links.map((link, i) => {
         const primary = i === 0
-        const label = ui.cta.replace('{vendor}', link.vendor)
+        const routed = primary && AFF_ROUTING_BANNER_ENABLED && routing !== null
+        const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
         return (
           <a
             key={link.vendor}
-            href={buildMerchantUrl(link)}
+            href={routed ? goHref(offer.id, locale, 'banner', pathname) : buildMerchantUrl(link)}
             target="_blank"
-            rel={merchantRel(link)}
-            onClick={() => onClick(offer, link, i + 1)}
+            rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
+            onClick={() => onClick(offer, link, i + 1, routed ? routeProps(routing, offer.id) : undefined)}
             className={`group/cta inline-flex items-center justify-center gap-2 rounded-xl font-black transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white motion-safe:hover:scale-[1.03] ${
               primary
                 ? `w-full bg-hub-orange px-5 py-3.5 text-base text-white shadow-xl ring-2 ring-white/70 hover:brightness-110 sm:w-auto ${compare ? '' : 'sm:px-7 sm:py-4 sm:text-lg'}`
@@ -183,8 +191,9 @@ export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: Ba
     }
   }, [])
 
-  const onClick = (offer: BannerOffer, link: MerchantLink, slot: number) =>
+  const onClick = (offer: BannerOffer, link: MerchantLink, slot: number, route?: Record<string, string | boolean>) =>
     trackAffBanner('aff_banner_click', ctxFor(offer), {
+      route,
       vendor: link.vendor,
       url: link.url,
       slot,
