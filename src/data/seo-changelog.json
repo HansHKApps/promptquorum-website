@@ -39373,5 +39373,61 @@
       "t14": "2026-12-12",
       "t28": "2026-12-26"
     }
+  },
+  {
+    "id": "9410e342-efe9-449e-9f71-5e9d7a80f0ce",
+    "slug": "power-local-llm/off-grid-ai-review",
+    "date": "2026-12-04T06:22:32.794Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Off Grid AI Review: Local AI for 4 Platforms",
+        "new": "Off Grid AI Review: Pricing, Safety & 5 Platforms"
+      }
+    ],
+    "queries": [
+      "off grid ai review",
+      "off grid ai android",
+      "off grid ai github",
+      "off grid ai pro mod apk",
+      "is off grid ai safe",
+      "off grid ai desktop"
+    ],
+    "baseline": {
+      "position": 6.93,
+      "impressions": 4403,
+      "clicks": 48,
+      "ctr": 0.01090165796048149,
+      "period": "2026-11-07..2026-12-04"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "abec87ad-beb1-4a21-81ee-07a5e2436034",
+    "slug": "power-local-llm/off-grid-ai-review",
+    "date": "2026-12-04T06:22:32.936Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Off Grid AI review 2026: free, open-source, no-account local AI for iOS, Android, macOS, and Windows. 180K+ downloads, 3K+ GitHub stars, but a 3.1-star/26-rating App Store listing. Full verification, pricing, and alternatives.",
+        "new": "Off Grid AI desktop and mobile review 2026: free local AI for Mac, Windows, Linux, iOS, Android. Pro: $119 lifetime or $7.99/month. Sources checked."
+      }
+    ],
+    "queries": [
+      "off grid ai review",
+      "off grid ai android",
+      "off grid ai github",
+      "off grid ai pro mod apk",
+      "is off grid ai safe",
+      "off grid ai desktop"
+    ],
+    "baseline": {
+      "position": 6.93,
+      "impressions": 4403,
+      "clicks": 48,
+      "ctr": 0.01090165796048149,
+      "period": "2026-11-07..2026-12-04"
+    },
+    "deployedAt": null
   }
 ]
