@@ -39,6 +39,12 @@ export const BANNER_IMAGES: Partial<Record<OfferId, BannerImage>> = {
   'smart-thermostat': { src: '/images/aff-banner/neon-smart-home.webp', alt: 'Smart home hub with three sensors above a glossy floor with neon rings' },
 }
 
+/** Multi-element pictures for single pages (owner 2026-12-05): page path (English, no locale) -> picture used instead of the offer picture. Strip files: <base>-strip-<w>x<h>[@2x].webp. */
+export const PAGE_BANNER_IMAGES: Readonly<Record<string, BannerImage>> = {
+  '/local-llms/best-laptops-local-llm': { src: '/images/aff-banner/neon-multi-laptops.webp', alt: 'Three different laptops above a glossy floor with neon rings' },
+  '/local-llms/best-amd-gpus-local-llm': { src: '/images/aff-banner/neon-multi-gpus.webp', alt: 'Two different graphics cards above a glossy floor with neon rings' },
+}
+
 /** Credit line text per locale: "Photo: {author}, {licence}" (names and licence ids stay as they are). */
 export const PHOTO_CREDIT: Record<string, string> = {
   en: 'Photo', de: 'Foto', fr: 'Photo', ja: '写真', zh: '图片', es: 'Foto', pt: 'Foto', ar: 'صورة', ko: '사진',
