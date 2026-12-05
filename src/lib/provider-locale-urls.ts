@@ -15,6 +15,7 @@ const SEGMENTS: Record<string, Partial<Record<Lang, string>>> = {
   'www.expressvpn.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ar: 'ar', ja: 'jp', ko: 'kr' },
   'surfshark.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh' },
   'protonvpn.com': { de: 'de', fr: 'fr', es: 'es-419', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh', ar: 'ar' },
+  'askloci.ai': { es: 'es' },
   'elevenlabs.io': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ja: 'ja', ko: 'ko', zh: 'zh' },
   'nordvpn.com': { de: 'de', es: 'es', fr: 'fr', pt: 'pt-br', ja: 'ja', ko: 'ko', ar: 'ar', zh: 'zh' },
   'mullvad.net': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ja: 'ja', ko: 'ko', zh: 'zh-hans', ar: 'ar' },
@@ -27,6 +28,10 @@ const ORIGINS: Record<string, string> = {
   'mullvad.net': 'https://mullvad.net',
   'nordvpn.com': 'https://nordvpn.com',
   'elevenlabs.io': 'https://elevenlabs.io',
+  'askloci.ai': 'https://askloci.ai',
+  'www.runpod.io': 'https://www.runpod.io',
+  'lambda.com': 'https://lambda.com',
+  'vast.ai': 'https://vast.ai',
 }
 
 const HOST_ALIASES: Record<string, string> = {
@@ -36,13 +41,18 @@ const HOST_ALIASES: Record<string, string> = {
   'www.mullvad.net': 'mullvad.net',
   'www.nordvpn.com': 'nordvpn.com',
   'www.elevenlabs.io': 'elevenlabs.io',
+  'runpod.io': 'www.runpod.io',
+  'lambdalabs.com': 'lambda.com',
+  'www.lambdalabs.com': 'lambda.com',
+  'www.lambda.com': 'lambda.com',
+  'www.vast.ai': 'vast.ai',
 }
 
 /** Hosts localized ONLY where the picture-button test runs (scoped = true), so no other page changes. */
-const SCOPED_ONLY = new Set(['elevenlabs.io'])
+const SCOPED_ONLY = new Set(['elevenlabs.io', 'askloci.ai', 'www.runpod.io', 'lambda.com', 'vast.ai'])
 
 /** NordVPN's confirmed form has a trailing slash (nordvpn.com/de/). */
-const ROOT_SLASH = new Set(['nordvpn.com'])
+const ROOT_SLASH = new Set(['nordvpn.com', 'askloci.ai'])
 
 /**
  * Known VPN provider -> that provider's homepage in the visitor's language (or the general homepage when it has no page in
