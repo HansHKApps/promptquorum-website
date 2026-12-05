@@ -190,9 +190,10 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 768px) 100vw, 768px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03] sm:aspect-[16/9]" />
         <span className="absolute inset-x-0 bottom-0 flex items-end justify-end bg-gradient-to-t from-black/75 via-black/30 to-transparent p-4 pt-16 sm:p-6">
-          <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 px-5 py-3 text-base font-black text-white shadow-xl ring-2 ring-white/60 transition-transform group-hover:scale-105 sm:px-7 sm:py-4 sm:text-lg">
-            <span>{label}</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+          <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-xl ring-2 ring-white/60 transition-transform group-hover:scale-110 sm:h-16 sm:w-16">
+            <span className="sr-only">{label}</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-7 w-7 sm:h-8 sm:w-8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="20" r="1.4" /><circle cx="17" cy="20" r="1.4" /><path d="M2 3h2.5l2.2 11h10.6L19.5 7H5.4" /></svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="-ms-1 -mt-5 h-4 w-4" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
           </span>
         </span>
       </a>
