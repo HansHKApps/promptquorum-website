@@ -27,7 +27,8 @@ export interface RouteDecision {
  */
 export function decideRoute(opts: { offer: string; country: string | null; lang: string; src: ClickSource; internal: string | null; allowUntagged?: boolean }): RouteDecision {
   const resolved = resolveDestination(opts.offer, opts.country, opts.lang)
-  const allow = opts.allowUntagged ?? routing_live_untagged_external
+  // Owner 2026-12-05: banners are information links without a contract, so they open the country's shop even without a tag (no internal fallback).
+  const allow = opts.allowUntagged ?? (opts.src === 'banner' ? true : routing_live_untagged_external)
   // Owner order 2026-12-05 (section 1): banners follow the Ask Hans rule too. Only a tagged shop opens; otherwise the internal category page.
   if (!resolved.hasTag && !allow) {
     return { kind: 'internal', target: safeInternalPath(opts.internal) ?? '/', resolved, reason: 'ask_hans_untagged_internal' }
