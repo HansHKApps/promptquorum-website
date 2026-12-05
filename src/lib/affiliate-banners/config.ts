@@ -24,8 +24,8 @@ export const AFF_VIEW_MIN_MS = 1000
 
 /** Reserved heights (px) [below 640px, 640px and up] so a banner never shifts the page. Longest text is DE/FR. Measured 2026-12-05 (phone compact layout) at 320, 360, 390, 768 and 1280px (all 60 groups in en/de/fr/es/ja/ar), plus about 2% (scripts/measure-affiliate-banner.mjs); phones narrower than ~360px can grow past the mobile value, like the promo slots. */
 export const AFF_RESERVED_HEIGHT: Record<'single1' | 'single3' | 'compare1' | 'compare3', readonly [number, number]> = {
-  single1: [330, 485],
-  single3: [410, 610],
+  single1: [580, 485],
+  single3: [700, 610],
   compare1: [550, 640],
   compare3: [830, 770],
 }
