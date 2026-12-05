@@ -3,7 +3,7 @@ import { AFF_BANNER_CONTROLS, AFF_BANNER_GROUPS } from './assignment'
 import { AFF_BANNERS_ON, AFF_BANNER_OPT_OUT, AFF_BANNER_PHASE } from './config'
 import { getBannerOffer } from './offers'
 import { AFF_BANNER_PAGE_OFFERS } from './page-offers'
-import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_SECOND_MIN_WORDS } from './rollout'
+import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_SECOND_MIN_WORDS, AFF_ROLLOUT_STAGE1 } from './rollout'
 import type { BannerCell, BannerOffer, BannerPlacement } from './types'
 
 const LOCALE_PREFIX = /^\/(?:de|fr|ja|zh|es|pt|ar|ko)(?=\/|$)/
@@ -51,7 +51,7 @@ export function bannerPlansFor(pathname: string): BannerPlan[] {
     return [{ group, cell: entry.cell, placement: placementFor(group, AFF_BANNER_PHASE), phase: AFF_BANNER_PHASE, offers: offers.slice(0, need), testGroup: 'pilot', bannerSlot: 'top', bannerCount: 1 }]
   }
   const r = AFF_BANNER_ROLLOUT[group]
-  if (!r) return []
+  if (!r || (AFF_ROLLOUT_STAGE1 && !AFF_ROLLOUT_STAGE1.includes(group))) return []
   const internal = r.offers[0]?.startsWith('internal:') ? r.offers[0].slice('internal:'.length) : undefined
   if (internal) {
     return [{ group, cell: 'A1', placement: 'AP1', phase: AFF_BANNER_PHASE, offers: [], testGroup: 'internal', bannerSlot: 'top', bannerCount: 1, internalCategory: internal }]

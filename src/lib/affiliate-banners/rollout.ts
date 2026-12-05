@@ -9,6 +9,28 @@ export interface RolloutEntry { offers: readonly RolloutOffer[]; more?: OfferId;
 
 export const AFF_ROLLOUT_SECOND_MIN_WORDS = 4000
 
+/** Stage switch (Hans 2026-12-05: first test on a limited number of pages, then everything). Stage 1 = these 18 pages (one per first offer, so every offer is tested). Set to null for the full rollout of all 68 pages; the entries above stay. */
+export const AFF_ROLLOUT_STAGE1: readonly string[] | null = [
+  '/balcony-solar/allpowers-balcony-solar',
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+  '/local-llms/best-ai-agent-framework',
+  '/local-llms/best-amd-gpus-local-llm',
+  '/local-llms/best-amd-mini-pc-local-llm-2026',
+  '/local-llms/best-laptops-local-llm',
+  '/local-llms/best-local-reasoning-model-deepseek-r1-2026',
+  '/local-llms/local-llm-cost-calculator-build-vs-rent-2026',
+  '/local-llms/local-llm-hardware-guide',
+  '/local-llms/soc2-iso27001-self-hosted-llm-compliance',
+  '/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026',
+  '/power-local-llm/best-affiliate-tools-ai-developers-2026',
+  '/power-local-llm/best-ai-courses-certifications-2026',
+  '/power-local-llm/best-monitors-ai-development-2026',
+  '/power-local-llm/best-nas-storage-local-ai-models-2026',
+  '/power-local-llm/best-web-hosting',
+  '/prompt-bites/best-local-llm-legal-medical-privacy',
+  '/smart-home/best-smart-thermostats-local-ai-2027',
+]
+
 export const AFF_BANNER_ROLLOUT: Readonly<Record<string, RolloutEntry>> = {
   '/balcony-solar/allpowers-balcony-solar': { offers: ['solar-kit'], words: 1902 },
   '/balcony-solar/best-balcony-solar-batteries-2026': { offers: ['solar-kit'], words: 13011 },
