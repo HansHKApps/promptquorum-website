@@ -110,39 +110,43 @@ export function AffiliateLink({
   const marker = AFFILIATE_LINK_MARKER[lang] ?? AFFILIATE_LINK_MARKER.en
 
   if (variant === 'card' && image) {
-    // Picture card: whole picture is the link; the pill is real HTML on the picture (bottom-left, mirrored in RTL via start-*).
-    // Edges are feathered into the page background (picture-design-rules Rule 1). Same rel / tracking as the button variant.
+    // Picture card: ONLY the picture (brand name is in the image) plus one text-free coin-stack icon. No label, price or tag on the card.
+    // Whole picture is the link; accessible name = brand name; same rel / tracking as the button variant.
+    // Edges are feathered into the page background (picture-design-rules Rule 1).
     return (
-      <span className="flex min-w-0 flex-col gap-1">
-        <a
-          href={resolvedUrl}
-          target="_blank"
-          rel={affiliateRelFor(resolvedUrl)}
-          onClick={handleClick}
-          data-placement={placement}
-          className="affiliate-link group relative block aspect-video w-full overflow-hidden rounded-2xl no-underline"
+      <a
+        href={resolvedUrl}
+        target="_blank"
+        rel={affiliateRelFor(resolvedUrl)}
+        onClick={handleClick}
+        data-placement={placement}
+        aria-label={resolvedName}
+        className="affiliate-link group relative block aspect-video w-full min-w-0 overflow-hidden rounded-2xl no-underline"
+      >
+        <img
+          src={image}
+          srcSet={`${image.replace('.webp', '-480.webp')} 480w, ${image} 960w, ${image.replace('.webp', '-1440.webp')} 1440w`}
+          sizes="(max-width: 639px) 92vw, 720px"
+          alt={resolvedName}
+          width={1920}
+          height={1088}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-contain"
+          style={CARD_FEATHER_STYLE}
+        />
+        <span
+          aria-hidden="true"
+          className="absolute bottom-[6%] start-[4%] inline-flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-lg ring-1 ring-white/30 group-hover:from-fuchsia-500 group-hover:to-violet-500 sm:h-9 sm:w-9"
         >
-          <img
-            src={image}
-            srcSet={`${image.replace('.webp', '-480.webp')} 480w, ${image} 960w, ${image.replace('.webp', '-1440.webp')} 1440w`}
-            sizes="(max-width: 639px) 92vw, 320px"
-            alt={resolvedName}
-            width={1920}
-            height={1088}
-            loading="lazy"
-            decoding="async"
-            className="h-full w-full object-contain"
-            style={CARD_FEATHER_STYLE}
-          />
-          <span className="absolute bottom-[6%] start-[4%] inline-flex max-w-[92%] items-center gap-1 rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 px-2.5 py-1 text-[10px] font-bold leading-tight text-white shadow-lg ring-1 ring-white/30 group-hover:from-fuchsia-500 group-hover:to-violet-500 sm:text-[9px] lg:text-[10px]">
-            <ShoppingBagIcon />
-            <span>{text}</span>
-          </span>
-        </a>
-        {showMarker && (
-          <span className="text-[10px] uppercase tracking-wide text-text-secondary">{marker}</span>
-        )}
-      </span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+            <ellipse cx="12" cy="6" rx="7" ry="3" />
+            <path d="M5 6v4c0 1.66 3.13 3 7 3s7-1.34 7-3V6" />
+            <path d="M5 10v4c0 1.66 3.13 3 7 3s7-1.34 7-3v-4" />
+            <path d="M5 14v4c0 1.66 3.13 3 7 3s7-1.34 7-3v-4" />
+          </svg>
+        </span>
+      </a>
     )
   }
 
