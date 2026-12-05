@@ -298,6 +298,15 @@ Whenever you work on the App Directory — a tile, a FeatureAppPost review, a ca
 
 Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySource` (URL) on its `ToolRecord` **only when the HQ country is clear from a primary source** — it renders as a small flag with the tooltip "Company HQ: <country>" (`HqFlag.tsx`). **Always read the app's privacy policy AND its impressum/imprint (also terms, about and contact pages) for a country (owner rule 2026-11-15): if any country is mentioned there — a company address or registered office, the governing law, or the national authorities/dispute bodies the policy refers users to — use that country, and put that page's URL in `hqCountrySource`.** Only when none of these pages names a country (or they name conflicting countries), **ask the owner which country to use** (or "no flag"); never guess from the TLD, a name or an aggregator, and in an unattended run leave it unset and say so in the report. Existing tiles are backfilled later, not now. Flag files live in `public/flags` (`npm run add-flag -- <code>`); `npm run validate-local-ai-apps` enforces it. Full step: `docs/NEW_APP_INTAKE.md` step 1.
 
+## Task control protocol (owner rule 2026-12-05, HARD)
+
+Hans's tasks are done exactly as asked, nothing more, nothing else. Every task follows these steps:
+1. **Intake checklist.** Before any work, copy the task into numbered items, each in the owner's own words (quote them), including numbers, page counts, languages and "only/not" limits. Add a line "NOT asked: ..." for tempting extras (wider rollout, extra pages, extra deploys, new pictures/credits, rule changes). Show this list in the first message.
+2. **Scope guard.** Anything not on the list needs an explicit OK first. Spending credits, deploying, merging and widening a rollout are never implied. If a request is ambiguous, ask or take the narrowest reading.
+3. **Close-out check.** Before saying "done", go through the list item by item and give evidence per item (URL, test output, measured value). Report each item as DONE / NOT DONE / CHANGED. Anything not done is said plainly at the top, never buried.
+4. **Same task, same scope.** A new message that adds a detail extends the current list; it does not replace it. Re-read the original request before reporting.
+5. **Count check.** For rollouts state the number: pages x 9 languages, and compare with the number asked for.
+
 ## Affiliate banner click-outs refer to the page (owner rule 2026-12-05, HARD)
 
 Every banner click-out must lead to what the page is about (the page's own pick, e.g. "Strix Halo 128GB mini PC" on the Strix Halo page), never to a generic offer search. Each active banner page has its own search term in `src/lib/affiliate-routing/page-queries.ts` (key = English path); `/go` passes it to the shop's `{q}` search link, pages without an entry fall back to the offer default and are NOT allowed to go live: `npm run test:affiliate-routing` fails when an active page has no term. New banner page = add its term in the same run. Terms are plain product names, no claims.
