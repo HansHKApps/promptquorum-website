@@ -177,7 +177,7 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
       data-aff-cell={plan.cell}
       data-aff-placement={plan.placement}
       aria-label={ui.label}
-      className="relative mx-auto my-10 max-w-3xl"
+      className="relative mx-auto my-4 min-h-[100px] max-w-[728px] sm:min-h-[110px]"
     >
       <a
         href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
@@ -185,15 +185,15 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
         rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
         onClick={() => onClick(offer, link, 1, routed ? routeProps(routing, offer.id) : undefined)}
         aria-label={`${copy.headline}: ${label}`}
-        className={`group relative block overflow-hidden rounded-3xl bg-[#0b0618] shadow-2xl ring-1 ring-fuchsia-400/50 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-white ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}
+        className={`group relative block overflow-hidden rounded-xl bg-[#0b0618] shadow-lg ring-1 ring-fuchsia-400/50 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-white ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 768px) 100vw, 768px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03] sm:aspect-[16/9]" />
-        <span className="absolute inset-x-0 bottom-0 flex items-end justify-end bg-gradient-to-t from-black/75 via-black/30 to-transparent p-4 pt-16 sm:p-6">
-          <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-xl ring-2 ring-white/60 transition-transform group-hover:scale-110 sm:h-16 sm:w-16">
+        <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 768px) 100vw, 768px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="aspect-[16/5] w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03] sm:aspect-[728/110]" />
+        <span className="absolute inset-x-0 bottom-0 flex items-end justify-end p-2 sm:p-3">
+          <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-xl ring-2 ring-white/60 transition-transform group-hover:scale-110 sm:h-11 sm:w-11">
             <span className="sr-only">{label}</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-7 w-7 sm:h-8 sm:w-8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="20" r="1.4" /><circle cx="17" cy="20" r="1.4" /><path d="M2 3h2.5l2.2 11h10.6L19.5 7H5.4" /></svg>
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="-ms-1 -mt-5 h-4 w-4" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 sm:h-6 sm:w-6" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="20" r="1.4" /><circle cx="17" cy="20" r="1.4" /><path d="M2 3h2.5l2.2 11h10.6L19.5 7H5.4" /></svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="-ms-1 -mt-3 h-3 w-3" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
           </span>
         </span>
       </a>
