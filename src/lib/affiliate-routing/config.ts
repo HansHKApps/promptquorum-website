@@ -13,11 +13,11 @@ export const AFF_ROUTING_BANNER_ENABLED = false
 
 /**
  * Date switch (order 2026-12-05): first FULL Berlin day (YYYY-MM-DD) on which banners route through /go. null = no date set = off.
- * Prepared, NOT set: Hans picks the date. Before it banners keep fixed shops; from it the primary button goes through /go.
+ * Set by Hans 2026-12-05: routing starts today. Before it banners keep fixed shops; from it the primary button goes through /go.
  * Every banner event carries `routing_on` (true/false) so Heisenberg OS 13.4 reads before and after as separate periods.
  * AFF_ROUTING_BANNER_ENABLED = true still forces it on everywhere (test only).
  */
-export const AFF_ROUTING_BANNER_START: string | null = null
+export const AFF_ROUTING_BANNER_START: string | null = '2026-12-05'
 
 export function bannerRoutingOn(now: Date = new Date()): boolean {
   if (AFF_ROUTING_BANNER_ENABLED) return true
