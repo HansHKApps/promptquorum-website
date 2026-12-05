@@ -24,6 +24,7 @@ export function ToolAffiliateLink({ tool, lang, label }: ToolAffiliateLinkProps)
   return (
     <a
       href={affiliate.url}
+      data-check-price=""
       target="_blank"
       rel="sponsored nofollow noopener noreferrer"
       onClick={(e) =>

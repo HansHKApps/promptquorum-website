@@ -9,7 +9,7 @@ const src = fs.readFileSync(path.join(process.cwd(), 'src/lib/outbound-utm.ts'),
 const js = ts.transpileModule(src, { compilerOptions: { module: 1, target: 99 } }).outputText
 const m = { exports: {} }
 new Function('module', 'exports', js)(m, m.exports)
-const { withUtm, shouldTagUrl, campaignForPath } = m.exports
+const { withUtm, shouldTagUrl, campaignForPath, contentForPath, placementForGoSource } = m.exports
 let fail = 0
 const eq = (got, want, name) => { if (got !== want) { fail++; console.error(`FAIL ${name}\n  got  ${got}\n  want ${want}`) } else console.log(`PASS ${name}`) }
 const T = 'utm_source=promptquorum.com&utm_medium=referral&utm_campaign=directory'
@@ -38,6 +38,13 @@ eq(campaignForPath('/de/power-local-llm/immich-review'), 'app-review', 'path rev
 eq(campaignForPath('/local-llms/best-local-llm-apps-compared'), 'comparison', 'path comparison')
 eq(campaignForPath('/'), 'home', 'path home')
 eq(campaignForPath('/local-llms/what-is-quantization'), 'article', 'path article')
+
+eq(contentForPath('/de/local-llms/best-gpu-for-llm-inference-under-500-2026'), 'local-llms-best-gpu-for-llm-inference-under-500-2026_de', 'content de')
+eq(contentForPath('/'), 'home_en', 'content home')
+eq(placementForGoSource('banner'), 'banner', 'go banner')
+eq(placementForGoSource('picture'), 'askhans-picture', 'go picture')
+eq(placementForGoSource('link_card'), 'other', 'go link_card')
+eq(withUtm('https://www.amazon.com/s?k=a&d=b', { campaign: 'banner', content: 'p_en' }), 'https://www.amazon.com/s?k=a&d=b&utm_source=promptquorum.com&utm_medium=referral&utm_campaign=banner&utm_content=p_en', 'content appended, k/d kept')
 
 // Wiring: the tagger must stay mounted in the root layout.
 const layout = fs.readFileSync(path.join(process.cwd(), 'src/app/layout.tsx'), 'utf8')
