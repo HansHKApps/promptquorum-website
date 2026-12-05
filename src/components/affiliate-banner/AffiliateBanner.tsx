@@ -149,7 +149,7 @@ export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: Ba
   return (
     <>
       {plan.internalCategory ? <InternalBanner plan={plan} locale={locale} /> : <ShopBanner plan={plan} locale={locale} />}
-      {plan.bannerSlot === 'top' && <Rail plan={plan} locale={locale} />}
+      {AFF_RAIL_ON && plan.bannerSlot === 'top' && <Rail plan={plan} locale={locale} />}
     </>
   )
 }
@@ -231,7 +231,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
       data-aff-placement={plan.placement}
       aria-label={ui.label}
       style={{ ['--aff-h' as string]: `${hMobile}px`, ['--aff-h-sm' as string]: `${hDesktop}px` }}
-      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-4 text-white shadow-2xl ring-2 ring-hub-indigo-edge motion-reduce:ring-white/80 sm:min-h-[var(--aff-h-sm)] sm:p-8 ${plan.bannerSlot === 'top' ? 'min-[1360px]:hidden' : ''}`}
+      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-4 text-white shadow-2xl ring-2 ring-hub-indigo-edge motion-reduce:ring-white/80 sm:min-h-[var(--aff-h-sm)] sm:p-8${AFF_RAIL_ON && plan.bannerSlot === 'top' ? ' min-[1360px]:hidden' : ''}`}
     >
       {/* One-shot effects (transform/opacity only). Hidden from assistive tech, never block clicks. */}
       <span aria-hidden="true" className={`pointer-events-none absolute inset-0 rounded-2xl opacity-0 ring-2 ring-white/80 ${played ? 'motion-safe:animate-aff-glow' : ''}`} />
@@ -288,7 +288,7 @@ function InternalBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLoca
   return (
     <aside ref={ref} dir={locale === 'ar' ? 'rtl' : undefined} lang={locale === 'pt' ? 'pt-BR' : locale} data-aff-banner={plan.group} data-aff-cell="A1" data-aff-placement={plan.placement} data-aff-test-group="internal"
       aria-label={ui.label} style={{ ['--aff-h' as string]: '300px', ['--aff-h-sm' as string]: '240px' }}
-      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-5 text-white shadow-2xl sm:min-h-[var(--aff-h-sm)] sm:p-8 ${plan.bannerSlot === 'top' ? 'min-[1360px]:hidden' : ''}`}>
+      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-5 text-white shadow-2xl sm:min-h-[var(--aff-h-sm)] sm:p-8${AFF_RAIL_ON && plan.bannerSlot === 'top' ? ' min-[1360px]:hidden' : ''}`}>
       <p className="text-2xl font-black leading-tight tracking-tight sm:text-4xl">{row?.labels[locale] ?? row?.labels.en ?? ''}</p>
       <p className="text-base leading-relaxed text-white sm:text-lg">{ui.reason}</p>
       <div>
@@ -307,6 +307,8 @@ function InternalBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLoca
 }
 
 /** Side rail (order 2026-12-05, section 7): from 1,360 px viewport width the top banner moves from the text into a 256 px column beside the article. */
+/** Hans 2026-12-05: top banner on every page at every width; the side rail is off (set true to bring it back). */
+const AFF_RAIL_ON = false
 const RAIL_STYLE = { insetInlineStart: 'calc(50% + 25rem)' } as const
 
 function useBannerView(ref: React.RefObject<HTMLElement | null>, ctx: AffBannerContext) {
