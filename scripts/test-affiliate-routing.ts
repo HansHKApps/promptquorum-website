@@ -92,10 +92,13 @@ for (const [o, c, l] of [['mini-pc', 'AT', 'de'], ['mini-pc', 'CH', 'fr'], ['gpu
   const x = R(o, c, l); console.log(`${o} | ${c ?? 'unknown'} | ${l} | ${x.step} | ${x.destination}`)
 }
 console.log(`\n${total - failed}/${total} passed`)
-// 12. General rule (owner 2026-12-05): every click-out refers to what the page is about. Every ACTIVE rollout page (stage 1 list, or all pages when it is null) needs its own search term.
-const active = (AFF_ROLLOUT_STAGE1 ?? Object.keys(AFF_BANNER_ROLLOUT)).filter((g) => !AFF_BANNER_ROLLOUT[g]?.offers[0]?.startsWith('internal:'))
-const missingQ = active.filter((g) => !PAGE_QUERIES[g])
-check(`every active banner page has its own search term (missing: ${missingQ.join(', ') || 'none'})`, missingQ.length === 0)
+// 12. General rule (owner 2026-12-05): every click-out refers to what the page is about. Every page (rollout, active per stage, and all pilot pages) whose first offer goes to a shop SEARCH link needs its own search term.
+import { AFF_BANNER_PAGE_OFFERS } from '../src/lib/affiliate-banners/page-offers'
+const searchOffers = new Set(ROUTING_DATA.matrix.filter((r) => r.tpl.includes('{q}')).map((r) => r.offer))
+const activeRollout = (AFF_ROLLOUT_STAGE1 ?? Object.keys(AFF_BANNER_ROLLOUT)).filter((g) => AFF_BANNER_ROLLOUT[g])
+const firstOffer = (g: string): string => AFF_BANNER_ROLLOUT[g]?.offers[0] ?? AFF_BANNER_PAGE_OFFERS[g]?.[0] ?? ''
+const missingQ = [...new Set([...activeRollout, ...Object.keys(AFF_BANNER_PAGE_OFFERS)])].filter((g) => searchOffers.has(firstOffer(g)) && !PAGE_QUERIES[g])
+check(`every banner page with a shop-search offer has its own search term (missing: ${missingQ.join(', ') || 'none'})`, missingQ.length === 0)
 check('locale prefix is ignored for the page term', pageQueryFor('/de/local-llms/multi-gpu-local-llms') === 'RTX 4090 24GB')
 const dq = decideRoute({ offer: 'mini-pc', country: 'DE', lang: 'de', src: 'banner', internal: null, query: 'Strix Halo 128GB mini PC' })
 check('page term replaces the offer default in the shop search link', dq.kind === 'external' && decodeURIComponent(dq.target).includes('Strix Halo 128GB mini PC'), dq.target)

@@ -275,7 +275,8 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
 
   const first = plan.offers[0]
   const firstImg = first ? BANNER_IMAGES[first.id as OfferId] : undefined
-  if (!compare && plan.offers.length === 1 && firstImg && !firstImg.author) {
+  // Strip for every shop banner (owner 2026-12-05): two-offer cells show the first offer's strip only.
+  if (firstImg && !firstImg.author) {
     return <PureBanner plan={plan} offer={first} locale={locale} innerRef={ref} played={played} onClick={onClick} />
   }
   const key = `${compare ? 'compare' : 'single'}${count}` as keyof typeof AFF_RESERVED_HEIGHT
