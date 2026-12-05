@@ -1,7 +1,10 @@
 'use client'
 
 import { affiliateRelFor, trackAffiliateClick } from '@/lib/tracking/affiliate'
+import { useContext } from 'react'
 import { localizeProviderUrl } from '@/lib/provider-locale-urls'
+import { pictureButtonFor } from '@/lib/picture-buttons'
+import { PictureButtonsContext } from '@/components/PictureButtonsContext'
 import {
   AFFILIATE_LINK_MARKER,
   getAffiliateProduct,
@@ -60,6 +63,16 @@ const CARD_FEATHER_STYLE = {
   maskComposite: 'intersect',
 } as React.CSSProperties
 
+/** Light feather for the small picture buttons: the big letters must never fade, only the outermost edge. */
+const BUTTON_FEATHER =
+  'linear-gradient(to right, transparent 0, #000 3%, #000 97%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%)'
+const BUTTON_FEATHER_STYLE = {
+  WebkitMaskImage: BUTTON_FEATHER,
+  maskImage: BUTTON_FEATHER,
+  WebkitMaskComposite: 'source-in',
+  maskComposite: 'intersect',
+} as React.CSSProperties
+
 /**
  * Outbound product link for affiliate buying-guide articles.
  *
@@ -85,8 +98,9 @@ export function AffiliateLink({
   // Resolve from the central catalog when a productKey is supplied; explicit
   // props always win if both are passed.
   const product = productKey ? getAffiliateProduct(productKey) : undefined
+  const pictureOn = useContext(PictureButtonsContext)
   // Local-language page of the provider when one exists (owner rule: local versions always).
-  const resolvedUrl = localizeProviderUrl(url ?? product?.url ?? '', lang) || undefined
+  const resolvedUrl = localizeProviderUrl(url ?? product?.url ?? '', lang, pictureOn) || undefined
   const resolvedName = productName ?? product?.label
   const resolvedCategory = productCategory ?? product?.category
   const resolvedPrice = priceRange ?? product?.priceRange
@@ -150,6 +164,40 @@ export function AffiliateLink({
         </span>
       </a>
     )
+  }
+
+  if (variant === 'button' && pictureOn) {
+    // Small InVideo picture button (320x50): picture only, own line, no label / price / tagline. Whole picture is the link.
+    const pb = pictureButtonFor(resolvedName)
+    if (pb) {
+      return (
+        <span className="flex w-full">
+          <a
+            href={resolvedUrl}
+            target="_blank"
+            rel={affiliateRelFor(resolvedUrl)}
+            onClick={handleClick}
+            data-placement={placement}
+            aria-label={pb.alt}
+            className="affiliate-link affiliate-picture-button block w-full max-w-[320px] overflow-hidden rounded-lg no-underline"
+            style={{ aspectRatio: '32 / 5' }}
+          >
+            <img
+              src={pb.src1x}
+              srcSet={`${pb.src1x} 320w, ${pb.src2x} 640w`}
+              sizes="320px"
+              alt={pb.alt}
+              width={640}
+              height={100}
+              loading="lazy"
+              decoding="async"
+              className="block h-full w-full object-cover"
+              style={BUTTON_FEATHER_STYLE}
+            />
+          </a>
+        </span>
+      )
+    }
   }
 
   if (variant === 'button') {
