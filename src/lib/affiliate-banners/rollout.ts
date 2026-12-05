@@ -29,6 +29,15 @@ export const AFF_ROLLOUT_STAGE1: readonly string[] | null = [
   '/power-local-llm/best-web-hosting',
   '/prompt-bites/best-local-llm-legal-medical-privacy',
   '/smart-home/best-smart-thermostats-local-ai-2027',
+  '/local-llms/best-budget-gpus-local-llm',
+  '/local-llms/best-mini-pcs-local-llm',
+  '/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark',
+  '/local-llms/multi-gpu-local-llms',
+  '/power-local-llm/animatediff-video-generation-guide',
+  '/power-local-llm/best-laptop-for-local-llm',
+  '/power-local-llm/best-workstation-build-local-ai-2026',
+  '/power-local-llm/clore-ai-review',
+  '/power-local-llm/local-ai-workstation-build-guide',
 ]
 
 export const AFF_BANNER_ROLLOUT: Readonly<Record<string, RolloutEntry>> = {

@@ -273,7 +273,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
 
   const first = plan.offers[0]
   const firstImg = first ? BANNER_IMAGES[first.id as OfferId] : undefined
-  if (!compare && count === 1 && plan.offers.length === 1 && firstImg && !firstImg.author) {
+  if (!compare && plan.offers.length === 1 && firstImg && !firstImg.author) {
     return <PureBanner plan={plan} offer={first} locale={locale} innerRef={ref} played={played} onClick={onClick} />
   }
   const key = `${compare ? 'compare' : 'single'}${count}` as keyof typeof AFF_RESERVED_HEIGHT
