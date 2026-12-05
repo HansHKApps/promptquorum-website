@@ -904,6 +904,14 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Reusable CC BY symbol SVGs are downloadable assets, not pages (no <h1> possible;
+        // Bing flagged them as "H1 missing" 2026-12-05).
+        source: '/state-of-local-ai/:issue/symbols/:file',
+        headers: [
+          { key: 'X-Robots-Tag', value: 'noindex' },
+        ],
+      },
+      {
         source: '/_next/static/:path*',
         headers: [
           { key: 'X-Robots-Tag', value: 'noindex' },
