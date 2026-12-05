@@ -16,6 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Readers researching ALLPOWERS as a company, distinct from buying-comparison intent',
     intro: 'ALLPOWERS is a Hong Kong-incorporated portable-power brand whose own founding year is disputed — sources cite either 2008 or 2010, and neither has been confirmed on the company\'s own site. Its flagship R4000 power station is charged by solar panels but is not a grid-tied product, so it carries none of the VDE-AR-N 4105 or UL 3700 certifications that dedicated balcony solar brands state for their hardware. Third-party databases link ALLPOWERS to Guangzhou-based Aoneng Group, a connection not independently verified in this research.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     leadAnswerBlock: '**ALLPOWERS is a portable-power and solar-charging brand incorporated in Hong Kong as HK ALLPOWERS TECH LIMITED, with reported manufacturing roots in Guangzhou, China, as Allpowers Industrial International Limited — sources disagree on the exact founding year, citing either 2008 or 2010, and neither has been confirmed on ALLPOWERS\' own site in this research.** Its flagship home-backup power station, the R4000 (3,456Wh capacity, 3,600W continuous AC output, 6,000W peak, 2,000W max solar input, $1,899.00), is a portable battery unit charged by solar panels rather than a grid-tied microinverter, so it does not carry the VDE-AR-N 4105 or UL 3700 grid-connection certifications that some balcony-specific competitors state for their hardware.',
     sections: {
       tldr: {

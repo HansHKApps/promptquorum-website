@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers choosing a local model-serving framework for production or high-throughput workloads',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['ollama-vs-vllm-vs-tgi', 'best-local-llm-benchmarking-tool'],
     is_living_page: false,
     leadAnswerBlock: '<strong>vLLM is the safer default for most local serving setups — broader model support and a larger community — while SGLang tends to pull ahead on structured-output-heavy and multi-turn workloads thanks to its RadixAttention prefix caching.</strong> Both are open-source, GPU-based serving engines built for throughput, not single-user chat — neither is the right pick if you just want to run one model on a desktop for personal use.',

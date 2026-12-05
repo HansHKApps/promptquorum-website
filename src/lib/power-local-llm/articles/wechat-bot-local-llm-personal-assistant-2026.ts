@@ -16,6 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'Build a WeChat personal assistant with a local LLM in 2026: WeChatFerry + Ollama on Windows, real current hardware prices, and which Qwen3 model to run. No cloud API.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     leadAnswerBlock: '**Yes — you can build a WeChat personal assistant that runs entirely on your own Windows PC, using WeChatFerry to hook into the WeChat client, Ollama to run the model, and Qwen3 for Chinese-language responses, without sending message content to a cloud LLM API.** The architecture is simple; the real decision is hardware — an inexpensive N150 mini PC (from €159.99 / $140–200) is enough for a light 3B-model assistant, while a Ryzen-class box like the Minisforum UM890 Pro (from $439 barebones / ~$649 with 32 GB) is the better fit if this becomes an always-on local AI server, not just a WeChat bot.',
     quickAnswerTop: {
       en: {

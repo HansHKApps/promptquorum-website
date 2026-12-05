@@ -38,6 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Hosting prices rise at renewal. Here is the one provider whose price we read from its own storefront on 2026-11-03, with both the intro and the renewal number.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     audience:
       'Buyers evaluating shared or budget web hosting for a small site or blog, who want the real renewal price alongside the advertised intro price before committing to a long prepay term.',
     readTime: '6 min read',

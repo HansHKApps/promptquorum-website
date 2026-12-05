@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers already running local LLMs who are deciding whether to self-host code review too',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-09-01',
     dateModified: '2026-09-01',
     readTime: '13 min read',

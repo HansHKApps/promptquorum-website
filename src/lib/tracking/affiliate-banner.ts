@@ -1,5 +1,6 @@
 // Umami events for affiliate banners: aff_banner_view, aff_banner_click. Cookieless, anonymous, no free text.
 // Banners do NOT fire `affiliate_click` (kept for in-text links so cannibalization stays measurable).
+import { bannerRoutingOn } from '@/lib/affiliate-routing/config'
 import { comboOf } from '@/lib/affiliate-routing/client'
 import { affiliateDestinationDomain, isMonetisedUrl } from '@/lib/tracking/affiliate'
 import { clusterFromPath, deviceKind, localeFromPath } from '@/lib/tracking/promo'
@@ -15,6 +16,12 @@ export interface AffBannerContext {
   placement: BannerPlacement
   phase: number
   category: BannerCategory
+  /** pilot | rollout | internal (order 2026-12-05). */
+  testGroup?: string
+  /** top | second */
+  bannerSlot?: string
+  /** banners on this page (1 or 2) */
+  bannerCount?: number
 }
 
 export interface AffBannerClick {
@@ -39,6 +46,10 @@ export function affBannerProps(ctx: AffBannerContext): Record<string, string | n
     placement: ctx.placement,
     phase: ctx.phase,
     category: ctx.category,
+    test_group: ctx.testGroup ?? 'pilot',
+    banner_slot: ctx.bannerSlot ?? 'top',
+    banner_count: ctx.bannerCount ?? 1,
+    routing_on: bannerRoutingOn(),
     locale: localeFromPath(page),
     cluster: clusterFromPath(page),
     page,

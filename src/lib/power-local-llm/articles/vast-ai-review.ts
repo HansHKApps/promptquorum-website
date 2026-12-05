@@ -15,6 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/vast-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Vast.ai Review (2026): Marketplace Prices vs Reliability',
     seoTitle: 'Vast.ai Review 2026: Marketplace Prices vs Reliability',
     intro:

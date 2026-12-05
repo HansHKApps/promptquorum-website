@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Developers choosing between RunPod and Vast.ai for GPU rentals',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['cloud-gpu-cost-per-hour', 'cheapest-way-to-run-70b-model-locally'],
     is_living_page: false,

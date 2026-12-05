@@ -59,6 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac mini M6',
     ],
     affiliateDisclosure: true,
+    affiliatePage: true,
     ctaText: 'Dispatch across Qwen3, DeepSeek, and Llama from one interface →',
     ctaButton: 'Try PromptQuorum Free',
     leadAnswerBlock: '**The new flagship pick is Qwen 3.6 27B — a dense model with a 256K context window (its Hugging Face model card lists Apache 2.0; check the card for the current licence) that runs in ~17 GB of VRAM at Q4_K_M via `ollama run qwen3.6:27b`.** For a lighter setup, Qwen3 8B (previous generation, still widely deployed) installs with `ollama pull qwen3:8b` — about 5.5 GB of VRAM. For coding tasks use Qwen2.5-Coder; for Chinese/Japanese document OCR use Qwen2.5-VL (`ollama pull qwen2.5vl:7b`) or the newer Qwen3-VL (`qwen3-vl:8b`). Already know your VRAM budget? Jump straight to [which GPU or Mac to buy for each Qwen tier](#affiliate-picks).',

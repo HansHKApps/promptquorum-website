@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-en.webp',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
     leadAnswerBlock: '**Cline (VS Code + JetBrains) is the best free IDE for local LLMs in 2026: it connects natively to Ollama and LM Studio (plus any OpenAI-compatible API), supports agentic file editing, terminal commands, and MCP tools, and runs entirely on your own hardware. Note: Continue.dev (previously ranked #1) was acquired by Cursor in June 2026 — v2.0.0-vscode is its final release and the repo is now read-only.**',

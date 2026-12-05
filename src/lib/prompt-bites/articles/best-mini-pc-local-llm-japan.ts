@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Japan-based users buying a mini PC for local LLM inference',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/prompt-bites/best-mini-pc-for-local-llm',
     siblingBites: ['best-ollama-models-cpu-only', 'mac-mini-m4-local-llm'],
     is_living_page: false,

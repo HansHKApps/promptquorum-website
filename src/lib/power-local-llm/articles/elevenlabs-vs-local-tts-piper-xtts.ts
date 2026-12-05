@@ -70,6 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Related Reading', anchor: 'related-reading' }
     ],
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       {
         url: 'https://elevenlabs.io/pricing',

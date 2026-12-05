@@ -33,6 +33,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '9 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Visit Agnai official site →', url: 'https://agnai.chat', productName: 'Agnai', productCategory: 'software' },
     ],

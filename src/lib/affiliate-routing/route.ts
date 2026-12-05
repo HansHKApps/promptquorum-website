@@ -23,13 +23,13 @@ export interface RouteDecision {
 /**
  * The one decision shared by /go (redirect) and /api/go-meta (event properties), so the label, the event and the redirect never disagree.
  * Ask Hans (picture, link_card): an untagged external destination resolves to the internal page unless routing_live_untagged_external is on.
- * Banners keep untagged external destinations (as today).
+ * Banners (order 2026-12-05): the same rule. Banners only go through /go once the banner routing switch is on (config.ts).
  */
 export function decideRoute(opts: { offer: string; country: string | null; lang: string; src: ClickSource; internal: string | null; allowUntagged?: boolean }): RouteDecision {
   const resolved = resolveDestination(opts.offer, opts.country, opts.lang)
   const allow = opts.allowUntagged ?? routing_live_untagged_external
-  const askHans = opts.src !== 'banner'
-  if (askHans && !resolved.hasTag && !allow) {
+  // Owner order 2026-12-05 (section 1): banners follow the Ask Hans rule too. Only a tagged shop opens; otherwise the internal category page.
+  if (!resolved.hasTag && !allow) {
     return { kind: 'internal', target: safeInternalPath(opts.internal) ?? '/', resolved, reason: 'ask_hans_untagged_internal' }
   }
   return { kind: 'external', target: resolved.destination, resolved, reason: 'live' }

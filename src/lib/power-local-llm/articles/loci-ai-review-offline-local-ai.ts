@@ -27,6 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '8 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Visit Loci AI official site →', url: 'https://askloci.ai', productName: 'Loci', productCategory: 'software' },
     ],

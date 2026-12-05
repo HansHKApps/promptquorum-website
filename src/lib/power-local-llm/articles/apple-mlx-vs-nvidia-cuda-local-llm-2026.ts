@@ -8,6 +8,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Overview & Reference',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-24',
     dateModified: '2026-11-27',
     educationalLevel: 'Intermediate',

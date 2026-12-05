@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Legal and healthcare professionals evaluating a local LLM setup for sensitive documents',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-nas-storage-local-ai-models-2026',
     siblingBites: ['can-local-llm-help-gdpr', 'is-qwen-gdpr-compliant', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,

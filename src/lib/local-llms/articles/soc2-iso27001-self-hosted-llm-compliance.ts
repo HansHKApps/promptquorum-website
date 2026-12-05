@@ -40,6 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { type: 'plain-terms', content: 'An auditor does not check whether Ollama or vLLM is "certified" — they check whether your organization can prove who accessed the model, what changed and when, how data is protected, and what happens if something goes wrong. This guide is not legal or compliance advice; work with your auditor to confirm scope.' },
     ],
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       {
         url: 'https://www.vanta.com',

@@ -10,6 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Buyer's Guides",
     heroImage: '/images/best-smart-locks-local-control-2027-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     // Re-verified 2026-08-25 against official/retailer sources: us.aqara.com (Smart Lock U200,
     // $169.99, down from the $269.99 this page previously cited — a real price drop, not a
     // typo), Aqara EU site + wifi-stock.com (U200 Lite, a separate budget model, £127.99 —

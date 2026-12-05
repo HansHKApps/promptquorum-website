@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers of a 32GB unified memory Mac (Mac mini or MacBook Pro) choosing a model size',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,

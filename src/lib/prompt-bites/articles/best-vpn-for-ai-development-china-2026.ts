@@ -27,6 +27,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'AI developers and researchers in mainland China who need to access HuggingFace, GitHub, PyPI, Docker Hub, and other AI development tools blocked by the GFW.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: ['best-vpn-downloading-ai-models', 'is-qwen-gdpr-compliant'],
     is_living_page: true,

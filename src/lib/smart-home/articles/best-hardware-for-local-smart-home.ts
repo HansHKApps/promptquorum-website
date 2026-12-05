@@ -10,6 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Local-First Smart Home',
     heroImage: '/images/best-hardware-for-local-smart-home-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Hardware for a Local Smart Home + Local AI (2026)',
     seoTitle: 'Best Local Smart Home + AI Hardware (2026)',
     intro:

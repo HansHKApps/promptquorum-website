@@ -4,19 +4,26 @@ import type { RoutingData } from './types'
 
 export const ROUTING_DATA: RoutingData = {
  "offers": [
+  "affiliate-tools",
+  "ai-courses",
   "cloud-gpu",
+  "dev-ai-tools",
+  "enterprise-software",
   "gpu-24gb",
   "gpu-budget",
   "laptop",
   "mac",
+  "memory-storage",
   "mini-pc",
   "monitor",
   "nas",
   "sbc",
   "smart-hub",
+  "smart-thermostat",
   "software",
   "solar-kit",
-  "vpn"
+  "vpn",
+  "web-hosting"
  ],
  "query": {
   "gpu-budget": "RTX 3060 12GB",
@@ -31,7 +38,14 @@ export const ROUTING_DATA: RoutingData = {
   "smart-hub": "Zigbee USB dongle Home Assistant",
   "monitor": "27 inch 4K monitor",
   "sbc": "Raspberry Pi 5 8GB",
-  "software": ""
+  "software": "",
+  "dev-ai-tools": "",
+  "enterprise-software": "",
+  "web-hosting": "",
+  "ai-courses": "",
+  "affiliate-tools": "",
+  "smart-thermostat": "smart thermostat",
+  "memory-storage": "NVMe SSD 2TB"
  },
  "matrix": [
   {
@@ -1588,12 +1602,48 @@ export const ROUTING_DATA: RoutingData = {
  ],
  global: [
   {
+   "offer": "affiliate-tools",
+   "merchant": "impact.com",
+   "tpl": "https://impact.com/",
+   "provider": "",
+   "status": "draft",
+   "match": 2,
+   "tag": null
+  },
+  {
+   "offer": "ai-courses",
+   "merchant": "Coursera",
+   "tpl": "https://www.coursera.org/",
+   "provider": "Coursera",
+   "status": "draft",
+   "match": 2,
+   "tag": null
+  },
+  {
    "offer": "cloud-gpu",
    "merchant": "Clore.ai",
    "tpl": "https://clore.ai/",
    "provider": "Clore.ai Referral Program",
    "status": "draft",
    "match": 3,
+   "tag": null
+  },
+  {
+   "offer": "dev-ai-tools",
+   "merchant": "Pinecone",
+   "tpl": "https://www.pinecone.io/",
+   "provider": "Pinecone",
+   "status": "draft",
+   "match": 2,
+   "tag": null
+  },
+  {
+   "offer": "enterprise-software",
+   "merchant": "HubSpot",
+   "tpl": "https://www.hubspot.com/",
+   "provider": "HubSpot Affiliate Program",
+   "status": "draft",
+   "match": 2,
    "tag": null
   },
   {
@@ -1628,6 +1678,15 @@ export const ROUTING_DATA: RoutingData = {
    "merchant": "Amazon.com",
    "tpl": "https://www.amazon.com/s?k={q}&tag={tag}",
    "provider": "Amazon Associates",
+   "status": "draft",
+   "match": 1,
+   "tag": null
+  },
+  {
+   "offer": "memory-storage",
+   "merchant": "Newegg",
+   "tpl": "https://www.newegg.com/p/pl?d={q}",
+   "provider": "Newegg",
    "status": "draft",
    "match": 1,
    "tag": null
@@ -1678,6 +1737,15 @@ export const ROUTING_DATA: RoutingData = {
    "tag": null
   },
   {
+   "offer": "smart-thermostat",
+   "merchant": "ecobee",
+   "tpl": "https://www.ecobee.com/",
+   "provider": "",
+   "status": "draft",
+   "match": 2,
+   "tag": null
+  },
+  {
    "offer": "software",
    "merchant": "Ollama",
    "tpl": "https://ollama.com/",
@@ -1702,6 +1770,15 @@ export const ROUTING_DATA: RoutingData = {
    "provider": "ProtonVPN",
    "status": "draft",
    "match": 3,
+   "tag": null
+  },
+  {
+   "offer": "web-hosting",
+   "merchant": "Hostinger",
+   "tpl": "https://www.hostinger.com/",
+   "provider": "Hostinger",
+   "status": "draft",
+   "match": 2,
    "tag": null
   }
  ],

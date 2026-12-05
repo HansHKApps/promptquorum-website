@@ -40,6 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Enterprise LLM serving is not a laptop problem. vLLM and NVIDIA NIM compared on multi-GPU, Kubernetes and licensing -- TGI is in maintenance mode and Ollama is designed around single-user use.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: ['Llama 4 Scout', 'Mistral Large', 'Qwen3.6'],
     current_hardware_mentioned: ['NVIDIA H100 80GB', 'NVIDIA A100 80GB', 'NVIDIA L40S'],
     audience:

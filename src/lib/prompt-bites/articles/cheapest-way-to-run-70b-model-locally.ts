@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: '70B Q4 cost vs speed: two used Tesla P40 cards about $570 (slow), a 64 GB mini PC $2,199.99, two used RTX 3090 cards $3,000–3,450 (faster).',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',

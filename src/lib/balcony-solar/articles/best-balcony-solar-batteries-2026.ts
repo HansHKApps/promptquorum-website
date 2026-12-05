@@ -12,6 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-batteries-2026-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Balcony Solar Batteries (2026): Store Your Surplus Power',
     seoTitle: 'Best Balcony Solar Batteries 2026: Storage Kits Compared',
     intro: 'A battery lets your balcony solar system store daytime surplus for evening use instead of exporting it to the grid at low or no compensation. It\'s an optional add-on, not a requirement — and in the US, it\'s also the most legally restricted part of a balcony solar setup.',

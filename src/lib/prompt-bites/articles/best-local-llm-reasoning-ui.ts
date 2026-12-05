@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Developers picking a local chat UI that displays reasoning-model chain-of-thought output',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['best-frontend-for-ollama', 'ollama-vs-lm-studio', 'best-mini-pc-for-ollama-server-always-on'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Open WebUI is the best local LLM interface for viewing reasoning tokens — it renders a model\'s chain-of-thought in a collapsible "Thought" section separate from the final answer, and works with Ollama and other OpenAI-compatible backends.</strong> LM Studio is the simpler choice if you want a polished desktop app with model discovery built in rather than a browser-based, self-hosted setup. Reasoning-token support still depends on the specific model and its output format, so test the model you actually plan to use before picking a tool around it.',

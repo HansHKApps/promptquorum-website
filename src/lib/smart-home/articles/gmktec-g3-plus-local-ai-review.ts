@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Decision & Comparison',
     heroImage: '/images/gmktec-g3-plus-local-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'GMKtec G3 Plus N150 Review (2026): Home Assistant + Local AI Mini PC with Upgradeable RAM?',
     seoTitle: 'GMKtec NucBox G3 Plus N150 Review 2026 — HA Mini PC',
     intro:

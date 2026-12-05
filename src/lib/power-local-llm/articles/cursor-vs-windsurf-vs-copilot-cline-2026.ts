@@ -44,6 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ai coding assistant agent mode',
     ],
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_hardware_mentioned: ['NVIDIA RTX GPUs', 'Apple Silicon'],
     leadAnswerBlock:
       '**Cursor is the best all-around agentic AI coding assistant for 2026 for most professional developers, GitHub Copilot is the safer default for teams standardized on GitHub or Azure, and Cline is the best free option if you bring your own API key or run a local model.** Windsurf Pro ($20/month, up from $15 earlier in the year) now sits between Cursor Plus ($8/month, Grok models only) and Cursor Premium ($30/month, adds Claude and GPT at API list price), so price no longer decides it — pick Windsurf only if you specifically prefer its Cascade agent flow. Bodega One Code is worth watching if you want one integrated local-first IDE with agent mode built in rather than an extension bolted onto an existing editor, but it is still in open beta with unfinalized Pro pricing. No single tool wins every category; pick based on workflow, not marketing claims.',

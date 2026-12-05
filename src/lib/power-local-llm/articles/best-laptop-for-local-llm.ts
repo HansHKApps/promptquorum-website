@@ -29,6 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — four laptop families for local LLMs, one rule: buy for memory. VRAM or unified memory decides the model that fits, not the GPU name.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
       'Mistral 7B',

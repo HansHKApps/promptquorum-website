@@ -33,3 +33,12 @@ export const BANNER_IMAGES: Partial<Record<OfferId, BannerImage>> = {
 export const PHOTO_CREDIT: Record<string, string> = {
   en: 'Photo', de: 'Foto', fr: 'Photo', ja: '写真', zh: '图片', es: 'Foto', pt: 'Foto', ar: 'صورة', ko: '사진',
 }
+
+/** srcset for a banner picture: `<id>.webp` is the 960 px file; `<id>-480.webp` and `<id>-1440.webp` are added when they exist in public/images/aff-banner (listed here). */
+const VARIANTS: Readonly<Record<string, readonly number[]>> = {}
+export function bannerSrcSet(src: string): string | undefined {
+  const base = src.replace(/\.webp$/, '')
+  const ws = VARIANTS[src] ?? []
+  if (ws.length === 0) return undefined
+  return [...ws.map((w) => `${base}-${w}.webp ${w}w`), `${src} 960w`].sort((a, b) => parseInt(a.split(' ')[1]) - parseInt(b.split(' ')[1])).join(', ')
+}

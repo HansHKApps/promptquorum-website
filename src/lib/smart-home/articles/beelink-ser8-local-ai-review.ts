@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Decision & Comparison',
     heroImage: '/images/beelink-ser8-local-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Beelink SER8 Review: Specs, Price & 32GB vs 64GB (2026)',
     seoTitle: 'Beelink SER8 Review 2026: Official Specs, Price, 32GB/64GB',
     intro:

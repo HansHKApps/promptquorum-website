@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Enthusiasts planning a 70B-capable local LLM build around RTX 4090s',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-1000-local-llm', 'vram-for-70b-model'],
     is_living_page: false,

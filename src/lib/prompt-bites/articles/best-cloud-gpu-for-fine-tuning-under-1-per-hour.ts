@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B for under $1/hour: RTX 4090 at $0.34/hr on RunPod, and how Vast.ai compares. Listed prices.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-26',
     dateModified: '2026-11-22',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',

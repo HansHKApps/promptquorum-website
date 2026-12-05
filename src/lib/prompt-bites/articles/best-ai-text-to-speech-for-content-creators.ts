@@ -15,6 +15,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 and PlayHT compared for creators in 2026 — voice quality, pricing, and which ones you can actually use commercially.',
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-26',
     leadAnswerBlock: '**ElevenLabs is the best overall AI text-to-speech for content creators, and Kokoro-82M is the best free local alternative. The decision that matters most is not voice quality — it is commercial licensing: ElevenLabs and PlayHT require a paid plan for monetized work, Kokoro is Apache 2.0, and Coqui XTTS v2 is non-commercial only.**',
     quickAnswerTop: {

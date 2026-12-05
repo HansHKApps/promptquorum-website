@@ -16,6 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/best-cloud-gpu-providers-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Cloud GPU Providers Compared 2026: RunPod, Vast.ai, Clore, Novita, Vultr and More',
     seoTitle: 'Cloud GPU Providers Compared 2026: RunPod, Vast.ai, Clore',
     intro:

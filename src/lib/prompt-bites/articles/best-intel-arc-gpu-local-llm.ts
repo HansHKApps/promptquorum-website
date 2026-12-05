@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers considering Intel Arc as a cheaper alternative to NVIDIA for local LLMs',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['best-gpu-under-300-local-llm', 'mlx-vs-ollama-vs-llamacpp'],
     is_living_page: false,
     leadAnswerBlock: '**Our Intel Arc pick for local LLMs is the B580 12GB, on memory and documented support, not on price.** This is an editorial choice, not a benchmark result. We found no current US figure under $300: on 27 November 2026, [Tom\'s Hardware](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) showed $729 as the best price, and [GPU Poet](https://gpupoet.com/gpu/learn/price/november-2026/intel-arc-b580)\'s November lowest average from eBay listings was $399. If $300 is a firm limit, look at the Arc B570 10GB. Arc cards have no CUDA; use a documented Vulkan or SYCL route, and do not start a new setup on IPEX-LLM, which Intel has archived.',

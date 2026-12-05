@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Developers redacting personal information from local LLM inputs and outputs',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
     leadAnswerBlock: '<strong>For most local setups, a dedicated named-entity-recognition (NER) based redaction library run as a pre/post-processing step outperforms asking an LLM to redact its own input or output.</strong> Purpose-built redaction tools are trained specifically to detect names, addresses, and identifiers with high recall; an LLM asked to "remove personal information" as a prompt instruction is more prone to missing edge cases than a tool built for exactly that detection task.',

@@ -28,6 +28,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '9 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Visit Backyard AI official site →', url: 'https://backyard.ai', productName: 'Backyard AI', productCategory: 'software' },
     ],

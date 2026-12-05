@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-06-19',
     dateModified: '2026-11-19',
     affiliateDisclosure: true,
+    affiliatePage: true,
     readTime: '15 min read',
     educationalLevel: 'Intermediate',
     audience: 'Developers and researchers choosing a local reasoning model for math, logic, and multi-step problem solving on consumer hardware',

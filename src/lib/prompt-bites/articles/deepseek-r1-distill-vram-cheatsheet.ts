@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Local LLM users sizing a GPU for a DeepSeek-R1 distill across quantization levels',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/local-llms/best-local-reasoning-model-deepseek-r1-2026',
     siblingBites: ['best-deepseek-distill-for-your-gpu'],
     is_living_page: false,

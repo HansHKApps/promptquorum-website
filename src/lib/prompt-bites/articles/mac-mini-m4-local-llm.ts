@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers considering a Mac Mini M4 to run LLMs locally',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/local-llms/best-mini-pcs-local-llm',
     siblingBites: ['best-mini-pc-for-local-llm', 'best-egpu-ollama-macbook'],
     is_living_page: false,

@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Buyer's Guides",
     heroImage: '/images/best-local-security-cameras-2027-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     // Verified 2026-08-25 against official manufacturer pages/stores: reolink.com (RLC-810A/OMVI 3i specs
     // and pricing), store.ui.com (UNVR/UNVR Pro/UNVR Instant pricing), amcrest.com (ONVIF Profile S/T/G/M
     // support across the PoE line), eufy.com (HomeBase 3 local storage/pricing), and Aqara's own product

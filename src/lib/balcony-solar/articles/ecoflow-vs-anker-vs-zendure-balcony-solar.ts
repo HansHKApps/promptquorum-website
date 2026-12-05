@@ -12,6 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/ecoflow-vs-anker-vs-zendure-balcony-solar-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared',
     seoTitle: 'EcoFlow vs. Anker vs. Zendure Balcony Solar (2026)',
     intro: 'These three brands dominate the balcony-solar-with-storage conversation, but they\'re not interchangeable — we found no US listing for one of them, and the other two take different approaches to cloud vs. local control.',

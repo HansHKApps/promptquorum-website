@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers choosing a Copilot+ PC who want it to also run local LLMs well',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['best-local-llm-16gb-ram-laptop', 'best-budget-ai-laptop-under-1000', 'local-ai-trend-2027-ai-pc-npu-normalization'],
     is_living_page: false,
     leadAnswerBlock: "<strong>Don't buy a Copilot+ PC just because it has a powerful NPU.</strong> For local LLMs, prioritize RAM, GPU performance, and memory bandwidth first — the NPU is valuable for Windows AI features like Recall and Live Captions, but Ollama, llama.cpp, and LM Studio still run on the CPU or GPU, not the NPU. The best Copilot+ PC for local LLMs depends on what you actually need: an AMD Ryzen AI machine for the best all-round integrated setup, an NVIDIA RTX laptop if local-LLM performance is the real priority, or a Snapdragon X2 Elite machine if battery life matters most.",

@@ -35,6 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'openhab solar integration',
     ],
     affiliateDisclosure: true,
+    affiliatePage: true,
     leadAnswerBlock: '**Home Assistant is not the only local platform for balcony solar: openHAB, ioBroker, EVCC, Solar Assistant and Victron Venus OS read the same Modbus and MQTT interfaces.** The right pick depends on your existing ecosystem, whether you need monitoring or control, and whether your inverter has an adapter.',
     quickAnswerTop: {
       en: {

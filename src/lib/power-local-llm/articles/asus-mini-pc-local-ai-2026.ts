@@ -20,6 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/asus-mini-pc-local-ai-2026-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'ASUS Mini PC for Local AI: NUC 16 Pro vs. ExpertCenter PN55 (2026)',
     seoTitle: 'ASUS Mini PC for Local AI: NUC 16 Pro vs. PN55 (2026)',
     intro:

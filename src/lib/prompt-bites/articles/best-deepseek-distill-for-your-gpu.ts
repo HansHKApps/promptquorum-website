@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Local LLM users matching a DeepSeek-R1 reasoning distill to the GPU they own',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/local-llms/best-local-reasoning-model-deepseek-r1-2026',
     siblingBites: ['deepseek-r1-distill-vram-cheatsheet'],
     is_living_page: false,

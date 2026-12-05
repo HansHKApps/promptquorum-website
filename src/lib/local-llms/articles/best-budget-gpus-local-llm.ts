@@ -9,6 +9,7 @@ import type { LLMArticle } from "@/lib/local-llms/types";
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB on Amazon' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB on Newegg' },

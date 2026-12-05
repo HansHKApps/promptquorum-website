@@ -11,6 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Hardware Setups',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Dual-GPU Local LLM PC Build (2026): 2x RTX 5060 Ti 16GB, About $2,700',
     heroImage: '/images/local-llm-pc-build-2000-overview-hero-en.webp',
     seoTitle: 'Dual-GPU Local LLM PC Build (2026): About $2,700, 32GB VRAM',

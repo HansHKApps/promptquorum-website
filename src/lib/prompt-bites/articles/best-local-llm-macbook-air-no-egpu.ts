@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Beginner',
     audience: 'MacBook Air buyers deciding how much unified memory to configure for local LLMs, some of whom assume they need an eGPU to run them',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-egpu-ollama-macbook', 'mac-mini-m4-local-llm'],
     is_living_page: false,

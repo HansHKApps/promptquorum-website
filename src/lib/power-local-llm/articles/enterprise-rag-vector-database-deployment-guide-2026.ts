@@ -29,6 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-11-06',
     next_refresh_due: '2027-05-02',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Enterprise RAG Vector Database Deployment: Self-Hosted vs Managed (2026)',
     seoTitle: 'Enterprise Vector DB: Self-Hosted vs Managed (2026)',
     intro: 'Choosing a vector database for a single RAG prototype is a feature decision. Choosing one for an enterprise RAG platform serving multiple business units, under a security review, with a data residency obligation, is a procurement and architecture decision — and the two decisions do not use the same criteria. This guide is for IT infrastructure and data-platform leads deciding whether to self-host a vector database or buy it as managed cloud, at a scale where multi-tenant isolation, backup and disaster recovery, capacity planning past 100 million vectors, and vendor lock-in actually matter.',

@@ -27,6 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '8 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Visit Locally AI official site →', url: 'https://www.locallyai.app/', productName: 'Locally AI', productCategory: 'software' },
     ],

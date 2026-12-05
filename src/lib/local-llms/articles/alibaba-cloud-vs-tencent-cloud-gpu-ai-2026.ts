@@ -27,6 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'AutoDL is cheapest for burst GPU use in China. Alibaba Cloud wins for Qwen-optimized inference. Tencent Cloud wins for teams already in WeChat/Tencent ecosystem.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       {
         url: 'https://www.autodl.com',

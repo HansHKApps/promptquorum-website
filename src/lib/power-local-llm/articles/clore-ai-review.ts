@@ -15,6 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/clore-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work',
     seoTitle: 'Clore.ai Review 2026: Crypto-Paid GPU Marketplace',
     intro:

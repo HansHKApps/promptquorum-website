@@ -19,6 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-06-19',
     dateModified: '2026-11-22',
     affiliateDisclosure: true,
+    affiliatePage: true,
     readTime: '13 min read',
     educationalLevel: 'Advanced',
     audience: 'Developers and teams running DeepSeek reasoning models offline for data sovereignty, including Chinese-language workloads',

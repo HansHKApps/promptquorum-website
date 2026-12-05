@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'Compare owning a local GPU with renting a cloud GPU for LLMs: worked break-even example, RunPod and Vast.ai prices, and a calculator for your own numbers.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-26',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**Local hardware or a rented cloud GPU: the cheaper option depends mainly on your hours per month. Enter your own numbers in the calculator below for the break-even.**',

@@ -155,6 +155,8 @@ export interface LLMArticle {
   // When true, the post-client renders the neutral third-party-link notice
   // (AFFILIATE_DISCLOSURE) near the top of the article.
   affiliateDisclosure?: boolean
+  /** Fixed affiliate-page marker (EN block only, one value per article). Presence = affiliate page. Owner rule 2026-12-05. */
+  affiliatePage?: boolean
   // Article-level affiliate links (not attached to any single section) —
   // rendered once, near the disclosure banner.
   affiliateLinks?: AffiliateLinkEntry[]

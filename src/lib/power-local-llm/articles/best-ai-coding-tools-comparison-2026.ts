@@ -30,6 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Cursor, Continue.dev, GitHub Copilot, Sourcegraph Cody — four AI coding tools compared. The decision rule most rankings skip: does it run on a local LLM?',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Qwen2.5-Coder 14B',
       'Qwen2.5-Coder 7B',

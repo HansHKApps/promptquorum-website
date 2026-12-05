@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'No eGPU works natively on Apple Silicon MacBooks. Options in 2026: TinyGPU (tinygrad only), a Mac mini M5 Pro, or an OCuLink mini PC over LAN.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       {
         url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro',

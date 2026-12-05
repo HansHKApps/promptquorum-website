@@ -10,6 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     en: {
       designSkin: 'hub',
       affiliateDisclosure: true,
+      affiliatePage: true,
       affiliateLinks: [
         {
           url: 'https://www.amazon.com/s?k=Mac+Mini+M6',

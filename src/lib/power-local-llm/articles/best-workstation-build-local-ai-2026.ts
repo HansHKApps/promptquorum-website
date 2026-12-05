@@ -16,6 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'Three local AI workstation builds for 2026: budget (used RTX 3090), recommended (RTX 4090) and professional (dual RTX 3090), with dated GPU prices and RAM.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Shop Budget Build components →', url: 'https://www.amazon.com/s?k=RTX+3090+Ryzen+7700X+build', productName: 'Budget Workstation Parts', productCategory: 'pc-component' },
       { label: 'Shop Recommended Build components →', url: 'https://www.amazon.com/s?k=RTX+4090+Ryzen+9950X+build', productName: 'Recommended Workstation Parts', productCategory: 'pc-component' },

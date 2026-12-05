@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-rag-tools-for-business-documents-2026-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best RAG Tools for Business Documents 2026: Local & Private AI Compared',
     seoTitle: 'AnythingLLM vs RAGFlow: Best RAG Tools for Business 2026',
     intro:

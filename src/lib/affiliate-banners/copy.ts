@@ -66,6 +66,7 @@ export const BANNER_UI: Record<L, { cta: string; tag: string; disclosure: string
 export type OfferId =
   | 'gpu-budget' | 'gpu-24gb' | 'mini-pc' | 'mac' | 'laptop' | 'cloud-gpu' | 'nas'
   | 'vpn' | 'solar-kit' | 'smart-hub' | 'monitor' | 'sbc' | 'software'
+  | 'dev-ai-tools' | 'enterprise-software' | 'web-hosting' | 'ai-courses' | 'affiliate-tools' | 'smart-thermostat' | 'memory-storage'
 
 export const OFFER_COPY: Record<OfferId, Record<L, BannerCopy>> = {
   'gpu-budget': {
@@ -211,4 +212,94 @@ export const OFFER_COPY: Record<OfferId, Record<L, BannerCopy>> = {
     ar: c('Ollama وLM Studio وJan: التنزيلات الرسمية', 'تطبيقات تشغّل النماذج المفتوحة على حاسوبك الخاص.', 'خيار البرمجيات'),
     ko: c('Ollama, LM Studio, Jan: 공식 다운로드', '오픈 모델을 내 컴퓨터에서 실행하는 앱입니다.', '소프트웨어형'),
   },
+  'dev-ai-tools': {
+    en: c('Tools for building with local LLMs', 'Vector databases, agent frameworks and evaluation tools: pick by what your pipeline needs.', 'Developer tools'),
+    de: c('Werkzeuge zum Entwickeln mit lokalen LLMs', 'Vektordatenbanken, Agenten-Frameworks und Evaluierungstools: Wählen Sie nach dem, was Ihre Pipeline braucht.', 'Entwickler-Tools'),
+    fr: c('Des outils pour développer avec des LLM locaux', 'Bases de données vectorielles, frameworks d’agents et outils d’évaluation : choisissez selon les besoins de votre pipeline.', 'Outils pour développeurs'),
+    ja: c('ローカルLLMで開発するためのツール', 'ベクターデータベース、エージェントフレームワーク、評価ツール。パイプラインに必要なものに合わせて選べます。', '開発者向け'),
+    zh: c('用于本地 LLM 开发的工具', '向量数据库、智能体框架和评估工具：按您的流水线需求选择。', '开发者工具'),
+    es: c('Herramientas para desarrollar con LLM locales', 'Bases de datos vectoriales, frameworks de agentes y herramientas de evaluación: elige según lo que necesite tu pipeline.', 'Herramientas para desarrolladores'),
+    pt: c('Ferramentas para desenvolver com LLMs locais', 'Bancos de dados vetoriais, frameworks de agentes e ferramentas de avaliação: escolha conforme o que seu pipeline precisa.', 'Ferramentas para devs'),
+    ar: c('أدوات للتطوير باستخدام نماذج LLM محلية', 'قواعد بيانات المتجهات وأطر عمل الوكلاء وأدوات التقييم: اختر بحسب ما يحتاجه مسار عملك.', 'أدوات للمطورين'),
+    ko: c('로컬 LLM으로 개발하기 위한 도구', '벡터 데이터베이스, 에이전트 프레임워크, 평가 도구: 파이프라인에 필요한 것에 맞춰 고르세요.', '개발자 도구'),
+  },
+  'enterprise-software': {
+    en: c('Business software with AI features', 'Compare HR, marketing and support platforms against your privacy and data-location requirements before you choose.', 'Business option'),
+    de: c('Business-Software mit KI-Funktionen', 'Vergleichen Sie HR-, Marketing- und Support-Plattformen vor der Wahl mit Ihren Anforderungen an Datenschutz und Datenstandort.', 'Business-Option'),
+    fr: c('Des logiciels d’entreprise avec fonctions d’IA', 'Comparez les plateformes RH, marketing et support à vos exigences de confidentialité et de localisation des données avant de choisir.', 'Option entreprise'),
+    ja: c('AI機能を備えた業務ソフトウェア', '人事・マーケティング・サポートのプラットフォームは、選ぶ前にプライバシーとデータの保管場所の要件と照らして比較してください。', '業務向け'),
+    zh: c('带 AI 功能的企业软件', '选择前，请将人力资源、营销和客服平台与您对隐私和数据存放位置的要求进行对比。', '企业之选'),
+    es: c('Software empresarial con funciones de IA', 'Compara las plataformas de RR. HH., marketing y soporte con tus requisitos de privacidad y ubicación de los datos antes de elegir.', 'Opción empresarial'),
+    pt: c('Software empresarial com recursos de IA', 'Compare plataformas de RH, marketing e suporte com seus requisitos de privacidade e de localização dos dados antes de escolher.', 'Opção empresarial'),
+    ar: c('برمجيات أعمال بميزات ذكاء اصطناعي', 'قارن منصات الموارد البشرية والتسويق والدعم بمتطلباتك للخصوصية ومكان تخزين البيانات قبل الاختيار.', 'خيار للأعمال'),
+    ko: c('AI 기능이 있는 업무용 소프트웨어', 'HR·마케팅·지원 플랫폼은 선택하기 전에 개인정보 보호와 데이터 저장 위치 요건에 맞는지 비교하세요.', '업무용'),
+  },
+  'web-hosting': {
+    en: c('Web hosting for your own site', 'Shared, cloud and managed plans differ in speed, support and price: compare before you commit.', 'Hosting option'),
+    de: c('Webhosting für die eigene Website', 'Shared-, Cloud- und Managed-Tarife unterscheiden sich bei Geschwindigkeit, Support und Preis: Vergleichen Sie, bevor Sie sich festlegen.', 'Hosting-Option'),
+    fr: c('Un hébergement web pour votre propre site', 'Les offres mutualisées, cloud et gérées diffèrent par la vitesse, le support et le prix : comparez avant de vous engager.', 'Option d’hébergement'),
+    ja: c('自分のサイト向けのウェブホスティング', '共用・クラウド・マネージドのプランは、速度、サポート、価格が異なります。契約前に比較してください。', 'ホスティング'),
+    zh: c('为自己的网站选择的虚拟主机', '共享、云和托管套餐在速度、支持和价格上各不相同：请先比较再决定。', '主机之选'),
+    es: c('Alojamiento web para tu propio sitio', 'Los planes compartidos, en la nube y gestionados varían en velocidad, soporte y precio: compara antes de comprometerte.', 'Opción de hosting'),
+    pt: c('Hospedagem para o seu próprio site', 'Planos compartilhados, em nuvem e gerenciados variam em velocidade, suporte e preço: compare antes de se comprometer.', 'Opção de hospedagem'),
+    ar: c('استضافة ويب لموقعك الخاص', 'تختلف الخطط المشتركة والسحابية والمُدارة في السرعة والدعم والسعر: قارن قبل أن تلتزم.', 'خيار استضافة'),
+    ko: c('내 웹사이트를 위한 웹 호스팅', '공유형·클라우드·관리형 요금제는 속도, 지원, 가격이 다릅니다. 가입 전에 비교하세요.', '호스팅'),
+  },
+  'ai-courses': {
+    en: c('Courses to learn AI and machine learning', 'Structured courses and certificates, from beginner to advanced; check the syllabus and the provider\'s refund terms.', 'Learning option'),
+    de: c('Kurse, um KI und maschinelles Lernen zu lernen', 'Strukturierte Kurse und Zertifikate vom Einstieg bis zur Fortgeschrittenenstufe; prüfen Sie Lehrplan und Erstattungsbedingungen des Anbieters.', 'Lernoption'),
+    fr: c('Des cours pour apprendre l’IA et le machine learning', 'Cours structurés et certificats, du niveau débutant au niveau avancé ; vérifiez le programme et les conditions de remboursement de l’organisme.', 'Option de formation'),
+    ja: c('AIと機械学習を学ぶコース', '入門から上級までの体系的なコースと修了証。契約前にシラバスと提供元の返金条件を確認してください。', '学習'),
+    zh: c('学习 AI 与机器学习的课程', '从入门到进阶的系统课程和证书；请查看课程大纲和提供方的退款条款。', '学习之选'),
+    es: c('Cursos para aprender IA y aprendizaje automático', 'Cursos estructurados y certificados, de nivel principiante a avanzado; revisa el temario y las condiciones de reembolso del proveedor.', 'Opción de aprendizaje'),
+    pt: c('Cursos para aprender IA e aprendizado de máquina', 'Cursos estruturados e certificados, do nível iniciante ao avançado; confira a ementa e as condições de reembolso do provedor.', 'Opção de aprendizado'),
+    ar: c('دورات لتعلّم الذكاء الاصطناعي وتعلّم الآلة', 'دورات وشهادات منظّمة من المستوى المبتدئ إلى المتقدم؛ راجع المنهج وشروط استرداد المبلغ لدى الجهة المقدِّمة.', 'خيار تعليمي'),
+    ko: c('AI와 머신러닝을 배우는 강좌', '입문부터 고급까지 체계적인 강좌와 수료증이 있습니다. 강의 계획서와 제공처의 환불 조건을 확인하세요.', '학습'),
+  },
+  'affiliate-tools': {
+    en: c('Tools to run an affiliate programme', 'Networks and tracking tools differ in fees and features; compare before you sign up.', 'Affiliate tools'),
+    de: c('Werkzeuge für ein eigenes Partnerprogramm', 'Netzwerke und Tracking-Tools unterscheiden sich bei Gebühren und Funktionen: Vergleichen Sie, bevor Sie sich anmelden.', 'Affiliate-Tools'),
+    fr: c('Des outils pour gérer un programme d’affiliation', 'Les réseaux et outils de suivi diffèrent par leurs frais et leurs fonctions : comparez avant de vous inscrire.', 'Outils d’affiliation'),
+    ja: c('アフィリエイトプログラムを運営するためのツール', 'ネットワークやトラッキングツールは、手数料と機能が異なります。登録前に比較してください。', 'アフィリエイト用'),
+    zh: c('运营联盟营销计划的工具', '联盟网络和追踪工具在费用和功能上各不相同：注册前请先比较。', '联盟工具'),
+    es: c('Herramientas para gestionar un programa de afiliados', 'Las redes y las herramientas de seguimiento varían en comisiones y funciones: compara antes de registrarte.', 'Herramientas de afiliación'),
+    pt: c('Ferramentas para gerenciar um programa de afiliados', 'Redes e ferramentas de rastreamento variam em taxas e recursos: compare antes de se cadastrar.', 'Ferramentas de afiliados'),
+    ar: c('أدوات لإدارة برنامج تسويق بالعمولة', 'تختلف الشبكات وأدوات التتبع في الرسوم والميزات: قارن قبل أن تسجّل.', 'أدوات التسويق بالعمولة'),
+    ko: c('제휴 프로그램을 운영하기 위한 도구', '네트워크와 추적 도구는 수수료와 기능이 다릅니다. 가입 전에 비교하세요.', '제휴 도구'),
+  },
+  'smart-thermostat': {
+    en: c('A smart thermostat that fits your heating', 'Check compatibility with your heating system and with Home Assistant before you buy.', 'Smart-home option'),
+    de: c('Ein smartes Thermostat für Ihre Heizung', 'Prüfen Sie vor dem Kauf die Kompatibilität mit Ihrer Heizungsanlage und mit Home Assistant.', 'Smart-Home-Option'),
+    fr: c('Un thermostat connecté compatible avec votre chauffage', 'Vérifiez la compatibilité avec votre système de chauffage et avec Home Assistant avant d’acheter.', 'Option maison connectée'),
+    ja: c('お使いの暖房に合うスマートサーモスタット', '購入前に、暖房設備およびHome Assistantとの互換性を確認してください。', 'スマートホーム'),
+    zh: c('适配您供暖系统的智能温控器', '购买前请确认它与您的供暖系统以及 Home Assistant 兼容。', '智能家居'),
+    es: c('Un termostato inteligente para tu calefacción', 'Comprueba antes de comprar la compatibilidad con tu sistema de calefacción y con Home Assistant.', 'Opción de hogar inteligente'),
+    pt: c('Um termostato inteligente para o seu aquecimento', 'Confira, antes de comprar, a compatibilidade com o seu sistema de aquecimento e com o Home Assistant.', 'Opção de casa inteligente'),
+    ar: c('ثرموستات ذكي يناسب نظام التدفئة لديك', 'تحقق قبل الشراء من توافقه مع نظام التدفئة لديك ومع Home Assistant.', 'خيار للمنزل الذكي'),
+    ko: c('난방 시스템에 맞는 스마트 온도조절기', '구매 전에 난방 시스템 및 Home Assistant와 호환되는지 확인하세요.', '스마트홈'),
+  },
+  'memory-storage': {
+    en: c('More RAM or fast SSD storage', 'Model size decides how much memory you need; fast SSD storage speeds up loading of large models.', 'Upgrade option'),
+    de: c('Mehr RAM oder schneller SSD-Speicher', 'Die Modellgröße bestimmt, wie viel Arbeitsspeicher Sie brauchen; schneller SSD-Speicher beschleunigt das Laden großer Modelle.', 'Upgrade-Option'),
+    fr: c('Plus de RAM ou un stockage SSD rapide', 'La taille du modèle détermine la mémoire nécessaire ; un stockage SSD rapide accélère le chargement des grands modèles.', 'Option de mise à niveau'),
+    ja: c('RAM増設や高速SSDストレージ', '必要なメモリはモデルのサイズで決まります。高速なSSDは大きなモデルの読み込みを速めます。', '増強'),
+    zh: c('更多内存或高速 SSD 存储', '所需内存取决于模型大小；高速 SSD 可加快大模型的加载。', '升级之选'),
+    es: c('Más RAM o almacenamiento SSD rápido', 'El tamaño del modelo determina cuánta memoria necesitas; un SSD rápido acelera la carga de modelos grandes.', 'Opción de mejora'),
+    pt: c('Mais RAM ou armazenamento SSD rápido', 'O tamanho do modelo define quanta memória você precisa; um SSD rápido acelera o carregamento de modelos grandes.', 'Opção de upgrade'),
+    ar: c('ذاكرة RAM أكبر أو تخزين SSD سريع', 'يحدد حجم النموذج مقدار الذاكرة التي تحتاجها؛ ويسرّع تخزين SSD السريع تحميل النماذج الكبيرة.', 'خيار للترقية'),
+    ko: c('RAM 증설 또는 빠른 SSD 저장장치', '필요한 메모리는 모델 크기에 따라 달라지며, 빠른 SSD는 큰 모델의 로딩을 빠르게 합니다.', '업그레이드'),
+  },
+}
+
+/** Internal banner (no shop): copy per locale. Headline = the category label from the Offer table. */
+export const INTERNAL_UI: Record<L, { cta: string; reason: string; tag: string; label: string; disclosure: string }> = {
+  en: { cta: 'Read the guides', reason: 'Guides and comparisons on this topic from PromptQuorum.', tag: 'Internal link', label: 'Related guides', disclosure: 'Internal link to PromptQuorum guides. No shop, no partner link.' },
+  de: { cta: 'Zu den Ratgebern', reason: 'Ratgeber und Vergleiche zu diesem Thema von PromptQuorum.', tag: 'Interner Link', label: 'Passende Ratgeber', disclosure: 'Interner Link zu PromptQuorum-Ratgebern. Kein Shop, kein Partnerlink.' },
+  fr: { cta: 'Lire les guides', reason: 'Guides et comparatifs sur ce sujet par PromptQuorum.', tag: 'Lien interne', label: 'Guides associés', disclosure: 'Lien interne vers les guides PromptQuorum. Aucune boutique, aucun lien partenaire.' },
+  ja: { cta: 'ガイドを読む', reason: 'このテーマに関するPromptQuorumのガイドと比較記事です。', tag: '内部リンク', label: '関連ガイド', disclosure: 'PromptQuorumのガイドへの内部リンクです。ショップへのリンクやパートナーリンクではありません。' },
+  zh: { cta: '阅读指南', reason: 'PromptQuorum 关于此主题的指南与对比文章。', tag: '站内链接', label: '相关指南', disclosure: '指向 PromptQuorum 指南的站内链接。不含商店链接，也不含合作伙伴链接。' },
+  es: { cta: 'Leer las guías', reason: 'Guías y comparativas sobre este tema de PromptQuorum.', tag: 'Enlace interno', label: 'Guías relacionadas', disclosure: 'Enlace interno a las guías de PromptQuorum. Sin tienda ni enlace de socio.' },
+  pt: { cta: 'Ler os guias', reason: 'Guias e comparativos sobre este tema da PromptQuorum.', tag: 'Link interno', label: 'Guias relacionados', disclosure: 'Link interno para os guias da PromptQuorum. Sem loja e sem link de parceiro.' },
+  ar: { cta: 'اقرأ الأدلة', reason: 'أدلة ومقارنات حول هذا الموضوع من PromptQuorum.', tag: 'رابط داخلي', label: 'أدلة ذات صلة', disclosure: 'رابط داخلي إلى أدلة PromptQuorum. لا متجر ولا رابط شريك.' },
+  ko: { cta: '가이드 읽기', reason: 'PromptQuorum의 이 주제 관련 가이드와 비교 글입니다.', tag: '내부 링크', label: '관련 가이드', disclosure: 'PromptQuorum 가이드로 연결되는 내부 링크입니다. 쇼핑몰 링크나 파트너 링크가 아닙니다.' },
 }

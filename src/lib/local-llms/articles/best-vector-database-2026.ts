@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers building RAG applications',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-08-28',
     dateModified: '2026-11-03',
     readTime: '15 min read',
