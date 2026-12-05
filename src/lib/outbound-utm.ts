@@ -75,12 +75,32 @@ export function campaignForPath(pathname: string): string {
   return 'article'
 }
 
+/** Placement values (order U1, frozen 2026-12-05). */
+export const PLACEMENTS = ['banner', 'askhans-picture', 'check-price', 'in-text', 'directory', 'other'] as const
+export type Placement = (typeof PLACEMENTS)[number]
+
+/** utm_content: English page path without locale (no month/year stripping needed: slugs never carry them) + "_" + locale. */
+export function contentForPath(pathname: string): string {
+  const m = pathname.match(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/|$)/)
+  const locale = m ? m[1] : 'en'
+  const rest = pathname.replace(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/|$)/, '').replace(/^\/+|\/+$/g, '')
+  const slug = (rest || 'home').split('?')[0].replace(/[^a-z0-9/_-]/gi, '').toLowerCase().replace(/\//g, '-').slice(0, 100)
+  return `${slug}_${locale}`
+}
+
+/** /go click source -> placement. link_card (Ask Hans link card) is "other" (ASSUMPTION: not one of the named placements). */
+export function placementForGoSource(src: string | null | undefined): Placement {
+  if (src === 'banner') return 'banner'
+  if (src === 'picture') return 'askhans-picture'
+  return 'other'
+}
+
 /**
  * Append the source tag to an outbound URL. Idempotent: returns the input unchanged when the URL
  * should not be tagged or already has a utm_source. Keeps the existing query, the #fragment and the
- * original spelling of the rest of the URL.
+ * original spelling of the rest of the URL. Existing parameters (shop search, later partner tags) stay in place.
  */
-export function withUtm(url: string, opts: { campaign: string }): string {
+export function withUtm(url: string, opts: { campaign: string; content?: string }): string {
   if (!shouldTagUrl(url)) return url
   const hashAt = url.indexOf('#')
   const hash = hashAt >= 0 ? url.slice(hashAt) : ''
@@ -88,6 +108,7 @@ export function withUtm(url: string, opts: { campaign: string }): string {
   const sep = base.includes('?') ? (/[?&]$/.test(base) ? '' : '&') : '?'
   const tag =
     `utm_source=${UTM_SOURCE}&utm_medium=referral` +
-    `&utm_campaign=${encodeURIComponent(opts.campaign)}`
+    `&utm_campaign=${encodeURIComponent(opts.campaign)}` +
+    (opts.content ? `&utm_content=${encodeURIComponent(opts.content)}` : '')
   return `${base}${sep}${tag}${hash}`
 }

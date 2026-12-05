@@ -5,6 +5,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { CLICK_SOURCES, decideRoute, safeInternalPath, type ClickSource } from '@/lib/affiliate-routing/route'
 import { pageQueryFor } from '@/lib/affiliate-routing/page-queries'
+import { contentForPath, placementForGoSource, withUtm } from '@/lib/outbound-utm'
 import { ROUTING_DATA } from '@/lib/affiliate-routing/data.generated'
 
 export const dynamic = 'force-dynamic'
@@ -20,6 +21,10 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ offer: stri
   const headers = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' }
   if (!ROUTING_DATA.offers.includes(offer)) return NextResponse.redirect(new URL(internal ?? '/', req.nextUrl.origin), { status: 302, headers })
   const d = decideRoute({ offer, country: req.headers.get('x-vercel-ip-country'), lang, src, internal, query: pageQueryFor(sp.get('page'), sp.get('slot')) })
-  const to = d.kind === 'internal' ? new URL(d.target, req.nextUrl.origin) : new URL(d.target)
+  // Order U1: the one place where a /go target gets the source tag (server side; the DOM tagger cannot see it). withUtm keeps every existing parameter
+  // (shop search, later partner tags), never double-tags and skips hosts on SKIP_HOSTS.
+  const pagePath = '/' + (sp.get('page') ?? '').replace(/^\/+/, '')
+  const target = d.kind === 'internal' ? d.target : withUtm(d.target, { campaign: placementForGoSource(src), content: contentForPath(pagePath) })
+  const to = d.kind === 'internal' ? new URL(target, req.nextUrl.origin) : new URL(target)
   return NextResponse.redirect(to, { status: 302, headers })
 }
