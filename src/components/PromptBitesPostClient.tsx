@@ -269,10 +269,10 @@ function SectionTable({ rows, columns, lang }: { rows: Array<Record<string, stri
         <tbody>
           {rows.map((row, i) => (
             <tr key={i} className="border-b border-primary/10">
-              {columns.map((col) => {
+              {columns.map((col, ci) => {
                 const colLabel = col.replace(/^\[([^\]]+)\]\([^)]+\)$/, '$1')
                 return (
-                <td key={col} className="py-2 pr-4 text-text-secondary align-top break-words max-w-xs sm:max-w-none" dangerouslySetInnerHTML={{ __html: mdLinksToHtml(row[colLabel] ?? row[col] ?? '', lang) }} />
+                <td key={col} className="py-2 pr-4 text-text-secondary align-top break-words max-w-xs sm:max-w-none" dangerouslySetInnerHTML={{ __html: mdLinksToHtml(row[colLabel] ?? row[col] ?? row[String(ci)] ?? '', lang) }} />
                 )
               })}
             </tr>
@@ -329,7 +329,7 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
         <p
           key={i}
           className="text-text-secondary leading-relaxed mb-3"
-          dangerouslySetInnerHTML={{ __html: p }}
+          dangerouslySetInnerHTML={{ __html: mdLinksToHtml(p, lang) }}
         />
       ))}
       {section.rows && section.columns && (
