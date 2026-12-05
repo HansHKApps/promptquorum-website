@@ -175,7 +175,7 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
       data-aff-cell={plan.cell}
       data-aff-placement={plan.placement}
       aria-label={ui.label}
-      className="relative mx-auto my-3 h-[50px] w-full max-w-[728px] sm:h-[60px] md:h-[90px]"
+      className="relative mx-auto my-3 w-full max-w-[728px]"
     >
       <a
         href={buildMerchantUrl(link)}
@@ -183,7 +183,7 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
         rel={merchantRel(link)}
         onClick={() => onClick(offer, link, 1, undefined)}
         aria-label={`${copy.headline}: ${label}`}
-        className="group relative block h-full w-full overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
+        className="group relative block h-[50px] w-full overflow-hidden rounded-md sm:h-[60px] md:h-[90px] bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
       >
         <picture>
           <source media="(min-width: 768px)" srcSet={`${base}-strip-728x90.webp 1x, ${base}-strip-728x90@2x.webp 2x`} />
@@ -199,6 +199,7 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
           </span>
         </span>
       </a>
+      <p className="mt-1 text-[11px] leading-snug text-text-secondary">{ui.disclosure}</p>
     </aside>
   )
 }
