@@ -20,6 +20,7 @@ import { OFFER_TABLE } from '@/lib/affiliate-banners/offer-table.generated'
 import { BANNER_IMAGES, PAGE_BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet } from '@/lib/affiliate-banners/images'
 import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
+import { AFF_SIDE_PANEL_PAGES } from '@/lib/affiliate-banners/extra'
 import { bannerPlansFor, type BannerPlan } from '@/lib/affiliate-banners/lookup'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
 import { trackAffBanner, type AffBannerContext } from '@/lib/tracking/affiliate-banner'
@@ -479,7 +480,7 @@ function Rail({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
   )
 }
 
-// Side panels (owner 2026-12-05): 300x600 panels left and right of the article on very wide, tall screens (>= 1600 px wide, >= 780 px high).
+// Side panels (owner 2026-12-05): 160x600 panels left and right of the article on very wide, tall screens (>= 1600 px wide).
 // Only on pages with extra banners (extra.ts). Sticky inside a column as tall as the article, so each panel stays in view while scrolling and stops
 // at the end of the article. The caption under the panel is the same disclosure string as the top banner and is part of the sticky block.
 // Same target/rel as the top banner links; no "Ad" label (there is no affiliate agreement). Hidden below the breakpoint (display: none), so the
@@ -488,6 +489,9 @@ const PANEL_NAME: Partial<Record<string, string>> = {
   'gpu-24gb': 'gpu', 'gpu-budget': 'gpu', 'mini-pc': 'mini-pc', mac: 'mac', 'memory-storage': 'memory-storage', nas: 'nas', laptop: 'laptop',
   'solar-kit': 'solar-kit', vpn: 'vpn', monitor: 'monitor', 'cloud-gpu': 'cloud-gpu',
 }
+
+// Pinned 7rem from the top; on a window shorter than panel + caption (~47rem, caption wraps to several lines at 160 px) the pin moves up so the BOTTOM (button and caption) stays in view.
+const STICKY_TOP = 'min(7rem, calc(100vh - 47rem))'
 
 function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'late'; locale: BannerLocale }) {
   const ref = useRef<HTMLElement>(null)
@@ -505,20 +509,20 @@ function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'l
   if (!offer || !name || !link) return null
   const routed = ROUTING_ON && routing !== null
   const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
-  const base = `/images/aff-banner/panel-${name}-300x600`
+  const base = `/images/aff-banner/panel-${name}-160x600`
   const alt = (plan.extra ?? BANNER_IMAGES[offer.id as OfferId])?.alt ?? offer.copy[locale].headline
   return (
-    <aside ref={ref} dir={locale === 'ar' ? 'rtl' : undefined} lang={locale === 'pt' ? 'pt-BR' : locale} data-aff-banner={plan.group} data-aff-side="true" data-aff-placement={plan.placement} aria-label={ui.label} className="w-[300px]">
+    <aside ref={ref} dir={locale === 'ar' ? 'rtl' : undefined} lang={locale === 'pt' ? 'pt-BR' : locale} data-aff-banner={plan.group} data-aff-side="true" data-aff-placement={plan.placement} aria-label={ui.label} className="w-[160px]">
       <a
         href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale), slot) : buildMerchantUrl(link)}
         target="_blank"
         rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
         onClick={() => trackAffBanner('aff_banner_click', ctx, { route: routed ? routeProps(routing, offer.id) : undefined, vendor: link.vendor, url: link.url, slot: 1, market: link.market, productKey: offer.productKeys[0], priceShown: false })}
         aria-label={`${offer.copy[locale].headline}: ${label}`}
-        className="group relative block h-[600px] w-[300px] overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
+        className="group relative block h-[600px] w-[160px] overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`${base}.webp`} srcSet={`${base}.webp 1x, ${base}@2x.webp 2x`} width={300} height={600} alt={alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+        <img src={`${base}.webp`} srcSet={`${base}.webp 1x, ${base}@2x.webp 2x`} width={160} height={600} alt={alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
         <span className="absolute bottom-3 end-3 flex items-center">
           <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-lg ring-1 ring-white/60 transition-transform group-hover:scale-110">
             <span className="sr-only">{label}</span>
@@ -527,7 +531,7 @@ function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'l
           </span>
         </span>
       </a>
-      <p className="mt-1 w-[300px] text-[11px] leading-snug text-text-secondary">{ui.disclosure}</p>
+      <p className="mt-1 w-[160px] text-[11px] leading-snug text-text-secondary">{ui.disclosure}</p>
     </aside>
   )
 }
@@ -537,20 +541,20 @@ export function AffiliateSidePanels() {
   const pathname = usePathname() ?? ''
   const locale = localeFromPath(pathname) as BannerLocale
   const plans = bannerPlansFor(pathname)
-  if (plans.length < 2 || plans[0].testGroup === 'internal') return null
+  if (plans.length < 2 || plans[0].testGroup === 'internal' || !AFF_SIDE_PANEL_PAGES.includes(plans[0].group)) return null
   const top = plans[0]
   const mid = plans.find((p) => p.placement === 'AP2')
   const late = plans.find((p) => p.placement === 'AP4')
   // <section>, not <div>: some page wrappers style direct <div> children (border + padding).
-  const show = 'pointer-events-none absolute inset-y-0 hidden w-[300px] min-[1600px]:[@media(min-height:780px)]:block'
+  const show = 'pointer-events-none absolute inset-y-0 hidden w-[160px] min-[1600px]:block'
   return (
     <>
       <section role="presentation" className={show} style={{ right: 'calc(100% + 1.5rem)' }}>
-        <div className="pointer-events-auto sticky top-28"><SidePanel plan={late ?? top} slot={late ? 'late' : undefined} locale={locale} /></div>
+        <div className="pointer-events-auto sticky" style={{ top: STICKY_TOP }}><SidePanel plan={late ?? top} slot={late ? 'late' : undefined} locale={locale} /></div>
       </section>
       {mid && (
         <section role="presentation" className={show} style={{ left: 'calc(100% + 1.5rem)' }}>
-          <div className="pointer-events-auto sticky top-28"><SidePanel plan={mid} slot="mid" locale={locale} /></div>
+          <div className="pointer-events-auto sticky" style={{ top: STICKY_TOP }}><SidePanel plan={mid} slot="mid" locale={locale} /></div>
         </section>
       )}
     </>

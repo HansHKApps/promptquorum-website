@@ -91,3 +91,6 @@ export const AFF_EXTRA_BANNERS: Readonly<Record<string, PageExtras>> = {
   '/power-local-llm/best-monitors-ai-development-2026': { mid: { offer: 'monitor', query: '34 inch ultrawide monitor', anchor: 'ultrawide', src: S('monitor'), alt: 'Computer monitor above a glossy floor with neon rings', v: '-b' } },
   '/local-llms/eu-cloud-gpu-gdpr-2026': { mid: { offer: 'gpu-24gb', query: 'RTX 4090 24GB', anchor: 'RTX4090', ...gpu, v: '-c' } },
 }
+
+/** Pages that get the 300x600 side panels on very wide screens (owner 2026-12-05: test on 2 pages first). Must be keys of AFF_EXTRA_BANNERS. */
+export const AFF_SIDE_PANEL_PAGES: readonly string[] = ['/local-llms/best-laptops-local-llm', '/local-llms/best-amd-gpus-local-llm']
