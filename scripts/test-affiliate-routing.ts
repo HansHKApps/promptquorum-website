@@ -1,12 +1,15 @@
 // Unit tests for country routing (src/lib/affiliate-routing). Run: npm run test:affiliate-routing
 // Covers: own row, related market, same_language_only, language default, global, missing global row, never-empty sweep,
 // tag handling, Ask Hans untagged rule, redirect safety, and that the offer search terms equal the banner catalog.
-import { readFileSync } from 'node:fs'
+import { readFileSync, existsSync } from 'node:fs'
 import { ROUTING_DATA } from '../src/lib/affiliate-routing/data.generated'
 import { buildUrl, resolveDestination, validateRouting, RoutingError } from '../src/lib/affiliate-routing/resolve'
 import { decideRoute, safeInternalPath } from '../src/lib/affiliate-routing/route'
 import { PAGE_QUERIES, pageQueryFor } from '../src/lib/affiliate-routing/page-queries'
 import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_STAGE1 } from '../src/lib/affiliate-banners/rollout'
+import { BANNER_IMAGES, PAGE_BANNER_IMAGES } from '../src/lib/affiliate-banners/images'
+import { AFF_EXTRA_BANNERS } from '../src/lib/affiliate-banners/extra'
+import { bannerPlansFor, bannerIndexAt } from '../src/lib/affiliate-banners/lookup'
 import type { RoutingData } from '../src/lib/affiliate-routing/types'
 
 let failed = 0, total = 0
@@ -102,4 +105,41 @@ check(`every banner page with a shop-search offer has its own search term (missi
 check('locale prefix is ignored for the page term', pageQueryFor('/de/local-llms/multi-gpu-local-llms') === 'RTX 4090 24GB')
 const dq = decideRoute({ offer: 'mini-pc', country: 'DE', lang: 'de', src: 'banner', internal: null, query: 'Strix Halo 128GB mini PC' })
 check('page term replaces the offer default in the shop search link', dq.kind === 'external' && decodeURIComponent(dq.target).includes('Strix Halo 128GB mini PC'), dq.target)
+
+// Extra banners on long pages (extra.ts): each one must refer to something the page names, have its own picture files, and route to its own term.
+const enText = (page: string) => {
+  const [, c, s] = page.split('/')
+  const base = `src/lib/${c}/articles/${s}`
+  const f = existsSync(`${base}.ts`) ? `${base}.ts` : `${base}-2026.ts`
+  if (!existsSync(f)) return ''
+  const t = readFileSync(f, 'utf8'), i = t.search(/\n  en: \{/), rest = t.slice(i + 5), j = rest.search(/\n  (de|es|fr|ja|pt|ar|zh|ko): \{/)
+  return rest.slice(0, j > 0 ? j : undefined)
+}
+const extraProblems: string[] = []
+for (const [page, ex] of Object.entries(AFF_EXTRA_BANNERS)) {
+  const txt = enText(page)
+  if (!txt) extraProblems.push(`${page}: article file not found`)
+  for (const slot of ['mid', 'late'] as const) {
+    const e = ex[slot]; if (!e) continue
+    if (txt && !txt.includes(e.anchor)) extraProblems.push(`${page} ${slot}: anchor "${e.anchor}" not in the page text`)
+    const searchOffer = ROUTING_DATA.matrix.some((r) => r.offer === e.offer && r.tpl.includes('{q}'))
+    if (searchOffer && !e.query) extraProblems.push(`${page} ${slot}: shop-search offer without a term`)
+    if (searchOffer && pageQueryFor(page, slot) !== e.query) extraProblems.push(`${page} ${slot}: /go would not use the term`)
+    const base = e.src.replace('.webp', ''), v = e.v ?? ''
+    for (const sz of ['320x50', '468x60', '728x90']) for (const m of ['', '@2x']) if (!existsSync(`public${base}-strip${v}-${sz}${m}.webp`)) extraProblems.push(`${page} ${slot}: missing picture ${base}-strip${v}-${sz}${m}.webp`)
+  }
+  // every banner on the page looks different: own picture file or composition variant, never the top banner's
+  const top = bannerPlansFor(page)[0]
+  const topImg = PAGE_BANNER_IMAGES[page] ?? BANNER_IMAGES[top.offers[0].id as keyof typeof BANNER_IMAGES]
+  const topKey = topImg ? topImg.src + (PAGE_BANNER_IMAGES[page] ? '' : ['', '-b', '-c'][[...page].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]) : ''
+  const keys = [topKey, ...(['mid', 'late'] as const).map((k) => ex[k]).filter(Boolean).map((e) => e!.src + (e!.v ?? ''))]
+  if (new Set(keys).size !== keys.length) extraProblems.push(`${page}: two banners share the same picture and composition`)
+  const plans = bannerPlansFor(page)
+  const want = ex.late ? 3 : 2
+  if (plans.length !== want) extraProblems.push(`${page}: expected ${want} banner plans, got ${plans.length}`)
+  if (plans.some((p) => p.placement === 'AP3')) extraProblems.push(`${page}: old end banner (AP3) still present`)
+}
+check(`extra banners (${Object.keys(AFF_EXTRA_BANNERS).length} pages): anchors in page text, pictures exist, own terms, plan counts (${extraProblems.join(' | ') || 'none'})`, extraProblems.length === 0)
+check('extra banner term is not used for the top banner and unknown slot falls back safely', pageQueryFor('/local-llms/local-llm-hardware-guide', 'late') === 'RTX 5060 Ti 16GB' && pageQueryFor('/local-llms/best-nas-storage-local-llm', 'late') === null)
+check('banner index by text weight: 40% and 70% land on different sections', (() => { const s = [{ a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }]; const a = bannerIndexAt(s, 0.4)!, b = bannerIndexAt(s, 0.7, a + 1)!; return b > a })())
 process.exit(failed ? 1 : 0)

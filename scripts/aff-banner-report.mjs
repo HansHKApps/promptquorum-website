@@ -98,6 +98,8 @@ L.push('## By locale (treated groups)', '', '| Locale | Banner views | Banner cl
 for (const r of res.byLocale) L.push(`| ${r.key} | ${r.views} | ${r.clicks} | ${wil(r.ctr)} |`)
 L.push('', '## By cluster (treated groups)', '', '| Cluster | Banner views | Banner clicks | CTR |', '|--|--|--|--|')
 for (const r of res.byCluster) L.push(`| ${r.key} | ${r.views} | ${r.clicks} | ${wil(r.ctr)} |`)
+L.push('', '## By page (treated groups): banner views, clicks and click-through rate per view', '', '| Page | Banner views | Banner clicks | CTR (clicks / views) |', '|--|--|--|--|')
+for (const r of res.byPage) L.push(`| ${r.key} | ${r.views} | ${r.clicks} | ${wil(r.ctr)} |`)
 for (const [title, key] of [['Category', 'category'], ['Merchant', 'vendor'], ['Click slot (1 = primary)', 'slot'], ['Placement', 'placement'], ['Device', 'device'], ['Market', 'market']]) {
   const t = shareTable(breakdowns[key])
   if (!t.length) continue

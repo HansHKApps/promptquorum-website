@@ -11,7 +11,7 @@
 
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
-import { bannerMidIndex } from '@/lib/affiliate-banners/lookup'
+import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { useState, useRef, useEffect, Fragment } from 'react'
@@ -1850,7 +1850,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
 
             const visibleKeys = orderedEntries.map(([k]) => k).filter((k) => k !== tldrKey && !directorySlot?.sectionKeys.includes(k))
             const mid = promoMidArticleIndex(visibleKeys.length)
-            const bmid = bannerMidIndex(visibleKeys.length)
+            const visibleSections = orderedEntries.filter(([k]) => k !== tldrKey && !directorySlot?.sectionKeys.includes(k)).map(([, s]) => s)
+            const bmid = bannerIndexAt(visibleSections, 0.4)
+            const bend = bannerIndexAt(visibleSections, 0.7, (bmid ?? 0) + 1)
             const hasRelated = visibleKeys.includes('relatedReading')
 
             const rendered = orderedEntries.map(([key, section]) => {
@@ -1889,6 +1891,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                     el,
                     vi !== -1 && vi === mid ? <PilotPromoSlot key={`${key}-p2`} at="P2" /> : null,
                     vi !== -1 && vi === bmid ? <AffiliateBannerSlot key={`${key}-ap2`} at="AP2" /> : null,
+                    vi !== -1 && vi === bend ? <AffiliateBannerSlot key={`${key}-ap4`} at="AP4" /> : null,
                     vi !== -1 && vi === mid ? <AdTestSlot key={`${key}-t2`} at="P2" /> : null,
                   ]
                 })}

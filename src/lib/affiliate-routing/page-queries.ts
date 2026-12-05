@@ -1,3 +1,5 @@
+import { AFF_EXTRA_BANNERS } from '@/lib/affiliate-banners/extra'
+
 // Shop search term per page (owner 2026-12-05): the banner on a page searches for what that page is about (the page's own pick),
 // not the offer's generic term. Pages without an entry keep the offer default from the routing table. Keys: English path, no locale prefix.
 // Terms are plain product names (no claims, no brand pushing); only used where the shop link has a {q} search slot.
@@ -73,7 +75,9 @@ export const PAGE_QUERIES: Readonly<Record<string, string>> = {
 }
 
 /** Query for a page path as sent by the banner (may carry a locale prefix); null = use the offer default. */
-export function pageQueryFor(page: string | null | undefined): string | null {
+export function pageQueryFor(page: string | null | undefined, slot?: string | null): string | null {
   const path = (page ?? '').replace(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/)/, '')
+  // Extra banners (extra.ts) carry their own term; an unknown slot never falls back to the page's top-banner term.
+  if (slot === 'mid' || slot === 'late') return AFF_EXTRA_BANNERS[path]?.[slot]?.query || null
   return PAGE_QUERIES[path] ?? null
 }

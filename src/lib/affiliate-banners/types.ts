@@ -13,8 +13,8 @@ export type BannerFormat = 'single' | 'compare'
 /** 1 = primary merchant only, 3 = primary plus two more in the market's order. */
 export type MerchantCount = 1 | 3
 export type BannerCell = 'A1' | 'A3' | 'B1' | 'B3'
-/** AP1 after intro/decision guide, AP2 after first compare table (fallback: mid-article), AP3 end of article before related links. */
-export type BannerPlacement = 'AP1' | 'AP2' | 'AP3'
+/** AP1 after intro/decision guide, AP2 after first compare table (fallback: mid-article), AP3 end of article before related links, AP4 after ~70% of the text (extra banners on long pages, see extra.ts). */
+export type BannerPlacement = 'AP1' | 'AP2' | 'AP3' | 'AP4'
 
 export type BannerCategory =
   | 'gpu' | 'mini-pc' | 'laptop' | 'mac' | 'cloud-gpu' | 'nas' | 'router-hub' | 'solar' | 'software' | 'vpn' | 'monitor' | 'sbc' | 'dev-tools' | 'enterprise' | 'hosting' | 'courses' | 'affiliate-tools' | 'thermostat' | 'memory' | 'other'

@@ -163,14 +163,14 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
   const ui = BANNER_UI[locale]
   const copy = offer.copy[locale]
   const link = offer.merchantsByLocale[locale][0]
-  const img = PAGE_BANNER_IMAGES[plan.group] ?? BANNER_IMAGES[offer.id as OfferId]!
+  const img = plan.extra ?? PAGE_BANNER_IMAGES[plan.group] ?? BANNER_IMAGES[offer.id as OfferId]!
   const pathname = usePathname() ?? ''
   const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
   const routed = ROUTING_ON && routing !== null
   const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
   const base = img.src.replace('.webp', '')
   // Three compositions per picture (centred, left, zoomed right) so the strips do not all look the same; stable per page.
-  const v = PAGE_BANNER_IMAGES[plan.group] ? '' : ['', '-b', '-c'][[...plan.group].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]
+  const v = plan.extra ? (plan.extra.v ?? '') : PAGE_BANNER_IMAGES[plan.group] ? '' : ['', '-b', '-c'][[...plan.group].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]
   return (
     <aside
       ref={innerRef}
@@ -183,7 +183,7 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
       className="relative mx-auto my-3 w-full max-w-[728px]"
     >
       <a
-        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
+        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale), plan.extra ? (plan.placement === 'AP4' ? 'late' : 'mid') : undefined) : buildMerchantUrl(link)}
         target="_blank"
         rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
         onClick={() => onClick(offer, link, 1, routed ? routeProps(routing, offer.id) : undefined)}

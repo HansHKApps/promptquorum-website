@@ -19,7 +19,7 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ offer: stri
   const internal = safeInternalPath(sp.get('internal'))
   const headers = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' }
   if (!ROUTING_DATA.offers.includes(offer)) return NextResponse.redirect(new URL(internal ?? '/', req.nextUrl.origin), { status: 302, headers })
-  const d = decideRoute({ offer, country: req.headers.get('x-vercel-ip-country'), lang, src, internal, query: pageQueryFor(sp.get('page')) })
+  const d = decideRoute({ offer, country: req.headers.get('x-vercel-ip-country'), lang, src, internal, query: pageQueryFor(sp.get('page'), sp.get('slot')) })
   const to = d.kind === 'internal' ? new URL(d.target, req.nextUrl.origin) : new URL(d.target)
   return NextResponse.redirect(to, { status: 302, headers })
 }
