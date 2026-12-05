@@ -365,6 +365,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'genoffice':                              'genoffice',
   'sentient-os':                            'sentient-os',
   'webai':                                  'webai',
+  'local-ai-nuracode':                      'local-ai-nuracode',
   'rowboat':                                'rowboat',
 }
 
