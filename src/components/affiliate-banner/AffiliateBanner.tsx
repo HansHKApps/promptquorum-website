@@ -164,10 +164,8 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
   const copy = offer.copy[locale]
   const link = offer.merchantsByLocale[locale][0]
   const img = BANNER_IMAGES[offer.id as OfferId]!
-  const pathname = usePathname() ?? ''
-  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
-  const routed = ROUTING_ON && routing !== null
-  const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
+  const label = ui.cta.replace('{vendor}', link.vendor)
+  const base = img.src.replace('.webp', '')
   return (
     <aside
       ref={innerRef}
@@ -177,22 +175,26 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
       data-aff-cell={plan.cell}
       data-aff-placement={plan.placement}
       aria-label={ui.label}
-      className="relative mx-auto my-4 min-h-[100px] max-w-[728px] sm:min-h-[110px]"
+      className="relative mx-auto my-3 h-[50px] w-full max-w-[728px] sm:h-[60px] md:h-[90px]"
     >
       <a
-        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
+        href={buildMerchantUrl(link)}
         target="_blank"
-        rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
-        onClick={() => onClick(offer, link, 1, routed ? routeProps(routing, offer.id) : undefined)}
+        rel={merchantRel(link)}
+        onClick={() => onClick(offer, link, 1, undefined)}
         aria-label={`${copy.headline}: ${label}`}
-        className={`group relative block overflow-hidden rounded-xl bg-[#0b0618] shadow-lg ring-1 ring-fuchsia-400/50 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-white ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}
+        className="group relative block h-full w-full overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 768px) 100vw, 768px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="aspect-[16/5] w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03] sm:aspect-[728/110]" />
-        <span className="absolute inset-x-0 bottom-0 flex items-end justify-end p-2 sm:p-3">
-          <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-xl ring-2 ring-white/60 transition-transform group-hover:scale-110 sm:h-11 sm:w-11">
+        <picture>
+          <source media="(min-width: 768px)" srcSet={`${base}-strip-728x90.webp 1x, ${base}-strip-728x90@2x.webp 2x`} />
+          <source media="(min-width: 640px)" srcSet={`${base}-strip-468x60.webp 1x, ${base}-strip-468x60@2x.webp 2x`} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`${base}-strip-320x50.webp`} srcSet={`${base}-strip-320x50.webp 1x, ${base}-strip-320x50@2x.webp 2x`} alt={img.alt} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+        </picture>
+        <span className="absolute inset-y-0 end-2 flex items-center">
+          <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-lg ring-1 ring-white/60 transition-transform group-hover:scale-110 md:h-10 md:w-10">
             <span className="sr-only">{label}</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 sm:h-6 sm:w-6" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="20" r="1.4" /><circle cx="17" cy="20" r="1.4" /><path d="M2 3h2.5l2.2 11h10.6L19.5 7H5.4" /></svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 md:h-5 md:w-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="20" r="1.4" /><circle cx="18" cy="20" r="1.4" /><path d="M2 3h3l2.4 11.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 7H6" /></svg>
             <svg aria-hidden="true" viewBox="0 0 24 24" className="-ms-1 -mt-3 h-3 w-3" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
           </span>
         </span>
