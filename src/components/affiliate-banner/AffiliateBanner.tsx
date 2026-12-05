@@ -25,6 +25,7 @@ import { bannerPlansFor, type BannerPlan } from '@/lib/affiliate-banners/lookup'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
 import { trackAffBanner, type AffBannerContext } from '@/lib/tracking/affiliate-banner'
 import { localeFromPath } from '@/lib/tracking/promo'
+import { localizeProviderUrl } from '@/lib/provider-locale-urls'
 import { CategoryIcon } from './CategoryIcon'
 
 const ArrowIcon = () => (
@@ -250,7 +251,7 @@ function VpnBrandBanner({ plan, offer, locale, innerRef, onClick }: { plan: Bann
               <img src={b.src} srcSet={`${b.src.replace('.webp', '-480.webp')} 480w, ${b.src} 960w, ${b.src.replace('.webp', '-1440.webp')} 1440w`} sizes="(max-width: 639px) 92vw, 320px" alt={b.alt} width={1920} height={1088} loading="lazy" decoding="async" className="h-full w-full object-contain" style={FEATHER_STYLE} />
             </div>
             <a
-              href={buildMerchantUrl(b.link)}
+              href={buildMerchantUrl({ ...b.link, url: localizeProviderUrl(b.link.url, locale) })}
               target="_blank"
               rel={merchantRel(b.link)}
               onClick={() => onClick(offer, b.link, i + 1)}

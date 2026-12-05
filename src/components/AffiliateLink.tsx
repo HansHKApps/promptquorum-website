@@ -1,6 +1,7 @@
 'use client'
 
 import { affiliateRelFor, trackAffiliateClick } from '@/lib/tracking/affiliate'
+import { localizeProviderUrl } from '@/lib/provider-locale-urls'
 import {
   AFFILIATE_LINK_MARKER,
   getAffiliateProduct,
@@ -84,7 +85,8 @@ export function AffiliateLink({
   // Resolve from the central catalog when a productKey is supplied; explicit
   // props always win if both are passed.
   const product = productKey ? getAffiliateProduct(productKey) : undefined
-  const resolvedUrl = url ?? product?.url
+  // Local-language page of the provider when one exists (owner rule: local versions always).
+  const resolvedUrl = localizeProviderUrl(url ?? product?.url ?? '', lang) || undefined
   const resolvedName = productName ?? product?.label
   const resolvedCategory = productCategory ?? product?.category
   const resolvedPrice = priceRange ?? product?.priceRange
