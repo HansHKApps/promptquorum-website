@@ -490,8 +490,10 @@ const PANEL_NAME: Partial<Record<string, string>> = {
   'solar-kit': 'solar-kit', vpn: 'vpn', monitor: 'monitor', 'cloud-gpu': 'cloud-gpu',
 }
 
-// Pinned 7rem from the top; on a window shorter than panel + caption (~47rem, caption wraps to several lines at 160 px) the pin moves up so the BOTTOM (button and caption) stays in view.
-const STICKY_TOP = 'min(7rem, calc(100vh - 47rem))'
+// The panel follows the scroll and sits vertically centred in the window, never under the header and never cut off: its height shrinks on short
+// windows (600 px at most) so panel + caption (~5rem) always fit between the header (5.5rem) and the bottom edge.
+const PANEL_H = 'min(600px, max(260px, calc(100vh - 14rem)))'
+const STICKY_STYLE = { ['--ph' as string]: PANEL_H, top: 'max(5.5rem, calc((100vh - var(--ph) - 5rem) / 2))' } as React.CSSProperties
 
 function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'late'; locale: BannerLocale }) {
   const ref = useRef<HTMLElement>(null)
@@ -519,7 +521,7 @@ function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'l
         rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
         onClick={() => trackAffBanner('aff_banner_click', ctx, { route: routed ? routeProps(routing, offer.id) : undefined, vendor: link.vendor, url: link.url, slot: 1, market: link.market, productKey: offer.productKeys[0], priceShown: false })}
         aria-label={`${offer.copy[locale].headline}: ${label}`}
-        className="group relative block h-[600px] w-[160px] overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
+        className="group relative block h-[var(--ph)] w-[160px] overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={`${base}.webp`} srcSet={`${base}.webp 1x, ${base}@2x.webp 2x`} width={160} height={600} alt={alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
@@ -536,12 +538,13 @@ function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'l
   )
 }
 
-/** Left and right panel columns. Place as the first child of the positioned (relative) page-content wrapper (max-w-3xl), so they span the whole page text from the title down. */
+/** One side panel column (left or right, per AFF_SIDE_PANEL_PAGES). Place as the first child of the positioned (relative) page-content wrapper (max-w-3xl), so they span the whole page text from the title down. */
 export function AffiliateSidePanels() {
   const pathname = usePathname() ?? ''
   const locale = localeFromPath(pathname) as BannerLocale
   const plans = bannerPlansFor(pathname)
-  if (plans.length < 2 || plans[0].testGroup === 'internal' || !AFF_SIDE_PANEL_PAGES.includes(plans[0].group)) return null
+  if (plans.length < 1 || plans[0].testGroup === 'internal' || !AFF_SIDE_PANEL_PAGES[plans[0].group]) return null
+  const side = AFF_SIDE_PANEL_PAGES[plans[0].group]
   const top = plans[0]
   const mid = plans.find((p) => p.placement === 'AP2')
   const late = plans.find((p) => p.placement === 'AP4')
@@ -549,12 +552,14 @@ export function AffiliateSidePanels() {
   const show = 'pointer-events-none absolute inset-y-0 hidden w-[160px] min-[1600px]:block'
   return (
     <>
-      <section role="presentation" className={show} style={{ right: 'calc(100% + 1.5rem)' }}>
-        <div className="pointer-events-auto sticky" style={{ top: STICKY_TOP }}><SidePanel plan={late ?? top} slot={late ? 'late' : undefined} locale={locale} /></div>
-      </section>
-      {mid && (
+      {side === 'left' && (
+        <section role="presentation" className={show} style={{ right: 'calc(100% + 1.5rem)' }}>
+          <div className="pointer-events-auto sticky" style={STICKY_STYLE}><SidePanel plan={late ?? top} slot={late ? 'late' : undefined} locale={locale} /></div>
+        </section>
+      )}
+      {side === 'right' && (
         <section role="presentation" className={show} style={{ left: 'calc(100% + 1.5rem)' }}>
-          <div className="pointer-events-auto sticky" style={{ top: STICKY_TOP }}><SidePanel plan={mid} slot="mid" locale={locale} /></div>
+          <div className="pointer-events-auto sticky" style={STICKY_STYLE}><SidePanel plan={mid ?? top} slot={mid ? 'mid' : undefined} locale={locale} /></div>
         </section>
       )}
     </>

@@ -140,7 +140,22 @@ for (const [page, ex] of Object.entries(AFF_EXTRA_BANNERS)) {
   if (plans.some((p) => p.placement === 'AP3')) extraProblems.push(`${page}: old end banner (AP3) still present`)
 }
 check(`extra banners (${Object.keys(AFF_EXTRA_BANNERS).length} pages): anchors in page text, pictures exist, own terms, plan counts (${extraProblems.join(' | ') || 'none'})`, extraProblems.length === 0)
-check('side panels: exactly the 2 test pages, both have extra banners', AFF_SIDE_PANEL_PAGES.length === 2 && AFF_SIDE_PANEL_PAGES.every((p) => !!AFF_EXTRA_BANNERS[p]))
+{
+  const PANEL_OFFER_PIC: Record<string, string> = { 'gpu-24gb': 'gpu', 'gpu-budget': 'gpu', 'mini-pc': 'mini-pc', mac: 'mac', 'memory-storage': 'memory-storage', nas: 'nas', laptop: 'laptop', 'solar-kit': 'solar-kit', vpn: 'vpn', monitor: 'monitor', 'cloud-gpu': 'cloud-gpu' }
+  const sp = Object.entries(AFF_SIDE_PANEL_PAGES)
+  const problems: string[] = []
+  for (const [page] of sp) {
+    for (const loc of ['', '/de', '/ar', '/ko']) {
+      const plans = bannerPlansFor(loc + page)
+      const offer = plans[0]?.offers[0]?.id
+      if (!plans.length || plans[0].testGroup === 'internal') problems.push(`${page}: no banner plan`)
+      else if (!offer || !PANEL_OFFER_PIC[offer]) problems.push(`${page}: offer ${offer} has no panel picture`)
+      else for (const sfx of ['', '@2x']) if (!existsSync(`public/images/aff-banner/panel-${PANEL_OFFER_PIC[offer]}-160x600${sfx}.webp`)) problems.push(`${page}: panel picture missing`)
+    }
+  }
+  const left = sp.filter(([, s]) => s === 'left').length
+  check(`side panels: 60 pages, 30 left and 30 right, one side each, every page has a top banner with a panel picture (${problems.slice(0, 3).join(' | ') || 'none'})`, sp.length === 60 && left === 30 && sp.length - left === 30 && problems.length === 0 && AFF_SIDE_PANEL_PAGES['/local-llms/best-laptops-local-llm'] === 'left' && AFF_SIDE_PANEL_PAGES['/local-llms/best-amd-gpus-local-llm'] === 'right')
+}
 check('extra banner term is not used for the top banner and unknown slot falls back safely', pageQueryFor('/local-llms/local-llm-hardware-guide', 'late') === 'RTX 5060 Ti 16GB' && pageQueryFor('/local-llms/best-nas-storage-local-llm', 'late') === null)
 check('banner index by text weight: 40% and 70% land on different sections', (() => { const s = [{ a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }]; const a = bannerIndexAt(s, 0.4)!, b = bannerIndexAt(s, 0.7, a + 1)!; return b > a })())
 process.exit(failed ? 1 : 0)
