@@ -1546,6 +1546,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
         </div>
         )}
 
+        <AffiliateBannerSlot at="AP1" />
+
         {/* Lead Answer Block — canonical definition for AI crawlers (Rule 31) */}
         {(!isDirectoryPage || directoryLeadIsSeparate) && article.leadAnswerBlock && (
           <div className={isDirectoryPage ? 'mb-8 rounded-2xl border border-hub-azure-edge bg-hub-azure-tint px-5 py-4' : skinCls.leadBlockCompact}>
@@ -1823,7 +1825,6 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
         {/* Sections */}
         <PilotPromoSlot at="P1" />
         <AdTestSlot at="P1" />
-        <AffiliateBannerSlot at="AP1" />
         <PilotPromoSlot at="P5" />
         <article className={`key-takeaways-container ${skinCls.sections}`}>
           {(() => {

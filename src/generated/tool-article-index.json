@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 207,
+    "totalCount": 208,
     "capped": true
   },
   "vLLM": {
@@ -5374,7 +5374,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 33,
+    "totalCount": 34,
     "capped": true
   },
   "faster-whisper": {
@@ -7142,9 +7142,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "off-grid-ai-review",
-        "title": "Off Grid AI Review: Cross-Platform Local AI for iOS, Android, macOS, and Windows",
+        "title": "Off Grid AI Review: Local AI for iOS, Android, macOS, Windows and Linux",
         "url": "/power-local-llm/off-grid-ai-review",
-        "dateModified": "2026-09-12",
+        "dateModified": "2026-12-04",
         "tier": "about"
       },
       {
@@ -12539,6 +12539,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "off-grid-ai-review",
+        "title": "Off Grid AI Review: Local AI for iOS, Android, macOS, Windows and Linux",
+        "url": "/power-local-llm/off-grid-ai-review",
+        "dateModified": "2026-12-04",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "blorple-review",
         "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
         "url": "/power-local-llm/blorple-review",
@@ -12562,7 +12570,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "Linkwarden": {
