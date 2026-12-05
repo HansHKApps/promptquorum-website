@@ -15,6 +15,7 @@ const SEGMENTS: Record<string, Partial<Record<Lang, string>>> = {
   'www.expressvpn.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ar: 'ar', ja: 'jp', ko: 'kr' },
   'surfshark.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh' },
   'protonvpn.com': { de: 'de', fr: 'fr', es: 'es-419', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh', ar: 'ar' },
+  'elevenlabs.io': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ja: 'ja', ko: 'ko', zh: 'zh' },
   'nordvpn.com': { de: 'de', es: 'es', fr: 'fr', pt: 'pt-br', ja: 'ja', ko: 'ko', ar: 'ar', zh: 'zh' },
   'mullvad.net': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ja: 'ja', ko: 'ko', zh: 'zh-hans', ar: 'ar' },
 }
@@ -25,6 +26,7 @@ const ORIGINS: Record<string, string> = {
   'protonvpn.com': 'https://protonvpn.com',
   'mullvad.net': 'https://mullvad.net',
   'nordvpn.com': 'https://nordvpn.com',
+  'elevenlabs.io': 'https://elevenlabs.io',
 }
 
 const HOST_ALIASES: Record<string, string> = {
@@ -33,7 +35,11 @@ const HOST_ALIASES: Record<string, string> = {
   'www.protonvpn.com': 'protonvpn.com',
   'www.mullvad.net': 'mullvad.net',
   'www.nordvpn.com': 'nordvpn.com',
+  'www.elevenlabs.io': 'elevenlabs.io',
 }
+
+/** Hosts localized ONLY where the picture-button test runs (scoped = true), so no other page changes. */
+const SCOPED_ONLY = new Set(['elevenlabs.io'])
 
 /** NordVPN's confirmed form has a trailing slash (nordvpn.com/de/). */
 const ROOT_SLASH = new Set(['nordvpn.com'])
@@ -42,13 +48,14 @@ const ROOT_SLASH = new Set(['nordvpn.com'])
  * Known VPN provider -> that provider's homepage in the visitor's language (or the general homepage when it has no page in
  * that language). Anything else (unknown host) is returned unchanged.
  */
-export function localizeProviderUrl(url: string, lang: string): string {
+export function localizeProviderUrl(url: string, lang: string, scoped = false): string {
   if (!url) return url
   let u: URL
   try { u = new URL(url) } catch { return url }
   const host = HOST_ALIASES[u.hostname.toLowerCase()] ?? u.hostname.toLowerCase()
   const origin = ORIGINS[host]
   if (!origin) return url
+  if (SCOPED_ONLY.has(host) && !scoped) return url
   const seg = SEGMENTS[host]?.[lang as Lang]
   if (lang === 'en' || !seg) return origin
   return `${origin}/${seg}${ROOT_SLASH.has(host) ? '/' : ''}`

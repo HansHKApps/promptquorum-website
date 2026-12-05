@@ -9,6 +9,8 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { CopyButton } from '@/components/CopyButton'
 import { AffiliateLink } from '@/components/AffiliateLink'
+import { PictureButtonsContext } from '@/components/PictureButtonsContext'
+import { PICTURE_BUTTON_PAGES } from '@/lib/picture-buttons'
 import { AffiliateCard, AffiliateLinkGroup, placeCards } from '@/components/AffiliateLinkGroup'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks } from '@/lib/tracking/affiliate'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
@@ -510,7 +512,15 @@ function FaqSection({ title, faqs, lang: _lang }: { title?: string; faqs: Array<
   )
 }
 
-export function PromptBitesPostClient({ slug, lang, articleData, availableLangs, siblingTitles }: Props) {
+export function PromptBitesPostClient(props: Props) {
+  return (
+    <PictureButtonsContext.Provider value={PICTURE_BUTTON_PAGES.has(props.slug)}>
+      <PromptBitesPostClientInner {...props} />
+    </PictureButtonsContext.Provider>
+  )
+}
+
+function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, siblingTitles }: Props) {
   const article = articleData?.[lang] ?? articleData?.['en']
 
   if (!article) {
