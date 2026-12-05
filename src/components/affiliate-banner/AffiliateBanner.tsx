@@ -17,7 +17,7 @@ import { goHref, routeProps, useRouteMeta, type RouteMeta } from '@/lib/affiliat
 import { AFF_RESERVED_HEIGHT, AFF_VIEW_MIN_MS, AFF_VIEW_THRESHOLD } from '@/lib/affiliate-banners/config'
 import { BANNER_UI, INTERNAL_UI, type OfferId } from '@/lib/affiliate-banners/copy'
 import { OFFER_TABLE } from '@/lib/affiliate-banners/offer-table.generated'
-import { BANNER_IMAGES, PHOTO_CREDIT } from '@/lib/affiliate-banners/images'
+import { BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet } from '@/lib/affiliate-banners/images'
 import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
 import type { BannerPlan } from '@/lib/affiliate-banners/lookup'
@@ -56,11 +56,11 @@ function PhotoStage({ offer, locale, compare, played }: { offer: BannerOffer; lo
     <div className={`relative ${compare ? '' : 'sm:rotate-2'} ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}>
       {badge}
       <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl ring-1 ring-white/60">
-        <div className={`relative overflow-hidden rounded-xl bg-white ${compare ? 'aspect-[2/1] sm:aspect-[3/2]' : 'aspect-[4/3]'}`}>
+        <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-white">
           {img ? (
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img.src} alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+              <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 639px) 40vw, (min-width: 1360px) 256px, 480px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="h-full w-full object-cover" />
               <a
                 href={img.page}
                 target="_blank"
@@ -91,7 +91,7 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
   const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
   const anyPrice = links.find((l) => priceIsShowable(l))
   const buttons = (
-    <div className="flex flex-wrap gap-2">
+    <div className="col-span-2 row-start-2 flex flex-wrap gap-2 sm:col-auto sm:row-auto">
       {links.map((link, i) => {
         const primary = i === 0
         const routed = primary && ROUTING_ON && routing !== null
@@ -118,25 +118,25 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
     </div>
   )
   const text = (
-    <div className="flex min-w-0 flex-col gap-3">
-      <p className={`font-black leading-tight tracking-tight ${compare ? 'text-xl sm:text-2xl' : 'text-2xl sm:text-4xl'}`}>{copy.headline}</p>
-      <p className={`leading-relaxed text-white ${compare ? 'hidden text-base sm:block' : 'text-base sm:text-lg'}`}>{copy.reason}</p>
-      {anyPrice?.priceRange && <span className="inline-block w-fit rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-semibold">{anyPrice.priceRange}</span>}
+    <div className="contents sm:flex sm:min-w-0 sm:flex-col sm:gap-3">
+      <p className={`col-start-2 row-start-1 self-center font-black leading-tight tracking-tight sm:col-auto sm:row-auto sm:self-auto ${compare ? 'text-base min-[420px]:text-lg sm:text-2xl' : 'text-lg min-[420px]:text-xl sm:text-4xl'}`}>{copy.headline}</p>
+      <p className={`hidden leading-relaxed text-white sm:block ${compare ? 'text-base' : 'text-base sm:text-lg'}`}>{copy.reason}</p>
+      {anyPrice?.priceRange && <span className="col-span-2 inline-block w-fit rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-semibold">{anyPrice.priceRange}</span>}
       {buttons}
     </div>
   )
   if (compare) {
     return (
-      <div className="relative flex flex-col gap-4 rounded-2xl bg-black/25 p-3 ring-1 ring-white/25 sm:p-4">
-        <PhotoStage offer={offer} locale={locale} compare played={played} />
+      <div className="relative grid grid-cols-[38%_1fr] items-center gap-x-3 gap-y-2 rounded-2xl bg-black/25 p-2.5 ring-1 ring-white/25 sm:flex sm:flex-col sm:gap-4 sm:p-4">
+        <div className="col-start-1 row-start-1 sm:col-auto sm:row-auto"><PhotoStage offer={offer} locale={locale} compare played={played} /></div>
         {text}
       </div>
     )
   }
   return (
-    <div className="relative grid items-center gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
-      <div className="order-2 sm:order-1">{text}</div>
-      <div className="order-1 sm:order-2">
+    <div className="relative grid grid-cols-[38%_1fr] items-center gap-x-3 gap-y-3 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
+      {text}
+      <div className="col-start-1 row-start-1 sm:col-start-2">
         <PhotoStage offer={offer} locale={locale} compare={false} played={played} />
       </div>
     </div>
@@ -146,8 +146,12 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
 const ROUTING_ON = bannerRoutingOn()
 
 export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
-  if (plan.internalCategory) return <InternalBanner plan={plan} locale={locale} />
-  return <ShopBanner plan={plan} locale={locale} />
+  return (
+    <>
+      {plan.internalCategory ? <InternalBanner plan={plan} locale={locale} /> : <ShopBanner plan={plan} locale={locale} />}
+      {plan.bannerSlot === 'top' && <Rail plan={plan} locale={locale} />}
+    </>
+  )
 }
 
 function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
@@ -227,7 +231,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
       data-aff-placement={plan.placement}
       aria-label={ui.label}
       style={{ ['--aff-h' as string]: `${hMobile}px`, ['--aff-h-sm' as string]: `${hDesktop}px` }}
-      className="relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-4 text-white shadow-2xl ring-2 ring-hub-indigo-edge motion-reduce:ring-white/80 sm:min-h-[var(--aff-h-sm)] sm:p-8"
+      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-4 text-white shadow-2xl ring-2 ring-hub-indigo-edge motion-reduce:ring-white/80 sm:min-h-[var(--aff-h-sm)] sm:p-8 ${plan.bannerSlot === 'top' ? 'min-[1360px]:hidden' : ''}`}
     >
       {/* One-shot effects (transform/opacity only). Hidden from assistive tech, never block clicks. */}
       <span aria-hidden="true" className={`pointer-events-none absolute inset-0 rounded-2xl opacity-0 ring-2 ring-white/80 ${played ? 'motion-safe:animate-aff-glow' : ''}`} />
@@ -284,7 +288,7 @@ function InternalBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLoca
   return (
     <aside ref={ref} dir={locale === 'ar' ? 'rtl' : undefined} lang={locale === 'pt' ? 'pt-BR' : locale} data-aff-banner={plan.group} data-aff-cell="A1" data-aff-placement={plan.placement} data-aff-test-group="internal"
       aria-label={ui.label} style={{ ['--aff-h' as string]: '300px', ['--aff-h-sm' as string]: '240px' }}
-      className="relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-5 text-white shadow-2xl sm:min-h-[var(--aff-h-sm)] sm:p-8">
+      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-5 text-white shadow-2xl sm:min-h-[var(--aff-h-sm)] sm:p-8 ${plan.bannerSlot === 'top' ? 'min-[1360px]:hidden' : ''}`}>
       <p className="text-2xl font-black leading-tight tracking-tight sm:text-4xl">{row?.labels[locale] ?? row?.labels.en ?? ''}</p>
       <p className="text-base leading-relaxed text-white sm:text-lg">{ui.reason}</p>
       <div>
@@ -296,6 +300,115 @@ function InternalBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLoca
       </div>
       <p className="relative text-xs leading-relaxed text-white">
         <span className="me-2 inline-block rounded-full bg-white/20 px-2 py-0.5 font-bold uppercase tracking-wide">{ui.tag}</span>
+        {ui.disclosure}
+      </p>
+    </aside>
+  )
+}
+
+/** Side rail (order 2026-12-05, section 7): from 1,360 px viewport width the top banner moves from the text into a 256 px column beside the article. */
+const RAIL_STYLE = { insetInlineStart: 'calc(50% + 25rem)' } as const
+
+function useBannerView(ref: React.RefObject<HTMLElement | null>, ctx: AffBannerContext) {
+  const ctxRef = useRef(ctx)
+  useEffect(() => { ctxRef.current = ctx })
+  useEffect(() => {
+    const el = ref.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    let timer: ReturnType<typeof setTimeout> | undefined
+    let done = false
+    const io = new IntersectionObserver(([entry]) => {
+      if (done) return
+      if (entry.isIntersecting && entry.intersectionRatio >= AFF_VIEW_THRESHOLD) {
+        timer ??= setTimeout(() => { done = true; trackAffBanner('aff_banner_view', ctxRef.current); io.disconnect() }, AFF_VIEW_MIN_MS)
+      } else if (timer) { clearTimeout(timer); timer = undefined }
+    }, { threshold: [0, AFF_VIEW_THRESHOLD, 1] })
+    io.observe(el)
+    return () => { if (timer) clearTimeout(timer); io.disconnect() }
+  }, [ref])
+}
+
+function RailOffer({ offer, locale, ctx }: { offer: BannerOffer; locale: BannerLocale; ctx: AffBannerContext }) {
+  const ui = BANNER_UI[locale]
+  const copy = offer.copy[locale]
+  const link = offer.merchantsByLocale[locale][0]
+  const img = BANNER_IMAGES[offer.id as OfferId]
+  const pathname = usePathname() ?? ''
+  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
+  if (!link) return null
+  const routed = ROUTING_ON && routing !== null
+  const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
+  return (
+    <div className="relative flex flex-col gap-2">
+      <div className="overflow-hidden rounded-xl bg-white p-1 ring-1 ring-white/60">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-white">
+          {img ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="256px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+          ) : (
+            <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-hub-orange to-hub-indigo text-white"><CategoryIcon category={offer.category} className="h-16 w-16" /></div>
+          )}
+        </div>
+      </div>
+      <p className="text-base font-black leading-snug">{copy.headline}</p>
+      <a
+        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
+        target="_blank"
+        rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
+        onClick={() =>
+          trackAffBanner('aff_banner_click', ctx, { route: routed ? routeProps(routing, offer.id) : undefined, vendor: link.vendor, url: link.url, slot: 1, market: link.market, productKey: offer.productKeys[0], priceShown: false })
+        }
+        className="inline-flex items-center justify-center gap-2 rounded-xl bg-hub-orange px-4 py-3 text-sm font-black text-white shadow-xl ring-2 ring-white/70 after:absolute after:inset-0 after:z-[5] after:content-[''] hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+      >
+        <span>{label}</span>
+        <ArrowIcon />
+      </a>
+    </div>
+  )
+}
+
+function Rail({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
+  const ref = useRef<HTMLElement>(null)
+  const ui = plan.internalCategory ? INTERNAL_UI[locale] : BANNER_UI[locale]
+  const first = plan.offers[0]
+  const ctx: AffBannerContext = {
+    bannerId: `${plan.group.split('/').pop()}:${plan.internalCategory ? 'internal-' + plan.internalCategory : first?.id}`,
+    cell: plan.cell, format: 'single', merchantCount: 1, placement: plan.placement, phase: plan.phase, category: first?.category ?? 'other',
+    testGroup: plan.testGroup, bannerSlot: 'rail', bannerCount: plan.bannerCount,
+  }
+  useBannerView(ref, ctx)
+  const row = plan.internalCategory ? OFFER_TABLE.find((r) => r.key === plan.internalCategory) : undefined
+  const path = row?.page ?? '/'
+  const href = locale === 'en' ? path : `/${locale}${path === '/' ? '' : path}`
+  return (
+    <aside
+      ref={ref}
+      dir={locale === 'ar' ? 'rtl' : undefined}
+      lang={locale === 'pt' ? 'pt-BR' : locale}
+      data-aff-banner={plan.group}
+      data-aff-rail="true"
+      data-aff-test-group={plan.testGroup}
+      aria-label={ui.label}
+      style={RAIL_STYLE}
+      className="fixed top-28 z-30 hidden max-h-[calc(100vh-8rem)] w-64 flex-col gap-3 overflow-hidden rounded-2xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-3 text-white shadow-2xl ring-2 ring-hub-indigo-edge min-[1360px]:flex"
+    >
+      {plan.internalCategory ? (
+        <div className="relative flex flex-col gap-2">
+          <p className="text-lg font-black leading-snug">{row?.labels[locale] ?? row?.labels.en ?? ''}</p>
+          <a
+            href={href}
+            onClick={() => trackAffBanner('aff_banner_click', ctx, { vendor: 'PromptQuorum', url: `https://www.promptquorum.com${href}`, slot: 1, market: 'global', productKey: plan.internalCategory ?? 'internal', priceShown: false, route: { route_step: 'internal', has_tag: false } })}
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-hub-orange px-4 py-3 text-sm font-black text-white shadow-xl ring-2 ring-white/70 after:absolute after:inset-0 after:z-[5] after:content-[''] hover:brightness-110"
+          >
+            <span>{(ui as (typeof INTERNAL_UI)['en']).cta}</span>
+            <ArrowIcon />
+          </a>
+        </div>
+      ) : (
+        plan.offers.map((o) => <RailOffer key={o.id} offer={o} locale={locale} ctx={ctx} />)
+      )}
+      <p className="text-[11px] leading-snug text-white">
+        <span className="me-1.5 inline-block rounded-full bg-white/20 px-1.5 py-0.5 font-bold uppercase tracking-wide">{ui.tag}</span>
         {ui.disclosure}
       </p>
     </aside>

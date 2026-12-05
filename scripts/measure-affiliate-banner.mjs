@@ -18,7 +18,7 @@ const WIDTHS = process.env.WIDTHS ? process.env.WIDTHS.split(',').map(Number) : 
 const pick = {}
 for (const [p, e] of Object.entries(AFF_BANNER_GROUPS)) { pick[e.cell] ??= p }
 const pages = process.env.ALL ? Object.keys(AFF_BANNER_GROUPS) : Object.values(pick) // ALL=1 measures all 60 groups
-const browser = await chromium.launch()
+const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME, headless: true } : {})
 const rows = []
 for (const w of WIDTHS) {
   const ctx = await browser.newContext({ viewport: { width: w, height: 900 }, reducedMotion: 'reduce' })
