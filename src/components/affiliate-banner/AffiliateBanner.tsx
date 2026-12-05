@@ -164,7 +164,10 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
   const copy = offer.copy[locale]
   const link = offer.merchantsByLocale[locale][0]
   const img = BANNER_IMAGES[offer.id as OfferId]!
-  const label = ui.cta.replace('{vendor}', link.vendor)
+  const pathname = usePathname() ?? ''
+  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
+  const routed = ROUTING_ON && routing !== null
+  const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
   const base = img.src.replace('.webp', '')
   return (
     <aside
@@ -178,10 +181,10 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
       className="relative mx-auto my-3 w-full max-w-[728px]"
     >
       <a
-        href={buildMerchantUrl(link)}
+        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
         target="_blank"
-        rel={merchantRel(link)}
-        onClick={() => onClick(offer, link, 1, undefined)}
+        rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
+        onClick={() => onClick(offer, link, 1, routed ? routeProps(routing, offer.id) : undefined)}
         aria-label={`${copy.headline}: ${label}`}
         className="group relative block h-[50px] w-full overflow-hidden rounded-md sm:h-[60px] md:h-[90px] bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
       >
