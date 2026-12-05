@@ -1,6 +1,7 @@
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { AFF_BANNER_CONTROLS, AFF_BANNER_GROUPS } from './assignment'
 import { AFF_BANNERS_ON, AFF_BANNER_OPT_OUT, AFF_BANNER_PHASE } from './config'
+import { AFF_EXTRA_BANNERS, type ExtraBanner } from './extra'
 import { getBannerOffer } from './offers'
 import { AFF_BANNER_PAGE_OFFERS } from './page-offers'
 import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_SECOND_MIN_WORDS, AFF_ROLLOUT_STAGE1 } from './rollout'
@@ -29,16 +30,18 @@ export interface BannerPlan {
   offers: BannerOffer[]
   /** pilot = the 72 treated pages; rollout = every other live affiliate page; internal = internal banner (no shop). */
   testGroup: TestGroup
-  /** 'top' = first banner; 'second' = AP3 banner on long pages. */
+  /** 'top' = first banner; 'second' = every further banner (AP2 ~40%, AP3 end, AP4 ~70%). */
   bannerSlot: 'top' | 'second'
-  /** Banners on this page (1 or 2). */
-  bannerCount: 1 | 2
+  /** Banners on this page (1 to 3). */
+  bannerCount: 1 | 2 | 3
+  /** Extra banner on a long page (extra.ts): own offer, picture and search term. */
+  extra?: ExtraBanner
   /** Set for an internal banner: the Ask Hans category key whose internal page it opens. */
   internalCategory?: string
 }
 
 /** All banner plans of a page (top banner first, optional second banner), or []: flag off, control page, opted out, or no entry. */
-export function bannerPlansFor(pathname: string): BannerPlan[] {
+function basePlansFor(pathname: string): BannerPlan[] {
   if (!AFF_BANNERS_ON) return []
   const group = bannerGroupKey(pathname)
   if (AFF_BANNER_OPT_OUT.has(group) || AFF_BANNER_CONTROLS.includes(group)) return []
@@ -75,4 +78,42 @@ export function bannerPlanFor(pathname: string): BannerPlan | null {
 export function bannerMidIndex(sectionCount: number): number | null {
   if (sectionCount < 1) return null
   return promoMidArticleIndex(sectionCount) ?? Math.max(0, sectionCount - 2)
+}
+
+/** All banner plans of a page: the base plans plus, on long pages listed in extra.ts, the ~40% (AP2) and ~70% (AP4) banners. The old
+ *  end-of-article banner (AP3) is replaced by them on those pages. */
+export function bannerPlansFor(pathname: string): BannerPlan[] {
+  const plans = basePlansFor(pathname)
+  const top = plans[0]
+  const ex = top ? AFF_EXTRA_BANNERS[top.group] : undefined
+  if (!top || !ex || top.testGroup === 'internal') return plans
+  const count = (ex.late ? 3 : 2) as 2 | 3
+  const mk = (e: ExtraBanner, placement: BannerPlacement): BannerPlan | null => {
+    const offer = getBannerOffer(e.offer)
+    return offer ? { group: top.group, cell: 'A1', placement, phase: top.phase, offers: [offer], testGroup: top.testGroup, bannerSlot: 'second', bannerCount: count, extra: e } : null
+  }
+  const out: BannerPlan[] = [{ ...top, bannerCount: count }]
+  const mid = mk(ex.mid, 'AP2'); if (mid) out.push(mid)
+  if (ex.late) { const late = mk(ex.late, 'AP4'); if (late) out.push(late) }
+  return out
+}
+
+/** Index of the section after which a banner at `fraction` of the text goes (text weight = serialized section length; the boundary nearest to
+ *  the target), so the spot follows the real scroll length, not the section count. At least `minIndex`; null when the page has no sections. */
+export function bannerIndexAt(sections: readonly unknown[], fraction: number, minIndex = 0): number | null {
+  if (sections.length === 0) return null
+  const w = sections.map((s) => JSON.stringify(s)?.length ?? 0)
+  const total = w.reduce((a, b) => a + b, 0)
+  let cum = 0
+  const target = total * fraction
+  for (let i = 0; i < w.length; i++) {
+    const before = cum
+    cum += w[i]
+    if (cum >= target) {
+      // nearest section boundary to the target (the end of section i or of section i-1), not always the first one past it
+      const pick = i > 0 && target - before < cum - target ? i - 1 : i
+      return Math.min(Math.max(pick, minIndex), sections.length - 1)
+    }
+  }
+  return sections.length - 1
 }

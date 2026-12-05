@@ -20,10 +20,11 @@ export interface RouteMeta {
 
 const cache = new Map<string, Promise<RouteMeta | null>>()
 
-export function goHref(offer: string, lang: string, src: ClickSource, pathname: string, internal?: string): string {
+export function goHref(offer: string, lang: string, src: ClickSource, pathname: string, internal?: string, slot?: 'mid' | 'late'): string {
   const page = pathname.replace(/[^a-z0-9/_-]/gi, '').slice(0, 120)
   const p = new URLSearchParams({ lang, page, src })
   if (internal) p.set('internal', internal)
+  if (slot) p.set('slot', slot)
   return `/go/${encodeURIComponent(offer)}?${p.toString()}`
 }
 

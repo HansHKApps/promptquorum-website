@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect, Fragment } from 'react'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
-import { bannerMidIndex } from '@/lib/affiliate-banners/lookup'
+import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { ClusterBanner } from '@/components/ClusterBanner'
@@ -1166,7 +1166,8 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
           {(() => {
             const entries = Object.entries(article.sections).filter(([k]) => k !== tldrKey)
             const mid = promoMidArticleIndex(entries.length)
-            const bmid = bannerMidIndex(entries.length)
+            const bmid = bannerIndexAt(entries.map(([, s]) => s), 0.4)
+            const bend = bannerIndexAt(entries.map(([, s]) => s), 0.7, (bmid ?? 0) + 1)
             const hasRelated = entries.some(([k]) => k === 'relatedReading')
             return (
               <>
@@ -1183,6 +1184,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
                       {sectionEl}
                       {i === mid && <PilotPromoSlot at="P2" />}
                       {i === bmid && <AffiliateBannerSlot at="AP2" />}
+                      {i === bend && <AffiliateBannerSlot at="AP4" />}
                     </Fragment>
                   )
                 })}

@@ -29,7 +29,7 @@ import { parseContentBlocks } from '@/lib/parseContentBlocks'
 import { slugifySectionId, slugifyAnchor } from '@/lib/sectionAnchor'
 import { ImageLightbox } from '@/components/ImageLightbox'
 import { CopyButton } from '@/components/CopyButton'
-import { bannerMidIndex } from '@/lib/affiliate-banners/lookup'
+import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { getCalloutLabel } from '@/lib/calloutLabels'
 
@@ -1210,7 +1210,8 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
         <article className={`key-takeaways-container ${skinCls.sections}`}>
           {(() => {
             const entries = Object.entries(article.sections).filter(([k]) => k !== tldrKey)
-            const mid = bannerMidIndex(entries.length)
+            const mid = bannerIndexAt(entries.map(([, s]) => s), 0.4)
+            const bend = bannerIndexAt(entries.map(([, s]) => s), 0.7, (mid ?? 0) + 1)
             const hasRelated = entries.some(([k]) => k === 'relatedReading')
             return (
               <>
@@ -1221,6 +1222,7 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
                       {key === 'relatedReading' && <AffiliateBannerSlot at="AP3" />}
                       <SectionBlock section={section} colors={colors} skinCls={skinCls} id={sectionId} lang={lang} renderLinks={renderLinks} />
                       {i === mid && <AffiliateBannerSlot at="AP2" />}
+                      {i === bend && <AffiliateBannerSlot at="AP4" />}
                     </Fragment>
                   )
                 })}
