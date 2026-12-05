@@ -14,6 +14,13 @@ const PATHS: Record<BannerCategory, React.ReactNode> = {
   monitor: (<><rect x="2" y="4" width="20" height="13" rx="2" /><path d="M12 17v4M8 21h8" /></>),
   sbc: (<><rect x="7" y="7" width="10" height="10" rx="1.5" /><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4" /></>),
   software: (<><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M7 9l3 3-3 3M12 15h5" /></>),
+  'dev-tools': (<><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" /></>),
+  enterprise: (<><rect x="4" y="3" width="10" height="18" rx="1" /><path d="M14 9h6v12h-6M8 7h2M8 11h2M8 15h2" /></>),
+  hosting: (<><rect x="3" y="4" width="18" height="7" rx="1.5" /><rect x="3" y="13" width="18" height="7" rx="1.5" /><circle cx="7" cy="7.5" r="0.8" /><circle cx="7" cy="16.5" r="0.8" /></>),
+  courses: (<><path d="M2 9l10-5 10 5-10 5-10-5z" /><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5" /></>),
+  'affiliate-tools': (<><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></>),
+  thermostat: (<><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></>),
+  memory: (<><rect x="2" y="8" width="20" height="8" rx="1" /><path d="M6 8v8M10 8v8M14 8v8M18 8v8M5 16v3M19 16v3" /></>),
   other: (<path d="M21 8l-9-5-9 5v8l9 5 9-5V8zM3 8l9 5 9-5M12 13v8" />),
 }
 

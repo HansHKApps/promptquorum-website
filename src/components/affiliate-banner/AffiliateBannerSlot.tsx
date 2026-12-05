@@ -6,14 +6,14 @@
 //   at = 'AP1' after the intro | 'AP2' after ~40% of the sections (fallback for "after the first compare table") | 'AP3' before related links
 
 import { usePathname } from 'next/navigation'
-import { bannerPlanFor } from '@/lib/affiliate-banners/lookup'
+import { bannerPlansFor } from '@/lib/affiliate-banners/lookup'
 import type { BannerLocale, BannerPlacement } from '@/lib/affiliate-banners/types'
 import { localeFromPath } from '@/lib/tracking/promo'
 import { AffiliateBanner } from './AffiliateBanner'
 
 export function AffiliateBannerSlot({ at }: { at: BannerPlacement }) {
   const pathname = usePathname() ?? ''
-  const plan = bannerPlanFor(pathname)
-  if (!plan || plan.placement !== at) return null
+  const plan = bannerPlansFor(pathname).find((p) => p.placement === at)
+  if (!plan) return null
   return <AffiliateBanner plan={plan} locale={localeFromPath(pathname) as BannerLocale} />
 }

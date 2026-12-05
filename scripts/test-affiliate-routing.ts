@@ -70,7 +70,7 @@ r = R(slot.offer, slot.country, slot.lang ?? 'en'); check('same row without tag:
 let d = decideRoute({ offer: 'mac', country: 'DE', lang: 'de', src: 'picture', internal: '/askhans/x' }); check('picture, untagged -> internal page', d.kind === 'internal' && d.target === '/askhans/x' && d.reason === 'ask_hans_untagged_internal', JSON.stringify(d))
 d = decideRoute({ offer: 'mac', country: 'DE', lang: 'de', src: 'link_card', internal: null }); check('link_card, untagged, no internal -> "/"', d.kind === 'internal' && d.target === '/')
 d = decideRoute({ offer: 'mac', country: 'DE', lang: 'de', src: 'picture', internal: '/x', allowUntagged: true }); check('picture with routing_live_untagged_external=true -> external', d.kind === 'external')
-d = decideRoute({ offer: 'mac', country: 'DE', lang: 'de', src: 'banner', internal: null }); check('banner, untagged -> external (as today)', d.kind === 'external' && !d.resolved.hasTag)
+d = decideRoute({ offer: 'mac', country: 'DE', lang: 'de', src: 'banner', internal: null }); check('banner, untagged -> internal page (same rule as Ask Hans, order 2026-12-05)', d.kind === 'internal' && !d.resolved.hasTag)
 const dt = decideRoute({ offer: 'mac', country: 'DE', lang: 'de', src: 'picture', internal: '/x' }); check('default setting is false', dt.kind === 'internal')
 const tp = decideRoute({ offer: slot.offer, country: slot.country, lang: slot.lang ?? 'en', src: 'picture', internal: '/x' }); check('untagged Amazon row in Ask Hans still internal', tp.kind === 'internal')
 // 11. redirect safety
@@ -80,7 +80,7 @@ check('safeInternalPath accepts /askhans/x?y=1', safeInternalPath('/askhans/x?y=
 const src = readFileSync(new URL('../src/lib/affiliate-banners/offers.ts', import.meta.url), 'utf8')
 let qOk = true, qd = ''
 for (const o of ROUTING_DATA.offers) { const m = src.match(new RegExp(`'?${o}'?: \\{ category: '[a-z-]+', query: '([^']*)'`)); if (!m || m[1] !== ROUTING_DATA.query[o]) { qOk = false; qd += ` ${o}` } }
-check('offer search terms equal offers.ts for all 13 offers', qOk && ROUTING_DATA.offers.length === 13, qd)
+check('offer search terms equal offers.ts for all 20 offers (13 + 7 added 2026-12-05)', qOk && ROUTING_DATA.offers.length === 20, qd)
 check('every row has a source URL or a plain official site (no invented rows)', ROUTING_DATA.matrix.every((m) => m.merchant && m.tpl.startsWith('https://')))
 check('every matrix row is draft until Hans confirms (nothing confirmed yet)', ROUTING_DATA.matrix.every((m) => m.status === 'draft') && ROUTING_DATA.global.every((g) => g.status === 'draft'))
 

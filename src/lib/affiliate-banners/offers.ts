@@ -48,6 +48,13 @@ const DEFS: Record<OfferId, OfferDef> = {
   'smart-hub': { category: 'router-hub', query: 'Zigbee USB dongle Home Assistant', merchants: [{ retail: 0 }, { retail: 1 }, { retail: 2 }] },
   monitor: { category: 'monitor', query: '27 inch 4K monitor', merchants: [{ retail: 0 }, { retail: 1 }, { retail: 2 }] },
   sbc: { category: 'sbc', query: 'Raspberry Pi 5 8GB', merchants: [{ retail: 0 }, { sbcSite: true }, { retail: 1 }] },
+  'dev-ai-tools': { category: 'dev-tools', query: '', merchants: [fixed('Pinecone', 'https://www.pinecone.io/'), fixed('Weaviate', 'https://weaviate.io/'), fixed('Qdrant', 'https://qdrant.tech/')] },
+  'enterprise-software': { category: 'enterprise', query: '', merchants: [fixed('HubSpot', 'https://www.hubspot.com/'), fixed('monday.com', 'https://monday.com/'), fixed('Zendesk', 'https://www.zendesk.com/')] },
+  'web-hosting': { category: 'hosting', query: '', merchants: [fixed('Hostinger', 'https://www.hostinger.com/'), fixed('SiteGround', 'https://www.siteground.com/'), fixed('Cloudways', 'https://www.cloudways.com/')] },
+  'ai-courses': { category: 'courses', query: '', merchants: [fixed('Coursera', 'https://www.coursera.org/'), fixed('DeepLearning.AI', 'https://www.deeplearning.ai/'), fixed('DataCamp', 'https://www.datacamp.com/')] },
+  'affiliate-tools': { category: 'affiliate-tools', query: '', merchants: [fixed('impact.com', 'https://impact.com/'), fixed('PartnerStack', 'https://partnerstack.com/'), fixed('Awin', 'https://www.awin.com/')] },
+  'smart-thermostat': { category: 'thermostat', query: 'smart thermostat', merchants: [{ retail: 0 }, { retail: 1 }, { retail: 2 }] },
+  'memory-storage': { category: 'memory', query: 'NVMe SSD 2TB', merchants: [{ retail: 0 }, { retail: 1 }, { retail: 2 }] },
   software: { category: 'software', query: '', merchants: [fixed('Ollama', 'https://ollama.com/'), fixed('LM Studio', 'https://lmstudio.ai/'), fixed('Jan', 'https://jan.ai/')] },
 }
 

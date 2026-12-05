@@ -12,11 +12,13 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { AFF_ROUTING_BANNER_ENABLED } from '@/lib/affiliate-routing/config'
+import { bannerRoutingOn } from '@/lib/affiliate-routing/config'
 import { goHref, routeProps, useRouteMeta, type RouteMeta } from '@/lib/affiliate-routing/client'
 import { AFF_RESERVED_HEIGHT, AFF_VIEW_MIN_MS, AFF_VIEW_THRESHOLD } from '@/lib/affiliate-banners/config'
-import { BANNER_UI, type OfferId } from '@/lib/affiliate-banners/copy'
+import { BANNER_UI, INTERNAL_UI, type OfferId } from '@/lib/affiliate-banners/copy'
+import { OFFER_TABLE } from '@/lib/affiliate-banners/offer-table.generated'
 import { BANNER_IMAGES, PHOTO_CREDIT } from '@/lib/affiliate-banners/images'
+import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
 import type { BannerPlan } from '@/lib/affiliate-banners/lookup'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
@@ -63,7 +65,7 @@ function PhotoStage({ offer, locale, compare, played }: { offer: BannerOffer; lo
                 href={img.page}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="absolute bottom-1.5 end-1.5 max-w-[92%] truncate rounded bg-black/60 px-1.5 py-0.5 text-[11px] leading-tight text-white hover:bg-black/80"
+                className="absolute bottom-1.5 end-1.5 z-10 max-w-[92%] truncate rounded bg-black/60 px-1.5 py-0.5 text-[11px] leading-tight text-white hover:bg-black/80"
               >
                 {PHOTO_CREDIT[locale] ?? 'Photo'}: {img.author}, {img.license}
               </a>
@@ -83,25 +85,25 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
   const ui = BANNER_UI[locale]
   const copy = offer.copy[locale]
   const links = offer.merchantsByLocale[locale].slice(0, count)
-  // Country routing (flag AFF_ROUTING_BANNER_ENABLED, default off): once the routing facts are loaded, the PRIMARY button goes through /go
+  // Country routing (flag ROUTING_ON, default off): once the routing facts are loaded, the PRIMARY button goes through /go
   // and its label names the shop the visitor will really reach. Until then (and for buttons 2 and 3) the fixed shop of the page language stays.
   const pathname = usePathname() ?? ''
-  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', undefined, AFF_ROUTING_BANNER_ENABLED)
+  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
   const anyPrice = links.find((l) => priceIsShowable(l))
   const buttons = (
     <div className="flex flex-wrap gap-2">
       {links.map((link, i) => {
         const primary = i === 0
-        const routed = primary && AFF_ROUTING_BANNER_ENABLED && routing !== null
+        const routed = primary && ROUTING_ON && routing !== null
         const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
         return (
           <a
             key={link.vendor}
-            href={routed ? goHref(offer.id, locale, 'banner', pathname) : buildMerchantUrl(link)}
+            href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
             target="_blank"
             rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
             onClick={() => onClick(offer, link, i + 1, routed ? routeProps(routing, offer.id) : undefined)}
-            className={`group/cta inline-flex items-center justify-center gap-2 rounded-xl font-black transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white motion-safe:hover:scale-[1.03] ${
+            className={`group/cta ${primary ? "after:absolute after:inset-0 after:z-[5] after:content-['']" : 'relative z-10'} inline-flex items-center justify-center gap-2 rounded-xl font-black transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white motion-safe:hover:scale-[1.03] ${
               primary
                 ? `w-full bg-hub-orange px-5 py-3.5 text-base text-white shadow-xl ring-2 ring-white/70 hover:brightness-110 sm:w-auto ${compare ? '' : 'sm:px-7 sm:py-4 sm:text-lg'}`
                 : 'basis-[calc(50%-0.25rem)] border-2 border-white/80 bg-white/10 px-3 py-2 text-sm text-white hover:bg-white/20 sm:basis-auto sm:px-5 sm:py-3 sm:text-base'
@@ -125,14 +127,14 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
   )
   if (compare) {
     return (
-      <div className="flex flex-col gap-4 rounded-2xl bg-black/25 p-3 ring-1 ring-white/25 sm:p-4">
+      <div className="relative flex flex-col gap-4 rounded-2xl bg-black/25 p-3 ring-1 ring-white/25 sm:p-4">
         <PhotoStage offer={offer} locale={locale} compare played={played} />
         {text}
       </div>
     )
   }
   return (
-    <div className="grid items-center gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
+    <div className="relative grid items-center gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
       <div className="order-2 sm:order-1">{text}</div>
       <div className="order-1 sm:order-2">
         <PhotoStage offer={offer} locale={locale} compare={false} played={played} />
@@ -141,7 +143,14 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
   )
 }
 
+const ROUTING_ON = bannerRoutingOn()
+
 export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
+  if (plan.internalCategory) return <InternalBanner plan={plan} locale={locale} />
+  return <ShopBanner plan={plan} locale={locale} />
+}
+
+function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
   const ref = useRef<HTMLElement>(null)
   const [played, setPlayed] = useState(false)
   const format = CELL_FORMAT[plan.cell]
@@ -156,6 +165,9 @@ export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: Ba
     placement: plan.placement,
     phase: plan.phase,
     category: offer.category,
+    testGroup: plan.testGroup,
+    bannerSlot: plan.bannerSlot,
+    bannerCount: plan.bannerCount,
   })
   const ctxRef = useRef(ctxFor(plan.offers[0]))
   useEffect(() => {
@@ -235,6 +247,53 @@ export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: Ba
         ))}
       </div>
 
+      <p className="relative text-xs leading-relaxed text-white">
+        <span className="me-2 inline-block rounded-full bg-white/20 px-2 py-0.5 font-bold uppercase tracking-wide">{ui.tag}</span>
+        {ui.disclosure}
+      </p>
+    </aside>
+  )
+}
+
+/** Internal banner: no shop, no partner link. Headline = category label from the Offer table, button opens the category's internal page. */
+function InternalBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
+  const ref = useRef<HTMLElement>(null)
+  const row = OFFER_TABLE.find((r) => r.key === plan.internalCategory)
+  const ui = INTERNAL_UI[locale]
+  const path = row?.page ?? '/'
+  const href = locale === 'en' ? path : `/${locale}${path === '/' ? '' : path}`
+  const ctx: AffBannerContext = {
+    bannerId: `${plan.group.split('/').pop()}:internal-${plan.internalCategory}`, cell: 'A1', format: 'single', merchantCount: 1, placement: plan.placement, phase: plan.phase,
+    category: 'other', testGroup: 'internal', bannerSlot: plan.bannerSlot, bannerCount: plan.bannerCount,
+  }
+  useEffect(() => {
+    const el = ref.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    let timer: ReturnType<typeof setTimeout> | undefined
+    let done = false
+    const io = new IntersectionObserver(([entry]) => {
+      if (done) return
+      if (entry.isIntersecting && entry.intersectionRatio >= AFF_VIEW_THRESHOLD) {
+        timer ??= setTimeout(() => { done = true; trackAffBanner('aff_banner_view', ctx); io.disconnect() }, AFF_VIEW_MIN_MS)
+      } else if (timer) { clearTimeout(timer); timer = undefined }
+    }, { threshold: [0, AFF_VIEW_THRESHOLD, 1] })
+    io.observe(el)
+    return () => { if (timer) clearTimeout(timer); io.disconnect() }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+  return (
+    <aside ref={ref} dir={locale === 'ar' ? 'rtl' : undefined} lang={locale === 'pt' ? 'pt-BR' : locale} data-aff-banner={plan.group} data-aff-cell="A1" data-aff-placement={plan.placement} data-aff-test-group="internal"
+      aria-label={ui.label} style={{ ['--aff-h' as string]: '300px', ['--aff-h-sm' as string]: '240px' }}
+      className="relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-5 text-white shadow-2xl sm:min-h-[var(--aff-h-sm)] sm:p-8">
+      <p className="text-2xl font-black leading-tight tracking-tight sm:text-4xl">{row?.labels[locale] ?? row?.labels.en ?? ''}</p>
+      <p className="text-base leading-relaxed text-white sm:text-lg">{ui.reason}</p>
+      <div>
+        <a href={href} onClick={() => trackAffBanner('aff_banner_click', ctx, { vendor: 'PromptQuorum', url: `https://www.promptquorum.com${href}`, slot: 1, market: 'global', productKey: plan.internalCategory ?? 'internal', priceShown: false, route: { route_step: 'internal', has_tag: false } })}
+          className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-hub-orange px-5 py-3.5 text-base font-black text-white shadow-xl ring-2 ring-white/70 after:absolute after:inset-0 after:z-[5] after:content-[''] hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto sm:px-7 sm:py-4 sm:text-lg">
+          <span>{ui.cta}</span>
+          <ArrowIcon />
+        </a>
+      </div>
       <p className="relative text-xs leading-relaxed text-white">
         <span className="me-2 inline-block rounded-full bg-white/20 px-2 py-0.5 font-bold uppercase tracking-wide">{ui.tag}</span>
         {ui.disclosure}
