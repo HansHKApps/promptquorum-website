@@ -879,6 +879,8 @@ function BalconySolarPostContent({ slug, lang, articleData, availableLangs }: Pr
           </div>
         </div>
 
+        <AffiliateBannerSlot at="AP1" />
+
         {/* Lead Answer Block — canonical definition for AI crawlers (Rule 31) */}
         {article.leadAnswerBlock && (
           <div className={skinCls.leadBlockCompact}>
@@ -1037,7 +1039,6 @@ function BalconySolarPostContent({ slug, lang, articleData, availableLangs }: Pr
         })()}
 
         {/* Sections */}
-        <AffiliateBannerSlot at="AP1" />
         <article className={`key-takeaways-container ${skinCls.sections}`}>
           {(() => {
             const entries = Object.entries(article.sections).filter(([k]) => k !== tldrKey)

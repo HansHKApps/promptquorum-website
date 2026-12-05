@@ -566,6 +566,8 @@ export function PromptBitesPostClient({ slug, lang, articleData, availableLangs,
         </h1>
         <AuthorByline lang={lang} className="mb-6 text-sm text-text-muted" />
 
+        <AffiliateBannerSlot at="AP1" />
+
         {/* Lead Answer Block — canonical definition for AI crawlers */}
         {article.leadAnswerBlock && (
           <div className={skinCls.leadBlock}>
@@ -680,7 +682,6 @@ export function PromptBitesPostClient({ slug, lang, articleData, availableLangs,
         </div>
 
         {/* Body sections */}
-        <AffiliateBannerSlot at="AP1" />
         {bodySections.map(([sectionKey, section], i) => (
           <Fragment key={sectionKey}>
             <BodySection section={section} lang={lang} />
