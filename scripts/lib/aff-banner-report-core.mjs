@@ -122,6 +122,7 @@ export function analyse({ treated, controls, pilot, baseline, gsc, opts = {} }) 
   out.guardrail = gsc ? guardrail(P, B, gsc) : null
   out.byLocale = breakdownByPath(pilot, treated, (p) => localeOf(p))
   out.byCluster = breakdownByPath(pilot, treated, (p) => clusterOf(groupPath(p)))
+  out.byPage = breakdownByPath(pilot, treated, (p) => groupPath(p))
   return out
 }
 
