@@ -4,8 +4,8 @@
  * 2026-12-05 (HTTP 200, right <html lang>, provider hreflang tags). A language that is missing here has NO local
  * page at that provider (e.g. ExpressVPN has no Chinese, Surfshark no Arabic) and keeps the general page.
  * Never add a path that was not verified.
- * NordVPN blocks automated checks, so only paths the owner opened in a browser are listed: /de/, /es/, /fr/ and /pt-br/ (confirmed 2026-12-05).
- * Its other languages (ja, ko, zh, ar) are NOT added until someone confirms the exact URL.
+ * NordVPN blocks automated checks, so only paths the owner opened in a browser are listed: /de/, /es/, /fr/, /pt-br/, /ko/, /ar/ and /zh/ (confirmed 2026-12-05).
+ * Its other language (ja) are NOT added until someone confirms the exact URL.
  */
 type Lang = 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko'
 
@@ -13,7 +13,7 @@ const SEGMENTS: Record<string, Partial<Record<Lang, string>>> = {
   'www.expressvpn.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ar: 'ar', ja: 'jp', ko: 'kr' },
   'surfshark.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh' },
   'protonvpn.com': { de: 'de', fr: 'fr', es: 'es-419', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh', ar: 'ar' },
-  'nordvpn.com': { de: 'de', es: 'es', fr: 'fr', pt: 'pt-br' },
+  'nordvpn.com': { de: 'de', es: 'es', fr: 'fr', pt: 'pt-br', ko: 'ko', ar: 'ar', zh: 'zh' },
   'mullvad.net': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ja: 'ja', ko: 'ko', zh: 'zh-hans', ar: 'ar' },
 }
 
