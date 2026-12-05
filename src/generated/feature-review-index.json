@@ -1979,6 +1979,11 @@
     "urlSlug": "wafflenote-review",
     "url": "/power-local-llm/wafflenote-review"
   },
+  "pocketbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pocketbot-review",
+    "url": "/power-local-llm/pocketbot-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",

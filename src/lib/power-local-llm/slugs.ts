@@ -437,6 +437,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'aiko-review':                            'aiko-review',
   'weesper-transcribe-review':              'weesper-transcribe-review',
   'wafflenote-review':                      'wafflenote-review',
+  'pocketbot-review':                       'pocketbot-review',
   'amical-review':                          'amical-review',
   'argos-translate-review':                 'argos-translate-review',
   'linguister-review':                      'linguister-review',

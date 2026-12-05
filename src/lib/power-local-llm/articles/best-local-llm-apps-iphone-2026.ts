@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -99,6 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm: Chat Client for Your Ollama, vLLM or llama.cpp Server (Not Benchmarked)', anchor: '#phantasm' },
       { label: 'fullmoon: Free Open-Source Chat on Apple MLX (No Release Since Early 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: Paid-Once Offline Chat (Not Benchmarked)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot: Private AI Chat with a One-Time Pro Purchase (Not Benchmarked)', anchor: '#pocketbot' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -424,6 +425,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot: Private AI Chat with a One-Time Pro Purchase (Not Benchmarked)',
+        content:
+          '**Pocketbot is a free iPhone and iPad chat app that runs open models on the device, with a one-time Pro purchase.** It was added after the main comparison, so it is not in the speed figures and was not part of our testing.',
+        items: [
+          '**Model library:** A catalog of 16 open models per the website, from 0.4 to 12 GB, including Gemma 4, Phi-4 mini and Ministral 3. The free tier has 4 small models, and the app rates each model against your iPhone’s memory.',
+          '**Features:** Free dictation on the device. Pro adds voice conversation, questions about up to three photos with vision models, side-by-side model comparison and a custom instruction. Siri and Shortcuts actions arrived in version 1.1.',
+          '**Requirements and price:** iOS or iPadOS 26 or later, starting with the iPhone 11. The app is free; Pro is $9.99 once in the US per the maker’s website, with no subscription.',
+          '**Privacy and licence:** The policy says conversations, photos and voice stay on the device; the network is used only for model downloads from Hugging Face, the public model list (can be switched off) and the Apple purchase. It is closed source.',
+          '**Install path:** App Store. First released on 25 November 2026; the App Store lists version 1.1, updated on 26 November 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing, the maker’s website, its privacy policy and its terms; the developer was not contacted, and we have not timed Pocketbot on our test phones. Full notes: [Pocketbot review](/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: Chat Client for Your Ollama or LM Studio Server (Not Benchmarked)',
@@ -707,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -797,6 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm: Chat-Client für Ihren Ollama-, vLLM- oder llama.cpp-Server (nicht gemessen)', anchor: '#phantasm' },
       { label: 'fullmoon: kostenloser Open-Source-Chat auf Apple MLX (kein Release seit Anfang 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: Offline-Chat im Einmalkauf (nicht gemessen)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot: Private KI-Chat-App mit einmaligem Pro-Kauf (nicht gemessen)', anchor: '#pocketbot' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1122,6 +1143,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot: Private KI-Chat-App mit einmaligem Pro-Kauf (nicht gemessen)',
+        content:
+          '**Pocketbot ist eine kostenlose Chat-App für iPhone und iPad, die offene Modelle auf dem Gerät ausführt, mit einmaligem Pro-Kauf.** Sie wurde nach dem Hauptvergleich ergänzt, steckt daher nicht in den Geschwindigkeitswerten und war nicht Teil unserer Tests.',
+        items: [
+          '**Modellbibliothek:** Laut Website ein Katalog aus 16 offenen Modellen von 0,4 bis 12 GB, darunter Gemma 4, Phi-4 mini und Ministral 3. Die Gratis-Stufe enthält 4 kleine Modelle, und die App bewertet jedes Modell passend zum Speicher Ihres iPhones.',
+          '**Funktionen:** Kostenloses Diktat auf dem Gerät. Pro ergänzt Sprachunterhaltung, Fragen zu bis zu drei Fotos mit Vision-Modellen, den Modellvergleich nebeneinander und eine eigene Anweisung. Aktionen für Siri und Kurzbefehle kamen mit Version 1.1.',
+          '**Voraussetzungen und Preis:** iOS oder iPadOS 26 oder neuer, ab dem iPhone 11. Die App ist kostenlos; Pro kostet laut Website des Anbieters einmalig 9,99 $ in den USA, ohne Abonnement.',
+          '**Datenschutz und Lizenz:** Laut Richtlinie bleiben Unterhaltungen, Fotos und Stimme auf dem Gerät; das Netzwerk dient nur Modell-Downloads von Hugging Face, der öffentlichen Modellliste (abschaltbar) und dem Apple-Kauf. Der Quellcode ist geschlossen.',
+          '**Installationsweg:** App Store. Erstveröffentlichung am 25. November 2026; der App Store nennt Version 1.1, aktualisiert am 26. November 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website des Anbieters sowie seiner Datenschutzerklärung und seinen Nutzungsbedingungen; der Entwickler wurde nicht kontaktiert, und wir haben Pocketbot nicht auf unseren Test-Handys gemessen. Ausführliche Notizen: [Pocketbot Rezension](/de/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: Chat-Client für Ihren Ollama- oder LM-Studio-Server (nicht gemessen)',
@@ -1413,7 +1453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -1503,6 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm:自分のOllama・vLLM・llama.cppサーバー向けチャットクライアント(未計測)', anchor: '#phantasm' },
       { label: 'fullmoon：Apple MLX上で動く無料オープンソースのチャット（2025年初頭以降リリースなし）', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI:買い切りのオフラインチャット(未計測)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot：買い切りProのプライベートAIチャット（未計測）', anchor: '#pocketbot' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -1828,6 +1869,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot：買い切りProのプライベートAIチャット（未計測）',
+        content:
+          '**Pocketbotは、オープンなモデルを端末上で実行する無料のiPhone・iPad向けチャットアプリで、買い切りのProがあります。**メインの比較の後に追加したため、速度の数値には含まれておらず、当サイトのテスト対象でもありません。',
+        items: [
+          '**モデルライブラリ：**ウェブサイトによれば、0.4〜12 GBのオープンモデル16種のカタログで、Gemma 4、Phi-4 mini、Ministral 3などを含みます。無料版は小型モデル4つで、アプリが各モデルをiPhoneのメモリに照らして評価します。',
+          '**機能：**端末上の音声入力は無料です。Proでは音声会話、ビジョンモデルによる最大3枚の写真への質問、モデルの並列比較、カスタム指示が加わります。SiriとショートカットのアクションはVersion 1.1で追加されました。',
+          '**要件と価格：**iOSまたはiPadOS 26以降で、iPhone 11以降が対象です。アプリは無料で、Proは開発元のウェブサイトによれば米国で9.99ドルの買い切りで、定額課金はありません。',
+          '**プライバシーとライセンス：**ポリシーによれば、会話・写真・音声は端末内に留まり、ネットワークを使うのはHugging Faceからのモデルダウンロード、公開モデル一覧（オフにできます）、Appleでの購入のみです。クローズドソースです。',
+          '**インストール方法：**App Store。2026年11月25日に初公開され、App StoreにはVersion 1.1（2026年11月26日更新）と表示されています。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の内容は、App Storeの掲載情報、開発元のウェブサイト、プライバシーポリシー、利用規約に基づいています。開発元には連絡しておらず、テスト用のスマートフォンでPocketbotの速度は計測していません。詳しくは[Pocketbotレビュー](/ja/power-local-llm/pocketbot-review)をご覧ください。',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins:自分のOllama・LM Studioサーバー向けチャットクライアント(未計測)',
@@ -2111,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2201,6 +2261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm : client de chat pour votre serveur Ollama, vLLM ou llama.cpp (non mesuré)', anchor: '#phantasm' },
       { label: 'fullmoon : chat gratuit et open source sur Apple MLX (aucune version depuis début 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI : chat hors ligne à achat unique (non mesuré)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot : chat IA privé avec achat Pro unique (non mesuré)', anchor: '#pocketbot' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -2526,6 +2587,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot : chat IA privé avec achat Pro unique (non mesuré)',
+        content:
+          '**Pocketbot est une application de chat gratuite pour iPhone et iPad qui exécute des modèles ouverts sur l’appareil, avec un achat Pro unique.** Elle a été ajoutée après la comparaison principale ; elle ne figure donc pas dans les chiffres de vitesse et n’a pas fait partie de nos tests.',
+        items: [
+          '**Bibliothèque de modèles :** selon le site, un catalogue de 16 modèles ouverts de 0,4 à 12 Go, dont Gemma 4, Phi-4 mini et Ministral 3. La version gratuite compte 4 petits modèles, et l’application évalue chaque modèle selon la mémoire de votre iPhone.',
+          '**Fonctions :** dictée gratuite sur l’appareil. Pro ajoute la conversation vocale, les questions sur jusqu’à trois photos avec des modèles de vision, la comparaison de modèles côte à côte et une instruction personnalisée. Les actions Siri et Raccourcis sont arrivées avec la version 1.1.',
+          '**Configuration et prix :** iOS ou iPadOS 26 ou plus récent, à partir de l’iPhone 11. L’application est gratuite ; Pro coûte 9,99 $ une seule fois aux États-Unis selon le site de l’éditeur, sans abonnement.',
+          '**Vie privée et licence :** selon la politique, les conversations, photos et voix restent sur l’appareil ; le réseau ne sert qu’aux téléchargements de modèles depuis Hugging Face, à la liste publique des modèles (désactivable) et à l’achat Apple. Le code est fermé.',
+          '**Installation :** App Store. Première publication le 25 novembre 2026 ; l’App Store indique la version 1.1, mise à jour le 26 novembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Les informations ci-dessus proviennent de la fiche App Store, du site de l’éditeur, de sa politique de confidentialité et de ses conditions ; le développeur n’a pas été contacté et nous n’avons pas chronométré Pocketbot sur nos téléphones de test. Notes complètes : [test de Pocketbot](/fr/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins : client de chat pour votre serveur Ollama ou LM Studio (non mesuré)',
@@ -2809,7 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2899,6 +2979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm:面向自建 Ollama、vLLM 或 llama.cpp 服务器的聊天客户端(未实测)', anchor: '#phantasm' },
       { label: 'fullmoon：基于 Apple MLX 的免费开源聊天应用（2025 年初以来无新版本）', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI：一次性付费的离线聊天（未实测）', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot：一次性购买Pro的私密AI聊天（未实测）', anchor: '#pocketbot' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3224,6 +3305,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot：一次性购买Pro的私密AI聊天（未实测）',
+        content:
+          '**Pocketbot是一款免费的iPhone和iPad聊天应用，在设备上运行开放模型，提供一次性购买的Pro。**它是在主要对比之后添加的，因此不在速度数据中，也不属于我们的测试范围。',
+        items: [
+          '**模型库：**据官网，目录包含16个0.4至12 GB的开放模型，包括Gemma 4、Phi-4 mini和Ministral 3。免费版有4个小型模型，应用会根据你iPhone的内存评估每个模型。',
+          '**功能：**设备上的听写免费。Pro增加语音对话、用视觉模型对最多三张照片提问、模型并排对比和自定义指令。Siri和快捷指令操作随1.1版加入。',
+          '**要求与价格：**iOS或iPadOS 26或更新版本，从iPhone 11起。应用免费；据开发者官网，Pro在美国为一次性9.99美元，无需订阅。',
+          '**隐私与许可：**据其政策，对话、照片和语音留在设备上；网络仅用于从Hugging Face下载模型、读取公开模型列表（可关闭）以及通过Apple购买。应用为闭源。',
+          '**安装方式：**App Store。2026年11月25日首次发布；App Store显示版本1.1，更新于2026年11月26日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自App Store页面、开发者官网及其隐私政策和使用条款；我们没有联系开发者，也没有在测试手机上测过Pocketbot的速度。完整说明：[Pocketbot评测](/zh/power-local-llm/pocketbot-review)。',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins:面向自建 Ollama 或 LM Studio 服务器的聊天客户端(未实测)',
@@ -3507,7 +3607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3597,6 +3697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm: cliente de chat para tu servidor Ollama, vLLM o llama.cpp (sin medir)', anchor: '#phantasm' },
       { label: 'fullmoon: chat gratuito y de código abierto sobre Apple MLX (sin versiones desde principios de 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: chat sin conexión de pago único (sin medir)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot: chat de IA privado con compra Pro única (sin medir)', anchor: '#pocketbot' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -3922,6 +4023,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot: chat de IA privado con compra Pro única (sin medir)',
+        content:
+          '**Pocketbot es una app de chat gratuita para iPhone y iPad que ejecuta modelos abiertos en el dispositivo, con una compra Pro única.** Se añadió después de la comparación principal, así que no está en las cifras de velocidad y no formó parte de nuestras pruebas.',
+        items: [
+          '**Biblioteca de modelos:** según el sitio web, un catálogo de 16 modelos abiertos de 0.4 a 12 GB, entre ellos Gemma 4, Phi-4 mini y Ministral 3. El nivel gratuito tiene 4 modelos pequeños y la app valora cada modelo según la memoria de tu iPhone.',
+          '**Funciones:** dictado gratuito en el dispositivo. Pro añade conversación por voz, preguntas sobre hasta tres fotos con modelos de visión, comparación de modelos en paralelo y una instrucción personalizada. Las acciones de Siri y Atajos llegaron con la versión 1.1.',
+          '**Requisitos y precio:** iOS o iPadOS 26 o posterior, a partir del iPhone 11. La app es gratuita; Pro cuesta 9.99 $ una sola vez en EE. UU. según el sitio web del fabricante, sin suscripción.',
+          '**Privacidad y licencia:** según la política, las conversaciones, las fotos y la voz se quedan en el dispositivo; la red solo se usa para descargar modelos de Hugging Face, leer la lista pública de modelos (se puede desactivar) y la compra con Apple. Es de código cerrado.',
+          '**Instalación:** App Store. Publicada por primera vez el 25 de noviembre de 2026; la App Store indica la versión 1.1, actualizada el 26 de noviembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la App Store, el sitio web del fabricante, su política de privacidad y sus términos; no contactamos con el desarrollador y no hemos medido Pocketbot en nuestros móviles de prueba. Notas completas: [reseña de Pocketbot](/es/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: cliente de chat para tu servidor Ollama o LM Studio (sin medir)',
@@ -4205,7 +4325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4295,6 +4415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm: 직접 운영하는 Ollama·vLLM·llama.cpp 서버용 채팅 클라이언트(미측정)', anchor: '#phantasm' },
       { label: 'fullmoon: Apple MLX 기반 무료 오픈소스 채팅 앱(2025년 초 이후 릴리스 없음)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: 1회 구매형 오프라인 채팅(미측정)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot: 일회성 Pro 구매형 비공개 AI 채팅(미측정)', anchor: '#pocketbot' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -4622,6 +4743,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot: 일회성 Pro 구매형 비공개 AI 채팅(미측정)',
+        content:
+          '**Pocketbot은 오픈 모델을 기기에서 실행하는 무료 iPhone·iPad 채팅 앱으로, 일회성 Pro 구매를 제공합니다.** 주요 비교 이후에 추가되었으므로 속도 수치에 포함되지 않았고 저희 테스트 대상도 아니었습니다.',
+        items: [
+          '**모델 라이브러리:** 웹사이트에 따르면 0.4~12 GB의 오픈 모델 16개 카탈로그이며 Gemma 4, Phi-4 mini, Ministral 3 등이 포함됩니다. 무료 단계는 소형 모델 4개이고, 앱이 iPhone 메모리에 맞춰 각 모델을 평가합니다.',
+          '**기능:** 기기에서의 받아쓰기는 무료입니다. Pro는 음성 대화, 비전 모델로 최대 사진 3장에 대한 질문, 모델 나란히 비교, 사용자 지정 지침을 추가합니다. Siri와 단축어 동작은 버전 1.1에서 추가되었습니다.',
+          '**요구 사항과 가격:** iOS 또는 iPadOS 26 이상, iPhone 11부터 지원합니다. 앱은 무료이며, 개발사 웹사이트에 따르면 Pro는 미국에서 9.99달러 일회성 결제이고 구독이 없습니다.',
+          '**개인정보와 라이선스:** 정책에 따르면 대화, 사진, 음성은 기기에 남으며, 네트워크는 Hugging Face에서의 모델 다운로드, 공개 모델 목록(끌 수 있음), Apple 결제에만 사용됩니다. 비공개 소스입니다.',
+          '**설치 경로:** App Store. 2026년 11월 25일에 처음 출시되었으며, App Store에는 버전 1.1(2026년 11월 26일 업데이트)로 표시됩니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 목록, 개발사 웹사이트, 개인정보 처리방침, 이용약관에 근거합니다. 개발자에게는 연락하지 않았고, 테스트용 휴대폰에서 Pocketbot의 속도를 측정하지 않았습니다. 자세한 내용: [Pocketbot 리뷰](/ko/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: 직접 운영하는 Ollama·LM Studio 서버용 채팅 클라이언트(미측정)',
@@ -4908,7 +5048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4998,6 +5138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm: cliente de chat para o seu servidor Ollama, vLLM ou llama.cpp (não medido)', anchor: '#phantasm' },
       { label: 'fullmoon: chat gratuito e de código aberto sobre Apple MLX (sem versões desde o início de 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: chat offline de pagamento único (não medido)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot: chat de IA privado com compra Pro única (não medido)', anchor: '#pocketbot' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -5323,6 +5464,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot: chat de IA privado com compra Pro única (não medido)',
+        content:
+          '**O Pocketbot é um app de chat gratuito para iPhone e iPad que executa modelos abertos no aparelho, com uma compra Pro única.** Foi adicionado depois da comparação principal, então não está nos números de velocidade e não fez parte dos nossos testes.',
+        items: [
+          '**Biblioteca de modelos:** segundo o site, um catálogo de 16 modelos abertos de 0.4 a 12 GB, incluindo Gemma 4, Phi-4 mini e Ministral 3. O nível gratuito tem 4 modelos pequenos, e o app avalia cada modelo conforme a memória do seu iPhone.',
+          '**Recursos:** ditado gratuito no aparelho. O Pro acrescenta conversa por voz, perguntas sobre até três fotos com modelos de visão, comparação de modelos lado a lado e uma instrução personalizada. As ações da Siri e dos Atalhos chegaram com a versão 1.1.',
+          '**Requisitos e preço:** iOS ou iPadOS 26 ou mais recente, a partir do iPhone 11. O app é gratuito; o Pro custa US$ 9,99 uma vez nos EUA, segundo o site do fabricante, sem assinatura.',
+          '**Privacidade e licença:** segundo a política, conversas, fotos e voz ficam no aparelho; a rede só é usada para baixar modelos do Hugging Face, ler a lista pública de modelos (pode ser desativada) e fazer a compra pela Apple. O código é fechado.',
+          '**Instalação:** App Store. Lançado em 25 de novembro de 2026; a App Store mostra a versão 1.1, atualizada em 26 de novembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Os dados acima vêm da página da App Store, do site do fabricante, da política de privacidade e dos termos; não contatamos o desenvolvedor e não medimos o Pocketbot nos nossos celulares de teste. Notas completas: [análise do Pocketbot](/pt/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: cliente de chat para o seu servidor Ollama ou LM Studio (não medido)',
@@ -5606,7 +5766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-05',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5696,6 +5856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phantasm: عميل دردشة لخادم Ollama أو vLLM أو llama.cpp الخاص بك (لم يُقَس)', anchor: '#phantasm' },
       { label: 'fullmoon: دردشة مجانية مفتوحة المصدر على Apple MLX (بلا إصدارات منذ مطلع 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: دردشة دون اتصال بشراء لمرة واحدة (لم يُقَس)', anchor: '#cloak-local-ai' },
+      { label: 'Pocketbot: دردشة ذكاء اصطناعي خاصة بشراء Pro لمرة واحدة (لم يُقَس)', anchor: '#pocketbot' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -6018,6 +6179,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'تأتي التفاصيل أعلاه من صفحات App Store وموقع Polyaura وسياسة الخصوصية؛ لم نتواصل مع المطوّر ولم نقِس Cloak على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Cloak: Local AI](/ar/power-local-llm/cloak-local-ai-review).',
+          },
+        ],
+      },
+      pocketbot: {
+        id: 'pocketbot',
+        title: 'Pocketbot: دردشة ذكاء اصطناعي خاصة بشراء Pro لمرة واحدة (لم يُقَس)',
+        content:
+          '**Pocketbot تطبيق دردشة مجاني لأجهزة iPhone وiPad يشغّل نماذج مفتوحة على الجهاز، مع شراء Pro لمرة واحدة.** أُضيف بعد المقارنة الرئيسية، لذا فهو غير مدرج في أرقام السرعة ولم يكن جزءًا من اختباراتنا.',
+        items: [
+          '**مكتبة النماذج:** بحسب الموقع، كتالوج من 16 نموذجًا مفتوحًا من 0.4 إلى 12 GB، منها Gemma 4 وPhi-4 mini وMinistral 3. يضم المستوى المجاني 4 نماذج صغيرة، ويقيّم التطبيق كل نموذج بحسب ذاكرة iPhone لديك.',
+          '**الميزات:** إملاء مجاني على الجهاز. يضيف Pro المحادثة الصوتية والأسئلة عن ما يصل إلى ثلاث صور بنماذج الرؤية ومقارنة النماذج جنبًا إلى جنب وتعليمات مخصصة. وصلت إجراءات Siri والاختصارات مع الإصدار 1.1.',
+          '**المتطلبات والسعر:** iOS أو iPadOS 26 أو أحدث، بدءًا من iPhone 11. التطبيق مجاني؛ وPro بسعر 9.99 دولار لمرة واحدة في الولايات المتحدة بحسب موقع الجهة المطوّرة، دون اشتراك.',
+          '**الخصوصية والترخيص:** بحسب السياسة، تبقى المحادثات والصور والصوت على الجهاز؛ ولا تُستخدم الشبكة إلا لتنزيل النماذج من Hugging Face وقراءة قائمة النماذج العامة (يمكن إيقافها) والشراء عبر Apple. الشيفرة مغلقة.',
+          '**طريقة التثبيت:** App Store. أُطلق لأول مرة في 25 نوفمبر 2026؛ ويعرض App Store الإصدار 1.1 المحدَّث في 26 نوفمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'جاءت التفاصيل أعلاه من صفحة App Store وموقع الجهة المطوّرة وسياسة الخصوصية والشروط؛ لم نتواصل مع المطوّر ولم نقِس سرعة Pocketbot على هواتف الاختبار لدينا. ملاحظات كاملة: [مراجعة Pocketbot](/ar/power-local-llm/pocketbot-review).',
           },
         ],
       },

@@ -6,6 +6,8 @@ Runbook for when a founder/vendor emails about their app/tool and it needs to go
 This doc sequences existing pieces — it does not duplicate them. Read the linked skill/doc
 at each step; this is the checklist that ties them together in order.
 
+> **Owner rule 2026-12-05:** "add an app" = every step below, including 4b (platform roundups) and the merge to main. Nothing here is optional or out of scope; only the deploy stays on demand.
+
 ## Prerequisites
 
 - `~/.claude/skills/feature-app-post/SKILL.md` — the review article spec

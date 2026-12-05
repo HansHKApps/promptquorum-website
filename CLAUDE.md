@@ -298,6 +298,10 @@ Whenever you work on the App Directory — a tile, a FeatureAppPost review, a ca
 
 Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySource` (URL) on its `ToolRecord` **only when the HQ country is clear from a primary source** — it renders as a small flag with the tooltip "Company HQ: <country>" (`HqFlag.tsx`). **Always read the app's privacy policy AND its impressum/imprint (also terms, about and contact pages) for a country (owner rule 2026-11-15): if any country is mentioned there — a company address or registered office, the governing law, or the national authorities/dispute bodies the policy refers users to — use that country, and put that page's URL in `hqCountrySource`.** Only when none of these pages names a country (or they name conflicting countries), **ask the owner which country to use** (or "no flag"); never guess from the TLD, a name or an aggregator, and in an unattended run leave it unset and say so in the report. Existing tiles are backfilled later, not now. Flag files live in `public/flags` (`npm run add-flag -- <code>`); `npm run validate-local-ai-apps` enforces it. Full step: `docs/NEW_APP_INTAKE.md` step 1.
 
+## "Add an app" means the whole intake (owner rule 2026-12-05, HARD)
+
+When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review, 9 localized heroes, category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
+
 ## Task control protocol (owner rule 2026-12-05, HARD)
 
 Hans's tasks are done exactly as asked, nothing more, nothing else. Every task follows these steps:
