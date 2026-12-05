@@ -9,7 +9,7 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { CopyButton } from '@/components/CopyButton'
 import { AffiliateLink } from '@/components/AffiliateLink'
-import { AffiliateLinkGroup } from '@/components/AffiliateLinkGroup'
+import { AffiliateCard, AffiliateLinkGroup, placeCards } from '@/components/AffiliateLinkGroup'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks } from '@/lib/tracking/affiliate'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import type { Language } from '@/lib/blog/blogContent'
@@ -320,6 +320,8 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
     : section.content
     ? [section.content]
     : []
+  // VPN picture cards sit directly under the paragraph / bullet of their own provider.
+  const placement = placeCards(section.affiliateLinks ?? [], paragraphs, section.items ?? [])
 
   return (
     <section className="mb-10">
@@ -327,11 +329,15 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
         <h2 className="text-xl font-bold text-text-primary mb-4">{section.title}</h2>
       )}
       {paragraphs.map((p, i) => (
-        <p
-          key={i}
-          className="text-text-secondary leading-relaxed mb-3"
-          dangerouslySetInnerHTML={{ __html: mdLinksToHtml(p, lang) }}
-        />
+        <Fragment key={i}>
+          <p
+            className="text-text-secondary leading-relaxed mb-3"
+            dangerouslySetInnerHTML={{ __html: mdLinksToHtml(p, lang) }}
+          />
+          {placement.afterParagraph[i]?.map((l, j) => (
+            <AffiliateCard key={j} link={l} lang={lang} />
+          ))}
+        </Fragment>
       ))}
       {section.rows && section.columns && (
         <SectionTable rows={section.rows} columns={section.columns} lang={lang} />
@@ -356,10 +362,17 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
       {section.items && section.items.length > 0 && (
         <ul className="space-y-2 mt-3">
           {section.items.map((item, i) => (
-            <li key={i} className="flex gap-2 text-sm text-text-secondary">
-              <span className="text-primary mt-0.5 flex-shrink-0">▸</span>
-              <span dangerouslySetInnerHTML={{ __html: mdLinksToHtml(item, lang) }} />
-            </li>
+            <Fragment key={i}>
+              <li className="flex gap-2 text-sm text-text-secondary">
+                <span className="text-primary mt-0.5 flex-shrink-0">▸</span>
+                <span dangerouslySetInnerHTML={{ __html: mdLinksToHtml(item, lang) }} />
+              </li>
+              {placement.afterItem[i]?.map((l, j) => (
+                <li key={j} className="list-none">
+                  <AffiliateCard link={l} lang={lang} />
+                </li>
+              ))}
+            </Fragment>
           ))}
         </ul>
       )}
@@ -376,7 +389,7 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
         />
       ))}
       {section.affiliateLinks && section.affiliateLinks.length > 0 && (
-        <AffiliateLinkGroup links={section.affiliateLinks} lang={lang} />
+        <AffiliateLinkGroup links={placement.rest} lang={lang} />
       )}
       {section.rankedItems && section.rankedItems.length > 0 && (
         <div className="space-y-6 my-6">

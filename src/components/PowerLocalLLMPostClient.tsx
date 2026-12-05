@@ -1330,7 +1330,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
 
       {/* Affiliate product links */}
       {section.affiliateLinks && section.affiliateLinks.length > 0 && (
-        <AffiliateLinkGroup links={section.affiliateLinks} lang={lang} />
+        <AffiliateLinkGroup links={section.affiliateLinks} lang={lang} cards={section.id !== 'where-to-buy'} />
       )}
 
       {/* Ranked buying-guide items */}
