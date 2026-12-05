@@ -13,7 +13,7 @@ const SEGMENTS: Record<string, Partial<Record<Lang, string>>> = {
   'www.expressvpn.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ar: 'ar', ja: 'jp', ko: 'kr' },
   'surfshark.com': { de: 'de', fr: 'fr', es: 'es', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh' },
   'protonvpn.com': { de: 'de', fr: 'fr', es: 'es-419', pt: 'pt-br', ja: 'ja', ko: 'ko', zh: 'zh', ar: 'ar' },
-  'nordvpn.com': { de: 'de', es: 'es', fr: 'fr', pt: 'pt-br', ko: 'ko', ar: 'ar', zh: 'zh' },
+  'nordvpn.com': { de: 'de', es: 'es', fr: 'fr', pt: 'pt-br', ja: 'ja', ko: 'ko', ar: 'ar', zh: 'zh' },
   'mullvad.net': { de: 'de', fr: 'fr', es: 'es', pt: 'pt', ja: 'ja', ko: 'ko', zh: 'zh-hans', ar: 'ar' },
 }
 
