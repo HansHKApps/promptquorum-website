@@ -17,7 +17,7 @@ import { goHref, routeProps, useRouteMeta, type RouteMeta } from '@/lib/affiliat
 import { AFF_RESERVED_HEIGHT, AFF_VIEW_MIN_MS, AFF_VIEW_THRESHOLD } from '@/lib/affiliate-banners/config'
 import { BANNER_UI, INTERNAL_UI, type OfferId } from '@/lib/affiliate-banners/copy'
 import { OFFER_TABLE } from '@/lib/affiliate-banners/offer-table.generated'
-import { BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet } from '@/lib/affiliate-banners/images'
+import { BANNER_IMAGES, PAGE_BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet } from '@/lib/affiliate-banners/images'
 import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
 import type { BannerPlan } from '@/lib/affiliate-banners/lookup'
@@ -163,14 +163,14 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
   const ui = BANNER_UI[locale]
   const copy = offer.copy[locale]
   const link = offer.merchantsByLocale[locale][0]
-  const img = BANNER_IMAGES[offer.id as OfferId]!
+  const img = PAGE_BANNER_IMAGES[plan.group] ?? BANNER_IMAGES[offer.id as OfferId]!
   const pathname = usePathname() ?? ''
   const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
   const routed = ROUTING_ON && routing !== null
   const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
   const base = img.src.replace('.webp', '')
   // Three compositions per picture (centred, left, zoomed right) so the strips do not all look the same; stable per page.
-  const v = ['', '-b', '-c'][[...plan.group].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]
+  const v = PAGE_BANNER_IMAGES[plan.group] ? '' : ['', '-b', '-c'][[...plan.group].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]
   return (
     <aside
       ref={innerRef}
