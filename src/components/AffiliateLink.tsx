@@ -21,8 +21,10 @@ interface AffiliateLinkProps {
   lang: string
   /** Visible link text. Defaults to the catalog/product label. */
   label?: string
-  /** 'inline' = text link in prose; 'button' = standalone call-to-action. */
-  variant?: 'inline' | 'button'
+  /** 'inline' = text link in prose; 'button' = standalone call-to-action; 'card' = picture card (needs `image`). */
+  variant?: 'inline' | 'button' | 'card'
+  /** Brand picture for variant 'card': base path of the .webp (a -480 and -1440 sibling must exist). Alt = product name only. */
+  image?: string
   /** Render the disclosed product-link marker beside the link. Default true. */
   showMarker?: boolean
   /** Where the link sits, for analytics: top-box, table, inline, footer. Default "inline". */
@@ -48,6 +50,15 @@ const ShoppingBagIcon = () => (
   </svg>
 )
 
+const CARD_FEATHER =
+  'linear-gradient(to right, transparent 0, #000 3.5%, #000 96.5%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 22%, #000 78%, transparent 100%)'
+const CARD_FEATHER_STYLE = {
+  WebkitMaskImage: CARD_FEATHER,
+  maskImage: CARD_FEATHER,
+  WebkitMaskComposite: 'source-in',
+  maskComposite: 'intersect',
+} as React.CSSProperties
+
 /**
  * Outbound product link for affiliate buying-guide articles.
  *
@@ -66,6 +77,7 @@ export function AffiliateLink({
   lang,
   label,
   variant = 'inline',
+  image,
   showMarker = true,
   placement,
 }: AffiliateLinkProps) {
@@ -96,6 +108,43 @@ export function AffiliateLink({
 
   const text = label ?? resolvedName
   const marker = AFFILIATE_LINK_MARKER[lang] ?? AFFILIATE_LINK_MARKER.en
+
+  if (variant === 'card' && image) {
+    // Picture card: whole picture is the link; the pill is real HTML on the picture (bottom-left, mirrored in RTL via start-*).
+    // Edges are feathered into the page background (picture-design-rules Rule 1). Same rel / tracking as the button variant.
+    return (
+      <span className="flex min-w-0 flex-col gap-1">
+        <a
+          href={resolvedUrl}
+          target="_blank"
+          rel={affiliateRelFor(resolvedUrl)}
+          onClick={handleClick}
+          data-placement={placement}
+          className="affiliate-link group relative block aspect-video w-full overflow-hidden rounded-2xl no-underline"
+        >
+          <img
+            src={image}
+            srcSet={`${image.replace('.webp', '-480.webp')} 480w, ${image} 960w, ${image.replace('.webp', '-1440.webp')} 1440w`}
+            sizes="(max-width: 639px) 92vw, 320px"
+            alt={resolvedName}
+            width={1920}
+            height={1088}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-contain"
+            style={CARD_FEATHER_STYLE}
+          />
+          <span className="absolute bottom-[6%] start-[4%] inline-flex max-w-[92%] items-center gap-1 rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 px-2.5 py-1 text-[10px] font-bold leading-tight text-white shadow-lg ring-1 ring-white/30 group-hover:from-fuchsia-500 group-hover:to-violet-500 sm:text-[9px] lg:text-[10px]">
+            <ShoppingBagIcon />
+            <span>{text}</span>
+          </span>
+        </a>
+        {showMarker && (
+          <span className="text-[10px] uppercase tracking-wide text-text-secondary">{marker}</span>
+        )}
+      </span>
+    )
+  }
 
   if (variant === 'button') {
     return (
