@@ -136,7 +136,6 @@ export function AffiliateLinkGroup({ links, lang, ownSectionId }: { links: Group
               productCategory={link.productCategory}
               priceRange={link.priceRange}
               lang={lang}
-              label={link.label}
               variant="inline"
             />
           ))}
