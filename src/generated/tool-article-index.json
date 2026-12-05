@@ -10680,6 +10680,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "pocketbot-review",
+        "title": "Pocketbot Review: Private AI Chat on iPhone and iPad",
+        "url": "/power-local-llm/pocketbot-review",
+        "dateModified": "2026-12-05",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "mobile-local-llms",
         "title": "Mobile Local LLMs 2026: Offline AI on iPhone and Android",
@@ -10734,17 +10742,9 @@
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
         "dateModified": "2026-11-17",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-11-17",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "FluidVoice": {
@@ -17020,6 +17020,28 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Pocketbot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pocketbot-review",
+        "title": "Pocketbot Review: Private AI Chat on iPhone and iPad",
+        "url": "/power-local-llm/pocketbot-review",
+        "dateModified": "2026-12-05",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
       }

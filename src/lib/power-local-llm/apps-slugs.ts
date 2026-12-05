@@ -220,6 +220,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'aiko':                                    'aiko',
   'weesper-transcribe':                      'weesper-transcribe',
   'wafflenote':                              'wafflenote',
+  'pocketbot':                               'pocketbot',
   'amical':                                  'amical',
   'argos-translate':                         'argos-translate',
   'linguister':                              'linguister',

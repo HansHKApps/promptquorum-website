@@ -168,6 +168,7 @@ import { app as app_whisper_notes } from './apps/whisper-notes'
 import { app as app_aiko } from './apps/aiko'
 import { app as app_weesper_transcribe } from './apps/weesper-transcribe'
 import { app as app_wafflenote } from './apps/wafflenote'
+import { app as app_pocketbot } from './apps/pocketbot'
 import { app as app_amical } from './apps/amical'
 import { app as app_argos_translate } from './apps/argos-translate'
 import { app as app_linguister } from './apps/linguister'
@@ -844,6 +845,7 @@ export const localAiApps: ToolRecord[] = [
   app_aiko,
   app_weesper_transcribe,
   app_wafflenote,
+  app_pocketbot,
   app_amical,
   app_argos_translate,
   app_linguister,

@@ -854,6 +854,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'atomic-review',
   // Wafflenote review (Voice, Speech & Multimodal, bot-free meeting notes, local by default) — 2026-12-04
   'wafflenote-review',
+  // Pocketbot review (Mobile & Edge LLMs, private AI chat for iPhone and iPad) — 2026-12-05
+  'pocketbot-review',
 
 ])
 
