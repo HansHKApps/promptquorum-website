@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Developers comparing cloud GPU pricing for LLM workloads',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['runpod-vs-vastai-pricing', 'best-gpu-under-600-local-llm'],
     is_living_page: false,

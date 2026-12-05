@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'ML engineers and developers fine-tuning LLMs',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-08-28',
     dateModified: '2026-10-19',
     readTime: '13 min read',

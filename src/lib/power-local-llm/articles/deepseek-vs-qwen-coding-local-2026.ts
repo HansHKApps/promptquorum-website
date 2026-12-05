@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-vs-qwen-coding-local-2026-model-comparison-hero-en.webp',
     twitterDescription: 'DeepSeek V4 and Qwen3.8 compared for local coding using only vendor-published benchmarks, Hugging Face weights sizes and Ollama tags. Which models fit a 24 GB GPU and which are server-class.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     educationalLevel: 'Advanced',
     audience: 'Developers choosing a local coding LLM — running Continue.dev, Cline, or Cursor with a local model backend for autocomplete, code review, and refactoring.',
     readTime: '14 min read',

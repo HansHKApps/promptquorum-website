@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Decision & Comparison',
     heroImage: '/images/beelink-eq14-local-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Beelink EQ14 N150 Review (2026): Dual 2.5GbE Mini PC for Home Assistant Networking',
     seoTitle: 'Beelink EQ14 N150 Review 2026: Dual 2.5GbE HA Box',
     intro:

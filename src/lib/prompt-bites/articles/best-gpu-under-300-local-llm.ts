@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Budget buyers choosing a first GPU for local LLM inference',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-600-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,

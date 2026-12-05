@@ -23,6 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'plug-in solar UK',
     targetKeywords: ['plug in solar uk', 'balcony solar uk legal', 'plug in solar rules 2026', 'si 2026/848 plug in solar', 'g98 notification plug in solar'],
     affiliateDisclosure: true,
+    affiliatePage: true,
     leadAnswerBlock: '**Plug-in balcony solar is legal in Great Britain from 27 August 2026** under SI 2026/848, for complete factory-built kits capped at 800 VA AC output, with no battery, a moulded BS 1363 plug, and a free G98 notification to your network operator within 28 days.',
     quickAnswerTop: {
       en: {

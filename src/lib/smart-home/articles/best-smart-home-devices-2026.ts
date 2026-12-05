@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Smart Home Foundations',
     heroImage: '/images/best-smart-home-devices-2026-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Smart Home Devices 2026: The Local-First Buying Guide',
     seoTitle: 'Best Motion Sensor 2026 & Smart Home Devices: Local Picks',
     intro:

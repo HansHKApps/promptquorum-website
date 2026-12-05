@@ -29,6 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       '4K 27-inch, 34-inch ultrawide, 40-inch super-ultrawide, budget 1440p — four monitor categories for AI development, one rule: buy for usable pixel area and sharp text, not refresh rate.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [],
     current_hardware_mentioned: [
       '4K 27-inch monitor',

@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Buyer's Guides",
     heroImage: '/images/best-zigbee-thread-dongles-2027-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     // Verified 2026-08-25 against official/primary sources: home-assistant.io/connect/zbt-2 ($49 /
     // €45 MSRP, Silicon Labs MG24 + ESP32-S3 bridge, "cannot do both Zigbee and Thread
     // simultaneously" per HA's own FAQ, replaces the now-discontinued Connect ZBT-1/SkyConnect);

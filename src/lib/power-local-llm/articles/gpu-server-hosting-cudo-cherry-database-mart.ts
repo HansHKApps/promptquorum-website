@@ -20,6 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/gpu-server-hosting-cudo-cherry-database-mart-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (and LumaDock GPU VPS)',
     seoTitle: 'GPU Server Hosting 2026: CUDO, Cherry, Database Mart',
     intro:

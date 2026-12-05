@@ -41,6 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['desktop', 'mobile', 'browser'],
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       {
         url: 'https://grammarly.com/desktop',

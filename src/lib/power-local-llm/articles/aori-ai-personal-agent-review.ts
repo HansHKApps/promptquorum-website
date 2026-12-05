@@ -27,6 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '7 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Visit Aori official site →', url: 'https://www.aori-ai.app/', productName: 'Aori', productCategory: 'software' },
     ],

@@ -11,6 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Hardware & Performance',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Apple Silicon vs NVIDIA GPU for Local LLMs 2026: Performance, Cost, Workflow Compared',
     seoTitle: 'Apple Silicon vs NVIDIA for Local LLMs 2026',
     intro: 'Apple Silicon vs NVIDIA GPU for local LLMs: M5 Max vs RTX 4090 speed, cost, power, VRAM limit vs unified memory, workflow comparison. The crossover point: ~24GB model size. Below that, NVIDIA is faster. Above that, Apple Silicon is one of few single-machine consumer options.',

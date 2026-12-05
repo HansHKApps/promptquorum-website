@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Buyer's Guides",
     heroImage: '/images/best-smart-home-hubs-2027-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     // Verified 2026-08-25, re-verified 2026-10-18 (Hubitat $184.95 US-only, DIRIGERA $139.99, Homey Pro $449 unchanged, Homey Pro mini $249, HA Green $199/€179 unchanged; Aqara price NOT re-confirmed — product page lists none) against official/primary sources: home-assistant.io/green + nabucasa.com's
     // own 2026-01-08 pricing-change post ($199/€179, RK3566 quad-core Cortex-A55, 4GB LPDDR4X RAM, 32GB
     // eMMC, NO built-in Zigbee/Thread/Z-Wave radio — needs a separate USB dongle such as Connect ZBT-2);

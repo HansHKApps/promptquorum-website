@@ -24,6 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-home-battery-us-2026-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Home Battery & Portable Power Stations for US Solar (2026): EcoFlow, Bluetti & More',
     seoTitle: 'Best Home Battery US 2026: EcoFlow, Bluetti, Jackery, Anker',
     intro: 'In the US, "balcony solar" works very differently from Europe — no federal plug-in framework, patchwork state rules, and a buyer base that already reaches for portable power stations and home batteries for backup power, outages, and partial solar. This guide covers what US buyers actually buy: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, and Anker SOLIX portable systems that pair cleanly with panels without touching the grid.',

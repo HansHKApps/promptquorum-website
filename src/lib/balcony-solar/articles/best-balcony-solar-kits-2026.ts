@@ -12,6 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-kits-2026-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Balcony Solar Kits (2026): Complete Plug-In Solar Systems Compared',
     seoTitle: 'Best Balcony Solar Kits 2026: Compared',
     intro: 'A complete balcony solar kit bundles the panel(s) and micro-inverter so you don\'t have to source components separately. State-by-state legality currently limits which kits actually ship where in the US — availability, not just price, is the first filter that matters.',

@@ -29,6 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '11 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'View AnimateDiff on GitHub →', url: 'https://github.com/guoyww/AnimateDiff', productName: 'AnimateDiff', productCategory: 'software' },
       { label: 'Check RTX 4070 Ti Super 16GB price on Amazon', url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB', productName: 'NVIDIA RTX 4070 Ti Super 16GB', productCategory: 'gpu', priceRange: '770-1179' },

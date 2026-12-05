@@ -22,6 +22,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers in the UAE and wider Gulf region shopping for a GPU to run local LLMs',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/local-llms/best-budget-gpus-local-llm',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-gpu-under-600-local-llm', 'best-gpu-local-llm-japan-price', 'best-local-llm-benchmarking-tool'],
     is_living_page: false,

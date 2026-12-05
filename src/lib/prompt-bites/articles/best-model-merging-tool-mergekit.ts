@@ -20,6 +20,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers who want to combine multiple fine-tuned models into one without additional training',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['lora-vs-full-fine-tuning', 'fine-tuning-7b-model-locally-hardware'],
     is_living_page: false,
     leadAnswerBlock:

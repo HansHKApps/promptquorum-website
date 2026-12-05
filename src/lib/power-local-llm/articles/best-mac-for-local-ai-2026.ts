@@ -36,6 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Mac Mini M6 vs M5 Pro vs MacBook Pro vs Mac Studio M5 Max/M5 Ultra for local AI, with real prices at 32-256 GB. One rule: buy unified memory first, then bandwidth.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Llama 3.1 8B',
       'Llama 3.3 70B',

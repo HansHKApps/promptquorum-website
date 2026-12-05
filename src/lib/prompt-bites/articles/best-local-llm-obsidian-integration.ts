@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Beginner',
     audience: 'Obsidian users wanting to connect a local LLM to their notes without sending data to the cloud',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['best-frontend-for-ollama', 'ollama-vs-lm-studio'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Use Obsidian with a local LLM through Ollama or LM Studio and a community plugin that talks to a local OpenAI-compatible endpoint.</strong> For most users, Obsidian + Ollama is the simplest private setup. Both the plugin and the model run entirely on your machine, so no note content ever leaves your device — and a 32GB-RAM machine is a comfortable hardware target for running a 7B–14B model alongside Obsidian.',

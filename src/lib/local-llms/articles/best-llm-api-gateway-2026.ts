@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers building multi-model LLM applications',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-08-27',
     dateModified: '2026-11-22',
     readTime: '11 min read',

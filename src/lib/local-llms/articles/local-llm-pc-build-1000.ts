@@ -11,6 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Hardware Setups',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Local LLM PC Build Under $1,000 With a Used GPU (2026)',
     heroImage: '/images/local-llm-pc-build-1000-overview-hero-en.webp',
     seoTitle: 'Local LLM PC Build Under $1,000 With a Used GPU (2026)',

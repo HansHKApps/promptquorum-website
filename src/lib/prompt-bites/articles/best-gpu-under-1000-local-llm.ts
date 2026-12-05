@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers with a $1,000 budget who want to run local LLMs up to 14B-16B',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-600-local-llm', 'best-rtx-4090-setup-70b-models'],
     is_living_page: false,

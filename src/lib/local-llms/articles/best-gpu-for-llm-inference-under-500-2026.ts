@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'Our under-$500 GPU pick for local LLMs: a used RTX 3060 12GB, sold for $310–350 in the US. Intel Arc B580 prices conflict, so check live listings.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB (used)', productCategory: 'gpu', priceRange: '$310–350 used (US sold, Nov 2026)', label: 'Check RTX 3060 12GB price →' },
       {

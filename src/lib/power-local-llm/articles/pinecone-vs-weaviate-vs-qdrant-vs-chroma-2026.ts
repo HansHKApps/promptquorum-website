@@ -16,6 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-02-27',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: Vector Database Comparison (2026)',
     seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma (2026)',
     intro: 'Vector databases store embeddings and run similarity search for RAG (retrieval-augmented generation) pipelines. Pinecone, Weaviate, Qdrant, and Chroma solve that same problem with four different tradeoffs on self-hosting, pricing, and operational effort. This guide compares current pricing, licenses, and deployment models across all four, checked against each vendor\'s pricing page on 2026-11-03 and each project\'s GitHub repository.',

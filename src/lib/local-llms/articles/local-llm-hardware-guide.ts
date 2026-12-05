@@ -11,6 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'monthly',
       affiliateDisclosure: true,
+      affiliatePage: true,
       next_seo_review_due: '2027-01-01',
       next_refresh_due: '2026-12-22',
       last_full_refresh: '2026-11-22',

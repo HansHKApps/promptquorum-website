@@ -6,6 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'EU GDPR Cloud GPU 2026: Hetzner vs Scaleway vs OVHcloud',
     dateModified: '2026-11-28',
     affiliateDisclosure: true,
+    affiliatePage: true,
     seoTitle: 'EU GDPR Cloud GPU 2026: Hetzner, Scaleway, OVHcloud',
     metaDescription: 'Cloud GPU providers in the EU compared for GDPR work: Hetzner, Scaleway, OVHcloud and others. What to check in the DPA, locations and sub-processors.',
     intro: 'If you process personal data on rented GPUs, the GDPR applies to how you use the provider. This guide gives an overview of seven providers (Hetzner, Scaleway, OVHcloud, Nebius, Mistral, STACKIT, IONOS) and the points to check. It is based on provider information, not on our own testing. An EU provider or EU region alone does not make processing GDPR-compliant. This is not legal advice.',

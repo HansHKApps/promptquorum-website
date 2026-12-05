@@ -40,6 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-09-02',
     dateModified: '2026-11-22',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { url: 'https://www.dell.com/en-us/shop/ipovw/poweredge-xe9680', productName: 'Dell PowerEdge XE9680', productCategory: 'enterprise-gpu-server', label: 'Dell PowerEdge XE9680 configurator' },
       { url: 'https://www.lenovo.com/us/en/p/servers-storage/servers/racks/thinksystem-sr675-v3/7d9ra00lna', productName: 'Lenovo ThinkSystem SR675 V3', productCategory: 'enterprise-gpu-server', label: 'Lenovo ThinkSystem SR675 V3 configurator' },

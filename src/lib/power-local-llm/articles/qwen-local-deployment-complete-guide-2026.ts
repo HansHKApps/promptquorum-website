@@ -23,6 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Qwen3 8B fits an RTX 3060 12 GB. Qwen2.5-72B is a tight fit even on 48 GB. Docker, API server and multi-GPU setup guide for 2026.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     educationalLevel: 'Advanced',
     audience:
       'Developers and self-hosters deploying Qwen models in production — running persistent API servers, multi-GPU builds, or always-on mini PC servers.',

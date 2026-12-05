@@ -16,6 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'RunPod Review (2026): Pods, Serverless and Real Costs',
     seoTitle: 'RunPod Review 2026: Pods, Serverless and Real Costs',
     intro:

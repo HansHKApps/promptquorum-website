@@ -13,6 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers building multi-step AI agent workflows',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-08-28',
     dateModified: '2026-08-28',
     readTime: '14 min read',

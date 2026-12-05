@@ -30,6 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'ProtonVPN, NordVPN, Mullvad, Surfshark — four VPNs compared for local-LLM privacy. The decision rule: pick for jurisdiction and no-logs proof, not raw speed.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Llama 3.3 70B',
       'Qwen3 8B',

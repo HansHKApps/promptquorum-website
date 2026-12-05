@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Buyer's Guides",
     heroImage: '/images/best-energy-monitoring-smart-plugs-2027-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     // Re-verified 2026-08-25 against official/retailer sources: aqara.com/Amazon (Aqara Smart
     // Plug, $20-35 depending on retailer/deal, Zigbee 3.0, confirmed energy monitoring — watts,
     // voltage, current, cumulative kWh — via ZHA/Zigbee2MQTT, 1875W max load), getzooz.com +

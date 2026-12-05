@@ -58,6 +58,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
 
     affiliateDisclosure: true,
+    affiliatePage: true,
 
     leadAnswerBlock: '**Buy a used RTX 3090 on cost grounds only if you will keep using it longer than it takes to break even: at eight hours a day, that is about 4 years against a $0.21/hour median rental and about 6.4 years against a $0.16 listing. Data that cannot leave your building is a separate reason to buy. Otherwise rent.** The card costs $1,500–$1,725 used (InsiderLLM tracker, 2026-11-23). The periods assume a $1,500 card, about $0.08 per hour of electricity and no resale; at the $1,650 median they are about 10% longer. The card also costs more than it did in March, which pushes break-even further out.',
 

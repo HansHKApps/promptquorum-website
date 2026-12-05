@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'sovereign AI data residency EU GDPR',
     targetKeywords: ['data residency sovereign ai', 'eu gdpr enterprise llm deployment', 'schrems ii ai inference', 'sovereign cloud vs self-hosted llm', 'gdpr article 44 cross-border ai transfer', 'multinational ai deployment architecture', 'china pipl cross-border ai transfer', 'open-weight models data sovereignty'],
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       {
         url: 'https://www.hetzner.com/cloud/gpu/',

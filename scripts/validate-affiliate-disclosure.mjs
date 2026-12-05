@@ -97,6 +97,18 @@ function validateFile(absPath, errors) {
   const content = fs.readFileSync(absPath, 'utf-8');
   const blocks = splitLangBlocks(content);
 
+  // Fixed affiliate-page marker (owner rule 2026-12-05): EN block carries `affiliatePage: true`.
+  const en = blocks.find(b => b.lang === 'en');
+  const marker = /^\s+affiliatePage:\s*true\s*,?\s*$/m.test(content);
+  const anyDisclosure = /^\s+affiliateDisclosure:\s*true/m.test(content);
+  const anyLinks = blocks.some(b => hasAffiliateLinks(b.text));
+  if (marker && !anyDisclosure) {
+    errors.push({ file, line: 1, lang: 'en', value: 'affiliatePage without affiliateDisclosure' });
+  }
+  if (!marker && (anyDisclosure || anyLinks)) {
+    errors.push({ file, line: en ? en.startLine : 1, lang: 'en', value: 'affiliateDisclosure/affiliateLinks without affiliatePage: true' });
+  }
+
   for (const block of blocks) {
     if (!hasAffiliateLinks(block.text)) continue;
     const disclosure = affiliateDisclosureValue(block.text);

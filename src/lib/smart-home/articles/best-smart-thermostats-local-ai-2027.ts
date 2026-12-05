@@ -10,6 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Buyer's Guides",
     heroImage: '/images/best-smart-thermostats-local-ai-2027-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     // Re-verified 2026-08-25 against official/retailer sources: sinopetech.com (TH1123ZB 3000W
     // $104.99, TH1124ZB 4000W $109.99, Zigbee, ZHA/Zigbee2MQTT — up from the ~$80 figure this
     // page previously cited, which is now stale), Aqara (Thermostat Hub W200, $159.99, Matter,

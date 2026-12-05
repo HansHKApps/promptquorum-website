@@ -19,6 +19,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Hobbyists considering a Raspberry Pi 5 for a local LLM project',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['best-local-llm-6gb-vram', 'how-much-ram-for-7b-model'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Yes — a Raspberry Pi 5 runs a local LLM today, and Ollama is the easiest way to do it: the 8GB board handles 1B-3B models like Llama 3.2 1B, Llama 3.2 3B, or Qwen3 1.7B on its CPU alone.</strong> For real GenAI acceleration and larger models, add the official Raspberry Pi AI HAT+ 2 — its Hailo-10H NPU is purpose-built for on-device LLM inference and ships with its own Hailo Ollama server.',

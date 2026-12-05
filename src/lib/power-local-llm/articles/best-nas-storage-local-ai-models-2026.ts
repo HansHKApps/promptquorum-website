@@ -31,6 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'NAS for AI 2026: NAS for the model library, NVMe SSD for fast loading — two jobs, not one. Synology, QNAP, Samsung, WD compared with estimated prices (confirm before buying).',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Llama 3.3 70B',
       'Qwen3 8B',

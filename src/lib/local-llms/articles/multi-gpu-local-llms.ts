@@ -12,6 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Hardware & Performance',
       affiliateDisclosure: true,
+      affiliatePage: true,
       title: 'Multi-GPU Local LLMs 2026: Run 70B Models Across 2+ GPUs with vLLM and Ollama',
       heroImage: '/images/multi-gpu-local-llms-overview-hero-en.webp',
       seoTitle: 'Multi-GPU Local LLMs 2026: 70B on 2 GPUs (vLLM, Ollama)',

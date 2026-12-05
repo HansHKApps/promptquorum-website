@@ -29,6 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'RTX 3060, RX 6700 XT, RTX 4060 Ti 16GB, RTX 5060 Ti 16GB, RX 7800 XT, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4080 Super, RTX 4090, RTX 5090 — ten graphics cards, four budgets, one decision rule: buy for VRAM.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Llama 4 Scout',
       'Qwen3 8B',

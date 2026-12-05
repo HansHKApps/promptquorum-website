@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers choosing between M4 Pro and M4 Max configurations for local LLM work',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-32gb-unified-memory-mac'],
     is_living_page: false,

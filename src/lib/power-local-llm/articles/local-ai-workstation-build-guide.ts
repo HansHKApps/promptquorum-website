@@ -28,6 +28,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Local AI PC build guide: three budget tiers with full parts lists for 7B to 70B models. GPU and RAM prices surged in 2026 — here are dated GPU prices.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [
       'Llama 3.1 8B',
       'Qwen3 8B',

@@ -41,6 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-09-21',
     dateModified: '2026-11-20',
     next_refresh_due: '2027-03-21',

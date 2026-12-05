@@ -21,6 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Budget buyers choosing a laptop to experiment with local LLMs',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/local-llms/best-laptops-local-llm',
     siblingBites: ['best-local-llm-16gb-ram-laptop', 'mac-mini-m4-local-llm'],
     is_living_page: false,

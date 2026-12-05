@@ -27,6 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '7 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { label: 'Get Arbiter on the App Store →', url: 'https://apps.apple.com/us/app/arbiter-local-ai-chat/id6747954532', productName: 'Arbiter - Local AI Chat', productCategory: 'software' },
     ],

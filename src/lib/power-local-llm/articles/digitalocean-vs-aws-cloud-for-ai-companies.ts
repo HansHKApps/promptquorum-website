@@ -49,6 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'DigitalOcean H100: $4.41/hr. RunPod: $2.89/hr (Secure Cloud PCIe). CoreWeave: $6.16/GPU-hr (8-GPU node, vendor-stated free egress). Reuters reported a $35B Anthropic-Lambda cloud deal on 2026-08-31 (not confirmed by the companies). Here are the listed on-demand GPU rates of 8 clouds for an AI company.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     audience:
       'Founders and engineering leads at AI companies choosing a cloud platform for training or serving models, comparing hyperscalers against GPU-specialist clouds on price, availability, and workload fit rather than a generic web-hosting comparison.',
     readTime: '15 min read',

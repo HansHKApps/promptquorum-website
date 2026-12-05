@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Buyers with a $1,500 budget for a GPU-equipped Windows laptop for local LLMs',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-laptop-for-local-llm',
     siblingBites: ['best-budget-ai-laptop-under-1000', 'best-local-llm-16gb-ram-laptop'],
     is_living_page: false,

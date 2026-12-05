@@ -30,6 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Pick your AI course by goal. Updated: Coursera audit is now a free preview, and Microsoft AI-900 is replaced by AI-901.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     audience:

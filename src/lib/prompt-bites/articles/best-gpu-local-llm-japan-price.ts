@@ -19,6 +19,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Japan-based users buying a GPU for local LLM inference',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/local-llms/best-budget-gpus-local-llm',
     siblingBites: ['best-ollama-models-rtx-3060-12gb', 'best-egpu-ollama-macbook'],
     is_living_page: false,

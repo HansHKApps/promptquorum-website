@@ -18,6 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Developers who want to measure and compare local LLM inference speed across hardware or quantization levels',
     affiliateDisclosure: true,
+    affiliatePage: true,
     siblingBites: ['how-much-vram-for-local-llm', 'best-quantization-6gb-vram', 'gguf-vs-gptq-vs-awq', 'best-gpu-local-llm-uae-price', 'speculative-decoding-explained', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
     leadAnswerBlock:

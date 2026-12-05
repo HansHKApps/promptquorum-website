@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Run Ollama 24/7 on a mini PC (estimated 10–45 W). Top picks: Minisforum UM890 Pro, AOOSTAR GEM12, Beelink SER8. Specs, power draw, and buy links inside.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
+    affiliatePage: true,
     publishDate: '2026-05-26',
     dateModified: '2026-11-28',
     parentArticle: '/local-llms/local-llm-hardware-guide',

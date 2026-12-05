@@ -24,6 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/local-llm-electricity-cost-balcony-solar-2026-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'What Running a Local LLM Costs in Electricity — and Can Balcony Solar Offset It? (2026)',
     seoTitle: 'Local LLM Electricity Cost vs. Balcony Solar (2026)',
     intro:

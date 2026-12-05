@@ -36,6 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'People who write many AI prompts and messages and want to dictate them instead of typing',
     primaryTerm: 'AquaVoice',
     affiliateDisclosure: true,
+    affiliatePage: true,
     disclosureNote: 'Disclosure: AquaVoice gave PromptQuorum free access to the product for this review. PromptQuorum receives no payment and no commission from AquaVoice. The opinions and the usage described here are the author\'s own.',
     title: 'AquaVoice Review: Pricing, Privacy and AI Prompt Dictation',
     seoTitle: 'AquaVoice Review: Pricing, Privacy and AI Dictation',

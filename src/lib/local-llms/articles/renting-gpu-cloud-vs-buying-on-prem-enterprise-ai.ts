@@ -52,6 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-09-03',
     dateModified: '2026-11-22',
     affiliateDisclosure: true,
+    affiliatePage: true,
     affiliateLinks: [
       { url: 'https://www.dell.com/en-us/shop/ipovw/poweredge-xe9680', productName: 'Dell PowerEdge XE9680', productCategory: 'enterprise-gpu-server', label: 'Dell PowerEdge XE9680 configurator (on-prem)' },
       { url: 'https://aws.amazon.com/ec2/capacityblocks/', productName: 'AWS EC2 Capacity Blocks for ML', productCategory: 'cloud-gpu-enterprise', label: 'AWS EC2 Capacity Blocks pricing (cloud)' },

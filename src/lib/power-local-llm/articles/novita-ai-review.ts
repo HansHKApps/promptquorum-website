@@ -15,6 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/novita-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Novita AI Review (2026): Model APIs and Serverless GPUs',
     seoTitle: 'Novita AI Review 2026: Model APIs and Serverless GPUs',
     intro:

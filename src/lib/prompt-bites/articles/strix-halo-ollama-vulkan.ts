@@ -20,6 +20,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: ['radeon-6800m-local-llm', 'mac-mini-m4-local-llm'],
     is_living_page: false,
     affiliateDisclosure: true,
+    affiliatePage: true,
     audience: 'Linux users with a Ryzen AI Max 395 (Strix Halo) device wanting GPU-accelerated local LLM inference via Ollama Vulkan',
     readTime: '4 min read',
     leadAnswerBlock: 'Yes — Ryzen AI Max 395 (Strix Halo) runs Ollama with GPU acceleration via the Vulkan backend on Linux. Install the standard Ollama binary, verify GPU detection with ollama ps, and set OLLAMA_FLASH_ATTENTION=1 for large-model sessions. The 96 GB unified memory pool lets you run 70B models that are impossible on any single desktop GPU. On context length there is no hard 64K limit — the ceiling is memory: set it with Ollama\'s num_ctx, run a 30B model comfortably at 64K–96K context (~36–45 GB total), and push 128K–200K only when you have the memory to spare (it is memory-bound and slower on Vulkan; a tuned ROCm build is ~3× faster at very long context).',

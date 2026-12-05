@@ -160,6 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'Self-hosted LLMs for contact centers: intent classification, RAG-grounded agent-assist, voice-agent latency budgets, and honest build-vs-buy math against commercial CX AI platforms.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: ['Qwen3 32B', 'Qwen2.5 7B', 'Llama 3.3 70B', 'Mistral Large', 'Phi-3.5 Mini 3.8B', 'DeepSeek-R1'],
     current_hardware_mentioned: ['NVIDIA A100 80GB', 'NVIDIA RTX 4090', 'NVIDIA L40S'],
     audience:

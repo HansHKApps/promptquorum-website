@@ -194,6 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       'AI-powered marketing software compared: mainstream vendor platforms vs. self-hosted local LLMs for customer segmentation, brand-voice content, and high-volume ad copy.',
     affiliateDisclosure: true,
+    affiliatePage: true,
     current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:

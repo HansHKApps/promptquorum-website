@@ -19,6 +19,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Developers planning to QLoRA fine-tune a 7B-8B model on local hardware',
     affiliateDisclosure: true,
+    affiliatePage: true,
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-cloud-gpu-for-fine-tuning-under-1-per-hour', 'best-gpu-under-1000-local-llm'],
     is_living_page: false,

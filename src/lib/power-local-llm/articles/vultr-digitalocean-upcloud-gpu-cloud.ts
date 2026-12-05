@@ -23,6 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/vultr-digitalocean-upcloud-gpu-cloud-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Vultr vs DigitalOcean vs UpCloud for GPU Workloads (2026)',
     seoTitle: 'Vultr vs DigitalOcean vs UpCloud GPU Cloud (2026)',
     intro:

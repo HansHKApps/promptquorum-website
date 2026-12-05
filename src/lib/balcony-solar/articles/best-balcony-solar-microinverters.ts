@@ -12,6 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-microinverters-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Balcony Solar Micro-Inverters (2026): Hoymiles vs. Deye vs. APsystems',
     seoTitle: 'Best Balcony Solar Micro-Inverters 2026: Local vs. Cloud',
     intro: 'The micro-inverter is the component that actually determines whether your balcony solar system needs a cloud account to monitor — and whether it will play nicely with Home Assistant. Hoymiles, Deye, and APsystems dominate the US plug-in market, but they take very different approaches to local vs. cloud control.',

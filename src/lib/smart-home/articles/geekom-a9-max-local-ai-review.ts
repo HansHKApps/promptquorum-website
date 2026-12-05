@@ -14,6 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'GEEKOM A9 Max Review (2026): Is It the Best Mini PC for Local AI?',
     seoTitle: 'GEEKOM A9 Max Review 2026 — Local AI & Home Server',
     intro:

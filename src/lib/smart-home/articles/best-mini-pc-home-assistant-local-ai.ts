@@ -10,6 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Decision & Comparison',
     designSkin: 'hub',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Best Mini PCs for Home Assistant + Local AI (2026)',
     seoTitle: 'Best Mini PC for Home Assistant + Local AI in 2026',
     intro:

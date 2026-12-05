@@ -24,6 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/local-ai-workstations-strix-halo-vs-dgx-spark-hero-en.webp',
     affiliateDisclosure: true,
+    affiliatePage: true,
     title: 'Local AI Workstations: AMD Strix Halo vs. NVIDIA DGX Spark',
     seoTitle: 'Local AI Workstations: Strix Halo vs. DGX Spark Guide',
     intro:
