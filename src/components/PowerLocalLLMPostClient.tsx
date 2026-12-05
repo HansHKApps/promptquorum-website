@@ -13,6 +13,7 @@ import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { useState, useRef, useEffect, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
@@ -1501,6 +1502,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
         />
       )}
       <div className={isDirectoryPage ? 'relative max-w-3xl mx-auto px-4 sm:px-6 pt-10' : 'relative max-w-3xl mx-auto'}>
+        <AffiliateSidePanels />
         <PilotPromoSlot at="P4" />
 
         {/* Breadcrumb + language */}

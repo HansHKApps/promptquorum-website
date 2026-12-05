@@ -4,6 +4,7 @@ import { useState, useRef, useEffect, Fragment } from 'react'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
@@ -935,6 +936,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
   return (
     <div className={`min-h-screen ${skinCls.page} pt-24 sm:pt-20 pb-20 px-4 sm:px-6`} key={`${slug}-${lang}`}>
       <div className="relative max-w-3xl mx-auto">
+        <AffiliateSidePanels />
         <PilotPromoSlot at="P4" />
 
         {/* Breadcrumb + language */}

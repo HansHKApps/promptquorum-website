@@ -20,9 +20,10 @@ import { OFFER_TABLE } from '@/lib/affiliate-banners/offer-table.generated'
 import { BANNER_IMAGES, PAGE_BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet } from '@/lib/affiliate-banners/images'
 import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
-import type { BannerPlan } from '@/lib/affiliate-banners/lookup'
+import { bannerPlansFor, type BannerPlan } from '@/lib/affiliate-banners/lookup'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
 import { trackAffBanner, type AffBannerContext } from '@/lib/tracking/affiliate-banner'
+import { localeFromPath } from '@/lib/tracking/promo'
 import { CategoryIcon } from './CategoryIcon'
 
 const ArrowIcon = () => (
@@ -475,5 +476,83 @@ function Rail({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
         {ui.disclosure}
       </p>
     </aside>
+  )
+}
+
+// Side panels (owner 2026-12-05): 300x600 panels left and right of the article on very wide, tall screens (>= 1600 px wide, >= 780 px high).
+// Only on pages with extra banners (extra.ts). Sticky inside a column as tall as the article, so each panel stays in view while scrolling and stops
+// at the end of the article. The caption under the panel is the same disclosure string as the top banner and is part of the sticky block.
+// Same target/rel as the top banner links; no "Ad" label (there is no affiliate agreement). Hidden below the breakpoint (display: none), so the
+// image is not loaded and no view is counted there.
+const PANEL_NAME: Partial<Record<string, string>> = {
+  'gpu-24gb': 'gpu', 'gpu-budget': 'gpu', 'mini-pc': 'mini-pc', mac: 'mac', 'memory-storage': 'memory-storage', nas: 'nas', laptop: 'laptop',
+  'solar-kit': 'solar-kit', vpn: 'vpn', monitor: 'monitor', 'cloud-gpu': 'cloud-gpu',
+}
+
+function SidePanel({ plan, slot, locale }: { plan: BannerPlan; slot?: 'mid' | 'late'; locale: BannerLocale }) {
+  const ref = useRef<HTMLElement>(null)
+  const ui = BANNER_UI[locale]
+  const offer = plan.offers[0]
+  const pathname = usePathname() ?? ''
+  const routing: RouteMeta | null = useRouteMeta(offer?.id, locale, 'banner', internalPageForOffer(offer?.id ?? '', locale), ROUTING_ON)
+  const ctx: AffBannerContext = {
+    bannerId: `${plan.group.split('/').pop()}:${offer?.id}`, cell: 'A1', format: 'single', merchantCount: 1, placement: plan.placement, phase: plan.phase,
+    category: offer?.category ?? 'other', testGroup: plan.testGroup, bannerSlot: 'side', bannerCount: plan.bannerCount,
+  }
+  useBannerView(ref, ctx)
+  const name = offer ? PANEL_NAME[offer.id] : undefined
+  const link = offer?.merchantsByLocale[locale][0]
+  if (!offer || !name || !link) return null
+  const routed = ROUTING_ON && routing !== null
+  const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
+  const base = `/images/aff-banner/panel-${name}-300x600`
+  const alt = (plan.extra ?? BANNER_IMAGES[offer.id as OfferId])?.alt ?? offer.copy[locale].headline
+  return (
+    <aside ref={ref} dir={locale === 'ar' ? 'rtl' : undefined} lang={locale === 'pt' ? 'pt-BR' : locale} data-aff-banner={plan.group} data-aff-side="true" data-aff-placement={plan.placement} aria-label={ui.label} className="w-[300px]">
+      <a
+        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale), slot) : buildMerchantUrl(link)}
+        target="_blank"
+        rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
+        onClick={() => trackAffBanner('aff_banner_click', ctx, { route: routed ? routeProps(routing, offer.id) : undefined, vendor: link.vendor, url: link.url, slot: 1, market: link.market, productKey: offer.productKeys[0], priceShown: false })}
+        aria-label={`${offer.copy[locale].headline}: ${label}`}
+        className="group relative block h-[600px] w-[300px] overflow-hidden rounded-md bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={`${base}.webp`} srcSet={`${base}.webp 1x, ${base}@2x.webp 2x`} width={300} height={600} alt={alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+        <span className="absolute bottom-3 end-3 flex items-center">
+          <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-lg ring-1 ring-white/60 transition-transform group-hover:scale-110">
+            <span className="sr-only">{label}</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="20" r="1.4" /><circle cx="18" cy="20" r="1.4" /><path d="M2 3h3l2.4 11.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 7H6" /></svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="-ms-1 -mt-3 h-3 w-3" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+          </span>
+        </span>
+      </a>
+      <p className="mt-1 w-[300px] text-[11px] leading-snug text-text-secondary">{ui.disclosure}</p>
+    </aside>
+  )
+}
+
+/** Left and right panel columns. Place as the first child of the positioned (relative) page-content wrapper (max-w-3xl), so they span the whole page text from the title down. */
+export function AffiliateSidePanels() {
+  const pathname = usePathname() ?? ''
+  const locale = localeFromPath(pathname) as BannerLocale
+  const plans = bannerPlansFor(pathname)
+  if (plans.length < 2 || plans[0].testGroup === 'internal') return null
+  const top = plans[0]
+  const mid = plans.find((p) => p.placement === 'AP2')
+  const late = plans.find((p) => p.placement === 'AP4')
+  // <section>, not <div>: some page wrappers style direct <div> children (border + padding).
+  const show = 'pointer-events-none absolute inset-y-0 hidden w-[300px] min-[1600px]:[@media(min-height:780px)]:block'
+  return (
+    <>
+      <section role="presentation" className={show} style={{ right: 'calc(100% + 1.5rem)' }}>
+        <div className="pointer-events-auto sticky top-28"><SidePanel plan={late ?? top} slot={late ? 'late' : undefined} locale={locale} /></div>
+      </section>
+      {mid && (
+        <section role="presentation" className={show} style={{ left: 'calc(100% + 1.5rem)' }}>
+          <div className="pointer-events-auto sticky top-28"><SidePanel plan={mid} slot="mid" locale={locale} /></div>
+        </section>
+      )}
+    </>
   )
 }

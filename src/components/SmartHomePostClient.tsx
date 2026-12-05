@@ -31,6 +31,7 @@ import { ImageLightbox } from '@/components/ImageLightbox'
 import { CopyButton } from '@/components/CopyButton'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 import { getCalloutLabel } from '@/lib/calloutLabels'
 
 interface Props {
@@ -991,7 +992,8 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
 
   return (
     <div className={`min-h-screen ${skinCls.page} pt-24 sm:pt-20 pb-20 px-4 sm:px-6`} key={`${slug}-${lang}`}>
-      <div className="max-w-3xl mx-auto">
+      <div className="relative max-w-3xl mx-auto">
+        <AffiliateSidePanels />
 
         {/* Breadcrumb + language */}
         <div className="flex items-center justify-between mb-4 sm:mb-6">
