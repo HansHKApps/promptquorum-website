@@ -26,6 +26,7 @@ import { powerLLMHubPath, powerLLMArticlePath } from '@/lib/power-local-llm/meta
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { LLMImageSelector } from '@/components/local-llms/LLMImageSelector'
 import { AffiliateLink } from '@/components/AffiliateLink'
+import { AffiliateLinkGroup } from '@/components/AffiliateLinkGroup'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks, SPONSORED_LABEL } from '@/lib/tracking/affiliate'
 import { VramCalculator } from '@/components/VramCalculator'
 import dynamic from 'next/dynamic'
@@ -1329,20 +1330,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
 
       {/* Affiliate product links */}
       {section.affiliateLinks && section.affiliateLinks.length > 0 && (
-        <div className="flex flex-wrap gap-2.5 my-5">
-          {section.affiliateLinks.map((link, i) => (
-            <AffiliateLink
-              key={i}
-              url={link.url}
-              productName={link.productName}
-              productCategory={link.productCategory}
-              priceRange={link.priceRange}
-              lang={lang}
-              label={link.label}
-              variant="button"
-            />
-          ))}
-        </div>
+        <AffiliateLinkGroup links={section.affiliateLinks} lang={lang} />
       )}
 
       {/* Ranked buying-guide items */}

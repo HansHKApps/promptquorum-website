@@ -9,6 +9,7 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { CopyButton } from '@/components/CopyButton'
 import { AffiliateLink } from '@/components/AffiliateLink'
+import { AffiliateLinkGroup } from '@/components/AffiliateLinkGroup'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks } from '@/lib/tracking/affiliate'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import type { Language } from '@/lib/blog/blogContent'
@@ -375,20 +376,7 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
         />
       ))}
       {section.affiliateLinks && section.affiliateLinks.length > 0 && (
-        <div className="flex flex-wrap gap-2.5 my-5">
-          {section.affiliateLinks.map((link, i) => (
-            <AffiliateLink
-              key={i}
-              url={link.url}
-              productName={link.productName}
-              productCategory={link.productCategory}
-              priceRange={link.priceRange}
-              lang={lang}
-              label={link.label}
-              variant="button"
-            />
-          ))}
-        </div>
+        <AffiliateLinkGroup links={section.affiliateLinks} lang={lang} />
       )}
       {section.rankedItems && section.rankedItems.length > 0 && (
         <div className="space-y-6 my-6">
