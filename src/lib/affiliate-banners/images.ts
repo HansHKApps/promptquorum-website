@@ -43,6 +43,26 @@ export const BANNER_IMAGES: Partial<Record<OfferId, BannerImage>> = {
 export const PAGE_BANNER_IMAGES: Readonly<Record<string, BannerImage>> = {
   '/local-llms/best-laptops-local-llm': { src: '/images/aff-banner/neon-multi-laptops.webp', alt: 'Three different laptops above a glossy floor with neon rings' },
   '/local-llms/best-amd-gpus-local-llm': { src: '/images/aff-banner/neon-multi-gpus.webp', alt: 'Two different graphics cards above a glossy floor with neon rings' },
+  '/smart-home/best-mini-pc-home-assistant-local-ai': { src: '/images/aff-banner/neon-multi-mini2.webp', alt: 'Two different mini PCs above a glossy floor with neon rings' },
+  '/local-llms/best-nas-storage-local-llm': { src: '/images/aff-banner/neon-multi-nas2.webp', alt: 'Two different network storage devices above a glossy floor with neon rings' },
+  '/power-local-llm/best-monitors-ai-development-2026': { src: '/images/aff-banner/neon-multi-monitors2.webp', alt: 'Two different monitors above a glossy floor with neon rings' },
+  '/power-local-llm/best-mac-for-local-ai-2026': { src: '/images/aff-banner/neon-multi-computers2.webp', alt: 'A compact desktop computer and a laptop above a glossy floor with neon rings' },
+  '/prompt-bites/rtx-4060-vs-rtx-3060-12gb': { src: '/images/aff-banner/neon-multi-gpus.webp', alt: 'Two different graphics cards above a glossy floor with neon rings' },
+  '/local-llms/best-budget-gpus-local-llm': { src: '/images/aff-banner/neon-multi-gpus3.webp', alt: 'Three different graphics cards above a glossy floor with neon rings' },
+  '/local-llms/best-gpus-for-local-llms': { src: '/images/aff-banner/neon-multi-gpus3.webp', alt: 'Three different graphics cards above a glossy floor with neon rings' },
+  '/local-llms/best-mini-pcs-local-llm': { src: '/images/aff-banner/neon-multi-mini3.webp', alt: 'Three different mini PCs above a glossy floor with neon rings' },
+  '/power-local-llm/asus-mini-pc-local-ai': { src: '/images/aff-banner/neon-multi-mini3.webp', alt: 'Three different mini PCs above a glossy floor with neon rings' },
+  '/prompt-bites/mac-mini-m4-local-llm': { src: '/images/aff-banner/neon-multi-computers3.webp', alt: 'A compact desktop computer and two laptops above a glossy floor with neon rings' },
+  '/prompt-bites/local-llm-raspberry-pi-5': { src: '/images/aff-banner/neon-multi-sbc3.webp', alt: 'Three different single-board computers above a glossy floor with neon rings' },
+  '/local-llms/local-llm-hardware-guide': { src: '/images/aff-banner/neon-multi-memory3.webp', alt: 'A memory module and two kinds of SSD above a glossy floor with neon rings' },
+  '/power-local-llm/best-nas-storage-local-ai-models-2026': { src: '/images/aff-banner/neon-multi-nas3.webp', alt: 'Three different network storage devices above a glossy floor with neon rings' },
+  '/prompt-bites/best-windows-laptop-local-llm-under-1500': { src: '/images/aff-banner/neon-multi-laptops.webp', alt: 'Three different laptops above a glossy floor with neon rings' },
+  '/prompt-bites/best-local-llm-32gb-unified-memory-mac': { src: '/images/aff-banner/neon-multi-computers3.webp', alt: 'A compact desktop computer and two laptops above a glossy floor with neon rings' },
+  '/power-local-llm/best-gpu-buying-guide-local-llm-2026': { src: '/images/aff-banner/neon-multi-gpus4.webp', alt: 'Four different graphics cards above a glossy floor with neon rings' },
+  '/local-llms/best-amd-mini-pc-local-llm-2026': { src: '/images/aff-banner/neon-multi-mini4.webp', alt: 'Four different mini PCs above a glossy floor with neon rings' },
+  '/prompt-bites/best-budget-ai-laptop-under-1000': { src: '/images/aff-banner/neon-multi-laptops4.webp', alt: 'Four different laptops above a glossy floor with neon rings' },
+  '/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026': { src: '/images/aff-banner/neon-multi-computers4.webp', alt: 'A compact desktop computer, two laptops and an all-in-one above a glossy floor with neon rings' },
+  '/power-local-llm/best-workstation-build-local-ai-2026': { src: '/images/aff-banner/neon-multi-parts4.webp', alt: 'A graphics card, a processor, a memory module and an SSD above a glossy floor with neon rings' },
 }
 
 /** Credit line text per locale: "Photo: {author}, {licence}" (names and licence ids stay as they are). */
