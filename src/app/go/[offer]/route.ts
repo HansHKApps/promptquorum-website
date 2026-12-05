@@ -4,6 +4,7 @@
 // (events stay client-side and consent-gated, see src/lib/affiliate-routing/client.ts). A missing header means "unknown country".
 import { NextRequest, NextResponse } from 'next/server'
 import { CLICK_SOURCES, decideRoute, safeInternalPath, type ClickSource } from '@/lib/affiliate-routing/route'
+import { pageQueryFor } from '@/lib/affiliate-routing/page-queries'
 import { ROUTING_DATA } from '@/lib/affiliate-routing/data.generated'
 
 export const dynamic = 'force-dynamic'
@@ -18,7 +19,7 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ offer: stri
   const internal = safeInternalPath(sp.get('internal'))
   const headers = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' }
   if (!ROUTING_DATA.offers.includes(offer)) return NextResponse.redirect(new URL(internal ?? '/', req.nextUrl.origin), { status: 302, headers })
-  const d = decideRoute({ offer, country: req.headers.get('x-vercel-ip-country'), lang, src, internal })
+  const d = decideRoute({ offer, country: req.headers.get('x-vercel-ip-country'), lang, src, internal, query: pageQueryFor(sp.get('page')) })
   const to = d.kind === 'internal' ? new URL(d.target, req.nextUrl.origin) : new URL(d.target)
   return NextResponse.redirect(to, { status: 302, headers })
 }
