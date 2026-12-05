@@ -36,39 +36,42 @@ const StoreIcon = () => (
   </svg>
 )
 
+type ShopOnClick = (offer: BannerOffer, link: MerchantLink, slot: number, route?: Record<string, string | boolean>) => void
+
 interface OfferBlockProps {
   offer: BannerOffer
   locale: BannerLocale
   count: 1 | 3
   compare: boolean
   played: boolean
-  onClick: (offer: BannerOffer, link: MerchantLink, slot: number, route?: Record<string, string | boolean>) => void
+  onClick: ShopOnClick
 }
 
 /** The product photo (real, freely licensed, credited) on a white stage; offers without a photo get a large category symbol. */
 function PhotoStage({ offer, locale, compare, played }: { offer: BannerOffer; locale: BannerLocale; compare: boolean; played: boolean }) {
   const img = BANNER_IMAGES[offer.id as OfferId]
   const copy = offer.copy[locale]
-  const badge = copy.bestFor && (
+  const neon = !!img && !img.author
+  const badge = !neon && copy.bestFor && (
     <span className="absolute start-3 top-3 z-10 rounded-full bg-hub-amber-tint px-3 py-1 text-xs font-black uppercase tracking-wide text-hub-amber-ink shadow-lg">{copy.bestFor}</span>
   )
   return (
-    <div className={`relative ${compare ? '' : 'sm:rotate-2'} ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}>
+    <div className={`relative ${compare || neon ? '' : 'sm:rotate-2'} ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}>
       {badge}
-      <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl ring-1 ring-white/60">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-white">
+      <div className={neon ? 'overflow-hidden rounded-2xl shadow-2xl ring-1 ring-fuchsia-400/50' : 'overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl ring-1 ring-white/60'}>
+        <div className={`relative aspect-[4/3] overflow-hidden ${neon ? 'rounded-2xl bg-[#0b0618]' : 'rounded-xl bg-white'}`}>
           {img ? (
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 639px) 40vw, (min-width: 1360px) 256px, 480px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="h-full w-full object-cover" />
-              <a
+              {img.author && img.page && <a
                 href={img.page}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="absolute bottom-1.5 end-1.5 z-10 max-w-[92%] truncate rounded bg-black/60 px-1.5 py-0.5 text-[11px] leading-tight text-white hover:bg-black/80"
               >
                 {PHOTO_CREDIT[locale] ?? 'Photo'}: {img.author}, {img.license}
-              </a>
+              </a>}
             </>
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-hub-orange to-hub-indigo text-white">
@@ -105,7 +108,7 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
             onClick={() => onClick(offer, link, i + 1, routed ? routeProps(routing, offer.id) : undefined)}
             className={`group/cta ${primary ? "after:absolute after:inset-0 after:z-[5] after:content-['']" : 'relative z-10'} inline-flex items-center justify-center gap-2 rounded-xl font-black transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white motion-safe:hover:scale-[1.03] ${
               primary
-                ? `w-full bg-hub-orange px-5 py-3.5 text-base text-white shadow-xl ring-2 ring-white/70 hover:brightness-110 sm:w-auto ${compare ? '' : 'sm:px-7 sm:py-4 sm:text-lg'}`
+                ? `w-full bg-gradient-to-r from-fuchsia-600 to-violet-600 px-5 py-3.5 text-base text-white shadow-xl ring-2 ring-white/70 hover:brightness-110 sm:w-auto ${compare ? '' : 'sm:px-7 sm:py-4 sm:text-lg'}`
                 : 'basis-[calc(50%-0.25rem)] border-2 border-white/80 bg-white/10 px-3 py-2 text-sm text-white hover:bg-white/20 sm:basis-auto sm:px-5 sm:py-3 sm:text-base'
             }`}
           >
@@ -118,7 +121,7 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
     </div>
   )
   const text = (
-    <div className="contents sm:flex sm:min-w-0 sm:flex-col sm:gap-3">
+    <div className="flex min-w-0 flex-col gap-3">
       <p className={`col-start-2 row-start-1 self-center font-black leading-tight tracking-tight sm:col-auto sm:row-auto sm:self-auto ${compare ? 'text-base min-[420px]:text-lg sm:text-2xl' : 'text-lg min-[420px]:text-xl sm:text-4xl'}`}>{copy.headline}</p>
       <p className={`hidden leading-relaxed text-white sm:block ${compare ? 'text-base' : 'text-base sm:text-lg'}`}>{copy.reason}</p>
       {anyPrice?.priceRange && <span className="col-span-2 inline-block w-fit rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-semibold">{anyPrice.priceRange}</span>}
@@ -134,9 +137,9 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
     )
   }
   return (
-    <div className="relative grid grid-cols-[38%_1fr] items-center gap-x-3 gap-y-3 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
+    <div className="relative grid grid-cols-1 items-center gap-y-4 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
       {text}
-      <div className="col-start-1 row-start-1 sm:col-start-2">
+      <div className="row-start-1 sm:col-start-2">
         <PhotoStage offer={offer} locale={locale} compare={false} played={played} />
       </div>
     </div>
@@ -151,6 +154,49 @@ export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: Ba
       {plan.internalCategory ? <InternalBanner plan={plan} locale={locale} /> : <ShopBanner plan={plan} locale={locale} />}
       {AFF_RAIL_ON && plan.bannerSlot === 'top' && <Rail plan={plan} locale={locale} />}
     </>
+  )
+}
+
+
+/** Pure-picture banner (Hans 2026-12-05): only the picture, the whole card is the link, one pill button with the shop name and an arrow-out icon so it is clear a click leaves the site. */
+function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: BannerPlan; offer: BannerOffer; locale: BannerLocale; innerRef: React.RefObject<HTMLElement | null>; played: boolean; onClick: ShopOnClick }) {
+  const ui = BANNER_UI[locale]
+  const copy = offer.copy[locale]
+  const link = offer.merchantsByLocale[locale][0]
+  const img = BANNER_IMAGES[offer.id as OfferId]!
+  const pathname = usePathname() ?? ''
+  const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
+  const routed = ROUTING_ON && routing !== null
+  const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
+  return (
+    <aside
+      ref={innerRef}
+      dir={locale === 'ar' ? 'rtl' : undefined}
+      lang={locale === 'pt' ? 'pt-BR' : locale}
+      data-aff-banner={plan.group}
+      data-aff-cell={plan.cell}
+      data-aff-placement={plan.placement}
+      aria-label={ui.label}
+      className="relative mx-auto my-10 max-w-3xl"
+    >
+      <a
+        href={routed ? goHref(offer.id, locale, 'banner', pathname, internalPageForOffer(offer.id, locale)) : buildMerchantUrl(link)}
+        target="_blank"
+        rel={routed && routing.has_tag ? 'nofollow sponsored noopener noreferrer' : merchantRel(link)}
+        onClick={() => onClick(offer, link, 1, routed ? routeProps(routing, offer.id) : undefined)}
+        aria-label={`${copy.headline}: ${label}`}
+        className={`group relative block overflow-hidden rounded-3xl bg-[#0b0618] shadow-2xl ring-1 ring-fuchsia-400/50 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-white ${played ? 'motion-safe:animate-aff-icon-pop' : ''}`}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={img.src} srcSet={bannerSrcSet(img.src)} sizes="(max-width: 768px) 100vw, 768px" alt={img.alt} width={960} height={720} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03] sm:aspect-[16/9]" />
+        <span className="absolute inset-x-0 bottom-0 flex items-end justify-end bg-gradient-to-t from-black/75 via-black/30 to-transparent p-4 pt-16 sm:p-6">
+          <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 px-5 py-3 text-base font-black text-white shadow-xl ring-2 ring-white/60 transition-transform group-hover:scale-105 sm:px-7 sm:py-4 sm:text-lg">
+            <span>{label}</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg>
+          </span>
+        </span>
+      </a>
+    </aside>
   )
 }
 
@@ -218,6 +264,11 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
       priceShown: priceIsShowable(link),
     })
 
+  const first = plan.offers[0]
+  const firstImg = first ? BANNER_IMAGES[first.id as OfferId] : undefined
+  if (!compare && count === 1 && plan.offers.length === 1 && firstImg && !firstImg.author) {
+    return <PureBanner plan={plan} offer={first} locale={locale} innerRef={ref} played={played} onClick={onClick} />
+  }
   const key = `${compare ? 'compare' : 'single'}${count}` as keyof typeof AFF_RESERVED_HEIGHT
   const [hMobile, hDesktop] = AFF_RESERVED_HEIGHT[key]
 
@@ -231,7 +282,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
       data-aff-placement={plan.placement}
       aria-label={ui.label}
       style={{ ['--aff-h' as string]: `${hMobile}px`, ['--aff-h-sm' as string]: `${hDesktop}px` }}
-      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-hub-indigo via-hub-violet to-hub-indigo-ink p-4 text-white shadow-2xl ring-2 ring-hub-indigo-edge motion-reduce:ring-white/80 sm:min-h-[var(--aff-h-sm)] sm:p-8${AFF_RAIL_ON && plan.bannerSlot === 'top' ? ' min-[1360px]:hidden' : ''}`}
+      className={`relative my-10 flex min-h-[var(--aff-h)] flex-col justify-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-[#1a0b33] via-[#0b0618] to-[#2a0f4d] p-4 text-white shadow-2xl ring-2 ring-hub-indigo-edge motion-reduce:ring-white/80 sm:min-h-[var(--aff-h-sm)] sm:p-8${AFF_RAIL_ON && plan.bannerSlot === 'top' ? ' min-[1360px]:hidden' : ''}`}
     >
       {/* One-shot effects (transform/opacity only). Hidden from assistive tech, never block clicks. */}
       <span aria-hidden="true" className={`pointer-events-none absolute inset-0 rounded-2xl opacity-0 ring-2 ring-white/80 ${played ? 'motion-safe:animate-aff-glow' : ''}`} />

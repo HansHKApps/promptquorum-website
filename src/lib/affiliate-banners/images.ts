@@ -8,10 +8,10 @@ export interface BannerImage {
   src: string
   /** Neutral description of what the photo shows (alt text, English; the photo carries no text we translate). */
   alt: string
-  author: string
-  license: 'CC0' | 'CC BY 3.0' | 'CC BY 4.0'
-  /** Commons file page (source link). */
-  page: string
+  /** Credit fields exist only for third-party photos; our own generated pictures carry none. */
+  author?: string
+  license?: 'CC0' | 'CC BY 3.0' | 'CC BY 4.0'
+  page?: string
 }
 
 const f = (name: string) => `https://commons.wikimedia.org/wiki/File:${name}`
@@ -21,7 +21,7 @@ export const BANNER_IMAGES: Partial<Record<OfferId, BannerImage>> = {
   'gpu-budget': { src: '/images/aff-banner/gpu-budget.webp', alt: 'XFX Radeon RX 6750 XT graphics card with three fans', author: 'VladoKosto', license: 'CC BY 4.0', page: f('XFX_Radeon_RX_6750_XT.jpg') },
   'mini-pc': { src: '/images/aff-banner/mini-pc.webp', alt: 'Minisforum mini PC seen from above', author: 'Goovaeh8fot6yugh', license: 'CC0', page: f('Minisforum_N40_Mini_PC_from_above.jpg') },
   mac: { src: '/images/aff-banner/mac.webp', alt: 'Apple Mac mini (M4, 2024)', author: 'Seasider53', license: 'CC BY 4.0', page: f('Mac_mini_2024_M4.jpg') },
-  laptop: { src: '/images/aff-banner/laptop.webp', alt: 'Gaming laptop with a red backlit keyboard', author: 'PantheraLeo1359531', license: 'CC BY 4.0', page: f('MSI_Thin_GF63_12UC-667_HOF2290_RAW-Export.png') },
+  laptop: { src: '/images/aff-banner/neon-laptop.webp', alt: 'Laptop floating above a glossy floor with neon rings' },
   nas: { src: '/images/aff-banner/nas.webp', alt: 'Synology two-bay NAS', author: 'Piotr Doroszewski', license: 'CC BY 4.0', page: f('Synology_DS213%2B.jpg') },
   sbc: { src: '/images/aff-banner/sbc.webp', alt: 'Raspberry Pi 5 single-board computer', author: 'SimonWaldherr', license: 'CC BY 4.0', page: f('Raspberry_Pi_5.jpg') },
   monitor: { src: '/images/aff-banner/monitor.webp', alt: '27-inch computer monitor on a desk', author: 'Hayden Schiff', license: 'CC BY 4.0', page: f('ASUS_PB278Q_(PXL_20250914_223256075).jpg') },
@@ -35,7 +35,9 @@ export const PHOTO_CREDIT: Record<string, string> = {
 }
 
 /** srcset for a banner picture: `<id>.webp` is the 960 px file; `<id>-480.webp` and `<id>-1440.webp` are added when they exist in public/images/aff-banner (listed here). */
-const VARIANTS: Readonly<Record<string, readonly number[]>> = {}
+const VARIANTS: Readonly<Record<string, readonly number[]>> = {
+  '/images/aff-banner/neon-laptop.webp': [480, 1440],
+}
 export function bannerSrcSet(src: string): string | undefined {
   const base = src.replace(/\.webp$/, '')
   const ws = VARIANTS[src] ?? []
