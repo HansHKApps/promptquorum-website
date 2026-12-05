@@ -25,7 +25,6 @@ import { bannerPlansFor, type BannerPlan } from '@/lib/affiliate-banners/lookup'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
 import { trackAffBanner, type AffBannerContext } from '@/lib/tracking/affiliate-banner'
 import { localeFromPath } from '@/lib/tracking/promo'
-import { localizeProviderUrl } from '@/lib/provider-locale-urls'
 import { CategoryIcon } from './CategoryIcon'
 
 const ArrowIcon = () => (
@@ -151,7 +150,16 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
 
 const ROUTING_ON = bannerRoutingOn()
 
+/** The three VPN pages carry picture cards next to each provider's text instead (owner 2026-12-05), so no inline VPN banner here.
+ *  The ProtonVPN side panels are separate (AffiliateSidePanels) and stay. */
+const NO_INLINE_VPN_BANNER_PAGES: ReadonlySet<string> = new Set([
+  '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
+  '/prompt-bites/best-vpn-downloading-ai-models',
+  '/prompt-bites/best-vpn-for-ai-development-china-2026',
+])
+
 export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
+  if (NO_INLINE_VPN_BANNER_PAGES.has(plan.group) && plan.offers[0]?.id === 'vpn') return null
   return (
     <>
       {plan.internalCategory ? <InternalBanner plan={plan} locale={locale} /> : <ShopBanner plan={plan} locale={locale} />}
@@ -208,65 +216,6 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
         </span>
       </a>
       <p className="mt-1 text-[11px] leading-snug text-text-secondary">{ui.disclosure}</p>
-    </aside>
-  )
-}
-
-/** The three VPN pages of the brand-box test (owner order 2026-12-05). Cells, placement and page-offers are unchanged; only the look of the vpn offer changes. */
-const VPN_BRAND_PAGES: ReadonlySet<string> = new Set([
-  '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
-  '/prompt-bites/best-vpn-downloading-ai-models',
-  '/prompt-bites/best-vpn-for-ai-development-china-2026',
-])
-const vpnLink = (vendor: string, url: string): MerchantLink => ({ vendor, url, market: 'global', currency: 'USD', affiliateStatus: 'none' })
-/** Name is baked into the picture, so alt = provider name only. */
-const VPN_BRANDS = [
-  { link: vpnLink('NordVPN', 'https://nordvpn.com/'), src: '/images/aff-banner/vpn-nordvpn.webp', alt: 'NordVPN' },
-  { link: vpnLink('ExpressVPN', 'https://www.expressvpn.com/'), src: '/images/aff-banner/vpn-expressvpn.webp', alt: 'ExpressVPN' },
-  { link: vpnLink('Surfshark', 'https://surfshark.com/'), src: '/images/aff-banner/vpn-surfshark.webp', alt: 'Surfshark' },
-] as const
-// Feather all four edges into the stage colour (Rule 1, picture-design-rules-2026-12-05): two linear masks, intersected.
-const FEATHER = 'linear-gradient(to right, transparent 0, #000 3.5%, #000 96.5%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 22%, #000 78%, transparent 100%)'
-const FEATHER_STYLE = { WebkitMaskImage: FEATHER, maskImage: FEATHER, WebkitMaskComposite: 'source-in', maskComposite: 'intersect' } as React.CSSProperties
-
-/** One box per brand: 16:9 picture (object-contain, never cropped) with its own button. The whole box is the link; no internal link, so no second click target. */
-function VpnBrandBanner({ plan, offer, locale, innerRef, onClick }: { plan: BannerPlan; offer: BannerOffer; locale: BannerLocale; innerRef: React.RefObject<HTMLElement | null>; onClick: ShopOnClick }) {
-  const ui = BANNER_UI[locale]
-  return (
-    <aside
-      ref={innerRef}
-      dir={locale === 'ar' ? 'rtl' : undefined}
-      lang={locale === 'pt' ? 'pt-BR' : locale}
-      data-aff-banner={plan.group}
-      data-aff-cell={plan.cell}
-      data-aff-placement={plan.placement}
-      aria-label={ui.label}
-      className="relative my-10 rounded-3xl bg-gradient-to-br from-[#2a0c46] to-[#3a0f5c] p-3 text-white shadow-2xl ring-1 ring-fuchsia-400/40 sm:p-4"
-    >
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
-        {VPN_BRANDS.map((b, i) => (
-          <div key={b.alt} className="relative flex flex-col gap-2 rounded-2xl p-1">
-            <div className="relative aspect-video w-full overflow-hidden">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={b.src} srcSet={`${b.src.replace('.webp', '-480.webp')} 480w, ${b.src} 960w, ${b.src.replace('.webp', '-1440.webp')} 1440w`} sizes="(max-width: 639px) 92vw, 320px" alt={b.alt} width={1920} height={1088} loading="lazy" decoding="async" className="h-full w-full object-contain" style={FEATHER_STYLE} />
-            </div>
-            <a
-              href={buildMerchantUrl({ ...b.link, url: localizeProviderUrl(b.link.url, locale) })}
-              target="_blank"
-              rel={merchantRel(b.link)}
-              onClick={() => onClick(offer, b.link, i + 1)}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-fuchsia-600 to-violet-600 px-3 py-3 text-sm font-black text-white shadow-xl ring-2 ring-white/70 after:absolute after:inset-0 after:z-[5] after:rounded-2xl after:content-[''] hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-            >
-              <span>{ui.cta.replace('{vendor}', b.link.vendor)}</span>
-              <ArrowIcon />
-            </a>
-          </div>
-        ))}
-      </div>
-      <p className="mt-3 text-xs leading-relaxed text-white">
-        <span className="me-2 inline-block rounded-full bg-white/20 px-2 py-0.5 font-bold uppercase tracking-wide">{ui.tag}</span>
-        {ui.disclosure}
-      </p>
     </aside>
   )
 }
@@ -337,9 +286,6 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
 
   const first = plan.offers[0]
   const firstImg = first ? BANNER_IMAGES[first.id as OfferId] : undefined
-  if (first && first.id === 'vpn' && VPN_BRAND_PAGES.has(plan.group)) {
-    return <VpnBrandBanner plan={plan} offer={first} locale={locale} innerRef={ref} onClick={onClick} />
-  }
   // Strip for every shop banner (owner 2026-12-05): two-offer cells show the first offer's strip only.
   if (firstImg && !firstImg.author) {
     return <PureBanner plan={plan} offer={first} locale={locale} innerRef={ref} played={played} onClick={onClick} />
