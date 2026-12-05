@@ -18,6 +18,7 @@ import { renderHubTitle } from '@/components/article-skin/HubTitle'
 import { resolveSkin, getSkinClasses, type ArticleSkin } from '@/components/article-skin/skin'
 import { bannerMidIndex } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 
 interface Props {
   slug: string
@@ -538,7 +539,8 @@ export function PromptBitesPostClient({ slug, lang, articleData, availableLangs,
 
   return (
     <div className={`min-h-screen ${hub ? skinCls.page : 'bg-surface'} pt-24 pb-20 px-4 sm:px-6`}>
-      <div className="max-w-2xl mx-auto">
+      <div className="relative max-w-2xl mx-auto">
+        <AffiliateSidePanels />
 
         {/* Breadcrumb + language switcher */}
         <div className="flex items-start justify-between gap-4 mb-6">
