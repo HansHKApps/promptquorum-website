@@ -8,7 +8,7 @@ import { decideRoute, safeInternalPath } from '../src/lib/affiliate-routing/rout
 import { PAGE_QUERIES, pageQueryFor } from '../src/lib/affiliate-routing/page-queries'
 import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_STAGE1 } from '../src/lib/affiliate-banners/rollout'
 import { BANNER_IMAGES, PAGE_BANNER_IMAGES } from '../src/lib/affiliate-banners/images'
-import { AFF_EXTRA_BANNERS } from '../src/lib/affiliate-banners/extra'
+import { AFF_EXTRA_BANNERS, AFF_SIDE_PANEL_PAGES } from '../src/lib/affiliate-banners/extra'
 import { bannerPlansFor, bannerIndexAt } from '../src/lib/affiliate-banners/lookup'
 import type { RoutingData } from '../src/lib/affiliate-routing/types'
 
@@ -140,6 +140,7 @@ for (const [page, ex] of Object.entries(AFF_EXTRA_BANNERS)) {
   if (plans.some((p) => p.placement === 'AP3')) extraProblems.push(`${page}: old end banner (AP3) still present`)
 }
 check(`extra banners (${Object.keys(AFF_EXTRA_BANNERS).length} pages): anchors in page text, pictures exist, own terms, plan counts (${extraProblems.join(' | ') || 'none'})`, extraProblems.length === 0)
+check('side panels: exactly the 2 test pages, both have extra banners', AFF_SIDE_PANEL_PAGES.length === 2 && AFF_SIDE_PANEL_PAGES.every((p) => !!AFF_EXTRA_BANNERS[p]))
 check('extra banner term is not used for the top banner and unknown slot falls back safely', pageQueryFor('/local-llms/local-llm-hardware-guide', 'late') === 'RTX 5060 Ti 16GB' && pageQueryFor('/local-llms/best-nas-storage-local-llm', 'late') === null)
 check('banner index by text weight: 40% and 70% land on different sections', (() => { const s = [{ a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }]; const a = bannerIndexAt(s, 0.4)!, b = bannerIndexAt(s, 0.7, a + 1)!; return b > a })())
 process.exit(failed ? 1 : 0)
