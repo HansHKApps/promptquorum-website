@@ -169,6 +169,8 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
   const routed = ROUTING_ON && routing !== null
   const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
   const base = img.src.replace('.webp', '')
+  // Three compositions per picture (centred, left, zoomed right) so the strips do not all look the same; stable per page.
+  const v = ['', '-b', '-c'][[...plan.group].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]
   return (
     <aside
       ref={innerRef}
@@ -189,10 +191,10 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
         className="group relative block h-[50px] w-full overflow-hidden rounded-md sm:h-[60px] md:h-[90px] bg-[#0b0618] ring-1 ring-fuchsia-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fuchsia-500"
       >
         <picture>
-          <source media="(min-width: 768px)" srcSet={`${base}-strip-728x90.webp 1x, ${base}-strip-728x90@2x.webp 2x`} />
-          <source media="(min-width: 640px)" srcSet={`${base}-strip-468x60.webp 1x, ${base}-strip-468x60@2x.webp 2x`} />
+          <source media="(min-width: 768px)" srcSet={`${base}-strip${v}-728x90.webp 1x, ${base}-strip${v}-728x90@2x.webp 2x`} />
+          <source media="(min-width: 640px)" srcSet={`${base}-strip${v}-468x60.webp 1x, ${base}-strip${v}-468x60@2x.webp 2x`} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${base}-strip-320x50.webp`} srcSet={`${base}-strip-320x50.webp 1x, ${base}-strip-320x50@2x.webp 2x`} alt={img.alt} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+          <img src={`${base}-strip${v}-320x50.webp`} srcSet={`${base}-strip${v}-320x50.webp 1x, ${base}-strip${v}-320x50@2x.webp 2x`} alt={img.alt} loading="lazy" decoding="async" className="h-full w-full object-contain" />
         </picture>
         <span className="absolute inset-y-0 end-2 flex items-center">
           <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-lg ring-1 ring-white/60 transition-transform group-hover:scale-110 md:h-10 md:w-10">
