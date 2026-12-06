@@ -10,6 +10,7 @@ import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_STAGE1 } from '../src/lib/affiliate-ban
 import { BANNER_IMAGES, PAGE_BANNER_IMAGES } from '../src/lib/affiliate-banners/images'
 import { AFF_EXTRA_BANNERS, AFF_SIDE_PANEL_PAGES } from '../src/lib/affiliate-banners/extra'
 import { bannerPlansFor, bannerIndexAt } from '../src/lib/affiliate-banners/lookup'
+import { DEVICES, DEVICE_SHOPS, resolveDevice } from '../src/lib/affiliate-routing/devices'
 import type { RoutingData } from '../src/lib/affiliate-routing/types'
 
 let failed = 0, total = 0
@@ -158,4 +159,25 @@ check(`extra banners (${Object.keys(AFF_EXTRA_BANNERS).length} pages): anchors i
 }
 check('extra banner term is not used for the top banner and unknown slot falls back safely', pageQueryFor('/local-llms/local-llm-hardware-guide', 'late') === 'RTX 5060 Ti 16GB' && pageQueryFor('/local-llms/best-nas-storage-local-llm', 'late') === null)
 check('banner index by text weight: 40% and 70% land on different sections', (() => { const s = [{ a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }, { a: 'x'.repeat(100) }]; const a = bannerIndexAt(s, 0.4)!, b = bannerIndexAt(s, 0.7, a + 1)!; return b > a })())
+// Device routing (order 2026-12-06)
+{
+  const keys = new Set(DEVICES.map((d) => d.key))
+  check('devices: keys unique and never equal to a category offer key', keys.size === DEVICES.length && DEVICES.every((d) => !ROUTING_DATA.offers.includes(d.key)))
+  check('devices: every device has a category offer that exists (a brand row is optional)', DEVICES.every((d) => ROUTING_DATA.offers.includes(d.offer)))
+  check('device shop rows: only known devices, https URLs, source filled, no tag without contract kind', DEVICE_SHOPS.every((r) => keys.has(r.device) && r.url.startsWith('https://') && r.source && (r.kind === 'contract' || !r.tag)))
+  for (const d of DEVICES) for (const [c, l] of [['US', 'en'], ['DE', 'de'], ['JP', 'ja'], [null, 'ar'], ['ZZ', 'zh']] as const) {
+    const x = resolveDevice(d.key, c, l)
+    const hasBrand = DEVICE_SHOPS.some((r) => r.device === d.key && r.kind === 'brand')
+    check(`device ${d.key} ${c}/${l}: ${hasBrand ? 'brand site' : 'country shop (no brand row)'}`, x?.step === (hasBrand ? 'brand' : 'country-shop') && x.destination.startsWith('https://') && !x.hasTag, JSON.stringify(x))
+  }
+  const noBrand = resolveDevice('beelink-ser8', 'DE', 'de', [])
+  check('device without brand row: falls back to the country shop with the device name as search term', noBrand?.step === 'country-shop' && noBrand.resolved?.country === 'DE', JSON.stringify(noBrand))
+  const am = resolveDevice('beelink-ser8', 'SA', 'ar', [])
+  check('device fallback in SA: Amazon search carries the device name', !!am && am.destination.includes('amazon.sa') && decodeURIComponent(am.destination).includes('Beelink SER8'), JSON.stringify(am))
+  const withContract = resolveDevice('beelink-ser8', 'DE', 'de', [...DEVICE_SHOPS, { device: 'beelink-ser8', kind: 'contract', country: 'DE', lang: null, url: 'https://shop.example/ser8?tag=x', tag: 'x', source: 'test' }])
+  check('contract row with a tag wins over the brand site', withContract?.step === 'contract' && withContract.hasTag, JSON.stringify(withContract))
+  const noTag = resolveDevice('beelink-ser8', 'DE', 'de', [{ device: 'beelink-ser8', kind: 'contract', country: 'DE', lang: null, url: 'https://shop.example/x', tag: null, source: 'test' }])
+  check('contract row without a tag is ignored (brand/fallback)', noTag?.step === 'country-shop', JSON.stringify(noTag))
+  check('unknown device key returns null', resolveDevice('nope', 'DE', 'de') === null)
+}
 process.exit(failed ? 1 : 0)

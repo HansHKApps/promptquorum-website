@@ -2,6 +2,9 @@
 
 import { affiliateRelFor, trackAffiliateClick } from '@/lib/tracking/affiliate'
 import { useContext } from 'react'
+import { usePathname } from 'next/navigation'
+import { DeviceCard } from '@/components/DeviceCard'
+import { deviceForName, isDeviceButtonPage } from '@/lib/device-links'
 import { localizeProviderUrl } from '@/lib/provider-locale-urls'
 import { pictureButtonFor } from '@/lib/picture-buttons'
 import { PictureButtonsContext } from '@/components/PictureButtonsContext'
@@ -99,6 +102,7 @@ export function AffiliateLink({
   // props always win if both are passed.
   const product = productKey ? getAffiliateProduct(productKey) : undefined
   const pictureOn = useContext(PictureButtonsContext)
+  const pathname = usePathname() ?? ''
   // Local-language page of the provider when one exists (owner rule: local versions always).
   const resolvedUrl = localizeProviderUrl(url ?? product?.url ?? '', lang, pictureOn) || undefined
   const resolvedName = productName ?? product?.label
@@ -110,6 +114,10 @@ export function AffiliateLink({
       'AffiliateLink requires a productKey or explicit url/productName/productCategory',
     )
   }
+
+  // Device pages (src/lib/device-links.ts): a link for a known device is ONE device card that goes through /go/<device>.
+  const device = variant !== 'inline' && isDeviceButtonPage(pathname) ? deviceForName(resolvedName) : null
+  if (device) return <DeviceCard device={device} lang={lang} placement={placement} />
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     trackAffiliateClick({
