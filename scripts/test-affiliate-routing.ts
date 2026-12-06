@@ -163,11 +163,12 @@ check('banner index by text weight: 40% and 70% land on different sections', (()
 {
   const keys = new Set(DEVICES.map((d) => d.key))
   check('devices: keys unique and never equal to a category offer key', keys.size === DEVICES.length && DEVICES.every((d) => !ROUTING_DATA.offers.includes(d.key)))
-  check('devices: every device has a category offer that exists and a brand row', DEVICES.every((d) => ROUTING_DATA.offers.includes(d.offer) && DEVICE_SHOPS.some((r) => r.device === d.key && r.kind === 'brand')))
+  check('devices: every device has a category offer that exists (a brand row is optional)', DEVICES.every((d) => ROUTING_DATA.offers.includes(d.offer)))
   check('device shop rows: only known devices, https URLs, source filled, no tag without contract kind', DEVICE_SHOPS.every((r) => keys.has(r.device) && r.url.startsWith('https://') && r.source && (r.kind === 'contract' || !r.tag)))
   for (const d of DEVICES) for (const [c, l] of [['US', 'en'], ['DE', 'de'], ['JP', 'ja'], [null, 'ar'], ['ZZ', 'zh']] as const) {
     const x = resolveDevice(d.key, c, l)
-    check(`device ${d.key} ${c}/${l}: brand site`, x?.step === 'brand' && x.destination.startsWith('https://') && !x.hasTag, JSON.stringify(x))
+    const hasBrand = DEVICE_SHOPS.some((r) => r.device === d.key && r.kind === 'brand')
+    check(`device ${d.key} ${c}/${l}: ${hasBrand ? 'brand site' : 'country shop (no brand row)'}`, x?.step === (hasBrand ? 'brand' : 'country-shop') && x.destination.startsWith('https://') && !x.hasTag, JSON.stringify(x))
   }
   const noBrand = resolveDevice('beelink-ser8', 'DE', 'de', [])
   check('device without brand row: falls back to the country shop with the device name as search term', noBrand?.step === 'country-shop' && noBrand.resolved?.country === 'DE', JSON.stringify(noBrand))

@@ -8,7 +8,7 @@ import { DEVICE_DATA } from './devices.generated'
 import { resolveDestination } from './resolve'
 import type { Resolved, RoutingLang } from './types'
 
-export interface Device { key: string; name: string; brand: string; topic: string; offer: string; query: string }
+export interface Device { key: string; name: string; brand: string; topic: string; offer: string; query: string; /** other names a page uses for the same device */ aliases: string[] }
 export interface DeviceShopRow {
   device: string
   /** 'brand' = the maker's own site; 'contract' = a shop where we have a contract (needs a tag; none yet) */
@@ -25,12 +25,12 @@ export interface DeviceShopRow {
 }
 
 export interface DeviceData {
-  devices: { key: string; name: string; brand: string; topic: string; offer: string; query: string; status: 'draft' | 'confirmed' }[]
+  devices: { key: string; name: string; brand: string; topic: string; offer: string; query: string; aliases: string; status: 'draft' | 'confirmed' }[]
   shops: { device: string; kind: 'brand' | 'contract'; country: string | null; lang: RoutingLang | null; url: string; tag: string | null; source: string; status: 'draft' | 'confirmed' }[]
 }
 
 // The data is NOT kept here: it comes from Heisenberg OS (13.8, Devices) through devices.generated.ts (export_routing.py).
-export const DEVICES: readonly Device[] = DEVICE_DATA.devices.map(({ key, name, brand, topic, offer, query }) => ({ key, name, brand, topic, offer, query }))
+export const DEVICES: readonly Device[] = DEVICE_DATA.devices.map(({ key, name, brand, topic, offer, query, aliases }) => ({ key, name, brand, topic, offer, query, aliases: aliases.split(',').map((a) => a.trim()).filter(Boolean) }))
 export const DEVICE_SHOPS: readonly DeviceShopRow[] = DEVICE_DATA.shops.map(({ device, kind, country, lang, url, tag, source }) => ({ device, kind, country, lang, url, tag, source }))
 
 export const deviceByKey = (key: string): Device | undefined => DEVICES.find((d) => d.key === key)

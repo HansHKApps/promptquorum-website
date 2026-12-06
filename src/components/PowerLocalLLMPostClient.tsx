@@ -15,7 +15,7 @@ import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 import { promoMidArticleIndex } from '@/lib/promo/config'
-import { useState, useRef, useEffect, Fragment } from 'react'
+import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
 import Image from 'next/image'
@@ -26,6 +26,9 @@ import { powerLLMHubPath, powerLLMArticlePath } from '@/lib/power-local-llm/meta
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { LLMImageSelector } from '@/components/local-llms/LLMImageSelector'
 import { AffiliateLink } from '@/components/AffiliateLink'
+import { DevicePlanContext, DevicePlaced, useDevicePlan } from '@/components/DeviceCard'
+import { dedupeDeviceLinks, deviceOfLink, isDeviceButtonPage, planDeviceCards, visibleLinks } from '@/lib/device-links'
+import { usePathname } from 'next/navigation'
 import { AffiliateLinkGroup } from '@/components/AffiliateLinkGroup'
 import { PictureButtonsContext } from '@/components/PictureButtonsContext'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks, SPONSORED_LABEL } from '@/lib/tracking/affiliate'
@@ -728,6 +731,8 @@ function RelatedArticlesDisclosure({ toolName, lang, pageSlug }: { toolName: str
 }
 
 function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compareData, pageSlug }: { section: LLMSection; colors: { dot: string; badge: string }; skinCls: SkinClasses; id?: string; lang: Language; renderLinks: (text: string) => React.ReactNode; compareData?: CategoryCompareData; pageSlug?: string }) {
+  const devicePlan = useDevicePlan()
+  const sectionKey = devicePlan?.keys.get(section) ?? ''
   const [lightboxImage, setLightboxImage] = useState<LightboxImage | null>(null)
   const tableScrollRef = useRef<HTMLDivElement>(null)
   const [tableIsScrollable, setTableIsScrollable] = useState(false)
@@ -844,15 +849,23 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
               if (block.type === 'ul') return (
                 <ul key={i} className="space-y-1.5 ml-1">
                   {block.items.map((item, j) => (
-                    <li key={j} className="flex gap-3 text-text-secondary">
-                      <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-1.5 ${colors.dot}`} />
-                      <span className="leading-relaxed">{renderLinks(item)}</span>
-                    </li>
+                    <Fragment key={j}>
+                      <li className="flex gap-3 text-text-secondary">
+                        <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-1.5 ${colors.dot}`} />
+                        <span className="leading-relaxed">{renderLinks(item)}</span>
+                      </li>
+                      <DevicePlaced sectionKey={sectionKey} kind="list" a={i} b={j} lang={lang} as="li" />
+                    </Fragment>
                   ))}
                 </ul>
               )
               if (block.type === 'table') return renderMarkdownTable(block.lines, renderLinks)
-              return <p key={i} className="text-text-secondary leading-relaxed">{renderLinks(block.text)}</p>
+              return (
+                <Fragment key={i}>
+                  <p className="text-text-secondary leading-relaxed">{renderLinks(block.text)}</p>
+                  <DevicePlaced sectionKey={sectionKey} kind="paragraph" a={i} lang={lang} />
+                </Fragment>
+              )
             })
           })()}
         </div>
@@ -990,10 +1003,13 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
       {!section.isTldr && section.items && (
         <ul className="space-y-3 my-4">
           {section.items.map((item, i) => (
-            <li key={i} className="flex gap-3 text-text-secondary">
-              <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-2 ${colors.dot}`} />
-              <span className="leading-relaxed">{renderInlineLinks(item, lang)}</span>
-            </li>
+            <Fragment key={i}>
+              <li className="flex gap-3 text-text-secondary">
+                <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-2 ${colors.dot}`} />
+                <span className="leading-relaxed">{renderInlineLinks(item, lang)}</span>
+              </li>
+              <DevicePlaced sectionKey={sectionKey} kind="bullet" a={i} lang={lang} as="li" />
+            </Fragment>
           ))}
         </ul>
       )}
@@ -1330,8 +1346,8 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
       )}
 
       {/* Affiliate product links */}
-      {section.affiliateLinks && section.affiliateLinks.length > 0 && (
-        <AffiliateLinkGroup links={section.affiliateLinks} lang={lang} ownSectionId={section.id} />
+      {section.affiliateLinks && visibleLinks(section.affiliateLinks, devicePlan, sectionKey).length > 0 && (
+        <AffiliateLinkGroup links={visibleLinks(section.affiliateLinks, devicePlan, sectionKey)} lang={lang} ownSectionId={section.id} />
       )}
 
       {/* Ranked buying-guide items */}
@@ -1389,11 +1405,11 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
                 )}
                 {item.affiliateLinks && item.affiliateLinks.length > 0 && (
                   <div className="flex flex-wrap gap-2.5">
-                    {item.affiliateLinks.map((link, j) => (
+                    {dedupeDeviceLinks(item.affiliateLinks, heading).map((link, j) => (
                       <AffiliateLink
                         key={j}
                         url={link.url}
-                        productName={link.productName ?? link.label ?? (heading || 'Product')}
+                        productName={link.productName ?? deviceOfLink(link, heading)?.name ?? link.label ?? (heading || 'Product')}
                         productCategory={link.productCategory ?? 'product'}
                         priceRange={link.priceRange}
                         lang={lang}
@@ -1425,6 +1441,11 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
 }
 
 function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, directoryFunnel }: Props) {
+  const devicePathname = usePathname() ?? ''
+  const devicePlan = useMemo(() => {
+    const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
+    return a && isDeviceButtonPage(devicePathname) ? planDeviceCards(a as unknown as Parameters<typeof planDeviceCards>[0]) : null
+  }, [articleData, lang, devicePathname])
   if (!articleData) {
     return <div className="min-h-screen bg-surface pt-32 flex items-center justify-center"><p className="text-text-secondary">Article not found.</p></div>
   }
@@ -1465,6 +1486,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
   )
 
   return (
+    <DevicePlanContext.Provider value={devicePlan}>
     <div className={isDirectoryPage ? 'min-h-screen bg-white pb-20' : `min-h-screen ${skinCls.page} pt-24 sm:pt-20 pb-20 px-4 sm:px-6`} key={`${slug}-${lang}`}>
       {/* Directory page: hub-style hero in place of the plain article header (see DirectoryHero). */}
       {isDirectoryPage && directorySlot && (
@@ -1661,9 +1683,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
         )}
 
         {/* Article-level affiliate links (not attached to any single section) */}
-        {article.affiliateLinks && article.affiliateLinks.length > 0 && (
+        {article.affiliateLinks && visibleLinks(article.affiliateLinks, devicePlan, '').length > 0 && (
           <div className="flex flex-wrap gap-2.5 mb-6">
-            {article.affiliateLinks.map((link, i) => (
+            {visibleLinks(article.affiliateLinks, devicePlan, '').map((link, i) => (
               <AffiliateLink
                 key={i}
                 url={link.url}
@@ -1959,6 +1981,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
 
       </div>
     </div>
+    </DevicePlanContext.Provider>
   )
 }
 
