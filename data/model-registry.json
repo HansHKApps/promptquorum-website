@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-06",
   "models": [
     {
       "company": "Supersonic Labs",
@@ -376,11 +376,11 @@
       "model": "Mistral Medium 3.5",
       "type": "open-weight",
       "release_date": null,
-      "status": "current",
+      "status": "deprecated",
       "superseded_by": null,
       "source_url": "https://docs.mistral.ai/models/overview",
-      "verified_date": "2026-09-14",
-      "notes": "Hybrid instruct/reasoning/coding model, featured on Mistral's own current-models page."
+      "verified_date": "2026-12-06",
+      "notes": "Hybrid instruct/reasoning/coding model. Marked deprecated on docs.mistral.ai/models/overview (2026-12-06 fetch) — scheduled for retirement April 2027."
     },
     {
       "company": "Mistral AI",
@@ -4149,6 +4149,186 @@
       "source_url": "https://mistral.ai/news/magistral",
       "verified_date": "2026-11-22",
       "notes": "Confirmed on mistral.ai/news/magistral (2026-11-22 fetch). Released 2025-06-10. Mistral's first reasoning model in a small form factor, 24B parameters, Apache 2.0. Available on AWS Bedrock as 'Magistral Small 2509' (a date-tagged variant). Co-developed for step-by-step reasoning at a local/edge-deployable size. Added this cycle as a gap — this is an older release that was never entered in the registry."
+    },
+    {
+      "company": "Anthropic",
+      "family": "Claude",
+      "model": "Claude Mythos 5",
+      "type": "closed",
+      "release_date": "2026-09",
+      "status": "superseded",
+      "superseded_by": "Claude Mythos 5.1",
+      "source_url": "https://www.anthropic.com/models",
+      "verified_date": "2026-12-06",
+      "notes": "Confirmed on anthropic.com/models (2026-12-06 fetch) as a separate row from Mythos 5.1 and 5.2. Limited availability. Superseded in place by Claude Mythos 5.1."
+    },
+    {
+      "company": "Anthropic",
+      "family": "Claude",
+      "model": "Claude Mythos 5.1",
+      "type": "closed",
+      "release_date": "2026-10",
+      "status": "superseded",
+      "superseded_by": "Claude Mythos 5.2",
+      "source_url": "https://www.anthropic.com/models",
+      "verified_date": "2026-12-06",
+      "notes": "Confirmed on anthropic.com/models (2026-12-06 fetch). Limited availability; noted in prior cycle as 'unconfirmed' — now confirmed. Superseded by Claude Mythos 5.2 (added in 2026-11-22 cycle)."
+    },
+    {
+      "company": "Anthropic",
+      "family": "Claude",
+      "model": "claude-sonnet-4-6",
+      "type": "closed",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.anthropic.com/en/docs/models/overview",
+      "verified_date": "2026-12-06",
+      "notes": "API ID alias for Claude Sonnet 4.6 (already in registry as display name). Added to resolve UNKNOWN_MODEL in site articles that use the API ID format (lowercase, hyphenated). Same model as 'Claude Sonnet 4.6'."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Wonder",
+      "type": "closed",
+      "release_date": "2026-04",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Part of Meta's Muse family (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). Closed API-only product. Announced April 2026 alongside Muse Spark, Muse Ember and Muse Glimmer."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Spark",
+      "type": "closed",
+      "release_date": "2026-04",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Part of Meta's Muse family (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). Closed API endpoint. Version tag: muse-spark-1.3. Announced April 2026."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Spark Open",
+      "type": "open-weight",
+      "release_date": "2026-04",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Open-weight variant of Muse Spark (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). 816B total / 42B active MoE architecture. Announced April 2026 alongside the closed Muse Spark endpoint."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Ember",
+      "type": "closed",
+      "release_date": "2026-04",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Part of Meta's Muse family (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). Closed API-only product. Announced April 2026 alongside Muse Spark, Muse Wonder and Muse Glimmer."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Glimmer",
+      "type": "open-weight",
+      "release_date": "2026-04",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Open-weight distilled model from Meta's Muse family, 30B parameters (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). Announced April 2026. Site article knowledge-cutoffs-and-geo.ts references it as 'Muse Glimmer 30B' — the '30B' is a size descriptor, model name is 'Muse Glimmer'."
+    },
+    {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Mistral Multimodal Embed 1B",
+      "type": "open-weight",
+      "release_date": "2026-11-30",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://mistral.ai/news",
+      "verified_date": "2026-12-06",
+      "notes": "Also known as Clipstral. 1.24B-parameter multimodal embedding model (text+image), Apache 2.0 (confirmed from HuggingFace model card and Mistral news listing, 2026-12-06 fetch). Released 2026-11-30. Dedicated page mistral.ai/news/clipstral returned 404 during this cycle; news listing and HF card confirmed it."
+    },
+    {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Voxtral 3",
+      "type": "closed",
+      "release_date": "2026-10-22",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://mistral.ai/news",
+      "verified_date": "2026-12-06",
+      "notes": "Mistral's speech model, Premier tier (confirmed Mistral news listing, 2026-12-06 fetch). Released 2026-10-22. Available via la Plateforme API and partners. Closed/hosted only."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini 4 Live",
+      "type": "closed",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Real-time multimodal streaming model from the Gemini 4 family (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only. Distinct from Gemini 4 Carbon/Hydrogen/Neon (added prior cycle)."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini 4 Live Translate",
+      "type": "closed",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Real-time translation variant of Gemini 4 Live (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Omni Flash",
+      "type": "closed",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Lightweight omni model variant in the Gemini family (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only."
+    },
+    {
+      "company": "Google",
+      "family": "Imagen",
+      "model": "Nano Banana 2.1",
+      "type": "closed",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-06",
+      "notes": "Image generation model from Google (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only. Family assigned as Imagen pending official family classification."
+    },
+    {
+      "company": "DeepSeek",
+      "family": "DeepSeek",
+      "model": "DeepSeek V4 Flash",
+      "type": "closed",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://www.deepseek.com",
+      "verified_date": "2026-12-06",
+      "notes": "Space-variant display name for DeepSeek V4-Flash (hyphen variant already in registry). Added to resolve UNKNOWN_MODEL in site article local-ai-trend-2027-frontier-desktop-ai.ts which references this model using a space instead of a hyphen. Same model as 'DeepSeek V4-Flash'."
     }
   ],
   "sources": [
