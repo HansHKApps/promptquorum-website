@@ -2036,6 +2036,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'DeepSeek V4.x vs Qwen3.8 für lokales Coding 2026: Benchmarks der Hersteller, Gewichtsgrößen, Ollama-Tags und was auf eine 24-GB-GPU passt.',
     heroImage: '/images/deepseek-vs-qwen-coding-local-2026-model-comparison-hero-de.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.amazon.de/s?k=RTX+4090+24GB',
+        productName: 'NVIDIA RTX 4090 24 GB',
+        productCategory: 'gpu',
+        label: 'NVIDIA RTX 4090 24 GB bei Amazon.de kaufen → (passt zum 18-GB-Build von Qwen3.8-27B)',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: 'Minisforum UM890 Pro kaufen → (kompakter Dauerbetrieb-Server für kleinere lokale Modelle)',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience: 'Entwickler, die ein lokales Coding-LLM für Continue.dev, Cline oder Cursor Local Mode suchen.',
     leadAnswerBlock: '**Kein Hersteller hat einen Coding-Vergleich unter gleichen Bedingungen veröffentlicht; diese Seite stellt deshalb die Werte beider Hersteller nebeneinander und kürt keinen Benchmark-Sieger. Wenn Ihr Code auf Ihrem Rechner bleiben muss, ist Qwen3.8-27B (Apache-2.0) das einzige der hier geprüften aktuellen Modelle (2026-10-20) mit offiziellem Build in Verbrauchergröße: Ollama führt es mit 18 GB (Q4_K_M). Die aktuellen offenen Modelle von DeepSeek (V4-Flash, V4.1-Flash, V4-Pro) stehen unter MIT-Lizenz, ihre Gewichte umfassen auf Hugging Face jedoch etwa 160 bis 893 GB und sind damit Server-Klasse; die offiziellen DeepSeek-V4-Einträge bei Ollama sind reine Cloud-Einträge (geprüft am 2026-10-20). Werbung: Affiliate-Links zu Hardware und Cloud-Diensten auf dieser Seite können Provision generieren.**',
@@ -2333,6 +2347,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'DeepSeek V4.x vs Qwen3.8 pour le coding local en 2026 : benchmarks des éditeurs, tailles des poids, tags Ollama et ce qui tient sur un GPU de 24 GB.',
     heroImage: '/images/deepseek-vs-qwen-coding-local-2026-model-comparison-hero-fr.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.amazon.fr/s?k=RTX+4090+24GB',
+        productName: 'NVIDIA RTX 4090 24 GB',
+        productCategory: 'gpu',
+        label: 'Acheter la NVIDIA RTX 4090 24 Go sur Amazon.fr → (convient à la configuration Qwen3.8-27B de 18 Go)',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: 'Acheter le Minisforum UM890 Pro → (serveur compact en fonctionnement continu pour les petits modèles locaux)',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience: 'Développeurs choisissant un LLM de coding local pour Continue.dev, Cline ou Cursor en mode local.',
     leadAnswerBlock: '**Aucun éditeur n\'a publié de comparaison de coding à conditions identiques ; cette page place donc les chiffres de chacun côte à côte et ne désigne pas de vainqueur. Si votre code doit rester sur votre machine, Qwen3.8-27B (Apache-2.0) est le seul des modèles actuels vérifiés ici (2026-10-20) disposant d\'un build officiel de taille grand public : Ollama le liste à 18 GB (Q4_K_M). Les modèles ouverts actuels de DeepSeek (V4-Flash, V4.1-Flash, V4-Pro) sont sous licence MIT, mais leurs poids pèsent environ 160 à 893 GB sur Hugging Face, soit la classe serveur, et les entrées officielles DeepSeek V4 d\'Ollama sont réservées au cloud (vérifié le 2026-10-20).**',
@@ -2630,6 +2658,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'ローカルコーディング向けのDeepSeek V4.xとQwen3.8を比較。各社公表のベンチマーク、重みサイズ、Ollamaタグ、24GB GPUに載るモデルを整理します。',
     heroImage: '/images/deepseek-vs-qwen-coding-local-2026-model-comparison-hero-ja.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.amazon.co.jp/s?k=RTX+4090+24GB',
+        productName: 'NVIDIA RTX 4090 24 GB',
+        productCategory: 'gpu',
+        label: 'Amazon.co.jpでNVIDIA RTX 4090 24 GBを購入 →（18 GBのQwen3.8-27B構成に対応）',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: 'Minisforum UM890 Proを購入 →（小型のローカルモデル向けコンパクトな常時稼働サーバー）',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience: 'Continue.dev、Cline、Cursor Local ModeでローカルLLMを使用する開発者。',
     leadAnswerBlock: '**両社とも同一条件のコーディング比較を公表していないため、このページは各社が自ら公表した数値を並べるだけで、ベンチマークの勝者は決めません。コードを手元のマシンから出せない場合、確認した範囲（2026-10-20）では、この2社の現行モデルで一般消費者向けサイズの公式ビルドがあるのはQwen3.8-27B（Apache-2.0）のみで、Ollamaでは18GB（Q4_K_M）と表示されています。DeepSeekの現行オープンウェイトモデル（V4-Flash、V4.1-Flash、V4-Pro）はMITライセンスですが、Hugging Face上の重みは約160〜893GBでサーバー級であり、OllamaのDeepSeek V4公式エントリはクラウド専用です（2026-10-20確認）。**',
@@ -2927,6 +2969,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: '本地编程场景下的DeepSeek V4.x与Qwen3.8对比：厂商公布的基准测试、权重大小、Ollama标签，以及哪些模型能放进24GB显卡。',
     heroImage: '/images/deepseek-vs-qwen-coding-local-2026-model-comparison-hero-zh.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+        productName: 'NVIDIA RTX 4090 24 GB',
+        productCategory: 'gpu',
+        label: '在 Amazon 购买 NVIDIA RTX 4090 24 GB →（适配 18 GB 的 Qwen3.8-27B 方案）',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: '购买 Minisforum UM890 Pro →（适合较小本地模型的紧凑型常驻服务器）',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience: '使用Continue.dev、Cline或Cursor本地模式的开发者，寻找最佳本地编程LLM。',
     leadAnswerBlock: '**两家厂商都没有公布条件一致的编程对比，因此本页只把各家自己公布的数据并列展示，不宣布基准测试的胜者。如果代码必须留在本机，在我们核查的范围内（2026-10-20），这一组中唯一提供消费级大小官方构建的现行模型是Qwen3.8-27B（Apache-2.0），Ollama标注为18GB（Q4_K_M）。DeepSeek现行的开放权重模型（V4-Flash、V4.1-Flash、V4-Pro）采用MIT许可证，但在Hugging Face上的权重约为160至893GB，属于服务器级，且Ollama上DeepSeek V4的官方条目仅限云端（2026-10-20核查）。**',

@@ -2333,6 +2333,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription:
       '2026년 한국 웹 호스팅: Cafe24, 가비아, 닷홈, NHN Hosting의 시작 요금과 적합한 용도를 확인일과 함께 정리했습니다.',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.hostinger.com/',
+        productName: 'Hostinger web hosting',
+        productCategory: 'hosting',
+        label: 'Hostinger 요금 확인하기',
+      },
+    ],
     audience:
       '실제 가격을 기준으로 국내 웹 호스팅을 선택하려는 한국의 웹사이트 운영자와 소규모 사업자.',
     readTime: '읽는 시간 9분',

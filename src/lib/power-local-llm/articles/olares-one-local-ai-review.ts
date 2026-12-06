@@ -17,6 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Decision & Comparison",
     "heroImage": "/images/olares-one-local-ai-review-hero-en.webp",
     "affiliateDisclosure": true,
+    "affiliatePage": true,
     "title": "Olares One Review: Compact RTX 5090 Mobile AI Desktop for Local LLMs",
     "seoTitle": "Olares One Review: RTX 5090 Mobile AI Box, $4,999",
     "intro": "The Olares One is a compact desktop AI computer (3.5 L by Olares' own figure) built around a laptop-class NVIDIA RTX 5090 Mobile with 24 GB GDDR7, an Intel Core Ultra 9 275HX, 96 GB DDR5-5600 (upgradable to 128 GB according to Olares) and a 2 TB NVMe SSD, running Olares OS. Olares lists it at $4,999 in its official shop (checked 2026-10-31). This page collects the manufacturer-published specifications, the figures Olares sent us by email — labelled as vendor claims and checked against Olares' own product page — and a PromptQuorum reading of what the box can and cannot do. PromptQuorum has not tested a unit, has no affiliate agreement with Olares and earns nothing from this page.",

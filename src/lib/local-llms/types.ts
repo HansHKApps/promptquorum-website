@@ -157,6 +157,8 @@ export interface LLMArticle {
   affiliateDisclosure?: boolean
   /** Fixed affiliate-page marker (EN block only, one value per article). Presence = affiliate page. Owner rule 2026-12-05. */
   affiliatePage?: boolean
+  /** Non-affiliate marker (EN block only). Internal use only (directory or Ask Hans), no affiliate fit. The page leaves the affiliate-page count; never together with affiliatePage. Owner rule 2026-12-06: only set after Hans approved the page list. */
+  nonAffiliate?: boolean
   // Article-level affiliate links (not attached to any single section) —
   // rendered once, near the disclosure banner.
   affiliateLinks?: AffiliateLinkEntry[]

@@ -600,6 +600,32 @@ docker run --gpus all \\
       'Qwen3 lokal betreiben: 8B, 14B und 32B via Ollama/vLLM mit Docker-API-Server, Hardware-Empfehlungen und Multi-GPU. Hinweis — Qwen3 hat kein 7B; nutze das 8B (qwen3:8b). Leitfaden 2026.',
     heroImage: '/images/qwen-local-deployment-complete-guide-2026-hardware-performance-hero-de.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.runpod.io',
+        productName: 'RunPod GPU Cloud',
+        productCategory: 'cloud-gpu',
+        label: 'Bei RunPod starten →',
+      },
+      {
+        url: 'https://vast.ai',
+        productName: 'Vast.ai Spot GPUs',
+        productCategory: 'cloud-gpu',
+        label: 'Vast.ai-Spot-GPU-Preise ansehen →',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: 'Minisforum UM890 Pro ansehen (CPU-Server für Qwen3 8B) →',
+      },
+      {
+        url: 'https://aoostar.com/products/aoostar-gem12-pro-amd-r7-pro-8845hs-mini-pc',
+        productName: 'AOOSTAR GEM12 Pro OCuLink',
+        productCategory: 'mini-pc',
+        label: 'AOOSTAR GEM12+ Pro (OCuLink) ansehen →',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience:
       'Entwickler und Self-Hoster, die Qwen-Modelle produktiv betreiben möchten — mit persistentem API-Server, Multi-GPU-Build oder Always-On-Miniserver.',
@@ -766,6 +792,32 @@ docker run --gpus all \\
       'Déployez Qwen3 en local : 8B, 14B et 32B via Ollama/vLLM avec un serveur API Docker, choix matériel et multi-GPU. Note — Qwen3 n\'a pas de 7B ; utilisez le 8B (qwen3:8b). Guide 2026.',
     heroImage: '/images/qwen-local-deployment-complete-guide-2026-hardware-performance-hero-fr.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.runpod.io',
+        productName: 'RunPod GPU Cloud',
+        productCategory: 'cloud-gpu',
+        label: 'Démarrer sur RunPod →',
+      },
+      {
+        url: 'https://vast.ai',
+        productName: 'Vast.ai Spot GPUs',
+        productCategory: 'cloud-gpu',
+        label: 'Voir les prix des GPU spot de Vast.ai →',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: 'Voir le Minisforum UM890 Pro (serveur CPU pour Qwen3 8B) →',
+      },
+      {
+        url: 'https://aoostar.com/products/aoostar-gem12-pro-amd-r7-pro-8845hs-mini-pc',
+        productName: 'AOOSTAR GEM12 Pro OCuLink',
+        productCategory: 'mini-pc',
+        label: 'Voir l’AOOSTAR GEM12+ Pro (OCuLink) →',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience:
       'Développeurs et auto-hébergeurs déployant des modèles Qwen en production — serveurs API persistants, builds multi-GPU ou mini-serveurs toujours actifs.',
@@ -902,6 +954,32 @@ docker run --gpus all \\
       'Qwen3をローカルにデプロイ：8B・14B・32BをOllama/vLLMとDocker APIサーバーで、ハードウェア選定とマルチGPUも解説。注記 — Qwen3に7Bはありません。8B（qwen3:8b）を使用。2026年版ガイド。',
     heroImage: '/images/qwen-local-deployment-complete-guide-2026-hardware-performance-hero-ja.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.runpod.io',
+        productName: 'RunPod GPU Cloud',
+        productCategory: 'cloud-gpu',
+        label: 'RunPodで始める →',
+      },
+      {
+        url: 'https://vast.ai',
+        productName: 'Vast.ai Spot GPUs',
+        productCategory: 'cloud-gpu',
+        label: 'Vast.aiのスポットGPU料金を見る →',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: 'Minisforum UM890 Proを見る（Qwen3 8B向けCPUサーバー）→',
+      },
+      {
+        url: 'https://aoostar.com/products/aoostar-gem12-pro-amd-r7-pro-8845hs-mini-pc',
+        productName: 'AOOSTAR GEM12 Pro OCuLink',
+        productCategory: 'mini-pc',
+        label: 'AOOSTAR GEM12+ Pro（OCuLink）を見る →',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience:
       'Qwenモデルを本番環境でデプロイする開発者・セルフホスター。永続的なAPIサーバー、マルチGPUビルド、常時稼働ミニPCサーバーを構築する方。',
@@ -1043,6 +1121,32 @@ docker run --gpus all \\
       'Qwen3本地部署：通过Ollama/vLLM运行8B、14B和32B，搭配Docker API服务器、硬件选型与多GPU方案。注意——Qwen3没有7B，请使用8B（qwen3:8b）。2026年指南。',
     heroImage: '/images/qwen-local-deployment-complete-guide-2026-hardware-performance-hero-zh.webp',
     affiliateDisclosure: true,
+    affiliateLinks: [
+      {
+        url: 'https://www.runpod.io',
+        productName: 'RunPod GPU Cloud',
+        productCategory: 'cloud-gpu',
+        label: '在 RunPod 上开始 →',
+      },
+      {
+        url: 'https://vast.ai',
+        productName: 'Vast.ai Spot GPUs',
+        productCategory: 'cloud-gpu',
+        label: '查看 Vast.ai 竞价 GPU 价格 →',
+      },
+      {
+        url: 'https://www.minisforum.com/products/minisforum-um890-pro',
+        productName: 'Minisforum UM890 Pro',
+        productCategory: 'mini-pc',
+        label: '查看 Minisforum UM890 Pro（Qwen3 8B CPU 服务器）→',
+      },
+      {
+        url: 'https://aoostar.com/products/aoostar-gem12-pro-amd-r7-pro-8845hs-mini-pc',
+        productName: 'AOOSTAR GEM12 Pro OCuLink',
+        productCategory: 'mini-pc',
+        label: '查看 AOOSTAR GEM12+ Pro（OCuLink）→',
+      },
+    ],
     educationalLevel: 'Advanced',
     audience:
       '在生产环境中部署Qwen模型的开发者和自托管用户——包括持久API服务器、多GPU构建或全天候运行的迷你PC服务器。',
