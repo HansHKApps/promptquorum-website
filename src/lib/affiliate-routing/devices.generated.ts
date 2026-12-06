@@ -25,6 +25,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "allpowers-r4000",
+   "name": "ALLPOWERS R4000 Portable Power Station",
+   "brand": "ALLPOWERS",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "ALLPOWERS R4000",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "amcrest-poe-camera",
    "name": "Amcrest PoE IP Camera",
    "brand": "Amcrest",
@@ -32,6 +42,66 @@ export const DEVICE_DATA: DeviceData = {
    "offer": "smart-hub",
    "query": "Amcrest PoE IP camera",
    "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-radeon-ai-pro-r9700",
+   "name": "AMD Radeon AI PRO R9700",
+   "brand": "AMD",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "Radeon AI PRO R9700",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-radeon-rx-7900-xt",
+   "name": "AMD Radeon RX 7900 XT",
+   "brand": "AMD",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RX 7900 XT",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-radeon-rx-7900-xtx",
+   "name": "AMD Radeon RX 7900 XTX",
+   "brand": "AMD",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RX 7900 XTX",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-radeon-rx-9070-xt",
+   "name": "AMD Radeon RX 9070 XT",
+   "brand": "AMD",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RX 9070 XT",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-rx-6700-xt",
+   "name": "AMD RX 6700 XT 12GB",
+   "brand": "AMD",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RX 6700 XT",
+   "aliases": "AMD RX 6700 XT, AMD RX 6700 XT 12GB (used)",
+   "status": "draft"
+  },
+  {
+   "key": "amd-rx-7800-xt",
+   "name": "AMD RX 7800 XT 16GB",
+   "brand": "AMD",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RX 7800 XT",
+   "aliases": "AMD RX 7800 XT, AMD RX 7800 XT 16 GB, RX 7800 XT 16GB, RX 7800 XT 16GB (gebraucht), RX 7800 XT 16GB (occasion), RX 7800 XT 16GB (usada), RX 7800 XT 16GB (used), RX 7800 XT 16GB (مستعملة), RX 7800 XT 16GB (중고), RX 7800 XT 16GB（中古）, RX 7800 XT 16GB（二手）",
    "status": "draft"
   },
   {
@@ -95,13 +165,73 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "aoostar-gem12-pro",
+   "name": "AOOSTAR GEM12 Pro OCuLink",
+   "brand": "AOOSTAR",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "AOOSTAR GEM12 Pro",
+   "aliases": "AOOSTAR GEM12 Pro",
+   "status": "draft"
+  },
+  {
+   "key": "aoostar-nex",
+   "name": "AOOSTAR NEX",
+   "brand": "AOOSTAR",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "AOOSTAR NEX",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-mini-32gb",
+   "name": "Apple Mac Mini 32GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Mini 32GB",
+   "aliases": "Mac mini (32GB unified memory), Mac mini（32GB统一内存）",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-mini-m4-16gb",
+   "name": "Apple Mac Mini M4 16GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Mini M4 16GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-mini-m4-24gb",
+   "name": "Apple Mac Mini M4 24GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Mini M4 24GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-mini-m4-pro",
+   "name": "Apple Mac Mini M4 Pro",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Mini M4 Pro",
+   "aliases": "Apple Mac Mini M4 Pro 24GB, Mac Mini M4 Pro (48GB unified memory), Mac Mini M4 Pro（48GB 统一内存）",
+   "status": "draft"
+  },
+  {
    "key": "apple-mac-mini-m5-pro",
    "name": "Apple Mac Mini M5 Pro 64GB",
    "brand": "Apple",
    "topic": "mac-local-ai",
    "offer": "mac",
    "query": "Mac Mini M5 Pro 64GB",
-   "aliases": "",
+   "aliases": "Apple Mac Mini M5 Pro, Apple Mac mini M5 Pro 64 GB, Mac mini (M5 Pro 64 GB), Mac mini (M5 Pro 64 Go), Mac mini (M5 Pro 64GB), Mac mini (M5 Pro، 64 جيجابايت), Mac mini M5 Pro, Mac mini(M5 Pro 64GB), Mac mini（M5 Pro、64GB）, Mac mini（M5 Pro，64GB）",
    "status": "draft"
   },
   {
@@ -111,7 +241,17 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mac-local-ai",
    "offer": "mac",
    "query": "Mac Mini M6",
-   "aliases": "",
+   "aliases": "Mac mini M6",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-studio-64gb",
+   "name": "Apple Mac Studio 64GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Studio 64GB",
+   "aliases": "Mac Studio (64 GB+ Unified Memory), Mac Studio (64 GB+ de memoria unificada), Mac Studio (64 Go+ de mémoire unifiée), Mac Studio (64GB 이상 통합 메모리), Mac Studio (64GB+ de memória unificada), Mac Studio (64GB+ unified memory), Mac Studio (ذاكرة موحّدة 64 جيجابايت فأكثر), Mac Studio（64GB以上のユニファイドメモリ）, Mac Studio（64GB以上统一内存）",
    "status": "draft"
   },
   {
@@ -131,7 +271,27 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mac-local-ai",
    "offer": "mac",
    "query": "Mac Studio M5 Max 128GB",
-   "aliases": "",
+   "aliases": "Apple Mac Studio M5 Max, Mac Studio M5 Max (64GB), Mac Studio M5 Max (64Go), Mac Studio M5 Max/M5 Ultra (32GB+ unified memory), Mac Studio M5 Max/M5 Ultra（32GB+ 统一内存）",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-air-m5-24gb",
+   "name": "Apple MacBook Air M5 24GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Air M5 24GB",
+   "aliases": "MacBook Air M5 (24GB unified memory), MacBook Air M5（24GB 统一内存）",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-air-m5-32gb",
+   "name": "Apple MacBook Air M5 32GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Air M5 32GB",
+   "aliases": "MacBook Air M5 (32GB unified memory), MacBook Air M5（32GB 统一内存）",
    "status": "draft"
   },
   {
@@ -155,6 +315,76 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "apple-macbook-pro-32gb",
+   "name": "Apple MacBook Pro 32GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Pro 32GB",
+   "aliases": "MacBook Pro (32GB unified memory), MacBook Pro M-Serie 32GB+, MacBook Pro M-series 32 Go+, MacBook Pro M-series 32GB+, MacBook Pro M系列 32GB+, MacBook Pro（32GB统一内存）",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-pro-64gb",
+   "name": "Apple MacBook Pro 64GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Pro 64GB",
+   "aliases": "MacBook Pro (64 GB+ Unified Memory), MacBook Pro (64 GB+ de memoria unificada), MacBook Pro (64 Go+ de mémoire unifiée), MacBook Pro (64GB 이상 통합 메모리), MacBook Pro (64GB+ de memória unificada), MacBook Pro (64GB+ unified memory), MacBook Pro (ذاكرة موحّدة 64 جيجابايت فأكثر), MacBook Pro（64GB以上のユニファイドメモリ）, MacBook Pro（64GB以上统一内存）",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-pro-apple-silicon",
+   "name": "Apple MacBook Pro (Apple Silicon)",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Pro",
+   "aliases": "MacBook Pro (Apple Silicon), MacBook Pro（Apple Silicon）",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-pro-m4-max",
+   "name": "Apple MacBook Pro M4 Max",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Pro M4 Max",
+   "aliases": "MacBook Pro M4 Max",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-pro-m5",
+   "name": "Apple MacBook Pro M5",
+   "brand": "Apple",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "MacBook Pro M5",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apsystems-ez1-lv-na-kit",
+   "name": "APsystems EZ1-LV-NA 1080W Kit",
+   "brand": "APsystems",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "APsystems EZ1 microinverter",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apsystems-ez1-micro-inverter",
+   "name": "APsystems EZ1 Micro-Inverter",
+   "brand": "APsystems",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "APsystems EZ1 microinverter",
+   "aliases": "APsystems EZ1 Micro-Inverter (Einzelkomponente), APsystems EZ1 Micro-Inverter (standalone), APsystems EZ1-M Micro-Inverter",
+   "status": "draft"
+  },
+  {
    "key": "aqara-camera-hub-g5-pro",
    "name": "Aqara Camera Hub G5 Pro (PoE)",
    "brand": "Aqara",
@@ -171,6 +401,16 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "Aqara FP2 presence sensor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "aqara-hub-m3",
+   "name": "Aqara Hub M3",
+   "brand": "Aqara",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Aqara Hub M3",
    "aliases": "",
    "status": "draft"
   },
@@ -195,6 +435,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "aqara-smart-plug",
+   "name": "Aqara Smart Plug",
+   "brand": "Aqara",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Aqara Smart Plug",
+   "aliases": "Aqara Smart Plug EU",
+   "status": "draft"
+  },
+  {
    "key": "aqara-thermostat-hub-w200",
    "name": "Aqara Thermostat Hub W200",
    "brand": "Aqara",
@@ -202,6 +452,26 @@ export const DEVICE_DATA: DeviceData = {
    "offer": "smart-thermostat",
    "query": "Aqara Thermostat Hub W200",
    "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "asus-expertcenter-pn55",
+   "name": "ASUS ExpertCenter PN55",
+   "brand": "ASUS",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "ASUS ExpertCenter PN55",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "asus-nuc-16-pro",
+   "name": "ASUS NUC 16 Pro",
+   "brand": "ASUS",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "ASUS NUC 16 Pro",
+   "aliases": "ASUS NUC 16 Pro (Barebone), ASUS NUC 16 Pro (barebone), ASUS NUC 16 Pro(准系统), ASUS NUC 16 Pro(베어본), ASUS NUC 16 Pro（ベアボーン）",
    "status": "draft"
   },
   {
@@ -225,6 +495,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "asus-rog-nuc",
+   "name": "ASUS ROG NUC",
+   "brand": "ASUS",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "ASUS ROG NUC",
+   "aliases": "ASUS ROG NUC (Ryzen AI Max 395), Mini PC Ryzen AI Max 395, Mini-PC mit Ryzen AI Max 395, Ryzen AI Max 395 迷你电脑, Ryzen AI Max 395搭載ミニPC, جهاز ASUS ROG NUC (Ryzen AI Max 395)",
+   "status": "draft"
+  },
+  {
    "key": "asus-rog-rtx-laptop",
    "name": "ASUS ROG gaming laptop with NVIDIA RTX GPU",
    "brand": "ASUS",
@@ -235,13 +515,43 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "asus-rog-strix-laptop",
+   "name": "ASUS ROG Strix",
+   "brand": "ASUS",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "ASUS ROG Strix",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "beelink-eq14",
    "name": "Beelink EQ14",
    "brand": "Beelink",
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "Beelink EQ14",
-   "aliases": "Beelink EQ14 (Intel N150)",
+   "aliases": "Beelink EQ14 (Intel N150), Beelink EQ14 16GB/500GB, Beelink EQ14 comparison, Beelink EQ14 比較, Comparativa Beelink EQ14, Comparação Beelink EQ14",
+   "status": "draft"
+  },
+  {
+   "key": "beelink-gtr9-pro",
+   "name": "Beelink GTR9 Pro",
+   "brand": "Beelink",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Beelink GTR9 Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "beelink-ser10-max",
+   "name": "Beelink SER10 MAX",
+   "brand": "Beelink",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Beelink SER10 MAX",
+   "aliases": "",
    "status": "draft"
   },
   {
@@ -251,7 +561,27 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "Beelink SER8",
-   "aliases": "Beelink SER8 (Ryzen 7 8845HS)",
+   "aliases": "Beelink SER8 (Ryzen 7 8845HS), Beelink SER8 (all configs), Beelink SER8 (alle Konfigurationen), Beelink SER8 (todas as configs), Beelink SER8 (todas las configs), Beelink SER8 (toutes configs), Beelink SER8 (جميع التكوينات), Beelink SER8 32GB/1TB, Beelink SER8 64GB/1TB, Beelink SER8(전체 구성), Beelink SER8（全構成）, Beelink SER8（全部配置）",
+   "status": "draft"
+  },
+  {
+   "key": "bluetti-ac180",
+   "name": "BLUETTI AC180",
+   "brand": "BLUETTI",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "BLUETTI AC180",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "bluetti-ac180p",
+   "name": "BLUETTI AC180P",
+   "brand": "BLUETTI",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "BLUETTI AC180P",
+   "aliases": "",
    "status": "draft"
   },
   {
@@ -295,12 +625,32 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "ddr5-32gb-so-dimm-kit",
+   "name": "32GB DDR5-5600 SO-DIMM kit",
+   "brand": "DDR5",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "32GB DDR5 SO-DIMM",
+   "aliases": "32GB DDR5-5600 SO-DIMM套件",
+   "status": "draft"
+  },
+  {
    "key": "ddr5-64gb-kit",
    "name": "64GB DDR5 RAM kit",
    "brand": "DDR5",
    "topic": "memory-storage",
    "offer": "memory-storage",
    "query": "64GB DDR5 RAM",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "dell-poweredge-xe9680",
+   "name": "Dell PowerEdge XE9680",
+   "brand": "Dell",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "Dell PowerEdge XE9680",
    "aliases": "",
    "status": "draft"
   },
@@ -312,6 +662,16 @@ export const DEVICE_DATA: DeviceData = {
    "offer": "smart-hub",
    "query": "ConBee III",
    "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "ecoflow-stream-ultra",
+   "name": "EcoFlow STREAM Ultra",
+   "brand": "EcoFlow",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "EcoFlow STREAM Ultra",
+   "aliases": "Anker SOLIX Solarbank E1600 Pro",
    "status": "draft"
   },
   {
@@ -335,6 +695,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "framework-desktop",
+   "name": "Framework Desktop",
+   "brand": "Framework",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Framework Desktop",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "framework-laptop-16",
    "name": "Framework Laptop 16",
    "brand": "Framework",
@@ -351,6 +721,16 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "GEEKOM A9 Max",
+   "aliases": "GEEKOM A9 Max HX370/32GB/2TB, GEEKOM A9 Max HX370/32Go/2To",
+   "status": "draft"
+  },
+  {
+   "key": "gmktec-evo-x2",
+   "name": "GMKtec EVO-X2",
+   "brand": "GMKtec",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "GMKtec EVO-X2",
    "aliases": "",
    "status": "draft"
   },
@@ -361,7 +741,7 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "GMKtec G3 Plus",
-   "aliases": "",
+   "aliases": "Comparación GMKtec G3 Plus, Comparação GMKtec G3 Plus, GMKtec G3 Plus (Budget-Option), GMKtec G3 Plus (budget option), GMKtec G3 Plus (opción económica), GMKtec G3 Plus (option économique), GMKtec G3 Plus (opção econômica), GMKtec G3 Plus (خيار اقتصادي), GMKtec G3 Plus (예산형 옵션), GMKtec G3 Plus 16GB/512GB, GMKtec G3 Plus Vergleich, GMKtec G3 Plus comparison, GMKtec G3 Plus 비교, GMKtec G3 Plus（予算重視オプション）, GMKtec G3 Plus（预算之选）",
    "status": "draft"
   },
   {
@@ -405,12 +785,232 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "homey-pro",
+   "name": "Homey Pro",
+   "brand": "Homey",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Homey Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "hpe-cray-xd670",
+   "name": "HPE Cray XD670",
+   "brand": "HPE",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "HPE Cray XD670",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "hubitat-elevation-c8-pro",
+   "name": "Hubitat Elevation C-8 Pro",
+   "brand": "Hubitat",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Hubitat Elevation C-8 Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "ikea-dirigera",
+   "name": "IKEA DIRIGERA",
+   "brand": "IKEA",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "IKEA DIRIGERA",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "ikea-tradfri",
    "name": "IKEA TRÅDFRI",
    "brand": "IKEA",
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "IKEA TRADFRI",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "intel-arc-a770-16gb",
+   "name": "Intel Arc A770 16GB",
+   "brand": "Intel",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "Arc A770 16GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "intel-arc-b570-10gb",
+   "name": "Intel Arc B570 10GB",
+   "brand": "Intel",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "Arc B570",
+   "aliases": "Intel Arc B570 10GB (new)",
+   "status": "draft"
+  },
+  {
+   "key": "intel-arc-b580-12gb",
+   "name": "Intel Arc B580 12GB",
+   "brand": "Intel",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "Arc B580",
+   "aliases": "Intel Arc B580 12 Go, Intel Arc B580 12GB (new)",
+   "status": "draft"
+  },
+  {
+   "key": "jackery-explorer-2000-v2",
+   "name": "Jackery Explorer 2000 v2",
+   "brand": "Jackery",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "Jackery Explorer 2000",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "jackery-homepower-2000-ultra",
+   "name": "Jackery HomePower 2000 Ultra",
+   "brand": "Jackery",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "Jackery HomePower 2000 Ultra",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "jackery-solarsaga-200w",
+   "name": "Jackery SolarSaga 200W Solar Panel",
+   "brand": "Jackery",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "Jackery SolarSaga 200W",
+   "aliases": "Jackery SolarSaga 200W Solarpanel, Jackery SolarSaga 200W ソーラーパネル, Jackery SolarSaga 200W 태양광 패널, Jackery SolarSaga 200W太阳能板, Painel solar Jackery SolarSaga 200W, Panel solar Jackery SolarSaga 200W, Panneau solaire Jackery SolarSaga 200W, لوح Jackery SolarSaga 200W الشمسي",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-32gb-ram",
+   "name": "32GB RAM Laptop",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "laptop 32GB RAM",
+   "aliases": "32 GB RAM Laptop, 32GB RAM 노트북, 32GB RAMノートパソコン, 32GB内存笔记本电脑, Notebook com 32 GB de RAM, Ordinateur portable 32 Go de RAM, Portátil con 32 GB de RAM, حاسوب محمول بذاكرة 32 جيجابايت",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-nvidia-rtx-ai-32gb",
+   "name": "NVIDIA RTX AI laptop",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX AI laptop 32GB",
+   "aliases": "NVIDIA RTX AI laptop 32GB RAM, NVIDIA RTX AI 笔记本电脑, NVIDIA RTX AI 笔记本电脑，32GB 内存",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-rtx-4050-16gb",
+   "name": "RTX 4050 laptop + 16GB RAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX 4050 laptop 16GB",
+   "aliases": "Laptop RTX 4050 + 16 GB de RAM, Notebook RTX 4050 + 16 GB de RAM, Portable RTX 4050 + 16 Go de RAM, RTX 4050 Notebook + 16 GB RAM, RTX 4050 laptop + 16 GB RAM, RTX 4050 노트북 + 16GB RAM, RTX 4050ノートPC + RAM 16GB, RTX 4050笔记本 + 16GB内存, حاسب RTX 4050 + 16 GB RAM",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-rtx-4060-16gb",
+   "name": "RTX 4060 laptop + 16GB RAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX 4060 laptop 16GB",
+   "aliases": "Laptop RTX 4060 + 16 GB de RAM, Notebook RTX 4060 + 16 GB de RAM, Portable RTX 4060 + 16 Go de RAM, RTX 4060 Notebook + 16 GB RAM, RTX 4060 laptop + 16 GB RAM, RTX 4060 노트북 + 16GB RAM, RTX 4060ノートPC + RAM 16GB, RTX 4060笔记本 + 16GB内存, حاسب RTX 4060 + 16 GB RAM",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-rtx-5050-16gb",
+   "name": "RTX 5050 laptop + 16GB RAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX 5050 laptop 16GB",
+   "aliases": "Laptop RTX 5050 + 16 GB de RAM, Notebook RTX 5050 + 16 GB de RAM, Portable RTX 5050 + 16 Go de RAM, RTX 5050 Notebook + 16 GB RAM, RTX 5050 laptop + 16 GB RAM, RTX 5050 노트북 + 16GB RAM, RTX 5050ノートPC + RAM 16GB, RTX 5050笔记本 + 16GB内存, حاسب RTX 5050 + 16 GB RAM",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-rtx-5060-32gb",
+   "name": "RTX 5060 laptop, 32GB RAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX 5060 laptop 32GB",
+   "aliases": "Notebook RTX 5060 32GB de RAM, RTX 5060 노트북 RAM 32GB, RTX 5060搭載ノート、RAM 32GB, RTX 5060笔记本，32GB内存",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-rtx-5070-12gb",
+   "name": "RTX 5070 laptop, 12GB VRAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX 5070 laptop",
+   "aliases": "Notebook RTX 5070 12GB de VRAM, RTX 5070 노트북 VRAM 12GB, RTX 5070搭載ノート、VRAM 12GB, RTX 5070笔记本，12GB显存",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-rtx-gpu-16gb",
+   "name": "RTX GPU laptop + 16GB RAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "RTX laptop 16GB",
+   "aliases": "Laptop gaming con GPU RTX + 16 GB de RAM, Notebook GPU RTX + 16 GB de RAM, Portable GPU RTX + 16 Go de RAM, RTX GPU laptop + 16 GB RAM, RTX GPU 노트북 + 16GB RAM, RTX GPUノートPC + RAM 16GB, RTX GPU笔记本 + 16GB内存, RTX-GPU-Notebook + 16 GB RAM, حاسب RTX + 16 GB RAM",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-ryzen-7-16gb",
+   "name": "Ryzen 7 + 16GB RAM laptop",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "Ryzen 7 laptop 16GB",
+   "aliases": "Laptop Ryzen 7 + 16 GB de RAM, Notebook Ryzen 7 + 16 GB de RAM, Portable Ryzen 7 + 16 Go de RAM, Ryzen 7 + 16 GB RAM Notebook, Ryzen 7 + 16 GB RAM laptop, Ryzen 7 + 16GB RAM 노트북, Ryzen 7 + 16GB内存笔记本, Ryzen 7 + RAM 16GBノートPC, حاسب Ryzen 7 + 16 GB RAM",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-ryzen-ai-32gb",
+   "name": "Ryzen AI laptop, 32GB RAM",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "Ryzen AI laptop 32GB",
+   "aliases": "AMD Ryzen AI Copilot+ PC laptop, AMD Ryzen AI Copilot+ PC 笔记本电脑, Ryzen AI 笔记本电脑，32GB 内存",
+   "status": "draft"
+  },
+  {
+   "key": "laptop-snapdragon-x2-elite",
+   "name": "Snapdragon X2 Elite laptop",
+   "brand": "Laptop",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "Snapdragon X2 Elite laptop",
+   "aliases": "Snapdragon X2 Elite Copilot+ PC laptop, Snapdragon X2 Elite Copilot+ PC 笔记本电脑, Snapdragon X2 Elite 笔记本电脑",
+   "status": "draft"
+  },
+  {
+   "key": "lenovo-legion-rtx-laptop",
+   "name": "Lenovo Legion RTX laptop",
+   "brand": "Lenovo",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "Lenovo Legion RTX laptop",
    "aliases": "",
    "status": "draft"
   },
@@ -425,13 +1025,53 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "lenovo-thinksystem-sr675-v3",
+   "name": "Lenovo ThinkSystem SR675 V3",
+   "brand": "Lenovo",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "Lenovo ThinkSystem SR675 V3",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "minisforum-ai-x1-pro",
+   "name": "Minisforum AI X1 Pro",
+   "brand": "Minisforum",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Minisforum AI X1 Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "minisforum-ai370-g",
+   "name": "Minisforum AI370-G",
+   "brand": "Minisforum",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Minisforum AI370-G",
+   "aliases": "Minisforum AI370-G (Ryzen AI Max 395 96 GB), Minisforum AI370-G (Ryzen AI Max 395 96 Go), Minisforum AI370-G (Ryzen AI Max 395 96GB), Minisforum AI370-G（Ryzen AI Max 395、96 GB）, Minisforum AI370-G（Ryzen AI Max 395，96 GB）, جهاز Minisforum AI370-G (Ryzen AI Max 395 96 GB)",
+   "status": "draft"
+  },
+  {
+   "key": "minisforum-ms-s1-max",
+   "name": "Minisforum MS-S1 MAX",
+   "brand": "Minisforum",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Minisforum MS-S1 MAX",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "minisforum-um890-pro",
    "name": "Minisforum UM890 Pro",
    "brand": "Minisforum",
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "Minisforum UM890 Pro",
-   "aliases": "",
+   "aliases": "Minisforum UM890 Pro (empfohlener lokaler KI-Server), Minisforum UM890 Pro (recommended local AI server), Minisforum UM890 Pro (serveur IA local recommandé), Minisforum UM890 Pro (servidor de IA local recomendado), Minisforum UM890 Pro (خادم ذكاء اصطناعي محلي موصى به), Minisforum UM890 Pro (추천 로컬 AI 서버), Minisforum UM890 Pro（推奨ローカルAIサーバー）, Minisforum UM890 Pro（推荐的本地AI服务器）",
    "status": "draft"
   },
   {
@@ -501,7 +1141,7 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "gpus-vram",
    "offer": "gpu-budget",
    "query": "RTX 3060 12GB",
-   "aliases": "",
+   "aliases": "NVIDIA RTX 3060 12 GB, NVIDIA RTX 3060 12 GB (gebraucht), NVIDIA RTX 3060 12 GB (segunda mano), NVIDIA RTX 3060 12 GB (usada), NVIDIA RTX 3060 12 GB (مستعمل), NVIDIA RTX 3060 12 GB (중고), NVIDIA RTX 3060 12 GB（中古）, NVIDIA RTX 3060 12 GB（二手）, NVIDIA RTX 3060 12 Go (d'occasion), NVIDIA RTX 3060 12GB, RTX 3060 12 Go (occasion), RTX 3060 12GB, RTX 3060 12GB (gebraucht), RTX 3060 12GB (usada), RTX 3060 12GB (used), RTX 3060 12GB (مستعملة), RTX 3060 12GB(중고), RTX 3060 12GB（中古）, RTX 3060 12GB（二手）, RTX 3060 12Go",
    "status": "draft"
   },
   {
@@ -511,7 +1151,7 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
    "query": "RTX 3090",
-   "aliases": "NVIDIA RTX 3090 24GB (used), NVIDIA RTX 3090",
+   "aliases": "NVIDIA RTX 3090, NVIDIA RTX 3090 24 GB (used), NVIDIA RTX 3090 24 Go (occasion), NVIDIA RTX 3090 24 Go (occasion/reconditionné), NVIDIA RTX 3090 24GB, NVIDIA RTX 3090 24GB (gebraucht), NVIDIA RTX 3090 24GB (gebraucht/generalüberholt), NVIDIA RTX 3090 24GB (usada), NVIDIA RTX 3090 24GB (usada/reacondicionada), NVIDIA RTX 3090 24GB (usada/recondicionada), NVIDIA RTX 3090 24GB (used), NVIDIA RTX 3090 24GB (used/refurbished), NVIDIA RTX 3090 24GB (مستعملة), NVIDIA RTX 3090 24GB (مستعملة/مُجدَّدة), NVIDIA RTX 3090 24GB (중고), NVIDIA RTX 3090 24GB (중고/리퍼비시), NVIDIA RTX 3090 24GB（中古）, NVIDIA RTX 3090 24GB（中古／整備済み）, NVIDIA RTX 3090 24GB（二手）, NVIDIA RTX 3090 24GB（二手／翻新）, RTX 3090, RTX 3090 (de segunda mano), RTX 3090 (gebraucht), RTX 3090 (occasion), RTX 3090 (usada), RTX 3090 (used), RTX 3090 (مستعملة), RTX 3090(중고), RTX 3090（中古）, RTX 3090（二手）",
    "status": "draft"
   },
   {
@@ -525,13 +1165,43 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "nvidia-rtx-4060-8gb",
+   "name": "NVIDIA RTX 4060 8GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 4060 8GB",
+   "aliases": "NVIDIA RTX 4060 8 GB",
+   "status": "draft"
+  },
+  {
    "key": "nvidia-rtx-4060-ti-16gb",
    "name": "NVIDIA RTX 4060 Ti 16GB",
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
    "query": "RTX 4060 Ti",
+   "aliases": "NVIDIA RTX 4060 Ti 16 GB, RTX 4060 Ti 16GB, RTX 4060 Ti 16Go",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-4070",
+   "name": "NVIDIA RTX 4070",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 4070",
    "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-4070-super-12gb",
+   "name": "NVIDIA RTX 4070 Super 12GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 4070 Super",
+   "aliases": "NVIDIA RTX 4070 Super 12 GB",
    "status": "draft"
   },
   {
@@ -545,13 +1215,53 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "nvidia-rtx-4080-super-16gb",
+   "name": "NVIDIA RTX 4080 Super 16GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 4080 Super",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "nvidia-rtx-4090",
    "name": "NVIDIA RTX 4090",
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
    "query": "RTX 4090",
-   "aliases": "NVIDIA GeForce RTX 4090 24GB",
+   "aliases": "NVIDIA GeForce RTX 4090 24GB, NVIDIA RTX 4090 24 GB, NVIDIA RTX 4090 24GB, NVIDIA RTX 4090 24Go, NVIDIA RTX 4090 eGPU, RTX 4090, RTX 4090 (Amazon), RTX 4090（Amazon）",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-5060-ti-16gb",
+   "name": "NVIDIA RTX 5060 Ti 16GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 5060 Ti",
+   "aliases": "NVIDIA RTX 5060 Ti 16 GB",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-5070-ti-16gb",
+   "name": "NVIDIA RTX 5070 Ti 16GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 5070 Ti",
+   "aliases": "NVIDIA RTX 5070 Ti",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-5080-16gb",
+   "name": "NVIDIA RTX 5080 16GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 5080",
+   "aliases": "",
    "status": "draft"
   },
   {
@@ -571,6 +1281,16 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "memory-storage",
    "offer": "memory-storage",
    "query": "4TB NVMe SSD",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "olares-one",
+   "name": "Olares One",
+   "brand": "Olares",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Olares One",
    "aliases": "",
    "status": "draft"
   },
@@ -605,6 +1325,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "psu-1200w-atx3",
+   "name": "1200W ATX 3.0 PSU",
+   "brand": "PSU",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "1200W ATX 3.0 power supply",
+   "aliases": "1200W ATX 3.0 电源",
+   "status": "draft"
+  },
+  {
    "key": "qnap-ts-464",
    "name": "QNAP TS-464 4-Bay NAS",
    "brand": "QNAP",
@@ -615,13 +1345,53 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "qnap-ts-464c2u",
+   "name": "QNAP TS-464C2U",
+   "brand": "QNAP",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "QNAP TS-464C2U",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "raspberry-pi-5",
    "name": "Raspberry Pi 5",
    "brand": "Raspberry Pi",
    "topic": "mini-pcs",
    "offer": "sbc",
    "query": "Raspberry Pi 5",
+   "aliases": "Raspberry Pi 5 (8GB), Raspberry Pi 5（8GB）",
+   "status": "draft"
+  },
+  {
+   "key": "raspberry-pi-5-active-cooler",
+   "name": "Raspberry Pi 5 Active Cooler",
+   "brand": "Raspberry Pi",
+   "topic": "mini-pcs",
+   "offer": "sbc",
+   "query": "Raspberry Pi 5 Active Cooler",
    "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "raspberry-pi-ai-hat-plus-2",
+   "name": "Raspberry Pi AI HAT+ 2",
+   "brand": "Raspberry Pi",
+   "topic": "mini-pcs",
+   "offer": "sbc",
+   "query": "Raspberry Pi AI HAT+ 2",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "razer-core-x",
+   "name": "Razer Core X",
+   "brand": "Razer",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "Razer Core X",
+   "aliases": "Razer Core X (original), Razer Core X V2",
    "status": "draft"
   },
   {
@@ -632,6 +1402,16 @@ export const DEVICE_DATA: DeviceData = {
    "offer": "gpu-24gb",
    "query": "Ryzen 9 9950X",
    "aliases": "Recommended Workstation Parts, url:RTX+4090+Ryzen+9950X+build, url:RTX+4090+Ryzen+9950X+64GB+DDR5+workstation, url:RTX+4090+Ryzen+9950X+workstation+build",
+   "status": "draft"
+  },
+  {
+   "key": "renogy-800w-kit",
+   "name": "Renogy 800W 12V Complete Solar Panel Kit with 3.6kWh Battery",
+   "brand": "Renogy",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "Renogy 800W solar kit",
+   "aliases": "",
    "status": "draft"
   },
   {
@@ -651,7 +1431,7 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "memory-storage",
    "offer": "memory-storage",
    "query": "Samsung 990 Pro 2TB",
-   "aliases": "Samsung 990 Pro NVMe SSD",
+   "aliases": "Samsung 990 Pro 2 TB, Samsung 990 Pro 2TB, Samsung 990 Pro NVMe SSD",
    "status": "draft"
   },
   {
@@ -671,6 +1451,16 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "Schlage Sense Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "shelly-plug-us-gen4",
+   "name": "Shelly Plug US Gen4",
+   "brand": "Shelly",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Shelly Plug US Gen4",
    "aliases": "",
    "status": "draft"
   },
@@ -705,6 +1495,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "sonoff-s31",
+   "name": "SONOFF S31",
+   "brand": "SONOFF",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "SONOFF S31",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "sonoff-snzb-04p",
    "name": "SONOFF SNZB-04P",
    "brand": "SONOFF",
@@ -731,6 +1531,16 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "SONOFF Zigbee smart plug",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "supermicro-sys-821ge-tnhr",
+   "name": "Supermicro SYS-821GE-TNHR",
+   "brand": "Supermicro",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "Supermicro SYS-821GE-TNHR",
    "aliases": "",
    "status": "draft"
   },
@@ -825,13 +1635,33 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "uksol-pro-compact-460w",
+   "name": "UKSOL Pro Compact 460W Kit",
+   "brand": "UKSOL",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "UKSOL Pro Compact 460W",
+   "aliases": "UKSOL Pro Compact 460 W Ground Mount Kit, UKSOL Pro Compact 460W Ground Mount Kit, UKSOL UKS-C1-460-MZ1-UKG Pro Compact 460 W Kit, UKSOL UKS-C1-460-MZ1-UKG Pro Compact 460W Kit",
+   "status": "draft"
+  },
+  {
+   "key": "uksol-pro-duo-890w",
+   "name": "UKSOL Pro Duo 890W Plug-In Solar Kit",
+   "brand": "UKSOL",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "UKSOL Pro Duo 890W",
+   "aliases": "UKSOL Pro Duo 890 W Plug-In Solar Kit",
+   "status": "draft"
+  },
+  {
    "key": "wd-black-sn850x-2tb",
    "name": "WD Black SN850X 2TB NVMe SSD",
    "brand": "WD",
    "topic": "memory-storage",
    "offer": "memory-storage",
    "query": "WD Black SN850X 2TB",
-   "aliases": "WD Black SN850X NVMe SSD",
+   "aliases": "WD Black SN850X 2 TB, WD Black SN850X 2TB, WD Black SN850X NVMe SSD",
    "status": "draft"
   },
   {
@@ -853,6 +1683,26 @@ export const DEVICE_DATA: DeviceData = {
    "query": "Yale Assure Lock 2",
    "aliases": "",
    "status": "draft"
+  },
+  {
+   "key": "zendure-solarflow-hub-2000",
+   "name": "Zendure SolarFlow Hub 2000",
+   "brand": "Zendure",
+   "topic": "balcony-solar",
+   "offer": "solar-kit",
+   "query": "Zendure SolarFlow Hub 2000",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "zooz-zen15",
+   "name": "Zooz ZEN15",
+   "brand": "Zooz",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Zooz ZEN15",
+   "aliases": "",
+   "status": "draft"
   }
  ],
  "shops": [
@@ -867,6 +1717,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "allpowers-r4000",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://iallpowers.com/products/allpowers-r4000-power-station",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "amcrest-poe-camera",
    "kind": "brand",
    "country": null,
@@ -877,6 +1737,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "aoostar-gem12-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://aoostar.com/products/aoostar-gem12-pro-amd-r7-pro-8845hs-mini-pc",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "apple-mac-mini-m5-pro",
    "kind": "brand",
    "country": null,
@@ -884,6 +1754,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.apple.com/mac-mini/",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "apple-mac-mini-m6",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.apple.com/shop/buy-mac/mac-mini",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -904,6 +1784,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.apple.com/macbook-pro/",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "apsystems-ez1-micro-inverter",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://usa.apsystems.com/product/ez1-microinverter/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1037,6 +1927,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "aqara-hub-m3",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.aqara.com/en/product/hub-m3/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "aqara-p1",
    "kind": "brand",
    "country": "AT",
@@ -1167,6 +2067,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "aqara-smart-plug",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.aqara.com/en/product/smart-plug/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "aqara-thermostat-hub-w200",
    "kind": "brand",
    "country": null,
@@ -1174,6 +2084,26 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://us.aqara.com/products/thermostat-hub-w200",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "asus-expertcenter-pn55",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://eshop.asus.com/us/90ms03c1-m000t0-asus-expertcenter-pn55.html",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "asus-nuc-16-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://eshop.asus.com/us/90ar00w2-m00040-asus-nuc-16-pro-mini-pc.html",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1197,6 +2127,26 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "beelink-gtr9-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "beelink-ser10-max",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.bee-link.com/products/beelink-ser10-max-amd-pro-ryzen-ai-9-hx-470",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "beelink-ser8",
    "kind": "brand",
    "country": null,
@@ -1207,6 +2157,26 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "bluetti-ac180",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.bluettipower.com/products/ac180",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "bluetti-ac180p",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.bluettipower.com/products/ac180p",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "dresden-conbee-iii",
    "kind": "brand",
    "country": null,
@@ -1214,6 +2184,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://phoscon.de/en/conbee3",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "ecoflow-stream-ultra",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://us.ecoflow.com/products/stream-ultra",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1234,6 +2214,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.evehome.com/en/eve-thermostat",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "framework-desktop",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://frame.work/desktop",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1327,6 +2317,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "gmktec-evo-x2",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "gmktec-g3-plus",
    "kind": "brand",
    "country": null,
@@ -1367,6 +2367,36 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "homey-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://homey.app/en-us/homey-pro/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "hubitat-elevation-c8-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://hubitat.com/products/7194320273451",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "ikea-dirigera",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.ikea.com/us/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "ikea-tradfri",
    "kind": "brand",
    "country": null,
@@ -1377,6 +2407,36 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "jackery-explorer-2000-v2",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.jackery.com/products/jackery-explorer-2000-v2-portable-power-station",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "jackery-homepower-2000-ultra",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://eu.jackery.com/products/homepower-2000-ultra",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "jackery-solarsaga-200w",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.jackery.com/products/solarsaga-200w-solar-panel",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "lenovo-thinkpad-rtx-laptop",
    "kind": "brand",
    "country": null,
@@ -1384,6 +2444,26 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.lenovo.com/us/en/d/laptops/thinkpad/",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "minisforum-ai-x1-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.minisforum.com/products/minisforum-ai-x1-pro",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "minisforum-ms-s1-max",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.minisforum.com/products/ms-s1-max",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1407,6 +2487,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "olares-one",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.olares.com/one",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "raspberry-pi-5",
    "kind": "brand",
    "country": null,
@@ -1414,6 +2504,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "renogy-800w-kit",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1647,6 +2747,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "shelly-plug-us-gen4",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://us.shelly.com/products/shelly-plug-us-gen4-black",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
    "device": "sinope-zigbee-thermostat",
    "kind": "brand",
    "country": null,
@@ -1674,6 +2784,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-thread-usb-dongle-dongle-plus-mg24",
    "tag": null,
    "source": "same article, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "sonoff-s31",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://itead.cc/product/sonoff-s31/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1794,6 +2914,26 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://shopyalehome.com/products/yale-assure-lock-2-touch-key-free-with-z-wave-plus",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "zendure-solarflow-hub-2000",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "zooz-zen15",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.getzooz.com/zooz-zen15-power-switch/",
+   "tag": null,
+   "source": "link in the article, opened in a browser 2026-12-06 (200)",
    "status": "draft"
   }
  ]

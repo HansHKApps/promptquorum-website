@@ -9,7 +9,7 @@
 //     required prop — this component never imports the balconySolarContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
-import { useState, useRef, useEffect, Fragment } from 'react'
+import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
 import Image from 'next/image'
@@ -22,6 +22,9 @@ import { balconySolarHubPath, balconySolarArticlePath } from '@/lib/balcony-sola
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { LLMImageSelector } from '@/components/local-llms/LLMImageSelector'
 import { AffiliateLink } from '@/components/AffiliateLink'
+import { DevicePlanContext, DevicePlaced, useDevicePlan } from '@/components/DeviceCard'
+import { dedupeDeviceLinks, deviceOfLink, isDeviceButtonPage, planDeviceCards, visibleLinks } from '@/lib/device-links'
+import { usePathname } from 'next/navigation'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks, SPONSORED_LABEL } from '@/lib/tracking/affiliate'
 import { VramCalculator } from '@/components/VramCalculator'
 import { QuickAnswer } from '@/components/QuickAnswer'
@@ -445,6 +448,8 @@ interface LightboxImage {
 }
 
 function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { section: LLMSection; colors: { dot: string; badge: string }; skinCls: SkinClasses; id?: string; lang: Language; renderLinks: (text: string) => React.ReactNode }) {
+  const devicePlan = useDevicePlan()
+  const sectionKey = devicePlan?.keys.get(section) ?? ''
   const [lightboxImage, setLightboxImage] = useState<LightboxImage | null>(null)
   const tableScrollRef = useRef<HTMLDivElement>(null)
   const [tableIsScrollable, setTableIsScrollable] = useState(false)
@@ -517,15 +522,23 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
               if (block.type === 'ul') return (
                 <ul key={i} className="space-y-1.5 ml-1">
                   {block.items.map((item, j) => (
-                    <li key={j} className="flex gap-3 text-text-secondary">
+                    <Fragment key={j}>
+                      <li className="flex gap-3 text-text-secondary">
                       <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-1.5 ${colors.dot}`} />
                       <span className="leading-relaxed">{renderLinks(item)}</span>
                     </li>
+                      <DevicePlaced sectionKey={sectionKey} kind="list" a={i} b={j} lang={lang} as="li" />
+                    </Fragment>
                   ))}
                 </ul>
               )
               if (block.type === 'table') return renderMarkdownTable(block.lines, renderLinks)
-              return <p key={i} className="text-text-secondary leading-relaxed">{renderLinks(block.text)}</p>
+              return (
+                <Fragment key={i}>
+                  <p className="text-text-secondary leading-relaxed">{renderLinks(block.text)}</p>
+                  <DevicePlaced sectionKey={sectionKey} kind="paragraph" a={i} lang={lang} />
+                </Fragment>
+              )
             })
           })()}
         </div>
@@ -624,10 +637,13 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
       {!section.isTldr && section.items && (
         <ul className="space-y-3 my-4">
           {section.items.map((item, i) => (
-            <li key={i} className="flex gap-3 text-text-secondary">
+            <Fragment key={i}>
+              <li className="flex gap-3 text-text-secondary">
               <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-2 ${colors.dot}`} />
               <span className="leading-relaxed">{renderInlineLinks(item, lang)}</span>
             </li>
+              <DevicePlaced sectionKey={sectionKey} kind="bullet" a={i} lang={lang} as="li" />
+            </Fragment>
           ))}
         </ul>
       )}
@@ -788,9 +804,9 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
       )}
 
       {/* Affiliate product links */}
-      {section.affiliateLinks && section.affiliateLinks.length > 0 && (
+      {section.affiliateLinks && visibleLinks(section.affiliateLinks, devicePlan, sectionKey).length > 0 && (
         <div className="flex flex-wrap gap-2.5 my-5">
-          {section.affiliateLinks.map((link, i) => (
+          {visibleLinks(section.affiliateLinks, devicePlan, sectionKey).map((link, i) => (
             <AffiliateLink
               key={i}
               url={link.url}
@@ -821,6 +837,11 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
 }
 
 function BalconySolarPostContent({ slug, lang, articleData, availableLangs }: Props) {
+  const devicePathname = usePathname() ?? ''
+  const devicePlan = useMemo(() => {
+    const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
+    return a && isDeviceButtonPage(devicePathname) ? planDeviceCards(a as unknown as Parameters<typeof planDeviceCards>[0]) : null
+  }, [articleData, lang, devicePathname])
 
   if (!articleData) {
     return <div className="min-h-screen bg-surface pt-32 flex items-center justify-center"><p className="text-text-secondary">Article not found.</p></div>
@@ -841,6 +862,7 @@ function BalconySolarPostContent({ slug, lang, articleData, availableLangs }: Pr
     renderInlineLinks(text, lang, slug)
 
   return (
+    <DevicePlanContext.Provider value={devicePlan}>
     <div className={`min-h-screen ${skinCls.page} pt-24 sm:pt-20 pb-20 px-4 sm:px-6`} key={`${slug}-${lang}`}>
       <div className="relative max-w-3xl mx-auto">
         <AffiliateSidePanels />
@@ -1076,6 +1098,7 @@ function BalconySolarPostContent({ slug, lang, articleData, availableLangs }: Pr
 
       </div>
     </div>
+    </DevicePlanContext.Provider>
   )
 }
 

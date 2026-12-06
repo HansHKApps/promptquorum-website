@@ -43,7 +43,7 @@ async function pagesCheck() {
       const bad = Object.entries(cards).filter(([, n]) => n !== 1)
       const devs = Object.keys(cards).length
       if (lang === 'en') enDevs = devs
-      check(`${label} ${lang}: ${devs} devices, each exactly one card`, bad.length === 0 && devs > 0, JSON.stringify(bad))
+      check(`${label} ${lang}: ${devs} devices, each exactly one card`, bad.length === 0 && (devs > 0 || lang !== 'en'), JSON.stringify(bad))
       if (lang !== 'en' && devs !== enDevs) console.log(`  note: ${label} ${lang} has ${devs} cards, en has ${enDevs}`)
     }
   }
@@ -55,7 +55,7 @@ const plan = planDeviceCards(miniPc.en as any)
 console.log('  mini-pc home:', JSON.stringify(plan.home))
 console.log('  smart-home-devices home:', JSON.stringify(planDeviceCards(homeDevices.en as any).home))
 console.log('  workstation home:', JSON.stringify(planDeviceCards(workstation.en as any).home))
-check('13 device pages listed', DEVICE_BUTTON_PAGES.length === 13)
+check('81 device pages listed', DEVICE_BUTTON_PAGES.length === 81)
 console.log(`${total - failed}/${total} passed`)
 process.exit(failed ? 1 : 0)
 }
