@@ -60,7 +60,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "AMD",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RX 7900 XT",
+   "query": "RX 7900 XT | de: RX 7900",
    "aliases": "",
    "status": "draft"
   },
@@ -920,7 +920,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Laptop",
    "topic": "laptop",
    "offer": "laptop",
-   "query": "RTX 4050 laptop 16GB",
+   "query": "RTX 4050 laptop 16GB | de: Gaming Notebook RTX",
    "aliases": "Laptop RTX 4050 + 16 GB de RAM, Notebook RTX 4050 + 16 GB de RAM, Portable RTX 4050 + 16 Go de RAM, RTX 4050 Notebook + 16 GB RAM, RTX 4050 laptop + 16 GB RAM, RTX 4050 노트북 + 16GB RAM, RTX 4050ノートPC + RAM 16GB, RTX 4050笔记本 + 16GB内存, حاسب RTX 4050 + 16 GB RAM",
    "status": "draft"
   },
@@ -930,7 +930,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Laptop",
    "topic": "laptop",
    "offer": "laptop",
-   "query": "RTX 4060 laptop 16GB",
+   "query": "RTX 4060 laptop 16GB | de: Gaming Notebook RTX",
    "aliases": "Laptop RTX 4060 + 16 GB de RAM, Notebook RTX 4060 + 16 GB de RAM, Portable RTX 4060 + 16 Go de RAM, RTX 4060 Notebook + 16 GB RAM, RTX 4060 laptop + 16 GB RAM, RTX 4060 노트북 + 16GB RAM, RTX 4060ノートPC + RAM 16GB, RTX 4060笔记本 + 16GB内存, حاسب RTX 4060 + 16 GB RAM",
    "status": "draft"
   },
@@ -950,7 +950,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Laptop",
    "topic": "laptop",
    "offer": "laptop",
-   "query": "RTX 5060 laptop 32GB",
+   "query": "RTX 5060 laptop 32GB | de: Notebook RTX 5060",
    "aliases": "Notebook RTX 5060 32GB de RAM, RTX 5060 노트북 RAM 32GB, RTX 5060搭載ノート、RAM 32GB, RTX 5060笔记本，32GB内存",
    "status": "draft"
   },
@@ -1000,7 +1000,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Laptop",
    "topic": "laptop",
    "offer": "laptop",
-   "query": "Snapdragon X2 Elite laptop",
+   "query": "Snapdragon X2 Elite laptop | de: Snapdragon X Notebook",
    "aliases": "Snapdragon X2 Elite Copilot+ PC laptop, Snapdragon X2 Elite Copilot+ PC 笔记本电脑, Snapdragon X2 Elite 笔记本电脑",
    "status": "draft"
   },
@@ -1170,7 +1170,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-budget",
-   "query": "RTX 4060 8GB",
+   "query": "RTX 4060",
    "aliases": "NVIDIA RTX 4060 8 GB",
    "status": "draft"
   },
@@ -1350,7 +1350,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "QNAP",
    "topic": "nas",
    "offer": "nas",
-   "query": "QNAP TS-464C2U",
+   "query": "QNAP TS-464",
    "aliases": "",
    "status": "draft"
   },
@@ -1390,7 +1390,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Razer",
    "topic": "neutral",
    "offer": "gpu-24gb",
-   "query": "Razer Core X",
+   "query": "Razer Core X | de: Thunderbolt eGPU",
    "aliases": "Razer Core X (original), Razer Core X V2",
    "status": "draft"
   },
@@ -1744,6 +1744,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://aoostar.com/products/aoostar-gem12-pro-amd-r7-pro-8845hs-mini-pc",
    "tag": null,
    "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aoostar-nex",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://aoostar.com/",
+   "tag": null,
+   "source": "brand homepage, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -2177,6 +2187,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "dell-poweredge-xe9680",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.dell.com/en-us/shop/ipovw/poweredge-xe9680",
+   "tag": null,
+   "source": "link in the article; the site blocks scripts, could not be opened by script",
+   "status": "draft"
+  },
+  {
    "device": "dresden-conbee-iii",
    "kind": "brand",
    "country": null,
@@ -2377,6 +2397,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "hpe-cray-xd670",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.hpe.com/us/en/hpe-cray-xd670.html",
+   "tag": null,
+   "source": "link in the article; the site blocks scripts, could not be opened by script",
+   "status": "draft"
+  },
+  {
    "device": "hubitat-elevation-c8-pro",
    "kind": "brand",
    "country": null,
@@ -2447,6 +2477,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "lenovo-thinksystem-sr675-v3",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.lenovo.com/us/en/p/servers-storage/servers/racks/thinksystem-sr675-v3/7d9ra00lna",
+   "tag": null,
+   "source": "link in the article; the site blocks scripts, could not be opened by script",
+   "status": "draft"
+  },
+  {
    "device": "minisforum-ai-x1-pro",
    "kind": "brand",
    "country": null,
@@ -2454,6 +2494,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.minisforum.com/products/minisforum-ai-x1-pro",
    "tag": null,
    "source": "link in the article, opened in a browser 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "minisforum-ai370-g",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.minisforum.com/",
+   "tag": null,
+   "source": "brand homepage, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -2504,6 +2554,26 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "raspberry-pi-ai-hat-plus-2",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.raspberrypi.com/",
+   "tag": null,
+   "source": "brand homepage (Cloudflare check blocks scripts, not opened by script)",
+   "status": "draft"
+  },
+  {
+   "device": "razer-core-x",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.razer.com/",
+   "tag": null,
+   "source": "brand homepage, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -2824,6 +2894,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-smart-plug-iplug-series-s40-lite",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "supermicro-sys-821ge-tnhr",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://store.supermicro.com/us_en/8u-gpu-superserver-sys-821ge-tnhr.html",
+   "tag": null,
+   "source": "link in the article; the site blocks scripts, could not be opened by script",
    "status": "draft"
   },
   {

@@ -25,7 +25,7 @@ console.log(`  limit: topic picture takes up to 2 lines of ${maxLine} characters
 async function pagesCheck() {
   for (const path of DEVICE_BUTTON_PAGES) {
     const [, cluster, slug] = path.split('/')
-    const art: Record<string, any> = (await import(`../src/lib/${cluster}/articles/${slug}`)).article
+    const art: Record<string, any> = (await import(`../src/lib/${cluster}/articles/${slug}`).catch(() => import(`../src/lib/${cluster}/articles/${slug}-2026`))).article
     const label = slug
     let enDevs = 0
     for (const lang of ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']) {
