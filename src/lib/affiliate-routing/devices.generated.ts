@@ -5,6 +5,16 @@ import type { DeviceData } from './devices'
 export const DEVICE_DATA: DeviceData = {
  "devices": [
   {
+   "key": "2gig-stz-1",
+   "name": "2GIG-STZ-1",
+   "brand": "2GIG",
+   "topic": "smart-home",
+   "offer": "smart-thermostat",
+   "query": "2GIG STZ-1 thermostat",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "aio-360mm-cooler",
    "name": "360mm AIO Cooler",
    "brand": "360mm",
@@ -15,12 +25,52 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "amcrest-poe-camera",
+   "name": "Amcrest PoE IP Camera",
+   "brand": "Amcrest",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Amcrest PoE IP camera",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-ryzen-7-7700",
+   "name": "AMD Ryzen 7 7700",
+   "brand": "AMD",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "AMD Ryzen 7 7700",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "amd-ryzen-7-7700x",
    "name": "AMD Ryzen 7 7700X",
    "brand": "AMD",
    "topic": "default",
    "offer": "gpu-24gb",
    "query": "Ryzen 7 7700X",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-ryzen-9-7900x",
+   "name": "AMD Ryzen 9 7900X",
+   "brand": "AMD",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "AMD Ryzen 9 7900X",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "amd-ryzen-9-7950x",
+   "name": "AMD Ryzen 9 7950X",
+   "brand": "AMD",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "AMD Ryzen 9 7950X",
    "aliases": "",
    "status": "draft"
   },
@@ -45,6 +95,76 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "apple-mac-mini-m5-pro",
+   "name": "Apple Mac Mini M5 Pro 64GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Mini M5 Pro 64GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-mini-m6",
+   "name": "Apple Mac Mini M6",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Mini M6",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-studio-m5",
+   "name": "Apple Mac Studio M5",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Studio M5",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-mac-studio-m5-max",
+   "name": "Apple Mac Studio M5 Max 128GB",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "Mac Studio M5 Max 128GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-pro",
+   "name": "Apple MacBook Pro",
+   "brand": "Apple",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "MacBook Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "apple-macbook-pro-16-m5-max",
+   "name": "Apple MacBook Pro 16\" M5 Max",
+   "brand": "Apple",
+   "topic": "mac-local-ai",
+   "offer": "mac",
+   "query": "MacBook Pro 16 M5 Max",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "aqara-camera-hub-g5-pro",
+   "name": "Aqara Camera Hub G5 Pro (PoE)",
+   "brand": "Aqara",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Aqara Camera Hub G5 Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "aqara-fp2",
    "name": "Aqara FP2",
    "brand": "Aqara",
@@ -61,6 +181,26 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "Aqara P1 motion sensor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "aqara-smart-lock-u200",
+   "name": "Aqara Smart Lock U200",
+   "brand": "Aqara",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Aqara Smart Lock U200",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "aqara-thermostat-hub-w200",
+   "name": "Aqara Thermostat Hub W200",
+   "brand": "Aqara",
+   "topic": "smart-home",
+   "offer": "smart-thermostat",
+   "query": "Aqara Thermostat Hub W200",
    "aliases": "",
    "status": "draft"
   },
@@ -85,13 +225,23 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "asus-rog-rtx-laptop",
+   "name": "ASUS ROG gaming laptop with NVIDIA RTX GPU",
+   "brand": "ASUS",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "ASUS ROG RTX gaming laptop",
+   "aliases": "ASUS ROG gaming laptop",
+   "status": "draft"
+  },
+  {
    "key": "beelink-eq14",
    "name": "Beelink EQ14",
    "brand": "Beelink",
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "Beelink EQ14",
-   "aliases": "",
+   "aliases": "Beelink EQ14 (Intel N150)",
    "status": "draft"
   },
   {
@@ -101,7 +251,7 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "Beelink SER8",
-   "aliases": "",
+   "aliases": "Beelink SER8 (Ryzen 7 8845HS)",
    "status": "draft"
   },
   {
@@ -115,12 +265,82 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "crucial-t705-4tb",
+   "name": "Crucial T705 4TB NVMe SSD",
+   "brand": "Crucial",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "Crucial T705 4TB NVMe",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "ddr5-128gb-kit",
    "name": "128GB DDR5 Kit",
    "brand": "128GB",
    "topic": "memory-storage",
    "offer": "memory-storage",
    "query": "128GB DDR5 kit",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "ddr5-32gb-kit",
+   "name": "32GB DDR5 RAM kit",
+   "brand": "DDR5",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "32GB DDR5 RAM",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "ddr5-64gb-kit",
+   "name": "64GB DDR5 RAM kit",
+   "brand": "DDR5",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "64GB DDR5 RAM",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "dresden-conbee-iii",
+   "name": "Dresden Elektronik ConBee III",
+   "brand": "Dresden Elektronik",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "ConBee III",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "eufy-homebase-3",
+   "name": "Eufy HomeBase 3 (S380)",
+   "brand": "Eufy",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Eufy HomeBase 3 S380",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "eve-thermostat",
+   "name": "Eve Thermostat",
+   "brand": "Eve",
+   "topic": "smart-home",
+   "offer": "smart-thermostat",
+   "query": "Eve Thermostat",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "framework-laptop-16",
+   "name": "Framework Laptop 16",
+   "brand": "Framework",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "Framework Laptop 16",
    "aliases": "",
    "status": "draft"
   },
@@ -141,6 +361,26 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "mini-pcs",
    "offer": "mini-pc",
    "query": "GMKtec G3 Plus",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "hailo-8-m2",
+   "name": "Hailo-8 M.2",
+   "brand": "Hailo",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Hailo-8 M.2",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "hailo-8l-m2",
+   "name": "Hailo-8L M.2",
+   "brand": "Hailo",
+   "topic": "mini-pcs",
+   "offer": "mini-pc",
+   "query": "Hailo-8L M.2",
    "aliases": "",
    "status": "draft"
   },
@@ -175,6 +415,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "lenovo-thinkpad-rtx-laptop",
+   "name": "Lenovo ThinkPad RTX workstation laptop",
+   "brand": "Lenovo",
+   "topic": "laptop",
+   "offer": "laptop",
+   "query": "Lenovo ThinkPad RTX workstation",
+   "aliases": "Lenovo ThinkPad workstation laptop",
+   "status": "draft"
+  },
+  {
    "key": "minisforum-um890-pro",
    "name": "Minisforum UM890 Pro",
    "brand": "Minisforum",
@@ -185,13 +435,83 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "monitor-1440p-27",
+   "name": "1440p 27-inch monitor",
+   "brand": "Monitor",
+   "topic": "neutral",
+   "offer": "monitor",
+   "query": "1440p 27 inch monitor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "monitor-34-ultrawide",
+   "name": "34-inch ultrawide monitor",
+   "brand": "Monitor",
+   "topic": "neutral",
+   "offer": "monitor",
+   "query": "34 inch ultrawide monitor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "monitor-40-5k2k",
+   "name": "40-inch 5K2K super-ultrawide monitor",
+   "brand": "Monitor",
+   "topic": "neutral",
+   "offer": "monitor",
+   "query": "40 inch 5K2K ultrawide monitor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "monitor-4k-27",
+   "name": "4K 27-inch monitor",
+   "brand": "Monitor",
+   "topic": "neutral",
+   "offer": "monitor",
+   "query": "4K 27 inch monitor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "monitor-4k-27-ips",
+   "name": "4K 27-inch IPS monitor",
+   "brand": "Monitor",
+   "topic": "neutral",
+   "offer": "monitor",
+   "query": "4K 27 inch IPS monitor",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "nuki-smart-lock",
+   "name": "Nuki Smart Lock",
+   "brand": "Nuki",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Nuki Smart Lock",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-3060-12gb",
+   "name": "NVIDIA RTX 3060 12GB (used)",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-budget",
+   "query": "RTX 3060 12GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "nvidia-rtx-3090",
    "name": "NVIDIA RTX 3090",
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
    "query": "RTX 3090 24GB",
-   "aliases": "",
+   "aliases": "NVIDIA RTX 3090 24GB (used), NVIDIA RTX 3090",
    "status": "draft"
   },
   {
@@ -205,6 +525,26 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "nvidia-rtx-4060-ti-16gb",
+   "name": "NVIDIA RTX 4060 Ti 16GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RTX 4060 Ti 16GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-4070-ti-super-16gb",
+   "name": "NVIDIA RTX 4070 Ti Super 16GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RTX 4070 Ti Super 16GB",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "nvidia-rtx-4090",
    "name": "NVIDIA RTX 4090",
    "brand": "NVIDIA",
@@ -212,6 +552,16 @@ export const DEVICE_DATA: DeviceData = {
    "offer": "gpu-24gb",
    "query": "RTX 4090 24GB",
    "aliases": "NVIDIA GeForce RTX 4090 24GB",
+   "status": "draft"
+  },
+  {
+   "key": "nvidia-rtx-5090-32gb",
+   "name": "NVIDIA RTX 5090 32GB",
+   "brand": "NVIDIA",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RTX 5090",
+   "aliases": "",
    "status": "draft"
   },
   {
@@ -245,6 +595,36 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "psu-1000w-platinum",
+   "name": "1000W 80+ Platinum power supply",
+   "brand": "PSU",
+   "topic": "neutral",
+   "offer": "gpu-24gb",
+   "query": "1000W Platinum power supply",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "qnap-ts-464",
+   "name": "QNAP TS-464 4-Bay NAS",
+   "brand": "QNAP",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "QNAP TS-464 NAS",
+   "aliases": "QNAP NAS",
+   "status": "draft"
+  },
+  {
+   "key": "raspberry-pi-5",
+   "name": "Raspberry Pi 5",
+   "brand": "Raspberry Pi",
+   "topic": "mini-pcs",
+   "offer": "sbc",
+   "query": "Raspberry Pi 5",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "recommended-workstation-build",
    "name": "Recommended Workstation Build",
    "brand": "Recommended build",
@@ -261,6 +641,66 @@ export const DEVICE_DATA: DeviceData = {
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "Reolink RLC-810A",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "samsung-990-pro-2tb",
+   "name": "Samsung 990 Pro 2TB NVMe SSD",
+   "brand": "Samsung",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "Samsung 990 Pro 2TB",
+   "aliases": "Samsung 990 Pro NVMe SSD",
+   "status": "draft"
+  },
+  {
+   "key": "samsung-990-pro-4tb",
+   "name": "Samsung 990 Pro 4TB NVMe SSD",
+   "brand": "Samsung",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "Samsung 990 Pro 4TB NVMe",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "schlage-sense-pro",
+   "name": "Schlage Sense Pro",
+   "brand": "Schlage",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Schlage Sense Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "sinope-zigbee-thermostat",
+   "name": "Sinopé Zigbee Thermostat",
+   "brand": "Sinopé",
+   "topic": "smart-home",
+   "offer": "smart-thermostat",
+   "query": "Sinope Zigbee thermostat",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "smlight-slzb-06",
+   "name": "SMLIGHT SLZB-06",
+   "brand": "SMLIGHT",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "SMLIGHT SLZB-06",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "sonoff-dongle-plus-mg24",
+   "name": "SONOFF Dongle Plus MG24",
+   "brand": "SONOFF",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "SONOFF Dongle Plus MG24",
    "aliases": "",
    "status": "draft"
   },
@@ -295,12 +735,112 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "switchbot-lock-pro",
+   "name": "SwitchBot Lock Pro",
+   "brand": "SwitchBot",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "SwitchBot Lock Pro",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "synology-4-bay-nas",
+   "name": "Synology 4-Bay NAS",
+   "brand": "Synology",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "Synology 4-bay NAS",
+   "aliases": "Synology NAS",
+   "status": "draft"
+  },
+  {
+   "key": "synology-ds225-plus",
+   "name": "Synology DS225+",
+   "brand": "Synology",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "Synology DS225+",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "synology-ds923-plus",
+   "name": "Synology DS923+ 4-Bay NAS",
+   "brand": "Synology",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "Synology DS923+ NAS",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "synology-ds925-plus",
+   "name": "Synology DS925+",
+   "brand": "Synology",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "Synology DS925+",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "tado-x",
+   "name": "tado° X",
+   "brand": "tado",
+   "topic": "smart-home",
+   "offer": "smart-thermostat",
+   "query": "tado X thermostat",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
    "key": "thirdreality-zigbee-plug",
    "name": "ThirdReality Zigbee plug",
    "brand": "ThirdReality",
    "topic": "smart-home",
    "offer": "smart-hub",
    "query": "ThirdReality Zigbee smart plug",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "ubiquiti-unvr",
+   "name": "Ubiquiti UNVR",
+   "brand": "Ubiquiti",
+   "topic": "smart-home",
+   "offer": "smart-hub",
+   "query": "Ubiquiti UNVR",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "ugreen-nasync",
+   "name": "UGREEN NASync",
+   "brand": "UGREEN",
+   "topic": "nas",
+   "offer": "nas",
+   "query": "UGREEN NASync",
+   "aliases": "",
+   "status": "draft"
+  },
+  {
+   "key": "wd-black-sn850x-2tb",
+   "name": "WD Black SN850X 2TB NVMe SSD",
+   "brand": "WD",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "WD Black SN850X 2TB",
+   "aliases": "WD Black SN850X NVMe SSD",
+   "status": "draft"
+  },
+  {
+   "key": "wd-black-sn850x-4tb",
+   "name": "WD Black SN850X 4TB NVMe SSD",
+   "brand": "WD",
+   "topic": "memory-storage",
+   "offer": "memory-storage",
+   "query": "WD Black SN850X 4TB NVMe",
    "aliases": "",
    "status": "draft"
   },
@@ -316,6 +856,66 @@ export const DEVICE_DATA: DeviceData = {
   }
  ],
  "shops": [
+  {
+   "device": "2gig-stz-1",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://2gig.com/product/2gig-stz-1-programmable-thermostat/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "amcrest-poe-camera",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://amcrest.com/ip-cameras/poe-cameras.html",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "apple-mac-mini-m5-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.apple.com/mac-mini/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "apple-mac-studio-m5-max",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.apple.com/mac-studio/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "apple-macbook-pro-16-m5-max",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.apple.com/macbook-pro/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-camera-hub-g5-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://us.aqara.com/products/camera-hub-g5-pro",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
   {
    "device": "aqara-fp2",
    "kind": "brand",
@@ -557,6 +1157,36 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "aqara-smart-lock-u200",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://us.aqara.com/products/smart-lock-u200",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-thermostat-hub-w200",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://us.aqara.com/products/thermostat-hub-w200",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "asus-rog-rtx-laptop",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.asus.com/us/laptops/for-gaming/rog/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
    "device": "beelink-eq14",
    "kind": "brand",
    "country": null,
@@ -574,6 +1204,36 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.bee-link.com/products/beelink-ser8-8845hs",
    "tag": null,
    "source": "product URL used in the article best-mini-pc-home-assistant-local-ai (smart-home), seen 2026-12-06",
+   "status": "draft"
+  },
+  {
+   "device": "dresden-conbee-iii",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://phoscon.de/en/conbee3",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "eufy-homebase-3",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.eufy.com/products/t80301d1",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "eve-thermostat",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.evehome.com/en/eve-thermostat",
+   "tag": null,
+   "source": "added by Hans in the sheet",
    "status": "draft"
   },
   {
@@ -667,6 +1327,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "hailo-8l-m2",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://hailo.ai/products/ai-accelerators/hailo-8l-m-2-ai-acceleration",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
    "device": "home-assistant-connect-zbt-2",
    "kind": "brand",
    "country": null,
@@ -697,6 +1367,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "lenovo-thinkpad-rtx-laptop",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.lenovo.com/us/en/d/laptops/thinkpad/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
    "device": "minisforum-um890-pro",
    "kind": "brand",
    "country": null,
@@ -704,6 +1384,26 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.minisforum.com/products/minisforum-um890-pro",
    "tag": null,
    "source": "same article",
+   "status": "draft"
+  },
+  {
+   "device": "nuki-smart-lock",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://nuki.io/en/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "raspberry-pi-5",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
    "status": "draft"
   },
   {
@@ -927,6 +1627,36 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "schlage-sense-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.schlage.com/en/home/smart-locks/sense-pro.html",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "sinope-zigbee-thermostat",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.sinopetech.com/en/products/zigbee-thermostat-electric-base",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "smlight-slzb-06",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://smlight.tech/product/slzb-06",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
    "device": "sonoff-snzb-04p",
    "kind": "brand",
    "country": null,
@@ -957,11 +1687,71 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "switchbot-lock-pro",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://us.switch-bot.com/products/switchbot-lock-pro",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "synology-ds225-plus",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.synology.com/en-us/products/DS225+",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "synology-ds925-plus",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.synology.com/en-us/products/DS925+",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "tado-x",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://shop.tado.com/en",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
    "device": "thirdreality-zigbee-plug",
    "kind": "brand",
    "country": null,
    "lang": null,
    "url": "https://thirdreality.com/product/smart-plug-gen2-with-energy-monitoring/",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "ubiquiti-unvr",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://store.ui.com/us/en/products/unvr",
+   "tag": null,
+   "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "ugreen-nasync",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://nas.ugreen.com/pages/ugreen-nasync-series",
    "tag": null,
    "source": "added by Hans in the sheet",
    "status": "draft"
