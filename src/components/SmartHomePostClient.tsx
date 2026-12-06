@@ -933,7 +933,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
                 )}
                 {item.affiliateLinks && item.affiliateLinks.length > 0 && (
                   <div className="flex flex-wrap gap-2.5">
-                    {dedupeDeviceLinks(item.affiliateLinks, heading).map((link, j) => (
+                    {dedupeDeviceLinks(item.affiliateLinks, heading, !!devicePlan).map((link, j) => (
                       <AffiliateLink
                         key={j}
                         url={link.url}
