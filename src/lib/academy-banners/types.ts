@@ -9,4 +9,6 @@ export interface AcademyBannerEntry {
   mid70?: true
   panel?: 'left' | 'right'
   variant: AcademyBannerVariant
+  /** 2 = added 2026-12-06 (200 more groups); absent = wave 1 (the first 50). Read the waves separately: they launch on different dates. */
+  wave?: 2
 }
