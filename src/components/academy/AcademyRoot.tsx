@@ -9,6 +9,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Rect, UiState } from '@/components/askhans/types'
 import { useLang } from '@/hooks/useLang'
 import { trackPromoOpen } from '@/lib/tracking/promo'
+import { trackAcademyBannerOpen } from '@/lib/academy-banners/tracking'
 import { ACADEMY_OPEN_EVENT, ACADEMY_UI_KEY, ACADEMY_USED_KEY } from '@/lib/academy/config'
 import type { TopicSuggestion } from '@/lib/academy/types'
 import { CHALLENGE_PARAM, BEAT_PARAM, CHALLENGE_STORAGE_KEY, readChallenge } from '@/lib/academy/challenge'
@@ -93,7 +94,10 @@ export function AcademyRoot() {
   useEffect(() => {
     const onOpen = (e: Event) => {
       const source = (e as CustomEvent<{ source?: string } | undefined>).detail?.source
-      if (source && !isOpen.current) trackPromoOpen(source)
+      if (source && !isOpen.current) {
+        trackPromoOpen(source)
+        trackAcademyBannerOpen(source)
+      }
       open()
     }
     window.addEventListener(ACADEMY_OPEN_EVENT, onOpen)

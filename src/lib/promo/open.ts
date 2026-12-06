@@ -32,3 +32,8 @@ export function openAskHansFromPromo(target: PromoOpenTarget, placement: PromoPl
 export function openAcademyFromPromo(placement: PromoPlacement, source?: string): void {
   window.dispatchEvent(new CustomEvent(ACADEMY_OPEN_EVENT, { detail: { source: source ?? promoOpenSource('academy', placement) } }))
 }
+
+/** Opens the Academy window in place from an Academy banner (docs/academy-banner-pilot.md). `source` = `academy_banner_<placement>`; AcademyRoot counts `academy_banner_open` only when the window was closed. */
+export function openAcademyFromBanner(source: string): void {
+  window.dispatchEvent(new CustomEvent(ACADEMY_OPEN_EVENT, { detail: { source } }))
+}
