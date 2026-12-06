@@ -56,7 +56,7 @@ function findArticleDirs() {
 function splitLangBlocks(content) {
   const lines = content.split('\n');
   const starts = [];
-  const langKeyRe = new RegExp(`^  (${LANGS.join('|')}):\\s*{\\s*$`);
+  const langKeyRe = new RegExp(`^  "?(${LANGS.join('|')})"?:\\s*{\\s*$`);
   for (let i = 0; i < lines.length; i++) {
     const m = lines[i].match(langKeyRe);
     if (m) starts.push({ lang: m[1], startLine: i });
