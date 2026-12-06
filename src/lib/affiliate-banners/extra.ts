@@ -46,8 +46,8 @@ export const AFF_EXTRA_BANNERS: Readonly<Record<string, PageExtras>> = {
     late: { offer: 'gpu-budget', query: 'RTX 4070 Super 12GB', anchor: 'RTX 4070 Super', ...gpus3 },
   },
   '/local-llms/best-amd-mini-pc-local-llm-2026': {
-    mid: { offer: 'mac', query: 'Mac Studio 64GB', anchor: 'Mac Studio', ...comp4 },
-    late: { offer: 'memory-storage', query: 'NVMe SSD 2TB', anchor: 'NVMe', ...mem3 },
+    mid: { offer: 'mac', query: 'Mac Studio 64GB', anchor: 'Apple Silicon', ...comp4 },
+    late: { offer: 'memory-storage', query: 'NVMe SSD 2TB', anchor: 'M.2', ...mem3 },
   },
   '/local-llms/best-gpus-for-local-llms': {
     mid: { offer: 'gpu-24gb', query: 'RTX 5090 32GB', anchor: 'RTX 5090', ...gpus4 },
