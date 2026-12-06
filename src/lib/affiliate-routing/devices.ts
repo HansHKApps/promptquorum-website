@@ -5,10 +5,10 @@
 //                  then the brand's own site, then the visitor country's shop for the device's category with the device name as search term.
 // The data lives in Heisenberg OS (migration 042, screen 13.8 Devices). Brand links: never add a path that was not seen in use or opened by a person.
 import { DEVICE_DATA } from './devices.generated'
-import { LANG_COUNTRY, resolveDestination } from './resolve'
+import { COUNTRY_LANG, LANG_COUNTRY, resolveDestination } from './resolve'
 import type { Resolved, RoutingLang } from './types'
 
-export interface Device { key: string; name: string; brand: string; topic: string; offer: string; query: string; /** other names a page uses for the same device */ aliases: string[] }
+export interface Device { key: string; name: string; brand: string; topic: string; offer: string; query: string; /** search words per language of the shop's country ("default | de: x" in Heisenberg OS) */ queries: Partial<Record<string, string>>; /** other names a page uses for the same device */ aliases: string[] }
 export interface DeviceShopRow {
   device: string
   /** 'brand' = the maker's own site; 'contract' = a shop where we have a contract (needs a tag; none yet) */
@@ -30,7 +30,14 @@ export interface DeviceData {
 }
 
 // The data is NOT kept here: it comes from Heisenberg OS (13.8, Devices) through devices.generated.ts (export_routing.py).
-export const DEVICES: readonly Device[] = DEVICE_DATA.devices.map(({ key, name, brand, topic, offer, query, aliases }) => ({ key, name, brand, topic, offer, query, aliases: aliases.split(',').map((a) => a.trim()).filter(Boolean) }))
+/** "34 inch ultrawide monitor | de: 34 Zoll Ultrawide Monitor" -> default + per-language words */
+const splitQuery = (raw: string): { query: string; queries: Partial<Record<string, string>> } => {
+  const [first, ...rest] = raw.split('|')
+  const queries: Partial<Record<string, string>> = {}
+  for (const part of rest) { const m = /^\s*([a-z]{2})\s*:\s*(.+?)\s*$/.exec(part); if (m) queries[m[1]] = m[2] }
+  return { query: first.trim(), queries }
+}
+export const DEVICES: readonly Device[] = DEVICE_DATA.devices.map(({ key, name, brand, topic, offer, query, aliases }) => ({ key, name, brand, topic, offer, ...splitQuery(query), aliases: aliases.split(',').map((a) => a.trim()).filter(Boolean) }))
 export const DEVICE_SHOPS: readonly DeviceShopRow[] = DEVICE_DATA.shops.map(({ device, kind, country, lang, url, tag, source }) => ({ device, kind, country, lang, url, tag, source }))
 
 export const deviceByKey = (key: string): Device | undefined => DEVICES.find((d) => d.key === key)
@@ -50,6 +57,8 @@ export function resolveDevice(deviceKey: string, countryCode: string | null, pag
   if (contract) return { destination: contract.url, step: 'contract', hasTag: true, device, resolved: null }
   const brand = pick('brand')
   if (brand) return { destination: brand.url, step: 'brand', hasTag: false, device, resolved: null }
-  const res = resolveDestination(device.offer, countryCode, pageLang, undefined, device.query)
+  // the shop's country decides the language of the search words (a German shop gets German words)
+  const shopLang = COUNTRY_LANG[country]
+  const res = resolveDestination(device.offer, countryCode, pageLang, undefined, (shopLang && device.queries[shopLang]) || device.query)
   return { destination: res.destination, step: 'country-shop', hasTag: res.hasTag, device, resolved: res }
 }
