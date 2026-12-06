@@ -17,7 +17,7 @@
 // rel + disclosure follow from it. Today no link on the site carries a code, so
 // the live output is unchanged.
 
-import { localeAndCluster } from '@/lib/tracking/umami-events'
+import { localeAndCluster, testClickProps } from '@/lib/tracking/umami-events'
 import signals from '@/lib/tracking/monetised-link-signals.json'
 
 export interface AffiliateClickParams {
@@ -28,6 +28,8 @@ export interface AffiliateClickParams {
   lang: string
   /** data-placement of the clicked link (top-box, table, inline, footer); defaults to "inline". */
   placement?: string
+  /** 'picture' = small InVideo picture button, 'text' = text link or purple button. Absent in events from before 2026-12-06. */
+  format?: 'picture' | 'text'
 }
 
 // Bare hostnames (no leading "www.") of known retailers / vendors. Used by
@@ -189,6 +191,12 @@ export function trackAffiliateClick(p: AffiliateClickParams): void {
     route_step: 'fixed', // in-text link, not routed by country
     program: isMonetisedUrl(p.url) ? affiliateDestinationDomain(p.url) : 'none',
     ...localeAndCluster(typeof window !== 'undefined' ? window.location.pathname : '/'),
+    // Added 2026-12-06 (additive; every key above is unchanged). Umami's event-data cannot join two properties, so the tile
+    // reads per page x format and per page x tag from these two composite values ("<path>|picture", "<path>|tag"): ONE event, no second event.
+    button_format: p.format ?? 'text',
+    page_format: `${typeof window !== 'undefined' ? window.location.pathname : ''}|${p.format ?? 'text'}`,
+    page_tag: `${typeof window !== 'undefined' ? window.location.pathname : ''}|${isMonetisedUrl(p.url) ? 'tag' : 'notag'}`,
+    ...testClickProps(),
   }
 
   try {

@@ -3,6 +3,7 @@
 // tag no longer go to a plain shop: they resolve to an internal PromptQuorum page (see pictureHrefFor).
 // Reports count affiliate clicks with has_tag = true only; internal and untagged clicks are reported separately.
 import { isMonetisedUrl, affiliateDestinationDomain } from '@/lib/tracking/affiliate'
+import { testClickProps } from '@/lib/tracking/umami-events'
 import { comboOf } from '@/lib/affiliate-routing/client'
 import { LOCALE_MARKET } from '@/lib/affiliate-banners/markets'
 
@@ -38,7 +39,7 @@ export function trackAskHansLink(e: AskHansLinkEvent): void {
     // Routed clicks (picture via /go): the routing facts replace the plain link facts, so each click is still ONE event.
     ...(e.route ?? {}),
   }
-  const props = { ...base, combo: comboOf(base) }
+  const props = { ...base, combo: comboOf(base), ...testClickProps() }
   try {
     window.umami?.track('askhans_link_click', props)
   } catch {

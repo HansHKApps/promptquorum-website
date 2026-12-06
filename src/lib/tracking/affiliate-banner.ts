@@ -4,6 +4,7 @@ import { bannerRoutingOn } from '@/lib/affiliate-routing/config'
 import { comboOf } from '@/lib/affiliate-routing/client'
 import { affiliateDestinationDomain, isMonetisedUrl } from '@/lib/tracking/affiliate'
 import { clusterFromPath, deviceKind, localeFromPath } from '@/lib/tracking/promo'
+import { testClickProps } from '@/lib/tracking/umami-events'
 import type { BannerCell, BannerCategory, BannerFormat, BannerPlacement, MerchantCount, Market } from '@/lib/affiliate-banners/types'
 
 export type AffBannerEvent = 'aff_banner_view' | 'aff_banner_click'
@@ -61,6 +62,7 @@ export function affBannerProps(ctx: AffBannerContext): Record<string, string | n
 export function trackAffBanner(event: AffBannerEvent, ctx: AffBannerContext, click?: AffBannerClick): void {
   try {
     const props = affBannerProps(ctx)
+    Object.assign(props, testClickProps()) // is_test only for Hans's own browser (?pqtest=1); absent for everyone else
     if (click) {
       Object.assign(props, {
         vendor: click.vendor,

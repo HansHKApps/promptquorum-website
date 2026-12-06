@@ -30,6 +30,26 @@ export function localeAndCluster(pathname: string): { locale: string; cluster: s
   return { locale: isLocale ? first : 'en', cluster: cluster || 'home' }
 }
 
+/**
+ * Test-click flag (Hans's own clicks, order 2026-12-06). Open any page once with ?pqtest=1 (stored in localStorage for this
+ * browser) and every affiliate_click / aff_banner_click / askhans_link_click carries is_test = true, so the tile can separate or
+ * exclude them. ?pqtest=0 clears it. Untouched visitors never carry the property (it is absent, not false).
+ * Umami here is cookieless and NOT consent-gated (layout.tsx, privacy policy: legitimate interest): counts cover every visitor whose
+ * browser does not block the script, not only visitors who accepted cookies.
+ */
+export const TEST_CLICK_KEY = 'pq_test_click'
+export function testClickProps(): { is_test?: true } {
+  if (typeof window === 'undefined') return {}
+  try {
+    const q = new URLSearchParams(window.location.search).get('pqtest')
+    if (q === '1') window.localStorage.setItem(TEST_CLICK_KEY, '1')
+    else if (q === '0') window.localStorage.removeItem(TEST_CLICK_KEY)
+    return window.localStorage.getItem(TEST_CLICK_KEY) === '1' ? { is_test: true } : {}
+  } catch {
+    return {}
+  }
+}
+
 function send(name: string, data: Record<string, unknown>): void {
   try {
     window.umami?.track(name, data)

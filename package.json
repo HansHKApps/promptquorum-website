@@ -58,6 +58,7 @@
     "test:app-activity": "node scripts/test-app-activity.mjs",
     "test:askhans-experiment": "npx -y tsx@4.21.0 scripts/test-askhans-experiment.tsx",
     "test:tracking-events": "npx -y tsx@4.21.0 scripts/test-tracking-events.tsx",
+    "test:click-tracking": "npx -y tsx@4.21.0 scripts/test-click-tracking.tsx",
     "test:academy": "npx -y tsx@4.21.0 scripts/test-academy.tsx",
     "validate:academy-words": "node scripts/validate-academy-words.mjs",
     "academy:demand": "node --env-file-if-exists=.env.local scripts/academy-demand.mjs",
