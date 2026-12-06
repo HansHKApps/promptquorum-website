@@ -3,7 +3,7 @@
 /**
  * One on-screen slot for interruptive prompts.
  *
- * The site has two independent fixed-position prompts — the Google preferred-sources
+ * The site has two independent fixed-position prompts — the Google favorites
  * card (bottom-left, 30s) and the OneSignal push opt-in banner (bottom-centre, 5min
  * cumulative). They were written separately and neither knew about the other, so a
  * reader could be asked for two unrelated things at once. Whoever claims the slot

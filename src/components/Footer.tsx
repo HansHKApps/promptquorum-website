@@ -46,7 +46,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: 'Impressum',
     partners: 'Partners & Advertising',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Set as preferred source in Google',
+    preferredSource: 'Add to favorites in Google',
   },
   de: {
     copyright: '© 2026 PromptQuorum. Alle Rechte vorbehalten.',
@@ -56,7 +56,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: 'Impressum',
     partners: 'Partner & Werbung',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Als bevorzugte Quelle in Google festlegen',
+    preferredSource: 'In Google zu Favoriten hinzufügen',
   },
   fr: {
     copyright: '© 2026 PromptQuorum. Tous droits réservés.',
@@ -66,7 +66,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: 'Mentions légales',
     partners: 'Partenaires et publicité',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Définir comme source préférée dans Google',
+    preferredSource: 'Ajouter aux favoris dans Google',
   },
   ja: {
     copyright: '© 2026 PromptQuorum. すべての権利を保有しています。',
@@ -76,7 +76,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: '法務',
     partners: 'パートナー・広告',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Google で優先ソースに設定',
+    preferredSource: 'Google でお気に入りに追加',
   },
   zh: {
     copyright: '© 2026 PromptQuorum. 版权所有。',
@@ -86,7 +86,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: '法律声明',
     partners: '合作与广告',
     contact: 'hello@promptquorum.com',
-    preferredSource: '在 Google 中设为优先来源',
+    preferredSource: '在 Google 中添加到收藏',
   },
   es: {
     copyright: '© 2026 PromptQuorum. Todos los derechos reservados.',
@@ -96,7 +96,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: 'Aviso legal',
     partners: 'Socios y publicidad',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Establecer como fuente preferida en Google',
+    preferredSource: 'Añadir a favoritos en Google',
   },
   pt: {
     copyright: '© 2026 PromptQuorum. Todos os direitos reservados.',
@@ -106,7 +106,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: 'Aviso Legal',
     partners: 'Parceiros e publicidade',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Definir como fonte preferida no Google',
+    preferredSource: 'Adicionar aos favoritos no Google',
   },
   ar: {
     copyright: '© 2026 PromptQuorum. جميع الحقوق محفوظة.',
@@ -116,7 +116,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: 'الإشعار القانوني',
     partners: 'الشركاء والإعلان',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'تعيين كمصدر مفضل في Google',
+    preferredSource: 'إضافة إلى المفضّلة في Google',
   },
   ko: {
     copyright: '© 2026 PromptQuorum. 모든 권리 보유.',
@@ -126,7 +126,7 @@ const FOOTER_COPY: Record<Language, Record<string, string>> = {
     impressum: '법적 고지',
     partners: '파트너 및 광고',
     contact: 'hello@promptquorum.com',
-    preferredSource: 'Google에서 선호 소스로 설정',
+    preferredSource: 'Google에서 즐겨찾기에 추가',
   },
 }
 

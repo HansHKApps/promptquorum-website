@@ -5,7 +5,7 @@ import { hasConsent } from '@/lib/consent'
 
 /**
  * Active time on the page before the popup may appear. 60 s, not 30: the site's
- * Google-preferred-sources card fires at 30 s wall-clock and holds the shared prompt
+ * Google-favorites card fires at 30 s wall-clock and holds the shared prompt
  * slot, so this keeps the popup out of its way for a reader who dismisses that card.
  */
 export const POPUP_DELAY_MS = 60_000

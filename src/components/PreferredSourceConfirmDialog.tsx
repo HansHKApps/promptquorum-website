@@ -39,7 +39,7 @@ export function PreferredSourceConfirmDialog({
 
   const confirm = () => {
     trackPrefSource('confirmed', { surface, lang, source_page: sourcePage })
-    window.open(PREFERRED_SOURCE_URL, 'GooglePreferredSources', 'width=600,height=700,resizable=yes,scrollbars=yes')
+    window.open(PREFERRED_SOURCE_URL, 'GoogleFavorites', 'width=600,height=700,resizable=yes,scrollbars=yes')
     onClose()
   }
 

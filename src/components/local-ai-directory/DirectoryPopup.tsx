@@ -8,7 +8,7 @@
 // click on its CTA. Nothing runs, is read, or is written until the visitor has
 // granted analytics consent (the dismissal key and the events are tracking-
 // adjacent state under TDDDG §25), and it shares the site's single prompt slot
-// so it never stacks with the push / Google-preferred-source prompts.
+// so it never stacks with the push / Google-favorites prompts.
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { claimPromptSlot, releasePromptSlot } from '@/lib/promptSlot'
