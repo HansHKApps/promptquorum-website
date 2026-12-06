@@ -10,6 +10,17 @@ export const DEVICE_BUTTON_PAGES: readonly string[] = [
   '/smart-home/best-mini-pc-home-assistant-local-ai',
   '/smart-home/best-smart-home-devices-2026',
   '/power-local-llm/best-workstation-build-local-ai-2026',
+  // batch 2 (random pick of 10, 2026-12-06)
+  '/power-local-llm/best-laptop-for-local-llm',
+  '/power-local-llm/best-mac-for-local-ai-2026',
+  '/power-local-llm/best-monitors-ai-development-2026',
+  '/power-local-llm/best-nas-storage-local-ai-models-2026',
+  '/power-local-llm/local-ai-workstation-build-guide',
+  '/smart-home/best-hardware-for-local-smart-home',
+  '/smart-home/best-local-security-cameras-2027',
+  '/smart-home/best-smart-locks-local-control-2027',
+  '/smart-home/best-smart-thermostats-local-ai-2027',
+  '/smart-home/best-zigbee-thread-dongles-2027',
 ]
 export const isDeviceButtonPage = (pathname: string): boolean => DEVICE_BUTTON_PAGES.includes(pathname.replace(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/)/, ''))
 

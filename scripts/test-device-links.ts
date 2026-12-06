@@ -21,32 +21,42 @@ check('a device without a topic always uses the neutral picture', fitDeviceName(
 const maxLine = Math.floor(TOPIC_ZONE_CQW / (MIN_TOPIC_SIZE_CQW * CHAR_EM))
 console.log(`  limit: topic picture takes up to 2 lines of ${maxLine} characters (a name that cannot break into two lines of <= ${maxLine} goes to the neutral picture)`)
 
-// 2. one card per device per page, in every language
-const pages: [string, Record<string, any>][] = [['mini-pc', miniPc], ['smart-home-devices', homeDevices], ['workstation', workstation]]
-for (const [label, art] of pages) {
-  for (const lang of ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']) {
-    const a = art[lang]; if (!a) { check(`${label} ${lang}: block exists`, false); continue }
-    const plan = planDeviceCards(a)
-    // count cards the renderer would show per device
-    const cards: Record<string, number> = {}
-    const add = (k: string | undefined) => { if (k) cards[k] = (cards[k] ?? 0) + 1 }
-    for (const sec of Object.values<any>(a.sections)) {
-      for (const it of sec.rankedItems ?? []) { const heading = it.title ?? it.name ?? ''; dedupeDeviceLinks(it.affiliateLinks ?? [], heading).forEach((l: any) => add(deviceOfLink(l, heading)?.key)) }
-      const key = [...plan.keys.entries()].find(([s]) => s === sec)?.[1] ?? ''
-      visibleLinks(sec.affiliateLinks ?? [], plan, key).forEach((l: any) => add(deviceOfLink(l)?.key))
+// 2. one card per device per page, in every language (all pages in DEVICE_BUTTON_PAGES)
+async function pagesCheck() {
+  for (const path of DEVICE_BUTTON_PAGES) {
+    const [, cluster, slug] = path.split('/')
+    const art: Record<string, any> = (await import(`../src/lib/${cluster}/articles/${slug}`)).article
+    const label = slug
+    let enDevs = 0
+    for (const lang of ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']) {
+      const a = art[lang]; if (!a) { check(`${label} ${lang}: block exists`, false); continue }
+      const plan = planDeviceCards(a)
+      const cards: Record<string, number> = {}
+      const add = (k: string | undefined) => { if (k) cards[k] = (cards[k] ?? 0) + 1 }
+      for (const sec of Object.values<any>(a.sections)) {
+        for (const it of sec.rankedItems ?? []) { const heading = it.title ?? it.name ?? ''; dedupeDeviceLinks(it.affiliateLinks ?? [], heading, true).forEach((l: any) => add(deviceOfLink(l, heading)?.key)) }
+        const key = [...plan.keys.entries()].find(([s]) => s === sec)?.[1] ?? ''
+        visibleLinks(sec.affiliateLinks ?? [], plan, key).forEach((l: any) => add(deviceOfLink(l)?.key))
+      }
+      visibleLinks(a.affiliateLinks ?? [], plan, '').forEach((l: any) => add(deviceOfLink(l)?.key))
+      for (const devs of Object.values(plan.slots)) devs.forEach((d) => add(d.key))
+      const bad = Object.entries(cards).filter(([, n]) => n !== 1)
+      const devs = Object.keys(cards).length
+      if (lang === 'en') enDevs = devs
+      check(`${label} ${lang}: ${devs} devices, each exactly one card`, bad.length === 0 && devs > 0, JSON.stringify(bad))
+      if (lang !== 'en' && devs !== enDevs) console.log(`  note: ${label} ${lang} has ${devs} cards, en has ${enDevs}`)
     }
-    visibleLinks(a.affiliateLinks ?? [], plan, '').forEach((l: any) => add(deviceOfLink(l)?.key))
-    for (const devs of Object.values(plan.slots)) devs.forEach((d) => add(d.key))
-    const bad = Object.entries(cards).filter(([, n]) => n !== 1)
-    const devs = Object.keys(cards).length
-    check(`${label} ${lang}: ${devs} devices, each exactly one card${bad.length ? '' : ''}`, bad.length === 0 && devs > 0, JSON.stringify(bad))
   }
 }
+async function main() {
+  await pagesCheck()
 // 3. where the cards of the first page go (en)
 const plan = planDeviceCards(miniPc.en as any)
 console.log('  mini-pc home:', JSON.stringify(plan.home))
 console.log('  smart-home-devices home:', JSON.stringify(planDeviceCards(homeDevices.en as any).home))
 console.log('  workstation home:', JSON.stringify(planDeviceCards(workstation.en as any).home))
-check('3 device pages listed', DEVICE_BUTTON_PAGES.length === 3)
+check('13 device pages listed', DEVICE_BUTTON_PAGES.length === 13)
 console.log(`${total - failed}/${total} passed`)
 process.exit(failed ? 1 : 0)
+}
+main()
