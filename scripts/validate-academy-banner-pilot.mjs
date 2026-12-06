@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Checks the Academy banner pilot (src/lib/academy-banners): 50 groups (20 with mid40+mid70, 20 with a panel: 10 left / 10 right), variants balanced (max-min <= 1),
+// Checks the Academy banner pilot (src/lib/academy-banners): wave 1 = 50 groups (20 with mid40+mid70, 20 with a panel: 10 left / 10 right), wave 2 = 200 groups (80 mid, 40 left + 40 right panels; app reviews allowed), variants balanced (max-min <= 1),
 // every page exists in its cluster's slug map, no page is in another pilot or an exclusion list, controls are distinct and unbannered, and the copy has all 9 locales
 // for every variant and field with no banned word. Run: npm run test:academy-banner-pilot
 import path from 'node:path'
@@ -27,11 +27,20 @@ const fail = (m) => errors.push(m)
 const LOCALES = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 
 const entries = Object.entries(G)
-if (entries.length !== 50) fail(`expected 50 groups, got ${entries.length}`)
-const mids = entries.filter(([, e]) => e.mid40 && e.mid70).length
-if (mids !== 20 || entries.filter(([, e]) => e.mid40 || e.mid70).length !== 20) fail(`expected 20 groups with mid40+mid70, got ${mids}`)
-const L = entries.filter(([, e]) => e.panel === 'left').length, Rr = entries.filter(([, e]) => e.panel === 'right').length
-if (L !== 10 || Rr !== 10) fail(`expected 10 left + 10 right panels, got ${L} + ${Rr}`)
+const w1 = entries.filter(([, e]) => !e.wave), w2 = entries.filter(([, e]) => e.wave === 2)
+if (w1.length !== 50) fail(`wave 1: expected 50 groups, got ${w1.length}`)
+if (w2.length !== 200) fail(`wave 2: expected 200 groups, got ${w2.length}`)
+if (entries.length !== w1.length + w2.length) fail('unknown wave value')
+const tiers = (list, mid, left, right, name) => {
+  const m = list.filter(([, e]) => e.mid40 && e.mid70).length
+  if (m !== mid || list.filter(([, e]) => e.mid40 || e.mid70).length !== mid) fail(`${name}: expected ${mid} groups with mid40+mid70, got ${m}`)
+  const L = list.filter(([, e]) => e.panel === 'left').length, R = list.filter(([, e]) => e.panel === 'right').length
+  if (L !== left || R !== right) fail(`${name}: expected ${left} left + ${right} right panels, got ${L} + ${R}`)
+  return [m, L, R]
+}
+const [mids1, L1, R1] = tiers(w1, 20, 10, 10, 'wave 1')
+const [mids2, L2, R2] = tiers(w2, 80, 40, 40, 'wave 2')
+const mids = mids1 + mids2, L = L1 + L2, Rr = R1 + R2
 for (const [k, e] of entries) if (e.top !== true) fail(`${k}: top banner missing`)
 const vc = { A: 0, B: 0, C: 0, D: 0 }
 for (const [k, e] of entries) { if (!(e.variant in vc)) fail(`${k}: bad variant ${e.variant}`); else vc[e.variant]++ }
@@ -45,7 +54,7 @@ const exists = (p) => { const [, c, s] = p.split('/'); return !!maps[c]?.[s] }
 for (const k of Object.keys(G)) {
   if (!exists(k)) fail(`${k}: not in its cluster slug map`)
   if (excluded.has(k)) fail(`${k}: is in the promo pilot, an affiliate banner list, the ad test or an exclusion list`)
-  if (/-review$|-hands-on-test$/.test(k)) fail(`${k}: app page (review / hands-on test) must not be in the pool`)
+  if (!G[k].wave && /-review$|-hands-on-test$/.test(k)) fail(`${k}: app page (review / hands-on test) is only allowed in wave 2`)
 }
 const seen = new Set()
 for (const [c, t] of Object.entries(C)) {
@@ -85,4 +94,4 @@ for (const l of LOCALES) for (const f of ['own', 'open']) if (!ACADEMY_BANNER_UI
 if (ACADEMY_BANNER_MARKER !== 'PROMPTQUORUM ACADEMY') fail('marker must be PROMPTQUORUM ACADEMY')
 
 if (errors.length) { console.error(`FAIL (${errors.length})\n- ` + errors.join('\n- ')); process.exit(1) }
-console.log(`OK: ${entries.length} groups (${mids} with mid banners, ${L}+${Rr} panels), variants ${JSON.stringify(vc)}, ${Object.keys(C).length} controls, copy complete in 9 locales.`)
+console.log(`OK: ${entries.length} groups (${w1.length} + ${w2.length}; ${mids} with mid banners, ${L}+${Rr} panels), variants ${JSON.stringify(vc)}, ${Object.keys(C).length} controls, copy complete in 9 locales.`)
