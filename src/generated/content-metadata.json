@@ -1998,7 +1998,7 @@
       ]
     },
     "best-amd-gpus-local-llm": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-05",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2061,7 +2061,7 @@
       "images": []
     },
     "best-amd-mini-pc-local-llm-2026": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-05",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
@@ -2076,24 +2076,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-amd-mini-pc-local-llm-2026-comparison-hero-en.webp",
-          "title": "Price, RAM, NPU power, and performance across all four mini PC models. Minisforum offers the best balance and the lowest listed price, Beelink maximum memory at a lower price than GMKtec's 128GB model."
-        },
-        {
-          "url": "/images/best-amd-mini-pc-local-llm-2026-benchmarks-hero-en.webp",
-          "title": "Tokens/sec across 8B, 32B, and 70B models. All four machines share the Ryzen AI Max+ 395 silicon, so the estimates are the same; these are estimates, not measurements, and the GMKtec EVO-X2 has no independent speed test."
-        },
-        {
-          "url": "/images/best-amd-mini-pc-decision-tree-en.svg",
-          "title": "Decision tree: Match your priorities to the right mini PC. Budget-first buyers start with Minisforum. Power users and researchers prefer Beelink. Minisforum best overall."
-        },
-        {
-          "url": "/images/best-amd-mini-pc-amd-vs-apple-en.svg",
-          "title": "Side-by-side comparison: AMD Ryzen AI Max+ mini PCs ($1,599–1,899) deliver comparable unified memory to the Mac Studio M5 Max (from $2,499, Aug 2026 refresh) at 25–35% lower cost."
-        }
-      ]
+      "images": []
     },
     "best-laptops-local-llm": {
       "dateModified": "2026-11-06",

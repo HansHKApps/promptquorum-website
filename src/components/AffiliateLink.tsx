@@ -169,7 +169,7 @@ export function AffiliateLink({
   if (variant === 'button' && pictureOn) {
     // Small InVideo picture button (320x50): picture only, no label / price / tagline. Whole picture is the link.
     // Sits next to its siblings at the same level when the row is wide enough (parent is a flex-wrap row) and wraps when not.
-    const pb = pictureButtonFor(resolvedName)
+    const pb = pictureButtonFor(resolvedName, resolvedUrl)
     if (pb) {
       return (
         <span className="inline-flex max-w-full">
