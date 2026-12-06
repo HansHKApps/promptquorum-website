@@ -229,7 +229,7 @@ function PushPromptBannerInner() {
         return
       }
 
-      // The Google preferred-sources card may already own the screen. Keep the
+      // The Google favorites card may already own the screen. Keep the
       // heartbeat running and try again next tick rather than stacking on it.
       if (!claimPromptSlot(SLOT_ID)) return
 
