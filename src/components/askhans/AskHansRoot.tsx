@@ -27,6 +27,7 @@ import { bumpOverviewUse, bumpRatingUse, clearConsent, clearSavedConversations, 
 import type { AskErrorCode, ChatMsg, ConsentRecord, Conversation, Rect, UiState } from './types'
 import { logEvent, streamAnswer } from './useAskStream'
 import { trackPromoOpen } from '@/lib/tracking/promo'
+import { trackAskHansBannerOpen } from '@/lib/ask-hans-banners/tracking'
 import { CTA_EXPERIMENT_ENABLED, type CtaPlacement } from '@/lib/askhans/experiment/config'
 import { onceCta, trackCta } from '@/lib/askhans/experiment/track'
 import { useIsDesktop } from './useIsDesktop'
@@ -175,7 +176,10 @@ export function AskHansRoot() {
       if (consentRef.current?.value === 'yes') logEvent(openSource.current ? { type: 'open', source: openSource.current } : { type: 'open' })
       // Promo opens are also counted in Umami (cookieless, anonymous, listed under "Necessary", same as <target>_promo_click),
       // so first-time visitors who open the tool before answering the consent step are not lost from the pilot numbers.
-      if (openSource.current) trackPromoOpen(openSource.current)
+      if (openSource.current) {
+        trackPromoOpen(openSource.current)
+        trackAskHansBannerOpen(openSource.current)
+      }
       openSource.current = null
     }
     if (wasOpen.current === true && !ui.open) flushSession()

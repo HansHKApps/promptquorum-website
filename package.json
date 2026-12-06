@@ -13,6 +13,8 @@
     "test:promo-report": "node scripts/test-promo-report.mjs",
     "test:academy-banner-pilot": "node scripts/validate-academy-banner-pilot.mjs",
     "test:academy-banner-report": "node scripts/test-academy-banner-report.mjs",
+    "test:ask-hans-banner-pilot": "node scripts/validate-ask-hans-banner-pilot.mjs",
+    "test:ask-hans-banner-report": "node scripts/test-ask-hans-banner-report.mjs",
     "promo:report": "node scripts/promo-pilot-report.mjs",
     "adtest:report": "node scripts/ad-test-report.mjs",
     "test:ad-display": "npx -y tsx@4.21.0 scripts/test-ad-display.mjs",
