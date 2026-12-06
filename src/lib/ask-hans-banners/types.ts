@@ -9,4 +9,6 @@ export interface AskHansBannerEntry {
   mid70?: true
   panel?: 'left' | 'right'
   variant: AskHansBannerVariant
+  /** 2 = added 2026-12-06 (43 more groups); absent = wave 1 (the first 50). Read the waves separately. */
+  wave?: 2
 }

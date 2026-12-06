@@ -11,7 +11,7 @@ Our own advertising for Ask Hans on 50 article page groups (English path + 8 loc
 | `NEXT_PUBLIC_ASK_HANS_BANNER_PILOT=true` | Build-time. Unset = nothing renders. Also needs `NEXT_PUBLIC_ASK_HANS_ENABLED=true` (already on in production). |
 
 ## Pages and tiers (`pilot.ts`)
-- 50 groups: top strip on all; mid40 + mid70 on the 20 longest; a side panel on 20 pages (10 left / 10 right; prompt-engineering pages get none because that template has no positioned wrapper).
+- Wave 1 (2026-12-06): 50 groups: top strip on all; mid40 + mid70 on the 20 longest; a side panel on 20 pages (10 left / 10 right; prompt-engineering pages get none because that template has no positioned wrapper).
 - Pool: every published article of local-llms, power-local-llm, prompt-bites and prompt-engineering with NO banner of any kind (not in the promo pilot, an affiliate list, the ad test or an Academy wave). That is 98 pages.
 - **Traffic warning:** the best 50 of them have 2,261 GSC EN impressions in 28 days in total (2026-11-09 to 2026-12-06); 32 have none. Academy wave 1 had 160,925. Most cells will read "not enough data". Alternatives offered on 2026-12-06: move 50 Academy wave 2 pages to Ask Hans, or share pages with Academy. The owner chose the leftover pages.
 - Controls: 35 matched controls (same cluster, same review/non-review kind, nearest impressions).
@@ -22,3 +22,7 @@ Our own advertising for Ask Hans on 50 article page groups (English path + 8 loc
 
 ## Reading the results
 `node scripts/ask-hans-banner-report.mjs --input counts.json [--end YYYY-MM-DD] [--out report.md]` (same format and winner rule as the Academy report; only `--input` is wired). Cells under 1,000 views and 20 clicks are "not enough data" and never ranked. Run length: 4 weeks from the deploy date.
+
+## Wave 2 (2026-12-06)
+
+Owner asked for "250 more pages, random selection, all 9 languages". Only 43 pages are left with no banner of any kind and no control role (914 slugs: 202 promo, 142 affiliate, 250 Academy, 251 controls, 50 Ask Hans wave 1), so 250 was not possible without removing controls or stacking banners. Owner chose: use the 43, random. Seeded random pick (seed 20261206), all 43 top strip; 17 random non-prompt-engineering pages also get mid40 + mid70 and a side panel (9 left / 8 right); variants continue C,D,A,B (totals A24 B23 C23 D23). Entries carry `wave: 2`. No controls for wave 2 (pool empty). Read the waves separately; wave 2 is a random sample of low-traffic leftovers.

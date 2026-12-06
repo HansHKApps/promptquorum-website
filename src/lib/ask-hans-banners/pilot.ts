@@ -8,6 +8,9 @@
 // Counts: 50 groups (10 prompt-engineering, 13 app reviews); 20 with mid40 + mid70 (longest by EN text length, a proxy); 20 with a side panel (10 left / 10 right, longest NON-prompt-engineering pages: the PE template has no positioned wrapper);
 // variants A/B/C/D = 13/13/12/12 (round-robin by impressions rank, ties by length).
 // Controls: 35 matched controls (same cluster, same review/non-review kind, nearest impressions, no banner); the rest of the pool is too small for one per group.
+// WAVE 2 (2026-12-06, owner: "expand to 250 more pages, random selection, all 9 languages"): only 43 pages are left with no banner of any kind and no control role (914 slugs: 202 promo, 142 affiliate, 250 Academy, 251 controls, 50 Ask Hans wave 1).
+// Owner chose "use the 43 now, random" (alternatives offered: also use the control pages, stack on Academy pages, move Academy pages). Seeded random pick (seed 20261206); all 43 top; 17 random non-prompt-engineering pages also mid40+mid70 and a side panel (9 left / 8 right); variants continue round-robin C,D,A,B (totals A24 B23 C23 D23).
+// No controls for wave 2: the pool is empty. Wave 2 entries carry wave: 2. Wave 2 is a random sample of the leftovers: read the waves separately.
 // Switch: runs only when NEXT_PUBLIC_ASK_HANS_BANNER_PILOT === "true" and Ask Hans is on (see config.ts).
 import type { AskHansBannerEntry } from './types'
 
@@ -62,6 +65,50 @@ export const ASK_HANS_BANNER_GROUPS: Readonly<Record<string, AskHansBannerEntry>
   '/prompt-bites/local-ai-trend-2027-local-agentic-ai': { top: true, variant: 'D' },
   '/power-local-llm/compactifai-app-review': { top: true, variant: 'A' },
   '/prompt-engineering/prompts-to-repeatable-workflows': { top: true, variant: 'B' },
+  // wave 2 (2026-12-06): 43 more groups, see the header
+  '/power-local-llm/second-me-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C', wave: 2 },
+  '/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo': { top: true, variant: 'D', wave: 2 },
+  '/prompt-engineering/which-prompt-framework-should-you-use': { top: true, variant: 'A', wave: 2 },
+  '/prompt-engineering/prompt-engineering-for-content-teams': { top: true, variant: 'B', wave: 2 },
+  '/power-local-llm/bodega-one-code-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C', wave: 2 },
+  '/prompt-bites/local-ai-trend-2027-cloud-subsidy-collapse': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'D', wave: 2 },
+  '/power-local-llm/h2ogpt-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'A', wave: 2 },
+  '/prompt-engineering/prompt-framework-selection-for-teams': { top: true, variant: 'B', wave: 2 },
+  '/prompt-engineering/how-prompt-engineering-evolved': { top: true, variant: 'C', wave: 2 },
+  '/prompt-engineering/prompt-version-control-workflows': { top: true, variant: 'D', wave: 2 },
+  '/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'A', wave: 2 },
+  '/power-local-llm/autogpt-local-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'B', wave: 2 },
+  '/power-local-llm/enclave-ai-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C', wave: 2 },
+  '/prompt-bites/ollama-vs-lm-studio': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'D', wave: 2 },
+  '/prompt-engineering/tree-of-thought-and-react': { top: true, variant: 'A', wave: 2 },
+  '/prompt-bites/local-ai-trend-2027-small-language-models': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'B', wave: 2 },
+  '/prompt-engineering/prompt-documentation-templates': { top: true, variant: 'C', wave: 2 },
+  '/prompt-engineering/prompt-engineering-vs-fine-tuning': { top: true, variant: 'D', wave: 2 },
+  '/power-local-llm/msty-go-review': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'A', wave: 2 },
+  '/prompt-bites/ai-model-knowledge-cutoff-dates': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'B', wave: 2 },
+  '/local-llms/mram-in-memory-computing-local-ai': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'C', wave: 2 },
+  '/prompt-bites/hybrid-local-cloud-llm-strategy': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'D', wave: 2 },
+  '/power-local-llm/lm-studio-vs-jan-vs-gpt4all': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'A', wave: 2 },
+  '/prompt-engineering/multi-model-prompt-testing-workflows': { top: true, variant: 'B', wave: 2 },
+  '/prompt-bites/local-ai-trend-2027-no-code-fine-tuning': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'C', wave: 2 },
+  '/prompt-engineering/langsmith-vs-helicone-vs-langfuse': { top: true, variant: 'D', wave: 2 },
+  '/prompt-engineering/prompt-engineering-for-developers-workflow': { top: true, variant: 'A', wave: 2 },
+  '/prompt-engineering/prompt-audit-and-regression-risk': { top: true, variant: 'B', wave: 2 },
+  '/prompt-engineering/build-your-own-prompt-framework': { top: true, variant: 'C', wave: 2 },
+  '/prompt-engineering/build-quality-checks': { top: true, variant: 'D', wave: 2 },
+  '/prompt-engineering/prompt-engineering-for-support-operations': { top: true, variant: 'A', wave: 2 },
+  '/power-local-llm/hermes-agent-review': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'B', wave: 2 },
+  '/prompt-engineering/prompt-governance-in-production': { top: true, variant: 'C', wave: 2 },
+  '/prompt-bites/best-local-llm-customer-support-chatbot': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'D', wave: 2 },
+  '/prompt-engineering/best-prompt-engineering-tools-2026': { top: true, variant: 'A', wave: 2 },
+  '/prompt-bites/lora-vs-full-fine-tuning': { top: true, variant: 'B', wave: 2 },
+  '/prompt-bites/local-ai-trend-2027-private-rag': { top: true, variant: 'C', wave: 2 },
+  '/prompt-engineering/prompt-library-management-for-teams': { top: true, variant: 'D', wave: 2 },
+  '/prompt-bites/sillytavern-chinese-roleplay-setup': { top: true, variant: 'A', wave: 2 },
+  '/prompt-engineering/prompt-engineering-vs-rag-decision': { top: true, variant: 'B', wave: 2 },
+  '/power-local-llm/local-llm-software-directory': { top: true, variant: 'C', wave: 2 },
+  '/prompt-engineering/prompt-security-tools-injection-testing': { top: true, variant: 'D', wave: 2 },
+  '/prompt-engineering/beyond-text-how-to-prompt-with-images': { top: true, variant: 'A', wave: 2 },
 }
 
 /** Matched controls: same cluster, similar EN impressions, no Ask Hans banner. Value = the treated group it matches. */

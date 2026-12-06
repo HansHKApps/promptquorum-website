@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Checks the Ask Hans banner pilot (src/lib/ask-hans-banners): 50 groups (20 with mid40+mid70, 20 side panels: 10 left / 10 right, none on prompt-engineering pages), variants balanced
+// Checks the Ask Hans banner pilot (src/lib/ask-hans-banners): wave 1 = 50 groups (20 with mid40+mid70, 20 side panels: 10 left / 10 right), wave 2 = 43 groups (17 with mid40+mid70 and a panel: 9 left / 8 right), none on prompt-engineering pages, variants balanced
 // (max-min <= 1), every page exists in its cluster's slug map, no page is in another pilot (promo, affiliate, ad test, Academy waves 1+2) or an exclusion list, controls are distinct and unbannered,
 // and the copy has all 9 locales for every variant and field, no "free" claim and no superlative. Run: npm run test:ask-hans-banner-pilot
 import path from 'node:path'
@@ -27,18 +27,24 @@ const errors = []
 const fail = (m) => errors.push(m)
 const LOCALES = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 
-const entries = Object.entries(G)
-if (entries.length !== 50) fail(`expected 50 groups, got ${entries.length}`)
-const mids = entries.filter(([, e]) => e.mid40 && e.mid70).length
-if (mids !== 20 || entries.filter(([, e]) => e.mid40 || e.mid70).length !== 20) fail(`expected 20 groups with mid40+mid70, got ${mids}`)
-const L = entries.filter(([, e]) => e.panel === 'left').length, Rr = entries.filter(([, e]) => e.panel === 'right').length
-if (L !== 10 || Rr !== 10) fail(`expected 10 left + 10 right panels, got ${L} + ${Rr}`)
-for (const [k, e] of entries) {
+const all = Object.entries(G)
+const entries = all.filter(([, e]) => !e.wave)
+const w2 = all.filter(([, e]) => e.wave === 2)
+if (entries.length !== 50) fail(`expected 50 wave 1 groups, got ${entries.length}`)
+if (w2.length !== 43) fail(`expected 43 wave 2 groups, got ${w2.length}`)
+const cnt = (arr, f) => arr.filter(([, e]) => f(e)).length
+if (cnt(entries, (e) => e.mid40 && e.mid70) !== 20 || cnt(entries, (e) => e.mid40 || e.mid70) !== 20) fail('wave 1: expected 20 groups with mid40+mid70')
+if (cnt(entries, (e) => e.panel === 'left') !== 10 || cnt(entries, (e) => e.panel === 'right') !== 10) fail('wave 1: expected 10 left + 10 right panels')
+if (cnt(w2, (e) => e.mid40 && e.mid70) !== 17 || cnt(w2, (e) => e.mid40 || e.mid70) !== 17) fail('wave 2: expected 17 groups with mid40+mid70')
+if (cnt(w2, (e) => e.panel === 'left') !== 9 || cnt(w2, (e) => e.panel === 'right') !== 8) fail('wave 2: expected 9 left + 8 right panels')
+const mids = cnt(all, (e) => e.mid40 && e.mid70)
+const L = cnt(all, (e) => e.panel === 'left'), Rr = cnt(all, (e) => e.panel === 'right')
+for (const [k, e] of all) {
   if (e.top !== true) fail(`${k}: top banner missing`)
   if (e.panel && k.startsWith('/prompt-engineering/')) fail(`${k}: the prompt-engineering template has no side-panel wrapper`)
 }
 const vc = { A: 0, B: 0, C: 0, D: 0 }
-for (const [k, e] of entries) { if (!(e.variant in vc)) fail(`${k}: bad variant ${e.variant}`); else vc[e.variant]++ }
+for (const [k, e] of all) { if (!(e.variant in vc)) fail(`${k}: bad variant ${e.variant}`); else vc[e.variant]++ }
 if (Math.max(...Object.values(vc)) - Math.min(...Object.values(vc)) > 1) fail(`variants not balanced: ${JSON.stringify(vc)}`)
 
 const excluded = new Set([
@@ -79,4 +85,4 @@ for (const l of LOCALES) for (const f of ['own', 'open']) if (!ASK_HANS_BANNER_U
 if (ASK_HANS_BANNER_MARKER !== 'ASK HANS') fail('marker must be ASK HANS')
 
 if (errors.length) { console.error(`FAIL (${errors.length})\n- ` + errors.join('\n- ')); process.exit(1) }
-console.log(`OK: ${entries.length} groups (${mids} with mid banners, ${L}+${Rr} panels), variants ${JSON.stringify(vc)}, ${Object.keys(C).length} controls, copy complete in 9 locales.`)
+console.log(`OK: ${all.length} groups (${entries.length} + ${w2.length}) (${mids} with mid banners, ${L}+${Rr} panels), variants ${JSON.stringify(vc)}, ${Object.keys(C).length} controls, copy complete in 9 locales.`)
