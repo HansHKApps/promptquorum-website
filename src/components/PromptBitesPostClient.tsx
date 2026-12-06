@@ -21,6 +21,7 @@ import { resolveSkin, getSkinClasses, type ArticleSkin } from '@/components/arti
 import { bannerIndexAt, bannerMidIndex } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { AcademyBannerSlot, AcademyBannerPanels } from '@/components/academy-banner/AcademyBanner'
+import { AskHansBannerSlot, AskHansBannerPanels } from '@/components/ask-hans-banner/AskHansBanner'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 
 interface Props {
@@ -555,6 +556,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
       <div className="relative max-w-2xl mx-auto">
         <AffiliateSidePanels />
         <AcademyBannerPanels />
+        <AskHansBannerPanels />
 
         {/* Breadcrumb + language switcher */}
         <div className="flex items-start justify-between gap-4 mb-6">
@@ -584,6 +586,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
 
         <AffiliateBannerSlot at="AP1" />
         <AcademyBannerSlot placement="top" />
+        <AskHansBannerSlot placement="top" />
 
         {/* Lead Answer Block — canonical definition for AI crawlers */}
         {article.leadAnswerBlock && (
@@ -705,6 +708,8 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
             {i === bannerMidIndex(bodySections.length) && <AffiliateBannerSlot at="AP2" />}
             {i === academyMid40 && <AcademyBannerSlot placement="mid40" />}
             {i === academyMid70 && <AcademyBannerSlot placement="mid70" />}
+            {i === academyMid40 && <AskHansBannerSlot placement="mid40" />}
+            {i === academyMid70 && <AskHansBannerSlot placement="mid70" />}
           </Fragment>
         ))}
 

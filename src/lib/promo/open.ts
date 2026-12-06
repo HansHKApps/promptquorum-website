@@ -37,3 +37,8 @@ export function openAcademyFromPromo(placement: PromoPlacement, source?: string)
 export function openAcademyFromBanner(source: string): void {
   window.dispatchEvent(new CustomEvent(ACADEMY_OPEN_EVENT, { detail: { source } }))
 }
+
+/** Opens Ask Hans in place from an Ask Hans banner (docs/ask-hans-banner-pilot.md). `source` = `ask_hans_banner_<placement>`; AskHansRoot counts `ask_hans_banner_open` only when the window was closed. Nothing is asked or sent. */
+export function openAskHansFromBanner(source: string): void {
+  window.dispatchEvent(new CustomEvent(ASK_HANS_OPEN_EVENT, { detail: { source } }))
+}

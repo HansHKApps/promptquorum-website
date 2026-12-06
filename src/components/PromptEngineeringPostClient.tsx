@@ -1,6 +1,8 @@
 'use client'
 
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
+import { AskHansBannerSlot, AskHansBannerPanels } from '@/components/ask-hans-banner/AskHansBanner'
+import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { useState, useRef, useEffect, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
@@ -1954,6 +1956,7 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
 
         {/* Sections */}
         <PilotPromoSlot at="P1" />
+        <AskHansBannerSlot placement="top" />
         <article className={`key-takeaways-container ${skinCls.sections}`}>
           {(() => {
             const query = searchQuery.trim().toLowerCase()
@@ -2010,6 +2013,8 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
 
             const midPe = promoMidArticleIndex(sectionsToRender.length)
             const hasRelatedPe = sectionsToRender.some(([k]) => k === 'relatedReading')
+            const ahMid40 = bannerIndexAt(sectionsToRender.map(([, s]) => s), 0.4)
+            const ahMid70 = bannerIndexAt(sectionsToRender.map(([, s]) => s), 0.7, (ahMid40 ?? 0) + 1)
             const renderedPe = sectionsToRender.map(([key, section]) => {
               // Glossary section keys map to fixed IDs; everything else resolves through the
               // shared helper, which honours the authored `section.id` that `toc[].anchor`
@@ -2034,6 +2039,8 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
                   sectionsToRender[i][0] === 'relatedReading' ? <PilotPromoSlot key={`${sectionsToRender[i][0]}-p3`} at="P3" /> : null,
                   el,
                   i === midPe ? <PilotPromoSlot key={`${sectionsToRender[i][0]}-p2`} at="P2" /> : null,
+                  i === ahMid40 ? <AskHansBannerSlot key={`${sectionsToRender[i][0]}-ah40`} placement="mid40" /> : null,
+                  i === ahMid70 ? <AskHansBannerSlot key={`${sectionsToRender[i][0]}-ah70`} placement="mid70" /> : null,
                 ])}
                 {!hasRelatedPe && <PilotPromoSlot at="P3" />}
               </>
