@@ -174,6 +174,9 @@ check('banner index by text weight: 40% and 70% land on different sections', (()
     check('region by visitor country, not page language: DE visitor on EN page gets /de/', !!de?.destination.includes('aqara.com/de/'), JSON.stringify(de))
     check('region by visitor country: US visitor on DE page gets /us/', !!us?.destination.includes('aqara.com/us/'), JSON.stringify(us))
     check('region by visitor country: JP visitor gets /jp/', !!jp?.destination.includes('aqara.com/jp/'), JSON.stringify(jp)) }
+  { const de = resolveDevice('monitor-34-ultrawide', 'DE', 'en'), us = resolveDevice('monitor-34-ultrawide', 'US', 'de')
+    check('search words follow the shop country: DE shop gets German words', !!de?.destination.includes(encodeURIComponent('34 Zoll Ultrawide Monitor').replace(/%20/g, '%20')) || decodeURIComponent(de?.destination ?? '').includes('34 Zoll Ultrawide Monitor'), JSON.stringify(de))
+    check('search words follow the shop country: US shop keeps the English words', decodeURIComponent(us?.destination ?? '').includes('34 inch ultrawide monitor'), JSON.stringify(us)) }
   const noBrand = resolveDevice('beelink-ser8', 'DE', 'de', [])
   check('device without brand row: falls back to the country shop with the device name as search term', noBrand?.step === 'country-shop' && noBrand.resolved?.country === 'DE', JSON.stringify(noBrand))
   const am = resolveDevice('beelink-ser8', 'SA', 'ar', [])

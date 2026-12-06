@@ -20,7 +20,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "360mm",
    "topic": "default",
    "offer": "gpu-24gb",
-   "query": "360mm AIO cooler",
+   "query": "360mm AIO cooler | de: Wasserkühlung",
    "aliases": "",
    "status": "draft"
   },
@@ -70,7 +70,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "AMD",
    "topic": "neutral",
    "offer": "gpu-24gb",
-   "query": "AMD Ryzen 9 7950X",
+   "query": "Ryzen 9 7950X | de: 7950X",
    "aliases": "",
    "status": "draft"
   },
@@ -260,7 +260,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Budget build",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 3090 Ryzen 7 7700X",
+   "query": "Ryzen 7 7700X",
    "aliases": "Budget Workstation Parts, url:RTX+3090+budget+AI+workstation, url:RTX+3090+Ryzen+7700X+build, url:RTX+3090+64GB+DDR5+budget+AI+workstation",
    "status": "draft"
   },
@@ -370,7 +370,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Hailo",
    "topic": "mini-pcs",
    "offer": "mini-pc",
-   "query": "Hailo-8 M.2",
+   "query": "Hailo-8",
    "aliases": "",
    "status": "draft"
   },
@@ -440,7 +440,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Monitor",
    "topic": "neutral",
    "offer": "monitor",
-   "query": "1440p 27 inch monitor",
+   "query": "1440p 27 inch monitor | de: 27 Zoll 1440p Monitor",
    "aliases": "",
    "status": "draft"
   },
@@ -450,7 +450,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Monitor",
    "topic": "neutral",
    "offer": "monitor",
-   "query": "34 inch ultrawide monitor",
+   "query": "34 inch ultrawide monitor | de: 34 Zoll Ultrawide Monitor",
    "aliases": "",
    "status": "draft"
   },
@@ -460,7 +460,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Monitor",
    "topic": "neutral",
    "offer": "monitor",
-   "query": "40 inch 5K2K ultrawide monitor",
+   "query": "40 inch 5K2K ultrawide monitor | de: 40 Zoll Ultrawide Monitor",
    "aliases": "",
    "status": "draft"
   },
@@ -470,7 +470,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Monitor",
    "topic": "neutral",
    "offer": "monitor",
-   "query": "4K 27 inch monitor",
+   "query": "4K 27 inch monitor | de: 27 Zoll 4K Monitor",
    "aliases": "",
    "status": "draft"
   },
@@ -480,7 +480,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Monitor",
    "topic": "neutral",
    "offer": "monitor",
-   "query": "4K 27 inch IPS monitor",
+   "query": "4K 27 inch IPS monitor | de: 27 Zoll 4K IPS Monitor",
    "aliases": "",
    "status": "draft"
   },
@@ -510,7 +510,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 3090 24GB",
+   "query": "RTX 3090",
    "aliases": "NVIDIA RTX 3090 24GB (used), NVIDIA RTX 3090",
    "status": "draft"
   },
@@ -520,7 +520,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 3090 24GB",
+   "query": "RTX 3090",
    "aliases": "",
    "status": "draft"
   },
@@ -530,7 +530,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 4060 Ti 16GB",
+   "query": "RTX 4060 Ti",
    "aliases": "",
    "status": "draft"
   },
@@ -540,7 +540,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 4070 Ti Super 16GB",
+   "query": "RTX 4070 Ti Super",
    "aliases": "",
    "status": "draft"
   },
@@ -550,7 +550,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "NVIDIA",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 4090 24GB",
+   "query": "RTX 4090",
    "aliases": "NVIDIA GeForce RTX 4090 24GB",
    "status": "draft"
   },
@@ -580,7 +580,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Philips Hue",
    "topic": "smart-home",
    "offer": "smart-hub",
-   "query": "Philips Hue bulb",
+   "query": "Philips Hue",
    "aliases": "",
    "status": "draft"
   },
@@ -590,7 +590,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Professional build",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "Threadripper 7960X workstation",
+   "query": "Threadripper 7960X",
    "aliases": "Professional Workstation Parts, url:Threadripper+7960X+workstation, url:Threadripper+7960X+dual+RTX+3090+workstation",
    "status": "draft"
   },
@@ -630,7 +630,7 @@ export const DEVICE_DATA: DeviceData = {
    "brand": "Recommended build",
    "topic": "gpus-vram",
    "offer": "gpu-24gb",
-   "query": "RTX 4090 Ryzen 9 9950X",
+   "query": "Ryzen 9 9950X",
    "aliases": "Recommended Workstation Parts, url:RTX+4090+Ryzen+9950X+build, url:RTX+4090+Ryzen+9950X+64GB+DDR5+workstation, url:RTX+4090+Ryzen+9950X+workstation+build",
    "status": "draft"
   },
@@ -1237,6 +1237,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "device": "framework-laptop-16",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://frame.work/",
+   "tag": null,
+   "source": "brand homepage, opened in browser 2026-12-06",
+   "status": "draft"
+  },
+  {
    "device": "geekom-a9-max",
    "kind": "brand",
    "country": "CA",
@@ -1641,9 +1651,9 @@ export const DEVICE_DATA: DeviceData = {
    "kind": "brand",
    "country": null,
    "lang": null,
-   "url": "https://www.sinopetech.com/en/products/zigbee-thermostat-electric-base",
+   "url": "https://www.sinopetech.com/en/",
    "tag": null,
-   "source": "added by Hans in the sheet",
+   "source": "brand homepage; the product URL in the article returns 404 (checked 2026-12-06)",
    "status": "draft"
   },
   {
@@ -1654,6 +1664,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://smlight.tech/product/slzb-06",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "sonoff-dongle-plus-mg24",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-thread-usb-dongle-dongle-plus-mg24",
+   "tag": null,
+   "source": "same article, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -1704,6 +1724,16 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.synology.com/en-us/products/DS225+",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "synology-ds923-plus",
+   "kind": "brand",
+   "country": null,
+   "lang": null,
+   "url": "https://www.synology.com/en-us/products/DS923+",
+   "tag": null,
+   "source": "opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
