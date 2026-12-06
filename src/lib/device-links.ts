@@ -36,11 +36,11 @@ function bundleFromUrl(url: string): Device | null {
 }
 
 /** One link per device, other links untouched. */
-export function dedupeDeviceLinks<T extends RawLink>(links: T[], heading?: string): T[] {
+export function dedupeDeviceLinks<T extends RawLink>(links: T[], heading?: string, devicesOnly = false): T[] {
   const seen = new Set<string>()
   return links.filter((l) => {
     const d = deviceOfLink(l, heading)
-    if (!d) return true
+    if (!d) return !devicesOnly // on device pages only device links are shown (owner 2026-12-06)
     if (seen.has(d.key)) return false
     seen.add(d.key)
     return true
@@ -131,7 +131,7 @@ export function visibleLinks<T extends RawLink>(links: T[], plan: DevicePlan | n
   const seen = new Set<string>()
   return links.filter((l) => {
     const d = deviceOfLink(l)
-    if (!d) return true
+    if (!d) return false // on device pages only device links are shown (owner 2026-12-06)
     const h = plan.home[d.key]
     const keep = h && ((h.kind === 'end' && h.sectionKey === sectionKey) || (h.kind === 'article' && sectionKey === ''))
     if (!keep || seen.has(d.key)) return false
