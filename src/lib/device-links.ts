@@ -20,7 +20,20 @@ export const deviceForName = (name: string | undefined | null): Device | null =>
 
 export interface RawLink { url: string; productName?: string; productCategory?: string; priceRange?: string; label?: string }
 /** The name a link is known by: its productName, else (ranked items) the item heading. */
-export const deviceOfLink = (l: RawLink, heading?: string): Device | null => deviceForName(l.productName) ?? (l.productName ? null : deviceForName(heading))
+export const deviceOfLink = (l: RawLink, heading?: string): Device | null =>
+  deviceForName(l.productName) ?? (l.productName ? null : deviceForName(heading) ?? bundleFromUrl(l.url))
+
+/** Workstation build links that carry no product name (ranked cards in every language): the search words in the shop URL say which build it is. */
+function bundleFromUrl(url: string): Device | null {
+  let q = ''
+  try { const u = new URL(url); q = u.searchParams.get('k') ?? u.searchParams.get('q') ?? u.searchParams.get('keyword') ?? '' } catch { return null }
+  const t = norm(q)
+  if (!t) return null
+  const key = t.includes('threadripper') ? 'professional-workstation-build'
+    : t.includes('4090') && t.includes('9950x') ? 'recommended-workstation-build'
+    : t.includes('3090') && /budget|7700x|64gb/.test(t) ? 'budget-workstation-build' : null
+  return key ? DEVICES.find((d) => d.key === key) ?? null : null
+}
 
 /** One link per device, other links untouched. */
 export function dedupeDeviceLinks<T extends RawLink>(links: T[], heading?: string): T[] {

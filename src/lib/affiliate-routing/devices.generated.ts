@@ -105,6 +105,16 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "budget-workstation-build",
+   "name": "Budget Workstation Build",
+   "brand": "Budget build",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RTX 3090 Ryzen 7 7700X",
+   "aliases": "Budget Workstation Parts, url:RTX+3090+budget+AI+workstation, url:RTX+3090+Ryzen+7700X+build, url:RTX+3090+64GB+DDR5+budget+AI+workstation",
+   "status": "draft"
+  },
+  {
    "key": "ddr5-128gb-kit",
    "name": "128GB DDR5 Kit",
    "brand": "128GB",
@@ -225,6 +235,26 @@ export const DEVICE_DATA: DeviceData = {
    "status": "draft"
   },
   {
+   "key": "professional-workstation-build",
+   "name": "Professional Workstation Build",
+   "brand": "Professional build",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "Threadripper 7960X workstation",
+   "aliases": "Professional Workstation Parts, url:Threadripper+7960X+workstation, url:Threadripper+7960X+dual+RTX+3090+workstation",
+   "status": "draft"
+  },
+  {
+   "key": "recommended-workstation-build",
+   "name": "Recommended Workstation Build",
+   "brand": "Recommended build",
+   "topic": "gpus-vram",
+   "offer": "gpu-24gb",
+   "query": "RTX 4090 Ryzen 9 9950X",
+   "aliases": "Recommended Workstation Parts, url:RTX+4090+Ryzen+9950X+build, url:RTX+4090+Ryzen+9950X+64GB+DDR5+workstation, url:RTX+4090+Ryzen+9950X+workstation+build",
+   "status": "draft"
+  },
+  {
    "key": "reolink-rlc-810a",
    "name": "Reolink RLC-810A",
    "brand": "Reolink",
@@ -289,11 +319,231 @@ export const DEVICE_DATA: DeviceData = {
   {
    "device": "aqara-fp2",
    "kind": "brand",
+   "country": "AT",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "BE",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "CH",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "DE",
+   "lang": null,
+   "url": "https://www.aqara.com/de/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "ES",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "FR",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "GB",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "JP",
+   "lang": null,
+   "url": "https://www.aqara.com/jp/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "LU",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "PT",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
+   "country": "US",
+   "lang": null,
+   "url": "https://www.aqara.com/us/product/presence-sensor-fp2/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-fp2",
+   "kind": "brand",
    "country": null,
    "lang": null,
    "url": "https://www.aqara.com/us/product/presence-sensor-fp2/",
    "tag": null,
    "source": "added by Hans in the sheet",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "AT",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "BE",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "CH",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "DE",
+   "lang": null,
+   "url": "https://www.aqara.com/de/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "ES",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "FR",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "GB",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "JP",
+   "lang": null,
+   "url": "https://www.aqara.com/jp/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "LU",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "PT",
+   "lang": null,
+   "url": "https://www.aqara.com/eu/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "aqara-p1",
+   "kind": "brand",
+   "country": "US",
+   "lang": null,
+   "url": "https://www.aqara.com/us/product/motion-sensor-p1/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -324,6 +574,76 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.bee-link.com/products/beelink-ser8-8845hs",
    "tag": null,
    "source": "product URL used in the article best-mini-pc-home-assistant-local-ai (smart-home), seen 2026-12-06",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "CA",
+   "lang": null,
+   "url": "https://www.geekom.ca/geekom-a9-max-mini-pc/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "DE",
+   "lang": null,
+   "url": "https://www.geekom.de/geekom-a9-max-mini-pc/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "ES",
+   "lang": null,
+   "url": "https://www.geekom.es/geekom-a9-max-mini-pc/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "FR",
+   "lang": null,
+   "url": "https://www.geekom.fr/geekom-a9-max-mini-pc/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "GB",
+   "lang": null,
+   "url": "https://www.geekom.co.uk/geekom-a9-max-mini-pc",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "JP",
+   "lang": null,
+   "url": "https://geekom.jp/products/geekom-a9-max-minipc",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "geekom-a9-max",
+   "kind": "brand",
+   "country": "US",
+   "lang": null,
+   "url": "https://www.geekompc.com/geekom-a9-max-mini-pc/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
@@ -384,6 +704,216 @@ export const DEVICE_DATA: DeviceData = {
    "url": "https://www.minisforum.com/products/minisforum-um890-pro",
    "tag": null,
    "source": "same article",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "AE",
+   "lang": null,
+   "url": "https://reolink.com/ae/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "AR",
+   "lang": null,
+   "url": "https://reolink.com/ar/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "AT",
+   "lang": null,
+   "url": "https://reolink.com/at/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "BE",
+   "lang": null,
+   "url": "https://reolink.com/be/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "BR",
+   "lang": null,
+   "url": "https://reolink.com/br/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "CA",
+   "lang": null,
+   "url": "https://reolink.com/ca/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "CH",
+   "lang": null,
+   "url": "https://reolink.com/ch/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "CL",
+   "lang": null,
+   "url": "https://reolink.com/cl/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "CO",
+   "lang": null,
+   "url": "https://reolink.com/co/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "DE",
+   "lang": null,
+   "url": "https://reolink.com/de/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "EC",
+   "lang": null,
+   "url": "https://reolink.com/ec/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "ES",
+   "lang": null,
+   "url": "https://reolink.com/es/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "FR",
+   "lang": null,
+   "url": "https://reolink.com/fr/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "GB",
+   "lang": null,
+   "url": "https://reolink.com/gb/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "JP",
+   "lang": null,
+   "url": "https://reolink.com/jp/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "KR",
+   "lang": null,
+   "url": "https://reolink.com/kr/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "LU",
+   "lang": null,
+   "url": "https://reolink.com/lu/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "PE",
+   "lang": null,
+   "url": "https://reolink.com/pe/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "PT",
+   "lang": null,
+   "url": "https://reolink.com/pt/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "SA",
+   "lang": null,
+   "url": "https://reolink.com/sa/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
+   "status": "draft"
+  },
+  {
+   "device": "reolink-rlc-810a",
+   "kind": "brand",
+   "country": "US",
+   "lang": null,
+   "url": "https://reolink.com/us/product/rlc-810a/",
+   "tag": null,
+   "source": "hreflang on the brand product page, opened 2026-12-06 (200)",
    "status": "draft"
   },
   {
