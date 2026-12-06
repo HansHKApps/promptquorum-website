@@ -21,13 +21,84 @@ export const DEVICE_BUTTON_PAGES: readonly string[] = [
   '/smart-home/best-smart-locks-local-control-2027',
   '/smart-home/best-smart-thermostats-local-ai-2027',
   '/smart-home/best-zigbee-thread-dongles-2027',
+  // batch 3 (all remaining hardware pages, 2026-12-06)
+  '/local-llms/best-amd-gpus-local-llm',
+  '/local-llms/best-amd-mini-pc-local-llm-2026',
+  '/local-llms/best-budget-gpus-local-llm',
+  '/local-llms/best-gpu-for-llm-inference-under-500-2026',
+  '/local-llms/best-gpus-for-local-llms',
+  '/local-llms/best-laptops-local-llm',
+  '/local-llms/best-mini-pcs-local-llm',
+  '/local-llms/best-nas-storage-local-llm',
+  '/local-llms/enterprise-gpu-server-buying-guide',
+  '/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark',
+  '/local-llms/qwen-local-deployment-guide-2026',
+  '/local-llms/rtx-5090-vs-rtx-4090-local-llm',
+  '/prompt-bites/best-budget-ai-laptop-under-1000',
+  '/prompt-bites/best-deepseek-distill-for-your-gpu',
+  '/prompt-bites/best-egpu-ollama-macbook',
+  '/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026',
+  '/prompt-bites/best-gpu-local-llm-japan-price',
+  '/prompt-bites/best-gpu-local-llm-uae-price',
+  '/prompt-bites/best-gpu-under-1000-local-llm',
+  '/prompt-bites/best-gpu-under-300-local-llm',
+  '/prompt-bites/best-gpu-under-600-local-llm',
+  '/prompt-bites/best-intel-arc-gpu-local-llm',
+  '/prompt-bites/best-local-llm-32gb-unified-memory-mac',
+  '/prompt-bites/best-local-llm-legal-medical-privacy',
+  '/prompt-bites/best-local-llm-macbook-air-no-egpu',
+  '/prompt-bites/best-local-llm-obsidian-integration',
+  '/prompt-bites/best-npu-copilot-pc-local-llm',
+  '/prompt-bites/best-rtx-4090-setup-70b-models',
+  '/prompt-bites/best-ssd-fast-model-loading',
+  '/prompt-bites/best-windows-laptop-local-llm-under-1500',
+  '/prompt-bites/deepseek-r1-distill-vram-cheatsheet',
+  '/prompt-bites/fine-tuning-7b-model-locally-hardware',
+  '/prompt-bites/is-balcony-solar-legal-california',
+  '/prompt-bites/is-balcony-solar-legal-colorado',
+  '/prompt-bites/is-balcony-solar-legal-connecticut',
+  '/prompt-bites/is-balcony-solar-legal-maine',
+  '/prompt-bites/is-balcony-solar-legal-maryland',
+  '/prompt-bites/is-balcony-solar-legal-new-hampshire',
+  '/prompt-bites/is-balcony-solar-legal-new-jersey',
+  '/prompt-bites/is-balcony-solar-legal-new-york',
+  '/prompt-bites/is-balcony-solar-legal-utah',
+  '/prompt-bites/is-balcony-solar-legal-vermont',
+  '/prompt-bites/is-balcony-solar-legal-virginia',
+  '/prompt-bites/m4-max-vs-m4-pro-local-llm',
+  '/prompt-bites/mac-mini-m4-local-llm',
+  '/prompt-bites/rtx-4060-vs-rtx-3060-12gb',
+  '/prompt-bites/strix-halo-ollama-vulkan',
+  '/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026',
+  '/power-local-llm/asus-mini-pc-local-ai',
+  '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
+  '/power-local-llm/deepseek-vs-qwen-coding-local-2026',
+  '/power-local-llm/local-llm-electricity-cost-balcony-solar',
+  '/power-local-llm/olares-one-local-ai-review',
+  '/power-local-llm/wechat-bot-local-llm-personal-assistant-2026',
+  '/smart-home/beelink-eq14-local-ai-review',
+  '/smart-home/beelink-ser8-local-ai-review',
+  '/smart-home/best-energy-monitoring-smart-plugs-2027',
+  '/smart-home/best-smart-home-hubs-2027',
+  '/smart-home/geekom-a9-max-local-ai-review',
+  '/smart-home/gmktec-g3-plus-local-ai-review',
+  '/smart-home/minisforum-um890-pro-local-ai-review',
+  '/balcony-solar/allpowers-balcony-solar',
+  '/balcony-solar/best-balcony-solar-batteries-2026',
+  '/balcony-solar/best-balcony-solar-kits-2026',
+  '/balcony-solar/best-balcony-solar-microinverters',
+  '/balcony-solar/bluetti-balcony-solar',
+  '/balcony-solar/jackery-balcony-solar',
+  '/balcony-solar/renogy-balcony-solar',
 ]
 export const isDeviceButtonPage = (pathname: string): boolean => DEVICE_BUTTON_PAGES.includes(pathname.replace(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/)/, ''))
 
 const norm = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+/** Name key: no bracketed notes ("(used)", "(64GB)"), "64 GB" = "64GB" = "64 Go", so a translated or reformatted product name still finds its device. */
+const nameKey = (s: string) => norm(s.replace(/\([^)]*\)/g, ' ').replace(/(\d)\s*(gb|go|tb|to)\b/gi, (_m, d, u) => d + (u.toLowerCase() === 'go' ? 'gb' : u.toLowerCase() === 'to' ? 'tb' : u.toLowerCase())))
 const BY_NAME = new Map<string, Device>()
-for (const d of DEVICES) for (const n of [d.name, ...d.aliases]) BY_NAME.set(norm(n), d)
-export const deviceForName = (name: string | undefined | null): Device | null => (name ? BY_NAME.get(norm(name)) ?? null : null)
+for (const d of DEVICES) for (const n of [d.name, ...d.aliases]) { BY_NAME.set(norm(n), d); BY_NAME.set(nameKey(n), d) }
+export const deviceForName = (name: string | undefined | null): Device | null => (name ? BY_NAME.get(norm(name)) ?? BY_NAME.get(nameKey(name)) ?? null : null)
 
 export interface RawLink { url: string; productName?: string; productCategory?: string; priceRange?: string; label?: string }
 /** The name a link is known by: its productName, else (ranked items) the item heading. */
@@ -89,7 +160,7 @@ function textsOf(sec: LLMSection): { kind: DeviceHome['kind']; a: number; b: num
 
 /** Best text for a device: the one that names it, preferring the one that starts with the name or has it in its bold lead. */
 function mention(sec: LLMSection, d: Device): { kind: DeviceHome['kind']; a: number; b: number; score: number } | null {
-  const names = [d.name, ...d.aliases].map(norm)
+  const names = [...new Set([d.name, ...d.aliases].flatMap((n) => [norm(n), nameKey(n)]))].filter((n) => n.length >= 4)
   const model = names.map((n) => n.split(' ').slice(1).join(' ')).filter((m) => m.length >= 4)
   let best: { kind: DeviceHome['kind']; a: number; b: number; score: number } | null = null
   for (const t of textsOf(sec)) {

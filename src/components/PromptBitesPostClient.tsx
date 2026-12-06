@@ -1,6 +1,7 @@
 'use client'
 
-import { useState, Fragment } from 'react'
+import { useState, useMemo, Fragment } from 'react'
+import { usePathname } from 'next/navigation'
 import { AuthorByline } from '@/components/AuthorByline'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import Image from 'next/image'
@@ -9,6 +10,8 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { CopyButton } from '@/components/CopyButton'
 import { AffiliateLink } from '@/components/AffiliateLink'
+import { DevicePlanContext, DevicePlaced, useDevicePlan } from '@/components/DeviceCard'
+import { dedupeDeviceLinks, deviceOfLink, isDeviceButtonPage, planDeviceCards, visibleLinks } from '@/lib/device-links'
 import { PictureButtonsContext } from '@/components/PictureButtonsContext'
 import { AffiliateCard, AffiliateLinkGroup, placeCards } from '@/components/AffiliateLinkGroup'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks } from '@/lib/tracking/affiliate'
@@ -324,7 +327,11 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
     ? [section.content]
     : []
   // VPN picture cards sit directly under the paragraph / bullet of their own provider.
-  const placement = placeCards(section.affiliateLinks ?? [], paragraphs, section.items ?? [])
+  const devicePlan = useDevicePlan()
+  const sectionKey = devicePlan?.keys.get(section) ?? ''
+  // device pages: cards come from the device plan (one card per device, next to its text), the normal placement is not used
+  const sectionLinks = devicePlan ? visibleLinks(section.affiliateLinks ?? [], devicePlan, sectionKey) : (section.affiliateLinks ?? [])
+  const placement = placeCards(devicePlan ? [] : sectionLinks, paragraphs, section.items ?? [])
 
   return (
     <section className="mb-10">
@@ -340,6 +347,7 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
           {placement.afterParagraph[i]?.map((l, j) => (
             <AffiliateCard key={j} link={l} lang={lang} />
           ))}
+          <DevicePlaced sectionKey={sectionKey} kind="paragraph" a={i} lang={lang} />
         </Fragment>
       ))}
       {section.rows && section.columns && (
@@ -375,6 +383,7 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
                   <AffiliateCard link={l} lang={lang} />
                 </li>
               ))}
+              <DevicePlaced sectionKey={sectionKey} kind="bullet" a={i} lang={lang} as="li" />
             </Fragment>
           ))}
         </ul>
@@ -392,7 +401,7 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
         />
       ))}
       {section.affiliateLinks && section.affiliateLinks.length > 0 && (
-        <AffiliateLinkGroup links={placement.rest} lang={lang} />
+        <AffiliateLinkGroup links={devicePlan ? sectionLinks : placement.rest} lang={lang} />
       )}
       {section.rankedItems && section.rankedItems.length > 0 && (
         <div className="space-y-6 my-6">
@@ -448,11 +457,11 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
                 )}
                 {item.affiliateLinks && item.affiliateLinks.length > 0 && (
                   <div className="flex flex-wrap gap-2.5">
-                    {item.affiliateLinks.map((link, j) => (
+                    {dedupeDeviceLinks(item.affiliateLinks, heading, !!devicePlan).map((link, j) => (
                       <AffiliateLink
                         key={j}
                         url={link.url}
-                        productName={link.productName ?? link.label ?? (heading || 'Product')}
+                        productName={link.productName ?? deviceOfLink(link, heading)?.name ?? link.label ?? (heading || 'Product')}
                         productCategory={link.productCategory ?? 'product'}
                         priceRange={link.priceRange}
                         lang={lang}
@@ -523,6 +532,11 @@ export function PromptBitesPostClient(props: Props) {
 
 function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, siblingTitles }: Props) {
   const article = articleData?.[lang] ?? articleData?.['en']
+  const devicePathname = usePathname() ?? ''
+  const devicePlan = useMemo(
+    () => (article && isDeviceButtonPage(devicePathname) ? planDeviceCards(article as unknown as Parameters<typeof planDeviceCards>[0]) : null),
+    [article, devicePathname],
+  )
 
   if (!article) {
     return (
@@ -552,6 +566,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
   const academyMid70 = bannerIndexAt(bodySections.map(([, s]) => s), 0.7, (academyMid40 ?? 0) + 1)
 
   return (
+    <DevicePlanContext.Provider value={devicePlan}>
     <div className={`min-h-screen ${hub ? skinCls.page : 'bg-surface'} pt-24 pb-20 px-4 sm:px-6`}>
       <div className="relative max-w-2xl mx-auto">
         <AffiliateSidePanels />
@@ -648,9 +663,9 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
         )}
 
         {/* Article-level affiliate links (not attached to any single section) */}
-        {article.affiliateLinks && article.affiliateLinks.length > 0 && (
+        {article.affiliateLinks && visibleLinks(article.affiliateLinks, devicePlan, '').length > 0 && (
           <div className="flex flex-wrap gap-2.5 mb-6">
-            {article.affiliateLinks.map((link, i) => (
+            {visibleLinks(article.affiliateLinks, devicePlan, '').map((link, i) => (
               <AffiliateLink
                 key={i}
                 url={link.url}
@@ -733,5 +748,6 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
         </div>
       </div>
     </div>
+    </DevicePlanContext.Provider>
   )
 }
