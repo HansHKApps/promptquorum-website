@@ -13,6 +13,7 @@ import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AcademyBannerSlot, AcademyBannerPanels } from '@/components/academy-banner/AcademyBanner'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
@@ -1514,6 +1515,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
       )}
       <div className={isDirectoryPage ? 'relative max-w-3xl mx-auto px-4 sm:px-6 pt-10' : 'relative max-w-3xl mx-auto'}>
         <AffiliateSidePanels />
+        <AcademyBannerPanels />
         <PilotPromoSlot at="P4" />
 
         {/* Breadcrumb + language */}
@@ -1560,6 +1562,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
         )}
 
         <AffiliateBannerSlot at="AP1" />
+        <AcademyBannerSlot placement="top" />
 
         {/* Lead Answer Block — canonical definition for AI crawlers (Rule 31) */}
         {(!isDirectoryPage || directoryLeadIsSeparate) && article.leadAnswerBlock && (
@@ -1904,7 +1907,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                     el,
                     vi !== -1 && vi === mid ? <PilotPromoSlot key={`${key}-p2`} at="P2" /> : null,
                     vi !== -1 && vi === bmid ? <AffiliateBannerSlot key={`${key}-ap2`} at="AP2" /> : null,
+                    vi !== -1 && vi === bmid ? <AcademyBannerSlot key={`${key}-ac40`} placement="mid40" /> : null,
                     vi !== -1 && vi === bend ? <AffiliateBannerSlot key={`${key}-ap4`} at="AP4" /> : null,
+                    vi !== -1 && vi === bend ? <AcademyBannerSlot key={`${key}-ac70`} placement="mid70" /> : null,
                     vi !== -1 && vi === mid ? <AdTestSlot key={`${key}-t2`} at="P2" /> : null,
                   ]
                 })}

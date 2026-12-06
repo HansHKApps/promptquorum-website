@@ -18,8 +18,9 @@ import type { LLMSection } from '@/lib/local-llms/types'
 import type { PromptBiteArticle } from '@/lib/prompt-bites/types'
 import { renderHubTitle } from '@/components/article-skin/HubTitle'
 import { resolveSkin, getSkinClasses, type ArticleSkin } from '@/components/article-skin/skin'
-import { bannerMidIndex } from '@/lib/affiliate-banners/lookup'
+import { bannerIndexAt, bannerMidIndex } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AcademyBannerSlot, AcademyBannerPanels } from '@/components/academy-banner/AcademyBanner'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 
 interface Props {
@@ -546,11 +547,14 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
   const bodySections = Object.entries(sections).filter(
     ([key]) => key !== 'tldr' && key !== 'faq'
   )
+  const academyMid40 = bannerIndexAt(bodySections.map(([, s]) => s), 0.4)
+  const academyMid70 = bannerIndexAt(bodySections.map(([, s]) => s), 0.7, (academyMid40 ?? 0) + 1)
 
   return (
     <div className={`min-h-screen ${hub ? skinCls.page : 'bg-surface'} pt-24 pb-20 px-4 sm:px-6`}>
       <div className="relative max-w-2xl mx-auto">
         <AffiliateSidePanels />
+        <AcademyBannerPanels />
 
         {/* Breadcrumb + language switcher */}
         <div className="flex items-start justify-between gap-4 mb-6">
@@ -579,6 +583,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
         <AuthorByline lang={lang} className="mb-6 text-sm text-text-muted" />
 
         <AffiliateBannerSlot at="AP1" />
+        <AcademyBannerSlot placement="top" />
 
         {/* Lead Answer Block — canonical definition for AI crawlers */}
         {article.leadAnswerBlock && (
@@ -698,6 +703,8 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
           <Fragment key={sectionKey}>
             <BodySection section={section} lang={lang} />
             {i === bannerMidIndex(bodySections.length) && <AffiliateBannerSlot at="AP2" />}
+            {i === academyMid40 && <AcademyBannerSlot placement="mid40" />}
+            {i === academyMid70 && <AcademyBannerSlot placement="mid70" />}
           </Fragment>
         ))}
 

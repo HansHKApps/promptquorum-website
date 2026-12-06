@@ -11,6 +11,8 @@
     "aff-banner:report": "node scripts/aff-banner-report.mjs",
     "check:affiliate-banner-links": "node scripts/check-affiliate-banner-links.mjs",
     "test:promo-report": "node scripts/test-promo-report.mjs",
+    "test:academy-banner-pilot": "node scripts/validate-academy-banner-pilot.mjs",
+    "test:academy-banner-report": "node scripts/test-academy-banner-report.mjs",
     "promo:report": "node scripts/promo-pilot-report.mjs",
     "adtest:report": "node scripts/ad-test-report.mjs",
     "test:ad-display": "npx -y tsx@4.21.0 scripts/test-ad-display.mjs",

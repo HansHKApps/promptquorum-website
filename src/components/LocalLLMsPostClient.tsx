@@ -4,6 +4,7 @@ import { useState, useRef, useEffect, Fragment } from 'react'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
+import { AcademyBannerSlot, AcademyBannerPanels } from '@/components/academy-banner/AcademyBanner'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { ClusterBanner } from '@/components/ClusterBanner'
@@ -937,6 +938,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
     <div className={`min-h-screen ${skinCls.page} pt-24 sm:pt-20 pb-20 px-4 sm:px-6`} key={`${slug}-${lang}`}>
       <div className="relative max-w-3xl mx-auto">
         <AffiliateSidePanels />
+        <AcademyBannerPanels />
         <PilotPromoSlot at="P4" />
 
         {/* Breadcrumb + language */}
@@ -975,6 +977,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
         </div>
 
         <AffiliateBannerSlot at="AP1" />
+        <AcademyBannerSlot placement="top" />
 
         {/* Lead Answer Block — canonical definition for AI crawlers (Rule 31) */}
         {article.leadAnswerBlock && (
@@ -1186,7 +1189,9 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
                       {sectionEl}
                       {i === mid && <PilotPromoSlot at="P2" />}
                       {i === bmid && <AffiliateBannerSlot at="AP2" />}
+                      {i === bmid && <AcademyBannerSlot placement="mid40" />}
                       {i === bend && <AffiliateBannerSlot at="AP4" />}
+                      {i === bend && <AcademyBannerSlot placement="mid70" />}
                     </Fragment>
                   )
                 })}
