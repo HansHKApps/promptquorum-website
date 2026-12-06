@@ -170,6 +170,10 @@ check('banner index by text weight: 40% and 70% land on different sections', (()
     const hasBrand = DEVICE_SHOPS.some((r) => r.device === d.key && r.kind === 'brand')
     check(`device ${d.key} ${c}/${l}: ${hasBrand ? 'brand site' : 'country shop (no brand row)'}`, x?.step === (hasBrand ? 'brand' : 'country-shop') && x.destination.startsWith('https://') && !x.hasTag, JSON.stringify(x))
   }
+  { const de = resolveDevice('aqara-fp2', 'DE', 'en'), us = resolveDevice('aqara-fp2', 'US', 'de'), jp = resolveDevice('aqara-fp2', 'JP', 'en')
+    check('region by visitor country, not page language: DE visitor on EN page gets /de/', !!de?.destination.includes('aqara.com/de/'), JSON.stringify(de))
+    check('region by visitor country: US visitor on DE page gets /us/', !!us?.destination.includes('aqara.com/us/'), JSON.stringify(us))
+    check('region by visitor country: JP visitor gets /jp/', !!jp?.destination.includes('aqara.com/jp/'), JSON.stringify(jp)) }
   const noBrand = resolveDevice('beelink-ser8', 'DE', 'de', [])
   check('device without brand row: falls back to the country shop with the device name as search term', noBrand?.step === 'country-shop' && noBrand.resolved?.country === 'DE', JSON.stringify(noBrand))
   const am = resolveDevice('beelink-ser8', 'SA', 'ar', [])

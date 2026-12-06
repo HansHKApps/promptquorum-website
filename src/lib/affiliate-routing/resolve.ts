@@ -10,7 +10,7 @@ export const COUNTRY_LANG: Record<string, RoutingLang> = {
   AR: 'es', CL: 'es', CO: 'es', PE: 'es', UY: 'es', PY: 'es', BO: 'es', EC: 'es', VE: 'es',
 }
 /** Existing behaviour: the page language decides the market (src/lib/affiliate-banners/markets.ts). zh and ar have no country market. */
-const LANG_COUNTRY: Record<string, string | null> = { en: 'US', de: 'DE', fr: 'FR', ja: 'JP', ko: 'KR', es: 'ES', pt: 'BR', zh: null, ar: null }
+export const LANG_COUNTRY: Record<string, string | null> = { en: 'US', de: 'DE', fr: 'FR', ja: 'JP', ko: 'KR', es: 'ES', pt: 'BR', zh: null, ar: null }
 
 /** Country code or null. null, '', 'ZZ', 'T1' (Tor), 'XX' and anything that is not two letters count as unknown. */
 export function normaliseCountry(c: string | null | undefined): string | null {

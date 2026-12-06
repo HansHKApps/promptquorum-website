@@ -5,7 +5,7 @@
 //                  then the brand's own site, then the visitor country's shop for the device's category with the device name as search term.
 // The data lives in Heisenberg OS (migration 042, screen 13.8 Devices). Brand links: never add a path that was not seen in use or opened by a person.
 import { DEVICE_DATA } from './devices.generated'
-import { resolveDestination } from './resolve'
+import { LANG_COUNTRY, resolveDestination } from './resolve'
 import type { Resolved, RoutingLang } from './types'
 
 export interface Device { key: string; name: string; brand: string; topic: string; offer: string; query: string; /** other names a page uses for the same device */ aliases: string[] }
@@ -42,9 +42,10 @@ export interface ResolvedDevice { destination: string; step: DeviceStep; hasTag:
 export function resolveDevice(deviceKey: string, countryCode: string | null, pageLang: string, rows: readonly DeviceShopRow[] = DEVICE_SHOPS): ResolvedDevice | null {
   const device = deviceByKey(deviceKey)
   if (!device) return null
-  const country = (countryCode ?? '').trim().toUpperCase()
-  const mine = rows.filter((r) => r.device === deviceKey && (r.country === null || r.country === country) && (r.lang === null || r.lang === pageLang))
-  const pick = (kind: DeviceShopRow['kind']) => mine.filter((r) => r.kind === kind).sort((a, b) => Number(b.country !== null) - Number(a.country !== null) || Number(b.lang !== null) - Number(a.lang !== null))[0]
+  // Region = the visitor's IP country (owner 2026-12-06). The page language only stands in when the country is unknown.
+  const country = (countryCode ?? '').trim().toUpperCase() || (LANG_COUNTRY[pageLang] ?? '')
+  const mine = rows.filter((r) => r.device === deviceKey && (r.country === null || r.country === country))
+  const pick = (kind: DeviceShopRow['kind']) => mine.filter((r) => r.kind === kind).sort((a, b) => Number(b.country !== null) - Number(a.country !== null))[0]
   const contract = mine.filter((r) => r.kind === 'contract' && r.tag).sort((a, b) => Number(b.country !== null) - Number(a.country !== null))[0]
   if (contract) return { destination: contract.url, step: 'contract', hasTag: true, device, resolved: null }
   const brand = pick('brand')
