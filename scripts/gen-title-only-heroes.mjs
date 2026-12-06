@@ -11,6 +11,7 @@ const ROOT = path.resolve(import.meta.dirname, '..')
 const PAGES = [
   ['private-local-ai-for-business', 'private-local-ai-for-business-overview-hero'],
   ['how-much-unified-memory-for-local-llm', 'how-much-unified-memory-for-local-llm-tier-fit-chart-hero'],
+  ['best-smart-home-devices-2026', 'best-smart-home-devices-2026-overview-hero', 'smart-home'],
 ]
 const LANGS = ['en', 'de', 'es', 'fr', 'ja', 'pt', 'ar', 'zh', 'ko']
 const FONTS = {
@@ -20,8 +21,8 @@ const FONTS = {
   ar: '"SF Arabic", "Geeza Pro"',
 }
 
-function readTitles(slug) {
-  const file = `src/lib/local-llms/articles/${slug}.ts`
+function readTitles(slug, cluster = 'local-llms') {
+  const file = `src/lib/${cluster}/articles/${slug}.ts`
   const sf = ts.createSourceFile(file, fs.readFileSync(path.join(ROOT, file), 'utf8'), ts.ScriptTarget.Latest, true)
   const titles = {}
   const visit = (node) => {
@@ -48,8 +49,8 @@ footer{position:absolute;bottom:36px;inset-inline-end:80px;font-size:22px;color:
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1200, height: 675 } })
 const problems = []
-for (const [slug, image] of PAGES) {
-  const titles = readTitles(slug)
+for (const [slug, image, cluster] of PAGES) {
+  const titles = readTitles(slug, cluster)
   for (const lang of LANGS) {
     if (!titles[lang]) { problems.push(`${lang}: no title`); continue }
     await page.setContent(html(lang, titles[lang]), { waitUntil: 'load' })
