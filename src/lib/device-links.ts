@@ -31,7 +31,7 @@ function bundleFromUrl(url: string): Device | null {
   if (!t) return null
   const key = t.includes('threadripper') ? 'professional-workstation-build'
     : t.includes('4090') && t.includes('9950x') ? 'recommended-workstation-build'
-    : t.includes('3090') && /budget|7700x|64gb/.test(t) ? 'budget-workstation-build' : null
+    : t.includes('3090') && (t === 'rtx 3090' || /budget|7700x|64gb/.test(t)) ? 'budget-workstation-build' : null
   return key ? DEVICES.find((d) => d.key === key) ?? null : null
 }
 
