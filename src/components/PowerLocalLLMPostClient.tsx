@@ -28,7 +28,6 @@ import { LLMImageSelector } from '@/components/local-llms/LLMImageSelector'
 import { AffiliateLink } from '@/components/AffiliateLink'
 import { AffiliateLinkGroup } from '@/components/AffiliateLinkGroup'
 import { PictureButtonsContext } from '@/components/PictureButtonsContext'
-import { PICTURE_BUTTON_PAGES } from '@/lib/picture-buttons'
 import { affiliateDisclosureFor, hasMonetisedAffiliateLinks, SPONSORED_LABEL } from '@/lib/tracking/affiliate'
 import { VramCalculator } from '@/components/VramCalculator'
 import dynamic from 'next/dynamic'
@@ -1965,7 +1964,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
 
 export function PowerLocalLLMPostClient(props: Props) {
   return (
-    <PictureButtonsContext.Provider value={PICTURE_BUTTON_PAGES.has(props.slug)}>
+    <PictureButtonsContext.Provider value={true}>
       <PowerLocalLLMPostContent {...props} />
     </PictureButtonsContext.Provider>
   )
