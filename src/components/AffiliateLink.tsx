@@ -113,6 +113,7 @@ export function AffiliateLink({
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     trackAffiliateClick({
+      format: e.currentTarget.classList.contains('affiliate-picture-button') ? 'picture' : 'text',
       placement: e.currentTarget.dataset.placement,
       url: resolvedUrl,
       productName: resolvedName,
