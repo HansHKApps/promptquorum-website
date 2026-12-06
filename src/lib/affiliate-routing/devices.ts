@@ -3,7 +3,8 @@
 //  2. SHOPS        brand sites (below, brand rows) and the country shops that already exist in the routing table (data.generated.ts, per category offer).
 //  3. DEVICE_SHOPS the match: for ONE device, which shop link to use. Order of choice (owner 2026-12-06): contract shop (tagged row) first,
 //                  then the brand's own site, then the visitor country's shop for the device's category with the device name as search term.
-// Brand rows below are the product URLs the site already used in its articles. Never add a path that was not seen in use or opened by a person.
+// The data lives in Heisenberg OS (migration 042, screen 13.8 Devices). Brand links: never add a path that was not seen in use or opened by a person.
+import { DEVICE_DATA } from './devices.generated'
 import { resolveDestination } from './resolve'
 import type { Resolved, RoutingLang } from './types'
 
@@ -23,22 +24,14 @@ export interface DeviceShopRow {
   source: string
 }
 
-export const DEVICES: readonly Device[] = [
-  { key: 'beelink-ser8', name: 'SER8', brand: 'Beelink', topic: 'mini-pcs', offer: 'mini-pc', query: 'Beelink SER8' },
-  { key: 'beelink-eq14', name: 'EQ14', brand: 'Beelink', topic: 'mini-pcs', offer: 'mini-pc', query: 'Beelink EQ14' },
-  { key: 'gmktec-g3-plus', name: 'G3 Plus', brand: 'GMKtec', topic: 'mini-pcs', offer: 'mini-pc', query: 'GMKtec G3 Plus' },
-  { key: 'minisforum-um890-pro', name: 'UM890 Pro', brand: 'Minisforum', topic: 'mini-pcs', offer: 'mini-pc', query: 'Minisforum UM890 Pro' },
-  { key: 'geekom-a9-max', name: 'A9 Max', brand: 'GEEKOM', topic: 'mini-pcs', offer: 'mini-pc', query: 'GEEKOM A9 Max' },
-]
+export interface DeviceData {
+  devices: { key: string; name: string; brand: string; topic: string; offer: string; query: string; status: 'draft' | 'confirmed' }[]
+  shops: { device: string; kind: 'brand' | 'contract'; country: string | null; lang: RoutingLang | null; url: string; tag: string | null; source: string; status: 'draft' | 'confirmed' }[]
+}
 
-const SRC = 'product URL used in src/lib/smart-home/articles/best-mini-pc-home-assistant-local-ai.ts (2026-12-06)'
-export const DEVICE_SHOPS: readonly DeviceShopRow[] = [
-  { device: 'beelink-ser8', kind: 'brand', country: null, lang: null, url: 'https://www.bee-link.com/products/beelink-ser8-8845hs', tag: null, source: SRC },
-  { device: 'beelink-eq14', kind: 'brand', country: null, lang: null, url: 'https://www.bee-link.com/products/beelink-eq14-n150', tag: null, source: SRC },
-  { device: 'gmktec-g3-plus', kind: 'brand', country: null, lang: null, url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', tag: null, source: SRC },
-  { device: 'minisforum-um890-pro', kind: 'brand', country: null, lang: null, url: 'https://www.minisforum.com/products/minisforum-um890-pro', tag: null, source: SRC },
-  { device: 'geekom-a9-max', kind: 'brand', country: null, lang: null, url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', tag: null, source: SRC },
-]
+// The data is NOT kept here: it comes from Heisenberg OS (13.8, Devices) through devices.generated.ts (export_routing.py).
+export const DEVICES: readonly Device[] = DEVICE_DATA.devices.map(({ key, name, brand, topic, offer, query }) => ({ key, name, brand, topic, offer, query }))
+export const DEVICE_SHOPS: readonly DeviceShopRow[] = DEVICE_DATA.shops.map(({ device, kind, country, lang, url, tag, source }) => ({ device, kind, country, lang, url, tag, source }))
 
 export const deviceByKey = (key: string): Device | undefined => DEVICES.find((d) => d.key === key)
 
