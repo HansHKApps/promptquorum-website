@@ -26,3 +26,7 @@ Our own advertising for Ask Hans on 50 article page groups (English path + 8 loc
 ## Wave 2 (2026-12-06)
 
 Owner asked for "250 more pages, random selection, all 9 languages". Only 43 pages are left with no banner of any kind and no control role (914 slugs: 202 promo, 142 affiliate, 250 Academy, 251 controls, 50 Ask Hans wave 1), so 250 was not possible without removing controls or stacking banners. Owner chose: use the 43, random. Seeded random pick (seed 20261206), all 43 top strip; 17 random non-prompt-engineering pages also get mid40 + mid70 and a side panel (9 left / 8 right); variants continue C,D,A,B (totals A24 B23 C23 D23). Entries carry `wave: 2`. No controls for wave 2 (pool empty). Read the waves separately; wave 2 is a random sample of low-traffic leftovers.
+
+## Wave 3 (2026-12-06)
+
+Owner: "don't need so many control pages". 207 former Academy controls (198 from Academy wave 2, 9 from wave 1) became Ask Hans groups, so wave 2 + 3 = 250 new pages. Seeded random (seed 20261207); all get the top strip; 83 random pages also mid40 + mid70 and a side panel (42 left / 41 right); variants continue B,C,D,A (totals A75 B75 C75 D75). Entries carry `wave: 3`. Academy wave 2 now has no controls and Academy wave 1 has 9 of its 18; Ask Hans keeps its 35 controls. Read waves separately.

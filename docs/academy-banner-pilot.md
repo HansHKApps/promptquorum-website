@@ -36,3 +36,7 @@ Distinct from the Academy promo slot (`academy_promo_*`), so the two are never m
 
 ## Ending / deploying
 Deploy stays on demand: after the owner says deploy, run `scripts/deploy.sh` and the `seo:log --mark-deployed` step from CLAUDE.md. Set the pilot flag in Vercel (Production) only after the launch gate is confirmed.
+
+## Controls reduced (2026-12-06)
+
+Owner: "don't need so many control pages". 207 Academy controls (198 of wave 2, 9 of wave 1) were handed to the Ask Hans pilot (wave 3). Academy now has 9 controls (wave 1 only); wave 2 has none.

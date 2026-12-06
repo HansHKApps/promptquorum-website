@@ -28,11 +28,15 @@ const fail = (m) => errors.push(m)
 const LOCALES = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 
 const all = Object.entries(G)
+const cnt = (arr, f) => arr.filter(([, e]) => f(e)).length
 const entries = all.filter(([, e]) => !e.wave)
 const w2 = all.filter(([, e]) => e.wave === 2)
+const w3 = all.filter(([, e]) => e.wave === 3)
+if (w3.length !== 207) fail(`expected 207 wave 3 groups, got ${w3.length}`)
+if (cnt(w3, (e) => e.mid40 && e.mid70) !== 83 || cnt(w3, (e) => e.mid40 || e.mid70) !== 83) fail('wave 3: expected 83 groups with mid40+mid70')
+if (cnt(w3, (e) => e.panel === 'left') !== 42 || cnt(w3, (e) => e.panel === 'right') !== 41) fail('wave 3: expected 42 left + 41 right panels')
 if (entries.length !== 50) fail(`expected 50 wave 1 groups, got ${entries.length}`)
 if (w2.length !== 43) fail(`expected 43 wave 2 groups, got ${w2.length}`)
-const cnt = (arr, f) => arr.filter(([, e]) => f(e)).length
 if (cnt(entries, (e) => e.mid40 && e.mid70) !== 20 || cnt(entries, (e) => e.mid40 || e.mid70) !== 20) fail('wave 1: expected 20 groups with mid40+mid70')
 if (cnt(entries, (e) => e.panel === 'left') !== 10 || cnt(entries, (e) => e.panel === 'right') !== 10) fail('wave 1: expected 10 left + 10 right panels')
 if (cnt(w2, (e) => e.mid40 && e.mid70) !== 17 || cnt(w2, (e) => e.mid40 || e.mid70) !== 17) fail('wave 2: expected 17 groups with mid40+mid70')
@@ -85,4 +89,4 @@ for (const l of LOCALES) for (const f of ['own', 'open']) if (!ASK_HANS_BANNER_U
 if (ASK_HANS_BANNER_MARKER !== 'ASK HANS') fail('marker must be ASK HANS')
 
 if (errors.length) { console.error(`FAIL (${errors.length})\n- ` + errors.join('\n- ')); process.exit(1) }
-console.log(`OK: ${all.length} groups (${entries.length} + ${w2.length}) (${mids} with mid banners, ${L}+${Rr} panels), variants ${JSON.stringify(vc)}, ${Object.keys(C).length} controls, copy complete in 9 locales.`)
+console.log(`OK: ${all.length} groups (${entries.length} + ${w2.length} + ${w3.length}) (${mids} with mid banners, ${L}+${Rr} panels), variants ${JSON.stringify(vc)}, ${Object.keys(C).length} controls, copy complete in 9 locales.`)
