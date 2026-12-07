@@ -1390,6 +1390,7 @@ const HUB_THEMES: Array<{
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
       'diffusionbee-review',
+      'diffusionbear-review',
       'easy-diffusion-review',
       'stable-diffusion-forge-review',
       'radiant-canvas',

@@ -9636,9 +9636,17 @@
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "diffusionbear-review",
+        "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
+        "url": "/power-local-llm/diffusionbear-review",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Easy Diffusion": {
@@ -10697,6 +10705,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "diffusionbear-review",
+        "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
+        "url": "/power-local-llm/diffusionbear-review",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pocketbot-review",
         "title": "Pocketbot Review: Private AI Chat on iPhone and iPad",
         "url": "/power-local-llm/pocketbot-review",
@@ -10734,17 +10750,9 @@
         "url": "/local-llms/chatbox-review",
         "dateModified": "2026-11-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "loci-ai-review-offline-local-ai",
-        "title": "Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows",
-        "url": "/power-local-llm/loci-ai-review-offline-local-ai",
-        "dateModified": "2026-11-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 29,
     "capped": true
   },
   "FluidVoice": {
@@ -17085,6 +17093,28 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "DiffusionBear": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "diffusionbear-review",
+        "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
+        "url": "/power-local-llm/diffusionbear-review",
+        "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Amical": {
