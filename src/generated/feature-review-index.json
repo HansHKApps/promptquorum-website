@@ -1984,6 +1984,11 @@
     "urlSlug": "pocketbot-review",
     "url": "/power-local-llm/pocketbot-review"
   },
+  "chocky": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chocky-review",
+    "url": "/power-local-llm/chocky-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",

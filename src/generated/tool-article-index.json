@@ -10,18 +10,18 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-amd-gpus-local-llm",
-        "title": "Best AMD GPU for Local LLMs and AI Inference",
-        "url": "/local-llms/best-amd-gpus-local-llm",
-        "dateModified": "2026-12-05",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-amd-gpus-local-llm",
+        "title": "Best AMD GPU for Local LLMs and AI Inference",
+        "url": "/local-llms/best-amd-gpus-local-llm",
         "dateModified": "2026-12-05",
         "tier": "about"
       },
@@ -96,6 +96,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-amd-gpus-local-llm",
         "title": "Best AMD GPU for Local LLMs and AI Inference",
@@ -108,14 +116,6 @@
         "slug": "best-amd-mini-pc-local-llm-2026",
         "title": "Best AMD Mini PC for Local LLMs 2026: Ryzen AI Max+ 395 Compared",
         "url": "/local-llms/best-amd-mini-pc-local-llm-2026",
-        "dateModified": "2026-12-05",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-05",
         "tier": "about"
       },
@@ -186,7 +186,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -444,7 +444,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -888,7 +888,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -2156,7 +2156,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -2298,7 +2298,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "mentioned"
       },
       {
@@ -6060,7 +6060,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -6146,7 +6146,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -6270,7 +6270,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -6356,7 +6356,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -6442,7 +6442,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -6990,7 +6990,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -10684,7 +10684,15 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "chocky-review",
+        "title": "Chocky Review: Offline Local AI Assistant for iPhone and Mac",
+        "url": "/power-local-llm/chocky-review",
+        "dateModified": "2026-12-07",
         "tier": "mentioned"
       },
       {
@@ -10734,17 +10742,9 @@
         "url": "/power-local-llm/loci-ai-review-offline-local-ai",
         "dateModified": "2026-11-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "minutes-review",
-        "title": "Minutes Review: Free Open-Source Meeting, Voice Memo and Dictation Memory for AI Agents",
-        "url": "/power-local-llm/minutes-review",
-        "dateModified": "2026-11-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 27,
+    "totalCount": 28,
     "capped": true
   },
   "FluidVoice": {
@@ -10998,7 +10998,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -11036,7 +11036,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -11074,7 +11074,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -11128,7 +11128,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -11652,7 +11652,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -14790,7 +14790,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "mentioned"
       },
       {
@@ -16472,7 +16472,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -16714,7 +16714,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -17042,7 +17042,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -17055,6 +17055,28 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Chocky": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chocky-review",
+        "title": "Chocky Review: Offline Local AI Assistant for iPhone and Mac",
+        "url": "/power-local-llm/chocky-review",
+        "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-07",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Amical": {

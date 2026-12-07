@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -100,6 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon: Free Open-Source Chat on Apple MLX (No Release Since Early 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: Paid-Once Offline Chat (Not Benchmarked)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: Private AI Chat with a One-Time Pro Purchase (Not Benchmarked)', anchor: '#pocketbot' },
+      { label: 'Chocky: Offline Assistant with the Model Built In (Not Benchmarked)', anchor: '#chocky' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -444,6 +445,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky: Offline Assistant with the Model Built In (Not Benchmarked)',
+        content:
+          '**Chocky is a $0.99 iPhone, iPad and Mac assistant that carries a small local AI model inside its 3.8 GB download.** It was added after the main comparison, so it is not in the speed figures and was not part of our testing.',
+        items: [
+          '**Built in:** Qwen3 0.6B, a voice and an offline encyclopedia, per the maker, so it answers in airplane mode right after install. Larger models (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) are optional downloads, and a .gguf file you already have can be added.',
+          '**Features:** Voice questions and spoken answers, offline translation, camera identification of plants and animals, nearby messaging over Bluetooth, calendar, reminders and notes, and an Apple Watch app since version 1.2.',
+          '**Requirements and price:** iOS 17 or later. $0.99 once in the US, with Family Sharing and no subscription; about 3.78 GB, so install on Wi-Fi.',
+          '**Privacy and licence:** The policy says questions, voice and files stay on the device, with optional internet features (weather, news, email, area chat) that can be switched off. It is closed source.',
+          '**Install path:** App Store. First released on 15 November 2026; the App Store lists version 1.2, updated on 1 December 2026, with 2 US ratings at the check.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing, the maker’s website and its privacy policy; the maker contacted PromptQuorum and says the app is its own product, and we have not timed Chocky on our test phones. The maker’s seven-model test is its own numbers, not ours. Full notes: [Chocky review](/power-local-llm/chocky-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: Chat Client for Your Ollama or LM Studio Server (Not Benchmarked)',
@@ -727,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -818,6 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon: kostenloser Open-Source-Chat auf Apple MLX (kein Release seit Anfang 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: Offline-Chat im Einmalkauf (nicht gemessen)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: Private KI-Chat-App mit einmaligem Pro-Kauf (nicht gemessen)', anchor: '#pocketbot' },
+      { label: 'Chocky: Offline-Assistent mit eingebautem Modell (nicht gemessen)', anchor: '#chocky' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1162,6 +1183,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky: Offline-Assistent mit eingebautem Modell (nicht gemessen)',
+        content:
+          '**Chocky ist ein Assistent für iPhone, iPad und Mac für 0,99 $, der ein kleines lokales KI-Modell im 3,8-GB-Download mitbringt.** Er wurde nach dem Hauptvergleich ergänzt, steckt daher nicht in den Geschwindigkeitswerten und war nicht Teil unserer Tests.',
+        items: [
+          '**Eingebaut:** laut Anbieter Qwen3 0.6B, eine Stimme und eine Offline-Enzyklopädie, sodass er gleich nach der Installation im Flugmodus antwortet. Größere Modelle (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) sind optionale Downloads, und eine vorhandene .gguf-Datei lässt sich hinzufügen.',
+          '**Funktionen:** Sprachfragen und gesprochene Antworten, Offline-Übersetzung, Pflanzen- und Tiererkennung mit der Kamera, Nachrichten an Personen in der Nähe per Bluetooth, Kalender, Erinnerungen und Notizen sowie seit Version 1.2 eine Apple-Watch-App.',
+          '**Voraussetzungen und Preis:** iOS 17 oder neuer. Einmalig 0,99 $ in den USA, mit Familienfreigabe und ohne Abonnement; etwa 3,78 GB, also per WLAN installieren.',
+          '**Datenschutz und Lizenz:** Laut Richtlinie bleiben Fragen, Stimme und Dateien auf dem Gerät, dazu kommen optionale Internetfunktionen (Wetter, Nachrichten, E-Mail, Gebietschat), die sich abschalten lassen. Der Quellcode ist geschlossen.',
+          '**Installationsweg:** App Store. Erstveröffentlichung am 15. November 2026; der App Store nennt Version 1.2, aktualisiert am 1. Dezember 2026, mit 2 Bewertungen in den USA bei der Prüfung.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website des Anbieters und seiner Datenschutzerklärung; der Anbieter hat PromptQuorum kontaktiert und sagt, die App sei sein eigenes Produkt, und wir haben Chocky nicht auf unseren Test-Handys gemessen. Der Test mit sieben Modellen sind die eigenen Zahlen des Anbieters, nicht unsere. Ausführliche Notizen: [Chocky Rezension](/de/power-local-llm/chocky-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: Chat-Client für Ihren Ollama- oder LM-Studio-Server (nicht gemessen)',
@@ -1453,7 +1493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -1544,6 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon：Apple MLX上で動く無料オープンソースのチャット（2025年初頭以降リリースなし）', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI:買い切りのオフラインチャット(未計測)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot：買い切りProのプライベートAIチャット（未計測）', anchor: '#pocketbot' },
+      { label: 'Chocky：モデル内蔵のオフラインアシスタント（未計測）', anchor: '#chocky' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -1888,6 +1929,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky：モデル内蔵のオフラインアシスタント（未計測）',
+        content:
+          '**Chockyは、小さなローカルAIモデルを3.8 GBのダウンロードに内蔵した、0.99ドルのiPhone・iPad・Mac向けアシスタントです。**メインの比較の後に追加したため、速度の数値には含まれておらず、当サイトのテスト対象でもありません。',
+        items: [
+          '**内蔵されているもの：**開発元によれば、Qwen3 0.6B、音声、オフライン百科事典で、インストール直後から機内モードでも答えます。より大きなモデル（Qwen3 1.7B、Qwen3.5 4B、Gemma 3n E2B、Qwen3 4B、Ministral 3 3B）は任意のダウンロードで、手元の.ggufファイルも追加できます。',
+          '**機能：**音声での質問と音声での回答、オフライン翻訳、カメラでの植物・動物の判別、Bluetoothでの近くの人へのメッセージ、カレンダー・リマインダー・メモ、そしてバージョン1.2からApple Watchアプリがあります。',
+          '**要件と価格：**iOS 17以降です。米国で0.99ドルの買い切りで、ファミリー共有に対応し、定額課金はありません。約3.78 GBなのでWi-Fiでインストールしてください。',
+          '**プライバシーとライセンス：**ポリシーによれば、質問・音声・ファイルは端末内に留まり、オフにできる任意のインターネット機能（天気、ニュース、メール、エリアチャット）があります。クローズドソースです。',
+          '**インストール方法：**App Store。2026年11月15日に初公開され、App StoreにはVersion 1.2（2026年12月1日更新）と表示され、確認時点の米国での評価は2件でした。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の内容は、App Storeの掲載情報、開発元のウェブサイト、プライバシーポリシーに基づいています。開発元はPromptQuorumに連絡し、自社の製品だと述べており、テスト用のスマートフォンでChockyの速度は計測していません。7つのモデルのテストは開発元自身の数値であり、当サイトのものではありません。詳しくは[Chockyレビュー](/ja/power-local-llm/chocky-review)をご覧ください。',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins:自分のOllama・LM Studioサーバー向けチャットクライアント(未計測)',
@@ -2171,7 +2231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2262,6 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon : chat gratuit et open source sur Apple MLX (aucune version depuis début 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI : chat hors ligne à achat unique (non mesuré)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot : chat IA privé avec achat Pro unique (non mesuré)', anchor: '#pocketbot' },
+      { label: 'Chocky : assistant hors ligne avec modèle intégré (non mesuré)', anchor: '#chocky' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -2606,6 +2667,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky : assistant hors ligne avec modèle intégré (non mesuré)',
+        content:
+          '**Chocky est un assistant à 0,99 $ pour iPhone, iPad et Mac qui embarque un petit modèle d’IA locale dans son téléchargement de 3.8 Go.** Il a été ajouté après la comparaison principale ; il ne figure donc pas dans les chiffres de vitesse et n’a pas fait partie de nos tests.',
+        items: [
+          '**Intégré :** selon l’éditeur, Qwen3 0.6B, une voix et une encyclopédie hors ligne, de sorte qu’il répond en mode avion dès l’installation. Des modèles plus grands (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) sont des téléchargements optionnels, et un fichier .gguf que vous possédez déjà peut être ajouté.',
+          '**Fonctions :** questions vocales et réponses parlées, traduction hors ligne, identification de plantes et d’animaux avec l’appareil photo, messages aux personnes proches par Bluetooth, agenda, rappels et notes, et une app Apple Watch depuis la version 1.2.',
+          '**Configuration et prix :** iOS 17 ou plus récent. 0,99 $ une fois aux États-Unis, avec partage familial et sans abonnement ; environ 3.78 Go, installez donc en Wi-Fi.',
+          '**Vie privée et licence :** selon la politique, les questions, la voix et les fichiers restent sur l’appareil, avec des fonctions internet optionnelles (météo, actualité, messagerie, chat de zone) qui peuvent être désactivées. Le code est fermé.',
+          '**Installation :** App Store. Première publication le 15 novembre 2026 ; l’App Store indique la version 1.2, mise à jour le 1er décembre 2026, avec 2 évaluations aux États-Unis lors de la vérification.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Les informations ci-dessus proviennent de la fiche App Store, du site de l’éditeur et de sa politique de confidentialité ; l’éditeur a contacté PromptQuorum et indique que l’application est son propre produit, et nous n’avons pas chronométré Chocky sur nos téléphones de test. Le test de sept modèles est constitué des chiffres de l’éditeur, pas des nôtres. Notes complètes : [Test de Chocky](/fr/power-local-llm/chocky-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins : client de chat pour votre serveur Ollama ou LM Studio (non mesuré)',
@@ -2889,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2980,6 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon：基于 Apple MLX 的免费开源聊天应用（2025 年初以来无新版本）', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI：一次性付费的离线聊天（未实测）', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot：一次性购买Pro的私密AI聊天（未实测）', anchor: '#pocketbot' },
+      { label: 'Chocky：内置模型的离线助手（未实测）', anchor: '#chocky' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3324,6 +3405,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky：内置模型的离线助手（未实测）',
+        content:
+          '**Chocky是一款0.99美元的iPhone、iPad和Mac助手，在3.8 GB的下载包中内置了小型本地AI模型。**它是在主要对比之后添加的，因此不在速度数据中，也不属于我们的测试范围。',
+        items: [
+          '**内置内容：**据开发者称，包含Qwen3 0.6B、一个语音和离线百科，因此安装后即可在飞行模式下回答。更大的模型（Qwen3 1.7B、Qwen3.5 4B、Gemma 3n E2B、Qwen3 4B、Ministral 3 3B）为可选下载，也可以添加你已有的.gguf文件。',
+          '**功能：**语音提问和语音回答、离线翻译、用相机识别植物和动物、通过蓝牙向附近的人发消息、日历、提醒和笔记，以及自1.2版起的Apple Watch应用。',
+          '**要求与价格：**iOS 17或更新版本。美国区一次性0.99美元，支持家人共享，无需订阅；约3.78 GB，请用Wi-Fi安装。',
+          '**隐私与许可：**据其政策，问题、语音和文件留在设备上，另有可关闭的可选联网功能（天气、新闻、邮件、区域聊天）。应用为闭源。',
+          '**安装方式：**App Store。2026年11月15日首次发布；App Store显示版本1.2，更新于2026年12月1日，核对时美国区有2条评分。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自App Store页面、开发者官网及其隐私政策；开发者联系了PromptQuorum，并称这是其自己的产品，我们也没有在测试手机上测过Chocky的速度。七个模型的测试是开发者自己的数字，不是我们的。完整说明：[Chocky评测](/zh/power-local-llm/chocky-review)。',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins:面向自建 Ollama 或 LM Studio 服务器的聊天客户端(未实测)',
@@ -3607,7 +3707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3698,6 +3798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon: chat gratuito y de código abierto sobre Apple MLX (sin versiones desde principios de 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: chat sin conexión de pago único (sin medir)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: chat de IA privado con compra Pro única (sin medir)', anchor: '#pocketbot' },
+      { label: 'Chocky: asistente sin conexión con el modelo integrado (sin medir)', anchor: '#chocky' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4042,6 +4143,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky: asistente sin conexión con el modelo integrado (sin medir)',
+        content:
+          '**Chocky es un asistente de 0,99 $ para iPhone, iPad y Mac que lleva un pequeño modelo de IA local dentro de su descarga de 3.8 GB.** Se añadió después de la comparación principal, por lo que no está en las cifras de velocidad y no formó parte de nuestras pruebas.',
+        items: [
+          '**Incluido:** según el fabricante, Qwen3 0.6B, una voz y una enciclopedia sin conexión, de modo que responde en modo avión nada más instalarse. Los modelos más grandes (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) son descargas opcionales, y se puede añadir un archivo .gguf que ya tengas.',
+          '**Funciones:** preguntas por voz y respuestas habladas, traducción sin conexión, identificación de plantas y animales con la cámara, mensajes a personas cercanas por Bluetooth, calendario, recordatorios y notas, y una app para Apple Watch desde la versión 1.2.',
+          '**Requisitos y precio:** iOS 17 o posterior. 0,99 $ una vez en Estados Unidos, con Compartir en familia y sin suscripción; unos 3.78 GB, así que instala con Wi-Fi.',
+          '**Privacidad y licencia:** según la política, las preguntas, la voz y los archivos se quedan en el dispositivo, con funciones de internet opcionales (tiempo, noticias, correo, chat de zona) que se pueden desactivar. Es de código cerrado.',
+          '**Instalación:** App Store. Publicada por primera vez el 15 de noviembre de 2026; la App Store indica la versión 1.2, actualizada el 1 de diciembre de 2026, con 2 valoraciones en Estados Unidos en la comprobación.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la App Store, el sitio web del fabricante y su política de privacidad; el fabricante contactó con PromptQuorum y dice que la app es su propio producto, y no hemos medido Chocky en nuestros móviles de prueba. La prueba de siete modelos son cifras del propio fabricante, no nuestras. Notas completas: [Reseña de Chocky](/es/power-local-llm/chocky-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: cliente de chat para tu servidor Ollama o LM Studio (sin medir)',
@@ -4325,7 +4445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4416,6 +4536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon: Apple MLX 기반 무료 오픈소스 채팅 앱(2025년 초 이후 릴리스 없음)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: 1회 구매형 오프라인 채팅(미측정)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: 일회성 Pro 구매형 비공개 AI 채팅(미측정)', anchor: '#pocketbot' },
+      { label: 'Chocky: 모델 내장 오프라인 어시스턴트(미측정)', anchor: '#chocky' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -4762,6 +4883,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky: 모델 내장 오프라인 어시스턴트(미측정)',
+        content:
+          '**Chocky는 작은 로컬 AI 모델을 3.8 GB 다운로드에 담은 0.99달러짜리 iPhone·iPad·Mac 어시스턴트입니다.** 주요 비교 이후에 추가되었으므로 속도 수치에 포함되어 있지 않으며 저희 테스트 대상도 아니었습니다.',
+        items: [
+          '**내장된 것:** 개발사에 따르면 Qwen3 0.6B, 음성, 오프라인 백과사전이 들어 있어 설치 직후부터 비행기 모드에서도 답합니다. 더 큰 모델(Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B)은 선택 다운로드이며, 이미 가진 .gguf 파일도 추가할 수 있습니다.',
+          '**기능:** 음성 질문과 음성 답변, 오프라인 번역, 카메라로 식물·동물 식별, 블루투스로 주변 사람에게 메시지 보내기, 캘린더·미리 알림·메모, 그리고 버전 1.2부터 Apple Watch 앱이 있습니다.',
+          '**요구 사항과 가격:** iOS 17 이상입니다. 미국에서 일회성 0.99달러이며 가족 공유를 지원하고 구독이 없습니다. 약 3.78 GB이므로 Wi-Fi로 설치하십시오.',
+          '**개인정보와 라이선스:** 정책에 따르면 질문, 음성, 파일은 기기에 남으며, 끌 수 있는 선택적 인터넷 기능(날씨, 뉴스, 이메일, 지역 채팅)이 있습니다. 클로즈드 소스입니다.',
+          '**설치 경로:** App Store. 2026년 11월 15일에 처음 출시되었으며, App Store에는 버전 1.2(2026년 12월 1일 업데이트)가 표시되고 확인 시점의 미국 평점은 2건이었습니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 목록, 개발사 웹사이트, 개인정보 처리방침에 근거합니다. 개발사가 PromptQuorum에 연락해 자사 제품이라고 밝혔으며, 테스트용 휴대폰에서 Chocky의 속도를 측정하지 않았습니다. 모델 7개 테스트는 개발사 자체 수치이며 저희 수치가 아닙니다. 자세한 내용: [Chocky 리뷰](/ko/power-local-llm/chocky-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: 직접 운영하는 Ollama·LM Studio 서버용 채팅 클라이언트(미측정)',
@@ -5048,7 +5188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5139,6 +5279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon: chat gratuito e de código aberto sobre Apple MLX (sem versões desde o início de 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: chat offline de pagamento único (não medido)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: chat de IA privado com compra Pro única (não medido)', anchor: '#pocketbot' },
+      { label: 'Chocky: assistente offline com modelo embutido (não medido)', anchor: '#chocky' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -5483,6 +5624,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky: assistente offline com modelo embutido (não medido)',
+        content:
+          '**O Chocky é um assistente de US$ 0,99 para iPhone, iPad e Mac que traz um pequeno modelo de IA local dentro do download de 3.8 GB.** Foi adicionado depois da comparação principal, por isso não está nos números de velocidade e não fez parte dos nossos testes.',
+        items: [
+          '**Incluído:** segundo o fabricante, o Qwen3 0.6B, uma voz e uma enciclopédia offline, de modo que responde no modo avião logo após a instalação. Modelos maiores (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) são downloads opcionais, e dá para adicionar um arquivo .gguf que você já tenha.',
+          '**Recursos:** perguntas por voz e respostas faladas, tradução offline, identificação de plantas e animais pela câmera, mensagens a pessoas próximas por Bluetooth, agenda, lembretes e notas, e um app para Apple Watch desde a versão 1.2.',
+          '**Requisitos e preço:** iOS 17 ou mais recente. US$ 0,99 uma vez nos Estados Unidos, com Compartilhamento Familiar e sem assinatura; cerca de 3.78 GB, então instale pelo Wi-Fi.',
+          '**Privacidade e licença:** segundo a política, perguntas, voz e arquivos ficam no aparelho, com recursos de internet opcionais (clima, notícias, e-mail, chat da região) que podem ser desligados. É de código fechado.',
+          '**Instalação:** App Store. Lançado em 15 de novembro de 2026; a App Store mostra a versão 1.2, atualizada em 1º de dezembro de 2026, com 2 avaliações nos Estados Unidos na verificação.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Os dados acima vêm da página da App Store, do site do fabricante e da política de privacidade; o fabricante contatou a PromptQuorum e diz que o app é um produto dele, e não medimos o Chocky em nossos celulares de teste. O teste com sete modelos são números do próprio fabricante, não nossos. Notas completas: [Análise do Chocky](/pt/power-local-llm/chocky-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: cliente de chat para o seu servidor Ollama ou LM Studio (não medido)',
@@ -5766,7 +5926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5857,6 +6017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'fullmoon: دردشة مجانية مفتوحة المصدر على Apple MLX (بلا إصدارات منذ مطلع 2025)', anchor: '#fullmoon' },
       { label: 'Cloak: Local AI: دردشة دون اتصال بشراء لمرة واحدة (لم يُقَس)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: دردشة ذكاء اصطناعي خاصة بشراء Pro لمرة واحدة (لم يُقَس)', anchor: '#pocketbot' },
+      { label: 'Chocky: مساعد دون اتصال بنموذج مدمج (لم يُقَس)', anchor: '#chocky' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -6198,6 +6359,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'جاءت التفاصيل أعلاه من صفحة App Store وموقع الجهة المطوّرة وسياسة الخصوصية والشروط؛ لم نتواصل مع المطوّر ولم نقِس سرعة Pocketbot على هواتف الاختبار لدينا. ملاحظات كاملة: [مراجعة Pocketbot](/ar/power-local-llm/pocketbot-review).',
+          },
+        ],
+      },
+      chocky: {
+        id: 'chocky',
+        title: 'Chocky: مساعد دون اتصال بنموذج مدمج (لم يُقَس)',
+        content:
+          '**Chocky مساعد بسعر 0.99 دولار لأجهزة iPhone وiPad وMac يحمل نموذج ذكاء اصطناعي محليًا صغيرًا داخل تنزيله البالغ 3.8 GB.** أُضيف بعد المقارنة الرئيسية، فليس ضمن أرقام السرعة ولم يكن جزءًا من اختباراتنا.',
+        items: [
+          '**المدمج:** بحسب الجهة المطوّرة، نموذج Qwen3 0.6B وصوت وموسوعة دون اتصال، فيجيب في وضع الطيران بعد التثبيت مباشرة. أما النماذج الأكبر (Qwen3 1.7B وQwen3.5 4B وGemma 3n E2B وQwen3 4B وMinistral 3 3B) فتنزيلات اختيارية، ويمكن إضافة ملف .gguf لديك بالفعل.',
+          '**الميزات:** أسئلة صوتية وإجابات منطوقة، وترجمة دون اتصال، والتعرف على النباتات والحيوانات بالكاميرا، ومراسلة الأشخاص القريبين عبر Bluetooth، وتقويم وتذكيرات وملاحظات، وتطبيق لـ Apple Watch منذ الإصدار 1.2.',
+          '**المتطلبات والسعر:** iOS 17 أو أحدث. 0.99 دولار لمرة واحدة في الولايات المتحدة، مع المشاركة العائلية ودون اشتراك؛ ونحو 3.78 GB، فثبّته عبر Wi-Fi.',
+          '**الخصوصية والترخيص:** بحسب السياسة تبقى الأسئلة والصوت والملفات على الجهاز، مع ميزات إنترنت اختيارية (الطقس والأخبار والبريد ودردشة المنطقة) يمكن إيقافها. التطبيق مغلق المصدر.',
+          '**طريقة التثبيت:** App Store. صدر أول مرة في 15 نوفمبر 2026؛ ويذكر App Store الإصدار 1.2 المحدَّث في 1 ديسمبر 2026، مع تقييمين في الولايات المتحدة وقت الفحص.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'التفاصيل أعلاه مأخوذة من صفحة App Store وموقع الجهة المطوّرة وسياسة خصوصيتها؛ وقد تواصلت الجهة المطوّرة مع PromptQuorum وتقول إن التطبيق منتجها الخاص، ولم نقِس سرعة Chocky على هواتف الاختبار لدينا. واختبار النماذج السبعة أرقام الجهة المطوّرة نفسها وليست أرقامنا. ملاحظات كاملة: [مراجعة Chocky](/ar/power-local-llm/chocky-review).',
           },
         ],
       },
