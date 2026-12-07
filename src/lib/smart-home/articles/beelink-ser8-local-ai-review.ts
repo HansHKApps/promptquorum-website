@@ -20,9 +20,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'The Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) is the best-value mini PC for a local-AI smart home in 2026 — the 32 GB / 1 TB configuration runs Home Assistant, Frigate, Whisper, and a 7B model on Ollama on one quiet box; the official Beelink store lists the 24 GB / 1 TB configuration at a $799 list price (checked 2026-10-25), and 32 GB configurations should be checked on the current listing. This review verifies every spec against Beelink and independent sources, sets honest expectations for local-LLM speed as estimates rather than measured benchmarks, and covers what changed since launch — including Beelink\'s newer SER9 and SER10 lines.',
     metaDescription:
-      'Beelink SER8 32GB runs Home Assistant, Frigate + a 7B local LLM on one box. Ryzen 7 8845HS · $799 list (24GB/1TB) · 32GB vs 64GB verdict inside.',
+      'Beelink SER8 runs Home Assistant, Frigate + a 7B local LLM on one box. Ryzen 7 8845HS · $799 list for the 24GB/1TB config · 32GB vs 64GB verdict inside.',
     twitterDescription:
-      'Beelink SER8 32GB runs Home Assistant, Frigate, Whisper, and a 7B local LLM on one quiet box. Ryzen 7 8845HS, Radeon 780M — $799 list (24GB/1TB). 32GB vs 64GB: which config to buy, broken down.',
+      'Beelink SER8 runs Home Assistant, Frigate, Whisper, and a 7B local LLM on one quiet box. Ryzen 7 8845HS, Radeon 780M — $799 list for the 24GB/1TB config. 32GB vs 64GB: which config to buy, broken down.',
     readTime: '9 min read',
     educationalLevel: 'Intermediate',
     audience: 'Buyers choosing a value mini PC for Home Assistant and a local LLM',
@@ -471,9 +471,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Der Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) ist der Mini-PC mit dem besten Preis-Leistungs-Verhältnis für ein lokales KI-Smart-Home im Jahr 2026 — die Konfiguration mit 32 GB / 1 TB betreibt Home Assistant, Frigate, Whisper und ein 7B-Modell auf Ollama auf einer leisen Box; der offizielle Beelink-Store führt die Konfiguration mit 24 GB / 1 TB zu einem Listenpreis von 799 $ (offizieller US-Store-Listenpreis, geprüft am 2026-10-25; Preise in Deutschland weichen ab), für 32-GB-Konfigurationen den aktuellen Eintrag prüfen. Diese Rezension prüft jede Spezifikation gegen Beelink und unabhängige Quellen, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs als Schätzung statt gemessenem Benchmark, und deckt ab, was sich seit dem Launch geändert hat — einschließlich der neueren Beelink-Serien SER9 und SER10.',
     metaDescription:
-      'Beelink SER8 32GB betreibt Home Assistant, Frigate und ein 7B-LLM auf einer Box. Ryzen 7 8845HS · 799 $ Listenpreis (24GB/1TB) · 32GB vs. 64GB — Kaufempfehlung innen.',
+      'Beelink SER8 betreibt Home Assistant, Frigate und ein 7B-LLM auf einer Box. Ryzen 7 8845HS · 799 $ Listenpreis für die Konfiguration 24GB/1TB · 32GB vs. 64GB — Kaufempfehlung innen.',
     twitterDescription:
-      'Beelink SER8 32GB betreibt Home Assistant, Frigate, Whisper und ein 7B-LLM auf einer leisen Box. Ryzen 7 8845HS, Radeon 780M — 799 $ Listenpreis (24GB/1TB). 32GB vs. 64GB: welche Konfiguration kaufen, komplett erklärt.',
+      'Beelink SER8 betreibt Home Assistant, Frigate, Whisper und ein 7B-LLM auf einer leisen Box. Ryzen 7 8845HS, Radeon 780M — 799 $ Listenpreis für die Konfiguration 24GB/1TB. 32GB vs. 64GB: welche Konfiguration kaufen, komplett erklärt.',
     readTime: '9 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Käufer, die einen preiswerten Mini-PC für Home Assistant und ein lokales LLM auswählen',
@@ -924,9 +924,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       "Le Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) est le mini-PC au meilleur rapport qualité-prix pour une maison connectée à IA locale en 2026 — la configuration 32 Go / 1 To fait tourner Home Assistant, Frigate, Whisper et un modèle 7B sur Ollama sur une seule machine silencieuse ; la boutique officielle de Beelink affiche la configuration 24 Go / 1 To à un prix catalogue de 799 $ (prix catalogue officiel de la boutique américaine, vérifié le 2026-10-25 ; les prix en France diffèrent), et pour les configurations 32 Go, il faut consulter l'annonce actuelle. Ce test vérifie chaque spécification auprès de Beelink et de sources indépendantes, fixe des attentes honnêtes sur la vitesse des LLM locaux en tant qu'estimations plutôt que benchmarks mesurés, et couvre ce qui a changé depuis le lancement — y compris les gammes plus récentes SER9 et SER10 de Beelink.",
     metaDescription:
-      "Beelink SER8 32 Go : Home Assistant, Frigate et un LLM 7B local sur une seule machine. Ryzen 7 8845HS · 799 $ prix catalogue (24 Go/1 To) · 32 Go vs 64 Go, verdict inclus.",
+      "Beelink SER8 : Home Assistant, Frigate et un LLM 7B local sur une seule machine. Ryzen 7 8845HS · 799 $ prix catalogue pour la config 24 Go/1 To · 32 Go vs 64 Go, verdict inclus.",
     twitterDescription:
-      'Beelink SER8 32 Go fait tourner Home Assistant, Frigate, Whisper et un LLM 7B local sur une seule machine silencieuse. Ryzen 7 8845HS, Radeon 780M — 799 $ prix catalogue (24 Go/1 To). 32 Go vs 64 Go : quelle config choisir, expliqué en détail.',
+      'Beelink SER8 fait tourner Home Assistant, Frigate, Whisper et un LLM 7B local sur une seule machine silencieuse. Ryzen 7 8845HS, Radeon 780M — 799 $ prix catalogue pour la config 24 Go/1 To. 32 Go vs 64 Go : quelle config choisir, expliqué en détail.',
     readTime: '9 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Acheteurs choisissant un mini-PC économique pour Home Assistant et un LLM local',
@@ -1375,9 +1375,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'El Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) es el mini PC con mejor relación calidad-precio para un hogar inteligente con IA local en 2026 — la configuración de 32 GB / 1 TB ejecuta Home Assistant, Frigate, Whisper y un modelo 7B en Ollama en un solo equipo silencioso; la tienda oficial de Beelink lista la configuración de 24 GB / 1 TB a un precio de lista de $799 (precio de lista oficial de la tienda de EE. UU., comprobado el 2026-10-25; los precios en tu país pueden variar), y para las configuraciones de 32 GB conviene consultar el anuncio actual. Este análisis reverifica cada especificación con Beelink y fuentes independientes, fija expectativas honestas sobre la velocidad del LLM local como estimaciones y no benchmarks medidos, y cubre qué ha cambiado desde el lanzamiento — incluidas las gamas más recientes SER9 y SER10 de Beelink.',
     metaDescription:
-      'Beelink SER8 32GB: Home Assistant, Frigate y un LLM 7B local en una caja. Ryzen 7 8845HS · $799 precio lista (24GB/1TB) · 32GB vs 64GB — veredicto incluido.',
+      'Beelink SER8: Home Assistant, Frigate y un LLM 7B local en una caja. Ryzen 7 8845HS · $799 precio lista de la config 24GB/1TB · 32GB vs 64GB — veredicto incluido.',
     twitterDescription:
-      'Beelink SER8 32GB ejecuta Home Assistant, Frigate, Whisper y un LLM 7B local en un equipo silencioso. Ryzen 7 8845HS, Radeon 780M — $799 precio lista (24GB/1TB). 32GB vs 64GB: qué configuración comprar, explicado en detalle.',
+      'Beelink SER8 ejecuta Home Assistant, Frigate, Whisper y un LLM 7B local en un equipo silencioso. Ryzen 7 8845HS, Radeon 780M — $799 precio lista de la config 24GB/1TB. 32GB vs 64GB: qué configuración comprar, explicado en detalle.',
     readTime: '9 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores que eligen un mini PC económico para Home Assistant y un LLM local',
@@ -1826,9 +1826,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Beelink SER8（AMD Ryzen 7 8845HS、Radeon 780M、DDR5）は、2026年のローカルAIスマートホームに最もコスパの良いミニPCです。32 GB / 1 TB構成はHome Assistant、Frigate、Whisper、そしてOllama上の7Bモデルを1台の静かな筐体で動かせ。Beelink公式ストアは24 GB / 1 TB構成を定価$799（米国公式ストアの定価、2026-10-25確認。日本での価格は異なります）で掲載しており、32 GB構成は現在の掲載情報を確認してください。本レビューはBeelinkおよび独立系情報源に対して全スペックを再検証し、ローカルLLM速度について実測ベンチマークではなく推定値として正直な期待値を示し、発売以降の変化（Beelinkの新しいSER9・SER10シリーズを含む）をカバーします。',
     metaDescription:
-      'Beelink SER8 32GB：Home Assistant、Frigate、7Bローカルモデルを1台で動かせます。Ryzen 7 8845HS · $799定価（24GB/1TB）· 32GB対64GB — 判定あり。',
+      'Beelink SER8：Home Assistant、Frigate、7Bローカルモデルを1台で動かせます。Ryzen 7 8845HS · $799定価（24GB/1TB構成）· 32GB対64GB — 判定あり。',
     twitterDescription:
-      'Beelink SER8 32GBは、Home Assistant、Frigate、Whisper、7Bローカルモデルを1台の静かな筐体で動かします。Ryzen 7 8845HS、Radeon 780M — 定価$799（24GB/1TB）。32GB対64GB：どちらを買うべきか詳しく解説。',
+      'Beelink SER8は、Home Assistant、Frigate、Whisper、7Bローカルモデルを1台の静かな筐体で動かします。Ryzen 7 8845HS、Radeon 780M — 定価$799（24GB/1TB構成）。32GB対64GB：どちらを買うべきか詳しく解説。',
     readTime: '9分で読める',
     educationalLevel: 'Intermediate',
     audience: 'Home AssistantとローカルLLM向けにコスパの良いミニPCを選ぶ購入者',
@@ -2277,9 +2277,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Beelink SER8（AMD Ryzen 7 8845HS、Radeon 780M、DDR5）是2026年本地AI智能家居中性价比最高的迷你PC——32 GB / 1 TB配置可在一台安静的机器上运行Home Assistant、Frigate、Whisper以及Ollama上的7B模型，Beelink官方商店将24 GB / 1 TB配置标价为799美元（美国官方商店标价，2026-10-25核对；各地区价格会有差异），32 GB配置请查看当前listing。本评测对照Beelink官方及独立来源重新核实了每一项规格，把本地LLM速度的预期诚实地表述为估算而非实测基准，并涵盖了自发布以来发生的变化——包括Beelink更新的SER9和SER10系列。',
     metaDescription:
-      'Beelink SER8 32GB：一台运行Home Assistant、Frigate和7B本地LLM。Ryzen 7 8845HS · $799定价（24GB/1TB）· 32GB对64GB，附购买建议。',
+      'Beelink SER8：一台运行Home Assistant、Frigate和7B本地LLM。Ryzen 7 8845HS · $799定价（24GB/1TB配置）· 32GB对64GB，附购买建议。',
     twitterDescription:
-      'Beelink SER8 32GB可在一台安静的机器上运行Home Assistant、Frigate、Whisper和7B本地LLM。Ryzen 7 8845HS、Radeon 780M — $799定价（24GB/1TB）。32GB对64GB：该买哪个配置，详细说明。',
+      'Beelink SER8可在一台安静的机器上运行Home Assistant、Frigate、Whisper和7B本地LLM。Ryzen 7 8845HS、Radeon 780M — $799定价（24GB/1TB配置）。32GB对64GB：该买哪个配置，详细说明。',
     readTime: '9分钟阅读',
     educationalLevel: 'Intermediate',
     audience: '为Home Assistant和本地LLM挑选高性价比迷你PC的买家',
@@ -2728,9 +2728,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) é o mini PC com melhor custo-benefício para uma casa inteligente com IA local em 2026 — a configuração de 32 GB / 1 TB roda Home Assistant, Frigate, Whisper e um modelo 7B no Ollama em uma única máquina silenciosa; a loja oficial da Beelink lista a configuração de 24 GB / 1 TB a um preço de tabela de US$ 799 (preço de tabela da loja oficial dos EUA, verificado em 2026-10-25; os preços no Brasil podem variar bastante devido a impostos de importação e câmbio), e para as configurações de 32 GB vale conferir o anúncio atual. Esta análise reverifica cada especificação com a Beelink e fontes independentes, define expectativas honestas sobre a velocidade do LLM local como estimativas — não benchmarks medidos — e cobre o que mudou desde o lançamento, incluindo as linhas mais recentes SER9 e SER10 da Beelink.',
     metaDescription:
-      'Beelink SER8 32GB roda Home Assistant, Frigate e um LLM 7B local em uma caixa. Ryzen 7 8845HS · US$ 799 preço tabela (24GB/1TB) · 32GB vs 64GB — veredito incluído.',
+      'Beelink SER8 roda Home Assistant, Frigate e um LLM 7B local em uma caixa. Ryzen 7 8845HS · US$ 799 preço tabela da config 24GB/1TB · 32GB vs 64GB — veredito incluído.',
     twitterDescription:
-      'Beelink SER8 32GB roda Home Assistant, Frigate, Whisper e um LLM 7B local em uma máquina silenciosa. Ryzen 7 8845HS, Radeon 780M — US$ 799 preço tabela (24GB/1TB). 32GB vs 64GB: qual configuração comprar, explicado em detalhes.',
+      'Beelink SER8 roda Home Assistant, Frigate, Whisper e um LLM 7B local em uma máquina silenciosa. Ryzen 7 8845HS, Radeon 780M — US$ 799 preço tabela da config 24GB/1TB. 32GB vs 64GB: qual configuração comprar, explicado em detalhes.',
     readTime: '9 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores que escolhem um mini PC com bom custo-benefício para Home Assistant e um LLM local',
@@ -3180,9 +3180,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'يُعد Beelink SER8 (بمعالج AMD Ryzen 7 8845HS، وRadeon 780M، وذاكرة DDR5) أفضل حاسوب صغير من حيث القيمة مقابل السعر لمنزل ذكي يعمل بالذكاء الاصطناعي المحلي في 2026 — تُشغّل نسخة 32 GB / 1 TB منه Home Assistant وFrigate وWhisper ونموذجًا 7B على Ollama في جهاز واحد هادئ؛ ويُدرج متجر Beelink الرسمي تكوين 24 GB / 1 TB بسعر قائمة قدره $799 (سعر القائمة الرسمي في متجر الولايات المتحدة، تم التحقق منه في 2026-10-25؛ وقد تختلف الأسعار في بلدك)، أما تكوينات 32 GB فراجع الإعلان الحالي. تعيد هذه المراجعة التحقق من كل مواصفة مقابل Beelink ومصادر مستقلة، وتضع توقعات صادقة لسرعة النموذج اللغوي المحلي كتقديرات لا كنتائج قياس فعلية، وتغطي ما تغيّر منذ الإطلاق — بما في ذلك سلسلتا SER9 وSER10 الأحدث من Beelink.',
     metaDescription:
-      'يُشغّل Beelink SER8 32GB كلًّا من Home Assistant وFrigate ونموذج 7B محلي على جهاز واحد. Ryzen 7 8845HS · $799 سعر قائمة (24GB/1TB) · 32GB مقابل 64GB — الحكم بالداخل.',
+      'يُشغّل Beelink SER8 كلًّا من Home Assistant وFrigate ونموذج 7B محلي على جهاز واحد. Ryzen 7 8845HS · $799 سعر قائمة لتكوين 24GB/1TB · 32GB مقابل 64GB — الحكم بالداخل.',
     twitterDescription:
-      'يُشغّل Beelink SER8 32GB كلًّا من Home Assistant وFrigate وWhisper ونموذج 7B محلي على جهاز واحد هادئ. Ryzen 7 8845HS، Radeon 780M — $799 سعر قائمة (24GB/1TB). 32GB مقابل 64GB: أيهما تشتري، شرح مفصّل.',
+      'يُشغّل Beelink SER8 كلًّا من Home Assistant وFrigate وWhisper ونموذج 7B محلي على جهاز واحد هادئ. Ryzen 7 8845HS، Radeon 780M — $799 سعر قائمة لتكوين 24GB/1TB. 32GB مقابل 64GB: أيهما تشتري، شرح مفصّل.',
     readTime: '9 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'المشترون الذين يختارون حاسوبًا صغيرًا اقتصاديًا لـ Home Assistant ونموذج LLM محلي',
@@ -3631,9 +3631,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Beelink SER8(AMD Ryzen 7 8845HS, Radeon 780M, DDR5)은 2026년 로컬 AI 스마트홈에 가장 가성비가 좋은 미니 PC입니다. 32 GB / 1 TB 구성은 Home Assistant, Frigate, Whisper, 그리고 Ollama의 7B 모델을 조용한 기기 한 대에서 실행하며, Beelink 공식 스토어는 24 GB / 1 TB 구성을 정가 $799(미국 공식 스토어 정가, 2026-10-25 확인, 국내 가격은 다를 수 있습니다)로 게시하고 있으며, 32 GB 구성은 현재 판매 페이지를 확인하세요. 이 리뷰는 Beelink 및 독립 정보원을 대상으로 모든 사양을 재검증하고, 로컬 LLM 속도에 대해 실측 벤치마크가 아닌 추정치로서 정직한 기대치를 제시하며, 출시 이후 달라진 점(Beelink의 새로운 SER9 및 SER10 시리즈 포함)을 다룹니다.',
     metaDescription:
-      'Beelink SER8 32GB: Home Assistant, Frigate, 7B 로컬 LLM을 한 대로. Ryzen 7 8845HS · $799 정가(24GB/1TB) · 32GB 대 64GB — 구매 판정 포함.',
+      'Beelink SER8: Home Assistant, Frigate, 7B 로컬 LLM을 한 대로. Ryzen 7 8845HS · $799 정가(24GB/1TB 구성) · 32GB 대 64GB — 구매 판정 포함.',
     twitterDescription:
-      'Beelink SER8 32GB는 Home Assistant, Frigate, Whisper, 7B 로컬 LLM을 조용한 기기 한 대에서 실행합니다. Ryzen 7 8845HS, Radeon 780M — $799 정가(24GB/1TB). 32GB 대 64GB: 어떤 구성을 사야 할지 자세히 설명.',
+      'Beelink SER8는 Home Assistant, Frigate, Whisper, 7B 로컬 LLM을 조용한 기기 한 대에서 실행합니다. Ryzen 7 8845HS, Radeon 780M — $799 정가(24GB/1TB 구성). 32GB 대 64GB: 어떤 구성을 사야 할지 자세히 설명.',
     readTime: '9분 소요',
     educationalLevel: 'Intermediate',
     audience: 'Home Assistant와 로컬 LLM용으로 가성비 좋은 미니 PC를 고르는 구매자',
