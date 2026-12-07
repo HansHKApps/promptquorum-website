@@ -18,7 +18,7 @@ import { CloseIcon, StarIcon, CopyIcon, CheckIcon } from './icons'
 import { getValueLabels } from './FilterBar'
 import { CATEGORY_SUB_LABEL, INTERFACE_LABEL } from '@/lib/power-local-llm/apps/categories'
 import { isFounderStarActive, getFounderReviewDates } from './founderStar'
-import { getListingFreshness, getAppActivity } from './staleness'
+import { getListingFreshness, getToolActivity } from './staleness'
 import { founderText, founderParagraphs } from '@/lib/power-local-llm/founderText'
 import { DataDisclaimer } from '@/components/DataDisclaimer'
 import type { HardwareProfile, MachineType } from './types'
@@ -291,7 +291,7 @@ export function ToolDrawer({
               </Dialog.Description>
 
               {(() => {
-                const activity = getAppActivity(app.lastUpstreamUpdate)
+                const activity = getToolActivity(app)
                 if (activity !== 'quiet' && activity !== 'dead') return null
                 return (
                   <div

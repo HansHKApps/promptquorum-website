@@ -226,6 +226,10 @@ export interface ToolRecord {
   // never "no updates" — no warning is shown without a verified date. Source: `lastUpstreamUpdateSource`.
   lastUpstreamUpdate?: string
   lastUpstreamUpdateSource?: string // URL the date was read from
+  // Owner-approved, self-expiring pause of the date-based stale warning (ISO date, exclusive end). Until then
+  // `getToolActivity` reports 'active'; afterwards the warning returns by itself. Keep the real
+  // `lastUpstreamUpdate`. Always add a comment with the owner's reason next to it.
+  staleWarningSnoozeUntil?: string
   // One-line "best for / limits" statement, written ONCE here and reused verbatim by both this
   // tool's review article and its category comparison article, so the two can never disagree
   // about who the tool is for. English only; unset until the tool has been reviewed.

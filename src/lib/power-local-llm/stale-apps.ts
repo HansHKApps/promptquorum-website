@@ -6,7 +6,7 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
-import { getAppActivity } from '@/components/local-ai-directory/staleness'
+import { getToolActivity } from '@/components/local-ai-directory/staleness'
 import { localAiApps } from './apps-barrel'
 import { powerLLMContent } from './content'
 import { POWER_LLM_SLUG_TO_KEY } from './slugs'
@@ -50,7 +50,7 @@ export function getStaleAppsForArticle(
   const found: { name: string; iso: string }[] = []
   for (const app of localAiApps) {
     if (app.reviewSlug === slug || !app.lastUpstreamUpdate) continue
-    const activity = getAppActivity(app.lastUpstreamUpdate, now)
+    const activity = getToolActivity(app, now)
     if (activity !== 'quiet' && activity !== 'dead') continue
     if (countName(headingText, app.name) > 0 || countName(bodyText, app.name) >= STALE_APP_MIN_MENTIONS) {
       found.push({ name: app.name, iso: app.lastUpstreamUpdate })

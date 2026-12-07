@@ -11,7 +11,7 @@ const src = fs.readFileSync(path.join(process.cwd(), 'src/components/local-ai-di
 const js = ts.transpileModule(src, { compilerOptions: { module: 1, target: 99 } }).outputText
 const m = { exports: {} }
 new Function('module', 'exports', js)(m, m.exports)
-const { getAppActivity: a } = m.exports
+const { getAppActivity: a, getToolActivity: t } = m.exports
 const NOW = Date.parse('2026-10-16')
 const daysAgo = (n) => new Date(NOW - n * 86400000).toISOString().slice(0, 10)
 let fail = 0
@@ -23,6 +23,11 @@ eq(a(daysAgo(90), NOW), 'active', '90 days -> still active')
 eq(a(daysAgo(91), NOW), 'quiet', '91 days -> quiet')
 eq(a(daysAgo(180), NOW), 'quiet', '180 days -> still quiet')
 eq(a(daysAgo(181), NOW), 'dead', '181 days -> dead')
+
+// Owner snooze (staleWarningSnoozeUntil): hides the warning until the date, then it returns by itself.
+eq(t({ lastUpstreamUpdate: daysAgo(400), staleWarningSnoozeUntil: daysAgo(-5) }, NOW), 'active', 'snooze in future -> active')
+eq(t({ lastUpstreamUpdate: daysAgo(400), staleWarningSnoozeUntil: daysAgo(1) }, NOW), 'dead', 'snooze expired -> warning returns')
+eq(t({ lastUpstreamUpdate: daysAgo(400) }, NOW), 'dead', 'no snooze -> unchanged')
 
 const dir = path.join(process.cwd(), 'src/lib/power-local-llm/apps')
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.ts'))) {
