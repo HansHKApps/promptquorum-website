@@ -1479,6 +1479,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "asiden-review",
+        "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
+        "url": "/power-local-llm/asiden-review",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "risuai-review",
         "title": "RisuAI Review: Open-Source Roleplay Chat Client",
         "url": "/power-local-llm/risuai-review",
@@ -1491,14 +1499,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "asiden-review",
-        "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
-        "url": "/power-local-llm/asiden-review",
-        "dateModified": "2026-10-24",
         "tier": "mentioned"
       },
       {
@@ -8375,17 +8375,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "agnai-review",
-        "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
-        "url": "/power-local-llm/agnai-review",
-        "dateModified": "2026-11-21",
+        "slug": "asiden-review",
+        "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
+        "url": "/power-local-llm/asiden-review",
+        "dateModified": "2026-12-07",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-creative-writing",
-        "title": "Best Local LLMs for Creative Writing (2026): Fiction, Dialogue & Worldbuilding",
-        "url": "/power-local-llm/best-local-llm-creative-writing",
+        "slug": "agnai-review",
+        "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
+        "url": "/power-local-llm/agnai-review",
         "dateModified": "2026-11-21",
         "tier": "mentioned"
       }
@@ -12848,7 +12848,7 @@
         "slug": "asiden-review",
         "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
         "url": "/power-local-llm/asiden-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -14787,6 +14787,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "asiden-review",
+        "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
+        "url": "/power-local-llm/asiden-review",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -14848,17 +14856,9 @@
         "url": "/local-llms/apple-silicon-m5-local-llm",
         "dateModified": "2026-11-28",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llms-vs-claude-pro",
-        "title": "Local LLMs vs Claude Pro: Privacy, Cost, and Quality",
-        "url": "/local-llms/local-llms-vs-claude-pro",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 301,
+    "totalCount": 302,
     "capped": true
   },
   "Qdrant": {

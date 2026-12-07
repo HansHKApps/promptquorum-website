@@ -50,7 +50,7 @@ export type StatusKey = 'planned' | 'listed' | 'verified' | 'tested'
 // Distribution channel a tool can be downloaded through — orthogonal to `platforms`
 // (which OS it runs on) and `interfaces` (desktop/web/CLI/mobile/library, i.e. how you
 // use it). A tool can have more than one, e.g. an app on both the App Store and Google Play.
-export type StoreLinkKey = 'appStore' | 'googlePlay' | 'github' | 'web'
+export type StoreLinkKey = 'appStore' | 'googlePlay' | 'github' | 'web' | 'steam'
 
 // How much work it is for a user to get the tool running, judged by the EASIEST officially supported
 // path — NOT by where the files are hosted. A GitHub repo whose Releases page ships a .dmg/.exe/.AppImage
@@ -68,6 +68,7 @@ export const STORE_LINK_LABEL: Record<StoreLinkKey, string> = {
   googlePlay: 'Google Play',
   github: 'GitHub',
   web: 'Website',
+  steam: 'Steam',
 }
 
 export interface ToolRecordHardware {
