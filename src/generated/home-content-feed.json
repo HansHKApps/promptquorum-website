@@ -22846,7 +22846,7 @@
     "title": "Local LLM Apps & Software Directory: 437 Tools for Running AI Locally (2026)",
     "excerpt": "Compare 437 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/directory",
     "cluster": "power-local-llm"
   },
@@ -22855,7 +22855,7 @@
     "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 437 Apps zum lokalen Ausführen (2026)",
     "excerpt": "Vergleichen Sie 437 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/de/directory",
     "cluster": "power-local-llm"
   },
@@ -22864,7 +22864,7 @@
     "title": "Répertoire des logiciels et outils LLM locaux : 437 apps pour exécuter l'IA en local (2026)",
     "excerpt": "Comparez 437 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/fr/directory",
     "cluster": "power-local-llm"
   },
@@ -22873,7 +22873,7 @@
     "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす437のアプリ＆ツール（2026年版）",
     "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを437件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/ja/directory",
     "cluster": "power-local-llm"
   },
@@ -22882,7 +22882,7 @@
     "title": "本地AI工具与LLM应用目录：437款软件，在本地运行AI（2026）",
     "excerpt": "对比437款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/zh/directory",
     "cluster": "power-local-llm"
   },
@@ -22891,7 +22891,7 @@
     "title": "Directorio de herramientas y software de LLM local: 437 apps para ejecutar IA en local (2026)",
     "excerpt": "Compara 437 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/es/directory",
     "cluster": "power-local-llm"
   },
@@ -22900,7 +22900,7 @@
     "title": "O diretório completo de software de IA e LLM local: 437 apps e ferramentas para executar IA localmente (2026)",
     "excerpt": "Explore 437 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/pt/directory",
     "cluster": "power-local-llm"
   },
@@ -22909,7 +22909,7 @@
     "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 437 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
     "excerpt": "تصفّح 437 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/ar/directory",
     "cluster": "power-local-llm"
   },
@@ -22918,7 +22918,7 @@
     "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 437개 앱과 도구 (2026)",
     "excerpt": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 437개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "url": "/ko/directory",
     "cluster": "power-local-llm"
   },
@@ -55327,7 +55327,7 @@
     "title": "Easy Diffusion Review: One-Click Stable Diffusion for PC and Mac",
     "excerpt": "Easy Diffusion review: free Stable Diffusion installer for Windows, Mac and Linux with a browser UI, ControlNet, inpainting and plugins vs ComfyUI.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55336,7 +55336,7 @@
     "title": "Easy Diffusion Review: Stable Diffusion per Klick für PC und Mac",
     "excerpt": "Easy Diffusion Review: kostenloser Stable-Diffusion-Installer für Windows, Mac und Linux mit Browser-UI, ControlNet, Inpainting und Plugins im Vergleich.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/de/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55345,7 +55345,7 @@
     "title": "Easy Diffusion Review: Stable Diffusion en un clic pour PC et Mac",
     "excerpt": "Easy Diffusion review : installeur Stable Diffusion gratuit pour Windows, Mac et Linux avec interface web, ControlNet, inpainting et plugins vs ComfyUI.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/fr/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55354,7 +55354,7 @@
     "title": "Easy Diffusion レビュー:PC・Mac向けワンクリックStable Diffusion",
     "excerpt": "Easy Diffusionのレビュー。Windows・Mac・Linux対応の無料Stable Diffusion導入ツールで、ブラウザUIやControlNetを搭載。ComfyUIと比較します。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/ja/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55363,7 +55363,7 @@
     "title": "Easy Diffusion评测:PC和Mac上的一键Stable Diffusion",
     "excerpt": "Easy Diffusion评测:免费的Stable Diffusion安装器，支持Windows、Mac和Linux，提供浏览器界面、ControlNet、局部重绘和插件，并与ComfyUI对比。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/zh/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55372,7 +55372,7 @@
     "title": "Easy Diffusion Review: Stable Diffusion en un clic para PC y Mac",
     "excerpt": "Easy Diffusion review: instalador gratuito de Stable Diffusion para Windows, Mac y Linux con interfaz web, ControlNet, inpainting y plugins vs ComfyUI.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/es/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55381,7 +55381,7 @@
     "title": "Easy Diffusion Review: Stable Diffusion em um clique para PC e Mac",
     "excerpt": "Easy Diffusion review: instalador gratuito de Stable Diffusion para Windows, Mac e Linux com interface web, ControlNet, inpainting e plugins vs ComfyUI.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/pt/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55390,7 +55390,7 @@
     "title": "مراجعة Easy Diffusion: Stable Diffusion بنقرة واحدة للكمبيوتر وMac",
     "excerpt": "مراجعة Easy Diffusion: مُثبّت Stable Diffusion مجاني لأنظمة Windows وMac وLinux بواجهة متصفح وControlNet وإعادة رسم وإضافات، مع مقارنة بـ ComfyUI.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/ar/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -55399,7 +55399,7 @@
     "title": "Easy Diffusion 리뷰: PC와 Mac용 원클릭 Stable Diffusion",
     "excerpt": "Easy Diffusion 리뷰: Windows, Mac, Linux용 무료 Stable Diffusion 설치 도구. 브라우저 UI와 ControlNet을 지원하며 ComfyUI와 비교합니다.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-07",
     "url": "/ko/power-local-llm/easy-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -61564,7 +61564,7 @@
     "title": "Radiant Canvas Review: Local AI Image Generation for Mac",
     "excerpt": "Radiant Canvas review 2026: freemium Mac App Store app for local AI image generation and reference-image editing on Apple silicon, seven model families, node-based Studio, and how it compares to Draw Things and DiffusionBee.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61573,7 +61573,7 @@
     "title": "Radiant Canvas Review: Lokale KI-Bilderzeugung für Mac",
     "excerpt": "Radiant Canvas Review 2026: Freemium-App aus dem Mac App Store für lokale KI-Bilderzeugung und referenzbasierte Bildbearbeitung auf Apple Silicon, sieben Modellfamilien, node-basiertes Studio, im Vergleich zu Draw Things und DiffusionBee.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/de/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61582,7 +61582,7 @@
     "title": "Radiant Canvas Review: génération d'images IA locale pour Mac",
     "excerpt": "Radiant Canvas Review 2026 : application freemium du Mac App Store pour la génération d'images IA locale et l'édition par image de référence sur Apple Silicon, sept familles de modèles, Studio par nœuds, comparée à Draw Things et DiffusionBee.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/fr/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61591,7 +61591,7 @@
     "title": "Radiant Canvasレビュー：Mac向けローカルAI画像生成",
     "excerpt": "Radiant Canvasレビュー2026：Apple Silicon上でローカルAI画像生成と参照画像編集ができるMac App Store限定のフリーミアムアプリ。7つのモデルファミリー、ノードベースのStudio、Draw ThingsやDiffusionBeeとの比較を解説。",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/ja/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61600,7 +61600,7 @@
     "title": "Radiant Canvas评测：Mac本地AI图像生成",
     "excerpt": "Radiant Canvas评测2026:Mac App Store独家的免费增值应用,支持在Apple Silicon上本地AI图像生成和参考图像编辑,七个模型系列,节点式Studio,并与Draw Things和DiffusionBee对比。",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/zh/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61609,7 +61609,7 @@
     "title": "Radiant Canvas Review: generación de imágenes IA local para Mac",
     "excerpt": "Radiant Canvas review 2026: app freemium de la Mac App Store para generación de imágenes IA local y edición por imagen de referencia en Apple Silicon, siete familias de modelos, Studio por nodos, comparada con Draw Things y DiffusionBee.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/es/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61618,7 +61618,7 @@
     "title": "Radiant Canvas Review: geração de imagens IA local para Mac",
     "excerpt": "Radiant Canvas review 2026: app freemium da Mac App Store para geração de imagens IA local e edição por imagem de referência no Apple Silicon, sete famílias de modelos, Studio por nós, comparado com Draw Things e DiffusionBee.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/pt/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61627,7 +61627,7 @@
     "title": "مراجعة Radiant Canvas: توليد صور بالذكاء الاصطناعي محليًا على Mac",
     "excerpt": "مراجعة Radiant Canvas 2026: تطبيق فريميوم حصري على Mac App Store لتوليد الصور بالذكاء الاصطناعي محليًا وتحرير الصور المرجعية على Apple Silicon، سبع عائلات نماذج، استوديو قائم على العقد، ومقارنة مع Draw Things وDiffusionBee.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/ar/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },
@@ -61636,7 +61636,7 @@
     "title": "Radiant Canvas 리뷰: Mac용 로컬 AI 이미지 생성",
     "excerpt": "Radiant Canvas 리뷰 2026: Apple Silicon에서 로컬 AI 이미지 생성과 참조 이미지 편집을 지원하는 Mac App Store 전용 프리미엄 앱, 7개 모델 계열, 노드 기반 Studio, Draw Things 및 DiffusionBee와의 비교를 다룹니다.",
     "publishDate": "2026-09-25",
-    "dateModified": "2026-09-25",
+    "dateModified": "2026-12-07",
     "url": "/ko/power-local-llm/radiant-canvas",
     "cluster": "power-local-llm"
   },

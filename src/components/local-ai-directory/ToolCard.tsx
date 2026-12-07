@@ -16,7 +16,7 @@ import { computeCompatibilityVerdict, computeVariesByModelFitGb } from './hardwa
 import { StarIcon, CpuIcon, PlugIcon, TagIcon, ChevronRightIcon } from './icons'
 import { LastUpdatedBadge } from './LastUpdatedBadge'
 import { isFounderStarActive, getFounderReviewDates } from './founderStar'
-import { getListingFreshness, getAppActivity } from './staleness'
+import { getListingFreshness, getToolActivity } from './staleness'
 import { founderText, founderParagraphs } from '@/lib/power-local-llm/founderText'
 import type { HardwareProfile, MachineType } from './types'
 import toolArticleIndex from '@/generated/tool-article-index.json'
@@ -123,7 +123,7 @@ export function ToolCard({
   const lastUpdatedIso = app.lastVerifiedDate ?? app.addedDate
   const lastUpdatedLabel = lastUpdatedIso ? formatDisplayDate(lastUpdatedIso, lang) : null
   const listingFreshness = app.upstreamStatus ? 'fresh' : getListingFreshness(lastUpdatedIso)
-  const appActivity = getAppActivity(app.lastUpstreamUpdate)
+  const appActivity = getToolActivity(app)
   const appUpdateLabel = app.lastUpstreamUpdate ? formatDisplayDate(app.lastUpstreamUpdate, lang) : null
   const primaryCategory = app.categories[0]
   const accent = GROUP_ACCENT[CATEGORY_SUB_GROUP[primaryCategory]]

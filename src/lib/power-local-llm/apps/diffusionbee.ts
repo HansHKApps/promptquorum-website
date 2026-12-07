@@ -39,4 +39,7 @@ export const app: ToolRecord = {
   lastVerifiedDate: '2026-09-12',
   lastUpstreamUpdate: '2024-10-30', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
   lastUpstreamUpdateSource: 'https://github.com/divamgupta/diffusionbee-stable-diffusion-ui',
+  // Owner decision 2026-12-07: Hans is in contact with the founder, so the stale warning is paused for two months.
+  // Self-expiring: the warning returns on 2027-02-07 unless a newer upstream update is verified and recorded.
+  staleWarningSnoozeUntil: '2027-02-07',
 }

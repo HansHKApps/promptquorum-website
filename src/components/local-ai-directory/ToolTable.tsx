@@ -16,7 +16,7 @@ import { StarIcon } from './icons'
 import type { HardwareProfile, MachineType, SortDir, SortKey } from './types'
 import { t } from './directory-i18n'
 import { HqFlag } from './HqFlag'
-import { getListingFreshness, getAppActivity } from './staleness'
+import { getListingFreshness, getToolActivity } from './staleness'
 import { platformLabel } from './platformLabels'
 
 export function ToolTable({
@@ -112,7 +112,7 @@ export function ToolTable({
             const price = app.price !== 'TODO' ? app.price : null
             const lastUpdatedDate = app.lastVerifiedDate ?? app.addedDate
             const listingFreshness = app.upstreamStatus ? 'fresh' : getListingFreshness(lastUpdatedDate)
-            const appActivity = getAppActivity(app.lastUpstreamUpdate)
+            const appActivity = getToolActivity(app)
             return (
               <tr
                 key={app.slug}

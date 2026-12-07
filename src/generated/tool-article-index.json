@@ -7186,6 +7186,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "easy-diffusion-review",
+        "title": "Easy Diffusion Review: One-Click Stable Diffusion for PC and Mac",
+        "url": "/power-local-llm/easy-diffusion-review",
+        "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-m5-local-llm",
         "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
@@ -7247,14 +7255,6 @@
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-11-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "comfyui-review",
-        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
-        "url": "/power-local-llm/comfyui-review",
-        "dateModified": "2026-11-03",
         "tier": "about"
       }
     ],
@@ -7614,6 +7614,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "easy-diffusion-review",
+        "title": "Easy Diffusion Review: One-Click Stable Diffusion for PC and Mac",
+        "url": "/power-local-llm/easy-diffusion-review",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-vs-nvidia-gpu-local-llm",
         "title": "Apple Silicon vs NVIDIA GPU for Local LLMs 2026: Performance, Cost, Workflow Compared",
@@ -7627,14 +7635,6 @@
         "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
         "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
         "dateModified": "2026-11-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "comfyui-review",
-        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
-        "url": "/power-local-llm/comfyui-review",
-        "dateModified": "2026-11-03",
         "tier": "mentioned"
       }
     ],
@@ -9656,7 +9656,7 @@
         "slug": "easy-diffusion-review",
         "title": "Easy Diffusion Review: One-Click Stable Diffusion for PC and Mac",
         "url": "/power-local-llm/easy-diffusion-review",
-        "dateModified": "2026-10-17",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {
@@ -14811,6 +14811,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "easy-diffusion-review",
+        "title": "Easy Diffusion Review: One-Click Stable Diffusion for PC and Mac",
+        "url": "/power-local-llm/easy-diffusion-review",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "radiant-canvas",
+        "title": "Radiant Canvas Review: Local AI Image Generation for Mac",
+        "url": "/power-local-llm/radiant-canvas",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "wafflenote-review",
         "title": "Wafflenote Review: Bot-Free Meeting Notes, Local by Default",
         "url": "/power-local-llm/wafflenote-review",
@@ -14847,22 +14863,6 @@
         "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
         "url": "/power-local-llm/atlarix-review",
         "dateModified": "2026-11-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "webbrain-review",
-        "title": "WebBrain Review: An Open-Source Browser Agent With a Local Model Option",
-        "url": "/power-local-llm/webbrain-review",
-        "dateModified": "2026-11-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-m5-local-llm",
-        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
-        "url": "/local-llms/apple-silicon-m5-local-llm",
-        "dateModified": "2026-11-28",
         "tier": "mentioned"
       }
     ],
@@ -15486,7 +15486,7 @@
         "slug": "radiant-canvas",
         "title": "Radiant Canvas Review: Local AI Image Generation for Mac",
         "url": "/power-local-llm/radiant-canvas",
-        "dateModified": "2026-09-25",
+        "dateModified": "2026-12-07",
         "tier": "about"
       },
       {

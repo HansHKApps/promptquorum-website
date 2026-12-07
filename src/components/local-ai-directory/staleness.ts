@@ -44,3 +44,15 @@ export function getAppActivity(lastUpstreamUpdate: string | null | undefined, no
   if (ageDays > APP_QUIET_DAYS) return 'quiet'
   return 'active'
 }
+
+// Same as getAppActivity, but honours the owner's time-limited snooze (`staleWarningSnoozeUntil`).
+export function getToolActivity(
+  app: { lastUpstreamUpdate?: string | null; staleWarningSnoozeUntil?: string | null },
+  now: number = Date.now(),
+): AppActivity {
+  if (app.staleWarningSnoozeUntil) {
+    const until = new Date(app.staleWarningSnoozeUntil).getTime()
+    if (!Number.isNaN(until) && now < until) return 'active'
+  }
+  return getAppActivity(app.lastUpstreamUpdate, now)
+}
