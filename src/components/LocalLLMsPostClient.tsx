@@ -1,5 +1,7 @@
 'use client'
 
+import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { videosFor } from '@/lib/videos/registry'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
@@ -1054,6 +1056,9 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
             {renderLinks(article.intro)}
           </p>
         )}
+        {videosFor(slug, 'afterIntro').map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+        ))}
 
         {/* Quick Answer Block — Top of page for featured snippet */}
         {(() => {
@@ -1212,6 +1217,9 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
                       {key === 'relatedReading' && <AffiliateBannerSlot at="AP3" />}
                       {directoryFunnel && key === 'relatedReading' && <DirectoryBlock data={directoryFunnel} position="end" />}
                       {sectionEl}
+                      {videosFor(slug, key).map((v) => (
+                        <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+                      ))}
                       {i === mid && <PilotPromoSlot at="P2" />}
                       {i === bmid && <AffiliateBannerSlot at="AP2" />}
                       {i === bmid && <AcademyBannerSlot placement="mid40" />}
