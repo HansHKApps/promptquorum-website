@@ -39437,5 +39437,35 @@
       "t14": "2026-12-19",
       "t28": "2027-01-02"
     }
+  },
+  {
+    "id": "40e73661-e128-432b-933a-744638ee7424",
+    "slug": "/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-07T12:47:00.398Z",
+    "fields": [
+      {
+        "field": "title,seoTitle,metaDescription,twitterDescription (all 9 locales)",
+        "old": "en seoTitle: Beelink SER8 Review 2026: Official Specs, Price, 32GB/64GB",
+        "new": "en seoTitle: Beelink SER8 2026: Home Assistant + 7B LLM — Worth It?; en title: Beelink SER8 Review: One Box for Home Assistant + Local LLM (2026); metaDescription: Beelink SER8 runs Home Assistant, Frigate + a 7B local LLM on one box. Ryzen 7 8845HS · $799 list for the 24GB/1TB config · 32GB vs 64GB verdict inside."
+      }
+    ],
+    "reason": "CTR test: 28d 2026-11-10 to 2026-12-07 shows 6,387 impr at pos 6.49 but only 0.58% CTR (37 clicks); old title/meta led with specs and price. New hook: one box for Home Assistant + local LLM, worth it?. Corrected version (price tied to the 24GB/1TB config, no 'base' wording) is the one measured. All 9 locales. Risk gate REVIEW (open B1: unsourced IEEPA tariff sentence, not part of this change).",
+    "queries": [
+      "beelink ser8",
+      "ser8",
+      "bee link ser8"
+    ],
+    "baseline": {
+      "position": 6.49,
+      "impressions": 6387,
+      "clicks": 37,
+      "ctr": 0.00579301706591514,
+      "period": "28d 2026-11-10 to 2026-12-07"
+    },
+    "deployedAt": "2026-12-07",
+    "measure": {
+      "t14": "2026-12-21",
+      "t28": "2027-01-04"
+    }
   }
 ]
