@@ -367,6 +367,7 @@ https://www.promptquorum.com/power-local-llm/deepseek-offline-china-self-hosted-
 https://www.promptquorum.com/power-local-llm/deepseek-r1-vs-distills-explained-2026
 https://www.promptquorum.com/power-local-llm/deepseek-vs-qwen-coding-local-2026
 https://www.promptquorum.com/power-local-llm/deepseek-vs-qwen-local-comparison-2026
+https://www.promptquorum.com/power-local-llm/diffusionbear-review
 https://www.promptquorum.com/power-local-llm/diffusionbee-hands-on-test
 https://www.promptquorum.com/power-local-llm/diffusionbee-review
 https://www.promptquorum.com/power-local-llm/dify-ai-workflow-builder-review
