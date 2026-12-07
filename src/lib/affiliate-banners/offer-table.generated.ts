@@ -72,7 +72,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "gpu-budget",
   "topics": "GPU buying guides, VRAM, GPU price pages",
-  "page": "/power-local-llm/best-gpus-for-local-llms",
+  "page": "/local-llms/best-gpus-for-local-llms",
   "picture": "gpus-vram"
  },
  {

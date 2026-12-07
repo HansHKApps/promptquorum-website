@@ -23,7 +23,7 @@ const RETAIL: Record<Market, Shop[]> = {
   jp: [amazon('co.jp'), shop('Rakuten', (s) => `https://search.rakuten.co.jp/search/mall/${q(s)}/`), shop('Kakaku.com', (s) => `https://kakaku.com/search_results/${q(s)}/`)],
   es: [amazon('es'), shop('PcComponentes', (s) => `https://www.pccomponentes.com/buscar/?query=${q(s)}`), shop('MediaMarkt', (s) => `https://www.mediamarkt.es/es/search.html?query=${q(s)}`)],
   br: [amazon('com.br'), shop('KaBuM!', (s) => `https://www.kabum.com.br/busca/${q(s)}`), shop('Mercado Livre', (s) => `https://lista.mercadolivre.com.br/${s.trim().replace(/\s+/g, '-')}`)],
-  kr: [shop('Coupang', (s) => `https://www.coupang.com/np/search?q=${q(s)}`), shop('Danawa', (s) => `https://search.danawa.com/dsearch.php?query=${q(s)}`), shop('11st', (s) => `https://search.11st.co.kr/pc/total-search?kwd=${q(s)}`)],
+  kr: [shop('Coupang', (s) => `https://www.coupang.com/np/search?q=${q(s)}`), shop('Danawa', (s) => `https://search.danawa.com/dsearch.php?query=${q(s)}`)],
   global: [amazon('com'), shop('Newegg', (s) => `https://www.newegg.com/p/pl?d=${q(s)}`), shop('B&H', (s) => `https://www.bhphotovideo.com/c/search?q=${q(s)}`)],
   pt: [], cn: [], ae: [],
 }
