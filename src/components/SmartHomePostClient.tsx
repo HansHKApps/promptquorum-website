@@ -1029,6 +1029,8 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
           {/* LanguageSwitcher omitted: cluster ships noindex; path-based switcher to be added before launch */}
         </div>
 
+        {/* AP1 banner before the article header — high-intent visitors on comparison pages (impl-102550) */}
+        <AffiliateBannerSlot at="AP1" />
 
         {/* Article header */}
         <div className="mb-4 sm:mb-6">
@@ -1052,8 +1054,6 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
             <span data-testid="author-byline" className="basis-full sm:basis-auto">{renderInlineLinks(POST_UI.byLine[lang] ?? POST_UI.byLine['en'], lang)}</span>
           </div>
         </div>
-
-        <AffiliateBannerSlot at="AP1" />
 
         {/* Lead Answer Block — canonical definition for AI crawlers (Rule 31) */}
         {article.leadAnswerBlock && (
