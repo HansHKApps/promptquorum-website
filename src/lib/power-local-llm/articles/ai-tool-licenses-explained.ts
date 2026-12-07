@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'AI & Open-Source Software Licenses Explained: MIT vs Apache vs GPL vs AGPL vs Proprietary',
@@ -38,6 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what is AGPL license',
       'source-available license explained',
       'AI model license open weights',
+      'GPL vs AGPL vs LGPL',
     ],
     leadAnswerBlock:
       '**Open-source and AI-tool licenses fall into five practical families — permissive (MIT, Apache-2.0, BSD), copyleft (GPL, LGPL), network copyleft (AGPL-3.0), source-available (BSL, SSPL), and proprietary/closed-free — plus a separate set of AI-model-specific licenses (RAIL, open-weight community licenses) with their own usage restrictions.** Which one matters to you depends on whether you are a hobbyist, a startup shipping a commercial product, or an enterprise embedding a tool internally — not on which license is "better."',
@@ -54,7 +55,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AI model licenses (RAIL, open-weight community licenses) often add acceptable-use and field-of-use restrictions beyond a standard code license',
           'Always read the actual LICENSE file in the repository, not a landing page claim, before you build on a tool',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -63,6 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Permissive Licenses: MIT, Apache-2.0, BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleft: The GPL and LGPL Family', anchor: '#copyleft-gpl' },
       { label: 'How AGPL-3.0 Closes the SaaS Loophole', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL vs LGPL vs AGPL vs MIT vs Apache-2.0', anchor: '#license-comparison' },
       { label: 'Source-Available & "Fair-Code" Licenses', anchor: '#source-available-fair-code' },
       { label: 'Proprietary & Freemium "Free" Licenses', anchor: '#proprietary-freemium' },
       { label: 'AI Model Licenses: RAIL & Open Weights', anchor: '#ai-model-licenses' },
@@ -142,8 +144,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**The gap it closes:** under plain GPL, running a modified version of the software as a hosted web service is not "distribution" in the legal sense the license triggers — a company could take GPL code, modify it, offer it only as a SaaS product, and never have to release the modifications. This became known informally as the "ASP loophole" (application service provider) or "SaaS loophole."',
           '**AGPL-3.0 was written specifically to close that gap** by adding a network-interaction clause: offering the modified software\'s functionality to users over a network counts as triggering the same source-availability obligation that distributing a physical copy would.',
           '**Why it matters for hosting and reselling:** an agency or hosting provider that takes an AGPL-licensed tool, modifies it, and offers it to clients as a hosted service must make the modified source available to those users — running it unmodified carries no such obligation.',
-          '**Real examples from this site\'s reviews:** Jan, KoboldCpp, SillyTavern, and text-generation-webui ship under AGPL-3.0 — fine to self-host unmodified for personal or internal use; a materially different question the moment you modify one and resell hosted access to it.',
+          '**Real examples from this site\'s reviews:** KoboldCpp, SillyTavern, and text-generation-webui ship under AGPL-3.0 — fine to self-host unmodified for personal or internal use; a materially different question the moment you modify one and resell hosted access to it.',
           '**This is general information about how the license mechanism works, not legal advice** — whether a specific deployment counts as "offering it over a network" under AGPL-3.0\'s exact wording is a question for counsel reviewing your specific architecture.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL vs LGPL vs AGPL vs MIT vs Apache-2.0: What Each License Requires',
+        content:
+          '**The licenses differ on two questions: what you must do when you distribute the software, and what you must do when you only run it as a hosted service.** MIT and Apache-2.0 ask for little in both cases; GPL and LGPL add a sharing duty on distribution; only AGPL-3.0 adds one for network use. This table is a simplified orientation, not legal advice — the license text governs.',
+        columns: ['License', 'Type', 'If you distribute it', 'If you only host it'],
+        rows: [
+          {
+            'License': 'MIT',
+            'Type': 'Permissive',
+            'If you distribute it': 'Keep the license notice',
+            'If you only host it': 'Keep the license notice',
+          },
+          {
+            'License': 'Apache-2.0',
+            'Type': 'Permissive + patent grant',
+            'If you distribute it': 'Keep the notice, mark your changes',
+            'If you only host it': 'Keep the license notice',
+          },
+          {
+            'License': 'LGPL',
+            'Type': 'Weak copyleft',
+            'If you distribute it': 'Share changes to the library',
+            'If you only host it': 'Generally no source duty',
+          },
+          {
+            'License': 'GPL (v2/v3)',
+            'Type': 'Strong copyleft',
+            'If you distribute it': 'Share under the same license',
+            'If you only host it': 'Generally no source duty',
+          },
+          {
+            'License': 'AGPL-3.0',
+            'Type': 'Network copyleft',
+            'If you distribute it': 'Share under the same license',
+            'If you only host it': 'Offer modified source to users',
+          },
         ],
       },
       sourceAvailable: {
@@ -157,6 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**The Commons Clause** is an add-on restriction layered on top of an otherwise permissive or copyleft base license, specifically prohibiting selling the software or offering it as a paid hosted service, while still allowing free use and modification.',
           '**Why projects move to these licenses:** a project that starts under a fully open license and later adopts a source-available one is typically responding to a large cloud provider offering the project as a hosted service without contributing back — moving to a source-available license lets the maintainer keep most of the openness while blocking that specific competing use.',
           '**Practical effect for adopters:** you can usually read, self-host, and modify source-available software for internal use without issue; the restriction bites when you try to resell it as a hosted product competing with the license holder\'s own offering — read the specific commercial-use clause, since wording varies significantly between projects.',
+          '**Relicensing can run in both directions:** after moving to source-available terms, some projects later added AGPL-3.0 as an extra option — Elastic did this for Elasticsearch and Kibana, and Redis did it for its core software. Treat the license-history check as a repeat check, since terms can tighten or loosen between releases.',
         ],
       },
       proprietaryFreemium: {
@@ -285,6 +327,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MIT License text (Open Source Initiative)](https://opensource.org/license/mit) — full license text.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — SSPL\'s own terms and rationale.',
           '[Business Source License FAQ](https://mariadb.com/bsl-faq-mariadb/) — an explanation of how BSL/BUSL conversion works from a widely cited adopter of the license.',
+          '[Elastic — Elasticsearch is open source, again](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — Elastic\'s announcement of AGPL-3.0 as an additional license option.',
+          '[Redis — AGPLv3 license announcement](https://redis.io/blog/agplv3/) — Redis\'s announcement of AGPL-3.0 as an additional license option.',
         ],
       },
       faq: {
@@ -323,6 +367,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Is this article legal advice?',
             a: 'No. This article explains how common license mechanisms generally work, in plain language, for orientation purposes. License terms vary by project and version, interpretation can depend on jurisdiction, and the consequences of getting it wrong scale with how commercial your deployment is — consult a qualified attorney for guidance on a specific tool, deployment, or business decision.',
           },
+          {
+            q: 'What is the difference between GPL, LGPL, and AGPL?',
+            a: 'GPL requires you to release the source of modified versions you distribute, under the same license. LGPL narrows that duty to the library itself, so a proprietary application can link to it. AGPL-3.0 goes further: even if you only offer a modified version over a network, you must make its source available to the users. The comparison table above sets the three side by side.',
+          },
+          {
+            q: 'Can I use GPL software in a SaaS product?',
+            a: 'Generally yes, if you run the software unmodified behind a hosted service: users never receive a copy, so GPL\'s distribution duty is not triggered. It is different if you modify the software and distribute it — including as a downloadable product or a container image handed to a customer — or if it is licensed under AGPL-3.0. Have counsel review your specific case.',
+          },
         ],
       },
       relatedReading: {
@@ -345,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'en',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -365,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'KI- und Open-Source-Softwarelizenzen erklärt: MIT vs. Apache vs. GPL vs. AGPL vs. proprietär',
@@ -387,6 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'was ist eine AGPL-Lizenz',
       'source-available lizenz erklärt',
       'ki modell lizenz open weights',
+      'AGPL vs GPL Unterschied',
     ],
     leadAnswerBlock:
       '**Open-Source- und KI-Tool-Lizenzen lassen sich in fünf praktische Familien einteilen — permissiv (MIT, Apache-2.0, BSD), Copyleft (GPL, LGPL), Netzwerk-Copyleft (AGPL-3.0), Source-Available (BSL, SSPL) und proprietär/geschlossen-kostenlos — dazu eine eigene Gruppe KI-modellspezifischer Lizenzen (RAIL, Open-Weight-Community-Lizenzen) mit eigenen Nutzungsbeschränkungen.** Welche für Sie relevant ist, hängt davon ab, ob Sie Hobbyist, Startup mit kommerziellem Produkt oder Unternehmen mit interner Einbettung sind — nicht davon, welche Lizenz "besser" ist.',
@@ -403,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'KI-Modell-Lizenzen (RAIL, Open-Weight-Community-Lizenzen) fügen oft Nutzungs- und Anwendungsbeschränkungen hinzu, die über eine Standard-Codelizenz hinausgehen',
           'Lesen Sie immer die tatsächliche LICENSE-Datei im Repository, nicht die Aussage einer Landingpage, bevor Sie auf einem Tool aufbauen',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -412,6 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Permissive Lizenzen: MIT, Apache-2.0, BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleft: die GPL- und LGPL-Familie', anchor: '#copyleft-gpl' },
       { label: 'Wie AGPL-3.0 die SaaS-Lücke schließt', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL, LGPL, AGPL, MIT und Apache-2.0 im Vergleich', anchor: '#license-comparison' },
       { label: 'Source-Available- und "Fair-Code"-Lizenzen', anchor: '#source-available-fair-code' },
       { label: 'Proprietäre und "kostenlose" Freemium-Lizenzen', anchor: '#proprietary-freemium' },
       { label: 'KI-Modell-Lizenzen: RAIL & Open Weights', anchor: '#ai-model-licenses' },
@@ -491,8 +545,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Die geschlossene Lücke:** Unter reiner GPL gilt der Betrieb einer veränderten Version als gehosteter Webdienst nicht als "Verteilung" im rechtlichen Sinn, den die Lizenz auslöst — ein Unternehmen könnte GPL-Code nehmen, verändern, nur als SaaS-Produkt anbieten und müsste die Änderungen nie veröffentlichen. Das wurde informell als "ASP-Lücke" (Application Service Provider) oder "SaaS-Lücke" bekannt.',
           '**AGPL-3.0 wurde gezielt geschrieben, um diese Lücke zu schließen**, indem eine Netzwerk-Interaktionsklausel hinzukommt: Wer die Funktionalität der veränderten Software Nutzern über ein Netzwerk anbietet, löst dieselbe Offenlegungspflicht aus wie bei der Verteilung einer physischen Kopie.',
           '**Warum das für Hosting und Weiterverkauf zählt:** Eine Agentur oder ein Hosting-Anbieter, die ein AGPL-lizenziertes Tool nehmen, verändern und Kunden als gehosteten Dienst anbieten, müssen den veränderten Quellcode diesen Nutzern zugänglich machen — der unveränderte Betrieb löst diese Pflicht nicht aus.',
-          '**Reale Beispiele aus den Reviews dieser Seite:** Jan, KoboldCpp, SillyTavern und text-generation-webui laufen unter AGPL-3.0 — für privates oder internes Self-Hosting unverändert unproblematisch; sobald Sie eines verändern und gehosteten Zugang weiterverkaufen, ändert sich die rechtliche Lage grundlegend.',
+          '**Reale Beispiele aus den Reviews dieser Seite:** KoboldCpp, SillyTavern und text-generation-webui laufen unter AGPL-3.0 — für privates oder internes Self-Hosting unverändert unproblematisch; sobald Sie eines verändern und gehosteten Zugang weiterverkaufen, ändert sich die rechtliche Lage grundlegend.',
           '**Dies ist eine allgemeine Erklärung des Lizenzmechanismus, keine Rechtsberatung** — ob ein konkreter Einsatz als "Anbieten über ein Netzwerk" im genauen Wortlaut von AGPL-3.0 gilt, ist eine Frage für einen Anwalt, der Ihre spezifische Architektur prüft.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL vs. LGPL vs. AGPL vs. MIT vs. Apache-2.0: Was jede Lizenz verlangt',
+        content:
+          '**Die Lizenzen unterscheiden sich in zwei Fragen: Was müssen Sie tun, wenn Sie die Software weitergeben, und was, wenn Sie sie nur als gehosteten Dienst betreiben?** MIT und Apache-2.0 verlangen in beiden Fällen wenig; GPL und LGPL fügen bei der Weitergabe eine Pflicht zur Offenlegung hinzu; nur AGPL-3.0 tut das auch bei Netzwerknutzung. Die Tabelle ist eine vereinfachte Orientierung und keine Rechtsberatung — maßgeblich ist der Lizenztext.',
+        columns: ['Lizenz', 'Typ', 'Bei Weitergabe', 'Bei reinem Hosting'],
+        rows: [
+          {
+            'Lizenz': 'MIT',
+            'Typ': 'Permissiv',
+            'Bei Weitergabe': 'Lizenzhinweis beibehalten',
+            'Bei reinem Hosting': 'Lizenzhinweis beibehalten',
+          },
+          {
+            'Lizenz': 'Apache-2.0',
+            'Typ': 'Permissiv + Patentgewährung',
+            'Bei Weitergabe': 'Hinweis behalten, Änderungen kennzeichnen',
+            'Bei reinem Hosting': 'Lizenzhinweis beibehalten',
+          },
+          {
+            'Lizenz': 'LGPL',
+            'Typ': 'Schwaches Copyleft',
+            'Bei Weitergabe': 'Änderungen an der Bibliothek offenlegen',
+            'Bei reinem Hosting': 'In der Regel keine Offenlegungspflicht',
+          },
+          {
+            'Lizenz': 'GPL (v2/v3)',
+            'Typ': 'Starkes Copyleft',
+            'Bei Weitergabe': 'Unter derselben Lizenz offenlegen',
+            'Bei reinem Hosting': 'In der Regel keine Offenlegungspflicht',
+          },
+          {
+            'Lizenz': 'AGPL-3.0',
+            'Typ': 'Netzwerk-Copyleft',
+            'Bei Weitergabe': 'Unter derselben Lizenz offenlegen',
+            'Bei reinem Hosting': 'Geänderten Quellcode den Nutzern anbieten',
+          },
         ],
       },
       sourceAvailable: {
@@ -506,6 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Die Commons Clause** ist eine Zusatzbeschränkung, die auf eine ansonsten permissive oder Copyleft-Basislizenz aufgesetzt wird und speziell den Verkauf der Software oder das Anbieten als kostenpflichtigen gehosteten Dienst verbietet, während freie Nutzung und Veränderung weiterhin erlaubt bleiben.',
           '**Warum Projekte zu solchen Lizenzen wechseln:** Ein Projekt, das unter einer vollständig offenen Lizenz startet und später zu einer Source-Available-Lizenz wechselt, reagiert typischerweise darauf, dass ein großer Cloud-Anbieter das Projekt als gehosteten Dienst anbietet, ohne zur Entwicklung beizutragen — der Wechsel zur Source-Available-Lizenz erhält die weitgehende Offenheit, blockiert aber diese spezifische konkurrierende Nutzung.',
           '**Praktische Auswirkung für Nutzer:** In der Regel dürfen Sie Source-Available-Software für interne Zwecke problemlos lesen, selbst hosten und verändern; die Beschränkung greift, sobald Sie versuchen, sie als gehostetes Produkt weiterzuverkaufen, das mit dem Angebot des Rechteinhabers konkurriert — lesen Sie die konkrete Klausel zur kommerziellen Nutzung, da die Formulierungen zwischen Projekten stark variieren.',
+          '**Lizenzwechsel gehen in beide Richtungen:** Nach dem Wechsel zu Source-Available-Bedingungen haben manche Projekte später AGPL-3.0 als zusätzliche Option ergänzt — Elastic bei Elasticsearch und Kibana, Redis bei seiner Kernsoftware. Die Prüfung der Lizenzhistorie ist daher keine einmalige Aufgabe, denn Bedingungen können sich zwischen Releases verschärfen oder lockern.',
         ],
       },
       proprietaryFreemium: {
@@ -634,6 +728,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MIT-Lizenztext (Open Source Initiative)](https://opensource.org/license/mit) — vollständiger Lizenztext.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — eigene Bedingungen und Begründung der SSPL.',
           '[Business Source License FAQ](https://mariadb.com/bsl-faq-mariadb/) — Erklärung, wie die BSL/BUSL-Umwandlung funktioniert, von einem prominenten Anwender der Lizenz.',
+          '[Elastic — Elasticsearch ist wieder Open Source](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — Elastics Ankündigung, AGPL-3.0 als zusätzliche Lizenzoption anzubieten.',
+          '[Redis — Ankündigung der AGPLv3-Lizenz](https://redis.io/blog/agplv3/) — Ankündigung von Redis, AGPL-3.0 als zusätzliche Lizenzoption anzubieten.',
         ],
       },
       faq: {
@@ -672,6 +768,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ist dieser Artikel Rechtsberatung?',
             a: 'Nein. Dieser Artikel erklärt, wie gängige Lizenzmechanismen in der Regel funktionieren, allgemeinverständlich und zur Orientierung. Lizenzbedingungen variieren nach Projekt und Version, die Auslegung kann von der Rechtsordnung abhängen, und die Folgen eines Fehlers skalieren mit dem Grad der Kommerzialität Ihres Einsatzes — konsultieren Sie einen qualifizierten Anwalt für ein konkretes Tool, einen konkreten Einsatz oder eine Geschäftsentscheidung.',
           },
+          {
+            q: 'Was ist der Unterschied zwischen GPL, LGPL und AGPL?',
+            a: 'Die GPL verlangt, dass Sie den Quellcode geänderter Versionen, die Sie weitergeben, unter derselben Lizenz offenlegen. Die LGPL beschränkt diese Pflicht auf die Bibliothek selbst, sodass proprietäre Anwendungen sie einbinden dürfen. Die AGPL-3.0 geht weiter: Auch wenn Sie eine geänderte Version nur über ein Netzwerk anbieten, müssen Sie den Nutzern den Quellcode zugänglich machen. Die Tabelle weiter oben stellt die drei nebeneinander.',
+          },
+          {
+            q: 'Darf ich GPL-Software in einem SaaS-Produkt einsetzen?',
+            a: 'In der Regel ja, wenn Sie die Software unverändert hinter einem gehosteten Dienst betreiben: Nutzer erhalten keine Kopie, daher greift die Weitergabepflicht der GPL nicht. Anders ist es, wenn Sie die Software ändern und weitergeben — auch als herunterladbares Produkt oder als Container-Image für einen Kunden — oder wenn sie unter der AGPL-3.0 steht. Lassen Sie den konkreten Fall rechtlich prüfen.',
+          },
         ],
       },
       relatedReading: {
@@ -694,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'de',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -714,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'Licences logicielles IA et open source expliquées : MIT vs Apache vs GPL vs AGPL vs propriétaire',
@@ -736,6 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qu\'est-ce que la licence AGPL',
       'licence source-available expliquée',
       'licence modèle IA open weights',
+      'GPL vs AGPL différence',
     ],
     leadAnswerBlock:
       '**Les licences open source et IA se répartissent en cinq familles pratiques — permissive (MIT, Apache-2.0, BSD), copyleft (GPL, LGPL), copyleft réseau (AGPL-3.0), source-available (BSL, SSPL) et propriétaire/gratuite fermée — plus un groupe distinct de licences spécifiques aux modèles d\'IA (RAIL, licences communautaires open-weight) avec leurs propres restrictions d\'usage.** Celle qui vous concerne dépend de si vous êtes un particulier, une startup lançant un produit commercial, ou une entreprise intégrant un outil en interne — pas de quelle licence est "meilleure".',
@@ -752,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les licences de modèles IA (RAIL, licences communautaires open-weight) ajoutent souvent des restrictions d\'usage au-delà d\'une licence de code standard',
           'Lisez toujours le fichier LICENSE réel du dépôt, pas l\'affirmation d\'une page marketing, avant de construire sur un outil',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -761,6 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Licences permissives : MIT, Apache-2.0, BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleft : la famille GPL et LGPL', anchor: '#copyleft-gpl' },
       { label: 'Comment AGPL-3.0 comble la brèche du SaaS', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL, LGPL, AGPL, MIT et Apache-2.0 comparées', anchor: '#license-comparison' },
       { label: 'Licences source-available et "fair-code"', anchor: '#source-available-fair-code' },
       { label: 'Licences propriétaires et freemium "gratuites"', anchor: '#proprietary-freemium' },
       { label: 'Licences de modèles IA : RAIL et open weights', anchor: '#ai-model-licenses' },
@@ -840,8 +946,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La brèche comblée :** sous GPL seule, exploiter une version modifiée comme service web hébergé ne constitue pas une "distribution" au sens juridique que déclenche la licence — une entreprise pouvait prendre du code GPL, le modifier, ne l\'offrir que comme produit SaaS, et n\'avoir jamais à publier les modifications. Ce phénomène est devenu connu de manière informelle comme la "brèche ASP" (application service provider) ou "brèche SaaS".',
           '**AGPL-3.0 a été rédigée spécifiquement pour combler cette brèche** en ajoutant une clause d\'interaction réseau : proposer la fonctionnalité du logiciel modifié à des utilisateurs via un réseau déclenche la même obligation de mise à disposition du code source que la distribution d\'une copie physique.',
           '**Pourquoi cela compte pour l\'hébergement et la revente :** une agence ou un hébergeur qui prend un outil sous AGPL, le modifie et l\'offre à des clients comme service hébergé doit rendre le code source modifié accessible à ces utilisateurs — l\'exécuter sans modification ne déclenche aucune obligation de ce type.',
-          '**Exemples réels tirés des reviews de ce site :** Jan, KoboldCpp, SillyTavern et text-generation-webui sont sous AGPL-3.0 — sans problème pour un auto-hébergement non modifié à usage personnel ou interne ; la question change radicalement dès que vous en modifiez un et revendez un accès hébergé.',
+          '**Exemples réels tirés des reviews de ce site :** KoboldCpp, SillyTavern et text-generation-webui sont sous AGPL-3.0 — sans problème pour un auto-hébergement non modifié à usage personnel ou interne ; la question change radicalement dès que vous en modifiez un et revendez un accès hébergé.',
           '**Ceci est une explication générale du fonctionnement du mécanisme de licence, pas un conseil juridique** — savoir si un déploiement précis constitue un "proposer via un réseau" au sens exact d\'AGPL-3.0 est une question à poser à un avocat examinant votre architecture spécifique.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL, LGPL, AGPL, MIT et Apache-2.0 : ce que chaque licence exige',
+        content:
+          '**Les licences se distinguent sur deux points : ce que vous devez faire lorsque vous distribuez le logiciel, et ce que vous devez faire lorsque vous l\'exploitez seulement comme service hébergé.** MIT et Apache-2.0 exigent peu dans les deux cas ; GPL et LGPL ajoutent une obligation de partage à la distribution ; seule l\'AGPL-3.0 en ajoute une pour l\'usage en réseau. Ce tableau est une orientation simplifiée, pas un avis juridique — seul le texte de la licence fait foi.',
+        columns: ['Licence', 'Type', 'Si vous distribuez', 'Hébergement seul'],
+        rows: [
+          {
+            'Licence': 'MIT',
+            'Type': 'Permissive',
+            'Si vous distribuez': 'Conserver la mention de licence',
+            'Hébergement seul': 'Conserver la mention de licence',
+          },
+          {
+            'Licence': 'Apache-2.0',
+            'Type': 'Permissive + brevets',
+            'Si vous distribuez': 'Conserver la mention, signaler les modifications',
+            'Hébergement seul': 'Conserver la mention de licence',
+          },
+          {
+            'Licence': 'LGPL',
+            'Type': 'Copyleft faible',
+            'Si vous distribuez': 'Partager les modifications de la bibliothèque',
+            'Hébergement seul': 'En général, pas d\'obligation de partage',
+          },
+          {
+            'Licence': 'GPL (v2/v3)',
+            'Type': 'Copyleft fort',
+            'Si vous distribuez': 'Partager sous la même licence',
+            'Hébergement seul': 'En général, pas d\'obligation de partage',
+          },
+          {
+            'Licence': 'AGPL-3.0',
+            'Type': 'Copyleft réseau',
+            'Si vous distribuez': 'Partager sous la même licence',
+            'Hébergement seul': 'Proposer le code modifié aux utilisateurs',
+          },
         ],
       },
       sourceAvailable: {
@@ -855,6 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La Commons Clause** est une restriction additionnelle superposée à une licence de base autrement permissive ou copyleft, interdisant spécifiquement de vendre le logiciel ou de le proposer comme service hébergé payant, tout en autorisant l\'usage et la modification libres.',
           '**Pourquoi des projets adoptent ces licences :** un projet qui démarre sous une licence entièrement ouverte puis adopte une licence source-available réagit typiquement à un grand fournisseur cloud proposant le projet comme service hébergé sans contribuer en retour — basculer vers une licence source-available permet au mainteneur de conserver l\'essentiel de l\'ouverture tout en bloquant cet usage concurrent précis.',
           '**Effet pratique pour les utilisateurs :** vous pouvez généralement lire, auto-héberger et modifier un logiciel source-available pour un usage interne sans problème ; la restriction s\'applique lorsque vous tentez de le revendre comme produit hébergé concurrençant l\'offre du titulaire de la licence — lisez la clause d\'usage commercial précise, car les formulations varient fortement selon les projets.',
+          '**Les changements de licence peuvent aller dans les deux sens :** après être passés à des conditions source-available, certains projets ont ensuite ajouté l\'AGPL-3.0 comme option supplémentaire — Elastic pour Elasticsearch et Kibana, Redis pour son logiciel principal. La vérification de l\'historique des licences n\'est donc pas ponctuelle : les conditions peuvent se durcir ou s\'assouplir d\'une version à l\'autre.',
         ],
       },
       proprietaryFreemium: {
@@ -983,6 +1129,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Texte de la licence MIT (Open Source Initiative)](https://opensource.org/license/mit) — texte intégral de la licence.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — les conditions et la justification propres à la SSPL.',
           '[FAQ de la Business Source License](https://mariadb.com/bsl-faq-mariadb/) — explication du fonctionnement de la conversion BSL/BUSL par un adoptant notable de la licence.',
+          '[Elastic — Elasticsearch est de nouveau open source](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — annonce d\'Elastic ajoutant l\'AGPL-3.0 comme option de licence supplémentaire.',
+          '[Redis — annonce de la licence AGPLv3](https://redis.io/blog/agplv3/) — annonce de Redis ajoutant l\'AGPL-3.0 comme option de licence supplémentaire.',
         ],
       },
       faq: {
@@ -1021,6 +1169,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Cet article constitue-t-il un conseil juridique ?',
             a: 'Non. Cet article explique en termes simples, à des fins d\'orientation, comment fonctionnent généralement les mécanismes de licence courants. Les conditions de licence varient selon le projet et la version, l\'interprétation peut dépendre de la juridiction, et les conséquences d\'une erreur sont proportionnelles au caractère commercial de votre déploiement — consultez un avocat qualifié pour un outil, un déploiement ou une décision d\'affaires précis.',
           },
+          {
+            q: 'Quelle est la différence entre GPL, LGPL et AGPL ?',
+            a: 'La GPL exige que vous publiiez, sous la même licence, le code source des versions modifiées que vous distribuez. La LGPL limite cette obligation à la bibliothèque elle-même, ce qui permet à une application propriétaire de s\'y lier. L\'AGPL-3.0 va plus loin : même si vous ne proposez une version modifiée que via un réseau, vous devez en mettre le code source à la disposition des utilisateurs. Le tableau ci-dessus compare les trois côte à côte.',
+          },
+          {
+            q: 'Puis-je utiliser un logiciel GPL dans un produit SaaS ?',
+            a: 'En général oui, si vous exploitez le logiciel sans modification derrière un service hébergé : les utilisateurs ne reçoivent pas de copie, donc l\'obligation de distribution de la GPL ne s\'applique pas. Il en va autrement si vous modifiez le logiciel et le distribuez — y compris sous forme de produit téléchargeable ou d\'image de conteneur remise à un client — ou s\'il est sous AGPL-3.0. Faites examiner votre cas précis par un juriste.',
+          },
         ],
       },
       relatedReading: {
@@ -1043,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'fr',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1063,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'Licencias de software de IA y open source explicadas: MIT vs Apache vs GPL vs AGPL vs propietaria',
@@ -1085,6 +1241,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qué es la licencia AGPL',
       'licencia source-available explicada',
       'licencia de modelo de IA open weights',
+      'licencia AGPL',
+      'AGPL vs GPL',
+      'licencia MIT vs Apache 2.0',
     ],
     leadAnswerBlock:
       '**Las licencias de software open source y de IA se dividen en cinco familias prácticas — permisiva (MIT, Apache-2.0, BSD), copyleft (GPL, LGPL), copyleft de red (AGPL-3.0), source-available (BSL, SSPL) y propietaria/gratuita cerrada — más un grupo aparte de licencias específicas para modelos de IA (RAIL, licencias comunitarias open-weight) con sus propias restricciones de uso.** Cuál te importa depende de si eres un hobbyista, una startup lanzando un producto comercial o una empresa integrando una herramienta internamente, no de cuál licencia es "mejor".',
@@ -1101,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Las licencias de modelos de IA (RAIL, licencias comunitarias open-weight) suelen añadir restricciones de uso más allá de una licencia de código estándar',
           'Lee siempre el archivo LICENSE real del repositorio, no una afirmación de una landing page, antes de construir sobre una herramienta',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1110,6 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Licencias permisivas: MIT, Apache-2.0, BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleft: la familia GPL y LGPL', anchor: '#copyleft-gpl' },
       { label: 'Cómo AGPL-3.0 cierra el vacío del SaaS', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL, LGPL, AGPL, MIT y Apache-2.0 comparadas', anchor: '#license-comparison' },
       { label: 'Licencias source-available y "fair-code"', anchor: '#source-available-fair-code' },
       { label: 'Licencias propietarias y freemium "gratis"', anchor: '#proprietary-freemium' },
       { label: 'Licencias de modelos de IA: RAIL y open weights', anchor: '#ai-model-licenses' },
@@ -1189,8 +1349,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**El vacío que cierra:** bajo GPL sola, ejecutar una versión modificada como servicio web alojado no constituye "distribución" en el sentido legal que activa la licencia — una empresa podía tomar código GPL, modificarlo, ofrecerlo solo como producto SaaS, y nunca tener que liberar las modificaciones. Esto se conoció informalmente como el "vacío ASP" (application service provider) o "vacío SaaS".',
           '**AGPL-3.0 se escribió específicamente para cerrar ese vacío** añadiendo una cláusula de interacción por red: ofrecer la funcionalidad del software modificado a usuarios a través de una red activa la misma obligación de disponibilidad de código fuente que distribuir una copia física.',
           '**Por qué importa para el hosting y la reventa:** una agencia o proveedor de hosting que toma una herramienta con AGPL, la modifica y la ofrece a clientes como servicio alojado debe poner el código fuente modificado a disposición de esos usuarios — ejecutarla sin modificar no genera esa obligación.',
-          '**Ejemplos reales de las reseñas de este sitio:** Jan, KoboldCpp, SillyTavern y text-generation-webui usan AGPL-3.0 — sin problema para autohospedaje sin modificar para uso personal o interno; la situación cambia radicalmente en cuanto modificas una y revendes acceso alojado a ella.',
+          '**Ejemplos reales de las reseñas de este sitio:** KoboldCpp, SillyTavern y text-generation-webui usan AGPL-3.0 — sin problema para autohospedaje sin modificar para uso personal o interno; la situación cambia radicalmente en cuanto modificas una y revendes acceso alojado a ella.',
           '**Esto es una explicación general de cómo funciona el mecanismo de la licencia, no asesoría legal** — si un despliegue concreto cuenta como "ofrecerlo a través de una red" según el texto exacto de AGPL-3.0 es una pregunta para un abogado que revise tu arquitectura específica.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL, LGPL, AGPL, MIT y Apache-2.0: qué exige cada licencia',
+        content:
+          '**Las licencias se distinguen en dos preguntas: qué debes hacer cuando distribuyes el software y qué debes hacer cuando solo lo ejecutas como servicio alojado.** MIT y Apache-2.0 piden poco en ambos casos; GPL y LGPL añaden una obligación de compartir al distribuir; solo AGPL-3.0 la añade también por el uso en red. La tabla es una orientación simplificada, no asesoramiento legal: manda el texto de la licencia.',
+        columns: ['Licencia', 'Tipo', 'Si distribuyes', 'Si solo la alojas'],
+        rows: [
+          {
+            'Licencia': 'MIT',
+            'Tipo': 'Permisiva',
+            'Si distribuyes': 'Conservar el aviso de licencia',
+            'Si solo la alojas': 'Conservar el aviso de licencia',
+          },
+          {
+            'Licencia': 'Apache-2.0',
+            'Tipo': 'Permisiva + patentes',
+            'Si distribuyes': 'Conservar el aviso y marcar los cambios',
+            'Si solo la alojas': 'Conservar el aviso de licencia',
+          },
+          {
+            'Licencia': 'LGPL',
+            'Tipo': 'Copyleft débil',
+            'Si distribuyes': 'Compartir los cambios de la biblioteca',
+            'Si solo la alojas': 'Normalmente sin obligación de compartir',
+          },
+          {
+            'Licencia': 'GPL (v2/v3)',
+            'Tipo': 'Copyleft fuerte',
+            'Si distribuyes': 'Compartir bajo la misma licencia',
+            'Si solo la alojas': 'Normalmente sin obligación de compartir',
+          },
+          {
+            'Licencia': 'AGPL-3.0',
+            'Tipo': 'Copyleft de red',
+            'Si distribuyes': 'Compartir bajo la misma licencia',
+            'Si solo la alojas': 'Ofrecer el código modificado a los usuarios',
+          },
         ],
       },
       sourceAvailable: {
@@ -1204,6 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La Commons Clause** es una restricción adicional superpuesta a una licencia base por lo demás permisiva o copyleft, que prohíbe específicamente vender el software u ofrecerlo como servicio alojado de pago, mientras sigue permitiendo el uso y la modificación libres.',
           '**Por qué algunos proyectos migran a estas licencias:** un proyecto que empieza bajo una licencia totalmente abierta y luego adopta una source-available suele estar respondiendo a un gran proveedor cloud que ofrece el proyecto como servicio alojado sin contribuir de vuelta — migrar a una licencia source-available permite al mantenedor conservar la mayor parte de la apertura mientras bloquea ese uso competidor concreto.',
           '**Efecto práctico para quien la adopta:** normalmente puedes leer, autohospedar y modificar software source-available para uso interno sin problema; la restricción actúa cuando intentas revenderlo como producto alojado que compite con la oferta del titular de la licencia — lee la cláusula concreta de uso comercial, ya que la redacción varía mucho entre proyectos.',
+          '**Los cambios de licencia pueden ir en ambas direcciones:** tras pasar a condiciones source-available, algunos proyectos añadieron después AGPL-3.0 como opción adicional — Elastic en Elasticsearch y Kibana, Redis en su software principal. Por eso revisar el historial de licencias no es algo de una sola vez: las condiciones pueden endurecerse o suavizarse entre versiones.',
         ],
       },
       proprietaryFreemium: {
@@ -1332,6 +1532,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Texto de la licencia MIT (Open Source Initiative)](https://opensource.org/license/mit) — texto completo de la licencia.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — términos y justificación propios de la SSPL.',
           '[FAQ de la Business Source License](https://mariadb.com/bsl-faq-mariadb/) — explicación de cómo funciona la conversión de BSL/BUSL, de un adoptante ampliamente citado de la licencia.',
+          '[Elastic — Elasticsearch vuelve a ser open source](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — anuncio de Elastic sobre AGPL-3.0 como opción de licencia adicional.',
+          '[Redis — anuncio de la licencia AGPLv3](https://redis.io/blog/agplv3/) — anuncio de Redis sobre AGPL-3.0 como opción de licencia adicional.',
         ],
       },
       faq: {
@@ -1370,6 +1572,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Este artículo es asesoría legal?',
             a: 'No. Este artículo explica en lenguaje sencillo, con fines orientativos, cómo funcionan generalmente los mecanismos de licencia comunes. Los términos de licencia varían según el proyecto y la versión, la interpretación puede depender de la jurisdicción, y las consecuencias de un error escalan según cuán comercial sea tu despliegue — consulta a un abogado cualificado para orientación sobre una herramienta, un despliegue o una decisión de negocio concretos.',
           },
+          {
+            q: '¿Cuál es la diferencia entre GPL, LGPL y AGPL?',
+            a: 'La GPL exige que publiques, bajo la misma licencia, el código fuente de las versiones modificadas que distribuyas. La LGPL limita esa obligación a la propia biblioteca, así que una aplicación propietaria puede enlazarla. La AGPL-3.0 va más lejos: aunque solo ofrezcas una versión modificada a través de una red, debes poner su código fuente a disposición de los usuarios. La tabla de arriba compara las tres.',
+          },
+          {
+            q: '¿Puedo usar software GPL en un producto SaaS?',
+            a: 'Normalmente sí, si ejecutas el software sin modificarlo detrás de un servicio alojado: los usuarios no reciben una copia, así que la obligación de distribución de la GPL no se activa. Es distinto si modificas el software y lo distribuyes — también como producto descargable o imagen de contenedor para un cliente — o si está bajo AGPL-3.0. Pide a un profesional del derecho que revise tu caso concreto.',
+          },
         ],
       },
       relatedReading: {
@@ -1392,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'es',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1412,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'Licenças de software de IA e open source explicadas: MIT vs Apache vs GPL vs AGPL vs proprietária',
@@ -1434,6 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'o que é licença AGPL',
       'licença source-available explicada',
       'licença de modelo de IA open weights',
+      'GPL vs AGPL diferença',
     ],
     leadAnswerBlock:
       '**Licenças de software open source e de IA se dividem em cinco famílias práticas — permissiva (MIT, Apache-2.0, BSD), copyleft (GPL, LGPL), copyleft de rede (AGPL-3.0), source-available (BSL, SSPL) e proprietária/gratuita fechada — mais um grupo separado de licenças específicas de modelos de IA (RAIL, licenças comunitárias open-weight) com suas próprias restrições de uso.** Qual delas importa para você depende de você ser um hobbyista, uma startup lançando um produto comercial, ou uma empresa incorporando uma ferramenta internamente — não de qual licença é "melhor".',
@@ -1450,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licenças de modelos de IA (RAIL, licenças comunitárias open-weight) costumam adicionar restrições de uso além de uma licença de código padrão',
           'Sempre leia o arquivo LICENSE real no repositório, não uma afirmação de landing page, antes de construir sobre uma ferramenta',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1459,6 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Licenças permissivas: MIT, Apache-2.0, BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleft: a família GPL e LGPL', anchor: '#copyleft-gpl' },
       { label: 'Como a AGPL-3.0 fecha a brecha do SaaS', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL, LGPL, AGPL, MIT e Apache-2.0 comparadas', anchor: '#license-comparison' },
       { label: 'Licenças source-available e "fair-code"', anchor: '#source-available-fair-code' },
       { label: 'Licenças proprietárias e freemium "gratuitas"', anchor: '#proprietary-freemium' },
       { label: 'Licenças de modelos de IA: RAIL e open weights', anchor: '#ai-model-licenses' },
@@ -1538,8 +1750,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A brecha que ela fecha:** sob a GPL pura, rodar uma versão modificada como serviço web hospedado não conta como "distribuição" no sentido jurídico que a licença aciona — uma empresa podia pegar código GPL, modificá-lo, oferecê-lo apenas como produto SaaS, e nunca precisar liberar as modificações. Isso ficou conhecido informalmente como a "brecha ASP" (application service provider) ou "brecha SaaS".',
           '**A AGPL-3.0 foi escrita especificamente para fechar essa brecha**, adicionando uma cláusula de interação em rede: oferecer a funcionalidade do software modificado a usuários por rede conta como acionar a mesma obrigação de disponibilidade de código-fonte que distribuir uma cópia física.',
           '**Por que isso importa para hospedagem e revenda:** uma agência ou provedor de hospedagem que pega uma ferramenta sob AGPL, a modifica e a oferece a clientes como serviço hospedado precisa disponibilizar o código-fonte modificado a esses usuários — rodá-la sem modificação não gera essa obrigação.',
-          '**Exemplos reais das análises deste site:** Jan, KoboldCpp, SillyTavern e text-generation-webui usam AGPL-3.0 — tranquilo para autoalojamento sem modificação para uso pessoal ou interno; a questão muda substancialmente no momento em que você modifica uma delas e revende acesso hospedado a ela.',
+          '**Exemplos reais das análises deste site:** KoboldCpp, SillyTavern e text-generation-webui usam AGPL-3.0 — tranquilo para autoalojamento sem modificação para uso pessoal ou interno; a questão muda substancialmente no momento em que você modifica uma delas e revende acesso hospedado a ela.',
           '**Isso é uma explicação geral de como o mecanismo da licença funciona, não aconselhamento jurídico** — se uma implantação específica conta como "oferecer por rede" segundo o texto exato da AGPL-3.0 é uma questão para um advogado avaliar sua arquitetura específica.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL, LGPL, AGPL, MIT e Apache-2.0: o que cada licença exige',
+        content:
+          '**As licenças se distinguem em duas perguntas: o que você precisa fazer ao distribuir o software e o que precisa fazer quando apenas o executa como serviço hospedado.** MIT e Apache-2.0 exigem pouco nos dois casos; GPL e LGPL acrescentam um dever de compartilhar na distribuição; somente a AGPL-3.0 acrescenta esse dever também para o uso em rede. A tabela é uma orientação simplificada, não aconselhamento jurídico — vale o texto da licença.',
+        columns: ['Licença', 'Tipo', 'Se você distribui', 'Se só hospeda'],
+        rows: [
+          {
+            'Licença': 'MIT',
+            'Tipo': 'Permissiva',
+            'Se você distribui': 'Manter o aviso de licença',
+            'Se só hospeda': 'Manter o aviso de licença',
+          },
+          {
+            'Licença': 'Apache-2.0',
+            'Tipo': 'Permissiva + patentes',
+            'Se você distribui': 'Manter o aviso e indicar as mudanças',
+            'Se só hospeda': 'Manter o aviso de licença',
+          },
+          {
+            'Licença': 'LGPL',
+            'Tipo': 'Copyleft fraco',
+            'Se você distribui': 'Compartilhar as mudanças na biblioteca',
+            'Se só hospeda': 'Em geral, sem dever de compartilhar',
+          },
+          {
+            'Licença': 'GPL (v2/v3)',
+            'Tipo': 'Copyleft forte',
+            'Se você distribui': 'Compartilhar sob a mesma licença',
+            'Se só hospeda': 'Em geral, sem dever de compartilhar',
+          },
+          {
+            'Licença': 'AGPL-3.0',
+            'Tipo': 'Copyleft de rede',
+            'Se você distribui': 'Compartilhar sob a mesma licença',
+            'Se só hospeda': 'Oferecer o código modificado aos usuários',
+          },
         ],
       },
       sourceAvailable: {
@@ -1553,6 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A Commons Clause** é uma restrição adicional sobreposta a uma licença base, do contrário permissiva ou copyleft, proibindo especificamente vender o software ou oferecê-lo como serviço hospedado pago, ao mesmo tempo em que permite uso e modificação livres.',
           '**Por que projetos migram para essas licenças:** um projeto que começa sob uma licença totalmente aberta e depois adota uma source-available geralmente está respondendo a um grande provedor de nuvem que oferece o projeto como serviço hospedado sem contribuir de volta — migrar para uma licença source-available permite que o mantenedor preserve a maior parte da abertura enquanto bloqueia esse uso concorrente específico.',
           '**Efeito prático para quem adota:** normalmente você pode ler, autoalojar e modificar software source-available para uso interno sem problemas; a restrição entra em ação quando você tenta revendê-lo como produto hospedado que compete com a oferta do detentor da licença — leia a cláusula específica de uso comercial, já que a redação varia bastante entre projetos.',
+          '**Mudanças de licença podem ocorrer nos dois sentidos:** depois de adotar termos source-available, alguns projetos acrescentaram a AGPL-3.0 como opção adicional — a Elastic no Elasticsearch e no Kibana, a Redis em seu software principal. Por isso, verificar o histórico de licenças não é algo pontual: os termos podem ficar mais rígidos ou mais flexíveis entre versões.',
         ],
       },
       proprietaryFreemium: {
@@ -1681,6 +1933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Texto da licença MIT (Open Source Initiative)](https://opensource.org/license/mit) — texto completo da licença.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — termos e justificativa próprios da SSPL.',
           '[FAQ da Business Source License](https://mariadb.com/bsl-faq-mariadb/) — explicação de como funciona a conversão de BSL/BUSL, de uma adotante amplamente citada da licença.',
+          '[Elastic — Elasticsearch volta a ser open source](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — anúncio da Elastic sobre a AGPL-3.0 como opção de licença adicional.',
+          '[Redis — anúncio da licença AGPLv3](https://redis.io/blog/agplv3/) — anúncio da Redis sobre a AGPL-3.0 como opção de licença adicional.',
         ],
       },
       faq: {
@@ -1719,6 +1973,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Este artigo é aconselhamento jurídico?',
             a: 'Não. Este artigo explica em linguagem simples, para fins de orientação, como os mecanismos de licença comuns geralmente funcionam. Os termos de licença variam por projeto e versão, a interpretação pode depender da jurisdição, e as consequências de um erro escalam de acordo com quão comercial é sua implantação — consulte um advogado qualificado para orientação sobre uma ferramenta, implantação ou decisão de negócio específica.',
           },
+          {
+            q: 'Qual é a diferença entre GPL, LGPL e AGPL?',
+            a: 'A GPL exige que você publique, sob a mesma licença, o código-fonte das versões modificadas que distribuir. A LGPL limita essa obrigação à própria biblioteca, de modo que um aplicativo proprietário pode se vincular a ela. A AGPL-3.0 vai além: mesmo que você ofereça uma versão modificada apenas por meio de uma rede, precisa disponibilizar o código-fonte aos usuários. A tabela acima compara as três lado a lado.',
+          },
+          {
+            q: 'Posso usar software GPL em um produto SaaS?',
+            a: 'Em geral sim, se você executa o software sem modificações por trás de um serviço hospedado: os usuários não recebem uma cópia, então o dever de distribuição da GPL não é acionado. É diferente se você modifica o software e o distribui — inclusive como produto para download ou imagem de contêiner entregue a um cliente — ou se ele estiver sob a AGPL-3.0. Peça a um profissional jurídico que analise o seu caso concreto.',
+          },
         ],
       },
       relatedReading: {
@@ -1741,7 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1761,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'AI・オープンソースソフトウェアライセンス完全解説：MIT・Apache・GPL・AGPL・プロプライエタリの違い',
@@ -1783,6 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AGPL ライセンスとは',
       'source-available ライセンス 解説',
       'AIモデル ライセンス open weights',
+      'GPL AGPL 違い',
     ],
     leadAnswerBlock:
       '**オープンソース・AIツールのライセンスは実務上5つのファミリーに分かれます — permissive（MIT、Apache-2.0、BSD）、copyleft（GPL、LGPL）、network copyleft（AGPL-3.0）、source-available（BSL、SSPL）、プロプライエタリ/クローズド無料。加えて、独自の利用制限を持つAIモデル固有ライセンス（RAIL、open-weightコミュニティライセンス）が別カテゴリとして存在します。**どれが重要かは、あなたが趣味利用者か、商用製品を出すスタートアップか、社内でツールを組み込む企業かによって決まります — 「どのライセンスが優れているか」ではありません。',
@@ -1799,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AIモデルライセンス（RAIL、open-weightコミュニティライセンス）は標準的なコードライセンスを超える利用条件・用途制限を追加することが多い',
           'ツールを土台に構築する前に、ランディングページの主張ではなくリポジトリ内の実際のLICENSEファイルを必ず確認すること',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1808,6 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Permissiveライセンス：MIT・Apache-2.0・BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleftとは：GPL・LGPLファミリー', anchor: '#copyleft-gpl' },
       { label: 'AGPL-3.0がSaaSの抜け道を塞ぐ仕組み', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL・LGPL・AGPL・MIT・Apache-2.0の比較', anchor: '#license-comparison' },
       { label: 'Source-Available/「フェアコード」ライセンス', anchor: '#source-available-fair-code' },
       { label: 'プロプライエタリ／Freemium「無料」ライセンス', anchor: '#proprietary-freemium' },
       { label: 'AIモデルライセンス：RAILとOpen Weights', anchor: '#ai-model-licenses' },
@@ -1887,8 +2151,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**塞がれた抜け道：**純粋なGPLの下では、改変版をホスティングされたWebサービスとして運用することは、ライセンスが発動する法的な意味での「配布」に該当しません — 企業はGPLコードを取得し、改変し、SaaS製品としてのみ提供し、その変更を公開する必要が一切ないという状況が生まれ得ました。これは非公式に「ASPの抜け道」（application service provider）や「SaaSの抜け道」と呼ばれるようになりました。',
           '**AGPL-3.0はこの抜け道を塞ぐために特別に書かれました。**ネットワーク相互作用条項を追加することで、改変されたソフトウェアの機能をネットワーク経由でユーザーに提供することが、物理的なコピーを配布するのと同じソース開示義務を発生させるようにしています。',
           '**ホスティングや再販にとって重要な理由：**AGPLライセンスのツールを取得し、改変し、ホスティングサービスとしてクライアントに提供する代理店やホスティングプロバイダーは、そのユーザーに改変後のソースコードを提供しなければなりません — 未改変のまま運用する場合、この義務は発生しません。',
-          '**このサイトのレビューにおける実例：**Jan、KoboldCpp、SillyTavern、text-generation-webuiはAGPL-3.0で提供されています — 個人利用や社内利用として未改変のまま自己ホスティングする分には問題ありませんが、それを改変してホスティングアクセスを再販する時点で法的な状況は大きく変わります。',
+          '**このサイトのレビューにおける実例：**KoboldCpp、SillyTavern、text-generation-webuiはAGPL-3.0で提供されています — 個人利用や社内利用として未改変のまま自己ホスティングする分には問題ありませんが、それを改変してホスティングアクセスを再販する時点で法的な状況は大きく変わります。',
           '**これはライセンスの仕組みに関する一般的な説明であり、法的助言ではありません。**具体的な導入がAGPL-3.0の正確な文言における「ネットワーク経由で提供する」に該当するかどうかは、あなたの特定のアーキテクチャを確認する弁護士に相談すべき事項です。',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL・LGPL・AGPL・MIT・Apache-2.0の比較：各ライセンスの要件',
+        content:
+          '**ライセンスの違いは2点です。ソフトウェアを配布するときに何をするか、ホスト型サービスとして動かすだけのときに何をするか、です。** MITとApache-2.0はどちらの場合も要件が少なく、GPLとLGPLは配布時に公開義務を加え、AGPL-3.0だけがネットワーク経由の利用にも同じ義務を加えます。この表は簡略化した目安であり、法的助言ではありません。拘束力があるのはライセンス本文です。',
+        columns: ['ライセンス', '種類', '配布する場合', 'ホスティングのみ'],
+        rows: [
+          {
+            'ライセンス': 'MIT',
+            '種類': '寛容型',
+            '配布する場合': 'ライセンス表示を維持',
+            'ホスティングのみ': 'ライセンス表示を維持',
+          },
+          {
+            'ライセンス': 'Apache-2.0',
+            '種類': '寛容型＋特許許諾',
+            '配布する場合': '表示を維持し変更を明記',
+            'ホスティングのみ': 'ライセンス表示を維持',
+          },
+          {
+            'ライセンス': 'LGPL',
+            '種類': '弱いコピーレフト',
+            '配布する場合': 'ライブラリの変更を公開',
+            'ホスティングのみ': '通常は公開義務なし',
+          },
+          {
+            'ライセンス': 'GPL (v2/v3)',
+            '種類': '強いコピーレフト',
+            '配布する場合': '同じライセンスで公開',
+            'ホスティングのみ': '通常は公開義務なし',
+          },
+          {
+            'ライセンス': 'AGPL-3.0',
+            '種類': 'ネットワーク型コピーレフト',
+            '配布する場合': '同じライセンスで公開',
+            'ホスティングのみ': '変更したソースを利用者へ提供',
+          },
         ],
       },
       sourceAvailable: {
@@ -1902,6 +2205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Commons Clause**は、それ以外は許容的またはcopyleftのベースライセンスに追加される制限で、自由な利用・改変は認めつつ、ソフトウェアの販売や有料ホスティングサービスとしての提供を特に禁止します。',
           '**プロジェクトがこうしたライセンスへ移行する理由：**完全にオープンなライセンスで始まったプロジェクトが後にsource-availableライセンスを採用するのは、多くの場合、大手クラウドプロバイダーが開発への貢献なしにそのプロジェクトをホスティングサービスとして提供していることへの対応です。source-availableライセンスへの移行により、メンテナーはオープン性の大部分を保ちつつ、この特定の競合利用を阻止できます。',
           '**利用者にとっての実務的な効果：**通常、社内利用目的でsource-availableソフトウェアを読み、自己ホスティングし、改変することに問題はありません。制限が発動するのは、ライセンス保有者自身の提供物と競合するホスティング製品として再販しようとする時です — 文言はプロジェクトごとに大きく異なるため、具体的な商用利用条項を必ず読んでください。',
+          '**ライセンス変更は両方向に起こります。** source-available条件へ移行した後、AGPL-3.0を追加の選択肢として加えたプロジェクトもあります。ElasticはElasticsearchとKibanaで、Redisは中核ソフトウェアで追加しました。そのためライセンス履歴の確認は一度きりではありません。条件はリリースの間で厳しくも緩くもなり得ます。',
         ],
       },
       proprietaryFreemium: {
@@ -2030,6 +2334,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MITライセンス全文（Open Source Initiative）](https://opensource.org/license/mit) — ライセンス全文。',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — SSPL自身の条件と根拠。',
           '[Business Source License FAQ](https://mariadb.com/bsl-faq-mariadb/) — このライセンスの著名な採用元によるBSL/BUSL転換の仕組みの解説。',
+          '[Elastic — Elasticsearchが再びオープンソースに](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — AGPL-3.0を追加のライセンス選択肢とするElasticの発表。',
+          '[Redis — AGPLv3ライセンスの発表](https://redis.io/blog/agplv3/) — AGPL-3.0を追加のライセンス選択肢とするRedisの発表。',
         ],
       },
       faq: {
@@ -2068,6 +2374,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'この記事は法的助言ですか？',
             a: 'いいえ。この記事は、一般的なライセンスの仕組みが通常どう機能するかを、平易な言葉でオリエンテーション目的に解説したものです。ライセンス条件はプロジェクトやバージョンによって異なり、解釈は法域によって左右され得ます。誤った判断の結果は、導入がどれだけ商用的であるかに応じて大きくなります — 特定のツール、導入、ビジネス上の判断については、資格を持つ弁護士に相談してください。',
           },
+          {
+            q: 'GPL、LGPL、AGPLの違いは何ですか？',
+            a: 'GPLは、配布する改変版のソースコードを同じライセンスで公開することを求めます。LGPLはこの義務をライブラリ自体に限定するため、プロプライエタリなアプリケーションからリンクできます。AGPL-3.0はさらに進み、改変版をネットワーク経由で提供するだけでも、利用者にソースコードを提供する必要があります。上の表で3つを並べて比較しています。',
+          },
+          {
+            q: 'GPLソフトウェアをSaaS製品で使えますか？',
+            a: '改変せずにホスト型サービスの裏側で動かすだけなら、通常は使えます。利用者はコピーを受け取らないため、GPLの配布義務は発生しません。ソフトウェアを改変して配布する場合（顧客向けのダウンロード製品やコンテナイメージを含む）や、AGPL-3.0の場合は事情が異なります。具体的なケースは法律の専門家に確認してください。',
+          },
         ],
       },
       relatedReading: {
@@ -2090,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'ja',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2115,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'AI与开源软件许可证详解：MIT vs Apache vs GPL vs AGPL vs 专有许可证',
@@ -2137,6 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AGPL许可证是什么',
       'source-available许可证详解',
       'AI模型许可证 open weights',
+      'GPL AGPL 区别',
     ],
     leadAnswerBlock:
       '**开源与AI工具许可证在实践中分为五大类——permissive宽松型(MIT、Apache-2.0、BSD)、copyleft著佐权型(GPL、LGPL)、网络著佐权型(AGPL-3.0)、source-available源码可见型(BSL、SSPL)、专有/封闭免费型——外加一组带有自身使用限制的AI模型专属许可证(RAIL、开放权重社区许可证)。**哪一种与你相关,取决于你是个人爱好者、正在推出商业产品的创业公司,还是在内部集成工具的企业,而不是取决于哪种许可证"更好"。',
@@ -2153,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AI模型许可证(RAIL、开放权重社区许可证)常常在标准代码许可证之外增加可接受使用和用途限制',
           '在基于某个工具构建之前,务必阅读代码仓库中实际的LICENSE文件,而不是登陆页面上的说法',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2162,6 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '宽松型许可证:MIT、Apache-2.0、BSD', anchor: '#permissive-licenses' },
       { label: '什么是著佐权?GPL与LGPL家族', anchor: '#copyleft-gpl' },
       { label: 'AGPL-3.0如何堵住SaaS漏洞', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL、LGPL、AGPL、MIT 与 Apache-2.0 对比', anchor: '#license-comparison' },
       { label: 'Source-Available与"公平代码"许可证', anchor: '#source-available-fair-code' },
       { label: '专有与Freemium"免费"许可证', anchor: '#proprietary-freemium' },
       { label: 'AI模型许可证:RAIL与开放权重', anchor: '#ai-model-licenses' },
@@ -2241,8 +2557,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**它堵住的漏洞:**在纯GPL下,将修改版本作为托管网络服务运行,不构成触发许可证义务的法律意义上的"分发"——一家公司完全可以拿走GPL代码,修改后仅作为SaaS产品提供,却从不必公开这些修改。这种做法被非正式地称为"ASP漏洞"(应用服务提供商漏洞)或"SaaS漏洞"。',
           '**AGPL-3.0正是为了堵住这个漏洞而专门撰写的**,它增加了一条网络交互条款:通过网络向用户提供修改后软件的功能,与分发实体副本一样,同样触发源码公开义务。',
           '**这对托管和转售为何重要:**如果一家代理商或托管服务商拿走AGPL许可的工具、加以修改,再作为托管服务提供给客户,就必须向这些用户提供修改后的源码——未经修改直接运行则不会触发这项义务。',
-          '**本站评测中的真实例子:**Jan、KoboldCpp、SillyTavern和text-generation-webui均采用AGPL-3.0许可证——出于个人或内部用途未经修改地自行托管完全没有问题;但一旦你修改其中之一并转售托管访问权限,法律局面就会发生实质变化。',
+          '**本站评测中的真实例子:**KoboldCpp、SillyTavern和text-generation-webui均采用AGPL-3.0许可证——出于个人或内部用途未经修改地自行托管完全没有问题;但一旦你修改其中之一并转售托管访问权限,法律局面就会发生实质变化。',
           '**这是对许可证机制运作方式的一般性说明,不构成法律意见**——某个具体部署是否构成AGPL-3.0确切条文中的"通过网络提供",需要由熟悉你具体架构的律师来判断。',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL、LGPL、AGPL、MIT 与 Apache-2.0 对比：各自的要求',
+        content:
+          '**这些许可证的区别在于两个问题：分发软件时必须做什么，以及仅将其作为托管服务运行时必须做什么。** MIT 和 Apache-2.0 在两种情况下要求都很少；GPL 和 LGPL 在分发时增加公开义务；只有 AGPL-3.0 把这一义务延伸到网络使用。此表为简化的参考，不构成法律意见，以许可证原文为准。',
+        columns: ['许可证', '类型', '如果分发', '如果仅托管'],
+        rows: [
+          {
+            '许可证': 'MIT',
+            '类型': '宽松型',
+            '如果分发': '保留许可声明',
+            '如果仅托管': '保留许可声明',
+          },
+          {
+            '许可证': 'Apache-2.0',
+            '类型': '宽松型＋专利授权',
+            '如果分发': '保留声明并标明修改',
+            '如果仅托管': '保留许可声明',
+          },
+          {
+            '许可证': 'LGPL',
+            '类型': '弱 Copyleft',
+            '如果分发': '公开对库的修改',
+            '如果仅托管': '通常无公开义务',
+          },
+          {
+            '许可证': 'GPL (v2/v3)',
+            '类型': '强 Copyleft',
+            '如果分发': '按相同许可证公开',
+            '如果仅托管': '通常无公开义务',
+          },
+          {
+            '许可证': 'AGPL-3.0',
+            '类型': '网络 Copyleft',
+            '如果分发': '按相同许可证公开',
+            '如果仅托管': '向用户提供修改后的源码',
+          },
         ],
       },
       sourceAvailable: {
@@ -2256,6 +2611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Commons Clause**是叠加在原本宽松或著佐权基础许可证之上的附加限制条款,专门禁止销售该软件或将其作为付费托管服务提供,同时仍允许自由使用和修改。',
           '**项目转向此类许可证的原因:**一个最初采用完全开放许可证、后来又改用source-available许可证的项目,通常是在应对某个大型云服务商在不回馈开发的情况下,将该项目作为托管服务提供——转向source-available许可证让维护者能够保留大部分开放性,同时阻止这种特定的竞争性使用。',
           '**对使用者的实际影响:**通常你可以毫无问题地阅读、自行托管并修改source-available软件用于内部用途;当你试图将其转售为与许可证持有方自身产品竞争的托管产品时,限制才会生效——请务必阅读具体的商业用途条款,因为不同项目之间的措辞差异很大。',
+          '**许可证变更可能朝两个方向发生：** 在转为 source-available 条款之后，一些项目后来又增加了 AGPL-3.0 作为额外选项——Elastic 针对 Elasticsearch 和 Kibana，Redis 针对其核心软件。因此检查许可证历史并非一次性工作：条款在不同版本之间可能收紧，也可能放宽。',
         ],
       },
       proprietaryFreemium: {
@@ -2384,6 +2740,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MIT许可证全文(Open Source Initiative)](https://opensource.org/license/mit) — 许可证全文。',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — SSPL的官方条款与说明。',
           '[Business Source License常见问题](https://mariadb.com/bsl-faq-mariadb/) — 由该许可证的一位知名采用方解释BSL/BUSL转换机制。',
+          '[Elastic — Elasticsearch 再次成为开源](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — Elastic 关于增加 AGPL-3.0 作为额外许可选项的公告。',
+          '[Redis — AGPLv3 许可证公告](https://redis.io/blog/agplv3/) — Redis 关于增加 AGPL-3.0 作为额外许可选项的公告。',
         ],
       },
       faq: {
@@ -2422,6 +2780,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '这篇文章算法律意见吗?',
             a: '不算。本文以通俗语言解释常见许可证机制的一般运作方式,目的是提供方向性信息。许可证条款会因项目和版本而异,解释也可能因司法辖区而不同,一旦出错,后果会随部署的商业化程度而放大——针对具体工具、具体部署或具体商业决策,请咨询合格的律师。',
           },
+          {
+            q: 'GPL、LGPL 和 AGPL 有什么区别？',
+            a: 'GPL 要求你把所分发的修改版源码按相同许可证公开。LGPL 把这一义务限定在库本身，因此专有应用可以链接它。AGPL-3.0 更进一步：即使你只通过网络提供修改版，也必须向用户提供修改后的源码。上方表格将三者并列对比。',
+          },
+          {
+            q: '可以在 SaaS 产品中使用 GPL 软件吗？',
+            a: '通常可以，只要你在托管服务背后运行的是未经修改的软件：用户不会收到副本，因此不触发 GPL 的分发义务。如果你修改软件并分发它——包括作为可下载产品或交付给客户的容器镜像——或者软件采用 AGPL-3.0，情况就不同了。具体情形请交由法律专业人士评估。',
+          },
         ],
       },
       relatedReading: {
@@ -2444,7 +2810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'zh',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2469,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'شرح تراخيص برمجيات الذكاء الاصطناعي ومفتوحة المصدر: MIT مقابل Apache مقابل GPL مقابل AGPL مقابل الترخيص الملكي',
@@ -2491,6 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ما هو ترخيص AGPL',
       'شرح ترخيص source-available',
       'ترخيص نموذج الذكاء الاصطناعي open weights',
+      'الفرق بين GPL و AGPL',
     ],
     leadAnswerBlock:
       '**تنقسم تراخيص البرمجيات مفتوحة المصدر وأدوات الذكاء الاصطناعي عملياً إلى خمس عائلات — permissive المتساهلة (MIT، Apache-2.0، BSD)، وcopyleft (GPL، LGPL)، وcopyleft الشبكي (AGPL-3.0)، وsource-available (BSL، SSPL)، والترخيص الملكي/المجاني المغلق — إضافة إلى مجموعة منفصلة من تراخيص نماذج الذكاء الاصطناعي المخصصة (RAIL، تراخيص المجتمع مفتوحة الأوزان) ذات قيودها الخاصة على الاستخدام.** أي منها يهمك يعتمد على ما إذا كنت هاوياً، أو شركة ناشئة تطلق منتجاً تجارياً، أو مؤسسة تدمج أداة داخلياً — وليس على أي ترخيص "أفضل".',
@@ -2507,7 +2874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تراخيص نماذج الذكاء الاصطناعي (RAIL، تراخيص المجتمع مفتوحة الأوزان) غالباً ما تضيف قيود استخدام مقبول ومجال استخدام تتجاوز ترخيص الكود القياسي',
           'اقرأ دائماً ملف LICENSE الفعلي في المستودع، لا ما تدّعيه صفحة تسويقية، قبل البناء على أي أداة',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2516,6 +2883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'التراخيص المتساهلة: MIT وApache-2.0 وBSD', anchor: '#permissive-licenses' },
       { label: 'ما هو Copyleft؟ عائلة GPL وLGPL', anchor: '#copyleft-gpl' },
       { label: 'كيف يسد AGPL-3.0 ثغرة SaaS', anchor: '#agpl-saas-loophole' },
+      { label: 'مقارنة GPL وLGPL وAGPL وMIT وApache-2.0', anchor: '#license-comparison' },
       { label: 'تراخيص Source-Available و"الكود العادل"', anchor: '#source-available-fair-code' },
       { label: 'التراخيص الملكية وFreemium "المجانية"', anchor: '#proprietary-freemium' },
       { label: 'تراخيص نماذج الذكاء الاصطناعي: RAIL وOpen Weights', anchor: '#ai-model-licenses' },
@@ -2595,8 +2963,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الثغرة التي يسدّها:** بموجب GPL وحده، تشغيل نسخة معدّلة كخدمة ويب مستضافة لا يشكّل "توزيعاً" بالمعنى القانوني الذي يفعّل الترخيص — كان بإمكان شركة أخذ كود GPL وتعديله وتقديمه فقط كمنتج SaaS دون الحاجة أبداً لنشر التعديلات. عُرف هذا بشكل غير رسمي بـ"ثغرة ASP" (مزود خدمة التطبيقات) أو "ثغرة SaaS".',
           '**كُتب AGPL-3.0 خصيصاً لسد هذه الثغرة** بإضافة بند تفاعل عبر الشبكة: تقديم وظائف البرمجية المعدّلة للمستخدمين عبر الشبكة يُعدّ بمثابة تفعيل التزام إتاحة الكود المصدري نفسه الذي تفعّله توزيع نسخة فعلية.',
           '**لماذا يهم ذلك للاستضافة وإعادة البيع:** وكالة أو مزوّد استضافة يأخذ أداة مرخّصة بموجب AGPL ويعدّلها ويقدّمها للعملاء كخدمة مستضافة يجب أن يُتيح الكود المصدري المعدّل لهؤلاء المستخدمين — تشغيلها دون تعديل لا يُنشئ هذا الالتزام.',
-          '**أمثلة حقيقية من مراجعات هذا الموقع:** يُوزَّع كل من Jan وKoboldCpp وSillyTavern وtext-generation-webui بموجب AGPL-3.0 — لا مشكلة في الاستضافة الذاتية غير المعدّلة للاستخدام الشخصي أو الداخلي؛ لكن الأمر يختلف جوهرياً بمجرد تعديل إحداها وإعادة بيع وصول مستضاف إليها.',
+          '**أمثلة حقيقية من مراجعات هذا الموقع:** يُوزَّع كل من KoboldCpp وSillyTavern وtext-generation-webui بموجب AGPL-3.0 — لا مشكلة في الاستضافة الذاتية غير المعدّلة للاستخدام الشخصي أو الداخلي؛ لكن الأمر يختلف جوهرياً بمجرد تعديل إحداها وإعادة بيع وصول مستضاف إليها.',
           '**هذا شرح عام لآلية عمل الترخيص، وليس استشارة قانونية** — ما إذا كان نشر معيّن يُعدّ "تقديماً عبر الشبكة" وفق النص الدقيق لـAGPL-3.0 هو سؤال يستحق استشارة محامٍ يراجع بنيتك المعمارية المحددة.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL وLGPL وAGPL وMIT وApache-2.0: ما الذي يتطلبه كل ترخيص',
+        content:
+          '**تختلف هذه التراخيص في سؤالين: ماذا عليك أن تفعل عند توزيع البرنامج، وماذا عليك أن تفعل عندما تشغّله فقط كخدمة مستضافة.** يتطلب MIT وApache-2.0 القليل في الحالتين؛ ويضيف GPL وLGPL التزامًا بالمشاركة عند التوزيع؛ بينما يضيف AGPL-3.0 وحده هذا الالتزام عند الاستخدام عبر الشبكة. الجدول توجيه مبسّط وليس استشارة قانونية — والمرجع هو نص الترخيص.',
+        columns: ['الترخيص', 'النوع', 'عند التوزيع', 'عند الاستضافة فقط'],
+        rows: [
+          {
+            'الترخيص': 'MIT',
+            'النوع': 'متساهل',
+            'عند التوزيع': 'الإبقاء على إشعار الترخيص',
+            'عند الاستضافة فقط': 'الإبقاء على إشعار الترخيص',
+          },
+          {
+            'الترخيص': 'Apache-2.0',
+            'النوع': 'متساهل + براءات',
+            'عند التوزيع': 'إبقاء الإشعار وبيان التعديلات',
+            'عند الاستضافة فقط': 'الإبقاء على إشعار الترخيص',
+          },
+          {
+            'الترخيص': 'LGPL',
+            'النوع': 'Copyleft ضعيف',
+            'عند التوزيع': 'مشاركة تعديلات المكتبة',
+            'عند الاستضافة فقط': 'عادةً لا التزام بالمشاركة',
+          },
+          {
+            'الترخيص': 'GPL (v2/v3)',
+            'النوع': 'Copyleft قوي',
+            'عند التوزيع': 'المشاركة بالترخيص نفسه',
+            'عند الاستضافة فقط': 'عادةً لا التزام بالمشاركة',
+          },
+          {
+            'الترخيص': 'AGPL-3.0',
+            'النوع': 'Copyleft للشبكة',
+            'عند التوزيع': 'المشاركة بالترخيص نفسه',
+            'عند الاستضافة فقط': 'إتاحة المصدر المعدّل للمستخدمين',
+          },
         ],
       },
       sourceAvailable: {
@@ -2610,6 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**بند Commons Clause** قيد إضافي يُضاف فوق ترخيص أساسي متساهل أو copyleft، يحظر تحديداً بيع البرمجية أو تقديمها كخدمة مستضافة مدفوعة، مع السماح مع ذلك بالاستخدام والتعديل الحرَّين.',
           '**سبب انتقال بعض المشاريع لهذه التراخيص:** مشروع يبدأ بترخيص مفتوح بالكامل ثم يعتمد لاحقاً ترخيص source-available يستجيب عادة لمزوّد سحابي كبير يقدّم المشروع كخدمة مستضافة دون المساهمة في تطويره — الانتقال إلى ترخيص source-available يتيح للقائم على الصيانة الحفاظ على معظم الانفتاح مع منع هذا الاستخدام المنافس المحدد.',
           '**الأثر العملي على من يعتمدها:** عادة يمكنك قراءة برمجية source-available واستضافتها ذاتياً وتعديلها للاستخدام الداخلي دون مشكلة؛ يُفعَّل القيد عندما تحاول إعادة بيعها كمنتج مستضاف ينافس عرض مالك الترخيص نفسه — اقرأ بند الاستخدام التجاري المحدد، لأن الصياغة تختلف كثيراً بين المشاريع.',
+          '**قد تحدث تغييرات الترخيص في الاتجاهين:** بعد الانتقال إلى شروط source-available، أضافت بعض المشاريع لاحقًا AGPL-3.0 كخيار إضافي — Elastic لـ Elasticsearch وKibana، وRedis لبرمجياتها الأساسية. لذلك فإن فحص سجل التراخيص ليس إجراءً لمرة واحدة، فقد تتشدد الشروط أو تتخفف بين الإصدارات.',
         ],
       },
       proprietaryFreemium: {
@@ -2738,6 +3146,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[نص ترخيص MIT (Open Source Initiative)](https://opensource.org/license/mit) — النص الكامل للترخيص.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — شروط SSPL وتبريراتها الخاصة.',
           '[الأسئلة الشائعة حول Business Source License](https://mariadb.com/bsl-faq-mariadb/) — شرح لكيفية عمل تحويل BSL/BUSL من جهة معتمِدة معروفة للترخيص.',
+          '[Elastic — عودة Elasticsearch إلى المصدر المفتوح](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — إعلان Elastic عن إضافة AGPL-3.0 كخيار ترخيص إضافي.',
+          '[Redis — إعلان ترخيص AGPLv3](https://redis.io/blog/agplv3/) — إعلان Redis عن إضافة AGPL-3.0 كخيار ترخيص إضافي.',
         ],
       },
       faq: {
@@ -2776,6 +3186,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل هذا المقال استشارة قانونية؟',
             a: 'لا. يشرح هذا المقال بلغة بسيطة، لأغراض توجيهية، كيف تعمل آليات الترخيص الشائعة عموماً. تتفاوت شروط الترخيص حسب المشروع والإصدار، وقد يعتمد التفسير على الولاية القضائية، وتتصاعد عواقب الخطأ بحسب مدى تجارية نشرك — استشر محامياً مؤهلاً للحصول على إرشاد بشأن أداة أو نشر أو قرار عمل محدد.',
           },
+          {
+            q: 'ما الفرق بين GPL وLGPL وAGPL؟',
+            a: 'يشترط GPL أن تنشر، بالترخيص نفسه، الشيفرة المصدرية للنسخ المعدّلة التي توزعها. ويحصر LGPL هذا الالتزام في المكتبة نفسها، بحيث يمكن لتطبيق مملوك الارتباط بها. أما AGPL-3.0 فيذهب أبعد: حتى لو قدّمت نسخة معدّلة عبر الشبكة فقط، عليك إتاحة شيفرتها المصدرية للمستخدمين. ويقارن الجدول أعلاه بين الثلاثة جنبًا إلى جنب.',
+          },
+          {
+            q: 'هل يمكنني استخدام برمجيات GPL في منتج SaaS؟',
+            a: 'عادةً نعم، إذا كنت تشغّل البرنامج دون تعديل خلف خدمة مستضافة: فالمستخدمون لا يتلقون نسخة، ولذلك لا ينطبق التزام التوزيع في GPL. يختلف الأمر إذا عدّلت البرنامج ووزّعته — بما في ذلك كمنتج قابل للتنزيل أو صورة حاوية تُسلَّم لعميل — أو إذا كان مرخصًا بموجب AGPL-3.0. اطلب من مختص قانوني مراجعة حالتك المحددة.',
+          },
         ],
       },
       relatedReading: {
@@ -2798,7 +3216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'ar',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2818,7 +3236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-07',
     designSkin: 'hub',
     theme: 'Overview & Reference',
     title: 'AI 및 오픈소스 소프트웨어 라이선스 완벽 해설: MIT vs Apache vs GPL vs AGPL vs 독점 라이선스',
@@ -2840,6 +3258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AGPL 라이선스란',
       'source-available 라이선스 설명',
       'AI 모델 라이선스 open weights',
+      'GPL AGPL 차이',
     ],
     leadAnswerBlock:
       '**오픈소스 및 AI 도구 라이선스는 실무적으로 다섯 가지 계열로 나뉩니다 — permissive 허용형(MIT, Apache-2.0, BSD), copyleft형(GPL, LGPL), 네트워크 copyleft형(AGPL-3.0), source-available형(BSL, SSPL), 독점/폐쇄형 무료 라이선스입니다. 여기에 더해 자체적인 사용 제한을 가진 AI 모델 전용 라이선스(RAIL, 오픈 웨이트 커뮤니티 라이선스)가 별도 그룹으로 존재합니다.** 어떤 라이선스가 중요한지는 당신이 취미 사용자인지, 상업 제품을 출시하는 스타트업인지, 사내에 도구를 통합하는 기업인지에 따라 달라집니다 — 어떤 라이선스가 "더 나은지"의 문제가 아닙니다.',
@@ -2856,7 +3275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AI 모델 라이선스(RAIL, 오픈 웨이트 커뮤니티 라이선스)는 표준 코드 라이선스를 넘어서는 허용 사용·용도 제한을 추가하는 경우가 많음',
           '도구를 기반으로 구축하기 전, 랜딩 페이지의 주장이 아니라 저장소의 실제 LICENSE 파일을 반드시 확인할 것',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2865,6 +3284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Permissive 라이선스: MIT, Apache-2.0, BSD', anchor: '#permissive-licenses' },
       { label: 'Copyleft란? GPL·LGPL 계열', anchor: '#copyleft-gpl' },
       { label: 'AGPL-3.0이 SaaS 허점을 막는 방식', anchor: '#agpl-saas-loophole' },
+      { label: 'GPL·LGPL·AGPL·MIT·Apache-2.0 비교', anchor: '#license-comparison' },
       { label: 'Source-Available·"페어코드" 라이선스', anchor: '#source-available-fair-code' },
       { label: '독점 및 Freemium "무료" 라이선스', anchor: '#proprietary-freemium' },
       { label: 'AI 모델 라이선스: RAIL과 Open Weights', anchor: '#ai-model-licenses' },
@@ -2944,8 +3364,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**막힌 허점:** 순수 GPL 하에서는 수정 버전을 호스팅된 웹 서비스로 운영하는 것이 라이선스를 발동시키는 법적 의미의 "배포"에 해당하지 않았습니다 — 기업은 GPL 코드를 가져와 수정하고 SaaS 제품으로만 제공하면서 그 수정 사항을 공개할 필요가 전혀 없었습니다. 이는 비공식적으로 "ASP 허점"(application service provider) 또는 "SaaS 허점"으로 알려지게 되었습니다.',
           '**AGPL-3.0은 바로 이 허점을 막기 위해 작성되었습니다.** 네트워크 상호작용 조항을 추가하여, 수정된 소프트웨어의 기능을 네트워크를 통해 사용자에게 제공하는 것이 물리적 사본을 배포하는 것과 동일한 소스 공개 의무를 발동시키도록 했습니다.',
           '**호스팅 및 재판매에서 중요한 이유:** AGPL 라이선스 도구를 가져와 수정한 뒤 클라이언트에게 호스팅 서비스로 제공하는 대행사나 호스팅 제공업체는 그 사용자에게 수정된 소스코드를 제공해야 합니다 — 수정 없이 그대로 운영하는 경우 이 의무는 발생하지 않습니다.',
-          '**이 사이트 리뷰의 실제 사례:** Jan, KoboldCpp, SillyTavern, text-generation-webui는 AGPL-3.0으로 제공됩니다 — 개인 또는 사내 용도로 수정 없이 자체 호스팅하는 데는 문제가 없지만, 이 중 하나를 수정해 호스팅 접근을 재판매하는 순간 법적 상황이 크게 달라집니다.',
+          '**이 사이트 리뷰의 실제 사례:** KoboldCpp, SillyTavern, text-generation-webui는 AGPL-3.0으로 제공됩니다 — 개인 또는 사내 용도로 수정 없이 자체 호스팅하는 데는 문제가 없지만, 이 중 하나를 수정해 호스팅 접근을 재판매하는 순간 법적 상황이 크게 달라집니다.',
           '**이는 라이선스 메커니즘 작동 방식에 대한 일반적인 설명이며 법률 자문이 아닙니다.** 특정 배포가 AGPL-3.0의 정확한 문구상 "네트워크를 통해 제공"에 해당하는지는 귀하의 구체적인 아키텍처를 검토하는 변호사에게 확인해야 할 사항입니다.',
+        ],
+      },
+      licenseComparison: {
+        id: 'license-comparison',
+        title: 'GPL·LGPL·AGPL·MIT·Apache-2.0 비교: 각 라이선스의 요구 사항',
+        content:
+          '**라이선스는 두 가지 질문에서 갈립니다. 소프트웨어를 배포할 때 무엇을 해야 하는지, 그리고 호스팅 서비스로만 운영할 때 무엇을 해야 하는지입니다.** MIT와 Apache-2.0은 두 경우 모두 요구 사항이 적고, GPL과 LGPL은 배포 시 공개 의무를 더하며, AGPL-3.0만이 네트워크 사용에도 같은 의무를 더합니다. 이 표는 단순화한 안내이며 법률 자문이 아닙니다. 기준은 라이선스 원문입니다.',
+        columns: ['라이선스', '유형', '배포하는 경우', '호스팅만 하는 경우'],
+        rows: [
+          {
+            '라이선스': 'MIT',
+            '유형': '허용형',
+            '배포하는 경우': '라이선스 고지 유지',
+            '호스팅만 하는 경우': '라이선스 고지 유지',
+          },
+          {
+            '라이선스': 'Apache-2.0',
+            '유형': '허용형 + 특허',
+            '배포하는 경우': '고지 유지, 변경 사항 표시',
+            '호스팅만 하는 경우': '라이선스 고지 유지',
+          },
+          {
+            '라이선스': 'LGPL',
+            '유형': '약한 카피레프트',
+            '배포하는 경우': '라이브러리 변경 사항 공개',
+            '호스팅만 하는 경우': '일반적으로 공개 의무 없음',
+          },
+          {
+            '라이선스': 'GPL (v2/v3)',
+            '유형': '강한 카피레프트',
+            '배포하는 경우': '같은 라이선스로 공개',
+            '호스팅만 하는 경우': '일반적으로 공개 의무 없음',
+          },
+          {
+            '라이선스': 'AGPL-3.0',
+            '유형': '네트워크 카피레프트',
+            '배포하는 경우': '같은 라이선스로 공개',
+            '호스팅만 하는 경우': '수정한 소스를 사용자에게 제공',
+          },
         ],
       },
       sourceAvailable: {
@@ -2959,6 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Commons Clause**는 그 외에는 permissive이거나 copyleft인 기본 라이선스 위에 추가되는 제한 조항으로, 자유로운 사용과 수정은 허용하면서도 소프트웨어 판매나 유료 호스팅 서비스로의 제공은 특별히 금지합니다.',
           '**프로젝트가 이러한 라이선스로 옮겨가는 이유:** 완전히 개방된 라이선스로 시작했다가 이후 source-available 라이선스를 채택하는 프로젝트는 대개 대형 클라우드 제공업체가 개발에 기여하지 않으면서 해당 프로젝트를 호스팅 서비스로 제공하는 상황에 대응하는 것입니다 — source-available 라이선스로 전환하면 유지관리자는 대부분의 개방성을 유지하면서 그 특정 경쟁적 이용만 차단할 수 있습니다.',
           '**도입자 입장의 실질적 효과:** 대개 내부 용도로는 source-available 소프트웨어를 문제없이 읽고, 자체 호스팅하고, 수정할 수 있습니다. 제한이 발동하는 것은 라이선스 보유자 자체의 제공물과 경쟁하는 호스팅 제품으로 재판매하려 할 때입니다 — 프로젝트마다 문구가 크게 다르므로 구체적인 상업적 이용 조항을 반드시 읽으십시오.',
+          '**라이선스 변경은 양방향으로 일어날 수 있습니다.** source-available 조건으로 옮긴 뒤 AGPL-3.0을 추가 선택지로 더한 프로젝트도 있습니다. Elastic은 Elasticsearch와 Kibana에, Redis는 핵심 소프트웨어에 추가했습니다. 따라서 라이선스 이력 확인은 한 번으로 끝나지 않습니다. 조건은 릴리스 사이에 엄격해지거나 느슨해질 수 있습니다.',
         ],
       },
       proprietaryFreemium: {
@@ -3087,6 +3547,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MIT 라이선스 전문(Open Source Initiative)](https://opensource.org/license/mit) — 라이선스 전문.',
           '[MongoDB — Server Side Public License](https://www.mongodb.com/licensing/server-side-public-license) — SSPL 자체 조건과 근거.',
           '[Business Source License FAQ](https://mariadb.com/bsl-faq-mariadb/) — 이 라이선스를 널리 채택한 사례를 통해 BSL/BUSL 전환 방식을 설명.',
+          '[Elastic — Elasticsearch, 다시 오픈소스로](https://www.elastic.co/blog/elasticsearch-is-open-source-again) — AGPL-3.0을 추가 라이선스 옵션으로 도입한다는 Elastic의 발표.',
+          '[Redis — AGPLv3 라이선스 발표](https://redis.io/blog/agplv3/) — AGPL-3.0을 추가 라이선스 옵션으로 도입한다는 Redis의 발표.',
         ],
       },
       faq: {
@@ -3125,6 +3587,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '이 글은 법률 자문입니까?',
             a: '아닙니다. 이 글은 일반적인 라이선스 메커니즘이 대체로 어떻게 작동하는지를 방향 제시 목적으로 평이한 언어로 설명합니다. 라이선스 조건은 프로젝트와 버전에 따라 다르고, 해석은 관할권에 따라 달라질 수 있으며, 잘못 판단했을 때의 결과는 배포가 얼마나 상업적인지에 따라 커집니다 — 특정 도구, 배포, 사업적 결정에 대해서는 자격을 갖춘 변호사와 상담하십시오.',
           },
+          {
+            q: 'GPL, LGPL, AGPL의 차이는 무엇입니까?',
+            a: 'GPL은 배포하는 수정본의 소스 코드를 같은 라이선스로 공개하도록 요구합니다. LGPL은 이 의무를 라이브러리 자체로 한정하므로 독점 애플리케이션이 이를 링크할 수 있습니다. AGPL-3.0은 한 걸음 더 나아가, 수정본을 네트워크로만 제공하더라도 사용자에게 소스 코드를 제공해야 합니다. 위 표에서 세 라이선스를 나란히 비교합니다.',
+          },
+          {
+            q: 'GPL 소프트웨어를 SaaS 제품에 사용할 수 있습니까?',
+            a: '수정하지 않은 소프트웨어를 호스팅 서비스 뒤에서 운영하는 경우에는 일반적으로 가능합니다. 사용자가 사본을 받지 않으므로 GPL의 배포 의무가 발생하지 않습니다. 소프트웨어를 수정해 배포하는 경우(고객에게 전달하는 다운로드 제품이나 컨테이너 이미지 포함)나 AGPL-3.0인 경우에는 달라집니다. 구체적인 사례는 법률 전문가에게 검토받으시기 바랍니다.',
+          },
         ],
       },
       relatedReading: {
@@ -3147,7 +3617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/ai-tool-licenses-explained',
       inLanguage: 'ko',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-07',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
