@@ -9,6 +9,13 @@
 // Version note: the changelog renders "v0.32.2" directly followed by "18 October 2026"; plain-text extraction reads "v0.32.218". It is v0.32.2 + day 18.
 // Prices are USD only on the maker's site (no per-storefront prices exist), so all locales keep USD.
 // Generated from per-locale data following docs/geo-translation.md (geo-translation: APPLIED).
+//
+// Updated 2026-12-07 (owner request: add the Steam edition). Steam edition is live since 2026-11-15 ($9.99 US store, Early Access). Re-read asiden.ai (home,
+// /pricing/ 2026-11-30, /system-requirements/ 2026-11-18, /privacy/ 2026-12-03, /terms/ v2.12), the Steam store page, the DLC page and the Steam EULA v2.9.
+// Version 0.34.12 (3 December 2026; the changelog prints version and day run together). Spark counts corrected to 4,000 (Plus) and 9,600 (Premium) per paid
+// month per the pricing page; plan prices ($15 / $30) unchanged. The Steam link carries ?l=<lang> in the 8 non-EN locales (Steam UI is localized, product text
+// is English only); asiden.ai has no localized pages (checked /de/ ... /ko/, all 404). Itch.io, the safety page and the installer headers were not re-checked.
+// Non-EN edits applied per docs/geo-translation.md rules (de/es/fr/pt decimal comma, USD kept because the maker prices in USD; Steam shows $9.99 on the US store).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -18,13 +25,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-en.webp",
     "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
     "seoTitle": "Asiden Review: Windows 11 AI Companion, Local or Cloud",
-    "intro": "Asiden is an early-access AI desktop companion for Windows 11 from Asiden Labs Ltd, which its site describes as a solo developer. According to the maker, chat, memory, voice and screen vision run locally on an NVIDIA GPU, with optional paid cloud AI. This review reflects asiden.ai, its pricing, privacy and safety pages and its changelog, as checked on 24 October 2026.",
+    "intro": "Asiden is an early-access AI desktop companion for Windows 11 from Asiden Labs Ltd, which its site describes as a solo developer. According to the maker, chat, memory, voice and screen vision run locally on an NVIDIA GPU, with optional paid cloud AI. This review reflects asiden.ai, its pricing, privacy and safety pages and its changelog, as checked on 7 December 2026.",
     "metaDescription": "Asiden review: Windows 11 AI desktop companion with 3D and Live2D characters, local chat and memory, and optional cloud AI. What is unverified.",
     "twitterDescription": "Asiden review: a closed-source Windows 11 AI companion for NVIDIA GPUs. What runs locally, what the optional cloud plans send off the PC, what it costs and what is unverified.",
     "audience": "Windows 11 users with an NVIDIA GPU who want to know what Asiden costs, what stays on the PC, what the cloud plans add and which claims the sources support.",
@@ -54,11 +61,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Does Asiden keep my conversations on my PC?",
         "answer": "According to the maker, yes in local mode: conversations, memories and on-screen context stay on the PC, and a cloud route is used only if you switch one on. Nothing was tested here.",
         "bullets": [
-          "Windows 11 64-bit only, with a signed installer from [asiden.ai](https://asiden.ai); no Mac, Linux, phone or Windows 10 version.",
+          "Windows 11 64-bit only, as a signed installer from [asiden.ai](https://asiden.ai) or as the Steam edition (Early Access since 15 November 2026); no Mac, Linux, phone or Windows 10 version.",
           "Local mode needs an NVIDIA GPU, 16 GB of RAM and a 4-19 GB model download on first run.",
           "The app is a one-off purchase; Plus and Premium cloud plans are optional monthly subscriptions."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -136,14 +143,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Maker: Asiden Labs Ltd, a company registered in England and Wales, described on its own site as a solo developer; the product is early-access software.",
-          "Pace: the changelog runs from version 0.24.0 on 7 September 2026 to version 0.32.2 on 18 October 2026.",
+          "Pace: the changelog runs from version 0.24.0 on 7 September 2026 to version 0.34.12 on 3 December 2026.",
           "Characters: four signature companions (Mei, Lily, Jae and Sasha), ten further personality presets and a custom personality wizard; Lily and Sasha also have Live2D looks.",
-          "Steam: a store page exists but lists the release as coming soon; the website and Itch.io editions can be bought now."
+          "Steam: per its store page, the Steam edition has been in Early Access since 15 November 2026 at $9.99 in the US store; it covers the local app, and cloud features use prepaid Sparks bought through Steam Wallet. The website and Itch.io editions are separate purchases."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on asiden.ai and its linked legal pages, the download server's response headers and the Steam store page, checked on 24 October 2026. It involved no hands-on use, network inspection or benchmarking."
+            "text": "This review is based on asiden.ai and its linked legal pages and on the Steam store page (including the Steam end-user licence agreement), checked on 7 December 2026. It involved no hands-on use, network inspection or benchmarking, and the Steam build was not installed."
           }
         ]
       },
@@ -179,11 +186,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Platform": "Windows 11 (64-bit)",
-            "Where to get it": "[Signed installer](https://asiden.ai/#download), 4.09 GB; paid licence key needed"
+            "Where to get it": "[Signed installer](https://asiden.ai/#download), 4.18 GB; paid licence key needed"
           },
           {
             "Platform": "Steam",
-            "Where to get it": "[Store page](https://store.steampowered.com/app/5130370/Asiden/) (release listed as coming soon)"
+            "Where to get it": "[Store page](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/) (Early Access since 15 November 2026; $9.99 in the US store)"
           },
           {
             "Platform": "Itch.io",
@@ -207,18 +214,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Platform": "Privacy policy",
-            "Where to get it": "[Privacy Notice](https://asiden.ai/privacy/) (updated 8 October 2026)"
+            "Where to get it": "[Privacy Notice](https://asiden.ai/privacy/) (updated 3 December 2026)"
           }
         ],
-        "note": "Version reviewed: 0.32.2, released on 18 October 2026, the newest changelog entry (a code-signing fix). The installer on the download server carries the same date, so this is the app's most recent update and no stale warning applies. Setup needs an internet connection; the published GPU requirement is NVIDIA, and the site says the app checks your hardware on first run."
+        "note": "Version reviewed: 0.34.12, released on 3 December 2026, the newest changelog entry, so no stale warning applies. Setup needs an internet connection; the published GPU requirement is NVIDIA, and the site says the app checks your hardware on first run. Steam edition: per its page, the base app includes the smaller Gemma 4 E2B model, and an optional free Enhanced Model Pack (Gemma 4 E4B) adds about 6.1 GB of model files downloaded through Steam."
       },
       "pricing": {
         "id": "pricing",
         "title": "Pricing",
         "content": [
           "**The app costs $10 once during early access: a purchase, not a subscription or trial, with unlimited local conversations afterwards.** The site calls this the early-access price and says it may change, while what you have already bought stays bought.",
-          "Plus ($15 per month, 1,250 Sparks per paid renewal) and Premium ($30 per month, 3,000 Sparks) are optional and add managed cloud chat, voice, vision and video. Sparks pay for those cloud features; local use does not spend them. Paid cloud plans are capped at 100 subscribers during early access, and the site lists prices in US dollars only.",
-          "The Steam edition is described as using prepaid Sparks bought through Steam instead of the website plans, and an Itch.io purchase already covers the local app."
+          "Plus ($15 per month, 4,000 Sparks per paid month) and Premium ($30 per month, 9,600 Sparks) are optional and add managed cloud chat, voice, vision and video. Sparks pay for those cloud features; local use does not spend them. Paid cloud plans are capped at 100 subscribers during early access, and the site lists prices in US dollars only.",
+          "The Steam edition costs $9.99 in the US store and covers the local app. Its cloud features use prepaid Sparks bought through Steam Wallet, with no subscription, automatic renewal or automatic top-up, according to the Steam page; the Steam page lists a separate Early Access allowance of 30,000 characters per month for ElevenLabs cloud voices. The maker’s website terms (version 2.12) say website cloud plans cannot be connected to the Steam edition, while the Steam-hosted end-user licence agreement (version 2.9) says an existing eligible plan can be, so check before buying. An Itch.io purchase already covers the local app."
         ]
       },
       "features": {
@@ -240,8 +247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy Policy and Data Flow",
         "content": [
-          "**The privacy notice (last updated 8 October 2026) says Asiden is local by default: local chat, memory and screen context stay on your PC, and information leaves it only when you choose a networked feature such as activation, purchase, cloud chat, cloud voice or cloud vision.**",
-          "Managed cloud requests go through the maker's proxy, hosted on Microsoft Azure in the UK, to Venice AI or OpenRouter and a downstream model provider; cloud speech goes to ElevenLabs. The notice says the proxy is designed not to save prompt or reply content and that conversation content is not used to train the maker's own models, but also that this is not end-to-end encryption and that providers apply their own retention. A cloud request can include relevant saved memories and, if you enabled it, a selected screenshot. Local screen vision is off until you enable it, and cloud vision is off by default."
+          "**The privacy notice (last updated 3 December 2026) says Asiden is local by default: local chat, memory and screen context stay on your PC, and information leaves it only when you choose a networked feature such as activation, purchase, cloud chat, cloud voice or cloud vision.**",
+          "Managed cloud requests go through the maker's proxy, hosted on Microsoft Azure in the UK, to Venice AI or OpenRouter and a downstream model provider; cloud speech goes to ElevenLabs. The notice says the proxy is designed not to save prompt or reply content and that conversation content is not used to train the maker's own models, but also that this is not end-to-end encryption and that providers apply their own retention. A cloud request can include relevant saved memories and, if you enabled it, a selected screenshot. Local screen vision is off until you enable it, and cloud vision is off by default. The Steam edition differs in one respect: according to the privacy notice (updated 3 December 2026), it connects its Spark wallet at launch, including when local chat is selected, using your Steam ID, proof that you own the app, a short-lived authentication ticket and an installation identifier, which the maker’s service verifies with Steam. For Spark purchases, Steam receives your connection’s IP address for purchase checks. The Steam page says no separate Asiden account is needed for local use."
         ],
         "callouts": [
           {
@@ -267,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Privacy in practice.** The statements come from the maker's notice and site; no network traffic was inspected and no independent audit was found.",
           "**AMD and Intel graphics.** The published requirement is an NVIDIA GPU; the site says only that the app measures your hardware on first run.",
           "**Itch.io listing.** It is linked from the site, but the page sat behind a bot check and was not read.",
-          "**Steam edition.** The store page lists the release as coming soon, so the Steam version and its credit system cannot be checked yet.",
+          "**Steam edition.** The store page and the Steam licence agreement were read, but the Steam build was not installed; the prices of Spark packs, the Steam build number and Steam news posts were not found on the pages read, and the Steam page lists English only while the website mentions 12 app languages.",
           "**Source and signing.** The app is closed source with no public repository; the installer is described as signed with a published checksum, but neither was verified here.",
           "**Safety features.** The safety page describes on-device crisis checks and a fixed response; how well they work was not tested, and the app is not a therapist or an emergency service."
         ]
@@ -314,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is Asiden on Steam?",
-            "a": "A Steam page exists but lists the release as coming soon. It describes a buy-once edition with optional prepaid cloud credits."
+            "a": "Yes. The Steam edition has been in Early Access since 15 November 2026 at $9.99 in the US store. According to its store page, it covers the local app, uses prepaid Sparks bought through Steam Wallet for optional cloud features, and needs no separate Asiden account for local use. The Steam page lists Asiden Labs LTD as the developer and Windows 11 as the only platform."
           },
           {
             "q": "Is Asiden suitable for children?",
@@ -331,13 +338,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Asiden website](https://asiden.ai) — product description, download block, requirements and changelog, checked 24 October 2026.",
-          "[Asiden pricing](https://asiden.ai/pricing/) — app price, Plus and Premium plans, Sparks and early-access limits; updated 17 October 2026.",
-          "[Asiden system requirements](https://asiden.ai/system-requirements/) — minimum and recommended PC and the first-run download; updated 10 September 2026.",
-          "[Asiden Privacy Notice](https://asiden.ai/privacy/) — local and cloud data flow, providers and retention; last updated 8 October 2026.",
+          "[Asiden website](https://asiden.ai) — product description, download block, requirements and changelog, checked 7 December 2026.",
+          "[Asiden pricing](https://asiden.ai/pricing/) — app price, Plus and Premium plans, Sparks and early-access limits; updated 30 November 2026.",
+          "[Asiden system requirements](https://asiden.ai/system-requirements/) — minimum and recommended PC and the first-run download; updated 18 November 2026.",
+          "[Asiden Privacy Notice](https://asiden.ai/privacy/) — local and cloud data flow, providers and retention; last updated 3 December 2026.",
           "[Asiden Safety and Crisis Protocol](https://asiden.ai/safety/) — adult-only use and crisis handling; version 1.0, 1 August 2026.",
-          "[Asiden Terms of Use](https://asiden.ai/terms/) — licence terms, version 2.11, 17 October 2026.",
-          "[Asiden on Steam](https://store.steampowered.com/app/5130370/Asiden/) — store page showing the release as coming soon, checked 24 October 2026."
+          "[Asiden Terms of Use](https://asiden.ai/terms/) — licence terms, version 2.12, 8 November 2026.",
+          "[Asiden on Steam](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/) — store page for the Early Access edition, checked 7 December 2026.",
+          "[Asiden Steam end-user licence agreement](https://store.steampowered.com/eula/5130370_eula_0) — licence terms for the Steam edition, version 2.9, 5 September 2026."
         ]
       },
       "relatedReading": {
@@ -359,7 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/power-local-llm/asiden-review",
       "inLanguage": "en",
       "datePublished": "2026-10-24",
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-07",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -424,13 +432,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-de.webp",
     "title": "Asiden-Rezension: KI-Desktop-Begleiter für Windows 11 mit lokaler und optionaler Cloud-KI",
     "seoTitle": "Asiden-Rezension: KI-Begleiter für Windows 11, lokal",
-    "intro": "Asiden ist ein KI-Desktop-Begleiter für Windows 11 im Early Access von Asiden Labs Ltd, das sich auf seiner Website als Einzelentwickler beschreibt. Laut Hersteller laufen Chat, Gedächtnis, Stimme und Bildschirmverständnis lokal auf einer NVIDIA-GPU, optional mit kostenpflichtiger Cloud-KI. Diese Rezension gibt asiden.ai, die Seiten zu Preisen, Datenschutz und Sicherheit sowie das Änderungsprotokoll wieder, wie am 24. Oktober 2026 geprüft.",
+    "intro": "Asiden ist ein KI-Desktop-Begleiter für Windows 11 im Early Access von Asiden Labs Ltd, das sich auf seiner Website als Einzelentwickler beschreibt. Laut Hersteller laufen Chat, Gedächtnis, Stimme und Bildschirmverständnis lokal auf einer NVIDIA-GPU, optional mit kostenpflichtiger Cloud-KI. Diese Rezension gibt asiden.ai, die Seiten zu Preisen, Datenschutz und Sicherheit sowie das Änderungsprotokoll wieder, wie am 7. Dezember 2026 geprüft.",
     "metaDescription": "Asiden-Rezension: KI-Desktop-Begleiter für Windows 11 mit 3D- und Live2D-Figuren, lokalem Chat und Gedächtnis, optional Cloud-KI. Was ungeprüft bleibt.",
     "twitterDescription": "Asiden-Rezension: ein nicht quelloffener KI-Begleiter für Windows 11 mit NVIDIA-GPU. Was lokal läuft, was die optionalen Cloud-Tarife vom PC senden, was er kostet und was ungeprüft ist.",
     "audience": "Windows-11-Nutzer mit NVIDIA-GPU, die wissen möchten, was Asiden kostet, was auf dem PC bleibt, was die Cloud-Tarife hinzufügen und welche Angaben die Quellen stützen.",
@@ -460,11 +468,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Bleiben meine Gespräche bei Asiden auf meinem PC?",
         "answer": "Laut Hersteller ja, im lokalen Modus: Gespräche, Erinnerungen und Bildschirmkontext bleiben auf dem PC, und eine Cloud-Route wird nur genutzt, wenn Sie sie einschalten. Hier wurde nichts getestet.",
         "bullets": [
-          "Nur Windows 11 (64 Bit), mit signiertem Installer von [asiden.ai](https://asiden.ai); keine Version für Mac, Linux, Smartphone oder Windows 10.",
+          "Nur Windows 11 (64 Bit), als signierter Installer von [asiden.ai](https://asiden.ai) oder als Steam-Edition (Early Access seit dem 15. November 2026); keine Version für Mac, Linux, Smartphone oder Windows 10.",
           "Der lokale Modus braucht eine NVIDIA-GPU, 16 GB RAM und beim ersten Start einen Modell-Download von 4-19 GB.",
           "Die App ist ein Einmalkauf; die Cloud-Tarife Plus und Premium sind optionale Monatsabos."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -542,14 +550,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hersteller: Asiden Labs Ltd, eine in England und Wales eingetragene Gesellschaft, auf der eigenen Website als Einzelentwickler beschrieben; das Produkt ist Early-Access-Software.",
-          "Tempo: Das Änderungsprotokoll reicht von Version 0.24.0 am 7. September 2026 bis Version 0.32.2 am 18. Oktober 2026.",
+          "Tempo: Das Änderungsprotokoll reicht von Version 0.24.0 am 7. September 2026 bis Version 0.34.12 am 3. Dezember 2026.",
           "Figuren: vier Haupt-Begleiter (Mei, Lily, Jae und Sasha), zehn weitere Persönlichkeitsvorlagen und ein Assistent für eigene Persönlichkeiten; Lily und Sasha gibt es auch als Live2D-Varianten.",
-          "Steam: Eine Store-Seite existiert, nennt die Veröffentlichung aber als „demnächst“; die Editionen von der Website und von Itch.io lassen sich schon kaufen."
+          "Steam: Laut Store-Seite ist die Steam-Edition seit dem 15. November 2026 im Early Access, für 9,99 $ im US-Store; sie deckt die lokale App ab, und Cloud-Funktionen nutzen vorausbezahlte Sparks, die über das Steam-Guthaben gekauft werden. Die Editionen von der Website und von Itch.io sind separate Käufe."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension beruht auf asiden.ai und den verlinkten Rechtstexten, den Antwort-Headern des Download-Servers und der Steam-Store-Seite, geprüft am 24. Oktober 2026. Es gab keine praktische Nutzung, keine Netzwerkprüfung und keine Benchmarks."
+            "text": "Diese Rezension beruht auf asiden.ai und den verlinkten Rechtstexten sowie auf der Steam-Store-Seite (einschließlich der Steam-Endnutzerlizenzvereinbarung), geprüft am 7. Dezember 2026. Es gab keine praktische Nutzung, keine Netzwerkprüfung und keine Benchmarks; die Steam-Version wurde nicht installiert."
           }
         ]
       },
@@ -585,11 +593,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plattform": "Windows 11 (64 Bit)",
-            "Bezugsquelle": "[Signierter Installer](https://asiden.ai/#download), 4,09 GB; kostenpflichtiger Lizenzschlüssel nötig"
+            "Bezugsquelle": "[Signierter Installer](https://asiden.ai/#download), 4,18 GB; kostenpflichtiger Lizenzschlüssel nötig"
           },
           {
             "Plattform": "Steam",
-            "Bezugsquelle": "[Store-Seite](https://store.steampowered.com/app/5130370/Asiden/) (Veröffentlichung „demnächst“)"
+            "Bezugsquelle": "[Store-Seite](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=german) (Early Access seit dem 15. November 2026; 9,99 $ im US-Store)"
           },
           {
             "Plattform": "Itch.io",
@@ -613,18 +621,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plattform": "Datenschutzerklärung",
-            "Bezugsquelle": "[Datenschutzhinweis](https://asiden.ai/privacy/) (Stand 8. Oktober 2026)"
+            "Bezugsquelle": "[Datenschutzhinweis](https://asiden.ai/privacy/) (Stand 3. Dezember 2026)"
           }
         ],
-        "note": "Geprüfte Version: 0.32.2, veröffentlicht am 18. Oktober 2026, der neueste Eintrag im Änderungsprotokoll (eine Korrektur der Codesignatur). Der Installer auf dem Download-Server trägt dasselbe Datum; das ist also das jüngste Update der App, und es gilt keine Warnung vor fehlender Pflege. Die Einrichtung braucht eine Internetverbindung; als GPU-Anforderung ist NVIDIA veröffentlicht, und laut Website prüft die App beim ersten Start Ihre Hardware."
+        "note": "Geprüfte Version: 0.34.12, veröffentlicht am 3. Dezember 2026, der neueste Eintrag im Änderungsprotokoll; es gilt also keine Warnung wegen fehlender Pflege. Die Einrichtung braucht eine Internetverbindung; die veröffentlichte GPU-Anforderung ist NVIDIA, und laut Website prüft die App beim ersten Start Ihre Hardware. Steam-Edition: Laut Steam-Seite enthält die Basis-App das kleinere Modell Gemma 4 E2B; ein optionaler, kostenloser Enhanced Model Pack (Gemma 4 E4B) lädt rund 6,1 GB zusätzliche Modelldateien über Steam herunter."
       },
       "pricing": {
         "id": "pricing",
         "title": "Preise",
         "content": [
           "**Die App kostet im Early Access einmalig 10 $: ein Kauf, kein Abo und keine Testversion, danach mit unbegrenzten lokalen Gesprächen.** Die Website nennt das den Early-Access-Preis und weist darauf hin, dass er sich ändern kann, während bereits Gekauftes gekauft bleibt.",
-          "Plus (15 $ pro Monat, 1.250 Sparks pro bezahlter Verlängerung) und Premium (30 $ pro Monat, 3.000 Sparks) sind optional und ergänzen verwalteten Cloud-Chat, Stimme, Bildverständnis und Video. Sparks bezahlen diese Cloud-Funktionen; die lokale Nutzung verbraucht keine. Bezahlte Cloud-Tarife sind im Early Access auf 100 Abonnenten begrenzt, und die Website nennt Preise nur in US-Dollar.",
-          "Die Steam-Edition soll vorausbezahlte, über Steam gekaufte Sparks statt der Website-Tarife nutzen, und ein Kauf auf Itch.io deckt die lokale App bereits ab."
+          "Plus (15 $ pro Monat, 4.000 Sparks pro bezahltem Monat) und Premium (30 $ pro Monat, 9.600 Sparks) sind optional und ergänzen verwalteten Cloud-Chat, Stimme, Bildverständnis und Video. Sparks bezahlen diese Cloud-Funktionen; die lokale Nutzung verbraucht keine. Bezahlte Cloud-Tarife sind im Early Access auf 100 Abonnenten begrenzt, und die Website nennt Preise nur in US-Dollar.",
+          "Die Steam-Edition kostet im US-Store 9,99 $ und deckt die lokale App ab. Ihre Cloud-Funktionen nutzen vorausbezahlte Sparks, die über das Steam-Guthaben gekauft werden, laut Steam-Seite ohne Abo, automatische Verlängerung oder automatisches Aufladen; die Steam-Seite nennt für ElevenLabs-Cloudstimmen ein separates Early-Access-Kontingent von 30.000 Zeichen pro Monat. Die Nutzungsbedingungen auf der Website des Herstellers (Version 2.12) besagen, dass sich Cloud-Tarife der Website nicht mit der Steam-Edition verbinden lassen, während die auf Steam gehostete Endnutzerlizenzvereinbarung (Version 2.9) sagt, dass ein bestehender berechtigter Tarif verbunden werden kann; prüfen Sie das daher vor dem Kauf. Ein Kauf auf Itch.io deckt die lokale App bereits ab."
         ]
       },
       "features": {
@@ -646,8 +654,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutzerklärung und Datenfluss",
         "content": [
-          "**Laut Datenschutzhinweis (zuletzt aktualisiert am 8. Oktober 2026) arbeitet Asiden standardmäßig lokal: Lokaler Chat, Gedächtnis und Bildschirmkontext bleiben auf Ihrem PC, und Informationen verlassen ihn nur, wenn Sie eine Netzwerkfunktion wie Aktivierung, Kauf, Cloud-Chat, Cloud-Stimme oder Cloud-Bildverständnis wählen.**",
-          "Verwaltete Cloud-Anfragen laufen über den Proxy des Herstellers, gehostet bei Microsoft Azure im Vereinigten Königreich, zu Venice AI oder OpenRouter und einem nachgelagerten Modellanbieter; Cloud-Sprache geht an ElevenLabs. Laut Hinweis ist der Proxy so gebaut, dass er Prompt- und Antwortinhalte nicht speichert, und Gesprächsinhalte werden nicht zum Training der eigenen Modelle des Herstellers genutzt; zugleich heißt es, dass dies keine Ende-zu-Ende-Verschlüsselung ist und die Anbieter eigene Aufbewahrungsregeln anwenden. Eine Cloud-Anfrage kann relevante gespeicherte Erinnerungen und, falls aktiviert, einen ausgewählten Screenshot enthalten. Lokales Bildverständnis ist aus, bis Sie es einschalten, und Cloud-Bildverständnis ist standardmäßig aus."
+          "**Laut Datenschutzhinweis (zuletzt aktualisiert am 3. Dezember 2026) arbeitet Asiden standardmäßig lokal: Lokaler Chat, Gedächtnis und Bildschirmkontext bleiben auf Ihrem PC, und Informationen verlassen ihn nur, wenn Sie eine Netzwerkfunktion wie Aktivierung, Kauf, Cloud-Chat, Cloud-Stimme oder Cloud-Bildverständnis wählen.**",
+          "Verwaltete Cloud-Anfragen laufen über den Proxy des Herstellers, gehostet bei Microsoft Azure im Vereinigten Königreich, zu Venice AI oder OpenRouter und einem nachgelagerten Modellanbieter; Cloud-Sprache geht an ElevenLabs. Laut Hinweis ist der Proxy so gebaut, dass er Prompt- und Antwortinhalte nicht speichert, und Gesprächsinhalte werden nicht zum Training der eigenen Modelle des Herstellers genutzt; zugleich heißt es, dass dies keine Ende-zu-Ende-Verschlüsselung ist und die Anbieter eigene Aufbewahrungsregeln anwenden. Eine Cloud-Anfrage kann relevante gespeicherte Erinnerungen und, falls aktiviert, einen ausgewählten Screenshot enthalten. Lokales Bildverständnis ist aus, bis Sie es einschalten, und Cloud-Bildverständnis ist standardmäßig aus. Die Steam-Edition unterscheidet sich in einem Punkt: Laut Datenschutzhinweis (Stand 3. Dezember 2026) verbindet sie ihr Sparks-Guthaben beim Start automatisch, auch wenn der lokale Chat gewählt ist; dabei werden Ihre Steam-ID, der Nachweis, dass Sie die App besitzen, ein kurzlebiges Authentifizierungs-Ticket und eine Installationskennung genutzt, die der Dienst des Herstellers bei Steam prüft. Bei Käufen von Sparks erhält Steam die IP-Adresse Ihrer Verbindung zur Kaufprüfung. Laut Steam-Seite ist für die lokale Nutzung kein eigenes Asiden-Konto nötig."
         ],
         "callouts": [
           {
@@ -673,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Datenschutz in der Praxis.** Die Angaben stammen aus dem Hinweis und der Website des Herstellers; es wurde kein Netzwerkverkehr untersucht, und ein unabhängiges Audit wurde nicht gefunden.",
           "**AMD- und Intel-Grafik.** Veröffentlicht ist eine NVIDIA-GPU als Anforderung; die Website sagt nur, dass die App beim ersten Start Ihre Hardware misst.",
           "**Itch.io-Eintrag.** Er ist von der Website verlinkt, lag aber hinter einer Bot-Prüfung und wurde nicht gelesen.",
-          "**Steam-Edition.** Die Store-Seite nennt die Veröffentlichung „demnächst“, daher lassen sich die Steam-Version und ihr Guthabensystem noch nicht prüfen.",
+          "**Steam-Edition.** Die Store-Seite und die Steam-Lizenzvereinbarung wurden gelesen, die Steam-Version aber nicht installiert; Preise der Sparks-Pakete, die Steam-Build-Nummer und Steam-Neuigkeiten fanden sich auf den gelesenen Seiten nicht, und die Steam-Seite nennt nur Englisch, während die Website 12 App-Sprachen erwähnt.",
           "**Quellcode und Signatur.** Die App ist nicht quelloffen und hat kein öffentliches Repository; der Installer wird als signiert mit veröffentlichter Prüfsumme beschrieben, beides wurde hier nicht überprüft.",
           "**Sicherheitsfunktionen.** Die Sicherheitsseite beschreibt Krisenprüfungen auf dem Gerät und eine feste Antwort; wie gut sie funktionieren, wurde nicht getestet, und die App ist weder Therapeut noch Notdienst."
         ]
@@ -720,7 +728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Gibt es Asiden auf Steam?",
-            "a": "Eine Steam-Seite existiert, nennt die Veröffentlichung aber „demnächst“. Sie beschreibt eine Edition zum Einmalkauf mit optionalem vorausbezahltem Cloud-Guthaben."
+            "a": "Ja. Die Steam-Edition ist seit dem 15. November 2026 im Early Access, für 9,99 $ im US-Store. Laut Store-Seite deckt sie die lokale App ab, nutzt für optionale Cloud-Funktionen vorausbezahlte Sparks aus dem Steam-Guthaben und braucht für die lokale Nutzung kein eigenes Asiden-Konto. Die Steam-Seite nennt Asiden Labs LTD als Entwickler und Windows 11 als einzige Plattform."
           },
           {
             "q": "Ist Asiden für Kinder geeignet?",
@@ -737,13 +745,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Asiden-Website](https://asiden.ai) — Produktbeschreibung, Download-Bereich, Anforderungen und Änderungsprotokoll, geprüft am 24. Oktober 2026.",
-          "[Asiden-Preise](https://asiden.ai/pricing/) — App-Preis, Tarife Plus und Premium, Sparks und Early-Access-Grenzen; Stand 17. Oktober 2026.",
-          "[Systemanforderungen von Asiden](https://asiden.ai/system-requirements/) — Mindest- und empfohlener PC sowie der Download beim ersten Start; Stand 10. September 2026.",
-          "[Datenschutzhinweis von Asiden](https://asiden.ai/privacy/) — lokaler und Cloud-Datenfluss, Anbieter und Aufbewahrung; zuletzt aktualisiert am 8. Oktober 2026.",
+          "[Asiden-Website](https://asiden.ai) — Produktbeschreibung, Download-Bereich, Anforderungen und Änderungsprotokoll, geprüft am 7. Dezember 2026.",
+          "[Asiden-Preise](https://asiden.ai/pricing/) — App-Preis, Tarife Plus und Premium, Sparks und Early-Access-Grenzen; Stand 30. November 2026.",
+          "[Systemanforderungen von Asiden](https://asiden.ai/system-requirements/) — Mindest- und empfohlener PC sowie der Download beim ersten Start; Stand 18. November 2026.",
+          "[Datenschutzhinweis von Asiden](https://asiden.ai/privacy/) — lokaler und Cloud-Datenfluss, Anbieter und Aufbewahrung; zuletzt aktualisiert am 3. Dezember 2026.",
           "[Sicherheits- und Krisenprotokoll von Asiden](https://asiden.ai/safety/) — Nutzung nur durch Erwachsene und Umgang mit Krisen; Version 1.0, 1. August 2026.",
-          "[Nutzungsbedingungen von Asiden](https://asiden.ai/terms/) — Lizenzbedingungen, Version 2.11, 17. Oktober 2026.",
-          "[Asiden auf Steam](https://store.steampowered.com/app/5130370/Asiden/) — Store-Seite mit Veröffentlichung „demnächst“, geprüft am 24. Oktober 2026."
+          "[Nutzungsbedingungen von Asiden](https://asiden.ai/terms/) — Lizenzbedingungen, Version 2.12, 8. November 2026.",
+          "[Asiden auf Steam](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=german) — Store-Seite der Early-Access-Edition, geprüft am 7. Dezember 2026.",
+          "[Steam-Endnutzerlizenzvereinbarung für Asiden](https://store.steampowered.com/eula/5130370_eula_0) — Lizenzbedingungen der Steam-Edition, Version 2.9, 5. September 2026."
         ]
       },
       "relatedReading": {
@@ -762,13 +771,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-es.webp",
     "title": "Reseña de Asiden: compañero de escritorio con IA para Windows 11, local y con IA en la nube opcional",
     "seoTitle": "Reseña de Asiden: compañero IA de Windows 11, local",
-    "intro": "Asiden es un compañero de escritorio con IA en acceso anticipado para Windows 11, de Asiden Labs Ltd, que su sitio describe como un desarrollador en solitario. Según el creador, el chat, la memoria, la voz y la visión de pantalla funcionan en local con una GPU NVIDIA, con IA en la nube de pago opcional. Esta reseña refleja asiden.ai, sus páginas de precios, privacidad y seguridad y su registro de cambios, tal como se comprobó el 24 de octubre de 2026.",
+    "intro": "Asiden es un compañero de escritorio con IA en acceso anticipado para Windows 11, de Asiden Labs Ltd, que su sitio describe como un desarrollador en solitario. Según el creador, el chat, la memoria, la voz y la visión de pantalla funcionan en local con una GPU NVIDIA, con IA en la nube de pago opcional. Esta reseña refleja asiden.ai, sus páginas de precios, privacidad y seguridad y su registro de cambios, tal como se comprobó el 7 de diciembre de 2026.",
     "metaDescription": "Reseña de Asiden: compañero de escritorio con IA para Windows 11, con personajes 3D y Live2D, chat y memoria locales e IA en la nube opcional.",
     "twitterDescription": "Reseña de Asiden: un compañero con IA para Windows 11 de código cerrado y GPU NVIDIA. Qué funciona en local, qué envían fuera del PC los planes en la nube, cuánto cuesta y qué no se verificó.",
     "audience": "Usuarios de Windows 11 con GPU NVIDIA que quieren saber cuánto cuesta Asiden, qué se queda en el PC, qué añaden los planes en la nube y qué afirmaciones respaldan las fuentes.",
@@ -798,11 +807,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "¿Asiden mantiene mis conversaciones en mi PC?",
         "answer": "Según el creador, sí en modo local: las conversaciones, los recuerdos y el contexto de pantalla se quedan en el PC, y solo se usa una ruta en la nube si la activas. Aquí no se probó nada.",
         "bullets": [
-          "Solo Windows 11 de 64 bits, con un instalador firmado en [asiden.ai](https://asiden.ai); sin versión para Mac, Linux, móvil ni Windows 10.",
+          "Solo Windows 11 de 64 bits, con un instalador firmado de [asiden.ai](https://asiden.ai) o como edición de Steam (acceso anticipado desde el 15 de noviembre de 2026); no hay versión para Mac, Linux, móvil ni Windows 10.",
           "El modo local necesita una GPU NVIDIA, 16 GB de RAM y la descarga de un modelo de 4-19 GB en el primer inicio.",
           "La app se compra una sola vez; los planes en la nube Plus y Premium son suscripciones mensuales opcionales."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -880,14 +889,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Creador: Asiden Labs Ltd, una empresa registrada en Inglaterra y Gales que su propio sitio describe como desarrollador en solitario; el producto es software en acceso anticipado.",
-          "Ritmo: el registro de cambios va de la versión 0.24.0 del 7 de septiembre de 2026 a la versión 0.32.2 del 18 de octubre de 2026.",
+          "Ritmo: el registro de cambios va de la versión 0.24.0 del 7 de septiembre de 2026 a la versión 0.34.12 del 3 de diciembre de 2026.",
           "Personajes: cuatro compañeros principales (Mei, Lily, Jae y Sasha), diez perfiles de personalidad más y un asistente de personalidad propia; Lily y Sasha tienen también versión Live2D.",
-          "Steam: existe una página de tienda, pero indica el lanzamiento como «próximamente»; las ediciones del sitio web y de Itch.io ya se pueden comprar."
+          "Steam: según su página de tienda, la edición de Steam está en acceso anticipado desde el 15 de noviembre de 2026, a 9,99 $ en la tienda de EE. UU.; cubre la app local, y las funciones en la nube usan Sparks prepago comprados con la cartera de Steam. Las ediciones del sitio web y de Itch.io son compras aparte."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en asiden.ai y sus páginas legales enlazadas, las cabeceras de respuesta del servidor de descargas y la página de tienda de Steam, consultadas el 24 de octubre de 2026. No implicó uso práctico, inspección de red ni pruebas de rendimiento."
+            "text": "Esta reseña se basa en asiden.ai y sus páginas legales enlazadas, y en la página de tienda de Steam (incluido el acuerdo de licencia de usuario final de Steam), consultadas el 7 de diciembre de 2026. No implicó uso práctico, inspección de red ni pruebas de rendimiento, y la versión de Steam no se instaló."
           }
         ]
       },
@@ -923,11 +932,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plataforma": "Windows 11 (64 bits)",
-            "Dónde obtenerla": "[Instalador firmado](https://asiden.ai/#download), 4,09 GB; requiere clave de licencia de pago"
+            "Dónde obtenerla": "[Instalador firmado](https://asiden.ai/#download), 4,18 GB; requiere clave de licencia de pago"
           },
           {
             "Plataforma": "Steam",
-            "Dónde obtenerla": "[Página de tienda](https://store.steampowered.com/app/5130370/Asiden/) (lanzamiento «próximamente»)"
+            "Dónde obtenerla": "[Página de tienda](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=spanish) (acceso anticipado desde el 15 de noviembre de 2026; 9,99 $ en la tienda de EE. UU.)"
           },
           {
             "Plataforma": "Itch.io",
@@ -951,18 +960,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plataforma": "Política de privacidad",
-            "Dónde obtenerla": "[Aviso de privacidad](https://asiden.ai/privacy/) (actualizado el 8 de octubre de 2026)"
+            "Dónde obtenerla": "[Aviso de privacidad](https://asiden.ai/privacy/) (actualizado el 3 de diciembre de 2026)"
           }
         ],
-        "note": "Versión revisada: 0.32.2, publicada el 18 de octubre de 2026, la entrada más reciente del registro de cambios (una corrección de la firma del código). El instalador del servidor de descargas lleva la misma fecha, así que es la actualización más reciente de la app y no se aplica ninguna advertencia de abandono. La configuración necesita conexión a internet; el requisito de GPU publicado es NVIDIA, y según el sitio la app comprueba tu hardware en el primer inicio."
+        "note": "Versión revisada: 0.34.12, publicada el 3 de diciembre de 2026, la entrada más reciente del registro de cambios, así que no se aplica ninguna advertencia de abandono. La configuración necesita conexión a internet; el requisito de GPU publicado es NVIDIA, y el sitio dice que la app comprueba tu hardware en el primer inicio. Edición de Steam: según su página, la app base incluye el modelo más pequeño Gemma 4 E2B, y un paquete opcional gratuito, el Enhanced Model Pack (Gemma 4 E4B), añade unos 6,1 GB de archivos de modelo descargados a través de Steam."
       },
       "pricing": {
         "id": "pricing",
         "title": "Precios",
         "content": [
           "**La app cuesta 10 $ una sola vez durante el acceso anticipado: una compra, no una suscripción ni una prueba, con conversaciones locales ilimitadas después.** El sitio lo llama precio de acceso anticipado y dice que puede cambiar, mientras que lo que ya compraste sigue siendo tuyo.",
-          "Plus (15 $ al mes, 1250 Sparks por renovación pagada) y Premium (30 $ al mes, 3000 Sparks) son opcionales y añaden chat, voz, visión y vídeo gestionados en la nube. Los Sparks pagan esas funciones en la nube; el uso local no los gasta. Los planes de pago en la nube están limitados a 100 suscriptores durante el acceso anticipado, y el sitio indica los precios solo en dólares estadounidenses.",
-          "La edición de Steam se describe con Sparks prepago comprados en Steam en lugar de los planes del sitio, y una compra en Itch.io ya cubre la app local."
+          "Plus (15 $ al mes, 4000 Sparks por mes pagado) y Premium (30 $ al mes, 9600 Sparks) son opcionales y añaden chat, voz, visión y vídeo gestionados en la nube. Los Sparks pagan esas funciones en la nube; el uso local no los gasta. Los planes de pago en la nube están limitados a 100 suscriptores durante el acceso anticipado, y el sitio indica los precios solo en dólares estadounidenses.",
+          "La edición de Steam cuesta 9,99 $ en la tienda de EE. UU. y cubre la app local. Sus funciones en la nube usan Sparks prepago comprados con la cartera de Steam, según la página de Steam, sin suscripción, renovación automática ni recarga automática; la página de Steam indica, para las voces en la nube de ElevenLabs, una cuota aparte de acceso anticipado de 30 000 caracteres al mes. Los términos del sitio web del fabricante (versión 2.12) dicen que los planes en la nube del sitio no se pueden conectar a la edición de Steam, mientras que el acuerdo de licencia alojado en Steam (versión 2.9) dice que un plan existente que cumpla los requisitos sí se puede conectar; compruébalo antes de comprar. Una compra en Itch.io ya cubre la app local."
         ]
       },
       "features": {
@@ -984,8 +993,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Política de privacidad y flujo de datos",
         "content": [
-          "**El aviso de privacidad (actualizado por última vez el 8 de octubre de 2026) dice que Asiden es local de forma predeterminada: el chat, la memoria y el contexto de pantalla locales se quedan en tu PC, y la información solo sale de él cuando eliges una función de red como la activación, la compra, el chat en la nube, la voz en la nube o la visión en la nube.**",
-          "Las solicitudes gestionadas en la nube pasan por el proxy del creador, alojado en Microsoft Azure en el Reino Unido, hacia Venice AI u OpenRouter y un proveedor de modelos posterior; la voz en la nube va a ElevenLabs. Según el aviso, el proxy está diseñado para no guardar el contenido de los prompts ni de las respuestas y el contenido de las conversaciones no se usa para entrenar los modelos propios del creador, pero también dice que no es cifrado de extremo a extremo y que los proveedores aplican su propia retención. Una solicitud en la nube puede incluir recuerdos guardados relevantes y, si lo activaste, una captura de pantalla seleccionada. La visión de pantalla local está desactivada hasta que la actives, y la visión en la nube está desactivada de forma predeterminada."
+          "**El aviso de privacidad (actualizado por última vez el 3 de diciembre de 2026) dice que Asiden es local de forma predeterminada: el chat, la memoria y el contexto de pantalla locales se quedan en tu PC, y la información solo sale de él cuando eliges una función de red como la activación, la compra, el chat en la nube, la voz en la nube o la visión en la nube.**",
+          "Las solicitudes gestionadas en la nube pasan por el proxy del creador, alojado en Microsoft Azure en el Reino Unido, hacia Venice AI u OpenRouter y un proveedor de modelos posterior; la voz en la nube va a ElevenLabs. Según el aviso, el proxy está diseñado para no guardar el contenido de los prompts ni de las respuestas y el contenido de las conversaciones no se usa para entrenar los modelos propios del creador, pero también dice que no es cifrado de extremo a extremo y que los proveedores aplican su propia retención. Una solicitud en la nube puede incluir recuerdos guardados relevantes y, si lo activaste, una captura de pantalla seleccionada. La visión de pantalla local está desactivada hasta que la actives, y la visión en la nube está desactivada de forma predeterminada. La edición de Steam difiere en un punto: según el aviso de privacidad (actualizado el 3 de diciembre de 2026), conecta su cartera de Sparks al iniciarse, incluso cuando se elige el chat local, usando tu ID de Steam, la comprobación de que posees la app, un ticket de autenticación de corta duración y un identificador de instalación, que el servicio del fabricante verifica con Steam. En las compras de Sparks, Steam recibe la dirección IP de tu conexión para comprobar la compra. Según la página de Steam, no hace falta una cuenta de Asiden aparte para el uso local."
         ],
         "callouts": [
           {
@@ -1011,7 +1020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Privacidad en la práctica.** Las afirmaciones proceden del aviso y del sitio del creador; no se inspeccionó el tráfico de red y no se encontró ninguna auditoría independiente.",
           "**Gráficos AMD e Intel.** El requisito publicado es una GPU NVIDIA; el sitio solo dice que la app mide tu hardware en el primer inicio.",
           "**Ficha de Itch.io.** Está enlazada desde el sitio, pero la página estaba tras una verificación anti-bots y no se leyó.",
-          "**Edición de Steam.** La página de tienda indica el lanzamiento como «próximamente», así que aún no se pueden comprobar la versión de Steam ni su sistema de créditos.",
+          "**Edición de Steam.** Se leyeron la página de tienda y el acuerdo de licencia de Steam, pero no se instaló la versión de Steam; en las páginas leídas no aparecían los precios de los paquetes de Sparks, el número de compilación de Steam ni las noticias de Steam, y la página de Steam solo indica inglés, mientras que el sitio web menciona 12 idiomas de la app.",
           "**Código fuente y firma.** La app es de código cerrado y sin repositorio público; el instalador se describe como firmado y con suma de comprobación publicada, pero no se verificó ninguna de las dos cosas.",
           "**Funciones de seguridad.** La página de seguridad describe comprobaciones de crisis en el dispositivo y una respuesta fija; no se probó su eficacia, y la app no es un terapeuta ni un servicio de emergencias."
         ]
@@ -1058,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Está Asiden en Steam?",
-            "a": "Existe una página de Steam, pero indica el lanzamiento como «próximamente». Describe una edición de compra única con créditos opcionales de nube prepago."
+            "a": "Sí. La edición de Steam está en acceso anticipado desde el 15 de noviembre de 2026, a 9,99 $ en la tienda de EE. UU. Según su página de tienda, cubre la app local, usa Sparks prepago comprados con la cartera de Steam para las funciones opcionales en la nube y no requiere una cuenta de Asiden aparte para el uso local. La página de Steam indica a Asiden Labs LTD como desarrollador y Windows 11 como única plataforma."
           },
           {
             "q": "¿Es Asiden adecuado para niños?",
@@ -1075,13 +1084,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de Asiden](https://asiden.ai) — descripción del producto, zona de descarga, requisitos y registro de cambios, consultados el 24 de octubre de 2026.",
-          "[Precios de Asiden](https://asiden.ai/pricing/) — precio de la app, planes Plus y Premium, Sparks y límites del acceso anticipado; actualizado el 17 de octubre de 2026.",
-          "[Requisitos del sistema de Asiden](https://asiden.ai/system-requirements/) — PC mínimo y recomendado y descarga del primer inicio; actualizado el 10 de septiembre de 2026.",
-          "[Aviso de privacidad de Asiden](https://asiden.ai/privacy/) — flujo de datos local y en la nube, proveedores y retención; actualizado por última vez el 8 de octubre de 2026.",
+          "[Sitio web de Asiden](https://asiden.ai) — descripción del producto, zona de descarga, requisitos y registro de cambios, consultados el 7 de diciembre de 2026.",
+          "[Precios de Asiden](https://asiden.ai/pricing/) — precio de la app, planes Plus y Premium, Sparks y límites del acceso anticipado; actualizado el 30 de noviembre de 2026.",
+          "[Requisitos del sistema de Asiden](https://asiden.ai/system-requirements/) — PC mínimo y recomendado y descarga del primer inicio; actualizado el 18 de noviembre de 2026.",
+          "[Aviso de privacidad de Asiden](https://asiden.ai/privacy/) — flujo de datos local y en la nube, proveedores y retención; actualizado por última vez el 3 de diciembre de 2026.",
           "[Protocolo de seguridad y crisis de Asiden](https://asiden.ai/safety/) — uso solo para adultos y gestión de crisis; versión 1.0, 1 de agosto de 2026.",
-          "[Condiciones de uso de Asiden](https://asiden.ai/terms/) — condiciones de licencia, versión 2.11, 17 de octubre de 2026.",
-          "[Asiden en Steam](https://store.steampowered.com/app/5130370/Asiden/) — página de tienda con lanzamiento «próximamente», consultada el 24 de octubre de 2026."
+          "[Condiciones de uso de Asiden](https://asiden.ai/terms/) — condiciones de licencia, versión 2.12, 8 de noviembre de 2026.",
+          "[Asiden en Steam](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=spanish) — página de tienda de la edición en acceso anticipado, consultada el 7 de diciembre de 2026.",
+          "[Acuerdo de licencia de usuario final de Asiden en Steam](https://store.steampowered.com/eula/5130370_eula_0) — condiciones de licencia de la edición de Steam, versión 2.9, 5 de septiembre de 2026."
         ]
       },
       "relatedReading": {
@@ -1100,13 +1110,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-fr.webp",
     "title": "Avis sur Asiden : compagnon IA de bureau pour Windows 11, en local avec IA cloud en option",
     "seoTitle": "Avis Asiden : compagnon IA Windows 11, local ou cloud",
-    "intro": "Asiden est un compagnon IA de bureau en accès anticipé pour Windows 11, édité par Asiden Labs Ltd, que son site décrit comme un développeur indépendant. Selon l’éditeur, le chat, la mémoire, la voix et la vision d’écran fonctionnent en local sur une GPU NVIDIA, avec une IA cloud payante en option. Cet avis reflète asiden.ai, ses pages sur les tarifs, la confidentialité et la sécurité, ainsi que son journal des modifications, tels que vérifiés le 24 octobre 2026.",
+    "intro": "Asiden est un compagnon IA de bureau en accès anticipé pour Windows 11, édité par Asiden Labs Ltd, que son site décrit comme un développeur indépendant. Selon l’éditeur, le chat, la mémoire, la voix et la vision d’écran fonctionnent en local sur une GPU NVIDIA, avec une IA cloud payante en option. Cet avis reflète asiden.ai, ses pages sur les tarifs, la confidentialité et la sécurité, ainsi que son journal des modifications, tels que vérifiés le 7 décembre 2026.",
     "metaDescription": "Avis sur Asiden : compagnon IA de bureau pour Windows 11, personnages 3D et Live2D, chat et mémoire en local, IA cloud en option. Ce qui reste non vérifié.",
     "twitterDescription": "Avis sur Asiden : un compagnon IA Windows 11 à code fermé pour GPU NVIDIA. Ce qui tourne en local, ce que les offres cloud envoient hors du PC, son prix et ce qui n’est pas vérifié.",
     "audience": "Utilisateurs de Windows 11 avec une GPU NVIDIA qui veulent savoir combien coûte Asiden, ce qui reste sur le PC, ce qu’ajoutent les offres cloud et quelles affirmations les sources étayent.",
@@ -1136,11 +1146,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Asiden garde-t-il mes conversations sur mon PC ?",
         "answer": "Selon l’éditeur, oui en mode local : les conversations, les souvenirs et le contexte d’écran restent sur le PC, et une voie cloud n’est utilisée que si vous l’activez. Rien n’a été testé ici.",
         "bullets": [
-          "Windows 11 64 bits uniquement, avec un installateur signé sur [asiden.ai](https://asiden.ai) ; pas de version Mac, Linux, mobile ni Windows 10.",
+          "Windows 11 (64 bits) uniquement, avec un installateur signé depuis [asiden.ai](https://asiden.ai) ou en édition Steam (accès anticipé depuis le 15 novembre 2026) ; pas de version pour Mac, Linux, téléphone ni Windows 10.",
           "Le mode local exige une GPU NVIDIA, 16 Go de RAM et un téléchargement de modèle de 4 à 19 Go au premier lancement.",
           "L’application s’achète une seule fois ; les offres cloud Plus et Premium sont des abonnements mensuels facultatifs."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1218,14 +1228,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Éditeur : Asiden Labs Ltd, société immatriculée en Angleterre et au pays de Galles, décrite sur son propre site comme un développeur indépendant ; le produit est un logiciel en accès anticipé.",
-          "Rythme : le journal des modifications va de la version 0.24.0 du 7 septembre 2026 à la version 0.32.2 du 18 octobre 2026.",
+          "Rythme : le journal des modifications va de la version 0.24.0 du 7 septembre 2026 à la version 0.34.12 du 3 décembre 2026.",
           "Personnages : quatre compagnons principaux (Mei, Lily, Jae et Sasha), dix autres profils de personnalité et un assistant de personnalité sur mesure ; Lily et Sasha existent aussi en version Live2D.",
-          "Steam : une page boutique existe mais indique une sortie « bientôt » ; les éditions du site et d’Itch.io peuvent déjà être achetées."
+          "Steam : selon sa page boutique, l’édition Steam est en accès anticipé depuis le 15 novembre 2026, à 9,99 $ sur la boutique américaine ; elle couvre l’application locale, et les fonctions cloud utilisent des Sparks prépayés achetés avec le portefeuille Steam. Les éditions du site et d’Itch.io sont des achats distincts."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Cet avis repose sur asiden.ai et ses pages juridiques liées, les en-têtes de réponse du serveur de téléchargement et la page boutique Steam, consultés le 24 octobre 2026. Il n’a impliqué ni utilisation pratique, ni inspection du réseau, ni benchmark."
+            "text": "Cet avis repose sur asiden.ai et ses pages juridiques liées, ainsi que sur la page boutique Steam (y compris le contrat de licence utilisateur final de Steam), consultés le 7 décembre 2026. Il n’a impliqué ni utilisation pratique, ni inspection du réseau, ni benchmarks, et la version Steam n’a pas été installée."
           }
         ]
       },
@@ -1261,11 +1271,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plateforme": "Windows 11 (64 bits)",
-            "Où la trouver": "[Installateur signé](https://asiden.ai/#download), 4,09 Go ; clé de licence payante requise"
+            "Où la trouver": "[Installateur signé](https://asiden.ai/#download), 4,18 Go ; clé de licence payante requise"
           },
           {
             "Plateforme": "Steam",
-            "Où la trouver": "[Page boutique](https://store.steampowered.com/app/5130370/Asiden/) (sortie indiquée « bientôt »)"
+            "Où la trouver": "[Page boutique](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=french) (accès anticipé depuis le 15 novembre 2026 ; 9,99 $ sur la boutique américaine)"
           },
           {
             "Plateforme": "Itch.io",
@@ -1289,18 +1299,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plateforme": "Politique de confidentialité",
-            "Où la trouver": "[Avis de confidentialité](https://asiden.ai/privacy/) (mis à jour le 8 octobre 2026)"
+            "Où la trouver": "[Avis de confidentialité](https://asiden.ai/privacy/) (mis à jour le 3 décembre 2026)"
           }
         ],
-        "note": "Version testée : 0.32.2, publiée le 18 octobre 2026, l’entrée la plus récente du journal des modifications (un correctif de signature du code). L’installateur du serveur de téléchargement porte la même date ; c’est donc la mise à jour la plus récente de l’application et aucun avertissement d’abandon ne s’applique. La configuration exige une connexion Internet ; la GPU exigée est de marque NVIDIA, et selon le site, l’application vérifie votre matériel au premier lancement."
+        "note": "Version testée : 0.34.12, publiée le 3 décembre 2026, l’entrée la plus récente du journal des modifications ; aucun avertissement d’abandon ne s’applique donc. La configuration nécessite une connexion Internet ; la configuration GPU publiée est NVIDIA, et selon le site l’application vérifie votre matériel au premier lancement. Édition Steam : d’après sa page, l’application de base inclut le modèle plus petit Gemma 4 E2B, et un pack optionnel gratuit, l’Enhanced Model Pack (Gemma 4 E4B), ajoute environ 6,1 Go de fichiers de modèle téléchargés via Steam."
       },
       "pricing": {
         "id": "pricing",
         "title": "Tarifs",
         "content": [
           "**L’application coûte 10 $ en une seule fois pendant l’accès anticipé : un achat, ni abonnement ni essai, avec ensuite des conversations locales illimitées.** Le site parle de prix d’accès anticipé qui peut changer, tandis que ce que vous avez déjà acheté reste acquis.",
-          "Plus (15 $ par mois, 1 250 Sparks par renouvellement payé) et Premium (30 $ par mois, 3 000 Sparks) sont facultatifs et ajoutent chat, voix, vision et vidéo cloud gérés. Les Sparks paient ces fonctions cloud ; l’usage local n’en consomme pas. Les offres cloud payantes sont limitées à 100 abonnés pendant l’accès anticipé, et le site indique les prix uniquement en dollars américains.",
-          "L’édition Steam utiliserait des Sparks prépayés achetés via Steam au lieu des offres du site, et un achat sur Itch.io couvre déjà l’application locale."
+          "Plus (15 $ par mois, 4 000 Sparks par mois payé) et Premium (30 $ par mois, 9 600 Sparks) sont facultatifs et ajoutent chat, voix, vision et vidéo cloud gérés. Les Sparks paient ces fonctions cloud ; l’usage local n’en consomme pas. Les offres cloud payantes sont limitées à 100 abonnés pendant l’accès anticipé, et le site indique les prix uniquement en dollars américains.",
+          "L’édition Steam coûte 9,99 $ sur la boutique américaine et couvre l’application locale. Ses fonctions cloud utilisent des Sparks prépayés achetés avec le portefeuille Steam, selon la page Steam, sans abonnement, renouvellement automatique ni rechargement automatique ; la page Steam indique pour les voix cloud ElevenLabs un quota distinct d’accès anticipé de 30 000 caractères par mois. Les conditions du site de l’éditeur (version 2.12) indiquent que les offres cloud du site ne peuvent pas être reliées à l’édition Steam, alors que le contrat de licence hébergé sur Steam (version 2.9) dit qu’une offre existante éligible peut l’être ; vérifiez donc avant d’acheter. Un achat sur Itch.io couvre déjà l’application locale."
         ]
       },
       "features": {
@@ -1322,8 +1332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Politique de confidentialité et flux de données",
         "content": [
-          "**L’avis de confidentialité (mis à jour le 8 octobre 2026) indique qu’Asiden est local par défaut : le chat, la mémoire et le contexte d’écran locaux restent sur votre PC, et les informations ne le quittent que si vous choisissez une fonction réseau comme l’activation, l’achat, le chat cloud, la voix cloud ou la vision cloud.**",
-          "Les requêtes cloud gérées passent par le proxy de l’éditeur, hébergé sur Microsoft Azure au Royaume-Uni, vers Venice AI ou OpenRouter puis un fournisseur de modèle en aval ; la voix cloud est envoyée à ElevenLabs. Selon l’avis, le proxy est conçu pour ne pas enregistrer le contenu des prompts ni des réponses et le contenu des conversations n’est pas utilisé pour entraîner les propres modèles de l’éditeur, mais il précise aussi qu’il ne s’agit pas d’un chiffrement de bout en bout et que les fournisseurs appliquent leur propre conservation. Une requête cloud peut contenir des souvenirs enregistrés pertinents et, si vous l’avez activé, une capture d’écran sélectionnée. La vision d’écran locale est désactivée tant que vous ne l’activez pas, et la vision cloud est désactivée par défaut."
+          "**L’avis de confidentialité (mis à jour le 3 décembre 2026) indique qu’Asiden est local par défaut : le chat, la mémoire et le contexte d’écran locaux restent sur votre PC, et les informations ne le quittent que si vous choisissez une fonction réseau comme l’activation, l’achat, le chat cloud, la voix cloud ou la vision cloud.**",
+          "Les requêtes cloud gérées passent par le proxy de l’éditeur, hébergé sur Microsoft Azure au Royaume-Uni, vers Venice AI ou OpenRouter puis un fournisseur de modèle en aval ; la voix cloud est envoyée à ElevenLabs. Selon l’avis, le proxy est conçu pour ne pas enregistrer le contenu des prompts ni des réponses et le contenu des conversations n’est pas utilisé pour entraîner les propres modèles de l’éditeur, mais il précise aussi qu’il ne s’agit pas d’un chiffrement de bout en bout et que les fournisseurs appliquent leur propre conservation. Une requête cloud peut contenir des souvenirs enregistrés pertinents et, si vous l’avez activé, une capture d’écran sélectionnée. La vision d’écran locale est désactivée tant que vous ne l’activez pas, et la vision cloud est désactivée par défaut. L’édition Steam diffère sur un point : selon l’avis de confidentialité (mis à jour le 3 décembre 2026), elle connecte automatiquement son portefeuille de Sparks au lancement, y compris lorsque le chat local est choisi, à l’aide de votre identifiant Steam, de la vérification que vous possédez l’application, d’un ticket d’authentification de courte durée et d’un identifiant d’installation, que le service de l’éditeur vérifie auprès de Steam. Lors des achats de Sparks, Steam reçoit l’adresse IP de votre connexion pour contrôler l’achat. Selon la page Steam, aucun compte Asiden distinct n’est nécessaire pour l’usage local."
         ],
         "callouts": [
           {
@@ -1349,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Confidentialité en pratique.** Les affirmations viennent de l’avis et du site de l’éditeur ; aucun trafic réseau n’a été inspecté et aucun audit indépendant n’a été trouvé.",
           "**Graphismes AMD et Intel.** La configuration publiée exige une GPU NVIDIA ; le site dit seulement que l’application mesure votre matériel au premier lancement.",
           "**Fiche Itch.io.** Elle est liée depuis le site, mais la page était derrière un contrôle anti-robot et n’a pas été lue.",
-          "**Édition Steam.** La page boutique indique une sortie « bientôt » : la version Steam et son système de crédits ne peuvent pas encore être vérifiés.",
+          "**Édition Steam.** La page boutique et le contrat de licence Steam ont été lus, mais la version Steam n’a pas été installée ; les prix des packs de Sparks, le numéro de build Steam et les actualités Steam ne figuraient pas sur les pages lues, et la page Steam n’indique que l’anglais, alors que le site évoque 12 langues d’application.",
           "**Code source et signature.** L’application est à code fermé, sans dépôt public ; l’installateur est décrit comme signé avec une somme de contrôle publiée, mais ni l’un ni l’autre n’a été vérifié ici.",
           "**Fonctions de sécurité.** La page de sécurité décrit des contrôles de crise sur l’appareil et une réponse fixe ; leur efficacité n’a pas été testée, et l’application n’est ni un thérapeute ni un service d’urgence."
         ]
@@ -1396,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Asiden est-il sur Steam ?",
-            "a": "Une page Steam existe mais indique une sortie « bientôt ». Elle décrit une édition à achat unique avec des crédits cloud prépayés facultatifs."
+            "a": "Oui. L’édition Steam est en accès anticipé depuis le 15 novembre 2026, à 9,99 $ sur la boutique américaine. Selon sa page boutique, elle couvre l’application locale, utilise des Sparks prépayés achetés avec le portefeuille Steam pour les fonctions cloud facultatives et ne demande aucun compte Asiden distinct pour l’usage local. La page Steam indique Asiden Labs LTD comme développeur et Windows 11 comme seule plateforme."
           },
           {
             "q": "Asiden convient-il aux enfants ?",
@@ -1413,13 +1423,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site d’Asiden](https://asiden.ai) — description du produit, zone de téléchargement, configuration requise et journal des modifications, consultés le 24 octobre 2026.",
-          "[Tarifs d’Asiden](https://asiden.ai/pricing/) — prix de l’application, offres Plus et Premium, Sparks et limites de l’accès anticipé ; mis à jour le 17 octobre 2026.",
-          "[Configuration requise d’Asiden](https://asiden.ai/system-requirements/) — PC minimal et recommandé et téléchargement du premier lancement ; mis à jour le 10 septembre 2026.",
-          "[Avis de confidentialité d’Asiden](https://asiden.ai/privacy/) — flux de données local et cloud, fournisseurs et conservation ; mis à jour le 8 octobre 2026.",
+          "[Site d’Asiden](https://asiden.ai) — description du produit, zone de téléchargement, configuration requise et journal des modifications, consultés le 7 décembre 2026.",
+          "[Tarifs d’Asiden](https://asiden.ai/pricing/) — prix de l’application, offres Plus et Premium, Sparks et limites de l’accès anticipé ; mis à jour le 30 novembre 2026.",
+          "[Configuration requise d’Asiden](https://asiden.ai/system-requirements/) — PC minimal et recommandé et téléchargement du premier lancement ; mis à jour le 18 novembre 2026.",
+          "[Avis de confidentialité d’Asiden](https://asiden.ai/privacy/) — flux de données local et cloud, fournisseurs et conservation ; mis à jour le 3 décembre 2026.",
           "[Protocole de sécurité et de crise d’Asiden](https://asiden.ai/safety/) — usage réservé aux adultes et gestion des crises ; version 1.0, 1er août 2026.",
-          "[Conditions d’utilisation d’Asiden](https://asiden.ai/terms/) — conditions de licence, version 2.11, 17 octobre 2026.",
-          "[Asiden sur Steam](https://store.steampowered.com/app/5130370/Asiden/) — page boutique indiquant une sortie « bientôt », consultée le 24 octobre 2026."
+          "[Conditions d’utilisation d’Asiden](https://asiden.ai/terms/) — conditions de licence, version 2.12, 8 novembre 2026.",
+          "[Asiden sur Steam](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=french) — page boutique de l’édition en accès anticipé, consultée le 7 décembre 2026.",
+          "[Contrat de licence utilisateur final d’Asiden sur Steam](https://store.steampowered.com/eula/5130370_eula_0) — conditions de licence de l’édition Steam, version 2.9, 5 septembre 2026."
         ]
       },
       "relatedReading": {
@@ -1438,13 +1449,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-ja.webp",
     "title": "Asidenレビュー:ローカル動作とクラウドAI(任意)を備えたWindows 11向けAIデスクトップコンパニオン",
     "seoTitle": "Asidenレビュー:Windows 11向けAIコンパニオン",
-    "intro": "Asidenは、Asiden Labs Ltdが提供するWindows 11向けのアーリーアクセスのAIデスクトップコンパニオンです。同社は自社サイトで個人開発者であると説明しています。開発元によると、チャット、記憶、音声、画面認識はNVIDIA GPU上でローカルに動作し、有料のクラウドAIは任意です。本レビューは、2026年10月24日に確認したasiden.ai、料金・プライバシー・安全性のページ、変更履歴に基づきます。",
+    "intro": "Asidenは、Asiden Labs Ltdが提供するWindows 11向けのアーリーアクセスのAIデスクトップコンパニオンです。同社は自社サイトで個人開発者であると説明しています。開発元によると、チャット、記憶、音声、画面認識はNVIDIA GPU上でローカルに動作し、有料のクラウドAIは任意です。本レビューは、2026年12月7日に確認したasiden.ai、料金・プライバシー・安全性のページ、変更履歴に基づきます。",
     "metaDescription": "Asidenレビュー:3DとLive2Dのキャラクター、ローカルのチャットと記憶、任意のクラウドAIを備えたWindows 11向けAIコンパニオン。開発元の主張と未検証の点を整理します。",
     "twitterDescription": "Asidenレビュー:NVIDIA GPU向けのクローズドソースなWindows 11 AIコンパニオン。ローカルで動く範囲、クラウドプランがPC外へ送る内容、料金、未検証の点を解説します。",
     "audience": "NVIDIA GPUを搭載したWindows 11ユーザーで、Asidenの料金、PC内に残るデータ、クラウドプランの追加内容、各情報源が裏付ける主張を知りたい方。",
@@ -1474,11 +1485,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "AsidenはPC内に会話を保持しますか?",
         "answer": "開発元によると、ローカルモードでは保持されます。会話、記憶、画面のコンテキストはPC内にとどまり、クラウド経由は自分で有効にした場合にのみ使われます。ここでは何も検証していません。",
         "bullets": [
-          "Windows 11の64ビット専用で、[asiden.ai](https://asiden.ai)から署名付きインストーラーを入手します。Mac、Linux、スマートフォン、Windows 10向けはありません。",
+          "Windows 11(64ビット)のみ。[asiden.ai](https://asiden.ai)の署名付きインストーラー、またはSteam版(2026年11月15日からアーリーアクセス)で入手できます。Mac、Linux、スマートフォン、Windows 10向けはありません。",
           "ローカルモードにはNVIDIA GPU、16 GBのRAM、初回起動時の4〜19 GBのモデルダウンロードが必要です。",
           "アプリは買い切りで、クラウドプランのPlusとPremiumは任意の月額課金です。"
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1556,14 +1567,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "開発元:イングランド・ウェールズ登録のAsiden Labs Ltd。自社サイトでは個人開発者と説明されており、製品はアーリーアクセスのソフトウェアです。",
-          "更新ペース:変更履歴は、2026年9月7日のバージョン0.24.0から2026年10月18日のバージョン0.32.2まで載っています。",
+          "更新ペース:変更履歴は、2026年9月7日のバージョン0.24.0から2026年12月3日のバージョン0.34.12まで載っています。",
           "キャラクター:主役の4人(Mei、Lily、Jae、Sasha)、10種類の追加性格プリセット、オリジナルの性格を作成するウィザード。LilyとSashaにはLive2D版もあります。",
-          "Steam:ストアページはありますが、発売は「近日公開」と表示されています。公式サイト版とItch.io版は現在購入できます。"
+          "Steam:ストアページによると、Steam版は2026年11月15日にアーリーアクセスを開始し、米国ストアで9.99ドルです。ローカルアプリを含み、クラウド機能はSteamウォレットで購入するプリペイド式Sparksを使います。公式サイト版とItch.io版は別々の購入です。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "本レビューは、2026年10月24日に確認したasiden.ai(リンク先の法的ページを含む)、ダウンロードサーバーの応答ヘッダー、Steamストアページに基づきます。実機での試用、通信の検査、ベンチマークは行っていません。"
+            "text": "本レビューは、2026年12月7日に確認したasiden.ai(リンク先の法的ページを含む)とSteamストアページ(Steamのエンドユーザーライセンス契約を含む)に基づきます。実機での試用、通信の検査、ベンチマークは行っておらず、Steam版はインストールしていません。"
           }
         ]
       },
@@ -1599,11 +1610,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "プラットフォーム": "Windows 11(64ビット)",
-            "入手先": "[署名付きインストーラー](https://asiden.ai/#download)、4.09 GB。有料ライセンスキーが必要"
+            "入手先": "[署名付きインストーラー](https://asiden.ai/#download)、4.18 GB。有料ライセンスキーが必要"
           },
           {
             "プラットフォーム": "Steam",
-            "入手先": "[ストアページ](https://store.steampowered.com/app/5130370/Asiden/)(発売は「近日公開」)"
+            "入手先": "[ストアページ](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=japanese)(2026年11月15日からアーリーアクセス、米国ストアで9.99ドル)"
           },
           {
             "プラットフォーム": "Itch.io",
@@ -1627,18 +1638,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "プラットフォーム": "プライバシーポリシー",
-            "入手先": "[プライバシー通知](https://asiden.ai/privacy/)(2026年10月8日更新)"
+            "入手先": "[プライバシー通知](https://asiden.ai/privacy/)(2026年12月3日更新)"
           }
         ],
-        "note": "確認したバージョン:0.32.2(2026年10月18日リリース)。変更履歴の最新エントリで、コード署名の修正です。ダウンロードサーバー上のインストーラーも同じ日付のため、これがアプリの最新のアップデートであり、更新停止の警告は該当しません。セットアップにはインターネット接続が必要です。公開されているGPU要件はNVIDIAで、サイトによると初回起動時にハードウェアを確認します。"
+        "note": "確認したバージョン:0.34.12(2026年12月3日リリース)。変更履歴の最新エントリのため、更新停止の警告は該当しません。セットアップにはインターネット接続が必要です。公開されているGPU要件はNVIDIAで、サイトによると初回起動時にハードウェアを確認します。Steam版:Steamページによると、基本アプリには小型のGemma 4 E2Bモデルが含まれ、任意の無料Enhanced Model Pack(Gemma 4 E4B)でSteam経由に約6.1 GBのモデルファイルが追加されます。"
       },
       "pricing": {
         "id": "pricing",
         "title": "料金",
         "content": [
           "**アプリはアーリーアクセス期間中、10ドルの買い切りです。サブスクリプションでも試用版でもなく、購入後はローカルの会話を無制限に使えます。** サイトはこれをアーリーアクセス価格と呼び、変更されることがあるとしつつ、すでに購入したものはそのまま使えるとしています。",
-          "Plus(月額15ドル、課金更新ごとに1,250 Sparks)とPremium(月額30ドル、3,000 Sparks)は任意で、マネージドのクラウドチャット、音声、画面認識、動画が加わります。Sparksはこれらのクラウド機能の支払いに使われ、ローカル利用では消費されません。有料クラウドプランはアーリーアクセス中、契約者100人に制限されており、サイトの価格表示は米ドルのみです。",
-          "Steam版は、公式サイトのプランの代わりにSteam経由で購入するプリペイド式Sparksを使うと説明されています。Itch.ioでの購入はローカルアプリをすでにカバーしています。"
+          "Plus(月額15ドル、課金月ごとに4,000 Sparks)とPremium(月額30ドル、9,600 Sparks)は任意で、マネージドのクラウドチャット、音声、画面認識、動画が加わります。Sparksはこれらのクラウド機能の支払いに使われ、ローカル利用では消費されません。有料クラウドプランはアーリーアクセス中、契約者100人に制限されており、サイトの価格表示は米ドルのみです。",
+          "Steam版は米国ストアで9.99ドルで、ローカルアプリを含みます。クラウド機能はSteamウォレットで購入するプリペイド式Sparksを使い、Steamページによると、サブスクリプション、自動更新、自動チャージはありません。Steamページには、ElevenLabsのクラウド音声について月30,000文字のアーリーアクセス用の別枠が記載されています。メーカー公式サイトの利用規約(バージョン2.12)は、サイトのクラウドプランをSteam版に接続できないとしていますが、Steamで公開されているエンドユーザーライセンス契約(バージョン2.9)は、対象となる既存プランを接続できるとしています。購入前にご確認ください。Itch.ioでの購入はローカルアプリをすでにカバーしています。"
         ]
       },
       "features": {
@@ -1660,8 +1671,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーポリシーとデータの流れ",
         "content": [
-          "**プライバシー通知(2026年10月8日更新)によると、Asidenは既定でローカル動作です。ローカルのチャット、記憶、画面のコンテキストはPC内にとどまり、アクティベーション、購入、クラウドチャット、クラウド音声、クラウド画面認識など、ネットワークを使う機能を選んだ場合にのみ情報がPCの外へ出ます。**",
-          "マネージドのクラウドリクエストは、英国のMicrosoft Azure上にある開発元のプロキシを経由し、Venice AIまたはOpenRouter、さらに下流のモデル提供元へ送られます。クラウド音声はElevenLabsへ送られます。通知によると、プロキシはプロンプトや返信の内容を保存しない設計で、会話内容は開発元自身のモデルの学習には使われませんが、エンドツーエンド暗号化ではなく、提供元が独自の保持ルールを適用するとも書かれています。クラウドリクエストには、関連する保存済みの記憶と、有効にした場合は選択したスクリーンショットが含まれることがあります。ローカルの画面認識は有効にするまでオフで、クラウドの画面認識は既定でオフです。"
+          "**プライバシー通知(2026年12月3日更新)によると、Asidenは既定でローカル動作です。ローカルのチャット、記憶、画面のコンテキストはPC内にとどまり、アクティベーション、購入、クラウドチャット、クラウド音声、クラウド画面認識など、ネットワークを使う機能を選んだ場合にのみ情報がPCの外へ出ます。**",
+          "マネージドのクラウドリクエストは、英国のMicrosoft Azure上にある開発元のプロキシを経由し、Venice AIまたはOpenRouter、さらに下流のモデル提供元へ送られます。クラウド音声はElevenLabsへ送られます。通知によると、プロキシはプロンプトや返信の内容を保存しない設計で、会話内容は開発元自身のモデルの学習には使われませんが、エンドツーエンド暗号化ではなく、提供元が独自の保持ルールを適用するとも書かれています。クラウドリクエストには、関連する保存済みの記憶と、有効にした場合は選択したスクリーンショットが含まれることがあります。ローカルの画面認識は有効にするまでオフで、クラウドの画面認識は既定でオフです。Steam版には1つ違いがあります。プライバシー通知(2026年12月3日更新)によると、ローカルチャットを選んでいる場合も含め、起動時にSparksウォレットを自動接続します。その際、Steam ID、アプリ所有の確認、短時間有効の認証チケット、インストール識別子が使われ、メーカーのサービスがSteamで検証します。Sparksの購入では、購入確認のためSteamが接続元のIPアドレスを受け取ります。Steamページによると、ローカル利用に別のAsidenアカウントは不要です。"
         ],
         "callouts": [
           {
@@ -1687,7 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**実際のプライバシー。** 記述は開発元の通知とサイトに基づきます。通信は検査しておらず、独立した監査も見つかりませんでした。",
           "**AMDとIntelのグラフィックス。** 公開されている要件はNVIDIA GPUで、サイトは初回起動時にハードウェアを測定するとだけ述べています。",
           "**Itch.ioの掲載ページ。** サイトからリンクされていますが、ボット確認の背後にあり、内容は確認できませんでした。",
-          "**Steam版。** ストアページは発売を「近日公開」としているため、Steam版とそのクレジット方式はまだ確認できません。",
+          "**Steam版。** ストアページとSteamのライセンス契約は読みましたが、Steam版はインストールしていません。Sparksパックの価格、Steamのビルド番号、Steamのニュースは確認したページに見当たらず、Steamページは英語のみの表記で、公式サイトは12のアプリ言語に触れています。",
           "**ソースコードと署名。** アプリはクローズドソースで公開リポジトリはありません。インストーラーは署名付きでチェックサムも公開とされていますが、どちらも今回は確認していません。",
           "**安全機能。** 安全性ページには、端末上の危機検知と定型の応答が記載されています。その効果は検証しておらず、アプリはセラピストでも緊急サービスでもありません。"
         ]
@@ -1734,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AsidenはSteamで入手できますか?",
-            "a": "Steamのページはありますが、発売は「近日公開」とされています。買い切り型で、任意のプリペイド式クラウドクレジットがある版と説明されています。"
+            "a": "はい。Steam版は2026年11月15日にアーリーアクセスを開始し、米国ストアで9.99ドルです。ストアページによると、ローカルアプリを含み、任意のクラウド機能にはSteamウォレットで購入するプリペイド式Sparksを使い、ローカル利用に別のAsidenアカウントは不要です。Steamページは、開発元をAsiden Labs LTD、対応プラットフォームをWindows 11のみと表示しています。"
           },
           {
             "q": "Asidenは子どもに向いていますか?",
@@ -1751,13 +1762,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[Asiden公式サイト](https://asiden.ai) — 製品説明、ダウンロード欄、要件、変更履歴。2026年10月24日確認。",
-          "[Asidenの料金](https://asiden.ai/pricing/) — アプリ価格、PlusとPremium、Sparks、アーリーアクセスの制限。2026年10月17日更新。",
-          "[Asidenのシステム要件](https://asiden.ai/system-requirements/) — 最小・推奨PCと初回起動時のダウンロード。2026年9月10日更新。",
-          "[Asidenのプライバシー通知](https://asiden.ai/privacy/) — ローカルとクラウドのデータの流れ、提供元、保持。2026年10月8日更新。",
+          "[Asiden公式サイト](https://asiden.ai) — 製品説明、ダウンロード欄、要件、変更履歴。2026年12月7日確認。",
+          "[Asidenの料金](https://asiden.ai/pricing/) — アプリ価格、PlusとPremium、Sparks、アーリーアクセスの制限。2026年11月30日更新。",
+          "[Asidenのシステム要件](https://asiden.ai/system-requirements/) — 最小・推奨PCと初回起動時のダウンロード。2026年11月18日更新。",
+          "[Asidenのプライバシー通知](https://asiden.ai/privacy/) — ローカルとクラウドのデータの流れ、提供元、保持。2026年12月3日更新。",
           "[Asidenの安全性・危機対応プロトコル](https://asiden.ai/safety/) — 成人限定の利用と危機への対応。バージョン1.0、2026年8月1日。",
-          "[Asidenの利用規約](https://asiden.ai/terms/) — ライセンス条件、バージョン2.11、2026年10月17日。",
-          "[SteamのAsiden](https://store.steampowered.com/app/5130370/Asiden/) — 発売が「近日公開」と表示されたストアページ。2026年10月24日確認。"
+          "[Asidenの利用規約](https://asiden.ai/terms/) — ライセンス条件、バージョン2.12、2026年11月8日。",
+          "[SteamのAsiden](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=japanese) — アーリーアクセス版のストアページ。2026年12月7日確認。",
+          "[SteamのAsidenエンドユーザーライセンス契約](https://store.steampowered.com/eula/5130370_eula_0) — Steam版のライセンス条件、バージョン2.9、2026年9月5日。"
         ]
       },
       "relatedReading": {
@@ -1776,13 +1788,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-pt.webp",
     "title": "Análise do Asiden: companheiro de desktop com IA para Windows 11, local e com IA na nuvem opcional",
     "seoTitle": "Análise do Asiden: companheiro de IA no Windows 11",
-    "intro": "O Asiden é um companheiro de desktop com IA em acesso antecipado para Windows 11, da Asiden Labs Ltd, que o site descreve como um desenvolvedor solo. Segundo o criador, chat, memória, voz e visão de tela rodam localmente em uma GPU NVIDIA, com IA na nuvem paga opcional. Esta análise reflete o asiden.ai, suas páginas de preços, privacidade e segurança e o registro de alterações, conforme verificado em 24 de outubro de 2026.",
+    "intro": "O Asiden é um companheiro de desktop com IA em acesso antecipado para Windows 11, da Asiden Labs Ltd, que o site descreve como um desenvolvedor solo. Segundo o criador, chat, memória, voz e visão de tela rodam localmente em uma GPU NVIDIA, com IA na nuvem paga opcional. Esta análise reflete o asiden.ai, suas páginas de preços, privacidade e segurança e o registro de alterações, conforme verificado em 7 de dezembro de 2026.",
     "metaDescription": "Análise do Asiden: companheiro de desktop com IA para Windows 11, com personagens 3D e Live2D, chat e memória locais e IA na nuvem opcional.",
     "twitterDescription": "Análise do Asiden: um companheiro de IA para Windows 11 com código fechado e GPU NVIDIA. O que roda localmente, o que os planos na nuvem enviam para fora do PC, quanto custa e o que não foi verificado.",
     "audience": "Usuários de Windows 11 com GPU NVIDIA que querem saber quanto o Asiden custa, o que fica no PC, o que os planos na nuvem acrescentam e quais afirmações as fontes sustentam.",
@@ -1812,11 +1824,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "O Asiden mantém minhas conversas no meu PC?",
         "answer": "Segundo o criador, sim, no modo local: conversas, memórias e contexto de tela ficam no PC, e uma rota na nuvem só é usada se você ativá-la. Nada foi testado aqui.",
         "bullets": [
-          "Somente Windows 11 de 64 bits, com instalador assinado em [asiden.ai](https://asiden.ai); sem versão para Mac, Linux, celular ou Windows 10.",
+          "Somente Windows 11 de 64 bits, com instalador assinado do [asiden.ai](https://asiden.ai) ou como edição da Steam (acesso antecipado desde 15 de novembro de 2026); não há versão para Mac, Linux, celular nem Windows 10.",
           "O modo local exige uma GPU NVIDIA, 16 GB de RAM e o download de um modelo de 4-19 GB na primeira execução.",
           "O app é uma compra única; os planos na nuvem Plus e Premium são assinaturas mensais opcionais."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1894,14 +1906,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Criador: Asiden Labs Ltd, empresa registrada na Inglaterra e no País de Gales, descrita no próprio site como desenvolvedor solo; o produto é um software em acesso antecipado.",
-          "Ritmo: o registro de alterações vai da versão 0.24.0, de 7 de setembro de 2026, à versão 0.32.2, de 18 de outubro de 2026.",
+          "Ritmo: o registro de alterações vai da versão 0.24.0, de 7 de setembro de 2026, à versão 0.34.12, de 3 de dezembro de 2026.",
           "Personagens: quatro companheiros principais (Mei, Lily, Jae e Sasha), dez outros perfis de personalidade e um assistente de personalidade própria; Lily e Sasha também têm visual Live2D.",
-          "Steam: existe uma página na loja, mas o lançamento aparece como «em breve»; as edições do site e do Itch.io já podem ser compradas."
+          "Steam: segundo a página da loja, a edição da Steam está em acesso antecipado desde 15 de novembro de 2026, por US$ 9,99 na loja dos EUA; ela cobre o app local, e os recursos na nuvem usam Sparks pré-pagos comprados com a Carteira Steam. As edições do site e do Itch.io são compras separadas."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no asiden.ai e em suas páginas legais vinculadas, nos cabeçalhos de resposta do servidor de download e na página da loja Steam, consultados em 24 de outubro de 2026. Não houve uso prático, inspeção de rede nem benchmarks."
+            "text": "Esta análise se baseia no asiden.ai e em suas páginas legais vinculadas, e na página da loja Steam (incluindo o contrato de licença de usuário final da Steam), consultados em 7 de dezembro de 2026. Não houve uso prático, inspeção de rede nem benchmarks, e a versão da Steam não foi instalada."
           }
         ]
       },
@@ -1937,11 +1949,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plataforma": "Windows 11 (64 bits)",
-            "Onde obter": "[Instalador assinado](https://asiden.ai/#download), 4,09 GB; exige chave de licença paga"
+            "Onde obter": "[Instalador assinado](https://asiden.ai/#download), 4,18 GB; exige chave de licença paga"
           },
           {
             "Plataforma": "Steam",
-            "Onde obter": "[Página da loja](https://store.steampowered.com/app/5130370/Asiden/) (lançamento «em breve»)"
+            "Onde obter": "[Página da loja](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=brazilian) (acesso antecipado desde 15 de novembro de 2026; US$ 9,99 na loja dos EUA)"
           },
           {
             "Plataforma": "Itch.io",
@@ -1965,18 +1977,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plataforma": "Política de privacidade",
-            "Onde obter": "[Aviso de privacidade](https://asiden.ai/privacy/) (atualizado em 8 de outubro de 2026)"
+            "Onde obter": "[Aviso de privacidade](https://asiden.ai/privacy/) (atualizado em 3 de dezembro de 2026)"
           }
         ],
-        "note": "Versão analisada: 0.32.2, lançada em 18 de outubro de 2026, a entrada mais recente do registro de alterações (uma correção da assinatura do código). O instalador no servidor de download tem a mesma data, portanto é a atualização mais recente do app e não se aplica nenhum aviso de abandono. A configuração exige conexão com a internet; o requisito de GPU publicado é NVIDIA, e segundo o site o app verifica o seu hardware na primeira execução."
+        "note": "Versão analisada: 0.34.12, lançada em 3 de dezembro de 2026, a entrada mais recente do registro de alterações; portanto, nenhum aviso de abandono se aplica. A configuração exige conexão com a internet; o requisito de GPU publicado é NVIDIA, e o site diz que o app verifica seu hardware na primeira execução. Edição da Steam: segundo a página, o app base inclui o modelo menor Gemma 4 E2B, e um pacote opcional gratuito, o Enhanced Model Pack (Gemma 4 E4B), acrescenta cerca de 6,1 GB de arquivos de modelo baixados pela Steam."
       },
       "pricing": {
         "id": "pricing",
         "title": "Preços",
         "content": [
           "**O app custa US$ 10 uma única vez durante o acesso antecipado: uma compra, não uma assinatura nem um teste, com conversas locais ilimitadas depois.** O site chama isso de preço de acesso antecipado e diz que ele pode mudar, enquanto o que você já comprou continua seu.",
-          "Plus (US$ 15 por mês, 1.250 Sparks por renovação paga) e Premium (US$ 30 por mês, 3.000 Sparks) são opcionais e acrescentam chat, voz, visão e vídeo gerenciados na nuvem. Os Sparks pagam esses recursos na nuvem; o uso local não os gasta. Os planos pagos na nuvem são limitados a 100 assinantes durante o acesso antecipado, e o site lista preços apenas em dólares americanos.",
-          "A edição da Steam é descrita com Sparks pré-pagos comprados pela Steam em vez dos planos do site, e uma compra no Itch.io já cobre o app local."
+          "Plus (US$ 15 por mês, 4.000 Sparks por mês pago) e Premium (US$ 30 por mês, 9.600 Sparks) são opcionais e acrescentam chat, voz, visão e vídeo gerenciados na nuvem. Os Sparks pagam esses recursos na nuvem; o uso local não os gasta. Os planos pagos na nuvem são limitados a 100 assinantes durante o acesso antecipado, e o site lista preços apenas em dólares americanos.",
+          "A edição da Steam custa US$ 9,99 na loja dos EUA e cobre o app local. Os recursos na nuvem usam Sparks pré-pagos comprados com a Carteira Steam, segundo a página da Steam, sem assinatura, renovação automática nem recarga automática; a página da Steam indica, para as vozes na nuvem da ElevenLabs, uma cota separada de acesso antecipado de 30.000 caracteres por mês. Os termos no site do fabricante (versão 2.12) dizem que os planos de nuvem do site não podem ser conectados à edição da Steam, enquanto o contrato de licença hospedado na Steam (versão 2.9) diz que um plano existente elegível pode ser conectado; confira antes de comprar. Uma compra no Itch.io já cobre o app local."
         ]
       },
       "features": {
@@ -1998,8 +2010,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Política de privacidade e fluxo de dados",
         "content": [
-          "**O aviso de privacidade (atualizado pela última vez em 8 de outubro de 2026) diz que o Asiden é local por padrão: chat, memória e contexto de tela locais ficam no seu PC, e as informações só saem dele quando você escolhe um recurso de rede, como ativação, compra, chat na nuvem, voz na nuvem ou visão na nuvem.**",
-          "As solicitações gerenciadas na nuvem passam pelo proxy do criador, hospedado no Microsoft Azure no Reino Unido, até a Venice AI ou o OpenRouter e um provedor de modelos a jusante; a voz na nuvem vai para a ElevenLabs. Segundo o aviso, o proxy foi projetado para não guardar o conteúdo de prompts e respostas e o conteúdo das conversas não é usado para treinar os modelos do próprio criador, mas o aviso também diz que isso não é criptografia de ponta a ponta e que os provedores aplicam a própria retenção. Uma solicitação na nuvem pode incluir memórias salvas relevantes e, se você ativou, uma captura de tela selecionada. A visão de tela local fica desligada até você ativá-la, e a visão na nuvem fica desligada por padrão."
+          "**O aviso de privacidade (atualizado pela última vez em 3 de dezembro de 2026) diz que o Asiden é local por padrão: chat, memória e contexto de tela locais ficam no seu PC, e as informações só saem dele quando você escolhe um recurso de rede, como ativação, compra, chat na nuvem, voz na nuvem ou visão na nuvem.**",
+          "As solicitações gerenciadas na nuvem passam pelo proxy do criador, hospedado no Microsoft Azure no Reino Unido, até a Venice AI ou o OpenRouter e um provedor de modelos a jusante; a voz na nuvem vai para a ElevenLabs. Segundo o aviso, o proxy foi projetado para não guardar o conteúdo de prompts e respostas e o conteúdo das conversas não é usado para treinar os modelos do próprio criador, mas o aviso também diz que isso não é criptografia de ponta a ponta e que os provedores aplicam a própria retenção. Uma solicitação na nuvem pode incluir memórias salvas relevantes e, se você ativou, uma captura de tela selecionada. A visão de tela local fica desligada até você ativá-la, e a visão na nuvem fica desligada por padrão. A edição da Steam difere em um ponto: segundo o aviso de privacidade (atualizado em 3 de dezembro de 2026), ela conecta a carteira de Sparks ao iniciar, inclusive quando o chat local está selecionado, usando seu ID da Steam, a comprovação de que você possui o app, um tíquete de autenticação de curta duração e um identificador de instalação, que o serviço do fabricante verifica com a Steam. Nas compras de Sparks, a Steam recebe o endereço IP da sua conexão para verificar a compra. Segundo a página da Steam, não é preciso uma conta Asiden separada para o uso local."
         ],
         "callouts": [
           {
@@ -2025,7 +2037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Privacidade na prática.** As afirmações vêm do aviso e do site do criador; nenhum tráfego de rede foi inspecionado e nenhuma auditoria independente foi encontrada.",
           "**Placas AMD e Intel.** O requisito publicado é uma GPU NVIDIA; o site diz apenas que o app mede o seu hardware na primeira execução.",
           "**Página do Itch.io.** Ela é vinculada no site, mas estava atrás de uma verificação anti-bots e não foi lida.",
-          "**Edição da Steam.** A página da loja indica o lançamento como «em breve», então a versão da Steam e seu sistema de créditos ainda não podem ser verificados.",
+          "**Edição da Steam.** A página da loja e o contrato de licença da Steam foram lidos, mas a versão da Steam não foi instalada; os preços dos pacotes de Sparks, o número da build da Steam e as notícias da Steam não constavam nas páginas lidas, e a página da Steam indica apenas inglês, enquanto o site menciona 12 idiomas do app.",
           "**Código-fonte e assinatura.** O app é de código fechado, sem repositório público; o instalador é descrito como assinado e com soma de verificação publicada, mas nenhum dos dois foi verificado aqui.",
           "**Recursos de segurança.** A página de segurança descreve verificações de crise no dispositivo e uma resposta fixa; sua eficácia não foi testada, e o app não é um terapeuta nem um serviço de emergência."
         ]
@@ -2072,7 +2084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Asiden está na Steam?",
-            "a": "Existe uma página na Steam, mas o lançamento aparece como «em breve». Ela descreve uma edição de compra única com créditos opcionais de nuvem pré-pagos."
+            "a": "Sim. A edição da Steam está em acesso antecipado desde 15 de novembro de 2026, por US$ 9,99 na loja dos EUA. Segundo a página da loja, ela cobre o app local, usa Sparks pré-pagos comprados com a Carteira Steam para os recursos opcionais na nuvem e não exige conta Asiden separada para o uso local. A página da Steam indica a Asiden Labs LTD como desenvolvedora e o Windows 11 como única plataforma."
           },
           {
             "q": "O Asiden é adequado para crianças?",
@@ -2089,13 +2101,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Asiden](https://asiden.ai) — descrição do produto, área de download, requisitos e registro de alterações, consultados em 24 de outubro de 2026.",
-          "[Preços do Asiden](https://asiden.ai/pricing/) — preço do app, planos Plus e Premium, Sparks e limites do acesso antecipado; atualizado em 17 de outubro de 2026.",
-          "[Requisitos de sistema do Asiden](https://asiden.ai/system-requirements/) — PC mínimo e recomendado e o download da primeira execução; atualizado em 10 de setembro de 2026.",
-          "[Aviso de privacidade do Asiden](https://asiden.ai/privacy/) — fluxo de dados local e na nuvem, provedores e retenção; atualizado pela última vez em 8 de outubro de 2026.",
+          "[Site do Asiden](https://asiden.ai) — descrição do produto, área de download, requisitos e registro de alterações, consultados em 7 de dezembro de 2026.",
+          "[Preços do Asiden](https://asiden.ai/pricing/) — preço do app, planos Plus e Premium, Sparks e limites do acesso antecipado; atualizado em 30 de novembro de 2026.",
+          "[Requisitos de sistema do Asiden](https://asiden.ai/system-requirements/) — PC mínimo e recomendado e o download da primeira execução; atualizado em 18 de novembro de 2026.",
+          "[Aviso de privacidade do Asiden](https://asiden.ai/privacy/) — fluxo de dados local e na nuvem, provedores e retenção; atualizado pela última vez em 3 de dezembro de 2026.",
           "[Protocolo de segurança e crise do Asiden](https://asiden.ai/safety/) — uso apenas por adultos e tratamento de crises; versão 1.0, 1º de agosto de 2026.",
-          "[Termos de uso do Asiden](https://asiden.ai/terms/) — termos de licença, versão 2.11, 17 de outubro de 2026.",
-          "[Asiden na Steam](https://store.steampowered.com/app/5130370/Asiden/) — página da loja com lançamento «em breve», consultada em 24 de outubro de 2026."
+          "[Termos de uso do Asiden](https://asiden.ai/terms/) — termos de licença, versão 2.12, 8 de novembro de 2026.",
+          "[Asiden na Steam](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=brazilian) — página da loja da edição em acesso antecipado, consultada em 7 de dezembro de 2026.",
+          "[Contrato de licença de usuário final do Asiden na Steam](https://store.steampowered.com/eula/5130370_eula_0) — termos de licença da edição da Steam, versão 2.9, 5 de setembro de 2026."
         ]
       },
       "relatedReading": {
@@ -2114,13 +2127,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-ar.webp",
     "title": "مراجعة Asiden: رفيق ذكاء اصطناعي لسطح مكتب Windows 11 بتشغيل محلي وذكاء سحابي اختياري",
     "seoTitle": "مراجعة Asiden: رفيق ذكاء اصطناعي لـ Windows 11 محلي",
-    "intro": "Asiden رفيق ذكاء اصطناعي لسطح مكتب Windows 11 في مرحلة الوصول المبكر من شركة Asiden Labs Ltd، ويصفها موقعها بأنها مطوّر منفرد. بحسب الجهة المطوّرة، تعمل المحادثة والذاكرة والصوت ورؤية الشاشة محلياً على بطاقة رسوميات NVIDIA، مع ذكاء اصطناعي سحابي مدفوع اختياري. تعكس هذه المراجعة موقع asiden.ai وصفحات الأسعار والخصوصية والسلامة وسجل التغييرات، كما فُحصت في 24 أكتوبر 2026.",
+    "intro": "Asiden رفيق ذكاء اصطناعي لسطح مكتب Windows 11 في مرحلة الوصول المبكر من شركة Asiden Labs Ltd، ويصفها موقعها بأنها مطوّر منفرد. بحسب الجهة المطوّرة، تعمل المحادثة والذاكرة والصوت ورؤية الشاشة محلياً على بطاقة رسوميات NVIDIA، مع ذكاء اصطناعي سحابي مدفوع اختياري. تعكس هذه المراجعة موقع asiden.ai وصفحات الأسعار والخصوصية والسلامة وسجل التغييرات، كما فُحصت في 7 ديسمبر 2026.",
     "metaDescription": "مراجعة Asiden: رفيق ذكاء اصطناعي لسطح مكتب Windows 11 بشخصيات 3D وLive2D ومحادثة وذاكرة محليتين وذكاء سحابي اختياري. وما لم يُتحقق منه.",
     "twitterDescription": "مراجعة Asiden: رفيق ذكاء اصطناعي مغلق المصدر لـ Windows 11 وبطاقات NVIDIA. ما يعمل محلياً وما ترسله الخطط السحابية خارج الحاسوب وتكلفته وما لم يُتحقق منه.",
     "audience": "مستخدمو Windows 11 الذين يملكون بطاقة NVIDIA ويريدون معرفة تكلفة Asiden وما يبقى على الحاسوب وما تضيفه الخطط السحابية وأي الادعاءات تدعمها المصادر.",
@@ -2150,11 +2163,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "هل يُبقي Asiden محادثاتي على حاسوبي؟",
         "answer": "بحسب الجهة المطوّرة، نعم في الوضع المحلي: تبقى المحادثات والذكريات وسياق الشاشة على الحاسوب، ولا يُستخدم مسار سحابي إلا إذا فعّلته. لم يُختبر شيء هنا.",
         "bullets": [
-          "يعمل على Windows 11 بنظام 64 بت فقط، بمثبّت موقّع من [asiden.ai](https://asiden.ai)؛ لا توجد نسخة لـ Mac أو Linux أو الهاتف أو Windows 10.",
+          "نظام Windows 11 بإصدار 64 بت فقط، عبر مثبّت موقّع من [asiden.ai](https://asiden.ai) أو عبر نسخة Steam (وصول مبكر منذ 15 نوفمبر 2026)؛ ولا توجد نسخة لأنظمة Mac أو Linux أو الهاتف أو Windows 10.",
           "يحتاج الوضع المحلي إلى بطاقة NVIDIA وذاكرة RAM بسعة 16 GB وتنزيل نموذج بحجم 4-19 GB عند التشغيل الأول.",
           "التطبيق يُشترى مرة واحدة، أما الخطتان السحابيتان Plus وPremium فاشتراكان شهريان اختياريان."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2232,14 +2245,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "الجهة المطوّرة: Asiden Labs Ltd، شركة مسجّلة في إنجلترا وويلز، ويصفها موقعها بأنها مطوّر منفرد؛ والمنتج برنامج في مرحلة الوصول المبكر.",
-          "وتيرة التحديث: يمتد سجل التغييرات من الإصدار 0.24.0 في 7 سبتمبر 2026 إلى الإصدار 0.32.2 في 18 أكتوبر 2026.",
+          "وتيرة التحديث: يمتد سجل التغييرات من الإصدار 0.24.0 في 7 سبتمبر 2026 إلى الإصدار 0.34.12 في 3 ديسمبر 2026.",
           "الشخصيات: أربعة رفقاء رئيسيين (Mei وLily وJae وSasha)، وعشرة قوالب شخصية إضافية، ومعالج لشخصية مخصصة؛ ولـ Lily وSasha مظهر Live2D أيضاً.",
-          "Steam: توجد صفحة متجر لكن موعد الإصدار معروض بعبارة «قريباً»؛ ويمكن شراء نسختَي الموقع وItch.io الآن."
+          "Steam: بحسب صفحة المتجر، نسخة Steam في مرحلة الوصول المبكر منذ 15 نوفمبر 2026 بسعر 9.99 دولاراً في المتجر الأمريكي؛ وهي تشمل التطبيق المحلي، وتستخدم الميزات السحابية وحدات Sparks مسبقة الدفع تُشترى عبر محفظة Steam. أما نسختا الموقع وItch.io فهما عمليتا شراء منفصلتان."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى asiden.ai وصفحاته القانونية المرتبطة وترويسات استجابة خادم التنزيل وصفحة متجر Steam، كما فُحصت في 24 أكتوبر 2026. ولم تتضمن استخداماً عملياً ولا فحصاً للشبكة ولا اختبارات أداء."
+            "text": "تستند هذه المراجعة إلى asiden.ai وصفحاته القانونية المرتبطة وصفحة متجر Steam (بما فيها اتفاقية ترخيص المستخدم النهائي في Steam)، كما فُحصت في 7 ديسمبر 2026. ولم تتضمن استخداماً عملياً ولا فحصاً للشبكة ولا اختبارات أداء، ولم تُثبَّت نسخة Steam."
           }
         ]
       },
@@ -2275,11 +2288,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "المنصة": "Windows 11 (64 بت)",
-            "مكان الحصول عليه": "[مثبّت موقّع](https://asiden.ai/#download)، 4.09 GB؛ يلزم مفتاح ترخيص مدفوع"
+            "مكان الحصول عليه": "[مثبّت موقّع](https://asiden.ai/#download)، 4.18 GB؛ يلزم مفتاح ترخيص مدفوع"
           },
           {
             "المنصة": "Steam",
-            "مكان الحصول عليه": "[صفحة المتجر](https://store.steampowered.com/app/5130370/Asiden/) (الإصدار «قريباً»)"
+            "مكان الحصول عليه": "[صفحة المتجر](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=arabic) (وصول مبكر منذ 15 نوفمبر 2026؛ 9.99 دولاراً في المتجر الأمريكي)"
           },
           {
             "المنصة": "Itch.io",
@@ -2303,18 +2316,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "المنصة": "سياسة الخصوصية",
-            "مكان الحصول عليه": "[إشعار الخصوصية](https://asiden.ai/privacy/) (محدّث في 8 أكتوبر 2026)"
+            "مكان الحصول عليه": "[إشعار الخصوصية](https://asiden.ai/privacy/) (محدّث في 3 ديسمبر 2026)"
           }
         ],
-        "note": "الإصدار المراجَع: 0.32.2 الذي صدر في 18 أكتوبر 2026، وهو أحدث إدخال في سجل التغييرات (إصلاح لتوقيع الشيفرة). يحمل المثبّت على خادم التنزيل التاريخ نفسه، لذا فهو آخر تحديث للتطبيق ولا ينطبق تحذير التوقف عن الصيانة. يحتاج الإعداد إلى اتصال بالإنترنت؛ والمتطلب المنشور للبطاقة الرسومية هو NVIDIA، ويقول الموقع إن التطبيق يفحص عتادك عند التشغيل الأول."
+        "note": "الإصدار المراجَع: 0.34.12 الذي صدر في 3 ديسمبر 2026، وهو أحدث إدخال في سجل التغييرات، لذا لا ينطبق تحذير التوقف عن الصيانة. يحتاج الإعداد إلى اتصال بالإنترنت؛ ومتطلب بطاقة الرسوميات المنشور هو NVIDIA، ويقول الموقع إن التطبيق يفحص عتادك عند أول تشغيل. نسخة Steam: بحسب صفحتها يتضمن التطبيق الأساسي النموذج الأصغر Gemma 4 E2B، وتتوفر حزمة اختيارية مجانية هي Enhanced Model Pack (Gemma 4 E4B) تضيف نحو 6.1 GB من ملفات النموذج تُنزَّل عبر Steam."
       },
       "pricing": {
         "id": "pricing",
         "title": "الأسعار",
         "content": [
           "**يكلّف التطبيق 10 دولارات مرة واحدة خلال الوصول المبكر: شراء لا اشتراك ولا نسخة تجريبية، مع محادثات محلية غير محدودة بعد ذلك.** يسمّي الموقع هذا سعر الوصول المبكر ويقول إنه قد يتغير، مع بقاء ما اشتريته ملكاً لك.",
-          "خطتا Plus (15 دولاراً شهرياً، و1,250 وحدة Sparks لكل تجديد مدفوع) وPremium (30 دولاراً شهرياً، و3,000 وحدة Sparks) اختياريتان وتضيفان محادثة وصوتاً ورؤية وفيديو سحابية مُدارة. تدفع وحدات Sparks مقابل هذه الميزات السحابية، ولا يستهلكها الاستخدام المحلي. الخطط السحابية المدفوعة محدودة بـ 100 مشترك خلال الوصول المبكر، ويعرض الموقع الأسعار بالدولار الأمريكي فقط.",
-          "تُوصف نسخة Steam بأنها تستخدم وحدات Sparks مسبقة الدفع تُشترى عبر Steam بدلاً من خطط الموقع، ويغطي الشراء من Itch.io التطبيق المحلي أصلاً."
+          "خطتا Plus (15 دولاراً شهرياً، و4,000 وحدة Sparks لكل شهر مدفوع) وPremium (30 دولاراً شهرياً، و9,600 وحدة Sparks) اختياريتان وتضيفان محادثة وصوتاً ورؤية وفيديو سحابية مُدارة. تدفع وحدات Sparks مقابل هذه الميزات السحابية، ولا يستهلكها الاستخدام المحلي. الخطط السحابية المدفوعة محدودة بـ 100 مشترك خلال الوصول المبكر، ويعرض الموقع الأسعار بالدولار الأمريكي فقط.",
+          "تبلغ تكلفة نسخة Steam 9.99 دولاراً في المتجر الأمريكي، وتشمل التطبيق المحلي. وتستخدم ميزاتها السحابية وحدات Sparks مسبقة الدفع تُشترى عبر محفظة Steam، وبحسب صفحة Steam دون اشتراك أو تجديد تلقائي أو شحن تلقائي؛ وتذكر صفحة Steam حصة وصول مبكر منفصلة قدرها 30,000 حرف شهرياً لأصوات ElevenLabs السحابية. وتقول شروط موقع الصانع (الإصدار 2.12) إن خطط الموقع السحابية لا يمكن ربطها بنسخة Steam، بينما تقول اتفاقية الترخيص المستضافة على Steam (الإصدار 2.9) إن الخطة القائمة المؤهلة يمكن ربطها؛ لذا تحقق قبل الشراء. ويغطي الشراء من Itch.io التطبيق المحلي أصلاً."
         ]
       },
       "features": {
@@ -2336,8 +2349,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "سياسة الخصوصية وتدفق البيانات",
         "content": [
-          "**يقول إشعار الخصوصية (آخر تحديث في 8 أكتوبر 2026) إن Asiden محلي افتراضياً: تبقى المحادثة والذاكرة وسياق الشاشة المحلية على حاسوبك، ولا تغادره المعلومات إلا عندما تختار ميزة تستخدم الشبكة مثل التفعيل أو الشراء أو المحادثة السحابية أو الصوت السحابي أو الرؤية السحابية.**",
-          "تمر الطلبات السحابية المُدارة عبر وكيل الجهة المطوّرة المستضاف على Microsoft Azure في المملكة المتحدة إلى Venice AI أو OpenRouter ثم إلى مزوّد النموذج اللاحق؛ ويذهب الصوت السحابي إلى ElevenLabs. يقول الإشعار إن الوكيل مصمَّم لعدم حفظ محتوى الأوامر والردود وإن محتوى المحادثات لا يُستخدم لتدريب نماذج الجهة المطوّرة نفسها، لكنه يقول أيضاً إن هذا ليس تشفيراً من طرف إلى طرف وإن المزوّدين يطبقون سياسات الاحتفاظ الخاصة بهم. قد يتضمن الطلب السحابي ذكريات محفوظة ذات صلة، ولقطة شاشة مختارة إذا فعّلت ذلك. رؤية الشاشة المحلية متوقفة حتى تفعّلها، والرؤية السحابية متوقفة افتراضياً."
+          "**يقول إشعار الخصوصية (آخر تحديث في 3 ديسمبر 2026) إن Asiden محلي افتراضياً: تبقى المحادثة والذاكرة وسياق الشاشة المحلية على حاسوبك، ولا تغادره المعلومات إلا عندما تختار ميزة تستخدم الشبكة مثل التفعيل أو الشراء أو المحادثة السحابية أو الصوت السحابي أو الرؤية السحابية.**",
+          "تمر الطلبات السحابية المُدارة عبر وكيل الجهة المطوّرة المستضاف على Microsoft Azure في المملكة المتحدة إلى Venice AI أو OpenRouter ثم إلى مزوّد النموذج اللاحق؛ ويذهب الصوت السحابي إلى ElevenLabs. يقول الإشعار إن الوكيل مصمَّم لعدم حفظ محتوى الأوامر والردود وإن محتوى المحادثات لا يُستخدم لتدريب نماذج الجهة المطوّرة نفسها، لكنه يقول أيضاً إن هذا ليس تشفيراً من طرف إلى طرف وإن المزوّدين يطبقون سياسات الاحتفاظ الخاصة بهم. قد يتضمن الطلب السحابي ذكريات محفوظة ذات صلة، ولقطة شاشة مختارة إذا فعّلت ذلك. رؤية الشاشة المحلية متوقفة حتى تفعّلها، والرؤية السحابية متوقفة افتراضياً. تختلف نسخة Steam في نقطة واحدة: بحسب إشعار الخصوصية (المحدّث في 3 ديسمبر 2026)، تربط محفظة Sparks تلقائياً عند التشغيل، حتى عند اختيار المحادثة المحلية، باستخدام معرّف Steam الخاص بك والتحقق من امتلاكك التطبيق وتذكرة مصادقة قصيرة الأجل ومعرّف التثبيت، وتتحقق خدمة الصانع منها لدى Steam. وعند شراء وحدات Sparks تتلقى Steam عنوان IP لاتصالك للتحقق من الشراء. وبحسب صفحة Steam، لا يلزم حساب Asiden منفصل للاستخدام المحلي."
         ],
         "callouts": [
           {
@@ -2363,7 +2376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الخصوصية عملياً.** تأتي العبارات من إشعار الجهة المطوّرة وموقعها؛ لم تُفحص حركة الشبكة ولم يُعثر على تدقيق مستقل.",
           "**بطاقات AMD وIntel.** المتطلب المنشور هو بطاقة NVIDIA؛ ويقول الموقع فقط إن التطبيق يقيس عتادك عند التشغيل الأول.",
           "**صفحة Itch.io.** هي مرتبطة من الموقع لكنها كانت خلف فحص للروبوتات فلم تُقرأ.",
-          "**نسخة Steam.** تعرض صفحة المتجر الإصدار بعبارة «قريباً»، فلا يمكن بعد التحقق من نسخة Steam ونظام رصيدها.",
+          "**نسخة Steam.** قُرئت صفحة المتجر واتفاقية ترخيص Steam، لكن لم تُثبَّت نسخة Steam؛ ولم تظهر في الصفحات المقروءة أسعار حزم Sparks ولا رقم إصدار Steam ولا أخبار Steam، وتذكر صفحة Steam الإنجليزية فقط بينما يذكر الموقع 12 لغة للتطبيق.",
           "**الشيفرة المصدرية والتوقيع.** التطبيق مغلق المصدر ولا مستودع عاماً له؛ ويُوصف المثبّت بأنه موقّع بمجموع تحقق منشور، لكن لم يُتحقق من أي منهما هنا.",
           "**ميزات السلامة.** تصف صفحة السلامة فحوص الأزمات على الجهاز واستجابة ثابتة؛ ولم تُختبر فعاليتها، والتطبيق ليس معالجاً نفسياً ولا خدمة طوارئ."
         ]
@@ -2410,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل Asiden على Steam؟",
-            "a": "توجد صفحة على Steam لكن الإصدار معروض بعبارة «قريباً». وتصف نسخة تُشترى لمرة واحدة مع رصيد سحابي اختياري مسبق الدفع."
+            "a": "نعم. نسخة Steam في مرحلة الوصول المبكر منذ 15 نوفمبر 2026 بسعر 9.99 دولاراً في المتجر الأمريكي. وبحسب صفحة المتجر تشمل التطبيق المحلي، وتستخدم وحدات Sparks مسبقة الدفع تُشترى عبر محفظة Steam للميزات السحابية الاختيارية، ولا تتطلب حساب Asiden منفصلاً للاستخدام المحلي. وتذكر صفحة Steam أن المطوّر هو Asiden Labs LTD وأن المنصة الوحيدة هي Windows 11."
           },
           {
             "q": "هل Asiden مناسب للأطفال؟",
@@ -2427,13 +2440,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Asiden](https://asiden.ai) — وصف المنتج وقسم التنزيل والمتطلبات وسجل التغييرات، فُحصت في 24 أكتوبر 2026.",
-          "[أسعار Asiden](https://asiden.ai/pricing/) — سعر التطبيق وخطتا Plus وPremium ووحدات Sparks وحدود الوصول المبكر؛ محدّثة في 17 أكتوبر 2026.",
-          "[متطلبات نظام Asiden](https://asiden.ai/system-requirements/) — الحاسوب الأدنى والموصى به وتنزيل التشغيل الأول؛ محدّثة في 10 سبتمبر 2026.",
-          "[إشعار خصوصية Asiden](https://asiden.ai/privacy/) — تدفق البيانات محلياً وسحابياً والمزوّدون والاحتفاظ؛ آخر تحديث في 8 أكتوبر 2026.",
+          "[موقع Asiden](https://asiden.ai) — وصف المنتج وقسم التنزيل والمتطلبات وسجل التغييرات، فُحصت في 7 ديسمبر 2026.",
+          "[أسعار Asiden](https://asiden.ai/pricing/) — سعر التطبيق وخطتا Plus وPremium ووحدات Sparks وحدود الوصول المبكر؛ محدّثة في 30 نوفمبر 2026.",
+          "[متطلبات نظام Asiden](https://asiden.ai/system-requirements/) — الحاسوب الأدنى والموصى به وتنزيل التشغيل الأول؛ محدّثة في 18 نوفمبر 2026.",
+          "[إشعار خصوصية Asiden](https://asiden.ai/privacy/) — تدفق البيانات محلياً وسحابياً والمزوّدون والاحتفاظ؛ آخر تحديث في 3 ديسمبر 2026.",
           "[بروتوكول السلامة والأزمات في Asiden](https://asiden.ai/safety/) — الاستخدام للبالغين فقط والتعامل مع الأزمات؛ الإصدار 1.0، 1 أغسطس 2026.",
-          "[شروط استخدام Asiden](https://asiden.ai/terms/) — شروط الترخيص، الإصدار 2.11، 17 أكتوبر 2026.",
-          "[Asiden على Steam](https://store.steampowered.com/app/5130370/Asiden/) — صفحة متجر تعرض الإصدار بعبارة «قريباً»، فُحصت في 24 أكتوبر 2026."
+          "[شروط استخدام Asiden](https://asiden.ai/terms/) — شروط الترخيص، الإصدار 2.12، 8 نوفمبر 2026.",
+          "[Asiden على Steam](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=arabic) — صفحة متجر نسخة الوصول المبكر، فُحصت في 7 ديسمبر 2026.",
+          "[اتفاقية ترخيص المستخدم النهائي لـ Asiden على Steam](https://store.steampowered.com/eula/5130370_eula_0) — شروط ترخيص نسخة Steam، الإصدار 2.9، 5 سبتمبر 2026."
         ]
       },
       "relatedReading": {
@@ -2452,13 +2466,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-zh.webp",
     "title": "Asiden 评测：支持本地运行、可选云端 AI 的 Windows 11 AI 桌面伴侣",
     "seoTitle": "Asiden 评测：Windows 11 AI 桌面伴侣",
-    "intro": "Asiden 是 Asiden Labs Ltd 推出的 Windows 11 AI 桌面伴侣，目前处于抢先体验阶段，其官网称自己是独立开发者。据开发方称，聊天、记忆、语音和屏幕视觉可在 NVIDIA 显卡上本地运行，付费云端 AI 为可选项。本评测基于 2026 年 10 月 24 日查看的 asiden.ai、定价、隐私和安全页面以及更新日志。",
+    "intro": "Asiden 是 Asiden Labs Ltd 推出的 Windows 11 AI 桌面伴侣，目前处于抢先体验阶段，其官网称自己是独立开发者。据开发方称，聊天、记忆、语音和屏幕视觉可在 NVIDIA 显卡上本地运行，付费云端 AI 为可选项。本评测基于 2026 年 12 月 7 日查看的 asiden.ai、定价、隐私和安全页面以及更新日志。",
     "metaDescription": "Asiden 评测：支持 3D 与 Live2D 角色、本地聊天和记忆、可选云端 AI 的 Windows 11 AI 桌面伴侣。开发方怎么说，哪些内容未经核实。",
     "twitterDescription": "Asiden 评测：面向 NVIDIA 显卡的闭源 Windows 11 AI 伴侣。哪些功能在本地运行、云端套餐会把什么发送出 PC、价格如何，以及哪些内容未核实。",
     "audience": "使用 NVIDIA 显卡的 Windows 11 用户，想了解 Asiden 的价格、哪些数据留在 PC 上、云端套餐增加了什么，以及各来源能证实哪些说法。",
@@ -2488,11 +2502,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Asiden 会把我的对话保留在 PC 上吗？",
         "answer": "据开发方称，本地模式下会：对话、记忆和屏幕上下文都留在 PC 上，只有你主动开启时才会使用云端路径。本评测没有测试这一点。",
         "bullets": [
-          "仅支持 64 位 Windows 11，从 [asiden.ai](https://asiden.ai) 获取已签名的安装程序；没有 Mac、Linux、手机或 Windows 10 版本。",
+          "仅支持 64 位 Windows 11，可通过 [asiden.ai](https://asiden.ai) 的签名安装程序获取，也可使用 Steam 版（自 2026 年 11 月 15 日起抢先体验）；没有 Mac、Linux、手机或 Windows 10 版本。",
           "本地模式需要 NVIDIA 显卡、16 GB 内存，并在首次运行时下载 4-19 GB 的模型。",
           "应用为一次性买断；云端套餐 Plus 和 Premium 是可选的月度订阅。"
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2570,14 +2584,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "开发方：Asiden Labs Ltd，在英格兰和威尔士注册的公司，官网称其为独立开发者；产品属于抢先体验软件。",
-          "更新节奏：更新日志从 2026 年 9 月 7 日的 0.24.0 版本一直列到 2026 年 10 月 18 日的 0.32.2 版本。",
+          "更新节奏：更新日志从 2026 年 9 月 7 日的 0.24.0 版本一直列到 2026 年 12 月 3 日的 0.34.12 版本。",
           "角色：四位主打伴侣（Mei、Lily、Jae 和 Sasha）、另外十种性格预设，以及自定义性格向导；Lily 和 Sasha 还有 Live2D 外观。",
-          "Steam：已有商店页面，但发售时间标为“即将推出”；官网版和 Itch.io 版现在即可购买。"
+          "Steam：据商店页面，Steam 版自 2026 年 11 月 15 日起开放抢先体验，美国商店售价 9.99 美元；它包含本地应用，云端功能使用通过 Steam 钱包购买的预付 Sparks。官网版和 Itch.io 版是各自独立的购买。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "本评测基于 2026 年 10 月 24 日查看的 asiden.ai 及其链接的法律页面、下载服务器的响应头和 Steam 商店页面。没有进行实际使用、网络抓包或基准测试。"
+            "text": "本评测基于 2026 年 12 月 7 日查看的 asiden.ai 及其链接的法律页面，以及 Steam 商店页面（包括 Steam 最终用户许可协议）。没有进行实际使用、网络抓包或基准测试，也没有安装 Steam 版。"
           }
         ]
       },
@@ -2613,11 +2627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "平台": "Windows 11（64 位）",
-            "获取方式": "[已签名安装程序](https://asiden.ai/#download)，4.09 GB；需要付费许可证密钥"
+            "获取方式": "[已签名安装程序](https://asiden.ai/#download)，4.18 GB；需要付费许可证密钥"
           },
           {
             "平台": "Steam",
-            "获取方式": "[商店页面](https://store.steampowered.com/app/5130370/Asiden/)（发售标为“即将推出”）"
+            "获取方式": "[商店页面](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=schinese)（自 2026 年 11 月 15 日起抢先体验；美国商店 9.99 美元）"
           },
           {
             "平台": "Itch.io",
@@ -2641,18 +2655,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "平台": "隐私政策",
-            "获取方式": "[隐私声明](https://asiden.ai/privacy/)（2026 年 10 月 8 日更新）"
+            "获取方式": "[隐私声明](https://asiden.ai/privacy/)（2026 年 12 月 3 日更新）"
           }
         ],
-        "note": "评测版本：0.32.2，发布于 2026 年 10 月 18 日，是更新日志中最新的一条（修复代码签名）。下载服务器上的安装程序日期与之相同，因此这是该应用最近一次更新，不适用“已停止维护”警告。设置过程需要联网；公布的显卡要求为 NVIDIA，官网称应用会在首次运行时检测你的硬件。"
+        "note": "评测版本：0.34.12，发布于 2026 年 12 月 3 日，是更新日志中最新的一条，因此不适用“已停止维护”警告。设置过程需要联网；公布的显卡要求为 NVIDIA，官网称应用会在首次运行时检测你的硬件。Steam 版：据 Steam 页面，基础应用包含较小的 Gemma 4 E2B 模型，另有可选的免费 Enhanced Model Pack（Gemma 4 E4B），通过 Steam 额外下载约 6.1 GB 的模型文件。"
       },
       "pricing": {
         "id": "pricing",
         "title": "价格",
         "content": [
           "**应用在抢先体验期间一次性收费 10 美元：这是买断，不是订阅或试用，此后本地对话不限量。** 官网称这是抢先体验价格，可能调整，但已购买的内容仍然有效。",
-          "Plus（每月 15 美元，每次付费续订 1,250 Sparks）和 Premium（每月 30 美元，3,000 Sparks）为可选项，增加托管的云端聊天、语音、视觉和视频。Sparks 用于支付这些云端功能，本地使用不消耗。抢先体验期间，付费云端套餐限 100 名订阅者，官网仅以美元标价。",
-          "Steam 版据称使用通过 Steam 购买的预付 Sparks，而不是官网套餐；在 Itch.io 购买已涵盖本地应用。"
+          "Plus（每月 15 美元，每个付费月 4,000 Sparks）和 Premium（每月 30 美元，9,600 Sparks）为可选项，增加托管的云端聊天、语音、视觉和视频。Sparks 用于支付这些云端功能，本地使用不消耗。抢先体验期间，付费云端套餐限 100 名订阅者，官网仅以美元标价。",
+          "Steam 版在美国商店售价 9.99 美元，包含本地应用。其云端功能使用通过 Steam 钱包购买的预付 Sparks，据 Steam 页面，没有订阅、自动续订或自动充值；Steam 页面为 ElevenLabs 云端语音列出了每月 30,000 个字符的单独抢先体验额度。厂商官网条款（2.12 版）称官网的云端套餐无法连接到 Steam 版，而 Steam 上托管的最终用户许可协议（2.9 版）称符合条件的现有套餐可以连接，因此购买前请先确认。在 Itch.io 购买已涵盖本地应用。"
         ]
       },
       "features": {
@@ -2674,8 +2688,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私政策与数据流向",
         "content": [
-          "**隐私声明（最后更新于 2026 年 10 月 8 日）称 Asiden 默认在本地运行：本地聊天、记忆和屏幕上下文留在你的 PC 上，只有当你选择需要联网的功能（如激活、购买、云端聊天、云端语音或云端视觉）时，信息才会离开 PC。**",
-          "托管的云端请求会经由开发方部署在英国 Microsoft Azure 上的代理，发送到 Venice AI 或 OpenRouter 以及下游模型提供方；云端语音发送到 ElevenLabs。声明称，该代理的设计不保存提示词或回复内容，对话内容也不会用于训练开发方自己的模型，但同时说明这不是端到端加密，且各提供方适用各自的数据保留规则。云端请求可能包含相关的已保存记忆，以及（若你启用）所选的屏幕截图。本地屏幕视觉在你启用前处于关闭状态，云端视觉默认关闭。"
+          "**隐私声明（最后更新于 2026 年 12 月 3 日）称 Asiden 默认在本地运行：本地聊天、记忆和屏幕上下文留在你的 PC 上，只有当你选择需要联网的功能（如激活、购买、云端聊天、云端语音或云端视觉）时，信息才会离开 PC。**",
+          "托管的云端请求会经由开发方部署在英国 Microsoft Azure 上的代理，发送到 Venice AI 或 OpenRouter 以及下游模型提供方；云端语音发送到 ElevenLabs。声明称，该代理的设计不保存提示词或回复内容，对话内容也不会用于训练开发方自己的模型，但同时说明这不是端到端加密，且各提供方适用各自的数据保留规则。云端请求可能包含相关的已保存记忆，以及（若你启用）所选的屏幕截图。本地屏幕视觉在你启用前处于关闭状态，云端视觉默认关闭。Steam 版有一点不同：据隐私声明（2026 年 12 月 3 日更新），即使选择本地聊天，它也会在启动时自动连接 Sparks 钱包，使用你的 Steam ID、应用拥有权验证、短期有效的身份验证票据和安装标识符，厂商的服务会向 Steam 验证这些信息。购买 Sparks 时，Steam 会收到你的连接 IP 地址以核实购买。据 Steam 页面，本地使用无需单独的 Asiden 账户。"
         ],
         "callouts": [
           {
@@ -2701,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**隐私的实际情况。** 相关说法来自开发方的声明和官网；没有检查网络流量，也没有找到独立审计。",
           "**AMD 和 Intel 显卡。** 公布的要求是 NVIDIA 显卡；官网只说应用会在首次运行时检测你的硬件。",
           "**Itch.io 页面。** 官网有链接，但该页面处于机器人验证之后，未能读取。",
-          "**Steam 版。** 商店页面把发售标为“即将推出”，因此还无法核实 Steam 版及其点数系统。",
+          "**Steam 版。** 已阅读商店页面和 Steam 许可协议，但没有安装 Steam 版；在所读页面上没有找到 Sparks 包的价格、Steam 构建号和 Steam 新闻，且 Steam 页面只列出英语，而官网提到 12 种应用语言。",
           "**源代码与签名。** 应用闭源，没有公开仓库；安装程序据称已签名并公布了校验值，但这两点此处均未验证。",
           "**安全功能。** 安全页面描述了设备端的危机检测和固定回应；其效果未经测试，该应用不是治疗师，也不是紧急服务。"
         ]
@@ -2748,7 +2762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Asiden 上架 Steam 了吗？",
-            "a": "已有 Steam 页面，但发售时间标为“即将推出”。页面描述的是一次性买断、可选预付云端点数的版本。"
+            "a": "是的。Steam 版自 2026 年 11 月 15 日起开放抢先体验，美国商店售价 9.99 美元。据商店页面，它包含本地应用，可选的云端功能使用通过 Steam 钱包购买的预付 Sparks，本地使用无需单独的 Asiden 账户。Steam 页面将开发商列为 Asiden Labs LTD，平台仅有 Windows 11。"
           },
           {
             "q": "Asiden 适合儿童使用吗？",
@@ -2765,13 +2779,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
-          "[Asiden 官网](https://asiden.ai) — 产品介绍、下载区、系统要求和更新日志，2026 年 10 月 24 日查看。",
-          "[Asiden 定价](https://asiden.ai/pricing/) — 应用价格、Plus 与 Premium 套餐、Sparks 及抢先体验限制；2026 年 10 月 17 日更新。",
-          "[Asiden 系统要求](https://asiden.ai/system-requirements/) — 最低与推荐配置及首次运行的下载；2026 年 9 月 10 日更新。",
-          "[Asiden 隐私声明](https://asiden.ai/privacy/) — 本地与云端数据流向、提供方和数据保留；最后更新于 2026 年 10 月 8 日。",
+          "[Asiden 官网](https://asiden.ai) — 产品介绍、下载区、系统要求和更新日志，2026 年 12 月 7 日查看。",
+          "[Asiden 定价](https://asiden.ai/pricing/) — 应用价格、Plus 与 Premium 套餐、Sparks 及抢先体验限制；2026 年 11 月 30 日更新。",
+          "[Asiden 系统要求](https://asiden.ai/system-requirements/) — 最低与推荐配置及首次运行的下载；2026 年 11 月 18 日更新。",
+          "[Asiden 隐私声明](https://asiden.ai/privacy/) — 本地与云端数据流向、提供方和数据保留；最后更新于 2026 年 12 月 3 日。",
           "[Asiden 安全与危机协议](https://asiden.ai/safety/) — 仅限成年人使用及危机处理；1.0 版，2026 年 8 月 1 日。",
-          "[Asiden 使用条款](https://asiden.ai/terms/) — 许可条款，2.11 版，2026 年 10 月 17 日。",
-          "[Steam 上的 Asiden](https://store.steampowered.com/app/5130370/Asiden/) — 发售标为“即将推出”的商店页面，2026 年 10 月 24 日查看。"
+          "[Asiden 使用条款](https://asiden.ai/terms/) — 许可条款，2.12 版，2026 年 11 月 8 日。",
+          "[Steam 上的 Asiden](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=schinese) — 抢先体验版商店页面，2026 年 12 月 7 日查看。",
+          "[Steam 上的 Asiden 最终用户许可协议](https://store.steampowered.com/eula/5130370_eula_0) — Steam 版许可条款，2.9 版，2026 年 9 月 5 日。"
         ]
       },
       "relatedReading": {
@@ -2790,13 +2805,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-07",
     "next_refresh_due": "2027-04-24",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/asiden-review-hero-ko.webp",
     "title": "Asiden 리뷰: 로컬 실행과 선택형 클라우드 AI를 갖춘 Windows 11 AI 데스크톱 컴패니언",
     "seoTitle": "Asiden 리뷰: Windows 11 AI 컴패니언",
-    "intro": "Asiden은 Asiden Labs Ltd가 선보인 Windows 11용 얼리 액세스 AI 데스크톱 컴패니언이며, 해당 사이트는 1인 개발자라고 소개합니다. 제작사에 따르면 채팅, 기억, 음성, 화면 인식은 NVIDIA GPU에서 로컬로 실행되고, 유료 클라우드 AI는 선택 사항입니다. 이 리뷰는 2026년 10월 24일에 확인한 asiden.ai, 가격·개인정보·안전 페이지, 변경 내역을 바탕으로 합니다.",
+    "intro": "Asiden은 Asiden Labs Ltd가 선보인 Windows 11용 얼리 액세스 AI 데스크톱 컴패니언이며, 해당 사이트는 1인 개발자라고 소개합니다. 제작사에 따르면 채팅, 기억, 음성, 화면 인식은 NVIDIA GPU에서 로컬로 실행되고, 유료 클라우드 AI는 선택 사항입니다. 이 리뷰는 2026년 12월 7일에 확인한 asiden.ai, 가격·개인정보·안전 페이지, 변경 내역을 바탕으로 합니다.",
     "metaDescription": "Asiden 리뷰: 3D·Live2D 캐릭터, 로컬 채팅과 기억, 선택형 클라우드 AI를 갖춘 Windows 11 AI 데스크톱 컴패니언. 제작사의 주장과 확인하지 못한 사항을 정리했습니다.",
     "twitterDescription": "Asiden 리뷰: NVIDIA GPU용 클로즈드 소스 Windows 11 AI 컴패니언. 로컬로 실행되는 범위, 클라우드 요금제가 PC 밖으로 보내는 내용, 가격, 미확인 사항을 다룹니다.",
     "audience": "NVIDIA GPU를 쓰는 Windows 11 사용자 중 Asiden의 가격, PC에 남는 데이터, 클라우드 요금제가 더하는 기능, 출처가 뒷받침하는 주장을 알고 싶은 분.",
@@ -2826,11 +2841,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Asiden은 대화를 내 PC에 보관하나요?",
         "answer": "제작사에 따르면 로컬 모드에서는 그렇습니다. 대화, 기억, 화면 맥락이 PC에 남고, 클라우드 경로는 직접 켰을 때만 사용됩니다. 여기서는 아무것도 테스트하지 않았습니다.",
         "bullets": [
-          "Windows 11 64비트 전용이며, [asiden.ai](https://asiden.ai)에서 서명된 설치 파일을 받습니다. Mac, Linux, 스마트폰, Windows 10 버전은 없습니다.",
+          "Windows 11(64비트)만 지원하며, [asiden.ai](https://asiden.ai)의 서명된 설치 파일 또는 Steam 버전(2026년 11월 15일부터 얼리 액세스)으로 받을 수 있습니다. Mac, Linux, 스마트폰, Windows 10용 버전은 없습니다.",
           "로컬 모드에는 NVIDIA GPU, 16 GB RAM, 첫 실행 시 4-19 GB 모델 내려받기가 필요합니다.",
           "앱은 1회 구매이고, 클라우드 요금제 Plus와 Premium은 선택형 월 구독입니다."
         ],
-        "updatedDate": "2026-10"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2908,14 +2923,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "제작사: 잉글랜드·웨일스에 등록된 Asiden Labs Ltd이며, 자사 사이트에서 1인 개발자로 소개됩니다. 제품은 얼리 액세스 소프트웨어입니다.",
-          "업데이트 속도: 변경 내역은 2026년 9월 7일의 0.24.0 버전부터 2026년 10월 18일의 0.32.2 버전까지 이어집니다.",
+          "업데이트 속도: 변경 내역은 2026년 9월 7일의 0.24.0 버전부터 2026년 12월 3일의 0.34.12 버전까지 이어집니다.",
           "캐릭터: 대표 컴패니언 4명(Mei, Lily, Jae, Sasha), 추가 성격 프리셋 10개, 맞춤 성격 마법사가 있으며 Lily와 Sasha는 Live2D 모습도 있습니다.",
-          "Steam: 스토어 페이지는 있지만 출시는 \"출시 예정\"으로 표시됩니다. 웹사이트 버전과 Itch.io 버전은 지금 구매할 수 있습니다."
+          "Steam: 스토어 페이지에 따르면 Steam 버전은 2026년 11월 15일부터 얼리 액세스이며 미국 스토어 가격은 9.99달러입니다. 로컬 앱을 포함하고, 클라우드 기능은 Steam 지갑으로 구매하는 선불 Sparks를 사용합니다. 웹사이트 버전과 Itch.io 버전은 별도 구매입니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 10월 24일에 확인한 asiden.ai와 연결된 법적 고지 페이지, 다운로드 서버의 응답 헤더, Steam 스토어 페이지를 바탕으로 합니다. 직접 사용, 네트워크 점검, 벤치마크는 하지 않았습니다."
+            "text": "이 리뷰는 2026년 12월 7일에 확인한 asiden.ai와 연결된 법적 고지 페이지, Steam 스토어 페이지(Steam 최종 사용자 사용권 계약 포함)를 바탕으로 합니다. 직접 사용, 네트워크 점검, 벤치마크는 하지 않았으며 Steam 버전은 설치하지 않았습니다."
           }
         ]
       },
@@ -2951,11 +2966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "플랫폼": "Windows 11(64비트)",
-            "받는 곳": "[서명된 설치 파일](https://asiden.ai/#download), 4.09 GB, 유료 라이선스 키 필요"
+            "받는 곳": "[서명된 설치 파일](https://asiden.ai/#download), 4.18 GB, 유료 라이선스 키 필요"
           },
           {
             "플랫폼": "Steam",
-            "받는 곳": "[스토어 페이지](https://store.steampowered.com/app/5130370/Asiden/)(출시는 \"출시 예정\")"
+            "받는 곳": "[스토어 페이지](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=koreana)(2026년 11월 15일부터 얼리 액세스, 미국 스토어 9.99달러)"
           },
           {
             "플랫폼": "Itch.io",
@@ -2979,18 +2994,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "플랫폼": "개인정보 처리방침",
-            "받는 곳": "[개인정보 고지](https://asiden.ai/privacy/)(2026년 10월 8일 갱신)"
+            "받는 곳": "[개인정보 고지](https://asiden.ai/privacy/)(2026년 12월 3일 갱신)"
           }
         ],
-        "note": "확인한 버전: 0.32.2(2026년 10월 18일 출시). 변경 내역의 최신 항목으로 코드 서명 수정입니다. 다운로드 서버의 설치 파일도 같은 날짜이므로 앱의 가장 최근 업데이트이며, 유지보수 중단 경고는 해당되지 않습니다. 설정에는 인터넷 연결이 필요하고, 공개된 GPU 요건은 NVIDIA이며, 사이트에 따르면 앱이 첫 실행 시 하드웨어를 확인합니다."
+        "note": "확인한 버전: 0.34.12(2026년 12월 3일 출시). 변경 내역의 최신 항목이므로 유지보수 중단 경고는 해당되지 않습니다. 설정에는 인터넷 연결이 필요하고, 공개된 GPU 요건은 NVIDIA이며, 사이트에 따르면 앱이 첫 실행 시 하드웨어를 확인합니다. Steam 버전: Steam 페이지에 따르면 기본 앱에는 더 작은 Gemma 4 E2B 모델이 포함되고, 선택 사항인 무료 Enhanced Model Pack(Gemma 4 E4B)이 Steam을 통해 약 6.1 GB의 모델 파일을 추가로 내려받게 합니다."
       },
       "pricing": {
         "id": "pricing",
         "title": "가격",
         "content": [
           "**앱은 얼리 액세스 기간 동안 10달러를 한 번 내는 방식입니다. 구독이나 체험판이 아닌 구매이며, 이후 로컬 대화는 무제한입니다.** 사이트는 이를 얼리 액세스 가격이라 부르며 변경될 수 있다고 밝히되, 이미 구매한 것은 그대로 유지된다고 설명합니다.",
-          "Plus(월 15달러, 유료 갱신당 1,250 Sparks)와 Premium(월 30달러, 3,000 Sparks)은 선택 사항이며 관리형 클라우드 채팅, 음성, 화면 인식, 영상을 추가합니다. Sparks는 이런 클라우드 기능에 쓰이고 로컬 사용에는 소모되지 않습니다. 유료 클라우드 요금제는 얼리 액세스 동안 구독자 100명으로 제한되며, 사이트는 가격을 미국 달러로만 표시합니다.",
-          "Steam 버전은 웹사이트 요금제 대신 Steam에서 구매하는 선불 Sparks를 쓰는 것으로 설명되며, Itch.io 구매는 이미 로컬 앱을 포함합니다."
+          "Plus(월 15달러, 유료 월당 4,000 Sparks)와 Premium(월 30달러, 9,600 Sparks)은 선택 사항이며 관리형 클라우드 채팅, 음성, 화면 인식, 영상을 추가합니다. Sparks는 이런 클라우드 기능에 쓰이고 로컬 사용에는 소모되지 않습니다. 유료 클라우드 요금제는 얼리 액세스 동안 구독자 100명으로 제한되며, 사이트는 가격을 미국 달러로만 표시합니다.",
+          "Steam 버전은 미국 스토어에서 9.99달러이며 로컬 앱을 포함합니다. 클라우드 기능은 Steam 지갑으로 구매하는 선불 Sparks를 사용하고, Steam 페이지에 따르면 구독, 자동 갱신, 자동 충전은 없습니다. Steam 페이지는 ElevenLabs 클라우드 음성에 대해 월 30,000자의 별도 얼리 액세스 한도를 표시합니다. 제작사 웹사이트 약관(버전 2.12)은 웹사이트의 클라우드 요금제를 Steam 버전에 연결할 수 없다고 하지만, Steam에 게시된 최종 사용자 사용권 계약(버전 2.9)은 자격이 되는 기존 요금제를 연결할 수 있다고 하므로 구매 전에 확인하십시오. Itch.io 구매는 이미 로컬 앱을 포함합니다."
         ]
       },
       "features": {
@@ -3012,8 +3027,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보 처리방침과 데이터 흐름",
         "content": [
-          "**개인정보 고지(2026년 10월 8일 최종 갱신)에 따르면 Asiden은 기본적으로 로컬입니다. 로컬 채팅, 기억, 화면 맥락은 PC에 남고, 활성화, 구매, 클라우드 채팅, 클라우드 음성, 클라우드 화면 인식처럼 네트워크를 쓰는 기능을 선택할 때만 정보가 PC를 떠납니다.**",
-          "관리형 클라우드 요청은 영국 Microsoft Azure에 호스팅된 제작사 프록시를 거쳐 Venice AI 또는 OpenRouter와 하위 모델 제공업체로 전달되며, 클라우드 음성은 ElevenLabs로 보내집니다. 고지에 따르면 프록시는 프롬프트와 응답 내용을 저장하지 않도록 설계되어 있고 대화 내용은 제작사 자체 모델 학습에 쓰이지 않지만, 종단 간 암호화가 아니며 제공업체가 자체 보관 규칙을 적용한다고도 적혀 있습니다. 클라우드 요청에는 관련 저장 기억과, 켠 경우 선택한 스크린샷이 포함될 수 있습니다. 로컬 화면 인식은 켜기 전까지 꺼져 있고, 클라우드 화면 인식은 기본적으로 꺼져 있습니다."
+          "**개인정보 고지(2026년 12월 3일 최종 갱신)에 따르면 Asiden은 기본적으로 로컬입니다. 로컬 채팅, 기억, 화면 맥락은 PC에 남고, 활성화, 구매, 클라우드 채팅, 클라우드 음성, 클라우드 화면 인식처럼 네트워크를 쓰는 기능을 선택할 때만 정보가 PC를 떠납니다.**",
+          "관리형 클라우드 요청은 영국 Microsoft Azure에 호스팅된 제작사 프록시를 거쳐 Venice AI 또는 OpenRouter와 하위 모델 제공업체로 전달되며, 클라우드 음성은 ElevenLabs로 보내집니다. 고지에 따르면 프록시는 프롬프트와 응답 내용을 저장하지 않도록 설계되어 있고 대화 내용은 제작사 자체 모델 학습에 쓰이지 않지만, 종단 간 암호화가 아니며 제공업체가 자체 보관 규칙을 적용한다고도 적혀 있습니다. 클라우드 요청에는 관련 저장 기억과, 켠 경우 선택한 스크린샷이 포함될 수 있습니다. 로컬 화면 인식은 켜기 전까지 꺼져 있고, 클라우드 화면 인식은 기본적으로 꺼져 있습니다. Steam 버전은 한 가지가 다릅니다. 개인정보 처리방침(2026년 12월 3일 업데이트)에 따르면 로컬 채팅을 선택한 경우에도 실행 시 Sparks 지갑을 자동으로 연결하며, 이때 Steam ID, 앱 소유 확인, 단기 인증 티켓, 설치 식별자를 사용하고 제작사의 서비스가 이를 Steam에서 검증합니다. Sparks를 구매할 때는 구매 확인을 위해 Steam이 접속 IP 주소를 받습니다. Steam 페이지에 따르면 로컬 사용에 별도의 Asiden 계정은 필요하지 않습니다."
         ],
         "callouts": [
           {
@@ -3039,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**실제 개인정보 처리.** 설명은 제작사의 고지와 사이트에서 가져왔으며, 네트워크 트래픽은 점검하지 않았고 독립적인 감사도 찾지 못했습니다.",
           "**AMD·Intel 그래픽.** 공개된 요건은 NVIDIA GPU이며, 사이트는 첫 실행 시 앱이 하드웨어를 측정한다고만 밝힙니다.",
           "**Itch.io 페이지.** 사이트에서 연결되어 있지만 봇 확인 뒤에 있어 읽지 못했습니다.",
-          "**Steam 버전.** 스토어 페이지가 출시를 \"출시 예정\"으로 표시하므로 Steam 버전과 크레딧 방식은 아직 확인할 수 없습니다.",
+          "**Steam 버전.** 스토어 페이지와 Steam 사용권 계약은 읽었지만 Steam 버전은 설치하지 않았습니다. Sparks 패키지 가격, Steam 빌드 번호, Steam 소식은 읽은 페이지에서 찾지 못했으며, Steam 페이지는 영어만 표시하는 반면 웹사이트는 12개 앱 언어를 언급합니다.",
           "**소스 코드와 서명.** 앱은 클로즈드 소스이며 공개 저장소가 없습니다. 설치 파일은 서명되어 있고 체크섬이 공개된다고 설명되지만 둘 다 여기서는 확인하지 않았습니다.",
           "**안전 기능.** 안전 페이지에는 기기 내 위기 감지와 정해진 응답이 설명되어 있습니다. 효과는 테스트하지 않았으며, 앱은 치료사나 응급 서비스가 아닙니다."
         ]
@@ -3086,7 +3101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Asiden은 Steam에 있나요?",
-            "a": "Steam 페이지는 있지만 출시는 \"출시 예정\"으로 표시됩니다. 1회 구매 방식에 선택형 선불 클라우드 크레딧이 있는 버전으로 설명됩니다."
+            "a": "네. Steam 버전은 2026년 11월 15일부터 얼리 액세스이며 미국 스토어 가격은 9.99달러입니다. 스토어 페이지에 따르면 로컬 앱을 포함하고, 선택형 클라우드 기능에는 Steam 지갑으로 구매하는 선불 Sparks를 사용하며, 로컬 사용에는 별도의 Asiden 계정이 필요 없습니다. Steam 페이지는 개발사를 Asiden Labs LTD, 플랫폼을 Windows 11 하나로 표시합니다."
           },
           {
             "q": "Asiden은 어린이에게 적합한가요?",
@@ -3103,13 +3118,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Asiden 웹사이트](https://asiden.ai) — 제품 설명, 다운로드 영역, 요건, 변경 내역. 2026년 10월 24일 확인.",
-          "[Asiden 가격](https://asiden.ai/pricing/) — 앱 가격, Plus·Premium 요금제, Sparks, 얼리 액세스 제한. 2026년 10월 17일 갱신.",
-          "[Asiden 시스템 요건](https://asiden.ai/system-requirements/) — 최소·권장 PC와 첫 실행 시 내려받기. 2026년 9월 10일 갱신.",
-          "[Asiden 개인정보 고지](https://asiden.ai/privacy/) — 로컬·클라우드 데이터 흐름, 제공업체, 보관. 2026년 10월 8일 최종 갱신.",
+          "[Asiden 웹사이트](https://asiden.ai) — 제품 설명, 다운로드 영역, 요건, 변경 내역. 2026년 12월 7일 확인.",
+          "[Asiden 가격](https://asiden.ai/pricing/) — 앱 가격, Plus·Premium 요금제, Sparks, 얼리 액세스 제한. 2026년 11월 30일 갱신.",
+          "[Asiden 시스템 요건](https://asiden.ai/system-requirements/) — 최소·권장 PC와 첫 실행 시 내려받기. 2026년 11월 18일 갱신.",
+          "[Asiden 개인정보 고지](https://asiden.ai/privacy/) — 로컬·클라우드 데이터 흐름, 제공업체, 보관. 2026년 12월 3일 최종 갱신.",
           "[Asiden 안전 및 위기 대응 프로토콜](https://asiden.ai/safety/) — 성인 전용 이용과 위기 대응. 1.0 버전, 2026년 8월 1일.",
-          "[Asiden 이용 약관](https://asiden.ai/terms/) — 라이선스 조건, 2.11 버전, 2026년 10월 17일.",
-          "[Steam의 Asiden](https://store.steampowered.com/app/5130370/Asiden/) — 출시가 \"출시 예정\"으로 표시된 스토어 페이지. 2026년 10월 24일 확인."
+          "[Asiden 이용 약관](https://asiden.ai/terms/) — 라이선스 조건, 2.12 버전, 2026년 11월 8일.",
+          "[Steam의 Asiden](https://store.steampowered.com/app/5130370/Desktop_Companion_Asiden/?l=koreana) — 얼리 액세스 버전의 스토어 페이지. 2026년 12월 7일 확인.",
+          "[Steam의 Asiden 최종 사용자 사용권 계약](https://store.steampowered.com/eula/5130370_eula_0) — Steam 버전 사용권 조건, 버전 2.9, 2026년 9월 5일."
         ]
       },
       "relatedReading": {
