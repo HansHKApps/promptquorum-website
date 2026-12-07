@@ -1989,6 +1989,11 @@
     "urlSlug": "chocky-review",
     "url": "/power-local-llm/chocky-review"
   },
+  "diffusionbear": {
+    "cluster": "power-local-llm",
+    "urlSlug": "diffusionbear-review",
+    "url": "/power-local-llm/diffusionbear-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",
