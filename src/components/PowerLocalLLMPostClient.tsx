@@ -9,6 +9,8 @@
 //     this component never imports the powerLLMContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
+import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { videosFor } from '@/lib/videos/registry'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
@@ -1663,6 +1665,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
+        {videosFor(slug, 'afterIntro').map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+        ))}
 
         {/* Local AI App Directory: the interactive hub renders full-bleed
             directly under the header/intro, ahead of every other content
@@ -1908,6 +1913,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                     key === 'relatedReading' ? <AffiliateBannerSlot key={`${key}-ap3`} at="AP3" /> : null,
                     key === 'relatedReading' ? <AdTestSlot key={`${key}-t3`} at="P3" /> : null,
                     el,
+                    ...videosFor(slug, key).map((v) => (
+                      <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+                    )),
                     vi !== -1 && vi === mid ? <PilotPromoSlot key={`${key}-p2`} at="P2" /> : null,
                     vi !== -1 && vi === bmid ? <AffiliateBannerSlot key={`${key}-ap2`} at="AP2" /> : null,
                     vi !== -1 && vi === bmid ? <AcademyBannerSlot key={`${key}-ac40`} placement="mid40" /> : null,

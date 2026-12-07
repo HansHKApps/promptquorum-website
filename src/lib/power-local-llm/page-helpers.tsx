@@ -2,6 +2,7 @@
 // Both the EN and locale-prefixed app routes (/de/, /fr/, /ja/, /zh/) call into here so
 // the metadata + JSON-LD + page JSX logic lives in exactly one place.
 
+import { buildVideoObjects } from '@/lib/videos/registry'
 import { CATEGORY_COMPARE_ARTICLE } from '@/lib/power-local-llm/apps/compare-schema'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
 import type { CategoryGroupKey } from '@/lib/power-local-llm/apps/categories'
@@ -477,6 +478,9 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       )}
       {itemListSchemas.map((schema, i) => (
         <script key={`itemlist-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      ))}
+      {buildVideoObjects(slug).map((v) => (
+        <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
       <PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} {...reviewProps} />
     </>

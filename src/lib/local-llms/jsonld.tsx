@@ -3,6 +3,7 @@ import { authorPerson, normalizeAuthor } from '@/lib/author'
 import { toOutputLocale } from '@/lib/i18n/constants'
 import { getLocalLLMGeoEntities, type Language } from '@/lib/geo-schema'
 import { buildImageObject } from '@/lib/imageObjectSchema'
+import { buildVideoObjects } from '@/lib/videos/registry'
 
 // Validate and fix itemListSchema to ensure all ListItems have a 'name' property
 function ensureItemListSchemaValid(schema: any): any {
@@ -196,6 +197,9 @@ export function LocalLLMArticleJsonLd({ slug, articleKey, lang }: { slug: string
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
+      {buildVideoObjects(slug).map((v) => (
+        <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
+      ))}
       {(article as any).supplementalSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify((article as any).supplementalSchema) }} />}
       {(article as any).tableSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify((article as any).tableSchema) }} />}
       {(article as any).itemListSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(fixItemList((article as any).itemListSchema)) }} />}
