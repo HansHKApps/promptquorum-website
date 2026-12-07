@@ -31,6 +31,7 @@ export const DEVICE_BUTTON_PAGES: readonly string[] = [
   '/local-llms/best-mini-pcs-local-llm',
   '/local-llms/best-nas-storage-local-llm',
   '/local-llms/enterprise-gpu-server-buying-guide',
+  '/local-llms/local-llm-hardware-guide',
   '/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark',
   '/local-llms/qwen-local-deployment-guide-2026',
   '/local-llms/rtx-5090-vs-rtx-4090-local-llm',

@@ -181,6 +181,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: 'Best GPUs to Buy — Recommendations',
           content: [
@@ -279,6 +317,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'Best Local LLMs by VRAM Tier',
           content: [
@@ -371,6 +417,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           imageAlt: 'Local LLM VRAM needs against the RTX 4090 24 GB limit: 27–32B models fit, 70B Q4_K_M does not',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'What CPU and RAM Do You Need?',
           content: [
@@ -403,6 +457,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: 'How Much Storage Do You Need?',
           content: [
@@ -466,6 +534,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'Can Mac Hardware Run Local LLMs?',
           content: [
@@ -498,6 +586,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark: 128 GB Desktop AI Computer',
           content: [
@@ -1064,6 +1160,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: 'Mejores GPU para comprar — recomendaciones',
           content: [
@@ -1162,6 +1296,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'Mejores LLM locales por nivel de VRAM',
           content: [
@@ -1254,6 +1396,14 @@ schema: {
           imageAlt: 'VRAM de LLM locales frente al límite de 24 GB de la RTX 4090: los modelos de 27–32B caben, el de 70B Q4_K_M no',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: '¿Qué CPU y RAM necesitas?',
           content: [
@@ -1286,6 +1436,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: '¿Cuánto almacenamiento necesitas?',
           content: [
@@ -1349,6 +1513,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: '¿Puede el hardware Mac ejecutar LLM locales?',
           content: [
@@ -1381,6 +1565,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark: ordenador de IA de escritorio de 128 GB',
           content: [
@@ -1947,6 +2139,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: 'أفضل بطاقات GPU للشراء — توصيات',
           content: [
@@ -2045,6 +2275,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'أفضل نماذج LLM المحلية حسب مستوى VRAM',
           content: [
@@ -2137,6 +2375,14 @@ schema: {
           imageAlt: 'متطلبات VRAM لنماذج LLM المحلية مقابل حد 24 GB في RTX 4090: نماذج 27–32B تتسع ونموذج 70B Q4_K_M لا يتسع',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'أي CPU وذاكرة تحتاج؟',
           content: [
@@ -2169,6 +2415,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: 'كم تحتاج من التخزين؟',
           content: [
@@ -2232,6 +2492,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'هل يمكن لعتاد Mac تشغيل نماذج LLM المحلية؟',
           content: [
@@ -2264,6 +2544,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark: حاسوب ذكاء اصطناعي مكتبي بسعة 128 GB',
           content: [
@@ -2830,6 +3118,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: 'Melhores GPUs para Comprar — Recomendações',
           content: [
@@ -2928,6 +3254,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'Melhores LLMs Locais por Faixa de VRAM',
           content: [
@@ -3020,6 +3354,14 @@ schema: {
           imageAlt: 'VRAM de LLM local frente ao limite de 24 GB da RTX 4090: modelos de 27–32B cabem, o 70B Q4_K_M não',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'De Qual CPU e RAM Você Precisa?',
           content: [
@@ -3052,6 +3394,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: 'Quanto Armazenamento Você Precisa?',
           content: [
@@ -3115,6 +3471,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'O Hardware Mac Pode Rodar LLMs Locais?',
           content: [
@@ -3147,6 +3523,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark: Computador de IA de Desktop com 128 GB',
           content: [
@@ -3715,6 +4099,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: 'Beste GPUs zum Kauf — Empfehlungen',
           content: [
@@ -3813,6 +4235,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'Beste lokale LLMs nach VRAM-Stufe',
           content: [
@@ -3905,6 +4335,14 @@ schema: {
           imageAlt: 'VRAM-Bedarf lokaler LLMs gegenüber dem 24-GB-Limit der RTX 4090: 27–32B-Modelle passen, 70B Q4_K_M nicht',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'Welche CPU und welchen RAM brauchst du?',
           content: [
@@ -3937,6 +4375,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: 'Wie viel Speicher brauchst du?',
           content: [
@@ -4000,6 +4452,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'Kann Mac-Hardware lokale LLMs ausführen?',
           content: [
@@ -4032,6 +4504,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark: 128-GB-Desktop-KI-Computer',
           content: [
@@ -4598,6 +5078,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: 'Meilleurs GPU à acheter — recommandations',
           content: [
@@ -4696,6 +5214,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'Meilleurs LLM locaux par palier de VRAM',
           content: [
@@ -4788,6 +5314,14 @@ schema: {
           imageAlt: 'VRAM d\'un LLM local face à la limite de 24 Go de la RTX 4090 : les modèles 27–32B tiennent, le 70B Q4_K_M non',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'Quel CPU et quelle RAM vous faut-il ?',
           content: [
@@ -4820,6 +5354,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: 'De combien de stockage avez-vous besoin ?',
           content: [
@@ -4883,6 +5431,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'Le matériel Mac peut-il faire tourner des LLM locaux ?',
           content: [
@@ -4916,6 +5484,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark : ordinateur IA de bureau de 128 Go',
           content: [
@@ -5484,6 +6060,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: '購入すべきベストGPU — 推奨',
           content: [
@@ -5582,6 +6196,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'VRAMティア別ベストローカルLLM',
           content: [
@@ -5674,6 +6296,14 @@ schema: {
           imageAlt: 'ローカルLLMのVRAM要件とRTX 4090の24GB上限：27〜32Bは収まり、70B Q4_K_Mは収まらない',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'どのCPUとRAMが必要か？',
           content: [
@@ -5706,6 +6336,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: 'どれだけのストレージが必要か？',
           content: [
@@ -5769,6 +6413,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'MacハードウェアはローカルLLMを実行できるか？',
           content: [
@@ -5801,6 +6465,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark：128 GBデスクトップAIコンピュータ',
           content: [
@@ -6368,6 +7040,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: '最值得购买的GPU — 推荐',
           content: [
@@ -6466,6 +7176,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: '按显存档位划分的最佳本地LLM',
           content: [
@@ -6558,6 +7276,14 @@ schema: {
           imageAlt: '本地LLM的VRAM需求与RTX 4090的24GB上限：27–32B模型可运行，70B Q4_K_M放不下',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: '你需要什么CPU和内存？',
           content: [
@@ -6590,6 +7316,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: '你需要多少存储？',
           content: [
@@ -6653,6 +7393,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'Mac硬件能运行本地LLM吗？',
           content: [
@@ -6685,6 +7445,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark：128 GB桌面AI计算机',
           content: [
@@ -7087,7 +7855,7 @@ schema: {
   ko: {
     designSkin: 'hub',
       freshness_tier: 'monthly',
-      affiliateDisclosure: true,
+    affiliateDisclosure: true,
       next_seo_review_due: '2027-01-01',
       next_refresh_due: '2026-12-22',
       last_full_refresh: '2026-11-22',
@@ -7252,6 +8020,44 @@ schema: {
           ],
         },
         bestGPUs: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
+            productName: 'NVIDIA RTX 5060 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5060 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
+            productName: 'NVIDIA RTX 5070 Ti 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5070 Ti 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5080+16GB',
+            productName: 'NVIDIA RTX 5080 16GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5080 16GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Radeon+RX+9070+XT',
+            productName: 'AMD Radeon RX 9070 XT',
+            productCategory: 'gpu',
+            label: 'AMD Radeon RX 9070 XT',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+5090+32GB',
+            productName: 'NVIDIA RTX 5090 32GB',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 5090 32GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=RTX+4090+24GB',
+            productName: 'NVIDIA RTX 4090',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 4090',
+          },
+          ],
           id: 'best-gpus-to-buy',
           title: '구매 권장 GPU — 추천',
           content: [
@@ -7350,6 +8156,14 @@ schema: {
           ],
         },
         vramTiers: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=RTX+3090+24GB',
+            productName: 'NVIDIA RTX 3090 24 GB (used)',
+            productCategory: 'gpu',
+            label: 'NVIDIA RTX 3090 24 GB (used)',
+          },
+          ],
           id: 'vram-tiers',
           title: 'VRAM 티어별 최적 로컬 LLM',
           content: [
@@ -7442,6 +8256,14 @@ schema: {
           imageAlt: '로컬 LLM의 VRAM 요구량과 RTX 4090의 24GB 한계: 27~32B는 가능, 70B Q4_K_M은 불가',
         },
         cpuRam: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=64GB+DDR5+RAM+kit',
+            productName: '64GB DDR5 RAM kit',
+            productCategory: 'memory',
+            label: '64GB DDR5 RAM kit',
+          },
+          ],
           id: 'cpu-ram',
           title: 'CPU와 RAM은 얼마나 필요합니까?',
           content: [
@@ -7474,6 +8296,20 @@ schema: {
           ],
         },
         storage: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
+            productName: 'Samsung 990 Pro 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'Samsung 990 Pro 2TB NVMe SSD',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=WD+Black+SN850X+2TB',
+            productName: 'WD Black SN850X 2TB NVMe SSD',
+            productCategory: 'ssd',
+            label: 'WD Black SN850X 2TB NVMe SSD',
+          },
+          ],
           id: 'storage',
           title: '스토리지는 얼마나 필요합니까?',
           content: [
@@ -7537,6 +8373,26 @@ schema: {
           ],
         },
         mac: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=Mac+mini+M5+Pro+64GB',
+            productName: 'Apple Mac Mini M5 Pro 64GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Mini M5 Pro 64GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max+128GB',
+            productName: 'Apple Mac Studio M5 Max 128GB',
+            productCategory: 'mac',
+            label: 'Apple Mac Studio M5 Max 128GB',
+          },
+          {
+            url: 'https://www.amazon.com/s?k=MacBook+Pro+16+M5+Max',
+            productName: 'Apple MacBook Pro 16" M5 Max',
+            productCategory: 'mac',
+            label: 'Apple MacBook Pro 16" M5 Max',
+          },
+          ],
           id: 'mac-hardware',
           title: 'Mac 하드웨어로 로컬 LLM을 실행할 수 있습니까?',
           content: [
@@ -7567,6 +8423,14 @@ schema: {
           ],
         },
         dgxSpark: {
+          affiliateLinks: [
+          {
+            url: 'https://www.amazon.com/s?k=GMKtec+EVO-X2',
+            productName: 'GMKtec EVO-X2',
+            productCategory: 'mini-pc',
+            label: 'GMKtec EVO-X2',
+          },
+          ],
           id: 'dgx-spark',
           title: 'NVIDIA DGX Spark: 128GB 데스크톱 AI 컴퓨터',
           content: [
