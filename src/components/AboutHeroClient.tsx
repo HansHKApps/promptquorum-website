@@ -3,12 +3,9 @@
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { AboutTrackedLink } from '@/components/AboutTrackedLink'
 import type { Language } from '@/lib/blog/blogContent'
-import { HUB_BUTTON_CLASS } from '@/components/home/homeSurface'
+import { HomeCtaButton, type HomeCtaArt } from '@/components/home/HomeCtaButton'
 
-const PRIMARY_BTN =
-  `inline-flex items-center justify-center px-5 py-3 rounded-xl text-sm ${HUB_BUTTON_CLASS}`
-const SECONDARY_BTN =
-  'inline-flex items-center justify-center px-5 py-3 rounded-xl border border-hub-violet-edge bg-white text-hub-violet-ink text-sm font-semibold hover:border-hub-violet transition-colors'
+const BTN_LINK = 'group max-w-full'
 
 const ALL_LANGS: Language[] = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 
@@ -64,17 +61,17 @@ export function AboutHeroClient({
       </p>
 
       <div className="flex flex-wrap gap-3">
-        <AboutTrackedLink href={lp('/directory')} via="hero_directory" className={PRIMARY_BTN}>
-          {ctaDirectory}
+        <AboutTrackedLink href={lp('/directory')} via="hero_directory" className={BTN_LINK}>
+          <HomeCtaButton art="directory" wrap>{ctaDirectory}</HomeCtaButton>
         </AboutTrackedLink>
-        <AboutTrackedLink href={lp('/directory?hw=1#hw-profile-widget')} via="hero_hardware" className={SECONDARY_BTN}>
-          {ctaHardware}
+        <AboutTrackedLink href={lp('/directory?hw=1#hw-profile-widget')} via="hero_hardware" className={BTN_LINK}>
+          <HomeCtaButton art="apps" wrap>{ctaHardware}</HomeCtaButton>
         </AboutTrackedLink>
-        <AboutTrackedLink href="#ecosystem" via="hero_ecosystem" className={SECONDARY_BTN}>
-          {ctaEcosystem}
+        <AboutTrackedLink href="#ecosystem" via="hero_ecosystem" className={BTN_LINK}>
+          <HomeCtaButton art="guides" wrap>{ctaEcosystem}</HomeCtaButton>
         </AboutTrackedLink>
-        <AboutTrackedLink href="#use-promptquorum-from-your-ai" via="hero_mcp" className={SECONDARY_BTN}>
-          {ctaMcp}
+        <AboutTrackedLink href="#use-promptquorum-from-your-ai" via="hero_mcp" className={BTN_LINK}>
+          <HomeCtaButton art="mcp" wrap>{ctaMcp}</HomeCtaButton>
         </AboutTrackedLink>
       </div>
 

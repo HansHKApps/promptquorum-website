@@ -35,8 +35,10 @@ export const AskHansLogo = forwardRef<HTMLButtonElement, Props>(function AskHans
         onOpen()
       }}
       style={{ touchAction: 'manipulation' }}
-      className="fixed z-[80] bottom-[4.75rem] right-[6rem] md:bottom-5 md:right-[6.5rem] flex h-12 items-center gap-2 rounded-full bg-primary pl-1.5 pr-4 text-sm font-semibold text-primary-foreground shadow-lg transition-colors hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="fixed z-[80] bottom-[4.75rem] right-[6rem] md:bottom-5 md:right-[6.5rem] isolate flex h-12 items-center gap-2 overflow-hidden rounded-full bg-[#1a0b3d] pl-1.5 pr-4 text-sm font-extrabold text-white ring-2 ring-white shadow-[0_8px_20px_-4px_rgba(103,80,164,0.7),0_0_14px_1px_rgba(192,132,252,0.45)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_26px_-4px_rgba(103,80,164,0.8),0_0_22px_3px_rgba(192,132,252,0.7)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
+      <span aria-hidden="true" className="absolute inset-0 -z-10 bg-cover bg-right bg-no-repeat rtl:-scale-x-100" style={{ backgroundImage: 'url(/images/home-cta/askhans.webp)' }} />
+      <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a0b3d]/90 via-[#1a0b3d]/70 to-[#1a0b3d]/20 rtl:bg-gradient-to-l" />
       <span className="rounded-full bg-white p-1.5" aria-hidden="true">
         <Logo size={26} aria-hidden="true" role="presentation" />
       </span>

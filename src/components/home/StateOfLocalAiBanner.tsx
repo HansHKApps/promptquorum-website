@@ -2,6 +2,7 @@ import { LATEST, issuePath } from '@/lib/state-of-local-ai/issues'
 import { SOLA_STRINGS } from '@/lib/state-of-local-ai/i18n'
 import { kickerFor, localePath } from '@/components/state-of-local-ai/shared'
 import type { Language } from '@/lib/blog/blogContent'
+import { HomeCtaButton } from '@/components/home/HomeCtaButton'
 
 /** Homepage banner for the latest State of Local AI issue, localized per language. Data-driven from the registry. */
 export function StateOfLocalAiBanner({ lang }: { lang: Language }) {
@@ -15,11 +16,8 @@ export function StateOfLocalAiBanner({ lang }: { lang: Language }) {
           <h2 id="sola-banner-h" className="text-xl font-bold leading-snug text-text-primary sm:text-2xl">{text.title}</h2>
           <p className="mt-1 text-sm leading-relaxed text-text-secondary">{text.summary}</p>
         </div>
-        <a
-          href={localePath(issuePath(LATEST), lang)}
-          className="shrink-0 self-start rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-white hover:opacity-90 md:self-auto"
-        >
-          {t.readReport}
+        <a href={localePath(issuePath(LATEST), lang)} className="group shrink-0 self-start md:self-auto">
+          <HomeCtaButton art="guides">{t.readReport}</HomeCtaButton>
         </a>
       </div>
     </section>

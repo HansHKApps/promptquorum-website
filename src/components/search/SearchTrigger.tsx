@@ -44,10 +44,16 @@ export function SearchTrigger() {
         onClick={() => openFromPill(clickMobile)}
         title={accessibleName(labelMobile, subMobile)}
         className={askHansOn
-          ? 'askhans-cta md:hidden flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(265_55%_42%)] via-[hsl(280_60%_48%)] to-[hsl(310_65%_52%)] text-white ring-1 ring-white/30'
+          ? 'askhans-cta md:hidden flex h-10 w-10 items-center justify-center rounded-full relative isolate overflow-hidden bg-[#1a0b3d] text-white ring-2 ring-white shadow-[0_4px_12px_-2px_rgba(103,80,164,0.7),0_0_10px_rgba(192,132,252,0.45)] transition-shadow hover:shadow-[0_6px_16px_-2px_rgba(103,80,164,0.8),0_0_16px_2px_rgba(192,132,252,0.7)]'
           : 'md:hidden w-11 h-11 flex items-center justify-center text-gray-500 hover:text-gray-900 transition-colors'}
         aria-label={askHansOn ? (accessibleName(labelMobile, subMobile) ?? 'Ask Hans') : 'Search'}
       >
+        {askHansOn && (
+          <>
+            <span aria-hidden="true" className="absolute inset-0 -z-10 bg-cover bg-right bg-no-repeat rtl:-scale-x-100" style={{ backgroundImage: 'url(/images/home-cta/askhans.webp)' }} />
+            <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a0b3d]/90 via-[#1a0b3d]/65 to-[#1a0b3d]/25 rtl:bg-gradient-to-l" />
+          </>
+        )}
         {askHansOn ? (
           <svg className="h-4 w-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9L19 14z" /></svg>
         ) : (
@@ -64,10 +70,16 @@ export function SearchTrigger() {
         onClick={() => openFromPill(clickDesktop)}
         title={accessibleName(labelDesktop, subDesktop)}
         className={askHansOn
-          ? `askhans-cta hidden md:flex items-center gap-2 ${modeDesktop !== 'off' ? 'rounded-2xl px-3 py-1.5 text-[12px]' : 'rounded-full px-4 py-2 text-base'} bg-gradient-to-r from-[hsl(265_55%_42%)] via-[hsl(280_60%_48%)] to-[hsl(310_65%_52%)] font-bold text-white ring-1 ring-white/30 transition-[filter] hover:brightness-110`
+          ? `askhans-cta hidden md:flex items-center gap-2 ${modeDesktop !== 'off' ? 'rounded-2xl px-3 py-1.5 text-[12px]' : 'rounded-full px-4 py-2 text-base'} relative isolate overflow-hidden bg-[#1a0b3d] font-extrabold text-white ring-2 ring-white shadow-[0_4px_12px_-2px_rgba(103,80,164,0.7),0_0_10px_rgba(192,132,252,0.45)] hover:shadow-[0_6px_16px_-2px_rgba(103,80,164,0.8),0_0_16px_2px_rgba(192,132,252,0.7)] transition-[filter] hover:brightness-110`
           : 'hidden md:flex items-center gap-2 text-sm text-gray-500 hover:text-gray-900 border border-gray-200 rounded-lg px-3 py-1.5 hover:border-gray-300 transition-colors'}
         aria-label={askHansOn ? (accessibleName(labelDesktop, subDesktop) ?? 'Ask Hans') : t.searchAriaLabel}
       >
+        {askHansOn && (
+          <>
+            <span aria-hidden="true" className="absolute inset-0 -z-10 bg-cover bg-right bg-no-repeat rtl:-scale-x-100" style={{ backgroundImage: 'url(/images/home-cta/askhans.webp)' }} />
+            <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a0b3d]/90 via-[#1a0b3d]/65 to-[#1a0b3d]/25 rtl:bg-gradient-to-l" />
+          </>
+        )}
         {askHansOn ? (
           <svg className={`h-4 w-4 flex-shrink-0 ${modeDesktop !== 'off' ? 'hidden' : ''}`} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9L19 14z" /></svg>
         ) : (

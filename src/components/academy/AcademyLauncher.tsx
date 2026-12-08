@@ -42,13 +42,17 @@ export const AcademyLauncher = forwardRef<HTMLButtonElement, { lang: AcademyLang
         onOpen()
       }}
       style={{ touchAction: 'manipulation' }}
-      className="group fixed z-[80] bottom-[8.5rem] right-[6rem] md:bottom-[5.5rem] md:right-[6.5rem] flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-violet-500 via-purple-600 to-fuchsia-500 text-white shadow-[0_0_18px_rgba(168,85,247,0.65)] ring-2 ring-white/80 transition-transform duration-200 hover:scale-110 hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="group fixed z-[80] bottom-[8.5rem] right-[6rem] md:bottom-[5.5rem] md:right-[6.5rem] isolate flex h-14 w-14 items-center justify-center rounded-full bg-[#1a0b3d] text-white shadow-[0_8px_20px_-4px_rgba(103,80,164,0.7),0_0_18px_2px_rgba(192,132,252,0.6)] ring-2 ring-white transition-transform duration-200 hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-full bg-fuchsia-400/60 motion-safe:animate-ping" />
+      <span aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden rounded-full">
+        <span className="absolute inset-0 bg-cover bg-right bg-no-repeat opacity-60" style={{ backgroundImage: 'url(/images/home-cta/academy.webp)' }} />
+        <span className="absolute inset-0 bg-gradient-to-br from-[#1a0b3d]/40 via-transparent to-[#7c3aed]/30" />
+      </span>
       <span aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden rounded-full">
         <span className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/70 to-transparent motion-safe:animate-academy-shine" />
       </span>
-      <span className="relative">
+      <span className="relative drop-shadow-[0_0_6px_rgba(216,180,254,0.9)]">
         <StudyHat />
       </span>
     </button>
