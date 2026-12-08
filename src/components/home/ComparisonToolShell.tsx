@@ -75,10 +75,11 @@ export function ComparisonToolShell({ groups, lang = 'en' }: { groups: CategoryC
             key={group.key}
             type="button"
             onClick={() => pickCategory(group.key)}
-            className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${
+            aria-pressed={category === group.key}
+            className={`inline-flex items-center rounded-full border px-3.5 py-2 text-xs font-bold transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 ${
               category === group.key
-                ? `${CHIP_CLASS[group.key].active} text-primary-foreground`
-                : `${CHIP_CLASS[group.key].idle} text-text-secondary hover:shadow-sm`
+                ? 'border-transparent bg-gradient-to-r from-[#1a0b3d] via-[#3b1d8f] to-[#7c3aed] text-white ring-2 ring-white shadow-[0_6px_16px_-4px_rgba(103,80,164,0.7),0_0_12px_rgba(192,132,252,0.45)]'
+                : `${CHIP_CLASS[group.key].idle} text-text-secondary hover:shadow-[0_6px_14px_-6px_rgba(103,80,164,0.6)]`
             }`}
           >
             {groupLabel(group.key, lang)}
@@ -116,8 +117,10 @@ export function ComparisonToolShell({ groups, lang = 'en' }: { groups: CategoryC
                     setSegmentIdx(i)
                     setSelected([])
                   }}
-                  className={`rounded-md border px-2.5 py-1 text-xs font-semibold ${
-                    i === segmentIdx ? 'border-primary text-primary bg-white' : 'border-border text-text-secondary'
+                  className={`rounded-full border px-3.5 py-1.5 text-xs font-bold transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 ${
+                    i === segmentIdx
+                      ? 'border-transparent bg-gradient-to-r from-[#1a0b3d] via-[#3b1d8f] to-[#7c3aed] text-white ring-2 ring-white shadow-[0_6px_16px_-4px_rgba(103,80,164,0.7),0_0_12px_rgba(192,132,252,0.45)]'
+                      : 'border-hub-violet-edge bg-white text-hub-violet-ink hover:border-hub-violet'
                   }`}
                 >
                   {s.label}
@@ -136,9 +139,11 @@ export function ComparisonToolShell({ groups, lang = 'en' }: { groups: CategoryC
                 return (
                   <label
                     key={r.slug}
-                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs ${
-                      on ? 'border-primary bg-white text-primary font-semibold' : 'border-border bg-white text-text-secondary'
-                    } cursor-pointer`}
+                    className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 focus-within:ring-2 focus-within:ring-hub-violet ${
+                      on
+                        ? 'border-transparent bg-gradient-to-r from-[#3b1d8f] to-[#7c3aed] font-bold text-white shadow-[0_6px_14px_-4px_rgba(103,80,164,0.7)]'
+                        : 'border-hub-violet-edge bg-white font-semibold text-text-secondary hover:border-hub-violet'
+                    }`}
                   >
                     <input type="checkbox" className="sr-only" checked={on} onChange={() => toggleTool(r.slug)} />
                     {r.name}
