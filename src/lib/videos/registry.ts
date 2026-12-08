@@ -3,6 +3,8 @@
 // Titles stay English (they are the YouTube titles); only the caption label is localized
 // (see ./labels.ts). Placement is keyed by article slug, so article text files stay untouched.
 
+import pageVideos from '@/data/page-videos.json'
+
 export type VideoAspect = '16:9' | '9:16'
 
 export interface ArticleVideo {
@@ -107,6 +109,24 @@ export const PAGE_VIDEOS: Record<string, PageVideo[]> = {
     { videoId: 'u-IECRWjZeU', placement: 'afterIntro' },
     { videoId: 'suFV98DP1Wk', placement: 'verdict' },
   ],
+}
+
+
+// ---- Per-page summary + full videos (src/data/page-videos.json) ----
+// Entries with an empty id are skipped at render time; scripts/validate-page-videos.mjs fails the build for them.
+function isoDuration(sec: number): string {
+  const m = Math.floor(sec / 60), s = sec % 60
+  return `PT${m ? `${m}M` : ''}${s || !m ? `${s}S` : ''}`
+}
+for (const [slug, entry] of Object.entries(pageVideos as Record<string, any>)) {
+  if (slug.startsWith('_')) continue
+  const list: PageVideo[] = (PAGE_VIDEOS[slug] ??= [])
+  for (const [slot, placement] of [['twoMin', 'afterIntro'], ['full', entry.full?.placement ?? 'afterIntro']] as const) {
+    const e = entry[slot]
+    if (!e?.id) continue
+    VIDEOS[e.id] = { id: e.id, title: e.title, description: e.description, durationIso: isoDuration(e.durationSeconds), aspect: '16:9', uploadDate: e.uploadDate }
+    list.push({ videoId: e.id, placement })
+  }
 }
 
 export function videosFor(slug: string, placement: VideoPlacement): ArticleVideo[] {

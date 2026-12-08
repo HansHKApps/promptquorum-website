@@ -1,0 +1,122 @@
+{
+  "_comment": "Two videos per page (PromptQuorum channel). IDs, uploadDate (ISO) and durationSeconds come from YouTube Studio once published. scripts/validate-page-videos.mjs fails the build while any is empty. placement = article section key AFTER which the full video renders (2-min video is always afterIntro). Titles stay English like the videos.",
+  "best-mac-for-local-ai-2026": {
+    "twoMin": {
+      "id": "",
+      "title": "Best Mac for local AI in 2026: the 2-minute summary",
+      "description": "A two-minute summary of the PromptQuorum guide: Best Mac for local AI in 2026.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "Best Mac for local AI in 2026 (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: Best Mac for local AI in 2026.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "commonMistakes"
+    }
+  },
+  "best-mini-pcs-local-llm": {
+    "twoMin": {
+      "id": "",
+      "title": "Best mini PCs for local LLMs: the 2-minute summary",
+      "description": "A two-minute summary of the PromptQuorum guide: Best mini PCs for local LLMs.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "Best mini PCs for local LLMs (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: Best mini PCs for local LLMs.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "mistakes"
+    }
+  },
+  "best-laptops-local-llm": {
+    "twoMin": {
+      "id": "",
+      "title": "Best laptops for local LLMs: the 2-minute summary",
+      "description": "A two-minute summary of the PromptQuorum guide: Best laptops for local LLMs.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "Best laptops for local LLMs (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: Best laptops for local LLMs.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "mistakes"
+    }
+  },
+  "best-zigbee-thread-dongles-2027": {
+    "twoMin": {
+      "id": "",
+      "title": "TODO-EXACT-TITLE-FROM-YOUTUBE-STUDIO",
+      "description": "A two-minute summary of the PromptQuorum guide: Best Zigbee and Thread dongles.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "Best Zigbee and Thread dongles (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: Best Zigbee and Thread dongles.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "methodology"
+    }
+  },
+  "local-ai-workstation-build-guide": {
+    "twoMin": {
+      "id": "",
+      "title": "Local AI workstation build guide: the 2-minute summary",
+      "description": "A two-minute summary of the PromptQuorum guide: Local AI workstation build guide.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "Local AI workstation build guide (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: Local AI workstation build guide.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "commonMistakes"
+    }
+  },
+  "gmktec-g3-plus-local-ai-review": {
+    "twoMin": {
+      "id": "",
+      "title": "GMKtec G3 Plus review: the 2-minute summary",
+      "description": "A two-minute summary of the PromptQuorum guide: GMKtec G3 Plus review.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "GMKtec G3 Plus N150 review (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: GMKtec G3 Plus review.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "methodology"
+    }
+  },
+  "olares-one-local-ai-review": {
+    "twoMin": {
+      "id": "",
+      "title": "Olares One review: the 2-minute summary",
+      "description": "A two-minute summary of the PromptQuorum guide: Olares One review.",
+      "uploadDate": "",
+      "durationSeconds": 0
+    },
+    "full": {
+      "id": "",
+      "title": "Olares One review: RTX 5090 mobile AI box (complete guide)",
+      "description": "The complete video version of the PromptQuorum guide: Olares One review.",
+      "uploadDate": "",
+      "durationSeconds": 0,
+      "placement": "methodology"
+    }
+  }
+}

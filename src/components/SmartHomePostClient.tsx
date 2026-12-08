@@ -35,6 +35,8 @@ import { CopyButton } from '@/components/CopyButton'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
+import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { videosFor } from '@/lib/videos/registry'
 import { getCalloutLabel } from '@/lib/calloutLabels'
 
 interface Props {
@@ -1098,6 +1100,9 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
+        {videosFor(slug, 'afterIntro').map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+        ))}
 
         {/* Affiliate disclosure — neutral third-party-link notice */}
         {article.affiliateDisclosure && (
@@ -1245,6 +1250,9 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
                     <Fragment key={key}>
                       {key === 'relatedReading' && <AffiliateBannerSlot at="AP3" />}
                       <SectionBlock section={section} colors={colors} skinCls={skinCls} id={sectionId} lang={lang} renderLinks={renderLinks} />
+                      {videosFor(slug, key).map((v) => (
+                        <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+                      ))}
                       {i === mid && <AffiliateBannerSlot at="AP2" />}
                       {i === bend && <AffiliateBannerSlot at="AP4" />}
                     </Fragment>
