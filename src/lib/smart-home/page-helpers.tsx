@@ -21,6 +21,7 @@ import { truncateTitle } from '@/lib/utils'
 import { SmartHomePostClient } from '@/components/SmartHomePostClient'
 import { smartHomeContent } from './content'
 import { SmartHomeHubTemplate, usesSmartHomeHubTemplate, withComputedGuideCount } from './hub-template'
+import { buildVideoObjects } from '@/lib/videos/registry'
 import { SMART_HOME_SLUG_TO_KEY } from './slugs'
 import { isNewArticle, isUpdatedArticle } from '@/lib/article-freshness'
 
@@ -349,6 +350,9 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      {buildVideoObjects(slug).map((v) => (
+        <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
+      ))}
       {faqSchema && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
