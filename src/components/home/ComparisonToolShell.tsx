@@ -29,6 +29,15 @@ const CHIP_CLASS: Record<string, { idle: string; active: string }> = {
   'at-the-edge': { idle: 'border-cat-at-the-edge-edge bg-cat-at-the-edge-tint', active: 'border-cat-at-the-edge bg-cat-at-the-edge' },
 }
 
+/** Idle pill look: white pill, edge in the category colour, plus a small glowing dot in that colour (taken from CHIP_CLASS). */
+function chipParts(key: string): { border: string; dot: string } {
+  const c = CHIP_CLASS[key]
+  return {
+    border: c.idle.split(' ').find((x) => x.startsWith('border-')) ?? 'border-hub-violet-edge',
+    dot: c.active.split(' ').find((x) => x.startsWith('bg-')) ?? 'bg-hub-violet',
+  }
+}
+
 /**
  * Pick a category, pick up to three tools, compare them side by side. The data comes from the tool
  * records (built on the server, see compare-data.ts) — the same source as the category articles —
@@ -79,9 +88,12 @@ export function ComparisonToolShell({ groups, lang = 'en' }: { groups: CategoryC
             className={`inline-flex items-center rounded-full border px-3.5 py-2 text-xs font-bold transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 ${
               category === group.key
                 ? 'border-transparent bg-gradient-to-r from-[#1a0b3d] via-[#3b1d8f] to-[#7c3aed] text-white ring-2 ring-white shadow-[0_6px_16px_-4px_rgba(103,80,164,0.7),0_0_12px_rgba(192,132,252,0.45)]'
-                : `${CHIP_CLASS[group.key].idle} text-text-secondary hover:shadow-[0_6px_14px_-6px_rgba(103,80,164,0.6)]`
+                : `${chipParts(group.key).border} bg-white text-text-primary hover:border-hub-violet hover:shadow-[0_6px_14px_-6px_rgba(103,80,164,0.6)]`
             }`}
           >
+            {category !== group.key && (
+              <span aria-hidden="true" className={`me-1.5 h-2 w-2 shrink-0 rounded-full ${chipParts(group.key).dot} shadow-[0_0_8px_1px_rgba(192,132,252,0.55)]`} />
+            )}
             {groupLabel(group.key, lang)}
           </button>
         ))}
