@@ -1666,7 +1666,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           </p>
         )}
         {videosFor(slug, 'afterIntro').map((v) => (
-          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
         ))}
 
         {/* Local AI App Directory: the interactive hub renders full-bleed
@@ -1914,7 +1914,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                     key === 'relatedReading' ? <AdTestSlot key={`${key}-t3`} at="P3" /> : null,
                     el,
                     ...videosFor(slug, key).map((v) => (
-                      <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} />
+                      <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
                     )),
                     vi !== -1 && vi === mid ? <PilotPromoSlot key={`${key}-p2`} at="P2" /> : null,
                     vi !== -1 && vi === bmid ? <AffiliateBannerSlot key={`${key}-ap2`} at="AP2" /> : null,

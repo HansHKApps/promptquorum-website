@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
 import { notFound } from 'next/navigation'
 import { truncateTitle } from '@/lib/utils'
+import { buildVideoObjects } from '@/lib/videos/registry'
 import { PromptBitesPostClient } from '@/components/PromptBitesPostClient'
 import { PromptBitesHubClient } from '@/components/PromptBitesHubClient'
 import { promptBitesContent } from './articles-barrel'
@@ -188,6 +189,9 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }} />
+      {buildVideoObjects(slug).map((v) => (
+        <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
+      ))}
       <PromptBitesPostClient
         slug={slug}
         lang={lang}

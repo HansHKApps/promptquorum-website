@@ -17,6 +17,8 @@ export interface ArticleVideo {
   durationIso: string
   aspect: VideoAspect
   uploadDate: string
+  /** Set for entries from page-videos.json: drives the localized kind label, alt text and the YouTube fallback link. */
+  slot?: 'twoMin' | 'full'
 }
 
 export const VIDEOS: Record<string, ArticleVideo> = {
@@ -124,14 +126,14 @@ for (const [slug, entry] of Object.entries(pageVideos as Record<string, any>)) {
   for (const [slot, placement] of [['twoMin', 'afterIntro'], ['full', entry.full?.placement ?? 'afterIntro']] as const) {
     const e = entry[slot]
     if (!e?.id) continue
-    VIDEOS[e.id] = { id: e.id, title: e.title, description: e.description, durationIso: isoDuration(e.durationSeconds), aspect: '16:9', uploadDate: e.uploadDate }
+    VIDEOS[e.id] = { id: e.id, title: e.title, description: e.description, durationIso: isoDuration(e.durationSeconds), aspect: '16:9', uploadDate: e.uploadDate, slot }
     list.push({ videoId: e.id, placement })
   }
 }
 
 export function videosFor(slug: string, placement: VideoPlacement): ArticleVideo[] {
   return (PAGE_VIDEOS[slug] ?? [])
-    .filter((p) => p.placement === placement)
+    .filter((p) => p.placement === placement || p.placement.split('|').includes(placement))
     .map((p) => VIDEOS[p.videoId])
     .filter((v): v is ArticleVideo => Boolean(v))
 }

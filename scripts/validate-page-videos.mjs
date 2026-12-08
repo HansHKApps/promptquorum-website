@@ -3,7 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 const data = JSON.parse(fs.readFileSync('src/data/page-videos.json', 'utf8'))
-const CLUSTERS = ['local-llms', 'power-local-llm', 'smart-home']
+const CLUSTERS = ['local-llms', 'power-local-llm', 'smart-home', 'prompt-bites']
 const errors = []
 const seen = new Map()
 for (const [slug, v] of Object.entries(data)) {
@@ -26,9 +26,14 @@ for (const [slug, v] of Object.entries(data)) {
     if (!Number.isInteger(e.durationSeconds) || e.durationSeconds <= 0) errors.push(`${tag}: durationSeconds must be a positive integer`)
   }
   if (v.full && file) {
-    const key = v.full.placement
-    if (!key || !new RegExp(`['"]?${key}['"]?\\s*:\\s*\\{`).test(fs.readFileSync(file, 'utf8'))) errors.push(`${slug}.full: placement section "${key}" not found in article`)
+    // placement may list alternates ("a|b") for locale forks with a different section layout; every one of the
+    // 9 locale blocks must contain one of them, otherwise the full video silently disappears in that locale.
+    const alts = String(v.full.placement || '').split('|').filter(Boolean)
+    const text = fs.readFileSync(file, 'utf8')
+    const hits = alts.reduce((n, key) => n + (text.match(new RegExp(`^\\s*['"]?${key}['"]?\\s*:\\s*\\{`, 'gm')) || []).length, 0)
+    if (!alts.length || hits < 9) errors.push(`${slug}.full: placement "${v.full.placement}" found in ${hits}/9 locale blocks of ${file}`)
   }
+  if (Array.isArray(v.shorts)) for (const sh of v.shorts) if (!/^[A-Za-z0-9_-]{11}$/.test(sh.id || '')) errors.push(`${slug}.shorts: malformed id ${JSON.stringify(sh.id)}`)
 }
 if (errors.length) { console.error(`validate-page-videos: ${errors.length} problem(s)\n - ` + errors.join('\n - ')); process.exit(1) }
 console.log(`validate-page-videos: OK (${seen.size} videos)`)

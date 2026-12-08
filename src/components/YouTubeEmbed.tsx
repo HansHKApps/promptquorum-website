@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { VIDEO_LABELS, type VideoLabelLang } from '@/lib/videos/labels'
+import { VIDEO_LABELS, PAGE_VIDEO_LABELS, type VideoLabelLang } from '@/lib/videos/labels'
 import type { VideoAspect } from '@/lib/videos/registry'
 
 interface Props {
@@ -12,6 +12,10 @@ interface Props {
   /** Caption label (localized); the English video title is appended. */
   caption?: string
   lang?: string
+  /** Page-video mode (page-videos.json): localized kind label, thumbnail alt, caption and a plain YouTube link. */
+  slot?: 'twoMin' | 'full'
+  /** The page's own localized H1. */
+  topic?: string
 }
 
 /**
@@ -20,15 +24,22 @@ interface Props {
  * youtube-nocookie.com, is created only after the click. The aspect-ratio box is reserved
  * up front so layout shift is zero.
  */
-export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = 'en' }: Props) {
+export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = 'en', slot, topic }: Props) {
   const [active, setActive] = useState(false)
   const labels = VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en']
+  const pv = slot ? PAGE_VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en'] : null
+  const kind = pv ? (slot === 'full' ? pv.kindFull : pv.kindTwoMin) : ''
   const vertical = aspect === '9:16'
-  const label = caption ?? labels.caption
+  const label = pv ? `${kind} · ${pv.englishNarration} · ${pv.aiNote}` : (caption ?? labels.caption)
+  const heading = pv && topic ? `${kind}: ${topic}` : title
   const mins = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(durationIso)
   const duration = mins ? `${mins[1] ?? '0'}:${String(mins[2] ?? '0').padStart(2, '0')}` : ''
 
   return (
+    <>
+    {pv && slot === 'twoMin' && (
+      <h2 className="mt-8 mb-0 text-xl font-semibold text-text-primary" dir={lang === 'ar' ? 'rtl' : undefined}>{pv.sectionHeading}</h2>
+    )}
     <figure
       className="yt-embed my-8 mx-auto w-full"
       style={{ maxWidth: vertical ? 320 : 720 }}
@@ -42,7 +53,7 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
         {active ? (
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
-            title={title}
+            title={heading}
             className="absolute inset-0 h-full w-full"
             allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
@@ -52,12 +63,12 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
           <button
             type="button"
             onClick={() => setActive(true)}
-            aria-label={`${labels.play}: ${title}${duration ? ` (${duration})` : ''}`}
+            aria-label={pv && topic ? `${pv.playLabel}: ${kind} – ${topic}` : `${labels.play}: ${title}${duration ? ` (${duration})` : ''}`}
             className="group absolute inset-0 h-full w-full cursor-pointer focus:outline-none focus-visible:ring-4 focus-visible:ring-blue-500"
           >
             <img
               src={`/video-thumbs/${id}.jpg`}
-              alt=""
+              alt={pv && topic ? `${pv.thumbAltPrefix}: ${kind} – ${topic}` : ''}
               loading="lazy"
               decoding="async"
               className="absolute inset-0 h-full w-full object-cover"
@@ -78,8 +89,15 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
         )}
       </div>
       <figcaption className="mt-2 text-center text-sm text-text-secondary">
-        {label}: <bdi dir="ltr">{title}</bdi>
+        {pv ? label : <>{label}: <bdi dir="ltr">{title}</bdi></>}
+        {pv && (
+          <>
+            {' · '}
+            <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">{pv.watchOnYouTube}</a>
+          </>
+        )}
       </figcaption>
     </figure>
+    </>
   )
 }

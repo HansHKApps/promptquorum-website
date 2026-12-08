@@ -118,5 +118,237 @@
       "durationSeconds": 173,
       "placement": "methodology"
     }
+  },
+  "best-gpu-buying-guide-local-llm-2026": {
+    "twoMin": {
+      "id": "BwtvSZFbYnI",
+      "title": "Best GPU for local LLMs in 2026: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to the buying guide for the best graphics card for local AI in 2026: the memory rule, the tiers, the price surge and the catches.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 123
+    },
+    "full": {
+      "id": "yes-O8emS7Q",
+      "title": "Best GPU for local LLMs in 2026: the complete guide",
+      "description": "The complete PromptQuorum guide to the buying guide for the best graphics card for local AI in 2026: the memory rule, the tiers, the price surge and the catches.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 190,
+      "placement": "commonMistakes"
+    },
+    "shorts": [
+      {
+        "id": "FCJnH1vTzz8",
+        "durationSeconds": 24,
+        "title": "How much GPU memory does local AI need?"
+      },
+      {
+        "id": "e2on6oGXHdE",
+        "durationSeconds": 30,
+        "title": "GPU prices jumped in 2026: RTX 5090 at 2.5x launch price"
+      }
+    ]
+  },
+  "best-gpus-for-local-llms": {
+    "twoMin": {
+      "id": "Sh39IUh-5tQ",
+      "title": "Best GPUs for local LLMs: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to the best graphics cards for local AI in 2026: the speed ranking, the prices, what fits and how far to trust the numbers.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 111
+    },
+    "full": {
+      "id": "gqMyWVN-MiA",
+      "title": "Best GPUs for local LLMs: the complete guide",
+      "description": "The complete PromptQuorum guide to the best graphics cards for local AI in 2026: the speed ranking, the prices, what fits and how far to trust the numbers.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 184,
+      "placement": "commonMistakes"
+    },
+    "shorts": [
+      {
+        "id": "S4xFm-vtosQ",
+        "durationSeconds": 27,
+        "title": "Fastest GPU for local AI? The speed ranking"
+      },
+      {
+        "id": "5g2R97eNXi0",
+        "durationSeconds": 33,
+        "title": "One RTX 5090, two very different prices"
+      }
+    ]
+  },
+  "used-gpus-for-local-llms": {
+    "twoMin": {
+      "id": "xNExzc2CAlU",
+      "title": "Used GPUs for local LLMs: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to buying a used graphics card for local AI: the prices, mining cards, the memory test and the mistakes to avoid.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 116
+    },
+    "full": {
+      "id": "sv51YU5IMoc",
+      "title": "Used GPUs for local LLMs: the complete guide",
+      "description": "The complete PromptQuorum guide to buying a used graphics card for local AI: the prices, mining cards, the memory test and the mistakes to avoid.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 179,
+      "placement": "mistakes"
+    },
+    "shorts": [
+      {
+        "id": "bkC_UKlDEts",
+        "durationSeconds": 25,
+        "title": "Is a used GPU always cheaper than new? Not always"
+      },
+      {
+        "id": "h09JSmwcxfU",
+        "durationSeconds": 22,
+        "title": "Buying a used mining GPU? Test the memory first"
+      }
+    ]
+  },
+  "vram-for-70b-model": {
+    "twoMin": {
+      "id": "6w3KNNBNd8E",
+      "title": "How much VRAM for a 70B model?: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to how much video memory a 70B model needs: the size, the hardware options, the speeds and renting versus buying.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 110
+    },
+    "full": {
+      "id": "THuahBn0SAY",
+      "title": "How much VRAM for a 70B model?: the complete guide",
+      "description": "The complete PromptQuorum guide to how much video memory a 70B model needs: the size, the hardware options, the speeds and renting versus buying.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 169,
+      "placement": "body2"
+    },
+    "shorts": [
+      {
+        "id": "0FylfRb1log",
+        "durationSeconds": 31,
+        "title": "Rent or buy a GPU for a 70B model?"
+      },
+      {
+        "id": "iawEA9mdDMk",
+        "durationSeconds": 29,
+        "title": "Same two GPUs, very different 70B speeds"
+      }
+    ]
+  },
+  "70b-models-consumer-hardware": {
+    "twoMin": {
+      "id": "GZmtHFEgSws",
+      "title": "Running 70B models on consumer hardware: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to running 70B models on consumer hardware: the size, the speed rule, the hardware options and the mistakes.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 114
+    },
+    "full": {
+      "id": "t3X-DEhmmBU",
+      "title": "Running 70B models on consumer hardware: the complete guide",
+      "description": "The complete PromptQuorum guide to running 70B models on consumer hardware: the size, the speed rule, the hardware options and the mistakes.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 183,
+      "placement": "commonMistakes"
+    },
+    "shorts": [
+      {
+        "id": "NEleXDfNVdk",
+        "durationSeconds": 30,
+        "title": "Why is a 70B model slow on big-memory machines?"
+      },
+      {
+        "id": "kE0FDWtmDb0",
+        "durationSeconds": 30,
+        "title": "DGX Spark with 128 GB: is it fast on a 70B model?"
+      }
+    ]
+  },
+  "how-much-unified-memory-for-local-llm": {
+    "twoMin": {
+      "id": "_EITf5DEtCw",
+      "title": "How much unified memory for local LLMs on a Mac?: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to how much unified memory you need for local AI on a Mac: the tiers, the limits, the context cost and the prices.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 109
+    },
+    "full": {
+      "id": "RfQlxCMHSrM",
+      "title": "How much unified memory for local LLMs on a Mac?: the complete guide",
+      "description": "The complete PromptQuorum guide to how much unified memory you need for local AI on a Mac: the tiers, the limits, the context cost and the prices.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 174,
+      "placement": "buyMax|buyingAdvice"
+    },
+    "shorts": [
+      {
+        "id": "DewZTup5gFM",
+        "durationSeconds": 25,
+        "title": "Can you upgrade Mac memory later for local AI?"
+      },
+      {
+        "id": "mfq7u2W5Lps",
+        "durationSeconds": 28,
+        "title": "How much Mac memory does a 70B model need?"
+      }
+    ]
+  },
+  "gpu-vs-cpu-vs-apple-silicon": {
+    "twoMin": {
+      "id": "C1SZFfOmIS0",
+      "title": "GPU vs CPU vs Apple Silicon for local LLMs: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to graphics cards versus processors versus Apple Silicon for local AI: speed, power, cost and how far to trust the numbers.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 114
+    },
+    "full": {
+      "id": "r2x3Mgdug7g",
+      "title": "GPU vs CPU vs Apple Silicon for local LLMs: the complete guide",
+      "description": "The complete PromptQuorum guide to graphics cards versus processors versus Apple Silicon for local AI: speed, power, cost and how far to trust the numbers.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 180,
+      "placement": "commonMistakes"
+    },
+    "shorts": [
+      {
+        "id": "oeCA0X9YMJ0",
+        "durationSeconds": 30,
+        "title": "GPU or Mac for local AI: which uses less power?"
+      },
+      {
+        "id": "50CoNWrCh38",
+        "durationSeconds": 26,
+        "title": "Is a CPU enough for local AI? It depends on memory"
+      }
+    ]
+  },
+  "best-cpu-only-llm": {
+    "twoMin": {
+      "id": "F236b82MyvM",
+      "title": "Best CPU-only local LLMs: the 2-minute summary",
+      "description": "A 2-minute summary of the PromptQuorum guide to the best local AI models that run on a processor alone: the top picks, the speed rule, the memory you need and the mistakes.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 122
+    },
+    "full": {
+      "id": "zgxr50JTwIc",
+      "title": "Best CPU-only local LLMs: the complete guide",
+      "description": "The complete PromptQuorum guide to the best local AI models that run on a processor alone: the top picks, the speed rule, the memory you need and the mistakes.",
+      "uploadDate": "2026-12-08",
+      "durationSeconds": 179,
+      "placement": "commonMistakes"
+    },
+    "shorts": [
+      {
+        "id": "ARYwQHeAgzo",
+        "durationSeconds": 27,
+        "title": "Local AI without a GPU? The top pick"
+      },
+      {
+        "id": "vNkO-YsovZg",
+        "durationSeconds": 25,
+        "title": "One mistake that halves CPU-only AI speed"
+      }
+    ]
   }
 }

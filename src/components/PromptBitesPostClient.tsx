@@ -25,6 +25,8 @@ import { bannerIndexAt, bannerMidIndex } from '@/lib/affiliate-banners/lookup'
 import { AffiliateBannerSlot } from '@/components/affiliate-banner/AffiliateBannerSlot'
 import { AcademyBannerSlot, AcademyBannerPanels } from '@/components/academy-banner/AcademyBanner'
 import { AskHansBannerSlot, AskHansBannerPanels } from '@/components/ask-hans-banner/AskHansBanner'
+import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { videosFor } from '@/lib/videos/registry'
 import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBanner'
 
 interface Props {
@@ -716,10 +718,17 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
           )}
         </div>
 
+        {videosFor(slug, 'afterIntro').map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+        ))}
+
         {/* Body sections */}
         {bodySections.map(([sectionKey, section], i) => (
           <Fragment key={sectionKey}>
             <BodySection section={section} lang={lang} />
+            {videosFor(slug, sectionKey).map((v) => (
+              <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+            ))}
             {i === bannerMidIndex(bodySections.length) && <AffiliateBannerSlot at="AP2" />}
             {i === academyMid40 && <AcademyBannerSlot placement="mid40" />}
             {i === academyMid70 && <AcademyBannerSlot placement="mid70" />}
