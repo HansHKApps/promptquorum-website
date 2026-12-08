@@ -43,6 +43,13 @@ export const app: ToolRecord = {
     ar: 'تطبيق Mac ينظّم الملفات على لوحة ويبحث فيها بلغة طبيعية ويقرأ المستندات بصوت عالٍ، مع إجراء التحليل على جهازك',
     ko: '캔버스에서 파일을 정리하고 자연어로 검색하며 문서를 소리 내어 읽어 주는, 분석을 내 기기에서 처리하는 Mac 앱',
   },
+  reviewSlug: 'vostlinx-review',
+  pqReview: {
+    date: '2026-12-08',
+    version: '1.0.0-beta.6',
+    versionSourceUrl: 'https://github.com/vostlinx/vostlinx.github.io/releases',
+  },
+  verdict: 'Best for Apple-silicon Mac users who want one workspace to organize, search and read files with AI documented to run on the device and who accept beta software; limited by closed source, no named models or hardware needs, unnamed optional third-party AI connections and an unclear legal entity.',
   lastVerifiedDate: '2026-12-08',
   lastUpstreamUpdate: '2026-12-08', // GitHub release v1.0.0-beta.6 "released this 08 Dec" (page shows no year; repo created Dec 2026)
   lastUpstreamUpdateSource: 'https://github.com/vostlinx/vostlinx.github.io/releases',

@@ -64,6 +64,7 @@ import { article as a_whisper_notes_review } from './articles/whisper-notes-revi
 import { article as a_aiko_review } from './articles/aiko-review'
 import { article as a_weesper_transcribe_review } from './articles/weesper-transcribe-review'
 import { article as a_wafflenote_review } from './articles/wafflenote-review'
+import { article as a_vostlinx_review } from './articles/vostlinx-review'
 import { article as a_pocketbot_review } from './articles/pocketbot-review'
 import { article as a_chocky_review } from './articles/chocky-review'
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
@@ -874,6 +875,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'aiko-review':                                   a_aiko_review,
   'weesper-transcribe-review':                     a_weesper_transcribe_review,
   'wafflenote-review':                             a_wafflenote_review,
+  'vostlinx-review':                               a_vostlinx_review,
   'pocketbot-review':                              a_pocketbot_review,
   'chocky-review':                                 a_chocky_review,
   'diffusionbear-review':                          a_diffusionbear_review,

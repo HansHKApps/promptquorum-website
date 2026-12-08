@@ -1257,6 +1257,7 @@ const HUB_THEMES: Array<{
       'ai-file-sorter-review',
       'stratosort-review',
       'pixafind-review',
+      'vostlinx-review',
       'linkwarden-review',
       'blinko-review',
       'tolaria-review',
