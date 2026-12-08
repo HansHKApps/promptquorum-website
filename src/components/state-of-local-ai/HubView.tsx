@@ -3,7 +3,8 @@ import { getLangDir, toOutputLocale } from '@/lib/i18n/constants'
 import { formatDisplayDate, formatDisplayMonthYear } from '@/lib/formatDisplayDate'
 import { HUB_PATH, NEXT_ISSUE_ISO, PRESS_CONTACT, ISSUES, LATEST, issuePath, evidencePath } from '@/lib/state-of-local-ai/issues'
 import { SOLA_STRINGS } from '@/lib/state-of-local-ai/i18n'
-import { Breadcrumb, JsonLd, Hero, crumbSchema, CARD, BTN, CiteBox, kickerFor, localePath } from '@/components/state-of-local-ai/shared'
+import { HomeCtaButton } from '@/components/home/HomeCtaButton'
+import { Breadcrumb, JsonLd, Hero, crumbSchema, CARD, CiteBox, kickerFor, localePath } from '@/components/state-of-local-ai/shared'
 
 export function HubView({ lang }: { lang: Language }) {
   const t = SOLA_STRINGS[lang]
@@ -35,7 +36,7 @@ export function HubView({ lang }: { lang: Language }) {
           <p className="text-text-secondary">{latest.subtitle}</p>
           <p className="text-sm text-text-muted">{formatDisplayDate(LATEST.isoDate, lang)}</p>
           <p className="flex flex-wrap items-center gap-x-5 gap-y-2 !mb-0">
-            <a href={localePath(issuePath(LATEST), lang)} className={BTN}>{t.readReport}</a>
+            <a href={localePath(issuePath(LATEST), lang)} className="group inline-block"><HomeCtaButton art="guides">{t.readReport}</HomeCtaButton></a>
             <a href={evidencePath(LATEST)} hrefLang="en">{t.evidenceFile}</a>
           </p>
         </section>

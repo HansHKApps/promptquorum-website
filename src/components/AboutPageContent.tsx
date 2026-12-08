@@ -377,7 +377,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
             </div>
             <p className={`${BODY} mt-6`}>
               {copy.solaNextLabel} {formatDisplayMonthYear(NEXT_ISSUE_ISO, lang)} ·{' '}
-              <a href={lang === 'en' ? HUB_PATH : `/${lang}${HUB_PATH}`} className={LINK}>{copy.solaAllLink} {arrow}</a>
+              <a href={lang === 'en' ? HUB_PATH : `/${lang}${HUB_PATH}`} className="group mt-2 inline-block max-w-full"><HomeCtaButton art="guides" wrap>{copy.solaAllLink} {arrow}</HomeCtaButton></a>
             </p>
           </section>
 
@@ -563,8 +563,8 @@ export function AboutPageContent({ lang }: { lang: Language }) {
               ))}
             </ul>
             <p className={`${BODY} italic mb-6`}>{copy.academyHonest}</p>
-            <AboutTrackedLink href={lp('/academy')} via="academy" className={LINK}>
-              {copy.ctaAcademy} {arrow}
+            <AboutTrackedLink href={lp('/academy')} via="academy" className="group inline-block max-w-full">
+              <HomeCtaButton art="academy" wrap>{copy.ctaAcademy} {arrow}</HomeCtaButton>
             </AboutTrackedLink>
           </section>
 
@@ -590,11 +590,11 @@ export function AboutPageContent({ lang }: { lang: Language }) {
               })}
             </ul>
             <div className="flex flex-wrap gap-4 mb-10">
-              <AboutTrackedLink href={lp('/directory')} via="goal_browse" className={LINK}>
-                {copy.ctaBrowse} {arrow}
+              <AboutTrackedLink href={lp('/directory')} via="goal_browse" className="group inline-block max-w-full">
+                <HomeCtaButton art="directory" wrap>{copy.ctaBrowse} {arrow}</HomeCtaButton>
               </AboutTrackedLink>
-              <AboutTrackedLink href={lp('/directory?hw=1#hw-profile-widget')} via="goal_hardware" className={LINK}>
-                {copy.ctaSetHardware} {arrow}
+              <AboutTrackedLink href={lp('/directory?hw=1#hw-profile-widget')} via="goal_hardware" className="group inline-block max-w-full">
+                <HomeCtaButton art="apps" wrap>{copy.ctaSetHardware} {arrow}</HomeCtaButton>
               </AboutTrackedLink>
             </div>
 
@@ -690,8 +690,8 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 ))}
               </span>
             </p>
-            <AboutTrackedLink href={lp('/directory#mcp-connect-heading')} via="mcp_guide" className={LINK}>
-              {copy.ctaMcpGuide} {arrow}
+            <AboutTrackedLink href={lp('/directory#mcp-connect-heading')} via="mcp_guide" className="group inline-block max-w-full">
+              <HomeCtaButton art="mcp" wrap>{copy.ctaMcpGuide} {arrow}</HomeCtaButton>
             </AboutTrackedLink>
           </section>
 
