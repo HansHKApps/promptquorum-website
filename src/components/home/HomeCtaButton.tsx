@@ -15,6 +15,7 @@ export function HomeCtaButton({ art, children, wide = false }: { art: HomeCtaArt
         className="absolute inset-0 -z-10 bg-cover bg-right bg-no-repeat transition-transform duration-500 group-hover:scale-110 rtl:-scale-x-100 rtl:group-hover:-scale-x-110 rtl:group-hover:scale-y-110"
         style={{ backgroundImage: `url(/images/home-cta/${art}${wide ? '-wide' : ''}.webp)` }}
       />
+      {wide && <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a0b3d]/85 via-[#1a0b3d]/55 to-transparent rtl:bg-gradient-to-l" />}
       <span className={`relative ${wide ? '' : 'whitespace-nowrap'} [text-shadow:0_1px_6px_rgba(10,0,40,0.7)]`}>{children}</span>
     </span>
   )

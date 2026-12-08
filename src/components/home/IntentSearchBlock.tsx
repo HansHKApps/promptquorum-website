@@ -17,6 +17,15 @@ const INTENTS: { key: Intent; labelKey: HomeUiKey; exampleKey: HomeUiKey }[] = [
   { key: 'compare', labelKey: 'intentCompare', exampleKey: 'exampleCompare' },
 ]
 
+const ICON_PROPS = { viewBox: '0 0 24 24', width: 14, height: 14, fill: 'none', stroke: 'currentColor', strokeWidth: 2.2, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true, className: 'shrink-0' } as const
+
+/** Small line icon per intent: app grid, open book, balance scale. */
+function IntentIcon({ intent }: { intent: Intent }) {
+  if (intent === 'find-app') return <svg {...ICON_PROPS}><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
+  if (intent === 'learn') return <svg {...ICON_PROPS}><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z" /><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z" /></svg>
+  return <svg {...ICON_PROPS}><path d="M12 3v18" /><path d="M5 7h14" /><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0z" /><path d="M19 7l-3 7a3.5 3.5 0 0 0 6 0z" /></svg>
+}
+
 export function IntentSearchBlock({ lang = 'en', appCount }: { lang?: Language; appCount: number }) {
   const [intent, setIntent] = useState<Intent>('find-app')
   const [query, setQuery] = useState('')
@@ -63,12 +72,14 @@ export function IntentSearchBlock({ lang = 'en', appCount }: { lang?: Language; 
               setIntent(i.key)
               setHasSearched(false)
             }}
-            className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${
+            aria-pressed={intent === i.key}
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-bold transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 ${
               intent === i.key
-                ? 'border-hub-violet bg-hub-violet text-white'
-                : 'border-hub-violet-edge bg-white text-hub-violet-ink hover:border-hub-violet'
+                ? 'border-transparent bg-gradient-to-r from-[#1a0b3d] via-[#3b1d8f] to-[#7c3aed] text-white ring-2 ring-white shadow-[0_6px_16px_-4px_rgba(103,80,164,0.7),0_0_12px_rgba(192,132,252,0.45)]'
+                : 'border-hub-violet-edge bg-white text-hub-violet-ink hover:border-hub-violet hover:shadow-[0_6px_14px_-6px_rgba(103,80,164,0.6)]'
             }`}
           >
+            <IntentIcon intent={i.key} />
             {t(i.labelKey, lang)}
           </button>
         ))}
@@ -83,8 +94,18 @@ export function IntentSearchBlock({ lang = 'en', appCount }: { lang?: Language; 
           placeholder={t('searchPlaceholderTemplate', lang, { example: activeExample })}
           className="min-w-0 flex-1 rounded-[10px] border border-hub-violet-edge bg-white px-3 py-2 text-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary/40"
         />
-        <button type="submit" className="shrink-0 rounded-[10px] bg-hub-violet px-4 py-2 text-sm font-bold text-white">
-          {t('searchButton', lang)}
+        <button
+          type="submit"
+          className="group relative isolate inline-flex shrink-0 items-center gap-1.5 overflow-hidden rounded-[10px] bg-[#1a0b3d] px-4 py-2 text-sm font-extrabold text-white ring-2 ring-white shadow-[0_8px_18px_-6px_var(--hub-violet)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_22px_-6px_var(--hub-violet),0_0_16px_2px_rgba(192,132,252,0.55)]"
+        >
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-cover bg-right bg-no-repeat opacity-90 transition-transform duration-500 group-hover:scale-110 rtl:-scale-x-100 rtl:group-hover:-scale-x-110 rtl:group-hover:scale-y-110"
+            style={{ backgroundImage: 'url(/images/home-cta/directory.webp)' }}
+          />
+          <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a0b3d]/95 via-[#1a0b3d]/80 to-[#1a0b3d]/30 rtl:bg-gradient-to-l" />
+          <HomeIcon name="search" size={15} className="shrink-0 text-white" />
+          <span className="[text-shadow:0_1px_6px_rgba(10,0,40,0.8)]">{t('searchButton', lang)}</span>
         </button>
       </form>
 
