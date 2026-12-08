@@ -6,7 +6,7 @@ import { translations, type Language } from '@/translations'
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { BackLink } from '@/components/BackLink'
 
-const EFFECTIVE_DATE = '4 December 2026'
+const EFFECTIVE_DATE = '8 December 2026'
 const CONTROLLER = 'PromptQuorum'
 const CONTROLLER_EMAIL = 'hello@promptquorum.com'
 const SITE_URL = 'https://www.promptquorum.com'
@@ -54,7 +54,7 @@ export function PrivacyPageClient({ initialLang }: PrivacyPageClientProps) {
             {t.privacyPageTitle}
           </h1>
           <p className="text-sm font-mono text-text-secondary">
-            {t.privacyEffectiveDate} <time dateTime="2026-12-04">{EFFECTIVE_DATE}</time> &nbsp;·&nbsp; {t.privacyController} {CONTROLLER} &nbsp;·&nbsp; {t.privacyContact} {CONTROLLER_EMAIL}
+            {t.privacyEffectiveDate} <time dateTime="2026-12-08">{EFFECTIVE_DATE}</time> &nbsp;·&nbsp; {t.privacyController} {CONTROLLER} &nbsp;·&nbsp; {t.privacyContact} {CONTROLLER_EMAIL}
           </p>
         </div>
 
@@ -199,6 +199,12 @@ export function PrivacyPageClient({ initialLang }: PrivacyPageClientProps) {
                     <Td>{t.privacyS4Row8Role}</Td>
                     <Td>{t.privacyS4Row8Data}</Td>
                     <Td>{t.privacyS4Row8Loc}</Td>
+                  </tr>
+                  <tr className="border-b border-gray-100">
+                    <Td><strong>{t.privacyS4Row9Proc}</strong></Td>
+                    <Td>{t.privacyS4Row9Role}</Td>
+                    <Td>{t.privacyS4Row9Data}</Td>
+                    <Td>{t.privacyS4Row9Loc}</Td>
                   </tr>
                 </tbody>
               </table>

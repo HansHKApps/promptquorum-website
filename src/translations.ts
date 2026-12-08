@@ -187,6 +187,10 @@ export const translations = {
     privacyS4Row8Role: "AI model provider for Ask Hans — generates the answers to questions sent to Ask Hans",
     privacyS4Row8Data: "Your Ask Hans input and the earlier messages of the conversation, plus directory data returned by our tools",
     privacyS4Row8Loc: "Provider headquartered in the United States; where the data is processed depends on Anthropic and is outside our control",
+    privacyS4Row9Proc: "YouTube (Google LLC)",
+    privacyS4Row9Role: "Embedded videos — the YouTube player (youtube-nocookie.com) loads only after you click play; before that, your browser makes no connection to YouTube",
+    privacyS4Row9Data: "After your click: IP address and technical request data; YouTube may store or read information on your device while the video plays",
+    privacyS4Row9Loc: "Provider headquartered in the United States",
     privacyS4Closure: "We do not sell your data to any third party. We do not share your email address with advertisers.",
 
     // Section 5
@@ -511,6 +515,10 @@ export const translations = {
     privacyS4Row8Role: "KI-Modell-Anbieter für Ask Hans — erzeugt die Antworten auf Fragen, die an Ask Hans gesendet werden",
     privacyS4Row8Data: "Ihre Eingabe in Ask Hans und die früheren Nachrichten des Gesprächs sowie von unseren Werkzeugen gelieferte Verzeichnisdaten",
     privacyS4Row8Loc: "Anbieter mit Sitz in den USA; wo die Daten verarbeitet werden, hängt von Anthropic ab und liegt außerhalb unseres Einflusses",
+    privacyS4Row9Proc: "YouTube (Google LLC)",
+    privacyS4Row9Role: "Eingebettete Videos – der YouTube-Player (youtube-nocookie.com) wird erst geladen, nachdem Sie auf „Wiedergabe“ geklickt haben; zuvor stellt Ihr Browser keine Verbindung zu YouTube her",
+    privacyS4Row9Data: "Nach Ihrem Klick: IP-Adresse und technische Anfragedaten; YouTube kann während der Wiedergabe Informationen auf Ihrem Gerät speichern oder auslesen",
+    privacyS4Row9Loc: "Anbieter mit Sitz in den Vereinigten Staaten",
     privacyS4Closure: "Wir verkaufen Ihre Daten nicht an Dritte. Wir geben Ihre E-Mail-Adresse nicht an Werbetreibende weiter.",
 
     // Section 5
@@ -843,6 +851,10 @@ export const translations = {
     privacyS4Row8Role: "Fournisseur du modèle d'IA d'Ask Hans — génère les réponses aux questions envoyées à Ask Hans",
     privacyS4Row8Data: "Votre saisie dans Ask Hans et les messages précédents de la conversation, ainsi que les données d'annuaire renvoyées par nos outils",
     privacyS4Row8Loc: "Fournisseur dont le siège est aux États-Unis ; le lieu de traitement des données dépend d'Anthropic et échappe à notre contrôle",
+    privacyS4Row9Proc: "YouTube (Google LLC)",
+    privacyS4Row9Role: "Vidéos intégrées — le lecteur YouTube (youtube-nocookie.com) ne se charge qu'après votre clic sur « Lecture » ; auparavant, votre navigateur n'établit aucune connexion avec YouTube",
+    privacyS4Row9Data: "Après votre clic : adresse IP et données techniques de la requête ; YouTube peut stocker ou lire des informations sur votre appareil pendant la lecture de la vidéo",
+    privacyS4Row9Loc: "Prestataire dont le siège est aux États-Unis",
     privacyS4Closure: "Nous ne vendons pas vos données à des tiers. Nous ne partageons pas votre adresse e-mail avec les annonceurs.",
 
     // Section 5
@@ -1167,6 +1179,10 @@ export const translations = {
     privacyS4Row8Role: "Ask Hans用のAIモデル提供者 — Ask Hansに送信された質問への回答を生成します",
     privacyS4Row8Data: "Ask Hansへの入力内容、会話のこれまでのメッセージ、および当社ツールが返すディレクトリデータ",
     privacyS4Row8Loc: "米国に本社を置く提供者。データの処理場所はAnthropicに依存し、当社が左右できるものではありません",
+    privacyS4Row9Proc: "YouTube（Google LLC）",
+    privacyS4Row9Role: "埋め込み動画 — YouTubeプレーヤー（youtube-nocookie.com）は、再生ボタンをクリックした後にのみ読み込まれます。クリックするまで、お使いのブラウザがYouTubeに接続することはありません",
+    privacyS4Row9Data: "クリック後：IPアドレスとリクエストの技術データ。動画の再生中に、YouTubeがお使いの端末に情報を保存または読み取ることがあります",
+    privacyS4Row9Loc: "提供元の本社は米国",
     privacyS4Closure: "私たちはあなたのデータを第三者に売却しません。あなたのメールアドレスを広告主と共有することはありません。",
 
     // Section 5
@@ -1491,6 +1507,10 @@ export const translations = {
     privacyS4Row8Role: "Ask Hans 的 AI 模型提供方 — 为发送给 Ask Hans 的问题生成回答",
     privacyS4Row8Data: "你在 Ask Hans 中的输入、对话的先前消息，以及我们的工具返回的目录数据",
     privacyS4Row8Loc: "总部位于美国的提供方；数据在何处处理取决于 Anthropic，不在我们的控制范围内",
+    privacyS4Row9Proc: "YouTube（Google LLC）",
+    privacyS4Row9Role: "嵌入式视频 — YouTube 播放器（youtube-nocookie.com）仅在您点击播放后才会加载；在此之前，您的浏览器不会与 YouTube 建立任何连接",
+    privacyS4Row9Data: "点击后：IP 地址和技术性请求数据；视频播放期间，YouTube 可能会在您的设备上存储或读取信息",
+    privacyS4Row9Loc: "总部位于美国的提供方",
     privacyS4Closure: "我们不向任何第三方出售您的数据。我们不与广告商分享您的电子邮件地址。",
 
     // Section 5
@@ -1815,6 +1835,10 @@ export const translations = {
     privacyS4Row8Role: "Proveedor del modelo de IA de Ask Hans — genera las respuestas a las preguntas enviadas a Ask Hans",
     privacyS4Row8Data: "Tu entrada en Ask Hans y los mensajes anteriores de la conversación, además de los datos del directorio devueltos por nuestras herramientas",
     privacyS4Row8Loc: "Proveedor con sede en Estados Unidos; dónde se tratan los datos depende de Anthropic y escapa a nuestro control",
+    privacyS4Row9Proc: "YouTube (Google LLC)",
+    privacyS4Row9Role: "Vídeos incrustados: el reproductor de YouTube (youtube-nocookie.com) solo se carga después de que hagas clic en reproducir; antes, tu navegador no establece ninguna conexión con YouTube",
+    privacyS4Row9Data: "Tras tu clic: dirección IP y datos técnicos de la solicitud; YouTube puede almacenar o leer información en tu dispositivo mientras se reproduce el vídeo",
+    privacyS4Row9Loc: "Proveedor con sede en Estados Unidos",
     privacyS4Closure: "No vendemos tus datos a terceros. No compartimos tu dirección de email con anunciantes.",
 
     // Section 5
@@ -2139,6 +2163,10 @@ export const translations = {
     privacyS4Row8Role: "Provedor do modelo de IA do Ask Hans — gera as respostas às perguntas enviadas ao Ask Hans",
     privacyS4Row8Data: "O que você digita no Ask Hans e as mensagens anteriores da conversa, além de dados do diretório retornados por nossas ferramentas",
     privacyS4Row8Loc: "Provedor com sede nos Estados Unidos; onde os dados são tratados depende da Anthropic e está fora do nosso controle",
+    privacyS4Row9Proc: "YouTube (Google LLC)",
+    privacyS4Row9Role: "Vídeos incorporados: o player do YouTube (youtube-nocookie.com) só é carregado depois que você clica em reproduzir; antes disso, seu navegador não faz nenhuma conexão com o YouTube",
+    privacyS4Row9Data: "Após o seu clique: endereço IP e dados técnicos da requisição; o YouTube pode armazenar ou ler informações no seu dispositivo enquanto o vídeo é reproduzido",
+    privacyS4Row9Loc: "Provedor com sede nos Estados Unidos",
     privacyS4Closure: "Não vendemos seus dados a terceiros. Não compartilhamos seu endereço de e-mail com anunciantes.",
 
     // Section 5
@@ -2463,6 +2491,10 @@ export const translations = {
     privacyS4Row8Role: "مزوّد نموذج الذكاء الاصطناعي لـ Ask Hans — يولّد الإجابات عن الأسئلة المرسلة إلى Ask Hans",
     privacyS4Row8Data: "ما تدخله في Ask Hans ورسائل المحادثة السابقة، إضافةً إلى بيانات الدليل التي تُرجعها أدواتنا",
     privacyS4Row8Loc: "مزوّد مقرّه في الولايات المتحدة؛ وموضع معالجة البيانات يعود إلى Anthropic وهو خارج نطاق سيطرتنا",
+    privacyS4Row9Proc: "YouTube (Google LLC)",
+    privacyS4Row9Role: "مقاطع فيديو مضمَّنة — لا يُحمَّل مشغّل YouTube (‏youtube-nocookie.com‏) إلا بعد نقرك على زر التشغيل؛ وقبل ذلك لا يُجري متصفحك أي اتصال بـ YouTube",
+    privacyS4Row9Data: "بعد نقرك: عنوان IP وبيانات الطلب التقنية؛ وقد يخزّن YouTube معلومات على جهازك أو يقرأها أثناء تشغيل الفيديو",
+    privacyS4Row9Loc: "مزوّد مقرّه في الولايات المتحدة",
     privacyS4Closure: "لا نبيع بياناتك لأطراف ثالثة. لا نشارك عنوان بريدك الإلكتروني مع المعلنين.",
 
     // Section 5
@@ -2787,6 +2819,10 @@ export const translations = {
     privacyS4Row8Role: "Ask Hans의 AI 모델 제공업체 — Ask Hans로 보낸 질문에 대한 답변을 생성합니다",
     privacyS4Row8Data: "Ask Hans에 입력하신 내용, 대화의 이전 메시지, 당사 도구가 반환하는 디렉터리 데이터",
     privacyS4Row8Loc: "미국에 본사를 둔 제공업체이며, 데이터가 어디에서 처리되는지는 Anthropic에 달려 있고 당사가 통제할 수 없습니다",
+    privacyS4Row9Proc: "YouTube(Google LLC)",
+    privacyS4Row9Role: "삽입된 동영상 — YouTube 플레이어(youtube-nocookie.com)는 재생 버튼을 클릭한 후에만 로드되며, 그 전에는 브라우저가 YouTube에 연결하지 않습니다",
+    privacyS4Row9Data: "클릭 후: IP 주소와 요청의 기술 데이터. 동영상이 재생되는 동안 YouTube가 사용자의 기기에 정보를 저장하거나 읽을 수 있습니다",
+    privacyS4Row9Loc: "미국에 본사를 둔 제공업체",
     privacyS4Closure: "당사는 귀하의 데이터를 제3자에게 판매하지 않습니다. 귀하의 이메일 주소를 광고주와 공유하지 않습니다.",
 
     // Section 5
