@@ -1104,7 +1104,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 52,
     "capped": true
   },
   "GPT4All": {
@@ -2348,6 +2348,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "ai-tool-licenses-explained",
+        "title": "AI & Open-Source Software Licenses Explained: MIT vs Apache vs GPL vs AGPL vs Proprietary",
+        "url": "/power-local-llm/ai-tool-licenses-explained",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-vs-nvidia-gpu-local-llm",
         "title": "Apple Silicon vs NVIDIA GPU for Local LLMs 2026: Performance, Cost, Workflow Compared",
@@ -2385,14 +2393,6 @@
         "title": "Uncensored AI Models 2026: The Complete Guide to Unfiltered, Unaligned and Abliterated LLMs",
         "url": "/power-local-llm/uncensored-llm-models",
         "dateModified": "2026-11-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "text-generator-review",
-        "title": "Text Generator Review: Template-Driven AI Writing for Obsidian",
-        "url": "/power-local-llm/text-generator-review",
-        "dateModified": "2026-09-12",
         "tier": "mentioned"
       }
     ],
@@ -10689,6 +10689,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vostlinx-review",
+        "title": "Vostlinx Review: Mac File Organizer With On-Device AI",
+        "url": "/power-local-llm/vostlinx-review",
+        "dateModified": "2026-12-08",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -10742,17 +10750,9 @@
         "url": "/power-local-llm/whispy-review",
         "dateModified": "2026-11-20",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-11-19",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "FluidVoice": {
@@ -14795,6 +14795,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-tool-licenses-explained",
+        "title": "AI & Open-Source Software Licenses Explained: MIT vs Apache vs GPL vs AGPL vs Proprietary",
+        "url": "/power-local-llm/ai-tool-licenses-explained",
+        "dateModified": "2026-12-07",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "asiden-review",
         "title": "Asiden Review: Windows 11 AI Desktop Companion With Local and Optional Cloud AI",
         "url": "/power-local-llm/asiden-review",
@@ -14855,14 +14863,6 @@
         "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
         "url": "/power-local-llm/valo-review",
         "dateModified": "2026-12-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
         "tier": "mentioned"
       }
     ],
@@ -17033,6 +17033,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Vostlinx": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vostlinx-review",
+        "title": "Vostlinx Review: Mac File Organizer With On-Device AI",
+        "url": "/power-local-llm/vostlinx-review",
+        "dateModified": "2026-12-08",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Pocketbot": {

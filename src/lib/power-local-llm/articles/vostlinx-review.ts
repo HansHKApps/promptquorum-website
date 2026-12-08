@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy and Open Questions',
         content: [
-          '**The privacy policy (last updated 30 November 2026) says file organization, semantic indexing, natural-language search, image analysis, speech recognition and read-aloud are processed on your device, and that the maker runs no servers that receive, store or analyze the contents of your library.**',
+          '**The privacy policy (version dated 30 November 2026) says file organization, semantic indexing, natural-language search, image analysis, speech recognition and read-aloud are processed on your device, and that the maker runs no servers that receive, store or analyze the contents of your library.**',
           'It adds that, if your version offers third-party AI connections, an assistant can make requests through a connection you turn on; AI Relay goals and task text, or document titles, types and reading status, can then reach that provider. The code is closed and this review did not inspect network traffic, so these are the maker’s statements. What could not be confirmed:',
         ],
         items: [
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz und offene Fragen',
         content: [
-          '**Die Datenschutzerklärung (zuletzt aktualisiert am 30. November 2026) sagt, dass Dateiorganisation, semantische Indexierung, Suche in natürlicher Sprache, Bildanalyse, Spracherkennung und Vorlesen auf Ihrem Gerät verarbeitet werden und dass der Anbieter keine Server betreibt, die Inhalte Ihrer Bibliothek empfangen, speichern oder analysieren.**',
+          '**Die Datenschutzerklärung (Fassung vom 30. November 2026) sagt, dass Dateiorganisation, semantische Indexierung, Suche in natürlicher Sprache, Bildanalyse, Spracherkennung und Vorlesen auf Ihrem Gerät verarbeitet werden und dass der Anbieter keine Server betreibt, die Inhalte Ihrer Bibliothek empfangen, speichern oder analysieren.**',
           'Weiter heißt es, dass ein Assistent über eine von Ihnen eingeschaltete Verbindung Anfragen stellen kann, wenn Ihre Version KI-Verbindungen zu Drittanbietern anbietet; Ziele und Aufgabentext von AI Relay oder Titel, Typ und Lesestatus von Dokumenten können dann diesen Anbieter erreichen. Der Code ist geschlossen und diese Rezension hat den Netzwerkverkehr nicht geprüft; es sind also Aussagen des Anbieters. Nicht bestätigen ließ sich:',
         ],
         items: [
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité et questions ouvertes',
         content: [
-          '**La politique de confidentialité (dernière mise à jour le 30 novembre 2026) indique que l’organisation des fichiers, l’indexation sémantique, la recherche en langage naturel, l’analyse d’images, la reconnaissance vocale et la lecture à voix haute sont traitées sur votre appareil, et que l’éditeur n’exploite aucun serveur qui reçoive, stocke ou analyse le contenu de votre bibliothèque.**',
+          '**La politique de confidentialité (version du 30 novembre 2026) indique que l’organisation des fichiers, l’indexation sémantique, la recherche en langage naturel, l’analyse d’images, la reconnaissance vocale et la lecture à voix haute sont traitées sur votre appareil, et que l’éditeur n’exploite aucun serveur qui reçoive, stocke ou analyse le contenu de votre bibliothèque.**',
           'Elle ajoute que, si votre version propose des connexions IA tierces, un assistant peut envoyer des requêtes via une connexion que vous activez ; les objectifs et le texte des tâches d’AI Relay, ou les titres, types et états de lecture des documents, peuvent alors parvenir à ce fournisseur. Le code est fermé et ce test n’a pas inspecté le trafic réseau : ce sont donc des déclarations de l’éditeur. Ce qui n’a pas pu être confirmé :',
         ],
         items: [
@@ -850,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad y preguntas abiertas',
         content: [
-          '**La política de privacidad (última actualización el 30 de noviembre de 2026) dice que la organización de archivos, la indexación semántica, la búsqueda en lenguaje natural, el análisis de imágenes, el reconocimiento de voz y la lectura en voz alta se procesan en tu dispositivo, y que el desarrollador no opera servidores que reciban, almacenen o analicen el contenido de tu biblioteca.**',
+          '**La política de privacidad (versión del 30 de noviembre de 2026) dice que la organización de archivos, la indexación semántica, la búsqueda en lenguaje natural, el análisis de imágenes, el reconocimiento de voz y la lectura en voz alta se procesan en tu dispositivo, y que el desarrollador no opera servidores que reciban, almacenen o analicen el contenido de tu biblioteca.**',
           'Añade que, si tu versión ofrece conexiones de IA de terceros, un asistente puede hacer solicitudes a través de una conexión que tú actives; los objetivos y el texto de las tareas de AI Relay, o los títulos, tipos y estado de lectura de los documentos, pueden llegar entonces a ese proveedor. El código es cerrado y esta reseña no inspeccionó el tráfico de red, así que son declaraciones del desarrollador. Lo que no se pudo confirmar:',
         ],
         items: [
@@ -1089,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade e perguntas em aberto',
         content: [
-          '**A política de privacidade (última atualização em 30 de novembro de 2026) diz que a organização de arquivos, a indexação semântica, a busca em linguagem natural, a análise de imagens, o reconhecimento de fala e a leitura em voz alta são processados no seu dispositivo, e que o desenvolvedor não opera servidores que recebam, armazenem ou analisem o conteúdo da sua biblioteca.**',
+          '**A política de privacidade (versão de 30 de novembro de 2026) diz que a organização de arquivos, a indexação semântica, a busca em linguagem natural, a análise de imagens, o reconhecimento de fala e a leitura em voz alta são processados no seu dispositivo, e que o desenvolvedor não opera servidores que recebam, armazenem ou analisem o conteúdo da sua biblioteca.**',
           'Ela acrescenta que, se a sua versão oferecer conexões de IA de terceiros, um assistente pode fazer solicitações por uma conexão que você ativar; os objetivos e o texto das tarefas do AI Relay, ou os títulos, tipos e status de leitura dos documentos, podem então chegar a esse provedor. O código é fechado e esta análise não inspecionou o tráfego de rede, então são declarações do desenvolvedor. O que não pôde ser confirmado:',
         ],
         items: [
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシーと未確認事項',
         content: [
-          '**プライバシーポリシー（最終更新2026年11月30日）によれば、ファイル整理、セマンティックインデックス作成、自然言語検索、画像解析、音声認識、読み上げは端末内で処理され、開発元はライブラリの内容を受信・保存・分析するサーバーを運用していません。**',
+          '**プライバシーポリシー（2026年11月30日付）によれば、ファイル整理、セマンティックインデックス作成、自然言語検索、画像解析、音声認識、読み上げは端末内で処理され、開発元はライブラリの内容を受信・保存・分析するサーバーを運用していません。**',
           'さらに、お使いのバージョンにサードパーティAI接続がある場合、有効にした接続を通じてアシスタントがリクエストを送ることがあり、その際はAI Relayの目標やタスクのテキスト、または文書のタイトル・種類・閲覧状況がそのプロバイダーに届く可能性があるとしています。コードは非公開で、このレビューではネットワーク通信を調べていないため、以上は開発元の説明です。確認できなかった点：',
         ],
         items: [
@@ -1513,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私与未解问题',
         content: [
-          '**隐私政策（最后更新于 2026 年 11 月 30 日）称，文件整理、语义索引、自然语言搜索、图像分析、语音识别和朗读都在你的设备上处理，开发方不运营会接收、存储或分析你资料库内容的服务器。**',
+          '**隐私政策（2026 年 11 月 30 日版）称，文件整理、语义索引、自然语言搜索、图像分析、语音识别和朗读都在你的设备上处理，开发方不运营会接收、存储或分析你资料库内容的服务器。**',
           '政策还提到，如果你的版本提供第三方 AI 连接，助手可以通过你开启的连接发出请求；AI Relay 的目标和任务文本，或文档的标题、类型和阅读状态，随后可能到达该服务商。代码未公开，本评测也没有检查网络流量，所以这些都是开发方的说法。无法确认的内容：',
         ],
         items: [
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보와 남은 의문',
         content: [
-          '**개인정보 처리방침(최종 업데이트 2026년 11월 30일)에 따르면 파일 정리, 의미 기반 색인, 자연어 검색, 이미지 분석, 음성 인식, 읽어 주기는 사용자의 기기에서 처리되며, 개발사는 라이브러리 내용을 수신·저장·분석하는 서버를 운영하지 않습니다.**',
+          '**개인정보 처리방침(2026년 11월 30일자)에 따르면 파일 정리, 의미 기반 색인, 자연어 검색, 이미지 분석, 음성 인식, 읽어 주기는 사용자의 기기에서 처리되며, 개발사는 라이브러리 내용을 수신·저장·분석하는 서버를 운영하지 않습니다.**',
           '또한 사용 중인 버전이 서드파티 AI 연결을 제공하는 경우, 사용자가 켠 연결을 통해 어시스턴트가 요청을 보낼 수 있으며, 이때 AI Relay의 목표와 작업 텍스트 또는 문서의 제목·유형·열람 상태가 해당 제공업체에 전달될 수 있다고 밝힙니다. 코드는 비공개이고 이 리뷰는 네트워크 트래픽을 검사하지 않았으므로 이는 개발사의 설명입니다. 확인하지 못한 점:',
         ],
         items: [
@@ -1901,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية وأسئلة مفتوحة',
         content: [
-          '**تقول سياسة الخصوصية (آخر تحديث في 30 نوفمبر 2026) إن تنظيم الملفات والفهرسة الدلالية والبحث بلغة طبيعية وتحليل الصور والتعرّف على الكلام والقراءة الصوتية تُعالَج على جهازك، وإن المطوّر لا يشغّل خوادم تستقبل محتوى مكتبتك أو تخزّنه أو تحلّله.**',
+          '**تقول سياسة الخصوصية (نسخة 30 نوفمبر 2026) إن تنظيم الملفات والفهرسة الدلالية والبحث بلغة طبيعية وتحليل الصور والتعرّف على الكلام والقراءة الصوتية تُعالَج على جهازك، وإن المطوّر لا يشغّل خوادم تستقبل محتوى مكتبتك أو تخزّنه أو تحلّله.**',
           'وتضيف أنه إذا كانت نسختك تقدّم اتصالات ذكاء اصطناعي من أطراف ثالثة، فيمكن لمساعد إرسال طلبات عبر اتصال تفعّله؛ وقد تصل حينئذ أهداف AI Relay ونص المهام، أو عناوين المستندات وأنواعها وحالة قراءتها، إلى ذلك المزوّد. الشيفرة مغلقة ولم تفحص هذه المراجعة حركة الشبكة، لذا فهذه أقوال المطوّر. ما تعذّر تأكيده:',
         ],
         items: [
