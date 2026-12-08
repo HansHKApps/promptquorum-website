@@ -49,7 +49,7 @@ export function FeedbackBlock({ lang = 'en' }: { lang?: Language }) {
           <button
             type="submit"
             disabled={status === 'sending' || !text.trim()}
-            className="self-start rounded-full bg-primary px-4 py-1.5 text-xs font-bold text-primary-foreground disabled:opacity-50"
+            className="self-start rounded-full border border-transparent bg-gradient-to-r from-[#1a0b3d] via-[#3b1d8f] to-[#7c3aed] px-5 py-2 text-xs font-extrabold text-white ring-2 ring-white shadow-[0_6px_16px_-4px_rgba(103,80,164,0.7),0_0_12px_rgba(192,132,252,0.45)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_-4px_rgba(103,80,164,0.8),0_0_18px_2px_rgba(192,132,252,0.65)] disabled:opacity-50 disabled:hover:translate-y-0"
           >
             {status === 'sending' ? t('feedbackSending', lang) : t('feedbackSend', lang)}
           </button>
