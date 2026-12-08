@@ -6,6 +6,7 @@ import { translations } from '@/translations'
 import { AboutHeroClient } from '@/components/AboutHeroClient'
 import { AboutTrackedLink } from '@/components/AboutTrackedLink'
 import { AboutAskHansButton } from '@/components/AboutAskHansButton'
+import { HomeCtaButton, type HomeCtaArt } from '@/components/home/HomeCtaButton'
 import { AboutLanguagePill } from '@/components/AboutLanguagePill'
 import { CATEGORY_GROUPS } from '@/lib/power-local-llm/apps/categories'
 import { getHomeStats } from '@/lib/home/stats'
@@ -187,9 +188,10 @@ interface PartProps {
   arrow: string
   via: string
   askHans?: boolean
+  art: HomeCtaArt
 }
 
-function Part({ tone, verb, icon, title, oneLiner, children, connectsLabel, connects, href, cta, arrow, via, askHans }: PartProps) {
+function Part({ tone, verb, icon, title, oneLiner, children, connectsLabel, connects, href, cta, arrow, via, askHans, art }: PartProps) {
   return (
     <div className={`rounded-xl border p-6 flex flex-col transition hover:shadow-lg hover:-translate-y-0.5 ${HUB_TONES[tone].tint} ${HUB_TONES[tone].edge}`}>
       <div className="flex items-center gap-3 mb-3">
@@ -205,10 +207,10 @@ function Part({ tone, verb, icon, title, oneLiner, children, connectsLabel, conn
         <strong className="text-text-primary">{connectsLabel}</strong> {connects}
       </p>
       {askHans ? (
-        <AboutAskHansButton label={cta} arrow={arrow} className={`${LINK} ${HUB_TONES[tone].ink} text-sm text-start`} />
+        <AboutAskHansButton label={cta} arrow={arrow} art={art} />
       ) : (
-        <AboutTrackedLink href={href} via={via} className={`${LINK} ${HUB_TONES[tone].ink} text-sm mt-auto`}>
-          {cta} {arrow}
+        <AboutTrackedLink href={href} via={via} className="group mt-auto self-start">
+          <HomeCtaButton art={art}>{cta} {arrow}</HomeCtaButton>
         </AboutTrackedLink>
       )}
     </div>
@@ -420,6 +422,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 cta={copy.ctaOpenDirectory}
                 arrow={arrow}
                 via="part_directory"
+                art="directory"
               >
                 {partFindBody}
               </Part>
@@ -435,6 +438,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 cta={copy.ctaReadGuides}
                 arrow={arrow}
                 via="part_knowledge"
+                art="guides"
               >
                 {partLearnBody}
               </Part>
@@ -450,6 +454,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 cta={copy.ctaAboutApp}
                 arrow={arrow}
                 via="part_app"
+                art="apps"
               >
                 {copy.partUseBody}
               </Part>
@@ -465,6 +470,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 cta={copy.ctaSeeHowToConnect}
                 arrow={arrow}
                 via="part_mcp"
+                art="mcp"
               >
                 {copy.partAskBody}
               </Part>
@@ -480,6 +486,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 cta={copy.ctaAcademy}
                 arrow={arrow}
                 via="part_academy"
+                art="academy"
               >
                 {copy.partAcademyBody}
               </Part>
@@ -495,6 +502,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
                 cta={copy.ctaAskHans}
                 arrow={arrow}
                 via="part_askhans"
+                art="askhans"
                 askHans
               >
                 {copy.partHansBody}

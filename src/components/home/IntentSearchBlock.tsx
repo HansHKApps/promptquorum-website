@@ -5,7 +5,8 @@ import { AppLink as Link } from '@/components/AppLink'
 import type { Language } from '@/lib/blog/blogContent'
 import { useSearch } from '@/components/search/useSearch'
 import { HomeIcon } from './HomeIcon'
-import { SURFACE_CLASS, HUB_BUTTON_CLASS } from './homeSurface'
+import { SURFACE_CLASS } from './homeSurface'
+import { HomeCtaButton } from './HomeCtaButton'
 import { t, type HomeUiKey } from './home-i18n'
 
 type Intent = 'compare' | 'learn' | 'find-app'
@@ -100,14 +101,15 @@ export function IntentSearchBlock({ lang = 'en', appCount }: { lang?: Language; 
         </ul>
       )}
 
-      <Link
-        href={lang === 'en' ? '/directory' : `/${lang}/directory`}
-        className={`mt-6 lg:mt-auto block w-full rounded-xl px-6 py-5 ${HUB_BUTTON_CLASS}`}
-      >
-        <span className="block text-lg font-bold leading-snug">{t('directoryCtaTitle', lang)}</span>
-        <span className="mt-1 block text-sm font-semibold opacity-90">
-          {t('directoryCtaCount', lang, { count: appCount.toLocaleString(lang === 'pt' ? 'pt-BR' : lang) })}
-        </span>
+      <Link href={lang === 'en' ? '/directory' : `/${lang}/directory`} className="group mt-6 block w-full lg:mt-auto">
+        <HomeCtaButton art="directory" wide>
+          <span className="block">
+            <span className="block text-lg font-bold leading-snug">{t('directoryCtaTitle', lang)}</span>
+            <span className="mt-1 block text-sm font-semibold opacity-90">
+              {t('directoryCtaCount', lang, { count: appCount.toLocaleString(lang === 'pt' ? 'pt-BR' : lang) })}
+            </span>
+          </span>
+        </HomeCtaButton>
       </Link>
     </div>
   )

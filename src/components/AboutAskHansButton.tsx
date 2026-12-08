@@ -6,8 +6,9 @@
 
 import { ASK_HANS_OPEN_EVENT } from '@/lib/askhans/config'
 import { useCta } from '@/components/askhans/experiment/useCta'
+import { HomeCtaButton, type HomeCtaArt } from '@/components/home/HomeCtaButton'
 
-export function AboutAskHansButton({ label, className, arrow }: { label: string; className?: string; arrow: string }) {
+export function AboutAskHansButton({ label, arrow, art }: { label: string; arrow: string; art: HomeCtaArt }) {
   const { bind, mode, label: ctaLabel, sub, reserve, onClick } = useCta('about')
   const experimental = mode !== 'off'
   const open = () => {
@@ -21,8 +22,8 @@ export function AboutAskHansButton({ label, className, arrow }: { label: string;
   }
   if (!experimental) {
     return (
-      <button type="button" onClick={open} className={`${className ?? ''} mt-auto`}>
-        {`${label} ${arrow}`}
+      <button type="button" onClick={open} className="group mt-auto self-start text-start">
+        <HomeCtaButton art={art}>{`${label} ${arrow}`}</HomeCtaButton>
       </button>
     )
   }
@@ -32,10 +33,12 @@ export function AboutAskHansButton({ label, className, arrow }: { label: string;
         ref={bind}
         type="button"
         onClick={open}
-        className={className}
+        className="group text-start"
         aria-label={ctaLabel ? (sub ? `${ctaLabel} — ${sub}` : ctaLabel) : undefined}
       >
-        <span className={ctaLabel ? undefined : 'invisible'} style={{ display: 'inline-block', minWidth: `min(100%, ${reserve}em)` }}>{`${ctaLabel ?? label} ${arrow}`}</span>
+        <HomeCtaButton art={art}>
+          <span className={ctaLabel ? undefined : 'invisible'} style={{ display: 'inline-block', minWidth: `min(100%, ${reserve}em)` }}>{`${ctaLabel ?? label} ${arrow}`}</span>
+        </HomeCtaButton>
       </button>
       <span className="block min-h-[2.5rem] text-xs text-text-secondary sm:min-h-[1.25rem]">{sub}</span>
     </span>
