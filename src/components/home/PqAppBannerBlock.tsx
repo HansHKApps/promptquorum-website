@@ -1,6 +1,7 @@
 import { AppLink as Link } from '@/components/AppLink'
 import type { Language } from '@/lib/blog/blogContent'
-import { SURFACE_CLASS, HUB_BUTTON_CLASS } from './homeSurface'
+import { SURFACE_CLASS } from './homeSurface'
+import { HomeCtaButton } from './HomeCtaButton'
 import { t } from './home-i18n'
 
 const CHIP_KEYS = ['pqBannerChip1', 'pqBannerChip2', 'pqBannerChip3', 'pqBannerChip4', 'pqBannerChip5'] as const
@@ -19,8 +20,8 @@ export function PqAppBannerBlock({ lang }: { lang: Language }) {
           <h2 className="mt-1.5 text-[22px] font-bold tracking-tight text-text-primary">{t('pqBannerHeading', lang)}</h2>
           <p className="mt-1.5 text-sm text-text-secondary">{t('pqBannerSub', lang)}</p>
         </div>
-        <span className={`shrink-0 self-start md:self-center rounded-[10px] px-6 py-3 text-[15px] ${HUB_BUTTON_CLASS}`}>
-          {t('pqBannerCta', lang)}
+        <span className="shrink-0 self-start md:self-center">
+          <HomeCtaButton art="apps">{t('pqBannerCta', lang)}</HomeCtaButton>
         </span>
       </div>
       <ul className="mt-4 flex flex-wrap gap-2">
