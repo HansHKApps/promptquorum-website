@@ -906,6 +906,7 @@ const HUB_THEMES: Array<{
       'open-felix-review',
       'openclient-review',
       'osaurus-ai-review',
+      'outlier-review',
       'rapr-ai-review',
       'voxa-review',
       'locally-ai-review',
