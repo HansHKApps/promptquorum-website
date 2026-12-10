@@ -438,6 +438,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'weesper-transcribe-review':              'weesper-transcribe-review',
   'wafflenote-review':                      'wafflenote-review',
   'vostlinx-review':                        'vostlinx-review',
+  'outlier-review':                         'outlier-review',
   'pocketbot-review':                       'pocketbot-review',
   'chocky-review':                          'chocky-review',
   'diffusionbear-review':                   'diffusionbear-review',

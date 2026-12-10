@@ -1104,7 +1104,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 52,
+    "totalCount": 53,
     "capped": true
   },
   "GPT4All": {
@@ -1990,9 +1990,17 @@
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "outlier-review",
+        "title": "Outlier Review: Local AI Chat and Coding App for Mac",
+        "url": "/power-local-llm/outlier-review",
+        "dateModified": "2026-12-10",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "BoBe": {
@@ -17047,6 +17055,52 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Outlier": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "outlier-review",
+        "title": "Outlier Review: Local AI Chat and Coding App for Mac",
+        "url": "/power-local-llm/outlier-review",
+        "dateModified": "2026-12-10",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-tts-nvidia-gpu",
+        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
+        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
+        "dateModified": "2026-11-19",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kserve-review",
+        "title": "KServe Review: Kubernetes-Native Model Serving at Scale",
+        "url": "/power-local-llm/kserve-review",
+        "dateModified": "2026-09-19",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 5,
     "capped": false
   },
   "Pocketbot": {

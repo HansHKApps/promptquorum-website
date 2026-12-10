@@ -1984,6 +1984,11 @@
     "urlSlug": "vostlinx-review",
     "url": "/power-local-llm/vostlinx-review"
   },
+  "outlier": {
+    "cluster": "power-local-llm",
+    "urlSlug": "outlier-review",
+    "url": "/power-local-llm/outlier-review"
+  },
   "pocketbot": {
     "cluster": "power-local-llm",
     "urlSlug": "pocketbot-review",
