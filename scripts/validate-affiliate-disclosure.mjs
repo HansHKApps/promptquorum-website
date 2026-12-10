@@ -56,7 +56,7 @@ function findArticleDirs() {
 function splitLangBlocks(content) {
   const lines = content.split('\n');
   const starts = [];
-  const langKeyRe = new RegExp(`^  (${LANGS.join('|')}):\\s*{\\s*$`);
+  const langKeyRe = new RegExp(`^  "?(${LANGS.join('|')})"?:\\s*{\\s*$`);
   for (let i = 0; i < lines.length; i++) {
     const m = lines[i].match(langKeyRe);
     if (m) starts.push({ lang: m[1], startLine: i });
@@ -102,10 +102,17 @@ function validateFile(absPath, errors) {
   const marker = /^\s+affiliatePage:\s*true\s*,?\s*$/m.test(content);
   const anyDisclosure = /^\s+affiliateDisclosure:\s*true/m.test(content);
   const anyLinks = blocks.some(b => hasAffiliateLinks(b.text));
+  const nonAffiliate = /^\s+nonAffiliate:\s*true\s*,?\s*$/m.test(content);
+  if (nonAffiliate && marker) {
+    errors.push({ file, line: 1, lang: 'en', value: 'nonAffiliate and affiliatePage together' });
+  }
+  if (nonAffiliate && (anyDisclosure || anyLinks)) {
+    errors.push({ file, line: 1, lang: 'en', value: 'nonAffiliate page with affiliateDisclosure/affiliateLinks' });
+  }
   if (marker && !anyDisclosure) {
     errors.push({ file, line: 1, lang: 'en', value: 'affiliatePage without affiliateDisclosure' });
   }
-  if (!marker && (anyDisclosure || anyLinks)) {
+  if (!marker && !nonAffiliate && (anyDisclosure || anyLinks)) {
     errors.push({ file, line: en ? en.startLine : 1, lang: 'en', value: 'affiliateDisclosure/affiliateLinks without affiliatePage: true' });
   }
 

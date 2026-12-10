@@ -8,6 +8,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
+    nonAffiliate: true,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
     dateModified: '2026-11-13',
