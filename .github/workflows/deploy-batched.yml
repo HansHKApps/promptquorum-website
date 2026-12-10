@@ -54,6 +54,7 @@ jobs:
           info=$(curl -fsS --max-time 20 https://www.promptquorum.com/build-info.json || true)
           last=$(printf '%s' "$info" | jq -r '.commit // empty' 2>/dev/null || true)
           started_ms=$(printf '%s' "$info" | jq -r '.buildStartedAt // empty' 2>/dev/null || true)
+          echo "last=$last" >> "$GITHUB_OUTPUT"
           if [ -z "$last" ] || ! git cat-file -e "${last}^{commit}" 2>/dev/null; then
             echo "Live commit unknown or not in history ('$last'); deploying."
             echo "deploy=true" >> "$GITHUB_OUTPUT"; echo "reason=live commit unknown" >> "$GITHUB_OUTPUT"; exit 0
@@ -88,6 +89,7 @@ jobs:
         if: steps.decide.outputs.deploy == 'true'
         run: |
           set -euo pipefail
+          node scripts/seo-autolog.mjs --base "${{ steps.decide.outputs.last }}" --write
           node scripts/seo-log-change.mjs --mark-deployed --all-pending --date "$(date -u +%F)"
           git add src/data/seo-changelog.json
           if git diff --cached --quiet; then
