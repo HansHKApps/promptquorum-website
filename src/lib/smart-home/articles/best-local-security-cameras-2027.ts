@@ -5,7 +5,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-16',
-    dateModified: '2026-08-25',
+    dateModified: '2026-12-10',
     next_refresh_due: '2026-09-24',
     last_full_refresh: '2026-08-25',
     next_seo_review_due: '2026-10-01',
@@ -41,20 +41,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'security camera no subscription 2027',
     ],
     leadAnswerBlock:
-      "**Reolink's current PoE line is the best overall local security camera for 2026 — RTSP and ONVIF Profile S confirmed on every current PoE and Wi-Fi model, local SD/NVR recording with no subscription required, and prices from ~$80 (RLC-810A) to $299.99 (triple-lens OMVI 3i PoE).** Amcrest's PoE line (~$100–200) has the deepest third-party ONVIF Profile S/T/G/M support for a DIY Frigate/NVR build. Ubiquiti's UniFi Protect + UNVR ($199–499) is the best premium, fully-local-recording ecosystem but uses a proprietary protocol, not open RTSP. Eufy's HomeBase 3 (~$150) is the easiest local-storage setup but has no open streaming protocol. Aqara's Camera Hub G5 Pro PoE (~$200) adds a built-in Zigbee/Thread hub, but Home Assistant's native Matter integration for it is currently limited — connect it via RTSP/Frigate instead.",
+      "**Reolink's current PoE line is the best overall local security camera for 2026 — RTSP and ONVIF Profile S confirmed on every current PoE and Wi-Fi model, local SD/NVR recording with no subscription required, and prices from ~$80 (RLC-810A) to $299.99 (triple-lens OMVI 3i PoE).** Amcrest's PoE line (~$100–200) has the deepest third-party ONVIF Profile S/T/G/M support for a DIY Frigate/NVR build. Ubiquiti's UniFi Protect + UNVR ($199–499) is the best premium, fully-local-recording ecosystem but Frigate can only use its cameras through the Protect console's RTSPS streams. Eufy's HomeBase 3 (~$150) is the easiest local-storage setup but we found no official, general RTSP/ONVIF support for it. Aqara's Camera Hub G5 Pro PoE (~$200) adds a built-in Zigbee/Thread hub, but Home Assistant's native Matter integration for it is currently limited — connect it via RTSP/Frigate instead.",
     quickAnswerTop: {
       en: {
         question: 'Which security cameras work locally with Home Assistant and Frigate without a subscription?',
         answer:
-          "Reolink's PoE line (RLC-810A/RLC-820A, ~$80–90, and the newer triple-lens OMVI 3i PoE, $299.99) and Amcrest's PoE line (~$100–200) both confirm RTSP and ONVIF support on their current models, which is what lets Frigate pull the camera feed directly for local AI detection with no subscription required. Ubiquiti's UniFi Protect records every camera to a local NVR (UNVR Instant $199, UNVR $299, UNVR Pro $499) with no recurring fee, but uses its own protocol rather than open RTSP — it is not built for Frigate. Eufy's HomeBase 3 (~$150) stores footage locally with no monthly fee but has no official RTSP/ONVIF export. Aqara's Camera Hub G5 Pro PoE (~$200) supports RTSP and local eMMC/NAS storage, but its Home Assistant Matter integration currently exposes very limited functionality — verified against Home Assistant community reporting as of this guide's research date. For a genuine Frigate build, Reolink or Amcrest are the confirmed picks; check the specific model's current firmware notes before buying, since RTSP/ONVIF support can change after launch.",
+          "Reolink's PoE line (RLC-810A/RLC-820A, ~$80–90, and the newer triple-lens OMVI 3i PoE, $299.99) and Amcrest's PoE line (~$100–200) both confirm RTSP and ONVIF support on their current models, which is what lets Frigate pull the camera feed directly for local AI detection with no subscription required. Ubiquiti's UniFi Protect records every camera to a local NVR (UNVR Instant $199, UNVR $299, UNVR Pro $499) with no recurring fee, and the Protect console provides RTSPS streams that Frigate can read through go2rtc — workable, but more setup than a standalone RTSP camera. Eufy's HomeBase 3 (~$150) stores footage locally with no monthly fee but we found no official, general RTSP/ONVIF support for it. Aqara's Camera Hub G5 Pro PoE (~$200) supports RTSP and local eMMC/NAS storage, but its Home Assistant Matter integration currently exposes very limited functionality — verified against Home Assistant community reporting as of this guide's research date. For a genuine Frigate build, Reolink or Amcrest are the confirmed picks; check the specific model's current firmware notes before buying, since RTSP/ONVIF support can change after launch.",
         bullets: [
           'Frigate-ready today: Reolink PoE line and Amcrest PoE line — both confirm RTSP + ONVIF on current models',
-          'Fully local recording, proprietary protocol: UniFi Protect (local NVR, no recurring fee, but not open RTSP)',
-          'Local storage, closed streaming: Eufy HomeBase 3 (~$150, no monthly fee, no official RTSP/ONVIF)',
+          'Fully local recording, console-based streams: UniFi Protect (local NVR, no recurring fee, RTSPS through the Protect console)',
+          'Local storage, limited streaming: Eufy HomeBase 3 (~$150, no monthly fee, RTSP depends on camera model and firmware)',
           'Smart-home hub in one device: Aqara Camera Hub G5 Pro PoE (~$200) — use RTSP/Frigate, not Matter, for now',
           'Always verify RTSP/ONVIF support for the exact current model/firmware before buying — manufacturers can change this after launch',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -81,7 +81,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: "The best local security cameras for Home Assistant and Frigate in 2026 are Reolink's and Amcrest's PoE lines — both confirm RTSP/ONVIF support with local recording and no mandatory subscription, unlike UniFi Protect (proprietary protocol), Eufy (closed streaming), or Aqara's G5 Pro (limited Home Assistant Matter support today)." },
+      { type: 'one-sentence', content: "The best local security cameras for Home Assistant and Frigate in 2026 are Reolink's and Amcrest's PoE lines — both confirm RTSP/ONVIF support with local recording and no mandatory subscription, unlike UniFi Protect (streams only through its own console), Eufy (RTSP only on some setups), or Aqara's G5 Pro (limited Home Assistant Matter support today)." },
       { type: 'plain-terms', content: '"Local" can mean four different things: footage saved locally, a live feed you can pull directly without the cloud, AI detection that runs on your own hardware, or day-to-day control without a manufacturer account. A camera can have some of these and not others — this guide rates each brand on all four separately instead of using one vague "local" label.' },
     ],
     sections: {
@@ -91,9 +91,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Best overall: Reolink PoE line (RLC-810A/RLC-820A, ~$80–90) — confirmed RTSP + ONVIF, no subscription, ~$300 for the triple-lens OMVI 3i PoE',
-          'Best premium ecosystem: UniFi Protect + UNVR ($199–499) — fully local NVR, but a proprietary protocol, not open RTSP',
+          'Best premium ecosystem: UniFi Protect + UNVR ($199–499) — fully local NVR, with RTSPS streams only through its own console',
           'Best open IP-camera / DIY build: Amcrest PoE line (~$100–200) — broadest ONVIF Profile S/T/G/M support, most Frigate-friendly',
-          'Best easy local-storage setup: Eufy HomeBase 3 (~$150) — simplest setup, no open RTSP/ONVIF, not built for Frigate',
+          'Best easy local-storage setup: Eufy HomeBase 3 (~$150) — simplest setup, no dependable RTSP/ONVIF for Frigate',
           'Best smart-home integration: Aqara Camera Hub G5 Pro PoE (~$200) — built-in Zigbee/Thread hub, but connect via RTSP/Frigate — Home Assistant\'s native Matter camera support is currently limited',
           'This is a system decision, not a single purchase — cameras plus a PoE switch, storage, and a Frigate-capable box; see the multi-camera bundle and hardware guide below',
         ],
@@ -101,15 +101,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'Quick Picks',
-        content: "**\"Local storage\" and \"local streaming\" are not the same thing — a camera can save footage locally while still requiring the manufacturer's app for every live view.** Every claim below was checked against current manufacturer documentation for this update; verify the specific model/firmware before buying, since support can change after launch.",
+        content: "**\"Local storage\" and \"local streaming\" are not the same thing — a camera can save footage locally while still requiring the manufacturer's app for every live view.** The comparison below is based on manufacturer and project documentation; verify the specific model/firmware before buying, since support can change after launch.",
         itemHeadings: true,
         columns: ['Camera / System', 'Best For', 'Local Recording', 'RTSP / ONVIF', 'Frigate Fit', 'Subscription'],
         rows: [
           { 'Camera / System': 'Reolink RLC-810A / RLC-820A (PoE)', 'Best For': 'Best overall, budget PoE', 'Local Recording': 'SD card + optional local NVR — no subscription required', 'RTSP / ONVIF': 'RTSP confirmed on every current PoE/Wi-Fi model; ONVIF Profile S confirmed', 'Frigate Fit': 'Strong — stable PoE stream, confirmed RTSP', 'Subscription': 'Not required; optional cloud add-on exists' },
           { 'Camera / System': 'Reolink OMVI 3i PoE (triple-lens)', 'Best For': 'Wide multi-angle coverage, on-device AI', 'Local Recording': 'SD/local recording, on-device AI (ReoNeura)', 'RTSP / ONVIF': 'RTSP confirmed; verify ONVIF per lens/firmware before buying — newer model', 'Frigate Fit': 'Workable, but check current firmware notes first', 'Subscription': 'Not required for local recording' },
-          { 'Camera / System': 'UniFi Protect (UNVR / UNVR Pro)', 'Best For': 'Premium, centrally-managed ecosystem', 'Local Recording': 'Every camera records to a local NVR by default', 'RTSP / ONVIF': 'Proprietary UniFi protocol — not ONVIF, no native RTSP export', 'Frigate Fit': 'Weak — not built for third-party stream access', 'Subscription': 'None required for core Protect functionality' },
+          { 'Camera / System': 'UniFi Protect (UNVR / UNVR Pro)', 'Best For': 'Premium, centrally-managed ecosystem', 'Local Recording': 'Every camera records to a local NVR by default', 'RTSP / ONVIF': 'RTSPS via the Protect console; no ONVIF output', 'Frigate Fit': 'Workable via go2rtc, extra setup', 'Subscription': 'None required for core Protect functionality' },
           { 'Camera / System': 'Amcrest PoE line (IP8M-series)', 'Best For': 'Open IP-camera / DIY NVR builder', 'Local Recording': 'SD + third-party NVR (Blue Iris, Synology, Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T (G/M on some models); RTSP open', 'Frigate Fit': 'Strong — deepest third-party support of this list', 'Subscription': 'Not required' },
-          { 'Camera / System': 'Eufy HomeBase 3 (S380) + cameras', 'Best For': 'Easiest local-storage setup, non-technical buyers', 'Local Recording': 'Local storage on the HomeBase, up to 16TB expandable', 'RTSP / ONVIF': 'No official open RTSP/ONVIF — closed app ecosystem', 'Frigate Fit': 'Not designed for Frigate integration', 'Subscription': 'Optional cloud backup only; core local storage is free' },
+          { 'Camera / System': 'Eufy HomeBase 3 (S380) + cameras', 'Best For': 'Easiest local-storage setup, non-technical buyers', 'Local Recording': 'Local storage on the HomeBase, up to 16TB expandable', 'RTSP / ONVIF': 'No official ONVIF found; RTSP on some models', 'Frigate Fit': 'Not dependable; check your model', 'Subscription': 'Optional cloud backup only; core local storage is free' },
           { 'Camera / System': 'Aqara Camera Hub G5 Pro (PoE)', 'Best For': 'Deep Zigbee/Thread smart-home integration', 'Local Recording': '32GB onboard eMMC + SMB NAS support', 'RTSP / ONVIF': 'RTSP supported; no ONVIF; Home Assistant Matter camera support currently limited', 'Frigate Fit': 'Workable via RTSP + Frigate today, not via Matter yet', 'Subscription': 'Not required for local storage' },
         ],
       },
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Local control: the camera can be viewed, configured, and managed entirely on the local network, without a mandatory manufacturer account.',
           'Level 4 — Truly local: local storage AND local streaming (RTSP/ONVIF) AND works without a mandatory cloud account. Example: Reolink PoE line, Amcrest PoE line.',
           'Level 3 — Mostly local: local storage and reliable local recording, but the console/app still has cloud-linked account elements. Example: UniFi Protect.',
-          'Level 2 — Hybrid: local storage works well, but the open streaming protocol is missing or currently limited for third-party access. Example: Aqara G5 Pro (RTSP works, Matter camera support in Home Assistant is limited), Eufy (strong local storage, no open RTSP).',
+          'Level 2 — Hybrid: local storage works well, but the open streaming protocol is missing or currently limited for third-party access. Example: Aqara G5 Pro (RTSP works, Matter camera support in Home Assistant is limited), Eufy (strong local storage, RTSP only on some setups).',
           'Level 1 — Cloud-first: local storage is a backup feature at best; the primary access path is the manufacturer\'s app/cloud. Not covered as a primary pick on this page.',
         ],
       },
@@ -218,9 +218,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Pricing (Aug 2026): UNVR Instant $199 (PoE, local storage, entry NVR); UNVR $299 (4 drive bays, up to 18 4K cams); UNVR Pro $499 (7 bays, up to 24 4K cams)',
           'Local recording confirmed — no mandatory cloud subscription for core Protect functionality',
-          "Trade-off: UniFi cameras use Ubiquiti's own protocol, not open RTSP/ONVIF — third-party software like Frigate cannot pull the stream directly the way it can from Reolink or Amcrest",
-          'Best for: buyers who want one console managing many cameras and are already invested in UniFi networking — not the pick if your main goal is a DIY Frigate build',
-          'Skip if: you specifically want RTSP/ONVIF for Frigate — pick Reolink or Amcrest instead',
+          "Trade-off: the streams come from the Protect console, not from a standalone camera. Frigate reads them as RTSPS through go2rtc ([Frigate camera docs](https://docs.frigate.video/configuration/camera_specific)), and the [Home Assistant UniFi Protect integration](https://www.home-assistant.io/integrations/unifiprotect/) uses the same streams",
+          'Best for: buyers who want one console managing many cameras and are already invested in UniFi networking — not the simplest pick if your main goal is a DIY Frigate build',
+          'Skip if: you want cameras that stream RTSP/ONVIF to Frigate without a Protect console — pick Reolink or Amcrest instead',
         ],
         affiliateLinks: [
           { label: 'Check current UNVR price', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'Network video recorder', priceRange: '$199–499' },
@@ -244,10 +244,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — Best Easy Local-Storage Setup',
-        content: "**Eufy is the best easy local-storage option for buyers who want local recording without configuring anything else — Local Rating: Level 2 (strong local storage, no open streaming).** Eufy earns its \"local\" reputation on storage: the HomeBase 3 (S380, ~$150) stores footage on up to 16TB of local, expandable storage with no monthly fee required for core functionality, confirmed on Eufy's own product page and current retail listings. What Eufy does not offer is an open streaming protocol — there is no official RTSP or ONVIF export, so Frigate and Home Assistant cannot pull the feed directly the way they can from Reolink or Amcrest.",
+        content: "**Eufy is the best easy local-storage option for buyers who want local recording without configuring anything else — Local Rating: Level 2 (strong local storage, limited streaming).** Eufy earns its \"local\" reputation on storage: the HomeBase 3 (S380, ~$150) stores footage on up to 16TB of local, expandable storage with no monthly fee required for core functionality, confirmed on Eufy's own product page and current retail listings. The weak point is streaming: we found no official, general RTSP or ONVIF support for HomeBase 3 setups. RTSP availability appears to depend on the camera model and firmware, so do not count on Frigate access the way you can with Reolink or Amcrest.",
         items: [
           'Local storage: strong — HomeBase 3 (~$150), up to 16TB expandable, no monthly fee required for footage to be recorded and reviewed locally',
-          'Open streaming: weak — no official RTSP/ONVIF, so third-party software (Frigate, Blue Iris) cannot access the feed directly',
+          'Open streaming: weak — RTSP appears only on some camera models and firmware versions, so confirm it for your exact setup before planning on Frigate or Blue Iris',
           'An optional cloud backup plan exists (~$14/month) for off-site copies, but it is genuinely optional — core local recording works without it',
           'Best for: buyers who want it to just work locally out of the box and don\'t need Frigate/Home Assistant camera integration',
           'Skip if: your goal is a Frigate detection pipeline — pick Reolink or Amcrest instead',
@@ -280,9 +280,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Product': 'Reolink PoE line', 'Research Rating': '9.2/10 (research-based, not lab-tested)', 'Why': 'Confirmed RTSP + ONVIF on essentially every model, no subscription for local recording, broad range of use cases and prices' },
           { 'Product': 'Amcrest PoE line', 'Research Rating': '9.0/10 (research-based, not lab-tested)', 'Why': 'Deepest third-party ONVIF/RTSP support, most Frigate-friendly, less polished single-app experience' },
-          { 'Product': 'UniFi Protect (UNVR)', 'Research Rating': '8.6/10 (research-based, not lab-tested)', 'Why': 'Fully local NVR and strong ecosystem, but a proprietary protocol limits Frigate/third-party use' },
+          { 'Product': 'UniFi Protect (UNVR)', 'Research Rating': '8.6/10 (research-based, not lab-tested)', 'Why': 'Fully local NVR and strong ecosystem, but streams run through the Protect console, which adds setup for Frigate' },
           { 'Product': 'Aqara G5 Pro PoE', 'Research Rating': '8.2/10 (research-based, not lab-tested)', 'Why': 'Strong local storage and smart-home hub features, held back by currently limited Home Assistant Matter camera support' },
-          { 'Product': 'Eufy HomeBase 3', 'Research Rating': '7.6/10 (research-based, not lab-tested)', 'Why': 'Best-in-class ease of local setup, but no open streaming protocol limits it to a closed ecosystem' },
+          { 'Product': 'Eufy HomeBase 3', 'Research Rating': '7.6/10 (research-based, not lab-tested)', 'Why': 'Best-in-class ease of local setup, but streaming to third-party software is limited and model-dependent' },
         ],
       },
       subscriptionCost: {
@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: 'Buying Checklist',
-        content: 'Confirm each of these for the specific model before buying — not from marketing copy, from the manufacturer\'s current spec sheet or documentation:',
+        content: 'Before mounting, check your local privacy rules: filming neighbours, shared areas or public space can be restricted (this is not legal advice). Confirm each of these for the specific model before buying — not from marketing copy, from the manufacturer\'s current spec sheet or documentation:',
         items: [
           'RTSP support confirmed for the exact model',
           'ONVIF support confirmed (helpful, not mandatory)',
@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Category': 'Best premium system', 'Pick': 'UniFi Protect (UNVR)', 'Why': 'Fully local NVR, best centralized multi-camera management' },
           { 'Category': 'Best open IP-camera approach', 'Pick': 'Amcrest PoE line', 'Why': 'Deepest ONVIF/RTSP support, most Frigate-friendly' },
           { 'Category': 'Best smart-home integration', 'Pick': 'Aqara Camera Hub G5 Pro (PoE)', 'Why': 'Built-in Zigbee/Thread hub — connect via RTSP/Frigate today' },
-          { 'Category': 'Best easy local-storage system', 'Pick': 'Eufy HomeBase 3', 'Why': 'Simplest local setup, no configuration required, not built for Frigate' },
+          { 'Category': 'Best easy local-storage system', 'Pick': 'Eufy HomeBase 3', 'Why': 'Simplest local setup, no configuration required, Frigate access not dependable' },
         ],
       },
       faqSection: {
@@ -377,12 +377,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Which camera works without a subscription?', a: 'Reolink, Amcrest, UniFi Protect, Eufy, and the Aqara Camera Hub G5 Pro all support local recording without a mandatory subscription for basic use — verify the specific model\'s current terms before buying. [Check Reolink\'s current price](https://reolink.com/product/rlc-810a/).' },
           { q: 'Which camera is best for Frigate?', a: 'Amcrest and Reolink\'s PoE lines have the most consistent confirmed RTSP + ONVIF support, making them the most Frigate-friendly cameras on this page. [Check Amcrest\'s current PoE lineup](https://amcrest.com/ip-cameras/poe-cameras.html).' },
-          { q: 'Which cameras support RTSP?', a: "Reolink (all current PoE/Wi-Fi models), Amcrest (full PoE line), and the Aqara Camera Hub G5 Pro (confirmed) support RTSP. UniFi and Eufy do not expose an open RTSP stream." },
-          { q: 'Which cameras support ONVIF?', a: 'Amcrest (Profile S/T, and G/M on some models) and Reolink (Profile S) confirm ONVIF support. UniFi uses its own proprietary protocol; Eufy has no official ONVIF; the Aqara G5 Pro does not support ONVIF (RTSP only).' },
+          { q: 'Which cameras support RTSP?', a: "Reolink (all current PoE/Wi-Fi models), Amcrest (full PoE line), and the Aqara Camera Hub G5 Pro (confirmed) support RTSP. UniFi Protect provides RTSPS streams through its console. On Eufy, RTSP depends on the camera model and firmware." },
+          { q: 'Which cameras support ONVIF?', a: 'Amcrest (Profile S/T, and G/M on some models) and Reolink (Profile S) confirm ONVIF support. UniFi cameras offer RTSPS through the Protect console rather than ONVIF output; we found no official ONVIF support for Eufy; the Aqara G5 Pro does not support ONVIF (RTSP only).' },
           { q: 'Does Reolink work with Home Assistant?', a: "Yes — via its RTSP stream (through Frigate or a generic camera integration) or Reolink's own Home Assistant integration for select models; check current compatibility for your specific model before buying." },
           { q: 'Does Reolink work with Frigate?', a: "Yes — RTSP is confirmed on every current PoE/Wi-Fi Reolink model, which is Frigate's core requirement." },
-          { q: 'Is UniFi Protect fully local?', a: 'Recording and core viewing are fully local — every camera records to a local NVR with no recurring fee — but the camera protocol itself is proprietary, not open RTSP/ONVIF, and some setup/app features are cloud-linked. [Check current UNVR pricing](https://store.ui.com/us/en/products/unvr).' },
-          { q: 'Is Eufy actually local?', a: 'Storage is genuinely local (up to 16TB on the HomeBase, no monthly fee), but there is no official open streaming protocol — "local" here means local storage, not local streaming access for third-party software like Frigate.' },
+          { q: 'Is UniFi Protect fully local?', a: 'Recording and core viewing are fully local — every camera records to a local NVR with no recurring fee — and the console provides RTSPS streams for tools like Frigate and Home Assistant. Some setup and app features are cloud-linked. [Check current UNVR pricing](https://store.ui.com/us/en/products/unvr).' },
+          { q: 'Is Eufy actually local?', a: 'Storage is genuinely local (up to 16TB on the HomeBase, no monthly fee), but streaming is limited: RTSP depends on the camera model and firmware. "Local" here mainly means local storage.' },
           { q: 'Can these cameras work without internet access?', a: 'Yes, once configured — local storage and RTSP-based Frigate detection work entirely on the local network. Initial setup and firmware updates for most brands still require an internet connection at least once.' },
           { q: "What's the best PoE camera for a local NVR setup?", a: "Amcrest's PoE line, given its broad ONVIF Profile S/T support for third-party NVR software (Blue Iris, Synology Surveillance Station), or Reolink if you prefer a simpler out-of-box NVR pairing." },
           { q: 'How much storage do I need for four 4K cameras?', a: 'Roughly 1–4TB for one to two weeks of continuous recording at 4K, depending on codec (H.265 uses meaningfully less than H.264), frame rate, and how much motion-only vs. continuous recording you configure — size storage after testing your actual settings, not from a generic number.' },
@@ -431,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'Local security camera' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -443,8 +443,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: 'Which camera works without a subscription?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink, Amcrest, UniFi Protect, Eufy, and the Aqara Camera Hub G5 Pro all support local recording without a mandatory subscription for basic use.' } },
         { '@type': 'Question', name: 'Which camera is best for Frigate?', acceptedAnswer: { '@type': 'Answer', text: "Amcrest and Reolink's PoE lines have the most consistent confirmed RTSP + ONVIF support, making them the most Frigate-friendly." } },
-        { '@type': 'Question', name: 'Is UniFi Protect fully local?', acceptedAnswer: { '@type': 'Answer', text: 'Recording and core viewing are fully local, but the camera protocol itself is proprietary, not open RTSP/ONVIF.' } },
-        { '@type': 'Question', name: 'Is Eufy actually local?', acceptedAnswer: { '@type': 'Answer', text: 'Storage is genuinely local with no monthly fee, but there is no official open streaming protocol for third-party software like Frigate.' } },
+        { '@type': 'Question', name: 'Is UniFi Protect fully local?', acceptedAnswer: { '@type': 'Answer', text: 'Recording and core viewing are fully local, and the Protect console provides RTSPS streams for tools like Frigate and Home Assistant.' } },
+        { '@type': 'Question', name: 'Is Eufy actually local?', acceptedAnswer: { '@type': 'Answer', text: 'Storage is genuinely local with no monthly fee, but RTSP access for software like Frigate depends on the camera model and firmware.' } },
         { '@type': 'Question', name: 'Do I need a Coral TPU for Frigate in 2026?', acceptedAnswer: { '@type': 'Answer', text: "No — Frigate now steers new users toward Hailo accelerators or a host's built-in Intel iGPU instead of the Google Coral." } },
       ],
     },
@@ -474,20 +474,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'sicherheitskamera ohne abo 2027',
     ],
     leadAnswerBlock:
-      "**Reolinks aktuelle PoE-Reihe ist die beste lokale Sicherheitskamera für 2026 insgesamt — RTSP und ONVIF Profile S sind auf jedem aktuellen PoE- und WLAN-Modell bestätigt, lokale SD-/NVR-Aufzeichnung ohne Abo-Pflicht, Preise von ca. 80 $ (RLC-810A) bis 299,99 $ (Dreifach-Objektiv OMVI 3i PoE).** Amcrests PoE-Linie (ca. 100–200 $) bietet die breiteste ONVIF-Profile-S/T/G/M-Unterstützung für einen DIY-Frigate/NVR-Aufbau. Ubiquitis UniFi Protect + UNVR (199–499 $) ist das beste Premium-Ökosystem mit vollständig lokaler Aufzeichnung, nutzt aber ein proprietäres Protokoll statt offenem RTSP. Eufys HomeBase 3 (ca. 150 $) ist der einfachste lokale Speicheraufbau, hat aber kein offenes Streaming-Protokoll. Aqaras Camera Hub G5 Pro PoE (ca. 200 $) bringt einen eingebauten Zigbee/Thread-Hub mit, aber Home Assistants native Matter-Integration dafür ist derzeit eingeschränkt — verbinden Sie ihn stattdessen über RTSP/Frigate.",
+      "**Reolinks aktuelle PoE-Reihe ist die beste lokale Sicherheitskamera für 2026 insgesamt — RTSP und ONVIF Profile S sind auf jedem aktuellen PoE- und WLAN-Modell bestätigt, lokale SD-/NVR-Aufzeichnung ohne Abo-Pflicht, Preise von ca. 80 $ (RLC-810A) bis 299,99 $ (Dreifach-Objektiv OMVI 3i PoE).** Amcrests PoE-Linie (ca. 100–200 $) bietet die breiteste ONVIF-Profile-S/T/G/M-Unterstützung für einen DIY-Frigate/NVR-Aufbau. Ubiquitis UniFi Protect + UNVR (199–499 $) ist das beste Premium-Ökosystem mit vollständig lokaler Aufzeichnung, Frigate kann die Kameras aber nur über die RTSPS-Streams der Protect-Konsole nutzen. Eufys HomeBase 3 (ca. 150 $) ist der einfachste lokale Speicheraufbau, wir haben dafür aber keine offizielle, allgemeine RTSP/ONVIF-Unterstützung gefunden. Aqaras Camera Hub G5 Pro PoE (ca. 200 $) bringt einen eingebauten Zigbee/Thread-Hub mit, aber Home Assistants native Matter-Integration dafür ist derzeit eingeschränkt — verbinden Sie ihn stattdessen über RTSP/Frigate.",
     quickAnswerTop: {
       de: {
         question: 'Welche Sicherheitskameras funktionieren lokal mit Home Assistant und Frigate ohne Abo?',
         answer:
-          "Reolinks PoE-Linie (RLC-810A/RLC-820A, ca. 80–90 $, und das neuere Dreifach-Objektiv OMVI 3i PoE, 299,99 $) sowie Amcrests PoE-Linie (ca. 100–200 $) bestätigen beide RTSP- und ONVIF-Unterstützung auf ihren aktuellen Modellen — das ermöglicht es Frigate, den Kamera-Feed direkt für lokale KI-Erkennung ohne Abo abzurufen. Ubiquitis UniFi Protect zeichnet jede Kamera auf einem lokalen NVR auf (UNVR Instant 199 $, UNVR 299 $, UNVR Pro 499 $) ohne wiederkehrende Gebühr, nutzt aber ein eigenes Protokoll statt offenem RTSP — nicht für Frigate gebaut. Eufys HomeBase 3 (ca. 150 $) speichert Aufnahmen lokal ohne monatliche Gebühr, hat aber keinen offiziellen RTSP/ONVIF-Export. Aqaras Camera Hub G5 Pro PoE (ca. 200 $) unterstützt RTSP und lokalen eMMC/NAS-Speicher, aber die Matter-Integration in Home Assistant bietet derzeit nur sehr eingeschränkte Funktionalität — bestätigt durch Berichte der Home-Assistant-Community zum Recherchezeitpunkt dieses Leitfadens. Für einen echten Frigate-Aufbau sind Reolink oder Amcrest die bestätigten Wahlen; prüfen Sie vor dem Kauf die aktuellen Firmware-Hinweise des jeweiligen Modells, da sich RTSP/ONVIF-Unterstützung nach der Markteinführung ändern kann.",
+          "Reolinks PoE-Linie (RLC-810A/RLC-820A, ca. 80–90 $, und das neuere Dreifach-Objektiv OMVI 3i PoE, 299,99 $) sowie Amcrests PoE-Linie (ca. 100–200 $) bestätigen beide RTSP- und ONVIF-Unterstützung auf ihren aktuellen Modellen — das ermöglicht es Frigate, den Kamera-Feed direkt für lokale KI-Erkennung ohne Abo abzurufen. Ubiquitis UniFi Protect zeichnet jede Kamera auf einem lokalen NVR auf (UNVR Instant 199 $, UNVR 299 $, UNVR Pro 499 $) ohne wiederkehrende Gebühr, und die Protect-Konsole stellt RTSPS-Streams bereit, die Frigate über go2rtc lesen kann — machbar, aber aufwendiger einzurichten als eine eigenständige RTSP-Kamera. Eufys HomeBase 3 (ca. 150 $) speichert Aufnahmen lokal ohne monatliche Gebühr, wir haben dafür aber keine offizielle, allgemeine RTSP/ONVIF-Unterstützung gefunden. Aqaras Camera Hub G5 Pro PoE (ca. 200 $) unterstützt RTSP und lokalen eMMC/NAS-Speicher, aber die Matter-Integration in Home Assistant bietet derzeit nur sehr eingeschränkte Funktionalität — bestätigt durch Berichte der Home-Assistant-Community zum Recherchezeitpunkt dieses Leitfadens. Für einen echten Frigate-Aufbau sind Reolink oder Amcrest die bestätigten Wahlen; prüfen Sie vor dem Kauf die aktuellen Firmware-Hinweise des jeweiligen Modells, da sich RTSP/ONVIF-Unterstützung nach der Markteinführung ändern kann.",
         bullets: [
           'Frigate-bereit heute: Reolink-PoE-Linie und Amcrest-PoE-Linie — beide bestätigen RTSP + ONVIF bei aktuellen Modellen',
-          'Vollständig lokale Aufzeichnung, proprietäres Protokoll: UniFi Protect (lokaler NVR, keine wiederkehrende Gebühr, aber kein offenes RTSP)',
-          'Lokaler Speicher, geschlossenes Streaming: Eufy HomeBase 3 (ca. 150 $, keine monatliche Gebühr, kein offizielles RTSP/ONVIF)',
+          'Vollständig lokale Aufzeichnung, Streams über die Konsole: UniFi Protect (lokaler NVR, keine wiederkehrende Gebühr, RTSPS über die Protect-Konsole)',
+          'Lokaler Speicher, eingeschränktes Streaming: Eufy HomeBase 3 (ca. 150 $, keine monatliche Gebühr, RTSP je nach Kameramodell und Firmware)',
           'Smart-Home-Hub in einem Gerät: Aqara Camera Hub G5 Pro PoE (ca. 200 $) — nutzen Sie vorerst RTSP/Frigate statt Matter',
           'Prüfen Sie RTSP/ONVIF-Unterstützung immer für das genaue aktuelle Modell/die Firmware vor dem Kauf — Hersteller können dies nach Markteinführung ändern',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -514,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Die besten lokalen Sicherheitskameras für Home Assistant und Frigate 2026 sind Reolinks und Amcrests PoE-Linien — beide bestätigen RTSP/ONVIF mit lokaler Aufzeichnung ohne Abo-Pflicht, im Gegensatz zu UniFi Protect (proprietäres Protokoll), Eufy (geschlossenes Streaming) oder Aqaras G5 Pro (derzeit eingeschränkte Matter-Unterstützung in Home Assistant).' },
+      { type: 'one-sentence', content: 'Die besten lokalen Sicherheitskameras für Home Assistant und Frigate 2026 sind Reolinks und Amcrests PoE-Linien — beide bestätigen RTSP/ONVIF mit lokaler Aufzeichnung ohne Abo-Pflicht, im Gegensatz zu UniFi Protect (Streams nur über die eigene Konsole), Eufy (RTSP nur bei manchen Setups) oder Aqaras G5 Pro (derzeit eingeschränkte Matter-Unterstützung in Home Assistant).' },
       { type: 'plain-terms', content: '"Lokal" kann vier verschiedene Dinge bedeuten: lokal gespeicherte Aufnahmen, ein Live-Feed, den man ohne Cloud direkt abrufen kann, KI-Erkennung, die auf der eigenen Hardware läuft, oder tägliche Steuerung ohne Herstellerkonto. Eine Kamera kann einige davon haben und andere nicht — dieser Leitfaden bewertet jede Marke separat in allen vier Punkten statt eines vagen "lokal"-Labels.' },
     ],
     sections: {
@@ -524,9 +524,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Insgesamt am besten: Reolink-PoE-Linie (RLC-810A/RLC-820A, ca. 80–90 $) — bestätigtes RTSP + ONVIF, kein Abo, ca. 300 $ für das Dreifach-Objektiv OMVI 3i PoE',
-          'Bestes Premium-Ökosystem: UniFi Protect + UNVR (199–499 $) — vollständig lokaler NVR, aber ein proprietäres Protokoll, kein offenes RTSP',
+          'Bestes Premium-Ökosystem: UniFi Protect + UNVR (199–499 $) — vollständig lokaler NVR, RTSPS-Streams nur über die eigene Konsole',
           'Bester offener IP-Kamera-/DIY-Aufbau: Amcrest-PoE-Linie (ca. 100–200 $) — breiteste ONVIF-Profile-S/T/G/M-Unterstützung, am Frigate-freundlichsten',
-          'Bester einfacher lokaler Speicheraufbau: Eufy HomeBase 3 (ca. 150 $) — einfachste Einrichtung, kein offenes RTSP/ONVIF, nicht für Frigate gebaut',
+          'Bester einfacher lokaler Speicheraufbau: Eufy HomeBase 3 (ca. 150 $) — einfachste Einrichtung, kein verlässliches RTSP/ONVIF für Frigate',
           'Beste Smart-Home-Integration: Aqara Camera Hub G5 Pro PoE (ca. 200 $) — eingebauter Zigbee/Thread-Hub, aber Verbindung über RTSP/Frigate — Home Assistants native Matter-Kamerafunktion ist derzeit eingeschränkt',
           'Dies ist eine Systementscheidung, kein Einzelkauf — Kameras plus PoE-Switch, Speicher und eine Frigate-fähige Box; siehe das Mehrkamera-Bundle und den Hardware-Leitfaden unten',
         ],
@@ -534,15 +534,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'Schnellauswahl',
-        content: '**"Lokaler Speicher" und "lokales Streaming" sind nicht dasselbe — eine Kamera kann Aufnahmen lokal speichern und trotzdem für jede Live-Ansicht die Hersteller-App benötigen.** Jede Angabe unten wurde für dieses Update anhand aktueller Herstellerdokumentation geprüft; verifizieren Sie das jeweilige Modell/die Firmware vor dem Kauf, da sich die Unterstützung nach der Einführung ändern kann.',
+        content: '**"Lokaler Speicher" und "lokales Streaming" sind nicht dasselbe — eine Kamera kann Aufnahmen lokal speichern und trotzdem für jede Live-Ansicht die Hersteller-App benötigen.** Der Vergleich unten beruht auf Hersteller- und Projektdokumentation; verifizieren Sie das jeweilige Modell/die Firmware vor dem Kauf, da sich die Unterstützung nach der Einführung ändern kann.',
         itemHeadings: true,
         columns: ['Kamera / System', 'Am besten für', 'Lokale Aufzeichnung', 'RTSP / ONVIF', 'Frigate-Eignung', 'Abo'],
         rows: [
           { 'Kamera / System': 'Reolink RLC-810A / RLC-820A (PoE)', 'Am besten für': 'Insgesamt am besten, günstiges PoE', 'Lokale Aufzeichnung': 'SD-Karte + optionaler lokaler NVR — kein Abo nötig', 'RTSP / ONVIF': 'RTSP bestätigt bei jedem aktuellen PoE-/WLAN-Modell; ONVIF Profile S bestätigt', 'Frigate-Eignung': 'Stark — stabiler PoE-Stream, bestätigtes RTSP', 'Abo': 'Nicht erforderlich; optionales Cloud-Add-on vorhanden' },
           { 'Kamera / System': 'Reolink OMVI 3i PoE (Dreifach-Objektiv)', 'Am besten für': 'Breite Mehrwinkel-Abdeckung, KI im Gerät', 'Lokale Aufzeichnung': 'SD/lokale Aufzeichnung, KI im Gerät (ReoNeura)', 'RTSP / ONVIF': 'RTSP bestätigt; ONVIF je Objektiv/Firmware vor Kauf prüfen — neueres Modell', 'Frigate-Eignung': 'Machbar, aber zuerst aktuelle Firmware-Hinweise prüfen', 'Abo': 'Für lokale Aufzeichnung nicht erforderlich' },
-          { 'Kamera / System': 'UniFi Protect (UNVR / UNVR Pro)', 'Am besten für': 'Premium, zentral verwaltetes Ökosystem', 'Lokale Aufzeichnung': 'Jede Kamera zeichnet standardmäßig auf einem lokalen NVR auf', 'RTSP / ONVIF': 'Proprietäres UniFi-Protokoll — kein ONVIF, kein nativer RTSP-Export', 'Frigate-Eignung': 'Schwach — nicht für Drittanbieter-Streamzugriff gebaut', 'Abo': 'Für Kern-Protect-Funktionen nicht erforderlich' },
+          { 'Kamera / System': 'UniFi Protect (UNVR / UNVR Pro)', 'Am besten für': 'Premium, zentral verwaltetes Ökosystem', 'Lokale Aufzeichnung': 'Jede Kamera zeichnet standardmäßig auf einem lokalen NVR auf', 'RTSP / ONVIF': 'RTSPS über Protect-Konsole; keine ONVIF-Ausgabe', 'Frigate-Eignung': 'Machbar über go2rtc, mehr Aufwand', 'Abo': 'Für Kern-Protect-Funktionen nicht erforderlich' },
           { 'Kamera / System': 'Amcrest-PoE-Linie (IP8M-Serie)', 'Am besten für': 'Offene IP-Kamera / DIY-NVR-Aufbau', 'Lokale Aufzeichnung': 'SD + Drittanbieter-NVR (Blue Iris, Synology, Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T (G/M bei manchen Modellen); RTSP offen', 'Frigate-Eignung': 'Stark — breiteste Drittanbieter-Unterstützung dieser Liste', 'Abo': 'Nicht erforderlich' },
-          { 'Kamera / System': 'Eufy HomeBase 3 (S380) + Kameras', 'Am besten für': 'Einfachster lokaler Speicheraufbau, unerfahrene Käufer', 'Lokale Aufzeichnung': 'Lokaler Speicher auf der HomeBase, bis zu 16 TB erweiterbar', 'RTSP / ONVIF': 'Kein offizielles offenes RTSP/ONVIF — geschlossenes App-Ökosystem', 'Frigate-Eignung': 'Nicht für Frigate-Integration konzipiert', 'Abo': 'Nur optionales Cloud-Backup; lokaler Kernspeicher ist kostenlos' },
+          { 'Kamera / System': 'Eufy HomeBase 3 (S380) + Kameras', 'Am besten für': 'Einfachster lokaler Speicheraufbau, unerfahrene Käufer', 'Lokale Aufzeichnung': 'Lokaler Speicher auf der HomeBase, bis zu 16 TB erweiterbar', 'RTSP / ONVIF': 'Kein offizielles ONVIF gefunden; RTSP bei manchen Modellen', 'Frigate-Eignung': 'Nicht verlässlich; Modell prüfen', 'Abo': 'Nur optionales Cloud-Backup; lokaler Kernspeicher ist kostenlos' },
           { 'Kamera / System': 'Aqara Camera Hub G5 Pro (PoE)', 'Am besten für': 'Tiefe Zigbee/Thread-Smart-Home-Integration', 'Lokale Aufzeichnung': '32 GB eingebauter eMMC + SMB-NAS-Unterstützung', 'RTSP / ONVIF': 'RTSP unterstützt; kein ONVIF; Home-Assistant-Matter-Kamerafunktion derzeit eingeschränkt', 'Frigate-Eignung': 'Heute über RTSP + Frigate machbar, noch nicht über Matter', 'Abo': 'Für lokalen Speicher nicht erforderlich' },
         ],
       },
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lokale Steuerung: Die Kamera kann vollständig im lokalen Netzwerk angesehen, konfiguriert und verwaltet werden, ohne ein verpflichtendes Herstellerkonto.',
           'Stufe 4 — Wirklich lokal: lokaler Speicher UND lokales Streaming (RTSP/ONVIF) UND funktioniert ohne verpflichtendes Cloud-Konto. Beispiel: Reolink-PoE-Linie, Amcrest-PoE-Linie.',
           'Stufe 3 — Größtenteils lokal: lokaler Speicher und zuverlässige lokale Aufzeichnung, aber die Konsole/App hat noch cloud-verknüpfte Kontoelemente. Beispiel: UniFi Protect.',
-          'Stufe 2 — Hybrid: lokaler Speicher funktioniert gut, aber das offene Streaming-Protokoll fehlt oder ist für Drittanbieterzugriff derzeit eingeschränkt. Beispiel: Aqara G5 Pro (RTSP funktioniert, Matter-Kamerafunktion in Home Assistant eingeschränkt), Eufy (starker lokaler Speicher, kein offenes RTSP).',
+          'Stufe 2 — Hybrid: lokaler Speicher funktioniert gut, aber das offene Streaming-Protokoll fehlt oder ist für Drittanbieterzugriff derzeit eingeschränkt. Beispiel: Aqara G5 Pro (RTSP funktioniert, Matter-Kamerafunktion in Home Assistant eingeschränkt), Eufy (starker lokaler Speicher, RTSP nur bei manchen Setups).',
           'Stufe 1 — Cloud-first: lokaler Speicher ist bestenfalls eine Backup-Funktion; der primäre Zugriffsweg ist die Hersteller-App/Cloud. Auf dieser Seite keine primäre Empfehlung.',
         ],
       },
@@ -651,9 +651,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Preise (Aug. 2026): UNVR Instant 199 $ (PoE, lokaler Speicher, Einstiegs-NVR); UNVR 299 $ (4 Einschübe, bis zu 18 4K-Kameras); UNVR Pro 499 $ (7 Einschübe, bis zu 24 4K-Kameras)',
           'Lokale Aufzeichnung bestätigt — kein verpflichtendes Cloud-Abo für Kern-Protect-Funktionen',
-          'Kompromiss: UniFi-Kameras nutzen Ubiquitis eigenes Protokoll, kein offenes RTSP/ONVIF — Drittanbietersoftware wie Frigate kann den Stream nicht direkt abrufen wie bei Reolink oder Amcrest',
-          'Am besten für: Käufer, die eine Konsole für viele Kameras wollen und bereits in UniFi-Netzwerktechnik investiert sind — nicht die Wahl, wenn Ihr Hauptziel ein DIY-Frigate-Aufbau ist',
-          'Überspringen, wenn: Sie speziell RTSP/ONVIF für Frigate wollen — wählen Sie stattdessen Reolink oder Amcrest',
+          'Kompromiss: Die Streams kommen von der Protect-Konsole, nicht von einer eigenständigen Kamera. Frigate liest sie als RTSPS über go2rtc ([Frigate-Kameradokumentation](https://docs.frigate.video/configuration/camera_specific)), und die [UniFi-Protect-Integration von Home Assistant](https://www.home-assistant.io/integrations/unifiprotect/) nutzt dieselben Streams',
+          'Am besten für: Käufer, die eine Konsole für viele Kameras wollen und bereits in UniFi-Netzwerktechnik investiert sind — nicht die einfachste Wahl, wenn Ihr Hauptziel ein DIY-Frigate-Aufbau ist',
+          'Überspringen, wenn: Sie Kameras wollen, die ohne Protect-Konsole per RTSP/ONVIF an Frigate streamen — wählen Sie stattdessen Reolink oder Amcrest',
         ],
         affiliateLinks: [
           { label: 'Aktuellen UNVR-Preis prüfen', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'Netzwerk-Videorekorder', priceRange: '199–499 $' },
@@ -677,10 +677,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — Beste einfache lokale Speicherlösung',
-        content: '**Eufy ist die beste einfache lokale Speicheroption für Käufer, die lokale Aufzeichnung wollen, ohne sonst etwas konfigurieren zu müssen — Lokal-Bewertung: Stufe 2 (starker lokaler Speicher, kein offenes Streaming).** Eufys "lokal"-Ruf beruht auf dem Speicher: Die HomeBase 3 (S380, ca. 150 $) speichert Aufnahmen auf bis zu 16 TB lokalem, erweiterbarem Speicher ohne monatliche Gebühr für die Kernfunktion, bestätigt auf Eufys eigener Produktseite und aktuellen Handelsangeboten. Was Eufy nicht bietet, ist ein offenes Streaming-Protokoll — es gibt keinen offiziellen RTSP- oder ONVIF-Export, sodass Frigate und Home Assistant den Feed nicht direkt abrufen können wie bei Reolink oder Amcrest.',
+        content: '**Eufy ist die beste einfache lokale Speicheroption für Käufer, die lokale Aufzeichnung wollen, ohne sonst etwas konfigurieren zu müssen — Lokal-Bewertung: Stufe 2 (starker lokaler Speicher, eingeschränktes Streaming).** Eufys "lokal"-Ruf beruht auf dem Speicher: Die HomeBase 3 (S380, ca. 150 $) speichert Aufnahmen auf bis zu 16 TB lokalem, erweiterbarem Speicher ohne monatliche Gebühr für die Kernfunktion, bestätigt auf Eufys eigener Produktseite und aktuellen Handelsangeboten. Der Schwachpunkt ist das Streaming: Wir haben keine offizielle, allgemeine RTSP- oder ONVIF-Unterstützung für HomeBase-3-Setups gefunden. Ob RTSP verfügbar ist, hängt offenbar von Kameramodell und Firmware ab — rechnen Sie also nicht so mit Frigate-Zugriff wie bei Reolink oder Amcrest.',
         items: [
           'Lokaler Speicher: stark — HomeBase 3 (~150 $), bis zu 16 TB erweiterbar, keine monatliche Gebühr nötig, damit Aufnahmen lokal aufgezeichnet und angesehen werden',
-          'Offenes Streaming: schwach — kein offizielles RTSP/ONVIF, sodass Drittanbietersoftware (Frigate, Blue Iris) nicht direkt auf den Feed zugreifen kann',
+          'Offenes Streaming: schwach — RTSP gibt es offenbar nur bei manchen Kameramodellen und Firmware-Versionen; prüfen Sie Ihr genaues Setup, bevor Sie mit Frigate oder Blue Iris planen',
           'Ein optionaler Cloud-Backup-Plan existiert (~14 $/Monat) für Offsite-Kopien, ist aber wirklich optional — die lokale Kernaufzeichnung funktioniert auch ohne ihn',
           'Am besten für: Käufer, die es lokal einfach funktionieren lassen wollen und keine Frigate-/Home-Assistant-Kameraintegration brauchen',
           'Überspringen, wenn: Ihr Ziel eine Frigate-Erkennungspipeline ist — wählen Sie stattdessen Reolink oder Amcrest',
@@ -713,9 +713,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Produkt': 'Reolink-PoE-Linie', 'Recherche-Einordnung': '9,2/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Bestätigtes RTSP + ONVIF bei praktisch jedem Modell, kein Abo für lokale Aufzeichnung, breites Spektrum an Anwendungsfällen und Preisen' },
           { 'Produkt': 'Amcrest-PoE-Linie', 'Recherche-Einordnung': '9,0/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Tiefste Drittanbieter-ONVIF/RTSP-Unterstützung, am Frigate-freundlichsten, weniger poliertes Einzel-App-Erlebnis' },
-          { 'Produkt': 'UniFi Protect (UNVR)', 'Recherche-Einordnung': '8,6/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Vollständig lokaler NVR und starkes Ökosystem, aber ein proprietäres Protokoll schränkt Frigate-/Drittanbieternutzung ein' },
+          { 'Produkt': 'UniFi Protect (UNVR)', 'Recherche-Einordnung': '8,6/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Vollständig lokaler NVR und starkes Ökosystem, aber die Streams laufen über die Protect-Konsole, was die Einrichtung für Frigate aufwendiger macht' },
           { 'Produkt': 'Aqara G5 Pro PoE', 'Recherche-Einordnung': '8,2/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Starker lokaler Speicher und Smart-Home-Hub-Funktionen, gebremst durch derzeit eingeschränkte Home-Assistant-Matter-Kameraunterstützung' },
-          { 'Produkt': 'Eufy HomeBase 3', 'Recherche-Einordnung': '7,6/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Erstklassige Einfachheit beim lokalen Aufbau, aber kein offenes Streaming-Protokoll beschränkt sie auf ein geschlossenes Ökosystem' },
+          { 'Produkt': 'Eufy HomeBase 3', 'Recherche-Einordnung': '7,6/10 (recherchebasiert, nicht labor-getestet)', 'Warum': 'Erstklassige Einfachheit beim lokalen Aufbau, aber das Streaming zu Drittanbietersoftware ist eingeschränkt und modellabhängig' },
         ],
       },
       subscriptionCost: {
@@ -775,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: 'Kauf-Checkliste',
-        content: 'Bestätigen Sie jeden dieser Punkte für das konkrete Modell vor dem Kauf — nicht aus Marketingtexten, sondern aus dem aktuellen Datenblatt oder der Dokumentation des Herstellers:',
+        content: 'Prüfen Sie vor der Montage die geltenden Datenschutzregeln: Das Filmen von Nachbarn, Gemeinschaftsflächen oder öffentlichem Raum kann eingeschränkt sein (keine Rechtsberatung). Bestätigen Sie jeden dieser Punkte für das konkrete Modell vor dem Kauf — nicht aus Marketingtexten, sondern aus dem aktuellen Datenblatt oder der Dokumentation des Herstellers:',
         items: [
           'RTSP-Unterstützung für das exakte Modell bestätigt',
           'ONVIF-Unterstützung bestätigt (hilfreich, nicht zwingend)',
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Kategorie': 'Bestes Premium-System', 'Wahl': 'UniFi Protect (UNVR)', 'Warum': 'Vollständig lokaler NVR, beste zentrale Mehrkameraverwaltung' },
           { 'Kategorie': 'Bester offener IP-Kamera-Ansatz', 'Wahl': 'Amcrest-PoE-Linie', 'Warum': 'Tiefste ONVIF/RTSP-Unterstützung, am Frigate-freundlichsten' },
           { 'Kategorie': 'Beste Smart-Home-Integration', 'Wahl': 'Aqara Camera Hub G5 Pro (PoE)', 'Warum': 'Eingebauter Zigbee/Thread-Hub — heute über RTSP/Frigate verbinden' },
-          { 'Kategorie': 'Bestes einfaches lokales Speichersystem', 'Wahl': 'Eufy HomeBase 3', 'Warum': 'Einfachste lokale Einrichtung, keine Konfiguration nötig, nicht für Frigate gebaut' },
+          { 'Kategorie': 'Bestes einfaches lokales Speichersystem', 'Wahl': 'Eufy HomeBase 3', 'Warum': 'Einfachste lokale Einrichtung, keine Konfiguration nötig, Frigate-Zugriff nicht verlässlich' },
         ],
       },
       faqSection: {
@@ -810,12 +810,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Welche Kamera funktioniert ohne Abo?', a: 'Reolink, Amcrest, UniFi Protect, Eufy und das Aqara Camera Hub G5 Pro unterstützen alle lokale Aufzeichnung ohne Abo-Pflicht für den Grundbetrieb — prüfen Sie die aktuellen Bedingungen des jeweiligen Modells vor dem Kauf. [Reolinks aktuellen Preis prüfen](https://reolink.com/product/rlc-810a/).' },
           { q: 'Welche Kamera ist am besten für Frigate?', a: 'Amcrests und Reolinks PoE-Linien haben die konsistenteste bestätigte RTSP + ONVIF-Unterstützung und sind damit die Frigate-freundlichsten Kameras dieser Seite. [Amcrests aktuelle PoE-Reihe prüfen](https://amcrest.com/ip-cameras/poe-cameras.html).' },
-          { q: 'Welche Kameras unterstützen RTSP?', a: 'Reolink (alle aktuellen PoE-/WLAN-Modelle), Amcrest (gesamte PoE-Linie) und das Aqara Camera Hub G5 Pro (bestätigt) unterstützen RTSP. UniFi und Eufy bieten keinen offenen RTSP-Stream.' },
-          { q: 'Welche Kameras unterstützen ONVIF?', a: 'Amcrest (Profile S/T, bei manchen Modellen G/M) und Reolink (Profile S) bestätigen ONVIF-Unterstützung. UniFi nutzt sein eigenes proprietäres Protokoll; Eufy hat kein offizielles ONVIF; die Aqara G5 Pro unterstützt kein ONVIF (nur RTSP).' },
+          { q: 'Welche Kameras unterstützen RTSP?', a: 'Reolink (alle aktuellen PoE-/WLAN-Modelle), Amcrest (gesamte PoE-Linie) und das Aqara Camera Hub G5 Pro (bestätigt) unterstützen RTSP. UniFi Protect stellt RTSPS-Streams über seine Konsole bereit. Bei Eufy hängt RTSP von Kameramodell und Firmware ab.' },
+          { q: 'Welche Kameras unterstützen ONVIF?', a: 'Amcrest (Profile S/T, bei manchen Modellen G/M) und Reolink (Profile S) bestätigen ONVIF-Unterstützung. UniFi-Kameras bieten RTSPS über die Protect-Konsole statt einer ONVIF-Ausgabe; für Eufy haben wir keine offizielle ONVIF-Unterstützung gefunden; die Aqara G5 Pro unterstützt kein ONVIF (nur RTSP).' },
           { q: 'Funktioniert Reolink mit Home Assistant?', a: 'Ja — über den RTSP-Stream (via Frigate oder eine generische Kameraintegration) oder Reolinks eigene Home-Assistant-Integration für ausgewählte Modelle; prüfen Sie vor dem Kauf die aktuelle Kompatibilität für Ihr konkretes Modell.' },
           { q: 'Funktioniert Reolink mit Frigate?', a: 'Ja — RTSP ist bei jedem aktuellen PoE-/WLAN-Reolink-Modell bestätigt, was Frigates Kernanforderung ist.' },
-          { q: 'Ist UniFi Protect vollständig lokal?', a: 'Aufzeichnung und Kernansicht sind vollständig lokal — jede Kamera zeichnet auf einem lokalen NVR ohne wiederkehrende Gebühr auf —, aber das Kameraprotokoll selbst ist proprietär, kein offenes RTSP/ONVIF, und manche Einrichtungs-/App-Funktionen sind cloud-verknüpft. [Aktuellen UNVR-Preis prüfen](https://store.ui.com/us/en/products/unvr).' },
-          { q: 'Ist Eufy wirklich lokal?', a: 'Der Speicher ist wirklich lokal (bis zu 16 TB auf der HomeBase, keine monatliche Gebühr), aber es gibt kein offizielles offenes Streaming-Protokoll — "lokal" bedeutet hier lokaler Speicher, nicht lokaler Streamzugriff für Drittanbietersoftware wie Frigate.' },
+          { q: 'Ist UniFi Protect vollständig lokal?', a: 'Aufzeichnung und Kernansicht sind vollständig lokal — jede Kamera zeichnet auf einem lokalen NVR ohne wiederkehrende Gebühr auf —, und die Konsole stellt RTSPS-Streams für Tools wie Frigate und Home Assistant bereit. Manche Einrichtungs-/App-Funktionen sind cloud-verknüpft. [Aktuellen UNVR-Preis prüfen](https://store.ui.com/us/en/products/unvr).' },
+          { q: 'Ist Eufy wirklich lokal?', a: 'Der Speicher ist wirklich lokal (bis zu 16 TB auf der HomeBase, keine monatliche Gebühr), aber das Streaming ist eingeschränkt: RTSP hängt von Kameramodell und Firmware ab. "Lokal" bedeutet hier vor allem lokaler Speicher.' },
           { q: 'Können diese Kameras ohne Internetzugang funktionieren?', a: 'Ja, sobald sie eingerichtet sind — lokaler Speicher und RTSP-basierte Frigate-Erkennung funktionieren vollständig im lokalen Netzwerk. Die Ersteinrichtung und Firmware-Updates erfordern bei den meisten Marken noch mindestens einmal eine Internetverbindung.' },
           { q: 'Was ist die beste PoE-Kamera für einen lokalen NVR-Aufbau?', a: 'Amcrests PoE-Linie, dank ihrer breiten ONVIF-Profile-S/T-Unterstützung für Drittanbieter-NVR-Software (Blue Iris, Synology Surveillance Station), oder Reolink, wenn Sie eine einfachere Out-of-Box-NVR-Kopplung bevorzugen.' },
           { q: 'Wie viel Speicher brauche ich für vier 4K-Kameras?', a: 'Etwa 1–4 TB für ein bis zwei Wochen kontinuierlicher 4K-Aufzeichnung, abhängig vom Codec (H.265 nutzt deutlich weniger als H.264), der Bildrate und dem Anteil bewegungsbasierter vs. kontinuierlicher Aufzeichnung — dimensionieren Sie den Speicher nach dem Test Ihrer tatsächlichen Einstellungen, nicht nach einer generischen Zahl.' },
@@ -864,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'Lokale Sicherheitskamera' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -876,8 +876,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: 'Welche Kamera funktioniert ohne Abo?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink, Amcrest, UniFi Protect, Eufy und das Aqara Camera Hub G5 Pro unterstützen alle lokale Aufzeichnung ohne Abo-Pflicht.' } },
         { '@type': 'Question', name: 'Welche Kamera ist am besten für Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Amcrests und Reolinks PoE-Linien haben die konsistenteste bestätigte RTSP + ONVIF-Unterstützung.' } },
-        { '@type': 'Question', name: 'Ist UniFi Protect vollständig lokal?', acceptedAnswer: { '@type': 'Answer', text: 'Aufzeichnung und Kernansicht sind vollständig lokal, aber das Kameraprotokoll ist proprietär, kein offenes RTSP/ONVIF.' } },
-        { '@type': 'Question', name: 'Ist Eufy wirklich lokal?', acceptedAnswer: { '@type': 'Answer', text: 'Der Speicher ist wirklich lokal ohne monatliche Gebühr, aber es gibt kein offenes Streaming-Protokoll für Drittanbietersoftware wie Frigate.' } },
+        { '@type': 'Question', name: 'Ist UniFi Protect vollständig lokal?', acceptedAnswer: { '@type': 'Answer', text: 'Aufzeichnung und Kernansicht sind vollständig lokal, und die Protect-Konsole stellt RTSPS-Streams für Tools wie Frigate und Home Assistant bereit.' } },
+        { '@type': 'Question', name: 'Ist Eufy wirklich lokal?', acceptedAnswer: { '@type': 'Answer', text: 'Der Speicher ist wirklich lokal ohne monatliche Gebühr, aber der RTSP-Zugriff für Software wie Frigate hängt von Kameramodell und Firmware ab.' } },
         { '@type': 'Question', name: 'Brauche ich 2026 einen Coral TPU für Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Nein — Frigate lenkt neue Nutzer jetzt zu Hailo-Beschleunigern oder der eingebauten Intel-iGPU eines Hosts statt zum Google Coral.' } },
       ],
     },
@@ -907,20 +907,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'caméra de sécurité sans abonnement 2027',
     ],
     leadAnswerBlock:
-      "**La gamme PoE actuelle de Reolink est la meilleure caméra de sécurité locale de 2026 dans l'ensemble — RTSP et ONVIF Profile S confirmés sur tous les modèles PoE et Wi-Fi actuels, enregistrement local SD/NVR sans abonnement, prix de ~80 $ (RLC-810A) à 299,99 $ (triple objectif OMVI 3i PoE).** La gamme PoE d'Amcrest (~100–200 $) offre le meilleur support ONVIF Profile S/T/G/M tiers pour un montage DIY Frigate/NVR. UniFi Protect + UNVR d'Ubiquiti (199–499 $) est le meilleur écosystème premium à enregistrement entièrement local, mais utilise un protocole propriétaire, pas du RTSP ouvert. Le HomeBase 3 d'Eufy (~150 $) est l'installation à stockage local la plus simple, mais sans protocole de streaming ouvert. Le Camera Hub G5 Pro PoE d'Aqara (~200 $) ajoute un hub Zigbee/Thread intégré, mais l'intégration Matter native de Home Assistant est actuellement limitée — connectez-le plutôt via RTSP/Frigate.",
+      "**La gamme PoE actuelle de Reolink est la meilleure caméra de sécurité locale de 2026 dans l'ensemble — RTSP et ONVIF Profile S confirmés sur tous les modèles PoE et Wi-Fi actuels, enregistrement local SD/NVR sans abonnement, prix de ~80 $ (RLC-810A) à 299,99 $ (triple objectif OMVI 3i PoE).** La gamme PoE d'Amcrest (~100–200 $) offre le meilleur support ONVIF Profile S/T/G/M tiers pour un montage DIY Frigate/NVR. UniFi Protect + UNVR d'Ubiquiti (199–499 $) est le meilleur écosystème premium à enregistrement entièrement local, mais Frigate ne peut exploiter ses caméras que via les flux RTSPS de la console Protect. Le HomeBase 3 d'Eufy (~150 $) est l'installation à stockage local la plus simple, mais nous n’avons trouvé aucune prise en charge RTSP/ONVIF officielle et générale. Le Camera Hub G5 Pro PoE d'Aqara (~200 $) ajoute un hub Zigbee/Thread intégré, mais l'intégration Matter native de Home Assistant est actuellement limitée — connectez-le plutôt via RTSP/Frigate.",
     quickAnswerTop: {
       fr: {
         question: 'Quelles caméras de sécurité fonctionnent localement avec Home Assistant et Frigate sans abonnement ?',
         answer:
-          "La gamme PoE de Reolink (RLC-810A/RLC-820A, ~80–90 $, et le nouveau triple objectif OMVI 3i PoE, 299,99 $) ainsi que la gamme PoE d'Amcrest (~100–200 $) confirment toutes deux le support RTSP et ONVIF sur leurs modèles actuels, ce qui permet à Frigate de récupérer directement le flux caméra pour la détection IA locale sans abonnement. UniFi Protect d'Ubiquiti enregistre chaque caméra sur un NVR local (UNVR Instant 199 $, UNVR 299 $, UNVR Pro 499 $) sans frais récurrents, mais utilise son propre protocole plutôt que du RTSP ouvert — non conçu pour Frigate. Le HomeBase 3 d'Eufy (~150 $) stocke les images localement sans frais mensuels mais n'a pas d'export RTSP/ONVIF officiel. Le Camera Hub G5 Pro PoE d'Aqara (~200 $) prend en charge RTSP et le stockage local eMMC/NAS, mais son intégration Matter dans Home Assistant offre actuellement une fonctionnalité très limitée — confirmé par les retours de la communauté Home Assistant à la date de recherche de ce guide. Pour un vrai montage Frigate, Reolink ou Amcrest sont les choix confirmés ; vérifiez les notes de firmware actuelles du modèle exact avant l'achat, car le support RTSP/ONVIF peut changer après le lancement.",
+          "La gamme PoE de Reolink (RLC-810A/RLC-820A, ~80–90 $, et le nouveau triple objectif OMVI 3i PoE, 299,99 $) ainsi que la gamme PoE d'Amcrest (~100–200 $) confirment toutes deux le support RTSP et ONVIF sur leurs modèles actuels, ce qui permet à Frigate de récupérer directement le flux caméra pour la détection IA locale sans abonnement. UniFi Protect d'Ubiquiti enregistre chaque caméra sur un NVR local (UNVR Instant 199 $, UNVR 299 $, UNVR Pro 499 $) sans frais récurrents, et la console Protect fournit des flux RTSPS que Frigate peut lire via go2rtc — faisable, mais plus long à configurer qu’une caméra RTSP autonome. Le HomeBase 3 d'Eufy (~150 $) stocke les images localement sans frais mensuels mais nous n’avons trouvé aucune prise en charge RTSP/ONVIF officielle et générale. Le Camera Hub G5 Pro PoE d'Aqara (~200 $) prend en charge RTSP et le stockage local eMMC/NAS, mais son intégration Matter dans Home Assistant offre actuellement une fonctionnalité très limitée — confirmé par les retours de la communauté Home Assistant à la date de recherche de ce guide. Pour un vrai montage Frigate, Reolink ou Amcrest sont les choix confirmés ; vérifiez les notes de firmware actuelles du modèle exact avant l'achat, car le support RTSP/ONVIF peut changer après le lancement.",
         bullets: [
           "Prêt pour Frigate dès aujourd'hui : gammes PoE Reolink et Amcrest — toutes deux confirment RTSP + ONVIF sur les modèles actuels",
-          'Enregistrement entièrement local, protocole propriétaire : UniFi Protect (NVR local, aucun frais récurrent, mais pas de RTSP ouvert)',
-          'Stockage local, streaming fermé : Eufy HomeBase 3 (~150 $, aucun frais mensuel, pas de RTSP/ONVIF officiel)',
+          'Enregistrement entièrement local, flux via la console : UniFi Protect (NVR local, aucun frais récurrent, RTSPS via la console Protect)',
+          'Stockage local, streaming limité : Eufy HomeBase 3 (~150 $, aucun frais mensuel, RTSP selon le modèle de caméra et le firmware)',
           'Hub domotique en un appareil : Aqara Camera Hub G5 Pro PoE (~200 $) — utilisez RTSP/Frigate plutôt que Matter pour l\'instant',
           "Vérifiez toujours le support RTSP/ONVIF pour le modèle/firmware exact avant l'achat — les fabricants peuvent le modifier après le lancement",
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: "Les meilleures caméras de sécurité locales pour Home Assistant et Frigate en 2026 sont les gammes PoE de Reolink et Amcrest — toutes deux confirment RTSP/ONVIF avec enregistrement local sans abonnement obligatoire, contrairement à UniFi Protect (protocole propriétaire), Eufy (streaming fermé) ou le G5 Pro d'Aqara (support Matter actuellement limité dans Home Assistant)." },
+      { type: 'one-sentence', content: "Les meilleures caméras de sécurité locales pour Home Assistant et Frigate en 2026 sont les gammes PoE de Reolink et Amcrest — toutes deux confirment RTSP/ONVIF avec enregistrement local sans abonnement obligatoire, contrairement à UniFi Protect (flux uniquement via sa propre console), Eufy (RTSP sur certaines configurations seulement) ou le G5 Pro d'Aqara (support Matter actuellement limité dans Home Assistant)." },
       { type: 'plain-terms', content: '"Local" peut désigner quatre choses différentes : des images enregistrées localement, un flux en direct récupérable directement sans le cloud, une détection IA qui tourne sur votre propre matériel, ou un contrôle quotidien sans compte fabricant. Une caméra peut avoir certains de ces points sans les autres — ce guide note chaque marque séparément sur les quatre, plutôt que d\'utiliser une étiquette "locale" vague.' },
     ],
     sections: {
@@ -957,9 +957,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Meilleur choix global : gamme PoE Reolink (RLC-810A/RLC-820A, ~80–90 $) — RTSP + ONVIF confirmés, aucun abonnement, ~300 $ pour le triple objectif OMVI 3i PoE',
-          'Meilleur écosystème premium : UniFi Protect + UNVR (199–499 $) — NVR entièrement local, mais protocole propriétaire, pas de RTSP ouvert',
+          'Meilleur écosystème premium : UniFi Protect + UNVR (199–499 $) — NVR entièrement local, avec des flux RTSPS uniquement via sa propre console',
           'Meilleure approche caméra IP ouverte / montage DIY : gamme PoE Amcrest (~100–200 $) — support ONVIF Profile S/T/G/M le plus large, le plus compatible Frigate',
-          'Meilleure installation à stockage local simple : Eufy HomeBase 3 (~150 $) — installation la plus simple, pas de RTSP/ONVIF ouvert, non conçue pour Frigate',
+          'Meilleure installation à stockage local simple : Eufy HomeBase 3 (~150 $) — installation la plus simple, pas de RTSP/ONVIF fiable pour Frigate',
           "Meilleure intégration domotique : Aqara Camera Hub G5 Pro PoE (~200 $) — hub Zigbee/Thread intégré, mais connectez-le via RTSP/Frigate — le support natif Matter de Home Assistant est actuellement limité",
           "C'est une décision de système, pas un achat isolé — caméras plus switch PoE, stockage et un boîtier compatible Frigate ; voir le pack multi-caméras et le guide matériel ci-dessous",
         ],
@@ -967,15 +967,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'Choix rapides',
-        content: '**"Stockage local" et "streaming local" ne sont pas la même chose — une caméra peut enregistrer localement tout en exigeant l\'appli du fabricant pour chaque visionnage en direct.** Chaque affirmation ci-dessous a été vérifiée par rapport à la documentation actuelle du fabricant pour cette mise à jour ; vérifiez le modèle/firmware exact avant l\'achat, car le support peut changer après le lancement.',
+        content: '**"Stockage local" et "streaming local" ne sont pas la même chose — une caméra peut enregistrer localement tout en exigeant l\'appli du fabricant pour chaque visionnage en direct.** La comparaison ci-dessous s’appuie sur la documentation des fabricants et des projets ; vérifiez le modèle/firmware exact avant l\'achat, car le support peut changer après le lancement.',
         itemHeadings: true,
         columns: ['Caméra / Système', 'Idéal pour', 'Enregistrement local', 'RTSP / ONVIF', 'Compatibilité Frigate', 'Abonnement'],
         rows: [
           { 'Caméra / Système': 'Reolink RLC-810A / RLC-820A (PoE)', 'Idéal pour': 'Meilleur choix global, PoE économique', 'Enregistrement local': 'Carte SD + NVR local optionnel — aucun abonnement requis', 'RTSP / ONVIF': 'RTSP confirmé sur tous les modèles PoE/Wi-Fi actuels ; ONVIF Profile S confirmé', 'Compatibilité Frigate': 'Forte — flux PoE stable, RTSP confirmé', 'Abonnement': 'Non requis ; option cloud disponible' },
           { 'Caméra / Système': 'Reolink OMVI 3i PoE (triple objectif)', 'Idéal pour': 'Large couverture multi-angle, IA embarquée', 'Enregistrement local': 'Enregistrement local SD, IA embarquée (ReoNeura)', 'RTSP / ONVIF': "RTSP confirmé ; vérifier l'ONVIF par objectif/firmware avant l'achat — modèle récent", 'Compatibilité Frigate': "Envisageable, mais vérifier d'abord les notes de firmware actuelles", 'Abonnement': "Non requis pour l'enregistrement local" },
-          { 'Caméra / Système': 'UniFi Protect (UNVR / UNVR Pro)', 'Idéal pour': 'Écosystème premium à gestion centralisée', 'Enregistrement local': 'Chaque caméra enregistre par défaut sur un NVR local', 'RTSP / ONVIF': 'Protocole UniFi propriétaire — pas ONVIF, pas d\'export RTSP natif', 'Compatibilité Frigate': "Faible — non conçu pour l'accès flux tiers", 'Abonnement': 'Non requis pour les fonctions Protect essentielles' },
+          { 'Caméra / Système': 'UniFi Protect (UNVR / UNVR Pro)', 'Idéal pour': 'Écosystème premium à gestion centralisée', 'Enregistrement local': 'Chaque caméra enregistre par défaut sur un NVR local', 'RTSP / ONVIF': 'RTSPS via la console Protect ; pas de sortie ONVIF', 'Compatibilité Frigate': "Possible via go2rtc, plus de réglages", 'Abonnement': 'Non requis pour les fonctions Protect essentielles' },
           { 'Caméra / Système': 'Gamme PoE Amcrest (série IP8M)', 'Idéal pour': 'Caméra IP ouverte / montage NVR DIY', 'Enregistrement local': 'SD + NVR tiers (Blue Iris, Synology, Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T (G/M sur certains modèles) ; RTSP ouvert', 'Compatibilité Frigate': 'Forte — support tiers le plus étendu de cette liste', 'Abonnement': 'Non requis' },
-          { 'Caméra / Système': 'Eufy HomeBase 3 (S380) + caméras', 'Idéal pour': "Installation locale la plus simple, acheteurs non techniques", 'Enregistrement local': "Stockage local sur le HomeBase, jusqu'à 16 To extensibles", 'RTSP / ONVIF': "Pas de RTSP/ONVIF ouvert officiel — écosystème fermé", 'Compatibilité Frigate': "Non conçu pour l'intégration Frigate", 'Abonnement': "Sauvegarde cloud optionnelle uniquement ; stockage local de base gratuit" },
+          { 'Caméra / Système': 'Eufy HomeBase 3 (S380) + caméras', 'Idéal pour': "Installation locale la plus simple, acheteurs non techniques", 'Enregistrement local': "Stockage local sur le HomeBase, jusqu'à 16 To extensibles", 'RTSP / ONVIF': "ONVIF officiel non trouvé ; RTSP sur certains modèles", 'Compatibilité Frigate': "Peu fiable ; vérifiez votre modèle", 'Abonnement': "Sauvegarde cloud optionnelle uniquement ; stockage local de base gratuit" },
           { 'Caméra / Système': 'Aqara Camera Hub G5 Pro (PoE)', 'Idéal pour': 'Intégration domotique Zigbee/Thread approfondie', 'Enregistrement local': '32 Go eMMC intégré + support NAS SMB', 'RTSP / ONVIF': 'RTSP pris en charge ; pas d\'ONVIF ; support caméra Matter de Home Assistant actuellement limité', 'Compatibilité Frigate': "Envisageable via RTSP + Frigate aujourd'hui, pas encore via Matter", 'Abonnement': 'Non requis pour le stockage local' },
         ],
       },
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Contrôle local : la caméra peut être visionnée, configurée et gérée entièrement sur le réseau local, sans compte fabricant obligatoire.",
           'Niveau 4 — Vraiment local : stockage local ET streaming local (RTSP/ONVIF) ET fonctionne sans compte cloud obligatoire. Exemple : gammes PoE Reolink et Amcrest.',
           "Niveau 3 — Majoritairement local : stockage local et enregistrement local fiable, mais la console/appli garde des éléments de compte liés au cloud. Exemple : UniFi Protect.",
-          "Niveau 2 — Hybride : le stockage local fonctionne bien, mais le protocole de streaming ouvert est absent ou actuellement limité pour l'accès tiers. Exemple : Aqara G5 Pro (RTSP fonctionne, support caméra Matter limité dans Home Assistant), Eufy (stockage local solide, pas de RTSP ouvert).",
+          "Niveau 2 — Hybride : le stockage local fonctionne bien, mais le protocole de streaming ouvert est absent ou actuellement limité pour l'accès tiers. Exemple : Aqara G5 Pro (RTSP fonctionne, support caméra Matter limité dans Home Assistant), Eufy (stockage local solide, RTSP sur certaines configurations seulement).",
           "Niveau 1 — Cloud d'abord : le stockage local est au mieux une fonction de secours ; l'accès principal passe par l'appli/cloud du fabricant. Non couvert comme choix principal sur cette page.",
         ],
       },
@@ -1084,9 +1084,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Prix (août 2026) : UNVR Instant 199 $ (PoE, stockage local, NVR d\'entrée) ; UNVR 299 $ (4 baies, jusqu\'à 18 caméras 4K) ; UNVR Pro 499 $ (7 baies, jusqu\'à 24 caméras 4K)',
           "Enregistrement local confirmé — aucun abonnement cloud obligatoire pour les fonctions Protect essentielles",
-          "Compromis : les caméras UniFi utilisent le protocole propriétaire d'Ubiquiti, pas de RTSP/ONVIF ouvert — les logiciels tiers comme Frigate ne peuvent pas récupérer le flux directement comme avec Reolink ou Amcrest",
-          "Idéal pour : les acheteurs qui veulent une console unique gérant de nombreuses caméras et qui investissent déjà dans le réseau UniFi — pas le bon choix si votre objectif principal est un montage DIY Frigate",
-          'À éviter si : vous voulez spécifiquement du RTSP/ONVIF pour Frigate — préférez Reolink ou Amcrest',
+          "Compromis : les flux viennent de la console Protect et non d’une caméra autonome. Frigate les lit en RTSPS via go2rtc ([documentation caméras de Frigate](https://docs.frigate.video/configuration/camera_specific)), et l’[intégration UniFi Protect de Home Assistant](https://www.home-assistant.io/integrations/unifiprotect/) utilise les mêmes flux",
+          "Idéal pour : les acheteurs qui veulent une console unique gérant de nombreuses caméras et qui investissent déjà dans le réseau UniFi — pas le choix le plus simple si votre objectif principal est un montage DIY Frigate",
+          'À éviter si : vous voulez des caméras qui envoient du RTSP/ONVIF à Frigate sans console Protect — préférez Reolink ou Amcrest',
         ],
         affiliateLinks: [
           { label: "Voir le prix actuel de l'UNVR", url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'Enregistreur vidéo réseau', priceRange: '199–499 $' },
@@ -1110,10 +1110,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — Meilleure installation locale simple',
-        content: "**Eufy est la meilleure option de stockage local simple pour les acheteurs voulant un enregistrement local sans rien configurer d'autre — Note locale : Niveau 2 (stockage local solide, sans streaming ouvert).** La réputation « locale » d'Eufy repose sur le stockage : le HomeBase 3 (S380, ~150 $) stocke les images sur jusqu'à 16 To de stockage local extensible sans frais mensuel requis pour la fonction essentielle, confirmé sur la page produit propre d'Eufy et les annonces de vente actuelles. Ce qu'Eufy n'offre pas, c'est un protocole de streaming ouvert — il n'y a pas d'export RTSP ou ONVIF officiel, donc Frigate et Home Assistant ne peuvent pas récupérer le flux directement comme avec Reolink ou Amcrest.",
+        content: "**Eufy est la meilleure option de stockage local simple pour les acheteurs voulant un enregistrement local sans rien configurer d'autre — Note locale : Niveau 2 (stockage local solide, streaming limité).** La réputation « locale » d'Eufy repose sur le stockage : le HomeBase 3 (S380, ~150 $) stocke les images sur jusqu'à 16 To de stockage local extensible sans frais mensuel requis pour la fonction essentielle, confirmé sur la page produit propre d'Eufy et les annonces de vente actuelles. Le point faible est le streaming : nous n’avons trouvé aucune prise en charge RTSP ou ONVIF officielle et générale pour les installations HomeBase 3. La disponibilité du RTSP semble dépendre du modèle de caméra et du firmware ; ne comptez donc pas sur un accès Frigate comme avec Reolink ou Amcrest.",
         items: [
           "Stockage local : solide — HomeBase 3 (~150 $), jusqu'à 16 To extensibles, aucun frais mensuel requis pour que les images soient enregistrées et consultées localement",
-          "Streaming ouvert : faible — pas de RTSP/ONVIF officiel, donc les logiciels tiers (Frigate, Blue Iris) ne peuvent pas accéder directement au flux",
+          "Streaming ouvert : faible — le RTSP semble limité à certains modèles et versions de firmware ; vérifiez votre configuration exacte avant de miser sur Frigate ou Blue Iris",
           "Un plan de sauvegarde cloud optionnel existe (~14 $/mois) pour des copies hors site, mais il est vraiment optionnel — l'enregistrement local essentiel fonctionne sans lui",
           "Idéal pour : les acheteurs voulant que ça fonctionne simplement en local dès la sortie de la boîte, sans besoin d'intégration caméra Frigate/Home Assistant",
           "À éviter si : votre objectif est une chaîne de détection Frigate — préférez Reolink ou Amcrest",
@@ -1146,9 +1146,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Produit': 'Gamme PoE Reolink', 'Note de recherche': '9,2/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': "RTSP + ONVIF confirmés sur pratiquement tous les modèles, aucun abonnement pour l'enregistrement local, large gamme d'usages et de prix" },
           { 'Produit': 'Gamme PoE Amcrest', 'Note de recherche': '9,0/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': 'Support tiers ONVIF/RTSP le plus profond, le plus compatible Frigate, expérience mono-appli moins soignée' },
-          { 'Produit': 'UniFi Protect (UNVR)', 'Note de recherche': '8,6/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': 'NVR entièrement local et écosystème solide, mais un protocole propriétaire limite l\'usage Frigate/tiers' },
+          { 'Produit': 'UniFi Protect (UNVR)', 'Note de recherche': '8,6/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': 'NVR entièrement local et écosystème solide, mais les flux passent par la console Protect, ce qui complique la configuration avec Frigate' },
           { 'Produit': 'Aqara G5 Pro PoE', 'Note de recherche': '8,2/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': 'Stockage local solide et fonctions de hub domotique, freiné par le support caméra Matter actuellement limité de Home Assistant' },
-          { 'Produit': 'Eufy HomeBase 3', 'Note de recherche': '7,6/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': "Simplicité d'installation locale de premier ordre, mais l'absence de protocole de streaming ouvert la limite à un écosystème fermé" },
+          { 'Produit': 'Eufy HomeBase 3', 'Note de recherche': '7,6/10 (basé sur la recherche, non testé en laboratoire)', 'Pourquoi': "Simplicité d'installation locale de premier ordre, mais le streaming vers des logiciels tiers est limité et dépend du modèle" },
         ],
       },
       subscriptionCost: {
@@ -1208,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: "Liste de vérification d'achat",
-        content: "Confirmez chacun de ces points pour le modèle exact avant l'achat — pas d'après un texte marketing, mais depuis la fiche technique ou la documentation actuelle du fabricant :",
+        content: "Avant l’installation, vérifiez les règles de confidentialité locales : filmer des voisins, des parties communes ou la voie publique peut être restreint (ceci n’est pas un conseil juridique). Confirmez chacun de ces points pour le modèle exact avant l'achat — pas d'après un texte marketing, mais depuis la fiche technique ou la documentation actuelle du fabricant :",
         items: [
           'Support RTSP confirmé pour le modèle exact',
           'Support ONVIF confirmé (utile, non obligatoire)',
@@ -1234,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Catégorie': 'Meilleur système premium', 'Choix': 'UniFi Protect (UNVR)', 'Pourquoi': 'NVR entièrement local, meilleure gestion centralisée multi-caméras' },
           { 'Catégorie': 'Meilleure approche caméra IP ouverte', 'Choix': 'Gamme PoE Amcrest', 'Pourquoi': "Support ONVIF/RTSP le plus profond, le plus compatible Frigate" },
           { 'Catégorie': 'Meilleure intégration domotique', 'Choix': 'Aqara Camera Hub G5 Pro (PoE)', 'Pourquoi': "Hub Zigbee/Thread intégré — connectez-le via RTSP/Frigate dès aujourd'hui" },
-          { 'Catégorie': 'Meilleur système de stockage local simple', 'Choix': 'Eufy HomeBase 3', 'Pourquoi': "Installation locale la plus simple, aucune configuration requise, non conçue pour Frigate" },
+          { 'Catégorie': 'Meilleur système de stockage local simple', 'Choix': 'Eufy HomeBase 3', 'Pourquoi': "Installation locale la plus simple, aucune configuration requise, accès Frigate peu fiable" },
         ],
       },
       faqSection: {
@@ -1243,12 +1243,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Quelle caméra fonctionne sans abonnement ?', a: "Reolink, Amcrest, UniFi Protect, Eufy et le Camera Hub G5 Pro d'Aqara prennent tous en charge l'enregistrement local sans abonnement obligatoire pour l'usage de base — vérifiez les conditions actuelles du modèle exact avant l'achat. [Voir le prix actuel de Reolink](https://reolink.com/product/rlc-810a/)." },
           { q: 'Quelle caméra est la meilleure pour Frigate ?', a: "Les gammes PoE d'Amcrest et de Reolink ont le support RTSP + ONVIF confirmé le plus cohérent, ce qui en fait les caméras les plus compatibles Frigate de cette page. [Voir la gamme PoE actuelle d'Amcrest](https://amcrest.com/ip-cameras/poe-cameras.html)." },
-          { q: 'Quelles caméras prennent en charge RTSP ?', a: "Reolink (tous les modèles PoE/Wi-Fi actuels), Amcrest (toute la gamme PoE) et le Camera Hub G5 Pro d'Aqara (confirmé) prennent en charge RTSP. UniFi et Eufy n'exposent pas de flux RTSP ouvert." },
-          { q: 'Quelles caméras prennent en charge ONVIF ?', a: 'Amcrest (Profile S/T, et G/M sur certains modèles) et Reolink (Profile S) confirment le support ONVIF. UniFi utilise son propre protocole propriétaire ; Eufy n\'a pas d\'ONVIF officiel ; le G5 Pro d\'Aqara ne prend pas en charge ONVIF (RTSP uniquement).' },
+          { q: 'Quelles caméras prennent en charge RTSP ?', a: "Reolink (tous les modèles PoE/Wi-Fi actuels), Amcrest (toute la gamme PoE) et le Camera Hub G5 Pro d'Aqara (confirmé) prennent en charge RTSP. UniFi Protect fournit des flux RTSPS via sa console. Chez Eufy, le RTSP dépend du modèle de caméra et du firmware." },
+          { q: 'Quelles caméras prennent en charge ONVIF ?', a: 'Amcrest (Profile S/T, et G/M sur certains modèles) et Reolink (Profile S) confirment le support ONVIF. Les caméras UniFi proposent du RTSPS via la console Protect plutôt qu’une sortie ONVIF ; nous n’avons trouvé aucune prise en charge ONVIF officielle chez Eufy ; le G5 Pro d\'Aqara ne prend pas en charge ONVIF (RTSP uniquement).' },
           { q: 'Reolink fonctionne-t-il avec Home Assistant ?', a: "Oui — via son flux RTSP (via Frigate ou une intégration caméra générique) ou l'intégration Home Assistant propre de Reolink pour certains modèles ; vérifiez la compatibilité actuelle de votre modèle exact avant l'achat." },
           { q: 'Reolink fonctionne-t-il avec Frigate ?', a: "Oui — le RTSP est confirmé sur tous les modèles Reolink PoE/Wi-Fi actuels, ce qui est l'exigence essentielle de Frigate." },
-          { q: 'UniFi Protect est-il entièrement local ?', a: "L'enregistrement et le visionnage essentiel sont entièrement locaux — chaque caméra enregistre sur un NVR local sans frais récurrent — mais le protocole caméra lui-même est propriétaire, pas du RTSP/ONVIF ouvert, et certaines fonctions de configuration/appli sont liées au cloud. [Voir le prix actuel de l'UNVR](https://store.ui.com/us/en/products/unvr)." },
-          { q: 'Eufy est-il vraiment local ?', a: '"Le stockage est vraiment local (jusqu\'à 16 To sur le HomeBase, aucun frais mensuel), mais il n\'y a pas de protocole de streaming ouvert officiel — « local » signifie ici stockage local, pas accès en streaming local pour les logiciels tiers comme Frigate."' },
+          { q: 'UniFi Protect est-il entièrement local ?', a: "L'enregistrement et le visionnage essentiel sont entièrement locaux — chaque caméra enregistre sur un NVR local sans frais récurrent — et la console fournit des flux RTSPS pour des outils comme Frigate et Home Assistant. Certaines fonctions de configuration/appli sont liées au cloud. [Voir le prix actuel de l'UNVR](https://store.ui.com/us/en/products/unvr)." },
+          { q: 'Eufy est-il vraiment local ?', a: '"Le stockage est vraiment local (jusqu\'à 16 To sur le HomeBase, aucun frais mensuel), mais le streaming est limité : le RTSP dépend du modèle de caméra et du firmware. « Local » signifie ici surtout stockage local."' },
           { q: 'Ces caméras peuvent-elles fonctionner sans accès internet ?', a: "Oui, une fois configurées — le stockage local et la détection Frigate basée sur RTSP fonctionnent entièrement sur le réseau local. La configuration initiale et les mises à jour de firmware nécessitent encore une connexion internet au moins une fois pour la plupart des marques." },
           { q: 'Quelle est la meilleure caméra PoE pour un montage NVR local ?', a: "La gamme PoE d'Amcrest, grâce à son large support ONVIF Profile S/T pour les logiciels NVR tiers (Blue Iris, Synology Surveillance Station), ou Reolink si vous préférez un couplage NVR prêt à l'emploi plus simple." },
           { q: 'De combien de stockage ai-je besoin pour quatre caméras 4K ?', a: "Environ 1 à 4 To pour une à deux semaines d'enregistrement continu en 4K, selon le codec (H.265 utilise nettement moins que H.264), le débit d'images et la part d'enregistrement uniquement sur mouvement vs continu que vous configurez — dimensionnez le stockage après avoir testé vos réglages réels, pas selon un chiffre générique." },
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'Caméra de sécurité locale' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1309,8 +1309,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: 'Quelle caméra fonctionne sans abonnement ?', acceptedAnswer: { '@type': 'Answer', text: "Reolink, Amcrest, UniFi Protect, Eufy et le Camera Hub G5 Pro d'Aqara prennent tous en charge l'enregistrement local sans abonnement obligatoire." } },
         { '@type': 'Question', name: 'Quelle caméra est la meilleure pour Frigate ?', acceptedAnswer: { '@type': 'Answer', text: "Les gammes PoE d'Amcrest et de Reolink ont le support RTSP + ONVIF confirmé le plus cohérent." } },
-        { '@type': 'Question', name: 'UniFi Protect est-il entièrement local ?', acceptedAnswer: { '@type': 'Answer', text: "L'enregistrement et le visionnage essentiel sont entièrement locaux, mais le protocole caméra est propriétaire, pas du RTSP/ONVIF ouvert." } },
-        { '@type': 'Question', name: 'Eufy est-il vraiment local ?', acceptedAnswer: { '@type': 'Answer', text: "Le stockage est vraiment local sans frais mensuel, mais il n'y a pas de protocole de streaming ouvert pour les logiciels tiers comme Frigate." } },
+        { '@type': 'Question', name: 'UniFi Protect est-il entièrement local ?', acceptedAnswer: { '@type': 'Answer', text: "L'enregistrement et le visionnage essentiel sont entièrement locaux, et la console Protect fournit des flux RTSPS pour des outils comme Frigate et Home Assistant." } },
+        { '@type': 'Question', name: 'Eufy est-il vraiment local ?', acceptedAnswer: { '@type': 'Answer', text: "Le stockage est vraiment local sans frais mensuel, mais l’accès RTSP pour des logiciels comme Frigate dépend du modèle de caméra et du firmware." } },
         { '@type': 'Question', name: 'Ai-je besoin d\'un Coral TPU pour Frigate en 2026 ?', acceptedAnswer: { '@type': 'Answer', text: "Non — Frigate oriente désormais les nouveaux utilisateurs vers des accélérateurs Hailo ou l'iGPU Intel intégré d'un hôte plutôt que le Google Coral." } },
       ],
     },
@@ -1340,20 +1340,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '防犯カメラ サブスク不要 2027',
     ],
     leadAnswerBlock:
-      '**Reolinkの現行PoEラインは2026年における総合ベストのローカル防犯カメラです — 現行の全PoE/Wi-Fiモデルで RTSP と ONVIF Profile S を確認済み、ローカルSD/NVR録画にサブスクリプション不要、価格は約80ドル(RLC-810A)から299.99ドル(トリプルレンズOMVI 3i PoE)まで。** Amcrestの PoE ライン(約100〜200ドル)は、DIYのFrigate/NVR構築向けにサードパーティONVIF Profile S/T/G/Mサポートが最も充実しています。UbiquitiのUniFi Protect + UNVR(199〜499ドル)は完全ローカル録画のプレミアムエコシステムとして最良ですが、独自プロトコルであり、オープンなRTSPではありません。EufyのHomeBase 3(約150ドル)は最も簡単なローカルストレージ構成ですが、オープンなストリーミングプロトコルがありません。AqaraのCamera Hub G5 Pro PoE(約200ドル)はZigbee/Threadハブを内蔵していますが、Home AssistantのネイティブMatter統合は現時点で限定的です — 代わりにRTSP/Frigateで接続してください。',
+      '**Reolinkの現行PoEラインは2026年における総合ベストのローカル防犯カメラです — 現行の全PoE/Wi-Fiモデルで RTSP と ONVIF Profile S を確認済み、ローカルSD/NVR録画にサブスクリプション不要、価格は約80ドル(RLC-810A)から299.99ドル(トリプルレンズOMVI 3i PoE)まで。** Amcrestの PoE ライン(約100〜200ドル)は、DIYのFrigate/NVR構築向けにサードパーティONVIF Profile S/T/G/Mサポートが最も充実しています。UbiquitiのUniFi Protect + UNVR(199〜499ドル)は完全ローカル録画のプレミアムエコシステムとして最良ですが、Frigateで利用するにはProtectコンソールのRTSPSストリームを経由する必要があります。EufyのHomeBase 3(約150ドル)は最も簡単なローカルストレージ構成ですが、公式かつ全般的なRTSP/ONVIF対応は確認できませんでした。AqaraのCamera Hub G5 Pro PoE(約200ドル)はZigbee/Threadハブを内蔵していますが、Home AssistantのネイティブMatter統合は現時点で限定的です — 代わりにRTSP/Frigateで接続してください。',
     quickAnswerTop: {
       ja: {
         question: 'サブスクリプションなしでHome AssistantとFrigateにローカルで対応する防犯カメラは?',
         answer:
-          'ReolinkのPoEライン(RLC-810A/RLC-820A、約80〜90ドル、および新しいトリプルレンズOMVI 3i PoE、299.99ドル)とAmcrestのPoEライン(約100〜200ドル)は、いずれも現行モデルでRTSPおよびONVIFサポートを確認済みで、これによりFrigateはサブスクリプション不要でカメラのフィードを直接取得してローカルAI検出を行えます。UbiquitiのUniFi Protectは各カメラをローカルNVR(UNVR Instant 199ドル、UNVR 299ドル、UNVR Pro 499ドル)に録画し、継続料金は不要ですが、オープンなRTSPではなく独自プロトコルを使用しており、Frigate向けには作られていません。EufyのHomeBase 3(約150ドル)は月額料金なしでローカルに映像を保存しますが、公式なRTSP/ONVIFエクスポートはありません。AqaraのCamera Hub G5 Pro PoE(約200ドル)はRTSPとローカルeMMC/NASストレージをサポートしますが、Home AssistantのMatter統合は本ガイド執筆時点でのHome Assistantコミュニティの報告によれば、現状非常に限定的な機能しか提供しません。本格的なFrigate構築にはReolinkかAmcrestが確認済みの選択肢です。RTSP/ONVIFサポートは発売後に変更されることがあるため、購入前に該当モデルの現行ファームウェア情報を確認してください。',
+          'ReolinkのPoEライン(RLC-810A/RLC-820A、約80〜90ドル、および新しいトリプルレンズOMVI 3i PoE、299.99ドル)とAmcrestのPoEライン(約100〜200ドル)は、いずれも現行モデルでRTSPおよびONVIFサポートを確認済みで、これによりFrigateはサブスクリプション不要でカメラのフィードを直接取得してローカルAI検出を行えます。UbiquitiのUniFi Protectは各カメラをローカルNVR(UNVR Instant 199ドル、UNVR 299ドル、UNVR Pro 499ドル)に録画し、継続料金は不要ですが、ProtectコンソールはFrigateがgo2rtc経由で読み込めるRTSPSストリームを提供します。利用は可能ですが、単体のRTSPカメラより設定の手間がかかります。EufyのHomeBase 3(約150ドル)は月額料金なしでローカルに映像を保存しますが、公式かつ全般的なRTSP/ONVIF対応は確認できませんでした。AqaraのCamera Hub G5 Pro PoE(約200ドル)はRTSPとローカルeMMC/NASストレージをサポートしますが、Home AssistantのMatter統合は本ガイド執筆時点でのHome Assistantコミュニティの報告によれば、現状非常に限定的な機能しか提供しません。本格的なFrigate構築にはReolinkかAmcrestが確認済みの選択肢です。RTSP/ONVIFサポートは発売後に変更されることがあるため、購入前に該当モデルの現行ファームウェア情報を確認してください。',
         bullets: [
           '今すぐFrigate対応:ReolinkのPoEラインとAmcrestのPoEライン — どちらも現行モデルでRTSP+ONVIFを確認済み',
-          '完全ローカル録画、独自プロトコル:UniFi Protect(ローカルNVR、継続料金なし、ただしオープンなRTSPではない)',
-          'ローカルストレージ、クローズドなストリーミング:Eufy HomeBase 3(約150ドル、月額料金なし、公式RTSP/ONVIFなし)',
+          '完全ローカル録画、コンソール経由の配信:UniFi Protect(ローカルNVR、継続料金なし、ProtectコンソールからRTSPS)',
+          'ローカルストレージ、限定的なストリーミング:Eufy HomeBase 3(約150ドル、月額料金なし、RTSPはカメラ機種とファームウェア次第)',
           '1台でスマートホームハブ:Aqara Camera Hub G5 Pro PoE(約200ドル) — 現時点ではMatterではなくRTSP/Frigateを利用',
           '購入前に必ず正確な現行モデル/ファームウェアのRTSP/ONVIFサポートを確認 — メーカーは発売後に変更する可能性があります',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1380,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '2026年にHome AssistantとFrigateに最適なローカル防犯カメラは、ReolinkとAmcrestのPoEラインです — どちらもRTSP/ONVIFのサポートとサブスク不要のローカル録画を確認済みで、独自プロトコルのUniFi Protect、クローズドなストリーミングのEufy、現時点でHome AssistantのMatterサポートが限定的なAqara G5 Proとは異なります。' },
+      { type: 'one-sentence', content: '2026年にHome AssistantとFrigateに最適なローカル防犯カメラは、ReolinkとAmcrestのPoEラインです — どちらもRTSP/ONVIFのサポートとサブスク不要のローカル録画を確認済みで、配信が自社コンソール経由のみのUniFi Protect、RTSPが一部構成に限られるEufy、現時点でHome AssistantのMatterサポートが限定的なAqara G5 Proとは異なります。' },
       { type: 'plain-terms', content: '「ローカル」には4つの異なる意味があり得ます:映像がローカルに保存される、クラウドを介さずライブ映像を直接取得できる、AI検出が自分のハードウェアで動く、メーカーアカウントなしで日常的に操作できる、の4つです。カメラによってはこれらの一部だけを備えている場合もあります — 本ガイドは曖昧な「ローカル」ラベルの代わりに、各ブランドをこの4項目それぞれで評価します。' },
     ],
     sections: {
@@ -1390,9 +1390,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '総合ベスト:ReolinkのPoEライン(RLC-810A/RLC-820A、約80〜90ドル) — RTSP+ONVIF確認済み、サブスク不要、トリプルレンズOMVI 3i PoEは約300ドル',
-          'ベストなプレミアムエコシステム:UniFi Protect + UNVR(199〜499ドル) — 完全ローカルNVRだが独自プロトコルでオープンなRTSPではない',
+          'ベストなプレミアムエコシステム:UniFi Protect + UNVR(199〜499ドル) — 完全ローカルNVRだがRTSPSストリームは自社コンソール経由のみ',
           'ベストなオープンIPカメラ/DIY構築:AmcrestのPoEライン(約100〜200ドル) — 最も広いONVIF Profile S/T/G/Mサポート、最もFrigateフレンドリー',
-          'ベストな簡単ローカルストレージ構成:Eufy HomeBase 3(約150ドル) — 最も簡単な設定だがオープンなRTSP/ONVIFはなく、Frigate向けではない',
+          'ベストな簡単ローカルストレージ構成:Eufy HomeBase 3(約150ドル) — 最も簡単な設定だがFrigate向けに安定して使えるRTSP/ONVIFはない',
           'ベストなスマートホーム統合:Aqara Camera Hub G5 Pro PoE(約200ドル) — Zigbee/Threadハブを内蔵しているが、接続にはRTSP/Frigateを使うこと — Home Assistant純正のMatterカメラサポートは現時点で限定的',
           'これは単品購入ではなくシステムとしての意思決定です — カメラ+PoEスイッチ+ストレージ+Frigate対応機器。下記のマルチカメラバンドルとハードウェアガイドを参照',
         ],
@@ -1400,15 +1400,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'クイックピック',
-        content: '**「ローカルストレージ」と「ローカルストリーミング」は同じではありません — カメラは映像をローカルに保存しつつも、ライブ視聴のたびにメーカーアプリを必要とする場合があります。** 以下の情報は本更新にあたり現行のメーカー資料で確認したものです。サポートは発売後に変わることがあるため、購入前に該当モデル/ファームウェアを確認してください。',
+        content: '**「ローカルストレージ」と「ローカルストリーミング」は同じではありません — カメラは映像をローカルに保存しつつも、ライブ視聴のたびにメーカーアプリを必要とする場合があります。** 以下の比較はメーカーおよび各プロジェクトの資料に基づいています。サポートは発売後に変わることがあるため、購入前に該当モデル/ファームウェアを確認してください。',
         itemHeadings: true,
         columns: ['カメラ / システム', '最適な用途', 'ローカル録画', 'RTSP / ONVIF', 'Frigate適合度', 'サブスクリプション'],
         rows: [
           { 'カメラ / システム': 'Reolink RLC-810A / RLC-820A(PoE)', '最適な用途': '総合ベスト、低価格PoE', 'ローカル録画': 'SDカード+任意のローカルNVR — サブスク不要', 'RTSP / ONVIF': '現行の全PoE/Wi-FiモデルでRTSP確認済み、ONVIF Profile S確認済み', 'Frigate適合度': '強い — 安定したPoEストリーム、RTSP確認済み', 'サブスクリプション': '不要、オプションのクラウド追加あり' },
           { 'カメラ / システム': 'Reolink OMVI 3i PoE(トリプルレンズ)', '最適な用途': '広い多方向カバー、オンデバイスAI', 'ローカル録画': 'SD/ローカル録画、オンデバイスAI(ReoNeura)', 'RTSP / ONVIF': 'RTSP確認済み、購入前にレンズ/ファームウェアごとにONVIFを確認 — 新しいモデル', 'Frigate適合度': '対応可能だが、まず現行ファームウェア情報を確認', 'サブスクリプション': 'ローカル録画には不要' },
-          { 'カメラ / システム': 'UniFi Protect(UNVR / UNVR Pro)', '最適な用途': 'プレミアムで一元管理されたエコシステム', 'ローカル録画': '各カメラは既定でローカルNVRに録画', 'RTSP / ONVIF': '独自のUniFiプロトコル — ONVIFではなくネイティブRTSPエクスポートもなし', 'Frigate適合度': '弱い — サードパーティのストリームアクセス向けに作られていない', 'サブスクリプション': 'コアProtect機能には不要' },
+          { 'カメラ / システム': 'UniFi Protect(UNVR / UNVR Pro)', '最適な用途': 'プレミアムで一元管理されたエコシステム', 'ローカル録画': '各カメラは既定でローカルNVRに録画', 'RTSP / ONVIF': 'ProtectコンソールからRTSPS、ONVIF出力なし', 'Frigate適合度': 'go2rtc経由で利用可、設定が必要', 'サブスクリプション': 'コアProtect機能には不要' },
           { 'カメラ / システム': 'AmcrestのPoEライン(IP8Mシリーズ)', '最適な用途': 'オープンIPカメラ / DIY NVR構築', 'ローカル録画': 'SD+サードパーティNVR(Blue Iris、Synology、Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T(一部モデルはG/M)、RTSPオープン', 'Frigate適合度': '強い — このリストで最も広いサードパーティサポート', 'サブスクリプション': '不要' },
-          { 'カメラ / システム': 'Eufy HomeBase 3(S380)+カメラ', '最適な用途': '最も簡単なローカルストレージ構成、非技術者向け', 'ローカル録画': 'HomeBase上のローカルストレージ、最大16TBまで拡張可能', 'RTSP / ONVIF': '公式なオープンRTSP/ONVIFなし — クローズドなアプリエコシステム', 'Frigate適合度': 'Frigate統合を想定していない', 'サブスクリプション': 'オプションのクラウドバックアップのみ、コアのローカルストレージは無料' },
+          { 'カメラ / システム': 'Eufy HomeBase 3(S380)+カメラ', '最適な用途': '最も簡単なローカルストレージ構成、非技術者向け', 'ローカル録画': 'HomeBase上のローカルストレージ、最大16TBまで拡張可能', 'RTSP / ONVIF': '公式ONVIFは未確認、RTSPは一部機種', 'Frigate適合度': '安定利用は不可、機種を要確認', 'サブスクリプション': 'オプションのクラウドバックアップのみ、コアのローカルストレージは無料' },
           { 'カメラ / システム': 'Aqara Camera Hub G5 Pro(PoE)', '最適な用途': '深いZigbee/Threadスマートホーム統合', 'ローカル録画': '内蔵32GB eMMC+SMB NASサポート', 'RTSP / ONVIF': 'RTSP対応、ONVIFなし、Home AssistantのMatterカメラサポートは現時点で限定的', 'Frigate適合度': '現時点ではRTSP+Frigate経由で対応可能、Matter経由はまだ', 'サブスクリプション': 'ローカルストレージには不要' },
         ],
       },
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカル制御:メーカーアカウントを必須とせず、ローカルネットワーク上だけでカメラを視聴・設定・管理できる。',
           'レベル4 — 真にローカル:ローカルストレージ かつ ローカルストリーミング(RTSP/ONVIF) かつ 必須のクラウドアカウントなしで動作。例:ReolinkのPoEライン、AmcrestのPoEライン。',
           'レベル3 — おおむねローカル:ローカルストレージと信頼できるローカル録画があるが、コンソール/アプリにはまだクラウド連携アカウントの要素がある。例:UniFi Protect。',
-          'レベル2 — ハイブリッド:ローカルストレージはうまく機能するが、オープンなストリーミングプロトコルがない、またはサードパーティアクセスとして現時点で限定的。例:Aqara G5 Pro(RTSPは機能するがHome AssistantのMatterカメラサポートは限定的)、Eufy(ローカルストレージは強いがオープンなRTSPはない)。',
+          'レベル2 — ハイブリッド:ローカルストレージはうまく機能するが、オープンなストリーミングプロトコルがない、またはサードパーティアクセスとして現時点で限定的。例:Aqara G5 Pro(RTSPは機能するがHome AssistantのMatterカメラサポートは限定的)、Eufy(ローカルストレージは強いがRTSPは一部構成のみ)。',
           'レベル1 — クラウドファースト:ローカルストレージは良くてもバックアップ機能程度で、主なアクセス経路はメーカーのアプリ/クラウド。本ページでは主要な選択肢として扱っていません。',
         ],
       },
@@ -1517,9 +1517,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '価格(2026年8月時点):UNVR Instant 199ドル(PoE、ローカルストレージ、エントリーNVR)、UNVR 299ドル(4ベイ、最大18台の4Kカメラ)、UNVR Pro 499ドル(7ベイ、最大24台の4Kカメラ)',
           'ローカル録画を確認済み — コアProtect機能に必須のクラウドサブスクリプションは不要',
-          'トレードオフ:UniFiのカメラはオープンなRTSP/ONVIFではなくUbiquiti独自のプロトコルを使用 — Frigateのようなサードパーティソフトウェアは、ReolinkやAmcrestのようにストリームを直接取得できない',
-          '最適な用途:多数のカメラを管理する1つのコンソールを求め、すでにUniFiのネットワーク機器に投資している購入者 — DIYのFrigate構築が主目的なら選択肢ではない',
-          '避けるべき場合:FrigateのためにRTSP/ONVIFが特に必要な場合 — 代わりにReolinkかAmcrestを選ぶ',
+          'トレードオフ:ストリームは単体のカメラではなくProtectコンソールから配信される。Frigateはgo2rtc経由でRTSPSとして読み込み([Frigateのカメラ設定ドキュメント](https://docs.frigate.video/configuration/camera_specific))、[Home AssistantのUniFi Protect統合](https://www.home-assistant.io/integrations/unifiprotect/)も同じストリームを使う',
+          '最適な用途:多数のカメラを管理する1つのコンソールを求め、すでにUniFiのネットワーク機器に投資している購入者 — DIYのFrigate構築が主目的なら最も手軽な選択肢ではない',
+          '避けるべき場合:ProtectコンソールなしでFrigateにRTSP/ONVIF配信できるカメラが必要な場合 — 代わりにReolinkかAmcrestを選ぶ',
         ],
         affiliateLinks: [
           { label: 'UNVRの現在価格を確認', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'ネットワークビデオレコーダー', priceRange: '199〜499ドル' },
@@ -1543,10 +1543,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — ベストな簡単ローカルストレージ構成',
-        content: '**Eufyは、他に何も設定せずローカル録画を望む購入者にとって最良の簡単なローカルストレージオプションです — ローカル評価:レベル2(強力なローカルストレージ、オープンストリーミングなし)。** Eufyの「ローカル」という評判はストレージに由来します:HomeBase 3(S380、約150ドル)は、Eufy自身の商品ページや現行の小売情報で確認済みの通り、コア機能に月額料金を必要とせず最大16TBのローカルで拡張可能なストレージに映像を保存します。Eufyが提供していないのはオープンなストリーミングプロトコルです — 公式なRTSPやONVIFエクスポートがないため、FrigateやHome AssistantはReolinkやAmcrestのようにフィードを直接取得できません。',
+        content: '**Eufyは、他に何も設定せずローカル録画を望む購入者にとって最良の簡単なローカルストレージオプションです — ローカル評価:レベル2(強力なローカルストレージ、ストリーミングは限定的)。** Eufyの「ローカル」という評判はストレージに由来します:HomeBase 3(S380、約150ドル)は、Eufy自身の商品ページや現行の小売情報で確認済みの通り、コア機能に月額料金を必要とせず最大16TBのローカルで拡張可能なストレージに映像を保存します。弱点はストリーミングです。HomeBase 3構成について、公式かつ全般的なRTSPやONVIF対応は確認できませんでした。RTSPが使えるかはカメラ機種とファームウェアによるようなので、ReolinkやAmcrestと同じようにFrigateで利用できるとは考えないでください。',
         items: [
           'ローカルストレージ:強い — HomeBase 3(約150ドル)、最大16TBまで拡張可能、映像をローカルに録画・確認するのに月額料金は不要',
-          'オープンストリーミング:弱い — 公式なRTSP/ONVIFがなく、サードパーティソフトウェア(Frigate、Blue Iris)はフィードに直接アクセスできない',
+          'オープンストリーミング:弱い — RTSPは一部の機種とファームウェアに限られるようなので、FrigateやBlue Irisを前提にする前に自分の構成で確認すること',
           'オフサイトコピー用のオプションのクラウドバックアッププランがある(約14ドル/月)が、これは本当に任意であり、コアのローカル録画はこれなしで機能する',
           '最適な用途:箱出しでローカルに単純に機能してほしく、Frigate/Home Assistantのカメラ統合を必要としない購入者',
           '避けるべき場合:目的がFrigateの検出パイプラインである場合 — 代わりにReolinkかAmcrestを選ぶ',
@@ -1579,9 +1579,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '製品': 'ReolinkのPoEライン', 'リサーチ評価': '9.2/10(リサーチベース、ラボテストではない)', '理由': 'ほぼすべてのモデルでRTSP+ONVIFを確認済み、ローカル録画にサブスク不要、幅広い用途と価格帯' },
           { '製品': 'AmcrestのPoEライン', 'リサーチ評価': '9.0/10(リサーチベース、ラボテストではない)', '理由': '最も深いサードパーティONVIF/RTSPサポート、最もFrigateフレンドリーだが単一アプリ体験は洗練さに欠ける' },
-          { '製品': 'UniFi Protect(UNVR)', 'リサーチ評価': '8.6/10(リサーチベース、ラボテストではない)', '理由': '完全ローカルNVRと強力なエコシステムだが、独自プロトコルがFrigate/サードパーティ利用を制限' },
+          { '製品': 'UniFi Protect(UNVR)', 'リサーチ評価': '8.6/10(リサーチベース、ラボテストではない)', '理由': '完全ローカルNVRと強力なエコシステムだが、ストリームがProtectコンソール経由のためFrigateの設定に手間がかかる' },
           { '製品': 'Aqara G5 Pro PoE', 'リサーチ評価': '8.2/10(リサーチベース、ラボテストではない)', '理由': '強力なローカルストレージとスマートホームハブ機能だが、現時点で限定的なHome AssistantのMatterカメラサポートが足かせ' },
-          { '製品': 'Eufy HomeBase 3', 'リサーチ評価': '7.6/10(リサーチベース、ラボテストではない)', '理由': 'ローカル設定の容易さはクラス最高だが、オープンなストリーミングプロトコルがないためクローズドなエコシステムに限定される' },
+          { '製品': 'Eufy HomeBase 3', 'リサーチ評価': '7.6/10(リサーチベース、ラボテストではない)', '理由': 'ローカル設定の容易さはクラス最高だが、サードパーティソフトへの配信は限定的で機種に左右される' },
         ],
       },
       subscriptionCost: {
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: '購入チェックリスト',
-        content: '購入前に、マーケティング文書ではなくメーカーの現行仕様書や資料で、該当モデルについて以下の各項目を確認してください。',
+        content: '設置前に地域のプライバシー関連ルールを確認してください。隣人、共用部、公共の場所の撮影は制限される場合があります(法的助言ではありません)。購入前に、マーケティング文書ではなくメーカーの現行仕様書や資料で、該当モデルについて以下の各項目を確認してください。',
         items: [
           '該当モデルでRTSP対応を確認済み',
           'ONVIF対応を確認済み(あると便利、必須ではない)',
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'カテゴリ': 'ベストなプレミアムシステム', '選択': 'UniFi Protect(UNVR)', '理由': '完全ローカルNVR、最良の一元管理マルチカメラ' },
           { 'カテゴリ': 'ベストなオープンIPカメラアプローチ', '選択': 'AmcrestのPoEライン', '理由': '最も深いONVIF/RTSPサポート、最もFrigateフレンドリー' },
           { 'カテゴリ': 'ベストなスマートホーム統合', '選択': 'Aqara Camera Hub G5 Pro(PoE)', '理由': 'Zigbee/Threadハブ内蔵 — 今すぐRTSP/Frigateで接続' },
-          { 'カテゴリ': 'ベストな簡単ローカルストレージシステム', '選択': 'Eufy HomeBase 3', '理由': '最も簡単なローカル設定、設定不要、Frigate向けではない' },
+          { 'カテゴリ': 'ベストな簡単ローカルストレージシステム', '選択': 'Eufy HomeBase 3', '理由': '最も簡単なローカル設定、設定不要、Frigate連携は安定しない' },
         ],
       },
       faqSection: {
@@ -1676,12 +1676,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'サブスクリプションなしで動作するカメラは?', a: 'Reolink、Amcrest、UniFi Protect、Eufy、Aqara Camera Hub G5 Proはいずれも基本利用でサブスク不要のローカル録画に対応しています — 購入前に該当モデルの現行条件を確認してください。[Reolinkの現在価格を確認](https://reolink.com/product/rlc-810a/)。' },
           { q: 'Frigateに最適なカメラは?', a: 'AmcrestとReolinkのPoEラインが最も一貫してRTSP+ONVIFサポートを確認済みで、本ページの中で最もFrigateフレンドリーです。[Amcrestの現行PoEラインナップを確認](https://amcrest.com/ip-cameras/poe-cameras.html)。' },
-          { q: 'RTSPに対応しているカメラは?', a: 'Reolink(現行の全PoE/Wi-Fiモデル)、Amcrest(全PoEライン)、Aqara Camera Hub G5 Pro(確認済み)がRTSPに対応しています。UniFiとEufyはオープンなRTSPストリームを公開していません。' },
-          { q: 'ONVIFに対応しているカメラは?', a: 'Amcrest(Profile S/T、一部モデルはG/M)とReolink(Profile S)がONVIFサポートを確認済みです。UniFiは独自の独自プロトコルを使用し、Eufyには公式のONVIFがなく、Aqara G5 ProはONVIFに対応していません(RTSPのみ)。' },
+          { q: 'RTSPに対応しているカメラは?', a: 'Reolink(現行の全PoE/Wi-Fiモデル)、Amcrest(全PoEライン)、Aqara Camera Hub G5 Pro(確認済み)がRTSPに対応しています。UniFi ProtectはコンソールからRTSPSストリームを提供します。EufyのRTSPはカメラ機種とファームウェア次第です。' },
+          { q: 'ONVIFに対応しているカメラは?', a: 'Amcrest(Profile S/T、一部モデルはG/M)とReolink(Profile S)がONVIFサポートを確認済みです。UniFiのカメラはONVIF出力ではなくProtectコンソール経由のRTSPSを提供し、Eufyについては公式のONVIF対応を確認できず、Aqara G5 ProはONVIFに対応していません(RTSPのみ)。' },
           { q: 'ReolinkはHome Assistantで動作しますか?', a: 'はい — RTSPストリーム経由(Frigateまたは汎用カメラ統合経由)、または一部モデル向けのReolink独自のHome Assistant統合を通じて動作します。購入前に該当モデルの現行の互換性を確認してください。' },
           { q: 'ReolinkはFrigateで動作しますか?', a: 'はい — 現行の全PoE/Wi-Fi Reolinkモデルで、Frigateの中核要件であるRTSPが確認済みです。' },
-          { q: 'UniFi Protectは完全にローカルですか?', a: '録画とコアの視聴は完全にローカルです — 各カメラは継続料金なしでローカルNVRに録画します — が、カメラプロトコル自体は独自のもので、オープンなRTSP/ONVIFではなく、一部の設定/アプリ機能はクラウド連携です。[UNVRの現在価格を確認](https://store.ui.com/us/en/products/unvr)。' },
-          { q: 'Eufyは本当にローカルですか?', a: 'ストレージは本当にローカルです(HomeBaseで最大16TB、月額料金なし)が、公式なオープンストリーミングプロトコルがありません — ここでの「ローカル」はローカルストレージを意味し、Frigateのようなサードパーティソフトウェア向けのローカルストリームアクセスを意味しません。' },
+          { q: 'UniFi Protectは完全にローカルですか?', a: '録画とコアの視聴は完全にローカルです — 各カメラは継続料金なしでローカルNVRに録画します — 。コンソールはFrigateやHome Assistantなどのツール向けにRTSPSストリームを提供します。ただし一部の設定/アプリ機能はクラウド連携です。[UNVRの現在価格を確認](https://store.ui.com/us/en/products/unvr)。' },
+          { q: 'Eufyは本当にローカルですか?', a: 'ストレージは本当にローカルです(HomeBaseで最大16TB、月額料金なし)が、ストリーミングは限定的で、RTSPはカメラ機種とファームウェア次第です。ここでの「ローカル」は主にローカルストレージを意味します。' },
           { q: 'これらのカメラはインターネット接続なしで動作しますか?', a: 'はい、設定後は — ローカルストレージとRTSPベースのFrigate検出は完全にローカルネットワーク内で機能します。ほとんどのブランドで初期設定とファームウェア更新には少なくとも1回はインターネット接続が必要です。' },
           { q: 'ローカルNVR構成に最適なPoEカメラは?', a: 'サードパーティNVRソフトウェア(Blue Iris、Synology Surveillance Station)向けの広範なONVIF Profile S/Tサポートを備えたAmcrestのPoEライン、またはよりシンプルな箱出しNVRの組み合わせを好むならReolinkです。' },
           { q: '4K カメラ4台にはどれくらいのストレージが必要ですか?', a: 'コーデック(H.265はH.264よりかなり少なく済む)、フレームレート、動きのみの録画と連続録画の割合の設定によって異なりますが、4Kで1〜2週間の連続録画にはおおよそ1〜4TBです — 一般的な数字ではなく、実際の設定をテストしてからストレージを規模設定してください。' },
@@ -1730,7 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'ローカル防犯カメラ' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1742,8 +1742,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: 'サブスクリプションなしで動作するカメラは?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink、Amcrest、UniFi Protect、Eufy、Aqara Camera Hub G5 Proはいずれも基本利用でサブスク不要のローカル録画に対応しています。' } },
         { '@type': 'Question', name: 'Frigateに最適なカメラは?', acceptedAnswer: { '@type': 'Answer', text: 'AmcrestとReolinkのPoEラインが最も一貫してRTSP+ONVIFサポートを確認済みです。' } },
-        { '@type': 'Question', name: 'UniFi Protectは完全にローカルですか?', acceptedAnswer: { '@type': 'Answer', text: '録画とコアの視聴は完全にローカルですが、カメラプロトコル自体は独自のものでオープンなRTSP/ONVIFではありません。' } },
-        { '@type': 'Question', name: 'Eufyは本当にローカルですか?', acceptedAnswer: { '@type': 'Answer', text: 'ストレージは月額料金なしで本当にローカルですが、Frigateのようなサードパーティソフトウェア向けのオープンなストリーミングプロトコルがありません。' } },
+        { '@type': 'Question', name: 'UniFi Protectは完全にローカルですか?', acceptedAnswer: { '@type': 'Answer', text: '録画とコアの視聴は完全にローカルで、ProtectコンソールはFrigateやHome Assistantなどのツール向けにRTSPSストリームを提供します。' } },
+        { '@type': 'Question', name: 'Eufyは本当にローカルですか?', acceptedAnswer: { '@type': 'Answer', text: 'ストレージは月額料金なしで本当にローカルですが、FrigateのようなソフトウェアからのRTSPアクセスはカメラ機種とファームウェア次第です。' } },
         { '@type': 'Question', name: '2026年にFrigate用のCoral TPUは必要ですか?', acceptedAnswer: { '@type': 'Answer', text: 'いいえ — FrigateはGoogle Coralの代わりに、Hailoアクセラレーターかホスト内蔵のIntel iGPUに新規ユーザーを誘導しています。' } },
       ],
     },
@@ -1773,20 +1773,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '安防摄像头 无需订阅 2027',
     ],
     leadAnswerBlock:
-      '**Reolink 目前的 PoE 系列是2026年综合最佳的本地安防摄像头——其所有现行 PoE 与 Wi-Fi 型号均已确认支持 RTSP 与 ONVIF Profile S,本地 SD/NVR 录像无需订阅,价格从约80美元(RLC-810A)到299.99美元(三镜头 OMVI 3i PoE)不等。** Amcrest 的 PoE 系列(约100–200美元)对第三方 ONVIF Profile S/T/G/M 的支持最为全面,适合 DIY 搭建 Frigate/NVR。Ubiquiti 的 UniFi Protect + UNVR(199–499美元)是完全本地录像的最佳高端生态系统,但使用的是专有协议,而非开放 RTSP。Eufy 的 HomeBase 3(约150美元)是最简单的本地存储方案,但没有开放的流媒体协议。Aqara 的 Camera Hub G5 Pro PoE(约200美元)内置 Zigbee/Thread 集线器,但 Home Assistant 原生 Matter 集成目前功能有限——建议改用 RTSP/Frigate 连接。',
+      '**Reolink 目前的 PoE 系列是2026年综合最佳的本地安防摄像头——其所有现行 PoE 与 Wi-Fi 型号均已确认支持 RTSP 与 ONVIF Profile S,本地 SD/NVR 录像无需订阅,价格从约80美元(RLC-810A)到299.99美元(三镜头 OMVI 3i PoE)不等。** Amcrest 的 PoE 系列(约100–200美元)对第三方 ONVIF Profile S/T/G/M 的支持最为全面,适合 DIY 搭建 Frigate/NVR。Ubiquiti 的 UniFi Protect + UNVR(199–499美元)是完全本地录像的最佳高端生态系统,但 Frigate 只能通过 Protect 控制台的 RTSPS 流使用其摄像头。Eufy 的 HomeBase 3(约150美元)是最简单的本地存储方案,但我们未找到官方、通用的 RTSP/ONVIF 支持。Aqara 的 Camera Hub G5 Pro PoE(约200美元)内置 Zigbee/Thread 集线器,但 Home Assistant 原生 Matter 集成目前功能有限——建议改用 RTSP/Frigate 连接。',
     quickAnswerTop: {
       zh: {
         question: '哪些安防摄像头能在无订阅情况下与 Home Assistant 和 Frigate 本地联动?',
         answer:
-          'Reolink 的 PoE 系列(RLC-810A/RLC-820A,约80–90美元,以及较新的三镜头 OMVI 3i PoE,299.99美元)和 Amcrest 的 PoE 系列(约100–200美元)均已在现行型号上确认支持 RTSP 与 ONVIF,这让 Frigate 无需订阅即可直接获取摄像头画面进行本地 AI 检测。Ubiquiti 的 UniFi Protect 将每台摄像头录制到本地 NVR(UNVR Instant 199美元、UNVR 299美元、UNVR Pro 499美元),无需持续付费,但使用的是自有协议而非开放 RTSP——并非为 Frigate 设计。Eufy 的 HomeBase 3(约150美元)可本地存储录像且无月费,但没有官方的 RTSP/ONVIF 导出。Aqara 的 Camera Hub G5 Pro PoE(约200美元)支持 RTSP 及本地 eMMC/NAS 存储,但截至本指南研究之时,根据 Home Assistant 社区的反馈,其 Matter 集成目前功能非常有限。若要真正搭建 Frigate 系统,Reolink 或 Amcrest 是已确认的选择;购买前请核实具体型号的最新固件说明,因为 RTSP/ONVIF 支持可能在发布后发生变化。',
+          'Reolink 的 PoE 系列(RLC-810A/RLC-820A,约80–90美元,以及较新的三镜头 OMVI 3i PoE,299.99美元)和 Amcrest 的 PoE 系列(约100–200美元)均已在现行型号上确认支持 RTSP 与 ONVIF,这让 Frigate 无需订阅即可直接获取摄像头画面进行本地 AI 检测。Ubiquiti 的 UniFi Protect 将每台摄像头录制到本地 NVR(UNVR Instant 199美元、UNVR 299美元、UNVR Pro 499美元),无需持续付费,Protect 控制台提供 RTSPS 流,Frigate 可通过 go2rtc 读取——可行,但比独立的 RTSP 摄像头设置更复杂。Eufy 的 HomeBase 3(约150美元)可本地存储录像且无月费,但我们未找到官方、通用的 RTSP/ONVIF 支持。Aqara 的 Camera Hub G5 Pro PoE(约200美元)支持 RTSP 及本地 eMMC/NAS 存储,但截至本指南研究之时,根据 Home Assistant 社区的反馈,其 Matter 集成目前功能非常有限。若要真正搭建 Frigate 系统,Reolink 或 Amcrest 是已确认的选择;购买前请核实具体型号的最新固件说明,因为 RTSP/ONVIF 支持可能在发布后发生变化。',
         bullets: [
           '现在就能对接 Frigate:Reolink 的 PoE 系列和 Amcrest 的 PoE 系列——两者均在现行型号上确认支持 RTSP + ONVIF',
-          '完全本地录像,专有协议:UniFi Protect(本地 NVR,无持续费用,但非开放 RTSP)',
-          '本地存储,封闭式流媒体:Eufy HomeBase 3(约150美元,无月费,无官方 RTSP/ONVIF)',
+          '完全本地录像,经控制台取流:UniFi Protect(本地 NVR,无持续费用,通过 Protect 控制台提供 RTSPS)',
+          '本地存储,流媒体支持有限:Eufy HomeBase 3(约150美元,无月费,RTSP 取决于摄像头型号和固件)',
           '一体式智能家居中枢:Aqara Camera Hub G5 Pro PoE(约200美元)——目前请用 RTSP/Frigate 而非 Matter',
           '购买前务必核实具体型号/固件的 RTSP/ONVIF 支持情况——厂商可能在发布后更改',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1813,7 +1813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '2026年最适合 Home Assistant 和 Frigate 的本地安防摄像头是 Reolink 和 Amcrest 的 PoE 系列——两者均已确认支持 RTSP/ONVIF 且本地录像无需强制订阅,而 UniFi Protect(专有协议)、Eufy(封闭式流媒体)以及 Aqara G5 Pro(目前 Home Assistant 的 Matter 支持有限)则各有局限。' },
+      { type: 'one-sentence', content: '2026年最适合 Home Assistant 和 Frigate 的本地安防摄像头是 Reolink 和 Amcrest 的 PoE 系列——两者均已确认支持 RTSP/ONVIF 且本地录像无需强制订阅,而 UniFi Protect(仅能通过自家控制台取流)、Eufy(仅部分配置支持 RTSP)以及 Aqara G5 Pro(目前 Home Assistant 的 Matter 支持有限)则各有局限。' },
       { type: 'plain-terms', content: '"本地"可以有四种不同含义:录像保存在本地、可以不经云端直接获取实时画面、AI 检测运行在自己的硬件上、日常操作无需厂商账号。一款摄像头可能只具备其中部分特性——本指南针对每个品牌在这四个方面分别打分,而不是使用一个笼统的"本地"标签。' },
     ],
     sections: {
@@ -1823,9 +1823,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '综合最佳:Reolink 的 PoE 系列(RLC-810A/RLC-820A,约80–90美元)——已确认 RTSP + ONVIF,无需订阅,三镜头 OMVI 3i PoE 约300美元',
-          '最佳高端生态系统:UniFi Protect + UNVR(199–499美元)——完全本地 NVR,但为专有协议,非开放 RTSP',
+          '最佳高端生态系统:UniFi Protect + UNVR(199–499美元)——完全本地 NVR,但 RTSPS 流只能通过自家控制台获取',
           '最佳开放式 IP 摄像头/DIY 方案:Amcrest 的 PoE 系列(约100–200美元)——ONVIF Profile S/T/G/M 支持最全,对 Frigate 最友好',
-          '最佳简易本地存储方案:Eufy HomeBase 3(约150美元)——设置最简单,但没有开放的 RTSP/ONVIF,不是为 Frigate 而设计',
+          '最佳简易本地存储方案:Eufy HomeBase 3(约150美元)——设置最简单,但没有可供 Frigate 稳定使用的 RTSP/ONVIF',
           '最佳智能家居集成:Aqara Camera Hub G5 Pro PoE(约200美元)——内置 Zigbee/Thread 中枢,但需通过 RTSP/Frigate 连接——Home Assistant 原生 Matter 摄像头支持目前有限',
           '这是一个系统性决策,而非单件采购——摄像头加 PoE 交换机、存储和一台支持 Frigate 的设备;详见下方的多摄像头套装和硬件指南',
         ],
@@ -1833,15 +1833,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: '快速推荐',
-        content: '**"本地存储"和"本地流媒体"不是一回事——一款摄像头可以将录像存在本地,却仍然要求每次实时查看都必须通过厂商应用。** 以下每项声明均已针对本次更新对照最新厂商文档进行核实;购买前请核实具体型号/固件,因为支持情况可能在发布后发生变化。',
+        content: '**"本地存储"和"本地流媒体"不是一回事——一款摄像头可以将录像存在本地,却仍然要求每次实时查看都必须通过厂商应用。** 以下对比基于厂商及相关项目的文档;购买前请核实具体型号/固件,因为支持情况可能在发布后发生变化。',
         itemHeadings: true,
         columns: ['摄像头 / 系统', '最适合', '本地录像', 'RTSP / ONVIF', 'Frigate 适配度', '订阅要求'],
         rows: [
           { '摄像头 / 系统': 'Reolink RLC-810A / RLC-820A(PoE)', '最适合': '综合最佳,入门 PoE', '本地录像': 'SD 卡 + 可选本地 NVR——无需订阅', 'RTSP / ONVIF': '所有现行 PoE/Wi-Fi 型号均已确认 RTSP;已确认 ONVIF Profile S', 'Frigate 适配度': '强——PoE 连接稳定,RTSP 已确认', '订阅要求': '不需要;可选云端附加服务' },
           { '摄像头 / 系统': 'Reolink OMVI 3i PoE(三镜头)', '最适合': '大范围多角度覆盖、机载 AI', '本地录像': 'SD/本地录像,机载 AI(ReoNeura)', 'RTSP / ONVIF': '已确认 RTSP;购买前请按镜头/固件核实 ONVIF——较新型号', 'Frigate 适配度': '可行,但请先查看最新固件说明', '订阅要求': '本地录像无需订阅' },
-          { '摄像头 / 系统': 'UniFi Protect(UNVR / UNVR Pro)', '最适合': '高端、集中管理的生态系统', '本地录像': '每台摄像头默认录制到本地 NVR', 'RTSP / ONVIF': 'UniFi 专有协议——非 ONVIF,无原生 RTSP 导出', 'Frigate 适配度': '弱——并非为第三方流访问而设计', '订阅要求': '核心 Protect 功能无需订阅' },
+          { '摄像头 / 系统': 'UniFi Protect(UNVR / UNVR Pro)', '最适合': '高端、集中管理的生态系统', '本地录像': '每台摄像头默认录制到本地 NVR', 'RTSP / ONVIF': '经 Protect 控制台提供 RTSPS;无 ONVIF 输出', 'Frigate 适配度': '可经 go2rtc 使用,需额外设置', '订阅要求': '核心 Protect 功能无需订阅' },
           { '摄像头 / 系统': 'Amcrest 的 PoE 系列(IP8M 系列)', '最适合': '开放式 IP 摄像头/DIY NVR 方案', '本地录像': 'SD + 第三方 NVR(Blue Iris、Synology、Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T(部分型号支持 G/M);RTSP 开放', 'Frigate 适配度': '强——本列表中第三方支持最全面', '订阅要求': '不需要' },
-          { '摄像头 / 系统': 'Eufy HomeBase 3(S380)+摄像头', '最适合': '最简单的本地存储方案,适合非技术用户', '本地录像': 'HomeBase 上的本地存储,最高可扩展至16TB', 'RTSP / ONVIF': '没有官方开放的 RTSP/ONVIF——封闭式应用生态', 'Frigate 适配度': '并非为 Frigate 集成而设计', '订阅要求': '仅可选云端备份;核心本地存储免费' },
+          { '摄像头 / 系统': 'Eufy HomeBase 3(S380)+摄像头', '最适合': '最简单的本地存储方案,适合非技术用户', '本地录像': 'HomeBase 上的本地存储,最高可扩展至16TB', 'RTSP / ONVIF': '未见官方 ONVIF;部分型号支持 RTSP', 'Frigate 适配度': '不够可靠,请核对型号', '订阅要求': '仅可选云端备份;核心本地存储免费' },
           { '摄像头 / 系统': 'Aqara Camera Hub G5 Pro(PoE)', '最适合': '深度 Zigbee/Thread 智能家居集成', '本地录像': '内置32GB eMMC + SMB NAS 支持', 'RTSP / ONVIF': '支持 RTSP;不支持 ONVIF;Home Assistant 的 Matter 摄像头支持目前有限', 'Frigate 适配度': '目前可通过 RTSP + Frigate 实现,尚不支持 Matter', '订阅要求': '本地存储无需订阅' },
         ],
       },
@@ -1872,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本地控制:无需强制厂商账号,即可在本地网络上完全查看、配置和管理摄像头。',
           '四级——真正本地:本地存储 且 本地流媒体(RTSP/ONVIF) 且 无需强制云账号即可工作。例如:Reolink 的 PoE 系列、Amcrest 的 PoE 系列。',
           '三级——大部分本地:有本地存储和可靠的本地录像,但控制台/应用仍有云端关联账号的部分。例如:UniFi Protect。',
-          '二级——混合:本地存储运作良好,但开放的流媒体协议缺失,或第三方访问目前受限。例如:Aqara G5 Pro(RTSP 可用,但 Home Assistant 的 Matter 摄像头支持有限)、Eufy(本地存储强,但没有开放 RTSP)。',
+          '二级——混合:本地存储运作良好,但开放的流媒体协议缺失,或第三方访问目前受限。例如:Aqara G5 Pro(RTSP 可用,但 Home Assistant 的 Matter 摄像头支持有限)、Eufy(本地存储强,但仅部分配置支持 RTSP)。',
           '一级——云优先:本地存储充其量只是备用功能;主要访问方式是厂商应用/云端。本页未将此类作为主要推荐。',
         ],
       },
@@ -1950,9 +1950,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '价格(截至2026年8月):UNVR Instant 199美元(PoE、本地存储、入门级 NVR);UNVR 299美元(4个硬盘位,支持最多18台4K摄像头);UNVR Pro 499美元(7个硬盘位,支持最多24台4K摄像头)',
           '已确认本地录像——核心 Protect 功能无需强制云订阅',
-          '权衡:UniFi 摄像头使用 Ubiquiti 自有协议,而非开放的 RTSP/ONVIF——像 Frigate 这样的第三方软件无法像对接 Reolink 或 Amcrest 那样直接获取该流',
-          '最适合:希望用一个控制台管理多台摄像头、且已经在投资 UniFi 网络设备的买家——如果你的主要目标是 DIY 搭建 Frigate 系统,这不是首选',
-          '不建议:如果你特别想要为 Frigate 提供 RTSP/ONVIF——请改选 Reolink 或 Amcrest',
+          '权衡:视频流来自 Protect 控制台,而非独立摄像头。Frigate 通过 go2rtc 以 RTSPS 方式读取([Frigate 摄像头文档](https://docs.frigate.video/configuration/camera_specific)),[Home Assistant 的 UniFi Protect 集成](https://www.home-assistant.io/integrations/unifiprotect/)使用的也是这些流',
+          '最适合:希望用一个控制台管理多台摄像头、且已经在投资 UniFi 网络设备的买家——如果你的主要目标是 DIY 搭建 Frigate 系统,这不是最省事的选择',
+          '不建议:如果你想要无需 Protect 控制台就能向 Frigate 推送 RTSP/ONVIF 的摄像头——请改选 Reolink 或 Amcrest',
         ],
         affiliateLinks: [
           { label: '查看 UNVR 当前价格', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: '网络视频录像机', priceRange: '199–499美元' },
@@ -1976,10 +1976,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy——最佳简易本地存储方案',
-        content: '**对于希望本地录像、无需额外配置任何东西的买家而言,Eufy 是最佳的简易本地存储选择——本地评级:二级(本地存储强,但没有开放流媒体)。** Eufy 的"本地"口碑主要来自存储:HomeBase 3(S380,约150美元)可将录像存储在最高16TB 可扩展的本地存储上,核心功能无需月费——已在 Eufy 自家产品页面和当前零售信息中得到确认。Eufy 不提供的是开放的流媒体协议——没有官方的 RTSP 或 ONVIF 导出,因此 Frigate 和 Home Assistant 无法像对接 Reolink 或 Amcrest 那样直接获取该画面。',
+        content: '**对于希望本地录像、无需额外配置任何东西的买家而言,Eufy 是最佳的简易本地存储选择——本地评级:二级(本地存储强,但流媒体支持有限)。** Eufy 的"本地"口碑主要来自存储:HomeBase 3(S380,约150美元)可将录像存储在最高16TB 可扩展的本地存储上,核心功能无需月费——已在 Eufy 自家产品页面和当前零售信息中得到确认。短板在流媒体:我们未找到针对 HomeBase 3 配置的官方、通用 RTSP 或 ONVIF 支持。能否使用 RTSP 似乎取决于摄像头型号和固件,因此不要指望像 Reolink 或 Amcrest 那样接入 Frigate。',
         items: [
           '本地存储:强——HomeBase 3(约150美元),最高可扩展至16TB,录像的本地录制和查看无需月费',
-          '开放流媒体:弱——没有官方 RTSP/ONVIF,因此第三方软件(Frigate、Blue Iris)无法直接访问该画面',
+          '开放流媒体:弱——RTSP 似乎仅见于部分型号和固件版本,计划使用 Frigate 或 Blue Iris 前请先确认你的具体配置',
           '存在可选的云端备份方案(约每月14美元)用于异地备份,但这确实是可选的——核心本地录像不依赖它也能运行',
           '最适合:希望开箱即用、简单实现本地功能,且不需要 Frigate/Home Assistant 摄像头集成的买家',
           '不建议:如果你的目标是搭建 Frigate 检测流程——请改选 Reolink 或 Amcrest',
@@ -2012,9 +2012,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '产品': 'Reolink 的 PoE 系列', '研究排名': '9.2/10(基于研究,非实验室测试)', '原因': '几乎所有型号均已确认支持 RTSP + ONVIF,本地录像无需订阅,用例和价格范围广泛' },
           { '产品': 'Amcrest 的 PoE 系列', '研究排名': '9.0/10(基于研究,非实验室测试)', '原因': '第三方 ONVIF/RTSP 支持最深入,对 Frigate 最友好,但单一应用体验不够精致' },
-          { '产品': 'UniFi Protect(UNVR)', '研究排名': '8.6/10(基于研究,非实验室测试)', '原因': '完全本地 NVR 和强大的生态系统,但专有协议限制了 Frigate/第三方的使用' },
+          { '产品': 'UniFi Protect(UNVR)', '研究排名': '8.6/10(基于研究,非实验室测试)', '原因': '完全本地 NVR 和强大的生态系统,但视频流需经 Protect 控制台,接入 Frigate 要多做设置' },
           { '产品': 'Aqara G5 Pro PoE', '研究排名': '8.2/10(基于研究,非实验室测试)', '原因': '本地存储能力和智能家居中枢功能强,但目前受限于 Home Assistant 有限的 Matter 摄像头支持' },
-          { '产品': 'Eufy HomeBase 3', '研究排名': '7.6/10(基于研究,非实验室测试)', '原因': '本地设置的简便性堪称一流,但缺乏开放的流媒体协议使其局限于封闭生态系统' },
+          { '产品': 'Eufy HomeBase 3', '研究排名': '7.6/10(基于研究,非实验室测试)', '原因': '本地设置的简便性堪称一流,但向第三方软件推流受限,且因型号而异' },
         ],
       },
       subscriptionCost: {
@@ -2074,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: '购买清单',
-        content: '购买前请针对具体型号逐项确认以下内容——依据的应是厂商当前的规格表或文档,而不是营销文案:',
+        content: '安装前请查阅当地隐私规定:拍摄邻居、公共区域或公共场所可能受到限制(本内容不构成法律建议)。购买前请针对具体型号逐项确认以下内容——依据的应是厂商当前的规格表或文档,而不是营销文案:',
         items: [
           '已确认具体型号支持 RTSP',
           '已确认支持 ONVIF(有帮助,非必需)',
@@ -2100,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '类别': '最佳高端系统', '选择': 'UniFi Protect(UNVR)', '原因': '完全本地 NVR,最佳的集中式多摄像头管理' },
           { '类别': '最佳开放式 IP 摄像头方案', '选择': 'Amcrest 的 PoE 系列', '原因': 'ONVIF/RTSP 支持最深入,对 Frigate 最友好' },
           { '类别': '最佳智能家居集成', '选择': 'Aqara Camera Hub G5 Pro(PoE)', '原因': '内置 Zigbee/Thread 中枢——现在就可通过 RTSP/Frigate 连接' },
-          { '类别': '最佳简易本地存储系统', '选择': 'Eufy HomeBase 3', '原因': '本地设置最简单,无需配置,但不是为 Frigate 而设计' },
+          { '类别': '最佳简易本地存储系统', '选择': 'Eufy HomeBase 3', '原因': '本地设置最简单,无需配置,但接入 Frigate 不够可靠' },
         ],
       },
       faqSection: {
@@ -2109,12 +2109,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '哪款摄像头无需订阅即可使用?', a: 'Reolink、Amcrest、UniFi Protect、Eufy 以及 Aqara Camera Hub G5 Pro 都支持基础使用无需强制订阅即可本地录像——购买前请核实具体型号的最新条款。[查看 Reolink 当前价格](https://reolink.com/product/rlc-810a/)。' },
           { q: '哪款摄像头最适合 Frigate?', a: 'Amcrest 和 Reolink 的 PoE 系列在 RTSP + ONVIF 支持方面最为一致和可靠,是本页中对 Frigate 最友好的摄像头。[查看 Amcrest 当前的 PoE 产品线](https://amcrest.com/ip-cameras/poe-cameras.html)。' },
-          { q: '哪些摄像头支持 RTSP?', a: 'Reolink(所有现行 PoE/Wi-Fi 型号)、Amcrest(整条 PoE 系列)和 Aqara Camera Hub G5 Pro(已确认)均支持 RTSP。UniFi 和 Eufy 均未暴露开放的 RTSP 流。' },
-          { q: '哪些摄像头支持 ONVIF?', a: 'Amcrest(Profile S/T,部分型号支持 G/M)和 Reolink(Profile S)已确认支持 ONVIF。UniFi 使用自有的专有协议;Eufy 没有官方 ONVIF;Aqara G5 Pro 不支持 ONVIF(仅支持 RTSP)。' },
+          { q: '哪些摄像头支持 RTSP?', a: 'Reolink(所有现行 PoE/Wi-Fi 型号)、Amcrest(整条 PoE 系列)和 Aqara Camera Hub G5 Pro(已确认)均支持 RTSP。UniFi Protect 通过其控制台提供 RTSPS 流。Eufy 的 RTSP 支持取决于摄像头型号和固件。' },
+          { q: '哪些摄像头支持 ONVIF?', a: 'Amcrest(Profile S/T,部分型号支持 G/M)和 Reolink(Profile S)已确认支持 ONVIF。UniFi 摄像头通过 Protect 控制台提供 RTSPS,而不是 ONVIF 输出;我们未找到 Eufy 的官方 ONVIF 支持;Aqara G5 Pro 不支持 ONVIF(仅支持 RTSP)。' },
           { q: 'Reolink 能与 Home Assistant 配合使用吗?', a: '可以——通过其 RTSP 流(经由 Frigate 或通用摄像头集成)或部分型号提供的 Reolink 自家 Home Assistant 集成;购买前请核实具体型号当前的兼容性。' },
           { q: 'Reolink 能与 Frigate 配合使用吗?', a: '可以——现行所有 PoE/Wi-Fi Reolink 型号均已确认支持 RTSP,这正是 Frigate 的核心要求。' },
-          { q: 'UniFi Protect 是完全本地的吗?', a: '录像与核心查看功能是完全本地的——每台摄像头都录制到本地 NVR 且无持续付费——但摄像头协议本身是专有的,而非开放的 RTSP/ONVIF,部分设置/应用功能仍与云端关联。[查看 UNVR 当前价格](https://store.ui.com/us/en/products/unvr)。' },
-          { q: 'Eufy 真的是本地方案吗?', a: '存储确实是本地的(HomeBase 最高支持16TB,无月费),但没有官方开放的流媒体协议——这里的"本地"指的是本地存储,而不是像 Frigate 这样的第三方软件所需的本地流访问。' },
+          { q: 'UniFi Protect 是完全本地的吗?', a: '录像与核心查看功能是完全本地的——每台摄像头都录制到本地 NVR 且无持续付费——控制台还为 Frigate、Home Assistant 等工具提供 RTSPS 流。部分设置/应用功能仍与云端关联。[查看 UNVR 当前价格](https://store.ui.com/us/en/products/unvr)。' },
+          { q: 'Eufy 真的是本地方案吗?', a: '存储确实是本地的(HomeBase 最高支持16TB,无月费),但流媒体支持有限:RTSP 取决于摄像头型号和固件。这里的"本地"主要指本地存储。' },
           { q: '这些摄像头可以在没有互联网的情况下工作吗?', a: '可以,只要完成配置——本地存储和基于 RTSP 的 Frigate 检测完全在本地网络内运行。大多数品牌的初始设置和固件更新仍至少需要一次互联网连接。' },
           { q: '本地 NVR 方案最适合哪款 PoE 摄像头?', a: 'Amcrest 的 PoE 系列,因为它对第三方 NVR 软件(Blue Iris、Synology Surveillance Station)提供广泛的 ONVIF Profile S/T 支持;如果你偏好更简单的开箱即用 NVR 搭配,则可选择 Reolink。' },
           { q: '四台4K摄像头需要多大的存储空间?', a: '在4K下持续录像一到两周,大约需要1–4TB,具体取决于编解码器(H.265 明显比 H.264 占用更少)、帧率,以及你配置了多少仅动态录像与持续录像的比例——请在测试实际设置后再确定存储容量,而不是套用一个通用数字。' },
@@ -2163,7 +2163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: '本地安防摄像头' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2175,8 +2175,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: '哪款摄像头无需订阅即可使用?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink、Amcrest、UniFi Protect、Eufy 以及 Aqara Camera Hub G5 Pro 都支持基础使用无需强制订阅即可本地录像。' } },
         { '@type': 'Question', name: '哪款摄像头最适合 Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Amcrest 和 Reolink 的 PoE 系列在 RTSP + ONVIF 支持方面最为一致和可靠。' } },
-        { '@type': 'Question', name: 'UniFi Protect 是完全本地的吗?', acceptedAnswer: { '@type': 'Answer', text: '录像与核心查看功能是完全本地的,但摄像头协议本身是专有的,而非开放的 RTSP/ONVIF。' } },
-        { '@type': 'Question', name: 'Eufy 真的是本地方案吗?', acceptedAnswer: { '@type': 'Answer', text: '存储确实是本地的且无月费,但没有像 Frigate 这样的第三方软件所需的开放流媒体协议。' } },
+        { '@type': 'Question', name: 'UniFi Protect 是完全本地的吗?', acceptedAnswer: { '@type': 'Answer', text: '录像与核心查看功能是完全本地的,Protect 控制台还为 Frigate、Home Assistant 等工具提供 RTSPS 流。' } },
+        { '@type': 'Question', name: 'Eufy 真的是本地方案吗?', acceptedAnswer: { '@type': 'Answer', text: '存储确实是本地的且无月费,但 Frigate 等软件能否通过 RTSP 访问,取决于摄像头型号和固件。' } },
         { '@type': 'Question', name: '2026年 Frigate 还需要 Coral TPU 吗?', acceptedAnswer: { '@type': 'Answer', text: '不需要——Frigate 现在会引导新用户使用 Hailo 加速器或主机内置的 Intel iGPU,而不是 Google Coral。' } },
       ],
     },
@@ -2206,20 +2206,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'cámara de seguridad sin suscripción 2027',
     ],
     leadAnswerBlock:
-      "**La línea PoE actual de Reolink es la mejor cámara de seguridad local en general para 2026 — RTSP y ONVIF Profile S confirmados en todos los modelos PoE y Wi-Fi actuales, grabación local en SD/NVR sin suscripción, precios desde ~80 $ (RLC-810A) hasta 299,99 $ (triple lente OMVI 3i PoE).** La línea PoE de Amcrest (~100–200 $) tiene el soporte ONVIF Profile S/T/G/M de terceros más completo para un montaje DIY de Frigate/NVR. UniFi Protect + UNVR de Ubiquiti (199–499 $) es el mejor ecosistema premium con grabación totalmente local, pero usa un protocolo propietario, no RTSP abierto. El HomeBase 3 de Eufy (~150 $) es la configuración de almacenamiento local más sencilla, pero sin protocolo de streaming abierto. El Camera Hub G5 Pro PoE de Aqara (~200 $) añade un hub Zigbee/Thread integrado, pero la integración Matter nativa de Home Assistant es actualmente limitada — conéctelo mediante RTSP/Frigate en su lugar.",
+      "**La línea PoE actual de Reolink es la mejor cámara de seguridad local en general para 2026 — RTSP y ONVIF Profile S confirmados en todos los modelos PoE y Wi-Fi actuales, grabación local en SD/NVR sin suscripción, precios desde ~80 $ (RLC-810A) hasta 299,99 $ (triple lente OMVI 3i PoE).** La línea PoE de Amcrest (~100–200 $) tiene el soporte ONVIF Profile S/T/G/M de terceros más completo para un montaje DIY de Frigate/NVR. UniFi Protect + UNVR de Ubiquiti (199–499 $) es el mejor ecosistema premium con grabación totalmente local, pero Frigate solo puede usar sus cámaras a través de los flujos RTSPS de la consola Protect. El HomeBase 3 de Eufy (~150 $) es la configuración de almacenamiento local más sencilla, pero no hemos encontrado compatibilidad RTSP/ONVIF oficial y general. El Camera Hub G5 Pro PoE de Aqara (~200 $) añade un hub Zigbee/Thread integrado, pero la integración Matter nativa de Home Assistant es actualmente limitada — conéctelo mediante RTSP/Frigate en su lugar.",
     quickAnswerTop: {
       es: {
         question: '¿Qué cámaras de seguridad funcionan localmente con Home Assistant y Frigate sin suscripción?',
         answer:
-          "La línea PoE de Reolink (RLC-810A/RLC-820A, ~80–90 $, y la más reciente triple lente OMVI 3i PoE, 299,99 $) y la línea PoE de Amcrest (~100–200 $) confirman soporte RTSP y ONVIF en sus modelos actuales, lo que permite a Frigate obtener directamente la señal de la cámara para detección de IA local sin suscripción. UniFi Protect de Ubiquiti graba cada cámara en un NVR local (UNVR Instant 199 $, UNVR 299 $, UNVR Pro 499 $) sin cuota recurrente, pero usa su propio protocolo en lugar de RTSP abierto — no está diseñado para Frigate. El HomeBase 3 de Eufy (~150 $) almacena las grabaciones localmente sin cuota mensual, pero no tiene exportación RTSP/ONVIF oficial. El Camera Hub G5 Pro PoE de Aqara (~200 $) admite RTSP y almacenamiento local eMMC/NAS, pero su integración Matter en Home Assistant ofrece actualmente una funcionalidad muy limitada — confirmado por informes de la comunidad de Home Assistant a la fecha de investigación de esta guía. Para un montaje real de Frigate, Reolink o Amcrest son las opciones confirmadas; verifique las notas de firmware actuales del modelo exacto antes de comprar, ya que el soporte RTSP/ONVIF puede cambiar tras el lanzamiento.",
+          "La línea PoE de Reolink (RLC-810A/RLC-820A, ~80–90 $, y la más reciente triple lente OMVI 3i PoE, 299,99 $) y la línea PoE de Amcrest (~100–200 $) confirman soporte RTSP y ONVIF en sus modelos actuales, lo que permite a Frigate obtener directamente la señal de la cámara para detección de IA local sin suscripción. UniFi Protect de Ubiquiti graba cada cámara en un NVR local (UNVR Instant 199 $, UNVR 299 $, UNVR Pro 499 $) sin cuota recurrente, y la consola Protect ofrece flujos RTSPS que Frigate puede leer mediante go2rtc — es viable, pero requiere más configuración que una cámara RTSP independiente. El HomeBase 3 de Eufy (~150 $) almacena las grabaciones localmente sin cuota mensual, pero no hemos encontrado compatibilidad RTSP/ONVIF oficial y general. El Camera Hub G5 Pro PoE de Aqara (~200 $) admite RTSP y almacenamiento local eMMC/NAS, pero su integración Matter en Home Assistant ofrece actualmente una funcionalidad muy limitada — confirmado por informes de la comunidad de Home Assistant a la fecha de investigación de esta guía. Para un montaje real de Frigate, Reolink o Amcrest son las opciones confirmadas; verifique las notas de firmware actuales del modelo exacto antes de comprar, ya que el soporte RTSP/ONVIF puede cambiar tras el lanzamiento.",
         bullets: [
           'Listas para Frigate hoy: línea PoE de Reolink y línea PoE de Amcrest — ambas confirman RTSP + ONVIF en modelos actuales',
-          'Grabación totalmente local, protocolo propietario: UniFi Protect (NVR local, sin cuota recurrente, pero sin RTSP abierto)',
-          'Almacenamiento local, streaming cerrado: Eufy HomeBase 3 (~150 $, sin cuota mensual, sin RTSP/ONVIF oficial)',
+          'Grabación totalmente local, flujos a través de la consola: UniFi Protect (NVR local, sin cuota recurrente, RTSPS mediante la consola Protect)',
+          'Almacenamiento local, streaming limitado: Eufy HomeBase 3 (~150 $, sin cuota mensual, RTSP según el modelo de cámara y el firmware)',
           'Hub de hogar inteligente en un solo dispositivo: Aqara Camera Hub G5 Pro PoE (~200 $) — use RTSP/Frigate en lugar de Matter por ahora',
           'Verifique siempre el soporte RTSP/ONVIF del modelo/firmware exacto antes de comprar — los fabricantes pueden cambiarlo tras el lanzamiento',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Las mejores cámaras de seguridad locales para Home Assistant y Frigate en 2026 son las líneas PoE de Reolink y Amcrest — ambas confirman soporte RTSP/ONVIF con grabación local sin suscripción obligatoria, a diferencia de UniFi Protect (protocolo propietario), Eufy (streaming cerrado) o el G5 Pro de Aqara (soporte Matter actualmente limitado en Home Assistant).' },
+      { type: 'one-sentence', content: 'Las mejores cámaras de seguridad locales para Home Assistant y Frigate en 2026 son las líneas PoE de Reolink y Amcrest — ambas confirman soporte RTSP/ONVIF con grabación local sin suscripción obligatoria, a diferencia de UniFi Protect (flujos solo a través de su propia consola), Eufy (RTSP solo en algunas configuraciones) o el G5 Pro de Aqara (soporte Matter actualmente limitado en Home Assistant).' },
       { type: 'plain-terms', content: '"Local" puede significar cuatro cosas distintas: grabaciones guardadas localmente, una transmisión en vivo que se puede obtener directamente sin la nube, detección por IA que se ejecuta en su propio hardware, o control cotidiano sin una cuenta del fabricante. Una cámara puede tener algunas de estas características sin las otras — esta guía califica cada marca por separado en las cuatro, en lugar de usar una etiqueta vaga de "local".' },
     ],
     sections: {
@@ -2256,9 +2256,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Mejor en general: línea PoE Reolink (RLC-810A/RLC-820A, ~80–90 $) — RTSP + ONVIF confirmados, sin suscripción, ~300 $ para la triple lente OMVI 3i PoE',
-          'Mejor ecosistema premium: UniFi Protect + UNVR (199–499 $) — NVR totalmente local, pero un protocolo propietario, no RTSP abierto',
+          'Mejor ecosistema premium: UniFi Protect + UNVR (199–499 $) — NVR totalmente local, con flujos RTSPS solo a través de su propia consola',
           'Mejor cámara IP abierta / montaje DIY: línea PoE Amcrest (~100–200 $) — soporte ONVIF Profile S/T/G/M más amplio, la más compatible con Frigate',
-          'Mejor configuración de almacenamiento local sencilla: Eufy HomeBase 3 (~150 $) — configuración más simple, sin RTSP/ONVIF abierto, no diseñada para Frigate',
+          'Mejor configuración de almacenamiento local sencilla: Eufy HomeBase 3 (~150 $) — configuración más simple, sin RTSP/ONVIF fiable para Frigate',
           "Mejor integración de hogar inteligente: Aqara Camera Hub G5 Pro PoE (~200 $) — hub Zigbee/Thread integrado, pero conéctela mediante RTSP/Frigate — el soporte nativo de Matter en Home Assistant es actualmente limitado",
           'Esta es una decisión de sistema, no una compra aislada — cámaras más un switch PoE, almacenamiento y un equipo compatible con Frigate; vea el paquete multicámara y la guía de hardware más abajo',
         ],
@@ -2266,15 +2266,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'Selección rápida',
-        content: '**"Almacenamiento local" y "streaming local" no son lo mismo — una cámara puede grabar localmente y aun así requerir la app del fabricante para cada visualización en vivo.** Cada afirmación de abajo se verificó contra la documentación actual del fabricante para esta actualización; verifique el modelo/firmware exacto antes de comprar, ya que el soporte puede cambiar tras el lanzamiento.',
+        content: '**"Almacenamiento local" y "streaming local" no son lo mismo — una cámara puede grabar localmente y aun así requerir la app del fabricante para cada visualización en vivo.** La comparación siguiente se basa en documentación de fabricantes y proyectos; verifique el modelo/firmware exacto antes de comprar, ya que el soporte puede cambiar tras el lanzamiento.',
         itemHeadings: true,
         columns: ['Cámara / Sistema', 'Mejor para', 'Grabación local', 'RTSP / ONVIF', 'Compatibilidad con Frigate', 'Suscripción'],
         rows: [
           { 'Cámara / Sistema': 'Reolink RLC-810A / RLC-820A (PoE)', 'Mejor para': 'Mejor en general, PoE económica', 'Grabación local': 'Tarjeta SD + NVR local opcional — sin suscripción requerida', 'RTSP / ONVIF': 'RTSP confirmado en todos los modelos PoE/Wi-Fi actuales; ONVIF Profile S confirmado', 'Compatibilidad con Frigate': 'Fuerte — señal PoE estable, RTSP confirmado', 'Suscripción': 'No requerida; existe complemento opcional en la nube' },
           { 'Cámara / Sistema': 'Reolink OMVI 3i PoE (triple lente)', 'Mejor para': 'Cobertura amplia multiángulo, IA en el dispositivo', 'Grabación local': 'Grabación local en SD, IA en el dispositivo (ReoNeura)', 'RTSP / ONVIF': 'RTSP confirmado; verifique ONVIF por lente/firmware antes de comprar — modelo más reciente', 'Compatibilidad con Frigate': 'Viable, pero revise antes las notas de firmware actuales', 'Suscripción': 'No requerida para grabación local' },
-          { 'Cámara / Sistema': 'UniFi Protect (UNVR / UNVR Pro)', 'Mejor para': 'Ecosistema premium de gestión centralizada', 'Grabación local': 'Cada cámara graba por defecto en un NVR local', 'RTSP / ONVIF': 'Protocolo propietario de UniFi — no es ONVIF, sin exportación RTSP nativa', 'Compatibilidad con Frigate': 'Débil — no diseñado para acceso de terceros a la señal', 'Suscripción': 'No requerida para las funciones esenciales de Protect' },
+          { 'Cámara / Sistema': 'UniFi Protect (UNVR / UNVR Pro)', 'Mejor para': 'Ecosistema premium de gestión centralizada', 'Grabación local': 'Cada cámara graba por defecto en un NVR local', 'RTSP / ONVIF': 'RTSPS vía consola Protect; sin salida ONVIF', 'Compatibilidad con Frigate': 'Viable con go2rtc, más configuración', 'Suscripción': 'No requerida para las funciones esenciales de Protect' },
           { 'Cámara / Sistema': 'Línea PoE de Amcrest (serie IP8M)', 'Mejor para': 'Cámara IP abierta / montaje NVR DIY', 'Grabación local': 'SD + NVR de terceros (Blue Iris, Synology, Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T (G/M en algunos modelos); RTSP abierto', 'Compatibilidad con Frigate': 'Fuerte — el soporte de terceros más amplio de esta lista', 'Suscripción': 'No requerida' },
-          { 'Cámara / Sistema': 'Eufy HomeBase 3 (S380) + cámaras', 'Mejor para': 'Configuración de almacenamiento local más sencilla, compradores no técnicos', 'Grabación local': 'Almacenamiento local en el HomeBase, hasta 16 TB ampliables', 'RTSP / ONVIF': 'Sin RTSP/ONVIF abierto oficial — ecosistema de app cerrado', 'Compatibilidad con Frigate': 'No diseñado para integración con Frigate', 'Suscripción': 'Solo copia de seguridad en la nube opcional; almacenamiento local básico gratuito' },
+          { 'Cámara / Sistema': 'Eufy HomeBase 3 (S380) + cámaras', 'Mejor para': 'Configuración de almacenamiento local más sencilla, compradores no técnicos', 'Grabación local': 'Almacenamiento local en el HomeBase, hasta 16 TB ampliables', 'RTSP / ONVIF': 'Sin ONVIF oficial hallado; RTSP en algunos modelos', 'Compatibilidad con Frigate': 'Poco fiable; revise su modelo', 'Suscripción': 'Solo copia de seguridad en la nube opcional; almacenamiento local básico gratuito' },
           { 'Cámara / Sistema': 'Aqara Camera Hub G5 Pro (PoE)', 'Mejor para': 'Integración profunda de hogar inteligente Zigbee/Thread', 'Grabación local': '32 GB de eMMC integrado + soporte NAS SMB', 'RTSP / ONVIF': 'RTSP compatible; sin ONVIF; soporte de cámara Matter en Home Assistant actualmente limitado', 'Compatibilidad con Frigate': 'Viable hoy vía RTSP + Frigate, todavía no vía Matter', 'Suscripción': 'No requerida para el almacenamiento local' },
         ],
       },
@@ -2305,7 +2305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Control local: la cámara puede visualizarse, configurarse y gestionarse totalmente en la red local, sin una cuenta obligatoria del fabricante.',
           'Nivel 4 — Verdaderamente local: almacenamiento local Y streaming local (RTSP/ONVIF) Y funciona sin cuenta en la nube obligatoria. Ejemplo: línea PoE de Reolink, línea PoE de Amcrest.',
           'Nivel 3 — Mayormente local: almacenamiento local y grabación local fiable, pero la consola/app aún tiene elementos de cuenta vinculados a la nube. Ejemplo: UniFi Protect.',
-          'Nivel 2 — Híbrido: el almacenamiento local funciona bien, pero el protocolo de streaming abierto falta o está actualmente limitado para acceso de terceros. Ejemplo: Aqara G5 Pro (RTSP funciona, soporte de cámara Matter limitado en Home Assistant), Eufy (almacenamiento local sólido, sin RTSP abierto).',
+          'Nivel 2 — Híbrido: el almacenamiento local funciona bien, pero el protocolo de streaming abierto falta o está actualmente limitado para acceso de terceros. Ejemplo: Aqara G5 Pro (RTSP funciona, soporte de cámara Matter limitado en Home Assistant), Eufy (almacenamiento local sólido, RTSP solo en algunas configuraciones).',
           'Nivel 1 — Nube primero: el almacenamiento local es como mucho una función de respaldo; la vía de acceso principal es la app/nube del fabricante. No se cubre como opción principal en esta página.',
         ],
       },
@@ -2383,9 +2383,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Precios (agosto 2026): UNVR Instant 199 $ (PoE, almacenamiento local, NVR de entrada); UNVR 299 $ (4 bahías de disco, hasta 18 cámaras 4K); UNVR Pro 499 $ (7 bahías, hasta 24 cámaras 4K)',
           'Grabación local confirmada — sin suscripción obligatoria en la nube para las funciones esenciales de Protect',
-          'Compensación: las cámaras UniFi usan el propio protocolo de Ubiquiti, no RTSP/ONVIF abierto — software de terceros como Frigate no puede obtener la señal directamente como con Reolink o Amcrest',
-          'Mejor para: compradores que quieren una sola consola gestionando muchas cámaras y ya han invertido en redes UniFi — no es la opción si su objetivo principal es un montaje DIY de Frigate',
-          'Evite si: quiere específicamente RTSP/ONVIF para Frigate — elija Reolink o Amcrest en su lugar',
+          'Compensación: los flujos salen de la consola Protect, no de una cámara independiente. Frigate los lee como RTSPS mediante go2rtc ([documentación de cámaras de Frigate](https://docs.frigate.video/configuration/camera_specific)), y la [integración UniFi Protect de Home Assistant](https://www.home-assistant.io/integrations/unifiprotect/) usa los mismos flujos',
+          'Mejor para: compradores que quieren una sola consola gestionando muchas cámaras y ya han invertido en redes UniFi — no es la opción más sencilla si su objetivo principal es un montaje DIY de Frigate',
+          'Evite si: quiere cámaras que envíen RTSP/ONVIF a Frigate sin una consola Protect — elija Reolink o Amcrest en su lugar',
         ],
         affiliateLinks: [
           { label: 'Ver precio actual del UNVR', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'Grabador de video en red', priceRange: '199–499 $' },
@@ -2409,10 +2409,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — Mejor configuración de almacenamiento local sencilla',
-        content: "**Eufy es la mejor opción de almacenamiento local sencilla para compradores que quieren grabación local sin configurar nada más — Calificación local: Nivel 2 (almacenamiento local sólido, sin streaming abierto).** La reputación \"local\" de Eufy se basa en el almacenamiento: el HomeBase 3 (S380, ~150 $) guarda grabaciones en hasta 16 TB de almacenamiento local ampliable sin cuota mensual requerida para la función esencial, confirmado en la propia página de producto de Eufy y en listados de venta actuales. Lo que Eufy no ofrece es un protocolo de streaming abierto — no hay exportación RTSP u ONVIF oficial, por lo que Frigate y Home Assistant no pueden obtener la señal directamente como con Reolink o Amcrest.",
+        content: "**Eufy es la mejor opción de almacenamiento local sencilla para compradores que quieren grabación local sin configurar nada más — Calificación local: Nivel 2 (almacenamiento local sólido, streaming limitado).** La reputación \"local\" de Eufy se basa en el almacenamiento: el HomeBase 3 (S380, ~150 $) guarda grabaciones en hasta 16 TB de almacenamiento local ampliable sin cuota mensual requerida para la función esencial, confirmado en la propia página de producto de Eufy y en listados de venta actuales. El punto débil es el streaming: no hemos encontrado compatibilidad RTSP u ONVIF oficial y general para instalaciones con HomeBase 3. La disponibilidad de RTSP parece depender del modelo de cámara y del firmware, así que no cuente con acceso desde Frigate como con Reolink o Amcrest.",
         items: [
           'Almacenamiento local: sólido — HomeBase 3 (~150 $), hasta 16 TB ampliables, sin cuota mensual requerida para que las grabaciones se registren y revisen localmente',
-          'Streaming abierto: débil — sin RTSP/ONVIF oficial, por lo que el software de terceros (Frigate, Blue Iris) no puede acceder directamente a la señal',
+          'Streaming abierto: débil — RTSP parece estar solo en algunos modelos y versiones de firmware; confírmelo en su configuración exacta antes de contar con Frigate o Blue Iris',
           'Existe un plan opcional de copia de seguridad en la nube (~14 $/mes) para copias fuera del sitio, pero es genuinamente opcional — la grabación local esencial funciona sin él',
           'Mejor para: compradores que quieren que simplemente funcione localmente desde el primer momento y no necesitan integración de cámara con Frigate/Home Assistant',
           'Evite si: su objetivo es un flujo de detección con Frigate — elija Reolink o Amcrest en su lugar',
@@ -2445,9 +2445,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Producto': 'Línea PoE de Reolink', 'Puntuación de investigación': '9,2/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'RTSP + ONVIF confirmados en prácticamente todos los modelos, sin suscripción para grabación local, amplia gama de usos y precios' },
           { 'Producto': 'Línea PoE de Amcrest', 'Puntuación de investigación': '9,0/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'Soporte ONVIF/RTSP de terceros más profundo, la más compatible con Frigate, experiencia de una sola app menos pulida' },
-          { 'Producto': 'UniFi Protect (UNVR)', 'Puntuación de investigación': '8,6/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'NVR totalmente local y ecosistema sólido, pero un protocolo propietario limita el uso con Frigate/terceros' },
+          { 'Producto': 'UniFi Protect (UNVR)', 'Puntuación de investigación': '8,6/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'NVR totalmente local y ecosistema sólido, pero los flujos pasan por la consola Protect, lo que añade configuración en Frigate' },
           { 'Producto': 'Aqara G5 Pro PoE', 'Puntuación de investigación': '8,2/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'Almacenamiento local sólido y funciones de hub de hogar inteligente, frenado por el soporte de cámara Matter actualmente limitado de Home Assistant' },
-          { 'Producto': 'Eufy HomeBase 3', 'Puntuación de investigación': '7,6/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'Facilidad de configuración local de primera clase, pero la falta de un protocolo de streaming abierto la limita a un ecosistema cerrado' },
+          { 'Producto': 'Eufy HomeBase 3', 'Puntuación de investigación': '7,6/10 (basada en investigación, no probada en laboratorio)', 'Por qué': 'Facilidad de configuración local de primera clase, pero el streaming hacia software de terceros es limitado y depende del modelo' },
         ],
       },
       subscriptionCost: {
@@ -2507,7 +2507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: 'Lista de verificación de compra',
-        content: 'Confirme cada uno de estos puntos para el modelo exacto antes de comprar — no a partir de textos de marketing, sino de la ficha técnica o documentación actual del fabricante:',
+        content: 'Antes de instalar, revise las normas de privacidad locales: grabar a vecinos, zonas comunes o la vía pública puede estar restringido (esto no es asesoramiento legal). Confirme cada uno de estos puntos para el modelo exacto antes de comprar — no a partir de textos de marketing, sino de la ficha técnica o documentación actual del fabricante:',
         items: [
           'Soporte RTSP confirmado para el modelo exacto',
           'Soporte ONVIF confirmado (útil, no obligatorio)',
@@ -2533,7 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Categoría': 'Mejor sistema premium', 'Elección': 'UniFi Protect (UNVR)', 'Por qué': 'NVR totalmente local, mejor gestión centralizada multicámara' },
           { 'Categoría': 'Mejor enfoque de cámara IP abierta', 'Elección': 'Línea PoE de Amcrest', 'Por qué': 'Soporte ONVIF/RTSP más profundo, la más compatible con Frigate' },
           { 'Categoría': 'Mejor integración de hogar inteligente', 'Elección': 'Aqara Camera Hub G5 Pro (PoE)', 'Por qué': 'Hub Zigbee/Thread integrado — conéctela mediante RTSP/Frigate hoy mismo' },
-          { 'Categoría': 'Mejor sistema de almacenamiento local sencillo', 'Elección': 'Eufy HomeBase 3', 'Por qué': 'Configuración local más sencilla, sin configuración requerida, no diseñado para Frigate' },
+          { 'Categoría': 'Mejor sistema de almacenamiento local sencillo', 'Elección': 'Eufy HomeBase 3', 'Por qué': 'Configuración local más sencilla, sin configuración requerida, acceso desde Frigate poco fiable' },
         ],
       },
       faqSection: {
@@ -2542,12 +2542,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Qué cámara funciona sin suscripción?', a: 'Reolink, Amcrest, UniFi Protect, Eufy y el Camera Hub G5 Pro de Aqara admiten grabación local sin suscripción obligatoria para uso básico — verifique las condiciones actuales del modelo exacto antes de comprar. [Ver el precio actual de Reolink](https://reolink.com/product/rlc-810a/).' },
           { q: '¿Qué cámara es mejor para Frigate?', a: 'Las líneas PoE de Amcrest y Reolink tienen el soporte RTSP + ONVIF confirmado más consistente, lo que las hace las cámaras más compatibles con Frigate de esta página. [Ver la línea PoE actual de Amcrest](https://amcrest.com/ip-cameras/poe-cameras.html).' },
-          { q: '¿Qué cámaras admiten RTSP?', a: 'Reolink (todos los modelos PoE/Wi-Fi actuales), Amcrest (toda la línea PoE) y el Camera Hub G5 Pro de Aqara (confirmado) admiten RTSP. UniFi y Eufy no exponen una señal RTSP abierta.' },
-          { q: '¿Qué cámaras admiten ONVIF?', a: 'Amcrest (Profile S/T, y G/M en algunos modelos) y Reolink (Profile S) confirman soporte ONVIF. UniFi usa su propio protocolo propietario; Eufy no tiene ONVIF oficial; el G5 Pro de Aqara no admite ONVIF (solo RTSP).' },
+          { q: '¿Qué cámaras admiten RTSP?', a: 'Reolink (todos los modelos PoE/Wi-Fi actuales), Amcrest (toda la línea PoE) y el Camera Hub G5 Pro de Aqara (confirmado) admiten RTSP. UniFi Protect ofrece flujos RTSPS a través de su consola. En Eufy, RTSP depende del modelo de cámara y del firmware.' },
+          { q: '¿Qué cámaras admiten ONVIF?', a: 'Amcrest (Profile S/T, y G/M en algunos modelos) y Reolink (Profile S) confirman soporte ONVIF. Las cámaras UniFi ofrecen RTSPS a través de la consola Protect en lugar de salida ONVIF; no hemos encontrado compatibilidad ONVIF oficial en Eufy; el G5 Pro de Aqara no admite ONVIF (solo RTSP).' },
           { q: '¿Funciona Reolink con Home Assistant?', a: 'Sí — mediante su señal RTSP (a través de Frigate o una integración genérica de cámara) o la integración propia de Reolink con Home Assistant para modelos seleccionados; verifique la compatibilidad actual de su modelo específico antes de comprar.' },
           { q: '¿Funciona Reolink con Frigate?', a: 'Sí — RTSP está confirmado en todos los modelos Reolink PoE/Wi-Fi actuales, que es el requisito principal de Frigate.' },
-          { q: '¿Es UniFi Protect completamente local?', a: 'La grabación y la visualización esencial son completamente locales — cada cámara graba en un NVR local sin cuota recurrente —, pero el protocolo de la cámara en sí es propietario, no RTSP/ONVIF abierto, y algunas funciones de configuración/app están vinculadas a la nube. [Ver el precio actual del UNVR](https://store.ui.com/us/en/products/unvr).' },
-          { q: '¿Es Eufy realmente local?', a: 'El almacenamiento es genuinamente local (hasta 16 TB en el HomeBase, sin cuota mensual), pero no hay un protocolo de streaming abierto oficial — "local" aquí significa almacenamiento local, no acceso de streaming local para software de terceros como Frigate.' },
+          { q: '¿Es UniFi Protect completamente local?', a: 'La grabación y la visualización esencial son completamente locales — cada cámara graba en un NVR local sin cuota recurrente —, y la consola ofrece flujos RTSPS para herramientas como Frigate y Home Assistant. Algunas funciones de configuración/app están vinculadas a la nube. [Ver el precio actual del UNVR](https://store.ui.com/us/en/products/unvr).' },
+          { q: '¿Es Eufy realmente local?', a: 'El almacenamiento es genuinamente local (hasta 16 TB en el HomeBase, sin cuota mensual), pero el streaming es limitado: RTSP depende del modelo de cámara y del firmware. "Local" aquí significa sobre todo almacenamiento local.' },
           { q: '¿Pueden estas cámaras funcionar sin acceso a internet?', a: 'Sí, una vez configuradas — el almacenamiento local y la detección de Frigate basada en RTSP funcionan totalmente en la red local. La configuración inicial y las actualizaciones de firmware de la mayoría de las marcas aún requieren conexión a internet al menos una vez.' },
           { q: '¿Cuál es la mejor cámara PoE para una configuración de NVR local?', a: 'La línea PoE de Amcrest, dado su amplio soporte ONVIF Profile S/T para software NVR de terceros (Blue Iris, Synology Surveillance Station), o Reolink si prefiere un emparejamiento con NVR listo para usar más sencillo.' },
           { q: '¿Cuánto almacenamiento necesito para cuatro cámaras 4K?', a: 'Aproximadamente 1–4 TB para una a dos semanas de grabación continua en 4K, dependiendo del códec (H.265 usa notablemente menos que H.264), la tasa de fotogramas y cuánta grabación solo por movimiento frente a continua configure — dimensione el almacenamiento después de probar sus ajustes reales, no a partir de una cifra genérica.' },
@@ -2596,7 +2596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'Cámara de seguridad local' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2608,8 +2608,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: '¿Qué cámara funciona sin suscripción?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink, Amcrest, UniFi Protect, Eufy y el Camera Hub G5 Pro de Aqara admiten grabación local sin suscripción obligatoria.' } },
         { '@type': 'Question', name: '¿Qué cámara es mejor para Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Las líneas PoE de Amcrest y Reolink tienen el soporte RTSP + ONVIF confirmado más consistente.' } },
-        { '@type': 'Question', name: '¿Es UniFi Protect completamente local?', acceptedAnswer: { '@type': 'Answer', text: 'La grabación y la visualización esencial son completamente locales, pero el protocolo de la cámara es propietario, no RTSP/ONVIF abierto.' } },
-        { '@type': 'Question', name: '¿Es Eufy realmente local?', acceptedAnswer: { '@type': 'Answer', text: 'El almacenamiento es genuinamente local sin cuota mensual, pero no hay un protocolo de streaming abierto para software de terceros como Frigate.' } },
+        { '@type': 'Question', name: '¿Es UniFi Protect completamente local?', acceptedAnswer: { '@type': 'Answer', text: 'La grabación y la visualización esencial son completamente locales, y la consola Protect ofrece flujos RTSPS para herramientas como Frigate y Home Assistant.' } },
+        { '@type': 'Question', name: '¿Es Eufy realmente local?', acceptedAnswer: { '@type': 'Answer', text: 'El almacenamiento es genuinamente local sin cuota mensual, pero el acceso RTSP para software como Frigate depende del modelo de cámara y del firmware.' } },
         { '@type': 'Question', name: '¿Necesito un Coral TPU para Frigate en 2026?', acceptedAnswer: { '@type': 'Answer', text: 'No — Frigate ahora dirige a los nuevos usuarios hacia aceleradores Hailo o la iGPU Intel integrada de un equipo anfitrión en lugar del Google Coral.' } },
       ],
     },
@@ -2639,20 +2639,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'câmera de segurança sem assinatura 2027',
     ],
     leadAnswerBlock:
-      "**A linha PoE atual da Reolink é a melhor câmera de segurança local em geral para 2026 — RTSP e ONVIF Profile S confirmados em todos os modelos PoE e Wi-Fi atuais, gravação local em SD/NVR sem assinatura, preços de ~US$ 80 (RLC-810A) a US$ 299,99 (tripla lente OMVI 3i PoE).** A linha PoE da Amcrest (~US$ 100–200) tem o suporte ONVIF Profile S/T/G/M de terceiros mais completo para uma montagem DIY de Frigate/NVR. O UniFi Protect + UNVR da Ubiquiti (US$ 199–499) é o melhor ecossistema premium com gravação totalmente local, mas usa um protocolo proprietário, não RTSP aberto. O HomeBase 3 da Eufy (~US$ 150) é a configuração de armazenamento local mais simples, mas sem protocolo de streaming aberto. O Camera Hub G5 Pro PoE da Aqara (~US$ 200) adiciona um hub Zigbee/Thread integrado, mas a integração Matter nativa do Home Assistant é atualmente limitada — conecte-o via RTSP/Frigate em vez disso.",
+      "**A linha PoE atual da Reolink é a melhor câmera de segurança local em geral para 2026 — RTSP e ONVIF Profile S confirmados em todos os modelos PoE e Wi-Fi atuais, gravação local em SD/NVR sem assinatura, preços de ~US$ 80 (RLC-810A) a US$ 299,99 (tripla lente OMVI 3i PoE).** A linha PoE da Amcrest (~US$ 100–200) tem o suporte ONVIF Profile S/T/G/M de terceiros mais completo para uma montagem DIY de Frigate/NVR. O UniFi Protect + UNVR da Ubiquiti (US$ 199–499) é o melhor ecossistema premium com gravação totalmente local, mas o Frigate só consegue usar essas câmeras pelos streams RTSPS do console Protect. O HomeBase 3 da Eufy (~US$ 150) é a configuração de armazenamento local mais simples, mas não encontramos suporte oficial e geral a RTSP/ONVIF. O Camera Hub G5 Pro PoE da Aqara (~US$ 200) adiciona um hub Zigbee/Thread integrado, mas a integração Matter nativa do Home Assistant é atualmente limitada — conecte-o via RTSP/Frigate em vez disso.",
     quickAnswerTop: {
       pt: {
         question: 'Quais câmeras de segurança funcionam localmente com Home Assistant e Frigate sem assinatura?',
         answer:
-          "A linha PoE da Reolink (RLC-810A/RLC-820A, ~US$ 80–90, e a mais recente tripla lente OMVI 3i PoE, US$ 299,99) e a linha PoE da Amcrest (~US$ 100–200) confirmam suporte a RTSP e ONVIF em seus modelos atuais, o que permite ao Frigate obter diretamente o sinal da câmera para detecção de IA local sem assinatura. O UniFi Protect da Ubiquiti grava cada câmera em um NVR local (UNVR Instant US$ 199, UNVR US$ 299, UNVR Pro US$ 499) sem taxa recorrente, mas usa seu próprio protocolo em vez de RTSP aberto — não foi feito para o Frigate. O HomeBase 3 da Eufy (~US$ 150) armazena as gravações localmente sem mensalidade, mas não tem exportação RTSP/ONVIF oficial. O Camera Hub G5 Pro PoE da Aqara (~US$ 200) suporta RTSP e armazenamento local em eMMC/NAS, mas sua integração Matter no Home Assistant oferece atualmente uma funcionalidade muito limitada — confirmado por relatos da comunidade Home Assistant na data de pesquisa deste guia. Para uma montagem real de Frigate, Reolink ou Amcrest são as opções confirmadas; verifique as notas de firmware atuais do modelo exato antes de comprar, já que o suporte a RTSP/ONVIF pode mudar após o lançamento.",
+          "A linha PoE da Reolink (RLC-810A/RLC-820A, ~US$ 80–90, e a mais recente tripla lente OMVI 3i PoE, US$ 299,99) e a linha PoE da Amcrest (~US$ 100–200) confirmam suporte a RTSP e ONVIF em seus modelos atuais, o que permite ao Frigate obter diretamente o sinal da câmera para detecção de IA local sem assinatura. O UniFi Protect da Ubiquiti grava cada câmera em um NVR local (UNVR Instant US$ 199, UNVR US$ 299, UNVR Pro US$ 499) sem taxa recorrente, e o console Protect fornece streams RTSPS que o Frigate lê via go2rtc — funciona, mas exige mais configuração do que uma câmera RTSP independente. O HomeBase 3 da Eufy (~US$ 150) armazena as gravações localmente sem mensalidade, mas não encontramos suporte oficial e geral a RTSP/ONVIF. O Camera Hub G5 Pro PoE da Aqara (~US$ 200) suporta RTSP e armazenamento local em eMMC/NAS, mas sua integração Matter no Home Assistant oferece atualmente uma funcionalidade muito limitada — confirmado por relatos da comunidade Home Assistant na data de pesquisa deste guia. Para uma montagem real de Frigate, Reolink ou Amcrest são as opções confirmadas; verifique as notas de firmware atuais do modelo exato antes de comprar, já que o suporte a RTSP/ONVIF pode mudar após o lançamento.",
         bullets: [
           'Prontas para Frigate hoje: linha PoE da Reolink e linha PoE da Amcrest — ambas confirmam RTSP + ONVIF nos modelos atuais',
-          'Gravação totalmente local, protocolo proprietário: UniFi Protect (NVR local, sem taxa recorrente, mas sem RTSP aberto)',
-          'Armazenamento local, streaming fechado: Eufy HomeBase 3 (~US$ 150, sem mensalidade, sem RTSP/ONVIF oficial)',
+          'Gravação totalmente local, streams pelo console: UniFi Protect (NVR local, sem taxa recorrente, RTSPS pelo console Protect)',
+          'Armazenamento local, streaming limitado: Eufy HomeBase 3 (~US$ 150, sem mensalidade, RTSP conforme o modelo da câmera e o firmware)',
           'Hub de casa inteligente em um só dispositivo: Aqara Camera Hub G5 Pro PoE (~US$ 200) — use RTSP/Frigate em vez de Matter por enquanto',
           'Sempre verifique o suporte a RTSP/ONVIF do modelo/firmware exato antes de comprar — os fabricantes podem mudar isso após o lançamento',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2679,7 +2679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'As melhores câmeras de segurança locais para Home Assistant e Frigate em 2026 são as linhas PoE da Reolink e da Amcrest — ambas confirmam suporte a RTSP/ONVIF com gravação local sem assinatura obrigatória, diferente do UniFi Protect (protocolo proprietário), da Eufy (streaming fechado) ou do G5 Pro da Aqara (suporte a Matter atualmente limitado no Home Assistant).' },
+      { type: 'one-sentence', content: 'As melhores câmeras de segurança locais para Home Assistant e Frigate em 2026 são as linhas PoE da Reolink e da Amcrest — ambas confirmam suporte a RTSP/ONVIF com gravação local sem assinatura obrigatória, diferente do UniFi Protect (streams apenas pelo próprio console), da Eufy (RTSP só em algumas configurações) ou do G5 Pro da Aqara (suporte a Matter atualmente limitado no Home Assistant).' },
       { type: 'plain-terms', content: '"Local" pode significar quatro coisas diferentes: gravações salvas localmente, uma transmissão ao vivo que você pode acessar diretamente sem a nuvem, detecção por IA que roda no seu próprio hardware, ou controle do dia a dia sem uma conta do fabricante. Uma câmera pode ter algumas dessas características sem as outras — este guia avalia cada marca separadamente nesses quatro pontos, em vez de usar um rótulo vago de "local".' },
     ],
     sections: {
@@ -2689,9 +2689,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Melhor no geral: linha PoE da Reolink (RLC-810A/RLC-820A, ~US$ 80–90) — RTSP + ONVIF confirmados, sem assinatura, ~US$ 300 pela tripla lente OMVI 3i PoE',
-          'Melhor ecossistema premium: UniFi Protect + UNVR (US$ 199–499) — NVR totalmente local, mas um protocolo proprietário, não RTSP aberto',
+          'Melhor ecossistema premium: UniFi Protect + UNVR (US$ 199–499) — NVR totalmente local, com streams RTSPS apenas pelo próprio console',
           'Melhor câmera IP aberta / montagem DIY: linha PoE da Amcrest (~US$ 100–200) — suporte ONVIF Profile S/T/G/M mais amplo, a mais amigável ao Frigate',
-          'Melhor configuração de armazenamento local simples: Eufy HomeBase 3 (~US$ 150) — configuração mais simples, sem RTSP/ONVIF aberto, não feita para o Frigate',
+          'Melhor configuração de armazenamento local simples: Eufy HomeBase 3 (~US$ 150) — configuração mais simples, sem RTSP/ONVIF confiável para o Frigate',
           "Melhor integração com casa inteligente: Aqara Camera Hub G5 Pro PoE (~US$ 200) — hub Zigbee/Thread integrado, mas conecte via RTSP/Frigate — o suporte nativo a Matter do Home Assistant é atualmente limitado",
           'Esta é uma decisão de sistema, não uma compra isolada — câmeras mais switch PoE, armazenamento e um equipamento compatível com Frigate; veja o pacote multicâmeras e o guia de hardware abaixo',
         ],
@@ -2699,15 +2699,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'Escolhas rápidas',
-        content: '**"Armazenamento local" e "streaming local" não são a mesma coisa — uma câmera pode gravar localmente e ainda assim exigir o app do fabricante para cada visualização ao vivo.** Cada informação abaixo foi verificada com a documentação atual do fabricante para esta atualização; verifique o modelo/firmware exato antes de comprar, já que o suporte pode mudar após o lançamento.',
+        content: '**"Armazenamento local" e "streaming local" não são a mesma coisa — uma câmera pode gravar localmente e ainda assim exigir o app do fabricante para cada visualização ao vivo.** A comparação abaixo se baseia na documentação de fabricantes e projetos; verifique o modelo/firmware exato antes de comprar, já que o suporte pode mudar após o lançamento.',
         itemHeadings: true,
         columns: ['Câmera / Sistema', 'Melhor para', 'Gravação local', 'RTSP / ONVIF', 'Compatibilidade com Frigate', 'Assinatura'],
         rows: [
           { 'Câmera / Sistema': 'Reolink RLC-810A / RLC-820A (PoE)', 'Melhor para': 'Melhor no geral, PoE econômica', 'Gravação local': 'Cartão SD + NVR local opcional — sem assinatura necessária', 'RTSP / ONVIF': 'RTSP confirmado em todos os modelos PoE/Wi-Fi atuais; ONVIF Profile S confirmado', 'Compatibilidade com Frigate': 'Forte — sinal PoE estável, RTSP confirmado', 'Assinatura': 'Não necessária; existe complemento opcional na nuvem' },
           { 'Câmera / Sistema': 'Reolink OMVI 3i PoE (tripla lente)', 'Melhor para': 'Ampla cobertura multiângulo, IA no dispositivo', 'Gravação local': 'Gravação local em SD, IA no dispositivo (ReoNeura)', 'RTSP / ONVIF': 'RTSP confirmado; verifique o ONVIF por lente/firmware antes de comprar — modelo mais recente', 'Compatibilidade com Frigate': 'Viável, mas confira antes as notas de firmware atuais', 'Assinatura': 'Não necessária para gravação local' },
-          { 'Câmera / Sistema': 'UniFi Protect (UNVR / UNVR Pro)', 'Melhor para': 'Ecossistema premium com gestão centralizada', 'Gravação local': 'Cada câmera grava por padrão em um NVR local', 'RTSP / ONVIF': 'Protocolo proprietário da UniFi — não é ONVIF, sem exportação RTSP nativa', 'Compatibilidade com Frigate': 'Fraca — não feito para acesso de terceiros ao sinal', 'Assinatura': 'Não necessária para as funções essenciais do Protect' },
+          { 'Câmera / Sistema': 'UniFi Protect (UNVR / UNVR Pro)', 'Melhor para': 'Ecossistema premium com gestão centralizada', 'Gravação local': 'Cada câmera grava por padrão em um NVR local', 'RTSP / ONVIF': 'RTSPS pelo console Protect; sem saída ONVIF', 'Compatibilidade com Frigate': 'Viável via go2rtc, mais configuração', 'Assinatura': 'Não necessária para as funções essenciais do Protect' },
           { 'Câmera / Sistema': 'Linha PoE da Amcrest (série IP8M)', 'Melhor para': 'Câmera IP aberta / montagem NVR DIY', 'Gravação local': 'SD + NVR de terceiros (Blue Iris, Synology, Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T (G/M em alguns modelos); RTSP aberto', 'Compatibilidade com Frigate': 'Forte — o suporte de terceiros mais amplo desta lista', 'Assinatura': 'Não necessária' },
-          { 'Câmera / Sistema': 'Eufy HomeBase 3 (S380) + câmeras', 'Melhor para': 'Configuração de armazenamento local mais simples, compradores não técnicos', 'Gravação local': 'Armazenamento local no HomeBase, até 16 TB expansíveis', 'RTSP / ONVIF': 'Sem RTSP/ONVIF aberto oficial — ecossistema de app fechado', 'Compatibilidade com Frigate': 'Não foi feito para integração com o Frigate', 'Assinatura': 'Apenas backup opcional na nuvem; armazenamento local básico é gratuito' },
+          { 'Câmera / Sistema': 'Eufy HomeBase 3 (S380) + câmeras', 'Melhor para': 'Configuração de armazenamento local mais simples, compradores não técnicos', 'Gravação local': 'Armazenamento local no HomeBase, até 16 TB expansíveis', 'RTSP / ONVIF': 'ONVIF oficial não encontrado; RTSP em alguns modelos', 'Compatibilidade com Frigate': 'Pouco confiável; confira seu modelo', 'Assinatura': 'Apenas backup opcional na nuvem; armazenamento local básico é gratuito' },
           { 'Câmera / Sistema': 'Aqara Camera Hub G5 Pro (PoE)', 'Melhor para': 'Integração profunda com casa inteligente Zigbee/Thread', 'Gravação local': '32 GB de eMMC integrado + suporte a NAS via SMB', 'RTSP / ONVIF': 'RTSP compatível; sem ONVIF; suporte a câmera Matter no Home Assistant atualmente limitado', 'Compatibilidade com Frigate': 'Viável hoje via RTSP + Frigate, ainda não via Matter', 'Assinatura': 'Não necessária para o armazenamento local' },
         ],
       },
@@ -2738,7 +2738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Controle local: a câmera pode ser visualizada, configurada e gerenciada totalmente na rede local, sem uma conta obrigatória do fabricante.',
           'Nível 4 — Verdadeiramente local: armazenamento local E streaming local (RTSP/ONVIF) E funciona sem conta obrigatória na nuvem. Exemplo: linha PoE da Reolink, linha PoE da Amcrest.',
           'Nível 3 — Majoritariamente local: armazenamento local e gravação local confiável, mas o console/app ainda tem elementos de conta vinculados à nuvem. Exemplo: UniFi Protect.',
-          'Nível 2 — Híbrido: o armazenamento local funciona bem, mas o protocolo de streaming aberto está ausente ou atualmente limitado para acesso de terceiros. Exemplo: Aqara G5 Pro (RTSP funciona, suporte a câmera Matter limitado no Home Assistant), Eufy (armazenamento local forte, sem RTSP aberto).',
+          'Nível 2 — Híbrido: o armazenamento local funciona bem, mas o protocolo de streaming aberto está ausente ou atualmente limitado para acesso de terceiros. Exemplo: Aqara G5 Pro (RTSP funciona, suporte a câmera Matter limitado no Home Assistant), Eufy (armazenamento local forte, RTSP só em algumas configurações).',
           'Nível 1 — Nuvem em primeiro lugar: o armazenamento local é, no máximo, um recurso de backup; o caminho principal de acesso é o app/nuvem do fabricante. Não coberto como escolha principal nesta página.',
         ],
       },
@@ -2816,9 +2816,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Preços (agosto de 2026): UNVR Instant US$ 199 (PoE, armazenamento local, NVR de entrada); UNVR US$ 299 (4 baias, até 18 câmeras 4K); UNVR Pro US$ 499 (7 baias, até 24 câmeras 4K)',
           'Gravação local confirmada — sem assinatura obrigatória na nuvem para as funções essenciais do Protect',
-          'Contrapartida: as câmeras UniFi usam o protocolo próprio da Ubiquiti, não RTSP/ONVIF aberto — softwares de terceiros como o Frigate não conseguem obter o sinal diretamente como fariam com Reolink ou Amcrest',
-          'Melhor para: compradores que querem um único console gerenciando muitas câmeras e já investiram em rede UniFi — não é a escolha se seu objetivo principal é uma montagem DIY de Frigate',
-          'Evite se: você quer especificamente RTSP/ONVIF para o Frigate — escolha Reolink ou Amcrest em vez disso',
+          'Contrapartida: os streams vêm do console Protect, não de uma câmera independente. O Frigate os lê como RTSPS via go2rtc ([documentação de câmeras do Frigate](https://docs.frigate.video/configuration/camera_specific)), e a [integração UniFi Protect do Home Assistant](https://www.home-assistant.io/integrations/unifiprotect/) usa os mesmos streams',
+          'Melhor para: compradores que querem um único console gerenciando muitas câmeras e já investiram em rede UniFi — não é a escolha mais simples se seu objetivo principal é uma montagem DIY de Frigate',
+          'Evite se: você quer câmeras que enviem RTSP/ONVIF ao Frigate sem um console Protect — escolha Reolink ou Amcrest em vez disso',
         ],
         affiliateLinks: [
           { label: 'Ver preço atual do UNVR', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'Gravador de vídeo em rede', priceRange: 'US$ 199–499' },
@@ -2842,10 +2842,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — Melhor configuração simples de armazenamento local',
-        content: "**A Eufy é a melhor opção de armazenamento local simples para compradores que querem gravação local sem configurar mais nada — Avaliação local: Nível 2 (armazenamento local forte, sem streaming aberto).** A reputação \"local\" da Eufy vem do armazenamento: o HomeBase 3 (S380, ~US$ 150) guarda gravações em até 16 TB de armazenamento local expansível sem mensalidade necessária para a função essencial, confirmado na própria página de produto da Eufy e em listagens de varejo atuais. O que a Eufy não oferece é um protocolo de streaming aberto — não há exportação RTSP ou ONVIF oficial, então Frigate e Home Assistant não conseguem obter o sinal diretamente como fariam com Reolink ou Amcrest.",
+        content: "**A Eufy é a melhor opção de armazenamento local simples para compradores que querem gravação local sem configurar mais nada — Avaliação local: Nível 2 (armazenamento local forte, streaming limitado).** A reputação \"local\" da Eufy vem do armazenamento: o HomeBase 3 (S380, ~US$ 150) guarda gravações em até 16 TB de armazenamento local expansível sem mensalidade necessária para a função essencial, confirmado na própria página de produto da Eufy e em listagens de varejo atuais. O ponto fraco é o streaming: não encontramos suporte oficial e geral a RTSP ou ONVIF em instalações com HomeBase 3. A disponibilidade de RTSP parece depender do modelo da câmera e do firmware, então não conte com acesso pelo Frigate como com Reolink ou Amcrest.",
         items: [
           'Armazenamento local: forte — HomeBase 3 (~US$ 150), até 16 TB expansíveis, sem mensalidade necessária para que as gravações sejam registradas e revisadas localmente',
-          'Streaming aberto: fraco — sem RTSP/ONVIF oficial, então softwares de terceiros (Frigate, Blue Iris) não conseguem acessar o sinal diretamente',
+          'Streaming aberto: fraco — o RTSP parece existir só em alguns modelos e versões de firmware; confirme na sua configuração exata antes de contar com Frigate ou Blue Iris',
           'Existe um plano opcional de backup na nuvem (~US$ 14/mês) para cópias externas, mas é realmente opcional — a gravação local essencial funciona sem ele',
           'Melhor para: compradores que querem que simplesmente funcione localmente já na caixa e não precisam de integração de câmera com Frigate/Home Assistant',
           'Evite se: seu objetivo é um pipeline de detecção com Frigate — escolha Reolink ou Amcrest em vez disso',
@@ -2878,9 +2878,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Produto': 'Linha PoE da Reolink', 'Nota de pesquisa': '9,2/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'RTSP + ONVIF confirmados em praticamente todos os modelos, sem assinatura para gravação local, ampla gama de usos e preços' },
           { 'Produto': 'Linha PoE da Amcrest', 'Nota de pesquisa': '9,0/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'Suporte ONVIF/RTSP de terceiros mais profundo, a mais amigável ao Frigate, experiência de app único menos polida' },
-          { 'Produto': 'UniFi Protect (UNVR)', 'Nota de pesquisa': '8,6/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'NVR totalmente local e ecossistema forte, mas um protocolo proprietário limita o uso com Frigate/terceiros' },
+          { 'Produto': 'UniFi Protect (UNVR)', 'Nota de pesquisa': '8,6/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'NVR totalmente local e ecossistema forte, mas os streams passam pelo console Protect, o que exige mais configuração no Frigate' },
           { 'Produto': 'Aqara G5 Pro PoE', 'Nota de pesquisa': '8,2/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'Armazenamento local forte e recursos de hub de casa inteligente, freado pelo suporte a câmera Matter atualmente limitado do Home Assistant' },
-          { 'Produto': 'Eufy HomeBase 3', 'Nota de pesquisa': '7,6/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'Facilidade de configuração local de primeira linha, mas a falta de um protocolo de streaming aberto a limita a um ecossistema fechado' },
+          { 'Produto': 'Eufy HomeBase 3', 'Nota de pesquisa': '7,6/10 (baseada em pesquisa, não testada em laboratório)', 'Por quê': 'Facilidade de configuração local de primeira linha, mas o streaming para softwares de terceiros é limitado e depende do modelo' },
         ],
       },
       subscriptionCost: {
@@ -2940,7 +2940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: 'Checklist de compra',
-        content: 'Confirme cada um destes itens para o modelo exato antes de comprar — não a partir de textos de marketing, mas da ficha técnica ou documentação atual do fabricante:',
+        content: 'Antes de instalar, confira as regras de privacidade locais: filmar vizinhos, áreas comuns ou espaço público pode ser restrito (isto não é aconselhamento jurídico). Confirme cada um destes itens para o modelo exato antes de comprar — não a partir de textos de marketing, mas da ficha técnica ou documentação atual do fabricante:',
         items: [
           'Suporte a RTSP confirmado para o modelo exato',
           'Suporte a ONVIF confirmado (útil, não obrigatório)',
@@ -2966,7 +2966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Categoria': 'Melhor sistema premium', 'Escolha': 'UniFi Protect (UNVR)', 'Por quê': 'NVR totalmente local, melhor gestão centralizada multicâmeras' },
           { 'Categoria': 'Melhor abordagem de câmera IP aberta', 'Escolha': 'Linha PoE da Amcrest', 'Por quê': 'Suporte ONVIF/RTSP mais profundo, a mais amigável ao Frigate' },
           { 'Categoria': 'Melhor integração com casa inteligente', 'Escolha': 'Aqara Camera Hub G5 Pro (PoE)', 'Por quê': 'Hub Zigbee/Thread integrado — conecte via RTSP/Frigate hoje mesmo' },
-          { 'Categoria': 'Melhor sistema simples de armazenamento local', 'Escolha': 'Eufy HomeBase 3', 'Por quê': 'Configuração local mais simples, sem necessidade de configuração, não feito para o Frigate' },
+          { 'Categoria': 'Melhor sistema simples de armazenamento local', 'Escolha': 'Eufy HomeBase 3', 'Por quê': 'Configuração local mais simples, sem necessidade de configuração, acesso pelo Frigate pouco confiável' },
         ],
       },
       faqSection: {
@@ -2975,12 +2975,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Qual câmera funciona sem assinatura?', a: 'Reolink, Amcrest, UniFi Protect, Eufy e o Camera Hub G5 Pro da Aqara suportam gravação local sem assinatura obrigatória para uso básico — verifique os termos atuais do modelo exato antes de comprar. [Ver preço atual da Reolink](https://reolink.com/product/rlc-810a/).' },
           { q: 'Qual câmera é melhor para o Frigate?', a: 'As linhas PoE da Amcrest e da Reolink têm o suporte a RTSP + ONVIF confirmado mais consistente, tornando-as as câmeras mais amigáveis ao Frigate nesta página. [Ver a linha PoE atual da Amcrest](https://amcrest.com/ip-cameras/poe-cameras.html).' },
-          { q: 'Quais câmeras suportam RTSP?', a: 'Reolink (todos os modelos PoE/Wi-Fi atuais), Amcrest (toda a linha PoE) e o Camera Hub G5 Pro da Aqara (confirmado) suportam RTSP. UniFi e Eufy não expõem um sinal RTSP aberto.' },
-          { q: 'Quais câmeras suportam ONVIF?', a: 'Amcrest (Profile S/T, e G/M em alguns modelos) e Reolink (Profile S) confirmam suporte a ONVIF. UniFi usa seu próprio protocolo proprietário; Eufy não tem ONVIF oficial; o G5 Pro da Aqara não suporta ONVIF (apenas RTSP).' },
+          { q: 'Quais câmeras suportam RTSP?', a: 'Reolink (todos os modelos PoE/Wi-Fi atuais), Amcrest (toda a linha PoE) e o Camera Hub G5 Pro da Aqara (confirmado) suportam RTSP. O UniFi Protect fornece streams RTSPS pelo seu console. Na Eufy, o RTSP depende do modelo da câmera e do firmware.' },
+          { q: 'Quais câmeras suportam ONVIF?', a: 'Amcrest (Profile S/T, e G/M em alguns modelos) e Reolink (Profile S) confirmam suporte a ONVIF. As câmeras UniFi oferecem RTSPS pelo console Protect em vez de saída ONVIF; não encontramos suporte oficial a ONVIF na Eufy; o G5 Pro da Aqara não suporta ONVIF (apenas RTSP).' },
           { q: 'A Reolink funciona com o Home Assistant?', a: 'Sim — via seu sinal RTSP (através do Frigate ou de uma integração de câmera genérica) ou da integração própria da Reolink com o Home Assistant para modelos selecionados; verifique a compatibilidade atual do seu modelo específico antes de comprar.' },
           { q: 'A Reolink funciona com o Frigate?', a: 'Sim — o RTSP é confirmado em todos os modelos Reolink PoE/Wi-Fi atuais, que é o requisito principal do Frigate.' },
-          { q: 'O UniFi Protect é totalmente local?', a: 'A gravação e a visualização essencial são totalmente locais — cada câmera grava em um NVR local sem taxa recorrente —, mas o protocolo da câmera em si é proprietário, não RTSP/ONVIF aberto, e alguns recursos de configuração/app são vinculados à nuvem. [Ver preço atual do UNVR](https://store.ui.com/us/en/products/unvr).' },
-          { q: 'A Eufy é realmente local?', a: 'O armazenamento é genuinamente local (até 16 TB no HomeBase, sem mensalidade), mas não há um protocolo de streaming aberto oficial — "local" aqui significa armazenamento local, não acesso de streaming local para softwares de terceiros como o Frigate.' },
+          { q: 'O UniFi Protect é totalmente local?', a: 'A gravação e a visualização essencial são totalmente locais — cada câmera grava em um NVR local sem taxa recorrente —, e o console fornece streams RTSPS para ferramentas como Frigate e Home Assistant. Alguns recursos de configuração/app são vinculados à nuvem. [Ver preço atual do UNVR](https://store.ui.com/us/en/products/unvr).' },
+          { q: 'A Eufy é realmente local?', a: 'O armazenamento é genuinamente local (até 16 TB no HomeBase, sem mensalidade), mas o streaming é limitado: o RTSP depende do modelo da câmera e do firmware. "Local" aqui significa principalmente armazenamento local.' },
           { q: 'Essas câmeras podem funcionar sem acesso à internet?', a: 'Sim, depois de configuradas — o armazenamento local e a detecção do Frigate baseada em RTSP funcionam inteiramente na rede local. A configuração inicial e as atualizações de firmware da maioria das marcas ainda exigem uma conexão com a internet pelo menos uma vez.' },
           { q: 'Qual é a melhor câmera PoE para uma configuração de NVR local?', a: 'A linha PoE da Amcrest, dado seu amplo suporte a ONVIF Profile S/T para software de NVR de terceiros (Blue Iris, Synology Surveillance Station), ou a Reolink se você preferir um emparelhamento de NVR pronto para usar mais simples.' },
           { q: 'Quanto armazenamento preciso para quatro câmeras 4K?', a: 'Aproximadamente 1–4 TB para uma a duas semanas de gravação contínua em 4K, dependendo do codec (o H.265 usa consideravelmente menos que o H.264), da taxa de quadros e de quanto você configura gravação apenas por movimento versus contínua — dimensione o armazenamento depois de testar suas configurações reais, não a partir de um número genérico.' },
@@ -3029,7 +3029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'Câmera de segurança local' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3041,8 +3041,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: 'Qual câmera funciona sem assinatura?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink, Amcrest, UniFi Protect, Eufy e o Camera Hub G5 Pro da Aqara suportam gravação local sem assinatura obrigatória.' } },
         { '@type': 'Question', name: 'Qual câmera é melhor para o Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'As linhas PoE da Amcrest e da Reolink têm o suporte a RTSP + ONVIF confirmado mais consistente.' } },
-        { '@type': 'Question', name: 'O UniFi Protect é totalmente local?', acceptedAnswer: { '@type': 'Answer', text: 'A gravação e a visualização essencial são totalmente locais, mas o protocolo da câmera é proprietário, não RTSP/ONVIF aberto.' } },
-        { '@type': 'Question', name: 'A Eufy é realmente local?', acceptedAnswer: { '@type': 'Answer', text: 'O armazenamento é genuinamente local sem mensalidade, mas não há um protocolo de streaming aberto para softwares de terceiros como o Frigate.' } },
+        { '@type': 'Question', name: 'O UniFi Protect é totalmente local?', acceptedAnswer: { '@type': 'Answer', text: 'A gravação e a visualização essencial são totalmente locais, e o console Protect fornece streams RTSPS para ferramentas como Frigate e Home Assistant.' } },
+        { '@type': 'Question', name: 'A Eufy é realmente local?', acceptedAnswer: { '@type': 'Answer', text: 'O armazenamento é genuinamente local sem mensalidade, mas o acesso RTSP para softwares como o Frigate depende do modelo da câmera e do firmware.' } },
         { '@type': 'Question', name: 'Preciso de um Coral TPU para o Frigate em 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Não — o Frigate agora direciona novos usuários para aceleradores Hailo ou a iGPU Intel integrada de um host em vez do Google Coral.' } },
       ],
     },
@@ -3072,20 +3072,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'كاميرا أمان بدون اشتراك 2027',
     ],
     leadAnswerBlock:
-      '**خط PoE الحالي من Reolink هو أفضل كاميرا أمان محلية بشكل عام لعام 2026 — تم تأكيد RTSP وONVIF Profile S على جميع طرازات PoE وWi-Fi الحالية، تسجيل محلي على SD/NVR دون اشتراك، وأسعار تتراوح من حوالي 80 دولارًا (RLC-810A) إلى 299.99 دولارًا (ثلاثية العدسات OMVI 3i PoE).** يتمتع خط PoE من Amcrest (حوالي 100–200 دولار) بأوسع دعم لـ ONVIF Profile S/T/G/M من جهات خارجية لبناء Frigate/NVR بشكل ذاتي (DIY). يُعد UniFi Protect + UNVR من Ubiquiti (199–499 دولارًا) أفضل نظام بيئي متميز بتسجيل محلي بالكامل، لكنه يستخدم بروتوكولًا خاصًا وليس RTSP مفتوحًا. يُعد HomeBase 3 من Eufy (حوالي 150 دولارًا) أبسط إعداد للتخزين المحلي، لكنه يفتقر إلى بروتوكول بث مفتوح. يضيف Camera Hub G5 Pro PoE من Aqara (حوالي 200 دولار) محورًا مدمجًا لـ Zigbee/Thread، لكن تكامل Matter الأصلي في Home Assistant محدود حاليًا — لذا يُنصح بالاتصال عبر RTSP/Frigate بدلًا من ذلك.',
+      '**خط PoE الحالي من Reolink هو أفضل كاميرا أمان محلية بشكل عام لعام 2026 — تم تأكيد RTSP وONVIF Profile S على جميع طرازات PoE وWi-Fi الحالية، تسجيل محلي على SD/NVR دون اشتراك، وأسعار تتراوح من حوالي 80 دولارًا (RLC-810A) إلى 299.99 دولارًا (ثلاثية العدسات OMVI 3i PoE).** يتمتع خط PoE من Amcrest (حوالي 100–200 دولار) بأوسع دعم لـ ONVIF Profile S/T/G/M من جهات خارجية لبناء Frigate/NVR بشكل ذاتي (DIY). يُعد UniFi Protect + UNVR من Ubiquiti (199–499 دولارًا) أفضل نظام بيئي متميز بتسجيل محلي بالكامل، لكن لا يستطيع Frigate استخدام كاميراته إلا عبر بث RTSPS من وحدة تحكم Protect. يُعد HomeBase 3 من Eufy (حوالي 150 دولارًا) أبسط إعداد للتخزين المحلي، لكننا لم نجد دعمًا رسميًا وعامًا لـ RTSP/ONVIF. يضيف Camera Hub G5 Pro PoE من Aqara (حوالي 200 دولار) محورًا مدمجًا لـ Zigbee/Thread، لكن تكامل Matter الأصلي في Home Assistant محدود حاليًا — لذا يُنصح بالاتصال عبر RTSP/Frigate بدلًا من ذلك.',
     quickAnswerTop: {
       ar: {
         question: 'ما هي كاميرات الأمان التي تعمل محليًا مع Home Assistant وFrigate دون اشتراك؟',
         answer:
-          'يؤكد كل من خط PoE من Reolink (RLC-810A/RLC-820A، حوالي 80–90 دولارًا، وطراز OMVI 3i PoE الأحدث ثلاثي العدسات بسعر 299.99 دولارًا) وخط PoE من Amcrest (حوالي 100–200 دولار) دعم RTSP وONVIF على طرازاتهما الحالية، ما يتيح لـ Frigate الحصول مباشرة على بث الكاميرا للكشف بالذكاء الاصطناعي محليًا دون اشتراك. يسجّل UniFi Protect من Ubiquiti كل كاميرا على جهاز NVR محلي (UNVR Instant بسعر 199 دولارًا، UNVR بسعر 299 دولارًا، UNVR Pro بسعر 499 دولارًا) دون رسوم متكررة، لكنه يستخدم بروتوكوله الخاص بدلًا من RTSP المفتوح — وهو غير مصمم لـ Frigate. يخزّن HomeBase 3 من Eufy (حوالي 150 دولارًا) التسجيلات محليًا دون رسوم شهرية، لكن دون تصدير رسمي لـ RTSP/ONVIF. يدعم Camera Hub G5 Pro PoE من Aqara (حوالي 200 دولار) RTSP والتخزين المحلي عبر eMMC/NAS، لكن تكامله مع Matter في Home Assistant يوفر حاليًا وظائف محدودة جدًا — وهو أمر تم تأكيده من خلال تقارير مجتمع Home Assistant حتى تاريخ إعداد هذا الدليل. لبناء حقيقي يعتمد على Frigate، يُعد Reolink أو Amcrest الخيارين المؤكدين؛ تحقق من ملاحظات البرامج الثابتة الحالية للطراز الدقيق قبل الشراء، لأن دعم RTSP/ONVIF قد يتغير بعد الإطلاق.',
+          'يؤكد كل من خط PoE من Reolink (RLC-810A/RLC-820A، حوالي 80–90 دولارًا، وطراز OMVI 3i PoE الأحدث ثلاثي العدسات بسعر 299.99 دولارًا) وخط PoE من Amcrest (حوالي 100–200 دولار) دعم RTSP وONVIF على طرازاتهما الحالية، ما يتيح لـ Frigate الحصول مباشرة على بث الكاميرا للكشف بالذكاء الاصطناعي محليًا دون اشتراك. يسجّل UniFi Protect من Ubiquiti كل كاميرا على جهاز NVR محلي (UNVR Instant بسعر 199 دولارًا، UNVR بسعر 299 دولارًا، UNVR Pro بسعر 499 دولارًا) دون رسوم متكررة، وتوفر وحدة تحكم Protect بث RTSPS يستطيع Frigate قراءته عبر go2rtc — وهو حل عملي لكنه يتطلب إعدادًا أكثر من كاميرا RTSP مستقلة. يخزّن HomeBase 3 من Eufy (حوالي 150 دولارًا) التسجيلات محليًا دون رسوم شهرية، لكننا لم نجد دعمًا رسميًا وعامًا لـ RTSP/ONVIF. يدعم Camera Hub G5 Pro PoE من Aqara (حوالي 200 دولار) RTSP والتخزين المحلي عبر eMMC/NAS، لكن تكامله مع Matter في Home Assistant يوفر حاليًا وظائف محدودة جدًا — وهو أمر تم تأكيده من خلال تقارير مجتمع Home Assistant حتى تاريخ إعداد هذا الدليل. لبناء حقيقي يعتمد على Frigate، يُعد Reolink أو Amcrest الخيارين المؤكدين؛ تحقق من ملاحظات البرامج الثابتة الحالية للطراز الدقيق قبل الشراء، لأن دعم RTSP/ONVIF قد يتغير بعد الإطلاق.',
         bullets: [
           'جاهزة لـ Frigate اليوم: خط PoE من Reolink وخط PoE من Amcrest — كلاهما يؤكد دعم RTSP + ONVIF على الطرازات الحالية',
-          'تسجيل محلي بالكامل، بروتوكول خاص: UniFi Protect (جهاز NVR محلي، دون رسوم متكررة، لكن دون RTSP مفتوح)',
-          'تخزين محلي، بث مغلق: Eufy HomeBase 3 (حوالي 150 دولارًا، دون رسوم شهرية، دون RTSP/ONVIF رسمي)',
+          'تسجيل محلي بالكامل، بث عبر وحدة التحكم: UniFi Protect (جهاز NVR محلي، دون رسوم متكررة، وRTSPS عبر وحدة تحكم Protect)',
+          'تخزين محلي، بث محدود: Eufy HomeBase 3 (حوالي 150 دولارًا، دون رسوم شهرية، دعم RTSP يعتمد على طراز الكاميرا والبرنامج الثابت)',
           'محور منزل ذكي في جهاز واحد: Aqara Camera Hub G5 Pro PoE (حوالي 200 دولار) — استخدم RTSP/Frigate بدلًا من Matter في الوقت الحالي',
           'تحقق دائمًا من دعم RTSP/ONVIF للطراز/البرنامج الثابت الدقيق قبل الشراء — قد تغيّر الشركات المصنّعة ذلك بعد الإطلاق',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3112,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'أفضل كاميرات الأمان المحلية لـ Home Assistant وFrigate في 2026 هي خطوط PoE من Reolink وAmcrest — كلاهما يؤكد دعم RTSP/ONVIF مع تسجيل محلي دون اشتراك إلزامي، على عكس UniFi Protect (بروتوكول خاص) أو Eufy (بث مغلق) أو G5 Pro من Aqara (دعم Matter محدود حاليًا في Home Assistant).' },
+      { type: 'one-sentence', content: 'أفضل كاميرات الأمان المحلية لـ Home Assistant وFrigate في 2026 هي خطوط PoE من Reolink وAmcrest — كلاهما يؤكد دعم RTSP/ONVIF مع تسجيل محلي دون اشتراك إلزامي، على عكس UniFi Protect (البث عبر وحدة تحكمه فقط) أو Eufy (RTSP في بعض الإعدادات فقط) أو G5 Pro من Aqara (دعم Matter محدود حاليًا في Home Assistant).' },
       { type: 'plain-terms', content: 'يمكن أن تعني "المحلية" أربعة أشياء مختلفة: تسجيلات محفوظة محليًا، بث مباشر يمكن الوصول إليه مباشرة دون السحابة، كشف بالذكاء الاصطناعي يعمل على جهازك الخاص، أو تحكم يومي دون حساب لدى الشركة المصنّعة. قد تمتلك كاميرا بعض هذه الخصائص دون غيرها — يقيّم هذا الدليل كل علامة تجارية بشكل منفصل في هذه النقاط الأربع بدلًا من استخدام وصف غامض لكلمة "محلية".' },
     ],
     sections: {
@@ -3122,9 +3122,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'الأفضل بشكل عام: خط PoE من Reolink (RLC-810A/RLC-820A، حوالي 80–90 دولارًا) — تم تأكيد RTSP + ONVIF، دون اشتراك، حوالي 300 دولار لطراز OMVI 3i PoE ثلاثي العدسات',
-          'أفضل نظام بيئي متميز: UniFi Protect + UNVR (199–499 دولارًا) — جهاز NVR محلي بالكامل، لكنه بروتوكول خاص وليس RTSP مفتوحًا',
+          'أفضل نظام بيئي متميز: UniFi Protect + UNVR (199–499 دولارًا) — جهاز NVR محلي بالكامل، لكن بث RTSPS متاح عبر وحدة تحكمه فقط',
           'أفضل كاميرا IP مفتوحة / بناء ذاتي (DIY): خط PoE من Amcrest (حوالي 100–200 دولار) — أوسع دعم لـ ONVIF Profile S/T/G/M، والأكثر توافقًا مع Frigate',
-          'أفضل إعداد تخزين محلي بسيط: Eufy HomeBase 3 (حوالي 150 دولارًا) — الإعداد الأبسط، دون RTSP/ONVIF مفتوح، وغير مصمم لـ Frigate',
+          'أفضل إعداد تخزين محلي بسيط: Eufy HomeBase 3 (حوالي 150 دولارًا) — الإعداد الأبسط، دون RTSP/ONVIF يمكن الاعتماد عليه مع Frigate',
           'أفضل تكامل مع المنزل الذكي: Aqara Camera Hub G5 Pro PoE (حوالي 200 دولار) — محور Zigbee/Thread مدمج، لكن يجب الاتصال عبر RTSP/Frigate — دعم Matter الأصلي في Home Assistant محدود حاليًا',
           'هذا قرار على مستوى النظام وليس شراءً منفردًا — كاميرات بالإضافة إلى مبدل PoE وتخزين وجهاز يدعم Frigate؛ راجع حزمة الكاميرات المتعددة ودليل الأجهزة أدناه',
         ],
@@ -3132,15 +3132,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: 'اختيارات سريعة',
-        content: '**"التخزين المحلي" و"البث المحلي" ليسا الشيء نفسه — يمكن للكاميرا أن تخزّن التسجيلات محليًا وتظل تتطلب تطبيق الشركة المصنّعة لكل مشاهدة مباشرة.** تم التحقق من كل معلومة أدناه مقارنة بوثائق الشركة المصنّعة الحالية لهذا التحديث؛ تحقق من الطراز/البرنامج الثابت الدقيق قبل الشراء لأن الدعم قد يتغير بعد الإطلاق.',
+        content: '**"التخزين المحلي" و"البث المحلي" ليسا الشيء نفسه — يمكن للكاميرا أن تخزّن التسجيلات محليًا وتظل تتطلب تطبيق الشركة المصنّعة لكل مشاهدة مباشرة.** تستند المقارنة أدناه إلى وثائق الشركات المصنّعة والمشاريع؛ تحقق من الطراز/البرنامج الثابت الدقيق قبل الشراء لأن الدعم قد يتغير بعد الإطلاق.',
         itemHeadings: true,
         columns: ['الكاميرا / النظام', 'الأنسب لـ', 'التسجيل المحلي', 'RTSP / ONVIF', 'ملاءمة Frigate', 'الاشتراك'],
         rows: [
           { 'الكاميرا / النظام': 'Reolink RLC-810A / RLC-820A (PoE)', 'الأنسب لـ': 'الأفضل بشكل عام، PoE اقتصادي', 'التسجيل المحلي': 'بطاقة SD + جهاز NVR محلي اختياري — دون حاجة لاشتراك', 'RTSP / ONVIF': 'تم تأكيد RTSP على جميع طرازات PoE/Wi-Fi الحالية؛ تم تأكيد ONVIF Profile S', 'ملاءمة Frigate': 'قوية — بث PoE مستقر، RTSP مؤكد', 'الاشتراك': 'غير مطلوب؛ توجد إضافة سحابية اختيارية' },
           { 'الكاميرا / النظام': 'Reolink OMVI 3i PoE (ثلاثية العدسات)', 'الأنسب لـ': 'تغطية واسعة متعددة الزوايا، ذكاء اصطناعي على الجهاز', 'التسجيل المحلي': 'تسجيل محلي على SD، ذكاء اصطناعي على الجهاز (ReoNeura)', 'RTSP / ONVIF': 'RTSP مؤكد؛ تحقق من ONVIF لكل عدسة/برنامج ثابت قبل الشراء — طراز أحدث', 'ملاءمة Frigate': 'ممكن، لكن راجع أولًا ملاحظات البرنامج الثابت الحالية', 'الاشتراك': 'غير مطلوب للتسجيل المحلي' },
-          { 'الكاميرا / النظام': 'UniFi Protect (UNVR / UNVR Pro)', 'الأنسب لـ': 'نظام بيئي متميز بإدارة مركزية', 'التسجيل المحلي': 'تسجل كل كاميرا افتراضيًا على جهاز NVR محلي', 'RTSP / ONVIF': 'بروتوكول UniFi الخاص — ليس ONVIF، ودون تصدير RTSP أصلي', 'ملاءمة Frigate': 'ضعيفة — غير مصمم للوصول من طرف ثالث للبث', 'الاشتراك': 'غير مطلوب لوظائف Protect الأساسية' },
+          { 'الكاميرا / النظام': 'UniFi Protect (UNVR / UNVR Pro)', 'الأنسب لـ': 'نظام بيئي متميز بإدارة مركزية', 'التسجيل المحلي': 'تسجل كل كاميرا افتراضيًا على جهاز NVR محلي', 'RTSP / ONVIF': 'RTSPS عبر وحدة تحكم Protect؛ دون مخرج ONVIF', 'ملاءمة Frigate': 'ممكنة عبر go2rtc مع إعداد إضافي', 'الاشتراك': 'غير مطلوب لوظائف Protect الأساسية' },
           { 'الكاميرا / النظام': 'خط PoE من Amcrest (سلسلة IP8M)', 'الأنسب لـ': 'كاميرا IP مفتوحة / بناء NVR ذاتي', 'التسجيل المحلي': 'SD + جهاز NVR من طرف ثالث (Blue Iris، Synology، Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T (وG/M في بعض الطرازات)؛ RTSP مفتوح', 'ملاءمة Frigate': 'قوية — أوسع دعم من طرف ثالث في هذه القائمة', 'الاشتراك': 'غير مطلوب' },
-          { 'الكاميرا / النظام': 'Eufy HomeBase 3 (S380) + كاميرات', 'الأنسب لـ': 'أبسط إعداد للتخزين المحلي، للمشترين غير التقنيين', 'التسجيل المحلي': 'تخزين محلي على HomeBase، حتى 16 تيرابايت قابلة للتوسيع', 'RTSP / ONVIF': 'دون RTSP/ONVIF مفتوح رسمي — نظام تطبيق مغلق', 'ملاءمة Frigate': 'غير مصمم للتكامل مع Frigate', 'الاشتراك': 'نسخ احتياطي سحابي اختياري فقط؛ التخزين المحلي الأساسي مجاني' },
+          { 'الكاميرا / النظام': 'Eufy HomeBase 3 (S380) + كاميرات', 'الأنسب لـ': 'أبسط إعداد للتخزين المحلي، للمشترين غير التقنيين', 'التسجيل المحلي': 'تخزين محلي على HomeBase، حتى 16 تيرابايت قابلة للتوسيع', 'RTSP / ONVIF': 'لم نجد ONVIF رسميًا؛ RTSP في بعض الطرازات', 'ملاءمة Frigate': 'لا يعتمد عليها؛ تحقق من طرازك', 'الاشتراك': 'نسخ احتياطي سحابي اختياري فقط؛ التخزين المحلي الأساسي مجاني' },
           { 'الكاميرا / النظام': 'Aqara Camera Hub G5 Pro (PoE)', 'الأنسب لـ': 'تكامل عميق مع المنزل الذكي عبر Zigbee/Thread', 'التسجيل المحلي': '32 جيجابايت eMMC مدمجة + دعم NAS عبر SMB', 'RTSP / ONVIF': 'يدعم RTSP؛ لا يدعم ONVIF؛ دعم كاميرا Matter في Home Assistant محدود حاليًا', 'ملاءمة Frigate': 'ممكن حاليًا عبر RTSP + Frigate، وليس بعد عبر Matter', 'الاشتراك': 'غير مطلوب للتخزين المحلي' },
         ],
       },
@@ -3171,7 +3171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'التحكم المحلي: يمكن مشاهدة الكاميرا وضبطها وإدارتها بالكامل على الشبكة المحلية، دون حساب إلزامي لدى الشركة المصنّعة.',
           'المستوى 4 — محلي حقًا: تخزين محلي و بث محلي (RTSP/ONVIF) و يعمل دون حساب سحابي إلزامي. مثال: خط PoE من Reolink، خط PoE من Amcrest.',
           'المستوى 3 — محلي في معظمه: تخزين محلي وتسجيل محلي موثوق، لكن واجهة التحكم/التطبيق لا تزال تحتوي على عناصر حساب مرتبطة بالسحابة. مثال: UniFi Protect.',
-          'المستوى 2 — هجين: يعمل التخزين المحلي بشكل جيد، لكن بروتوكول البث المفتوح غائب أو محدود حاليًا للوصول من طرف ثالث. مثال: Aqara G5 Pro (يعمل RTSP، لكن دعم كاميرا Matter محدود في Home Assistant)، وEufy (تخزين محلي قوي، دون RTSP مفتوح).',
+          'المستوى 2 — هجين: يعمل التخزين المحلي بشكل جيد، لكن بروتوكول البث المفتوح غائب أو محدود حاليًا للوصول من طرف ثالث. مثال: Aqara G5 Pro (يعمل RTSP، لكن دعم كاميرا Matter محدود في Home Assistant)، وEufy (تخزين محلي قوي، وRTSP في بعض الإعدادات فقط).',
           'المستوى 1 — السحابة أولًا: التخزين المحلي في أفضل الأحوال ميزة احتياطية؛ مسار الوصول الأساسي هو تطبيق/سحابة الشركة المصنّعة. غير مشمول كاختيار أساسي في هذه الصفحة.',
         ],
       },
@@ -3249,9 +3249,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الأسعار (حتى أغسطس 2026): UNVR Instant بسعر 199 دولارًا (PoE، تخزين محلي، جهاز NVR للمبتدئين)؛ UNVR بسعر 299 دولارًا (4 فتحات أقراص، حتى 18 كاميرا 4K)؛ UNVR Pro بسعر 499 دولارًا (7 فتحات، حتى 24 كاميرا 4K)',
           'تم تأكيد التسجيل المحلي — لا حاجة لاشتراك سحابي إلزامي للوظائف الأساسية لـ Protect',
-          'المقايضة: تستخدم كاميرات UniFi بروتوكول Ubiquiti الخاص وليس RTSP/ONVIF المفتوح — لا يستطيع برنامج طرف ثالث مثل Frigate الحصول على البث مباشرة كما هو الحال مع Reolink أو Amcrest',
-          'الأنسب لـ: المشترين الذين يريدون واجهة تحكم واحدة تدير كاميرات كثيرة وقد استثمروا بالفعل في شبكة UniFi — ليس الخيار الأمثل إذا كان هدفك الرئيسي هو بناء ذاتي (DIY) لـ Frigate',
-          'تجنّب إذا: كنت تريد تحديدًا RTSP/ONVIF من أجل Frigate — اختر Reolink أو Amcrest بدلًا من ذلك',
+          'المقايضة: يأتي البث من وحدة تحكم Protect وليس من كاميرا مستقلة. يقرؤه Frigate بصيغة RTSPS عبر go2rtc ([وثائق كاميرات Frigate](https://docs.frigate.video/configuration/camera_specific))، ويستخدم [تكامل UniFi Protect في Home Assistant](https://www.home-assistant.io/integrations/unifiprotect/) البث نفسه',
+          'الأنسب لـ: المشترين الذين يريدون واجهة تحكم واحدة تدير كاميرات كثيرة وقد استثمروا بالفعل في شبكة UniFi — ليس الخيار الأسهل إذا كان هدفك الرئيسي هو بناء ذاتي (DIY) لـ Frigate',
+          'تجنّب إذا: كنت تريد كاميرات ترسل RTSP/ONVIF إلى Frigate دون وحدة تحكم Protect — اختر Reolink أو Amcrest بدلًا من ذلك',
         ],
         affiliateLinks: [
           { label: 'التحقق من السعر الحالي لـ UNVR', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: 'جهاز تسجيل فيديو شبكي', priceRange: '199–499 دولارًا' },
@@ -3275,10 +3275,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — أفضل إعداد بسيط للتخزين المحلي',
-        content: '**تُعد Eufy أفضل خيار بسيط للتخزين المحلي للمشترين الذين يريدون تسجيلًا محليًا دون إعداد أي شيء آخر — تقييم المحلية: المستوى 2 (تخزين محلي قوي، دون بث مفتوح).** تستند سمعة Eufy "المحلية" إلى التخزين: يحفظ HomeBase 3 (S380، حوالي 150 دولارًا) التسجيلات على تخزين محلي قابل للتوسيع حتى 16 تيرابايت دون رسوم شهرية مطلوبة للوظيفة الأساسية، وهو أمر مؤكد على صفحة منتج Eufy نفسها وفي قوائم البيع بالتجزئة الحالية. ما لا تقدمه Eufy هو بروتوكول بث مفتوح — فلا يوجد تصدير رسمي لـ RTSP أو ONVIF، لذا لا يستطيع Frigate وHome Assistant الحصول على البث مباشرة كما هو الحال مع Reolink أو Amcrest.',
+        content: '**تُعد Eufy أفضل خيار بسيط للتخزين المحلي للمشترين الذين يريدون تسجيلًا محليًا دون إعداد أي شيء آخر — تقييم المحلية: المستوى 2 (تخزين محلي قوي، بث محدود).** تستند سمعة Eufy "المحلية" إلى التخزين: يحفظ HomeBase 3 (S380، حوالي 150 دولارًا) التسجيلات على تخزين محلي قابل للتوسيع حتى 16 تيرابايت دون رسوم شهرية مطلوبة للوظيفة الأساسية، وهو أمر مؤكد على صفحة منتج Eufy نفسها وفي قوائم البيع بالتجزئة الحالية. نقطة الضعف هي البث: لم نجد دعمًا رسميًا وعامًا لـ RTSP أو ONVIF في إعدادات HomeBase 3. ويبدو أن توفر RTSP يعتمد على طراز الكاميرا والبرنامج الثابت، لذا لا تعتمد على الوصول عبر Frigate كما تفعل مع Reolink أو Amcrest.',
         items: [
           'التخزين المحلي: قوي — HomeBase 3 (حوالي 150 دولارًا)، قابل للتوسيع حتى 16 تيرابايت، دون رسوم شهرية مطلوبة لتسجيل التسجيلات ومراجعتها محليًا',
-          'البث المفتوح: ضعيف — دون RTSP/ONVIF رسمي، لذا لا يمكن لبرامج الطرف الثالث (Frigate، Blue Iris) الوصول إلى البث مباشرة',
+          'البث المفتوح: ضعيف — يبدو أن RTSP متاح في بعض الطرازات وإصدارات البرنامج الثابت فقط، لذا تأكد من إعدادك تحديدًا قبل الاعتماد على Frigate أو Blue Iris',
           'توجد خطة نسخ احتياطي سحابي اختيارية (حوالي 14 دولارًا شهريًا) لنسخ خارج الموقع، لكنها اختيارية بالفعل — يعمل التسجيل المحلي الأساسي دونها',
           'الأنسب لـ: المشترين الذين يريدون أن يعمل الأمر ببساطة محليًا مباشرة من العلبة ولا يحتاجون إلى تكامل كاميرا مع Frigate/Home Assistant',
           'تجنّب إذا: كان هدفك هو سلسلة كشف تعتمد على Frigate — اختر Reolink أو Amcrest بدلًا من ذلك',
@@ -3311,9 +3311,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'المنتج': 'خط PoE من Reolink', 'تصنيف بحثي': '9.2/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'تم تأكيد RTSP + ONVIF على جميع الطرازات تقريبًا، دون اشتراك للتسجيل المحلي، ونطاق واسع من الاستخدامات والأسعار' },
           { 'المنتج': 'خط PoE من Amcrest', 'تصنيف بحثي': '9.0/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'أعمق دعم من طرف ثالث لـ ONVIF/RTSP، الأكثر توافقًا مع Frigate، تجربة تطبيق واحد أقل صقلًا' },
-          { 'المنتج': 'UniFi Protect (UNVR)', 'تصنيف بحثي': '8.6/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'جهاز NVR محلي بالكامل ونظام بيئي قوي، لكن بروتوكولًا خاصًا يحدّ من استخدام Frigate/طرف ثالث' },
+          { 'المنتج': 'UniFi Protect (UNVR)', 'تصنيف بحثي': '8.6/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'جهاز NVR محلي بالكامل ونظام بيئي قوي، لكن البث يمر عبر وحدة تحكم Protect، ما يضيف خطوات إعداد مع Frigate' },
           { 'المنتج': 'Aqara G5 Pro PoE', 'تصنيف بحثي': '8.2/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'تخزين محلي قوي وميزات محور منزل ذكي، يعوقه دعم كاميرا Matter المحدود حاليًا في Home Assistant' },
-          { 'المنتج': 'Eufy HomeBase 3', 'تصنيف بحثي': '7.6/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'سهولة إعداد محلي من الطراز الأول، لكن غياب بروتوكول بث مفتوح يحصرها في نظام بيئي مغلق' },
+          { 'المنتج': 'Eufy HomeBase 3', 'تصنيف بحثي': '7.6/10 (قائم على البحث، غير مختبر في مختبر)', 'السبب': 'سهولة إعداد محلي من الطراز الأول، لكن البث إلى برامج الطرف الثالث محدود ويعتمد على الطراز' },
         ],
       },
       subscriptionCost: {
@@ -3373,7 +3373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: 'قائمة تحقق الشراء',
-        content: 'تحقق من كل بند من هذه البنود للطراز الدقيق قبل الشراء — وليس من نصوص التسويق، بل من ورقة المواصفات أو الوثائق الحالية للشركة المصنّعة:',
+        content: 'قبل التركيب، راجع قواعد الخصوصية المحلية: قد يكون تصوير الجيران أو المناطق المشتركة أو الأماكن العامة مقيدًا (لا يُعد هذا استشارة قانونية). تحقق من كل بند من هذه البنود للطراز الدقيق قبل الشراء — وليس من نصوص التسويق، بل من ورقة المواصفات أو الوثائق الحالية للشركة المصنّعة:',
         items: [
           'تأكيد دعم RTSP للطراز الدقيق',
           'تأكيد دعم ONVIF (مفيد وليس إلزاميًا)',
@@ -3399,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الفئة': 'أفضل نظام متميز', 'الاختيار': 'UniFi Protect (UNVR)', 'السبب': 'جهاز NVR محلي بالكامل، أفضل إدارة مركزية لكاميرات متعددة' },
           { 'الفئة': 'أفضل نهج لكاميرا IP مفتوحة', 'الاختيار': 'خط PoE من Amcrest', 'السبب': 'أعمق دعم لـ ONVIF/RTSP، الأكثر توافقًا مع Frigate' },
           { 'الفئة': 'أفضل تكامل مع المنزل الذكي', 'الاختيار': 'Aqara Camera Hub G5 Pro (PoE)', 'السبب': 'محور Zigbee/Thread مدمج — يمكن الاتصال عبر RTSP/Frigate اليوم' },
-          { 'الفئة': 'أفضل نظام بسيط للتخزين المحلي', 'الاختيار': 'Eufy HomeBase 3', 'السبب': 'الإعداد المحلي الأبسط، دون حاجة للتهيئة، لكنه غير مصمم لـ Frigate' },
+          { 'الفئة': 'أفضل نظام بسيط للتخزين المحلي', 'الاختيار': 'Eufy HomeBase 3', 'السبب': 'الإعداد المحلي الأبسط، دون حاجة للتهيئة، لكن الوصول عبر Frigate لا يعتمد عليه' },
         ],
       },
       faqSection: {
@@ -3408,12 +3408,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'ما الكاميرا التي تعمل دون اشتراك؟', a: 'تدعم كل من Reolink وAmcrest وUniFi Protect وEufy وAqara Camera Hub G5 Pro التسجيل المحلي دون اشتراك إلزامي للاستخدام الأساسي — تحقق من الشروط الحالية للطراز الدقيق قبل الشراء. [التحقق من السعر الحالي لـ Reolink](https://reolink.com/product/rlc-810a/).' },
           { q: 'ما أفضل كاميرا لـ Frigate؟', a: 'تتمتع خطوط PoE من Amcrest وReolink بأكثر دعم متسق ومؤكد لـ RTSP + ONVIF، ما يجعلها الكاميرات الأكثر توافقًا مع Frigate في هذه الصفحة. [الاطلاع على خط PoE الحالي من Amcrest](https://amcrest.com/ip-cameras/poe-cameras.html).' },
-          { q: 'ما الكاميرات التي تدعم RTSP؟', a: 'تدعم RTSP كل من Reolink (جميع طرازات PoE/Wi-Fi الحالية) وAmcrest (خط PoE بالكامل) وAqara Camera Hub G5 Pro (مؤكد). لا يعرض UniFi وEufy بثًا مفتوحًا لـ RTSP.' },
-          { q: 'ما الكاميرات التي تدعم ONVIF؟', a: 'تؤكد كل من Amcrest (Profile S/T، وG/M في بعض الطرازات) وReolink (Profile S) دعم ONVIF. يستخدم UniFi بروتوكوله الخاص؛ ولا يمتلك Eufy دعمًا رسميًا لـ ONVIF؛ ولا يدعم G5 Pro من Aqara ONVIF (RTSP فقط).' },
+          { q: 'ما الكاميرات التي تدعم RTSP؟', a: 'تدعم RTSP كل من Reolink (جميع طرازات PoE/Wi-Fi الحالية) وAmcrest (خط PoE بالكامل) وAqara Camera Hub G5 Pro (مؤكد). يوفر UniFi Protect بث RTSPS عبر وحدة تحكمه. أما في Eufy فيعتمد RTSP على طراز الكاميرا والبرنامج الثابت.' },
+          { q: 'ما الكاميرات التي تدعم ONVIF؟', a: 'تؤكد كل من Amcrest (Profile S/T، وG/M في بعض الطرازات) وReolink (Profile S) دعم ONVIF. توفر كاميرات UniFi بث RTSPS عبر وحدة تحكم Protect بدلًا من مخرج ONVIF؛ ولم نجد دعمًا رسميًا لـ ONVIF لدى Eufy؛ ولا يدعم G5 Pro من Aqara ONVIF (RTSP فقط).' },
           { q: 'هل يعمل Reolink مع Home Assistant؟', a: 'نعم — عبر بث RTSP الخاص به (من خلال Frigate أو تكامل عام للكاميرا) أو تكامل Reolink الخاص مع Home Assistant لطرازات مختارة؛ تحقق من التوافق الحالي لطرازك المحدد قبل الشراء.' },
           { q: 'هل يعمل Reolink مع Frigate؟', a: 'نعم — تم تأكيد RTSP على جميع طرازات Reolink PoE/Wi-Fi الحالية، وهو المتطلب الأساسي لـ Frigate.' },
-          { q: 'هل UniFi Protect محلي بالكامل؟', a: 'التسجيل والمشاهدة الأساسية محلية بالكامل — إذ تسجّل كل كاميرا على جهاز NVR محلي دون رسوم متكررة — لكن بروتوكول الكاميرا نفسه خاص وليس RTSP/ONVIF مفتوحًا، وبعض ميزات الإعداد/التطبيق مرتبطة بالسحابة. [التحقق من السعر الحالي لـ UNVR](https://store.ui.com/us/en/products/unvr).' },
-          { q: 'هل Eufy محلي فعلًا؟', a: 'التخزين محلي بالفعل (حتى 16 تيرابايت على HomeBase، دون رسوم شهرية)، لكن لا يوجد بروتوكول بث مفتوح رسمي — "المحلي" هنا يعني التخزين المحلي، وليس الوصول إلى البث المحلي لبرامج طرف ثالث مثل Frigate.' },
+          { q: 'هل UniFi Protect محلي بالكامل؟', a: 'التسجيل والمشاهدة الأساسية محلية بالكامل — إذ تسجّل كل كاميرا على جهاز NVR محلي دون رسوم متكررة — وتوفر وحدة التحكم بث RTSPS لأدوات مثل Frigate وHome Assistant. وبعض ميزات الإعداد/التطبيق مرتبطة بالسحابة. [التحقق من السعر الحالي لـ UNVR](https://store.ui.com/us/en/products/unvr).' },
+          { q: 'هل Eufy محلي فعلًا؟', a: 'التخزين محلي بالفعل (حتى 16 تيرابايت على HomeBase، دون رسوم شهرية)، لكن البث محدود: يعتمد RTSP على طراز الكاميرا والبرنامج الثابت. "المحلي" هنا يعني التخزين المحلي في المقام الأول.' },
           { q: 'هل يمكن لهذه الكاميرات العمل دون اتصال بالإنترنت؟', a: 'نعم، بمجرد إعدادها — يعمل التخزين المحلي وكشف Frigate القائم على RTSP بالكامل على الشبكة المحلية. لا يزال الإعداد الأولي وتحديثات البرنامج الثابت لمعظم العلامات التجارية يتطلبان اتصالًا بالإنترنت مرة واحدة على الأقل.' },
           { q: 'ما أفضل كاميرا PoE لإعداد NVR محلي؟', a: 'خط PoE من Amcrest، نظرًا لدعمه الواسع لـ ONVIF Profile S/T مع برامج NVR من طرف ثالث (Blue Iris، Synology Surveillance Station)، أو Reolink إذا كنت تفضل اقترانًا أبسط جاهزًا للاستخدام مع NVR.' },
           { q: 'كم مساحة تخزين أحتاجها لأربع كاميرات 4K؟', a: 'حوالي 1–4 تيرابايت لأسبوع إلى أسبوعين من التسجيل المستمر بدقة 4K، حسب الترميز (يستخدم H.265 مساحة أقل بكثير من H.264)، ومعدل الإطارات، ومدى اعتمادك على التسجيل عند الحركة فقط مقابل التسجيل المستمر — حدّد مساحة التخزين بعد اختبار إعداداتك الفعلية، وليس بناءً على رقم عام.' },
@@ -3462,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: 'كاميرا أمان محلية' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3474,8 +3474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: 'ما الكاميرا التي تعمل دون اشتراك؟', acceptedAnswer: { '@type': 'Answer', text: 'تدعم كل من Reolink وAmcrest وUniFi Protect وEufy وAqara Camera Hub G5 Pro التسجيل المحلي دون اشتراك إلزامي.' } },
         { '@type': 'Question', name: 'ما أفضل كاميرا لـ Frigate؟', acceptedAnswer: { '@type': 'Answer', text: 'تتمتع خطوط PoE من Amcrest وReolink بأكثر دعم متسق ومؤكد لـ RTSP + ONVIF.' } },
-        { '@type': 'Question', name: 'هل UniFi Protect محلي بالكامل؟', acceptedAnswer: { '@type': 'Answer', text: 'التسجيل والمشاهدة الأساسية محلية بالكامل، لكن بروتوكول الكاميرا خاص وليس RTSP/ONVIF مفتوحًا.' } },
-        { '@type': 'Question', name: 'هل Eufy محلي فعلًا؟', acceptedAnswer: { '@type': 'Answer', text: 'التخزين محلي بالفعل دون رسوم شهرية، لكن لا يوجد بروتوكول بث مفتوح لبرامج طرف ثالث مثل Frigate.' } },
+        { '@type': 'Question', name: 'هل UniFi Protect محلي بالكامل؟', acceptedAnswer: { '@type': 'Answer', text: 'التسجيل والمشاهدة الأساسية محلية بالكامل، وتوفر وحدة تحكم Protect بث RTSPS لأدوات مثل Frigate وHome Assistant.' } },
+        { '@type': 'Question', name: 'هل Eufy محلي فعلًا؟', acceptedAnswer: { '@type': 'Answer', text: 'التخزين محلي بالفعل دون رسوم شهرية، لكن وصول برامج مثل Frigate عبر RTSP يعتمد على طراز الكاميرا والبرنامج الثابت.' } },
         { '@type': 'Question', name: 'هل أحتاج إلى Coral TPU من أجل Frigate في 2026؟', acceptedAnswer: { '@type': 'Answer', text: 'لا — يوجّه Frigate الآن المستخدمين الجدد نحو مسرّعات Hailo أو وحدة iGPU من Intel المدمجة في الجهاز المضيف بدلًا من Google Coral.' } },
       ],
     },
@@ -3505,20 +3505,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '구독 없는 보안 카메라 2027',
     ],
     leadAnswerBlock:
-      '**Reolink의 현재 PoE 라인은 2026년 전반적으로 가장 뛰어난 로컬 보안 카메라입니다 — 현재 모든 PoE 및 Wi-Fi 모델에서 RTSP와 ONVIF Profile S가 확인되었고, 로컬 SD/NVR 녹화에 구독이 필요 없으며, 가격은 약 80달러(RLC-810A)부터 299.99달러(트리플 렌즈 OMVI 3i PoE)까지입니다.** Amcrest의 PoE 라인(약 100~200달러)은 DIY Frigate/NVR 구축에 있어 타사 ONVIF Profile S/T/G/M 지원이 가장 폭넓습니다. Ubiquiti의 UniFi Protect + UNVR(199~499달러)은 완전한 로컬 녹화를 갖춘 최고의 프리미엄 생태계지만, 개방형 RTSP가 아닌 독자 프로토콜을 사용합니다. Eufy의 HomeBase 3(약 150달러)는 가장 간단한 로컬 저장소 구성이지만 개방형 스트리밍 프로토콜이 없습니다. Aqara의 Camera Hub G5 Pro PoE(약 200달러)는 내장 Zigbee/Thread 허브를 추가하지만, Home Assistant의 네이티브 Matter 통합은 현재 제한적입니다 — 대신 RTSP/Frigate로 연결하세요.',
+      '**Reolink의 현재 PoE 라인은 2026년 전반적으로 가장 뛰어난 로컬 보안 카메라입니다 — 현재 모든 PoE 및 Wi-Fi 모델에서 RTSP와 ONVIF Profile S가 확인되었고, 로컬 SD/NVR 녹화에 구독이 필요 없으며, 가격은 약 80달러(RLC-810A)부터 299.99달러(트리플 렌즈 OMVI 3i PoE)까지입니다.** Amcrest의 PoE 라인(약 100~200달러)은 DIY Frigate/NVR 구축에 있어 타사 ONVIF Profile S/T/G/M 지원이 가장 폭넓습니다. Ubiquiti의 UniFi Protect + UNVR(199~499달러)은 완전한 로컬 녹화를 갖춘 최고의 프리미엄 생태계지만, Frigate에서는 Protect 콘솔의 RTSPS 스트림을 통해서만 사용할 수 있습니다. Eufy의 HomeBase 3(약 150달러)는 가장 간단한 로컬 저장소 구성이지만 공식적이고 일반적인 RTSP/ONVIF 지원은 확인하지 못했습니다. Aqara의 Camera Hub G5 Pro PoE(약 200달러)는 내장 Zigbee/Thread 허브를 추가하지만, Home Assistant의 네이티브 Matter 통합은 현재 제한적입니다 — 대신 RTSP/Frigate로 연결하세요.',
     quickAnswerTop: {
       ko: {
         question: '구독 없이 Home Assistant와 Frigate에 로컬로 연동되는 보안 카메라는?',
         answer:
-          'Reolink의 PoE 라인(RLC-810A/RLC-820A, 약 80~90달러, 그리고 더 새로운 트리플 렌즈 OMVI 3i PoE, 299.99달러)과 Amcrest의 PoE 라인(약 100~200달러)은 모두 현재 모델에서 RTSP 및 ONVIF 지원이 확인되었으며, 이를 통해 Frigate는 구독 없이 카메라 피드를 직접 가져와 로컬 AI 감지를 수행할 수 있습니다. Ubiquiti의 UniFi Protect는 각 카메라를 로컬 NVR(UNVR Instant 199달러, UNVR 299달러, UNVR Pro 499달러)에 녹화하며 지속적인 요금이 없지만, 개방형 RTSP 대신 자체 프로토콜을 사용하여 Frigate용으로 설계되지 않았습니다. Eufy의 HomeBase 3(약 150달러)는 월 요금 없이 로컬로 영상을 저장하지만 공식 RTSP/ONVIF 내보내기가 없습니다. Aqara의 Camera Hub G5 Pro PoE(약 200달러)는 RTSP와 로컬 eMMC/NAS 저장소를 지원하지만, Home Assistant Matter 통합은 이 가이드 조사 시점의 Home Assistant 커뮤니티 보고에 따르면 현재 매우 제한된 기능만 제공합니다. 진정한 Frigate 구축을 위해서는 Reolink나 Amcrest가 확인된 선택지입니다. RTSP/ONVIF 지원은 출시 후 변경될 수 있으므로 구매 전에 정확한 모델의 최신 펌웨어 정보를 확인하세요.',
+          'Reolink의 PoE 라인(RLC-810A/RLC-820A, 약 80~90달러, 그리고 더 새로운 트리플 렌즈 OMVI 3i PoE, 299.99달러)과 Amcrest의 PoE 라인(약 100~200달러)은 모두 현재 모델에서 RTSP 및 ONVIF 지원이 확인되었으며, 이를 통해 Frigate는 구독 없이 카메라 피드를 직접 가져와 로컬 AI 감지를 수행할 수 있습니다. Ubiquiti의 UniFi Protect는 각 카메라를 로컬 NVR(UNVR Instant 199달러, UNVR 299달러, UNVR Pro 499달러)에 녹화하며 지속적인 요금이 없지만, Protect 콘솔은 Frigate가 go2rtc로 읽을 수 있는 RTSPS 스트림을 제공합니다. 사용할 수는 있지만 독립형 RTSP 카메라보다 설정이 더 필요합니다. Eufy의 HomeBase 3(약 150달러)는 월 요금 없이 로컬로 영상을 저장하지만 공식적이고 일반적인 RTSP/ONVIF 지원은 확인하지 못했습니다. Aqara의 Camera Hub G5 Pro PoE(약 200달러)는 RTSP와 로컬 eMMC/NAS 저장소를 지원하지만, Home Assistant Matter 통합은 이 가이드 조사 시점의 Home Assistant 커뮤니티 보고에 따르면 현재 매우 제한된 기능만 제공합니다. 진정한 Frigate 구축을 위해서는 Reolink나 Amcrest가 확인된 선택지입니다. RTSP/ONVIF 지원은 출시 후 변경될 수 있으므로 구매 전에 정확한 모델의 최신 펌웨어 정보를 확인하세요.',
         bullets: [
           '지금 바로 Frigate 사용 가능: Reolink PoE 라인과 Amcrest PoE 라인 — 둘 다 현재 모델에서 RTSP + ONVIF 확인',
-          '완전한 로컬 녹화, 독자 프로토콜: UniFi Protect(로컬 NVR, 지속 요금 없음, 다만 개방형 RTSP 아님)',
-          '로컬 저장소, 폐쇄형 스트리밍: Eufy HomeBase 3(약 150달러, 월 요금 없음, 공식 RTSP/ONVIF 없음)',
+          '완전한 로컬 녹화, 콘솔 기반 스트림: UniFi Protect(로컬 NVR, 지속 요금 없음, Protect 콘솔을 통한 RTSPS)',
+          '로컬 저장소, 제한적 스트리밍: Eufy HomeBase 3(약 150달러, 월 요금 없음, RTSP는 카메라 모델과 펌웨어에 따라 다름)',
           '한 기기에 담긴 스마트홈 허브: Aqara Camera Hub G5 Pro PoE(약 200달러) — 현재로서는 Matter 대신 RTSP/Frigate 사용',
           '구매 전 항상 정확한 모델/펌웨어의 RTSP/ONVIF 지원 여부를 확인 — 제조사가 출시 후 변경할 수 있음',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3545,7 +3545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '2026년 Home Assistant와 Frigate에 가장 적합한 로컬 보안 카메라는 Reolink와 Amcrest의 PoE 라인입니다 — 둘 다 필수 구독 없이 RTSP/ONVIF 지원과 로컬 녹화를 확인했으며, 독자 프로토콜의 UniFi Protect, 폐쇄형 스트리밍의 Eufy, 현재 Home Assistant Matter 지원이 제한적인 Aqara G5 Pro와는 다릅니다.' },
+      { type: 'one-sentence', content: '2026년 Home Assistant와 Frigate에 가장 적합한 로컬 보안 카메라는 Reolink와 Amcrest의 PoE 라인입니다 — 둘 다 필수 구독 없이 RTSP/ONVIF 지원과 로컬 녹화를 확인했으며, 자체 콘솔로만 스트림을 제공하는 UniFi Protect, 일부 구성에서만 RTSP가 되는 Eufy, 현재 Home Assistant Matter 지원이 제한적인 Aqara G5 Pro와는 다릅니다.' },
       { type: 'plain-terms', content: '"로컬"은 네 가지 다른 의미를 가질 수 있습니다: 영상이 로컬에 저장되는 것, 클라우드 없이 실시간 영상을 직접 가져올 수 있는 것, AI 감지가 자체 하드웨어에서 실행되는 것, 제조사 계정 없이 일상적으로 조작할 수 있는 것입니다. 카메라는 이 중 일부만 갖추고 다른 것은 갖추지 못할 수 있습니다 — 이 가이드는 모호한 "로컬" 라벨 대신 각 브랜드를 이 네 가지 항목에서 별도로 평가합니다.' },
     ],
     sections: {
@@ -3555,9 +3555,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '전반적으로 최고: Reolink PoE 라인(RLC-810A/RLC-820A, 약 80~90달러) — RTSP + ONVIF 확인, 구독 불필요, 트리플 렌즈 OMVI 3i PoE는 약 300달러',
-          '최고의 프리미엄 생태계: UniFi Protect + UNVR(199~499달러) — 완전한 로컬 NVR이지만 독자 프로토콜로 개방형 RTSP 아님',
+          '최고의 프리미엄 생태계: UniFi Protect + UNVR(199~499달러) — 완전한 로컬 NVR이지만 RTSPS 스트림은 자체 콘솔을 통해서만 제공',
           '최고의 개방형 IP 카메라/DIY 구축: Amcrest PoE 라인(약 100~200달러) — 가장 폭넓은 ONVIF Profile S/T/G/M 지원, Frigate에 가장 친화적',
-          '최고의 간편한 로컬 저장소 구성: Eufy HomeBase 3(약 150달러) — 가장 간단한 설정, 개방형 RTSP/ONVIF 없음, Frigate용으로 설계되지 않음',
+          '최고의 간편한 로컬 저장소 구성: Eufy HomeBase 3(약 150달러) — 가장 간단한 설정, Frigate에서 안정적으로 쓸 RTSP/ONVIF 없음',
           'Aqara Camera Hub G5 Pro PoE(약 200달러) — 내장 Zigbee/Thread 허브를 갖췄지만 RTSP/Frigate로 연결해야 함 — Home Assistant의 네이티브 Matter 카메라 지원은 현재 제한적',
           '이는 단품 구매가 아니라 시스템 차원의 결정입니다 — 카메라와 PoE 스위치, 저장소, Frigate 호환 기기; 아래의 다중 카메라 번들과 하드웨어 가이드 참조',
         ],
@@ -3565,15 +3565,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickPicks: {
         id: 'quick-picks',
         title: '빠른 추천',
-        content: '**"로컬 저장소"와 "로컬 스트리밍"은 같은 것이 아닙니다 — 카메라가 로컬로 녹화하면서도 실시간 시청을 위해서는 여전히 제조사 앱을 요구할 수 있습니다.** 아래의 각 내용은 이번 업데이트를 위해 최신 제조사 자료와 대조하여 확인되었습니다. 지원 여부는 출시 후 변경될 수 있으므로 구매 전에 정확한 모델/펌웨어를 확인하세요.',
+        content: '**"로컬 저장소"와 "로컬 스트리밍"은 같은 것이 아닙니다 — 카메라가 로컬로 녹화하면서도 실시간 시청을 위해서는 여전히 제조사 앱을 요구할 수 있습니다.** 아래 비교는 제조사 및 프로젝트 문서를 바탕으로 합니다. 지원 여부는 출시 후 변경될 수 있으므로 구매 전에 정확한 모델/펌웨어를 확인하세요.',
         itemHeadings: true,
         columns: ['카메라 / 시스템', '최적 용도', '로컬 녹화', 'RTSP / ONVIF', 'Frigate 적합도', '구독'],
         rows: [
           { '카메라 / 시스템': 'Reolink RLC-810A / RLC-820A(PoE)', '최적 용도': '전반적으로 최고, 저렴한 PoE', '로컬 녹화': 'SD 카드 + 선택적 로컬 NVR — 구독 불필요', 'RTSP / ONVIF': '현재 모든 PoE/Wi-Fi 모델에서 RTSP 확인; ONVIF Profile S 확인', 'Frigate 적합도': '강함 — 안정적인 PoE 스트림, RTSP 확인됨', '구독': '불필요; 선택적 클라우드 애드온 존재' },
           { '카메라 / 시스템': 'Reolink OMVI 3i PoE(트리플 렌즈)', '최적 용도': '넓은 다각도 커버리지, 온디바이스 AI', '로컬 녹화': 'SD/로컬 녹화, 온디바이스 AI(ReoNeura)', 'RTSP / ONVIF': 'RTSP 확인; 구매 전 렌즈/펌웨어별로 ONVIF 확인 필요 — 최신 모델', 'Frigate 적합도': '가능하지만 우선 최신 펌웨어 정보를 확인할 것', '구독': '로컬 녹화에는 불필요' },
-          { '카메라 / 시스템': 'UniFi Protect(UNVR / UNVR Pro)', '최적 용도': '프리미엄, 중앙 관리형 생태계', '로컬 녹화': '각 카메라가 기본적으로 로컬 NVR에 녹화', 'RTSP / ONVIF': '독자 UniFi 프로토콜 — ONVIF 아님, 네이티브 RTSP 내보내기 없음', 'Frigate 적합도': '약함 — 타사 스트림 접근용으로 설계되지 않음', '구독': '핵심 Protect 기능에는 불필요' },
+          { '카메라 / 시스템': 'UniFi Protect(UNVR / UNVR Pro)', '최적 용도': '프리미엄, 중앙 관리형 생태계', '로컬 녹화': '각 카메라가 기본적으로 로컬 NVR에 녹화', 'RTSP / ONVIF': 'Protect 콘솔을 통한 RTSPS, ONVIF 출력 없음', 'Frigate 적합도': 'go2rtc로 가능, 추가 설정 필요', '구독': '핵심 Protect 기능에는 불필요' },
           { '카메라 / 시스템': 'Amcrest PoE 라인(IP8M 시리즈)', '최적 용도': '개방형 IP 카메라 / DIY NVR 구축', '로컬 녹화': 'SD + 타사 NVR(Blue Iris, Synology, Frigate)', 'RTSP / ONVIF': 'ONVIF Profile S/T(일부 모델은 G/M); RTSP 개방형', 'Frigate 적합도': '강함 — 이 목록 중 타사 지원이 가장 폭넓음', '구독': '불필요' },
-          { '카메라 / 시스템': 'Eufy HomeBase 3(S380) + 카메라', '최적 용도': '가장 간편한 로컬 저장소 구성, 비기술자용', '로컬 녹화': 'HomeBase의 로컬 저장소, 최대 16TB까지 확장 가능', 'RTSP / ONVIF': '공식 개방형 RTSP/ONVIF 없음 — 폐쇄형 앱 생태계', 'Frigate 적합도': 'Frigate 통합용으로 설계되지 않음', '구독': '선택적 클라우드 백업만; 핵심 로컬 저장소는 무료' },
+          { '카메라 / 시스템': 'Eufy HomeBase 3(S380) + 카메라', '최적 용도': '가장 간편한 로컬 저장소 구성, 비기술자용', '로컬 녹화': 'HomeBase의 로컬 저장소, 최대 16TB까지 확장 가능', 'RTSP / ONVIF': '공식 ONVIF 미확인, RTSP는 일부 모델', 'Frigate 적합도': '안정적이지 않음, 모델 확인 필요', '구독': '선택적 클라우드 백업만; 핵심 로컬 저장소는 무료' },
           { '카메라 / 시스템': 'Aqara Camera Hub G5 Pro(PoE)', '최적 용도': '깊이 있는 Zigbee/Thread 스마트홈 통합', '로컬 녹화': '내장 32GB eMMC + SMB NAS 지원', 'RTSP / ONVIF': 'RTSP 지원; ONVIF 없음; Home Assistant Matter 카메라 지원 현재 제한적', 'Frigate 적합도': '현재 RTSP + Frigate로 가능, Matter로는 아직 아님', '구독': '로컬 저장소에는 불필요' },
         ],
       },
@@ -3604,7 +3604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 제어: 제조사 계정이 필수가 아니어도 로컬 네트워크에서만 카메라를 보고, 설정하고, 관리할 수 있습니다.',
           '레벨 4 — 진정한 로컬: 로컬 저장소 그리고 로컬 스트리밍(RTSP/ONVIF) 그리고 필수 클라우드 계정 없이 동작. 예: Reolink PoE 라인, Amcrest PoE 라인.',
           '레벨 3 — 대체로 로컬: 로컬 저장소와 안정적인 로컬 녹화가 가능하지만, 콘솔/앱에는 여전히 클라우드 연동 계정 요소가 있음. 예: UniFi Protect.',
-          '레벨 2 — 하이브리드: 로컬 저장소는 잘 작동하지만, 개방형 스트리밍 프로토콜이 없거나 타사 접근이 현재 제한적임. 예: Aqara G5 Pro(RTSP는 작동하지만 Home Assistant의 Matter 카메라 지원이 제한적), Eufy(로컬 저장소는 강력하지만 개방형 RTSP 없음).',
+          '레벨 2 — 하이브리드: 로컬 저장소는 잘 작동하지만, 개방형 스트리밍 프로토콜이 없거나 타사 접근이 현재 제한적임. 예: Aqara G5 Pro(RTSP는 작동하지만 Home Assistant의 Matter 카메라 지원이 제한적), Eufy(로컬 저장소는 강력하지만 RTSP는 일부 구성만).',
           '레벨 1 — 클라우드 우선: 로컬 저장소가 있어도 백업 기능 정도에 불과하며, 주요 접근 경로는 제조사 앱/클라우드. 이 페이지에서는 주요 선택지로 다루지 않음.',
         ],
       },
@@ -3682,9 +3682,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '가격: UNVR Instant 199달러(PoE, 로컬 저장소, 입문형 NVR); UNVR 299달러(4베이, 최대 18대의 4K 카메라); UNVR Pro 499달러(7베이, 최대 24대의 4K 카메라)',
           '로컬 녹화 확인됨 — 핵심 Protect 기능에 필수 클라우드 구독 불필요',
-          '트레이드오프: UniFi 카메라는 개방형 RTSP/ONVIF가 아닌 Ubiquiti 자체 프로토콜을 사용합니다 — Frigate와 같은 타사 소프트웨어는 Reolink나 Amcrest처럼 스트림을 직접 가져올 수 없습니다',
-          '최적 대상: 많은 카메라를 하나의 콘솔로 관리하고 싶고 이미 UniFi 네트워크에 투자한 구매자 — 주된 목표가 DIY Frigate 구축이라면 최선의 선택이 아님',
-          '피해야 할 경우: Frigate를 위해 RTSP/ONVIF가 특별히 필요한 경우 — 대신 Reolink나 Amcrest를 선택하세요',
+          '트레이드오프: 스트림은 독립형 카메라가 아니라 Protect 콘솔에서 나옵니다. Frigate는 go2rtc를 통해 RTSPS로 읽으며([Frigate 카메라 문서](https://docs.frigate.video/configuration/camera_specific)), [Home Assistant UniFi Protect 통합](https://www.home-assistant.io/integrations/unifiprotect/)도 같은 스트림을 사용합니다',
+          '최적 대상: 많은 카메라를 하나의 콘솔로 관리하고 싶고 이미 UniFi 네트워크에 투자한 구매자 — 주된 목표가 DIY Frigate 구축이라면 가장 간편한 선택은 아님',
+          '피해야 할 경우: Protect 콘솔 없이 Frigate로 RTSP/ONVIF를 보내는 카메라가 필요한 경우 — 대신 Reolink나 Amcrest를 선택하세요',
         ],
         affiliateLinks: [
           { label: 'UNVR 현재 가격 확인', url: 'https://store.ui.com/us/en/products/unvr', productName: 'Ubiquiti UNVR', productCategory: '네트워크 비디오 레코더', priceRange: '199~499달러' },
@@ -3708,10 +3708,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       eufy: {
         id: 'eufy',
         title: 'Eufy — 최고의 간편한 로컬 저장소 구성',
-        content: '**Eufy는 다른 어떤 설정도 하지 않고 로컬 녹화를 원하는 구매자에게 최고의 간편한 로컬 저장소 옵션입니다 — 로컬 등급: 레벨 2(강력한 로컬 저장소, 개방형 스트리밍 없음).** Eufy의 "로컬" 명성은 저장소에서 비롯됩니다: HomeBase 3(S380, 약 150달러)는 Eufy 자체 제품 페이지와 현재 소매 정보에서 확인된 대로, 핵심 기능에 월 요금 없이 최대 16TB의 로컬 확장형 저장소에 영상을 저장합니다. Eufy가 제공하지 않는 것은 개방형 스트리밍 프로토콜입니다 — 공식 RTSP나 ONVIF 내보내기가 없어, Frigate와 Home Assistant는 Reolink나 Amcrest처럼 피드를 직접 가져올 수 없습니다.',
+        content: '**Eufy는 다른 어떤 설정도 하지 않고 로컬 녹화를 원하는 구매자에게 최고의 간편한 로컬 저장소 옵션입니다 — 로컬 등급: 레벨 2(강력한 로컬 저장소, 스트리밍은 제한적).** Eufy의 "로컬" 명성은 저장소에서 비롯됩니다: HomeBase 3(S380, 약 150달러)는 Eufy 자체 제품 페이지와 현재 소매 정보에서 확인된 대로, 핵심 기능에 월 요금 없이 최대 16TB의 로컬 확장형 저장소에 영상을 저장합니다. 약점은 스트리밍입니다. HomeBase 3 구성에 대한 공식적이고 일반적인 RTSP 또는 ONVIF 지원은 확인하지 못했습니다. RTSP 사용 가능 여부는 카메라 모델과 펌웨어에 따라 다른 것으로 보이므로, Reolink나 Amcrest처럼 Frigate에서 쓸 수 있다고 기대하지 마세요.',
         items: [
           '로컬 저장소: 강력함 — HomeBase 3(약 150달러), 최대 16TB까지 확장 가능, 영상을 로컬에 녹화하고 검토하는 데 월 요금 불필요',
-          '개방형 스트리밍: 약함 — 공식 RTSP/ONVIF가 없어 타사 소프트웨어(Frigate, Blue Iris)가 피드에 직접 접근할 수 없음',
+          '개방형 스트리밍: 약함 — RTSP는 일부 모델과 펌웨어 버전에서만 되는 것으로 보이므로, Frigate나 Blue Iris를 계획하기 전에 본인 구성에서 확인할 것',
           '오프사이트 백업을 위한 선택적 클라우드 백업 플랜(약 월 14달러)이 존재하지만, 이는 진정으로 선택 사항이며 핵심 로컬 녹화는 이것 없이도 작동합니다',
           '최적 대상: 즉시 사용 시 로컬에서 단순히 잘 작동하기를 원하고 Frigate/Home Assistant 카메라 통합이 필요 없는 구매자',
           '피해야 할 경우: 목표가 Frigate 감지 파이프라인이라면 — 대신 Reolink나 Amcrest를 선택하세요',
@@ -3744,9 +3744,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '제품': 'Reolink PoE 라인', '리서치 평가': '9.2/10(리서치 기반, 랩 테스트 아님)', '이유': '거의 모든 모델에서 RTSP + ONVIF 확인, 로컬 녹화에 구독 불필요, 폭넓은 용도와 가격대' },
           { '제품': 'Amcrest PoE 라인', '리서치 평가': '9.0/10(리서치 기반, 랩 테스트 아님)', '이유': '가장 깊은 타사 ONVIF/RTSP 지원, Frigate에 가장 친화적이지만 단일 앱 경험은 다소 덜 세련됨' },
-          { '제품': 'UniFi Protect(UNVR)', '리서치 평가': '8.6/10(리서치 기반, 랩 테스트 아님)', '이유': '완전한 로컬 NVR과 강력한 생태계지만, 독자 프로토콜이 Frigate/타사 사용을 제한함' },
+          { '제품': 'UniFi Protect(UNVR)', '리서치 평가': '8.6/10(리서치 기반, 랩 테스트 아님)', '이유': '완전한 로컬 NVR과 강력한 생태계지만, 스트림이 Protect 콘솔을 거치므로 Frigate 설정이 더 필요함' },
           { '제품': 'Aqara G5 Pro PoE', '리서치 평가': '8.2/10(리서치 기반, 랩 테스트 아님)', '이유': '강력한 로컬 저장소와 스마트홈 허브 기능을 갖췄지만, 현재 제한적인 Home Assistant Matter 카메라 지원이 발목을 잡음' },
-          { '제품': 'Eufy HomeBase 3', '리서치 평가': '7.6/10(리서치 기반, 랩 테스트 아님)', '이유': '최고 수준의 로컬 설정 용이성을 갖췄지만, 개방형 스트리밍 프로토콜이 없어 폐쇄형 생태계에 갇힘' },
+          { '제품': 'Eufy HomeBase 3', '리서치 평가': '7.6/10(리서치 기반, 랩 테스트 아님)', '이유': '최고 수준의 로컬 설정 용이성을 갖췄지만, 타사 소프트웨어로의 스트리밍은 제한적이며 모델에 따라 다름' },
         ],
       },
       subscriptionCost: {
@@ -3806,7 +3806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       buyingChecklist: {
         id: 'buying-checklist',
         title: '구매 체크리스트',
-        content: '구매 전에 마케팅 문구가 아니라 제조사의 현재 사양서나 문서를 통해 정확한 모델에 대해 다음 각 항목을 확인하세요.',
+        content: '설치 전에 해당 지역의 개인정보 보호 규정을 확인하세요. 이웃, 공용 공간, 공공장소 촬영은 제한될 수 있습니다(법률 자문이 아닙니다). 구매 전에 마케팅 문구가 아니라 제조사의 현재 사양서나 문서를 통해 정확한 모델에 대해 다음 각 항목을 확인하세요.',
         items: [
           '정확한 모델의 RTSP 지원 확인',
           'ONVIF 지원 확인(유용하나 필수는 아님)',
@@ -3832,7 +3832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '범주': '최고의 프리미엄 시스템', '선택': 'UniFi Protect(UNVR)', '이유': '완전한 로컬 NVR, 최고의 중앙 집중형 다중 카메라 관리' },
           { '범주': '최고의 개방형 IP 카메라 방식', '선택': 'Amcrest PoE 라인', '이유': '가장 깊은 ONVIF/RTSP 지원, Frigate에 가장 친화적' },
           { '범주': '최고의 스마트홈 통합', '선택': 'Aqara Camera Hub G5 Pro(PoE)', '이유': '내장 Zigbee/Thread 허브 — 지금 바로 RTSP/Frigate로 연결 가능' },
-          { '범주': '최고의 간편한 로컬 저장소 시스템', '선택': 'Eufy HomeBase 3', '이유': '가장 간단한 로컬 설정, 별도 구성 불필요, Frigate용으로 설계되지 않음' },
+          { '범주': '최고의 간편한 로컬 저장소 시스템', '선택': 'Eufy HomeBase 3', '이유': '가장 간단한 로컬 설정, 별도 구성 불필요, Frigate 연동은 안정적이지 않음' },
         ],
       },
       faqSection: {
@@ -3841,12 +3841,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '구독 없이 작동하는 카메라는?', a: 'Reolink, Amcrest, UniFi Protect, Eufy, Aqara Camera Hub G5 Pro 모두 기본 사용에 필수 구독 없이 로컬 녹화를 지원합니다 — 구매 전 해당 모델의 현재 약관을 확인하세요. [Reolink 현재 가격 확인](https://reolink.com/product/rlc-810a/).' },
           { q: 'Frigate에 가장 좋은 카메라는?', a: 'Amcrest와 Reolink의 PoE 라인은 RTSP + ONVIF 지원이 가장 일관되게 확인되어, 이 페이지에서 Frigate에 가장 친화적인 카메라입니다. [Amcrest의 현재 PoE 라인업 확인](https://amcrest.com/ip-cameras/poe-cameras.html).' },
-          { q: 'RTSP를 지원하는 카메라는?', a: 'Reolink(현재 모든 PoE/Wi-Fi 모델), Amcrest(전체 PoE 라인), Aqara Camera Hub G5 Pro(확인됨)가 RTSP를 지원합니다. UniFi와 Eufy는 개방형 RTSP 스트림을 노출하지 않습니다.' },
-          { q: 'ONVIF를 지원하는 카메라는?', a: 'Amcrest(Profile S/T, 일부 모델은 G/M)와 Reolink(Profile S)가 ONVIF 지원을 확인했습니다. UniFi는 자체 독자 프로토콜을 사용하며, Eufy는 공식 ONVIF가 없고, Aqara G5 Pro는 ONVIF를 지원하지 않습니다(RTSP만 지원).' },
+          { q: 'RTSP를 지원하는 카메라는?', a: 'Reolink(현재 모든 PoE/Wi-Fi 모델), Amcrest(전체 PoE 라인), Aqara Camera Hub G5 Pro(확인됨)가 RTSP를 지원합니다. UniFi Protect는 콘솔을 통해 RTSPS 스트림을 제공합니다. Eufy의 RTSP는 카메라 모델과 펌웨어에 따라 다릅니다.' },
+          { q: 'ONVIF를 지원하는 카메라는?', a: 'Amcrest(Profile S/T, 일부 모델은 G/M)와 Reolink(Profile S)가 ONVIF 지원을 확인했습니다. UniFi 카메라는 ONVIF 출력 대신 Protect 콘솔을 통해 RTSPS를 제공하고, Eufy의 공식 ONVIF 지원은 확인하지 못했으며, Aqara G5 Pro는 ONVIF를 지원하지 않습니다(RTSP만 지원).' },
           { q: 'Reolink는 Home Assistant와 작동하나요?', a: '네 — RTSP 스트림(Frigate나 일반 카메라 통합을 통해) 또는 일부 모델용 Reolink 자체 Home Assistant 통합을 통해 작동합니다. 구매 전 해당 모델의 현재 호환성을 확인하세요.' },
           { q: 'Reolink는 Frigate와 작동하나요?', a: '네 — 현재 모든 PoE/Wi-Fi Reolink 모델에서 RTSP가 확인되었으며, 이는 Frigate의 핵심 요건입니다.' },
-          { q: 'UniFi Protect는 완전히 로컬인가요?', a: '녹화와 핵심 시청은 완전히 로컬입니다 — 각 카메라는 지속적인 요금 없이 로컬 NVR에 녹화됩니다 — 하지만 카메라 프로토콜 자체는 독자적이며 개방형 RTSP/ONVIF가 아니고, 일부 설정/앱 기능은 클라우드와 연동됩니다. [UNVR 현재 가격 확인](https://store.ui.com/us/en/products/unvr).' },
-          { q: 'Eufy는 정말로 로컬인가요?', a: '저장소는 진정으로 로컬입니다(HomeBase에서 최대 16TB, 월 요금 없음)만, 공식 개방형 스트리밍 프로토콜이 없습니다 — 여기서 "로컬"은 로컬 저장소를 의미하며, Frigate와 같은 타사 소프트웨어를 위한 로컬 스트리밍 접근을 의미하지 않습니다.' },
+          { q: 'UniFi Protect는 완전히 로컬인가요?', a: '녹화와 핵심 시청은 완전히 로컬입니다 — 각 카메라는 지속적인 요금 없이 로컬 NVR에 녹화됩니다 — 콘솔은 Frigate와 Home Assistant 같은 도구에 RTSPS 스트림을 제공합니다. 다만 일부 설정/앱 기능은 클라우드와 연동됩니다. [UNVR 현재 가격 확인](https://store.ui.com/us/en/products/unvr).' },
+          { q: 'Eufy는 정말로 로컬인가요?', a: '저장소는 진정으로 로컬입니다(HomeBase에서 최대 16TB, 월 요금 없음)만, 스트리밍은 제한적입니다. RTSP는 카메라 모델과 펌웨어에 따라 다릅니다. 여기서 "로컬"은 주로 로컬 저장소를 의미합니다.' },
           { q: '이 카메라들은 인터넷 없이 작동할 수 있나요?', a: '네, 설정이 완료된 후에는 — 로컬 저장소와 RTSP 기반 Frigate 감지는 전적으로 로컬 네트워크 내에서 작동합니다. 대부분 브랜드의 초기 설정과 펌웨어 업데이트는 최소 한 번은 인터넷 연결이 필요합니다.' },
           { q: '로컬 NVR 구성에 가장 좋은 PoE 카메라는?', a: '타사 NVR 소프트웨어(Blue Iris, Synology Surveillance Station)에 대한 폭넓은 ONVIF Profile S/T 지원을 감안하면 Amcrest의 PoE 라인이며, 더 간단한 즉시 사용 NVR 조합을 원한다면 Reolink입니다.' },
           { q: '4K 카메라 4대에는 저장 용량이 얼마나 필요한가요?', a: '코덱(H.265는 H.264보다 현저히 적게 사용), 프레임레이트, 움직임 감지 전용 녹화와 지속 녹화의 비율 설정에 따라 다르지만, 4K로 1~2주 지속 녹화하는 데 대략 1~4TB가 필요합니다 — 일반적인 수치가 아니라 실제 설정을 테스트한 후 저장 용량을 결정하세요.' },
@@ -3895,7 +3895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-08-25',
+      dateModified: '2026-12-10',
       about: [{ '@type': 'Thing', name: '로컬 보안 카메라' }, { '@type': 'Thing', name: 'RTSP' }, { '@type': 'Thing', name: 'ONVIF' }, { '@type': 'Thing', name: 'Frigate' }, { '@type': 'Thing', name: 'Power over Ethernet' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3907,8 +3907,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       mainEntity: [
         { '@type': 'Question', name: '구독 없이 작동하는 카메라는?', acceptedAnswer: { '@type': 'Answer', text: 'Reolink, Amcrest, UniFi Protect, Eufy, Aqara Camera Hub G5 Pro 모두 필수 구독 없이 로컬 녹화를 지원합니다.' } },
         { '@type': 'Question', name: 'Frigate에 가장 좋은 카메라는?', acceptedAnswer: { '@type': 'Answer', text: 'Amcrest와 Reolink의 PoE 라인은 RTSP + ONVIF 지원이 가장 일관되게 확인됩니다.' } },
-        { '@type': 'Question', name: 'UniFi Protect는 완전히 로컬인가요?', acceptedAnswer: { '@type': 'Answer', text: '녹화와 핵심 시청은 완전히 로컬이지만, 카메라 프로토콜 자체는 독자적이며 개방형 RTSP/ONVIF가 아닙니다.' } },
-        { '@type': 'Question', name: 'Eufy는 정말로 로컬인가요?', acceptedAnswer: { '@type': 'Answer', text: '저장소는 월 요금 없이 진정으로 로컬이지만, Frigate와 같은 타사 소프트웨어를 위한 개방형 스트리밍 프로토콜이 없습니다.' } },
+        { '@type': 'Question', name: 'UniFi Protect는 완전히 로컬인가요?', acceptedAnswer: { '@type': 'Answer', text: '녹화와 핵심 시청은 완전히 로컬이며, Protect 콘솔은 Frigate와 Home Assistant 같은 도구에 RTSPS 스트림을 제공합니다.' } },
+        { '@type': 'Question', name: 'Eufy는 정말로 로컬인가요?', acceptedAnswer: { '@type': 'Answer', text: '저장소는 월 요금 없이 진정으로 로컬이지만, Frigate 같은 소프트웨어의 RTSP 접근은 카메라 모델과 펌웨어에 따라 다릅니다.' } },
         { '@type': 'Question', name: '2026년에도 Frigate를 위해 Coral TPU가 필요한가요?', acceptedAnswer: { '@type': 'Answer', text: '아니요 — Frigate는 이제 Google Coral 대신 Hailo 가속기나 호스트 내장 Intel iGPU로 신규 사용자를 안내합니다.' } },
       ],
     },
