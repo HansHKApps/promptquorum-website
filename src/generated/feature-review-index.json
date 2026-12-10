@@ -1989,6 +1989,11 @@
     "urlSlug": "outlier-review",
     "url": "/power-local-llm/outlier-review"
   },
+  "readanydoc": {
+    "cluster": "power-local-llm",
+    "urlSlug": "readanydoc-review",
+    "url": "/power-local-llm/readanydoc-review"
+  },
   "pocketbot": {
     "cluster": "power-local-llm",
     "urlSlug": "pocketbot-review",

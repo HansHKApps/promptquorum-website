@@ -968,6 +968,7 @@ const HUB_THEMES: Array<{
       'marker-review',
       'docling-review',
       'opendataloader-pdf-review',
+      'readanydoc-review',
       'mineru-review',
       'nutrient-review',
       'unstructured-review',

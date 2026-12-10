@@ -4084,7 +4084,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 29,
     "capped": true
   },
   "Haystack": {
@@ -10331,18 +10331,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-11-20",
+        "slug": "local-pdf-parsers-compared",
+        "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
+        "url": "/power-local-llm/local-pdf-parsers-compared",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-pdf-parsers-compared",
-        "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
-        "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-11-20",
         "tier": "about"
       },
       {
@@ -14803,6 +14803,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-pdf-parsers-compared",
+        "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
+        "url": "/power-local-llm/local-pdf-parsers-compared",
+        "dateModified": "2026-12-10",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ai-tool-licenses-explained",
         "title": "AI & Open-Source Software Licenses Explained: MIT vs Apache vs GPL vs AGPL vs Proprietary",
         "url": "/power-local-llm/ai-tool-licenses-explained",
@@ -14862,14 +14870,6 @@
         "slug": "atomic-review",
         "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
         "url": "/power-local-llm/atomic-review",
-        "dateModified": "2026-12-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "valo-review",
-        "title": "Valo Review: One Desktop Workspace for Claude, Codex and Local AI",
-        "url": "/power-local-llm/valo-review",
         "dateModified": "2026-12-01",
         "tier": "mentioned"
       }
@@ -17103,6 +17103,36 @@
     "totalCount": 5,
     "capped": false
   },
+  "ReadAnyDoc": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "readanydoc-review",
+        "title": "ReadAnyDoc Review: Document Parsing With a Vision Model You Choose",
+        "url": "/power-local-llm/readanydoc-review",
+        "dateModified": "2026-12-10",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-pdf-parsers-compared",
+        "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
+        "url": "/power-local-llm/local-pdf-parsers-compared",
+        "dateModified": "2026-12-10",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
   "Pocketbot": {
     "articles": [
       {
@@ -17378,7 +17408,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       }
     ],
@@ -17584,7 +17614,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
@@ -17630,7 +17660,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
@@ -17684,7 +17714,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
@@ -17770,7 +17800,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
@@ -17848,7 +17878,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
@@ -17886,7 +17916,7 @@
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-10",
         "tier": "about"
       },
       {
