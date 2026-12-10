@@ -44019,7 +44019,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "13e6d2de-30a8-4fa8-9a70-cddea6e758ea",
@@ -44034,7 +44038,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "7022b140-f014-4b83-877e-9072f2a342fc",
@@ -44049,7 +44057,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "a31be3ee-186b-476d-9bc2-61a1ac3cc58a",
@@ -44064,7 +44076,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "0ceb762f-1cb7-4055-99c7-3edb1c28bbd2",
@@ -44079,7 +44095,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "5f75619c-347f-41ca-833f-56cdf6799bd2",
@@ -44094,7 +44114,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "4b0de0d9-ce11-47c0-b70d-a50a19d447be",
@@ -44109,7 +44133,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "7e88b1a7-fd01-43e0-8385-644a90e082a2",
@@ -44124,7 +44152,11 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   },
   {
     "id": "cb127cd0-cac3-4e56-bcbb-ede4d23aff0a",
@@ -44139,6 +44171,10 @@
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-10",
+    "measure": {
+      "t14": "2026-12-24",
+      "t28": "2027-01-07"
+    }
   }
 ]
