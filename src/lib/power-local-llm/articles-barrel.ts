@@ -66,6 +66,7 @@ import { article as a_weesper_transcribe_review } from './articles/weesper-trans
 import { article as a_wafflenote_review } from './articles/wafflenote-review'
 import { article as a_vostlinx_review } from './articles/vostlinx-review'
 import { article as a_outlier_review } from './articles/outlier-review'
+import { article as a_readanydoc_review } from './articles/readanydoc-review'
 import { article as a_pocketbot_review } from './articles/pocketbot-review'
 import { article as a_chocky_review } from './articles/chocky-review'
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
@@ -878,6 +879,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'wafflenote-review':                             a_wafflenote_review,
   'vostlinx-review':                               a_vostlinx_review,
   'outlier-review':                                a_outlier_review,
+  'readanydoc-review':                             a_readanydoc_review,
   'pocketbot-review':                              a_pocketbot_review,
   'chocky-review':                                 a_chocky_review,
   'diffusionbear-review':                          a_diffusionbear_review,
