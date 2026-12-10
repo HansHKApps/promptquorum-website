@@ -2,14 +2,14 @@
   "_comment": "Two videos per page (PromptQuorum channel). IDs, uploadDate (ISO) and durationSeconds come from YouTube Studio once published. scripts/validate-page-videos.mjs fails the build while any is empty. placement = article section key AFTER which the full video renders (2-min video is always afterIntro). Titles stay English like the videos.",
   "best-mac-for-local-ai-2026": {
     "twoMin": {
-      "id": "pAsMKXYiyPs",
+      "id": "X9twb7tz1Ko",
       "title": "Best Mac for local AI in 2026: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: Best Mac for local AI in 2026.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 108
     },
     "full": {
-      "id": "1whBLuAAOHE",
+      "id": "hzXAJ7bRgyo",
       "title": "Best Mac for local AI in 2026 (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: Best Mac for local AI in 2026.",
       "uploadDate": "2026-12-07",
@@ -19,14 +19,14 @@
   },
   "best-mini-pcs-local-llm": {
     "twoMin": {
-      "id": "QN409vG10qM",
+      "id": "zYxUO6rPDWM",
       "title": "Best mini PCs for local LLMs: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: Best mini PCs for local LLMs.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 92
     },
     "full": {
-      "id": "F_fQXWqXznc",
+      "id": "o_l_IFYn9YY",
       "title": "Best mini PCs for local LLMs (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: Best mini PCs for local LLMs.",
       "uploadDate": "2026-12-07",
@@ -36,14 +36,14 @@
   },
   "best-laptops-local-llm": {
     "twoMin": {
-      "id": "vQKGU8ErTao",
+      "id": "q38pOx5aVrQ",
       "title": "Best laptops for local LLMs: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: Best laptops for local LLMs.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 94
     },
     "full": {
-      "id": "Vcb2ZksO1oE",
+      "id": "gNNjND7-Y6E",
       "title": "Best laptops for local LLMs (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: Best laptops for local LLMs.",
       "uploadDate": "2026-12-07",
@@ -53,14 +53,14 @@
   },
   "best-zigbee-thread-dongles-2027": {
     "twoMin": {
-      "id": "XZymW6PU_IY",
+      "id": "TkNNruAsXtg",
       "title": "Best Zigbee and Thread dongles for Home Assistant: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: Best Zigbee and Thread dongles.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 99
     },
     "full": {
-      "id": "8jAzCI7O-vw",
+      "id": "cz_Wg7KnAao",
       "title": "Best Zigbee and Thread dongles (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: Best Zigbee and Thread dongles.",
       "uploadDate": "2026-12-07",
@@ -70,14 +70,14 @@
   },
   "local-ai-workstation-build-guide": {
     "twoMin": {
-      "id": "9uSBWRtKh28",
+      "id": "re7iVIl7A78",
       "title": "Local AI workstation build guide: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: Local AI workstation build guide.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 109
     },
     "full": {
-      "id": "_Lnyl1-oLbU",
+      "id": "-w9NhV34G2w",
       "title": "Local AI workstation build guide (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: Local AI workstation build guide.",
       "uploadDate": "2026-12-07",
@@ -87,14 +87,14 @@
   },
   "gmktec-g3-plus-local-ai-review": {
     "twoMin": {
-      "id": "za8aXusQ3wA",
+      "id": "pz7wqhs_Y14",
       "title": "GMKtec G3 Plus review: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: GMKtec G3 Plus review.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 101
     },
     "full": {
-      "id": "X7vp_3q3Ilw",
+      "id": "zYP2ITIQdx4",
       "title": "GMKtec G3 Plus N150 review (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: GMKtec G3 Plus review.",
       "uploadDate": "2026-12-07",
@@ -104,14 +104,14 @@
   },
   "olares-one-local-ai-review": {
     "twoMin": {
-      "id": "ot5qkeFo_18",
+      "id": "xufuAZd_QZA",
       "title": "Olares One review: the 2-minute summary",
       "description": "A two-minute summary of the PromptQuorum guide: Olares One review.",
       "uploadDate": "2026-12-07",
       "durationSeconds": 100
     },
     "full": {
-      "id": "lg2y1BxOXP4",
+      "id": "ApH2Bl5ULQU",
       "title": "Olares One review: RTX 5090 mobile AI box (complete guide)",
       "description": "The complete video version of the PromptQuorum guide: Olares One review.",
       "uploadDate": "2026-12-07",
@@ -121,14 +121,14 @@
   },
   "best-gpu-buying-guide-local-llm-2026": {
     "twoMin": {
-      "id": "BwtvSZFbYnI",
+      "id": "Jt2aMfLeeaM",
       "title": "Best GPU for local LLMs in 2026: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to the buying guide for the best graphics card for local AI in 2026: the memory rule, the tiers, the price surge and the catches.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 123
     },
     "full": {
-      "id": "yes-O8emS7Q",
+      "id": "K_lLmQo25qM",
       "title": "Best GPU for local LLMs in 2026: the complete guide",
       "description": "The complete PromptQuorum guide to the buying guide for the best graphics card for local AI in 2026: the memory rule, the tiers, the price surge and the catches.",
       "uploadDate": "2026-12-08",
@@ -137,27 +137,22 @@
     },
     "shorts": [
       {
-        "id": "FCJnH1vTzz8",
+        "id": "x-9dNiVOnc0",
         "durationSeconds": 24,
         "title": "How much GPU memory does local AI need?"
-      },
-      {
-        "id": "e2on6oGXHdE",
-        "durationSeconds": 30,
-        "title": "GPU prices jumped in 2026: RTX 5090 at 2.5x launch price"
       }
     ]
   },
   "best-gpus-for-local-llms": {
     "twoMin": {
-      "id": "Sh39IUh-5tQ",
+      "id": "f1kE6ZQx96I",
       "title": "Best GPUs for local LLMs: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to the best graphics cards for local AI in 2026: the speed ranking, the prices, what fits and how far to trust the numbers.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 111
     },
     "full": {
-      "id": "gqMyWVN-MiA",
+      "id": "v5O1noOUJ-k",
       "title": "Best GPUs for local LLMs: the complete guide",
       "description": "The complete PromptQuorum guide to the best graphics cards for local AI in 2026: the speed ranking, the prices, what fits and how far to trust the numbers.",
       "uploadDate": "2026-12-08",
@@ -166,12 +161,12 @@
     },
     "shorts": [
       {
-        "id": "S4xFm-vtosQ",
+        "id": "ubwmqbsRWTQ",
         "durationSeconds": 27,
         "title": "Fastest GPU for local AI? The speed ranking"
       },
       {
-        "id": "5g2R97eNXi0",
+        "id": "tn1q07p7IqE",
         "durationSeconds": 33,
         "title": "One RTX 5090, two very different prices"
       }
@@ -179,14 +174,14 @@
   },
   "used-gpus-for-local-llms": {
     "twoMin": {
-      "id": "xNExzc2CAlU",
+      "id": "3bJ-ldfpDyY",
       "title": "Used GPUs for local LLMs: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to buying a used graphics card for local AI: the prices, mining cards, the memory test and the mistakes to avoid.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 116
     },
     "full": {
-      "id": "sv51YU5IMoc",
+      "id": "1NsX8B2Pbhc",
       "title": "Used GPUs for local LLMs: the complete guide",
       "description": "The complete PromptQuorum guide to buying a used graphics card for local AI: the prices, mining cards, the memory test and the mistakes to avoid.",
       "uploadDate": "2026-12-08",
@@ -195,12 +190,12 @@
     },
     "shorts": [
       {
-        "id": "bkC_UKlDEts",
+        "id": "wlalBKbeYV4",
         "durationSeconds": 25,
         "title": "Is a used GPU always cheaper than new? Not always"
       },
       {
-        "id": "h09JSmwcxfU",
+        "id": "hyJUmZy_Ztk",
         "durationSeconds": 22,
         "title": "Buying a used mining GPU? Test the memory first"
       }
@@ -208,14 +203,14 @@
   },
   "vram-for-70b-model": {
     "twoMin": {
-      "id": "6w3KNNBNd8E",
+      "id": "25bCL_EYuJg",
       "title": "How much VRAM for a 70B model?: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to how much video memory a 70B model needs: the size, the hardware options, the speeds and renting versus buying.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 110
     },
     "full": {
-      "id": "THuahBn0SAY",
+      "id": "7IRKEll1I0s",
       "title": "How much VRAM for a 70B model?: the complete guide",
       "description": "The complete PromptQuorum guide to how much video memory a 70B model needs: the size, the hardware options, the speeds and renting versus buying.",
       "uploadDate": "2026-12-08",
@@ -224,12 +219,12 @@
     },
     "shorts": [
       {
-        "id": "0FylfRb1log",
+        "id": "wyyLvCFem4g",
         "durationSeconds": 31,
         "title": "Rent or buy a GPU for a 70B model?"
       },
       {
-        "id": "iawEA9mdDMk",
+        "id": "stmtgiSDpAM",
         "durationSeconds": 29,
         "title": "Same two GPUs, very different 70B speeds"
       }
@@ -237,14 +232,14 @@
   },
   "70b-models-consumer-hardware": {
     "twoMin": {
-      "id": "GZmtHFEgSws",
+      "id": "Y8oNo92c3YY",
       "title": "Running 70B models on consumer hardware: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to running 70B models on consumer hardware: the size, the speed rule, the hardware options and the mistakes.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 114
     },
     "full": {
-      "id": "t3X-DEhmmBU",
+      "id": "MMaqvmdne6E",
       "title": "Running 70B models on consumer hardware: the complete guide",
       "description": "The complete PromptQuorum guide to running 70B models on consumer hardware: the size, the speed rule, the hardware options and the mistakes.",
       "uploadDate": "2026-12-08",
@@ -253,12 +248,12 @@
     },
     "shorts": [
       {
-        "id": "NEleXDfNVdk",
+        "id": "t4IJJgVfI8c",
         "durationSeconds": 30,
         "title": "Why is a 70B model slow on big-memory machines?"
       },
       {
-        "id": "kE0FDWtmDb0",
+        "id": "jEHy5_lc5_8",
         "durationSeconds": 30,
         "title": "DGX Spark with 128 GB: is it fast on a 70B model?"
       }
@@ -266,14 +261,14 @@
   },
   "how-much-unified-memory-for-local-llm": {
     "twoMin": {
-      "id": "_EITf5DEtCw",
+      "id": "06c7rDKTFVs",
       "title": "How much unified memory for local LLMs on a Mac?: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to how much unified memory you need for local AI on a Mac: the tiers, the limits, the context cost and the prices.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 109
     },
     "full": {
-      "id": "RfQlxCMHSrM",
+      "id": "wQgoGbjxI5Y",
       "title": "How much unified memory for local LLMs on a Mac?: the complete guide",
       "description": "The complete PromptQuorum guide to how much unified memory you need for local AI on a Mac: the tiers, the limits, the context cost and the prices.",
       "uploadDate": "2026-12-08",
@@ -282,12 +277,12 @@
     },
     "shorts": [
       {
-        "id": "DewZTup5gFM",
+        "id": "DZ8IEpwehnU",
         "durationSeconds": 25,
         "title": "Can you upgrade Mac memory later for local AI?"
       },
       {
-        "id": "mfq7u2W5Lps",
+        "id": "uB0kAHVfL0A",
         "durationSeconds": 28,
         "title": "How much Mac memory does a 70B model need?"
       }
@@ -295,14 +290,14 @@
   },
   "gpu-vs-cpu-vs-apple-silicon": {
     "twoMin": {
-      "id": "C1SZFfOmIS0",
+      "id": "Rp6jnO6cF3I",
       "title": "GPU vs CPU vs Apple Silicon for local LLMs: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to graphics cards versus processors versus Apple Silicon for local AI: speed, power, cost and how far to trust the numbers.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 114
     },
     "full": {
-      "id": "r2x3Mgdug7g",
+      "id": "3O1Q-ShZIyg",
       "title": "GPU vs CPU vs Apple Silicon for local LLMs: the complete guide",
       "description": "The complete PromptQuorum guide to graphics cards versus processors versus Apple Silicon for local AI: speed, power, cost and how far to trust the numbers.",
       "uploadDate": "2026-12-08",
@@ -311,12 +306,12 @@
     },
     "shorts": [
       {
-        "id": "oeCA0X9YMJ0",
+        "id": "m17_OBhCtj0",
         "durationSeconds": 30,
         "title": "GPU or Mac for local AI: which uses less power?"
       },
       {
-        "id": "50CoNWrCh38",
+        "id": "MQwo_bmjbMw",
         "durationSeconds": 26,
         "title": "Is a CPU enough for local AI? It depends on memory"
       }
@@ -324,14 +319,14 @@
   },
   "best-cpu-only-llm": {
     "twoMin": {
-      "id": "F236b82MyvM",
+      "id": "g7_p8ZBJTCc",
       "title": "Best CPU-only local LLMs: the 2-minute summary",
       "description": "A 2-minute summary of the PromptQuorum guide to the best local AI models that run on a processor alone: the top picks, the speed rule, the memory you need and the mistakes.",
       "uploadDate": "2026-12-08",
       "durationSeconds": 122
     },
     "full": {
-      "id": "zgxr50JTwIc",
+      "id": "TSNapB9S-OM",
       "title": "Best CPU-only local LLMs: the complete guide",
       "description": "The complete PromptQuorum guide to the best local AI models that run on a processor alone: the top picks, the speed rule, the memory you need and the mistakes.",
       "uploadDate": "2026-12-08",
@@ -340,12 +335,12 @@
     },
     "shorts": [
       {
-        "id": "ARYwQHeAgzo",
+        "id": "4DiCHBk3tIA",
         "durationSeconds": 27,
         "title": "Local AI without a GPU? The top pick"
       },
       {
-        "id": "vNkO-YsovZg",
+        "id": "FWL2G-OuSt8",
         "durationSeconds": 25,
         "title": "One mistake that halves CPU-only AI speed"
       }
