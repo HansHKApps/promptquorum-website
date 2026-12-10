@@ -9,6 +9,8 @@ import { SOLA_STRINGS } from '@/lib/state-of-local-ai/i18n'
 import { Breadcrumb, JsonLd, Kicker, Hero, Lede, crumbSchema, CARD, CiteBox, ReuseBox, PressKit, hubCrumbs, localePath } from '@/components/state-of-local-ai/shared'
 import { SymbolKit } from '@/components/state-of-local-ai/SymbolKit'
 import { EvidenceController } from '@/components/state-of-local-ai/EvidenceController'
+import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { allVideosFor, buildVideoObjects } from '@/lib/videos/registry'
 
 export function IssueView({ slug, lang }: { slug: string; lang: Language }) {
   const issue = getIssue(slug)!
@@ -38,10 +40,14 @@ export function IssueView({ slug, lang }: { slug: string; lang: Language }) {
     ...(english ? {} : { translationOfWork: { '@type': 'Article', url: `${SITE}${issuePath(issue)}`, inLanguage: 'en' } }),
   }
   const aboutHref = localePath('/about', lang)
+  const videoKey = `state-of-local-ai-${slug}`
+  const videos = allVideosFor(videoKey)
+  const shorts = videos.filter((v) => v.aspect === '9:16')
   return (
     <div className="sola" dir={getLangDir(lang)} lang={toOutputLocale(lang)}>
       <JsonLd data={article} />
       <JsonLd data={crumbSchema(crumbs.map((c, i) => (i === crumbs.length - 1 ? { name: c.name, path: selfPath } : c)), selfPath)} />
+      {buildVideoObjects(videoKey).map((v) => (<JsonLd key={v.contentUrl} data={v} />))}
       <EvidenceController evidencePathname={ev} />
       <Hero>
         <Breadcrumb crumbs={crumbs} />
@@ -73,6 +79,16 @@ export function IssueView({ slug, lang }: { slug: string; lang: Language }) {
               ))}
             </ol>
           </section>
+          {videos.length > 0 && (
+            <div className="mb-10 no-print">
+              {videos.filter((v) => v.aspect === '16:9').map((v) => (
+                <YouTubeEmbed key={v.id} {...v} lang={lang} topic={text.title} />
+              ))}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6">
+                {shorts.map((v) => (<YouTubeEmbed key={v.id} {...v} lang={lang} />))}
+              </div>
+            </div>
+          )}
           <PressKit issue={issue} evidencePath={ev} lang={lang} />
         </div>
 
