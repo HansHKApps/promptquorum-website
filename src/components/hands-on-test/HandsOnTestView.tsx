@@ -87,6 +87,14 @@ export function HandsOnTestView({ test, lang }: { test: HandsOnTest; lang: Langu
         </p>
       </header>
 
+      {test.founder_update && (
+        <aside id="founder-update" className="mt-6 border-s-4 border-primary bg-white px-4 py-3">
+          <h2 className="mb-2 text-lg font-semibold text-text-primary">{test.founder_update.title}</h2>
+          <blockquote className="max-w-prose">{test.founder_update.quote}</blockquote>
+          <p className="mt-2 text-sm text-text-muted">{test.founder_update.note}</p>
+        </aside>
+      )}
+
       <TestFigure image={hero} ui={ui} />
 
       <section id="verdict">
