@@ -7,12 +7,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-en.webp',
     title: 'RTX 4060 vs RTX 3060 12GB for Ollama and Local LLMs',
-    seoTitle: 'RTX 4060 vs RTX 3060 12GB for Ollama (2026)',
-    metaDescription: 'RTX 3060 12GB beats the standard RTX 4060 8GB for Ollama and local LLMs — more VRAM (12 GB vs 8 GB) matters more than the newer architecture. Includes best Ollama models per card and current pricing.',
+    seoTitle: "RTX 4060 vs RTX 3060 12GB for Ollama: Which? (2026)",
+    metaDescription: "RTX 3060 12GB beats the RTX 4060 8GB for Ollama and local LLMs: 12 GB vs 8 GB of VRAM and a wider memory bus. See the best models per card and the prices.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>The RTX 3060 12 GB beats the standard RTX 4060 8 GB for Ollama and local LLMs, despite being one generation older.</strong> VRAM capacity, not architecture generation, is the bottleneck for local inference: the 3060\'s 12 GB fits 14B models at Q4 that simply will not load on the 4060\'s 8 GB. The 4060 wins only for models that fit in 8 GB, where its newer architecture gives a modest speed edge.',
+    leadAnswerBlock: "<strong>The RTX 3060 12 GB beats the standard RTX 4060 8 GB for Ollama and local LLMs, despite being one generation older.</strong> The 3060's 12 GB fits 14B models at Q4 that do not fit fully into the 4060's 8 GB, and it also has more memory bandwidth, which limits how fast text is generated. The 4060's advantage is lower power draw (115 W vs 170 W).",
     toc: [
       { label: 'Best Pick: RTX 3060 12 GB (for Local LLMs Specifically)', anchor: '#best-pick' },
       { label: 'RTX 3060 12 GB vs RTX 4060 8 GB — Spec by Spec', anchor: '#comparison' },
@@ -36,11 +36,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Is the RTX 4060 or RTX 3060 12GB better for Ollama and local LLMs?',
         answer: 'The RTX 3060 12GB is better for Ollama and local LLMs than the standard RTX 4060 8GB — its extra 4 GB of VRAM fits 14B models that don\'t fit on the 4060 at all.',
         bullets: [
-          'RTX 3060 12 GB runs 14B Ollama models at Q4_K_M (~9-10 GB), such as Phi-4 14B or Qwen3 14B; the RTX 4060 8 GB cannot load them.',
-          'The RTX 4060 is only faster within the 7B-8B range both cards can fit — its newer architecture edges out the 3060 there.',
+          "RTX 3060 12 GB runs 14B Ollama models at Q4_K_M (~9-10 GB), such as Phi-4 14B or Qwen3 14B, fully on the GPU; they do not fit fully into the RTX 4060's 8 GB.",
+          "The 3060 also has more memory bandwidth (about 360 vs 272 GB/s); the 4060's advantage is lower power draw, 115 W vs 170 W.",
           'The RTX 4060 Ti 16GB (a different card, not the standard 4060) beats both — see the sub-$600 GPU guide.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -48,8 +48,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'VRAM decides the winner: RTX 3060 12 GB fits 14B models the RTX 4060 8 GB cannot load at all',
-          'Within models both cards fit (7B-8B), the RTX 4060\'s newer architecture is modestly faster',
+          "VRAM decides the winner: the RTX 3060 12 GB fits 14B models that do not fit fully into the RTX 4060's 8 GB",
+          "For text generation the RTX 3060 also has the bandwidth advantage; the RTX 4060 draws less power (115 W vs 170 W)",
           'Do not confuse the standard RTX 4060 (8 GB) with the RTX 4060 Ti 16 GB — they are different cards with different VRAM',
           'For local LLMs specifically, buy on VRAM first, generation second',
         ],
@@ -58,9 +58,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Best Pick: RTX 3060 12 GB (for Local LLMs Specifically)',
         content: [
-          '<strong>For running local LLMs, the RTX 3060 12 GB is the better buy than the standard RTX 4060 8 GB, because VRAM capacity — not GPU generation — is what determines which models will load at all.</strong> A 14B model at Q4_K_M needs roughly 9-10 GB of VRAM. The RTX 3060\'s 12 GB clears that with room to spare; the RTX 4060\'s 8 GB simply cannot fit it, regardless of how much faster its architecture is per gigabyte.',
+          "<strong>For running local LLMs, the RTX 3060 12 GB is the better buy than the standard RTX 4060 8 GB, because VRAM capacity, not GPU generation, determines which models fit fully on the GPU.</strong> A 14B model at Q4_K_M needs roughly 9-10 GB of VRAM. The RTX 3060's 12 GB clears that; on the RTX 4060's 8 GB part of the model has to run from system RAM, which is much slower.",
           'This is a common point of confusion: gamers correctly treat the RTX 4060 as the better card for gaming, since gaming workloads rarely need more than 8 GB at common resolutions. Local LLM inference is different — the entire model has to fit in VRAM before speed matters at all. A faster card that can\'t load your model is worthless for that model.',
-          'The RTX 4060 does win in one scenario: if you exclusively run models that fit within 8 GB (up to about 7B at Q4), its newer architecture and slightly higher clocks give it a real, if modest, speed advantage over the 3060 at that same model size.',
+          "The RTX 4060 is the better fit in one scenario: you only run models that fit within 8 GB and care about power draw, heat or a smaller power supply. NVIDIA rates it at [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/) against [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) for the RTX 3060.",
         ],
         affiliateLinks: [
           {
@@ -83,8 +83,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 GB vs RTX 4060 8 GB — Spec by Spec',
         content: [
-          'The RTX 3060 12 GB uses a 192-bit memory bus at ~360 GB/s bandwidth. The RTX 4060 uses a narrower 128-bit bus at ~272 GB/s, despite its newer Ada Lovelace architecture — a deliberate cost-cutting move by NVIDIA that hurts it specifically for memory-bandwidth-bound workloads like LLM inference.',
-          'Price also favors the 3060: at roughly $180-280 used versus $300-340 new for the 4060 (August 2026), the 3060 costs less while offering more usable VRAM. Used-market prices for the 3060 have drifted upward over 2026 as its 12 GB became more sought-after for local AI, so check current listings rather than assuming last quarter\'s price. The only reason to pick the 4060 over the 3060 is buying new with a warranty and only ever running sub-8 GB models.',
+          "The RTX 3060 12 GB uses a 192-bit memory bus at ~360 GB/s bandwidth. The RTX 4060 uses a narrower 128-bit bus at ~272 GB/s despite its newer Ada Lovelace architecture, and LLM text generation depends heavily on bandwidth. In the community-submitted [llama.cpp CUDA benchmark thread](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B, Q4_0), the RTX 3060 12 GB generates about 76 tokens per second and even the faster RTX 4060 Ti 8 GB about 64, while the Ti processes the prompt faster. The standard RTX 4060 is not in that table, and these are not our own measurements.",
+          "Price also favors the 3060: at roughly $180-280 used versus $300-340 new for the 4060 (August 2026), the 3060 costs less while offering more usable VRAM. Used-market prices for the 3060 have drifted upward over 2026 as its 12 GB became more sought-after for local AI, so check current listings rather than assuming last quarter's price. Reasons to pick the 4060 over the 3060 are lower power draw, or buying new with a warranty while only running models under 8 GB.",
         ],
       },
       bestModels: {
@@ -98,6 +98,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 GB — 7B-9B for the fastest experience:** the same 7B-9B models run comfortably here too, with more headroom for a longer context window.',
           '**RTX 3060 12 GB — 12B-14B is where the extra VRAM pays off:** Phi-4 14B at Q4_K_M (~9 GB) and Qwen3 14B at Q4_K_M both fit, as does Qwen3 8B at Q8 (~9 GB) if you would rather trade parameters for less quantization loss; none of these load fully on the RTX 4060\'s 8 GB.',
           '**Quantization guidance:** use Q5_K_M for 7B-8B models when VRAM allows — better quality than Q4 at a modest size increase. Use Q4_K_M for 12B-14B models on the RTX 3060; it is generally required to fit, not just an option.',
+        "**Newer options to try:** `ollama pull qwen3.5:9b` (6.6 GB download) is a tight fit on 8 GB and comfortable on 12 GB; `ollama pull gemma4:12b` (7.7 GB download) is one for the 12 GB card. Download size is smaller than memory use at runtime.",
         ],
       },
       howToConfigure: {
@@ -122,7 +123,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Can the RTX 4060 run any LLM at all?',
-            a: 'Yes — 7B and smaller models at Q4 quantization fit comfortably in its 8 GB of VRAM, and it runs them slightly faster than the RTX 3060 at that size due to its newer architecture.',
+            a: "Yes. 7B and smaller models at Q4 quantization fit in its 8 GB of VRAM and run well. Larger models spill over into system RAM, which slows generation considerably.",
           },
           {
             q: 'What is the best Ollama model for a 12 GB VRAM card?',
@@ -133,8 +134,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'The RTX 4060 targets 1080p gaming, where 8 GB is usually sufficient. It was never designed with LLM inference as a target workload, which is why VRAM-hungry use cases expose its main weakness.',
           },
           {
-            q: 'Should I buy either card new in August 2026?',
-            a: 'The RTX 3060 12 GB is best bought used, since it is no longer in production. The RTX 4060 is still sold new at around $300-340. If buying new specifically for LLMs, the RTX 4060 Ti 16 GB (around $400-430) is a better new-card option than the standard RTX 4060.',
+            q: "Should I buy either card new?",
+            a: "The RTX 3060 12 GB has long been mostly a used buy, but trade press [reported in 2026](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition) that new cards had reappeared at some retailers, so check both new and used listings. The RTX 4060 is still sold new at around $300-340 (August 2026). If buying new specifically for LLMs, the RTX 4060 Ti 16 GB (around $400-430, August 2026) is a better option than the standard RTX 4060.",
           },
         ],
       },
@@ -155,11 +156,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-ar.webp',
     title: 'RTX 4060 مقابل RTX 3060 12GB لتشغيل Ollama وLLM محليًا',
     seoTitle: 'RTX 4060 مقابل RTX 3060 12GB لـ Ollama (2026)',
-    metaDescription: 'بطاقة RTX 3060 12GB تتفوق على RTX 4060 8GB القياسية لتشغيل Ollama وLLM محليًا — سعة VRAM أكبر (12 GB مقابل 8 GB) أهم من الجيل الأحدث. يشمل أفضل نماذج Ollama لكل بطاقة والأسعار الحالية.',
+    metaDescription: "تتفوق RTX 3060 12GB على RTX 4060 8GB في تشغيل Ollama والنماذج المحلية: ‏12 GB مقابل 8 GB من VRAM وناقل ذاكرة أعرض. النماذج المناسبة والأسعار.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -168,7 +169,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>تتفوق بطاقة RTX 3060 12 GB على RTX 4060 8 GB القياسية لتشغيل Ollama وLLM محليًا، رغم أنها أقدم بجيل واحد.</strong> سعة VRAM، وليس جيل البنية، هي عنق الزجاجة للاستدلال المحلي: ذاكرة 3060 البالغة 12 GB تستوعب نماذج 14B بدقة Q4 التي ببساطة لا يمكن تحميلها على ذاكرة 4060 البالغة 8 GB. تفوز 4060 فقط في النماذج التي تستوعبها 8 GB، حيث تمنحها بنيتها الأحدث ميزة سرعة متواضعة.',
+    leadAnswerBlock: "<strong>تتفوق RTX 3060 12 GB على RTX 4060 8 GB القياسية في تشغيل Ollama والنماذج المحلية، رغم أنها أقدم بجيل.</strong> تتسع ذاكرتها البالغة 12 GB لنماذج 14B بتكميم Q4 لا تدخل كاملة في 8 GB لدى 4060، كما أن عرض نطاق ذاكرتها أكبر، وهو ما يحدد سرعة توليد النص. أما ميزة 4060 فهي استهلاك طاقة أقل (115 W مقابل 170 W).",
     toc: [
       { label: 'أفضل اختيار: RTX 3060 12 GB (لتشغيل LLM محليًا تحديدًا)', anchor: '#best-pick' },
       { label: 'RTX 3060 12 GB مقابل RTX 4060 8 GB — مواصفة بمواصفة', anchor: '#comparison' },
@@ -182,11 +183,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'هل RTX 4060 أم RTX 3060 12GB أفضل لتشغيل Ollama وLLM محليًا؟',
         answer: 'بطاقة RTX 3060 12GB أفضل لتشغيل Ollama وLLM محليًا من RTX 4060 8GB القياسية — سعة VRAM الإضافية البالغة 4 GB تستوعب نماذج 14B التي لا تستوعبها 4060 إطلاقًا.',
         bullets: [
-          'بطاقة RTX 3060 12 GB تشغّل نماذج Ollama بحجم 14B بدقة Q4_K_M (~9-10 GB) مثل Phi-4 14B أو Qwen3 14B؛ لا يمكن لـ RTX 4060 8 GB تحميلها.',
-          'بطاقة RTX 4060 أسرع فقط ضمن نطاق 7B-8B الذي تستوعبه كلتا البطاقتين — بنيتها الأحدث تتفوق قليلًا على 3060 هناك.',
+          "تشغّل RTX 3060 12 GB نماذج Ollama بحجم 14B بتكميم Q4_K_M (~9-10 GB) مثل Phi-4 14B أو Qwen3 14B بالكامل على GPU، بينما لا تتسع لها 8 GB في RTX 4060 كاملة.",
+          "عرض النطاق أكبر في 3060 أيضاً (نحو 360 مقابل 272 GB/s)، وميزة 4060 استهلاك أقل: 115 W مقابل 170 W.",
           'بطاقة RTX 4060 Ti 16GB (بطاقة مختلفة، وليست 4060 القياسية) تتفوق على كليهما — راجع دليل GPU دون 600 دولار.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -194,8 +195,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'سعة VRAM هي الفاصل: RTX 3060 12 GB تستوعب نماذج 14B لا يمكن لـ RTX 4060 8 GB تحميلها إطلاقًا',
-          'ضمن النماذج التي تستوعبها كلتا البطاقتين (7B-8B)، بنية RTX 4060 الأحدث أسرع قليلًا',
+          "سعة VRAM هي الفاصل: تتسع RTX 3060 12 GB لنماذج 14B لا تدخل كاملة في 8 GB لدى RTX 4060",
+          "في توليد النص تتقدم RTX 3060 بعرض النطاق أيضاً، بينما تستهلك RTX 4060 طاقة أقل (115 W مقابل 170 W)",
           'لا تخلط بين RTX 4060 القياسية (8 GB) وRTX 4060 Ti 16 GB — إنهما بطاقتان مختلفتان بسعات VRAM مختلفة',
           'لتشغيل LLM محليًا تحديدًا، اشترِ بناءً على VRAM أولًا، ثم الجيل ثانيًا',
         ],
@@ -204,9 +205,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'أفضل اختيار: RTX 3060 12 GB (لتشغيل LLM محليًا تحديدًا)',
         content: [
-          '<strong>لتشغيل LLM محليًا، تُعد RTX 3060 12 GB الشراء الأفضل من RTX 4060 8 GB القياسية، لأن سعة VRAM — وليس جيل GPU — هي ما يحدد أي النماذج ستُحمَّل أصلًا.</strong> يحتاج نموذج 14B بدقة Q4_K_M إلى حوالي 9-10 GB من VRAM. تغطي ذاكرة 3060 البالغة 12 GB ذلك مع هامش إضافي؛ بينما لا يمكن لذاكرة 4060 البالغة 8 GB استيعابه إطلاقًا، بغض النظر عن مدى سرعة بنيتها لكل غيغابايت.',
+          "<strong>لتشغيل النماذج اللغوية محلياً تُعد RTX 3060 12 GB شراءً أفضل من RTX 4060 8 GB القياسية، لأن سعة VRAM لا جيل GPU هي ما يحدد النماذج التي تتسع كاملة على البطاقة.</strong> يحتاج نموذج 14B بتكميم Q4_K_M إلى نحو 9-10 GB. تكفي ذاكرة RTX 3060 البالغة 12 GB، أما مع 8 GB في RTX 4060 فيعمل جزء من النموذج من ذاكرة النظام، وهي أبطأ بكثير.",
           'هذا نقطة خلط شائعة: يعامل اللاعبون بحق RTX 4060 كبطاقة أفضل للألعاب، لأن أحمال عمل الألعاب نادرًا ما تحتاج أكثر من 8 GB بدقات شائعة. الاستدلال المحلي لـ LLM مختلف — يجب أن يستوعب النموذج بالكامل في VRAM قبل أن تهم السرعة إطلاقًا. البطاقة الأسرع التي لا يمكنها تحميل نموذجك عديمة القيمة لذلك النموذج.',
-          'تفوز RTX 4060 في سيناريو واحد: إذا كنت تشغّل حصريًا نماذج تستوعبها 8 GB (حتى حوالي 7B بدقة Q4)، فإن بنيتها الأحدث وتردداتها الأعلى قليلًا تمنحها ميزة سرعة حقيقية، وإن كانت متواضعة، على 3060 بنفس حجم النموذج.',
+          "تناسبك RTX 4060 في حالة واحدة: إذا كنت تشغّل فقط نماذج تتسع لها 8 GB ويهمك استهلاك الطاقة أو الحرارة أو مزود طاقة أصغر. تحدد NVIDIA استهلاكها بـ [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/) مقابل [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) لبطاقة RTX 3060.",
         ],
         affiliateLinks: [
           {
@@ -229,8 +230,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 GB مقابل RTX 4060 8 GB — مواصفة بمواصفة',
         content: [
-          'تستخدم RTX 3060 12 GB ناقل ذاكرة بعرض 192-بت بعرض نطاق ~360 GB/s. أما RTX 4060 فتستخدم ناقلًا أضيق بعرض 128-بت بعرض نطاق ~272 GB/s، رغم بنية Ada Lovelace الأحدث — خطوة تقليل تكلفة متعمدة من NVIDIA تضر تحديدًا بأحمال العمل المرتبطة بعرض نطاق الذاكرة مثل استدلال LLM.',
-          'السعر يفضل أيضًا 3060: بسعر يتراوح تقريبًا بين 180-280 دولارًا مستعملة مقابل 300-340 دولارًا جديدة لـ 4060 (أغسطس 2026)، تكلف 3060 أقل مع توفير VRAM أكثر قابلية للاستخدام. ارتفعت أسعار السوق المستعملة لـ 3060 خلال عام 2026 مع زيادة الطلب على سعتها البالغة 12 GB للذكاء الاصطناعي المحلي، لذا تحقق من العروض الحالية بدلًا من افتراض سعر الربع الماضي. السبب الوحيد لاختيار 4060 على 3060 هو الشراء جديدًا بضمان وتشغيل نماذج دون 8 GB فقط.',
+          "تستخدم RTX 3060 12 GB ناقل ذاكرة بعرض 192 بت ونحو 360 GB/s. وتكتفي RTX 4060 بـ 128 بت ونحو 272 GB/s رغم معمارية Ada Lovelace الأحدث، وتوليد النص يعتمد كثيراً على عرض النطاق. في [نقاش اختبارات CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) الذي يرسل نتائجه المستخدمون (Llama 2 7B، ‏Q4_0)، تولّد RTX 3060 12 GB نحو 76 رمزاً في الثانية، وحتى RTX 4060 Ti 8 GB الأقوى نحو 64، لكنها تعالج الموجّه أسرع. لا تظهر RTX 4060 القياسية في الجدول، وهذه ليست قياساتنا.",
+          "السعر يفضل أيضًا 3060: بسعر يتراوح تقريبًا بين 180-280 دولارًا مستعملة مقابل 300-340 دولارًا جديدة لـ 4060 (أغسطس 2026)، تكلف 3060 أقل مع توفير VRAM أكثر قابلية للاستخدام. ارتفعت أسعار السوق المستعملة لـ 3060 خلال عام 2026 مع زيادة الطلب على سعتها البالغة 12 GB للذكاء الاصطناعي المحلي، لذا تحقق من العروض الحالية بدلًا من افتراض سعر الربع الماضي. ما يرجّح 4060 هو استهلاكها الأقل، أو رغبتك في بطاقة جديدة بضمان مع تشغيل نماذج دون 8 GB فقط.",
         ],
       },
       bestModels: {
@@ -244,6 +245,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 GB — 7B-9B للحصول على أسرع تجربة:** نفس نماذج 7B-9B تعمل هنا بارتياح أيضًا، مع هامش أكبر لنافذة سياق أطول.',
           '**RTX 3060 12 GB — هنا تُثمر سعة VRAM الإضافية لفئة 12B-14B:** Phi-4 14B بدقة Q4_K_M (~9 GB) وQwen3 14B بدقة Q4_K_M يستوعبهما كلاهما، وكذلك Qwen3 8B بدقة Q8 (~9 GB) إذا كنت تفضّل التضحية بعدد المعاملات مقابل فقد أقل بسبب التكميم؛ لا شيء منها يُحمَّل بالكامل على ذاكرة RTX 4060 البالغة 8 GB.',
           '**إرشادات الضغط:** استخدم Q5_K_M لنماذج 7B-8B عندما تسمح VRAM بذلك — جودة أفضل من Q4 مقابل زيادة متواضعة في الحجم. استخدم Q4_K_M لنماذج 12B-14B على RTX 3060؛ فهو مطلوب عمومًا للاستيعاب، وليس مجرد خيار.',
+        "**خيارات أحدث للتجربة:** ‏`ollama pull qwen3.5:9b` (تنزيل 6.6 GB) يتسع بصعوبة في 8 GB وبراحة في 12 GB، و`ollama pull gemma4:12b` (تنزيل 7.7 GB) يناسب بطاقة 12 GB. استهلاك الذاكرة أثناء التشغيل أكبر من حجم التنزيل.",
         ],
       },
       howToConfigure: {
@@ -268,7 +270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكن لـ RTX 4060 تشغيل أي LLM إطلاقًا؟',
-            a: 'نعم — نماذج 7B وأصغر بدقة Q4 تستوعب بارتياح في ذاكرتها البالغة 8 GB، وتشغّلها أسرع قليلًا من RTX 3060 بذلك الحجم بفضل بنيتها الأحدث.',
+            a: "نعم. النماذج بحجم 7B فأصغر بتكميم Q4 تتسع في 8 GB من VRAM وتعمل جيداً. أما النماذج الأكبر فتفيض إلى ذاكرة النظام، فيتباطأ التوليد كثيراً.",
           },
           {
             q: 'ما أفضل نموذج Ollama لبطاقة بسعة 12 GB من VRAM؟',
@@ -279,8 +281,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'تستهدف RTX 4060 ألعاب 1080p، حيث تكفي 8 GB عادةً. لم تُصمَّم قط باستدلال LLM كحِمل عمل مستهدف، ولهذا تكشف حالات الاستخدام الجائعة لـ VRAM نقطة ضعفها الرئيسية.',
           },
           {
-            q: 'هل يجب أن أشتري أيًا من البطاقتين جديدة في أغسطس 2026؟',
-            a: 'من الأفضل شراء RTX 3060 12 GB مستعملة، لأنها لم تعد قيد الإنتاج. لا تزال RTX 4060 تُباع جديدة بحوالي 300-340 دولارًا. إذا كنت تشتري جديدة تحديدًا لـ LLM، فإن RTX 4060 Ti 16 GB (حوالي 400-430 دولارًا) خيار بطاقة جديدة أفضل من RTX 4060 القياسية.',
+            q: "هل أشتري إحدى البطاقتين جديدة؟",
+            a: "ظلت RTX 3060 12 GB تُشترى مستعملة غالباً لفترة طويلة، لكن الصحافة المتخصصة [ذكرت في 2026](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition) عودة بطاقات جديدة إلى بعض المتاجر، فراجع الجديد والمستعمل. ولا تزال RTX 4060 تُباع جديدة بنحو 300-340 دولاراً (أغسطس 2026). وإن كنت تشتري بطاقة جديدة للنماذج اللغوية فإن RTX 4060 Ti 16 GB (نحو 400-430 دولاراً، أغسطس 2026) أفضل من RTX 4060 القياسية.",
           },
         ],
       },
@@ -300,12 +302,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-de.webp',
     title: 'RTX 4060 vs. RTX 3060 12GB für Ollama und lokale LLMs',
-    seoTitle: 'RTX 4060 vs. RTX 3060 12GB für Ollama (2026)',
-    metaDescription: 'RTX 3060 12GB schlägt die Standard-RTX 4060 8GB bei Ollama und lokalen LLMs — mehr VRAM (12 GB vs. 8 GB) zählt mehr als die neuere Architektur. Mit den besten Ollama-Modellen je Karte und aktuellen Preisen.',
+    seoTitle: "RTX 4060 vs. RTX 3060 12GB für Ollama: Wahl (2026)",
+    metaDescription: "RTX 3060 12GB schlägt die RTX 4060 8GB bei Ollama und lokalen LLMs: 12 statt 8 GB VRAM, breiterer Speicherbus. Mit besten Modellen je Karte und Preisen.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -314,7 +316,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Die RTX 3060 12 GB schlägt die Standard-RTX 4060 8 GB bei Ollama und lokalen LLMs, obwohl sie eine Generation älter ist.</strong> VRAM-Kapazität, nicht die Architektur-Generation, ist der Flaschenhals bei lokaler Inferenz: Die 12 GB der 3060 fassen 14B-Modelle bei Q4, die auf den 8 GB der 4060 schlicht nicht laden. Die 4060 gewinnt nur bei Modellen, die in 8 GB passen — dort gibt die neuere Architektur einen moderaten Geschwindigkeitsvorteil.',
+    leadAnswerBlock: "<strong>Die RTX 3060 12 GB schlägt die Standard-RTX 4060 8 GB bei Ollama und lokalen LLMs, obwohl sie eine Generation älter ist.</strong> In die 12 GB der 3060 passen 14B-Modelle in Q4, die nicht vollständig in die 8 GB der 4060 passen; außerdem hat sie mehr Speicherbandbreite, die das Tempo der Textgenerierung begrenzt. Der Vorteil der 4060 ist der geringere Stromverbrauch (115 W statt 170 W).",
     toc: [
       { label: 'Beste Wahl: RTX 3060 12 GB (speziell für lokale LLMs)', anchor: '#best-pick' },
       { label: 'RTX 3060 12 GB vs. RTX 4060 8 GB — Spec für Spec', anchor: '#comparison' },
@@ -328,11 +330,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Ist die RTX 4060 oder die RTX 3060 12GB besser für Ollama und lokale LLMs?',
         answer: 'Die RTX 3060 12GB ist für Ollama und lokale LLMs besser als die Standard-RTX 4060 8GB — ihre zusätzlichen 4 GB VRAM fassen 14B-Modelle, die auf der 4060 überhaupt nicht passen.',
         bullets: [
-          'RTX 3060 12 GB läuft 14B-Ollama-Modelle bei Q4_K_M (~9-10 GB) wie Phi-4 14B oder Qwen3 14B; die RTX 4060 8 GB kann sie nicht laden.',
-          'Die RTX 4060 ist nur im 7B-8B-Bereich schneller, den beide Karten fassen — dort setzt sich ihre neuere Architektur leicht durch.',
+          "Die RTX 3060 12 GB führt 14B-Ollama-Modelle in Q4_K_M (~9-10 GB) wie Phi-4 14B oder Qwen3 14B vollständig auf der GPU aus; in die 8 GB der RTX 4060 passen sie nicht vollständig.",
+          "Die 3060 hat auch mehr Speicherbandbreite (etwa 360 statt 272 GB/s); die 4060 punktet beim Verbrauch mit 115 W statt 170 W.",
           'Die RTX 4060 Ti 16GB (eine andere Karte, nicht die Standard-4060) schlägt beide — siehe den Sub-600-$-GPU-Guide.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -340,8 +342,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'VRAM entscheidet: RTX 3060 12 GB fasst 14B-Modelle, die die RTX 4060 8 GB gar nicht laden kann',
-          'Bei Modellen, die beide Karten fassen (7B-8B), ist die neuere Architektur der RTX 4060 moderat schneller',
+          "VRAM entscheidet: In die RTX 3060 12 GB passen 14B-Modelle, die nicht vollständig in die 8 GB der RTX 4060 passen",
+          "Bei der Textgenerierung hat die RTX 3060 auch den Bandbreitenvorteil; die RTX 4060 braucht weniger Strom (115 W statt 170 W)",
           'Nicht verwechseln: die Standard-RTX 4060 (8 GB) ist nicht die RTX 4060 Ti 16 GB — unterschiedliche Karten mit unterschiedlichem VRAM',
           'Für lokale LLMs speziell: zuerst nach VRAM kaufen, erst dann nach Generation',
         ],
@@ -350,9 +352,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Beste Wahl: RTX 3060 12 GB (speziell für lokale LLMs)',
         content: [
-          '<strong>Für den Betrieb lokaler LLMs ist die RTX 3060 12 GB der bessere Kauf als die Standard-RTX 4060 8 GB, weil VRAM-Kapazität — nicht die GPU-Generation — entscheidet, welche Modelle überhaupt laden.</strong> Ein 14B-Modell bei Q4_K_M benötigt rund 9-10 GB VRAM. Die 12 GB der RTX 3060 schaffen das mit Reserve; die 8 GB der RTX 4060 reichen schlicht nicht, egal wie viel schneller ihre Architektur pro Gigabyte ist.',
+          "<strong>Für lokale LLMs ist die RTX 3060 12 GB der bessere Kauf als die Standard-RTX 4060 8 GB, weil die VRAM-Größe und nicht die GPU-Generation entscheidet, welche Modelle vollständig auf der GPU laufen.</strong> Ein 14B-Modell in Q4_K_M braucht rund 9-10 GB VRAM. Die 12 GB der RTX 3060 reichen dafür; bei den 8 GB der RTX 4060 muss ein Teil des Modells aus dem Arbeitsspeicher laufen, was deutlich langsamer ist.",
           'Das ist ein häufiger Verwechslungspunkt: Gamer stufen die RTX 4060 zurecht als die bessere Gaming-Karte ein, da Gaming-Workloads bei üblichen Auflösungen selten mehr als 8 GB benötigen. Lokale LLM-Inferenz ist anders — das gesamte Modell muss erst in den VRAM passen, bevor Geschwindigkeit überhaupt zählt. Eine schnellere Karte, die Ihr Modell nicht laden kann, ist für dieses Modell wertlos.',
-          'Die RTX 4060 gewinnt in einem Szenario: Wenn Sie ausschließlich Modelle betreiben, die in 8 GB passen (bis etwa 7B bei Q4), verschafft ihr die neuere Architektur mit leicht höheren Taktraten einen echten, wenn auch moderaten, Geschwindigkeitsvorteil gegenüber der 3060 bei gleicher Modellgröße.',
+          "Die RTX 4060 passt in einem Fall besser: wenn Sie nur Modelle bis 8 GB nutzen und Stromverbrauch, Abwärme oder ein kleineres Netzteil wichtig sind. NVIDIA gibt [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/) an, für die RTX 3060 [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/).",
         ],
         affiliateLinks: [
           {
@@ -375,8 +377,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 GB vs. RTX 4060 8 GB — Spec für Spec',
         content: [
-          'Die RTX 3060 12 GB nutzt ein 192-Bit-Speicherinterface mit ~360 GB/s Bandbreite. Die RTX 4060 nutzt trotz ihrer neueren Ada-Lovelace-Architektur ein schmaleres 128-Bit-Interface mit ~272 GB/s — eine bewusste Sparmaßnahme von NVIDIA, die sich speziell bei bandbreitenlimitierten Workloads wie LLM-Inferenz negativ auswirkt.',
-          'Auch beim Preis liegt die 3060 vorn: etwa 180-280 $ (ca. 155-240 €) gebraucht gegenüber 300-340 $ (ca. 260-290 €) neu für die 4060 (August 2026) — die 3060 kostet weniger und bietet mehr nutzbaren VRAM. Die Gebrauchtpreise der 3060 sind im Laufe von 2026 gestiegen, da ihre 12 GB für lokale KI zunehmend gefragt sind — prüfen Sie daher aktuelle Angebote, statt den Preis vom letzten Quartal anzunehmen. Der einzige Grund, die 4060 der 3060 vorzuziehen, ist der Neukauf mit Garantie bei ausschließlichem Betrieb von Modellen unter 8 GB.',
+          "Die RTX 3060 12 GB hat einen 192-Bit-Speicherbus mit ~360 GB/s. Die RTX 4060 nutzt trotz neuerer Ada-Lovelace-Architektur nur 128 Bit mit ~272 GB/s, und die Textgenerierung von LLMs hängt stark von der Bandbreite ab. Im Community-Thread [llama.cpp-CUDA-Benchmarks](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B, Q4_0) erzeugt die RTX 3060 12 GB etwa 76 Token pro Sekunde, selbst die schnellere RTX 4060 Ti 8 GB etwa 64; die Ti verarbeitet dafür den Prompt schneller. Die normale RTX 4060 fehlt in der Tabelle, und es sind nicht unsere eigenen Messungen.",
+          "Auch beim Preis liegt die 3060 vorn: etwa 180-280 $ (ca. 155-240 €) gebraucht gegenüber 300-340 $ (ca. 260-290 €) neu für die 4060 (August 2026) — die 3060 kostet weniger und bietet mehr nutzbaren VRAM. Die Gebrauchtpreise der 3060 sind im Laufe von 2026 gestiegen, da ihre 12 GB für lokale KI zunehmend gefragt sind — prüfen Sie daher aktuelle Angebote, statt den Preis vom letzten Quartal anzunehmen. Für die 4060 sprechen der geringere Stromverbrauch oder der Neukauf mit Garantie, wenn Sie nur Modelle unter 8 GB betreiben.",
         ],
       },
       bestModels: {
@@ -390,6 +392,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 GB — 7B-9B für die schnellste Erfahrung:** dieselben 7B-9B-Modelle laufen hier ebenfalls komfortabel, mit mehr Spielraum für ein längeres Kontextfenster.',
           '**RTX 3060 12 GB — bei 12B-14B zahlt sich der zusätzliche VRAM aus:** Phi-4 14B bei Q4_K_M (~9 GB) und Qwen3 14B bei Q4_K_M passen beide, ebenso Qwen3 8B bei Q8 (~9 GB), wenn Sie lieber Parameter gegen geringeren Quantisierungsverlust tauschen; keines davon lädt vollständig auf den 8 GB der RTX 4060.',
           '**Quantisierungs-Empfehlung:** Nutzen Sie Q5_K_M für 7B-8B-Modelle, wenn der VRAM es erlaubt — bessere Qualität als Q4 bei moderat größerem Speicherbedarf. Nutzen Sie Q4_K_M für 12B-14B-Modelle auf der RTX 3060; das ist dort in der Regel erforderlich, nicht nur eine Option.',
+        "**Neuere Optionen zum Ausprobieren:** `ollama pull qwen3.5:9b` (6,6 GB Download) passt knapp auf 8 GB und gut auf 12 GB; `ollama pull gemma4:12b` (7,7 GB Download) ist etwas für die 12-GB-Karte. Zur Laufzeit wird mehr Speicher belegt als der Download groß ist.",
         ],
       },
       howToConfigure: {
@@ -414,7 +417,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Kann die RTX 4060 überhaupt ein LLM betreiben?',
-            a: 'Ja — 7B-Modelle und kleinere passen bei Q4-Quantisierung komfortabel in ihre 8 GB VRAM, und sie laufen dort dank der neueren Architektur etwas schneller als auf der RTX 3060.',
+            a: "Ja. Modelle bis 7B in Q4-Quantisierung passen in die 8 GB VRAM und laufen gut. Größere Modelle weichen in den Arbeitsspeicher aus, was die Generierung deutlich bremst.",
           },
           {
             q: 'Was ist das beste Ollama-Modell für eine Karte mit 12 GB VRAM?',
@@ -425,8 +428,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Die RTX 4060 zielt auf 1080p-Gaming ab, wo 8 GB meist ausreichen. Sie wurde nie mit LLM-Inferenz als Zielworkload entwickelt, weshalb VRAM-hungrige Anwendungsfälle ihre Hauptschwäche offenlegen.',
           },
           {
-            q: 'Sollte ich im August 2026 eine der beiden Karten neu kaufen?',
-            a: 'Die RTX 3060 12 GB kauft man am besten gebraucht, da sie nicht mehr produziert wird. Die RTX 4060 wird weiterhin neu für etwa 300-340 $ verkauft. Wer speziell für LLMs neu kauft, ist mit der RTX 4060 Ti 16 GB (etwa 400-430 $) besser bedient als mit der Standard-RTX 4060.',
+            q: "Sollte ich eine der beiden Karten neu kaufen?",
+            a: "Die RTX 3060 12 GB war lange vor allem ein Gebrauchtkauf, laut Fachpresse sind [2026 aber wieder neue Karten](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition) bei einigen Händlern aufgetaucht, prüfen Sie also Neu- und Gebrauchtangebote. Die RTX 4060 wird weiterhin neu für etwa 300-340 $ verkauft (August 2026). Wer speziell für LLMs neu kauft, ist mit der RTX 4060 Ti 16 GB (etwa 400-430 $, August 2026) besser bedient als mit der Standard-RTX 4060.",
           },
         ],
       },
@@ -446,12 +449,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-es.webp',
     title: 'RTX 4060 vs RTX 3060 12GB para Ollama y LLMs Locales',
-    seoTitle: 'RTX 4060 vs RTX 3060 12GB para Ollama (2026)',
-    metaDescription: 'La RTX 3060 12GB supera a la RTX 4060 8GB estándar para Ollama y LLMs locales — más VRAM (12 GB vs 8 GB) importa más que la arquitectura reciente. Incluye los mejores modelos de Ollama por tarjeta y precios actuales.',
+    seoTitle: "RTX 4060 vs RTX 3060 12GB para Ollama: ¿cuál? (2026)",
+    metaDescription: "La RTX 3060 12GB supera a la RTX 4060 8GB en Ollama y LLMs locales: 12 GB de VRAM frente a 8 y un bus más ancho. Mira los mejores modelos y los precios.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -460,7 +463,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>La RTX 3060 12 GB supera a la RTX 4060 8 GB estándar para Ollama y LLMs locales, a pesar de ser una generación más antigua.</strong> La capacidad de VRAM, no la generación de arquitectura, es el cuello de botella para la inferencia local: los 12 GB de la 3060 caben modelos de 14B en Q4 que simplemente no cargan en los 8 GB de la 4060. La 4060 gana solo en modelos que caben en 8 GB, donde su arquitectura más nueva le da una ventaja de velocidad modesta.',
+    leadAnswerBlock: "<strong>La RTX 3060 12 GB supera a la RTX 4060 8 GB estándar en Ollama y LLMs locales, aunque es una generación anterior.</strong> En sus 12 GB caben modelos de 14B en Q4 que no entran completos en los 8 GB de la 4060, y además tiene más ancho de banda de memoria, que limita la velocidad de generación. La ventaja de la 4060 es su menor consumo (115 W frente a 170 W).",
     toc: [
       { label: 'Mejor Opción: RTX 3060 12 GB (Específicamente para LLMs Locales)', anchor: '#best-pick' },
       { label: 'RTX 3060 12 GB vs RTX 4060 8 GB — Especificación por Especificación', anchor: '#comparison' },
@@ -474,11 +477,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '¿Es mejor la RTX 4060 o la RTX 3060 12GB para Ollama y LLMs locales?',
         answer: 'La RTX 3060 12GB es mejor para Ollama y LLMs locales que la RTX 4060 8GB estándar — sus 4 GB adicionales de VRAM caben modelos de 14B que no caben en absoluto en la 4060.',
         bullets: [
-          'La RTX 3060 12 GB ejecuta modelos de Ollama de 14B en Q4_K_M (~9-10 GB), como Phi-4 14B o Qwen3 14B; la RTX 4060 8 GB no puede cargarlos.',
-          'La RTX 4060 solo es más rápida dentro del rango de 7B-8B que ambas tarjetas pueden cargar — su arquitectura más nueva supera ahí a la 3060.',
+          "La RTX 3060 12 GB ejecuta por completo en la GPU modelos de Ollama de 14B en Q4_K_M (~9-10 GB), como Phi-4 14B o Qwen3 14B; no caben enteros en los 8 GB de la RTX 4060.",
+          "La 3060 también tiene más ancho de banda (unos 360 frente a 272 GB/s); la 4060 consume menos, 115 W frente a 170 W.",
           'La RTX 4060 Ti 16GB (una tarjeta diferente, no la 4060 estándar) supera a ambas — consulta la guía de GPU por debajo de $600.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -486,8 +489,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'La VRAM decide al ganador: la RTX 3060 12 GB carga modelos de 14B que la RTX 4060 8 GB no puede cargar en absoluto',
-          'Dentro de los modelos que ambas tarjetas soportan (7B-8B), la arquitectura más nueva de la RTX 4060 es modestamente más rápida',
+          "La VRAM decide: en la RTX 3060 12 GB caben modelos de 14B que no entran completos en los 8 GB de la RTX 4060",
+          "Al generar texto, la RTX 3060 también tiene ventaja de ancho de banda; la RTX 4060 consume menos (115 W frente a 170 W)",
           'No confundas la RTX 4060 estándar (8 GB) con la RTX 4060 Ti 16 GB — son tarjetas diferentes con distinta VRAM',
           'Para LLMs locales específicamente, compra primero por VRAM y después por generación',
         ],
@@ -496,9 +499,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Mejor Opción: RTX 3060 12 GB (Específicamente para LLMs Locales)',
         content: [
-          '<strong>Para ejecutar LLMs locales, la RTX 3060 12 GB es mejor compra que la RTX 4060 8 GB estándar, porque la capacidad de VRAM — no la generación de la GPU — es lo que determina qué modelos cargarán siquiera.</strong> Un modelo de 14B en Q4_K_M necesita aproximadamente 9-10 GB de VRAM. Los 12 GB de la RTX 3060 cubren eso con margen de sobra; los 8 GB de la RTX 4060 simplemente no pueden contenerlo, sin importar cuánto más rápida sea su arquitectura por gigabyte.',
+          "<strong>Para LLMs locales, la RTX 3060 12 GB es mejor compra que la RTX 4060 8 GB estándar, porque la cantidad de VRAM, no la generación de la GPU, decide qué modelos caben enteros en la tarjeta.</strong> Un modelo de 14B en Q4_K_M necesita unos 9-10 GB. Los 12 GB de la RTX 3060 bastan; con los 8 GB de la RTX 4060 parte del modelo pasa a la RAM del sistema, que es mucho más lenta.",
           'Este es un punto común de confusión: los gamers tratan correctamente a la RTX 4060 como la mejor tarjeta para gaming, ya que las cargas de trabajo de gaming rara vez necesitan más de 8 GB en resoluciones habituales. La inferencia de LLM local es diferente — todo el modelo debe caber en la VRAM antes de que la velocidad importe. Una tarjeta más rápida que no puede cargar tu modelo no sirve de nada para ese modelo.',
-          'La RTX 4060 sí gana en un escenario: si ejecutas exclusivamente modelos que caben en 8 GB (hasta unos 7B en Q4), su arquitectura más nueva y sus relojes ligeramente más altos le dan una ventaja de velocidad real, aunque modesta, sobre la 3060 en ese mismo tamaño de modelo.',
+          "La RTX 4060 encaja mejor en un caso: si solo usas modelos que caben en 8 GB y te importan el consumo, el calor o una fuente pequeña. NVIDIA indica [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/), frente a [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) en la RTX 3060.",
         ],
         affiliateLinks: [
           {
@@ -521,8 +524,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 GB vs RTX 4060 8 GB — Especificación por Especificación',
         content: [
-          'La RTX 3060 12 GB usa un bus de memoria de 192 bits a ~360 GB/s de ancho de banda. La RTX 4060 usa un bus más estrecho de 128 bits a ~272 GB/s, a pesar de su arquitectura Ada Lovelace más nueva — una decisión deliberada de NVIDIA para reducir costos que la perjudica específicamente en cargas de trabajo limitadas por el ancho de banda de memoria, como la inferencia de LLM.',
-          'El precio también favorece a la 3060: a unos $180-280 (aprox. 155-240 €) usada frente a $300-340 (aprox. 260-290 €) nueva para la 4060 (agosto de 2026), la 3060 cuesta menos mientras ofrece más VRAM utilizable. Los precios de la 3060 usada han subido a lo largo de 2026 a medida que sus 12 GB se volvieron más buscados para IA local, así que consulta los anuncios actuales en lugar de asumir el precio del trimestre pasado. La única razón para elegir la 4060 sobre la 3060 es comprar nueva con garantía y ejecutar solo modelos por debajo de 8 GB.',
+          "La RTX 3060 12 GB usa un bus de 192 bits con ~360 GB/s. La RTX 4060 se queda en 128 bits y ~272 GB/s pese a su arquitectura Ada Lovelace más nueva, y la generación de texto depende mucho del ancho de banda. En el hilo comunitario de [benchmarks CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B, Q4_0), la RTX 3060 12 GB genera unos 76 tokens por segundo e incluso la RTX 4060 Ti 8 GB, más potente, unos 64; la Ti procesa el prompt más rápido. La RTX 4060 estándar no aparece en esa tabla y no son mediciones nuestras.",
+          "El precio también favorece a la 3060: a unos $180-280 (aprox. 155-240 €) usada frente a $300-340 (aprox. 260-290 €) nueva para la 4060 (agosto de 2026), la 3060 cuesta menos mientras ofrece más VRAM utilizable. Los precios de la 3060 usada han subido a lo largo de 2026 a medida que sus 12 GB se volvieron más buscados para IA local, así que consulta los anuncios actuales en lugar de asumir el precio del trimestre pasado. Elegir la 4060 tiene sentido por su menor consumo, o para comprar nueva con garantía usando solo modelos por debajo de 8 GB.",
         ],
       },
       bestModels: {
@@ -536,6 +539,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 GB — 7B-9B para la experiencia más rápida:** los mismos modelos de 7B-9B también funcionan cómodamente aquí, con más margen para una ventana de contexto más larga.',
           '**RTX 3060 12 GB — en 12B-14B es donde compensa la VRAM extra:** Phi-4 14B en Q4_K_M (~9 GB) y Qwen3 14B en Q4_K_M caben ambos, igual que Qwen3 8B en Q8 (~9 GB) si prefieres cambiar parámetros por menos pérdida de cuantización; ninguno carga por completo en los 8 GB de la RTX 4060.',
           '**Guía de cuantización:** usa Q5_K_M para modelos de 7B-8B cuando la VRAM lo permita — mejor calidad que Q4 con un aumento de tamaño modesto. Usa Q4_K_M para modelos de 12B-14B en la RTX 3060; ahí suele ser necesario para que quepan, no solo una opción.',
+        "**Opciones más recientes para probar:** `ollama pull qwen3.5:9b` (descarga de 6.6 GB) cabe justo en 8 GB y holgado en 12 GB; `ollama pull gemma4:12b` (7.7 GB) es para la tarjeta de 12 GB. El uso de memoria al ejecutar supera el tamaño de la descarga.",
         ],
       },
       howToConfigure: {
@@ -560,7 +564,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puede la RTX 4060 ejecutar algún LLM en absoluto?',
-            a: 'Sí — los modelos de 7B y menores con cuantización Q4 caben cómodamente en sus 8 GB de VRAM, y los ejecuta ligeramente más rápido que la RTX 3060 en ese tamaño gracias a su arquitectura más nueva.',
+            a: "Sí. Los modelos de 7B o menos en Q4 caben en sus 8 GB de VRAM y funcionan bien. Los modelos mayores se desbordan a la RAM del sistema, lo que ralentiza mucho la generación.",
           },
           {
             q: '¿Cuál es el mejor modelo de Ollama para una tarjeta con 12 GB de VRAM?',
@@ -571,8 +575,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'La RTX 4060 apunta al gaming en 1080p, donde 8 GB suele ser suficiente. Nunca fue diseñada con la inferencia de LLM como carga de trabajo objetivo, por lo que los casos de uso hambrientos de VRAM exponen su principal debilidad.',
           },
           {
-            q: '¿Debería comprar cualquiera de las dos tarjetas nueva en agosto de 2026?',
-            a: 'La RTX 3060 12 GB se compra mejor usada, ya que ya no está en producción. La RTX 4060 todavía se vende nueva por unos $300-340. Si compras nueva específicamente para LLMs, la RTX 4060 Ti 16 GB (unos $400-430) es mejor opción nueva que la RTX 4060 estándar.',
+            q: "¿Debería comprar alguna de las dos tarjetas nueva?",
+            a: "Durante mucho tiempo la RTX 3060 12 GB se compraba sobre todo usada, pero la prensa especializada [informó en 2026](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition) de que habían vuelto tarjetas nuevas a algunas tiendas, así que mira ambas opciones. La RTX 4060 todavía se vende nueva por unos $300-340 (agosto de 2026). Si compras nueva para LLMs, la RTX 4060 Ti 16 GB (unos $400-430, agosto de 2026) es mejor que la RTX 4060 estándar.",
           },
         ],
       },
@@ -592,12 +596,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-fr.webp',
     title: 'RTX 4060 vs RTX 3060 12 Go pour Ollama et les LLM locaux',
-    seoTitle: 'RTX 4060 vs RTX 3060 12 Go pour Ollama (2026)',
-    metaDescription: 'La RTX 3060 12 Go surpasse la RTX 4060 8 Go standard pour Ollama et les LLM locaux — plus de VRAM (12 Go contre 8 Go) compte plus que l\'architecture récente. Avec les meilleurs modèles Ollama par carte et les prix actuels.',
+    seoTitle: "RTX 4060 ou RTX 3060 12 Go pour Ollama : laquelle ? (2026)",
+    metaDescription: "La RTX 3060 12 Go surpasse la RTX 4060 8 Go pour Ollama et les LLM locaux : 12 Go de VRAM contre 8 et un bus plus large. Modèles conseillés et les prix.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -606,7 +610,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>La RTX 3060 12 Go surpasse la RTX 4060 8 Go standard pour Ollama et les LLM locaux, malgré une génération de retard.</strong> C\'est la capacité de VRAM, et non la génération d\'architecture, qui constitue le goulot d\'étranglement pour l\'inférence locale : les 12 Go de la 3060 accueillent des modèles 14B en Q4 qui ne se chargent tout simplement pas sur les 8 Go de la 4060. La 4060 ne l\'emporte que pour les modèles qui tiennent dans 8 Go, où son architecture plus récente offre un léger gain de vitesse.',
+    leadAnswerBlock: "<strong>La RTX 3060 12 Go surpasse la RTX 4060 8 Go standard pour Ollama et les LLM locaux, bien qu’elle ait une génération de plus.</strong> Ses 12 Go accueillent des modèles 14B en Q4 qui ne tiennent pas entièrement dans les 8 Go de la 4060, et elle offre plus de bande passante mémoire, qui limite la vitesse de génération. L’atout de la 4060 est sa consommation plus faible (115 W contre 170 W).",
     toc: [
       { label: 'Meilleur choix : RTX 3060 12 Go (spécifiquement pour les LLM locaux)', anchor: '#best-pick' },
       { label: 'RTX 3060 12 Go vs RTX 4060 8 Go — comparatif détaillé', anchor: '#comparison' },
@@ -620,11 +624,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'La RTX 4060 ou la RTX 3060 12 Go est-elle la meilleure pour Ollama et les LLM locaux ?',
         answer: 'La RTX 3060 12 Go est meilleure que la RTX 4060 8 Go standard pour Ollama et les LLM locaux — ses 4 Go de VRAM supplémentaires accueillent des modèles 14B qui ne tiennent pas du tout sur la 4060.',
         bullets: [
-          'La RTX 3060 12 Go fait tourner des modèles Ollama 14B en Q4_K_M (~9-10 Go), comme Phi-4 14B ou Qwen3 14B ; la RTX 4060 8 Go ne peut pas les charger.',
-          'La RTX 4060 n\'est plus rapide que dans la plage 7B-8B que les deux cartes peuvent contenir — son architecture plus récente y devance légèrement la 3060.',
+          "La RTX 3060 12 Go exécute entièrement sur le GPU des modèles Ollama 14B en Q4_K_M (~9-10 Go), comme Phi-4 14B ou Qwen3 14B ; ils ne tiennent pas entièrement dans les 8 Go de la RTX 4060.",
+          "La 3060 a aussi plus de bande passante (environ 360 contre 272 Go/s) ; la 4060 consomme moins, 115 W contre 170 W.",
           'La RTX 4060 Ti 16 Go (une carte différente, pas la 4060 standard) surpasse les deux — voir le guide GPU sous 600 $.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -632,8 +636,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'La VRAM détermine le gagnant : la RTX 3060 12 Go accueille des modèles 14B que la RTX 4060 8 Go ne peut pas charger du tout',
-          'Sur les modèles que les deux cartes peuvent contenir (7B-8B), l\'architecture plus récente de la RTX 4060 est légèrement plus rapide',
+          "La VRAM fait la différence : la RTX 3060 12 Go accueille des modèles 14B qui ne tiennent pas entièrement dans les 8 Go de la RTX 4060",
+          "Pour la génération de texte, la RTX 3060 a aussi l’avantage de la bande passante ; la RTX 4060 consomme moins (115 W contre 170 W)",
           'Ne confondez pas la RTX 4060 standard (8 Go) avec la RTX 4060 Ti 16 Go — ce sont des cartes différentes avec des VRAM différentes',
           'Pour les LLM locaux spécifiquement, achetez d\'abord sur la VRAM, la génération vient ensuite',
         ],
@@ -642,9 +646,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Meilleur choix : RTX 3060 12 Go (spécifiquement pour les LLM locaux)',
         content: [
-          '<strong>Pour faire tourner des LLM locaux, la RTX 3060 12 Go est un meilleur achat que la RTX 4060 8 Go standard, car c\'est la capacité de VRAM — et non la génération du GPU — qui détermine quels modèles peuvent se charger.</strong> Un modèle 14B en Q4_K_M nécessite environ 9-10 Go de VRAM. Les 12 Go de la RTX 3060 couvrent cela avec de la marge ; les 8 Go de la RTX 4060 ne peuvent tout simplement pas le contenir, quelle que soit la rapidité de son architecture par gigaoctet.',
+          "<strong>Pour les LLM locaux, la RTX 3060 12 Go est un meilleur achat que la RTX 4060 8 Go standard, car c’est la VRAM, et non la génération du GPU, qui détermine quels modèles tiennent entièrement sur la carte.</strong> Un modèle 14B en Q4_K_M demande environ 9-10 Go. Les 12 Go de la RTX 3060 suffisent ; avec les 8 Go de la RTX 4060, une partie du modèle passe en RAM système, ce qui est bien plus lent.",
           'C\'est une confusion fréquente : les joueurs considèrent à juste titre la RTX 4060 comme la meilleure carte pour le gaming, car les charges de travail de jeu nécessitent rarement plus de 8 Go aux résolutions courantes. L\'inférence LLM locale est différente — le modèle entier doit tenir en VRAM avant même que la vitesse n\'entre en jeu. Une carte plus rapide qui ne peut pas charger votre modèle est inutile pour ce modèle.',
-          'La RTX 4060 gagne dans un seul scénario : si vous n\'exécutez que des modèles tenant dans 8 Go (jusqu\'à environ 7B en Q4), son architecture plus récente et ses fréquences légèrement plus élevées lui donnent un avantage de vitesse réel, bien que modeste, sur la 3060 à cette même taille de modèle.',
+          "La RTX 4060 convient mieux dans un cas : vous n’utilisez que des modèles tenant dans 8 Go et la consommation, la chaleur ou une petite alimentation comptent. NVIDIA annonce [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/), contre [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) pour la RTX 3060.",
         ],
         affiliateLinks: [
           {
@@ -667,8 +671,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 Go vs RTX 4060 8 Go — comparatif détaillé',
         content: [
-          'La RTX 3060 12 Go utilise un bus mémoire 192 bits à ~360 Go/s de bande passante. La RTX 4060 utilise un bus plus étroit de 128 bits à ~272 Go/s, malgré son architecture Ada Lovelace plus récente — une réduction de coûts délibérée de NVIDIA qui la pénalise spécifiquement sur les charges de travail limitées par la bande passante mémoire comme l\'inférence LLM.',
-          'Le prix favorise aussi la 3060 : environ 180-280 $ (env. 155-240 €) d\'occasion contre 300-340 $ (env. 260-290 €) neuve pour la 4060 (août 2026), la 3060 coûte moins cher tout en offrant plus de VRAM utilisable. Les prix d\'occasion de la 3060 ont augmenté au cours de 2026 à mesure que ses 12 Go devenaient plus recherchés pour l\'IA locale — vérifiez donc les annonces actuelles plutôt que de supposer le prix du trimestre dernier. La seule raison de préférer la 4060 à la 3060 est d\'acheter neuf avec garantie en n\'exécutant jamais que des modèles sous 8 Go.',
+          "La RTX 3060 12 Go dispose d’un bus de 192 bits à ~360 Go/s. La RTX 4060 se limite à 128 bits et ~272 Go/s malgré son architecture Ada Lovelace plus récente, or la génération de texte dépend fortement de la bande passante. Dans le fil communautaire de [benchmarks CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B, Q4_0), la RTX 3060 12 Go génère environ 76 tokens par seconde, et même la RTX 4060 Ti 8 Go, plus rapide, environ 64 ; la Ti traite en revanche le prompt plus vite. La RTX 4060 standard ne figure pas dans ce tableau, et ce ne sont pas nos propres mesures.",
+          "Le prix favorise aussi la 3060 : environ 180-280 $ (env. 155-240 €) d'occasion contre 300-340 $ (env. 260-290 €) neuve pour la 4060 (août 2026), la 3060 coûte moins cher tout en offrant plus de VRAM utilisable. Les prix d'occasion de la 3060 ont augmenté au cours de 2026 à mesure que ses 12 Go devenaient plus recherchés pour l'IA locale — vérifiez donc les annonces actuelles plutôt que de supposer le prix du trimestre dernier. On peut préférer la 4060 pour sa consommation plus faible, ou pour acheter neuf avec garantie en restant sur des modèles de moins de 8 Go.",
         ],
       },
       bestModels: {
@@ -682,6 +686,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 Go — 7B-9B pour l\'expérience la plus rapide :** les mêmes modèles 7B-9B tournent aussi confortablement ici, avec plus de marge pour une fenêtre de contexte plus longue.',
           '**RTX 3060 12 Go — le VRAM supplémentaire paie en 12B-14B :** Phi-4 14B en Q4_K_M (~9 Go) et Qwen3 14B en Q4_K_M tiennent tous les deux, tout comme Qwen3 8B en Q8 (~9 Go) si vous préférez échanger des paramètres contre moins de perte de quantification ; aucun ne se charge entièrement sur les 8 Go de la RTX 4060.',
           '**Conseils de quantification :** utilisez Q5_K_M pour les modèles 7B-8B quand la VRAM le permet — meilleure qualité que Q4 pour une taille modestement plus grande. Utilisez Q4_K_M pour les modèles 12B-14B sur la RTX 3060 ; c\'est généralement nécessaire pour que ça tienne, pas juste une option.',
+        "**Options plus récentes à essayer :** `ollama pull qwen3.5:9b` (6.6 Go à télécharger) tient de justesse sur 8 Go et à l’aise sur 12 Go ; `ollama pull gemma4:12b` (7.7 Go) vise la carte 12 Go. L’usage mémoire à l’exécution dépasse la taille du téléchargement.",
         ],
       },
       howToConfigure: {
@@ -706,7 +711,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'La RTX 4060 peut-elle faire tourner un LLM ?',
-            a: 'Oui — les modèles 7B et plus petits en quantification Q4 tiennent confortablement dans ses 8 Go de VRAM, et elle les exécute légèrement plus vite que la RTX 3060 à cette taille grâce à son architecture plus récente.',
+            a: "Oui. Les modèles 7B et plus petits en Q4 tiennent dans ses 8 Go de VRAM et tournent bien. Les modèles plus gros débordent dans la RAM système, ce qui ralentit nettement la génération.",
           },
           {
             q: 'Quel est le meilleur modèle Ollama pour une carte à 12 Go de VRAM ?',
@@ -717,8 +722,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'La RTX 4060 cible le gaming en 1080p, où 8 Go suffisent généralement. Elle n\'a jamais été conçue avec l\'inférence LLM comme charge de travail cible, ce qui explique pourquoi les usages gourmands en VRAM révèlent sa principale faiblesse.',
           },
           {
-            q: 'Faut-il acheter l\'une ou l\'autre carte neuve en août 2026 ?',
-            a: 'La RTX 3060 12 Go s\'achète de préférence d\'occasion, car elle n\'est plus produite. La RTX 4060 est encore vendue neuve pour environ 300-340 $. Si vous achetez neuf spécifiquement pour les LLM, la RTX 4060 Ti 16 Go (environ 400-430 $) est une meilleure option neuve que la RTX 4060 standard.',
+            q: "Faut-il acheter l’une de ces cartes neuve ?",
+            a: "La RTX 3060 12 Go a longtemps été surtout un achat d’occasion, mais la presse spécialisée a [signalé en 2026](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition) le retour de cartes neuves chez certains revendeurs : regardez le neuf et l’occasion. La RTX 4060 est encore vendue neuve environ 300-340 $ (août 2026). Pour un achat neuf destiné aux LLM, la RTX 4060 Ti 16 Go (environ 400-430 $, août 2026) est un meilleur choix que la RTX 4060 standard.",
           },
         ],
       },
@@ -738,12 +743,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-ja.webp',
     title: 'RTX 4060 vs RTX 3060 12GB: Ollamaとローカルllmに良いのはどちら?',
-    seoTitle: 'RTX 4060 vs RTX 3060 12GB Ollama比較 2026',
-    metaDescription: 'RTX 3060 12GBは標準のRTX 4060 8GBよりOllamaとローカルLLMで優れています — VRAM容量(12GB対8GB)が新しいアーキテクチャより重要です。カード別おすすめOllamaモデルと最新価格を掲載。',
+    seoTitle: "RTX 4060とRTX 3060 12GB比較（2026）",
+    metaDescription: "OllamaとローカルLLMではRTX 3060 12GBがRTX 4060 8GBより有利です。VRAMは12GB対8GB、メモリバスも広めです。カード別のおすすめモデルと価格を掲載。",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -752,7 +757,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>RTX 3060 12GBは、1世代古いにもかかわらず標準のRTX 4060 8GBよりOllamaとローカルLLMで優れています。</strong>ローカル推論のボトルネックはアーキテクチャ世代ではなくVRAM容量です。3060の12GBは4060の8GBには全く読み込めない14BモデルをQ4で収めます。4060が勝るのは8GBに収まるモデルの場合のみで、そこでは新しいアーキテクチャがわずかな速度優位をもたらします。',
+    leadAnswerBlock: "<strong>OllamaとローカルLLMでは、1世代古いRTX 3060 12GBが標準のRTX 4060 8GBを上回ります。</strong>3060の12GBには、4060の8GBには収まりきらないQ4の14Bモデルが入ります。さらに、文章生成の速さを左右するメモリ帯域幅も上です。4060の利点は消費電力の低さ(115W対170W)です。",
     toc: [
       { label: 'ベストピック: RTX 3060 12GB(ローカルLLM専用として)', anchor: '#best-pick' },
       { label: 'RTX 3060 12GB vs RTX 4060 8GB — スペック比較', anchor: '#comparison' },
@@ -766,11 +771,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'RTX 4060とRTX 3060 12GB、OllamaとローカルLLMに良いのはどちら?',
         answer: 'RTX 3060 12GBは標準のRTX 4060 8GBよりOllamaとローカルLLMに優れています — 追加の4GB分のVRAMにより、4060では全く収まらない14Bモデルが動作します。',
         bullets: [
-          'RTX 3060 12GBはPhi-4 14BやQwen3 14BなどのOllama 14BモデルをQ4_K_M(約9-10GB)で動かせますが、RTX 4060 8GBは読み込みすらできません。',
-          'RTX 4060は両カードが収まる7B-8B範囲内でのみ高速です — そこでは新しいアーキテクチャが3060を上回ります。',
+          "RTX 3060 12GBは、Phi-4 14BやQwen3 14BなどのOllama 14Bモデル(Q4_K_M、約9-10GB)をすべてGPU上で動かせます。RTX 4060の8GBには収まりきりません。",
+          "帯域幅も3060が上です(約360GB/s対272GB/s)。4060の利点は消費電力の低さで、115W対170Wです。",
           'RTX 4060 Ti 16GB(標準の4060とは別のカード)はどちらよりも優れています — 600ドル以下GPUガイドを参照してください。',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -778,8 +783,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'VRAMが勝敗を決める: RTX 3060 12GBはRTX 4060 8GBが全く読み込めない14Bモデルを収める',
-          '両カードが収まるモデル(7B-8B)の範囲内では、RTX 4060の新しいアーキテクチャがわずかに高速',
+          "VRAMが勝敗を決める: RTX 3060 12GBには、RTX 4060の8GBに収まりきらない14Bモデルが入ります",
+          "文章生成では帯域幅でもRTX 3060が有利です。RTX 4060は消費電力が低めです(115W対170W)",
           '標準のRTX 4060(8GB)とRTX 4060 Ti 16GBを混同しないこと — VRAMの異なる別のカード',
           'ローカルLLM専用に絞るなら、まずVRAM、次に世代の順で購入すること',
         ],
@@ -788,9 +793,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'ベストピック: RTX 3060 12GB(ローカルLLM専用として)',
         content: [
-          '<strong>ローカルLLMを動かす目的では、RTX 3060 12GBが標準のRTX 4060 8GBより優れた買い物です。なぜなら、そもそもどのモデルが読み込めるかを決めるのはGPU世代ではなくVRAM容量だからです。</strong>14BモデルはQ4_K_Mで約9-10GBのVRAMが必要です。RTX 3060の12GBは余裕を持ってこれをクリアしますが、RTX 4060の8GBはアーキテクチャがギガバイトあたりどれほど高速でも単純に収まりません。',
+          "<strong>ローカルLLMにはRTX 3060 12GBの方が標準のRTX 4060 8GBより適しています。モデルがすべてGPUに載るかを決めるのは、GPUの世代ではなくVRAM容量だからです。</strong>Q4_K_Mの14Bモデルには約9-10GBのVRAMが必要です。RTX 3060の12GBなら足りますが、RTX 4060の8GBではモデルの一部をシステムRAMで処理することになり、大幅に遅くなります。",
           'これはよくある混乱点です。ゲーマーはRTX 4060をゲーミング向けの優れたカードとして正しく評価します。一般的な解像度でのゲーミングワークロードは8GB以上を必要とすることが稀だからです。ローカルLLM推論は事情が異なります — 速度が問題になる前に、モデル全体がVRAMに収まる必要があります。モデルを読み込めない高速カードは、そのモデルに関しては無価値です。',
-          'RTX 4060が勝る場面が一つあります: 8GBに収まるモデル(Q4で約7Bまで)のみを使う場合、新しいアーキテクチャとわずかに高いクロックにより、同じモデルサイズで3060に対して実質的な(ただし控えめな)速度優位があります。',
+          "RTX 4060が向くのは、8GBに収まるモデルだけを使い、消費電力や発熱、小さめの電源を重視する場合です。NVIDIAの公称値は[115W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/)で、RTX 3060は[170W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)です。",
         ],
         affiliateLinks: [
           {
@@ -813,8 +818,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12GB vs RTX 4060 8GB — スペック比較',
         content: [
-          'RTX 3060 12GBは192bitメモリバスで約360 GB/sの帯域幅を使用します。RTX 4060は新しいAda Lovelaceアーキテクチャにもかかわらず、より狭い128bitバスで約272 GB/sです — NVIDIAの意図的なコスト削減であり、LLM推論のようなメモリ帯域幅に律速されるワークロードには特に不利に働きます。',
-          '価格も3060に有利です: 中古約180-280ドル対、4060の新品約300-340ドル(2026年8月時点)、3060はより低価格でより多くの実用VRAMを提供します。3060の中古価格は、そのVRAM 12GBがローカルAI用途で求められるようになるにつれ2026年を通じて上昇傾向にあるため、前四半期の価格を前提とせず現在の出品を確認してください。4060を3060より選ぶ唯一の理由は、保証付きの新品を購入し、8GB未満のモデルしか動かさない場合です。',
+          "RTX 3060 12GBは192ビットバスで帯域幅は約360GB/sです。RTX 4060は新しいAda Lovelace世代ながら128ビットで約272GB/sにとどまり、LLMの文章生成は帯域幅に大きく依存します。コミュニティ投稿の[llama.cpp CUDAベンチマーク](https://github.com/ggml-org/llama.cpp/discussions/15013)(Llama 2 7B、Q4_0)では、RTX 3060 12GBが毎秒約76トークン、より高性能なRTX 4060 Ti 8GBでも約64トークンです(プロンプト処理はTiが高速)。標準のRTX 4060はこの表になく、当サイトの測定値でもありません。",
+          "価格も3060に有利です: 中古約180-280ドル対、4060の新品約300-340ドル(2026年8月時点)、3060はより低価格でより多くの実用VRAMを提供します。3060の中古価格は、そのVRAM 12GBがローカルAI用途で求められるようになるにつれ2026年を通じて上昇傾向にあるため、前四半期の価格を前提とせず現在の出品を確認してください。4060を選ぶ理由は、消費電力の低さか、8GB未満のモデルだけを使う前提で保証付きの新品を買いたい場合です。",
         ],
       },
       bestModels: {
@@ -828,6 +833,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12GB — 最速の体験には7B-9B:** 同じ7B-9Bモデルもここで快適に動作し、より長いコンテキストウィンドウの余裕があります。',
           '**RTX 3060 12GB — 12B-14Bで追加VRAMが活きる:** Phi-4 14B(Q4_K_Mで約9GB)とQwen3 14B(Q4_K_M)はどちらも収まり、量子化による劣化を抑えたい場合はQwen3 8BのQ8(約9GB)も選べます。いずれもRTX 4060の8GBには完全には収まりません。',
           '**量子化の指針:** VRAMに余裕があれば7B-8BモデルにはQ5_K_Mを使用してください — Q4よりやや大きくなりますが品質が向上します。RTX 3060の12B-14BモデルにはQ4_K_Mを使用してください。これは選択肢というより、収めるために一般的に必要です。',
+        "**新しい選択肢：** `ollama pull qwen3.5:9b`(ダウンロード6.6GB)は8GBではぎりぎり、12GBなら余裕があります。`ollama pull gemma4:12b`(7.7GB)は12GBカード向けです。実行時のメモリ使用量はダウンロードサイズより大きくなります。",
         ],
       },
       howToConfigure: {
@@ -852,7 +858,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RTX 4060で何かLLMを動かせますか?',
-            a: 'はい — 7B以下のモデルはQ4量子化で8GBのVRAMに快適に収まり、新しいアーキテクチャによりそのサイズではRTX 3060よりわずかに高速です。',
+            a: "はい。Q4量子化の7B以下のモデルは8GBのVRAMに収まり、快適に動きます。それより大きいモデルはシステムRAMにあふれ、生成がかなり遅くなります。",
           },
           {
             q: '12GB VRAMのカードに最適なOllamaモデルは何ですか?',
@@ -863,8 +869,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'RTX 4060は1080pゲーミングを対象としており、そこでは通常8GBで十分です。LLM推論をターゲットワークロードとして設計されたことは一度もなく、それがVRAMを大量に消費するユースケースでその弱点が露呈する理由です。',
           },
           {
-            q: '2026年8月時点でどちらかのカードを新品で買うべきですか?',
-            a: 'RTX 3060 12GBは生産終了しているため中古での購入が最善です。RTX 4060はまだ新品で約300-340ドルで販売されています。LLM専用に新品を買うなら、標準のRTX 4060よりRTX 4060 Ti 16GB(約400-430ドル)の方が良い新品の選択肢です。',
+            q: "どちらかのカードを新品で買うべきですか?",
+            a: "RTX 3060 12GBは長らく中古が中心でしたが、[2026年に一部の販売店で新品が再び出回っていると報じられています](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition)。新品と中古の両方を確認してください。RTX 4060は新品が約300-340ドルで販売されています(2026年8月時点)。LLM目的で新品を買うなら、標準のRTX 4060よりRTX 4060 Ti 16GB(約400-430ドル、2026年8月時点)が適しています。",
           },
         ],
       },
@@ -884,12 +890,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-ko.webp',
     title: 'RTX 4060 대 RTX 3060 12GB: Ollama와 로컬 LLM 비교',
-    seoTitle: 'RTX 4060 대 RTX 3060 12GB Ollama 비교 2026',
-    metaDescription: 'RTX 3060 12GB가 표준 RTX 4060 8GB보다 Ollama와 로컬 LLM에서 더 우수합니다 — 더 많은 VRAM(12GB 대 8GB)이 최신 아키텍처보다 중요합니다. 카드별 최적 Ollama 모델과 최신 가격을 포함합니다.',
+    seoTitle: "RTX 4060 vs 3060 12GB 비교 (2026)",
+    metaDescription: "Ollama와 로컬 LLM에서는 RTX 3060 12GB가 RTX 4060 8GB보다 유리합니다. VRAM 12GB 대 8GB, 메모리 버스도 더 넓습니다. 카드별 모델과 가격을 정리했습니다.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -898,7 +904,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>RTX 3060 12GB는 한 세대 더 오래되었음에도 Ollama와 로컬 LLM에서 표준 RTX 4060 8GB를 능가합니다.</strong> 로컬 추론의 병목은 아키텍처 세대가 아니라 VRAM 용량입니다. 3060의 12GB는 4060의 8GB에서는 전혀 로드되지 않는 Q4의 14B 모델을 수용합니다. 4060은 8GB에 맞는 모델에서만 우위를 보이며, 이 경우 최신 아키텍처가 적당한 속도 우위를 제공합니다.',
+    leadAnswerBlock: "<strong>Ollama와 로컬 LLM에서는 한 세대 이전인 RTX 3060 12GB가 표준 RTX 4060 8GB보다 낫습니다.</strong> 3060의 12GB에는 4060의 8GB에 다 들어가지 않는 Q4 14B 모델이 들어갑니다. 텍스트 생성 속도를 좌우하는 메모리 대역폭도 더 높습니다. 4060의 장점은 낮은 소비 전력입니다(115W 대 170W).",
     toc: [
       { label: '최적의 선택: RTX 3060 12GB(특히 로컬 LLM용)', anchor: '#best-pick' },
       { label: 'RTX 3060 12GB 대 RTX 4060 8GB — 사양별 비교', anchor: '#comparison' },
@@ -912,11 +918,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'RTX 4060과 RTX 3060 12GB 중 Ollama와 로컬 LLM에 어느 것이 더 나은가?',
         answer: 'RTX 3060 12GB는 표준 RTX 4060 8GB보다 Ollama와 로컬 LLM에 더 나은 선택입니다 — 추가 4GB VRAM 덕분에 4060에서는 전혀 맞지 않는 14B 모델을 수용합니다.',
         bullets: [
-          'RTX 3060 12GB는 Phi-4 14B나 Qwen3 14B 같은 14B Ollama 모델을 Q4_K_M(약 9-10GB)에서 구동합니다. RTX 4060 8GB는 이를 로드할 수 없습니다.',
-          'RTX 4060은 두 카드 모두 수용 가능한 7B-8B 범위 내에서만 더 빠릅니다 — 최신 아키텍처가 그 지점에서 3060을 앞섭니다.',
+          "RTX 3060 12GB는 Phi-4 14B, Qwen3 14B 같은 Q4_K_M(약 9-10GB) 14B Ollama 모델을 GPU에 전부 올려 구동합니다. RTX 4060의 8GB에는 다 들어가지 않습니다.",
+          "대역폭도 3060이 높습니다(약 360 대 272GB/s). 4060의 장점은 낮은 소비 전력으로 115W 대 170W입니다.",
           'RTX 4060 Ti 16GB(표준 4060과는 다른 카드)는 두 카드 모두를 능가합니다 — 600달러 이하 GPU 가이드를 참고하십시오.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -924,8 +930,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'VRAM이 승자를 결정합니다: RTX 3060 12GB는 RTX 4060 8GB가 전혀 로드할 수 없는 14B 모델을 수용합니다',
-          '두 카드가 모두 수용하는 모델(7B-8B)에서는 RTX 4060의 최신 아키텍처가 다소 더 빠릅니다',
+          "VRAM이 승부를 가릅니다. RTX 3060 12GB에는 RTX 4060의 8GB에 다 들어가지 않는 14B 모델이 들어갑니다",
+          "텍스트 생성에서는 대역폭도 RTX 3060이 앞서며, RTX 4060은 전력을 덜 씁니다(115W 대 170W)",
           '표준 RTX 4060(8GB)과 RTX 4060 Ti 16GB를 혼동하지 마십시오 — VRAM이 다른 별개의 카드입니다',
           '로컬 LLM에 한해서는 세대보다 VRAM을 먼저 기준으로 구매하십시오',
         ],
@@ -934,9 +940,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: '최적의 선택: RTX 3060 12GB(특히 로컬 LLM용)',
         content: [
-          '<strong>로컬 LLM 구동에는 RTX 3060 12GB가 표준 RTX 4060 8GB보다 더 나은 구매입니다. GPU 세대가 아니라 VRAM 용량이 어떤 모델이 애초에 로드될지를 결정하기 때문입니다.</strong> Q4_K_M에서 14B 모델은 약 9-10GB의 VRAM이 필요합니다. RTX 3060의 12GB는 여유 있게 이를 처리하지만, RTX 4060의 8GB는 아키텍처가 기가바이트당 아무리 빠르더라도 이를 담을 수 없습니다.',
+          "<strong>로컬 LLM에는 RTX 3060 12GB가 표준 RTX 4060 8GB보다 나은 선택입니다. 모델이 GPU에 전부 올라가는지를 결정하는 것은 GPU 세대가 아니라 VRAM 용량이기 때문입니다.</strong> Q4_K_M 14B 모델에는 약 9-10GB의 VRAM이 필요합니다. RTX 3060의 12GB면 충분하지만, RTX 4060의 8GB에서는 모델 일부를 시스템 RAM에서 처리해야 해 훨씬 느려집니다.",
           '이는 흔한 혼동 지점입니다. 게이머들은 RTX 4060을 게이밍에 더 나은 카드로 정확히 평가하는데, 게이밍 워크로드는 일반적인 해상도에서 8GB 이상을 거의 필요로 하지 않기 때문입니다. 로컬 LLM 추론은 다릅니다 — 속도가 문제가 되기 전에 모델 전체가 VRAM에 맞아야 합니다. 모델을 로드할 수 없는 빠른 카드는 그 모델에 대해서는 무용지물입니다.',
-          'RTX 4060이 우위를 보이는 시나리오가 하나 있습니다. 8GB 안에 맞는 모델(Q4 기준 약 7B까지)만 전적으로 구동한다면, 최신 아키텍처와 약간 높은 클럭이 동일한 모델 크기에서 3060 대비 실질적이면서도 소박한 속도 우위를 제공합니다.',
+          "RTX 4060이 더 맞는 경우는 8GB에 들어가는 모델만 쓰고 소비 전력, 발열, 작은 파워를 중시할 때입니다. NVIDIA 기준 [115W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/)이며 RTX 3060은 [170W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)입니다.",
         ],
         affiliateLinks: [
           {
@@ -959,8 +965,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12GB 대 RTX 4060 8GB — 사양별 비교',
         content: [
-          'RTX 3060 12GB는 192비트 메모리 버스로 약 360GB/s의 대역폭을 사용합니다. RTX 4060은 더 새로운 Ada Lovelace 아키텍처에도 불구하고 더 좁은 128비트 버스로 약 272GB/s를 사용합니다 — NVIDIA의 의도적인 비용 절감 조치로, LLM 추론처럼 메모리 대역폭에 의존하는 워크로드에서 특히 불리하게 작용합니다.',
-          '가격도 3060에 유리합니다. 2026년 8월 기준 중고 약 180-280달러 대 4060의 신제품 약 300-340달러로, 3060이 더 저렴하면서 더 많은 사용 가능한 VRAM을 제공합니다. 3060의 중고 가격은 12GB 용량이 로컬 AI 용도로 더 많이 찾아지면서 2026년 내내 상승해 왔으므로, 지난 분기 가격을 그대로 가정하지 말고 현재 매물을 확인하십시오. 4060을 3060 대신 선택할 유일한 이유는 보증이 있는 새 제품을 구매하고 8GB 이하 모델만 구동하는 경우입니다.',
+          "RTX 3060 12GB는 192비트 버스에 약 360GB/s입니다. RTX 4060은 더 새로운 Ada Lovelace 아키텍처지만 128비트, 약 272GB/s에 그치며 LLM의 텍스트 생성은 대역폭에 크게 좌우됩니다. 사용자들이 결과를 올리는 [llama.cpp CUDA 벤치마크 스레드](https://github.com/ggml-org/llama.cpp/discussions/15013)(Llama 2 7B, Q4_0)에서 RTX 3060 12GB는 초당 약 76토큰, 더 상위인 RTX 4060 Ti 8GB도 약 64토큰을 생성합니다(프롬프트 처리는 Ti가 빠릅니다). 표준 RTX 4060은 이 표에 없으며 당사가 측정한 값도 아닙니다.",
+          "가격도 3060에 유리합니다. 2026년 8월 기준 중고 약 180-280달러 대 4060의 신제품 약 300-340달러로, 3060이 더 저렴하면서 더 많은 사용 가능한 VRAM을 제공합니다. 3060의 중고 가격은 12GB 용량이 로컬 AI 용도로 더 많이 찾아지면서 2026년 내내 상승해 왔으므로, 지난 분기 가격을 그대로 가정하지 말고 현재 매물을 확인하십시오. 4060을 고를 이유는 낮은 소비 전력, 또는 8GB 이하 모델만 쓰면서 보증이 있는 새 제품을 원할 때입니다.",
         ],
       },
       bestModels: {
@@ -974,6 +980,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12GB — 가장 빠른 경험을 위한 7B-9B:** 동일한 7B-9B 모델도 여기서 편안하게 작동하며, 더 긴 컨텍스트 윈도우를 위한 여유가 더 많습니다.',
           '**RTX 3060 12GB — 12B-14B에서 추가 VRAM이 빛을 발함:** Phi-4 14B(Q4_K_M에서 약 9GB)와 Qwen3 14B(Q4_K_M)가 모두 들어맞고, 양자화 손실을 줄이고 싶다면 Qwen3 8B의 Q8(약 9GB)도 선택할 수 있습니다. 이 중 어느 것도 RTX 4060의 8GB에는 완전히 로드되지 않습니다.',
           '**양자화 안내:** VRAM 여유가 있다면 7B-8B 모델에는 Q5_K_M을 사용하십시오 — Q4보다 크기가 약간 커지지만 품질이 더 좋습니다. RTX 3060의 12B-14B 모델에는 Q4_K_M을 사용하십시오. 이는 선택 사항이라기보다 대체로 맞추기 위해 필요합니다.',
+        "**시험해 볼 최신 모델:** `ollama pull qwen3.5:9b`(다운로드 6.6GB)는 8GB에서는 빠듯하고 12GB에서는 여유롭습니다. `ollama pull gemma4:12b`(다운로드 7.7GB)는 12GB 카드용입니다. 실행 시 메모리 사용량은 다운로드 크기보다 큽니다.",
         ],
       },
       howToConfigure: {
@@ -998,7 +1005,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RTX 4060은 어떤 LLM이든 구동할 수 있습니까?',
-            a: '예 — 7B 이하 모델은 Q4 양자화에서 8GB VRAM에 편안하게 맞으며, 최신 아키텍처 덕분에 그 크기에서는 RTX 3060보다 약간 더 빠르게 구동됩니다.',
+            a: "그렇습니다. Q4 양자화한 7B 이하 모델은 8GB VRAM에 들어가며 잘 작동합니다. 더 큰 모델은 시스템 RAM으로 넘쳐 생성 속도가 크게 느려집니다.",
           },
           {
             q: '12GB VRAM 카드에 가장 적합한 Ollama 모델은 무엇입니까?',
@@ -1009,8 +1016,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'RTX 4060은 1080p 게이밍을 목표로 하며, 이 경우 8GB로 대체로 충분합니다. LLM 추론을 목표 워크로드로 설계된 적이 없으며, 이것이 VRAM을 많이 필요로 하는 사용 사례에서 주요 약점이 드러나는 이유입니다.',
           },
           {
-            q: '2026년 8월에 둘 중 하나를 새로 구매해야 합니까?',
-            a: 'RTX 3060 12GB는 더 이상 생산되지 않으므로 중고로 구매하는 것이 최선입니다. RTX 4060은 여전히 약 300-340달러에 신제품으로 판매됩니다. LLM을 위해 특별히 새 제품을 구매한다면 RTX 4060 Ti 16GB(약 400-430달러)가 표준 RTX 4060보다 더 나은 신제품 선택입니다.',
+            q: "두 카드 중 하나를 새 제품으로 사야 합니까?",
+            a: "RTX 3060 12GB는 오랫동안 주로 중고로 구매했지만, [2026년에 일부 판매처에 새 제품이 다시 나왔다는 전문 매체 보도](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition)가 있으므로 새 제품과 중고를 모두 확인하십시오. RTX 4060은 약 300-340달러(2026년 8월 가격)에 새 제품으로 판매됩니다. LLM용으로 새 카드를 산다면 표준 RTX 4060보다 RTX 4060 Ti 16GB(약 400-430달러, 2026년 8월 가격)가 낫습니다.",
           },
         ],
       },
@@ -1030,12 +1037,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-pt.webp',
     title: 'RTX 4060 vs RTX 3060 12GB para Ollama e LLMs Locais',
-    seoTitle: 'RTX 4060 vs RTX 3060 12GB para Ollama (2026)',
-    metaDescription: 'A RTX 3060 12GB supera a RTX 4060 8GB padrão para Ollama e LLMs locais — mais VRAM (12 GB vs 8 GB) importa mais que a arquitetura mais nova. Inclui os melhores modelos de Ollama por placa e preços atuais.',
+    seoTitle: "RTX 4060 vs RTX 3060 12GB para Ollama: qual? (2026)",
+    metaDescription: "A RTX 3060 12GB supera a RTX 4060 8GB no Ollama e em LLMs locais: 12 GB de VRAM contra 8 e barramento mais largo. Veja os melhores modelos e os preços.",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -1044,7 +1051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>A RTX 3060 12 GB supera a RTX 4060 8 GB padrão para Ollama e LLMs locais, mesmo sendo uma geração mais antiga.</strong> A capacidade de VRAM, não a geração da arquitetura, é o gargalo para inferência local: os 12 GB da 3060 comportam modelos de 14B em Q4 que simplesmente não carregam nos 8 GB da 4060. A 4060 só vence em modelos que cabem em 8 GB, onde sua arquitetura mais nova dá uma vantagem modesta de velocidade.',
+    leadAnswerBlock: "<strong>A RTX 3060 12 GB supera a RTX 4060 8 GB padrão no Ollama e em LLMs locais, mesmo sendo de uma geração anterior.</strong> Nos 12 GB dela cabem modelos 14B em Q4 que não cabem por inteiro nos 8 GB da 4060, e ela ainda tem mais largura de banda de memória, que limita a velocidade de geração. A vantagem da 4060 é o consumo menor (115 W contra 170 W).",
     toc: [
       { label: 'Melhor Escolha: RTX 3060 12 GB (Especificamente para LLMs Locais)', anchor: '#best-pick' },
       { label: 'RTX 3060 12 GB vs RTX 4060 8 GB — Especificação por Especificação', anchor: '#comparison' },
@@ -1058,11 +1065,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'A RTX 4060 ou a RTX 3060 12GB é melhor para Ollama e LLMs locais?',
         answer: 'A RTX 3060 12GB é melhor para Ollama e LLMs locais do que a RTX 4060 8GB padrão — seus 4 GB extras de VRAM comportam modelos de 14B que não cabem de forma alguma na 4060.',
         bullets: [
-          'RTX 3060 12 GB roda modelos de Ollama de 14B em Q4_K_M (~9-10 GB), como Phi-4 14B ou Qwen3 14B; a RTX 4060 8 GB não consegue carregá-los.',
-          'A RTX 4060 só é mais rápida na faixa de 7B-8B que ambas as placas comportam — sua arquitetura mais nova supera a 3060 ali.',
+          "A RTX 3060 12 GB roda inteiramente na GPU modelos de 14B do Ollama em Q4_K_M (~9-10 GB), como Phi-4 14B ou Qwen3 14B; eles não cabem por inteiro nos 8 GB da RTX 4060.",
+          "A 3060 também tem mais largura de banda (cerca de 360 contra 272 GB/s); a 4060 consome menos, 115 W contra 170 W.",
           'A RTX 4060 Ti 16GB (uma placa diferente, não a 4060 padrão) supera ambas — veja o guia de GPU abaixo de US$ 600.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -1070,8 +1077,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'A VRAM decide o vencedor: RTX 3060 12 GB comporta modelos de 14B que a RTX 4060 8 GB não consegue carregar de forma alguma',
-          'Em modelos que ambas as placas comportam (7B-8B), a arquitetura mais nova da RTX 4060 é modestamente mais rápida',
+          "A VRAM decide: a RTX 3060 12 GB comporta modelos de 14B que não cabem por inteiro nos 8 GB da RTX 4060",
+          "Na geração de texto, a RTX 3060 também leva vantagem em largura de banda; a RTX 4060 consome menos (115 W contra 170 W)",
           'Não confunda a RTX 4060 padrão (8 GB) com a RTX 4060 Ti 16 GB — são placas diferentes com VRAM diferente',
           'Para LLMs locais especificamente, compre pela VRAM primeiro, geração depois',
         ],
@@ -1080,9 +1087,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Melhor Escolha: RTX 3060 12 GB (Especificamente para LLMs Locais)',
         content: [
-          '<strong>Para rodar LLMs locais, a RTX 3060 12 GB é a melhor compra do que a RTX 4060 8 GB padrão, porque a capacidade de VRAM — não a geração da GPU — é o que determina quais modelos vão carregar de forma alguma.</strong> Um modelo de 14B em Q4_K_M precisa de aproximadamente 9-10 GB de VRAM. Os 12 GB da RTX 3060 cobrem isso com espaço de sobra; os 8 GB da RTX 4060 simplesmente não conseguem encaixá-lo, independentemente de quão mais rápida sua arquitetura seja por gigabyte.',
+          "<strong>Para LLMs locais, a RTX 3060 12 GB é uma compra melhor que a RTX 4060 8 GB padrão, porque a quantidade de VRAM, não a geração da GPU, define quais modelos cabem inteiros na placa.</strong> Um modelo de 14B em Q4_K_M precisa de cerca de 9-10 GB. Os 12 GB da RTX 3060 dão conta; nos 8 GB da RTX 4060, parte do modelo vai para a RAM do sistema, que é bem mais lenta.",
           'Este é um ponto comum de confusão: jogadores corretamente tratam a RTX 4060 como a placa melhor para games, já que cargas de trabalho de jogos raramente precisam de mais de 8 GB em resoluções comuns. A inferência de LLM local é diferente — o modelo inteiro precisa caber na VRAM antes que a velocidade importe. Uma placa mais rápida que não consegue carregar seu modelo é inútil para esse modelo.',
-          'A RTX 4060 vence em um cenário: se você roda exclusivamente modelos que cabem em 8 GB (até cerca de 7B em Q4), sua arquitetura mais nova e clocks ligeiramente maiores dão a ela uma vantagem de velocidade real, ainda que modesta, sobre a 3060 nesse mesmo tamanho de modelo.',
+          "A RTX 4060 é a melhor escolha em um cenário: você só roda modelos que cabem em 8 GB e se importa com consumo, calor ou uma fonte menor. A NVIDIA informa [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/), contra [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) da RTX 3060.",
         ],
         affiliateLinks: [
           {
@@ -1105,8 +1112,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 GB vs RTX 4060 8 GB — Especificação por Especificação',
         content: [
-          'A RTX 3060 12 GB usa um barramento de memória de 192 bits a ~360 GB/s de largura de banda. A RTX 4060 usa um barramento mais estreito de 128 bits a ~272 GB/s, apesar de sua arquitetura Ada Lovelace mais nova — uma decisão deliberada de corte de custos da NVIDIA que prejudica especificamente cargas de trabalho limitadas por largura de banda de memória, como a inferência de LLM.',
-          'O preço também favorece a 3060: cerca de US$ 180-280 (aprox. R$ 930-1.440) usada versus US$ 300-340 (aprox. R$ 1.545-1.750) nova para a 4060 (agosto de 2026), a 3060 custa menos enquanto oferece mais VRAM utilizável. Os preços da 3060 usada subiram ao longo de 2026 conforme seus 12 GB ficaram mais procurados para IA local — por isso, confira os anúncios atuais em vez de presumir o preço do trimestre passado. A única razão para escolher a 4060 em vez da 3060 é comprar nova com garantia e rodar apenas modelos abaixo de 8 GB.',
+          "A RTX 3060 12 GB usa um barramento de 192 bits com ~360 GB/s. A RTX 4060 fica em 128 bits e ~272 GB/s apesar da arquitetura Ada Lovelace mais nova, e a geração de texto depende muito da largura de banda. No tópico comunitário de [benchmarks CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B, Q4_0), a RTX 3060 12 GB gera cerca de 76 tokens por segundo e até a RTX 4060 Ti 8 GB, mais potente, cerca de 64; a Ti processa o prompt mais rápido. A RTX 4060 comum não está na tabela, e não são medições nossas.",
+          "O preço também favorece a 3060: cerca de US$ 180-280 (aprox. R$ 930-1.440) usada versus US$ 300-340 (aprox. R$ 1.545-1.750) nova para a 4060 (agosto de 2026), a 3060 custa menos enquanto oferece mais VRAM utilizável. Os preços da 3060 usada subiram ao longo de 2026 conforme seus 12 GB ficaram mais procurados para IA local — por isso, confira os anúncios atuais em vez de presumir o preço do trimestre passado. Os motivos para escolher a 4060 são o consumo menor ou comprar nova com garantia rodando apenas modelos abaixo de 8 GB.",
         ],
       },
       bestModels: {
@@ -1120,6 +1127,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 GB — 7B-9B para a experiência mais rápida:** os mesmos modelos de 7B-9B também rodam confortavelmente aqui, com mais folga para uma janela de contexto maior.',
           '**RTX 3060 12 GB — é em 12B-14B que a VRAM extra compensa:** Phi-4 14B em Q4_K_M (~9 GB) e Qwen3 14B em Q4_K_M cabem os dois, assim como Qwen3 8B em Q8 (~9 GB) se preferir trocar parâmetros por menos perda de quantização; nenhum deles carrega por completo nos 8 GB da RTX 4060.',
           '**Orientação de quantização:** use Q5_K_M para modelos de 7B-8B quando a VRAM permitir — melhor qualidade que Q4 com um aumento modesto de tamanho. Use Q4_K_M para modelos de 12B-14B na RTX 3060; ali isso geralmente é necessário para caber, não apenas uma opção.',
+        "**Opções mais novas para testar:** `ollama pull qwen3.5:9b` (download de 6.6 GB) cabe apertado em 8 GB e com folga em 12 GB; `ollama pull gemma4:12b` (7.7 GB) é para a placa de 12 GB. O uso de memória em execução é maior que o tamanho do download.",
         ],
       },
       howToConfigure: {
@@ -1144,7 +1152,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'A RTX 4060 consegue rodar algum LLM?',
-            a: 'Sim — modelos de 7B ou menores em quantização Q4 cabem confortavelmente em seus 8 GB de VRAM, e ela os roda ligeiramente mais rápido que a RTX 3060 nesse tamanho graças à sua arquitetura mais nova.',
+            a: "Sim. Modelos de 7B ou menores em Q4 cabem nos 8 GB de VRAM e rodam bem. Modelos maiores transbordam para a RAM do sistema, o que deixa a geração bem mais lenta.",
           },
           {
             q: 'Qual é o melhor modelo de Ollama para uma placa com 12 GB de VRAM?',
@@ -1155,8 +1163,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'A RTX 4060 é voltada para jogos em 1080p, onde 8 GB geralmente é suficiente. Ela nunca foi projetada com a inferência de LLM como carga de trabalho alvo, e é por isso que casos de uso famintos por VRAM expõem sua principal fraqueza.',
           },
           {
-            q: 'Devo comprar qualquer uma das placas nova em agosto de 2026?',
-            a: 'A RTX 3060 12 GB é melhor comprada usada, já que não está mais em produção. A RTX 4060 ainda é vendida nova por cerca de US$ 300-340. Se for comprar nova especificamente para LLMs, a RTX 4060 Ti 16 GB (cerca de US$ 400-430) é uma opção melhor de placa nova do que a RTX 4060 padrão.',
+            q: "Devo comprar alguma das placas nova?",
+            a: "Por muito tempo a RTX 3060 12 GB foi principalmente uma compra de usada, mas a imprensa especializada [noticiou em 2026](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition) a volta de placas novas a algumas lojas, então confira as duas opções. A RTX 4060 ainda é vendida nova por cerca de US$ 300-340 (agosto de 2026). Para comprar nova pensando em LLMs, a RTX 4060 Ti 16 GB (cerca de US$ 400-430, agosto de 2026) é melhor que a RTX 4060 padrão.",
           },
         ],
       },
@@ -1176,12 +1184,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/rtx-4060-vs-rtx-3060-12gb-overview-hero-zh.webp',
     title: 'RTX 4060 对比 RTX 3060 12GB：Ollama 与本地 LLM 之选',
-    seoTitle: '2026 年 RTX 4060 对比 RTX 3060 12GB Ollama',
-    metaDescription: 'RTX 3060 12GB 在 Ollama 与本地 LLM 上胜过标准版 RTX 4060 8GB——更大的显存（12 GB vs 8 GB）比更新的架构更重要。附各显卡最佳 Ollama 模型及最新价格。',
+    seoTitle: "RTX 4060 与 3060 12GB 对比（2026）",
+    metaDescription: "运行 Ollama 与本地大模型时，RTX 3060 12GB 胜过 RTX 4060 8GB：显存 12 GB 对 8 GB，显存位宽也更大。附各显卡推荐模型与价格。",
     publishDate: '2026-07-14',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     current_models_mentioned: ['Qwen3 8B', 'Phi-4 14B', 'DeepSeek-R1 7B'],
     current_hardware_mentioned: ['RTX 4060 8 GB', 'RTX 3060 12 GB', 'RTX 4060 Ti 16 GB'],
     educationalLevel: 'Beginner',
@@ -1190,7 +1198,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-gpu-buying-guide-local-llm-2026',
     siblingBites: ['best-gpu-under-300-local-llm', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>RTX 3060 12 GB 在 Ollama 与本地 LLM 上胜过标准版 RTX 4060 8 GB，尽管它是上一代产品。</strong>对本地推理而言，瓶颈在于显存容量而非架构代数：3060 的 12 GB 可以装下 14B 模型的 Q4 量化，而这在 4060 的 8 GB 上根本无法加载。只有在模型能装入 8 GB 的情况下，4060 才凭借更新的架构获得小幅速度优势。',
+    leadAnswerBlock: "<strong>运行 Ollama 和本地大模型时，早一代的 RTX 3060 12 GB 胜过标准版 RTX 4060 8 GB。</strong>3060 的 12 GB 能装下 Q4 量化的 14B 模型，而 4060 的 8 GB 装不完整；它的显存带宽也更高，而带宽决定生成文字的速度。4060 的优势是功耗更低（115 W 对 170 W）。",
     toc: [
       { label: '最佳选择：RTX 3060 12 GB（专为本地 LLM）', anchor: '#best-pick' },
       { label: 'RTX 3060 12 GB 对比 RTX 4060 8 GB——规格逐项对比', anchor: '#comparison' },
@@ -1204,11 +1212,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'RTX 4060 还是 RTX 3060 12GB 更适合 Ollama 与本地 LLM？',
         answer: 'RTX 3060 12GB 在 Ollama 与本地 LLM 上比标准版 RTX 4060 8GB 更好——多出的 4 GB 显存可以装下 4060 完全无法加载的 14B 模型。',
         bullets: [
-          'RTX 3060 12 GB 可在 Q4_K_M（约 9-10 GB）下运行 Phi-4 14B、Qwen3 14B 等 14B 级 Ollama 模型；RTX 4060 8 GB 无法加载。',
-          'RTX 4060 仅在两张显卡都能容纳的 7B-8B 范围内更快——它更新的架构在这里略胜 3060 一筹。',
+          "RTX 3060 12 GB 能把 Phi-4 14B、Qwen3 14B 等 Q4_K_M（约 9-10 GB）的 14B Ollama 模型完整放在 GPU 上运行；RTX 4060 的 8 GB 装不完整。",
+          "3060 的显存带宽也更高（约 360 对 272 GB/s）；4060 的优势是功耗更低，115 W 对 170 W。",
           'RTX 4060 Ti 16GB（不同型号，非标准版 4060）两者都能超越——参见 600 美元以下 GPU 指南。',
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     sections: {
@@ -1216,8 +1224,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '显存决定胜负：RTX 3060 12 GB 可以装下 RTX 4060 8 GB 完全无法加载的 14B 模型',
-          '在两张卡都能容纳的模型范围内（7B-8B），RTX 4060 更新的架构略快',
+          "显存决定胜负：RTX 3060 12 GB 能装下 RTX 4060 的 8 GB 装不完整的 14B 模型",
+          "在文字生成上，RTX 3060 的带宽同样占优；RTX 4060 功耗更低（115 W 对 170 W）",
           '不要把标准版 RTX 4060（8 GB）和 RTX 4060 Ti 16 GB 混淆——它们是显存不同的不同型号',
           '对本地 LLM 而言，买卡时应先看显存，再看代数',
         ],
@@ -1226,9 +1234,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: '最佳选择：RTX 3060 12 GB（专为本地 LLM）',
         content: [
-          '<strong>对于运行本地 LLM，RTX 3060 12 GB 比标准版 RTX 4060 8 GB 更值得购买，因为显存容量——而非 GPU 代数——才是决定哪些模型能否加载的关键。</strong>14B 模型在 Q4_K_M 下大约需要 9-10 GB 显存。RTX 3060 的 12 GB 轻松满足这一需求并留有余量；而 RTX 4060 的 8 GB 根本无法容纳它，无论其架构每 GB 效率有多高。',
+          "<strong>运行本地大模型时，RTX 3060 12 GB 比标准版 RTX 4060 8 GB 更值得买，因为决定模型能否完整放进 GPU 的是显存容量，而不是 GPU 代次。</strong>Q4_K_M 的 14B 模型大约需要 9-10 GB 显存。RTX 3060 的 12 GB 够用；RTX 4060 的 8 GB 只能把模型的一部分放到系统内存运行，速度会慢很多。",
           '这是一个常见的误解点：玩家们普遍认为 RTX 4060 是更好的游戏显卡，这没错，因为常见分辨率下游戏负载很少需要超过 8 GB。本地 LLM 推理则不同——整个模型必须先装进显存,速度才有意义。一张更快但装不下模型的显卡,对该模型而言毫无用处。',
-          'RTX 4060 只在一种情况下胜出：如果你只运行能装入 8 GB 的模型（大约 7B 及以下的 Q4），它更新的架构和略高的时钟频率在同等模型规模下确实带来了真实但适度的速度优势。',
+          "有一种情况更适合 RTX 4060：只运行 8 GB 能装下的模型，并且在意功耗、发热或电源容量。NVIDIA 标称为 [115 W](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/)，RTX 3060 为 [170 W](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)。",
         ],
         affiliateLinks: [
           {
@@ -1251,8 +1259,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 3060 12 GB 对比 RTX 4060 8 GB——规格逐项对比',
         content: [
-          'RTX 3060 12 GB 使用 192 位显存总线，带宽约 360 GB/s。RTX 4060 尽管采用更新的 Ada Lovelace 架构，却使用更窄的 128 位总线，带宽约 272 GB/s——这是 NVIDIA 有意为之的成本削减措施，对显存带宽敏感的负载（如 LLM 推理）尤其不利。',
-          '价格上也是 3060 更占优势：截至 2026 年 8 月，二手 3060 售价约 180-280 美元，而全新 4060 约为 300-340 美元，3060 花费更少却提供更多可用显存。随着 12 GB 显存在本地 AI 场景中越来越受欢迎，3060 的二手价格在 2026 年内持续走高，因此请查看当前实际报价，不要沿用上一季度的价格。选择 4060 而非 3060 的唯一理由是想买全新带保修的产品，且只运行 8 GB 以下模型。',
+          "RTX 3060 12 GB 采用 192 位显存总线，带宽约 360 GB/s。RTX 4060 虽然是更新的 Ada Lovelace 架构，却只有 128 位、约 272 GB/s，而大模型生成文字很依赖带宽。在社区提交的 [llama.cpp CUDA 基准帖](https://github.com/ggml-org/llama.cpp/discussions/15013)（Llama 2 7B，Q4_0）中，RTX 3060 12 GB 每秒生成约 76 个 token，性能更强的 RTX 4060 Ti 8 GB 也只有约 64 个（不过 Ti 处理提示词更快）。表中没有标准版 RTX 4060，这些也不是我们自己的测试数据。",
+          "价格上也是 3060 更占优势：截至 2026 年 8 月，二手 3060 售价约 180-280 美元，而全新 4060 约为 300-340 美元，3060 花费更少却提供更多可用显存。随着 12 GB 显存在本地 AI 场景中越来越受欢迎，3060 的二手价格在 2026 年内持续走高，因此请查看当前实际报价，不要沿用上一季度的价格。选 4060 的理由是功耗更低，或者想买全新带保修的卡且只运行 8 GB 以下的模型。",
         ],
       },
       bestModels: {
@@ -1266,6 +1274,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**RTX 3060 12 GB——7B-9B 获得最流畅体验：** 同样的 7B-9B 模型在这里也能轻松运行，并为更长的上下文窗口留出更多余量。',
           '**RTX 3060 12 GB——12B-14B 正是额外显存发挥价值之处：** Phi-4 14B（Q4_K_M 下约 9 GB）与 Qwen3 14B（Q4_K_M）均可装下；若想减少量化损失，也可选择 Q8 精度的 Qwen3 8B（约 9 GB）。这些模型无一能完整加载到 RTX 4060 的 8 GB 显存中。',
           '**量化建议：** 显存允许时，7B-8B 模型使用 Q5_K_M——相比 Q4 体积略增但质量更好。RTX 3060 上的 12B-14B 模型使用 Q4_K_M；这通常是能否装下的必要条件，而不仅是一个可选项。',
+        "**可以尝试的新模型：**`ollama pull qwen3.5:9b`（下载 6.6 GB）在 8 GB 上比较吃紧，在 12 GB 上很宽裕；`ollama pull gemma4:12b`（下载 7.7 GB）适合 12 GB 显卡。运行时占用的显存大于下载体积。",
         ],
       },
       howToConfigure: {
@@ -1290,7 +1299,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RTX 4060 完全无法运行任何 LLM 吗？',
-            a: '可以——7B 及更小的模型在 Q4 量化下能轻松装入其 8 GB 显存，并且由于架构更新，在该规模下运行速度比 RTX 3060 略快。',
+            a: "可以。Q4 量化的 7B 及更小模型能放进 8 GB 显存，运行流畅。更大的模型会溢出到系统内存，生成速度明显下降。",
           },
           {
             q: '12 GB 显存的显卡最适合哪个 Ollama 模型？',
@@ -1301,8 +1310,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'RTX 4060 面向 1080p 游戏，在常见分辨率下 8 GB 通常足够。它从未以 LLM 推理为设计目标，这正是显存需求大的用例暴露出其主要弱点的原因。',
           },
           {
-            q: '2026 年 8 月应该买全新的吗？',
-            a: 'RTX 3060 12 GB 最好买二手，因为它已经停产。RTX 4060 仍在售新品，约 300-340 美元。如果专门为 LLM 购买全新显卡，RTX 4060 Ti 16 GB（约 400-430 美元）是比标准版 RTX 4060 更好的新品选择。',
+            q: "这两张卡应该买全新的吗？",
+            a: "RTX 3060 12 GB 长期以来主要买二手，但[行业媒体报道 2026 年部分零售商又出现了全新卡](https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition)，所以新品和二手都值得查看。RTX 4060 仍在售新品，约 300-340 美元（2026 年 8 月价格）。如果专门为大模型买新卡，RTX 4060 Ti 16 GB（约 400-430 美元，2026 年 8 月价格）比标准版 RTX 4060 更合适。",
           },
         ],
       },
