@@ -1,2030 +1,4341 @@
-// Auto-generated from src/lib/local-llms/content.ts
 // Slug: quantization-levels-comparison
-// Generated: 2026-05-03T11:33:08.370Z
 
 import type { Language } from "@/lib/blog/blogContent";
 
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-12-03',
-      designSkin: 'hub',
-      theme: 'Models by Use Case',
-      title: 'Q4 vs Q5 vs Q8: Which Quantization Level Should You Use?',
-      seoTitle: 'Q4 vs Q5 vs Q8: Best LLM Quantization for Speed, RAM & Quality (2026)',
-      intro: '**Q4 (4-bit) is the sweet spot: 87% VRAM savings with imperceptible quality loss.** Q5 is largely pointless (only 5% better quality, same VRAM cost as Q4), and Q8 is for perfectionists with excess VRAM. FP32 (full precision) is never necessary for inference on consumer hardware.',
-      metaDescription: 'Full GGUF quantization comparison: Q2, Q3, Q4, Q5, Q6, Q8. Learn trade-offs in accuracy, latency, and memory for optimal local LLM performance.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-en.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4 (4-bit) is the sweet spot: 87% VRAM savings with imperceptible quality loss. Q5 is largely pointless (only 5% better quality, same VRAM cost as Q4), and Q8 is for perfectionists with excess VRAM.**',
-      audience: 'Developers familiar with Ollama or LM Studio optimizing local LLM workflows',
-      readTime: '8 min',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Quantization',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Q4 vs Q5 vs Q8: Which Quantization Level Should You Use?',
-        description: 'Full GGUF quantization comparison: Q2, Q3, Q4, Q5, Q6, Q8. Learn trade-offs in accuracy, latency, and memory for optimal local LLM performance.',
-        datePublished: '2026-04-05',
-        dateModified: '2026-08-28',
-        url: 'https://www.promptquorum.com/local-llms/quantization-levels-comparison',
-        inLanguage: 'en',
-        proficiencyLevel: 'Intermediate',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        about: [
-          { '@type': 'Thing', 'name': 'LLM Quantization' },
-          { '@type': 'Thing', 'name': 'VRAM Optimization' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'GGUF Format' },
+  en: {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4 vs Q5 vs Q8: Which Quantization Level Should You Use in 2026?",
+    "seoTitle": "Q4 vs Q5 vs Q8 Quantization: Size, Quality, Speed (2026)",
+    "intro": "**Q4_K_M is a common starting point: llama.cpp's own table lists it at 4.89 bits per weight and +0.1754 perplexity on Llama-3-8B, while Q8_0 adds only +0.0026 at 8.50 bits.** Quality loss grows quickly below 4 bits (Q2_K: +3.5199), and speed differs by type, so pick the largest type that fits your memory.",
+    "metaDescription": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ and MXFP4 compared with llama.cpp's published bits per weight, file sizes and perplexity changes, plus KV cache types.",
+    "heroImage": "/images/quantization-levels-comparison-hero-en.webp",
+    "publishDate": "2026-04-05",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Q4_K_M is a common starting point: llama.cpp's own table lists it at 4.89 bits per weight and +0.1754 perplexity on Llama-3-8B, while Q8_0 adds only +0.0026 at 8.50 bits.** Quality loss grows quickly below 4 bits (Q2_K: +3.5199), and speed differs by type, so pick the largest type that fits your memory.",
+    "audience": "Developers familiar with Ollama or LM Studio optimizing local LLM workflows",
+    "readTime": "8 min read",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "What is LLM Quantization?",
+        "anchor": "#featured-snippet"
+      },
+      {
+        "label": "Key Takeaways",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Quick Facts",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "Quantization Types Compared",
+        "anchor": "#levels"
+      },
+      {
+        "label": "Does Quantization Change Speed?",
+        "anchor": "#speed"
+      },
+      {
+        "label": "How to Choose a Level",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ, MXFP4 and NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "KV Cache Quantization",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "Common Misconceptions",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "What is LLM Quantization?",
+        "content": "LLM quantization stores a model's weights in fewer bits per weight, which shrinks the file and the memory it needs at some cost in accuracy.",
+        "items": [
+          "**Q4_0, Q8_0:** simple block formats; the number is the nominal bit width.",
+          "**Q3_K_M, Q4_K_M, Q5_K_M, Q6_K:** K-quants, mixed-precision schemes; S, M and L mark small, medium and large variants.",
+          "**IQ4_XS, IQ3_M, IQ2_S:** i-quants, non-linear formats built for fewer bits per weight; an importance matrix (imatrix) can reduce their accuracy loss.",
+          "**MXFP4, NVFP4:** 4-bit floating-point formats that llama.cpp lists as file types (MXFP4_MOE, NVFP4)."
         ],
-        speakable: { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+        "note": "For memory-limited machines, Q4_K_M is our suggested starting point."
       },
-      gammaEmbedUrl: '/presentations/quantization-levels-comparison-static.html',
-      gammaDescription: 'The slide deck below covers: why LLM quantization compresses models (reducing precision from 16-bit to Q4/Q8), VRAM savings across Q2–Q8 levels (70GB for Q4 vs 280GB for FP32), quality loss benchmarks (Q4 retains 99% accuracy, 1.2% loss), and when to use each level by hardware (8GB → Q3/Q4, 16GB → Q4_K_M, 32GB+ → Q5/Q8). Download the PDF as a quantization levels reference card.',
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'en',
-        mainEntity: [
-          { '@type': 'Question', name: 'What is LLM quantization?', acceptedAnswer: { '@type': 'Answer', text: 'Quantization compresses a model by reducing numerical precision, lowering memory usage and increasing speed.' } },
-          { '@type': 'Question', name: 'What is the best quantization level?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M is the best default for most users, balancing performance and quality.' } },
-          { '@type': 'Question', name: 'Does quantization reduce accuracy?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, but Q4–Q5 retain most model quality while significantly reducing memory requirements.' } },
-          { '@type': 'Question', name: 'Is Q8 worth it?', acceptedAnswer: { '@type': 'Answer', text: 'Only if you need maximum accuracy and have enough RAM. Most users will not benefit from Q8.' } },
-          { '@type': 'Question', name: 'Should I use Q4 or Q8 for coding?', acceptedAnswer: { '@type': 'Answer', text: 'Q4. Speed is identical, quality difference is 1%, which is imperceptible for code generation.' } },
-          { '@type': 'Question', name: 'Can I use Q3 if I\'m tight on VRAM?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. 3% quality loss is acceptable for chat/creative writing. Unacceptable for reasoning/math.' } },
-          { '@type': 'Question', name: 'Is there a Q6 or Q7?', acceptedAnswer: { '@type': 'Answer', text: 'No standard. Some projects implement custom levels, but Q4/Q5/Q8 are the industry standard.' } },
-          { '@type': 'Question', name: 'Which quantization is fastest?', acceptedAnswer: { '@type': 'Answer', text: 'All identical speed (memory-bound). Q2 is slightly faster due to less memory transfer, but difference is <5%.' } },
-          { '@type': 'Question', name: 'Can I dequantize Q4 back to FP32?', acceptedAnswer: { '@type': 'Answer', text: 'No, data is lost. Q4 → FP32 interpolation doesn\'t restore original. Quantization is one-way.' } },
-          { '@type': 'Question', name: 'Should I quantize my fine-tuned model?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, after training. Quantize the trained weights to Q4 for deployment.' } },
-          { '@type': 'Question', name: 'What does GGUF Q4_K_M mean?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M is a refined Q4 variant using K-quants (mixed precision). The K algorithm preserves more accuracy on attention layers. Q4_K_M is the recommended HuggingFace download — effectively Q4 with ~0.3% better accuracy at the same VRAM cost.' } },
-          { '@type': 'Question', name: 'Does quantization affect context length?', acceptedAnswer: { '@type': 'Answer', text: 'No. Quantization compresses model weights, not the context window. A Q4 model has the same maximum context length as its FP32 version. Context memory (KV cache) is a separate concern.' } },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Key Takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "In llama.cpp's published figures, Q4_K_M costs +0.1754 perplexity on Llama-3-8B at 4.89 bits per weight, Q8_0 costs +0.0026 at 8.50 bits, and Q2_K costs +3.5199, so a sensible rule is to take the largest level that fits in your memory with room for context."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Quantization shrinks a model so it fits in less memory, like compressing a photo. A 4-bit version is much smaller than the original with a small measured quality change on the test model; going down to 2 bits costs far more quality. Perplexity is a text-prediction score, so test your own task before you settle."
+          }
         ],
+        "items": [
+          "**Q4_K_M:** 4.89 bits per weight, 4.58 GiB for Llama 3.1 8B, +0.1754 perplexity (llama.cpp).",
+          "**Q5_K_M and Q6_K:** +0.0569 and +0.0217 perplexity at 5.70 and 6.56 bits per weight.",
+          "**Q8_0:** 8.50 bits per weight, +0.0026 perplexity; the file is about 1.7 times the size of Q4_K_M.",
+          "**Below 4 bits:** Q3_K_M adds +0.6569 and Q2_K adds +3.5199 perplexity on the same test model.",
+          "**Speed differs:** in llama.cpp's table, text generation ranges from 29.17 tokens per second (F16) to 79.85 (Q2_K) on one unnamed setup.",
+          "**Different test models:** sizes come from Llama 3.1 8B and perplexity from Llama-3-8B; do not read them as one experiment.",
+          "**Our calculation:** Llama 3.1 70B at Q4_K_M is 43.1 GB versus 280.9 GB at full size, about 85% smaller."
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LLM Quantization Levels: Q4 vs Q5 vs Q8 Comparison',
-        description: 'Comparison of LLM quantization levels by VRAM usage, quality loss, speed, and recommended use cases.',
-        inLanguage: 'en',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32 (32-bit full precision)', description: '280GB VRAM for Llama 3 70B. Baseline quality. Identical speed. Never practical for consumer hardware.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8 (8-bit quantization)', description: '140GB VRAM for Llama 3 70B. -0.05% quality loss vs FP32. Identical speed. For 32GB+ VRAM with accuracy-critical tasks.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5 (5-bit quantization)', description: '88GB VRAM for Llama 3 70B. -0.5% quality loss. Dead zone: Q4 + slightly larger model gives better results at the same VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4 (4-bit quantization)', description: '70GB VRAM for Llama 3 70B. -1.2% quality loss on MMLU. Industry standard. Fits RTX 4090. Recommended default for all use cases.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3 (3-bit quantization)', description: '53GB VRAM for Llama 3 70B. -3.7% quality loss. Use only as VRAM budget squeeze when Q4 causes out-of-memory errors.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2 (2-bit quantization)', description: '35GB VRAM for Llama 3 70B. -10% quality loss. Last resort. Quality degradation is noticeable on most tasks.' },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Quick Facts",
+        "items": [
+          "**Q4_K_M:** 4.89 bits per weight, 4.58 GiB (Llama 3.1 8B), +0.1754 perplexity (Llama-3-8B).",
+          "**Q8_0:** 8.50 bits per weight, 7.95 GiB, +0.0026 perplexity.",
+          "**Q2_K:** 3.16 bits per weight, 2.95 GiB, +3.5199 perplexity.",
+          "**70B example:** 43.1 GB at Q4_K_M versus 280.9 GB original (llama.cpp README, Llama 3.1).",
+          "**K/V cache:** Ollama default is f16; q8_0 uses about half the memory and q4_0 about a quarter."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "Quantization Types Compared",
+        "rows": [
+          {
+            "Type": "Q2_K",
+            "Bits/weight": "3.16",
+            "Size (GiB)": "2.95",
+            "Perplexity change": "+3.5199",
+            "Tokens/s": "79.85"
+          },
+          {
+            "Type": "Q3_K_M",
+            "Bits/weight": "4.00",
+            "Size (GiB)": "3.74",
+            "Perplexity change": "+0.6569",
+            "Tokens/s": "71.68"
+          },
+          {
+            "Type": "IQ4_XS",
+            "Bits/weight": "4.46",
+            "Size (GiB)": "4.17",
+            "Perplexity change": "—",
+            "Tokens/s": "77.51"
+          },
+          {
+            "Type": "Q4_K_M",
+            "Bits/weight": "4.89",
+            "Size (GiB)": "4.58",
+            "Perplexity change": "+0.1754",
+            "Tokens/s": "71.93"
+          },
+          {
+            "Type": "Q5_K_M",
+            "Bits/weight": "5.70",
+            "Size (GiB)": "5.33",
+            "Perplexity change": "+0.0569",
+            "Tokens/s": "67.23"
+          },
+          {
+            "Type": "Q6_K",
+            "Bits/weight": "6.56",
+            "Size (GiB)": "6.14",
+            "Perplexity change": "+0.0217",
+            "Tokens/s": "58.67"
+          },
+          {
+            "Type": "Q8_0",
+            "Bits/weight": "8.50",
+            "Size (GiB)": "7.95",
+            "Perplexity change": "+0.0026",
+            "Tokens/s": "50.93"
+          },
+          {
+            "Type": "F16",
+            "Bits/weight": "16.00",
+            "Size (GiB)": "14.96",
+            "Perplexity change": "ref.",
+            "Tokens/s": "29.17"
+          }
         ],
+        "columns": [
+          "Type",
+          "Bits/weight",
+          "Size (GiB)",
+          "Perplexity change",
+          "Tokens/s"
+        ],
+        "note": "Bits per weight, size and tokens per second: llama.cpp quantize README, Llama 3.1 8B (text generation at 128 tokens; the README does not name the hardware). Perplexity change: quantize.cpp notes for Llama-3-8B; \"—\" = no figure listed, \"ref.\" = reference format (F16 is listed against Mistral-7B). Lower perplexity change is closer to the original."
       },
-      toc: [
-        { label: 'What is LLM Quantization?', anchor: '#featured-snippet' },
-        { label: 'TLDR', anchor: '#key-takeaways' },
-        { label: 'Quantization Levels Compared: Q2 Through Q8', anchor: '#quick-facts' },
-        { label: 'Best Quantization Level by Use Case', anchor: '#best-choice' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: 'What is LLM Quantization?',
-          content: 'LLM quantization reduces model size by compressing weights from 16-bit to lower precision formats like Q4 or Q8.',
-          items: [
-            'Q2–Q3 → fastest, lowest quality',
-            'Q4 → best balance (recommended)',
-            'Q5–Q6 → higher quality, more RAM',
-            'Q8 → near full precision, slowest',
-          ],
-          note: 'For most users: Q4_K_M is the best default.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4 quantization is the sweet spot for local LLMs -- it cuts VRAM usage by about 87.5% versus full precision with roughly 1% quality loss, and runs at the same speed as every other quantization level since inference is memory-bound, not compute-bound.' },
-            { type: 'plain-terms', text: 'Quantization shrinks an AI model so it fits in less memory, similar to compressing a photo. Q4 (4-bit) is the standard choice: it makes the model about 4x smaller with almost no noticeable quality loss. Q5 is not really worth using since Q4 already gets you nearly all the quality at a much smaller size, and Q8 only matters if you have plenty of spare VRAM and want the absolute best output.' },
-          ],
-          items: [
-            '**Q4 (4-bit):** 87.5% VRAM savings, ~1% quality loss. Use this for everything.',
-            '**Q5 (5-bit):** 84% VRAM savings, ~0.5% quality loss. Never necessary; Q4 + Q8 bracket Q5.',
-            '**Q8 (8-bit):** 50% VRAM savings, <0.1% quality loss. For perfectionists with excess VRAM.',
-            '**FP32 (32-bit):** Full precision, 0% loss, 0% savings. Impractical; skip it.',
-            '**Speed:** All quantizations run at identical token/sec (memory-bound, not compute-bound).',
-            '**VRAM usage (70B Llama model):** FP32=280GB, Q8=140GB, Q5=88GB, Q4=70GB.',
-            '**Recommendation:** Use Q4 for 7B-70B. Use Q8 only if you have 32GB+ VRAM and need pristine quality.',
-            '**No one uses Q5 because Q4 + small upgrade = better than Q5 + same hardware.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Quick Facts',
-          items: [
-            '**Q4 VRAM savings:** 87.5% vs FP32 (70GB for Llama 3 70B)',
-            '**Q4 quality loss:** <1.2% on MMLU benchmark',
-            '**Q8 VRAM savings:** 50% vs FP32 (140GB for Llama 3 70B)',
-            '**Speed difference:** 0% — all quantizations run at identical tokens/sec',
-            '**Q5 verdict:** Dead zone — Q4 + larger model = better result at same VRAM',
-          ],
-        },
-        'levels': {
-          title: 'Quantization Levels Compared: Q2 Through Q8',
-          rows: [
-            { 'Quantization': 'Q2', 'RAM Usage': 'Very Low', 'Speed': 'Very Fast', 'Quality': 'Poor', 'Best For': 'Experiments' },
-            { 'Quantization': 'Q3', 'RAM Usage': 'Low', 'Speed': 'Fast', 'Quality': 'Low', 'Best For': 'Small devices' },
-            { 'Quantization': 'Q4', 'RAM Usage': 'Medium', 'Speed': 'Fast', 'Quality': 'Good', 'Best For': 'Most users' },
-            { 'Quantization': 'Q5', 'RAM Usage': 'Medium+', 'Speed': 'Medium', 'Quality': 'Very Good', 'Best For': 'Coding' },
-            { 'Quantization': 'Q6', 'RAM Usage': 'High', 'Speed': 'Slower', 'Quality': 'Excellent', 'Best For': 'Accuracy focus' },
-            { 'Quantization': 'Q8', 'RAM Usage': 'Very High', 'Speed': 'Slow', 'Quality': 'Near FP16', 'Best For': 'Benchmarking' },
-          ],
-          columns: ['Quantization', 'RAM Usage', 'Speed', 'Quality', 'Best For'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-en.webp',
-          imageCaption: 'VRAM savings by quantization level: FP32 = 280GB, Q8 = 140GB (50% savings), Q4 = 70GB (75% savings), Q3 = 53GB (81% savings). Q4 is the sweet spot for most users.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: 'Best Quantization Level by Use Case',
-          items: [
-            '**8GB RAM:** Q3 or Q4 (small 7B models only)',
-            '**16GB RAM:** Q4_K_M (recommended for most laptops)',
-            '**32GB RAM:** Q5, Q6, or Q8 (larger models, higher quality)',
-            '**Maximum accuracy:** Q8 (when VRAM is not a constraint)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-en.svg',
-          imageCaption: 'Hardware selection guide: 8GB RAM → Q3/Q4 (7B models), 16GB → Q4_K_M (recommended), 32GB+ → Q5/Q6/Q8 (larger models, higher quality), 64GB+ → Q8 or FP32 (research/medical).',
-        },
-        'vram': {
-          title: 'How Does Quantization Affect VRAM and Speed?',
-          content: [
-            '**VRAM calculation:** Model size (GB) × quantization factor.',
-            'Llama 3 70B:',
-            '- FP32: 70B × 4 bytes = 280GB (impractical)',
-            '- Q8: 70B × 1 byte = 140GB (needs 140GB VRAM)',
-            '- Q4: 70B × 0.5 bytes = 70GB (fits RTX 4090 + some overhead)',
-            '**Speed:** All quantizations are memory-bound (waiting for DRAM), not compute-bound.',
-            'Tokens/sec is identical across Q2-FP32 on same hardware.',
-            '**VRAM bandwidth, not computation, is the bottleneck.** Quantization saves VRAM, not time.',
-          ],
-        },
-        'quality': {
-          title: 'Quality Loss by Level: MMLU Benchmark Results',
-          content: 'Measured on MMLU benchmark (general knowledge, 57 tasks):',
-          items: [
-            'Llama 3 70B FP32 baseline: 85.2% accuracy.',
-            'Llama 3 70B Q8: 85.1% accuracy (-0.1% loss).',
-            'Llama 3 70B Q5: 84.7% accuracy (-0.5% loss).',
-            'Llama 3 70B Q4: 84.0% accuracy (-1.2% loss).',
-            'Llama 3 70B Q3: 81.5% accuracy (-3.7% loss).',
-            'Real-world impact: Q4 vs Q8 = 1-2% fewer correct answers out of 100 questions.',
-            'For chat/writing: imperceptible difference. For STEM problems: Q8 safer.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-en.webp',
-          imageCaption: 'Quality loss benchmarks: Q8 = -0.1% loss, Q5 = -0.5% loss, Q4 = -1.2% loss, Q3 = -3.7% loss on MMLU. Q4 quality loss is imperceptible for most tasks.',
-        },
-        'when': {
-          title: 'When to Use Each Level?',
-          content: [
-            '**Q4:** Default. Use for all models. Sweet spot of compression + quality.',
-            '**Q5:** Never. Wasteful. If you need Q5 quality, use Q4 with slightly larger model. If you have Q5\'s VRAM (88GB), use Q4 on 70B instead.',
-            '**Q8:** Only if you have 32GB+ VRAM AND model is <70B AND you need perfect accuracy (research, medical use).',
-            '**Q3:** Budget squeeze. 3% quality loss acceptable? Use Q3. Otherwise, upgrade GPU or use smaller model.',
-            '**Q2:** Desperation. Quality loss too high for most. Use only if OOM on Q3.',
-          ],
-        },
-        'q4': {
-          title: 'Why Is Q4 the Industry Standard?',
-          content: [
-            '**Q4 is optimal because:**',
-            '1. 87.5% VRAM savings (best ratio).',
-            '2. <1.2% quality loss (imperceptible to users).',
-            '3. No speed penalty (memory-bound, not compute-bound).',
-            '4. Fits consumer hardware (70B on RTX 4090 24GB).',
-            '5. Industry standard (HuggingFace, Ollama default to Q4).',
-            'Every model released post-2024 includes a Q4 variant for production use.',
-            'If a model only has FP32/Q8/Q5, the project is not production-ready.',
-          ],
-        },
-        'mistakes': {
-          title: 'Common Misconceptions',
-          items: [
-            'Q4 sounds "low quality" because 4-bit seems small. False. 1% quality loss is imperceptible.',
-            'Quantization makes inference slower. False. Speed is identical (memory-bound, not compute-bound).',
-            'I should use Q8 to be safe. False. Q4 is proven, safe, and standard. Q8 is wasteful.',
-            'I need FP32 for accuracy. False. Never true. Q8 is sufficient even for research.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Frequently Asked Questions',
-          faqs: [
-            { q: 'What is LLM quantization?', a: 'Quantization compresses a model by reducing numerical precision, lowering memory usage and increasing speed.' },
-            { q: 'What is the best quantization level?', a: 'Q4_K_M is the best default for most users, balancing performance and quality.' },
-            { q: 'Does quantization reduce accuracy?', a: 'Yes, but Q4–Q5 retain most model quality while significantly reducing memory requirements.' },
-            { q: 'Is Q8 worth it?', a: 'Only if you need maximum accuracy and have enough RAM. Most users will not benefit from Q8.' },
-            { q: 'Should I use Q4 or Q8 for coding?', a: 'Q4. Speed is identical, quality difference is 1%, which is imperceptible for code generation.' },
-            { q: 'Can I use Q3 if I\'m tight on VRAM?', a: 'Yes. 3% quality loss is acceptable for chat/creative writing. Unacceptable for reasoning/math.' },
-            { q: 'Is there a Q6 or Q7?', a: 'Q6 is a standard GGUF level. Q6_K (~6.6 bits) is near-lossless: Q6 vs Q8 is almost a tie on quality while Q6 is smaller, and Q4 vs Q6 favors Q6 on quality (Q4 wins on size and VRAM). Q7 is not standard. Typical ladder: Q4_K_M (best balance), Q5_K_M, Q6_K (near-Q8), Q8_0 (near-lossless).' },
-            { q: 'Which quantization is fastest?', a: 'All identical speed (memory-bound). Q2 is slightly faster due to less memory transfer, but difference is <5%.' },
-            { q: 'Can I dequantize Q4 back to FP32?', a: 'No, data is lost. Q4 → FP32 interpolation doesn\'t restore original. Quantization is one-way.' },
-            { q: 'Should I quantize my fine-tuned model?', a: 'Yes, after training. Quantize the trained weights to Q4 for deployment.' },
-            { q: 'What does GGUF Q4_K_M mean?', a: 'Q4_K_M is a refined Q4 variant using K-quants (mixed precision). The K algorithm preserves more accuracy on attention layers. Q4_K_M is the recommended download on HuggingFace for most models — effectively Q4 with ~0.3% better accuracy at the same VRAM cost.' },
-            { q: 'Does quantization affect context length?', a: 'No. Quantization compresses model weights, not the context window. A Q4 model has the same maximum context length (e.g., 128k tokens) as its FP32 counterpart. Context memory (KV cache) is a separate concern from quantization.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Related Reading',
-          items: [
-            '[LLM Quantization Explained](/local-llms/llm-quantization-explained)',
-            '[How Much VRAM Do You Need?](/local-llms/how-much-vram-local-llm)',
-            '[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm)',
-            '[Fastest Local LLMs for Low-End PCs](/local-llms/fastest-local-llms-low-end-pcs)',
-            '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — GPU selection, VRAM tiers, and CPU inference benchmarks',
-            '[Best Local LLMs for Coding 2026](/local-llms/best-local-llms-for-coding) — Coding-specific model benchmarks and FIM support comparison',
-          ],
-        },
-        'sources': {
-          title: 'Sources',
-          items: [
-            '[MMLU Benchmark — OpenAI Evals](https://github.com/openai/evals) — Measuring accuracy across Q4/Q8/FP32 quantization levels on 57 reasoning tasks',
-            '[Llama 3 Model Card — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — Official accuracy specifications across quantization levels',
-            '[Towards Quantization-Aware Deep Neural Networks (arXiv 2024)](https://arxiv.org/abs/2401.01781) — Research on quantization error bounds and K-quant methodology',
-            'Quantization reduces model size but doesn\'t eliminate output variability. Parameter tuning can compensate for precision loss: [temperature and top-p](https://www.promptquorum.com/prompt-engineering/temperature-and-top-p-control-ai-creativity) explains sampling strategies.',
-          ],
-        },
+      "speed": {
+        "id": "speed",
+        "title": "Does Quantization Change Speed?",
+        "items": [
+          "**Yes, in llama.cpp's table:** text generation falls from 79.85 tokens per second (Q2_K) to 71.93 (Q4_K_M), 50.93 (Q8_0) and 29.17 (F16) on the README's setup, which it does not describe.",
+          "**Prompt processing is flatter:** the same table lists 709 to 923 tokens per second at 512 tokens across all types.",
+          "**Our reading:** generating each token reads the weights from memory, so smaller files tend to generate faster. The order is not strict: Q3_K_L (69.38) is slower than Q4_K_S (76.71), so the kernel for each type matters.",
+          "**Your hardware will differ.** Treat these as one reference run, not a promise."
+        ]
       },
+      "choices": {
+        "id": "best-choice",
+        "title": "How to Choose a Level",
+        "items": [
+          "**Step 1, fit in memory:** file size is roughly parameters times bits per weight divided by 8 (our calculation). For 8B parameters at Q4_K_M that is about 4.6 GiB (4.9 GB), close to the 4.58 GiB in the table.",
+          "**Step 2, leave room for context:** the K/V cache and runtime need memory on top of the file.",
+          "**Step 3, take the largest type that fits:** from Q4_K_M upward, each step costs more memory and lowers the perplexity change (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
+          "**Step 4, avoid going under 4 bits unless forced:** Q3_K_M and Q2_K show much larger changes on the test model. A larger model at lower bits may still beat a smaller one at higher bits, so test both on your task.",
+          "**Step 5, test your own task:** perplexity measures text prediction, not coding, math or tool use."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ, MXFP4 and NVFP4",
+        "items": [
+          "**IQ types:** llama.cpp lists IQ1 to IQ4 variants. In the README table IQ4_XS is 4.46 bits per weight at 4.17 GiB, between Q3_K_M and Q4_K_M in size; it lists no perplexity figure for it, so we give none.",
+          "**MXFP4:** gpt-oss was released with its mixture-of-experts weights in MXFP4 at 4.25 bits per parameter, per the Ollama library page; llama.cpp lists an MXFP4_MOE file type for such models.",
+          "**NVFP4:** llama.cpp lists an NVFP4 file type, and Ollama offers nvfp4 and mxfp8 tags for qwen3.6. We found no published perplexity or speed figures for them, so we give none.",
+          "**Hardware support varies.** Check the model publisher and your runtime before choosing these formats."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "KV Cache Quantization",
+        "items": [
+          "**Separate setting:** weight quantization (the file you download) and K/V cache quantization (memory used for context) are independent.",
+          "**Ollama:** `OLLAMA_KV_CACHE_TYPE` accepts f16 (default), q8_0 (about half the memory of f16, \"a very small loss in precision\") and q4_0 (about a quarter, \"small-medium loss\" that may be more noticeable at larger contexts), per the Ollama FAQ. It needs Flash Attention and applies to all models.",
+          "**llama.cpp:** `--cache-type-k` and `--cache-type-v` accept f32, f16, bf16, f8_e4m3, q8_0, q4_0, q4_1, iq4_nl, q5_0 and q5_1; the default is f16.",
+          "**Model dependence:** Ollama notes the effect depends on the model and task, and models with a high GQA count (for example Qwen2) may be affected more."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "Common Misconceptions",
+        "items": [
+          "\"Quantization does not change speed.\" In llama.cpp's table, text generation speed differs across types on the same setup.",
+          "\"4-bit is always fine.\" The measured change on Llama-3-8B is small for Q4_K_M, but it is one model and one metric; check your own task.",
+          "\"Q8 is needed for safety.\" Q8_0 adds +0.0026 perplexity there, but it needs about 1.7 times the memory of Q4_K_M.",
+          "\"A quantized file can be restored.\" Quantization discards information; converting back to F16 does not recover it.",
+          "\"The file size is the memory you need.\" Context (K/V cache) and the runtime add to it."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "What is LLM quantization?",
+            "a": "Quantization stores a model's weights in fewer bits, which reduces file size and memory use at some cost in accuracy. Speed can change too, depending on the type and hardware."
+          },
+          {
+            "q": "Which quantization level should I use?",
+            "a": "Take the largest type that fits your memory with room for context. Q4_K_M is our suggested starting point: llama.cpp lists it at 4.89 bits per weight and +0.1754 perplexity on Llama-3-8B."
+          },
+          {
+            "q": "Does quantization reduce accuracy?",
+            "a": "Yes. In llama.cpp's notes for Llama-3-8B the perplexity change is +0.0026 for Q8_0, +0.0217 for Q6_K, +0.0569 for Q5_K_M, +0.1754 for Q4_K_M, +0.6569 for Q3_K_M and +3.5199 for Q2_K. Other models and tasks can differ."
+          },
+          {
+            "q": "Q4 or Q5: which is better?",
+            "a": "Q5_K_M has the lower perplexity change (+0.0569 versus +0.1754) and a larger file (5.33 versus 4.58 GiB for Llama 3.1 8B). If it fits with room for context, it is the closer match to the original; if not, use Q4_K_M."
+          },
+          {
+            "q": "Is Q8 worth it?",
+            "a": "Q8_0 is the closest to the original in the table (+0.0026) at 7.95 GiB versus 4.58 GiB for Q4_K_M. It is worth it only if you have the memory to spare and your task shows a difference."
+          },
+          {
+            "q": "Should I use Q4 or Q8 for coding?",
+            "a": "We have no coding-specific measurement. The published figures are perplexity, a text-prediction score, so run your own coding task at both levels and compare."
+          },
+          {
+            "q": "Is there a Q6 or Q7?",
+            "a": "Q6_K is a standard type (6.56 bits per weight, 6.14 GiB for Llama 3.1 8B). llama.cpp does not list a Q7 type; the next step up is Q8_0."
+          },
+          {
+            "q": "What do IQ, MXFP4 and NVFP4 mean?",
+            "a": "IQ types are i-quants, non-linear formats for low bit widths. MXFP4 and NVFP4 are 4-bit floating-point formats that llama.cpp lists as file types. We give no quality or speed figures for them because we found none published."
+          },
+          {
+            "q": "Does quantization affect context length?",
+            "a": "No. Quantization changes the weights, not the maximum context a model supports. The K/V cache that holds the context uses extra memory and can be quantized separately."
+          },
+          {
+            "q": "Can I restore a Q4 model to full precision?",
+            "a": "No. Quantization discards information, so converting a quantized file back to F16 does not recover the original weights. llama-quantize also warns that requantizing already quantized tensors can severely reduce quality."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- Bits per weight, sizes, speeds and the 70B memory example (retrieved 2026-12-11).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- Type list and perplexity notes at Llama-3-8B (retrieved 2026-12-11).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- File types including MXFP4_MOE and NVFP4 (retrieved 2026-12-11).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- Latest release b13171, published 2026-12-11.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- KV cache type options (retrieved 2026-12-11).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- OLLAMA_KV_CACHE_TYPE values and notes (retrieved 2026-12-11).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- MXFP4 at 4.25 bits per parameter (retrieved 2026-12-11).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- nvfp4 and mxfp8 tags (retrieved 2026-12-11).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, released 2026-12-05."
+        ]
+      }
     },
-    es: {
-      freshness_tier: 'monthly',
-      designSkin: 'hub',
-      theme: 'Models by Use Case',
-      title: 'Q4 vs Q5 vs Q8: ¿Qué nivel de cuantización deberías usar?',
-      seoTitle: 'Q4 vs Q5 vs Q8 2026: mejor cuantización LLM para velocidad',
-      intro: '**Q4 (4 bits) es el punto óptimo: 87% de ahorro en VRAM con pérdida de calidad imperceptible.** Q5 es innecesario (solo 5% más de calidad, el mismo costo de VRAM que Q4), y Q8 es para perfeccionistas con VRAM de sobra. FP32 (precisión completa) nunca es necesario para la inferencia en hardware de consumo.',
-      metaDescription: 'Comparación de cuantización GGUF: Q2, Q3, Q4, Q5, Q6 y Q8. Aprende los compromisos entre precisión, latencia y memoria para un LLM local óptimo.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-es.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4 (4 bits) es el punto óptimo: 87% de ahorro en VRAM con pérdida de calidad imperceptible. Q5 es innecesario (solo 5% más de calidad, el mismo costo de VRAM que Q4), y Q8 es para perfeccionistas con VRAM de sobra.**',
-      audience: 'Desarrolladores familiarizados con Ollama o LM Studio que optimizan flujos de trabajo LLM locales',
-      readTime: '8 min de lectura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Cuantización',
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Q4 vs Q5 vs Q8: ¿Qué nivel de cuantización deberías usar?',
-        description: 'Comparación completa de cuantización GGUF: Q2, Q3, Q4, Q5, Q6, Q8. Aprende los compromisos entre precisión, latencia y memoria para un rendimiento óptimo de LLM local.',
-        datePublished: '2026-04-05',
-        dateModified: '2026-08-28',
-        url: 'https://www.promptquorum.com/es/local-llms/quantization-levels-comparison',
-        inLanguage: 'es',
-        proficiencyLevel: 'Intermediate',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        about: [
-          { '@type': 'Thing', 'name': 'Cuantización de LLM' },
-          { '@type': 'Thing', 'name': 'Optimización de VRAM' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'Formato GGUF' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4 vs Q5 vs Q8: Which Quantization Level Should You Use in 2026?",
+      "description": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ and MXFP4 compared with llama.cpp's published bits per weight, file sizes and perplexity changes, plus KV cache types.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/local-llms/quantization-levels-comparison",
+      "inLanguage": "en",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
       },
-      gammaEmbedUrl: '/presentations/quantization-levels-comparison-static.html',
-      gammaDescription: 'La presentación a continuación cubre: por qué la cuantización LLM comprime modelos (reducción de precisión de 16 bits a Q4/Q8), ahorro de VRAM entre niveles Q2–Q8 (70 GB para Q4 vs 280 GB para FP32), benchmarks de pérdida de calidad (Q4 conserva 99% de precisión, 1.2% de pérdida), y cuándo usar cada nivel según el hardware (8 GB → Q3/Q4, 16 GB → Q4_K_M, 32 GB+ → Q5/Q8). Descarga el PDF como tarjeta de referencia de niveles de cuantización.',
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'es',
-        mainEntity: [
-          { '@type': 'Question', name: '¿Qué es la cuantización de LLM?', acceptedAnswer: { '@type': 'Answer', text: 'La cuantización comprime un modelo reduciendo la precisión numérica, lo que reduce el uso de memoria y aumenta la velocidad.' } },
-          { '@type': 'Question', name: '¿Cuál es el mejor nivel de cuantización?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M es el mejor valor predeterminado para la mayoría de los usuarios, equilibrando rendimiento y calidad.' } },
-          { '@type': 'Question', name: '¿La cuantización reduce la precisión?', acceptedAnswer: { '@type': 'Answer', text: 'Sí, pero Q4–Q5 conservan la mayor parte de la calidad del modelo mientras reducen significativamente los requisitos de memoria.' } },
-          { '@type': 'Question', name: '¿Vale la pena Q8?', acceptedAnswer: { '@type': 'Answer', text: 'Solo si necesitas precisión máxima y tienes suficiente RAM. La mayoría de los usuarios no se beneficiarán de Q8.' } },
-          { '@type': 'Question', name: '¿Debo usar Q4 o Q8 para generación de código?', acceptedAnswer: { '@type': 'Answer', text: 'Q4. La velocidad es idéntica, la diferencia de calidad es del 1%, imperceptible para la generación de código.' } },
-          { '@type': 'Question', name: '¿Puedo usar Q3 si tengo poca VRAM?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Una pérdida de calidad del 3% es aceptable para chat/escritura creativa. Inaceptable para razonamiento/matemáticas.' } },
-          { '@type': 'Question', name: '¿Existe Q6 o Q7?', acceptedAnswer: { '@type': 'Answer', text: 'No hay estándar. Algunos proyectos implementan niveles personalizados, pero Q4/Q5/Q8 son el estándar de la industria.' } },
-          { '@type': 'Question', name: '¿Qué cuantización es más rápida?', acceptedAnswer: { '@type': 'Answer', text: 'Todas tienen velocidad idéntica (limitadas por memoria). Q2 es ligeramente más rápida por menor transferencia de memoria, pero la diferencia es <5%.' } },
-          { '@type': 'Question', name: '¿Puedo descuantizar Q4 de vuelta a FP32?', acceptedAnswer: { '@type': 'Answer', text: 'No, los datos se pierden. La interpolación Q4 → FP32 no restaura el original. La cuantización es irreversible.' } },
-          { '@type': 'Question', name: '¿Debo cuantizar mi modelo ajustado?', acceptedAnswer: { '@type': 'Answer', text: 'Sí, después del entrenamiento. Cuantiza los pesos entrenados a Q4 para el despliegue.' } },
-          { '@type': 'Question', name: '¿Qué significa GGUF Q4_K_M?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M es una variante refinada de Q4 que usa K-quants (precisión mixta). El algoritmo K preserva más precisión en las capas de atención. Q4_K_M es la descarga recomendada en HuggingFace para la mayoría de los modelos: efectivamente Q4 con ~0.3% más de precisión al mismo costo de VRAM.' } },
-          { '@type': 'Question', name: '¿La cuantización afecta la longitud del contexto?', acceptedAnswer: { '@type': 'Answer', text: 'No. La cuantización comprime los pesos del modelo, no la ventana de contexto. Un modelo Q4 tiene la misma longitud máxima de contexto que su versión FP32. La memoria de contexto (caché KV) es una preocupación separada.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Niveles de cuantización LLM: comparación Q4 vs Q5 vs Q8',
-        description: 'Comparación de niveles de cuantización LLM por uso de VRAM, pérdida de calidad, velocidad y casos de uso recomendados.',
-        inLanguage: 'es',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32 (precisión completa de 32 bits)', description: '280 GB de VRAM para Llama 3 70B. Calidad de referencia. Velocidad idéntica. Nunca práctico para hardware de consumo.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8 (cuantización de 8 bits)', description: '140 GB de VRAM para Llama 3 70B. -0.05% de pérdida de calidad vs FP32. Velocidad idéntica. Para 32 GB+ de VRAM con tareas críticas de precisión.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5 (cuantización de 5 bits)', description: '88 GB de VRAM para Llama 3 70B. -0.5% de pérdida de calidad. Zona muerta: Q4 + modelo ligeramente más grande da mejores resultados con la misma VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4 (cuantización de 4 bits)', description: '70 GB de VRAM para Llama 3 70B. -1.2% de pérdida de calidad en MMLU. Estándar de la industria. Cabe en RTX 4090. Predeterminado recomendado para todos los casos.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3 (cuantización de 3 bits)', description: '53 GB de VRAM para Llama 3 70B. -3.7% de pérdida de calidad. Usa solo como ajuste de presupuesto de VRAM cuando Q4 provoca errores de falta de memoria.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2 (cuantización de 2 bits)', description: '35 GB de VRAM para Llama 3 70B. -10% de pérdida de calidad. Último recurso. La degradación de calidad es notable en la mayoría de las tareas.' },
-        ],
-      },
-      toc: [
-        { label: '¿Qué es la cuantización de LLM?', anchor: '#featured-snippet' },
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'Niveles de cuantización comparados: Q2 a Q8', anchor: '#quick-facts' },
-        { label: 'Mejor nivel de cuantización por caso de uso', anchor: '#best-choice' },
-        { label: 'FAQ', anchor: '#faq' },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: '¿Qué es la cuantización de LLM?',
-          content: 'La cuantización LLM reduce el tamaño del modelo comprimiendo los pesos de 16 bits a formatos de menor precisión como Q4 o Q8.',
-          items: [
-            'Q2–Q3 → más rápido, calidad más baja',
-            'Q4 → mejor equilibrio (recomendado)',
-            'Q5–Q6 → mayor calidad, más RAM',
-            'Q8 → casi precisión completa, más lento',
-          ],
-          note: 'Para la mayoría de los usuarios: Q4_K_M es el mejor valor predeterminado.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'La cuantización Q4 es el punto óptimo para los LLM locales: reduce el uso de VRAM en aproximadamente un 87,5% frente a la precisión completa con solo un 1% de pérdida de calidad, y funciona a la misma velocidad que cualquier otro nivel de cuantización, ya que la inferencia está limitada por la memoria, no por el cómputo.' },
-            { type: 'plain-terms', text: 'La cuantización reduce el tamaño de un modelo de IA para que ocupe menos memoria, de forma similar a comprimir una foto. Q4 (4 bits) es la opción estándar: hace que el modelo sea unas 4 veces más pequeño con una pérdida de calidad casi imperceptible. Q5 no merece realmente la pena, ya que Q4 ya ofrece casi toda la calidad con un tamaño mucho menor, y Q8 solo importa si tienes VRAM de sobra y quieres la mejor salida posible.' },
-          ],
-          items: [
-            '**Q4 (4 bits):** 87.5% de ahorro en VRAM, ~1% de pérdida de calidad. Úsalo para todo.',
-            '**Q5 (5 bits):** 84% de ahorro en VRAM, ~0.5% de pérdida de calidad. Nunca necesario; Q4 + Q8 enmarcan a Q5.',
-            '**Q8 (8 bits):** 50% de ahorro en VRAM, <0.1% de pérdida de calidad. Para perfeccionistas con VRAM de sobra.',
-            '**FP32 (32 bits):** Precisión completa, 0% de pérdida, 0% de ahorro. Poco práctico; descártalo.',
-            '**Velocidad:** Todas las cuantizaciones funcionan a tokens/seg idénticos (limitadas por memoria, no por cómputo).',
-            '**Uso de VRAM (modelo Llama 70B):** FP32=280 GB, Q8=140 GB, Q5=88 GB, Q4=70 GB.',
-            '**Recomendación:** Usa Q4 para 7B–70B. Usa Q8 solo si tienes 32 GB+ de VRAM y necesitas calidad impecable.',
-            '**Nadie usa Q5 porque Q4 + pequeña mejora = mejor que Q5 + mismo hardware.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Datos rápidos',
-          items: [
-            '**Ahorro de VRAM con Q4:** 87.5% vs FP32 (70 GB para Llama 3 70B)',
-            '**Pérdida de calidad de Q4:** <1.2% en el benchmark MMLU',
-            '**Ahorro de VRAM con Q8:** 50% vs FP32 (140 GB para Llama 3 70B)',
-            '**Diferencia de velocidad:** 0% — todas las cuantizaciones funcionan a tokens/seg idénticos',
-            '**Veredicto de Q5:** Zona muerta — Q4 + modelo más grande = mejor resultado con la misma VRAM',
-          ],
-        },
-        'levels': {
-          title: 'Niveles de cuantización comparados: Q2 a Q8',
-          rows: [
-            { 'Cuantización': 'Q2', 'Uso de RAM': 'Muy bajo', 'Velocidad': 'Muy rápida', 'Calidad': 'Pobre', 'Ideal para': 'Experimentos' },
-            { 'Cuantización': 'Q3', 'Uso de RAM': 'Bajo', 'Velocidad': 'Rápida', 'Calidad': 'Baja', 'Ideal para': 'Dispositivos pequeños' },
-            { 'Cuantización': 'Q4', 'Uso de RAM': 'Medio', 'Velocidad': 'Rápida', 'Calidad': 'Buena', 'Ideal para': 'La mayoría de usuarios' },
-            { 'Cuantización': 'Q5', 'Uso de RAM': 'Medio+', 'Velocidad': 'Media', 'Calidad': 'Muy buena', 'Ideal para': 'Programación' },
-            { 'Cuantización': 'Q6', 'Uso de RAM': 'Alto', 'Velocidad': 'Más lenta', 'Calidad': 'Excelente', 'Ideal para': 'Enfoque en precisión' },
-            { 'Cuantización': 'Q8', 'Uso de RAM': 'Muy alto', 'Velocidad': 'Lenta', 'Calidad': 'Casi FP16', 'Ideal para': 'Benchmarking' },
-          ],
-          columns: ['Cuantización', 'Uso de RAM', 'Velocidad', 'Calidad', 'Ideal para'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-es.webp',
-          imageCaption: 'Ahorro de VRAM por nivel de cuantización: FP32 = 280 GB, Q8 = 140 GB (50% de ahorro), Q4 = 70 GB (75% de ahorro), Q3 = 53 GB (81% de ahorro). Q4 es el punto óptimo para la mayoría de los usuarios.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: 'Mejor nivel de cuantización por caso de uso',
-          items: [
-            '**8 GB de RAM:** Q3 o Q4 (solo modelos pequeños de 7B)',
-            '**16 GB de RAM:** Q4_K_M (recomendado para la mayoría de portátiles)',
-            '**32 GB de RAM:** Q5, Q6 o Q8 (modelos más grandes, mayor calidad)',
-            '**Precisión máxima:** Q8 (cuando la VRAM no es una restricción)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-es.svg',
-          imageCaption: 'Guía de selección de hardware: 8 GB de RAM → Q3/Q4 (modelos 7B), 16 GB → Q4_K_M (recomendado), 32 GB+ → Q5/Q6/Q8 (modelos más grandes, mayor calidad), 64 GB+ → Q8 o FP32 (investigación/médico).',
-        },
-        'vram': {
-          title: '¿Cómo afecta la cuantización a la VRAM y la velocidad?',
-          content: [
-            '**Cálculo de VRAM:** Tamaño del modelo (GB) × factor de cuantización.',
-            'Llama 3 70B:',
-            '- FP32: 70B × 4 bytes = 280 GB (impracticable)',
-            '- Q8: 70B × 1 byte = 140 GB (requiere 140 GB de VRAM)',
-            '- Q4: 70B × 0.5 bytes = 70 GB (cabe en RTX 4090 + algo de overhead)',
-            '**Velocidad:** Todas las cuantizaciones están limitadas por memoria (esperando DRAM), no por cómputo.',
-            'Los tokens/seg son idénticos entre Q2 y FP32 en el mismo hardware.',
-            '**El ancho de banda de VRAM, no el cómputo, es el cuello de botella.** La cuantización ahorra VRAM, no tiempo.',
-          ],
-        },
-        'quality': {
-          title: 'Pérdida de calidad por nivel: resultados del benchmark MMLU',
-          content: 'Medido en el benchmark MMLU (conocimiento general, 57 tareas):',
-          items: [
-            'Llama 3 70B FP32 referencia: 85.2% de precisión.',
-            'Llama 3 70B Q8: 85.1% de precisión (-0.1% de pérdida).',
-            'Llama 3 70B Q5: 84.7% de precisión (-0.5% de pérdida).',
-            'Llama 3 70B Q4: 84.0% de precisión (-1.2% de pérdida).',
-            'Llama 3 70B Q3: 81.5% de precisión (-3.7% de pérdida).',
-            'Impacto real: Q4 vs Q8 = 1–2% menos respuestas correctas de cada 100 preguntas.',
-            'Para chat/escritura: diferencia imperceptible. Para problemas STEM: Q8 es más seguro.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-es.webp',
-          imageCaption: 'Benchmarks de pérdida de calidad: Q8 = -0.1% de pérdida, Q5 = -0.5% de pérdida, Q4 = -1.2% de pérdida, Q3 = -3.7% de pérdida en MMLU. La pérdida de calidad de Q4 es imperceptible para la mayoría de las tareas.',
-        },
-        'when': {
-          title: '¿Cuándo usar cada nivel?',
-          content: [
-            '**Q4:** Predeterminado. Úsalo para todos los modelos. Mejor equilibrio entre compresión y calidad.',
-            '**Q5:** Nunca. Es un desperdicio. Si necesitas la calidad de Q5, usa Q4 con un modelo ligeramente más grande. Si tienes la VRAM de Q5 (88 GB), usa Q4 en 70B en su lugar.',
-            '**Q8:** Solo si tienes 32 GB+ de VRAM Y el modelo es <70B Y necesitas precisión perfecta (investigación, uso médico).',
-            '**Q3:** Ajuste de presupuesto. ¿3% de pérdida de calidad es aceptable? Usa Q3. De lo contrario, actualiza la GPU o usa un modelo más pequeño.',
-            '**Q2:** Desesperación. La pérdida de calidad es demasiado alta para la mayoría. Úsalo solo si Q3 causa errores de falta de memoria.',
-          ],
-        },
-        'q4': {
-          title: '¿Por qué Q4 es el estándar de la industria?',
-          content: [
-            '**Q4 es óptimo porque:**',
-            '1. 87.5% de ahorro en VRAM (mejor ratio).',
-            '2. <1.2% de pérdida de calidad (imperceptible para los usuarios).',
-            '3. Sin penalización de velocidad (limitado por memoria, no por cómputo).',
-            '4. Cabe en hardware de consumo (70B en RTX 4090 24 GB).',
-            '5. Estándar de la industria (HuggingFace, Ollama usan Q4 por defecto).',
-            'Cada modelo lanzado tras 2024 incluye una variante Q4 para uso en producción.',
-            'Si un modelo solo tiene FP32/Q8/Q5, el proyecto no está listo para producción.',
-          ],
-        },
-        'mistakes': {
-          title: 'Conceptos erróneos comunes',
-          items: [
-            'Q4 suena a "baja calidad" porque 4 bits parece poco. Falso. Una pérdida de calidad del 1% es imperceptible.',
-            'La cuantización hace la inferencia más lenta. Falso. La velocidad es idéntica (limitada por memoria, no por cómputo).',
-            'Debería usar Q8 para estar seguro. Falso. Q4 está probado, es seguro y es el estándar. Q8 es un desperdicio.',
-            'Necesito FP32 para precisión. Falso. Nunca es cierto. Q8 es suficiente incluso para investigación.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Preguntas frecuentes',
-          faqs: [
-            { q: '¿Qué es la cuantización de LLM?', a: 'La cuantización comprime un modelo reduciendo la precisión numérica, lo que reduce el uso de memoria y aumenta la velocidad.' },
-            { q: '¿Cuál es el mejor nivel de cuantización?', a: 'Q4_K_M es el mejor valor predeterminado para la mayoría de los usuarios, equilibrando rendimiento y calidad.' },
-            { q: '¿La cuantización reduce la precisión?', a: 'Sí, pero Q4–Q5 conservan la mayor parte de la calidad del modelo mientras reducen significativamente los requisitos de memoria.' },
-            { q: '¿Vale la pena Q8?', a: 'Solo si necesitas precisión máxima y tienes suficiente RAM. La mayoría de los usuarios no se beneficiarán de Q8.' },
-            { q: '¿Debo usar Q4 o Q8 para generación de código?', a: 'Q4. La velocidad es idéntica, la diferencia de calidad es del 1%, imperceptible para la generación de código.' },
-            { q: '¿Puedo usar Q3 si tengo poca VRAM?', a: 'Sí. Una pérdida de calidad del 3% es aceptable para chat/escritura creativa. Inaceptable para razonamiento/matemáticas.' },
-            { q: '¿Existe Q6 o Q7?', a: 'Q6 es un nivel GGUF estándar. Q6_K (~6,6 bits) es casi sin pérdida: Q6 vs Q8 es casi un empate en calidad y Q6 ocupa menos, y Q4 vs Q6 favorece a Q6 en calidad (Q4 gana en tamaño y VRAM). Q7 no es estándar. Escala típica: Q4_K_M (mejor equilibrio), Q5_K_M, Q6_K (cercano a Q8), Q8_0 (casi sin pérdida).' },
-            { q: '¿Qué cuantización es más rápida?', a: 'Todas tienen velocidad idéntica (limitadas por memoria). Q2 es ligeramente más rápida por menor transferencia de memoria, pero la diferencia es <5%.' },
-            { q: '¿Puedo descuantizar Q4 de vuelta a FP32?', a: 'No, los datos se pierden. La interpolación Q4 → FP32 no restaura el original. La cuantización es irreversible.' },
-            { q: '¿Debo cuantizar mi modelo ajustado?', a: 'Sí, después del entrenamiento. Cuantiza los pesos entrenados a Q4 para el despliegue.' },
-            { q: '¿Qué significa GGUF Q4_K_M?', a: 'Q4_K_M es una variante refinada de Q4 que usa K-quants (precisión mixta). El algoritmo K preserva más precisión en las capas de atención. Q4_K_M es la descarga recomendada en HuggingFace para la mayoría de los modelos: efectivamente Q4 con ~0.3% más de precisión al mismo costo de VRAM.' },
-            { q: '¿La cuantización afecta la longitud del contexto?', a: 'No. La cuantización comprime los pesos del modelo, no la ventana de contexto. Un modelo Q4 tiene la misma longitud máxima de contexto (por ejemplo, 128k tokens) que su versión FP32. La memoria de contexto (caché KV) es una preocupación separada de la cuantización.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Lecturas relacionadas',
-          items: [
-            '[Cuantización LLM explicada](/es/local-llms/llm-quantization-explained)',
-            '[¿Cuánta VRAM necesitas?](/es/local-llms/how-much-vram-local-llm)',
-            '[Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm)',
-            '[LLMs locales más rápidos para PCs de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs)',
-            '[Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) — Selección de GPU, niveles de VRAM y benchmarks de inferencia en CPU',
-            '[Mejores LLMs locales para programación 2026](/es/local-llms/best-local-llms-for-coding) — Benchmarks de modelos específicos para programación y comparación de soporte FIM',
-          ],
-        },
-        'sources': {
-          title: 'Fuentes',
-          items: [
-            '[Benchmark MMLU — OpenAI Evals](https://github.com/openai/evals) — Medición de precisión entre niveles de cuantización Q4/Q8/FP32 en 57 tareas de razonamiento',
-            '[Llama 3 Model Card — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — Especificaciones oficiales de precisión entre niveles de cuantización',
-            '[Towards Quantization-Aware Deep Neural Networks (arXiv 2024)](https://arxiv.org/abs/2401.01781) — Investigación sobre límites de error de cuantización y metodología K-quant',
-            'La cuantización reduce el tamaño del modelo pero no elimina la variabilidad de salida. El ajuste de parámetros puede compensar la pérdida de precisión: [temperatura y top-p](/es/prompt-engineering/temperature-and-top-p-control-ai-creativity) explica las estrategias de muestreo.',
-          ],
-        },
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    ar: {
-      freshness_tier: 'monthly',
-      designSkin: 'hub',
-      theme: 'Models by Use Case',
-      title: '⁨Q4⁩ مقابل ⁨Q5⁩ مقابل ⁨Q8⁩: أي مستوى تكميم ينبغي أن تستخدم؟',
-      seoTitle: '⁨Q4⁩ مقابل ⁨Q8⁩: أفضل مستوى تكميم ⁨GGUF⁩ لنماذج ⁨LLM⁩',
-      intro: '**Q4 (4 بت) هو النقطة المثلى: توفير 87% من VRAM مع فقدان جودة غير محسوس.** يُعد Q5 غير ضروري (5% فقط من الجودة الإضافية، بنفس تكلفة VRAM لـ Q4)، وQ8 مخصص للمثاليين الذين يملكون فائضًا من VRAM. لا تُعد FP32 (الدقة الكاملة) ضرورية أبدًا للاستدلال على الأجهزة الاستهلاكية.',
-      metaDescription: '⁨Q4⁩_⁨K⁩_⁨M⁩ يوفّر ⁨87.5%⁩ من ⁨VRAM⁩ مع فقدان جودة ⁨1.2%⁩ فقط في ⁨MMLU⁩. مقارنة كاملة بين ⁨Q2⁩ و⁨Q3⁩ و⁨Q4⁩ و⁨Q5⁩ و⁨Q8⁩: ⁨VRAM⁩ والسرعة والدقة لنماذج ⁨LLM⁩ المحلية.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-ar.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4 (4 بت) هو النقطة المثلى: توفير 87% من VRAM مع فقدان جودة غير محسوس. يُعد Q5 غير ضروري (5% فقط من الجودة الإضافية، بنفس تكلفة VRAM لـ Q4)، وQ8 مخصص للمثاليين الذين يملكون فائضًا من VRAM.**',
-      audience: 'المطورون المعتادون على Ollama أو LM Studio الذين يحسّنون سير عمل نماذج LLM المحلية',
-      readTime: '8 دقائق قراءة',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'التكميم',
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Q4 مقابل Q5 مقابل Q8: أي مستوى تكميم ينبغي أن تستخدم؟',
-        description: 'مقارنة شاملة لتكميم GGUF: Q2 وQ3 وQ4 وQ5 وQ6 وQ8. تعرّف على المفاضلات بين الدقة والكمون والذاكرة لأداء أمثل لنموذج LLM محلي.',
-        datePublished: '2026-04-05',
-        dateModified: '2026-08-28',
-        url: 'https://www.promptquorum.com/ar/local-llms/quantization-levels-comparison',
-        inLanguage: 'ar',
-        proficiencyLevel: 'Intermediate',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        about: [
-          { '@type': 'Thing', 'name': 'تكميم نماذج LLM' },
-          { '@type': 'Thing', 'name': 'تحسين VRAM' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'تنسيق GGUF' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is LLM quantization?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quantization stores a model's weights in fewer bits, which reduces file size and memory use at some cost in accuracy. Speed can change too, depending on the type and hardware."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which quantization level should I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take the largest type that fits your memory with room for context. Q4_K_M is our suggested starting point: llama.cpp lists it at 4.89 bits per weight and +0.1754 perplexity on Llama-3-8B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does quantization reduce accuracy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In llama.cpp's notes for Llama-3-8B the perplexity change is +0.0026 for Q8_0, +0.0217 for Q6_K, +0.0569 for Q5_K_M, +0.1754 for Q4_K_M, +0.6569 for Q3_K_M and +3.5199 for Q2_K. Other models and tasks can differ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 or Q5: which is better?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_M has the lower perplexity change (+0.0569 versus +0.1754) and a larger file (5.33 versus 4.58 GiB for Llama 3.1 8B). If it fits with room for context, it is the closer match to the original; if not, use Q4_K_M."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Q8 worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0 is the closest to the original in the table (+0.0026) at 7.95 GiB versus 4.58 GiB for Q4_K_M. It is worth it only if you have the memory to spare and your task shows a difference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use Q4 or Q8 for coding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We have no coding-specific measurement. The published figures are perplexity, a text-prediction score, so run your own coding task at both levels and compare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a Q6 or Q7?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K is a standard type (6.56 bits per weight, 6.14 GiB for Llama 3.1 8B). llama.cpp does not list a Q7 type; the next step up is Q8_0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do IQ, MXFP4 and NVFP4 mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IQ types are i-quants, non-linear formats for low bit widths. MXFP4 and NVFP4 are 4-bit floating-point formats that llama.cpp lists as file types. We give no quality or speed figures for them because we found none published."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does quantization affect context length?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Quantization changes the weights, not the maximum context a model supports. The K/V cache that holds the context uses extra memory and can be quantized separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I restore a Q4 model to full precision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Quantization discards information, so converting a quantized file back to F16 does not recover the original weights. llama-quantize also warns that requantizing already quantized tensors can severely reduce quality."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "llama.cpp quantization types compared",
+      "inLanguage": "en",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16 bits per weight, 2.95 GiB (Llama 3.1 8B), perplexity change +3.5199 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00 bits per weight, 3.74 GiB (Llama 3.1 8B), perplexity change +0.6569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46 bits per weight, 4.17 GiB (Llama 3.1 8B), perplexity change — (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89 bits per weight, 4.58 GiB (Llama 3.1 8B), perplexity change +0.1754 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70 bits per weight, 5.33 GiB (Llama 3.1 8B), perplexity change +0.0569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56 bits per weight, 6.14 GiB (Llama 3.1 8B), perplexity change +0.0217 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50 bits per weight, 7.95 GiB (Llama 3.1 8B), perplexity change +0.0026 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00 bits per weight, 14.96 GiB (Llama 3.1 8B), perplexity change ref. (Llama-3-8B)."
+        }
+      ]
+    }
+  },
+  es: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4 vs Q5 vs Q8: ¿qué nivel de cuantización usar en 2026?",
+    "seoTitle": "Cuantización Q4 vs Q5 vs Q8: tamaño, calidad, velocidad (2026)",
+    "intro": "**Q4_K_M es un punto de partida habitual: la propia tabla de llama.cpp lo lista con 4.89 bits por peso y +0.1754 de perplejidad en Llama-3-8B, mientras que Q8_0 solo añade +0.0026 con 8.50 bits.** La pérdida de calidad crece rápido por debajo de 4 bits (Q2_K: +3.5199) y la velocidad cambia según el tipo, así que elige el tipo más grande que quepa en tu memoria.",
+    "metaDescription": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ y MXFP4 comparados con los bits por peso, tamaños de archivo y cambios de perplejidad publicados por llama.cpp, más tipos de caché KV.",
+    "heroImage": "/images/quantization-levels-comparison-hero-es.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_M es un punto de partida habitual: la propia tabla de llama.cpp lo lista con 4.89 bits por peso y +0.1754 de perplejidad en Llama-3-8B, mientras que Q8_0 solo añade +0.0026 con 8.50 bits.** La pérdida de calidad crece rápido por debajo de 4 bits (Q2_K: +3.5199) y la velocidad cambia según el tipo, así que elige el tipo más grande que quepa en tu memoria.",
+    "readTime": "8 min de lectura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "¿Qué es la cuantización de LLM?",
+        "anchor": "#featured-snippet"
       },
-      gammaEmbedUrl: '/presentations/quantization-levels-comparison-static.html',
-      gammaDescription: 'يغطي العرض التقديمي أدناه: لماذا يضغط تكميم LLM النماذج (تقليل الدقة من 16 بت إلى Q4/Q8)، وتوفير VRAM بين مستويات Q2–Q8 (70 GB لـ Q4 مقابل 280 GB لـ FP32)، ومعايير فقدان الجودة (يحتفظ Q4 بدقة 99%، فقدان 1.2%)، ومتى تستخدم كل مستوى حسب الأجهزة (8 GB ← Q3/Q4، 16 GB ← Q4_K_M، 32 GB+ ← Q5/Q8). نزّل ملف PDF كبطاقة مرجعية لمستويات التكميم.',
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        mainEntity: [
-          { '@type': 'Question', name: 'ما هو تكميم نماذج LLM؟', acceptedAnswer: { '@type': 'Answer', text: 'يضغط التكميم النموذج عبر تقليل الدقة العددية، مما يخفض استخدام الذاكرة ويزيد السرعة.' } },
-          { '@type': 'Question', name: 'ما أفضل مستوى تكميم؟', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M هو أفضل قيمة افتراضية لمعظم المستخدمين، إذ يوازن بين الأداء والجودة.' } },
-          { '@type': 'Question', name: 'هل يقلل التكميم الدقة؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم، لكن Q4–Q5 يحتفظان بمعظم جودة النموذج مع تقليل متطلبات الذاكرة بشكل كبير.' } },
-          { '@type': 'Question', name: 'هل يستحق Q8 العناء؟', acceptedAnswer: { '@type': 'Answer', text: 'فقط إذا كنت تحتاج إلى أقصى دقة ولديك RAM كافية. لن يستفيد معظم المستخدمين من Q8.' } },
-          { '@type': 'Question', name: 'هل أستخدم Q4 أم Q8 لتوليد الكود؟', acceptedAnswer: { '@type': 'Answer', text: 'Q4. السرعة متطابقة، وفرق الجودة 1%، غير محسوس لتوليد الكود.' } },
-          { '@type': 'Question', name: 'هل يمكنني استخدام Q3 إذا كانت VRAM لدي قليلة؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. فقدان جودة بنسبة 3% مقبول للدردشة/الكتابة الإبداعية. غير مقبول للاستدلال/الرياضيات.' } },
-          { '@type': 'Question', name: 'هل يوجد Q6 أو Q7؟', acceptedAnswer: { '@type': 'Answer', text: 'لا يوجد معيار. تنفّذ بعض المشاريع مستويات مخصصة، لكن Q4/Q5/Q8 هي معيار الصناعة.' } },
-          { '@type': 'Question', name: 'أي تكميم أسرع؟', acceptedAnswer: { '@type': 'Answer', text: 'جميعها بسرعة متطابقة (محدودة بالذاكرة). Q2 أسرع قليلًا بسبب نقل ذاكرة أقل، لكن الفرق <5%.' } },
-          { '@type': 'Question', name: 'هل يمكنني إلغاء تكميم Q4 إلى FP32؟', acceptedAnswer: { '@type': 'Answer', text: 'لا، تُفقد البيانات. استيفاء Q4 ← FP32 لا يستعيد الأصل. التكميم لا رجعة فيه.' } },
-          { '@type': 'Question', name: 'هل أُكمّم نموذجي المضبوط؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم، بعد التدريب. كمّم الأوزان المدربة إلى Q4 للنشر.' } },
-          { '@type': 'Question', name: 'ماذا يعني GGUF Q4_K_M؟', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M هو متغير محسّن من Q4 يستخدم K-quants (دقة مختلطة). تحفظ خوارزمية K مزيدًا من الدقة في طبقات الانتباه. Q4_K_M هو التنزيل الموصى به على HuggingFace لمعظم النماذج: فعليًا Q4 بدقة أعلى بنحو 0.3% بنفس تكلفة VRAM.' } },
-          { '@type': 'Question', name: 'هل يؤثر التكميم في طول السياق؟', acceptedAnswer: { '@type': 'Answer', text: 'لا. يضغط التكميم أوزان النموذج، لا نافذة السياق. نموذج Q4 له نفس أقصى طول سياق لإصدار FP32 منه. ذاكرة السياق (ذاكرة KV المؤقتة) مسألة منفصلة.' } },
-        ],
+      {
+        "label": "Puntos clave",
+        "anchor": "#key-takeaways"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'مستويات تكميم نماذج LLM: مقارنة Q4 مقابل Q5 مقابل Q8',
-        description: 'مقارنة مستويات تكميم نماذج LLM حسب استخدام VRAM وفقدان الجودة والسرعة وحالات الاستخدام الموصى بها.',
-        inLanguage: 'ar',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32 (دقة كاملة 32 بت)', description: '280 GB من VRAM لـ Llama 3 70B. جودة مرجعية. سرعة متطابقة. غير عملي أبدًا للأجهزة الاستهلاكية.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8 (تكميم 8 بت)', description: '140 GB من VRAM لـ Llama 3 70B. فقدان جودة -0.05% مقابل FP32. سرعة متطابقة. لـ 32 GB+ من VRAM مع مهام حرجة الدقة.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5 (تكميم 5 بت)', description: '88 GB من VRAM لـ Llama 3 70B. فقدان جودة -0.5%. منطقة ميتة: Q4 + نموذج أكبر قليلًا يعطي نتائج أفضل بنفس VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4 (تكميم 4 بت)', description: '70 GB من VRAM لـ Llama 3 70B. فقدان جودة -1.2% في MMLU. معيار الصناعة. يتسع في RTX 4090. القيمة الافتراضية الموصى بها لجميع الحالات.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3 (تكميم 3 بت)', description: '53 GB من VRAM لـ Llama 3 70B. فقدان جودة -3.7%. استخدمه فقط كضبط لميزانية VRAM عندما يسبّب Q4 أخطاء نفاد الذاكرة.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2 (تكميم 2 بت)', description: '35 GB من VRAM لـ Llama 3 70B. فقدان جودة -10%. الملاذ الأخير. تدهور الجودة ملحوظ في معظم المهام.' },
-        ],
+      {
+        "label": "Datos rápidos",
+        "anchor": "#quick-facts"
       },
-      toc: [
-        { label: 'ما هو تكميم نماذج LLM؟', anchor: '#featured-snippet' },
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'مقارنة مستويات التكميم: من Q2 إلى Q8', anchor: '#quick-facts' },
-        { label: 'أفضل مستوى تكميم حسب حالة الاستخدام', anchor: '#best-choice' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
+      {
+        "label": "Tipos de cuantización comparados",
+        "anchor": "#levels"
+      },
+      {
+        "label": "¿La cuantización cambia la velocidad?",
+        "anchor": "#speed"
+      },
+      {
+        "label": "Cómo elegir un nivel",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ, MXFP4 y NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "Cuantización de la caché KV",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "Ideas erróneas comunes",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "¿Qué es la cuantización de LLM?",
+        "content": "La cuantización de un LLM guarda los pesos del modelo con menos bits por peso, lo que reduce el tamaño del archivo y la memoria necesaria a cambio de algo de precisión.",
+        "items": [
+          "**Q4_0, Q8_0:** formatos de bloque simples; el número es el ancho de bits nominal.",
+          "**Q3_K_M, Q4_K_M, Q5_K_M, Q6_K:** K-quants, esquemas de precisión mixta; S, M y L indican variantes pequeña, mediana y grande.",
+          "**IQ4_XS, IQ3_M, IQ2_S:** i-quants, formatos no lineales pensados para menos bits por peso; una matriz de importancia (imatrix) puede reducir su pérdida de precisión.",
+          "**MXFP4, NVFP4:** formatos de coma flotante de 4 bits que llama.cpp lista como tipos de archivo (MXFP4_MOE, NVFP4)."
+        ],
+        "note": "Para equipos con poca memoria, Q4_K_M es nuestro punto de partida sugerido."
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Puntos clave",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Según las cifras publicadas por llama.cpp, Q4_K_M cuesta +0.1754 de perplejidad en Llama-3-8B con 4.89 bits por peso, Q8_0 +0.0026 con 8.50 bits y Q2_K +3.5199; por eso una regla razonable es elegir el nivel más grande que quepa en tu memoria con espacio para el contexto."
+          },
+          {
+            "type": "plain-terms",
+            "text": "La cuantización reduce un modelo para que quepa en menos memoria, como comprimir una foto. Una versión de 4 bits es mucho más pequeña que el original, con un cambio de calidad pequeño medido en el modelo de prueba; con 2 bits se pierde mucha más calidad. La perplejidad mide la predicción de texto, así que prueba tu propia tarea."
+          }
+        ],
+        "items": [
+          "**Q4_K_M:** 4.89 bits por peso, 4.58 GiB para Llama 3.1 8B, +0.1754 de perplejidad (llama.cpp).",
+          "**Q5_K_M y Q6_K:** +0.0569 y +0.0217 de perplejidad con 5.70 y 6.56 bits por peso.",
+          "**Q8_0:** 8.50 bits por peso, +0.0026 de perplejidad; el archivo ocupa unas 1,7 veces lo que Q4_K_M.",
+          "**Por debajo de 4 bits:** Q3_K_M añade +0.6569 y Q2_K +3.5199 de perplejidad en el mismo modelo de prueba.",
+          "**La velocidad cambia:** en la tabla de llama.cpp, la generación de texto va de 29.17 tokens por segundo (F16) a 79.85 (Q2_K) en una configuración sin nombrar.",
+          "**Modelos de prueba distintos:** los tamaños vienen de Llama 3.1 8B y la perplejidad de Llama-3-8B; no los leas como un solo experimento.",
+          "**Nuestro cálculo:** Llama 3.1 70B en Q4_K_M ocupa 43.1 GB frente a 280.9 GB a tamaño completo, un 85 % menos."
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Datos rápidos",
+        "items": [
+          "**Q4_K_M:** 4.89 bits por peso, 4.58 GiB (Llama 3.1 8B), +0.1754 de perplejidad (Llama-3-8B).",
+          "**Q8_0:** 8.50 bits por peso, 7.95 GiB, +0.0026 de perplejidad.",
+          "**Q2_K:** 3.16 bits por peso, 2.95 GiB, +3.5199 de perplejidad.",
+          "**Ejemplo de 70B:** 43.1 GB en Q4_K_M frente a 280.9 GB originales (README de llama.cpp, Llama 3.1).",
+          "**Caché K/V:** Ollama usa f16 por defecto; q8_0 usa cerca de la mitad de memoria y q4_0 cerca de un cuarto."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "Tipos de cuantización comparados",
+        "rows": [
+          {
+            "Tipo": "Q2_K",
+            "Bits/peso": "3.16",
+            "Tamaño (GiB)": "2.95",
+            "Cambio de perplejidad": "+3.5199",
+            "Tokens/s": "79.85"
+          },
+          {
+            "Tipo": "Q3_K_M",
+            "Bits/peso": "4.00",
+            "Tamaño (GiB)": "3.74",
+            "Cambio de perplejidad": "+0.6569",
+            "Tokens/s": "71.68"
+          },
+          {
+            "Tipo": "IQ4_XS",
+            "Bits/peso": "4.46",
+            "Tamaño (GiB)": "4.17",
+            "Cambio de perplejidad": "—",
+            "Tokens/s": "77.51"
+          },
+          {
+            "Tipo": "Q4_K_M",
+            "Bits/peso": "4.89",
+            "Tamaño (GiB)": "4.58",
+            "Cambio de perplejidad": "+0.1754",
+            "Tokens/s": "71.93"
+          },
+          {
+            "Tipo": "Q5_K_M",
+            "Bits/peso": "5.70",
+            "Tamaño (GiB)": "5.33",
+            "Cambio de perplejidad": "+0.0569",
+            "Tokens/s": "67.23"
+          },
+          {
+            "Tipo": "Q6_K",
+            "Bits/peso": "6.56",
+            "Tamaño (GiB)": "6.14",
+            "Cambio de perplejidad": "+0.0217",
+            "Tokens/s": "58.67"
+          },
+          {
+            "Tipo": "Q8_0",
+            "Bits/peso": "8.50",
+            "Tamaño (GiB)": "7.95",
+            "Cambio de perplejidad": "+0.0026",
+            "Tokens/s": "50.93"
+          },
+          {
+            "Tipo": "F16",
+            "Bits/peso": "16.00",
+            "Tamaño (GiB)": "14.96",
+            "Cambio de perplejidad": "ref.",
+            "Tokens/s": "29.17"
+          }
+        ],
+        "columns": [
+          "Tipo",
+          "Bits/peso",
+          "Tamaño (GiB)",
+          "Cambio de perplejidad",
+          "Tokens/s"
+        ],
+        "note": "Bits por peso, tamaño y tokens por segundo: README de llama.cpp quantize, Llama 3.1 8B (generación de texto a 128 tokens; el README no nombra el hardware). Cambio de perplejidad: notas de quantize.cpp para Llama-3-8B; «—» = sin cifra, «ref.» = formato de referencia (F16 figura frente a Mistral-7B). Cuanto menor el cambio, más cerca del original."
+      },
+      "speed": {
+        "id": "speed",
+        "title": "¿La cuantización cambia la velocidad?",
+        "items": [
+          "**Sí, en la tabla de llama.cpp:** la generación de texto baja de 79.85 tokens por segundo (Q2_K) a 71.93 (Q4_K_M), 50.93 (Q8_0) y 29.17 (F16) en la configuración del README, que no describe.",
+          "**El procesamiento del prompt varía menos:** la misma tabla indica de 709 a 923 tokens por segundo a 512 tokens en todos los tipos.",
+          "**Nuestra lectura:** generar cada token lee los pesos de la memoria, así que los archivos pequeños tienden a generar más rápido. El orden no es estricto: Q3_K_L (69.38) es más lento que Q4_K_S (76.71), así que importa el kernel de cada tipo.",
+          "**Tu hardware será distinto.** Tómalo como una ejecución de referencia, no como una promesa."
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "Cómo elegir un nivel",
+        "items": [
+          "**Paso 1, que quepa en memoria:** el tamaño del archivo es aproximadamente parámetros por bits por peso dividido entre 8 (nuestro cálculo). Para 8B parámetros en Q4_K_M son unos 4.6 GiB (4.9 GB), cerca de los 4.58 GiB de la tabla.",
+          "**Paso 2, deja espacio para el contexto:** la caché K/V y el entorno de ejecución necesitan memoria además del archivo.",
+          "**Paso 3, toma el tipo más grande que quepa:** de Q4_K_M hacia arriba, cada paso cuesta más memoria y reduce el cambio de perplejidad (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
+          "**Paso 4, evita bajar de 4 bits salvo necesidad:** Q3_K_M y Q2_K muestran cambios mucho mayores en el modelo de prueba. Un modelo mayor con menos bits quizá aún supere a uno menor con más bits, así que prueba ambos en tu tarea.",
+          "**Paso 5, prueba tu propia tarea:** la perplejidad mide la predicción de texto, no programación, matemáticas ni uso de herramientas."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ, MXFP4 y NVFP4",
+        "items": [
+          "**Tipos IQ:** llama.cpp lista variantes de IQ1 a IQ4. En la tabla del README, IQ4_XS tiene 4.46 bits por peso y 4.17 GiB, entre Q3_K_M y Q4_K_M en tamaño; no lista cifra de perplejidad para él, así que no damos ninguna.",
+          "**MXFP4:** gpt-oss se publicó con sus pesos de mezcla de expertos en MXFP4 a 4.25 bits por parámetro, según la página de Ollama; llama.cpp lista un tipo de archivo MXFP4_MOE para esos modelos.",
+          "**NVFP4:** llama.cpp lista un tipo de archivo NVFP4 y Ollama ofrece etiquetas nvfp4 y mxfp8 para qwen3.6. No encontramos cifras publicadas de perplejidad ni velocidad para ellos, así que no damos ninguna.",
+          "**El soporte de hardware varía.** Consulta al publicador del modelo y a tu entorno antes de elegir estos formatos."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "Cuantización de la caché KV",
+        "items": [
+          "**Ajuste independiente:** la cuantización de pesos (el archivo que descargas) y la de la caché K/V (la memoria del contexto) son independientes.",
+          "**Ollama:** según las FAQ de Ollama, `OLLAMA_KV_CACHE_TYPE` acepta f16 (por defecto), q8_0 (cerca de la mitad de memoria que f16, «a very small loss in precision») y q4_0 (cerca de un cuarto, «small-medium loss», que puede notarse más con contextos grandes). Requiere Flash Attention y se aplica a todos los modelos.",
+          "**llama.cpp:** `--cache-type-k` y `--cache-type-v` aceptan f32, f16, bf16, f8_e4m3, q8_0, q4_0, q4_1, iq4_nl, q5_0 y q5_1; el valor por defecto es f16.",
+          "**Depende del modelo:** Ollama indica que el efecto depende del modelo y la tarea, y que los modelos con un recuento GQA alto (por ejemplo Qwen2) pueden verse más afectados."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "Ideas erróneas comunes",
+        "items": [
+          "«La cuantización no cambia la velocidad.» En la tabla de llama.cpp, la velocidad de generación difiere según el tipo en la misma configuración.",
+          "«4 bits siempre basta.» El cambio medido en Llama-3-8B es pequeño para Q4_K_M, pero es un modelo y una métrica; comprueba tu propia tarea.",
+          "«Hace falta Q8 por seguridad.» Q8_0 añade +0.0026 de perplejidad allí, pero necesita unas 1,7 veces la memoria de Q4_K_M.",
+          "«Un archivo cuantizado se puede restaurar.» La cuantización descarta información; reconvertir a F16 no la recupera.",
+          "«El tamaño del archivo es la memoria que necesito.» El contexto (caché K/V) y el entorno se suman."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Qué es la cuantización de LLM?",
+            "a": "La cuantización guarda los pesos de un modelo con menos bits, lo que reduce el tamaño del archivo y el uso de memoria a cambio de algo de precisión. La velocidad también puede cambiar según el tipo y el hardware."
+          },
+          {
+            "q": "¿Qué nivel de cuantización debo usar?",
+            "a": "Toma el tipo más grande que quepa en tu memoria dejando espacio para el contexto. Q4_K_M es nuestro punto de partida sugerido: llama.cpp lo lista con 4.89 bits por peso y +0.1754 de perplejidad en Llama-3-8B."
+          },
+          {
+            "q": "¿La cuantización reduce la precisión?",
+            "a": "Sí. En las notas de llama.cpp para Llama-3-8B, el cambio de perplejidad es +0.0026 para Q8_0, +0.0217 para Q6_K, +0.0569 para Q5_K_M, +0.1754 para Q4_K_M, +0.6569 para Q3_K_M y +3.5199 para Q2_K. Otros modelos y tareas pueden diferir."
+          },
+          {
+            "q": "¿Q4 o Q5: cuál es mejor?",
+            "a": "Q5_K_M tiene el menor cambio de perplejidad (+0.0569 frente a +0.1754) y un archivo mayor (5.33 frente a 4.58 GiB en Llama 3.1 8B). Si cabe con espacio para el contexto, queda más cerca del original; si no, usa Q4_K_M."
+          },
+          {
+            "q": "¿Merece la pena Q8?",
+            "a": "Q8_0 es el más cercano al original en la tabla (+0.0026) con 7.95 GiB frente a 4.58 GiB de Q4_K_M. Solo merece la pena si te sobra memoria y tu tarea muestra diferencia."
+          },
+          {
+            "q": "¿Q4 o Q8 para programar?",
+            "a": "No tenemos una medición específica de programación. Las cifras publicadas son de perplejidad, una medida de predicción de texto; ejecuta tu propia tarea de código en ambos niveles y compara."
+          },
+          {
+            "q": "¿Existe Q6 o Q7?",
+            "a": "Q6_K es un tipo estándar (6.56 bits por peso, 6.14 GiB en Llama 3.1 8B). llama.cpp no lista un tipo Q7; el siguiente escalón es Q8_0."
+          },
+          {
+            "q": "¿Qué significan IQ, MXFP4 y NVFP4?",
+            "a": "Los tipos IQ son i-quants, formatos no lineales para anchos de bits bajos. MXFP4 y NVFP4 son formatos de coma flotante de 4 bits que llama.cpp lista como tipos de archivo. No damos cifras de calidad ni velocidad porque no encontramos ninguna publicada."
+          },
+          {
+            "q": "¿La cuantización afecta a la longitud de contexto?",
+            "a": "No. La cuantización cambia los pesos, no el contexto máximo que admite un modelo. La caché K/V que guarda el contexto usa memoria adicional y puede cuantizarse por separado."
+          },
+          {
+            "q": "¿Puedo restaurar un modelo Q4 a precisión completa?",
+            "a": "No. La cuantización descarta información, así que reconvertir un archivo cuantizado a F16 no recupera los pesos originales. llama-quantize también advierte de que recuantizar tensores ya cuantizados puede reducir mucho la calidad."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- Bits por peso, tamaños, velocidades y el ejemplo de memoria de 70B (consultado el 2026-12-11).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- Lista de tipos y notas de perplejidad en Llama-3-8B (consultado el 2026-12-11).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- Tipos de archivo, incluidos MXFP4_MOE y NVFP4 (consultado el 2026-12-11).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- Última versión b13171, publicada el 2026-12-11.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Opciones de tipo de caché KV (consultado el 2026-12-11).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- Valores y notas de OLLAMA_KV_CACHE_TYPE (consultado el 2026-12-11).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- MXFP4 a 4.25 bits por parámetro (consultado el 2026-12-11).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- Etiquetas nvfp4 y mxfp8 (consultado el 2026-12-11).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, publicada el 2026-12-05."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4 vs Q5 vs Q8: ¿qué nivel de cuantización usar en 2026?",
+      "description": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ y MXFP4 comparados con los bits por peso, tamaños de archivo y cambios de perplejidad publicados por llama.cpp, más tipos de caché KV.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/es/local-llms/quantization-levels-comparison",
+      "inLanguage": "es",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: 'ما هو تكميم نماذج LLM؟',
-          content: 'يقلّل تكميم LLM حجم النموذج عبر ضغط الأوزان من 16 بت إلى تنسيقات أقل دقة مثل Q4 أو Q8.',
-          items: [
-            'Q2–Q3 ← أسرع، جودة أقل',
-            'Q4 ← أفضل توازن (موصى به)',
-            'Q5–Q6 ← جودة أعلى، RAM أكثر',
-            'Q8 ← دقة شبه كاملة، أبطأ',
-          ],
-          note: 'لمعظم المستخدمين: Q4_K_M هو أفضل قيمة افتراضية.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'يُعد تكميم Q4 النقطة المثلى للنماذج المحلية -- فهو يقلّل استخدام VRAM بنحو 87.5% مقارنة بالدقة الكاملة مع فقدان جودة بنسبة 1% تقريبًا، ويعمل بنفس سرعة أي مستوى تكميم آخر لأن الاستدلال محكوم بالذاكرة وليس بالمعالجة.' },
-            { type: 'plain-terms', text: 'التكميم (Quantization) يقلّص حجم نموذج الذكاء الاصطناعي ليناسب ذاكرة أقل، على غرار ضغط صورة. Q4 (4 بت) هو الخيار المعياري: يجعل النموذج أصغر بنحو 4 أضعاف مع فقدان جودة يكاد لا يُلاحظ. Q5 لا يستحق الاستخدام فعليًا لأن Q4 يمنحك تقريبًا نفس الجودة بحجم أصغر بكثير، ولا يهم Q8 إلا إذا كان لديك فائض من VRAM وتريد أفضل ناتج ممكن.' },
-          ],
-          items: [
-            '**Q4 (4 بت):** توفير 87.5% من VRAM، فقدان جودة ~1%. استخدمه لكل شيء.',
-            '**Q5 (5 بت):** توفير 84% من VRAM، فقدان جودة ~0.5%. غير ضروري أبدًا؛ Q4 وQ8 يحيطان بـ Q5.',
-            '**Q8 (8 بت):** توفير 50% من VRAM، فقدان جودة <0.1%. للمثاليين الذين يملكون فائضًا من VRAM.',
-            '**FP32 (32 بت):** دقة كاملة، فقدان 0%، توفير 0%. غير عملي؛ تجاهله.',
-            '**السرعة:** جميع مستويات التكميم تعمل بـ tokens/ثانية متطابقة (محدودة بالذاكرة، لا بالحوسبة).',
-            '**استخدام VRAM (نموذج Llama 70B):** FP32=280 GB، Q8=140 GB، Q5=88 GB، Q4=70 GB.',
-            '**التوصية:** استخدم Q4 لـ 7B–70B. استخدم Q8 فقط إذا كان لديك 32 GB+ من VRAM وتحتاج إلى جودة لا تشوبها شائبة.',
-            '**لا أحد يستخدم Q5 لأن Q4 + تحسين صغير = أفضل من Q5 + نفس الجهاز.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'حقائق سريعة',
-          items: [
-            '**توفير VRAM مع Q4:** 87.5% مقابل FP32 (70 GB لـ Llama 3 70B)',
-            '**فقدان جودة Q4:** <1.2% في معيار MMLU',
-            '**توفير VRAM مع Q8:** 50% مقابل FP32 (140 GB لـ Llama 3 70B)',
-            '**فرق السرعة:** 0% — جميع مستويات التكميم تعمل بـ tokens/ثانية متطابقة',
-            '**حكم Q5:** منطقة ميتة — Q4 + نموذج أكبر = نتيجة أفضل بنفس VRAM',
-          ],
-        },
-        'levels': {
-          title: 'مقارنة مستويات التكميم: من Q2 إلى Q8',
-          rows: [
-            { 'Cuantización': 'Q2', 'Uso de RAM': 'منخفض جدًا', 'Velocidad': 'سريع جدًا', 'Calidad': 'ضعيفة', 'Ideal para': 'التجارب' },
-            { 'Cuantización': 'Q3', 'Uso de RAM': 'منخفض', 'Velocidad': 'سريع', 'Calidad': 'منخفضة', 'Ideal para': 'الأجهزة الصغيرة' },
-            { 'Cuantización': 'Q4', 'Uso de RAM': 'متوسط', 'Velocidad': 'سريع', 'Calidad': 'جيدة', 'Ideal para': 'معظم المستخدمين' },
-            { 'Cuantización': 'Q5', 'Uso de RAM': 'متوسط+', 'Velocidad': 'متوسط', 'Calidad': 'جيدة جدًا', 'Ideal para': 'البرمجة' },
-            { 'Cuantización': 'Q6', 'Uso de RAM': 'مرتفع', 'Velocidad': 'أبطأ', 'Calidad': 'ممتازة', 'Ideal para': 'التركيز على الدقة' },
-            { 'Cuantización': 'Q8', 'Uso de RAM': 'مرتفع جدًا', 'Velocidad': 'بطيء', 'Calidad': 'شبه FP16', 'Ideal para': 'قياس الأداء' },
-          ],
-          columns: ['Cuantización', 'Uso de RAM', 'Velocidad', 'Calidad', 'Ideal para'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-ar.webp',
-          imageCaption: 'توفير VRAM حسب مستوى التكميم: FP32 = 280 GB، Q8 = 140 GB (توفير 50%)، Q4 = 70 GB (توفير 75%)، Q3 = 53 GB (توفير 81%). Q4 هو النقطة المثلى لمعظم المستخدمين.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: 'أفضل مستوى تكميم حسب حالة الاستخدام',
-          items: [
-            '**8 GB من RAM:** Q3 أو Q4 (نماذج صغيرة بحجم 7B فقط)',
-            '**16 GB من RAM:** Q4_K_M (موصى به لمعظم الحواسيب المحمولة)',
-            '**32 GB من RAM:** Q5 أو Q6 أو Q8 (نماذج أكبر، جودة أعلى)',
-            '**أقصى دقة:** Q8 (عندما لا تكون VRAM قيدًا)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-es.svg',
-          imageCaption: 'دليل اختيار الأجهزة: 8 GB من RAM ← Q3/Q4 (نماذج 7B)، 16 GB ← Q4_K_M (موصى به)، 32 GB+ ← Q5/Q6/Q8 (نماذج أكبر، جودة أعلى)، 64 GB+ ← Q8 أو FP32 (بحث/طبي).',
-        },
-        'vram': {
-          title: 'كيف يؤثر التكميم في VRAM والسرعة؟',
-          content: [
-            '**حساب VRAM:** حجم النموذج (GB) × عامل التكميم.',
-            'Llama 3 70B:',
-            '- FP32: 70B × 4 بايت = 280 GB (غير عملي)',
-            '- Q8: 70B × 1 بايت = 140 GB (يتطلب 140 GB من VRAM)',
-            '- Q4: 70B × 0.5 بايت = 70 GB (يتسع في RTX 4090 + بعض الحمل الزائد)',
-            '**السرعة:** جميع مستويات التكميم محدودة بالذاكرة (في انتظار DRAM)، لا بالحوسبة.',
-            'الـ tokens/ثانية متطابقة بين Q2 وFP32 على نفس الجهاز.',
-            '**عرض نطاق VRAM، لا الحوسبة، هو عنق الزجاجة.** يوفّر التكميم VRAM، لا الوقت.',
-          ],
-        },
-        'quality': {
-          title: 'فقدان الجودة حسب المستوى: نتائج معيار MMLU',
-          content: 'مُقاس على معيار MMLU (المعرفة العامة، 57 مهمة):',
-          items: [
-            'Llama 3 70B FP32 مرجعي: دقة 85.2%.',
-            'Llama 3 70B Q8: دقة 85.1% (فقدان -0.1%).',
-            'Llama 3 70B Q5: دقة 84.7% (فقدان -0.5%).',
-            'Llama 3 70B Q4: دقة 84.0% (فقدان -1.2%).',
-            'Llama 3 70B Q3: دقة 81.5% (فقدان -3.7%).',
-            'الأثر الفعلي: Q4 مقابل Q8 = 1–2 إجابة صحيحة أقل من كل 100 سؤال.',
-            'للدردشة/الكتابة: فرق غير محسوس. لمسائل STEM: Q8 أكثر أمانًا.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-ar.webp',
-          imageCaption: 'معايير فقدان الجودة: Q8 = فقدان -0.1%، Q5 = فقدان -0.5%، Q4 = فقدان -1.2%، Q3 = فقدان -3.7% في MMLU. فقدان جودة Q4 غير محسوس لمعظم المهام.',
-        },
-        'when': {
-          title: 'متى تستخدم كل مستوى؟',
-          content: [
-            '**Q4:** الافتراضي. استخدمه لجميع النماذج. أفضل توازن بين الضغط والجودة.',
-            '**Q5:** أبدًا. إنه إهدار. إذا كنت تحتاج إلى جودة Q5، استخدم Q4 مع نموذج أكبر قليلًا. إذا كان لديك VRAM لـ Q5 (88 GB)، استخدم Q4 على 70B بدلًا من ذلك.',
-            '**Q8:** فقط إذا كان لديك 32 GB+ من VRAM وكان النموذج <70B وكنت تحتاج إلى دقة مثالية (بحث، استخدام طبي).',
-            '**Q3:** ضبط الميزانية. هل فقدان جودة بنسبة 3% مقبول؟ استخدم Q3. وإلا، رقِّ بطاقة الرسوم أو استخدم نموذجًا أصغر.',
-            '**Q2:** اليأس. فقدان الجودة مرتفع جدًا لمعظم الحالات. استخدمه فقط إذا سبّب Q3 أخطاء نفاد الذاكرة.',
-          ],
-        },
-        'q4': {
-          title: 'لماذا Q4 هو معيار الصناعة؟',
-          content: [
-            '**Q4 هو الأمثل لأنه:**',
-            '1. توفير 87.5% من VRAM (أفضل نسبة).',
-            '2. فقدان جودة <1.2% (غير محسوس للمستخدمين).',
-            '3. بلا عقوبة سرعة (محدود بالذاكرة، لا بالحوسبة).',
-            '4. يتسع في الأجهزة الاستهلاكية (70B على RTX 4090 24 GB).',
-            '5. معيار الصناعة (HuggingFace وOllama يستخدمان Q4 افتراضيًا).',
-            'كل نموذج صدر بعد 2024 يتضمن متغير Q4 للاستخدام الإنتاجي.',
-            'إذا كان لنموذج FP32/Q8/Q5 فقط، فالمشروع غير جاهز للإنتاج.',
-          ],
-        },
-        'mistakes': {
-          title: 'مفاهيم خاطئة شائعة',
-          items: [
-            'يبدو Q4 وكأنه "جودة منخفضة" لأن 4 بت يبدو قليلًا. خطأ. فقدان جودة بنسبة 1% غير محسوس.',
-            'التكميم يبطّئ الاستدلال. خطأ. السرعة متطابقة (محدودة بالذاكرة، لا بالحوسبة).',
-            'ينبغي أن أستخدم Q8 للأمان. خطأ. Q4 مُجرّب وآمن وهو المعيار. Q8 إهدار.',
-            'أحتاج إلى FP32 للدقة. خطأ. غير صحيح أبدًا. Q8 يكفي حتى للبحث.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'الأسئلة الشائعة',
-          faqs: [
-            { q: 'ما هو تكميم نماذج LLM؟', a: 'يضغط التكميم النموذج عبر تقليل الدقة العددية، مما يخفض استخدام الذاكرة ويزيد السرعة.' },
-            { q: 'ما أفضل مستوى تكميم؟', a: 'Q4_K_M هو أفضل قيمة افتراضية لمعظم المستخدمين، إذ يوازن بين الأداء والجودة.' },
-            { q: 'هل يقلل التكميم الدقة؟', a: 'نعم، لكن Q4–Q5 يحتفظان بمعظم جودة النموذج مع تقليل متطلبات الذاكرة بشكل كبير.' },
-            { q: 'هل يستحق Q8 العناء؟', a: 'فقط إذا كنت تحتاج إلى أقصى دقة ولديك RAM كافية. لن يستفيد معظم المستخدمين من Q8.' },
-            { q: 'هل أستخدم Q4 أم Q8 لتوليد الكود؟', a: 'Q4. السرعة متطابقة، وفرق الجودة 1%، غير محسوس لتوليد الكود.' },
-            { q: 'هل يمكنني استخدام Q3 إذا كانت VRAM لدي قليلة؟', a: 'نعم. فقدان جودة بنسبة 3% مقبول للدردشة/الكتابة الإبداعية. غير مقبول للاستدلال/الرياضيات.' },
-            { q: 'هل يوجد Q6 أو Q7؟', a: 'Q6 مستوى GGUF قياسي. Q6_K (~6.6 بت) شبه عديم الفقدان: Q6 مقابل Q8 يكاد يكون تعادلًا في الجودة وQ6 يشغل مساحة أقل، وQ4 مقابل Q6 يميل لصالح Q6 في الجودة (Q4 يفوز في الحجم وVRAM). Q7 غير قياسي. السلّم النموذجي: Q4_K_M (أفضل توازن)، Q5_K_M، Q6_K (قريب من Q8)، Q8_0 (شبه عديم الفقدان).' },
-            { q: 'أي تكميم أسرع؟', a: 'جميعها بسرعة متطابقة (محدودة بالذاكرة). Q2 أسرع قليلًا بسبب نقل ذاكرة أقل، لكن الفرق <5%.' },
-            { q: 'هل يمكنني إلغاء تكميم Q4 إلى FP32؟', a: 'لا، تُفقد البيانات. استيفاء Q4 ← FP32 لا يستعيد الأصل. التكميم لا رجعة فيه.' },
-            { q: 'هل أُكمّم نموذجي المضبوط؟', a: 'نعم، بعد التدريب. كمّم الأوزان المدربة إلى Q4 للنشر.' },
-            { q: 'ماذا يعني GGUF Q4_K_M؟', a: 'Q4_K_M هو متغير محسّن من Q4 يستخدم K-quants (دقة مختلطة). تحفظ خوارزمية K مزيدًا من الدقة في طبقات الانتباه. Q4_K_M هو التنزيل الموصى به على HuggingFace لمعظم النماذج: فعليًا Q4 بدقة أعلى بنحو 0.3% بنفس تكلفة VRAM.' },
-            { q: 'هل يؤثر التكميم في طول السياق؟', a: 'لا. يضغط التكميم أوزان النموذج، لا نافذة السياق. نموذج Q4 له نفس أقصى طول سياق (مثلًا 128k token) لإصدار FP32 منه. ذاكرة السياق (ذاكرة KV المؤقتة) مسألة منفصلة عن التكميم.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'قراءات ذات صلة',
-          items: [
-            '[تكميم نماذج LLM موضّحًا](/ar/local-llms/llm-quantization-explained)',
-            '[كم من VRAM تحتاج؟](/ar/local-llms/how-much-vram-local-llm)',
-            '[أفضل بطاقات الرسوم الاقتصادية لنماذج LLM المحلية](/ar/local-llms/best-budget-gpus-local-llm)',
-            '[أسرع نماذج LLM المحلية للحواسيب منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs)',
-            '[دليل أجهزة نموذج LLM المحلي](/ar/local-llms/local-llm-hardware-guide) — اختيار بطاقة الرسوم ومستويات VRAM ومعايير الاستدلال على CPU',
-            '[أفضل نماذج LLM المحلية للبرمجة 2026](/ar/local-llms/best-local-llms-for-coding) — معايير نماذج محددة للبرمجة ومقارنة دعم FIM',
-          ],
-        },
-        'sources': {
-          title: 'المصادر',
-          items: [
-            '[معيار MMLU — OpenAI Evals](https://github.com/openai/evals) — قياس الدقة بين مستويات التكميم Q4/Q8/FP32 عبر 57 مهمة استدلال',
-            '[بطاقة نموذج Llama 3 — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — مواصفات الدقة الرسمية بين مستويات التكميم',
-            '[Towards Quantization-Aware Deep Neural Networks (arXiv 2024)](https://arxiv.org/abs/2401.01781) — بحث حول حدود خطأ التكميم ومنهجية K-quant',
-            'يقلّل التكميم حجم النموذج لكنه لا يلغي تباين المخرجات. ضبط المعاملات يمكن أن يعوّض فقدان الدقة: [temperature وtop-p](/ar/prompt-engineering/temperature-and-top-p-control-ai-creativity) يشرح استراتيجيات أخذ العينات.',
-          ],
-        },
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    pt: {
-      freshness_tier: 'monthly',
-      designSkin: 'hub',
-      theme: 'Models by Use Case',
-      title: 'Q4 vs Q5 vs Q8: qual nível de quantização você deve usar?',
-      seoTitle: 'Q4 vs Q5 vs Q8 2026: melhor quantização LLM para velocidade',
-      intro: '**O Q4 (4 bits) é o ponto ideal: 87% de economia de VRAM com perda de qualidade imperceptível.** O Q5 é desnecessário (só 5% mais de qualidade, mesmo custo de VRAM do Q4), e o Q8 é para perfeccionistas com VRAM de sobra. O FP32 (precisão completa) nunca é necessário para a inferência em hardware de consumo.',
-      metaDescription: 'Comparação de quantização GGUF: Q2, Q3, Q4, Q5, Q6 e Q8. Aprenda os compromissos entre precisão, latência e memória para um LLM local ideal.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-pt.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**O Q4 (4 bits) é o ponto ideal: 87% de economia de VRAM com perda de qualidade imperceptível. O Q5 é desnecessário (só 5% mais de qualidade, mesmo custo de VRAM do Q4), e o Q8 é para perfeccionistas com VRAM de sobra.**',
-      audience: 'Desenvolvedores familiarizados com Ollama ou LM Studio que otimizam fluxos de trabalho de LLM locais',
-      readTime: '8 min de leitura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Quantização',
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Q4 vs Q5 vs Q8: qual nível de quantização você deve usar?',
-        description: 'Comparação completa de quantização GGUF: Q2, Q3, Q4, Q5, Q6, Q8. Aprenda os compromissos entre precisão, latência e memória para um desempenho ideal de LLM local.',
-        datePublished: '2026-04-05',
-        dateModified: '2026-08-28',
-        url: 'https://www.promptquorum.com/pt/local-llms/quantization-levels-comparison',
-        inLanguage: 'pt-BR',
-        proficiencyLevel: 'Intermediate',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        about: [
-          { '@type': 'Thing', 'name': 'Quantização de LLM' },
-          { '@type': 'Thing', 'name': 'Otimização de VRAM' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'Formato GGUF' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es la cuantización de LLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La cuantización guarda los pesos de un modelo con menos bits, lo que reduce el tamaño del archivo y el uso de memoria a cambio de algo de precisión. La velocidad también puede cambiar según el tipo y el hardware."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué nivel de cuantización debo usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Toma el tipo más grande que quepa en tu memoria dejando espacio para el contexto. Q4_K_M es nuestro punto de partida sugerido: llama.cpp lo lista con 4.89 bits por peso y +0.1754 de perplejidad en Llama-3-8B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La cuantización reduce la precisión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. En las notas de llama.cpp para Llama-3-8B, el cambio de perplejidad es +0.0026 para Q8_0, +0.0217 para Q6_K, +0.0569 para Q5_K_M, +0.1754 para Q4_K_M, +0.6569 para Q3_K_M y +3.5199 para Q2_K. Otros modelos y tareas pueden diferir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Q4 o Q5: cuál es mejor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_M tiene el menor cambio de perplejidad (+0.0569 frente a +0.1754) y un archivo mayor (5.33 frente a 4.58 GiB en Llama 3.1 8B). Si cabe con espacio para el contexto, queda más cerca del original; si no, usa Q4_K_M."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Merece la pena Q8?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0 es el más cercano al original en la tabla (+0.0026) con 7.95 GiB frente a 4.58 GiB de Q4_K_M. Solo merece la pena si te sobra memoria y tu tarea muestra diferencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Q4 o Q8 para programar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No tenemos una medición específica de programación. Las cifras publicadas son de perplejidad, una medida de predicción de texto; ejecuta tu propia tarea de código en ambos niveles y compara."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Existe Q6 o Q7?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K es un tipo estándar (6.56 bits por peso, 6.14 GiB en Llama 3.1 8B). llama.cpp no lista un tipo Q7; el siguiente escalón es Q8_0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significan IQ, MXFP4 y NVFP4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los tipos IQ son i-quants, formatos no lineales para anchos de bits bajos. MXFP4 y NVFP4 son formatos de coma flotante de 4 bits que llama.cpp lista como tipos de archivo. No damos cifras de calidad ni velocidad porque no encontramos ninguna publicada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La cuantización afecta a la longitud de contexto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La cuantización cambia los pesos, no el contexto máximo que admite un modelo. La caché K/V que guarda el contexto usa memoria adicional y puede cuantizarse por separado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo restaurar un modelo Q4 a precisión completa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La cuantización descarta información, así que reconvertir un archivo cuantizado a F16 no recupera los pesos originales. llama-quantize también advierte de que recuantizar tensores ya cuantizados puede reducir mucho la calidad."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Tipos de cuantización de llama.cpp comparados",
+      "inLanguage": "es",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16 bits por peso, 2.95 GiB (Llama 3.1 8B), cambio de perplejidad +3.5199 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00 bits por peso, 3.74 GiB (Llama 3.1 8B), cambio de perplejidad +0.6569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46 bits por peso, 4.17 GiB (Llama 3.1 8B), cambio de perplejidad — (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89 bits por peso, 4.58 GiB (Llama 3.1 8B), cambio de perplejidad +0.1754 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70 bits por peso, 5.33 GiB (Llama 3.1 8B), cambio de perplejidad +0.0569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56 bits por peso, 6.14 GiB (Llama 3.1 8B), cambio de perplejidad +0.0217 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50 bits por peso, 7.95 GiB (Llama 3.1 8B), cambio de perplejidad +0.0026 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00 bits por peso, 14.96 GiB (Llama 3.1 8B), cambio de perplejidad ref. (Llama-3-8B)."
+        }
+      ]
+    }
+  },
+  ar: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4 مقابل Q5 مقابل Q8: أي مستوى تكميم تستخدم في 2026؟",
+    "seoTitle": "تكميم Q4 وQ5 وQ8: الحجم والجودة والسرعة (2026)",
+    "intro": "**يُعدّ Q4_K_M نقطة بداية شائعة: يذكر جدول llama.cpp نفسه له 4.89 بت لكل وزن و+0.1754 في الحيرة (perplexity) على Llama-3-8B، بينما يضيف Q8_0 قيمة +0.0026 فقط عند 8.50 بت.** تتزايد خسارة الجودة بسرعة تحت 4 بت (Q2_K: ‏+3.5199) وتختلف السرعة باختلاف النوع، لذا اختر أكبر نوع يتسع في ذاكرتك.",
+    "metaDescription": "مقارنة Q4_K_M وQ5_K_M وQ6_K وQ8_0 وIQ وMXFP4 بحسب البتات لكل وزن وأحجام الملفات وتغيّر الحيرة (perplexity) التي ينشرها llama.cpp، مع أنواع ذاكرة KV.",
+    "heroImage": "/images/quantization-levels-comparison-hero-ar.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**يُعدّ Q4_K_M نقطة بداية شائعة: يذكر جدول llama.cpp نفسه له 4.89 بت لكل وزن و+0.1754 في الحيرة (perplexity) على Llama-3-8B، بينما يضيف Q8_0 قيمة +0.0026 فقط عند 8.50 بت.** تتزايد خسارة الجودة بسرعة تحت 4 بت (Q2_K: ‏+3.5199) وتختلف السرعة باختلاف النوع، لذا اختر أكبر نوع يتسع في ذاكرتك.",
+    "readTime": "8 دقائق للقراءة",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "ما هو تكميم نماذج LLM؟",
+        "anchor": "#featured-snippet"
       },
-      gammaEmbedUrl: '/presentations/quantization-levels-comparison-static.html',
-      gammaDescription: 'A apresentação abaixo cobre: por que a quantização de LLM comprime modelos (redução de precisão de 16 bits para Q4/Q8), economia de VRAM entre os níveis Q2–Q8 (70 GB para Q4 vs 280 GB para FP32), benchmarks de perda de qualidade (Q4 preserva 99% da precisão, 1.2% de perda), e quando usar cada nível conforme o hardware (8 GB → Q3/Q4, 16 GB → Q4_K_M, 32 GB+ → Q5/Q8). Baixe o PDF como cartão de referência de níveis de quantização.',
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'pt-BR',
-        mainEntity: [
-          { '@type': 'Question', name: 'O que é a quantização de LLM?', acceptedAnswer: { '@type': 'Answer', text: 'A quantização comprime um modelo reduzindo a precisão numérica, o que reduz o uso de memória e aumenta a velocidade.' } },
-          { '@type': 'Question', name: 'Qual é o melhor nível de quantização?', acceptedAnswer: { '@type': 'Answer', text: 'O Q4_K_M é o melhor padrão para a maioria dos usuários, equilibrando desempenho e qualidade.' } },
-          { '@type': 'Question', name: 'A quantização reduz a precisão?', acceptedAnswer: { '@type': 'Answer', text: 'Sim, mas o Q4–Q5 preserva a maior parte da qualidade do modelo enquanto reduz significativamente os requisitos de memória.' } },
-          { '@type': 'Question', name: 'Vale a pena o Q8?', acceptedAnswer: { '@type': 'Answer', text: 'Só se você precisar de precisão máxima e tiver RAM suficiente. A maioria dos usuários não se beneficiará do Q8.' } },
-          { '@type': 'Question', name: 'Devo usar Q4 ou Q8 para geração de código?', acceptedAnswer: { '@type': 'Answer', text: 'Q4. A velocidade é idêntica, a diferença de qualidade é de 1%, imperceptível para a geração de código.' } },
-          { '@type': 'Question', name: 'Posso usar Q3 se eu tiver pouca VRAM?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Uma perda de qualidade de 3% é aceitável para chat/escrita criativa. Inaceitável para raciocínio/matemática.' } },
-          { '@type': 'Question', name: 'Existe Q6 ou Q7?', acceptedAnswer: { '@type': 'Answer', text: 'Não há padrão. Alguns projetos implementam níveis personalizados, mas Q4/Q5/Q8 são o padrão da indústria.' } },
-          { '@type': 'Question', name: 'Qual quantização é mais rápida?', acceptedAnswer: { '@type': 'Answer', text: 'Todas têm velocidade idêntica (limitadas por memória). O Q2 é um pouco mais rápido por causa da menor transferência de memória, mas a diferença é <5%.' } },
-          { '@type': 'Question', name: 'Posso desquantizar o Q4 de volta para FP32?', acceptedAnswer: { '@type': 'Answer', text: 'Não, os dados se perdem. A interpolação Q4 → FP32 não restaura o original. A quantização é irreversível.' } },
-          { '@type': 'Question', name: 'Devo quantizar meu modelo ajustado?', acceptedAnswer: { '@type': 'Answer', text: 'Sim, depois do treinamento. Quantize os pesos treinados para Q4 para a implantação.' } },
-          { '@type': 'Question', name: 'O que significa GGUF Q4_K_M?', acceptedAnswer: { '@type': 'Answer', text: 'O Q4_K_M é uma variante refinada do Q4 que usa K-quants (precisão mista). O algoritmo K preserva mais precisão nas camadas de atenção. O Q4_K_M é o download recomendado no HuggingFace para a maioria dos modelos: efetivamente Q4 com ~0.3% mais de precisão ao mesmo custo de VRAM.' } },
-          { '@type': 'Question', name: 'A quantização afeta o comprimento do contexto?', acceptedAnswer: { '@type': 'Answer', text: 'Não. A quantização comprime os pesos do modelo, não a janela de contexto. Um modelo Q4 tem o mesmo comprimento máximo de contexto que a sua versão FP32. A memória de contexto (cache KV) é uma preocupação separada.' } },
-        ],
+      {
+        "label": "النقاط الرئيسية",
+        "anchor": "#key-takeaways"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Níveis de quantização de LLM: comparação Q4 vs Q5 vs Q8',
-        description: 'Comparação de níveis de quantização de LLM por uso de VRAM, perda de qualidade, velocidade e casos de uso recomendados.',
-        inLanguage: 'pt-BR',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32 (precisão completa de 32 bits)', description: '280 GB de VRAM para o Llama 3 70B. Qualidade de referência. Velocidade idêntica. Nunca prático para hardware de consumo.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8 (quantização de 8 bits)', description: '140 GB de VRAM para o Llama 3 70B. -0.05% de perda de qualidade vs FP32. Velocidade idêntica. Para 32 GB+ de VRAM com tarefas críticas de precisão.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5 (quantização de 5 bits)', description: '88 GB de VRAM para o Llama 3 70B. -0.5% de perda de qualidade. Zona morta: Q4 + modelo um pouco maior dá melhores resultados com a mesma VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4 (quantização de 4 bits)', description: '70 GB de VRAM para o Llama 3 70B. -1.2% de perda de qualidade no MMLU. Padrão da indústria. Cabe na RTX 4090. Padrão recomendado para todos os casos.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3 (quantização de 3 bits)', description: '53 GB de VRAM para o Llama 3 70B. -3.7% de perda de qualidade. Use só como ajuste de orçamento de VRAM quando o Q4 provoca erros de falta de memória.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2 (quantização de 2 bits)', description: '35 GB de VRAM para o Llama 3 70B. -10% de perda de qualidade. Último recurso. A degradação de qualidade é notável na maioria das tarefas.' },
-        ],
+      {
+        "label": "حقائق سريعة",
+        "anchor": "#quick-facts"
       },
-      toc: [
-        { label: 'O que é a quantização de LLM?', anchor: '#featured-snippet' },
-        { label: 'Pontos principais', anchor: '#key-takeaways' },
-        { label: 'Níveis de quantização comparados: Q2 a Q8', anchor: '#quick-facts' },
-        { label: 'Melhor nível de quantização por caso de uso', anchor: '#best-choice' },
-        { label: 'Perguntas frequentes', anchor: '#faq' },
+      {
+        "label": "مقارنة أنواع التكميم",
+        "anchor": "#levels"
+      },
+      {
+        "label": "هل يغيّر التكميم السرعة؟",
+        "anchor": "#speed"
+      },
+      {
+        "label": "كيف تختار المستوى",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ وMXFP4 وNVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "تكميم ذاكرة KV",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "مفاهيم خاطئة شائعة",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "#faq"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "ما هو تكميم نماذج LLM؟",
+        "content": "يخزّن تكميم نموذج LLM أوزانه بعدد بتات أقل لكل وزن، فيصغر الملف وتقلّ الذاكرة المطلوبة مقابل خسارة ما في الدقة.",
+        "items": [
+          "**Q4_0 وQ8_0:** صيغ كتل بسيطة؛ الرقم هو عرض البت الاسمي.",
+          "**Q3_K_M وQ4_K_M وQ5_K_M وQ6_K:** صيغ K-quants، مخططات بدقة مختلطة؛ تشير S وM وL إلى نسخ صغيرة ومتوسطة وكبيرة.",
+          "**IQ4_XS وIQ3_M وIQ2_S:** صيغ i-quants غير خطية مصممة لعدد أقل من البتات لكل وزن؛ يمكن لمصفوفة الأهمية (imatrix) أن تقلّل خسارة دقتها.",
+          "**MXFP4 وNVFP4:** صيغ فاصلة عائمة بأربع بتات يدرجها llama.cpp أنواع ملفات (MXFP4_MOE وNVFP4)."
+        ],
+        "note": "للأجهزة محدودة الذاكرة، نقترح Q4_K_M نقطة بداية."
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "النقاط الرئيسية",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "بحسب الأرقام التي ينشرها llama.cpp، يكلّف Q4_K_M ‏+0.1754 في الحيرة على Llama-3-8B عند 4.89 بت لكل وزن، ويكلّف Q8_0 ‏+0.0026 عند 8.50 بت، ويكلّف Q2_K ‏+3.5199؛ لذلك فإن قاعدة معقولة هي اختيار أكبر مستوى يتسع في ذاكرتك مع ترك مساحة للسياق."
+          },
+          {
+            "type": "plain-terms",
+            "text": "يصغّر التكميم النموذج ليتسع في ذاكرة أقل، كما يُضغط ملف صورة. النسخة بأربع بتات أصغر كثيرًا من الأصل مع تغيّر صغير مقيس في الجودة على نموذج الاختبار؛ أما بتَين فتكلّف جودة أكبر بكثير. الحيرة مقياس لتوقع النص، لذا اختبر مهمتك أنت."
+          }
+        ],
+        "items": [
+          "**Q4_K_M:** ‏4.89 بت لكل وزن، و4.58 GiB لنموذج Llama 3.1 8B، و+0.1754 في الحيرة (llama.cpp).",
+          "**Q5_K_M وQ6_K:** ‏+0.0569 و+0.0217 في الحيرة عند 5.70 و6.56 بت لكل وزن.",
+          "**Q8_0:** ‏8.50 بت لكل وزن، و+0.0026 في الحيرة؛ حجم الملف نحو 1.7 ضعف Q4_K_M.",
+          "**تحت 4 بت:** يضيف Q3_K_M قيمة +0.6569 ويضيف Q2_K قيمة +3.5199 في الحيرة على نموذج الاختبار نفسه.",
+          "**السرعة تختلف:** في جدول llama.cpp يتراوح توليد النص من 29.17 رمزًا في الثانية (F16) إلى 79.85 (Q2_K) على إعداد لم يُذكر اسمه.",
+          "**نماذج اختبار مختلفة:** الأحجام من Llama 3.1 8B والحيرة من Llama-3-8B؛ لا تقرأهما كتجربة واحدة.",
+          "**حسابنا:** حجم Llama 3.1 70B عند Q4_K_M هو 43.1 GB مقابل 280.9 GB بالحجم الكامل، أي أصغر بنحو 85 %."
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "حقائق سريعة",
+        "items": [
+          "**Q4_K_M:** ‏4.89 بت لكل وزن، و4.58 GiB (Llama 3.1 8B)، و+0.1754 في الحيرة (Llama-3-8B).",
+          "**Q8_0:** ‏8.50 بت لكل وزن، و7.95 GiB، و+0.0026 في الحيرة.",
+          "**Q2_K:** ‏3.16 بت لكل وزن، و2.95 GiB، و+3.5199 في الحيرة.",
+          "**مثال 70B:** ‏43.1 GB عند Q4_K_M مقابل 280.9 GB للأصل (README في llama.cpp، Llama 3.1).",
+          "**ذاكرة K/V:** الافتراضي في Ollama هو f16؛ يستخدم q8_0 نحو نصف الذاكرة ويستخدم q4_0 نحو الربع."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "مقارنة أنواع التكميم",
+        "rows": [
+          {
+            "النوع": "Q2_K",
+            "بت/وزن": "3.16",
+            "الحجم (GiB)": "2.95",
+            "تغيّر الحيرة": "+3.5199",
+            "رمز/ث": "79.85"
+          },
+          {
+            "النوع": "Q3_K_M",
+            "بت/وزن": "4.00",
+            "الحجم (GiB)": "3.74",
+            "تغيّر الحيرة": "+0.6569",
+            "رمز/ث": "71.68"
+          },
+          {
+            "النوع": "IQ4_XS",
+            "بت/وزن": "4.46",
+            "الحجم (GiB)": "4.17",
+            "تغيّر الحيرة": "—",
+            "رمز/ث": "77.51"
+          },
+          {
+            "النوع": "Q4_K_M",
+            "بت/وزن": "4.89",
+            "الحجم (GiB)": "4.58",
+            "تغيّر الحيرة": "+0.1754",
+            "رمز/ث": "71.93"
+          },
+          {
+            "النوع": "Q5_K_M",
+            "بت/وزن": "5.70",
+            "الحجم (GiB)": "5.33",
+            "تغيّر الحيرة": "+0.0569",
+            "رمز/ث": "67.23"
+          },
+          {
+            "النوع": "Q6_K",
+            "بت/وزن": "6.56",
+            "الحجم (GiB)": "6.14",
+            "تغيّر الحيرة": "+0.0217",
+            "رمز/ث": "58.67"
+          },
+          {
+            "النوع": "Q8_0",
+            "بت/وزن": "8.50",
+            "الحجم (GiB)": "7.95",
+            "تغيّر الحيرة": "+0.0026",
+            "رمز/ث": "50.93"
+          },
+          {
+            "النوع": "F16",
+            "بت/وزن": "16.00",
+            "الحجم (GiB)": "14.96",
+            "تغيّر الحيرة": "ref.",
+            "رمز/ث": "29.17"
+          }
+        ],
+        "columns": [
+          "النوع",
+          "بت/وزن",
+          "الحجم (GiB)",
+          "تغيّر الحيرة",
+          "رمز/ث"
+        ],
+        "note": "البتات لكل وزن والحجم والرموز في الثانية: ملف README لأداة quantize في llama.cpp، نموذج Llama 3.1 8B (توليد النص عند 128 رمزًا؛ لا يذكر README العتاد). تغيّر الحيرة: ملاحظات quantize.cpp لنموذج Llama-3-8B؛ «—» = لا توجد قيمة مدرجة، «مرجع» = صيغة مرجعية (يُدرج F16 مقابل Mistral-7B). كلما قلّ التغيّر اقتربت الجودة من الأصل."
+      },
+      "speed": {
+        "id": "speed",
+        "title": "هل يغيّر التكميم السرعة؟",
+        "items": [
+          "**نعم، في جدول llama.cpp:** ينخفض توليد النص من 79.85 رمزًا في الثانية (Q2_K) إلى 71.93 (Q4_K_M) و50.93 (Q8_0) و29.17 (F16) على إعداد README الذي لا يصفه.",
+          "**معالجة التعليمة (prompt) أكثر ثباتًا:** يذكر الجدول نفسه من 709 إلى 923 رمزًا في الثانية عند 512 رمزًا عبر جميع الأنواع.",
+          "**قراءتنا:** يقرأ توليد كل رمز الأوزان من الذاكرة، لذا تميل الملفات الأصغر إلى التوليد أسرع. والترتيب ليس صارمًا: Q3_K_L (‏69.38) أبطأ من Q4_K_S (‏76.71)، فنواة كل نوع مهمة.",
+          "**عتادك سيختلف.** اعتبرها تشغيلًا مرجعيًّا لا وعدًا."
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "كيف تختار المستوى",
+        "items": [
+          "**الخطوة 1، أن يتسع في الذاكرة:** حجم الملف تقريبًا المعاملات × البتات لكل وزن ÷ 8 (حسابنا). لـ 8B معامل عند Q4_K_M يكون نحو 4.6 GiB (4.9 GB)، وهو قريب من 4.58 GiB في الجدول.",
+          "**الخطوة 2، اترك مساحة للسياق:** تحتاج ذاكرة K/V والبيئة التشغيلية إلى ذاكرة فوق حجم الملف.",
+          "**الخطوة 3، خذ أكبر نوع يتسع:** من Q4_K_M صعودًا، تكلّف كل خطوة ذاكرة أكثر وتقلّل تغيّر الحيرة (Q5_K_M ‏+0.0569، وQ6_K ‏+0.0217، وQ8_0 ‏+0.0026).",
+          "**الخطوة 4، تجنّب ما دون 4 بت إلا للضرورة:** يظهر Q3_K_M وQ2_K تغيّرات أكبر بكثير على نموذج الاختبار. وربما يتفوق نموذج أكبر ببتات أقل على نموذج أصغر ببتات أكثر، لذا اختبرهما على مهمتك.",
+          "**الخطوة 5، اختبر مهمتك:** تقيس الحيرة توقع النص، لا البرمجة ولا الرياضيات ولا استخدام الأدوات."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ وMXFP4 وNVFP4",
+        "items": [
+          "**أنواع IQ:** يدرج llama.cpp متغيرات من IQ1 إلى IQ4. في جدول README يبلغ IQ4_XS ‏4.46 بت لكل وزن و4.17 GiB، بين Q3_K_M وQ4_K_M في الحجم؛ ولا يدرج قيمة حيرة له، لذلك لا نذكر قيمة.",
+          "**MXFP4:** صدر gpt-oss بأوزان مزيج الخبراء بصيغة MXFP4 عند 4.25 بت لكل معامل، بحسب صفحة Ollama؛ ويدرج llama.cpp نوع الملف MXFP4_MOE لهذه النماذج.",
+          "**NVFP4:** يدرج llama.cpp نوع الملف NVFP4، وتوفر Ollama وسوم nvfp4 وmxfp8 لـ qwen3.6. لم نجد قيمًا منشورة للحيرة أو السرعة لها، لذلك لا نذكر قيمًا.",
+          "**يختلف دعم العتاد.** تحقق من ناشر النموذج ومن بيئة التشغيل قبل اختيار هذه الصيغ."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "تكميم ذاكرة KV",
+        "items": [
+          "**إعداد منفصل:** تكميم الأوزان (الملف الذي تنزّله) وتكميم ذاكرة K/V (الذاكرة المستخدمة للسياق) مستقلان.",
+          "**Ollama:** بحسب الأسئلة الشائعة في Ollama يقبل `OLLAMA_KV_CACHE_TYPE` القيم f16 (الافتراضي) وq8_0 (نحو نصف ذاكرة f16، \"a very small loss in precision\") وq4_0 (نحو الربع، \"small-medium loss\" وقد يكون أوضح مع السياقات الأكبر). ويتطلب Flash Attention ويسري على كل النماذج.",
+          "**llama.cpp:** يقبل `--cache-type-k` و`--cache-type-v` القيم f32 وf16 وbf16 وf8_e4m3 وq8_0 وq4_0 وq4_1 وiq4_nl وq5_0 وq5_1؛ والافتراضي f16.",
+          "**يعتمد على النموذج:** تشير Ollama إلى أن الأثر يعتمد على النموذج والمهمة، وأن النماذج ذات عدد GQA مرتفع (مثل Qwen2) قد تتأثر أكثر."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "مفاهيم خاطئة شائعة",
+        "items": [
+          "«التكميم لا يغيّر السرعة.» في جدول llama.cpp تختلف سرعة التوليد باختلاف النوع على الإعداد نفسه.",
+          "«4 بت مناسبة دائمًا.» التغيّر المقيس على Llama-3-8B صغير لـ Q4_K_M، لكنه نموذج واحد ومقياس واحد؛ تحقق من مهمتك.",
+          "«أحتاج Q8 للأمان.» يضيف Q8_0 هناك +0.0026 في الحيرة، لكنه يحتاج نحو 1.7 ضعف ذاكرة Q4_K_M.",
+          "«يمكن استعادة ملف مكمَّم.» يتخلص التكميم من المعلومات؛ والتحويل إلى F16 لا يستعيدها.",
+          "«حجم الملف هو الذاكرة التي أحتاجها.» يُضاف إليه السياق (ذاكرة K/V) والبيئة التشغيلية."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "ما هو تكميم نماذج LLM؟",
+            "a": "يخزّن التكميم أوزان النموذج بعدد بتات أقل، فيقلّ حجم الملف واستهلاك الذاكرة مقابل خسارة ما في الدقة. وقد تتغير السرعة أيضًا بحسب النوع والعتاد."
+          },
+          {
+            "q": "أي مستوى تكميم أستخدم؟",
+            "a": "خذ أكبر نوع يتسع في ذاكرتك مع ترك مساحة للسياق. نقترح Q4_K_M نقطة بداية: يذكر llama.cpp له 4.89 بت لكل وزن و+0.1754 في الحيرة على Llama-3-8B."
+          },
+          {
+            "q": "هل يقلّل التكميم الدقة؟",
+            "a": "نعم. في ملاحظات llama.cpp لنموذج Llama-3-8B يبلغ تغيّر الحيرة +0.0026 لـ Q8_0 و+0.0217 لـ Q6_K و+0.0569 لـ Q5_K_M و+0.1754 لـ Q4_K_M و+0.6569 لـ Q3_K_M و+3.5199 لـ Q2_K. وقد تختلف النماذج والمهام الأخرى."
+          },
+          {
+            "q": "Q4 أم Q5: أيهما أفضل؟",
+            "a": "لدى Q5_K_M تغيّر حيرة أقل (‏+0.0569 مقابل +0.1754) وملف أكبر (‏5.33 مقابل 4.58 GiB لنموذج Llama 3.1 8B). إن اتسع مع ترك مساحة للسياق فهو أقرب إلى الأصل؛ وإلا فاستخدم Q4_K_M."
+          },
+          {
+            "q": "هل يستحق Q8؟",
+            "a": "Q8_0 هو الأقرب إلى الأصل في الجدول (‏+0.0026) بحجم 7.95 GiB مقابل 4.58 GiB لـ Q4_K_M. لا يستحق إلا إذا كانت لديك ذاكرة فائضة وأظهرت مهمتك فرقًا."
+          },
+          {
+            "q": "Q4 أم Q8 للبرمجة؟",
+            "a": "ليس لدينا قياس خاص بالبرمجة. الأرقام المنشورة هي الحيرة، وهي مقياس لتوقع النص؛ شغّل مهمة البرمجة الخاصة بك عند المستويين وقارن."
+          },
+          {
+            "q": "هل يوجد Q6 أو Q7؟",
+            "a": "Q6_K نوع قياسي (‏6.56 بت لكل وزن، و6.14 GiB لنموذج Llama 3.1 8B). لا يدرج llama.cpp نوع Q7؛ والخطوة التالية هي Q8_0."
+          },
+          {
+            "q": "ماذا تعني IQ وMXFP4 وNVFP4؟",
+            "a": "أنواع IQ هي i-quants، صيغ غير خطية لعروض بتات منخفضة. أما MXFP4 وNVFP4 فصيغ فاصلة عائمة بأربع بتات يدرجها llama.cpp أنواع ملفات. لا نذكر أرقام جودة أو سرعة لها لأننا لم نجد أرقامًا منشورة."
+          },
+          {
+            "q": "هل يؤثر التكميم في طول السياق؟",
+            "a": "لا. يغيّر التكميم الأوزان لا أقصى سياق يدعمه النموذج. أما ذاكرة K/V التي تحمل السياق فتستهلك ذاكرة إضافية ويمكن تكميمها بشكل منفصل."
+          },
+          {
+            "q": "هل يمكنني إعادة نموذج Q4 إلى الدقة الكاملة؟",
+            "a": "لا. يتخلص التكميم من المعلومات، فلا يستعيد تحويل ملف مكمَّم إلى F16 الأوزان الأصلية. كما يحذّر llama-quantize من أن إعادة تكميم موترات مكمَّمة أصلًا قد تخفض الجودة كثيرًا."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- البتات لكل وزن والأحجام والسرعات ومثال ذاكرة 70B (تم الاطلاع في 2026-12-11).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- قائمة الأنواع وملاحظات الحيرة على Llama-3-8B (تم الاطلاع في 2026-12-11).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- أنواع الملفات ومنها MXFP4_MOE وNVFP4 (تم الاطلاع في 2026-12-11).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- أحدث إصدار b13171، نُشر في 2026-12-11.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- خيارات نوع ذاكرة KV (تم الاطلاع في 2026-12-11).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- قيم OLLAMA_KV_CACHE_TYPE وملاحظاته (تم الاطلاع في 2026-12-11).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- MXFP4 عند 4.25 بت لكل معامل (تم الاطلاع في 2026-12-11).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- وسوم nvfp4 وmxfp8 (تم الاطلاع في 2026-12-11).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22، صدر في 2026-12-05."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4 مقابل Q5 مقابل Q8: أي مستوى تكميم تستخدم في 2026؟",
+      "description": "مقارنة Q4_K_M وQ5_K_M وQ6_K وQ8_0 وIQ وMXFP4 بحسب البتات لكل وزن وأحجام الملفات وتغيّر الحيرة (perplexity) التي ينشرها llama.cpp، مع أنواع ذاكرة KV.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/ar/local-llms/quantization-levels-comparison",
+      "inLanguage": "ar",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: 'O que é a quantização de LLM?',
-          content: 'A quantização de LLM reduz o tamanho do modelo comprimindo os pesos de 16 bits para formatos de menor precisão como Q4 ou Q8.',
-          items: [
-            'Q2–Q3 → mais rápido, qualidade mais baixa',
-            'Q4 → melhor equilíbrio (recomendado)',
-            'Q5–Q6 → maior qualidade, mais RAM',
-            'Q8 → quase precisão completa, mais lento',
-          ],
-          note: 'Para a maioria dos usuários: o Q4_K_M é o melhor padrão.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'A quantização Q4 é o ponto ideal para LLMs locais -- ela reduz o uso de VRAM em cerca de 87,5% em relação à precisão total, com apenas cerca de 1% de perda de qualidade, e roda na mesma velocidade que qualquer outro nível de quantização, já que a inferência é limitada pela memória, não pelo processamento.' },
-            { type: 'plain-terms', text: 'A quantização reduz o tamanho de um modelo de IA para que ele caiba em menos memória, de forma parecida com comprimir uma foto. O Q4 (4 bits) é a escolha padrão: torna o modelo cerca de 4 vezes menor com uma perda de qualidade quase imperceptível. O Q5 não vale muito a pena, já que o Q4 já entrega quase toda a qualidade em um tamanho bem menor, e o Q8 só importa se você tiver VRAM sobrando e quiser a melhor saída possível.' },
-          ],
-          items: [
-            '**Q4 (4 bits):** 87.5% de economia de VRAM, ~1% de perda de qualidade. Use para tudo.',
-            '**Q5 (5 bits):** 84% de economia de VRAM, ~0.5% de perda de qualidade. Nunca necessário; Q4 + Q8 enquadram o Q5.',
-            '**Q8 (8 bits):** 50% de economia de VRAM, <0.1% de perda de qualidade. Para perfeccionistas com VRAM de sobra.',
-            '**FP32 (32 bits):** Precisão completa, 0% de perda, 0% de economia. Pouco prático; descarte.',
-            '**Velocidade:** Todas as quantizações funcionam a tokens/seg idênticos (limitadas por memória, não por processamento).',
-            '**Uso de VRAM (modelo Llama 70B):** FP32=280 GB, Q8=140 GB, Q5=88 GB, Q4=70 GB.',
-            '**Recomendação:** Use Q4 para 7B–70B. Use Q8 só se você tiver 32 GB+ de VRAM e precisar de qualidade impecável.',
-            '**Ninguém usa Q5 porque Q4 + pequena melhora = melhor que Q5 + mesmo hardware.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Dados rápidos',
-          items: [
-            '**Economia de VRAM com Q4:** 87.5% vs FP32 (70 GB para o Llama 3 70B)',
-            '**Perda de qualidade do Q4:** <1.2% no benchmark MMLU',
-            '**Economia de VRAM com Q8:** 50% vs FP32 (140 GB para o Llama 3 70B)',
-            '**Diferença de velocidade:** 0% — todas as quantizações funcionam a tokens/seg idênticos',
-            '**Veredito do Q5:** Zona morta — Q4 + modelo maior = melhor resultado com a mesma VRAM',
-          ],
-        },
-        'levels': {
-          title: 'Níveis de quantização comparados: Q2 a Q8',
-          rows: [
-            { 'Quantização': 'Q2', 'Uso de RAM': 'Muito baixo', 'Velocidade': 'Muito rápida', 'Qualidade': 'Ruim', 'Ideal para': 'Experimentos' },
-            { 'Quantização': 'Q3', 'Uso de RAM': 'Baixo', 'Velocidade': 'Rápida', 'Qualidade': 'Baixa', 'Ideal para': 'Dispositivos pequenos' },
-            { 'Quantização': 'Q4', 'Uso de RAM': 'Médio', 'Velocidade': 'Rápida', 'Qualidade': 'Boa', 'Ideal para': 'A maioria dos usuários' },
-            { 'Quantização': 'Q5', 'Uso de RAM': 'Médio+', 'Velocidade': 'Média', 'Qualidade': 'Muito boa', 'Ideal para': 'Programação' },
-            { 'Quantização': 'Q6', 'Uso de RAM': 'Alto', 'Velocidade': 'Mais lenta', 'Qualidade': 'Excelente', 'Ideal para': 'Foco em precisão' },
-            { 'Quantização': 'Q8', 'Uso de RAM': 'Muito alto', 'Velocidade': 'Lenta', 'Qualidade': 'Quase FP16', 'Ideal para': 'Benchmarking' },
-          ],
-          columns: ['Quantização', 'Uso de RAM', 'Velocidade', 'Qualidade', 'Ideal para'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-pt.webp',
-          imageCaption: 'Economia de VRAM por nível de quantização: FP32 = 280 GB, Q8 = 140 GB (50% de economia), Q4 = 70 GB (75% de economia), Q3 = 53 GB (81% de economia). O Q4 é o ponto ideal para a maioria dos usuários.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: 'Melhor nível de quantização por caso de uso',
-          items: [
-            '**8 GB de RAM:** Q3 ou Q4 (apenas modelos pequenos de 7B)',
-            '**16 GB de RAM:** Q4_K_M (recomendado para a maioria dos notebooks)',
-            '**32 GB de RAM:** Q5, Q6 ou Q8 (modelos maiores, maior qualidade)',
-            '**Precisão máxima:** Q8 (quando a VRAM não é uma restrição)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-es.svg',
-          imageCaption: 'Guia de seleção de hardware: 8 GB de RAM → Q3/Q4 (modelos 7B), 16 GB → Q4_K_M (recomendado), 32 GB+ → Q5/Q6/Q8 (modelos maiores, maior qualidade), 64 GB+ → Q8 ou FP32 (pesquisa/médico).',
-        },
-        'vram': {
-          title: 'Como a quantização afeta a VRAM e a velocidade?',
-          content: [
-            '**Cálculo de VRAM:** Tamanho do modelo (GB) × fator de quantização.',
-            'Llama 3 70B:',
-            '- FP32: 70B × 4 bytes = 280 GB (impraticável)',
-            '- Q8: 70B × 1 byte = 140 GB (exige 140 GB de VRAM)',
-            '- Q4: 70B × 0.5 bytes = 70 GB (cabe na RTX 4090 + algum overhead)',
-            '**Velocidade:** Todas as quantizações são limitadas por memória (esperando a DRAM), não por processamento.',
-            'Os tokens/seg são idênticos entre Q2 e FP32 no mesmo hardware.',
-            '**A largura de banda da VRAM, não o processamento, é o gargalo.** A quantização economiza VRAM, não tempo.',
-          ],
-        },
-        'quality': {
-          title: 'Perda de qualidade por nível: resultados do benchmark MMLU',
-          content: 'Medido no benchmark MMLU (conhecimento geral, 57 tarefas):',
-          items: [
-            'Llama 3 70B FP32 referência: 85.2% de precisão.',
-            'Llama 3 70B Q8: 85.1% de precisão (-0.1% de perda).',
-            'Llama 3 70B Q5: 84.7% de precisão (-0.5% de perda).',
-            'Llama 3 70B Q4: 84.0% de precisão (-1.2% de perda).',
-            'Llama 3 70B Q3: 81.5% de precisão (-3.7% de perda).',
-            'Impacto real: Q4 vs Q8 = 1–2% menos respostas corretas a cada 100 perguntas.',
-            'Para chat/escrita: diferença imperceptível. Para problemas STEM: o Q8 é mais seguro.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-pt.webp',
-          imageCaption: 'Benchmarks de perda de qualidade: Q8 = -0.1% de perda, Q5 = -0.5% de perda, Q4 = -1.2% de perda, Q3 = -3.7% de perda no MMLU. A perda de qualidade do Q4 é imperceptível para a maioria das tarefas.',
-        },
-        'when': {
-          title: 'Quando usar cada nível?',
-          content: [
-            '**Q4:** Padrão. Use para todos os modelos. Melhor equilíbrio entre compressão e qualidade.',
-            '**Q5:** Nunca. É desperdício. Se você precisa da qualidade do Q5, use Q4 com um modelo um pouco maior. Se você tem a VRAM do Q5 (88 GB), use Q4 no 70B no lugar.',
-            '**Q8:** Só se você tiver 32 GB+ de VRAM E o modelo for <70B E você precisar de precisão perfeita (pesquisa, uso médico).',
-            '**Q3:** Ajuste de orçamento. Uma perda de qualidade de 3% é aceitável? Use Q3. Caso contrário, faça upgrade da GPU ou use um modelo menor.',
-            '**Q2:** Desespero. A perda de qualidade é alta demais para a maioria. Use só se o Q3 causar erros de falta de memória.',
-          ],
-        },
-        'q4': {
-          title: 'Por que o Q4 é o padrão da indústria?',
-          content: [
-            '**O Q4 é ideal porque:**',
-            '1. 87.5% de economia de VRAM (melhor ratio).',
-            '2. <1.2% de perda de qualidade (imperceptível para os usuários).',
-            '3. Sem penalidade de velocidade (limitado por memória, não por processamento).',
-            '4. Cabe em hardware de consumo (70B na RTX 4090 24 GB).',
-            '5. Padrão da indústria (HuggingFace, Ollama usam Q4 por padrão).',
-            'Todo modelo lançado após 2024 inclui uma variante Q4 para uso em produção.',
-            'Se um modelo só tem FP32/Q8/Q5, o projeto não está pronto para produção.',
-          ],
-        },
-        'mistakes': {
-          title: 'Equívocos comuns',
-          items: [
-            'O Q4 parece "baixa qualidade" porque 4 bits parece pouco. Falso. Uma perda de qualidade de 1% é imperceptível.',
-            'A quantização deixa a inferência mais lenta. Falso. A velocidade é idêntica (limitada por memória, não por processamento).',
-            'Eu deveria usar Q8 para garantir. Falso. O Q4 é testado, seguro e é o padrão. O Q8 é desperdício.',
-            'Preciso de FP32 para precisão. Falso. Nunca é verdade. O Q8 é suficiente até para pesquisa.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Perguntas frequentes',
-          faqs: [
-            { q: 'O que é a quantização de LLM?', a: 'A quantização comprime um modelo reduzindo a precisão numérica, o que reduz o uso de memória e aumenta a velocidade.' },
-            { q: 'Qual é o melhor nível de quantização?', a: 'O Q4_K_M é o melhor padrão para a maioria dos usuários, equilibrando desempenho e qualidade.' },
-            { q: 'A quantização reduz a precisão?', a: 'Sim, mas o Q4–Q5 preserva a maior parte da qualidade do modelo enquanto reduz significativamente os requisitos de memória.' },
-            { q: 'Vale a pena o Q8?', a: 'Só se você precisar de precisão máxima e tiver RAM suficiente. A maioria dos usuários não se beneficiará do Q8.' },
-            { q: 'Devo usar Q4 ou Q8 para geração de código?', a: 'Q4. A velocidade é idêntica, a diferença de qualidade é de 1%, imperceptível para a geração de código.' },
-            { q: 'Posso usar Q3 se eu tiver pouca VRAM?', a: 'Sim. Uma perda de qualidade de 3% é aceitável para chat/escrita criativa. Inaceitável para raciocínio/matemática.' },
-            { q: 'Existe Q6 ou Q7?', a: 'Q6 é um nível GGUF padrão. Q6_K (~6,6 bits) é quase sem perdas: Q6 vs Q8 é quase empate em qualidade e o Q6 é menor, e Q4 vs Q6 favorece o Q6 em qualidade (Q4 vence em tamanho e VRAM). Q7 não é padrão. Escala típica: Q4_K_M (melhor equilíbrio), Q5_K_M, Q6_K (próximo do Q8), Q8_0 (quase sem perdas).' },
-            { q: 'Qual quantização é mais rápida?', a: 'Todas têm velocidade idêntica (limitadas por memória). O Q2 é um pouco mais rápido por causa da menor transferência de memória, mas a diferença é <5%.' },
-            { q: 'Posso desquantizar o Q4 de volta para FP32?', a: 'Não, os dados se perdem. A interpolação Q4 → FP32 não restaura o original. A quantização é irreversível.' },
-            { q: 'Devo quantizar meu modelo ajustado?', a: 'Sim, depois do treinamento. Quantize os pesos treinados para Q4 para a implantação.' },
-            { q: 'O que significa GGUF Q4_K_M?', a: 'O Q4_K_M é uma variante refinada do Q4 que usa K-quants (precisão mista). O algoritmo K preserva mais precisão nas camadas de atenção. O Q4_K_M é o download recomendado no HuggingFace para a maioria dos modelos: efetivamente Q4 com ~0.3% mais de precisão ao mesmo custo de VRAM.' },
-            { q: 'A quantização afeta o comprimento do contexto?', a: 'Não. A quantização comprime os pesos do modelo, não a janela de contexto. Um modelo Q4 tem o mesmo comprimento máximo de contexto (por exemplo, 128k tokens) que a sua versão FP32. A memória de contexto (cache KV) é uma preocupação separada da quantização.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Leituras relacionadas',
-          items: [
-            '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained)',
-            '[Quanta VRAM você precisa?](/pt/local-llms/how-much-vram-local-llm)',
-            '[Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm)',
-            '[LLMs locais mais rápidos para PCs de entrada](/pt/local-llms/fastest-local-llms-low-end-pcs)',
-            '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — Seleção de GPU, níveis de VRAM e benchmarks de inferência em CPU',
-            '[Melhores LLMs locais para programação 2026](/pt/local-llms/best-local-llms-for-coding) — Benchmarks de modelos específicos para programação e comparação de suporte a FIM',
-          ],
-        },
-        'sources': {
-          title: 'Fontes',
-          items: [
-            '[Benchmark MMLU — OpenAI Evals](https://github.com/openai/evals) — Medição de precisão entre os níveis de quantização Q4/Q8/FP32 em 57 tarefas de raciocínio',
-            '[Llama 3 Model Card — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — Especificações oficiais de precisão entre os níveis de quantização',
-            '[Towards Quantization-Aware Deep Neural Networks (arXiv 2024)](https://arxiv.org/abs/2401.01781) — Pesquisa sobre limites de erro de quantização e metodologia K-quant',
-            'A quantização reduz o tamanho do modelo, mas não elimina a variabilidade da saída. O ajuste de parâmetros pode compensar a perda de precisão: [temperatura e top-p](/pt/prompt-engineering/temperature-and-top-p-control-ai-creativity) explica as estratégias de amostragem.',
-          ],
-        },
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    de: {
-      designSkin: 'hub',
-      theme: 'Modelle nach Anwendungsfall',
-      title: 'Q4 vs Q5 vs Q8: Welche Quantisierungsstufe sollten Sie wählen?',
-      seoTitle: 'Quantisierungsstufen 2026: Q2 bis Q8 für lokale LLMs',
-      intro: '**Q4 (4-Bit) ist der optimale Kompromiss: 87,5 % VRAM-Ersparnis mit unmerklichem Qualitätsverlust.** Q5 ist weitgehend überflüssig (nur 5 % bessere Qualität, gleiche VRAM-Kosten wie Q4), und Q8 ist für Perfektionisten mit überschüssigem VRAM. FP32 (vollständige Genauigkeit) ist für die Inferenz auf Verbraucherhardware nie notwendig.',
-      metaDescription: 'Quantisierungsstufen im Vergleich 2026: Q2 bis Q8 für lokale LLMs. Qualität, VRAM-Bedarf und Geschwindigkeit. Welche Stufe für welche Hardware.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-de.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4 (4-Bit) ist der optimale Kompromiss: 87,5 % VRAM-Ersparnis mit unmerklichem Qualitätsverlust. Q5 ist weitgehend überflüssig (nur 5 % bessere Qualität, gleiche VRAM-Kosten wie Q4), und Q8 ist für Perfektionisten mit überschüssigem VRAM.**',
-      audience: 'Entwickler, die mit Ollama oder LM Studio lokale LLM-Workflows optimieren',
-      readTime: '8 Min. Lesezeit',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Quantisierung',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Q4 vs Q5 vs Q8: Welche Quantisierungsstufe sollten Sie wählen?',
-        description: 'Vollständiger GGUF-Quantisierungsvergleich: Q2, Q3, Q4, Q5, Q6, Q8. Lernen Sie die Kompromisse bei Genauigkeit, Latenz und Speicher für optimale lokale LLM-Leistung.',
-        datePublished: '2026-04-05',
-        dateModified: '2026-08-28',
-        url: 'https://www.promptquorum.com/de/local-llms/quantization-levels-comparison',
-        inLanguage: 'de',
-        proficiencyLevel: 'Intermediate',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        about: [
-          { '@type': 'Thing', 'name': 'LLM-Quantisierung' },
-          { '@type': 'Thing', 'name': 'VRAM-Optimierung' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'GGUF-Format' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ما هو تكميم نماذج LLM؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يخزّن التكميم أوزان النموذج بعدد بتات أقل، فيقلّ حجم الملف واستهلاك الذاكرة مقابل خسارة ما في الدقة. وقد تتغير السرعة أيضًا بحسب النوع والعتاد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "أي مستوى تكميم أستخدم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خذ أكبر نوع يتسع في ذاكرتك مع ترك مساحة للسياق. نقترح Q4_K_M نقطة بداية: يذكر llama.cpp له 4.89 بت لكل وزن و+0.1754 في الحيرة على Llama-3-8B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يقلّل التكميم الدقة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. في ملاحظات llama.cpp لنموذج Llama-3-8B يبلغ تغيّر الحيرة +0.0026 لـ Q8_0 و+0.0217 لـ Q6_K و+0.0569 لـ Q5_K_M و+0.1754 لـ Q4_K_M و+0.6569 لـ Q3_K_M و+3.5199 لـ Q2_K. وقد تختلف النماذج والمهام الأخرى."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 أم Q5: أيهما أفضل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لدى Q5_K_M تغيّر حيرة أقل (‏+0.0569 مقابل +0.1754) وملف أكبر (‏5.33 مقابل 4.58 GiB لنموذج Llama 3.1 8B). إن اتسع مع ترك مساحة للسياق فهو أقرب إلى الأصل؛ وإلا فاستخدم Q4_K_M."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يستحق Q8؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0 هو الأقرب إلى الأصل في الجدول (‏+0.0026) بحجم 7.95 GiB مقابل 4.58 GiB لـ Q4_K_M. لا يستحق إلا إذا كانت لديك ذاكرة فائضة وأظهرت مهمتك فرقًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 أم Q8 للبرمجة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ليس لدينا قياس خاص بالبرمجة. الأرقام المنشورة هي الحيرة، وهي مقياس لتوقع النص؛ شغّل مهمة البرمجة الخاصة بك عند المستويين وقارن."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يوجد Q6 أو Q7؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K نوع قياسي (‏6.56 بت لكل وزن، و6.14 GiB لنموذج Llama 3.1 8B). لا يدرج llama.cpp نوع Q7؛ والخطوة التالية هي Q8_0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا تعني IQ وMXFP4 وNVFP4؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أنواع IQ هي i-quants، صيغ غير خطية لعروض بتات منخفضة. أما MXFP4 وNVFP4 فصيغ فاصلة عائمة بأربع بتات يدرجها llama.cpp أنواع ملفات. لا نذكر أرقام جودة أو سرعة لها لأننا لم نجد أرقامًا منشورة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يؤثر التكميم في طول السياق؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. يغيّر التكميم الأوزان لا أقصى سياق يدعمه النموذج. أما ذاكرة K/V التي تحمل السياق فتستهلك ذاكرة إضافية ويمكن تكميمها بشكل منفصل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني إعادة نموذج Q4 إلى الدقة الكاملة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. يتخلص التكميم من المعلومات، فلا يستعيد تحويل ملف مكمَّم إلى F16 الأوزان الأصلية. كما يحذّر llama-quantize من أن إعادة تكميم موترات مكمَّمة أصلًا قد تخفض الجودة كثيرًا."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "مقارنة أنواع التكميم في llama.cpp",
+      "inLanguage": "ar",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16 بت لكل وزن، 2.95 GiB (Llama 3.1 8B)، تغيّر الحيرة +3.5199 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00 بت لكل وزن، 3.74 GiB (Llama 3.1 8B)، تغيّر الحيرة +0.6569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46 بت لكل وزن، 4.17 GiB (Llama 3.1 8B)، تغيّر الحيرة — (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89 بت لكل وزن، 4.58 GiB (Llama 3.1 8B)، تغيّر الحيرة +0.1754 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70 بت لكل وزن، 5.33 GiB (Llama 3.1 8B)، تغيّر الحيرة +0.0569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56 بت لكل وزن، 6.14 GiB (Llama 3.1 8B)، تغيّر الحيرة +0.0217 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50 بت لكل وزن، 7.95 GiB (Llama 3.1 8B)، تغيّر الحيرة +0.0026 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00 بت لكل وزن، 14.96 GiB (Llama 3.1 8B)، تغيّر الحيرة ref. (Llama-3-8B)."
+        }
+      ]
+    }
+  },
+  de: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4 vs. Q5 vs. Q8: Welche Quantisierungsstufe sollten Sie 2026 nutzen?",
+    "seoTitle": "Q4 vs. Q5 vs. Q8 Quantisierung: Größe, Qualität, Tempo (2026)",
+    "intro": "**Q4_K_M ist ein verbreiteter Ausgangspunkt: Die eigene Tabelle von llama.cpp nennt 4,89 Bit pro Gewicht und +0,1754 Perplexity bei Llama-3-8B, während Q8_0 bei 8,50 Bit nur +0,0026 hinzufügt.** Der Qualitätsverlust steigt unter 4 Bit schnell (Q2_K: +3,5199), und die Geschwindigkeit unterscheidet sich je nach Typ. Wählen Sie daher den größten Typ, der in Ihren Speicher passt.",
+    "metaDescription": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ und MXFP4 im Vergleich anhand der von llama.cpp veröffentlichten Bits pro Gewicht, Dateigrößen und Perplexity-Änderungen, plus KV-Cache-Typen.",
+    "heroImage": "/images/quantization-levels-comparison-hero-de.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_M ist ein verbreiteter Ausgangspunkt: Die eigene Tabelle von llama.cpp nennt 4,89 Bit pro Gewicht und +0,1754 Perplexity bei Llama-3-8B, während Q8_0 bei 8,50 Bit nur +0,0026 hinzufügt.** Der Qualitätsverlust steigt unter 4 Bit schnell (Q2_K: +3,5199), und die Geschwindigkeit unterscheidet sich je nach Typ. Wählen Sie daher den größten Typ, der in Ihren Speicher passt.",
+    "readTime": "8 Min. Lesezeit",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "Was ist LLM-Quantisierung?",
+        "anchor": "#featured-snippet"
       },
-      gammaEmbedUrl: '/presentations/quantization-levels-comparison-static.html',
-      gammaDescription: 'Das Foliendeck unten behandelt: warum LLM-Quantisierung Modelle komprimiert (Reduktion der Genauigkeit von 16-Bit auf Q4/Q8), VRAM-Einsparungen über Q2–Q8-Level (70 GB für Q4 vs. 280 GB für FP32), Qualitätsverlust-Benchmarks (Q4 behält 99 % Genauigkeit bei, 1,2 % Verlust), und wann jede Stufe je nach Hardware (8 GB → Q3/Q4, 16 GB → Q4_K_M, 32 GB+ → Q5/Q8) verwendet werden sollte. Laden Sie das PDF als Quantisierungsstufen-Referenzkarte herunter.',
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'de',
-        mainEntity: [
-          { '@type': 'Question', name: 'Was ist LLM-Quantisierung?', acceptedAnswer: { '@type': 'Answer', text: 'Quantisierung komprimiert ein Modell, indem die numerische Genauigkeit reduziert wird, was den Speicherverbrauch senkt und die Geschwindigkeit erhöht.' } },
-          { '@type': 'Question', name: 'Was ist die beste Quantisierungsstufe?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M ist die beste Standardoption für die meisten Nutzer und balanciert Leistung und Qualität.' } },
-          { '@type': 'Question', name: 'Verringert Quantisierung die Genauigkeit?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, aber Q4–Q5 behalten die meiste Modellqualität bei, während der Speicherverbrauch erheblich sinkt.' } },
-          { '@type': 'Question', name: 'Lohnt sich Q8?', acceptedAnswer: { '@type': 'Answer', text: 'Nur wenn Sie maximale Genauigkeit benötigen und genug RAM haben. Die meisten Nutzer profitieren nicht von Q8.' } },
-          { '@type': 'Question', name: 'Sollte ich Q4 oder Q8 für Code-Generierung verwenden?', acceptedAnswer: { '@type': 'Answer', text: 'Q4. Die Geschwindigkeit ist identisch, der Qualitätsunterschied beträgt 1 %, was für Code-Generierung unmerklich ist.' } },
-          { '@type': 'Question', name: 'Kann ich Q3 verwenden, wenn ich wenig VRAM habe?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Ein Qualitätsverlust von 3 % ist für Chat/kreatives Schreiben akzeptabel. Nicht akzeptabel für Denkaufgaben/Mathematik.' } },
-          { '@type': 'Question', name: 'Gibt es Q6 oder Q7?', acceptedAnswer: { '@type': 'Answer', text: 'Keinen Standard. Einige Projekte implementieren benutzerdefinierte Level, aber Q4/Q5/Q8 sind der Industriestandard.' } },
-          { '@type': 'Question', name: 'Welche Quantisierung ist am schnellsten?', acceptedAnswer: { '@type': 'Answer', text: 'Alle sind gleich schnell (speichergebunden). Q2 ist leicht schneller wegen weniger Speichertransfer, aber der Unterschied ist <5 %.' } },
-          { '@type': 'Question', name: 'Kann ich Q4 zu FP32 dequantisieren?', acceptedAnswer: { '@type': 'Answer', text: 'Nein, Daten gehen verloren. Q4 → FP32 Interpolation stellt das Original nicht wieder her. Quantisierung ist Einbahnstraße.' } },
-          { '@type': 'Question', name: 'Sollte ich mein fein abgestimmtes Modell quantisieren?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, nach dem Training. Quantisieren Sie die trainierten Gewichte zu Q4 für die Bereitstellung.' } },
-          { '@type': 'Question', name: 'Was bedeutet GGUF Q4_K_M?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M ist eine verfeinerte Q4-Variante, die K-Quants (gemischte Genauigkeit) verwendet. Der K-Algorithmus bewahrt mehr Genauigkeit bei Aufmerksamkeitsschichten. Q4_K_M ist der empfohlene HuggingFace-Download – faktisch Q4 mit etwa 0,3 % besserer Genauigkeit bei gleichen VRAM-Kosten.' } },
-          { '@type': 'Question', name: 'Beeinflusst Quantisierung die Kontextlänge?', acceptedAnswer: { '@type': 'Answer', text: 'Nein. Quantisierung komprimiert Modellgewichte, nicht das Kontextfenster. Ein Q4-Modell hat die gleiche maximale Kontextlänge wie seine FP32-Version. Der Kontextspeicher (KV-Cache) ist ein separates Anliegen.' } },
-          { '@type': 'Question', name: 'Muss ich bei der Verwendung von Quantisierung die DSGVO beachten?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Lokale Inferenz erfüllt die Anforderungen von DSGVO Artikel 28 (Datenverarbeitung vor Ort). Nutzen Sie lokale Quantisierung für DSGVO-Compliance, BSI-Grundschutz-Kataloge und Datenresidenz in der EU. Q4-Modelle laufen vollständig offline – kein Datentransfer zu Drittanbietern.' } },
-          { '@type': 'Question', name: 'Ist Quantisierung für den deutschen Mittelstand geeignet?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, besonders für den deutschen Mittelstand. Quantisierte Modelle laufen auf vorhandener Hardware (Laptops, lokalen Servern), erfüllen BSI-Grundschutz-Standards und reduzieren Lizenzkosten. KMUs profitieren vom Umstieg von Cloud-APIs zu lokal gehosteten Q4-Modellen – kosteneffizienz ohne Sicherheitskompromisse.' } },
-        ],
+      {
+        "label": "Zusammenfassung",
+        "anchor": "#key-takeaways"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LLM-Quantisierungsstufen: Q4 vs Q5 vs Q8 Vergleich',
-        description: 'Vergleich der LLM-Quantisierungsstufen nach VRAM-Verbrauch, Qualitätsverlust, Geschwindigkeit und empfohlene Anwendungsfälle.',
-        inLanguage: 'de',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32 (32-Bit volle Genauigkeit)', description: '280 GB VRAM für Llama 3 70B. Baseline-Qualität. Identische Geschwindigkeit. Nie praktisch für Verbraucherhardware.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8 (8-Bit Quantisierung)', description: '140 GB VRAM für Llama 3 70B. -0,05 % Qualitätsverlust vs. FP32. Identische Geschwindigkeit. Für 32 GB+ VRAM mit genauigkeitskritischen Aufgaben.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5 (5-Bit Quantisierung)', description: '88 GB VRAM für Llama 3 70B. -0,5 % Qualitätsverlust. Tote Zone: Q4 + etwas größeres Modell ergibt bessere Ergebnisse bei gleichem VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4 (4-Bit Quantisierung)', description: '70 GB VRAM für Llama 3 70B. -1,2 % Qualitätsverlust auf MMLU. Industriestandard. Passt auf RTX 4090. Empfohlener Standard für alle Anwendungsfälle.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3 (3-Bit Quantisierung)', description: '53 GB VRAM für Llama 3 70B. -3,7 % Qualitätsverlust. Verwenden Sie nur als VRAM-Budgetlösung, wenn Q4 zu Out-of-Memory führt.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2 (2-Bit Quantisierung)', description: '35 GB VRAM für Llama 3 70B. -10 % Qualitätsverlust. Notlösung. Qualitätsdegradation ist bei den meisten Aufgaben bemerkbar.' },
-        ],
+      {
+        "label": "Kurzfakten",
+        "anchor": "#quick-facts"
       },
-      toc: [
-        { label: 'Was ist LLM-Quantisierung?', anchor: '#featured-snippet' },
-        { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-        { label: 'Quantisierungsstufen im Vergleich: Q2 bis Q8', anchor: '#quick-facts' },
-        { label: 'Beste Quantisierungsstufe nach Anwendungsfall', anchor: '#best-choice' },
-        { label: 'FAQ', anchor: '#faq' },
+      {
+        "label": "Quantisierungstypen im Vergleich",
+        "anchor": "#levels"
+      },
+      {
+        "label": "Ändert Quantisierung die Geschwindigkeit?",
+        "anchor": "#speed"
+      },
+      {
+        "label": "So wählen Sie eine Stufe",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ, MXFP4 und NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "KV-Cache-Quantisierung",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "Häufige Irrtümer",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "Häufig gestellte Fragen",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "Was ist LLM-Quantisierung?",
+        "content": "Bei der LLM-Quantisierung werden die Gewichte eines Modells mit weniger Bit pro Gewicht gespeichert. Das verkleinert die Datei und den Speicherbedarf, kostet aber etwas Genauigkeit.",
+        "items": [
+          "**Q4_0, Q8_0:** einfache Blockformate; die Zahl ist die nominale Bitbreite.",
+          "**Q3_K_M, Q4_K_M, Q5_K_M, Q6_K:** K-Quants, Schemata mit gemischter Präzision; S, M und L stehen für kleine, mittlere und große Varianten.",
+          "**IQ4_XS, IQ3_M, IQ2_S:** i-Quants, nichtlineare Formate für weniger Bit pro Gewicht; eine Importance-Matrix (imatrix) kann ihren Genauigkeitsverlust verringern.",
+          "**MXFP4, NVFP4:** 4-Bit-Gleitkommaformate, die llama.cpp als Dateitypen führt (MXFP4_MOE, NVFP4)."
+        ],
+        "note": "Für Rechner mit knappem Speicher ist Q4_K_M unser vorgeschlagener Ausgangspunkt."
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Zusammenfassung",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Nach den von llama.cpp veröffentlichten Zahlen kostet Q4_K_M bei 4,89 Bit pro Gewicht +0,1754 Perplexity auf Llama-3-8B, Q8_0 bei 8,50 Bit +0,0026 und Q2_K +3,5199; daher ist eine sinnvolle Faustregel, die größte Stufe zu wählen, die mit Platz für den Kontext in Ihren Speicher passt."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Quantisierung verkleinert ein Modell, sodass es in weniger Speicher passt, ähnlich wie das Komprimieren eines Fotos. Eine 4-Bit-Version ist deutlich kleiner als das Original, bei einer kleinen gemessenen Qualitätsänderung am Testmodell; bei 2 Bit leidet die Qualität weit stärker. Perplexity ist ein Maß für Textvorhersage – testen Sie daher Ihre eigene Aufgabe."
+          }
+        ],
+        "items": [
+          "**Q4_K_M:** 4,89 Bit pro Gewicht, 4,58 GiB für Llama 3.1 8B, +0,1754 Perplexity (llama.cpp).",
+          "**Q5_K_M und Q6_K:** +0,0569 und +0,0217 Perplexity bei 5,70 und 6,56 Bit pro Gewicht.",
+          "**Q8_0:** 8,50 Bit pro Gewicht, +0,0026 Perplexity; die Datei ist etwa 1,7-mal so groß wie Q4_K_M.",
+          "**Unter 4 Bit:** Q3_K_M fügt +0,6569 hinzu, Q2_K +3,5199 Perplexity beim selben Testmodell.",
+          "**Tempo unterscheidet sich:** In der Tabelle von llama.cpp reicht die Textgenerierung von 29,17 Token pro Sekunde (F16) bis 79,85 (Q2_K) auf einem nicht benannten Aufbau.",
+          "**Verschiedene Testmodelle:** Größen stammen von Llama 3.1 8B, Perplexity von Llama-3-8B; lesen Sie beides nicht als ein Experiment.",
+          "**Unsere Rechnung:** Llama 3.1 70B ist bei Q4_K_M 43,1 GB groß gegenüber 280,9 GB in voller Größe, also etwa 85 % kleiner."
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Kurzfakten",
+        "items": [
+          "**Q4_K_M:** 4,89 Bit pro Gewicht, 4,58 GiB (Llama 3.1 8B), +0,1754 Perplexity (Llama-3-8B).",
+          "**Q8_0:** 8,50 Bit pro Gewicht, 7,95 GiB, +0,0026 Perplexity.",
+          "**Q2_K:** 3,16 Bit pro Gewicht, 2,95 GiB, +3,5199 Perplexity.",
+          "**70B-Beispiel:** 43,1 GB bei Q4_K_M gegenüber 280,9 GB im Original (llama.cpp-README, Llama 3.1).",
+          "**K/V-Cache:** Ollama nutzt standardmäßig f16; q8_0 braucht etwa die Hälfte des Speichers, q4_0 etwa ein Viertel."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "Quantisierungstypen im Vergleich",
+        "rows": [
+          {
+            "Typ": "Q2_K",
+            "Bit/Gewicht": "3.16",
+            "Größe (GiB)": "2.95",
+            "Perplexity-Änderung": "+3.5199",
+            "Token/s": "79.85"
+          },
+          {
+            "Typ": "Q3_K_M",
+            "Bit/Gewicht": "4.00",
+            "Größe (GiB)": "3.74",
+            "Perplexity-Änderung": "+0.6569",
+            "Token/s": "71.68"
+          },
+          {
+            "Typ": "IQ4_XS",
+            "Bit/Gewicht": "4.46",
+            "Größe (GiB)": "4.17",
+            "Perplexity-Änderung": "—",
+            "Token/s": "77.51"
+          },
+          {
+            "Typ": "Q4_K_M",
+            "Bit/Gewicht": "4.89",
+            "Größe (GiB)": "4.58",
+            "Perplexity-Änderung": "+0.1754",
+            "Token/s": "71.93"
+          },
+          {
+            "Typ": "Q5_K_M",
+            "Bit/Gewicht": "5.70",
+            "Größe (GiB)": "5.33",
+            "Perplexity-Änderung": "+0.0569",
+            "Token/s": "67.23"
+          },
+          {
+            "Typ": "Q6_K",
+            "Bit/Gewicht": "6.56",
+            "Größe (GiB)": "6.14",
+            "Perplexity-Änderung": "+0.0217",
+            "Token/s": "58.67"
+          },
+          {
+            "Typ": "Q8_0",
+            "Bit/Gewicht": "8.50",
+            "Größe (GiB)": "7.95",
+            "Perplexity-Änderung": "+0.0026",
+            "Token/s": "50.93"
+          },
+          {
+            "Typ": "F16",
+            "Bit/Gewicht": "16.00",
+            "Größe (GiB)": "14.96",
+            "Perplexity-Änderung": "ref.",
+            "Token/s": "29.17"
+          }
+        ],
+        "columns": [
+          "Typ",
+          "Bit/Gewicht",
+          "Größe (GiB)",
+          "Perplexity-Änderung",
+          "Token/s"
+        ],
+        "note": "Bit pro Gewicht, Größe und Token pro Sekunde: llama.cpp-quantize-README, Llama 3.1 8B (Textgenerierung bei 128 Token; die Hardware nennt das README nicht). Perplexity-Änderung: Hinweise in quantize.cpp für Llama-3-8B; „—“ = keine Angabe, „ref.“ = Referenzformat (F16 ist gegen Mistral-7B angegeben). Je kleiner die Änderung, desto näher am Original."
+      },
+      "speed": {
+        "id": "speed",
+        "title": "Ändert Quantisierung die Geschwindigkeit?",
+        "items": [
+          "**Ja, in der Tabelle von llama.cpp:** Die Textgenerierung sinkt von 79,85 Token pro Sekunde (Q2_K) auf 71,93 (Q4_K_M), 50,93 (Q8_0) und 29,17 (F16) im Aufbau des READMEs, den es nicht beschreibt.",
+          "**Prompt-Verarbeitung ist flacher:** Dieselbe Tabelle nennt 709 bis 923 Token pro Sekunde bei 512 Token über alle Typen.",
+          "**Unsere Deutung:** Beim Erzeugen jedes Tokens werden die Gewichte aus dem Speicher gelesen, daher erzeugen kleinere Dateien tendenziell schneller. Die Reihenfolge ist nicht strikt: Q3_K_L (69,38) ist langsamer als Q4_K_S (76,71), der Kernel je Typ spielt also eine Rolle.",
+          "**Ihre Hardware wird abweichen.** Verstehen Sie das als einen Referenzlauf, nicht als Zusage."
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "So wählen Sie eine Stufe",
+        "items": [
+          "**Schritt 1, in den Speicher passen:** Die Dateigröße beträgt grob Parameter mal Bit pro Gewicht geteilt durch 8 (unsere Rechnung). Bei 8B Parametern und Q4_K_M sind das etwa 4,6 GiB (4,9 GB), nahe an den 4,58 GiB der Tabelle.",
+          "**Schritt 2, Platz für den Kontext lassen:** K/V-Cache und Laufzeit brauchen zusätzlich Speicher.",
+          "**Schritt 3, den größten passenden Typ nehmen:** Ab Q4_K_M aufwärts kostet jede Stufe mehr Speicher und senkt die Perplexity-Änderung (Q5_K_M +0,0569, Q6_K +0,0217, Q8_0 +0,0026).",
+          "**Schritt 4, unter 4 Bit nur im Notfall:** Q3_K_M und Q2_K zeigen am Testmodell deutlich größere Änderungen. Ein größeres Modell mit weniger Bit kann ein kleineres mit mehr Bit möglicherweise dennoch übertreffen; testen Sie daher beides an Ihrer Aufgabe.",
+          "**Schritt 5, eigene Aufgabe testen:** Perplexity misst Textvorhersage, nicht Coding, Mathematik oder Werkzeugnutzung."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ, MXFP4 und NVFP4",
+        "items": [
+          "**IQ-Typen:** llama.cpp führt IQ1- bis IQ4-Varianten. In der README-Tabelle hat IQ4_XS 4,46 Bit pro Gewicht bei 4,17 GiB, größenmäßig zwischen Q3_K_M und Q4_K_M; für Perplexity nennt sie keinen Wert, daher geben wir keinen an.",
+          "**MXFP4:** gpt-oss wurde laut Ollama-Bibliotheksseite mit seinen Mixture-of-Experts-Gewichten in MXFP4 mit 4,25 Bit pro Parameter veröffentlicht; llama.cpp führt für solche Modelle den Dateityp MXFP4_MOE.",
+          "**NVFP4:** llama.cpp führt einen NVFP4-Dateityp, und Ollama bietet nvfp4- und mxfp8-Tags für qwen3.6 an. Veröffentlichte Perplexity- oder Geschwindigkeitswerte dafür haben wir nicht gefunden, daher nennen wir keine.",
+          "**Die Hardware-Unterstützung variiert.** Prüfen Sie Modellherausgeber und Laufzeit, bevor Sie diese Formate wählen."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "KV-Cache-Quantisierung",
+        "items": [
+          "**Eigene Einstellung:** Gewichtsquantisierung (die heruntergeladene Datei) und K/V-Cache-Quantisierung (Speicher für den Kontext) sind unabhängig voneinander.",
+          "**Ollama:** `OLLAMA_KV_CACHE_TYPE` akzeptiert laut Ollama-FAQ f16 (Standard), q8_0 (etwa die Hälfte des Speichers von f16, „a very small loss in precision“) und q4_0 (etwa ein Viertel, „small-medium loss“, bei größeren Kontexten eventuell stärker spürbar). Es setzt Flash Attention voraus und gilt für alle Modelle.",
+          "**llama.cpp:** `--cache-type-k` und `--cache-type-v` akzeptieren f32, f16, bf16, f8_e4m3, q8_0, q4_0, q4_1, iq4_nl, q5_0 und q5_1; Standard ist f16.",
+          "**Modellabhängig:** Laut Ollama hängt die Wirkung von Modell und Aufgabe ab; Modelle mit hoher GQA-Zahl (zum Beispiel Qwen2) können stärker betroffen sein."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "Häufige Irrtümer",
+        "items": [
+          "„Quantisierung ändert die Geschwindigkeit nicht.“ In der Tabelle von llama.cpp unterscheidet sich die Generierungsgeschwindigkeit je Typ auf demselben Aufbau.",
+          "„4 Bit ist immer in Ordnung.“ Die gemessene Änderung bei Llama-3-8B ist für Q4_K_M klein, aber es ist ein Modell und eine Kennzahl; prüfen Sie Ihre eigene Aufgabe.",
+          "„Q8 braucht man zur Sicherheit.“ Q8_0 fügt dort +0,0026 Perplexity hinzu, braucht aber etwa das 1,7-Fache des Speichers von Q4_K_M.",
+          "„Eine quantisierte Datei lässt sich wiederherstellen.“ Quantisierung verwirft Information; die Rückumwandlung in F16 stellt sie nicht wieder her.",
+          "„Die Dateigröße ist der benötigte Speicher.“ Kontext (K/V-Cache) und Laufzeit kommen hinzu."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Häufig gestellte Fragen",
+        "faqs": [
+          {
+            "q": "Was ist LLM-Quantisierung?",
+            "a": "Quantisierung speichert die Gewichte eines Modells mit weniger Bit. Das senkt Dateigröße und Speicherbedarf bei etwas Genauigkeitsverlust. Auch die Geschwindigkeit kann sich ändern, je nach Typ und Hardware."
+          },
+          {
+            "q": "Welche Quantisierungsstufe sollte ich nutzen?",
+            "a": "Nehmen Sie den größten Typ, der mit Platz für den Kontext in Ihren Speicher passt. Q4_K_M ist unser vorgeschlagener Ausgangspunkt: llama.cpp nennt 4,89 Bit pro Gewicht und +0,1754 Perplexity bei Llama-3-8B."
+          },
+          {
+            "q": "Verringert Quantisierung die Genauigkeit?",
+            "a": "Ja. In den Hinweisen von llama.cpp für Llama-3-8B beträgt die Perplexity-Änderung +0,0026 bei Q8_0, +0,0217 bei Q6_K, +0,0569 bei Q5_K_M, +0,1754 bei Q4_K_M, +0,6569 bei Q3_K_M und +3,5199 bei Q2_K. Andere Modelle und Aufgaben können abweichen."
+          },
+          {
+            "q": "Q4 oder Q5: was ist besser?",
+            "a": "Q5_K_M hat die kleinere Perplexity-Änderung (+0,0569 gegenüber +0,1754) und die größere Datei (5,33 gegenüber 4,58 GiB bei Llama 3.1 8B). Passt sie mit Platz für den Kontext, liegt sie näher am Original; sonst nehmen Sie Q4_K_M."
+          },
+          {
+            "q": "Lohnt sich Q8?",
+            "a": "Q8_0 liegt in der Tabelle am nächsten am Original (+0,0026) bei 7,95 GiB gegenüber 4,58 GiB für Q4_K_M. Es lohnt sich nur, wenn Sie Speicher übrig haben und Ihre Aufgabe einen Unterschied zeigt."
+          },
+          {
+            "q": "Q4 oder Q8 fürs Programmieren?",
+            "a": "Wir haben keine Coding-spezifische Messung. Die veröffentlichten Zahlen sind Perplexity, ein Maß für Textvorhersage; testen Sie Ihre eigene Coding-Aufgabe mit beiden Stufen und vergleichen Sie."
+          },
+          {
+            "q": "Gibt es Q6 oder Q7?",
+            "a": "Q6_K ist ein Standardtyp (6,56 Bit pro Gewicht, 6,14 GiB bei Llama 3.1 8B). Einen Q7-Typ führt llama.cpp nicht; die nächste Stufe ist Q8_0."
+          },
+          {
+            "q": "Was bedeuten IQ, MXFP4 und NVFP4?",
+            "a": "IQ-Typen sind i-Quants, nichtlineare Formate für niedrige Bitbreiten. MXFP4 und NVFP4 sind 4-Bit-Gleitkommaformate, die llama.cpp als Dateitypen führt. Qualitäts- oder Geschwindigkeitswerte nennen wir nicht, weil wir keine veröffentlichten gefunden haben."
+          },
+          {
+            "q": "Beeinflusst Quantisierung die Kontextlänge?",
+            "a": "Nein. Quantisierung ändert die Gewichte, nicht den maximalen Kontext, den ein Modell unterstützt. Der K/V-Cache, der den Kontext hält, braucht zusätzlichen Speicher und lässt sich separat quantisieren."
+          },
+          {
+            "q": "Kann ich ein Q4-Modell auf volle Präzision zurückführen?",
+            "a": "Nein. Quantisierung verwirft Information; die Rückumwandlung in F16 stellt die Originalgewichte nicht wieder her. llama-quantize warnt außerdem, dass erneutes Quantisieren bereits quantisierter Tensoren die Qualität stark senken kann."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- Bit pro Gewicht, Größen, Geschwindigkeiten und das 70B-Speicherbeispiel (abgerufen am 2026-12-11).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- Typliste und Perplexity-Hinweise zu Llama-3-8B (abgerufen am 2026-12-11).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- Dateitypen einschließlich MXFP4_MOE und NVFP4 (abgerufen am 2026-12-11).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- Neueste Version b13171, veröffentlicht am 2026-12-11.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Optionen für KV-Cache-Typen (abgerufen am 2026-12-11).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- Werte und Hinweise zu OLLAMA_KV_CACHE_TYPE (abgerufen am 2026-12-11).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- MXFP4 mit 4,25 Bit pro Parameter (abgerufen am 2026-12-11).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- Tags nvfp4 und mxfp8 (abgerufen am 2026-12-11).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, veröffentlicht am 2026-12-05."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4 vs. Q5 vs. Q8: Welche Quantisierungsstufe sollten Sie 2026 nutzen?",
+      "description": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ und MXFP4 im Vergleich anhand der von llama.cpp veröffentlichten Bits pro Gewicht, Dateigrößen und Perplexity-Änderungen, plus KV-Cache-Typen.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/de/local-llms/quantization-levels-comparison",
+      "inLanguage": "de",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: 'Was ist LLM-Quantisierung?',
-          content: 'LLM-Quantisierung reduziert die Modellgröße durch Komprimierung von Gewichten von 16-Bit auf niedrigere Präzisionsformate wie Q4 oder Q8.',
-          items: [
-            'Q2–Q3 → schnellste, niedrigste Qualität',
-            'Q4 → bestes Gleichgewicht (empfohlen)',
-            'Q5–Q6 → höhere Qualität, mehr RAM',
-            'Q8 → fast volle Präzision, am langsamsten',
-          ],
-          note: 'Für die meisten Nutzer: Q4_K_M ist die beste Standardoption.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Die Q4-Quantisierung ist der Sweet Spot für lokale LLMs -- sie senkt den VRAM-Verbrauch um etwa 87,5 % gegenüber voller Präzision bei nur rund 1 % Qualitätsverlust und läuft mit derselben Geschwindigkeit wie jede andere Quantisierungsstufe, da die Inferenz speicherlimitiert ist, nicht rechenlimitiert.' },
-            { type: 'plain-terms', text: 'Quantisierung verkleinert ein KI-Modell, damit es in weniger Speicher passt, ähnlich wie das Komprimieren eines Fotos. Q4 (4-Bit) ist die Standardwahl: Es macht das Modell etwa 4-mal kleiner bei kaum spürbarem Qualitätsverlust. Q5 lohnt sich kaum, da Q4 bereits fast die gleiche Qualität bei deutlich kleinerer Größe liefert, und Q8 ist nur relevant, wenn Sie reichlich VRAM übrig haben und die bestmögliche Ausgabe wollen.' },
-          ],
-          items: [
-            '**Q4 (4-Bit):** 87,5 % VRAM-Ersparnis, ~1 % Qualitätsverlust. Verwenden Sie dies für alles.',
-            '**Q5 (5-Bit):** 84 % VRAM-Ersparnis, ~0,5 % Qualitätsverlust. Nie notwendig; Q4 + Q8 grenzen Q5 ein.',
-            '**Q8 (8-Bit):** 50 % VRAM-Ersparnis, <0,1 % Qualitätsverlust. Für Perfektionisten mit überschüssigem VRAM.',
-            '**FP32 (32-Bit):** Volle Präzision, 0 % Verlust, 0 % Ersparnis. Unpraktisch; überspringen Sie es.',
-            '**Geschwindigkeit:** Alle Quantisierungen laufen mit identischen Token/Sekunde (speichergebunden, nicht rechengebunden).',
-            '**VRAM-Verbrauch (70B Llama-Modell):** FP32=280 GB, Q8=140 GB, Q5=88 GB, Q4=70 GB.',
-            '**Empfehlung:** Verwenden Sie Q4 für 7B–70B. Verwenden Sie Q8 nur wenn Sie 32 GB+ VRAM haben und makellose Qualität benötigen.',
-            '**Niemand verwendet Q5, weil Q4 + kleine Steigerung = besser als Q5 + gleiche Hardware.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Schnelle Fakten',
-          items: [
-            '**Q4 VRAM-Ersparnis:** 87,5 % vs. FP32 (70 GB für Llama 3 70B)',
-            '**Q4 Qualitätsverlust:** <1,2 % auf MMLU-Benchmark',
-            '**Q8 VRAM-Ersparnis:** 50 % vs. FP32 (140 GB für Llama 3 70B)',
-            '**Geschwindigkeitsunterschied:** 0 % — alle Quantisierungen laufen mit identischen Tokens/Sekunde',
-            '**Q5-Urteil:** Tote Zone — Q4 + größeres Modell = besseres Ergebnis bei gleichem VRAM',
-          ],
-        },
-        'levels': {
-          title: 'Quantisierungsstufen im Vergleich: Q2 bis Q8',
-          rows: [
-            { 'Quantisierung': 'Q2', 'RAM-Verbrauch': 'Sehr niedrig', 'Geschwindigkeit': 'Sehr schnell', 'Qualität': 'Schlecht', 'Beste für': 'Experimente' },
-            { 'Quantisierung': 'Q3', 'RAM-Verbrauch': 'Niedrig', 'Geschwindigkeit': 'Schnell', 'Qualität': 'Niedrig', 'Beste für': 'Kleine Geräte' },
-            { 'Quantisierung': 'Q4', 'RAM-Verbrauch': 'Mittel', 'Geschwindigkeit': 'Schnell', 'Qualität': 'Gut', 'Beste für': 'Die meisten Nutzer' },
-            { 'Quantisierung': 'Q5', 'RAM-Verbrauch': 'Mittel+', 'Geschwindigkeit': 'Mittel', 'Qualität': 'Sehr gut', 'Beste für': 'Code' },
-            { 'Quantisierung': 'Q6', 'RAM-Verbrauch': 'Hoch', 'Geschwindigkeit': 'Langsamer', 'Qualität': 'Ausgezeichnet', 'Beste für': 'Genauigkeit Fokus' },
-            { 'Quantisierung': 'Q8', 'RAM-Verbrauch': 'Sehr hoch', 'Geschwindigkeit': 'Langsam', 'Qualität': 'Nah an FP16', 'Beste für': 'Benchmarking' },
-          ],
-          columns: ['Quantisierung', 'RAM-Verbrauch', 'Geschwindigkeit', 'Qualität', 'Beste für'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-de.webp',
-          imageCaption: 'VRAM-Ersparnis nach Quantisierungsstufe: FP32 = 280 GB, Q8 = 140 GB (50 % Ersparnis), Q4 = 70 GB (75 % Ersparnis), Q3 = 53 GB (81 % Ersparnis). Q4 ist der optimale Kompromiss für die meisten Nutzer.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: 'Beste Quantisierungsstufe nach Anwendungsfall',
-          items: [
-            '**8 GB RAM:** Q3 oder Q4 (nur kleine 7B-Modelle)',
-            '**16 GB RAM:** Q4_K_M (empfohlen für die meisten Laptops)',
-            '**32 GB RAM:** Q5, Q6 oder Q8 (größere Modelle, höhere Qualität)',
-            '**Maximale Genauigkeit:** Q8 (wenn VRAM keine Einschränkung ist)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-de.svg',
-          imageCaption: 'Hardwareauswahl-Guide: 8 GB RAM → Q3/Q4 (7B-Modelle), 16 GB → Q4_K_M (empfohlen), 32 GB+ → Q5/Q6/Q8 (größere Modelle, höhere Qualität), 64 GB+ → Q8 oder FP32 (Forschung/Medizin).',
-        },
-        'vram': {
-          title: 'Wie beeinflusst Quantisierung VRAM und Geschwindigkeit?',
-          content: [
-            '**VRAM-Berechnung:** Modellgröße (GB) × Quantisierungsfaktor.',
-            'Llama 3 70B:',
-            '- FP32: 70B × 4 Bytes = 280 GB (unpraktisch)',
-            '- Q8: 70B × 1 Byte = 140 GB (benötigt 140 GB VRAM)',
-            '- Q4: 70B × 0,5 Bytes = 70 GB (passt auf RTX 4090 + etwas Overhead)',
-            '**Geschwindigkeit:** Alle Quantisierungen sind speichergebunden (warten auf DRAM), nicht rechengebunden.',
-            'TokensSekunde sind auf gleicher Hardware identisch über Q2-FP32 hinweg.',
-            '**VRAM-Bandbreite, nicht Berechnung, ist der Engpass.** Quantisierung spart VRAM, nicht Zeit.',
-          ],
-        },
-        'quality': {
-          title: 'Qualitätsverlust nach Stufe: MMLU-Benchmark-Ergebnisse',
-          content: 'Gemessen auf MMLU-Benchmark (allgemeine Kenntnisse, 57 Aufgaben):',
-          items: [
-            'Llama 3 70B FP32 Baseline: 85,2 % Genauigkeit.',
-            'Llama 3 70B Q8: 85,1 % Genauigkeit (-0,1 % Verlust).',
-            'Llama 3 70B Q5: 84,7 % Genauigkeit (-0,5 % Verlust).',
-            'Llama 3 70B Q4: 84,0 % Genauigkeit (-1,2 % Verlust).',
-            'Llama 3 70B Q3: 81,5 % Genauigkeit (-3,7 % Verlust).',
-            'Auswirkung in der Praxis: Q4 vs. Q8 = 1–2 % weniger korrekte Antworten pro 100 Fragen.',
-            'Für Chat/Schreiben: unmerklicher Unterschied. Für MINT-Probleme: Q8 ist sicherer.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-de.webp',
-          imageCaption: 'Qualitätsverlust-Benchmarks: Q8 = -0,1 % Verlust, Q5 = -0,5 % Verlust, Q4 = -1,2 % Verlust, Q3 = -3,7 % Verlust auf MMLU. Q4 Qualitätsverlust ist für die meisten Aufgaben unmerklich.',
-        },
-        'when': {
-          title: 'Wann sollte jede Stufe verwendet werden?',
-          content: [
-            '**Q4:** Standard. Verwenden Sie für alle Modelle. Optimaler Kompromiss zwischen Komprimierung und Qualität.',
-            '**Q5:** Nie. Verschwendung. Wenn Sie Q5-Qualität benötigen, verwenden Sie Q4 mit etwas größerem Modell. Wenn Sie Q5s VRAM (88 GB) haben, verwenden Sie Q4 auf 70B stattdessen.',
-            '**Q8:** Nur wenn Sie 32 GB+ VRAM UND ein Modell <70B haben UND perfekte Genauigkeit benötigen (Forschung, Medizin).',
-            '**Q3:** Budgetlösung. 3 % Qualitätsverlust akzeptabel? Verwenden Sie Q3. Andernfalls GPU upgraden oder kleineres Modell verwenden.',
-            '**Q2:** Notlösung. Qualitätsverlust zu hoch für die meisten. Verwenden Sie nur wenn Q3 zu Out-of-Memory führt.',
-          ],
-        },
-        'q4': {
-          title: 'Warum ist Q4 der Industriestandard?',
-          content: [
-            '**Q4 ist optimal, weil:**',
-            '1. 87,5 % VRAM-Ersparnis (bestes Verhältnis).',
-            '2. <1,2 % Qualitätsverlust (unmerklich für Nutzer).',
-            '3. Keine Geschwindigkeit-Strafe (speichergebunden, nicht rechengebunden).',
-            '4. Passt auf Verbraucherhardware (70B auf RTX 4090 24GB).',
-            '5. Industriestandard (HuggingFace, Ollama Standard auf Q4).',
-            'Jedes nach 2024 veröffentlichte Modell enthält eine Q4-Variante für Produktion.',
-            'Wenn ein Modell nur FP32/Q8/Q5 hat, ist das Projekt nicht produktionsreif.',
-          ],
-        },
-        'mistakes': {
-          title: 'Häufige Missverständnisse',
-          items: [
-            'Q4 klingt nach "niedriger Qualität", weil 4-Bit klein wirkt. Falsch. 1 % Qualitätsverlust ist unmerklich.',
-            'Quantisierung macht Inferenz langsamer. Falsch. Geschwindigkeit ist identisch (speichergebunden, nicht rechengebunden).',
-            'Ich sollte Q8 verwenden um sicher zu sein. Falsch. Q4 ist bewährt, sicher und Standard. Q8 ist verschwenderisch.',
-            'Ich benötige FP32 für Genauigkeit. Falsch. Nie wahr. Q8 reicht selbst für Forschung.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen',
-          faqs: [
-            { q: 'Was ist LLM-Quantisierung?', a: 'Quantisierung komprimiert ein Modell durch Reduktion der numerischen Genauigkeit, reduziert Speicherverbrauch und erhöht Geschwindigkeit.' },
-            { q: 'Was ist die beste Quantisierungsstufe?', a: 'Q4_K_M ist die beste Standardoption für die meisten Nutzer und balanciert Leistung und Qualität.' },
-            { q: 'Verringert Quantisierung die Genauigkeit?', a: 'Ja, aber Q4–Q5 behalten die meiste Modellqualität, während der Speicherverbrauch erheblich sinkt.' },
-            { q: 'Lohnt sich Q8?', a: 'Nur wenn Sie maximale Genauigkeit benötigen und genug RAM haben. Die meisten Nutzer profitieren nicht von Q8.' },
-            { q: 'Sollte ich Q4 oder Q8 für Code-Generierung verwenden?', a: 'Q4. Die Geschwindigkeit ist identisch, der Qualitätsunterschied beträgt 1 %, was für Code-Generierung unmerklich ist.' },
-            { q: 'Kann ich Q3 verwenden, wenn ich wenig VRAM habe?', a: 'Ja. Ein Qualitätsverlust von 3 % ist für Chat/kreatives Schreiben akzeptabel. Nicht akzeptabel für Denkaufgaben/Mathematik.' },
-            { q: 'Gibt es Q6 oder Q7?', a: 'Q6 ist ein Standard-GGUF-Level. Q6_K (~6,6 Bit) ist nahezu verlustfrei: Q6 vs Q8 ist bei der Qualität fast gleichauf, während Q6 kleiner ist, und Q4 vs Q6 spricht bei der Qualität für Q6 (Q4 gewinnt bei Größe und VRAM). Q7 ist kein Standard. Typische Abstufung: Q4_K_M (beste Balance), Q5_K_M, Q6_K (nahe Q8), Q8_0 (nahezu verlustfrei).' },
-            { q: 'Welche Quantisierung ist am schnellsten?', a: 'Alle sind gleich schnell (speichergebunden). Q2 ist leicht schneller wegen weniger Speichertransfer, aber der Unterschied ist <5 %.' },
-            { q: 'Kann ich Q4 zu FP32 dequantisieren?', a: 'Nein, Daten gehen verloren. Q4 → FP32 Interpolation stellt das Original nicht wieder her. Quantisierung ist Einbahnstraße.' },
-            { q: 'Sollte ich mein fein abgestimmtes Modell quantisieren?', a: 'Ja, nach dem Training. Quantisieren Sie die trainierten Gewichte zu Q4 für die Bereitstellung.' },
-            { q: 'Was bedeutet GGUF Q4_K_M?', a: 'Q4_K_M ist eine verfeinerte Q4-Variante, die K-Quants (gemischte Genauigkeit) verwendet. Der K-Algorithmus bewahrt mehr Genauigkeit bei Aufmerksamkeitsschichten. Q4_K_M ist der empfohlene HuggingFace-Download – faktisch Q4 mit etwa 0,3 % besserer Genauigkeit bei gleichen VRAM-Kosten.' },
-            { q: 'Beeinflusst Quantisierung die Kontextlänge?', a: 'Nein. Quantisierung komprimiert Modellgewichte, nicht das Kontextfenster. Ein Q4-Modell hat die gleiche maximale Kontextlänge wie seine FP32-Version. Der Kontextspeicher (KV-Cache) ist ein separates Anliegen.' },
-            { q: 'Muss ich bei der Verwendung von Quantisierung die DSGVO beachten?', a: 'Ja. Lokale Inferenz erfüllt die Anforderungen von DSGVO Artikel 28 (Datenverarbeitung vor Ort). Nutzen Sie lokale Quantisierung für DSGVO-Compliance, BSI-Grundschutz-Kataloge und Datenresidenz in der EU. Q4-Modelle laufen vollständig offline – kein Datentransfer zu Drittanbietern.' },
-            { q: 'Ist Quantisierung für den deutschen Mittelstand geeignet?', a: 'Ja, besonders für den deutschen Mittelstand. Quantisierte Modelle laufen auf vorhandener Hardware (Laptops, lokalen Servern), erfüllen BSI-Grundschutz-Standards und reduzieren Lizenzkosten. KMUs profitieren vom Umstieg von Cloud-APIs zu lokal gehosteten Q4-Modellen – kosteneffizienz ohne Sicherheitskompromisse.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Weiterführende Lektüre',
-          items: [
-            '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained)',
-            '[Wie viel VRAM benötigen Sie?](/de/local-llms/how-much-vram-local-llm)',
-            '[Beste Budget-GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm)',
-            '[Schnellste lokale LLMs für Low-End-PCs](/de/local-llms/fastest-local-llms-low-end-pcs)',
-            '[Lokaler LLM-Hardware-Guide](/de/local-llms/local-llm-hardware-guide) — GPU-Auswahl, VRAM-Stufen und CPU-Inferenz-Benchmarks',
-            '[Beste lokale LLMs für Code 2026](/de/local-llms/best-local-llms-for-coding) — Code-spezifische Modell-Benchmarks und FIM-Support-Vergleich',
-          ],
-        },
-        'sources': {
-          title: 'Quellen',
-          items: [
-            '[MMLU-Benchmark — OpenAI Evals](https://github.com/openai/evals) — Messung der Genauigkeit über Q4/Q8/FP32-Quantisierungsstufen auf 57 Denkaufgaben',
-            '[Llama 3 Model Card — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — Offizielle Genauigkeitsspezifikationen über Quantisierungsstufen',
-            '[Towards Quantization-Aware Deep Neural Networks (arXiv 2024)](https://arxiv.org/abs/2401.01781) — Forschung zu Quantisierungsfehlerschranken und K-Quant-Methodologie',
-          ],
-        },
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    fr: {
-      freshness_tier: 'monthly',
-      designSkin: 'hub',
-      theme: 'Modèles par cas d\'utilisation',
-      title: 'Q4 vs Q5 vs Q8 : Quel niveau de quantification utiliser ?',
-      seoTitle: 'Q4 vs Q5 vs Q8 : Meilleure quantification LLM pour vitesse, RAM et qualité (2026)',
-      intro: '**Q4 (4-bit) est le meilleur compromis : économies de 87 % de VRAM avec perte de qualité imperceptible.** Q5 est largement inutile (seulement 5 % de meilleure qualité, même coût VRAM que Q4), et Q8 convient aux perfectionnistes disposant de VRAM excédentaire. FP32 (précision complète) n\'est jamais nécessaire pour l\'inférence sur matériel grand public.',
-      metaDescription: 'Comparaison complète de la quantification GGUF : Q2, Q3, Q4, Q5, Q6, Q8. Maîtrisez les compromis entre précision, latence et mémoire pour une performance LLM local optimale.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-fr.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4 (4-bit) est le meilleur compromis : économies de 87 % de VRAM avec perte de qualité imperceptible. Q5 est largement inutile (seulement 5 % de meilleure qualité, même coût VRAM que Q4), et Q8 convient aux perfectionnistes disposant de VRAM excédentaire.**',
-      audience: 'Développeurs utilisant Ollama ou LM Studio pour optimiser les workflows LLM locaux',
-      readTime: '8 min de lecture',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Quantification',
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Q4 vs Q5 vs Q8 : Quel niveau de quantification utiliser ?',
-        description: 'Comparaison complète de la quantification GGUF : Q2, Q3, Q4, Q5, Q6, Q8. Maîtrisez les compromis entre précision, latence et mémoire pour une performance LLM local optimale.',
-        datePublished: '2026-04-05',
-        dateModified: '2026-08-28',
-        url: 'https://www.promptquorum.com/fr/local-llms/quantization-levels-comparison',
-        inLanguage: 'fr',
-        proficiencyLevel: 'Intermediate',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        about: [
-          { '@type': 'Thing', 'name': 'Quantification LLM' },
-          { '@type': 'Thing', 'name': 'Optimisation VRAM' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'Format GGUF' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist LLM-Quantisierung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quantisierung speichert die Gewichte eines Modells mit weniger Bit. Das senkt Dateigröße und Speicherbedarf bei etwas Genauigkeitsverlust. Auch die Geschwindigkeit kann sich ändern, je nach Typ und Hardware."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Quantisierungsstufe sollte ich nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nehmen Sie den größten Typ, der mit Platz für den Kontext in Ihren Speicher passt. Q4_K_M ist unser vorgeschlagener Ausgangspunkt: llama.cpp nennt 4,89 Bit pro Gewicht und +0,1754 Perplexity bei Llama-3-8B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verringert Quantisierung die Genauigkeit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. In den Hinweisen von llama.cpp für Llama-3-8B beträgt die Perplexity-Änderung +0,0026 bei Q8_0, +0,0217 bei Q6_K, +0,0569 bei Q5_K_M, +0,1754 bei Q4_K_M, +0,6569 bei Q3_K_M und +3,5199 bei Q2_K. Andere Modelle und Aufgaben können abweichen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 oder Q5: was ist besser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_M hat die kleinere Perplexity-Änderung (+0,0569 gegenüber +0,1754) und die größere Datei (5,33 gegenüber 4,58 GiB bei Llama 3.1 8B). Passt sie mit Platz für den Kontext, liegt sie näher am Original; sonst nehmen Sie Q4_K_M."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Lohnt sich Q8?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0 liegt in der Tabelle am nächsten am Original (+0,0026) bei 7,95 GiB gegenüber 4,58 GiB für Q4_K_M. Es lohnt sich nur, wenn Sie Speicher übrig haben und Ihre Aufgabe einen Unterschied zeigt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 oder Q8 fürs Programmieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wir haben keine Coding-spezifische Messung. Die veröffentlichten Zahlen sind Perplexity, ein Maß für Textvorhersage; testen Sie Ihre eigene Coding-Aufgabe mit beiden Stufen und vergleichen Sie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es Q6 oder Q7?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K ist ein Standardtyp (6,56 Bit pro Gewicht, 6,14 GiB bei Llama 3.1 8B). Einen Q7-Typ führt llama.cpp nicht; die nächste Stufe ist Q8_0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeuten IQ, MXFP4 und NVFP4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IQ-Typen sind i-Quants, nichtlineare Formate für niedrige Bitbreiten. MXFP4 und NVFP4 sind 4-Bit-Gleitkommaformate, die llama.cpp als Dateitypen führt. Qualitäts- oder Geschwindigkeitswerte nennen wir nicht, weil wir keine veröffentlichten gefunden haben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Beeinflusst Quantisierung die Kontextlänge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Quantisierung ändert die Gewichte, nicht den maximalen Kontext, den ein Modell unterstützt. Der K/V-Cache, der den Kontext hält, braucht zusätzlichen Speicher und lässt sich separat quantisieren."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich ein Q4-Modell auf volle Präzision zurückführen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Quantisierung verwirft Information; die Rückumwandlung in F16 stellt die Originalgewichte nicht wieder her. llama-quantize warnt außerdem, dass erneutes Quantisieren bereits quantisierter Tensoren die Qualität stark senken kann."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Quantisierungstypen von llama.cpp im Vergleich",
+      "inLanguage": "de",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16 Bit pro Gewicht, 2.95 GiB (Llama 3.1 8B), Perplexity-Änderung +3.5199 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00 Bit pro Gewicht, 3.74 GiB (Llama 3.1 8B), Perplexity-Änderung +0.6569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46 Bit pro Gewicht, 4.17 GiB (Llama 3.1 8B), Perplexity-Änderung — (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89 Bit pro Gewicht, 4.58 GiB (Llama 3.1 8B), Perplexity-Änderung +0.1754 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70 Bit pro Gewicht, 5.33 GiB (Llama 3.1 8B), Perplexity-Änderung +0.0569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56 Bit pro Gewicht, 6.14 GiB (Llama 3.1 8B), Perplexity-Änderung +0.0217 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50 Bit pro Gewicht, 7.95 GiB (Llama 3.1 8B), Perplexity-Änderung +0.0026 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00 Bit pro Gewicht, 14.96 GiB (Llama 3.1 8B), Perplexity-Änderung ref. (Llama-3-8B)."
+        }
+      ]
+    }
+  },
+  fr: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4, Q5 ou Q8 : quel niveau de quantification choisir en 2026 ?",
+    "seoTitle": "Quantification Q4, Q5, Q8 : taille, qualité, vitesse (2026)",
+    "intro": "**Q4_K_M est un point de départ courant : le tableau de llama.cpp le donne à 4.89 bits par poids et +0.1754 de perplexité sur Llama-3-8B, tandis que Q8_0 n’ajoute que +0.0026 à 8.50 bits.** La perte de qualité augmente vite sous 4 bits (Q2_K : +3.5199) et la vitesse varie selon le type ; choisissez donc le plus grand type qui tient dans votre mémoire.",
+    "metaDescription": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ et MXFP4 comparés d’après les bits par poids, tailles de fichier et variations de perplexité publiés par llama.cpp, plus les types de cache KV.",
+    "heroImage": "/images/quantization-levels-comparison-hero-fr.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_M est un point de départ courant : le tableau de llama.cpp le donne à 4.89 bits par poids et +0.1754 de perplexité sur Llama-3-8B, tandis que Q8_0 n’ajoute que +0.0026 à 8.50 bits.** La perte de qualité augmente vite sous 4 bits (Q2_K : +3.5199) et la vitesse varie selon le type ; choisissez donc le plus grand type qui tient dans votre mémoire.",
+    "readTime": "8 min de lecture",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "Qu’est-ce que la quantification d’un LLM ?",
+        "anchor": "#featured-snippet"
       },
-      gammaEmbedUrl: '/presentations/quantization-levels-comparison-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre : pourquoi la quantification LLM compresse les modèles (réduction de la précision de 16-bit à Q4/Q8), économies VRAM entre niveaux Q2–Q8 (70 Go pour Q4 vs 280 Go pour FP32), benchmarks de perte de qualité (Q4 conserve 99 % de précision, perte de 1.2 %), et quand utiliser chaque niveau selon le matériel (8 Go → Q3/Q4, 16 Go → Q4_K_M, 32 Go+ → Q5/Q8). Téléchargez le PDF comme carte de référence des niveaux de quantification.',
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'fr',
-        mainEntity: [
-          { '@type': 'Question', name: 'Qu\'est-ce que la quantification LLM ?', acceptedAnswer: { '@type': 'Answer', text: 'La quantification compresse un modèle en réduisant la précision numérique, réduisant l\'utilisation mémoire et augmentant la vitesse.' } },
-          { '@type': 'Question', name: 'Quel est le meilleur niveau de quantification ?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M est le meilleur défaut pour la plupart des utilisateurs, équilibrant performance et qualité.' } },
-          { '@type': 'Question', name: 'La quantification réduit-elle la précision ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui, mais Q4–Q5 conservent la plupart de la qualité du modèle tout en réduisant considérablement les besoins en mémoire.' } },
-          { '@type': 'Question', name: 'Q8 en vaut-il la peine ?', acceptedAnswer: { '@type': 'Answer', text: 'Seulement si vous avez besoin de précision maximale et de RAM suffisante. La plupart des utilisateurs n\'en bénéficieront pas.' } },
-          { '@type': 'Question', name: 'Dois-je utiliser Q4 ou Q8 pour la génération de code ?', acceptedAnswer: { '@type': 'Answer', text: 'Q4. La vitesse est identique, la différence de qualité est de 1 %, imperceptible pour la génération de code.' } },
-          { '@type': 'Question', name: 'Puis-je utiliser Q3 si je manque de VRAM ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Une perte de qualité de 3 % est acceptable pour chat/écriture créative. Inacceptable pour raisonnement/mathématiques.' } },
-          { '@type': 'Question', name: 'Y a-t-il Q6 ou Q7 ?', acceptedAnswer: { '@type': 'Answer', text: 'Pas de standard. Certains projets implémentent des niveaux personnalisés, mais Q4/Q5/Q8 sont le standard industriel.' } },
-          { '@type': 'Question', name: 'Quelle quantification est la plus rapide ?', acceptedAnswer: { '@type': 'Answer', text: 'Toutes vitesses identiques (limité par mémoire). Q2 est légèrement plus rapide du fait de moins de transfert mémoire, mais < 5 %.' } },
-          { '@type': 'Question', name: 'Puis-je dédéquantifier Q4 en FP32 ?', acceptedAnswer: { '@type': 'Answer', text: 'Non, données perdues. L\'interpolation Q4 → FP32 ne restaure pas l\'original. La quantification est irréversible.' } },
-          { '@type': 'Question', name: 'Dois-je quantifier mon modèle affiné ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui, après entraînement. Quantifiez les poids entraînés en Q4 pour le déploiement.' } },
-        ],
+      {
+        "label": "Points clés",
+        "anchor": "#key-takeaways"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Niveaux de quantification LLM : comparaison Q4 vs Q5 vs Q8',
-        description: 'Comparaison des niveaux de quantification LLM par utilisation VRAM, perte de qualité, vitesse et cas d\'utilisation recommandés.',
-        inLanguage: 'fr',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32 (précision complète 32-bit)', description: '280 Go VRAM pour Llama 3 70B. Qualité de référence. Vitesse identique. Jamais pratique pour matériel grand public.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8 (quantification 8-bit)', description: '140 Go VRAM pour Llama 3 70B. Perte de 0.05 % vs FP32. Vitesse identique. Pour 32+ Go VRAM avec tâches sensibles à la précision.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5 (quantification 5-bit)', description: '88 Go VRAM pour Llama 3 70B. Perte de 0.5 %. Zone morte : Q4 + modèle légèrement plus grand donne meilleurs résultats à VRAM égal.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4 (quantification 4-bit)', description: '70 Go VRAM pour Llama 3 70B. Perte de 1.2 % sur MMLU. Standard industriel. Tient sur RTX 4090. Recommandé par défaut.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3 (quantification 3-bit)', description: '53 Go VRAM pour Llama 3 70B. Perte de 3.7 %. Utilisez seulement pour limiter VRAM si Q4 cause une erreur de mémoire.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2 (quantification 2-bit)', description: '35 Go VRAM pour Llama 3 70B. Perte de 10 %. Dernier recours. Dégradation de qualité perceptible sur la plupart des tâches.' },
-        ],
+      {
+        "label": "Faits rapides",
+        "anchor": "#quick-facts"
       },
-      toc: [
-        { label: 'Qu\'est-ce que la quantification LLM ?', anchor: '#featured-snippet' },
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'Niveaux de quantification comparés : Q2 à Q8', anchor: '#quick-facts' },
-        { label: 'Meilleur niveau de quantification par cas d\'utilisation', anchor: '#best-choice' },
-        { label: 'FAQ', anchor: '#faq' },
+      {
+        "label": "Types de quantification comparés",
+        "anchor": "#levels"
+      },
+      {
+        "label": "La quantification change-t-elle la vitesse ?",
+        "anchor": "#speed"
+      },
+      {
+        "label": "Comment choisir un niveau",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ, MXFP4 et NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "Quantification du cache KV",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "Idées reçues",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "Qu’est-ce que la quantification d’un LLM ?",
+        "content": "La quantification d’un LLM stocke les poids d’un modèle avec moins de bits par poids, ce qui réduit la taille du fichier et la mémoire nécessaire, au prix d’une certaine perte de précision.",
+        "items": [
+          "**Q4_0, Q8_0 :** formats par blocs simples ; le nombre est la largeur de bits nominale.",
+          "**Q3_K_M, Q4_K_M, Q5_K_M, Q6_K :** K-quants, schémas à précision mixte ; S, M et L désignent les variantes petite, moyenne et grande.",
+          "**IQ4_XS, IQ3_M, IQ2_S :** i-quants, formats non linéaires conçus pour moins de bits par poids ; une matrice d’importance (imatrix) peut réduire leur perte de précision.",
+          "**MXFP4, NVFP4 :** formats flottants 4 bits que llama.cpp liste comme types de fichier (MXFP4_MOE, NVFP4)."
+        ],
+        "note": "Pour les machines à mémoire limitée, Q4_K_M est notre point de départ suggéré."
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Points clés",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "D’après les chiffres publiés par llama.cpp, Q4_K_M coûte +0.1754 de perplexité sur Llama-3-8B à 4.89 bits par poids, Q8_0 +0.0026 à 8.50 bits et Q2_K +3.5199 ; une règle raisonnable est donc de prendre le plus grand niveau qui tient dans votre mémoire avec de la place pour le contexte."
+          },
+          {
+            "type": "plain-terms",
+            "text": "La quantification réduit un modèle pour qu’il tienne dans moins de mémoire, comme la compression d’une photo. Une version 4 bits est bien plus petite que l’original, avec un petit écart de qualité mesuré sur le modèle de test ; à 2 bits, la perte est bien plus forte. La perplexité mesure la prédiction de texte : testez donc votre propre tâche."
+          }
+        ],
+        "items": [
+          "**Q4_K_M :** 4.89 bits par poids, 4.58 GiB pour Llama 3.1 8B, +0.1754 de perplexité (llama.cpp).",
+          "**Q5_K_M et Q6_K :** +0.0569 et +0.0217 de perplexité à 5.70 et 6.56 bits par poids.",
+          "**Q8_0 :** 8.50 bits par poids, +0.0026 de perplexité ; le fichier fait environ 1,7 fois la taille de Q4_K_M.",
+          "**Sous 4 bits :** Q3_K_M ajoute +0.6569 et Q2_K +3.5199 de perplexité sur le même modèle de test.",
+          "**La vitesse varie :** dans le tableau de llama.cpp, la génération de texte va de 29.17 tokens par seconde (F16) à 79.85 (Q2_K) sur une configuration non nommée.",
+          "**Modèles de test différents :** les tailles viennent de Llama 3.1 8B et la perplexité de Llama-3-8B ; ne les lisez pas comme une seule expérience.",
+          "**Notre calcul :** Llama 3.1 70B en Q4_K_M fait 43.1 GB contre 280.9 GB en pleine taille, soit environ 85 % de moins."
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Faits rapides",
+        "items": [
+          "**Q4_K_M :** 4.89 bits par poids, 4.58 GiB (Llama 3.1 8B), +0.1754 de perplexité (Llama-3-8B).",
+          "**Q8_0 :** 8.50 bits par poids, 7.95 GiB, +0.0026 de perplexité.",
+          "**Q2_K :** 3.16 bits par poids, 2.95 GiB, +3.5199 de perplexité.",
+          "**Exemple 70B :** 43.1 GB en Q4_K_M contre 280.9 GB à l’origine (README de llama.cpp, Llama 3.1).",
+          "**Cache K/V :** Ollama utilise f16 par défaut ; q8_0 consomme environ la moitié de la mémoire, q4_0 environ un quart."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "Types de quantification comparés",
+        "rows": [
+          {
+            "Type": "Q2_K",
+            "Bits/poids": "3.16",
+            "Taille (GiB)": "2.95",
+            "Variation de perplexité": "+3.5199",
+            "Tokens/s": "79.85"
+          },
+          {
+            "Type": "Q3_K_M",
+            "Bits/poids": "4.00",
+            "Taille (GiB)": "3.74",
+            "Variation de perplexité": "+0.6569",
+            "Tokens/s": "71.68"
+          },
+          {
+            "Type": "IQ4_XS",
+            "Bits/poids": "4.46",
+            "Taille (GiB)": "4.17",
+            "Variation de perplexité": "—",
+            "Tokens/s": "77.51"
+          },
+          {
+            "Type": "Q4_K_M",
+            "Bits/poids": "4.89",
+            "Taille (GiB)": "4.58",
+            "Variation de perplexité": "+0.1754",
+            "Tokens/s": "71.93"
+          },
+          {
+            "Type": "Q5_K_M",
+            "Bits/poids": "5.70",
+            "Taille (GiB)": "5.33",
+            "Variation de perplexité": "+0.0569",
+            "Tokens/s": "67.23"
+          },
+          {
+            "Type": "Q6_K",
+            "Bits/poids": "6.56",
+            "Taille (GiB)": "6.14",
+            "Variation de perplexité": "+0.0217",
+            "Tokens/s": "58.67"
+          },
+          {
+            "Type": "Q8_0",
+            "Bits/poids": "8.50",
+            "Taille (GiB)": "7.95",
+            "Variation de perplexité": "+0.0026",
+            "Tokens/s": "50.93"
+          },
+          {
+            "Type": "F16",
+            "Bits/poids": "16.00",
+            "Taille (GiB)": "14.96",
+            "Variation de perplexité": "ref.",
+            "Tokens/s": "29.17"
+          }
+        ],
+        "columns": [
+          "Type",
+          "Bits/poids",
+          "Taille (GiB)",
+          "Variation de perplexité",
+          "Tokens/s"
+        ],
+        "note": "Bits par poids, taille et tokens par seconde : README de llama.cpp quantize, Llama 3.1 8B (génération de texte sur 128 tokens ; le README ne nomme pas le matériel). Variation de perplexité : notes de quantize.cpp pour Llama-3-8B ; « — » = aucun chiffre, « réf. » = format de référence (F16 est indiqué pour Mistral-7B). Plus la variation est faible, plus on est proche de l’original."
+      },
+      "speed": {
+        "id": "speed",
+        "title": "La quantification change-t-elle la vitesse ?",
+        "items": [
+          "**Oui, dans le tableau de llama.cpp :** la génération de texte passe de 79.85 tokens par seconde (Q2_K) à 71.93 (Q4_K_M), 50.93 (Q8_0) et 29.17 (F16) sur la configuration du README, qu’il ne décrit pas.",
+          "**Le traitement du prompt varie moins :** le même tableau indique de 709 à 923 tokens par seconde à 512 tokens, tous types confondus.",
+          "**Notre lecture :** chaque token généré lit les poids en mémoire ; les fichiers plus petits tendent donc à générer plus vite. L’ordre n’est pas strict : Q3_K_L (69.38) est plus lent que Q4_K_S (76.71), le noyau de chaque type compte.",
+          "**Votre matériel différera.** Voyez-y un essai de référence, pas une promesse."
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "Comment choisir un niveau",
+        "items": [
+          "**Étape 1, tenir en mémoire :** la taille du fichier vaut environ paramètres fois bits par poids divisé par 8 (notre calcul). Pour 8B paramètres en Q4_K_M, cela donne environ 4.6 GiB (4.9 GB), proche des 4.58 GiB du tableau.",
+          "**Étape 2, garder de la place pour le contexte :** le cache K/V et l’environnement d’exécution demandent de la mémoire en plus du fichier.",
+          "**Étape 3, prendre le plus grand type qui tient :** de Q4_K_M vers le haut, chaque palier coûte plus de mémoire et réduit la variation de perplexité (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
+          "**Étape 4, éviter de descendre sous 4 bits sauf contrainte :** Q3_K_M et Q2_K montrent des écarts bien plus grands sur le modèle de test. Un modèle plus grand à moins de bits peut parfois encore battre un plus petit à plus de bits ; testez donc les deux sur votre tâche.",
+          "**Étape 5, tester votre propre tâche :** la perplexité mesure la prédiction de texte, pas le code, les maths ni l’usage d’outils."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ, MXFP4 et NVFP4",
+        "items": [
+          "**Types IQ :** llama.cpp liste des variantes IQ1 à IQ4. Dans le tableau du README, IQ4_XS fait 4.46 bits par poids pour 4.17 GiB, entre Q3_K_M et Q4_K_M en taille ; il n’indique aucune perplexité pour ce type, nous n’en donnons donc pas.",
+          "**MXFP4 :** gpt-oss a été publié avec ses poids de mélange d’experts en MXFP4 à 4.25 bits par paramètre, selon la page Ollama ; llama.cpp liste un type de fichier MXFP4_MOE pour ces modèles.",
+          "**NVFP4 :** llama.cpp liste un type de fichier NVFP4, et Ollama propose des tags nvfp4 et mxfp8 pour qwen3.6. Nous n’avons trouvé aucun chiffre publié de perplexité ou de vitesse pour eux, nous n’en donnons donc pas.",
+          "**La prise en charge matérielle varie.** Vérifiez l’éditeur du modèle et votre environnement avant de choisir ces formats."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "Quantification du cache KV",
+        "items": [
+          "**Réglage distinct :** la quantification des poids (le fichier téléchargé) et celle du cache K/V (la mémoire du contexte) sont indépendantes.",
+          "**Ollama :** selon la FAQ d’Ollama, `OLLAMA_KV_CACHE_TYPE` accepte f16 (par défaut), q8_0 (environ la moitié de la mémoire de f16, « a very small loss in precision ») et q4_0 (environ un quart, « small-medium loss », parfois plus visible sur de grands contextes). Il exige Flash Attention et s’applique à tous les modèles.",
+          "**llama.cpp :** `--cache-type-k` et `--cache-type-v` acceptent f32, f16, bf16, f8_e4m3, q8_0, q4_0, q4_1, iq4_nl, q5_0 et q5_1 ; la valeur par défaut est f16.",
+          "**Dépend du modèle :** Ollama note que l’effet dépend du modèle et de la tâche, et que les modèles à fort nombre GQA (par exemple Qwen2) peuvent être plus touchés."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "Idées reçues",
+        "items": [
+          "« La quantification ne change pas la vitesse. » Dans le tableau de llama.cpp, la vitesse de génération diffère selon le type sur la même configuration.",
+          "« Le 4 bits convient toujours. » L’écart mesuré sur Llama-3-8B est faible pour Q4_K_M, mais c’est un modèle et une mesure ; vérifiez votre propre tâche.",
+          "« Il faut Q8 par sécurité. » Q8_0 ajoute +0.0026 de perplexité là-bas, mais demande environ 1,7 fois la mémoire de Q4_K_M.",
+          "« On peut restaurer un fichier quantifié. » La quantification élimine de l’information ; reconvertir en F16 ne la récupère pas.",
+          "« La taille du fichier est la mémoire nécessaire. » Le contexte (cache K/V) et l’environnement s’y ajoutent."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Questions fréquentes",
+        "faqs": [
+          {
+            "q": "Qu’est-ce que la quantification d’un LLM ?",
+            "a": "La quantification stocke les poids d’un modèle avec moins de bits, ce qui réduit la taille du fichier et la mémoire utilisée, au prix d’une certaine précision. La vitesse peut aussi changer selon le type et le matériel."
+          },
+          {
+            "q": "Quel niveau de quantification utiliser ?",
+            "a": "Prenez le plus grand type qui tient dans votre mémoire en gardant de la place pour le contexte. Q4_K_M est notre point de départ suggéré : llama.cpp le donne à 4.89 bits par poids et +0.1754 de perplexité sur Llama-3-8B."
+          },
+          {
+            "q": "La quantification réduit-elle la précision ?",
+            "a": "Oui. Dans les notes de llama.cpp pour Llama-3-8B, la variation de perplexité est de +0.0026 pour Q8_0, +0.0217 pour Q6_K, +0.0569 pour Q5_K_M, +0.1754 pour Q4_K_M, +0.6569 pour Q3_K_M et +3.5199 pour Q2_K. D’autres modèles et tâches peuvent différer."
+          },
+          {
+            "q": "Q4 ou Q5 : lequel est meilleur ?",
+            "a": "Q5_K_M a la plus faible variation de perplexité (+0.0569 contre +0.1754) et un fichier plus gros (5.33 contre 4.58 GiB pour Llama 3.1 8B). S’il tient avec de la place pour le contexte, il est plus proche de l’original ; sinon prenez Q4_K_M."
+          },
+          {
+            "q": "Q8 vaut-il le coup ?",
+            "a": "Q8_0 est le plus proche de l’original dans le tableau (+0.0026) pour 7.95 GiB contre 4.58 GiB pour Q4_K_M. Il ne vaut le coup que si vous avez de la mémoire à revendre et que votre tâche montre une différence."
+          },
+          {
+            "q": "Q4 ou Q8 pour coder ?",
+            "a": "Nous n’avons aucune mesure propre au code. Les chiffres publiés sont des perplexités, une mesure de prédiction de texte ; exécutez votre propre tâche de code aux deux niveaux et comparez."
+          },
+          {
+            "q": "Existe-t-il un Q6 ou un Q7 ?",
+            "a": "Q6_K est un type standard (6.56 bits par poids, 6.14 GiB pour Llama 3.1 8B). llama.cpp ne liste pas de type Q7 ; le palier suivant est Q8_0."
+          },
+          {
+            "q": "Que signifient IQ, MXFP4 et NVFP4 ?",
+            "a": "Les types IQ sont des i-quants, des formats non linéaires pour les faibles largeurs de bits. MXFP4 et NVFP4 sont des formats flottants 4 bits que llama.cpp liste comme types de fichier. Nous ne donnons ni qualité ni vitesse pour eux, faute de chiffres publiés trouvés."
+          },
+          {
+            "q": "La quantification affecte-t-elle la longueur de contexte ?",
+            "a": "Non. La quantification change les poids, pas le contexte maximal que prend en charge un modèle. Le cache K/V qui contient le contexte consomme de la mémoire en plus et peut être quantifié séparément."
+          },
+          {
+            "q": "Puis-je ramener un modèle Q4 à la pleine précision ?",
+            "a": "Non. La quantification élimine de l’information ; reconvertir un fichier quantifié en F16 ne restitue pas les poids d’origine. llama-quantize avertit aussi que requantifier des tenseurs déjà quantifiés peut dégrader fortement la qualité."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- Bits par poids, tailles, vitesses et exemple mémoire 70B (consulté le 2026-12-11).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- Liste des types et notes de perplexité sur Llama-3-8B (consulté le 2026-12-11).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- Types de fichier dont MXFP4_MOE et NVFP4 (consulté le 2026-12-11).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- Dernière version b13171, publiée le 2026-12-11.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Options de type de cache KV (consulté le 2026-12-11).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- Valeurs et notes d’OLLAMA_KV_CACHE_TYPE (consulté le 2026-12-11).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- MXFP4 à 4.25 bits par paramètre (consulté le 2026-12-11).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- Tags nvfp4 et mxfp8 (consulté le 2026-12-11).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, publiée le 2026-12-05."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4, Q5 ou Q8 : quel niveau de quantification choisir en 2026 ?",
+      "description": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ et MXFP4 comparés d’après les bits par poids, tailles de fichier et variations de perplexité publiés par llama.cpp, plus les types de cache KV.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/fr/local-llms/quantization-levels-comparison",
+      "inLanguage": "fr",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: 'Qu\'est-ce que la quantification LLM ?',
-          content: 'La quantification LLM réduit la taille du modèle en compressant les poids de 16-bit à des formats de précision inférieure comme Q4 ou Q8.',
-          items: [
-            'Q2–Q3 → plus rapide, qualité la plus basse',
-            'Q4 → meilleur équilibre (recommandé)',
-            'Q5–Q6 → qualité supérieure, plus de RAM',
-            'Q8 → quasi-précision complète, plus lent',
-          ],
-          note: 'Pour la plupart des utilisateurs : Q4_K_M est le meilleur défaut.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "La quantisation Q4 est le point idéal pour les LLM locaux -- elle réduit l'utilisation de VRAM d'environ 87,5 % par rapport à la pleine précision avec seulement environ 1 % de perte de qualité, et fonctionne à la même vitesse que tout autre niveau de quantisation, l'inférence étant limitée par la mémoire, pas par le calcul." },
-            { type: 'plain-terms', text: "La quantisation réduit la taille d'un modèle d'IA pour qu'il tienne dans moins de mémoire, un peu comme compresser une photo. Q4 (4 bits) est le choix standard : il rend le modèle environ 4 fois plus petit avec une perte de qualité quasi imperceptible. Q5 ne vaut pas vraiment le coup puisque Q4 offre déjà presque toute la qualité pour une taille bien plus petite, et Q8 ne compte que si vous avez de la VRAM en réserve et voulez la meilleure sortie possible." },
-          ],
-          items: [
-            '**Q4 (4-bit) :** 87.5 % économies VRAM, ~1 % perte de qualité. Utilisez ceci pour tout.',
-            '**Q5 (5-bit) :** 84 % économies VRAM, ~0.5 % perte de qualité. Jamais nécessaire ; Q4 + Q8 encadrent Q5.',
-            '**Q8 (8-bit) :** 50 % économies VRAM, <0.1 % perte de qualité. Pour perfectionnistes avec VRAM excédentaire.',
-            '**FP32 (32-bit) :** Précision complète, 0 % perte, 0 % économies. Impractique ; ignorez-le.',
-            '**Vitesse :** Tous les niveaux tournent à tokens/sec identiques (limité par mémoire, pas calcul).',
-            '**Utilisation VRAM (modèle 70B Llama) :** FP32=280 Go, Q8=140 Go, Q5=88 Go, Q4=70 Go.',
-            '**Recommandation :** Utilisez Q4 pour 7B–70B. Utilisez Q8 seulement si 32 Go+ VRAM et qualité impeccable requise.',
-            '**Personne n\'utilise Q5 car Q4 + légère hausse = mieux que Q5 + matériel égal.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Faits rapides',
-          items: [
-            '**Économies VRAM Q4 :** 87.5 % vs FP32 (70 Go pour Llama 3 70B)',
-            '**Perte de qualité Q4 :** <1.2 % sur benchmark MMLU',
-            '**Économies VRAM Q8 :** 50 % vs FP32 (140 Go pour Llama 3 70B)',
-            '**Différence de vitesse :** 0 % — tous les niveaux tournent à tokens/sec identiques',
-            '**Verdict Q5 :** Zone morte — Q4 + modèle plus grand = meilleur résultat à VRAM égal',
-          ],
-        },
-        'levels': {
-          title: 'Niveaux de quantification comparés : Q2 à Q8',
-          rows: [
-            { 'Quantification': 'Q2', 'Utilisation RAM': 'Très basse', 'Vitesse': 'Très rapide', 'Qualité': 'Mauvaise', 'Meilleur pour': 'Expériences' },
-            { 'Quantification': 'Q3', 'Utilisation RAM': 'Basse', 'Vitesse': 'Rapide', 'Qualité': 'Basse', 'Meilleur pour': 'Petits appareils' },
-            { 'Quantification': 'Q4', 'Utilisation RAM': 'Moyenne', 'Vitesse': 'Rapide', 'Qualité': 'Bonne', 'Meilleur pour': 'Plupart des utilisateurs' },
-            { 'Quantification': 'Q5', 'Utilisation RAM': 'Moyenne+', 'Vitesse': 'Moyenne', 'Qualité': 'Très bonne', 'Meilleur pour': 'Codage' },
-            { 'Quantification': 'Q6', 'Utilisation RAM': 'Haute', 'Vitesse': 'Plus lent', 'Qualité': 'Excellente', 'Meilleur pour': 'Focus précision' },
-            { 'Quantification': 'Q8', 'Utilisation RAM': 'Très haute', 'Vitesse': 'Lent', 'Qualité': 'Proche FP16', 'Meilleur pour': 'Benchmarking' },
-          ],
-          columns: ['Quantification', 'Utilisation RAM', 'Vitesse', 'Qualité', 'Meilleur pour'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-fr.webp',
-          imageCaption: 'Économies VRAM par niveau de quantification : FP32 = 280 Go, Q8 = 140 Go (50 % économies), Q4 = 70 Go (75 % économies), Q3 = 53 Go (81 % économies). Q4 est le meilleur compromis pour la plupart.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: 'Meilleur niveau de quantification par cas d\'utilisation',
-          items: [
-            '**8 Go RAM :** Q3 ou Q4 (seulement petits modèles 7B)',
-            '**16 Go RAM :** Q4_K_M (recommandé pour la plupart des portables)',
-            '**32 Go RAM :** Q5, Q6 ou Q8 (modèles plus grands, qualité supérieure)',
-            '**Précision maximale :** Q8 (quand VRAM n\'est pas une contrainte)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-fr.svg',
-          imageCaption: 'Guide de sélection matériel : 8 Go RAM → Q3/Q4 (modèles 7B), 16 Go → Q4_K_M (recommandé), 32+ Go → Q5/Q6/Q8 (modèles plus grands, qualité supérieure), 64+ Go → Q8 ou FP32 (recherche/médical).',
-        },
-        'vram': {
-          title: 'Comment la quantification affecte-t-elle VRAM et vitesse ?',
-          content: [
-            '**Calcul VRAM :** Taille du modèle (Go) × facteur de quantification.',
-            'Llama 3 70B :',
-            '- FP32 : 70B × 4 octets = 280 Go (impractique)',
-            '- Q8 : 70B × 1 octet = 140 Go (nécessite 140 Go VRAM)',
-            '- Q4 : 70B × 0.5 octet = 70 Go (tient sur RTX 4090 + overhead)',
-            '**Vitesse :** Tous les niveaux sont limités par mémoire (attente DRAM), pas calcul.',
-            'Tokens/sec sont identiques entre Q2-FP32 sur matériel égal.',
-            '**La bande passante VRAM, pas le calcul, est le goulot.** La quantification économise VRAM, pas le temps.',
-          ],
-        },
-        'quality': {
-          title: 'Perte de qualité par niveau : résultats benchmark MMLU',
-          content: 'Mesuré sur le benchmark MMLU (connaissances générales, 57 tâches) :',
-          items: [
-            'Llama 3 70B FP32 référence : 85.2 % de précision.',
-            'Llama 3 70B Q8 : 85.1 % de précision (perte de 0.1 %).',
-            'Llama 3 70B Q5 : 84.7 % de précision (perte de 0.5 %).',
-            'Llama 3 70B Q4 : 84.0 % de précision (perte de 1.2 %).',
-            'Llama 3 70B Q3 : 81.5 % de précision (perte de 3.7 %).',
-            'Impact réel : Q4 vs Q8 = 1–2 % de réponses moins correctes par 100 questions.',
-            'Pour chat/écriture : différence imperceptible. Pour problèmes STEM : Q8 plus sûr.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-fr.webp',
-          imageCaption: 'Benchmarks de perte de qualité : Q8 = perte de 0.1 %, Q5 = perte de 0.5 %, Q4 = perte de 1.2 %, Q3 = perte de 3.7 % sur MMLU. La perte de qualité Q4 est imperceptible pour la plupart des tâches.',
-        },
-        'when': {
-          title: 'Quand utiliser chaque niveau ?',
-          content: [
-            '**Q4 :** Défaut. Utilisez pour tous les modèles. Meilleur équilibre entre compression et qualité.',
-            '**Q5 :** Jamais. Gaspillage. Si vous avez besoin de la qualité Q5, utilisez Q4 avec un modèle légèrement plus grand. Si vous avez la VRAM Q5 (88 Go), utilisez Q4 sur 70B à la place.',
-            '**Q8 :** Seulement si 32+ Go VRAM ET modèle <70B ET vous avez besoin de précision parfaite (recherche, usage médical).',
-            '**Q3 :** Limitation budgétaire. Perte de 3 % acceptable ? Utilisez Q3. Sinon, mettez à jour GPU ou utilisez modèle plus petit.',
-            '**Q2 :** Dernier recours. Perte de qualité trop haute pour la plupart. Utilisez seulement si Q3 cause erreur mémoire.',
-          ],
-        },
-        'q4': {
-          title: 'Pourquoi Q4 est le standard industriel ?',
-          content: [
-            '**Q4 est optimal car :**',
-            '1. 87.5 % économies VRAM (meilleur ratio).',
-            '2. <1.2 % perte de qualité (imperceptible pour utilisateurs).',
-            '3. Pas de pénalité de vitesse (limité mémoire, pas calcul).',
-            '4. Tient sur matériel grand public (70B sur RTX 4090 24 Go).',
-            '5. Standard industriel (HuggingFace, Ollama par défaut sur Q4).',
-            'Chaque modèle publié post-2024 inclut une variante Q4 pour production.',
-            'Si un modèle n\'a que FP32/Q8/Q5, le projet n\'est pas prêt pour production.',
-          ],
-        },
-        'mistakes': {
-          title: 'Idées fausses communes',
-          items: [
-            'Q4 semble "basse qualité" car 4-bit paraît petit. Faux. Perte de 1 % est imperceptible.',
-            'La quantification rend l\'inférence plus lente. Faux. Vitesse identique (limité mémoire, pas calcul).',
-            'Je dois utiliser Q8 pour être prudent. Faux. Q4 est éprouvé, sûr et standard. Q8 est gaspillage.',
-            'J\'ai besoin de FP32 pour précision. Faux. Jamais vrai. Q8 suffit même pour recherche.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Questions fréquemment posées',
-          faqs: [
-            { q: 'Qu\'est-ce que la quantification LLM ?', a: 'La quantification compresse un modèle en réduisant la précision numérique, réduisant l\'utilisation mémoire et augmentant la vitesse.' },
-            { q: 'Quel est le meilleur niveau de quantification ?', a: 'Q4_K_M est le meilleur défaut pour la plupart des utilisateurs, équilibrant performance et qualité.' },
-            { q: 'La quantification réduit-elle la précision ?', a: 'Oui, mais Q4–Q5 conservent la plupart de la qualité du modèle tout en réduisant considérablement les besoins en mémoire.' },
-            { q: 'Q8 en vaut-il la peine ?', a: 'Seulement si vous avez besoin de précision maximale et de RAM suffisante. La plupart des utilisateurs n\'en bénéficieront pas.' },
-            { q: 'Dois-je utiliser Q4 ou Q8 pour la génération de code ?', a: 'Q4. La vitesse est identique, la différence de qualité est de 1 %, imperceptible pour la génération de code.' },
-            { q: 'Puis-je utiliser Q3 si je manque de VRAM ?', a: 'Oui. Une perte de qualité de 3 % est acceptable pour chat/écriture créative. Inacceptable pour raisonnement/mathématiques.' },
-            { q: 'Y a-t-il Q6 ou Q7 ?', a: 'Q6 est un niveau GGUF standard. Q6_K (~6,6 bits) est presque sans perte : Q6 vs Q8 est quasi à égalité en qualité alors que Q6 est plus petit, et Q4 vs Q6 favorise Q6 en qualité (Q4 gagne en taille et VRAM). Q7 n\'est pas standard. Échelle typique : Q4_K_M (meilleur équilibre), Q5_K_M, Q6_K (proche de Q8), Q8_0 (presque sans perte).' },
-            { q: 'Quelle quantification est la plus rapide ?', a: 'Toutes vitesses identiques (limité par mémoire). Q2 est légèrement plus rapide du fait de moins de transfert mémoire, mais < 5 %.' },
-            { q: 'Puis-je dédéquantifier Q4 en FP32 ?', a: 'Non, données perdues. L\'interpolation Q4 → FP32 ne restaure pas l\'original. La quantification est irréversible.' },
-            { q: 'Dois-je quantifier mon modèle affiné ?', a: 'Oui, après entraînement. Quantifiez les poids entraînés en Q4 pour le déploiement.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Lectures complémentaires',
-          items: [
-            '[Quantification LLM expliquée](/fr/local-llms/llm-quantization-explained)',
-            '[Combien de VRAM vous faut-il ?](/fr/local-llms/how-much-vram-local-llm)',
-            '[Meilleures GPUs de budget pour LLM locaux](/fr/local-llms/best-budget-gpus-local-llm)',
-            '[LLM locaux les plus rapides pour PC bas de gamme](/fr/local-llms/fastest-local-llms-low-end-pcs)',
-            '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — Sélection GPU, tiers VRAM et benchmarks inférence CPU',
-            '[Meilleurs LLM locaux pour codage 2026](/fr/local-llms/best-local-llms-for-coding) — Benchmarks modèles spécifiques à codage et comparaison support FIM',
-          ],
-        },
-        'sources': {
-          title: 'Sources',
-          items: [
-            '[Benchmark MMLU — OpenAI Evals](https://github.com/openai/evals) — Mesure de précision entre niveaux quantification Q4/Q8/FP32 sur 57 tâches raisonnement',
-            '[Llama 3 Model Card — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — Spécifications précision officielles entre niveaux quantification',
-            '[Towards Quantization-Aware Deep Neural Networks (arXiv 2024)](https://arxiv.org/abs/2401.01781) — Recherche sur bornes erreur quantification et méthodologie K-quant',
-            'La quantification réduit taille modèle sans éliminer variabilité sortie. Ajustement paramètres peut compenser perte précision : [température et top-p](/fr/prompt-engineering/temperature-and-top-p-control-ai-creativity) expliquent stratégies d\'échantillonnage.',
-          ],
-        },
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    ja: {
-      freshness_tier: 'monthly',
-      designSkin: 'hub',
-      theme: 'ユースケース別モデル',
-      title: 'Q4 vs Q5 vs Q8: どの量子化レベルを使用する?',
-      seoTitle: 'Q4 vs Q5 vs Q8: 速度、RAM、品質に最適なLLM量子化(2026)',
-      intro: '**Q4(4ビット)は最高のバランス: VRAM 87%削減で知覚できない品質損失。** Q5は不要(品質5%向上のみ、Q4と同じVRAMコスト)、Q8は余分なVRAM持つ完璧主義者向け。FP32(完全精度)は民生ハードウェア推論では必要ない。',
-      metaDescription: 'GGUF量子化完全比較: Q2、Q3、Q4、Q5、Q6、Q8。精度、遅延、メモリトレードオフをマスター。ローカルLLM性能最適化。',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-ja.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4(4ビット)は最高のバランス: VRAM 87%削減で知覚できない品質損失。Q5は不要(品質5%向上のみ、Q4と同じVRAMコスト)、Q8は余分なVRAM持つ完璧主義者向け。**',
-      audience: 'OllamaやLM Studioを使用してローカルLLMワークフローを最適化する開発者',
-      readTime: '8分',
-      educationalLevel: 'Intermediate',
-      primaryTerm: '量子化',
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LLM量子化レベル: Q4 vs Q5 vs Q8比較',
-        description: 'VRAM使用量、品質損失、速度、推奨用途によるLLM量子化レベルの比較。',
-        inLanguage: 'ja',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32(32ビット完全精度)', description: 'Llama 3 70Bで280GBのVRAM。基準品質。速度は同一。民生ハードウェアでは実用的ではない。' },
-          { '@type': 'ListItem', position: 2, name: 'Q8(8ビット量子化)', description: 'Llama 3 70Bで140GBのVRAM。FP32比で品質損失-0.05%。速度は同一。32GB以上のVRAMで精度重視タスク向け。' },
-          { '@type': 'ListItem', position: 3, name: 'Q5(5ビット量子化)', description: 'Llama 3 70Bで88GBのVRAM。品質損失-0.5%。デッドゾーン: 同じVRAMならQ4+やや大きいモデルの方が結果が良い。' },
-          { '@type': 'ListItem', position: 4, name: 'Q4(4ビット量子化)', description: 'Llama 3 70Bで70GBのVRAM。MMLUで品質損失-1.2%。業界標準。RTX 4090に収まる。全用途の推奨デフォルト。' },
-          { '@type': 'ListItem', position: 5, name: 'Q3(3ビット量子化)', description: 'Llama 3 70Bで53GBのVRAM。品質損失-3.7%。Q4でメモリ不足エラーが出る場合のVRAM節約策としてのみ使用。' },
-          { '@type': 'ListItem', position: 6, name: 'Q2(2ビット量子化)', description: 'Llama 3 70Bで35GBのVRAM。品質損失-10%。最終手段。ほとんどのタスクで品質低下が顕著。' },
-        ],
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qu’est-ce que la quantification d’un LLM ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La quantification stocke les poids d’un modèle avec moins de bits, ce qui réduit la taille du fichier et la mémoire utilisée, au prix d’une certaine précision. La vitesse peut aussi changer selon le type et le matériel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel niveau de quantification utiliser ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prenez le plus grand type qui tient dans votre mémoire en gardant de la place pour le contexte. Q4_K_M est notre point de départ suggéré : llama.cpp le donne à 4.89 bits par poids et +0.1754 de perplexité sur Llama-3-8B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La quantification réduit-elle la précision ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Dans les notes de llama.cpp pour Llama-3-8B, la variation de perplexité est de +0.0026 pour Q8_0, +0.0217 pour Q6_K, +0.0569 pour Q5_K_M, +0.1754 pour Q4_K_M, +0.6569 pour Q3_K_M et +3.5199 pour Q2_K. D’autres modèles et tâches peuvent différer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 ou Q5 : lequel est meilleur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_M a la plus faible variation de perplexité (+0.0569 contre +0.1754) et un fichier plus gros (5.33 contre 4.58 GiB pour Llama 3.1 8B). S’il tient avec de la place pour le contexte, il est plus proche de l’original ; sinon prenez Q4_K_M."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q8 vaut-il le coup ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0 est le plus proche de l’original dans le tableau (+0.0026) pour 7.95 GiB contre 4.58 GiB pour Q4_K_M. Il ne vaut le coup que si vous avez de la mémoire à revendre et que votre tâche montre une différence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 ou Q8 pour coder ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nous n’avons aucune mesure propre au code. Les chiffres publiés sont des perplexités, une mesure de prédiction de texte ; exécutez votre propre tâche de code aux deux niveaux et comparez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Existe-t-il un Q6 ou un Q7 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K est un type standard (6.56 bits par poids, 6.14 GiB pour Llama 3.1 8B). llama.cpp ne liste pas de type Q7 ; le palier suivant est Q8_0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que signifient IQ, MXFP4 et NVFP4 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les types IQ sont des i-quants, des formats non linéaires pour les faibles largeurs de bits. MXFP4 et NVFP4 sont des formats flottants 4 bits que llama.cpp liste comme types de fichier. Nous ne donnons ni qualité ni vitesse pour eux, faute de chiffres publiés trouvés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La quantification affecte-t-elle la longueur de contexte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. La quantification change les poids, pas le contexte maximal que prend en charge un modèle. Le cache K/V qui contient le contexte consomme de la mémoire en plus et peut être quantifié séparément."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je ramener un modèle Q4 à la pleine précision ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. La quantification élimine de l’information ; reconvertir un fichier quantifié en F16 ne restitue pas les poids d’origine. llama-quantize avertit aussi que requantifier des tenseurs déjà quantifiés peut dégrader fortement la qualité."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Types de quantification de llama.cpp comparés",
+      "inLanguage": "fr",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16 bits par poids, 2.95 GiB (Llama 3.1 8B), variation de perplexité +3.5199 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00 bits par poids, 3.74 GiB (Llama 3.1 8B), variation de perplexité +0.6569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46 bits par poids, 4.17 GiB (Llama 3.1 8B), variation de perplexité — (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89 bits par poids, 4.58 GiB (Llama 3.1 8B), variation de perplexité +0.1754 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70 bits par poids, 5.33 GiB (Llama 3.1 8B), variation de perplexité +0.0569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56 bits par poids, 6.14 GiB (Llama 3.1 8B), variation de perplexité +0.0217 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50 bits par poids, 7.95 GiB (Llama 3.1 8B), variation de perplexité +0.0026 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00 bits par poids, 14.96 GiB (Llama 3.1 8B), variation de perplexité ref. (Llama-3-8B)."
+        }
+      ]
+    }
+  },
+  ja: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4・Q5・Q8の違い：2026年はどの量子化レベルを選ぶべきか",
+    "seoTitle": "Q4・Q5・Q8の量子化比較：サイズ・品質・速度（2026）",
+    "intro": "**Q4_K_Mは一般的な出発点です。llama.cpp自身の表では4.89ビット/重み、Llama-3-8Bでperplexity +0.1754で、Q8_0は8.50ビットで+0.0026しか増えません。** 4ビット未満では品質低下が急に大きくなり（Q2_K：+3.5199）、速度も型によって異なります。メモリに収まる最大の型を選んでください。",
+    "metaDescription": "llama.cppが公表するビット/重み、ファイルサイズ、perplexity変化でQ4_K_M、Q5_K_M、Q6_K、Q8_0、IQ、MXFP4を比較。KVキャッシュの型も解説。",
+    "heroImage": "/images/quantization-levels-comparison-hero-ja.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_Mは一般的な出発点です。llama.cpp自身の表では4.89ビット/重み、Llama-3-8Bでperplexity +0.1754で、Q8_0は8.50ビットで+0.0026しか増えません。** 4ビット未満では品質低下が急に大きくなり（Q2_K：+3.5199）、速度も型によって異なります。メモリに収まる最大の型を選んでください。",
+    "readTime": "8分で読める",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "LLM量子化とは",
+        "anchor": "#featured-snippet"
       },
-      toc: [
-        { label: 'まとめ', anchor: '#key-takeaways' },
-        { label: '量子化とは?', anchor: '#what-is-quantization' },
-        { label: '各量子化レベルの比較表', anchor: '#comparison-table' },
-        { label: 'どのレベルを選ぶ?', anchor: '#which-to-choose' },
-        { label: 'よくあるご質問', anchor: '#faq' },
+      {
+        "label": "重要ポイント",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "クイックファクト",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "量子化タイプの比較",
+        "anchor": "#levels"
+      },
+      {
+        "label": "量子化で速度は変わるか",
+        "anchor": "#speed"
+      },
+      {
+        "label": "レベルの選び方",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ、MXFP4、NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "KVキャッシュの量子化",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "よくある誤解",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "よくある質問",
+        "anchor": "#faq"
+      },
+      {
+        "label": "出典",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "LLM量子化とは",
+        "content": "LLMの量子化は、モデルの重みをより少ないビット数で保存する手法で、精度をいくらか犠牲にして、ファイルサイズと必要メモリを小さくします。",
+        "items": [
+          "**Q4_0、Q8_0：** 単純なブロック形式。数字は名目上のビット幅です。",
+          "**Q3_K_M、Q4_K_M、Q5_K_M、Q6_K：** K-quants（混合精度方式）。S、M、Lは小・中・大のバリアントを表します。",
+          "**IQ4_XS、IQ3_M、IQ2_S：** i-quants。少ないビット数向けの非線形形式で、重要度行列（imatrix）で精度低下を抑えられます。",
+          "**MXFP4、NVFP4：** llama.cppがファイルタイプとして挙げる4ビット浮動小数点形式（MXFP4_MOE、NVFP4）。"
+        ],
+        "note": "メモリが限られたマシンでは、Q4_K_Mを出発点として勧めます。"
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "重要ポイント",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "llama.cppが公表する数値では、Q4_K_Mは4.89ビット/重みでLlama-3-8Bのperplexityが+0.1754、Q8_0は8.50ビットで+0.0026、Q2_Kは+3.5199です。そのため、コンテキスト分の余裕を残してメモリに収まる最大のレベルを選ぶのが妥当な目安です。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "量子化は、写真を圧縮するようにモデルを小さくして少ないメモリに収める手法です。4ビット版は元より大幅に小さく、テストモデルでの品質変化は小さい一方、2ビットでは品質の損失がはるかに大きくなります。perplexityは文章予測の指標なので、自分の用途で試してください。"
+          }
+        ],
+        "items": [
+          "**Q4_K_M：** 4.89ビット/重み、Llama 3.1 8Bで4.58 GiB、perplexity +0.1754（llama.cpp）。",
+          "**Q5_K_MとQ6_K：** 5.70／6.56ビット/重みでperplexity +0.0569／+0.0217。",
+          "**Q8_0：** 8.50ビット/重み、perplexity +0.0026。ファイルサイズはQ4_K_Mの約1.7倍。",
+          "**4ビット未満：** 同じテストモデルで、Q3_K_Mは+0.6569、Q2_Kは+3.5199増えます。",
+          "**速度は異なる：** llama.cppの表では、テキスト生成は名前のない1つの環境で29.17トークン/秒（F16）から79.85（Q2_K）まで幅があります。",
+          "**テストモデルが違う：** サイズはLlama 3.1 8B、perplexityはLlama-3-8Bの値です。1つの実験として読まないでください。",
+          "**当サイトの計算：** Llama 3.1 70BはQ4_K_Mで43.1 GB、元のサイズは280.9 GBで、約85%小さくなります。"
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "クイックファクト",
+        "items": [
+          "**Q4_K_M：** 4.89ビット/重み、4.58 GiB（Llama 3.1 8B）、perplexity +0.1754（Llama-3-8B）。",
+          "**Q8_0：** 8.50ビット/重み、7.95 GiB、perplexity +0.0026。",
+          "**Q2_K：** 3.16ビット/重み、2.95 GiB、perplexity +3.5199。",
+          "**70Bの例：** Q4_K_Mで43.1 GB、元は280.9 GB（llama.cpp README、Llama 3.1）。",
+          "**K/Vキャッシュ：** Ollamaの標準はf16。q8_0は約半分、q4_0は約4分の1のメモリを使います。"
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "量子化タイプの比較",
+        "rows": [
+          {
+            "タイプ": "Q2_K",
+            "ビット/重み": "3.16",
+            "サイズ(GiB)": "2.95",
+            "perplexity変化": "+3.5199",
+            "トークン/秒": "79.85"
+          },
+          {
+            "タイプ": "Q3_K_M",
+            "ビット/重み": "4.00",
+            "サイズ(GiB)": "3.74",
+            "perplexity変化": "+0.6569",
+            "トークン/秒": "71.68"
+          },
+          {
+            "タイプ": "IQ4_XS",
+            "ビット/重み": "4.46",
+            "サイズ(GiB)": "4.17",
+            "perplexity変化": "—",
+            "トークン/秒": "77.51"
+          },
+          {
+            "タイプ": "Q4_K_M",
+            "ビット/重み": "4.89",
+            "サイズ(GiB)": "4.58",
+            "perplexity変化": "+0.1754",
+            "トークン/秒": "71.93"
+          },
+          {
+            "タイプ": "Q5_K_M",
+            "ビット/重み": "5.70",
+            "サイズ(GiB)": "5.33",
+            "perplexity変化": "+0.0569",
+            "トークン/秒": "67.23"
+          },
+          {
+            "タイプ": "Q6_K",
+            "ビット/重み": "6.56",
+            "サイズ(GiB)": "6.14",
+            "perplexity変化": "+0.0217",
+            "トークン/秒": "58.67"
+          },
+          {
+            "タイプ": "Q8_0",
+            "ビット/重み": "8.50",
+            "サイズ(GiB)": "7.95",
+            "perplexity変化": "+0.0026",
+            "トークン/秒": "50.93"
+          },
+          {
+            "タイプ": "F16",
+            "ビット/重み": "16.00",
+            "サイズ(GiB)": "14.96",
+            "perplexity変化": "ref.",
+            "トークン/秒": "29.17"
+          }
+        ],
+        "columns": [
+          "タイプ",
+          "ビット/重み",
+          "サイズ(GiB)",
+          "perplexity変化",
+          "トークン/秒"
+        ],
+        "note": "ビット/重み、サイズ、トークン/秒：llama.cpp quantize README、Llama 3.1 8B（128トークンのテキスト生成。READMEはハードウェアを明記していません）。perplexity変化：quantize.cppのLlama-3-8Bに関する注記。「—」＝記載なし、「基準」＝基準形式（F16はMistral-7Bに対する値）。変化が小さいほど元に近い値です。"
+      },
+      "speed": {
+        "id": "speed",
+        "title": "量子化で速度は変わるか",
+        "items": [
+          "**はい、llama.cppの表では変わります：** READMEの環境（詳細は記載なし）で、テキスト生成は79.85トークン/秒（Q2_K）から71.93（Q4_K_M）、50.93（Q8_0）、29.17（F16）へ下がります。",
+          "**プロンプト処理は差が小さい：** 同じ表では、512トークンで全タイプとも709〜923トークン/秒です。",
+          "**当サイトの解釈：** 1トークン生成するたびに重みをメモリから読むため、ファイルが小さいほど速くなる傾向があります。ただし順序は厳密ではなく、Q3_K_L（69.38）はQ4_K_S（76.71）より遅いので、タイプごとのカーネルも影響します。",
+          "**お使いのハードウェアでは異なります。** 1回の参考実行として見てください。保証ではありません。"
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "レベルの選び方",
+        "items": [
+          "**手順1、メモリに収める：** ファイルサイズは、おおよそパラメータ数×ビット/重み÷8です（当サイトの計算）。8BパラメータのQ4_K_Mなら約4.6 GiB（4.9 GB）で、表の4.58 GiBに近い値です。",
+          "**手順2、コンテキスト分を残す：** K/Vキャッシュと実行環境には、ファイルとは別にメモリが必要です。",
+          "**手順3、収まる最大のタイプを選ぶ：** Q4_K_Mより上では、段階が上がるごとにメモリが増え、perplexity変化が小さくなります（Q5_K_M +0.0569、Q6_K +0.0217、Q8_0 +0.0026）。",
+          "**手順4、やむを得ない場合を除き4ビット未満は避ける：** Q3_K_MとQ2_Kはテストモデルで変化がはるかに大きくなります。ビット数が少なくても大きいモデルが小さいモデルを上回る可能性があるため、自分の用途で両方試してください。",
+          "**手順5、自分の用途で試す：** perplexityは文章予測を測るもので、コーディング、数学、ツール利用は測りません。"
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ、MXFP4、NVFP4",
+        "items": [
+          "**IQタイプ：** llama.cppはIQ1〜IQ4のバリアントを挙げています。READMEの表ではIQ4_XSは4.46ビット/重み、4.17 GiBで、サイズはQ3_K_MとQ4_K_Mの間です。perplexityの値は記載がないため、当サイトも示しません。",
+          "**MXFP4：** Ollamaのライブラリページによると、gpt-ossはMixture-of-Expertsの重みをパラメータあたり4.25ビットのMXFP4で公開されました。llama.cppにはこうしたモデル向けのMXFP4_MOEというファイルタイプがあります。",
+          "**NVFP4：** llama.cppはNVFP4ファイルタイプを挙げており、Ollamaはqwen3.6にnvfp4とmxfp8のタグを提供しています。公表されたperplexityや速度の数値は見つからなかったため、示しません。",
+          "**ハードウェアの対応状況はさまざまです。** これらの形式を選ぶ前に、モデルの公開元と実行環境を確認してください。"
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "KVキャッシュの量子化",
+        "items": [
+          "**別の設定：** 重みの量子化（ダウンロードするファイル）とK/Vキャッシュの量子化（コンテキスト用メモリ）は独立しています。",
+          "**Ollama：** OllamaのFAQによると、`OLLAMA_KV_CACHE_TYPE`はf16（標準）、q8_0（f16の約半分のメモリ、\"a very small loss in precision\"）、q4_0（約4分の1、\"small-medium loss\"で、大きいコンテキストほど目立つ場合がある）を受け付けます。Flash Attentionが必要で、全モデルに適用されます。",
+          "**llama.cpp：** `--cache-type-k`と`--cache-type-v`は、f32、f16、bf16、f8_e4m3、q8_0、q4_0、q4_1、iq4_nl、q5_0、q5_1を受け付けます。標準はf16です。",
+          "**モデル依存：** Ollamaは、影響はモデルとタスクによって異なり、GQA数が多いモデル（例：Qwen2）は影響が大きい場合があると述べています。"
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "よくある誤解",
+        "items": [
+          "「量子化で速度は変わらない。」llama.cppの表では、同じ環境でもタイプによって生成速度が異なります。",
+          "「4ビットなら常に問題ない。」Llama-3-8BでのQ4_K_Mの変化は小さいですが、1つのモデルと1つの指標の結果です。自分の用途で確認してください。",
+          "「安全のためにQ8が必要。」Q8_0の増加分はそこでは+0.0026ですが、Q4_K_Mの約1.7倍のメモリが必要です。",
+          "「量子化したファイルは元に戻せる。」量子化は情報を捨てるため、F16に再変換しても戻りません。",
+          "「ファイルサイズが必要メモリ。」コンテキスト（K/Vキャッシュ）と実行環境の分が加わります。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "LLM量子化とは何ですか？",
+            "a": "量子化は、モデルの重みをより少ないビット数で保存し、精度をいくらか犠牲にしてファイルサイズとメモリ使用量を減らす手法です。タイプとハードウェアによっては速度も変わります。"
+          },
+          {
+            "q": "どの量子化レベルを使えばよいですか？",
+            "a": "コンテキスト分の余裕を残してメモリに収まる最大のタイプを選びます。出発点にはQ4_K_Mを勧めます。llama.cppの記載では4.89ビット/重み、Llama-3-8Bでperplexity +0.1754です。"
+          },
+          {
+            "q": "量子化で精度は下がりますか？",
+            "a": "はい。llama.cppのLlama-3-8Bに関する注記では、perplexity変化はQ8_0が+0.0026、Q6_Kが+0.0217、Q5_K_Mが+0.0569、Q4_K_Mが+0.1754、Q3_K_Mが+0.6569、Q2_Kが+3.5199です。他のモデルやタスクでは異なる場合があります。"
+          },
+          {
+            "q": "Q4とQ5はどちらが良いですか？",
+            "a": "Q5_K_Mの方がperplexity変化が小さく（+0.0569対+0.1754）、ファイルは大きくなります（Llama 3.1 8Bで5.33対4.58 GiB）。コンテキスト分の余裕を残して収まるなら元に近く、収まらなければQ4_K_Mを使ってください。"
+          },
+          {
+            "q": "Q8は価値がありますか？",
+            "a": "Q8_0は表の中で元に最も近く（+0.0026）、サイズは7.95 GiBでQ4_K_Mの4.58 GiBより大きくなります。メモリに余裕があり、自分のタスクで差が出る場合に限って価値があります。"
+          },
+          {
+            "q": "コーディングにはQ4とQ8のどちらですか？",
+            "a": "コーディング専用の測定はありません。公表されている数値は文章予測の指標であるperplexityです。自分のコーディングタスクを両方のレベルで実行して比べてください。"
+          },
+          {
+            "q": "Q6やQ7はありますか？",
+            "a": "Q6_Kは標準タイプです（6.56ビット/重み、Llama 3.1 8Bで6.14 GiB）。llama.cppにQ7タイプはなく、次の段階はQ8_0です。"
+          },
+          {
+            "q": "IQ、MXFP4、NVFP4とは何ですか？",
+            "a": "IQタイプは低ビット幅向けの非線形形式であるi-quantsです。MXFP4とNVFP4は、llama.cppがファイルタイプとして挙げる4ビット浮動小数点形式です。公表された数値が見つからなかったため、品質や速度の数値は示していません。"
+          },
+          {
+            "q": "量子化はコンテキスト長に影響しますか？",
+            "a": "いいえ。量子化が変えるのは重みであり、モデルが対応する最大コンテキストではありません。コンテキストを保持するK/Vキャッシュは追加のメモリを使い、別に量子化できます。"
+          },
+          {
+            "q": "Q4モデルを元の精度に戻せますか？",
+            "a": "いいえ。量子化は情報を捨てるため、量子化済みファイルをF16に変換しても元の重みは戻りません。llama-quantizeも、量子化済みテンソルの再量子化は品質を大きく下げうると警告しています。"
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "出典",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- ビット/重み、サイズ、速度、70Bのメモリ例（2026-12-11閲覧）。",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- タイプ一覧とLlama-3-8Bのperplexity注記（2026-12-11閲覧）。",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- MXFP4_MOEとNVFP4を含むファイルタイプ（2026-12-11閲覧）。",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- 最新リリースb13171、2026-12-11公開。",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- KVキャッシュ型のオプション（2026-12-11閲覧）。",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- OLLAMA_KV_CACHE_TYPEの値と注記（2026-12-11閲覧）。",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- パラメータあたり4.25ビットのMXFP4（2026-12-11閲覧）。",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- nvfp4とmxfp8のタグ（2026-12-11閲覧）。",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22、2026-12-05リリース。"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4・Q5・Q8の違い：2026年はどの量子化レベルを選ぶべきか",
+      "description": "llama.cppが公表するビット/重み、ファイルサイズ、perplexity変化でQ4_K_M、Q5_K_M、Q6_K、Q8_0、IQ、MXFP4を比較。KVキャッシュの型も解説。",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/ja/local-llms/quantization-levels-comparison",
+      "inLanguage": "ja",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4量子化はローカルLLMにとって最適なバランス点です -- フル精度と比べてVRAM使用量を約87.5%削減しながら、品質低下は約1%に抑えられ、推論は計算ではなくメモリに律速されるため、他のどの量子化レベルと同じ速度で動作します。' },
-            { type: 'plain-terms', text: '量子化は、写真を圧縮するのと同じように、AIモデルを縮小してより少ないメモリに収める技術です。Q4（4ビット）は標準的な選択肢で、品質低下がほとんど気にならない程度でモデルを約4分の1のサイズにします。Q4だけでほぼ同等の品質をはるかに小さいサイズで得られるため、Q5を使う価値はあまりありません。Q8はVRAMに余裕があり、最高の出力品質を求める場合にのみ意味を持ちます。' },
-          ],
-          items: [
-            'Q4(4ビット)が標準選択: VRAM 87%削減、品質損失最小。',
-            'Q5は不要: Q4と同じメモリコスト、品質5%向上のみ。',
-            'Q8: VRAM余裕がある完璧主義者向け。3%品質向上、VRAM3倍。',
-            'Q2/Q3: 極めて低いメモリ(7B を 1GB で)だが、品質低下著しい。',
-            'FP32/FP16: 民生ハードウェアでは不要。本番環境のみ。',
-            '推奨: Llama 3 70B → Q4 (20GB)。Mistral Small → Q4 (3.5GB)。',
-          ],
-        },
-        'what-is-quantization': {
-          id: 'what-is-quantization',
-          title: '量子化とは?',
-          content: '量子化はニューラルネットワークの重みを低精度ビット表現に削減するプロセス。FP32(32ビット浮動小数点)をQ4(4ビット整数)に削減すると、メモリ 8倍削減、推論速度向上。',
-          items: [
-            '**FP32(完全精度):** 各重み 32ビット。メモリ多。精度最高。民生ハード不適。',
-            '**FP16(半精度):** 各重み 16ビット。メモリ 50%削減。品質わずか低下。',
-            '**Q8(8ビット):** 各重み 8ビット。メモリ 75%削減。品質わずか低下(<1%)。',
-            '**Q6(6ビット):** 各重み 6ビット。メモリ 81%削減。品質低下(<2%)。',
-            '**Q5(5ビット):** 各重み 5ビット。メモリ 84%削減。品質低下(<3%)。Q4との差なし。',
-            '**Q4(4ビット):** 各重み 4ビット。メモリ 87%削減。品質低下(<5%)。標準選択。',
-            '**Q3(3ビット):** 各重み 3ビット。メモリ 90%削減。品質低下(10-15%)。極限用。',
-            '**Q2(2ビット):** 各重み 2ビット。メモリ 93%削減。品質著しく低下(30%+)。実験的。',
-          ],
-        },
-        'comparison-table': {
-          id: 'comparison-table',
-          title: '各量子化レベルの比較表',
-          content: 'Llama 3 70B(FP16基準 140GB)をベースに、メモリとスピードを推定。',
-          columns: ['レベル', 'メモリ(GB)', 'メモリ削減', 'Token/s', '品質低下', '推奨用途'],
-          rows: [
-            { 'レベル': 'FP32', 'メモリ(GB)': '280', 'メモリ削減': '0%', 'Token/s': '8', '品質低下': '0%', '推奨用途': '研究/精密計算' },
-            { 'レベル': 'FP16', 'メモリ(GB)': '140', 'メモリ削減': '50%', 'Token/s': '12', '品質低下': '<1%', '推奨用途': '高精度必須' },
-            { 'レベル': 'Q8', 'メモリ(GB)': '35', 'メモリ削減': '75%', 'Token/s': '25', '品質低下': '<1%', '推奨用途': 'VRAM余裕あり' },
-            { 'レベル': 'Q6', 'メモリ(GB)': '27', 'メモリ削減': '81%', 'Token/s': '28', '品質低下': '<2%', '推奨用途': 'バランス型' },
-            { 'レベル': 'Q5', 'メモリ(GB)': '22', 'メモリ削減': '84%', 'Token/s': '30', '品質低下': '<3%', '推奨用途': 'Q4と差なし' },
-            { 'レベル': 'Q4', 'メモリ(GB)': '18', 'メモリ削減': '87%', 'Token/s': '32', '品質低下': '<5%', '推奨用途': '標準選択' },
-            { 'レベル': 'Q3', 'メモリ(GB)': '14', 'メモリ削減': '90%', 'Token/s': '35', '品質低下': '10-15%', '推奨用途': '低メモリ' },
-            { 'レベル': 'Q2', 'メモリ(GB)': '11', 'メモリ削減': '93%', 'Token/s': '38', '品質低下': '30%+', '推奨用途': '極限' },
-          ],
-        },
-        'which-to-choose': {
-          id: 'which-to-choose',
-          title: 'どのレベルを選ぶ?',
-          items: [
-            '**Q4推奨(標準):** Llama 3/4 70B、Mistral 12B以上、Qwen 14B+。メモリ削減と品質のバランス最高。',
-            '**Q8選択:** RTX 4090(24GB)で余裕、品質重視。Llama 3 70Bなら 35GBで余裕。',
-            '**Q6選択:** RTX 4080(12GB)では 27GBで足りず。Q6 27GBもギリギリ。回避推奨。',
-            '**Q5選択:** Q4 18GBと同品質、メモリ 22GB。選ぶ理由なし。Q4使用。',
-            '**Q3選択:** RTX 4060(8GB)で7Bモデル軽くするため。品質低下(10-15%)受入可なら。',
-            '**Q2選択:** 1GBメモリ搭載古いPCで実験。品質低下(30%)著しいが、LLM「動作」確認可。',
-            '**FP16選択:** 高精度必須(医療、法務)、メモリ充分(140GB+)。RTX 5090 2台。',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'よくあるご質問',
-          faqs: [
-            { q: 'Q4とQ5、どちらを選ぶ?', a: 'Q4を選ぶ。Q5はメモリ(22GB)多いのに、品質向上(5%)わずか。コストに見合わない。' },
-            { q: 'Q4の品質低下は感知できるか?', a: 'ほぼ不可。ユーザーテストでもQ4/Q6同等と評価。テキスト生成は品質5%低下で知覚困難。' },
-            { q: 'Q3は本当に使える?', a: '7B軽いモデルなら可(1.7GB)。70Bは品質低下(10-15%)著しく、テキスト途中で崩壊リスク。' },
-            { q: 'Ollama Q4_K_M vs Q4_0 差は?', a: 'Q4_K_M: より良い量子化。推奨。Q4_0: 高速だが品質低。GGUFが新しければ K_M。' },
-            { q: 'FP32/FP16、いつ必要?', a: 'ほぼ不要。研究論文、医療診断、法務のみ。ホビーユースはQ4で十分。' },
-            { q: '量子化は可逆?', a: 'いいえ。Q4で圧縮したら、元の精度戻せない。必要なら FP16 元モデル保持。' },
-            { q: 'グラフィックスGPU量子化できるか?', a: 'いいえ。量子化は重みのみ。GPU(RTX)は変わらず。CPU/メモリ削減の話。' },
-            { q: 'ローカル量子化ツール何使う?', a: 'llama.cpp が標準。Ollama も簡便。custom-gptqは古い。llama.cpp推奨。' },
-            { q: 'Q4とFP16、推論速度差は?', a: '約2-3倍高速(Q4)。メモリ帯域幅狭い(4ビット)ため、キャッシュ効率良好。' },
-          ],
-        },
-        'relatedReading': {
-          id: 'related-reading',
-          title: '関連記事',
-          items: [
-            '[VRAM要件ガイド](/ja/local-llms/how-much-vram-local-llm)',
-            'Llama 3 vs Mistral',
-            '[ローカルLLMハードウェア](/ja/local-llms/local-llm-hardware-guide)',
-          ],
-        },
-        'sources': {
-          id: 'sources',
-          title: '情報源',
-          items: [
-            'llama.cpp GGUF量子化ドキュメント',
-            'Meta Llama 3/4 公式モデルカード',
-            'GPTQ量子化研究論文 (Xiao et al., 2023)',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Q4 vs Q5 vs Q8: どの量子化レベルを使用する?',
-        'description': 'GGUF量子化完全比較: Q2、Q3、Q4、Q5、Q6、Q8。精度、遅延、メモリトレードオフをマスター。ローカルLLM性能最適化。',
-        'url': 'https://www.promptquorum.com/ja/local-llms/quantization-levels-comparison',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Q4とQ5、どちらを選ぶ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4を選ぶ。Q5はメモリ(22GB)多いのに、品質向上(5%)わずか。コストに見合わない。' } },
-          { '@type': 'Question', 'name': 'Q4の品質低下は感知できるか?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ほぼ不可。ユーザーテストでもQ4/Q6同等と評価。テキスト生成は品質5%低下で知覚困難。' } },
-          { '@type': 'Question', 'name': 'Q3は本当に使える?', 'acceptedAnswer': { '@type': 'Answer', 'text': '7B軽いモデルなら可(1.7GB)。70Bは品質低下(10-15%)著しく、テキスト途中で崩壊リスク。' } },
-          { '@type': 'Question', 'name': 'Ollama Q4_K_M vs Q4_0 差は?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M: より良い量子化。推奨。Q4_0: 高速だが品質低。GGUFが新しければ K_M。' } },
-          { '@type': 'Question', 'name': 'FP32/FP16、いつ必要?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ほぼ不要。研究論文、医療診断、法務のみ。ホビーユースはQ4で十分。' } },
-          { '@type': 'Question', 'name': '量子化は可逆?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'いいえ。Q4で圧縮したら、元の精度戻せない。必要なら FP16 元モデル保持。' } },
-          { '@type': 'Question', 'name': 'グラフィックスGPU量子化できるか?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'いいえ。量子化は重みのみ。GPU(RTX)は変わらず。CPU/メモリ削減の話。' } },
-          { '@type': 'Question', 'name': 'ローカル量子化ツール何使う?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'llama.cpp が標準。Ollama も簡便。custom-gptqは古い。llama.cpp推奨。' } },
-          { '@type': 'Question', 'name': 'Q4とFP16、推論速度差は?', 'acceptedAnswer': { '@type': 'Answer', 'text': '約2-3倍高速(Q4)。メモリ帯域幅狭い(4ビット)ため、キャッシュ効率良好。' } },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    zh: {
-      freshness_tier: 'monthly',
-      designSkin: 'hub',
-      theme: '按用途分类的模型',
-      title: 'Q4 vs Q5 vs Q8: 应该使用哪个量子化级别?',
-      seoTitle: 'Q4 vs Q5 vs Q8: 本地LLM最优量子化级别2026',
-      intro: '**Q4(4比特)是最佳平衡: 节省87% VRAM，质量损失不可感知。** Q5基本不必要(仅5%质量改进，与Q4相同VRAM成本)，Q8适合拥有剩余VRAM的完美主义者。FP32(完整精度)永远不需要消费级硬件推理。',
-      metaDescription: 'GGUF量子化完整比较: Q2、Q3、Q4、Q5、Q6、Q8、FP32。精度、延迟、内存权衡。本地LLM性能优化。',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-zh.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4(4比特)是最佳平衡: 节省87% VRAM，质量损失不可感知。Q5基本不必要(仅5%质量改进，与Q4相同VRAM成本)，Q8适合拥有剩余VRAM的完美主义者。**',
-      audience: '使用Ollama或LM Studio优化本地LLM工作流的开发者',
-      readTime: '8分钟',
-      educationalLevel: 'Intermediate',
-      primaryTerm: '量子化',
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LLM量化级别: Q4 vs Q5 vs Q8对比',
-        description: '按VRAM占用、质量损失、速度和推荐用例对比LLM量化级别。',
-        inLanguage: 'zh',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32(32位全精度)', description: 'Llama 3 70B需要280GB VRAM。基准质量。速度相同。消费级硬件上永远不实用。' },
-          { '@type': 'ListItem', position: 2, name: 'Q8(8位量化)', description: 'Llama 3 70B需要140GB VRAM。相较FP32质量损失-0.05%。速度相同。适合32GB以上VRAM且对精度要求高的任务。' },
-          { '@type': 'ListItem', position: 3, name: 'Q5(5位量化)', description: 'Llama 3 70B需要88GB VRAM。质量损失-0.5%。死区：相同VRAM下Q4搭配稍大模型效果更好。' },
-          { '@type': 'ListItem', position: 4, name: 'Q4(4位量化)', description: 'Llama 3 70B需要70GB VRAM。MMLU质量损失-1.2%。行业标准。可在RTX 4090上运行。所有用例的推荐默认选项。' },
-          { '@type': 'ListItem', position: 5, name: 'Q3(3位量化)', description: 'Llama 3 70B需要53GB VRAM。质量损失-3.7%。仅在Q4导致内存不足错误时作为VRAM节省方案使用。' },
-          { '@type': 'ListItem', position: 6, name: 'Q2(2位量化)', description: 'Llama 3 70B需要35GB VRAM。质量损失-10%。最后手段。在大多数任务上质量下降明显。' },
-        ],
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LLM量子化とは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "量子化は、モデルの重みをより少ないビット数で保存し、精度をいくらか犠牲にしてファイルサイズとメモリ使用量を減らす手法です。タイプとハードウェアによっては速度も変わります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どの量子化レベルを使えばよいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "コンテキスト分の余裕を残してメモリに収まる最大のタイプを選びます。出発点にはQ4_K_Mを勧めます。llama.cppの記載では4.89ビット/重み、Llama-3-8Bでperplexity +0.1754です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "量子化で精度は下がりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。llama.cppのLlama-3-8Bに関する注記では、perplexity変化はQ8_0が+0.0026、Q6_Kが+0.0217、Q5_K_Mが+0.0569、Q4_K_Mが+0.1754、Q3_K_Mが+0.6569、Q2_Kが+3.5199です。他のモデルやタスクでは異なる場合があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4とQ5はどちらが良いですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_Mの方がperplexity変化が小さく（+0.0569対+0.1754）、ファイルは大きくなります（Llama 3.1 8Bで5.33対4.58 GiB）。コンテキスト分の余裕を残して収まるなら元に近く、収まらなければQ4_K_Mを使ってください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q8は価値がありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0は表の中で元に最も近く（+0.0026）、サイズは7.95 GiBでQ4_K_Mの4.58 GiBより大きくなります。メモリに余裕があり、自分のタスクで差が出る場合に限って価値があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "コーディングにはQ4とQ8のどちらですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "コーディング専用の測定はありません。公表されている数値は文章予測の指標であるperplexityです。自分のコーディングタスクを両方のレベルで実行して比べてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q6やQ7はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_Kは標準タイプです（6.56ビット/重み、Llama 3.1 8Bで6.14 GiB）。llama.cppにQ7タイプはなく、次の段階はQ8_0です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "IQ、MXFP4、NVFP4とは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IQタイプは低ビット幅向けの非線形形式であるi-quantsです。MXFP4とNVFP4は、llama.cppがファイルタイプとして挙げる4ビット浮動小数点形式です。公表された数値が見つからなかったため、品質や速度の数値は示していません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "量子化はコンテキスト長に影響しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。量子化が変えるのは重みであり、モデルが対応する最大コンテキストではありません。コンテキストを保持するK/Vキャッシュは追加のメモリを使い、別に量子化できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4モデルを元の精度に戻せますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。量子化は情報を捨てるため、量子化済みファイルをF16に変換しても元の重みは戻りません。llama-quantizeも、量子化済みテンソルの再量子化は品質を大きく下げうると警告しています。"
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "llama.cppの量子化タイプ比較",
+      "inLanguage": "ja",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16ビット/重み、2.95 GiB（Llama 3.1 8B）、perplexity変化+3.5199（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00ビット/重み、3.74 GiB（Llama 3.1 8B）、perplexity変化+0.6569（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46ビット/重み、4.17 GiB（Llama 3.1 8B）、perplexity変化—（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89ビット/重み、4.58 GiB（Llama 3.1 8B）、perplexity変化+0.1754（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70ビット/重み、5.33 GiB（Llama 3.1 8B）、perplexity変化+0.0569（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56ビット/重み、6.14 GiB（Llama 3.1 8B）、perplexity変化+0.0217（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50ビット/重み、7.95 GiB（Llama 3.1 8B）、perplexity変化+0.0026（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00ビット/重み、14.96 GiB（Llama 3.1 8B）、perplexity変化ref.（Llama-3-8B）。"
+        }
+      ]
+    }
+  },
+  zh: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4、Q5还是Q8：2026年该选哪个量化等级？",
+    "seoTitle": "Q4、Q5、Q8量化对比：体积、质量、速度（2026）",
+    "intro": "**Q4_K_M是常见的起点：llama.cpp自己的表格给出它在Llama-3-8B上为4.89比特每权重、困惑度+0.1754，而Q8_0在8.50比特时仅增加+0.0026。** 低于4比特后质量损失迅速增大（Q2_K：+3.5199），速度也因类型而异，因此请选择内存能容纳的最大类型。",
+    "metaDescription": "依据llama.cpp公布的每权重比特数、文件大小和困惑度变化，对比Q4_K_M、Q5_K_M、Q6_K、Q8_0、IQ和MXFP4，并说明KV缓存类型。",
+    "heroImage": "/images/quantization-levels-comparison-hero-zh.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_M是常见的起点：llama.cpp自己的表格给出它在Llama-3-8B上为4.89比特每权重、困惑度+0.1754，而Q8_0在8.50比特时仅增加+0.0026。** 低于4比特后质量损失迅速增大（Q2_K：+3.5199），速度也因类型而异，因此请选择内存能容纳的最大类型。",
+    "readTime": "阅读约8分钟",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "什么是LLM量化？",
+        "anchor": "#featured-snippet"
       },
-      toc: [
-        { label: '总结', anchor: '#key-takeaways' },
-        { label: '量子化是什么?', anchor: '#what-is-quantization' },
-        { label: '量子化级别比较表', anchor: '#comparison-table' },
-        { label: '应该选择哪个级别?', anchor: '#which-to-choose' },
-        { label: '常见问题', anchor: '#faq' },
+      {
+        "label": "核心要点",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "速览",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "量化类型对比",
+        "anchor": "#levels"
+      },
+      {
+        "label": "量化会改变速度吗？",
+        "anchor": "#speed"
+      },
+      {
+        "label": "如何选择等级",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ、MXFP4与NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "KV缓存量化",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "常见误解",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "#faq"
+      },
+      {
+        "label": "来源",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "什么是LLM量化？",
+        "content": "LLM量化是用更少的比特数存储模型权重，以牺牲一定精度为代价，缩小文件体积和所需内存。",
+        "items": [
+          "**Q4_0、Q8_0：** 简单的分块格式；数字是名义位宽。",
+          "**Q3_K_M、Q4_K_M、Q5_K_M、Q6_K：** K-quants，混合精度方案；S、M、L分别表示小、中、大变体。",
+          "**IQ4_XS、IQ3_M、IQ2_S：** i-quants，为更少比特数设计的非线性格式；重要性矩阵（imatrix）可以减小其精度损失。",
+          "**MXFP4、NVFP4：** llama.cpp列为文件类型的4比特浮点格式（MXFP4_MOE、NVFP4）。"
+        ],
+        "note": "对于内存有限的机器，我们建议从Q4_K_M开始。"
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "核心要点",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "按llama.cpp公布的数据，Q4_K_M在4.89比特每权重时于Llama-3-8B上的困惑度为+0.1754，Q8_0在8.50比特时为+0.0026，Q2_K为+3.5199；因此一个合理的经验法则是：在给上下文留出空间的前提下，选择内存能容纳的最大等级。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "量化就像压缩照片，让模型占用更少内存。4比特版本比原模型小得多，在测试模型上测得的质量变化很小；降到2比特则损失大得多。困惑度衡量的是文本预测，所以请在自己的任务上测试。"
+          }
+        ],
+        "items": [
+          "**Q4_K_M：** 4.89比特每权重，Llama 3.1 8B为4.58 GiB，困惑度+0.1754（llama.cpp）。",
+          "**Q5_K_M与Q6_K：** 5.70和6.56比特每权重时，困惑度分别为+0.0569和+0.0217。",
+          "**Q8_0：** 8.50比特每权重，困惑度+0.0026；文件约为Q4_K_M的1.7倍。",
+          "**低于4比特：** 同一测试模型上，Q3_K_M增加+0.6569，Q2_K增加+3.5199。",
+          "**速度不同：** 在llama.cpp的表中，文本生成速度在一套未具名的配置上从29.17词元/秒（F16）到79.85（Q2_K）不等。",
+          "**测试模型不同：** 大小来自Llama 3.1 8B，困惑度来自Llama-3-8B；请不要当作同一个实验来读。",
+          "**我们的计算：** Llama 3.1 70B在Q4_K_M下为43.1 GB，原始大小为280.9 GB，约小85%。"
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "速览",
+        "items": [
+          "**Q4_K_M：** 4.89比特每权重，4.58 GiB（Llama 3.1 8B），困惑度+0.1754（Llama-3-8B）。",
+          "**Q8_0：** 8.50比特每权重，7.95 GiB，困惑度+0.0026。",
+          "**Q2_K：** 3.16比特每权重，2.95 GiB，困惑度+3.5199。",
+          "**70B示例：** Q4_K_M为43.1 GB，原始为280.9 GB（llama.cpp README，Llama 3.1）。",
+          "**K/V缓存：** Ollama默认为f16；q8_0约用一半内存，q4_0约用四分之一。"
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "量化类型对比",
+        "rows": [
+          {
+            "类型": "Q2_K",
+            "比特/权重": "3.16",
+            "大小(GiB)": "2.95",
+            "困惑度变化": "+3.5199",
+            "词元/秒": "79.85"
+          },
+          {
+            "类型": "Q3_K_M",
+            "比特/权重": "4.00",
+            "大小(GiB)": "3.74",
+            "困惑度变化": "+0.6569",
+            "词元/秒": "71.68"
+          },
+          {
+            "类型": "IQ4_XS",
+            "比特/权重": "4.46",
+            "大小(GiB)": "4.17",
+            "困惑度变化": "—",
+            "词元/秒": "77.51"
+          },
+          {
+            "类型": "Q4_K_M",
+            "比特/权重": "4.89",
+            "大小(GiB)": "4.58",
+            "困惑度变化": "+0.1754",
+            "词元/秒": "71.93"
+          },
+          {
+            "类型": "Q5_K_M",
+            "比特/权重": "5.70",
+            "大小(GiB)": "5.33",
+            "困惑度变化": "+0.0569",
+            "词元/秒": "67.23"
+          },
+          {
+            "类型": "Q6_K",
+            "比特/权重": "6.56",
+            "大小(GiB)": "6.14",
+            "困惑度变化": "+0.0217",
+            "词元/秒": "58.67"
+          },
+          {
+            "类型": "Q8_0",
+            "比特/权重": "8.50",
+            "大小(GiB)": "7.95",
+            "困惑度变化": "+0.0026",
+            "词元/秒": "50.93"
+          },
+          {
+            "类型": "F16",
+            "比特/权重": "16.00",
+            "大小(GiB)": "14.96",
+            "困惑度变化": "ref.",
+            "词元/秒": "29.17"
+          }
+        ],
+        "columns": [
+          "类型",
+          "比特/权重",
+          "大小(GiB)",
+          "困惑度变化",
+          "词元/秒"
+        ],
+        "note": "每权重比特数、大小和词元/秒：llama.cpp quantize README，Llama 3.1 8B（128词元文本生成；README未说明硬件）。困惑度变化：quantize.cpp中针对Llama-3-8B的注释；“—”＝未列出数值，“基准”＝基准格式（F16是相对Mistral-7B列出的）。变化越小越接近原始模型。"
+      },
+      "speed": {
+        "id": "speed",
+        "title": "量化会改变速度吗？",
+        "items": [
+          "**会，在llama.cpp的表中：** 在README的配置（未说明）上，文本生成速度从79.85词元/秒（Q2_K）降到71.93（Q4_K_M）、50.93（Q8_0）和29.17（F16）。",
+          "**提示词处理差异较小：** 同一张表中，512词元时各类型为709到923词元/秒。",
+          "**我们的解读：** 生成每个词元都要从内存读取权重，所以文件越小往往生成越快。但顺序并不严格：Q3_K_L（69.38）比Q4_K_S（76.71）慢，说明每种类型的内核也有影响。",
+          "**你的硬件会有差异。** 请把它当作一次参考运行，而不是承诺。"
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "如何选择等级",
+        "items": [
+          "**步骤1，先放得进内存：** 文件大小约等于参数量×每权重比特数÷8（我们的计算）。8B参数在Q4_K_M下约为4.6 GiB（4.9 GB），与表中的4.58 GiB接近。",
+          "**步骤2，给上下文留空间：** K/V缓存和运行环境需要在文件之外额外占用内存。",
+          "**步骤3，选能放下的最大类型：** 从Q4_K_M往上，每升一级都更占内存，也使困惑度变化更小（Q5_K_M +0.0569，Q6_K +0.0217，Q8_0 +0.0026）。",
+          "**步骤4，除非迫不得已，避免低于4比特：** 在测试模型上，Q3_K_M和Q2_K的变化大得多。比特更少的大模型也许仍能胜过比特更多的小模型，所以请在自己的任务上两者都测试。",
+          "**步骤5，测试自己的任务：** 困惑度衡量文本预测，而不是编程、数学或工具调用。"
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ、MXFP4与NVFP4",
+        "items": [
+          "**IQ类型：** llama.cpp列出了IQ1到IQ4的变体。README表格中，IQ4_XS为4.46比特每权重、4.17 GiB，大小介于Q3_K_M和Q4_K_M之间；表中没有它的困惑度数值，因此我们也不给出。",
+          "**MXFP4：** 根据Ollama库页面，gpt-oss发布时其混合专家权重采用每参数4.25比特的MXFP4；llama.cpp为这类模型列有MXFP4_MOE文件类型。",
+          "**NVFP4：** llama.cpp列有NVFP4文件类型，Ollama为qwen3.6提供nvfp4和mxfp8标签。我们没有找到它们公布的困惑度或速度数据，因此不给出数值。",
+          "**硬件支持各不相同。** 选择这些格式之前，请先查看模型发布方和你的运行环境。"
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "KV缓存量化",
+        "items": [
+          "**独立设置：** 权重量化（你下载的文件）与K/V缓存量化（上下文占用的内存）互相独立。",
+          "**Ollama：** 根据Ollama FAQ，`OLLAMA_KV_CACHE_TYPE`接受f16（默认）、q8_0（约为f16一半的内存，\"a very small loss in precision\"）和q4_0（约四分之一，\"small-medium loss\"，在较大上下文下可能更明显）。它需要Flash Attention，并对所有模型生效。",
+          "**llama.cpp：** `--cache-type-k`和`--cache-type-v`接受f32、f16、bf16、f8_e4m3、q8_0、q4_0、q4_1、iq4_nl、q5_0和q5_1；默认为f16。",
+          "**取决于模型：** Ollama指出，影响取决于模型和任务，GQA数量较高的模型（例如Qwen2）可能受影响更大。"
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "常见误解",
+        "items": [
+          "“量化不会改变速度。”在llama.cpp的表中，同一配置下不同类型的生成速度并不相同。",
+          "“4比特总是够用。”Q4_K_M在Llama-3-8B上测得的变化很小，但这只是一个模型、一项指标；请检查自己的任务。",
+          "“为了稳妥需要Q8。”Q8_0在那里只增加+0.0026的困惑度，但所需内存约为Q4_K_M的1.7倍。",
+          "“量化后的文件可以还原。”量化会丢弃信息；转换回F16也无法找回。",
+          "“文件大小就是所需内存。”上下文（K/V缓存）和运行环境还要额外占用。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "什么是LLM量化？",
+            "a": "量化是用更少的比特数存储模型权重，以牺牲一定精度为代价减小文件体积和内存占用。速度也可能随类型和硬件而变化。"
+          },
+          {
+            "q": "我应该使用哪个量化等级？",
+            "a": "选择在为上下文留出空间的前提下内存能容纳的最大类型。我们建议从Q4_K_M开始：llama.cpp列出它在Llama-3-8B上为4.89比特每权重、困惑度+0.1754。"
+          },
+          {
+            "q": "量化会降低精度吗？",
+            "a": "会。在llama.cpp针对Llama-3-8B的注释中，困惑度变化为：Q8_0为+0.0026，Q6_K为+0.0217，Q5_K_M为+0.0569，Q4_K_M为+0.1754，Q3_K_M为+0.6569，Q2_K为+3.5199。其他模型和任务可能不同。"
+          },
+          {
+            "q": "Q4和Q5哪个更好？",
+            "a": "Q5_K_M的困惑度变化更小（+0.0569对+0.1754），文件更大（Llama 3.1 8B为5.33对4.58 GiB）。如果它在留出上下文空间后仍放得下，就更接近原始模型；放不下则使用Q4_K_M。"
+          },
+          {
+            "q": "Q8值得用吗？",
+            "a": "Q8_0在表中最接近原始模型（+0.0026），大小为7.95 GiB，而Q4_K_M为4.58 GiB。只有在你内存充裕且自己的任务确实显示出差异时才值得。"
+          },
+          {
+            "q": "写代码该用Q4还是Q8？",
+            "a": "我们没有针对编程的测量。已公布的数据是困惑度，即文本预测指标；请在两个等级下运行你自己的编程任务并比较。"
+          },
+          {
+            "q": "有Q6或Q7吗？",
+            "a": "Q6_K是标准类型（6.56比特每权重，Llama 3.1 8B为6.14 GiB）。llama.cpp没有列出Q7类型；再往上一级是Q8_0。"
+          },
+          {
+            "q": "IQ、MXFP4和NVFP4是什么意思？",
+            "a": "IQ类型是i-quants，适用于低位宽的非线性格式。MXFP4和NVFP4是llama.cpp列为文件类型的4比特浮点格式。由于没有找到已公布的数据，我们不给出它们的质量或速度数值。"
+          },
+          {
+            "q": "量化会影响上下文长度吗？",
+            "a": "不会。量化改变的是权重，而不是模型支持的最大上下文。保存上下文的K/V缓存要额外占用内存，并且可以单独量化。"
+          },
+          {
+            "q": "能把Q4模型恢复到完整精度吗？",
+            "a": "不能。量化会丢弃信息，因此把量化文件转换回F16并不能恢复原始权重。llama-quantize还警告，对已量化的张量再次量化可能严重降低质量。"
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- 每权重比特数、大小、速度和70B内存示例（2026-12-11查阅）。",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- 类型列表和Llama-3-8B的困惑度注释（2026-12-11查阅）。",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- 包括MXFP4_MOE和NVFP4在内的文件类型（2026-12-11查阅）。",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- 最新版本b13171，发布于2026-12-11。",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- KV缓存类型选项（2026-12-11查阅）。",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- OLLAMA_KV_CACHE_TYPE的取值与说明（2026-12-11查阅）。",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- 每参数4.25比特的MXFP4（2026-12-11查阅）。",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- nvfp4和mxfp8标签（2026-12-11查阅）。",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22，发布于2026-12-05。"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4、Q5还是Q8：2026年该选哪个量化等级？",
+      "description": "依据llama.cpp公布的每权重比特数、文件大小和困惑度变化，对比Q4_K_M、Q5_K_M、Q6_K、Q8_0、IQ和MXFP4，并说明KV缓存类型。",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/zh/local-llms/quantization-levels-comparison",
+      "inLanguage": "zh",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4量化是本地LLM的最佳平衡点——与全精度相比可减少约87.5%的显存占用，质量损失仅约1%，并且由于推理受内存限制而非算力限制，其运行速度与其他任何量化级别相同。' },
-            { type: 'plain-terms', text: '量化会缩小AI模型的体积，使其占用更少的内存，类似于压缩一张照片。Q4（4比特）是标准选择：它能让模型缩小约4倍，而质量损失几乎察觉不到。Q5其实并不太值得使用，因为Q4已经能以小得多的体积获得几乎同等的质量，而Q8只有在您显存充裕且追求最佳输出时才有意义。' },
-          ],
-          items: [
-            'Q4(4比特)标准选择: VRAM节省87%，质量损失最小。',
-            'Q5不必要: 与Q4相同内存成本，仅5%质量改进。',
-            'Q8: 拥有剩余VRAM的完美主义者。3%质量改进，VRAM增加3倍。',
-            'Q2/Q3: 极低内存(7B模型1GB)但质量严重下降。',
-            'FP32/FP16: 消费级硬件不需要。仅生产使用。',
-            '推荐: Llama 3 70B → Q4 (20GB)。Mistral Small → Q4 (3.5GB)。',
-          ],
-        },
-        'what-is-quantization': {
-          id: 'what-is-quantization',
-          title: '量子化是什么?',
-          content: '量子化是将神经网络权重减少到低精度比特表示的过程。从FP32(32比特浮点)减少到Q4(4比特整数)会导致内存减少8倍，推理速度提高。',
-          items: [
-            '**FP32(完整精度):** 每个权重32比特。内存多。精度最高。不适合消费级硬件。',
-            '**FP16(半精度):** 每个权重16比特。内存减少50%。质量损失微小。',
-            '**Q8(8比特):** 每个权重8比特。内存减少75%。质量损失微小(<1%)。',
-            '**Q6(6比特):** 每个权重6比特。内存减少81%。质量损失(<2%)。',
-            '**Q5(5比特):** 每个权重5比特。内存减少84%。质量损失(<3%)。与Q4无差异。',
-            '**Q4(4比特):** 每个权重4比特。内存减少87%。质量损失(<5%)。标准选择。',
-            '**Q3(3比特):** 每个权重3比特。内存减少90%。质量损失(10-15%)。极限用途。',
-            '**Q2(2比特):** 每个权重2比特。内存减少93%。质量严重下降(30%+)。实验性。',
-          ],
-        },
-        'comparison-table': {
-          id: 'comparison-table',
-          title: '量子化级别比较表',
-          content: '基于Llama 3 70B(FP16基准140GB)，内存和速度为估计值。',
-          columns: ['级别', '内存(GB)', '内存节省', 'Token/s', '质量损失', '推荐用途'],
-          rows: [
-            { '级别': 'FP32', '内存(GB)': '280', '内存节省': '0%', 'Token/s': '8', '质量损失': '0%', '推荐用途': '研究/精密计算' },
-            { '级别': 'FP16', '内存(GB)': '140', '内存节省': '50%', 'Token/s': '12', '质量损失': '<1%', '推荐用途': '高精度必需' },
-            { '级别': 'Q8', '内存(GB)': '35', '内存节省': '75%', 'Token/s': '25', '质量损失': '<1%', '推荐用途': 'VRAM充足' },
-            { '级别': 'Q6', '内存(GB)': '27', '内存节省': '81%', 'Token/s': '28', '质量损失': '<2%', '推荐用途': '平衡型' },
-            { '级别': 'Q5', '内存(GB)': '22', '内存节省': '84%', 'Token/s': '30', '质量损失': '<3%', '推荐用途': '与Q4相同' },
-            { '级别': 'Q4', '内存(GB)': '18', '内存节省': '87%', 'Token/s': '32', '质量损失': '<5%', '推荐用途': '标准选择' },
-            { '级别': 'Q3', '内存(GB)': '14', '内存节省': '90%', 'Token/s': '35', '质量损失': '10-15%', '推荐用途': '低内存' },
-            { '级别': 'Q2', '内存(GB)': '11', '内存节省': '93%', 'Token/s': '38', '质量损失': '30%+', '推荐用途': '极限' },
-          ],
-        },
-        'which-to-choose': {
-          id: 'which-to-choose',
-          title: '应该选择哪个级别?',
-          items: [
-            '**Q4推荐(标准):** Llama 3/4 70B、Mistral 12B+、Qwen 14B+。内存节省和质量平衡最佳。',
-            '**Q8选择:** RTX 4090(24GB)有余裕，注重质量。Llama 3 70B则35GB仍有余裕。',
-            '**Q6选择:** RTX 4080(12GB)用27GB几乎满载。避免推荐。',
-            '**Q5选择:** 与Q4(18GB)相同质量，内存22GB。无选择理由。使用Q4。',
-            '**Q3选择:** RTX 4060(8GB)压缩7B模型。质量下降(10-15%)可接受时。',
-            '**Q2选择:** 1GB内存老旧PC实验。质量下降(30%)严重但可"运行"验证。',
-            '**FP16选择:** 高精度必需(医疗、法律)，内存充足(140GB+)。RTX 5090双卡。',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: '常见问题',
-          faqs: [
-            { q: 'Q4和Q5，选择哪个?', a: '选Q4。Q5内存(22GB)更多，质量改进(5%)微小。成本效益差。' },
-            { q: 'Q4质量损失能感知吗?', a: '几乎不能。用户测试Q4/Q6评价相同。文本生成5%质量损失难以察觉。' },
-            { q: 'Q3真的能用吗?', a: '7B轻型模型可以(1.7GB)。70B质量下降(10-15%)严重，文本中途崩溃风险。' },
-            { q: 'Ollama Q4_K_M vs Q4_0区别?', a: 'Q4_K_M: 更好量子化。推荐。Q4_0: 快速但质量低。新GGUF用K_M。' },
-            { q: 'FP32/FP16何时必需?', a: '几乎不需要。仅研究论文、医疗诊断、法律。业余使用Q4足够。' },
-            { q: '量子化可逆吗?', a: '否。Q4压缩后无法恢复原精度。需要保留FP16原模型。' },
-            { q: '显卡GPU能量子化吗?', a: '否。量子化仅权重。GPU(RTX)不变。这是CPU/内存节省问题。' },
-            { q: '本地量子化工具用什么?', a: 'llama.cpp标准。Ollama也简便。custom-gptq已过时。推荐llama.cpp。' },
-            { q: 'Q4和FP16推理速度差?', a: '约2-3倍快(Q4)。内存带宽窄(4比特)，缓存效率好。' },
-          ],
-        },
-        'relatedReading': {
-          id: 'related-reading',
-          title: '相关阅读',
-          items: [
-            '[VRAM需求指南](/zh/local-llms/how-much-vram-local-llm)',
-            'Llama 3 vs Mistral',
-            '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)',
-          ],
-        },
-        'sources': {
-          id: 'sources',
-          title: '资源',
-          items: [
-            'llama.cpp GGUF量子化文档',
-            'Meta Llama 3/4官方模型卡',
-            'GPTQ量子化研究论文 (Xiao et al., 2023)',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Q4 vs Q5 vs Q8: 应该使用哪个量子化级别?',
-        'description': 'GGUF量子化完整比较: Q2、Q3、Q4、Q5、Q6、Q8、FP32。精度、延迟、内存权衡。本地LLM性能优化。',
-        'url': 'https://www.promptquorum.com/zh/local-llms/quantization-levels-comparison',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Q4和Q5，选择哪个?', 'acceptedAnswer': { '@type': 'Answer', 'text': '选Q4。Q5内存(22GB)更多，质量改进(5%)微小。成本效益差。' } },
-          { '@type': 'Question', 'name': 'Q4质量损失能感知吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '几乎不能。用户测试Q4/Q6评价相同。文本生成5%质量损失难以察觉。' } },
-          { '@type': 'Question', 'name': 'Q3真的能用吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '7B轻型模型可以(1.7GB)。70B质量下降(10-15%)严重，文本中途崩溃风险。' } },
-          { '@type': 'Question', 'name': 'Ollama Q4_K_M vs Q4_0区别?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M: 更好量子化。推荐。Q4_0: 快速但质量低。新GGUF用K_M。' } },
-          { '@type': 'Question', 'name': 'FP32/FP16何时必需?', 'acceptedAnswer': { '@type': 'Answer', 'text': '几乎不需要。仅研究论文、医疗诊断、法律。业余使用Q4足够。' } },
-          { '@type': 'Question', 'name': '量子化可逆吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '否。Q4压缩后无法恢复原精度。需要保留FP16原模型。' } },
-          { '@type': 'Question', 'name': '显卡GPU能量子化吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '否。量子化仅权重。GPU(RTX)不变。这是CPU/内存节省问题。' } },
-          { '@type': 'Question', 'name': '本地量子化工具用什么?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'llama.cpp标准。Ollama也简便。custom-gptq已过时。推荐llama.cpp。' } },
-          { '@type': 'Question', 'name': 'Q4和FP16推理速度差?', 'acceptedAnswer': { '@type': 'Answer', 'text': '约2-3倍快(Q4)。内存带宽窄(4比特)，缓存效率好。' } },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "zh",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "什么是LLM量化？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "量化是用更少的比特数存储模型权重，以牺牲一定精度为代价减小文件体积和内存占用。速度也可能随类型和硬件而变化。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我应该使用哪个量化等级？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "选择在为上下文留出空间的前提下内存能容纳的最大类型。我们建议从Q4_K_M开始：llama.cpp列出它在Llama-3-8B上为4.89比特每权重、困惑度+0.1754。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "量化会降低精度吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会。在llama.cpp针对Llama-3-8B的注释中，困惑度变化为：Q8_0为+0.0026，Q6_K为+0.0217，Q5_K_M为+0.0569，Q4_K_M为+0.1754，Q3_K_M为+0.6569，Q2_K为+3.5199。其他模型和任务可能不同。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4和Q5哪个更好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_M的困惑度变化更小（+0.0569对+0.1754），文件更大（Llama 3.1 8B为5.33对4.58 GiB）。如果它在留出上下文空间后仍放得下，就更接近原始模型；放不下则使用Q4_K_M。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q8值得用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0在表中最接近原始模型（+0.0026），大小为7.95 GiB，而Q4_K_M为4.58 GiB。只有在你内存充裕且自己的任务确实显示出差异时才值得。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "写代码该用Q4还是Q8？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我们没有针对编程的测量。已公布的数据是困惑度，即文本预测指标；请在两个等级下运行你自己的编程任务并比较。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "有Q6或Q7吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K是标准类型（6.56比特每权重，Llama 3.1 8B为6.14 GiB）。llama.cpp没有列出Q7类型；再往上一级是Q8_0。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "IQ、MXFP4和NVFP4是什么意思？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IQ类型是i-quants，适用于低位宽的非线性格式。MXFP4和NVFP4是llama.cpp列为文件类型的4比特浮点格式。由于没有找到已公布的数据，我们不给出它们的质量或速度数值。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "量化会影响上下文长度吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。量化改变的是权重，而不是模型支持的最大上下文。保存上下文的K/V缓存要额外占用内存，并且可以单独量化。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能把Q4模型恢复到完整精度吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。量化会丢弃信息，因此把量化文件转换回F16并不能恢复原始权重。llama-quantize还警告，对已量化的张量再次量化可能严重降低质量。"
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "llama.cpp量化类型对比",
+      "inLanguage": "zh",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16比特每权重，2.95 GiB（Llama 3.1 8B），困惑度变化+3.5199（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00比特每权重，3.74 GiB（Llama 3.1 8B），困惑度变化+0.6569（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46比特每权重，4.17 GiB（Llama 3.1 8B），困惑度变化—（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89比特每权重，4.58 GiB（Llama 3.1 8B），困惑度变化+0.1754（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70比特每权重，5.33 GiB（Llama 3.1 8B），困惑度变化+0.0569（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56比特每权重，6.14 GiB（Llama 3.1 8B），困惑度变化+0.0217（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50比特每权重，7.95 GiB（Llama 3.1 8B），困惑度变化+0.0026（Llama-3-8B）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00比特每权重，14.96 GiB（Llama 3.1 8B），困惑度变化ref.（Llama-3-8B）。"
+        }
+      ]
+    }
+  },
+  pt: {
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4 vs Q5 vs Q8: qual nível de quantização usar em 2026?",
+    "seoTitle": "Quantização Q4 vs Q5 vs Q8: tamanho, qualidade, velocidade (2026)",
+    "intro": "**Q4_K_M é um ponto de partida comum: a própria tabela do llama.cpp o lista com 4.89 bits por peso e +0.1754 de perplexidade no Llama-3-8B, enquanto o Q8_0 acrescenta só +0.0026 com 8.50 bits.** A perda de qualidade cresce rápido abaixo de 4 bits (Q2_K: +3.5199) e a velocidade varia por tipo; por isso, escolha o maior tipo que caiba na sua memória.",
+    "metaDescription": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ e MXFP4 comparados com os bits por peso, tamanhos de arquivo e variações de perplexidade publicados pelo llama.cpp, mais tipos de cache KV.",
+    "heroImage": "/images/quantization-levels-comparison-hero-pt.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_M é um ponto de partida comum: a própria tabela do llama.cpp o lista com 4.89 bits por peso e +0.1754 de perplexidade no Llama-3-8B, enquanto o Q8_0 acrescenta só +0.0026 com 8.50 bits.** A perda de qualidade cresce rápido abaixo de 4 bits (Q2_K: +3.5199) e a velocidade varia por tipo; por isso, escolha o maior tipo que caiba na sua memória.",
+    "readTime": "8 min de leitura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "O que é quantização de LLM?",
+        "anchor": "#featured-snippet"
+      },
+      {
+        "label": "Pontos principais",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Fatos rápidos",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "Tipos de quantização comparados",
+        "anchor": "#levels"
+      },
+      {
+        "label": "A quantização muda a velocidade?",
+        "anchor": "#speed"
+      },
+      {
+        "label": "Como escolher um nível",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ, MXFP4 e NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "Quantização do cache KV",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "Equívocos comuns",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "Perguntas frequentes",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "O que é quantização de LLM?",
+        "content": "A quantização de um LLM guarda os pesos do modelo com menos bits por peso, o que reduz o tamanho do arquivo e a memória necessária, com alguma perda de precisão.",
+        "items": [
+          "**Q4_0, Q8_0:** formatos de bloco simples; o número é a largura de bits nominal.",
+          "**Q3_K_M, Q4_K_M, Q5_K_M, Q6_K:** K-quants, esquemas de precisão mista; S, M e L indicam variantes pequena, média e grande.",
+          "**IQ4_XS, IQ3_M, IQ2_S:** i-quants, formatos não lineares feitos para menos bits por peso; uma matriz de importância (imatrix) pode reduzir sua perda de precisão.",
+          "**MXFP4, NVFP4:** formatos de ponto flutuante de 4 bits que o llama.cpp lista como tipos de arquivo (MXFP4_MOE, NVFP4)."
+        ],
+        "note": "Para máquinas com pouca memória, Q4_K_M é nosso ponto de partida sugerido."
+      },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Pontos principais",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Pelos números publicados pelo llama.cpp, o Q4_K_M custa +0.1754 de perplexidade no Llama-3-8B com 4.89 bits por peso, o Q8_0 custa +0.0026 com 8.50 bits e o Q2_K custa +3.5199; por isso, uma regra sensata é escolher o maior nível que caiba na sua memória com espaço para o contexto."
+          },
+          {
+            "type": "plain-terms",
+            "text": "A quantização reduz um modelo para que ele caiba em menos memória, como comprimir uma foto. Uma versão de 4 bits é bem menor que o original, com uma pequena mudança de qualidade medida no modelo de teste; com 2 bits a perda é bem maior. Perplexidade mede previsão de texto, então teste a sua própria tarefa."
+          }
+        ],
+        "items": [
+          "**Q4_K_M:** 4.89 bits por peso, 4.58 GiB para o Llama 3.1 8B, +0.1754 de perplexidade (llama.cpp).",
+          "**Q5_K_M e Q6_K:** +0.0569 e +0.0217 de perplexidade com 5.70 e 6.56 bits por peso.",
+          "**Q8_0:** 8.50 bits por peso, +0.0026 de perplexidade; o arquivo tem cerca de 1,7 vez o tamanho do Q4_K_M.",
+          "**Abaixo de 4 bits:** o Q3_K_M acrescenta +0.6569 e o Q2_K +3.5199 de perplexidade no mesmo modelo de teste.",
+          "**A velocidade varia:** na tabela do llama.cpp, a geração de texto vai de 29.17 tokens por segundo (F16) a 79.85 (Q2_K) em uma configuração não identificada.",
+          "**Modelos de teste diferentes:** os tamanhos vêm do Llama 3.1 8B e a perplexidade do Llama-3-8B; não leia como um único experimento.",
+          "**Nosso cálculo:** o Llama 3.1 70B em Q4_K_M tem 43.1 GB contra 280.9 GB no tamanho original, cerca de 85 % menor."
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Fatos rápidos",
+        "items": [
+          "**Q4_K_M:** 4.89 bits por peso, 4.58 GiB (Llama 3.1 8B), +0.1754 de perplexidade (Llama-3-8B).",
+          "**Q8_0:** 8.50 bits por peso, 7.95 GiB, +0.0026 de perplexidade.",
+          "**Q2_K:** 3.16 bits por peso, 2.95 GiB, +3.5199 de perplexidade.",
+          "**Exemplo de 70B:** 43.1 GB em Q4_K_M contra 280.9 GB originais (README do llama.cpp, Llama 3.1).",
+          "**Cache K/V:** o padrão do Ollama é f16; q8_0 usa cerca de metade da memória e q4_0 cerca de um quarto."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "Tipos de quantização comparados",
+        "rows": [
+          {
+            "Tipo": "Q2_K",
+            "Bits/peso": "3.16",
+            "Tamanho (GiB)": "2.95",
+            "Mudança de perplexidade": "+3.5199",
+            "Tokens/s": "79.85"
+          },
+          {
+            "Tipo": "Q3_K_M",
+            "Bits/peso": "4.00",
+            "Tamanho (GiB)": "3.74",
+            "Mudança de perplexidade": "+0.6569",
+            "Tokens/s": "71.68"
+          },
+          {
+            "Tipo": "IQ4_XS",
+            "Bits/peso": "4.46",
+            "Tamanho (GiB)": "4.17",
+            "Mudança de perplexidade": "—",
+            "Tokens/s": "77.51"
+          },
+          {
+            "Tipo": "Q4_K_M",
+            "Bits/peso": "4.89",
+            "Tamanho (GiB)": "4.58",
+            "Mudança de perplexidade": "+0.1754",
+            "Tokens/s": "71.93"
+          },
+          {
+            "Tipo": "Q5_K_M",
+            "Bits/peso": "5.70",
+            "Tamanho (GiB)": "5.33",
+            "Mudança de perplexidade": "+0.0569",
+            "Tokens/s": "67.23"
+          },
+          {
+            "Tipo": "Q6_K",
+            "Bits/peso": "6.56",
+            "Tamanho (GiB)": "6.14",
+            "Mudança de perplexidade": "+0.0217",
+            "Tokens/s": "58.67"
+          },
+          {
+            "Tipo": "Q8_0",
+            "Bits/peso": "8.50",
+            "Tamanho (GiB)": "7.95",
+            "Mudança de perplexidade": "+0.0026",
+            "Tokens/s": "50.93"
+          },
+          {
+            "Tipo": "F16",
+            "Bits/peso": "16.00",
+            "Tamanho (GiB)": "14.96",
+            "Mudança de perplexidade": "ref.",
+            "Tokens/s": "29.17"
+          }
+        ],
+        "columns": [
+          "Tipo",
+          "Bits/peso",
+          "Tamanho (GiB)",
+          "Mudança de perplexidade",
+          "Tokens/s"
+        ],
+        "note": "Bits por peso, tamanho e tokens por segundo: README do llama.cpp quantize, Llama 3.1 8B (geração de texto a 128 tokens; o README não nomeia o hardware). Mudança de perplexidade: notas do quantize.cpp para o Llama-3-8B; “—” = sem valor listado, “ref.” = formato de referência (o F16 é listado em relação ao Mistral-7B). Quanto menor a mudança, mais perto do original."
+      },
+      "speed": {
+        "id": "speed",
+        "title": "A quantização muda a velocidade?",
+        "items": [
+          "**Sim, na tabela do llama.cpp:** a geração de texto cai de 79.85 tokens por segundo (Q2_K) para 71.93 (Q4_K_M), 50.93 (Q8_0) e 29.17 (F16) na configuração do README, que ele não descreve.",
+          "**O processamento do prompt varia menos:** a mesma tabela lista de 709 a 923 tokens por segundo a 512 tokens em todos os tipos.",
+          "**Nossa leitura:** gerar cada token lê os pesos da memória, então arquivos menores tendem a gerar mais rápido. A ordem não é estrita: o Q3_K_L (69.38) é mais lento que o Q4_K_S (76.71), então o kernel de cada tipo importa.",
+          "**Seu hardware será diferente.** Trate como uma execução de referência, não como promessa."
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "Como escolher um nível",
+        "items": [
+          "**Passo 1, caber na memória:** o tamanho do arquivo é, grosso modo, parâmetros vezes bits por peso dividido por 8 (nosso cálculo). Para 8B parâmetros em Q4_K_M dá cerca de 4.6 GiB (4.9 GB), próximo dos 4.58 GiB da tabela.",
+          "**Passo 2, deixar espaço para o contexto:** o cache K/V e o ambiente de execução precisam de memória além do arquivo.",
+          "**Passo 3, pegar o maior tipo que caiba:** do Q4_K_M para cima, cada degrau custa mais memória e reduz a mudança de perplexidade (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
+          "**Passo 4, evitar menos de 4 bits, salvo se forçado:** Q3_K_M e Q2_K mostram mudanças bem maiores no modelo de teste. Um modelo maior com menos bits talvez ainda supere um menor com mais bits, então teste os dois na sua tarefa.",
+          "**Passo 5, testar a sua tarefa:** perplexidade mede previsão de texto, não programação, matemática ou uso de ferramentas."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ, MXFP4 e NVFP4",
+        "items": [
+          "**Tipos IQ:** o llama.cpp lista variantes de IQ1 a IQ4. Na tabela do README, o IQ4_XS tem 4.46 bits por peso e 4.17 GiB, entre o Q3_K_M e o Q4_K_M em tamanho; ela não lista valor de perplexidade para ele, então não damos nenhum.",
+          "**MXFP4:** o gpt-oss foi lançado com os pesos de mistura de especialistas em MXFP4 a 4.25 bits por parâmetro, segundo a página do Ollama; o llama.cpp lista um tipo de arquivo MXFP4_MOE para esses modelos.",
+          "**NVFP4:** o llama.cpp lista um tipo de arquivo NVFP4 e o Ollama oferece tags nvfp4 e mxfp8 para o qwen3.6. Não encontramos valores publicados de perplexidade ou velocidade para eles, então não damos nenhum.",
+          "**O suporte de hardware varia.** Confira o publicador do modelo e seu ambiente antes de escolher esses formatos."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "Quantização do cache KV",
+        "items": [
+          "**Ajuste separado:** a quantização dos pesos (o arquivo baixado) e a do cache K/V (a memória do contexto) são independentes.",
+          "**Ollama:** segundo o FAQ do Ollama, `OLLAMA_KV_CACHE_TYPE` aceita f16 (padrão), q8_0 (cerca de metade da memória do f16, “a very small loss in precision”) e q4_0 (cerca de um quarto, “small-medium loss”, que pode ser mais perceptível em contextos maiores). Exige Flash Attention e vale para todos os modelos.",
+          "**llama.cpp:** `--cache-type-k` e `--cache-type-v` aceitam f32, f16, bf16, f8_e4m3, q8_0, q4_0, q4_1, iq4_nl, q5_0 e q5_1; o padrão é f16.",
+          "**Depende do modelo:** o Ollama observa que o efeito depende do modelo e da tarefa, e que modelos com contagem GQA alta (por exemplo, Qwen2) podem ser mais afetados."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "Equívocos comuns",
+        "items": [
+          "“Quantização não muda a velocidade.” Na tabela do llama.cpp, a velocidade de geração difere entre os tipos na mesma configuração.",
+          "“4 bits sempre serve.” A mudança medida no Llama-3-8B é pequena para o Q4_K_M, mas é um modelo e uma métrica; verifique a sua tarefa.",
+          "“Preciso do Q8 por segurança.” O Q8_0 acrescenta +0.0026 de perplexidade ali, mas precisa de cerca de 1,7 vez a memória do Q4_K_M.",
+          "“Um arquivo quantizado pode ser restaurado.” A quantização descarta informação; reconverter para F16 não a recupera.",
+          "“O tamanho do arquivo é a memória de que preciso.” O contexto (cache K/V) e o ambiente de execução se somam."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "O que é quantização de LLM?",
+            "a": "A quantização guarda os pesos de um modelo com menos bits, o que reduz o tamanho do arquivo e o uso de memória, com alguma perda de precisão. A velocidade também pode mudar, conforme o tipo e o hardware."
+          },
+          {
+            "q": "Qual nível de quantização devo usar?",
+            "a": "Pegue o maior tipo que caiba na sua memória, deixando espaço para o contexto. Q4_K_M é nosso ponto de partida sugerido: o llama.cpp o lista com 4.89 bits por peso e +0.1754 de perplexidade no Llama-3-8B."
+          },
+          {
+            "q": "A quantização reduz a precisão?",
+            "a": "Sim. Nas notas do llama.cpp para o Llama-3-8B, a mudança de perplexidade é +0.0026 no Q8_0, +0.0217 no Q6_K, +0.0569 no Q5_K_M, +0.1754 no Q4_K_M, +0.6569 no Q3_K_M e +3.5199 no Q2_K. Outros modelos e tarefas podem diferir."
+          },
+          {
+            "q": "Q4 ou Q5: qual é melhor?",
+            "a": "O Q5_K_M tem a menor mudança de perplexidade (+0.0569 contra +0.1754) e o arquivo maior (5.33 contra 4.58 GiB no Llama 3.1 8B). Se couber com espaço para o contexto, fica mais perto do original; se não, use o Q4_K_M."
+          },
+          {
+            "q": "Vale a pena o Q8?",
+            "a": "O Q8_0 é o mais próximo do original na tabela (+0.0026), com 7.95 GiB contra 4.58 GiB do Q4_K_M. Só vale a pena se sobrar memória e a sua tarefa mostrar diferença."
+          },
+          {
+            "q": "Q4 ou Q8 para programar?",
+            "a": "Não temos medição específica para programação. Os números publicados são de perplexidade, uma medida de previsão de texto; rode a sua própria tarefa de código nos dois níveis e compare."
+          },
+          {
+            "q": "Existe Q6 ou Q7?",
+            "a": "O Q6_K é um tipo padrão (6.56 bits por peso, 6.14 GiB no Llama 3.1 8B). O llama.cpp não lista um tipo Q7; o degrau seguinte é o Q8_0."
+          },
+          {
+            "q": "O que significam IQ, MXFP4 e NVFP4?",
+            "a": "Os tipos IQ são i-quants, formatos não lineares para larguras de bits baixas. MXFP4 e NVFP4 são formatos de ponto flutuante de 4 bits que o llama.cpp lista como tipos de arquivo. Não damos valores de qualidade ou velocidade porque não encontramos nenhum publicado."
+          },
+          {
+            "q": "A quantização afeta o tamanho do contexto?",
+            "a": "Não. A quantização muda os pesos, não o contexto máximo que um modelo suporta. O cache K/V que guarda o contexto usa memória extra e pode ser quantizado separadamente."
+          },
+          {
+            "q": "Posso restaurar um modelo Q4 à precisão total?",
+            "a": "Não. A quantização descarta informação, então reconverter um arquivo quantizado para F16 não recupera os pesos originais. O llama-quantize também avisa que requantizar tensores já quantizados pode reduzir muito a qualidade."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- Bits por peso, tamanhos, velocidades e o exemplo de memória de 70B (consultado em 2026-12-11).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- Lista de tipos e notas de perplexidade no Llama-3-8B (consultado em 2026-12-11).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- Tipos de arquivo, incluindo MXFP4_MOE e NVFP4 (consultado em 2026-12-11).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- Versão mais recente b13171, publicada em 2026-12-11.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Opções de tipo de cache KV (consultado em 2026-12-11).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- Valores e notas do OLLAMA_KV_CACHE_TYPE (consultado em 2026-12-11).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- MXFP4 a 4.25 bits por parâmetro (consultado em 2026-12-11).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- Tags nvfp4 e mxfp8 (consultado em 2026-12-11).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, lançado em 2026-12-05."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4 vs Q5 vs Q8: qual nível de quantização usar em 2026?",
+      "description": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ e MXFP4 comparados com os bits por peso, tamanhos de arquivo e variações de perplexidade publicados pelo llama.cpp, mais tipos de cache KV.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/pt/local-llms/quantization-levels-comparison",
+      "inLanguage": "pt-BR",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é quantização de LLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A quantização guarda os pesos de um modelo com menos bits, o que reduz o tamanho do arquivo e o uso de memória, com alguma perda de precisão. A velocidade também pode mudar, conforme o tipo e o hardware."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual nível de quantização devo usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pegue o maior tipo que caiba na sua memória, deixando espaço para o contexto. Q4_K_M é nosso ponto de partida sugerido: o llama.cpp o lista com 4.89 bits por peso e +0.1754 de perplexidade no Llama-3-8B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A quantização reduz a precisão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Nas notas do llama.cpp para o Llama-3-8B, a mudança de perplexidade é +0.0026 no Q8_0, +0.0217 no Q6_K, +0.0569 no Q5_K_M, +0.1754 no Q4_K_M, +0.6569 no Q3_K_M e +3.5199 no Q2_K. Outros modelos e tarefas podem diferir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 ou Q5: qual é melhor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Q5_K_M tem a menor mudança de perplexidade (+0.0569 contra +0.1754) e o arquivo maior (5.33 contra 4.58 GiB no Llama 3.1 8B). Se couber com espaço para o contexto, fica mais perto do original; se não, use o Q4_K_M."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vale a pena o Q8?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Q8_0 é o mais próximo do original na tabela (+0.0026), com 7.95 GiB contra 4.58 GiB do Q4_K_M. Só vale a pena se sobrar memória e a sua tarefa mostrar diferença."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 ou Q8 para programar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não temos medição específica para programação. Os números publicados são de perplexidade, uma medida de previsão de texto; rode a sua própria tarefa de código nos dois níveis e compare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Existe Q6 ou Q7?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Q6_K é um tipo padrão (6.56 bits por peso, 6.14 GiB no Llama 3.1 8B). O llama.cpp não lista um tipo Q7; o degrau seguinte é o Q8_0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que significam IQ, MXFP4 e NVFP4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os tipos IQ são i-quants, formatos não lineares para larguras de bits baixas. MXFP4 e NVFP4 são formatos de ponto flutuante de 4 bits que o llama.cpp lista como tipos de arquivo. Não damos valores de qualidade ou velocidade porque não encontramos nenhum publicado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A quantização afeta o tamanho do contexto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A quantização muda os pesos, não o contexto máximo que um modelo suporta. O cache K/V que guarda o contexto usa memória extra e pode ser quantizado separadamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso restaurar um modelo Q4 à precisão total?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A quantização descarta informação, então reconverter um arquivo quantizado para F16 não recupera os pesos originais. O llama-quantize também avisa que requantizar tensores já quantizados pode reduzir muito a qualidade."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Tipos de quantização do llama.cpp comparados",
+      "inLanguage": "pt-BR",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "3.16 bits por peso, 2.95 GiB (Llama 3.1 8B), mudança de perplexidade +3.5199 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "4.00 bits por peso, 3.74 GiB (Llama 3.1 8B), mudança de perplexidade +0.6569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "4.46 bits por peso, 4.17 GiB (Llama 3.1 8B), mudança de perplexidade — (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "4.89 bits por peso, 4.58 GiB (Llama 3.1 8B), mudança de perplexidade +0.1754 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "5.70 bits por peso, 5.33 GiB (Llama 3.1 8B), mudança de perplexidade +0.0569 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "6.56 bits por peso, 6.14 GiB (Llama 3.1 8B), mudança de perplexidade +0.0217 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "8.50 bits por peso, 7.95 GiB (Llama 3.1 8B), mudança de perplexidade +0.0026 (Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "16.00 bits por peso, 14.96 GiB (Llama 3.1 8B), mudança de perplexidade ref. (Llama-3-8B)."
+        }
+      ]
+    }
+  },
   ko: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-12-03',
-      designSkin: 'hub',
-      theme: 'Models by Use Case',
-      title: 'Q4 vs Q5 vs Q8: 어떤 양자화 수준을 사용해야 할까요?',
-      seoTitle: 'Q4 vs Q5 vs Q8: 속도, RAM, 품질을 위한 최적의 LLM 양자화 (2026)',
-      intro: '**Q4(4비트)가 최적의 선택입니다: VRAM을 87% 절약하면서도 품질 저하는 거의 인지할 수 없는 수준입니다.** Q5는 불필요합니다(품질이 5%밖에 향상되지 않으면서 Q4와 동일한 VRAM을 사용합니다). Q8은 여분의 VRAM을 보유한 완벽주의자를 위한 선택입니다. FP32(전체 정밀도)는 소비자용 하드웨어에서 추론에 사용할 필요가 전혀 없습니다.',
-      metaDescription: '전체 GGUF 양자화 비교: Q2, Q3, Q4, Q5, Q6, Q8. 최적의 로컬 LLM 성능을 위한 정확도, 지연 시간, 메모리 간의 트레이드오프를 학습하십시오.',
-      heroImage: '/images/quantization-levels-comparison-vram-savings-hero-ko.webp',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Q4(4비트)가 최적의 선택입니다: VRAM을 87% 절약하면서도 품질 저하는 거의 인지할 수 없는 수준입니다. Q5는 불필요하며(품질이 5%밖에 향상되지 않으면서 Q4와 동일한 VRAM 비용), Q8은 여분의 VRAM을 보유한 완벽주의자를 위한 선택입니다.**',
-      audience: 'Ollama 또는 LM Studio에 익숙하며 로컬 LLM 워크플로우를 최적화하는 개발자',
-      readTime: '8분',
-      educationalLevel: '중급',
-      primaryTerm: '양자화',
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LLM 양자화 수준: Q4 vs Q5 vs Q8 비교',
-        description: 'VRAM 사용량, 품질 손실, 속도, 권장 사용 사례별 LLM 양자화 수준 비교.',
-        inLanguage: 'ko',
-        numberOfItems: 6,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'FP32(32비트 전체 정밀도)', description: 'Llama 3 70B 기준 280GB VRAM. 기준 품질. 속도는 동일. 소비자용 하드웨어에서는 실용적이지 않습니다.' },
-          { '@type': 'ListItem', position: 2, name: 'Q8(8비트 양자화)', description: 'Llama 3 70B 기준 140GB VRAM. FP32 대비 품질 손실 -0.05%. 속도는 동일. 32GB 이상 VRAM에서 정확도가 중요한 작업에 적합.' },
-          { '@type': 'ListItem', position: 3, name: 'Q5(5비트 양자화)', description: 'Llama 3 70B 기준 88GB VRAM. 품질 손실 -0.5%. 데드존: 동일한 VRAM이라면 Q4에 약간 더 큰 모델을 쓰는 편이 결과가 더 좋습니다.' },
-          { '@type': 'ListItem', position: 4, name: 'Q4(4비트 양자화)', description: 'Llama 3 70B 기준 70GB VRAM. MMLU 기준 품질 손실 -1.2%. 업계 표준. RTX 4090에 적재 가능. 모든 사용 사례의 권장 기본값.' },
-          { '@type': 'ListItem', position: 5, name: 'Q3(3비트 양자화)', description: 'Llama 3 70B 기준 53GB VRAM. 품질 손실 -3.7%. Q4에서 메모리 부족 오류가 발생할 때만 VRAM 절약 수단으로 사용.' },
-          { '@type': 'ListItem', position: 6, name: 'Q2(2비트 양자화)', description: 'Llama 3 70B 기준 35GB VRAM. 품질 손실 -10%. 최후의 수단. 대부분의 작업에서 품질 저하가 뚜렷합니다.' },
+    "designSkin": "hub",
+    "theme": "Models by Use Case",
+    "title": "Q4 vs Q5 vs Q8: 2026년에는 어떤 양자화 수준을 써야 할까",
+    "seoTitle": "Q4 vs Q5 vs Q8 양자화 비교: 크기·품질·속도 (2026)",
+    "intro": "**Q4_K_M은 흔한 출발점입니다. llama.cpp 자체 표에서 Llama-3-8B 기준 가중치당 4.89비트, perplexity +0.1754이며, Q8_0은 8.50비트에서 +0.0026만 늘어납니다.** 4비트 미만에서는 품질 손실이 빠르게 커지고(Q2_K: +3.5199) 속도도 유형마다 다르므로, 메모리에 들어가는 가장 큰 유형을 고르시기 바랍니다.",
+    "metaDescription": "llama.cpp가 공개한 가중치당 비트, 파일 크기, perplexity 변화로 Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ, MXFP4를 비교하고 KV 캐시 유형도 설명합니다.",
+    "heroImage": "/images/quantization-levels-comparison-hero-ko.webp",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Q4_K_M은 흔한 출발점입니다. llama.cpp 자체 표에서 Llama-3-8B 기준 가중치당 4.89비트, perplexity +0.1754이며, Q8_0은 8.50비트에서 +0.0026만 늘어납니다.** 4비트 미만에서는 품질 손실이 빠르게 커지고(Q2_K: +3.5199) 속도도 유형마다 다르므로, 메모리에 들어가는 가장 큰 유형을 고르시기 바랍니다.",
+    "readTime": "8분 읽기",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Quantization",
+    "toc": [
+      {
+        "label": "LLM 양자화란",
+        "anchor": "#featured-snippet"
+      },
+      {
+        "label": "핵심 내용",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "빠른 사실",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "양자화 유형 비교",
+        "anchor": "#levels"
+      },
+      {
+        "label": "양자화가 속도를 바꾸는가",
+        "anchor": "#speed"
+      },
+      {
+        "label": "수준 고르는 방법",
+        "anchor": "#best-choice"
+      },
+      {
+        "label": "IQ, MXFP4, NVFP4",
+        "anchor": "#formats"
+      },
+      {
+        "label": "KV 캐시 양자화",
+        "anchor": "#kv-cache"
+      },
+      {
+        "label": "흔한 오해",
+        "anchor": "#misconceptions"
+      },
+      {
+        "label": "자주 묻는 질문",
+        "anchor": "#faq"
+      },
+      {
+        "label": "출처",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "definition": {
+        "id": "featured-snippet",
+        "title": "LLM 양자화란",
+        "content": "LLM 양자화는 모델의 가중치를 더 적은 비트로 저장하는 방식으로, 정확도를 일부 희생하는 대신 파일 크기와 필요한 메모리를 줄입니다.",
+        "items": [
+          "**Q4_0, Q8_0:** 단순한 블록 형식이며, 숫자는 명목상의 비트 폭입니다.",
+          "**Q3_K_M, Q4_K_M, Q5_K_M, Q6_K:** K-quants, 혼합 정밀도 방식이며 S, M, L은 작은 변형, 중간 변형, 큰 변형을 뜻합니다.",
+          "**IQ4_XS, IQ3_M, IQ2_S:** i-quants, 더 적은 비트를 위한 비선형 형식이며 중요도 행렬(imatrix)로 정확도 손실을 줄일 수 있습니다.",
+          "**MXFP4, NVFP4:** llama.cpp가 파일 유형으로 나열하는 4비트 부동소수점 형식(MXFP4_MOE, NVFP4)입니다."
         ],
+        "note": "메모리가 제한된 기기에서는 Q4_K_M을 출발점으로 권합니다."
       },
-      toc: [
-        { label: 'LLM 양자화란 무엇입니까?', anchor: '#featured-snippet' },
-        { label: '요약', anchor: '#key-takeaways' },
-        { label: '양자화 수준 비교: Q2부터 Q8까지', anchor: '#quick-facts' },
-        { label: '사용 사례별 최적 양자화 수준', anchor: '#best-choice' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
-      sections: {
-        definition: {
-          id: 'featured-snippet',
-          title: 'LLM 양자화란 무엇입니까?',
-          content: 'LLM 양자화는 가중치를 16비트에서 Q4 또는 Q8과 같은 낮은 정밀도 형식으로 압축하여 모델 크기를 줄입니다.',
-          items: [
-            'Q2–Q3 → 가장 빠르고, 품질이 가장 낮음',
-            'Q4 → 최적의 균형 (권장)',
-            'Q5–Q6 → 더 높은 품질, 더 많은 RAM 필요',
-            'Q8 → 전체 정밀도에 가깝고, 가장 느림',
-          ],
-          note: '대부분의 사용자에게: Q4_K_M이 최적의 기본값입니다.',
-        },
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4 양자화는 로컬 LLM에 최적의 균형점입니다 -- 전체 정밀도 대비 VRAM 사용량을 약 87.5% 줄이면서도 품질 손실은 약 1%에 불과하며, 추론이 연산이 아닌 메모리에 의해 제한되기 때문에 다른 모든 양자화 수준과 동일한 속도로 실행됩니다.' },
-            { type: 'plain-terms', text: '양자화는 사진을 압축하는 것처럼 AI 모델을 축소하여 더 적은 메모리에 담기게 합니다. Q4(4비트)는 표준 선택지로, 모델을 약 4배 작게 만들면서도 눈에 띄는 품질 저하가 거의 없습니다. Q4만으로도 훨씬 작은 크기로 거의 동일한 품질을 얻을 수 있으므로 Q5는 실제로 사용할 가치가 크지 않으며, Q8은 VRAM 여유가 충분하고 최고의 출력 품질을 원할 때만 의미가 있습니다.' },
-          ],
-          items: [
-            '**Q4(4비트):** VRAM 87.5% 절약, 품질 손실 약 1%. 모든 용도에 사용하십시오.',
-            '**Q5(5비트):** VRAM 84% 절약, 품질 손실 약 0.5%. 불필요합니다; Q4와 Q8이 Q5를 대체합니다.',
-            '**Q8(8비트):** VRAM 50% 절약, 품질 손실 0.1% 미만. 여분의 VRAM을 보유한 완벽주의자를 위한 선택.',
-            '**FP32(32비트):** 전체 정밀도, 손실 0%, 절약 0%. 비실용적입니다; 사용하지 마십시오.',
-            '**속도:** 모든 양자화는 동일한 token/sec으로 실행됩니다(메모리 바운드, 컴퓨트 바운드 아님).',
-            '**VRAM 사용량(70B Llama 모델):** FP32=280GB, Q8=140GB, Q5=88GB, Q4=70GB.',
-            '**권장 사항:** 7B-70B에는 Q4를 사용하십시오. VRAM이 32GB 이상이고 최고 품질이 필요한 경우에만 Q8을 사용하십시오.',
-            '**아무도 Q5를 사용하지 않는 이유: Q4 + 소규모 업그레이드 = 동일한 하드웨어에서 Q5보다 나은 결과.**',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: '빠른 사실 정리',
-          items: [
-            '**Q4 VRAM 절약:** FP32 대비 87.5% (Llama 3 70B의 경우 70GB)',
-            '**Q4 품질 손실:** MMLU 벤치마크에서 1.2% 미만',
-            '**Q8 VRAM 절약:** FP32 대비 50% (Llama 3 70B의 경우 140GB)',
-            '**속도 차이:** 0% — 모든 양자화가 동일한 tokens/sec으로 실행됨',
-            '**Q5 평가:** 데드존 — Q4 + 더 큰 모델 = 동일한 VRAM에서 더 나은 결과',
-          ],
-        },
-        'levels': {
-          title: '양자화 수준 비교: Q2부터 Q8까지',
-          rows: [
-            { 'Quantization': 'Q2', 'RAM Usage': '매우 낮음', 'Speed': '매우 빠름', 'Quality': '낮음', 'Best For': '실험용' },
-            { 'Quantization': 'Q3', 'RAM Usage': '낮음', 'Speed': '빠름', 'Quality': '보통 이하', 'Best For': '소형 기기' },
-            { 'Quantization': 'Q4', 'RAM Usage': '중간', 'Speed': '빠름', 'Quality': '양호', 'Best For': '대부분의 사용자' },
-            { 'Quantization': 'Q5', 'RAM Usage': '중간+', 'Speed': '보통', 'Quality': '매우 양호', 'Best For': '코딩' },
-            { 'Quantization': 'Q6', 'RAM Usage': '높음', 'Speed': '느림', 'Quality': '우수', 'Best For': '정확도 중심' },
-            { 'Quantization': 'Q8', 'RAM Usage': '매우 높음', 'Speed': '느림', 'Quality': 'FP16에 가까움', 'Best For': '벤치마킹' },
-          ],
-          columns: ['Quantization', 'RAM Usage', 'Speed', 'Quality', 'Best For'],
-          image: '/images/quantization-levels-comparison-vram-savings-hero-ko.webp',
-          imageCaption: '양자화 수준별 VRAM 절약량: FP32 = 280GB, Q8 = 140GB (50% 절약), Q4 = 70GB (75% 절약), Q3 = 53GB (81% 절약). Q4가 대부분의 사용자에게 최적의 선택입니다.',
-        },
-        'choices': {
-          id: 'best-choice',
-          title: '사용 사례별 최적 양자화 수준',
-          items: [
-            '**8GB RAM:** Q3 또는 Q4 (소형 7B 모델만 가능)',
-            '**16GB RAM:** Q4_K_M (대부분의 노트북에 권장)',
-            '**32GB RAM:** Q5, Q6 또는 Q8 (더 큰 모델, 더 높은 품질)',
-            '**최대 정확도:** Q8 (VRAM이 제약 조건이 아닌 경우)',
-          ],
-          image: '/images/quantization-levels-comparison-hardware-guide-en.svg',
-          imageCaption: '하드웨어 선택 가이드: 8GB RAM → Q3/Q4 (7B 모델), 16GB → Q4_K_M (권장), 32GB+ → Q5/Q6/Q8 (더 큰 모델, 더 높은 품질), 64GB+ → Q8 또는 FP32 (연구/의료).',
-        },
-        'vram': {
-          title: '양자화가 VRAM과 속도에 미치는 영향',
-          content: [
-            '**VRAM 계산:** 모델 크기(GB) × 양자화 계수.',
-            'Llama 3 70B:',
-            '- FP32: 70B × 4바이트 = 280GB (비실용적)',
-            '- Q8: 70B × 1바이트 = 140GB (140GB VRAM 필요)',
-            '- Q4: 70B × 0.5바이트 = 70GB (RTX 4090에 적합 + 일부 오버헤드)',
-            '**속도:** 모든 양자화는 메모리 바운드(DRAM 대기)로, 컴퓨트 바운드가 아닙니다.',
-            '동일한 하드웨어에서 Q2-FP32 전체에 걸쳐 Tokens/sec은 동일합니다.',
-            '**VRAM 대역폭이 병목이지, 연산이 아닙니다.** 양자화는 VRAM을 절약하지, 시간을 절약하지 않습니다.',
-          ],
-        },
-        'quality': {
-          title: '수준별 품질 손실: MMLU 벤치마크 결과',
-          content: 'MMLU 벤치마크(일반 지식, 57가지 과제)에서 측정:',
-          items: [
-            'Llama 3 70B FP32 기준: 85.2% 정확도.',
-            'Llama 3 70B Q8: 85.1% 정확도 (-0.1% 손실).',
-            'Llama 3 70B Q5: 84.7% 정확도 (-0.5% 손실).',
-            'Llama 3 70B Q4: 84.0% 정확도 (-1.2% 손실).',
-            'Llama 3 70B Q3: 81.5% 정확도 (-3.7% 손실).',
-            '실제 영향: Q4 vs Q8 = 100개 질문 중 1-2개 더 적은 정답.',
-            '채팅/글쓰기의 경우: 인지할 수 없는 차이. STEM 문제의 경우: Q8이 더 안전.',
-          ],
-          image: '/images/quantization-levels-comparison-quality-loss-hero-ko.webp',
-          imageCaption: '품질 손실 벤치마크: Q8 = -0.1% 손실, Q5 = -0.5% 손실, Q4 = -1.2% 손실, Q3 = -3.7% 손실 (MMLU 기준). Q4의 품질 손실은 대부분의 작업에서 인지할 수 없는 수준입니다.',
-        },
-        'when': {
-          title: '각 수준의 사용 시기',
-          content: [
-            '**Q4:** 기본값. 모든 모델에 사용하십시오. 압축과 품질의 최적 균형점.',
-            '**Q5:** 사용하지 마십시오. 비효율적입니다. Q5 품질이 필요하다면 약간 더 큰 모델과 Q4를 사용하십시오. Q5의 VRAM(88GB)이 있다면 70B에서 Q4를 사용하십시오.',
-            '**Q8:** VRAM이 32GB 이상이고 모델이 70B 미만이며 완벽한 정확도가 필요한 경우(연구, 의료 용도)에만 사용하십시오.',
-            '**Q3:** 예산 압박 시. 3% 품질 손실을 감수할 수 있다면 Q3를 사용하십시오. 그렇지 않다면 GPU를 업그레이드하거나 더 작은 모델을 사용하십시오.',
-            '**Q2:** 최후의 수단. 대부분의 작업에서 품질 저하가 너무 큽니다. Q3에서 OOM이 발생할 때만 사용하십시오.',
-          ],
-        },
-        'q4': {
-          title: 'Q4가 업계 표준인 이유',
-          content: [
-            '**Q4가 최적인 이유:**',
-            '1. VRAM 87.5% 절약 (최고의 비율).',
-            '2. 품질 손실 1.2% 미만 (사용자가 인지할 수 없는 수준).',
-            '3. 속도 패널티 없음 (메모리 바운드, 컴퓨트 바운드 아님).',
-            '4. 소비자용 하드웨어에 적합 (RTX 4090 24GB에서 70B 실행 가능).',
-            '5. 업계 표준 (HuggingFace, Ollama가 Q4를 기본값으로 사용).',
-            '2024년 이후 출시된 모든 모델은 프로덕션 사용을 위한 Q4 변형을 포함합니다.',
-            '모델이 FP32/Q8/Q5만 있다면 해당 프로젝트는 프로덕션 준비가 되지 않은 것입니다.',
-          ],
-        },
-        'mistakes': {
-          title: '일반적인 오해',
-          items: [
-            'Q4는 4비트처럼 들려 "저품질"로 들립니다. 틀렸습니다. 1% 품질 손실은 인지할 수 없는 수준입니다.',
-            '양자화가 추론을 느리게 만든다. 틀렸습니다. 속도는 동일합니다(메모리 바운드, 컴퓨트 바운드 아님).',
-            '안전을 위해 Q8을 사용해야 한다. 틀렸습니다. Q4는 검증되고 안전하며 표준입니다. Q8은 낭비적입니다.',
-            '정확도를 위해 FP32가 필요하다. 틀렸습니다. 절대 그렇지 않습니다. Q8은 연구에도 충분합니다.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: '자주 묻는 질문',
-          faqs: [
-            { q: 'LLM 양자화란 무엇입니까?', a: '양자화는 수치 정밀도를 낮춰 모델을 압축하여 메모리 사용량을 줄이고 속도를 높입니다.' },
-            { q: '최적의 양자화 수준은 무엇입니까?', a: 'Q4_K_M이 대부분의 사용자에게 성능과 품질을 균형 있게 제공하는 최적의 기본값입니다.' },
-            { q: '양자화가 정확도를 낮춥니까?', a: '네, 하지만 Q4–Q5는 메모리 요구 사항을 크게 줄이면서도 대부분의 모델 품질을 유지합니다.' },
-            { q: 'Q8을 사용할 가치가 있습니까?', a: '최대 정확도가 필요하고 충분한 RAM이 있는 경우에만 해당됩니다. 대부분의 사용자는 Q8의 이점을 느끼지 못할 것입니다.' },
-            { q: '코딩에는 Q4와 Q8 중 어느 것을 사용해야 합니까?', a: 'Q4. 속도는 동일하고 품질 차이는 1%로, 코드 생성에서는 인지할 수 없는 수준입니다.' },
-            { q: 'VRAM이 부족한 경우 Q3를 사용해도 됩니까?', a: '네. 3% 품질 손실은 채팅/창작 글쓰기에는 허용됩니다. 추론/수학에는 허용되지 않습니다.' },
-            { q: 'Q6이나 Q7이 있습니까?', a: 'Q6은 표준 GGUF 수준입니다. Q6_K(약 6.6비트)는 거의 무손실입니다: Q6 vs Q8은 품질에서 거의 동등하지만 Q6이 더 작고, Q4 vs Q6은 Q6이 품질에서 유리합니다(Q4는 크기와 VRAM에서 유리). Q7은 표준이 아닙니다. 일반적인 사다리: Q4_K_M (최적 균형), Q5_K_M, Q6_K (Q8에 가까움), Q8_0 (거의 무손실).' },
-            { q: '어느 양자화가 가장 빠릅니까?', a: '모두 동일한 속도입니다(메모리 바운드). Q2는 메모리 전송이 적어 약간 빠르지만 차이는 5% 미만입니다.' },
-            { q: 'Q4를 다시 FP32로 역양자화할 수 있습니까?', a: '아니요, 데이터가 손실됩니다. Q4 → FP32 보간은 원본을 복원하지 못합니다. 양자화는 단방향입니다.' },
-            { q: '파인튜닝한 모델을 양자화해야 합니까?', a: '네, 학습 후에 수행하십시오. 배포를 위해 학습된 가중치를 Q4로 양자화하십시오.' },
-            { q: 'GGUF Q4_K_M은 무엇을 의미합니까?', a: 'Q4_K_M은 K-quants(혼합 정밀도)를 사용하는 정제된 Q4 변형입니다. K 알고리즘은 어텐션 레이어에서 더 많은 정확도를 보존합니다. Q4_K_M은 대부분의 모델에서 HuggingFace의 권장 다운로드로, 동일한 VRAM 비용으로 약 0.3% 더 높은 정확도를 제공하는 사실상의 Q4입니다.' },
-            { q: '양자화가 컨텍스트 길이에 영향을 미칩니까?', a: '아니요. 양자화는 컨텍스트 창이 아닌 모델 가중치를 압축합니다. Q4 모델은 FP32 버전과 동일한 최대 컨텍스트 길이(예: 128k 토큰)를 가집니다. 컨텍스트 메모리(KV 캐시)는 양자화와 별개의 문제입니다.' },
-          ],
-        },
-        'relatedReading': {
-          title: '관련 읽기 자료',
-          items: [
-            '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)',
-            '[로컬 LLM에 VRAM이 얼마나 필요합니까?](/ko/local-llms/how-much-vram-local-llm)',
-            '[로컬 LLM을 위한 최고의 저예산 GPU](/ko/local-llms/best-budget-gpus-local-llm)',
-            '[저사양 PC를 위한 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs)',
-            '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — GPU 선택, VRAM 등급, CPU 추론 벤치마크',
-            '[2026 최고의 코딩용 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — 코딩 특화 모델 벤치마크 및 FIM 지원 비교',
-          ],
-        },
-        'sources': {
-          title: '출처',
-          items: [
-            '[MMLU 벤치마크 — OpenAI Evals](https://github.com/openai/evals) — 57가지 추론 과제에서 Q4/Q8/FP32 양자화 수준의 정확도 측정',
-            '[Llama 3 모델 카드 — Meta AI](https://huggingface.co/meta-llama/Meta-Llama-3-70B) — 양자화 수준별 공식 정확도 사양',
-            '[양자화 인식 심층 신경망을 향하여 (arXiv 2024)](https://arxiv.org/abs/2401.01781) — 양자화 오류 한계 및 K-quant 방법론에 관한 연구',
-            '양자화는 모델 크기를 줄이지만 출력 변동성을 제거하지는 않습니다. 파라미터 조정으로 정밀도 손실을 보완할 수 있습니다: [temperature와 top-p](https://www.promptquorum.com/prompt-engineering/temperature-and-top-p-control-ai-creativity)에서 샘플링 전략을 설명합니다.',
-          ],
-        },
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "핵심 내용",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "llama.cpp가 공개한 수치에서 Q4_K_M은 가중치당 4.89비트로 Llama-3-8B perplexity +0.1754, Q8_0은 8.50비트로 +0.0026, Q2_K는 +3.5199이므로, 컨텍스트 공간을 남기고 메모리에 들어가는 가장 큰 수준을 고르는 것이 합리적인 기준입니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "양자화는 사진을 압축하듯 모델을 줄여 더 적은 메모리에 들어가게 합니다. 4비트 버전은 원본보다 훨씬 작고 테스트 모델에서 측정된 품질 변화도 작지만, 2비트는 품질 손실이 훨씬 큽니다. perplexity는 텍스트 예측 지표이므로 자신의 작업으로 시험하시기 바랍니다."
+          }
+        ],
+        "items": [
+          "**Q4_K_M:** 가중치당 4.89비트, Llama 3.1 8B 기준 4.58 GiB, perplexity +0.1754(llama.cpp).",
+          "**Q5_K_M과 Q6_K:** 가중치당 5.70비트와 6.56비트에서 perplexity +0.0569와 +0.0217.",
+          "**Q8_0:** 가중치당 8.50비트, perplexity +0.0026이며 파일은 Q4_K_M의 약 1.7배입니다.",
+          "**4비트 미만:** 같은 테스트 모델에서 Q3_K_M은 +0.6569, Q2_K는 +3.5199 늘어납니다.",
+          "**속도가 다름:** llama.cpp 표에서 텍스트 생성은 이름이 밝혀지지 않은 한 환경에서 초당 29.17토큰(F16)에서 79.85토큰(Q2_K)까지입니다.",
+          "**테스트 모델이 다름:** 크기는 Llama 3.1 8B, perplexity는 Llama-3-8B 값이므로 하나의 실험으로 읽지 마십시오.",
+          "**저희의 계산:** Llama 3.1 70B는 Q4_K_M에서 43.1 GB, 원래 크기는 280.9 GB로 약 85% 작습니다."
+        ]
       },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "빠른 사실",
+        "items": [
+          "**Q4_K_M:** 가중치당 4.89비트, 4.58 GiB(Llama 3.1 8B), perplexity +0.1754(Llama-3-8B).",
+          "**Q8_0:** 가중치당 8.50비트, 7.95 GiB, perplexity +0.0026.",
+          "**Q2_K:** 가중치당 3.16비트, 2.95 GiB, perplexity +3.5199.",
+          "**70B 예시:** Q4_K_M 43.1 GB, 원본 280.9 GB(llama.cpp README, Llama 3.1).",
+          "**K/V 캐시:** Ollama 기본값은 f16이며 q8_0은 약 절반, q4_0은 약 4분의 1의 메모리를 씁니다."
+        ]
+      },
+      "levels": {
+        "id": "levels",
+        "title": "양자화 유형 비교",
+        "rows": [
+          {
+            "유형": "Q2_K",
+            "비트/가중치": "3.16",
+            "크기(GiB)": "2.95",
+            "perplexity 변화": "+3.5199",
+            "토큰/초": "79.85"
+          },
+          {
+            "유형": "Q3_K_M",
+            "비트/가중치": "4.00",
+            "크기(GiB)": "3.74",
+            "perplexity 변화": "+0.6569",
+            "토큰/초": "71.68"
+          },
+          {
+            "유형": "IQ4_XS",
+            "비트/가중치": "4.46",
+            "크기(GiB)": "4.17",
+            "perplexity 변화": "—",
+            "토큰/초": "77.51"
+          },
+          {
+            "유형": "Q4_K_M",
+            "비트/가중치": "4.89",
+            "크기(GiB)": "4.58",
+            "perplexity 변화": "+0.1754",
+            "토큰/초": "71.93"
+          },
+          {
+            "유형": "Q5_K_M",
+            "비트/가중치": "5.70",
+            "크기(GiB)": "5.33",
+            "perplexity 변화": "+0.0569",
+            "토큰/초": "67.23"
+          },
+          {
+            "유형": "Q6_K",
+            "비트/가중치": "6.56",
+            "크기(GiB)": "6.14",
+            "perplexity 변화": "+0.0217",
+            "토큰/초": "58.67"
+          },
+          {
+            "유형": "Q8_0",
+            "비트/가중치": "8.50",
+            "크기(GiB)": "7.95",
+            "perplexity 변화": "+0.0026",
+            "토큰/초": "50.93"
+          },
+          {
+            "유형": "F16",
+            "비트/가중치": "16.00",
+            "크기(GiB)": "14.96",
+            "perplexity 변화": "ref.",
+            "토큰/초": "29.17"
+          }
+        ],
+        "columns": [
+          "유형",
+          "비트/가중치",
+          "크기(GiB)",
+          "perplexity 변화",
+          "토큰/초"
+        ],
+        "note": "가중치당 비트, 크기, 초당 토큰: llama.cpp quantize README, Llama 3.1 8B(128토큰 텍스트 생성, README는 하드웨어를 밝히지 않음). perplexity 변화: Llama-3-8B에 대한 quantize.cpp 주석, “—”=수치 없음, “기준”=기준 형식(F16은 Mistral-7B 기준으로 표기). 변화가 작을수록 원본에 가깝습니다."
+      },
+      "speed": {
+        "id": "speed",
+        "title": "양자화가 속도를 바꾸는가",
+        "items": [
+          "**예, llama.cpp 표에서는 바뀝니다:** README의 환경(설명 없음)에서 텍스트 생성은 초당 79.85토큰(Q2_K)에서 71.93(Q4_K_M), 50.93(Q8_0), 29.17(F16)로 내려갑니다.",
+          "**프롬프트 처리는 차이가 작음:** 같은 표에서 512토큰 기준 모든 유형이 초당 709~923토큰입니다.",
+          "**저희의 해석:** 토큰을 하나 생성할 때마다 메모리에서 가중치를 읽으므로 파일이 작을수록 더 빨리 생성하는 경향이 있습니다. 순서가 엄격하지는 않습니다. Q3_K_L(69.38)은 Q4_K_S(76.71)보다 느리므로 유형별 커널도 영향을 줍니다.",
+          "**사용하시는 하드웨어에서는 다를 것입니다.** 한 번의 참고 실행으로 보시고 보장으로 받아들이지 마십시오."
+        ]
+      },
+      "choices": {
+        "id": "best-choice",
+        "title": "수준 고르는 방법",
+        "items": [
+          "**1단계, 메모리에 맞추기:** 파일 크기는 대략 파라미터 수 × 가중치당 비트 ÷ 8입니다(저희의 계산). 8B 파라미터의 Q4_K_M은 약 4.6 GiB(4.9 GB)로, 표의 4.58 GiB에 가깝습니다.",
+          "**2단계, 컨텍스트 공간 남기기:** K/V 캐시와 런타임에는 파일 크기 외에 메모리가 더 필요합니다.",
+          "**3단계, 들어가는 가장 큰 유형 고르기:** Q4_K_M 이상에서는 한 단계 올라갈 때마다 메모리가 더 들고 perplexity 변화는 작아집니다(Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
+          "**4단계, 불가피한 경우가 아니면 4비트 미만 피하기:** 테스트 모델에서 Q3_K_M과 Q2_K는 변화가 훨씬 큽니다. 비트가 적은 큰 모델이 비트가 많은 작은 모델을 이길 가능성도 있으므로 자신의 작업으로 둘 다 시험하십시오.",
+          "**5단계, 자신의 작업으로 시험하기:** perplexity는 텍스트 예측을 측정하며 코딩, 수학, 도구 사용을 측정하지 않습니다."
+        ]
+      },
+      "formats": {
+        "id": "formats",
+        "title": "IQ, MXFP4, NVFP4",
+        "items": [
+          "**IQ 유형:** llama.cpp는 IQ1~IQ4 변형을 나열합니다. README 표에서 IQ4_XS는 가중치당 4.46비트, 4.17 GiB로 크기상 Q3_K_M과 Q4_K_M 사이입니다. perplexity 수치는 없어서 저희도 제시하지 않습니다.",
+          "**MXFP4:** Ollama 라이브러리 페이지에 따르면 gpt-oss는 mixture-of-experts 가중치를 파라미터당 4.25비트 MXFP4로 공개했으며, llama.cpp에는 이런 모델을 위한 MXFP4_MOE 파일 유형이 있습니다.",
+          "**NVFP4:** llama.cpp는 NVFP4 파일 유형을 나열하고, Ollama는 qwen3.6에 nvfp4와 mxfp8 태그를 제공합니다. 공개된 perplexity나 속도 수치를 찾지 못해 수치는 제시하지 않습니다.",
+          "**하드웨어 지원은 제각각입니다.** 이 형식을 고르기 전에 모델 게시자와 실행 환경을 확인하십시오."
+        ]
+      },
+      "kvcache": {
+        "id": "kv-cache",
+        "title": "KV 캐시 양자화",
+        "items": [
+          "**별개의 설정:** 가중치 양자화(내려받는 파일)와 K/V 캐시 양자화(컨텍스트에 쓰는 메모리)는 서로 독립적입니다.",
+          "**Ollama:** Ollama FAQ에 따르면 `OLLAMA_KV_CACHE_TYPE`은 f16(기본값), q8_0(f16의 약 절반 메모리, \"a very small loss in precision\"), q4_0(약 4분의 1, \"small-medium loss\"이며 컨텍스트가 클수록 더 두드러질 수 있음)을 받습니다. Flash Attention이 필요하며 모든 모델에 적용됩니다.",
+          "**llama.cpp:** `--cache-type-k`와 `--cache-type-v`는 f32, f16, bf16, f8_e4m3, q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1을 받으며 기본값은 f16입니다.",
+          "**모델에 따라 다름:** Ollama는 영향이 모델과 작업에 따라 다르며 GQA 수가 큰 모델(예: Qwen2)은 더 큰 영향을 받을 수 있다고 밝힙니다."
+        ]
+      },
+      "mistakes": {
+        "id": "misconceptions",
+        "title": "흔한 오해",
+        "items": [
+          "“양자화는 속도를 바꾸지 않는다.” llama.cpp 표에서는 같은 환경에서도 유형마다 생성 속도가 다릅니다.",
+          "“4비트면 항상 괜찮다.” Llama-3-8B에서 Q4_K_M의 측정된 변화는 작지만, 하나의 모델과 하나의 지표입니다. 자신의 작업으로 확인하십시오.",
+          "“안전을 위해 Q8이 필요하다.” Q8_0은 거기서 perplexity가 +0.0026만 늘지만 Q4_K_M의 약 1.7배 메모리가 필요합니다.",
+          "“양자화한 파일은 복원할 수 있다.” 양자화는 정보를 버리므로 F16으로 다시 변환해도 되살아나지 않습니다.",
+          "“파일 크기가 곧 필요한 메모리다.” 컨텍스트(K/V 캐시)와 런타임이 더해집니다."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "LLM 양자화란 무엇입니까?",
+            "a": "양자화는 모델의 가중치를 더 적은 비트로 저장해 정확도를 일부 희생하는 대신 파일 크기와 메모리 사용량을 줄입니다. 유형과 하드웨어에 따라 속도도 달라질 수 있습니다."
+          },
+          {
+            "q": "어떤 양자화 수준을 써야 합니까?",
+            "a": "컨텍스트 공간을 남기고 메모리에 들어가는 가장 큰 유형을 고르십시오. 출발점으로는 Q4_K_M을 권합니다. llama.cpp는 이를 가중치당 4.89비트, Llama-3-8B perplexity +0.1754로 나열합니다."
+          },
+          {
+            "q": "양자화하면 정확도가 떨어집니까?",
+            "a": "그렇습니다. llama.cpp의 Llama-3-8B 주석에서 perplexity 변화는 Q8_0 +0.0026, Q6_K +0.0217, Q5_K_M +0.0569, Q4_K_M +0.1754, Q3_K_M +0.6569, Q2_K +3.5199입니다. 다른 모델과 작업에서는 다를 수 있습니다."
+          },
+          {
+            "q": "Q4와 Q5 중 무엇이 낫습니까?",
+            "a": "Q5_K_M은 perplexity 변화가 더 작고(+0.0569 대 +0.1754) 파일은 더 큽니다(Llama 3.1 8B 기준 5.33 대 4.58 GiB). 컨텍스트 공간을 남기고도 들어간다면 원본에 더 가깝고, 그렇지 않으면 Q4_K_M을 쓰십시오."
+          },
+          {
+            "q": "Q8은 그만한 가치가 있습니까?",
+            "a": "Q8_0은 표에서 원본에 가장 가깝지만(+0.0026) 크기는 7.95 GiB로 Q4_K_M의 4.58 GiB보다 큽니다. 메모리에 여유가 있고 자신의 작업에서 차이가 나타날 때만 가치가 있습니다."
+          },
+          {
+            "q": "코딩에는 Q4와 Q8 중 무엇이 좋습니까?",
+            "a": "코딩에 특화된 측정은 없습니다. 공개된 수치는 텍스트 예측 지표인 perplexity이므로, 자신의 코딩 작업을 두 수준에서 실행해 비교하십시오."
+          },
+          {
+            "q": "Q6이나 Q7이 있습니까?",
+            "a": "Q6_K는 표준 유형입니다(가중치당 6.56비트, Llama 3.1 8B 기준 6.14 GiB). llama.cpp에는 Q7 유형이 없으며 다음 단계는 Q8_0입니다."
+          },
+          {
+            "q": "IQ, MXFP4, NVFP4는 무엇입니까?",
+            "a": "IQ 유형은 낮은 비트 폭을 위한 비선형 형식인 i-quants입니다. MXFP4와 NVFP4는 llama.cpp가 파일 유형으로 나열하는 4비트 부동소수점 형식입니다. 공개된 수치를 찾지 못해 품질이나 속도 수치는 제시하지 않습니다."
+          },
+          {
+            "q": "양자화가 컨텍스트 길이에 영향을 줍니까?",
+            "a": "아니요. 양자화는 가중치를 바꿀 뿐 모델이 지원하는 최대 컨텍스트를 바꾸지 않습니다. 컨텍스트를 담는 K/V 캐시는 추가 메모리를 쓰며 따로 양자화할 수 있습니다."
+          },
+          {
+            "q": "Q4 모델을 원래 정밀도로 되돌릴 수 있습니까?",
+            "a": "아니요. 양자화는 정보를 버리므로 양자화된 파일을 F16으로 변환해도 원래 가중치는 복원되지 않습니다. llama-quantize도 이미 양자화된 텐서를 다시 양자화하면 품질이 크게 떨어질 수 있다고 경고합니다."
+          }
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) -- 가중치당 비트, 크기, 속도, 70B 메모리 예시(2026-12-11 확인).",
+          "[llama.cpp quantize.cpp (type list and perplexity notes)](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/quantize.cpp) -- 유형 목록과 Llama-3-8B perplexity 주석(2026-12-11 확인).",
+          "[llama.cpp llama.h (file types incl. MXFP4_MOE, NVFP4)](https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h) -- MXFP4_MOE와 NVFP4를 포함한 파일 유형(2026-12-11 확인).",
+          "[llama.cpp releases (GitHub)](https://github.com/ggml-org/llama.cpp/releases) -- 최신 릴리스 b13171, 2026-12-11 게시.",
+          "[llama.cpp server README (cache-type options)](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- KV 캐시 유형 옵션(2026-12-11 확인).",
+          "[Ollama FAQ: K/V cache quantization and Flash Attention](https://docs.ollama.com/faq) -- OLLAMA_KV_CACHE_TYPE 값과 설명(2026-12-11 확인).",
+          "[Ollama library: gpt-oss](https://ollama.com/library/gpt-oss) -- 파라미터당 4.25비트 MXFP4(2026-12-11 확인).",
+          "[Ollama library: qwen3.6 (tags)](https://ollama.com/library/qwen3.6/tags) -- nvfp4와 mxfp8 태그(2026-12-11 확인).",
+          "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, 2026-12-05 릴리스."
+        ]
+      }
     },
-  };
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Q4 vs Q5 vs Q8: 2026년에는 어떤 양자화 수준을 써야 할까",
+      "description": "llama.cpp가 공개한 가중치당 비트, 파일 크기, perplexity 변화로 Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ, MXFP4를 비교하고 KV 캐시 유형도 설명합니다.",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "url": "https://www.promptquorum.com/ko/local-llms/quantization-levels-comparison",
+      "inLanguage": "ko",
+      "proficiencyLevel": "Intermediate",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "LLM Quantization"
+        },
+        {
+          "@type": "Thing",
+          "name": "llama.cpp"
+        },
+        {
+          "@type": "Thing",
+          "name": "GGUF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "KV cache"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LLM 양자화란 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "양자화는 모델의 가중치를 더 적은 비트로 저장해 정확도를 일부 희생하는 대신 파일 크기와 메모리 사용량을 줄입니다. 유형과 하드웨어에 따라 속도도 달라질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 양자화 수준을 써야 합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "컨텍스트 공간을 남기고 메모리에 들어가는 가장 큰 유형을 고르십시오. 출발점으로는 Q4_K_M을 권합니다. llama.cpp는 이를 가중치당 4.89비트, Llama-3-8B perplexity +0.1754로 나열합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "양자화하면 정확도가 떨어집니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "그렇습니다. llama.cpp의 Llama-3-8B 주석에서 perplexity 변화는 Q8_0 +0.0026, Q6_K +0.0217, Q5_K_M +0.0569, Q4_K_M +0.1754, Q3_K_M +0.6569, Q2_K +3.5199입니다. 다른 모델과 작업에서는 다를 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4와 Q5 중 무엇이 낫습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q5_K_M은 perplexity 변화가 더 작고(+0.0569 대 +0.1754) 파일은 더 큽니다(Llama 3.1 8B 기준 5.33 대 4.58 GiB). 컨텍스트 공간을 남기고도 들어간다면 원본에 더 가깝고, 그렇지 않으면 Q4_K_M을 쓰십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q8은 그만한 가치가 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q8_0은 표에서 원본에 가장 가깝지만(+0.0026) 크기는 7.95 GiB로 Q4_K_M의 4.58 GiB보다 큽니다. 메모리에 여유가 있고 자신의 작업에서 차이가 나타날 때만 가치가 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "코딩에는 Q4와 Q8 중 무엇이 좋습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "코딩에 특화된 측정은 없습니다. 공개된 수치는 텍스트 예측 지표인 perplexity이므로, 자신의 코딩 작업을 두 수준에서 실행해 비교하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q6이나 Q7이 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q6_K는 표준 유형입니다(가중치당 6.56비트, Llama 3.1 8B 기준 6.14 GiB). llama.cpp에는 Q7 유형이 없으며 다음 단계는 Q8_0입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "IQ, MXFP4, NVFP4는 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IQ 유형은 낮은 비트 폭을 위한 비선형 형식인 i-quants입니다. MXFP4와 NVFP4는 llama.cpp가 파일 유형으로 나열하는 4비트 부동소수점 형식입니다. 공개된 수치를 찾지 못해 품질이나 속도 수치는 제시하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "양자화가 컨텍스트 길이에 영향을 줍니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 양자화는 가중치를 바꿀 뿐 모델이 지원하는 최대 컨텍스트를 바꾸지 않습니다. 컨텍스트를 담는 K/V 캐시는 추가 메모리를 쓰며 따로 양자화할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q4 모델을 원래 정밀도로 되돌릴 수 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 양자화는 정보를 버리므로 양자화된 파일을 F16으로 변환해도 원래 가중치는 복원되지 않습니다. llama-quantize도 이미 양자화된 텐서를 다시 양자화하면 품질이 크게 떨어질 수 있다고 경고합니다."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "llama.cpp 양자화 유형 비교",
+      "inLanguage": "ko",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Q2_K",
+          "description": "가중치당 3.16비트, 2.95 GiB(Llama 3.1 8B), perplexity 변화 +3.5199(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Q3_K_M",
+          "description": "가중치당 4.00비트, 3.74 GiB(Llama 3.1 8B), perplexity 변화 +0.6569(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ4_XS",
+          "description": "가중치당 4.46비트, 4.17 GiB(Llama 3.1 8B), perplexity 변화 —(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Q4_K_M",
+          "description": "가중치당 4.89비트, 4.58 GiB(Llama 3.1 8B), perplexity 변화 +0.1754(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Q5_K_M",
+          "description": "가중치당 5.70비트, 5.33 GiB(Llama 3.1 8B), perplexity 변화 +0.0569(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Q6_K",
+          "description": "가중치당 6.56비트, 6.14 GiB(Llama 3.1 8B), perplexity 변화 +0.0217(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Q8_0",
+          "description": "가중치당 8.50비트, 7.95 GiB(Llama 3.1 8B), perplexity 변화 +0.0026(Llama-3-8B)."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "F16",
+          "description": "가중치당 16.00비트, 14.96 GiB(Llama 3.1 8B), perplexity 변화 ref.(Llama-3-8B)."
+        }
+      ]
+    }
+  },
+}

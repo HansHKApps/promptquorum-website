@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -62545,5 +62545,88 @@
       "t14": "2026-12-25",
       "t28": "2027-01-08"
     }
+  },
+  {
+    "id": "c6cfe077-372d-44aa-bf16-f9209b5e276e",
+    "slug": "/local-llms/best-local-llms-code-review",
+    "date": "2026-12-11T18:57:36.654Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLMs for Code Review 2026: Accuracy vs Speed",
+        "new": "Best Local LLMs for Code Review 2026: What the Scores Show"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Qwen2.5-Coder 32B catches 88% of code review bugs. Llama 3.3 70B best for security. DeepSeek-R1 14B for algorithms. Comparison by code type -- 2026.",
+        "new": "Local coding models for code review: licences, sizes, Ollama downloads and vendor-reported SWE-bench scores, plus what those scores do not measure."
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: sourced models, no invented scores; meta no longer promises 88% bug detection",
+    "queries": [
+      "best llm for code review",
+      "local llm for code review",
+      "best model for code review"
+    ],
+    "baseline": {
+      "position": 11,
+      "impressions": 2493,
+      "clicks": 38,
+      "ctr": 0.0152426795026073,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c2a8e29d-bebc-4102-8e16-f2e67e25a922",
+    "slug": "/local-llms/quantization-levels-comparison",
+    "date": "2026-12-11T18:57:36.764Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Q4 vs Q5 vs Q8: Best LLM Quantization for Speed, RAM & Quality (2026)",
+        "new": "Q4 vs Q5 vs Q8 Quantization: Size, Quality, Speed (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Full GGUF quantization comparison: Q2, Q3, Q4, Q5, Q6, Q8. Learn trade-offs in accuracy, latency, and memory for optimal local LLM performance.",
+        "new": "Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ and MXFP4 compared with llama.cpp's published bits per weight, file sizes and perplexity changes, plus KV cache types."
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: llama.cpp sourced figures, IQ/MXFP4/NVFP4 and KV cache sections added; unsourced VRAM/MMLU claims removed",
+    "queries": [
+      "q4 vs q5 quantization",
+      "4 bit vs 5 bit quantization",
+      "kv cache q4 vs q8",
+      "iq4 vs q4 quant"
+    ],
+    "baseline": {
+      "position": 7.45,
+      "impressions": 5077,
+      "clicks": 27,
+      "ctr": 0.00531810124089029,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "03b7170a-4a40-47ea-a7c1-1ddbbbcc0b39",
+    "slug": "/local-llms/best-local-llms-code-review",
+    "date": "2026-12-11T19:09:23.147Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLMs for Code Review 2026: What the Scores Show",
+        "new": "Local LLMs for Code Review 2026: Models, Licences, Reported Scores"
+      },
+      {
+        "field": "faq",
+        "old": "No public benchmark ranks local models on code review; two publish scores",
+        "new": "We found no public benchmark; four cards list SWE-bench Verified (73.4, 70.6, 68.0, 53.2)"
+      }
+    ],
+    "reason": "Review fix: drop Best from seoTitle, soften no-benchmark claim, correct score count (FAQ answer rewritten)",
+    "baseline": null,
+    "deployedAt": null
   }
 ]
