@@ -1,0 +1,386 @@
+
+## 2026-12-11 (vs HEAD)
+- How To Evaluate Prompt Quality: Metrics, Tests, Checklist
+- Evaluate prompt quality with a test set, pass/fail scoring, and LLM-as-judge. A framework for accuracy, consistency, and instruction-following rate.
+- Evaluate prompt quality systematically: build a 20-case test set, score it with binary pass/fail or LLM-as-judge, and compare pass rates across models.
+- The same prompt can pass on one model and fail on another, so measure each model separately
+- LLM-as-judge scoring scales to large test sets; check a sample against human labels
+- Prompt quality measures how reliably a prompt produces the intended output across varied inputs. It has three dimensions: accuracy, consistency, and instruction-following rate. A reasonable working target is that at least 85% of test outputs are correct, consistent, and properly formatted; set your 
+- Manual spot-checking is non-repeatable (different reviewers pick different examples), selection-biased (reviewers tend to pick cases they expect to pass), and does not scale (10 examples cover only a small share of real input types). A fixed test set gives comparable results across prompt versions a
+- Start with 20 cases: 10 happy-path inputs covering typical use, 5 edge cases testing boundaries (empty input, very long input, multilingual text), and 5 adversarial inputs designed to break the prompt. Twenty cases is a starting point, not statistical proof: one case moves the pass rate by 5 points,
+- Does prompt quality differ between GPT-6.2 Sol and Claude Opus 5.5?
+- It can. The same prompt may pass on one model and fail on the other, because models differ in how they handle output formats, system prompts, and conflicting instructions. Measure pass rate separately on each model you plan to deploy, using the same test set and the same pass criteria.
+- LLM-as-judge uses a capable model like GPT-6.2 Sol or Claude Opus 5.5 to score outputs against a rubric prompt. The judge receives the original input, the output, and the evaluation criteria, then returns a score with a justification. Use it for free-text outputs where binary pass/fail is not enough
+- Record the pass rate on the first test run as your baseline. One simple gate: if a prompt change drops pass rate by more than 5 points against the baseline, block the deployment. Many teams can start with an 85–95% target for production prompts. For critical workflows (legal, medical, financial), us
+- Which quality check ensures that all variables in a prompt are correctly replaced?
+- A content substitution check. Render the prompt with each test case, then verify that every placeholder (for example {customer_name}) was replaced by the intended value and that no unfilled braces remain. This is a simple string check you can run before any model call.
+- How do I compare two prompts to see which one works better?
+- Run both prompts on the same test set, with the same model and settings, and score them against the same pass criteria. Compare the pass rates, then read the cases where only one prompt passed. If the difference is one or two cases out of 20, add more cases or repeat the runs before deciding.
+- LLM-as-judge (GPT-6.2 Sol or Claude scoring outputs against a rubric) scales to free-text tasks
+- Use PromptQuorum to send the same prompt to GPT-6.2 Sol and Claude Opus 5.5 and compare the answers side by side
+- **Manual spot-checking produces irreproducible results and misses the edge cases that cause production failures.** Two engineers reviewing the same prompt against different handpicked examples will reach different conclusions.\n\nThe structural problems with manual review:\n\n- **Selection bias:** R
+- **Build a test set by collecting inputs across three categories then writing explicit pass criteria for each before you run any tests.**\n\n**Happy-path inputs (50%):** Typical inputs the prompt was designed to handle. All should pass.\n\n**Edge-case inputs (25%):** Inputs at the boundary: empty inp
+- Run 20 test inputs: 10 customer emails (happy path), 5 edge cases (empty body, non-English, no subject line), 5 adversarial inputs (instructions embedded in email body). Pass criterion: JSON output with fields [reason, priority, sentiment] all populated, priority in [low, medium, high].
+- **Choose your scoring method based on output type: binary pass/fail for structured outputs, 1-5 rubric for generation tasks, and LLM-as-judge for free-text evaluation.**\n\n**Binary pass/fail** is the most actionable. Use for JSON outputs, classification results, and outputs with a clear correct ans
+- Varies: check against human scores
+- **Yes. The same prompt can pass on one model and fail on another, so measure pass rate separately for each model you deploy.**\n\nPlaces to check for differences:\n\n- **Structured output:** whether the model keeps to your JSON schema, including optional and nested fields\n- **Conflicting instructio
+- Do not assume a prompt that passes on GPT-6.2 Sol will pass on Claude Opus 5.5. Run the same test set on every model you plan to deploy — a prompt may need model-specific tuning.
+- Collect 20 test inputs: 10 happy-path, 5 edge cases, 5 adversarial. Write expected outputs or pass criteria for each.
+- Send the same test inputs to every model you plan to deploy (PromptQuorum shows their answers side by side), score them, and compare pass rates per model.
+- Include edge cases and adversarial inputs from the start. A 20-case test set should include at least 5 of each.
+- A prompt that passes on one model can fail on another. Assuming one model\'s pass rate applies to a second model leads to production surprises.
+- Run the test set separately on each model you plan to deploy.
+- **Prompt test records can support AI quality documentation, but they do not by themselves make a system compliant.**\n\n**EU:** The EU AI Act sets testing and documentation obligations for high-risk AI systems. After the 2026 amendment ([Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2
+- Keep test sets, pass-rate history and prompt versions together in your prompt library, so you can show what was tested and when.
+- [How to Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — Multi-model evaluation for GPT-6.2 Sol vs Claude vs Gemini
+- Prompt quality measures how reliably a prompt produces the intended output across varied inputs. It has three dimensions: accuracy, consistency, and instruction-following rate. A reasonable working target is that at least 85% of test outputs are correct, consistent, and properly formatted; set your 
+- Manual spot-checking is non-repeatable (different reviewers pick different examples), selection-biased (reviewers tend to pick cases they expect to pass), and does not scale (10 examples cover only a small share of real input types). A fixed test set gives comparable results across prompt versions a
+- Start with 20 cases: 10 happy-path inputs covering typical use, 5 edge cases testing boundaries (empty input, very long input, multilingual text), and 5 adversarial inputs designed to break the prompt. Twenty cases is a starting point, not statistical proof: one case moves the pass rate by 5 points,
+- Does prompt quality differ between GPT-6.2 Sol and Claude Opus 5.5?
+- It can. The same prompt may pass on one model and fail on the other, because models differ in how they handle output formats, system prompts, and conflicting instructions. Measure pass rate separately on each model you plan to deploy, using the same test set and the same pass criteria.
+- LLM-as-judge uses a capable model like GPT-6.2 Sol or Claude Opus 5.5 to score outputs against a rubric prompt. The judge receives the original input, the output, and the evaluation criteria, then returns a score with a justification. Use it for free-text outputs where binary pass/fail is not enough
+- Record the pass rate on the first test run as your baseline. One simple gate: if a prompt change drops pass rate by more than 5 points against the baseline, block the deployment. Many teams can start with an 85–95% target for production prompts. For critical workflows (legal, medical, financial), us
+- Which quality check ensures that all variables in a prompt are correctly replaced?
+- A content substitution check. Render the prompt with each test case, then verify that every placeholder (for example {customer_name}) was replaced by the intended value and that no unfilled braces remain. This is a simple string check you can run before any model call.
+- How do I compare two prompts to see which one works better?
+- Run both prompts on the same test set, with the same model and settings, and score them against the same pass criteria. Compare the pass rates, then read the cases where only one prompt passed. If the difference is one or two cases out of 20, add more cases or repeat the runs before deciding.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals): open-source framework for evaluating LLM outputs. OpenAI\'s separate hosted Evals product was [shut down on November 30, 2026](https://developers.openai.com/api/docs/deprecations).
+- [NIST AI Risk Management Framework (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework): voluntary framework, version 1.0 published January 2023.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685): Zheng et al., 2023. Study of LLM judges and their biases.
+- Prompt-Qualität systematisch messen: Testsets mit 20 Fällen, Pass/Fail-Scoring und LLM-as-Judge für Accuracy, Konsistenz und Instruction-Following.
+- Prompt-Qualität bewerten mit Testsets, Scoring-Rubriken und Multi-Modell-Vergleich: Pass-Raten je Modell messen statt Stichproben prüfen.
+- Derselbe Prompt kann bei einem Modell bestehen und bei einem anderen scheitern, deshalb jedes Modell einzeln messen
+- LLM-as-Judge skaliert auf große Test-Sets; prüfe eine Stichprobe gegen menschliche Bewertungen
+- Prompt-Qualität misst, wie zuverlässig ein Prompt über verschiedene Eingaben die beabsichtigte Ausgabe erzeugt. Sie hat drei Dimensionen: Accuracy, Konsistenz und Instruction-Following Rate. Ein sinnvolles Arbeitsziel: mindestens 85 % der Test-Ausgaben sind korrekt, konsistent und richtig formatiert
+- Manuelles Spot-Checking ist nicht wiederholbar (jeder Reviewer wählt andere Beispiele), auswahlverzerrt (gewählt werden eher Fälle, die vermutlich bestehen) und nicht skalierbar (10 Beispiele decken nur einen kleinen Teil der echten Eingaben ab). Ein festes Test-Set liefert vergleichbare Ergebnisse 
+- Starte mit 20 Fällen: 10 typische Eingaben, 5 Edge Cases (leere Eingabe, sehr lange Eingabe, mehrsprachiger Text) und 5 Adversarial Inputs. 20 Fälle sind ein Anfang, kein statistischer Beweis: Ein einzelner Fall verschiebt die Pass-Rate um 5 Punkte. Ergänze neue Fälle, sobald du neue Fehler findest.
+- Unterscheidet sich die Prompt-Qualität zwischen GPT-6.2 Sol und Claude Opus 5.5?
+- Das kann passieren. Modelle gehen unterschiedlich mit Ausgabeformaten, System-Prompts und widersprüchlichen Anweisungen um. Miss die Pass-Rate für jedes eingesetzte Modell getrennt, mit demselben Test-Set und denselben Kriterien.
+- Bei LLM-as-Judge bewertet ein leistungsfähiges Modell wie GPT-6.2 Sol oder Claude Opus 5.5 Ausgaben anhand einer Rubrik. Es erhält Eingabe, Ausgabe und Kriterien und gibt eine Punktzahl mit Begründung zurück. Nutze das für Freitext, bei dem Pass/Fail nicht reicht. Es skaliert auf große Test-Sets, pr
+- Speichere die Pass-Rate des ersten Durchlaufs als Baseline. Ein einfaches Gate: Sinkt sie nach einer Prompt-Änderung um mehr als 5 Punkte, blockierst du das Deployment. Als Ziel für produktive Prompts kannst du mit 85–95 % beginnen. Für kritische Workflows (Recht, Medizin, Finanzen) gelten strengere
+- Muss ich bei der Prompt-Bewertung die DSGVO beachten?
+- Ja, sobald Testfälle oder Ausgaben personenbezogene Daten enthalten. Dann brauchst du unter anderem eine Rechtsgrundlage und gegebenenfalls einen Auftragsverarbeitungsvertrag mit dem Anbieter (Artikel 28). Anonymisierte oder synthetische Testfälle verringern das Risiko. Lass deinen Fall rechtlich pr
+- Ja. Ein 20er Test-Set lässt sich auch ohne eigene Plattform in einer Tabelle pflegen und ist besonders sinnvoll, wenn LLMs in kundennahen Abläufen eingesetzt werden. Die dokumentierten Ergebnisse können bei internen Prüfungen helfen, ersetzen aber keine Zertifizierung oder Rechtsprüfung.
+- Welcher Qualitätscheck stellt sicher, dass alle Variablen im Prompt ersetzt werden?
+- Ein Check der Inhaltsersetzung. Rendere den Prompt mit jedem Testfall und prüfe, ob jeder Platzhalter (etwa {customer_name}) durch den richtigen Wert ersetzt wurde und keine offenen Klammern übrig sind. Das ist ein einfacher Textvergleich vor jedem Modellaufruf.
+- Wie vergleiche ich zwei Prompts miteinander?
+- Führe beide mit demselben Test-Set, Modell und denselben Einstellungen aus und bewerte sie nach denselben Kriterien. Vergleiche die Pass-Raten und lies die Fälle, in denen nur einer bestanden hat. Beträgt der Unterschied nur ein oder zwei von 20 Fällen, ergänze Fälle oder wiederhole die Läufe.
+- LLM-as-Judge (GPT-6.2 Sol oder Claude bewertet Ausgaben gegen eine Rubrik) skaliert auf Free-Text-Aufgaben
+- Nutze PromptQuorum, um denselben Prompt an GPT-6.2 Sol und Claude Opus 5.5 zu senden und die Antworten nebeneinander zu vergleichen
+- **Manuelles Spot-Checking erzeugt nicht wiederholbare Ergebnisse und verfehlt die Edge Cases, die Produktionsfehler verursachen.** Zwei Entwickler, die denselben Prompt gegen unterschiedliche handgewählte Beispiele überprüfen, erreichen unterschiedliche Schlussfolgerungen.\n\nDie strukturellen Probl
+- **Erstelle einen Test-Set, indem du Eingaben über drei Kategorien hinweg sammelst, dann schreibe explizite Pass-Kriterien für jeden, bevor du Tests ausführst.**\n\n**Happy-Path-Eingaben (50 %):** Typische Eingaben, für die der Prompt designed wurde. Alle sollten bestehen.\n\n**Edge-Case-Eingaben (25
+- 20 Test-Eingaben durchführen: 10 Kundenmails (Happy Path), 5 Edge Cases (leerer Body, Nicht-Englisch, keine Subject Line), 5 Adversarial Inputs (Anweisungen im E-Mail-Body eingebettet). Pass-Kriterium: JSON-Ausgabe mit Feldern [reason, priority, sentiment] alle populiert, priority in [low, medium, h
+- **Wähle deine Scoring-Methode basierend auf Output-Typ: Binary Pass/Fail für strukturierte Ausgaben, 1-5 Rubrik für Generation-Aufgaben und LLM-as-Judge für Free-Text-Bewertung.**\n\n**Binary Pass/Fail** ist am aussagekräftigsten. Verwende für JSON-Ausgaben, Classification-Ergebnisse und Ausgaben mi
+- Schwankt: gegen Menschen prüfen
+- **Ja. Derselbe Prompt kann bei einem Modell bestehen und bei einem anderen scheitern, deshalb misst du die Pass-Rate für jedes eingesetzte Modell getrennt.**\n\nHier lohnt der Vergleich:\n\n- **Strukturierte Ausgabe:** ob das Modell dein JSON-Schema einhält, auch bei optionalen und verschachtelten F
+- Gehe nicht davon aus, dass ein Prompt, der auf GPT-6.2 Sol bestanden hat, auf Claude Opus 5.5 bestehen wird. Führe denselben Test-Set auf jedem Modell aus, das du einsetzen möchtest — ein Prompt kann modellspezifisches Tuning benötigen.
+- Sammle 20 Test-Eingaben: 10 Happy-Path, 5 Edge Cases, 5 Adversarial. Schreibe für jede die erwartete Ausgabe oder das Pass-Kriterium auf.
+- Sende dieselben Test-Eingaben an jedes Modell, das du einsetzen willst (PromptQuorum zeigt die Antworten nebeneinander), bewerte sie und vergleiche die Pass-Raten je Modell.
+- Plane Edge Cases und Adversarial Inputs von Anfang an ein. Ein 20er Test-Set sollte mindestens 5 von jeder Sorte enthalten.
+- Ein Prompt, der bei einem Modell besteht, kann bei einem anderen scheitern. Wer die Pass-Rate überträgt, erlebt in der Produktion Überraschungen.
+- Führe das Test-Set für jedes eingesetzte Modell getrennt aus.
+- **Testprotokolle zu Prompts können die Qualitätsdokumentation stützen, machen ein System aber nicht allein rechtskonform.**\n\n**EU:** Der EU AI Act verlangt für Hochrisiko-KI-Systeme Tests und Dokumentation. Nach der Änderung von 2026 ([Verordnung (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2
+- Bewahre Test-Sets, Pass-Raten und Prompt-Versionen zusammen in deiner Prompt-Bibliothek auf, damit du zeigen kannst, was wann getestet wurde.
+- [Wie man Prompts über Modelle testet](/de/prompt-engineering/how-to-test-prompts-across-models) — Multi-Model-Bewertung für GPT-6.2 Sol vs Claude vs Gemini
+- Prompt-Qualität misst, wie zuverlässig ein Prompt über verschiedene Eingaben die beabsichtigte Ausgabe erzeugt. Sie hat drei Dimensionen: Accuracy, Konsistenz und Instruction-Following Rate. Ein sinnvolles Arbeitsziel: mindestens 85 % der Test-Ausgaben sind korrekt, konsistent und richtig formatiert
+- Manuelles Spot-Checking ist nicht wiederholbar (jeder Reviewer wählt andere Beispiele), auswahlverzerrt (gewählt werden eher Fälle, die vermutlich bestehen) und nicht skalierbar (10 Beispiele decken nur einen kleinen Teil der echten Eingaben ab). Ein festes Test-Set liefert vergleichbare Ergebnisse 
+- Starte mit 20 Fällen: 10 typische Eingaben, 5 Edge Cases (leere Eingabe, sehr lange Eingabe, mehrsprachiger Text) und 5 Adversarial Inputs. 20 Fälle sind ein Anfang, kein statistischer Beweis: Ein einzelner Fall verschiebt die Pass-Rate um 5 Punkte. Ergänze neue Fälle, sobald du neue Fehler findest.
+- Unterscheidet sich die Prompt-Qualität zwischen GPT-6.2 Sol und Claude Opus 5.5?
+- Das kann passieren. Modelle gehen unterschiedlich mit Ausgabeformaten, System-Prompts und widersprüchlichen Anweisungen um. Miss die Pass-Rate für jedes eingesetzte Modell getrennt, mit demselben Test-Set und denselben Kriterien.
+- Bei LLM-as-Judge bewertet ein leistungsfähiges Modell wie GPT-6.2 Sol oder Claude Opus 5.5 Ausgaben anhand einer Rubrik. Es erhält Eingabe, Ausgabe und Kriterien und gibt eine Punktzahl mit Begründung zurück. Nutze das für Freitext, bei dem Pass/Fail nicht reicht. Es skaliert auf große Test-Sets, pr
+- Speichere die Pass-Rate des ersten Durchlaufs als Baseline. Ein einfaches Gate: Sinkt sie nach einer Prompt-Änderung um mehr als 5 Punkte, blockierst du das Deployment. Als Ziel für produktive Prompts kannst du mit 85–95 % beginnen. Für kritische Workflows (Recht, Medizin, Finanzen) gelten strengere
+- Muss ich bei der Prompt-Bewertung die DSGVO beachten?
+- Ja, sobald Testfälle oder Ausgaben personenbezogene Daten enthalten. Dann brauchst du unter anderem eine Rechtsgrundlage und gegebenenfalls einen Auftragsverarbeitungsvertrag mit dem Anbieter (Artikel 28). Anonymisierte oder synthetische Testfälle verringern das Risiko. Lass deinen Fall rechtlich pr
+- Ja. Ein 20er Test-Set lässt sich auch ohne eigene Plattform in einer Tabelle pflegen und ist besonders sinnvoll, wenn LLMs in kundennahen Abläufen eingesetzt werden. Die dokumentierten Ergebnisse können bei internen Prüfungen helfen, ersetzen aber keine Zertifizierung oder Rechtsprüfung.
+- Welcher Qualitätscheck stellt sicher, dass alle Variablen im Prompt ersetzt werden?
+- Ein Check der Inhaltsersetzung. Rendere den Prompt mit jedem Testfall und prüfe, ob jeder Platzhalter (etwa {customer_name}) durch den richtigen Wert ersetzt wurde und keine offenen Klammern übrig sind. Das ist ein einfacher Textvergleich vor jedem Modellaufruf.
+- Wie vergleiche ich zwei Prompts miteinander?
+- Führe beide mit demselben Test-Set, Modell und denselben Einstellungen aus und bewerte sie nach denselben Kriterien. Vergleiche die Pass-Raten und lies die Fälle, in denen nur einer bestanden hat. Beträgt der Unterschied nur ein oder zwei von 20 Fällen, ergänze Fälle oder wiederhole die Läufe.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals): Open-Source-Framework zur Bewertung von LLM-Ausgaben. Das separate gehostete Evals-Produkt von OpenAI wurde [am 30. November 2026 eingestellt](https://developers.openai.com/api/docs/deprecations).
+- [NIST AI Risk Management Framework (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework): freiwilliges Framework, Version 1.0 vom Januar 2023.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685): Zheng et al., 2023. Studie zu LLM-Bewertern und ihren Verzerrungen.
+- Evalúa la calidad de los prompts de forma sistemática: crea 20 casos de prueba, puntúa con pass/fail o LLM-as-judge y compara tasas de éxito por modelo.
+- Un mismo prompt puede aprobar en un modelo y fallar en otro, así que mide cada modelo por separado
+- LLM-as-judge escala a conjuntos grandes; contrasta una muestra con puntuaciones humanas
+- La calidad de un prompt mide con qué fiabilidad produce la salida deseada ante entradas variadas. Tiene tres dimensiones: precisión, consistencia y tasa de seguimiento de instrucciones. Un objetivo de trabajo razonable es que al menos el 85 % de las salidas de prueba sean correctas, consistentes y b
+- La revisión manual no es repetible (cada revisor elige ejemplos distintos), tiene sesgo de selección (se tiende a elegir casos que se espera que aprueben) y no escala (10 ejemplos cubren solo una pequeña parte de las entradas reales). Un conjunto de prueba fijo da resultados comparables entre versio
+- Empieza con 20 casos: 10 entradas típicas, 5 casos límite (entrada vacía, muy larga, texto multilingüe) y 5 entradas adversariales. Veinte casos son un punto de partida, no una prueba estadística: un solo caso mueve la tasa 5 puntos, así que añade casos cuando descubras fallos nuevos.
+- ¿Difiere la calidad de los prompts entre GPT-6.2 Sol y Claude Opus 5.5?
+- Puede ocurrir. Los modelos tratan de forma distinta los formatos de salida, los prompts de sistema y las instrucciones en conflicto. Mide la tasa de éxito por separado en cada modelo, con el mismo conjunto de prueba y los mismos criterios.
+- LLM-as-judge usa un modelo capaz como GPT-6.2 Sol o Claude Opus 5.5 para puntuar salidas con una rúbrica. El juez recibe la entrada, la salida y los criterios, y devuelve una puntuación con justificación. Úsalo para texto libre cuando aprobar/suspender no baste. Escala a conjuntos grandes, pero revi
+- Registra la tasa de éxito de la primera ejecución como línea base. Un control sencillo: si un cambio de prompt la baja más de 5 puntos, bloquea el despliegue. Para producción puedes empezar con un objetivo del 85–95 %. En flujos críticos (legal, médico, financiero), usa un control más estricto y rev
+- Depende del uso. El AI Act de la UE exige pruebas documentadas a los sistemas de alto riesgo, con plazos a partir de diciembre de 2027, y las leyes de protección de datos se aplican si los casos de prueba contienen datos personales. Consulta a un especialista para tu caso.
+- ¿Qué control de calidad garantiza que todas las variables de un prompt se sustituyan?
+- Un control de sustitución de contenido. Genera el prompt con cada caso de prueba y comprueba que cada marcador (por ejemplo, {customer_name}) se haya sustituido por el valor correcto y que no queden llaves sin rellenar. Es una comprobación de texto que puedes hacer antes de llamar al modelo.
+- ¿Cómo comparo dos prompts para saber cuál funciona mejor?
+- Ejecuta ambos con el mismo conjunto de prueba, modelo y ajustes, y puntúalos con los mismos criterios. Compara las tasas de éxito y revisa los casos en los que solo uno aprobó. Si la diferencia es de uno o dos casos sobre 20, añade casos o repite las ejecuciones.
+- LLM-as-judge (GPT-6.2 Sol o Claude puntúa salidas contra una rúbrica) escala a tareas de texto libre
+- Usa PromptQuorum para enviar el mismo prompt a GPT-6.2 Sol y Claude Opus 5.5 y comparar las respuestas lado a lado
+- **La verificación manual por muestras produce resultados no reproducibles y pasa por alto los casos límite que causan fallos en producción.** Dos ingenieros que revisan el mismo prompt contra ejemplos escogidos a mano diferentes llegarán a conclusiones diferentes.\n\nLos problemas estructurales de l
+- **Construye un conjunto de prueba recogiendo entradas en tres categorías y luego escribiendo criterios de éxito explícitos para cada una antes de ejecutar cualquier prueba.**\n\n**Entradas de ruta estándar (50 %):** Entradas típicas que el prompt fue diseñado para manejar. Todas deberían pasar.\n\n*
+- Ejecuta 20 entradas de prueba: 10 correos de clientes (ruta estándar), 5 casos límite (cuerpo vacío, no inglés, sin línea de asunto), 5 entradas adversariales (instrucciones incrustadas en el cuerpo del correo). Criterio de éxito: salida JSON con campos [motivo, prioridad, sentimiento] todos relleno
+- **Elige tu método de puntuación según el tipo de salida: pass/fail binario para salidas estructuradas, rúbrica 1-5 para tareas de generación, y LLM-as-judge para evaluación de texto libre.**\n\n**Pass/fail binario** es el más útil. Úsalo para salidas JSON, resultados de clasificación y salidas con u
+- Variable: contrastar con humanos
+- **Sí. Un mismo prompt puede aprobar en un modelo y fallar en otro, así que mide la tasa de éxito por separado en cada modelo que despliegues.**\n\nDónde buscar diferencias:\n\n- **Salida estructurada:** si el modelo respeta tu esquema JSON, incluidos los campos opcionales y anidados\n- **Instruccion
+- No asumas que un prompt que pasa en GPT-6.2 Sol pasará en Claude Opus 5.5. Ejecuta el mismo conjunto de prueba en cada modelo que planees desplegar — un prompt puede necesitar ajuste específico por modelo.
+- Recoge 20 entradas de prueba: 10 de ruta estándar, 5 casos límite, 5 adversariales. Escribe la salida esperada o el criterio de éxito de cada una.
+- Envía las mismas entradas a cada modelo que vayas a desplegar (PromptQuorum muestra las respuestas lado a lado), puntúalas y compara las tasas de éxito.
+- Incluye casos límite y entradas adversariales desde el principio. Un conjunto de 20 casos debería tener al menos 5 de cada tipo.
+- Un prompt que aprueba en un modelo puede fallar en otro. Dar por válida la misma tasa de éxito provoca sorpresas en producción.
+- Ejecuta el conjunto de prueba por separado en cada modelo que vayas a desplegar.
+- **Los registros de pruebas de prompts pueden apoyar la documentación de calidad, pero por sí solos no hacen que un sistema cumpla la normativa.**\n\n**UE:** El AI Act impone obligaciones de pruebas y documentación a los sistemas de IA de alto riesgo. Tras la modificación de 2026 ([Reglamento (UE) 20
+- Guarda juntos en tu biblioteca de prompts los conjuntos de prueba, el historial de tasas de éxito y las versiones, para poder mostrar qué se probó y cuándo.
+- [Cómo probar prompts entre modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — Evaluación multi-modelo para GPT-6.2 Sol vs Claude vs Gemini
+- La calidad de un prompt mide con qué fiabilidad produce la salida deseada ante entradas variadas. Tiene tres dimensiones: precisión, consistencia y tasa de seguimiento de instrucciones. Un objetivo de trabajo razonable es que al menos el 85 % de las salidas de prueba sean correctas, consistentes y b
+- La revisión manual no es repetible (cada revisor elige ejemplos distintos), tiene sesgo de selección (se tiende a elegir casos que se espera que aprueben) y no escala (10 ejemplos cubren solo una pequeña parte de las entradas reales). Un conjunto de prueba fijo da resultados comparables entre versio
+- Empieza con 20 casos: 10 entradas típicas, 5 casos límite (entrada vacía, muy larga, texto multilingüe) y 5 entradas adversariales. Veinte casos son un punto de partida, no una prueba estadística: un solo caso mueve la tasa 5 puntos, así que añade casos cuando descubras fallos nuevos.
+- ¿Difiere la calidad de los prompts entre GPT-6.2 Sol y Claude Opus 5.5?
+- Puede ocurrir. Los modelos tratan de forma distinta los formatos de salida, los prompts de sistema y las instrucciones en conflicto. Mide la tasa de éxito por separado en cada modelo, con el mismo conjunto de prueba y los mismos criterios.
+- LLM-as-judge usa un modelo capaz como GPT-6.2 Sol o Claude Opus 5.5 para puntuar salidas con una rúbrica. El juez recibe la entrada, la salida y los criterios, y devuelve una puntuación con justificación. Úsalo para texto libre cuando aprobar/suspender no baste. Escala a conjuntos grandes, pero revi
+- Registra la tasa de éxito de la primera ejecución como línea base. Un control sencillo: si un cambio de prompt la baja más de 5 puntos, bloquea el despliegue. Para producción puedes empezar con un objetivo del 85–95 %. En flujos críticos (legal, médico, financiero), usa un control más estricto y rev
+- Depende del uso. El AI Act de la UE exige pruebas documentadas a los sistemas de alto riesgo, con plazos a partir de diciembre de 2027, y las leyes de protección de datos se aplican si los casos de prueba contienen datos personales. Consulta a un especialista para tu caso.
+- ¿Qué control de calidad garantiza que todas las variables de un prompt se sustituyan?
+- Un control de sustitución de contenido. Genera el prompt con cada caso de prueba y comprueba que cada marcador (por ejemplo, {customer_name}) se haya sustituido por el valor correcto y que no queden llaves sin rellenar. Es una comprobación de texto que puedes hacer antes de llamar al modelo.
+- ¿Cómo comparo dos prompts para saber cuál funciona mejor?
+- Ejecuta ambos con el mismo conjunto de prueba, modelo y ajustes, y puntúalos con los mismos criterios. Compara las tasas de éxito y revisa los casos en los que solo uno aprobó. Si la diferencia es de uno o dos casos sobre 20, añade casos o repite las ejecuciones.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals): framework de código abierto para evaluar salidas de LLM. El producto Evals alojado por OpenAI, distinto de este, [se cerró el 30 de noviembre de 2026](https://developers.openai.com/api/docs/deprecations).
+- [NIST AI Risk Management Framework (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework): marco voluntario, versión 1.0 publicada en enero de 2023.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685): Zheng et al., 2023. Estudio sobre jueces LLM y sus sesgos.
+- قيّم جودة البرومبت بشكل منهجي: ابنِ مجموعة من 20 حالة، وقيّمها بنجاح/فشل أو LLM-as-judge، وقارن معدلات النجاح بين النماذج.
+- قد ينجح البرومبت نفسه على نموذج ويفشل على آخر، لذا قِس كل نموذج على حدة
+- يتوسع LLM-as-judge ليشمل مجموعات كبيرة؛ قارن عينة منه بتقييمات بشرية
+- تقيس جودة البرومبت مدى موثوقيته في إنتاج المخرج المقصود عبر مدخلات متنوعة، ولها ثلاثة أبعاد: الدقة والاتساق ومعدل اتباع التعليمات. من الأهداف العملية المعقولة أن تكون 85% على الأقل من مخرجات الاختبار صحيحة ومتسقة وسليمة التنسيق، مع ضبط الحد وفق كلفة الفشل.
+- الفحص اليدوي غير قابل للتكرار (كل مراجع يختار أمثلة مختلفة)، ومنحاز في الاختيار (يميل المرء إلى حالات يتوقع نجاحها)، ولا يتوسع (عشرة أمثلة تغطي جزءًا صغيرًا من المدخلات الفعلية). أما مجموعة الاختبار الثابتة فتعطي نتائج قابلة للمقارنة بين الإصدارات.
+- ابدأ بعشرين حالة: 10 مدخلات نمطية، و5 حالات حدية (مدخل فارغ، مدخل طويل جدًا، نص متعدد اللغات)، و5 مدخلات عدائية. هذه نقطة انطلاق وليست دليلًا إحصائيًا، فحالة واحدة تغيّر المعدل بمقدار 5 نقاط. أضف حالات كلما اكتشفت أخطاء جديدة.
+- هل تختلف جودة البرومبت بين GPT-6.2 Sol وClaude Opus 5.5؟
+- قد تختلف. تتعامل النماذج بطرق مختلفة مع تنسيقات المخرجات وبرومبت النظام والتعليمات المتعارضة. قِس معدل النجاح لكل نموذج على حدة باستخدام مجموعة الاختبار والمعايير نفسها.
+- في LLM-as-judge يقيّم نموذج قوي مثل GPT-6.2 Sol أو Claude Opus 5.5 المخرجات وفق Rubric، فيتلقى المدخل والمخرج والمعايير ويعيد درجة مع تعليل. استخدمه للنص الحر حين لا يكفي النجاح أو الفشل. وهو قابل للتوسع، لكن راجع عينة بنفسك لأن لهذه النماذج تحيزات.
+- سجّل معدل نجاح أول تشغيل بوصفه خط الأساس. قاعدة بسيطة: إذا خفّض تعديلٌ على البرومبت المعدل بأكثر من 5 نقاط فأوقف النشر. يمكنك البدء بهدف 85–95% لبرومبتات الإنتاج. وفي المهام الحساسة (القانونية والطبية والمالية) طبّق حدًا أشد ومراجعة بشرية.
+- يعتمد ذلك على الاستخدام. يشترط قانون الذكاء الاصطناعي الأوروبي اختبارًا موثقًا للأنظمة عالية المخاطر بمواعيد تبدأ في ديسمبر 2027، وتنطبق قوانين حماية البيانات إذا تضمنت حالات الاختبار بيانات شخصية. استشر مختصًا بشأن حالتك.
+- ما فحص الجودة الذي يضمن استبدال جميع المتغيرات في البرومبت؟
+- فحص استبدال المحتوى. ولّد البرومبت لكل حالة اختبار وتأكد من أن كل متغير (مثل {customer_name}) استُبدل بالقيمة الصحيحة وأنه لم تبق أقواس فارغة. وهو فحص نصي بسيط يمكنك تنفيذه قبل استدعاء النموذج.
+- كيف أقارن بين برومبتين لمعرفة أيهما أفضل؟
+- شغّل كليهما على مجموعة الاختبار نفسها بالنموذج والإعدادات نفسها، وقيّمهما بالمعايير نفسها. قارن معدلي النجاح ثم راجع الحالات التي نجح فيها أحدهما فقط. وإن كان الفارق حالة أو حالتين من 20 فأضف حالات أو كرر التشغيل.
+- LLM-as-judge (يسجّل GPT-6.2 Sol أو Claude المخرجات مقابل Rubric) يتوسع للمهام النصية الحرة
+- استخدم PromptQuorum لإرسال البرومبت نفسه إلى GPT-6.2 Sol وClaude Opus 5.5 ومقارنة الإجابات جنبًا إلى جنب
+- **الفحص اليدوي العشوائي ينتج نتائج غير قابلة للاستنساخ ويفوّت الحالات الحدية التي تسبب الفشل في الإنتاج.** مهندسان يراجعان البرومبت ذاته مقابل أمثلة مختارة يدويًا مختلفة سيصلان إلى استنتاجات مختلفة.\n\nالمشاكل الهيكلية للمراجعة اليدوية:\n\n- **تحيز الاختيار:** يختار المراجعون مدخلات يتوقعون نجاحها، 
+- **ابنِ مجموعة اختبار بجمع مدخلات في ثلاث فئات ثم اكتب معايير نجاح صريحة لكل منها قبل تشغيل أي اختبار.**\n\n**مدخلات المسار القياسي (50%):** مدخلات نمطية صُمّم البرومبت للتعامل معها. يجب أن تنجح جميعها.\n\n**مدخلات الحالات الحدية (25%):** مدخلات عند الحدود: مدخل فارغ، مدخل طويل جدًا، مدخل متعدد اللغا
+- شغّل 20 مدخل اختبار: 10 رسائل إلكترونية من العملاء (مسار قياسي)، 5 حالات حدية (جسم فارغ، غير إنجليزي، بدون سطر موضوع)، 5 مدخلات عدائية (تعليمات مضمّنة في جسم الرسالة). معيار النجاح: مخرج JSON مع حقول [السبب، الأولوية، المشاعر] جميعها مملوءة، الأولوية في [منخفض، متوسط، عالٍ].
+- **اختر أسلوب تسجيلك وفقًا لنوع المخرجات: التسجيل الثنائي pass/fail للمخرجات المنظمة، وRubric من 1-5 لمهام التوليد، وLLM-as-judge لتقييم النص الحر.**\n\n**التسجيل الثنائي pass/fail** هو الأكثر فائدة. استخدمه لمخرجات JSON، ونتائج التصنيف، والمخرجات ذات الإجابة الصحيحة الواضحة. معدل النجاح = المخرجات ا
+- **نعم. قد ينجح البرومبت نفسه على نموذج ويفشل على آخر، لذا قِس معدل النجاح لكل نموذج تنشره على حدة.**\n\nمواضع تستحق الفحص:\n\n- **المخرجات المنظمة:** هل يلتزم النموذج بمخطط JSON، بما فيه الحقول الاختيارية والمتداخلة\n- **التعليمات المتعارضة:** أي تعليمة تغلب عند تعارض برومبت النظام مع مدخل المستخدم\
+- لا تفترض أن برومبتًا يجتاز GPT-6.2 Sol سيجتاز Claude Opus 5.5. شغّل مجموعة الاختبار ذاتها على كل نموذج تخطط لنشره — قد يحتاج البرومبت إلى ضبط خاص بكل نموذج.
+- اجمع 20 مدخل اختبار: 10 للمسار القياسي، و5 حالات حدية، و5 مدخلات عدائية. اكتب المخرج المتوقع أو معيار النجاح لكل منها.
+- أرسل المدخلات نفسها إلى كل نموذج تنوي نشره (يعرض PromptQuorum الإجابات جنبًا إلى جنب)، ثم قيّمها وقارن معدلات النجاح.
+- أدرج الحالات الحدية والمدخلات العدائية منذ البداية. يجب أن تضم مجموعة من 20 حالة خمسًا من كل نوع على الأقل.
+- قد يفشل على نموذج ما برومبتٌ نجح على غيره. وافتراض تطابق معدل النجاح يؤدي إلى مفاجآت في الإنتاج.
+- شغّل مجموعة الاختبار على كل نموذج تنوي نشره على حدة.
+- **يمكن لسجلات اختبار البرومبت أن تدعم توثيق الجودة، لكنها لا تكفي وحدها لتحقيق الامتثال.**\n\n**الاتحاد الأوروبي:** يفرض قانون الذكاء الاصطناعي التزامات اختبار وتوثيق على الأنظمة عالية المخاطر. وبعد تعديل 2026 ([اللائحة (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) تسري من 2 ديسمب
+- احفظ مجموعات الاختبار وسجل معدلات النجاح وإصدارات البرومبت معًا في مكتبة البرومبتات لتتمكن من إظهار ما اختُبر ومتى.
+- [كيفية اختبار البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models) — التقييم متعدد النماذج لـGPT-6.2 Sol مقابل Claude مقابل Gemini
+- تقيس جودة البرومبت مدى موثوقيته في إنتاج المخرج المقصود عبر مدخلات متنوعة، ولها ثلاثة أبعاد: الدقة والاتساق ومعدل اتباع التعليمات. من الأهداف العملية المعقولة أن تكون 85% على الأقل من مخرجات الاختبار صحيحة ومتسقة وسليمة التنسيق، مع ضبط الحد وفق كلفة الفشل.
+- الفحص اليدوي غير قابل للتكرار (كل مراجع يختار أمثلة مختلفة)، ومنحاز في الاختيار (يميل المرء إلى حالات يتوقع نجاحها)، ولا يتوسع (عشرة أمثلة تغطي جزءًا صغيرًا من المدخلات الفعلية). أما مجموعة الاختبار الثابتة فتعطي نتائج قابلة للمقارنة بين الإصدارات.
+- ابدأ بعشرين حالة: 10 مدخلات نمطية، و5 حالات حدية (مدخل فارغ، مدخل طويل جدًا، نص متعدد اللغات)، و5 مدخلات عدائية. هذه نقطة انطلاق وليست دليلًا إحصائيًا، فحالة واحدة تغيّر المعدل بمقدار 5 نقاط. أضف حالات كلما اكتشفت أخطاء جديدة.
+- هل تختلف جودة البرومبت بين GPT-6.2 Sol وClaude Opus 5.5؟
+- قد تختلف. تتعامل النماذج بطرق مختلفة مع تنسيقات المخرجات وبرومبت النظام والتعليمات المتعارضة. قِس معدل النجاح لكل نموذج على حدة باستخدام مجموعة الاختبار والمعايير نفسها.
+- في LLM-as-judge يقيّم نموذج قوي مثل GPT-6.2 Sol أو Claude Opus 5.5 المخرجات وفق Rubric، فيتلقى المدخل والمخرج والمعايير ويعيد درجة مع تعليل. استخدمه للنص الحر حين لا يكفي النجاح أو الفشل. وهو قابل للتوسع، لكن راجع عينة بنفسك لأن لهذه النماذج تحيزات.
+- سجّل معدل نجاح أول تشغيل بوصفه خط الأساس. قاعدة بسيطة: إذا خفّض تعديلٌ على البرومبت المعدل بأكثر من 5 نقاط فأوقف النشر. يمكنك البدء بهدف 85–95% لبرومبتات الإنتاج. وفي المهام الحساسة (القانونية والطبية والمالية) طبّق حدًا أشد ومراجعة بشرية.
+- يعتمد ذلك على الاستخدام. يشترط قانون الذكاء الاصطناعي الأوروبي اختبارًا موثقًا للأنظمة عالية المخاطر بمواعيد تبدأ في ديسمبر 2027، وتنطبق قوانين حماية البيانات إذا تضمنت حالات الاختبار بيانات شخصية. استشر مختصًا بشأن حالتك.
+- ما فحص الجودة الذي يضمن استبدال جميع المتغيرات في البرومبت؟
+- فحص استبدال المحتوى. ولّد البرومبت لكل حالة اختبار وتأكد من أن كل متغير (مثل {customer_name}) استُبدل بالقيمة الصحيحة وأنه لم تبق أقواس فارغة. وهو فحص نصي بسيط يمكنك تنفيذه قبل استدعاء النموذج.
+- كيف أقارن بين برومبتين لمعرفة أيهما أفضل؟
+- شغّل كليهما على مجموعة الاختبار نفسها بالنموذج والإعدادات نفسها، وقيّمهما بالمعايير نفسها. قارن معدلي النجاح ثم راجع الحالات التي نجح فيها أحدهما فقط. وإن كان الفارق حالة أو حالتين من 20 فأضف حالات أو كرر التشغيل.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals): إطار مفتوح المصدر لتقييم مخرجات النماذج اللغوية. أما منتج Evals المستضاف لدى OpenAI فقد [أُوقف في 30 نوفمبر 2026](https://developers.openai.com/api/docs/deprecations).
+- [إطار إدارة مخاطر الذكاء الاصطناعي من NIST (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework): إطار طوعي، صدر إصداره 1.0 في يناير 2023.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685): Zheng وآخرون، 2023. دراسة عن النماذج الحَكَمة وتحيزاتها.
+- Évaluer la qualité d’un prompt : métriques et checklist
+- Évaluez la qualité de vos prompts avec des jeux de test, un score pass/fail et LLM-as-judge : exactitude, cohérence et respect des instructions.
+- Évaluez vos prompts avec méthode : 20 cas de test, notation binaire ou LLM-as-judge, et taux de passage comparés modèle par modèle.
+- Un même prompt peut réussir sur un modèle et échouer sur un autre : mesurez chaque modèle séparément
+- LLM-as-Judge passe à grande échelle ; comparez un échantillon à des notes humaines
+- La qualité d\'un prompt mesure la fiabilité avec laquelle il produit la sortie voulue sur des entrées variées. Elle comporte trois dimensions : exactitude, cohérence et taux de respect des instructions. Un objectif de travail raisonnable : au moins 85 % de sorties de test correctes, cohérentes et bi
+- La vérification manuelle n\'est pas reproductible (chaque relecteur choisit d\'autres exemples), elle est biaisée (on choisit plutôt les cas censés réussir) et ne passe pas à l\'échelle (10 exemples ne couvrent qu\'une petite partie des entrées réelles). Un ensemble de tests fixe donne des résultats
+- Commencez avec 20 cas : 10 entrées typiques, 5 cas limites (entrée vide, très longue, multilingue) et 5 entrées adversariales. C\'est un point de départ, pas une preuve statistique : un seul cas déplace le taux de 5 points. Ajoutez des cas à chaque nouvel échec découvert.
+- La qualité diffère-t-elle entre GPT-6.2 Sol et Claude Opus 5.5 ?
+- C\'est possible. Les modèles gèrent différemment les formats de sortie, les prompts système et les instructions contradictoires. Mesurez le taux de passage séparément sur chaque modèle, avec le même ensemble de tests et les mêmes critères.
+- Avec LLM-as-Judge, un modèle performant comme GPT-6.2 Sol ou Claude Opus 5.5 note les sorties selon une rubrique. Il reçoit l\'entrée, la sortie et les critères, puis renvoie une note justifiée. Utilisez-le pour le texte libre. Il passe à grande échelle, mais vérifiez un échantillon vous-même, car c
+- Enregistrez le taux de passage de la première exécution comme référence. Règle simple : si une modification le fait baisser de plus de 5 points, bloquez le déploiement. Vous pouvez viser 85–95 % pour des prompts en production. Pour les usages critiques (juridique, médical, financier), appliquez un s
+- Par exemple le dépôt open source OpenAI Evals, DeepEval (open source, avec métriques et intégration CI/CD) et Promptfoo. Le produit Evals hébergé par OpenAI a été arrêté le 30 novembre 2026. PromptQuorum envoie un même prompt à plusieurs modèles pour comparer les réponses.
+- Quel contrôle qualité vérifie que toutes les variables d\'un prompt sont remplacées ?
+- Un contrôle de substitution de contenu. Générez le prompt pour chaque cas de test et vérifiez que chaque variable (par exemple {customer_name}) a reçu la bonne valeur et qu\'aucune accolade vide ne subsiste. C\'est une simple vérification de texte, avant tout appel au modèle.
+- Comment comparer deux prompts ?
+- Exécutez les deux sur le même ensemble de tests, avec le même modèle et les mêmes réglages, et notez-les selon les mêmes critères. Comparez les taux de passage, puis lisez les cas où un seul réussit. Si la différence ne porte que sur un ou deux cas sur 20, ajoutez des cas ou répétez les essais.
+- LLM-as-Judge (GPT-6.2 Sol ou Claude évalue les sorties contre une rubrique) s\'adapte aux tâches de texte libre
+- Utilisez PromptQuorum pour envoyer le même prompt à GPT-6.2 Sol et Claude Opus 5.5 et comparer les réponses côte à côte
+- **La vérification manuelle produit des résultats non reproductibles et manque les cas limites qui causent les défaillances en production.** Deux développeurs examinant le même prompt contre différents exemples handpickés tireront des conclusions différentes.\n\nLes problèmes structurels de la révisi
+- **Construisez un ensemble de tests en collectant des entrées sur trois catégories, puis écrivez des critères de passage explicites pour chacun avant d\'exécuter des tests.**\n\n**Entrées de chemin heureux (50%):** Entrées typiques pour lesquelles le prompt a été conçu. Tous devraient réussir.\n\n**E
+- Exécutez 20 entrées de test : 10 emails de clients (chemin heureux), 5 cas limites (corps vide, non-anglais, pas de subject line), 5 entrées adversariales (instructions intégrées dans le corps du email). Critère de passage : sortie JSON avec champs [reason, priority, sentiment] tous populés, priorit
+- **Choisissez votre méthode de scoring en fonction du type de sortie : Pass/Fail binaire pour les sorties structurées, rubrique 1-5 pour les tâches de génération, et LLM-as-Judge pour l\'évaluation de texte libre.**\n\n**Pass/Fail binaire** est le plus utile. Utilisez pour les sorties JSON, les résul
+- Variable : vérifier à la main
+- **Oui. Un même prompt peut réussir sur un modèle et échouer sur un autre : mesurez le taux de passage séparément pour chaque modèle déployé.**\n\nOù chercher les écarts :\n\n- **Sortie structurée :** le modèle respecte-t-il votre schéma JSON, champs optionnels et imbriqués compris\n- **Instructions 
+- Ne supposez pas qu\'un prompt qui réussit sur GPT-6.2 Sol réussira sur Claude Opus 5.5. Exécutez le même ensemble de tests sur chaque modèle que vous prévoyez de déployer — un prompt peut nécessiter un tuning modèle-spécifique.
+- Collectez 20 entrées de test : 10 cas nominaux, 5 cas limites, 5 adversariales. Écrivez la sortie attendue ou le critère de réussite de chacune.
+- Envoyez les mêmes entrées à chaque modèle visé (PromptQuorum affiche les réponses côte à côte), notez-les et comparez les taux de passage.
+- Prévoyez les cas limites et adversariaux dès le départ. Un ensemble de 20 cas devrait en contenir au moins 5 de chaque.
+- Un prompt qui réussit sur un modèle peut échouer sur un autre. Transposer le taux de passage provoque des surprises en production.
+- Exécutez l\'ensemble de tests séparément sur chaque modèle que vous comptez déployer.
+- **Les traces de tests de prompts peuvent étayer la documentation qualité, mais ne suffisent pas à rendre un système conforme.**\n\n**UE :** L\'AI Act impose des obligations de test et de documentation aux systèmes d\'IA à haut risque. Depuis la modification de 2026 ([règlement (UE) 2026/1744](https:
+- Conservez ensemble les jeux de tests, les taux de passage et les versions de prompts afin de pouvoir montrer ce qui a été testé, et quand.
+- [Comment tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Évaluation multi-modèle pour GPT-6.2 Sol vs Claude vs Gemini
+- La qualité d\'un prompt mesure la fiabilité avec laquelle il produit la sortie voulue sur des entrées variées. Elle comporte trois dimensions : exactitude, cohérence et taux de respect des instructions. Un objectif de travail raisonnable : au moins 85 % de sorties de test correctes, cohérentes et bi
+- La vérification manuelle n\'est pas reproductible (chaque relecteur choisit d\'autres exemples), elle est biaisée (on choisit plutôt les cas censés réussir) et ne passe pas à l\'échelle (10 exemples ne couvrent qu\'une petite partie des entrées réelles). Un ensemble de tests fixe donne des résultats
+- Commencez avec 20 cas : 10 entrées typiques, 5 cas limites (entrée vide, très longue, multilingue) et 5 entrées adversariales. C\'est un point de départ, pas une preuve statistique : un seul cas déplace le taux de 5 points. Ajoutez des cas à chaque nouvel échec découvert.
+- La qualité diffère-t-elle entre GPT-6.2 Sol et Claude Opus 5.5 ?
+- C\'est possible. Les modèles gèrent différemment les formats de sortie, les prompts système et les instructions contradictoires. Mesurez le taux de passage séparément sur chaque modèle, avec le même ensemble de tests et les mêmes critères.
+- Avec LLM-as-Judge, un modèle performant comme GPT-6.2 Sol ou Claude Opus 5.5 note les sorties selon une rubrique. Il reçoit l\'entrée, la sortie et les critères, puis renvoie une note justifiée. Utilisez-le pour le texte libre. Il passe à grande échelle, mais vérifiez un échantillon vous-même, car c
+- Enregistrez le taux de passage de la première exécution comme référence. Règle simple : si une modification le fait baisser de plus de 5 points, bloquez le déploiement. Vous pouvez viser 85–95 % pour des prompts en production. Pour les usages critiques (juridique, médical, financier), appliquez un s
+- Par exemple le dépôt open source OpenAI Evals, DeepEval (open source, avec métriques et intégration CI/CD) et Promptfoo. Le produit Evals hébergé par OpenAI a été arrêté le 30 novembre 2026. PromptQuorum envoie un même prompt à plusieurs modèles pour comparer les réponses.
+- Quel contrôle qualité vérifie que toutes les variables d\'un prompt sont remplacées ?
+- Un contrôle de substitution de contenu. Générez le prompt pour chaque cas de test et vérifiez que chaque variable (par exemple {customer_name}) a reçu la bonne valeur et qu\'aucune accolade vide ne subsiste. C\'est une simple vérification de texte, avant tout appel au modèle.
+- Comment comparer deux prompts ?
+- Exécutez les deux sur le même ensemble de tests, avec le même modèle et les mêmes réglages, et notez-les selon les mêmes critères. Comparez les taux de passage, puis lisez les cas où un seul réussit. Si la différence ne porte que sur un ou deux cas sur 20, ajoutez des cas ou répétez les essais.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals) : framework open source d\'évaluation des sorties LLM. Le produit Evals hébergé par OpenAI, distinct, [a été arrêté le 30 novembre 2026](https://developers.openai.com/api/docs/deprecations).
+- [NIST AI Risk Management Framework (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework) : cadre volontaire, version 1.0 publiée en janvier 2023.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685) : Zheng et al., 2023. Étude des juges LLM et de leurs biais.
+- プロンプト品質の評価方法：指標・テスト・チェックリスト
+- 20件のテストセットでプロンプト品質を評価。バイナリスコアリングとLLM-as-Judgeで、モデルごとのパス率を比較します。
+- 同じプロンプトでも、あるモデルでは合格し別のモデルでは不合格になることがあるため、モデルごとに測定します
+- LLM-as-Judge は大規模なテストセットに対応できます。一部は人間の採点と照合します
+- Google Sheets、Notion、または専用の評価ツール（Promptfoo や DeepEval など）を使用して、テストケース、スコア、タイムスタンプ、モデル版を記録します。Git で結果を版管理し、プロンプト変更の影響をトレースできるようにします。
+- 所要時間は、ケース数、モデルの応答速度、採点方法によって変わります。最も時間がかかるのは、テストケースと合格基準を最初に作る作業です。API 経由の自動実行にすれば、2回目以降の手作業を減らせます。
+- プロンプトの変数がすべて正しく置き換えられたかを確認する品質チェックは?
+- コンテンツ置換チェックです。テストケースごとにプロンプトを生成し、{customer_name} などのプレースホルダーがすべて正しい値に置き換わり、未入力の波括弧が残っていないことを確認します。モデルを呼び出す前に実行できる単純な文字列チェックです。
+- 同じテストセット、同じモデル、同じ設定で両方を実行し、同じ基準で採点します。パス率を比べたうえで、片方だけが合格したケースを確認します。差が20件中1～2件なら、ケースを増やすか再実行してから判断してください。
+- プロンプト品質とは、様々な入力、条件、モデル環境下で、プロンプトが意図した出力を確実に生成する能力です。これは単なる「動く」ではなく、予測可能で、測定可能で、再現可能な結果をもたらすことです。\n\nほとんどのチームはプロンプトを 2～3 個の例でテストして「これで良さそう」と判定します。これでは多くの失敗パターンを見落とし、本番環境で予期しない動作や品質低下を招きます。\n\nプロンプト品質フレームワークは、このリスクを定量的に測定し、版ごとの改善を追跡し、複数モデル間での互換性を検証するための構造を提供します。
+- プロンプト品質には 3 つの測定可能な側面があります:\n\n**精度** — プロンプト出力が意図した結果と一致する割合です。例えば、「顧客の問題を分類する」プロンプトは 95% の精度で正しく分類する必要があります。\n\n**一貫性** — 同じ入力に対して、プロンプトが同じ範囲の出力を返す信頼性です。例えば、サポートエージェントプロンプトは同じカスタマーサポート質問に対して、トーン、長さ、構造が類似した回答を提供します。\n\n**指示遵守率** — プロンプトで指定されたすべての制約と形式要件を遵守する出力の割合です。例えば、「JSON 形式、最大 500 文字、必ず key を含め
+- 多くのチームが手動スポットチェック（「 5 個の入力で試してみた」）に依存しており、これには重大な欠陥があります:\n\n**代表性の不足** — 手動で選んだ 5 個の例は確認バイアスの影響を受け、エッジケースや対抗的シナリオをほぼ絶対に含みません。\n\n**スケール性がない** — 1000 リクエスト/日を処理する本番システムで、5 個の例でテストすることは、飛行機を飛ばす前にタイヤを 5 回だけ検査するようなものです。\n\n**再現性がない** — 「これは良さそう」という主観的な判定は、エンジニア間で異なり、同じプロンプト版でも時間とともに変わります。\n\n**隠れたパターンを
+- 有効なテストセットは 20 ケース（最小限）で構成されます:\n\n**10 正常系** — プロンプトが成功すると期待するシナリオです。例えば、「顧客問題分類」プロンプトの場合、実際のサポートリクエストを 10 個含めます。\n\n**5 エッジケース** — 正常だが予期しないシナリオです。非常に長い入力、数値境界値、特殊文字、複数言語の混在を含めます。\n\n**5 対抗的入力** — プロンプトが失敗するか、予期しない動作をする意図的な試みです。矛盾する指示、有害な質問、プロンプトインジェクション攻撃をシミュレートします。\n\nテストセットの構築:\n\n1. **実際のデータから開
+- スコアリング方法は 2 つの主なアプローチがあります:\n\n**バイナリ Pass/Fail** — 最も単純で最も適切な方法です。出力が基準を満たしているか（Pass）、いないか（Fail）を判定します。例:\n- \"顧客問題分類\" プロンプト: 分類が正確なら Pass、違ったら Fail\n- \"メール生成\" プロンプト: 出力が JSON 形式で、すべての必須フィールドを含むなら Pass\n\nバイナリ方式の利点:\n- 誰が評価してもスコアが同じ（客観的）\n- 集計しやすい（合計パス数 / テスト総数）\n- テスト自動化に最適\n\n**Likert スケール（1～5
+- はい。同じプロンプトでも、あるモデルでは合格し別のモデルでは不合格になることがあります。本番で使うモデルごとにパス率を測定してください。\n\n違いを確認すべき点:\n- **構造化出力** — 任意項目や入れ子の項目を含め、JSON スキーマを守るか\n- **矛盾する指示** — システムプロンプトとユーザー入力が食い違うとき、どちらに従うか\n- **回答拒否** — 境界的だが正当な入力を拒否しないか\n\n差の大きさはプロンプトとタスクによって変わるため、一般的な数値ではなく自分のテストセットを基準にし、モデルのバージョンを変えるたびに再実行してください。詳しくは[複数モデルでのプロ
+- 実装のステップバイステップガイド:\n\n**Week 1: フレームワークを定義**\n- チーム内で 15 分のスクラッチミーティングを開きます\n- 精度、一貫性、指示遵守率の 3 側面を定義します\n- バイナリ Pass/Fail スコアリングを選択します（最初は Likert スケールを避ける）\n- 例: \"顧客分類プロンプト\" → 精度と指示遵守率に焦点を当てます\n\n**Week 2: テストセットを構築**\n- 実際のユーザーデータから 50～100 ケースを収集します（サポートチケット、ログ）\n- 20 ケース（10 正常系、5 エッジ、5 対抗的）を選択します
+- プロンプトのテスト記録は品質管理の文書化に役立ちますが、それだけで法令に適合するわけではありません。\n\n**日本**\n\nテストケースに個人情報が含まれる場合は、個人情報保護法が適用されます。経済産業省と総務省の「AI事業者ガイドライン」は、AI を扱う事業者向けの法的拘束力のない指針です。\n\n**EU**\n\nEU AI Act は高リスク AI システムにテストと文書化の義務を定めています。2026年の改正（[規則 (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)）により、附属書 III のシステムは
+- Google Sheets、Notion、または専用の評価ツール（Promptfoo や DeepEval など）を使用して、テストケース、スコア、タイムスタンプ、モデル版を記録します。Git で結果を版管理し、プロンプト変更の影響をトレースできるようにします。
+- 所要時間は、ケース数、モデルの応答速度、採点方法によって変わります。最も時間がかかるのは、テストケースと合格基準を最初に作る作業です。API 経由の自動実行にすれば、2回目以降の手作業を減らせます。
+- プロンプトの変数がすべて正しく置き換えられたかを確認する品質チェックは?
+- コンテンツ置換チェックです。テストケースごとにプロンプトを生成し、{customer_name} などのプレースホルダーがすべて正しい値に置き換わり、未入力の波括弧が残っていないことを確認します。モデルを呼び出す前に実行できる単純な文字列チェックです。
+- 同じテストセット、同じモデル、同じ設定で両方を実行し、同じ基準で採点します。パス率を比べたうえで、片方だけが合格したケースを確認します。差が20件中1～2件なら、ケースを増やすか再実行してから判断してください。
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685) — Zheng ほか、2023年。LLM 評価者とそのバイアスの研究
+- [The Prompt Report (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — Schulhoff ほか、2024年。プロンプト手法の体系的サーベイ
+- [DeepEval (github.com/confident-ai/deepeval)](https://github.com/confident-ai/deepeval) — オープンソースの LLM 評価フレームワーク
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals) — オープンソースの評価フレームワーク。OpenAI のホスト型 Evals は[2026年11月30日に終了](https://developers.openai.com/api/docs/deprecations)
+- [NIST AI リスクマネジメントフレームワーク](https://www.nist.gov/itl/ai-risk-management-framework) — 任意の枠組み。1.0版は2023年1月公開
+- 系统化评估Prompt质量：构建20例测试集，使用二元评分或LLM-as-Judge，按模型比较通过率。
+- 同一提示词可能在一个模型上通过、在另一个模型上失败，因此需要按模型分别测量
+- LLM-as-Judge评分可扩展到大型测试集；应抽样与人工评分对照
+- 使用Google Sheets、Notion或专业评估工具（如Promptfoo或DeepEval）记录测试案例、评分、时间戳和模型版本。在Git中版本控制结果，追踪提示词变更的影响。
+- 耗时取决于案例数量、模型响应速度和评分方式。最花时间的通常是第一次编写测试案例和通过标准。通过API自动运行后，后续重复测试的人工工作会减少。
+- 哪种质量检查能确保提示词中的所有变量都被正确替换？
+- 内容替换检查。用每个测试用例生成提示词，确认每个占位符（例如{customer_name}）都被替换为正确的值，且没有残留未填写的花括号。这是调用模型之前就能运行的简单字符串检查。
+- 用同一测试集、同一模型和相同参数运行两个提示词，按相同标准评分。比较通过率，再查看只有一方通过的案例。如果差距只是20个中的一两个，请增加案例或重复运行后再决定。
+- 提示词质量指提示词在各种输入、条件和模型环境下可靠地生成预期输出的能力。这不仅仅是"有效"，而是产生可预测、可测量、可重现的结果。\n\n大多数团队用2-3个例子测试提示词，然后判断"看起来不错"。这会遗漏许多失败模式，导致生产中出现意外行为和质量下降。\n\n提示词质量框架提供了定量测量这种风险、追踪版本改进和验证多模型兼容性的结构。
+- 有两种主要评分方法：\n\n**二进制Pass/Fail** — 最简单最适当的方法。判定输出是否满足标准（Pass）或不满足（Fail）。例如：\n- "客户问题分类"：分类准确则Pass，否则Fail\n- "邮件生成"：输出为JSON格式且包含所有必需字段则Pass\n\n二进制方法优点：\n- 谁评估评分都相同（客观）\n- 易于聚合（总Pass数/测试总数）\n- 最适合自动化\n\n**Likert量表（1-5评分）** — 用于创意任务（文章写作、设计描述）。5=完美、4=仅需小编辑、3=需要大编辑、2=无法使用、1=完全错误。\n\n注意：Likert量表更主观，LLM-as-
+- 是的。同一提示词可能在一个模型上通过、在另一个模型上失败，因此应对每个部署的模型分别测量通过率。\n\n需要检查差异的方面：\n- **结构化输出** — 是否遵守你的JSON结构，包括可选字段和嵌套字段\n- **指令冲突** — 系统提示词与用户输入矛盾时以哪个为准\n- **拒答** — 是否拒绝处于边界但正当的输入\n\n差距大小取决于提示词和任务，请以自己的测试集为准，而不是通用数字；更换模型版本后重新运行。详见[如何跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)。\n\nPromptQuorum
+- 分步实施指南：\n\n**第1周：定义框架**\n- 与团队开15分钟头脑风暴会议\n- 定义精度、一致性、指令遵守率三个维度\n- 选择二进制Pass/Fail评分（初期避免Likert量表）\n- 例子："客户分类提示词" → 关注精度和指令遵守率\n\n**第2周：构建测试集**\n- 从真实用户数据收集50-100个案例（支持工单、日志）\n- 选择20个案例（10正常、5边界、5对抗）\n- 在Google Sheets记录：\n  - A列：输入\n  - B列：预期输出\n  - C列：实际提示词输出\n  - D列：Pass/Fail\n  - E列：理由\n\n**第3周：运
+- 提示词测试记录可以支持质量文档，但仅凭这些记录并不能保证合规。\n\n**中国**\n\n如果测试用例包含个人信息或重要数据，《个人信息保护法》和《数据安全法》可能适用；面向公众提供生成式AI服务还需遵守《生成式人工智能服务管理暂行办法》。建议使用脱敏或合成的测试数据。\n\n**欧盟**\n\n欧盟《人工智能法》对高风险AI系统规定了测试和文档义务。根据2026年的修订（[条例 (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)），附件三系统自2027年12月2日起适用，附件一产品相关系统自2028年8月2日起适用。
+- 使用Google Sheets、Notion或专业评估工具（如Promptfoo或DeepEval）记录测试案例、评分、时间戳和模型版本。在Git中版本控制结果，追踪提示词变更的影响。
+- 耗时取决于案例数量、模型响应速度和评分方式。最花时间的通常是第一次编写测试案例和通过标准。通过API自动运行后，后续重复测试的人工工作会减少。
+- 哪种质量检查能确保提示词中的所有变量都被正确替换？
+- 内容替换检查。用每个测试用例生成提示词，确认每个占位符（例如{customer_name}）都被替换为正确的值，且没有残留未填写的花括号。这是调用模型之前就能运行的简单字符串检查。
+- 用同一测试集、同一模型和相同参数运行两个提示词，按相同标准评分。比较通过率，再查看只有一方通过的案例。如果差距只是20个中的一两个，请增加案例或重复运行后再决定。
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685) — Zheng等，2023年。关于LLM评审模型及其偏差的研究
+- [The Prompt Report (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — Schulhoff等，2024年。提示词技术系统综述
+- [DeepEval (github.com/confident-ai/deepeval)](https://github.com/confident-ai/deepeval) — 开源LLM评估框架
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals) — 开源评估框架。OpenAI的托管版Evals产品[已于2026年11月30日关闭](https://developers.openai.com/api/docs/deprecations)
+- [NIST AI风险管理框架](https://www.nist.gov/itl/ai-risk-management-framework) — 自愿性框架，1.0版于2023年1月发布
+- Como avaliar a qualidade de prompts: métricas e testes
+- Avalie a qualidade de prompts com conjuntos de teste, pass/fail e LLM-as-judge. Um framework para precisão, consistência e seguimento de instruções.
+- Avalie a qualidade de prompts de forma sistemática: crie 20 casos de teste, pontue com pass/fail ou LLM-as-judge e compare as taxas de aprovação por modelo.
+- O mesmo prompt pode passar em um modelo e falhar em outro, então meça cada modelo separadamente
+- LLM-as-judge escala para conjuntos grandes; compare uma amostra com notas humanas
+- A qualidade de um prompt mede com que confiabilidade ele produz a saída esperada em entradas variadas. Tem três dimensões: precisão, consistência e taxa de seguimento de instruções. Uma meta de trabalho razoável é ter pelo menos 85% das saídas de teste corretas, consistentes e bem formatadas; ajuste
+- A verificação manual não é reproduzível (cada revisor escolhe exemplos diferentes), tem viés de seleção (tende-se a escolher casos que devem passar) e não escala (10 exemplos cobrem só uma pequena parte das entradas reais). Um conjunto de teste fixo gera resultados comparáveis entre versões do promp
+- Comece com 20 casos: 10 entradas típicas, 5 casos extremos (entrada vazia, muito longa, texto multilíngue) e 5 entradas adversariais. Vinte casos são um ponto de partida, não prova estatística: um único caso muda a taxa em 5 pontos. Acrescente casos quando descobrir novas falhas.
+- A qualidade de prompts difere entre GPT-6.2 Sol e Claude Opus 5.5?
+- Pode diferir. Os modelos lidam de formas diferentes com formatos de saída, prompts de sistema e instruções conflitantes. Meça a taxa de aprovação separadamente em cada modelo, com o mesmo conjunto de teste e os mesmos critérios.
+- LLM-as-judge usa um modelo capaz, como GPT-6.2 Sol ou Claude Opus 5.5, para pontuar saídas com uma rubrica. O juiz recebe a entrada, a saída e os critérios e devolve uma nota com justificativa. Use-o para texto livre quando aprovar/reprovar não basta. Ele escala para conjuntos grandes, mas confira u
+- Registre a taxa de aprovação da primeira execução como linha de base. Um gate simples: se uma mudança no prompt derrubar a taxa em mais de 5 pontos, bloqueie a implantação. Para produção, você pode começar com meta de 85–95%. Em fluxos críticos (jurídico, médico, financeiro), use um gate mais rígido
+- Depende do uso. A LGPD se aplica quando os casos de teste contêm dados pessoais, e o AI Act da UE exige testes documentados de sistemas de alto risco, com prazos a partir de dezembro de 2027. Consulte um especialista sobre o seu caso.
+- Qual verificação garante que todas as variáveis de um prompt foram substituídas?
+- Uma verificação de substituição de conteúdo. Monte o prompt com cada caso de teste e confira se cada marcador (por exemplo, {customer_name}) recebeu o valor correto e se não sobraram chaves vazias. É uma checagem de texto simples, feita antes de chamar o modelo.
+- Como comparo dois prompts para saber qual é melhor?
+- Rode os dois no mesmo conjunto de teste, com o mesmo modelo e as mesmas configurações, e pontue pelos mesmos critérios. Compare as taxas de aprovação e leia os casos em que só um passou. Se a diferença for de um ou dois casos em 20, acrescente casos ou repita as execuções.
+- LLM-as-judge (GPT-6.2 Sol ou Claude pontuando saídas contra uma rubrica) escala para tarefas de texto livre
+- Use o PromptQuorum para enviar o mesmo prompt ao GPT-6.2 Sol e ao Claude Opus 5.5 e comparar as respostas lado a lado
+- **A verificação manual por amostras produz resultados não reproduzíveis e deixa passar os casos extremos que causam falhas em produção.** Dois engenheiros revisando o mesmo prompt com exemplos escolhidos manualmente diferentes chegarão a conclusões diferentes.\n\nOs problemas estruturais da revisão 
+- **Crie um conjunto de teste coletando entradas em três categorias e depois escrevendo critérios de sucesso explícitos para cada uma antes de executar qualquer teste.**\n\n**Entradas de caminho padrão (50%):** Entradas típicas para as quais o prompt foi projetado. Todas devem ser aprovadas.\n\n**Entr
+- Execute 20 entradas de teste: 10 e-mails de clientes (caminho padrão), 5 casos extremos (corpo vazio, não inglês, sem linha de assunto), 5 entradas adversariais (instruções embutidas no corpo do e-mail). Critério de aprovação: saída JSON com campos [motivo, prioridade, sentimento] todos preenchidos,
+- **Escolha seu método de pontuação com base no tipo de saída: pass/fail binário para saídas estruturadas, rubrica 1-5 para tarefas de geração e LLM-as-judge para avaliação de texto livre.**\n\n**Pass/fail binário** é o mais útil. Use para saídas JSON, resultados de classificação e saídas com uma resp
+- Varia: conferir com humanos
+- **Sim. O mesmo prompt pode passar em um modelo e falhar em outro, por isso meça a taxa de aprovação separadamente em cada modelo implantado.**\n\nOnde procurar diferenças:\n\n- **Saída estruturada:** se o modelo respeita seu esquema JSON, inclusive campos opcionais e aninhados\n- **Instruções confli
+- Não assuma que um prompt aprovado no GPT-6.2 Sol será aprovado no Claude Opus 5.5. Execute o mesmo conjunto de teste em cada modelo que você planeja implantar — um prompt pode precisar de ajuste específico por modelo.
+- Colete 20 entradas de teste: 10 de caminho padrão, 5 casos extremos, 5 adversariais. Escreva a saída esperada ou o critério de aprovação de cada uma.
+- Envie as mesmas entradas a cada modelo que pretende implantar (o PromptQuorum mostra as respostas lado a lado), pontue e compare as taxas de aprovação.
+- Inclua casos extremos e entradas adversariais desde o começo. Um conjunto de 20 casos deve ter pelo menos 5 de cada.
+- Um prompt que passa em um modelo pode falhar em outro. Presumir a mesma taxa de aprovação gera surpresas em produção.
+- Execute o conjunto de teste separadamente em cada modelo que pretende implantar.
+- **Registros de testes de prompts podem apoiar a documentação de qualidade, mas sozinhos não tornam um sistema conforme.**\n\n**Brasil (LGPD):** Se os casos de teste contêm dados pessoais, a LGPD se aplica. O artigo 20 dá ao titular o direito de pedir revisão de decisões tomadas unicamente com base e
+- Guarde juntos, na biblioteca de prompts, os conjuntos de teste, o histórico de taxas de aprovação e as versões, para mostrar o que foi testado e quando.
+- [Como testar prompts em múltiplos modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — Avaliação multi-modelo para GPT-6.2 Sol vs Claude vs Gemini
+- A qualidade de um prompt mede com que confiabilidade ele produz a saída esperada em entradas variadas. Tem três dimensões: precisão, consistência e taxa de seguimento de instruções. Uma meta de trabalho razoável é ter pelo menos 85% das saídas de teste corretas, consistentes e bem formatadas; ajuste
+- A verificação manual não é reproduzível (cada revisor escolhe exemplos diferentes), tem viés de seleção (tende-se a escolher casos que devem passar) e não escala (10 exemplos cobrem só uma pequena parte das entradas reais). Um conjunto de teste fixo gera resultados comparáveis entre versões do promp
+- Comece com 20 casos: 10 entradas típicas, 5 casos extremos (entrada vazia, muito longa, texto multilíngue) e 5 entradas adversariais. Vinte casos são um ponto de partida, não prova estatística: um único caso muda a taxa em 5 pontos. Acrescente casos quando descobrir novas falhas.
+- A qualidade de prompts difere entre GPT-6.2 Sol e Claude Opus 5.5?
+- Pode diferir. Os modelos lidam de formas diferentes com formatos de saída, prompts de sistema e instruções conflitantes. Meça a taxa de aprovação separadamente em cada modelo, com o mesmo conjunto de teste e os mesmos critérios.
+- LLM-as-judge usa um modelo capaz, como GPT-6.2 Sol ou Claude Opus 5.5, para pontuar saídas com uma rubrica. O juiz recebe a entrada, a saída e os critérios e devolve uma nota com justificativa. Use-o para texto livre quando aprovar/reprovar não basta. Ele escala para conjuntos grandes, mas confira u
+- Registre a taxa de aprovação da primeira execução como linha de base. Um gate simples: se uma mudança no prompt derrubar a taxa em mais de 5 pontos, bloqueie a implantação. Para produção, você pode começar com meta de 85–95%. Em fluxos críticos (jurídico, médico, financeiro), use um gate mais rígido
+- Depende do uso. A LGPD se aplica quando os casos de teste contêm dados pessoais, e o AI Act da UE exige testes documentados de sistemas de alto risco, com prazos a partir de dezembro de 2027. Consulte um especialista sobre o seu caso.
+- Qual verificação garante que todas as variáveis de um prompt foram substituídas?
+- Uma verificação de substituição de conteúdo. Monte o prompt com cada caso de teste e confira se cada marcador (por exemplo, {customer_name}) recebeu o valor correto e se não sobraram chaves vazias. É uma checagem de texto simples, feita antes de chamar o modelo.
+- Como comparo dois prompts para saber qual é melhor?
+- Rode os dois no mesmo conjunto de teste, com o mesmo modelo e as mesmas configurações, e pontue pelos mesmos critérios. Compare as taxas de aprovação e leia os casos em que só um passou. Se a diferença for de um ou dois casos em 20, acrescente casos ou repita as execuções.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals): framework open source para avaliar saídas de LLM. O produto Evals hospedado pela OpenAI, separado, [foi encerrado em 30 de novembro de 2026](https://developers.openai.com/api/docs/deprecations).
+- [NIST AI Risk Management Framework (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework): framework voluntário, versão 1.0 publicada em janeiro de 2023.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685): Zheng et al., 2023. Estudo sobre juízes LLM e seus vieses.
+- 프롬프트 품질을 체계적으로 평가하십시오. 20개 테스트 세트를 만들고 Pass/Fail 또는 LLM-as-Judge로 채점해 모델별 통과율을 비교합니다.
+- 같은 프롬프트가 한 모델에서는 통과하고 다른 모델에서는 실패할 수 있으므로 모델별로 측정해야 합니다
+- LLM-as-Judge는 대형 테스트 세트로 확장할 수 있으며, 표본은 사람의 채점과 비교해야 합니다
+- 프롬프트 품질은 다양한 입력에서 프롬프트가 의도한 출력을 얼마나 안정적으로 만드는지를 뜻합니다. 정확도, 일관성, 지시 준수율의 세 가지 측면이 있습니다. 테스트 출력의 85% 이상이 정확하고 일관되며 형식에 맞는 것을 실무 목표로 삼을 수 있으며, 실패 비용에 따라 기준을 조정하십시오.
+- 수동 점검은 재현할 수 없고(검토자마다 다른 예시를 고름), 선택 편향이 있으며(통과할 것 같은 사례를 고르기 쉬움), 확장되지 않습니다(예시 10개는 실제 입력의 일부만 다룸). 고정된 테스트 세트는 프롬프트 버전과 모델 업데이트 간에 비교 가능한 결과를 줍니다.
+- 20개로 시작하십시오: 일반적인 입력 10개, 엣지 케이스 5개(빈 입력, 매우 긴 입력, 다국어 텍스트), 적대적 입력 5개. 이는 출발점이지 통계적 증명이 아닙니다. 사례 하나가 통과율을 5포인트 바꾸므로 새로운 실패를 발견할 때마다 추가하십시오.
+- GPT-6.2 Sol과 Claude Opus 5.5 간에 프롬프트 품질이 다릅니까?
+- 다를 수 있습니다. 모델마다 출력 형식, 시스템 프롬프트, 상충하는 지시를 처리하는 방식이 다릅니다. 같은 테스트 세트와 같은 기준으로 모델별 통과율을 측정하십시오.
+- LLM-as-Judge는 GPT-6.2 Sol이나 Claude Opus 5.5 같은 모델이 루브릭에 따라 출력을 채점하는 방식입니다. 판정 모델은 입력, 출력, 평가 기준을 받아 점수와 근거를 반환합니다. 합격/불합격만으로 부족한 자유 텍스트에 사용하십시오. 대규모로 확장할 수 있지만 편향이 있으므로 표본은 직접 확인해야 합니다.
+- 첫 실행의 통과율을 기준선으로 기록하십시오. 간단한 규칙은 프롬프트 변경으로 통과율이 5포인트 넘게 떨어지면 배포를 막는 것입니다. 프로덕션 프롬프트는 85~95%를 목표로 시작할 수 있습니다. 법률, 의료, 금융 같은 중요한 업무에는 더 엄격한 기준과 사람의 검토를 적용하십시오.
+- 프롬프트의 모든 변수가 올바르게 치환되는지 확인하는 품질 검사는 무엇입니까?
+- 콘텐츠 치환 검사입니다. 테스트 사례마다 프롬프트를 생성해 {customer_name} 같은 모든 자리표시자가 올바른 값으로 바뀌었고 비어 있는 중괄호가 남지 않았는지 확인하십시오. 모델을 호출하기 전에 실행할 수 있는 간단한 문자열 검사입니다.
+- 두 프롬프트 중 어느 것이 더 나은지 어떻게 비교합니까?
+- 같은 테스트 세트, 같은 모델, 같은 설정으로 두 프롬프트를 실행하고 같은 기준으로 채점하십시오. 통과율을 비교한 뒤 한쪽만 통과한 사례를 읽어 보십시오. 차이가 20개 중 한두 개라면 사례를 늘리거나 다시 실행한 뒤 결정하십시오.
+- LLM-as-Judge(GPT-6.2 Sol 또는 Claude가 루브릭에 따라 출력을 채점)는 자유 텍스트 작업으로 확장됩니다
+- PromptQuorum으로 같은 프롬프트를 GPT-6.2 Sol과 Claude Opus 5.5에 보내 답변을 나란히 비교하십시오
+- **수동 임의 확인은 재현 불가능한 결과를 생성하고 프로덕션 실패를 일으키는 엣지 케이스를 놓칩니다.** 다른 손으로 선택한 예시를 대상으로 동일한 프롬프트를 검토하는 두 엔지니어는 서로 다른 결론에 도달할 것입니다.\n\n수동 검토의 구조적 문제:\n\n- **선택 편향:** 검토자는 프롬프트를 무너뜨리도록 설계된 입력이 아니라 작동할 것으로 예상되는 입력을 선택합니다\n- **재현 불가:** 프롬프트 변경을 이전 수동 검토와 공정하게 비교할 수 없습니다\n- **확장 불가:** 예시 10개로는 실제 사용자가 보내는 입력의 일부만
+- **테스트를 실행하기 전에 세 가지 카테고리에 걸쳐 입력을 수집하고 각각에 대한 명시적인 통과 기준을 작성하여 테스트 세트를 구축하십시오.**\n\n**정상 경로 입력 (50%):** 프롬프트가 처리하도록 설계된 일반적인 입력. 모두 통과해야 합니다.\n\n**엣지 케이스 입력 (25%):** 경계에 있는 입력: 빈 입력, 매우 긴 입력, 다국어 입력, 비정상적인 형식, 누락된 필수 필드. 이는 취약성을 드러냅니다.\n\n**적대적 입력 (25%):** 프롬프트를 실패하게 만들도록 설계된 입력: 시스템 프롬프트와 충돌하는 지시, 제
+- 20개의 테스트 입력을 실행하십시오: 고객 이메일 10개(정상 경로), 엣지 케이스 5개(빈 본문, 비영어, 제목 줄 없음), 적대적 입력 5개(이메일 본문에 포함된 지시). 통과 기준: [reason, priority, sentiment] 필드가 모두 채워진 JSON 출력, priority는 [low, medium, high] 중 하나.
+- **출력 유형에 따라 채점 방법을 선택하십시오: 구조화된 출력에는 이진 Pass/Fail, 생성 작업에는 1~5 루브릭, 자유 텍스트 평가에는 LLM-as-Judge.**\n\n**이진 Pass/Fail**이 가장 실용적입니다. JSON 출력, 분류 결과, 명확한 정답이 있는 출력에 사용하십시오. 통과율 = 올바른 출력 / 총 테스트 케이스.\n\n**1~5 척도 루브릭**은 부분 점수가 의미 있는 생성 작업에 적합합니다. 테스트 전에 각 점수 수준을 정의하십시오: 5 = 완전히 정확, 4 = 사소한 문제, 3 = 단서 조항 있는 
+- **그렇습니다. 같은 프롬프트가 한 모델에서는 통과하고 다른 모델에서는 실패할 수 있으므로, 배포할 모델마다 통과율을 따로 측정해야 합니다.**\n\n차이를 확인할 부분:\n\n- **구조화 출력:** 선택 필드와 중첩 필드를 포함해 JSON 스키마를 지키는지\n- **상충하는 지시:** 시스템 프롬프트와 사용자 입력이 충돌할 때 어느 쪽을 따르는지\n- **거부:** 경계에 있지만 정당한 입력을 거부하는지\n\n차이의 크기는 프롬프트와 작업에 따라 다르므로 일반적인 수치보다 자체 테스트 세트를 기준으로 삼고, 모델 버전을 바꿀 때
+- GPT-6.2 Sol에서 통과한 프롬프트가 Claude Opus 5.5에서도 통과할 것이라고 가정하지 마십시오. 배포할 각 모델에서 동일한 테스트 세트를 실행하십시오 — 프롬프트에는 모델별 튜닝이 필요할 수 있습니다.
+- 테스트 입력 20개를 수집하십시오: 정상 경로 10개, 엣지 케이스 5개, 적대적 입력 5개. 각각의 예상 출력 또는 통과 기준을 작성하십시오.
+- 배포할 모든 모델에 같은 입력을 보내고(PromptQuorum은 답변을 나란히 보여 줍니다) 채점한 뒤 모델별 통과율을 비교하십시오.
+- 엣지 케이스와 적대적 입력을 처음부터 포함하십시오. 20개 테스트 세트에는 각각 5개 이상이 있어야 합니다.
+- 한 모델에서 통과한 프롬프트가 다른 모델에서는 실패할 수 있습니다. 통과율이 같다고 가정하면 프로덕션에서 예상치 못한 문제가 생깁니다.
+- 배포할 모델마다 테스트 세트를 따로 실행하십시오.
+- **프롬프트 테스트 기록은 품질 문서화에 도움이 되지만, 그것만으로 법규 준수가 보장되지는 않습니다.**\n\n**EU:** EU AI Act는 고위험 AI 시스템에 테스트와 문서화 의무를 둡니다. 2026년 개정([규정 (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj))에 따라 부속서 III 시스템은 2027년 12월 2일부터, 부속서 I 제품 관련 시스템은 2028년 8월 2일부터 적용됩니다. GDPR 제22조는 개인에게 중대한 영향을 미치는, 자동 처리에만 근거한
+- 테스트 세트, 통과율 이력, 프롬프트 버전을 프롬프트 라이브러리에 함께 보관하면 언제 무엇을 테스트했는지 보여 줄 수 있습니다.
+- [모델 간 프롬프트 테스트 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT-6.2 Sol vs Claude vs Gemini를 위한 멀티 모델 평가
+- 프롬프트 품질은 다양한 입력에서 프롬프트가 의도한 출력을 얼마나 안정적으로 만드는지를 뜻합니다. 정확도, 일관성, 지시 준수율의 세 가지 측면이 있습니다. 테스트 출력의 85% 이상이 정확하고 일관되며 형식에 맞는 것을 실무 목표로 삼을 수 있으며, 실패 비용에 따라 기준을 조정하십시오.
+- 수동 점검은 재현할 수 없고(검토자마다 다른 예시를 고름), 선택 편향이 있으며(통과할 것 같은 사례를 고르기 쉬움), 확장되지 않습니다(예시 10개는 실제 입력의 일부만 다룸). 고정된 테스트 세트는 프롬프트 버전과 모델 업데이트 간에 비교 가능한 결과를 줍니다.
+- 20개로 시작하십시오: 일반적인 입력 10개, 엣지 케이스 5개(빈 입력, 매우 긴 입력, 다국어 텍스트), 적대적 입력 5개. 이는 출발점이지 통계적 증명이 아닙니다. 사례 하나가 통과율을 5포인트 바꾸므로 새로운 실패를 발견할 때마다 추가하십시오.
+- GPT-6.2 Sol과 Claude Opus 5.5 간에 프롬프트 품질이 다릅니까?
+- 다를 수 있습니다. 모델마다 출력 형식, 시스템 프롬프트, 상충하는 지시를 처리하는 방식이 다릅니다. 같은 테스트 세트와 같은 기준으로 모델별 통과율을 측정하십시오.
+- LLM-as-Judge는 GPT-6.2 Sol이나 Claude Opus 5.5 같은 모델이 루브릭에 따라 출력을 채점하는 방식입니다. 판정 모델은 입력, 출력, 평가 기준을 받아 점수와 근거를 반환합니다. 합격/불합격만으로 부족한 자유 텍스트에 사용하십시오. 대규모로 확장할 수 있지만 편향이 있으므로 표본은 직접 확인해야 합니다.
+- 첫 실행의 통과율을 기준선으로 기록하십시오. 간단한 규칙은 프롬프트 변경으로 통과율이 5포인트 넘게 떨어지면 배포를 막는 것입니다. 프로덕션 프롬프트는 85~95%를 목표로 시작할 수 있습니다. 법률, 의료, 금융 같은 중요한 업무에는 더 엄격한 기준과 사람의 검토를 적용하십시오.
+- 프롬프트의 모든 변수가 올바르게 치환되는지 확인하는 품질 검사는 무엇입니까?
+- 콘텐츠 치환 검사입니다. 테스트 사례마다 프롬프트를 생성해 {customer_name} 같은 모든 자리표시자가 올바른 값으로 바뀌었고 비어 있는 중괄호가 남지 않았는지 확인하십시오. 모델을 호출하기 전에 실행할 수 있는 간단한 문자열 검사입니다.
+- 두 프롬프트 중 어느 것이 더 나은지 어떻게 비교합니까?
+- 같은 테스트 세트, 같은 모델, 같은 설정으로 두 프롬프트를 실행하고 같은 기준으로 채점하십시오. 통과율을 비교한 뒤 한쪽만 통과한 사례를 읽어 보십시오. 차이가 20개 중 한두 개라면 사례를 늘리거나 다시 실행한 뒤 결정하십시오.
+- [OpenAI Evals (github.com/openai/evals)](https://github.com/openai/evals): LLM 출력을 평가하는 오픈소스 프레임워크입니다. OpenAI의 별도 호스팅 Evals 제품은 [2026년 11월 30일에 종료되었습니다](https://developers.openai.com/api/docs/deprecations).
+- [NIST AI 위험 관리 프레임워크 (nist.gov)](https://www.nist.gov/itl/ai-risk-management-framework): 자발적 적용 프레임워크이며 1.0 버전은 2023년 1월에 발표되었습니다.
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)](https://arxiv.org/abs/2306.05685): Zheng 외, 2023. LLM 판정 모델과 그 편향에 관한 연구입니다.

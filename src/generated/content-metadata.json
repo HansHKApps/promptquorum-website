@@ -4305,7 +4305,7 @@
       "images": []
     },
     "geopolitics-and-ai": {
-      "dateModified": "2026-08-26",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-01",
       "hasSections": true,
@@ -4320,28 +4320,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/ai-regulation-timeline-en.svg",
-          "title": "Global AI regulatory timeline 2022–2026: EU AI Act proposal (2021), CHIPS Act (2022), CAC algorithm rules (2022–2023), EU AI Act adopted (2024), enforcement phase-in Jan 2025."
-        },
-        {
-          "url": "/images/regional-ai-players-en.svg",
-          "title": "US: OpenAI, Anthropic, Google DeepMind (VC-funded). EU: Mistral, Hugging Face (open-source, underfunded vs US). China: Baidu, Alibaba, Tencent (state-backed, CAC oversight)."
-        },
-        {
-          "url": "/images/ai-risk-tiers-comparison-en.svg",
-          "title": "EU AI Act 4-tier risk system: Unacceptable (banned Aug 2024), High-risk (conformity assessment), Limited (disclosure only), Minimal (no obligations)."
-        },
-        {
-          "url": "/images/ai-three-region-framework-en.svg",
-          "title": "EU enforces rights-based rules (EU AI Act, €35M fines); US favors voluntary sectoral oversight (NIST RMF); China enforces state control via CAC approval."
-        },
-        {
-          "url": "/images/compliance-burden-comparison-en.svg",
-          "title": "EU: $500K–$2M+ compliance cost, 6–12 months, prescriptive rules. US: $50K–$300K, 2–4 months, voluntary. China: $200K–$1M+, CAC approval uncertain."
-        }
-      ]
+      "images": []
     },
     "which-framework-to-use": {
       "dateModified": null,
@@ -4748,8 +4727,8 @@
       ]
     },
     "best-pe-tools-2026": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-08-27 — all pricing and features re-verified against official documentation; no material changes since the July refresh",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11 — product status checked on vendor pages; Vellum, LangSmith, Braintrust, and compliance statements corrected",
       "publishDate": "2026-04-10",
       "hasSections": true,
       "langs": [
@@ -4766,7 +4745,7 @@
       "images": [
         {
           "url": "/images/best-pe-tools-2026-bottlenecks-to-tools-en.svg",
-          "title": "5 prompt engineering bottlenecks mapped to the specialist tool for each: Braintrust (evaluation), Promptfoo (testing), PromptHub (versioning), Vellum (deployment), LangSmith (observability)."
+          "title": "5 prompt engineering bottlenecks mapped to tools. The graphic predates Vellum's change of focus: for deployment and monitoring, check LangSmith or Braintrust."
         },
         {
           "url": "/images/best-pe-tools-2026-braintrust-eval-loop-en.svg",
@@ -4774,11 +4753,11 @@
         },
         {
           "url": "/images/best-pe-tools-2026-decision-guide-en.svg",
-          "title": "Tool stack recommendations by team type: all teams start with PromptQuorum; startups add Promptfoo + PromptHub; production teams add Vellum; LangChain teams add LangSmith; enterprise teams use PromptHub + Braintrust + Vellum for governance."
+          "title": "Tool stack recommendations by team type. The graphic predates Vellum's change of focus: where it shows Vellum, consider LangSmith or Braintrust."
         },
         {
           "url": "/images/best-pe-tools-2026-common-mistakes-en.svg",
-          "title": "4 mistakes prompt engineering teams make: buying overlapping tools, skipping CI/CD testing, delayed versioning, and using generic observability instead of prompt-specific tools like Vellum or LangSmith."
+          "title": "4 common mistakes: buying overlapping tools, skipping CI/CD testing, delayed versioning, and relying only on generic observability. Where the graphic shows Vellum, consider LangSmith or Braintrust."
         }
       ]
     },
@@ -4801,8 +4780,8 @@
       "images": []
     },
     "best-prompt-testing-tools": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-08-27",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-04-10",
       "hasSections": true,
       "langs": [
@@ -4819,8 +4798,8 @@
       "images": []
     },
     "best-prompt-management-platforms": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-08-27",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-04-10",
       "hasSections": true,
       "langs": [
@@ -4837,8 +4816,8 @@
       "images": []
     },
     "braintrust-vs-prompthub-vs-vellum": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-04-28",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-04-10",
       "hasSections": true,
       "langs": [
@@ -4855,8 +4834,8 @@
       "images": []
     },
     "langsmith-vs-helicone-vs-langfuse": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-08-27",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-08-27",
       "hasSections": true,
       "langs": [
@@ -4873,8 +4852,8 @@
       "images": []
     },
     "promptlayer-vs-mirascope-vs-promptperfect": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-08-27",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-04-10",
       "hasSections": true,
       "langs": [
@@ -4927,7 +4906,7 @@
       "images": []
     },
     "how-to-evaluate-prompt-quality": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-10",
       "hasSections": true,
@@ -4963,7 +4942,7 @@
       "images": []
     },
     "how-to-test-prompts-across-models": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-10",
       "hasSections": true,
@@ -5341,7 +5320,7 @@
       "images": []
     },
     "manual-vs-automated-prompt-optimization": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-26",
       "hasSections": true,

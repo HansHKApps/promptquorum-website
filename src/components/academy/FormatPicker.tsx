@@ -35,7 +35,7 @@ export function FormatPicker({ tx, programme, update, title }: { tx: AcademyCopy
         <legend className="sr-only">{tx.testFormatLegend}</legend>
         <div className="grid gap-2 sm:grid-cols-3">
           {TEST_FORMATS.map((f) => (
-            <label key={f} className="cursor-pointer" onPointerDown={press(() => setFormat(f)).onPointerDown}>
+            <label key={f} className="relative cursor-pointer" onPointerDown={press(() => setFormat(f)).onPointerDown}>
               <input type="radio" name="academy-format" value={f} checked={format === f} onChange={() => setFormat(f)} className="peer sr-only" />
               <span className="flex h-full items-start gap-3 rounded-xl border border-gray-300 px-4 py-3 peer-checked:border-purple-600 peer-checked:bg-purple-50 peer-focus-visible:ring-2 peer-focus-visible:ring-purple-600">
                 <Mark state={format === f ? 'selected' : 'idle'} />
@@ -53,7 +53,7 @@ export function FormatPicker({ tx, programme, update, title }: { tx: AcademyCopy
         <legend className="font-medium text-gray-900">{tx.testDifficultyLegend}</legend>
         <div className="mt-2 grid gap-2 sm:grid-cols-3">
           {TEST_DIFFICULTIES.map((d) => (
-            <label key={d} className="cursor-pointer" onPointerDown={press(() => setDifficulty(d)).onPointerDown}>
+            <label key={d} className="relative cursor-pointer" onPointerDown={press(() => setDifficulty(d)).onPointerDown}>
               <input type="radio" name="academy-difficulty" value={d} checked={difficulty === d} onChange={() => setDifficulty(d)} className="peer sr-only" />
               <span className="flex h-full items-start gap-3 rounded-xl border border-gray-300 px-4 py-3 peer-checked:border-purple-600 peer-checked:bg-purple-50 peer-focus-visible:ring-2 peer-focus-visible:ring-purple-600">
                 <Mark state={difficulty === d ? 'selected' : 'idle'} />
