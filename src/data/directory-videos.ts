@@ -5,7 +5,7 @@
 export interface DirectoryVideo { id: string; kind: 'long' | 'twoMin' | 'short'; seconds: number; title: string; live: boolean }
 
 export const DIRECTORY_VIDEOS: DirectoryVideo[] = [
-  { id: '_jbzXDXaZns', kind: 'long', seconds: 0, title: '', live: false },
+  { id: '_jbzXDXaZns', kind: 'long', seconds: 599, title: 'Local LLM Apps & Software Directory: Full Tour of 441 Tools (2026)', live: true },
   { id: '1HYhazyfBRw', kind: 'twoMin', seconds: 115, title: 'How to Pick a Local AI Tool in 2 Minutes (2026 Directory Guide)', live: true },
   { id: 'CbTG7A2RkZ4', kind: 'twoMin', seconds: 0, title: '', live: false },
   { id: 'mTq8qZsBJ60', kind: 'twoMin', seconds: 0, title: '', live: false },
