@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is the RTX 4060 or RTX 3060 12GB better for Ollama and local LLMs?',
-        answer: 'The RTX 3060 12GB is better for Ollama and local LLMs than the standard RTX 4060 8GB — its extra 4 GB of VRAM fits 14B models that don\'t fit on the 4060 at all.',
+        answer: "The RTX 3060 12GB is better for Ollama and local LLMs than the standard RTX 4060 8GB. Its extra 4 GB of VRAM fits 14B models fully on the GPU; on the 4060’s 8 GB they spill into system RAM and run much slower.",
         bullets: [
           "RTX 3060 12 GB runs 14B Ollama models at Q4_K_M (~9-10 GB), such as Phi-4 14B or Qwen3 14B, fully on the GPU; they do not fit fully into the RTX 4060's 8 GB.",
           "The 3060 also has more memory bandwidth (about 360 vs 272 GB/s); the 4060's advantage is lower power draw, 115 W vs 170 W.",
@@ -181,7 +181,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل RTX 4060 أم RTX 3060 12GB أفضل لتشغيل Ollama وLLM محليًا؟',
-        answer: 'بطاقة RTX 3060 12GB أفضل لتشغيل Ollama وLLM محليًا من RTX 4060 8GB القياسية — سعة VRAM الإضافية البالغة 4 GB تستوعب نماذج 14B التي لا تستوعبها 4060 إطلاقًا.',
+        answer: "بطاقة RTX 3060 12GB أفضل من RTX 4060 8GB القياسية لتشغيل Ollama ونماذج LLM محليًا. فسعة VRAM الإضافية البالغة 4 GB تتيح تحميل نماذج 14B كاملة على GPU، أما مع سعة 8 GB في 4060 فتفيض إلى ذاكرة النظام وتعمل أبطأ بكثير.",
         bullets: [
           "تشغّل RTX 3060 12 GB نماذج Ollama بحجم 14B بتكميم Q4_K_M (~9-10 GB) مثل Phi-4 14B أو Qwen3 14B بالكامل على GPU، بينما لا تتسع لها 8 GB في RTX 4060 كاملة.",
           "عرض النطاق أكبر في 3060 أيضاً (نحو 360 مقابل 272 GB/s)، وميزة 4060 استهلاك أقل: 115 W مقابل 170 W.",
@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Ist die RTX 4060 oder die RTX 3060 12GB besser für Ollama und lokale LLMs?',
-        answer: 'Die RTX 3060 12GB ist für Ollama und lokale LLMs besser als die Standard-RTX 4060 8GB — ihre zusätzlichen 4 GB VRAM fassen 14B-Modelle, die auf der 4060 überhaupt nicht passen.',
+        answer: "Die RTX 3060 12GB ist für Ollama und lokale LLMs besser als die Standard-RTX 4060 8GB. Mit ihren zusätzlichen 4 GB VRAM passen 14B-Modelle vollständig auf die GPU; bei den 8 GB der 4060 werden sie in den Arbeitsspeicher ausgelagert und laufen deutlich langsamer.",
         bullets: [
           "Die RTX 3060 12 GB führt 14B-Ollama-Modelle in Q4_K_M (~9-10 GB) wie Phi-4 14B oder Qwen3 14B vollständig auf der GPU aus; in die 8 GB der RTX 4060 passen sie nicht vollständig.",
           "Die 3060 hat auch mehr Speicherbandbreite (etwa 360 statt 272 GB/s); die 4060 punktet beim Verbrauch mit 115 W statt 170 W.",
@@ -475,7 +475,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Es mejor la RTX 4060 o la RTX 3060 12GB para Ollama y LLMs locales?',
-        answer: 'La RTX 3060 12GB es mejor para Ollama y LLMs locales que la RTX 4060 8GB estándar — sus 4 GB adicionales de VRAM caben modelos de 14B que no caben en absoluto en la 4060.',
+        answer: "La RTX 3060 12GB es mejor para Ollama y LLMs locales que la RTX 4060 8GB estándar. Sus 4 GB adicionales de VRAM permiten cargar los modelos de 14B por completo en la GPU; con los 8 GB de la 4060 se desbordan a la RAM del sistema y van mucho más lentos.",
         bullets: [
           "La RTX 3060 12 GB ejecuta por completo en la GPU modelos de Ollama de 14B en Q4_K_M (~9-10 GB), como Phi-4 14B o Qwen3 14B; no caben enteros en los 8 GB de la RTX 4060.",
           "La 3060 también tiene más ancho de banda (unos 360 frente a 272 GB/s); la 4060 consume menos, 115 W frente a 170 W.",
@@ -622,7 +622,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'La RTX 4060 ou la RTX 3060 12 Go est-elle la meilleure pour Ollama et les LLM locaux ?',
-        answer: 'La RTX 3060 12 Go est meilleure que la RTX 4060 8 Go standard pour Ollama et les LLM locaux — ses 4 Go de VRAM supplémentaires accueillent des modèles 14B qui ne tiennent pas du tout sur la 4060.',
+        answer: "La RTX 3060 12 Go est meilleure que la RTX 4060 8 Go standard pour Ollama et les LLM locaux. Ses 4 Go de VRAM supplémentaires permettent de charger les modèles 14B entièrement sur le GPU ; avec les 8 Go de la 4060, ils débordent dans la RAM système et tournent beaucoup plus lentement.",
         bullets: [
           "La RTX 3060 12 Go exécute entièrement sur le GPU des modèles Ollama 14B en Q4_K_M (~9-10 Go), comme Phi-4 14B ou Qwen3 14B ; ils ne tiennent pas entièrement dans les 8 Go de la RTX 4060.",
           "La 3060 a aussi plus de bande passante (environ 360 contre 272 Go/s) ; la 4060 consomme moins, 115 W contre 170 W.",
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'RTX 4060とRTX 3060 12GB、OllamaとローカルLLMに良いのはどちら?',
-        answer: 'RTX 3060 12GBは標準のRTX 4060 8GBよりOllamaとローカルLLMに優れています — 追加の4GB分のVRAMにより、4060では全く収まらない14Bモデルが動作します。',
+        answer: "RTX 3060 12GBは、OllamaとローカルLLMでは標準のRTX 4060 8GBより優れています。追加の4GBのVRAMで14BモデルがGPUに丸ごと収まりますが、4060の8GBではシステムRAMにあふれ、大幅に遅くなります。",
         bullets: [
           "RTX 3060 12GBは、Phi-4 14BやQwen3 14BなどのOllama 14Bモデル(Q4_K_M、約9-10GB)をすべてGPU上で動かせます。RTX 4060の8GBには収まりきりません。",
           "帯域幅も3060が上です(約360GB/s対272GB/s)。4060の利点は消費電力の低さで、115W対170Wです。",
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'RTX 4060과 RTX 3060 12GB 중 Ollama와 로컬 LLM에 어느 것이 더 나은가?',
-        answer: 'RTX 3060 12GB는 표준 RTX 4060 8GB보다 Ollama와 로컬 LLM에 더 나은 선택입니다 — 추가 4GB VRAM 덕분에 4060에서는 전혀 맞지 않는 14B 모델을 수용합니다.',
+        answer: "Ollama와 로컬 LLM에는 표준 RTX 4060 8GB보다 RTX 3060 12GB가 더 낫습니다. 추가 4GB VRAM 덕분에 14B 모델이 GPU에 전부 올라가지만, 4060의 8GB에서는 시스템 RAM으로 넘쳐 훨씬 느리게 실행됩니다.",
         bullets: [
           "RTX 3060 12GB는 Phi-4 14B, Qwen3 14B 같은 Q4_K_M(약 9-10GB) 14B Ollama 모델을 GPU에 전부 올려 구동합니다. RTX 4060의 8GB에는 다 들어가지 않습니다.",
           "대역폭도 3060이 높습니다(약 360 대 272GB/s). 4060의 장점은 낮은 소비 전력으로 115W 대 170W입니다.",
@@ -1063,7 +1063,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'A RTX 4060 ou a RTX 3060 12GB é melhor para Ollama e LLMs locais?',
-        answer: 'A RTX 3060 12GB é melhor para Ollama e LLMs locais do que a RTX 4060 8GB padrão — seus 4 GB extras de VRAM comportam modelos de 14B que não cabem de forma alguma na 4060.',
+        answer: "A RTX 3060 12GB é melhor para Ollama e LLMs locais do que a RTX 4060 8GB padrão. Seus 4 GB extras de VRAM permitem carregar modelos de 14B inteiramente na GPU; nos 8 GB da 4060 eles transbordam para a RAM do sistema e ficam muito mais lentos.",
         bullets: [
           "A RTX 3060 12 GB roda inteiramente na GPU modelos de 14B do Ollama em Q4_K_M (~9-10 GB), como Phi-4 14B ou Qwen3 14B; eles não cabem por inteiro nos 8 GB da RTX 4060.",
           "A 3060 também tem mais largura de banda (cerca de 360 contra 272 GB/s); a 4060 consome menos, 115 W contra 170 W.",
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'RTX 4060 还是 RTX 3060 12GB 更适合 Ollama 与本地 LLM？',
-        answer: 'RTX 3060 12GB 在 Ollama 与本地 LLM 上比标准版 RTX 4060 8GB 更好——多出的 4 GB 显存可以装下 4060 完全无法加载的 14B 模型。',
+        answer: "在 Ollama 与本地 LLM 上，RTX 3060 12GB 比标准版 RTX 4060 8GB 更好。多出的 4 GB 显存能让 14B 模型完整装入 GPU；而在 4060 的 8 GB 上，模型会溢出到系统内存，速度慢很多。",
         bullets: [
           "RTX 3060 12 GB 能把 Phi-4 14B、Qwen3 14B 等 Q4_K_M（约 9-10 GB）的 14B Ollama 模型完整放在 GPU 上运行；RTX 4060 的 8 GB 装不完整。",
           "3060 的显存带宽也更高（约 360 对 272 GB/s）；4060 的优势是功耗更低，115 W 对 170 W。",
