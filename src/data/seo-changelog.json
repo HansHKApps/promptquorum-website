@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -61828,6 +61828,473 @@
       "0 gpus detected lm studio"
     ],
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8d78c407-2b38-4110-ba8e-67319366f870",
+    "slug": "/local-llms/fine-tuning-local-llms-lora",
+    "date": "2026-12-11T18:57:25.066Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Fine-tune Llama 3.1 8B on 8 GB VRAM in 1–2 hours using Unsloth (up to 2× faster than standard training, QLoRA). 500 training examples minimum. Full code + LoRA vs RAG decision guide.",
+        "new": "Fine-tune a local LLM with LoRA or QLoRA: Unsloth lists 6 GB VRAM as the minimum for 8B. Unsloth and TRL code, MLX on Mac, GGUF export, LoRA vs RAG."
+      }
+    ],
+    "reason": "Dec 2026 refresh: current Unsloth/TRL API, sourced VRAM table, unsourced claims removed",
+    "queries": [
+      "llm fine tuning",
+      "lora local",
+      "how to train a lora"
+    ],
+    "baseline": {
+      "position": 13.68,
+      "impressions": 1500,
+      "clicks": 6,
+      "ctr": 0.004,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "736f1962-0717-4291-86a7-ba54cd208ab5",
+    "slug": "/local-llms/local-ai-agents-langgraph-ollama",
+    "date": "2026-12-11T18:57:25.183Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AI agents observe, reason, call tools, then repeat. LangGraph + Ollama run this locally — no API costs, full data control. Here's how to build and deploy one.",
+        "new": "Build a local AI agent with LangChain create_agent, LangGraph and Ollama: current code, tool-calling models, loop limits and package versions. Python 3.11+."
+      }
+    ],
+    "reason": "Dec 2026 refresh: create_agent API, current versions, loop limits, hedged privacy claims",
+    "queries": [
+      "langgraph ollama",
+      "langgraph local",
+      "langgraph local llm",
+      "langchain ollama agent"
+    ],
+    "baseline": {
+      "position": 20.58,
+      "impressions": 347,
+      "clicks": 3,
+      "ctr": 0.008645533141210375,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "afeb04c7-e168-48ce-8742-495b3399bb7a",
+    "slug": "/local-llms/fine-tuning-local-llms-lora",
+    "date": "2026-12-11T19:07:02.824Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "Unsloth states a dual licence of Apache 2.0 and AGPL-3.0",
+        "new": "Unsloth states core package Apache 2.0, some optional components AGPL-3.0"
+      }
+    ],
+    "reason": "Review fix: Unsloth licence FAQ corrected (core Apache 2.0, optional components AGPL-3.0)",
+    "queries": [
+      "llm fine tuning",
+      "lora local"
+    ],
+    "baseline": {
+      "position": 13.68,
+      "impressions": 1500,
+      "clicks": 6,
+      "ctr": 0.004,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "564f5786-663a-4f58-9597-6d80f313c9a9",
+    "slug": "/local-llms/local-ai-agents-langgraph-ollama",
+    "date": "2026-12-11T19:07:02.939Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "Why does my agent forget earlier steps? (no 64000 advice)",
+        "new": "Same FAQ plus Ollama docs advice of at least 64000 tokens"
+      }
+    ],
+    "reason": "Review fix: context-window FAQ adds Ollama advice of at least 64000 tokens for agents",
+    "queries": [
+      "langgraph ollama",
+      "langchain ollama agent"
+    ],
+    "baseline": {
+      "position": 20.58,
+      "impressions": 347,
+      "clicks": 3,
+      "ctr": 0.008645533141210375,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b4353c6e-753e-4bee-a2d9-25fdf10b59da",
+    "slug": "/local-llms/prompt-engineering-for-local-models",
+    "date": "2026-12-11T18:46:34.143Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompt Engineering for Local LLMs 2026: CoT & Few-Shot",
+        "new": "Local LLM Prompt Engineering 2026: Templates & Sampling"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chain-of-thought boosts 7B accuracy 10–20%. Few-shot (3–5 examples) beats zero-shot by 15–25%. System prompt guide for Ollama & LM Studio.",
+        "new": "Prompt engineering for local LLMs: chat templates, system prompts, thinking mode, JSON output and sampling values from Ollama and model-card docs."
+      },
+      {
+        "field": "faq",
+        "old": "9 FAQs with unsourced accuracy percentages",
+        "new": "8 FAQs with sourced Ollama/Qwen3 facts and a network-exposure warning"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: unsourced percentages removed, sourced Ollama/Qwen3 sampling and context facts, new title/meta/FAQ",
+    "queries": [
+      "local llm test prompts",
+      "llama prompt engineering",
+      "prompts to test local llms"
+    ],
+    "baseline": {
+      "position": 8.35,
+      "impressions": 1455,
+      "clicks": 4,
+      "ctr": 0.0027491408934707906,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5ce2fdf5-6c22-4901-ac17-c780358eaefc",
+    "slug": "/local-llms/local-llms-for-coding-workflows",
+    "date": "2026-12-11T18:58:55.441Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local LLMs for Coding 2026: Kimi K2.6 + SWE-Bench",
+        "new": "Local LLMs for Coding 2026: Models, Editors & Workflows"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Kimi K2.6 (58.6 SWE-Bench Pro) leads local coding models in July 2026. Generate, review, and test code with Ollama and VS Code. Full benchmark and VRAM guide.",
+        "new": "Local LLMs for coding: models in Ollama, setup with Continue, Cline and Aider, last update per tool, plus prompts for code generation, review and tests."
+      },
+      {
+        "field": "faq",
+        "old": "old FAQ set (fine-tuning, language count)",
+        "new": "8 new FAQs on models, tools, Roo Code/Aider status, context, privacy"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: removed unsourced benchmark claims, new title/meta/FAQ",
+    "queries": [
+      "local llm for coding",
+      "best local ai model for coding",
+      "local llm coding benchmarks"
+    ],
+    "baseline": {
+      "position": 22.73,
+      "impressions": 565,
+      "clicks": 3,
+      "ctr": 0.005309734513274336,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "42c7b5d5-74e8-4c42-ae50-4ee03811236b",
+    "slug": "/local-llms/prompt-engineering-for-local-models",
+    "date": "2026-12-11T19:04:47.670Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "No built-in authentication claim",
+        "new": "Ollama local API does not require authentication (docs link)"
+      }
+    ],
+    "reason": "Review fix: sourced Ollama authentication wording in FAQ",
+    "queries": [
+      "local llm test prompts"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "79e74d74-4c83-4465-ab2c-8832c8699f4b",
+    "slug": "/local-llms/local-llms-for-coding-workflows",
+    "date": "2026-12-11T19:04:47.775Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "No built-in authentication claim",
+        "new": "Ollama local API does not require authentication (docs link)"
+      }
+    ],
+    "reason": "Review fix: sourced Ollama authentication wording in FAQ",
+    "queries": [
+      "local llm test prompts"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "59d5b103-5c8f-4c67-ab0c-c0e927b4d2f1",
+    "slug": "/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.590Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Create Custom Local LLMs 2026: Fine-Tune for 00 vs 0K Pre-Train",
+        "new": "Custom Local LLMs 2026: Fine-Tune, GGUF, Ollama Modelfile"
+      }
+    ],
+    "queries": [
+      "custom llm",
+      "train custom llm affordable",
+      "how to run custom models with low overhead"
+    ],
+    "baseline": {
+      "position": 9.71,
+      "impressions": 336,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "85f94531-32dd-410c-86d8-720a83cedd9b",
+    "slug": "/de/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.650Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Eigene lokale LLMs 2026: Fine-Tuning vs. Pre-Training",
+        "new": "Eigenes lokales LLM 2026: Fine-Tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "llm modell trainieren",
+      "eigenes llm trainieren"
+    ],
+    "baseline": {
+      "position": 8.4,
+      "impressions": 102,
+      "clicks": 2,
+      "ctr": 0.0196078431372549,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9085e7e8-7ff1-49de-9d79-4064a6fb83e2",
+    "slug": "/fr/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.701Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Créer des LLMs locaux 2026 : Fine-Tuning 500 $ vs Pré-entraînement 50K $",
+        "new": "LLM local personnalisé 2026 : fine-tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "personnalisation llm",
+      "fine tuning modele ia sur mesure"
+    ],
+    "baseline": {
+      "position": 10.96,
+      "impressions": 83,
+      "clicks": 1,
+      "ctr": 0.012048192771084338,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f21abd82-a18f-403a-bf00-f7b8c7e28c49",
+    "slug": "/es/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.758Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Crear LLMs locales personalizados: fine-tune vs pre-training",
+        "new": "LLM local personalizado 2026: fine-tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "local llm"
+    ],
+    "baseline": {
+      "position": 9.18,
+      "impressions": 118,
+      "clicks": 2,
+      "ctr": 0.01694915254237288,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b664338e-9899-4c97-bc8a-76a82be1fba4",
+    "slug": "/pt/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.826Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Criar LLMs locais personalizados: fine-tune vs pré-treinamento",
+        "new": "LLM local personalizado 2026: fine-tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "personalização de llm",
+      "servidor para treinar llm"
+    ],
+    "baseline": {
+      "position": 10.31,
+      "impressions": 45,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8c1da684-27b8-4b17-8311-0b2957534acd",
+    "slug": "/ja/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.875Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "カスタムローカルLLM作成2026：Fine-Tuning 00 vs 事前訓練 0K",
+        "new": "カスタムローカルLLM：LoRA・GGUF・Ollama"
+      }
+    ],
+    "baseline": {
+      "position": 6.33,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d69a3e12-0aff-4bdd-85da-fc4e00c6e584",
+    "slug": "/zh/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.922Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "创建自定义本地LLM 2026：微调00对比预训练0K",
+        "new": "自定义本地LLM：LoRA、GGUF与Ollama"
+      }
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d0bd8f0a-9caa-45ec-8646-339767ae6a2f",
+    "slug": "/ar/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.975Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "ضبط LLM المحلية بـ LoRA: 500 مثال وVRAM بـ 8 GB",
+        "new": "نموذج LLM محلي مخصص: ضبط دقيق وGGUF وModelfile"
+      }
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "330884ec-d34f-43b7-b890-47abd1522f18",
+    "slug": "/ko/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:17.022Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "커스텀 로컬 LLM 만들기 2026: 00 파인튜닝 vs 만 사전학습 비교",
+        "new": "로컬 LLM 커스터마이징: 파인튜닝·GGUF·Ollama"
+      }
+    ],
+    "queries": [
+      "llm 커스터마이징",
+      "로컬 llm 파인튜닝"
+    ],
+    "baseline": {
+      "position": 9.11,
+      "impressions": 273,
+      "clicks": 5,
+      "ctr": 0.018315018315018316,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "199091b8-bf16-4a22-ab9e-7bb9c71c1f01",
+    "slug": "/local-llms/enterprise-compliance-local-llms",
+    "date": "2026-12-11T18:53:19.822Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Enterprise Compliance Local LLMs",
+        "new": "Enterprise Compliance for Local LLMs"
+      }
+    ],
+    "reason": "Full refresh: seoTitle/meta/FAQ rewritten (law vs guidance, EU AI Act omnibus dates)",
+    "queries": [
+      "enterprise compliance",
+      "compliant llm hosting",
+      "best way to run llms fully on-premise for a regulated enterprise"
+    ],
+    "baseline": {
+      "position": 19.2,
+      "impressions": 557,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "dd1c2572-4e3e-469b-822f-349315c365ad",
+    "slug": "/local-llms/local-llm-developer-stack",
+    "date": "2026-12-11T18:53:19.932Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLM Stack for Developers",
+        "new": "Local LLM Developer Stack"
+      }
+    ],
+    "reason": "Full refresh: title/meta/FAQ rewritten, tools and versions verified",
+    "queries": [
+      "local llm stack",
+      "ollama alternative",
+      "what api compatibility does vllm offer for drop-in openai replacement"
+    ],
+    "baseline": {
+      "position": 15.08,
+      "impressions": 464,
+      "clicks": 3,
+      "ctr": 0.00646551724137931,
+      "period": "90d to 2026-12-11"
+    },
     "deployedAt": null
   },
   {

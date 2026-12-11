@@ -58,7 +58,7 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for: iPhone users who want a no-account chat app that downloads its model to the phone and offers task personas. Limits: closed source, five months old, the best features sit behind Pro, and the privacy statements come from the developer.',
-  lastVerifiedDate: '2026-10-24',
+  lastVerifiedDate: '2026-12-11',
   lastUpstreamUpdate: '2026-10-19', // iTunes lookup currentVersionReleaseDate 2026-10-19T21:56:31Z (1.10), read 2026-10-24
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146',
 }

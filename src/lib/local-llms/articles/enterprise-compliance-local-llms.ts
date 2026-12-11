@@ -7,2181 +7,3071 @@ import type { Language } from "@/lib/blog/blogContent";
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'Enterprise Compliance: GDPR, HIPAA, SOC2, and AI Regulations',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-en.webp',
-      seoTitle: 'Enterprise Compliance Local LLMs',
-      intro: 'Compliance frameworks (GDPR, HIPAA, SOC2, AI Act) impose specific requirements on AI systems: data residency, audit trails, transparency, and model documentation. Local LLMs help meet these requirements by keeping data on-premises and providing full control. Regulatory compliance is the primary driver of enterprise local AI adoption.',
-      metaDescription: 'Enterprise AI compliance: GDPR, HIPAA, SOC2, EU AI Act requirements. Local LLM regulatory guide.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Compliance frameworks (GDPR, HIPAA, SOC2, AI Act) impose specific requirements on AI systems: data residency, audit trails, transparency, and model documentation. Local LLMs help meet these requirements by keeping data on-premises and providing full control.**',
-      audience: 'Engineers deploying local LLMs in production or enterprise environments',
-      readTime: '13 min read',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'AI compliance',
-      toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'GDPR: Data Residency and Rights', anchor: '#gdpr' },
-        { label: 'HIPAA: Protected Health Information', anchor: '#hipaa' },
-        { label: 'SOC2: Audit and Controls', anchor: '#soc2' },
-        { label: 'EU AI Act: Transparency Requirements', anchor: '#eu-ai-act' },
-        { label: 'Documentation and Audit Trails', anchor: '#documentation' },
-        { label: 'Common Compliance Mistakes', anchor: '#common-mistakes' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-        { label: 'Sources', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Compliance frameworks like GDPR, HIPAA, SOC2, and the EU AI Act require data residency, audit trails, transparency, and model documentation, and local LLMs help meet these requirements by keeping all data on-premises with full control instead of sending it to a cloud API.' },
-            { type: 'plain-terms', text: "Regulations like GDPR and HIPAA impose real requirements on how AI handles data -- where it lives, who can access it, and how changes are tracked. Running the model on your own servers sidesteps a lot of the hardest questions, since data never crosses into a third party's systems in the first place, which simplifies audits and certification." },
-          ],
-          items: [
-            '**GDPR (Article 44):** Personal data must stay in EU, data subjects have rights (access, deletion, portability). Transfers to US-based cloud APIs require adequate safeguards (SCCs or adequacy decisions) under Article 44.',
-            '**HIPAA (164.306):** Patient data requires encryption, access logs, audit trails, and incident reporting.',
-            '**SOC2 Type II:** Requires 6+ months of controls evidence (encryption, access control, incident response).',
-            '**EU AI Act (2024):** AI systems must be documented, transparent, and audited. Violations: €20M or 4% revenue.',
-            'Local LLMs satisfy the data-residency technical requirement (no cross-border data transfer at inference time), which significantly simplifies compliance with GDPR Article 44, HIPAA, and SOC 2. Full regulatory compliance still requires your organisation\'s DPA, access controls, audit logging, and lawful basis.',
-            '**Penalties:** GDPR fines up to €20M (4% revenue), HIPAA up to $1.5M per violation.',
-            'Local deployment significantly simplifies compliance certification by keeping data and controls in-house.',
-          ],
-        },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR: What Does Compliance Mean for AI?',
-          content: [
-            '**GDPR (General Data Protection Regulation) applies to any processing of EU residents\' personal data, regardless of where your company is located.**',
-            '**Article 44 (Data Transfers):** Personal data cannot be transferred outside the EU unless specific safeguards apply (Standard Contractual Clauses, adequacy decisions). Transfers to US-based cloud APIs require these safeguards — EU-hosted infrastructure like [Hetzner Cloud GPU](https://www.hetzner.com/cloud/gpu/) avoids this requirement entirely.',
-            '**Article 12-22 (Data Subject Rights):** Individuals can request access, deletion ("right to be forgotten"), or portability of their data. You must respond within 30 days.',
-            '**Article 5 (Principles):** Data must be minimized, accurate, and processed lawfully. Purpose limitation: data cannot be used for new purpose without consent.',
-            '**Penalties:** Up to €20 million or 4% of annual global revenue, whichever is higher.',
-          ],
-        },
-        hipaa: {
-          id: 'hipaa',
-          title: 'How Does HIPAA Protect Patient Privacy?',
-          content: [
-            '**HIPAA (Health Insurance Portability and Accountability Act) applies to healthcare providers, insurers, and anyone handling Protected Health Information (PHI).**',
-            '**164.306 (Security Rule):** Requires administrative, physical, and technical safeguards.',
-            '**Physical:** Facilities must be secure (locked, surveillance).',
-            '**Technical:** Encryption, access controls, audit logs.',
-            '**Administrative:** Policies, training, incident response.',
-            'Sending patient data to cloud APIs is prohibited. HIPAA requires "Business Associate Agreements" with vendors, but cloud AI services often refuse to sign BAAs.',
-            '**Penalties:** Up to $1.5 million per violation category per year.',
-          ],
-        },
-        soc2: {
-          id: 'soc2',
-          title: 'What Does SOC2 Type II Require?',
-          content: [
-            '**SOC2 (Service Organization Control) is a compliance certification for organizations processing enterprise data.** Type II requires 6+ months of audit evidence.',
-            '**Certification auditor reviews:**',
-            '- Access controls (who can access systems)',
-            '- Encryption (data at rest and in transit)',
-            '- Incident response (procedures for security incidents)',
-            '- Change management (how updates are approved)',
-            '- Backup and disaster recovery procedures',
-            'Local LLMs help achieve SOC2 because you control all systems. Cloud APIs delegate some controls to the vendor, complicating certification.',
-          ],
-        },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'What Does the EU AI Act Require?',
-          content: [
-            '**The EU AI Act (2024) imposes new requirements on AI systems deployed in the EU, regardless of vendor location.**',
-            '**Prohibited AI:** Facial recognition (in public), predictive policing, certain emotion detection.',
-            '**High-risk AI:** Requires risk assessments, documentation, human oversight.',
-            '**Documentation required:**',
-            '- Training data sources and size',
-            '- Model performance on different populations',
-            '- Limitations and error rates',
-            '- Intended use and prohibited uses',
-            'Local LLMs let you document everything (you control the training). Cloud APIs make documentation difficult (vendor controls training).',
-          ],
-        },
-        documentation: {
-          id: 'documentation',
-          title: 'What Documentation and Audit Trails Are Required?',
-          content: [
-            '**Compliance requires comprehensive documentation and logging:**',
-          ],
-          items: [
-            '**Data inventory:** What personal/sensitive data is processed, where, by whom.',
-            '**Data flows:** How data moves through systems.',
-            '**Access logs:** Who accessed what data, when, why.',
-            '**Change logs:** When models, data, or policies changed.',
-            '**Incident reports:** Security incidents, breaches, unauthorized access.',
-            '**Data retention policy:** How long data is kept, when it is deleted.',
-            '**Third-party risk:** Vendors and contractors handling data.',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Common Enterprise Compliance Mistakes',
-          items: [
-            '**Assuming cloud vendors are compliant for you.** Even if vendor has SOC2, you are still responsible for GDPR and HIPAA compliance. Cloud does not absolve liability.',
-            '**Not documenting AI training data.** EU AI Act requires documentation. If you cannot document training, you violate the law.',
-            '**Poor access controls.** "Anyone with password" is not secure. Require multi-factor authentication, role-based access.',
-            '**No incident response plan.** When (not if) a breach happens, you must respond within days. Have a plan in advance.',
-            '**Ignoring audit trails.** Logs must be kept, protected, and reviewed. Without logs, you cannot prove compliance.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'What Are Common Questions About Enterprise Compliance?',
-          faqs: [
-            {
-              q: 'Does local LLM deployment guarantee GDPR compliance?',
-              a: 'No -- local deployment is necessary but not sufficient. You still need proper access controls, encryption, data retention policies, and incident response procedures. Local LLMs remove the cloud vendor risk factor but do not eliminate compliance responsibility.',
-            },
-            {
-              q: 'How long does SOC2 Type II certification take?',
-              a: 'Typically 6-12 months. You must demonstrate 6+ months of continuous compliance with security controls (encryption, access logs, incident response). Local LLM deployment can accelerate this by providing full control over all required controls.',
-            },
-            {
-              q: 'What happens if we are breached while using local LLMs?',
-              a: 'You must notify affected individuals and regulators within 72 hours (GDPR). Having audit trails, incident response procedures, and encryption in place reduces fines and demonstrates due diligence. Local LLMs help because all logs stay on-premises.',
-            },
-            {
-              q: 'Can we fine-tune a local LLM with proprietary data?',
-              a: 'Yes -- fine-tuning on-premises keeps data fully under your control. No data leaves your infrastructure. This satisfies GDPR, HIPAA, and SOC2 because you maintain complete ownership and audit trails.',
-            },
-            {
-              q: 'Which regulation is hardest to satisfy?',
-              a: 'HIPAA is strictest: requires encryption, audit logs, access controls, and immediate breach notification. SOC2 is most procedural (requires documentation). GDPR is broadest (covers data processing globally). Local LLMs help with all three.',
-            },
-            {
-              q: 'Do we need separate insurance for local AI deployment?',
-              a: 'Check with your cyber insurance provider. Some policies distinguish on-premises vs. cloud. Local LLMs may actually reduce premiums because they eliminate third-party vendor risk.',
-            },
-            {
-              q: 'What if we need cloud scale but must satisfy GDPR?',
-              a: 'For cloud workloads requiring GDPR compliance, see our [EU cloud GPU comparison →](/local-llms/eu-cloud-gpu-gdpr-2026) covering Hetzner, Scaleway, OVHcloud, Nebius, and other GDPR-compliant providers with full Schrems II analysis.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
-          items: [
-            '[Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms) -- Business case.',
-            '[On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm) -- Maximum security for classified data.',
-            '[Scaling Local LLMs Enterprise](/local-llms/scaling-local-llms-enterprise) -- Production deployment with compliance controls.',
-            '[Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) -- Compliance verification steps.',
-            '[SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments](/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- deep dive into Trust Services Criteria and Annex A controls beyond this GDPR/HIPAA/SOC2 overview.',
-            '[Data Residency & Sovereign AI: EU/GDPR Enterprise LLM Deployment](/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II exposure and a multinational deployment decision framework for this GDPR requirement specifically.',
-            '[Local LLM Licensing Guide for Businesses (2026)](/local-llms/local-llm-commercial-license-guide-business) -- commercial license terms for Llama, Qwen, Mistral, and Gemma, a compliance question distinct from but adjacent to GDPR/HIPAA/SOC2.',
-            '[Conformidade de LLMs Locais para Empresas (Português)](/pt/local-llms/enterprise-compliance-local-llms) — versão em português deste guia',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            'GDPR Official Text -- gdpr-info.eu',
-            'HIPAA Final Rule -- hhs.gov/hipaa',
-            'SOC2 Trust Services -- aicpa.org/soc2',
-            'EU AI Act -- ec.europa.eu/digital-single-market/en/news/proposal-regulation',
-          ],
-        },
+  "en": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "Enterprise Compliance for Local LLMs: GDPR, EU AI Act, HIPAA and SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-en.webp",
+    "seoTitle": "Enterprise Compliance for Local LLMs",
+    "intro": "This page maps the main legal and audit frameworks that apply when a company runs an LLM on its own hardware: what each one says, which parts are law and which are guidance, and what a local deployment changes. It is general information, not legal advice; check your situation with qualified counsel and the primary sources linked below.",
+    "metaDescription": "What GDPR, the EU AI Act, HIPAA, LGPD, PIPL and SOC 2 ask of a local LLM deployment, with current EU AI Act dates. Not legal advice.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Running an LLM on hardware you control changes who processes the data during inference, but it does not by itself make a deployment compliant: lawful basis, security measures, documentation, individual rights and your role under the EU AI Act still apply. This page is general information, not legal advice.**",
+    "audience": "Engineers deploying local LLMs in production or enterprise environments",
+    "readTime": "13 min read",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "AI compliance",
+    "toc": [
+      {
+        "label": "Key Takeaways",
+        "anchor": "#key-takeaways"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Enterprise Compliance Local LLMs',
-        'description': 'Enterprise AI compliance: GDPR, HIPAA, SOC2, EU AI Act requirements. Local LLM regulatory guide.',
-        'url': 'https://www.promptquorum.com/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      {
+        "label": "GDPR",
+        "anchor": "#gdpr"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+      {
+        "label": "EU AI Act",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD, PIPL and regional rules",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "Local deployment: what changes",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "Common mistakes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "What Are Common Questions About Enterprise Compliance?",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "Not legal advice. Laws, dates and guidance change and depend on your sector, country and role; confirm with qualified counsel and the primary sources listed at the end.",
+        "snippetBlocks": [
           {
-            '@type': 'Question',
-            'name': 'Does local LLM deployment guarantee GDPR compliance?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No -- local deployment is necessary but not sufficient. You still need proper access controls, encryption, data retention policies, and incident response procedures. Local LLMs remove the cloud vendor risk factor but do not eliminate compliance responsibility.',
-            },
+            "type": "one-sentence",
+            "text": "Running an LLM on your own hardware can remove a third-party processor and a cross-border transfer from the inference step, but GDPR, the EU AI Act, HIPAA and similar rules still apply to how you use, secure, log and document the system."
           },
           {
-            '@type': 'Question',
-            'name': 'How long does SOC2 Type II certification take?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Typically 6-12 months. You must demonstrate 6+ months of continuous compliance with security controls (encryption, access logs, incident response). Local LLM deployment can accelerate this by providing full control over all required controls.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'What happens if we are breached while using local LLMs?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'You must notify affected individuals and regulators within 72 hours (GDPR). Having audit trails, incident response procedures, and encryption in place reduces fines and demonstrates due diligence. Local LLMs help because all logs stay on-premises.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Can we fine-tune a local LLM with proprietary data?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes -- fine-tuning on-premises keeps data fully under your control. No data leaves your infrastructure. This satisfies GDPR, HIPAA, and SOC2 because you maintain complete ownership and audit trails.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Which regulation is hardest to satisfy?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'HIPAA is strictest: requires encryption, audit logs, access controls, and immediate breach notification. SOC2 is most procedural (requires documentation). GDPR is broadest (covers data processing globally). Local LLMs help with all three.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Do we need separate insurance for local AI deployment?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Check with your cyber insurance provider. Some policies distinguish on-premises vs. cloud. Local LLMs may actually reduce premiums because they eliminate third-party vendor risk.',
-            },
-          },
+            "type": "plain-terms",
+            "text": "Laws like GDPR and HIPAA regulate what you do with personal data, not where the model runs. A local model means prompts go to a server you control, so there is one less outside company in the chain. You still need a legal basis, security, records and a way to answer people's requests."
+          }
         ],
+        "items": [
+          "**GDPR (Regulation (EU) 2016/679):** applies to personal-data processing by controllers and processors in the EU and, in some cases, outside it (Art. 3). It does not require data to stay in the EU; Chapter V (Art. 44-50) sets conditions for transfers to third countries.",
+          "**EU AI Act (Regulation (EU) 2024/1689), as amended by Regulation (EU) 2026/1744:** bans on certain practices have applied since 2 February 2025 and obligations for general-purpose AI models since 2 August 2025. Under the amendment, Annex III high-risk obligations apply from 2 December 2027 and Annex I from 2 August 2028.",
+          "**HIPAA Security Rule (45 CFR Part 164, Subpart C):** requires covered entities and business associates to protect electronic protected health information with administrative, physical and technical safeguards based on a risk analysis.",
+          "**SOC 2** is an AICPA attestation report, not a law. Customers may ask for it; no statute requires it.",
+          "**What local deployment changes:** prompts go to a model on hardware you control, so inference involves no separate model vendor. Lawful basis, security, DPIAs, records, logging and your AI Act role remain your responsibility.",
+          "**Fines:** GDPR Art. 83(5) allows up to EUR 20 million or 4% of worldwide annual turnover (whichever is higher) for the most serious infringements. AI Act Art. 99 allows up to EUR 35 million or 7% for prohibited practices."
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Enterprise Compliance Local LLMs',
-        'numberOfItems': 3,
-        'itemListElement': [
-          {
-            '@type': 'ListItem',
-            'position': 1,
-            'name': 'GDPR and Data Residency',
-            'description': 'Personal data must stay in EU, data subjects have rights (access, deletion, portability), and compliance is mandatory for EU operations.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 2,
-            'name': 'HIPAA Protected Health Information',
-            'description': 'Patient data requires encryption, access logs, audit trails, and incident reporting in healthcare environments.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 3,
-            'name': 'SOC2 and EU AI Act',
-            'description': 'Both require documentation, transparency, audit trails, and comprehensive controls for enterprise deployment.',
-          },
-        ],
+      "gdpr": {
+        "id": "gdpr",
+        "title": "What does GDPR require of an LLM deployment?",
+        "items": [
+          "**Scope (Art. 3):** GDPR applies to controllers and processors established in the EU and, in defined cases, to those offering goods or services to people in the EU or monitoring their behaviour.",
+          "**Transfers (Art. 44-50):** personal data may be transferred to a third country only under Chapter V conditions, such as an adequacy decision (Art. 45) or appropriate safeguards like standard contractual clauses (Art. 46). Whether a given cloud AI service involves a transfer depends on the provider, the region and who can access the data.",
+          "**Processor contracts (Art. 28):** if a vendor processes personal data on your behalf, a written contract with specific terms is required.",
+          "**Security and risk (Art. 32, 35):** you must apply appropriate technical and organisational measures and carry out a data protection impact assessment where processing is likely to result in a high risk.",
+          "**Individual rights (Art. 12-22):** you must answer requests for access, erasure and similar rights without undue delay and in any event within one month, extendable by up to two further months where necessary (Art. 12(3)).",
+          "**Breaches (Art. 33-34):** notify the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk; inform individuals if the risk is high.",
+          "**Fines (Art. 83):** up to EUR 20 million or 4% of worldwide annual turnover for infringements such as the basic principles, individual rights and transfers; up to EUR 10 million or 2% for several other obligations."
+        ]
       },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "What does the EU AI Act require, and when?",
+        "items": [
+          "**Status:** Regulation (EU) 2024/1689 entered into force on 1 August 2024. Prohibited practices (Art. 5) have applied since 2 February 2025; obligations for general-purpose AI models since 2 August 2025.",
+          "**Digital omnibus:** Regulation (EU) 2026/1744 amends the AI Act. It was published in the Official Journal on 24 July 2026 and entered into force on 27 July 2026, according to the European Parliament Legislative Train and law-firm summaries; verify against the Official Journal text.",
+          "**New dates under the amendment:** Annex III stand-alone high-risk systems from 2 December 2027, instead of 2 August 2026; Annex I product-embedded high-risk systems from 2 August 2028; marking of AI-generated content (Art. 50(2)) for systems placed on the market before 2 August 2026 postponed to 2 December 2026.",
+          "**Role matters:** most duties depend on whether you are a provider or a deployer and on the risk class. A company that runs an open-weight model internally is usually a deployer, but placing your own AI system on the market or substantially changing a high-risk one can make you a provider (Art. 25). Classify each use case.",
+          "**Local does not exempt:** running a model on-premises does not remove AI Act duties. Documentation, human oversight and transparency duties attach to the use case, not to the hosting location.",
+          "**Fines (Art. 99):** up to EUR 35 million or 7% of worldwide annual turnover for prohibited practices; up to EUR 15 million or 3% for most other obligations."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "What does HIPAA require when PHI reaches an LLM?",
+        "items": [
+          "**Who is covered:** covered entities (health plans, clearinghouses, most providers) and their business associates (45 CFR 160.103).",
+          "**Security Rule (45 CFR 164.302-164.318):** requires administrative, physical and technical safeguards for electronic PHI, built on a documented risk analysis (164.308(a)(1)(ii)(A)). Some specifications are \"addressable\", meaning you must assess them and implement them or an equivalent alternative, or document why not.",
+          "**Cloud is not banned:** HHS guidance on cloud computing says a cloud provider that creates, receives, maintains or transmits ePHI for a covered entity is a business associate and needs a business associate agreement (164.502(e), 164.504(e)). Whether a particular AI vendor offers one for a particular service depends on the vendor and the contract.",
+          "**Audit controls (164.312(b)):** systems that hold or use ePHI need mechanisms to record and examine activity. Prompt and output logs of an internal LLM that touches PHI are in scope of your own risk analysis.",
+          "**Breach notification (164.400-164.414):** affected individuals must be notified without unreasonable delay and no later than 60 days after discovery. Civil penalty tiers are set in 45 CFR 160.404 and adjusted for inflation; see HHS for current amounts."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "What do LGPD, PIPL and regional rules add?",
+        "items": [
+          "**Brazil, LGPD (Lei 13.709/2018):** enforced by the ANPD; international transfers are regulated in Art. 33-36; administrative fines are up to 2% of revenue in Brazil, capped at BRL 50 million per infraction (Art. 52).",
+          "**China, PIPL (in force 1 November 2021):** cross-border provision of personal information requires a basis such as a security assessment, certification or standard contract (Art. 38); fines can reach RMB 50 million or 5% of the previous year's turnover (Art. 66). The Data Security Law and Cybersecurity Law also apply to many deployments.",
+          "**Regional guidance:** authorities and agencies publish non-binding AI guidance, for example the data protection authorities CNIL (France) and AEPD (Spain), the federal cybersecurity agency BSI (Germany) and Japan's METI/MIC AI Guidelines for Business. Guidance is not law; check whether a binding rule applies to you.",
+          "**Other jurisdictions:** many countries have comparable data-protection laws, for example Korea (PIPA), Saudi Arabia (PDPL) and the UAE (Federal Decree-Law 45/2021). Check the one that applies to the people whose data you process."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "What is SOC 2 and is it required?",
+        "items": [
+          "**What it is:** a SOC 2 report is an independent CPA attestation on controls relevant to the AICPA Trust Services Criteria (security, availability, processing integrity, confidentiality, privacy). It is not a statute and there is no certificate issued by a regulator.",
+          "**Type I vs Type II:** Type I covers the design of controls at a point in time; Type II covers operating effectiveness over a period that you agree with the auditor. The AICPA does not prescribe a fixed minimum period.",
+          "**Scope:** a vendor's SOC 2 report covers the vendor's systems, not yours. A local LLM server is inside your own audit scope, so its access control, change management and logging become your evidence."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "What does a local deployment change, and what stays your job?",
+        "items": [
+          "**What can change:** with inference on hardware you control, prompts and outputs need not go to a separate model vendor. That can remove a processor relationship (GDPR Art. 28), a third-country transfer and a business associate agreement from that step.",
+          "**What does not change:** lawful basis, purpose limitation, data minimisation, retention, individual rights, DPIAs, security of the host and your AI Act role. Chat histories, logs and vector stores can hold personal data and must be covered by deletion and access requests.",
+          "**Check the edges:** telemetry, update checks, web-search or tool plugins, cloud backups and hosted observability can send data off the machine. If you serve the model on a network port (for example by binding to 0.0.0.0), the API has no authentication by default in many runtimes: add authentication and network controls first.",
+          "**Keep records:** a record of processing (Art. 30), a model and version inventory, access and change logs, and a retention schedule support audits under every framework above."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common compliance mistakes",
+        "items": [
+          "**Treating \"local\" as \"compliant\".** Hosting location is one factor; lawful basis, security and documentation are separate duties.",
+          "**Forgetting what is stored.** Prompt logs, chat histories and embeddings can be personal data, so erasure and access requests must reach them.",
+          "**Skipping the AI Act role analysis.** Provider and deployer duties differ; decide per use case and re-check against the amended dates.",
+          "**Reusing a vendor's SOC 2 as your own.** It covers the vendor's systems; your deployment needs its own controls and evidence.",
+          "**No breach process.** GDPR and HIPAA set notification clocks; prepare roles and contacts before an incident."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "What Are Common Questions About Enterprise Compliance?",
+        "faqs": [
+          {
+            "q": "Does running an LLM locally make us GDPR compliant?",
+            "a": "No. Local deployment can remove a model vendor and a transfer from the inference step, but you still need a lawful basis, security measures, records, a DPIA where required and a way to answer individual requests."
+          },
+          {
+            "q": "Does GDPR require personal data to stay in the EU?",
+            "a": "No. GDPR does not require data localisation. Chapter V (Art. 44-50) allows transfers to third countries under conditions such as an adequacy decision or appropriate safeguards."
+          },
+          {
+            "q": "When do the EU AI Act high-risk rules apply now?",
+            "a": "Under Regulation (EU) 2026/1744, Annex III high-risk obligations apply from 2 December 2027 and Annex I from 2 August 2028. Prohibited practices have applied since 2 February 2025 and general-purpose AI obligations since 2 August 2025. Confirm against the Official Journal."
+          },
+          {
+            "q": "Can a HIPAA-covered entity use a cloud AI service?",
+            "a": "HIPAA does not ban it. A vendor that handles ePHI on your behalf is a business associate and a business associate agreement is required; whether a vendor offers one depends on the service and contract."
+          },
+          {
+            "q": "Is SOC 2 required by law?",
+            "a": "No. It is an AICPA attestation framework. Customers or partners may ask for a report, but no law requires one."
+          },
+          {
+            "q": "What are the breach notification deadlines?",
+            "a": "GDPR: notify the supervisory authority without undue delay and where feasible within 72 hours (Art. 33). HIPAA: notify affected individuals no later than 60 days after discovery. Other laws set their own deadlines."
+          },
+          {
+            "q": "What if we need cloud scale but must meet GDPR?",
+            "a": "See our [EU cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026) for providers and the transfer questions to ask. Transfers and processor terms still need a legal assessment."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms) -- Business case.",
+          "[On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm) -- Maximum security for classified data.",
+          "[Scaling Local LLMs Enterprise](/local-llms/scaling-local-llms-enterprise) -- Production deployment with compliance controls.",
+          "[Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) -- Compliance verification steps.",
+          "[SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments](/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- deep dive into Trust Services Criteria and Annex A controls beyond this GDPR/HIPAA/SOC2 overview.",
+          "[Data Residency & Sovereign AI: EU/GDPR Enterprise LLM Deployment](/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II exposure and a multinational deployment decision framework for this GDPR requirement specifically.",
+          "[Local LLM Licensing Guide for Businesses (2026)](/local-llms/local-llm-commercial-license-guide-business) -- commercial license terms for Llama, Qwen, Mistral, and Gemma, a compliance question distinct from but adjacent to GDPR/HIPAA/SOC2."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
     },
-    es: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'Cumplimiento Empresarial: GDPR, HIPAA, SOC2 y Regulaciones de IA',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-es.webp',
-      seoTitle: 'Cumplimiento Empresarial con LLMs Locales',
-      intro: 'Los marcos de cumplimiento (GDPR/RGPD, HIPAA, SOC2, Ley de IA de la UE) imponen requisitos específicos a los sistemas de IA: residencia de datos, registros de auditoría, transparencia y documentación del modelo. Los LLMs locales satisfacen estos requisitos manteniendo los datos en las instalaciones propias y proporcionando control total. El cumplimiento normativo es el principal motor de la adopción empresarial de IA local. En Latinoamérica, leyes como la LFPDPPP (México), la Ley 25.326 (Argentina) y la Ley 1581 (Colombia) imponen obligaciones similares de protección de datos personales.',
-      metaDescription: 'Cumplimiento de IA empresarial: GDPR, HIPAA, SOC2, requisitos de la Ley de IA de la UE. Guía regulatoria para LLMs locales.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Los marcos de cumplimiento (GDPR/RGPD, HIPAA, SOC2, Ley de IA de la UE) imponen requisitos específicos a los sistemas de IA: residencia de datos, registros de auditoría, transparencia y documentación del modelo. Los LLMs locales satisfacen estos requisitos manteniendo los datos en las instalaciones propias y proporcionando control total.**',
-      audience: 'Ingenieros que despliegan LLMs locales en entornos de producción o empresariales',
-      readTime: '13 min de lectura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'cumplimiento de IA',
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'GDPR: Residencia de datos y derechos', anchor: '#gdpr' },
-        { label: 'HIPAA: Información de salud protegida', anchor: '#hipaa' },
-        { label: 'SOC2: Auditoría y controles', anchor: '#soc2' },
-        { label: 'Ley de IA de la UE: Requisitos de transparencia', anchor: '#eu-ai-act' },
-        { label: 'Documentación y registros de auditoría', anchor: '#documentation' },
-        { label: 'Errores comunes de cumplimiento', anchor: '#common-mistakes' },
-        { label: 'Lecturas relacionadas', anchor: '#related-reading' },
-        { label: 'Fuentes', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Marcos de cumplimiento como GDPR, HIPAA, SOC2 y la Ley de IA de la UE exigen residencia de datos, registros de auditoría, transparencia y documentación del modelo, y los LLM locales ayudan a cumplir estos requisitos manteniendo todos los datos en las instalaciones propias con control total en lugar de enviarlos a una API en la nube.' },
-            { type: 'plain-terms', text: 'Regulaciones como GDPR e HIPAA imponen requisitos reales sobre cómo la IA maneja los datos: dónde residen, quién puede acceder a ellos y cómo se registran los cambios. Ejecutar el modelo en tus propios servidores evita muchas de las preguntas más difíciles, ya que los datos nunca pasan a los sistemas de un tercero, lo que simplifica las auditorías y la certificación.' },
-          ],
-          items: [
-            '**GDPR (Artículo 44):** Los datos personales deben permanecer en la UE; los titulares tienen derechos (acceso, supresión, portabilidad). Las transferencias a APIs en la nube de EE. UU. requieren garantías adecuadas (CCT o decisiones de adecuación). En LatAm aplican la LFPDPPP (México), Ley 25.326 (Argentina) y Ley 1581 (Colombia).',
-            '**HIPAA (164.306):** Los datos de pacientes requieren cifrado, registros de acceso, registros de auditoría e informes de incidentes.',
-            '**SOC2 Type II:** Requiere 6+ meses de evidencia de controles (cifrado, control de acceso, respuesta a incidentes).',
-            '**Ley de IA de la UE (2024):** Los sistemas de IA deben estar documentados, ser transparentes y auditables. Sanciones: €20M o 4% de los ingresos.',
-            'Los LLMs locales satisfacen TODOS los requisitos de cumplimiento porque los datos nunca salen de tu infraestructura.',
-            '**Sanciones:** GDPR hasta €20M (4% de ingresos), HIPAA hasta $1,5M por infracción.',
-            'El despliegue local simplifica significativamente la certificación de cumplimiento al mantener los datos y controles en las instalaciones propias.',
-          ],
-        },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR: ¿Qué significa el cumplimiento para la IA?',
-          content: [
-            '**El GDPR (Reglamento General de Protección de Datos) se aplica a cualquier tratamiento de datos personales de residentes de la UE, independientemente de dónde esté ubicada tu empresa.**',
-            '**Artículo 44 (Transferencias de datos):** Los datos personales no pueden transferirse fuera de la UE salvo que se apliquen garantías específicas (Cláusulas Contractuales Tipo, decisiones de adecuación). Las transferencias a APIs en la nube de EE. UU. requieren estas garantías; proveedores como [Hetzner Cloud GPU](https://www.hetzner.com/cloud/gpu/) evitan este requisito al ofrecer despliegue dentro de la UE.',
-            '**Artículos 12-22 (Derechos de los titulares):** Las personas pueden solicitar acceso, supresión ("derecho al olvido") o portabilidad de sus datos. Debes responder en 30 días.',
-            '**Artículo 5 (Principios):** Los datos deben minimizarse, ser exactos y tratarse de forma lícita. Limitación de finalidad: los datos no pueden usarse para una nueva finalidad sin consentimiento.',
-            '**Sanciones:** Hasta €20 millones o el 4% de la facturación anual global, la cifra más alta.',
-            '**Contexto LatAm:** La LFPDPPP mexicana, la Ley 25.326 argentina y la Ley 1581 colombiana contienen restricciones similares a las transferencias internacionales. Los LLMs locales simplifican el cumplimiento en todos estos marcos sin depender de cláusulas contractuales tipo.',
-          ],
-        },
-        hipaa: {
-          id: 'hipaa',
-          title: '¿Cómo protege HIPAA la privacidad de los pacientes?',
-          content: [
-            '**HIPAA (Ley de Portabilidad y Responsabilidad del Seguro Médico) se aplica a proveedores de atención médica, aseguradoras y cualquier entidad que maneje Información de Salud Protegida (PHI).**',
-            '**164.306 (Regla de Seguridad):** Requiere salvaguardas administrativas, físicas y técnicas.',
-            '**Físicas:** Las instalaciones deben estar protegidas (con llave, vigilancia).',
-            '**Técnicas:** Cifrado, controles de acceso, registros de auditoría.',
-            '**Administrativas:** Políticas, formación, respuesta a incidentes.',
-            'Enviar datos de pacientes a APIs en la nube está prohibido. HIPAA exige "Acuerdos de Socio Comercial" con los proveedores, pero los servicios de IA en la nube frecuentemente se niegan a firmarlos.',
-            '**Sanciones:** Hasta $1,5 millones por categoría de infracción al año.',
-          ],
-        },
-        soc2: {
-          id: 'soc2',
-          title: '¿Qué exige SOC2 Type II?',
-          content: [
-            '**SOC2 (Service Organization Control) es una certificación de cumplimiento para organizaciones que procesan datos empresariales.** Type II requiere 6+ meses de evidencia de auditoría.',
-            '**El auditor de certificación revisa:**',
-            '- Controles de acceso (quién puede acceder a los sistemas)',
-            '- Cifrado (datos en reposo y en tránsito)',
-            '- Respuesta a incidentes (procedimientos ante incidentes de seguridad)',
-            '- Gestión de cambios (cómo se aprueban las actualizaciones)',
-            '- Procedimientos de copia de seguridad y recuperación ante desastres',
-            'Los LLMs locales facilitan el cumplimiento de SOC2 porque tú controlas todos los sistemas. Las APIs en la nube delegan algunos controles al proveedor, lo que complica la certificación.',
-          ],
-        },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: '¿Qué exige la Ley de IA de la UE?',
-          content: [
-            '**La Ley de IA de la UE (2024) impone nuevos requisitos a los sistemas de IA desplegados en la UE, independientemente de la ubicación del proveedor.**',
-            '**IA prohibida:** Reconocimiento facial (en espacios públicos), vigilancia predictiva, cierta detección de emociones.',
-            '**IA de alto riesgo:** Requiere evaluaciones de riesgo, documentación y supervisión humana.',
-            '**Documentación requerida:**',
-            '- Fuentes y volumen de los datos de entrenamiento',
-            '- Rendimiento del modelo en distintas poblaciones',
-            '- Limitaciones y tasas de error',
-            '- Usos previstos y usos prohibidos',
-            'Los LLMs locales te permiten documentar todo (tú controlas el entrenamiento). Las APIs en la nube dificultan la documentación (el proveedor controla el entrenamiento).',
-          ],
-        },
-        documentation: {
-          id: 'documentation',
-          title: '¿Qué documentación y registros de auditoría son necesarios?',
-          content: [
-            '**El cumplimiento exige documentación y registro exhaustivos:**',
-          ],
-          items: [
-            '**Inventario de datos:** Qué datos personales o sensibles se procesan, dónde y por quién.',
-            '**Flujos de datos:** Cómo circulan los datos a través de los sistemas.',
-            '**Registros de acceso:** Quién accedió a qué datos, cuándo y por qué.',
-            '**Registros de cambios:** Cuándo se modificaron modelos, datos o políticas.',
-            '**Informes de incidentes:** Incidentes de seguridad, brechas, acceso no autorizado.',
-            '**Política de retención de datos:** Cuánto tiempo se conservan los datos y cuándo se eliminan.',
-            '**Riesgo de terceros:** Proveedores y contratistas que manejan datos.',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Errores comunes de cumplimiento empresarial',
-          items: [
-            '**Asumir que los proveedores de nube cumplen por ti.** Aunque el proveedor tenga SOC2, sigues siendo responsable del cumplimiento del GDPR y HIPAA. La nube no elimina tu responsabilidad legal.',
-            '**No documentar los datos de entrenamiento de IA.** La Ley de IA de la UE exige documentación. Si no puedes documentar el entrenamiento, estás infringiendo la ley.',
-            '**Controles de acceso deficientes.** "Cualquiera con contraseña" no es seguro. Exige autenticación multifactor y acceso basado en roles.',
-            '**Sin plan de respuesta a incidentes.** Cuando (no si) ocurra una brecha, deberás reaccionar en días. Ten un plan preparado de antemano.',
-            '**Ignorar los registros de auditoría.** Los registros deben conservarse, protegerse y revisarse. Sin ellos no puedes demostrar el cumplimiento.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '¿Cuáles son las preguntas más comunes sobre cumplimiento empresarial?',
-          faqs: [
-            {
-              q: '¿El despliegue de un LLM local garantiza el cumplimiento del GDPR?',
-              a: 'No -- el despliegue local es necesario pero no suficiente. Sigues necesitando controles de acceso adecuados, cifrado, políticas de retención de datos y procedimientos de respuesta a incidentes. Los LLMs locales eliminan el factor de riesgo del proveedor de nube, pero no eliminan la responsabilidad de cumplimiento.',
-            },
-            {
-              q: '¿Cuánto tiempo tarda la certificación SOC2 Type II?',
-              a: 'Típicamente entre 6 y 12 meses. Debes demostrar 6+ meses de cumplimiento continuo con los controles de seguridad (cifrado, registros de acceso, respuesta a incidentes). El despliegue de un LLM local puede acelerar el proceso al proporcionarte control total sobre todos los controles requeridos.',
-            },
-            {
-              q: '¿Qué ocurre si sufrimos una brecha mientras usamos LLMs locales?',
-              a: 'Debes notificar a los afectados y a los organismos reguladores en 72 horas (GDPR). Disponer de registros de auditoría, procedimientos de respuesta a incidentes y cifrado reduce las sanciones y demuestra diligencia debida. Los LLMs locales ayudan porque todos los registros permanecen en tus instalaciones.',
-            },
-            {
-              q: '¿Podemos hacer fine-tuning de un LLM local con datos propietarios?',
-              a: 'Sí -- el fine-tuning en las propias instalaciones mantiene los datos totalmente bajo tu control. Ningún dato sale de tu infraestructura. Esto satisface el GDPR, HIPAA y SOC2 porque mantienes la propiedad completa y los registros de auditoría.',
-            },
-            {
-              q: '¿Cuál es la regulación más difícil de cumplir?',
-              a: 'HIPAA es la más estricta: exige cifrado, registros de auditoría, controles de acceso y notificación inmediata de brechas. SOC2 es la más procedimental (requiere documentación). GDPR es la más amplia (cubre el tratamiento de datos a nivel global). Los LLMs locales ayudan con las tres.',
-            },
-            {
-              q: '¿Necesitamos un seguro separado para el despliegue de IA local?',
-              a: 'Consulta con tu proveedor de ciberseguros. Algunas pólizas distinguen entre instalaciones propias y la nube. Los LLMs locales pueden reducir las primas porque eliminan el riesgo de proveedores terceros.',
-            },
-            {
-              q: '¿Qué ocurre si necesitamos escala de nube pero debemos cumplir el GDPR?',
-              a: 'Para cargas de trabajo en la nube que requieran cumplimiento del GDPR, consulta nuestra [comparativa de GPU en la nube en la UE →](/es/local-llms/eu-cloud-gpu-gdpr-2026), que cubre Hetzner, Scaleway, OVHcloud, Nebius y otros proveedores conformes al GDPR con análisis Schrems II completo.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lecturas relacionadas',
-          items: [
-            '[Por qué las empresas usan LLMs locales](/es/local-llms/why-enterprises-use-local-llms) -- Caso de negocio.',
-            '[LLM local en instalaciones propias con air gap](/es/local-llms/on-prem-air-gapped-local-llm) -- Máxima seguridad para datos clasificados.',
-            '[Escalado de LLMs locales en la empresa](/es/local-llms/scaling-local-llms-enterprise) -- Despliegue en producción con controles de cumplimiento.',
-            '[Lista de verificación de seguridad y privacidad de LLMs locales](/es/local-llms/local-llm-security-privacy-checklist) -- Pasos de verificación del cumplimiento.',
-            '[Preparación SOC 2 e ISO 27001 para LLMs autoalojados](/es/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- análisis profundo de los Trust Services Criteria y los controles Annex A.',
-            '[Residencia de datos e IA soberana: despliegue empresarial de LLM bajo RGPD/UE](/es/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- exposición a Schrems II y marco de decisión para despliegues multinacionales.',
-            '[Guía de licencias de LLM locales para empresas (2026)](/es/local-llms/local-llm-commercial-license-guide-business) -- condiciones de licencia comercial de Llama, Qwen, Mistral y Gemma, una cuestión de cumplimiento distinta pero relacionada con RGPD/HIPAA/SOC2.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            'Texto oficial del GDPR -- gdpr-info.eu',
-            'HIPAA Final Rule -- hhs.gov/hipaa',
-            'SOC2 Trust Services -- aicpa.org/soc2',
-            'Ley de IA de la UE -- ec.europa.eu/digital-single-market/en/news/proposal-regulation',
-          ],
-        },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Enterprise Compliance for Local LLMs",
+      "description": "What GDPR, the EU AI Act, HIPAA, LGPD, PIPL and SOC 2 ask of a local LLM deployment, with current EU AI Act dates. Not legal advice.",
+      "url": "https://www.promptquorum.com/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Cumplimiento Empresarial con LLMs Locales',
-        'description': 'Cumplimiento de IA empresarial: GDPR, HIPAA, SOC2, requisitos de la Ley de IA de la UE. Guía regulatoria para LLMs locales.',
-        'url': 'https://www.promptquorum.com/es/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': '¿El despliegue de un LLM local garantiza el cumplimiento del GDPR?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No -- el despliegue local es necesario pero no suficiente. Sigues necesitando controles de acceso adecuados, cifrado, políticas de retención de datos y procedimientos de respuesta a incidentes. Los LLMs locales eliminan el factor de riesgo del proveedor de nube, pero no eliminan la responsabilidad de cumplimiento.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cuánto tiempo tarda la certificación SOC2 Type II?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Típicamente entre 6 y 12 meses. Debes demostrar 6+ meses de cumplimiento continuo con los controles de seguridad (cifrado, registros de acceso, respuesta a incidentes). El despliegue de un LLM local puede acelerar el proceso al proporcionarte control total sobre todos los controles requeridos.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Qué ocurre si sufrimos una brecha mientras usamos LLMs locales?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Debes notificar a los afectados y a los organismos reguladores en 72 horas (GDPR). Disponer de registros de auditoría, procedimientos de respuesta a incidentes y cifrado reduce las sanciones y demuestra diligencia debida. Los LLMs locales ayudan porque todos los registros permanecen en tus instalaciones.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Podemos hacer fine-tuning de un LLM local con datos propietarios?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí -- el fine-tuning en las propias instalaciones mantiene los datos totalmente bajo tu control. Ningún dato sale de tu infraestructura. Esto satisface el GDPR, HIPAA y SOC2 porque mantienes la propiedad completa y los registros de auditoría.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cuál es la regulación más difícil de cumplir?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'HIPAA es la más estricta: exige cifrado, registros de auditoría, controles de acceso y notificación inmediata de brechas. SOC2 es la más procedimental (requiere documentación). GDPR es la más amplia (cubre el tratamiento de datos a nivel global). Los LLMs locales ayudan con las tres.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Necesitamos un seguro separado para el despliegue de IA local?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Consulta con tu proveedor de ciberseguros. Algunas pólizas distinguen entre instalaciones propias y la nube. Los LLMs locales pueden reducir las primas porque eliminan el riesgo de proveedores terceros.',
-            },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Cumplimiento Empresarial con LLMs Locales',
-        'numberOfItems': 3,
-        'itemListElement': [
-          {
-            '@type': 'ListItem',
-            'position': 1,
-            'name': 'GDPR y residencia de datos',
-            'description': 'Los datos personales deben permanecer en la UE; los titulares tienen derechos (acceso, supresión, portabilidad) y el cumplimiento es obligatorio para las operaciones en la UE.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 2,
-            'name': 'HIPAA: Información de salud protegida',
-            'description': 'Los datos de pacientes requieren cifrado, registros de acceso, registros de auditoría e informes de incidentes en entornos sanitarios.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 3,
-            'name': 'SOC2 y Ley de IA de la UE',
-            'description': 'Ambos exigen documentación, transparencia, registros de auditoría y controles exhaustivos para el despliegue empresarial.',
-          },
-        ],
-      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    ar: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'الامتثال المؤسسي: ⁨GDPR⁩ و⁨HIPAA⁩ و⁨SOC2⁩ ولوائح الذكاء الاصطناعي',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-ar.webp',
-      seoTitle: 'امتثال ⁨LLMs⁩ المحلية: ⁨GDPR⁩ و⁨HIPAA⁩ و⁨SOC2⁩ للمؤسسات',
-      intro: 'تفرض أطر الامتثال (GDPR، HIPAA، SOC2، قانون الذكاء الاصطناعي للاتحاد الأوروبي) متطلبات محددة على أنظمة الذكاء الاصطناعي: إقامة البيانات، سجلات التدقيق، الشفافية وتوثيق النموذج. تستوفي نماذج LLM المحلية هذه المتطلبات بإبقاء البيانات داخل المنشأة الخاصة وتوفير تحكم كامل. يُعد الامتثال التنظيمي المحرّك الرئيسي لتبني الذكاء الاصطناعي المحلي في المؤسسات. في الخليج، تفرض قوانين مثل PDPL (السعودية) وقانون حماية البيانات الشخصية (الإمارات) التزامات مماثلة لحماية البيانات الشخصية وسيادة البيانات، مما يدفع نحو نماذج عربية سيادية مثل Jais وALLaM وFalcon.',
-      metaDescription: 'غرامات ⁨GDPR⁩ تبلغ ⁨20⁩ مليون يورو و⁨HIPAA⁩ مليون و⁨500⁩ ألف دولار: نماذج ⁨LLM⁩ المحلية تستوفي متطلبات الامتثال بإبقاء البيانات داخل بنيتك التحتية.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**تفرض أطر الامتثال (GDPR، HIPAA، SOC2، قانون الذكاء الاصطناعي للاتحاد الأوروبي) متطلبات محددة على أنظمة الذكاء الاصطناعي: إقامة البيانات، سجلات التدقيق، الشفافية وتوثيق النموذج. تستوفي نماذج LLM المحلية هذه المتطلبات بإبقاء البيانات داخل المنشأة الخاصة وتوفير تحكم كامل.**',
-      audience: 'المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات',
-      readTime: '13 دقيقة للقراءة',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'امتثال الذكاء الاصطناعي',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'GDPR: إقامة البيانات والحقوق', anchor: '#gdpr' },
-        { label: 'HIPAA: معلومات الصحة المحمية', anchor: '#hipaa' },
-        { label: 'SOC2: التدقيق والضوابط', anchor: '#soc2' },
-        { label: 'قانون الذكاء الاصطناعي للاتحاد الأوروبي: متطلبات الشفافية', anchor: '#eu-ai-act' },
-        { label: 'التوثيق وسجلات التدقيق', anchor: '#documentation' },
-        { label: 'أخطاء الامتثال الشائعة', anchor: '#common-mistakes' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
-        { label: 'المصادر', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'تتطلب أطر الامتثال مثل GDPR وHIPAA وSOC2 وقانون الذكاء الاصطناعي للاتحاد الأوروبي إقامة البيانات وسجلات التدقيق والشفافية وتوثيق النموذج، وتساعد نماذج LLM المحلية على تلبية هذه المتطلبات بإبقاء جميع البيانات داخل المنشأة بتحكم كامل بدلاً من إرسالها إلى واجهة API سحابية.' },
-            { type: 'plain-terms', text: 'تفرض لوائح مثل GDPR وHIPAA متطلبات حقيقية على كيفية تعامل الذكاء الاصطناعي مع البيانات -- أين تُخزَّن، ومن يمكنه الوصول إليها، وكيف تُتبَّع التغييرات. يتجنب تشغيل النموذج على خوادمك الخاصة الكثير من الأسئلة الأصعب، لأن البيانات لا تنتقل أبداً إلى أنظمة طرف ثالث، مما يبسّط عمليات التدقيق والحصول على الشهادات.' },
-          ],
-          items: [
-            '**GDPR (المادة 44):** يجب أن تبقى البيانات الشخصية في الاتحاد الأوروبي؛ لأصحاب البيانات حقوق (الوصول، المحو، النقل). تتطلب عمليات النقل إلى واجهات API السحابية الأمريكية ضمانات كافية (بنود تعاقدية قياسية أو قرارات ملاءمة). في الخليج ينطبق PDPL (السعودية) وقانون حماية البيانات الشخصية (الإمارات).',
-            '**HIPAA (164.306):** تتطلب بيانات المرضى تشفيراً وسجلات وصول وسجلات تدقيق وتقارير حوادث.',
-            '**SOC2 Type II:** يتطلب 6+ أشهر من أدلة الضوابط (التشفير، التحكم بالوصول، الاستجابة للحوادث).',
-            '**قانون الذكاء الاصطناعي للاتحاد الأوروبي (2024):** يجب أن تكون أنظمة الذكاء الاصطناعي موثقة وشفافة وقابلة للتدقيق. العقوبات: 20 مليون يورو أو 4% من الإيرادات.',
-            'تستوفي نماذج LLM المحلية جميع متطلبات الامتثال لأن البيانات لا تغادر بنيتك التحتية أبداً.',
-            '**العقوبات:** GDPR حتى 20 مليون يورو (4% من الإيرادات)، HIPAA حتى 1.5 مليون دولار لكل مخالفة.',
-            'يُبسّط النشر المحلي بشكل كبير مسار شهادة الامتثال بإبقاء البيانات والضوابط داخل المنشأة.',
-          ],
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does running an LLM locally make us GDPR compliant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Local deployment can remove a model vendor and a transfer from the inference step, but you still need a lawful basis, security measures, records, a DPIA where required and a way to answer individual requests."
+          }
         },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR: ماذا يعني الامتثال للذكاء الاصطناعي؟',
-          content: [
-            '**ينطبق GDPR (اللائحة العامة لحماية البيانات) على أي معالجة لبيانات شخصية لمقيمي الاتحاد الأوروبي، بغض النظر عن موقع شركتك.**',
-            '**المادة 44 (عمليات نقل البيانات):** لا يمكن نقل البيانات الشخصية خارج الاتحاد الأوروبي ما لم تُطبَّق ضمانات محددة (بنود تعاقدية قياسية، قرارات ملاءمة). تستلزم عمليات النقل إلى واجهات API السحابية الأمريكية هذه الضمانات؛ تتجنب البنية التحتية داخل الاتحاد الأوروبي كـ [Hetzner Cloud GPU](https://www.hetzner.com/cloud/gpu/) هذا الشرط كلياً.',
-            '**المواد 12-22 (حقوق أصحاب البيانات):** يمكن للأفراد طلب الوصول أو المحو ("الحق في النسيان") أو نقل بياناتهم. يجب أن ترد خلال 30 يوماً.',
-            '**المادة 5 (المبادئ):** يجب تقليل البيانات وأن تكون دقيقة وتُعالَج بشكل قانوني. تحديد الغرض: لا يمكن استخدام البيانات لغرض جديد دون موافقة.',
-            '**العقوبات:** حتى 20 مليون يورو أو 4% من الإيرادات السنوية العالمية، أيهما أعلى.',
-            '**السياق الخليجي:** يحتوي قانون PDPL السعودي وقانون حماية البيانات الشخصية الإماراتي على قيود مماثلة على عمليات النقل الدولية ومتطلبات سيادة البيانات. تبسّط نماذج LLM المحلية الامتثال عبر جميع هذه الأطر دون الاعتماد على البنود التعاقدية النموذجية، وتدعم نشر نماذج عربية سيادية داخل المنشأة.',
-          ],
+        {
+          "@type": "Question",
+          "name": "Does GDPR require personal data to stay in the EU?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GDPR does not require data localisation. Chapter V (Art. 44-50) allows transfers to third countries under conditions such as an adequacy decision or appropriate safeguards."
+          }
         },
-        hipaa: {
-          id: 'hipaa',
-          title: 'كيف يحمي HIPAA خصوصية المرضى؟',
-          content: [
-            '**ينطبق HIPAA (قانون قابلية نقل التأمين الصحي والمساءلة) على مقدمي الرعاية الصحية وشركات التأمين وأي كيان يتعامل مع معلومات الصحة المحمية (PHI).**',
-            '**164.306 (قاعدة الأمن):** تتطلب ضمانات إدارية وفيزيائية وتقنية.',
-            '**فيزيائية:** يجب أن تكون المنشآت محمية (مقفلة، مراقَبة).',
-            '**تقنية:** التشفير، ضوابط الوصول، سجلات التدقيق.',
-            '**إدارية:** السياسات، التدريب، الاستجابة للحوادث.',
-            'إرسال بيانات المرضى إلى واجهات API السحابية محظور. يقتضي HIPAA "اتفاقيات شريك أعمال" مع المزودين، لكن خدمات الذكاء الاصطناعي السحابية كثيراً ما ترفض توقيعها.',
-            '**العقوبات:** حتى 1.5 مليون دولار لكل فئة مخالفة سنوياً.',
-          ],
+        {
+          "@type": "Question",
+          "name": "When do the EU AI Act high-risk rules apply now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under Regulation (EU) 2026/1744, Annex III high-risk obligations apply from 2 December 2027 and Annex I from 2 August 2028. Prohibited practices have applied since 2 February 2025 and general-purpose AI obligations since 2 August 2025. Confirm against the Official Journal."
+          }
         },
-        soc2: {
-          id: 'soc2',
-          title: 'ماذا يتطلب SOC2 Type II؟',
-          content: [
-            '**SOC2 (ضوابط منظمة الخدمة) شهادة امتثال للمنظمات التي تعالج بيانات المؤسسات.** يتطلب Type II 6+ أشهر من أدلة التدقيق.',
-            '**يراجع مدقق الشهادة:**',
-            '- ضوابط الوصول (من يمكنه الوصول إلى الأنظمة)',
-            '- التشفير (البيانات عند التخزين وأثناء النقل)',
-            '- الاستجابة للحوادث (إجراءات حوادث الأمن)',
-            '- إدارة التغيير (كيف تُعتمد التحديثات)',
-            '- إجراءات النسخ الاحتياطي والتعافي من الكوارث',
-            'تسهّل نماذج LLM المحلية الامتثال لـ SOC2 لأنك تتحكم بجميع الأنظمة. تفوّض واجهات API السحابية بعض الضوابط للمزود، مما يعقّد الشهادة.',
-          ],
+        {
+          "@type": "Question",
+          "name": "Can a HIPAA-covered entity use a cloud AI service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAA does not ban it. A vendor that handles ePHI on your behalf is a business associate and a business associate agreement is required; whether a vendor offers one depends on the service and contract."
+          }
         },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'ماذا يتطلب قانون الذكاء الاصطناعي للاتحاد الأوروبي؟',
-          content: [
-            '**يفرض قانون الذكاء الاصطناعي للاتحاد الأوروبي (2024) متطلبات جديدة على أنظمة الذكاء الاصطناعي المنشورة في الاتحاد الأوروبي، بغض النظر عن موقع المزود.**',
-            '**ذكاء اصطناعي محظور:** التعرف على الوجه (في الأماكن العامة)، الشرطة التنبؤية، أنواع معينة من كشف المشاعر.',
-            '**ذكاء اصطناعي عالي الخطورة:** يتطلب تقييمات مخاطر وتوثيقاً وإشرافاً بشرياً.',
-            '**التوثيق المطلوب:**',
-            '- مصادر بيانات التدريب وحجمها',
-            '- أداء النموذج عبر فئات سكانية مختلفة',
-            '- القيود ومعدلات الخطأ',
-            '- الاستخدامات المقصودة والاستخدامات المحظورة',
-            'تتيح لك نماذج LLM المحلية توثيق كل شيء (أنت تتحكم بالتدريب). تُصعّب واجهات API السحابية التوثيق (المزود يتحكم بالتدريب).',
-          ],
+        {
+          "@type": "Question",
+          "name": "Is SOC 2 required by law?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is an AICPA attestation framework. Customers or partners may ask for a report, but no law requires one."
+          }
         },
-        documentation: {
-          id: 'documentation',
-          title: 'ما التوثيق وسجلات التدقيق اللازمة؟',
-          content: [
-            '**يقتضي الامتثال توثيقاً وتسجيلاً شاملين:**',
-          ],
-          items: [
-            '**جرد البيانات:** أي بيانات شخصية أو حساسة تُعالَج، أين، ومن قبل من.',
-            '**تدفقات البيانات:** كيف تنتقل البيانات عبر الأنظمة.',
-            '**سجلات الوصول:** من وصل إلى أي بيانات، ومتى، ولماذا.',
-            '**سجلات التغيير:** متى عُدّلت النماذج أو البيانات أو السياسات.',
-            '**تقارير الحوادث:** حوادث الأمن، الاختراقات، الوصول غير المصرّح.',
-            '**سياسة احتفاظ البيانات:** كم تُحفظ البيانات ومتى تُحذف.',
-            '**مخاطر الأطراف الثالثة:** المزودون والمقاولون الذين يتعاملون مع البيانات.',
-          ],
+        {
+          "@type": "Question",
+          "name": "What are the breach notification deadlines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GDPR: notify the supervisory authority without undue delay and where feasible within 72 hours (Art. 33). HIPAA: notify affected individuals no later than 60 days after discovery. Other laws set their own deadlines."
+          }
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'أخطاء الامتثال المؤسسي الشائعة',
-          items: [
-            '**افتراض أن مزودي السحابة يمتثلون نيابةً عنك.** حتى لو كان لدى المزود SOC2، تبقى مسؤولاً عن امتثال GDPR وHIPAA. السحابة لا تلغي مسؤوليتك القانونية.',
-            '**عدم توثيق بيانات تدريب الذكاء الاصطناعي.** يقتضي قانون الذكاء الاصطناعي للاتحاد الأوروبي التوثيق. إن لم تستطع توثيق التدريب، فأنت تنتهك القانون.',
-            '**ضوابط وصول ضعيفة.** "أي شخص بكلمة مرور" ليس آمناً. اقتضِ مصادقة متعددة العوامل ووصولاً قائماً على الأدوار.',
-            '**دون خطة استجابة للحوادث.** عندما (لا إن) يقع اختراق، عليك التفاعل خلال أيام. جهّز خطة مسبقاً.',
-            '**تجاهل سجلات التدقيق.** يجب حفظ السجلات وحمايتها ومراجعتها. دونها لا يمكنك إثبات الامتثال.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'ما الأسئلة الأكثر شيوعاً حول الامتثال المؤسسي؟',
-          faqs: [
-            {
-              q: 'هل يضمن نشر LLM محلي الامتثال لـ GDPR؟',
-              a: 'لا -- النشر المحلي ضروري لكنه غير كافٍ. لا تزال تحتاج ضوابط وصول مناسبة وتشفيراً وسياسات احتفاظ بيانات وإجراءات استجابة للحوادث. تلغي نماذج LLM المحلية عامل خطر مزود السحابة، لكنها لا تلغي مسؤولية الامتثال.',
-            },
-            {
-              q: 'كم تستغرق شهادة SOC2 Type II؟',
-              a: 'عادةً بين 6 و12 شهراً. يجب أن تثبت 6+ أشهر من الامتثال المستمر لضوابط الأمن (التشفير، سجلات الوصول، الاستجابة للحوادث). قد يسرّع نشر LLM محلي العملية بمنحك تحكماً كاملاً بجميع الضوابط المطلوبة.',
-            },
-            {
-              q: 'ماذا يحدث إن تعرّضنا لاختراق أثناء استخدام نماذج LLM المحلية؟',
-              a: 'يجب إخطار المتضررين والجهات التنظيمية خلال 72 ساعة (GDPR). يقلّل وجود سجلات تدقيق وإجراءات استجابة للحوادث وتشفير العقوبات ويثبت العناية الواجبة. تساعد نماذج LLM المحلية لأن جميع السجلات تبقى داخل منشأتك.',
-            },
-            {
-              q: 'هل يمكننا الضبط الدقيق لـ LLM محلي ببيانات مملوكة؟',
-              a: 'نعم -- يبقي الضبط الدقيق داخل المنشأة البيانات تحت سيطرتك الكاملة. لا تغادر أي بيانات بنيتك التحتية. هذا يستوفي GDPR وHIPAA وSOC2 لأنك تحتفظ بالملكية الكاملة وسجلات التدقيق.',
-            },
-            {
-              q: 'ما اللائحة الأصعب امتثالاً؟',
-              a: 'HIPAA هي الأكثر صرامة: تقتضي تشفيراً وسجلات تدقيق وضوابط وصول وإخطاراً فورياً بالاختراق. SOC2 هي الأكثر إجرائية (تتطلب توثيقاً). GDPR هي الأوسع (تغطي معالجة البيانات عالمياً). تساعد نماذج LLM المحلية في الثلاثة.',
-            },
-            {
-              q: 'هل نحتاج تأميناً منفصلاً لنشر الذكاء الاصطناعي المحلي؟',
-              a: 'استشر مزود التأمين السيبراني لديك. تميّز بعض الوثائق بين المنشأة الخاصة والسحابة. قد تقلّل نماذج LLM المحلية الأقساط لأنها تلغي مخاطر الأطراف الثالثة.',
-            },
-            {
-              q: 'ماذا لو احتجنا نطاق السحابة لكن علينا الامتثال لـ GDPR؟',
-              a: 'لأعباء العمل السحابية التي تتطلب امتثال GDPR، راجع [مقارنتنا لوحدات GPU السحابية في الاتحاد الأوروبي ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026)، التي تغطي Hetzner وScaleway وOVHcloud وNebius ومزودين آخرين ممتثلين لـ GDPR مع تحليل Schrems II كامل.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[لماذا تستخدم المؤسسات نماذج LLM المحلية](/ar/local-llms/why-enterprises-use-local-llms) -- الجدوى التجارية.',
-            '[LLM محلي داخل المنشأة بعزل شبكي](/ar/local-llms/on-prem-air-gapped-local-llm) -- أقصى أمن للبيانات المصنّفة.',
-            '[توسيع نماذج LLM المحلية في المؤسسات](/ar/local-llms/scaling-local-llms-enterprise) -- النشر في الإنتاج بضوابط الامتثال.',
-            '[قائمة تحقق أمن وخصوصية نماذج LLM المحلية](/ar/local-llms/local-llm-security-privacy-checklist) -- خطوات التحقق من الامتثال.',
-            '[الاستعداد لتدقيق SOC 2 وISO 27001 لنماذج LLM المستضافة ذاتيًا](/ar/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- تعمّق في معايير Trust Services وضوابط Annex A.',
-            '[إقامة البيانات والذكاء الاصطناعي السيادي: نشر LLM المؤسسي وفق اللائحة العامة](/ar/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- التعرض لمخاطر Schrems II وإطار قرار للنشر متعدد الجنسيات.',
-            '[دليل تراخيص نماذج اللغة المحلية للشركات (2026)](/ar/local-llms/local-llm-commercial-license-guide-business) -- شروط الترخيص التجاري لـLlama وQwen وMistral وGemma، مسألة امتثال منفصلة لكنها مرتبطة بـGDPR/HIPAA/SOC2.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            'النص الرسمي لـ GDPR -- gdpr-info.eu',
-            'HIPAA Final Rule -- hhs.gov/hipaa',
-            'SOC2 Trust Services -- aicpa.org/soc2',
-            'قانون الذكاء الاصطناعي للاتحاد الأوروبي -- ec.europa.eu/digital-single-market/en/news/proposal-regulation',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'الامتثال المؤسسي بنماذج LLM المحلية',
-        'description': 'امتثال الذكاء الاصطناعي المؤسسي: GDPR، HIPAA، SOC2، متطلبات قانون الذكاء الاصطناعي للاتحاد الأوروبي. دليل تنظيمي لنماذج LLM المحلية.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/enterprise-compliance-local-llms',
-        'inLanguage': 'ar',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'inLanguage': 'ar',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': 'هل يضمن نشر LLM محلي الامتثال لـ GDPR؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'لا -- النشر المحلي ضروري لكنه غير كافٍ. لا تزال تحتاج ضوابط وصول مناسبة وتشفيراً وسياسات احتفاظ بيانات وإجراءات استجابة للحوادث. تلغي نماذج LLM المحلية عامل خطر مزود السحابة، لكنها لا تلغي مسؤولية الامتثال.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كم تستغرق شهادة SOC2 Type II؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'عادةً بين 6 و12 شهراً. يجب أن تثبت 6+ أشهر من الامتثال المستمر لضوابط الأمن (التشفير، سجلات الوصول، الاستجابة للحوادث). قد يسرّع نشر LLM محلي العملية بمنحك تحكماً كاملاً بجميع الضوابط المطلوبة.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ماذا يحدث إن تعرّضنا لاختراق أثناء استخدام نماذج LLM المحلية؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'يجب إخطار المتضررين والجهات التنظيمية خلال 72 ساعة (GDPR). يقلّل وجود سجلات تدقيق وإجراءات استجابة للحوادث وتشفير العقوبات ويثبت العناية الواجبة. تساعد نماذج LLM المحلية لأن جميع السجلات تبقى داخل منشأتك.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل يمكننا الضبط الدقيق لـ LLM محلي ببيانات مملوكة؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم -- يبقي الضبط الدقيق داخل المنشأة البيانات تحت سيطرتك الكاملة. لا تغادر أي بيانات بنيتك التحتية. هذا يستوفي GDPR وHIPAA وSOC2 لأنك تحتفظ بالملكية الكاملة وسجلات التدقيق.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ما اللائحة الأصعب امتثالاً؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'HIPAA هي الأكثر صرامة: تقتضي تشفيراً وسجلات تدقيق وضوابط وصول وإخطاراً فورياً بالاختراق. SOC2 هي الأكثر إجرائية (تتطلب توثيقاً). GDPR هي الأوسع (تغطي معالجة البيانات عالمياً). تساعد نماذج LLM المحلية في الثلاثة.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل نحتاج تأميناً منفصلاً لنشر الذكاء الاصطناعي المحلي؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'استشر مزود التأمين السيبراني لديك. تميّز بعض الوثائق بين المنشأة الخاصة والسحابة. قد تقلّل نماذج LLM المحلية الأقساط لأنها تلغي مخاطر الأطراف الثالثة.',
-            },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'inLanguage': 'ar',
-        'name': 'الامتثال المؤسسي بنماذج LLM المحلية',
-        'numberOfItems': 3,
-        'itemListElement': [
-          {
-            '@type': 'ListItem',
-            'position': 1,
-            'name': 'GDPR وإقامة البيانات',
-            'description': 'يجب أن تبقى البيانات الشخصية في الاتحاد الأوروبي؛ لأصحاب البيانات حقوق (الوصول، المحو، النقل) والامتثال إلزامي لعمليات الاتحاد الأوروبي.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 2,
-            'name': 'HIPAA: معلومات الصحة المحمية',
-            'description': 'تتطلب بيانات المرضى تشفيراً وسجلات وصول وسجلات تدقيق وتقارير حوادث في بيئات الرعاية الصحية.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 3,
-            'name': 'SOC2 وقانون الذكاء الاصطناعي للاتحاد الأوروبي',
-            'description': 'يقتضي كلاهما توثيقاً وشفافية وسجلات تدقيق وضوابط شاملة للنشر المؤسسي.',
-          },
-        ],
-      },
+        {
+          "@type": "Question",
+          "name": "What if we need cloud scale but must meet GDPR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "See our [EU cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026) for providers and the transfer questions to ask. Transfers and processor terms still need a legal assessment."
+          }
+        }
+      ]
     },
-    pt: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'Conformidade Empresarial: LGPD, GDPR, HIPAA, SOC2 e Regulamentações de IA',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-pt.webp',
-      seoTitle: 'Conformidade Empresarial com LLMs Locais',
-      intro: 'Frameworks de conformidade (LGPD, GDPR, HIPAA, SOC2, Lei de IA da UE) impõem requisitos específicos a sistemas de IA: residência de dados, registros de auditoria, transparência e documentação do modelo. LLMs locais atendem a esses requisitos mantendo os dados no local e fornecendo controle total. A conformidade regulatória é o principal motor da adoção empresarial de IA local no Brasil.',
-      metaDescription: 'Conformidade de IA empresarial: LGPD, GDPR, HIPAA, SOC2, requisitos da Lei de IA da UE. Guia regulatório para LLMs locais.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Frameworks de conformidade (LGPD, GDPR, HIPAA, SOC2, Lei de IA da UE) impõem requisitos específicos a sistemas de IA: residência de dados, registros de auditoria, transparência e documentação do modelo. LLMs locais atendem a esses requisitos mantendo os dados no local e fornecendo controle total.**',
-      audience: 'Engenheiros implantando LLMs locais em ambientes de produção ou empresariais',
-      readTime: '13 min de leitura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'conformidade de IA',
-      toc: [
-        { label: 'Pontos principais', anchor: '#key-takeaways' },
-        { label: 'LGPD: Lei Geral de Proteção de Dados', anchor: '#lgpd' },
-        { label: 'GDPR: Residência de dados e direitos', anchor: '#gdpr' },
-        { label: 'HIPAA: Informação de saúde protegida', anchor: '#hipaa' },
-        { label: 'SOC2: Auditoria e controles', anchor: '#soc2' },
-        { label: 'Lei de IA da UE: Requisitos de transparência', anchor: '#eu-ai-act' },
-        { label: 'Documentação e registros de auditoria', anchor: '#documentation' },
-        { label: 'Erros comuns de conformidade', anchor: '#common-mistakes' },
-        { label: 'Leituras relacionadas', anchor: '#related-reading' },
-        { label: 'Fontes', anchor: '#sources' },
-        { label: 'Perguntas frequentes', anchor: 'faq' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Frameworks de conformidade como GDPR, HIPAA, SOC2 e a Lei de IA da UE exigem residência de dados, registros de auditoria, transparência e documentação do modelo, e os LLMs locais ajudam a atender a esses requisitos mantendo todos os dados on-premises com controle total em vez de enviá-los a uma API na nuvem.' },
-            { type: 'plain-terms', text: 'Regulamentações como GDPR e HIPAA impõem requisitos reais sobre como a IA lida com dados -- onde eles residem, quem pode acessá-los e como as mudanças são rastreadas. Rodar o modelo nos próprios servidores evita muitas das perguntas mais difíceis, já que os dados nunca passam para os sistemas de terceiros, o que simplifica auditorias e certificações.' },
-          ],
-          items: [
-            '**LGPD (Brasil):** A Lei Geral de Proteção de Dados exige residência de dados, consentimento e registros de auditoria. LLMs locais atendem ao requisito de residência de dados por padrão.',
-            '**GDPR (UE):** Residência de dados na UE, direito de exclusão, avaliações de impacto. LLMs locais eliminam o Artigo 28 (acordos de processamento de dados com terceiros).',
-            '**HIPAA (EUA):** PHI deve permanecer no local. LLMs locais são conformes com HIPAA se os dados de saúde nunca saírem da rede.',
-            '**SOC2:** Registros de auditoria, controle de acesso, criptografia. LLMs locais simplificam o escopo de auditoria mantendo os dados no local.',
-            '**Lei de IA da UE:** Sistemas de IA de alto risco requerem documentação, registro e supervisão humana. LLMs locais facilitam a conformidade com controle total.',
-            'A conformidade requer configuração correta — LLMs locais não são conformes automaticamente sem logs de auditoria, controle de acesso e documentação.',
-          ],
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Enterprise Compliance for Local LLMs",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GDPR and transfers",
+          "description": "GDPR does not require EU data localisation; transfers to third countries need a Chapter V basis."
         },
-        lgpd: {
-          id: 'lgpd',
-          title: 'LGPD: Lei Geral de Proteção de Dados (Brasil)',
-          content: '**A LGPD (Lei 13.709/2018) regulamenta o tratamento de dados pessoais no Brasil. Os LLMs locais atendem ao requisito de residência de dados por padrão — os dados nunca saem da rede da organização.**',
-          items: [
-            '**Bases legais para tratamento:** A LGPD exige uma base legal para cada operação de tratamento (consentimento, execução de contrato, obrigação legal, interesse legítimo).',
-            '**RIPD (Relatório de Impacto à Proteção de Dados Pessoais):** Exigido para tratamento de alto risco. Documente o que o LLM processa, por quê e as medidas de segurança adotadas.',
-            '**ANPD:** A Autoridade Nacional de Proteção de Dados pode exigir relatórios. Mantenha registros de todas as atividades de tratamento de dados.',
-            '**Direitos do titular:** Os usuários podem solicitar acesso, correção e exclusão de dados. Certifique-se de que os logs gerados pelo LLM possam ser auditados e excluídos.',
-          ],
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA and PHI",
+          "description": "HIPAA requires safeguards for ePHI and business associate agreements for vendors handling it."
         },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR: Residência de dados e direitos (UE)',
-          content: '**LLMs locais eliminam a necessidade de acordos de processador de dados (Artigo 28 GDPR) ao manter todos os dados dentro da UE sem transferências para terceiros.**',
-          items: [
-            '**Artigo 28 GDPR:** Acordos de processador de dados são obrigatórios quando terceiros processam dados pessoais. LLMs locais eliminam esse requisito.',
-            '**Artigo 32 GDPR:** Segurança do processamento — criptografe os dados em repouso e em trânsito. Use armazenamento criptografado para os arquivos do modelo e logs.',
-            '**Direito de exclusão:** Mantenha logs de quais dados foram processados para poder atender a solicitações de exclusão.',
-          ],
-        },
-        hipaa: {
-          id: 'hipaa',
-          title: 'HIPAA: Informação de saúde protegida (EUA)',
-          content: '**Para organizações de saúde, PHI (Informação de Saúde Protegida) deve permanecer no local. LLMs locais são conformes com HIPAA se os dados de saúde nunca saírem da rede.**',
-          items: [
-            '**Regra de Privacidade HIPAA:** PHI não pode ser enviada para APIs de nuvem sem um BAA (Acordo de Parceiro de Negócios).',
-            '**LLMs locais e HIPAA:** Mantendo a inferência no local, você elimina a necessidade de BAAs para o processamento do LLM.',
-            '**Registros de auditoria:** HIPAA exige trilhas de auditoria de quem acessou PHI. Configure o registro em sua implantação de LLM local.',
-          ],
-        },
-        soc2: {
-          id: 'soc2',
-          title: 'SOC2: Auditoria e controles',
-          content: '**SOC2 requer controles em torno de segurança, disponibilidade, integridade de processamento, confidencialidade e privacidade. LLMs locais simplificam o escopo ao manter os dados no local.**',
-          items: [
-            '**Controle de acesso:** Implemente RBAC (controle de acesso baseado em função) para sua implantação de LLM.',
-            '**Registro:** Registre todas as consultas, respostas e ações de acesso de usuários.',
-            '**Criptografia:** Criptografe dados em repouso e em trânsito. Use TLS para tráfego de rede interno.',
-          ],
-        },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'Lei de IA da UE: Requisitos de transparência',
-          content: '**A Lei de IA da UE classifica sistemas de IA por nível de risco. Aplicações de alto risco (saúde, recursos humanos, segurança crítica) requerem documentação, registro e supervisão humana.**',
-          items: [
-            '**Sistemas de alto risco:** Exigem documentação técnica, registro de conformidade e supervisão humana.',
-            '**Obrigações de transparência:** Os usuários devem ser informados quando interagem com IA.',
-            '**Registro:** Mantenha logs de todos os outputs do sistema de IA para auditoria.',
-          ],
-        },
-        documentation: {
-          id: 'documentation',
-          title: 'Documentação e registros de auditoria para conformidade',
-          content: '**Documentação mínima de conformidade para implantações de LLM:**',
-          items: [
-            'Registro de atividades de tratamento de dados (exigido pela LGPD/GDPR)',
-            'Avaliação de impacto de proteção de dados para sistemas de alto risco',
-            'Políticas de retenção e exclusão de dados',
-            'Registros de treinamento de funcionários em privacidade de dados',
-            'Plano de resposta a incidentes com procedimentos de notificação à ANPD/autoridade de proteção de dados',
-            'Documentação técnica do sistema de LLM (versão do modelo, parâmetros, dados de treinamento)',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erros comuns de conformidade com LLMs locais',
-          items: [
-            '**Assumir que "local" significa automaticamente conforme.** LLMs locais fornecem o requisito de residência de dados, mas ainda precisam de logs de auditoria, controle de acesso e documentação.',
-            '**Não criar logs de auditoria.** A LGPD e o GDPR exigem trilhas de auditoria. Habilite o registro em sua implantação de LLM.',
-            '**Ignorar os direitos do titular dos dados.** Os usuários podem solicitar acesso ou exclusão de seus dados — certifique-se de que seu sistema possa atender a essas solicitações.',
-            '**Pular a avaliação de impacto de proteção de dados.** Para processamento de alto risco, uma RIPD é obrigatória pela LGPD.',
-            '**Não documentar a base legal.** Cada operação de tratamento de dados deve ter uma base legal documentada.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Perguntas frequentes',
-          faqs: [
-            { q: 'LLMs locais são conformes com a LGPD por padrão?', a: 'Não automaticamente. A conformidade com a LGPD requer: dados pessoais no local (os LLMs locais atendem a isso), logs de auditoria de quem processou o quê, avaliações de impacto de proteção de dados (RIPD) para processamento de alto risco, e notificação à ANPD em caso de violações de dados.' },
-            { q: 'Que documentação de conformidade os LLMs locais precisam?', a: 'Documentação mínima: (1) registro de atividades de tratamento (exigido pela LGPD), (2) avaliação de impacto de proteção de dados para sistemas de alto risco, (3) políticas de retenção de dados, (4) registros de treinamento de funcionários, (5) plano de resposta a incidentes.' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Leituras relacionadas',
-          items: [
-            '[RAG corporativo com LLMs locais](/pt/local-llms/corporate-rag-local-llms) -- Governança de documentos.',
-            '[Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms) -- Caso de negócio.',
-            '[SOC 2 e ISO 27001: preparação de auditoria para LLMs auto-hospedados](/pt/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- aprofundamento nos Trust Services Criteria e controles Annex A.',
-            '[Residência de dados e IA soberana: implantação empresarial de LLM sob GDPR/UE](/pt/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- exposição ao Schrems II e um framework de decisão para implantações multinacionais.',
-            '[Guia de licenças de LLM locais para empresas (2026)](/pt/local-llms/local-llm-commercial-license-guide-business) -- condições de licença comercial de Llama, Qwen, Mistral e Gemma, uma questão de compliance distinta mas relacionada a GDPR/HIPAA/SOC2.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fontes',
-          items: [
-            'Lei Geral de Proteção de Dados (LGPD) -- www.gov.br/anpd',
-            'GDPR Artigo 28 -- gdpr-info.eu',
-            'Regulamento HIPAA -- hhs.gov/hipaa',
-            'SOC2 Framework -- aicpa.org',
-            'Lei de IA da UE -- artificialintelligenceact.eu',
-          ],
-        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 and the EU AI Act",
+          "description": "SOC 2 is an attestation framework, and the EU AI Act sets role-based duties with dates amended by Regulation (EU) 2026/1744."
+        }
+      ]
+    }
+  },
+  "es": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "Cumplimiento empresarial con LLMs locales: RGPD, Ley de IA de la UE, HIPAA y SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-es.webp",
+    "seoTitle": "Cumplimiento empresarial con LLMs locales",
+    "intro": "Esta página ordena los principales marcos legales y de auditoría que se aplican cuando una empresa ejecuta un LLM en su propio hardware: qué dice cada uno, qué es ley y qué es guía, y qué cambia con un despliegue local. Es información general, no asesoría legal; consulta tu caso con un profesional cualificado y con las fuentes primarias enlazadas abajo.",
+    "metaDescription": "Qué piden el RGPD, la Ley de IA de la UE, HIPAA, LGPD, PIPL y SOC 2 a un LLM local, con las fechas vigentes de la Ley de IA. No es asesoría legal.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Ejecutar un LLM en hardware que controlas cambia quién trata los datos durante la inferencia, pero por sí solo no hace que un despliegue cumpla la normativa: la base jurídica, las medidas de seguridad, la documentación, los derechos de las personas y tu papel según la Ley de IA de la UE siguen aplicándose. Esta página es información general, no asesoría legal.**",
+    "audience": "Ingenieros que despliegan LLMs locales en entornos de producción o empresariales",
+    "readTime": "13 min de lectura",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "cumplimiento de IA",
+    "toc": [
+      {
+        "label": "Puntos clave",
+        "anchor": "#key-takeaways"
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Conformidade Empresarial com LLMs Locais: LGPD, GDPR, HIPAA, SOC2',
-        description: 'Conformidade de IA empresarial: LGPD, GDPR, HIPAA, SOC2, requisitos da Lei de IA da UE. Guia regulatório para LLMs locais.',
-        url: 'https://www.promptquorum.com/pt/local-llms/enterprise-compliance-local-llms',
-        inLanguage: 'pt-BR',
-        datePublished: '2026-04-04',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+      {
+        "label": "RGPD",
+        "anchor": "#gdpr"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'pt-BR',
-        mainEntity: [
-          { '@type': 'Question', name: 'LLMs locais são conformes com a LGPD por padrão?', acceptedAnswer: { '@type': 'Answer', text: 'Não automaticamente. A conformidade com a LGPD requer: dados pessoais no local (os LLMs locais atendem a isso), logs de auditoria de quem processou o quê, avaliações de impacto de proteção de dados (RIPD) para processamento de alto risco, e notificação à ANPD em caso de violações de dados.' } },
-          { '@type': 'Question', name: 'Que documentação de conformidade os LLMs locais precisam?', acceptedAnswer: { '@type': 'Answer', text: 'Documentação mínima: (1) registro de atividades de tratamento (exigido pela LGPD), (2) avaliação de impacto de proteção de dados para sistemas de alto risco, (3) políticas de retenção de dados, (4) registros de treinamento de funcionários, (5) plano de resposta a incidentes.' } },
+      {
+        "label": "Ley de IA de la UE",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD, PIPL y normas regionales",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "Despliegue local: qué cambia",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "¿Cuáles son las preguntas más comunes sobre cumplimiento empresarial?",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "No es asesoría legal. Las leyes, fechas y guías cambian y dependen de tu sector, país y papel; confirma con un profesional cualificado y con las fuentes primarias listadas al final.",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Ejecutar un LLM en tu propio hardware puede quitar a un encargado del tratamiento y una transferencia internacional del paso de inferencia, pero el RGPD, la Ley de IA de la UE, HIPAA y normas similares siguen aplicándose al uso, la protección, el registro y la documentación del sistema."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Leyes como el RGPD y HIPAA regulan lo que haces con los datos personales, no dónde corre el modelo. Un modelo local significa que los prompts van a un servidor que controlas, así que hay una empresa externa menos en la cadena. Aun así necesitas una base jurídica, seguridad, registros y una forma de atender las solicitudes de las personas."
+          }
         ],
+        "items": [
+          "**RGPD (Reglamento (UE) 2016/679):** se aplica al tratamiento de datos personales por responsables y encargados en la UE y, en algunos casos, fuera de ella (art. 3). No exige que los datos permanezcan en la UE; el capítulo V (art. 44 a 50) fija las condiciones de las transferencias a terceros países.",
+          "**Ley de IA de la UE (Reglamento (UE) 2024/1689), modificada por el Reglamento (UE) 2026/1744:** las prohibiciones de ciertas prácticas se aplican desde el 2 de febrero de 2025 y las obligaciones para modelos de IA de uso general desde el 2 de agosto de 2025. Tras la modificación, las obligaciones de alto riesgo del anexo III se aplican desde el 2 de diciembre de 2027 y las del anexo I desde el 2 de agosto de 2028.",
+          "**Regla de seguridad de HIPAA (45 CFR Part 164, Subpart C):** obliga a las entidades cubiertas y a sus asociados a proteger la información de salud electrónica con salvaguardas administrativas, físicas y técnicas basadas en un análisis de riesgos.",
+          "**SOC 2** es un informe de atestación del AICPA, no una ley. Los clientes pueden pedirlo; ninguna ley lo exige.",
+          "**Qué cambia un despliegue local:** los prompts van a un modelo en hardware que controlas, así que en la inferencia no interviene un proveedor de modelo aparte. La base jurídica, la seguridad, las evaluaciones de impacto, los registros, el logging y tu papel según la Ley de IA siguen siendo tu responsabilidad.",
+          "**Multas:** el art. 83.5 del RGPD permite hasta 20 millones EUR o el 4 % del volumen de negocio anual mundial (lo que sea mayor) para las infracciones más graves. El art. 99 de la Ley de IA permite hasta 35 millones EUR o el 7 % para prácticas prohibidas."
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'pt-BR',
-        name: 'Conformidade Empresarial com LLMs Locais',
-        numberOfItems: 3,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'LGPD e Residência de Dados', description: 'Dados pessoais devem permanecer no local; os titulares dos dados têm direitos (acesso, exclusão, portabilidade), e a conformidade é obrigatória para operações no Brasil.' },
-          { '@type': 'ListItem', position: 2, name: 'HIPAA: Informações de Saúde Protegidas', description: 'Dados de pacientes exigem criptografia, logs de acesso, trilhas de auditoria e notificação de incidentes em ambientes de saúde.' },
-          { '@type': 'ListItem', position: 3, name: 'SOC2 e EU AI Act', description: 'Ambos exigem documentação, transparência, trilhas de auditoria e controles abrangentes para implantação empresarial.' },
-        ],
+      "gdpr": {
+        "id": "gdpr",
+        "title": "¿Qué exige el RGPD a un despliegue de LLM?",
+        "items": [
+          "**Ámbito (art. 3):** el RGPD se aplica a responsables y encargados establecidos en la UE y, en casos definidos, a quienes ofrecen bienes o servicios a personas en la UE o monitorizan su comportamiento.",
+          "**Transferencias (art. 44 a 50):** los datos personales solo pueden transferirse a un tercer país bajo las condiciones del capítulo V, como una decisión de adecuación (art. 45) o garantías adecuadas como las cláusulas contractuales tipo (art. 46). Que un servicio de IA en la nube implique una transferencia depende del proveedor, la región y quién puede acceder a los datos.",
+          "**Contratos de encargado (art. 28):** si un proveedor trata datos personales por tu cuenta, se requiere un contrato escrito con contenido específico.",
+          "**Seguridad y riesgo (art. 32, 35):** debes aplicar medidas técnicas y organizativas adecuadas y hacer una evaluación de impacto cuando el tratamiento pueda entrañar un alto riesgo.",
+          "**Derechos de las personas (art. 12 a 22):** debes atender las solicitudes de acceso, supresión y otros derechos sin dilación indebida y, en cualquier caso, en el plazo de un mes, prorrogable por dos meses más si es necesario (art. 12.3).",
+          "**Brechas (art. 33 y 34):** notifica a la autoridad de control sin dilación indebida y, de ser posible, en 72 horas desde que tengas constancia, salvo que sea improbable que suponga un riesgo; informa a las personas si el riesgo es alto.",
+          "**Multas (art. 83):** hasta 20 millones EUR o el 4 % del volumen de negocio anual mundial por infracciones como los principios básicos, los derechos de las personas y las transferencias; hasta 10 millones EUR o el 2 % por otras obligaciones."
+        ]
       },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "¿Qué exige la Ley de IA de la UE y desde cuándo?",
+        "items": [
+          "**Situación:** el Reglamento (UE) 2024/1689 entró en vigor el 1 de agosto de 2024. Las prácticas prohibidas (art. 5) se aplican desde el 2 de febrero de 2025; las obligaciones para modelos de IA de uso general desde el 2 de agosto de 2025.",
+          "**Ómnibus digital:** el Reglamento (UE) 2026/1744 modifica la Ley de IA. Según el Legislative Train del Parlamento Europeo y resúmenes de despachos de abogados, se publicó en el Diario Oficial el 24 de julio de 2026 y entró en vigor el 27 de julio de 2026; verifícalo con el texto del Diario Oficial.",
+          "**Nuevas fechas tras la modificación:** sistemas de alto riesgo independientes del anexo III desde el 2 de diciembre de 2027 en lugar del 2 de agosto de 2026; sistemas de alto riesgo integrados en productos del anexo I desde el 2 de agosto de 2028; el marcado de contenido generado por IA (art. 50.2) para sistemas comercializados antes del 2 de agosto de 2026 se aplaza al 2 de diciembre de 2026.",
+          "**El papel importa:** la mayoría de las obligaciones dependen de si eres proveedor o responsable del despliegue y de la clase de riesgo. Una empresa que ejecuta internamente un modelo de pesos abiertos suele ser responsable del despliegue, pero comercializar tu propio sistema de IA o modificar sustancialmente uno de alto riesgo puede convertirte en proveedor (art. 25). Clasifica cada caso de uso.",
+          "**Lo local no exime:** ejecutar un modelo en tus instalaciones no elimina las obligaciones de la Ley de IA. La documentación, la supervisión humana y la transparencia dependen del caso de uso, no del lugar de alojamiento.",
+          "**Multas (art. 99):** hasta 35 millones EUR o el 7 % del volumen de negocio anual mundial por prácticas prohibidas; hasta 15 millones EUR o el 3 % por la mayoría de las demás obligaciones."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "¿Qué exige HIPAA cuando PHI llega a un LLM?",
+        "items": [
+          "**Quién está cubierto:** entidades cubiertas (planes de salud, centros de compensación, la mayoría de los prestadores) y sus asociados comerciales (45 CFR 160.103).",
+          "**Regla de seguridad (45 CFR 164.302 a 164.318):** exige salvaguardas administrativas, físicas y técnicas para la ePHI, basadas en un análisis de riesgos documentado (164.308(a)(1)(ii)(A)). Algunas especificaciones son \"addressable\": debes evaluarlas e implementarlas, adoptar una alternativa equivalente o documentar por qué no.",
+          "**La nube no está prohibida:** según la guía del HHS sobre computación en la nube, un proveedor que crea, recibe, mantiene o transmite ePHI para una entidad cubierta es un asociado comercial y requiere un acuerdo de asociado comercial (164.502(e), 164.504(e)). Que un proveedor de IA lo ofrezca para un servicio concreto depende del proveedor y del contrato.",
+          "**Controles de auditoría (164.312(b)):** los sistemas que contienen o usan ePHI necesitan mecanismos para registrar y examinar la actividad. Los registros de prompts y salidas de un LLM interno que toque PHI entran en tu propio análisis de riesgos.",
+          "**Notificación de brechas (164.400 a 164.414):** hay que notificar a las personas afectadas sin demora irrazonable y a más tardar 60 días después del descubrimiento. Los niveles de sanciones civiles están en 45 CFR 160.404 y se ajustan por inflación; consulta el HHS para los importes vigentes."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "¿Qué añaden la LGPD, la PIPL y las normas regionales?",
+        "items": [
+          "**Brasil, LGPD (Lei 13.709/2018):** la aplica la ANPD; las transferencias internacionales se regulan en los art. 33 a 36; las multas administrativas llegan al 2 % de los ingresos en Brasil, con tope de 50 millones BRL por infracción (art. 52).",
+          "**China, PIPL (en vigor desde el 1 de noviembre de 2021):** la transferencia transfronteriza de datos personales requiere una base como evaluación de seguridad, certificación o contrato tipo (art. 38); las multas pueden llegar a 50 millones RMB o el 5 % del volumen de negocio del año anterior (art. 66). La Ley de Seguridad de Datos y la Ley de Ciberseguridad también se aplican a muchos despliegues.",
+          "**España y Latinoamérica:** la AEPD publica guías sobre IA y protección de datos; en Latinoamérica rigen leyes propias como la LFPDPPP (México), la Ley 25.326 (Argentina) y la Ley 1581 (Colombia). Las guías no son ley; comprueba qué norma vinculante te aplica.",
+          "**Otras jurisdicciones:** muchos países tienen leyes comparables de protección de datos, por ejemplo Corea (PIPA), Arabia Saudí (PDPL) y los Emiratos (Federal Decree-Law 45/2021). Cuenta la ley aplicable a las personas cuyos datos tratas."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "¿Qué es SOC 2 y es obligatorio?",
+        "items": [
+          "**Qué es:** un informe SOC 2 es una atestación independiente de un contador público (CPA) sobre controles relacionados con los Trust Services Criteria del AICPA (seguridad, disponibilidad, integridad del procesamiento, confidencialidad, privacidad). No es una ley y ningún regulador emite un certificado.",
+          "**Tipo I y Tipo II:** el Tipo I cubre el diseño de los controles en un momento dado; el Tipo II, su eficacia operativa durante un periodo acordado con el auditor. El AICPA no prescribe un periodo mínimo fijo.",
+          "**Alcance:** el informe SOC 2 de un proveedor cubre los sistemas del proveedor, no los tuyos. Un servidor LLM local entra en tu propio alcance de auditoría: el control de acceso, la gestión de cambios y el registro pasan a ser tus evidencias."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "¿Qué cambia un despliegue local y qué sigue siendo tu tarea?",
+        "items": [
+          "**Qué puede cambiar:** si la inferencia corre en hardware que controlas, los prompts y las salidas no tienen por qué ir a un proveedor de modelo aparte. Eso puede eliminar, en ese paso, una relación de encargado (RGPD art. 28), una transferencia a un tercer país y un acuerdo de asociado comercial.",
+          "**Qué no cambia:** base jurídica, limitación de la finalidad, minimización, conservación, derechos de las personas, evaluaciones de impacto, seguridad del host y tu papel según la Ley de IA. Los historiales de chat, los registros y los almacenes vectoriales pueden contener datos personales y deben quedar cubiertos por las solicitudes de supresión y acceso.",
+          "**Revisa los bordes:** telemetría, comprobación de actualizaciones, plugins de búsqueda web o herramientas, copias de seguridad en la nube y observabilidad alojada pueden enviar datos fuera del equipo. Si expones el modelo en un puerto de red (por ejemplo enlazando a 0.0.0.0), la API no tiene autenticación por defecto en muchos entornos: añade primero autenticación y controles de red.",
+          "**Conserva registros:** un registro de actividades de tratamiento (art. 30), un inventario de modelos y versiones, registros de acceso y de cambios y un calendario de conservación facilitan las auditorías en todos los marcos anteriores."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores de cumplimiento frecuentes",
+        "items": [
+          "**Equiparar \"local\" con \"conforme\".** El lugar de alojamiento es un factor; la base jurídica, la seguridad y la documentación son obligaciones aparte.",
+          "**Olvidar lo que se almacena.** Los registros de prompts, los historiales y los embeddings pueden ser datos personales, así que las solicitudes de supresión y acceso deben alcanzarlos.",
+          "**Saltarse el análisis del papel en la Ley de IA.** Las obligaciones del proveedor y del responsable del despliegue difieren; decide por caso de uso y revisa las fechas modificadas.",
+          "**Usar el SOC 2 de un proveedor como propio.** Cubre los sistemas del proveedor; tu despliegue necesita sus propios controles y evidencias.",
+          "**Sin proceso para brechas.** El RGPD y HIPAA fijan plazos de notificación; define roles y contactos antes de un incidente."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "¿Cuáles son las preguntas más comunes sobre cumplimiento empresarial?",
+        "faqs": [
+          {
+            "q": "¿Ejecutar un LLM en local nos hace cumplir el RGPD?",
+            "a": "No. Un despliegue local puede quitar un proveedor de modelo y una transferencia del paso de inferencia, pero sigues necesitando base jurídica, medidas de seguridad, registros, una evaluación de impacto cuando proceda y una forma de atender solicitudes de las personas."
+          },
+          {
+            "q": "¿El RGPD exige que los datos personales permanezcan en la UE?",
+            "a": "No. El RGPD no exige localización de datos. El capítulo V (art. 44 a 50) permite transferencias a terceros países bajo condiciones como una decisión de adecuación o garantías adecuadas."
+          },
+          {
+            "q": "¿Desde cuándo se aplican ahora las reglas de alto riesgo de la Ley de IA de la UE?",
+            "a": "Según el Reglamento (UE) 2026/1744, las obligaciones de alto riesgo del anexo III se aplican desde el 2 de diciembre de 2027 y las del anexo I desde el 2 de agosto de 2028. Las prácticas prohibidas se aplican desde el 2 de febrero de 2025 y las obligaciones de IA de uso general desde el 2 de agosto de 2025. Confírmalo en el Diario Oficial."
+          },
+          {
+            "q": "¿Puede una entidad cubierta por HIPAA usar un servicio de IA en la nube?",
+            "a": "HIPAA no lo prohíbe. Un proveedor que trata ePHI por tu cuenta es un asociado comercial y se requiere un acuerdo de asociado comercial; que un proveedor lo ofrezca depende del servicio y del contrato."
+          },
+          {
+            "q": "¿Es SOC 2 obligatorio por ley?",
+            "a": "No. Es un marco de atestación del AICPA. Clientes o socios pueden pedir un informe, pero ninguna ley lo exige."
+          },
+          {
+            "q": "¿Cuáles son los plazos de notificación de brechas?",
+            "a": "RGPD: notificar a la autoridad de control sin dilación indebida y, de ser posible, en 72 horas (art. 33). HIPAA: notificar a las personas afectadas a más tardar 60 días después del descubrimiento. Otras leyes fijan sus propios plazos."
+          },
+          {
+            "q": "¿Y si necesitamos escala en la nube pero debemos cumplir el RGPD?",
+            "a": "Consulta nuestra [comparativa de GPU en la nube de la UE](/es/local-llms/eu-cloud-gpu-gdpr-2026) con proveedores y las preguntas de transferencia que conviene hacer. Las transferencias y los términos de encargado siguen requiriendo una evaluación jurídica."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Por qué las empresas usan LLMs locales](/es/local-llms/why-enterprises-use-local-llms) -- Caso de negocio.",
+          "[LLM local en instalaciones propias con air gap](/es/local-llms/on-prem-air-gapped-local-llm) -- Máxima seguridad para datos clasificados.",
+          "[Escalado de LLMs locales en la empresa](/es/local-llms/scaling-local-llms-enterprise) -- Despliegue en producción con controles de cumplimiento.",
+          "[Lista de verificación de seguridad y privacidad de LLMs locales](/es/local-llms/local-llm-security-privacy-checklist) -- Pasos de verificación del cumplimiento.",
+          "[Preparación SOC 2 e ISO 27001 para LLMs autoalojados](/es/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- análisis profundo de los Trust Services Criteria y los controles Annex A.",
+          "[Residencia de datos e IA soberana: despliegue empresarial de LLM bajo RGPD/UE](/es/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- exposición a Schrems II y marco de decisión para despliegues multinacionales.",
+          "[Guía de licencias de LLM locales para empresas (2026)](/es/local-llms/local-llm-commercial-license-guide-business) -- condiciones de licencia comercial de Llama, Qwen, Mistral y Gemma, una cuestión de cumplimiento distinta pero relacionada con RGPD/HIPAA/SOC2."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
     },
-    de: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'Enterprise Compliance: DSGVO, HIPAA, SOC2 und KI-Regulierung',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-de.webp',
-      seoTitle: 'DSGVO und Enterprise Compliance für Local LLMs',
-      intro: 'Compliance-Rahmenwerke (DSGVO, HIPAA, SOC2, EU-KI-Verordnung) stellen spezifische Anforderungen an KI-Systeme: Datenschutz, Audit-Trails, Transparenz und Modellendokumentation. Local LLMs erfüllen diese Anforderungen, indem sie Daten lokal speichern und vollständige Kontrolle bieten. Regulatorische Compliance ist der Haupttreiber für die Einführung von Enterprise Local AI in Deutschland.',
-      metaDescription: 'DSGVO, HIPAA, SOC2 Compliance mit Local LLMs: Regulatorischer Leitfaden für Unternehmensdeployments. Datenschutz und Audit-Anforderungen.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Compliance-Rahmenwerke (DSGVO, HIPAA, SOC2, EU-KI-Verordnung) stellen spezifische Anforderungen an KI-Systeme: Datenschutz, Audit-Trails, Transparenz und Modellendokumentation. Local LLMs erfüllen diese Anforderungen, indem sie Daten lokal speichern und vollständige Kontrolle bieten.**',
-      audience: 'Ingenieure und Compliance-Beauftragte, die Local LLMs in Produktionsumgebungen bereitstellen',
-      readTime: '15 Min. Lesezeit',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'KI-Compliance',
-      toc: [
-        { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-        { label: 'DSGVO: Datenschutz und Betroffenenrechte', anchor: '#gdpr' },
-        { label: 'HIPAA: Geschützte Gesundheitsinformationen', anchor: '#hipaa' },
-        { label: 'SOC2: Audit und Kontrollen', anchor: '#soc2' },
-        { label: 'EU-KI-Verordnung: Transparenzanforderungen', anchor: '#eu-ai-act' },
-        { label: 'Dokumentation und Audit-Trails', anchor: '#documentation' },
-        { label: 'Häufige Compliance-Fehler', anchor: '#common-mistakes' },
-        { label: 'Weiterführende Ressourcen', anchor: '#related-reading' },
-        { label: 'Quellen', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Compliance-Rahmenwerke wie DSGVO, HIPAA, SOC2 und der EU-KI-Verordnung verlangen Datenresidenz, Audit-Trails, Transparenz und Modelldokumentation, und lokale LLMs helfen dabei, diese Anforderungen zu erfüllen, indem alle Daten vor Ort mit voller Kontrolle bleiben, statt sie an eine Cloud-API zu senden.' },
-            { type: 'plain-terms', text: 'Vorschriften wie die DSGVO und HIPAA stellen echte Anforderungen daran, wie KI mit Daten umgeht -- wo sie liegen, wer darauf zugreifen kann und wie Änderungen nachverfolgt werden. Das Modell auf den eigenen Servern zu betreiben umgeht viele der schwierigsten Fragen, da Daten nie in die Systeme eines Dritten gelangen, was Audits und Zertifizierungen vereinfacht.' },
-          ],
-          items: [
-            '**DSGVO (Artikel 44):** Personenbezogene Daten müssen in der EU bleiben. Betroffenenrechte (Zugang, Löschung, Portabilität) sind gesetzlich verankert (Art. 15–20 DSGVO) — ihre Umsetzung erfordert aktive organisatorische Maßnahmen Ihrerseits. Übermittlungen an US-amerikanische Cloud-APIs erfordern geeignete Garantien (Standardvertragsklauseln oder Angemessenheitsbeschlüsse).',
-            '**HIPAA (164.306):** Patientendaten erfordern Verschlüsselung, Zugriffsprotokolle, Audit-Trails und Meldepflicht bei Verstößen.',
-            '**SOC2 Type II:** Erfordert 6+ Monate Kontrollnachweis (Verschlüsselung, Zugriffskontrolle, Incident Response).',
-            '**EU-KI-Verordnung (2024):** KI-Systeme müssen dokumentiert, transparent und auditiert sein. Verstöße: €20 Mio. oder 4% Umsatz.',
-            'Local LLMs erfüllen ALLE Compliance-Anforderungen, da Daten Ihre Infrastruktur nie verlassen.',
-            '**Bußgelder:** DSGVO bis €20 Mio. (4% Umsatz), HIPAA bis $1,5 Mio. pro Verstoß.',
-            'Lokales Deployment vereinfacht die Compliance-Zertifizierung erheblich, da Daten und Kontrollen im eigenen Unternehmen bleiben.',
-          ],
-        },
-        gdpr: {
-          id: 'gdpr',
-          title: 'DSGVO: Was bedeutet Compliance für KI?',
-          content: [
-            '**Die DSGVO (Datenschutz-Grundverordnung) gilt für jede Verarbeitung personenbezogener Daten von EU-Bewohnern, unabhängig davon, wo Ihr Unternehmen ansässig ist.**',
-            '**Artikel 44 (Datenübermittlung):** Personenbezogene Daten dürfen nicht außerhalb der EU übermittelt werden, es sei denn, spezifische Schutzmaßnahmen gelten (Standardvertragsklauseln, Angemessenheitsbeschlüsse). Übermittlungen an US-amerikanische Cloud-APIs erfordern diese Garantien — EU-Infrastruktur wie [Hetzner Cloud GPU](https://www.hetzner.com/cloud/gpu/) umgeht diese Anforderung vollständig.',
-            '**Artikel 12-22 (Betroffenenrechte):** Einzelne können Zugang, Löschung ("Recht auf Vergessenwerden") oder Portabilität ihrer Daten anfordern. Sie müssen innerhalb von 30 Tagen antworten.',
-            '**Artikel 5 (Grundsätze):** Daten müssen minimiert, genau und rechtmäßig verarbeitet werden. Zweckbindung: Daten können nicht für neue Zwecke ohne Zustimmung verwendet werden.',
-            '**Bußgelder:** Bis zu €20 Millionen oder 4% des jährlichen globalen Umsatzes, je nachdem, welcher Betrag höher ist.',
-            '**BfDI-Empfehlungen:** Der Bundesbeauftragte für Datenschutz empfiehlt Local LLMs für Organisationen, die mit sensiblen Daten arbeiten. Local Deployment erfüllt Artikel 28 (Auftragsverarbeitung) ohne Cloud-Anbieterrisiko.',
-          ],
-        },
-        hipaa: {
-          id: 'hipaa',
-          title: 'Wie schützt HIPAA die Patientendaten?',
-          content: [
-            '**HIPAA (Health Insurance Portability and Accountability Act) gilt für Gesundheitsanbieter, Versicherer und jeden, der geschützte Gesundheitsinformationen (PHI) verarbeitet.**',
-            '**164.306 (Security Rule):** Erfordert verwaltungstechnische, physische und technische Schutzmaßnahmen.',
-            '**Physisch:** Einrichtungen müssen sicher sein (abgesperrt, Videoüberwachung).',
-            '**Technisch:** Verschlüsselung, Zugriffskontrolle, Audit-Logs.',
-            '**Verwaltung:** Richtlinien, Schulung, Incident Response.',
-            'Das Senden von Patientendaten an Cloud-APIs ist verboten. HIPAA erfordert "Business Associate Agreements" mit Anbietern, aber Cloud-AI-Dienste weigern sich oft, diese zu unterzeichnen.',
-            '**Bußgelder:** Bis zu $1,5 Millionen pro Verstößkategorie pro Jahr.',
-          ],
-        },
-        soc2: {
-          id: 'soc2',
-          title: 'Was erfordert SOC2 Type II?',
-          content: [
-            '**SOC2 (Service Organization Control) ist eine Compliance-Zertifizierung für Organisationen, die Unternehmensdaten verarbeiten.** Type II erfordert 6+ Monate Auditleitfaden.',
-            '**Der Zertifizierungsauditor prüft:**',
-            '- Zugriffskontrolle (wer kann auf Systeme zugreifen)',
-            '- Verschlüsselung (Daten im Ruhezustand und während der Übertragung)',
-            '- Incident Response (Verfahren für Sicherheitsvorfälle)',
-            '- Change Management (wie Updates genehmigt werden)',
-            '- Backup- und Disaster-Recovery-Verfahren',
-            'Local LLMs helfen, SOC2 zu erreichen, weil Sie alle Systeme kontrollieren. Cloud-APIs delegieren einige Kontrollen an den Anbieter, was die Zertifizierung erschwert.',
-          ],
-        },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'Was erfordert die EU-KI-Verordnung?',
-          content: [
-            '**Die EU-KI-Verordnung (2024) stellt neue Anforderungen an KI-Systeme, die in der EU bereitgestellt werden, unabhängig vom Anbieterstandort.**',
-            '**Verbotene KI:** Gesichtserkennung (in der Öffentlichkeit), prädiktive Polizeiwissenschaft, bestimmte Emotionserkennung.',
-            '**Hochrisiko-KI:** Erfordert Risikobewertungen, Dokumentation, menschliche Beaufsichtigung.',
-            '**Erforderliche Dokumentation:**',
-            '- Trainingsquellen und -größe',
-            '- Modellleistung bei verschiedenen Populationen',
-            '- Einschränkungen und Fehlerquoten',
-            '- Beabsichtigte Verwendung und verbotene Verwendungen',
-            'Local LLMs lassen Sie alles dokumentieren (Sie kontrollieren das Training). Cloud-APIs erschweren die Dokumentation (Anbieter kontrolliert Training).',
-          ],
-        },
-        documentation: {
-          id: 'documentation',
-          title: 'Welche Dokumentation und Audit-Trails sind erforderlich?',
-          content: [
-            '**Compliance erfordert umfassende Dokumentation und Protokollierung:**',
-          ],
-          items: [
-            '**Dateninventar:** Welche personenbezogenen/sensiblen Daten werden verarbeitet, wo, von wem.',
-            '**Datenflüsse:** Wie Daten durch Systeme fließen.',
-            '**Zugriffsprotokolle:** Wer hat auf welche Daten zugegriffen, wann, warum.',
-            '**Änderungsprotokolle:** Wenn Modelle, Daten oder Richtlinien geändert wurden.',
-            '**Incident-Berichte:** Sicherheitsvorfälle, Verstöße, unbefugter Zugriff.',
-            '**Datenspeicherrichtlinie:** Wie lange Daten aufbewahrt werden, wann sie gelöscht werden.',
-            '**Drittanbieterrisiko:** Anbieter und Auftragnehmer, die Daten verarbeiten.',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Häufige Enterprise Compliance-Fehler',
-          items: [
-            '**Annahme, dass Cloud-Anbieter für Sie compliant sind.** Auch wenn der Anbieter SOC2 hat, sind Sie immer noch verantwortlich für DSGVO- und HIPAA-Compliance. Cloud hebt die Haftung nicht auf.',
-            '**KI-Trainingsdaten nicht dokumentieren.** Die EU-KI-Verordnung erfordert Dokumentation. Wenn Sie Training nicht dokumentieren können, verletzen Sie das Gesetz.',
-            '**Schlechte Zugriffskontrolle.** "Jeder mit Passwort" ist nicht sicher. Verlangen Sie Multi-Faktor-Authentifizierung, rollenbasierter Zugriff.',
-            '**Kein Incident-Response-Plan.** Wenn (nicht ob) ein Verstoß auftritt, müssen Sie innerhalb weniger Tage reagieren. Planen Sie im Voraus.',
-            '**Audit-Trails ignorieren.** Protokolle müssen aufbewahrt, geschützt und überprüft werden. Ohne Logs können Sie Compliance nicht nachweisen.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Häufige Fragen zu Enterprise Compliance',
-          faqs: [
-            {
-              q: 'Garantiert lokales LLM-Deployment DSGVO-Compliance?',
-              a: 'Nein -- lokales Deployment ist notwendig, aber nicht ausreichend. Sie benötigen immer noch ordnungsgemäße Zugriffskontrolle, Verschlüsselung, Datenspeicherrichtlinien und Incident-Response-Verfahren. Local LLMs heben das Cloud-Anbieterrisiko auf, heben aber nicht die Compliance-Verantwortung auf.',
-            },
-            {
-              q: 'Wie lange dauert SOC2 Type II-Zertifizierung?',
-              a: 'Normalerweise 6-12 Monate. Sie müssen 6+ Monate ununterbrochener Einhaltung mit Sicherheitskontrollen (Verschlüsselung, Zugriffsprotokolle, Incident Response) nachweisen. Local LLM-Deployment kann dies beschleunigen, indem es vollständige Kontrolle über alle erforderlichen Kontrollen bietet.',
-            },
-            {
-              q: 'Was passiert, wenn wir verletzt werden, während Local LLMs verwendet?',
-              a: 'Sie müssen betroffene Personen und Aufsichtsbehörden innerhalb von 72 Stunden benachrichtigen (DSGVO). Audit-Trails, Incident-Response-Verfahren und Verschlüsselung helfen, Bußgelder zu reduzieren und Sorgfalt nachzuweisen. Local LLMs helfen, weil alle Protokolle lokal bleiben.',
-            },
-            {
-              q: 'Können wir ein Local LLM mit proprietären Daten finetunen?',
-              a: 'Ja -- Fine-Tuning vor Ort hält Daten vollständig unter Ihrer Kontrolle. Keine Daten verlassen Ihre Infrastruktur. Dies erfüllt DSGVO, HIPAA und SOC2, weil Sie vollständiges Eigentum und Audit-Trails beibehalten.',
-            },
-            {
-              q: 'Welche Verordnung ist am schwierigsten zu erfüllen?',
-              a: 'HIPAA ist am strengsten: erfordert Verschlüsselung, Audit-Logs, Zugriffskontrolle und sofortige Verstoßmeldung. SOC2 ist am verfahrensmäßigsten (erfordert Dokumentation). DSGVO ist umfassendste (gilt für Datenverarbeitung weltweit). Local LLMs helfen bei allen drei.',
-            },
-            {
-              q: 'Benötigen wir separate Versicherung für Local AI-Deployment?',
-              a: 'Wenden Sie sich an Ihren Cyberversicherungsanbieter. Einige Richtlinien unterscheiden On-Premises vs. Cloud. Local LLMs können Prämien tatsächlich senken, weil sie das Drittanbieterrisiko eliminieren.',
-            },
-            {
-              q: 'Was sind die DSGVO Bußgelder für Non-Compliance?',
-              a: 'Bis zu €20 Millionen oder 4% des jährlichen globalen Umsatzes, je nachdem, welcher Betrag höher ist. Für kleinere Verstöße können Bußgelder €2.500-€10.000 pro Datensatz betragen. Der BfDI hat mehrere Unternehmen mit €750.000+ Bußgeldern belegt.',
-            },
-            {
-              q: 'Wie können deutsche Mittelständler Compliance-Anforderungen erfüllen?',
-              a: 'Mittelständler sollten: (1) Datenspeicherrichtlinie implementieren, (2) Datenschutzbeauftragte ernennen, (3) Datenschutz-Folgenabschätzung durchführen, (4) Local LLM für sensible Daten verwenden, (5) BSI C5 oder äquivalente Standards befolgen. Local LLMs reduzieren die Compliance-Komplexität um 40-60% vs. Cloud-Lösungen.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Weiterführende Ressourcen',
-          items: [
-            '[Warum Unternehmensorganisationen Local LLMs verwenden](/de/local-llms/why-enterprises-use-local-llms) -- Geschäftsfall.',
-            '[On-Prem Air-Gapped Local LLM](/de/local-llms/on-prem-air-gapped-local-llm) -- Maximale Sicherheit für klassifizierte Daten.',
-            '[Scaling Local LLMs Enterprise](/de/local-llms/scaling-local-llms-enterprise) -- Produktionsdeployment mit Compliance-Kontrollen.',
-            '[Local LLM Security & Privacy Checklist](/de/local-llms/local-llm-security-privacy-checklist) -- Compliance-Überprüfungsschritte.',
-            '[SOC 2 & ISO 27001: Audit-Bereitschaft für selbst gehostete LLMs](/de/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- vertiefende Betrachtung der Trust Services Criteria und Annex-A-Kontrollen.',
-            '[Datenresidenz & souveräne KI: DSGVO-konforme Enterprise-LLM-Bereitstellung](/de/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems-II-Risiko und ein Entscheidungsrahmen für multinationale Bereitstellungen.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Quellen',
-          items: [
-            'DSGVO Offizieller Text -- gdpr-info.eu',
-            'BfDI (Bundesbeauftragter für Datenschutz) -- bfdi.bund.de',
-            'HIPAA Final Rule -- hhs.gov/hipaa',
-            'SOC2 Trust Services -- aicpa.org/soc2',
-            'EU-KI-Verordnung -- ec.europa.eu/digital-single-market',
-            'BSI C5 Standard -- bsi.bund.de/c5',
-          ],
-        },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Cumplimiento empresarial con LLMs locales",
+      "description": "Qué piden el RGPD, la Ley de IA de la UE, HIPAA, LGPD, PIPL y SOC 2 a un LLM local, con las fechas vigentes de la Ley de IA. No es asesoría legal.",
+      "url": "https://www.promptquorum.com/es/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Enterprise Compliance: DSGVO, HIPAA, SOC2 und KI-Regulierung',
-        'description': 'DSGVO, HIPAA, SOC2 Compliance mit Local LLMs: Regulatorischer Leitfaden für Unternehmensdeployments. Datenschutz und Audit-Anforderungen.',
-        'url': 'https://www.promptquorum.com/de/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Garantiert lokales LLM-Deployment DSGVO-Compliance?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Nein -- lokales Deployment ist notwendig, aber nicht ausreichend. Sie benötigen immer noch ordnungsgemäße Zugriffskontrolle, Verschlüsselung, Datenspeicherrichtlinien und Incident-Response-Verfahren. Local LLMs heben das Cloud-Anbieterrisiko auf, heben aber nicht die Compliance-Verantwortung auf.' } },
-          { '@type': 'Question', 'name': 'Wie lange dauert SOC2 Type II-Zertifizierung?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Normalerweise 6-12 Monate. Sie müssen 6+ Monate ununterbrochener Einhaltung mit Sicherheitskontrollen (Verschlüsselung, Zugriffsprotokolle, Incident Response) nachweisen. Local LLM-Deployment kann dies beschleunigen, indem es vollständige Kontrolle über alle erforderlichen Kontrollen bietet.' } },
-          { '@type': 'Question', 'name': 'Was passiert, wenn wir verletzt werden, während Local LLMs verwendet?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sie müssen betroffene Personen und Aufsichtsbehörden innerhalb von 72 Stunden benachrichtigen (DSGVO). Audit-Trails, Incident-Response-Verfahren und Verschlüsselung helfen, Bußgelder zu reduzieren und Sorgfalt nachzuweisen. Local LLMs helfen, weil alle Protokolle lokal bleiben.' } },
-          { '@type': 'Question', 'name': 'Können wir ein Local LLM mit proprietären Daten finetunen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja -- Fine-Tuning vor Ort hält Daten vollständig unter Ihrer Kontrolle. Keine Daten verlassen Ihre Infrastruktur. Dies erfüllt DSGVO, HIPAA und SOC2, weil Sie vollständiges Eigentum und Audit-Trails beibehalten.' } },
-          { '@type': 'Question', 'name': 'Welche Verordnung ist am schwierigsten zu erfüllen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'HIPAA ist am strengsten: erfordert Verschlüsselung, Audit-Logs, Zugriffskontrolle und sofortige Verstoßmeldung. SOC2 ist am verfahrensmäßigsten (erfordert Dokumentation). DSGVO ist umfassendste (gilt für Datenverarbeitung weltweit). Local LLMs helfen bei allen drei.' } },
-          { '@type': 'Question', 'name': 'Benötigen wir separate Versicherung für Local AI-Deployment?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Wenden Sie sich an Ihren Cyberversicherungsanbieter. Einige Richtlinien unterscheiden On-Premises vs. Cloud. Local LLMs können Prämien tatsächlich senken, weil sie das Drittanbieterrisiko eliminieren.' } },
-          { '@type': 'Question', 'name': 'Was sind die DSGVO Bußgelder für Non-Compliance?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Bis zu €20 Millionen oder 4% des jährlichen globalen Umsatzes, je nachdem, welcher Betrag höher ist. Für kleinere Verstöße können Bußgelder €2.500-€10.000 pro Datensatz betragen. Der BfDI hat mehrere Unternehmen mit €750.000+ Bußgeldern belegt.' } },
-          { '@type': 'Question', 'name': 'Wie können deutsche Mittelständler Compliance-Anforderungen erfüllen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Mittelständler sollten: (1) Datenspeicherrichtlinie implementieren, (2) Datenschutzbeauftragte ernennen, (3) Datenschutz-Folgenabschätzung durchführen, (4) Local LLM für sensible Daten verwenden, (5) BSI C5 oder äquivalente Standards befolgen. Local LLMs reduzieren die Compliance-Komplexität um 40-60% vs. Cloud-Lösungen.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Enterprise Compliance Local LLMs',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'DSGVO und Datenschutz', 'description': 'Personenbezogene Daten müssen in der EU bleiben. Betroffenenrechte (Zugang, Löschung, Portabilität) sind gesetzlich verankert (Art. 15–20 DSGVO) — ihre Umsetzung erfordert aktive organisatorische Maßnahmen.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'HIPAA Geschützte Gesundheitsinformationen', 'description': 'Patientendaten erfordern Verschlüsselung, Zugriffsprotokolle, Audit-Trails und Meldung in Gesundheitsumgebungen.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'SOC2 und EU-KI-Verordnung', 'description': 'Beide erfordern Dokumentation, Transparenz, Audit-Trails und umfassende Kontrollen für Unternehmensdeployment.' },
-        ],
-      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    fr: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'Conformité Entreprise: RGPD, HIPAA, SOC2 et Réglementations IA',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-fr.webp',
-      seoTitle: 'Conformité Entreprise Local LLMs',
-      intro: 'Les cadres de conformité (RGPD, HIPAA, SOC2, Loi IA UE) imposent des exigences spécifiques aux systèmes IA: résidence des données, pistes d\'audit, transparence et documentation des modèles. Les LLMs locaux satisfont ces exigences en conservant les données localement et en fournissant un contrôle complet. La conformité réglementaire est le principal moteur de l\'adoption locale de l\'IA en entreprise.',
-      metaDescription: 'Conformité IA entreprise: RGPD, HIPAA, SOC2, exigences Loi IA UE. Guide réglementaire Local LLM.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Les cadres de conformité (RGPD, HIPAA, SOC2, Loi IA UE) imposent des exigences spécifiques aux systèmes IA: résidence des données, pistes d\'audit, transparence et documentation des modèles. Les LLMs locaux satisfont ces exigences en conservant les données localement et en fournissant un contrôle complet.**',
-      audience: 'Ingénieurs déploient Local LLMs dans des environnements de production ou d\'entreprise',
-      readTime: '12 min de lecture',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'conformité IA',
-      toc: [
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'RGPD: Résidence des données et droits', anchor: '#gdpr' },
-        { label: 'HIPAA: Informations de santé protégées', anchor: '#hipaa' },
-        { label: 'SOC2: Audit et contrôles', anchor: '#soc2' },
-        { label: 'Loi IA UE: Exigences de transparence', anchor: '#eu-ai-act' },
-        { label: 'Documentation et pistes d\'audit', anchor: '#documentation' },
-        { label: 'Erreurs courantes de conformité', anchor: '#common-mistakes' },
-        { label: 'Lectures connexes', anchor: '#related-reading' },
-        { label: 'Sources', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "Des cadres de conformité comme le RGPD, HIPAA, SOC2 et la Loi IA de l'UE exigent résidence des données, pistes d'audit, transparence et documentation des modèles, et les LLM locaux aident à répondre à ces exigences en conservant toutes les données sur site avec un contrôle total plutôt qu'en les envoyant vers une API cloud." },
-            { type: 'plain-terms', text: "Des réglementations comme le RGPD et HIPAA imposent des exigences réelles sur la façon dont l'IA traite les données : où elles résident, qui peut y accéder et comment les modifications sont suivies. Faire tourner le modèle sur ses propres serveurs évite beaucoup des questions les plus difficiles, puisque les données ne passent jamais dans les systèmes d'un tiers, ce qui simplifie les audits et la certification." },
-          ],
-          items: [
-            '**RGPD (Article 44):** Les données personnelles doivent rester dans l\'UE. Les droits des personnes concernées (accès, effacement, portabilité) sont consacrés par la loi (art. 15–20 RGPD) — leur mise en œuvre nécessite des procédures organisationnelles actives de votre part. Les transferts vers des APIs cloud américaines nécessitent des garanties adéquates (clauses contractuelles types ou décisions d\'adéquation).',
-            '**HIPAA (164.306):** Les données patients nécessitent chiffrement, journaux d\'accès, pistes d\'audit et déclaration d\'incidents.',
-            '**SOC2 Type II:** Exige 6+ mois de preuves de contrôles (chiffrement, contrôle d\'accès, réponse aux incidents).',
-            '**Loi IA UE (2024):** Les systèmes IA doivent être documentés, transparents et auditables. Violations: €20M ou 4% de chiffre d\'affaires.',
-            'Les LLMs locaux satisfont TOUS les exigences de conformité car les données ne quittent jamais votre infrastructure.',
-            '**Amendes:** RGPD jusqu\'à €20M (4% chiffre d\'affaires), HIPAA jusqu\'à $1,5M par violation.',
-            'Le déploiement local simplifie significativement la certification de conformité en maintenant les données et les contrôles en interne.',
-          ],
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Ejecutar un LLM en local nos hace cumplir el RGPD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Un despliegue local puede quitar un proveedor de modelo y una transferencia del paso de inferencia, pero sigues necesitando base jurídica, medidas de seguridad, registros, una evaluación de impacto cuando proceda y una forma de atender solicitudes de las personas."
+          }
         },
-        gdpr: {
-          id: 'gdpr',
-          title: 'RGPD: Que signifie la conformité pour l\'IA?',
-          content: [
-            '**Le RGPD s\'applique à tout traitement de données personnelles de résidents de l\'UE, indépendamment du lieu d\'implantation de votre entreprise.**',
-            '**Article 44 (Transferts de données):** Les données personnelles ne peuvent pas être transférées hors de l\'UE, sauf si des garanties spécifiques s\'appliquent (clauses contractuelles types, décisions d\'adéquation). Les transferts vers des APIs cloud américaines nécessitent ces garanties — l\'infrastructure hébergée dans l\'UE évite entièrement cette exigence.',
-            '**Articles 12-22 (Droits des sujets):** Les individus peuvent demander accès, suppression ("droit à l\'oubli") ou portabilité de leurs données. Vous devez répondre dans 30 jours.',
-            '**Article 5 (Principes):** Les données doivent être minimisées, exactes et traitées légalement. Limitation de finalité: les données ne peuvent pas être utilisées pour une nouvelle finalité sans consentement.',
-            '**Amendes:** Jusqu\'à €20 millions ou 4% du chiffre d\'affaires annuel mondial, le plus élevé des deux.',
-            '**Recommandations CNIL:** La CNIL recommande les LLMs locaux pour les organisations traitant des données sensibles. Le déploiement local satisfait l\'Article 28 (traitement des données) sans risque de fournisseur cloud.',
-          ],
+        {
+          "@type": "Question",
+          "name": "¿El RGPD exige que los datos personales permanezcan en la UE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El RGPD no exige localización de datos. El capítulo V (art. 44 a 50) permite transferencias a terceros países bajo condiciones como una decisión de adecuación o garantías adecuadas."
+          }
         },
-        hipaa: {
-          id: 'hipaa',
-          title: 'Comment HIPAA protège-t-il la confidentialité des patients?',
-          content: [
-            '**HIPAA s\'applique aux fournisseurs de soins de santé, assureurs et quiconque traite des informations de santé protégées (PHI).**',
-            '**164.306 (Règle de sécurité):** Exige des garanties administratives, physiques et techniques.',
-            '**Physique:** Les installations doivent être sécurisées (verrouillées, surveillance).',
-            '**Technique:** Chiffrement, contrôle d\'accès, journaux d\'audit.',
-            '**Administratif:** Politiques, formation, réponse aux incidents.',
-            'L\'envoi de données patients aux APIs cloud est interdit. HIPAA exige des "Accords d\'associé commercial" avec les vendeurs, mais les services IA cloud refusent souvent de les signer.',
-            '**Amendes:** Jusqu\'à $1,5 million par catégorie de violation par an.',
-          ],
+        {
+          "@type": "Question",
+          "name": "¿Desde cuándo se aplican ahora las reglas de alto riesgo de la Ley de IA de la UE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según el Reglamento (UE) 2026/1744, las obligaciones de alto riesgo del anexo III se aplican desde el 2 de diciembre de 2027 y las del anexo I desde el 2 de agosto de 2028. Las prácticas prohibidas se aplican desde el 2 de febrero de 2025 y las obligaciones de IA de uso general desde el 2 de agosto de 2025. Confírmalo en el Diario Oficial."
+          }
         },
-        soc2: {
-          id: 'soc2',
-          title: 'Que requiert SOC2 Type II?',
-          content: [
-            '**SOC2 est une certification de conformité pour les organisations traitant les données d\'entreprise.** Type II exige 6+ mois de preuves d\'audit.',
-            '**L\'auditeur de certification examine:**',
-            '- Contrôle d\'accès (qui peut accéder aux systèmes)',
-            '- Chiffrement (données au repos et en transit)',
-            '- Réponse aux incidents (procédures pour les incidents de sécurité)',
-            '- Gestion des changements (approbation des mises à jour)',
-            '- Sauvegarde et procédures de reprise après sinistre',
-            'Les LLMs locaux aident à atteindre SOC2 car vous contrôlez tous les systèmes. Les APIs cloud délèguent certains contrôles au vendeur, compliquant la certification.',
-          ],
+        {
+          "@type": "Question",
+          "name": "¿Puede una entidad cubierta por HIPAA usar un servicio de IA en la nube?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAA no lo prohíbe. Un proveedor que trata ePHI por tu cuenta es un asociado comercial y se requiere un acuerdo de asociado comercial; que un proveedor lo ofrezca depende del servicio y del contrato."
+          }
         },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'Que requiert la Loi IA UE?',
-          content: [
-            '**La Loi IA UE (2024) impose de nouvelles exigences aux systèmes IA déployés dans l\'UE, indépendamment du lieu du vendeur.**',
-            '**IA interdite:** Reconnaissance faciale (en public), maintien de l\'ordre prédictif, certaine détection d\'émotion.',
-            '**IA à haut risque:** Exige évaluations des risques, documentation, surveillance humaine.',
-            '**Documentation requise:**',
-            '- Sources et taille des données d\'entraînement',
-            '- Performance du modèle sur différentes populations',
-            '- Limitations et taux d\'erreur',
-            '- Utilisation prévue et utilisations interdites',
-            'Les LLMs locaux vous permettent de documenter tout (vous contrôlez l\'entraînement). Les APIs cloud rendent la documentation difficile (le vendeur contrôle l\'entraînement).',
-          ],
+        {
+          "@type": "Question",
+          "name": "¿Es SOC 2 obligatorio por ley?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es un marco de atestación del AICPA. Clientes o socios pueden pedir un informe, pero ninguna ley lo exige."
+          }
         },
-        documentation: {
-          id: 'documentation',
-          title: 'Quelle documentation et pistes d\'audit sont requises?',
-          content: [
-            '**La conformité nécessite une documentation et une journalisation complètes:**',
-          ],
-          items: [
-            '**Inventaire des données:** Quelles données personnelles/sensibles sont traitées, où, par qui.',
-            '**Flux de données:** Comment les données circulent dans les systèmes.',
-            '**Journaux d\'accès:** Qui a accédé à quelles données, quand, pourquoi.',
-            '**Journaux de changement:** Quand les modèles, données ou politiques ont changé.',
-            '**Rapports d\'incidents:** Incidents de sécurité, violations, accès non autorisé.',
-            '**Politique de rétention des données:** Combien de temps les données sont conservées, quand elles sont supprimées.',
-            '**Risque tiers:** Vendeurs et sous-traitants traitant les données.',
-          ],
+        {
+          "@type": "Question",
+          "name": "¿Cuáles son los plazos de notificación de brechas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RGPD: notificar a la autoridad de control sin dilación indebida y, de ser posible, en 72 horas (art. 33). HIPAA: notificar a las personas afectadas a más tardar 60 días después del descubrimiento. Otras leyes fijan sus propios plazos."
+          }
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erreurs courantes de conformité d\'entreprise',
-          items: [
-            '**Supposer que les vendeurs cloud sont conformes pour vous.** Même si le vendeur a SOC2, vous êtes toujours responsable de la conformité RGPD et HIPAA. Le cloud n\'absout pas la responsabilité.',
-            '**Ne pas documenter les données d\'entraînement IA.** La Loi IA UE exige la documentation. Si vous ne pouvez pas documenter l\'entraînement, vous violez la loi.',
-            '**Mauvais contrôles d\'accès.** "N\'importe qui avec un mot de passe" n\'est pas sécurisé. Exigez l\'authentification multifacteur, accès basé sur les rôles.',
-            '**Pas de plan de réponse aux incidents.** Quand (pas si) une violation se produit, vous devez réagir dans les jours. Préparez un plan à l\'avance.',
-            '**Ignorer les pistes d\'audit.** Les journaux doivent être conservés, protégés et examinés. Sans journaux, vous ne pouvez pas prouver la conformité.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Questions courantes sur la conformité d\'entreprise',
-          faqs: [
-            {
-              q: 'Le déploiement local LLM garantit-il la conformité RGPD?',
-              a: 'Non -- le déploiement local est nécessaire mais insuffisant. Vous devez toujours avoir des contrôles d\'accès appropriés, chiffrement, politiques de rétention des données et procédures de réponse aux incidents. Les LLMs locaux éliminent le risque du vendeur cloud mais n\'éliminent pas la responsabilité de conformité.',
-            },
-            {
-              q: 'Combien de temps prend la certification SOC2 Type II?',
-              a: 'Généralement 6-12 mois. Vous devez démontrer 6+ mois de conformité continue avec les contrôles de sécurité (chiffrement, journaux d\'accès, réponse aux incidents). Le déploiement local LLM peut accélérer cela en fournissant un contrôle complet sur tous les contrôles requis.',
-            },
-            {
-              q: 'Que se passe-t-il si nous sommes violés en utilisant des LLMs locaux?',
-              a: 'Vous devez notifier les personnes affectées et les autorités dans 72 heures (RGPD). Avoir des pistes d\'audit, des procédures de réponse aux incidents et un chiffrement en place réduit les amendes et démontre la diligence. Les LLMs locaux aident car tous les journaux restent locaux.',
-            },
-            {
-              q: 'Pouvons-nous affiner un LLM local avec des données propriétaires?',
-              a: 'Oui -- l\'affinage local garde les données entièrement sous votre contrôle. Aucune donnée ne quitte votre infrastructure. Cela satisfait RGPD, HIPAA et SOC2 car vous maintenez la propriété complète et les pistes d\'audit.',
-            },
-            {
-              q: 'Quelle réglementation est la plus difficile à satisfaire?',
-              a: 'HIPAA est la plus stricte: exige chiffrement, journaux d\'audit, contrôles d\'accès et notification immédiate de violation. SOC2 est la plus procédurale (exige documentation). RGPD est la plus large (couvre le traitement des données mondialement). Les LLMs locaux aident pour les trois.',
-            },
-            {
-              q: 'Avons-nous besoin d\'une assurance séparée pour le déploiement IA local?',
-              a: 'Consultez votre assureur cyber. Certaines polices distinguent on-premises vs. cloud. Les LLMs locaux peuvent réduire les primes car ils éliminent le risque du vendeur tiers.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectures connexes',
-          items: [
-            '[Pourquoi les entreprises utilisent les Local LLMs](/fr/local-llms/why-enterprises-use-local-llms) -- Cas d\'usage commercial.',
-            '[Local LLM Air-Gappé On-Prem](/fr/local-llms/on-prem-air-gapped-local-llm) -- Sécurité maximale pour données classifiées.',
-            '[Mise à l\'échelle des Local LLMs Entreprise](/fr/local-llms/scaling-local-llms-enterprise) -- Déploiement en production avec contrôles de conformité.',
-            '[Liste de contrôle Sécurité & Confidentialité Local LLM](/fr/local-llms/local-llm-security-privacy-checklist) -- Étapes de vérification de conformité.',
-            '[SOC 2 et ISO 27001 : préparer un déploiement de LLM auto-hébergé](/fr/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- approfondissement des Trust Services Criteria et des contrôles Annex A.',
-            '[Résidence des données et IA souveraine : déploiement de LLM d\'entreprise sous RGPD/UE](/fr/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- exposition Schrems II et cadre de décision pour les déploiements multinationaux.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            'Texte officiel RGPD -- gdpr-info.eu',
-            'CNIL (Commission Nationale) -- cnil.fr',
-            'HIPAA Final Rule -- hhs.gov/hipaa',
-            'SOC2 Trust Services -- aicpa.org/soc2',
-            'Loi IA UE -- ec.europa.eu/digital-single-market',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Conformité Entreprise: RGPD, HIPAA, SOC2 et Réglementations IA',
-        'description': 'Conformité IA entreprise: RGPD, HIPAA, SOC2, exigences Loi IA UE. Guide réglementaire Local LLM.',
-        'url': 'https://www.promptquorum.com/fr/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Le déploiement local LLM garantit-il la conformité RGPD?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Non -- le déploiement local est nécessaire mais insuffisant. Vous devez toujours avoir des contrôles d\'accès appropriés, chiffrement, politiques de rétention des données et procédures de réponse aux incidents. Les LLMs locaux éliminent le risque du vendeur cloud mais n\'éliminent pas la responsabilité de conformité.' } },
-          { '@type': 'Question', 'name': 'Combien de temps prend la certification SOC2 Type II?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Généralement 6-12 mois. Vous devez démontrer 6+ mois de conformité continue avec les contrôles de sécurité (chiffrement, journaux d\'accès, réponse aux incidents). Le déploiement local LLM peut accélérer cela en fournissant un contrôle complet sur tous les contrôles requis.' } },
-          { '@type': 'Question', 'name': 'Que se passe-t-il si nous sommes violés en utilisant des LLMs locaux?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Vous devez notifier les personnes affectées et les autorités dans 72 heures (RGPD). Avoir des pistes d\'audit, des procédures de réponse aux incidents et un chiffrement en place réduit les amendes et démontre la diligence. Les LLMs locaux aident car tous les journaux restent locaux.' } },
-          { '@type': 'Question', 'name': 'Pouvons-nous affiner un LLM local avec des données propriétaires?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui -- l\'affinage local garde les données entièrement sous votre contrôle. Aucune donnée ne quitte votre infrastructure. Cela satisfait RGPD, HIPAA et SOC2 car vous maintenez la propriété complète et les pistes d\'audit.' } },
-          { '@type': 'Question', 'name': 'Quelle réglementation est la plus difficile à satisfaire?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'HIPAA est la plus stricte: exige chiffrement, journaux d\'audit, contrôles d\'accès et notification immédiate de violation. SOC2 est la plus procédurale (exige documentation). RGPD est la plus large (couvre le traitement des données mondialement). Les LLMs locaux aident pour les trois.' } },
-          { '@type': 'Question', 'name': 'Avons-nous besoin d\'une assurance séparée pour le déploiement IA local?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Consultez votre assureur cyber. Certaines polices distinguent on-premises vs. cloud. Les LLMs locaux peuvent réduire les primes car ils éliminent le risque du vendeur tiers.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Conformité Entreprise Local LLMs',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'RGPD et résidence des données', 'description': 'Les données personnelles doivent rester dans l\'UE. Les droits des personnes concernées (accès, effacement, portabilité) sont consacrés par la loi (art. 15–20 RGPD) — leur mise en œuvre nécessite des procédures organisationnelles actives.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'HIPAA Informations de santé protégées', 'description': 'Les données patients nécessitent chiffrement, journaux d\'accès, pistes d\'audit et déclaration dans les environnements de santé.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'SOC2 et Loi IA UE', 'description': 'Tous deux exigent documentation, transparence, pistes d\'audit et contrôles complets pour le déploiement d\'entreprise.' },
-        ],
-      },
+        {
+          "@type": "Question",
+          "name": "¿Y si necesitamos escala en la nube pero debemos cumplir el RGPD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consulta nuestra [comparativa de GPU en la nube de la UE](/es/local-llms/eu-cloud-gpu-gdpr-2026) con proveedores y las preguntas de transferencia que conviene hacer. Las transferencias y los términos de encargado siguen requiriendo una evaluación jurídica."
+          }
+        }
+      ]
     },
-    ja: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: 'エンタープライズコンプライアンス: GDPR、HIPAA、SOC2、AI規制',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-ja.webp',
-      seoTitle: 'エンタープライズコンプライアンス Local LLMs',
-      intro: 'コンプライアンスフレームワーク（GDPR、HIPAA、SOC2、AI Act）はAIシステムに対して具体的な要件を課します。データレジデンシー、監査ログ、透明性、モデルドキュメンテーション。Local LLMsはデータをオンプレミスに保持し、完全な制御を提供することでこれらの要件を満たします。規制コンプライアンスはエンタープライズLocal AI導入の主要ドライバーです。',
-      metaDescription: 'エンタープライズAIコンプライアンス: GDPR、HIPAA、SOC2、EU AI Act要件。Local LLM規制ガイド。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**コンプライアンスフレームワーク（GDPR、HIPAA、SOC2、AI Act）はAIシステムに対して具体的な要件を課します。データレジデンシー、監査ログ、透明性、モデルドキュメンテーション。Local LLMsはデータをオンプレミスに保持し、完全な制御を提供することでこれらの要件を満たします。**',
-      audience: 'エンタープライズLocal LLMs本番環境を展開するエンジニア',
-      readTime: '13分で読める',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'AIコンプライアンス',
-      toc: [
-        { label: '重要ポイント', anchor: '#key-takeaways' },
-        { label: 'GDPR: データレジデンシーと権利', anchor: '#gdpr' },
-        { label: 'HIPAA: 保護された健康情報', anchor: '#hipaa' },
-        { label: 'SOC2: 監査とコントロール', anchor: '#soc2' },
-        { label: 'EU AI Act: 透明性要件', anchor: '#eu-ai-act' },
-        { label: 'ドキュメントと監査ログ', anchor: '#documentation' },
-        { label: 'コンプライアンスのよくある間違い', anchor: '#common-mistakes' },
-        { label: '関連記事', anchor: '#related-reading' },
-        { label: 'ソース', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'GDPR、HIPAA、SOC2、EU AI Actなどのコンプライアンスフレームワークは、データレジデンシー、監査証跡、透明性、モデルドキュメンテーションを要求します。ローカルLLMは、すべてのデータをクラウドAPIに送信する代わりにオンプレミスで完全に制御することで、これらの要件を満たすのに役立ちます。' },
-            { type: 'plain-terms', text: 'GDPRやHIPAAのような規制は、AIがデータをどう扱うかについて実際の要件を課しています -- データがどこにあるか、誰がアクセスできるか、変更がどう追跡されるか。モデルを自社サーバーで実行すれば、データがサードパーティのシステムに渡ることが一切ないため、最も難しい問題の多くを回避でき、監査や認証取得が簡素化されます。' },
-          ],
-          items: [
-            '**GDPR（第44条）:** EU内に個人データを留める必要がある。データサブジェクトには権利がある（アクセス、削除、ポータビリティ）。米国のCloud APIへのデータ転送には適切な保護措置（標準契約条項または十分性認定決定）が必要。',
-            '**HIPAA（164.306）:** 患者データは暗号化、アクセスログ、監査ログ、インシデント報告が必要。',
-            '**SOC2 Type II:** 6ヶ月以上のコントロール証拠が必要（暗号化、アクセスコントロール、インシデント対応）。',
-            '**EU AI Act（2024）:** AIシステムはドキュメント化、透明性、監査が必要。違反: €20M or 4% revenue.',
-            'Local LLMsはすべてのコンプライアンス要件を満たします。データはあなたのインフラを離れない。',
-            '**罰金:** GDPR最大€20M（4% 売上）、HIPAA最大$1.5M per violation.',
-            'ローカル展開はデータとコントロールを自社内に保つことでコンプライアンス認証を大幅に簡素化する。',
-          ],
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Cumplimiento empresarial con LLMs locales",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RGPD y transferencias",
+          "description": "El RGPD no exige localización de datos en la UE; las transferencias a terceros países necesitan una base del capítulo V."
         },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR: AIコンプライアンスの意味は？',
-          content: [
-            '**GDPR（一般データ保護規制）はEU住民の個人データ処理に適用される。企業の所在地に関係なく。**',
-            '**第44条（データ転送）:** 個人データはEU外への転送が禁止。特定のセーフガード（標準契約条項、十分性認定決定）がない限り。米国のCloud APIへのデータ転送にはこれらの保護措置が必要となる。',
-            '**第12-22条（データサブジェクト権）:** 個人はアクセス、削除（\"削除権\"）、またはデータのポータビリティをリクエストできる。30日以内に対応する必要がある。',
-            '**第5条（原則）:** データは最小化、正確、法的に処理されなければならない。目的制限: 新しい目的のためにデータは同意なしに使用できない。',
-            '**罰金:** €20百万または年間グローバル売上の4%、いずれか高い方。',
-          ],
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA y PHI",
+          "description": "HIPAA exige salvaguardas para la ePHI y acuerdos de asociado comercial para los proveedores que la tratan."
         },
-        hipaa: {
-          id: 'hipaa',
-          title: 'HIPAAは患者プライバシーをどう保護するか？',
-          content: [
-            '**HIPAA（医療保険の携行可能性と説明責任法）は医療提供者、保険会社、PHI（保護健康情報）を扱うすべての者に適用。**',
-            '**164.306（セキュリティルール）:** 行政、物理、技術セーフガードが必要。',
-            '**物理:** 施設はセキュア（ロック、監視）。',
-            '**技術:** 暗号化、アクセスコントロール、auditログ。',
-            '**行政:** ポリシー、トレーニング、インシデント対応。',
-            '患者データをCloud APIに送信することは禁止。HIPAAは\"ビジネスアソシエイト契約\"をベンダーと結ぶ必要があるが、Cloud AIサービスはしばしば署名を拒否。',
-            '**罰金:** 違反カテゴリーあたり年間最大$1.5百万。',
-          ],
-        },
-        soc2: {
-          id: 'soc2',
-          title: 'SOC2 Type IIは何が必要か？',
-          content: [
-            '**SOC2（サービス組織コントロール）はエンタープライズデータ処理組織のコンプライアンス認証。** Type IIは6ヶ月以上の監査証拠が必要。',
-            '**認証監査人が審査:**',
-            '- アクセスコントロール（誰がシステムにアクセスできるか）',
-            '- 暗号化（保存時と転送時のデータ）',
-            '- インシデント対応（セキュリティインシデント手順）',
-            '- 変更管理（アップデート承認方法）',
-            '- バックアップとディザスタリカバリ手順',
-            'Local LLMsはSOC2達成を支援。あなたがすべてのシステムをコントロールするから。Cloud APIはベンダーに制御を委譲、認証を複雑化。',
-          ],
-        },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'EU AI Actは何が必要か？',
-          content: [
-            '**EU AI Act（2024）はEUに展開されたAIシステムに新要件を課す。ベンダーの場所に関係なく。**',
-            '**禁止されたAI:** 顔認識（公共）、予測的ポリシング、感情検出。',
-            '**高リスクAI:** リスク評価、ドキュメント化、人間監視が必要。',
-            '**要求ドキュメント:**',
-            '- トレーニングデータのソースとサイズ',
-            '- 異なる人口のモデル性能',
-            '- 制限とエラー率',
-            '- 意図された使用と禁止用途',
-            'Local LLMsはすべてをドキュメント化可能（トレーニング制御）。Cloud APIはドキュメント化を難化（ベンダー制御）。',
-          ],
-        },
-        documentation: {
-          id: 'documentation',
-          title: 'ドキュメントと監査ログは何が必要か？',
-          content: [
-            '**コンプライアンスは包括的なドキュメントとログを要求:**',
-          ],
-          items: [
-            '**データインベントリ:** 個人/機密データは何が処理されるか、どこで、誰が。',
-            '**データフロー:** データはシステムを通じてどう流れるか。',
-            '**アクセスログ:** 誰が何データにアクセスしたか、いつ、なぜ。',
-            '**変更ログ:** モデル、データ、ポリシーが何時に変わったか。',
-            '**インシデント報告:** セキュリティインシデント、違反、不正アクセス。',
-            '**データ保持ポリシー:** データは多くの間保持されるか、何時に削除。',
-            '**サードパーティリスク:** データを処理するベンダーと請負業者。',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'よくあるエンタープライズコンプライアンス間違い',
-          items: [
-            '**Cloud ベンダーがあなたのためにコンプライアンスと仮定。** ベンダーがSOC2を持っていても、あなたはGDPRとHIPAAコンプライアンスで責任がある。Cloudは責任を排除しない。',
-            'AIトレーニングデータをドキュメント化しない。** EU AI Actはドキュメント化を要求。ドキュメント化できなければ、法律違反。',
-            '**悪いアクセスコントロール。** \"パスワード持つ誰でも\"はセキュアではない。多要素認証、ロールベースアクセスを要求。',
-            '**インシデント対応計画がない。** 違反が起きるとき（if notすると）、何日で対応する必要がある。事前に計画。',
-            '**監査ログを無視。** ログは保持、保護、確認される必要がある。ログなしでコンプライアンスを証明できない。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'エンタープライズコンプライアンスについてよくある質問',
-          faqs: [
-            {
-              q: 'Local LLM展開はGDPRコンプライアンスを保証するか？',
-              a: 'いいえ -- Local展開は必要ですが十分ではない。適切なアクセスコントロール、暗号化、データ保持ポリシー、インシデント対応手順が必要。Local LLMsはCloud ベンダーリスク要因を削除しますが、コンプライアンス責任は削除しない。',
-            },
-            {
-              q: 'SOC2 Type II認証はどのくらい時間がかかるか？',
-              a: '通常6-12ヶ月。6ヶ月以上の継続的なセキュリティコントロール（暗号化、アクセスログ、インシデント対応）のコンプライアンス証拠を示す必要がある。Local LLM展開はすべての要求コントロールの完全な制御を提供してこれを加速化できる。',
-            },
-            {
-              q: 'Local LLMsを使用中に違反されたら何が起きるか？',
-              a: '72時間以内に影響を受けた個人と規制当局に通知する必要がある（GDPR）。監査ログ、インシデント対応手順、暗号化を持つことは罰金を削減し注意を示す。Local LLMsは支援します。すべてのログはオンプレミスに留まるから。',
-            },
-            {
-              q: '機密データでLocal LLMをファインチューンできるか？',
-              a: 'はい -- オンプレミスファインチューンはデータをあなたの完全なコントロール下に保つ。データはあなたのインフラを離れない。GDPRとHIPAAとSOC2を満たす。あなたは完全な所有権と監査ログを保有。',
-            },
-            {
-              q: 'どの規制が最も難しく満たすか？',
-              a: 'HIPAAは最も厳しい: 暗号化、auditログ、アクセスコントロール、即時違反通知を要求。SOC2は最も手続き的（ドキュメント化要求）。GDPRは最も広い（グローバルデータ処理をカバー）。Local LLMsはすべてに支援。',
-            },
-            {
-              q: 'Local AI展開のための別個の保険が必要か？',
-              a: 'あなたのサイバー保険プロバイダーに確認。いくつかのポリシーはオンプレミスvsCloud を区別する。Local LLMsは実は保険料を削減できます。サードパーティベンダーリスクを削除するから。',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '関連記事',
-          items: [
-            '[エンタープライズがLocal LLMを使用する理由](/ja/local-llms/why-enterprises-use-local-llms) -- ビジネスケース。',
-            '[On-Prem Air-Gapped Local LLM](/ja/local-llms/on-prem-air-gapped-local-llm) -- 機密データの最大セキュリティ。',
-            '[Scaling Local LLMs Enterprise](/ja/local-llms/scaling-local-llms-enterprise) -- コンプライアンスコントロール付き本番展開。',
-            '[Local LLM Security & Privacy Checklist](/ja/local-llms/local-llm-security-privacy-checklist) -- コンプライアンス確認ステップ。',
-            '[セルフホストLLMのSOC 2・ISO 27001監査対応ガイド](/ja/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- Trust Services CriteriaとAnnex A統制を深掘り。',
-            '[データレジデンシーと主権AI:EU/GDPR企業向けLLM導入ガイド](/ja/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems IIリスクと多国籍展開の意思決定フレームワーク。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'ソース',
-          items: [
-            'GDPR公式テキスト -- gdpr-info.eu',
-            'HIPAA Final Rule -- hhs.gov/hipaa',
-            'SOC2 Trust Services -- aicpa.org/soc2',
-            'EU AI Act -- ec.europa.eu/digital-single-market/en/news/proposal-regulation',
-          ],
-        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 y Ley de IA de la UE",
+          "description": "SOC 2 es un marco de atestación, y la Ley de IA fija obligaciones según el papel, con fechas modificadas por el Reglamento (UE) 2026/1744."
+        }
+      ]
+    }
+  },
+  "ar": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "الامتثال المؤسسي لنماذج LLM المحلية: GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وSOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-ar.webp",
+    "seoTitle": "الامتثال المؤسسي لنماذج LLM المحلية",
+    "intro": "تعرض هذه الصفحة أهم الأطر القانونية وأطر التدقيق التي ترتبط بتشغيل شركة لنموذج LLM على أجهزتها الخاصة: ما يقوله كل إطار، وما هو قانون وما هو إرشاد، وما الذي يتغير بالنشر المحلي. هذه معلومات عامة وليست استشارة قانونية؛ تحقق من حالتك مع مختص مؤهل ومن المصادر الأولية المرتبطة أدناه.",
+    "metaDescription": "ما تطلبه GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وLGPD وPIPL وSOC 2 من نشر LLM محلي، مع المواعيد الحالية. ليست استشارة قانونية.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**تشغيل LLM على أجهزة تتحكم بها يغيّر من يعالج البيانات أثناء الاستدلال، لكنه لا يجعل النشر ممتثلًا بمفرده: الأساس القانوني وإجراءات الأمان والتوثيق وحقوق الأفراد ودورك بموجب قانون الذكاء الاصطناعي الأوروبي تبقى سارية. هذه الصفحة معلومات عامة وليست استشارة قانونية.**",
+    "audience": "المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات",
+    "readTime": "13 دقيقة للقراءة",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "امتثال الذكاء الاصطناعي",
+    "toc": [
+      {
+        "label": "النقاط الرئيسية",
+        "anchor": "#key-takeaways"
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'エンタープライズコンプライアンス: GDPR、HIPAA、SOC2、AI規制',
-        'description': 'エンタープライズAIコンプライアンス: GDPR、HIPAA、SOC2、EU AI Act要件。Local LLM規制ガイド。',
-        'url': 'https://www.promptquorum.com/ja/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      {
+        "label": "GDPR",
+        "anchor": "#gdpr"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Local LLM展開はGDPRコンプライアンスを保証するか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'いいえ -- Local展開は必要ですが十分ではない。適切なアクセスコントロール、暗号化、データ保持ポリシー、インシデント対応手順が必要。Local LLMsはCloud ベンダーリスク要因を削除しますが、コンプライアンス責任は削除しない。' } },
-          { '@type': 'Question', 'name': 'SOC2 Type II認証はどのくらい時間がかかるか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '通常6-12ヶ月。6ヶ月以上の継続的なセキュリティコントロール（暗号化、アクセスログ、インシデント対応）のコンプライアンス証拠を示す必要がある。Local LLM展開はすべての要求コントロールの完全な制御を提供してこれを加速化できる。' } },
-          { '@type': 'Question', 'name': 'Local LLMsを使用中に違反されたら何が起きるか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '72時間以内に影響を受けた個人と規制当局に通知する必要がある（GDPR）。監査ログ、インシデント対応手順、暗号化を持つことは罰金を削減し注意を示す。Local LLMsは支援します。すべてのログはオンプレミスに留まるから。' } },
-          { '@type': 'Question', 'name': '機密データでLocal LLMをファインチューンできるか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'はい -- オンプレミスファインチューンはデータをあなたの完全なコントロール下に保つ。データはあなたのインフラを離れない。GDPRとHIPAAとSOC2を満たす。あなたは完全な所有権と監査ログを保有。' } },
-          { '@type': 'Question', 'name': 'どの規制が最も難しく満たすか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'HIPAAは最も厳しい: 暗号化、auditログ、アクセスコントロール、即時違反通知を要求。SOC2は最も手続き的（ドキュメント化要求）。GDPRは最も広い（グローバルデータ処理をカバー）。Local LLMsはすべてに支援。' } },
-          { '@type': 'Question', 'name': 'Local AI展開のための別個の保険が必要か？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'あなたのサイバー保険プロバイダーに確認。いくつかのポリシーはオンプレミスvsCloud を区別する。Local LLMsは実は保険料を削減できます。サードパーティベンダーリスクを削除するから。' } },
+      {
+        "label": "قانون الذكاء الاصطناعي الأوروبي",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD وPIPL والقواعد الإقليمية",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "النشر المحلي: ما الذي يتغير",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "ما الأسئلة الأكثر شيوعاً حول الامتثال المؤسسي؟",
+        "anchor": "#faq"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "ليست استشارة قانونية. القوانين والمواعيد والإرشادات تتغير وتعتمد على قطاعك وبلدك ودورك؛ تحقق مع مختص مؤهل ومن المصادر الأولية المدرجة في النهاية.",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "تشغيل LLM على أجهزتك قد يزيل جهة معالجة خارجية ونقلًا عبر الحدود من خطوة الاستدلال، لكن GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وقواعد مشابهة تظل سارية على استخدام النظام وحمايته وتسجيله وتوثيقه."
+          },
+          {
+            "type": "plain-terms",
+            "text": "قوانين مثل GDPR وHIPAA تنظّم ما تفعله بالبيانات الشخصية، لا مكان تشغيل النموذج. النموذج المحلي يعني أن الطلبات تذهب إلى خادم تتحكم به، فتقل شركة خارجية واحدة في السلسلة. ما زلت بحاجة إلى أساس قانوني وأمان وسجلات وطريقة للرد على طلبات الأفراد."
+          }
         ],
+        "items": [
+          "**GDPR (اللائحة (EU) 2016/679):** تنطبق على معالجة البيانات الشخصية من قبل المتحكمين والمعالجين في الاتحاد الأوروبي، وفي بعض الحالات خارجه (المادة 3). لا تشترط بقاء البيانات داخل الاتحاد الأوروبي؛ والفصل الخامس (المواد 44 إلى 50) يحدد شروط النقل إلى دول ثالثة.",
+          "**قانون الذكاء الاصطناعي الأوروبي (اللائحة (EU) 2024/1689)، بصيغته المعدلة باللائحة (EU) 2026/1744:** تنطبق الحظورات على ممارسات معينة منذ 2 فبراير 2025، وتنطبق التزامات نماذج الذكاء الاصطناعي العامة الغرض منذ 2 أغسطس 2025. بعد التعديل، تنطبق التزامات الأنظمة عالية المخاطر في الملحق III من 2 ديسمبر 2027 والملحق I من 2 أغسطس 2028.",
+          "**قاعدة الأمان في HIPAA (45 CFR Part 164, Subpart C):** تلزم الجهات المشمولة وشركاءها بحماية المعلومات الصحية الإلكترونية المحمية بضمانات إدارية ومادية وتقنية مبنية على تحليل المخاطر.",
+          "**SOC 2** تقرير توثيق صادر عن AICPA وليس قانونًا. قد يطلبه العملاء، ولا يشترطه أي قانون.",
+          "**ما يغيّره النشر المحلي:** تذهب الطلبات إلى نموذج على أجهزة تتحكم بها، فلا يشارك مزوّد نموذج منفصل في الاستدلال. الأساس القانوني والأمان وتقييمات الأثر والسجلات ودورك بموجب قانون الذكاء الاصطناعي تبقى مسؤوليتك.",
+          "**الغرامات:** تتيح المادة 83(5) من GDPR حتى 20 مليون يورو أو 4% من الإيرادات السنوية العالمية (أيهما أعلى) لأخطر المخالفات. وتتيح المادة 99 من قانون الذكاء الاصطناعي حتى 35 مليون يورو أو 7% للممارسات المحظورة."
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'エンタープライズコンプライアンス Local LLMs',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'GDPRとデータレジデンシー', 'description': '個人データはEU内に留まる必要がある。データ主体の権利（アクセス、削除、ポータビリティ）は法律で確立されています（GDPR第15〜20条）— その実施にはお客様側の積極的な組織的手続きが必要です。EU操業はコンプライアンス必須。' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'HIPAA保護健康情報', 'description': '患者データは暗号化、アクセスログ、監査ログ、医療環境での報告が必要。' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'SOC2とEU AI Act', 'description': 'どちらもエンタープライズ展開のドキュメント化、透明性、監査ログ、包括的コントロールを要求。' },
-        ],
+      "gdpr": {
+        "id": "gdpr",
+        "title": "ماذا يتطلب GDPR من نشر LLM؟",
+        "items": [
+          "**النطاق (المادة 3):** ينطبق GDPR على المتحكمين والمعالجين المقيمين في الاتحاد الأوروبي، وفي حالات محددة على من يعرضون سلعًا أو خدمات على أشخاص في الاتحاد أو يرصدون سلوكهم.",
+          "**النقل (المواد 44 إلى 50):** لا يجوز نقل البيانات الشخصية إلى دولة ثالثة إلا بشروط الفصل الخامس، مثل قرار الكفاية (المادة 45) أو ضمانات مناسبة كالبنود التعاقدية النموذجية (المادة 46). وما إذا كانت خدمة ذكاء اصطناعي سحابية تنطوي على نقل يعتمد على المزوّد والمنطقة ومن يمكنه الوصول إلى البيانات.",
+          "**عقود المعالجة (المادة 28):** إذا كان مورّد يعالج بيانات شخصية نيابة عنك، فيلزم عقد مكتوب بشروط محددة.",
+          "**الأمان والمخاطر (المادتان 32 و35):** يجب تطبيق تدابير تقنية وتنظيمية مناسبة وإجراء تقييم أثر حماية البيانات عندما يرجّح أن تنتج المعالجة مخاطر عالية.",
+          "**حقوق الأفراد (المواد 12 إلى 22):** يجب الرد على طلبات الاطلاع والمحو وغيرها دون تأخير غير مبرر وفي أي حال خلال شهر واحد، ويمكن تمديده بشهرين إضافيين عند الضرورة (المادة 12(3)).",
+          "**الخروقات (المادتان 33 و34):** أبلغ سلطة الإشراف دون تأخير غير مبرر، وإن أمكن خلال 72 ساعة من العلم بالخرق، ما لم يكن من غير المرجح أن ينتج خطرًا؛ وأبلغ الأفراد إذا كان الخطر عاليًا.",
+          "**الغرامات (المادة 83):** حتى 20 مليون يورو أو 4% من الإيرادات السنوية العالمية عن مخالفات مثل المبادئ الأساسية وحقوق الأفراد والنقل؛ وحتى 10 ملايين يورو أو 2% عن التزامات أخرى عدة."
+        ]
       },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "ماذا يتطلب قانون الذكاء الاصطناعي الأوروبي ومتى؟",
+        "items": [
+          "**الوضع:** دخلت اللائحة (EU) 2024/1689 حيز النفاذ في 1 أغسطس 2024. تنطبق الممارسات المحظورة (المادة 5) منذ 2 فبراير 2025؛ والتزامات النماذج العامة الغرض منذ 2 أغسطس 2025.",
+          "**الحزمة الرقمية الشاملة:** تعدّل اللائحة (EU) 2026/1744 قانون الذكاء الاصطناعي. وفق Legislative Train التابع للبرلمان الأوروبي وملخصات مكاتب محاماة، نُشرت في الجريدة الرسمية في 24 يوليو 2026 ودخلت حيز النفاذ في 27 يوليو 2026؛ تحقق من نص الجريدة الرسمية.",
+          "**المواعيد الجديدة بعد التعديل:** الأنظمة المستقلة عالية المخاطر في الملحق III من 2 ديسمبر 2027 بدلًا من 2 أغسطس 2026؛ والأنظمة المدمجة في منتجات الملحق I من 2 أغسطس 2028؛ وتأجّل وسم المحتوى المولَّد بالذكاء الاصطناعي (المادة 50(2)) للأنظمة المطروحة قبل 2 أغسطس 2026 إلى 2 ديسمبر 2026.",
+          "**الدور مهم:** تعتمد معظم الالتزامات على كونك مزوّدًا أو مشغّلًا وعلى فئة المخاطر. الشركة التي تشغّل نموذجًا مفتوح الأوزان داخليًا تكون عادةً مشغّلًا، لكن طرح نظامك الخاص في السوق أو تعديل نظام عالي المخاطر تعديلًا جوهريًا قد يجعلك مزوّدًا (المادة 25). صنّف كل حالة استخدام.",
+          "**المحلي لا يعفي:** تشغيل نموذج داخل مقرّك لا يزيل التزامات قانون الذكاء الاصطناعي. التوثيق والإشراف البشري والشفافية ترتبط بحالة الاستخدام لا بمكان الاستضافة.",
+          "**الغرامات (المادة 99):** حتى 35 مليون يورو أو 7% من الإيرادات السنوية العالمية للممارسات المحظورة؛ وحتى 15 مليون يورو أو 3% لمعظم الالتزامات الأخرى."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "ماذا يتطلب HIPAA عندما تصل PHI إلى LLM؟",
+        "items": [
+          "**من يشمله:** الجهات المشمولة (خطط التأمين الصحي ومراكز المقاصة ومعظم مقدمي الرعاية) وشركاؤها (45 CFR 160.103).",
+          "**قاعدة الأمان (45 CFR 164.302 إلى 164.318):** تتطلب ضمانات إدارية ومادية وتقنية للمعلومات ePHI مبنية على تحليل مخاطر موثّق (164.308(a)(1)(ii)(A)). بعض المواصفات \"addressable\": يجب تقييمها وتطبيقها أو اعتماد بديل مكافئ أو توثيق سبب عدم ذلك.",
+          "**السحابة ليست محظورة:** وفق إرشادات HHS بشأن الحوسبة السحابية، فإن مزوّد السحابة الذي ينشئ ePHI أو يستلمها أو يحتفظ بها أو ينقلها لجهة مشمولة هو شريك عمل ويحتاج إلى اتفاقية شريك عمل (164.502(e) و164.504(e)). وتوفّر مورّد ذكاء اصطناعي معيّن لها لخدمة معيّنة يعتمد على المورّد والعقد.",
+          "**ضوابط التدقيق (164.312(b)):** الأنظمة التي تحتفظ بـ ePHI أو تستخدمها تحتاج إلى آليات لتسجيل النشاط وفحصه. سجلات الطلبات والمخرجات في LLM داخلي يمسّ PHI تدخل في تحليل المخاطر الخاص بك.",
+          "**الإبلاغ عن الخروقات (164.400 إلى 164.414):** يجب إبلاغ الأفراد المتأثرين دون تأخير غير معقول وفي موعد أقصاه 60 يومًا من الاكتشاف. شرائح العقوبات المدنية في 45 CFR 160.404 وتُعدَّل وفق التضخم؛ راجع HHS للمبالغ الحالية."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "ماذا تضيف LGPD وPIPL والقواعد الإقليمية؟",
+        "items": [
+          "**البرازيل، LGPD (Lei 13.709/2018):** تنفذها ANPD؛ وتنظّم المواد 33 إلى 36 النقل الدولي؛ والغرامات الإدارية حتى 2% من الإيرادات في البرازيل بسقف 50 مليون ريال برازيلي لكل مخالفة (المادة 52).",
+          "**الصين، PIPL (سارية منذ 1 نوفمبر 2021):** يتطلب تقديم المعلومات الشخصية عبر الحدود أساسًا مثل تقييم أمني أو شهادة أو عقد نموذجي (المادة 38)؛ وقد تصل الغرامات إلى 50 مليون رنمينبي أو 5% من إيرادات السنة السابقة (المادة 66). كما ينطبق قانون أمن البيانات وقانون الأمن السيبراني على كثير من عمليات النشر.",
+          "**السعودية والإمارات:** نظام حماية البيانات الشخصية السعودي (PDPL) تشرف عليه الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)، وفي الإمارات المرسوم بقانون اتحادي رقم 45 لسنة 2021. تحقق من القاعدة الملزمة المنطبقة عليك، فالإرشادات ليست قانونًا.",
+          "**ولايات قضائية أخرى:** لدى دول كثيرة قوانين مشابهة لحماية البيانات، مثل كوريا (PIPA). المعتمد هو القانون المنطبق على الأشخاص الذين تعالج بياناتهم."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "ما هو SOC 2 وهل هو إلزامي؟",
+        "items": [
+          "**ما هو:** تقرير SOC 2 توثيق مستقل من محاسب قانوني (CPA) بشأن ضوابط مرتبطة بمعايير خدمات الثقة لدى AICPA (الأمان والتوافر وسلامة المعالجة والسرية والخصوصية). وهو ليس قانونًا ولا تصدر جهة تنظيمية شهادة به.",
+          "**النوع I والنوع II:** يغطي النوع I تصميم الضوابط في لحظة زمنية؛ ويغطي النوع II فعالية التشغيل خلال فترة يُتفق عليها مع المدقق. لا يحدد AICPA حدًا أدنى ثابتًا للفترة.",
+          "**النطاق:** تقرير SOC 2 لدى مورّد يغطي أنظمة المورّد لا أنظمتك. خادم LLM المحلي ضمن نطاق تدقيقك، فتصبح ضوابط الوصول وإدارة التغيير والسجلات أدلتك."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "ما الذي يغيّره النشر المحلي وما الذي يبقى عليك؟",
+        "items": [
+          "**ما قد يتغير:** عند إجراء الاستدلال على أجهزة تتحكم بها، لا حاجة لإرسال الطلبات والمخرجات إلى مزوّد نموذج منفصل. وقد يزيل ذلك في هذه الخطوة علاقة المعالجة (GDPR المادة 28) ونقلًا إلى دولة ثالثة واتفاقية شريك عمل.",
+          "**ما لا يتغير:** الأساس القانوني وتحديد الغرض وتقليل البيانات والاحتفاظ وحقوق الأفراد وتقييمات الأثر وأمان المضيف ودورك بموجب قانون الذكاء الاصطناعي. قد تحتوي سجلات الدردشة والسجلات وقواعد المتجهات على بيانات شخصية ويجب أن تشملها طلبات المحو والاطلاع.",
+          "**افحص الحدود:** قد ترسل القياسات عن بُعد وفحص التحديثات وإضافات البحث على الويب أو الأدوات والنسخ الاحتياطية السحابية والمراقبة المستضافة بيانات خارج الجهاز. وإذا قدّمت النموذج على منفذ شبكة (مثل الربط بـ 0.0.0.0) فلا تملك واجهة API مصادقة افتراضيًا في كثير من بيئات التشغيل: أضف المصادقة وضوابط الشبكة أولًا.",
+          "**احتفظ بالسجلات:** سجل أنشطة المعالجة (المادة 30) وقائمة بالنماذج والإصدارات وسجلات الوصول والتغيير وجدول للاحتفاظ تدعم التدقيق في جميع الأطر أعلاه."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء امتثال شائعة",
+        "items": [
+          "**اعتبار \"المحلي\" مرادفًا لـ\"الممتثل\".** مكان الاستضافة عامل واحد؛ أما الأساس القانوني والأمان والتوثيق فالتزامات منفصلة.",
+          "**نسيان ما يُخزَّن.** سجلات الطلبات وسجلات الدردشة والتضمينات قد تكون بيانات شخصية، فيجب أن تصلها طلبات المحو والاطلاع.",
+          "**تخطي تحليل الدور في قانون الذكاء الاصطناعي.** التزامات المزوّد والمشغّل تختلف؛ قرّر لكل حالة استخدام وراجع المواعيد المعدّلة.",
+          "**استخدام SOC 2 الخاص بمورّد كأنه لك.** يغطي أنظمة المورّد؛ ونشرك يحتاج إلى ضوابطه وأدلته.",
+          "**غياب عملية للخروقات.** يحدد GDPR وHIPAA مهلًا للإبلاغ؛ حدّد الأدوار وجهات الاتصال قبل أي حادث."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "ما الأسئلة الأكثر شيوعاً حول الامتثال المؤسسي؟",
+        "faqs": [
+          {
+            "q": "هل يجعلنا تشغيل LLM محليًا ممتثلين لـ GDPR؟",
+            "a": "لا. قد يزيل النشر المحلي مزوّد نموذج ونقلًا من خطوة الاستدلال، لكنك ما زلت بحاجة إلى أساس قانوني وإجراءات أمان وسجلات وتقييم أثر عند اللزوم وطريقة للرد على طلبات الأفراد."
+          },
+          {
+            "q": "هل يشترط GDPR بقاء البيانات الشخصية داخل الاتحاد الأوروبي؟",
+            "a": "لا. لا يفرض GDPR توطين البيانات. يسمح الفصل الخامس (المواد 44 إلى 50) بالنقل إلى دول ثالثة بشروط مثل قرار الكفاية أو ضمانات مناسبة."
+          },
+          {
+            "q": "متى تنطبق الآن قواعد المخاطر العالية في قانون الذكاء الاصطناعي الأوروبي؟",
+            "a": "وفق اللائحة (EU) 2026/1744، تنطبق التزامات المخاطر العالية في الملحق III من 2 ديسمبر 2027 والملحق I من 2 أغسطس 2028. وتنطبق الممارسات المحظورة منذ 2 فبراير 2025 والتزامات الذكاء الاصطناعي العام الغرض منذ 2 أغسطس 2025. تحقق من الجريدة الرسمية."
+          },
+          {
+            "q": "هل يمكن لجهة مشمولة بـ HIPAA استخدام خدمة ذكاء اصطناعي سحابية؟",
+            "a": "لا يحظر HIPAA ذلك. المورّد الذي يعالج ePHI نيابة عنك هو شريك عمل وتلزم اتفاقية شريك عمل؛ وتوفّر المورّد لها يعتمد على الخدمة والعقد."
+          },
+          {
+            "q": "هل SOC 2 إلزامي بموجب القانون؟",
+            "a": "لا. هو إطار توثيق من AICPA. قد يطلب العملاء أو الشركاء تقريرًا، لكن لا قانون يشترطه."
+          },
+          {
+            "q": "ما مهل الإبلاغ عن الخروقات؟",
+            "a": "GDPR: إبلاغ سلطة الإشراف دون تأخير غير مبرر وإن أمكن خلال 72 ساعة (المادة 33). HIPAA: إبلاغ الأفراد المتأثرين في موعد أقصاه 60 يومًا من الاكتشاف. وتحدد قوانين أخرى مهلها الخاصة."
+          },
+          {
+            "q": "ماذا لو احتجنا إلى نطاق سحابي لكن يجب الالتزام بـ GDPR؟",
+            "a": "راجع [مقارنة وحدات GPU السحابية في الاتحاد الأوروبي](/ar/local-llms/eu-cloud-gpu-gdpr-2026) للاطلاع على المزودين وأسئلة النقل المطلوب طرحها. ما زال النقل وشروط المعالجة يتطلبان تقييمًا قانونيًا."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[لماذا تستخدم المؤسسات نماذج LLM المحلية](/ar/local-llms/why-enterprises-use-local-llms) -- الجدوى التجارية.",
+          "[LLM محلي داخل المنشأة بعزل شبكي](/ar/local-llms/on-prem-air-gapped-local-llm) -- أقصى أمن للبيانات المصنّفة.",
+          "[توسيع نماذج LLM المحلية في المؤسسات](/ar/local-llms/scaling-local-llms-enterprise) -- النشر في الإنتاج بضوابط الامتثال.",
+          "[قائمة تحقق أمن وخصوصية نماذج LLM المحلية](/ar/local-llms/local-llm-security-privacy-checklist) -- خطوات التحقق من الامتثال.",
+          "[الاستعداد لتدقيق SOC 2 وISO 27001 لنماذج LLM المستضافة ذاتيًا](/ar/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- تعمّق في معايير Trust Services وضوابط Annex A.",
+          "[إقامة البيانات والذكاء الاصطناعي السيادي: نشر LLM المؤسسي وفق اللائحة العامة](/ar/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- التعرض لمخاطر Schrems II وإطار قرار للنشر متعدد الجنسيات.",
+          "[دليل تراخيص نماذج اللغة المحلية للشركات (2026)](/ar/local-llms/local-llm-commercial-license-guide-business) -- شروط الترخيص التجاري لـLlama وQwen وMistral وGemma، مسألة امتثال منفصلة لكنها مرتبطة بـGDPR/HIPAA/SOC2."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
     },
-    zh: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Enterprise',
-      title: '企业合规: GDPR、HIPAA、SOC2 和 AI 法规',
-      heroImage: '/images/enterprise-compliance-local-llms-overview-hero-zh.webp',
-      seoTitle: '企业合规 Local LLMs',
-      intro: '合规框架（GDPR、HIPAA、SOC2、AI Act）对 AI 系统施加特定要求：数据驻留、审计日志、透明性、模型文档。Local LLMs 通过将数据保持在本地并提供完全控制来满足这些要求。截至 2026 年 8 月，法规合规是企业 Local AI 采用的主要驱动力。',
-      metaDescription: '企业 AI 合规：GDPR、HIPAA、SOC2、EU AI Act 要求。Local LLM 法规指南。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**合规框架（GDPR、HIPAA、SOC2、AI Act）对 AI 系统施加特定要求：数据驻留、审计日志、透明性、模型文档。Local LLMs 通过将数据保持在本地并提供完全控制来满足这些要求。**',
-      audience: '在生产或企业环境中部署 Local LLMs 的工程师',
-      readTime: '阅读约13分钟',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'AI 合规',
-      toc: [
-        { label: '核心要点', anchor: '#key-takeaways' },
-        { label: 'GDPR：数据驻留和权利', anchor: '#gdpr' },
-        { label: 'HIPAA：受保护的健康信息', anchor: '#hipaa' },
-        { label: 'SOC2：审计和控制', anchor: '#soc2' },
-        { label: 'EU AI Act：透明度要求', anchor: '#eu-ai-act' },
-        { label: '文档和审计日志', anchor: '#documentation' },
-        { label: '常见合规错误', anchor: '#common-mistakes' },
-        { label: '相关阅读', anchor: '#related-reading' },
-        { label: '参考资源', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'GDPR、HIPAA、SOC2和欧盟AI法案等合规框架要求数据驻留、审计追踪、透明度和模型文档，本地LLM通过将所有数据保留在本地并完全掌控，而不是发送到云API，来帮助满足这些要求。' },
-            { type: 'plain-terms', text: 'GDPR和HIPAA等法规对AI如何处理数据提出了实际要求——数据存放在哪里、谁可以访问、变更如何被追踪。在自己的服务器上运行模型可以避开许多最棘手的问题，因为数据从一开始就不会进入第三方系统，这简化了审计和认证流程。' },
-          ],
-          items: [
-            '**GDPR（第 44 条）：** 个人数据必须留在 EU。数据主体有权利（访问、删除、可移植性）。向美国云 API 传输数据需要充分的保护措施（标准合同条款或充分性决定）。',
-            '**HIPAA（164.306）：** 患者数据需要加密、访问日志、审计跟踪和事件报告。',
-            '**SOC2 Type II：** 需要 6+ 个月的控制证据（加密、访问控制、事件响应）。',
-            '**EU AI Act（2024）：** AI 系统必须有文档、透明和审计。违规：€20M 或 4% 收入。',
-            'Local LLMs 满足所有合规要求，因为数据不离开您的基础设施。',
-            '**罚款：** GDPR 最高 €20M（4% 收入）、HIPAA 最高 $1.5M 每次违规。',
-            '从 2026 年 8 月起，本地部署通过将数据和控制保留在内部，大幅简化合规认证流程。',
-          ],
-        },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR：合规对 AI 意味着什么？',
-          content: [
-            '**GDPR（通用数据保护条例）适用于任何处理 EU 居民个人数据的情况，无论贵公司位置在哪。**',
-            '**第 44 条（数据转移）：** 个人数据不能转移到 EU 外，除非适用特定保护措施（标准合同条款、充分性决定）。向美国云 API 传输数据需要这些保护措施——EU 托管基础设施可完全避免此要求。',
-            '**第 12-22 条（数据主体权利）：** 个人可以请求访问、删除（"被遗忘权"）或数据可移植性。您必须在 30 天内响应。',
-            '**第 5 条（原则）：** 数据必须最小化、准确和合法处理。目的限制：数据不能在未经同意的情况下用于新目的。',
-            '**罚款：** 最高 €20 百万或年度全球收入的 4%，以较高者为准。',
-          ],
-        },
-        hipaa: {
-          id: 'hipaa',
-          title: 'HIPAA 如何保护患者隐私？',
-          content: [
-            '**HIPAA（医疗保险携带和问责法）适用于医疗提供者、保险公司和任何处理 PHI（受保护的健康信息）的人。**',
-            '**164.306（安全规则）：** 需要行政、物理和技术保护措施。',
-            '**物理：** 设施必须安全（上锁、监视）。',
-            '**技术：** 加密、访问控制、审计日志。',
-            '**行政：** 政策、培训、事件响应。',
-            '禁止向云 API 发送患者数据。HIPAA 要求与供应商签订"业务伙伴协议"，但云 AI 服务通常拒绝签署。',
-            '**罚款：** 每个违规类别每年最高 $1.5 百万。',
-          ],
-        },
-        soc2: {
-          id: 'soc2',
-          title: 'SOC2 Type II 需要什么？',
-          content: [
-            '**SOC2（服务组织控制）是处理企业数据的组织的合规认证。** Type II 需要 6+ 个月的审计证据。',
-            '**认证审计员审查：**',
-            '- 访问控制（谁可以访问系统）',
-            '- 加密（静态和传输中的数据）',
-            '- 事件响应（安全事件程序）',
-            '- 变更管理（更新批准方式）',
-            '- 备份和灾难恢复程序',
-            'Local LLMs 帮助实现 SOC2，因为您控制所有系统。云 API 将某些控制委托给供应商，使认证复杂化。',
-          ],
-        },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'EU AI Act 需要什么？',
-          content: [
-            '**EU AI Act（2024）对在 EU 部署的 AI 系统施加新要求，无论供应商位置。**',
-            '**禁止的 AI：** 面部识别（公共场合）、预测性警务、某些情绪检测。',
-            '**高风险 AI：** 需要风险评估、文档、人类监督。',
-            '**所需文档：**',
-            '- 训练数据来源和大小',
-            '- 模型在不同人群上的性能',
-            '- 限制和错误率',
-            '- 预期用途和禁止用途',
-            'Local LLMs 让您记录一切（您控制训练）。云 API 使文档变难（供应商控制训练）。',
-          ],
-        },
-        documentation: {
-          id: 'documentation',
-          title: '需要什么文档和审计日志？',
-          content: [
-            '**合规需要全面的文档和日志：**',
-          ],
-          items: [
-            '**数据清单：** 处理了哪些个人/敏感数据，在哪里，由谁。',
-            '**数据流：** 数据如何通过系统流动。',
-            '**访问日志：** 谁访问了什么数据、何时、为什么。',
-            '**变更日志：** 模型、数据或政策何时改变。',
-            '**事件报告：** 安全事件、违规、未授权访问。',
-            '**数据保留政策：** 数据保留多长时间、何时删除。',
-            '**第三方风险：** 处理数据的供应商和承包商。',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '常见企业合规错误',
-          items: [
-            '**假设云供应商为您处理合规。** 即使供应商有 SOC2，您仍然要为 GDPR 和 HIPAA 合规负责。云不能消除责任。',
-            '**不记录 AI 训练数据。** EU AI Act 需要文档。如果您不能记录训练，您违反法律。',
-            '**糟糕的访问控制。** "任何有密码的人"不安全。需要多因素认证、基于角色的访问。',
-            '**没有事件响应计划。** 当（不是如果）发生违规时，您必须在几天内响应。提前制定计划。',
-            '**忽视审计日志。** 日志必须保存、保护和审查。没有日志，您无法证明合规。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '关于企业合规的常见问题',
-          faqs: [
-            {
-              q: 'Local LLM 部署保证 GDPR 合规吗？',
-              a: '不—本地部署是必要但不充分。您仍需要适当的访问控制、加密、数据保留政策和事件响应程序。Local LLMs 消除云供应商风险因素但不消除合规责任。',
-            },
-            {
-              q: 'SOC2 Type II 认证需要多长时间？',
-              a: '通常 6-12 个月。您必须展示 6+ 个月的持续安全控制合规（加密、访问日志、事件响应）。Local LLM 部署可以通过提供对所有必需控制的完全控制来加速这一过程。',
-            },
-            {
-              q: '使用 Local LLMs 时如果我们被入侵会怎样？',
-              a: '您必须在 72 小时内通知受影响的个人和监管机构（GDPR）。拥有审计日志、事件响应程序和加密可以减少罚款并证明尽职调查。Local LLMs 帮助因为所有日志保持在本地。',
-            },
-            {
-              q: '我们可以用专有数据微调本地 LLM 吗？',
-              a: '是的—本地微调将数据完全保持在您的控制下。数据不离开您的基础设施。这满足 GDPR、HIPAA 和 SOC2，因为您保持完全所有权和审计日志。',
-            },
-            {
-              q: '哪项法规最难满足？',
-              a: 'HIPAA 最严格：需要加密、审计日志、访问控制和即时违规通知。SOC2 最程序化（需要文档）。GDPR 最广泛（覆盖全球数据处理）。Local LLMs 对所有三者都有帮助。',
-            },
-            {
-              q: '我们需要为本地 AI 部署购买单独的保险吗？',
-              a: '咨询您的网络保险提供商。某些政策区分本地 vs. 云。Local LLMs 实际上可能降低保费，因为它们消除第三方供应商风险。',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '相关阅读',
-          items: [
-            '[企业为何使用 Local LLMs](/zh/local-llms/why-enterprises-use-local-llms) -- 业务案例。',
-            '[本地空气隔离 Local LLM](/zh/local-llms/on-prem-air-gapped-local-llm) -- 机密数据的最大安全性。',
-            '[扩展企业 Local LLMs](/zh/local-llms/scaling-local-llms-enterprise) -- 具有合规控制的生产部署。',
-            '[Local LLM 安全与隐私检查清单](/zh/local-llms/local-llm-security-privacy-checklist) -- 合规验证步骤。',
-            '[自托管LLM部署的SOC 2与ISO 27001审计准备指南](/zh/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- 深入解读Trust Services Criteria与Annex A控制项。',
-            '[数据驻留与主权AI：欧盟/GDPR企业级LLM部署指南](/zh/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II风险敞口与跨国部署决策框架。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '参考资源',
-          items: [
-            'GDPR 官方文本 -- gdpr-info.eu',
-            'HIPAA 最终规则 -- hhs.gov/hipaa',
-            'SOC2 信任服务 -- aicpa.org/soc2',
-            'EU AI Act -- ec.europa.eu/digital-single-market/en/news/proposal-regulation',
-          ],
-        },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "الامتثال المؤسسي لنماذج LLM المحلية",
+      "description": "ما تطلبه GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وLGPD وPIPL وSOC 2 من نشر LLM محلي، مع المواعيد الحالية. ليست استشارة قانونية.",
+      "url": "https://www.promptquorum.com/ar/local-llms/enterprise-compliance-local-llms",
+      "inLanguage": "ar",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': '企业合规: GDPR、HIPAA、SOC2 和 AI 法规',
-        'description': '企业 AI 合规：GDPR、HIPAA、SOC2、EU AI Act 要求。Local LLM 法规指南。',
-        'url': 'https://www.promptquorum.com/zh/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Local LLM 部署保证 GDPR 合规吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '不—本地部署是必要但不充分。您仍需要适当的访问控制、加密、数据保留政策和事件响应程序。Local LLMs 消除云供应商风险因素但不消除合规责任。' } },
-          { '@type': 'Question', 'name': 'SOC2 Type II 认证需要多长时间？', 'acceptedAnswer': { '@type': 'Answer', 'text': '通常 6-12 个月。您必须展示 6+ 个月的持续安全控制合规（加密、访问日志、事件响应）。Local LLM 部署可以通过提供对所有必需控制的完全控制来加速这一过程。' } },
-          { '@type': 'Question', 'name': '使用 Local LLMs 时如果我们被入侵会怎样？', 'acceptedAnswer': { '@type': 'Answer', 'text': '您必须在 72 小时内通知受影响的个人和监管机构（GDPR）。拥有审计日志、事件响应程序和加密可以减少罚款并证明尽职调查。Local LLMs 帮助因为所有日志保持在本地。' } },
-          { '@type': 'Question', 'name': '我们可以用专有数据微调本地 LLM 吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '是的—本地微调将数据完全保持在您的控制下。数据不离开您的基础设施。这满足 GDPR、HIPAA 和 SOC2，因为您保持完全所有权和审计日志。' } },
-          { '@type': 'Question', 'name': '哪项法规最难满足？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'HIPAA 最严格：需要加密、审计日志、访问控制和即时违规通知。SOC2 最程序化（需要文档）。GDPR 最广泛（覆盖全球数据处理）。Local LLMs 对所有三者都有帮助。' } },
-          { '@type': 'Question', 'name': '我们需要为本地 AI 部署购买单独的保险吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '咨询您的网络保险提供商。某些政策区分本地 vs. 云。Local LLMs 实际上可能降低保费，因为它们消除第三方供应商风险。' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': '企业合规 Local LLMs',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'GDPR 和数据驻留', 'description': '个人数据必须留在 EU。数据主体有权利（访问、删除、可移植性）。EU 运营需要合规。' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'HIPAA 受保护的健康信息', 'description': '患者数据需要加密、访问日志、审计日志和医疗环境中的报告。' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'SOC2 和 EU AI Act', 'description': '两者都需要文档、透明性、审计日志和企业部署的全面控制。' },
-        ],
-      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-  ko: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: '기업',
-      title: '기업 컴플라이언스: GDPR, HIPAA, SOC2 및 AI 규정',
-    heroImage: '/images/enterprise-compliance-local-llms-overview-hero-ko.webp',
-      seoTitle: '기업 컴플라이언스 로컬 LLM',
-      intro: 'GDPR, HIPAA, SOC2, AI Act 등 컴플라이언스 프레임워크는 AI 시스템에 데이터 거주지, 감사 추적, 투명성, 모델 문서화 등 구체적인 요구 사항을 부과합니다. 로컬 LLM은 데이터를 온프레미스에 유지하고 완전한 제어권을 제공함으로써 이러한 요구 사항을 충족하는 데 도움이 됩니다. 규제 준수는 기업의 로컬 AI 도입을 주도하는 가장 주요한 요인입니다.',
-      metaDescription: '기업 AI 컴플라이언스: GDPR, HIPAA, SOC2, EU AI Act 요구 사항. 로컬 LLM 규제 가이드.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**GDPR, HIPAA, SOC2, AI Act 등 컴플라이언스 프레임워크는 AI 시스템에 데이터 거주지, 감사 추적, 투명성, 모델 문서화 등 구체적인 요구 사항을 부과합니다. 로컬 LLM은 데이터를 온프레미스에 유지하고 완전한 제어권을 제공함으로써 이러한 요구 사항을 충족하는 데 도움이 됩니다.**',
-      audience: '프로덕션 또는 기업 환경에서 로컬 LLM을 배포하는 엔지니어',
-      readTime: '13분 읽기',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'AI 컴플라이언스',
-      toc: [
-        { label: '핵심 요점', anchor: '#key-takeaways' },
-        { label: 'GDPR: 데이터 거주지 및 권리', anchor: '#gdpr' },
-        { label: 'HIPAA: 보호 건강 정보', anchor: '#hipaa' },
-        { label: 'SOC2: 감사 및 통제', anchor: '#soc2' },
-        { label: 'EU AI Act: 투명성 요구 사항', anchor: '#eu-ai-act' },
-        { label: '문서화 및 감사 추적', anchor: '#documentation' },
-        { label: '일반적인 컴플라이언스 실수', anchor: '#common-mistakes' },
-        { label: '관련 읽기 자료', anchor: '#related-reading' },
-        { label: '출처', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'GDPR, HIPAA, SOC2, EU AI Act 같은 컴플라이언스 프레임워크는 데이터 거주지, 감사 추적, 투명성, 모델 문서화를 요구하며, 로컬 LLM은 모든 데이터를 클라우드 API로 보내는 대신 온프레미스에 완전한 제어권을 가지고 유지함으로써 이러한 요구 사항을 충족하는 데 도움이 됩니다.' },
-            { type: 'plain-terms', text: 'GDPR과 HIPAA 같은 규제는 AI가 데이터를 다루는 방식에 실질적인 요구 사항을 부과합니다 -- 데이터가 어디에 있는지, 누가 접근할 수 있는지, 변경 사항이 어떻게 추적되는지. 자체 서버에서 모델을 운영하면 데이터가 제3자 시스템으로 넘어가는 일이 애초에 없기 때문에 가장 어려운 문제들을 상당수 피할 수 있고, 감사와 인증이 간소화됩니다.' },
-          ],
-          items: [
-            '**GDPR (제44조):** 개인 데이터는 EU 내에 보관되어야 하며, 정보 주체는 접근, 삭제, 이동 권리를 가집니다. 클라우드 API는 이를 위반합니다.',
-            '**HIPAA (164.306):** 환자 데이터에는 암호화, 접근 로그, 감사 추적, 사고 보고가 필요합니다.',
-            '**SOC2 Type II:** 6개월 이상의 통제 증거(암호화, 접근 통제, 사고 대응)가 요구됩니다.',
-            '**EU AI Act (2024):** AI 시스템은 문서화, 투명성, 감사를 갖추어야 합니다. 위반 시: €2,000만 또는 매출의 4%.',
-            '로컬 LLM은 데이터가 인프라를 벗어나지 않으므로 모든 컴플라이언스 요구 사항을 충족합니다.',
-            '**과징금:** GDPR 최대 €2,000만(매출의 4%), HIPAA 위반당 최대 $150만.',
-            '로컬 배포는 컴플라이언스 인증 취득의 가장 빠른 경로입니다.',
-          ],
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل يجعلنا تشغيل LLM محليًا ممتثلين لـ GDPR؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. قد يزيل النشر المحلي مزوّد نموذج ونقلًا من خطوة الاستدلال، لكنك ما زلت بحاجة إلى أساس قانوني وإجراءات أمان وسجلات وتقييم أثر عند اللزوم وطريقة للرد على طلبات الأفراد."
+          }
         },
-        gdpr: {
-          id: 'gdpr',
-          title: 'GDPR: AI에서 컴플라이언스는 무엇을 의미합니까?',
-          content: [
-            '**GDPR(일반 데이터 보호 규정)은 회사 위치에 관계없이 EU 거주자의 개인 데이터 처리에 적용됩니다.**',
-            '**제44조(데이터 이전):** 특정 보호 조치가 적용되지 않는 한 개인 데이터를 EU 밖으로 이전할 수 없습니다. 미국 서버에 대한 클라우드 API는 이를 위반합니다. [Hetzner Cloud GPU](https://www.hetzner.com/cloud/gpu/)와 같은 EU 기반 인프라 옵션은 GDPR 준수 배포를 제공합니다.',
-            '**제12-22조(정보 주체 권리):** 개인은 데이터에 대한 접근, 삭제("잊힐 권리"), 이동을 요청할 수 있습니다. 30일 이내에 응답해야 합니다.',
-            '**제5조(원칙):** 데이터는 최소화되고 정확하며 적법하게 처리되어야 합니다. 목적 제한: 동의 없이 새로운 목적으로 데이터를 사용할 수 없습니다.',
-            '**과징금:** 연간 전 세계 매출의 4% 또는 최대 €2,000만 중 더 높은 금액.',
-          ],
+        {
+          "@type": "Question",
+          "name": "هل يشترط GDPR بقاء البيانات الشخصية داخل الاتحاد الأوروبي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. لا يفرض GDPR توطين البيانات. يسمح الفصل الخامس (المواد 44 إلى 50) بالنقل إلى دول ثالثة بشروط مثل قرار الكفاية أو ضمانات مناسبة."
+          }
         },
-        hipaa: {
-          id: 'hipaa',
-          title: 'HIPAA는 환자 프라이버시를 어떻게 보호합니까?',
-          content: [
-            '**HIPAA(의료 보험 이동성 및 책임법)는 의료 제공자, 보험사 및 보호 건강 정보(PHI)를 취급하는 모든 사람에게 적용됩니다.**',
-            '**164.306(보안 규칙):** 관리적, 물리적, 기술적 보호 조치가 요구됩니다.',
-            '**물리적:** 시설은 안전해야 합니다(잠금 장치, 감시).',
-            '**기술적:** 암호화, 접근 통제, 감사 로그.',
-            '**관리적:** 정책, 교육, 사고 대응.',
-            '환자 데이터를 클라우드 API로 전송하는 것은 금지됩니다. HIPAA는 공급업체와의 "비즈니스 파트너 계약(BAA)"을 요구하지만, 클라우드 AI 서비스는 종종 BAA 서명을 거부합니다.',
-            '**과징금:** 연간 위반 범주당 최대 $150만.',
-          ],
+        {
+          "@type": "Question",
+          "name": "متى تنطبق الآن قواعد المخاطر العالية في قانون الذكاء الاصطناعي الأوروبي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "وفق اللائحة (EU) 2026/1744، تنطبق التزامات المخاطر العالية في الملحق III من 2 ديسمبر 2027 والملحق I من 2 أغسطس 2028. وتنطبق الممارسات المحظورة منذ 2 فبراير 2025 والتزامات الذكاء الاصطناعي العام الغرض منذ 2 أغسطس 2025. تحقق من الجريدة الرسمية."
+          }
         },
-        soc2: {
-          id: 'soc2',
-          title: 'SOC2 Type II는 무엇을 요구합니까?',
-          content: [
-            '**SOC2(서비스 조직 통제)는 기업 데이터를 처리하는 조직을 위한 컴플라이언스 인증입니다.** Type II는 6개월 이상의 감사 증거를 요구합니다.',
-            '**인증 감사자가 검토하는 항목:**',
-            '- 접근 통제(시스템에 접근할 수 있는 사람)',
-            '- 암호화(저장 중 및 전송 중 데이터)',
-            '- 사고 대응(보안 사고 절차)',
-            '- 변경 관리(업데이트 승인 방법)',
-            '- 백업 및 재해 복구 절차',
-            '로컬 LLM은 모든 시스템을 제어하므로 SOC2 달성에 도움이 됩니다. 클라우드 API는 일부 통제를 공급업체에 위임하여 인증을 복잡하게 만듭니다.',
-          ],
+        {
+          "@type": "Question",
+          "name": "هل يمكن لجهة مشمولة بـ HIPAA استخدام خدمة ذكاء اصطناعي سحابية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا يحظر HIPAA ذلك. المورّد الذي يعالج ePHI نيابة عنك هو شريك عمل وتلزم اتفاقية شريك عمل؛ وتوفّر المورّد لها يعتمد على الخدمة والعقد."
+          }
         },
-        euAiAct: {
-          id: 'eu-ai-act',
-          title: 'EU AI Act는 무엇을 요구합니까?',
-          content: [
-            '**EU AI Act(2024)는 공급업체 위치에 관계없이 EU에 배포되는 AI 시스템에 새로운 요구 사항을 부과합니다.**',
-            '**금지된 AI:** 얼굴 인식(공공장소), 예측적 치안 유지, 특정 감정 감지.',
-            '**고위험 AI:** 위험 평가, 문서화, 인간 감독이 필요합니다.',
-            '**요구되는 문서화:**',
-            '- 훈련 데이터 출처 및 규모',
-            '- 다양한 집단에서의 모델 성능',
-            '- 제한 사항 및 오류율',
-            '- 의도된 사용 및 금지된 사용',
-            '로컬 LLM을 사용하면 모든 것을 문서화할 수 있습니다(훈련을 제어하므로). 클라우드 API는 문서화를 어렵게 만듭니다(공급업체가 훈련을 제어하므로).',
-          ],
+        {
+          "@type": "Question",
+          "name": "هل SOC 2 إلزامي بموجب القانون؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. هو إطار توثيق من AICPA. قد يطلب العملاء أو الشركاء تقريرًا، لكن لا قانون يشترطه."
+          }
         },
-        documentation: {
-          id: 'documentation',
-          title: '어떤 문서화 및 감사 추적이 필요합니까?',
-          content: [
-            '**컴플라이언스는 포괄적인 문서화 및 로깅을 요구합니다:**',
-          ],
-          items: [
-            '**데이터 인벤토리:** 어떤 개인/민감 데이터가 처리되는지, 어디서, 누가 처리하는지.',
-            '**데이터 흐름:** 데이터가 시스템을 통해 이동하는 방식.',
-            '**접근 로그:** 누가 어떤 데이터에, 언제, 왜 접근했는지.',
-            '**변경 로그:** 모델, 데이터, 정책이 변경된 시기.',
-            '**사고 보고서:** 보안 사고, 침해, 무단 접근.',
-            '**데이터 보존 정책:** 데이터를 얼마나 오래 보관하는지, 언제 삭제하는지.',
-            '**제3자 위험:** 데이터를 취급하는 공급업체 및 계약업체.',
-          ],
+        {
+          "@type": "Question",
+          "name": "ما مهل الإبلاغ عن الخروقات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GDPR: إبلاغ سلطة الإشراف دون تأخير غير مبرر وإن أمكن خلال 72 ساعة (المادة 33). HIPAA: إبلاغ الأفراد المتأثرين في موعد أقصاه 60 يومًا من الاكتشاف. وتحدد قوانين أخرى مهلها الخاصة."
+          }
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '일반적인 기업 컴플라이언스 실수',
-          items: [
-            '**클라우드 공급업체가 대신 컴플라이언스를 충족해 준다고 가정하는 것.** 공급업체가 SOC2를 보유하고 있더라도 GDPR 및 HIPAA 준수에 대한 책임은 여전히 귀하에게 있습니다. 클라우드는 책임을 면제해 주지 않습니다.',
-            '**AI 훈련 데이터를 문서화하지 않는 것.** EU AI Act는 문서화를 요구합니다. 훈련을 문서화할 수 없다면 법을 위반하는 것입니다.',
-            '**취약한 접근 통제.** "비밀번호가 있는 사람이면 누구나"는 안전하지 않습니다. 다중 인증, 역할 기반 접근 통제를 요구하십시오.',
-            '**사고 대응 계획 없음.** 침해가 발생할 때(발생하지 않을 경우가 아님) 며칠 내로 대응해야 합니다. 사전에 계획을 수립하십시오.',
-            '**감사 추적 무시.** 로그는 보관, 보호, 검토되어야 합니다. 로그 없이는 컴플라이언스를 증명할 수 없습니다.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '기업 컴플라이언스에 대한 일반적인 질문은 무엇입니까?',
-          faqs: [
-            {
-              q: '로컬 LLM 배포가 GDPR 준수를 보장합니까?',
-              a: '아니요 -- 로컬 배포는 필요하지만 충분하지 않습니다. 적절한 접근 통제, 암호화, 데이터 보존 정책, 사고 대응 절차가 여전히 필요합니다. 로컬 LLM은 클라우드 공급업체 위험 요소를 제거하지만 컴플라이언스 책임을 없애지는 않습니다.',
-            },
-            {
-              q: 'SOC2 Type II 인증은 얼마나 걸립니까?',
-              a: '일반적으로 6-12개월이 소요됩니다. 보안 통제(암호화, 접근 로그, 사고 대응)에 대해 6개월 이상 지속적인 컴플라이언스를 증명해야 합니다. 로컬 LLM 배포는 모든 필요한 통제에 대한 완전한 제어권을 제공함으로써 이를 가속화할 수 있습니다.',
-            },
-            {
-              q: '로컬 LLM 사용 중 침해가 발생하면 어떻게 됩니까?',
-              a: '72시간 이내에 영향을 받은 개인과 규제 기관에 통보해야 합니다(GDPR). 감사 추적, 사고 대응 절차, 암호화를 갖추면 과징금이 줄어들고 성실한 이행을 증명할 수 있습니다. 모든 로그가 온프레미스에 유지되므로 로컬 LLM이 도움이 됩니다.',
-            },
-            {
-              q: '독점 데이터로 로컬 LLM을 파인튜닝할 수 있습니까?',
-              a: '네 -- 온프레미스에서 파인튜닝하면 데이터를 완전히 제어할 수 있습니다. 인프라를 벗어나는 데이터가 없습니다. 완전한 소유권과 감사 추적을 유지하므로 GDPR, HIPAA, SOC2를 충족합니다.',
-            },
-            {
-              q: '어떤 규정이 충족하기 가장 어렵습니까?',
-              a: 'HIPAA가 가장 엄격합니다: 암호화, 감사 로그, 접근 통제, 즉각적인 침해 통보가 필요합니다. SOC2는 가장 절차적입니다(문서화 필요). GDPR은 가장 광범위합니다(전 세계 데이터 처리 포괄). 로컬 LLM은 세 가지 모두에 도움이 됩니다.',
-            },
-            {
-              q: '로컬 AI 배포에 별도의 보험이 필요합니까?',
-              a: '사이버 보험 제공업체에 확인하십시오. 일부 정책은 온프레미스와 클라우드를 구분합니다. 로컬 LLM은 제3자 공급업체 위험을 제거하므로 실제로 보험료를 낮출 수 있습니다.',
-            },
-            {
-              q: 'GDPR을 충족하면서 클라우드 규모가 필요한 경우 어떻게 합니까?',
-              a: 'GDPR 준수가 필요한 클라우드 워크로드의 경우, Hetzner, Scaleway, OVHcloud, Nebius 및 기타 GDPR 준수 제공업체를 Schrems II 전체 분석과 함께 다루는 [EU 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참조하십시오.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '관련 읽기 자료',
-          items: [
-            '[기업이 로컬 LLM을 사용하는 이유](/ko/local-llms/why-enterprises-use-local-llms) -- 비즈니스 사례.',
-            '[온프레미스 에어갭 로컬 LLM](/ko/local-llms/on-prem-air-gapped-local-llm) -- 기밀 데이터를 위한 최고 수준의 보안.',
-            '[로컬 LLM 기업 확장](/ko/local-llms/scaling-local-llms-enterprise) -- 컴플라이언스 통제를 갖춘 프로덕션 배포.',
-            '[로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) -- 컴플라이언스 검증 단계.',
-            '[셀프호스팅 LLM을 위한 SOC 2·ISO 27001 감사 준비 가이드](/ko/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- Trust Services Criteria와 Annex A 통제에 대한 심층 분석.',
-            '[데이터 레지던시와 주권 AI: EU/GDPR 기업용 LLM 배포 가이드](/ko/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II 리스크와 다국적 배포 의사결정 프레임워크.',
-            '[Conformidade de LLMs Locais para Empresas (Português)](/pt/local-llms/enterprise-compliance-local-llms) — versão em português deste guia',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '출처',
-          items: [
-            'GDPR 공식 문서 -- gdpr-info.eu',
-            'HIPAA 최종 규칙 -- hhs.gov/hipaa',
-            'SOC2 신뢰 서비스 -- aicpa.org/soc2',
-            'EU AI Act -- ec.europa.eu/digital-single-market/en/news/proposal-regulation',
-          ],
-        },
-      },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': '기업 컴플라이언스 로컬 LLM',
-        'description': '기업 AI 컴플라이언스: GDPR, HIPAA, SOC2, EU AI Act 요구 사항. 로컬 LLM 규제 가이드.',
-        'url': 'https://www.promptquorum.com/local-llms/enterprise-compliance-local-llms',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': '로컬 LLM 배포가 GDPR 준수를 보장합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '아니요 -- 로컬 배포는 필요하지만 충분하지 않습니다. 적절한 접근 통제, 암호화, 데이터 보존 정책, 사고 대응 절차가 여전히 필요합니다. 로컬 LLM은 클라우드 공급업체 위험 요소를 제거하지만 컴플라이언스 책임을 없애지는 않습니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'SOC2 Type II 인증은 얼마나 걸립니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '일반적으로 6-12개월이 소요됩니다. 보안 통제(암호화, 접근 로그, 사고 대응)에 대해 6개월 이상 지속적인 컴플라이언스를 증명해야 합니다. 로컬 LLM 배포는 모든 필요한 통제에 대한 완전한 제어권을 제공함으로써 이를 가속화할 수 있습니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '로컬 LLM 사용 중 침해가 발생하면 어떻게 됩니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '72시간 이내에 영향을 받은 개인과 규제 기관에 통보해야 합니다(GDPR). 감사 추적, 사고 대응 절차, 암호화를 갖추면 과징금이 줄어들고 성실한 이행을 증명할 수 있습니다. 모든 로그가 온프레미스에 유지되므로 로컬 LLM이 도움이 됩니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '독점 데이터로 로컬 LLM을 파인튜닝할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '네 -- 온프레미스에서 파인튜닝하면 데이터를 완전히 제어할 수 있습니다. 인프라를 벗어나는 데이터가 없습니다. 완전한 소유권과 감사 추적을 유지하므로 GDPR, HIPAA, SOC2를 충족합니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '어떤 규정이 충족하기 가장 어렵습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'HIPAA가 가장 엄격합니다: 암호화, 감사 로그, 접근 통제, 즉각적인 침해 통보가 필요합니다. SOC2는 가장 절차적입니다(문서화 필요). GDPR은 가장 광범위합니다(전 세계 데이터 처리 포괄). 로컬 LLM은 세 가지 모두에 도움이 됩니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '로컬 AI 배포에 별도의 보험이 필요합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '사이버 보험 제공업체에 확인하십시오. 일부 정책은 온프레미스와 클라우드를 구분합니다. 로컬 LLM은 제3자 공급업체 위험을 제거하므로 실제로 보험료를 낮출 수 있습니다.',
-            },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': '기업 컴플라이언스 로컬 LLM',
-        'numberOfItems': 3,
-        'itemListElement': [
-          {
-            '@type': 'ListItem',
-            'position': 1,
-            'name': 'GDPR 및 데이터 거주지',
-            'description': '개인 데이터는 EU 내에 보관되어야 하며, 정보 주체는 접근, 삭제, 이동 권리를 가지고, 컴플라이언스는 EU 운영에 필수입니다.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 2,
-            'name': 'HIPAA 보호 건강 정보',
-            'description': '의료 환경에서 환자 데이터에는 암호화, 접근 로그, 감사 추적, 사고 보고가 필요합니다.',
-          },
-          {
-            '@type': 'ListItem',
-            'position': 3,
-            'name': 'SOC2 및 EU AI Act',
-            'description': '두 가지 모두 기업 배포를 위한 문서화, 투명성, 감사 추적, 포괄적인 통제를 요구합니다.',
-          },
-        ],
-      },
+        {
+          "@type": "Question",
+          "name": "ماذا لو احتجنا إلى نطاق سحابي لكن يجب الالتزام بـ GDPR؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "راجع [مقارنة وحدات GPU السحابية في الاتحاد الأوروبي](/ar/local-llms/eu-cloud-gpu-gdpr-2026) للاطلاع على المزودين وأسئلة النقل المطلوب طرحها. ما زال النقل وشروط المعالجة يتطلبان تقييمًا قانونيًا."
+          }
+        }
+      ]
     },
-  };
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "ar",
+      "name": "الامتثال المؤسسي لنماذج LLM المحلية",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GDPR والنقل",
+          "description": "لا يفرض GDPR توطين البيانات في الاتحاد الأوروبي؛ والنقل إلى دول ثالثة يحتاج إلى أساس من الفصل الخامس."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA وPHI",
+          "description": "يتطلب HIPAA ضمانات لـ ePHI واتفاقيات شريك عمل مع المورّدين الذين يعالجونها."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 وقانون الذكاء الاصطناعي الأوروبي",
+          "description": "SOC 2 إطار توثيق، ويحدد قانون الذكاء الاصطناعي التزامات بحسب الدور بمواعيد عدّلتها اللائحة (EU) 2026/1744."
+        }
+      ]
+    }
+  },
+  "pt": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "Conformidade empresarial com LLMs locais: LGPD, GDPR, Lei de IA da UE, HIPAA e SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-pt.webp",
+    "seoTitle": "Conformidade empresarial com LLMs locais",
+    "intro": "Esta página organiza os principais marcos legais e de auditoria que se aplicam quando uma empresa executa um LLM no próprio hardware: o que cada um diz, o que é lei e o que é orientação, e o que muda com uma implantação local. São informações gerais, não aconselhamento jurídico; confirme seu caso com um profissional qualificado e com as fontes primárias linkadas abaixo.",
+    "metaDescription": "O que LGPD, GDPR, Lei de IA da UE, HIPAA, PIPL e SOC 2 pedem de um LLM local, com as datas vigentes da Lei de IA. Não é aconselhamento jurídico.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Executar um LLM em hardware que você controla muda quem trata os dados durante a inferência, mas isso sozinho não torna uma implantação conforme: base legal, medidas de segurança, documentação, direitos dos titulares e seu papel na Lei de IA da UE continuam valendo. Esta página é informação geral, não aconselhamento jurídico.**",
+    "audience": "Engenheiros implantando LLMs locais em ambientes de produção ou empresariais",
+    "readTime": "13 min de leitura",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "conformidade de IA",
+    "toc": [
+      {
+        "label": "Pontos principais",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "GDPR",
+        "anchor": "#gdpr"
+      },
+      {
+        "label": "Lei de IA da UE",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD, PIPL e normas regionais",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "Implantação local: o que muda",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Perguntas frequentes",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "Não é aconselhamento jurídico. Leis, datas e orientações mudam e dependem do seu setor, país e papel; confirme com um profissional qualificado e com as fontes primárias listadas no fim.",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Executar um LLM no seu próprio hardware pode retirar um operador e uma transferência internacional da etapa de inferência, mas a LGPD, o GDPR, a Lei de IA da UE, a HIPAA e normas semelhantes continuam valendo para o uso, a proteção, o registro e a documentação do sistema."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Leis como a LGPD e a HIPAA regulam o que você faz com dados pessoais, não onde o modelo roda. Um modelo local significa que os prompts vão para um servidor que você controla, então há uma empresa externa a menos na cadeia. Você ainda precisa de base legal, segurança, registros e um meio de atender às solicitações dos titulares."
+          }
+        ],
+        "items": [
+          "**GDPR (Regulamento (UE) 2016/679):** aplica-se ao tratamento de dados pessoais por controladores e operadores na UE e, em alguns casos, fora dela (art. 3). Não exige que os dados permaneçam na UE; o capítulo V (art. 44 a 50) fixa as condições para transferências a países terceiros.",
+          "**Lei de IA da UE (Regulamento (UE) 2024/1689), alterada pelo Regulamento (UE) 2026/1744:** as proibições de certas práticas valem desde 2 de fevereiro de 2025 e as obrigações para modelos de IA de uso geral desde 2 de agosto de 2025. Após a alteração, as obrigações de alto risco do anexo III valem a partir de 2 de dezembro de 2027 e as do anexo I a partir de 2 de agosto de 2028.",
+          "**Regra de segurança da HIPAA (45 CFR Part 164, Subpart C):** exige que entidades cobertas e seus associados protejam informações eletrônicas de saúde com salvaguardas administrativas, físicas e técnicas baseadas em uma análise de riscos.",
+          "**SOC 2** é um relatório de atestação do AICPA, não uma lei. Clientes podem pedi-lo; nenhuma lei o exige.",
+          "**O que uma implantação local muda:** os prompts vão para um modelo em hardware que você controla, então a inferência não envolve um fornecedor de modelo separado. Base legal, segurança, relatórios de impacto, registros, logs e seu papel na Lei de IA continuam sendo sua responsabilidade.",
+          "**Multas:** o art. 83(5) do GDPR permite até 20 milhões de EUR ou 4% do faturamento anual global (o que for maior) para as infrações mais graves. O art. 99 da Lei de IA permite até 35 milhões de EUR ou 7% para práticas proibidas."
+        ]
+      },
+      "gdpr": {
+        "id": "gdpr",
+        "title": "O que o GDPR exige de uma implantação de LLM?",
+        "items": [
+          "**Escopo (art. 3):** o GDPR se aplica a controladores e operadores estabelecidos na UE e, em casos definidos, a quem oferece bens ou serviços a pessoas na UE ou monitora seu comportamento.",
+          "**Transferências (art. 44 a 50):** dados pessoais só podem ser transferidos a um país terceiro nas condições do capítulo V, como decisão de adequação (art. 45) ou garantias adequadas, como cláusulas contratuais padrão (art. 46). Se um serviço de IA em nuvem envolve uma transferência depende do provedor, da região e de quem pode acessar os dados.",
+          "**Contratos de operador (art. 28):** se um fornecedor trata dados pessoais em seu nome, é exigido um contrato escrito com conteúdo específico.",
+          "**Segurança e risco (art. 32, 35):** você deve aplicar medidas técnicas e organizacionais adequadas e fazer uma avaliação de impacto quando o tratamento puder resultar em alto risco.",
+          "**Direitos dos titulares (art. 12 a 22):** solicitações de acesso, apagamento e outros direitos devem ser respondidas sem demora injustificada e, em qualquer caso, no prazo de um mês, prorrogável por mais dois meses quando necessário (art. 12(3)).",
+          "**Violações (art. 33 e 34):** notifique a autoridade de controle sem demora injustificada e, sempre que possível, em até 72 horas após tomar conhecimento, salvo se for improvável que a violação gere risco; informe os titulares se o risco for alto.",
+          "**Multas (art. 83):** até 20 milhões de EUR ou 4% do faturamento anual global por infrações como os princípios básicos, os direitos dos titulares e as transferências; até 10 milhões de EUR ou 2% por várias outras obrigações."
+        ]
+      },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "O que a Lei de IA da UE exige e desde quando?",
+        "items": [
+          "**Situação:** o Regulamento (UE) 2024/1689 entrou em vigor em 1 de agosto de 2024. As práticas proibidas (art. 5) valem desde 2 de fevereiro de 2025; as obrigações para modelos de IA de uso geral desde 2 de agosto de 2025.",
+          "**Omnibus digital:** o Regulamento (UE) 2026/1744 altera a Lei de IA. Segundo o Legislative Train do Parlamento Europeu e resumos de escritórios de advocacia, foi publicado no Jornal Oficial em 24 de julho de 2026 e entrou em vigor em 27 de julho de 2026; confira no texto do Jornal Oficial.",
+          "**Novas datas após a alteração:** sistemas de alto risco autônomos do anexo III a partir de 2 de dezembro de 2027, em vez de 2 de agosto de 2026; sistemas de alto risco incorporados a produtos do anexo I a partir de 2 de agosto de 2028; a marcação de conteúdo gerado por IA (art. 50(2)) para sistemas colocados no mercado antes de 2 de agosto de 2026 foi adiada para 2 de dezembro de 2026.",
+          "**O papel importa:** a maioria dos deveres depende de você ser fornecedor ou implantador e da classe de risco. Uma empresa que executa internamente um modelo de pesos abertos costuma ser implantadora, mas colocar no mercado o próprio sistema de IA ou modificar substancialmente um de alto risco pode torná-la fornecedora (art. 25). Classifique cada caso de uso.",
+          "**Local não isenta:** executar um modelo localmente não remove os deveres da Lei de IA. Documentação, supervisão humana e transparência acompanham o caso de uso, não o local de hospedagem.",
+          "**Multas (art. 99):** até 35 milhões de EUR ou 7% do faturamento anual global por práticas proibidas; até 15 milhões de EUR ou 3% para a maioria das outras obrigações."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "O que a HIPAA exige quando PHI chega a um LLM?",
+        "items": [
+          "**Quem é abrangido:** entidades cobertas (planos de saúde, câmaras de compensação, a maioria dos prestadores) e seus associados (45 CFR 160.103).",
+          "**Regra de segurança (45 CFR 164.302 a 164.318):** exige salvaguardas administrativas, físicas e técnicas para ePHI, baseadas em uma análise de riscos documentada (164.308(a)(1)(ii)(A)). Algumas especificações são \"addressable\": é preciso avaliá-las e implementá-las, adotar alternativa equivalente ou documentar por que não.",
+          "**Nuvem não é proibida:** segundo o guia do HHS sobre computação em nuvem, um provedor que cria, recebe, mantém ou transmite ePHI para uma entidade coberta é um associado e precisa de um contrato de associado (164.502(e), 164.504(e)). Se um fornecedor de IA oferece um para determinado serviço depende do fornecedor e do contrato.",
+          "**Controles de auditoria (164.312(b)):** sistemas que guardam ou usam ePHI precisam de mecanismos para registrar e examinar atividade. Logs de prompts e saídas de um LLM interno que toque PHI entram na sua própria análise de riscos.",
+          "**Notificação de violações (164.400 a 164.414):** os indivíduos afetados devem ser notificados sem demora injustificada e no máximo 60 dias após a descoberta. Os níveis de penalidades civis estão em 45 CFR 160.404 e são ajustados pela inflação; consulte o HHS para os valores atuais."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "O que LGPD, PIPL e normas regionais acrescentam?",
+        "items": [
+          "**Brasil, LGPD (Lei 13.709/2018):** aplicada pela ANPD; transferências internacionais são tratadas nos arts. 33 a 36; as sanções administrativas chegam a 2% do faturamento no Brasil, limitadas a 50 milhões de BRL por infração (art. 52). A LGPD é a lei de referência para titulares no Brasil, e o GDPR só entra se houver conexão com a UE.",
+          "**China, PIPL (em vigor desde 1 de novembro de 2021):** o fornecimento transfronteiriço de dados pessoais exige uma base como avaliação de segurança, certificação ou contrato padrão (art. 38); as multas podem chegar a 50 milhões de RMB ou 5% do faturamento do ano anterior (art. 66). A Lei de Segurança de Dados e a Lei de Cibersegurança também se aplicam a muitas implantações.",
+          "**Orientações da ANPD:** a ANPD publica guias e regulamentos sobre tratamento de dados e incidentes de segurança. Orientações não são lei; verifique qual norma vinculante se aplica a você.",
+          "**Outras jurisdições:** muitos países têm leis comparáveis de proteção de dados, por exemplo Coreia (PIPA), Arábia Saudita (PDPL) e Emirados (Federal Decree-Law 45/2021). Vale a lei aplicável às pessoas cujos dados você trata."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "O que é SOC 2 e ele é obrigatório?",
+        "items": [
+          "**O que é:** um relatório SOC 2 é uma atestação independente de um contador (CPA) sobre controles ligados aos Trust Services Criteria do AICPA (segurança, disponibilidade, integridade de processamento, confidencialidade, privacidade). Não é lei e nenhum regulador emite certificado.",
+          "**Tipo I e Tipo II:** o Tipo I cobre o desenho dos controles em um momento; o Tipo II, a eficácia operacional ao longo de um período combinado com o auditor. O AICPA não prescreve um período mínimo fixo.",
+          "**Escopo:** o relatório SOC 2 de um fornecedor cobre os sistemas do fornecedor, não os seus. Um servidor de LLM local entra no seu próprio escopo de auditoria: controle de acesso, gestão de mudanças e logs viram suas evidências."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "O que uma implantação local muda e o que continua sendo seu trabalho?",
+        "items": [
+          "**O que pode mudar:** com a inferência em hardware que você controla, prompts e saídas não precisam ir a um fornecedor de modelo separado. Isso pode eliminar, nessa etapa, uma relação de operador (GDPR art. 28), uma transferência a país terceiro e um contrato de associado.",
+          "**O que não muda:** base legal, finalidade, minimização, retenção, direitos dos titulares, relatórios de impacto, segurança do host e seu papel na Lei de IA. Históricos de chat, logs e bancos vetoriais podem conter dados pessoais e precisam ser alcançados por pedidos de apagamento e acesso.",
+          "**Verifique as bordas:** telemetria, verificação de atualizações, plugins de busca web ou ferramentas, backups na nuvem e observabilidade hospedada podem enviar dados para fora da máquina. Se você expõe o modelo em uma porta de rede (por exemplo ligando a 0.0.0.0), a API não tem autenticação por padrão em muitos ambientes: adicione primeiro autenticação e controles de rede.",
+          "**Mantenha registros:** um registro de operações de tratamento (art. 30), um inventário de modelos e versões, logs de acesso e de mudanças e um cronograma de retenção apoiam auditorias em todos os marcos acima."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns de conformidade",
+        "items": [
+          "**Tratar \"local\" como \"conforme\".** O local de hospedagem é um fator; base legal, segurança e documentação são deveres separados.",
+          "**Esquecer o que fica armazenado.** Logs de prompts, históricos e embeddings podem ser dados pessoais, então pedidos de apagamento e acesso precisam alcançá-los.",
+          "**Pular a análise de papel na Lei de IA.** Os deveres de fornecedor e implantador diferem; decida por caso de uso e confira as datas alteradas.",
+          "**Usar o SOC 2 de um fornecedor como se fosse seu.** Ele cobre os sistemas do fornecedor; sua implantação precisa de controles e evidências próprios.",
+          "**Sem processo para violações.** GDPR e HIPAA fixam prazos de notificação; defina papéis e contatos antes de um incidente."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "Executar um LLM localmente nos deixa em conformidade com a LGPD ou o GDPR?",
+            "a": "Não. Uma implantação local pode retirar um fornecedor de modelo e uma transferência da etapa de inferência, mas você ainda precisa de base legal, medidas de segurança, registros, avaliação de impacto quando cabível e um meio de atender às solicitações dos titulares."
+          },
+          {
+            "q": "O GDPR exige que dados pessoais fiquem na UE?",
+            "a": "Não. O GDPR não exige localização de dados. O capítulo V (art. 44 a 50) permite transferências a países terceiros sob condições como decisão de adequação ou garantias adequadas."
+          },
+          {
+            "q": "Desde quando valem agora as regras de alto risco da Lei de IA da UE?",
+            "a": "Pelo Regulamento (UE) 2026/1744, as obrigações de alto risco do anexo III valem a partir de 2 de dezembro de 2027 e as do anexo I a partir de 2 de agosto de 2028. As práticas proibidas valem desde 2 de fevereiro de 2025 e as obrigações de IA de uso geral desde 2 de agosto de 2025. Confirme no Jornal Oficial."
+          },
+          {
+            "q": "Uma entidade coberta pela HIPAA pode usar um serviço de IA em nuvem?",
+            "a": "A HIPAA não proíbe. Um fornecedor que trata ePHI em seu nome é um associado e é exigido um contrato de associado; se o fornecedor o oferece depende do serviço e do contrato."
+          },
+          {
+            "q": "O SOC 2 é obrigatório por lei?",
+            "a": "Não. É um marco de atestação do AICPA. Clientes ou parceiros podem pedir um relatório, mas nenhuma lei o exige."
+          },
+          {
+            "q": "Quais são os prazos de notificação de violações?",
+            "a": "GDPR: notificar a autoridade de controle sem demora injustificada e, se possível, em 72 horas (art. 33). HIPAA: notificar os indivíduos afetados no máximo 60 dias após a descoberta. Outras leis, como a LGPD, fixam seus próprios prazos."
+          },
+          {
+            "q": "E se precisarmos de escala em nuvem mas tivermos de atender ao GDPR?",
+            "a": "Veja nossa [comparação de GPUs em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr-2026) com provedores e as perguntas de transferência a fazer. Transferências e termos de operador ainda exigem avaliação jurídica."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leituras relacionadas",
+        "items": [
+          "[RAG corporativo com LLMs locais](/pt/local-llms/corporate-rag-local-llms) -- Governança de documentos.",
+          "[Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms) -- Caso de negócio.",
+          "[SOC 2 e ISO 27001: preparação de auditoria para LLMs auto-hospedados](/pt/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- aprofundamento nos Trust Services Criteria e controles Annex A.",
+          "[Residência de dados e IA soberana: implantação empresarial de LLM sob GDPR/UE](/pt/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- exposição ao Schrems II e um framework de decisão para implantações multinacionais.",
+          "[Guia de licenças de LLM locais para empresas (2026)](/pt/local-llms/local-llm-commercial-license-guide-business) -- condições de licença comercial de Llama, Qwen, Mistral e Gemma, uma questão de compliance distinta mas relacionada a GDPR/HIPAA/SOC2."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Conformidade empresarial com LLMs locais",
+      "description": "O que LGPD, GDPR, Lei de IA da UE, HIPAA, PIPL e SOC 2 pedem de um LLM local, com as datas vigentes da Lei de IA. Não é aconselhamento jurídico.",
+      "url": "https://www.promptquorum.com/pt/local-llms/enterprise-compliance-local-llms",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-04-04",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      },
+      "dateModified": "2026-12-11"
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Executar um LLM localmente nos deixa em conformidade com a LGPD ou o GDPR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Uma implantação local pode retirar um fornecedor de modelo e uma transferência da etapa de inferência, mas você ainda precisa de base legal, medidas de segurança, registros, avaliação de impacto quando cabível e um meio de atender às solicitações dos titulares."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O GDPR exige que dados pessoais fiquem na UE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O GDPR não exige localização de dados. O capítulo V (art. 44 a 50) permite transferências a países terceiros sob condições como decisão de adequação ou garantias adequadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Desde quando valem agora as regras de alto risco da Lei de IA da UE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pelo Regulamento (UE) 2026/1744, as obrigações de alto risco do anexo III valem a partir de 2 de dezembro de 2027 e as do anexo I a partir de 2 de agosto de 2028. As práticas proibidas valem desde 2 de fevereiro de 2025 e as obrigações de IA de uso geral desde 2 de agosto de 2025. Confirme no Jornal Oficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uma entidade coberta pela HIPAA pode usar um serviço de IA em nuvem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A HIPAA não proíbe. Um fornecedor que trata ePHI em seu nome é um associado e é exigido um contrato de associado; se o fornecedor o oferece depende do serviço e do contrato."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O SOC 2 é obrigatório por lei?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. É um marco de atestação do AICPA. Clientes ou parceiros podem pedir um relatório, mas nenhuma lei o exige."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os prazos de notificação de violações?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GDPR: notificar a autoridade de controle sem demora injustificada e, se possível, em 72 horas (art. 33). HIPAA: notificar os indivíduos afetados no máximo 60 dias após a descoberta. Outras leis, como a LGPD, fixam seus próprios prazos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E se precisarmos de escala em nuvem mas tivermos de atender ao GDPR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Veja nossa [comparação de GPUs em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr-2026) com provedores e as perguntas de transferência a fazer. Transferências e termos de operador ainda exigem avaliação jurídica."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "pt-BR",
+      "name": "Conformidade empresarial com LLMs locais",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GDPR e transferências",
+          "description": "O GDPR não exige localização de dados na UE; transferências a países terceiros precisam de base do capítulo V."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA e PHI",
+          "description": "A HIPAA exige salvaguardas para ePHI e contratos de associado para fornecedores que a tratam."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 e Lei de IA da UE",
+          "description": "SOC 2 é um marco de atestação, e a Lei de IA fixa deveres conforme o papel, com datas alteradas pelo Regulamento (UE) 2026/1744."
+        }
+      ]
+    }
+  },
+  "de": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "Enterprise Compliance für lokale LLMs: DSGVO, EU-KI-Verordnung, HIPAA und SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-de.webp",
+    "seoTitle": "Enterprise Compliance für lokale LLMs",
+    "intro": "Diese Seite ordnet die wichtigsten Rechts- und Prüfrahmen ein, die gelten, wenn ein Unternehmen ein LLM auf eigener Hardware betreibt: was jeder Rahmen sagt, was Gesetz und was Leitlinie ist und was sich durch einen lokalen Betrieb ändert. Es sind allgemeine Informationen, keine Rechtsberatung; klären Sie Ihren Fall mit qualifizierter Rechtsberatung und anhand der unten verlinkten Primärquellen.",
+    "metaDescription": "Was DSGVO, EU-KI-Verordnung, HIPAA, LGPD, PIPL und SOC 2 von lokalen LLMs verlangen, mit aktuellen Fristen der KI-Verordnung. Keine Rechtsberatung.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Ein LLM auf eigener Hardware zu betreiben, ändert, wer die Daten bei der Inferenz verarbeitet. Das macht einen Betrieb aber nicht von selbst rechtskonform: Rechtsgrundlage, Sicherheitsmaßnahmen, Dokumentation, Betroffenenrechte und Ihre Rolle nach der EU-KI-Verordnung gelten weiter. Diese Seite ist keine Rechtsberatung.**",
+    "audience": "Ingenieure und Compliance-Beauftragte, die Local LLMs in Produktionsumgebungen bereitstellen",
+    "readTime": "15 Min. Lesezeit",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "KI-Compliance",
+    "toc": [
+      {
+        "label": "Zusammenfassung",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "DSGVO",
+        "anchor": "#gdpr"
+      },
+      {
+        "label": "EU-KI-Verordnung",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD, PIPL und regionale Vorgaben",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "Lokaler Betrieb: was sich ändert",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Häufige Fragen zu Enterprise Compliance",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Weiterführende Ressourcen",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "Keine Rechtsberatung. Gesetze, Fristen und Leitlinien ändern sich und hängen von Branche, Land und Rolle ab; klären Sie Ihren Fall mit qualifizierter Rechtsberatung und den am Ende genannten Primärquellen.",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Ein LLM auf eigener Hardware kann einen Auftragsverarbeiter und eine Drittlandübermittlung aus dem Inferenzschritt entfernen, doch DSGVO, EU-KI-Verordnung, HIPAA und ähnliche Regeln gelten weiter für Nutzung, Absicherung, Protokollierung und Dokumentation des Systems."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Gesetze wie DSGVO und HIPAA regeln, was Sie mit personenbezogenen Daten tun, nicht wo das Modell läuft. Ein lokales Modell heißt: Prompts gehen an einen Server, den Sie kontrollieren, also steht ein externes Unternehmen weniger in der Kette. Sie brauchen trotzdem eine Rechtsgrundlage, Sicherheit, Nachweise und einen Weg, Anfragen von Personen zu beantworten."
+          }
+        ],
+        "items": [
+          "**DSGVO (Verordnung (EU) 2016/679):** gilt für die Verarbeitung personenbezogener Daten durch Verantwortliche und Auftragsverarbeiter in der EU und in bestimmten Fällen auch außerhalb (Art. 3). Sie verlangt nicht, dass Daten in der EU bleiben; Kapitel V (Art. 44-50) regelt die Bedingungen für Übermittlungen in Drittländer.",
+          "**EU-KI-Verordnung (Verordnung (EU) 2024/1689) in der Fassung der Verordnung (EU) 2026/1744:** Verbote bestimmter Praktiken gelten seit dem 2. Februar 2025, Pflichten für KI-Modelle mit allgemeinem Verwendungszweck seit dem 2. August 2025. Nach der Änderung gelten Hochrisiko-Pflichten nach Anhang III ab dem 2. Dezember 2027 und nach Anhang I ab dem 2. August 2028.",
+          "**HIPAA-Sicherheitsregel (45 CFR Part 164, Subpart C):** verpflichtet Covered Entities und Business Associates, elektronische geschützte Gesundheitsinformationen mit administrativen, physischen und technischen Schutzmaßnahmen auf Basis einer Risikoanalyse zu schützen.",
+          "**SOC 2** ist ein Prüfbericht des AICPA, kein Gesetz. Kunden können ihn verlangen; kein Gesetz schreibt ihn vor.",
+          "**Was ein lokaler Betrieb ändert:** Prompts gehen an ein Modell auf Hardware, die Sie kontrollieren, daher ist für die Inferenz kein separater Modellanbieter beteiligt. Rechtsgrundlage, Sicherheit, Datenschutz-Folgenabschätzungen, Verzeichnisse, Protokollierung und Ihre Rolle nach der KI-Verordnung bleiben Ihre Aufgabe.",
+          "**Bußgelder:** Art. 83 Abs. 5 DSGVO sieht für die schwersten Verstöße bis zu 20 Mio. EUR oder 4 % des weltweiten Jahresumsatzes vor (der höhere Betrag). Art. 99 der KI-Verordnung sieht für verbotene Praktiken bis zu 35 Mio. EUR oder 7 % vor."
+        ]
+      },
+      "gdpr": {
+        "id": "gdpr",
+        "title": "Was verlangt die DSGVO von einem LLM-Betrieb?",
+        "items": [
+          "**Anwendungsbereich (Art. 3):** Die DSGVO gilt für Verantwortliche und Auftragsverarbeiter mit Niederlassung in der EU und in bestimmten Fällen für Anbieter, die Personen in der EU Waren oder Dienstleistungen anbieten oder deren Verhalten beobachten.",
+          "**Übermittlungen (Art. 44-50):** Personenbezogene Daten dürfen nur unter den Bedingungen des Kapitels V in ein Drittland übermittelt werden, etwa mit Angemessenheitsbeschluss (Art. 45) oder geeigneten Garantien wie Standardvertragsklauseln (Art. 46). Ob ein Cloud-KI-Dienst eine Übermittlung einschließt, hängt von Anbieter, Region und Zugriffsmöglichkeiten ab.",
+          "**Auftragsverarbeitung (Art. 28):** Verarbeitet ein Dienstleister Daten in Ihrem Auftrag, ist ein schriftlicher Vertrag mit bestimmten Inhalten nötig.",
+          "**Sicherheit und Risiko (Art. 32, 35):** Sie müssen geeignete technische und organisatorische Maßnahmen treffen und bei voraussichtlich hohem Risiko eine Datenschutz-Folgenabschätzung durchführen.",
+          "**Betroffenenrechte (Art. 12-22):** Anfragen zu Auskunft, Löschung und weiteren Rechten sind unverzüglich, spätestens innerhalb eines Monats zu beantworten; die Frist kann bei Bedarf um bis zu zwei weitere Monate verlängert werden (Art. 12 Abs. 3).",
+          "**Datenpannen (Art. 33-34):** Melden Sie der Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden nach Kenntnis, es sei denn, die Verletzung führt voraussichtlich nicht zu einem Risiko; bei hohem Risiko sind auch die Betroffenen zu benachrichtigen.",
+          "**Bußgelder (Art. 83):** bis zu 20 Mio. EUR oder 4 % des weltweiten Jahresumsatzes bei Verstößen etwa gegen Grundsätze, Betroffenenrechte und Übermittlungen; bis zu 10 Mio. EUR oder 2 % bei mehreren anderen Pflichten."
+        ]
+      },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "Was verlangt die EU-KI-Verordnung und ab wann?",
+        "items": [
+          "**Stand:** Die Verordnung (EU) 2024/1689 ist am 1. August 2024 in Kraft getreten. Verbotene Praktiken (Art. 5) gelten seit dem 2. Februar 2025; Pflichten für KI-Modelle mit allgemeinem Verwendungszweck seit dem 2. August 2025.",
+          "**Digital-Omnibus:** Die Verordnung (EU) 2026/1744 ändert die KI-Verordnung. Nach dem Legislative Train des Europäischen Parlaments und Zusammenfassungen von Kanzleien wurde sie am 24. Juli 2026 im Amtsblatt veröffentlicht und ist am 27. Juli 2026 in Kraft getreten; prüfen Sie dies am Text des Amtsblatts.",
+          "**Neue Fristen nach der Änderung:** eigenständige Hochrisiko-Systeme nach Anhang III ab dem 2. Dezember 2027 statt 2. August 2026; in Produkte eingebettete Hochrisiko-Systeme nach Anhang I ab dem 2. August 2028; die Kennzeichnung KI-generierter Inhalte (Art. 50 Abs. 2) für vor dem 2. August 2026 in Verkehr gebrachte Systeme ist auf den 2. Dezember 2026 verschoben.",
+          "**Die Rolle entscheidet:** Die meisten Pflichten hängen davon ab, ob Sie Anbieter oder Betreiber sind, und von der Risikoklasse. Wer ein Open-Weight-Modell intern betreibt, ist meist Betreiber; ein eigenes KI-System in Verkehr zu bringen oder ein Hochrisiko-System wesentlich zu verändern, kann Sie zum Anbieter machen (Art. 25). Ordnen Sie jeden Anwendungsfall ein.",
+          "**Lokal befreit nicht:** Der Betrieb vor Ort hebt die Pflichten der KI-Verordnung nicht auf. Dokumentation, menschliche Aufsicht und Transparenz hängen am Anwendungsfall, nicht am Hosting-Ort.",
+          "**Bußgelder (Art. 99):** bis zu 35 Mio. EUR oder 7 % des weltweiten Jahresumsatzes bei verbotenen Praktiken; bis zu 15 Mio. EUR oder 3 % bei den meisten anderen Pflichten."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "Was verlangt HIPAA, wenn PHI in ein LLM gelangt?",
+        "items": [
+          "**Wer erfasst ist:** Covered Entities (Krankenversicherungen, Clearingstellen, die meisten Leistungserbringer) und ihre Business Associates (45 CFR 160.103).",
+          "**Sicherheitsregel (45 CFR 164.302-164.318):** verlangt administrative, physische und technische Schutzmaßnahmen für elektronische PHI auf Grundlage einer dokumentierten Risikoanalyse (164.308(a)(1)(ii)(A)). Einige Vorgaben sind \"addressable\": Sie müssen sie prüfen und umsetzen, eine gleichwertige Alternative wählen oder begründen, warum nicht.",
+          "**Cloud ist nicht verboten:** Laut HHS-Leitfaden zu Cloud Computing ist ein Cloud-Anbieter, der ePHI für eine Covered Entity erstellt, empfängt, speichert oder übermittelt, ein Business Associate und braucht einen Business Associate Agreement (164.502(e), 164.504(e)). Ob ein bestimmter KI-Anbieter für einen bestimmten Dienst einen solchen anbietet, hängt von Anbieter und Vertrag ab.",
+          "**Audit Controls (164.312(b)):** Systeme mit ePHI brauchen Mechanismen zur Aufzeichnung und Prüfung von Aktivitäten. Prompt- und Ausgabeprotokolle eines internen LLM, das PHI berührt, gehören in Ihre eigene Risikoanalyse.",
+          "**Meldung von Verletzungen (164.400-164.414):** Betroffene sind unverzüglich, spätestens 60 Tage nach Entdeckung zu benachrichtigen. Die Stufen der zivilrechtlichen Strafen stehen in 45 CFR 160.404 und werden an die Inflation angepasst; aktuelle Beträge nennt HHS."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "Was ergänzen LGPD, PIPL und regionale Vorgaben?",
+        "items": [
+          "**Brasilien, LGPD (Lei 13.709/2018):** durchgesetzt von der ANPD; internationale Übermittlungen sind in Art. 33-36 geregelt; Verwaltungsbußgelder betragen bis zu 2 % des Umsatzes in Brasilien, begrenzt auf 50 Mio. BRL je Verstoß (Art. 52).",
+          "**China, PIPL (in Kraft seit 1. November 2021):** die grenzüberschreitende Bereitstellung personenbezogener Daten setzt eine Grundlage wie Sicherheitsbewertung, Zertifizierung oder Standardvertrag voraus (Art. 38); Bußgelder können bis zu 50 Mio. RMB oder 5 % des Vorjahresumsatzes erreichen (Art. 66). Datensicherheitsgesetz und Cybersicherheitsgesetz gelten für viele Einsätze zusätzlich.",
+          "**Deutschland und DACH:** Neben DSGVO und Bundesdatenschutzgesetz veröffentlicht das BSI Orientierungshilfen wie IT-Grundschutz und den Kriterienkatalog C5 für Cloud-Dienste. Das sind Leitlinien und Prüfstandards, keine Gesetze; prüfen Sie, ob eine verbindliche Vorgabe für Sie gilt.",
+          "**Weitere Rechtsordnungen:** viele Länder haben vergleichbare Datenschutzgesetze, etwa Korea (PIPA), Saudi-Arabien (PDPL) und die VAE (Federal Decree-Law 45/2021). Maßgeblich ist das Recht, das für die Personen gilt, deren Daten Sie verarbeiten."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "Was ist SOC 2 und ist es Pflicht?",
+        "items": [
+          "**Was es ist:** Ein SOC-2-Bericht ist eine unabhängige Bestätigung eines Wirtschaftsprüfers (CPA) zu Kontrollen entlang der AICPA Trust Services Criteria (Sicherheit, Verfügbarkeit, Verarbeitungsintegrität, Vertraulichkeit, Datenschutz). Er ist kein Gesetz, und keine Behörde stellt ein Zertifikat aus.",
+          "**Typ I und Typ II:** Typ I betrachtet die Ausgestaltung der Kontrollen zu einem Stichtag; Typ II die Wirksamkeit über einen mit dem Prüfer vereinbarten Zeitraum. Das AICPA schreibt keinen festen Mindestzeitraum vor.",
+          "**Umfang:** Der SOC-2-Bericht eines Anbieters deckt die Systeme des Anbieters ab, nicht Ihre. Ein lokaler LLM-Server liegt in Ihrem eigenen Prüfumfang; Zugriffskontrolle, Änderungsmanagement und Protokollierung werden zu Ihren Nachweisen."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "Was ändert ein lokaler Betrieb und was bleibt Ihre Aufgabe?",
+        "items": [
+          "**Was sich ändern kann:** Läuft die Inferenz auf Hardware, die Sie kontrollieren, müssen Prompts und Ausgaben nicht an einen separaten Modellanbieter gehen. Das kann für diesen Schritt ein Auftragsverarbeitungsverhältnis (DSGVO Art. 28), eine Drittlandübermittlung und einen Business Associate Agreement entfallen lassen.",
+          "**Was sich nicht ändert:** Rechtsgrundlage, Zweckbindung, Datenminimierung, Speicherbegrenzung, Betroffenenrechte, Folgenabschätzungen, Absicherung des Hosts und Ihre Rolle nach der KI-Verordnung. Chatverläufe, Protokolle und Vektorspeicher können personenbezogene Daten enthalten und müssen von Lösch- und Auskunftsanfragen erfasst werden.",
+          "**Ränder prüfen:** Telemetrie, Update-Prüfungen, Websuche- oder Tool-Plugins, Cloud-Backups und gehostete Observability können Daten vom Rechner senden. Wenn Sie das Modell an einem Netzwerkport bereitstellen (etwa durch Binden an 0.0.0.0), hat die API in vielen Laufzeitumgebungen standardmäßig keine Authentifizierung: richten Sie zuerst Authentifizierung und Netzwerkkontrollen ein.",
+          "**Nachweise führen:** ein Verzeichnis von Verarbeitungstätigkeiten (Art. 30), ein Inventar von Modellen und Versionen, Zugriffs- und Änderungsprotokolle sowie ein Aufbewahrungsplan unterstützen Prüfungen in allen genannten Rahmen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Compliance-Fehler",
+        "items": [
+          "**\"Lokal\" mit \"konform\" gleichsetzen.** Der Hosting-Ort ist ein Faktor; Rechtsgrundlage, Sicherheit und Dokumentation sind eigene Pflichten.",
+          "**Gespeichertes vergessen.** Prompt-Protokolle, Chatverläufe und Embeddings können personenbezogene Daten sein, daher müssen Lösch- und Auskunftsanfragen sie erreichen.",
+          "**Rollenanalyse nach der KI-Verordnung überspringen.** Pflichten von Anbieter und Betreiber unterscheiden sich; entscheiden Sie je Anwendungsfall und prüfen Sie die geänderten Fristen.",
+          "**Das SOC 2 eines Anbieters als eigenes verwenden.** Es deckt die Systeme des Anbieters ab; Ihr Betrieb braucht eigene Kontrollen und Nachweise.",
+          "**Kein Prozess für Datenpannen.** DSGVO und HIPAA setzen Meldefristen; legen Sie Rollen und Kontakte vor einem Vorfall fest."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Häufige Fragen zu Enterprise Compliance",
+        "faqs": [
+          {
+            "q": "Macht der lokale Betrieb eines LLM uns DSGVO-konform?",
+            "a": "Nein. Ein lokaler Betrieb kann für den Inferenzschritt einen Modellanbieter und eine Übermittlung entfallen lassen, doch Sie brauchen weiterhin eine Rechtsgrundlage, Sicherheitsmaßnahmen, Verzeichnisse, wo nötig eine Folgenabschätzung und einen Weg, Anfragen Betroffener zu beantworten."
+          },
+          {
+            "q": "Verlangt die DSGVO, dass personenbezogene Daten in der EU bleiben?",
+            "a": "Nein. Die DSGVO verlangt keine Datenlokalisierung. Kapitel V (Art. 44-50) erlaubt Übermittlungen in Drittländer unter Bedingungen wie einem Angemessenheitsbeschluss oder geeigneten Garantien."
+          },
+          {
+            "q": "Ab wann gelten die Hochrisiko-Regeln der EU-KI-Verordnung jetzt?",
+            "a": "Nach der Verordnung (EU) 2026/1744 gelten Hochrisiko-Pflichten nach Anhang III ab dem 2. Dezember 2027 und nach Anhang I ab dem 2. August 2028. Verbotene Praktiken gelten seit dem 2. Februar 2025, Pflichten für KI mit allgemeinem Verwendungszweck seit dem 2. August 2025. Prüfen Sie dies am Amtsblatt."
+          },
+          {
+            "q": "Darf eine HIPAA-Covered-Entity einen Cloud-KI-Dienst nutzen?",
+            "a": "HIPAA verbietet das nicht. Ein Anbieter, der ePHI in Ihrem Auftrag verarbeitet, ist Business Associate, und ein Business Associate Agreement ist erforderlich; ob ein Anbieter einen anbietet, hängt von Dienst und Vertrag ab."
+          },
+          {
+            "q": "Ist SOC 2 gesetzlich vorgeschrieben?",
+            "a": "Nein. Es ist ein Attestierungsrahmen des AICPA. Kunden oder Partner können einen Bericht verlangen, aber kein Gesetz schreibt ihn vor."
+          },
+          {
+            "q": "Welche Meldefristen gelten bei Datenpannen?",
+            "a": "DSGVO: Meldung an die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden (Art. 33). HIPAA: Benachrichtigung der Betroffenen spätestens 60 Tage nach Entdeckung. Andere Gesetze setzen eigene Fristen."
+          },
+          {
+            "q": "Was, wenn wir Cloud-Skalierung brauchen, aber die DSGVO einhalten müssen?",
+            "a": "Siehe unseren [Vergleich von EU-Cloud-GPUs](/de/local-llms/eu-cloud-gpu-gdpr-2026) mit Anbietern und den Fragen zur Übermittlung. Übermittlungen und Auftragsverarbeitung brauchen weiterhin eine rechtliche Prüfung."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterführende Ressourcen",
+        "items": [
+          "[Warum Unternehmensorganisationen Local LLMs verwenden](/de/local-llms/why-enterprises-use-local-llms) -- Geschäftsfall.",
+          "[On-Prem Air-Gapped Local LLM](/de/local-llms/on-prem-air-gapped-local-llm) -- Maximale Sicherheit für klassifizierte Daten.",
+          "[Scaling Local LLMs Enterprise](/de/local-llms/scaling-local-llms-enterprise) -- Produktionsdeployment mit Compliance-Kontrollen.",
+          "[Local LLM Security & Privacy Checklist](/de/local-llms/local-llm-security-privacy-checklist) -- Compliance-Überprüfungsschritte.",
+          "[SOC 2 & ISO 27001: Audit-Bereitschaft für selbst gehostete LLMs](/de/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- vertiefende Betrachtung der Trust Services Criteria und Annex-A-Kontrollen.",
+          "[Datenresidenz & souveräne KI: DSGVO-konforme Enterprise-LLM-Bereitstellung](/de/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems-II-Risiko und ein Entscheidungsrahmen für multinationale Bereitstellungen."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Enterprise Compliance für lokale LLMs",
+      "description": "Was DSGVO, EU-KI-Verordnung, HIPAA, LGPD, PIPL und SOC 2 von lokalen LLMs verlangen, mit aktuellen Fristen der KI-Verordnung. Keine Rechtsberatung.",
+      "url": "https://www.promptquorum.com/de/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Macht der lokale Betrieb eines LLM uns DSGVO-konform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Ein lokaler Betrieb kann für den Inferenzschritt einen Modellanbieter und eine Übermittlung entfallen lassen, doch Sie brauchen weiterhin eine Rechtsgrundlage, Sicherheitsmaßnahmen, Verzeichnisse, wo nötig eine Folgenabschätzung und einen Weg, Anfragen Betroffener zu beantworten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verlangt die DSGVO, dass personenbezogene Daten in der EU bleiben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die DSGVO verlangt keine Datenlokalisierung. Kapitel V (Art. 44-50) erlaubt Übermittlungen in Drittländer unter Bedingungen wie einem Angemessenheitsbeschluss oder geeigneten Garantien."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ab wann gelten die Hochrisiko-Regeln der EU-KI-Verordnung jetzt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nach der Verordnung (EU) 2026/1744 gelten Hochrisiko-Pflichten nach Anhang III ab dem 2. Dezember 2027 und nach Anhang I ab dem 2. August 2028. Verbotene Praktiken gelten seit dem 2. Februar 2025, Pflichten für KI mit allgemeinem Verwendungszweck seit dem 2. August 2025. Prüfen Sie dies am Amtsblatt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf eine HIPAA-Covered-Entity einen Cloud-KI-Dienst nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAA verbietet das nicht. Ein Anbieter, der ePHI in Ihrem Auftrag verarbeitet, ist Business Associate, und ein Business Associate Agreement ist erforderlich; ob ein Anbieter einen anbietet, hängt von Dienst und Vertrag ab."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist SOC 2 gesetzlich vorgeschrieben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Es ist ein Attestierungsrahmen des AICPA. Kunden oder Partner können einen Bericht verlangen, aber kein Gesetz schreibt ihn vor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Meldefristen gelten bei Datenpannen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DSGVO: Meldung an die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden (Art. 33). HIPAA: Benachrichtigung der Betroffenen spätestens 60 Tage nach Entdeckung. Andere Gesetze setzen eigene Fristen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was, wenn wir Cloud-Skalierung brauchen, aber die DSGVO einhalten müssen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siehe unseren [Vergleich von EU-Cloud-GPUs](/de/local-llms/eu-cloud-gpu-gdpr-2026) mit Anbietern und den Fragen zur Übermittlung. Übermittlungen und Auftragsverarbeitung brauchen weiterhin eine rechtliche Prüfung."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Enterprise Compliance für lokale LLMs",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DSGVO und Übermittlungen",
+          "description": "Die DSGVO verlangt keine Datenlokalisierung in der EU; Übermittlungen in Drittländer brauchen eine Grundlage nach Kapitel V."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA und PHI",
+          "description": "HIPAA verlangt Schutzmaßnahmen für ePHI und Business Associate Agreements für Anbieter, die sie verarbeiten."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 und EU-KI-Verordnung",
+          "description": "SOC 2 ist ein Attestierungsrahmen, und die KI-Verordnung setzt rollenbasierte Pflichten mit durch die Verordnung (EU) 2026/1744 geänderten Fristen."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "Conformité en entreprise pour les LLM locaux : RGPD, règlement européen sur l'IA, HIPAA et SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-fr.webp",
+    "seoTitle": "Conformité entreprise des LLM locaux",
+    "intro": "Cette page présente les principaux cadres juridiques et d'audit applicables quand une entreprise exécute un LLM sur son propre matériel : ce que dit chacun, ce qui relève de la loi ou de simples recommandations, et ce que change un déploiement local. Ce sont des informations générales, pas un avis juridique ; vérifiez votre situation avec un conseil qualifié et les sources primaires indiquées ci-dessous.",
+    "metaDescription": "Ce que le RGPD, le règlement européen sur l'IA, HIPAA, la LGPD, la PIPL et SOC 2 demandent à un LLM local, avec les dates à jour. Pas un avis juridique.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Exécuter un LLM sur du matériel que vous contrôlez change qui traite les données pendant l'inférence, mais cela ne rend pas à lui seul un déploiement conforme : base légale, mesures de sécurité, documentation, droits des personnes et votre rôle au titre du règlement européen sur l'IA continuent de s'appliquer. Cette page est une information générale, pas un avis juridique.**",
+    "audience": "Ingénieurs déploient Local LLMs dans des environnements de production ou d'entreprise",
+    "readTime": "12 min de lecture",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "conformité IA",
+    "toc": [
+      {
+        "label": "Points clés",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "RGPD",
+        "anchor": "#gdpr"
+      },
+      {
+        "label": "Règlement européen sur l'IA",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD, PIPL et règles régionales",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "Déploiement local : ce qui change",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Questions courantes sur la conformité d'entreprise",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lectures associées",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "Pas un avis juridique. Les lois, dates et recommandations évoluent et dépendent de votre secteur, de votre pays et de votre rôle ; vérifiez avec un conseil qualifié et les sources primaires listées à la fin.",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Exécuter un LLM sur votre propre matériel peut retirer un sous-traitant et un transfert hors UE de l'étape d'inférence, mais le RGPD, le règlement sur l'IA, HIPAA et des règles similaires s'appliquent toujours à l'usage, à la sécurisation, à la journalisation et à la documentation du système."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Des lois comme le RGPD et HIPAA encadrent ce que vous faites des données personnelles, pas l'endroit où tourne le modèle. Un modèle local signifie que les prompts vont vers un serveur que vous contrôlez, donc une entreprise externe de moins dans la chaîne. Il vous faut toujours une base légale, de la sécurité, des registres et un moyen de répondre aux demandes des personnes."
+          }
+        ],
+        "items": [
+          "**RGPD (règlement (UE) 2016/679) :** s'applique au traitement de données personnelles par des responsables de traitement et sous-traitants dans l'UE et, dans certains cas, hors de l'UE (art. 3). Il n'impose pas que les données restent dans l'UE ; le chapitre V (art. 44 à 50) fixe les conditions des transferts vers des pays tiers.",
+          "**Règlement européen sur l'IA (règlement (UE) 2024/1689), modifié par le règlement (UE) 2026/1744 :** les interdictions de certaines pratiques s'appliquent depuis le 2 février 2025 et les obligations pour les modèles d'IA à usage général depuis le 2 août 2025. Après la modification, les obligations des systèmes à haut risque de l'annexe III s'appliquent à partir du 2 décembre 2027 et celles de l'annexe I à partir du 2 août 2028.",
+          "**Règle de sécurité HIPAA (45 CFR Part 164, Subpart C) :** impose aux entités couvertes et à leurs associés de protéger les informations de santé électroniques par des mesures administratives, physiques et techniques fondées sur une analyse de risques.",
+          "**SOC 2** est un rapport d'attestation de l'AICPA, pas une loi. Des clients peuvent le demander ; aucune loi ne l'impose.",
+          "**Ce que change un déploiement local :** les prompts vont vers un modèle sur du matériel que vous contrôlez, donc aucun fournisseur de modèle distinct n'intervient dans l'inférence. Base légale, sécurité, analyses d'impact, registres, journalisation et votre rôle au titre du règlement sur l'IA restent de votre responsabilité.",
+          "**Amendes :** l'art. 83, par. 5 du RGPD prévoit jusqu'à 20 millions EUR ou 4 % du chiffre d'affaires annuel mondial (le montant le plus élevé) pour les infractions les plus graves. L'art. 99 du règlement sur l'IA prévoit jusqu'à 35 millions EUR ou 7 % pour les pratiques interdites."
+        ]
+      },
+      "gdpr": {
+        "id": "gdpr",
+        "title": "Que demande le RGPD à un déploiement de LLM ?",
+        "items": [
+          "**Champ d'application (art. 3) :** le RGPD s'applique aux responsables de traitement et sous-traitants établis dans l'UE et, dans des cas définis, à ceux qui offrent des biens ou services à des personnes dans l'UE ou suivent leur comportement.",
+          "**Transferts (art. 44 à 50) :** des données personnelles ne peuvent être transférées vers un pays tiers que dans les conditions du chapitre V, par exemple une décision d'adéquation (art. 45) ou des garanties appropriées comme les clauses contractuelles types (art. 46). Qu'un service d'IA en nuage implique ou non un transfert dépend du fournisseur, de la région et des personnes pouvant accéder aux données.",
+          "**Contrats de sous-traitance (art. 28) :** si un prestataire traite des données personnelles pour votre compte, un contrat écrit comportant des clauses précises est requis.",
+          "**Sécurité et risque (art. 32, 35) :** vous devez appliquer des mesures techniques et organisationnelles appropriées et réaliser une analyse d'impact lorsque le traitement est susceptible d'engendrer un risque élevé.",
+          "**Droits des personnes (art. 12 à 22) :** vous devez répondre aux demandes d'accès, d'effacement et autres sans retard injustifié et, en tout état de cause, dans un délai d'un mois, prorogeable de deux mois supplémentaires si nécessaire (art. 12, par. 3).",
+          "**Violations (art. 33 et 34) :** notifiez l'autorité de contrôle dans les meilleurs délais et, si possible, dans les 72 heures après en avoir pris connaissance, sauf si la violation n'est pas susceptible d'engendrer un risque ; informez les personnes si le risque est élevé.",
+          "**Amendes (art. 83) :** jusqu'à 20 millions EUR ou 4 % du chiffre d'affaires annuel mondial pour des infractions comme les principes de base, les droits des personnes et les transferts ; jusqu'à 10 millions EUR ou 2 % pour plusieurs autres obligations."
+        ]
+      },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "Que demande le règlement européen sur l'IA, et à partir de quand ?",
+        "items": [
+          "**Situation :** le règlement (UE) 2024/1689 est entré en vigueur le 1er août 2024. Les pratiques interdites (art. 5) s'appliquent depuis le 2 février 2025 ; les obligations pour les modèles d'IA à usage général depuis le 2 août 2025.",
+          "**Omnibus numérique :** le règlement (UE) 2026/1744 modifie le règlement sur l'IA. Selon le Legislative Train du Parlement européen et des synthèses de cabinets d'avocats, il a été publié au Journal officiel le 24 juillet 2026 et est entré en vigueur le 27 juillet 2026 ; vérifiez sur le texte du Journal officiel.",
+          "**Nouvelles dates après la modification :** systèmes à haut risque autonomes de l'annexe III à partir du 2 décembre 2027 au lieu du 2 août 2026 ; systèmes à haut risque intégrés à des produits de l'annexe I à partir du 2 août 2028 ; le marquage des contenus générés par IA (art. 50, par. 2) pour les systèmes mis sur le marché avant le 2 août 2026 est reporté au 2 décembre 2026.",
+          "**Le rôle compte :** la plupart des obligations dépendent de votre qualité de fournisseur ou de déployeur et de la classe de risque. Une entreprise qui exécute en interne un modèle à poids ouverts est généralement déployeur, mais mettre sur le marché son propre système d'IA ou modifier substantiellement un système à haut risque peut faire de vous un fournisseur (art. 25). Classez chaque cas d'usage.",
+          "**Le local n'exonère pas :** exécuter un modèle sur site ne supprime pas les obligations du règlement sur l'IA. Documentation, contrôle humain et transparence se rattachent au cas d'usage, pas au lieu d'hébergement.",
+          "**Amendes (art. 99) :** jusqu'à 35 millions EUR ou 7 % du chiffre d'affaires annuel mondial pour les pratiques interdites ; jusqu'à 15 millions EUR ou 3 % pour la plupart des autres obligations."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "Que demande HIPAA quand des PHI arrivent dans un LLM ?",
+        "items": [
+          "**Qui est concerné :** les entités couvertes (régimes d'assurance santé, chambres de compensation, la plupart des prestataires de soins) et leurs associés (45 CFR 160.103).",
+          "**Règle de sécurité (45 CFR 164.302 à 164.318) :** exige des mesures administratives, physiques et techniques pour les ePHI, fondées sur une analyse de risques documentée (164.308(a)(1)(ii)(A)). Certaines spécifications sont « addressable » : vous devez les évaluer et les mettre en oeuvre, ou retenir une alternative équivalente, ou documenter pourquoi pas.",
+          "**Le nuage n'est pas interdit :** selon le guide du HHS sur l'informatique en nuage, un fournisseur qui crée, reçoit, conserve ou transmet des ePHI pour une entité couverte est un associé et requiert un contrat d'associé (164.502(e), 164.504(e)). Qu'un fournisseur d'IA en propose un pour un service donné dépend du fournisseur et du contrat.",
+          "**Contrôles d'audit (164.312(b)) :** les systèmes qui détiennent ou utilisent des ePHI doivent permettre d'enregistrer et d'examiner l'activité. Les journaux de prompts et de sorties d'un LLM interne touchant des PHI relèvent de votre propre analyse de risques.",
+          "**Notification des violations (164.400 à 164.414) :** les personnes concernées doivent être informées sans retard déraisonnable et au plus tard 60 jours après la découverte. Les niveaux de sanctions civiles figurent à 45 CFR 160.404 et sont ajustés à l'inflation ; consultez le HHS pour les montants actuels."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "Qu'ajoutent la LGPD, la PIPL et les règles régionales ?",
+        "items": [
+          "**Brésil, LGPD (Lei 13.709/2018) :** appliquée par l'ANPD ; les transferts internationaux sont régis par les art. 33 à 36 ; les sanctions administratives vont jusqu'à 2 % du chiffre d'affaires au Brésil, plafonnées à 50 millions BRL par infraction (art. 52).",
+          "**Chine, PIPL (en vigueur depuis le 1er novembre 2021) :** la fourniture transfrontalière de données personnelles requiert une base telle qu'une évaluation de sécurité, une certification ou un contrat type (art. 38) ; les amendes peuvent atteindre 50 millions RMB ou 5 % du chiffre d'affaires de l'année précédente (art. 66). La loi sur la sécurité des données et la loi sur la cybersécurité s'appliquent aussi à de nombreux déploiements.",
+          "**France :** la CNIL publie des recommandations sur l'IA et les données personnelles, notamment pour les données professionnelles sensibles (financières, médicales, juridiques). Ce sont des recommandations, pas des lois ; vérifiez si une règle contraignante s'applique à vous.",
+          "**Autres juridictions :** de nombreux pays ont des lois comparables de protection des données, par exemple la Corée (PIPA), l'Arabie saoudite (PDPL) et les Émirats (Federal Decree-Law 45/2021). Le droit pertinent est celui qui s'applique aux personnes dont vous traitez les données."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "Qu'est-ce que SOC 2 et est-ce obligatoire ?",
+        "items": [
+          "**Ce que c'est :** un rapport SOC 2 est une attestation indépendante d'un expert-comptable (CPA) sur des contrôles liés aux critères Trust Services de l'AICPA (sécurité, disponibilité, intégrité du traitement, confidentialité, vie privée). Ce n'est pas une loi et aucun régulateur ne délivre de certificat.",
+          "**Type I et Type II :** le Type I couvre la conception des contrôles à une date donnée ; le Type II leur efficacité opérationnelle sur une période convenue avec l'auditeur. L'AICPA ne prescrit pas de durée minimale fixe.",
+          "**Périmètre :** le rapport SOC 2 d'un fournisseur couvre les systèmes du fournisseur, pas les vôtres. Un serveur LLM local est dans votre propre périmètre d'audit : contrôle d'accès, gestion des changements et journalisation deviennent vos preuves."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "Que change un déploiement local, et que reste-t-il à votre charge ?",
+        "items": [
+          "**Ce qui peut changer :** avec une inférence sur du matériel que vous contrôlez, prompts et sorties n'ont pas à aller chez un fournisseur de modèle distinct. Cela peut supprimer, pour cette étape, une relation de sous-traitance (RGPD art. 28), un transfert vers un pays tiers et un contrat d'associé.",
+          "**Ce qui ne change pas :** base légale, limitation des finalités, minimisation, durée de conservation, droits des personnes, analyses d'impact, sécurité de l'hôte et votre rôle au titre du règlement sur l'IA. Historiques de discussion, journaux et bases vectorielles peuvent contenir des données personnelles et doivent être couverts par les demandes d'effacement et d'accès.",
+          "**Vérifiez les bords :** télémétrie, vérification des mises à jour, plugins de recherche web ou d'outils, sauvegardes en nuage et observabilité hébergée peuvent envoyer des données hors de la machine. Si vous exposez le modèle sur un port réseau (par exemple en le liant à 0.0.0.0), l'API n'a par défaut aucune authentification dans de nombreux environnements : mettez d'abord en place authentification et contrôles réseau.",
+          "**Tenez des registres :** un registre des traitements (art. 30), un inventaire des modèles et versions, des journaux d'accès et de modification et un calendrier de conservation facilitent les audits dans tous les cadres ci-dessus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs de conformité fréquentes",
+        "items": [
+          "**Confondre « local » et « conforme ».** Le lieu d'hébergement est un facteur ; base légale, sécurité et documentation sont des obligations distinctes.",
+          "**Oublier ce qui est stocké.** Journaux de prompts, historiques et embeddings peuvent être des données personnelles : les demandes d'effacement et d'accès doivent les atteindre.",
+          "**Sauter l'analyse du rôle au titre du règlement sur l'IA.** Les obligations du fournisseur et du déployeur diffèrent ; décidez par cas d'usage et revérifiez les dates modifiées.",
+          "**Réutiliser le SOC 2 d'un fournisseur comme le vôtre.** Il couvre les systèmes du fournisseur ; votre déploiement exige ses propres contrôles et preuves.",
+          "**Pas de processus en cas de violation.** Le RGPD et HIPAA fixent des délais de notification ; définissez rôles et contacts avant un incident."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Questions courantes sur la conformité d'entreprise",
+        "faqs": [
+          {
+            "q": "Exécuter un LLM en local nous rend-il conformes au RGPD ?",
+            "a": "Non. Un déploiement local peut retirer un fournisseur de modèle et un transfert de l'étape d'inférence, mais il faut toujours une base légale, des mesures de sécurité, des registres, une analyse d'impact si nécessaire et un moyen de répondre aux demandes des personnes."
+          },
+          {
+            "q": "Le RGPD exige-t-il que les données personnelles restent dans l'UE ?",
+            "a": "Non. Le RGPD n'impose pas de localisation des données. Le chapitre V (art. 44 à 50) autorise les transferts vers des pays tiers sous conditions, comme une décision d'adéquation ou des garanties appropriées."
+          },
+          {
+            "q": "À partir de quand les règles à haut risque du règlement européen sur l'IA s'appliquent-elles ?",
+            "a": "Selon le règlement (UE) 2026/1744, les obligations à haut risque de l'annexe III s'appliquent à partir du 2 décembre 2027 et celles de l'annexe I à partir du 2 août 2028. Les pratiques interdites s'appliquent depuis le 2 février 2025 et les obligations pour l'IA à usage général depuis le 2 août 2025. Vérifiez sur le Journal officiel."
+          },
+          {
+            "q": "Une entité couverte par HIPAA peut-elle utiliser un service d'IA en nuage ?",
+            "a": "HIPAA ne l'interdit pas. Un fournisseur qui traite des ePHI pour votre compte est un associé et un contrat d'associé est requis ; qu'un fournisseur en propose un dépend du service et du contrat."
+          },
+          {
+            "q": "SOC 2 est-il obligatoire par la loi ?",
+            "a": "Non. C'est un cadre d'attestation de l'AICPA. Des clients ou partenaires peuvent demander un rapport, mais aucune loi ne l'impose."
+          },
+          {
+            "q": "Quels sont les délais de notification des violations ?",
+            "a": "RGPD : notifier l'autorité de contrôle dans les meilleurs délais et si possible sous 72 heures (art. 33). HIPAA : informer les personnes concernées au plus tard 60 jours après la découverte. D'autres lois fixent leurs propres délais."
+          },
+          {
+            "q": "Et si nous avons besoin d'échelle en nuage tout en respectant le RGPD ?",
+            "a": "Consultez notre [comparatif des GPU en nuage dans l'UE](/fr/local-llms/eu-cloud-gpu-gdpr-2026) pour les fournisseurs et les questions de transfert à poser. Transferts et clauses de sous-traitance exigent toujours une analyse juridique."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lectures connexes",
+        "items": [
+          "[Pourquoi les entreprises utilisent les Local LLMs](/fr/local-llms/why-enterprises-use-local-llms) -- Cas d'usage commercial.",
+          "[Local LLM Air-Gappé On-Prem](/fr/local-llms/on-prem-air-gapped-local-llm) -- Sécurité maximale pour données classifiées.",
+          "[Mise à l'échelle des Local LLMs Entreprise](/fr/local-llms/scaling-local-llms-enterprise) -- Déploiement en production avec contrôles de conformité.",
+          "[Liste de contrôle Sécurité & Confidentialité Local LLM](/fr/local-llms/local-llm-security-privacy-checklist) -- Étapes de vérification de conformité.",
+          "[SOC 2 et ISO 27001 : préparer un déploiement de LLM auto-hébergé](/fr/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- approfondissement des Trust Services Criteria et des contrôles Annex A.",
+          "[Résidence des données et IA souveraine : déploiement de LLM d'entreprise sous RGPD/UE](/fr/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- exposition Schrems II et cadre de décision pour les déploiements multinationaux."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Conformité entreprise des LLM locaux",
+      "description": "Ce que le RGPD, le règlement européen sur l'IA, HIPAA, la LGPD, la PIPL et SOC 2 demandent à un LLM local, avec les dates à jour. Pas un avis juridique.",
+      "url": "https://www.promptquorum.com/fr/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Exécuter un LLM en local nous rend-il conformes au RGPD ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Un déploiement local peut retirer un fournisseur de modèle et un transfert de l'étape d'inférence, mais il faut toujours une base légale, des mesures de sécurité, des registres, une analyse d'impact si nécessaire et un moyen de répondre aux demandes des personnes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le RGPD exige-t-il que les données personnelles restent dans l'UE ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Le RGPD n'impose pas de localisation des données. Le chapitre V (art. 44 à 50) autorise les transferts vers des pays tiers sous conditions, comme une décision d'adéquation ou des garanties appropriées."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À partir de quand les règles à haut risque du règlement européen sur l'IA s'appliquent-elles ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selon le règlement (UE) 2026/1744, les obligations à haut risque de l'annexe III s'appliquent à partir du 2 décembre 2027 et celles de l'annexe I à partir du 2 août 2028. Les pratiques interdites s'appliquent depuis le 2 février 2025 et les obligations pour l'IA à usage général depuis le 2 août 2025. Vérifiez sur le Journal officiel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Une entité couverte par HIPAA peut-elle utiliser un service d'IA en nuage ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAA ne l'interdit pas. Un fournisseur qui traite des ePHI pour votre compte est un associé et un contrat d'associé est requis ; qu'un fournisseur en propose un dépend du service et du contrat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SOC 2 est-il obligatoire par la loi ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. C'est un cadre d'attestation de l'AICPA. Des clients ou partenaires peuvent demander un rapport, mais aucune loi ne l'impose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels sont les délais de notification des violations ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RGPD : notifier l'autorité de contrôle dans les meilleurs délais et si possible sous 72 heures (art. 33). HIPAA : informer les personnes concernées au plus tard 60 jours après la découverte. D'autres lois fixent leurs propres délais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et si nous avons besoin d'échelle en nuage tout en respectant le RGPD ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consultez notre [comparatif des GPU en nuage dans l'UE](/fr/local-llms/eu-cloud-gpu-gdpr-2026) pour les fournisseurs et les questions de transfert à poser. Transferts et clauses de sous-traitance exigent toujours une analyse juridique."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Conformité entreprise des LLM locaux",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RGPD et transferts",
+          "description": "Le RGPD n'impose pas de localisation des données dans l'UE ; les transferts vers des pays tiers exigent une base du chapitre V."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA et PHI",
+          "description": "HIPAA exige des mesures de protection des ePHI et des contrats d'associé pour les prestataires qui les traitent."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 et règlement européen sur l'IA",
+          "description": "SOC 2 est un cadre d'attestation, et le règlement sur l'IA fixe des obligations selon le rôle, avec des dates modifiées par le règlement (UE) 2026/1744."
+        }
+      ]
+    }
+  },
+  "ja": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "ローカルLLMのエンタープライズ・コンプライアンス:GDPR、EU AI法、HIPAA、SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-ja.webp",
+    "seoTitle": "ローカルLLMのコンプライアンス",
+    "intro": "自社ハードウェアでLLMを動かす企業に関わる主な法的枠組みと監査枠組みを整理します。各枠組みの内容、法律とガイドラインの区別、ローカル運用で何が変わるかを扱います。一般的な情報であり法的助言ではありません。個別の状況は専門家と、下記の一次情報で確認してください。",
+    "metaDescription": "GDPR、EU AI法、HIPAA、LGPD、PIPL、SOC 2がローカルLLMに求めること。EU AI法の最新日程付き。法的助言ではありません。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**自社で管理するハードウェアでLLMを動かすと、推論時にデータを処理する主体は変わりますが、それだけで適合が成立するわけではありません。適法性の根拠、安全管理措置、文書化、本人の権利、EU AI法上の立場は引き続き問われます。本ページは一般的な情報であり、法的助言ではありません。**",
+    "audience": "エンタープライズLocal LLMs本番環境を展開するエンジニア",
+    "readTime": "13分で読める",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "AIコンプライアンス",
+    "toc": [
+      {
+        "label": "重要ポイント",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "GDPR",
+        "anchor": "#gdpr"
+      },
+      {
+        "label": "EU AI法",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD、PIPL、地域別の規則",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "ローカル運用で何が変わるか",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "よくある誤り",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "エンタープライズコンプライアンスについてよくある質問",
+        "anchor": "#faq"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "出典",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "法的助言ではありません。法令、日程、ガイドラインは変わり、業種・国・立場によって異なります。末尾の一次情報と専門家で確認してください。",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "自社ハードウェアでLLMを動かすと、推論の段階から外部の処理者や越境移転を外せる場合がありますが、GDPR、EU AI法、HIPAAなどの規制は、システムの利用、保護、ログ記録、文書化に引き続き適用されます。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "GDPRやHIPAAなどの法律が規制するのは、個人データをどう扱うかであり、モデルがどこで動くかではありません。ローカルモデルではプロンプトが自社管理のサーバーに送られるため、連鎖に入る外部企業が1社減ります。それでも、適法性の根拠、セキュリティ、記録、本人からの請求への対応手段は必要です。"
+          }
+        ],
+        "items": [
+          "**GDPR(規則(EU)2016/679):** EU域内の管理者・処理者による個人データの処理に適用され、場合によっては域外にも及びます(第3条)。データをEU内にとどめることは求めておらず、第5章(第44〜50条)が第三国への移転の条件を定めています。",
+          "**EU AI法(規則(EU)2024/1689)、規則(EU)2026/1744による改正後:** 特定の行為の禁止は2025年2月2日から、汎用AIモデルの義務は2025年8月2日から適用されています。改正後、附属書IIIの高リスク義務は2027年12月2日から、附属書Iは2028年8月2日から適用されます。",
+          "**HIPAAセキュリティ規則(45 CFR Part 164 Subpart C):** 対象事業体とビジネスアソシエイトに、リスク分析に基づく管理的・物理的・技術的保護措置で電子的な保護対象医療情報を守ることを求めます。",
+          "**SOC 2** はAICPAの保証報告書であり、法律ではありません。顧客が提出を求めることはありますが、法令上の義務ではありません。",
+          "**ローカル運用で変わること:** プロンプトは自社管理のハードウェア上のモデルに送られるため、推論に別のモデル提供者は関与しません。適法性の根拠、セキュリティ、DPIA、記録、ログ、AI法上の立場は引き続き自社の責任です。",
+          "**制裁金:** GDPR第83条5項は、最も重大な違反について最大2,000万ユーロまたは全世界年間売上高の4%(いずれか高い方)を認めています。AI法第99条は、禁止行為について最大3,500万ユーロまたは7%を認めています。"
+        ]
+      },
+      "gdpr": {
+        "id": "gdpr",
+        "title": "GDPRはLLM運用に何を求めますか?",
+        "items": [
+          "**適用範囲(第3条):** GDPRはEU域内に拠点を持つ管理者・処理者に適用され、定められた場合には、EU域内の人に商品・サービスを提供する者や行動を監視する者にも適用されます。",
+          "**移転(第44〜50条):** 個人データを第三国へ移転できるのは第5章の条件を満たす場合のみで、十分性認定(第45条)や標準契約条項などの適切な保護措置(第46条)があります。クラウドAIサービスが移転に当たるかどうかは、提供者、リージョン、データにアクセスできる主体によります。",
+          "**処理者との契約(第28条):** ベンダーが自社に代わって個人データを処理する場合、所定の内容を含む書面契約が必要です。",
+          "**安全管理とリスク(第32条、第35条):** 適切な技術的・組織的措置を講じ、高いリスクが生じうる処理ではデータ保護影響評価を行う必要があります。",
+          "**本人の権利(第12〜22条):** アクセス、消去などの請求には不当な遅滞なく、遅くとも1か月以内に対応します。必要な場合はさらに2か月延長できます(第12条3項)。",
+          "**侵害(第33〜34条):** 侵害を認識してから不当な遅滞なく、可能であれば72時間以内に監督機関へ通知します。リスクが生じる可能性が低い場合は除きます。リスクが高い場合は本人にも通知します。",
+          "**制裁金(第83条):** 基本原則、本人の権利、移転などの違反は最大2,000万ユーロまたは全世界年間売上高の4%、他の複数の義務は最大1,000万ユーロまたは2%です。"
+        ]
+      },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "EU AI法は何を求め、いつから適用されますか?",
+        "items": [
+          "**現状:** 規則(EU)2024/1689は2024年8月1日に発効しました。禁止行為(第5条)は2025年2月2日から、汎用AIモデルの義務は2025年8月2日から適用されています。",
+          "**デジタル・オムニバス:** 規則(EU)2026/1744がAI法を改正しました。欧州議会のLegislative Trainと法律事務所の解説によれば、2026年7月24日に官報に掲載され、2026年7月27日に発効しています。官報の本文で確認してください。",
+          "**改正後の新しい日程:** 附属書IIIの単独の高リスクシステムは2026年8月2日ではなく2027年12月2日から、附属書Iの製品組込み型は2028年8月2日から。2026年8月2日より前に市場に投入されたシステムのAI生成コンテンツの表示(第50条2項)は2026年12月2日に延期されました。",
+          "**立場が重要:** 義務の多くは、提供者か導入者か、そしてリスク区分によって決まります。オープンウェイトのモデルを社内で動かす企業は通常は導入者ですが、自社のAIシステムを市場に出す、または高リスクシステムを大きく変更すると提供者になる場合があります(第25条)。ユースケースごとに分類してください。",
+          "**ローカルでも免除されません:** オンプレミスで動かしてもAI法上の義務はなくなりません。文書化、人間による監督、透明性は、ホスティング場所ではなくユースケースに付随します。",
+          "**制裁金(第99条):** 禁止行為は最大3,500万ユーロまたは全世界年間売上高の7%、その他の大半の義務は最大1,500万ユーロまたは3%です。"
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "PHIがLLMに入る場合、HIPAAは何を求めますか?",
+        "items": [
+          "**対象者:** 対象事業体(医療保険、クリアリングハウス、大半の医療提供者)とそのビジネスアソシエイト(45 CFR 160.103)。",
+          "**セキュリティ規則(45 CFR 164.302〜164.318):** 文書化したリスク分析(164.308(a)(1)(ii)(A))に基づき、ePHIに管理的・物理的・技術的保護措置を求めます。一部の仕様は「addressable」で、評価した上で実装するか、同等の代替策を採るか、採らない理由を文書化します。",
+          "**クラウドは禁止されていません:** HHSのクラウド・コンピューティングに関するガイダンスによれば、対象事業体のためにePHIを作成・受領・保管・送信するクラウド事業者はビジネスアソシエイトであり、BAAが必要です(164.502(e)、164.504(e))。特定のAIベンダーが特定のサービスでBAAを提供するかは、ベンダーと契約によります。",
+          "**監査管理(164.312(b)):** ePHIを保持・使用するシステムには、活動を記録・検査する仕組みが必要です。PHIに触れる社内LLMのプロンプトと出力のログは、自社のリスク分析の対象です。",
+          "**侵害通知(164.400〜164.414):** 影響を受けた個人へ、不当な遅滞なく、発見から遅くとも60日以内に通知します。民事制裁金の区分は45 CFR 160.404にあり、インフレ調整されます。現在の金額はHHSで確認してください。"
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "LGPD、PIPL、各地域の規則は何を加えますか?",
+        "items": [
+          "**ブラジル LGPD(Lei 13.709/2018):** ANPDが執行し、国際移転は第33〜36条で規律されます。行政制裁金はブラジルでの売上の最大2%、1違反あたり5,000万BRLが上限です(第52条)。",
+          "**中国 PIPL(2021年11月1日施行):** 個人情報の越境提供には、安全評価、認証、標準契約などの根拠が必要です(第38条)。制裁金は最大5,000万RMBまたは前年度売上高の5%に達しえます(第66条)。データ安全法やサイバーセキュリティ法も多くの運用に適用されます。",
+          "**日本:** 個人情報保護法(個人情報保護委員会が所管)が適用されます。経済産業省・総務省の「AI事業者ガイドライン」は法的拘束力のないガイドラインです。ガイドラインは法律ではないため、拘束力のある規則が自社に適用されるかを確認してください。",
+          "**その他の法域:** 韓国(PIPA)、サウジアラビア(PDPL)、UAE(連邦法令2021年第45号)など、多くの国に同様のデータ保護法があります。処理対象の人々に適用される法が基準です。"
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "SOC 2とは何か、義務ですか?",
+        "items": [
+          "**位置づけ:** SOC 2報告書は、AICPAのトラストサービス規準(セキュリティ、可用性、処理のインテグリティ、機密保持、プライバシー)に関する統制について、公認会計士が行う独立した保証です。法律ではなく、規制当局が証明書を発行するものでもありません。",
+          "**Type IとType II:** Type Iは特定時点での統制の設計、Type IIは監査人と合意した期間にわたる運用の有効性を対象にします。AICPAは固定の最低期間を定めていません。",
+          "**範囲:** ベンダーのSOC 2報告書はベンダーのシステムを対象とし、自社のシステムは含みません。ローカルのLLMサーバーは自社の監査範囲に入り、アクセス管理、変更管理、ログが自社の証跡になります。"
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "ローカル運用で何が変わり、何が自社の責任のままですか?",
+        "items": [
+          "**変わりうること:** 推論を自社管理のハードウェアで行えば、プロンプトと出力を別のモデル提供者へ送る必要はありません。その段階について、処理者関係(GDPR第28条)、第三国移転、BAAが不要になる場合があります。",
+          "**変わらないこと:** 適法性の根拠、目的の限定、データ最小化、保存期間、本人の権利、影響評価、ホストの安全管理、AI法上の立場。チャット履歴、ログ、ベクトルストアには個人データが含まれうるため、消去・アクセス請求の対象にする必要があります。",
+          "**境界を確認:** テレメトリ、更新確認、Web検索やツールのプラグイン、クラウドバックアップ、ホスト型の可観測性ツールは、データをマシンの外へ送ることがあります。モデルをネットワークポートで公開する場合(例:0.0.0.0へのバインド)、多くの実行環境ではAPIに既定で認証がありません。先に認証とネットワーク制御を設定してください。",
+          "**記録を残す:** 処理活動の記録(第30条)、モデルとバージョンの一覧、アクセスと変更のログ、保存期間の計画は、上記すべての枠組みでの監査に役立ちます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるコンプライアンスの誤り",
+        "items": [
+          "**「ローカル」を「適合」と同一視する。** ホスティング場所は要素の一つであり、適法性の根拠、セキュリティ、文書化は別の義務です。",
+          "**保存されるものを忘れる。** プロンプトのログ、チャット履歴、埋め込みは個人データになりえるため、消去・アクセス請求が届く必要があります。",
+          "**AI法上の立場の分析を省く。** 提供者と導入者の義務は異なります。ユースケースごとに判断し、改正後の日程を確認してください。",
+          "**ベンダーのSOC 2を自社のものとして使う。** ベンダーのシステムを対象としており、自社の運用には自社の統制と証跡が必要です。",
+          "**侵害対応の手順がない。** GDPRとHIPAAには通知期限があります。事前に担当と連絡先を決めてください。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "エンタープライズコンプライアンスについてよくある質問",
+        "faqs": [
+          {
+            "q": "LLMをローカルで動かせばGDPRに適合しますか?",
+            "a": "いいえ。ローカル運用で推論の段階からモデル提供者と移転を外せる場合はありますが、適法性の根拠、安全管理措置、記録、必要な場合の影響評価、本人からの請求への対応手段は引き続き必要です。"
+          },
+          {
+            "q": "GDPRは個人データをEU内にとどめることを求めますか?",
+            "a": "いいえ。GDPRはデータのローカライズを求めていません。第5章(第44〜50条)は、十分性認定や適切な保護措置などの条件の下で第三国への移転を認めています。"
+          },
+          {
+            "q": "EU AI法の高リスク規則は現在いつから適用されますか?",
+            "a": "規則(EU)2026/1744により、附属書IIIの高リスク義務は2027年12月2日から、附属書Iは2028年8月2日から適用されます。禁止行為は2025年2月2日から、汎用AIの義務は2025年8月2日から適用されています。官報で確認してください。"
+          },
+          {
+            "q": "HIPAAの対象事業体はクラウドAIサービスを使えますか?",
+            "a": "HIPAAは禁止していません。自社に代わってePHIを扱うベンダーはビジネスアソシエイトであり、BAAが必要です。ベンダーがBAAを提供するかは、サービスと契約によります。"
+          },
+          {
+            "q": "SOC 2は法律で義務付けられていますか?",
+            "a": "いいえ。AICPAの保証の枠組みです。顧客やパートナーが報告書を求めることはありますが、法律上の義務ではありません。"
+          },
+          {
+            "q": "侵害通知の期限は?",
+            "a": "GDPR:不当な遅滞なく、可能であれば72時間以内に監督機関へ通知(第33条)。HIPAA:発見から遅くとも60日以内に影響を受けた個人へ通知。他の法律はそれぞれ独自の期限を定めています。"
+          },
+          {
+            "q": "クラウドの規模が必要だが、GDPRも満たす必要がある場合は?",
+            "a": "[EUクラウドGPU比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)で、提供者と確認すべき移転上の論点を参照してください。移転や処理者条項には、引き続き法的な評価が必要です。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[エンタープライズがLocal LLMを使用する理由](/ja/local-llms/why-enterprises-use-local-llms) -- ビジネスケース。",
+          "[On-Prem Air-Gapped Local LLM](/ja/local-llms/on-prem-air-gapped-local-llm) -- 機密データの最大セキュリティ。",
+          "[Scaling Local LLMs Enterprise](/ja/local-llms/scaling-local-llms-enterprise) -- コンプライアンスコントロール付き本番展開。",
+          "[Local LLM Security & Privacy Checklist](/ja/local-llms/local-llm-security-privacy-checklist) -- コンプライアンス確認ステップ。",
+          "[セルフホストLLMのSOC 2・ISO 27001監査対応ガイド](/ja/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- Trust Services CriteriaとAnnex A統制を深掘り。",
+          "[データレジデンシーと主権AI:EU/GDPR企業向けLLM導入ガイド](/ja/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems IIリスクと多国籍展開の意思決定フレームワーク。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "ソース",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "ローカルLLMのコンプライアンス",
+      "description": "GDPR、EU AI法、HIPAA、LGPD、PIPL、SOC 2がローカルLLMに求めること。EU AI法の最新日程付き。法的助言ではありません。",
+      "url": "https://www.promptquorum.com/ja/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "name": "PromptQuorum"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LLMをローカルで動かせばGDPRに適合しますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。ローカル運用で推論の段階からモデル提供者と移転を外せる場合はありますが、適法性の根拠、安全管理措置、記録、必要な場合の影響評価、本人からの請求への対応手段は引き続き必要です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GDPRは個人データをEU内にとどめることを求めますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。GDPRはデータのローカライズを求めていません。第5章(第44〜50条)は、十分性認定や適切な保護措置などの条件の下で第三国への移転を認めています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EU AI法の高リスク規則は現在いつから適用されますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "規則(EU)2026/1744により、附属書IIIの高リスク義務は2027年12月2日から、附属書Iは2028年8月2日から適用されます。禁止行為は2025年2月2日から、汎用AIの義務は2025年8月2日から適用されています。官報で確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HIPAAの対象事業体はクラウドAIサービスを使えますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAAは禁止していません。自社に代わってePHIを扱うベンダーはビジネスアソシエイトであり、BAAが必要です。ベンダーがBAAを提供するかは、サービスと契約によります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SOC 2は法律で義務付けられていますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。AICPAの保証の枠組みです。顧客やパートナーが報告書を求めることはありますが、法律上の義務ではありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "侵害通知の期限は?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GDPR:不当な遅滞なく、可能であれば72時間以内に監督機関へ通知(第33条)。HIPAA:発見から遅くとも60日以内に影響を受けた個人へ通知。他の法律はそれぞれ独自の期限を定めています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "クラウドの規模が必要だが、GDPRも満たす必要がある場合は?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "[EUクラウドGPU比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)で、提供者と確認すべき移転上の論点を参照してください。移転や処理者条項には、引き続き法的な評価が必要です。"
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "ローカルLLMのコンプライアンス",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GDPRと移転",
+          "description": "GDPRはEU内へのデータのローカライズを求めておらず、第三国への移転には第5章の根拠が必要です。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAAとPHI",
+          "description": "HIPAAはePHIの保護措置と、それを扱うベンダーとのBAAを求めます。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2とEU AI法",
+          "description": "SOC 2は保証の枠組みであり、AI法は立場に応じた義務を定め、日程は規則(EU)2026/1744で改正されました。"
+        }
+      ]
+    }
+  },
+  "zh": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "Enterprise",
+    "title": "本地大模型的企业合规:GDPR、欧盟《人工智能法》、HIPAA 与 SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-zh.webp",
+    "seoTitle": "本地大模型企业合规指南",
+    "intro": "本文梳理企业在自有硬件上运行大模型时涉及的主要法律与审计框架:各自的内容、哪些是法律、哪些只是指引,以及本地部署带来的变化。以下为一般性信息,不构成法律意见;请结合您的具体情况,咨询合格的法律专业人士并核对下方一手来源。",
+    "metaDescription": "GDPR、欧盟《人工智能法》、HIPAA、LGPD、PIPL 与 SOC 2 对本地大模型部署的要求,含最新适用日期。不构成法律意见。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**在自己掌控的硬件上运行大模型,会改变推理阶段由谁处理数据,但这本身并不会使部署自动合规:处理的法律依据、安全措施、文档记录、个人权利以及您在欧盟《人工智能法》下的角色仍然适用。本文为一般性信息,不构成法律意见。**",
+    "audience": "在生产或企业环境中部署 Local LLMs 的工程师",
+    "readTime": "阅读约13分钟",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "AI 合规",
+    "toc": [
+      {
+        "label": "核心要点",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "GDPR",
+        "anchor": "#gdpr"
+      },
+      {
+        "label": "欧盟《人工智能法》",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD、PIPL 与各地规则",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "本地部署:有何变化",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "常见误区",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "关于企业合规的常见问题",
+        "anchor": "#faq"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "来源",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "不构成法律意见。法律、日期和指引会变化,并取决于您的行业、国家和角色;请咨询合格的法律专业人士,并核对文末列出的一手来源。",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "在自有硬件上运行大模型,可以把外部处理者和跨境传输从推理环节中去掉,但 GDPR、欧盟《人工智能法》、HIPAA 等规则仍然适用于系统的使用、保护、日志与文档。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "GDPR 和 HIPAA 这类法律规范的是您如何处理个人数据,而不是模型在哪里运行。本地模型意味着提示词发往您自己控制的服务器,链条中少了一家外部公司。您仍然需要法律依据、安全措施、记录,以及回应个人请求的途径。"
+          }
+        ],
+        "items": [
+          "**GDPR(条例(EU)2016/679):** 适用于欧盟境内的控制者和处理者处理个人数据,在某些情况下也适用于境外(第3条)。它并不要求数据留在欧盟;第五章(第44至50条)规定了向第三国传输的条件。",
+          "**欧盟《人工智能法》(条例(EU)2024/1689),经条例(EU)2026/1744修订:** 对某些行为的禁令自2025年2月2日起适用,通用人工智能模型的义务自2025年8月2日起适用。修订后,附件三的高风险义务自2027年12月2日起适用,附件一的自2028年8月2日起适用。",
+          "**HIPAA 安全规则(45 CFR Part 164,Subpart C):** 要求受保实体及其业务伙伴基于风险分析,以行政、物理和技术保障措施保护电子受保护健康信息。",
+          "**SOC 2** 是 AICPA 的鉴证报告,不是法律。客户可能要求提供,但没有法律强制要求。",
+          "**本地部署带来的变化:** 提示词发往您掌控的硬件上的模型,因此推理环节不涉及单独的模型供应商。法律依据、安全、数据保护影响评估、记录、日志以及您在《人工智能法》下的角色仍由您负责。",
+          "**罚款:** GDPR 第83条第5款对最严重的违规规定最高2000万欧元或全球年营业额的4%(取较高者)。《人工智能法》第99条对禁止性行为规定最高3500万欧元或7%。"
+        ]
+      },
+      "gdpr": {
+        "id": "gdpr",
+        "title": "GDPR 对大模型部署有什么要求?",
+        "items": [
+          "**适用范围(第3条):** GDPR 适用于在欧盟设立的控制者和处理者,并在特定情形下适用于向欧盟境内的人提供商品或服务、或监控其行为的主体。",
+          "**传输(第44至50条):** 个人数据只有在满足第五章条件时才能传输至第三国,例如充分性决定(第45条)或标准合同条款等适当保障措施(第46条)。某项云端 AI 服务是否涉及传输,取决于服务商、区域以及谁能访问数据。",
+          "**处理者合同(第28条):** 如果供应商代您处理个人数据,需要订立包含特定内容的书面合同。",
+          "**安全与风险(第32、35条):** 您必须采取适当的技术和组织措施,并在处理可能带来高风险时开展数据保护影响评估。",
+          "**个人权利(第12至22条):** 对查阅、删除等请求,应无不当延迟地答复,且无论如何在一个月内;必要时可再延长两个月(第12条第3款)。",
+          "**数据泄露(第33至34条):** 在知悉后应无不当延迟地通知监管机构,可行时在72小时内,除非该泄露不太可能造成风险;若风险较高,还应通知个人。",
+          "**罚款(第83条):** 违反基本原则、个人权利和数据传输等规定,最高2000万欧元或全球年营业额的4%;违反其他若干义务,最高1000万欧元或2%。"
+        ]
+      },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "欧盟《人工智能法》有什么要求,从何时适用?",
+        "items": [
+          "**现状:** 条例(EU)2024/1689 于2024年8月1日生效。禁止性行为(第5条)自2025年2月2日起适用;通用人工智能模型的义务自2025年8月2日起适用。",
+          "**数字综合法案:** 条例(EU)2026/1744 修订了《人工智能法》。据欧洲议会 Legislative Train 和律所摘要,该条例于2026年7月24日刊登于《官方公报》,并于2026年7月27日生效;请以《官方公报》文本为准核对。",
+          "**修订后的新日期:** 附件三中的独立高风险系统自2027年12月2日起适用(原为2026年8月2日);附件一中嵌入产品的高风险系统自2028年8月2日起适用;对2026年8月2日前投放市场的系统,AI 生成内容的标识(第50条第2款)推迟至2026年12月2日。",
+          "**角色很关键:** 多数义务取决于您是提供者还是部署者,以及风险等级。在内部运行开放权重模型的公司通常是部署者,但把自有 AI 系统投放市场,或对高风险系统作实质性修改,可能使您成为提供者(第25条)。请按用例逐一分类。",
+          "**本地部署并不免除:** 在本地运行模型不会消除《人工智能法》的义务。文档、人工监督和透明度义务取决于用例,而非托管位置。",
+          "**罚款(第99条):** 禁止性行为最高3500万欧元或全球年营业额的7%;其他大多数义务最高1500万欧元或3%。"
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "当 PHI 进入大模型时,HIPAA 有什么要求?",
+        "items": [
+          "**适用对象:** 受保实体(健康计划、清算机构、大多数医疗服务提供者)及其业务伙伴(45 CFR 160.103)。",
+          "**安全规则(45 CFR 164.302至164.318):** 基于有文档记录的风险分析(164.308(a)(1)(ii)(A)),要求对电子 PHI 采取行政、物理和技术保障措施。部分规范为\"addressable\":须评估后实施,或采用等效替代方案,或记录不采用的理由。",
+          "**并未禁止云:** HHS 的云计算指引指出,为受保实体创建、接收、维护或传输 ePHI 的云服务商属于业务伙伴,需要业务伙伴协议(164.502(e)、164.504(e))。某个 AI 供应商是否就某项服务提供此类协议,取决于供应商和合同。",
+          "**审计控制(164.312(b)):** 存放或使用 ePHI 的系统需要记录和检查活动的机制。接触 PHI 的内部大模型的提示词与输出日志,属于您自己风险分析的范围。",
+          "**泄露通知(164.400至164.414):** 须无不合理延迟地通知受影响个人,最迟在发现后60天内。民事处罚等级见 45 CFR 160.404,并按通胀调整;当前金额请查阅 HHS。"
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "LGPD、PIPL 与各地规则还增加了什么?",
+        "items": [
+          "**中国,PIPL(2021年11月1日起施行):** 向境外提供个人信息需要具备安全评估、认证或标准合同等依据(第38条);罚款可达5000万元人民币或上一年度营业额的5%(第66条)。**《数据安全法》**(2021年9月1日起施行)和《网络安全法》也适用于许多部署。本地部署可以减少向境外提供数据的环节,但不会自动满足这些要求。",
+          "**境内企业部署:** 金融、医疗、法律等行业还可能适用行业主管部门的规定。请核实适用于您行业的具体规则;监管机构的指引不是法律。",
+          "**巴西,LGPD(Lei 13.709/2018):** 由 ANPD 执行;国际传输见第33至36条;行政罚款最高为在巴西营业额的2%,每次违规以5000万巴西雷亚尔为上限(第52条)。",
+          "**其他法域:** 许多国家有类似的数据保护法,例如韩国(PIPA)、沙特阿拉伯(PDPL)和阿联酋(联邦法令2021年第45号)。以适用于您所处理数据对应个人的法律为准。"
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "什么是 SOC 2,是否强制?",
+        "items": [
+          "**是什么:** SOC 2 报告是注册会计师(CPA)依据 AICPA 信任服务标准(安全性、可用性、处理完整性、保密性、隐私)对控制措施出具的独立鉴证。它不是法律,也没有监管机构颁发证书。",
+          "**Type I 与 Type II:** Type I 针对某一时点控制措施的设计;Type II 针对与审计师约定的一段期间内的运行有效性。AICPA 没有规定固定的最短期间。",
+          "**范围:** 供应商的 SOC 2 报告涵盖供应商的系统,不涵盖您的系统。本地大模型服务器在您自己的审计范围内,其访问控制、变更管理和日志将成为您的证据。"
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "本地部署改变了什么,哪些仍是您的责任?",
+        "items": [
+          "**可能改变的:** 推理在您掌控的硬件上进行时,提示词和输出不必发往单独的模型供应商。这可能使该环节不再涉及处理者关系(GDPR 第28条)、第三国传输和业务伙伴协议。",
+          "**不会改变的:** 法律依据、目的限制、数据最小化、保存期限、个人权利、影响评估、主机安全,以及您在《人工智能法》下的角色。聊天记录、日志和向量库可能包含个人数据,必须纳入删除和查阅请求的覆盖范围。",
+          "**检查边界:** 遥测、更新检查、联网搜索或工具插件、云备份和托管式可观测性服务都可能把数据发出本机。如果在网络端口上提供模型服务(例如绑定到 0.0.0.0),许多运行环境的 API 默认没有身份验证:请先配置身份验证和网络控制。",
+          "**保留记录:** 处理活动记录(第30条)、模型与版本清单、访问与变更日志以及保留期限安排,有助于上述各框架下的审计。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见的合规误区",
+        "items": [
+          "**把\"本地\"等同于\"合规\"。** 托管位置只是因素之一;法律依据、安全和文档是单独的义务。",
+          "**忘记存储了什么。** 提示词日志、聊天记录和嵌入向量都可能是个人数据,因此删除和查阅请求必须覆盖它们。",
+          "**跳过《人工智能法》下的角色分析。** 提供者与部署者的义务不同;请按用例判断,并核对修订后的日期。",
+          "**把供应商的 SOC 2 当作自己的。** 它涵盖供应商的系统;您的部署需要自己的控制措施和证据。",
+          "**没有泄露应对流程。** GDPR 和 HIPAA 都有通知期限;请在事件发生前确定角色和联系人。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "关于企业合规的常见问题",
+        "faqs": [
+          {
+            "q": "在本地运行大模型,就能符合 GDPR 吗?",
+            "a": "不能。本地部署可以让推理环节不再涉及模型供应商和数据传输,但仍需要法律依据、安全措施、记录、必要时的影响评估,以及回应个人请求的途径。"
+          },
+          {
+            "q": "GDPR 是否要求个人数据留在欧盟?",
+            "a": "不要求。GDPR 没有数据本地化要求。第五章(第44至50条)允许在充分性决定或适当保障措施等条件下向第三国传输。"
+          },
+          {
+            "q": "欧盟《人工智能法》的高风险规则现在从何时适用?",
+            "a": "根据条例(EU)2026/1744,附件三的高风险义务自2027年12月2日起适用,附件一的自2028年8月2日起适用。禁止性行为自2025年2月2日起适用,通用人工智能义务自2025年8月2日起适用。请以《官方公报》为准核对。"
+          },
+          {
+            "q": "受 HIPAA 约束的实体可以使用云端 AI 服务吗?",
+            "a": "HIPAA 并未禁止。代您处理 ePHI 的供应商属于业务伙伴,需要业务伙伴协议;供应商是否提供,取决于具体服务和合同。"
+          },
+          {
+            "q": "SOC 2 是法律强制要求吗?",
+            "a": "不是。它是 AICPA 的鉴证框架。客户或合作伙伴可能要求报告,但没有法律强制要求。"
+          },
+          {
+            "q": "数据泄露的通知期限是多久?",
+            "a": "GDPR:无不当延迟地通知监管机构,可行时在72小时内(第33条)。HIPAA:最迟在发现后60天内通知受影响个人。其他法律各有自己的期限。"
+          },
+          {
+            "q": "需要云端规模但又必须满足 GDPR,怎么办?",
+            "a": "请参阅我们的[欧盟云 GPU 对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026),了解服务商以及应提出的传输问题。传输和处理者条款仍需要法律评估。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[企业为何使用 Local LLMs](/zh/local-llms/why-enterprises-use-local-llms) -- 业务案例。",
+          "[本地空气隔离 Local LLM](/zh/local-llms/on-prem-air-gapped-local-llm) -- 机密数据的最大安全性。",
+          "[扩展企业 Local LLMs](/zh/local-llms/scaling-local-llms-enterprise) -- 具有合规控制的生产部署。",
+          "[Local LLM 安全与隐私检查清单](/zh/local-llms/local-llm-security-privacy-checklist) -- 合规验证步骤。",
+          "[自托管LLM部署的SOC 2与ISO 27001审计准备指南](/zh/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- 深入解读Trust Services Criteria与Annex A控制项。",
+          "[数据驻留与主权AI：欧盟/GDPR企业级LLM部署指南](/zh/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II风险敞口与跨国部署决策框架。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "参考资源",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "本地大模型企业合规指南",
+      "description": "GDPR、欧盟《人工智能法》、HIPAA、LGPD、PIPL 与 SOC 2 对本地大模型部署的要求,含最新适用日期。不构成法律意见。",
+      "url": "https://www.promptquorum.com/zh/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "name": "PromptQuorum"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "在本地运行大模型,就能符合 GDPR 吗?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。本地部署可以让推理环节不再涉及模型供应商和数据传输,但仍需要法律依据、安全措施、记录、必要时的影响评估,以及回应个人请求的途径。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GDPR 是否要求个人数据留在欧盟?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不要求。GDPR 没有数据本地化要求。第五章(第44至50条)允许在充分性决定或适当保障措施等条件下向第三国传输。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "欧盟《人工智能法》的高风险规则现在从何时适用?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "根据条例(EU)2026/1744,附件三的高风险义务自2027年12月2日起适用,附件一的自2028年8月2日起适用。禁止性行为自2025年2月2日起适用,通用人工智能义务自2025年8月2日起适用。请以《官方公报》为准核对。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "受 HIPAA 约束的实体可以使用云端 AI 服务吗?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAA 并未禁止。代您处理 ePHI 的供应商属于业务伙伴,需要业务伙伴协议;供应商是否提供,取决于具体服务和合同。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SOC 2 是法律强制要求吗?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。它是 AICPA 的鉴证框架。客户或合作伙伴可能要求报告,但没有法律强制要求。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "数据泄露的通知期限是多久?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GDPR:无不当延迟地通知监管机构,可行时在72小时内(第33条)。HIPAA:最迟在发现后60天内通知受影响个人。其他法律各有自己的期限。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要云端规模但又必须满足 GDPR,怎么办?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "请参阅我们的[欧盟云 GPU 对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026),了解服务商以及应提出的传输问题。传输和处理者条款仍需要法律评估。"
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "本地大模型企业合规指南",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GDPR 与数据传输",
+          "description": "GDPR 不要求数据在欧盟本地化;向第三国传输需要第五章规定的依据。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA 与 PHI",
+          "description": "HIPAA 要求对 ePHI 采取保障措施,并与处理 ePHI 的供应商订立业务伙伴协议。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2 与欧盟《人工智能法》",
+          "description": "SOC 2 是鉴证框架;《人工智能法》按角色设定义务,日期已由条例(EU)2026/1744修订。"
+        }
+      ]
+    }
+  },
+  "ko": {
+    "freshness_tier": "annual",
+    "designSkin": "hub",
+    "theme": "기업",
+    "title": "로컬 LLM 기업 컴플라이언스: GDPR, EU AI법, HIPAA, SOC 2",
+    "heroImage": "/images/enterprise-compliance-local-llms-overview-hero-ko.webp",
+    "seoTitle": "로컬 LLM 기업 컴플라이언스",
+    "intro": "이 페이지는 기업이 자체 하드웨어에서 LLM을 실행할 때 관련되는 주요 법률 및 감사 체계를 정리합니다. 각 체계의 내용, 법률과 지침의 구분, 로컬 도입으로 달라지는 점을 다룹니다. 일반 정보이며 법률 자문이 아닙니다. 개별 상황은 자격 있는 전문가와 아래 1차 출처로 확인하십시오.",
+    "metaDescription": "GDPR, EU AI법, HIPAA, LGPD, PIPL, SOC 2가 로컬 LLM 도입에 요구하는 사항과 최신 EU AI법 일정. 법률 자문이 아닙니다.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**직접 관리하는 하드웨어에서 LLM을 실행하면 추론 시 데이터를 처리하는 주체가 달라지지만, 그것만으로 도입이 규정을 충족하는 것은 아닙니다. 처리의 법적 근거, 보안 조치, 문서화, 정보주체의 권리, EU AI법상 역할은 그대로 적용됩니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.**",
+    "audience": "프로덕션 또는 기업 환경에서 로컬 LLM을 배포하는 엔지니어",
+    "readTime": "13분 읽기",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "AI 컴플라이언스",
+    "toc": [
+      {
+        "label": "핵심 내용",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "GDPR",
+        "anchor": "#gdpr"
+      },
+      {
+        "label": "EU AI법",
+        "anchor": "#eu-ai-act"
+      },
+      {
+        "label": "HIPAA",
+        "anchor": "#hipaa"
+      },
+      {
+        "label": "LGPD, PIPL 및 지역 규정",
+        "anchor": "#other-laws"
+      },
+      {
+        "label": "SOC 2",
+        "anchor": "#soc2"
+      },
+      {
+        "label": "로컬 도입: 달라지는 점",
+        "anchor": "#local-deployment"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "기업 컴플라이언스에 대한 일반적인 질문은 무엇입니까?",
+        "anchor": "#faq"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "출처",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "note": "법률 자문이 아닙니다. 법률, 일정, 지침은 바뀌며 업종, 국가, 역할에 따라 다릅니다. 자격 있는 전문가와 말미의 1차 출처로 확인하십시오.",
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "자체 하드웨어에서 LLM을 실행하면 추론 단계에서 외부 처리자와 국외 이전을 없앨 수 있지만, GDPR, EU AI법, HIPAA 등의 규정은 시스템의 사용, 보호, 로깅, 문서화에 계속 적용됩니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "GDPR과 HIPAA 같은 법률은 개인정보를 어떻게 다루는지를 규율하며, 모델이 어디서 실행되는지를 규율하지 않습니다. 로컬 모델은 프롬프트가 직접 관리하는 서버로 가므로 연결 고리에서 외부 회사가 하나 줄어듭니다. 그래도 법적 근거, 보안, 기록, 개인의 요청에 응답할 방법은 필요합니다."
+          }
+        ],
+        "items": [
+          "**GDPR(규정 (EU) 2016/679):** EU 내 관리자와 처리자의 개인정보 처리에 적용되며, 경우에 따라 역외에도 적용됩니다(제3조). 데이터를 EU 안에 두라고 요구하지 않으며, 제5장(제44~50조)이 제3국 이전의 조건을 정합니다.",
+          "**EU AI법(규정 (EU) 2024/1689), 규정 (EU) 2026/1744로 개정:** 특정 관행의 금지는 2025년 2월 2일부터, 범용 AI 모델 의무는 2025년 8월 2일부터 적용됩니다. 개정 후 부속서 III의 고위험 의무는 2027년 12월 2일부터, 부속서 I은 2028년 8월 2일부터 적용됩니다.",
+          "**HIPAA 보안 규칙(45 CFR Part 164, Subpart C):** 적용 대상 기관과 비즈니스 어소시에이트가 위험 분석에 근거한 관리적, 물리적, 기술적 보호 조치로 전자 보호 건강 정보를 보호하도록 요구합니다.",
+          "**SOC 2**는 AICPA의 인증 보고서이며 법률이 아닙니다. 고객이 요청할 수는 있지만 법적으로 의무는 아닙니다.",
+          "**로컬 도입으로 달라지는 점:** 프롬프트가 직접 관리하는 하드웨어의 모델로 가므로 추론에는 별도의 모델 공급자가 관여하지 않습니다. 법적 근거, 보안, 영향평가, 기록, 로깅, AI법상 역할은 계속 귀사의 책임입니다.",
+          "**과징금:** GDPR 제83조 제5항은 가장 중대한 위반에 대해 최대 2,000만 유로 또는 전 세계 연간 매출의 4%(둘 중 높은 금액)를 허용합니다. AI법 제99조는 금지 관행에 대해 최대 3,500만 유로 또는 7%를 허용합니다."
+        ]
+      },
+      "gdpr": {
+        "id": "gdpr",
+        "title": "GDPR은 LLM 도입에 무엇을 요구합니까?",
+        "items": [
+          "**적용 범위(제3조):** GDPR은 EU에 설립된 관리자와 처리자에게 적용되며, 정해진 경우에는 EU 내 사람에게 재화나 서비스를 제공하거나 그 행동을 모니터링하는 자에게도 적용됩니다.",
+          "**이전(제44~50조):** 개인정보는 제5장의 조건, 예컨대 적정성 결정(제45조)이나 표준계약조항 같은 적절한 보호 조치(제46조)가 있을 때만 제3국으로 이전할 수 있습니다. 클라우드 AI 서비스가 이전에 해당하는지는 공급자, 리전, 데이터에 접근할 수 있는 주체에 따라 다릅니다.",
+          "**처리자 계약(제28조):** 공급업체가 귀사를 대신해 개인정보를 처리하면, 정해진 내용을 담은 서면 계약이 필요합니다.",
+          "**보안과 위험(제32조, 제35조):** 적절한 기술적, 조직적 조치를 적용해야 하며, 처리가 높은 위험을 초래할 가능성이 있으면 데이터 보호 영향평가를 수행해야 합니다.",
+          "**정보주체의 권리(제12~22조):** 열람, 삭제 등의 요청에는 부당한 지체 없이, 어떤 경우에도 1개월 이내에 응답해야 하며, 필요하면 2개월 더 연장할 수 있습니다(제12조 제3항).",
+          "**침해(제33~34조):** 침해를 인지한 후 부당한 지체 없이, 가능하면 72시간 이내에 감독기관에 통지합니다. 위험을 초래할 가능성이 낮은 경우는 제외입니다. 위험이 높으면 개인에게도 알려야 합니다.",
+          "**과징금(제83조):** 기본 원칙, 정보주체의 권리, 이전 등의 위반은 최대 2,000만 유로 또는 전 세계 연간 매출의 4%, 그 밖의 여러 의무는 최대 1,000만 유로 또는 2%입니다."
+        ]
+      },
+      "euAiAct": {
+        "id": "eu-ai-act",
+        "title": "EU AI법은 무엇을 요구하며 언제부터 적용됩니까?",
+        "items": [
+          "**현황:** 규정 (EU) 2024/1689는 2024년 8월 1일 발효되었습니다. 금지 관행(제5조)은 2025년 2월 2일부터, 범용 AI 모델 의무는 2025년 8월 2일부터 적용됩니다.",
+          "**디지털 옴니버스:** 규정 (EU) 2026/1744가 AI법을 개정합니다. 유럽의회 Legislative Train과 법률 사무소 요약에 따르면 2026년 7월 24일 관보에 게재되어 2026년 7월 27일 발효되었습니다. 관보 본문으로 확인하십시오.",
+          "**개정 후 새 일정:** 부속서 III의 독립형 고위험 시스템은 2026년 8월 2일이 아니라 2027년 12월 2일부터, 부속서 I의 제품 내장형은 2028년 8월 2일부터입니다. 2026년 8월 2일 이전에 시장에 출시된 시스템의 AI 생성 콘텐츠 표시(제50조 제2항)는 2026년 12월 2일로 연기되었습니다.",
+          "**역할이 중요합니다:** 대부분의 의무는 공급자인지 배포자인지와 위험 등급에 따라 달라집니다. 오픈 웨이트 모델을 사내에서 실행하는 기업은 보통 배포자이지만, 자체 AI 시스템을 시장에 출시하거나 고위험 시스템을 실질적으로 변경하면 공급자가 될 수 있습니다(제25조). 사용 사례별로 분류하십시오.",
+          "**로컬이라고 면제되지 않습니다:** 온프레미스로 실행해도 AI법상 의무는 사라지지 않습니다. 문서화, 인간의 감독, 투명성 의무는 호스팅 위치가 아니라 사용 사례에 따릅니다.",
+          "**과징금(제99조):** 금지 관행은 최대 3,500만 유로 또는 전 세계 연간 매출의 7%, 그 밖의 대부분 의무는 최대 1,500만 유로 또는 3%입니다."
+        ]
+      },
+      "hipaa": {
+        "id": "hipaa",
+        "title": "PHI가 LLM에 들어가면 HIPAA는 무엇을 요구합니까?",
+        "items": [
+          "**적용 대상:** 적용 대상 기관(건강보험, 청구 대행기관, 대부분의 의료 제공자)과 그 비즈니스 어소시에이트(45 CFR 160.103).",
+          "**보안 규칙(45 CFR 164.302~164.318):** 문서화된 위험 분석(164.308(a)(1)(ii)(A))에 근거해 ePHI에 대한 관리적, 물리적, 기술적 보호 조치를 요구합니다. 일부 사양은 \"addressable\"이며, 평가 후 구현하거나 동등한 대안을 채택하거나 그렇게 하지 않는 이유를 문서화해야 합니다.",
+          "**클라우드가 금지된 것은 아닙니다:** HHS의 클라우드 컴퓨팅 지침에 따르면, 적용 대상 기관을 위해 ePHI를 생성, 수신, 유지, 전송하는 클라우드 공급자는 비즈니스 어소시에이트이며 비즈니스 어소시에이트 계약이 필요합니다(164.502(e), 164.504(e)). 특정 AI 공급업체가 특정 서비스에 대해 이를 제공하는지는 공급업체와 계약에 따릅니다.",
+          "**감사 통제(164.312(b)):** ePHI를 보관하거나 사용하는 시스템에는 활동을 기록하고 검토하는 메커니즘이 필요합니다. PHI를 다루는 사내 LLM의 프롬프트와 출력 로그는 자체 위험 분석의 범위에 포함됩니다.",
+          "**침해 통지(164.400~164.414):** 영향을 받은 개인에게 부당한 지체 없이, 발견 후 늦어도 60일 이내에 통지해야 합니다. 민사 제재 구간은 45 CFR 160.404에 있으며 물가에 따라 조정됩니다. 현재 금액은 HHS를 확인하십시오."
+        ]
+      },
+      "otherLaws": {
+        "id": "other-laws",
+        "title": "LGPD, PIPL 및 지역 규정은 무엇을 더합니까?",
+        "items": [
+          "**브라질 LGPD(Lei 13.709/2018):** ANPD가 집행하며 국제 이전은 제33~36조가 규율합니다. 행정 과징금은 브라질 내 매출의 최대 2%, 위반 1건당 5,000만 BRL이 상한입니다(제52조).",
+          "**중국 PIPL(2021년 11월 1일 시행):** 개인정보의 국외 제공에는 보안 평가, 인증, 표준계약 등의 근거가 필요합니다(제38조). 과징금은 최대 5,000만 위안 또는 전년도 매출의 5%에 이를 수 있습니다(제66조). 데이터보안법과 사이버보안법도 많은 도입에 적용됩니다.",
+          "**한국:** 개인정보 보호법(PIPA)이 적용되며 개인정보보호위원회(PIPC)가 감독합니다. 위원회의 안내와 지침은 법률이 아니므로, 구속력 있는 규정이 자사에 적용되는지 확인하십시오.",
+          "**기타 법역:** 사우디아라비아(PDPL), UAE(연방 법령 2021년 제45호) 등 많은 나라에 유사한 개인정보 보호법이 있습니다. 처리하는 데이터의 당사자에게 적용되는 법이 기준입니다."
+        ]
+      },
+      "soc2": {
+        "id": "soc2",
+        "title": "SOC 2란 무엇이며 의무입니까?",
+        "items": [
+          "**무엇인가:** SOC 2 보고서는 AICPA 신뢰 서비스 기준(보안, 가용성, 처리 무결성, 기밀성, 개인정보보호)과 관련된 통제에 대한 공인회계사의 독립적 인증입니다. 법률이 아니며 규제 기관이 증명서를 발급하지도 않습니다.",
+          "**Type I과 Type II:** Type I은 특정 시점의 통제 설계를, Type II는 감사인과 합의한 기간 동안의 운영 효과성을 다룹니다. AICPA는 고정된 최소 기간을 정하지 않습니다.",
+          "**범위:** 공급업체의 SOC 2 보고서는 공급업체의 시스템을 다루며 귀사의 시스템은 포함하지 않습니다. 로컬 LLM 서버는 자체 감사 범위에 들어가며, 접근 통제, 변경 관리, 로그가 귀사의 증거가 됩니다."
+        ]
+      },
+      "localDeployment": {
+        "id": "local-deployment",
+        "title": "로컬 도입은 무엇을 바꾸고, 무엇이 여전히 귀사의 몫입니까?",
+        "items": [
+          "**달라질 수 있는 점:** 추론을 직접 관리하는 하드웨어에서 수행하면 프롬프트와 출력을 별도의 모델 공급자에게 보낼 필요가 없습니다. 그 단계에서는 처리자 관계(GDPR 제28조), 제3국 이전, 비즈니스 어소시에이트 계약이 불필요해질 수 있습니다.",
+          "**달라지지 않는 점:** 법적 근거, 목적 제한, 데이터 최소화, 보관, 정보주체의 권리, 영향평가, 호스트 보안, AI법상 역할. 채팅 기록, 로그, 벡터 저장소에는 개인정보가 포함될 수 있으므로 삭제 및 열람 요청 범위에 들어와야 합니다.",
+          "**경계 확인:** 텔레메트리, 업데이트 확인, 웹 검색이나 도구 플러그인, 클라우드 백업, 호스팅형 관측 서비스는 데이터를 기기 밖으로 보낼 수 있습니다. 모델을 네트워크 포트로 제공하면(예: 0.0.0.0에 바인딩) 많은 런타임에서 API에 기본 인증이 없습니다. 먼저 인증과 네트워크 통제를 설정하십시오.",
+          "**기록 유지:** 처리 활동 기록(제30조), 모델과 버전 목록, 접근 및 변경 로그, 보관 일정은 위 모든 체계의 감사에 도움이 됩니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 컴플라이언스 실수",
+        "items": [
+          "**\"로컬\"을 \"준수\"와 동일시하기.** 호스팅 위치는 한 요소일 뿐이며, 법적 근거, 보안, 문서화는 별도의 의무입니다.",
+          "**저장된 것을 잊기.** 프롬프트 로그, 채팅 기록, 임베딩은 개인정보일 수 있으므로 삭제 및 열람 요청이 이들에 닿아야 합니다.",
+          "**AI법상 역할 분석 생략.** 공급자와 배포자의 의무가 다르므로 사용 사례별로 판단하고 개정된 일정을 확인하십시오.",
+          "**공급업체의 SOC 2를 자사 것으로 사용하기.** 공급업체의 시스템을 다루므로, 자사 도입에는 자체 통제와 증거가 필요합니다.",
+          "**침해 대응 절차 부재.** GDPR과 HIPAA에는 통지 기한이 있습니다. 사고 전에 역할과 연락처를 정해 두십시오."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "기업 컴플라이언스에 대한 일반적인 질문은 무엇입니까?",
+        "faqs": [
+          {
+            "q": "LLM을 로컬에서 실행하면 GDPR을 준수하게 됩니까?",
+            "a": "아니요. 로컬 도입으로 추론 단계에서 모델 공급자와 이전을 없앨 수는 있지만, 법적 근거, 보안 조치, 기록, 필요한 경우 영향평가, 개인의 요청에 응답할 방법은 여전히 필요합니다."
+          },
+          {
+            "q": "GDPR은 개인정보를 EU 안에 두도록 요구합니까?",
+            "a": "아니요. GDPR은 데이터 현지 저장을 요구하지 않습니다. 제5장(제44~50조)은 적정성 결정이나 적절한 보호 조치 같은 조건 아래 제3국 이전을 허용합니다."
+          },
+          {
+            "q": "EU AI법의 고위험 규칙은 이제 언제부터 적용됩니까?",
+            "a": "규정 (EU) 2026/1744에 따라 부속서 III의 고위험 의무는 2027년 12월 2일부터, 부속서 I은 2028년 8월 2일부터 적용됩니다. 금지 관행은 2025년 2월 2일부터, 범용 AI 의무는 2025년 8월 2일부터 적용됩니다. 관보로 확인하십시오."
+          },
+          {
+            "q": "HIPAA 적용 대상 기관이 클라우드 AI 서비스를 사용할 수 있습니까?",
+            "a": "HIPAA는 이를 금지하지 않습니다. 귀사를 대신해 ePHI를 처리하는 공급업체는 비즈니스 어소시에이트이며 비즈니스 어소시에이트 계약이 필요합니다. 공급업체가 이를 제공하는지는 서비스와 계약에 따릅니다."
+          },
+          {
+            "q": "SOC 2는 법으로 의무입니까?",
+            "a": "아니요. AICPA의 인증 체계입니다. 고객이나 파트너가 보고서를 요청할 수는 있지만 법적 의무는 아닙니다."
+          },
+          {
+            "q": "침해 통지 기한은 어떻게 됩니까?",
+            "a": "GDPR: 부당한 지체 없이, 가능하면 72시간 이내에 감독기관에 통지(제33조). HIPAA: 발견 후 늦어도 60일 이내에 영향을 받은 개인에게 통지. 다른 법률은 각자의 기한을 정합니다."
+          },
+          {
+            "q": "클라우드 규모가 필요하지만 GDPR도 충족해야 한다면?",
+            "a": "공급자와 물어볼 이전 관련 질문은 [EU 클라우드 GPU 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오. 이전과 처리자 조건에는 여전히 법적 평가가 필요합니다."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 읽기 자료",
+        "items": [
+          "[기업이 로컬 LLM을 사용하는 이유](/ko/local-llms/why-enterprises-use-local-llms) -- 비즈니스 사례.",
+          "[온프레미스 에어갭 로컬 LLM](/ko/local-llms/on-prem-air-gapped-local-llm) -- 기밀 데이터를 위한 최고 수준의 보안.",
+          "[로컬 LLM 기업 확장](/ko/local-llms/scaling-local-llms-enterprise) -- 컴플라이언스 통제를 갖춘 프로덕션 배포.",
+          "[로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) -- 컴플라이언스 검증 단계.",
+          "[셀프호스팅 LLM을 위한 SOC 2·ISO 27001 감사 준비 가이드](/ko/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- Trust Services Criteria와 Annex A 통제에 대한 심층 분석.",
+          "[데이터 레지던시와 주권 AI: EU/GDPR 기업용 LLM 배포 가이드](/ko/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II 리스크와 다국적 배포 의사결정 프레임워크.",
+          "[Conformidade de LLMs Locais para Empresas (Português)](/pt/local-llms/enterprise-compliance-local-llms) — versão em português deste guia"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) -- Regulation (EU) 2016/679",
+          "[EU AI Act (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) -- Regulation (EU) 2024/1689",
+          "[Digital Omnibus on AI, Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) -- OJ L, 24.7.2026",
+          "[Digital Omnibus on AI (European Parliament Legislative Train)](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)",
+          "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
+          "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
+          "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
+          "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "로컬 LLM 기업 컴플라이언스",
+      "description": "GDPR, EU AI법, HIPAA, LGPD, PIPL, SOC 2가 로컬 LLM 도입에 요구하는 사항과 최신 EU AI법 일정. 법률 자문이 아닙니다.",
+      "url": "https://www.promptquorum.com/local-llms/enterprise-compliance-local-llms",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LLM을 로컬에서 실행하면 GDPR을 준수하게 됩니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 로컬 도입으로 추론 단계에서 모델 공급자와 이전을 없앨 수는 있지만, 법적 근거, 보안 조치, 기록, 필요한 경우 영향평가, 개인의 요청에 응답할 방법은 여전히 필요합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GDPR은 개인정보를 EU 안에 두도록 요구합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. GDPR은 데이터 현지 저장을 요구하지 않습니다. 제5장(제44~50조)은 적정성 결정이나 적절한 보호 조치 같은 조건 아래 제3국 이전을 허용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EU AI법의 고위험 규칙은 이제 언제부터 적용됩니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "규정 (EU) 2026/1744에 따라 부속서 III의 고위험 의무는 2027년 12월 2일부터, 부속서 I은 2028년 8월 2일부터 적용됩니다. 금지 관행은 2025년 2월 2일부터, 범용 AI 의무는 2025년 8월 2일부터 적용됩니다. 관보로 확인하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HIPAA 적용 대상 기관이 클라우드 AI 서비스를 사용할 수 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIPAA는 이를 금지하지 않습니다. 귀사를 대신해 ePHI를 처리하는 공급업체는 비즈니스 어소시에이트이며 비즈니스 어소시에이트 계약이 필요합니다. 공급업체가 이를 제공하는지는 서비스와 계약에 따릅니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SOC 2는 법으로 의무입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. AICPA의 인증 체계입니다. 고객이나 파트너가 보고서를 요청할 수는 있지만 법적 의무는 아닙니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "침해 통지 기한은 어떻게 됩니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GDPR: 부당한 지체 없이, 가능하면 72시간 이내에 감독기관에 통지(제33조). HIPAA: 발견 후 늦어도 60일 이내에 영향을 받은 개인에게 통지. 다른 법률은 각자의 기한을 정합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "클라우드 규모가 필요하지만 GDPR도 충족해야 한다면?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "공급자와 물어볼 이전 관련 질문은 [EU 클라우드 GPU 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오. 이전과 처리자 조건에는 여전히 법적 평가가 필요합니다."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "로컬 LLM 기업 컴플라이언스",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GDPR과 이전",
+          "description": "GDPR은 EU 내 데이터 현지 저장을 요구하지 않으며, 제3국 이전에는 제5장의 근거가 필요합니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HIPAA와 PHI",
+          "description": "HIPAA는 ePHI에 대한 보호 조치와 이를 처리하는 공급업체와의 비즈니스 어소시에이트 계약을 요구합니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SOC 2와 EU AI법",
+          "description": "SOC 2는 인증 체계이며, AI법은 역할에 따른 의무를 정하고 일정은 규정 (EU) 2026/1744로 개정되었습니다."
+        }
+      ]
+    }
+  }
+}

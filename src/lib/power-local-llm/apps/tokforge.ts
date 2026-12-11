@@ -1,7 +1,7 @@
 // Local AI App Directory — TokForge (layer: mobile)
 // Added 2026-10-03 at the operator's request (third app of the October mobile batch).
 // Verified on 2026-10-03 against: the Google Play listing (play.google.com/store/apps/details?id=dev.tokforge —
-// "TokForge Local AI Offline Chat" by Defcon-One, developer contact Isaac Maple (United States), 5K+ downloads,
+// "TokForge Local AI Offline Chat" by Defcon-One, developer contact Isaac Maple (United States), 5K+ downloads at 2026-10-03 (10K+ on 2026-12-11),
 // updated 2026-09-20, Entertainment category, Data safety: "No data shared with third parties" and "No data collected",
 // no in-app-purchase or ads labels on the page) and the developer's own site tokforge.ai (version 1.0, free, iPhone/iPad
 // as a TestFlight public beta, minimum 4 GB RAM for small models and 8 GB+ for larger ones, "No public repo" in the
@@ -47,9 +47,9 @@ export const app: ToolRecord = {
   // modelDownloads = built-in downloader with Hugging Face search and a curated 52-model catalog; voice = Kokoro text-to-speech,
   // voice cloning and voice input. importModels / visionInput are not stated in the sources read and stay unset.
   compare: { offline: true, modelDownloads: true, voice: true },
-  lastVerifiedDate: '2026-10-09',
-  lastUpstreamUpdate: '2026-10-11', // official what's-new page, read 2026-10-16
-  lastUpstreamUpdateSource: 'https://tokforge.ai/whats-new/',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-06', // Google Play 'Updated on' (version 1.3.9.11), read 2026-12-11; developer what's-new page (verified 2026-11-24) lists 1.3.9.10
+  lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=dev.tokforge',
   founderReviewedDate: '2026-10-05', // Isaac Maple supplied his own comment 2026-10-05; drives the amber Founder-reviewed banner + star on tile, drawer and review
   founder: {
     who: {
@@ -155,8 +155,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'tokforge-review',
   pqReview: {
-    date: '2026-10-03',
-    version: '1.3.6.1', // confirmed by the developer 2026-10-09; the 1.0 on tokforge.ai and the Play listing is a launch leftover
+    date: '2026-12-11',
+    version: '1.3.9.11', // Google Play listing read 2026-12-11 (developer's what's-new page, verified 2026-11-24, lists 1.3.9.10)
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=dev.tokforge',
   },
   verdict: 'Best for Android users who want a free offline chat app with roleplay characters, on-device image generation, voice and per-chip speed benchmarking; limited by proprietary closed source, a small install base, and an iPhone version that is still a public TestFlight beta.',

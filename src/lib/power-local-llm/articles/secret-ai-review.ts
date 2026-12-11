@@ -3,7 +3,7 @@
 // Companion to: enclave-ai-review, pocketpal-ai-review, private-mind-review, llm-hub-review, best-local-llm-apps-android-2026
 // Sources: the Google Play listing (io.secretai.llm), the App Store listing (id6744668980), the official website secretai.io and its
 // privacy policy, checked 2026-10-19 — no hands-on testing.
-// Version 1.12.2 is the Android version shown in the Play listing data (tile pqReview.version must match); last upstream update 2026-10-15.
+// Version 1.12.3 is the Android version shown in the Play listing data (tile pqReview.version must match); last upstream update 2026-12-10.
 // Prices: App Store US plan prices are in the FAQ; the Get It row shows one line per locale. Play shows only a price range per storefront
 // (US $4.99-$119.99, DE/ES/FR 4,99-124,99 EUR, JP 860-20,900 JPY, BR R$ 24,99-599,99, KR 8,000-200,000 KRW, SA 21.99-519.99 SAR, CN none).
 // Never FX-converted.
@@ -16,8 +16,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-en.webp',
     title: 'Secret AI Review: Private Offline AI Chat for iPhone, Android and Mac',
@@ -65,9 +65,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Runs GGUF (llama.cpp), MNN and MLX models; the developer lists Qwen3.5 VL, Gemma 4, LFM2.5 VL, MiniCPM 5, gpt-oss, Llama 4, Phi 4 and Mistral among the available models.',
           'Adds custom AI characters, Skills written as SKILL.md files, and MCP servers whose tool calls you approve.',
           'Available on [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) and the [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980), which lists iPhone, iPad, Mac and Apple Vision.',
-          'Android version 1.12.2, last updated on 15 October 2026 (state of the listing on 19 October 2026).',
+          'Android version 1.12.3, last updated on 10 December 2026 (state of the listing on 11 December 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Publisher: Secret AI L.L.C., registered in Wyoming, with its own website, a Discord community and a Hugging Face page.',
-          'Track record: on Google Play since 12 May 2025 with 50K+ downloads and a 4.1 rating from 976 ratings; the App Store shows 4.5 from 83 ratings.',
+          'Track record: on Google Play since 12 May 2025 with 50K+ downloads and a 4.1 rating from 976 ratings; the App Store shows 4.5 from 100 ratings.',
           'Privacy declaration: Google Play\'s Data safety section states that no data is collected and none is shared with third parties.',
           'Requirements: Android 7.0 or later, iOS and iPadOS 17.0 or later, macOS 14.0 or later; the AI model is a separate download inside the app.',
         ],
@@ -287,6 +287,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Is it suitable for children?',
             a: 'Google Play rates it Teen and the App Store 13+, and the App Store lists user-generated content among the categories; the privacy policy says it is not intended for children under 13.',
           },
+          {
+            q: 'Which Secret AI version is current, and what do the store listings say now?',
+            a: 'On 11 December 2026 Google Play lists Android version 1.12.3, updated on 10 December 2026, with 50K+ downloads. The US App Store lists version 1.12.0 (16 September 2026) with 4.5 stars from 100 ratings; its release notes name a redesigned chat interface, tool calling, MCP server support, Skills and KV cache quantization, plus updated llama.cpp, MLX and MNN engines. The Google Play description now also mentions a lifetime option at $349.99 for US customers, which is not among the prices listed on this page, so check the store before paying.',
+          },
         ],
       },
       verdict: {
@@ -298,8 +302,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Secret AI on Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — description, version, update date, Data safety section and price range, checked 19 October 2026.',
-          '[Secret AI on the App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibility, plan prices, languages and release notes, checked 19 October 2026.',
+          '[Secret AI on Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — description, version, update date, Data safety section and price range, checked 11 December 2026.',
+          '[Secret AI on the App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibility, plan prices, languages and release notes, checked 11 December 2026.',
           '[secretai.io](https://secretai.io) — features, plans, model catalog and MCP demo, checked 19 October 2026.',
           '[Privacy policy](https://secretai.io/legal/privacy) — data-handling statements, last updated 13 May 2025.',
         ],
@@ -323,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/secret-ai-review',
       inLanguage: 'en',
       datePublished: '2026-10-19',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -392,8 +396,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-de.webp',
     title: 'Secret AI im Test: Privater Offline-KI-Chat für iPhone, Android und Mac',
@@ -441,9 +445,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Führt GGUF-Modelle (llama.cpp), MNN- und MLX-Modelle aus; der Entwickler nennt unter den verfügbaren Modellen Qwen3.5 VL, Gemma 4, LFM2.5 VL, MiniCPM 5, gpt-oss, Llama 4, Phi 4 und Mistral.',
           'Ergänzt eigene KI-Charaktere, Skills als SKILL.md-Dateien und MCP-Server, deren Tool-Aufrufe Sie freigeben.',
           'Erhältlich bei [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) und im [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980), der iPhone, iPad, Mac und Apple Vision aufführt.',
-          'Android-Version 1.12.2, zuletzt am 15. Oktober 2026 aktualisiert (Stand des Eintrags am 19. Oktober 2026).',
+          'Android-Version 1.12.3, zuletzt am 10. Dezember 2026 aktualisiert (Stand des Eintrags am 11. Dezember 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -509,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Herausgeber: Secret AI L.L.C., in Wyoming eingetragen, mit eigener Website, einer Discord-Community und einer Hugging-Face-Seite.',
-          'Bisherige Bilanz: seit dem 12. Mai 2025 bei Google Play, mit mehr als 50.000 Downloads und einer Bewertung von 4,1 aus 976 Bewertungen; im App Store stehen 4,5 aus 83 Bewertungen.',
+          'Bisherige Bilanz: seit dem 12. Mai 2025 bei Google Play, mit mehr als 50.000 Downloads und einer Bewertung von 4,1 aus 976 Bewertungen; im App Store stehen 4,5 aus 100 Bewertungen.',
           'Datenschutzangabe: Der Abschnitt „Datensicherheit“ bei Google Play erklärt, dass keine Daten erhoben und keine an Dritte weitergegeben werden.',
           'Voraussetzungen: Android 7.0 oder neuer, iOS und iPadOS 17.0 oder neuer, macOS 14.0 oder neuer; das KI-Modell ist ein separater Download innerhalb der App.',
         ],
@@ -663,6 +667,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ist die App für Kinder geeignet?',
             a: 'Google Play stuft sie als „Teen“ und der App Store ab 13 Jahren ein, und der App Store führt nutzergenerierte Inhalte unter den Kategorien auf; die Datenschutzerklärung erklärt, dass sie nicht für Kinder unter 13 Jahren gedacht ist.',
           },
+          {
+            q: 'Welche Secret-AI-Version ist aktuell, und was sagen die Store-Einträge jetzt?',
+            a: 'Am 11. Dezember 2026 führt Google Play die Android-Version 1.12.3, aktualisiert am 10. Dezember 2026, mit mehr als 50.000 Downloads. Der US-App-Store führt Version 1.12.0 (16. September 2026) mit 4,5 Sternen aus 100 Bewertungen; die Versionshinweise nennen eine neu gestaltete Chat-Oberfläche, Tool-Aufrufe, MCP-Server-Unterstützung, Skills und KV-Cache-Quantisierung sowie aktualisierte llama.cpp-, MLX- und MNN-Engines. Die Beschreibung bei Google Play erwähnt jetzt außerdem eine Lifetime-Option für 349,99 $ für US-Kunden, die nicht zu den auf dieser Seite genannten Preisen gehört; prüfen Sie den Store vor dem Kauf.',
+          },
         ],
       },
       verdict: {
@@ -674,8 +682,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Secret AI bei Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — Beschreibung, Version, Aktualisierungsdatum, Abschnitt „Datensicherheit“ und Preisspanne, geprüft am 19. Oktober 2026.',
-          '[Secret AI im App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — Kompatibilität, Planpreise, Sprachen und Versionshinweise, geprüft am 19. Oktober 2026.',
+          '[Secret AI bei Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — Beschreibung, Version, Aktualisierungsdatum, Abschnitt „Datensicherheit“ und Preisspanne, geprüft am 11. Dezember 2026.',
+          '[Secret AI im App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — Kompatibilität, Planpreise, Sprachen und Versionshinweise, geprüft am 11. Dezember 2026.',
           '[secretai.io](https://secretai.io) — Funktionen, Pläne, Modellkatalog und MCP-Demo, geprüft am 19. Oktober 2026.',
           '[Datenschutzerklärung](https://secretai.io/legal/privacy) — Aussagen zum Umgang mit Daten, zuletzt am 13. Mai 2025 aktualisiert.',
         ],
@@ -696,8 +704,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-es.webp',
     title: 'Reseña de Secret AI: chat de IA privado y sin conexión para iPhone, Android y Mac',
@@ -745,9 +753,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ejecuta modelos GGUF (llama.cpp), MNN y MLX; el desarrollador cita Qwen3.5 VL, Gemma 4, LFM2.5 VL, MiniCPM 5, gpt-oss, Llama 4, Phi 4 y Mistral entre los modelos disponibles.',
           'Añade personajes de IA personalizados, Skills escritas como archivos SKILL.md y servidores MCP cuyas llamadas a herramientas apruebas tú.',
           'Disponible en [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) y en la [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980), que indica iPhone, iPad, Mac y Apple Vision.',
-          'Versión 1.12.2 para Android, actualizada por última vez el 15 de octubre de 2026 (estado de la ficha el 19 de octubre de 2026).',
+          'Versión 1.12.3 para Android, actualizada por última vez el 10 de diciembre de 2026 (estado de la ficha el 11 de diciembre de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -813,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Editor: Secret AI L.L.C., registrada en Wyoming, con su propio sitio web, una comunidad en Discord y una página en Hugging Face.',
-          'Trayectoria: en Google Play desde el 12 de mayo de 2025, con más de 50K descargas y una valoración de 4.1 sobre 976 valoraciones; la App Store muestra 4.5 sobre 83 valoraciones.',
+          'Trayectoria: en Google Play desde el 12 de mayo de 2025, con más de 50K descargas y una valoración de 4.1 sobre 976 valoraciones; la App Store muestra 4.5 sobre 100 valoraciones.',
           'Declaración de privacidad: la sección Seguridad de los datos de Google Play indica que no se recopilan datos ni se comparten con terceros.',
           'Requisitos: Android 7.0 o superior, iOS e iPadOS 17.0 o superior, macOS 14.0 o superior; el modelo de IA se descarga aparte dentro de la app.',
         ],
@@ -967,6 +975,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Es adecuada para niños?',
             a: 'Google Play la clasifica como Teen y la App Store como 13+, y la App Store incluye el contenido generado por los usuarios entre sus categorías; la política de privacidad indica que no está pensada para menores de 13 años.',
           },
+          {
+            q: '¿Cuál es la versión actual de Secret AI y qué dicen ahora las fichas de las tiendas?',
+            a: 'El 11 de diciembre de 2026, Google Play lista la versión 1.12.3 para Android, actualizada el 10 de diciembre de 2026, con más de 50K descargas. La App Store de EE. UU. lista la versión 1.12.0 (16 de septiembre de 2026) con 4,5 estrellas sobre 100 valoraciones; sus notas de versión mencionan una interfaz de chat rediseñada, llamadas a herramientas, compatibilidad con servidores MCP, Skills y cuantización de la caché KV, además de motores llama.cpp, MLX y MNN actualizados. La descripción de Google Play ahora también menciona una opción vitalicia de 349,99 $ para clientes de EE. UU., que no figura entre los precios de esta página, así que comprueba la tienda antes de pagar.',
+          },
         ],
       },
       verdict: {
@@ -978,8 +990,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Secret AI en Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — descripción, versión, fecha de actualización, sección Seguridad de los datos e intervalo de precios, consultados el 19 de octubre de 2026.',
-          '[Secret AI en la App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibilidad, precios de los planes, idiomas y notas de la versión, consultados el 19 de octubre de 2026.',
+          '[Secret AI en Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — descripción, versión, fecha de actualización, sección Seguridad de los datos e intervalo de precios, consultados el 11 de diciembre de 2026.',
+          '[Secret AI en la App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibilidad, precios de los planes, idiomas y notas de la versión, consultados el 11 de diciembre de 2026.',
           '[secretai.io](https://secretai.io) — funciones, planes, catálogo de modelos y demo de MCP, consultados el 19 de octubre de 2026.',
           '[Política de privacidad](https://secretai.io/legal/privacy) — declaraciones sobre el tratamiento de datos, actualizada por última vez el 13 de mayo de 2025.',
         ],
@@ -1000,8 +1012,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-fr.webp',
     title: 'Test de Secret AI : chat IA privé hors ligne sur iPhone, Android et Mac',
@@ -1049,9 +1061,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Exécute des modèles GGUF (llama.cpp), MNN et MLX ; le développeur cite Qwen3.5 VL, Gemma 4, LFM2.5 VL, MiniCPM 5, gpt-oss, Llama 4, Phi 4 et Mistral parmi les modèles disponibles.',
           'Ajoute des personnages IA personnalisés, des Skills écrits sous forme de fichiers SKILL.md et des serveurs MCP dont vous approuvez les appels d\'outils.',
           'Disponible sur [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) et sur l\'[App Store](https://apps.apple.com/us/app/secret-ai/id6744668980), qui indique iPhone, iPad, Mac et Apple Vision.',
-          'Version Android 1.12.2, mise à jour pour la dernière fois le 15 octobre 2026 (état de la fiche au 19 octobre 2026).',
+          'Version Android 1.12.3, mise à jour pour la dernière fois le 10 décembre 2026 (état de la fiche au 11 décembre 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1117,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Éditeur : Secret AI L.L.C., enregistrée dans le Wyoming, avec son propre site web, une communauté Discord et une page Hugging Face.',
-          'Historique : sur Google Play depuis le 12 mai 2025, avec plus de 50 000 téléchargements et une note de 4.1 sur 976 évaluations ; l\'App Store affiche 4.5 sur 83 évaluations.',
+          'Historique : sur Google Play depuis le 12 mai 2025, avec plus de 50 000 téléchargements et une note de 4.1 sur 976 évaluations ; l\'App Store affiche 4.5 sur 100 évaluations.',
           'Déclaration de confidentialité : la section Sécurité des données de Google Play indique qu\'aucune donnée n\'est collectée ni partagée avec des tiers.',
           'Prérequis : Android 7.0 ou version ultérieure, iOS et iPadOS 17.0 ou version ultérieure, macOS 14.0 ou version ultérieure ; le modèle d\'IA se télécharge séparément dans l\'application.',
         ],
@@ -1271,6 +1283,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Convient-elle aux enfants ?',
             a: 'Google Play la classe Teen et l\'App Store 13+, et l\'App Store cite le contenu généré par les utilisateurs parmi ses catégories ; la politique de confidentialité indique qu\'elle n\'est pas destinée aux enfants de moins de 13 ans.',
           },
+          {
+            q: 'Quelle version de Secret AI est actuelle, et que disent désormais les fiches des stores ?',
+            a: 'Au 11 décembre 2026, Google Play indique la version Android 1.12.3, mise à jour le 10 décembre 2026, avec plus de 50 000 téléchargements. L\'App Store américain indique la version 1.12.0 (16 septembre 2026) avec 4,5 étoiles sur 100 évaluations ; ses notes de version citent une interface de chat repensée, l\'appel d\'outils, la prise en charge des serveurs MCP, les Skills et la quantification du cache KV, ainsi que des moteurs llama.cpp, MLX et MNN mis à jour. La description Google Play mentionne désormais aussi une option à vie à 349,99 $ pour les clients américains, absente des prix indiqués sur cette page : vérifiez le store avant de payer.',
+          },
         ],
       },
       verdict: {
@@ -1282,8 +1298,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Secret AI sur Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — description, version, date de mise à jour, section Sécurité des données et fourchette de prix, consultés le 19 octobre 2026.',
-          '[Secret AI sur l\'App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibilité, prix des formules, langues et notes de version, consultés le 19 octobre 2026.',
+          '[Secret AI sur Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — description, version, date de mise à jour, section Sécurité des données et fourchette de prix, consultés le 11 décembre 2026.',
+          '[Secret AI sur l\'App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibilité, prix des formules, langues et notes de version, consultés le 11 décembre 2026.',
           '[secretai.io](https://secretai.io) — fonctions, formules, catalogue de modèles et démonstration MCP, consultés le 19 octobre 2026.',
           '[Politique de confidentialité](https://secretai.io/legal/privacy) — déclarations sur le traitement des données, mise à jour pour la dernière fois le 13 mai 2025.',
         ],
@@ -1304,8 +1320,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-ja.webp',
     title: 'Secret AI レビュー：iPhone・Android・Mac向けのプライベートなオフラインAIチャット',
@@ -1353,9 +1369,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GGUF（llama.cpp）、MNN、MLXのモデルを実行します。開発者は、利用可能なモデルとしてQwen3.5 VL、Gemma 4、LFM2.5 VL、MiniCPM 5、gpt-oss、Llama 4、Phi 4、Mistralを挙げています。',
           'カスタムAIキャラクター、SKILL.mdファイルで書くSkills、ツール呼び出しを承認制にしたMCPサーバーを追加できます。',
           '[Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm)と[App Store](https://apps.apple.com/us/app/secret-ai/id6744668980)で入手でき、App StoreにはiPhone、iPad、Mac、Apple Visionが掲載されています。',
-          'Android版はバージョン1.12.2、2026年10月15日更新（2026年10月19日時点の掲載内容）。',
+          'Android版はバージョン1.12.3、2026年12月10日更新（2026年12月11日時点の掲載内容）。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1421,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '提供元：ワイオミング州に登録されたSecret AI L.L.C.。公式サイト、Discordコミュニティ、Hugging Faceのページがあります。',
-          '実績：Google Playでは2025年5月12日に公開、5万回以上のダウンロードと976件の評価で平均4.1。App Storeでは83件の評価で4.5。',
+          '実績：Google Playでは2025年5月12日に公開、5万回以上のダウンロードと976件の評価で平均4.1。App Storeでは100件の評価で4.5。',
           'プライバシーの表明：Google Playの「データセーフティ」では、データの収集も第三者への共有もないとされています。',
           '動作条件：Android 7.0以降、iOS・iPadOS 17.0以降、macOS 14.0以降。AIモデルはアプリ内で別途ダウンロードします。',
         ],
@@ -1575,6 +1591,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '子どもが使っても問題ありませんか？',
             a: 'Google Playでは「ティーン」、App Storeでは13歳以上に分類され、App Storeはユーザー生成コンテンツを含むカテゴリとして挙げています。プライバシーポリシーには、13歳未満の子どもを対象としていないと書かれています。',
           },
+          {
+            q: 'Secret AIの現行バージョンはどれで、ストアの掲載内容は今どうなっていますか？',
+            a: '2026年12月11日時点で、Google PlayにはAndroid版バージョン1.12.3（2026年12月10日更新、5万回以上のダウンロード）が掲載されています。米国App Storeにはバージョン1.12.0（2026年9月16日）が、100件の評価で平均4.5として掲載され、リリースノートには刷新されたチャット画面、ツール呼び出し、MCPサーバー対応、Skills、KVキャッシュ量子化、更新されたllama.cpp・MLX・MNNエンジンが挙げられています。Google Playの説明文には、米国向けの買い切り（ライフタイム）プラン349.99ドルの記載も加わっており、このページに載せた価格には含まれていません。購入前にストアでご確認ください。',
+          },
         ],
       },
       verdict: {
@@ -1586,8 +1606,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Google PlayのSecret AI](https://play.google.com/store/apps/details?id=io.secretai.llm) — 説明文、バージョン、更新日、データセーフティ、価格帯（2026年10月19日確認）。',
-          '[App StoreのSecret AI](https://apps.apple.com/us/app/secret-ai/id6744668980) — 対応環境、プラン価格、言語、リリースノート（2026年10月19日確認）。',
+          '[Google PlayのSecret AI](https://play.google.com/store/apps/details?id=io.secretai.llm) — 説明文、バージョン、更新日、データセーフティ、価格帯（2026年12月11日確認）。',
+          '[App StoreのSecret AI](https://apps.apple.com/us/app/secret-ai/id6744668980) — 対応環境、プラン価格、言語、リリースノート（2026年12月11日確認）。',
           '[secretai.io](https://secretai.io) — 機能、プラン、モデルカタログ、MCPのデモ（2026年10月19日確認）。',
           '[プライバシーポリシー](https://secretai.io/legal/privacy) — データの扱いに関する記述（2025年5月13日更新）。',
         ],
@@ -1608,8 +1628,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-pt.webp',
     title: 'Análise do Secret AI: chat de IA privado e offline para iPhone, Android e Mac',
@@ -1657,9 +1677,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Executa modelos GGUF (llama.cpp), MNN e MLX; o desenvolvedor cita Qwen3.5 VL, Gemma 4, LFM2.5 VL, MiniCPM 5, gpt-oss, Llama 4, Phi 4 e Mistral entre os modelos disponíveis.',
           'Acrescenta personagens de IA personalizados, Skills escritas como arquivos SKILL.md e servidores MCP cujas chamadas de ferramentas você aprova.',
           'Disponível no [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) e na [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980), que lista iPhone, iPad, Mac e Apple Vision.',
-          'Versão 1.12.2 para Android, atualizada pela última vez em 15 de outubro de 2026 (estado da página em 19 de outubro de 2026).',
+          'Versão 1.12.3 para Android, atualizada pela última vez em 10 de dezembro de 2026 (estado da página em 11 de dezembro de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1725,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Publicador: Secret AI L.L.C., registrada em Wyoming, com site próprio, uma comunidade no Discord e uma página no Hugging Face.',
-          'Histórico: no Google Play desde 12 de maio de 2025, com mais de 50 mil downloads e nota 4.1 em 976 avaliações; a App Store mostra 4.5 em 83 avaliações.',
+          'Histórico: no Google Play desde 12 de maio de 2025, com mais de 50 mil downloads e nota 4.1 em 976 avaliações; a App Store mostra 4.5 em 100 avaliações.',
           'Declaração de privacidade: a seção Segurança dos dados do Google Play informa que nenhum dado é coletado nem compartilhado com terceiros.',
           'Requisitos: Android 7.0 ou superior, iOS e iPadOS 17.0 ou superior, macOS 14.0 ou superior; o modelo de IA é um download separado dentro do app.',
         ],
@@ -1879,6 +1899,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ele é adequado para crianças?',
             a: 'O Google Play o classifica como Teen e a App Store como 13+, e a App Store lista conteúdo gerado por usuários entre as categorias; a política de privacidade diz que ele não se destina a crianças menores de 13 anos.',
           },
+          {
+            q: 'Qual é a versão atual do Secret AI e o que dizem agora as páginas das lojas?',
+            a: 'Em 11 de dezembro de 2026, o Google Play lista a versão 1.12.3 para Android, atualizada em 10 de dezembro de 2026, com mais de 50 mil downloads. A App Store dos EUA lista a versão 1.12.0 (16 de setembro de 2026) com 4,5 estrelas em 100 avaliações; as notas da versão citam uma interface de chat redesenhada, chamada de ferramentas, suporte a servidores MCP, Skills e quantização do cache KV, além de motores llama.cpp, MLX e MNN atualizados. A descrição do Google Play agora também menciona uma opção vitalícia de US$ 349,99 para clientes dos EUA, que não consta entre os preços desta página; confira a loja antes de pagar.',
+          },
         ],
       },
       verdict: {
@@ -1890,8 +1914,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Secret AI no Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — descrição, versão, data de atualização, seção Segurança dos dados e faixa de preço, consultados em 19 de outubro de 2026.',
-          '[Secret AI na App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibilidade, preços dos planos, idiomas e notas da versão, consultados em 19 de outubro de 2026.',
+          '[Secret AI no Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — descrição, versão, data de atualização, seção Segurança dos dados e faixa de preço, consultados em 11 de dezembro de 2026.',
+          '[Secret AI na App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — compatibilidade, preços dos planos, idiomas e notas da versão, consultados em 11 de dezembro de 2026.',
           '[secretai.io](https://secretai.io) — recursos, planos, catálogo de modelos e demonstração de MCP, consultados em 19 de outubro de 2026.',
           '[Política de privacidade](https://secretai.io/legal/privacy) — declarações sobre o tratamento de dados, atualizada pela última vez em 13 de maio de 2025.',
         ],
@@ -1912,8 +1936,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-ar.webp',
     title: 'مراجعة Secret AI: دردشة ذكاء اصطناعي خاصة دون إنترنت على iPhone وAndroid وMac',
@@ -1961,9 +1985,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يشغّل نماذج GGUF (llama.cpp) وMNN وMLX؛ ويذكر المطوّر Qwen3.5 VL وGemma 4 وLFM2.5 VL وMiniCPM 5 وgpt-oss وLlama 4 وPhi 4 وMistral ضمن النماذج المتاحة.',
           'يضيف شخصيات ذكاء اصطناعي مخصصة، وSkills تُكتب كملفات SKILL.md، وخوادم MCP توافق أنت على استدعاءات أدواتها.',
           'متاح على [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) وعلى [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980)، الذي يعرض iPhone وiPad وMac وApple Vision.',
-          'إصدار Android 1.12.2، آخر تحديث في 15 أكتوبر 2026 (حالة الصفحة في 19 أكتوبر 2026).',
+          'إصدار Android 1.12.3، آخر تحديث في 10 ديسمبر 2026 (حالة الصفحة في 11 ديسمبر 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2029,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'الناشر: Secret AI L.L.C. المسجّلة في ولاية وايومنغ، ولها موقع خاص ومجتمع على Discord وصفحة على Hugging Face.',
-          'السجل: على Google Play منذ 12 مايو 2025 مع أكثر من 50 ألف تنزيل وتقييم 4.1 من 976 تقييمًا؛ ويعرض App Store تقييم 4.5 من 83 تقييمًا.',
+          'السجل: على Google Play منذ 12 مايو 2025 مع أكثر من 50 ألف تنزيل وتقييم 4.1 من 976 تقييمًا؛ ويعرض App Store تقييم 4.5 من 100 تقييم.',
           'إعلان الخصوصية: يذكر قسم أمان البيانات في Google Play أنه لا تُجمع بيانات ولا تُشارك مع أطراف ثالثة.',
           'المتطلبات: Android 7.0 أو أحدث، وiOS وiPadOS 17.0 أو أحدث، وmacOS 14.0 أو أحدث؛ ونموذج الذكاء الاصطناعي تنزيل منفصل داخل التطبيق.',
         ],
@@ -2183,6 +2207,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يناسب الأطفال؟',
             a: 'يصنّفه Google Play للمراهقين (Teen) ويصنّفه App Store بـ 13+، ويدرج App Store المحتوى الذي ينشئه المستخدمون ضمن فئاته؛ وتذكر سياسة الخصوصية أنه غير موجّه للأطفال دون 13 عامًا.',
           },
+          {
+            q: 'ما إصدار Secret AI الحالي، وماذا تقول صفحات المتاجر الآن؟',
+            a: 'في 11 ديسمبر 2026 يعرض Google Play إصدار Android 1.12.3 المحدَّث في 10 ديسمبر 2026 مع أكثر من 50 ألف تنزيل. ويعرض App Store الأمريكي الإصدار 1.12.0 (16 سبتمبر 2026) بتقييم 4.5 من 100 تقييم؛ وتذكر ملاحظات إصداره واجهة دردشة أُعيد تصميمها واستدعاء الأدوات ودعم خوادم MCP وSkills وتكميم ذاكرة KV المؤقتة، إضافة إلى محركات llama.cpp وMLX وMNN المحدَّثة. ويذكر وصف Google Play الآن أيضًا خيارًا مدى الحياة بسعر 349.99 دولارًا للعملاء في الولايات المتحدة، وهو غير مدرج ضمن الأسعار المذكورة في هذه الصفحة، فتحقق من المتجر قبل الدفع.',
+          },
         ],
       },
       verdict: {
@@ -2194,8 +2222,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Secret AI على Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — الوصف والإصدار وتاريخ التحديث وقسم أمان البيانات ونطاق الأسعار، جرى الاطلاع عليها في 19 أكتوبر 2026.',
-          '[Secret AI على App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — التوافق وأسعار الخطط واللغات وملاحظات الإصدار، جرى الاطلاع عليها في 19 أكتوبر 2026.',
+          '[Secret AI على Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) — الوصف والإصدار وتاريخ التحديث وقسم أمان البيانات ونطاق الأسعار، جرى الاطلاع عليها في 11 ديسمبر 2026.',
+          '[Secret AI على App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) — التوافق وأسعار الخطط واللغات وملاحظات الإصدار، جرى الاطلاع عليها في 11 ديسمبر 2026.',
           '[secretai.io](https://secretai.io) — الميزات والخطط وكتالوج النماذج والعرض التوضيحي لـ MCP، جرى الاطلاع عليها في 19 أكتوبر 2026.',
           '[سياسة الخصوصية](https://secretai.io/legal/privacy) — تصريحات التعامل مع البيانات، محدّثة آخر مرة في 13 مايو 2025.',
         ],
@@ -2216,8 +2244,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-zh.webp',
     title: 'Secret AI 评测：iPhone、Android 和 Mac 上的私密离线 AI 聊天',
@@ -2265,9 +2293,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '运行 GGUF（llama.cpp）、MNN 和 MLX 模型；开发者列出的可用模型包括 Qwen3.5 VL、Gemma 4、LFM2.5 VL、MiniCPM 5、gpt-oss、Llama 4、Phi 4 和 Mistral。',
           '新增自定义 AI 角色、以 SKILL.md 文件编写的 Skills，以及需要你批准工具调用的 MCP 服务器。',
           '可通过 [Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm) 和 [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980) 获取，后者列出 iPhone、iPad、Mac 和 Apple Vision。',
-          'Android 版本 1.12.2，最近更新于 2026年10月15日（2026年10月19日页面状态）。',
+          'Android 版本 1.12.3，最近更新于 2026年12月10日（2026年12月11日页面状态）。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2333,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '发布者：Secret AI L.L.C.，注册于怀俄明州，设有官方网站、Discord 社区和 Hugging Face 页面。',
-          '履历：2025年5月12日起在 Google Play 上架，下载量 5 万次以上，976 条评分，平均 4.1；App Store 显示 83 条评分，平均 4.5。',
+          '履历：2025年5月12日起在 Google Play 上架，下载量 5 万次以上，976 条评分，平均 4.1；App Store 显示 100 条评分，平均 4.5。',
           '隐私声明：Google Play 的“数据安全”部分称不收集数据，也不与第三方共享。',
           '运行要求：Android 7.0 或更高版本，iOS 和 iPadOS 17.0 或更高版本，macOS 14.0 或更高版本；AI 模型需在应用内另行下载。',
         ],
@@ -2487,6 +2515,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '适合儿童使用吗？',
             a: 'Google Play 评级为 Teen，App Store 为 13+，且 App Store 的类别中列有用户生成内容；隐私政策称应用不面向 13 岁以下儿童。',
           },
+          {
+            q: 'Secret AI 当前是哪个版本，应用商店现在显示什么？',
+            a: '截至2026年12月11日，Google Play 列出 Android 版本 1.12.3（2026年12月10日更新，下载量 5 万次以上）。美国 App Store 列出版本 1.12.0（2026年9月16日），100 条评分平均 4.5；其更新说明提到重新设计的聊天界面、工具调用、MCP 服务器支持、Skills 和 KV 缓存量化，以及更新后的 llama.cpp、MLX 和 MNN 引擎。Google Play 的说明现在还提到面向美国用户的 349.99 美元终身选项，不在本页列出的价格之内，付款前请先查看商店。',
+          },
         ],
       },
       verdict: {
@@ -2498,8 +2530,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Google Play 上的 Secret AI](https://play.google.com/store/apps/details?id=io.secretai.llm) — 说明文字、版本、更新日期、数据安全部分和价格区间，2026年10月19日查阅。',
-          '[App Store 上的 Secret AI](https://apps.apple.com/us/app/secret-ai/id6744668980) — 兼容性、方案价格、语言和更新说明，2026年10月19日查阅。',
+          '[Google Play 上的 Secret AI](https://play.google.com/store/apps/details?id=io.secretai.llm) — 说明文字、版本、更新日期、数据安全部分和价格区间，2026年12月11日查阅。',
+          '[App Store 上的 Secret AI](https://apps.apple.com/us/app/secret-ai/id6744668980) — 兼容性、方案价格、语言和更新说明，2026年12月11日查阅。',
           '[secretai.io](https://secretai.io) — 功能、方案、模型目录和 MCP 演示，2026年10月19日查阅。',
           '[隐私政策](https://secretai.io/legal/privacy) — 数据处理声明，最近更新于 2025年5月13日。',
         ],
@@ -2520,8 +2552,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/secret-ai-review-hero-ko.webp',
     title: 'Secret AI 리뷰: iPhone, Android, Mac용 비공개 오프라인 AI 채팅',
@@ -2569,9 +2601,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GGUF(llama.cpp), MNN, MLX 모델을 실행하며, 개발자는 Qwen3.5 VL, Gemma 4, LFM2.5 VL, MiniCPM 5, gpt-oss, Llama 4, Phi 4, Mistral을 제공 모델로 꼽습니다.',
           '사용자 지정 AI 캐릭터, SKILL.md 파일로 작성하는 Skills, 도구 호출을 사용자가 승인하는 MCP 서버를 더했습니다.',
           '[Google Play](https://play.google.com/store/apps/details?id=io.secretai.llm)와 [App Store](https://apps.apple.com/us/app/secret-ai/id6744668980)에서 받을 수 있으며, App Store에는 iPhone, iPad, Mac, Apple Vision이 표시됩니다.',
-          'Android 버전 1.12.2, 2026년 10월 15일 마지막 업데이트(2026년 10월 19일 기준 등록 정보).',
+          'Android 버전 1.12.3, 2026년 12월 10일 마지막 업데이트(2026년 12월 11일 기준 등록 정보).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2637,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '게시자: 와이오밍주에 등록된 Secret AI L.L.C.이며, 자체 웹사이트와 Discord 커뮤니티, Hugging Face 페이지를 운영합니다.',
-          '이력: 2025년 5월 12일부터 Google Play에 올라와 있으며 다운로드 5만 회 이상, 평점 976건에 평균 4.1이고, App Store에는 평점 83건에 평균 4.5가 표시됩니다.',
+          '이력: 2025년 5월 12일부터 Google Play에 올라와 있으며 다운로드 5만 회 이상, 평점 976건에 평균 4.1이고, App Store에는 평점 100건에 평균 4.5가 표시됩니다.',
           '개인정보 표시: Google Play의 데이터 보안 섹션은 수집하는 데이터가 없고 제3자와 공유하지 않는다고 밝힙니다.',
           '요구 사항: Android 7.0 이상, iOS 및 iPadOS 17.0 이상, macOS 14.0 이상이며, AI 모델은 앱 안에서 별도로 내려받습니다.',
         ],
@@ -2791,6 +2823,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '어린이에게 적합한가요?',
             a: 'Google Play는 Teen, App Store는 13+로 분류하며 App Store는 사용자 생성 콘텐츠를 해당 범주에 표시합니다. 개인정보처리방침은 13세 미만 어린이를 대상으로 하지 않는다고 밝힙니다.',
           },
+          {
+            q: 'Secret AI의 현재 버전은 무엇이며, 스토어 등록 정보는 지금 어떻게 되어 있나요?',
+            a: '2026년 12월 11일 기준 Google Play에는 Android 버전 1.12.3(2026년 12월 10일 업데이트, 다운로드 5만 회 이상)이 올라와 있습니다. 미국 App Store에는 버전 1.12.0(2026년 9월 16일)이 평점 100건에 평균 4.5로 표시되며, 릴리스 노트에는 새로 디자인된 채팅 화면, 도구 호출, MCP 서버 지원, Skills, KV 캐시 양자화, 그리고 업데이트된 llama.cpp·MLX·MNN 엔진이 적혀 있습니다. Google Play 설명에는 이제 미국 고객용 349.99달러 평생 이용 옵션도 언급되어 있는데, 이는 이 페이지에 적은 가격에 포함되지 않으므로 결제 전에 스토어에서 확인하세요.',
+          },
         ],
       },
       verdict: {
@@ -2802,8 +2838,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 Secret AI](https://play.google.com/store/apps/details?id=io.secretai.llm) — 설명문, 버전, 업데이트 날짜, 데이터 보안 섹션, 가격 범위(2026년 10월 19일 확인).',
-          '[App Store의 Secret AI](https://apps.apple.com/us/app/secret-ai/id6744668980) — 호환성, 플랜 가격, 언어, 릴리스 노트(2026년 10월 19일 확인).',
+          '[Google Play의 Secret AI](https://play.google.com/store/apps/details?id=io.secretai.llm) — 설명문, 버전, 업데이트 날짜, 데이터 보안 섹션, 가격 범위(2026년 12월 11일 확인).',
+          '[App Store의 Secret AI](https://apps.apple.com/us/app/secret-ai/id6744668980) — 호환성, 플랜 가격, 언어, 릴리스 노트(2026년 12월 11일 확인).',
           '[secretai.io](https://secretai.io) — 기능, 플랜, 모델 카탈로그, MCP 데모(2026년 10월 19일 확인).',
           '[개인정보처리방침](https://secretai.io/legal/privacy) — 데이터 처리에 관한 설명(2025년 5월 13일 마지막 업데이트).',
         ],
