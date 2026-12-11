@@ -336,7 +336,7 @@ export function DirectoryClient({ apps, lang, ui }: Props) {
           {t('secAllTitle', ui)}
         </DirSectionHeading>
         <div className="mb-4">
-          <StatsBar total={apps.length} visible={sorted.length} byLocality={localityCounts} lang={lang} />
+          <StatsBar total={apps.length} visible={sorted.length} byLocality={localityCounts} lang={lang} onShowAll={fitMyMachine ? () => { setFitMyMachine(false); resetPaging() } : undefined} />
         </div>
       </div>
 

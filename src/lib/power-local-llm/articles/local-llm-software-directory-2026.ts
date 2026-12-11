@@ -6,15 +6,19 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { TOTAL_TOOL_COUNT } from '../apps-barrel'
-import { TOTAL_CATEGORY_GROUP_COUNT } from '../apps/categories'
+import { TOTAL_CATEGORY_GROUP_COUNT, CATEGORY_GROUP_LABEL_I18N } from '../apps/categories'
+
+// Category names come from the taxonomy, so the listed names always match the count.
+const categoryNames = (lang: Language, sep: string) =>
+  Object.values(CATEGORY_GROUP_LABEL_I18N).map((label) => label[lang]).join(sep)
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'Local LLM Apps & Software Directory: ' + TOTAL_TOOL_COUNT + ' Tools for Running AI Locally (2026)',
     seoTitle: 'Local LLM Apps & Software: ' + TOTAL_TOOL_COUNT + ' Tools to Compare (2026)',
@@ -54,20 +58,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'What are the best local LLM tools to run AI on my own hardware in 2026?',
         answer:
-          'Start with a runtime — Ollama is the fastest path for almost everyone, llama.cpp if you want the lowest-level control, vLLM if you need to serve multiple users. Add a desktop app (LM Studio, Jan, GPT4All) or web UI (Open WebUI, LibreChat) on top for chat. Add a coding harness (PearAI, Cline, Aider — Continue.dev is discontinued) if you want autocomplete and chat in your editor or terminal. Add a RAG system (AnythingLLM, PrivateGPT, Open WebUI built-in RAG) if you want to chat with your own documents. Add an agent framework (LangChain, CrewAI, SuperAGI) if you need multi-step orchestration. Beyond that the catalogue covers voice/audio, mobile clients, Obsidian/Logseq integrations, and image generation. The full directory below lists ' + TOTAL_TOOL_COUNT + ' projects with licences and primary URLs.',
+          'Start with a runtime — Ollama is the fastest path for almost everyone, llama.cpp if you want the lowest-level control, vLLM if you need to serve multiple users. Add a desktop app (LM Studio, Jan, GPT4All) or web UI (Open WebUI, LibreChat) on top for chat. Add a coding harness (PearAI, Cline, Aider — Continue.dev is discontinued) if you want autocomplete and chat in your editor or terminal. Add a RAG system (AnythingLLM, PrivateGPT, Open WebUI built-in RAG) if you want to chat with your own documents. Add an agent framework (LangChain, CrewAI) if you need multi-step orchestration. Beyond that the catalogue covers voice/audio, mobile clients, Obsidian/Logseq integrations, and image generation. The full directory below lists ' + TOTAL_TOOL_COUNT + ' projects with licences and primary URLs.',
         bullets: [
-          'Pick a runtime first — Ollama (easiest), llama.cpp (foundational), or vLLM (multi-user serving) cover 95% of use cases.',
+          'Pick a runtime first — Ollama (easiest), llama.cpp (foundational), or vLLM (multi-user serving) cover most use cases.',
           'Add a chat surface — LM Studio (best GUI), Jan (privacy-first), or Open WebUI (browser-based, popular self-host).',
           'For IDE coding: PearAI or Windsurf for full IDE environments, Cline for autonomous edits (Continue.dev is discontinued).',
           'For terminal coding: Aider for git-native diffs, ShellGPT or aichat for command generation and chat.',
           'For RAG: AnythingLLM (easiest), PrivateGPT (offline-leaning), Open WebUI (built-in RAG inside the chat UI).',
-          'For agents: LangChain, CrewAI, or SuperAGI for multi-step orchestration and autonomous workflows.',
+          'For agents: LangChain or CrewAI for multi-step orchestration and autonomous workflows.',
           'For voice/audio: Whisper.cpp + Piper TTS for fully-local speech-to-text and text-to-speech, XTTS v2 for voice cloning.',
           'For images: Stable Diffusion with ComfyUI or AUTOMATIC1111 WebUI for local image generation with no cloud calls.',
-          'For mobile: MLC Chat or PocketPal AI on Android, Private LLM or Enchanted on iOS — all run actually-useful 2-4B models on flagship phones.',
+          'For mobile: PocketPal AI on Android, Private LLM or Enchanted on iOS — all run actually-useful 2-4B models on flagship phones.',
           'For notes: Smart Connections in Obsidian or Copilot for Obsidian to add semantic search and LLM chat to your vault.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -92,14 +95,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' categories, ' + TOTAL_TOOL_COUNT + ' projects, one map.** Run & Serve, Chat & Assistants, Agents & Automation, Code & Development, Documents & Research, Knowledge & Retrieval, Voice & Audio, Images & Video, Photos, Cameras & Home, Train & Customize, LLMOps & Security, Hardware & Edge, Industry & Domain (apps with no direct competitor, such as health), and At the Edge (emerging protocols and unproven ideas) — most popular projects in 2026 fit in one primary category, and many span more than one.',
-          '**Pick a runtime first.** Ollama is the right default for ~95% of readers; llama.cpp is the foundational engine underneath most other tools; vLLM is the production-serving pick for multi-user setups.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' categories, ' + TOTAL_TOOL_COUNT + ' projects, one map.** ' + categoryNames('en', ' · ') + '. Many projects span more than one category.',
+          '**Pick a runtime first.** Ollama is the right default for most readers; llama.cpp is the foundational engine underneath most other tools; vLLM is the production-serving pick for multi-user setups.',
           '**Most categories above Run & Serve are optional.** A desktop app OR a web UI is enough for chat. Add a code assistant or CLI tool only when you want code help; add a RAG system only when you want to chat with your own documents; add an agent framework only when one-shot calls stop being enough; add Images & Video only when you need visual output.',
           '**Licence matters for commercial use.** MIT and Apache 2.0 dominate the ecosystem. AGPL appears on a handful of UIs (text-generation-webui, KoboldCpp, SillyTavern) — fine for personal use, more deliberate for commercial deployments. The "License" column below names every one explicitly; see [AI & open-source software licenses explained](/power-local-llm/ai-tool-licenses-explained) for what MIT, Apache-2.0, AGPL-3.0, and the other license types below actually require.',
           '**Multi-tool stacks are normal.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion is a single-machine setup that covers chat, RAG, coding, and image generation without compromise. The "Common Real-World Stacks" table below names the recipes that actually work in 2026.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-en.svg',
-        imageCaption: 'The ' + TOTAL_CATEGORY_GROUP_COUNT + ' categories of a local LLM stack: ' + TOTAL_TOOL_COUNT + ' actively-maintained projects spanning Run & Serve (Ollama, llama.cpp, vLLM), Chat & Assistants (LM Studio, Jan, GPT4All), Code & Development (Cline, LangChain, CrewAI), Knowledge & Retrieval (AnythingLLM, PrivateGPT), Voice & Audio (Whisper.cpp, Piper), Images & Video (Stable Diffusion, ComfyUI), and eight more groups from Agents & Automation to At the Edge.',
+        imageCaption: 'The ' + TOTAL_CATEGORY_GROUP_COUNT + ' categories of the directory, covering ' + TOTAL_TOOL_COUNT + ' listed projects.',
       },
       runtimes: {
         id: 'runtimes',
@@ -433,9 +436,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Description', 'License', 'Stars'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Description': 'Foundational open-source image generation model', 'License': 'OpenRAIL' },
-          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Description': 'Node-based UI for advanced image generation workflows — active, release 1wk ago', 'License': 'GPL 3.0', 'Stars': '131.2k'},
+          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Description': 'Node-based UI for advanced image generation workflows', 'License': 'GPL 3.0', 'Stars': '131.2k'},
           { 'Tool': '**AUTOMATIC1111 WebUI**', 'Link': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', 'Description': 'Most popular web UI for Stable Diffusion — no release since 2025 (19+ mo)', 'License': 'AGPL 3.0', 'Stars': '164.8k'},
-          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Description': 'Professional-grade image generation with intuitive UI — active, release 1wk ago', 'License': 'Apache 2.0', 'Stars': '28.1k' },
+          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Description': 'Professional-grade image generation with intuitive UI', 'License': 'Apache 2.0', 'Stars': '28.1k' },
           { 'Tool': '**Fooocus**', 'Link': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', 'Description': 'Streamlined Stable Diffusion UI, simple setup — no release since 2024 (2+ yrs)', 'License': 'GPL 3.0', 'Stars': '52.7k'},
           { 'Tool': '**StableSwarmUI**', 'Link': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', 'Description': 'Official Stability AI UI with multi-model support — no release since 2024 (2+ yrs)', 'License': 'Apache 2.0', 'Stars': '4.9k'},
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Description': 'Precise control over image generation with spatial guidance — no releases, push 2024 (2+ yrs)', 'License': 'Apache 2.0', 'Stars': '34.1k'},
@@ -488,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: 'Common Real-World Stacks',
         content:
-          '**For readers who do not want to read all ' + TOTAL_CATEGORY_GROUP_COUNT + ' categories, pick the closest stack and copy it.** Each row pairs a real goal with a tested combination and the hardware floor it actually runs on.',
+          '**For readers who do not want to read all ' + TOTAL_CATEGORY_GROUP_COUNT + ' categories, pick the closest stack and copy it.** Each row pairs a goal with a suggested combination and an approximate hardware minimum.',
         columns: ['Goal', 'Stack', 'Hardware floor'],
         rows: [
           { 'Goal': 'Just chat casually', 'Stack': 'LM Studio standalone', 'Hardware floor': '16 GB RAM, no GPU' },
@@ -510,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'How This Directory Stays Current',
         content:
-          '**This directory is continuously maintained, with individual entries updated as projects, pricing, licences, platforms, and hardware requirements change.** Larger structural reviews happen quarterly, with focused updates throughout the year. Recent expansions added dozens of new tools across every category, split voice/multimodal into three focused categories (speech-to-text, text-to-speech, vision), split coding assistants into IDE integrations and terminal tools, and added an entirely new Images & Video category. All links and licenses were reverified; new entries (PearAI, Windsurf, Sourcegraph Cody, SuperAGI, Leon AI, Draw Things, Fooocus, StableSwarmUI, and others) were validated for active maintenance. Inclusion criteria: project is actively maintained (commits in the last 90 days), has a verifiable open-source licence or a clear commercial-use statement, and either holds meaningful user share in 2026 or fills a category that would otherwise be empty. Projects that go inactive for more than two release cycles are removed; new entrants that pass the criteria are added at the next review. To suggest a project for inclusion, open an issue or PR against the PromptQuorum repository — include the project URL, licence, and a one-sentence description in the format above.',
+          '**Entries are updated as projects, pricing, licences, platforms and hardware requirements change.** Larger structural reviews happen quarterly. Quiet projects stay listed so you can still find them, but they are labelled: an app with a known last-update date more than 3 months old carries a warning, and after 6 months it is greyed out as likely inactive. Where we have no dated source for an app\'s last update, no warning is shown. Check the project\'s own page before relying on it. To suggest a project, open an issue or PR against the PromptQuorum repository with the project URL, licence and a one-sentence description.',
       },
       sources: {
         id: 'sources',
@@ -626,8 +629,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'Verzeichnis für LLM-Tools & lokale KI-Software: ' + TOTAL_TOOL_COUNT + ' Apps zum lokalen Ausführen (2026)',
     seoTitle: 'LLM-Tools für lokale KI: ' + TOTAL_TOOL_COUNT + ' Apps im Vergleich (2026)',
@@ -664,20 +667,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welches sind die besten lokalen LLM-Tools, um KI auf eigener Hardware zu betreiben (2026)?',
         answer:
-          'Beginnen Sie mit einer Laufzeitumgebung — Ollama ist für fast alle der schnellste Einstieg, llama.cpp für maximale Kontrolle auf unterster Ebene, vLLM wenn Sie mehrere Nutzer gleichzeitig bedienen müssen. Fügen Sie eine Desktop-App (LM Studio, Jan, GPT4All) oder ein Web-UI (Open WebUI, LibreChat) als Chat-Oberfläche hinzu. Ergänzen Sie ein Coding-Werkzeug (PearAI, Cline, Aider — Continue.dev ist eingestellt) wenn Sie Autovervollständigung und Chat in Ihrem Editor oder Terminal wünschen. Ergänzen Sie ein RAG-System (AnythingLLM, PrivateGPT, Open WebUI mit integriertem RAG) wenn Sie mit eigenen Dokumenten chatten möchten. Ergänzen Sie ein Agenten-Framework (LangChain, CrewAI, SuperAGI), wenn Sie mehrstufige Orchestrierung benötigen. Darüber hinaus deckt der Katalog Sprache/Audio, Mobile-Clients, Obsidian/Logseq-Integrationen und Bildgenerierung ab. Das vollständige Verzeichnis unten listet ' + TOTAL_TOOL_COUNT + ' Projekte mit Lizenzen und primären URLs auf.',
+          'Beginnen Sie mit einer Laufzeitumgebung — Ollama ist für fast alle der schnellste Einstieg, llama.cpp für maximale Kontrolle auf unterster Ebene, vLLM wenn Sie mehrere Nutzer gleichzeitig bedienen müssen. Fügen Sie eine Desktop-App (LM Studio, Jan, GPT4All) oder ein Web-UI (Open WebUI, LibreChat) als Chat-Oberfläche hinzu. Ergänzen Sie ein Coding-Werkzeug (PearAI, Cline, Aider — Continue.dev ist eingestellt) wenn Sie Autovervollständigung und Chat in Ihrem Editor oder Terminal wünschen. Ergänzen Sie ein RAG-System (AnythingLLM, PrivateGPT, Open WebUI mit integriertem RAG) wenn Sie mit eigenen Dokumenten chatten möchten. Ergänzen Sie ein Agenten-Framework (LangChain, CrewAI), wenn Sie mehrstufige Orchestrierung benötigen. Darüber hinaus deckt der Katalog Sprache/Audio, Mobile-Clients, Obsidian/Logseq-Integrationen und Bildgenerierung ab. Das vollständige Verzeichnis unten listet ' + TOTAL_TOOL_COUNT + ' Projekte mit Lizenzen und primären URLs auf.',
         bullets: [
-          'Wählen Sie zuerst eine Laufzeitumgebung — Ollama (am einfachsten), llama.cpp (grundlegend) oder vLLM (Multi-User-Serving) decken 95 % der Anwendungsfälle ab.',
+          'Wählen Sie zuerst eine Laufzeitumgebung — Ollama (am einfachsten), llama.cpp (grundlegend) oder vLLM (Multi-User-Serving) decken die meisten Anwendungsfälle ab.',
           'Fügen Sie eine Chat-Oberfläche hinzu — LM Studio (beste GUI), Jan (datenschutzorientiert) oder Open WebUI (browserbasiert, beliebtes Self-Hosting).',
           'Für IDE-Coding: PearAI oder Windsurf für vollständige IDE-Umgebungen, Cline für autonome Edits (Continue.dev ist eingestellt).',
           'Für Terminal-Coding: Aider für git-native Diffs, ShellGPT oder aichat für Befehlsgenerierung und Chat.',
           'Für RAG: AnythingLLM (am einfachsten), PrivateGPT (offline-fokussiert), Open WebUI (integriertes RAG in der Chat-Oberfläche).',
-          'Für Agenten: LangChain, CrewAI oder SuperAGI für mehrstufige Orchestrierung und autonome Workflows.',
+          'Für Agenten: LangChain oder CrewAI für mehrstufige Orchestrierung und autonome Workflows.',
           'Für Sprache/Audio: Whisper.cpp + Piper TTS für vollständig lokale Sprache-zu-Text- und Text-zu-Sprache-Verarbeitung, XTTS v2 für Voice-Cloning.',
           'Für Bilder: Stable Diffusion mit ComfyUI oder AUTOMATIC1111 WebUI für lokale Bildgenerierung ohne Cloud-Aufrufe.',
-          'Für Mobile: MLC Chat oder PocketPal AI auf Android, Private LLM oder Enchanted auf iOS — alle führen praxistaugliche 2-4B-Modelle auf aktuellen Smartphones aus.',
+          'Für Mobile: PocketPal AI auf Android, Private LLM oder Enchanted auf iOS — alle führen praxistaugliche 2-4B-Modelle auf aktuellen Smartphones aus.',
           'Für Notizen: Smart Connections in Obsidian oder Copilot for Obsidian für semantische Suche und LLM-Chat in Ihrem Vault.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -708,14 +710,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Zehn Schichten, ' + TOTAL_TOOL_COUNT + ' Projekte, eine Übersichtskarte.** Laufzeitumgebungen, Desktop-Apps, Web-UIs, IDE-Integrationen, Terminal-Tools, RAG-Systeme, Agenten-Frameworks, Sprache/Audio/Vision, Mobile-Clients, spezialisierte Produktivitäts-Plugins und Bildgenerierung — fast jedes bekannte Projekt aus 2026 lässt sich exakt einer dieser Schichten zuordnen.',
-          '**Wählen Sie zuerst eine Laufzeitumgebung.** Ollama ist für ~95 % der Leserinnen und Leser die richtige Standardwahl; llama.cpp ist die grundlegende Engine hinter den meisten anderen Tools; vLLM ist die Produktionsalternative für Multi-User-Setups auf echten GPUs.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien, ' + TOTAL_TOOL_COUNT + ' Projekte, eine Übersicht.** ' + categoryNames('de', ' · ') + '. Viele Projekte gehören zu mehr als einer Kategorie.',
+          '**Wählen Sie zuerst eine Laufzeitumgebung.** Ollama ist für die meisten Leserinnen und Leser die richtige Standardwahl; llama.cpp ist die grundlegende Engine hinter den meisten anderen Tools; vLLM ist die Produktionsalternative für Multi-User-Setups auf echten GPUs.',
           '**Die meisten Schichten oberhalb der Laufzeitumgebung sind optional.** Eine Desktop-App ODER ein Web-UI reicht für den Chat aus. Fügen Sie eine IDE-Integration nur dann hinzu, wenn Sie Code-Unterstützung wünschen; Terminal-Tools nur dann, wenn Sie CLI-Workflows möchten; ein RAG-System nur dann, wenn Sie mit eigenen Dokumenten chatten möchten; ein Agenten-Framework nur dann, wenn One-Shot-Aufrufe nicht mehr ausreichen; Bildgenerierung nur dann, wenn Sie visuelle Ausgaben benötigen.',
           '**Lizenzen sind relevant für den kommerziellen Einsatz.** MIT und Apache 2.0 dominieren das Ökosystem. AGPL findet sich bei einigen UIs (text-generation-webui, KoboldCpp, SillyTavern) — für den Privatgebrauch unproblematisch, bei kommerziellen Deployments sorgfältig prüfen. Die Spalte „Lizenz" unten benennt jede Lizenz explizit.',
           '**Multi-Tool-Stacks sind die Norm.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion ist ein Single-Machine-Setup, das Chat, RAG, Coding und Bildgenerierung ohne Kompromisse abdeckt. Die Tabelle „Praktische Einsatz-Stacks" unten nennt die Rezepte, die in 2026 tatsächlich funktionieren.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-de.svg',
-        imageCaption: 'Die ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien eines lokalen LLM-Stacks: ' + TOTAL_TOOL_COUNT + ' aktiv gepflegte Projekte in Ausführen & Bereitstellen (Ollama, llama.cpp, vLLM), Chat & Assistenten (LM Studio, Jan, GPT4All), Code & Entwicklung (Cline, LangChain, CrewAI), Wissen & Abruf (AnythingLLM, PrivateGPT), Sprache & Audio (Whisper.cpp, Piper), Bilder & Video (Stable Diffusion, ComfyUI) Training & Betrieb, An der Grenze und Sonstiges & Nischen.',
+        imageCaption: 'Die ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien des Verzeichnisses mit ' + TOTAL_TOOL_COUNT + ' gelisteten Projekten.',
       },
       runtimes: {
         id: 'runtimes',
@@ -1048,9 +1050,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz', 'Sterne'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Beschreibung': 'Grundlegendes Open-Source-Bildgenerierungsmodell', 'Lizenz': 'OpenRAIL' },
-          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Beschreibung': 'Node-basiertes UI für fortgeschrittene Bildgenerierungs-Workflows — aktiv, Release vor 1 Woche', 'Lizenz': 'GPL 3.0', 'Sterne': '131.2k'},
+          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Beschreibung': 'Node-basiertes UI für fortgeschrittene Bildgenerierungs-Workflows', 'Lizenz': 'GPL 3.0', 'Sterne': '131.2k'},
           { 'Tool': '**AUTOMATIC1111 WebUI**', 'Link': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', 'Beschreibung': 'Populärstes Web-UI für Stable Diffusion — kein Release seit 2025 (19+ Monaten)', 'Lizenz': 'AGPL 3.0', 'Sterne': '164.8k'},
-          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Beschreibung': 'Professionelle Bildgenerierung mit intuitivem UI — aktiv, Release vor 1 Woche', 'Lizenz': 'Apache 2.0', 'Sterne': '28.1k' },
+          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Beschreibung': 'Professionelle Bildgenerierung mit intuitivem UI', 'Lizenz': 'Apache 2.0', 'Sterne': '28.1k' },
           { 'Tool': '**Fooocus**', 'Link': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', 'Beschreibung': 'Vereinfachtes Stable-Diffusion-UI, einfache Einrichtung — kein Release seit 2024 (2+ Jahren)', 'Lizenz': 'GPL 3.0', 'Sterne': '52.7k'},
           { 'Tool': '**StableSwarmUI**', 'Link': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', 'Beschreibung': 'Offizielles Stability-AI-UI mit Multi-Modell-Unterstützung — kein Release seit 2024 (2+ Jahren)', 'Lizenz': 'Apache 2.0', 'Sterne': '4.9k'},
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Beschreibung': 'Präzise Steuerung der Bildgenerierung mit räumlicher Führung — keine Releases, letzter Push 2024 (2+ Jahren)', 'Lizenz': 'Apache 2.0', 'Sterne': '34.1k'},
@@ -1103,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: 'Praktische Einsatz-Stacks',
         content:
-          '**Für Leserinnen und Leser, die nicht alle neun Kategorien durcharbeiten möchten: Wählen Sie den nächstpassenden Stack und übernehmen Sie ihn.** Jede Zeile verbindet ein konkretes Ziel mit einer bewährten Kombination und der tatsächlichen Hardware-Mindestanforderung.',
+          '**Wenn Sie nicht alle ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien durcharbeiten möchten: Wählen Sie den nächstpassenden Stack und übernehmen Sie ihn.** Jede Zeile verbindet ein Ziel mit einer vorgeschlagenen Kombination und einer ungefähren Hardware-Mindestanforderung.',
         columns: ['Ziel', 'Stack', 'Hardware-Mindestanforderung'],
         rows: [
           { 'Ziel': 'Einfacher Chat', 'Stack': 'LM Studio standalone', 'Hardware-Mindestanforderung': '16 GB RAM, keine GPU erforderlich' },
@@ -1123,7 +1125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'Aktualität des Verzeichnisses',
         content:
-          '**Dieses Verzeichnis wird fortlaufend gepflegt: Einzelne Einträge werden aktualisiert, sobald sich Projekte, Preise, Lizenzen, Plattformen und Hardware-Anforderungen ändern.** Größere strukturelle Überprüfungen finden vierteljährlich statt, dazwischen gibt es gezielte Updates über das ganze Jahr. Die Erweiterung im August 2026 hat 72+ neue Tools über alle Schichten hinweg ergänzt, Sprache/Multimodal in drei fokussierte Schichten aufgeteilt (STT, TTS, Vision), Coding-Assistenten in IDE-Integrationen (4a) und Terminal-Tools (4b) aufgeteilt und eine vollständig neue Bildgenerierungs-Schicht hinzugefügt. Alle Links und Lizenzen wurden erneut geprüft; neue Einträge (PearAI, Windsurf, Sourcegraph Cody, SuperAGI, Leon AI, Draw Things, Fooocus, StableSwarmUI und weitere) wurden auf aktive Pflege verifiziert. Aufnahmekriterien: Das Projekt wird aktiv gepflegt (Commits in den letzten 90 Tagen), verfügt über eine nachweisbare Open-Source-Lizenz oder eine klare Aussage zur kommerziellen Nutzbarkeit, und hat entweder einen relevanten Nutzeranteil im Jahr 2026 oder füllt eine Schicht aus, die sonst leer bliebe. Projekte, die länger als zwei Release-Zyklen inaktiv bleiben, werden entfernt; neue Einträge, die die Kriterien erfüllen, werden bei der nächsten Überprüfung aufgenommen. Einen Vorschlag für die Aufnahme können Sie über ein Issue oder einen Pull Request im PromptQuorum-Repository einreichen — bitte Projekt-URL, Lizenz und eine Kurzbeschreibung im Format der Tabellen oben beifügen.\n\n**Hinweis für DACH-Unternehmen:** Für Organisationen in Deutschland, Österreich und der Schweiz empfiehlt sich der Einsatz von Tools mit MIT- oder Apache-2.0-Lizenz, da diese die klarste Rechtsgrundlage für den kommerziellen Einsatz bieten. Bei der Verarbeitung personenbezogener Daten ist zu prüfen, ob lokale Inferenz als Auftragsverarbeitung im Sinne von Art. 28 DSGVO einzustufen ist — in der Regel liegt sie außerhalb des Anwendungsbereichs, solange keine Daten das lokale System verlassen. Der BSI-Grundschutz-Katalog (insbesondere die Bausteine SYS und APP) bietet einen praxisnahen Rahmen für die Absicherung von Self-Hosted-LLM-Infrastruktur in deutschen Unternehmen. Diese Einschätzung ersetzt keine Rechtsberatung — für eine rechtsverbindliche Bewertung Ihrer konkreten Verarbeitungssituation konsultieren Sie einen auf DSGVO spezialisierten Rechtsanwalt oder Ihren Datenschutzbeauftragten.',
+          '**Einträge werden aktualisiert, wenn sich Projekte, Preise, Lizenzen, Plattformen oder Hardware-Anforderungen ändern.** Größere strukturelle Überprüfungen finden vierteljährlich statt. Ruhige Projekte bleiben gelistet, damit Sie sie weiterhin finden, sind aber gekennzeichnet: Liegt das bekannte letzte Update einer App mehr als 3 Monate zurück, erhält sie eine Warnung; nach 6 Monaten wird sie als wahrscheinlich inaktiv ausgegraut. Fehlt uns eine datierte Quelle für das letzte Update, wird keine Warnung angezeigt. Prüfen Sie die Seite des Projekts, bevor Sie sich darauf verlassen. Einen Vorschlag können Sie als Issue oder Pull Request im PromptQuorum-Repository einreichen, mit Projekt-URL, Lizenz und einer Beschreibung in einem Satz.\n\n**Hinweis für DACH-Unternehmen:** Für Organisationen in Deutschland, Österreich und der Schweiz empfiehlt sich der Einsatz von Tools mit MIT- oder Apache-2.0-Lizenz, da diese die klarste Rechtsgrundlage für den kommerziellen Einsatz bieten. Bei der Verarbeitung personenbezogener Daten ist zu prüfen, ob lokale Inferenz als Auftragsverarbeitung im Sinne von Art. 28 DSGVO einzustufen ist — in der Regel liegt sie außerhalb des Anwendungsbereichs, solange keine Daten das lokale System verlassen. Der BSI-Grundschutz-Katalog (insbesondere die Bausteine SYS und APP) bietet einen praxisnahen Rahmen für die Absicherung von Self-Hosted-LLM-Infrastruktur in deutschen Unternehmen. Diese Einschätzung ersetzt keine Rechtsberatung — für eine rechtsverbindliche Bewertung Ihrer konkreten Verarbeitungssituation konsultieren Sie einen auf DSGVO spezialisierten Rechtsanwalt oder Ihren Datenschutzbeauftragten.',
       },
       sources: {
         id: 'sources',
@@ -1245,8 +1247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'Répertoire des logiciels et outils LLM locaux : ' + TOTAL_TOOL_COUNT + ' apps pour exécuter l\'IA en local (2026)',
     seoTitle: 'Logiciels & outils LLM locaux : ' + TOTAL_TOOL_COUNT + ' apps comparées (2026)',
@@ -1283,20 +1285,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Quels sont les meilleurs outils LLM locaux pour faire tourner l\'IA sur son propre matériel en 2026 ?',
         answer:
-          'Commencez par un runtime — Ollama est le chemin le plus rapide pour presque tout le monde, llama.cpp pour un contrôle de bas niveau, vLLM pour servir plusieurs utilisateurs en parallèle. Ajoutez une application bureau (LM Studio, Jan, GPT4All) ou une interface web (Open WebUI, LibreChat) pour le chat. Ajoutez un outil de codage (PearAI, Cline, Aider — Continue.dev est abandonné) pour l\'autocomplétion et le chat dans votre éditeur ou votre terminal. Ajoutez un système RAG (AnythingLLM, PrivateGPT, RAG intégré d\'Open WebUI) pour interroger vos propres documents. Ajoutez un framework d\'agents (LangChain, CrewAI, SuperAGI) si vous avez besoin d\'orchestration multi-étapes. Le catalogue couvre aussi la voix/audio, les clients mobiles, les intégrations Obsidian/Logseq et la génération d\'images. Le répertoire complet ci-dessous recense ' + TOTAL_TOOL_COUNT + ' projets avec licences et URLs principales.',
+          'Commencez par un runtime — Ollama est le chemin le plus rapide pour presque tout le monde, llama.cpp pour un contrôle de bas niveau, vLLM pour servir plusieurs utilisateurs en parallèle. Ajoutez une application bureau (LM Studio, Jan, GPT4All) ou une interface web (Open WebUI, LibreChat) pour le chat. Ajoutez un outil de codage (PearAI, Cline, Aider — Continue.dev est abandonné) pour l\'autocomplétion et le chat dans votre éditeur ou votre terminal. Ajoutez un système RAG (AnythingLLM, PrivateGPT, RAG intégré d\'Open WebUI) pour interroger vos propres documents. Ajoutez un framework d\'agents (LangChain, CrewAI) si vous avez besoin d\'orchestration multi-étapes. Le catalogue couvre aussi la voix/audio, les clients mobiles, les intégrations Obsidian/Logseq et la génération d\'images. Le répertoire complet ci-dessous recense ' + TOTAL_TOOL_COUNT + ' projets avec licences et URLs principales.',
         bullets: [
-          'Choisissez d\'abord un runtime — Ollama (le plus simple), llama.cpp (fondamental) ou vLLM (multi-utilisateurs) couvrent 95 % des cas.',
+          'Choisissez d\'abord un runtime — Ollama (le plus simple), llama.cpp (fondamental) ou vLLM (multi-utilisateurs) couvrent la plupart des cas.',
           'Ajoutez une interface de chat — LM Studio (meilleure GUI), Jan (axé vie privée) ou Open WebUI (navigateur, auto-hébergement populaire).',
           'Pour le codage en IDE : PearAI ou Windsurf pour des environnements IDE complets, Cline pour les éditions autonomes (Continue.dev est abandonné).',
           'Pour le codage en terminal : Aider pour les diffs natifs git, ShellGPT ou aichat pour la génération de commandes et le chat.',
           'Pour le RAG : AnythingLLM (le plus simple), PrivateGPT (hors ligne), Open WebUI (RAG intégré dans l\'interface de chat).',
-          'Pour les agents : LangChain, CrewAI ou SuperAGI pour l\'orchestration multi-étapes et les workflows autonomes.',
+          'Pour les agents : LangChain ou CrewAI pour l\'orchestration multi-étapes et les workflows autonomes.',
           'Pour la voix/audio : Whisper.cpp + Piper TTS pour la reconnaissance et la synthèse vocale entièrement locales, XTTS v2 pour le clonage de voix.',
           'Pour les images : Stable Diffusion avec ComfyUI ou AUTOMATIC1111 WebUI pour la génération d\'images locale sans appel cloud.',
-          'Sur mobile : MLC Chat ou PocketPal AI sur Android, Private LLM ou Enchanted sur iOS — tous exécutent des modèles 2-4B utilisables sur les téléphones haut de gamme.',
+          'Sur mobile : PocketPal AI sur Android, Private LLM ou Enchanted sur iOS — tous exécutent des modèles 2-4B utilisables sur les téléphones haut de gamme.',
           'Pour les notes : Smart Connections dans Obsidian ou Copilot for Obsidian pour ajouter recherche sémantique et chat LLM à votre vault.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -1327,14 +1328,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Dix couches, ' + TOTAL_TOOL_COUNT + ' projets, une carte.** Runtimes, applications bureau, interfaces web, intégrations IDE, outils terminal, systèmes RAG, frameworks d\'agents, voix/audio/vision, clients mobiles, plugins de productivité et génération d\'images — presque tous les projets populaires de 2026 s\'inscrivent dans exactement une couche.',
-          '**Choisissez d\'abord un runtime.** Ollama est la valeur par défaut pour ~95 % des utilisateurs ; llama.cpp est le moteur fondateur derrière la plupart des autres outils ; vLLM est le choix de production pour les déploiements multi-utilisateurs sur GPU.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories, ' + TOTAL_TOOL_COUNT + ' projets, une carte.** ' + categoryNames('fr', ' · ') + '. De nombreux projets relèvent de plusieurs catégories.',
+          '**Choisissez d\'abord un runtime.** Ollama est la valeur par défaut pour la plupart des utilisateurs ; llama.cpp est le moteur fondateur derrière la plupart des autres outils ; vLLM est le choix de production pour les déploiements multi-utilisateurs sur GPU.',
           '**La plupart des couches au-dessus du runtime sont optionnelles.** Une application bureau OU une interface web suffit pour le chat. Ajoutez une intégration IDE uniquement si vous souhaitez une assistance au code ; des outils terminal uniquement pour des workflows CLI ; un système RAG uniquement pour interroger vos documents ; un framework d\'agents uniquement quand les appels ponctuels ne suffisent plus ; la génération d\'images uniquement si vous avez besoin de sorties visuelles.',
           '**La licence compte pour un usage commercial.** MIT et Apache 2.0 dominent l\'écosystème. AGPL apparaît sur quelques interfaces (text-generation-webui, KoboldCpp, SillyTavern) — acceptable pour un usage personnel, à examiner avec soin pour un déploiement commercial.',
           '**Les stacks multi-outils sont la norme.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion couvre le chat, le RAG, le codage et la génération d\'images sur une seule machine, sans compromis. Le tableau « Stacks courants en production » ci-dessous liste les recettes qui fonctionnent réellement en 2026.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-fr.svg',
-        imageCaption: 'Les ' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories d\'une pile LLM locale : ' + TOTAL_TOOL_COUNT + ' projets actifs couvrant Exécution & Hébergement (Ollama, llama.cpp, vLLM), Chat & Assistants (LM Studio, Jan, GPT4All), Code & Développement (Cline, LangChain, CrewAI), Connaissances & Recherche (AnythingLLM, PrivateGPT), Voix & Audio (Whisper.cpp, Piper), Images & Vidéo (Stable Diffusion, ComfyUI) Entraînement & Exploitation, À la pointe et Autres et niches.',
+        imageCaption: 'Les ' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories de l’annuaire, qui recense ' + TOTAL_TOOL_COUNT + ' projets.',
       },
       runtimes: {
         id: 'runtimes',
@@ -1721,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: 'Stacks courants en production',
         content:
-          '**Pour les lecteurs qui ne souhaitent pas parcourir les neuf catégories : choisissez la stack la plus proche et copiez-la.** Chaque ligne associe un objectif concret à une combinaison éprouvée et au matériel minimum réellement nécessaire.',
+          '**Si vous ne souhaitez pas parcourir les ' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories, choisissez la stack la plus proche et copiez-la.** Chaque ligne associe un objectif à une combinaison suggérée et à une configuration matérielle minimale approximative.',
         columns: ['Objectif', 'Stack', 'Matériel minimum'],
         rows: [
           { 'Objectif': 'Chat occasionnel', 'Stack': 'LM Studio standalone', 'Matériel minimum': '16 Go RAM, pas de GPU' },
@@ -1741,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'Mise à jour du répertoire',
         content:
-          '**Ce répertoire est maintenu en continu : chaque fiche est mise à jour dès que les projets, les prix, les licences, les plateformes ou les exigences matérielles évoluent.** Des révisions structurelles plus larges ont lieu chaque trimestre, avec des mises à jour ciblées tout au long de l’année. L\'extension d\'août 2026 a ajouté 72+ nouveaux outils dans tous les niveaux, divisé la couche voix/multimodal en trois couches distinctes (STT, TTS, vision), divisé les assistants de codage en intégrations IDE (4a) et outils terminal (4b), et ajouté une toute nouvelle couche de génération d\'images. Tous les liens et licences ont été revérifiés ; les nouvelles entrées (PearAI, Windsurf, Sourcegraph Cody, SuperAGI, Leon AI, Draw Things, Fooocus, StableSwarmUI et d\'autres) ont été validées pour leur maintenance active. Critères d\'inclusion : le projet est activement maintenu (commits dans les 90 derniers jours), dispose d\'une licence open source vérifiable ou d\'une déclaration claire sur l\'usage commercial, et détient soit une part d\'utilisateurs significative en 2026, soit occupe une couche qui serait autrement vide. Les projets inactifs depuis plus de deux cycles de version sont supprimés ; les nouveaux entrants satisfaisant les critères sont ajoutés à la prochaine révision. Pour suggérer un projet, ouvrez une issue ou une PR dans le dépôt PromptQuorum — indiquez l\'URL du projet, la licence et une description d\'une phrase dans le format ci-dessus.\n\nLa CNIL recommande le recours à l\'IA locale pour le traitement de données professionnelles sensibles (données médicales, juridiques, financières) afin de limiter les transferts hors de l\'espace économique européen.',
+          '**Les fiches sont mises à jour lorsque les projets, les prix, les licences, les plateformes ou la configuration matérielle requise changent.** Des révisions structurelles plus larges ont lieu chaque trimestre. Les projets peu actifs restent listés pour que vous puissiez les trouver, mais ils sont signalés : une application dont la dernière mise à jour connue date de plus de 3 mois porte un avertissement, et après 6 mois elle est grisée comme probablement inactive. Si nous n’avons pas de source datée pour la dernière mise à jour, aucun avertissement n’est affiché. Vérifiez la page du projet avant de vous y fier. Pour proposer un projet, ouvrez une issue ou une PR sur le dépôt PromptQuorum avec l’URL, la licence et une description en une phrase.\n\nLa CNIL recommande le recours à l\'IA locale pour le traitement de données professionnelles sensibles (données médicales, juridiques, financières) afin de limiter les transferts hors de l\'espace économique européen.',
       },
       sources: {
         id: 'sources',
@@ -1855,8 +1856,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす' + TOTAL_TOOL_COUNT + 'のアプリ＆ツール（2026年版）',
     seoTitle: 'ローカルLLMアプリ・ツール' + TOTAL_TOOL_COUNT + '選一覧（2026年）',
@@ -1893,20 +1894,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '2026年に自分のハードウェアでAIを動かすための最良のローカルLLMツールは何ですか？',
         answer:
-          'まずランタイムから始めてください。ほぼ全員にOllamaが最速の選択肢です。低レベル制御が必要ならllama.cpp、複数ユーザーへの提供が必要ならvLLMを選びます。チャット用にデスクトップアプリ（LM Studio、Jan、GPT4All）またはWeb UI（Open WebUI、LibreChat）を追加します。エディタやターミナルでの自動補完やチャットが必要ならコーディングツール（PearAI、Cline、Aider — Continue.devは提供終了）を追加します。自分のドキュメントとチャットしたいならRAGシステム（AnythingLLM、PrivateGPT、Open WebUI内蔵RAG）を追加します。マルチステップのオーケストレーションが必要ならエージェントフレームワーク（LangChain、CrewAI、SuperAGI）を追加します。カタログには音声/オーディオ、モバイルクライアント、Obsidian/Logseq統合、画像生成も掲載しています。以下の完全なディレクトリには、ライセンスと主要URL付きで' + TOTAL_TOOL_COUNT + 'のプロジェクトが掲載されています。',
+          'まずランタイムから始めてください。ほぼ全員にOllamaが最速の選択肢です。低レベル制御が必要ならllama.cpp、複数ユーザーへの提供が必要ならvLLMを選びます。チャット用にデスクトップアプリ（LM Studio、Jan、GPT4All）またはWeb UI（Open WebUI、LibreChat）を追加します。エディタやターミナルでの自動補完やチャットが必要ならコーディングツール（PearAI、Cline、Aider — Continue.devは提供終了）を追加します。自分のドキュメントとチャットしたいならRAGシステム（AnythingLLM、PrivateGPT、Open WebUI内蔵RAG）を追加します。マルチステップのオーケストレーションが必要ならエージェントフレームワーク（LangChain、CrewAI）を追加します。カタログには音声/オーディオ、モバイルクライアント、Obsidian/Logseq統合、画像生成も掲載しています。以下の完全なディレクトリには、ライセンスと主要URL付きで' + TOTAL_TOOL_COUNT + 'のプロジェクトが掲載されています。',
         bullets: [
-          'まずランタイムを選ぶ — Ollama（最も簡単）、llama.cpp（基盤）、vLLM（マルチユーザーサービング）でユースケースの95%をカバー。',
+          'まずランタイムを選ぶ — Ollama（最も簡単）、llama.cpp（基盤）、vLLM（マルチユーザーサービング）でほとんどのユースケースをカバー。',
           'チャット画面を追加 — LM Studio（最良のGUI）、Jan（プライバシー重視）、Open WebUI（ブラウザベース、人気のセルフホスト）。',
           'IDEコーディング用：PearAIまたはWindsurfで完全なIDE環境、Clineで自律的な編集（Continue.devは提供終了）。',
           'ターミナルコーディング用：Aiderでgitネイティブなdiff、ShellGPTまたはaichatでコマンド生成とチャット。',
           'RAG用：AnythingLLM（最も簡単）、PrivateGPT（オフライン重視）、Open WebUI（チャットUIにRAG内蔵）。',
-          'エージェント用：LangChain、CrewAI、SuperAGIでマルチステップオーケストレーションと自律ワークフロー。',
+          'エージェント用：LangChain、CrewAIでマルチステップオーケストレーションと自律ワークフロー。',
           '音声/オーディオ用：Whisper.cpp + Piper TTSで完全ローカルな音声認識と音声合成、XTTS v2でボイスクローニング。',
           '画像用：Stable Diffusionを ComfyUIまたはAUTOMATIC1111 WebUIと組み合わせ、クラウド呼び出しなしでローカル画像生成。',
-          'モバイル用：AndroidはMLC ChatまたはPocketPal AI、iOSはPrivate LLMまたはEnchanted — いずれもフラッグシップ機で実用的な2-4Bモデルを動作。',
+          'モバイル用：AndroidはPocketPal AI、iOSはPrivate LLMまたはEnchanted — いずれもフラッグシップ機で実用的な2-4Bモデルを動作。',
           'ノート用：ObsidianのSmart ConnectionsやCopilot for Obsidianで、Vaultにセマンティック検索とLLMチャットを追加。',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -1937,14 +1937,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリ・' + TOTAL_TOOL_COUNT + 'プロジェクト・1つの地図。** 実行＆配信、チャット＆アシスタント、コード＆開発、ナレッジ＆検索、音声＆オーディオ、画像＆動画、トレーニング＆運用、最前線、その他＆ニッチ — 2026年の主要プロジェクトはほぼすべて正確に1つのカテゴリに収まり、複数にまたがるものも少なくありません。',
-          '**まずランタイムを選ぶ。** Ollamaは読者の約95%に適したデフォルト。llama.cppは他の多くのツールの基盤エンジン。vLLMはマルチユーザーGPUデプロイの本番向け選択肢です。',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリ・' + TOTAL_TOOL_COUNT + 'プロジェクト・1つの地図。** ' + categoryNames('ja', ' / ') + '。複数のカテゴリにまたがるプロジェクトも多くあります。',
+          '**まずランタイムを選ぶ。** Ollamaはほとんどの読者に適したデフォルト。llama.cppは他の多くのツールの基盤エンジン。vLLMはマルチユーザーGPUデプロイの本番向け選択肢です。',
           '**ランタイム上の層はほとんどがオプション。** チャットにはデスクトップアプリまたはWeb UIのどちらか一方で十分です。コード支援が必要な場合のみIDE統合を追加。CLIワークフローが必要な場合のみターミナルツールを追加。自分のドキュメントを参照したい場合のみRAGシステムを追加。ワンショット呼び出しでは足りなくなった場合のみエージェントフレームワークを追加。ビジュアル出力が必要な場合のみ画像生成を追加してください。',
           '**ライセンスは商用利用で重要。** MITとApache 2.0がエコシステムを占めています。AGPLは一部のUI（text-generation-webui、KoboldCpp、SillyTavern）に見られます — 個人利用は問題なし、商用デプロイは要確認。',
           '**マルチツールスタックが標準的。** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusionは1台のマシンでチャット・RAG・コーディング・画像生成を妥協なくカバーします。下の「実用的なスタック構成」テーブルに実際に機能する組み合わせを掲載しています。',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-ja.svg',
-        imageCaption: 'ローカルLLMスタックの' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリ：実行＆配信（Ollama、llama.cpp、vLLM）、チャット＆アシスタント（LM Studio、Jan、GPT4All）、コード＆開発（Cline、LangChain、CrewAI）、ナレッジ＆検索（AnythingLLM、PrivateGPT）、音声＆オーディオ（Whisper.cpp、Piper）、画像＆動画（Stable Diffusion、ComfyUI）、トレーニング＆運用、最前線、その他＆ニッチにわたる' + TOTAL_TOOL_COUNT + 'プロジェクトの全体マップ。',
+        imageCaption: 'ディレクトリの' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリ（掲載' + TOTAL_TOOL_COUNT + 'プロジェクト）。',
       },
       runtimes: {
         id: 'runtimes',
@@ -2278,9 +2278,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', '概要', 'ライセンス', 'スター'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', '概要': '基盤となるオープンソース画像生成モデル', 'ライセンス': 'OpenRAIL' },
-          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', '概要': '高度な画像生成ワークフロー向けノードベースUI — アクティブ、1週間前にリリース', 'ライセンス': 'GPL 3.0', 'スター': '131.2k'},
+          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', '概要': '高度な画像生成ワークフロー向けノードベースUI', 'ライセンス': 'GPL 3.0', 'スター': '131.2k'},
           { 'Tool': '**AUTOMATIC1111 WebUI**', 'Link': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', '概要': 'Stable Diffusion向け最も人気のWeb UI — 2025年以降リリースなし（19か月以上）', 'ライセンス': 'AGPL 3.0', 'スター': '164.8k'},
-          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', '概要': '直感的なUIを備えたプロ品質の画像生成 — アクティブ、1週間前にリリース', 'ライセンス': 'Apache 2.0', 'スター': '28.1k' },
+          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', '概要': '直感的なUIを備えたプロ品質の画像生成', 'ライセンス': 'Apache 2.0', 'スター': '28.1k' },
           { 'Tool': '**Fooocus**', 'Link': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', '概要': '簡易セットアップの合理化されたStable Diffusion UI — 2024年以降リリースなし（2年以上）', 'ライセンス': 'GPL 3.0', 'スター': '52.7k'},
           { 'Tool': '**StableSwarmUI**', 'Link': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', '概要': 'マルチモデル対応の公式Stability AI UI — 2024年以降リリースなし（2年以上）', 'ライセンス': 'Apache 2.0', 'スター': '4.9k'},
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', '概要': '空間的ガイダンスによる画像生成の精密制御 — リリースなし、2024年にpush（2年以上）', 'ライセンス': 'Apache 2.0', 'スター': '34.1k'},
@@ -2333,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: '実用的なスタック構成',
         content:
-          '**9つのカテゴリすべてを読みたくない方は、最も近いスタックを選んでそのままコピーしてください。** 各行は実際の目標と検証済みの組み合わせ、実際に動作するハードウェア下限を示しています。',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリすべてを読みたくない方は、最も近いスタックを選んでそのままコピーしてください。** 各行は目的ごとの推奨の組み合わせと、必要なハードウェアの目安を示しています。',
         columns: ['目的', 'スタック', '最低ハードウェア'],
         rows: [
           { '目的': 'カジュアルなチャット', 'スタック': 'LM Studio standalone', '最低ハードウェア': '16GB RAM、GPU不要' },
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'ディレクトリの最新性について',
         content:
-          '**このディレクトリは継続的にメンテナンスされており、プロジェクト、価格、ライセンス、対応プラットフォーム、ハードウェア要件が変わるたびに個々のエントリーを更新しています。** より大きな構造的見直しは四半期ごとに行い、年間を通じて重点的な更新も実施します。 2026年8月の拡張では、全層にわたって72以上の新規ツールを追加し、音声・マルチモーダル層を3つの専門層（STT・TTS・ビジョン）に分割、コーディングアシスタント層をIDE統合（4a）とターミナルツール（4b）に分割、さらに画像生成という新しい層をまるごと追加しました。すべてのリンクとライセンスを再検証し、新規エントリー（PearAI、Windsurf、Sourcegraph Cody、SuperAGI、Leon AI、Draw Things、Fooocus、StableSwarmUIほか）はアクティブなメンテナンス状況を確認済みです。掲載基準：直近90日間にコミットがあり活発にメンテナンスされていること、検証可能なオープンソースライセンスまたは商用利用の明確な声明があること、2026年に有意なユーザーシェアを持つか、それがなければ空白の層を埋めることです。2リリースサイクル以上非活性なプロジェクトは削除し、基準を満たす新規エントリーは次回見直し時に追加します。掲載を提案する場合は、PromptQuorumリポジトリのissueまたはPRを開いてください — プロジェクトURL、ライセンス、上記の形式による一文説明を添えてください。\n\n**日本・アジア太平洋地域のご利用について：** 経済産業省（METI）の「AI事業者ガイドライン」（2024年）は、企業がAI活用においてデータガバナンスとリスク管理を適切に実施することを求めています。ローカル推論はデータを自社システム内に留めるため、個人情報保護法（APPI）およびアジア太平洋地域のデータ越境規制（日本・シンガポール・マレーシア・韓国）への準拠において構造的に有利な構成です。エンタープライズ展開では、METIガイドラインに基づくリスク評価と、使用ツールのライセンス確認（特に商用利用時のAGPL条項）を推奨します。',
+          '**プロジェクト、価格、ライセンス、対応プラットフォーム、ハードウェア要件が変わると、各エントリーを更新します。** より大きな構造的見直しは四半期ごとに行います。更新が止まっているプロジェクトも検索できるように掲載を続けますが、表示で区別します。確認できた最終更新から3か月を超えるアプリには警告が付き、6か月を超えると活動停止の可能性が高いものとしてグレー表示になります。最終更新日の根拠となる情報がない場合、警告は表示されません。利用前にプロジェクトの公式ページをご確認ください。掲載の提案は、プロジェクトURL、ライセンス、一文の説明を添えて、PromptQuorumリポジトリのissueまたはPRでお送りください。\n\n**日本・アジア太平洋地域のご利用について：** 経済産業省（METI）の「AI事業者ガイドライン」（2024年）は、企業がAI活用においてデータガバナンスとリスク管理を適切に実施することを求めています。ローカル推論はデータを自社システム内に留めるため、個人情報保護法（APPI）およびアジア太平洋地域のデータ越境規制（日本・シンガポール・マレーシア・韓国）への準拠において構造的に有利な構成です。エンタープライズ展開では、METIガイドラインに基づくリスク評価と、使用ツールのライセンス確認（特に商用利用時のAGPL条項）を推奨します。',
       },
       sources: {
         id: 'sources',
@@ -2467,8 +2467,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: '本地AI工具与LLM应用目录：' + TOTAL_TOOL_COUNT + '款软件，在本地运行AI（2026）',
     seoTitle: '本地AI工具与LLM应用：' + TOTAL_TOOL_COUNT + '款对比（2026）',
@@ -2505,20 +2505,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '2026年在自有硬件上运行AI的最佳本地LLM工具有哪些？',
         answer:
-          '从运行时开始——Ollama是几乎所有人的最快路径，llama.cpp适合需要最底层控制的场景，vLLM适合需要为多用户提供服务的场景。在上层叠加桌面应用（LM Studio、Jan、GPT4All）或Web界面（Open WebUI、LibreChat）用于聊天。如果需要编辑器或终端内自动补全和聊天，添加编程工具（PearAI、Cline、Aider——Continue.dev已停止维护）。如果需要基于自有文档的问答，添加RAG系统（AnythingLLM、PrivateGPT、Open WebUI内置RAG）。如果需要多步骤编排，添加智能体框架（LangChain、CrewAI、SuperAGI）。此外，本目录还覆盖语音与音频、移动端客户端、Obsidian/Logseq集成以及图像生成。完整目录列出了' + TOTAL_TOOL_COUNT + '个项目的许可证和主要链接。',
+          '从运行时开始——Ollama是几乎所有人的最快路径，llama.cpp适合需要最底层控制的场景，vLLM适合需要为多用户提供服务的场景。在上层叠加桌面应用（LM Studio、Jan、GPT4All）或Web界面（Open WebUI、LibreChat）用于聊天。如果需要编辑器或终端内自动补全和聊天，添加编程工具（PearAI、Cline、Aider——Continue.dev已停止维护）。如果需要基于自有文档的问答，添加RAG系统（AnythingLLM、PrivateGPT、Open WebUI内置RAG）。如果需要多步骤编排，添加智能体框架（LangChain、CrewAI）。此外，本目录还覆盖语音与音频、移动端客户端、Obsidian/Logseq集成以及图像生成。完整目录列出了' + TOTAL_TOOL_COUNT + '个项目的许可证和主要链接。',
         bullets: [
-          '优先选择运行时——Ollama（最易上手）、llama.cpp（基础引擎）或vLLM（多用户服务）覆盖95%的使用场景。',
+          '优先选择运行时——Ollama（最易上手）、llama.cpp（基础引擎）或vLLM（多用户服务）覆盖大多数使用场景。',
           '添加聊天界面——LM Studio（最佳GUI）、Jan（隐私优先）或Open WebUI（基于浏览器，热门自托管方案）。',
           'IDE编程：PearAI或Windsurf用于完整IDE环境，Cline用于自主编辑（Continue.dev已停止维护）。',
           '终端编程：Aider用于git原生diff，ShellGPT或aichat用于命令生成和聊天。',
           '文档问答：AnythingLLM（最简单）、PrivateGPT（偏离线）、Open WebUI（聊天界面内置RAG）。',
-          '智能体：LangChain、CrewAI或SuperAGI用于多步骤编排和自主工作流。',
+          '智能体：LangChain或CrewAI用于多步骤编排和自主工作流。',
           '语音/音频：Whisper.cpp + Piper TTS实现完全本地的语音转文字与文字转语音，XTTS v2用于声音克隆。',
           '图像：Stable Diffusion搭配ComfyUI或AUTOMATIC1111 WebUI，无需云端调用即可本地生成图像。',
-          '移动端：Android选MLC Chat或PocketPal AI，iOS选Private LLM或Enchanted——均可在旗舰手机上实际运行2-4B模型。',
+          '移动端：Android选PocketPal AI，iOS选Private LLM或Enchanted——均可在旗舰手机上实际运行2-4B模型。',
           '笔记场景：在Obsidian中使用Smart Connections或Copilot for Obsidian，为您的知识库添加语义搜索和LLM聊天。',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -2549,14 +2548,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**' + TOTAL_CATEGORY_GROUP_COUNT + '大类别，' + TOTAL_TOOL_COUNT + '个项目，一份全景图。**运行与部署、聊天与助手、代码与开发、知识与检索、语音与音频、图像与视频、训练与运维、前沿探索、其他与细分——2026年几乎所有主流项目都能归入其中一个主要类别，也有不少横跨多个类别。',
-          '**优先选择运行时。**Ollama是约95%用户的默认选择；llama.cpp是大多数其他工具底层的核心引擎；vLLM适合在真实GPU上为多用户提供并发推理服务。',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + '大类别，' + TOTAL_TOOL_COUNT + '个项目，一份全景图。**' + categoryNames('zh', '、') + '。许多项目横跨多个类别。',
+          '**优先选择运行时。**Ollama是大多数用户的默认选择；llama.cpp是大多数其他工具底层的核心引擎；vLLM适合在真实GPU上为多用户提供并发推理服务。',
           '**运行时以上的大多数层都是可选的。**聊天只需一个桌面应用或Web界面即可。仅当需要代码辅助时才添加IDE集成；仅当需要CLI工作流时才添加终端工具；仅当需要基于自有文档问答时才添加RAG系统；仅当单次调用不够用时才添加智能体框架；仅当需要视觉输出时才添加图像生成。',
           '**商业使用时许可证至关重要。**MIT和Apache 2.0许可证主导生态系统。少数Web界面（text-generation-webui、KoboldCpp、SillyTavern）采用AGPL——个人使用无碍，商业部署前需仔细评估。下方"许可证"列已明确列出每个项目的许可证。',
           '**多工具组合技术栈是常态。**Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion在单台机器上即可同时覆盖聊天、RAG、编程和图像生成需求，互不冲突。下方"常见实用技术栈"表格列出了2026年经验证、实际可用的配方。',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-zh.svg',
-        imageCaption: '本地LLM技术栈的' + TOTAL_CATEGORY_GROUP_COUNT + '大类别：' + TOTAL_TOOL_COUNT + '个活跃项目，涵盖运行与部署（Ollama、llama.cpp、vLLM）、聊天与助手（LM Studio、Jan、GPT4All）、代码与开发（Cline、LangChain、CrewAI）、知识与检索（AnythingLLM、PrivateGPT）、语音与音频（Whisper.cpp、Piper）、图像与视频（Stable Diffusion、ComfyUI）训练与运维、前沿探索以及其他与细分的完整生态地图。',
+        imageCaption: '本目录的' + TOTAL_CATEGORY_GROUP_COUNT + '大类别，共收录' + TOTAL_TOOL_COUNT + '个项目。',
       },
       runtimes: {
         id: 'runtimes',
@@ -2890,9 +2889,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', '描述', '许可证', '星标'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', '描述': '基础性开源图像生成模型', '许可证': 'OpenRAIL' },
-          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', '描述': '基于节点的高级图像生成工作流UI——活跃维护，1周前发布新版本', '许可证': 'GPL 3.0', '星标': '131.2k'},
+          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', '描述': '基于节点的高级图像生成工作流UI', '许可证': 'GPL 3.0', '星标': '131.2k'},
           { 'Tool': '**AUTOMATIC1111 WebUI**', 'Link': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', '描述': 'Stable Diffusion最受欢迎的Web UI——自2025年起无新版本发布（19+个月）', '许可证': 'AGPL 3.0', '星标': '164.8k'},
-          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', '描述': '专业级图像生成，界面直观——活跃维护，1周前发布新版本', '许可证': 'Apache 2.0', '星标': '28.1k' },
+          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', '描述': '专业级图像生成，界面直观', '许可证': 'Apache 2.0', '星标': '28.1k' },
           { 'Tool': '**Fooocus**', 'Link': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', '描述': '简化版Stable Diffusion UI，设置简单——自2024年起无新版本发布（2年以上）', '许可证': 'GPL 3.0', '星标': '52.7k'},
           { 'Tool': '**StableSwarmUI**', 'Link': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', '描述': 'Stability AI官方UI，支持多模型——自2024年起无新版本发布（2年以上）', '许可证': 'Apache 2.0', '星标': '4.9k'},
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', '描述': '通过空间引导实现图像生成的精确控制——无新版本发布，最后一次代码推送在2024年（2年以上）', '许可证': 'Apache 2.0', '星标': '34.1k'},
@@ -2945,7 +2944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: '常见实用技术栈',
         content:
-          '**不想逐一阅读九个类别的读者，直接选择最接近的技术栈并复用即可。**每行将实际目标与经过验证的工具组合及最低硬件要求配对。',
+          '**不想逐一阅读全部' + TOTAL_CATEGORY_GROUP_COUNT + '个类别的读者，直接选择最接近的技术栈即可。**每行列出一个目标、建议的工具组合以及大致的最低硬件要求。',
         columns: ['目标', '技术栈', '最低硬件要求'],
         rows: [
           { '目标': '日常随意聊天', '技术栈': 'LM Studio单独运行', '最低硬件要求': '16 GB内存，无需GPU' },
@@ -2965,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: '本目录如何保持及时更新',
         content:
-          '**本目录持续维护，项目、定价、许可证、平台或硬件要求发生变化时，会随时更新相应条目。** 更大的结构性审查每季度进行一次，全年还会进行有针对性的更新。2026年8月的扩充在所有层级新增了72多款工具，将语音/多模态拆分为三个专注层级（STT、TTS、视觉），将编程助手拆分为IDE集成（4a）和终端工具（4b），并新增了一个全新的图像生成层级。所有链接与许可证均已重新核实；新增条目（PearAI、Windsurf、Sourcegraph Cody、SuperAGI、Leon AI、Draw Things、Fooocus、StableSwarmUI等）均已验证处于活跃维护状态。纳入标准：项目在过去90天内活跃维护、具备可验证的开源许可证或明确的商业使用声明，并在2026年拥有一定用户份额或填补了某一层原本的空缺。连续两个以上发布周期未活跃的项目将被移除；符合标准的新项目将在下次审查时纳入。如需建议纳入某个项目，请向PromptQuorum仓库提交issue或PR，附上项目URL、许可证及采用上述格式的一句话描述。',
+          '**当项目、定价、许可证、支持平台或硬件要求发生变化时，我们会更新相应条目。** 较大的结构性审查每季度进行一次。更新停滞的项目仍会保留，方便查找，但会加以标注：已知最后更新时间超过3个月的应用会显示警告，超过6个月则以灰色显示，表示很可能已停止维护。如果没有注明日期的来源可确认最后更新时间，则不显示警告。使用前请先查看项目官方页面。如需推荐项目，请在PromptQuorum仓库提交issue或PR，附上项目URL、许可证和一句话描述。',
       },
       sources: {
         id: 'sources',
@@ -3079,8 +3078,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'Directorio de herramientas y software de LLM local: ' + TOTAL_TOOL_COUNT + ' apps para ejecutar IA en local (2026)',
     seoTitle: 'Herramientas LLM locales: ' + TOTAL_TOOL_COUNT + ' apps y software (2026)',
@@ -3117,20 +3116,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cuáles son las mejores herramientas LLM local para ejecutar IA en mi propio hardware en 2026?',
         answer:
-          'Comienza con un runtime — Ollama es el camino más rápido para casi todo el mundo, llama.cpp si quieres el control más bajo nivel, vLLM si necesitas servir múltiples usuarios. Agrega una app de escritorio (LM Studio, Jan, GPT4All) o interfaz web (Open WebUI, LibreChat) para el chat. Agrega una herramienta de código (PearAI, Cline, Aider — Continue.dev está descontinuado) si quieres autocompletado y chat en tu editor o terminal. Agrega un sistema RAG (AnythingLLM, PrivateGPT, RAG integrado de Open WebUI) si quieres chatear con tus propios documentos. Agrega un framework de agentes (LangChain, CrewAI, SuperAGI) si necesitas orquestación de varios pasos. Más allá de eso, el catálogo cubre voz/audio, clientes móviles, integraciones con Obsidian/Logseq y generación de imágenes. El directorio completo a continuación lista ' + TOTAL_TOOL_COUNT + ' proyectos con licencias y URLs principales.',
+          'Comienza con un runtime — Ollama es el camino más rápido para casi todo el mundo, llama.cpp si quieres el control más bajo nivel, vLLM si necesitas servir múltiples usuarios. Agrega una app de escritorio (LM Studio, Jan, GPT4All) o interfaz web (Open WebUI, LibreChat) para el chat. Agrega una herramienta de código (PearAI, Cline, Aider — Continue.dev está descontinuado) si quieres autocompletado y chat en tu editor o terminal. Agrega un sistema RAG (AnythingLLM, PrivateGPT, RAG integrado de Open WebUI) si quieres chatear con tus propios documentos. Agrega un framework de agentes (LangChain, CrewAI) si necesitas orquestación de varios pasos. Más allá de eso, el catálogo cubre voz/audio, clientes móviles, integraciones con Obsidian/Logseq y generación de imágenes. El directorio completo a continuación lista ' + TOTAL_TOOL_COUNT + ' proyectos con licencias y URLs principales.',
         bullets: [
-          'Elige primero un runtime — Ollama (el más fácil), llama.cpp (fundamental) o vLLM (serving multiusuario) cubren el 95% de los casos de uso.',
+          'Elige primero un runtime — Ollama (el más fácil), llama.cpp (fundamental) o vLLM (serving multiusuario) cubren la mayoría de los casos de uso.',
           'Agrega una interfaz de chat — LM Studio (mejor GUI), Jan (privacidad primero) u Open WebUI (basado en navegador, popular para self-hosting).',
           'Para código en IDE: PearAI o Windsurf para entornos IDE completos, Cline para ediciones autónomas (Continue.dev está descontinuado).',
           'Para código en terminal: Aider para diffs nativos de git, ShellGPT o aichat para generación de comandos y chat.',
           'Para RAG: AnythingLLM (el más fácil), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro de la interfaz de chat).',
-          'Para agentes: LangChain, CrewAI o SuperAGI para orquestación de varios pasos y flujos de trabajo autónomos.',
+          'Para agentes: LangChain o CrewAI para orquestación de varios pasos y flujos de trabajo autónomos.',
           'Para voz/audio: Whisper.cpp + Piper TTS para conversión de voz a texto y texto a voz totalmente local, XTTS v2 para clonación de voz.',
           'Para imágenes: Stable Diffusion con ComfyUI o AUTOMATIC1111 WebUI para generación de imágenes local sin llamadas a la nube.',
-          'Para móvil: MLC Chat o PocketPal AI en Android, Private LLM o Enchanted en iOS — todos ejecutan modelos 2-4B realmente útiles en teléfonos de gama alta.',
+          'Para móvil: PocketPal AI en Android, Private LLM o Enchanted en iOS — todos ejecutan modelos 2-4B realmente útiles en teléfonos de gama alta.',
           'Para notas: Smart Connections en Obsidian o Copilot for Obsidian para añadir búsqueda semántica y chat LLM a tu vault.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -3161,14 +3159,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Diez capas, ' + TOTAL_TOOL_COUNT + ' proyectos, un mapa.** Runtimes, apps de escritorio, interfaces web, integraciones IDE, herramientas de terminal, sistemas RAG, frameworks de agentes, voz/audio/visión, clientes móviles, plugins de productividad especializados y generación de imágenes — casi todos los proyectos populares de 2026 encajan exactamente en una capa.',
-          '**Elige primero un runtime.** Ollama es la opción predeterminada adecuada para ~95% de los lectores; llama.cpp es el motor fundamental detrás de la mayoría de las otras herramientas; vLLM es la opción de producción para despliegues multiusuario en GPU real.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías, ' + TOTAL_TOOL_COUNT + ' proyectos, un mapa.** ' + categoryNames('es', ' · ') + '. Muchos proyectos pertenecen a más de una categoría.',
+          '**Elige primero un runtime.** Ollama es la opción predeterminada adecuada para la mayoría de los lectores; llama.cpp es el motor fundamental detrás de la mayoría de las otras herramientas; vLLM es la opción de producción para despliegues multiusuario en GPU real.',
           '**La mayoría de las capas por encima del runtime son opcionales.** Una app de escritorio O una interfaz web es suficiente para el chat. Agrega una integración IDE solo cuando quieras asistencia de código; herramientas de terminal solo cuando quieras workflows CLI; un sistema RAG solo cuando quieras chatear con tus propios documentos; un framework de agentes solo cuando las llamadas de un solo paso dejen de ser suficientes; generación de imágenes solo cuando necesites salida visual.',
           '**La licencia importa para el uso comercial.** MIT y Apache 2.0 dominan el ecosistema. AGPL aparece en algunas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfecto para uso personal, más deliberado para despliegues comerciales. La columna "Licencia" a continuación nombra cada una explícitamente.',
           '**Los stacks multiherramienta son la norma.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion es una configuración de una sola máquina que cubre chat, RAG, código y generación de imágenes sin compromiso. La tabla "Stacks comunes en producción" a continuación nombra las recetas que realmente funcionan en 2026.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-es.svg',
-        imageCaption: 'Las ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías de un stack LLM local: ' + TOTAL_TOOL_COUNT + ' proyectos en mantenimiento activo que abarcan Ejecución y despliegue (Ollama, llama.cpp, vLLM), Chat y asistentes (LM Studio, Jan, GPT4All), Código y desarrollo (Cline, LangChain, CrewAI), Conocimiento y recuperación (AnythingLLM, PrivateGPT), Voz y audio (Whisper.cpp, Piper), Imágenes y vídeo (Stable Diffusion, ComfyUI) Entrenamiento y operación, En la frontera y Otros y nichos.',
+        imageCaption: 'Las ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías del directorio, con ' + TOTAL_TOOL_COUNT + ' proyectos listados.',
       },
       runtimes: {
         id: 'runtimes',
@@ -3502,9 +3500,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Descripción', 'Licencia', 'Estrellas'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Descripción': 'Modelo fundacional open-source de generación de imágenes', 'Licencia': 'OpenRAIL' },
-          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Descripción': 'Interfaz basada en nodos para generación avanzada de imágenes — activo, lanzamiento hace 1 sem', 'Licencia': 'GPL 3.0', 'Estrellas': '131.2k'},
+          { 'Tool': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Descripción': 'Interfaz basada en nodos para generación avanzada de imágenes', 'Licencia': 'GPL 3.0', 'Estrellas': '131.2k'},
           { 'Tool': '**AUTOMATIC1111 WebUI**', 'Link': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', 'Descripción': 'La interfaz web más popular para Stable Diffusion — sin lanzamientos desde 2025 (19+ meses)', 'Licencia': 'AGPL 3.0', 'Estrellas': '164.8k'},
-          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Descripción': 'Generación de imágenes de nivel profesional con interfaz intuitiva — activo, lanzamiento hace 1 sem', 'Licencia': 'Apache 2.0', 'Estrellas': '28.1k' },
+          { 'Tool': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Descripción': 'Generación de imágenes de nivel profesional con interfaz intuitiva', 'Licencia': 'Apache 2.0', 'Estrellas': '28.1k' },
           { 'Tool': '**Fooocus**', 'Link': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', 'Descripción': 'Interfaz simplificada de Stable Diffusion, configuración sencilla — sin lanzamientos desde 2024 (2+ años)', 'Licencia': 'GPL 3.0', 'Estrellas': '52.7k'},
           { 'Tool': '**StableSwarmUI**', 'Link': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', 'Descripción': 'Interfaz oficial de Stability AI con soporte multimodelo — sin lanzamientos desde 2024 (2+ años)', 'Licencia': 'Apache 2.0', 'Estrellas': '4.9k'},
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Descripción': 'Control preciso sobre la generación de imágenes con guía espacial — sin lanzamientos, push 2024 (2+ años)', 'Licencia': 'Apache 2.0', 'Estrellas': '34.1k'},
@@ -3557,7 +3555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: 'Stacks comunes en producción',
         content:
-          '**Para los lectores que no quieren leer las nueve categorías, elige el stack más cercano y cópialo.** Cada fila empareja un objetivo real con una combinación probada y el hardware mínimo en el que realmente funciona.',
+          '**Si no quieres leer las ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías, elige el stack más cercano y cópialo.** Cada fila une un objetivo con una combinación sugerida y un hardware mínimo aproximado.',
         columns: ['Objetivo', 'Stack', 'Hardware mínimo'],
         rows: [
           { 'Objetivo': 'Chat casual', 'Stack': 'LM Studio standalone', 'Hardware mínimo': '16 GB RAM, sin GPU' },
@@ -3577,7 +3575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'Cómo se mantiene actualizado este directorio',
         content:
-          '**Este directorio se mantiene de forma continua: las entradas individuales se actualizan cuando cambian los proyectos, los precios, las licencias, las plataformas o los requisitos de hardware.** Las revisiones estructurales más amplias se hacen cada trimestre, con actualizaciones específicas durante todo el año. La expansión de agosto de 2026 añadió 72+ herramientas nuevas en todos los niveles, dividió voz/multimodal en tres capas específicas (STT, TTS, visión), dividió los asistentes de código en integraciones IDE (4a) y herramientas de terminal (4b), y añadió un nivel completamente nuevo de generación de imágenes. Todos los enlaces y licencias se reverificaron; las nuevas entradas (PearAI, Windsurf, Sourcegraph Cody, SuperAGI, Leon AI, Draw Things, Fooocus, StableSwarmUI y otras) se validaron por mantenimiento activo. Criterios de inclusión: el proyecto está en mantenimiento activo (commits en los últimos 90 días), tiene una licencia open-source verificable o una declaración clara de uso comercial, y o bien tiene una cuota de usuarios significativa en 2026 o llena un nivel que de otro modo estaría vacío. Los proyectos que quedan inactivos durante más de dos ciclos de versión se eliminan; los nuevos participantes que cumplan los criterios se añaden en la próxima revisión. Para sugerir un proyecto para su inclusión, abre un issue o PR contra el repositorio de PromptQuorum — incluye la URL del proyecto, la licencia y una descripción de una oración en el formato anterior.',
+          '**Las fichas se actualizan cuando cambian los proyectos, los precios, las licencias, las plataformas o los requisitos de hardware.** Las revisiones estructurales más amplias se hacen cada trimestre. Los proyectos con poca actividad siguen listados para que puedas encontrarlos, pero están señalados: una app cuya última actualización conocida tiene más de 3 meses lleva una advertencia, y a partir de 6 meses aparece en gris como probablemente inactiva. Si no tenemos una fuente fechada de la última actualización, no se muestra advertencia. Revisa la página del proyecto antes de depender de él. Para proponer un proyecto, abre un issue o PR en el repositorio de PromptQuorum con la URL, la licencia y una descripción de una frase.',
       },
       sources: {
         id: 'sources',
@@ -3694,7 +3692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/directory',
       inLanguage: 'es',
       datePublished: '2026-05-24',
-      dateModified: '2026-12-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -3705,8 +3703,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'O diretório completo de software de IA e LLM local: ' + TOTAL_TOOL_COUNT + ' apps e ferramentas para executar IA localmente (2026)',
     seoTitle: 'Software de LLM local: ' + TOTAL_TOOL_COUNT + ' apps e ferramentas (2026)',
@@ -3743,20 +3741,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Quais são as melhores ferramentas LLM local para executar IA no meu próprio hardware em 2026?',
         answer:
-          'Comece com um runtime — Ollama é o caminho mais rápido para quase todo mundo, llama.cpp se você quer o controle de mais baixo nível, vLLM se precisa servir múltiplos usuários. Adicione um app de desktop (LM Studio, Jan, GPT4All) ou interface web (Open WebUI, LibreChat) para o chat. Adicione uma ferramenta de código (PearAI, Cline, Aider — o Continue.dev foi descontinuado) se quiser autocompletar e chat no seu editor ou terminal. Adicione um sistema RAG (AnythingLLM, PrivateGPT, RAG integrado do Open WebUI) se quiser conversar com seus próprios documentos. Adicione um framework de agentes (LangChain, CrewAI, SuperAGI) se precisar de orquestração multietapas. Além disso, o catálogo cobre voz/áudio, clientes mobile, integrações com Obsidian/Logseq e geração de imagens. O diretório completo abaixo lista ' + TOTAL_TOOL_COUNT + ' projetos com licenças e URLs principais.',
+          'Comece com um runtime — Ollama é o caminho mais rápido para quase todo mundo, llama.cpp se você quer o controle de mais baixo nível, vLLM se precisa servir múltiplos usuários. Adicione um app de desktop (LM Studio, Jan, GPT4All) ou interface web (Open WebUI, LibreChat) para o chat. Adicione uma ferramenta de código (PearAI, Cline, Aider — o Continue.dev foi descontinuado) se quiser autocompletar e chat no seu editor ou terminal. Adicione um sistema RAG (AnythingLLM, PrivateGPT, RAG integrado do Open WebUI) se quiser conversar com seus próprios documentos. Adicione um framework de agentes (LangChain, CrewAI) se precisar de orquestração multietapas. Além disso, o catálogo cobre voz/áudio, clientes mobile, integrações com Obsidian/Logseq e geração de imagens. O diretório completo abaixo lista ' + TOTAL_TOOL_COUNT + ' projetos com licenças e URLs principais.',
         bullets: [
-          'Escolha primeiro um runtime — Ollama (o mais fácil), llama.cpp (fundamental) ou vLLM (serving multiusuário) cobrem 95% dos casos de uso.',
+          'Escolha primeiro um runtime — Ollama (o mais fácil), llama.cpp (fundamental) ou vLLM (serving multiusuário) cobrem a maioria dos casos de uso.',
           'Adicione uma interface de chat — LM Studio (melhor GUI), Jan (privacidade em primeiro lugar) ou Open WebUI (baseado em navegador, popular para self-hosting).',
           'Para código em IDE: PearAI ou Windsurf para ambientes IDE completos, Cline para edições autônomas (o Continue.dev foi descontinuado).',
           'Para código em terminal: Aider para diffs nativos de git, ShellGPT ou aichat para geração de comandos e chat.',
           'Para RAG: AnythingLLM (o mais fácil), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro da interface de chat).',
-          'Para agentes: LangChain, CrewAI ou SuperAGI para orquestração multietapas e fluxos de trabalho autônomos.',
+          'Para agentes: LangChain ou CrewAI para orquestração multietapas e fluxos de trabalho autônomos.',
           'Para voz/áudio: Whisper.cpp + Piper TTS para reconhecimento de voz e síntese de voz totalmente locais, XTTS v2 para clonagem de voz.',
           'Para imagens: Stable Diffusion com ComfyUI ou AUTOMATIC1111 WebUI para geração de imagens local sem chamadas à nuvem.',
-          'Para mobile: MLC Chat ou PocketPal AI no Android, Private LLM ou Enchanted no iOS — todos executam modelos 2–4B realmente úteis em telefones de alta gama.',
+          'Para mobile: PocketPal AI no Android, Private LLM ou Enchanted no iOS — todos executam modelos 2–4B realmente úteis em telefones de alta gama.',
           'Para notas: Smart Connections no Obsidian ou Copilot for Obsidian para adicionar busca semântica e chat LLM ao seu vault.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -3787,14 +3784,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias, ' + TOTAL_TOOL_COUNT + ' projetos, um mapa.** Execução e Implantação, Chat e Assistentes, Código e Desenvolvimento, Conhecimento e Busca, Voz e Áudio, Imagens e Vídeo, Treinamento e Operação, Na fronteira e Outros e nichos — quase todos os projetos populares de 2026 se encaixam em uma categoria principal, e muitos abrangem mais de uma.',
-          '**Escolha primeiro um runtime.** Ollama é a opção padrão adequada para ~95% dos leitores; llama.cpp é o motor fundamental por trás da maioria das outras ferramentas; vLLM é a opção de produção para implantações multiusuário em GPU real.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias, ' + TOTAL_TOOL_COUNT + ' projetos, um mapa.** ' + categoryNames('pt', ' · ') + '. Muitos projetos pertencem a mais de uma categoria.',
+          '**Escolha primeiro um runtime.** Ollama é a opção padrão adequada para a maioria dos leitores; llama.cpp é o motor fundamental por trás da maioria das outras ferramentas; vLLM é a opção de produção para implantações multiusuário em GPU real.',
           '**A maioria das camadas acima do runtime são opcionais.** Um app de desktop OU uma interface web é suficiente para o chat. Adicione uma integração IDE apenas quando quiser assistência de código; ferramentas de terminal apenas quando quiser fluxos de trabalho CLI; um sistema RAG apenas quando quiser conversar com seus próprios documentos; um framework de agentes apenas quando as chamadas de uma única etapa deixarem de ser suficientes; geração de imagens apenas quando precisar de saída visual.',
           '**A licença importa para uso comercial.** MIT e Apache 2.0 dominam o ecossistema. AGPL aparece em algumas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfeito para uso pessoal, mais deliberado para implantações comerciais.',
           '**Os stacks de múltiplas ferramentas são a norma.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion é uma configuração de uma única máquina que cobre chat, RAG, código e geração de imagens sem compromisso.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-pt.svg',
-        imageCaption: 'As ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias de um stack LLM local: ' + TOTAL_TOOL_COUNT + ' projetos em manutenção ativa abrangendo Execução e Implantação (Ollama, llama.cpp, vLLM), Chat e Assistentes (LM Studio, Jan, GPT4All), Código e Desenvolvimento (Cline, LangChain, CrewAI), Conhecimento e Busca (AnythingLLM, PrivateGPT), Voz e Áudio (Whisper.cpp, Piper), Imagens e Vídeo (Stable Diffusion, ComfyUI) Treinamento e Operação, Na fronteira e Outros e nichos.',
+        imageCaption: 'As ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias do diretório, com ' + TOTAL_TOOL_COUNT + ' projetos listados.',
       },
       runtimes: {
         id: 'runtimes',
@@ -4128,9 +4125,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ferramenta', 'Link', 'Descrição', 'Licença', 'Estrelas'],
         rows: [
           { 'Ferramenta': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Descrição': 'Modelo fundacional open-source de geração de imagens', 'Licença': 'OpenRAIL' },
-          { 'Ferramenta': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Descrição': 'Interface baseada em nós para fluxos avançados de geração de imagens — ativo, lançamento há 1 semana', 'Licença': 'GPL 3.0', 'Estrelas': '131.2k'},
+          { 'Ferramenta': '**ComfyUI**', 'Link': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'Descrição': 'Interface baseada em nós para fluxos avançados de geração de imagens', 'Licença': 'GPL 3.0', 'Estrelas': '131.2k'},
           { 'Ferramenta': '**AUTOMATIC1111 WebUI**', 'Link': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', 'Descrição': 'Interface web mais popular para o Stable Diffusion — sem lançamento desde 2025 (19+ meses)', 'Licença': 'AGPL 3.0', 'Estrelas': '164.8k'},
-          { 'Ferramenta': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Descrição': 'Geração de imagens de nível profissional com interface intuitiva — ativo, lançamento há 1 semana', 'Licença': 'Apache 2.0', 'Estrelas': '28.1k' },
+          { 'Ferramenta': '**Invoke AI**', 'Link': '[invoke.ai](https://invoke.ai)', 'Descrição': 'Geração de imagens de nível profissional com interface intuitiva', 'Licença': 'Apache 2.0', 'Estrelas': '28.1k' },
           { 'Ferramenta': '**Fooocus**', 'Link': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', 'Descrição': 'Interface simplificada do Stable Diffusion, configuração simples — sem lançamento desde 2024 (2+ anos)', 'Licença': 'GPL 3.0', 'Estrelas': '52.7k'},
           { 'Ferramenta': '**StableSwarmUI**', 'Link': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', 'Descrição': 'Interface oficial da Stability AI com suporte a múltiplos modelos — sem lançamento desde 2024 (2+ anos)', 'Licença': 'Apache 2.0', 'Estrelas': '4.9k'},
           { 'Ferramenta': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Descrição': 'Controle preciso sobre geração de imagens com orientação espacial — sem lançamentos, push 2024 (2+ anos)', 'Licença': 'Apache 2.0', 'Estrelas': '34.1k'},
@@ -4183,7 +4180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: 'Stacks comuns em produção',
         content:
-          '**Para os leitores que não querem ler as nove categorias, escolha o stack mais próximo e copie-o.** Cada linha emparelha um objetivo real com uma combinação testada e o hardware mínimo em que realmente funciona.',
+          '**Se você não quer ler as ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias, escolha o stack mais próximo e copie-o.** Cada linha liga um objetivo a uma combinação sugerida e a um hardware mínimo aproximado.',
         columns: ['Objetivo', 'Stack', 'Hardware mínimo'],
         rows: [
           { 'Objetivo': 'Chat casual', 'Stack': 'LM Studio standalone', 'Hardware mínimo': '16 GB RAM, sem GPU' },
@@ -4203,7 +4200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'Como este diretório se mantém atualizado',
         content:
-          '**Este diretório é mantido continuamente: as entradas individuais são atualizadas quando mudam projetos, preços, licenças, plataformas ou requisitos de hardware.** Revisões estruturais maiores acontecem a cada trimestre, com atualizações pontuais ao longo do ano. A expansão de agosto de 2026 adicionou mais de 72 novas ferramentas em todas as camadas, dividiu voz/multimodal em três camadas focadas (STT, TTS, visão), dividiu os assistentes de código em integrações IDE (4a) e ferramentas de terminal (4b), e adicionou uma camada inteiramente nova de geração de imagens. Todos os links e licenças foram reverificados; as novas entradas (PearAI, Windsurf, Sourcegraph Cody, SuperAGI, Leon AI, Draw Things, Fooocus, StableSwarmUI e outras) foram validadas quanto à manutenção ativa. Critérios de inclusão: o projeto está em manutenção ativa (commits nos últimos 90 dias), tem uma licença open-source verificável ou uma declaração clara de uso comercial, e ou tem uma participação de usuários significativa em 2026 ou preenche uma camada que de outra forma estaria vazia. Os projetos que ficam inativos por mais de dois ciclos de versão são removidos; os novos participantes que atendem aos critérios são adicionados na próxima revisão. Para sugerir um projeto para inclusão, abra um issue ou PR contra o repositório do PromptQuorum — inclua a URL do projeto, a licença e uma descrição de uma sentença no formato acima.',
+          '**As entradas são atualizadas quando mudam projetos, preços, licenças, plataformas ou requisitos de hardware.** Revisões estruturais maiores acontecem a cada trimestre. Projetos pouco ativos continuam listados para que você possa encontrá-los, mas são sinalizados: um app cuja última atualização conhecida tem mais de 3 meses recebe um aviso e, depois de 6 meses, aparece em cinza como provavelmente inativo. Quando não temos uma fonte datada da última atualização, nenhum aviso é exibido. Confira a página do projeto antes de depender dele. Para sugerir um projeto, abra um issue ou PR no repositório do PromptQuorum com a URL, a licença e uma descrição de uma frase.',
       },
       sources: {
         id: 'sources',
@@ -4320,7 +4317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/directory',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
-      dateModified: '2026-12-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -4330,8 +4327,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: 'الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: ' + TOTAL_TOOL_COUNT + ' تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)',
     seoTitle: 'دليل برامج LLM المحلية: ⁨' + TOTAL_TOOL_COUNT + '⁩ أداة وتطبيق (2026)',
@@ -4368,20 +4365,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'ما أفضل أدوات النماذج اللغوية المحلية لتشغيل الذكاء الاصطناعي على أجهزتي في 2026؟',
         answer:
-          'ابدأ بـruntime — Ollama هو الطريق الأسرع لمعظم الناس، llama.cpp إذا أردت أدنى مستوى من التحكم، vLLM إذا احتجت خدمة مستخدمين متعددين. أضف تطبيق سطح مكتب (LM Studio أو Jan أو GPT4All) أو واجهة ويب (Open WebUI أو LibreChat) للدردشة. أضف أداة كود (PearAI أو Cline أو Aider — علماً بأن Continue.dev متوقف) لإكمال تلقائي ودردشة في المحرر أو الطرفية. أضف نظام RAG (AnythingLLM أو PrivateGPT أو RAG المدمج في Open WebUI) إذا أردت الدردشة مع مستنداتك. أضف إطار عملاء ذكيين (LangChain أو CrewAI أو SuperAGI) إذا احتجت تنسيقاً متعدد الخطوات. الدليل الكامل أدناه يسرد ' + TOTAL_TOOL_COUNT + ' مشروعاً مع التراخيص وعناوين URL الرئيسية.',
+          'ابدأ بـruntime — Ollama هو الطريق الأسرع لمعظم الناس، llama.cpp إذا أردت أدنى مستوى من التحكم، vLLM إذا احتجت خدمة مستخدمين متعددين. أضف تطبيق سطح مكتب (LM Studio أو Jan أو GPT4All) أو واجهة ويب (Open WebUI أو LibreChat) للدردشة. أضف أداة كود (PearAI أو Cline أو Aider — علماً بأن Continue.dev متوقف) لإكمال تلقائي ودردشة في المحرر أو الطرفية. أضف نظام RAG (AnythingLLM أو PrivateGPT أو RAG المدمج في Open WebUI) إذا أردت الدردشة مع مستنداتك. أضف إطار عملاء ذكيين (LangChain أو CrewAI) إذا احتجت تنسيقاً متعدد الخطوات. الدليل الكامل أدناه يسرد ' + TOTAL_TOOL_COUNT + ' مشروعاً مع التراخيص وعناوين URL الرئيسية.',
         bullets: [
-          'اختر runtime أولاً — Ollama (الأسهل) أو llama.cpp (الأساسي) أو vLLM (serving متعدد المستخدمين) تغطي 95% من حالات الاستخدام.',
+          'اختر runtime أولاً — Ollama (الأسهل) أو llama.cpp (الأساسي) أو vLLM (serving متعدد المستخدمين) تغطي معظم حالات الاستخدام.',
           'أضف واجهة دردشة — LM Studio (أفضل واجهة رسومية) أو Jan (الخصوصية أولاً) أو Open WebUI (قائم على المتصفح، شائع للاستضافة الذاتية).',
           'لكود IDE: PearAI أو Windsurf لبيئات IDE كاملة، Cline للتعديلات المستقلة (Continue.dev متوقف).',
           'لكود الطرفية: Aider للفروقات المتوافقة مع git، ShellGPT أو aichat لتوليد الأوامر والدردشة.',
           'لـRAG: AnythingLLM (الأسهل)، PrivateGPT (موجَّه للعمل دون اتصال)، Open WebUI (RAG مدمج داخل واجهة الدردشة).',
-          'للعملاء الذكيين: LangChain أو CrewAI أو SuperAGI للتنسيق متعدد الخطوات وسير العمل المستقل.',
+          'للعملاء الذكيين: LangChain أو CrewAI للتنسيق متعدد الخطوات وسير العمل المستقل.',
           'للصوت/الوسائط الصوتية: Whisper.cpp + Piper TTS لتحويل الصوت إلى نص ونص إلى صوت محلياً بالكامل، XTTS v2 لاستنساخ الصوت.',
           'للصور: Stable Diffusion مع ComfyUI أو AUTOMATIC1111 WebUI لتوليد الصور محلياً دون أي استدعاء سحابي.',
-          'للمحمول: MLC Chat أو PocketPal AI على Android، Private LLM أو Enchanted على iOS — كلها تشغِّل نماذج 2-4B مفيدة فعلاً على الهواتف الراقية.',
+          'للمحمول: PocketPal AI على Android، Private LLM أو Enchanted على iOS — كلها تشغِّل نماذج 2-4B مفيدة فعلاً على الهواتف الراقية.',
           'للملاحظات: Smart Connections في Obsidian أو Copilot for Obsidian لإضافة بحث دلالي ودردشة LLM إلى مكتبتك.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -4412,14 +4408,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' فئات و' + TOTAL_TOOL_COUNT + ' مشروعاً وخريطة واحدة.** التشغيل والنشر، الدردشة والمساعدون، الكود والتطوير، المعرفة والاسترجاع، الصوت والصوتيات، الصور والفيديو، والتدريب والتشغيل، وعلى الحافة، وأخرى ومجالات متخصصة — تقع معظم المشاريع الشائعة في 2026 في فئة أساسية واحدة، ويمتد كثير منها عبر أكثر من فئة.',
-          '**اختر runtime أولاً.** Ollama هو الخيار الافتراضي المناسب لـ~95% من القراء؛ llama.cpp هو المحرك الأساسي وراء معظم الأدوات الأخرى؛ vLLM هو الخيار الإنتاجي لنشر متعدد المستخدمين على GPU حقيقي.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + ' فئة و' + TOTAL_TOOL_COUNT + ' مشروعاً وخريطة واحدة.** ' + categoryNames('ar', '، ') + '. ينتمي كثير من المشاريع إلى أكثر من فئة.',
+          '**اختر runtime أولاً.** Ollama هو الخيار الافتراضي المناسب لمعظم القراء؛ llama.cpp هو المحرك الأساسي وراء معظم الأدوات الأخرى؛ vLLM هو الخيار الإنتاجي لنشر متعدد المستخدمين على GPU حقيقي.',
           '**معظم الطبقات فوق runtime اختيارية.** تطبيق سطح مكتب أو واجهة ويب واحدة كافية للدردشة. أضف تكامل IDE فقط عند الحاجة لمساعدة في الكود؛ أضف أدوات طرفية فقط عند الرغبة في سير عمل CLI؛ أضف نظام RAG فقط عند الرغبة في الدردشة مع مستنداتك؛ أضف إطار عملاء ذكيين فقط حين لا تعود استدعاءات الخطوة الواحدة كافية؛ أضف توليد الصور فقط عند الحاجة لمخرجات بصرية.',
           '**الترخيص مهم للاستخدام التجاري.** MIT وApache 2.0 يسيطران على المنظومة. AGPL يظهر في بعض الواجهات (text-generation-webui وKoboldCpp وSillyTavern) — مثالي للاستخدام الشخصي، يتطلب تأملاً أكثر للنشر التجاري.',
           '**الـstacks متعددة الأدوات هي القاعدة.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion هو إعداد جهاز واحد يغطي الدردشة وRAG والكود وتوليد الصور بدون تنازلات.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-ar.svg',
-        imageCaption: 'فئات stack النماذج اللغوية المحلية: ' + TOTAL_TOOL_COUNT + ' مشروعاً نشطاً تغطي التشغيل والنشر (Ollama وllama.cpp وvLLM) والدردشة والمساعدون (LM Studio وJan وGPT4All) والكود والتطوير (Cline وLangChain وCrewAI) والمعرفة والاسترجاع (AnythingLLM وPrivateGPT) والصوت والصوتيات (Whisper.cpp وPiper) والصور والفيديو (Stable Diffusion وComfyUI) والتدريب والتشغيل وعلى الحافة وأخرى ومجالات متخصصة.',
+        imageCaption: 'فئات الدليل وعددها ' + TOTAL_CATEGORY_GROUP_COUNT + '، وتضم ' + TOTAL_TOOL_COUNT + ' مشروعاً مدرجاً.',
       },
       runtimes: {
         id: 'runtimes',
@@ -4753,9 +4749,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص', 'النجوم'],
         rows: [
           { 'الأداة': '**Stable Diffusion**', 'الرابط': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'الوصف': 'نموذج توليد صور تأسيسي مفتوح المصدر', 'الترخيص': 'OpenRAIL' },
-          { 'الأداة': '**ComfyUI**', 'الرابط': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'الوصف': 'واجهة قائمة على العُقد لسير عمل توليد صور متقدم — نشط، آخر إصدار قبل أسبوع', 'الترخيص': 'GPL 3.0', 'النجوم': '131.2k'},
+          { 'الأداة': '**ComfyUI**', 'الرابط': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', 'الوصف': 'واجهة قائمة على العُقد لسير عمل توليد صور متقدم', 'الترخيص': 'GPL 3.0', 'النجوم': '131.2k'},
           { 'الأداة': '**AUTOMATIC1111 WebUI**', 'الرابط': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', 'الوصف': 'الواجهة الأكثر شعبية لـStable Diffusion — لا إصدار منذ 2025 (19+ شهراً)', 'الترخيص': 'AGPL 3.0', 'النجوم': '164.8k'},
-          { 'الأداة': '**Invoke AI**', 'الرابط': '[invoke.ai](https://invoke.ai)', 'الوصف': 'توليد صور احترافي بواجهة سهلة الاستخدام — نشط، آخر إصدار قبل أسبوع', 'الترخيص': 'Apache 2.0', 'النجوم': '28.1k' },
+          { 'الأداة': '**Invoke AI**', 'الرابط': '[invoke.ai](https://invoke.ai)', 'الوصف': 'توليد صور احترافي بواجهة سهلة الاستخدام', 'الترخيص': 'Apache 2.0', 'النجوم': '28.1k' },
           { 'الأداة': '**Fooocus**', 'الرابط': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', 'الوصف': 'واجهة Stable Diffusion مبسَّطة، إعداد بسيط — لا إصدار منذ 2024 (عامان+)', 'الترخيص': 'GPL 3.0', 'النجوم': '52.7k'},
           { 'الأداة': '**StableSwarmUI**', 'الرابط': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', 'الوصف': 'واجهة Stability AI الرسمية بدعم نماذج متعددة — لا إصدار منذ 2024 (عامان+)', 'الترخيص': 'Apache 2.0', 'النجوم': '4.9k'},
           { 'الأداة': '**ControlNet**', 'الرابط': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'الوصف': 'تحكم دقيق في توليد الصور بتوجيه مكاني — لا إصدارات، آخر push في 2024 (عامان+)', 'الترخيص': 'Apache 2.0', 'النجوم': '34.1k'},
@@ -4808,7 +4804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: 'الـstacks الشائعة في الإنتاج',
         content:
-          '**للقراء الذين لا يريدون قراءة الفئات التسع، اختر الـstack الأقرب وانسخه.** كل صف يُقارن هدفاً حقيقياً بمجموعة مُختبَرة والحد الأدنى من الأجهزة التي تعمل عليها فعلاً.',
+          '**إذا كنت لا تريد قراءة جميع الفئات وعددها ' + TOTAL_CATEGORY_GROUP_COUNT + '، فاختر الـstack الأقرب وانسخه.** يربط كل صف هدفاً بمجموعة مقترحة وبحد أدنى تقريبي من العتاد.',
         columns: ['الهدف', 'الـstack', 'الحد الأدنى من الأجهزة'],
         rows: [
           { 'الهدف': 'دردشة عادية', 'الـstack': 'LM Studio standalone', 'الحد الأدنى من الأجهزة': '16 GB RAM، بدون GPU' },
@@ -4828,7 +4824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'كيف يظل هذا الدليل محدَّثاً',
         content:
-          '**يُصان هذا الدليل بشكل مستمر، وتُحدَّث الإدخالات الفردية كلما تغيّرت المشاريع أو الأسعار أو التراخيص أو المنصات أو متطلبات العتاد.** وتُجرى المراجعات الهيكلية الأكبر كل ربع سنة، مع تحديثات مركَّزة على مدار العام. أضافت توسعة أغسطس 2026 أكثر من 72 أداة جديدة عبر جميع الطبقات، وقسَّمت الصوت/الوسائط المتعددة إلى ثلاث طبقات مركَّزة (STT وTTS والرؤية)، وقسَّمت مساعدي الكود إلى تكاملات IDE (4a) وأدوات طرفية (4b)، وأضافت طبقة جديدة كلياً لتوليد الصور. أُعيد التحقق من جميع الروابط والتراخيص؛ وتم التحقق من الصيانة النشطة للإدخالات الجديدة (PearAI وWindsurf وSourcegraph Cody وSuperAGI وLeon AI وDraw Things وFooocus وStableSwarmUI وغيرها). معايير الإدراج: المشروع في صيانة نشطة (commits في آخر 90 يوماً)، لديه ترخيص مفتوح المصدر قابل للتحقق أو بيان استخدام تجاري واضح، وله إما حصة مستخدمين ذات معنى في 2026 أو يملأ طبقة كانت ستبقى فارغة بدونه. المشاريع التي تصبح خاملة لأكثر من دورتي إصدار تُحذف؛ المشاركون الجدد الذين يستوفون المعايير يُضافون في المراجعة التالية. لاقتراح مشروع للإدراج، افتح issue أو PR على مستودع PromptQuorum — مع رابط المشروع والترخيص ووصف من جملة واحدة بالتنسيق أعلاه.',
+          '**تُحدَّث الإدخالات عند تغيّر المشاريع أو الأسعار أو التراخيص أو المنصات أو متطلبات العتاد.** وتُجرى المراجعات الهيكلية الأكبر كل ربع سنة. تبقى المشاريع قليلة النشاط مدرجة كي تتمكن من العثور عليها، لكنها تُميَّز بوضوح: التطبيق الذي مضى على آخر تحديث معروف له أكثر من 3 أشهر يحمل تحذيراً، وبعد 6 أشهر يظهر باللون الرمادي بوصفه غير نشط على الأرجح. وإذا لم يتوفر لنا مصدر مؤرَّخ لآخر تحديث فلا يظهر أي تحذير. راجع صفحة المشروع قبل الاعتماد عليه. لاقتراح مشروع، افتح issue أو PR على مستودع PromptQuorum مع رابط المشروع والترخيص ووصف من جملة واحدة.',
       },
       sources: {
         id: 'sources',
@@ -4945,7 +4941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/directory',
       inLanguage: 'ar',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -4955,8 +4951,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-07',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
     title: '로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 ' + TOTAL_TOOL_COUNT + '개 앱과 도구 (2026)',
     seoTitle: '로컬 LLM 앱·도구 추천: ' + TOTAL_TOOL_COUNT + '개 비교 (2026)',
@@ -4993,20 +4989,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '2026년에 직접 소유한 하드웨어에서 AI를 실행하기 위한 최고의 로컬 LLM 도구는 무엇입니까?',
         answer:
-          '런타임부터 시작하십시오. Ollama는 거의 모든 사람에게 가장 빠른 경로입니다. 낮은 수준의 제어가 필요하다면 llama.cpp, 여러 사용자에게 서비스해야 한다면 vLLM을 선택하십시오. 채팅을 위해 데스크톱 앱(LM Studio, Jan, GPT4All) 또는 웹 UI(Open WebUI, LibreChat)를 추가하십시오. 편집기나 터미널에서 자동 완성 및 채팅이 필요하다면 코딩 도구(PearAI, Cline, Aider — Continue.dev는 단종됨)를 추가하십시오. 자신의 문서와 대화하고 싶다면 RAG 시스템(AnythingLLM, PrivateGPT, Open WebUI 내장 RAG)을 추가하십시오. 멀티스텝 오케스트레이션이 필요하다면 에이전트 프레임워크(LangChain, CrewAI, SuperAGI)를 추가하십시오. 카탈로그에는 음성/오디오, 모바일 클라이언트, Obsidian/Logseq 연동, 이미지 생성도 포함되어 있습니다. 아래 전체 디렉토리에는 ' + TOTAL_TOOL_COUNT + '개 프로젝트의 라이선스 및 주요 URL이 수록되어 있습니다.',
+          '런타임부터 시작하십시오. Ollama는 거의 모든 사람에게 가장 빠른 경로입니다. 낮은 수준의 제어가 필요하다면 llama.cpp, 여러 사용자에게 서비스해야 한다면 vLLM을 선택하십시오. 채팅을 위해 데스크톱 앱(LM Studio, Jan, GPT4All) 또는 웹 UI(Open WebUI, LibreChat)를 추가하십시오. 편집기나 터미널에서 자동 완성 및 채팅이 필요하다면 코딩 도구(PearAI, Cline, Aider — Continue.dev는 단종됨)를 추가하십시오. 자신의 문서와 대화하고 싶다면 RAG 시스템(AnythingLLM, PrivateGPT, Open WebUI 내장 RAG)을 추가하십시오. 멀티스텝 오케스트레이션이 필요하다면 에이전트 프레임워크(LangChain, CrewAI)를 추가하십시오. 카탈로그에는 음성/오디오, 모바일 클라이언트, Obsidian/Logseq 연동, 이미지 생성도 포함되어 있습니다. 아래 전체 디렉토리에는 ' + TOTAL_TOOL_COUNT + '개 프로젝트의 라이선스 및 주요 URL이 수록되어 있습니다.',
         bullets: [
-          '먼저 런타임 선택 — Ollama(가장 쉬운), llama.cpp(기반), vLLM(멀티유저 서비스)으로 사용 사례의 95%를 커버합니다.',
+          '먼저 런타임 선택 — Ollama(가장 쉬운), llama.cpp(기반), vLLM(멀티유저 서비스)으로 대부분의 사용 사례를 커버합니다.',
           '채팅 화면 추가 — LM Studio(최고의 GUI), Jan(프라이버시 우선), Open WebUI(브라우저 기반, 셀프호스팅에 인기).',
           'IDE 코딩용: PearAI 또는 Windsurf로 완전한 IDE 환경, Cline으로 자율 편집(Continue.dev는 단종됨).',
           '터미널 코딩용: Aider로 git 네이티브 diff, ShellGPT 또는 aichat으로 명령어 생성 및 채팅.',
           'RAG용: AnythingLLM(가장 쉬운), PrivateGPT(오프라인 중심), Open WebUI(채팅 UI 내 RAG 내장).',
-          '에이전트용: LangChain, CrewAI, SuperAGI로 멀티스텝 오케스트레이션 및 자율 워크플로.',
+          '에이전트용: LangChain, CrewAI로 멀티스텝 오케스트레이션 및 자율 워크플로.',
           '음성/오디오용: Whisper.cpp + Piper TTS로 완전 로컬 음성 인식 및 음성 합성, XTTS v2로 음성 복제.',
           '이미지용: Stable Diffusion을 ComfyUI 또는 AUTOMATIC1111 WebUI와 결합해 클라우드 호출 없이 로컬 이미지 생성.',
-          '모바일용: Android는 MLC Chat 또는 PocketPal AI, iOS는 Private LLM 또는 Enchanted — 모두 플래그십 폰에서 실용적인 2-4B 모델 실행 가능.',
+          '모바일용: Android는 PocketPal AI, iOS는 Private LLM 또는 Enchanted — 모두 플래그십 폰에서 실용적인 2-4B 모델 실행 가능.',
           '노트용: Obsidian의 Smart Connections 또는 Copilot for Obsidian으로 vault에 시맨틱 검색과 LLM 채팅 추가.',
         ],
-        updatedDate: '2026-07-01',
       },
     },
     toc: [
@@ -5037,8 +5032,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리, ' + TOTAL_TOOL_COUNT + '개 프로젝트, 하나의 지도.** 실행 및 배포, 채팅 및 어시스턴트, 코드 및 개발, 지식 및 검색, 음성 및 오디오, 이미지 및 비디오, 학습 및 운영, 최전선, 기타 및 틈새 — 2026년의 거의 모든 인기 프로젝트는 하나의 주요 카테고리에 속하며, 여러 카테고리에 걸치는 경우도 많습니다.',
-          '**먼저 런타임을 선택하십시오.** Ollama는 독자의 ~95%에게 적합한 기본 선택입니다. llama.cpp는 대부분의 다른 도구 뒤에 있는 기반 엔진이며, vLLM은 실제 GPU에서 멀티유저 배포 시 프로덕션 선택입니다.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리, ' + TOTAL_TOOL_COUNT + '개 프로젝트, 하나의 지도.** ' + categoryNames('ko', ' / ') + '. 여러 카테고리에 걸친 프로젝트도 많습니다.',
+          '**먼저 런타임을 선택하십시오.** Ollama는 대부분의 독자에게 적합한 기본 선택입니다. llama.cpp는 대부분의 다른 도구 뒤에 있는 기반 엔진이며, vLLM은 실제 GPU에서 멀티유저 배포 시 프로덕션 선택입니다.',
           '**런타임 위의 대부분 레이어는 선택적입니다.** 채팅에는 데스크톱 앱 OR 웹 UI 하나로 충분합니다. 코드 지원이 필요할 때만 IDE 통합을, CLI 워크플로가 필요할 때만 터미널 도구를, 자신의 문서와 대화할 때만 RAG 시스템을, 단일 단계 호출로 충분하지 않을 때만 에이전트 프레임워크를, 시각적 출력이 필요할 때만 이미지 생성을 추가하십시오.',
           '**상업적 사용 시 라이선스가 중요합니다.** MIT와 Apache 2.0이 생태계를 지배합니다. AGPL은 일부 인터페이스(text-generation-webui, KoboldCpp, SillyTavern)에 적용됩니다 — 개인 사용에는 적합하지만 상업적 배포 시에는 더 신중하게 검토해야 합니다.',
           '**멀티툴 스택이 일반적입니다.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion은 채팅, RAG, 코딩, 이미지 생성을 타협 없이 커버하는 단일 머신 구성입니다. 아래의 "실제 사용 스택" 표에 2026년에 실제로 작동하는 레시피가 나열되어 있습니다.',
@@ -5048,7 +5043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '로컬 LLM 소프트웨어는 인터넷 없이 개인 컴퓨터에서 AI를 실행하는 도구입니다. Ollama 같은 런타임이 모델을 로드하고, LM Studio 같은 앱이 채팅 화면을 제공하며, AnythingLLM 같은 도구는 사용자 문서를 참조할 수 있게 합니다.' },
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-ko.svg',
-        imageCaption: '로컬 LLM 스택의 ' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리: 실행 및 배포(Ollama, llama.cpp, vLLM), 채팅 및 어시스턴트(LM Studio, Jan, GPT4All), 코드 및 개발(Cline, LangChain, CrewAI), 지식 및 검색(AnythingLLM, PrivateGPT), 음성 및 오디오(Whisper.cpp, Piper), 이미지 및 비디오(Stable Diffusion, ComfyUI), 학습 및 운영, 최전선, 기타 및 틈새에 걸친 ' + TOTAL_TOOL_COUNT + '개의 활성 프로젝트.',
+        imageCaption: '디렉토리의 ' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리, 등재 프로젝트 ' + TOTAL_TOOL_COUNT + '개.',
       },
       runtimes: {
         id: 'runtimes',
@@ -5382,9 +5377,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['도구', '링크', '설명', '라이선스', '스타'],
         rows: [
           { '도구': '**Stable Diffusion**', '링크': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', '설명': '기반이 되는 오픈소스 이미지 생성 모델', '라이선스': 'OpenRAIL' },
-          { '도구': '**ComfyUI**', '링크': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', '설명': '고급 이미지 생성 워크플로용 노드 기반 UI — 활발히 유지 관리, 릴리스 1주 전', '라이선스': 'GPL 3.0', '스타': '131.2k'},
+          { '도구': '**ComfyUI**', '링크': '[github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)', '설명': '고급 이미지 생성 워크플로용 노드 기반 UI', '라이선스': 'GPL 3.0', '스타': '131.2k'},
           { '도구': '**AUTOMATIC1111 WebUI**', '링크': '[github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)', '설명': 'Stable Diffusion용 가장 인기 있는 웹 UI — 2025년 이후 릴리스 없음(19개월 이상)', '라이선스': 'AGPL 3.0', '스타': '164.8k'},
-          { '도구': '**Invoke AI**', '링크': '[invoke.ai](https://invoke.ai)', '설명': '직관적인 UI를 갖춘 전문가급 이미지 생성 — 활발히 유지 관리, 릴리스 1주 전', '라이선스': 'Apache 2.0', '스타': '28.1k' },
+          { '도구': '**Invoke AI**', '링크': '[invoke.ai](https://invoke.ai)', '설명': '직관적인 UI를 갖춘 전문가급 이미지 생성', '라이선스': 'Apache 2.0', '스타': '28.1k' },
           { '도구': '**Fooocus**', '링크': '[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)', '설명': '간단한 설정의 간소화된 Stable Diffusion UI — 2024년 이후 릴리스 없음(2년 이상)', '라이선스': 'GPL 3.0', '스타': '52.7k'},
           { '도구': '**StableSwarmUI**', '링크': '[github.com/Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)', '설명': '멀티 모델을 지원하는 공식 Stability AI UI — 2024년 이후 릴리스 없음(2년 이상)', '라이선스': 'Apache 2.0', '스타': '4.9k'},
           { '도구': '**ControlNet**', '링크': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', '설명': '공간적 가이드로 이미지 생성을 정밀 제어 — 릴리스 없음, 2024년 마지막 커밋(2년 이상)', '라이선스': 'Apache 2.0', '스타': '34.1k'},
@@ -5437,7 +5432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'stacks',
         title: '실제 사용 스택',
         content:
-          '**9개 카테고리 전체를 읽고 싶지 않은 독자를 위해 가장 가까운 스택을 선택하고 복사하십시오.** 각 행은 실제 목표를 검증된 조합 및 실제로 작동하는 최소 하드웨어와 연결합니다.',
+          '**' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리를 모두 읽고 싶지 않다면 가장 가까운 스택을 골라 그대로 사용하십시오.** 각 행은 목표별 추천 조합과 대략적인 최소 하드웨어를 보여 줍니다.',
         columns: ['목표', '스택', '최소 하드웨어'],
         rows: [
           { '목표': '일상적인 채팅', '스택': 'LM Studio 단독', '최소 하드웨어': '16 GB RAM, GPU 불필요' },
@@ -5457,7 +5452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: '이 디렉토리를 최신 상태로 유지하는 방법',
         content:
-          '**이 디렉토리는 지속적으로 관리되며, 프로젝트·가격·라이선스·플랫폼·하드웨어 요구 사항이 바뀔 때마다 개별 항목을 업데이트합니다.** 더 큰 구조 검토는 분기마다 진행하며, 연중 집중 업데이트도 이어집니다. 2026년 8월 확장에서는 모든 계층에 72개 이상의 신규 도구를 추가하고, 음성/멀티모달을 STT·TTS·비전의 세 가지 전문 계층으로 분리했으며, 코딩 어시스턴트를 IDE 연동(4a)과 터미널 도구(4b)로 분리하고, 완전히 새로운 이미지 생성 계층을 추가했습니다. 모든 링크와 라이선스를 재검증했으며, 신규 항목(PearAI, Windsurf, Sourcegraph Cody, SuperAGI, Leon AI, Draw Things, Fooocus, StableSwarmUI 등)이 활발히 유지 관리되고 있는지 확인했습니다. 포함 기준: 프로젝트가 활발히 유지 관리되고(최근 90일 내 커밋), 검증 가능한 오픈소스 라이선스 또는 명확한 상업적 사용 선언이 있으며, 2026년 기준으로 상당한 사용자 기반을 보유하거나 그렇지 않으면 비어 있을 계층을 채웁니다. 두 릴리스 주기 이상 비활성화된 프로젝트는 제거되며, 기준을 충족하는 신규 프로젝트는 다음 검토 시 추가됩니다. 포함을 위한 프로젝트 제안은 PromptQuorum 저장소에 이슈 또는 PR을 열어주십시오 — 프로젝트 URL, 라이선스, 위의 형식으로 한 문장 설명을 포함하십시오.',
+          '**프로젝트, 가격, 라이선스, 플랫폼, 하드웨어 요구 사항이 바뀌면 해당 항목을 업데이트합니다.** 더 큰 구조 검토는 분기마다 진행합니다. 업데이트가 뜸한 프로젝트도 찾아볼 수 있도록 계속 등재하되 표시를 해 둡니다. 확인된 마지막 업데이트가 3개월을 넘은 앱에는 경고가 붙고, 6개월이 지나면 비활성 상태일 가능성이 높은 것으로 회색 처리됩니다. 마지막 업데이트 날짜를 확인할 출처가 없으면 경고가 표시되지 않습니다. 사용하기 전에 프로젝트 공식 페이지를 확인하십시오. 프로젝트를 제안하려면 URL, 라이선스, 한 문장 설명을 담아 PromptQuorum 저장소에 이슈 또는 PR을 열어주십시오.',
       },
       sources: {
         id: 'sources',
