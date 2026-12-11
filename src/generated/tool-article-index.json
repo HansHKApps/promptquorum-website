@@ -75,9 +75,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "exo-review",
-        "title": "exo Review: Distributed AI Inference Across Multiple Devices",
-        "url": "/power-local-llm/exo-review",
+        "slug": "deepseek-vs-qwen-coding-local-2026",
+        "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
+        "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -1500,17 +1500,9 @@
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chapper-review",
-        "title": "Chapper Review: AI & LM Studio Client for iPhone, iPad, and Mac",
-        "url": "/power-local-llm/chapper-review",
-        "dateModified": "2026-09-06",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 7,
     "capped": false
   },
   "Enchanted": {
@@ -2811,6 +2803,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-coding-models-2026",
+        "title": "Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral",
+        "url": "/power-local-llm/best-local-coding-models-2026",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "deepseek-vs-qwen-coding-local-2026",
+        "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
+        "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "autonomous-local-agents-actually-work",
         "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
         "url": "/power-local-llm/autonomous-local-agents-actually-work",
@@ -2864,22 +2872,6 @@
         "url": "/local-llms/best-local-llms-for-coding",
         "dateModified": "2026-11-06",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-coding-llm-without-internet",
-        "title": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
-        "url": "/power-local-llm/local-coding-llm-without-internet",
-        "dateModified": "2026-11-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-10-31",
-        "tier": "about"
       }
     ],
     "totalCount": 43,
@@ -2893,6 +2885,22 @@
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
         "dateModified": "2026-09-05",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-coding-models-2026",
+        "title": "Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral",
+        "url": "/power-local-llm/best-local-coding-models-2026",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "deepseek-vs-qwen-coding-local-2026",
+        "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
+        "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -2949,22 +2957,6 @@
         "title": "Local AI Agents for Business Workflows: EU Compliance Guide (2026)",
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
         "dateModified": "2026-11-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "deepseek-vs-qwen-coding-local-2026",
-        "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
-        "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
-        "dateModified": "2026-10-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-ide-plugins-2026",
-        "title": "Best IDE Plugins for Local LLMs in 2026 (VS Code, JetBrains & LM Studio)",
-        "url": "/power-local-llm/best-local-llm-ide-plugins-2026",
-        "dateModified": "2026-10-17",
         "tier": "about"
       }
     ],
