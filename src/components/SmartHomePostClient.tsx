@@ -1100,8 +1100,8 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
-        {videosFor(slug, 'afterIntro').map((v) => (
-          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+        {videosFor(slug, 'afterIntro', lang).map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
 
         {/* Affiliate disclosure — neutral third-party-link notice */}
@@ -1250,8 +1250,8 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
                     <Fragment key={key}>
                       {key === 'relatedReading' && <AffiliateBannerSlot at="AP3" />}
                       <SectionBlock section={section} colors={colors} skinCls={skinCls} id={sectionId} lang={lang} renderLinks={renderLinks} />
-                      {videosFor(slug, key).map((v) => (
-                        <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+                      {videosFor(slug, key, lang).map((v) => (
+                        <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
                       ))}
                       {i === mid && <AffiliateBannerSlot at="AP2" />}
                       {i === bend && <AffiliateBannerSlot at="AP4" />}

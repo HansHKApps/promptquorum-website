@@ -12,6 +12,7 @@
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { videosFor } from '@/lib/videos/registry'
+import { VideoGuides } from '@/components/local-ai-directory/VideoGuides'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
@@ -1666,8 +1667,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
-        {videosFor(slug, 'afterIntro').map((v) => (
-          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+        {videosFor(slug, 'afterIntro', lang).map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
 
         {/* Local AI App Directory: the interactive hub renders full-bleed
@@ -1914,8 +1915,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                     key === 'relatedReading' ? <AffiliateBannerSlot key={`${key}-ap3`} at="AP3" /> : null,
                     key === 'relatedReading' ? <AdTestSlot key={`${key}-t3`} at="P3" /> : null,
                     el,
-                    ...videosFor(slug, key).map((v) => (
-                      <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+                    isDirectoryPage && lang === 'en' && key === 'stacks' ? <VideoGuides key="video-guides" /> : null,
+                    ...videosFor(slug, key, lang).map((v) => (
+                      <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
                     )),
                     vi !== -1 && vi === mid ? <PilotPromoSlot key={`${key}-p2`} at="P2" /> : null,
                     vi !== -1 && vi === bmid ? <AffiliateBannerSlot key={`${key}-ap2`} at="AP2" /> : null,

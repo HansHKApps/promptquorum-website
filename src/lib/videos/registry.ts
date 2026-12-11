@@ -4,6 +4,8 @@
 // (see ./labels.ts). Placement is keyed by article slug, so article text files stay untouched.
 
 import pageVideos from '@/data/page-videos.json'
+import { MATH_SHORT_24GB, MATH_SHORT_24GB_PAGES } from '@/data/math-short-24gb'
+import { PAGE_VIDEO_LABELS, type VideoLabelLang } from './labels'
 
 export type VideoAspect = '16:9' | '9:16'
 
@@ -19,6 +21,8 @@ export interface ArticleVideo {
   uploadDate: string
   /** Set for entries from page-videos.json: drives the localized kind label, alt text and the YouTube fallback link. */
   slot?: 'twoMin' | 'full' | 'short'
+  /** Replaces the default caption label (which says the audio is English). */
+  caption?: string
 }
 
 export const VIDEOS: Record<string, ArticleVideo> = {
@@ -137,11 +141,19 @@ for (const [slug, entry] of Object.entries(pageVideos as Record<string, any>)) {
   }
 }
 
-export function videosFor(slug: string, placement: VideoPlacement): ArticleVideo[] {
-  return (PAGE_VIDEOS[slug] ?? [])
+export function videosFor(slug: string, placement: VideoPlacement, lang = 'en'): ArticleVideo[] {
+  const shared = (PAGE_VIDEOS[slug] ?? [])
     .filter((p) => p.placement === placement || p.placement.split('|').includes(placement))
     .map((p) => VIDEOS[p.videoId])
     .filter((v): v is ArticleVideo => Boolean(v))
+  return MATH_SHORT_24GB_PAGES[slug] === placement ? [...shared, mathShort(lang)] : shared
+}
+
+/** The 24 GB Short in the page's own language. No VideoObject markup, like the other embedded Shorts. */
+function mathShort(lang: string): ArticleVideo {
+  const l = (lang in MATH_SHORT_24GB ? lang : 'en') as VideoLabelLang
+  const v = MATH_SHORT_24GB[l]
+  return { id: v.id, title: v.title, description: '', durationIso: isoDuration(v.seconds), aspect: '9:16', uploadDate: '', caption: PAGE_VIDEO_LABELS[l].aiNote }
 }
 
 export function allVideosFor(slug: string): ArticleVideo[] {

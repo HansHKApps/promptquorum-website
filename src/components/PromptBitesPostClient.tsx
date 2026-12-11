@@ -718,16 +718,16 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
           )}
         </div>
 
-        {videosFor(slug, 'afterIntro').map((v) => (
-          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+        {videosFor(slug, 'afterIntro', lang).map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
 
         {/* Body sections */}
         {bodySections.map(([sectionKey, section], i) => (
           <Fragment key={sectionKey}>
             <BodySection section={section} lang={lang} />
-            {videosFor(slug, sectionKey).map((v) => (
-              <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+            {videosFor(slug, sectionKey, lang).map((v) => (
+              <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
             ))}
             {i === bannerMidIndex(bodySections.length) && <AffiliateBannerSlot at="AP2" />}
             {i === academyMid40 && <AcademyBannerSlot placement="mid40" />}
