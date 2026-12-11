@@ -60808,5 +60808,31 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "127c6cae-6ec4-49a8-9187-b516799bf90e",
+    "slug": "/local-llms/headless-local-llms",
+    "date": "2026-12-11T18:10:02.711Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Headless Local LLM Deployment",
+        "new": "Headless Local LLM Server: Ollama, llama.cpp, vLLM"
+      }
+    ],
+    "reason": "Full refresh: Ollama/llama-server/vLLM headless setup, security of exposed ports",
+    "queries": [
+      "headless llm",
+      "ollama headless",
+      "llm server"
+    ],
+    "baseline": {
+      "position": 7.26,
+      "impressions": 346,
+      "clicks": 3,
+      "ctr": 0.008670520231213872,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
