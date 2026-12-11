@@ -27,7 +27,7 @@ export const app: ToolRecord = {
   license: 'MIT', // LICENSE in github.com/ferranpons/Llamatik (GitHub API: MIT)
   price: 'free', // free on Google Play and the App Store; Play shows no ads or in-app-purchase label
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM figure on the listings; the models offered range from a 270M-parameter Gemma 3 to quantized 1B-class models
-  stars: 206, // GitHub, 2026-10-19
+  stars: 252, // GitHub API, 2026-12-11
   addedDate: '2026-10-19',
   status: 'listed',
   uses: ['phone', 'chat', 'build'],
@@ -39,7 +39,7 @@ export const app: ToolRecord = {
     web: 'https://www.llamatik.com/',
   },
   installEffort: 'installer',
-  installEvidence: 'Google Play listing com.llamatik.app.android (free, 1K+ downloads), App Store id6755773708 (free, iOS 16.6+), and llamatik.com/download offering macOS .dmg, Windows .msi and Debian .deb (GitHub release assets Llamatik-1.9.0.dmg / .msi, llamatik_1.9.0_amd64.deb), read 2026-10-19',
+  installEvidence: 'Google Play listing com.llamatik.app.android (free, 5K+ downloads), App Store id6755773708 (free, iOS 16.6+), and llamatik.com/download offering macOS .dmg, Windows .msi and Debian .deb (GitHub release assets Llamatik-2.0.0.dmg / .msi, llamatik_2.0.0_amd64.deb), read 2026-12-11',
   tagline: {
     en: 'Free, MIT-licensed offline AI chatbot for Android, iPhone and desktop, built on the Llamatik Kotlin Multiplatform SDK',
     de: 'Kostenloser, MIT-lizenzierter Offline-KI-Chatbot für Android, iPhone und Desktop, gebaut auf dem Kotlin-Multiplatform-SDK Llamatik',
@@ -53,13 +53,13 @@ export const app: ToolRecord = {
   },
   // Comparison attributes read from the Google Play description and privacy policy on 2026-10-19; a missing key = not stated, never false.
   compare: { offline: true, modelDownloads: true },
-  lastVerifiedDate: '2026-10-19',
-  lastUpstreamUpdate: '2026-10-14', // GitHub release v2.0.0 (2026-10-14) and last commit the same day; the store builds themselves are 1.9.0 from 2026-05-14 (Play and App Store)
-  lastUpstreamUpdateSource: 'https://github.com/ferranpons/Llamatik/releases/tag/v2.0.0',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-11', // GitHub API 2026-12-11: latest release v2.6.0 (2026-12-01), last push 2026-12-11; Google Play build 2.0.0 updated 2026-11-12, App Store build still 1.9.0 from 2026-05-14
+  lastUpstreamUpdateSource: 'https://github.com/ferranpons/Llamatik/releases/tag/v2.6.0',
   reviewSlug: 'llamatik-review',
   pqReview: {
-    date: '2026-10-19',
-    version: '1.9.0',
+    date: '2026-12-11',
+    version: '2.0.0',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.llamatik.app.android',
   },
   verdict: 'Best for Android and iPhone users and Kotlin developers who want a free, MIT-licensed offline chatbot that doubles as a showcase of an open-source on-device SDK; limited by being an experimental demo with small models, a 3.9 Play rating from 48 ratings, store builds last updated in May 2026, and Firebase analytics and crash reports that still leave the phone.',

@@ -1,2194 +1,4905 @@
-// Auto-generated from src/lib/local-llms/content.ts
-// Slug: local-llms-for-coding-workflows
-// Generated: 2026-05-03T11:33:08.370Z
-
+// Refreshed 2026-12-11 (full-depth refresh). Facts: Ollama library pages, Qwen3-Coder model card, GitHub API (last update dates), tool docs.
 import type { Language } from "@/lib/blog/blogContent";
 
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      title: 'Local LLMs for Coding Workflows 2026: Generation, Review, Testing',
-      seoTitle: 'Local LLMs for Coding 2026: Kimi K2.6 + SWE-Bench',
-      intro: 'Local LLMs can assist with coding: generating boilerplate, reviewing code, writing tests, and explaining functions. Kimi K2.6 (58.6 SWE-Bench Pro) and Qwen3.8-27B (61.7% SWE-bench) lead local coding benchmarks — SWE-bench has replaced HumanEval as the primary practical coding benchmark. Speed is slower than cloud (2-5 sec per response), but you keep code private.',
-      metaDescription: 'Kimi K2.6 (58.6 SWE-Bench Pro) leads local coding models in July 2026. Generate, review, and test code with Ollama and VS Code. Full benchmark and VRAM guide.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-en.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Local LLMs can assist with coding: generating boilerplate, reviewing code, writing tests, and explaining functions. Kimi K2.6 (58.6 SWE-Bench Pro, MoE) is the top local coding model, followed by Qwen3.8-27B (61.7% SWE-bench) as the best dense option — SWE-bench (real-world GitHub issue resolution) has replaced HumanEval as the primary coding benchmark.**',
-      audience: 'Developers setting up local coding AI on consumer hardware',
-      readTime: '11 min read',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'coding with local LLMs',
-      toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'Best Coding Models', anchor: '#best-models' },
-        { label: 'Code Generation', anchor: '#code-generation' },
-        { label: 'Code Review Workflows', anchor: '#code-review' },
-        { label: 'Test Generation', anchor: '#test-generation' },
-        { label: 'IDE Integration', anchor: '#ide-integration' },
-        { label: 'Common Mistakes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: 'The slide deck below covers: best local coding models (Kimi K2.6 58.6 SWE-Bench Pro, Qwen3.8-27B 61.7% SWE-bench), code generation with prompt engineering, code review workflows, test generation, VS Code/Cursor IDE integration, and common mistakes to avoid. Download the PDF as a local coding AI reference card. (Slide deck reflects April 2026 model data; recommendations in the text above are current.)',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Kimi K2.6 (58.6 SWE-Bench Pro, MoE) is the top local coding model, with Qwen3.8-27B (61.7% SWE-bench) as the best dense alternative -- both run locally via Ollama for private code generation, review, and testing.' },
-            { type: 'plain-terms', text: "You can use free, open AI models running on your own computer to help write, review, and test code -- similar to GitHub Copilot, but your code never leaves your machine and there's no subscription fee. It's a bit slower than cloud tools, but works well for boilerplate, code review, and test writing." },
-          ],
-          items: [
-            '**Best coding models (July 2026):** Kimi K2.6 (58.6 SWE-Bench Pro, MoE, best overall), Qwen3.8-27B (61.7% SWE-bench, best dense model), Devstral Small 24B (best agentic coding), Codestral 22B (best IDE autocomplete), Qwen3 8B (best for 8 GB VRAM).',
-            '**Speed:** 2-5 seconds per suggestion for the largest models (Kimi K2.6, Qwen3.8-27B); under 2 seconds for FIM autocomplete (Codestral 22B, Qwen3 8B). Slower than GitHub Copilot (~300ms).',
-            '**Privacy:** Code never leaves your machine. Critical for proprietary codebases.',
-            '**Use cases:** Boilerplate generation, code review, test writing, documentation. Not suitable for complex architectural decisions.',
-            'SWE-bench (real-world GitHub issue resolution) has replaced HumanEval as the primary coding benchmark. Local coding AI is practical for solo developers and small teams.',
-          ],
-        },
-        bestModels: {
-          id: 'best-models',
-          title: 'Which Models Work Best for Local Coding?',
-          content: [
-            '**The best local coding models balance accuracy, speed, and memory usage. Kimi K2.6 leads in SWE-bench accuracy (58.6 SWE-Bench Pro), while Qwen3 8B offers the best speed/quality balance on 5 GB VRAM.**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**Pro Tip:** Start with Qwen3 8B if you have 5–8 GB VRAM (~76% HumanEval, FIM autocomplete support). For agentic multi-file workflows, use Devstral Small 24B (16 GB VRAM). For maximum SWE-bench accuracy, use Kimi K2.6 quantized (58.6 SWE-Bench Pro) or Qwen3.8-27B (61.7% SWE-bench, 24 GB VRAM, dense).' },
-          ],
-          rows: [
-            { 'Model': 'Kimi K2.6', 'SWE-bench': '58.6 (SWE-Bench Pro)', 'HumanEval (legacy)': '—', 'VRAM': 'Varies (quantized)', 'Speed': 'Slow (3-5 sec)', 'Best For': 'Maximum accuracy, MoE' },
-            { 'Model': 'Qwen3.8-27B', 'SWE-bench': '61.7%', 'HumanEval (legacy)': '—', 'VRAM': '22 GB', 'Speed': 'Slow (3-5 sec)', 'Best For': 'Best dense model' },
-            { 'Model': 'Devstral Small 24B', 'SWE-bench': 'High (agentic)', 'HumanEval (legacy)': '—', 'VRAM': '16 GB', 'Speed': 'Medium (2-4 sec)', 'Best For': 'Agentic, multi-file edits' },
-            { 'Model': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval (legacy)': '—', 'VRAM': '14 GB', 'Speed': 'Fast (<2 sec, FIM)', 'Best For': 'IDE autocomplete' },
-            { 'Model': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval (legacy)': '~76%', 'VRAM': '5 GB', 'Speed': 'Very fast (<2 sec)', 'Best For': '8 GB VRAM tier' },
-          ],
-          columns: ['Model', 'SWE-bench', 'HumanEval (legacy)', 'VRAM', 'Speed', 'Best For'],
-        },
-        codeGeneration: {
-          id: 'code-generation',
-          title: 'How Do You Generate Code With Local LLMs?',
-          content: [
-            '**Provide function signature + docstring, and let the model generate implementation. Code quality depends heavily on prompt context.**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **Key Insight:** Function signatures matter more than prose. Include types, docstrings, and example input/output to guide the model.' },
-          ],
-          codeBlock: '# Prompt design for code generation\nprompt = """\nImplement the following function:\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ Bad Prompt', text: 'Generate code for merging arrays' },
-            { label: '✅ Good Prompt', text: 'Implement merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int] using a two-pointer algorithm. Docstring: Merge two sorted arrays into a single sorted array.' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-en.webp',
-          imageCaption: 'Code generation workflow: write detailed prompt with function signature and docstring → send to Qwen3 8B or Devstral Small 24B model → model generates implementation → review code for bugs → integrate into application. All 5 steps essential.',
-        },
-        codeReview: {
-          id: 'code-review',
-          title: 'How Do You Review Code With Local LLMs?',
-          content: [
-            '**Prompt the model to review code for bugs, style, and performance. Local models excel at catching common mistakes but struggle with architectural decisions.**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **Warning:** Local models understand individual functions, not system architecture. Use for lint-like checks, not design review.' },
-          ],
-          items: [
-            'Prompt: "Review this code for bugs, security issues, and performance." + code snippet.',
-            'Model identifies: unused variables, potential None errors, inefficient loops.',
-            'Limitations: Cannot understand complex domain logic or architectural patterns.',
-          ],
-        },
-        testGeneration: {
-          id: 'test-generation',
-          title: 'How Do You Generate Tests?',
-          content: [
-            '**Feed the function code to the model with a prompt for unit tests. Include edge cases and error conditions in your prompt.**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **Best Practice:** Request tests covering normal cases, edge cases, and error cases. Example: "Write pytest tests with 3 normal, 3 edge, 2 error cases."' },
-          ],
-          codeBlock: '# Prompt for test generation\nprompt = """\nWrite comprehensive unit tests for this function:\n\n[function code]\n\nGenerate tests covering:\n- Normal cases\n- Edge cases\n- Error cases\n\nUse pytest format:\n\"\"\"\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
-        },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'How Do You Set Up IDE Integration?',
-          content: [
-            '**Use [VS Code with Continue.dev](/local-llms/local-llms-with-vscode-cursor) or switch to the Cursor editor for native local LLM support. Both allow inline code suggestions triggered by keyboard shortcuts.**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **Note:** Continue.dev requires running Ollama locally. Cursor editor (based on VS Code) has built-in Ollama support — no extra setup needed.' },
-          ],
-          items: [
-            'VS Code + Continue.dev: Install extension, point to local Ollama server (http://localhost:11434).',
-            'Cursor editor: Built-in support for Ollama. No setup required.',
-            'Inline completions: Ctrl+Shift+\\\\ (VS Code) or Cmd+Shift+\\\\ (Mac) triggers local LLM suggestion.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-en.webp',
-          imageCaption: 'IDE integration setup: Install Ollama ([ollama.ai](https://ollama.ai)) → Install Continue.dev VS Code extension → Configure localhost:11434 → Select Codestral 22B or Qwen3 8B model → Use Ctrl+Shift+\\ to trigger inline suggestions. 3-step setup complete.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'What Are Common Mistakes?',
-          items: [
-            '**Trusting generated code without review.** Generated code can have bugs. Always review.',
-            '**Using models too small.** Qwen3 8B (5 GB VRAM) is the minimum for practical coding. 3B models produce poor code.',
-            '**Not providing context.** Code quality depends on prompt context. Provide function signature, types, docstrings.',
-            '**Expecting it to understand architecture.** Local models understand individual functions, not system design.',
-            '**Not using a coding-specific model.** Coding-specific models score 5–15% higher on HumanEval than general-purpose models at the same size — Llama 3.1 8B scores 72% on HumanEval, competitive but still behind dedicated coding models. Always use a model trained or fine-tuned specifically for code. In Ollama: `ollama pull qwen3:8b` — not `ollama pull llama3.1:8b` for coding tasks.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-en.webp',
-          imageCaption: 'Common coding mistakes vs best practices: avoid 3B models (poor accuracy), use Qwen3 8B minimum (~76% HumanEval, 5 GB VRAM). Set iteration limits (10-20), always review code, use coding-specific models—not general Mistral or Llama.',
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Frequently Asked Questions',
-          faqs: [
-            {
-              q: 'Which local LLM is best for coding in 2026?',
-              a: 'Kimi K2.6 (58.6 SWE-Bench Pro, MoE) for maximum accuracy. Qwen3.8-27B (61.7% SWE-bench) for the best dense-model quality on 24 GB VRAM. Devstral Small 24B for agentic multi-file coding. Codestral 22B for IDE autocomplete. Qwen3 8B for 8 GB VRAM. For MacBook users with Apple Silicon: Qwen3 8B via Ollama runs well on M1 Pro+.',
-            },
-            {
-              q: 'What is Qwen3\'s HumanEval score for coding?',
-              a: 'Qwen3 8B scores approximately 76% on HumanEval (legacy single-function benchmark). The coding-specialized Qwen2.5-Coder 32B variant scores 87% on HumanEval. As of 2026, SWE-bench (real-world GitHub issue resolution) has replaced HumanEval as the primary benchmark for coding LLMs — on SWE-bench, Qwen3.8-27B scores 61.7% and Kimi K2.6 scores 58.6 on SWE-Bench Pro.',
-            },
-            {
-              q: 'How does Kimi K2.6 compare to GitHub Copilot?',
-              a: 'Kimi K2.6 scores 58.6 on SWE-Bench Pro, competitive with several frontier cloud models on real-world issue resolution. GitHub Copilot does not publish directly comparable SWE-bench scores. Speed: local is 2–5 seconds per suggestion vs Copilot\'s ~300ms (cloud advantage). Privacy: local keeps code on-device. Cost: local is $0/month after hardware; Copilot is $19/month ($228/year).',
-            },
-            {
-              q: 'Can I use a local coding LLM in VS Code?',
-              a: 'Yes — install the Continue.dev extension (free, open source). Configure it to connect to Ollama at localhost:11434. Inline completions trigger with Tab or Ctrl+Shift+\\\\. Continue.dev supports Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B, and all Ollama models.',
-            },
-            {
-              q: 'Is Copilot or local LLM better for a proprietary codebase?',
-              a: 'Local LLM. With Copilot, your code is sent to Microsoft/OpenAI servers for inference. With a local model on Ollama, code never leaves your machine. For regulated industries (finance, healthcare, defense), local is the only compliant option. The quality gap versus cloud models has narrowed significantly since SWE-bench-tuned models like Kimi K2.6 and Qwen3.8-27B became available.',
-            },
-            {
-              q: 'How much VRAM do I need for a local coding LLM?',
-              a: 'Minimum: 5 GB VRAM for Qwen3 8B. Recommended: 16 GB for Devstral Small 24B or Qwen3.8-27B. Premium: 20+ GB for Kimi K2.6 (quantized), best overall quality. RTX 4060 Ti (8 GB) runs Qwen3 8B. RTX 4070/4070 Ti (12–16 GB) runs Devstral Small 24B or Codestral 22B. RTX 4090/5090 (24–32 GB) runs Qwen3.8-27B or Kimi K2.6 quantized.',
-            },
-            {
-              q: 'Does local coding LLM support autocomplete like Copilot?',
-              a: 'Yes — via Continue.dev or Cursor editor. Both support fill-in-the-middle (FIM) mode where the model sees code above and below the cursor and generates the middle. Codestral 22B and Qwen3 8B support FIM natively. Response time: under 2 seconds on GPU (vs Copilot\'s 200–300ms cloud).',
-            },
-            {
-              q: 'Can I fine-tune a coding model on my codebase?',
-              a: 'Yes — use LoRA/QLoRA with Unsloth. Prepare 500+ code examples from your codebase in instruction format (input: function signature + docstring, output: implementation). Fine-tuning Qwen3 8B takes 1–2 hours on 8 GB VRAM. Typical accuracy improvement: 10–15% on your specific code patterns.',
-            },
-            {
-              q: 'Which coding LLM supports the most programming languages?',
-              a: 'Qwen3.8-27B and Kimi K2.6 both support 90+ languages including Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, and Ruby. Devstral Small 24B and Codestral 22B are strongest on Python, JavaScript, TypeScript, Go, and Rust. For niche languages (Haskell, Erlang, Elixir), Qwen3.8-27B and Kimi K2.6 have the broadest coverage.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
-          items: [
-            '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) — Choose between Cursor, Continue.dev, Cody and other IDE tools for your coding model.',
-            '[Local AI Code Review vs. CodeRabbit](/local-llms/local-ai-code-review-vs-coderabbit) — Whether a self-hosted Qwen3-Coder + PR-Agent pipeline can replace a SaaS review bot, and the honest trade-offs of each.',
-            '[Local LLMs With VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) — Detailed setup guide for both IDEs',
-            '[Prompt Engineering Guide](/prompt-engineering) — Master prompting techniques to improve code generation',
-            '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Detailed benchmarks and model comparisons',
-            '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — GPU requirements and cost analysis',
-            '[Local RAG for Code Search](/local-llms/local-rag-2026) — Search existing code with semantic understanding',
-            '[Private Local AI For Business](/local-llms/private-local-ai-for-business) — Enterprise deployment and compliance',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[HumanEval Benchmark](https://github.com/openai/human-eval) — Official code generation benchmark from OpenAI (legacy single-function benchmark, still cited for Qwen3 8B/Qwen3-Coder comparison)',
-            '**Moonshot AI. (2026).** "Kimi K2.6" — MoE architecture, Modified MIT license, 58.6 SWE-Bench Pro',
-            '**Qwen Team. (2026).** "Qwen3.8 Technical Report" — 61.7% SWE-bench, dense architecture',
-            '**Mistral AI. (2026).** "Devstral Small 24B" and "Codestral 22B" — agentic coding and FIM-optimized models',
-            '[Continue.dev IDE Extension](https://continue.dev) — Open-source IDE support for local and cloud LLMs',
-            'Local LLMs excel at code generation, but code quality depends on prompt quality. Learn coding-specific prompt techniques: [write better code with AI](https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai) covers testing, review, and iteration.',
-          ],
-        },
+  en: {
+    "freshness_tier": "monthly",
+    "next_refresh_due": "2027-01-15",
+    "last_full_refresh": "2026-12-11",
+    "next_seo_review_due": "2027-01-15",
+    "last_seo_review": "2026-12-11",
+    "current_models_mentioned": [
+      "Qwen3-Coder 30B-A3B",
+      "gpt-oss 20B",
+      "Devstral Small 2 24B"
+    ],
+    "current_benchmarks_used": [],
+    "current_hardware_mentioned": [],
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-en.webp",
+    "title": "Local LLMs for Coding 2026: Models, Editors & Workflows",
+    "seoTitle": "Local LLMs for Coding 2026: Models, Editors & Workflows",
+    "intro": "A local coding assistant is a model that runs on your own computer plus an editor tool that sends it your code and prompts. This guide lists coding models available in Ollama, shows how to connect Continue, Cline and Aider, says which of these tools still receive updates, and covers prompts for code generation, review and tests. It carries no benchmark scores, because we ran none.",
+    "metaDescription": "Local LLMs for coding: models in Ollama, setup with Continue, Cline and Aider, last update per tool, plus prompts for code generation, review and tests.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**A local coding setup combines a coding-capable model served by Ollama with an editor tool such as Continue or Cline, and it needs a context window you set on purpose. Check each tool’s last update before you build on it: Aider has had no update since May 22, 2026, and Roo Code was shut down on May 15, 2026.**",
+    "audience": "Developers setting up a local coding assistant with Ollama",
+    "readTime": "9 min read",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "Key Takeaways",
+        "anchor": "#key-takeaways"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Local LLMs for Coding Workflows 2026: Kimi K2.6, SWE-Bench',
-        'description': 'Local coding models (Kimi K2.6: 58.6 SWE-Bench Pro, Qwen3.8-27B: 61.7% SWE-bench) generate, review, and test code privately without cloud APIs. Complete setup guides for VS Code and Cursor.',
-        'url': 'https://www.promptquorum.com/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': 'Local code generation' },
-          { '@type': 'Thing', 'name': 'SWE-bench benchmark' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'Ollama code generation' },
+      {
+        "label": "Which Models Can You Run for Coding?",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Local Setup With Ollama",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Editor Integration With Continue",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "Agent Tools and Their Update Status",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "Code Generation",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "Code Review",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "Test Generation",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Warning: Aider has had no update since May 22, 2026 (more than six months), so it may be unmaintained; check its repository before relying on it. Roo Code’s repository was archived by its owner on May 15, 2026, and its README states that the extension was shut down."
+          }
         ],
-        'audience': { '@type': 'Audience', 'audienceType': 'Developers setting up local coding AI on consumer hardware' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Which local LLM is best for coding in 2026?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6 (58.6 SWE-Bench Pro, MoE) for maximum accuracy. Qwen3.8-27B (61.7% SWE-bench) for the best dense-model quality on 24 GB VRAM. Devstral Small 24B for agentic multi-file coding. Codestral 22B for IDE autocomplete. Qwen3 8B for 8 GB VRAM. For MacBook: Qwen3 8B via Ollama runs well on M1 Pro+.' } },
-          { '@type': 'Question', 'name': 'What is Qwen3\'s HumanEval score for coding?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8B scores approximately 76% on HumanEval (legacy benchmark). Qwen2.5-Coder 32B scores 87% on HumanEval. As of 2026, SWE-bench has replaced HumanEval as the primary benchmark — Qwen3.8-27B scores 61.7% SWE-bench, Kimi K2.6 scores 58.6 SWE-Bench Pro.' } },
-          { '@type': 'Question', 'name': 'How does Kimi K2.6 compare to GitHub Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6 scores 58.6 on SWE-Bench Pro, competitive with several frontier cloud models on real-world issue resolution. Speed: local is 2–5 seconds vs Copilot\'s ~300ms. Privacy: local keeps code on-device. Cost: local $0/month after hardware; Copilot $228/year.' } },
-          { '@type': 'Question', 'name': 'Can I use a local coding LLM in VS Code?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes — install Continue.dev (free, open source). Configure to connect to Ollama at localhost:11434. Tab or Ctrl+Shift+\\\\ triggers suggestions. Works with Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B, and all Ollama models.' } },
-          { '@type': 'Question', 'name': 'Is Copilot or local LLM better for a proprietary codebase?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Local LLM. With Copilot, code is sent to Microsoft/OpenAI servers. Local keeps code on-device. For regulated industries (finance, healthcare, defense), local is the only compliant option. The quality gap has narrowed with SWE-bench-tuned models like Kimi K2.6.' } },
-          { '@type': 'Question', 'name': 'How much VRAM do I need for a local coding LLM?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Minimum: 5 GB for Qwen3 8B. Recommended: 16 GB for Devstral Small 24B or Qwen3.8-27B. Premium: 20+ GB for Kimi K2.6 quantized. RTX 4060 Ti (8 GB) runs Qwen3 8B. RTX 4070/4070 Ti (12–16 GB) runs Devstral Small 24B or Codestral 22B. RTX 4090/5090 (24–32 GB) runs Qwen3.8-27B or Kimi K2.6 quantized.' } },
-          { '@type': 'Question', 'name': 'Does local coding LLM support autocomplete like Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes — via Continue.dev or Cursor editor. Both support fill-in-the-middle (FIM) where model sees code above/below cursor. Codestral 22B and Qwen3 8B support FIM natively. Response: under 2 sec on GPU vs Copilot\'s 200–300ms.' } },
-          { '@type': 'Question', 'name': 'Can I fine-tune a coding model on my codebase?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes — use LoRA/QLoRA with Unsloth. Prepare 500+ examples in instruction format. Fine-tuning Qwen3 8B takes 1–2 hours on 8 GB VRAM. Typical accuracy gain: 10–15%.' } },
-          { '@type': 'Question', 'name': 'Which coding LLM supports the most programming languages?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27B and Kimi K2.6 both support 90+ languages: Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B and Codestral 22B are strongest on Python, JavaScript, TypeScript, Go, Rust. Best for niche languages: Qwen3.8-27B and Kimi K2.6.' } },
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "A local coding setup pairs a coding-capable model served by Ollama with an editor tool such as Continue or Cline, with the context window set on purpose and each tool’s last update checked."
+          },
+          {
+            "type": "plain-terms",
+            "text": "In everyday terms: you run an AI model on your own computer and let a plug-in in your editor talk to it. It can draft code, review it and write tests, but you still review the result, and you should check that the plug-in itself is still being maintained."
+          }
         ],
+        "items": [
+          "**Models:** Ollama’s library lists Qwen3-Coder 30B (19 GB download, 256K context), gpt-oss 20B (14 GB, 128K) and Devstral Small 2 24B (15 GB, 384K). Download size is not the memory you need while the model runs.",
+          "**Tools:** Continue, Cline, Kilo Code and OpenCode were updated in the last few days before this check (Dec 9, 2026 to Dec 11, 2026). Aider has had no update since May 22, 2026; Roo Code was shut down on May 15, 2026.",
+          "**Context:** agent tools send file contents and history with every request. Set `OLLAMA_CONTEXT_LENGTH` and confirm the allocated size with `ollama ps`.",
+          "**Privacy:** prompts go to the Ollama server on your machine, but an editor extension can have its own cloud features or telemetry. Check each tool’s settings before you use proprietary code.",
+          "**Review:** treat generated code like any contribution: read it, run the tests, and do not merge it unread. This page publishes no benchmark scores of its own."
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Best Local Coding LLMs by SWE-bench and HumanEval Score 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58.6 SWE-Bench Pro. MoE (32B active / 1T total). Modified MIT license. Best local coding model. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61.7% SWE-bench. 24 GB VRAM. Best dense (non-MoE) coding model. ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'Best for agentic coding (multi-file edits, debugging loops). 16 GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'FIM-optimized for IDE autocomplete. 14 GB VRAM. Best local Copilot alternative for Continue.dev. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval (legacy). 5 GB VRAM. Best for 8 GB VRAM tier. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'OpenAI open-weight, 21B total / 3.6B active MoE, adjustable reasoning. Alternative pick for 16 GB VRAM. ollama run gpt-oss:20b' },
+      "bestModels": {
+        "id": "best-models",
+        "title": "Which Models Can You Run Locally for Coding?",
+        "content": [
+          "**Ollama’s library lists several coding-capable models that run locally; the three below are the ones this page checked against their library pages.** All three list tool-calling support, which agent tools such as Cline use.",
+          "This page does not rank them. We ran no benchmark, and earlier SWE-bench and HumanEval figures were removed because they were not tied to a dated primary source. Choose the largest model that fits your memory with the context you need, then test it on a real task from your own repository."
         ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Note: “Download” is the file size shown on Ollama’s library page, not the memory needed at run time. Larger context windows use more memory (Ollama’s context-length docs). Licences are taken from the Hugging Face model cards (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), not from Ollama’s library pages. Apache-2.0 permits use, modification and distribution under its conditions, so read the licence text for your case."
+          }
+        ],
+        "rows": [
+          {
+            "Model": "Qwen3-Coder 30B-A3B",
+            "Ollama tag": "`qwen3-coder:30b`",
+            "Download": "19 GB",
+            "Context": "256K",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Model": "gpt-oss 20B",
+            "Ollama tag": "`gpt-oss:20b`",
+            "Download": "14 GB",
+            "Context": "128K",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Model": "Devstral Small 2 (24B)",
+            "Ollama tag": "`devstral-small-2:24b`",
+            "Download": "15 GB",
+            "Context": "384K",
+            "Licence": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "Model",
+          "Ollama tag",
+          "Download",
+          "Context",
+          "Licence"
+        ]
       },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "How Do You Run a Coding Model With Ollama?",
+        "content": [
+          "**Pull a model, start the server with a context length you choose, and check the result with `ollama ps`.** Ollama’s docs say its default context depends on VRAM (4k under 24 GiB, 32k from 24 to 48 GiB, 256k from 48 GiB) and that `OLLAMA_CONTEXT_LENGTH` changes it; Aider’s docs describe a 2k default, so the sources conflict and you should verify the real value.",
+          "If you use the Ollama desktop app, set the context length with the slider in its settings instead of `ollama serve`. On Windows, set the environment variable with `setx` and restart the shell. Install steps are in [how to install Ollama](/local-llms/how-to-install-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Warning: do not bind the server to `0.0.0.0` or open its port unless you add protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), so anyone who can reach the port can use your model; use a firewall or an authenticating reverse proxy."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "How Do You Connect Continue to Ollama?",
+        "content": [
+          "**Add an Ollama model to Continue’s `config.yaml` with `provider: ollama` and the model tag.** Continue’s configuration reference lists the roles `chat`, `autocomplete`, `embed`, `rerank`, `edit`, `apply` and `summarize`; the default roles are `chat`, `edit`, `apply` and `summarize`.",
+          "For tab autocomplete, give a model the `autocomplete` role only if its model card says it supports fill-in-the-middle; this page did not verify that for the models above. Setup details for Cursor and VS Code are in [local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor)."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "Which Agent Tools Still Receive Updates?",
+        "content": [
+          "**Continue, Cline, Kilo Code and OpenCode had updates within the last week before this check; Aider and Roo Code did not.** The date is the newer of the latest GitHub release and the last push, read from the GitHub API on Dec 11, 2026. Aider’s latest release, v0.86.0, is dated Aug 9, 2025.",
+          "Stale means no upstream update for more than three months; Aider and Roo Code are both past six months."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Warning: Aider has had no update since May 22, 2026 (more than six months), so it may be unmaintained; check its repository before relying on it. Roo Code’s repository was archived by its owner on May 15, 2026, and its README states that the extension was shut down."
+          }
+        ],
+        "rows": [
+          {
+            "Tool": "[Continue](https://github.com/continuedev/continue)",
+            "Last upstream update": "Dec 9, 2026",
+            "Status": "Active; Apache-2.0"
+          },
+          {
+            "Tool": "[Cline](https://github.com/cline/cline)",
+            "Last upstream update": "Dec 11, 2026",
+            "Status": "Active; Apache-2.0"
+          },
+          {
+            "Tool": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "Last upstream update": "Dec 11, 2026",
+            "Status": "Active; MIT"
+          },
+          {
+            "Tool": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "Last upstream update": "Dec 11, 2026",
+            "Status": "Active; MIT"
+          },
+          {
+            "Tool": "[Aider](https://github.com/Aider-AI/aider)",
+            "Last upstream update": "May 22, 2026",
+            "Status": "Warning: no update for 6+ months"
+          },
+          {
+            "Tool": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "Last upstream update": "May 15, 2026",
+            "Status": "Archived; extension shut down"
+          }
+        ],
+        "columns": [
+          "Tool",
+          "Last upstream update",
+          "Status"
+        ],
+        "items": [
+          "**Cline:** in Cline’s settings choose the Ollama provider, set the base URL to `http://localhost:11434` and pick the model. Its docs suggest enabling “Use Compact Prompt”, keeping tasks focused and starting a new task when the context grows.",
+          "**Aider (see the warning above):** export `OLLAMA_API_BASE=http://127.0.0.1:11434`, then run `aider --model ollama_chat/qwen3-coder:30b`. Its docs recommend the `ollama_chat/` prefix and a larger context set on the Ollama side.",
+          "**Roo Code:** its README names ZooCode, a community fork, and Cline as alternatives. This page has not reviewed ZooCode."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "How Do You Generate Code With a Local Model?",
+        "content": [
+          "**Give the model the signature, types, a docstring and an example, and say what output you want back.** Short, specific prompts with a stated output format are easier to check than open requests. For wording, sampling and templates see [prompt engineering for local models](/local-llms/prompt-engineering-for-local-models)."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "Key insight: a function signature plus one example input and output tells the model more than a paragraph of prose."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "Weak prompt",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "Better prompt",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "How Do You Review Code With a Local Model?",
+        "content": [
+          "**Paste the diff or function and ask for specific checks: bugs, error handling, security issues, naming.** A model sees only what you give it, so include the surrounding types and the intended behaviour."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Warning: a model reviewing a snippet cannot see your whole system. Use it as an extra pair of eyes next to linters, tests and human review, not instead of them."
+          }
+        ],
+        "items": [
+          "Prompt: “Review this function for bugs, unhandled errors and security issues. List each finding with the line and a fix.”",
+          "Ask for findings as a list so you can check each one against the code.",
+          "Verify every suggested change yourself; models can report problems that do not exist."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "How Do You Generate Tests With a Local Model?",
+        "content": [
+          "**Give the function and ask for tests in your framework, naming the cases you want: normal, edge and error cases.** Run the generated tests, and read them: a test that always passes proves nothing. Example request: “Write pytest tests for this function: three normal cases, three edge cases, two error cases.”"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "Best practice: run the tests before and after changing the code, and check that at least one generated test fails when you break the function on purpose."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "What Are Common Mistakes With Local Coding Setups?",
+        "items": [
+          "**Building on an unmaintained tool.** Check the last upstream update before you adopt a tool; Aider and Roo Code are flagged above.",
+          "**Using the default context for agent work.** Agents send many files; set `OLLAMA_CONTEXT_LENGTH` and check `ollama ps`.",
+          "**Merging generated code unread.** Review it and run the tests.",
+          "**Assuming privacy from the model alone.** The model runs locally, but extensions, telemetry or cloud options in the editor tool may still send data; check the settings.",
+          "**Exposing Ollama to the network.** Ollama’s local API does not require authentication; keep it on localhost or add protection."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "Which local LLM should I use for coding?",
+            "a": "Ollama’s library lists Qwen3-Coder 30B, gpt-oss 20B and Devstral Small 2 24B as local options (see the table above). This page does not rank them because it ran no benchmarks. Pick the largest one that fits your memory with the context you need, and test it on a real task from your own repository."
+          },
+          {
+            "q": "Which editor tool should I use with Ollama?",
+            "a": "Continue, Cline, Kilo Code and OpenCode had updates within the last week before this check. Continue, Cline and Aider document an Ollama setup (Continue: `provider: ollama`; Cline: the Ollama provider with `http://localhost:11434`; Aider: `ollama_chat/<model>`). Choose by workflow, such as editor extension or terminal, and check the last update date first."
+          },
+          {
+            "q": "Is Roo Code still maintained?",
+            "a": "No. Its GitHub repository was archived by the owner on May 15, 2026, and the README states that the extension was shut down. The README names ZooCode, a community fork, and Cline as alternatives."
+          },
+          {
+            "q": "Is Aider still maintained?",
+            "a": "Its last push on GitHub was May 22, 2026 and its latest release, v0.86.0, is dated Aug 9, 2025. That is more than six months without an update, so it may be unmaintained; check the repository before relying on it."
+          },
+          {
+            "q": "How much context do coding agents need?",
+            "a": "There is no single number. Agent tools send file contents and history with each request. Ollama’s default depends on VRAM (4k under 24 GiB, 32k from 24 to 48 GiB, 256k from 48 GiB), while Aider’s docs describe a 2k default, so the sources conflict. Set `OLLAMA_CONTEXT_LENGTH`, verify with `ollama ps`, and keep tasks focused as Cline’s docs advise."
+          },
+          {
+            "q": "Does my code stay private with a local model?",
+            "a": "Prompts go to the Ollama server on your own machine, so they are not sent to a model provider by that route. The editor extension can still have its own cloud features or telemetry, so read each tool’s settings and privacy documentation before you use proprietary code."
+          },
+          {
+            "q": "Can a local model replace a cloud coding assistant?",
+            "a": "It depends on the task, the model and your hardware, and this page has no benchmark comparison to settle it. A local setup avoids sending prompts to a model provider but is limited by your hardware; try it on a representative task from your repository and compare."
+          },
+          {
+            "q": "Is it safe to expose Ollama to my network?",
+            "a": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) — Compare Cursor, Continue and other editor tools.",
+          "[Local AI Code Review vs. CodeRabbit](/local-llms/local-ai-code-review-vs-coderabbit) — Self-hosted review pipeline compared with a SaaS review bot.",
+          "[Local LLMs With VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) — Setup guide for both editors.",
+          "[Prompt Engineering for Local Models](/local-llms/prompt-engineering-for-local-models) — Templates, sampling and structured output.",
+          "[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Model comparison for coding.",
+          "[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — GPU and memory requirements.",
+          "[Local RAG for Code Search](/local-llms/local-rag-2026) — Search existing code by meaning.",
+          "[Private Local AI for Business](/local-llms/private-local-ai-for-business) — Deployment and compliance considerations."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Ollama API authentication](https://docs.ollama.com/api/authentication) — API authentication — the local API needs no authentication.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — model card — licence.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — model card — licence.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — tags, download sizes and context windows.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, sizes and context window.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, sizes, context and capabilities.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licence, parameter counts and context length.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — default context by VRAM and `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml fields and roles.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — Ollama provider setup and context advice.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollama setup and the 2k context warning.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — archive banner and shutdown notice.",
+          "GitHub API, read on Dec 11, 2026: latest release and last push of [continuedev/continue](https://github.com/continuedev/continue), [cline/cline](https://github.com/cline/cline), [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode), [anomalyco/opencode](https://github.com/anomalyco/opencode), [Aider-AI/aider](https://github.com/Aider-AI/aider) and [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)."
+        ]
+      }
     },
-    de: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: 'Fortgeschrittene Techniken',
-      title: 'Lokale LLMs für Programmier-Workflows 2026: Generierung, Überprüfung, Tests',
-      seoTitle: 'Lokale Programmiermodelle 2026: Kimi K2.6 + SWE-Bench',
-      intro: 'Lokale LLMs können beim Programmieren helfen: Boilerplate generieren, Code überprüfen, Tests schreiben und Funktionen erklären. Ab Juli 2026 führen Kimi K2.6 (58,6 SWE-Bench Pro) und Qwen3.8-27B (61,7% SWE-bench) die lokalen Programmier-Benchmarks an — SWE-bench hat HumanEval als primären praktischen Programmier-Benchmark abgelöst. Die Geschwindigkeit ist langsamer als Cloud-Lösungen (2–5 Sekunden pro Antwort), aber Ihr Code bleibt privat.',
-      metaDescription: 'Kimi K2.6 (58,6 SWE-Bench Pro) führt die lokalen Programmiermodelle im Juli 2026 an. Code generieren, überprüfen und testen mit Ollama und VS Code. Vollständiger Benchmark- und VRAM-Leitfaden.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-de.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Lokale LLMs können beim Programmieren helfen: Boilerplate generieren, Code überprüfen, Tests schreiben und Funktionen erklären. Ab Juli 2026 ist Kimi K2.6 (58,6 SWE-Bench Pro, MoE) das beste lokale Programmiermodell, gefolgt von Qwen3.8-27B (61,7% SWE-bench) als bester dichter Option — SWE-bench (Lösung realer GitHub-Issues) hat HumanEval als primären Programmier-Benchmark abgelöst.**',
-      audience: 'Entwickler, die lokale Programmier-KI auf Consumer-Hardware einrichten',
-      readTime: '11 Min. Lesezeit',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Programmieren mit lokalen LLMs',
-      toc: [
-        { label: 'Wichtigste Punkte', anchor: '#key-takeaways' },
-        { label: 'Beste Programmiermodelle', anchor: '#best-models' },
-        { label: 'Code-Generierung', anchor: '#code-generation' },
-        { label: 'Code-Überprüfungs-Workflows', anchor: '#code-review' },
-        { label: 'Test-Generierung', anchor: '#test-generation' },
-        { label: 'IDE-Integration', anchor: '#ide-integration' },
-        { label: 'Häufige Fehler', anchor: '#common-mistakes' },
-        { label: 'Häufig gestellte Fragen', anchor: '#faq' },
-        { label: 'Verwandte Ressourcen', anchor: '#related-reading' },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Local LLMs for Coding 2026: Models, Editors & Workflows",
+      "description": "Local LLMs for coding: models in Ollama, setup with Continue, Cline and Aider, last update per tool, plus prompts for code generation, review and tests.",
+      "url": "https://www.promptquorum.com/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "en",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Local LLM coding assistant"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama coding models"
+        },
+        {
+          "@type": "Thing",
+          "name": "Continue Ollama setup"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cline Ollama setup"
+        },
+        {
+          "@type": "Thing",
+          "name": "Local code review and test generation"
+        }
       ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: 'Das Foliendeck unten behandelt: beste lokale Programmiermodelle (Kimi K2.6 58,6 SWE-Bench Pro, Qwen3.8-27B 61,7% SWE-bench), Code-Generierung mit Prompt Engineering, Code-Review-Workflows, Test-Generierung, VS Code/Cursor IDE-Integration und häufige Fehler. PDF als lokale Programmier-KI-Referenzkarte herunterladen. (Das Foliendeck spiegelt Daten von April 2026 wider; die Empfehlungen im obigen Text sind auf dem Stand von Juli 2026.)',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Kimi K2.6 (58,6 SWE-Bench Pro, MoE) ist Stand Juli 2026 das beste lokale Coding-Modell, mit Qwen3.8-27B (61,7% SWE-bench) als bester dichter Alternative -- beide laufen lokal über Ollama für private Codegenerierung, Review und Tests.' },
-            { type: 'plain-terms', text: 'Sie können kostenlose, offene KI-Modelle auf Ihrem eigenen Computer nutzen, um Code zu schreiben, zu prüfen und zu testen -- ähnlich wie GitHub Copilot, aber Ihr Code verlässt niemals Ihren Rechner, und es fällt kein Abo an. Es ist etwas langsamer als Cloud-Tools, funktioniert aber gut für Boilerplate, Code-Reviews und das Schreiben von Tests.' },
-          ],
-          items: [
-            '**Beste Programmiermodelle (Juli 2026):** Kimi K2.6 (58,6 SWE-Bench Pro, MoE, insgesamt am besten), Qwen3.8-27B (61,7% SWE-bench, bestes dichtes Modell), Devstral Small 24B (bestes agentisches Programmieren), Codestral 22B (beste IDE-Autovervollständigung), Qwen3 8B (am besten für 8 GB VRAM).',
-            '**Geschwindigkeit:** 2–5 Sekunden pro Vorschlag bei den größten Modellen (Kimi K2.6, Qwen3.8-27B); unter 2 Sekunden bei FIM-Autovervollständigung (Codestral 22B, Qwen3 8B). Langsamer als GitHub Copilot (~300ms).',
-            '**Datenschutz:** Code verlässt Ihren Computer nie. Kritisch für proprietäre Codebasen.',
-            '**Anwendungsfälle:** Boilerplate-Generierung, Code-Überprüfung, Test-Schreiben, Dokumentation. Nicht für komplexe Architektur-Entscheidungen geeignet.',
-            'Ab Juli 2026 hat SWE-bench (Lösung realer GitHub-Issues) HumanEval als primären Programmier-Benchmark abgelöst. Lokale Programmier-KI ist praktisch für Solo-Entwickler und kleine Teams.',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        bestModels: {
-          id: 'best-models',
-          title: 'Welche Modelle funktionieren am besten für lokales Programmieren?',
-          content: [
-            '**Die besten lokalen Programmiermodelle bieten Genauigkeit, Geschwindigkeit und Speichereffizienz. Kimi K2.6 führt bei der SWE-bench-Genauigkeit (58,6 SWE-Bench Pro), während Qwen3 8B die beste Geschwindigkeit/Qualität-Balance auf 5 GB VRAM bietet.**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**Profi-Tipp:** Beginnen Sie mit Qwen3 8B, wenn Sie 5–8 GB VRAM haben (~76% HumanEval, FIM-Autovervollständigung). Für agentische Multi-Datei-Workflows nutzen Sie Devstral Small 24B (16 GB VRAM). Für maximale SWE-bench-Genauigkeit nutzen Sie Kimi K2.6 quantisiert (58,6 SWE-Bench Pro) oder Qwen3.8-27B (61,7% SWE-bench, 24 GB VRAM, dicht).' },
-          ],
-          rows: [
-            { 'Modell': 'Kimi K2.6', 'SWE-bench': '58,6 (SWE-Bench Pro)', 'HumanEval (Legacy)': '—', 'VRAM': 'Variabel (quantisiert)', 'Geschwindigkeit': 'Langsam (3–5 Sek.)', 'Am besten für': 'Maximale Genauigkeit, MoE' },
-            { 'Modell': 'Qwen3.8-27B', 'SWE-bench': '61,7%', 'HumanEval (Legacy)': '—', 'VRAM': '22 GB', 'Geschwindigkeit': 'Langsam (3–5 Sek.)', 'Am besten für': 'Bestes dichtes Modell' },
-            { 'Modell': 'Devstral Small 24B', 'SWE-bench': 'Hoch (agentisch)', 'HumanEval (Legacy)': '—', 'VRAM': '16 GB', 'Geschwindigkeit': 'Mittel (2–4 Sek.)', 'Am besten für': 'Agentisch, Multi-Datei-Änderungen' },
-            { 'Modell': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval (Legacy)': '—', 'VRAM': '14 GB', 'Geschwindigkeit': 'Schnell (<2 Sek., FIM)', 'Am besten für': 'IDE-Autovervollständigung' },
-            { 'Modell': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval (Legacy)': '~76%', 'VRAM': '5 GB', 'Geschwindigkeit': 'Sehr schnell (<2 Sek.)', 'Am besten für': '8-GB-VRAM-Stufe' },
-          ],
-          columns: ['Modell', 'SWE-bench', 'HumanEval (Legacy)', 'VRAM', 'Geschwindigkeit', 'Am besten für'],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
         },
-        codeGeneration: {
-          id: 'code-generation',
-          title: 'Wie generiert man Code mit lokalen LLMs?',
-          content: [
-            '**Stellen Sie eine Funktionssignatur + Docstring bereit und lassen Sie das Modell die Implementierung generieren. Die Code-Qualität hängt stark vom Prompt-Kontext ab.**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **Wichtiger Hinweis:** Funktionssignaturen sind wichtiger als Prosa. Fügen Sie Typen, Docstrings und Beispiel-Ein-/Ausgaben ein, um das Modell zu lenken.' },
-          ],
-          codeBlock: '# Prompt-Design für Code-Generierung\nprompt = """\nImplementieren Sie die folgende Funktion:\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ Schlechter Prompt', text: 'Generieren Sie Code zum Zusammenführen von Arrays' },
-            { label: '✅ Guter Prompt', text: 'Implementieren Sie merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int] mit einem Zwei-Zeiger-Algorithmus. Docstring: Merge two sorted arrays into a single sorted array.' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-de.webp',
-          imageCaption: 'Code-Generierungs-Workflow -- 5 Schritte vom Prompt zur Integration',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
         },
-        codeReview: {
-          id: 'code-review',
-          title: 'Wie überprüft man Code mit lokalen LLMs?',
-          content: [
-            '**Fordern Sie das Modell auf, Code auf Fehler, Stil und Leistung zu überprüfen. Lokale Modelle sind gut bei der Erkennung häufiger Fehler, kämpfen aber mit Architektur-Entscheidungen.**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **Warnung:** Lokale Modelle verstehen einzelne Funktionen, nicht Systemarchitektur. Verwenden Sie sie für Lint-ähnliche Checks, nicht für Design-Überprüfungen.' },
-          ],
-          items: [
-            'Prompt: "Überprüfen Sie diesen Code auf Fehler, Sicherheitsprobleme und Leistung." + Code-Snippet.',
-            'Modell identifiziert: Ungenutzte Variablen, potenzielle None-Fehler, ineffiziente Schleifen.',
-            'Einschränkungen: Kann komplexe Domänenlogik oder Architekturmuster nicht verstehen.',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
         },
-        testGeneration: {
-          id: 'test-generation',
-          title: 'Wie generiert man Tests?',
-          content: [
-            '**Geben Sie den Funktionscode dem Modell mit einem Prompt für Unit-Tests. Binden Sie Edge Cases und Fehlerbedingungen in Ihren Prompt ein.**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **Best Practice:** Fordern Sie Tests an, die Normal-, Edge- und Fehlerfälle abdecken. Beispiel: "Schreiben Sie pytest-Tests mit 3 normalen, 3 Edge-, 2 Fehlerfällen."' },
-          ],
-          codeBlock: '# Prompt für Test-Generierung\nprompt = """\nSchreiben Sie umfassende Unit-Tests für diese Funktion:\n\n[function code]\n\nGenerieren Sie Tests für:\n- Normal cases\n- Edge cases\n- Error cases\n\nVerwenden Sie pytest-Format:\n"""\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
         },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'Wie richten Sie die IDE-Integration ein?',
-          content: [
-            '**Verwenden Sie [VS Code mit Continue.dev](/de/local-llms/local-llms-with-vscode-cursor) oder wechseln Sie zum Cursor-Editor für native Unterstützung lokaler LLMs. Beide ermöglichen Inline-Code-Vorschläge, die mit Tastaturbefehlen ausgelöst werden.**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **Hinweis:** Continue.dev erfordert einen lokal laufenden Ollama-Server. Der Cursor-Editor (auf VS Code basierend) hat eine eingebaute Ollama-Unterstützung — kein zusätzliches Setup erforderlich.' },
-          ],
-          items: [
-            'VS Code + Continue.dev: Installieren Sie die Erweiterung und weisen Sie sie auf den lokalen Ollama-Server hin (http://localhost:11434).',
-            'Cursor-Editor: Eingebaute Unterstützung für Ollama. Kein Setup erforderlich.',
-            'Inline-Vervollständigungen: Ctrl+Shift+\\\\ (VS Code) oder Cmd+Shift+\\\\ (Mac) löst einen lokalen LLM-Vorschlag aus.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-de.webp',
-          imageCaption: 'IDE-Integration Einrichten -- 3 Schritte zu Inline-Vorschlägen',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Welche häufigen Fehler gibt es?',
-          items: [
-            '**Generiertem Code ohne Überprüfung vertrauen.** Generierter Code kann Fehler enthalten. Überprüfen Sie immer.',
-            '**Zu kleine Modelle verwenden.** Qwen3 8B (5 GB VRAM) ist das Minimum für praktisches Programmieren. 3B-Modelle produzieren schlechten Code.',
-            '**Keine Kontextinformationen bereitstellen.** Code-Qualität hängt vom Prompt-Kontext ab. Stellen Sie eine Funktionssignatur, Typen und Docstrings bereit.',
-            '**Erwartungen an das Verständnis von Architektur.** Lokale Modelle verstehen einzelne Funktionen, nicht Systemdesign.',
-            '**Kein Programmierungsmodell verwenden.** Programmierspezifische Modelle erzielen 5–15% höhere HumanEval-Ergebnisse als Allzweck-Modelle gleicher Größe — Llama 3.1 8B erreicht 72% auf HumanEval, konkurrenzfähig, aber weiterhin hinter dedizierten Programmiermodellen. Nutzen Sie immer ein Modell, das speziell für Code trainiert oder fein abgestimmt wurde. In Ollama: `ollama pull qwen3:8b` — nicht `ollama pull llama3.1:8b` für Programmierungsaufgaben.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-de.webp',
-          imageCaption: 'Häufige Fehler vs. Best Practices -- Was beim Coding mit lokalen LLMs zu vermeiden ist',
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen',
-          faqs: [
-            {
-              q: 'Welches lokale LLM ist 2026 am besten für Programmieren?',
-              a: 'Stand Juli 2026: Kimi K2.6 (58,6 SWE-Bench Pro, MoE) für maximale Genauigkeit. Qwen3.8-27B (61,7% SWE-bench) für die beste Qualität unter den dichten Modellen auf 24 GB VRAM. Devstral Small 24B für agentisches Multi-Datei-Programmieren. Codestral 22B für IDE-Autovervollständigung. Qwen3 8B für 8 GB VRAM. Für MacBook-Nutzer mit Apple Silicon: Qwen3 8B läuft via Ollama gut auf M1 Pro+.',
-            },
-            {
-              q: 'Welchen HumanEval-Score erreicht Qwen3 beim Programmieren?',
-              a: 'Qwen3 8B erreicht etwa 76% auf HumanEval (veralteter Einzelfunktions-Benchmark). Die programmierspezialisierte Variante Qwen2.5-Coder 32B erreicht 87% auf HumanEval. Seit 2026 hat SWE-bench (Lösung realer GitHub-Issues) HumanEval als primären Benchmark für Programmier-LLMs abgelöst — auf SWE-bench erreicht Qwen3.8-27B 61,7% und Kimi K2.6 58,6 auf SWE-Bench Pro.',
-            },
-            {
-              q: 'Wie vergleicht sich Kimi K2.6 mit GitHub Copilot?',
-              a: 'Kimi K2.6 erreicht 58,6 auf SWE-Bench Pro, konkurrenzfähig mit mehreren Frontier-Cloud-Modellen bei der Lösung realer Probleme. GitHub Copilot veröffentlicht keine direkt vergleichbaren SWE-bench-Werte. Geschwindigkeit: lokal 2–5 Sekunden pro Vorschlag vs. Copilots ~300ms (Cloud-Vorteil). Datenschutz: lokal hält Code auf dem Gerät. Kosten: lokal 0 €/Monat nach Hardware; Copilot ca. 188 €/Jahr.',
-            },
-            {
-              q: 'Kann ich ein lokales Programmierungsmodell in VS Code verwenden?',
-              a: 'Ja — installieren Sie die Continue.dev-Erweiterung (kostenlos, Open Source). Konfigurieren Sie sie für die Verbindung zu Ollama auf localhost:11434. Inline-Vervollständigungen werden durch Tab oder Ctrl+Shift+\\\\ ausgelöst. Continue.dev unterstützt Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B und alle Ollama-Modelle.',
-            },
-            {
-              q: 'Ist Copilot oder ein lokales LLM besser für eine proprietäre Codebasis?',
-              a: 'Lokales LLM. Bei Copilot wird Ihr Code an Microsoft/OpenAI-Server für Inferenz gesendet. Bei einem lokalen Modell auf Ollama verlässt Code nie Ihren Computer. Für regulierte Industrien (Finanz, Gesundheit, Verteidigung) ist lokal die einzige konforme Option. Der Qualitätsunterschied zu Cloud-Modellen hat sich seit der Verfügbarkeit SWE-bench-optimierter Modelle wie Kimi K2.6 und Qwen3.8-27B deutlich verringert.',
-            },
-            {
-              q: 'Wie viel VRAM benötige ich für ein lokales Programmierungsmodell?',
-              a: 'Minimum: 5 GB VRAM für Qwen3 8B. Empfohlen: 16 GB für Devstral Small 24B oder Qwen3.8-27B. Premium: 20+ GB für Kimi K2.6 (quantisiert), beste Gesamtqualität. RTX 4060 Ti (8 GB) führt Qwen3 8B aus. RTX 4070/4070 Ti (12–16 GB) führt Devstral Small 24B oder Codestral 22B aus. RTX 4090/5090 (24–32 GB) führt Qwen3.8-27B oder Kimi K2.6 quantisiert aus.',
-            },
-            {
-              q: 'Unterstützt ein lokales Programmierungsmodell Autovervollständigung wie Copilot?',
-              a: 'Ja — via Continue.dev oder Cursor-Editor. Beide unterstützen den FIM-Modus (Fill-In-The-Middle), bei dem das Modell Code oben und unten des Cursors sieht und die Mitte generiert. Codestral 22B und Qwen3 8B unterstützen FIM nativ. Antwortzeit: unter 2 Sekunden auf GPU (vs. Copilots 200–300ms Cloud).',
-            },
-            {
-              q: 'Kann ich ein Programmierungsmodell auf meiner Codebasis fein abstimmen?',
-              a: 'Ja — nutzen Sie LoRA/QLoRA mit Unsloth. Bereiten Sie 500+ Code-Beispiele aus Ihrer Codebasis in Anweisungsformat vor (Eingabe: Funktionssignatur + Docstring, Ausgabe: Implementierung). Das Fein-Abstimmen von Qwen3 8B dauert 1–2 Stunden auf 8 GB VRAM. Typische Genauigkeitssteigerung: 10–15% bei Ihren spezifischen Code-Mustern.',
-            },
-            {
-              q: 'Welches Programmierungsmodell unterstützt die meisten Programmiersprachen?',
-              a: 'Qwen3.8-27B und Kimi K2.6 unterstützen beide 90+ Sprachen, darunter Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash und Ruby. Devstral Small 24B und Codestral 22B sind am stärksten bei Python, JavaScript, TypeScript, Go und Rust. Für Nischensprachen (Haskell, Erlang, Elixir) haben Qwen3.8-27B und Kimi K2.6 die umfassendste Unterstützung.',
-            },
-            {
-              q: 'Muss ich die DSGVO bei der Verwendung von lokalen Programmierungsmodellen beachten?',
-              a: 'Ja, aber lokale Modelle helfen bei der DSGVO-Konformität. Nach DSGVO-Artikel 28 und 32 müssen Sie Sicherheitsmaßnahmen implementieren. Lokale Ausführung auf Ihren Systemen erfüllt Anforderungen an Datenschutz nach dem aktuellen Stand der Technik und BSI-Grundschutz-Kataloge. Cloud-APIs (OpenAI, Microsoft) erfordern Datenverarbeitungsverträge. Lokale Systeme reduzieren Datentransfer-Risiken.',
-            },
-            {
-              q: 'Sind lokale Programmierungsmodelle für den deutschen Mittelstand geeignet?',
-              a: 'Ja. Für KMUs und Mittelstand-Unternehmen bieten lokale Modelle Vorteile: keine Cloud-Abhängigkeit, Compliance mit BSI-Grundschutz-Katalogen, kostengünstig nach der Erstinvestition (keine laufenden API-Gebühren). Qwen3 8B auf einer RTX 4060 Ti (ca. 329 €) oder als lokaler Service in bestehenden IT-Infrastrukturen. Ideal für Softwareentwicklung, Wartung und Code-Überprüfung in Unternehmen mit Daten-Sensibilität.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Verwandte Ressourcen',
-          items: [
-            '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) — Umfassender Vergleich von Cursor, Continue.dev, Cody, Tabnine und Windsurf mit Unterstützung für lokale LLMs.',
-            '[Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor) — Detaillierte Setup-Anleitung für beide IDEs',
-            '[Prompt-Engineering-Anleitung](/de/prompt-engineering) — Beherrschen Sie Prompt-Techniken, um die Code-Generierung zu verbessern',
-            '[Beste lokale LLMs für Programmieren](/de/local-llms/best-local-llms-for-coding) — Detaillierte Benchmarks und Modellvergleiche',
-            '[Lokaler LLM-Hardware-Leitfaden](/de/local-llms/local-llm-hardware-guide) — GPU-Anforderungen und Kostenanalyse',
-            '[Lokale RAG zur Code-Suche](/de/local-llms/local-rag-2026) — Durchsuchen Sie bestehenden Code mit semantischem Verständnis',
-            '[Private lokale KI für Business](/de/local-llms/private-local-ai-for-business) — Enterprise-Bereitstellung und Compliance',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Quellen',
-          items: [
-            '[HumanEval-Benchmark](https://github.com/openai/human-eval) — Offizieller Code-Generierungs-Benchmark von OpenAI (veralteter Einzelfunktions-Benchmark, weiterhin für den Vergleich von Qwen3 8B/Qwen3-Coder zitiert)',
-            '**Moonshot AI. (2026).** "Kimi K2.6" — MoE-Architektur, modifizierte MIT-Lizenz, 58,6 SWE-Bench Pro',
-            '**Qwen Team. (2026).** "Qwen3.8 Technical Report" — 61,7% SWE-bench, dichte Architektur',
-            '**Mistral AI. (2026).** "Devstral Small 24B" und "Codestral 22B" — agentisches Programmieren und FIM-optimierte Modelle',
-            '[Continue.dev-IDE-Erweiterung](https://continue.dev) — Open-Source-IDE-Unterstützung für lokale und Cloud-LLMs',
-          ],
-        },
-      },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Lokale LLMs für Programmier-Workflows 2026: Kimi K2.6, SWE-Bench',
-        'description': 'Lokale Programmierungsmodelle (Kimi K2.6: 58,6 SWE-Bench Pro, Qwen3.8-27B: 61,7% SWE-bench) generieren, überprüfen und testen Code privat ohne Cloud-APIs. Komplette Setup-Anleitungen für VS Code und Cursor.',
-        'url': 'https://www.promptquorum.com/de/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': 'Lokale Code-Generierung' },
-          { '@type': 'Thing', 'name': 'SWE-bench-Benchmark' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'Ollama Code-Generierung' },
-        ],
-        'audience': { '@type': 'Audience', 'audienceType': 'Entwickler, die lokale Programmier-KI auf Consumer-Hardware einrichten' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Welches lokale LLM ist 2026 am besten für Programmieren?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Stand Juli 2026: Kimi K2.6 (58,6 SWE-Bench Pro, MoE) für maximale Genauigkeit. Qwen3.8-27B (61,7% SWE-bench) für die beste Qualität unter den dichten Modellen auf 24 GB VRAM. Devstral Small 24B für agentisches Multi-Datei-Programmieren. Codestral 22B für IDE-Autovervollständigung. Qwen3 8B für 8 GB VRAM. Für MacBook: Qwen3 8B läuft via Ollama gut auf M1 Pro+.' } },
-          { '@type': 'Question', 'name': 'Welchen HumanEval-Score erreicht Qwen3 beim Programmieren?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8B erreicht etwa 76% auf HumanEval (veralteter Benchmark). Qwen2.5-Coder 32B erreicht 87% auf HumanEval. Seit 2026 hat SWE-bench HumanEval als primären Benchmark abgelöst — Qwen3.8-27B erreicht 61,7% SWE-bench, Kimi K2.6 58,6 SWE-Bench Pro.' } },
-          { '@type': 'Question', 'name': 'Wie vergleicht sich Kimi K2.6 mit GitHub Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6 erreicht 58,6 auf SWE-Bench Pro, konkurrenzfähig mit mehreren Frontier-Cloud-Modellen bei der Lösung realer Probleme. Geschwindigkeit: lokal 2–5 Sekunden vs. Copilots ~300ms. Datenschutz: lokal hält Code auf dem Gerät. Kosten: lokal 0 €/Monat nach Hardware; Copilot ca. 188 €/Jahr.' } },
-          { '@type': 'Question', 'name': 'Kann ich ein lokales Programmierungsmodell in VS Code verwenden?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja — installieren Sie Continue.dev (kostenlos, Open Source). Konfigurieren Sie es für Ollama auf localhost:11434. Tab oder Ctrl+Shift+\\\\ löst Vorschläge aus. Funktioniert mit Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B und allen Ollama-Modellen.' } },
-          { '@type': 'Question', 'name': 'Ist Copilot oder ein lokales LLM besser für eine proprietäre Codebasis?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Lokales LLM. Bei Copilot wird Code an Microsoft/OpenAI-Server gesendet. Lokal bleibt Code auf Ihrem Gerät. Für regulierte Industrien (Finanz, Gesundheit, Verteidigung) ist lokal die einzige konforme Option. Der Qualitätsunterschied hat sich mit SWE-bench-optimierten Modellen wie Kimi K2.6 deutlich verringert.' } },
-          { '@type': 'Question', 'name': 'Wie viel VRAM benötige ich für ein lokales Programmierungsmodell?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Minimum: 5 GB für Qwen3 8B. Empfohlen: 16 GB für Devstral Small 24B oder Qwen3.8-27B. Premium: 20+ GB für Kimi K2.6 quantisiert. RTX 4060 Ti (8 GB) für Qwen3 8B. RTX 4070/4070 Ti (12–16 GB) für Devstral Small 24B oder Codestral 22B. RTX 4090/5090 (24–32 GB) für Qwen3.8-27B oder Kimi K2.6 quantisiert.' } },
-          { '@type': 'Question', 'name': 'Unterstützt ein lokales Programmierungsmodell Autovervollständigung wie Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja — via Continue.dev oder Cursor-Editor. Beide unterstützen FIM (Fill-In-The-Middle), bei dem das Modell Code oben/unten sieht. Codestral 22B und Qwen3 8B unterstützen FIM nativ. Antwortzeit: unter 2 Sekunden auf GPU vs. Copilots 200–300ms.' } },
-          { '@type': 'Question', 'name': 'Kann ich ein Programmierungsmodell auf meiner Codebasis fein abstimmen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja — nutzen Sie LoRA/QLoRA mit Unsloth. Bereiten Sie 500+ Beispiele in Anweisungsformat vor. Fein-Abstimmung von Qwen3 8B dauert 1–2 Stunden auf 8 GB VRAM. Typische Steigerung: 10–15%.' } },
-          { '@type': 'Question', 'name': 'Welches Programmierungsmodell unterstützt die meisten Programmiersprachen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27B und Kimi K2.6 unterstützen 90+ Sprachen: Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B und Codestral 22B sind am stärksten bei Python, JavaScript, TypeScript, Go, Rust. Am umfassendsten für Nischensprachen: Qwen3.8-27B und Kimi K2.6.' } },
-          { '@type': 'Question', 'name': 'Muss ich die DSGVO bei der Verwendung von lokalen Programmierungsmodellen beachten?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, aber lokale Modelle helfen bei der DSGVO-Konformität. Nach Artikel 28 und 32 implementieren Sie Sicherheitsmaßnahmen. Lokale Ausführung erfüllt BSI-Grundschutz-Kataloge. Cloud-APIs erfordern Datenverarbeitungsverträge. Lokal reduzieren Sie Datentransfer-Risiken.' } },
-          { '@type': 'Question', 'name': 'Sind lokale Programmierungsmodelle für den deutschen Mittelstand geeignet?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. KMUs erhalten: keine Cloud-Abhängigkeit, BSI-Grundschutz-Konformität, kostengünstig nach Erstinvestition. Qwen3 8B auf RTX 4060 Ti (ca. 329 €) oder als lokaler Service. Ideal für Softwareentwicklung, Wartung und Code-Überprüfung mit Daten-Sensibilität.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Beste lokale Programmier-LLMs nach SWE-bench- und HumanEval-Score 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58,6 SWE-Bench Pro. MoE (32B aktiv / 1T gesamt). Modifizierte MIT-Lizenz. Bestes lokales Programmierungsmodell. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61,7% SWE-bench. 24 GB VRAM. Bestes dichtes (Nicht-MoE) Programmierungsmodell. ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'Am besten für agentisches Programmieren (Multi-Datei-Änderungen, Debugging-Schleifen). 16 GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'FIM-optimiert für IDE-Autovervollständigung. 14 GB VRAM. Beste lokale Copilot-Alternative für Continue.dev. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval (Legacy). 5 GB VRAM. Am besten für die 8-GB-VRAM-Stufe. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'OpenAI Open-Weight-Modell, 21B gesamt / 3,6B aktiv MoE, anpassbares Reasoning. Alternative für 16 GB VRAM. ollama run gpt-oss:20b' },
-        ],
-      },
-    },
-    fr: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: 'Techniques avancées',
-      title: 'LLMs locaux pour les workflows de programmation 2026 : génération, examen, tests',
-      seoTitle: 'Modèles IA locaux pour le code 2026 : Kimi K2.6 + SWE-Bench',
-      intro: 'Les LLMs locaux peuvent vous aider en programmation : générer du boilerplate, examiner le code, écrire des tests et expliquer les fonctions. En juillet 2026, Kimi K2.6 (58,6 SWE-Bench Pro) et Qwen3.8-27B (61,7% SWE-bench) mènent les benchmarks de programmation locale — SWE-bench a remplacé HumanEval comme benchmark de programmation pratique de référence. La vitesse est plus lente que le cloud (2–5 secondes par réponse), mais votre code reste privé.',
-      metaDescription: 'Kimi K2.6 (58,6 SWE-Bench Pro) mène les modèles de programmation locaux en juillet 2026. Générez, examinez et testez le code avec Ollama et VS Code. Guide complet des benchmarks et de la VRAM.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-fr.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Les LLMs locaux peuvent vous aider en programmation : générer du boilerplate, examiner le code, écrire des tests et expliquer les fonctions. En juillet 2026, Kimi K2.6 (58,6 SWE-Bench Pro, MoE) est le meilleur modèle de programmation locale, suivi de Qwen3.8-27B (61,7% SWE-bench) comme meilleure option dense — SWE-bench (résolution de problèmes GitHub réels) a remplacé HumanEval comme benchmark de programmation de référence.**',
-      audience: 'Développeurs configurant l\'IA de programmation locale sur du matériel grand public',
-      readTime: '11 min de lecture',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'programmer avec des LLMs locaux',
-      toc: [
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'Meilleurs modèles de programmation', anchor: '#best-models' },
-        { label: 'Génération de code', anchor: '#code-generation' },
-        { label: 'Workflows d\'examen de code', anchor: '#code-review' },
-        { label: 'Génération de tests', anchor: '#test-generation' },
-        { label: 'Intégration IDE', anchor: '#ide-integration' },
-        { label: 'Erreurs courantes', anchor: '#common-mistakes' },
-        { label: 'Foire aux questions', anchor: '#faq' },
-        { label: 'Lecture associée', anchor: '#related-reading' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
       ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre : les meilleurs modèles de programmation locale (Kimi K2.6 58,6 SWE-Bench Pro, Qwen3.8-27B 61,7% SWE-bench), la génération de code avec l\'ingénierie des prompts, les workflows d\'examen de code, la génération de tests, l\'intégration IDE VS Code/Cursor et les erreurs courantes. Télécharger le PDF comme carte de référence pour l\'IA locale. (Le diaporama reflète les données d\'avril 2026 ; les recommandations du texte ci-dessus sont à jour en juillet 2026.)',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "Kimi K2.6 (58,6 SWE-Bench Pro, MoE) est le meilleur modèle de codage local en juillet 2026, avec Qwen3.8-27B (61,7% SWE-bench) comme meilleure alternative dense -- tous deux fonctionnent localement via Ollama pour la génération, la relecture et les tests de code en privé." },
-            { type: 'plain-terms', text: "Vous pouvez utiliser des modèles d'IA ouverts et gratuits tournant sur votre propre ordinateur pour écrire, relire et tester du code -- comme GitHub Copilot, mais votre code ne quitte jamais votre machine et il n'y a pas d'abonnement. C'est un peu plus lent que les outils cloud, mais efficace pour le code répétitif, la relecture et l'écriture de tests." },
-          ],
-          items: [
-            '**Meilleurs modèles de programmation (juillet 2026) :** Kimi K2.6 (58,6 SWE-Bench Pro, MoE, meilleur au global), Qwen3.8-27B (61,7% SWE-bench, meilleur modèle dense), Devstral Small 24B (meilleur pour la programmation agentique), Codestral 22B (meilleure autocomplétion IDE), Qwen3 8B (meilleur pour 8 GB de VRAM).',
-            '**Vitesse :** 2–5 secondes par suggestion pour les plus gros modèles (Kimi K2.6, Qwen3.8-27B) ; moins de 2 secondes pour l\'autocomplétion FIM (Codestral 22B, Qwen3 8B). Plus lent que GitHub Copilot (~300ms).',
-            '**Confidentialité :** Le code ne quitte jamais votre machine. Critique pour les bases de code propriétaires.',
-            '**Cas d\'usage :** Génération de boilerplate, examen de code, rédaction de tests, documentation. Inadapté pour les décisions architecturales complexes.',
-            'En juillet 2026, SWE-bench (résolution de problèmes GitHub réels) a remplacé HumanEval comme benchmark de programmation de référence. L\'IA de programmation locale est pratique pour les développeurs indépendants et les petites équipes.',
-          ],
-        },
-        bestModels: {
-          id: 'best-models',
-          title: 'Quels modèles fonctionnent le mieux pour la programmation locale ?',
-          content: [
-            '**Les meilleurs modèles de programmation locaux équilibrent la précision, la vitesse et l\'efficacité mémoire. Kimi K2.6 excelle en précision SWE-bench (58,6 SWE-Bench Pro), tandis que Qwen3 8B offre le meilleur équilibre vitesse/qualité sur 5 GB de VRAM.**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**Conseil Pro :** Commencez avec Qwen3 8B si vous avez 5–8 GB de VRAM (~76% HumanEval, autocomplétion FIM). Pour des workflows agentiques multi-fichiers, utilisez Devstral Small 24B (16 GB de VRAM). Pour une précision SWE-bench maximale, utilisez Kimi K2.6 quantifié (58,6 SWE-Bench Pro) ou Qwen3.8-27B (61,7% SWE-bench, 22 GB de VRAM, dense).' },
-          ],
-          rows: [
-            { 'Modèle': 'Kimi K2.6', 'SWE-bench': '58,6 (SWE-Bench Pro)', 'HumanEval (legacy)': '—', 'VRAM': 'Variable (quantifié)', 'Vitesse': 'Lente (3–5 sec)', 'Meilleur pour': 'Précision maximale, MoE' },
-            { 'Modèle': 'Qwen3.8-27B', 'SWE-bench': '61,7%', 'HumanEval (legacy)': '—', 'VRAM': '22 GB', 'Vitesse': 'Lente (3–5 sec)', 'Meilleur pour': 'Meilleur modèle dense' },
-            { 'Modèle': 'Devstral Small 24B', 'SWE-bench': 'Élevé (agentique)', 'HumanEval (legacy)': '—', 'VRAM': '16 GB', 'Vitesse': 'Moyenne (2–4 sec)', 'Meilleur pour': 'Agentique, modifications multi-fichiers' },
-            { 'Modèle': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval (legacy)': '—', 'VRAM': '14 GB', 'Vitesse': 'Rapide (<2 sec, FIM)', 'Meilleur pour': 'Autocomplétion IDE' },
-            { 'Modèle': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval (legacy)': '~76%', 'VRAM': '5 GB', 'Vitesse': 'Très rapide (<2 sec)', 'Meilleur pour': 'Palier 8 GB de VRAM' },
-          ],
-          columns: ['Modèle', 'SWE-bench', 'HumanEval (legacy)', 'VRAM', 'Vitesse', 'Meilleur pour'],
-        },
-        codeGeneration: {
-          id: 'code-generation',
-          title: 'Comment générer du code avec des LLMs locaux ?',
-          content: [
-            '**Fournissez une signature de fonction + docstring, et laissez le modèle générer l\'implémentation. La qualité du code dépend fortement du contexte du prompt.**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **Point clé :** Les signatures de fonction comptent plus que le texte libre. Incluez les types, les docstrings et les exemples d\'entrée/sortie pour guider le modèle.' },
-          ],
-          codeBlock: '# Design de prompt pour la génération de code\nprompt = """\nImplémentez la fonction suivante:\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ Mauvais prompt', text: 'Générer du code pour fusionner des tableaux' },
-            { label: '✅ Bon prompt', text: 'Implémentez merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int] en utilisant un algorithme à deux pointeurs. Docstring: Fusionner deux tableaux triés dans un seul tableau trié.' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-fr.webp',
-          imageCaption: 'Flux de Génération de Code -- 5 étapes du prompt à l\'intégration',
-        },
-        codeReview: {
-          id: 'code-review',
-          title: 'Comment examiner le code avec des LLMs locaux ?',
-          content: [
-            '**Demandez au modèle d\'examiner le code pour les bugs, le style et la performance. Les modèles locaux excellent à détecter les erreurs courantes mais échouent avec les décisions architecturales.**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **Avertissement :** Les modèles locaux comprennent les fonctions individuelles, pas l\'architecture système. Utilisez-les pour des vérifications de type lint, pas pour l\'examen de conception.' },
-          ],
-          items: [
-            'Prompt : "Examinez ce code pour les bugs, les problèmes de sécurité et la performance." + snippet de code.',
-            'Le modèle identifie : variables inutilisées, erreurs None potentielles, boucles inefficaces.',
-            'Limitations : Ne peut pas comprendre la logique métier complexe ou les modèles architecturaux.',
-          ],
-        },
-        testGeneration: {
-          id: 'test-generation',
-          title: 'Comment générer des tests ?',
-          content: [
-            '**Fournissez le code de la fonction au modèle avec un prompt pour les tests unitaires. Incluez les cas limites et les conditions d\'erreur dans votre prompt.**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **Bonne pratique :** Demandez des tests couvrant les cas normaux, les cas limites et les cas d\'erreur. Exemple : "Écrivez des tests pytest avec 3 cas normaux, 3 cas limites, 2 cas d\'erreur."' },
-          ],
-          codeBlock: '# Prompt pour la génération de tests\nprompt = """\nÉcrivez des tests unitaires complets pour cette fonction :\n\n[function code]\n\nGénérez des tests couvrant :\n- Normal cases\n- Edge cases\n- Error cases\n\nUtilisez le format pytest :\n"""\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
-        },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'Comment configurer l\'intégration IDE ?',
-          content: [
-            '**Utilisez [VS Code avec Continue.dev](/fr/local-llms/local-llms-with-vscode-cursor) ou passez à l\'éditeur Cursor pour le support natif des LLMs locaux. Les deux permettent des suggestions de code en ligne déclenchées par des raccourcis clavier.**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **Note :** Continue.dev nécessite un serveur Ollama en local. L\'éditeur Cursor (basé sur VS Code) dispose d\'un support Ollama intégré — aucune configuration supplémentaire requise.' },
-          ],
-          items: [
-            'VS Code + Continue.dev : Installez l\'extension et pointez-la vers le serveur Ollama local (http://localhost:11434).',
-            'Éditeur Cursor : Support intégré pour Ollama. Aucune configuration requise.',
-            'Complétions en ligne : Ctrl+Maj+\\\\ (VS Code) ou Cmd+Maj+\\\\ (Mac) déclenche une suggestion LLM locale.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-fr.webp',
-          imageCaption: 'Configuration de l\'Intégration IDE -- 3 étapes vers les suggestions en ligne',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Quelles sont les erreurs courantes ?',
-          items: [
-            '**Faire confiance au code généré sans examen.** Le code généré peut contenir des bugs. Examinez toujours.',
-            '**Utiliser des modèles trop petits.** Qwen3 8B (5 GB de VRAM) est le minimum pour la programmation pratique. Les modèles 3B produisent du code médiocre.',
-            '**Ne pas fournir de contexte.** La qualité du code dépend du contexte du prompt. Fournissez la signature de fonction, les types, les docstrings.',
-            '**S\'attendre à une compréhension architecturale.** Les modèles locaux comprennent les fonctions individuelles, pas la conception système.',
-            '**Ne pas utiliser un modèle spécialisé en programmation.** Les modèles spécialisés en programmation obtiennent 5–15% de plus sur HumanEval que les modèles polyvalents de taille équivalente — Llama 3.1 8B obtient 72% sur HumanEval, compétitif mais toujours derrière les modèles de programmation dédiés. Utilisez toujours un modèle entraîné ou affiné spécifiquement pour le code. Dans Ollama : `ollama pull qwen3:8b` — pas `ollama pull llama3.1:8b` pour les tâches de programmation.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-fr.webp',
-          imageCaption: 'Erreurs Courantes vs Bonnes Pratiques -- À éviter en codant avec des LLM locaux',
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Foire aux questions',
-          faqs: [
-            {
-              q: 'Quel est le meilleur LLM local pour la programmation en 2026 ?',
-              a: 'En juillet 2026 : Kimi K2.6 (58,6 SWE-Bench Pro, MoE) pour la précision maximale. Qwen3.8-27B (61,7% SWE-bench) pour la meilleure qualité dense sur 22 GB de VRAM. Devstral Small 24B pour la programmation agentique multi-fichiers. Codestral 22B pour l\'autocomplétion IDE. Qwen3 8B pour 8 GB de VRAM. Pour les utilisateurs de MacBook avec Apple Silicon : Qwen3 8B fonctionne bien via Ollama sur M1 Pro+.',
-            },
-            {
-              q: 'Quel est le score HumanEval de Qwen3 pour la programmation ?',
-              a: 'Qwen3 8B obtient environ 76% sur HumanEval (benchmark hérité mono-fonction). La variante spécialisée Qwen2.5-Coder 32B obtient 87% sur HumanEval. Depuis 2026, SWE-bench (résolution de problèmes GitHub réels) a remplacé HumanEval comme benchmark de référence pour les LLM de programmation — sur SWE-bench, Qwen3.8-27B obtient 61,7% et Kimi K2.6 obtient 58,6 sur SWE-Bench Pro.',
-            },
-            {
-              q: 'Comment Kimi K2.6 se compare-t-il à GitHub Copilot ?',
-              a: 'Kimi K2.6 obtient 58,6 sur SWE-Bench Pro, compétitif avec plusieurs modèles cloud de pointe sur la résolution de problèmes réels. GitHub Copilot ne publie pas de scores SWE-bench directement comparables. Vitesse : local 2–5 secondes par suggestion vs Copilot ~300ms (avantage cloud). Confidentialité : local garde le code sur l\'appareil. Coût : local env. 0 €/mois après matériel ; Copilot env. 188 €/an.',
-            },
-            {
-              q: 'Puis-je utiliser un LLM de programmation local dans VS Code ?',
-              a: 'Oui — installez l\'extension Continue.dev (gratuite, open source). Configurez-la pour se connecter à Ollama sur localhost:11434. Les complétions en ligne se déclenchent avec Tab ou Ctrl+Maj+\\\\. Continue.dev supporte Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B et tous les modèles Ollama.',
-            },
-            {
-              q: 'Copilot ou LLM local pour une base de code propriétaire ?',
-              a: 'LLM local. Avec Copilot, votre code est envoyé aux serveurs Microsoft/OpenAI pour l\'inférence. Avec un modèle local sur Ollama, le code ne quitte jamais votre machine. Pour les secteurs réglementés (finance, santé, défense), local est la seule option conforme. L\'écart de qualité avec le cloud s\'est nettement réduit depuis l\'arrivée de modèles optimisés SWE-bench comme Kimi K2.6 et Qwen3.8-27B.',
-            },
-            {
-              q: 'Combien de VRAM me faut-il pour un LLM de programmation local ?',
-              a: 'Minimum : 5 GB de VRAM pour Qwen3 8B. Recommandé : 16 GB pour Devstral Small 24B ou Qwen3.8-27B. Premium : 20+ GB pour Kimi K2.6 (quantifié), meilleure qualité globale. RTX 4060 Ti (8 GB) exécute Qwen3 8B. RTX 4070/4070 Ti (12–16 GB) exécute Devstral Small 24B ou Codestral 22B. RTX 4090/5090 (24–32 GB) exécute Qwen3.8-27B ou Kimi K2.6 quantifié.',
-            },
-            {
-              q: 'Un LLM de programmation local supporte-t-il l\'autocomplétion comme Copilot ?',
-              a: 'Oui — via Continue.dev ou l\'éditeur Cursor. Les deux supportent le mode FIM (Fill-In-The-Middle) où le modèle voit le code au-dessus et au-dessous du curseur et génère le milieu. Codestral 22B et Qwen3 8B supportent FIM nativement. Temps de réponse : moins de 2 secondes sur GPU vs Copilot 200–300ms.',
-            },
-            {
-              q: 'Puis-je affiner un modèle de programmation sur ma base de code ?',
-              a: 'Oui — utilisez LoRA/QLoRA avec Unsloth. Préparez 500+ exemples de code de votre base de code au format instruction (entrée : signature de fonction + docstring, sortie : implémentation). L\'affinage de Qwen3 8B prend 1–2 heures sur 8 GB de VRAM. Amélioration typique : 10–15%.',
-            },
-            {
-              q: 'Quel LLM de programmation supporte le plus de langages ?',
-              a: 'Qwen3.8-27B et Kimi K2.6 supportent tous deux 90+ langages : Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B et Codestral 22B sont les plus solides en Python, JavaScript, TypeScript, Go et Rust. Pour les langages de niche (Haskell, Erlang, Elixir), Qwen3.8-27B et Kimi K2.6 ont la couverture la plus large.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lecture associée',
-          items: [
-            '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) — Comparaison complète de Cursor, Continue.dev, Cody, Tabnine et Windsurf avec support LLM local.',
-            '[LLMs locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) — Guide de configuration détaillé pour les deux IDEs',
-            '[Guide du Prompt Engineering](/fr/prompt-engineering) — Maîtrisez les techniques de prompting pour améliorer la génération de code',
-            '[Meilleurs LLMs locaux pour la programmation](/fr/local-llms/best-local-llms-for-coding) — Benchmarks détaillés et comparaisons de modèles',
-            '[Guide du matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — Exigences GPU et analyse des coûts',
-            '[RAG local pour la recherche de code](/fr/local-llms/local-rag-2026) — Recherchez le code existant avec compréhension sémantique',
-            '[IA locale privée pour les entreprises](/fr/local-llms/private-local-ai-for-business) — Déploiement en entreprise et conformité',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[Benchmark HumanEval](https://github.com/openai/human-eval) — Benchmark officiel de génération de code d\'OpenAI (benchmark hérité mono-fonction, encore cité pour la comparaison Qwen3 8B/Qwen3-Coder)',
-            '**Moonshot AI. (2026).** « Kimi K2.6 » — architecture MoE, licence MIT modifiée, 58,6 SWE-Bench Pro',
-            '**Qwen Team. (2026).** « Qwen3.8 Technical Report » — 61,7% SWE-bench, architecture dense',
-            '**Mistral AI. (2026).** « Devstral Small 24B » et « Codestral 22B » — modèles de programmation agentique et optimisés FIM',
-            '[Extension IDE Continue.dev](https://continue.dev) — Support IDE open source pour les LLMs locaux et cloud',
-          ],
-        },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Developers setting up a local coding assistant with Ollama"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LLMs locaux pour les workflows de programmation 2026 : Kimi K2.6, SWE-Bench',
-        'description': 'Modèles de programmation locaux (Kimi K2.6 : 58,6 SWE-Bench Pro, Qwen3.8-27B : 61,7% SWE-bench) génèrent, examinent et testent le code en privé sans APIs cloud. Guides complets de configuration pour VS Code et Cursor.',
-        'url': 'https://www.promptquorum.com/fr/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': 'Génération de code local' },
-          { '@type': 'Thing', 'name': 'Benchmark SWE-bench' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'Génération de code Ollama' },
-        ],
-        'audience': { '@type': 'Audience', 'audienceType': 'Développeurs configurant l\'IA de programmation locale sur du matériel grand public' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Quel est le meilleur LLM local pour la programmation en 2026 ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'En juillet 2026 : Kimi K2.6 (58,6 SWE-Bench Pro, MoE) pour la précision maximale. Qwen3.8-27B (61,7% SWE-bench) pour la meilleure qualité dense sur 22 GB de VRAM. Devstral Small 24B pour la programmation agentique. Codestral 22B pour l\'autocomplétion IDE. Qwen3 8B pour 8 GB de VRAM. Pour MacBook : Qwen3 8B fonctionne bien via Ollama sur M1 Pro+.' } },
-          { '@type': 'Question', 'name': 'Quel est le score HumanEval de Qwen3 pour la programmation ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8B obtient environ 76% sur HumanEval (benchmark hérité). Qwen2.5-Coder 32B obtient 87% sur HumanEval. Depuis 2026, SWE-bench a remplacé HumanEval comme benchmark de référence — Qwen3.8-27B obtient 61,7% SWE-bench, Kimi K2.6 obtient 58,6 SWE-Bench Pro.' } },
-          { '@type': 'Question', 'name': 'Comment Kimi K2.6 se compare-t-il à GitHub Copilot ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6 obtient 58,6 sur SWE-Bench Pro, compétitif avec plusieurs modèles cloud de pointe. Vitesse : local 2–5 secondes vs Copilot ~300ms. Confidentialité : local garde le code sur l\'appareil. Coût : local env. 0 €/mois après matériel ; Copilot env. 188 €/an.' } },
-          { '@type': 'Question', 'name': 'Puis-je utiliser un LLM de programmation local dans VS Code ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui — installez Continue.dev (gratuite, open source). Configurez-la pour Ollama sur localhost:11434. Tab ou Ctrl+Maj+\\\\ déclenche les suggestions. Fonctionne avec Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B et tous les modèles Ollama.' } },
-          { '@type': 'Question', 'name': 'Copilot ou LLM local pour une base de code propriétaire ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'LLM local. Avec Copilot, le code est envoyé aux serveurs Microsoft/OpenAI. Local garde le code sur l\'appareil. Pour les secteurs réglementés (finance, santé, défense), local est la seule option conforme. L\'écart de qualité s\'est réduit avec des modèles optimisés SWE-bench comme Kimi K2.6.' } },
-          { '@type': 'Question', 'name': 'Combien de VRAM me faut-il pour un LLM de programmation local ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Minimum : 5 GB pour Qwen3 8B. Recommandé : 16 GB pour Devstral Small 24B ou Qwen3.8-27B. Premium : 20+ GB pour Kimi K2.6 quantifié. RTX 4060 Ti (8 GB) pour Qwen3 8B. RTX 4070/4070 Ti (12–16 GB) pour Devstral Small 24B ou Codestral 22B. RTX 4090/5090 (24–32 GB) pour Qwen3.8-27B ou Kimi K2.6 quantifié.' } },
-          { '@type': 'Question', 'name': 'Un LLM de programmation local supporte-t-il l\'autocomplétion comme Copilot ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui — via Continue.dev ou Cursor. Les deux supportent FIM (Fill-In-The-Middle). Codestral 22B et Qwen3 8B supportent FIM nativement. Temps : moins de 2 secondes sur GPU vs Copilot 200–300ms.' } },
-          { '@type': 'Question', 'name': 'Puis-je affiner un modèle de programmation sur ma base de code ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui — utilisez LoRA/QLoRA avec Unsloth. Préparez 500+ exemples au format instruction. L\'affinage de Qwen3 8B prend 1–2 heures sur 8 GB de VRAM. Amélioration typique : 10–15%.' } },
-          { '@type': 'Question', 'name': 'Quel LLM de programmation supporte le plus de langages ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27B et Kimi K2.6 supportent tous deux 90+ langages : Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B et Codestral 22B sont les plus solides en Python, JavaScript, TypeScript, Go, Rust. Pour les langages de niche : Qwen3.8-27B et Kimi K2.6.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Meilleurs LLMs de programmation locaux par score SWE-bench et HumanEval 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58,6 SWE-Bench Pro. MoE (32B actifs / 1T au total). Licence MIT modifiée. Meilleur modèle de programmation local. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61,7% SWE-bench. 24 GB VRAM. Meilleur modèle dense (non-MoE). ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'Le meilleur pour la programmation agentique (modifications multi-fichiers, boucles de débogage). 16 GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'Optimisé FIM pour l\'autocomplétion IDE. 14 GB VRAM. Meilleure alternative locale à Copilot pour Continue.dev. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval (hérité). 5 GB VRAM. Idéal pour le palier 8 GB de VRAM. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'Modèle open-weight d\'OpenAI, 21B au total / 3,6B actifs MoE, raisonnement ajustable. Alternative pour 16 GB de VRAM. ollama run gpt-oss:20b' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    ja: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: '高度なテクニック',
-      title: 'ローカルLLMによるプログラミングワークフロー2026：コード生成、審査、テスト',
-      seoTitle: 'ローカルAIプログラミング2026: Kimi K2.6 + SWE-Bench',
-      intro: 'ローカルLLMはプログラミングを支援します：ボイラープレート生成、コード審査、テスト作成、関数説明。2026年7月時点で、Kimi K2.6（58.6 SWE-Bench Pro）とQwen3.8-27B（61.7% SWE-bench）がローカルプログラミングベンチマークをリードしています——SWE-benchが実践的なプログラミングベンチマークの主流としてHumanEvalに取って代わりました。クラウド（2～5秒/応答）より遅いですが、コードはプライベートです。',
-      metaDescription: 'Kimi K2.6（58.6 SWE-Bench Pro）が2026年7月時点でローカルプログラミングモデルをリード。OllamaとVS Codeでコード生成、審査、テスト。ベンチマークとVRAMの完全ガイド。',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-ja.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**ローカルLLMはプログラミングを支援します：ボイラープレート生成、コード審査、テスト作成、関数説明。2026年7月時点で、Kimi K2.6（58.6 SWE-Bench Pro、MoE）がトップのローカルプログラミングモデルであり、Qwen3.8-27B（61.7% SWE-bench）が最良のdenseモデルとして続きます——SWE-bench（実際のGitHub issue解決）がプログラミングベンチマークの主流としてHumanEvalに取って代わりました。**',
-      audience: 'コンシューマーハードウェア上でローカルプログラミングAIをセットアップしている開発者',
-      readTime: '11分で読める',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'ローカルLLMでのプログラミング',
-      toc: [
-        { label: '重要ポイント', anchor: '#key-takeaways' },
-        { label: '最適なプログラミングモデル', anchor: '#best-models' },
-        { label: 'コード生成', anchor: '#code-generation' },
-        { label: 'コード審査ワークフロー', anchor: '#code-review' },
-        { label: 'テスト生成', anchor: '#test-generation' },
-        { label: 'IDE統合', anchor: '#ide-integration' },
-        { label: 'よくある間違い', anchor: '#common-mistakes' },
-        { label: 'よくある質問', anchor: '#faq' },
-        { label: '関連リソース', anchor: '#related-reading' },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which local LLM should I use for coding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama’s library lists Qwen3-Coder 30B, gpt-oss 20B and Devstral Small 2 24B as local options (see the table above). This page does not rank them because it ran no benchmarks. Pick the largest one that fits your memory with the context you need, and test it on a real task from your own repository."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which editor tool should I use with Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue, Cline, Kilo Code and OpenCode had updates within the last week before this check. Continue, Cline and Aider document an Ollama setup (Continue: `provider: ollama`; Cline: the Ollama provider with `http://localhost:11434`; Aider: `ollama_chat/<model>`). Choose by workflow, such as editor extension or terminal, and check the last update date first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Roo Code still maintained?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Its GitHub repository was archived by the owner on May 15, 2026, and the README states that the extension was shut down. The README names ZooCode, a community fork, and Cline as alternatives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Aider still maintained?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Its last push on GitHub was May 22, 2026 and its latest release, v0.86.0, is dated Aug 9, 2025. That is more than six months without an update, so it may be unmaintained; check the repository before relying on it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much context do coding agents need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single number. Agent tools send file contents and history with each request. Ollama’s default depends on VRAM (4k under 24 GiB, 32k from 24 to 48 GiB, 256k from 48 GiB), while Aider’s docs describe a 2k default, so the sources conflict. Set `OLLAMA_CONTEXT_LENGTH`, verify with `ollama ps`, and keep tasks focused as Cline’s docs advise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does my code stay private with a local model?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prompts go to the Ollama server on your own machine, so they are not sent to a model provider by that route. The editor extension can still have its own cloud features or telemetry, so read each tool’s settings and privacy documentation before you use proprietary code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a local model replace a cloud coding assistant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the task, the model and your hardware, and this page has no benchmark comparison to settle it. A local setup avoids sending prompts to a model provider but is limited by your hardware; try it on a representative task from your repository and compare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to expose Ollama to my network?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Run a Local Coding Model With Ollama and Continue",
+      "inLanguage": "en",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Download a coding model",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Start Ollama with a larger context window",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Check the allocated context and GPU use",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Add the model to Continue’s config.yaml",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  de: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-de.webp",
+    "title": "Lokale LLMs zum Programmieren 2026: Modelle, Editoren",
+    "seoTitle": "Lokale LLMs zum Programmieren 2026: Modelle, Editoren",
+    "intro": "Ein lokaler Coding-Assistent besteht aus einem Modell, das auf Ihrem eigenen Rechner läuft, und einem Editor-Tool, das ihm Ihren Code und Ihre Prompts schickt. Dieser Leitfaden listet Coding-Modelle in Ollama auf, zeigt, wie Sie Continue, Cline und Aider anbinden, sagt, welche dieser Tools noch Updates erhalten, und behandelt Prompts für Codegenerierung, Review und Tests. Benchmark-Werte enthält er keine, weil wir keine gemessen haben.",
+    "metaDescription": "Lokale LLMs zum Programmieren: Modelle in Ollama, Einrichtung mit Continue, Cline, Aider, letztes Update je Tool, Prompts für Code, Review und Tests.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Ein lokales Coding-Setup kombiniert ein von Ollama bereitgestelltes, codefähiges Modell mit einem Editor-Tool wie Continue oder Cline und braucht ein bewusst gesetztes Kontextfenster. Prüfen Sie das letzte Update jedes Tools, bevor Sie darauf aufbauen: Aider hat seit 22. Mai 2026 kein Update erhalten, und Roo Code wurde am 15. Mai 2026 eingestellt.**",
+    "audience": "Entwicklerinnen und Entwickler, die einen lokalen Coding-Assistenten mit Ollama einrichten",
+    "readTime": "9 Min. Lesezeit",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "Zusammenfassung",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Welche Modelle laufen lokal zum Programmieren?",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Lokale Einrichtung mit Ollama",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Editor-Anbindung mit Continue",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "Agenten-Tools und ihr Update-Status",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "Codegenerierung",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "Code-Review",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "Testgenerierung",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Weiterführende Artikel",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Warnung: Aider hat seit 22. Mai 2026 kein Update erhalten (mehr als sechs Monate) und wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen. Das Repository von Roo Code wurde vom Eigentümer am 15. Mai 2026 archiviert, und laut README wurde die Erweiterung eingestellt."
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Ein lokales Coding-Setup kombiniert ein von Ollama bereitgestelltes, codefähiges Modell mit einem Editor-Tool wie Continue oder Cline, mit bewusst gesetztem Kontextfenster und geprüftem letztem Update jedes Tools."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Einfach gesagt: Sie betreiben ein KI-Modell auf Ihrem eigenen Rechner, und ein Plug-in im Editor spricht mit ihm. Es kann Code entwerfen, prüfen und Tests schreiben, doch das Ergebnis prüfen weiterhin Sie, und Sie sollten kontrollieren, ob das Plug-in selbst noch gepflegt wird."
+          }
+        ],
+        "items": [
+          "**Modelle:** Die Ollama-Bibliothek listet Qwen3-Coder 30B (19 GB Download, 256K Kontext), gpt-oss 20B (14 GB, 128K) und Devstral Small 2 24B (15 GB, 384K). Die Download-Größe ist nicht der Speicher, den Sie während des Betriebs brauchen.",
+          "**Tools:** Continue, Cline, Kilo Code und OpenCode wurden in den Tagen vor dieser Prüfung aktualisiert (9. Dez. 2026 bis 11. Dez. 2026). Aider hat seit 22. Mai 2026 kein Update erhalten; Roo Code wurde am 15. Mai 2026 eingestellt.",
+          "**Kontext:** Agenten-Tools senden mit jeder Anfrage Dateiinhalte und Verlauf. Setzen Sie `OLLAMA_CONTEXT_LENGTH` und bestätigen Sie die zugewiesene Größe mit `ollama ps`.",
+          "**Datenschutz:** Prompts gehen an den Ollama-Server auf Ihrem Rechner, aber eine Editor-Erweiterung kann eigene Cloud-Funktionen oder Telemetrie haben. Prüfen Sie die Einstellungen jedes Tools, bevor Sie proprietären Code verwenden.",
+          "**Review:** Behandeln Sie generierten Code wie jeden Beitrag: lesen, Tests ausführen, nicht ungelesen übernehmen. Diese Seite veröffentlicht keine eigenen Benchmark-Werte."
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "Welche Modelle laufen lokal zum Programmieren?",
+        "content": [
+          "**Die Ollama-Bibliothek listet mehrere codefähige Modelle, die lokal laufen; die drei unten hat diese Seite anhand ihrer Bibliotheksseiten geprüft.** Alle drei nennen Tool-Calling-Unterstützung, die Agenten-Tools wie Cline nutzen.",
+          "Diese Seite erstellt keine Rangliste. Wir haben keinen Benchmark ausgeführt, und frühere SWE-bench- und HumanEval-Werte wurden entfernt, weil sie nicht an eine datierte Primärquelle gebunden waren. Wählen Sie das größte Modell, das mit dem benötigten Kontext in Ihren Speicher passt, und testen Sie es an einer realen Aufgabe aus Ihrem eigenen Repository."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Hinweis: „Download“ ist die auf der Ollama-Bibliotheksseite angegebene Dateigröße, nicht der Speicherbedarf im Betrieb. Größere Kontextfenster brauchen mehr Speicher (Ollama-Doku zur Kontextlänge). Lizenzen stammen aus den Hugging-Face-Modellkarten, nicht von den Ollama-Bibliotheksseiten. Apache-2.0 erlaubt Nutzung, Änderung und Weitergabe unter seinen Bedingungen, lesen Sie daher den Lizenztext für Ihren Fall."
+          }
+        ],
+        "rows": [
+          {
+            "Modell": "Qwen3-Coder 30B-A3B",
+            "Ollama-Tag": "`qwen3-coder:30b`",
+            "Download": "19 GB",
+            "Kontext": "256K",
+            "Lizenz": "Apache-2.0"
+          },
+          {
+            "Modell": "gpt-oss 20B",
+            "Ollama-Tag": "`gpt-oss:20b`",
+            "Download": "14 GB",
+            "Kontext": "128K",
+            "Lizenz": "Apache-2.0"
+          },
+          {
+            "Modell": "Devstral Small 2 (24B)",
+            "Ollama-Tag": "`devstral-small-2:24b`",
+            "Download": "15 GB",
+            "Kontext": "384K",
+            "Lizenz": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "Modell",
+          "Ollama-Tag",
+          "Download",
+          "Kontext",
+          "Lizenz"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "Wie betreiben Sie ein Coding-Modell mit Ollama?",
+        "content": [
+          "**Laden Sie ein Modell, starten Sie den Server mit einer selbst gewählten Kontextlänge und prüfen Sie das Ergebnis mit `ollama ps`.** Laut Ollama-Doku hängt der Standardkontext vom VRAM ab (4k unter 24 GiB, 32k ab 24 bis 48 GiB, 256k ab 48 GiB), und `OLLAMA_CONTEXT_LENGTH` ändert ihn; die Aider-Doku beschreibt einen 2k-Standard, die Quellen widersprechen sich also, und Sie sollten den tatsächlichen Wert prüfen.",
+          "Nutzen Sie die Ollama-Desktop-App, stellen Sie die Kontextlänge mit dem Schieberegler in den Einstellungen statt mit `ollama serve` ein. Unter Windows setzen Sie die Umgebungsvariable mit `setx` und starten die Shell neu. Installationsschritte stehen in [Ollama installieren](/de/local-llms/how-to-install-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Warnung: Binden Sie den Server nicht an `0.0.0.0` und öffnen Sie seinen Port nicht ohne zusätzlichen Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), jeder, der den Port erreicht, kann Ihr Modell nutzen; verwenden Sie eine Firewall oder einen authentifizierenden Reverse-Proxy."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "Wie verbinden Sie Continue mit Ollama?",
+        "content": [
+          "**Fügen Sie der `config.yaml` von Continue ein Ollama-Modell mit `provider: ollama` und dem Modell-Tag hinzu.** Die Konfigurationsreferenz von Continue nennt die Rollen `chat`, `autocomplete`, `embed`, `rerank`, `edit`, `apply` und `summarize`; die Standardrollen sind `chat`, `edit`, `apply` und `summarize`.",
+          "Für Tab-Autovervollständigung geben Sie einem Modell die Rolle `autocomplete` nur, wenn seine Modellkarte Fill-in-the-Middle unterstützt; diese Seite hat das für die obigen Modelle nicht geprüft. Details zu Cursor und VS Code stehen in [lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor)."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "Welche Agenten-Tools erhalten noch Updates?",
+        "content": [
+          "**Continue, Cline, Kilo Code und OpenCode hatten in der Woche vor dieser Prüfung Updates; Aider und Roo Code nicht.** Das Datum ist das neuere von letztem GitHub-Release und letztem Push, gelesen über die GitHub-API am 11. Dez. 2026. Das letzte Aider-Release v0.86.0 stammt vom 9. Aug. 2025.",
+          "Veraltet heißt: kein Upstream-Update seit mehr als drei Monaten; Aider und Roo Code liegen beide über sechs Monaten."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Warnung: Aider hat seit 22. Mai 2026 kein Update erhalten (mehr als sechs Monate) und wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen. Das Repository von Roo Code wurde vom Eigentümer am 15. Mai 2026 archiviert, und laut README wurde die Erweiterung eingestellt."
+          }
+        ],
+        "rows": [
+          {
+            "Tool": "[Continue](https://github.com/continuedev/continue)",
+            "Letztes Upstream-Update": "9. Dez. 2026",
+            "Status": "Aktiv; Apache-2.0"
+          },
+          {
+            "Tool": "[Cline](https://github.com/cline/cline)",
+            "Letztes Upstream-Update": "11. Dez. 2026",
+            "Status": "Aktiv; Apache-2.0"
+          },
+          {
+            "Tool": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "Letztes Upstream-Update": "11. Dez. 2026",
+            "Status": "Aktiv; MIT"
+          },
+          {
+            "Tool": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "Letztes Upstream-Update": "11. Dez. 2026",
+            "Status": "Aktiv; MIT"
+          },
+          {
+            "Tool": "[Aider](https://github.com/Aider-AI/aider)",
+            "Letztes Upstream-Update": "22. Mai 2026",
+            "Status": "Warnung: 6+ Monate ohne Update"
+          },
+          {
+            "Tool": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "Letztes Upstream-Update": "15. Mai 2026",
+            "Status": "Archiviert; Erweiterung eingestellt"
+          }
+        ],
+        "columns": [
+          "Tool",
+          "Letztes Upstream-Update",
+          "Status"
+        ],
+        "items": [
+          "**Cline:** Wählen Sie in den Cline-Einstellungen den Ollama-Anbieter, setzen Sie die Basis-URL auf `http://localhost:11434` und wählen Sie das Modell. Die Doku empfiehlt, „Use Compact Prompt“ zu aktivieren, Aufgaben fokussiert zu halten und bei wachsendem Kontext eine neue Aufgabe zu beginnen.",
+          "**Aider (siehe Warnung oben):** Exportieren Sie `OLLAMA_API_BASE=http://127.0.0.1:11434` und starten Sie `aider --model ollama_chat/qwen3-coder:30b`. Die Doku empfiehlt das Präfix `ollama_chat/` und einen größeren Kontext auf Ollama-Seite.",
+          "**Roo Code:** Das README nennt ZooCode, einen Community-Fork, und Cline als Alternativen. ZooCode hat diese Seite nicht geprüft."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "Wie generieren Sie Code mit einem lokalen Modell?",
+        "content": [
+          "**Geben Sie dem Modell Signatur, Typen, Docstring und ein Beispiel und sagen Sie, welche Ausgabe Sie zurückwollen.** Kurze, konkrete Prompts mit angegebenem Ausgabeformat lassen sich leichter prüfen als offene Anfragen. Zu Formulierung, Sampling und Templates siehe [Prompt Engineering für lokale Modelle](/de/local-llms/prompt-engineering-for-local-models)."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "Wichtig: Eine Funktionssignatur samt einem Beispiel für Ein- und Ausgabe sagt dem Modell mehr als ein Absatz Fließtext."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "Schwacher Prompt",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "Besserer Prompt",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "Wie prüfen Sie Code mit einem lokalen Modell?",
+        "content": [
+          "**Fügen Sie den Diff oder die Funktion ein und bitten Sie um konkrete Prüfungen: Fehler, Fehlerbehandlung, Sicherheitsprobleme, Benennung.** Ein Modell sieht nur, was Sie ihm geben; nehmen Sie daher umgebende Typen und das beabsichtigte Verhalten auf."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Warnung: Ein Modell, das ein Snippet prüft, sieht nicht Ihr gesamtes System. Nutzen Sie es als zusätzliches Augenpaar neben Lintern, Tests und menschlichem Review, nicht stattdessen."
+          }
+        ],
+        "items": [
+          "Prompt: „Prüfe diese Funktion auf Fehler, unbehandelte Fehlerfälle und Sicherheitsprobleme. Nenne jeden Befund mit Zeile und Korrektur.“",
+          "Lassen Sie die Befunde als Liste ausgeben, damit Sie jeden einzelnen am Code prüfen können.",
+          "Prüfen Sie jede vorgeschlagene Änderung selbst; Modelle können Probleme melden, die es nicht gibt."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "Wie generieren Sie Tests mit einem lokalen Modell?",
+        "content": [
+          "**Geben Sie die Funktion und bitten Sie um Tests in Ihrem Framework, mit benannten Fällen: normale Fälle, Grenzfälle und Fehlerfälle.** Führen Sie die generierten Tests aus und lesen Sie sie: Ein Test, der immer besteht, beweist nichts. Beispielanfrage: „Schreibe pytest-Tests für diese Funktion: drei normale Fälle, drei Grenzfälle, zwei Fehlerfälle.“"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "Bewährte Praxis: Führen Sie die Tests vor und nach der Codeänderung aus und prüfen Sie, dass mindestens ein generierter Test fehlschlägt, wenn Sie die Funktion absichtlich kaputt machen."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Welche Fehler passieren bei lokalen Coding-Setups häufig?",
+        "items": [
+          "**Auf ein nicht gepflegtes Tool aufbauen.** Prüfen Sie das letzte Upstream-Update, bevor Sie ein Tool einsetzen; Aider und Roo Code sind oben markiert.",
+          "**Den Standardkontext bei Agenten-Arbeit belassen.** Agenten senden viele Dateien; setzen Sie `OLLAMA_CONTEXT_LENGTH` und prüfen Sie `ollama ps`.",
+          "**Generierten Code ungelesen übernehmen.** Prüfen Sie ihn und führen Sie die Tests aus.",
+          "**Datenschutz allein vom Modell ableiten.** Das Modell läuft lokal, doch Erweiterungen, Telemetrie oder Cloud-Optionen im Editor-Tool können weiterhin Daten senden; prüfen Sie die Einstellungen.",
+          "**Ollama im Netzwerk freigeben.** Die lokale Ollama-API verlangt keine Authentifizierung; belassen Sie es auf localhost oder sichern Sie es ab."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Häufig gestellte Fragen",
+        "faqs": [
+          {
+            "q": "Welches lokale LLM sollte ich zum Programmieren nutzen?",
+            "a": "Die Ollama-Bibliothek listet Qwen3-Coder 30B, gpt-oss 20B und Devstral Small 2 24B als lokale Optionen (siehe Tabelle oben). Diese Seite erstellt keine Rangliste, weil sie keine Benchmarks ausgeführt hat. Wählen Sie das größte Modell, das mit dem benötigten Kontext in Ihren Speicher passt, und testen Sie es an einer realen Aufgabe aus Ihrem Repository."
+          },
+          {
+            "q": "Welches Editor-Tool sollte ich mit Ollama nutzen?",
+            "a": "Continue, Cline, Kilo Code und OpenCode hatten in der Woche vor dieser Prüfung Updates. Continue, Cline und Aider dokumentieren eine Ollama-Einrichtung (Continue: `provider: ollama`; Cline: Ollama-Anbieter mit `http://localhost:11434`; Aider: `ollama_chat/<model>`). Wählen Sie nach Arbeitsweise, etwa Editor-Erweiterung oder Terminal, und prüfen Sie zuerst das Datum des letzten Updates."
+          },
+          {
+            "q": "Wird Roo Code noch gepflegt?",
+            "a": "Nein. Das GitHub-Repository wurde vom Eigentümer am 15. Mai 2026 archiviert, und laut README wurde die Erweiterung eingestellt. Das README nennt ZooCode, einen Community-Fork, und Cline als Alternativen."
+          },
+          {
+            "q": "Wird Aider noch gepflegt?",
+            "a": "Der letzte Push auf GitHub war am 22. Mai 2026, und das letzte Release v0.86.0 stammt vom 9. Aug. 2025. Das sind mehr als sechs Monate ohne Update, das Projekt wird daher möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen."
+          },
+          {
+            "q": "Wie viel Kontext brauchen Coding-Agenten?",
+            "a": "Es gibt keine einzelne Zahl. Agenten-Tools senden mit jeder Anfrage Dateiinhalte und Verlauf. Ollamas Standard hängt vom VRAM ab (4k unter 24 GiB, 32k ab 24 bis 48 GiB, 256k ab 48 GiB), die Aider-Doku beschreibt dagegen einen 2k-Standard; die Quellen widersprechen sich. Setzen Sie `OLLAMA_CONTEXT_LENGTH`, prüfen Sie mit `ollama ps` und halten Sie Aufgaben fokussiert, wie die Cline-Doku rät."
+          },
+          {
+            "q": "Bleibt mein Code mit einem lokalen Modell privat?",
+            "a": "Prompts gehen an den Ollama-Server auf Ihrem eigenen Rechner und werden auf diesem Weg nicht an einen Modellanbieter geschickt. Die Editor-Erweiterung kann dennoch eigene Cloud-Funktionen oder Telemetrie haben; lesen Sie die Einstellungen und Datenschutzhinweise jedes Tools, bevor Sie proprietären Code verwenden."
+          },
+          {
+            "q": "Kann ein lokales Modell einen Cloud-Coding-Assistenten ersetzen?",
+            "a": "Das hängt von Aufgabe, Modell und Hardware ab, und diese Seite hat keinen Benchmark-Vergleich, der es klärt. Ein lokales Setup vermeidet das Senden von Prompts an einen Modellanbieter, ist aber durch Ihre Hardware begrenzt; probieren Sie es an einer repräsentativen Aufgabe aus Ihrem Repository und vergleichen Sie."
+          },
+          {
+            "q": "Ist es sicher, Ollama im Netzwerk freizugeben?",
+            "a": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, es nutzen. Belassen Sie es auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterführende Artikel",
+        "items": [
+          "[Bester KI-Coding-Assistent für lokale LLMs](/de/local-llms/best-ai-coding-assistant-local-llm) — Cursor, Continue und weitere Editor-Tools im Vergleich.",
+          "[Lokales KI-Code-Review vs. CodeRabbit](/de/local-llms/local-ai-code-review-vs-coderabbit) — Selbst gehostete Review-Pipeline im Vergleich zu einem SaaS-Review-Bot.",
+          "[Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor) — Einrichtungsanleitung für beide Editoren.",
+          "[Prompt Engineering für lokale Modelle](/de/local-llms/prompt-engineering-for-local-models) — Templates, Sampling und strukturierte Ausgabe.",
+          "[Beste lokale LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding) — Modellvergleich für Coding.",
+          "[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) — GPU- und Speicheranforderungen.",
+          "[Lokales RAG für die Codesuche](/de/local-llms/local-rag-2026) — Vorhandenen Code nach Bedeutung durchsuchen.",
+          "[Private lokale KI für Unternehmen](/de/local-llms/private-local-ai-for-business) — Hinweise zu Betrieb und Compliance."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[Ollama: API-Authentifizierung](https://docs.ollama.com/api/authentication) — API-Authentifizierung — die lokale API braucht keine Authentifizierung.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — Modellkarte — Lizenz.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — Modellkarte — Lizenz.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — Tags, Download-Größen und Kontextfenster.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — Tags, Größen und Kontextfenster.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — Tags, Größen, Kontext und Fähigkeiten.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — Lizenz, Parameterzahlen und Kontextlänge.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — Standardkontext nach VRAM und `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml-Felder und Rollen.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — Einrichtung des Ollama-Anbieters und Kontext-Hinweise.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollama-Einrichtung und Warnung zum 2k-Kontext.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — Archiv-Banner und Einstellungshinweis.",
+          "GitHub-API, gelesen am 11. Dez. 2026: letztes Release und letzter Push von [continuedev/continue](https://github.com/continuedev/continue), [cline/cline](https://github.com/cline/cline), [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode), [anomalyco/opencode](https://github.com/anomalyco/opencode), [Aider-AI/aider](https://github.com/Aider-AI/aider) und [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Lokale LLMs zum Programmieren 2026: Modelle, Editoren",
+      "description": "Lokale LLMs zum Programmieren: Modelle in Ollama, Einrichtung mit Continue, Cline, Aider, letztes Update je Tool, Prompts für Code, Review und Tests.",
+      "url": "https://www.promptquorum.com/de/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "de",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Lokaler KI-Coding-Assistent"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama-Coding-Modelle"
+        },
+        {
+          "@type": "Thing",
+          "name": "Continue-Ollama-Einrichtung"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cline-Ollama-Einrichtung"
+        },
+        {
+          "@type": "Thing",
+          "name": "Lokales Code-Review und Testgenerierung"
+        }
       ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: '下のスライドデッキは以下をカバーしています：ベストローカルコーディングモデル（Kimi K2.6 58.6 SWE-Bench Pro、Qwen3.8-27B 61.7% SWE-bench）、プロンプトエンジニアリングを使用したコード生成、コード審査ワークフロー、テスト生成、VS Code/Cursor IDE統合、よくある間違い。PDFをローカルコーディングAIリファレンスカードとしてダウンロード。（スライドデッキは2026年4月のモデルデータを反映しています。上記テキストの推奨事項は2026年7月時点で最新です。）',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Kimi K2.6（58.6 SWE-Bench Pro、MoE）は2026年7月時点で最良のローカルコーディングモデルであり、Qwen3.8-27B（61.7% SWE-bench）が最良のdense代替モデルです -- どちらもOllama経由でローカルに動作し、コード生成・レビュー・テストをプライベートに行えます。' },
-            { type: 'plain-terms', text: '自分のコンピューター上で動く無料のオープンAIモデルを使って、コードの記述・レビュー・テストを行えます -- GitHub Copilotに似ていますが、コードが自分のマシンから外に出ることはなく、サブスクリプション料金も不要です。クラウドツールより多少遅いものの、定型コード生成・コードレビュー・テスト作成にはよく機能します。' },
-          ],
-          items: [
-            '**最適なプログラミングモデル（2026年7月）：** Kimi K2.6（58.6 SWE-Bench Pro、MoE、総合ベスト）、Qwen3.8-27B（61.7% SWE-bench、最良のdenseモデル）、Devstral Small 24B（agentic codingに最適）、Codestral 22B（IDEオートコンプリートに最適）、Qwen3 8B（8 GB VRAMに最適）。',
-            '**速度：** 最大級モデル（Kimi K2.6、Qwen3.8-27B）は提案あたり2～5秒。FIMオートコンプリート（Codestral 22B、Qwen3 8B）は2秒未満。GitHub Copilot（~300ms）より遅い。',
-            '**プライバシー：** コードはマシンを離れません。proprietary codebaseに重要。',
-            '**用途：** ボイラープレート生成、コード審査、テスト作成、ドキュメント。複雑なアーキテクチャ決定には不適切。',
-            '2026年7月時点で、SWE-bench（実際のGitHub issue解決）がプログラミングベンチマークの主流としてHumanEvalに取って代わりました。ローカルプログラミングAIはソロ開発者と小規模チームに実用的です。',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        bestModels: {
-          id: 'best-models',
-          title: 'ローカルプログラミングに最適なモデルは何か',
-          content: [
-            '**最適なローカルプログラミングモデルは、精度、速度、メモリ効率のバランスを取ります。Kimi K2.6はSWE-bench精度で勝り（58.6 SWE-Bench Pro）、Qwen3 8Bは5 GB VRAMで最高の速度/品質バランスを提供します。**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**Pro Tip：** VRAMが5～8 GBならQwen3 8Bから始めてください（~76% HumanEval、FIMオートコンプリート対応）。agenticなマルチファイルワークフローにはDevstral Small 24B（16 GB VRAM）を使用してください。最大SWE-bench精度が必要なら、Kimi K2.6量子化版（58.6 SWE-Bench Pro）またはQwen3.8-27B（61.7% SWE-bench、24 GB VRAM、dense）を使用してください。' },
-          ],
-          rows: [
-            { 'モデル': 'Kimi K2.6', 'SWE-bench': '58.6（SWE-Bench Pro）', 'HumanEval（レガシー）': '—', 'VRAM': '可変（量子化）', '速度': '遅い（3～5秒）', '最適用途': '最大精度、MoE' },
-            { 'モデル': 'Qwen3.8-27B', 'SWE-bench': '61.7%', 'HumanEval（レガシー）': '—', 'VRAM': '22 GB', '速度': '遅い（3～5秒）', '最適用途': '最良のdenseモデル' },
-            { 'モデル': 'Devstral Small 24B', 'SWE-bench': '高い（agentic）', 'HumanEval（レガシー）': '—', 'VRAM': '16 GB', '速度': '中程度（2～4秒）', '最適用途': 'agentic、マルチファイル編集' },
-            { 'モデル': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval（レガシー）': '—', 'VRAM': '14 GB', '速度': '高速（2秒未満、FIM）', '最適用途': 'IDEオートコンプリート' },
-            { 'モデル': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval（レガシー）': '~76%', 'VRAM': '5 GB', '速度': '非常に高速（2秒未満）', '最適用途': '8 GB VRAM帯' },
-          ],
-          columns: ['モデル', 'SWE-bench', 'HumanEval（レガシー）', 'VRAM', '速度', '最適用途'],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
         },
-        codeGeneration: {
-          id: 'code-generation',
-          title: 'ローカルLLMでコード生成を行う方法',
-          content: [
-            '**関数シグネチャ + docstringを提供し、モデルに実装を生成させます。コード品質はプロンプト文脈に大きく左右されます。**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **重要：** 関数シグネチャはプロース以上に重要です。型、docstring、入出力例を含めてモデルを導いてください。' },
-          ],
-          codeBlock: '# コード生成のプロンプト設計\nprompt = """\n以下の関数を実装してください：\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ 悪いプロンプト', text: '配列をマージするコードを生成してください' },
-            { label: '✅ 良いプロンプト', text: 'merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]を二ポインタアルゴリズムで実装してください。Docstring: 2つのソート済み配列を1つのソート済み配列にマージします。' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-ja.webp',
-          imageCaption: 'コード生成ワークフロー -- プロンプトから統合までの5ステップ',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
         },
-        codeReview: {
-          id: 'code-review',
-          title: 'ローカルLLMでコード審査を行う方法',
-          content: [
-            '**モデルにバグ、スタイル、パフォーマンスのコード審査を指示します。ローカルモデルは一般的なミスはよく見つけますが、アーキテクチャ決定では苦しみます。**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **警告：** ローカルモデルは個々の関数は理解しますが、システムアーキテクチャは理解しません。Lint的なチェックに使い、設計審査には不向きです。' },
-          ],
-          items: [
-            'プロンプト：「このコードをバグ、セキュリティ問題、パフォーマンスで審査してください」+ コードスニペット。',
-            'モデルが識別：未使用変数、潜在的Noneエラー、非効率なループ。',
-            '制限：複雑なドメインロジックまたはアーキテクチャパターンは理解できません。',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
         },
-        testGeneration: {
-          id: 'test-generation',
-          title: 'テストを生成する方法',
-          content: [
-            '**関数コードをモデルに与え、ユニットテストのプロンプトを送ります。エッジケースとエラー条件をプロンプトに含めてください。**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **Best Practice：** 通常、エッジ、エラーケースをカバーするテストを要求します。例：「3つの通常、3つのエッジ、2つのエラーケースでpytestテストを書いてください。」' },
-          ],
-          codeBlock: '# テスト生成のプロンプト\nprompt = """\nこの関数の包括的なユニットテストを書いてください：\n\n[function code]\n\n以下をカバーするテストを生成してください：\n- Normal cases\n- Edge cases\n- Error cases\n\nPytest形式を使用：\n"""\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
         },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'IDE統合をセットアップする方法',
-          content: [
-            '**[VS CodeとCursorを使用](/ja/local-llms/local-llms-with-vscode-cursor)、またはローカルLLMネイティブサポートのためCursorエディタに切り替えます。両方とも、キーボードショートカットでトリガーされるインラインコード提案を許可します。**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **注：** Continue.devはローカル実行のOllamaサーバーが必要です。Cursorエディタ（VS Codeベース）にはビルトインOllama対応があります——追加セットアップ不要。' },
-          ],
-          items: [
-            'VS Code + Continue.dev：拡張をインストール、ローカルOllamaサーバーを指す（http://localhost:11434）。',
-            'Cursorエディタ：Ollama組み込みサポート。セットアップ不要。',
-            'インライン補完：Ctrl+Shift+\\\\ (VS Code) またはCmd+Shift+\\\\ (Mac) でローカルLLM提案をトリガー。',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-ja.webp',
-          imageCaption: 'IDE統合のセットアップ -- インライン提案までの3ステップ',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'よくある間違いは何か',
-          items: [
-            '**審査なしで生成コードを信頼する。** 生成コードはバグを含む可能性があります。常に審査してください。',
-            '**小さすぎるモデルを使用する。** Qwen3 8B（5 GB VRAM）が実用的プログラミングの最小値です。3Bモデルは低質なコードを生成します。',
-            '**文脈を提供しない。** コード品質はプロンプト文脈に依存します。関数シグネチャ、型、docstringを提供してください。',
-            '**アーキテクチャ理解を期待する。** ローカルモデルは個々の関数は理解しますが、システム設計は理解しません。',
-            '**プログラミング固有モデルを使わない。** プログラミング特化モデルは同サイズの汎用モデルよりHumanEvalで5～15%高いスコアを得ます——Llama 3.1 8BはHumanEvalで72%を記録し競争力がありますが、専用プログラミングモデルにはまだ及びません。常にコード用に特別に訓練または微調整されたモデルを使用してください。Ollama：`ollama pull qwen3:8b` — プログラミングタスクに `ollama pull llama3.1:8b` ではなく。',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-ja.webp',
-          imageCaption: 'よくある間違いとベストプラクティス -- ローカルLLMでコーディングする際に避けるべきこと',
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'よくある質問',
-          faqs: [
-            {
-              q: '2026年のプログラミング向けベストローカルLLMは？',
-              a: '2026年7月時点：最大精度ならKimi K2.6（58.6 SWE-Bench Pro、MoE）。24 GB VRAMで最良のdense品質ならQwen3.8-27B（61.7% SWE-bench）。agenticなマルチファイルプログラミングにはDevstral Small 24B。IDEオートコンプリートにはCodestral 22B。8 GB VRAMにはQwen3 8B。Apple SiliconのMacBookユーザー：Qwen3 8Bは Ollama経由でM1 Pro+上で快適に動作します。',
-            },
-            {
-              q: 'Qwen3のHumanEvalスコアはどのくらいですか',
-              a: 'Qwen3 8BはHumanEval（レガシーな単一関数ベンチマーク）で約76%を記録します。プログラミング特化版のQwen2.5-Coder 32BはHumanEvalで87%を記録します。2026年時点で、SWE-bench（実際のGitHub issue解決）がプログラミングLLMの主要ベンチマークとしてHumanEvalに取って代わりました——SWE-benchでは、Qwen3.8-27Bが61.7%、Kimi K2.6がSWE-Bench Proで58.6を記録します。',
-            },
-            {
-              q: 'Kimi K2.6はGitHub Copilotとどう比較？',
-              a: 'Kimi K2.6はSWE-Bench Proで58.6を記録し、実際の問題解決において複数のフロンティアクラウドモデルと競合します。GitHub Copilotは直接比較可能なSWE-benchスコアを公開していません。速度：ローカル2～5秒/提案 vs Copilot ~300ms（クラウド優位）。プライバシー：ローカルはコードをデバイスに保つ。費用：ローカル硬体後0円/月；Copilot 約¥37,200/年。',
-            },
-            {
-              q: 'ローカルプログラミングLLMをVS Codeで使用できる？',
-              a: 'はい——Continue.dev拡張をインストール（無料、オープンソース）。localhost:11434のOllamaに接続するよう設定。TabまたはCtrl+Shift+\\\\でインラインサジェストをトリガー。Continue.devはKimi K2.6、Qwen3.8-27B、Devstral Small 24B、Codestral 22B、Qwen3 8B、全Ollamaモデルをサポート。',
-            },
-            {
-              q: 'proprietary codebaseにはCopilotまたはローカルLLMか',
-              a: 'ローカルLLM。Copilotでは推論のためコードがMicrosoft/OpenAIサーバーに送られます。Ollama上のローカルモデルはコードがマシンを離れません。規制産業（金融、医療、防衛）ではローカルが唯一のコンプライアント選択肢。Kimi K2.6やQwen3.8-27BのようなSWE-bench最適化モデルの登場により、クラウドとの品質差は大幅に縮小しています。',
-            },
-            {
-              q: 'ローカルプログラミングLLMに必要なVRAM量は',
-              a: 'Minimum：Qwen3 8B向け5 GB VRAM。推奨：Devstral Small 24BまたはQwen3.8-27B向け16 GB。Premium：Kimi K2.6（量子化）向け20+ GB、最高の総合品質。RTX 4060 Ti（8 GB）はQwen3 8Bを実行。RTX 4070/4070 Ti（12～16 GB）はDevstral Small 24BまたはCodestral 22Bを実行。RTX 4090/5090（24～32 GB）はQwen3.8-27BまたはKimi K2.6量子化版を実行。',
-            },
-            {
-              q: 'ローカルプログラミングLLMはCopilotのようなオートコンプリートをサポート',
-              a: 'はい——Continue.devまたはCursorエディタ経由。両方ともFIM（Fill-In-The-Middle）モードをサポート、モデルはカーソル上下のコードを見て中間を生成。Codestral 22BとQwen3 8Bはネイティブにサポート。応答時間：GPU上2秒未満 vs Copilot 200～300ms。',
-            },
-            {
-              q: 'ローカルプログラミングモデルをcodebaseで微調整できる',
-              a: 'はい——UnslothでLoRA/QLoRAを使用。codebaseから500+ 例を指示形式で準備（入力：関数シグネチャ + docstring、出力：実装）。8 GB VRAMで Qwen3 8B微調整は1～2時間。典型的精度改善：10～15%。',
-            },
-            {
-              q: 'プログラミング言語をもっともサポートするプログラミングLLMは',
-              a: 'Qwen3.8-27BとKimi K2.6はどちらも90+言語をサポート：Python、JavaScript、TypeScript、Rust、Go、Java、C++、SQL、Bash、Ruby。Devstral Small 24BとCodestral 22BはPython、JavaScript、TypeScript、Go、Rustで最も強力です。Niche言語（Haskell、Erlang、Elixir）：Qwen3.8-27BとKimi K2.6が最広範囲。',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '関連リソース',
-          items: [
-            '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- Cursor、Continue.dev、Cody、Tabnine、Windsurfの包括的な比較とローカルLLMサポート。',
-            '[VS CodeとCursorでローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor) — 両IDE向けの詳細セットアップガイド',
-            '[Prompt Engineering Guide](/ja/prompt-engineering) — コード生成を改善するプロンプト技法をマスター',
-            '[プログラミング向けベストローカルLLM](/ja/local-llms/best-local-llms-for-coding) — 詳細なベンチマークとモデル比較',
-            '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — GPU要件とコスト分析',
-            '[コード検索向けローカルRAG](/ja/local-llms/local-rag-2026) — 意味的理解で既存コードを検索',
-            '[ビジネス向けプライベートローカルAI](/ja/local-llms/private-local-ai-for-business) — エンタープライズ展開とコンプライアンス',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'ソース',
-          items: [
-            '[HumanEvalベンチマーク](https://github.com/openai/human-eval) — OpenAI公式コード生成ベンチマーク（レガシーな単一関数ベンチマーク。Qwen3 8B/Qwen3-Coderの比較には引き続き引用）',
-            '**Moonshot AI.（2026年）.** 「Kimi K2.6」 — MoEアーキテクチャ、Modified MITライセンス、58.6 SWE-Bench Pro',
-            '**Qwen Team.（2026年）.** 「Qwen3.8 Technical Report」 — 61.7% SWE-bench、denseアーキテクチャ',
-            '**Mistral AI.（2026年）.** 「Devstral Small 24B」および「Codestral 22B」 — agentic codingおよびFIM最適化モデル',
-            '[Continue.dev IDE拡張](https://continue.dev) — ローカル/クラウドLLM向けオープンソースIDEサポート',
-          ],
-        },
-      },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'ローカルLLMによるプログラミングワークフロー2026: Kimi K2.6、SWE-Bench',
-        'description': 'ローカルプログラミングモデル（Kimi K2.6: 58.6 SWE-Bench Pro、Qwen3.8-27B: 61.7% SWE-bench）はクラウドAPIなしでコード生成、審査、テストを行います。VS CodeとCursorの完全セットアップガイド。',
-        'url': 'https://www.promptquorum.com/ja/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': 'ローカルコード生成' },
-          { '@type': 'Thing', 'name': 'SWE-benchベンチマーク' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'Ollamaコード生成' },
-        ],
-        'audience': { '@type': 'Audience', 'audienceType': 'コンシューマーハードウェア上でローカルプログラミングAIをセットアップしている開発者' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '2026年のプログラミング向けベストローカルLLMは？', 'acceptedAnswer': { '@type': 'Answer', 'text': '2026年7月時点：最大精度ならKimi K2.6（58.6 SWE-Bench Pro、MoE）。24 GB VRAMで最良のdense品質ならQwen3.8-27B（61.7% SWE-bench）。agenticなマルチファイルプログラミングにはDevstral Small 24B。IDEオートコンプリートにはCodestral 22B。8 GB VRAMにはQwen3 8B。MacBook：Qwen3 8BはM1 Pro+上で快適に動作。' } },
-          { '@type': 'Question', 'name': 'Qwen3のHumanEvalスコアはどのくらいですか', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8BはHumanEval（レガシーベンチマーク）で約76%。Qwen2.5-Coder 32BはHumanEvalで87%。2026年時点で、SWE-benchが主要ベンチマークとしてHumanEvalに取って代わりました——Qwen3.8-27Bは61.7% SWE-bench、Kimi K2.6は58.6 SWE-Bench Pro。' } },
-          { '@type': 'Question', 'name': 'Kimi K2.6はGitHub Copilotとどう比較？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6はSWE-Bench Proで58.6を記録し、複数のフロンティアクラウドモデルと競合します。速度：ローカル2～5秒 vs Copilot ~300ms。プライバシー：ローカルはコードをデバイスに保つ。費用：ローカル硬体後0円/月；Copilot 約¥37,200/年。' } },
-          { '@type': 'Question', 'name': 'ローカルプログラミングLLMをVS Codeで使用できる？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'はい——Continue.dev拡張をインストール（無料、オープンソース）。localhost:11434のOllamaに接続。TabまたはCtrl+Shift+\\\\でトリガー。Kimi K2.6、Qwen3.8-27B、Devstral Small 24B、Codestral 22B、Qwen3 8B、全Ollamaモデルをサポート。' } },
-          { '@type': 'Question', 'name': 'proprietary codebaseにはCopilotまたはローカルLLMか', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ローカルLLM。Copilotではコードがサーバーに送られます。Ollama上のローカルモデルはコードがマシンを離れません。規制産業ではローカルが唯一のコンプライアント選択肢。Kimi K2.6のようなSWE-bench最適化モデルの登場で品質差は縮小。' } },
-          { '@type': 'Question', 'name': 'ローカルプログラミングLLMに必要なVRAM量は', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Minimum：Qwen3 8B向け5 GB。推奨：Devstral Small 24BまたはQwen3.8-27B向け16 GB。Premium：Kimi K2.6量子化向け20+ GB。RTX 4060 Ti（8 GB）でQwen3 8B。RTX 4070/4070 Ti（12～16 GB）でDevstral Small 24BまたはCodestral 22B。RTX 4090/5090（24～32 GB）でQwen3.8-27BまたはKimi K2.6量子化版。' } },
-          { '@type': 'Question', 'name': 'ローカルプログラミングLLMはCopilotのようなオートコンプリートをサポート', 'acceptedAnswer': { '@type': 'Answer', 'text': 'はい——Continue.devまたはCursorエディタ経由。両方ともFIM（Fill-In-The-Middle）モード。Codestral 22BとQwen3 8Bがネイティブサポート。応答時間：GPU上2秒未満 vs Copilot 200～300ms。' } },
-          { '@type': 'Question', 'name': 'ローカルプログラミングモデルをcodebaseで微調整できる', 'acceptedAnswer': { '@type': 'Answer', 'text': 'はい——UnslothでLoRA/QLoRA。codebaseから500+ 例を準備。8 GB VRAMでQwen3 8Bは1～2時間。典型的精度改善：10～15%。' } },
-          { '@type': 'Question', 'name': 'プログラミング言語をもっともサポートするプログラミングLLMは', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27BとKimi K2.6は90+言語をサポート：Python、JavaScript、TypeScript、Rust、Go、Java、C++、SQL、Bash、Ruby。Devstral Small 24BとCodestral 22BはPython、JavaScript、TypeScript、Go、Rustで最も強力。最広範囲：Qwen3.8-27BとKimi K2.6。' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'ローカルプログラミングLLMベスト（SWE-benchおよびHumanEval スコア2026）',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58.6 SWE-Bench Pro。MoE（32B active / 1T total）。Modified MITライセンス。最高のローカルプログラミングモデル。ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61.7% SWE-bench。24 GB VRAM。最良のdense（非MoE）プログラミングモデル。ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'agentic coding（マルチファイル編集、デバッグループ）に最適。16 GB VRAM。ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'IDEオートコンプリート向けにFIM最適化。14 GB VRAM。Continue.dev向け最良のローカルCopilot代替。ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval（レガシー）。5 GB VRAM。8 GB VRAM帯に最適。ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'OpenAIのオープンウェイトモデル、21B total / 3.6B active MoE、reasoning調整可能。16 GB VRAM向けの代替選択肢。ollama run gpt-oss:20b' },
-        ],
-      },
-    },
-    zh: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: '高级技巧',
-      title: '本地LLM编程工作流2026：代码生成、审查和测试',
-      seoTitle: '本地AI编程2026: Kimi K2.6 + SWE-Bench',
-      intro: '本地LLM可协助编程：生成样板代码、审查代码、编写测试和解释函数。截至2026年7月，Kimi K2.6（58.6 SWE-Bench Pro）和Qwen3.8-27B（61.7% SWE-bench）领先本地编程基准——SWE-bench已取代HumanEval成为主流的实用编程基准。速度比云端慢（2-5秒/响应），但代码保持私密。',
-      metaDescription: 'Kimi K2.6（58.6 SWE-Bench Pro）在2026年7月领先本地编程模型。使用Ollama和VS Code生成、审查和测试代码。完整基准和VRAM指南。',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-zh.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**本地LLM可协助编程：生成样板代码、审查代码、编写测试和解释函数。截至2026年7月，Kimi K2.6（58.6 SWE-Bench Pro，MoE）是最佳本地编程模型，其次是Qwen3.8-27B（61.7% SWE-bench）作为最佳稠密模型选项——SWE-bench（真实GitHub问题解决）已取代HumanEval成为主要编程基准。**',
-      audience: '在消费级硬件上建立本地编程AI的开发者',
-      readTime: '阅读约11分钟',
-      educationalLevel: 'Intermediate',
-      primaryTerm: '使用本地LLM编程',
-      toc: [
-        { label: '核心要点', anchor: '#key-takeaways' },
-        { label: '最佳编程模型', anchor: '#best-models' },
-        { label: '代码生成', anchor: '#code-generation' },
-        { label: '代码审查工作流', anchor: '#code-review' },
-        { label: '测试生成', anchor: '#test-generation' },
-        { label: 'IDE集成', anchor: '#ide-integration' },
-        { label: '常见错误', anchor: '#common-mistakes' },
-        { label: '常见问题', anchor: '#faq' },
-        { label: '相关阅读', anchor: '#related-reading' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
       ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: '下面的幻灯片涵盖：最佳本地编程模型（Kimi K2.6 58.6 SWE-Bench Pro、Qwen3.8-27B 61.7% SWE-bench）、使用提示工程的代码生成、代码审查工作流、测试生成、VS Code/Cursor IDE集成和常见错误。将PDF下载为本地编程AI参考卡。（幻灯片反映的是2026年4月的模型数据；上文的建议以2026年7月为准。）',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '截至2026年7月，Kimi K2.6（58.6 SWE-Bench Pro，MoE）是最佳本地编程模型，Qwen3.8-27B（61.7% SWE-bench）是最佳稠密替代方案——两者都可通过Ollama在本地运行，实现私密的代码生成、审查和测试。' },
-            { type: 'plain-terms', text: '您可以使用在自己电脑上运行的免费开放AI模型来帮助编写、审查和测试代码——类似GitHub Copilot，但您的代码永远不会离开您的设备，也无需订阅费用。虽然比云端工具稍慢，但对于样板代码生成、代码审查和测试编写效果很好。' },
-          ],
-          items: [
-            '**最佳编程模型（2026年7月）：** Kimi K2.6（58.6 SWE-Bench Pro，MoE，综合最佳）、Qwen3.8-27B（61.7% SWE-bench，最佳稠密模型）、Devstral Small 24B（最佳agentic编程）、Codestral 22B（最佳IDE自动补全）、Qwen3 8B（最适合8 GB VRAM）。',
-            '**速度：** 对于最大的模型（Kimi K2.6、Qwen3.8-27B），每个建议2-5秒；对于FIM自动补全（Codestral 22B、Qwen3 8B），不到2秒。比GitHub Copilot（~300ms）慢。',
-            '**隐私：** 代码永不离开您的机器。对于专有代码库至关重要。',
-            '**用例：** 样板生成、代码审查、测试编写、文档。不适合复杂的架构决策。',
-            '截至2026年7月，SWE-bench（真实GitHub问题解决）已取代HumanEval成为主流编程基准。本地编程AI对个人开发者和小型团队而言是实用的。',
-          ],
-        },
-        bestModels: {
-          id: 'best-models',
-          title: '本地编程的最佳模型是什么',
-          content: [
-            '**最好的本地编程模型在精度、速度和内存效率之间达到平衡。Kimi K2.6在SWE-bench精度上领先（58.6 SWE-Bench Pro），而Qwen3 8B在5 GB VRAM上提供最佳的速度/质量平衡。**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**专业提示：** 如果您有5-8 GB VRAM，从Qwen3 8B开始（约76% HumanEval，支持FIM自动补全）。对于agentic多文件工作流，使用Devstral Small 24B（16 GB VRAM）。为获得最大SWE-bench精度，使用量化后的Kimi K2.6（58.6 SWE-Bench Pro）或Qwen3.8-27B（61.7% SWE-bench，24 GB VRAM，稠密模型）。' },
-          ],
-          rows: [
-            { '模型': 'Kimi K2.6', 'SWE-bench': '58.6（SWE-Bench Pro）', 'HumanEval（传统）': '—', 'VRAM': '可变（量化）', '速度': '慢（3-5秒）', '最佳用途': '最大精度，MoE' },
-            { '模型': 'Qwen3.8-27B', 'SWE-bench': '61.7%', 'HumanEval（传统）': '—', 'VRAM': '22 GB', '速度': '慢（3-5秒）', '最佳用途': '最佳稠密模型' },
-            { '模型': 'Devstral Small 24B', 'SWE-bench': '高（agentic）', 'HumanEval（传统）': '—', 'VRAM': '16 GB', '速度': '中等（2-4秒）', '最佳用途': 'Agentic、多文件编辑' },
-            { '模型': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval（传统）': '—', 'VRAM': '14 GB', '速度': '快（<2秒，FIM）', '最佳用途': 'IDE自动补全' },
-            { '模型': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval（传统）': '约76%', 'VRAM': '5 GB', '速度': '非常快（<2秒）', '最佳用途': '8 GB VRAM档位' },
-          ],
-          columns: ['模型', 'SWE-bench', 'HumanEval（传统）', 'VRAM', '速度', '最佳用途'],
-        },
-        codeGeneration: {
-          id: 'code-generation',
-          title: '如何使用本地LLM生成代码',
-          content: [
-            '**提供函数签名+文档字符串，让模型生成实现。代码质量取决于提示上下文。**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **关键点：** 函数签名比散文更重要。包括类型、文档字符串和输入/输出示例来引导模型。' },
-          ],
-          codeBlock: '# 代码生成的提示设计\nprompt = """\n实现以下函数：\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ 不好的提示', text: '生成用于合并数组的代码' },
-            { label: '✅ 好的提示', text: '使用双指针算法实现merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]。文档字符串：将两个排序数组合并为单个排序数组。' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-zh.webp',
-          imageCaption: '代码生成工作流 -- 从提示词到集成的5个步骤',
-        },
-        codeReview: {
-          id: 'code-review',
-          title: '如何使用本地LLM审查代码',
-          content: [
-            '**指示模型审查代码中的bug、风格和性能问题。本地模型擅长捕捉常见错误但难以处理架构决策。**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **警告：** 本地模型理解单个函数，而非系统架构。用于lint式检查，不适合设计审查。' },
-          ],
-          items: [
-            '提示："审查此代码以查找bug、安全问题和性能。" + 代码片段。',
-            '模型识别：未使用的变量、潜在的None错误、低效的循环。',
-            '限制：无法理解复杂的域逻辑或架构模式。',
-          ],
-        },
-        testGeneration: {
-          id: 'test-generation',
-          title: '如何生成测试',
-          content: [
-            '**向模型提供函数代码并请求单元测试。在提示中包含边界情况和错误条件。**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **最佳实践：** 要求覆盖正常情况、边界情况和错误情况的测试。例如："用3个正常、3个边界、2个错误情况编写pytest测试。"' },
-          ],
-          codeBlock: '# 测试生成的提示\nprompt = """\n为此函数编写全面的单元测试：\n\n[function code]\n\n生成覆盖以下内容的测试：\n- Normal cases\n- Edge cases\n- Error cases\n\n使用pytest格式：\n"""\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
-        },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: '如何设置IDE集成',
-          content: [
-            '**使用[VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor)，或切换到Cursor编辑器以获得原生本地LLM支持。两者都允许由键盘快捷键触发的内联代码建议。**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **注：** Continue.dev需要在本地运行的Ollama服务器。Cursor编辑器（基于VS Code）具有内置的Ollama支持——无需额外设置。' },
-          ],
-          items: [
-            'VS Code + Continue.dev：安装扩展，指向本地Ollama服务器（http://localhost:11434）。',
-            'Cursor编辑器：Ollama的内置支持。无需设置。',
-            '内联补全：Ctrl+Shift+\\\\ (VS Code) 或 Cmd+Shift+\\\\ (Mac) 触发本地LLM建议。',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-zh.webp',
-          imageCaption: 'IDE集成设置 -- 到内联建议的3个步骤',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '常见错误是什么',
-          items: [
-            '**信任生成的代码而不审查。** 生成的代码可能有bug。始终审查。',
-            '**使用太小的模型。** Qwen3 8B（5 GB VRAM）是实用编程的最小值。3B模型产生较差的代码。',
-            '**不提供上下文。** 代码质量取决于提示上下文。提供函数签名、类型、文档字符串。',
-            '**期望架构理解。** 本地模型理解单个函数，而非系统设计。',
-            '**不使用编程特定模型。** 编程专用模型在HumanEval上比同等规模的通用模型高5-15%——Llama 3.1 8B在HumanEval上获得72%，具有竞争力，但仍落后于专用编程模型。始终使用专门为代码训练或微调的模型。在Ollama中：`ollama pull qwen3:8b` — 编程任务不要 `ollama pull llama3.1:8b`。',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-zh.webp',
-          imageCaption: '常见错误对比最佳实践 -- 使用本地LLM编程时应避免的问题',
-        },
-        faqSection: {
-          id: 'faq',
-          title: '常见问题',
-          faqs: [
-            {
-              q: '2026年编程的最佳本地LLM是什么？',
-              a: '截至2026年7月：Kimi K2.6（58.6 SWE-Bench Pro，MoE）追求最大精度。Qwen3.8-27B（61.7% SWE-bench）在24 GB VRAM上提供最佳稠密模型质量。Devstral Small 24B用于agentic多文件编程。Codestral 22B用于IDE自动补全。Qwen3 8B适合8 GB VRAM。MacBook Apple Silicon用户：Qwen3 8B通过Ollama在M1 Pro+上运行流畅。',
-            },
-            {
-              q: 'Qwen3的HumanEval得分是多少？',
-              a: 'Qwen3 8B在HumanEval（传统单函数基准）上约得76%。编程专用变体Qwen2.5-Coder 32B在HumanEval上得87%。截至2026年，SWE-bench（真实GitHub问题解决）已取代HumanEval成为编程LLM的主要基准——在SWE-bench上，Qwen3.8-27B得61.7%，Kimi K2.6在SWE-Bench Pro上得58.6。',
-            },
-            {
-              q: 'Kimi K2.6与GitHub Copilot相比如何？',
-              a: 'Kimi K2.6在SWE-Bench Pro上得58.6，在解决真实问题方面可与多个前沿云端模型竞争。GitHub Copilot未公布直接可比的SWE-bench分数。速度：本地2-5秒/建议 vs Copilot ~300ms（云优势）。隐私：本地在设备上保留代码。成本：硬体后本地$0/月；Copilot $228/年。',
-            },
-            {
-              q: '我能在VS Code中使用本地编程LLM吗？',
-              a: '可以——安装Continue.dev扩展（免费、开源）。配置其连接到localhost:11434上的Ollama。使用Tab或Ctrl+Shift+\\\\触发内联建议。Continue.dev支持Kimi K2.6、Qwen3.8-27B、Devstral Small 24B、Codestral 22B、Qwen3 8B和所有Ollama模型。',
-            },
-            {
-              q: '对于专有代码库，Copilot还是本地LLM更好？',
-              a: '本地LLM。使用Copilot时，您的代码会被发送到Microsoft/OpenAI服务器进行推理。使用Ollama上的本地模型时，代码永不离开您的机器。对于受监管的行业（金融、医疗、防卫），本地是唯一的合规选择。自Kimi K2.6和Qwen3.8-27B等SWE-bench优化模型问世以来，与云端的质量差距已大幅缩小。',
-            },
-            {
-              q: '本地编程LLM需要多少VRAM？',
-              a: '最小：Qwen3 8B需要5 GB VRAM。建议：Devstral Small 24B或Qwen3.8-27B需要16 GB。高级：Kimi K2.6（量化）需要20+ GB，可获得最佳综合质量。RTX 4060 Ti（8 GB）运行Qwen3 8B。RTX 4070/4070 Ti（12-16 GB）运行Devstral Small 24B或Codestral 22B。RTX 4090/5090（24-32 GB）运行Qwen3.8-27B或量化后的Kimi K2.6。',
-            },
-            {
-              q: '本地编程LLM像Copilot那样支持自动完成吗？',
-              a: '是——通过Continue.dev或Cursor编辑器。两者都支持FIM（填充中间）模式，模型看到光标上方和下方的代码并生成中间部分。Codestral 22B和Qwen3 8B原生支持FIM。响应时间：GPU上不到2秒 vs Copilot 200-300ms。',
-            },
-            {
-              q: '我可以在我的代码库上微调编程模型吗？',
-              a: '可以——将LoRA/QLoRA与Unsloth一起使用。从您的代码库中准备500+个示例，采用指令格式（输入：函数签名+文档字符串，输出：实现）。在8 GB VRAM上微调Qwen3 8B需要1-2小时。典型精度改进：10-15%。',
-            },
-            {
-              q: '哪个编程LLM支持最多编程语言？',
-              a: 'Qwen3.8-27B和Kimi K2.6都支持90+种语言：Python、JavaScript、TypeScript、Rust、Go、Java、C++、SQL、Bash、Ruby。Devstral Small 24B和Codestral 22B在Python、JavaScript、TypeScript、Go和Rust上最强。对于小众语言（Haskell、Erlang、Elixir），Qwen3.8-27B和Kimi K2.6覆盖范围最广。',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '相关阅读',
-          items: [
-            '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- Cursor、Continue.dev、Cody、Tabnine和Windsurf与本地LLM支持的全面对比。',
-            '[使用VS Code和Cursor的本地LLM](/zh/local-llms/local-llms-with-vscode-cursor) — 两个IDE的详细设置指南',
-            '[Prompt Engineering指南](/zh/prompt-engineering) — 掌握提示技巧以改进代码生成',
-            '[编程最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) — 详细的基准和模型比较',
-            '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — GPU要求和成本分析',
-            '[代码搜索本地RAG](/zh/local-llms/local-rag-2026) — 使用语义理解搜索现有代码',
-            '[业务本地私有AI](/zh/local-llms/private-local-ai-for-business) — 企业部署和合规性',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '来源',
-          items: [
-            '[HumanEval基准](https://github.com/openai/human-eval) — OpenAI的官方代码生成基准（传统单函数基准，仍用于Qwen3 8B/Qwen3-Coder的比较）',
-            '**Moonshot AI.（2026年）.** "Kimi K2.6" — MoE架构，Modified MIT许可证，58.6 SWE-Bench Pro',
-            '**Qwen Team.（2026年）.** "Qwen3.8 Technical Report" — 61.7% SWE-bench，稠密架构',
-            '**Mistral AI.（2026年）.** "Devstral Small 24B"和"Codestral 22B" — agentic编程和FIM优化模型',
-            '[Continue.dev IDE扩展](https://continue.dev) — 本地和云端LLM的开源IDE支持',
-          ],
-        },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Entwicklerinnen und Entwickler, die einen lokalen Coding-Assistenten mit Ollama einrichten"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': '本地LLM编程工作流2026: Kimi K2.6、SWE-Bench',
-        'description': '本地编程模型（Kimi K2.6: 58.6 SWE-Bench Pro、Qwen3.8-27B: 61.7% SWE-bench）无需云API即可生成、审查和测试代码。VS Code和Cursor完整设置指南。',
-        'url': 'https://www.promptquorum.com/zh/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': '本地代码生成' },
-          { '@type': 'Thing', 'name': 'SWE-bench基准' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'Ollama代码生成' },
-        ],
-        'audience': { '@type': 'Audience', 'audienceType': '在消费级硬件上建立本地编程AI的开发者' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '2026年编程的最佳本地LLM是什么？', 'acceptedAnswer': { '@type': 'Answer', 'text': '截至2026年7月：Kimi K2.6（58.6 SWE-Bench Pro，MoE）追求最大精度。Qwen3.8-27B（61.7% SWE-bench）在24 GB VRAM上提供最佳稠密模型质量。Devstral Small 24B用于agentic多文件编程。Codestral 22B用于IDE自动补全。Qwen3 8B适合8 GB VRAM。MacBook：Qwen3 8B在M1 Pro+上运行流畅。' } },
-          { '@type': 'Question', 'name': 'Qwen3的HumanEval得分是多少？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8B在HumanEval（传统基准）上约得76%。Qwen2.5-Coder 32B在HumanEval上得87%。截至2026年，SWE-bench已取代HumanEval成为主要基准——Qwen3.8-27B得61.7% SWE-bench，Kimi K2.6得58.6 SWE-Bench Pro。' } },
-          { '@type': 'Question', 'name': 'Kimi K2.6与GitHub Copilot相比如何？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6在SWE-Bench Pro上得58.6，可与多个前沿云端模型竞争。速度：本地2-5秒 vs Copilot ~300ms。隐私：本地在设备上保留代码。成本：本地硬体后$0/月；Copilot $228/年。' } },
-          { '@type': 'Question', 'name': '我能在VS Code中使用本地编程LLM吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '可以——安装Continue.dev扩展（免费、开源）。配置其连接到localhost:11434上的Ollama。Tab或Ctrl+Shift+\\\\触发建议。支持Kimi K2.6、Qwen3.8-27B、Devstral Small 24B、Codestral 22B、Qwen3 8B和所有Ollama模型。' } },
-          { '@type': 'Question', 'name': '对于专有代码库，Copilot还是本地LLM更好？', 'acceptedAnswer': { '@type': 'Answer', 'text': '本地LLM。Copilot将代码发送到服务器。本地在设备上保留代码。受监管行业（金融、医疗、防卫）需要本地。自Kimi K2.6等SWE-bench优化模型问世以来，质量差距已缩小。' } },
-          { '@type': 'Question', 'name': '本地编程LLM需要多少VRAM？', 'acceptedAnswer': { '@type': 'Answer', 'text': '最小：Qwen3 8B需要5 GB。建议：Devstral Small 24B或Qwen3.8-27B需要16 GB。高级：Kimi K2.6量化需要20+ GB。RTX 4060 Ti（8 GB）用于Qwen3 8B。RTX 4070/4070 Ti（12-16 GB）用于Devstral Small 24B或Codestral 22B。RTX 4090/5090（24-32 GB）用于Qwen3.8-27B或量化后的Kimi K2.6。' } },
-          { '@type': 'Question', 'name': '本地编程LLM像Copilot那样支持自动完成吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '是——通过Continue.dev或Cursor。两者都支持FIM（填充中间）。Codestral 22B和Qwen3 8B原生支持。响应时间：GPU上不到2秒 vs Copilot 200-300ms。' } },
-          { '@type': 'Question', 'name': '我可以在我的代码库上微调编程模型吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '可以——使用LoRA/QLoRA与Unsloth。从代码库中准备500+个示例。8 GB VRAM上Qwen3 8B需要1-2小时。典型改进：10-15%。' } },
-          { '@type': 'Question', 'name': '哪个编程LLM支持最多编程语言？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27B和Kimi K2.6都支持90+种语言：Python、JavaScript、TypeScript、Rust、Go、Java、C++、SQL、Bash、Ruby。Devstral Small 24B和Codestral 22B在Python、JavaScript、TypeScript、Go、Rust上最强。最广范围：Qwen3.8-27B和Kimi K2.6。' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': '按SWE-bench和HumanEval评分的最佳本地编程LLM 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58.6 SWE-Bench Pro。MoE（32B激活 / 1T总计）。Modified MIT许可证。最佳本地编程模型。ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61.7% SWE-bench。24 GB VRAM。最佳稠密（非MoE）编程模型。ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': '最适合agentic编程（多文件编辑、调试循环）。16 GB VRAM。ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': '为IDE自动补全优化的FIM模型。14 GB VRAM。Continue.dev的最佳本地Copilot替代品。ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '约76% HumanEval（传统）。5 GB VRAM。最适合8 GB VRAM档位。ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'OpenAI开放权重模型，21B总计 / 3.6B激活MoE，可调节推理强度。16 GB VRAM的替代选择。ollama run gpt-oss:20b' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    es: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      title: 'LLMs Locales para Flujos de Trabajo de Programación 2026: Generación, Revisión, Pruebas',
-      seoTitle: 'LLMs locales para programar 2026: Kimi K2.6 + SWE-Bench',
-      intro: 'Los LLMs locales pueden ayudarte con la programación: generar código repetitivo, revisar código, escribir pruebas y explicar funciones. Desde julio de 2026, Kimi K2.6 (58,6 SWE-Bench Pro) y Qwen3.8-27B (61,7% SWE-bench) lideran los benchmarks de programación local — SWE-bench ha reemplazado a HumanEval como el benchmark de programación práctico de referencia. La velocidad es menor que en la nube (2-5 seg por respuesta), pero el código nunca sale de tu máquina.',
-      metaDescription: 'Kimi K2.6 (58,6 SWE-Bench Pro) lidera los modelos de programación locales en julio de 2026. Genera, revisa y prueba código con Ollama y VS Code. Guía completa de benchmarks y VRAM.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-es.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Los LLMs locales pueden ayudarte con la programación: generar código repetitivo, revisar código, escribir pruebas y explicar funciones. Desde julio de 2026, Kimi K2.6 (58,6 SWE-Bench Pro, MoE) es el mejor modelo de programación local, seguido de Qwen3.8-27B (61,7% SWE-bench) como la mejor opción densa — SWE-bench (resolución de incidencias reales de GitHub) ha reemplazado a HumanEval como el benchmark de programación de referencia.**',
-      audience: 'Desarrolladores que configuran IA de programación local en hardware de consumo',
-      readTime: '11 min de lectura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'programar con LLMs locales',
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'Mejores modelos de programación', anchor: '#best-models' },
-        { label: 'Generación de código', anchor: '#code-generation' },
-        { label: 'Flujos de revisión de código', anchor: '#code-review' },
-        { label: 'Generación de pruebas', anchor: '#test-generation' },
-        { label: 'Integración con IDE', anchor: '#ide-integration' },
-        { label: 'Errores comunes', anchor: '#common-mistakes' },
-        { label: 'Preguntas frecuentes', anchor: '#faq' },
-        { label: 'Lectura relacionada', anchor: '#related-reading' },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welches lokale LLM sollte ich zum Programmieren nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Ollama-Bibliothek listet Qwen3-Coder 30B, gpt-oss 20B und Devstral Small 2 24B als lokale Optionen (siehe Tabelle oben). Diese Seite erstellt keine Rangliste, weil sie keine Benchmarks ausgeführt hat. Wählen Sie das größte Modell, das mit dem benötigten Kontext in Ihren Speicher passt, und testen Sie es an einer realen Aufgabe aus Ihrem Repository."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welches Editor-Tool sollte ich mit Ollama nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue, Cline, Kilo Code und OpenCode hatten in der Woche vor dieser Prüfung Updates. Continue, Cline und Aider dokumentieren eine Ollama-Einrichtung (Continue: `provider: ollama`; Cline: Ollama-Anbieter mit `http://localhost:11434`; Aider: `ollama_chat/<model>`). Wählen Sie nach Arbeitsweise, etwa Editor-Erweiterung oder Terminal, und prüfen Sie zuerst das Datum des letzten Updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wird Roo Code noch gepflegt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Das GitHub-Repository wurde vom Eigentümer am 15. Mai 2026 archiviert, und laut README wurde die Erweiterung eingestellt. Das README nennt ZooCode, einen Community-Fork, und Cline als Alternativen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wird Aider noch gepflegt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der letzte Push auf GitHub war am 22. Mai 2026, und das letzte Release v0.86.0 stammt vom 9. Aug. 2025. Das sind mehr als sechs Monate ohne Update, das Projekt wird daher möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viel Kontext brauchen Coding-Agenten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gibt keine einzelne Zahl. Agenten-Tools senden mit jeder Anfrage Dateiinhalte und Verlauf. Ollamas Standard hängt vom VRAM ab (4k unter 24 GiB, 32k ab 24 bis 48 GiB, 256k ab 48 GiB), die Aider-Doku beschreibt dagegen einen 2k-Standard; die Quellen widersprechen sich. Setzen Sie `OLLAMA_CONTEXT_LENGTH`, prüfen Sie mit `ollama ps` und halten Sie Aufgaben fokussiert, wie die Cline-Doku rät."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bleibt mein Code mit einem lokalen Modell privat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prompts gehen an den Ollama-Server auf Ihrem eigenen Rechner und werden auf diesem Weg nicht an einen Modellanbieter geschickt. Die Editor-Erweiterung kann dennoch eigene Cloud-Funktionen oder Telemetrie haben; lesen Sie die Einstellungen und Datenschutzhinweise jedes Tools, bevor Sie proprietären Code verwenden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ein lokales Modell einen Cloud-Coding-Assistenten ersetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt von Aufgabe, Modell und Hardware ab, und diese Seite hat keinen Benchmark-Vergleich, der es klärt. Ein lokales Setup vermeidet das Senden von Prompts an einen Modellanbieter, ist aber durch Ihre Hardware begrenzt; probieren Sie es an einer repräsentativen Aufgabe aus Ihrem Repository und vergleichen Sie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist es sicher, Ollama im Netzwerk freizugeben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, es nutzen. Belassen Sie es auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "So betreiben Sie ein lokales Coding-Modell mit Ollama und Continue",
+      "inLanguage": "de",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Ein Coding-Modell herunterladen",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Ollama mit größerem Kontextfenster starten",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Zugewiesenen Kontext und GPU-Nutzung prüfen",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Das Modell in die config.yaml von Continue eintragen",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  fr: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-fr.webp",
+    "title": "LLM locaux pour coder 2026 : modèles, éditeurs, workflows",
+    "seoTitle": "LLM locaux pour coder 2026 : modèles, éditeurs, workflows",
+    "intro": "Un assistant de code local, c’est un modèle qui tourne sur votre propre ordinateur et un outil d’éditeur qui lui envoie votre code et vos prompts. Ce guide liste des modèles de code disponibles dans Ollama, montre comment connecter Continue, Cline et Aider, indique lesquels de ces outils reçoivent encore des mises à jour et couvre les prompts pour la génération de code, la revue et les tests. Il ne contient aucun score de benchmark, car nous n’en avons exécuté aucun.",
+    "metaDescription": "LLM locaux pour coder : modèles Ollama, configuration avec Continue, Cline et Aider, dernière mise à jour par outil, prompts de génération, revue et tests.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Une configuration de code locale associe un modèle capable de coder, servi par Ollama, à un outil d’éditeur comme Continue ou Cline, avec une fenêtre de contexte définie volontairement. Vérifiez la dernière mise à jour de chaque outil avant de vous appuyer dessus : Aider n’a reçu aucune mise à jour depuis le 22 mai 2026, et Roo Code a été arrêté le 15 mai 2026.**",
+    "audience": "Développeurs qui configurent un assistant de code local avec Ollama",
+    "readTime": "9 min de lecture",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "Points clés",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Quels modèles exécuter pour coder ?",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Installation locale avec Ollama",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Intégration à l’éditeur avec Continue",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "Outils d’agent et état des mises à jour",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "Génération de code",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "Revue de code",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "Génération de tests",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lectures complémentaires",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Avertissement : Aider n’a reçu aucune mise à jour depuis le 22 mai 2026 (plus de six mois) et n’est peut-être plus maintenu ; vérifiez son dépôt avant de vous y fier. Le dépôt de Roo Code a été archivé par son propriétaire le 15 mai 2026, et son README indique que l’extension a été arrêtée."
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Une configuration de code locale associe un modèle capable de coder, servi par Ollama, à un outil d’éditeur comme Continue ou Cline, avec une fenêtre de contexte définie volontairement et la dernière mise à jour de chaque outil vérifiée."
+          },
+          {
+            "type": "plain-terms",
+            "text": "En clair : vous exécutez un modèle d’IA sur votre propre ordinateur et un module de votre éditeur lui parle. Il peut rédiger du code, le relire et écrire des tests, mais vous relisez toujours le résultat, et vous devez vérifier que le module lui-même est encore maintenu."
+          }
+        ],
+        "items": [
+          "**Modèles :** la bibliothèque d’Ollama liste Qwen3-Coder 30B (téléchargement de 19 Go, contexte 256K), gpt-oss 20B (14 Go, 128K) et Devstral Small 2 24B (15 Go, 384K). La taille de téléchargement n’est pas la mémoire nécessaire pendant l’exécution.",
+          "**Outils :** Continue, Cline, Kilo Code et OpenCode ont été mis à jour dans les jours précédant cette vérification (du 9 déc. 2026 au 11 déc. 2026). Aider n’a reçu aucune mise à jour depuis le 22 mai 2026 ; Roo Code a été arrêté le 15 mai 2026.",
+          "**Contexte :** les outils d’agent envoient le contenu des fichiers et l’historique à chaque requête. Définissez `OLLAMA_CONTEXT_LENGTH` et confirmez la taille allouée avec `ollama ps`.",
+          "**Confidentialité :** les prompts vont au serveur Ollama de votre machine, mais une extension d’éditeur peut avoir ses propres fonctions cloud ou sa télémétrie. Vérifiez les réglages de chaque outil avant d’utiliser du code propriétaire.",
+          "**Relecture :** traitez le code généré comme toute contribution : lisez-le, exécutez les tests et ne le fusionnez pas sans l’avoir lu. Cette page ne publie aucun score de benchmark propre."
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "Quels modèles exécuter en local pour coder ?",
+        "content": [
+          "**La bibliothèque d’Ollama liste plusieurs modèles capables de coder qui tournent en local ; les trois ci-dessous sont ceux que cette page a vérifiés sur leurs pages de bibliothèque.** Tous trois indiquent la prise en charge des appels d’outils, utilisés par des outils d’agent comme Cline.",
+          "Cette page ne les classe pas. Nous n’avons exécuté aucun benchmark, et les anciens chiffres SWE-bench et HumanEval ont été retirés faute de source primaire datée. Choisissez le plus grand modèle qui tient dans votre mémoire avec le contexte voulu, puis testez-le sur une vraie tâche de votre propre dépôt."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Remarque : « Téléchargement » est la taille de fichier affichée sur la page de bibliothèque d’Ollama, pas la mémoire nécessaire à l’exécution. Les fenêtres de contexte plus grandes consomment plus de mémoire (doc d’Ollama sur la longueur de contexte). Les licences proviennent des fiches de modèle Hugging Face (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), pas des pages de bibliothèque d’Ollama. Apache-2.0 permet l’utilisation, la modification et la distribution sous ses conditions, lisez donc le texte de la licence pour votre cas."
+          }
+        ],
+        "rows": [
+          {
+            "Modèle": "Qwen3-Coder 30B-A3B",
+            "Tag Ollama": "`qwen3-coder:30b`",
+            "Téléchargement": "19 Go",
+            "Contexte": "256K",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Modèle": "gpt-oss 20B",
+            "Tag Ollama": "`gpt-oss:20b`",
+            "Téléchargement": "14 Go",
+            "Contexte": "128K",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Modèle": "Devstral Small 2 (24B)",
+            "Tag Ollama": "`devstral-small-2:24b`",
+            "Téléchargement": "15 Go",
+            "Contexte": "384K",
+            "Licence": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "Modèle",
+          "Tag Ollama",
+          "Téléchargement",
+          "Contexte",
+          "Licence"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "Comment exécuter un modèle de code avec Ollama ?",
+        "content": [
+          "**Téléchargez un modèle, démarrez le serveur avec la longueur de contexte de votre choix et vérifiez le résultat avec `ollama ps`.** La doc d’Ollama indique que son contexte par défaut dépend de la VRAM (4k sous 24 GiB, 32k de 24 à 48 GiB, 256k à partir de 48 GiB) et que `OLLAMA_CONTEXT_LENGTH` le modifie ; la doc d’Aider décrit un défaut de 2k, les sources se contredisent donc et il faut vérifier la valeur réelle.",
+          "Si vous utilisez l’application de bureau Ollama, réglez la longueur de contexte avec le curseur de ses paramètres plutôt qu’avec `ollama serve`. Sous Windows, définissez la variable d’environnement avec `setx` et redémarrez le shell. Les étapes d’installation sont dans [installer Ollama](/fr/local-llms/how-to-install-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Avertissement : ne liez pas le serveur à `0.0.0.0` et n’ouvrez pas son port sans protection supplémentaire. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)) : toute personne qui atteint le port peut utiliser votre modèle ; utilisez un pare-feu ou un reverse proxy authentifiant."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "Comment connecter Continue à Ollama ?",
+        "content": [
+          "**Ajoutez un modèle Ollama au `config.yaml` de Continue avec `provider: ollama` et le tag du modèle.** La référence de configuration de Continue liste les rôles `chat`, `autocomplete`, `embed`, `rerank`, `edit`, `apply` et `summarize` ; les rôles par défaut sont `chat`, `edit`, `apply` et `summarize`.",
+          "Pour l’autocomplétion par tabulation, ne donnez le rôle `autocomplete` à un modèle que si sa fiche indique la prise en charge du fill-in-the-middle ; cette page ne l’a pas vérifié pour les modèles ci-dessus. Les détails pour Cursor et VS Code sont dans [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor)."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "Quels outils d’agent reçoivent encore des mises à jour ?",
+        "content": [
+          "**Continue, Cline, Kilo Code et OpenCode ont eu des mises à jour dans la semaine précédant cette vérification ; Aider et Roo Code non.** La date est la plus récente entre la dernière version GitHub et le dernier push, lue via l’API GitHub le 11 déc. 2026. La dernière version d’Aider, v0.86.0, date du 9 août 2025.",
+          "Obsolète signifie aucune mise à jour amont depuis plus de trois mois ; Aider et Roo Code dépassent tous deux six mois."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Avertissement : Aider n’a reçu aucune mise à jour depuis le 22 mai 2026 (plus de six mois) et n’est peut-être plus maintenu ; vérifiez son dépôt avant de vous y fier. Le dépôt de Roo Code a été archivé par son propriétaire le 15 mai 2026, et son README indique que l’extension a été arrêtée."
+          }
+        ],
+        "rows": [
+          {
+            "Outil": "[Continue](https://github.com/continuedev/continue)",
+            "Dernière mise à jour amont": "9 déc. 2026",
+            "Statut": "Actif ; Apache-2.0"
+          },
+          {
+            "Outil": "[Cline](https://github.com/cline/cline)",
+            "Dernière mise à jour amont": "11 déc. 2026",
+            "Statut": "Actif ; Apache-2.0"
+          },
+          {
+            "Outil": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "Dernière mise à jour amont": "11 déc. 2026",
+            "Statut": "Actif ; MIT"
+          },
+          {
+            "Outil": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "Dernière mise à jour amont": "11 déc. 2026",
+            "Statut": "Actif ; MIT"
+          },
+          {
+            "Outil": "[Aider](https://github.com/Aider-AI/aider)",
+            "Dernière mise à jour amont": "22 mai 2026",
+            "Statut": "Alerte : 6+ mois sans mise à jour"
+          },
+          {
+            "Outil": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "Dernière mise à jour amont": "15 mai 2026",
+            "Statut": "Archivé ; extension arrêtée"
+          }
+        ],
+        "columns": [
+          "Outil",
+          "Dernière mise à jour amont",
+          "Statut"
+        ],
+        "items": [
+          "**Cline :** dans les paramètres de Cline, choisissez le fournisseur Ollama, définissez l’URL de base sur `http://localhost:11434` et choisissez le modèle. Sa doc suggère d’activer « Use Compact Prompt », de garder des tâches ciblées et de démarrer une nouvelle tâche quand le contexte grandit.",
+          "**Aider (voir l’avertissement ci-dessus) :** exportez `OLLAMA_API_BASE=http://127.0.0.1:11434`, puis lancez `aider --model ollama_chat/qwen3-coder:30b`. Sa doc recommande le préfixe `ollama_chat/` et un contexte plus grand côté Ollama.",
+          "**Roo Code :** son README cite ZooCode, un fork communautaire, et Cline comme alternatives. Cette page n’a pas examiné ZooCode."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "Comment générer du code avec un modèle local ?",
+        "content": [
+          "**Donnez au modèle la signature, les types, une docstring et un exemple, et indiquez la sortie attendue.** Des prompts courts et précis avec un format de sortie indiqué sont plus faciles à vérifier que des demandes ouvertes. Pour la formulation, le sampling et les templates, voir [prompt engineering pour modèles locaux](/fr/local-llms/prompt-engineering-for-local-models)."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "À retenir : une signature de fonction avec un exemple d’entrée et de sortie en dit plus au modèle qu’un paragraphe de prose."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "Prompt faible",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "Meilleur prompt",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "Comment relire du code avec un modèle local ?",
+        "content": [
+          "**Collez le diff ou la fonction et demandez des vérifications précises : bogues, gestion des erreurs, problèmes de sécurité, nommage.** Un modèle ne voit que ce que vous lui donnez ; incluez donc les types voisins et le comportement attendu."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Avertissement : un modèle qui relit un extrait ne voit pas tout votre système. Utilisez-le comme une paire d’yeux supplémentaire à côté des linters, des tests et de la relecture humaine, pas à leur place."
+          }
+        ],
+        "items": [
+          "Prompt : « Relis cette fonction : bogues, erreurs non gérées, problèmes de sécurité. Liste chaque constat avec la ligne et une correction. »",
+          "Demandez les constats sous forme de liste pour pouvoir vérifier chacun dans le code.",
+          "Vérifiez vous-même chaque modification proposée ; les modèles peuvent signaler des problèmes inexistants."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "Comment générer des tests avec un modèle local ?",
+        "content": [
+          "**Donnez la fonction et demandez des tests dans votre framework, en nommant les cas : normaux, limites et erreurs.** Exécutez les tests générés et lisez-les : un test qui réussit toujours ne prouve rien. Exemple de demande : « Écris des tests pytest pour cette fonction : trois cas normaux, trois cas limites, deux cas d’erreur. »"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "Bonne pratique : exécutez les tests avant et après avoir modifié le code, et vérifiez qu’au moins un test généré échoue quand vous cassez volontairement la fonction."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Quelles sont les erreurs courantes des configurations de code locales ?",
+        "items": [
+          "**S’appuyer sur un outil non maintenu.** Vérifiez la dernière mise à jour amont avant d’adopter un outil ; Aider et Roo Code sont signalés plus haut.",
+          "**Garder le contexte par défaut pour un travail d’agent.** Les agents envoient beaucoup de fichiers ; définissez `OLLAMA_CONTEXT_LENGTH` et vérifiez `ollama ps`.",
+          "**Fusionner du code généré sans le lire.** Relisez-le et exécutez les tests.",
+          "**Supposer la confidentialité du seul fait du modèle.** Le modèle tourne en local, mais les extensions, la télémétrie ou les options cloud de l’outil d’éditeur peuvent quand même envoyer des données ; vérifiez les réglages.",
+          "**Exposer Ollama au réseau.** L’API locale d’Ollama n’exige pas d’authentification ; gardez-le sur localhost ou protégez-le."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Questions fréquentes",
+        "faqs": [
+          {
+            "q": "Quel LLM local utiliser pour coder ?",
+            "a": "La bibliothèque d’Ollama liste Qwen3-Coder 30B, gpt-oss 20B et Devstral Small 2 24B comme options locales (voir le tableau ci-dessus). Cette page ne les classe pas, faute de benchmarks exécutés. Choisissez le plus grand qui tient dans votre mémoire avec le contexte voulu et testez-le sur une vraie tâche de votre dépôt."
+          },
+          {
+            "q": "Quel outil d’éditeur utiliser avec Ollama ?",
+            "a": "Continue, Cline, Kilo Code et OpenCode ont eu des mises à jour dans la semaine précédant cette vérification. Continue, Cline et Aider documentent une configuration Ollama (Continue : `provider: ollama` ; Cline : fournisseur Ollama avec `http://localhost:11434` ; Aider : `ollama_chat/<model>`). Choisissez selon votre façon de travailler, extension d’éditeur ou terminal, et vérifiez d’abord la date de dernière mise à jour."
+          },
+          {
+            "q": "Roo Code est-il encore maintenu ?",
+            "a": "Non. Son dépôt GitHub a été archivé par le propriétaire le 15 mai 2026, et le README indique que l’extension a été arrêtée. Le README cite ZooCode, un fork communautaire, et Cline comme alternatives."
+          },
+          {
+            "q": "Aider est-il encore maintenu ?",
+            "a": "Son dernier push sur GitHub date du 22 mai 2026 et sa dernière version, v0.86.0, du 9 août 2025. Cela fait plus de six mois sans mise à jour : il n’est peut-être plus maintenu ; vérifiez le dépôt avant de vous y fier."
+          },
+          {
+            "q": "De quel contexte les agents de code ont-ils besoin ?",
+            "a": "Il n’y a pas de chiffre unique. Les outils d’agent envoient le contenu des fichiers et l’historique à chaque requête. Le défaut d’Ollama dépend de la VRAM (4k sous 24 GiB, 32k de 24 à 48 GiB, 256k à partir de 48 GiB), tandis que la doc d’Aider décrit un défaut de 2k ; les sources se contredisent. Définissez `OLLAMA_CONTEXT_LENGTH`, vérifiez avec `ollama ps` et gardez des tâches ciblées, comme le conseille la doc de Cline."
+          },
+          {
+            "q": "Mon code reste-t-il privé avec un modèle local ?",
+            "a": "Les prompts vont au serveur Ollama de votre propre machine et ne sont donc pas envoyés à un fournisseur de modèle par cette voie. L’extension d’éditeur peut toutefois avoir ses propres fonctions cloud ou sa télémétrie ; lisez les réglages et la documentation de confidentialité de chaque outil avant d’utiliser du code propriétaire."
+          },
+          {
+            "q": "Un modèle local peut-il remplacer un assistant de code cloud ?",
+            "a": "Cela dépend de la tâche, du modèle et de votre matériel, et cette page n’a pas de comparaison de benchmarks pour trancher. Une configuration locale évite d’envoyer les prompts à un fournisseur de modèle mais reste limitée par votre matériel ; essayez-la sur une tâche représentative de votre dépôt et comparez."
+          },
+          {
+            "q": "Est-il sûr d’exposer Ollama au réseau ?",
+            "a": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lectures complémentaires",
+        "items": [
+          "[Meilleur assistant de code IA pour LLM locaux](/fr/local-llms/best-ai-coding-assistant-local-llm) — Comparer Cursor, Continue et d’autres outils d’éditeur.",
+          "[Revue de code IA locale vs CodeRabbit](/fr/local-llms/local-ai-code-review-vs-coderabbit) — Pipeline de revue auto-hébergé comparé à un bot SaaS.",
+          "[LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) — Guide d’installation pour les deux éditeurs.",
+          "[Prompt engineering pour modèles locaux](/fr/local-llms/prompt-engineering-for-local-models) — Templates, sampling et sortie structurée.",
+          "[Meilleurs LLM locaux pour coder](/fr/local-llms/best-local-llms-for-coding) — Comparatif de modèles pour le code.",
+          "[Guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide) — Besoins en GPU et en mémoire.",
+          "[RAG local pour la recherche de code](/fr/local-llms/local-rag-2026) — Chercher dans le code existant par le sens.",
+          "[IA locale privée pour l’entreprise](/fr/local-llms/private-local-ai-for-business) — Déploiement et conformité."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Ollama : authentification de l’API](https://docs.ollama.com/api/authentication) — authentification de l’API — l’API locale n’exige pas d’authentification.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — fiche du modèle — licence.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — fiche du modèle — licence.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — tags, tailles de téléchargement et fenêtres de contexte.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, tailles et fenêtre de contexte.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, tailles, contexte et capacités.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licence, nombre de paramètres et longueur de contexte.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — contexte par défaut selon la VRAM et `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — champs et rôles de config.yaml.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — configuration du fournisseur Ollama et conseils de contexte.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — configuration d’Ollama et avertissement sur le contexte de 2k.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — bannière d’archivage et avis d’arrêt.",
+          "API GitHub, lue le 11 déc. 2026 : dernière version et dernier push de [continuedev/continue](https://github.com/continuedev/continue), [cline/cline](https://github.com/cline/cline), [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode), [anomalyco/opencode](https://github.com/anomalyco/opencode), [Aider-AI/aider](https://github.com/Aider-AI/aider) et [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "LLM locaux pour coder 2026 : modèles, éditeurs, workflows",
+      "description": "LLM locaux pour coder : modèles Ollama, configuration avec Continue, Cline et Aider, dernière mise à jour par outil, prompts de génération, revue et tests.",
+      "url": "https://www.promptquorum.com/fr/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "fr",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Assistant de code IA local"
+        },
+        {
+          "@type": "Thing",
+          "name": "Modèles de code Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Configuration Continue avec Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Configuration Cline avec Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Revue de code et génération de tests en local"
+        }
       ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: 'La presentación de diapositivas a continuación cubre: los mejores modelos de programación local (Kimi K2.6 58,6 SWE-Bench Pro, Qwen3.8-27B 61,7% SWE-bench), generación de código con ingeniería de prompts, flujos de revisión de código, generación de pruebas, integración con IDE VS Code/Cursor y errores comunes. Descarga el PDF como tarjeta de referencia para IA de programación local. (La presentación refleja datos de abril de 2026; las recomendaciones del texto anterior están actualizadas a julio de 2026.)',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Kimi K2.6 (58,6% SWE-Bench Pro, MoE) es el mejor modelo de programación local a partir de julio de 2026, con Qwen3.8-27B (61,7% SWE-bench) como la mejor alternativa densa -- ambos se ejecutan localmente vía Ollama para generación, revisión y pruebas de código privadas.' },
-            { type: 'plain-terms', text: 'Puedes usar modelos de IA abiertos y gratuitos que se ejecutan en tu propio ordenador para ayudarte a escribir, revisar y probar código -- similar a GitHub Copilot, pero tu código nunca sale de tu máquina y no hay cuota de suscripción. Es algo más lento que las herramientas en la nube, pero funciona bien para código repetitivo, revisión de código y escritura de pruebas.' },
-          ],
-          items: [
-            '**Mejores modelos de programación (julio de 2026):** Kimi K2.6 (58,6 SWE-Bench Pro, MoE, el mejor en general), Qwen3.8-27B (61,7% SWE-bench, el mejor modelo denso), Devstral Small 24B (el mejor para programación agéntica), Codestral 22B (mejor autocompletado en el IDE), Qwen3 8B (el mejor para 8 GB de VRAM).',
-            '**Velocidad:** 2-5 segundos por sugerencia en los modelos más grandes (Kimi K2.6, Qwen3.8-27B); menos de 2 segundos para el autocompletado FIM (Codestral 22B, Qwen3 8B). Más lento que GitHub Copilot (~300 ms).',
-            '**Privacidad:** El código nunca sale de tu máquina. Fundamental para bases de código propietarias.',
-            '**Casos de uso:** Generación de código repetitivo, revisión de código, escritura de pruebas, documentación. No apto para decisiones arquitectónicas complejas.',
-            'Desde julio de 2026, SWE-bench (resolución de incidencias reales de GitHub) ha reemplazado a HumanEval como el benchmark de programación de referencia. La IA de programación local es práctica para desarrolladores en solitario y equipos pequeños.',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        bestModels: {
-          id: 'best-models',
-          title: 'Qué modelos funcionan mejor para programar de forma local',
-          content: [
-            '**Los mejores modelos de programación local equilibran precisión, velocidad y uso de memoria. Kimi K2.6 lidera en precisión SWE-bench (58,6 SWE-Bench Pro), mientras que Qwen3 8B ofrece el mejor equilibrio velocidad/calidad con 5 GB de VRAM.**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**Consejo Pro:** Empieza con Qwen3 8B si tienes 5-8 GB de VRAM (~76% HumanEval, con soporte de autocompletado FIM). Para flujos agénticos multiarchivo, usa Devstral Small 24B (16 GB de VRAM). Para la máxima precisión SWE-bench, usa Kimi K2.6 cuantizado (58,6 SWE-Bench Pro) o Qwen3.8-27B (61,7% SWE-bench, 22 GB de VRAM, denso).' },
-          ],
-          rows: [
-            { 'Modelo': 'Kimi K2.6', 'SWE-bench': '58,6 (SWE-Bench Pro)', 'HumanEval (legado)': '—', 'VRAM': 'Variable (cuantizado)', 'Velocidad': 'Lenta (3-5 seg)', 'Mejor para': 'Máxima precisión, MoE' },
-            { 'Modelo': 'Qwen3.8-27B', 'SWE-bench': '61,7%', 'HumanEval (legado)': '—', 'VRAM': '22 GB', 'Velocidad': 'Lenta (3-5 seg)', 'Mejor para': 'Mejor modelo denso' },
-            { 'Modelo': 'Devstral Small 24B', 'SWE-bench': 'Alto (agéntico)', 'HumanEval (legado)': '—', 'VRAM': '16 GB', 'Velocidad': 'Media (2-4 seg)', 'Mejor para': 'Agéntico, ediciones multiarchivo' },
-            { 'Modelo': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval (legado)': '—', 'VRAM': '14 GB', 'Velocidad': 'Rápida (<2 seg, FIM)', 'Mejor para': 'Autocompletado en el IDE' },
-            { 'Modelo': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval (legado)': '~76%', 'VRAM': '5 GB', 'Velocidad': 'Muy rápida (<2 seg)', 'Mejor para': 'Nivel de 8 GB de VRAM' },
-          ],
-          columns: ['Modelo', 'SWE-bench', 'HumanEval (legado)', 'VRAM', 'Velocidad', 'Mejor para'],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
         },
-        codeGeneration: {
-          id: 'code-generation',
-          title: 'Cómo generar código con LLMs locales',
-          content: [
-            '**Proporciona la firma de la función más el docstring y deja que el modelo genere la implementación. La calidad del código depende en gran medida del contexto del prompt.**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **Punto clave:** Las firmas de función importan más que el texto libre. Incluye tipos, docstrings y ejemplos de entrada/salida para guiar al modelo.' },
-          ],
-          codeBlock: '# Prompt design for code generation\nprompt = """\nImplement the following function:\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ Prompt malo', text: 'Generar código para combinar arrays' },
-            { label: '✅ Prompt bueno', text: 'Implementa merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int] usando un algoritmo de dos punteros. Docstring: Combina dos arrays ordenados en un único array ordenado.' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-es.webp',
-          imageCaption: 'Flujo de generación de código: escribe un prompt detallado con la firma de la función y el docstring → envíalo al modelo Qwen3 8B o Devstral Small 24B → el modelo genera la implementación → revisa el código en busca de errores → integra en la aplicación. Los 5 pasos son esenciales.',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
         },
-        codeReview: {
-          id: 'code-review',
-          title: 'Cómo revisar código con LLMs locales',
-          content: [
-            '**Indica al modelo que revise el código en busca de errores, estilo y rendimiento. Los modelos locales sobresalen detectando errores comunes, pero tienen dificultades con las decisiones arquitectónicas.**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **Aviso:** Los modelos locales entienden funciones individuales, no la arquitectura del sistema. Úsalos para comprobaciones tipo lint, no para revisiones de diseño.' },
-          ],
-          items: [
-            'Prompt: "Revisa este código en busca de errores, problemas de seguridad y rendimiento." + fragmento de código.',
-            'El modelo identifica: variables no utilizadas, posibles errores None, bucles ineficientes.',
-            'Limitaciones: No puede entender lógica de dominio compleja ni patrones arquitectónicos.',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
         },
-        testGeneration: {
-          id: 'test-generation',
-          title: 'Cómo generar pruebas',
-          content: [
-            '**Pasa el código de la función al modelo con un prompt para pruebas unitarias. Incluye casos límite y condiciones de error en tu prompt.**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **Buena práctica:** Solicita pruebas que cubran casos normales, casos límite y casos de error. Ejemplo: "Escribe pruebas de pytest con 3 casos normales, 3 casos límite y 2 casos de error."' },
-          ],
-          codeBlock: '# Prompt for test generation\nprompt = """\nWrite comprehensive unit tests for this function:\n\n[function code]\n\nGenerate tests covering:\n- Normal cases\n- Edge cases\n- Error cases\n\nUse pytest format:\n\"\"\"\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
         },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'Cómo configurar la integración con el IDE',
-          content: [
-            '**Usa [VS Code con Continue.dev](/es/local-llms/local-llms-with-vscode-cursor) o cambia al editor Cursor para soporte nativo de LLMs locales. Ambos permiten sugerencias de código en línea activadas por atajos de teclado.**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **Nota:** Continue.dev requiere ejecutar Ollama localmente. El editor Cursor (basado en VS Code) tiene soporte integrado para Ollama — sin configuración adicional.' },
-          ],
-          items: [
-            'VS Code + Continue.dev: Instala la extensión y apúntala al servidor Ollama local (http://localhost:11434).',
-            'Editor Cursor: Soporte integrado para Ollama. No requiere configuración.',
-            'Autocompletado en línea: Ctrl+Shift+\\\\ (VS Code) o Cmd+Shift+\\\\ (Mac) activa la sugerencia del LLM local.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-es.webp',
-          imageCaption: 'Configuración de integración con IDE: instala Ollama ([ollama.ai](https://ollama.ai)) → instala la extensión Continue.dev para VS Code → configura localhost:11434 → selecciona el modelo Codestral 22B o Qwen3 8B → usa Ctrl+Shift+\\ para activar sugerencias en línea. Configuración completa en 3 pasos.',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Cuáles son los errores más comunes',
-          items: [
-            '**Confiar en el código generado sin revisarlo.** El código generado puede tener errores. Revísalo siempre.',
-            '**Usar modelos demasiado pequeños.** Qwen3 8B (5 GB de VRAM) es el mínimo para programar de forma práctica. Los modelos de 3B producen código de baja calidad.',
-            '**No proporcionar contexto.** La calidad del código depende del contexto del prompt. Proporciona la firma de la función, los tipos y los docstrings.',
-            '**Esperar que entienda la arquitectura.** Los modelos locales entienden funciones individuales, no el diseño del sistema.',
-            '**No usar un modelo específico para programación.** Los modelos específicos para programación obtienen entre un 5 y un 15% más en HumanEval que los modelos de propósito general del mismo tamaño — Llama 3.1 8B obtiene un 72% en HumanEval, competitivo pero aún por detrás de los modelos de programación dedicados. Usa siempre un modelo entrenado o afinado específicamente para código. En Ollama: `ollama pull qwen3:8b` — no `ollama pull llama3.1:8b` para tareas de programación.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-es.webp',
-          imageCaption: 'Errores comunes de programación vs buenas prácticas: evita los modelos de 3B (poca precisión), usa como mínimo Qwen3 8B (~76% HumanEval, 5 GB de VRAM). Establece límites de iteración (10-20), revisa siempre el código, usa modelos específicos para código — no Mistral ni Llama de propósito general.',
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Preguntas frecuentes',
-          faqs: [
-            {
-              q: '¿Cuál es el mejor LLM local para programar en 2026?',
-              a: 'Desde julio de 2026: Kimi K2.6 (58,6 SWE-Bench Pro, MoE) para la máxima precisión. Qwen3.8-27B (61,7% SWE-bench) para la mejor calidad entre los modelos densos con 22 GB de VRAM. Devstral Small 24B para programación agéntica multiarchivo. Codestral 22B para autocompletado en el IDE. Qwen3 8B para 8 GB de VRAM. Para usuarios de MacBook con Apple Silicon: Qwen3 8B funciona bien vía Ollama en M1 Pro+.',
-            },
-            {
-              q: '¿Cuál es la puntuación HumanEval de Qwen3 para programar?',
-              a: 'Qwen3 8B obtiene aproximadamente un 76% en HumanEval (benchmark heredado de una sola función). La variante especializada Qwen2.5-Coder 32B obtiene un 87% en HumanEval. Desde 2026, SWE-bench (resolución de incidencias reales de GitHub) ha reemplazado a HumanEval como el benchmark de referencia para LLMs de programación — en SWE-bench, Qwen3.8-27B obtiene un 61,7% y Kimi K2.6 obtiene 58,6 en SWE-Bench Pro.',
-            },
-            {
-              q: '¿Cómo se compara Kimi K2.6 con GitHub Copilot?',
-              a: 'Kimi K2.6 obtiene 58,6 en SWE-Bench Pro, competitivo con varios modelos de nube de vanguardia en la resolución de problemas reales. GitHub Copilot no publica puntuaciones SWE-bench directamente comparables. Velocidad: local son 2-5 segundos por sugerencia vs los ~300 ms de Copilot (ventaja de la nube). Privacidad: el local mantiene el código en el dispositivo. Coste: el local es $0/mes tras el hardware; Copilot es unos $228/año.',
-            },
-            {
-              q: '¿Puedo usar un LLM de programación local en VS Code?',
-              a: 'Sí — instala la extensión Continue.dev (gratuita, de código abierto). Configúrala para conectarse a Ollama en localhost:11434. El autocompletado en línea se activa con Tab o Ctrl+Shift+\\\\. Continue.dev es compatible con Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B y todos los modelos de Ollama.',
-            },
-            {
-              q: '¿Es mejor Copilot o un LLM local para una base de código propietaria?',
-              a: 'Un LLM local. Con Copilot, tu código se envía a los servidores de Microsoft/OpenAI para la inferencia. Con un modelo local en Ollama, el código nunca sale de tu máquina. Para sectores regulados (finanzas, sanidad, defensa), el local es la única opción conforme. La diferencia de calidad con la nube se ha reducido notablemente desde que llegaron modelos optimizados para SWE-bench como Kimi K2.6 y Qwen3.8-27B.',
-            },
-            {
-              q: '¿Cuánta VRAM necesito para un LLM de programación local?',
-              a: 'Mínimo: 5 GB de VRAM para Qwen3 8B. Recomendado: 16 GB para Devstral Small 24B o Qwen3.8-27B. Premium: 20+ GB para Kimi K2.6 (cuantizado), la mejor calidad general. RTX 4060 Ti (8 GB) ejecuta Qwen3 8B. RTX 4070/4070 Ti (12-16 GB) ejecuta Devstral Small 24B o Codestral 22B. RTX 4090/5090 (24-32 GB) ejecuta Qwen3.8-27B o Kimi K2.6 cuantizado.',
-            },
-            {
-              q: '¿El LLM de programación local soporta autocompletado como Copilot?',
-              a: 'Sí — mediante Continue.dev o el editor Cursor. Ambos admiten el modo FIM (fill-in-the-middle), donde el modelo ve el código encima y debajo del cursor y genera el fragmento intermedio. Codestral 22B y Qwen3 8B soportan FIM de forma nativa. Tiempo de respuesta: menos de 2 segundos en GPU (vs los 200-300 ms de Copilot en la nube).',
-            },
-            {
-              q: '¿Puedo ajustar finamente un modelo de programación con mi base de código?',
-              a: 'Sí — usa LoRA/QLoRA con Unsloth. Prepara más de 500 ejemplos de código de tu base de código en formato de instrucción (entrada: firma de función + docstring, salida: implementación). El ajuste fino de Qwen3 8B tarda 1-2 horas con 8 GB de VRAM. Mejora típica de precisión: 10-15% en tus patrones de código específicos.',
-            },
-            {
-              q: '¿Qué LLM de programación soporta más lenguajes de programación?',
-              a: 'Qwen3.8-27B y Kimi K2.6 soportan más de 90 lenguajes, incluyendo Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash y Ruby. Devstral Small 24B y Codestral 22B son los más fuertes en Python, JavaScript, TypeScript, Go y Rust. Para lenguajes de nicho (Haskell, Erlang, Elixir), Qwen3.8-27B y Kimi K2.6 tienen la cobertura más amplia.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectura relacionada',
-          items: [
-            '[Mejor asistente de programación IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) — Elige entre Cursor, Continue.dev, Cody y otras herramientas IDE para tu modelo de programación.',
-            '[LLMs Locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) — Guía de configuración detallada para ambos IDEs',
-            '[Guía de Ingeniería de Prompts](/es/prompt-engineering) — Domina las técnicas de prompting para mejorar la generación de código',
-            '[Mejores LLMs Locales para Programar](/es/local-llms/best-local-llms-for-coding) — Benchmarks detallados y comparativas de modelos',
-            '[Guía de Hardware para LLMs Locales](/es/local-llms/local-llm-hardware-guide) — Requisitos de GPU y análisis de costes',
-            '[RAG Local para Búsqueda de Código](/es/local-llms/local-rag-2026) — Busca código existente con comprensión semántica',
-            '[IA Local Privada para Empresas](/es/local-llms/private-local-ai-for-business) — Despliegue empresarial y cumplimiento normativo',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            '[Benchmark HumanEval](https://github.com/openai/human-eval) — Benchmark oficial de generación de código de OpenAI (benchmark heredado de una sola función, todavía citado para comparar Qwen3 8B/Qwen3-Coder)',
-            '**Moonshot AI. (2026).** "Kimi K2.6" — arquitectura MoE, licencia MIT modificada, 58,6 SWE-Bench Pro',
-            '**Qwen Team. (2026).** "Qwen3.8 Technical Report" — 61,7% SWE-bench, arquitectura densa',
-            '**Mistral AI. (2026).** "Devstral Small 24B" y "Codestral 22B" — modelos para programación agéntica y optimizados para FIM',
-            '[Extensión IDE Continue.dev](https://continue.dev) — Soporte IDE de código abierto para LLMs locales y en la nube',
-            'Los LLMs locales destacan en la generación de código, pero la calidad del código depende de la calidad del prompt. Aprende técnicas de prompting específicas para programación: [escribir mejor código con IA](https://www.promptquorum.com/es/prompt-engineering/write-better-code-with-ai) cubre pruebas, revisión e iteración.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LLMs Locales para Flujos de Trabajo de Programación 2026: Kimi K2.6, SWE-Bench',
-        'description': 'Modelos de programación local (Kimi K2.6: 58,6 SWE-Bench Pro, Qwen3.8-27B: 61,7% SWE-bench) generan, revisan y prueban código de forma privada sin APIs en la nube. Guías completas de configuración para VS Code y Cursor.',
-        'url': 'https://www.promptquorum.com/es/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': 'Generación de código local' },
-          { '@type': 'Thing', 'name': 'Benchmark SWE-bench' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'Generación de código con Ollama' },
-        ],
-        'audience': { '@type': 'Audience', 'audienceType': 'Desarrolladores que configuran IA de programación local en hardware de consumo' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-        'mentions': [
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-          { '@type': 'SoftwareApplication', 'name': 'Cursor' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '¿Cuál es el mejor LLM local para programar en 2026?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Desde julio de 2026: Kimi K2.6 (58,6 SWE-Bench Pro, MoE) para la máxima precisión. Qwen3.8-27B (61,7% SWE-bench) para la mejor calidad densa con 22 GB de VRAM. Devstral Small 24B para programación agéntica. Codestral 22B para autocompletado en el IDE. Qwen3 8B para 8 GB de VRAM. Para MacBook: Qwen3 8B funciona bien vía Ollama en M1 Pro+.' } },
-          { '@type': 'Question', 'name': '¿Cuál es la puntuación HumanEval de Qwen3 para programar?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8B obtiene aproximadamente un 76% en HumanEval (benchmark heredado). Qwen2.5-Coder 32B obtiene un 87% en HumanEval. Desde 2026, SWE-bench ha reemplazado a HumanEval como benchmark de referencia — Qwen3.8-27B obtiene 61,7% SWE-bench, Kimi K2.6 obtiene 58,6 SWE-Bench Pro.' } },
-          { '@type': 'Question', 'name': '¿Cómo se compara Kimi K2.6 con GitHub Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6 obtiene 58,6 en SWE-Bench Pro, competitivo con varios modelos de nube de vanguardia. Velocidad: local 2-5 segundos vs ~300 ms de Copilot. Privacidad: local mantiene el código en el dispositivo. Coste: local $0/mes tras el hardware; Copilot $228/año.' } },
-          { '@type': 'Question', 'name': '¿Puedo usar un LLM de programación local en VS Code?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí — instala Continue.dev (gratuita, código abierto). Configúrala para conectarse a Ollama en localhost:11434. Tab o Ctrl+Shift+\\\\ activa las sugerencias. Compatible con Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B y todos los modelos de Ollama.' } },
-          { '@type': 'Question', 'name': '¿Es mejor Copilot o un LLM local para una base de código propietaria?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Un LLM local. Con Copilot, el código se envía a servidores de Microsoft/OpenAI. Con un modelo local en Ollama, el código nunca sale de tu máquina. Para sectores regulados (finanzas, sanidad, defensa), el local es la única opción conforme. La diferencia de calidad se ha reducido con modelos optimizados SWE-bench como Kimi K2.6.' } },
-          { '@type': 'Question', 'name': '¿Cuánta VRAM necesito para un LLM de programación local?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Mínimo: 5 GB para Qwen3 8B. Recomendado: 16 GB para Devstral Small 24B o Qwen3.8-27B. Premium: 20+ GB para Kimi K2.6 cuantizado. RTX 4060 Ti (8 GB) para Qwen3 8B. RTX 4070/4070 Ti (12-16 GB) para Devstral Small 24B o Codestral 22B. RTX 4090/5090 (24-32 GB) para Qwen3.8-27B o Kimi K2.6 cuantizado.' } },
-          { '@type': 'Question', 'name': '¿El LLM de programación local soporta autocompletado como Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí — mediante Continue.dev o Cursor. Ambos soportan FIM (fill-in-the-middle). Codestral 22B y Qwen3 8B soportan FIM de forma nativa. Tiempo de respuesta: menos de 2 segundos en GPU vs 200-300 ms de Copilot.' } },
-          { '@type': 'Question', 'name': '¿Puedo ajustar finamente un modelo de programación con mi base de código?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí — usa LoRA/QLoRA con Unsloth. Prepara más de 500 ejemplos en formato de instrucción. El ajuste fino de Qwen3 8B tarda 1-2 horas con 8 GB de VRAM. Mejora típica: 10-15%.' } },
-          { '@type': 'Question', 'name': '¿Qué LLM de programación soporta más lenguajes de programación?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27B y Kimi K2.6 soportan más de 90 lenguajes: Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B y Codestral 22B son los más fuertes en Python, JavaScript, TypeScript, Go, Rust. Para lenguajes de nicho: Qwen3.8-27B y Kimi K2.6.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Mejores LLMs de Programación Local por Puntuación SWE-bench y HumanEval 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58,6 SWE-Bench Pro. MoE (32B activos / 1T en total). Licencia MIT modificada. Mejor modelo de programación local. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61,7% SWE-bench. 24 GB VRAM. Mejor modelo denso (no MoE). ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'El mejor para programación agéntica (ediciones multiarchivo, bucles de depuración). 16 GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'Optimizado con FIM para autocompletado en el IDE. 14 GB VRAM. Mejor alternativa local a Copilot para Continue.dev. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval (legado). 5 GB VRAM. El mejor para el nivel de 8 GB de VRAM. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'Modelo de pesos abiertos de OpenAI, 21B en total / 3,6B activos MoE, razonamiento ajustable. Alternativa para 16 GB de VRAM. ollama run gpt-oss:20b' },
-        ],
-      },
-    },
-    ar: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      title: 'نماذج ⁨LLM⁩ المحلية لسير عمل البرمجة ⁨2026⁩: توليد الشيفرة ومراجعتها واختبارها',
-      seoTitle: '⁨Kimi K2.6⁩ للبرمجة ⁨2026⁩: ⁨SWE-Bench⁩',
-      intro: 'يمكن لنماذج LLM المحلية مساعدتك في البرمجة: توليد الشيفرة المتكررة، ومراجعة الشيفرة، وكتابة الاختبارات، وشرح الدوال. اعتبارًا من يوليو 2026، يتصدّر Kimi K2.6 (58.6 SWE-Bench Pro) وQwen3.8-27B (61.7% SWE-bench) معايير البرمجة المحلية — وقد حلّ SWE-bench محل HumanEval كمعيار البرمجة العملي الرئيسي. السرعة أقل من السحابة (2-5 ثوانٍ لكل استجابة)، لكن الشيفرة لا تغادر جهازك أبدًا.',
-      metaDescription: 'يتصدّر ⁨Kimi K2.6⁩ (⁨58.6 SWE-Bench Pro⁩) نماذج البرمجة المحلية في يوليو 2026. ولّد الشيفرة وراجعها واختبرها عبر ⁨Ollama⁩ و⁨VS Code⁩. دليل شامل للمعايير وVRAM.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-ar.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**يمكن لنماذج LLM المحلية مساعدتك في البرمجة: توليد الشيفرة المتكررة، ومراجعة الشيفرة، وكتابة الاختبارات، وشرح الدوال. اعتبارًا من يوليو 2026، يُعدّ Kimi K2.6 (58.6 SWE-Bench Pro، MoE) أفضل نموذج برمجة محلي، يليه Qwen3.8-27B (61.7% SWE-bench) كأفضل خيار كثيف — وقد حلّ SWE-bench (حل مشكلات GitHub الحقيقية) محل HumanEval كمعيار البرمجة الرئيسي.**',
-      audience: 'المطورون الذين يُعِدّون ذكاء اصطناعي برمجي محلي على عتاد استهلاكي',
-      readTime: '11 دقيقة للقراءة',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'البرمجة بنماذج LLM المحلية',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'أفضل نماذج البرمجة', anchor: '#best-models' },
-        { label: 'توليد الشيفرة', anchor: '#code-generation' },
-        { label: 'سير عمل مراجعة الشيفرة', anchor: '#code-review' },
-        { label: 'توليد الاختبارات', anchor: '#test-generation' },
-        { label: 'التكامل مع IDE', anchor: '#ide-integration' },
-        { label: 'أخطاء شائعة', anchor: '#common-mistakes' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
       ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: 'يغطي العرض التقديمي أدناه: أفضل نماذج البرمجة المحلية (Kimi K2.6 بـ58.6 SWE-Bench Pro، Qwen3.8-27B بـ61.7% SWE-bench)، توليد الشيفرة بهندسة المطالبات، سير عمل مراجعة الشيفرة، توليد الاختبارات، التكامل مع IDE VS Code/Cursor والأخطاء الشائعة. نزّل ملف PDF كبطاقة مرجعية للذكاء الاصطناعي البرمجي المحلي. (يعكس العرض بيانات أبريل 2026؛ التوصيات في النص أعلاه محدّثة حتى يوليو 2026.)',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'يُعد Kimi K2.6 (58.6 SWE-Bench Pro، MoE) أفضل نموذج برمجة محلي اعتبارًا من يوليو 2026، مع Qwen3.8-27B (61.7% SWE-bench) كأفضل بديل كثيف -- يعمل كلاهما محليًا عبر Ollama لتوليد الشيفرة ومراجعتها واختبارها بخصوصية تامة.' },
-            { type: 'plain-terms', text: 'يمكنك استخدام نماذج ذكاء اصطناعي مجانية ومفتوحة تعمل على حاسوبك الخاص للمساعدة في كتابة الشيفرة ومراجعتها واختبارها -- على غرار GitHub Copilot، لكن شيفرتك لا تغادر جهازك أبدًا ولا توجد رسوم اشتراك. إنها أبطأ قليلاً من أدوات السحابة، لكنها تعمل جيدًا للشيفرة النمطية ومراجعة الشيفرة وكتابة الاختبارات.' },
-          ],
-          items: [
-            '**أفضل نماذج البرمجة (يوليو 2026):** Kimi K2.6 (58.6 SWE-Bench Pro، MoE، الأفضل إجمالًا)، Qwen3.8-27B (61.7% SWE-bench، أفضل نموذج كثيف)، Devstral Small 24B (الأفضل للبرمجة الوكيلية agentic)، Codestral 22B (أفضل إكمال تلقائي في IDE)، Qwen3 8B (الأفضل لـ8 GB من VRAM).',
-            '**السرعة:** 2-5 ثوانٍ لكل اقتراح في أكبر النماذج (Kimi K2.6، Qwen3.8-27B)؛ أقل من ثانيتين للإكمال التلقائي FIM (Codestral 22B، Qwen3 8B). أبطأ من GitHub Copilot (~300 مللي ثانية).',
-            '**الخصوصية:** لا تغادر الشيفرة جهازك أبدًا. أساسي لقواعد الشيفرة الخاصة.',
-            '**حالات الاستخدام:** توليد الشيفرة المتكررة، مراجعة الشيفرة، كتابة الاختبارات، التوثيق. غير مناسب للقرارات المعمارية المعقّدة.',
-            'اعتبارًا من يوليو 2026، حلّ SWE-bench (حل مشكلات GitHub الحقيقية) محل HumanEval كمعيار البرمجة الرئيسي. الذكاء الاصطناعي البرمجي المحلي عملي للمطورين الأفراد والفرق الصغيرة.',
-          ],
-        },
-        bestModels: {
-          id: 'best-models',
-          title: 'أي النماذج تعمل بأفضل شكل للبرمجة محليًا',
-          content: [
-            '**توازن أفضل نماذج البرمجة المحلية بين الدقة والسرعة واستخدام الذاكرة. يتصدّر Kimi K2.6 في دقة SWE-bench (58.6 SWE-Bench Pro)، بينما يقدّم Qwen3 8B أفضل توازن بين السرعة والجودة على 5 GB من VRAM.**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**نصيحة احترافية:** ابدأ بـQwen3 8B إذا كان لديك 5-8 GB من VRAM (~76% HumanEval، يدعم الإكمال التلقائي FIM). لسير العمل الوكيلي متعدد الملفات، استخدم Devstral Small 24B (16 GB من VRAM). لأقصى دقة SWE-bench، استخدم Kimi K2.6 بصيغة مكمّمة (58.6 SWE-Bench Pro) أو Qwen3.8-27B (61.7% SWE-bench، 22 GB من VRAM، كثيف).' },
-          ],
-          rows: [
-            { 'النموذج': 'Kimi K2.6', 'SWE-bench': '58.6 (SWE-Bench Pro)', 'HumanEval (قديم)': '—', 'VRAM': 'متغيّر (مكمّم)', 'السرعة': 'بطيئة (3-5 ثوانٍ)', 'الأفضل لـ': 'أقصى دقة، MoE' },
-            { 'النموذج': 'Qwen3.8-27B', 'SWE-bench': '61.7%', 'HumanEval (قديم)': '—', 'VRAM': '22 GB', 'السرعة': 'بطيئة (3-5 ثوانٍ)', 'الأفضل لـ': 'أفضل نموذج كثيف' },
-            { 'النموذج': 'Devstral Small 24B', 'SWE-bench': 'مرتفع (agentic)', 'HumanEval (قديم)': '—', 'VRAM': '16 GB', 'السرعة': 'متوسطة (2-4 ثوانٍ)', 'الأفضل لـ': 'وكيلي، تعديلات متعددة الملفات' },
-            { 'النموذج': 'Codestral 22B', 'SWE-bench': '—', 'HumanEval (قديم)': '—', 'VRAM': '14 GB', 'السرعة': 'سريعة (أقل من ثانيتين، FIM)', 'الأفضل لـ': 'إكمال تلقائي في IDE' },
-            { 'النموذج': 'Qwen3 8B', 'SWE-bench': '—', 'HumanEval (قديم)': '~76%', 'VRAM': '5 GB', 'السرعة': 'سريعة جدًا (أقل من ثانيتين)', 'الأفضل لـ': 'فئة 8 GB من VRAM' },
-          ],
-          columns: ['النموذج', 'SWE-bench', 'HumanEval (قديم)', 'VRAM', 'السرعة', 'الأفضل لـ'],
-        },
-        codeGeneration: {
-          id: 'code-generation',
-          title: 'كيف تولّد الشيفرة بنماذج LLM المحلية',
-          content: [
-            '**قدّم توقيع الدالة إضافة إلى docstring ودع النموذج يولّد التنفيذ. تعتمد جودة الشيفرة بشكل كبير على سياق المطالبة.**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **نقطة رئيسية:** توقيعات الدوال أهم من النص الحر. أدرج الأنواع وdocstrings وأمثلة المدخلات/المخرجات لإرشاد النموذج.' },
-          ],
-          codeBlock: '# Prompt design for code generation\nprompt = """\nImplement the following function:\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    Merge two sorted arrays into a single sorted array.\n    Args:\n        arr1: First sorted array\n        arr2: Second sorted array\n    Returns:\n        Merged sorted array\n    \\"\\"\"\n    # Implementation:\n"""\n\n# Model outputs implementation\n# Expected: Two-pointer merge algorithm',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ مطالبة سيئة', text: 'ولّد شيفرة لدمج المصفوفات' },
-            { label: '✅ مطالبة جيدة', text: 'نفّذ merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int] باستخدام خوارزمية مؤشرين. Docstring: تدمج مصفوفتين مرتّبتين في مصفوفة مرتّبة واحدة.' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-ar.webp',
-          imageCaption: 'سير عمل توليد الشيفرة: اكتب مطالبة مفصّلة بتوقيع الدالة وdocstring → أرسلها إلى نموذج Qwen3 8B أو Devstral Small 24B → يولّد النموذج التنفيذ → راجع الشيفرة بحثًا عن الأخطاء → ادمجها في التطبيق. الخطوات الخمس أساسية.',
-        },
-        codeReview: {
-          id: 'code-review',
-          title: 'كيف تراجع الشيفرة بنماذج LLM المحلية',
-          content: [
-            '**اطلب من النموذج مراجعة الشيفرة بحثًا عن الأخطاء والأسلوب والأداء. تتفوّق النماذج المحلية في اكتشاف الأخطاء الشائعة، لكنها تعاني مع القرارات المعمارية.**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **تنبيه:** تفهم النماذج المحلية الدوال الفردية، لا معمارية النظام. استخدمها لفحوصات من نوع lint، لا لمراجعات التصميم.' },
-          ],
-          items: [
-            'مطالبة: "راجع هذه الشيفرة بحثًا عن الأخطاء ومشكلات الأمان والأداء." + مقتطف شيفرة.',
-            'يحدّد النموذج: المتغيرات غير المستخدمة، أخطاء None المحتملة، الحلقات غير الكفؤة.',
-            'القيود: لا يستطيع فهم منطق المجال المعقّد أو الأنماط المعمارية.',
-          ],
-        },
-        testGeneration: {
-          id: 'test-generation',
-          title: 'كيف تولّد الاختبارات',
-          content: [
-            '**مرّر شيفرة الدالة إلى النموذج مع مطالبة لاختبارات الوحدة. أدرج الحالات الحدّية وشروط الخطأ في مطالبتك.**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **ممارسة جيدة:** اطلب اختبارات تغطّي الحالات العادية والحدّية والخطأ. مثال: "اكتب اختبارات pytest بـ3 حالات عادية و3 حالات حدّية وحالتي خطأ."' },
-          ],
-          codeBlock: '# Prompt for test generation\nprompt = """\nWrite comprehensive unit tests for this function:\n\n[function code]\n\nGenerate tests covering:\n- Normal cases\n- Edge cases\n- Error cases\n\nUse pytest format:\n\"\"\"\n\n# Model generates test_* functions with assertions',
-          codeLanguage: 'python',
-        },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'كيف تُعِدّ التكامل مع IDE',
-          content: [
-            '**استخدم [VS Code مع Continue.dev](/ar/local-llms/local-llms-with-vscode-cursor) أو انتقل إلى محرر Cursor للحصول على دعم أصلي لنماذج LLM المحلية. كلاهما يتيح اقتراحات شيفرة مضمّنة تُفعَّل باختصارات لوحة المفاتيح.**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **ملاحظة:** يتطلب Continue.dev تشغيل Ollama محليًا. محرر Cursor (المبني على VS Code) لديه دعم مدمج لـOllama — دون إعداد إضافي.' },
-          ],
-          items: [
-            'VS Code + Continue.dev: ثبّت الإضافة ووجّهها إلى خادم Ollama المحلي (http://localhost:11434).',
-            'محرر Cursor: دعم مدمج لـOllama. لا يتطلب إعدادًا.',
-            'الإكمال التلقائي المضمّن: Ctrl+Shift+\\\\ (VS Code) أو Cmd+Shift+\\\\ (Mac) يُفعّل اقتراح LLM المحلي.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-ar.webp',
-          imageCaption: 'إعداد التكامل مع IDE: ثبّت Ollama ([ollama.ai](https://ollama.ai)) → ثبّت إضافة Continue.dev لـVS Code → اضبط localhost:11434 → اختر نموذج Codestral 22B أو Qwen3 8B → استخدم Ctrl+Shift+\\ لتفعيل الاقتراحات المضمّنة. إعداد كامل في 3 خطوات.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'ما هي الأخطاء الأكثر شيوعًا',
-          items: [
-            '**الوثوق بالشيفرة المولّدة دون مراجعتها.** قد تحتوي الشيفرة المولّدة على أخطاء. راجعها دائمًا.',
-            '**استخدام نماذج صغيرة جدًا.** Qwen3 8B (5 GB من VRAM) هو الحد الأدنى للبرمجة العملية. تنتج نماذج 3B شيفرة منخفضة الجودة.',
-            '**عدم توفير السياق.** تعتمد جودة الشيفرة على سياق المطالبة. قدّم توقيع الدالة والأنواع وdocstrings.',
-            '**توقّع فهم المعمارية.** تفهم النماذج المحلية الدوال الفردية، لا تصميم النظام.',
-            '**عدم استخدام نموذج مخصص للبرمجة.** تحقّق النماذج المخصصة للبرمجة نتائج أعلى بنسبة 5-15% في HumanEval مقارنة بالنماذج عامة الغرض من نفس الحجم — يحقّق Llama 3.1 8B نسبة 72% في HumanEval، وهو تنافسي لكنه لا يزال خلف نماذج البرمجة المخصصة. استخدم دائمًا نموذجًا مدرَّبًا أو مضبوطًا خصيصًا للشيفرة. في Ollama: `ollama pull qwen3:8b` — لا `ollama pull llama3.1:8b` لمهام البرمجة.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-ar.webp',
-          imageCaption: 'الأخطاء الشائعة في البرمجة مقابل الممارسات الجيدة: تجنّب نماذج 3B (دقة منخفضة)، استخدم كحد أدنى Qwen3 8B (~76% HumanEval، 5 GB من VRAM). ضع حدود تكرار (10-20)، راجع الشيفرة دائمًا، استخدم نماذج مخصصة للشيفرة — لا Mistral ولا Llama عامة الغرض.',
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'الأسئلة الشائعة',
-          faqs: [
-            {
-              q: 'ما أفضل نموذج LLM محلي للبرمجة في 2026؟',
-              a: 'اعتبارًا من يوليو 2026: Kimi K2.6 (58.6 SWE-Bench Pro، MoE) لأقصى دقة. Qwen3.8-27B (61.7% SWE-bench) لأفضل جودة كثيفة بـ22 GB من VRAM. Devstral Small 24B للبرمجة الوكيلية متعددة الملفات. Codestral 22B للإكمال التلقائي في IDE. Qwen3 8B لـ8 GB من VRAM. لمستخدمي MacBook بـApple Silicon: يعمل Qwen3 8B عبر Ollama بشكل جيد على M1 Pro+.',
-            },
-            {
-              q: 'ما درجة HumanEval التي يحقّقها Qwen3 في البرمجة؟',
-              a: 'يحقّق Qwen3 8B نحو 76% في HumanEval (معيار قديم لدالة واحدة). أما النسخة المتخصصة Qwen2.5-Coder 32B فتحقّق 87% في HumanEval. اعتبارًا من 2026، حلّ SWE-bench (حل مشكلات GitHub الحقيقية) محل HumanEval كمعيار رئيسي لنماذج LLM البرمجية — وعلى SWE-bench، يحقّق Qwen3.8-27B نسبة 61.7%، ويحقّق Kimi K2.6 نسبة 58.6 على SWE-Bench Pro.',
-            },
-            {
-              q: 'كيف يُقارَن Kimi K2.6 بـGitHub Copilot؟',
-              a: 'يحقّق Kimi K2.6 نسبة 58.6 على SWE-Bench Pro، وهو تنافسي مع عدة نماذج سحابية متقدّمة في حل المشكلات الحقيقية. لا ينشر GitHub Copilot درجات SWE-bench قابلة للمقارنة المباشرة. السرعة: المحلي 2-5 ثوانٍ لكل اقتراح مقابل ~300 مللي ثانية لـCopilot (ميزة السحابة). الخصوصية: المحلي يُبقي الشيفرة على الجهاز. التكلفة: المحلي 0$/شهر بعد العتاد؛ Copilot نحو 228$/سنة.',
-            },
-            {
-              q: 'هل يمكنني استخدام نموذج LLM برمجي محلي في VS Code؟',
-              a: 'نعم — ثبّت إضافة Continue.dev (مجانية، مفتوحة المصدر). اضبطها للاتصال بـOllama على localhost:11434. يُفعَّل الإكمال التلقائي المضمّن بـTab أو Ctrl+Shift+\\\\. يدعم Continue.dev نماذج Kimi K2.6 وQwen3.8-27B وDevstral Small 24B وCodestral 22B وQwen3 8B وجميع نماذج Ollama.',
-            },
-            {
-              q: 'أيهما أفضل لقاعدة شيفرة خاصة: Copilot أم نموذج LLM محلي؟',
-              a: 'نموذج LLM محلي. مع Copilot، تُرسَل شيفرتك إلى خوادم Microsoft/OpenAI للاستدلال. مع نموذج محلي في Ollama، لا تغادر الشيفرة جهازك أبدًا. للقطاعات الخاضعة للتنظيم (المالية، الصحية، الدفاع)، المحلي هو الخيار المتوافق الوحيد. تقلّص فارق الجودة مع السحابة بشكل ملحوظ منذ ظهور نماذج مُحسَّنة لـSWE-bench مثل Kimi K2.6 وQwen3.8-27B.',
-            },
-            {
-              q: 'كم أحتاج من VRAM لنموذج LLM برمجي محلي؟',
-              a: 'الحد الأدنى: 5 GB من VRAM لـQwen3 8B. الموصى به: 16 GB لـDevstral Small 24B أو Qwen3.8-27B. المتميّز: 20+ GB لـKimi K2.6 (مكمّم)، لأفضل جودة إجمالية. RTX 4060 Ti (8 GB) تُشغّل Qwen3 8B. RTX 4070/4070 Ti (12-16 GB) تُشغّل Devstral Small 24B أو Codestral 22B. RTX 4090/5090 (24-32 GB) تُشغّل Qwen3.8-27B أو Kimi K2.6 المكمّم.',
-            },
-            {
-              q: 'هل يدعم نموذج LLM البرمجي المحلي الإكمال التلقائي مثل Copilot؟',
-              a: 'نعم — عبر Continue.dev أو محرر Cursor. كلاهما يدعم وضع FIM (fill-in-the-middle)، حيث يرى النموذج الشيفرة فوق المؤشر وتحته ويولّد المقتطف الوسطي. يدعم Codestral 22B وQwen3 8B وضع FIM أصليًا. زمن الاستجابة: أقل من ثانيتين على GPU (مقابل 200-300 مللي ثانية لـCopilot في السحابة).',
-            },
-            {
-              q: 'هل يمكنني الضبط الدقيق لنموذج برمجي بقاعدة شيفرتي؟',
-              a: 'نعم — استخدم LoRA/QLoRA مع Unsloth. حضّر أكثر من 500 مثال شيفرة من قاعدة شيفرتك بصيغة تعليمات (مدخل: توقيع الدالة + docstring، مخرج: التنفيذ). يستغرق الضبط الدقيق لـQwen3 8B ساعة إلى ساعتين بـ8 GB من VRAM. تحسّن الدقة النموذجي: 10-15% على أنماط شيفرتك المحددة.',
-            },
-            {
-              q: 'أي نموذج LLM برمجي يدعم أكبر عدد من لغات البرمجة؟',
-              a: 'يدعم Qwen3.8-27B وKimi K2.6 كلاهما أكثر من 90 لغة، بما في ذلك Python وJavaScript وTypeScript وRust وGo وJava وC++ وSQL وBash وRuby. أما Devstral Small 24B وCodestral 22B فهما الأقوى في Python وJavaScript وTypeScript وGo وRust. للغات المتخصصة (Haskell، Erlang، Elixir)، يتمتع Qwen3.8-27B وKimi K2.6 بأوسع تغطية.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[أفضل مساعد برمجة بالذكاء الاصطناعي لـLLM محلي](/ar/local-llms/best-ai-coding-assistant-local-llm) — اختر بين Cursor وContinue.dev وCody وأدوات IDE أخرى لنموذجك البرمجي.',
-            '[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) — دليل إعداد مفصّل لكلا الـIDE',
-            '[دليل هندسة المطالبات](/ar/prompt-engineering) — أتقن تقنيات المطالبة لتحسين توليد الشيفرة',
-            '[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) — معايير مفصّلة ومقارنات النماذج',
-            '[دليل عتاد نماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — متطلبات GPU وتحليل التكاليف',
-            '[RAG محلي للبحث في الشيفرة](/ar/local-llms/local-rag-2026) — ابحث في الشيفرة الموجودة بفهم دلالي',
-            '[ذكاء اصطناعي محلي خاص للأعمال](/ar/local-llms/private-local-ai-for-business) — النشر المؤسسي والامتثال التنظيمي',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            '[معيار HumanEval](https://github.com/openai/human-eval) — المعيار الرسمي لتوليد الشيفرة من OpenAI (معيار قديم لدالة واحدة، لا يزال يُستشهد به لمقارنة Qwen3 8B/Qwen3-Coder)',
-            '**Moonshot AI. (2026).** "Kimi K2.6" — بنية MoE، رخصة MIT معدّلة، 58.6 SWE-Bench Pro',
-            '**Qwen Team. (2026).** "Qwen3.8 Technical Report" — 61.7% SWE-bench، بنية كثيفة',
-            '**Mistral AI. (2026).** "Devstral Small 24B" و"Codestral 22B" — نماذج للبرمجة الوكيلية ومُحسَّنة لـFIM',
-            '[إضافة IDE من Continue.dev](https://continue.dev) — دعم IDE مفتوح المصدر لنماذج LLM المحلية والسحابية',
-            'تتفوّق نماذج LLM المحلية في توليد الشيفرة، لكن جودة الشيفرة تعتمد على جودة المطالبة. تعلّم تقنيات مطالبة مخصصة للبرمجة: [اكتب شيفرة أفضل بالذكاء الاصطناعي](https://www.promptquorum.com/ar/prompt-engineering/write-better-code-with-ai) يغطي الاختبار والمراجعة والتكرار.',
-          ],
-        },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Développeurs qui configurent un assistant de code local avec Ollama"
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'نماذج LLM المحلية لسير عمل البرمجة 2026: Kimi K2.6، SWE-Bench',
-        'description': 'نماذج البرمجة المحلية (Kimi K2.6: 58.6 SWE-Bench Pro، Qwen3.8-27B: 61.7% SWE-bench) تولّد وتراجع وتختبر الشيفرة بخصوصية دون واجهات API سحابية. أدلة إعداد كاملة لـVS Code وCursor.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/local-llms-for-coding-workflows',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'Kimi K2.6' },
-          { '@type': 'Thing', 'name': 'توليد الشيفرة المحلي' },
-          { '@type': 'Thing', 'name': 'معيار SWE-bench' },
-          { '@type': 'Thing', 'name': 'Continue.dev VS Code' },
-          { '@type': 'Thing', 'name': 'توليد الشيفرة بـOllama' },
-        ],
-        'audience': { '@type': 'Audience', 'audienceType': 'المطورون الذين يُعِدّون ذكاء اصطناعي برمجي محلي على عتاد استهلاكي' },
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-        'mentions': [
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-          { '@type': 'SoftwareApplication', 'name': 'Cursor' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'ما أفضل نموذج LLM محلي للبرمجة في 2026؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'اعتبارًا من يوليو 2026: Kimi K2.6 (58.6 SWE-Bench Pro، MoE) لأقصى دقة. Qwen3.8-27B (61.7% SWE-bench) لأفضل جودة كثيفة بـ22 GB من VRAM. Devstral Small 24B للبرمجة الوكيلية متعددة الملفات. Codestral 22B للإكمال التلقائي في IDE. Qwen3 8B لـ8 GB من VRAM. لـMacBook: يعمل Qwen3 8B عبر Ollama بشكل جيد على M1 Pro+.' } },
-          { '@type': 'Question', 'name': 'ما درجة HumanEval التي يحقّقها Qwen3 في البرمجة؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'يحقّق Qwen3 8B نحو 76% في HumanEval (معيار قديم). ويحقّق Qwen2.5-Coder 32B نسبة 87% في HumanEval. اعتبارًا من 2026، حلّ SWE-bench محل HumanEval كمعيار رئيسي — يحقّق Qwen3.8-27B نسبة 61.7% SWE-bench، ويحقّق Kimi K2.6 نسبة 58.6 SWE-Bench Pro.' } },
-          { '@type': 'Question', 'name': 'كيف يُقارَن Kimi K2.6 بـGitHub Copilot؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'يحقّق Kimi K2.6 نسبة 58.6 على SWE-Bench Pro، وهو تنافسي مع عدة نماذج سحابية متقدّمة. السرعة: المحلي 2-5 ثوانٍ مقابل ~300 مللي ثانية لـCopilot. الخصوصية: المحلي يُبقي الشيفرة على الجهاز. التكلفة: المحلي 0$/شهر بعد العتاد؛ Copilot 228$/سنة.' } },
-          { '@type': 'Question', 'name': 'هل يمكنني استخدام نموذج LLM برمجي محلي في VS Code؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم — ثبّت Continue.dev (مجانية، مفتوحة المصدر). اضبطها للاتصال بـOllama على localhost:11434. Tab أو Ctrl+Shift+\\\\ يُفعّل الاقتراحات. متوافق مع Kimi K2.6 وQwen3.8-27B وDevstral Small 24B وCodestral 22B وQwen3 8B وجميع نماذج Ollama.' } },
-          { '@type': 'Question', 'name': 'أيهما أفضل لقاعدة شيفرة خاصة: Copilot أم نموذج LLM محلي؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نموذج LLM محلي. مع Copilot، تُرسَل الشيفرة إلى خوادم Microsoft/OpenAI. مع نموذج محلي في Ollama، لا تغادر الشيفرة جهازك أبدًا. للقطاعات الخاضعة للتنظيم (المالية، الصحية، الدفاع)، المحلي هو الخيار المتوافق الوحيد. تقلّص فارق الجودة مع نماذج مُحسَّنة لـSWE-bench مثل Kimi K2.6.' } },
-          { '@type': 'Question', 'name': 'كم أحتاج من VRAM لنموذج LLM برمجي محلي؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'الحد الأدنى: 5 GB لـQwen3 8B. الموصى به: 16 GB لـDevstral Small 24B أو Qwen3.8-27B. المتميّز: 20+ GB لـKimi K2.6 المكمّم. RTX 4060 Ti (8 GB) لـQwen3 8B. RTX 4070/4070 Ti (12-16 GB) لـDevstral Small 24B أو Codestral 22B. RTX 4090/5090 (24-32 GB) لـQwen3.8-27B أو Kimi K2.6 المكمّم.' } },
-          { '@type': 'Question', 'name': 'هل يدعم نموذج LLM البرمجي المحلي الإكمال التلقائي مثل Copilot؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم — عبر Continue.dev أو Cursor. كلاهما يدعم FIM (fill-in-the-middle). يدعم Codestral 22B وQwen3 8B وضع FIM أصليًا. زمن الاستجابة: أقل من ثانيتين على GPU مقابل 200-300 مللي ثانية لـCopilot.' } },
-          { '@type': 'Question', 'name': 'هل يمكنني الضبط الدقيق لنموذج برمجي بقاعدة شيفرتي؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم — استخدم LoRA/QLoRA مع Unsloth. حضّر أكثر من 500 مثال بصيغة تعليمات. يستغرق الضبط الدقيق لـQwen3 8B ساعة إلى ساعتين بـ8 GB من VRAM. التحسّن النموذجي: 10-15%.' } },
-          { '@type': 'Question', 'name': 'أي نموذج LLM برمجي يدعم أكبر عدد من لغات البرمجة؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'يدعم Qwen3.8-27B وKimi K2.6 كلاهما أكثر من 90 لغة: Python وJavaScript وTypeScript وRust وGo وJava وC++ وSQL وBash وRuby. أما Devstral Small 24B وCodestral 22B فهما الأقوى في Python وJavaScript وTypeScript وGo وRust. للغات المتخصصة: Qwen3.8-27B وKimi K2.6.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'أفضل نماذج LLM البرمجية المحلية حسب درجة SWE-bench وHumanEval 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58.6 SWE-Bench Pro. بنية MoE (32B نشِط / 1T إجمالي). رخصة MIT معدّلة. أفضل نموذج برمجة محلي. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61.7% SWE-bench. 24 GB VRAM. أفضل نموذج كثيف (غير MoE). ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'الأفضل للبرمجة الوكيلية (تعديلات متعددة الملفات، حلقات تصحيح الأخطاء). 16 GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'مُحسَّن بـFIM للإكمال التلقائي في IDE. 14 GB VRAM. أفضل بديل محلي لـCopilot في Continue.dev. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval (قديم). 5 GB VRAM. الأفضل لفئة 8 GB من VRAM. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'نموذج أوزان مفتوحة من OpenAI، 21B إجمالي / 3.6B نشِط MoE، قابلية ضبط الاستدلال. خيار بديل لـ16 GB من VRAM. ollama run gpt-oss:20b' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    pt: {
-      freshness_tier: 'monthly',
-      next_refresh_due: '2026-09-28',
-      last_full_refresh: '2026-08-28',
-      next_seo_review_due: '2026-09-28',
-      last_seo_review: '2026-08-28',
-      current_models_mentioned: ['Kimi K2.6', 'Qwen3.8-27B', 'Devstral Small 24B', 'Codestral 22B', 'Qwen3 8B', 'gpt-oss:20b'],
-      current_benchmarks_used: ['SWE-bench', 'SWE-Bench Pro', 'HumanEval (legacy)'],
-      current_hardware_mentioned: ['RTX 4060 Ti', 'RTX 4070', 'RTX 4090', 'RTX 5090', 'Apple Silicon M1 Pro'],
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      title: 'LLMs Locais para Fluxos de Trabalho de Programação 2026: Geração, Revisão, Testes',
-      seoTitle: 'LLMs locais para programar 2026: Kimi K2.6 + SWE-Bench',
-      intro: 'LLMs locais podem ajudar com programação: gerar código repetitivo, revisar código, escrever testes e explicar funções. Desde julho de 2026, Kimi K2.6 (58,6 SWE-Bench Pro) e Qwen3.8-27B (61,7% SWE-bench) lideram os benchmarks de programação local — o SWE-bench substituiu o HumanEval como o benchmark de programação prático de referência. A velocidade é menor que na nuvem (2–5 s por resposta), mas o código nunca sai da sua máquina.',
-      metaDescription: 'Kimi K2.6 (58,6 SWE-Bench Pro) lidera os modelos de programação locais em julho de 2026. Gere, revise e teste código com Ollama e VS Code. Guia completo de benchmarks e VRAM.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-pt.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**LLMs locais podem ajudar com programação: gerar código repetitivo, revisar código, escrever testes e explicar funções. Desde julho de 2026, Kimi K2.6 (58,6 SWE-Bench Pro, MoE) é o melhor modelo de programação local, seguido por Qwen3.8-27B (61,7% SWE-bench) como a melhor opção densa — o SWE-bench (resolução de issues reais do GitHub) substituiu o HumanEval como o benchmark de programação de referência.**',
-      audience: 'Desenvolvedores que querem executar LLMs de codificação localmente sem custo de API',
-      readTime: '10 min de leitura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'LLM local para programação',
-      toc: [
-        { label: 'Pontos principais', anchor: '#tldr' },
-        { label: 'Perguntas frequentes', anchor: 'faq' },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel LLM local utiliser pour coder ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La bibliothèque d’Ollama liste Qwen3-Coder 30B, gpt-oss 20B et Devstral Small 2 24B comme options locales (voir le tableau ci-dessus). Cette page ne les classe pas, faute de benchmarks exécutés. Choisissez le plus grand qui tient dans votre mémoire avec le contexte voulu et testez-le sur une vraie tâche de votre dépôt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel outil d’éditeur utiliser avec Ollama ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue, Cline, Kilo Code et OpenCode ont eu des mises à jour dans la semaine précédant cette vérification. Continue, Cline et Aider documentent une configuration Ollama (Continue : `provider: ollama` ; Cline : fournisseur Ollama avec `http://localhost:11434` ; Aider : `ollama_chat/<model>`). Choisissez selon votre façon de travailler, extension d’éditeur ou terminal, et vérifiez d’abord la date de dernière mise à jour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Roo Code est-il encore maintenu ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Son dépôt GitHub a été archivé par le propriétaire le 15 mai 2026, et le README indique que l’extension a été arrêtée. Le README cite ZooCode, un fork communautaire, et Cline comme alternatives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aider est-il encore maintenu ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son dernier push sur GitHub date du 22 mai 2026 et sa dernière version, v0.86.0, du 9 août 2025. Cela fait plus de six mois sans mise à jour : il n’est peut-être plus maintenu ; vérifiez le dépôt avant de vous y fier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "De quel contexte les agents de code ont-ils besoin ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il n’y a pas de chiffre unique. Les outils d’agent envoient le contenu des fichiers et l’historique à chaque requête. Le défaut d’Ollama dépend de la VRAM (4k sous 24 GiB, 32k de 24 à 48 GiB, 256k à partir de 48 GiB), tandis que la doc d’Aider décrit un défaut de 2k ; les sources se contredisent. Définissez `OLLAMA_CONTEXT_LENGTH`, vérifiez avec `ollama ps` et gardez des tâches ciblées, comme le conseille la doc de Cline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mon code reste-t-il privé avec un modèle local ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les prompts vont au serveur Ollama de votre propre machine et ne sont donc pas envoyés à un fournisseur de modèle par cette voie. L’extension d’éditeur peut toutefois avoir ses propres fonctions cloud ou sa télémétrie ; lisez les réglages et la documentation de confidentialité de chaque outil avant d’utiliser du code propriétaire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un modèle local peut-il remplacer un assistant de code cloud ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cela dépend de la tâche, du modèle et de votre matériel, et cette page n’a pas de comparaison de benchmarks pour trancher. Une configuration locale évite d’envoyer les prompts à un fournisseur de modèle mais reste limitée par votre matériel ; essayez-la sur une tâche représentative de votre dépôt et comparez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-il sûr d’exposer Ollama au réseau ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Comment exécuter un modèle de code local avec Ollama et Continue",
+      "inLanguage": "fr",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Télécharger un modèle de code",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Démarrer Ollama avec une fenêtre de contexte plus grande",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Vérifier le contexte alloué et l’utilisation du GPU",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Ajouter le modèle au config.yaml de Continue",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  ja: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-ja.webp",
+    "title": "ローカルLLMでコーディング2026：モデルとエディタ",
+    "seoTitle": "ローカルLLMでコーディング2026：モデルとエディタ",
+    "intro": "ローカルのコーディングアシスタントとは、自分のPCで動くモデルと、コードやプロンプトをそのモデルに送るエディタ用ツールの組み合わせです。本ガイドでは、Ollamaで使えるコーディング向けモデルを一覧し、Continue、Cline、Aiderの接続方法、これらのツールが今も更新されているか、コード生成・レビュー・テストのプロンプトを説明します。ベンチマーク結果は自分で測定していないため掲載していません。",
+    "metaDescription": "ローカルLLMでコーディング：Ollamaのモデル、Continue・Cline・Aiderの設定、各ツールの最終更新日、コード生成・レビュー・テストのプロンプトを解説。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**ローカルのコーディング環境は、Ollamaが提供するコード対応モデルと、ContinueやClineなどのエディタ用ツールを組み合わせ、コンテキストウィンドウを意図して設定します。ツールに依存する前に最終更新を確認してください。Aiderは2026年5月22日以降更新がなく、Roo Codeは2026年5月15日に終了しました。**",
+    "audience": "Ollamaでローカルのコーディングアシスタントを構築する開発者",
+    "readTime": "9分で読める",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "重要ポイント",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "コーディング用にどのモデルを動かせるか",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Ollamaでのローカル設定",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Continueによるエディタ連携",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "エージェントツールと更新状況",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "コード生成",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "コードレビュー",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "テスト生成",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "出典",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "警告：Aiderは2026年5月22日以降更新がなく（6か月以上）、保守されていない可能性があります。依存する前にリポジトリを確認してください。Roo Codeのリポジトリは2026年5月15日にオーナーによってアーカイブされ、READMEには拡張機能が終了したと記載されています。"
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "ローカルのコーディング環境は、Ollamaが提供するコード対応モデルとContinueやClineのようなエディタ用ツールを組み合わせ、コンテキストウィンドウを意図して設定し、各ツールの最終更新を確認します。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "簡単に言うと、AIモデルを自分のPCで動かし、エディタのプラグインがそれと対話します。コードの下書き、レビュー、テスト作成はできますが、結果は自分で確認し、プラグイン自体が保守されているかも確かめてください。"
+          }
+        ],
+        "items": [
+          "**モデル：** OllamaライブラリにはQwen3-Coder 30B（ダウンロード19 GB、コンテキスト256K）、gpt-oss 20B（14 GB、128K）、Devstral Small 2 24B（15 GB、384K）が載っています。ダウンロードサイズは実行時に必要なメモリではありません。",
+          "**ツール：** Continue、Cline、Kilo Code、OpenCodeは今回の確認の直前数日以内に更新されています（2026年12月9日〜2026年12月11日）。Aiderは2026年5月22日以降更新がなく、Roo Codeは2026年5月15日に終了しました。",
+          "**コンテキスト：** エージェントツールは毎回ファイル内容と履歴を送ります。`OLLAMA_CONTEXT_LENGTH`を設定し、`ollama ps`で割り当てサイズを確認してください。",
+          "**プライバシー：** プロンプトは自分のマシン上のOllamaサーバーに送られますが、エディタ拡張には独自のクラウド機能やテレメトリがある場合があります。社外秘のコードを使う前に各ツールの設定を確認してください。",
+          "**レビュー：** 生成コードは他の貢献と同様に扱い、読み、テストを実行し、読まずにマージしないでください。本ページは独自のベンチマーク結果を掲載しません。"
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "コーディング用にローカルで動かせるモデルは？",
+        "content": [
+          "**Ollamaライブラリにはローカルで動くコード対応モデルが複数ありますが、下の3つは本ページがライブラリページで確認したものです。** 3つともツール呼び出しへの対応が記載されており、Clineなどのエージェントツールが利用します。",
+          "本ページは順位付けをしません。ベンチマークは実施しておらず、以前のSWE-benchやHumanEvalの数値は日付付きの一次情報に結び付いていなかったため削除しました。必要なコンテキストでメモリに収まる最大のモデルを選び、自分のリポジトリの実際のタスクで試してください。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "注：「ダウンロード」はOllamaライブラリページに表示されるファイルサイズで、実行時に必要なメモリではありません。コンテキストウィンドウが大きいほどメモリを使います（Ollamaのコンテキスト長ドキュメント）。ライセンスはHugging Faceのモデルカード（Qwen3-Coder-30B-A3B-Instruct、gpt-oss、Devstral Small 2）によるもので、Ollamaのライブラリページによるものではありません。Apache-2.0は条件のもとで利用・改変・配布を認めるため、自分のケースについてライセンス本文を読んでください。"
+          }
+        ],
+        "rows": [
+          {
+            "モデル": "Qwen3-Coder 30B-A3B",
+            "Ollamaタグ": "`qwen3-coder:30b`",
+            "ダウンロード": "19 GB",
+            "コンテキスト": "256K",
+            "ライセンス": "Apache-2.0"
+          },
+          {
+            "モデル": "gpt-oss 20B",
+            "Ollamaタグ": "`gpt-oss:20b`",
+            "ダウンロード": "14 GB",
+            "コンテキスト": "128K",
+            "ライセンス": "Apache-2.0"
+          },
+          {
+            "モデル": "Devstral Small 2 (24B)",
+            "Ollamaタグ": "`devstral-small-2:24b`",
+            "ダウンロード": "15 GB",
+            "コンテキスト": "384K",
+            "ライセンス": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "モデル",
+          "Ollamaタグ",
+          "ダウンロード",
+          "コンテキスト",
+          "ライセンス"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "Ollamaでコーディングモデルを動かすには？",
+        "content": [
+          "**モデルを取得し、選んだコンテキスト長でサーバーを起動し、`ollama ps`で結果を確認します。** Ollamaのドキュメントでは既定のコンテキストはVRAMで決まり（24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256k）、`OLLAMA_CONTEXT_LENGTH`で変更できます。Aiderのドキュメントは2kの既定を述べており、情報源が食い違うため実際の値を確認してください。",
+          "Ollamaのデスクトップアプリを使う場合は、`ollama serve`ではなく設定のスライダーでコンテキスト長を設定します。Windowsでは`setx`で環境変数を設定し、シェルを再起動します。インストール手順は[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)を参照してください。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "警告：追加の保護なしにサーバーを`0.0.0.0`にバインドしたり、ポートを公開したりしないでください。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、ポートに到達できる誰もがモデルを使えます。ファイアウォールか認証付きリバースプロキシを使ってください。"
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "ContinueをOllamaに接続するには？",
+        "content": [
+          "**Continueの`config.yaml`に、`provider: ollama`とモデルタグを指定してOllamaモデルを追加します。** Continueの設定リファレンスには、ロール`chat`、`autocomplete`、`embed`、`rerank`、`edit`、`apply`、`summarize`が挙げられており、既定のロールは`chat`、`edit`、`apply`、`summarize`です。",
+          "タブ補完では、モデルカードがfill-in-the-middleへの対応を示している場合にのみ`autocomplete`ロールを与えてください。本ページは上記のモデルについてこれを確認していません。CursorとVS Codeの詳細は[VS CodeとCursorでローカルLLMを使う](/ja/local-llms/local-llms-with-vscode-cursor)を参照してください。"
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "今も更新されているエージェントツールは？",
+        "content": [
+          "**Continue、Cline、Kilo Code、OpenCodeは今回の確認の直前1週間以内に更新されています。AiderとRoo Codeはそうではありません。** 日付はGitHubの最新リリースと最終pushのうち新しい方で、2026年12月11日にGitHub APIから取得しました。Aiderの最新リリースv0.86.0は2025年8月9日付けです。",
+          "古いとは、上流の更新が3か月以上ないことを指します。AiderとRoo Codeはどちらも6か月を超えています。"
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "警告：Aiderは2026年5月22日以降更新がなく（6か月以上）、保守されていない可能性があります。依存する前にリポジトリを確認してください。Roo Codeのリポジトリは2026年5月15日にオーナーによってアーカイブされ、READMEには拡張機能が終了したと記載されています。"
+          }
+        ],
+        "rows": [
+          {
+            "ツール": "[Continue](https://github.com/continuedev/continue)",
+            "最終上流更新": "2026年12月9日",
+            "状態": "更新あり；Apache-2.0"
+          },
+          {
+            "ツール": "[Cline](https://github.com/cline/cline)",
+            "最終上流更新": "2026年12月11日",
+            "状態": "更新あり；Apache-2.0"
+          },
+          {
+            "ツール": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "最終上流更新": "2026年12月11日",
+            "状態": "更新あり；MIT"
+          },
+          {
+            "ツール": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "最終上流更新": "2026年12月11日",
+            "状態": "更新あり；MIT"
+          },
+          {
+            "ツール": "[Aider](https://github.com/Aider-AI/aider)",
+            "最終上流更新": "2026年5月22日",
+            "状態": "警告：6か月以上更新なし"
+          },
+          {
+            "ツール": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "最終上流更新": "2026年5月15日",
+            "状態": "アーカイブ済み；拡張機能終了"
+          }
+        ],
+        "columns": [
+          "ツール",
+          "最終上流更新",
+          "状態"
+        ],
+        "items": [
+          "**Cline：** Clineの設定でOllamaプロバイダーを選び、ベースURLを`http://localhost:11434`にしてモデルを選びます。ドキュメントは「Use Compact Prompt」の有効化、タスクを絞ること、コンテキストが大きくなったら新しいタスクを始めることを勧めています。",
+          "**Aider（上の警告を参照）：** `OLLAMA_API_BASE=http://127.0.0.1:11434`をexportし、`aider --model ollama_chat/qwen3-coder:30b`を実行します。ドキュメントは`ollama_chat/`プレフィックスと、Ollama側での大きめのコンテキスト設定を勧めています。",
+          "**Roo Code：** READMEは代替としてコミュニティ製フォークのZooCodeとClineを挙げています。本ページはZooCodeを評価していません。"
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "ローカルモデルでコードを生成するには？",
+        "content": [
+          "**モデルにシグネチャ、型、docstring、例を渡し、欲しい出力を指定します。** 出力形式を示した短く具体的なプロンプトは、漠然とした依頼より確認しやすくなります。文言、サンプリング、テンプレートは[ローカルモデルのプロンプト設計](/ja/local-llms/prompt-engineering-for-local-models)を参照してください。"
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "要点：入力と出力の例を添えた関数シグネチャは、段落の説明文より多くをモデルに伝えます。"
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "弱いプロンプト",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "より良いプロンプト",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "ローカルモデルでコードをレビューするには？",
+        "content": [
+          "**差分や関数を貼り付け、バグ、エラー処理、セキュリティ上の問題、命名など具体的な確認項目を依頼します。** モデルが見られるのは渡した内容だけなので、周辺の型や意図する動作も含めてください。"
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "警告：スニペットをレビューするモデルはシステム全体を見られません。リンター、テスト、人によるレビューの代わりではなく、追加の目として使ってください。"
+          }
+        ],
+        "items": [
+          "プロンプト：「この関数のバグ、未処理のエラー、セキュリティ上の問題を確認してください。各指摘に行番号と修正案を付けてください。」",
+          "指摘を一覧で出力させ、それぞれをコードで確認できるようにします。",
+          "提案された変更は必ず自分で確認してください。モデルは存在しない問題を報告することがあります。"
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "ローカルモデルでテストを生成するには？",
+        "content": [
+          "**関数を渡し、通常・境界・エラーのケースを指定して、使用しているフレームワークでのテストを依頼します。** 生成されたテストは実行して読んでください。常に成功するテストは何も証明しません。依頼例：「この関数のpytestテストを書いてください。通常3件、境界3件、エラー2件。」"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "ベストプラクティス：コードの変更前後にテストを実行し、関数をわざと壊したときに生成テストが少なくとも1件失敗することを確認します。"
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "ローカルのコーディング環境でよくある間違いは？",
+        "items": [
+          "**保守されていないツールに依存する。** ツールを採用する前に最終上流更新を確認してください。AiderとRoo Codeは上で警告しています。",
+          "**エージェント作業で既定のコンテキストを使う。** エージェントは多くのファイルを送ります。`OLLAMA_CONTEXT_LENGTH`を設定し`ollama ps`で確認します。",
+          "**生成コードを読まずにマージする。** レビューしてテストを実行します。",
+          "**モデルだけでプライバシーが守られると考える。** モデルはローカルで動きますが、エディタツールの拡張、テレメトリ、クラウドオプションはデータを送ることがあります。設定を確認してください。",
+          "**Ollamaをネットワークに公開する。** OllamaのローカルAPIは認証を要求しません。localhostのままにするか、保護を追加してください。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "コーディングにはどのローカルLLMを使うべきですか？",
+            "a": "Ollamaライブラリには、ローカルの選択肢としてQwen3-Coder 30B、gpt-oss 20B、Devstral Small 2 24Bが載っています（上の表を参照）。本ページはベンチマークを実施していないため順位付けをしません。必要なコンテキストでメモリに収まる最大のものを選び、自分のリポジトリの実際のタスクで試してください。"
+          },
+          {
+            "q": "Ollamaにはどのエディタツールを使うべきですか？",
+            "a": "Continue、Cline、Kilo Code、OpenCodeは今回の確認の直前1週間以内に更新されています。Continue、Cline、AiderはOllamaの設定方法を文書化しています（Continue：`provider: ollama`、Cline：Ollamaプロバイダーと`http://localhost:11434`、Aider：`ollama_chat/<model>`）。エディタ拡張かターミナルかなど作業スタイルで選び、先に最終更新日を確認してください。"
+          },
+          {
+            "q": "Roo Codeはまだ保守されていますか？",
+            "a": "いいえ。GitHubリポジトリは2026年5月15日にオーナーによってアーカイブされ、READMEには拡張機能が終了したと記載されています。READMEは代替としてコミュニティ製フォークのZooCodeとClineを挙げています。"
+          },
+          {
+            "q": "Aiderはまだ保守されていますか？",
+            "a": "GitHubでの最終pushは2026年5月22日、最新リリースv0.86.0は2025年8月9日付けです。6か月以上更新がないため保守されていない可能性があります。依存する前にリポジトリを確認してください。"
+          },
+          {
+            "q": "コーディングエージェントにはどれくらいのコンテキストが必要ですか？",
+            "a": "単一の数値はありません。エージェントツールは毎回ファイル内容と履歴を送ります。Ollamaの既定はVRAMで決まり（24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256k）、Aiderのドキュメントは2kの既定を述べているため情報源が食い違います。`OLLAMA_CONTEXT_LENGTH`を設定し、`ollama ps`で確認し、Clineのドキュメントが勧めるようにタスクを絞ってください。"
+          },
+          {
+            "q": "ローカルモデルならコードは非公開のままですか？",
+            "a": "プロンプトは自分のマシン上のOllamaサーバーに送られるため、この経路ではモデル提供元には送信されません。ただしエディタ拡張には独自のクラウド機能やテレメトリがある場合があります。社外秘のコードを使う前に、各ツールの設定とプライバシー文書を読んでください。"
+          },
+          {
+            "q": "ローカルモデルはクラウドのコーディングアシスタントの代わりになりますか？",
+            "a": "タスク、モデル、ハードウェアによります。本ページには決め手となるベンチマーク比較はありません。ローカル構成はモデル提供元へのプロンプト送信を避けられますが、ハードウェアに制約されます。自分のリポジトリの代表的なタスクで試して比較してください。"
+          },
+          {
+            "q": "Ollamaをネットワークに公開しても安全ですか？",
+            "a": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[ローカルLLM向けの最適なAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) — Cursor、Continueなどのエディタツールを比較。",
+          "[ローカルAIコードレビューとCodeRabbit](/ja/local-llms/local-ai-code-review-vs-coderabbit) — セルフホストのレビューパイプラインとSaaSレビューボットの比較。",
+          "[VS CodeとCursorでローカルLLMを使う](/ja/local-llms/local-llms-with-vscode-cursor) — 両エディタの設定ガイド。",
+          "[ローカルモデルのプロンプト設計](/ja/local-llms/prompt-engineering-for-local-models) — テンプレート、サンプリング、構造化出力。",
+          "[コーディング向けの最適なローカルLLM](/ja/local-llms/best-local-llms-for-coding) — コーディング向けモデルの比較。",
+          "[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — GPUとメモリの要件。",
+          "[コード検索のためのローカルRAG](/ja/local-llms/local-rag-2026) — 既存コードを意味で検索する。",
+          "[企業向けプライベートローカルAI](/ja/local-llms/private-local-ai-for-business) — 導入とコンプライアンス。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "出典",
+        "items": [
+          "[Ollama: API認証](https://docs.ollama.com/api/authentication) — API認証 — ローカルAPIは認証を要求しません。",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — モデルカード — ライセンス。",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — モデルカード — ライセンス。",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — タグ、ダウンロードサイズ、コンテキストウィンドウ。",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — タグ、サイズ、コンテキストウィンドウ。",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — タグ、サイズ、コンテキスト、機能。",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — ライセンス、パラメータ数、コンテキスト長。",
+          "[Ollama context length](https://docs.ollama.com/context-length) — VRAM別の既定コンテキストと`OLLAMA_CONTEXT_LENGTH`。",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — config.yamlのフィールドとロール。",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — Ollamaプロバイダーの設定とコンテキストの助言。",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollamaの設定と2kコンテキストの警告。",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — アーカイブバナーと終了のお知らせ。",
+          "GitHub API（2026年12月11日取得）：[continuedev/continue](https://github.com/continuedev/continue)、[cline/cline](https://github.com/cline/cline)、[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)、[anomalyco/opencode](https://github.com/anomalyco/opencode)、[Aider-AI/aider](https://github.com/Aider-AI/aider)、[RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)の最新リリースと最終push。"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "ローカルLLMでコーディング2026：モデルとエディタ",
+      "description": "ローカルLLMでコーディング：Ollamaのモデル、Continue・Cline・Aiderの設定、各ツールの最終更新日、コード生成・レビュー・テストのプロンプトを解説。",
+      "url": "https://www.promptquorum.com/ja/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "ja",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "ローカルAIコーディングアシスタント"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollamaのコーディングモデル"
+        },
+        {
+          "@type": "Thing",
+          "name": "ContinueとOllamaの設定"
+        },
+        {
+          "@type": "Thing",
+          "name": "ClineとOllamaの設定"
+        },
+        {
+          "@type": "Thing",
+          "name": "ローカルでのコードレビューとテスト生成"
+        }
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LLMs Locais para Fluxos de Trabalho de Programação 2026: Kimi K2.6, SWE-Bench',
-        'description': 'Kimi K2.6: 58,6 SWE-Bench Pro. Qwen3.8-27B: 61,7% SWE-bench. Benchmarks, integração VS Code e fluxos de trabalho para geração, revisão e teste de código local.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/local-llms-for-coding-workflows',
-        'inLanguage': 'pt-BR',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      sections: {
-        tldr: {
-          id: 'tldr',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'O Kimi K2.6 (58,6 SWE-Bench Pro, MoE) é o melhor modelo de programação local em julho de 2026, com o Qwen3.8-27B (61,7% SWE-bench) como a melhor alternativa densa -- ambos rodam localmente via Ollama para geração, revisão e testes de código privados.' },
-            { type: 'plain-terms', text: 'Você pode usar modelos de IA abertos e gratuitos rodando no seu próprio computador para ajudar a escrever, revisar e testar código -- parecido com o GitHub Copilot, mas seu código nunca sai da sua máquina e não há mensalidade. É um pouco mais lento que ferramentas na nuvem, mas funciona bem para código repetitivo, revisão de código e escrita de testes.' },
-          ],
-          items: [
-            'Kimi K2.6: 58,6 SWE-Bench Pro. MoE. Melhor modelo de programação local em geral. `ollama run kimi-k2.6`.',
-            'Qwen3.8-27B: 61,7% SWE-bench. 22 GB de VRAM. Melhor modelo denso. `ollama run qwen3.8:27b`.',
-            'Devstral Small 24B: melhor para programação agêntica multiarquivo. 16 GB de VRAM. `ollama run devstral-small:24b`.',
-            'Codestral 22B: melhor para autocompletar no IDE (FIM). 14 GB de VRAM. `ollama run codestral:22b`.',
-            'Qwen3 8B: ~76% HumanEval (legado). 5 GB de VRAM. Melhor opção para a faixa de 8 GB. `ollama run qwen3:8b`.',
-            'Velocidade: 2–5 s por resposta nos modelos maiores; menos de 2 s para autocompletar FIM. O código nunca sai da sua máquina — conformidade com a LGPD por padrão.',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        faqSection: {
-          id: 'faq',
-          title: 'Perguntas frequentes',
-          faqs: [
-            { q: 'Qual é o melhor LLM local para programação em 2026?', a: 'Em julho de 2026: Kimi K2.6 (58,6 SWE-Bench Pro, MoE) para máxima precisão. Qwen3.8-27B (61,7% SWE-bench) para a melhor qualidade entre modelos densos em 22 GB de VRAM. Devstral Small 24B para programação agêntica multiarquivo. Codestral 22B para autocompletar no IDE. Qwen3 8B para 8 GB de VRAM.' },
-            { q: 'Qual é a pontuação do Qwen3 no HumanEval para programação?', a: 'Qwen3 8B pontua aproximadamente 76% no HumanEval (benchmark legado). Qwen2.5-Coder 32B pontua 87% no HumanEval. Em 2026, o SWE-bench substituiu o HumanEval como benchmark principal — Qwen3.8-27B pontua 61,7% no SWE-bench, Kimi K2.6 pontua 58,6 no SWE-Bench Pro.' },
-            { q: 'Como o Kimi K2.6 se compara ao GitHub Copilot?', a: 'Kimi K2.6 pontua 58,6 no SWE-Bench Pro, competitivo com vários modelos de nuvem de ponta na resolução de problemas do mundo real. Velocidade: local é 2-5 segundos vs. ~300ms do Copilot. Privacidade: local mantém o código no dispositivo. Custo: local $0/mês após o hardware; Copilot $228/ano.' },
-            { q: 'Posso usar um LLM de programação local no VS Code?', a: 'Sim — instale o Continue.dev (gratuito, código aberto). Configure para conectar ao Ollama em localhost:11434. Tab ou Ctrl+Shift+\\\\ ativa as sugestões. Funciona com Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B e todos os modelos Ollama.' },
-            { q: 'O Copilot ou um LLM local é melhor para uma base de código proprietária?', a: 'LLM local. Com o Copilot, o código é enviado para servidores da Microsoft/OpenAI. O local mantém o código no dispositivo. Para setores regulados (finanças, saúde, defesa), o local é a única opção compatível.' },
-            { q: 'Quanta VRAM eu preciso para um LLM de programação local?', a: 'Mínimo: 5 GB para Qwen3 8B. Recomendado: 16 GB para Devstral Small 24B ou Qwen3.8-27B. Premium: 20+ GB para Kimi K2.6 quantizado. RTX 4060 Ti (8 GB) executa Qwen3 8B. RTX 4070/4070 Ti (12-16 GB) executa Devstral Small 24B ou Codestral 22B.' },
-            { q: 'O LLM de programação local suporta autocompletar como o Copilot?', a: 'Sim — via editor Continue.dev ou Cursor. Ambos suportam fill-in-the-middle (FIM), em que o modelo vê o código acima/abaixo do cursor. Codestral 22B e Qwen3 8B suportam FIM nativamente. Resposta: menos de 2 segundos na GPU vs. 200-300ms do Copilot.' },
-            { q: 'Posso fazer fine-tuning de um modelo de programação na minha base de código?', a: 'Sim — use LoRA/QLoRA com Unsloth. Prepare 500+ exemplos em formato de instrução. O fine-tuning do Qwen3 8B leva 1-2 horas em 8 GB de VRAM. Ganho típico de precisão: 10-15%.' },
-            { q: 'Qual LLM de programação suporta mais linguagens de programação?', a: 'Qwen3.8-27B e Kimi K2.6 suportam mais de 90 linguagens: Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B e Codestral 22B são mais fortes em Python, JavaScript, TypeScript, Go, Rust.' },
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
         },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Ollamaでローカルのコーディングアシスタントを構築する開発者"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Qual é o melhor LLM local para programação em 2026?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Em julho de 2026: Kimi K2.6 (58,6 SWE-Bench Pro, MoE) para máxima precisão. Qwen3.8-27B (61,7% SWE-bench) para a melhor qualidade entre modelos densos em 22 GB de VRAM. Devstral Small 24B para programação agêntica multiarquivo. Codestral 22B para autocompletar no IDE. Qwen3 8B para 8 GB de VRAM.' } },
-          { '@type': 'Question', 'name': 'Qual é a pontuação do Qwen3 no HumanEval para programação?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3 8B pontua aproximadamente 76% no HumanEval (benchmark legado). Qwen2.5-Coder 32B pontua 87% no HumanEval. Em 2026, o SWE-bench substituiu o HumanEval como benchmark principal — Qwen3.8-27B pontua 61,7% no SWE-bench, Kimi K2.6 pontua 58,6 no SWE-Bench Pro.' } },
-          { '@type': 'Question', 'name': 'Como o Kimi K2.6 se compara ao GitHub Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kimi K2.6 pontua 58,6 no SWE-Bench Pro, competitivo com vários modelos de nuvem de ponta na resolução de problemas do mundo real. Velocidade: local é 2-5 segundos vs. ~300ms do Copilot. Privacidade: local mantém o código no dispositivo. Custo: local $0/mês após o hardware; Copilot $228/ano.' } },
-          { '@type': 'Question', 'name': 'Posso usar um LLM de programação local no VS Code?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim — instale o Continue.dev (gratuito, código aberto). Configure para conectar ao Ollama em localhost:11434. Tab ou Ctrl+Shift+\\\\ ativa as sugestões. Funciona com Kimi K2.6, Qwen3.8-27B, Devstral Small 24B, Codestral 22B, Qwen3 8B e todos os modelos Ollama.' } },
-          { '@type': 'Question', 'name': 'O Copilot ou um LLM local é melhor para uma base de código proprietária?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'LLM local. Com o Copilot, o código é enviado para servidores da Microsoft/OpenAI. O local mantém o código no dispositivo. Para setores regulados (finanças, saúde, defesa), o local é a única opção compatível.' } },
-          { '@type': 'Question', 'name': 'Quanta VRAM eu preciso para um LLM de programação local?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Mínimo: 5 GB para Qwen3 8B. Recomendado: 16 GB para Devstral Small 24B ou Qwen3.8-27B. Premium: 20+ GB para Kimi K2.6 quantizado. RTX 4060 Ti (8 GB) executa Qwen3 8B. RTX 4070/4070 Ti (12-16 GB) executa Devstral Small 24B ou Codestral 22B.' } },
-          { '@type': 'Question', 'name': 'O LLM de programação local suporta autocompletar como o Copilot?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim — via editor Continue.dev ou Cursor. Ambos suportam fill-in-the-middle (FIM), em que o modelo vê o código acima/abaixo do cursor. Codestral 22B e Qwen3 8B suportam FIM nativamente. Resposta: menos de 2 segundos na GPU vs. 200-300ms do Copilot.' } },
-          { '@type': 'Question', 'name': 'Posso fazer fine-tuning de um modelo de programação na minha base de código?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim — use LoRA/QLoRA com Unsloth. Prepare 500+ exemplos em formato de instrução. O fine-tuning do Qwen3 8B leva 1-2 horas em 8 GB de VRAM. Ganho típico de precisão: 10-15%.' } },
-          { '@type': 'Question', 'name': 'Qual LLM de programação suporta mais linguagens de programação?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Qwen3.8-27B e Kimi K2.6 suportam mais de 90 linguagens: Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby. Devstral Small 24B e Codestral 22B são mais fortes em Python, JavaScript, TypeScript, Go, Rust.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Melhores LLMs de Programação Local por Pontuação SWE-bench e HumanEval 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58,6 SWE-Bench Pro. MoE (32B ativos / 1T total). Licença MIT modificada. Melhor modelo de programação local. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61,7% SWE-bench. 24 GB VRAM. Melhor modelo denso (não MoE). ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': 'Melhor para programação agêntica (edições multiarquivo, loops de depuração). 16 GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'Otimizado com FIM para autocompletar no IDE. 14 GB VRAM. Melhor alternativa local ao Copilot para o Continue.dev. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval (legado). 5 GB VRAM. Melhor para a faixa de 8 GB de VRAM. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'Modelo de pesos abertos da OpenAI, 21B total / 3,6B ativos MoE, raciocínio ajustável. Alternativa para 16 GB de VRAM. ollama run gpt-oss:20b' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "コーディングにはどのローカルLLMを使うべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollamaライブラリには、ローカルの選択肢としてQwen3-Coder 30B、gpt-oss 20B、Devstral Small 2 24Bが載っています（上の表を参照）。本ページはベンチマークを実施していないため順位付けをしません。必要なコンテキストでメモリに収まる最大のものを選び、自分のリポジトリの実際のタスクで試してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollamaにはどのエディタツールを使うべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue、Cline、Kilo Code、OpenCodeは今回の確認の直前1週間以内に更新されています。Continue、Cline、AiderはOllamaの設定方法を文書化しています（Continue：`provider: ollama`、Cline：Ollamaプロバイダーと`http://localhost:11434`、Aider：`ollama_chat/<model>`）。エディタ拡張かターミナルかなど作業スタイルで選び、先に最終更新日を確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Roo Codeはまだ保守されていますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。GitHubリポジトリは2026年5月15日にオーナーによってアーカイブされ、READMEには拡張機能が終了したと記載されています。READMEは代替としてコミュニティ製フォークのZooCodeとClineを挙げています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aiderはまだ保守されていますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GitHubでの最終pushは2026年5月22日、最新リリースv0.86.0は2025年8月9日付けです。6か月以上更新がないため保守されていない可能性があります。依存する前にリポジトリを確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "コーディングエージェントにはどれくらいのコンテキストが必要ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "単一の数値はありません。エージェントツールは毎回ファイル内容と履歴を送ります。Ollamaの既定はVRAMで決まり（24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256k）、Aiderのドキュメントは2kの既定を述べているため情報源が食い違います。`OLLAMA_CONTEXT_LENGTH`を設定し、`ollama ps`で確認し、Clineのドキュメントが勧めるようにタスクを絞ってください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ローカルモデルならコードは非公開のままですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "プロンプトは自分のマシン上のOllamaサーバーに送られるため、この経路ではモデル提供元には送信されません。ただしエディタ拡張には独自のクラウド機能やテレメトリがある場合があります。社外秘のコードを使う前に、各ツールの設定とプライバシー文書を読んでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ローカルモデルはクラウドのコーディングアシスタントの代わりになりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "タスク、モデル、ハードウェアによります。本ページには決め手となるベンチマーク比較はありません。ローカル構成はモデル提供元へのプロンプト送信を避けられますが、ハードウェアに制約されます。自分のリポジトリの代表的なタスクで試して比較してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollamaをネットワークに公開しても安全ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "OllamaとContinueでローカルのコーディングモデルを動かす方法",
+      "inLanguage": "ja",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "コーディングモデルをダウンロードする",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "より大きなコンテキストでOllamaを起動する",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "割り当てコンテキストとGPU使用を確認する",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Continueのconfig.yamlにモデルを追加する",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  zh: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-zh.webp",
+    "title": "本地LLM编程2026：Ollama模型、编辑器与工作流程指南",
+    "seoTitle": "本地LLM编程2026：Ollama模型、编辑器与工作流程指南",
+    "intro": "本地编程助手由两部分组成：在你自己电脑上运行的模型，以及把代码和提示词发给它的编辑器工具。本指南列出Ollama中可用的编程模型，说明如何连接Continue、Cline和Aider，指出这些工具是否仍在更新，并介绍代码生成、代码审查和测试的提示词。文中没有基准测试分数，因为我们没有做过测试。",
+    "metaDescription": "本地LLM编程：Ollama中的模型、Continue、Cline和Aider的配置、各工具的最近更新日期，以及代码生成、审查和测试的提示词，并说明哪些工具已停止维护或可能无人维护。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**本地编程环境由Ollama提供的编程模型与Continue或Cline等编辑器工具组成，并需要你有意设置上下文窗口。依赖某个工具之前先查看它的最近更新：Aider自2026年5月22日起没有更新，Roo Code已于2026年5月15日停止运营。**",
+    "audience": "使用Ollama搭建本地编程助手的开发者",
+    "readTime": "阅读约9分钟",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "核心要点",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "可以在本地用哪些模型编程？",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "使用Ollama进行本地设置",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "用Continue接入编辑器",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "智能体工具及其更新状态",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "代码生成",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "代码审查",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "测试生成",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "#faq"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "来源",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "警告：Aider自2026年5月22日起没有更新（超过六个月），可能已无人维护；依赖前请先查看其仓库。Roo Code的仓库已于2026年5月15日被所有者归档，其README称该扩展已停止运营。"
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "本地编程环境由Ollama提供的编程模型与Continue或Cline等编辑器工具组成，有意设置上下文窗口，并核对每个工具的最近更新。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "简单说：你在自己的电脑上运行AI模型，编辑器里的插件与它对话。它可以起草代码、审查代码、编写测试，但结果仍需你自己检查，也要确认插件本身是否还有人维护。"
+          }
+        ],
+        "items": [
+          "**模型：** Ollama库列出了Qwen3-Coder 30B（下载19 GB，上下文256K）、gpt-oss 20B（14 GB，128K）和Devstral Small 2 24B（15 GB，384K）。下载大小不等于运行时所需的内存。",
+          "**工具：** Continue、Cline、Kilo Code和OpenCode在本次核查前几天内均有更新（2026年12月9日至2026年12月11日）。Aider自2026年5月22日起没有更新；Roo Code已于2026年5月15日停止运营。",
+          "**上下文：** 智能体工具每次请求都会发送文件内容和历史记录。请设置`OLLAMA_CONTEXT_LENGTH`，并用`ollama ps`确认已分配的大小。",
+          "**隐私：** 提示词发送到你本机的Ollama服务器，但编辑器扩展可能有自己的云功能或遥测。使用专有代码之前，请检查各工具的设置。",
+          "**审查：** 把生成的代码当作任何一份贡献：阅读、运行测试，不要不看就合并。本页不发布自己的基准测试分数。"
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "可以在本地用哪些模型编程？",
+        "content": [
+          "**Ollama库列出了多个可在本地运行的编程模型；下面三个是本页对照其库页面核实过的。** 三者都标注了工具调用支持，Cline等智能体工具会用到。",
+          "本页不对它们排名。我们没有做基准测试，之前的SWE-bench和HumanEval数字因没有对应的带日期的一手来源而被移除。请选择在所需上下文下内存放得下的最大模型，并在你自己仓库的真实任务上试用。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "说明：“下载”是Ollama库页面显示的文件大小，不是运行时所需的内存。更大的上下文窗口会占用更多内存（Ollama的上下文长度文档）。许可证取自Hugging Face模型卡片（Qwen3-Coder-30B-A3B-Instruct、gpt-oss、Devstral Small 2），而非Ollama库页面。Apache-2.0在其条件下允许使用、修改和分发，请针对你的情况阅读许可证文本。"
+          }
+        ],
+        "rows": [
+          {
+            "模型": "Qwen3-Coder 30B-A3B",
+            "Ollama标签": "`qwen3-coder:30b`",
+            "下载": "19 GB",
+            "上下文": "256K",
+            "许可证": "Apache-2.0"
+          },
+          {
+            "模型": "gpt-oss 20B",
+            "Ollama标签": "`gpt-oss:20b`",
+            "下载": "14 GB",
+            "上下文": "128K",
+            "许可证": "Apache-2.0"
+          },
+          {
+            "模型": "Devstral Small 2 (24B)",
+            "Ollama标签": "`devstral-small-2:24b`",
+            "下载": "15 GB",
+            "上下文": "384K",
+            "许可证": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "模型",
+          "Ollama标签",
+          "下载",
+          "上下文",
+          "许可证"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "如何用Ollama运行编程模型？",
+        "content": [
+          "**拉取模型，用你选定的上下文长度启动服务器，并用`ollama ps`检查结果。** Ollama文档称其默认上下文取决于显存（低于24 GiB为4k，24至48 GiB为32k，48 GiB及以上为256k），并可用`OLLAMA_CONTEXT_LENGTH`修改；Aider文档则描述2k的默认值，来源互相冲突，请核实实际值。",
+          "如果使用Ollama桌面应用，请用其设置中的滑块设置上下文长度，而不是`ollama serve`。在Windows上用`setx`设置环境变量并重启shell。安装步骤见[如何安装Ollama](/zh/local-llms/how-to-install-ollama)。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "警告：没有额外保护时，不要把服务器绑定到`0.0.0.0`或开放其端口。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），任何能访问该端口的人都可以使用你的模型；请使用防火墙或带认证的反向代理。"
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "如何把Continue连接到Ollama？",
+        "content": [
+          "**在Continue的`config.yaml`中添加一个Ollama模型，指定`provider: ollama`和模型标签。** Continue的配置参考列出了角色`chat`、`autocomplete`、`embed`、`rerank`、`edit`、`apply`和`summarize`；默认角色是`chat`、`edit`、`apply`和`summarize`。",
+          "对于Tab自动补全，只有当模型卡说明支持fill-in-the-middle时，才给模型分配`autocomplete`角色；本页没有对上述模型核实这一点。Cursor和VS Code的细节见[在VS Code和Cursor中使用本地LLM](/zh/local-llms/local-llms-with-vscode-cursor)。"
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "哪些智能体工具仍在更新？",
+        "content": [
+          "**Continue、Cline、Kilo Code和OpenCode在本次核查前一周内都有更新；Aider和Roo Code没有。** 日期取GitHub最新发布与最后一次推送中较新的一个，于2026年12月11日通过GitHub API读取。Aider最新发布v0.86.0的日期是2025年8月9日。",
+          "“过时”指上游超过三个月没有更新；Aider和Roo Code都已超过六个月。"
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "警告：Aider自2026年5月22日起没有更新（超过六个月），可能已无人维护；依赖前请先查看其仓库。Roo Code的仓库已于2026年5月15日被所有者归档，其README称该扩展已停止运营。"
+          }
+        ],
+        "rows": [
+          {
+            "工具": "[Continue](https://github.com/continuedev/continue)",
+            "上游最近更新": "2026年12月9日",
+            "状态": "活跃；Apache-2.0"
+          },
+          {
+            "工具": "[Cline](https://github.com/cline/cline)",
+            "上游最近更新": "2026年12月11日",
+            "状态": "活跃；Apache-2.0"
+          },
+          {
+            "工具": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "上游最近更新": "2026年12月11日",
+            "状态": "活跃；MIT"
+          },
+          {
+            "工具": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "上游最近更新": "2026年12月11日",
+            "状态": "活跃；MIT"
+          },
+          {
+            "工具": "[Aider](https://github.com/Aider-AI/aider)",
+            "上游最近更新": "2026年5月22日",
+            "状态": "警告：6个月以上无更新"
+          },
+          {
+            "工具": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "上游最近更新": "2026年5月15日",
+            "状态": "已归档；扩展已停止"
+          }
+        ],
+        "columns": [
+          "工具",
+          "上游最近更新",
+          "状态"
+        ],
+        "items": [
+          "**Cline：** 在Cline设置中选择Ollama提供方，把基础URL设为`http://localhost:11434`并选择模型。其文档建议启用“Use Compact Prompt”，保持任务聚焦，并在上下文变大时开始新任务。",
+          "**Aider（见上方警告）：** 导出`OLLAMA_API_BASE=http://127.0.0.1:11434`，然后运行`aider --model ollama_chat/qwen3-coder:30b`。其文档推荐`ollama_chat/`前缀，并在Ollama一侧设置更大的上下文。",
+          "**Roo Code：** 其README列出社区分支ZooCode和Cline作为替代。本页没有评测ZooCode。"
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "如何用本地模型生成代码？",
+        "content": [
+          "**给模型函数签名、类型、docstring和一个示例，并说明你想要的输出。** 带有输出格式说明的简短具体的提示词，比开放式请求更容易检查。措辞、采样和模板见[本地模型的提示词工程](/zh/local-llms/prompt-engineering-for-local-models)。"
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "要点：带有输入输出示例的函数签名，比一段文字描述更能说明问题。"
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "较弱的提示词",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "更好的提示词",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "如何用本地模型审查代码？",
+        "content": [
+          "**粘贴diff或函数，并提出具体的检查项：缺陷、错误处理、安全问题、命名。** 模型只能看到你提供的内容，因此请附上周边的类型和预期行为。"
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "警告：审查代码片段的模型看不到你的整个系统。把它当作linter、测试和人工审查之外的额外一双眼睛，而不是替代。"
+          }
+        ],
+        "items": [
+          "提示词：“审查这个函数的缺陷、未处理的错误和安全问题。列出每个发现，并给出行号和修复建议。”",
+          "让模型以列表形式给出发现，便于逐条对照代码检查。",
+          "亲自验证每一处建议的修改；模型可能报告并不存在的问题。"
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "如何用本地模型生成测试？",
+        "content": [
+          "**提供函数，并要求用你的框架写测试，点明用例：正常、边界和错误情况。** 运行生成的测试并阅读它们：一个永远通过的测试什么也证明不了。示例请求：“为这个函数写pytest测试：三个正常用例、三个边界用例、两个错误用例。”"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "最佳实践：在修改代码前后运行测试，并确认故意破坏函数时至少有一个生成的测试会失败。"
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "本地编程环境有哪些常见错误？",
+        "items": [
+          "**依赖无人维护的工具。** 采用工具前先查看上游最近更新；Aider和Roo Code已在上文标出。",
+          "**智能体工作使用默认上下文。** 智能体会发送大量文件；请设置`OLLAMA_CONTEXT_LENGTH`并检查`ollama ps`。",
+          "**不看就合并生成的代码。** 先审查并运行测试。",
+          "**仅凭模型就假定隐私无忧。** 模型在本地运行，但编辑器工具的扩展、遥测或云选项仍可能发送数据；请检查设置。",
+          "**把Ollama暴露到网络。** Ollama的本地API不要求认证；请保持在localhost或加以保护。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "编程应该用哪个本地LLM？",
+            "a": "Ollama库列出Qwen3-Coder 30B、gpt-oss 20B和Devstral Small 2 24B作为本地选项（见上表）。本页没有做基准测试，因此不排名。请选择在所需上下文下内存放得下的最大模型，并在你仓库的真实任务上试用。"
+          },
+          {
+            "q": "配合Ollama应该用哪个编辑器工具？",
+            "a": "Continue、Cline、Kilo Code和OpenCode在本次核查前一周内都有更新。Continue、Cline和Aider都有Ollama的配置文档（Continue：`provider: ollama`；Cline：Ollama提供方与`http://localhost:11434`；Aider：`ollama_chat/<model>`）。请按工作方式选择，例如编辑器扩展或终端，并先查看最近更新日期。"
+          },
+          {
+            "q": "Roo Code还有人维护吗？",
+            "a": "没有。其GitHub仓库已于2026年5月15日被所有者归档，README称该扩展已停止运营。README列出社区分支ZooCode和Cline作为替代。"
+          },
+          {
+            "q": "Aider还有人维护吗？",
+            "a": "其GitHub最后一次推送是2026年5月22日，最新发布v0.86.0的日期是2025年8月9日。已超过六个月没有更新，因此可能已无人维护；依赖前请先查看仓库。"
+          },
+          {
+            "q": "编程智能体需要多少上下文？",
+            "a": "没有单一数字。智能体工具每次请求都会发送文件内容和历史记录。Ollama的默认值取决于显存（低于24 GiB为4k，24至48 GiB为32k，48 GiB及以上为256k），而Aider文档描述的是2k默认值，来源互相冲突。请设置`OLLAMA_CONTEXT_LENGTH`，用`ollama ps`核实，并按Cline文档的建议保持任务聚焦。"
+          },
+          {
+            "q": "用本地模型，我的代码会保持私密吗？",
+            "a": "提示词发送到你本机的Ollama服务器，因此这条路径不会把它们发给模型提供方。但编辑器扩展可能有自己的云功能或遥测；使用专有代码前，请阅读各工具的设置和隐私文档。"
+          },
+          {
+            "q": "本地模型能取代云端编程助手吗？",
+            "a": "这取决于任务、模型和你的硬件，本页没有可以下结论的基准对比。本地方案避免把提示词发给模型提供方，但受你的硬件限制；请在你仓库的代表性任务上试用并比较。"
+          },
+          {
+            "q": "把Ollama暴露到网络安全吗？",
+            "a": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[适合本地LLM的最佳AI编程助手](/zh/local-llms/best-ai-coding-assistant-local-llm) — 比较Cursor、Continue等编辑器工具。",
+          "[本地AI代码审查与CodeRabbit](/zh/local-llms/local-ai-code-review-vs-coderabbit) — 自托管审查流程与SaaS审查机器人的对比。",
+          "[在VS Code和Cursor中使用本地LLM](/zh/local-llms/local-llms-with-vscode-cursor) — 两个编辑器的设置指南。",
+          "[本地模型的提示词工程](/zh/local-llms/prompt-engineering-for-local-models) — 模板、采样与结构化输出。",
+          "[适合编程的最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) — 编程模型对比。",
+          "[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — GPU与内存要求。",
+          "[用于代码搜索的本地RAG](/zh/local-llms/local-rag-2026) — 按语义搜索现有代码。",
+          "[企业私有本地AI](/zh/local-llms/private-local-ai-for-business) — 部署与合规。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "[Ollama：API认证](https://docs.ollama.com/api/authentication) — API认证 — 本地API不要求认证。",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — 模型卡片 — 许可证。",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — 模型卡片 — 许可证。",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — 标签、下载大小和上下文窗口。",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — 标签、大小和上下文窗口。",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — 标签、大小、上下文和功能。",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 许可证、参数量和上下文长度。",
+          "[Ollama context length](https://docs.ollama.com/context-length) — 按显存划分的默认上下文与`OLLAMA_CONTEXT_LENGTH`。",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml字段与角色。",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — Ollama提供方设置与上下文建议。",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollama设置与2k上下文警告。",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — 归档横幅与停止运营说明。",
+          "GitHub API（2026年12月11日读取）：[continuedev/continue](https://github.com/continuedev/continue)、[cline/cline](https://github.com/cline/cline)、[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)、[anomalyco/opencode](https://github.com/anomalyco/opencode)、[Aider-AI/aider](https://github.com/Aider-AI/aider)和[RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)的最新发布与最后一次推送。"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "本地LLM编程2026：Ollama模型、编辑器与工作流程指南",
+      "description": "本地LLM编程：Ollama中的模型、Continue、Cline和Aider的配置、各工具的最近更新日期，以及代码生成、审查和测试的提示词，并说明哪些工具已停止维护或可能无人维护。",
+      "url": "https://www.promptquorum.com/zh/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "zh",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "本地AI编程助手"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama编程模型"
+        },
+        {
+          "@type": "Thing",
+          "name": "Continue与Ollama配置"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cline与Ollama配置"
+        },
+        {
+          "@type": "Thing",
+          "name": "本地代码审查与测试生成"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "使用Ollama搭建本地编程助手的开发者"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "zh",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "编程应该用哪个本地LLM？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama库列出Qwen3-Coder 30B、gpt-oss 20B和Devstral Small 2 24B作为本地选项（见上表）。本页没有做基准测试，因此不排名。请选择在所需上下文下内存放得下的最大模型，并在你仓库的真实任务上试用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "配合Ollama应该用哪个编辑器工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue、Cline、Kilo Code和OpenCode在本次核查前一周内都有更新。Continue、Cline和Aider都有Ollama的配置文档（Continue：`provider: ollama`；Cline：Ollama提供方与`http://localhost:11434`；Aider：`ollama_chat/<model>`）。请按工作方式选择，例如编辑器扩展或终端，并先查看最近更新日期。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Roo Code还有人维护吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有。其GitHub仓库已于2026年5月15日被所有者归档，README称该扩展已停止运营。README列出社区分支ZooCode和Cline作为替代。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aider还有人维护吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "其GitHub最后一次推送是2026年5月22日，最新发布v0.86.0的日期是2025年8月9日。已超过六个月没有更新，因此可能已无人维护；依赖前请先查看仓库。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "编程智能体需要多少上下文？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有单一数字。智能体工具每次请求都会发送文件内容和历史记录。Ollama的默认值取决于显存（低于24 GiB为4k，24至48 GiB为32k，48 GiB及以上为256k），而Aider文档描述的是2k默认值，来源互相冲突。请设置`OLLAMA_CONTEXT_LENGTH`，用`ollama ps`核实，并按Cline文档的建议保持任务聚焦。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用本地模型，我的代码会保持私密吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "提示词发送到你本机的Ollama服务器，因此这条路径不会把它们发给模型提供方。但编辑器扩展可能有自己的云功能或遥测；使用专有代码前，请阅读各工具的设置和隐私文档。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "本地模型能取代云端编程助手吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这取决于任务、模型和你的硬件，本页没有可以下结论的基准对比。本地方案避免把提示词发给模型提供方，但受你的硬件限制；请在你仓库的代表性任务上试用并比较。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把Ollama暴露到网络安全吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "如何用Ollama和Continue运行本地编程模型",
+      "inLanguage": "zh",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "下载编程模型",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "以更大的上下文窗口启动Ollama",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "检查已分配的上下文和GPU使用",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "把模型添加到Continue的config.yaml",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  es: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-es.webp",
+    "title": "LLMs locales para programar 2026: modelos y editores",
+    "seoTitle": "LLMs locales para programar 2026: modelos y editores",
+    "intro": "Un asistente de código local es un modelo que se ejecuta en tu propio ordenador más una herramienta del editor que le envía tu código y tus prompts. Esta guía enumera modelos de código disponibles en Ollama, muestra cómo conectar Continue, Cline y Aider, indica cuáles de estas herramientas siguen recibiendo actualizaciones y cubre prompts para generar código, revisarlo y crear pruebas. No incluye puntuaciones de benchmarks porque no ejecutamos ninguno.",
+    "metaDescription": "LLMs locales para programar: modelos en Ollama, configuración con Continue, Cline y Aider, última actualización por herramienta y prompts para código.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Una configuración de código local combina un modelo capaz de programar, servido por Ollama, con una herramienta de editor como Continue o Cline, y necesita una ventana de contexto fijada a propósito. Comprueba la última actualización de cada herramienta antes de basarte en ella: Aider no recibe actualizaciones desde el 22 may 2026 y Roo Code se cerró el 15 may 2026.**",
+    "audience": "Desarrolladores que configuran un asistente de código local con Ollama",
+    "readTime": "9 min de lectura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "Puntos clave",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "¿Qué modelos puedes ejecutar para programar?",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Configuración local con Ollama",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Integración con el editor mediante Continue",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "Herramientas de agente y estado de actualización",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "Generación de código",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "Revisión de código",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "Generación de pruebas",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Advertencia: Aider no recibe ninguna actualización desde el 22 may 2026 (más de seis meses), así que puede estar sin mantenimiento; revisa su repositorio antes de depender de él. El repositorio de Roo Code fue archivado por su propietario el 15 may 2026 y su README indica que la extensión se cerró."
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Una configuración de código local combina un modelo capaz de programar, servido por Ollama, con una herramienta de editor como Continue o Cline, con la ventana de contexto fijada a propósito y la última actualización de cada herramienta comprobada."
+          },
+          {
+            "type": "plain-terms",
+            "text": "En palabras sencillas: ejecutas un modelo de IA en tu propio ordenador y un complemento de tu editor habla con él. Puede redactar código, revisarlo y escribir pruebas, pero tú sigues revisando el resultado, y conviene comprobar que el propio complemento aún tiene mantenimiento."
+          }
+        ],
+        "items": [
+          "**Modelos:** la biblioteca de Ollama lista Qwen3-Coder 30B (descarga de 19 GB, contexto 256K), gpt-oss 20B (14 GB, 128K) y Devstral Small 2 24B (15 GB, 384K). El tamaño de descarga no es la memoria que necesitas mientras el modelo se ejecuta.",
+          "**Herramientas:** Continue, Cline, Kilo Code y OpenCode se actualizaron en los días previos a esta comprobación (del 9 dic 2026 al 11 dic 2026). Aider no recibe actualizaciones desde el 22 may 2026; Roo Code se cerró el 15 may 2026.",
+          "**Contexto:** las herramientas de agente envían contenido de archivos e historial con cada petición. Define `OLLAMA_CONTEXT_LENGTH` y confirma el tamaño asignado con `ollama ps`.",
+          "**Privacidad:** los prompts van al servidor Ollama de tu máquina, pero una extensión del editor puede tener sus propias funciones en la nube o telemetría. Revisa los ajustes de cada herramienta antes de usar código propietario.",
+          "**Revisión:** trata el código generado como cualquier contribución: léelo, ejecuta las pruebas y no lo integres sin leerlo. Esta página no publica puntuaciones de benchmarks propias."
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "¿Qué modelos puedes ejecutar en local para programar?",
+        "content": [
+          "**La biblioteca de Ollama lista varios modelos capaces de programar que se ejecutan en local; los tres de abajo son los que esta página comprobó en sus páginas de la biblioteca.** Los tres indican compatibilidad con llamadas a herramientas, que usan herramientas de agente como Cline.",
+          "Esta página no los clasifica. No ejecutamos ningún benchmark y se retiraron las cifras anteriores de SWE-bench y HumanEval porque no estaban ligadas a una fuente primaria fechada. Elige el modelo más grande que quepa en tu memoria con el contexto que necesitas y pruébalo con una tarea real de tu propio repositorio."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nota: «Descarga» es el tamaño de archivo que muestra la página de la biblioteca de Ollama, no la memoria necesaria en ejecución. Las ventanas de contexto mayores usan más memoria (doc de Ollama sobre longitud de contexto). Las licencias proceden de las fichas de modelo de Hugging Face (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), no de las páginas de la biblioteca de Ollama. Apache-2.0 permite uso, modificación y distribución bajo sus condiciones, así que lee el texto de la licencia para tu caso."
+          }
+        ],
+        "rows": [
+          {
+            "Modelo": "Qwen3-Coder 30B-A3B",
+            "Etiqueta de Ollama": "`qwen3-coder:30b`",
+            "Descarga": "19 GB",
+            "Contexto": "256K",
+            "Licencia": "Apache-2.0"
+          },
+          {
+            "Modelo": "gpt-oss 20B",
+            "Etiqueta de Ollama": "`gpt-oss:20b`",
+            "Descarga": "14 GB",
+            "Contexto": "128K",
+            "Licencia": "Apache-2.0"
+          },
+          {
+            "Modelo": "Devstral Small 2 (24B)",
+            "Etiqueta de Ollama": "`devstral-small-2:24b`",
+            "Descarga": "15 GB",
+            "Contexto": "384K",
+            "Licencia": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "Modelo",
+          "Etiqueta de Ollama",
+          "Descarga",
+          "Contexto",
+          "Licencia"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "¿Cómo ejecutas un modelo de código con Ollama?",
+        "content": [
+          "**Descarga un modelo, inicia el servidor con la longitud de contexto que elijas y comprueba el resultado con `ollama ps`.** La doc de Ollama dice que su contexto por defecto depende de la VRAM (4k por debajo de 24 GiB, 32k de 24 a 48 GiB, 256k desde 48 GiB) y que `OLLAMA_CONTEXT_LENGTH` lo cambia; la doc de Aider describe un valor de 2k, así que las fuentes se contradicen y debes verificar el valor real.",
+          "Si usas la app de escritorio de Ollama, ajusta la longitud de contexto con el control deslizante de sus ajustes en lugar de `ollama serve`. En Windows, define la variable de entorno con `setx` y reinicia el shell. Los pasos de instalación están en [cómo instalar Ollama](/es/local-llms/how-to-install-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Advertencia: no enlaces el servidor a `0.0.0.0` ni abras su puerto sin protección adicional. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), así que cualquiera que alcance el puerto puede usar tu modelo; usa un cortafuegos o un proxy inverso con autenticación."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "¿Cómo conectas Continue con Ollama?",
+        "content": [
+          "**Añade un modelo de Ollama al `config.yaml` de Continue con `provider: ollama` y la etiqueta del modelo.** La referencia de configuración de Continue lista los roles `chat`, `autocomplete`, `embed`, `rerank`, `edit`, `apply` y `summarize`; los roles por defecto son `chat`, `edit`, `apply` y `summarize`.",
+          "Para el autocompletado con tabulador, asigna el rol `autocomplete` a un modelo solo si su ficha indica compatibilidad con fill-in-the-middle; esta página no lo verificó para los modelos anteriores. Los detalles de Cursor y VS Code están en [LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor)."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "¿Qué herramientas de agente siguen recibiendo actualizaciones?",
+        "content": [
+          "**Continue, Cline, Kilo Code y OpenCode tuvieron actualizaciones en la semana previa a esta comprobación; Aider y Roo Code no.** La fecha es la más reciente entre la última versión de GitHub y el último push, leída en la API de GitHub el 11 dic 2026. La última versión de Aider, v0.86.0, es del 9 ago 2025.",
+          "Obsoleta significa sin actualización upstream desde hace más de tres meses; Aider y Roo Code superan ambos los seis meses."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Advertencia: Aider no recibe ninguna actualización desde el 22 may 2026 (más de seis meses), así que puede estar sin mantenimiento; revisa su repositorio antes de depender de él. El repositorio de Roo Code fue archivado por su propietario el 15 may 2026 y su README indica que la extensión se cerró."
+          }
+        ],
+        "rows": [
+          {
+            "Herramienta": "[Continue](https://github.com/continuedev/continue)",
+            "Última actualización upstream": "9 dic 2026",
+            "Estado": "Activa; Apache-2.0"
+          },
+          {
+            "Herramienta": "[Cline](https://github.com/cline/cline)",
+            "Última actualización upstream": "11 dic 2026",
+            "Estado": "Activa; Apache-2.0"
+          },
+          {
+            "Herramienta": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "Última actualización upstream": "11 dic 2026",
+            "Estado": "Activa; MIT"
+          },
+          {
+            "Herramienta": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "Última actualización upstream": "11 dic 2026",
+            "Estado": "Activa; MIT"
+          },
+          {
+            "Herramienta": "[Aider](https://github.com/Aider-AI/aider)",
+            "Última actualización upstream": "22 may 2026",
+            "Estado": "Aviso: 6+ meses sin actualizar"
+          },
+          {
+            "Herramienta": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "Última actualización upstream": "15 may 2026",
+            "Estado": "Archivada; extensión cerrada"
+          }
+        ],
+        "columns": [
+          "Herramienta",
+          "Última actualización upstream",
+          "Estado"
+        ],
+        "items": [
+          "**Cline:** en los ajustes de Cline elige el proveedor Ollama, pon la URL base `http://localhost:11434` y selecciona el modelo. Su doc sugiere activar «Use Compact Prompt», mantener tareas acotadas y empezar una tarea nueva cuando el contexto crece.",
+          "**Aider (ver la advertencia de arriba):** exporta `OLLAMA_API_BASE=http://127.0.0.1:11434` y ejecuta `aider --model ollama_chat/qwen3-coder:30b`. Su doc recomienda el prefijo `ollama_chat/` y un contexto mayor en el lado de Ollama.",
+          "**Roo Code:** su README cita ZooCode, un fork de la comunidad, y Cline como alternativas. Esta página no ha revisado ZooCode."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "¿Cómo generas código con un modelo local?",
+        "content": [
+          "**Dale al modelo la firma, los tipos, una docstring y un ejemplo, e indica qué salida quieres.** Los prompts cortos y concretos con un formato de salida indicado son más fáciles de comprobar que las peticiones abiertas. Para redacción, sampling y plantillas, consulta [prompt engineering para modelos locales](/es/local-llms/prompt-engineering-for-local-models)."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "Idea clave: una firma de función con un ejemplo de entrada y salida dice más al modelo que un párrafo de texto."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "Prompt débil",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "Mejor prompt",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "¿Cómo revisas código con un modelo local?",
+        "content": [
+          "**Pega el diff o la función y pide comprobaciones concretas: errores, manejo de errores, problemas de seguridad, nombres.** Un modelo solo ve lo que le das; incluye los tipos cercanos y el comportamiento previsto."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Advertencia: un modelo que revisa un fragmento no ve todo tu sistema. Úsalo como un par de ojos extra junto a linters, pruebas y revisión humana, no en su lugar."
+          }
+        ],
+        "items": [
+          "Prompt: «Revisa esta función en busca de errores, fallos sin gestionar y problemas de seguridad. Lista cada hallazgo con la línea y una corrección.»",
+          "Pide los hallazgos en forma de lista para comprobar cada uno contra el código.",
+          "Verifica tú mismo cada cambio sugerido; los modelos pueden señalar problemas que no existen."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "¿Cómo generas pruebas con un modelo local?",
+        "content": [
+          "**Dale la función y pide pruebas en tu framework, nombrando los casos: normales, límite y de error.** Ejecuta las pruebas generadas y léelas: una prueba que siempre pasa no demuestra nada. Ejemplo de petición: «Escribe pruebas pytest para esta función: tres casos normales, tres casos límite, dos casos de error.»"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "Buena práctica: ejecuta las pruebas antes y después de cambiar el código, y comprueba que al menos una prueba generada falla cuando rompes la función a propósito."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "¿Cuáles son los errores comunes en configuraciones de código locales?",
+        "items": [
+          "**Basarse en una herramienta sin mantenimiento.** Comprueba la última actualización upstream antes de adoptar una herramienta; Aider y Roo Code están señaladas arriba.",
+          "**Usar el contexto por defecto en trabajo con agentes.** Los agentes envían muchos archivos; define `OLLAMA_CONTEXT_LENGTH` y comprueba `ollama ps`.",
+          "**Integrar código generado sin leerlo.** Revísalo y ejecuta las pruebas.",
+          "**Dar por hecha la privacidad solo por el modelo.** El modelo se ejecuta en local, pero las extensiones, la telemetría o las opciones en la nube de la herramienta del editor aún pueden enviar datos; revisa los ajustes.",
+          "**Exponer Ollama a la red.** La API local de Ollama no requiere autenticación; mantenlo en localhost o protégelo."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Qué LLM local debo usar para programar?",
+            "a": "La biblioteca de Ollama lista Qwen3-Coder 30B, gpt-oss 20B y Devstral Small 2 24B como opciones locales (ver la tabla de arriba). Esta página no los clasifica porque no ejecutó benchmarks. Elige el más grande que quepa en tu memoria con el contexto necesario y pruébalo con una tarea real de tu repositorio."
+          },
+          {
+            "q": "¿Qué herramienta de editor debo usar con Ollama?",
+            "a": "Continue, Cline, Kilo Code y OpenCode tuvieron actualizaciones en la semana previa a esta comprobación. Continue, Cline y Aider documentan una configuración con Ollama (Continue: `provider: ollama`; Cline: proveedor Ollama con `http://localhost:11434`; Aider: `ollama_chat/<model>`). Elige según tu forma de trabajar, extensión de editor o terminal, y comprueba primero la fecha de la última actualización."
+          },
+          {
+            "q": "¿Roo Code sigue con mantenimiento?",
+            "a": "No. Su repositorio de GitHub fue archivado por el propietario el 15 may 2026 y el README indica que la extensión se cerró. El README cita ZooCode, un fork de la comunidad, y Cline como alternativas."
+          },
+          {
+            "q": "¿Aider sigue con mantenimiento?",
+            "a": "Su último push en GitHub fue el 22 may 2026 y su última versión, v0.86.0, es del 9 ago 2025. Son más de seis meses sin actualización, así que puede estar sin mantenimiento; revisa el repositorio antes de depender de él."
+          },
+          {
+            "q": "¿Cuánto contexto necesitan los agentes de código?",
+            "a": "No hay una cifra única. Las herramientas de agente envían contenido de archivos e historial con cada petición. El valor por defecto de Ollama depende de la VRAM (4k por debajo de 24 GiB, 32k de 24 a 48 GiB, 256k desde 48 GiB), mientras que la doc de Aider describe uno de 2k; las fuentes se contradicen. Define `OLLAMA_CONTEXT_LENGTH`, verifica con `ollama ps` y mantén las tareas acotadas, como aconseja la doc de Cline."
+          },
+          {
+            "q": "¿Mi código sigue siendo privado con un modelo local?",
+            "a": "Los prompts van al servidor Ollama de tu propia máquina, por lo que por esa vía no se envían a un proveedor de modelos. La extensión del editor aún puede tener funciones en la nube o telemetría propias; lee los ajustes y la documentación de privacidad de cada herramienta antes de usar código propietario."
+          },
+          {
+            "q": "¿Puede un modelo local sustituir a un asistente de código en la nube?",
+            "a": "Depende de la tarea, el modelo y tu hardware, y esta página no tiene una comparación de benchmarks que lo resuelva. Una configuración local evita enviar prompts a un proveedor de modelos, pero está limitada por tu hardware; pruébala con una tarea representativa de tu repositorio y compara."
+          },
+          {
+            "q": "¿Es seguro exponer Ollama a mi red?",
+            "a": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Mejor asistente de código con IA para LLMs locales](/es/local-llms/best-ai-coding-assistant-local-llm) — Compara Cursor, Continue y otras herramientas de editor.",
+          "[Revisión de código con IA local vs CodeRabbit](/es/local-llms/local-ai-code-review-vs-coderabbit) — Canal de revisión autoalojado frente a un bot SaaS.",
+          "[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) — Guía de configuración para ambos editores.",
+          "[Prompt engineering para modelos locales](/es/local-llms/prompt-engineering-for-local-models) — Plantillas, sampling y salida estructurada.",
+          "[Mejores LLMs locales para programar](/es/local-llms/best-local-llms-for-coding) — Comparativa de modelos para código.",
+          "[Guía de hardware para LLMs locales](/es/local-llms/local-llm-hardware-guide) — Requisitos de GPU y memoria.",
+          "[RAG local para buscar en código](/es/local-llms/local-rag-2026) — Busca en el código existente por significado.",
+          "[IA local privada para empresas](/es/local-llms/private-local-ai-for-business) — Despliegue y cumplimiento."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[Ollama: autenticación de la API](https://docs.ollama.com/api/authentication) — autenticación de la API — la API local no requiere autenticación.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — ficha del modelo — licencia.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — ficha del modelo — licencia.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — etiquetas, tamaños de descarga y ventanas de contexto.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — etiquetas, tamaños y ventana de contexto.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — etiquetas, tamaños, contexto y capacidades.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licencia, número de parámetros y longitud de contexto.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — contexto por defecto según VRAM y `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — campos y roles de config.yaml.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — configuración del proveedor Ollama y consejos de contexto.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — configuración de Ollama y advertencia del contexto de 2k.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — banner de archivo y aviso de cierre.",
+          "API de GitHub, leída el 11 dic 2026: última versión y último push de [continuedev/continue](https://github.com/continuedev/continue), [cline/cline](https://github.com/cline/cline), [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode), [anomalyco/opencode](https://github.com/anomalyco/opencode), [Aider-AI/aider](https://github.com/Aider-AI/aider) y [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "LLMs locales para programar 2026: modelos y editores",
+      "description": "LLMs locales para programar: modelos en Ollama, configuración con Continue, Cline y Aider, última actualización por herramienta y prompts para código.",
+      "url": "https://www.promptquorum.com/es/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "es",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Asistente de código local con IA"
+        },
+        {
+          "@type": "Thing",
+          "name": "Modelos de código en Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Configuración de Continue con Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Configuración de Cline con Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Revisión de código y generación de pruebas en local"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Desarrolladores que configuran un asistente de código local con Ollama"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué LLM local debo usar para programar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La biblioteca de Ollama lista Qwen3-Coder 30B, gpt-oss 20B y Devstral Small 2 24B como opciones locales (ver la tabla de arriba). Esta página no los clasifica porque no ejecutó benchmarks. Elige el más grande que quepa en tu memoria con el contexto necesario y pruébalo con una tarea real de tu repositorio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué herramienta de editor debo usar con Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue, Cline, Kilo Code y OpenCode tuvieron actualizaciones en la semana previa a esta comprobación. Continue, Cline y Aider documentan una configuración con Ollama (Continue: `provider: ollama`; Cline: proveedor Ollama con `http://localhost:11434`; Aider: `ollama_chat/<model>`). Elige según tu forma de trabajar, extensión de editor o terminal, y comprueba primero la fecha de la última actualización."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Roo Code sigue con mantenimiento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Su repositorio de GitHub fue archivado por el propietario el 15 may 2026 y el README indica que la extensión se cerró. El README cita ZooCode, un fork de la comunidad, y Cline como alternativas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Aider sigue con mantenimiento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Su último push en GitHub fue el 22 may 2026 y su última versión, v0.86.0, es del 9 ago 2025. Son más de seis meses sin actualización, así que puede estar sin mantenimiento; revisa el repositorio antes de depender de él."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto contexto necesitan los agentes de código?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay una cifra única. Las herramientas de agente envían contenido de archivos e historial con cada petición. El valor por defecto de Ollama depende de la VRAM (4k por debajo de 24 GiB, 32k de 24 a 48 GiB, 256k desde 48 GiB), mientras que la doc de Aider describe uno de 2k; las fuentes se contradicen. Define `OLLAMA_CONTEXT_LENGTH`, verifica con `ollama ps` y mantén las tareas acotadas, como aconseja la doc de Cline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mi código sigue siendo privado con un modelo local?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los prompts van al servidor Ollama de tu propia máquina, por lo que por esa vía no se envían a un proveedor de modelos. La extensión del editor aún puede tener funciones en la nube o telemetría propias; lee los ajustes y la documentación de privacidad de cada herramienta antes de usar código propietario."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede un modelo local sustituir a un asistente de código en la nube?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la tarea, el modelo y tu hardware, y esta página no tiene una comparación de benchmarks que lo resuelva. Una configuración local evita enviar prompts a un proveedor de modelos, pero está limitada por tu hardware; pruébala con una tarea representativa de tu repositorio y compara."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es seguro exponer Ollama a mi red?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Cómo ejecutar un modelo de código local con Ollama y Continue",
+      "inLanguage": "es",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Descargar un modelo de código",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Iniciar Ollama con una ventana de contexto mayor",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Comprobar el contexto asignado y el uso de GPU",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Añadir el modelo al config.yaml de Continue",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  ar: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-ar.webp",
+    "title": "نماذج LLM المحلية للبرمجة 2026: النماذج والمحررات",
+    "seoTitle": "نماذج LLM المحلية للبرمجة 2026: النماذج والمحررات",
+    "intro": "المساعد البرمجي المحلي هو نموذج يعمل على حاسوبك مع أداة في المحرر ترسل إليه شيفرتك وأوامرك. يسرد هذا الدليل نماذج برمجة متاحة في Ollama، ويوضح كيفية ربط Continue وCline وAider، ويبيّن أيٌّ من هذه الأدوات ما زال يتلقى تحديثات، ويغطي أوامر توليد الشيفرة ومراجعتها وكتابة الاختبارات. لا يتضمن أي نتائج اختبارات أداء لأننا لم نجرِ أيًّا منها.",
+    "metaDescription": "نماذج LLM المحلية للبرمجة: النماذج في Ollama والإعداد مع Continue وCline وAider وتاريخ آخر تحديث لكل أداة وأوامر توليد الشيفرة ومراجعتها واختبارها.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**يجمع إعداد البرمجة المحلي بين نموذج قادر على البرمجة يقدّمه Ollama وأداة محرر مثل Continue أو Cline، ويحتاج إلى نافذة سياق تحددها عن قصد. تحقق من آخر تحديث لكل أداة قبل الاعتماد عليها: لم يتلقَّ Aider أي تحديث منذ 22 مايو 2026، وأُوقف Roo Code في 15 مايو 2026.**",
+    "audience": "المطورون الذين يعدّون مساعدًا برمجيًا محليًا باستخدام Ollama",
+    "readTime": "9 دقائق للقراءة",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "النقاط الرئيسية",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "أي النماذج يمكنك تشغيلها للبرمجة؟",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "الإعداد المحلي مع Ollama",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "التكامل مع المحرر عبر Continue",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "أدوات الوكلاء وحالة تحديثها",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "توليد الشيفرة",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "مراجعة الشيفرة",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "توليد الاختبارات",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "#faq"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "تحذير: لم يتلقَّ Aider أي تحديث منذ 22 مايو 2026 (أكثر من ستة أشهر)، فقد يكون غير مصان؛ تحقق من مستودعه قبل الاعتماد عليه. أرشف مالك مستودع Roo Code المستودع في 15 مايو 2026، ويذكر ملف README أن الإضافة أُوقفت."
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "يجمع إعداد البرمجة المحلي بين نموذج قادر على البرمجة يقدّمه Ollama وأداة محرر مثل Continue أو Cline، مع نافذة سياق محددة عن قصد والتحقق من آخر تحديث لكل أداة."
+          },
+          {
+            "type": "plain-terms",
+            "text": "ببساطة: تشغّل نموذج ذكاء اصطناعي على حاسوبك وتتحدث إليه إضافة في محررك. يمكنه صياغة الشيفرة ومراجعتها وكتابة الاختبارات، لكنك تراجع النتيجة بنفسك، ومن الجيد التحقق من أن الإضافة نفسها ما زالت مصانة."
+          }
+        ],
+        "items": [
+          "**النماذج:** تسرد مكتبة Ollama النماذج Qwen3-Coder 30B (تنزيل 19 GB وسياق 256K) وgpt-oss 20B (14 GB و128K) وDevstral Small 2 24B (15 GB و384K). حجم التنزيل ليس الذاكرة التي تحتاجها أثناء التشغيل.",
+          "**الأدوات:** حُدّثت Continue وCline وKilo Code وOpenCode في الأيام التي سبقت هذا الفحص (من 9 ديسمبر 2026 إلى 11 ديسمبر 2026). لم يتلقَّ Aider أي تحديث منذ 22 مايو 2026؛ وأُوقف Roo Code في 15 مايو 2026.",
+          "**السياق:** ترسل أدوات الوكلاء محتوى الملفات والسجل مع كل طلب. اضبط `OLLAMA_CONTEXT_LENGTH` وتأكد من الحجم المخصص بـ `ollama ps`.",
+          "**الخصوصية:** تذهب الأوامر إلى خادم Ollama على جهازك، لكن إضافة المحرر قد تملك ميزات سحابية أو قياسًا عن بُعد خاصًا بها. راجع إعدادات كل أداة قبل استخدام شيفرة مملوكة.",
+          "**المراجعة:** عامل الشيفرة المولَّدة كأي مساهمة: اقرأها وشغّل الاختبارات ولا تدمجها دون قراءة. لا تنشر هذه الصفحة نتائج اختبارات أداء خاصة بها."
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "أي النماذج يمكنك تشغيلها محليًا للبرمجة؟",
+        "content": [
+          "**تسرد مكتبة Ollama عدة نماذج قادرة على البرمجة تعمل محليًا؛ النماذج الثلاثة أدناه هي التي راجعتها هذه الصفحة في صفحاتها بالمكتبة.** تذكر الثلاثة دعم استدعاء الأدوات الذي تستخدمه أدوات الوكلاء مثل Cline.",
+          "لا ترتّب هذه الصفحة النماذج. لم نجرِ أي اختبار أداء، وأُزيلت أرقام SWE-bench وHumanEval السابقة لأنها لم تكن مرتبطة بمصدر أولي مؤرَّخ. اختر أكبر نموذج يتسع في ذاكرتك مع السياق الذي تحتاجه، ثم جرّبه على مهمة حقيقية من مستودعك."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "ملاحظة: «التنزيل» هو حجم الملف المعروض في صفحة مكتبة Ollama، وليس الذاكرة اللازمة أثناء التشغيل. نوافذ السياق الأكبر تستهلك ذاكرة أكثر (وثائق Ollama عن طول السياق). التراخيص مأخوذة من بطاقات نماذج Hugging Face (Qwen3-Coder-30B-A3B-Instruct وgpt-oss وDevstral Small 2) وليست من صفحات مكتبة Ollama. Apache-2.0 يسمح بالاستخدام والتعديل والتوزيع وفق شروطه، فاقرأ نص الترخيص لحالتك."
+          }
+        ],
+        "rows": [
+          {
+            "النموذج": "Qwen3-Coder 30B-A3B",
+            "وسم Ollama": "`qwen3-coder:30b`",
+            "التنزيل": "19 GB",
+            "السياق": "256K",
+            "الترخيص": "Apache-2.0"
+          },
+          {
+            "النموذج": "gpt-oss 20B",
+            "وسم Ollama": "`gpt-oss:20b`",
+            "التنزيل": "14 GB",
+            "السياق": "128K",
+            "الترخيص": "Apache-2.0"
+          },
+          {
+            "النموذج": "Devstral Small 2 (24B)",
+            "وسم Ollama": "`devstral-small-2:24b`",
+            "التنزيل": "15 GB",
+            "السياق": "384K",
+            "الترخيص": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "النموذج",
+          "وسم Ollama",
+          "التنزيل",
+          "السياق",
+          "الترخيص"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "كيف تشغّل نموذج برمجة باستخدام Ollama؟",
+        "content": [
+          "**نزّل نموذجًا، وابدأ الخادم بطول سياق تختاره، وتحقق من النتيجة بـ `ollama ps`.** تقول وثائق Ollama إن سياقه الافتراضي يعتمد على VRAM (4k تحت 24 GiB، و32k من 24 إلى 48 GiB، و256k من 48 GiB) وإن `OLLAMA_CONTEXT_LENGTH` يغيّره؛ وتصف وثائق Aider قيمة افتراضية 2k، فالمصادر متعارضة وعليك التحقق من القيمة الفعلية.",
+          "إذا كنت تستخدم تطبيق Ollama المكتبي، فاضبط طول السياق بالمنزلق في إعداداته بدل `ollama serve`. في Windows اضبط متغير البيئة بـ `setx` وأعد تشغيل الصدفة. خطوات التثبيت في [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "تحذير: لا تربط الخادم بالعنوان `0.0.0.0` ولا تفتح منفذه دون حماية إضافية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، لذا يستطيع أي شخص يصل إلى المنفذ استخدام نموذجك؛ استخدم جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "كيف تربط Continue بـ Ollama؟",
+        "content": [
+          "**أضف نموذج Ollama إلى ملف `config.yaml` في Continue مع `provider: ollama` ووسم النموذج.** يسرد مرجع إعدادات Continue الأدوار `chat` و`autocomplete` و`embed` و`rerank` و`edit` و`apply` و`summarize`؛ والأدوار الافتراضية هي `chat` و`edit` و`apply` و`summarize`.",
+          "للإكمال التلقائي بزر Tab، امنح النموذج دور `autocomplete` فقط إذا ذكرت بطاقته دعم fill-in-the-middle؛ لم تتحقق هذه الصفحة من ذلك للنماذج أعلاه. تفاصيل Cursor وVS Code في [نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor)."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "أي أدوات الوكلاء ما زالت تتلقى تحديثات؟",
+        "content": [
+          "**حصلت Continue وCline وKilo Code وOpenCode على تحديثات خلال الأسبوع الذي سبق هذا الفحص؛ أما Aider وRoo Code فلا.** التاريخ هو الأحدث بين آخر إصدار على GitHub وآخر دفع (push)، قُرئ من واجهة GitHub البرمجية في 11 ديسمبر 2026. آخر إصدار لـ Aider، v0.86.0، مؤرّخ في 9 أغسطس 2025.",
+          "المقصود بالمتقادم عدم وجود تحديث من المصدر منذ أكثر من ثلاثة أشهر؛ وكلٌّ من Aider وRoo Code تجاوز ستة أشهر."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "تحذير: لم يتلقَّ Aider أي تحديث منذ 22 مايو 2026 (أكثر من ستة أشهر)، فقد يكون غير مصان؛ تحقق من مستودعه قبل الاعتماد عليه. أرشف مالك مستودع Roo Code المستودع في 15 مايو 2026، ويذكر ملف README أن الإضافة أُوقفت."
+          }
+        ],
+        "rows": [
+          {
+            "الأداة": "[Continue](https://github.com/continuedev/continue)",
+            "آخر تحديث من المصدر": "9 ديسمبر 2026",
+            "الحالة": "نشطة؛ Apache-2.0"
+          },
+          {
+            "الأداة": "[Cline](https://github.com/cline/cline)",
+            "آخر تحديث من المصدر": "11 ديسمبر 2026",
+            "الحالة": "نشطة؛ Apache-2.0"
+          },
+          {
+            "الأداة": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "آخر تحديث من المصدر": "11 ديسمبر 2026",
+            "الحالة": "نشطة؛ MIT"
+          },
+          {
+            "الأداة": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "آخر تحديث من المصدر": "11 ديسمبر 2026",
+            "الحالة": "نشطة؛ MIT"
+          },
+          {
+            "الأداة": "[Aider](https://github.com/Aider-AI/aider)",
+            "آخر تحديث من المصدر": "22 مايو 2026",
+            "الحالة": "تحذير: 6+ أشهر بلا تحديث"
+          },
+          {
+            "الأداة": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "آخر تحديث من المصدر": "15 مايو 2026",
+            "الحالة": "مؤرشفة؛ الإضافة أُوقفت"
+          }
+        ],
+        "columns": [
+          "الأداة",
+          "آخر تحديث من المصدر",
+          "الحالة"
+        ],
+        "items": [
+          "**Cline:** في إعدادات Cline اختر مزوّد Ollama واضبط عنوان URL الأساسي على `http://localhost:11434` واختر النموذج. تقترح وثائقه تفعيل «Use Compact Prompt» وإبقاء المهام مركّزة وبدء مهمة جديدة عندما يكبر السياق.",
+          "**Aider (انظر التحذير أعلاه):** صدّر `OLLAMA_API_BASE=http://127.0.0.1:11434` ثم نفّذ `aider --model ollama_chat/qwen3-coder:30b`. توصي وثائقه بالبادئة `ollama_chat/` وبسياق أكبر من جهة Ollama.",
+          "**Roo Code:** يذكر ملف README الخاص به ZooCode، وهو تفرّع من المجتمع، وCline كبديلين. لم تراجع هذه الصفحة ZooCode."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "كيف تولّد الشيفرة بنموذج محلي؟",
+        "content": [
+          "**أعطِ النموذج التوقيع والأنواع ووصف الدالة (docstring) ومثالًا، وحدّد المخرجات التي تريدها.** الأوامر القصيرة المحددة مع تنسيق مخرجات مذكور أسهل في التحقق من الطلبات المفتوحة. للصياغة وأخذ العينات والقوالب راجع [هندسة الأوامر للنماذج المحلية](/ar/local-llms/prompt-engineering-for-local-models)."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "فكرة أساسية: توقيع الدالة مع مثال للمدخلات والمخرجات يخبر النموذج أكثر من فقرة نثرية."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "أمر ضعيف",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "أمر أفضل",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "كيف تراجع الشيفرة بنموذج محلي؟",
+        "content": [
+          "**الصق الفرق (diff) أو الدالة واطلب فحوصات محددة: الأخطاء ومعالجة الأخطاء ومشكلات الأمان والتسمية.** لا يرى النموذج إلا ما تعطيه إياه؛ فضمّن الأنواع المحيطة والسلوك المقصود."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "تحذير: النموذج الذي يراجع مقتطفًا لا يرى نظامك كله. استخدمه كزوج عيون إضافي بجانب أدوات الفحص والاختبارات والمراجعة البشرية، لا بدلًا منها."
+          }
+        ],
+        "items": [
+          "الأمر: «راجع هذه الدالة بحثًا عن أخطاء وحالات خطأ غير معالجة ومشكلات أمان. اذكر كل ملاحظة مع السطر والإصلاح.»",
+          "اطلب الملاحظات في قائمة لتتحقق من كل واحدة منها في الشيفرة.",
+          "تحقق بنفسك من كل تغيير مقترح؛ فقد تُبلّغ النماذج عن مشكلات غير موجودة."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "كيف تولّد الاختبارات بنموذج محلي؟",
+        "content": [
+          "**أعطِ الدالة واطلب اختبارات في إطار عملك مع تسمية الحالات: عادية وحدّية وحالات خطأ.** شغّل الاختبارات المولَّدة واقرأها: اختبار ينجح دائمًا لا يثبت شيئًا. مثال على الطلب: «اكتب اختبارات pytest لهذه الدالة: ثلاث حالات عادية وثلاث حدّية وحالتا خطأ.»"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "أفضل ممارسة: شغّل الاختبارات قبل تعديل الشيفرة وبعده، وتأكد أن اختبارًا مولَّدًا واحدًا على الأقل يفشل عندما تكسر الدالة عمدًا."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "ما الأخطاء الشائعة في إعدادات البرمجة المحلية؟",
+        "items": [
+          "**البناء على أداة غير مصانة.** تحقق من آخر تحديث من المصدر قبل اعتماد أداة؛ وقد وُسم Aider وRoo Code أعلاه.",
+          "**استخدام السياق الافتراضي في عمل الوكلاء.** يرسل الوكلاء ملفات كثيرة؛ اضبط `OLLAMA_CONTEXT_LENGTH` وافحص `ollama ps`.",
+          "**دمج شيفرة مولَّدة دون قراءتها.** راجعها وشغّل الاختبارات.",
+          "**افتراض الخصوصية من النموذج وحده.** يعمل النموذج محليًا، لكن الإضافات أو القياس عن بُعد أو الخيارات السحابية في أداة المحرر قد ترسل بيانات؛ راجع الإعدادات.",
+          "**عرض Ollama على الشبكة.** لا تتطلب واجهة Ollama المحلية مصادقة؛ أبقِه على localhost أو احمِه."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "أي نموذج LLM محلي أستخدم للبرمجة؟",
+            "a": "تسرد مكتبة Ollama النماذج Qwen3-Coder 30B وgpt-oss 20B وDevstral Small 2 24B كخيارات محلية (انظر الجدول أعلاه). لا ترتّبها هذه الصفحة لأنها لم تجرِ اختبارات أداء. اختر أكبرها اتساعًا في ذاكرتك مع السياق المطلوب وجرّبه على مهمة حقيقية من مستودعك."
+          },
+          {
+            "q": "أي أداة محرر أستخدم مع Ollama؟",
+            "a": "حصلت Continue وCline وKilo Code وOpenCode على تحديثات خلال الأسبوع الذي سبق هذا الفحص. توثّق Continue وCline وAider إعدادًا مع Ollama (Continue: `provider: ollama`؛ Cline: مزوّد Ollama مع `http://localhost:11434`؛ Aider: ‏`ollama_chat/<model>`). اختر بحسب أسلوب عملك، إضافة محرر أو طرفية، وتحقق أولًا من تاريخ آخر تحديث."
+          },
+          {
+            "q": "هل ما زال Roo Code مصانًا؟",
+            "a": "لا. أرشف المالك مستودعه على GitHub في 15 مايو 2026، ويذكر README أن الإضافة أُوقفت. ويذكر README الأداة ZooCode، وهي تفرّع من المجتمع، وCline كبديلين."
+          },
+          {
+            "q": "هل ما زال Aider مصانًا؟",
+            "a": "كان آخر دفع له على GitHub في 22 مايو 2026، وآخر إصدار له v0.86.0 مؤرّخ في 9 أغسطس 2025. هذه أكثر من ستة أشهر بلا تحديث، فقد يكون غير مصان؛ تحقق من المستودع قبل الاعتماد عليه."
+          },
+          {
+            "q": "كم من السياق تحتاج وكلاء البرمجة؟",
+            "a": "لا يوجد رقم واحد. ترسل أدوات الوكلاء محتوى الملفات والسجل مع كل طلب. يعتمد الافتراضي في Ollama على VRAM (4k تحت 24 GiB، و32k من 24 إلى 48 GiB، و256k من 48 GiB)، بينما تصف وثائق Aider قيمة 2k؛ فالمصادر متعارضة. اضبط `OLLAMA_CONTEXT_LENGTH` وتحقق بـ `ollama ps` وأبقِ المهام مركّزة كما تنصح وثائق Cline."
+          },
+          {
+            "q": "هل تبقى شيفرتي خاصة مع نموذج محلي؟",
+            "a": "تذهب الأوامر إلى خادم Ollama على جهازك، فلا تُرسل بهذا المسار إلى مزوّد نموذج. غير أن إضافة المحرر قد تملك ميزات سحابية أو قياسًا عن بُعد خاصًا بها؛ فاقرأ إعدادات كل أداة ووثائق خصوصيتها قبل استخدام شيفرة مملوكة."
+          },
+          {
+            "q": "هل يمكن لنموذج محلي أن يحل محل مساعد برمجة سحابي؟",
+            "a": "يعتمد ذلك على المهمة والنموذج وعتادك، وليس في هذه الصفحة مقارنة اختبارات أداء تحسم الأمر. يتجنب الإعداد المحلي إرسال الأوامر إلى مزوّد نموذج لكنه محدود بعتادك؛ جرّبه على مهمة تمثيلية من مستودعك وقارن."
+          },
+          {
+            "q": "هل من الآمن عرض Ollama على شبكتي؟",
+            "a": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[أفضل مساعد برمجة بالذكاء الاصطناعي لنماذج LLM المحلية](/ar/local-llms/best-ai-coding-assistant-local-llm) — قارن Cursor وContinue وأدوات محررات أخرى.",
+          "[مراجعة الشيفرة بالذكاء الاصطناعي محليًا مقابل CodeRabbit](/ar/local-llms/local-ai-code-review-vs-coderabbit) — مسار مراجعة مستضاف ذاتيًا مقابل روبوت مراجعة SaaS.",
+          "[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) — دليل الإعداد للمحررين.",
+          "[هندسة الأوامر للنماذج المحلية](/ar/local-llms/prompt-engineering-for-local-models) — القوالب وأخذ العينات والمخرجات المنظّمة.",
+          "[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) — مقارنة النماذج للبرمجة.",
+          "[دليل عتاد نماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — متطلبات وحدة المعالجة الرسومية والذاكرة.",
+          "[RAG المحلي للبحث في الشيفرة](/ar/local-llms/local-rag-2026) — ابحث في الشيفرة الحالية بالمعنى.",
+          "[ذكاء اصطناعي محلي خاص للأعمال](/ar/local-llms/private-local-ai-for-business) — النشر والامتثال."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[Ollama: مصادقة الواجهة](https://docs.ollama.com/api/authentication) — مصادقة واجهة البرمجة — الواجهة المحلية لا تتطلب مصادقة.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — بطاقة النموذج — الترخيص.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — بطاقة النموذج — الترخيص.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — الوسوم وأحجام التنزيل ونوافذ السياق.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — الوسوم والأحجام ونافذة السياق.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — الوسوم والأحجام والسياق والقدرات.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — الترخيص وعدد المعاملات وطول السياق.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — السياق الافتراضي بحسب VRAM والمتغير `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — حقول config.yaml والأدوار.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — إعداد مزوّد Ollama ونصائح السياق.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — إعداد Ollama وتحذير سياق 2k.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — شريط الأرشفة وإشعار الإيقاف.",
+          "واجهة GitHub البرمجية، قُرئت في 11 ديسمبر 2026: آخر إصدار وآخر دفع لكلٍّ من [continuedev/continue](https://github.com/continuedev/continue) و[cline/cline](https://github.com/cline/cline) و[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) و[anomalyco/opencode](https://github.com/anomalyco/opencode) و[Aider-AI/aider](https://github.com/Aider-AI/aider) و[RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "نماذج LLM المحلية للبرمجة 2026: النماذج والمحررات",
+      "description": "نماذج LLM المحلية للبرمجة: النماذج في Ollama والإعداد مع Continue وCline وAider وتاريخ آخر تحديث لكل أداة وأوامر توليد الشيفرة ومراجعتها واختبارها.",
+      "url": "https://www.promptquorum.com/ar/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "ar",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "مساعد برمجة محلي بالذكاء الاصطناعي"
+        },
+        {
+          "@type": "Thing",
+          "name": "نماذج البرمجة في Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "إعداد Continue مع Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "إعداد Cline مع Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "مراجعة الشيفرة وتوليد الاختبارات محليًا"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "المطورون الذين يعدّون مساعدًا برمجيًا محليًا باستخدام Ollama"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "أي نموذج LLM محلي أستخدم للبرمجة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تسرد مكتبة Ollama النماذج Qwen3-Coder 30B وgpt-oss 20B وDevstral Small 2 24B كخيارات محلية (انظر الجدول أعلاه). لا ترتّبها هذه الصفحة لأنها لم تجرِ اختبارات أداء. اختر أكبرها اتساعًا في ذاكرتك مع السياق المطلوب وجرّبه على مهمة حقيقية من مستودعك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "أي أداة محرر أستخدم مع Ollama؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "حصلت Continue وCline وKilo Code وOpenCode على تحديثات خلال الأسبوع الذي سبق هذا الفحص. توثّق Continue وCline وAider إعدادًا مع Ollama (Continue: `provider: ollama`؛ Cline: مزوّد Ollama مع `http://localhost:11434`؛ Aider: ‏`ollama_chat/<model>`). اختر بحسب أسلوب عملك، إضافة محرر أو طرفية، وتحقق أولًا من تاريخ آخر تحديث."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل ما زال Roo Code مصانًا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. أرشف المالك مستودعه على GitHub في 15 مايو 2026، ويذكر README أن الإضافة أُوقفت. ويذكر README الأداة ZooCode، وهي تفرّع من المجتمع، وCline كبديلين."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل ما زال Aider مصانًا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "كان آخر دفع له على GitHub في 22 مايو 2026، وآخر إصدار له v0.86.0 مؤرّخ في 9 أغسطس 2025. هذه أكثر من ستة أشهر بلا تحديث، فقد يكون غير مصان؛ تحقق من المستودع قبل الاعتماد عليه."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم من السياق تحتاج وكلاء البرمجة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا يوجد رقم واحد. ترسل أدوات الوكلاء محتوى الملفات والسجل مع كل طلب. يعتمد الافتراضي في Ollama على VRAM (4k تحت 24 GiB، و32k من 24 إلى 48 GiB، و256k من 48 GiB)، بينما تصف وثائق Aider قيمة 2k؛ فالمصادر متعارضة. اضبط `OLLAMA_CONTEXT_LENGTH` وتحقق بـ `ollama ps` وأبقِ المهام مركّزة كما تنصح وثائق Cline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تبقى شيفرتي خاصة مع نموذج محلي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تذهب الأوامر إلى خادم Ollama على جهازك، فلا تُرسل بهذا المسار إلى مزوّد نموذج. غير أن إضافة المحرر قد تملك ميزات سحابية أو قياسًا عن بُعد خاصًا بها؛ فاقرأ إعدادات كل أداة ووثائق خصوصيتها قبل استخدام شيفرة مملوكة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن لنموذج محلي أن يحل محل مساعد برمجة سحابي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد ذلك على المهمة والنموذج وعتادك، وليس في هذه الصفحة مقارنة اختبارات أداء تحسم الأمر. يتجنب الإعداد المحلي إرسال الأوامر إلى مزوّد نموذج لكنه محدود بعتادك؛ جرّبه على مهمة تمثيلية من مستودعك وقارن."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل من الآمن عرض Ollama على شبكتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "كيفية تشغيل نموذج برمجة محلي باستخدام Ollama وContinue",
+      "inLanguage": "ar",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "تنزيل نموذج برمجة",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "تشغيل Ollama بنافذة سياق أكبر",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "التحقق من السياق المخصص واستخدام GPU",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "إضافة النموذج إلى config.yaml في Continue",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+  pt: {
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-pt.webp",
+    "title": "LLMs locais para programar 2026: modelos, editores, fluxos",
+    "seoTitle": "LLMs locais para programar 2026: modelos, editores, fluxos",
+    "intro": "Um assistente de código local é um modelo que roda no seu próprio computador mais uma ferramenta do editor que envia a ele seu código e seus prompts. Este guia lista modelos de código disponíveis no Ollama, mostra como conectar Continue, Cline e Aider, informa quais dessas ferramentas ainda recebem atualizações e cobre prompts para gerar, revisar e testar código. Não traz pontuações de benchmark, porque não executamos nenhum.",
+    "metaDescription": "LLMs locais para programar: modelos no Ollama, configuração com Continue, Cline e Aider, última atualização por ferramenta e prompts para código e testes.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Uma configuração de código local combina um modelo capaz de programar, servido pelo Ollama, com uma ferramenta de editor como Continue ou Cline, e precisa de uma janela de contexto definida de propósito. Confira a última atualização de cada ferramenta antes de se basear nela: o Aider não recebe atualização desde 22 de mai. de 2026, e o Roo Code foi encerrado em 15 de mai. de 2026.**",
+    "audience": "Desenvolvedores que configuram um assistente de código local com Ollama",
+    "readTime": "9 min de leitura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "Pontos principais",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Quais modelos você pode executar para programar?",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Configuração local com Ollama",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Integração com o editor via Continue",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "Ferramentas de agente e status de atualização",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "Geração de código",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "Revisão de código",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "Geração de testes",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Aviso: o Aider não recebe atualização desde 22 de mai. de 2026 (mais de seis meses) e pode estar sem manutenção; confira o repositório antes de depender dele. O repositório do Roo Code foi arquivado pelo proprietário em 15 de mai. de 2026, e o README afirma que a extensão foi encerrada."
+          }
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Uma configuração de código local combina um modelo capaz de programar, servido pelo Ollama, com uma ferramenta de editor como Continue ou Cline, com a janela de contexto definida de propósito e a última atualização de cada ferramenta verificada."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Em termos simples: você roda um modelo de IA no seu próprio computador e um plug-in do editor conversa com ele. Ele pode rascunhar código, revisá-lo e escrever testes, mas você ainda revisa o resultado, e deve verificar se o próprio plug-in continua mantido."
+          }
+        ],
+        "items": [
+          "**Modelos:** a biblioteca do Ollama lista Qwen3-Coder 30B (download de 19 GB, contexto 256K), gpt-oss 20B (14 GB, 128K) e Devstral Small 2 24B (15 GB, 384K). O tamanho do download não é a memória de que você precisa durante a execução.",
+          "**Ferramentas:** Continue, Cline, Kilo Code e OpenCode foram atualizados nos dias anteriores a esta verificação (9 de dez. de 2026 a 11 de dez. de 2026). O Aider não recebe atualização desde 22 de mai. de 2026; o Roo Code foi encerrado em 15 de mai. de 2026.",
+          "**Contexto:** ferramentas de agente enviam conteúdo de arquivos e histórico a cada requisição. Defina `OLLAMA_CONTEXT_LENGTH` e confirme o tamanho alocado com `ollama ps`.",
+          "**Privacidade:** os prompts vão para o servidor Ollama na sua máquina, mas uma extensão do editor pode ter recursos próprios na nuvem ou telemetria. Confira as configurações de cada ferramenta antes de usar código proprietário.",
+          "**Revisão:** trate o código gerado como qualquer contribuição: leia, execute os testes e não o integre sem ler. Esta página não publica pontuações de benchmark próprias."
+        ]
+      },
+      "bestModels": {
+        "id": "best-models",
+        "title": "Quais modelos você pode executar localmente para programar?",
+        "content": [
+          "**A biblioteca do Ollama lista vários modelos capazes de programar que rodam localmente; os três abaixo são os que esta página verificou em suas páginas da biblioteca.** Os três informam suporte a chamadas de ferramentas, usadas por ferramentas de agente como o Cline.",
+          "Esta página não os classifica. Não executamos benchmark, e as cifras anteriores de SWE-bench e HumanEval foram removidas porque não estavam ligadas a uma fonte primária datada. Escolha o maior modelo que caiba na sua memória com o contexto de que precisa e teste-o em uma tarefa real do seu próprio repositório."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nota: “Download” é o tamanho de arquivo exibido na página da biblioteca do Ollama, não a memória necessária na execução. Janelas de contexto maiores usam mais memória (doc do Ollama sobre tamanho de contexto). As licenças vêm das fichas de modelo do Hugging Face (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), não das páginas da biblioteca do Ollama. Apache-2.0 permite uso, modificação e distribuição sob suas condições, então leia o texto da licença para o seu caso."
+          }
+        ],
+        "rows": [
+          {
+            "Modelo": "Qwen3-Coder 30B-A3B",
+            "Tag do Ollama": "`qwen3-coder:30b`",
+            "Download": "19 GB",
+            "Contexto": "256K",
+            "Licença": "Apache-2.0"
+          },
+          {
+            "Modelo": "gpt-oss 20B",
+            "Tag do Ollama": "`gpt-oss:20b`",
+            "Download": "14 GB",
+            "Contexto": "128K",
+            "Licença": "Apache-2.0"
+          },
+          {
+            "Modelo": "Devstral Small 2 (24B)",
+            "Tag do Ollama": "`devstral-small-2:24b`",
+            "Download": "15 GB",
+            "Contexto": "384K",
+            "Licença": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "Modelo",
+          "Tag do Ollama",
+          "Download",
+          "Contexto",
+          "Licença"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "Como executar um modelo de código com o Ollama?",
+        "content": [
+          "**Baixe um modelo, inicie o servidor com o tamanho de contexto que você escolher e confira o resultado com `ollama ps`.** A doc do Ollama diz que o contexto padrão depende da VRAM (4k abaixo de 24 GiB, 32k de 24 a 48 GiB, 256k a partir de 48 GiB) e que `OLLAMA_CONTEXT_LENGTH` o altera; a doc do Aider descreve um padrão de 2k, então as fontes divergem e você deve verificar o valor real.",
+          "Se usar o app de desktop do Ollama, ajuste o tamanho de contexto com o controle deslizante nas configurações em vez de `ollama serve`. No Windows, defina a variável de ambiente com `setx` e reinicie o shell. Os passos de instalação estão em [como instalar o Ollama](/pt/local-llms/how-to-install-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Aviso: não vincule o servidor a `0.0.0.0` nem abra sua porta sem proteção adicional. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), então qualquer pessoa que alcance a porta pode usar seu modelo; use firewall ou um proxy reverso com autenticação."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "Como conectar o Continue ao Ollama?",
+        "content": [
+          "**Adicione um modelo do Ollama ao `config.yaml` do Continue com `provider: ollama` e a tag do modelo.** A referência de configuração do Continue lista os papéis `chat`, `autocomplete`, `embed`, `rerank`, `edit`, `apply` e `summarize`; os papéis padrão são `chat`, `edit`, `apply` e `summarize`.",
+          "Para autocompletar com Tab, atribua o papel `autocomplete` a um modelo apenas se o model card dele indicar suporte a fill-in-the-middle; esta página não verificou isso para os modelos acima. Detalhes de Cursor e VS Code estão em [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor)."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "Quais ferramentas de agente ainda recebem atualizações?",
+        "content": [
+          "**Continue, Cline, Kilo Code e OpenCode tiveram atualizações na semana anterior a esta verificação; Aider e Roo Code não.** A data é a mais recente entre a última release do GitHub e o último push, lida na API do GitHub em 11 de dez. de 2026. A última release do Aider, v0.86.0, é de 9 de ago. de 2025.",
+          "Desatualizada significa sem atualização upstream há mais de três meses; Aider e Roo Code passam ambos de seis meses."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Aviso: o Aider não recebe atualização desde 22 de mai. de 2026 (mais de seis meses) e pode estar sem manutenção; confira o repositório antes de depender dele. O repositório do Roo Code foi arquivado pelo proprietário em 15 de mai. de 2026, e o README afirma que a extensão foi encerrada."
+          }
+        ],
+        "rows": [
+          {
+            "Ferramenta": "[Continue](https://github.com/continuedev/continue)",
+            "Última atualização upstream": "9 de dez. de 2026",
+            "Status": "Ativa; Apache-2.0"
+          },
+          {
+            "Ferramenta": "[Cline](https://github.com/cline/cline)",
+            "Última atualização upstream": "11 de dez. de 2026",
+            "Status": "Ativa; Apache-2.0"
+          },
+          {
+            "Ferramenta": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "Última atualização upstream": "11 de dez. de 2026",
+            "Status": "Ativa; MIT"
+          },
+          {
+            "Ferramenta": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "Última atualização upstream": "11 de dez. de 2026",
+            "Status": "Ativa; MIT"
+          },
+          {
+            "Ferramenta": "[Aider](https://github.com/Aider-AI/aider)",
+            "Última atualização upstream": "22 de mai. de 2026",
+            "Status": "Aviso: 6+ meses sem atualização"
+          },
+          {
+            "Ferramenta": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "Última atualização upstream": "15 de mai. de 2026",
+            "Status": "Arquivada; extensão encerrada"
+          }
+        ],
+        "columns": [
+          "Ferramenta",
+          "Última atualização upstream",
+          "Status"
+        ],
+        "items": [
+          "**Cline:** nas configurações do Cline, escolha o provedor Ollama, defina a URL base como `http://localhost:11434` e selecione o modelo. A doc sugere ativar “Use Compact Prompt”, manter tarefas focadas e iniciar uma nova tarefa quando o contexto crescer.",
+          "**Aider (veja o aviso acima):** exporte `OLLAMA_API_BASE=http://127.0.0.1:11434` e execute `aider --model ollama_chat/qwen3-coder:30b`. A doc recomenda o prefixo `ollama_chat/` e um contexto maior no lado do Ollama.",
+          "**Roo Code:** o README cita o ZooCode, um fork da comunidade, e o Cline como alternativas. Esta página não analisou o ZooCode."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "Como gerar código com um modelo local?",
+        "content": [
+          "**Dê ao modelo a assinatura, os tipos, uma docstring e um exemplo, e diga qual saída você quer.** Prompts curtos e específicos com formato de saída indicado são mais fáceis de conferir do que pedidos abertos. Para redação, sampling e templates, veja [prompt engineering para modelos locais](/pt/local-llms/prompt-engineering-for-local-models)."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "Ideia central: uma assinatura de função com um exemplo de entrada e saída diz mais ao modelo do que um parágrafo de texto."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "Prompt fraco",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "Prompt melhor",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "Como revisar código com um modelo local?",
+        "content": [
+          "**Cole o diff ou a função e peça verificações específicas: bugs, tratamento de erros, problemas de segurança, nomes.** Um modelo vê apenas o que você dá a ele; inclua os tipos ao redor e o comportamento esperado."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Aviso: um modelo que revisa um trecho não enxerga todo o seu sistema. Use-o como um par de olhos extra ao lado de linters, testes e revisão humana, não no lugar deles."
+          }
+        ],
+        "items": [
+          "Prompt: “Revise esta função em busca de bugs, erros não tratados e problemas de segurança. Liste cada achado com a linha e uma correção.”",
+          "Peça os achados em lista para conferir cada um no código.",
+          "Verifique você mesmo cada mudança sugerida; modelos podem apontar problemas que não existem."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "Como gerar testes com um modelo local?",
+        "content": [
+          "**Dê a função e peça testes no seu framework, nomeando os casos: normais, limites e de erro.** Execute os testes gerados e leia-os: um teste que sempre passa não prova nada. Exemplo de pedido: “Escreva testes pytest para esta função: três casos normais, três casos limite, dois casos de erro.”"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "Boa prática: execute os testes antes e depois de alterar o código e confira que pelo menos um teste gerado falha quando você quebra a função de propósito."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Quais são os erros comuns em configurações de código locais?",
+        "items": [
+          "**Basear-se em uma ferramenta sem manutenção.** Confira a última atualização upstream antes de adotar uma ferramenta; Aider e Roo Code estão sinalizados acima.",
+          "**Usar o contexto padrão em trabalho com agentes.** Agentes enviam muitos arquivos; defina `OLLAMA_CONTEXT_LENGTH` e confira `ollama ps`.",
+          "**Integrar código gerado sem ler.** Revise e execute os testes.",
+          "**Presumir privacidade só pelo modelo.** O modelo roda localmente, mas extensões, telemetria ou opções de nuvem da ferramenta do editor ainda podem enviar dados; confira as configurações.",
+          "**Expor o Ollama à rede.** A API local do Ollama não exige autenticação; mantenha-o em localhost ou proteja-o."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "Qual LLM local devo usar para programar?",
+            "a": "A biblioteca do Ollama lista Qwen3-Coder 30B, gpt-oss 20B e Devstral Small 2 24B como opções locais (veja a tabela acima). Esta página não os classifica porque não executou benchmarks. Escolha o maior que caiba na sua memória com o contexto necessário e teste-o em uma tarefa real do seu repositório."
+          },
+          {
+            "q": "Qual ferramenta de editor devo usar com o Ollama?",
+            "a": "Continue, Cline, Kilo Code e OpenCode tiveram atualizações na semana anterior a esta verificação. Continue, Cline e Aider documentam uma configuração com Ollama (Continue: `provider: ollama`; Cline: provedor Ollama com `http://localhost:11434`; Aider: `ollama_chat/<model>`). Escolha pelo seu fluxo de trabalho, extensão de editor ou terminal, e confira primeiro a data da última atualização."
+          },
+          {
+            "q": "O Roo Code ainda tem manutenção?",
+            "a": "Não. Seu repositório no GitHub foi arquivado pelo proprietário em 15 de mai. de 2026, e o README afirma que a extensão foi encerrada. O README cita o ZooCode, um fork da comunidade, e o Cline como alternativas."
+          },
+          {
+            "q": "O Aider ainda tem manutenção?",
+            "a": "Seu último push no GitHub foi em 22 de mai. de 2026 e sua última release, v0.86.0, é de 9 de ago. de 2025. São mais de seis meses sem atualização, então pode estar sem manutenção; confira o repositório antes de depender dele."
+          },
+          {
+            "q": "De quanto contexto os agentes de código precisam?",
+            "a": "Não há um número único. Ferramentas de agente enviam conteúdo de arquivos e histórico a cada requisição. O padrão do Ollama depende da VRAM (4k abaixo de 24 GiB, 32k de 24 a 48 GiB, 256k a partir de 48 GiB), enquanto a doc do Aider descreve um padrão de 2k; as fontes divergem. Defina `OLLAMA_CONTEXT_LENGTH`, verifique com `ollama ps` e mantenha as tarefas focadas, como a doc do Cline aconselha."
+          },
+          {
+            "q": "Meu código continua privado com um modelo local?",
+            "a": "Os prompts vão para o servidor Ollama na sua própria máquina, então por esse caminho não são enviados a um provedor de modelo. A extensão do editor ainda pode ter recursos próprios na nuvem ou telemetria; leia as configurações e a documentação de privacidade de cada ferramenta antes de usar código proprietário."
+          },
+          {
+            "q": "Um modelo local pode substituir um assistente de código na nuvem?",
+            "a": "Depende da tarefa, do modelo e do seu hardware, e esta página não tem comparação de benchmarks que resolva isso. Uma configuração local evita enviar prompts a um provedor de modelo, mas é limitada pelo seu hardware; experimente em uma tarefa representativa do seu repositório e compare."
+          },
+          {
+            "q": "É seguro expor o Ollama à minha rede?",
+            "a": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leitura relacionada",
+        "items": [
+          "[Melhor assistente de código com IA para LLMs locais](/pt/local-llms/best-ai-coding-assistant-local-llm) — Compare Cursor, Continue e outras ferramentas de editor.",
+          "[Revisão de código com IA local vs CodeRabbit](/pt/local-llms/local-ai-code-review-vs-coderabbit) — Pipeline de revisão auto-hospedado versus um bot SaaS.",
+          "[LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) — Guia de configuração para os dois editores.",
+          "[Prompt engineering para modelos locais](/pt/local-llms/prompt-engineering-for-local-models) — Templates, sampling e saída estruturada.",
+          "[Melhores LLMs locais para programar](/pt/local-llms/best-local-llms-for-coding) — Comparação de modelos para código.",
+          "[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) — Requisitos de GPU e memória.",
+          "[RAG local para busca em código](/pt/local-llms/local-rag-2026) — Pesquise o código existente por significado.",
+          "[IA local privada para empresas](/pt/local-llms/private-local-ai-for-business) — Implantação e conformidade."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[Ollama: autenticação da API](https://docs.ollama.com/api/authentication) — autenticação da API — a API local não exige autenticação.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — ficha do modelo — licença.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — ficha do modelo — licença.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — tags, tamanhos de download e janelas de contexto.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, tamanhos e janela de contexto.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, tamanhos, contexto e capacidades.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licença, número de parâmetros e tamanho de contexto.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — contexto padrão por VRAM e `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — campos e papéis do config.yaml.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — configuração do provedor Ollama e dicas de contexto.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — configuração do Ollama e aviso sobre o contexto de 2k.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — banner de arquivamento e aviso de encerramento.",
+          "API do GitHub, lida em 11 de dez. de 2026: última release e último push de [continuedev/continue](https://github.com/continuedev/continue), [cline/cline](https://github.com/cline/cline), [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode), [anomalyco/opencode](https://github.com/anomalyco/opencode), [Aider-AI/aider](https://github.com/Aider-AI/aider) e [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "LLMs locais para programar 2026: modelos, editores, fluxos",
+      "description": "LLMs locais para programar: modelos no Ollama, configuração com Continue, Cline e Aider, última atualização por ferramenta e prompts para código e testes.",
+      "url": "https://www.promptquorum.com/pt/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Assistente de código local com IA"
+        },
+        {
+          "@type": "Thing",
+          "name": "Modelos de código no Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Configuração do Continue com Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Configuração do Cline com Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Revisão de código e geração de testes locais"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Desenvolvedores que configuram um assistente de código local com Ollama"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual LLM local devo usar para programar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A biblioteca do Ollama lista Qwen3-Coder 30B, gpt-oss 20B e Devstral Small 2 24B como opções locais (veja a tabela acima). Esta página não os classifica porque não executou benchmarks. Escolha o maior que caiba na sua memória com o contexto necessário e teste-o em uma tarefa real do seu repositório."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual ferramenta de editor devo usar com o Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue, Cline, Kilo Code e OpenCode tiveram atualizações na semana anterior a esta verificação. Continue, Cline e Aider documentam uma configuração com Ollama (Continue: `provider: ollama`; Cline: provedor Ollama com `http://localhost:11434`; Aider: `ollama_chat/<model>`). Escolha pelo seu fluxo de trabalho, extensão de editor ou terminal, e confira primeiro a data da última atualização."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Roo Code ainda tem manutenção?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Seu repositório no GitHub foi arquivado pelo proprietário em 15 de mai. de 2026, e o README afirma que a extensão foi encerrada. O README cita o ZooCode, um fork da comunidade, e o Cline como alternativas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Aider ainda tem manutenção?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seu último push no GitHub foi em 22 de mai. de 2026 e sua última release, v0.86.0, é de 9 de ago. de 2025. São mais de seis meses sem atualização, então pode estar sem manutenção; confira o repositório antes de depender dele."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "De quanto contexto os agentes de código precisam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não há um número único. Ferramentas de agente enviam conteúdo de arquivos e histórico a cada requisição. O padrão do Ollama depende da VRAM (4k abaixo de 24 GiB, 32k de 24 a 48 GiB, 256k a partir de 48 GiB), enquanto a doc do Aider descreve um padrão de 2k; as fontes divergem. Defina `OLLAMA_CONTEXT_LENGTH`, verifique com `ollama ps` e mantenha as tarefas focadas, como a doc do Cline aconselha."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Meu código continua privado com um modelo local?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os prompts vão para o servidor Ollama na sua própria máquina, então por esse caminho não são enviados a um provedor de modelo. A extensão do editor ainda pode ter recursos próprios na nuvem ou telemetria; leia as configurações e a documentação de privacidade de cada ferramenta antes de usar código proprietário."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Um modelo local pode substituir um assistente de código na nuvem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da tarefa, do modelo e do seu hardware, e esta página não tem comparação de benchmarks que resolva isso. Uma configuração local evita enviar prompts a um provedor de modelo, mas é limitada pelo seu hardware; experimente em uma tarefa representativa do seu repositório e compare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É seguro expor o Ollama à minha rede?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Como executar um modelo de código local com Ollama e Continue",
+      "inLanguage": "pt-BR",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Baixar um modelo de código",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Iniciar o Ollama com uma janela de contexto maior",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Conferir o contexto alocado e o uso da GPU",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Adicionar o modelo ao config.yaml do Continue",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
   ko: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      title: '코딩 워크플로를 위한 로컬 LLM: 코드 생성, 리뷰, 테스트',
-      seoTitle: '로컬 LLM 코딩 2026: Qwen3-Coder 92% HumanEval',
-      intro: '로컬 LLM은 코딩을 보조할 수 있습니다. 보일러플레이트 생성, 코드 리뷰, 테스트 작성, 함수 설명 등의 작업을 수행합니다. 2026년 4월 기준, Qwen2.5-Coder 32B 및 CodeLlama 34B와 같은 모델은 HumanEval 벤치마크에서 72~92.7%의 정확도를 달성합니다. 속도는 클라우드보다 느리지만(응답당 2~5초), 코드가 외부로 유출되지 않습니다.',
-      metaDescription: 'Qwen2.5-Coder 32B: 92.7% HumanEval, 24 GB VRAM에서 실행. Qwen2.5-Coder 7B: 5 GB에서 72%. Ollama + VS Code로 코드 생성, 리뷰, 테스트 작성. 전체 벤치마크 표 포함.',
-      heroImage: '/images/local-llms-for-coding-workflows-generation-workflow-hero-ko.webp',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-31',
-      leadAnswerBlock: '로컬 LLM은 코딩을 보조할 수 있습니다. 보일러플레이트 생성, 코드 리뷰, 테스트 작성, 함수 설명 등의 작업을 수행합니다. 2026년 4월 기준, Qwen2.5-Coder 32B(92.7% HumanEval) 및 CodeLlama 34B(75% HumanEval)와 같은 모델은 프로그래밍 벤치마크에서 최고 수준의 정확도를 달성합니다.',
-      audience: '소비자용 하드웨어에서 로컬 코딩 AI를 설정하는 개발자',
-      readTime: '11분 읽기',
-      educationalLevel: 'Intermediate',
-      primaryTerm: '로컬 LLM으로 코딩하기',
-      toc: [
-        { label: '핵심 요약', anchor: '#key-takeaways' },
-        { label: '최고의 코딩 모델', anchor: '#best-models' },
-        { label: '코드 생성', anchor: '#code-generation' },
-        { label: '코드 리뷰 워크플로', anchor: '#code-review' },
-        { label: '테스트 생성', anchor: '#test-generation' },
-        { label: 'IDE 연동', anchor: '#ide-integration' },
-        { label: '흔한 실수', anchor: '#common-mistakes' },
-        { label: '자주 묻는 질문', anchor: '#faq' },
-        { label: '관련 자료', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/local-llms-for-coding-workflows-static.html',
-      gammaDescription: '아래 슬라이드 덱은 최고의 로컬 코딩 모델(Qwen3-Coder 92.7%, CodeLlama 75%), 프롬프트 엔지니어링을 활용한 코드 생성, 코드 리뷰 워크플로, 테스트 생성, VS Code/Cursor IDE 연동, 그리고 피해야 할 흔한 실수들을 다룹니다. PDF를 로컬 코딩 AI 참고 카드로 다운로드하세요.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Kimi K2.6(58.6 SWE-Bench Pro, MoE)는 2026년 7월 기준 최고의 로컬 코딩 모델이며, Qwen3.8-27B(61.7% SWE-bench)는 최고의 밀집 대안입니다 -- 두 모델 모두 Ollama를 통해 로컬에서 실행되어 비공개로 코드를 생성, 검토, 테스트할 수 있습니다.' },
-            { type: 'plain-terms', text: '자신의 컴퓨터에서 실행되는 무료 오픈 AI 모델을 사용해 코드를 작성, 검토, 테스트할 수 있습니다 -- GitHub Copilot과 비슷하지만 코드가 절대 내 컴퓨터를 벗어나지 않고 구독료도 없습니다. 클라우드 도구보다는 다소 느리지만, 보일러플레이트 생성, 코드 검토, 테스트 작성에는 효과적입니다.' },
-          ],
-          items: [
-            '**최고의 코딩 모델 (2026):** Qwen2.5-Coder 32B (92.7% HumanEval), Qwen2.5-Coder 7B (72% HumanEval), CodeLlama 34B (75%).',
-            '**속도:** 코드 제안당 2~5초. 개발에 충분히 빠르지만 GitHub Copilot(~300ms)보다는 느립니다.',
-            '**프라이버시:** 코드가 절대 외부로 전송되지 않습니다. 독점 코드베이스에 매우 중요합니다.',
-            '**사용 사례:** 보일러플레이트 생성, 코드 리뷰, 테스트 작성, 문서화. 복잡한 아키텍처 결정에는 적합하지 않습니다.',
-            '2026년 4월 기준, 로컬 코딩 AI는 개인 개발자 및 소규모 팀에 실용적으로 활용 가능합니다.',
-          ],
-        },
-        bestModels: {
-          id: 'best-models',
-          title: '로컬 코딩에 가장 적합한 모델은 무엇입니까?',
-          content: [
-            '**최고의 로컬 코딩 모델은 정확도, 속도, 메모리 사용량의 균형을 갖춰야 합니다. Qwen2.5-Coder 32B가 정확도(92.7%)에서 선두를 달리며, Qwen2.5-Coder 7B는 속도와 품질의 최적 균형을 제공합니다.**',
-          ],
-          callouts: [
-            { type: 'tip', text: '**팁:** VRAM이 4~6 GB라면 Qwen2.5-Coder 7B(72% 정확도)로 시작하십시오. 최대 정확도를 원하신다면 24 GB+ VRAM에서 Qwen2.5-Coder 32B(92.7% 정확도)를 사용하십시오. CodeLlama 34B는 75% 정확도의 안정적인 중간 선택지입니다.' },
-          ],
-          rows: [
-            { 'Model': 'Qwen2.5-Coder 32B', 'HumanEval %': '92.7%', 'VRAM': '22 GB', '추론 속도': '느림 (3~5초)', '적합한 용도': '최대 정확도' },
-            { 'Model': 'CodeLlama 34B', 'HumanEval %': '75%', 'VRAM': '22 GB', '추론 속도': '느림 (3~5초)', '적합한 용도': '고품질, 멀티모달' },
-            { 'Model': 'Qwen2.5-Coder 7B', 'HumanEval %': '72%', 'VRAM': '4.7 GB', '추론 속도': '매우 빠름', '적합한 용도': '속도/품질 균형' },
-            { 'Model': 'DeepSeek-Coder 6.7B', 'HumanEval %': '68%', 'VRAM': '4 GB', '추론 속도': '매우 빠름', '적합한 용도': '소형, 경량' },
-          ],
-          columns: ['Model', 'HumanEval %', 'VRAM', '추론 속도', '적합한 용도'],
-        },
-        codeGeneration: {
-          id: 'code-generation',
-          title: '로컬 LLM으로 코드를 어떻게 생성합니까?',
-          content: [
-            '**함수 시그니처와 docstring을 제공하면 모델이 구현을 생성합니다. 코드 품질은 프롬프트 컨텍스트에 크게 좌우됩니다.**',
-          ],
-          callouts: [
-            { type: 'insight', text: '📍 **핵심 인사이트:** 산문보다 함수 시그니처가 더 중요합니다. 모델을 안내하기 위해 타입, docstring, 입출력 예시를 포함하십시오.' },
-          ],
-          codeBlock: '# 코드 생성을 위한 프롬프트 설계\nprompt = """\n다음 함수를 구현하세요:\n\ndef merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]:\n    \\"\\"\"\n    두 개의 정렬된 배열을 하나의 정렬된 배열로 병합합니다.\n    Args:\n        arr1: 첫 번째 정렬된 배열\n        arr2: 두 번째 정렬된 배열\n    Returns:\n        병합된 정렬 배열\n    \\"\\"\"\n    # 구현:\n"""\n\n# 모델이 구현을 출력합니다\n# 예상: 투 포인터 병합 알고리즘',
-          codeLanguage: 'python',
-          promptExamples: [
-            { label: '❌ 나쁜 프롬프트', text: '배열 병합 코드를 생성하세요' },
-            { label: '✅ 좋은 프롬프트', text: '투 포인터 알고리즘을 사용하여 merge_sorted_arrays(arr1: List[int], arr2: List[int]) -> List[int]를 구현하세요. Docstring: 두 개의 정렬된 배열을 하나의 정렬된 배열로 병합합니다.' },
-          ],
-          image: '/images/local-llms-for-coding-workflows-generation-workflow-hero-ko.webp',
-          imageCaption: '코드 생성 워크플로: 함수 시그니처와 docstring이 포함된 상세 프롬프트 작성 → Qwen3-Coder 또는 CodeLlama 7B 모델에 전송 → 모델이 구현 생성 → 버그 검토 → 애플리케이션에 통합. 5단계 모두 필수입니다.',
-        },
-        codeReview: {
-          id: 'code-review',
-          title: '로컬 LLM으로 코드를 어떻게 리뷰합니까?',
-          content: [
-            '**버그, 스타일, 성능을 검토하도록 모델에 프롬프트를 입력하십시오. 로컬 모델은 일반적인 실수를 잡아내는 데 탁월하지만 아키텍처 결정에는 어려움을 겪습니다.**',
-          ],
-          callouts: [
-            { type: 'warning', text: '⚠️ **경고:** 로컬 모델은 개별 함수는 이해하지만 시스템 아키텍처는 이해하지 못합니다. 디자인 리뷰가 아닌 린트 수준의 검사에 사용하십시오.' },
-          ],
-          items: [
-            '프롬프트: "이 코드에서 버그, 보안 문제, 성능 이슈를 검토하세요." + 코드 스니펫.',
-            '모델 식별 항목: 사용되지 않은 변수, 잠재적 None 오류, 비효율적인 루프.',
-            '한계: 복잡한 도메인 로직이나 아키텍처 패턴을 이해할 수 없습니다.',
-          ],
-        },
-        testGeneration: {
-          id: 'test-generation',
-          title: '테스트를 어떻게 생성합니까?',
-          content: [
-            '**단위 테스트 요청 프롬프트와 함께 함수 코드를 모델에 입력하십시오. 프롬프트에 엣지 케이스와 오류 조건을 포함하십시오.**',
-          ],
-          callouts: [
-            { type: 'practice', text: '🛠️ **모범 사례:** 정상 케이스, 엣지 케이스, 오류 케이스를 포함하는 테스트를 요청하십시오. 예시: "정상 케이스 3개, 엣지 케이스 3개, 오류 케이스 2개를 포함하는 pytest 테스트를 작성하세요."' },
-          ],
-          codeBlock: '# 테스트 생성을 위한 프롬프트\nprompt = """\n이 함수에 대한 포괄적인 단위 테스트를 작성하세요:\n\n[함수 코드]\n\n다음을 포함하는 테스트를 생성하세요:\n- 정상 케이스\n- 엣지 케이스\n- 오류 케이스\n\npytest 형식 사용:\n\"\"\"\n\n# 모델이 어서션이 포함된 test_* 함수를 생성합니다',
-          codeLanguage: 'python',
-        },
-        ideIntegration: {
-          id: 'ide-integration',
-          title: 'IDE 연동을 어떻게 설정합니까?',
-          content: [
-            '**[VS Code와 Continue.dev](/ko/local-llms/local-llms-with-vscode-cursor)를 사용하거나 기본 로컬 LLM 지원이 내장된 Cursor 에디터로 전환하십시오. 두 방법 모두 키보드 단축키로 인라인 코드 제안을 트리거할 수 있습니다.**',
-          ],
-          callouts: [
-            { type: 'note', text: '📌 **참고:** Continue.dev는 로컬에서 Ollama를 실행해야 합니다. VS Code 기반의 Cursor 에디터는 Ollama를 기본 지원하므로 추가 설정이 필요하지 않습니다.' },
-          ],
-          items: [
-            'VS Code + Continue.dev: 확장 프로그램 설치 후 로컬 Ollama 서버(http://localhost:11434)를 연결하십시오.',
-            'Cursor 에디터: Ollama 기본 지원. 추가 설정 불필요.',
-            '인라인 완성: Ctrl+Shift+\\\\ (VS Code) 또는 Cmd+Shift+\\\\ (Mac)으로 로컬 LLM 제안을 트리거합니다.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-ide-setup-hero-ko.webp',
-          imageCaption: 'IDE 연동 설정: Ollama([ollama.ai](https://ollama.ai)) 설치 → Continue.dev VS Code 확장 설치 → localhost:11434 설정 → Qwen2.5-Coder 7B 모델 선택 → Ctrl+Shift+\\로 인라인 제안 트리거. 3단계 설정 완료.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '흔한 실수는 무엇입니까?',
-          items: [
-            '**검토 없이 생성된 코드를 신뢰하는 것.** 생성된 코드에는 버그가 있을 수 있습니다. 항상 검토하십시오.',
-            '**너무 작은 모델 사용.** Qwen2.5-Coder 7B가 실용적인 코딩의 최소 요구 사항입니다. 3B 모델은 저품질 코드를 생성합니다.',
-            '**컨텍스트를 제공하지 않는 것.** 코드 품질은 프롬프트 컨텍스트에 달려 있습니다. 함수 시그니처, 타입, docstring을 제공하십시오.',
-            '**아키텍처를 이해할 것으로 기대하는 것.** 로컬 모델은 개별 함수를 이해하지만 시스템 설계는 이해하지 못합니다.',
-            '**코딩 전용 모델을 사용하지 않는 것.** 범용 모델(Llama 3.1 8B, Mistral Small)은 코딩 모델(Qwen2.5-Coder 7B: 72%)보다 HumanEval에서 15~25% 낮은 점수를 기록합니다(Llama 3.1 8B: 55%). 항상 코드를 위해 특별히 훈련된 모델을 사용하십시오. Ollama에서: `ollama pull qwen2.5-coder:7b` — 코딩 작업에는 `ollama pull llama3.1:8b`가 아닙니다.',
-          ],
-          image: '/images/local-llms-for-coding-workflows-mistakes-hero-ko.webp',
-          imageCaption: '흔한 코딩 실수 대 모범 사례: 3B 모델 회피(낮은 정확도), 최소 Qwen2.5-Coder 7B 사용(72% HumanEval). 반복 횟수 제한(10~20), 항상 코드 검토, 범용 Mistral 또는 Llama가 아닌 코딩 전용 모델 사용.',
-        },
-        faqSection: {
-          id: 'faq',
-          title: '자주 묻는 질문',
-          faqs: [
-            {
-              q: '2026년 코딩에 가장 좋은 로컬 LLM은 무엇입니까?',
-              a: '24 GB VRAM에서 최고 품질을 위해 Qwen2.5-Coder 32B(92.7% HumanEval)를 사용하십시오. 5 GB VRAM에서 속도를 원하신다면 Qwen2.5-Coder 7B(72%)를 사용하십시오. Apple Silicon MacBook 사용자: Qwen2.5-Coder 7B는 Ollama를 통해 M1 Pro+에서 30~60 tok/sec로 실행됩니다.',
-            },
-            {
-              q: 'Qwen2.5-Coder 32B는 GitHub Copilot과 어떻게 비교됩니까?',
-              a: 'Qwen2.5-Coder 32B는 HumanEval에서 92.7%를 기록합니다 — Copilot의 GPT-5.2 백엔드(~94%)와 2% 이내의 차이입니다. 속도: 로컬은 제안당 2~5초 대 Copilot의 ~300ms(클라우드 이점). 품질은 거의 동등합니다. 프라이버시: 로컬은 코드를 온디바이스에 보관합니다. 비용: 로컬은 하드웨어 후 월 $0; Copilot은 월 $19($228/년).',
-            },
-            {
-              q: 'VS Code에서 로컬 코딩 LLM을 사용할 수 있습니까?',
-              a: '가능합니다 — Continue.dev 확장 프로그램(무료, 오픈 소스)을 설치하십시오. localhost:11434의 Ollama에 연결하도록 설정하십시오. Tab 또는 Ctrl+Shift+\\\\로 인라인 완성이 트리거됩니다. Continue.dev는 Qwen3-Coder, DeepSeek-Coder 및 모든 Ollama 모델을 지원합니다.',
-            },
-            {
-              q: '독점 코드베이스에는 Copilot과 로컬 LLM 중 어느 것이 낫습니까?',
-              a: '로컬 LLM이 낫습니다. Copilot을 사용하면 코드가 Microsoft/OpenAI 서버로 전송됩니다. Ollama의 로컬 모델을 사용하면 코드가 절대 외부로 나가지 않습니다. 규제 산업(금융, 의료, 국방)의 경우 로컬이 유일한 규정 준수 옵션입니다. HumanEval의 품질 차이는 ~2%로 미미합니다.',
-            },
-            {
-              q: '로컬 코딩 LLM에는 VRAM이 얼마나 필요합니까?',
-              a: '최소: Qwen2.5-Coder 7B Q4를 위해 5 GB VRAM. 권장: 7B 추론을 위해 8 GB. 프리미엄: 최고 품질의 Qwen2.5-Coder 32B를 위해 24 GB. RTX 4060 Ti(8 GB)는 7B 모델을 실행합니다. RTX 4070(12 GB)은 14~16B 모델을 실행합니다. RTX 4090/5090(24~32 GB)은 32B 모델을 실행합니다.',
-            },
-            {
-              q: '로컬 코딩 LLM은 Copilot처럼 자동 완성을 지원합니까?',
-              a: '지원합니다 — Continue.dev 또는 Cursor 에디터를 통해 사용할 수 있습니다. 두 방법 모두 모델이 커서 위아래의 코드를 보고 중간을 생성하는 fill-in-the-middle(FIM) 모드를 지원합니다. Qwen2.5-Coder 7B는 FIM을 기본 지원합니다. 응답 시간: GPU에서 1~3초(Copilot의 200~300ms 클라우드 대비).',
-            },
-            {
-              q: '내 코드베이스에 맞게 코딩 모델을 파인튜닝할 수 있습니까?',
-              a: '가능합니다 — Unsloth를 사용하여 LoRA/QLoRA로 파인튜닝하십시오. 인스트럭션 형식으로 코드베이스에서 500개 이상의 코드 예시를 준비하십시오(입력: 함수 시그니처 + docstring, 출력: 구현). 8 GB VRAM에서 Qwen2.5-Coder 7B 파인튜닝은 1~2시간이 소요됩니다. 일반적인 정확도 향상: 특정 코드 패턴에서 10~15%.',
-            },
-            {
-              q: '가장 많은 프로그래밍 언어를 지원하는 코딩 LLM은 무엇입니까?',
-              a: 'Qwen2.5-Coder 32B와 DeepSeek-Coder-V2 모두 Python, JavaScript, TypeScript, Rust, Go, Java, C++, SQL, Bash, Ruby를 포함한 90개 이상의 언어를 지원합니다. CodeLlama는 Python과 C++에서 가장 강력합니다. 틈새 언어(Haskell, Erlang, Elixir)의 경우 Qwen2.5-Coder 32B가 가장 넓은 지원 범위를 제공합니다.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '관련 자료',
-          items: [
-            '[로컬 LLM을 위한 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) — 코딩 모델을 위한 Cursor, Continue.dev, Cody 및 기타 IDE 도구 선택 가이드.',
-            '[VS Code와 Cursor로 로컬 LLM 사용하기](/ko/local-llms/local-llms-with-vscode-cursor) — 두 IDE에 대한 상세 설정 가이드',
-            '[프롬프트 엔지니어링 가이드](/prompt-engineering) — 코드 생성 개선을 위한 프롬프팅 기법 마스터',
-            '[코딩을 위한 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — 상세 벤치마크 및 모델 비교',
-            '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — GPU 요구 사항 및 비용 분석',
-            '[코드 검색을 위한 로컬 RAG](/ko/local-llms/local-rag-2026) — 의미론적 이해로 기존 코드 검색',
-            '[비즈니스를 위한 프라이빗 로컬 AI](/ko/local-llms/private-local-ai-for-business) — 엔터프라이즈 배포 및 규정 준수',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '출처',
-          items: [
-            '[HumanEval 벤치마크](https://github.com/openai/human-eval) — OpenAI의 공식 코드 생성 벤치마크',
-            '[Qwen3-Coder 모델 카드](https://github.com/QwenLM/Qwen3-Coder) — Qwen3-Coder 모델 사양 및 평가 결과',
-            '[Continue.dev IDE 확장](https://continue.dev) — 로컬 및 클라우드 LLM을 위한 오픈 소스 IDE 지원',
-            '로컬 LLM은 코드 생성에 탁월하지만 코드 품질은 프롬프트 품질에 달려 있습니다. 코딩 특화 프롬프트 기법을 학습하세요: [AI로 더 나은 코드 작성하기](https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai)에서 테스트, 리뷰, 반복에 대해 다룹니다.',
-          ],
-        },
+    "freshness_tier": "monthly",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/local-llms-for-coding-workflows-generation-workflow-hero-ko.webp",
+    "title": "로컬 LLM 코딩 2026: 모델, 에디터, 워크플로",
+    "seoTitle": "로컬 LLM 코딩 2026: 모델, 에디터, 워크플로",
+    "intro": "로컬 코딩 어시스턴트는 내 컴퓨터에서 실행되는 모델과, 코드와 프롬프트를 그 모델에 보내는 에디터 도구로 이루어집니다. 이 가이드는 Ollama에서 쓸 수 있는 코딩 모델을 나열하고, Continue, Cline, Aider를 연결하는 방법, 이 도구들이 아직 업데이트되는지, 코드 생성·리뷰·테스트용 프롬프트를 설명합니다. 직접 측정하지 않았으므로 벤치마크 점수는 싣지 않았습니다.",
+    "metaDescription": "로컬 LLM 코딩: Ollama 모델, Continue·Cline·Aider 설정, 도구별 최근 업데이트 날짜, 코드 생성·리뷰·테스트용 프롬프트를 정리합니다.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**로컬 코딩 환경은 Ollama가 제공하는 코딩 가능 모델과 Continue나 Cline 같은 에디터 도구를 조합하며, 컨텍스트 창을 의도적으로 설정해야 합니다. 도구에 의존하기 전에 각 도구의 최근 업데이트를 확인하세요. Aider는 2026년 5월 22일 이후 업데이트가 없고, Roo Code는 2026년 5월 15일에 종료되었습니다.**",
+    "audience": "Ollama로 로컬 코딩 어시스턴트를 구성하는 개발자",
+    "readTime": "9분 읽기",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "coding with local LLMs",
+    "toc": [
+      {
+        "label": "핵심 내용",
+        "anchor": "#key-takeaways"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'SWE-bench 및 HumanEval 점수 기준 최고의 로컬 코딩 LLM 2026',
-        'numberOfItems': 6,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Kimi K2.6', 'description': '58.6 SWE-Bench Pro. MoE(32B 활성 / 총 1T). 수정된 MIT 라이선스. 최고의 로컬 코딩 모델. ollama run kimi-k2.6' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Qwen3.8-27B', 'description': '61.7% SWE-bench. 22GB VRAM. 최고의 dense(비 MoE) 코딩 모델. ollama run qwen3.8:27b' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Devstral Small 24B', 'description': '에이전트형 코딩(다중 파일 편집, 디버깅 루프)에 최적. 16GB VRAM. ollama run devstral-small:24b' },
-          { '@type': 'ListItem', 'position': 4, 'name': 'Codestral 22B', 'description': 'IDE 자동완성을 위해 FIM에 최적화됨. 14GB VRAM. Continue.dev를 위한 최고의 로컬 Copilot 대안. ollama run codestral:22b' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '~76% HumanEval(레거시). 5GB VRAM. 8GB VRAM 등급에 최적. ollama run qwen3:8b' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'gpt-oss:20b', 'description': 'OpenAI의 오픈 웨이트, 총 21B / 활성 3.6B MoE, 조정 가능한 추론. 16GB VRAM을 위한 대안. ollama run gpt-oss:20b' },
+      {
+        "label": "코딩용으로 어떤 모델을 실행할 수 있나요?",
+        "anchor": "#best-models"
+      },
+      {
+        "label": "Ollama로 로컬 설정하기",
+        "anchor": "#local-setup"
+      },
+      {
+        "label": "Continue로 에디터 연동하기",
+        "anchor": "#ide-integration"
+      },
+      {
+        "label": "에이전트 도구와 업데이트 상태",
+        "anchor": "#agent-tools"
+      },
+      {
+        "label": "코드 생성",
+        "anchor": "#code-generation"
+      },
+      {
+        "label": "코드 리뷰",
+        "anchor": "#code-review"
+      },
+      {
+        "label": "테스트 생성",
+        "anchor": "#test-generation"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "출처",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "경고: Aider는 2026년 5월 22일 이후 업데이트가 없어(6개월 이상) 유지보수가 중단되었을 수 있습니다. 의존하기 전에 저장소를 확인하세요. Roo Code의 저장소는 2026년 5월 15일에 소유자가 보관(archive) 처리했고, README에는 확장이 종료되었다고 적혀 있습니다."
+          }
         ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "로컬 코딩 환경은 Ollama가 제공하는 코딩 가능 모델과 Continue나 Cline 같은 에디터 도구를 조합하고, 컨텍스트 창을 의도적으로 설정하며, 각 도구의 최근 업데이트를 확인합니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "쉽게 말해 AI 모델을 내 컴퓨터에서 실행하고 에디터의 플러그인이 그 모델과 대화합니다. 코드 초안 작성, 리뷰, 테스트 작성은 가능하지만 결과는 직접 검토해야 하고, 플러그인 자체가 아직 유지보수되는지도 확인해야 합니다."
+          }
+        ],
+        "items": [
+          "**모델:** Ollama 라이브러리에는 Qwen3-Coder 30B(다운로드 19 GB, 컨텍스트 256K), gpt-oss 20B(14 GB, 128K), Devstral Small 2 24B(15 GB, 384K)가 있습니다. 다운로드 크기는 실행 중에 필요한 메모리가 아닙니다.",
+          "**도구:** Continue, Cline, Kilo Code, OpenCode는 이번 확인 직전 며칠 안에 업데이트되었습니다(2026년 12월 9일~2026년 12월 11일). Aider는 2026년 5월 22일 이후 업데이트가 없고, Roo Code는 2026년 5월 15일에 종료되었습니다.",
+          "**컨텍스트:** 에이전트 도구는 요청마다 파일 내용과 기록을 보냅니다. `OLLAMA_CONTEXT_LENGTH`를 설정하고 `ollama ps`로 할당된 크기를 확인하세요.",
+          "**개인정보:** 프롬프트는 내 컴퓨터의 Ollama 서버로 가지만, 에디터 확장에는 자체 클라우드 기능이나 텔레메트리가 있을 수 있습니다. 비공개 코드를 쓰기 전에 각 도구의 설정을 확인하세요.",
+          "**리뷰:** 생성된 코드는 다른 기여와 똑같이 다루세요. 읽고, 테스트를 실행하고, 읽지 않은 채 병합하지 마세요. 이 페이지는 자체 벤치마크 점수를 게시하지 않습니다."
+        ]
       },
+      "bestModels": {
+        "id": "best-models",
+        "title": "코딩용으로 로컬에서 어떤 모델을 실행할 수 있나요?",
+        "content": [
+          "**Ollama 라이브러리에는 로컬에서 실행되는 코딩 가능 모델이 여럿 있으며, 아래 세 가지는 이 페이지가 라이브러리 페이지에서 확인한 모델입니다.** 세 모델 모두 도구 호출 지원이 표시되어 있으며, Cline 같은 에이전트 도구가 이를 사용합니다.",
+          "이 페이지는 순위를 매기지 않습니다. 벤치마크를 실행하지 않았고, 이전의 SWE-bench·HumanEval 수치는 날짜가 있는 1차 출처와 연결되지 않아 삭제했습니다. 필요한 컨텍스트에서 메모리에 들어가는 가장 큰 모델을 고르고, 자신의 저장소에서 실제 작업으로 시험하세요."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "참고: “다운로드”는 Ollama 라이브러리 페이지에 표시된 파일 크기이며 실행 시 필요한 메모리가 아닙니다. 컨텍스트 창이 클수록 메모리를 더 씁니다(Ollama 컨텍스트 길이 문서). 라이선스는 Hugging Face 모델 카드(Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2)에서 가져왔으며 Ollama 라이브러리 페이지가 아닙니다. Apache-2.0은 조건에 따라 사용·수정·배포를 허용하므로 자신의 경우에 대해 라이선스 본문을 읽으세요."
+          }
+        ],
+        "rows": [
+          {
+            "모델": "Qwen3-Coder 30B-A3B",
+            "Ollama 태그": "`qwen3-coder:30b`",
+            "다운로드": "19 GB",
+            "컨텍스트": "256K",
+            "라이선스": "Apache-2.0"
+          },
+          {
+            "모델": "gpt-oss 20B",
+            "Ollama 태그": "`gpt-oss:20b`",
+            "다운로드": "14 GB",
+            "컨텍스트": "128K",
+            "라이선스": "Apache-2.0"
+          },
+          {
+            "모델": "Devstral Small 2 (24B)",
+            "Ollama 태그": "`devstral-small-2:24b`",
+            "다운로드": "15 GB",
+            "컨텍스트": "384K",
+            "라이선스": "Apache-2.0"
+          }
+        ],
+        "columns": [
+          "모델",
+          "Ollama 태그",
+          "다운로드",
+          "컨텍스트",
+          "라이선스"
+        ]
+      },
+      "localSetup": {
+        "id": "local-setup",
+        "title": "Ollama로 코딩 모델을 실행하려면?",
+        "content": [
+          "**모델을 받고, 선택한 컨텍스트 길이로 서버를 시작한 뒤 `ollama ps`로 결과를 확인하세요.** Ollama 문서에 따르면 기본 컨텍스트는 VRAM에 따라 달라지고(24 GiB 미만 4k, 24~48 GiB 32k, 48 GiB 이상 256k) `OLLAMA_CONTEXT_LENGTH`로 바꿀 수 있습니다. Aider 문서는 2k 기본값을 설명하므로 출처가 충돌합니다. 실제 값을 확인하세요.",
+          "Ollama 데스크톱 앱을 쓴다면 `ollama serve` 대신 설정의 슬라이더로 컨텍스트 길이를 정하세요. Windows에서는 `setx`로 환경 변수를 설정하고 셸을 다시 시작합니다. 설치 방법은 [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)에 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "경고: 추가 보호 없이 서버를 `0.0.0.0`에 바인딩하거나 포트를 열지 마세요. Ollama의 로컬 API는 인증을 요구하지 않아([Ollama 문서](https://docs.ollama.com/api/authentication)), 포트에 접속할 수 있는 누구나 모델을 사용할 수 있습니다. 방화벽이나 인증이 있는 리버스 프록시를 사용하세요."
+          }
+        ],
+        "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
+        "codeLanguage": "bash"
+      },
+      "ideIntegration": {
+        "id": "ide-integration",
+        "title": "Continue를 Ollama에 연결하려면?",
+        "content": [
+          "**Continue의 `config.yaml`에 `provider: ollama`와 모델 태그를 지정해 Ollama 모델을 추가하세요.** Continue 설정 레퍼런스에는 역할 `chat`, `autocomplete`, `embed`, `rerank`, `edit`, `apply`, `summarize`가 나와 있으며, 기본 역할은 `chat`, `edit`, `apply`, `summarize`입니다.",
+          "탭 자동완성은 모델 카드가 fill-in-the-middle 지원을 밝힌 경우에만 `autocomplete` 역할을 지정하세요. 이 페이지는 위 모델들에 대해 이를 확인하지 않았습니다. Cursor와 VS Code 세부 내용은 [VS Code와 Cursor에서 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)을 참고하세요."
+        ],
+        "codeBlock": "# Continue config.yaml  (the Ollama server must be running)\nname: Local coding\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen3-Coder 30B (Ollama)\n    provider: ollama\n    model: qwen3-coder:30b\n    # apiBase: http://<remote-host>:11434   # only for a remote Ollama server\n    roles:\n      - chat\n      - edit\n      - apply",
+        "codeLanguage": "yaml"
+      },
+      "agentTools": {
+        "id": "agent-tools",
+        "title": "어떤 에이전트 도구가 아직 업데이트되나요?",
+        "content": [
+          "**Continue, Cline, Kilo Code, OpenCode는 이번 확인 직전 일주일 안에 업데이트되었고, Aider와 Roo Code는 그렇지 않습니다.** 날짜는 GitHub 최신 릴리스와 마지막 push 중 더 최근 것이며, 2026년 12월 11일에 GitHub API로 읽었습니다. Aider의 최신 릴리스 v0.86.0은 2025년 8월 9일자입니다.",
+          "오래됨은 상위(upstream) 업데이트가 3개월 넘게 없다는 뜻이며, Aider와 Roo Code는 모두 6개월을 넘었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "경고: Aider는 2026년 5월 22일 이후 업데이트가 없어(6개월 이상) 유지보수가 중단되었을 수 있습니다. 의존하기 전에 저장소를 확인하세요. Roo Code의 저장소는 2026년 5월 15일에 소유자가 보관(archive) 처리했고, README에는 확장이 종료되었다고 적혀 있습니다."
+          }
+        ],
+        "rows": [
+          {
+            "도구": "[Continue](https://github.com/continuedev/continue)",
+            "최근 업스트림 업데이트": "2026년 12월 9일",
+            "상태": "활성; Apache-2.0"
+          },
+          {
+            "도구": "[Cline](https://github.com/cline/cline)",
+            "최근 업스트림 업데이트": "2026년 12월 11일",
+            "상태": "활성; Apache-2.0"
+          },
+          {
+            "도구": "[Kilo Code](https://github.com/Kilo-Org/kilocode)",
+            "최근 업스트림 업데이트": "2026년 12월 11일",
+            "상태": "활성; MIT"
+          },
+          {
+            "도구": "[OpenCode](https://github.com/anomalyco/opencode)",
+            "최근 업스트림 업데이트": "2026년 12월 11일",
+            "상태": "활성; MIT"
+          },
+          {
+            "도구": "[Aider](https://github.com/Aider-AI/aider)",
+            "최근 업스트림 업데이트": "2026년 5월 22일",
+            "상태": "경고: 6개월 이상 업데이트 없음"
+          },
+          {
+            "도구": "[Roo Code](https://github.com/RooCodeInc/Roo-Code)",
+            "최근 업스트림 업데이트": "2026년 5월 15일",
+            "상태": "보관됨; 확장 종료"
+          }
+        ],
+        "columns": [
+          "도구",
+          "최근 업스트림 업데이트",
+          "상태"
+        ],
+        "items": [
+          "**Cline:** Cline 설정에서 Ollama 제공자를 고르고, 기본 URL을 `http://localhost:11434`로 설정한 뒤 모델을 선택합니다. 문서는 “Use Compact Prompt” 활성화, 작업 범위 좁히기, 컨텍스트가 커지면 새 작업 시작을 권합니다.",
+          "**Aider(위 경고 참고):** `OLLAMA_API_BASE=http://127.0.0.1:11434`를 export하고 `aider --model ollama_chat/qwen3-coder:30b`를 실행하세요. 문서는 `ollama_chat/` 접두사와 Ollama 쪽의 더 큰 컨텍스트를 권합니다.",
+          "**Roo Code:** README는 대안으로 커뮤니티 포크인 ZooCode와 Cline을 언급합니다. 이 페이지는 ZooCode를 검토하지 않았습니다."
+        ]
+      },
+      "codeGeneration": {
+        "id": "code-generation",
+        "title": "로컬 모델로 코드를 생성하려면?",
+        "content": [
+          "**모델에 시그니처, 타입, docstring, 예시를 주고 원하는 출력을 말하세요.** 출력 형식을 밝힌 짧고 구체적인 프롬프트는 열린 요청보다 검증하기 쉽습니다. 문구, 샘플링, 템플릿은 [로컬 모델 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models)을 참고하세요."
+        ],
+        "callouts": [
+          {
+            "type": "insight",
+            "text": "핵심: 입출력 예시가 있는 함수 시그니처는 한 문단의 설명보다 모델에 더 많은 것을 알려 줍니다."
+          }
+        ],
+        "codeBlock": "Implement this function. Return only the code in one block, with type hints.\n\ndef merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int]:\n    \"\"\"Merge two sorted lists into one sorted list.\n\n    Example: merge_sorted_arrays([1, 3], [2, 4]) == [1, 2, 3, 4]\n    \"\"\"",
+        "codeLanguage": "text",
+        "promptExamples": [
+          {
+            "label": "약한 프롬프트",
+            "text": "Generate code for merging arrays"
+          },
+          {
+            "label": "더 나은 프롬프트",
+            "text": "Implement merge_sorted_arrays(arr1: list[int], arr2: list[int]) -> list[int] with a two-pointer approach. Return only the code in one block."
+          }
+        ]
+      },
+      "codeReview": {
+        "id": "code-review",
+        "title": "로컬 모델로 코드를 리뷰하려면?",
+        "content": [
+          "**diff나 함수를 붙여 넣고 버그, 오류 처리, 보안 문제, 이름 짓기 같은 구체적 점검을 요청하세요.** 모델은 준 내용만 볼 수 있으므로 주변 타입과 의도한 동작을 포함하세요."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "경고: 스니펫을 리뷰하는 모델은 시스템 전체를 보지 못합니다. 린터, 테스트, 사람의 리뷰를 대체하지 말고 추가 점검 수단으로 쓰세요."
+          }
+        ],
+        "items": [
+          "프롬프트: “이 함수의 버그, 처리되지 않은 오류, 보안 문제를 검토하세요. 각 발견에 줄 번호와 수정안을 붙이세요.”",
+          "발견 사항을 목록으로 받아 각각을 코드와 대조하세요.",
+          "제안된 변경은 직접 검증하세요. 모델은 존재하지 않는 문제를 보고할 수 있습니다."
+        ]
+      },
+      "testGeneration": {
+        "id": "test-generation",
+        "title": "로컬 모델로 테스트를 생성하려면?",
+        "content": [
+          "**함수를 주고 사용하는 프레임워크로 테스트를 요청하며, 정상·경계·오류 케이스를 명시하세요.** 생성된 테스트를 실행하고 읽어 보세요. 항상 통과하는 테스트는 아무것도 증명하지 않습니다. 요청 예: “이 함수의 pytest 테스트를 작성하세요. 정상 3개, 경계 3개, 오류 2개.”"
+        ],
+        "callouts": [
+          {
+            "type": "practice",
+            "text": "모범 사례: 코드를 바꾸기 전후에 테스트를 실행하고, 함수를 일부러 망가뜨렸을 때 생성된 테스트가 최소 하나는 실패하는지 확인하세요."
+          }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "로컬 코딩 환경에서 흔한 실수는 무엇인가요?",
+        "items": [
+          "**유지보수되지 않는 도구에 의존하기.** 도구를 채택하기 전에 최근 업스트림 업데이트를 확인하세요. Aider와 Roo Code는 위에 표시했습니다.",
+          "**에이전트 작업에 기본 컨텍스트 쓰기.** 에이전트는 많은 파일을 보냅니다. `OLLAMA_CONTEXT_LENGTH`를 설정하고 `ollama ps`를 확인하세요.",
+          "**생성된 코드를 읽지 않고 병합하기.** 검토하고 테스트를 실행하세요.",
+          "**모델만으로 개인정보가 보호된다고 가정하기.** 모델은 로컬에서 실행되지만 에디터 도구의 확장, 텔레메트리, 클라우드 옵션은 여전히 데이터를 보낼 수 있습니다. 설정을 확인하세요.",
+          "**Ollama를 네트워크에 노출하기.** 로컬 API가 인증을 요구하지 않으므로 localhost에 두거나 보호 장치를 추가하세요."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "코딩에는 어떤 로컬 LLM을 써야 하나요?",
+            "a": "Ollama 라이브러리는 로컬 선택지로 Qwen3-Coder 30B, gpt-oss 20B, Devstral Small 2 24B를 나열합니다(위 표 참고). 이 페이지는 벤치마크를 실행하지 않았으므로 순위를 매기지 않습니다. 필요한 컨텍스트에서 메모리에 들어가는 가장 큰 모델을 골라 자신의 저장소의 실제 작업으로 시험하세요."
+          },
+          {
+            "q": "Ollama와 함께 어떤 에디터 도구를 써야 하나요?",
+            "a": "Continue, Cline, Kilo Code, OpenCode는 이번 확인 직전 일주일 안에 업데이트되었습니다. Continue, Cline, Aider는 Ollama 설정을 문서화하고 있습니다(Continue: `provider: ollama`, Cline: Ollama 제공자와 `http://localhost:11434`, Aider: `ollama_chat/<model>`). 에디터 확장이나 터미널 같은 작업 방식에 따라 고르고, 먼저 최근 업데이트 날짜를 확인하세요."
+          },
+          {
+            "q": "Roo Code는 아직 유지보수되나요?",
+            "a": "아니요. GitHub 저장소는 2026년 5월 15일에 소유자가 보관 처리했고, README에는 확장이 종료되었다고 적혀 있습니다. README는 대안으로 커뮤니티 포크인 ZooCode와 Cline을 언급합니다."
+          },
+          {
+            "q": "Aider는 아직 유지보수되나요?",
+            "a": "GitHub의 마지막 push는 2026년 5월 22일이고, 최신 릴리스 v0.86.0은 2025년 8월 9일자입니다. 6개월 넘게 업데이트가 없으므로 유지보수가 중단되었을 수 있습니다. 의존하기 전에 저장소를 확인하세요."
+          },
+          {
+            "q": "코딩 에이전트에는 컨텍스트가 얼마나 필요한가요?",
+            "a": "단일한 수치는 없습니다. 에이전트 도구는 요청마다 파일 내용과 기록을 보냅니다. Ollama의 기본값은 VRAM에 따라 다르고(24 GiB 미만 4k, 24~48 GiB 32k, 48 GiB 이상 256k), Aider 문서는 2k 기본값을 설명하므로 출처가 충돌합니다. `OLLAMA_CONTEXT_LENGTH`를 설정하고 `ollama ps`로 확인하며, Cline 문서의 권고대로 작업 범위를 좁히세요."
+          },
+          {
+            "q": "로컬 모델이면 내 코드는 비공개로 유지되나요?",
+            "a": "프롬프트는 내 컴퓨터의 Ollama 서버로 가므로 이 경로로는 모델 제공자에게 전송되지 않습니다. 다만 에디터 확장에는 자체 클라우드 기능이나 텔레메트리가 있을 수 있으므로, 비공개 코드를 쓰기 전에 각 도구의 설정과 개인정보 문서를 읽으세요."
+          },
+          {
+            "q": "로컬 모델이 클라우드 코딩 어시스턴트를 대체할 수 있나요?",
+            "a": "작업, 모델, 하드웨어에 따라 다르며, 이 페이지에는 이를 판가름할 벤치마크 비교가 없습니다. 로컬 구성은 모델 제공자에게 프롬프트를 보내지 않아도 되지만 하드웨어의 제약을 받습니다. 자신의 저장소의 대표적인 작업으로 시험해 비교하세요."
+          },
+          {
+            "q": "Ollama를 네트워크에 노출해도 안전한가요?",
+            "a": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 글",
+        "items": [
+          "[로컬 LLM에 가장 좋은 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) — Cursor, Continue 등 에디터 도구 비교.",
+          "[로컬 AI 코드 리뷰 vs CodeRabbit](/ko/local-llms/local-ai-code-review-vs-coderabbit) — 셀프 호스팅 리뷰 파이프라인과 SaaS 리뷰 봇 비교.",
+          "[VS Code와 Cursor에서 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor) — 두 에디터의 설정 가이드.",
+          "[로컬 모델 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models) — 템플릿, 샘플링, 구조화된 출력.",
+          "[코딩에 가장 좋은 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — 코딩용 모델 비교.",
+          "[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — GPU와 메모리 요구 사항.",
+          "[코드 검색을 위한 로컬 RAG](/ko/local-llms/local-rag-2026) — 기존 코드를 의미로 검색.",
+          "[기업용 프라이빗 로컬 AI](/ko/local-llms/private-local-ai-for-business) — 배포와 규정 준수."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[Ollama: API 인증](https://docs.ollama.com/api/authentication) — API 인증 — 로컬 API는 인증을 요구하지 않습니다.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — 모델 카드 — 라이선스.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — 모델 카드 — 라이선스.",
+          "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — 태그, 다운로드 크기, 컨텍스트 창.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — 태그, 크기, 컨텍스트 창.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — 태그, 크기, 컨텍스트, 기능.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 라이선스, 파라미터 수, 컨텍스트 길이.",
+          "[Ollama context length](https://docs.ollama.com/context-length) — VRAM별 기본 컨텍스트와 `OLLAMA_CONTEXT_LENGTH`.",
+          "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml 필드와 역할.",
+          "[Cline: Ollama](https://docs.cline.bot/provider-config/ollama) — Ollama 제공자 설정과 컨텍스트 조언.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollama 설정과 2k 컨텍스트 경고.",
+          "[Roo Code repository](https://github.com/RooCodeInc/Roo-Code) — 보관 배너와 종료 공지.",
+          "GitHub API(2026년 12월 11일 조회): [continuedev/continue](https://github.com/continuedev/continue), [cline/cline](https://github.com/cline/cline), [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode), [anomalyco/opencode](https://github.com/anomalyco/opencode), [Aider-AI/aider](https://github.com/Aider-AI/aider), [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)의 최신 릴리스와 마지막 push."
+        ]
+      }
     },
-  };
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "로컬 LLM 코딩 2026: 모델, 에디터, 워크플로",
+      "description": "로컬 LLM 코딩: Ollama 모델, Continue·Cline·Aider 설정, 도구별 최근 업데이트 날짜, 코드 생성·리뷰·테스트용 프롬프트를 정리합니다.",
+      "url": "https://www.promptquorum.com/ko/local-llms/local-llms-for-coding-workflows",
+      "inLanguage": "ko",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "로컬 AI 코딩 어시스턴트"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama 코딩 모델"
+        },
+        {
+          "@type": "Thing",
+          "name": "Continue와 Ollama 설정"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cline과 Ollama 설정"
+        },
+        {
+          "@type": "Thing",
+          "name": "로컬 코드 리뷰와 테스트 생성"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cline"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Aider"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenCode"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Ollama로 로컬 코딩 어시스턴트를 구성하는 개발자"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "코딩에는 어떤 로컬 LLM을 써야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama 라이브러리는 로컬 선택지로 Qwen3-Coder 30B, gpt-oss 20B, Devstral Small 2 24B를 나열합니다(위 표 참고). 이 페이지는 벤치마크를 실행하지 않았으므로 순위를 매기지 않습니다. 필요한 컨텍스트에서 메모리에 들어가는 가장 큰 모델을 골라 자신의 저장소의 실제 작업으로 시험하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama와 함께 어떤 에디터 도구를 써야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continue, Cline, Kilo Code, OpenCode는 이번 확인 직전 일주일 안에 업데이트되었습니다. Continue, Cline, Aider는 Ollama 설정을 문서화하고 있습니다(Continue: `provider: ollama`, Cline: Ollama 제공자와 `http://localhost:11434`, Aider: `ollama_chat/<model>`). 에디터 확장이나 터미널 같은 작업 방식에 따라 고르고, 먼저 최근 업데이트 날짜를 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Roo Code는 아직 유지보수되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. GitHub 저장소는 2026년 5월 15일에 소유자가 보관 처리했고, README에는 확장이 종료되었다고 적혀 있습니다. README는 대안으로 커뮤니티 포크인 ZooCode와 Cline을 언급합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aider는 아직 유지보수되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GitHub의 마지막 push는 2026년 5월 22일이고, 최신 릴리스 v0.86.0은 2025년 8월 9일자입니다. 6개월 넘게 업데이트가 없으므로 유지보수가 중단되었을 수 있습니다. 의존하기 전에 저장소를 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "코딩 에이전트에는 컨텍스트가 얼마나 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "단일한 수치는 없습니다. 에이전트 도구는 요청마다 파일 내용과 기록을 보냅니다. Ollama의 기본값은 VRAM에 따라 다르고(24 GiB 미만 4k, 24~48 GiB 32k, 48 GiB 이상 256k), Aider 문서는 2k 기본값을 설명하므로 출처가 충돌합니다. `OLLAMA_CONTEXT_LENGTH`를 설정하고 `ollama ps`로 확인하며, Cline 문서의 권고대로 작업 범위를 좁히세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로컬 모델이면 내 코드는 비공개로 유지되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "프롬프트는 내 컴퓨터의 Ollama 서버로 가므로 이 경로로는 모델 제공자에게 전송되지 않습니다. 다만 에디터 확장에는 자체 클라우드 기능이나 텔레메트리가 있을 수 있으므로, 비공개 코드를 쓰기 전에 각 도구의 설정과 개인정보 문서를 읽으세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로컬 모델이 클라우드 코딩 어시스턴트를 대체할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "작업, 모델, 하드웨어에 따라 다르며, 이 페이지에는 이를 판가름할 벤치마크 비교가 없습니다. 로컬 구성은 모델 제공자에게 프롬프트를 보내지 않아도 되지만 하드웨어의 제약을 받습니다. 자신의 저장소의 대표적인 작업으로 시험해 비교하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama를 네트워크에 노출해도 안전한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Ollama와 Continue로 로컬 코딩 모델을 실행하는 방법",
+      "inLanguage": "ko",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "코딩 모델 다운로드",
+          "text": "ollama pull qwen3-coder:30b"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "더 큰 컨텍스트 창으로 Ollama 시작",
+          "text": "OLLAMA_CONTEXT_LENGTH=32768 ollama serve"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "할당된 컨텍스트와 GPU 사용 확인",
+          "text": "ollama ps"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Continue의 config.yaml에 모델 추가",
+          "text": "provider: ollama, model: qwen3-coder:30b"
+        }
+      ]
+    }
+  },
+}

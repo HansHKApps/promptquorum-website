@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // README + GitHub API license field (spdx Apache-2.0) + PyPI metadata, read 2026-10-23; pretrained models carry their own licences
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no minimum stated by the project; needs PyTorch >= 2.7.1 and Python >= 3.8.1 per PyPI; GPU use is for training (README: single and multi-GPU training) — read 2026-10-23
-  stars: 11899, // github.com/speechbrain/speechbrain via GitHub API, read 2026-10-23
+  stars: 11979, // github.com/speechbrain/speechbrain via GitHub API, read 2026-12-11
   addedDate: '2026-10-23',
   status: 'listed',
   uses: ['audio'],
@@ -45,12 +45,12 @@ export const app: ToolRecord = {
   // (not stated, never false). Re-check when the project documents them.
   compare: {},
   pqReview: {
-    date: '2026-10-23',
+    date: '2026-12-11',
     version: '1.1.2',
     versionSourceUrl: 'https://github.com/speechbrain/speechbrain/releases/tag/v1.1.2',
   },
   verdict: 'Best for researchers, students and developers who want to train, fine-tune or script speech and text models in PyTorch with reproducible recipes; not a download-and-dictate app, and it needs Python and PyTorch skills.',
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-14', // GitHub: release v1.1.2 published 2026-10-14T23:27:34Z (latest push 2026-10-14T23:12:55Z), read via the GitHub API 2026-10-23
-  lastUpstreamUpdateSource: 'https://github.com/speechbrain/speechbrain/releases/tag/v1.1.2',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-11-25', // GitHub: latest push 2026-11-25 (docs-only commit; latest release remains v1.1.2, 2026-10-14), read 2026-12-11. Previously: release v1.1.2 published 2026-10-14T23:27:34Z (latest push 2026-10-14T23:12:55Z), read via the GitHub API 2026-10-23
+  lastUpstreamUpdateSource: 'https://github.com/speechbrain/speechbrain',
 }
