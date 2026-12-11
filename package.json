@@ -7,6 +7,8 @@
     "test:promo-pilot": "node scripts/validate-promo-pilot.mjs",
     "test:affiliate-banner-assignment": "node scripts/validate-affiliate-banner-assignment.mjs",
     "test:affiliate-banner-rollout": "node scripts/validate-affiliate-banner-rollout.mjs",
+    "test:banner-text-test": "node scripts/test-banner-text-test.mjs",
+    "assign:banner-text-test": "node scripts/assign-banner-text-test.mjs",
     "test:aff-banner-report": "node scripts/test-aff-banner-report.mjs",
     "aff-banner:report": "node scripts/aff-banner-report.mjs",
     "check:affiliate-banner-links": "node scripts/check-affiliate-banner-links.mjs",

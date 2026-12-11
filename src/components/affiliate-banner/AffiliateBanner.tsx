@@ -22,6 +22,7 @@ import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
 import { AFF_SIDE_PANEL_PAGES } from '@/lib/affiliate-banners/extra'
 import { bannerPlansFor, type BannerPlan } from '@/lib/affiliate-banners/lookup'
+import { bannerLine, textArmFor } from '@/lib/affiliate-banners/text-test'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
 import { trackAffBanner, type AffBannerContext } from '@/lib/tracking/affiliate-banner'
 import { localeFromPath } from '@/lib/tracking/promo'
@@ -179,6 +180,7 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
   const routing: RouteMeta | null = useRouteMeta(offer.id, locale, 'banner', internalPageForOffer(offer.id, locale), ROUTING_ON)
   const routed = ROUTING_ON && routing !== null
   const label = ui.cta.replace('{vendor}', routed ? routing.merchant : link.vendor)
+  const line = stripText(plan, offer, locale) ? bannerLine(textArmFor(plan.group), offer.category, locale, routed ? routing.merchant : link.vendor) : null
   const base = img.src.replace('.webp', '')
   // Three compositions per picture (centred, left, zoomed right) so the strips do not all look the same; stable per page.
   const v = plan.extra ? (plan.extra.v ?? '') : PAGE_BANNER_IMAGES[plan.group] ? '' : ['', '-b', '-c'][[...plan.group].reduce((n, c) => n + c.charCodeAt(0), 0) % 3]
@@ -207,6 +209,11 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`${base}-strip${v}-320x50.webp`} srcSet={`${base}-strip${v}-320x50.webp 1x, ${base}-strip${v}-320x50@2x.webp 2x`} alt={img.alt} loading="lazy" decoding="async" className="h-full w-full object-contain" />
         </picture>
+        {line && (
+          <span className="absolute inset-y-0 start-2 end-12 flex items-center md:end-16" data-aff-text-arm={textArmFor(plan.group) ?? undefined}>
+            <span className="line-clamp-2 rounded bg-black/65 px-2 py-0.5 text-[11px] font-bold leading-tight text-white shadow-md sm:text-sm md:px-3 md:py-1 md:text-lg">{line}</span>
+          </span>
+        )}
         <span className="absolute inset-y-0 end-2 flex items-center">
           <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-lg ring-1 ring-white/60 transition-transform group-hover:scale-110 md:h-10 md:w-10">
             <span className="sr-only">{label}</span>
@@ -218,6 +225,13 @@ function PureBanner({ plan, offer, locale, innerRef, played, onClick }: { plan: 
       <p className="mt-1 text-[11px] leading-snug text-text-secondary">{ui.disclosure}</p>
     </aside>
   )
+}
+
+/** Text laid over the strip for the text arms of the banner test (null for every other arm and for photo banners). Vendor = the shop of the page language; the routed shop name is used by the button label. */
+function stripText(plan: BannerPlan, offer: BannerOffer, locale: BannerLocale): string | null {
+  const firstImg = BANNER_IMAGES[offer.id as OfferId]
+  if (!firstImg || firstImg.author || offer.id !== plan.offers[0]?.id) return null
+  return bannerLine(textArmFor(plan.group), offer.category, locale, offer.merchantsByLocale[locale][0]?.vendor ?? '')
 }
 
 function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {
@@ -238,6 +252,8 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
     testGroup: plan.testGroup,
     bannerSlot: plan.bannerSlot,
     bannerCount: plan.bannerCount,
+    testArm: textArmFor(plan.group) ?? 'none',
+    textVariant: stripText(plan, offer, locale) ? (textArmFor(plan.group) ?? 'none') : 'none',
   })
   const ctxRef = useRef(ctxFor(plan.offers[0]))
   useEffect(() => {

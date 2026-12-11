@@ -23,6 +23,10 @@ export interface AffBannerContext {
   bannerSlot?: string
   /** banners on this page (1 or 2) */
   bannerCount?: number
+  /** Text/position test arm of the page: C | T1 | T2 | T3 | T4 | P1, or 'none' for pages outside the test. */
+  testArm?: string
+  /** What the strip actually showed: the arm when text was rendered, else 'none'. Read-outs use this, not test_arm, for text arms. */
+  textVariant?: string
 }
 
 export interface AffBannerClick {
@@ -50,6 +54,8 @@ export function affBannerProps(ctx: AffBannerContext): Record<string, string | n
     test_group: ctx.testGroup ?? 'pilot',
     banner_slot: ctx.bannerSlot ?? 'top',
     banner_count: ctx.bannerCount ?? 1,
+    test_arm: ctx.testArm ?? 'none',
+    text_variant: ctx.textVariant ?? 'none',
     routing_on: bannerRoutingOn(),
     locale: localeFromPath(page),
     cluster: clusterFromPath(page),

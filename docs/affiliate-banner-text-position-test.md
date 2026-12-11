@@ -16,7 +16,16 @@ Owner decision (Hans, 2026-12-11): the banner strip shows a product picture and 
 - **Read-out:** per arm: views, clicks, click rate, 95% range, vs C; per cluster; desktop vs mobile. Same-window comparison only. Stop rule: any arm below C by a clear margin after 1,500 views is switched off.
 - **Do not touch:** the 20 hold-out pages of the SEO test (they have no banners edited by this test; keep it that way).
 
-## Still to build (needs a repo session with the gates)
-1. `AffiliateBanner.tsx`: read the arm for the page, render the visible text on the strip (T1-T3) and the position change (P1); add the two event properties.
-2. Text for T1-T3 in all 9 locales: read `docs/geo-translation.md` first (translation gate); `ar` RTL, `zh`/`ja`/`ko` length.
-3. Validator for the assignment (no overlap with other pilots, counts per arm), report script reading `test_arm`, risk-checker run on any article-like text, build, merge to main. Deploy only on the owner's word.
+## Built 2026-12-11 (code on main, NOT deployed)
+- `src/lib/affiliate-banners/text-test.ts`: arm lookup, 9-locale lines (T1-T4), bare product noun per category. Final lines (English): T1 "Check {product} at {vendor}", T2 "See today's price for {product}", T3 "Compare {product} prices now", T4 "Your next upgrade: {product}".
+- `text-test-arms.generated.ts`: 139 pages (internal-category page dropped), C 24 / T1 23 / T2 23 / T3 23 / T4 23 / P1 23. P1 only on pages without an extra ~40% banner. Regenerate: `npm run assign:banner-text-test`.
+- `AffiliateBanner.tsx`: text laid over the strip (strip banners only), `lookup.ts`: P1 moves the top banner to the ~40% slot.
+- Events: `test_arm` (page arm, or `none`) and `text_variant` (arm only when text was really shown, else `none`) on aff_banner_view and aff_banner_click. Read-outs for T1-T4 must use `text_variant`; photo banners and categories without a noun show no text.
+- Test: `npm run test:banner-text-test`.
+
+## Still open
+1. Non-EN text has NOT been through a native-quality review; written to the geo-translation rules (formal registers, bare nouns). Please have the 9 lines per arm read once.
+2. risk-checker could not be run (skill exists only on the owner's Mac): run it before deploy.
+3. Visual check of the text pill on mobile (50 px strip) and desktop, and a Playwright events run: not possible in the cloud session (no browser, `npm run build` not run).
+4. Read-out script per arm (aff-banner-report.mjs by `text_variant` / `test_arm`) not yet written.
+5. Existing validators `test:affiliate-banner-assignment` / `-rollout` report failures unrelated to this change (ko merchant counts, olares page); not touched.

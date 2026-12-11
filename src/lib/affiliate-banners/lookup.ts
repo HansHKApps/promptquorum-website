@@ -5,6 +5,7 @@ import { AFF_EXTRA_BANNERS, type ExtraBanner } from './extra'
 import { getBannerOffer } from './offers'
 import { AFF_BANNER_PAGE_OFFERS } from './page-offers'
 import { AFF_BANNER_ROLLOUT, AFF_ROLLOUT_SECOND_MIN_WORDS, AFF_ROLLOUT_STAGE1 } from './rollout'
+import { textArmFor } from './text-test'
 import type { BannerCell, BannerOffer, BannerPlacement } from './types'
 
 const LOCALE_PREFIX = /^\/(?:de|fr|ja|zh|es|pt|ar|ko)(?=\/|$)/
@@ -84,6 +85,10 @@ export function bannerMidIndex(sectionCount: number): number | null {
  *  end-of-article banner (AP3) is replaced by them on those pages. */
 export function bannerPlansFor(pathname: string): BannerPlan[] {
   const plans = basePlansFor(pathname)
+  // Text/position test (docs/affiliate-banner-text-position-test.md): arm P1 moves the top banner from the intro slot to the ~40% slot.
+  if (plans[0] && plans[0].bannerSlot === 'top' && plans[0].testGroup !== 'internal' && textArmFor(plans[0].group) === 'P1' && !AFF_EXTRA_BANNERS[plans[0].group]) {
+    plans[0] = { ...plans[0], placement: 'AP2' }
+  }
   const top = plans[0]
   const ex = top ? AFF_EXTRA_BANNERS[top.group] : undefined
   if (!top || !ex || top.testGroup === 'internal') return plans
