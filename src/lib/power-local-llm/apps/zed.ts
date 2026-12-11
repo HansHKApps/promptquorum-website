@@ -17,10 +17,10 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: ['Ollama', 'LM Studio'],
   engine: 'external',
-  license: 'GPL-3.0 (editor) / AGPL-3.0 (server) / Apache-2.0 (GPUI)',
+  license: 'GPL-3.0-or-later / Apache-2.0 (some components)', // repo README + relicensing PR #57948, read 2026-12-11
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per the PromptQuorum review (src/lib/power-local-llm/articles/zed-review.ts): "Zed has no fixed hardware minimum for the editor itself — the practical requirement is whichever local AI model you choose to load through Ollama or LM Studio", checked 2026-09-13
-  stars: 89787, // github.com/zed-industries/zed, verified via GitHub API 2026-09-05
+  stars: 96681, // github.com/zed-industries/zed, verified via GitHub API 2026-12-11
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['code', 'chat'],
@@ -40,6 +40,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { mcp: true, agentMode: true, autocomplete: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release or push, whichever is newer), read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/zed-industries/zed',
 }
