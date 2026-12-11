@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { lorebooks: true, groupChats: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-14', // GitHub API (latest release v2026.10.295 on 2026-11-09, last push 2026-11-14), read 2026-11-14
-  lastUpstreamUpdateSource: 'https://github.com/kwaroran/Risuai',
+  lastUpstreamUpdate: '2026-12-11', // GitHub last commit, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/kwaroran/Risuai/commits',
 }

@@ -667,17 +667,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "agnai-review",
-        "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
-        "url": "/power-local-llm/agnai-review",
-        "dateModified": "2026-11-21",
+        "slug": "backyard-ai-review-local-roleplay-2026",
+        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
+        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "slug": "agnai-review",
+        "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
+        "url": "/power-local-llm/agnai-review",
         "dateModified": "2026-11-21",
         "tier": "about"
       },
@@ -1450,7 +1450,7 @@
         "slug": "backyard-ai-review-local-roleplay-2026",
         "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
         "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-11-21",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -2029,17 +2029,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
       },
@@ -2110,7 +2110,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -2357,6 +2357,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "backyard-ai-review-local-roleplay-2026",
+        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
+        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "exllamav2-explained",
         "title": "ExLlamaV3 2026: What Replaced ExLlamaV2, and AMD Support",
         "url": "/power-local-llm/exllamav2-explained",
@@ -2385,14 +2393,6 @@
         "title": "Enterprise LLM Inference Servers 2026: vLLM vs TGI vs NVIDIA NIM vs Ollama",
         "url": "/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
         "dateModified": "2026-11-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-11-21",
         "tier": "mentioned"
       },
       {
@@ -2427,6 +2427,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "backyard-ai-review-local-roleplay-2026",
+        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
+        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "rin-chat-review",
         "title": "Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat",
         "url": "/power-local-llm/rin-chat-review",
@@ -2438,14 +2446,6 @@
         "slug": "agnai-review",
         "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
         "url": "/power-local-llm/agnai-review",
-        "dateModified": "2026-11-21",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
         "dateModified": "2026-11-21",
         "tier": "about"
       },
@@ -5319,18 +5319,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "meetily-review",
-        "title": "Meetily Review: Local, Privacy-First AI Meeting Notes",
-        "url": "/power-local-llm/meetily-review",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "slug": "meetily-review",
+        "title": "Meetily Review: Local, Privacy-First AI Meeting Notes",
+        "url": "/power-local-llm/meetily-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5408,7 +5408,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5494,7 +5494,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5602,7 +5602,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5696,7 +5696,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5782,7 +5782,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5860,7 +5860,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8211,18 +8211,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "autonomous-local-agents-actually-work",
-        "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
-        "url": "/power-local-llm/autonomous-local-agents-actually-work",
-        "dateModified": "2026-11-20",
+        "slug": "metagpt-agnai-risuai-explained",
+        "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
+        "url": "/power-local-llm/metagpt-agnai-risuai-explained",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "metagpt-agnai-risuai-explained",
-        "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
-        "url": "/power-local-llm/metagpt-agnai-risuai-explained",
-        "dateModified": "2026-09-05",
+        "slug": "autonomous-local-agents-actually-work",
+        "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
+        "url": "/power-local-llm/autonomous-local-agents-actually-work",
+        "dateModified": "2026-11-20",
         "tier": "about"
       },
       {
@@ -8252,7 +8252,15 @@
         "slug": "backyard-ai-review-local-roleplay-2026",
         "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
         "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-11-21",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "metagpt-agnai-risuai-explained",
+        "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
+        "url": "/power-local-llm/metagpt-agnai-risuai-explained",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8277,14 +8285,6 @@
         "title": "Best Uncensored Local LLMs for Erotica & Creative Writing 2026: Hermes 3 vs Dolphin",
         "url": "/power-local-llm/uncensored-local-llm-creative-writing-ethics",
         "dateModified": "2026-11-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "metagpt-agnai-risuai-explained",
-        "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
-        "url": "/power-local-llm/metagpt-agnai-risuai-explained",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -8338,7 +8338,15 @@
         "slug": "backyard-ai-review-local-roleplay-2026",
         "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
         "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-11-21",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "metagpt-agnai-risuai-explained",
+        "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
+        "url": "/power-local-llm/metagpt-agnai-risuai-explained",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8379,14 +8387,6 @@
         "title": "HiWaifu Review: Cloud AI Character Chat for iPhone and iPad",
         "url": "/power-local-llm/hiwaifu-review",
         "dateModified": "2026-11-03",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "metagpt-agnai-risuai-explained",
-        "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
-        "url": "/power-local-llm/metagpt-agnai-risuai-explained",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -8746,7 +8746,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -9699,18 +9699,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "meetily-review",
-        "title": "Meetily Review: Local, Privacy-First AI Meeting Notes",
-        "url": "/power-local-llm/meetily-review",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "slug": "meetily-review",
+        "title": "Meetily Review: Local, Privacy-First AI Meeting Notes",
+        "url": "/power-local-llm/meetily-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -9764,7 +9764,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -10624,7 +10624,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10670,7 +10670,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -10792,7 +10792,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10822,7 +10822,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -11808,7 +11808,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -11838,7 +11838,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -12008,6 +12008,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-m5-local-llm",
         "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
@@ -12028,14 +12036,6 @@
         "slug": "qwen-local-deployment-guide-2026",
         "title": "Qwen Local Deployment Guide 2026: Qwen 3.6 27B, Coder & VL Hardware Tiers",
         "url": "/local-llms/qwen-local-deployment-guide-2026",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-video-generation-vs-cloud",
-        "title": "Invideo vs Local AI Video: One Costs a GPU Plus Your Weekend — the Other a Cloud Subscription",
-        "url": "/power-local-llm/local-ai-video-generation-vs-cloud",
         "dateModified": "2026-11-28",
         "tier": "mentioned"
       }
@@ -12118,7 +12118,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -12140,6 +12140,14 @@
         "slug": "chat-with-1000-pdfs-locally",
         "title": "Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples",
         "url": "/power-local-llm/chat-with-1000-pdfs-locally",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -12198,17 +12206,9 @@
         "url": "/power-local-llm/autonomous-local-agents-actually-work",
         "dateModified": "2026-11-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-with-mcp",
-        "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
-        "url": "/power-local-llm/local-ai-agents-with-mcp",
-        "dateModified": "2026-11-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 114,
+    "totalCount": 113,
     "capped": true
   },
   "Sokuji": {
@@ -12226,7 +12226,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -12278,7 +12278,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -12344,7 +12344,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -12496,7 +12496,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -12664,7 +12664,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -13891,17 +13891,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-images-video-compared",
-        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
-        "url": "/power-local-llm/local-llm-images-video-compared",
-        "dateModified": "2026-11-20",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-11-20",
         "tier": "mentioned"
       },
@@ -13954,7 +13954,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -14377,17 +14377,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
@@ -14410,7 +14410,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -14732,7 +14732,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -14784,7 +14784,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -14827,6 +14827,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "backyard-ai-review-local-roleplay-2026",
+        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
+        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "chat-with-1000-pdfs-locally",
         "title": "Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples",
         "url": "/power-local-llm/chat-with-1000-pdfs-locally",
@@ -14862,14 +14870,6 @@
         "slug": "invokeai-review",
         "title": "InvokeAI Review: Professional-Grade Stable Diffusion Studio",
         "url": "/power-local-llm/invokeai-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lemonade-review",
-        "title": "Lemonade Review: AMD-Sponsored Local AI Server for NPU and GPU",
-        "url": "/power-local-llm/lemonade-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -15480,7 +15480,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -16954,7 +16954,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -17003,18 +17003,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "weesper-neon-flow-review",
-        "title": "Weesper Neon Flow Review: Offline Dictation for Mac and Windows",
-        "url": "/power-local-llm/weesper-neon-flow-review",
-        "dateModified": "2026-11-27",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "slug": "weesper-neon-flow-review",
+        "title": "Weesper Neon Flow Review: Offline Dictation for Mac and Windows",
+        "url": "/power-local-llm/weesper-neon-flow-review",
+        "dateModified": "2026-11-27",
         "tier": "mentioned"
       }
     ],
@@ -17036,7 +17036,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -17266,7 +17266,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -17408,7 +17408,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -17470,9 +17470,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "sprich-review",
-        "title": "Sprich Review: German-Made Mac Dictation App for Apple Silicon",
+        "title": "Sprich Review: German-Made Dictation App for Mac and Windows",
         "url": "/power-local-llm/sprich-review",
-        "dateModified": "2026-11-10",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -17480,7 +17480,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -17510,7 +17510,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -17540,7 +17540,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -17606,7 +17606,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -18350,7 +18350,7 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
