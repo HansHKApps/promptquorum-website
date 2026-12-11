@@ -44018,7 +44018,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 21.64,
+      "impressions": 998,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44037,7 +44044,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 11.75,
+      "impressions": 160,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44056,7 +44070,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 7.77,
+      "impressions": 73,
+      "clicks": 1,
+      "ctr": 0.0136986301369863,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44075,7 +44096,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 17.06,
+      "impressions": 96,
+      "clicks": 3,
+      "ctr": 0.03125,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44094,7 +44122,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 7.68,
+      "impressions": 133,
+      "clicks": 1,
+      "ctr": 0.007518796992481203,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44113,7 +44148,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 10.37,
+      "impressions": 57,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44132,7 +44174,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 7.78,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44151,7 +44200,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 7.4,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
@@ -44170,7 +44226,14 @@
       }
     ],
     "reason": "Auto-logged from article diff 9bdca005..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
-    "baseline": null,
+    "baseline": {
+      "position": 5.62,
+      "impressions": 13,
+      "clicks": 1,
+      "ctr": 0.07692307692307693,
+      "period": "28d to 2026-12-09",
+      "source": "gsc-backfill"
+    },
     "deployedAt": "2026-12-10",
     "measure": {
       "t14": "2026-12-24",
