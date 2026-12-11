@@ -1,0 +1,920 @@
+
+## 2026-12-11 (vs HEAD)
+- PromptLayer vs Mirascope (2026): Features and Alternatives
+- PromptLayer ($49/mo Pro) logs and versions prompts. Mirascope is a free MIT library for LLM code. PromptPerfect shut down in 2026. See alternatives.
+- **PromptLayer is a hosted platform that logs, versions and evaluates prompts (free tier, Pro $49/month). Mirascope is a free, MIT-licensed library for writing typed LLM code. PromptPerfect, a prompt rewriting service, is no longer available: its official notice set September 1, 2026 as the end date.
+- **Pick PromptLayer to log, version and evaluate prompts on a hosted platform. Pick Mirascope to write typed LLM code in Python with a free MIT library. PromptPerfect shut down after September 1, 2026, so it is no longer an option.**
+- PromptPerfect: Shut Down in 2026
+- PromptLayer Free: 5 users, 2,500 requests/month, 10 prompts; Pro: $49/month
+- PromptLayer Team: $500/month, 25 users, 100,000+ requests/month
+- Mirascope library: MIT license, no license fee; version 2.8.2 released October 22, 2026
+- Mirascope is a Python library; a TypeScript package is published as an alpha
+- PromptPerfect: no longer available after September 1, 2026, according to its official notice
+- PromptLayer lists OpenAI, Anthropic, Google, Amazon Bedrock, Mistral, Cohere and other providers
+- PromptLayer is the hosted option of the three: request logs, prompt versions, A/B releases and evaluations.
+- Mirascope is a free, open-source library for developers who want typed LLM calls in their own code.
+- PromptPerfect is shut down. Its official notice says it is no longer available after September 1, 2026, following the Elastic acquisition of Jina AI.
+- PromptLayer and Mirascope solve different problems and can be used together.
+- PromptLayer includes evaluation features. For eval-focused tools, compare Braintrust or Promptfoo.
+- Common alternatives: Pydantic AI, Instructor or LangChain for Mirascope; Langfuse, LangSmith or Braintrust for PromptLayer.
+- **PromptLayer, Mirascope and PromptPerfect addressed three different problems.** PromptLayer records your LLM requests and manages prompt templates. Mirascope is a library that turns LLM calls into typed functions. PromptPerfect took a prompt and returned a rewritten version, until the service ended
+- The difference is the stage of work. PromptLayer shows how each prompt version behaves in use. Mirascope structures the code that sends the prompt. PromptPerfect edited the wording of the prompt itself.
+- For a broader ranking, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools-2026). For evaluation and CI/CD tools, see [Braintrust vs PromptHub vs Vellum vs Promptfoo](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- PromptLayer is a hosted prompt platform, Mirascope is a code library, and PromptPerfect was a prompt rewriter that has shut down.
+- PromptLayer is the logbook (what did the model get and return?), Mirascope is the toolbox for writing the code, and PromptPerfect was the editing assistant that is no longer offered.
+- **This comparison covers five criteria: primary use case, integration method, provider support, observability and pricing.** It is based on vendor documentation, pricing pages and public repositories, not on hands-on testing.
+- In short: PromptLayer for a hosted prompt log and registry, Mirascope for typed LLM code, and neither of them if you only want automatic prompt rewriting.
+- **PromptLayer is a hosted platform for prompt management, request logging and evaluation.** It offers Python and JavaScript SDKs. You can run a stored template with `client.run(prompt_name="support-reply", input_variables={...})`, or report calls you make directly to a provider with `log_request`.
+- Request logs record inputs, outputs, model and latency. A/B releases split traffic between prompt versions by percentage or user segment. Evaluations score outputs with datasets, LLM-as-judge, human grading or code checks, and can run automatically on each new prompt version.
+- Prompt templates are stored by name and version, so non-engineers can edit them in the web interface without a code deployment.
+- Free: $0, 5 users, 2,500 requests/month, 10 prompts, 10 playground runs/day
+- Pro: $49/month, 5 users, 2,500+ requests ($0.003 per extra transaction), unlimited prompts
+- Team: $500/month, 25 users, 100,000+ requests ($0.002 per extra transaction), webhooks
+- Enterprise: custom price, SSO, RBAC, deployment approvals, HIPAA with BAA, EU cloud or self-hosted on GCP/AWS/Azure
+- Providers include OpenAI, Azure OpenAI, Anthropic, Google, Amazon Bedrock, OpenRouter, Mistral and Cohere
+- Check the Integration First
+- Calls are logged when you run them through PromptLayer or report them to it. If your application calls a provider directly, plan the logging code before you choose a paid plan.
+- **Mirascope is an open-source library that defines LLM calls as typed functions.** In the current 2.x API you decorate a Python function with `@llm.call("provider/model")`, return the prompt text, and call the function. Passing a Pydantic model as `format` returns structured, validated output.
+- Built-in providers include OpenAI, Anthropic, Google, Together, Groq, Ollama and MLX. The model string selects the provider, so switching models usually means changing that one string.
+- The library also includes tracing and versioning decorators (`ops.trace`, `ops.version`) based on OpenTelemetry, so you can send traces to a backend of your choice. It is code you run yourself, not a prompt editor for non-developers.
+- License: MIT, no license fee for the library
+- Languages: Python 3.10 or later; TypeScript package in alpha
+- Structured output: Pydantic models
+- Tracing and versioning through OpenTelemetry-based decorators
+- Supports tool calls, agents, streaming and async
+- The library is free under the MIT license. You still pay the model provider for API usage, and any hosted service you connect, including services offered by the Mirascope project, has its own terms.
+- PromptPerfect: Shut Down in 2026
+- **PromptPerfect is no longer available.** The official notice on the product site reads: "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- The service rewrote prompts for text and image models through a web interface and an API. No code was needed to use the web interface.
+- If you relied on it, the closest replacements depend on the job: ask a current chat model to critique and rewrite your prompt, or use an optimization library such as [DSPy](https://github.com/stanfordnlp/dspy) if you write code.
+- Status: no longer available after September 1, 2026
+- Former free tier: 10 optimizations/day
+- Former Pro plan: $19.99/month, 500 optimizations/day
+- Former Pro Max plan: $99.99/month, 1,500 optimizations/day
+- Former targets: text models and image models such as Midjourney and Stable Diffusion
+- Do Not Plan Around PromptPerfect
+- Do not start new workflows on PromptPerfect. Remove its API calls from existing scripts and keep a copy of any prompts you still have.
+- Compare Rewrites Yourself
+- Whatever replaces it, test the rewritten prompt against the original on the same inputs. A longer prompt is not automatically a better one.
+- **PromptLayer and Mirascope differ in who uses them, how they integrate and what they cost.** The PromptPerfect column shows its former offer for reference.
+- Was creators, non-developers
+- OpenAI, Anthropic, Google + more
+- OpenAI, Anthropic, Google + more
+- Tracing via OpenTelemetry
+- A development team can write its calls with Mirascope and use PromptLayer as the hosted log and prompt registry. Neither requires the other.
+- **Choose PromptLayer if you want a hosted place to log requests, version prompts, let non-engineers edit them and evaluate changes.**
+- **Choose Mirascope if you write Python and want typed, testable, provider-independent LLM calls without a subscription for the library.**
+- **If you were looking for PromptPerfect, use a chat model to rewrite prompts, or DSPy for programmatic optimization.**
+- **To check whether a prompt works across providers, [PromptQuorum](/features) sends the same prompt to several AI models side by side.**
+- PromptLayer is a weaker fit if data must not leave your infrastructure and you do not want an Enterprise contract. Mirascope is a weaker fit if your team does not write code.
+- For a team workflow with review ownership and CI/CD gates, see [Prompt Engineering Setup for Small Teams](/prompt-engineering/prompt-engineering-setup-small-teams).
+- **Where your prompts are processed matters if they contain personal data.** According to its pricing page, PromptLayer hosts the Free, Pro and Team plans in the US; EU cloud hosting and self-hosting are Enterprise options. The vendor states SOC 2 Type 2, GDPR, HIPAA and CCPA compliance.
+- Mirascope runs inside your own application. Prompts still go to whichever model provider you call, unless you use a local model, for example through Ollama.
+- Under GDPR, sending personal data to a provider outside the EU needs a legal basis for the transfer and usually a data processing agreement. Similar rules exist elsewhere. This is general information, not legal advice.
+- The most common mistake is choosing a tool for a problem you do not have yet.
+- Building on PromptPerfect. The service is no longer available, even though older tool lists still mention it.
+- Treating Mirascope and PromptLayer as substitutes. One is a code library, the other a hosted platform.
+- Assuming a library keeps data local. With Mirascope your prompts still reach the model provider you call.
+- Following old code examples. Tutorials written for Mirascope 1.x use different decorators than the 2.x API.
+- Reading only the monthly price. PromptLayer paid plans also bill usage above the included volume.
+- **Answer three questions: Do you need a hosted dashboard? Do you write code? Do prompts contain sensitive data?**
+- If non-engineers need to edit and track prompts, start with the PromptLayer free tier.
+- If you write Python and want typed LLM calls, add Mirascope to your project.
+- If you only want a prompt rewritten, use a chat model; PromptPerfect is no longer offered.
+- If you need systematic evaluation, try PromptLayer evaluations or compare Braintrust and Promptfoo.
+- If data must stay on your own infrastructure, use Mirascope with a local model, or ask about PromptLayer self-hosting.
+- Start with Mirascope (free library) for the code and add the PromptLayer free tier (2,500 requests/month) when you want a shared log and prompt registry. Model API usage is billed separately by your provider.
+- PromptLayer logs LLM requests, stores and versions prompt templates, splits traffic between versions and runs evaluations. Teams use it to see what a prompt did in production and to change prompts without a code deployment.
+- What are the best Mirascope alternatives?
+- The usual alternatives are Pydantic AI for typed agents, Instructor for structured output, LangChain for larger orchestration workflows, and the official OpenAI or Anthropic SDKs if you use a single provider.
+- What are the best PromptLayer alternatives?
+- Langfuse, LangSmith and Braintrust are common alternatives for logging, prompt management and evaluation. Compare hosting options, self-hosting and pricing on each vendor\'s own site.
+- Is PromptPerfect still available?
+- No. The official notice says PromptPerfect is no longer available after September 1, 2026, following the acquisition of Jina AI by Elastic in October 2025.
+- What can I use instead of PromptPerfect?
+- For manual work, ask a current chat model to critique and rewrite your prompt, then test both versions. Developers can use DSPy, an open-source library that optimizes prompts against a metric.
+- Choose PromptLayer for a hosted log, prompt registry and evaluations. Choose Mirascope for writing typed LLM code. They can be used together.
+- It depends on the task. Mirascope is a thinner layer around model calls; LangChain offers a broader set of components for agents and workflows.
+- Which providers does Mirascope support?
+- Built-in providers include OpenAI, Anthropic, Google, Together, Groq, Ollama and MLX, among others. The Mirascope documentation has the current list.
+- [PromptLayer Pricing](https://www.promptlayer.com/pricing): plans, limits and hosting options.
+- [PromptLayer Documentation](https://docs.promptlayer.com): SDKs, supported providers, A/B releases and evaluations.
+- [Mirascope GitHub Repository](https://github.com/Mirascope/mirascope): source code, MIT license and releases.
+- [Mirascope on PyPI](https://pypi.org/project/mirascope/): current Python version and requirements.
+- [PromptPerfect product site](https://promptperfect.jina.ai): official end-of-service notice.
+- PromptLayer is a hosted prompt platform, Mirascope is a free library for typed LLM code, and PromptPerfect shut down in 2026. Features, pricing and alternatives.
+- Hosted platform for request logging, prompt versioning, A/B releases and evaluations
+- Open-source library for typed LLM calls with Pydantic structured output
+- Former prompt rewriting service, no longer available after September 1, 2026
+- PromptLayer vs Mirascope 2026: Vergleich und Alternativen
+- PromptLayer (Pro $49/Monat) protokolliert und versioniert Prompts, Mirascope ist eine freie MIT-Bibliothek, PromptPerfect wurde 2026 eingestellt.
+- **PromptLayer ist eine gehostete Plattform, die Prompts protokolliert, versioniert und evaluiert (Gratis-Tarif, Pro $49/Monat). Mirascope ist eine kostenlose Bibliothek unter MIT-Lizenz für typisierten LLM-Code. PromptPerfect, ein Dienst zum Umschreiben von Prompts, ist nicht mehr verfügbar: Der off
+- **Wählen Sie PromptLayer, um Prompts auf einer gehosteten Plattform zu protokollieren, zu versionieren und zu evaluieren. Wählen Sie Mirascope, um mit einer freien MIT-Bibliothek typisierten LLM-Code in Python zu schreiben. PromptPerfect wurde nach dem 1. September 2026 eingestellt und scheidet aus.
+- PromptPerfect: 2026 eingestellt
+- PromptLayer Free: 5 Nutzer, 2.500 Anfragen/Monat, 10 Prompts; Pro: $49/Monat
+- PromptLayer Team: $500/Monat, 25 Nutzer, 100.000+ Anfragen/Monat
+- Mirascope-Bibliothek: MIT-Lizenz, keine Lizenzgebühr; Version 2.8.2 vom 22. Oktober 2026
+- Mirascope ist eine Python-Bibliothek; ein TypeScript-Paket gibt es als Alpha
+- PromptPerfect: laut offiziellem Hinweis nach dem 1. September 2026 nicht mehr verfügbar
+- PromptLayer nennt OpenAI, Anthropic, Google, Amazon Bedrock, Mistral, Cohere und weitere Anbieter
+- PromptLayer ist die gehostete Option: Anfrage-Logs, Prompt-Versionen, A/B-Releases und Evaluationen.
+- Mirascope ist eine kostenlose Open-Source-Bibliothek für Entwickler, die typisierte LLM-Aufrufe im eigenen Code wollen.
+- PromptPerfect ist eingestellt. Laut offiziellem Hinweis ist der Dienst nach dem 1. September 2026 nicht mehr verfügbar, nach der Übernahme von Jina AI durch Elastic.
+- PromptLayer und Mirascope lösen unterschiedliche Probleme und lassen sich kombinieren.
+- PromptLayer enthält Evaluationsfunktionen. Wer vor allem evaluieren will, sollte Braintrust oder Promptfoo vergleichen.
+- Gängige Alternativen: Pydantic AI, Instructor oder LangChain statt Mirascope; Langfuse, LangSmith oder Braintrust statt PromptLayer.
+- **PromptLayer, Mirascope und PromptPerfect lösten drei verschiedene Probleme.** PromptLayer zeichnet LLM-Anfragen auf und verwaltet Prompt-Vorlagen. Mirascope ist eine Bibliothek, die LLM-Aufrufe zu typisierten Funktionen macht. PromptPerfect nahm einen Prompt entgegen und gab eine umgeschriebene Ve
+- Der Unterschied liegt in der Arbeitsphase. PromptLayer zeigt, wie sich jede Prompt-Version im Einsatz verhält. Mirascope strukturiert den Code, der den Prompt sendet. PromptPerfect bearbeitete die Formulierung selbst.
+- Eine breitere Übersicht bietet [Best Prompt Engineering Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026). Zu Evaluation und CI/CD siehe [Braintrust vs PromptHub vs Vellum vs Promptfoo](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- PromptLayer ist eine gehostete Prompt-Plattform, Mirascope eine Code-Bibliothek, und PromptPerfect war ein Prompt-Umschreiber, der eingestellt wurde.
+- PromptLayer ist das Logbuch (was ging ans Modell, was kam zurück?), Mirascope der Werkzeugkasten für den Code, und PromptPerfect war der Lektor, den es nicht mehr gibt.
+- **Der Vergleich umfasst fünf Kriterien: Hauptanwendung, Integration, Anbieter-Unterstützung, Observability und Preis.** Er beruht auf Herstellerdokumentation, Preisseiten und öffentlichen Repositorys, nicht auf eigenen Tests.
+- Kurz gesagt: PromptLayer für ein gehostetes Prompt-Log samt Register, Mirascope für typisierten LLM-Code, und keines von beiden, wenn Sie nur automatisches Umschreiben suchen.
+- **PromptLayer ist eine gehostete Plattform für Prompt-Verwaltung, Anfrage-Protokollierung und Evaluation.** Es gibt SDKs für Python und JavaScript. Gespeicherte Vorlagen führen Sie mit `client.run(prompt_name="support-reply", input_variables={...})` aus; direkte Aufrufe an einen Anbieter melden Sie 
+- Die Logs erfassen Eingaben, Ausgaben, Modell und Latenz. A/B-Releases verteilen den Traffic nach Prozentsatz oder Nutzersegment auf Prompt-Versionen. Evaluationen bewerten Ausgaben mit Datensätzen, LLM-as-Judge, menschlicher Bewertung oder Code-Prüfungen und können bei jeder neuen Version automatisc
+- Prompt-Vorlagen werden nach Name und Version gespeichert, sodass auch Nicht-Entwickler sie in der Weboberfläche ohne Deployment ändern können.
+- Free: $0, 5 Nutzer, 2.500 Anfragen/Monat, 10 Prompts, 10 Playground-Läufe/Tag
+- Pro: $49/Monat, 5 Nutzer, 2.500+ Anfragen ($0,003 je zusätzliche Transaktion), unbegrenzte Prompts
+- Team: $500/Monat, 25 Nutzer, 100.000+ Anfragen ($0,002 je zusätzliche Transaktion), Webhooks
+- Enterprise: individueller Preis, SSO, RBAC, Deployment-Freigaben, HIPAA mit BAA, EU-Cloud oder Self-Hosting auf GCP/AWS/Azure
+- Anbieter u. a.: OpenAI, Azure OpenAI, Anthropic, Google, Amazon Bedrock, OpenRouter, Mistral und Cohere
+- Erst die Integration prüfen
+- Protokolliert wird, was über PromptLayer läuft oder dorthin gemeldet wird. Ruft Ihre Anwendung einen Anbieter direkt auf, planen Sie den Logging-Code ein, bevor Sie einen Bezahltarif wählen.
+- **Mirascope ist eine Open-Source-Bibliothek, die LLM-Aufrufe als typisierte Funktionen definiert.** In der aktuellen 2.x-API versehen Sie eine Python-Funktion mit `@llm.call("provider/model")`, geben den Prompt-Text zurück und rufen die Funktion auf. Ein Pydantic-Modell als `format` liefert struktur
+- Eingebaute Anbieter sind unter anderem OpenAI, Anthropic, Google, Together, Groq, Ollama und MLX. Die Modell-Zeichenkette bestimmt den Anbieter, ein Modellwechsel bedeutet also meist nur eine geänderte Zeile.
+- Die Bibliothek bringt außerdem Tracing- und Versionierungs-Dekoratoren (`ops.trace`, `ops.version`) auf Basis von OpenTelemetry mit; die Traces senden Sie an ein Backend Ihrer Wahl. Es ist Code, den Sie selbst betreiben, kein Prompt-Editor für Nicht-Entwickler.
+- Lizenz: MIT, keine Lizenzgebühr für die Bibliothek
+- Sprachen: Python ab 3.10; TypeScript-Paket im Alpha-Stadium
+- Strukturierte Ausgabe: Pydantic-Modelle
+- Tracing und Versionierung über OpenTelemetry-basierte Dekoratoren
+- Unterstützt Tool-Aufrufe, Agenten, Streaming und Async
+- Die Bibliothek ist unter der MIT-Lizenz kostenlos. Die API-Nutzung bezahlen Sie weiterhin beim Modellanbieter, und gehostete Dienste, auch die des Mirascope-Projekts, haben eigene Bedingungen.
+- PromptPerfect: 2026 eingestellt
+- **PromptPerfect ist nicht mehr verfügbar.** Der offizielle Hinweis auf der Produktseite lautet: "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- Der Dienst schrieb Prompts für Text- und Bildmodelle über eine Weboberfläche und eine API um. Für die Weboberfläche war kein Code nötig.
+- Der passende Ersatz hängt von der Aufgabe ab: Lassen Sie ein aktuelles Chat-Modell Ihren Prompt kritisieren und umschreiben, oder nutzen Sie als Entwickler eine Optimierungsbibliothek wie [DSPy](https://github.com/stanfordnlp/dspy).
+- Status: nach dem 1. September 2026 nicht mehr verfügbar
+- Früherer Gratis-Tarif: 10 Optimierungen/Tag
+- Früherer Pro-Tarif: $19,99/Monat, 500 Optimierungen/Tag
+- Früherer Pro-Max-Tarif: $99,99/Monat, 1.500 Optimierungen/Tag
+- Frühere Zielmodelle: Textmodelle und Bildmodelle wie Midjourney und Stable Diffusion
+- Beginnen Sie keine neuen Abläufe mit PromptPerfect. Entfernen Sie API-Aufrufe aus bestehenden Skripten und sichern Sie Prompts, die Sie noch haben.
+- Umschreibungen selbst prüfen
+- Testen Sie bei jedem Ersatz den neuen Prompt gegen das Original mit denselben Eingaben. Länger heißt nicht automatisch besser.
+- **PromptLayer und Mirascope unterscheiden sich bei Zielgruppe, Integration und Kosten.** Die Spalte PromptPerfect zeigt zum Vergleich das frühere Angebot.
+- Prompt-Umschreiben (beendet)
+- Entwicklung + Produktteams
+- OpenAI, Anthropic, Google u. a.
+- OpenAI, Anthropic, Google u. a.
+- Tracing via OpenTelemetry
+- Bibliothek kostenlos (MIT)
+- Ein Entwicklungsteam kann seine Aufrufe mit Mirascope schreiben und PromptLayer als gehostetes Log und Prompt-Register nutzen. Keines setzt das andere voraus.
+- **Wählen Sie PromptLayer, wenn Sie Anfragen gehostet protokollieren, Prompts versionieren, von Nicht-Entwicklern bearbeiten lassen und Änderungen evaluieren wollen.**
+- **Wählen Sie Mirascope, wenn Sie Python schreiben und typisierte, testbare, anbieterunabhängige LLM-Aufrufe ohne Abo für die Bibliothek wollen.**
+- **Wenn Sie PromptPerfect gesucht haben: Lassen Sie ein Chat-Modell den Prompt umschreiben oder optimieren Sie programmatisch mit DSPy.**
+- **Ob ein Prompt anbieterübergreifend funktioniert, prüfen Sie mit [PromptQuorum](/de/features): Derselbe Prompt geht parallel an mehrere KI-Modelle.**
+- PromptLayer passt weniger, wenn Daten Ihre Infrastruktur nicht verlassen dürfen und Sie keinen Enterprise-Vertrag wollen. Mirascope passt weniger, wenn Ihr Team nicht programmiert.
+- Zum Team-Workflow mit Review-Verantwortung und CI/CD-Gates siehe [Prompt Engineering Setup für kleine Teams](/de/prompt-engineering/prompt-engineering-setup-small-teams).
+- **Enthalten Prompts personenbezogene Daten, kommt es auf den Verarbeitungsort an.** Laut Preisseite hostet PromptLayer die Tarife Free, Pro und Team in den USA; EU-Cloud und Self-Hosting gibt es im Enterprise-Tarif. Der Anbieter gibt an, SOC 2 Type 2, DSGVO, HIPAA und CCPA einzuhalten.
+- Mirascope läuft innerhalb Ihrer Anwendung. Prompts gehen trotzdem an den aufgerufenen Modellanbieter, sofern Sie kein lokales Modell nutzen, etwa über Ollama.
+- Nach der DSGVO braucht die Übermittlung personenbezogener Daten in Länder außerhalb der EU eine Rechtsgrundlage (Art. 44 ff.), und bei Auftragsverarbeitung ist ein AVV nach Art. 28 nötig. Dies ist eine allgemeine Information, keine Rechtsberatung.
+- Der häufigste Fehler: ein Tool für ein Problem zu wählen, das Sie noch gar nicht haben.
+- Auf PromptPerfect aufbauen. Der Dienst ist nicht mehr verfügbar, auch wenn ältere Tool-Listen ihn noch nennen.
+- Mirascope und PromptLayer als austauschbar behandeln. Das eine ist eine Bibliothek, das andere eine gehostete Plattform.
+- Annehmen, eine Bibliothek halte Daten lokal. Auch mit Mirascope erreichen Prompts den aufgerufenen Modellanbieter.
+- Alten Codebeispielen folgen. Anleitungen für Mirascope 1.x nutzen andere Dekoratoren als die 2.x-API.
+- Nur den Monatspreis lesen. Die Bezahltarife von PromptLayer berechnen auch Nutzung über das Kontingent hinaus.
+- **Beantworten Sie drei Fragen: Brauchen Sie ein gehostetes Dashboard? Schreiben Sie Code? Enthalten die Prompts sensible Daten?**
+- Sollen Nicht-Entwickler Prompts bearbeiten und nachverfolgen, starten Sie mit dem Gratis-Tarif von PromptLayer.
+- Schreiben Sie Python und wollen typisierte LLM-Aufrufe, binden Sie Mirascope ein.
+- Soll nur ein Prompt umgeschrieben werden, nutzen Sie ein Chat-Modell; PromptPerfect gibt es nicht mehr.
+- Für systematische Evaluation testen Sie die Evaluationen von PromptLayer oder vergleichen Braintrust und Promptfoo.
+- Müssen Daten auf eigener Infrastruktur bleiben, nutzen Sie Mirascope mit lokalem Modell oder fragen nach Self-Hosting bei PromptLayer.
+- Beginnen Sie mit Mirascope (freie Bibliothek) für den Code und ergänzen Sie den Gratis-Tarif von PromptLayer (2.500 Anfragen/Monat), sobald Sie ein gemeinsames Log brauchen. Die Modell-API rechnet Ihr Anbieter separat ab.
+- PromptLayer protokolliert LLM-Anfragen, speichert und versioniert Prompt-Vorlagen, verteilt Traffic auf Versionen und führt Evaluationen aus. Teams sehen so, was ein Prompt in der Produktion bewirkt hat, und ändern ihn ohne Deployment.
+- Welche Alternativen zu Mirascope gibt es?
+- Gängig sind Pydantic AI für typisierte Agenten, Instructor für strukturierte Ausgaben, LangChain für größere Orchestrierung sowie die offiziellen SDKs von OpenAI oder Anthropic bei nur einem Anbieter.
+- Welche Alternativen zu PromptLayer gibt es?
+- Langfuse, LangSmith und Braintrust sind gängige Alternativen für Logging, Prompt-Verwaltung und Evaluation. Vergleichen Sie Hosting, Self-Hosting und Preise auf den Seiten der Anbieter.
+- Ist PromptPerfect noch verfügbar?
+- Nein. Laut offiziellem Hinweis ist PromptPerfect nach dem 1. September 2026 nicht mehr verfügbar, nach der Übernahme von Jina AI durch Elastic im Oktober 2025.
+- Was kann ich statt PromptPerfect nutzen?
+- Lassen Sie ein aktuelles Chat-Modell den Prompt kritisieren und umschreiben und testen Sie beide Versionen. Entwickler können DSPy nutzen, eine Open-Source-Bibliothek, die Prompts anhand einer Metrik optimiert.
+- PromptLayer für gehostetes Log, Prompt-Register und Evaluationen, Mirascope für typisierten LLM-Code. Beide lassen sich kombinieren.
+- Das hängt von der Aufgabe ab. Mirascope ist eine schlankere Schicht um Modellaufrufe; LangChain bietet mehr Bausteine für Agenten und Workflows.
+- Welche Anbieter unterstützt Mirascope?
+- Eingebaut sind unter anderem OpenAI, Anthropic, Google, Together, Groq, Ollama und MLX. Die aktuelle Liste steht in der Mirascope-Dokumentation.
+- Muss ich bei PromptLayer die DSGVO beachten?
+- Ja, sobald Prompts personenbezogene Daten enthalten. Laut Preisseite liegen Free, Pro und Team in den USA; prüfen Sie Auftragsverarbeitungsvertrag und Rechtsgrundlage für die Übermittlung. Das ist keine Rechtsberatung.
+- [PromptLayer Preise](https://www.promptlayer.com/pricing): Tarife, Limits und Hosting.
+- [PromptLayer Dokumentation](https://docs.promptlayer.com): SDKs, Anbieter, A/B-Releases und Evaluationen.
+- [Mirascope auf GitHub](https://github.com/Mirascope/mirascope): Quellcode, MIT-Lizenz und Releases.
+- [Mirascope auf PyPI](https://pypi.org/project/mirascope/): aktuelle Python-Version und Voraussetzungen.
+- [PromptPerfect-Produktseite](https://promptperfect.jina.ai): offizieller Hinweis zur Einstellung.
+- PromptLayer ist eine gehostete Prompt-Plattform, Mirascope eine freie Bibliothek für typisierten LLM-Code, PromptPerfect wurde 2026 eingestellt. Funktionen, Preise, Alternativen.
+- Gehostete Plattform für Logging, Prompt-Versionierung, A/B-Releases und Evaluationen
+- Open-Source-Bibliothek für typisierte LLM-Aufrufe mit strukturierter Pydantic-Ausgabe
+- Früherer Dienst zum Umschreiben von Prompts, nach dem 1. September 2026 nicht mehr verfügbar
+- PromptLayer vs Mirascope 2026: comparativa y alternativas
+- PromptLayer (Pro $49/mes) registra y versiona prompts, Mirascope es una biblioteca MIT gratuita y PromptPerfect cerró en 2026. Comparativa y alternativas.
+- **PromptLayer es una plataforma alojada que registra, versiona y evalúa prompts (plan gratuito, Pro $49/mes). Mirascope es una biblioteca gratuita con licencia MIT para escribir código LLM tipado. PromptPerfect, un servicio de reescritura de prompts, ya no está disponible: su aviso oficial fijó el f
+- **Elige PromptLayer para registrar, versionar y evaluar prompts en una plataforma alojada. Elige Mirascope para escribir código LLM tipado en Python con una biblioteca MIT gratuita. PromptPerfect cerró después del 1 de septiembre de 2026, así que ya no es una opción.**
+- PromptPerfect: cerrado en 2026
+- PromptLayer Free: 5 usuarios, 2.500 solicitudes/mes, 10 prompts; Pro: $49/mes
+- PromptLayer Team: $500/mes, 25 usuarios, más de 100.000 solicitudes/mes
+- Biblioteca Mirascope: licencia MIT, sin coste de licencia; versión 2.8.2 del 22 de octubre de 2026
+- Mirascope es una biblioteca de Python; hay un paquete de TypeScript en fase alfa
+- PromptPerfect: no disponible después del 1 de septiembre de 2026, según su aviso oficial
+- PromptLayer enumera OpenAI, Anthropic, Google, Amazon Bedrock, Mistral, Cohere y otros proveedores
+- PromptLayer es la opción alojada: registros de solicitudes, versiones de prompts, lanzamientos A/B y evaluaciones.
+- Mirascope es una biblioteca gratuita y de código abierto para quienes quieren llamadas LLM tipadas en su propio código.
+- PromptPerfect ha cerrado. Su aviso oficial dice que no está disponible después del 1 de septiembre de 2026, tras la compra de Jina AI por Elastic.
+- PromptLayer y Mirascope resuelven problemas distintos y pueden usarse juntos.
+- PromptLayer incluye evaluaciones. Si evaluar es lo principal, compara Braintrust o Promptfoo.
+- Alternativas habituales: Pydantic AI, Instructor o LangChain frente a Mirascope; Langfuse, LangSmith o Braintrust frente a PromptLayer.
+- **PromptLayer, Mirascope y PromptPerfect abordaban tres problemas distintos.** PromptLayer registra tus solicitudes a modelos y gestiona plantillas de prompts. Mirascope es una biblioteca que convierte las llamadas LLM en funciones tipadas. PromptPerfect recibía un prompt y devolvía una versión rees
+- La diferencia está en la fase de trabajo. PromptLayer muestra cómo se comporta cada versión en uso. Mirascope estructura el código que envía el prompt. PromptPerfect editaba la redacción del propio prompt.
+- Para una clasificación más amplia, consulta [Best Prompt Engineering Tools 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026). Para evaluación y CI/CD, consulta [Braintrust vs PromptHub vs Vellum vs Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- PromptLayer es una plataforma alojada de prompts, Mirascope es una biblioteca de código y PromptPerfect era un reescritor de prompts que ya cerró.
+- PromptLayer es la bitácora (qué recibió el modelo y qué respondió), Mirascope es la caja de herramientas para el código y PromptPerfect era el corrector que ya no se ofrece.
+- **La comparativa usa cinco criterios: caso de uso principal, integración, proveedores compatibles, observabilidad y precio.** Se basa en documentación, páginas de precios y repositorios públicos, no en pruebas propias.
+- En resumen: PromptLayer para un registro de prompts alojado, Mirascope para código LLM tipado, y ninguno si solo buscas reescritura automática.
+- **PromptLayer es una plataforma alojada de gestión de prompts, registro de solicitudes y evaluación.** Ofrece SDK para Python y JavaScript. Puedes ejecutar una plantilla guardada con `client.run(prompt_name="support-reply", input_variables={...})` o comunicar con `log_request` las llamadas que haces
+- Los registros guardan entradas, salidas, modelo y latencia. Los lanzamientos A/B reparten el tráfico entre versiones por porcentaje o segmento de usuarios. Las evaluaciones puntúan salidas con conjuntos de datos, un LLM como juez, revisión humana o código, y pueden ejecutarse con cada versión nueva.
+- Las plantillas se guardan por nombre y versión, de modo que quien no programa puede editarlas en la web sin desplegar código.
+- Free: $0, 5 usuarios, 2.500 solicitudes/mes, 10 prompts, 10 ejecuciones de playground/día
+- Pro: $49/mes, 5 usuarios, 2.500+ solicitudes ($0,003 por transacción extra), prompts ilimitados
+- Team: $500/mes, 25 usuarios, 100.000+ solicitudes ($0,002 por transacción extra), webhooks
+- Enterprise: precio a medida, SSO, RBAC, aprobaciones de despliegue, HIPAA con BAA, nube en la UE o autoalojado en GCP/AWS/Azure
+- Proveedores: OpenAI, Azure OpenAI, Anthropic, Google, Amazon Bedrock, OpenRouter, Mistral y Cohere, entre otros
+- Revisa primero la integración
+- Se registran las llamadas que pasan por PromptLayer o que le comunicas. Si tu aplicación llama directamente a un proveedor, planifica ese código antes de contratar un plan de pago.
+- **Mirascope es una biblioteca de código abierto que define las llamadas LLM como funciones tipadas.** En la API 2.x actual decoras una función de Python con `@llm.call("provider/model")`, devuelves el texto del prompt y llamas a la función. Al pasar un modelo Pydantic en `format` obtienes una salida
+- Entre los proveedores integrados están OpenAI, Anthropic, Google, Together, Groq, Ollama y MLX. La cadena del modelo elige el proveedor, así que cambiar de modelo suele ser cambiar esa cadena.
+- La biblioteca incluye además decoradores de trazas y versiones (`ops.trace`, `ops.version`) basados en OpenTelemetry, y tú eliges adónde enviar las trazas. Es código que ejecutas tú, no un editor de prompts para quien no programa.
+- Licencia: MIT, sin coste de licencia por la biblioteca
+- Lenguajes: Python 3.10 o posterior; paquete TypeScript en alfa
+- Salida estructurada: modelos Pydantic
+- Trazas y versiones con decoradores basados en OpenTelemetry
+- Admite llamadas a herramientas, agentes, streaming y asincronía
+- La biblioteca es gratuita con licencia MIT. El uso de la API se paga al proveedor del modelo, y cualquier servicio alojado, incluidos los del proyecto Mirascope, tiene sus propias condiciones.
+- PromptPerfect: cerrado en 2026
+- **PromptPerfect ya no está disponible.** El aviso oficial de la web del producto dice: "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- El servicio reescribía prompts para modelos de texto e imagen mediante una web y una API. Para usar la web no hacía falta programar.
+- El sustituto depende de la tarea: pide a un modelo de chat actual que critique y reescriba tu prompt, o usa una biblioteca de optimización como [DSPy](https://github.com/stanfordnlp/dspy) si programas.
+- Estado: no disponible después del 1 de septiembre de 2026
+- Antiguo plan gratuito: 10 optimizaciones/día
+- Antiguo plan Pro: $19,99/mes, 500 optimizaciones/día
+- Antiguo plan Pro Max: $99,99/mes, 1.500 optimizaciones/día
+- Antiguos destinos: modelos de texto y de imagen como Midjourney y Stable Diffusion
+- No planifiques con PromptPerfect
+- No inicies flujos nuevos con PromptPerfect. Quita sus llamadas API de tus scripts y guarda los prompts que aún tengas.
+- Compara tú las reescrituras
+- Con cualquier sustituto, prueba el prompt reescrito contra el original con las mismas entradas. Más largo no significa mejor.
+- **PromptLayer y Mirascope difieren en usuarios, integración y coste.** La columna de PromptPerfect muestra su antigua oferta como referencia.
+- OpenAI, Anthropic, Google y más
+- OpenAI, Anthropic, Google y más
+- Biblioteca gratuita (MIT)
+- Un equipo puede escribir sus llamadas con Mirascope y usar PromptLayer como registro alojado de solicitudes y prompts. Ninguno exige el otro.
+- **Elige PromptLayer si quieres registrar solicitudes en un servicio alojado, versionar prompts, que los edite gente sin perfil técnico y evaluar cambios.**
+- **Elige Mirascope si programas en Python y quieres llamadas LLM tipadas, comprobables e independientes del proveedor, sin suscripción por la biblioteca.**
+- **Si buscabas PromptPerfect, pide la reescritura a un modelo de chat o usa DSPy para optimizar por código.**
+- **Para comprobar si un prompt funciona con varios proveedores, [PromptQuorum](/es/features) envía el mismo prompt a varios modelos de IA en paralelo.**
+- PromptLayer encaja peor si los datos no pueden salir de tu infraestructura y no quieres un contrato Enterprise. Mirascope encaja peor si tu equipo no programa.
+- Para un flujo de equipo con responsables de revisión y controles de CI/CD, consulta [Prompt Engineering Setup for Small Teams](/es/prompt-engineering/prompt-engineering-setup-small-teams).
+- **Si tus prompts contienen datos personales, importa dónde se procesan.** Según su página de precios, PromptLayer aloja los planes Free, Pro y Team en EE. UU.; la nube en la UE y el autoalojamiento son opciones Enterprise. El proveedor declara cumplir SOC 2 Type 2, RGPD, HIPAA y CCPA.
+- Mirascope se ejecuta dentro de tu aplicación. Los prompts siguen llegando al proveedor del modelo que llames, salvo que uses un modelo local, por ejemplo con Ollama.
+- Según el RGPD, enviar datos personales fuera de la UE requiere una base para la transferencia y, normalmente, un contrato de encargo del tratamiento. En otros países hay normas similares. Es información general, no asesoramiento jurídico.
+- El error más común es elegir una herramienta para un problema que todavía no tienes.
+- Construir sobre PromptPerfect. El servicio ya no está disponible, aunque listas antiguas lo sigan citando.
+- Tratar Mirascope y PromptLayer como equivalentes. Uno es una biblioteca y el otro una plataforma alojada.
+- Suponer que una biblioteca mantiene los datos en local. Con Mirascope los prompts siguen llegando al proveedor.
+- Copiar ejemplos antiguos. Los tutoriales de Mirascope 1.x usan decoradores distintos de la API 2.x.
+- Mirar solo la cuota mensual. Los planes de pago de PromptLayer cobran también el uso que supera lo incluido.
+- **Responde tres preguntas: ¿necesitas un panel alojado? ¿Programas? ¿Tus prompts contienen datos sensibles?**
+- Si personas sin perfil técnico deben editar y seguir prompts, empieza con el plan gratuito de PromptLayer.
+- Si programas en Python y quieres llamadas tipadas, añade Mirascope.
+- Si solo quieres reescribir un prompt, usa un modelo de chat; PromptPerfect ya no se ofrece.
+- Si necesitas evaluación sistemática, prueba las evaluaciones de PromptLayer o compara Braintrust y Promptfoo.
+- Si los datos deben quedarse en tu infraestructura, usa Mirascope con un modelo local o pregunta por el autoalojamiento de PromptLayer.
+- Comienza con Mirascope (biblioteca gratuita) y añade el plan gratuito de PromptLayer (2.500 solicitudes/mes) cuando necesites un registro compartido. El uso de la API lo cobra aparte tu proveedor.
+- PromptLayer registra solicitudes LLM, guarda y versiona plantillas, reparte tráfico entre versiones y ejecuta evaluaciones. Sirve para ver qué hizo un prompt en producción y cambiarlo sin desplegar código.
+- ¿Qué alternativas a Mirascope hay?
+- Las habituales son Pydantic AI para agentes tipados, Instructor para salida estructurada, LangChain para orquestación más amplia y los SDK oficiales de OpenAI o Anthropic si usas un solo proveedor.
+- ¿Qué alternativas a PromptLayer hay?
+- Langfuse, LangSmith y Braintrust son alternativas comunes para registro, gestión de prompts y evaluación. Compara alojamiento y precios en la web de cada proveedor.
+- ¿PromptPerfect sigue disponible?
+- No. Su aviso oficial dice que no está disponible después del 1 de septiembre de 2026, tras la compra de Jina AI por Elastic en octubre de 2025.
+- ¿Qué puedo usar en lugar de PromptPerfect?
+- Pide a un modelo de chat actual que critique y reescriba tu prompt y prueba ambas versiones. Si programas, DSPy es una biblioteca abierta que optimiza prompts según una métrica.
+- ¿Elijo PromptLayer o Mirascope?
+- PromptLayer para un registro alojado, gestión de prompts y evaluaciones; Mirascope para escribir código LLM tipado. Pueden usarse juntos.
+- Depende de la tarea. Mirascope es una capa más ligera sobre las llamadas al modelo; LangChain ofrece más componentes para agentes y flujos.
+- ¿Qué proveedores admite Mirascope?
+- Integra OpenAI, Anthropic, Google, Together, Groq, Ollama y MLX, entre otros. La documentación de Mirascope tiene la lista actual.
+- [Precios de PromptLayer](https://www.promptlayer.com/pricing): planes, límites y alojamiento.
+- [Documentación de PromptLayer](https://docs.promptlayer.com): SDK, proveedores, lanzamientos A/B y evaluaciones.
+- [Mirascope en GitHub](https://github.com/Mirascope/mirascope): código fuente, licencia MIT y versiones.
+- [Mirascope en PyPI](https://pypi.org/project/mirascope/): versión actual y requisitos de Python.
+- [Web de PromptPerfect](https://promptperfect.jina.ai): aviso oficial de fin del servicio.
+- PromptLayer es una plataforma alojada de prompts, Mirascope una biblioteca gratuita de código LLM tipado y PromptPerfect cerró en 2026. Funciones, precios y alternativas.
+- Plataforma alojada para registro, versiones de prompts, lanzamientos A/B y evaluaciones
+- Biblioteca de código abierto para llamadas LLM tipadas con salida Pydantic
+- Antiguo servicio de reescritura de prompts, no disponible después del 1 de septiembre de 2026
+- PromptLayer مقابل Mirascope في 2026 وأبرز البدائل
+- يسجّل PromptLayer الموجّهات ويدير إصداراتها (Pro بسعر $49 شهرياً)، وMirascope مكتبة مجانية برخصة MIT، وتوقفت PromptPerfect عام 2026. قارن البدائل.
+- **PromptLayer منصة مستضافة تسجّل الموجّهات وتدير إصداراتها وتقيّمها (خطة مجانية، وخطة Pro بسعر $49 شهرياً). وMirascope مكتبة مجانية برخصة MIT لكتابة شيفرة LLM محددة الأنواع. أما خدمة PromptPerfect لإعادة كتابة الموجّهات فلم تعد متاحة، إذ حدد إشعارها الرسمي 1 سبتمبر 2026 موعداً لانتهائها.**
+- **اختر PromptLayer لتسجيل الموجّهات وإدارة إصداراتها وتقييمها على منصة مستضافة. واختر Mirascope لكتابة شيفرة LLM محددة الأنواع بلغة Python بمكتبة مجانية. أما PromptPerfect فتوقفت بعد 1 سبتمبر 2026 ولم تعد خياراً.**
+- PromptPerfect: توقفت عام 2026
+- خطة PromptLayer المجانية: 5 مستخدمين و2,500 طلب شهرياً و10 موجّهات؛ خطة Pro بسعر $49 شهرياً
+- خطة PromptLayer Team: $500 شهرياً، 25 مستخدماً، أكثر من 100,000 طلب شهرياً
+- مكتبة Mirascope برخصة MIT دون رسوم ترخيص؛ صدر الإصدار 2.8.2 في 22 أكتوبر 2026
+- Mirascope مكتبة Python، وتتوفر حزمة TypeScript بنسخة ألفا
+- PromptPerfect: غير متاحة بعد 1 سبتمبر 2026 وفق إشعارها الرسمي
+- تذكر PromptLayer دعمها OpenAI وAnthropic وGoogle وAmazon Bedrock وMistral وCohere وغيرها
+- PromptLayer هي الخيار المستضاف: سجلات الطلبات وإصدارات الموجّهات وإطلاقات A/B والتقييمات.
+- Mirascope مكتبة مجانية مفتوحة المصدر للمطورين الذين يريدون استدعاءات LLM محددة الأنواع داخل شيفرتهم.
+- توقفت PromptPerfect. ويفيد إشعارها الرسمي بأنها غير متاحة بعد 1 سبتمبر 2026 عقب استحواذ Elastic على Jina AI.
+- تحل PromptLayer وMirascope مشكلتين مختلفتين ويمكن استخدامهما معاً.
+- تتضمن PromptLayer ميزات تقييم. وإن كان التقييم أولويتك فقارن أيضاً Braintrust أو Promptfoo.
+- بدائل شائعة: Pydantic AI أو Instructor أو LangChain بدلاً من Mirascope؛ وLangfuse أو LangSmith أو Braintrust بدلاً من PromptLayer.
+- **تعالج PromptLayer وMirascope وPromptPerfect ثلاث مشكلات مختلفة.** تسجّل PromptLayer طلباتك إلى النماذج وتدير قوالب الموجّهات. وMirascope مكتبة تحوّل استدعاءات LLM إلى دوال محددة الأنواع. أما PromptPerfect فكانت تستقبل موجّهاً وتعيد صياغته، إلى أن انتهت الخدمة عام 2026.
+- يكمن الفرق في مرحلة العمل. تُظهر PromptLayer أداء كل إصدار أثناء الاستخدام، وتنظّم Mirascope الشيفرة التي ترسل الموجّه، وكانت PromptPerfect تعدّل صياغة الموجّه نفسه.
+- لتصنيف أوسع راجع [Best Prompt Engineering Tools 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026)، ولأدوات التقييم وCI/CD راجع [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- PromptLayer منصة موجّهات مستضافة، وMirascope مكتبة برمجية، وPromptPerfect أداة إعادة صياغة توقفت عن العمل.
+- PromptLayer هي دفتر السجلات (ماذا استقبل النموذج وبماذا رد؟)، وMirascope صندوق أدوات لكتابة الشيفرة، وPromptPerfect كانت المحرر المساعد الذي لم يعد متاحاً.
+- **تعتمد المقارنة خمسة معايير: الاستخدام الأساسي وطريقة الدمج ودعم المزودين والمراقبة والسعر.** وهي مبنية على وثائق الشركات وصفحات الأسعار والمستودعات العامة، لا على اختبار عملي.
+- باختصار: PromptLayer لسجل موجّهات مستضاف، وMirascope لشيفرة محددة الأنواع، ولا أيّ منهما إن كنت تريد إعادة الصياغة الآلية فقط.
+- **PromptLayer منصة مستضافة لإدارة الموجّهات وتسجيل الطلبات والتقييم.** وتوفر حزم تطوير بلغتي Python وJavaScript. يمكنك تشغيل قالب محفوظ عبر `client.run(prompt_name="support-reply", input_variables={...})`، أو الإبلاغ عبر `log_request` عن الاستدعاءات التي ترسلها مباشرة إلى المزود.
+- تحفظ السجلات المدخلات والمخرجات والنموذج وزمن الاستجابة. وتوزّع إطلاقات A/B الحركة بين الإصدارات بنسبة مئوية أو حسب شريحة المستخدمين. وتقيّم الأداة المخرجات بمجموعات بيانات أو نموذج حَكَم أو تقييم بشري أو شيفرة، ويمكن تشغيل ذلك مع كل إصدار جديد.
+- تُحفظ القوالب بالاسم ورقم الإصدار، فيستطيع غير المبرمجين تعديلها من الواجهة دون نشر شيفرة.
+- Free: ‏$0، خمسة مستخدمين، 2,500 طلب شهرياً، 10 موجّهات، 10 تشغيلات تجريبية يومياً
+- Pro: ‏$49 شهرياً، خمسة مستخدمين، 2,500 طلب فأكثر ($0.003 لكل معاملة إضافية)، موجّهات غير محدودة
+- Team: ‏$500 شهرياً، 25 مستخدماً، 100,000 طلب فأكثر ($0.002 لكل معاملة إضافية)، Webhooks
+- Enterprise: سعر مخصص، SSO وRBAC وموافقات النشر وHIPAA مع BAA، سحابة أوروبية أو استضافة ذاتية على GCP/AWS/Azure
+- من المزودين: OpenAI وAzure OpenAI وAnthropic وGoogle وAmazon Bedrock وOpenRouter وMistral وCohere
+- لا تُسجَّل إلا الاستدعاءات التي تمر عبر PromptLayer أو تُبلَّغ إليها. إن كان تطبيقك يستدعي المزود مباشرة فخطط لشيفرة التسجيل قبل اختيار خطة مدفوعة.
+- **Mirascope مكتبة مفتوحة المصدر تعرّف استدعاءات LLM كدوال محددة الأنواع.** في واجهة 2.x الحالية تضيف المزخرف `@llm.call("provider/model")` إلى دالة Python، وتعيد نص الموجّه، ثم تستدعي الدالة. وتمرير نموذج Pydantic في `format` يعطيك مخرجات منظمة ومتحققاً منها.
+- من المزودين المدمجين OpenAI وAnthropic وGoogle وTogether وGroq وOllama وMLX. ويحدد اسم النموذج المزود، فتبديل النموذج يعني غالباً تغيير هذا النص وحده.
+- تتضمن المكتبة أيضاً مزخرفات للتتبع وإدارة الإصدارات (`ops.trace` و`ops.version`) مبنية على OpenTelemetry، وأنت تحدد وجهة بيانات التتبع. وهي شيفرة تشغّلها بنفسك، لا محرر موجّهات لغير المبرمجين.
+- الرخصة: MIT دون رسوم ترخيص للمكتبة
+- اللغات: Python 3.10 فأحدث؛ وحزمة TypeScript بنسخة ألفا
+- مخرجات منظمة: نماذج Pydantic
+- تتبع وإدارة إصدارات بمزخرفات مبنية على OpenTelemetry
+- تدعم استدعاء الأدوات والوكلاء والبث والتنفيذ غير المتزامن
+- المكتبة مجانية برخصة MIT. لكنك تدفع لمزود النموذج مقابل استخدام API، ولأي خدمة مستضافة، بما فيها خدمات مشروع Mirascope، شروطها الخاصة.
+- PromptPerfect: توقفت عام 2026
+- **لم تعد PromptPerfect متاحة.** وينص الإشعار الرسمي على موقع المنتج: "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- كانت الخدمة تعيد كتابة الموجّهات لنماذج النصوص والصور عبر واجهة ويب وAPI، ولم يتطلب استخدام الواجهة أي برمجة.
+- يعتمد البديل على المهمة: اطلب من نموذج محادثة حديث نقد موجّهك وإعادة صياغته، أو استخدم مكتبة تحسين مثل [DSPy](https://github.com/stanfordnlp/dspy) إن كنت مبرمجاً.
+- الحالة: غير متاحة بعد 1 سبتمبر 2026
+- الخطة المجانية سابقاً: 10 عمليات تحسين يومياً
+- خطة Pro سابقاً: $19.99 شهرياً، 500 عملية يومياً
+- خطة Pro Max سابقاً: $99.99 شهرياً، 1,500 عملية يومياً
+- النماذج المستهدفة سابقاً: نماذج النصوص ونماذج الصور مثل Midjourney وStable Diffusion
+- لا تبدأ سير عمل جديداً على PromptPerfect. أزل استدعاءاتها من النصوص البرمجية واحتفظ بما لديك من موجّهات.
+- أياً كان البديل، اختبر الموجّه المعاد صياغته مقابل الأصلي بالمدخلات نفسها. فالأطول ليس أفضل بالضرورة.
+- **تختلف PromptLayer وMirascope في المستخدمين وطريقة الدمج والتكلفة.** ويعرض عمود PromptPerfect عرضها السابق للمرجعية.
+- OpenAI وAnthropic وGoogle وغيرها
+- OpenAI وAnthropic وGoogle وغيرها
+- يستطيع الفريق كتابة استدعاءاته بمكتبة Mirascope واستخدام PromptLayer سجلاً مستضافاً ومستودعاً للموجّهات. ولا تشترط إحداهما الأخرى.
+- **اختر PromptLayer إن أردت تسجيل الطلبات في خدمة مستضافة وإدارة إصدارات الموجّهات وإتاحة تعديلها لغير المبرمجين وتقييم التغييرات.**
+- **اختر Mirascope إن كنت تبرمج بلغة Python وتريد استدعاءات محددة الأنواع وقابلة للاختبار ومستقلة عن المزود دون اشتراك للمكتبة.**
+- **إن كنت تبحث عن PromptPerfect فاطلب إعادة الصياغة من نموذج محادثة، أو استخدم DSPy للتحسين البرمجي.**
+- **للتحقق من نجاح الموجّه لدى عدة مزودين، يرسل [PromptQuorum](/ar/features) الموجّه نفسه إلى عدة نماذج ذكاء اصطناعي جنباً إلى جنب.**
+- لا تناسبك PromptLayer كثيراً إن كانت البيانات لا يجوز أن تغادر بنيتك ولا تريد عقد Enterprise. ولا تناسب Mirascope فريقاً لا يبرمج.
+- لسير عمل جماعي يتضمن مسؤوليات المراجعة وبوابات CI/CD راجع [Prompt Engineering Setup for Small Teams](/ar/prompt-engineering/prompt-engineering-setup-small-teams).
+- **إذا تضمنت الموجّهات بيانات شخصية فمكان معالجتها مهم.** وفق صفحة الأسعار، تُستضاف خطط Free وPro وTeam من PromptLayer في الولايات المتحدة، وتتاح السحابة الأوروبية والاستضافة الذاتية في خطة Enterprise. وتصرّح الشركة بالتزامها بمعايير SOC 2 Type 2 وGDPR وHIPAA وCCPA.
+- تعمل Mirascope داخل تطبيقك، لكن الموجّهات تصل مع ذلك إلى مزود النموذج المستدعى ما لم تستخدم نموذجاً محلياً، مثلاً عبر Ollama.
+- تضع أنظمة حماية البيانات الشخصية، ومنها النظام السعودي PDPL، شروطاً لنقل البيانات خارج الدولة. هذه معلومات عامة وليست استشارة قانونية.
+- الخطأ الأكثر شيوعاً هو اختيار أداة لمشكلة لم تواجهها بعد.
+- البناء على PromptPerfect. الخدمة لم تعد متاحة وإن ظلت قوائم الأدوات القديمة تذكرها.
+- اعتبار Mirascope وPromptLayer بديلين لبعضهما. إحداهما مكتبة والأخرى منصة مستضافة.
+- افتراض أن المكتبة تُبقي البيانات محلياً. مع Mirascope تصل الموجّهات إلى مزود النموذج.
+- اتباع أمثلة قديمة. دروس Mirascope 1.x تستخدم مزخرفات تختلف عن واجهة 2.x.
+- النظر إلى الاشتراك الشهري فقط. خطط PromptLayer المدفوعة تحتسب أيضاً الاستخدام الزائد عن الحصة.
+- **أجب عن ثلاثة أسئلة: هل تحتاج لوحة تحكم مستضافة؟ هل تكتب الشيفرة؟ هل في موجّهاتك بيانات حساسة؟**
+- إن كان على غير المبرمجين تعديل الموجّهات ومتابعتها فابدأ بالخطة المجانية من PromptLayer.
+- إن كنت تبرمج بلغة Python وتريد استدعاءات محددة الأنواع فأضف Mirascope.
+- إن كنت تريد إعادة صياغة موجّه فقط فاستخدم نموذج محادثة؛ فلم تعد PromptPerfect متاحة.
+- إن احتجت تقييماً منهجياً فجرّب تقييمات PromptLayer أو قارن Braintrust وPromptfoo.
+- إن وجب بقاء البيانات في بنيتك فاستخدم Mirascope مع نموذج محلي، أو استفسر عن الاستضافة الذاتية لدى PromptLayer.
+- ابدأ بمكتبة Mirascope المجانية للشيفرة، ثم أضف الخطة المجانية من PromptLayer (2,500 طلب شهرياً) عند حاجتك إلى سجل مشترك. أما استخدام API فيحاسبك عليه المزود على حدة.
+- فيمَ تُستخدم PromptLayer؟
+- تسجّل طلبات LLM وتحفظ قوالب الموجّهات وإصداراتها وتوزّع الحركة بين الإصدارات وتشغّل التقييمات. تستخدمها الفرق لمعرفة أداء الموجّه في بيئة الإنتاج وتعديله دون نشر شيفرة.
+- أشهرها Pydantic AI للوكلاء محددي الأنواع، وInstructor للمخرجات المنظمة، وLangChain للتنسيق الأوسع، وحزم OpenAI أو Anthropic الرسمية إن كنت تستخدم مزوداً واحداً.
+- من البدائل الشائعة للتسجيل وإدارة الموجّهات والتقييم: Langfuse وLangSmith وBraintrust. قارن خيارات الاستضافة والأسعار على موقع كل شركة.
+- هل ما زالت PromptPerfect متاحة؟
+- لا. يفيد الإشعار الرسمي بأنها غير متاحة بعد 1 سبتمبر 2026، عقب استحواذ Elastic على Jina AI في أكتوبر 2025.
+- ما البديل عن PromptPerfect؟
+- اطلب من نموذج محادثة حديث نقد الموجّه وإعادة صياغته ثم اختبر النسختين. ويستطيع المبرمجون استخدام DSPy، وهي مكتبة مفتوحة المصدر تحسّن الموجّهات وفق مقياس محدد.
+- PromptLayer للسجل المستضاف ومستودع الموجّهات والتقييم، وMirascope لكتابة شيفرة محددة الأنواع. ويمكن استخدامهما معاً.
+- يعتمد ذلك على المهمة. Mirascope طبقة أخف حول استدعاءات النموذج، بينما تقدم LangChain مكونات أكثر للوكلاء وسير العمل.
+- ما المزودون الذين تدعمهم Mirascope؟
+- من المزودين المدمجين OpenAI وAnthropic وGoogle وTogether وGroq وOllama وMLX وغيرهم. والقائمة المحدثة في وثائق Mirascope.
+- [أسعار PromptLayer](https://www.promptlayer.com/pricing): الخطط والحدود وخيارات الاستضافة.
+- [وثائق PromptLayer](https://docs.promptlayer.com): حزم التطوير والمزودون وإطلاقات A/B والتقييمات.
+- [مستودع Mirascope على GitHub](https://github.com/Mirascope/mirascope): الشيفرة ورخصة MIT والإصدارات.
+- [Mirascope على PyPI](https://pypi.org/project/mirascope/): الإصدار الحالي ومتطلبات Python.
+- [موقع PromptPerfect](https://promptperfect.jina.ai): الإشعار الرسمي بانتهاء الخدمة.
+- PromptLayer منصة موجّهات مستضافة، وMirascope مكتبة مجانية لشيفرة LLM محددة الأنواع، وتوقفت PromptPerfect عام 2026. الميزات والأسعار والبدائل.
+- منصة مستضافة لتسجيل الطلبات وإدارة إصدارات الموجّهات وإطلاقات A/B والتقييم
+- مكتبة مفتوحة المصدر لاستدعاءات LLM محددة الأنواع مع مخرجات Pydantic
+- خدمة سابقة لإعادة كتابة الموجّهات، غير متاحة بعد 1 سبتمبر 2026
+- PromptLayer vs Mirascope 2026: comparação e alternativas
+- PromptLayer (Pro $49/mês) registra e versiona prompts, Mirascope é uma biblioteca MIT gratuita e o PromptPerfect saiu do ar em 2026. Compare as opções.
+- **O PromptLayer é uma plataforma hospedada que registra, versiona e avalia prompts (plano gratuito, Pro $49/mês). O Mirascope é uma biblioteca gratuita com licença MIT para escrever código LLM tipado. O PromptPerfect, um serviço de reescrita de prompts, não está mais disponível: o aviso oficial defi
+- **Escolha o PromptLayer para registrar, versionar e avaliar prompts em uma plataforma hospedada. Escolha o Mirascope para escrever código LLM tipado em Python com uma biblioteca MIT gratuita. O PromptPerfect saiu do ar depois de 1º de setembro de 2026 e deixou de ser uma opção.**
+- PromptPerfect: encerrado em 2026
+- PromptLayer Free: 5 usuários, 2.500 requisições/mês, 10 prompts; Pro: $49/mês
+- PromptLayer Team: $500/mês, 25 usuários, mais de 100.000 requisições/mês
+- Biblioteca Mirascope: licença MIT, sem custo de licença; versão 2.8.2 de 22 de outubro de 2026
+- O Mirascope é uma biblioteca Python; há um pacote TypeScript em versão alfa
+- PromptPerfect: indisponível depois de 1º de setembro de 2026, segundo o aviso oficial
+- O PromptLayer lista OpenAI, Anthropic, Google, Amazon Bedrock, Mistral, Cohere e outros provedores
+- O PromptLayer é a opção hospedada: logs de requisições, versões de prompts, releases A/B e avaliações.
+- O Mirascope é uma biblioteca gratuita e de código aberto para quem quer chamadas LLM tipadas no próprio código.
+- O PromptPerfect foi encerrado. O aviso oficial diz que ele não está disponível depois de 1º de setembro de 2026, após a compra da Jina AI pela Elastic.
+- PromptLayer e Mirascope resolvem problemas diferentes e podem ser usados juntos.
+- O PromptLayer inclui avaliações. Se avaliar é o principal, compare Braintrust ou Promptfoo.
+- Alternativas comuns: Pydantic AI, Instructor ou LangChain no lugar do Mirascope; Langfuse, LangSmith ou Braintrust no lugar do PromptLayer.
+- **PromptLayer, Mirascope e PromptPerfect tratavam de três problemas diferentes.** O PromptLayer registra suas requisições e gerencia modelos de prompt. O Mirascope é uma biblioteca que transforma chamadas LLM em funções tipadas. O PromptPerfect recebia um prompt e devolvia uma versão reescrita, até 
+- A diferença está na etapa do trabalho. O PromptLayer mostra como cada versão se comporta em uso. O Mirascope estrutura o código que envia o prompt. O PromptPerfect editava a redação do prompt.
+- Para um ranking mais amplo, veja [Best Prompt Engineering Tools 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026). Para avaliação e CI/CD, veja [Braintrust vs PromptHub vs Vellum vs Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- O PromptLayer é uma plataforma hospedada de prompts, o Mirascope é uma biblioteca de código e o PromptPerfect era um reescritor de prompts que foi encerrado.
+- O PromptLayer é o diário de bordo (o que o modelo recebeu e respondeu?), o Mirascope é a caixa de ferramentas do código e o PromptPerfect era o revisor que não existe mais.
+- **A comparação usa cinco critérios: caso de uso principal, integração, provedores compatíveis, observabilidade e preço.** Ela se baseia em documentação, páginas de preço e repositórios públicos, não em testes próprios.
+- Em resumo: PromptLayer para um registro hospedado de prompts, Mirascope para código LLM tipado, e nenhum dos dois se você só quer reescrita automática.
+- **O PromptLayer é uma plataforma hospedada de gestão de prompts, registro de requisições e avaliação.** Há SDKs para Python e JavaScript. Você executa um modelo salvo com `client.run(prompt_name="support-reply", input_variables={...})` ou informa com `log_request` as chamadas feitas direto a um prov
+- Os logs guardam entradas, saídas, modelo e latência. Releases A/B dividem o tráfego entre versões por porcentagem ou segmento de usuários. As avaliações pontuam saídas com datasets, LLM como juiz, revisão humana ou código, e podem rodar a cada nova versão.
+- Os modelos de prompt são salvos por nome e versão, então quem não programa pode editá-los na interface web sem deploy.
+- Free: $0, 5 usuários, 2.500 requisições/mês, 10 prompts, 10 execuções no playground/dia
+- Pro: $49/mês, 5 usuários, 2.500+ requisições ($0,003 por transação extra), prompts ilimitados
+- Team: $500/mês, 25 usuários, 100.000+ requisições ($0,002 por transação extra), webhooks
+- Enterprise: preço sob consulta, SSO, RBAC, aprovação de deploy, HIPAA com BAA, nuvem na UE ou auto-hospedagem em GCP/AWS/Azure
+- Provedores: OpenAI, Azure OpenAI, Anthropic, Google, Amazon Bedrock, OpenRouter, Mistral e Cohere, entre outros
+- Verifique a integração antes
+- São registradas as chamadas que passam pelo PromptLayer ou que você informa a ele. Se a sua aplicação chama um provedor direto, planeje esse código antes de assinar um plano pago.
+- **O Mirascope é uma biblioteca de código aberto que define chamadas LLM como funções tipadas.** Na API 2.x atual, você decora uma função Python com `@llm.call("provider/model")`, retorna o texto do prompt e chama a função. Passar um modelo Pydantic em `format` gera saída estruturada e validada.
+- Os provedores integrados incluem OpenAI, Anthropic, Google, Together, Groq, Ollama e MLX. A string do modelo escolhe o provedor, então trocar de modelo costuma ser trocar essa string.
+- A biblioteca também traz decoradores de tracing e versionamento (`ops.trace`, `ops.version`) baseados em OpenTelemetry, e você escolhe para onde enviar os traces. É código que você mesmo executa, não um editor de prompts para quem não programa.
+- Licença: MIT, sem custo de licença pela biblioteca
+- Linguagens: Python 3.10 ou superior; pacote TypeScript em alfa
+- Saída estruturada: modelos Pydantic
+- Tracing e versionamento com decoradores baseados em OpenTelemetry
+- Suporta chamadas de ferramentas, agentes, streaming e async
+- A biblioteca é gratuita sob a licença MIT. O uso da API continua sendo pago ao provedor do modelo, e serviços hospedados, inclusive os do projeto Mirascope, têm termos próprios.
+- PromptPerfect: encerrado em 2026
+- **O PromptPerfect não está mais disponível.** O aviso oficial no site do produto diz: "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- O serviço reescrevia prompts para modelos de texto e imagem por uma interface web e uma API. Para usar a interface web não era preciso programar.
+- O substituto depende da tarefa: peça a um modelo de chat atual para criticar e reescrever o prompt ou, se você programa, use uma biblioteca de otimização como o [DSPy](https://github.com/stanfordnlp/dspy).
+- Status: indisponível depois de 1º de setembro de 2026
+- Antigo plano gratuito: 10 otimizações/dia
+- Antigo plano Pro: $19,99/mês, 500 otimizações/dia
+- Antigo plano Pro Max: $99,99/mês, 1.500 otimizações/dia
+- Antigos alvos: modelos de texto e de imagem como Midjourney e Stable Diffusion
+- Não conte com o PromptPerfect
+- Não comece fluxos novos com o PromptPerfect. Remova as chamadas de API dos scripts e guarde os prompts que você ainda tiver.
+- Com qualquer substituto, teste o prompt reescrito contra o original com as mesmas entradas. Mais longo não significa melhor.
+- **PromptLayer e Mirascope diferem em público, integração e custo.** A coluna do PromptPerfect mostra a oferta antiga como referência.
+- Desenvolvimento de apps LLM
+- OpenAI, Anthropic, Google e mais
+- OpenAI, Anthropic, Google e mais
+- Tracing com OpenTelemetry
+- Biblioteca gratuita (MIT)
+- Uma equipe pode escrever as chamadas com o Mirascope e usar o PromptLayer como log hospedado e registro de prompts. Um não exige o outro.
+- **Escolha o PromptLayer se quiser registrar requisições em um serviço hospedado, versionar prompts, deixar não programadores editá-los e avaliar mudanças.**
+- **Escolha o Mirascope se você programa em Python e quer chamadas LLM tipadas, testáveis e independentes de provedor, sem assinatura pela biblioteca.**
+- **Se você procurava o PromptPerfect, peça a reescrita a um modelo de chat ou use o DSPy para otimizar por código.**
+- **Para ver se um prompt funciona em vários provedores, o [PromptQuorum](/pt/features) envia o mesmo prompt a vários modelos de IA lado a lado.**
+- O PromptLayer se encaixa pior se os dados não podem sair da sua infraestrutura e você não quer contrato Enterprise. O Mirascope se encaixa pior se a equipe não programa.
+- Para um fluxo de equipe com responsáveis por revisão e etapas de CI/CD, veja [Prompt Engineering Setup for Small Teams](/pt/prompt-engineering/prompt-engineering-setup-small-teams).
+- **Se os prompts contêm dados pessoais, importa onde eles são processados.** Segundo a página de preços, o PromptLayer hospeda os planos Free, Pro e Team nos EUA; nuvem na UE e auto-hospedagem são opções Enterprise. A empresa declara conformidade com SOC 2 Type 2, GDPR, HIPAA e CCPA.
+- O Mirascope roda dentro da sua aplicação. Os prompts ainda chegam ao provedor do modelo chamado, a menos que você use um modelo local, por exemplo via Ollama.
+- Pela LGPD, a transferência internacional de dados pessoais precisa de uma das hipóteses previstas na lei. Isto é informação geral, não é aconselhamento jurídico.
+- O erro mais comum é escolher uma ferramenta para um problema que você ainda não tem.
+- Construir sobre o PromptPerfect. O serviço não está mais disponível, embora listas antigas ainda o citem.
+- Tratar Mirascope e PromptLayer como substitutos. Um é uma biblioteca, o outro uma plataforma hospedada.
+- Achar que uma biblioteca mantém os dados locais. Com o Mirascope os prompts ainda vão ao provedor.
+- Seguir exemplos antigos. Tutoriais do Mirascope 1.x usam decoradores diferentes da API 2.x.
+- Olhar só a mensalidade. Os planos pagos do PromptLayer também cobram o uso acima do incluído.
+- **Responda três perguntas: você precisa de um painel hospedado? Você programa? Os prompts têm dados sensíveis?**
+- Se quem não programa precisa editar e acompanhar prompts, comece pelo plano gratuito do PromptLayer.
+- Se você programa em Python e quer chamadas tipadas, adicione o Mirascope.
+- Se só quer reescrever um prompt, use um modelo de chat; o PromptPerfect não é mais oferecido.
+- Se precisa de avaliação sistemática, teste as avaliações do PromptLayer ou compare Braintrust e Promptfoo.
+- Se os dados precisam ficar na sua infraestrutura, use o Mirascope com modelo local ou pergunte sobre a auto-hospedagem do PromptLayer.
+- Comece com o Mirascope (biblioteca gratuita) e adicione o plano gratuito do PromptLayer (2.500 requisições/mês) quando precisar de um log compartilhado. O uso da API é cobrado à parte pelo provedor.
+- O PromptLayer registra requisições LLM, salva e versiona modelos de prompt, divide tráfego entre versões e roda avaliações. Serve para ver o que um prompt fez em produção e mudá-lo sem deploy.
+- Quais são as alternativas ao Mirascope?
+- As mais comuns são Pydantic AI para agentes tipados, Instructor para saída estruturada, LangChain para orquestração maior e os SDKs oficiais da OpenAI ou Anthropic se você usa um só provedor.
+- Quais são as alternativas ao PromptLayer?
+- Langfuse, LangSmith e Braintrust são alternativas comuns para logging, gestão de prompts e avaliação. Compare hospedagem e preços no site de cada empresa.
+- O PromptPerfect ainda está disponível?
+- Não. O aviso oficial diz que ele não está disponível depois de 1º de setembro de 2026, após a compra da Jina AI pela Elastic em outubro de 2025.
+- O que usar no lugar do PromptPerfect?
+- Peça a um modelo de chat atual para criticar e reescrever o prompt e teste as duas versões. Quem programa pode usar o DSPy, biblioteca aberta que otimiza prompts com base em uma métrica.
+- Escolho PromptLayer ou Mirascope?
+- PromptLayer para log hospedado, registro de prompts e avaliações; Mirascope para escrever código LLM tipado. Eles podem ser usados juntos.
+- O Mirascope é melhor que o LangChain?
+- Depende da tarefa. O Mirascope é uma camada mais fina sobre as chamadas ao modelo; o LangChain oferece mais componentes para agentes e fluxos.
+- Quais provedores o Mirascope suporta?
+- Entre os integrados estão OpenAI, Anthropic, Google, Together, Groq, Ollama e MLX. A documentação do Mirascope traz a lista atual.
+- [Preços do PromptLayer](https://www.promptlayer.com/pricing): planos, limites e hospedagem.
+- [Documentação do PromptLayer](https://docs.promptlayer.com): SDKs, provedores, releases A/B e avaliações.
+- [Mirascope no GitHub](https://github.com/Mirascope/mirascope): código-fonte, licença MIT e versões.
+- [Mirascope no PyPI](https://pypi.org/project/mirascope/): versão atual e requisitos de Python.
+- [Site do PromptPerfect](https://promptperfect.jina.ai): aviso oficial de encerramento.
+- O PromptLayer é uma plataforma hospedada de prompts, o Mirascope uma biblioteca gratuita para código LLM tipado e o PromptPerfect foi encerrado em 2026. Recursos, preços e alternativas.
+- Plataforma hospedada para logs, versionamento de prompts, releases A/B e avaliações
+- Biblioteca de código aberto para chamadas LLM tipadas com saída Pydantic
+- Antigo serviço de reescrita de prompts, indisponível depois de 1º de setembro de 2026
+- PromptLayer vs Mirascope 2026 : comparatif et alternatives
+- PromptLayer (Pro $49/mois) journalise et versionne les prompts, Mirascope est une bibliothèque MIT gratuite, PromptPerfect a fermé en 2026. Comparatif.
+- **PromptLayer est une plateforme hébergée qui journalise, versionne et évalue les prompts (offre gratuite, Pro à $49/mois). Mirascope est une bibliothèque gratuite sous licence MIT pour écrire du code LLM typé. PromptPerfect, un service de réécriture de prompts, n’est plus disponible : son avis offi
+- **Choisissez PromptLayer pour journaliser, versionner et évaluer vos prompts sur une plateforme hébergée. Choisissez Mirascope pour écrire du code LLM typé en Python avec une bibliothèque MIT gratuite. PromptPerfect a fermé après le 1er septembre 2026 : ce n’est plus une option.**
+- PromptPerfect : fermé en 2026
+- PromptLayer Free : 5 utilisateurs, 2 500 requêtes/mois, 10 prompts ; Pro : $49/mois
+- PromptLayer Team : $500/mois, 25 utilisateurs, plus de 100 000 requêtes/mois
+- Bibliothèque Mirascope : licence MIT, sans frais de licence ; version 2.8.2 du 22 octobre 2026
+- Mirascope est une bibliothèque Python ; un paquet TypeScript existe en version alpha
+- PromptPerfect : plus disponible après le 1er septembre 2026, selon son avis officiel
+- PromptLayer cite OpenAI, Anthropic, Google, Amazon Bedrock, Mistral, Cohere et d’autres fournisseurs
+- PromptLayer est l’option hébergée : journaux de requêtes, versions de prompts, déploiements A/B et évaluations.
+- Mirascope est une bibliothèque open source gratuite pour les développeurs qui veulent des appels LLM typés dans leur propre code.
+- PromptPerfect a fermé. Son avis officiel indique qu’il n’est plus disponible après le 1er septembre 2026, à la suite du rachat de Jina AI par Elastic.
+- PromptLayer et Mirascope répondent à des besoins différents et peuvent s’utiliser ensemble.
+- PromptLayer comprend des évaluations. Si l’évaluation est prioritaire, comparez Braintrust ou Promptfoo.
+- Alternatives courantes : Pydantic AI, Instructor ou LangChain pour Mirascope ; Langfuse, LangSmith ou Braintrust pour PromptLayer.
+- **PromptLayer, Mirascope et PromptPerfect répondaient à trois problèmes distincts.** PromptLayer enregistre vos requêtes LLM et gère les modèles de prompts. Mirascope est une bibliothèque qui transforme les appels LLM en fonctions typées. PromptPerfect recevait un prompt et en renvoyait une version 
+- La différence tient à l’étape de travail. PromptLayer montre comment chaque version se comporte en usage réel. Mirascope structure le code qui envoie le prompt. PromptPerfect retouchait la formulation du prompt.
+- Pour un classement plus large, voir [Best Prompt Engineering Tools 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026). Pour l’évaluation et la CI/CD, voir [Braintrust vs PromptHub vs Vellum vs Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- PromptLayer est une plateforme de prompts hébergée, Mirascope une bibliothèque de code, et PromptPerfect un outil de réécriture qui a fermé.
+- PromptLayer est le journal de bord (qu’a reçu et répondu le modèle ?), Mirascope la boîte à outils pour le code, et PromptPerfect le relecteur qui n’existe plus.
+- **Ce comparatif porte sur cinq critères : usage principal, intégration, fournisseurs pris en charge, observabilité et prix.** Il repose sur la documentation, les pages tarifaires et les dépôts publics, et non sur des essais de notre part.
+- En bref : PromptLayer pour un journal de prompts hébergé, Mirascope pour du code LLM typé, et aucun des deux si vous cherchez seulement la réécriture automatique.
+- **PromptLayer est une plateforme hébergée de gestion de prompts, de journalisation et d’évaluation.** Elle propose des SDK Python et JavaScript. Vous exécutez un modèle enregistré avec `client.run(prompt_name="support-reply", input_variables={...})`, ou vous déclarez avec `log_request` les appels fa
+- Les journaux conservent entrées, sorties, modèle et latence. Les déploiements A/B répartissent le trafic entre versions par pourcentage ou segment d’utilisateurs. Les évaluations notent les sorties avec des jeux de données, un LLM juge, une relecture humaine ou du code, et peuvent se lancer à chaque
+- Les modèles de prompts sont enregistrés par nom et version : les non-développeurs peuvent les modifier dans l’interface web sans déploiement.
+- Free : $0, 5 utilisateurs, 2 500 requêtes/mois, 10 prompts, 10 exécutions playground/jour
+- Pro : $49/mois, 5 utilisateurs, 2 500+ requêtes ($0,003 par transaction supplémentaire), prompts illimités
+- Team : $500/mois, 25 utilisateurs, 100 000+ requêtes ($0,002 par transaction supplémentaire), webhooks
+- Enterprise : sur devis, SSO, RBAC, approbation des déploiements, HIPAA avec BAA, cloud UE ou auto-hébergement sur GCP/AWS/Azure
+- Fournisseurs : OpenAI, Azure OpenAI, Anthropic, Google, Amazon Bedrock, OpenRouter, Mistral et Cohere, entre autres
+- Vérifiez d’abord l’intégration
+- Sont journalisés les appels qui passent par PromptLayer ou que vous lui déclarez. Si votre application appelle un fournisseur directement, prévoyez ce code avant de choisir une offre payante.
+- **Mirascope est une bibliothèque open source qui définit les appels LLM comme des fonctions typées.** Avec l’API 2.x actuelle, vous décorez une fonction Python avec `@llm.call("provider/model")`, renvoyez le texte du prompt et appelez la fonction. Un modèle Pydantic passé en `format` donne une sorti
+- Les fournisseurs intégrés comprennent OpenAI, Anthropic, Google, Together, Groq, Ollama et MLX. La chaîne du modèle désigne le fournisseur : changer de modèle revient souvent à changer cette chaîne.
+- La bibliothèque fournit aussi des décorateurs de traçage et de versionnage (`ops.trace`, `ops.version`) fondés sur OpenTelemetry ; vous choisissez où envoyer les traces. C’est du code que vous exécutez vous-même, pas un éditeur de prompts pour non-développeurs.
+- Licence : MIT, sans frais de licence pour la bibliothèque
+- Langages : Python 3.10 ou plus ; paquet TypeScript en alpha
+- Sortie structurée : modèles Pydantic
+- Traçage et versionnage par décorateurs basés sur OpenTelemetry
+- Prend en charge les appels d’outils, les agents, le streaming et l’asynchrone
+- La bibliothèque est gratuite sous licence MIT. L’usage de l’API reste facturé par le fournisseur du modèle, et tout service hébergé, y compris ceux du projet Mirascope, a ses propres conditions.
+- PromptPerfect : fermé en 2026
+- **PromptPerfect n’est plus disponible.** L’avis officiel sur le site du produit dit : "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- Le service réécrivait des prompts pour les modèles de texte et d’image via une interface web et une API. L’interface web ne demandait aucun code.
+- Le remplacement dépend du besoin : demandez à un modèle conversationnel actuel de critiquer et réécrire votre prompt, ou utilisez une bibliothèque d’optimisation comme [DSPy](https://github.com/stanfordnlp/dspy) si vous codez.
+- Statut : plus disponible après le 1er septembre 2026
+- Ancienne offre gratuite : 10 optimisations/jour
+- Ancienne offre Pro : $19,99/mois, 500 optimisations/jour
+- Ancienne offre Pro Max : $99,99/mois, 1 500 optimisations/jour
+- Anciennes cibles : modèles de texte et d’image comme Midjourney et Stable Diffusion
+- Ne lancez aucun nouveau flux sur PromptPerfect. Retirez ses appels d’API de vos scripts et conservez les prompts que vous avez encore.
+- Quel que soit le remplaçant, testez le prompt réécrit contre l’original avec les mêmes entrées. Plus long ne veut pas dire meilleur.
+- **PromptLayer et Mirascope diffèrent par leur public, leur intégration et leur coût.** La colonne PromptPerfect rappelle son ancienne offre.
+- OpenAI, Anthropic, Google, etc.
+- OpenAI, Anthropic, Google, etc.
+- Traçage via OpenTelemetry
+- Bibliothèque gratuite (MIT)
+- Une équipe peut écrire ses appels avec Mirascope et utiliser PromptLayer comme journal hébergé et registre de prompts. Aucun n’exige l’autre.
+- **Choisissez PromptLayer pour journaliser les requêtes sur un service hébergé, versionner les prompts, les faire modifier par des non-développeurs et évaluer les changements.**
+- **Choisissez Mirascope si vous codez en Python et voulez des appels LLM typés, testables et indépendants du fournisseur, sans abonnement pour la bibliothèque.**
+- **Si vous cherchiez PromptPerfect, demandez la réécriture à un modèle conversationnel ou utilisez DSPy pour optimiser par le code.**
+- **Pour vérifier qu’un prompt fonctionne chez plusieurs fournisseurs, [PromptQuorum](/fr/features) envoie le même prompt à plusieurs modèles d’IA en parallèle.**
+- PromptLayer convient moins si les données ne doivent pas quitter votre infrastructure et que vous ne voulez pas de contrat Enterprise. Mirascope convient moins à une équipe qui ne code pas.
+- Pour un flux d’équipe avec responsables de relecture et contrôles CI/CD, voir [Prompt Engineering Setup for Small Teams](/fr/prompt-engineering/prompt-engineering-setup-small-teams).
+- **Si vos prompts contiennent des données personnelles, le lieu de traitement compte.** Selon sa page tarifaire, PromptLayer héberge les offres Free, Pro et Team aux États-Unis ; le cloud UE et l’auto-hébergement relèvent de l’offre Enterprise. L’éditeur déclare respecter SOC 2 Type 2, le RGPD, HIPAA
+- Mirascope s’exécute dans votre application. Les prompts partent tout de même chez le fournisseur du modèle appelé, sauf si vous utilisez un modèle local, par exemple avec Ollama.
+- Selon le RGPD, un transfert de données personnelles hors de l’UE nécessite un fondement juridique et, en général, un contrat de sous-traitance. Information générale, pas un conseil juridique.
+- L’erreur la plus fréquente : choisir un outil pour un problème que vous n’avez pas encore.
+- Construire sur PromptPerfect. Le service n’est plus disponible, même si d’anciennes listes le citent encore.
+- Traiter Mirascope et PromptLayer comme interchangeables. L’un est une bibliothèque, l’autre une plateforme hébergée.
+- Croire qu’une bibliothèque garde les données en local. Avec Mirascope, les prompts atteignent toujours le fournisseur.
+- Suivre d’anciens exemples. Les tutoriels Mirascope 1.x utilisent d’autres décorateurs que l’API 2.x.
+- Ne regarder que l’abonnement. Les offres payantes de PromptLayer facturent aussi l’usage au-delà du volume inclus.
+- **Répondez à trois questions : faut-il un tableau de bord hébergé ? Codez-vous ? Les prompts contiennent-ils des données sensibles ?**
+- Si des non-développeurs doivent modifier et suivre les prompts, commencez par l’offre gratuite de PromptLayer.
+- Si vous codez en Python et voulez des appels typés, ajoutez Mirascope.
+- Pour simplement réécrire un prompt, utilisez un modèle conversationnel ; PromptPerfect n’est plus proposé.
+- Pour une évaluation systématique, essayez les évaluations de PromptLayer ou comparez Braintrust et Promptfoo.
+- Si les données doivent rester chez vous, utilisez Mirascope avec un modèle local ou renseignez-vous sur l’auto-hébergement de PromptLayer.
+- Démarrez avec Mirascope (bibliothèque gratuite) puis ajoutez l’offre gratuite de PromptLayer (2 500 requêtes/mois) quand un journal partagé devient utile. L’usage de l’API est facturé à part par votre fournisseur.
+- PromptLayer journalise les requêtes LLM, stocke et versionne les prompts, répartit le trafic entre versions et lance des évaluations. On voit ce qu’un prompt a fait en production et on le modifie sans déploiement.
+- Quelles sont les alternatives à Mirascope ?
+- Les plus courantes sont Pydantic AI pour des agents typés, Instructor pour la sortie structurée, LangChain pour une orchestration plus large et les SDK officiels d’OpenAI ou d’Anthropic avec un seul fournisseur.
+- Quelles sont les alternatives à PromptLayer ?
+- Langfuse, LangSmith et Braintrust sont des alternatives courantes pour la journalisation, la gestion de prompts et l’évaluation. Comparez hébergement et tarifs sur le site de chaque éditeur.
+- PromptPerfect est-il encore disponible ?
+- Non. Son avis officiel indique qu’il n’est plus disponible après le 1er septembre 2026, à la suite du rachat de Jina AI par Elastic en octobre 2025.
+- Par quoi remplacer PromptPerfect ?
+- Demandez à un modèle conversationnel actuel de critiquer et réécrire votre prompt, puis testez les deux versions. Les développeurs peuvent utiliser DSPy, une bibliothèque ouverte qui optimise les prompts selon une métrique.
+- Faut-il choisir PromptLayer ou Mirascope ?
+- PromptLayer pour le journal hébergé, le registre de prompts et les évaluations ; Mirascope pour écrire du code LLM typé. Les deux se combinent.
+- Cela dépend de la tâche. Mirascope est une couche plus fine autour des appels au modèle ; LangChain offre davantage de composants pour les agents et les flux.
+- Quels fournisseurs Mirascope prend-il en charge ?
+- Parmi les fournisseurs intégrés : OpenAI, Anthropic, Google, Together, Groq, Ollama et MLX. La documentation de Mirascope donne la liste à jour.
+- [Tarifs PromptLayer](https://www.promptlayer.com/pricing) : offres, limites et hébergement.
+- [Documentation PromptLayer](https://docs.promptlayer.com) : SDK, fournisseurs, déploiements A/B et évaluations.
+- [Mirascope sur GitHub](https://github.com/Mirascope/mirascope) : code source, licence MIT et versions.
+- [Mirascope sur PyPI](https://pypi.org/project/mirascope/) : version actuelle et prérequis Python.
+- [Site de PromptPerfect](https://promptperfect.jina.ai) : avis officiel d’arrêt du service.
+- PromptLayer est une plateforme de prompts hébergée, Mirascope une bibliothèque gratuite pour du code LLM typé, et PromptPerfect a fermé en 2026. Fonctions, prix et alternatives.
+- Plateforme hébergée : journalisation, versionnage de prompts, déploiements A/B et évaluations
+- Bibliothèque open source pour des appels LLM typés avec sortie Pydantic
+- Ancien service de réécriture de prompts, plus disponible après le 1er septembre 2026
+- PromptLayerとMirascope比較2026
+- PromptLayer（Pro月額$49）はプロンプトの記録と版管理、Mirascopeは無料のMITライブラリ、PromptPerfectは2026年に終了。3つの違いと代替ツールを解説します。
+- **PromptLayerはプロンプトの記録・版管理・評価を行うホスト型プラットフォームです（無料プランあり、Proは月額$49）。Mirascopeは型付きのLLMコードを書くためのMITライセンスの無料ライブラリです。プロンプト書き換えサービスのPromptPerfectは利用できなくなりました。公式の告知では2026年9月1日が終了日です。**
+- **ホスト型でプロンプトを記録・版管理・評価するならPromptLayer、無料のMITライブラリでPythonの型付きLLMコードを書くならMirascopeです。PromptPerfectは2026年9月1日をもって終了したため、選択肢になりません。**
+- PromptLayer Free：5ユーザー、月2,500リクエスト、プロンプト10件。Proは月額$49
+- PromptLayer Team：月額$500、25ユーザー、月10万リクエスト以上
+- MirascopeライブラリはMITライセンスでライセンス料なし。バージョン2.8.2は2026年10月22日公開
+- MirascopeはPythonライブラリで、TypeScriptパッケージはアルファ版
+- PromptPerfect：公式告知によると2026年9月1日より後は利用不可
+- PromptLayerはOpenAI、Anthropic、Google、Amazon Bedrock、Mistral、Cohereなどに対応
+- PromptLayerはホスト型の選択肢です。リクエストログ、プロンプトの版管理、A/Bリリース、評価を備えます。
+- Mirascopeは、自分のコードで型付きLLM呼び出しを行いたい開発者向けの無料オープンソースライブラリです。
+- PromptPerfectは終了しました。公式告知は、ElasticによるJina AI買収を受け、2026年9月1日より後は利用できないとしています。
+- PromptLayerとMirascopeは解決する課題が異なり、併用できます。
+- PromptLayerには評価機能があります。評価を重視する場合はBraintrustやPromptfooも比較してください。
+- 主な代替：Mirascopeの代わりはPydantic AI、Instructor、LangChain。PromptLayerの代わりはLangfuse、LangSmith、Braintrust。
+- **PromptLayer、Mirascope、PromptPerfectは、それぞれ別の課題に対応するツールです。** PromptLayerはLLMへのリクエストを記録し、プロンプトテンプレートを管理します。MirascopeはLLM呼び出しを型付き関数にするライブラリです。PromptPerfectは入力したプロンプトを書き換えて返すサービスでしたが、2026年に終了しました。
+- 違いは作業の段階にあります。PromptLayerは各バージョンが実運用でどう動くかを示します。Mirascopeはプロンプトを送るコードを整理します。PromptPerfectはプロンプトの文面そのものを直していました。
+- より広い比較は[Best Prompt Engineering Tools 2026](/ja/prompt-engineering/best-prompt-engineering-tools-2026)、評価とCI/CDは[Braintrust vs PromptHub vs Vellum vs Promptfoo](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)をご覧ください。
+- PromptLayerはホスト型のプロンプト基盤、Mirascopeはコードライブラリ、PromptPerfectは終了したプロンプト書き換えサービスです。
+- PromptLayerは記録帳（モデルに何を送り、何が返ったか）、Mirascopeはコードを書く道具箱、PromptPerfectは提供を終えた添削係です。
+- **比較の軸は、主な用途、導入方法、対応プロバイダー、可観測性、料金の5つです。** 各社のドキュメント、料金ページ、公開リポジトリに基づくもので、実機テストではありません。
+- 要約すると、ホスト型のプロンプト記録ならPromptLayer、型付きLLMコードならMirascope、自動書き換えだけが目的ならどちらも不要です。
+- **PromptLayerは、プロンプト管理、リクエスト記録、評価を行うホスト型プラットフォームです。** PythonとJavaScriptのSDKがあります。保存したテンプレートは`client.run(prompt_name="support-reply", input_variables={...})`で実行でき、プロバイダーを直接呼び出した場合は`log_request`で記録を送ります。
+- ログには入力、出力、モデル、レイテンシが残ります。A/Bリリースは割合やユーザー層でトラフィックをバージョンに振り分けます。評価機能はデータセット、LLMによる採点、人手の採点、コードによる判定に対応し、新バージョンごとに自動実行できます。
+- テンプレートは名前とバージョンで保存されるため、エンジニア以外もデプロイなしでWeb画面から編集できます。
+- Free：$0、5ユーザー、月2,500リクエスト、プロンプト10件、Playground実行1日10回
+- Pro：月額$49、5ユーザー、2,500リクエスト以上（超過は1件$0.003）、プロンプト無制限
+- Team：月額$500、25ユーザー、10万リクエスト以上（超過は1件$0.002）、Webhook
+- Enterprise：個別見積もり。SSO、RBAC、デプロイ承認、BAA付きHIPAA、EUクラウドまたはGCP/AWS/Azureでのセルフホスト
+- 対応先：OpenAI、Azure OpenAI、Anthropic、Google、Amazon Bedrock、OpenRouter、Mistral、Cohereなど
+- 記録されるのは、PromptLayer経由で実行した呼び出し、またはPromptLayerに送った呼び出しです。アプリがプロバイダーを直接呼ぶ場合は、有料プランを選ぶ前に記録用コードを検討してください。
+- **Mirascopeは、LLM呼び出しを型付き関数として定義するオープンソースライブラリです。** 現行の2.x APIでは、Python関数に`@llm.call("provider/model")`を付けてプロンプト文を返し、関数を呼び出します。`format`にPydanticモデルを渡すと、検証済みの構造化出力が得られます。
+- 組み込みプロバイダーにはOpenAI、Anthropic、Google、Together、Groq、Ollama、MLXなどがあります。モデル名の文字列でプロバイダーが決まるため、モデルの切り替えは通常その文字列の変更で済みます。
+- OpenTelemetryベースのトレースとバージョン管理のデコレーター（`ops.trace`、`ops.version`）もあり、トレースの送信先は自分で選べます。自分で動かすコードであり、非開発者向けのプロンプト編集画面ではありません。
+- ライセンス：MIT（ライブラリのライセンス料なし）
+- 言語：Python 3.10以降。TypeScriptパッケージはアルファ版
+- OpenTelemetryベースのデコレーターでトレースと版管理
+- ツール呼び出し、エージェント、ストリーミング、非同期に対応
+- ライブラリはMITライセンスで無料です。API利用料はモデル提供元に支払います。Mirascopeプロジェクトが提供するものを含め、ホスト型サービスには別の利用条件があります。
+- **PromptPerfectは利用できなくなりました。** 製品サイトの公式告知には「Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026.」と書かれています。
+- テキストモデルと画像モデル向けのプロンプトを、Web画面とAPIで書き換えるサービスでした。Web画面はコードを書かずに利用できました。
+- 代わりの方法は目的によります。最新のチャットモデルにプロンプトの批評と書き換えを依頼するか、開発者なら[DSPy](https://github.com/stanfordnlp/dspy)のような最適化ライブラリを使います。
+- 以前のProプラン：月額$19.99、1日500回
+- 以前のPro Maxプラン：月額$99.99、1日1,500回
+- 以前の対象：テキストモデル、MidjourneyやStable Diffusionなどの画像モデル
+- PromptPerfectを前提にした新しいワークフローは作らないでください。既存スクリプトのAPI呼び出しを外し、手元に残るプロンプトは保存しておきます。
+- どの代替手段でも、同じ入力で元のプロンプトと比べてください。長いほど良いとは限りません。
+- **PromptLayerとMirascopeは、利用者、導入方法、費用が異なります。** PromptPerfectの列は参考として以前の内容を示します。
+- OpenAI、Anthropic、Googleほか
+- OpenAI、Anthropic、Googleほか
+- 開発チームはMirascopeで呼び出しを書き、PromptLayerをホスト型のログとプロンプト管理に使えます。どちらも相手を必須としません。
+- **PromptLayerは、ホスト型でリクエストを記録し、プロンプトを版管理し、非エンジニアに編集させ、変更を評価したい場合に向きます。**
+- **Mirascopeは、Pythonを書き、ライブラリの購読料なしで型付き・テスト可能・プロバイダー非依存の呼び出しをしたい場合に向きます。**
+- **PromptPerfectを探していた場合は、チャットモデルに書き換えを依頼するか、DSPyでプログラム的に最適化してください。**
+- **プロンプトが複数のプロバイダーで通用するかは、[PromptQuorum](/ja/features)で同じプロンプトを複数のAIモデルに並べて送ると確認できます。**
+- データを自社インフラ外に出せず、Enterprise契約もしない場合、PromptLayerは向きません。コードを書かないチームにMirascopeは向きません。
+- レビュー担当やCI/CDゲートを含むチーム運用は[Prompt Engineering Setup for Small Teams](/ja/prompt-engineering/prompt-engineering-setup-small-teams)をご覧ください。
+- **プロンプトに個人データが含まれる場合は、処理される場所が重要です。** 料金ページによると、PromptLayerのFree、Pro、Teamは米国でホストされ、EUクラウドとセルフホストはEnterpriseの選択肢です。同社はSOC 2 Type 2、GDPR、HIPAA、CCPAへの準拠を表明しています。
+- Mirascopeは自分のアプリ内で動きます。ただしOllamaなどでローカルモデルを使わない限り、プロンプトは呼び出し先のモデル提供元に送られます。
+- 日本の個人情報保護法には、外国にある第三者への個人データ提供に関する規定があります。これは一般的な情報であり、法的助言ではありません。
+- よくある失敗は、まだ抱えていない課題のためにツールを選ぶことです。
+- PromptPerfectを前提にする。古いツール一覧に残っていても、サービスは利用できません。
+- MirascopeとPromptLayerを代替関係と考える。一方はライブラリ、他方はホスト型基盤です。
+- ライブラリならデータは手元に残ると思い込む。Mirascopeでもプロンプトはモデル提供元に届きます。
+- 古いコード例に従う。Mirascope 1.x向けの記事は、2.x APIとは異なるデコレーターを使います。
+- 月額だけを見る。PromptLayerの有料プランは、含まれる量を超えた利用にも課金します。
+- **3つの質問に答えてください。ホスト型の画面は必要か。コードを書くか。プロンプトに機微なデータはあるか。**
+- 非エンジニアがプロンプトを編集・追跡するなら、PromptLayerの無料プランから始めます。
+- Pythonで型付きのLLM呼び出しをしたいなら、Mirascopeを導入します。
+- プロンプトを書き換えたいだけなら、チャットモデルを使います。PromptPerfectは提供終了です。
+- 体系的な評価が必要なら、PromptLayerの評価機能を試すか、BraintrustとPromptfooを比較します。
+- データを自社内に置く必要があるなら、ローカルモデルとMirascopeを使うか、PromptLayerのセルフホストを相談します。
+- コードはMirascope（無料ライブラリ）で書き始め、共有ログが必要になったらPromptLayerの無料プラン（月2,500リクエスト）を追加します。モデルのAPI利用料は別途かかります。
+- LLMリクエストの記録、プロンプトテンプレートの保存と版管理、バージョン間のトラフィック分割、評価に使います。本番でプロンプトがどう動いたかを確認し、デプロイなしで変更できます。
+- 型付きエージェントならPydantic AI、構造化出力ならInstructor、大きなワークフローならLangChain、プロバイダーが1社ならOpenAIやAnthropicの公式SDKが一般的です。
+- ログ、プロンプト管理、評価ではLangfuse、LangSmith、Braintrustがよく挙げられます。ホスティングと料金は各社のサイトで比較してください。
+- いいえ。公式告知によると、2025年10月のElasticによるJina AI買収を受け、2026年9月1日より後は利用できません。
+- PromptPerfectの代わりに何を使えますか？
+- 最新のチャットモデルに批評と書き換えを依頼し、両方の版を試してください。開発者は、指標に沿ってプロンプトを最適化するオープンソースのDSPyも使えます。
+- PromptLayerとMirascopeはどちらを選ぶべきですか？
+- ホスト型のログ、プロンプト管理、評価ならPromptLayer、型付きのLLMコードならMirascopeです。併用もできます。
+- 用途によります。Mirascopeはモデル呼び出しを薄く包むもので、LangChainはエージェントやワークフロー向けの部品がより豊富です。
+- Mirascopeはどのプロバイダーに対応していますか？
+- 組み込みではOpenAI、Anthropic、Google、Together、Groq、Ollama、MLXなどに対応します。最新の一覧は公式ドキュメントにあります。
+- [PromptLayer料金](https://www.promptlayer.com/pricing)：プラン、上限、ホスティング。
+- [PromptLayerドキュメント](https://docs.promptlayer.com)：SDK、対応プロバイダー、A/Bリリース、評価。
+- [Mirascope GitHub](https://github.com/Mirascope/mirascope)：ソースコード、MITライセンス、リリース。
+- [Mirascope（PyPI）](https://pypi.org/project/mirascope/)：現行バージョンとPythonの要件。
+- [PromptPerfect製品サイト](https://promptperfect.jina.ai)：公式の終了告知。
+- PromptLayerはホスト型のプロンプト基盤、Mirascopeは型付きLLMコード向けの無料ライブラリ、PromptPerfectは2026年に終了。機能、料金、代替ツールを解説。
+- ログ記録、プロンプト版管理、A/Bリリース、評価を行うホスト型基盤
+- Pydanticの構造化出力に対応した型付きLLM呼び出しのオープンソースライブラリ
+- 2026年9月1日より後は利用できない、以前のプロンプト書き換えサービス
+- PromptLayer对比Mirascope（2026）与替代
+- PromptLayer（Pro 版 $49/月）负责提示词记录与版本管理，Mirascope 是免费的 MIT 开源库，PromptPerfect 已于 2026 年停止服务。本文对比三者并列出替代工具。
+- **PromptLayer 是一个托管平台，用于记录、版本管理和评估提示词（有免费版，Pro 版 $49/月）。Mirascope 是用于编写类型化 LLM 代码的免费开源库（MIT 许可）。提示词改写服务 PromptPerfect 已停止提供：官方公告将 2026 年 9 月 1 日定为终止日期。**
+- **需要托管平台来记录、版本管理和评估提示词，选 PromptLayer；想用免费的 MIT 库在 Python 中编写类型化 LLM 代码，选 Mirascope。PromptPerfect 在 2026 年 9 月 1 日之后已停止服务，不再是可选项。**
+- PromptPerfect：已于 2026 年停止服务
+- PromptLayer 免费版：5 个用户，每月 2,500 次请求，10 个提示词；Pro 版 $49/月
+- PromptLayer Team 版：$500/月，25 个用户，每月 10 万次以上请求
+- Mirascope 库采用 MIT 许可，无授权费；2.8.2 版发布于 2026 年 10 月 22 日
+- Mirascope 是 Python 库，另有处于 alpha 阶段的 TypeScript 包
+- PromptPerfect：官方公告称 2026 年 9 月 1 日之后不再提供
+- PromptLayer 列出的服务商包括 OpenAI、Anthropic、Google、Amazon Bedrock、Mistral、Cohere 等
+- PromptLayer 是托管方案：请求日志、提示词版本、A/B 发布和评估。
+- Mirascope 是免费开源库，适合想在自己代码里做类型化 LLM 调用的开发者。
+- PromptPerfect 已停止服务。官方公告称，在 Elastic 收购 Jina AI 后，该产品自 2026 年 9 月 1 日之后不再提供。
+- PromptLayer 和 Mirascope 解决的问题不同，可以搭配使用。
+- PromptLayer 带有评估功能。如果以评估为主，可再比较 Braintrust 或 Promptfoo。
+- 常见替代：Mirascope 可换 Pydantic AI、Instructor 或 LangChain；PromptLayer 可换 Langfuse、LangSmith 或 Braintrust。
+- **PromptLayer、Mirascope 和 PromptPerfect 针对三个不同的问题。** PromptLayer 记录 LLM 请求并管理提示词模板。Mirascope 是把 LLM 调用写成类型化函数的库。PromptPerfect 接收提示词并返回改写版本，该服务已于 2026 年结束。
+- 区别在于所处的工作阶段。PromptLayer 展示各版本提示词在实际使用中的表现，Mirascope 组织发送提示词的代码，PromptPerfect 修改的是提示词措辞本身。
+- 更全面的排名见 [Best Prompt Engineering Tools 2026](/zh/prompt-engineering/best-prompt-engineering-tools-2026)，评估与 CI/CD 工具见 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)。
+- PromptLayer 是托管提示词平台，Mirascope 是代码库，PromptPerfect 是已停止服务的提示词改写工具。
+- PromptLayer 像记录本（模型收到了什么、回了什么），Mirascope 像写代码的工具箱，PromptPerfect 则是已经下线的改稿助手。
+- **本对比使用五个标准：主要用途、接入方式、服务商支持、可观测性和价格。** 内容依据厂商文档、定价页面和公开代码仓库，并非实测。
+- 简而言之：需要托管的提示词日志选 PromptLayer，需要类型化 LLM 代码选 Mirascope；只想自动改写提示词的话，两者都不是。
+- **PromptLayer 是用于提示词管理、请求记录和评估的托管平台。** 提供 Python 和 JavaScript SDK。可用 `client.run(prompt_name="support-reply", input_variables={...})` 运行已保存的模板；直接调用服务商时，可用 `log_request` 上报记录。
+- 日志记录输入、输出、模型和延迟。A/B 发布按百分比或用户分组在不同版本间分配流量。评估功能支持数据集、LLM 评审、人工打分和代码检查，并可在每个新版本上自动运行。
+- 模板按名称和版本保存，非工程人员可以在网页界面修改，无需部署代码。
+- Free：$0，5 个用户，每月 2,500 次请求，10 个提示词，每天 10 次 Playground 运行
+- Pro：$49/月，5 个用户，2,500 次以上请求（超出部分每次 $0.003），提示词不限
+- Team：$500/月，25 个用户，10 万次以上请求（超出部分每次 $0.002），支持 Webhook
+- Enterprise：定制价格，SSO、RBAC、部署审批、含 BAA 的 HIPAA、欧盟云或在 GCP/AWS/Azure 自托管
+- 支持的服务商包括 OpenAI、Azure OpenAI、Anthropic、Google、Amazon Bedrock、OpenRouter、Mistral、Cohere
+- 只有通过 PromptLayer 运行或上报给它的调用才会被记录。如果应用直接调用服务商，请在选择付费版之前先规划记录代码。
+- **Mirascope 是把 LLM 调用定义为类型化函数的开源库。** 在当前的 2.x API 中，用 `@llm.call("provider/model")` 装饰一个 Python 函数，返回提示词文本，然后调用该函数。把 Pydantic 模型传给 `format` 即可得到经过校验的结构化输出。
+- 内置服务商包括 OpenAI、Anthropic、Google、Together、Groq、Ollama 和 MLX 等。模型字符串决定服务商，因此切换模型通常只需改这一处。
+- 该库还提供基于 OpenTelemetry 的追踪与版本装饰器（`ops.trace`、`ops.version`），追踪数据发往哪里由你决定。它是你自己运行的代码，不是给非开发者用的提示词编辑器。
+- 语言：Python 3.10 及以上；TypeScript 包处于 alpha 阶段
+- 通过基于 OpenTelemetry 的装饰器做追踪和版本管理
+- 该库按 MIT 许可免费使用。模型 API 用量仍需向服务商付费；任何托管服务（包括 Mirascope 项目提供的服务）都有各自的条款。
+- PromptPerfect：已于 2026 年停止服务
+- **PromptPerfect 已不再提供。** 产品网站上的官方公告写道：“Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026.”
+- 该服务通过网页界面和 API 为文本模型与图像模型改写提示词，使用网页界面无需编写代码。
+- 替代方法取决于需求：让当前的聊天模型点评并改写提示词；如果会写代码，可以使用 [DSPy](https://github.com/stanfordnlp/dspy) 这类优化库。
+- 原 Pro 版：$19.99/月，每天 500 次
+- 原 Pro Max 版：$99.99/月，每天 1,500 次
+- 原支持对象：文本模型，以及 Midjourney、Stable Diffusion 等图像模型
+- 不要基于 PromptPerfect 建立新流程。从现有脚本中移除其 API 调用，并保存手头仍有的提示词。
+- 无论用什么替代，都应在相同输入上对比改写版和原版。更长不一定更好。
+- **PromptLayer 与 Mirascope 在使用者、接入方式和费用上不同。** PromptPerfect 一列列出其原有内容，仅供参考。
+- OpenAI、Anthropic、Google 等
+- OpenAI、Anthropic、Google 等
+- 开发团队可以用 Mirascope 编写调用，同时把 PromptLayer 作为托管日志和提示词仓库。两者互不依赖。
+- **如果需要托管记录请求、管理提示词版本、让非工程人员编辑并评估改动，选 PromptLayer。**
+- **如果你写 Python，想要类型化、可测试、不绑定服务商的 LLM 调用，且不想为库订阅付费，选 Mirascope。**
+- **如果原本想找 PromptPerfect，可以让聊天模型改写提示词，或用 DSPy 做程序化优化。**
+- **想验证提示词在不同服务商上是否有效，可用 [PromptQuorum](/zh/features) 把同一提示词并排发送给多个 AI 模型。**
+- 如果数据不能离开自有基础设施、又不打算签 Enterprise 合同，PromptLayer 不太合适。如果团队不写代码，Mirascope 不太合适。
+- 包含审核职责和 CI/CD 关卡的团队流程见 [Prompt Engineering Setup for Small Teams](/zh/prompt-engineering/prompt-engineering-setup-small-teams)。
+- **如果提示词包含个人信息，处理地点很重要。** 根据其定价页面，PromptLayer 的 Free、Pro、Team 版托管在美国；欧盟云和自托管属于 Enterprise 选项。该公司声明符合 SOC 2 Type 2、GDPR、HIPAA 和 CCPA。
+- Mirascope 在你自己的应用内运行。除非使用本地模型（例如通过 Ollama），提示词仍会发送给所调用的模型服务商。
+- 在中国，《个人信息保护法》对向境外提供个人信息规定了条件。以上为一般信息，不构成法律意见。
+- 继续围绕 PromptPerfect 做规划。旧的工具清单仍会提到它，但服务已不再提供。
+- 把 Mirascope 和 PromptLayer 当成互相替代品。一个是代码库，另一个是托管平台。
+- 以为用库就能让数据留在本地。使用 Mirascope 时，提示词仍会到达模型服务商。
+- 照搬旧代码示例。面向 Mirascope 1.x 的教程使用的装饰器与 2.x API 不同。
+- 只看月费。PromptLayer 付费版对超出包含额度的用量另行计费。
+- **回答三个问题：需要托管控制台吗？你写代码吗？提示词里有敏感数据吗？**
+- 如果非工程人员需要编辑和追踪提示词，从 PromptLayer 免费版开始。
+- 如果你写 Python 并想要类型化调用，在项目中加入 Mirascope。
+- 如果只想改写提示词，用聊天模型即可；PromptPerfect 已停止提供。
+- 如果需要系统化评估，试用 PromptLayer 的评估功能，或比较 Braintrust 和 Promptfoo。
+- 如果数据必须留在自有环境，用 Mirascope 搭配本地模型，或咨询 PromptLayer 自托管。
+- 先用 Mirascope（免费库）写代码，需要共享日志时再加上 PromptLayer 免费版（每月 2,500 次请求）。模型 API 费用由服务商另行收取。
+- PromptLayer 记录 LLM 请求、保存并管理提示词版本、在版本间分配流量并运行评估。团队借此查看提示词在生产环境中的表现，并在不部署代码的情况下修改它。
+- 常见选择有：类型化智能体用 Pydantic AI，结构化输出用 Instructor，更复杂的编排用 LangChain，只用一家服务商时可直接用 OpenAI 或 Anthropic 官方 SDK。
+- 日志、提示词管理和评估方面常见的有 Langfuse、LangSmith 和 Braintrust。请在各厂商网站比较托管方式和价格。
+- 不能。官方公告称，在 2025 年 10 月 Elastic 收购 Jina AI 后，PromptPerfect 自 2026 年 9 月 1 日之后不再提供。
+- 让当前的聊天模型点评并改写提示词，然后测试两个版本。开发者可以用开源库 DSPy，按指标优化提示词。
+- PromptLayer 和 Mirascope 该选哪个？
+- 要托管日志、提示词仓库和评估选 PromptLayer，要编写类型化 LLM 代码选 Mirascope。两者可以一起用。
+- Mirascope 比 LangChain 好吗？
+- 取决于任务。Mirascope 是对模型调用的较薄封装；LangChain 为智能体和工作流提供更多组件。
+- 内置支持 OpenAI、Anthropic、Google、Together、Groq、Ollama、MLX 等。最新列表见 Mirascope 文档。
+- [PromptLayer 定价](https://www.promptlayer.com/pricing)：套餐、限额与托管方式。
+- [PromptLayer 文档](https://docs.promptlayer.com)：SDK、支持的服务商、A/B 发布与评估。
+- [Mirascope GitHub 仓库](https://github.com/Mirascope/mirascope)：源代码、MIT 许可和版本发布。
+- [Mirascope（PyPI）](https://pypi.org/project/mirascope/)：当前版本与 Python 要求。
+- [PromptPerfect 产品网站](https://promptperfect.jina.ai)：官方停止服务公告。
+- PromptLayer 是托管提示词平台，Mirascope 是编写类型化 LLM 代码的免费库，PromptPerfect 已于 2026 年停止服务。功能、价格与替代工具。
+- 用于请求记录、提示词版本管理、A/B 发布和评估的托管平台
+- 支持 Pydantic 结构化输出的类型化 LLM 调用开源库
+- 原提示词改写服务，2026 年 9 月 1 日之后不再提供
+- PromptLayer vs Mirascope 비교·대안 2026
+- PromptLayer(Pro 월 $49)는 프롬프트 기록과 버전 관리, Mirascope는 무료 MIT 라이브러리이며 PromptPerfect는 2026년에 종료됐습니다. 차이와 대안을 정리합니다.
+- **PromptLayer는 프롬프트를 기록하고 버전을 관리하며 평가하는 호스팅 플랫폼입니다(무료 요금제, Pro 월 $49). Mirascope는 타입이 지정된 LLM 코드를 작성하는 MIT 라이선스의 무료 라이브러리입니다. 프롬프트 재작성 서비스인 PromptPerfect는 더 이상 이용할 수 없으며, 공식 공지는 2026년 9월 1일을 종료일로 밝혔습니다.**
+- **호스팅 플랫폼에서 프롬프트를 기록·버전 관리·평가하려면 PromptLayer, 무료 MIT 라이브러리로 Python에서 타입이 지정된 LLM 코드를 작성하려면 Mirascope를 선택합니다. PromptPerfect는 2026년 9월 1일 이후 종료되어 선택지가 아닙니다.**
+- PromptPerfect: 2026년 서비스 종료
+- PromptLayer Free: 사용자 5명, 월 2,500건 요청, 프롬프트 10개. Pro: 월 $49
+- PromptLayer Team: 월 $500, 사용자 25명, 월 100,000건 이상 요청
+- Mirascope 라이브러리: MIT 라이선스로 라이선스 비용 없음. 2.8.2 버전은 2026년 10월 22일 출시
+- Mirascope는 Python 라이브러리이며 TypeScript 패키지는 알파 버전입니다
+- PromptPerfect: 공식 공지에 따라 2026년 9월 1일 이후 이용 불가
+- PromptLayer는 OpenAI, Anthropic, Google, Amazon Bedrock, Mistral, Cohere 등을 지원 목록에 올려 두었습니다
+- PromptLayer는 호스팅 방식의 선택지입니다. 요청 로그, 프롬프트 버전, A/B 릴리스, 평가를 제공합니다.
+- Mirascope는 자신의 코드에서 타입이 지정된 LLM 호출을 원하는 개발자를 위한 무료 오픈소스 라이브러리입니다.
+- PromptPerfect는 종료되었습니다. 공식 공지는 Elastic의 Jina AI 인수에 따라 2026년 9월 1일 이후 이용할 수 없다고 밝혔습니다.
+- PromptLayer와 Mirascope는 서로 다른 문제를 해결하며 함께 쓸 수 있습니다.
+- PromptLayer에는 평가 기능이 있습니다. 평가가 핵심이라면 Braintrust나 Promptfoo도 비교해 보십시오.
+- 대표적인 대안: Mirascope 대신 Pydantic AI, Instructor, LangChain. PromptLayer 대신 Langfuse, LangSmith, Braintrust.
+- **PromptLayer, Mirascope, PromptPerfect는 서로 다른 세 가지 문제를 다룹니다.** PromptLayer는 LLM 요청을 기록하고 프롬프트 템플릿을 관리합니다. Mirascope는 LLM 호출을 타입이 지정된 함수로 만드는 라이브러리입니다. PromptPerfect는 프롬프트를 받아 다시 써 주는 서비스였으며 2026년에 종료되었습니다.
+- 차이는 작업 단계에 있습니다. PromptLayer는 각 버전이 실제 사용에서 어떻게 동작하는지 보여 줍니다. Mirascope는 프롬프트를 보내는 코드를 구조화합니다. PromptPerfect는 프롬프트 문장 자체를 고쳤습니다.
+- 더 넓은 순위는 [Best Prompt Engineering Tools 2026](/ko/prompt-engineering/best-prompt-engineering-tools-2026), 평가와 CI/CD 도구는 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)를 참고하십시오.
+- PromptLayer는 호스팅 프롬프트 플랫폼, Mirascope는 코드 라이브러리, PromptPerfect는 종료된 프롬프트 재작성 서비스입니다.
+- PromptLayer는 기록장(모델이 무엇을 받고 무엇을 답했는가), Mirascope는 코드를 짜는 도구 상자, PromptPerfect는 이제 제공되지 않는 교정 도우미였습니다.
+- **비교 기준은 주요 용도, 연동 방식, 지원 제공업체, 관측성, 가격의 다섯 가지입니다.** 공식 문서, 가격 페이지, 공개 저장소를 근거로 했으며 직접 테스트한 결과가 아닙니다.
+- 요약하면 호스팅 프롬프트 로그는 PromptLayer, 타입이 지정된 LLM 코드는 Mirascope이며, 자동 재작성만 원한다면 둘 다 해당하지 않습니다.
+- **PromptLayer는 프롬프트 관리, 요청 로깅, 평가를 제공하는 호스팅 플랫폼입니다.** Python과 JavaScript SDK가 있습니다. 저장한 템플릿은 `client.run(prompt_name="support-reply", input_variables={...})`로 실행하고, 제공업체를 직접 호출한 경우에는 `log_request`로 기록을 보냅니다.
+- 로그에는 입력, 출력, 모델, 지연 시간이 남습니다. A/B 릴리스는 비율이나 사용자 그룹별로 트래픽을 버전에 나눕니다. 평가는 데이터셋, LLM 심사, 사람 채점, 코드 검사를 지원하며 새 버전마다 자동 실행할 수 있습니다.
+- 템플릿은 이름과 버전으로 저장되어, 개발자가 아닌 사람도 배포 없이 웹 화면에서 수정할 수 있습니다.
+- Free: $0, 사용자 5명, 월 2,500건 요청, 프롬프트 10개, 플레이그라운드 하루 10회
+- Pro: 월 $49, 사용자 5명, 2,500건 이상(초과 트랜잭션당 $0.003), 프롬프트 무제한
+- Team: 월 $500, 사용자 25명, 100,000건 이상(초과 트랜잭션당 $0.002), 웹훅
+- Enterprise: 별도 견적, SSO, RBAC, 배포 승인, BAA 포함 HIPAA, EU 클라우드 또는 GCP/AWS/Azure 자체 호스팅
+- 지원: OpenAI, Azure OpenAI, Anthropic, Google, Amazon Bedrock, OpenRouter, Mistral, Cohere 등
+- PromptLayer를 통해 실행했거나 PromptLayer로 보낸 호출만 기록됩니다. 애플리케이션이 제공업체를 직접 호출한다면 유료 요금제를 고르기 전에 기록 코드를 계획하십시오.
+- **Mirascope는 LLM 호출을 타입이 지정된 함수로 정의하는 오픈소스 라이브러리입니다.** 현재 2.x API에서는 Python 함수에 `@llm.call("provider/model")`을 붙이고 프롬프트 문자열을 반환한 뒤 함수를 호출합니다. `format`에 Pydantic 모델을 넘기면 검증된 구조화 출력을 받습니다.
+- 내장 제공업체에는 OpenAI, Anthropic, Google, Together, Groq, Ollama, MLX 등이 있습니다. 모델 문자열이 제공업체를 정하므로 모델 교체는 보통 이 문자열만 바꾸면 됩니다.
+- OpenTelemetry 기반의 추적·버전 데코레이터(`ops.trace`, `ops.version`)도 포함되어 있으며 추적 데이터를 보낼 곳은 직접 정합니다. 직접 실행하는 코드이며, 비개발자용 프롬프트 편집기는 아닙니다.
+- 라이선스: MIT, 라이브러리 라이선스 비용 없음
+- 언어: Python 3.10 이상, TypeScript 패키지는 알파
+- OpenTelemetry 기반 데코레이터로 추적과 버전 관리
+- 도구 호출, 에이전트, 스트리밍, 비동기 지원
+- 라이브러리는 MIT 라이선스로 무료입니다. 모델 API 사용료는 제공업체에 지불하며, Mirascope 프로젝트가 제공하는 것을 포함한 호스팅 서비스에는 별도 약관이 있습니다.
+- PromptPerfect: 2026년 서비스 종료
+- **PromptPerfect는 더 이상 이용할 수 없습니다.** 제품 사이트의 공식 공지는 다음과 같습니다. "Following Jina AI\'s acquisition by Elastic in October 2025, PromptPerfect will no longer be available after September 1, 2026."
+- 웹 화면과 API로 텍스트 모델과 이미지 모델용 프롬프트를 다시 써 주는 서비스였습니다. 웹 화면은 코드 없이 사용할 수 있었습니다.
+- 대체 방법은 목적에 따라 다릅니다. 최신 채팅 모델에 프롬프트 비평과 재작성을 요청하거나, 개발자라면 [DSPy](https://github.com/stanfordnlp/dspy) 같은 최적화 라이브러리를 사용하십시오.
+- 이전 Pro: 월 $19.99, 하루 500회
+- 이전 Pro Max: 월 $99.99, 하루 1,500회
+- 이전 대상: 텍스트 모델과 Midjourney, Stable Diffusion 같은 이미지 모델
+- PromptPerfect를 전제로 하지 마십시오
+- 새 워크플로를 PromptPerfect에 의존하지 마십시오. 기존 스크립트의 API 호출을 제거하고 남아 있는 프롬프트는 보관하십시오.
+- 어떤 대안을 쓰든 같은 입력으로 원본과 비교하십시오. 길다고 더 좋은 것은 아닙니다.
+- **PromptLayer와 Mirascope는 사용자, 연동 방식, 비용이 다릅니다.** PromptPerfect 열은 참고용으로 이전 내용을 보여 줍니다.
+- OpenAI, Anthropic, Google 등
+- OpenAI, Anthropic, Google 등
+- 개발 팀은 Mirascope로 호출을 작성하고 PromptLayer를 호스팅 로그와 프롬프트 저장소로 쓸 수 있습니다. 어느 쪽도 다른 쪽을 필수로 요구하지 않습니다.
+- **호스팅 방식으로 요청을 기록하고, 프롬프트 버전을 관리하며, 비개발자가 수정하고 변경을 평가해야 한다면 PromptLayer를 선택하십시오.**
+- **Python을 작성하고, 라이브러리 구독료 없이 타입이 지정되고 테스트 가능하며 제공업체에 묶이지 않는 호출을 원한다면 Mirascope를 선택하십시오.**
+- **PromptPerfect를 찾고 있었다면 채팅 모델에 재작성을 맡기거나 DSPy로 프로그램 방식 최적화를 하십시오.**
+- **프롬프트가 여러 제공업체에서 통하는지 확인하려면 [PromptQuorum](/ko/features)으로 같은 프롬프트를 여러 AI 모델에 나란히 보낼 수 있습니다.**
+- 데이터가 자체 인프라를 벗어날 수 없고 Enterprise 계약도 원하지 않으면 PromptLayer는 덜 맞습니다. 팀이 코드를 작성하지 않으면 Mirascope는 덜 맞습니다.
+- 검토 책임자와 CI/CD 게이트를 포함한 팀 워크플로는 [Prompt Engineering Setup for Small Teams](/ko/prompt-engineering/prompt-engineering-setup-small-teams)를 참고하십시오.
+- **프롬프트에 개인정보가 있다면 처리 위치가 중요합니다.** 가격 페이지에 따르면 PromptLayer의 Free, Pro, Team 요금제는 미국에서 호스팅되며, EU 클라우드와 자체 호스팅은 Enterprise 선택지입니다. 해당 업체는 SOC 2 Type 2, GDPR, HIPAA, CCPA 준수를 밝히고 있습니다.
+- Mirascope는 사용자의 애플리케이션 안에서 실행됩니다. Ollama 등으로 로컬 모델을 쓰지 않는 한 프롬프트는 호출한 모델 제공업체로 전송됩니다.
+- 한국의 개인정보 보호법은 개인정보의 국외 이전에 요건을 두고 있습니다. 이는 일반 정보이며 법률 자문이 아닙니다.
+- 가장 흔한 실수는 아직 없는 문제를 위해 도구를 고르는 것입니다.
+- PromptPerfect를 기반으로 계획하는 것. 오래된 도구 목록에 남아 있어도 서비스는 이용할 수 없습니다.
+- Mirascope와 PromptLayer를 대체재로 보는 것. 하나는 라이브러리이고 다른 하나는 호스팅 플랫폼입니다.
+- 라이브러리라서 데이터가 로컬에 남는다고 가정하는 것. Mirascope를 써도 프롬프트는 모델 제공업체에 전달됩니다.
+- 오래된 코드 예제를 따르는 것. Mirascope 1.x용 튜토리얼은 2.x API와 다른 데코레이터를 씁니다.
+- 월 요금만 보는 것. PromptLayer 유료 요금제는 포함량을 넘는 사용도 과금합니다.
+- **세 가지를 확인하십시오. 호스팅 대시보드가 필요합니까? 코드를 작성합니까? 프롬프트에 민감한 데이터가 있습니까?**
+- 비개발자가 프롬프트를 수정하고 추적해야 한다면 PromptLayer 무료 요금제로 시작하십시오.
+- Python에서 타입이 지정된 호출을 원한다면 Mirascope를 추가하십시오.
+- 프롬프트를 다시 쓰기만 하면 된다면 채팅 모델을 사용하십시오. PromptPerfect는 제공되지 않습니다.
+- 체계적인 평가가 필요하면 PromptLayer 평가 기능을 써 보거나 Braintrust와 Promptfoo를 비교하십시오.
+- 데이터가 자체 환경에 남아야 한다면 로컬 모델과 Mirascope를 쓰거나 PromptLayer 자체 호스팅을 문의하십시오.
+- Mirascope(무료 라이브러리)로 코드를 시작하고, 공유 로그가 필요해지면 PromptLayer 무료 요금제(월 2,500건)를 더하십시오. 모델 API 사용료는 제공업체가 별도로 청구합니다.
+- LLM 요청을 기록하고, 프롬프트 템플릿을 저장해 버전을 관리하며, 버전 간 트래픽을 나누고 평가를 실행합니다. 프로덕션에서 프롬프트가 어떻게 동작했는지 확인하고 배포 없이 수정할 수 있습니다.
+- 타입 기반 에이전트는 Pydantic AI, 구조화 출력은 Instructor, 큰 오케스트레이션은 LangChain, 제공업체가 하나라면 OpenAI나 Anthropic의 공식 SDK가 일반적입니다.
+- 로깅, 프롬프트 관리, 평가에는 Langfuse, LangSmith, Braintrust가 흔히 쓰입니다. 호스팅 방식과 가격은 각 업체 사이트에서 비교하십시오.
+- PromptPerfect는 아직 사용할 수 있습니까?
+- 아니요. 공식 공지에 따르면 2025년 10월 Elastic의 Jina AI 인수에 따라 2026년 9월 1일 이후 이용할 수 없습니다.
+- PromptPerfect 대신 무엇을 쓸 수 있습니까?
+- 최신 채팅 모델에 비평과 재작성을 요청하고 두 버전을 모두 테스트하십시오. 개발자는 지표에 맞춰 프롬프트를 최적화하는 오픈소스 라이브러리 DSPy를 쓸 수 있습니다.
+- PromptLayer와 Mirascope 중 무엇을 골라야 합니까?
+- 호스팅 로그, 프롬프트 저장소, 평가는 PromptLayer, 타입이 지정된 LLM 코드는 Mirascope입니다. 함께 쓸 수도 있습니다.
+- Mirascope가 LangChain보다 낫습니까?
+- 작업에 따라 다릅니다. Mirascope는 모델 호출을 감싸는 얇은 계층이고, LangChain은 에이전트와 워크플로용 구성 요소가 더 많습니다.
+- Mirascope는 어떤 제공업체를 지원합니까?
+- 내장 지원에는 OpenAI, Anthropic, Google, Together, Groq, Ollama, MLX 등이 있습니다. 최신 목록은 Mirascope 문서를 확인하십시오.
+- [PromptLayer 가격](https://www.promptlayer.com/pricing): 요금제, 한도, 호스팅 방식.
+- [PromptLayer 문서](https://docs.promptlayer.com): SDK, 지원 제공업체, A/B 릴리스, 평가.
+- [Mirascope GitHub 저장소](https://github.com/Mirascope/mirascope): 소스 코드, MIT 라이선스, 릴리스.
+- [Mirascope PyPI](https://pypi.org/project/mirascope/): 현재 버전과 Python 요구 사항.
+- [PromptPerfect 제품 사이트](https://promptperfect.jina.ai): 공식 서비스 종료 공지.
+- 요청 로깅, 프롬프트 버전 관리, A/B 릴리스, 평가를 제공하는 호스팅 플랫폼
+- Pydantic 구조화 출력을 지원하는 타입 기반 LLM 호출 오픈소스 라이브러리
+- 2026년 9월 1일 이후 이용할 수 없는 이전 프롬프트 재작성 서비스

@@ -1,0 +1,1429 @@
+
+## 2026-12-11 (vs HEAD)
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, cost monitoring, self-hosting and pricing. Note: Helicone changed owners and sign-ups are disabled.
+- LangSmith fits LangChain teams. Langfuse self-hosts its core free. Helicone has new owners. PromptLayer pairs prompt versioning with logging.
+- Langfuse self-hosts its core free under MIT. LangSmith fits LangChain teams. Helicone has new owners and sign-ups are disabled. Full comparison inside.
+- Helicone: New Owners, Sign-Ups Disabled
+- PromptLayer: Prompt Versioning Plus Logging
+- **LangSmith, Langfuse, Helicone, and PromptLayer trace, log, and monitor the cost of LLM calls in production.** Pick LangSmith if you build on LangChain, Langfuse if you want to self-host an open-source core for free, and PromptLayer if prompt versioning comes first. Helicone now belongs to Experien
+- LangSmith Plus: $39/seat/month plus pay-as-you-go usage (LangChain Standard Units, $1.00 each); the free Developer tier includes 5k base traces/month and 1 seat
+- Langfuse: core is MIT-licensed and free to self-host; some enterprise features need a license. The free Hobby cloud tier covers 50k units/month for 2 users
+- Helicone: part of Experiential Labs, cloud sign-ups disabled (checked 2026-12-11); the code is open source under Apache 2.0
+- Langfuse was acquired by ClickHouse (announced January 2026); Helicone was acquired by Mintlify in March 2026 and now says it is part of Experiential Labs
+- LangSmith goes deepest inside LangChain and LangGraph: tracing is automatic if you already build with those frameworks. The Plus tier is $39/seat/month plus pay-as-you-go usage.
+- Langfuse self-hosts all core features for free under the MIT license; items such as audit logs, project-level RBAC, and data retention management need an Enterprise license. The cloud Hobby tier is free for 50k units/month and 2 users.
+- Helicone is a proxy-based logger. Mintlify acquired it in March 2026 and announced maintenance mode; its site now says it is part of Experiential Labs, and the cloud sign-up page says sign-ups are disabled.
+- PromptLayer combines prompt versioning, request logging, and evaluations. It has no open-source version, and self-hosting is offered on the Enterprise plan only.
+- Cloud free tiers are capped: 5k base traces/month on LangSmith, 50k units on Langfuse Hobby, 2.5k requests on PromptLayer. Beyond that you pay or self-host.
+- Disclosure: the vendor links on this page are plain product links. PromptQuorum has no affiliate relationship with these four vendors. PromptQuorum is our own product.
+- **We compare the four tools on five criteria for production tracing: integration effort, self-hosting, framework breadth, cost at scale, and evaluation features.** The comparison is based on vendor pricing pages, documentation, and announcements, not on hands-on tests.
+- **[LangSmith](https://www.langchain.com/pricing) is LangChain’s own observability platform: tracing is automatic for LangChain and LangGraph applications.** Outside the LangChain ecosystem, LangSmith works through its SDK, but you add the instrumentation yourself. You can start on the free Developer
+- Free Developer tier: 1 seat, up to 5,000 base traces/month, then pay-as-you-go. Plus tier: $39/seat/month, unlimited seats, up to 10,000 base traces/month included, then pay-as-you-go. Products such as Engine, Fleet, and Sandboxes are metered in LangChain Standard Units (LSU) at $1.00 each. Base tra
+- Usage-based: pay-as-you-go traces, plus LangChain Standard Units at $1.00 each
+- Trace overage and LSU charges come on top of the $39/seat base, so heavy workloads can cost more in usage than in seats. Estimate consumption from a pilot before committing to Plus at scale.
+- Langfuse: Free Self-Hosting of the Core Platform
+- **[Langfuse](https://langfuse.com/pricing) is an open-source platform whose core features are MIT-licensed and free to self-host.** ClickHouse announced in January 2026 that it had acquired Langfuse; the announcement says the core stays MIT-licensed, self-hosting continues, and Langfuse Cloud keeps 
+- Self-hosted (Open Source): free, MIT license, with tracing, prompt management, evaluations, and enterprise SSO. Cloud Hobby: free, 50,000 units/month, 2 users, 30-day data access. Cloud Core: $29/month, 100,000 units/month included, unlimited users, 90 days, $8 per additional 100k units. Cloud Pro: 
+- Langfuse lists integrations with the OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, and Amazon Bedrock, plus OpenTelemetry. For evaluation it offers datasets, experiments, LLM-as-judge evaluators, and human annotation.
+- Self-hosted core: MIT license, free; some enterprise features need a license
+- Integrations: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Acquired by ClickHouse (announced January 2026)
+- Datasets, experiments, and LLM-as-judge evaluators are part of the free self-hosted version. You pay with your own infrastructure and operating time instead of a subscription.
+- Helicone: New Owners, Sign-Ups Disabled
+- **[Helicone](https://www.helicone.ai/pricing) is a proxy-based observability tool, but check its status before you choose it: its cloud sign-up page says sign-ups are disabled (checked 2026-12-11).** [Mintlify announced on March 3, 2026](https://www.mintlify.com/blog/mintlify-acquires-helicone) that
+- The pricing page still lists these plans. Hobby (free): 10,000 requests/month, 1 GB storage, 7-day retention, 1 seat. Pro: $79/month, unlimited seats, 1-month retention. Team: $799/month, SOC-2 and HIPAA, 3-month retention. Enterprise: custom pricing, on-prem deployment, SAML SSO. Confirm with the v
+- Technically, you point your API base URL at Helicone and add a header, so no SDK wrapper is needed. The [code on GitHub](https://github.com/Helicone/helicone) is licensed under Apache 2.0 and can be self-hosted with Docker. If you need a new managed service, look at Langfuse, LangSmith, or PromptLay
+- Proxy-based: change the base URL and add a header, no SDK wrapper
+- Open source (Apache 2.0), self-hosting with Docker
+- Cloud sign-ups disabled (checked 2026-12-11); acquired by Mintlify in March 2026, now part of Experiential Labs
+- Export a copy of the data you need to keep, ask the vendor about the roadmap and data handling under the new owner, and test a second tracing option in parallel before you have to switch.
+- PromptLayer: Prompt Versioning Plus Logging
+- **[PromptLayer](https://www.promptlayer.com/pricing) centers on prompt versioning, with request logging and evaluations around it.** It connects through its own SDKs and through OpenTelemetry. The free plan covers 2,500 requests/month.
+- Tradeoff: there is no open-source version, and self-hosting is offered on the Enterprise plan only. It fits teams that want non-engineers to edit and version prompts and see the related requests in one place.
+- No open-source version; self-hosting on Enterprise only
+- Connects through its SDKs and OpenTelemetry
+- **No single tool wins every criterion. LangSmith goes deepest inside LangChain; Langfuse gives you a free self-hosted core; PromptLayer puts prompt versioning first; Helicone is mainly relevant if you already use it or want to self-host its code.**
+- Every cloud free tier here has a ceiling. Self-hosting Langfuse or Helicone removes the vendor’s fee, but you still pay for servers and the time to run them.
+- MIT-licensed core, free to self-host, with a long list of integrations.
+- Teams already running Helicone → plan your next step
+- It is under new ownership and cloud sign-ups are disabled. Check the roadmap with the vendor or test an alternative.
+- Teams that put prompt versioning first → PromptLayer
+- Prompt versioning, logging, and evaluations in one place, as long as you do not need open source.
+- If you’re not on LangChain/LangGraph, evaluate Langfuse too. It works across many frameworks without requiring LangChain.
+- Underestimating usage charges on LangSmith Plus
+- The $39/seat price does not include trace overage or LangChain Standard Units, which can exceed the seat cost for high-volume workloads.
+- Choosing Helicone for a new project without checking its status
+- Older comparisons still describe it as a quick sign-up. The product has changed owners twice in 2026 and its cloud sign-up page says sign-ups are disabled.
+- Check the vendor’s site before you plan around it. For a new managed setup, start with Langfuse, LangSmith, or PromptLayer.
+- Check your primary framework: LangChain/LangGraph → LangSmith gets automatic tracing; anything else → compare Langfuse and PromptLayer.
+- Decide on self-hosting early. Langfuse and Helicone publish open-source code you can run yourself; LangSmith and PromptLayer offer self-hosting on Enterprise plans.
+- LangSmith, Langfuse, and PromptLayer have free cloud tiers. Run real traffic through one for a few weeks before paying, to see whether it fits how your team works.
+- The Langfuse core is MIT-licensed and free to self-host without a time limit; some enterprise features need a paid license. Langfuse Cloud also has a free Hobby tier (50,000 units/month, 2 users) that is not a time-limited trial, though it is capped.
+- A 5-person team on Langfuse Core pays $29/month plus any usage above 100k units. The same team on LangSmith Plus pays $195/month in seats ($39 × 5) before usage charges. PromptLayer is free up to 2,500 requests/month, with Pro at $49/month beyond that.
+- No. PromptLayer centers on prompt versioning, with logging and evaluations, and has no open-source version. LangSmith is closely tied to the LangChain ecosystem, and Langfuse offers an MIT-licensed core you can self-host.
+- Yes, but it adds cost and maintenance. One reason to run two for a while is a migration, for example sending traffic to Langfuse in parallel while you still use Helicone. For day-to-day work, pick one.
+- Is Helicone still available in 2026?
+- Partly. Mintlify acquired Helicone in March 2026 and announced maintenance mode, and the Helicone website now says it is part of Experiential Labs. On 2026-12-11 the cloud sign-up page said sign-ups are disabled. Existing users can still sign in, and the Apache 2.0 code can be self-hosted.
+- [LangSmith Pricing — LangChain](https://www.langchain.com/pricing) — official pricing page; basis for Developer/Plus limits, $39/seat, LSU pricing, and trace retention
+- [Helicone Pricing](https://www.helicone.ai/pricing) — official pricing page; basis for plan limits and the Experiential Labs notice
+- [Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — announcement of March 3, 2026, including maintenance mode
+- [Helicone GitHub Repository](https://github.com/Helicone/helicone) — Apache 2.0 license and Docker self-hosting
+- [PromptLayer Pricing](https://www.promptlayer.com/pricing) — official pricing page; basis for Free/Pro/Team limits and Enterprise-only self-hosting
+- [Langfuse GitHub Repository](https://github.com/langfuse/langfuse) — source code and license
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, cost monitoring, self-hosting and pricing. Note: Helicone changed owners and sign-ups are disabled.
+- Production observability platform with automatic tracing for LangChain and LangGraph. Free Developer tier (5k traces, 1 seat); Plus $39/seat/month plus pay-as-you-go usage.
+- LLM observability and evaluation platform with an MIT-licensed core that is free to self-host. Cloud Hobby free tier; Core $29/month. Acquired by ClickHouse.
+- Proxy-based, open-source LLM observability tool. Part of Experiential Labs; cloud sign-ups disabled (checked 2026-12-11).
+- Prompt versioning, request logging, and evaluations. Free tier (2.5k requests, 5 users); Pro $49/month. Self-hosting on Enterprise only.
+- The Langfuse core is MIT-licensed and free to self-host without a time limit; some enterprise features need a paid license. Langfuse Cloud also has a free Hobby tier (50,000 units/month, 2 users) that is not a time-limited trial, though it is capped.
+- Is Helicone still available in 2026?
+- Partly. Mintlify acquired Helicone in March 2026 and announced maintenance mode, and the Helicone website now says it is part of Experiential Labs. On 2026-12-11 the cloud sign-up page said sign-ups are disabled. Existing users can still sign in, and the Apache 2.0 code can be self-hosted.
+- LangSmith, Langfuse, Helicone und PromptLayer im Vergleich: Tracing, Kosten, Self-Hosting, Preise. Helicone hat neue Eigentümer, Registrierung deaktiviert.
+- LangSmith passt zu LangChain-Teams. Den Kern von Langfuse hosten Sie kostenlos selbst. Helicone hat neue Eigentümer. PromptLayer verbindet Prompt-Versionen mit Logging.
+- Langfuse-Kern kostenlos selbst hosten (MIT). LangSmith passt zu LangChain-Teams. Helicone hat neue Eigentümer, die Registrierung ist deaktiviert.
+- Helicone: neue Eigentümer, keine Registrierung
+- PromptLayer: Prompt-Versionen plus Logging
+- **LangSmith, Langfuse, Helicone und PromptLayer protokollieren und verfolgen LLM-Aufrufe in der Produktion und überwachen deren Kosten.** Wählen Sie LangSmith, wenn Sie mit LangChain bauen, Langfuse, wenn Sie einen Open-Source-Kern kostenlos selbst hosten wollen, und PromptLayer, wenn die Prompt-Ver
+- LangSmith Plus: 39 $/Nutzer/Monat plus nutzungsabhängige Abrechnung (LangChain Standard Units, je 1,00 $); der kostenlose Developer-Tarif enthält 5.000 Basis-Traces/Monat und 1 Nutzer
+- Langfuse: Der Kern steht unter MIT-Lizenz und lässt sich kostenlos selbst hosten; einige Enterprise-Funktionen brauchen eine Lizenz. Der kostenlose Hobby-Cloud-Tarif umfasst 50.000 Units/Monat für 2 Nutzer
+- Helicone: Teil von Experiential Labs, Cloud-Registrierung deaktiviert (geprüft am 11.12.2026); der Code ist Open Source unter Apache 2.0
+- Langfuse wurde von ClickHouse übernommen (bekannt gegeben im Januar 2026); Helicone wurde im März 2026 von Mintlify übernommen und gehört nach eigenen Angaben jetzt zu Experiential Labs
+- LangSmith ist am tiefsten in LangChain und LangGraph integriert: Wer damit baut, bekommt Tracing automatisch. Der Plus-Tarif kostet 39 $/Nutzer/Monat plus nutzungsabhängige Kosten.
+- Bei Langfuse hosten Sie alle Kernfunktionen kostenlos unter MIT-Lizenz selbst; Audit-Logs, RBAC auf Projektebene oder Aufbewahrungsregeln erfordern eine Enterprise-Lizenz. Der Hobby-Cloud-Tarif ist für 50.000 Units/Monat und 2 Nutzer kostenlos.
+- Helicone ist ein Proxy-basierter Logger. Mintlify übernahm das Produkt im März 2026 und kündigte den Wartungsmodus an; laut Website gehört es jetzt zu Experiential Labs, und die Cloud-Registrierung ist deaktiviert.
+- PromptLayer verbindet Prompt-Versionierung, Request-Logging und Evaluationen. Eine Open-Source-Version gibt es nicht, Self-Hosting nur im Enterprise-Tarif.
+- Die kostenlosen Cloud-Tarife sind gedeckelt: 5.000 Basis-Traces/Monat bei LangSmith, 50.000 Units bei Langfuse Hobby, 2.500 Requests bei PromptLayer. Darüber zahlen Sie oder hosten selbst.
+- Hinweis: Die Anbieterlinks auf dieser Seite sind normale Produktlinks. PromptQuorum hat keine Affiliate-Beziehung zu diesen vier Anbietern. PromptQuorum ist unser eigenes Produkt.
+- **Wir vergleichen die vier Tools anhand von fünf Kriterien für das Tracing in der Produktion: Integrationsaufwand, Self-Hosting, Framework-Breite, Kosten bei Wachstum und Evaluationsfunktionen.** Grundlage sind Preisseiten, Dokumentation und Ankündigungen der Anbieter, keine eigenen Praxistests.
+- **[LangSmith](https://www.langchain.com/pricing) ist die Observability-Plattform von LangChain: Anwendungen auf Basis von LangChain und LangGraph werden automatisch getraced.** Außerhalb dieses Ökosystems arbeitet LangSmith über sein SDK, die Instrumentierung fügen Sie dann selbst hinzu. Der Einstie
+- Kostenloser Developer-Tarif: 1 Nutzer, bis zu 5.000 Basis-Traces/Monat, danach nutzungsabhängig. Plus: 39 $/Nutzer/Monat, unbegrenzt viele Nutzer, bis zu 10.000 Basis-Traces/Monat inklusive, danach nutzungsabhängig. Produkte wie Engine, Fleet und Sandboxes werden in LangChain Standard Units (LSU) zu
+- Nutzungsabhängig: Traces über dem Kontingent plus LangChain Standard Units zu je 1,00 $
+- Zusätzliche Traces und LSU kommen zu den 39 $ pro Nutzer hinzu, bei hoher Last kann die Nutzung also mehr kosten als die Lizenzen. Schätzen Sie den Verbrauch in einem Pilotprojekt, bevor Sie Plus im großen Maßstab buchen.
+- Langfuse: Kernplattform kostenlos selbst hosten
+- **[Langfuse](https://langfuse.com/pricing) ist eine Open-Source-Plattform, deren Kernfunktionen unter MIT-Lizenz stehen und kostenlos selbst gehostet werden können.** ClickHouse gab im Januar 2026 die Übernahme von Langfuse bekannt; laut Ankündigung bleibt der Kern MIT-lizenziert, Self-Hosting bleib
+- Selbst gehostet (Open Source): kostenlos, MIT-Lizenz, mit Tracing, Prompt-Management, Evaluationen und Enterprise-SSO. Cloud Hobby: kostenlos, 50.000 Units/Monat, 2 Nutzer, 30 Tage Datenzugriff. Cloud Core: 29 $/Monat, 100.000 Units/Monat inklusive, unbegrenzt Nutzer, 90 Tage, 8 $ je weitere 100.000
+- Langfuse nennt Integrationen für OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama und Amazon Bedrock sowie OpenTelemetry. Für Evaluationen gibt es Datensätze, Experimente, LLM-as-Judge-Bewertungen und manuelle Annotation.
+- Selbst gehosteter Kern: MIT-Lizenz, kostenlos; einige Enterprise-Funktionen brauchen eine Lizenz
+- Integrationen: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Von ClickHouse übernommen (bekannt gegeben im Januar 2026)
+- Datensätze, Experimente und LLM-as-Judge-Bewertungen gehören zur kostenlosen selbst gehosteten Version. Statt eines Abos tragen Sie Infrastruktur und Betriebsaufwand selbst.
+- Helicone: neue Eigentümer, keine Registrierung
+- **[Helicone](https://www.helicone.ai/pricing) ist ein Proxy-basiertes Observability-Tool, prüfen Sie aber vor der Wahl den Status: Die Cloud-Registrierungsseite meldet, dass Registrierungen deaktiviert sind (geprüft am 11.12.2026).** [Mintlify gab am 3. März 2026 bekannt](https://www.mintlify.com/bl
+- Die Preisseite führt weiterhin diese Tarife auf. Hobby (kostenlos): 10.000 Requests/Monat, 1 GB Speicher, 7 Tage Aufbewahrung, 1 Nutzer. Pro: 79 $/Monat, unbegrenzt Nutzer, 1 Monat Aufbewahrung. Team: 799 $/Monat, SOC-2 und HIPAA, 3 Monate Aufbewahrung. Enterprise: individuelle Preise, On-Prem-Berei
+- Technisch richten Sie die Basis-URL Ihrer API auf Helicone und ergänzen einen Header, ein SDK-Wrapper ist nicht nötig. Der [Code auf GitHub](https://github.com/Helicone/helicone) steht unter Apache 2.0 und kann mit Docker selbst gehostet werden. Wenn Sie einen neuen gehosteten Dienst brauchen, sehen
+- Proxy-basiert: Basis-URL ändern und Header ergänzen, kein SDK-Wrapper
+- Open Source (Apache 2.0), Self-Hosting mit Docker
+- Cloud-Registrierung deaktiviert (geprüft am 11.12.2026); im März 2026 von Mintlify übernommen, jetzt Teil von Experiential Labs
+- Sie nutzen Helicone bereits?
+- Exportieren Sie die Daten, die Sie behalten müssen, fragen Sie den Anbieter nach Roadmap und Datenverarbeitung unter dem neuen Eigentümer und testen Sie parallel eine zweite Tracing-Lösung, bevor ein Wechsel drängt.
+- PromptLayer: Prompt-Versionen plus Logging
+- **[PromptLayer](https://www.promptlayer.com/pricing) stellt die Prompt-Versionierung in den Mittelpunkt, ergänzt um Request-Logging und Evaluationen.** Die Anbindung läuft über eigene SDKs und OpenTelemetry. Der kostenlose Tarif umfasst 2.500 Requests/Monat.
+- Abwägung: Es gibt keine Open-Source-Version, und Self-Hosting wird nur im Enterprise-Tarif angeboten. Es passt zu Teams, in denen auch Nicht-Entwickler Prompts bearbeiten und versionieren und die zugehörigen Requests an einem Ort sehen sollen.
+- Keine Open-Source-Version; Self-Hosting nur im Enterprise-Tarif
+- Anbindung über eigene SDKs und OpenTelemetry
+- **Kein Tool gewinnt bei jedem Kriterium. LangSmith ist am tiefsten in LangChain integriert; Langfuse bietet einen kostenlos selbst hostbaren Kern; PromptLayer setzt auf Prompt-Versionierung; Helicone ist vor allem relevant, wenn Sie es schon nutzen oder den Code selbst hosten wollen.**
+- Registrierung deaktiviert
+- 79 $/Monat Pro (gelistet)
+- Jeder kostenlose Cloud-Tarif hier hat eine Obergrenze. Beim Self-Hosting von Langfuse oder Helicone entfällt die Gebühr an den Anbieter, Server und Betriebszeit zahlen Sie trotzdem.
+- Kern unter MIT-Lizenz, kostenlos selbst hostbar, mit vielen Integrationen.
+- Teams, die Helicone bereits einsetzen → nächsten Schritt planen
+- Neuer Eigentümer, Cloud-Registrierung deaktiviert. Klären Sie die Roadmap mit dem Anbieter oder testen Sie eine Alternative.
+- Teams mit Fokus auf Prompt-Versionierung → PromptLayer
+- Prompt-Versionen, Logging und Evaluationen an einem Ort, sofern Sie kein Open Source brauchen.
+- Wenn Sie nicht mit LangChain/LangGraph arbeiten, prüfen Sie auch Langfuse. Es funktioniert mit vielen Frameworks und setzt LangChain nicht voraus.
+- Nutzungskosten bei LangSmith Plus unterschätzen
+- Die 39 $ pro Nutzer enthalten weder zusätzliche Traces noch LangChain Standard Units. Bei hohem Volumen können diese die Lizenzkosten übersteigen.
+- Helicone für ein neues Projekt wählen, ohne den Status zu prüfen
+- Ältere Vergleiche beschreiben noch eine schnelle Registrierung. Das Produkt hat 2026 zweimal den Eigentümer gewechselt, und die Cloud-Registrierung ist laut Anmeldeseite deaktiviert.
+- Prüfen Sie die Website des Anbieters, bevor Sie damit planen. Für ein neues gehostetes Setup beginnen Sie mit Langfuse, LangSmith oder PromptLayer.
+- Prüfen Sie Ihr wichtigstes Framework: LangChain/LangGraph → LangSmith traced automatisch; alles andere → Langfuse und PromptLayer vergleichen.
+- Entscheiden Sie früh über Self-Hosting. Langfuse und Helicone veröffentlichen Open-Source-Code zum Selbstbetrieb; LangSmith und PromptLayer bieten Self-Hosting in Enterprise-Tarifen.
+- LangSmith, Langfuse und PromptLayer haben kostenlose Cloud-Tarife. Lassen Sie einige Wochen echten Traffic darüber laufen, bevor Sie zahlen, um zu sehen, ob das Tool zu Ihrem Team passt.
+- Der Kern von Langfuse steht unter MIT-Lizenz und kann ohne zeitliche Begrenzung kostenlos selbst gehostet werden; einige Enterprise-Funktionen erfordern eine kostenpflichtige Lizenz. Langfuse Cloud hat außerdem einen kostenlosen Hobby-Tarif (50.000 Units/Monat, 2 Nutzer), der keine befristete Testph
+- Ein Team mit 5 Personen zahlt bei Langfuse Core 29 $/Monat plus Nutzung über 100.000 Units. Bei LangSmith Plus sind es 195 $/Monat für die Lizenzen (39 $ × 5) vor Nutzungskosten. PromptLayer ist bis 2.500 Requests/Monat kostenlos, darüber kostet Pro 49 $/Monat.
+- Nein. PromptLayer setzt auf Prompt-Versionierung mit Logging und Evaluationen und hat keine Open-Source-Version. LangSmith ist eng mit dem LangChain-Ökosystem verbunden, und Langfuse bietet einen MIT-lizenzierten Kern zum Selbsthosten.
+- Ja, das erhöht aber Kosten und Wartungsaufwand. Ein Grund, zeitweise zwei zu betreiben, ist eine Migration, etwa parallel an Langfuse zu senden, während Sie Helicone noch nutzen. Für den Alltag wählen Sie eines.
+- Ist Helicone 2026 noch verfügbar?
+- Teilweise. Mintlify übernahm Helicone im März 2026 und kündigte den Wartungsmodus an; laut Website gehört es jetzt zu Experiential Labs. Am 11.12.2026 meldete die Cloud-Registrierungsseite, dass Registrierungen deaktiviert sind. Bestehende Nutzer können sich weiter anmelden, und der Code unter Apach
+- [LangSmith Pricing — LangChain](https://www.langchain.com/pricing) — offizielle Preisseite; Grundlage für Developer-/Plus-Limits, 39 $ pro Nutzer, LSU-Preis und Trace-Aufbewahrung
+- [Helicone Pricing](https://www.helicone.ai/pricing) — offizielle Preisseite; Grundlage für Tarifgrenzen und den Hinweis zu Experiential Labs
+- [Mintlify übernimmt Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — Ankündigung vom 3. März 2026, einschließlich Wartungsmodus
+- [Helicone auf GitHub](https://github.com/Helicone/helicone) — Apache-2.0-Lizenz und Self-Hosting mit Docker
+- [PromptLayer Pricing](https://www.promptlayer.com/pricing) — offizielle Preisseite; Grundlage für Free-/Pro-/Team-Limits und Self-Hosting nur im Enterprise-Tarif
+- [Langfuse auf GitHub](https://github.com/langfuse/langfuse) — Quellcode und Lizenz
+- LangSmith, Langfuse, Helicone und PromptLayer im Vergleich: Tracing, Kosten, Self-Hosting, Preise. Helicone hat neue Eigentümer, Registrierung deaktiviert.
+- Observability-Plattform mit automatischem Tracing für LangChain und LangGraph. Kostenloser Developer-Tarif (5.000 Traces, 1 Nutzer); Plus 39 $/Nutzer/Monat plus Nutzungskosten.
+- Plattform für LLM-Observability und Evaluation mit MIT-lizenziertem, kostenlos selbst hostbarem Kern. Hobby-Cloud kostenlos; Core 29 $/Monat. Von ClickHouse übernommen.
+- Proxy-basiertes Open-Source-Tool für LLM-Observability. Teil von Experiential Labs; Cloud-Registrierung deaktiviert (geprüft am 11.12.2026).
+- Prompt-Versionierung, Request-Logging und Evaluationen. Kostenloser Tarif (2.500 Requests, 5 Nutzer); Pro 49 $/Monat. Self-Hosting nur Enterprise.
+- Der Kern von Langfuse steht unter MIT-Lizenz und kann ohne zeitliche Begrenzung kostenlos selbst gehostet werden; einige Enterprise-Funktionen erfordern eine kostenpflichtige Lizenz. Langfuse Cloud hat außerdem einen kostenlosen Hobby-Tarif (50.000 Units/Monat, 2 Nutzer), der keine befristete Testph
+- Ist Helicone 2026 noch verfügbar?
+- Teilweise. Mintlify übernahm Helicone im März 2026 und kündigte den Wartungsmodus an; laut Website gehört es jetzt zu Experiential Labs. Am 11.12.2026 meldete die Cloud-Registrierungsseite, dass Registrierungen deaktiviert sind. Bestehende Nutzer können sich weiter anmelden, und der Code unter Apach
+- LangSmith, Langfuse, Helicone et PromptLayer : traçage, coûts, auto-hébergement et tarifs. Helicone a changé de propriétaire, inscriptions désactivées.
+- LangSmith convient aux équipes LangChain. Le cœur de Langfuse s’auto-héberge gratuitement. Helicone a de nouveaux propriétaires. PromptLayer allie versions de prompts et logs.
+- Le cœur de Langfuse s’auto-héberge gratuitement (MIT). LangSmith convient aux équipes LangChain. Helicone a changé de propriétaire, inscriptions désactivées.
+- Helicone : nouveaux propriétaires, inscriptions fermées
+- PromptLayer : versions de prompts et logs
+- **LangSmith, Langfuse, Helicone et PromptLayer tracent et journalisent les appels LLM en production et suivent leur coût.** Choisissez LangSmith si vous développez avec LangChain, Langfuse si vous voulez auto-héberger gratuitement un cœur open source, et PromptLayer si le versionnage des prompts pas
+- LangSmith Plus : 39 $/siège/mois plus facturation à l’usage (LangChain Standard Units, 1,00 $ l’unité) ; l’offre Developer gratuite inclut 5 000 traces de base/mois et 1 siège
+- Langfuse : cœur sous licence MIT, auto-hébergeable gratuitement ; certaines fonctions entreprise exigent une licence. L’offre cloud Hobby gratuite couvre 50 000 unités/mois pour 2 utilisateurs
+- Helicone : intégré à Experiential Labs, inscriptions cloud désactivées (vérifié le 11/12/2026) ; le code est open source sous Apache 2.0
+- Langfuse a été racheté par ClickHouse (annonce de janvier 2026) ; Helicone a été racheté par Mintlify en mars 2026 et indique désormais faire partie d’Experiential Labs
+- LangSmith est le plus intégré à LangChain et LangGraph : le traçage est automatique si vous utilisez ces frameworks. L’offre Plus coûte 39 $/siège/mois plus l’usage.
+- Langfuse permet d’auto-héberger gratuitement toutes les fonctions de base sous licence MIT ; les journaux d’audit, le RBAC par projet ou la gestion de la rétention exigent une licence Enterprise. L’offre cloud Hobby est gratuite pour 50 000 unités/mois et 2 utilisateurs.
+- Helicone est un logger fonctionnant en proxy. Mintlify l’a racheté en mars 2026 et a annoncé un mode maintenance ; son site indique qu’il fait désormais partie d’Experiential Labs, et les inscriptions cloud sont désactivées.
+- PromptLayer réunit versionnage des prompts, journalisation des requêtes et évaluations. Il n’existe pas de version open source, et l’auto-hébergement est réservé à l’offre Enterprise.
+- Les offres cloud gratuites sont plafonnées : 5 000 traces de base/mois chez LangSmith, 50 000 unités chez Langfuse Hobby, 2 500 requêtes chez PromptLayer. Au-delà, il faut payer ou auto-héberger.
+- Transparence : les liens vers les éditeurs sur cette page sont de simples liens produit. PromptQuorum n’a aucune relation d’affiliation avec ces quatre éditeurs. PromptQuorum est notre propre produit.
+- **Nous comparons les quatre outils sur cinq critères de traçage en production : effort d’intégration, auto-hébergement, frameworks pris en charge, coût à grande échelle et fonctions d’évaluation.** La comparaison repose sur les pages tarifaires, la documentation et les annonces des éditeurs, pas sur
+- **[LangSmith](https://www.langchain.com/pricing) est la plateforme d’observabilité de LangChain : le traçage est automatique pour les applications LangChain et LangGraph.** En dehors de cet écosystème, LangSmith fonctionne via son SDK, mais l’instrumentation reste à votre charge. Vous pouvez démarre
+- Offre Developer gratuite : 1 siège, jusqu’à 5 000 traces de base/mois, puis paiement à l’usage. Offre Plus : 39 $/siège/mois, sièges illimités, jusqu’à 10 000 traces de base/mois incluses, puis à l’usage. Les produits comme Engine, Fleet et Sandboxes sont mesurés en LangChain Standard Units (LSU) à 
+- À l’usage : traces supplémentaires, plus LangChain Standard Units à 1,00 $
+- Les traces en dépassement et les LSU s’ajoutent aux 39 $ par siège : une forte charge peut coûter plus en usage qu’en sièges. Estimez la consommation sur un pilote avant de passer à Plus à grande échelle.
+- Langfuse : le cœur s’auto-héberge gratuitement
+- **[Langfuse](https://langfuse.com/pricing) est une plateforme open source dont les fonctions de base sont sous licence MIT et auto-hébergeables gratuitement.** ClickHouse a annoncé en janvier 2026 le rachat de Langfuse ; l’annonce précise que le cœur reste sous MIT, que l’auto-hébergement continue e
+- Auto-hébergé (open source) : gratuit, licence MIT, avec traçage, gestion des prompts, évaluations et SSO entreprise. Cloud Hobby : gratuit, 50 000 unités/mois, 2 utilisateurs, 30 jours d’accès aux données. Cloud Core : 29 $/mois, 100 000 unités/mois incluses, utilisateurs illimités, 90 jours, 8 $ pa
+- Langfuse liste des intégrations avec OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama et Amazon Bedrock, ainsi qu’OpenTelemetry. Pour l’évaluation : jeux de données, expériences, évaluateurs LLM-as-judge et annotation humaine.
+- Cœur auto-hébergé : licence MIT, gratuit ; certaines fonctions entreprise sous licence
+- Intégrations : OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Racheté par ClickHouse (annonce de janvier 2026)
+- Jeux de données, expériences et évaluateurs LLM-as-judge font partie de la version auto-hébergée gratuite. Au lieu d’un abonnement, vous assumez l’infrastructure et l’exploitation.
+- Helicone : nouveaux propriétaires, inscriptions fermées
+- **[Helicone](https://www.helicone.ai/pricing) est un outil d’observabilité fonctionnant en proxy, mais vérifiez sa situation avant de le choisir : sa page d’inscription cloud indique que les inscriptions sont désactivées (vérifié le 11/12/2026).** [Mintlify a annoncé le 3 mars 2026](https://www.mint
+- La page tarifaire affiche toujours ces offres. Hobby (gratuit) : 10 000 requêtes/mois, 1 Go de stockage, 7 jours de rétention, 1 siège. Pro : 79 $/mois, sièges illimités, 1 mois de rétention. Team : 799 $/mois, SOC-2 et HIPAA, 3 mois de rétention. Enterprise : sur devis, déploiement sur site, SSO SA
+- Techniquement, vous pointez l’URL de base de votre API vers Helicone et ajoutez un en-tête, sans wrapper SDK. Le [code sur GitHub](https://github.com/Helicone/helicone) est sous Apache 2.0 et s’auto-héberge avec Docker. Si vous cherchez un nouveau service géré, regardez Langfuse, LangSmith ou Prompt
+- En proxy : changer l’URL de base et ajouter un en-tête, sans wrapper SDK
+- Open source (Apache 2.0), auto-hébergement avec Docker
+- Inscriptions cloud désactivées (vérifié le 11/12/2026) ; racheté par Mintlify en mars 2026, désormais chez Experiential Labs
+- Vous utilisez déjà Helicone ?
+- Exportez les données à conserver, interrogez l’éditeur sur la feuille de route et le traitement des données sous le nouveau propriétaire, et testez une seconde solution de traçage en parallèle avant d’être contraint de migrer.
+- PromptLayer : versions de prompts et logs
+- **[PromptLayer](https://www.promptlayer.com/pricing) met le versionnage des prompts au centre, avec journalisation des requêtes et évaluations autour.** La connexion passe par ses SDK et par OpenTelemetry. L’offre gratuite couvre 2 500 requêtes/mois.
+- Contrepartie : pas de version open source, et l’auto-hébergement n’est proposé qu’en Enterprise. Il convient aux équipes qui veulent que des non-développeurs modifient et versionnent les prompts et voient les requêtes associées au même endroit.
+- Pas de version open source ; auto-hébergement en Enterprise uniquement
+- Connexion via ses SDK et OpenTelemetry
+- **Aucun outil ne gagne sur tous les critères. LangSmith est le plus intégré à LangChain ; Langfuse offre un cœur auto-hébergeable gratuit ; PromptLayer privilégie le versionnage des prompts ; Helicone concerne surtout ceux qui l’utilisent déjà ou veulent auto-héberger son code.**
+- Chaque offre cloud gratuite a un plafond. Auto-héberger Langfuse ou Helicone supprime les frais de l’éditeur, mais les serveurs et le temps d’exploitation restent à payer.
+- Cœur sous MIT, auto-hébergeable gratuitement, avec de nombreuses intégrations.
+- Équipes déjà sur Helicone → préparer la suite
+- Nouveau propriétaire et inscriptions cloud désactivées. Vérifiez la feuille de route avec l’éditeur ou testez une alternative.
+- Équipes qui privilégient le versionnage des prompts → PromptLayer
+- Versions de prompts, logs et évaluations au même endroit, si l’open source n’est pas nécessaire.
+- Si vous n’utilisez pas LangChain/LangGraph, évaluez aussi Langfuse. Il fonctionne avec de nombreux frameworks sans exiger LangChain.
+- Sous-estimer les frais à l’usage sur LangSmith Plus
+- Le prix de 39 $ par siège n’inclut ni les traces en dépassement ni les LangChain Standard Units, qui peuvent dépasser le coût des sièges à fort volume.
+- Choisir Helicone pour un nouveau projet sans vérifier sa situation
+- D’anciens comparatifs décrivent encore une inscription rapide. Le produit a changé deux fois de propriétaire en 2026 et sa page d’inscription cloud indique que les inscriptions sont désactivées.
+- Consultez le site de l’éditeur avant de compter dessus. Pour une nouvelle installation gérée, commencez par Langfuse, LangSmith ou PromptLayer.
+- Vérifiez votre framework principal : LangChain/LangGraph → traçage automatique avec LangSmith ; sinon → comparez Langfuse et PromptLayer.
+- Décidez tôt de l’auto-hébergement. Langfuse et Helicone publient du code open source à exploiter vous-même ; LangSmith et PromptLayer le proposent en offre Enterprise.
+- LangSmith, Langfuse et PromptLayer ont des offres cloud gratuites. Faites-y passer du trafic réel quelques semaines avant de payer, pour voir si l’outil convient à votre équipe.
+- Le cœur de Langfuse est sous licence MIT et s’auto-héberge gratuitement sans limite de durée ; certaines fonctions entreprise exigent une licence payante. Langfuse Cloud propose aussi une offre Hobby gratuite (50 000 unités/mois, 2 utilisateurs), qui n’est pas un essai limité dans le temps mais rest
+- Une équipe de 5 personnes paie 29 $/mois sur Langfuse Core, plus l’usage au-delà de 100 000 unités. Sur LangSmith Plus, les sièges coûtent 195 $/mois (39 $ × 5) avant l’usage. PromptLayer est gratuit jusqu’à 2 500 requêtes/mois, puis Pro coûte 49 $/mois.
+- Non. PromptLayer est centré sur le versionnage des prompts, avec logs et évaluations, sans version open source. LangSmith est étroitement lié à l’écosystème LangChain, et Langfuse offre un cœur MIT auto-hébergeable.
+- Oui, mais cela ajoute coûts et maintenance. Une migration justifie d’en faire tourner deux un temps, par exemple envoyer le trafic vers Langfuse en parallèle de Helicone. Au quotidien, choisissez-en un.
+- Helicone est-il encore disponible en 2026 ?
+- En partie. Mintlify a racheté Helicone en mars 2026 et annoncé un mode maintenance ; le site indique désormais qu’il fait partie d’Experiential Labs. Le 11/12/2026, la page d’inscription cloud indiquait que les inscriptions sont désactivées. Les utilisateurs existants peuvent toujours se connecter, 
+- [Tarifs LangSmith — LangChain](https://www.langchain.com/pricing) — page tarifaire officielle ; base des limites Developer/Plus, des 39 $ par siège, du prix des LSU et de la rétention
+- [Tarifs Helicone](https://www.helicone.ai/pricing) — page officielle ; base des limites des offres et de la mention d’Experiential Labs
+- [Mintlify rachète Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — annonce du 3 mars 2026, y compris le mode maintenance
+- [Dépôt GitHub de Helicone](https://github.com/Helicone/helicone) — licence Apache 2.0 et auto-hébergement avec Docker
+- [Tarifs PromptLayer](https://www.promptlayer.com/pricing) — page officielle ; base des limites Free/Pro/Team et de l’auto-hébergement réservé à Enterprise
+- [Dépôt GitHub de Langfuse](https://github.com/langfuse/langfuse) — code source et licence
+- LangSmith, Langfuse, Helicone et PromptLayer : traçage, coûts, auto-hébergement et tarifs. Helicone a changé de propriétaire, inscriptions désactivées.
+- Plateforme d’observabilité avec traçage automatique pour LangChain et LangGraph. Offre Developer gratuite (5 000 traces, 1 siège) ; Plus à 39 $/siège/mois plus l’usage.
+- Plateforme d’observabilité et d’évaluation LLM avec un cœur MIT auto-hébergeable gratuitement. Cloud Hobby gratuit ; Core 29 $/mois. Rachetée par ClickHouse.
+- Outil d’observabilité LLM open source fonctionnant en proxy. Intégré à Experiential Labs ; inscriptions cloud désactivées (vérifié le 11/12/2026).
+- Versionnage des prompts, journalisation et évaluations. Offre gratuite (2 500 requêtes, 5 utilisateurs) ; Pro 49 $/mois. Auto-hébergement en Enterprise uniquement.
+- Le cœur de Langfuse est sous licence MIT et s’auto-héberge gratuitement sans limite de durée ; certaines fonctions entreprise exigent une licence payante. Langfuse Cloud propose aussi une offre Hobby gratuite (50 000 unités/mois, 2 utilisateurs), qui n’est pas un essai limité dans le temps mais rest
+- Helicone est-il encore disponible en 2026 ?
+- En partie. Mintlify a racheté Helicone en mars 2026 et annoncé un mode maintenance ; le site indique désormais qu’il fait partie d’Experiential Labs. Le 11/12/2026, la page d’inscription cloud indiquait que les inscriptions sont désactivées. Les utilisateurs existants peuvent toujours se connecter, 
+- LangSmithとLangfuseの違い、料金、セルフホストをHelicone・PromptLayerと比較。Heliconeは所有者が変わり、新規登録は停止中です。
+- LangSmithはLangChain利用チーム向け。Langfuseは中核機能を無料でセルフホスト可能。Heliconeは所有者が変更。PromptLayerはプロンプト管理とログが中心です。
+- Langfuseは中核機能を無料でセルフホスト(MIT)。LangSmithはLangChain向き。Heliconeは所有者が変わり新規登録は停止中です。
+- **LangSmith、Langfuse、Helicone、PromptLayerは、本番環境のLLM呼び出しをトレース・記録し、コストを監視するツールです。** LangChainで開発するならLangSmith、オープンソースの中核を無料でセルフホストしたいならLangfuse、プロンプトのバージョン管理を重視するならPromptLayerが向いています。Heliconeは現在Experiential Labsの傘下で、クラウドの登録ページには新規登録が無効と表示されています(2026年12月11日確認)。主に既存ユーザーとセルフホスト向けの選択肢です。
+- LangSmith Plus：1席あたり月$39＋従量課金(LangChain Standard Units、1単位$1.00)。無料のDeveloperは月5,000ベーストレース・1席
+- Langfuse：中核はMITライセンスで無料セルフホスト可能。一部の企業向け機能はライセンスが必要。無料のクラウドHobbyは月50,000ユニット・2ユーザー
+- Helicone：Experiential Labsの傘下。クラウドの新規登録は無効(2026年12月11日確認)。コードはApache 2.0のオープンソース
+- LangfuseはClickHouseが買収(2026年1月発表)。Heliconeは2026年3月にMintlifyが買収し、現在はExperiential Labsの一部と表示しています
+- LangSmithはLangChainとLangGraphとの統合が最も深く、これらで開発していれば自動でトレースされます。Plusは1席月$39＋従量課金です。
+- Langfuseは中核機能をすべてMITライセンスで無料セルフホストできます。監査ログ、プロジェクト単位のRBAC、データ保持管理などはEnterpriseライセンスが必要です。クラウドHobbyは月50,000ユニット・2ユーザーまで無料です。
+- Heliconeはプロキシ型のロガーです。2026年3月にMintlifyが買収してメンテナンスモードを発表し、現在サイトはExperiential Labsの一部と表示しています。クラウドの新規登録は無効です。
+- PromptLayerはプロンプトのバージョン管理、リクエストログ、評価をまとめたツールです。オープンソース版はなく、セルフホストはEnterpriseのみです。
+- クラウドの無料枠には上限があります。LangSmithは月5,000ベーストレース、Langfuse Hobbyは50,000ユニット、PromptLayerは2,500リクエストです。超える場合は有料かセルフホストになります。
+- 開示：このページのベンダーリンクは通常の製品リンクです。PromptQuorumはこの4社とアフィリエイト関係にありません。PromptQuorumは当社の製品です。
+- **本番トレースの5つの基準(導入の手間、セルフホスト、対応フレームワーク、規模拡大時のコスト、評価機能)で4ツールを比較します。** 各社の料金ページ、ドキュメント、発表に基づく比較で、実機テストは行っていません。
+- **[LangSmith](https://www.langchain.com/pricing)はLangChain社の可観測性プラットフォームで、LangChainとLangGraphのアプリは自動でトレースされます。** それ以外の環境ではSDK経由で利用でき、計装は自分で追加します。月5,000ベーストレースの無料Developerから始められます。
+- 無料のDeveloper：1席、月5,000ベーストレースまで、超過分は従量課金。Plus：1席月$39、席数無制限、月10,000ベーストレースを含み、超過分は従量課金。Engine、Fleet、Sandboxesなどは1単位$1.00のLangChain Standard Units(LSU)で計量されます。ベーストレースの保存は14日、拡張トレースは180日です。Enterpriseは個別見積もりで、セルフホスト／ハイブリッド構成、SSO、RBACが加わります。
+- 従量課金：超過トレースと、1単位$1.00のLangChain Standard Units
+- 超過トレースとLSUは1席$39の基本料金に上乗せされるため、負荷が高いと利用料が席料金を超えることがあります。本格導入前に試験運用で消費量を見積もってください。
+- Langfuse：中核機能は無料でセルフホスト可能
+- **[Langfuse](https://langfuse.com/pricing)は、中核機能がMITライセンスで無料セルフホストできるオープンソースのプラットフォームです。** ClickHouseは2026年1月にLangfuseの買収を発表しました。発表では、中核はMITのまま、セルフホストは継続、Langfuse Cloudも稼働を続けるとされています。セルフホストするか、クレジットカードなしでクラウドHobbyから始められます。
+- セルフホスト(オープンソース)：無料、MITライセンス。トレース、プロンプト管理、評価、企業向けSSOを含みます。Cloud Hobby：無料、月50,000ユニット、2ユーザー、データ参照30日。Cloud Core：月$29、月100,000ユニット込み、ユーザー無制限、90日、追加10万ユニットごとに$8。Cloud Pro：月$199、月100,000ユニット込み、ユーザー無制限、3年。企業向けSSOとプロジェクト単位のRBACは月$300のTeamsアドオンです。Cloud Enterprise：月$2,499、監査ログとサポートSLAが加わります。別料金のセルフホスト版Enterp
+- LangfuseはOpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrockとの連携とOpenTelemetryに対応しています。評価機能はデータセット、実験、LLM-as-judge評価、人手アノテーションです。
+- セルフホストの中核：MITライセンスで無料。一部の企業向け機能は要ライセンス
+- 連携：OpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrock
+- データセット、実験、LLM-as-judge評価は無料のセルフホスト版に含まれます。サブスクリプションの代わりに、インフラと運用の手間を自分で負担します。
+- **[Helicone](https://www.helicone.ai/pricing)はプロキシ型の可観測性ツールですが、選ぶ前に現状を確認してください。クラウドの登録ページには新規登録が無効と表示されています(2026年12月11日確認)。** [Mintlifyは2026年3月3日に](https://www.mintlify.com/blog/mintlify-acquires-helicone)Heliconeの買収と、セキュリティ更新・不具合修正・新モデル対応を続けるメンテナンスモードでの運営を発表しました。現在のHelicone公式サイトには「Helicone is now p
+- 料金ページには次のプランが掲載されたままです。Hobby(無料)：月10,000リクエスト、1 GB、保存7日、1席。Pro：月$79、席数無制限、保存1か月。Team：月$799、SOC-2とHIPAA、保存3か月。Enterprise：個別見積もり、オンプレミス、SAML SSO。これらを前提にする前に、利用できる内容をベンダーに確認してください。
+- 仕組みとしては、APIのベースURLをHeliconeに向けてヘッダーを追加するだけで、SDKラッパーは不要です。[GitHubのコード](https://github.com/Helicone/helicone)はApache 2.0で、Dockerでセルフホストできます。新しくマネージドサービスを探す場合は、Langfuse、LangSmith、PromptLayerを検討してください。
+- プロキシ型：ベースURLの変更とヘッダー追加のみ、SDKラッパー不要
+- オープンソース(Apache 2.0)、Dockerでセルフホスト
+- クラウドの新規登録は無効(2026年12月11日確認)。2026年3月にMintlifyが買収、現在はExperiential Labsの一部
+- 保存が必要なデータをエクスポートし、新しい所有者のもとでのロードマップとデータの扱いをベンダーに確認してください。移行を迫られる前に、別のトレース手段を並行して試すと安全です。
+- **[PromptLayer](https://www.promptlayer.com/pricing)はプロンプトのバージョン管理を中心に、リクエストログと評価を備えています。** 接続は独自SDKとOpenTelemetryで行います。無料プランは月2,500リクエストまでです。
+- 注意点：オープンソース版はなく、セルフホストはEnterpriseのみです。エンジニア以外もプロンプトを編集・バージョン管理し、関連するリクエストを一か所で確認したいチームに向いています。
+- オープンソース版なし。セルフホストはEnterpriseのみ
+- **すべての基準で勝るツールはありません。LangSmithはLangChainとの統合が最も深く、Langfuseは中核を無料でセルフホストでき、PromptLayerはプロンプト管理重視です。Heliconeは主に既存ユーザーか、コードをセルフホストしたい場合の選択肢です。**
+- どのクラウド無料枠にも上限があります。LangfuseやHeliconeをセルフホストすればベンダー料金は不要ですが、サーバー代と運用時間はかかります。
+- 中核はMITライセンスで無料セルフホスト可能、連携先も豊富です。
+- すでにHeliconeを使うチーム → 次の手を計画
+- 所有者が変わり、クラウドの新規登録は無効です。ロードマップをベンダーに確認するか、代替を試してください。
+- プロンプトのバージョン管理を重視するチーム → PromptLayer
+- オープンソースが不要なら、バージョン管理・ログ・評価を一か所で扱えます。
+- LangChain/LangGraphを使っていないなら、Langfuseも評価してください。LangChainなしで多くのフレームワークに対応します。
+- LangSmith Plusの従量課金を過小評価する
+- 1席$39には超過トレースやLangChain Standard Unitsが含まれず、利用量が多いと席料金を超えることがあります。
+- 現状を確認せずに新規プロジェクトでHeliconeを選ぶ
+- 古い比較記事は手軽に登録できると説明しています。しかし2026年に所有者が2回変わり、クラウドの登録ページには新規登録が無効と表示されています。
+- 前提にする前にベンダーのサイトを確認してください。新しくマネージド環境を作るなら、Langfuse、LangSmith、PromptLayerから始めてください。
+- 主なフレームワークを確認：LangChain/LangGraphならLangSmithで自動トレース、それ以外はLangfuseとPromptLayerを比較。
+- セルフホストの要否は早めに決めます。LangfuseとHeliconeはオープンソースコードを公開しており、LangSmithとPromptLayerはEnterpriseプランで提供します。
+- LangSmith、Langfuse、PromptLayerには無料のクラウド枠があります。支払う前に数週間実トラフィックを流し、チームに合うか確認してください。
+- Langfuseの中核はMITライセンスで、期間の制限なく無料でセルフホストできます。一部の企業向け機能は有料ライセンスが必要です。Langfuse Cloudの無料Hobby(月50,000ユニット、2ユーザー)は期間限定の試用ではありませんが、上限があります。
+- 5人チームの場合、Langfuse Coreは月$29(10万ユニット超過分は別途)。LangSmith Plusは従量課金の前に席料金だけで月$195($39×5)。PromptLayerは月2,500リクエストまで無料、超える場合はProが月$49です。
+- いいえ。PromptLayerはプロンプトのバージョン管理が中心で、ログと評価を備え、オープンソース版はありません。LangSmithはLangChainのエコシステムと密接で、LangfuseはMITライセンスの中核をセルフホストできます。
+- 可能ですが、コストと保守が増えます。一時的に併用する理由は移行で、たとえばHeliconeを使いながらLangfuseにも並行して送る場合です。普段は1つに絞ってください。
+- 一部は使えます。2026年3月にMintlifyがHeliconeを買収してメンテナンスモードを発表し、現在サイトはExperiential Labsの一部と表示しています。2026年12月11日時点で、クラウドの登録ページには新規登録が無効と表示されていました。既存ユーザーのログイン画面は残っており、Apache 2.0のコードはセルフホストできます。
+- [LangSmith料金 — LangChain](https://www.langchain.com/pricing) — 公式料金ページ。Developer/Plusの上限、1席$39、LSU価格、トレース保存期間の根拠
+- [Helicone料金](https://www.helicone.ai/pricing) — 公式料金ページ。各プランの上限とExperiential Labsの告知の根拠
+- [MintlifyによるHelicone買収](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026年3月3日の発表。メンテナンスモードを含む
+- [HeliconeのGitHubリポジトリ](https://github.com/Helicone/helicone) — Apache 2.0ライセンスとDockerでのセルフホスト
+- [PromptLayer料金](https://www.promptlayer.com/pricing) — 公式料金ページ。Free/Pro/Teamの上限とセルフホストがEnterpriseのみである根拠
+- [LangfuseのGitHubリポジトリ](https://github.com/langfuse/langfuse) — ソースコードとライセンス
+- LangSmithとLangfuseの違い、料金、セルフホストをHelicone・PromptLayerと比較。Heliconeは所有者が変わり、新規登録は停止中です。
+- LangChainとLangGraphを自動トレースする可観測性プラットフォーム。無料Developer(5,000トレース、1席)、Plusは1席月$39＋従量課金。
+- 中核がMITライセンスで無料セルフホスト可能なLLM可観測性・評価プラットフォーム。クラウドHobby無料、Core月$29。ClickHouseが買収。
+- プロキシ型のオープンソースLLM可観測性ツール。Experiential Labsの傘下で、クラウドの新規登録は無効(2026年12月11日確認)。
+- プロンプトのバージョン管理、リクエストログ、評価。無料枠(2,500リクエスト、5ユーザー)、Pro月$49。セルフホストはEnterpriseのみ。
+- Langfuseの中核はMITライセンスで、期間の制限なく無料でセルフホストできます。一部の企業向け機能は有料ライセンスが必要です。Langfuse Cloudの無料Hobby(月50,000ユニット、2ユーザー)は期間限定の試用ではありませんが、上限があります。
+- 一部は使えます。2026年3月にMintlifyがHeliconeを買収してメンテナンスモードを発表し、現在サイトはExperiential Labsの一部と表示しています。2026年12月11日時点で、クラウドの登録ページには新規登録が無効と表示されていました。既存ユーザーのログイン画面は残っており、Apache 2.0のコードはセルフホストできます。
+- 对比 LangSmith、Langfuse、Helicone、PromptLayer 的追踪、成本监控、自托管与价格。注意：Helicone 已易主，新用户注册已停用。
+- LangSmith 适合 LangChain 团队；Langfuse 核心功能可免费自托管；Helicone 已更换所有者；PromptLayer 侧重提示词版本管理与日志。
+- Langfuse 核心功能可免费自托管（MIT）；LangSmith 适合 LangChain 团队；Helicone 已易主且停用新注册。完整对比见正文。
+- **LangSmith、Langfuse、Helicone 和 PromptLayer 用于追踪、记录生产环境中的 LLM 调用并监控成本。** 基于 LangChain 开发选 LangSmith；想免费自托管开源核心选 Langfuse；最看重提示词版本管理选 PromptLayer。Helicone 现归属 Experiential Labs，其云端注册页显示注册已停用（2026-12-11 核查），因此主要适合现有用户或自托管。
+- LangSmith Plus：每席位每月 $39，另按用量计费（LangChain Standard Units，每单位 $1.00）；免费 Developer 版含每月 5,000 条基础追踪、1 个席位
+- Langfuse：核心采用 MIT 许可，可免费自托管；部分企业功能需要许可证。免费云端 Hobby 版为每月 50,000 单位、2 个用户
+- Helicone：现属 Experiential Labs，云端注册已停用（2026-12-11 核查）；代码以 Apache 2.0 开源
+- Langfuse 被 ClickHouse 收购（2026 年 1 月宣布）；Helicone 于 2026 年 3 月被 Mintlify 收购，现显示隶属 Experiential Labs
+- LangSmith 与 LangChain、LangGraph 的集成最深：使用这两个框架即可自动追踪。Plus 版每席位每月 $39，另按用量计费。
+- Langfuse 的全部核心功能可在 MIT 许可下免费自托管；审计日志、项目级 RBAC、数据保留管理等需要 Enterprise 许可证。云端 Hobby 版每月 50,000 单位、2 个用户内免费。
+- Helicone 是基于代理的日志工具。Mintlify 于 2026 年 3 月收购它并宣布进入维护模式；其网站现称隶属 Experiential Labs，云端注册已停用。
+- PromptLayer 集提示词版本管理、请求日志和评估于一体。没有开源版本，自托管仅限 Enterprise 套餐。
+- 云端免费额度有上限：LangSmith 每月 5,000 条基础追踪，Langfuse Hobby 50,000 单位，PromptLayer 2,500 次请求。超出后需付费或自托管。
+- 披露：本页的厂商链接为普通产品链接。PromptQuorum 与这四家厂商没有联盟分成关系。PromptQuorum 是我们自己的产品。
+- **我们按生产追踪的五项标准比较这四款工具：集成工作量、自托管、框架覆盖、规模化成本和评估功能。** 比较依据厂商的价格页、文档和公告，并非实测。
+- **[LangSmith](https://www.langchain.com/pricing) 是 LangChain 自家的可观测性平台：LangChain 和 LangGraph 应用可自动追踪。** 在该生态之外可通过 SDK 使用，但需要自行添加埋点。可从免费的 Developer 版开始，每月 5,000 条基础追踪。
+- 免费 Developer 版：1 个席位，每月最多 5,000 条基础追踪，超出按量付费。Plus 版：每席位每月 $39，席位不限，含每月最多 10,000 条基础追踪，超出按量付费。Engine、Fleet、Sandboxes 等产品按 LangChain Standard Units（LSU）计量，每单位 $1.00。基础追踪保留 14 天，扩展追踪保留 180 天。Enterprise 版单独报价，增加自托管或混合部署、SSO 和 RBAC。
+- 按量计费：超额追踪费用，加上每单位 $1.00 的 LangChain Standard Units
+- 超额追踪和 LSU 费用在每席位 $39 之外另计，高负载时用量费用可能超过席位费。大规模采用 Plus 前，先用试点估算消耗。
+- **[Langfuse](https://langfuse.com/pricing) 是开源平台，核心功能采用 MIT 许可，可免费自托管。** ClickHouse 于 2026 年 1 月宣布收购 Langfuse；公告称核心继续使用 MIT 许可，自托管照旧，Langfuse Cloud 继续运行。可以自托管，或无需信用卡从云端 Hobby 版开始。
+- 自托管（开源）：免费，MIT 许可，包含追踪、提示词管理、评估和企业 SSO。Cloud Hobby：免费，每月 50,000 单位，2 个用户，数据访问 30 天。Cloud Core：每月 $29，含每月 100,000 单位，用户不限，90 天，每增加 10 万单位 $8。Cloud Pro：每月 $199，含每月 100,000 单位，用户不限，3 年；企业 SSO 和项目级 RBAC 需每月 $300 的 Teams 附加包。Cloud Enterprise：每月 $2,499，增加审计日志和支持 SLA。另行计价的自托管 Enterprise 许可证增加项目级 RBAC、审计日志、
+- Langfuse 列出的集成包括 OpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrock，并支持 OpenTelemetry。评估方面提供数据集、实验、LLM-as-judge 评估器和人工标注。
+- 自托管核心：MIT 许可，免费；部分企业功能需许可证
+- 集成：OpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrock
+- 已被 ClickHouse 收购（2026 年 1 月宣布）
+- 数据集、实验和 LLM-as-judge 评估器都包含在免费自托管版中。省下订阅费，但基础设施和运维由你承担。
+- **[Helicone](https://www.helicone.ai/pricing) 是基于代理的可观测性工具，但选用前请先确认现状：其云端注册页显示注册已停用（2026-12-11 核查）。** [Mintlify 于 2026 年 3 月 3 日宣布](https://www.mintlify.com/blog/mintlify-acquires-helicone)收购 Helicone，并以维护模式运营，继续发布安全更新、缺陷修复和新模型支持。Helicone 网站现显示：“Helicone is now part of Experiential Labs. Details to 
+- 价格页仍列出以下套餐。Hobby（免费）：每月 10,000 次请求，1 GB 存储，保留 7 天，1 个席位。Pro：每月 $79，席位不限，保留 1 个月。Team：每月 $799，SOC-2 与 HIPAA，保留 3 个月。Enterprise：单独报价，本地部署，SAML SSO。据此规划前，请向厂商确认你能使用哪些内容。
+- 技术上，只需把 API 基础 URL 指向 Helicone 并添加一个请求头，无需 SDK 封装。[GitHub 上的代码](https://github.com/Helicone/helicone)采用 Apache 2.0 许可，可用 Docker 自托管。如需新的托管服务，请考虑 Langfuse、LangSmith 或 PromptLayer。
+- 基于代理：改基础 URL 并加请求头，无需 SDK 封装
+- 开源（Apache 2.0），可用 Docker 自托管
+- 云端注册已停用（2026-12-11 核查）；2026 年 3 月被 Mintlify 收购，现属 Experiential Labs
+- 导出需要保留的数据，向厂商询问新所有者下的路线图和数据处理方式，并在被迫迁移之前并行测试另一套追踪方案。
+- **[PromptLayer](https://www.promptlayer.com/pricing) 以提示词版本管理为核心，配有请求日志和评估功能。** 通过自家 SDK 和 OpenTelemetry 接入。免费套餐为每月 2,500 次请求。
+- 取舍：没有开源版本，自托管仅在 Enterprise 提供。适合希望非工程师也能编辑、管理提示词版本，并在同一处查看相关请求的团队。
+- 通过自家 SDK 和 OpenTelemetry 接入
+- **没有哪款工具在所有标准上胜出。LangSmith 与 LangChain 集成最深；Langfuse 提供可免费自托管的核心；PromptLayer 侧重提示词版本管理；Helicone 主要适合现有用户或想自托管其代码的团队。**
+- 这里的云端免费套餐都有上限。自托管 Langfuse 或 Helicone 可免去厂商费用，但服务器和运维时间仍要花钱。
+- 已在使用 Helicone 的团队 → 规划下一步
+- 它已更换所有者，云端注册已停用。向厂商确认路线图，或测试替代方案。
+- 最看重提示词版本管理的团队 → PromptLayer
+- 如果不需要开源，版本管理、日志和评估可在一处完成。
+- 如果不用 LangChain/LangGraph，也应评估 Langfuse。它支持多种框架，且不要求使用 LangChain。
+- 每席位 $39 不含超额追踪和 LangChain Standard Units，高用量时这部分可能超过席位费。
+- 较早的对比文章仍称注册很快。但该产品在 2026 年两次更换所有者，云端注册页显示注册已停用。
+- 据此规划前先查看厂商网站。新建托管方案可从 Langfuse、LangSmith 或 PromptLayer 开始。
+- 确认主要框架：LangChain/LangGraph → LangSmith 自动追踪；其他框架 → 比较 Langfuse 和 PromptLayer。
+- 尽早决定是否自托管。Langfuse 和 Helicone 公开了可自行运行的开源代码；LangSmith 和 PromptLayer 在 Enterprise 套餐中提供自托管。
+- LangSmith、Langfuse 和 PromptLayer 都有免费云端套餐。付费前先用真实流量跑几周，看是否符合团队的工作方式。
+- Langfuse 核心采用 MIT 许可，可不限时间免费自托管；部分企业功能需要付费许可证。Langfuse Cloud 另有免费 Hobby 版（每月 50,000 单位、2 个用户），不是限时试用，但有额度上限。
+- 5 人团队使用 Langfuse Core 为每月 $29，超过 10 万单位的用量另计。LangSmith Plus 仅席位费就是每月 $195（$39 × 5），用量费另计。PromptLayer 每月 2,500 次请求内免费，超出可用每月 $49 的 Pro。
+- 不是。PromptLayer 以提示词版本管理为核心，配有日志和评估，没有开源版本。LangSmith 与 LangChain 生态紧密相关，Langfuse 提供可自托管的 MIT 核心。
+- 可以，但会增加成本和维护工作。短期并用的一个理由是迁移，例如在仍使用 Helicone 时同时向 Langfuse 发送数据。日常使用选一款即可。
+- 部分可以。Mintlify 于 2026 年 3 月收购 Helicone 并宣布进入维护模式，网站现称其隶属 Experiential Labs。2026-12-11 时，云端注册页显示注册已停用。现有用户仍有登录入口，Apache 2.0 代码可以自托管。
+- [LangSmith 价格 — LangChain](https://www.langchain.com/pricing) — 官方价格页；Developer/Plus 额度、每席位 $39、LSU 价格和追踪保留期的依据
+- [Helicone 价格](https://www.helicone.ai/pricing) — 官方价格页；套餐额度和 Experiential Labs 公告的依据
+- [Mintlify 收购 Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026 年 3 月 3 日公告，含维护模式说明
+- [Helicone GitHub 仓库](https://github.com/Helicone/helicone) — Apache 2.0 许可证与 Docker 自托管
+- [PromptLayer 价格](https://www.promptlayer.com/pricing) — 官方价格页；Free/Pro/Team 额度和仅 Enterprise 可自托管的依据
+- [Langfuse GitHub 仓库](https://github.com/langfuse/langfuse) — 源代码和许可证
+- 对比 LangSmith、Langfuse、Helicone、PromptLayer 的追踪、成本监控、自托管与价格。注意：Helicone 已易主，新用户注册已停用。
+- 可自动追踪 LangChain 和 LangGraph 的可观测性平台。免费 Developer 版（5,000 条追踪、1 席位）；Plus 每席位每月 $39 另加用量费。
+- LLM 可观测性与评估平台，MIT 核心可免费自托管。云端 Hobby 免费；Core 每月 $29。已被 ClickHouse 收购。
+- 基于代理的开源 LLM 可观测性工具。现属 Experiential Labs；云端注册已停用（2026-12-11 核查）。
+- 提示词版本管理、请求日志和评估。免费套餐（2,500 次请求、5 个用户）；Pro 每月 $49。自托管仅限 Enterprise。
+- Langfuse 核心采用 MIT 许可，可不限时间免费自托管；部分企业功能需要付费许可证。Langfuse Cloud 另有免费 Hobby 版（每月 50,000 单位、2 个用户），不是限时试用，但有额度上限。
+- 部分可以。Mintlify 于 2026 年 3 月收购 Helicone 并宣布进入维护模式，网站现称其隶属 Experiential Labs。2026-12-11 时，云端注册页显示注册已停用。现有用户仍有登录入口，Apache 2.0 代码可以自托管。
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: trazas, costos, autoalojamiento y precios. Helicone cambió de dueño y el registro está desactivado.
+- LangSmith encaja con equipos LangChain. El núcleo de Langfuse se autoaloja gratis. Helicone tiene nuevos dueños. PromptLayer une versiones de prompts y logs.
+- El núcleo de Langfuse se autoaloja gratis (MIT). LangSmith encaja con equipos LangChain. Helicone cambió de dueño y el registro está desactivado.
+- Helicone: nuevos dueños, registro desactivado
+- PromptLayer: versiones de prompts y logs
+- **LangSmith, Langfuse, Helicone y PromptLayer rastrean y registran las llamadas a LLM en producción y controlan su costo.** Elige LangSmith si desarrollas con LangChain, Langfuse si quieres autoalojar gratis un núcleo de código abierto y PromptLayer si lo principal es versionar prompts. Helicone aho
+- LangSmith Plus: $39/usuario/mes más consumo (LangChain Standard Units, $1.00 cada una); el plan Developer gratuito incluye 5,000 trazas base/mes y 1 usuario
+- Langfuse: núcleo con licencia MIT, gratis si lo autoalojas; algunas funciones empresariales requieren licencia. El plan Hobby gratuito en la nube cubre 50,000 unidades/mes para 2 usuarios
+- Helicone: parte de Experiential Labs, registro en la nube desactivado (revisado el 11/12/2026); el código es abierto bajo Apache 2.0
+- ClickHouse adquirió Langfuse (anunciado en enero de 2026); Mintlify adquirió Helicone en marzo de 2026 y ahora Helicone indica que es parte de Experiential Labs
+- LangSmith es el más integrado con LangChain y LangGraph: las trazas son automáticas si ya usas esos frameworks. El plan Plus cuesta $39/usuario/mes más consumo.
+- Langfuse permite autoalojar gratis todas las funciones principales bajo licencia MIT; elementos como registros de auditoría, RBAC por proyecto o gestión de retención requieren licencia Enterprise. El plan Hobby en la nube es gratis para 50,000 unidades/mes y 2 usuarios.
+- Helicone es un registrador basado en proxy. Mintlify lo adquirió en marzo de 2026 y anunció modo de mantenimiento; su sitio dice que ahora es parte de Experiential Labs y el registro en la nube está desactivado.
+- PromptLayer combina versionado de prompts, registro de solicitudes y evaluaciones. No tiene versión de código abierto y el autoalojamiento solo está en el plan Enterprise.
+- Los planes gratuitos en la nube tienen tope: 5,000 trazas base/mes en LangSmith, 50,000 unidades en Langfuse Hobby y 2,500 solicitudes en PromptLayer. Por encima, pagas o autoalojas.
+- Aviso: los enlaces a proveedores de esta página son enlaces de producto normales. PromptQuorum no tiene relación de afiliación con estos cuatro proveedores. PromptQuorum es nuestro propio producto.
+- **Comparamos las cuatro herramientas con cinco criterios para trazas en producción: esfuerzo de integración, autoalojamiento, frameworks compatibles, costo a escala y funciones de evaluación.** La comparación se basa en páginas de precios, documentación y anuncios de los proveedores, no en pruebas p
+- **[LangSmith](https://www.langchain.com/pricing) es la plataforma de observabilidad de LangChain: las trazas son automáticas en aplicaciones LangChain y LangGraph.** Fuera de ese ecosistema funciona mediante su SDK, pero la instrumentación la añades tú. Puedes empezar con el plan Developer gratuito 
+- Plan Developer gratuito: 1 usuario, hasta 5,000 trazas base/mes y luego pago por uso. Plan Plus: $39/usuario/mes, usuarios ilimitados, hasta 10,000 trazas base/mes incluidas y luego pago por uso. Productos como Engine, Fleet y Sandboxes se miden en LangChain Standard Units (LSU) a $1.00 cada una. La
+- Por consumo: trazas adicionales más LangChain Standard Units a $1.00
+- Las trazas excedentes y las LSU se suman a los $39 por usuario, así que con mucha carga el consumo puede costar más que las licencias. Estima el uso con un piloto antes de contratar Plus a escala.
+- Langfuse: autoaloja gratis la plataforma principal
+- **[Langfuse](https://langfuse.com/pricing) es una plataforma de código abierto cuyas funciones principales tienen licencia MIT y se pueden autoalojar gratis.** ClickHouse anunció en enero de 2026 la adquisición de Langfuse; según el anuncio, el núcleo sigue bajo MIT, el autoalojamiento continúa y La
+- Autoalojado (código abierto): gratis, licencia MIT, con trazas, gestión de prompts, evaluaciones y SSO empresarial. Cloud Hobby: gratis, 50,000 unidades/mes, 2 usuarios, 30 días de acceso a datos. Cloud Core: $29/mes, 100,000 unidades/mes incluidas, usuarios ilimitados, 90 días, $8 por cada 100,000 
+- Langfuse ofrece integraciones con OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama y Amazon Bedrock, además de OpenTelemetry. Para evaluar tiene datasets, experimentos, evaluadores LLM-as-judge y anotación humana.
+- Núcleo autoalojado: licencia MIT, gratis; algunas funciones empresariales requieren licencia
+- Integraciones: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Adquirido por ClickHouse (anunciado en enero de 2026)
+- Datasets, experimentos y evaluadores LLM-as-judge forman parte de la versión autoalojada gratuita. En lugar de una suscripción, asumes la infraestructura y la operación.
+- Helicone: nuevos dueños, registro desactivado
+- **[Helicone](https://www.helicone.ai/pricing) es una herramienta de observabilidad basada en proxy, pero revisa su situación antes de elegirla: su página de registro en la nube indica que los registros están desactivados (revisado el 11/12/2026).** [Mintlify anunció el 3 de marzo de 2026](https://ww
+- La página de precios sigue mostrando estos planes. Hobby (gratis): 10,000 solicitudes/mes, 1 GB, 7 días de retención, 1 usuario. Pro: $79/mes, usuarios ilimitados, 1 mes de retención. Team: $799/mes, SOC-2 y HIPAA, 3 meses de retención. Enterprise: precio a medida, despliegue local, SSO SAML. Confir
+- Técnicamente, apuntas la URL base de tu API a Helicone y añades un encabezado, sin envoltorio SDK. El [código en GitHub](https://github.com/Helicone/helicone) tiene licencia Apache 2.0 y se puede autoalojar con Docker. Si necesitas un nuevo servicio gestionado, mira Langfuse, LangSmith o PromptLayer
+- Basado en proxy: cambia la URL base y añade un encabezado, sin SDK
+- Código abierto (Apache 2.0), autoalojamiento con Docker
+- Registro en la nube desactivado (revisado el 11/12/2026); adquirido por Mintlify en marzo de 2026, ahora parte de Experiential Labs
+- Exporta los datos que necesites conservar, pregunta al proveedor por la hoja de ruta y el tratamiento de datos con el nuevo dueño y prueba en paralelo una segunda opción de trazas antes de tener que migrar.
+- PromptLayer: versiones de prompts y logs
+- **[PromptLayer](https://www.promptlayer.com/pricing) se centra en el versionado de prompts, con registro de solicitudes y evaluaciones.** Se conecta mediante sus SDK y OpenTelemetry. El plan gratuito cubre 2,500 solicitudes/mes.
+- Contrapartida: no hay versión de código abierto y el autoalojamiento solo se ofrece en Enterprise. Encaja en equipos que quieren que personas no técnicas editen y versionen prompts y vean las solicitudes en un solo lugar.
+- Sin versión de código abierto; autoalojamiento solo en Enterprise
+- Se conecta mediante sus SDK y OpenTelemetry
+- **Ninguna herramienta gana en todos los criterios. LangSmith es la más integrada con LangChain; Langfuse ofrece un núcleo autoalojable gratis; PromptLayer prioriza el versionado de prompts; Helicone interesa sobre todo si ya lo usas o quieres autoalojar su código.**
+- Todos los planes gratuitos en la nube tienen un tope. Autoalojar Langfuse o Helicone elimina la cuota del proveedor, pero sigues pagando servidores y tiempo de operación.
+- Núcleo MIT, gratis si lo autoalojas, con muchas integraciones.
+- Equipos que ya usan Helicone → planifica el siguiente paso
+- Tiene nuevo dueño y el registro en la nube está desactivado. Consulta la hoja de ruta con el proveedor o prueba una alternativa.
+- Equipos que priorizan el versionado de prompts → PromptLayer
+- Versiones de prompts, logs y evaluaciones en un lugar, si no necesitas código abierto.
+- Si no usas LangChain/LangGraph, evalúa también Langfuse. Funciona con muchos frameworks sin exigir LangChain.
+- Subestimar los cargos por consumo en LangSmith Plus
+- El precio de $39 por usuario no incluye las trazas excedentes ni las LangChain Standard Units, que con mucho volumen pueden superar el costo de las licencias.
+- Elegir Helicone para un proyecto nuevo sin revisar su situación
+- Comparativas antiguas aún hablan de un registro rápido. El producto cambió de dueño dos veces en 2026 y su página de registro en la nube indica que está desactivado.
+- Revisa el sitio del proveedor antes de planificar con él. Para un nuevo servicio gestionado, empieza con Langfuse, LangSmith o PromptLayer.
+- Revisa tu framework principal: LangChain/LangGraph → trazas automáticas con LangSmith; cualquier otro → compara Langfuse y PromptLayer.
+- Decide pronto sobre el autoalojamiento. Langfuse y Helicone publican código abierto que puedes operar; LangSmith y PromptLayer lo ofrecen en planes Enterprise.
+- LangSmith, Langfuse y PromptLayer tienen planes gratuitos en la nube. Pasa tráfico real durante unas semanas antes de pagar para ver si encaja con tu equipo.
+- El núcleo de Langfuse tiene licencia MIT y se puede autoalojar gratis sin límite de tiempo; algunas funciones empresariales requieren licencia de pago. Langfuse Cloud también tiene un plan Hobby gratuito (50,000 unidades/mes, 2 usuarios) que no es una prueba temporal, aunque tiene tope.
+- Un equipo de 5 personas paga $29/mes en Langfuse Core, más el consumo por encima de 100,000 unidades. En LangSmith Plus paga $195/mes en usuarios ($39 × 5) antes del consumo. PromptLayer es gratis hasta 2,500 solicitudes/mes y luego Pro cuesta $49/mes.
+- No. PromptLayer se centra en versionar prompts, con logs y evaluaciones, y no tiene versión de código abierto. LangSmith está muy ligado al ecosistema LangChain y Langfuse ofrece un núcleo MIT que puedes autoalojar.
+- Sí, pero suma costo y mantenimiento. Un motivo para tener dos un tiempo es una migración, por ejemplo enviar tráfico a Langfuse mientras aún usas Helicone. Para el día a día, elige una.
+- ¿Sigue disponible Helicone en 2026?
+- En parte. Mintlify adquirió Helicone en marzo de 2026 y anunció modo de mantenimiento; el sitio dice ahora que es parte de Experiential Labs. El 11/12/2026 la página de registro en la nube indicaba que los registros están desactivados. Los usuarios existentes aún pueden iniciar sesión y el código Ap
+- [Precios de LangSmith — LangChain](https://www.langchain.com/pricing) — página oficial; base de los límites Developer/Plus, $39 por usuario, precio LSU y retención
+- [Precios de Helicone](https://www.helicone.ai/pricing) — página oficial; base de los límites de los planes y del aviso sobre Experiential Labs
+- [Mintlify adquiere Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — anuncio del 3 de marzo de 2026, incluido el modo de mantenimiento
+- [Repositorio de Helicone en GitHub](https://github.com/Helicone/helicone) — licencia Apache 2.0 y autoalojamiento con Docker
+- [Precios de PromptLayer](https://www.promptlayer.com/pricing) — página oficial; base de los límites Free/Pro/Team y del autoalojamiento solo en Enterprise
+- [Repositorio de Langfuse en GitHub](https://github.com/langfuse/langfuse) — código fuente y licencia
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: trazas, costos, autoalojamiento y precios. Helicone cambió de dueño y el registro está desactivado.
+- Plataforma de observabilidad con trazas automáticas para LangChain y LangGraph. Plan Developer gratuito (5,000 trazas, 1 usuario); Plus $39/usuario/mes más consumo.
+- Plataforma de observabilidad y evaluación de LLM con núcleo MIT autoalojable gratis. Hobby en la nube gratis; Core $29/mes. Adquirida por ClickHouse.
+- Herramienta de observabilidad de código abierto basada en proxy. Parte de Experiential Labs; registro en la nube desactivado (revisado el 11/12/2026).
+- Versionado de prompts, registro de solicitudes y evaluaciones. Plan gratuito (2,500 solicitudes, 5 usuarios); Pro $49/mes. Autoalojamiento solo en Enterprise.
+- El núcleo de Langfuse tiene licencia MIT y se puede autoalojar gratis sin límite de tiempo; algunas funciones empresariales requieren licencia de pago. Langfuse Cloud también tiene un plan Hobby gratuito (50,000 unidades/mes, 2 usuarios) que no es una prueba temporal, aunque tiene tope.
+- ¿Sigue disponible Helicone en 2026?
+- En parte. Mintlify adquirió Helicone en marzo de 2026 y anunció modo de mantenimiento; el sitio dice ahora que es parte de Experiential Labs. El 11/12/2026 la página de registro en la nube indicaba que los registros están desactivados. Los usuarios existentes aún pueden iniciar sesión y el código Ap
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, custos, self-hosting e preços. A Helicone mudou de dono e novos cadastros estão desativados.
+- LangSmith combina com equipes LangChain. O núcleo do Langfuse roda de graça no seu servidor. A Helicone tem novos donos. PromptLayer une versões de prompt e logs.
+- O núcleo do Langfuse é gratuito em self-hosting (MIT). LangSmith combina com equipes LangChain. A Helicone mudou de dono e novos cadastros estão desativados.
+- Helicone: novos donos, cadastro desativado
+- PromptLayer: versões de prompt e logs
+- **LangSmith, Langfuse, Helicone e PromptLayer rastreiam e registram chamadas de LLM em produção e monitoram o custo.** Escolha LangSmith se você desenvolve com LangChain, Langfuse se quer hospedar de graça um núcleo open source e PromptLayer se o principal é versionar prompts. A Helicone agora perte
+- LangSmith Plus: US$ 39/usuário/mês mais consumo (LangChain Standard Units, US$ 1,00 cada); o plano Developer gratuito inclui 5 mil traces base/mês e 1 usuário
+- Langfuse: núcleo sob licença MIT, gratuito em self-hosting; alguns recursos corporativos exigem licença. O plano Hobby gratuito na nuvem cobre 50 mil unidades/mês para 2 usuários
+- Helicone: parte da Experiential Labs, cadastro na nuvem desativado (verificado em 11/12/2026); o código é open source sob Apache 2.0
+- A ClickHouse adquiriu a Langfuse (anúncio de janeiro de 2026); a Mintlify adquiriu a Helicone em março de 2026, e a Helicone agora informa fazer parte da Experiential Labs
+- O LangSmith é o mais integrado ao LangChain e ao LangGraph: o tracing é automático se você já usa esses frameworks. O plano Plus custa US$ 39/usuário/mês mais consumo.
+- No Langfuse, você hospeda de graça todos os recursos principais sob licença MIT; itens como logs de auditoria, RBAC por projeto ou gestão de retenção exigem licença Enterprise. O plano Hobby na nuvem é gratuito para 50 mil unidades/mês e 2 usuários.
+- A Helicone é um logger baseado em proxy. A Mintlify a adquiriu em março de 2026 e anunciou modo de manutenção; o site informa que agora faz parte da Experiential Labs, e o cadastro na nuvem está desativado.
+- O PromptLayer combina versionamento de prompts, registro de requisições e avaliações. Não há versão open source, e o self-hosting só existe no plano Enterprise.
+- Os planos gratuitos na nuvem têm limite: 5 mil traces base/mês no LangSmith, 50 mil unidades no Langfuse Hobby e 2,5 mil requisições no PromptLayer. Acima disso, você paga ou hospeda por conta própria.
+- Transparência: os links de fornecedores nesta página são links comuns de produto. A PromptQuorum não tem relação de afiliado com esses quatro fornecedores. PromptQuorum é nosso próprio produto.
+- **Comparamos as quatro ferramentas em cinco critérios de tracing em produção: esforço de integração, self-hosting, frameworks suportados, custo em escala e recursos de avaliação.** A comparação se baseia em páginas de preços, documentação e anúncios dos fornecedores, não em testes práticos próprios.
+- **O [LangSmith](https://www.langchain.com/pricing) é a plataforma de observabilidade da LangChain: o tracing é automático em aplicações LangChain e LangGraph.** Fora desse ecossistema, ele funciona pelo SDK, mas a instrumentação fica por sua conta. Você pode começar no plano Developer gratuito com 5
+- Plano Developer gratuito: 1 usuário, até 5 mil traces base/mês, depois pagamento por uso. Plano Plus: US$ 39/usuário/mês, usuários ilimitados, até 10 mil traces base/mês incluídos, depois por uso. Produtos como Engine, Fleet e Sandboxes são medidos em LangChain Standard Units (LSU) a US$ 1,00 cada. 
+- Por consumo: traces excedentes mais LangChain Standard Units a US$ 1,00
+- Traces excedentes e LSU somam-se aos US$ 39 por usuário; com carga alta, o consumo pode custar mais que as licenças. Estime o uso em um piloto antes de adotar o Plus em escala.
+- Langfuse: núcleo da plataforma grátis em self-hosting
+- **O [Langfuse](https://langfuse.com/pricing) é uma plataforma open source cujos recursos principais têm licença MIT e podem ser hospedados de graça.** A ClickHouse anunciou em janeiro de 2026 a aquisição da Langfuse; segundo o anúncio, o núcleo continua sob MIT, o self-hosting continua e o Langfuse 
+- Self-hosted (open source): grátis, licença MIT, com tracing, gestão de prompts, avaliações e SSO corporativo. Cloud Hobby: grátis, 50 mil unidades/mês, 2 usuários, 30 dias de acesso aos dados. Cloud Core: US$ 29/mês, 100 mil unidades/mês incluídas, usuários ilimitados, 90 dias, US$ 8 a cada 100 mil 
+- O Langfuse lista integrações com OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama e Amazon Bedrock, além de OpenTelemetry. Para avaliação há datasets, experimentos, avaliadores LLM-as-judge e anotação humana.
+- Núcleo self-hosted: licença MIT, grátis; alguns recursos corporativos exigem licença
+- Integrações: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Adquirido pela ClickHouse (anúncio de janeiro de 2026)
+- Datasets, experimentos e avaliadores LLM-as-judge fazem parte da versão self-hosted gratuita. Em vez de assinatura, você arca com infraestrutura e operação.
+- Helicone: novos donos, cadastro desativado
+- **A [Helicone](https://www.helicone.ai/pricing) é uma ferramenta de observabilidade baseada em proxy, mas verifique a situação antes de escolher: a página de cadastro na nuvem informa que os cadastros estão desativados (verificado em 11/12/2026).** A [Mintlify anunciou em 3 de março de 2026](https:/
+- A página de preços ainda lista estes planos. Hobby (grátis): 10 mil requisições/mês, 1 GB, 7 dias de retenção, 1 usuário. Pro: US$ 79/mês, usuários ilimitados, 1 mês de retenção. Team: US$ 799/mês, SOC-2 e HIPAA, 3 meses de retenção. Enterprise: preço sob consulta, implantação on-premises, SSO SAML.
+- Tecnicamente, você aponta a URL base da API para a Helicone e adiciona um cabeçalho, sem wrapper de SDK. O [código no GitHub](https://github.com/Helicone/helicone) usa licença Apache 2.0 e pode ser hospedado com Docker. Se precisa de um novo serviço gerenciado, veja Langfuse, LangSmith ou PromptLaye
+- Baseada em proxy: troque a URL base e adicione um cabeçalho, sem SDK
+- Open source (Apache 2.0), self-hosting com Docker
+- Cadastro na nuvem desativado (verificado em 11/12/2026); adquirida pela Mintlify em março de 2026, agora parte da Experiential Labs
+- Exporte os dados que precisa guardar, pergunte ao fornecedor sobre o roadmap e o tratamento de dados com o novo dono e teste em paralelo uma segunda opção de tracing antes de ser obrigado a migrar.
+- PromptLayer: versões de prompt e logs
+- **O [PromptLayer](https://www.promptlayer.com/pricing) tem como foco o versionamento de prompts, com registro de requisições e avaliações.** A conexão é feita pelos SDKs próprios e por OpenTelemetry. O plano gratuito cobre 2,5 mil requisições/mês.
+- Contrapartida: não há versão open source, e o self-hosting só é oferecido no Enterprise. Serve a equipes em que pessoas não técnicas editam e versionam prompts e veem as requisições no mesmo lugar.
+- Sem versão open source; self-hosting só no Enterprise
+- Conexão pelos SDKs próprios e OpenTelemetry
+- **Nenhuma ferramenta vence em todos os critérios. LangSmith é a mais integrada ao LangChain; Langfuse oferece um núcleo gratuito em self-hosting; PromptLayer prioriza o versionamento de prompts; Helicone interessa principalmente a quem já usa ou quer hospedar o código.**
+- Todo plano gratuito na nuvem tem um teto. Hospedar Langfuse ou Helicone elimina a mensalidade do fornecedor, mas servidores e tempo de operação continuam custando.
+- Núcleo MIT, grátis em self-hosting, com muitas integrações.
+- Equipes que já usam Helicone → planeje o próximo passo
+- Há um novo dono e o cadastro na nuvem está desativado. Confirme o roadmap com o fornecedor ou teste uma alternativa.
+- Equipes que priorizam versionamento de prompts → PromptLayer
+- Versões de prompt, logs e avaliações em um só lugar, se você não precisa de open source.
+- Se você não usa LangChain/LangGraph, avalie também o Langfuse. Ele funciona com muitos frameworks sem exigir LangChain.
+- Subestimar as cobranças por consumo no LangSmith Plus
+- O preço de US$ 39 por usuário não inclui traces excedentes nem LangChain Standard Units, que em alto volume podem superar o custo das licenças.
+- Escolher a Helicone para um projeto novo sem verificar a situação
+- Comparativos antigos ainda falam em cadastro rápido. O produto mudou de dono duas vezes em 2026 e a página de cadastro na nuvem informa que ele está desativado.
+- Confira o site do fornecedor antes de planejar com ele. Para um novo serviço gerenciado, comece por Langfuse, LangSmith ou PromptLayer.
+- Verifique seu framework principal: LangChain/LangGraph → tracing automático com LangSmith; qualquer outro → compare Langfuse e PromptLayer.
+- Decida cedo sobre self-hosting. Langfuse e Helicone publicam código open source que você pode operar; LangSmith e PromptLayer oferecem self-hosting em planos Enterprise.
+- LangSmith, Langfuse e PromptLayer têm planos gratuitos na nuvem. Passe tráfego real por algumas semanas antes de pagar, para ver se combina com sua equipe.
+- O núcleo do Langfuse tem licença MIT e pode ser hospedado de graça sem limite de tempo; alguns recursos corporativos exigem licença paga. O Langfuse Cloud também tem um plano Hobby gratuito (50 mil unidades/mês, 2 usuários) que não é um teste temporário, mas tem limite.
+- Uma equipe de 5 pessoas paga US$ 29/mês no Langfuse Core, mais o consumo acima de 100 mil unidades. No LangSmith Plus, são US$ 195/mês em licenças (US$ 39 × 5) antes do consumo. O PromptLayer é gratuito até 2,5 mil requisições/mês; depois, o Pro custa US$ 49/mês.
+- Não. O PromptLayer foca em versionar prompts, com logs e avaliações, e não tem versão open source. O LangSmith é muito ligado ao ecossistema LangChain, e o Langfuse oferece um núcleo MIT que você pode hospedar.
+- Sim, mas isso aumenta custo e manutenção. Um motivo para manter duas por um tempo é a migração, por exemplo enviar tráfego ao Langfuse enquanto ainda usa a Helicone. No dia a dia, escolha uma.
+- A Helicone ainda está disponível em 2026?
+- Em parte. A Mintlify adquiriu a Helicone em março de 2026 e anunciou modo de manutenção; o site agora informa que ela faz parte da Experiential Labs. Em 11/12/2026, a página de cadastro na nuvem informava que os cadastros estão desativados. Usuários existentes ainda podem entrar, e o código Apache 2
+- [Preços do LangSmith — LangChain](https://www.langchain.com/pricing) — página oficial; base dos limites Developer/Plus, US$ 39 por usuário, preço da LSU e retenção
+- [Preços da Helicone](https://www.helicone.ai/pricing) — página oficial; base dos limites dos planos e do aviso sobre a Experiential Labs
+- [Mintlify adquire a Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — anúncio de 3 de março de 2026, incluindo o modo de manutenção
+- [Repositório da Helicone no GitHub](https://github.com/Helicone/helicone) — licença Apache 2.0 e self-hosting com Docker
+- [Preços do PromptLayer](https://www.promptlayer.com/pricing) — página oficial; base dos limites Free/Pro/Team e do self-hosting só no Enterprise
+- [Repositório do Langfuse no GitHub](https://github.com/langfuse/langfuse) — código-fonte e licença
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, custos, self-hosting e preços. A Helicone mudou de dono e novos cadastros estão desativados.
+- Plataforma de observabilidade com tracing automático para LangChain e LangGraph. Plano Developer gratuito (5 mil traces, 1 usuário); Plus US$ 39/usuário/mês mais consumo.
+- Plataforma de observabilidade e avaliação de LLM com núcleo MIT gratuito em self-hosting. Hobby na nuvem grátis; Core US$ 29/mês. Adquirida pela ClickHouse.
+- Ferramenta open source de observabilidade baseada em proxy. Parte da Experiential Labs; cadastro na nuvem desativado (verificado em 11/12/2026).
+- Versionamento de prompts, registro de requisições e avaliações. Plano gratuito (2,5 mil requisições, 5 usuários); Pro US$ 49/mês. Self-hosting só no Enterprise.
+- O núcleo do Langfuse tem licença MIT e pode ser hospedado de graça sem limite de tempo; alguns recursos corporativos exigem licença paga. O Langfuse Cloud também tem um plano Hobby gratuito (50 mil unidades/mês, 2 usuários) que não é um teste temporário, mas tem limite.
+- A Helicone ainda está disponível em 2026?
+- Em parte. A Mintlify adquiriu a Helicone em março de 2026 e anunciou modo de manutenção; o site agora informa que ela faz parte da Experiential Labs. Em 11/12/2026, a página de cadastro na nuvem informava que os cadastros estão desativados. Usuários existentes ainda podem entrar, e o código Apache 2
+- مقارنة LangSmith وLangfuse وHelicone وPromptLayer: التتبع والتكلفة والاستضافة الذاتية والأسعار. تغيّر مالك Helicone والتسجيل الجديد متوقف.
+- LangSmith يناسب فرق LangChain. نواة Langfuse تُستضاف ذاتياً مجاناً. Helicone له مالك جديد. PromptLayer يجمع إصدارات الـ prompts والسجلات.
+- نواة Langfuse تُستضاف ذاتياً مجاناً (MIT). LangSmith يناسب فرق LangChain. تغيّر مالك Helicone والتسجيل الجديد متوقف.
+- Helicone: مالك جديد والتسجيل متوقف
+- PromptLayer: إصدارات الـ prompts مع السجلات
+- **تتتبع LangSmith وLangfuse وHelicone وPromptLayer استدعاءات LLM في بيئة الإنتاج وتسجلها وتراقب تكلفتها.** اختر LangSmith إذا كنت تبني على LangChain، وLangfuse إذا أردت استضافة نواة مفتوحة المصدر ذاتياً ومجاناً، وPromptLayer إذا كانت إدارة إصدارات الـ prompts أولويتك. أصبحت Helicone تابعة لـ Experie
+- LangSmith Plus: ‏39$ لكل مقعد شهرياً إضافة إلى الدفع حسب الاستخدام (وحدات LangChain Standard Units بسعر 1.00$)؛ وتشمل خطة Developer المجانية 5,000 تتبع أساسي شهرياً ومقعداً واحداً
+- Langfuse: النواة برخصة MIT وتُستضاف ذاتياً مجاناً؛ بعض ميزات المؤسسات تتطلب ترخيصاً. خطة Hobby السحابية المجانية تشمل 50,000 وحدة شهرياً لمستخدمَين
+- Helicone: تابعة لـ Experiential Labs والتسجيل السحابي معطّل (تم التحقق في 11-12-2026)؛ الشيفرة مفتوحة المصدر برخصة Apache 2.0
+- استحوذت ClickHouse على Langfuse (أُعلن في يناير 2026)؛ واستحوذت Mintlify على Helicone في مارس 2026، وتذكر Helicone الآن أنها جزء من Experiential Labs
+- LangSmith هو الأعمق تكاملاً مع LangChain وLangGraph: التتبع تلقائي إذا كنت تبني بهما. خطة Plus بسعر 39$ لكل مقعد شهرياً إضافة إلى تكلفة الاستخدام.
+- يتيح Langfuse استضافة كل الميزات الأساسية ذاتياً ومجاناً برخصة MIT؛ أما سجلات التدقيق وRBAC على مستوى المشروع وإدارة الاحتفاظ بالبيانات فتتطلب ترخيص Enterprise. خطة Hobby السحابية مجانية حتى 50,000 وحدة شهرياً ومستخدمَين.
+- Helicone أداة تسجيل تعمل كوكيل (proxy). استحوذت عليها Mintlify في مارس 2026 وأعلنت وضع الصيانة؛ ويذكر موقعها أنها أصبحت جزءاً من Experiential Labs، والتسجيل السحابي معطّل.
+- يجمع PromptLayer بين إدارة إصدارات الـ prompts وتسجيل الطلبات والتقييمات. ليست له نسخة مفتوحة المصدر، والاستضافة الذاتية في خطة Enterprise فقط.
+- للخطط السحابية المجانية حدود: 5,000 تتبع أساسي شهرياً في LangSmith، و50,000 وحدة في Langfuse Hobby، و2,500 طلب في PromptLayer. بعد ذلك تدفع أو تستضيف ذاتياً.
+- إفصاح: روابط المورّدين في هذه الصفحة روابط منتجات عادية. لا تربط PromptQuorum علاقة تسويق بالعمولة بهؤلاء المورّدين الأربعة. PromptQuorum منتجنا الخاص.
+- **نقارن الأدوات الأربع بخمسة معايير للتتبع في الإنتاج: جهد التكامل، والاستضافة الذاتية، وتغطية أطر العمل، والتكلفة عند التوسع، وميزات التقييم.** تستند المقارنة إلى صفحات الأسعار والوثائق وإعلانات المورّدين، لا إلى اختبارات عملية أجريناها.
+- **[LangSmith](https://www.langchain.com/pricing) منصة المراقبة التابعة لـ LangChain: التتبع تلقائي لتطبيقات LangChain وLangGraph.** خارج هذه المنظومة يعمل عبر الـ SDK، لكن إضافة أدوات التتبع تقع عليك. يمكنك البدء بخطة Developer المجانية مع 5,000 تتبع أساسي شهرياً.
+- خطة Developer المجانية: مقعد واحد، حتى 5,000 تتبع أساسي شهرياً ثم الدفع حسب الاستخدام. خطة Plus: ‏39$ لكل مقعد شهرياً، مقاعد غير محدودة، حتى 10,000 تتبع أساسي ضمن الخطة ثم حسب الاستخدام. تُحتسب منتجات مثل Engine وFleet وSandboxes بوحدات LangChain Standard Units (LSU) بسعر 1.00$ للوحدة. تُحفظ التتبعا
+- حسب الاستخدام: التتبعات الزائدة إضافة إلى وحدات LangChain Standard Units بسعر 1.00$
+- تُضاف التتبعات الزائدة ووحدات LSU إلى سعر المقعد البالغ 39$، وقد تتجاوز تكلفة الاستخدام تكلفة المقاعد عند الحمل الكبير. قدّر الاستهلاك بتجربة محدودة قبل التوسع في Plus.
+- Langfuse: استضافة ذاتية مجانية للمنصة الأساسية
+- **[Langfuse](https://langfuse.com/pricing) منصة مفتوحة المصدر ميزاتها الأساسية برخصة MIT ويمكن استضافتها ذاتياً مجاناً.** أعلنت ClickHouse في يناير 2026 استحواذها على Langfuse؛ ويذكر الإعلان أن النواة تبقى برخصة MIT وأن الاستضافة الذاتية مستمرة وأن Langfuse Cloud يواصل العمل. يمكنك الاستضافة ذاتياً 
+- الاستضافة الذاتية (مفتوحة المصدر): مجانية برخصة MIT، وتشمل التتبع وإدارة الـ prompts والتقييمات وSSO للمؤسسات. Cloud Hobby: مجانية، 50,000 وحدة شهرياً، مستخدمان، الوصول إلى البيانات 30 يوماً. Cloud Core: ‏29$ شهرياً، 100,000 وحدة ضمن الخطة، مستخدمون بلا حد، 90 يوماً، و8$ لكل 100,000 وحدة إضافية. Clo
+- يذكر Langfuse تكاملات مع OpenAI SDK وLangChain وLlamaIndex وHaystack وLiteLLM وVercel AI SDK وOllama وAmazon Bedrock، إضافة إلى OpenTelemetry. وللتقييم يوفر مجموعات البيانات والتجارب ومقيّمات LLM-as-judge والتعليق البشري.
+- النواة ذاتية الاستضافة: رخصة MIT ومجانية؛ بعض ميزات المؤسسات بترخيص
+- التكاملات: OpenAI SDK وLangChain وLlamaIndex وHaystack وLiteLLM وVercel AI SDK وOllama وAmazon Bedrock
+- استحوذت عليه ClickHouse (أُعلن في يناير 2026)
+- مجموعات البيانات والتجارب ومقيّمات LLM-as-judge جزء من النسخة المجانية ذاتية الاستضافة. بدلاً من الاشتراك تتحمل البنية التحتية والتشغيل.
+- Helicone: مالك جديد والتسجيل متوقف
+- **[Helicone](https://www.helicone.ai/pricing) أداة مراقبة تعمل كوكيل، لكن تحقق من وضعها قبل اختيارها: تُظهر صفحة التسجيل السحابي أن التسجيل معطّل (تم التحقق في 11-12-2026).** [أعلنت Mintlify في 3 مارس 2026](https://www.mintlify.com/blog/mintlify-acquires-helicone) استحواذها على Helicone وتشغيلها في 
+- لا تزال صفحة الأسعار تعرض هذه الخطط. Hobby (مجانية): 10,000 طلب شهرياً، 1 GB تخزين، احتفاظ 7 أيام، مقعد واحد. Pro: ‏79$ شهرياً، مقاعد غير محدودة، احتفاظ شهر. Team: ‏799$ شهرياً، SOC-2 وHIPAA، احتفاظ 3 أشهر. Enterprise: سعر مخصص، نشر داخلي، SAML SSO. تأكد من المورّد مما هو متاح لك قبل التخطيط على أسا
+- تقنياً، توجّه عنوان URL الأساسي لواجهة API إلى Helicone وتضيف ترويسة، دون الحاجة إلى غلاف SDK. [الشيفرة على GitHub](https://github.com/Helicone/helicone) برخصة Apache 2.0 ويمكن استضافتها ذاتياً عبر Docker. إذا احتجت خدمة مُدارة جديدة فانظر في Langfuse أو LangSmith أو PromptLayer.
+- تعمل كوكيل: غيّر عنوان URL الأساسي وأضف ترويسة، دون غلاف SDK
+- مفتوحة المصدر (Apache 2.0) مع استضافة ذاتية عبر Docker
+- التسجيل السحابي معطّل (تم التحقق في 11-12-2026)؛ استحوذت عليها Mintlify في مارس 2026 وهي الآن جزء من Experiential Labs
+- هل تستخدم Helicone بالفعل؟
+- صدّر البيانات التي تحتاج إلى حفظها، واسأل المورّد عن خارطة الطريق ومعالجة البيانات لدى المالك الجديد، وجرّب خيار تتبع ثانياً بالتوازي قبل أن تضطر إلى الانتقال.
+- PromptLayer: إصدارات الـ prompts مع السجلات
+- **يركّز [PromptLayer](https://www.promptlayer.com/pricing) على إدارة إصدارات الـ prompts، مع تسجيل الطلبات والتقييمات.** يتصل عبر الـ SDK الخاص به وعبر OpenTelemetry. تشمل الخطة المجانية 2,500 طلب شهرياً.
+- المقابل: لا توجد نسخة مفتوحة المصدر، والاستضافة الذاتية في خطة Enterprise فقط. يناسب الفرق التي تريد أن يعدّل غير المهندسين الـ prompts ويديروا إصداراتها ويروا الطلبات المرتبطة في مكان واحد.
+- لا نسخة مفتوحة المصدر؛ الاستضافة الذاتية في Enterprise فقط
+- يتصل عبر الـ SDK الخاص به وOpenTelemetry
+- **لا تتفوق أداة في كل المعايير. LangSmith الأعمق تكاملاً مع LangChain؛ وLangfuse يوفر نواة مجانية ذاتية الاستضافة؛ وPromptLayer يقدّم إدارة الإصدارات؛ وHelicone تهم أساساً من يستخدمها أو يريد استضافة شيفرتها.**
+- لكل خطة سحابية مجانية هنا سقف. الاستضافة الذاتية لـ Langfuse أو Helicone تلغي رسوم المورّد، لكنك تدفع ثمن الخوادم ووقت التشغيل.
+- نواة برخصة MIT، مجانية عند الاستضافة الذاتية، مع تكاملات كثيرة.
+- فرق تستخدم Helicone حالياً ← خططوا للخطوة التالية
+- تغيّر المالك والتسجيل السحابي معطّل. تأكد من خارطة الطريق مع المورّد أو جرّب بديلاً.
+- فرق تقدّم إدارة إصدارات الـ prompts ← PromptLayer
+- الإصدارات والسجلات والتقييمات في مكان واحد، إذا لم تكن بحاجة إلى مصدر مفتوح.
+- إذا لم تكن تستخدم LangChain/LangGraph فقيّم Langfuse أيضاً. يعمل مع أطر كثيرة دون اشتراط LangChain.
+- التقليل من تقدير رسوم الاستخدام في LangSmith Plus
+- سعر 39$ للمقعد لا يشمل التتبعات الزائدة ولا وحدات LangChain Standard Units، وقد تتجاوز تكلفتها تكلفة المقاعد عند الأحجام الكبيرة.
+- اختيار Helicone لمشروع جديد دون التحقق من وضعها
+- ما زالت مقارنات قديمة تصف تسجيلاً سريعاً. تغيّر مالك المنتج مرتين في 2026 وتُظهر صفحة التسجيل السحابي أن التسجيل معطّل.
+- تحقق من موقع المورّد قبل التخطيط عليها. لإعداد مُدار جديد ابدأ بـ Langfuse أو LangSmith أو PromptLayer.
+- تحقق من إطار عملك الأساسي: LangChain/LangGraph ← تتبع تلقائي مع LangSmith؛ غير ذلك ← قارن Langfuse وPromptLayer.
+- قرر مبكراً بشأن الاستضافة الذاتية. تنشر Langfuse وHelicone شيفرة مفتوحة يمكنك تشغيلها؛ ويقدمها LangSmith وPromptLayer في خطط Enterprise.
+- لدى LangSmith وLangfuse وPromptLayer خطط سحابية مجانية. مرّر حركة حقيقية عبر إحداها لأسابيع قبل الدفع لتعرف هل تناسب فريقك.
+- نواة Langfuse برخصة MIT ويمكن استضافتها ذاتياً مجاناً دون حد زمني؛ وبعض ميزات المؤسسات تتطلب ترخيصاً مدفوعاً. ولدى Langfuse Cloud خطة Hobby مجانية (50,000 وحدة شهرياً ومستخدمان) ليست تجربة مؤقتة لكنها محدودة.
+- يدفع فريق من 5 أشخاص 29$ شهرياً في Langfuse Core، إضافة إلى ما يتجاوز 100,000 وحدة. وفي LangSmith Plus تبلغ المقاعد 195$ شهرياً (39$ × 5) قبل تكلفة الاستخدام. PromptLayer مجاني حتى 2,500 طلب شهرياً، ثم خطة Pro بـ 49$ شهرياً.
+- لا. يركّز PromptLayer على إصدارات الـ prompts مع السجلات والتقييمات، وليست له نسخة مفتوحة المصدر. يرتبط LangSmith ارتباطاً وثيقاً بمنظومة LangChain، ويوفر Langfuse نواة برخصة MIT يمكنك استضافتها.
+- نعم، لكنه يزيد التكلفة والصيانة. من أسباب تشغيل أداتين لفترة هو الانتقال، مثل إرسال البيانات إلى Langfuse بالتوازي مع Helicone. وللعمل اليومي اختر واحدة.
+- هل ما زالت Helicone متاحة في 2026؟
+- جزئياً. استحوذت Mintlify على Helicone في مارس 2026 وأعلنت وضع الصيانة، ويذكر الموقع الآن أنها جزء من Experiential Labs. في 11-12-2026 أظهرت صفحة التسجيل السحابي أن التسجيل معطّل. ولا يزال بإمكان المستخدمين الحاليين تسجيل الدخول، ويمكن استضافة الشيفرة برخصة Apache 2.0 ذاتياً.
+- [أسعار LangSmith — LangChain](https://www.langchain.com/pricing) — صفحة الأسعار الرسمية؛ أساس حدود Developer/Plus وسعر المقعد 39$ وسعر LSU ومدة الاحتفاظ
+- [أسعار Helicone](https://www.helicone.ai/pricing) — الصفحة الرسمية؛ أساس حدود الخطط وإشعار Experiential Labs
+- [استحواذ Mintlify على Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — إعلان 3 مارس 2026 ويشمل وضع الصيانة
+- [مستودع Helicone على GitHub](https://github.com/Helicone/helicone) — رخصة Apache 2.0 والاستضافة الذاتية عبر Docker
+- [أسعار PromptLayer](https://www.promptlayer.com/pricing) — الصفحة الرسمية؛ أساس حدود Free/Pro/Team وقصر الاستضافة الذاتية على Enterprise
+- [مستودع Langfuse على GitHub](https://github.com/langfuse/langfuse) — الشيفرة المصدرية والرخصة
+- مقارنة LangSmith وLangfuse وHelicone وPromptLayer: التتبع والتكلفة والاستضافة الذاتية والأسعار. تغيّر مالك Helicone والتسجيل الجديد متوقف.
+- منصة مراقبة بتتبع تلقائي لـ LangChain وLangGraph. خطة Developer مجانية (5,000 تتبع ومقعد واحد)؛ وPlus بـ 39$ للمقعد شهرياً إضافة إلى الاستخدام.
+- منصة لمراقبة وتقييم LLM بنواة MIT مجانية عند الاستضافة الذاتية. خطة Hobby السحابية مجانية؛ Core بـ 29$ شهرياً. استحوذت عليها ClickHouse.
+- أداة مراقبة LLM مفتوحة المصدر تعمل كوكيل. تابعة لـ Experiential Labs؛ التسجيل السحابي معطّل (تم التحقق في 11-12-2026).
+- إدارة إصدارات الـ prompts وتسجيل الطلبات والتقييمات. خطة مجانية (2,500 طلب، 5 مستخدمين)؛ Pro بـ 49$ شهرياً. الاستضافة الذاتية في Enterprise فقط.
+- نواة Langfuse برخصة MIT ويمكن استضافتها ذاتياً مجاناً دون حد زمني؛ وبعض ميزات المؤسسات تتطلب ترخيصاً مدفوعاً. ولدى Langfuse Cloud خطة Hobby مجانية (50,000 وحدة شهرياً ومستخدمان) ليست تجربة مؤقتة لكنها محدودة.
+- هل ما زالت Helicone متاحة في 2026؟
+- جزئياً. استحوذت Mintlify على Helicone في مارس 2026 وأعلنت وضع الصيانة، ويذكر الموقع الآن أنها جزء من Experiential Labs. في 11-12-2026 أظهرت صفحة التسجيل السحابي أن التسجيل معطّل. ولا يزال بإمكان المستخدمين الحاليين تسجيل الدخول، ويمكن استضافة الشيفرة برخصة Apache 2.0 ذاتياً.
+- Langfuse vs LangSmith 차이: Helicone·PromptLayer 비교 (2026)
+- Langfuse vs LangSmith 차이와 가격 비교 (2026)
+- LangSmith 가격과 Langfuse와의 차이를 Helicone, PromptLayer까지 비교합니다. Helicone은 소유주가 바뀌었고 신규 가입이 중단되었습니다.
+- LangSmith는 LangChain 팀에 적합합니다. Langfuse는 핵심 기능을 무료로 셀프 호스팅합니다. Helicone은 소유주가 바뀌었습니다. PromptLayer는 prompt 버전 관리와 로깅이 중심입니다.
+- Langfuse는 핵심 기능을 무료로 셀프 호스팅합니다(MIT). LangSmith는 LangChain 팀에 적합합니다. Helicone은 소유주가 바뀌었고 신규 가입이 중단되었습니다.
+- Helicone: 새 소유주, 신규 가입 중단
+- PromptLayer: prompt 버전 관리와 로깅
+- **LangSmith, Langfuse, Helicone, PromptLayer는 프로덕션의 LLM 호출을 추적·기록하고 비용을 모니터링하는 도구입니다.** LangChain으로 개발한다면 LangSmith, 오픈소스 핵심을 무료로 셀프 호스팅하려면 Langfuse, prompt 버전 관리가 우선이라면 PromptLayer를 선택하십시오. Helicone은 현재 Experiential Labs 소속이며 클라우드 가입 페이지에 가입이 비활성화되었다고 표시됩니다(2026-12-11 확인). 따라서 주로 기존 사용자나 셀프 호스팅용 선택
+- LangSmith 가격: Plus는 좌석당 월 $39에 사용량 과금(LangChain Standard Units, 단위당 $1.00)이 추가됩니다. 무료 Developer는 월 5,000건의 기본 트레이스와 1좌석을 제공합니다
+- Langfuse: 핵심은 MIT 라이선스로 무료 셀프 호스팅이 가능하며 일부 기업용 기능은 라이선스가 필요합니다. 무료 클라우드 Hobby는 월 50,000 unit, 사용자 2명입니다
+- Helicone: Experiential Labs 소속, 클라우드 가입 비활성화(2026-12-11 확인). 코드는 Apache 2.0 오픈소스입니다
+- Langfuse는 ClickHouse가 인수했습니다(2026년 1월 발표). Helicone은 2026년 3월 Mintlify가 인수했고 현재는 Experiential Labs 소속이라고 밝히고 있습니다
+- LangSmith는 LangChain·LangGraph와의 통합이 가장 깊습니다. 이 프레임워크로 개발하면 추적이 자동입니다. Plus는 좌석당 월 $39에 사용량 요금이 추가됩니다.
+- Langfuse는 모든 핵심 기능을 MIT 라이선스로 무료 셀프 호스팅할 수 있습니다. 감사 로그, 프로젝트 단위 RBAC, 데이터 보존 관리 등은 Enterprise 라이선스가 필요합니다. 클라우드 Hobby는 월 50,000 unit, 사용자 2명까지 무료입니다.
+- Helicone은 프록시 방식 로거입니다. 2026년 3월 Mintlify가 인수해 유지보수 모드를 발표했고, 현재 웹사이트는 Experiential Labs 소속이라고 안내하며 클라우드 가입은 비활성화되어 있습니다.
+- PromptLayer는 prompt 버전 관리, 요청 로깅, 평가를 함께 제공합니다. 오픈소스 버전은 없고 셀프 호스팅은 Enterprise 요금제에서만 가능합니다.
+- 클라우드 무료 등급에는 한도가 있습니다. LangSmith는 월 기본 트레이스 5,000건, Langfuse Hobby는 50,000 unit, PromptLayer는 요청 2,500건입니다. 초과하면 결제하거나 셀프 호스팅해야 합니다.
+- 고지: 이 페이지의 공급업체 링크는 일반 제품 링크입니다. PromptQuorum은 이 네 업체와 제휴 수수료 관계가 없습니다. PromptQuorum은 당사의 제품입니다.
+- **프로덕션 추적의 다섯 가지 기준(연동 작업량, 셀프 호스팅, 프레임워크 범위, 규모 확대 시 비용, 평가 기능)으로 네 도구를 비교합니다.** 각 업체의 가격 페이지, 문서, 발표를 바탕으로 한 비교이며 직접 테스트한 결과가 아닙니다.
+- **[LangSmith](https://www.langchain.com/pricing)는 LangChain의 관찰 가능성 플랫폼으로, LangChain과 LangGraph 애플리케이션은 자동으로 추적됩니다.** 그 밖의 환경에서는 SDK로 사용할 수 있지만 계측은 직접 추가해야 합니다. 월 기본 트레이스 5,000건의 무료 Developer 등급으로 시작할 수 있습니다.
+- 무료 Developer: 1좌석, 월 기본 트레이스 5,000건까지, 이후 사용량 과금. Plus: 좌석당 월 $39, 좌석 무제한, 월 기본 트레이스 10,000건 포함, 이후 사용량 과금. Engine, Fleet, Sandboxes 같은 제품은 단위당 $1.00의 LangChain Standard Units(LSU)로 측정합니다. 기본 트레이스는 14일, 확장 트레이스는 180일 보관됩니다. Enterprise는 맞춤 견적이며 셀프 호스팅 또는 하이브리드 배포, SSO, RBAC가 추가됩니다.
+- 사용량 과금: 초과 트레이스와 단위당 $1.00의 LangChain Standard Units
+- 초과 트레이스와 LSU 요금은 좌석당 $39에 추가되므로, 부하가 크면 사용량 요금이 좌석 요금보다 커질 수 있습니다. Plus를 대규모로 도입하기 전에 파일럿으로 소비량을 추정하십시오.
+- Langfuse: 핵심 플랫폼 무료 셀프 호스팅
+- **[Langfuse](https://langfuse.com/pricing)는 핵심 기능이 MIT 라이선스이며 무료로 셀프 호스팅할 수 있는 오픈소스 플랫폼입니다.** ClickHouse는 2026년 1월 Langfuse 인수를 발표했습니다. 발표에 따르면 핵심은 MIT로 유지되고 셀프 호스팅과 Langfuse Cloud 운영도 계속됩니다. 셀프 호스팅하거나 신용카드 없이 클라우드 Hobby로 시작할 수 있습니다.
+- 셀프 호스팅(오픈소스): 무료, MIT 라이선스, 추적·prompt 관리·평가·기업용 SSO 포함. Cloud Hobby: 무료, 월 50,000 unit, 사용자 2명, 데이터 접근 30일. Cloud Core: 월 $29, 월 100,000 unit 포함, 사용자 무제한, 90일, 추가 100,000 unit당 $8. Cloud Pro: 월 $199, 월 100,000 unit 포함, 사용자 무제한, 3년, 기업용 SSO와 프로젝트 단위 RBAC는 월 $300의 Teams 애드온. Cloud Enterprise: 월 $2,499
+- Langfuse는 OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock 연동과 OpenTelemetry를 지원합니다. 평가 기능으로 데이터셋, 실험, LLM-as-judge 평가자, 사람의 주석 작업을 제공합니다.
+- 셀프 호스팅 핵심: MIT 라이선스, 무료. 일부 기업용 기능은 라이선스 필요
+- 연동: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- ClickHouse가 인수(2026년 1월 발표)
+- 데이터셋, 실험, LLM-as-judge 평가자는 무료 셀프 호스팅 버전에 포함됩니다. 구독료 대신 인프라와 운영 부담을 직접 집니다.
+- Helicone: 새 소유주, 신규 가입 중단
+- **[Helicone](https://www.helicone.ai/pricing)은 프록시 방식의 관찰 가능성 도구이지만, 선택하기 전에 현재 상태를 확인하십시오. 클라우드 가입 페이지에 가입이 비활성화되었다고 표시됩니다(2026-12-11 확인).** [Mintlify는 2026년 3월 3일](https://www.mintlify.com/blog/mintlify-acquires-helicone) Helicone 인수를 발표하며 보안 업데이트, 버그 수정, 새 모델 지원을 계속하는 유지보수 모드로 운영하겠다고 밝혔습니다. 현재 He
+- 가격 페이지에는 아직 다음 요금제가 있습니다. Hobby(무료): 월 요청 10,000건, 1 GB, 7일 보관, 1좌석. Pro: 월 $79, 좌석 무제한, 1개월 보관. Team: 월 $799, SOC-2 및 HIPAA, 3개월 보관. Enterprise: 맞춤 견적, 온프레미스, SAML SSO. 이를 전제로 계획하기 전에 이용 가능한 범위를 업체에 확인하십시오.
+- 기술적으로는 API 기본 URL을 Helicone으로 지정하고 헤더를 추가하면 되며 SDK 래퍼가 필요 없습니다. [GitHub의 코드](https://github.com/Helicone/helicone)는 Apache 2.0 라이선스이며 Docker로 셀프 호스팅할 수 있습니다. 새 관리형 서비스가 필요하다면 Langfuse, LangSmith, PromptLayer를 검토하십시오.
+- 프록시 방식: 기본 URL 변경과 헤더 추가, SDK 래퍼 불필요
+- 오픈소스(Apache 2.0), Docker 셀프 호스팅
+- 클라우드 가입 비활성화(2026-12-11 확인). 2026년 3월 Mintlify 인수, 현재 Experiential Labs 소속
+- 보관해야 할 데이터를 내보내고, 새 소유주의 로드맵과 데이터 처리 방식을 업체에 문의하십시오. 이전이 불가피해지기 전에 다른 추적 도구를 병행해 시험해 보십시오.
+- PromptLayer: prompt 버전 관리와 로깅
+- **[PromptLayer](https://www.promptlayer.com/pricing)는 prompt 버전 관리를 중심으로 요청 로깅과 평가를 제공합니다.** 자체 SDK와 OpenTelemetry로 연결합니다. 무료 요금제는 월 요청 2,500건입니다.
+- 단점: 오픈소스 버전이 없고 셀프 호스팅은 Enterprise에서만 제공합니다. 비개발자도 prompt를 편집·버전 관리하고 관련 요청을 한곳에서 확인해야 하는 팀에 적합합니다.
+- 오픈소스 버전 없음. 셀프 호스팅은 Enterprise만
+- 자체 SDK와 OpenTelemetry로 연결
+- **모든 기준에서 앞서는 도구는 없습니다. LangSmith는 LangChain 통합이 가장 깊고, Langfuse는 핵심을 무료로 셀프 호스팅하며, PromptLayer는 prompt 버전 관리가 우선입니다. Helicone은 주로 기존 사용자나 코드를 셀프 호스팅하려는 경우에 해당합니다.**
+- 모든 클라우드 무료 등급에는 한도가 있습니다. Langfuse나 Helicone을 셀프 호스팅하면 업체 요금은 없지만 서버와 운영 시간 비용은 듭니다.
+- MIT 라이선스 핵심을 무료로 셀프 호스팅하며 연동이 다양합니다.
+- 이미 Helicone을 쓰는 팀 → 다음 단계 계획
+- 소유주가 바뀌었고 클라우드 가입이 비활성화되었습니다. 업체에 로드맵을 확인하거나 대안을 시험하십시오.
+- prompt 버전 관리가 우선인 팀 → PromptLayer
+- 오픈소스가 필요 없다면 버전 관리, 로깅, 평가를 한곳에서 처리합니다.
+- LangChain/LangGraph를 쓰지 않는다면 Langfuse도 평가하십시오. LangChain 없이도 여러 프레임워크에서 작동합니다.
+- LangSmith Plus의 사용량 요금 과소평가
+- 좌석당 $39에는 초과 트레이스와 LangChain Standard Units가 포함되지 않으며, 사용량이 많으면 좌석 요금을 넘을 수 있습니다.
+- 상태를 확인하지 않고 새 프로젝트에 Helicone 선택
+- 예전 비교 글은 여전히 빠른 가입을 설명합니다. 그러나 2026년에 소유주가 두 번 바뀌었고 클라우드 가입 페이지에는 가입이 비활성화되었다고 표시됩니다.
+- 계획하기 전에 업체 사이트를 확인하십시오. 새 관리형 환경은 Langfuse, LangSmith, PromptLayer부터 검토하십시오.
+- 주 프레임워크 확인: LangChain/LangGraph → LangSmith 자동 추적, 그 외 → Langfuse와 PromptLayer 비교.
+- 셀프 호스팅 여부는 일찍 결정하십시오. Langfuse와 Helicone은 직접 운영할 수 있는 오픈소스 코드를 공개하고, LangSmith와 PromptLayer는 Enterprise 요금제에서 제공합니다.
+- LangSmith, Langfuse, PromptLayer에는 무료 클라우드 등급이 있습니다. 결제 전에 몇 주간 실제 트래픽을 보내 팀에 맞는지 확인하십시오.
+- Langfuse 핵심은 MIT 라이선스이며 기간 제한 없이 무료로 셀프 호스팅할 수 있습니다. 일부 기업용 기능은 유료 라이선스가 필요합니다. Langfuse Cloud의 무료 Hobby(월 50,000 unit, 사용자 2명)는 기간 한정 체험이 아니지만 한도가 있습니다.
+- LangSmith 가격은 얼마이며, 소규모 팀은 월 얼마를 냅니까?
+- LangSmith 가격은 Developer 무료(1좌석, 월 기본 트레이스 5,000건), Plus 좌석당 월 $39에 사용량 요금 추가입니다. 5인 팀이면 좌석만 월 $195입니다. Langfuse Core는 월 $29에 100,000 unit 초과분이 추가됩니다. PromptLayer는 월 요청 2,500건까지 무료이고 Pro는 월 $49입니다.
+- 아닙니다. PromptLayer는 prompt 버전 관리를 중심으로 로깅과 평가를 제공하며 오픈소스 버전이 없습니다. LangSmith는 LangChain 생태계와 밀접하고, Langfuse는 셀프 호스팅 가능한 MIT 핵심을 제공합니다.
+- 가능하지만 비용과 유지보수가 늘어납니다. 한동안 두 개를 함께 쓰는 이유는 이전 작업입니다. 예를 들어 Helicone을 쓰면서 Langfuse에도 데이터를 보낼 수 있습니다. 평소에는 하나를 선택하십시오.
+- Helicone은 2026년에도 사용할 수 있습니까?
+- 부분적으로 가능합니다. 2026년 3월 Mintlify가 Helicone을 인수해 유지보수 모드를 발표했고, 현재 웹사이트는 Experiential Labs 소속이라고 안내합니다. 2026-12-11 기준 클라우드 가입 페이지에는 가입이 비활성화되었다고 표시되었습니다. 기존 사용자 로그인은 남아 있으며 Apache 2.0 코드는 셀프 호스팅할 수 있습니다.
+- [LangSmith 가격 — LangChain](https://www.langchain.com/pricing) — 공식 가격 페이지. Developer/Plus 한도, 좌석당 $39, LSU 가격, 트레이스 보관 기간의 근거
+- [Helicone 가격](https://www.helicone.ai/pricing) — 공식 가격 페이지. 요금제 한도와 Experiential Labs 공지의 근거
+- [Mintlify의 Helicone 인수](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026년 3월 3일 발표, 유지보수 모드 포함
+- [Helicone GitHub 저장소](https://github.com/Helicone/helicone) — Apache 2.0 라이선스와 Docker 셀프 호스팅
+- [PromptLayer 가격](https://www.promptlayer.com/pricing) — 공식 가격 페이지. Free/Pro/Team 한도와 Enterprise 전용 셀프 호스팅의 근거
+- [Langfuse GitHub 저장소](https://github.com/langfuse/langfuse) — 소스 코드와 라이선스
+- LangSmith 가격과 Langfuse와의 차이를 Helicone, PromptLayer까지 비교합니다. Helicone은 소유주가 바뀌었고 신규 가입이 중단되었습니다.
+- LangChain·LangGraph를 자동 추적하는 관찰 가능성 플랫폼. 무료 Developer(트레이스 5,000건, 1좌석), Plus 좌석당 월 $39와 사용량 요금.
+- MIT 핵심을 무료로 셀프 호스팅할 수 있는 LLM 관찰 가능성·평가 플랫폼. 클라우드 Hobby 무료, Core 월 $29. ClickHouse가 인수.
+- 프록시 방식의 오픈소스 LLM 관찰 가능성 도구. Experiential Labs 소속이며 클라우드 가입 비활성화(2026-12-11 확인).
+- prompt 버전 관리, 요청 로깅, 평가. 무료 등급(요청 2,500건, 사용자 5명), Pro 월 $49. 셀프 호스팅은 Enterprise만.
+- Langfuse 핵심은 MIT 라이선스이며 기간 제한 없이 무료로 셀프 호스팅할 수 있습니다. 일부 기업용 기능은 유료 라이선스가 필요합니다. Langfuse Cloud의 무료 Hobby(월 50,000 unit, 사용자 2명)는 기간 한정 체험이 아니지만 한도가 있습니다.
+- Helicone은 2026년에도 사용할 수 있습니까?
+- 부분적으로 가능합니다. 2026년 3월 Mintlify가 Helicone을 인수해 유지보수 모드를 발표했고, 현재 웹사이트는 Experiential Labs 소속이라고 안내합니다. 2026-12-11 기준 클라우드 가입 페이지에는 가입이 비활성화되었다고 표시되었습니다. 기존 사용자 로그인은 남아 있으며 Apache 2.0 코드는 셀프 호스팅할 수 있습니다.
+
+## 2026-12-11 (vs HEAD)
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, cost monitoring, self-hosting and pricing. Note: Helicone changed owners and sign-ups are disabled.
+- LangSmith fits LangChain teams. Langfuse self-hosts its core free. Helicone has new owners. PromptLayer pairs prompt versioning with logging.
+- Langfuse self-hosts its core free under MIT. LangSmith fits LangChain teams. Helicone has new owners and sign-ups are disabled. Full comparison inside.
+- Langfuse: Free Self-Hosting of the Core Platform
+- Helicone: New Owners, Sign-Ups Disabled
+- PromptLayer: Prompt Versioning Plus Logging
+- **LangSmith, Langfuse, Helicone, and PromptLayer trace, log, and monitor the cost of LLM calls in production.** Pick LangSmith if you build on LangChain, Langfuse if you want to self-host an open-source core for free, and PromptLayer if prompt versioning comes first. Helicone now belongs to Experien
+- LangSmith Plus: $39/seat/month plus pay-as-you-go usage (LangChain Standard Units, $1.00 each); the free Developer tier includes 5k base traces/month and 1 seat
+- Langfuse: core is MIT-licensed and free to self-host; some enterprise features need a license. The free Hobby cloud tier covers 50k units/month for 2 users
+- Helicone: part of Experiential Labs, cloud sign-ups disabled (checked 2026-12-11); the code is open source under Apache 2.0
+- Langfuse was acquired by ClickHouse (announced January 2026); Helicone was acquired by Mintlify in March 2026 and now says it is part of Experiential Labs
+- LangSmith goes deepest inside LangChain and LangGraph: tracing is automatic if you already build with those frameworks. The Plus tier is $39/seat/month plus pay-as-you-go usage.
+- Langfuse self-hosts all core features for free under the MIT license; items such as audit logs, project-level RBAC, and data retention management need an Enterprise license. The cloud Hobby tier is free for 50k units/month and 2 users.
+- Helicone is a proxy-based logger. Mintlify acquired it in March 2026 and announced maintenance mode; its site now says it is part of Experiential Labs, and the cloud sign-up page says sign-ups are disabled.
+- PromptLayer combines prompt versioning, request logging, and evaluations. It has no open-source version, and self-hosting is offered on the Enterprise plan only.
+- Cloud free tiers are capped: 5k base traces/month on LangSmith, 50k units on Langfuse Hobby, 2.5k requests on PromptLayer. Beyond that you pay or self-host.
+- Disclosure: the vendor links on this page are plain product links. PromptQuorum has no affiliate relationship with these four vendors. PromptQuorum is our own product.
+- **We compare the four tools on five criteria for production tracing: integration effort, self-hosting, framework breadth, cost at scale, and evaluation features.** The comparison is based on vendor pricing pages, documentation, and announcements, not on hands-on tests.
+- **[LangSmith](https://www.langchain.com/pricing) is LangChain’s own observability platform: tracing is automatic for LangChain and LangGraph applications.** Outside the LangChain ecosystem, LangSmith works through its SDK, but you add the instrumentation yourself. You can start on the free Developer
+- Free Developer tier: 1 seat, up to 5,000 base traces/month, then pay-as-you-go. Plus tier: $39/seat/month, unlimited seats, up to 10,000 base traces/month included, then pay-as-you-go. Products such as Engine, Fleet, and Sandboxes are metered in LangChain Standard Units (LSU) at $1.00 each. Base tra
+- Usage-based: pay-as-you-go traces, plus LangChain Standard Units at $1.00 each
+- Trace overage and LSU charges come on top of the $39/seat base, so heavy workloads can cost more in usage than in seats. Estimate consumption from a pilot before committing to Plus at scale.
+- Langfuse: Free Self-Hosting of the Core Platform
+- **[Langfuse](https://langfuse.com/pricing) is an open-source platform whose core features are MIT-licensed and free to self-host.** ClickHouse announced in January 2026 that it had acquired Langfuse; the announcement says the core stays MIT-licensed, self-hosting continues, and Langfuse Cloud keeps 
+- Self-hosted (Open Source): free, MIT license, with tracing, prompt management, evaluations, and enterprise SSO. Cloud Hobby: free, 50,000 units/month, 2 users, 30-day data access. Cloud Core: $29/month, 100,000 units/month included, unlimited users, 90 days, $8 per additional 100k units. Cloud Pro: 
+- Langfuse lists integrations with the OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, and Amazon Bedrock, plus OpenTelemetry. For evaluation it offers datasets, experiments, LLM-as-judge evaluators, and human annotation.
+- Self-hosted core: MIT license, free; some enterprise features need a license
+- Integrations: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Acquired by ClickHouse (announced January 2026)
+- Datasets, experiments, and LLM-as-judge evaluators are part of the free self-hosted version. You pay with your own infrastructure and operating time instead of a subscription.
+- Helicone: New Owners, Sign-Ups Disabled
+- **[Helicone](https://www.helicone.ai/pricing) is a proxy-based observability tool, but check its status before you choose it: its cloud sign-up page says sign-ups are disabled (checked 2026-12-11).** [Mintlify announced on March 3, 2026](https://www.mintlify.com/blog/mintlify-acquires-helicone) that
+- The pricing page still lists these plans. Hobby (free): 10,000 requests/month, 1 GB storage, 7-day retention, 1 seat. Pro: $79/month, unlimited seats, 1-month retention. Team: $799/month, SOC-2 and HIPAA, 3-month retention. Enterprise: custom pricing, on-prem deployment, SAML SSO. Confirm with the v
+- Technically, you point your API base URL at Helicone and add a header, so no SDK wrapper is needed. The [code on GitHub](https://github.com/Helicone/helicone) is licensed under Apache 2.0 and can be self-hosted with Docker. If you need a new managed service, look at Langfuse, LangSmith, or PromptLay
+- Proxy-based: change the base URL and add a header, no SDK wrapper
+- Open source (Apache 2.0), self-hosting with Docker
+- Cloud sign-ups disabled (checked 2026-12-11); acquired by Mintlify in March 2026, now part of Experiential Labs
+- Export a copy of the data you need to keep, ask the vendor about the roadmap and data handling under the new owner, and test a second tracing option in parallel before you have to switch.
+- PromptLayer: Prompt Versioning Plus Logging
+- **[PromptLayer](https://www.promptlayer.com/pricing) centers on prompt versioning, with request logging and evaluations around it.** It connects through its own SDKs and through OpenTelemetry. The free plan covers 2,500 requests/month.
+- Tradeoff: there is no open-source version, and self-hosting is offered on the Enterprise plan only. It fits teams that want non-engineers to edit and version prompts and see the related requests in one place.
+- No open-source version; self-hosting on Enterprise only
+- Connects through its SDKs and OpenTelemetry
+- **No single tool wins every criterion. LangSmith goes deepest inside LangChain; Langfuse gives you a free self-hosted core; PromptLayer puts prompt versioning first; Helicone is mainly relevant if you already use it or want to self-host its code.**
+- Every cloud free tier here has a ceiling. Self-hosting Langfuse or Helicone removes the vendor’s fee, but you still pay for servers and the time to run them.
+- Teams that need free self-hosting → Langfuse
+- MIT-licensed core, free to self-host, with a long list of integrations.
+- Teams already running Helicone → plan your next step
+- It is under new ownership and cloud sign-ups are disabled. Check the roadmap with the vendor or test an alternative.
+- Teams that put prompt versioning first → PromptLayer
+- Prompt versioning, logging, and evaluations in one place, as long as you do not need open source.
+- You can skip all four if no LLM feature is in production yet. Start with pre-deployment testing and evaluation (for example Promptfoo, Braintrust, or Vellum, see [Prompt Testing & Evaluation Tools 2026](/prompt-engineering/best-prompt-testing-evaluation-tools)) and add tracing once you have live tra
+- If you’re not on LangChain/LangGraph, evaluate Langfuse too. It works across many frameworks without requiring LangChain.
+- Underestimating usage charges on LangSmith Plus
+- The $39/seat price does not include trace overage or LangChain Standard Units, which can exceed the seat cost for high-volume workloads.
+- Choosing Helicone for a new project without checking its status
+- Older comparisons still describe it as a quick sign-up. The product has changed owners twice in 2026 and its cloud sign-up page says sign-ups are disabled.
+- Check the vendor’s site before you plan around it. For a new managed setup, start with Langfuse, LangSmith, or PromptLayer.
+- Check your primary framework: LangChain/LangGraph → LangSmith gets automatic tracing; anything else → compare Langfuse and PromptLayer.
+- Decide on self-hosting early. Langfuse and Helicone publish open-source code you can run yourself; LangSmith and PromptLayer offer self-hosting on Enterprise plans.
+- Re-evaluate at 90 days, because ownership, pricing, and tier limits in this category change.
+- LangSmith, Langfuse, and PromptLayer have free cloud tiers. Run real traffic through one for a few weeks before paying, to see whether it fits how your team works.
+- The Langfuse core is MIT-licensed and free to self-host without a time limit; some enterprise features need a paid license. Langfuse Cloud also has a free Hobby tier (50,000 units/month, 2 users) that is not a time-limited trial, though it is capped.
+- A 5-person team on Langfuse Core pays $29/month plus any usage above 100k units. The same team on LangSmith Plus pays $195/month in seats ($39 × 5) before usage charges. PromptLayer is free up to 2,500 requests/month, with Pro at $49/month beyond that.
+- No. PromptLayer centers on prompt versioning, with logging and evaluations, and has no open-source version. LangSmith is closely tied to the LangChain ecosystem, and Langfuse offers an MIT-licensed core you can self-host.
+- Yes, but it adds cost and maintenance. One reason to run two for a while is a migration, for example sending traffic to Langfuse in parallel while you still use Helicone. For day-to-day work, pick one.
+- No. Self-hosting keeps data on infrastructure you control, which supports data-residency requirements, but GDPR and HIPAA compliance also depend on your own access controls, encryption, audit logging, and data-processing agreements — self-hosting is necessary for some compliance postures, not suffic
+- Is Helicone still available in 2026?
+- Partly. Mintlify acquired Helicone in March 2026 and announced maintenance mode, and the Helicone website now says it is part of Experiential Labs. On 2026-12-11 the cloud sign-up page said sign-ups are disabled. Existing users can still sign in, and the Apache 2.0 code can be self-hosted.
+- [LangSmith Pricing — LangChain](https://www.langchain.com/pricing) — official pricing page; basis for Developer/Plus limits, $39/seat, LSU pricing, and trace retention
+- [Helicone Pricing](https://www.helicone.ai/pricing) — official pricing page; basis for plan limits and the Experiential Labs notice
+- [Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — announcement of March 3, 2026, including maintenance mode
+- [Helicone GitHub Repository](https://github.com/Helicone/helicone) — Apache 2.0 license and Docker self-hosting
+- [PromptLayer Pricing](https://www.promptlayer.com/pricing) — official pricing page; basis for Free/Pro/Team limits and Enterprise-only self-hosting
+- [Langfuse GitHub Repository](https://github.com/langfuse/langfuse) — source code and license
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, cost monitoring, self-hosting and pricing. Note: Helicone changed owners and sign-ups are disabled.
+- Production observability platform with automatic tracing for LangChain and LangGraph. Free Developer tier (5k traces, 1 seat); Plus $39/seat/month plus pay-as-you-go usage.
+- LLM observability and evaluation platform with an MIT-licensed core that is free to self-host. Cloud Hobby free tier; Core $29/month. Acquired by ClickHouse.
+- Proxy-based, open-source LLM observability tool. Part of Experiential Labs; cloud sign-ups disabled (checked 2026-12-11).
+- Prompt versioning, request logging, and evaluations. Free tier (2.5k requests, 5 users); Pro $49/month. Self-hosting on Enterprise only.
+- The Langfuse core is MIT-licensed and free to self-host without a time limit; some enterprise features need a paid license. Langfuse Cloud also has a free Hobby tier (50,000 units/month, 2 users) that is not a time-limited trial, though it is capped.
+- Is Helicone still available in 2026?
+- Partly. Mintlify acquired Helicone in March 2026 and announced maintenance mode, and the Helicone website now says it is part of Experiential Labs. On 2026-12-11 the cloud sign-up page said sign-ups are disabled. Existing users can still sign in, and the Apache 2.0 code can be self-hosted.
+- LangSmith, Langfuse, Helicone und PromptLayer im Vergleich: Tracing, Kosten, Self-Hosting, Preise. Helicone hat neue Eigentümer, Registrierung deaktiviert.
+- LangSmith passt zu LangChain-Teams. Den Kern von Langfuse hosten Sie kostenlos selbst. Helicone hat neue Eigentümer. PromptLayer verbindet Prompt-Versionen mit Logging.
+- Langfuse-Kern kostenlos selbst hosten (MIT). LangSmith passt zu LangChain-Teams. Helicone hat neue Eigentümer, die Registrierung ist deaktiviert.
+- Langfuse: Kernplattform kostenlos selbst hosten
+- Helicone: neue Eigentümer, keine Registrierung
+- PromptLayer: Prompt-Versionen plus Logging
+- **LangSmith, Langfuse, Helicone und PromptLayer protokollieren und verfolgen LLM-Aufrufe in der Produktion und überwachen deren Kosten.** Wählen Sie LangSmith, wenn Sie mit LangChain bauen, Langfuse, wenn Sie einen Open-Source-Kern kostenlos selbst hosten wollen, und PromptLayer, wenn die Prompt-Ver
+- LangSmith Plus: 39 $/Nutzer/Monat plus nutzungsabhängige Abrechnung (LangChain Standard Units, je 1,00 $); der kostenlose Developer-Tarif enthält 5.000 Basis-Traces/Monat und 1 Nutzer
+- Langfuse: Der Kern steht unter MIT-Lizenz und lässt sich kostenlos selbst hosten; einige Enterprise-Funktionen brauchen eine Lizenz. Der kostenlose Hobby-Cloud-Tarif umfasst 50.000 Units/Monat für 2 Nutzer
+- Helicone: Teil von Experiential Labs, Cloud-Registrierung deaktiviert (geprüft am 11.12.2026); der Code ist Open Source unter Apache 2.0
+- Langfuse wurde von ClickHouse übernommen (bekannt gegeben im Januar 2026); Helicone wurde im März 2026 von Mintlify übernommen und gehört nach eigenen Angaben jetzt zu Experiential Labs
+- LangSmith ist am tiefsten in LangChain und LangGraph integriert: Wer damit baut, bekommt Tracing automatisch. Der Plus-Tarif kostet 39 $/Nutzer/Monat plus nutzungsabhängige Kosten.
+- Bei Langfuse hosten Sie alle Kernfunktionen kostenlos unter MIT-Lizenz selbst; Audit-Logs, RBAC auf Projektebene oder Aufbewahrungsregeln erfordern eine Enterprise-Lizenz. Der Hobby-Cloud-Tarif ist für 50.000 Units/Monat und 2 Nutzer kostenlos.
+- Helicone ist ein Proxy-basierter Logger. Mintlify übernahm das Produkt im März 2026 und kündigte den Wartungsmodus an; laut Website gehört es jetzt zu Experiential Labs, und die Cloud-Registrierung ist deaktiviert.
+- PromptLayer verbindet Prompt-Versionierung, Request-Logging und Evaluationen. Eine Open-Source-Version gibt es nicht, Self-Hosting nur im Enterprise-Tarif.
+- Die kostenlosen Cloud-Tarife sind gedeckelt: 5.000 Basis-Traces/Monat bei LangSmith, 50.000 Units bei Langfuse Hobby, 2.500 Requests bei PromptLayer. Darüber zahlen Sie oder hosten selbst.
+- Hinweis: Die Anbieterlinks auf dieser Seite sind normale Produktlinks. PromptQuorum hat keine Affiliate-Beziehung zu diesen vier Anbietern. PromptQuorum ist unser eigenes Produkt.
+- **Wir vergleichen die vier Tools anhand von fünf Kriterien für das Tracing in der Produktion: Integrationsaufwand, Self-Hosting, Framework-Breite, Kosten bei Wachstum und Evaluationsfunktionen.** Grundlage sind Preisseiten, Dokumentation und Ankündigungen der Anbieter, keine eigenen Praxistests.
+- **[LangSmith](https://www.langchain.com/pricing) ist die Observability-Plattform von LangChain: Anwendungen auf Basis von LangChain und LangGraph werden automatisch getraced.** Außerhalb dieses Ökosystems arbeitet LangSmith über sein SDK, die Instrumentierung fügen Sie dann selbst hinzu. Der Einstie
+- Kostenloser Developer-Tarif: 1 Nutzer, bis zu 5.000 Basis-Traces/Monat, danach nutzungsabhängig. Plus: 39 $/Nutzer/Monat, unbegrenzt viele Nutzer, bis zu 10.000 Basis-Traces/Monat inklusive, danach nutzungsabhängig. Produkte wie Engine, Fleet und Sandboxes werden in LangChain Standard Units (LSU) zu
+- Nutzungsabhängig: Traces über dem Kontingent plus LangChain Standard Units zu je 1,00 $
+- Zusätzliche Traces und LSU kommen zu den 39 $ pro Nutzer hinzu, bei hoher Last kann die Nutzung also mehr kosten als die Lizenzen. Schätzen Sie den Verbrauch in einem Pilotprojekt, bevor Sie Plus im großen Maßstab buchen.
+- Langfuse: Kernplattform kostenlos selbst hosten
+- **[Langfuse](https://langfuse.com/pricing) ist eine Open-Source-Plattform, deren Kernfunktionen unter MIT-Lizenz stehen und kostenlos selbst gehostet werden können.** ClickHouse gab im Januar 2026 die Übernahme von Langfuse bekannt; laut Ankündigung bleibt der Kern MIT-lizenziert, Self-Hosting bleib
+- Selbst gehostet (Open Source): kostenlos, MIT-Lizenz, mit Tracing, Prompt-Management, Evaluationen und Enterprise-SSO. Cloud Hobby: kostenlos, 50.000 Units/Monat, 2 Nutzer, 30 Tage Datenzugriff. Cloud Core: 29 $/Monat, 100.000 Units/Monat inklusive, unbegrenzt Nutzer, 90 Tage, 8 $ je weitere 100.000
+- Langfuse nennt Integrationen für OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama und Amazon Bedrock sowie OpenTelemetry. Für Evaluationen gibt es Datensätze, Experimente, LLM-as-Judge-Bewertungen und manuelle Annotation.
+- Selbst gehosteter Kern: MIT-Lizenz, kostenlos; einige Enterprise-Funktionen brauchen eine Lizenz
+- Integrationen: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Von ClickHouse übernommen (bekannt gegeben im Januar 2026)
+- Datensätze, Experimente und LLM-as-Judge-Bewertungen gehören zur kostenlosen selbst gehosteten Version. Statt eines Abos tragen Sie Infrastruktur und Betriebsaufwand selbst.
+- Helicone: neue Eigentümer, keine Registrierung
+- **[Helicone](https://www.helicone.ai/pricing) ist ein Proxy-basiertes Observability-Tool, prüfen Sie aber vor der Wahl den Status: Die Cloud-Registrierungsseite meldet, dass Registrierungen deaktiviert sind (geprüft am 11.12.2026).** [Mintlify gab am 3. März 2026 bekannt](https://www.mintlify.com/bl
+- Die Preisseite führt weiterhin diese Tarife auf. Hobby (kostenlos): 10.000 Requests/Monat, 1 GB Speicher, 7 Tage Aufbewahrung, 1 Nutzer. Pro: 79 $/Monat, unbegrenzt Nutzer, 1 Monat Aufbewahrung. Team: 799 $/Monat, SOC-2 und HIPAA, 3 Monate Aufbewahrung. Enterprise: individuelle Preise, On-Prem-Berei
+- Technisch richten Sie die Basis-URL Ihrer API auf Helicone und ergänzen einen Header, ein SDK-Wrapper ist nicht nötig. Der [Code auf GitHub](https://github.com/Helicone/helicone) steht unter Apache 2.0 und kann mit Docker selbst gehostet werden. Wenn Sie einen neuen gehosteten Dienst brauchen, sehen
+- Proxy-basiert: Basis-URL ändern und Header ergänzen, kein SDK-Wrapper
+- Open Source (Apache 2.0), Self-Hosting mit Docker
+- Cloud-Registrierung deaktiviert (geprüft am 11.12.2026); im März 2026 von Mintlify übernommen, jetzt Teil von Experiential Labs
+- Sie nutzen Helicone bereits?
+- Exportieren Sie die Daten, die Sie behalten müssen, fragen Sie den Anbieter nach Roadmap und Datenverarbeitung unter dem neuen Eigentümer und testen Sie parallel eine zweite Tracing-Lösung, bevor ein Wechsel drängt.
+- PromptLayer: Prompt-Versionen plus Logging
+- **[PromptLayer](https://www.promptlayer.com/pricing) stellt die Prompt-Versionierung in den Mittelpunkt, ergänzt um Request-Logging und Evaluationen.** Die Anbindung läuft über eigene SDKs und OpenTelemetry. Der kostenlose Tarif umfasst 2.500 Requests/Monat.
+- Abwägung: Es gibt keine Open-Source-Version, und Self-Hosting wird nur im Enterprise-Tarif angeboten. Es passt zu Teams, in denen auch Nicht-Entwickler Prompts bearbeiten und versionieren und die zugehörigen Requests an einem Ort sehen sollen.
+- Keine Open-Source-Version; Self-Hosting nur im Enterprise-Tarif
+- Anbindung über eigene SDKs und OpenTelemetry
+- **Kein Tool gewinnt bei jedem Kriterium. LangSmith ist am tiefsten in LangChain integriert; Langfuse bietet einen kostenlos selbst hostbaren Kern; PromptLayer setzt auf Prompt-Versionierung; Helicone ist vor allem relevant, wenn Sie es schon nutzen oder den Code selbst hosten wollen.**
+- Registrierung deaktiviert
+- 79 $/Monat Pro (gelistet)
+- Jeder kostenlose Cloud-Tarif hier hat eine Obergrenze. Beim Self-Hosting von Langfuse oder Helicone entfällt die Gebühr an den Anbieter, Server und Betriebszeit zahlen Sie trotzdem.
+- Teams, die kostenloses Self-Hosting brauchen → Langfuse
+- Kern unter MIT-Lizenz, kostenlos selbst hostbar, mit vielen Integrationen.
+- Teams, die Helicone bereits einsetzen → nächsten Schritt planen
+- Neuer Eigentümer, Cloud-Registrierung deaktiviert. Klären Sie die Roadmap mit dem Anbieter oder testen Sie eine Alternative.
+- Teams mit Fokus auf Prompt-Versionierung → PromptLayer
+- Prompt-Versionen, Logging und Evaluationen an einem Ort, sofern Sie kein Open Source brauchen.
+- Solange noch keine LLM-Funktion in Produktion läuft, brauchen Sie keines der vier Tools. Beginnen Sie mit Tests und Evaluation vor dem Deployment (etwa Promptfoo, Braintrust oder Vellum, siehe [Prompt-Testing- & Evaluierungs-Tools 2026](/de/prompt-engineering/best-prompt-testing-evaluation-tools)) u
+- Wenn Sie nicht mit LangChain/LangGraph arbeiten, prüfen Sie auch Langfuse. Es funktioniert mit vielen Frameworks und setzt LangChain nicht voraus.
+- Nutzungskosten bei LangSmith Plus unterschätzen
+- Die 39 $ pro Nutzer enthalten weder zusätzliche Traces noch LangChain Standard Units. Bei hohem Volumen können diese die Lizenzkosten übersteigen.
+- Helicone für ein neues Projekt wählen, ohne den Status zu prüfen
+- Ältere Vergleiche beschreiben noch eine schnelle Registrierung. Das Produkt hat 2026 zweimal den Eigentümer gewechselt, und die Cloud-Registrierung ist laut Anmeldeseite deaktiviert.
+- Prüfen Sie die Website des Anbieters, bevor Sie damit planen. Für ein neues gehostetes Setup beginnen Sie mit Langfuse, LangSmith oder PromptLayer.
+- Prüfen Sie Ihr wichtigstes Framework: LangChain/LangGraph → LangSmith traced automatisch; alles andere → Langfuse und PromptLayer vergleichen.
+- Entscheiden Sie früh über Self-Hosting. Langfuse und Helicone veröffentlichen Open-Source-Code zum Selbstbetrieb; LangSmith und PromptLayer bieten Self-Hosting in Enterprise-Tarifen.
+- Bewerten Sie nach 90 Tagen neu, denn Eigentümer, Preise und Tarifgrenzen ändern sich in dieser Kategorie.
+- LangSmith, Langfuse und PromptLayer haben kostenlose Cloud-Tarife. Lassen Sie einige Wochen echten Traffic darüber laufen, bevor Sie zahlen, um zu sehen, ob das Tool zu Ihrem Team passt.
+- Der Kern von Langfuse steht unter MIT-Lizenz und kann ohne zeitliche Begrenzung kostenlos selbst gehostet werden; einige Enterprise-Funktionen erfordern eine kostenpflichtige Lizenz. Langfuse Cloud hat außerdem einen kostenlosen Hobby-Tarif (50.000 Units/Monat, 2 Nutzer), der keine befristete Testph
+- Ein Team mit 5 Personen zahlt bei Langfuse Core 29 $/Monat plus Nutzung über 100.000 Units. Bei LangSmith Plus sind es 195 $/Monat für die Lizenzen (39 $ × 5) vor Nutzungskosten. PromptLayer ist bis 2.500 Requests/Monat kostenlos, darüber kostet Pro 49 $/Monat.
+- Nein. PromptLayer setzt auf Prompt-Versionierung mit Logging und Evaluationen und hat keine Open-Source-Version. LangSmith ist eng mit dem LangChain-Ökosystem verbunden, und Langfuse bietet einen MIT-lizenzierten Kern zum Selbsthosten.
+- Ja, das erhöht aber Kosten und Wartungsaufwand. Ein Grund, zeitweise zwei zu betreiben, ist eine Migration, etwa parallel an Langfuse zu senden, während Sie Helicone noch nutzen. Für den Alltag wählen Sie eines.
+- Nein. Self-Hosting hält Daten auf Infrastruktur, die Sie kontrollieren, was Datenresidenz-Anforderungen unterstützt, aber DSGVO- und HIPAA-Compliance hängen auch von Ihren eigenen Zugriffskontrollen, Verschlüsselung, Audit-Logging und Datenverarbeitungsverträgen ab — Self-Hosting ist für manche Comp
+- Ist Helicone 2026 noch verfügbar?
+- Teilweise. Mintlify übernahm Helicone im März 2026 und kündigte den Wartungsmodus an; laut Website gehört es jetzt zu Experiential Labs. Am 11.12.2026 meldete die Cloud-Registrierungsseite, dass Registrierungen deaktiviert sind. Bestehende Nutzer können sich weiter anmelden, und der Code unter Apach
+- [LangSmith Pricing — LangChain](https://www.langchain.com/pricing) — offizielle Preisseite; Grundlage für Developer-/Plus-Limits, 39 $ pro Nutzer, LSU-Preis und Trace-Aufbewahrung
+- [Helicone Pricing](https://www.helicone.ai/pricing) — offizielle Preisseite; Grundlage für Tarifgrenzen und den Hinweis zu Experiential Labs
+- [Mintlify übernimmt Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — Ankündigung vom 3. März 2026, einschließlich Wartungsmodus
+- [Helicone auf GitHub](https://github.com/Helicone/helicone) — Apache-2.0-Lizenz und Self-Hosting mit Docker
+- [PromptLayer Pricing](https://www.promptlayer.com/pricing) — offizielle Preisseite; Grundlage für Free-/Pro-/Team-Limits und Self-Hosting nur im Enterprise-Tarif
+- [Langfuse auf GitHub](https://github.com/langfuse/langfuse) — Quellcode und Lizenz
+- LangSmith, Langfuse, Helicone und PromptLayer im Vergleich: Tracing, Kosten, Self-Hosting, Preise. Helicone hat neue Eigentümer, Registrierung deaktiviert.
+- Observability-Plattform mit automatischem Tracing für LangChain und LangGraph. Kostenloser Developer-Tarif (5.000 Traces, 1 Nutzer); Plus 39 $/Nutzer/Monat plus Nutzungskosten.
+- Plattform für LLM-Observability und Evaluation mit MIT-lizenziertem, kostenlos selbst hostbarem Kern. Hobby-Cloud kostenlos; Core 29 $/Monat. Von ClickHouse übernommen.
+- Proxy-basiertes Open-Source-Tool für LLM-Observability. Teil von Experiential Labs; Cloud-Registrierung deaktiviert (geprüft am 11.12.2026).
+- Prompt-Versionierung, Request-Logging und Evaluationen. Kostenloser Tarif (2.500 Requests, 5 Nutzer); Pro 49 $/Monat. Self-Hosting nur Enterprise.
+- Der Kern von Langfuse steht unter MIT-Lizenz und kann ohne zeitliche Begrenzung kostenlos selbst gehostet werden; einige Enterprise-Funktionen erfordern eine kostenpflichtige Lizenz. Langfuse Cloud hat außerdem einen kostenlosen Hobby-Tarif (50.000 Units/Monat, 2 Nutzer), der keine befristete Testph
+- Ist Helicone 2026 noch verfügbar?
+- Teilweise. Mintlify übernahm Helicone im März 2026 und kündigte den Wartungsmodus an; laut Website gehört es jetzt zu Experiential Labs. Am 11.12.2026 meldete die Cloud-Registrierungsseite, dass Registrierungen deaktiviert sind. Bestehende Nutzer können sich weiter anmelden, und der Code unter Apach
+- LangSmith, Langfuse, Helicone et PromptLayer : traçage, coûts, auto-hébergement et tarifs. Helicone a changé de propriétaire, inscriptions désactivées.
+- LangSmith convient aux équipes LangChain. Le cœur de Langfuse s’auto-héberge gratuitement. Helicone a de nouveaux propriétaires. PromptLayer allie versions de prompts et logs.
+- Le cœur de Langfuse s’auto-héberge gratuitement (MIT). LangSmith convient aux équipes LangChain. Helicone a changé de propriétaire, inscriptions désactivées.
+- Langfuse : le cœur s’auto-héberge gratuitement
+- Helicone : nouveaux propriétaires, inscriptions fermées
+- PromptLayer : versions de prompts et logs
+- **LangSmith, Langfuse, Helicone et PromptLayer tracent et journalisent les appels LLM en production et suivent leur coût.** Choisissez LangSmith si vous développez avec LangChain, Langfuse si vous voulez auto-héberger gratuitement un cœur open source, et PromptLayer si le versionnage des prompts pas
+- LangSmith Plus : 39 $/siège/mois plus facturation à l’usage (LangChain Standard Units, 1,00 $ l’unité) ; l’offre Developer gratuite inclut 5 000 traces de base/mois et 1 siège
+- Langfuse : cœur sous licence MIT, auto-hébergeable gratuitement ; certaines fonctions entreprise exigent une licence. L’offre cloud Hobby gratuite couvre 50 000 unités/mois pour 2 utilisateurs
+- Helicone : intégré à Experiential Labs, inscriptions cloud désactivées (vérifié le 11/12/2026) ; le code est open source sous Apache 2.0
+- Langfuse a été racheté par ClickHouse (annonce de janvier 2026) ; Helicone a été racheté par Mintlify en mars 2026 et indique désormais faire partie d’Experiential Labs
+- LangSmith est le plus intégré à LangChain et LangGraph : le traçage est automatique si vous utilisez ces frameworks. L’offre Plus coûte 39 $/siège/mois plus l’usage.
+- Langfuse permet d’auto-héberger gratuitement toutes les fonctions de base sous licence MIT ; les journaux d’audit, le RBAC par projet ou la gestion de la rétention exigent une licence Enterprise. L’offre cloud Hobby est gratuite pour 50 000 unités/mois et 2 utilisateurs.
+- Helicone est un logger fonctionnant en proxy. Mintlify l’a racheté en mars 2026 et a annoncé un mode maintenance ; son site indique qu’il fait désormais partie d’Experiential Labs, et les inscriptions cloud sont désactivées.
+- PromptLayer réunit versionnage des prompts, journalisation des requêtes et évaluations. Il n’existe pas de version open source, et l’auto-hébergement est réservé à l’offre Enterprise.
+- Les offres cloud gratuites sont plafonnées : 5 000 traces de base/mois chez LangSmith, 50 000 unités chez Langfuse Hobby, 2 500 requêtes chez PromptLayer. Au-delà, il faut payer ou auto-héberger.
+- Transparence : les liens vers les éditeurs sur cette page sont de simples liens produit. PromptQuorum n’a aucune relation d’affiliation avec ces quatre éditeurs. PromptQuorum est notre propre produit.
+- **Nous comparons les quatre outils sur cinq critères de traçage en production : effort d’intégration, auto-hébergement, frameworks pris en charge, coût à grande échelle et fonctions d’évaluation.** La comparaison repose sur les pages tarifaires, la documentation et les annonces des éditeurs, pas sur
+- **[LangSmith](https://www.langchain.com/pricing) est la plateforme d’observabilité de LangChain : le traçage est automatique pour les applications LangChain et LangGraph.** En dehors de cet écosystème, LangSmith fonctionne via son SDK, mais l’instrumentation reste à votre charge. Vous pouvez démarre
+- Offre Developer gratuite : 1 siège, jusqu’à 5 000 traces de base/mois, puis paiement à l’usage. Offre Plus : 39 $/siège/mois, sièges illimités, jusqu’à 10 000 traces de base/mois incluses, puis à l’usage. Les produits comme Engine, Fleet et Sandboxes sont mesurés en LangChain Standard Units (LSU) à 
+- À l’usage : traces supplémentaires, plus LangChain Standard Units à 1,00 $
+- Les traces en dépassement et les LSU s’ajoutent aux 39 $ par siège : une forte charge peut coûter plus en usage qu’en sièges. Estimez la consommation sur un pilote avant de passer à Plus à grande échelle.
+- Langfuse : le cœur s’auto-héberge gratuitement
+- **[Langfuse](https://langfuse.com/pricing) est une plateforme open source dont les fonctions de base sont sous licence MIT et auto-hébergeables gratuitement.** ClickHouse a annoncé en janvier 2026 le rachat de Langfuse ; l’annonce précise que le cœur reste sous MIT, que l’auto-hébergement continue e
+- Auto-hébergé (open source) : gratuit, licence MIT, avec traçage, gestion des prompts, évaluations et SSO entreprise. Cloud Hobby : gratuit, 50 000 unités/mois, 2 utilisateurs, 30 jours d’accès aux données. Cloud Core : 29 $/mois, 100 000 unités/mois incluses, utilisateurs illimités, 90 jours, 8 $ pa
+- Langfuse liste des intégrations avec OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama et Amazon Bedrock, ainsi qu’OpenTelemetry. Pour l’évaluation : jeux de données, expériences, évaluateurs LLM-as-judge et annotation humaine.
+- Cœur auto-hébergé : licence MIT, gratuit ; certaines fonctions entreprise sous licence
+- Intégrations : OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Racheté par ClickHouse (annonce de janvier 2026)
+- Jeux de données, expériences et évaluateurs LLM-as-judge font partie de la version auto-hébergée gratuite. Au lieu d’un abonnement, vous assumez l’infrastructure et l’exploitation.
+- Helicone : nouveaux propriétaires, inscriptions fermées
+- **[Helicone](https://www.helicone.ai/pricing) est un outil d’observabilité fonctionnant en proxy, mais vérifiez sa situation avant de le choisir : sa page d’inscription cloud indique que les inscriptions sont désactivées (vérifié le 11/12/2026).** [Mintlify a annoncé le 3 mars 2026](https://www.mint
+- La page tarifaire affiche toujours ces offres. Hobby (gratuit) : 10 000 requêtes/mois, 1 Go de stockage, 7 jours de rétention, 1 siège. Pro : 79 $/mois, sièges illimités, 1 mois de rétention. Team : 799 $/mois, SOC-2 et HIPAA, 3 mois de rétention. Enterprise : sur devis, déploiement sur site, SSO SA
+- Techniquement, vous pointez l’URL de base de votre API vers Helicone et ajoutez un en-tête, sans wrapper SDK. Le [code sur GitHub](https://github.com/Helicone/helicone) est sous Apache 2.0 et s’auto-héberge avec Docker. Si vous cherchez un nouveau service géré, regardez Langfuse, LangSmith ou Prompt
+- En proxy : changer l’URL de base et ajouter un en-tête, sans wrapper SDK
+- Open source (Apache 2.0), auto-hébergement avec Docker
+- Inscriptions cloud désactivées (vérifié le 11/12/2026) ; racheté par Mintlify en mars 2026, désormais chez Experiential Labs
+- Vous utilisez déjà Helicone ?
+- Exportez les données à conserver, interrogez l’éditeur sur la feuille de route et le traitement des données sous le nouveau propriétaire, et testez une seconde solution de traçage en parallèle avant d’être contraint de migrer.
+- PromptLayer : versions de prompts et logs
+- **[PromptLayer](https://www.promptlayer.com/pricing) met le versionnage des prompts au centre, avec journalisation des requêtes et évaluations autour.** La connexion passe par ses SDK et par OpenTelemetry. L’offre gratuite couvre 2 500 requêtes/mois.
+- Contrepartie : pas de version open source, et l’auto-hébergement n’est proposé qu’en Enterprise. Il convient aux équipes qui veulent que des non-développeurs modifient et versionnent les prompts et voient les requêtes associées au même endroit.
+- Pas de version open source ; auto-hébergement en Enterprise uniquement
+- Connexion via ses SDK et OpenTelemetry
+- **Aucun outil ne gagne sur tous les critères. LangSmith est le plus intégré à LangChain ; Langfuse offre un cœur auto-hébergeable gratuit ; PromptLayer privilégie le versionnage des prompts ; Helicone concerne surtout ceux qui l’utilisent déjà ou veulent auto-héberger son code.**
+- Chaque offre cloud gratuite a un plafond. Auto-héberger Langfuse ou Helicone supprime les frais de l’éditeur, mais les serveurs et le temps d’exploitation restent à payer.
+- Équipes ayant besoin d’un auto-hébergement gratuit → Langfuse
+- Cœur sous MIT, auto-hébergeable gratuitement, avec de nombreuses intégrations.
+- Équipes déjà sur Helicone → préparer la suite
+- Nouveau propriétaire et inscriptions cloud désactivées. Vérifiez la feuille de route avec l’éditeur ou testez une alternative.
+- Équipes qui privilégient le versionnage des prompts → PromptLayer
+- Versions de prompts, logs et évaluations au même endroit, si l’open source n’est pas nécessaire.
+- Tant qu’aucune fonctionnalité LLM n’est en production, vous pouvez vous passer des quatre. Commencez par les tests et l’évaluation avant déploiement (par exemple Promptfoo, Braintrust ou Vellum, voir [Outils de test et d’évaluation de prompts 2026](/fr/prompt-engineering/best-prompt-testing-evaluati
+- Si vous n’utilisez pas LangChain/LangGraph, évaluez aussi Langfuse. Il fonctionne avec de nombreux frameworks sans exiger LangChain.
+- Sous-estimer les frais à l’usage sur LangSmith Plus
+- Le prix de 39 $ par siège n’inclut ni les traces en dépassement ni les LangChain Standard Units, qui peuvent dépasser le coût des sièges à fort volume.
+- Choisir Helicone pour un nouveau projet sans vérifier sa situation
+- D’anciens comparatifs décrivent encore une inscription rapide. Le produit a changé deux fois de propriétaire en 2026 et sa page d’inscription cloud indique que les inscriptions sont désactivées.
+- Consultez le site de l’éditeur avant de compter dessus. Pour une nouvelle installation gérée, commencez par Langfuse, LangSmith ou PromptLayer.
+- Vérifiez votre framework principal : LangChain/LangGraph → traçage automatique avec LangSmith ; sinon → comparez Langfuse et PromptLayer.
+- Décidez tôt de l’auto-hébergement. Langfuse et Helicone publient du code open source à exploiter vous-même ; LangSmith et PromptLayer le proposent en offre Enterprise.
+- Réévaluez à 90 jours : propriétaires, tarifs et limites évoluent dans cette catégorie.
+- LangSmith, Langfuse et PromptLayer ont des offres cloud gratuites. Faites-y passer du trafic réel quelques semaines avant de payer, pour voir si l’outil convient à votre équipe.
+- Le cœur de Langfuse est sous licence MIT et s’auto-héberge gratuitement sans limite de durée ; certaines fonctions entreprise exigent une licence payante. Langfuse Cloud propose aussi une offre Hobby gratuite (50 000 unités/mois, 2 utilisateurs), qui n’est pas un essai limité dans le temps mais rest
+- Une équipe de 5 personnes paie 29 $/mois sur Langfuse Core, plus l’usage au-delà de 100 000 unités. Sur LangSmith Plus, les sièges coûtent 195 $/mois (39 $ × 5) avant l’usage. PromptLayer est gratuit jusqu’à 2 500 requêtes/mois, puis Pro coûte 49 $/mois.
+- Non. PromptLayer est centré sur le versionnage des prompts, avec logs et évaluations, sans version open source. LangSmith est étroitement lié à l’écosystème LangChain, et Langfuse offre un cœur MIT auto-hébergeable.
+- Oui, mais cela ajoute coûts et maintenance. Une migration justifie d’en faire tourner deux un temps, par exemple envoyer le trafic vers Langfuse en parallèle de Helicone. Au quotidien, choisissez-en un.
+- Non. L’auto-hébergement garde les données sur une infrastructure que vous contrôlez, ce qui soutient les exigences de résidence des données, mais la conformité RGPD et HIPAA dépend aussi de vos propres contrôles d’accès, chiffrement, journaux d’audit et accords de traitement des données — l’auto-héb
+- Helicone est-il encore disponible en 2026 ?
+- En partie. Mintlify a racheté Helicone en mars 2026 et annoncé un mode maintenance ; le site indique désormais qu’il fait partie d’Experiential Labs. Le 11/12/2026, la page d’inscription cloud indiquait que les inscriptions sont désactivées. Les utilisateurs existants peuvent toujours se connecter, 
+- [Tarifs LangSmith — LangChain](https://www.langchain.com/pricing) — page tarifaire officielle ; base des limites Developer/Plus, des 39 $ par siège, du prix des LSU et de la rétention
+- [Tarifs Helicone](https://www.helicone.ai/pricing) — page officielle ; base des limites des offres et de la mention d’Experiential Labs
+- [Mintlify rachète Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — annonce du 3 mars 2026, y compris le mode maintenance
+- [Dépôt GitHub de Helicone](https://github.com/Helicone/helicone) — licence Apache 2.0 et auto-hébergement avec Docker
+- [Tarifs PromptLayer](https://www.promptlayer.com/pricing) — page officielle ; base des limites Free/Pro/Team et de l’auto-hébergement réservé à Enterprise
+- [Dépôt GitHub de Langfuse](https://github.com/langfuse/langfuse) — code source et licence
+- LangSmith, Langfuse, Helicone et PromptLayer : traçage, coûts, auto-hébergement et tarifs. Helicone a changé de propriétaire, inscriptions désactivées.
+- Plateforme d’observabilité avec traçage automatique pour LangChain et LangGraph. Offre Developer gratuite (5 000 traces, 1 siège) ; Plus à 39 $/siège/mois plus l’usage.
+- Plateforme d’observabilité et d’évaluation LLM avec un cœur MIT auto-hébergeable gratuitement. Cloud Hobby gratuit ; Core 29 $/mois. Rachetée par ClickHouse.
+- Outil d’observabilité LLM open source fonctionnant en proxy. Intégré à Experiential Labs ; inscriptions cloud désactivées (vérifié le 11/12/2026).
+- Versionnage des prompts, journalisation et évaluations. Offre gratuite (2 500 requêtes, 5 utilisateurs) ; Pro 49 $/mois. Auto-hébergement en Enterprise uniquement.
+- Le cœur de Langfuse est sous licence MIT et s’auto-héberge gratuitement sans limite de durée ; certaines fonctions entreprise exigent une licence payante. Langfuse Cloud propose aussi une offre Hobby gratuite (50 000 unités/mois, 2 utilisateurs), qui n’est pas un essai limité dans le temps mais rest
+- Helicone est-il encore disponible en 2026 ?
+- En partie. Mintlify a racheté Helicone en mars 2026 et annoncé un mode maintenance ; le site indique désormais qu’il fait partie d’Experiential Labs. Le 11/12/2026, la page d’inscription cloud indiquait que les inscriptions sont désactivées. Les utilisateurs existants peuvent toujours se connecter, 
+- LangSmithとLangfuseの違い、料金、セルフホストをHelicone・PromptLayerと比較。Heliconeは所有者が変わり、新規登録は停止中です。
+- LangSmithはLangChain利用チーム向け。Langfuseは中核機能を無料でセルフホスト可能。Heliconeは所有者が変更。PromptLayerはプロンプト管理とログが中心です。
+- Langfuseは中核機能を無料でセルフホスト(MIT)。LangSmithはLangChain向き。Heliconeは所有者が変わり新規登録は停止中です。
+- Langfuse：中核機能は無料でセルフホスト可能
+- **LangSmith、Langfuse、Helicone、PromptLayerは、本番環境のLLM呼び出しをトレース・記録し、コストを監視するツールです。** LangChainで開発するならLangSmith、オープンソースの中核を無料でセルフホストしたいならLangfuse、プロンプトのバージョン管理を重視するならPromptLayerが向いています。Heliconeは現在Experiential Labsの傘下で、クラウドの登録ページには新規登録が無効と表示されています(2026年12月11日確認)。主に既存ユーザーとセルフホスト向けの選択肢です。
+- LangSmith Plus：1席あたり月$39＋従量課金(LangChain Standard Units、1単位$1.00)。無料のDeveloperは月5,000ベーストレース・1席
+- Langfuse：中核はMITライセンスで無料セルフホスト可能。一部の企業向け機能はライセンスが必要。無料のクラウドHobbyは月50,000ユニット・2ユーザー
+- Helicone：Experiential Labsの傘下。クラウドの新規登録は無効(2026年12月11日確認)。コードはApache 2.0のオープンソース
+- LangfuseはClickHouseが買収(2026年1月発表)。Heliconeは2026年3月にMintlifyが買収し、現在はExperiential Labsの一部と表示しています
+- LangSmithはLangChainとLangGraphとの統合が最も深く、これらで開発していれば自動でトレースされます。Plusは1席月$39＋従量課金です。
+- Langfuseは中核機能をすべてMITライセンスで無料セルフホストできます。監査ログ、プロジェクト単位のRBAC、データ保持管理などはEnterpriseライセンスが必要です。クラウドHobbyは月50,000ユニット・2ユーザーまで無料です。
+- Heliconeはプロキシ型のロガーです。2026年3月にMintlifyが買収してメンテナンスモードを発表し、現在サイトはExperiential Labsの一部と表示しています。クラウドの新規登録は無効です。
+- PromptLayerはプロンプトのバージョン管理、リクエストログ、評価をまとめたツールです。オープンソース版はなく、セルフホストはEnterpriseのみです。
+- クラウドの無料枠には上限があります。LangSmithは月5,000ベーストレース、Langfuse Hobbyは50,000ユニット、PromptLayerは2,500リクエストです。超える場合は有料かセルフホストになります。
+- 開示：このページのベンダーリンクは通常の製品リンクです。PromptQuorumはこの4社とアフィリエイト関係にありません。PromptQuorumは当社の製品です。
+- **本番トレースの5つの基準(導入の手間、セルフホスト、対応フレームワーク、規模拡大時のコスト、評価機能)で4ツールを比較します。** 各社の料金ページ、ドキュメント、発表に基づく比較で、実機テストは行っていません。
+- **[LangSmith](https://www.langchain.com/pricing)はLangChain社の可観測性プラットフォームで、LangChainとLangGraphのアプリは自動でトレースされます。** それ以外の環境ではSDK経由で利用でき、計装は自分で追加します。月5,000ベーストレースの無料Developerから始められます。
+- 無料のDeveloper：1席、月5,000ベーストレースまで、超過分は従量課金。Plus：1席月$39、席数無制限、月10,000ベーストレースを含み、超過分は従量課金。Engine、Fleet、Sandboxesなどは1単位$1.00のLangChain Standard Units(LSU)で計量されます。ベーストレースの保存は14日、拡張トレースは180日です。Enterpriseは個別見積もりで、セルフホスト／ハイブリッド構成、SSO、RBACが加わります。
+- 従量課金：超過トレースと、1単位$1.00のLangChain Standard Units
+- 超過トレースとLSUは1席$39の基本料金に上乗せされるため、負荷が高いと利用料が席料金を超えることがあります。本格導入前に試験運用で消費量を見積もってください。
+- Langfuse：中核機能は無料でセルフホスト可能
+- **[Langfuse](https://langfuse.com/pricing)は、中核機能がMITライセンスで無料セルフホストできるオープンソースのプラットフォームです。** ClickHouseは2026年1月にLangfuseの買収を発表しました。発表では、中核はMITのまま、セルフホストは継続、Langfuse Cloudも稼働を続けるとされています。セルフホストするか、クレジットカードなしでクラウドHobbyから始められます。
+- セルフホスト(オープンソース)：無料、MITライセンス。トレース、プロンプト管理、評価、企業向けSSOを含みます。Cloud Hobby：無料、月50,000ユニット、2ユーザー、データ参照30日。Cloud Core：月$29、月100,000ユニット込み、ユーザー無制限、90日、追加10万ユニットごとに$8。Cloud Pro：月$199、月100,000ユニット込み、ユーザー無制限、3年。企業向けSSOとプロジェクト単位のRBACは月$300のTeamsアドオンです。Cloud Enterprise：月$2,499、監査ログとサポートSLAが加わります。別料金のセルフホスト版Enterp
+- LangfuseはOpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrockとの連携とOpenTelemetryに対応しています。評価機能はデータセット、実験、LLM-as-judge評価、人手アノテーションです。
+- セルフホストの中核：MITライセンスで無料。一部の企業向け機能は要ライセンス
+- 連携：OpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrock
+- データセット、実験、LLM-as-judge評価は無料のセルフホスト版に含まれます。サブスクリプションの代わりに、インフラと運用の手間を自分で負担します。
+- **[Helicone](https://www.helicone.ai/pricing)はプロキシ型の可観測性ツールですが、選ぶ前に現状を確認してください。クラウドの登録ページには新規登録が無効と表示されています(2026年12月11日確認)。** [Mintlifyは2026年3月3日に](https://www.mintlify.com/blog/mintlify-acquires-helicone)Heliconeの買収と、セキュリティ更新・不具合修正・新モデル対応を続けるメンテナンスモードでの運営を発表しました。現在のHelicone公式サイトには「Helicone is now p
+- 料金ページには次のプランが掲載されたままです。Hobby(無料)：月10,000リクエスト、1 GB、保存7日、1席。Pro：月$79、席数無制限、保存1か月。Team：月$799、SOC-2とHIPAA、保存3か月。Enterprise：個別見積もり、オンプレミス、SAML SSO。これらを前提にする前に、利用できる内容をベンダーに確認してください。
+- 仕組みとしては、APIのベースURLをHeliconeに向けてヘッダーを追加するだけで、SDKラッパーは不要です。[GitHubのコード](https://github.com/Helicone/helicone)はApache 2.0で、Dockerでセルフホストできます。新しくマネージドサービスを探す場合は、Langfuse、LangSmith、PromptLayerを検討してください。
+- プロキシ型：ベースURLの変更とヘッダー追加のみ、SDKラッパー不要
+- オープンソース(Apache 2.0)、Dockerでセルフホスト
+- クラウドの新規登録は無効(2026年12月11日確認)。2026年3月にMintlifyが買収、現在はExperiential Labsの一部
+- 保存が必要なデータをエクスポートし、新しい所有者のもとでのロードマップとデータの扱いをベンダーに確認してください。移行を迫られる前に、別のトレース手段を並行して試すと安全です。
+- **[PromptLayer](https://www.promptlayer.com/pricing)はプロンプトのバージョン管理を中心に、リクエストログと評価を備えています。** 接続は独自SDKとOpenTelemetryで行います。無料プランは月2,500リクエストまでです。
+- 注意点：オープンソース版はなく、セルフホストはEnterpriseのみです。エンジニア以外もプロンプトを編集・バージョン管理し、関連するリクエストを一か所で確認したいチームに向いています。
+- オープンソース版なし。セルフホストはEnterpriseのみ
+- **すべての基準で勝るツールはありません。LangSmithはLangChainとの統合が最も深く、Langfuseは中核を無料でセルフホストでき、PromptLayerはプロンプト管理重視です。Heliconeは主に既存ユーザーか、コードをセルフホストしたい場合の選択肢です。**
+- どのクラウド無料枠にも上限があります。LangfuseやHeliconeをセルフホストすればベンダー料金は不要ですが、サーバー代と運用時間はかかります。
+- 無料でセルフホストしたいチーム → Langfuse
+- 中核はMITライセンスで無料セルフホスト可能、連携先も豊富です。
+- すでにHeliconeを使うチーム → 次の手を計画
+- 所有者が変わり、クラウドの新規登録は無効です。ロードマップをベンダーに確認するか、代替を試してください。
+- プロンプトのバージョン管理を重視するチーム → PromptLayer
+- オープンソースが不要なら、バージョン管理・ログ・評価を一か所で扱えます。
+- 本番稼働中のLLM機能がまだなければ、4つとも不要です。まずデプロイ前のテストと評価(Promptfoo、Braintrust、Vellumなど。[プロンプトテスト&評価ツール2026](/ja/prompt-engineering/best-prompt-testing-evaluation-tools)を参照)から始め、実トラフィックが発生してからトレースを追加してください。
+- LangChain/LangGraphを使っていないなら、Langfuseも評価してください。LangChainなしで多くのフレームワークに対応します。
+- LangSmith Plusの従量課金を過小評価する
+- 1席$39には超過トレースやLangChain Standard Unitsが含まれず、利用量が多いと席料金を超えることがあります。
+- 現状を確認せずに新規プロジェクトでHeliconeを選ぶ
+- 古い比較記事は手軽に登録できると説明しています。しかし2026年に所有者が2回変わり、クラウドの登録ページには新規登録が無効と表示されています。
+- 前提にする前にベンダーのサイトを確認してください。新しくマネージド環境を作るなら、Langfuse、LangSmith、PromptLayerから始めてください。
+- 主なフレームワークを確認：LangChain/LangGraphならLangSmithで自動トレース、それ以外はLangfuseとPromptLayerを比較。
+- セルフホストの要否は早めに決めます。LangfuseとHeliconeはオープンソースコードを公開しており、LangSmithとPromptLayerはEnterpriseプランで提供します。
+- 90日後に再評価してください。この分野では所有者、料金、上限が変わります。
+- LangSmith、Langfuse、PromptLayerには無料のクラウド枠があります。支払う前に数週間実トラフィックを流し、チームに合うか確認してください。
+- Langfuseの中核はMITライセンスで、期間の制限なく無料でセルフホストできます。一部の企業向け機能は有料ライセンスが必要です。Langfuse Cloudの無料Hobby(月50,000ユニット、2ユーザー)は期間限定の試用ではありませんが、上限があります。
+- 5人チームの場合、Langfuse Coreは月$29(10万ユニット超過分は別途)。LangSmith Plusは従量課金の前に席料金だけで月$195($39×5)。PromptLayerは月2,500リクエストまで無料、超える場合はProが月$49です。
+- いいえ。PromptLayerはプロンプトのバージョン管理が中心で、ログと評価を備え、オープンソース版はありません。LangSmithはLangChainのエコシステムと密接で、LangfuseはMITライセンスの中核をセルフホストできます。
+- 可能ですが、コストと保守が増えます。一時的に併用する理由は移行で、たとえばHeliconeを使いながらLangfuseにも並行して送る場合です。普段は1つに絞ってください。
+- いいえ。セルフホストは自社が管理するインフラにデータを留めることでデータレジデンシー要件を支えますが、GDPRやHIPAAへの準拠は自社のアクセス制御・暗号化・監査ログ・データ処理契約にも依存します — セルフホストは一部のコンプライアンス体制には必要ですが、それだけでは十分ではありません。Langfuseのクラウド Pro層は、代わりにコンプライアンス対応済みのマネージドオプションを好むチーム向けに、HIPAA対応とSOC2/ISO27001レポートを記載しています。これは法的助言ではありません。
+- 一部は使えます。2026年3月にMintlifyがHeliconeを買収してメンテナンスモードを発表し、現在サイトはExperiential Labsの一部と表示しています。2026年12月11日時点で、クラウドの登録ページには新規登録が無効と表示されていました。既存ユーザーのログイン画面は残っており、Apache 2.0のコードはセルフホストできます。
+- [LangSmith料金 — LangChain](https://www.langchain.com/pricing) — 公式料金ページ。Developer/Plusの上限、1席$39、LSU価格、トレース保存期間の根拠
+- [Helicone料金](https://www.helicone.ai/pricing) — 公式料金ページ。各プランの上限とExperiential Labsの告知の根拠
+- [MintlifyによるHelicone買収](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026年3月3日の発表。メンテナンスモードを含む
+- [HeliconeのGitHubリポジトリ](https://github.com/Helicone/helicone) — Apache 2.0ライセンスとDockerでのセルフホスト
+- [PromptLayer料金](https://www.promptlayer.com/pricing) — 公式料金ページ。Free/Pro/Teamの上限とセルフホストがEnterpriseのみである根拠
+- [LangfuseのGitHubリポジトリ](https://github.com/langfuse/langfuse) — ソースコードとライセンス
+- LangSmithとLangfuseの違い、料金、セルフホストをHelicone・PromptLayerと比較。Heliconeは所有者が変わり、新規登録は停止中です。
+- LangChainとLangGraphを自動トレースする可観測性プラットフォーム。無料Developer(5,000トレース、1席)、Plusは1席月$39＋従量課金。
+- 中核がMITライセンスで無料セルフホスト可能なLLM可観測性・評価プラットフォーム。クラウドHobby無料、Core月$29。ClickHouseが買収。
+- プロキシ型のオープンソースLLM可観測性ツール。Experiential Labsの傘下で、クラウドの新規登録は無効(2026年12月11日確認)。
+- プロンプトのバージョン管理、リクエストログ、評価。無料枠(2,500リクエスト、5ユーザー)、Pro月$49。セルフホストはEnterpriseのみ。
+- Langfuseの中核はMITライセンスで、期間の制限なく無料でセルフホストできます。一部の企業向け機能は有料ライセンスが必要です。Langfuse Cloudの無料Hobby(月50,000ユニット、2ユーザー)は期間限定の試用ではありませんが、上限があります。
+- 一部は使えます。2026年3月にMintlifyがHeliconeを買収してメンテナンスモードを発表し、現在サイトはExperiential Labsの一部と表示しています。2026年12月11日時点で、クラウドの登録ページには新規登録が無効と表示されていました。既存ユーザーのログイン画面は残っており、Apache 2.0のコードはセルフホストできます。
+- 对比 LangSmith、Langfuse、Helicone、PromptLayer 的追踪、成本监控、自托管与价格。注意：Helicone 已易主，新用户注册已停用。
+- LangSmith 适合 LangChain 团队；Langfuse 核心功能可免费自托管；Helicone 已更换所有者；PromptLayer 侧重提示词版本管理与日志。
+- Langfuse 核心功能可免费自托管（MIT）；LangSmith 适合 LangChain 团队；Helicone 已易主且停用新注册。完整对比见正文。
+- **LangSmith、Langfuse、Helicone 和 PromptLayer 用于追踪、记录生产环境中的 LLM 调用并监控成本。** 基于 LangChain 开发选 LangSmith；想免费自托管开源核心选 Langfuse；最看重提示词版本管理选 PromptLayer。Helicone 现归属 Experiential Labs，其云端注册页显示注册已停用（2026-12-11 核查），因此主要适合现有用户或自托管。
+- LangSmith Plus：每席位每月 $39，另按用量计费（LangChain Standard Units，每单位 $1.00）；免费 Developer 版含每月 5,000 条基础追踪、1 个席位
+- Langfuse：核心采用 MIT 许可，可免费自托管；部分企业功能需要许可证。免费云端 Hobby 版为每月 50,000 单位、2 个用户
+- Helicone：现属 Experiential Labs，云端注册已停用（2026-12-11 核查）；代码以 Apache 2.0 开源
+- Langfuse 被 ClickHouse 收购（2026 年 1 月宣布）；Helicone 于 2026 年 3 月被 Mintlify 收购，现显示隶属 Experiential Labs
+- LangSmith 与 LangChain、LangGraph 的集成最深：使用这两个框架即可自动追踪。Plus 版每席位每月 $39，另按用量计费。
+- Langfuse 的全部核心功能可在 MIT 许可下免费自托管；审计日志、项目级 RBAC、数据保留管理等需要 Enterprise 许可证。云端 Hobby 版每月 50,000 单位、2 个用户内免费。
+- Helicone 是基于代理的日志工具。Mintlify 于 2026 年 3 月收购它并宣布进入维护模式；其网站现称隶属 Experiential Labs，云端注册已停用。
+- PromptLayer 集提示词版本管理、请求日志和评估于一体。没有开源版本，自托管仅限 Enterprise 套餐。
+- 云端免费额度有上限：LangSmith 每月 5,000 条基础追踪，Langfuse Hobby 50,000 单位，PromptLayer 2,500 次请求。超出后需付费或自托管。
+- 披露：本页的厂商链接为普通产品链接。PromptQuorum 与这四家厂商没有联盟分成关系。PromptQuorum 是我们自己的产品。
+- **我们按生产追踪的五项标准比较这四款工具：集成工作量、自托管、框架覆盖、规模化成本和评估功能。** 比较依据厂商的价格页、文档和公告，并非实测。
+- **[LangSmith](https://www.langchain.com/pricing) 是 LangChain 自家的可观测性平台：LangChain 和 LangGraph 应用可自动追踪。** 在该生态之外可通过 SDK 使用，但需要自行添加埋点。可从免费的 Developer 版开始，每月 5,000 条基础追踪。
+- 免费 Developer 版：1 个席位，每月最多 5,000 条基础追踪，超出按量付费。Plus 版：每席位每月 $39，席位不限，含每月最多 10,000 条基础追踪，超出按量付费。Engine、Fleet、Sandboxes 等产品按 LangChain Standard Units（LSU）计量，每单位 $1.00。基础追踪保留 14 天，扩展追踪保留 180 天。Enterprise 版单独报价，增加自托管或混合部署、SSO 和 RBAC。
+- 按量计费：超额追踪费用，加上每单位 $1.00 的 LangChain Standard Units
+- 超额追踪和 LSU 费用在每席位 $39 之外另计，高负载时用量费用可能超过席位费。大规模采用 Plus 前，先用试点估算消耗。
+- **[Langfuse](https://langfuse.com/pricing) 是开源平台，核心功能采用 MIT 许可，可免费自托管。** ClickHouse 于 2026 年 1 月宣布收购 Langfuse；公告称核心继续使用 MIT 许可，自托管照旧，Langfuse Cloud 继续运行。可以自托管，或无需信用卡从云端 Hobby 版开始。
+- 自托管（开源）：免费，MIT 许可，包含追踪、提示词管理、评估和企业 SSO。Cloud Hobby：免费，每月 50,000 单位，2 个用户，数据访问 30 天。Cloud Core：每月 $29，含每月 100,000 单位，用户不限，90 天，每增加 10 万单位 $8。Cloud Pro：每月 $199，含每月 100,000 单位，用户不限，3 年；企业 SSO 和项目级 RBAC 需每月 $300 的 Teams 附加包。Cloud Enterprise：每月 $2,499，增加审计日志和支持 SLA。另行计价的自托管 Enterprise 许可证增加项目级 RBAC、审计日志、
+- Langfuse 列出的集成包括 OpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrock，并支持 OpenTelemetry。评估方面提供数据集、实验、LLM-as-judge 评估器和人工标注。
+- 自托管核心：MIT 许可，免费；部分企业功能需许可证
+- 集成：OpenAI SDK、LangChain、LlamaIndex、Haystack、LiteLLM、Vercel AI SDK、Ollama、Amazon Bedrock
+- 已被 ClickHouse 收购（2026 年 1 月宣布）
+- 数据集、实验和 LLM-as-judge 评估器都包含在免费自托管版中。省下订阅费，但基础设施和运维由你承担。
+- **[Helicone](https://www.helicone.ai/pricing) 是基于代理的可观测性工具，但选用前请先确认现状：其云端注册页显示注册已停用（2026-12-11 核查）。** [Mintlify 于 2026 年 3 月 3 日宣布](https://www.mintlify.com/blog/mintlify-acquires-helicone)收购 Helicone，并以维护模式运营，继续发布安全更新、缺陷修复和新模型支持。Helicone 网站现显示：“Helicone is now part of Experiential Labs. Details to 
+- 价格页仍列出以下套餐。Hobby（免费）：每月 10,000 次请求，1 GB 存储，保留 7 天，1 个席位。Pro：每月 $79，席位不限，保留 1 个月。Team：每月 $799，SOC-2 与 HIPAA，保留 3 个月。Enterprise：单独报价，本地部署，SAML SSO。据此规划前，请向厂商确认你能使用哪些内容。
+- 技术上，只需把 API 基础 URL 指向 Helicone 并添加一个请求头，无需 SDK 封装。[GitHub 上的代码](https://github.com/Helicone/helicone)采用 Apache 2.0 许可，可用 Docker 自托管。如需新的托管服务，请考虑 Langfuse、LangSmith 或 PromptLayer。
+- 基于代理：改基础 URL 并加请求头，无需 SDK 封装
+- 开源（Apache 2.0），可用 Docker 自托管
+- 云端注册已停用（2026-12-11 核查）；2026 年 3 月被 Mintlify 收购，现属 Experiential Labs
+- 导出需要保留的数据，向厂商询问新所有者下的路线图和数据处理方式，并在被迫迁移之前并行测试另一套追踪方案。
+- **[PromptLayer](https://www.promptlayer.com/pricing) 以提示词版本管理为核心，配有请求日志和评估功能。** 通过自家 SDK 和 OpenTelemetry 接入。免费套餐为每月 2,500 次请求。
+- 取舍：没有开源版本，自托管仅在 Enterprise 提供。适合希望非工程师也能编辑、管理提示词版本，并在同一处查看相关请求的团队。
+- 通过自家 SDK 和 OpenTelemetry 接入
+- **没有哪款工具在所有标准上胜出。LangSmith 与 LangChain 集成最深；Langfuse 提供可免费自托管的核心；PromptLayer 侧重提示词版本管理；Helicone 主要适合现有用户或想自托管其代码的团队。**
+- 这里的云端免费套餐都有上限。自托管 Langfuse 或 Helicone 可免去厂商费用，但服务器和运维时间仍要花钱。
+- 已在使用 Helicone 的团队 → 规划下一步
+- 它已更换所有者，云端注册已停用。向厂商确认路线图，或测试替代方案。
+- 最看重提示词版本管理的团队 → PromptLayer
+- 如果不需要开源，版本管理、日志和评估可在一处完成。
+- 如果还没有任何 LLM 功能上线，这四款工具都可以暂时不用。先做部署前测试与评估（如 Promptfoo、Braintrust、Vellum，参见[Prompt测试与评估工具2026](/prompt-engineering/best-prompt-testing-evaluation-tools)），有了真实流量再接入追踪。
+- 如果不用 LangChain/LangGraph，也应评估 Langfuse。它支持多种框架，且不要求使用 LangChain。
+- 每席位 $39 不含超额追踪和 LangChain Standard Units，高用量时这部分可能超过席位费。
+- 较早的对比文章仍称注册很快。但该产品在 2026 年两次更换所有者，云端注册页显示注册已停用。
+- 据此规划前先查看厂商网站。新建托管方案可从 Langfuse、LangSmith 或 PromptLayer 开始。
+- 确认主要框架：LangChain/LangGraph → LangSmith 自动追踪；其他框架 → 比较 Langfuse 和 PromptLayer。
+- 尽早决定是否自托管。Langfuse 和 Helicone 公开了可自行运行的开源代码；LangSmith 和 PromptLayer 在 Enterprise 套餐中提供自托管。
+- 90 天后重新评估，因为这一领域的所有者、价格和额度会变化。
+- LangSmith、Langfuse 和 PromptLayer 都有免费云端套餐。付费前先用真实流量跑几周，看是否符合团队的工作方式。
+- Langfuse 核心采用 MIT 许可，可不限时间免费自托管；部分企业功能需要付费许可证。Langfuse Cloud 另有免费 Hobby 版（每月 50,000 单位、2 个用户），不是限时试用，但有额度上限。
+- 5 人团队使用 Langfuse Core 为每月 $29，超过 10 万单位的用量另计。LangSmith Plus 仅席位费就是每月 $195（$39 × 5），用量费另计。PromptLayer 每月 2,500 次请求内免费，超出可用每月 $49 的 Pro。
+- 不是。PromptLayer 以提示词版本管理为核心，配有日志和评估，没有开源版本。LangSmith 与 LangChain 生态紧密相关，Langfuse 提供可自托管的 MIT 核心。
+- 可以，但会增加成本和维护工作。短期并用的一个理由是迁移，例如在仍使用 Helicone 时同时向 Langfuse 发送数据。日常使用选一款即可。
+- 不会。自托管把数据保留在你控制的基础设施上,这有助于满足数据驻留要求,但GDPR和HIPAA合规还取决于你自己的访问控制、加密、审计日志和数据处理协议 —— 自托管对某些合规态势是必要条件,但本身并不充分。Langfuse的Pro云端层列出了HIPAA可用性以及SOC2/ISO27001报告,供更倾向合规就绪型托管方案的团队选择。以上不构成法律建议。
+- 部分可以。Mintlify 于 2026 年 3 月收购 Helicone 并宣布进入维护模式，网站现称其隶属 Experiential Labs。2026-12-11 时，云端注册页显示注册已停用。现有用户仍有登录入口，Apache 2.0 代码可以自托管。
+- [LangSmith 价格 — LangChain](https://www.langchain.com/pricing) — 官方价格页；Developer/Plus 额度、每席位 $39、LSU 价格和追踪保留期的依据
+- [Helicone 价格](https://www.helicone.ai/pricing) — 官方价格页；套餐额度和 Experiential Labs 公告的依据
+- [Mintlify 收购 Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026 年 3 月 3 日公告，含维护模式说明
+- [Helicone GitHub 仓库](https://github.com/Helicone/helicone) — Apache 2.0 许可证与 Docker 自托管
+- [PromptLayer 价格](https://www.promptlayer.com/pricing) — 官方价格页；Free/Pro/Team 额度和仅 Enterprise 可自托管的依据
+- [Langfuse GitHub 仓库](https://github.com/langfuse/langfuse) — 源代码和许可证
+- 对比 LangSmith、Langfuse、Helicone、PromptLayer 的追踪、成本监控、自托管与价格。注意：Helicone 已易主，新用户注册已停用。
+- 可自动追踪 LangChain 和 LangGraph 的可观测性平台。免费 Developer 版（5,000 条追踪、1 席位）；Plus 每席位每月 $39 另加用量费。
+- LLM 可观测性与评估平台，MIT 核心可免费自托管。云端 Hobby 免费；Core 每月 $29。已被 ClickHouse 收购。
+- 基于代理的开源 LLM 可观测性工具。现属 Experiential Labs；云端注册已停用（2026-12-11 核查）。
+- 提示词版本管理、请求日志和评估。免费套餐（2,500 次请求、5 个用户）；Pro 每月 $49。自托管仅限 Enterprise。
+- Langfuse 核心采用 MIT 许可，可不限时间免费自托管；部分企业功能需要付费许可证。Langfuse Cloud 另有免费 Hobby 版（每月 50,000 单位、2 个用户），不是限时试用，但有额度上限。
+- 部分可以。Mintlify 于 2026 年 3 月收购 Helicone 并宣布进入维护模式，网站现称其隶属 Experiential Labs。2026-12-11 时，云端注册页显示注册已停用。现有用户仍有登录入口，Apache 2.0 代码可以自托管。
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: trazas, costos, autoalojamiento y precios. Helicone cambió de dueño y el registro está desactivado.
+- LangSmith encaja con equipos LangChain. El núcleo de Langfuse se autoaloja gratis. Helicone tiene nuevos dueños. PromptLayer une versiones de prompts y logs.
+- El núcleo de Langfuse se autoaloja gratis (MIT). LangSmith encaja con equipos LangChain. Helicone cambió de dueño y el registro está desactivado.
+- Langfuse: autoaloja gratis la plataforma principal
+- Helicone: nuevos dueños, registro desactivado
+- PromptLayer: versiones de prompts y logs
+- **LangSmith, Langfuse, Helicone y PromptLayer rastrean y registran las llamadas a LLM en producción y controlan su costo.** Elige LangSmith si desarrollas con LangChain, Langfuse si quieres autoalojar gratis un núcleo de código abierto y PromptLayer si lo principal es versionar prompts. Helicone aho
+- LangSmith Plus: $39/usuario/mes más consumo (LangChain Standard Units, $1.00 cada una); el plan Developer gratuito incluye 5,000 trazas base/mes y 1 usuario
+- Langfuse: núcleo con licencia MIT, gratis si lo autoalojas; algunas funciones empresariales requieren licencia. El plan Hobby gratuito en la nube cubre 50,000 unidades/mes para 2 usuarios
+- Helicone: parte de Experiential Labs, registro en la nube desactivado (revisado el 11/12/2026); el código es abierto bajo Apache 2.0
+- ClickHouse adquirió Langfuse (anunciado en enero de 2026); Mintlify adquirió Helicone en marzo de 2026 y ahora Helicone indica que es parte de Experiential Labs
+- LangSmith es el más integrado con LangChain y LangGraph: las trazas son automáticas si ya usas esos frameworks. El plan Plus cuesta $39/usuario/mes más consumo.
+- Langfuse permite autoalojar gratis todas las funciones principales bajo licencia MIT; elementos como registros de auditoría, RBAC por proyecto o gestión de retención requieren licencia Enterprise. El plan Hobby en la nube es gratis para 50,000 unidades/mes y 2 usuarios.
+- Helicone es un registrador basado en proxy. Mintlify lo adquirió en marzo de 2026 y anunció modo de mantenimiento; su sitio dice que ahora es parte de Experiential Labs y el registro en la nube está desactivado.
+- PromptLayer combina versionado de prompts, registro de solicitudes y evaluaciones. No tiene versión de código abierto y el autoalojamiento solo está en el plan Enterprise.
+- Los planes gratuitos en la nube tienen tope: 5,000 trazas base/mes en LangSmith, 50,000 unidades en Langfuse Hobby y 2,500 solicitudes en PromptLayer. Por encima, pagas o autoalojas.
+- Aviso: los enlaces a proveedores de esta página son enlaces de producto normales. PromptQuorum no tiene relación de afiliación con estos cuatro proveedores. PromptQuorum es nuestro propio producto.
+- **Comparamos las cuatro herramientas con cinco criterios para trazas en producción: esfuerzo de integración, autoalojamiento, frameworks compatibles, costo a escala y funciones de evaluación.** La comparación se basa en páginas de precios, documentación y anuncios de los proveedores, no en pruebas p
+- **[LangSmith](https://www.langchain.com/pricing) es la plataforma de observabilidad de LangChain: las trazas son automáticas en aplicaciones LangChain y LangGraph.** Fuera de ese ecosistema funciona mediante su SDK, pero la instrumentación la añades tú. Puedes empezar con el plan Developer gratuito 
+- Plan Developer gratuito: 1 usuario, hasta 5,000 trazas base/mes y luego pago por uso. Plan Plus: $39/usuario/mes, usuarios ilimitados, hasta 10,000 trazas base/mes incluidas y luego pago por uso. Productos como Engine, Fleet y Sandboxes se miden en LangChain Standard Units (LSU) a $1.00 cada una. La
+- Por consumo: trazas adicionales más LangChain Standard Units a $1.00
+- Las trazas excedentes y las LSU se suman a los $39 por usuario, así que con mucha carga el consumo puede costar más que las licencias. Estima el uso con un piloto antes de contratar Plus a escala.
+- Langfuse: autoaloja gratis la plataforma principal
+- **[Langfuse](https://langfuse.com/pricing) es una plataforma de código abierto cuyas funciones principales tienen licencia MIT y se pueden autoalojar gratis.** ClickHouse anunció en enero de 2026 la adquisición de Langfuse; según el anuncio, el núcleo sigue bajo MIT, el autoalojamiento continúa y La
+- Autoalojado (código abierto): gratis, licencia MIT, con trazas, gestión de prompts, evaluaciones y SSO empresarial. Cloud Hobby: gratis, 50,000 unidades/mes, 2 usuarios, 30 días de acceso a datos. Cloud Core: $29/mes, 100,000 unidades/mes incluidas, usuarios ilimitados, 90 días, $8 por cada 100,000 
+- Langfuse ofrece integraciones con OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama y Amazon Bedrock, además de OpenTelemetry. Para evaluar tiene datasets, experimentos, evaluadores LLM-as-judge y anotación humana.
+- Núcleo autoalojado: licencia MIT, gratis; algunas funciones empresariales requieren licencia
+- Integraciones: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Adquirido por ClickHouse (anunciado en enero de 2026)
+- Datasets, experimentos y evaluadores LLM-as-judge forman parte de la versión autoalojada gratuita. En lugar de una suscripción, asumes la infraestructura y la operación.
+- Helicone: nuevos dueños, registro desactivado
+- **[Helicone](https://www.helicone.ai/pricing) es una herramienta de observabilidad basada en proxy, pero revisa su situación antes de elegirla: su página de registro en la nube indica que los registros están desactivados (revisado el 11/12/2026).** [Mintlify anunció el 3 de marzo de 2026](https://ww
+- La página de precios sigue mostrando estos planes. Hobby (gratis): 10,000 solicitudes/mes, 1 GB, 7 días de retención, 1 usuario. Pro: $79/mes, usuarios ilimitados, 1 mes de retención. Team: $799/mes, SOC-2 y HIPAA, 3 meses de retención. Enterprise: precio a medida, despliegue local, SSO SAML. Confir
+- Técnicamente, apuntas la URL base de tu API a Helicone y añades un encabezado, sin envoltorio SDK. El [código en GitHub](https://github.com/Helicone/helicone) tiene licencia Apache 2.0 y se puede autoalojar con Docker. Si necesitas un nuevo servicio gestionado, mira Langfuse, LangSmith o PromptLayer
+- Basado en proxy: cambia la URL base y añade un encabezado, sin SDK
+- Código abierto (Apache 2.0), autoalojamiento con Docker
+- Registro en la nube desactivado (revisado el 11/12/2026); adquirido por Mintlify en marzo de 2026, ahora parte de Experiential Labs
+- Exporta los datos que necesites conservar, pregunta al proveedor por la hoja de ruta y el tratamiento de datos con el nuevo dueño y prueba en paralelo una segunda opción de trazas antes de tener que migrar.
+- PromptLayer: versiones de prompts y logs
+- **[PromptLayer](https://www.promptlayer.com/pricing) se centra en el versionado de prompts, con registro de solicitudes y evaluaciones.** Se conecta mediante sus SDK y OpenTelemetry. El plan gratuito cubre 2,500 solicitudes/mes.
+- Contrapartida: no hay versión de código abierto y el autoalojamiento solo se ofrece en Enterprise. Encaja en equipos que quieren que personas no técnicas editen y versionen prompts y vean las solicitudes en un solo lugar.
+- Sin versión de código abierto; autoalojamiento solo en Enterprise
+- Se conecta mediante sus SDK y OpenTelemetry
+- **Ninguna herramienta gana en todos los criterios. LangSmith es la más integrada con LangChain; Langfuse ofrece un núcleo autoalojable gratis; PromptLayer prioriza el versionado de prompts; Helicone interesa sobre todo si ya lo usas o quieres autoalojar su código.**
+- Todos los planes gratuitos en la nube tienen un tope. Autoalojar Langfuse o Helicone elimina la cuota del proveedor, pero sigues pagando servidores y tiempo de operación.
+- Equipos que necesitan autoalojamiento gratuito → Langfuse
+- Núcleo MIT, gratis si lo autoalojas, con muchas integraciones.
+- Equipos que ya usan Helicone → planifica el siguiente paso
+- Tiene nuevo dueño y el registro en la nube está desactivado. Consulta la hoja de ruta con el proveedor o prueba una alternativa.
+- Equipos que priorizan el versionado de prompts → PromptLayer
+- Versiones de prompts, logs y evaluaciones en un lugar, si no necesitas código abierto.
+- Si todavía no tienes ninguna función LLM en producción, no necesitas ninguna de las cuatro. Empieza con pruebas y evaluación antes del despliegue (por ejemplo Promptfoo, Braintrust o Vellum, ver [Herramientas de testing y evaluación de prompts 2026](/prompt-engineering/best-prompt-testing-evaluation
+- Si no usas LangChain/LangGraph, evalúa también Langfuse. Funciona con muchos frameworks sin exigir LangChain.
+- Subestimar los cargos por consumo en LangSmith Plus
+- El precio de $39 por usuario no incluye las trazas excedentes ni las LangChain Standard Units, que con mucho volumen pueden superar el costo de las licencias.
+- Elegir Helicone para un proyecto nuevo sin revisar su situación
+- Comparativas antiguas aún hablan de un registro rápido. El producto cambió de dueño dos veces en 2026 y su página de registro en la nube indica que está desactivado.
+- Revisa el sitio del proveedor antes de planificar con él. Para un nuevo servicio gestionado, empieza con Langfuse, LangSmith o PromptLayer.
+- Revisa tu framework principal: LangChain/LangGraph → trazas automáticas con LangSmith; cualquier otro → compara Langfuse y PromptLayer.
+- Decide pronto sobre el autoalojamiento. Langfuse y Helicone publican código abierto que puedes operar; LangSmith y PromptLayer lo ofrecen en planes Enterprise.
+- Reevalúa a los 90 días, porque los dueños, precios y límites cambian en esta categoría.
+- LangSmith, Langfuse y PromptLayer tienen planes gratuitos en la nube. Pasa tráfico real durante unas semanas antes de pagar para ver si encaja con tu equipo.
+- El núcleo de Langfuse tiene licencia MIT y se puede autoalojar gratis sin límite de tiempo; algunas funciones empresariales requieren licencia de pago. Langfuse Cloud también tiene un plan Hobby gratuito (50,000 unidades/mes, 2 usuarios) que no es una prueba temporal, aunque tiene tope.
+- Un equipo de 5 personas paga $29/mes en Langfuse Core, más el consumo por encima de 100,000 unidades. En LangSmith Plus paga $195/mes en usuarios ($39 × 5) antes del consumo. PromptLayer es gratis hasta 2,500 solicitudes/mes y luego Pro cuesta $49/mes.
+- No. PromptLayer se centra en versionar prompts, con logs y evaluaciones, y no tiene versión de código abierto. LangSmith está muy ligado al ecosistema LangChain y Langfuse ofrece un núcleo MIT que puedes autoalojar.
+- Sí, pero suma costo y mantenimiento. Un motivo para tener dos un tiempo es una migración, por ejemplo enviar tráfico a Langfuse mientras aún usas Helicone. Para el día a día, elige una.
+- No. Autoalojar mantiene los datos en infraestructura que tú controlas, lo cual respalda los requisitos de residencia de datos, pero el cumplimiento de GDPR y HIPAA también depende de tus propios controles de acceso, cifrado, logs de auditoría y acuerdos de procesamiento de datos — autoalojar es nece
+- ¿Sigue disponible Helicone en 2026?
+- En parte. Mintlify adquirió Helicone en marzo de 2026 y anunció modo de mantenimiento; el sitio dice ahora que es parte de Experiential Labs. El 11/12/2026 la página de registro en la nube indicaba que los registros están desactivados. Los usuarios existentes aún pueden iniciar sesión y el código Ap
+- [Precios de LangSmith — LangChain](https://www.langchain.com/pricing) — página oficial; base de los límites Developer/Plus, $39 por usuario, precio LSU y retención
+- [Precios de Helicone](https://www.helicone.ai/pricing) — página oficial; base de los límites de los planes y del aviso sobre Experiential Labs
+- [Mintlify adquiere Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — anuncio del 3 de marzo de 2026, incluido el modo de mantenimiento
+- [Repositorio de Helicone en GitHub](https://github.com/Helicone/helicone) — licencia Apache 2.0 y autoalojamiento con Docker
+- [Precios de PromptLayer](https://www.promptlayer.com/pricing) — página oficial; base de los límites Free/Pro/Team y del autoalojamiento solo en Enterprise
+- [Repositorio de Langfuse en GitHub](https://github.com/langfuse/langfuse) — código fuente y licencia
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: trazas, costos, autoalojamiento y precios. Helicone cambió de dueño y el registro está desactivado.
+- Plataforma de observabilidad con trazas automáticas para LangChain y LangGraph. Plan Developer gratuito (5,000 trazas, 1 usuario); Plus $39/usuario/mes más consumo.
+- Plataforma de observabilidad y evaluación de LLM con núcleo MIT autoalojable gratis. Hobby en la nube gratis; Core $29/mes. Adquirida por ClickHouse.
+- Herramienta de observabilidad de código abierto basada en proxy. Parte de Experiential Labs; registro en la nube desactivado (revisado el 11/12/2026).
+- Versionado de prompts, registro de solicitudes y evaluaciones. Plan gratuito (2,500 solicitudes, 5 usuarios); Pro $49/mes. Autoalojamiento solo en Enterprise.
+- El núcleo de Langfuse tiene licencia MIT y se puede autoalojar gratis sin límite de tiempo; algunas funciones empresariales requieren licencia de pago. Langfuse Cloud también tiene un plan Hobby gratuito (50,000 unidades/mes, 2 usuarios) que no es una prueba temporal, aunque tiene tope.
+- ¿Sigue disponible Helicone en 2026?
+- En parte. Mintlify adquirió Helicone en marzo de 2026 y anunció modo de mantenimiento; el sitio dice ahora que es parte de Experiential Labs. El 11/12/2026 la página de registro en la nube indicaba que los registros están desactivados. Los usuarios existentes aún pueden iniciar sesión y el código Ap
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, custos, self-hosting e preços. A Helicone mudou de dono e novos cadastros estão desativados.
+- LangSmith combina com equipes LangChain. O núcleo do Langfuse roda de graça no seu servidor. A Helicone tem novos donos. PromptLayer une versões de prompt e logs.
+- O núcleo do Langfuse é gratuito em self-hosting (MIT). LangSmith combina com equipes LangChain. A Helicone mudou de dono e novos cadastros estão desativados.
+- Langfuse: núcleo da plataforma grátis em self-hosting
+- Helicone: novos donos, cadastro desativado
+- PromptLayer: versões de prompt e logs
+- **LangSmith, Langfuse, Helicone e PromptLayer rastreiam e registram chamadas de LLM em produção e monitoram o custo.** Escolha LangSmith se você desenvolve com LangChain, Langfuse se quer hospedar de graça um núcleo open source e PromptLayer se o principal é versionar prompts. A Helicone agora perte
+- LangSmith Plus: US$ 39/usuário/mês mais consumo (LangChain Standard Units, US$ 1,00 cada); o plano Developer gratuito inclui 5 mil traces base/mês e 1 usuário
+- Langfuse: núcleo sob licença MIT, gratuito em self-hosting; alguns recursos corporativos exigem licença. O plano Hobby gratuito na nuvem cobre 50 mil unidades/mês para 2 usuários
+- Helicone: parte da Experiential Labs, cadastro na nuvem desativado (verificado em 11/12/2026); o código é open source sob Apache 2.0
+- A ClickHouse adquiriu a Langfuse (anúncio de janeiro de 2026); a Mintlify adquiriu a Helicone em março de 2026, e a Helicone agora informa fazer parte da Experiential Labs
+- O LangSmith é o mais integrado ao LangChain e ao LangGraph: o tracing é automático se você já usa esses frameworks. O plano Plus custa US$ 39/usuário/mês mais consumo.
+- No Langfuse, você hospeda de graça todos os recursos principais sob licença MIT; itens como logs de auditoria, RBAC por projeto ou gestão de retenção exigem licença Enterprise. O plano Hobby na nuvem é gratuito para 50 mil unidades/mês e 2 usuários.
+- A Helicone é um logger baseado em proxy. A Mintlify a adquiriu em março de 2026 e anunciou modo de manutenção; o site informa que agora faz parte da Experiential Labs, e o cadastro na nuvem está desativado.
+- O PromptLayer combina versionamento de prompts, registro de requisições e avaliações. Não há versão open source, e o self-hosting só existe no plano Enterprise.
+- Os planos gratuitos na nuvem têm limite: 5 mil traces base/mês no LangSmith, 50 mil unidades no Langfuse Hobby e 2,5 mil requisições no PromptLayer. Acima disso, você paga ou hospeda por conta própria.
+- Transparência: os links de fornecedores nesta página são links comuns de produto. A PromptQuorum não tem relação de afiliado com esses quatro fornecedores. PromptQuorum é nosso próprio produto.
+- **Comparamos as quatro ferramentas em cinco critérios de tracing em produção: esforço de integração, self-hosting, frameworks suportados, custo em escala e recursos de avaliação.** A comparação se baseia em páginas de preços, documentação e anúncios dos fornecedores, não em testes práticos próprios.
+- **O [LangSmith](https://www.langchain.com/pricing) é a plataforma de observabilidade da LangChain: o tracing é automático em aplicações LangChain e LangGraph.** Fora desse ecossistema, ele funciona pelo SDK, mas a instrumentação fica por sua conta. Você pode começar no plano Developer gratuito com 5
+- Plano Developer gratuito: 1 usuário, até 5 mil traces base/mês, depois pagamento por uso. Plano Plus: US$ 39/usuário/mês, usuários ilimitados, até 10 mil traces base/mês incluídos, depois por uso. Produtos como Engine, Fleet e Sandboxes são medidos em LangChain Standard Units (LSU) a US$ 1,00 cada. 
+- Por consumo: traces excedentes mais LangChain Standard Units a US$ 1,00
+- Traces excedentes e LSU somam-se aos US$ 39 por usuário; com carga alta, o consumo pode custar mais que as licenças. Estime o uso em um piloto antes de adotar o Plus em escala.
+- Langfuse: núcleo da plataforma grátis em self-hosting
+- **O [Langfuse](https://langfuse.com/pricing) é uma plataforma open source cujos recursos principais têm licença MIT e podem ser hospedados de graça.** A ClickHouse anunciou em janeiro de 2026 a aquisição da Langfuse; segundo o anúncio, o núcleo continua sob MIT, o self-hosting continua e o Langfuse 
+- Self-hosted (open source): grátis, licença MIT, com tracing, gestão de prompts, avaliações e SSO corporativo. Cloud Hobby: grátis, 50 mil unidades/mês, 2 usuários, 30 dias de acesso aos dados. Cloud Core: US$ 29/mês, 100 mil unidades/mês incluídas, usuários ilimitados, 90 dias, US$ 8 a cada 100 mil 
+- O Langfuse lista integrações com OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama e Amazon Bedrock, além de OpenTelemetry. Para avaliação há datasets, experimentos, avaliadores LLM-as-judge e anotação humana.
+- Núcleo self-hosted: licença MIT, grátis; alguns recursos corporativos exigem licença
+- Integrações: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- Adquirido pela ClickHouse (anúncio de janeiro de 2026)
+- Datasets, experimentos e avaliadores LLM-as-judge fazem parte da versão self-hosted gratuita. Em vez de assinatura, você arca com infraestrutura e operação.
+- Helicone: novos donos, cadastro desativado
+- **A [Helicone](https://www.helicone.ai/pricing) é uma ferramenta de observabilidade baseada em proxy, mas verifique a situação antes de escolher: a página de cadastro na nuvem informa que os cadastros estão desativados (verificado em 11/12/2026).** A [Mintlify anunciou em 3 de março de 2026](https:/
+- A página de preços ainda lista estes planos. Hobby (grátis): 10 mil requisições/mês, 1 GB, 7 dias de retenção, 1 usuário. Pro: US$ 79/mês, usuários ilimitados, 1 mês de retenção. Team: US$ 799/mês, SOC-2 e HIPAA, 3 meses de retenção. Enterprise: preço sob consulta, implantação on-premises, SSO SAML.
+- Tecnicamente, você aponta a URL base da API para a Helicone e adiciona um cabeçalho, sem wrapper de SDK. O [código no GitHub](https://github.com/Helicone/helicone) usa licença Apache 2.0 e pode ser hospedado com Docker. Se precisa de um novo serviço gerenciado, veja Langfuse, LangSmith ou PromptLaye
+- Baseada em proxy: troque a URL base e adicione um cabeçalho, sem SDK
+- Open source (Apache 2.0), self-hosting com Docker
+- Cadastro na nuvem desativado (verificado em 11/12/2026); adquirida pela Mintlify em março de 2026, agora parte da Experiential Labs
+- Exporte os dados que precisa guardar, pergunte ao fornecedor sobre o roadmap e o tratamento de dados com o novo dono e teste em paralelo uma segunda opção de tracing antes de ser obrigado a migrar.
+- PromptLayer: versões de prompt e logs
+- **O [PromptLayer](https://www.promptlayer.com/pricing) tem como foco o versionamento de prompts, com registro de requisições e avaliações.** A conexão é feita pelos SDKs próprios e por OpenTelemetry. O plano gratuito cobre 2,5 mil requisições/mês.
+- Contrapartida: não há versão open source, e o self-hosting só é oferecido no Enterprise. Serve a equipes em que pessoas não técnicas editam e versionam prompts e veem as requisições no mesmo lugar.
+- Sem versão open source; self-hosting só no Enterprise
+- Conexão pelos SDKs próprios e OpenTelemetry
+- **Nenhuma ferramenta vence em todos os critérios. LangSmith é a mais integrada ao LangChain; Langfuse oferece um núcleo gratuito em self-hosting; PromptLayer prioriza o versionamento de prompts; Helicone interessa principalmente a quem já usa ou quer hospedar o código.**
+- Todo plano gratuito na nuvem tem um teto. Hospedar Langfuse ou Helicone elimina a mensalidade do fornecedor, mas servidores e tempo de operação continuam custando.
+- Equipes que precisam de self-hosting gratuito → Langfuse
+- Núcleo MIT, grátis em self-hosting, com muitas integrações.
+- Equipes que já usam Helicone → planeje o próximo passo
+- Há um novo dono e o cadastro na nuvem está desativado. Confirme o roadmap com o fornecedor ou teste uma alternativa.
+- Equipes que priorizam versionamento de prompts → PromptLayer
+- Versões de prompt, logs e avaliações em um só lugar, se você não precisa de open source.
+- Se você ainda não tem nenhum recurso de LLM em produção, não precisa de nenhuma das quatro. Comece com testes e avaliação antes do deploy (por exemplo Promptfoo, Braintrust ou Vellum, veja [Ferramentas de teste e avaliação de prompts 2026](/prompt-engineering/best-prompt-testing-evaluation-tools)) e
+- Se você não usa LangChain/LangGraph, avalie também o Langfuse. Ele funciona com muitos frameworks sem exigir LangChain.
+- Subestimar as cobranças por consumo no LangSmith Plus
+- O preço de US$ 39 por usuário não inclui traces excedentes nem LangChain Standard Units, que em alto volume podem superar o custo das licenças.
+- Escolher a Helicone para um projeto novo sem verificar a situação
+- Comparativos antigos ainda falam em cadastro rápido. O produto mudou de dono duas vezes em 2026 e a página de cadastro na nuvem informa que ele está desativado.
+- Confira o site do fornecedor antes de planejar com ele. Para um novo serviço gerenciado, comece por Langfuse, LangSmith ou PromptLayer.
+- Verifique seu framework principal: LangChain/LangGraph → tracing automático com LangSmith; qualquer outro → compare Langfuse e PromptLayer.
+- Decida cedo sobre self-hosting. Langfuse e Helicone publicam código open source que você pode operar; LangSmith e PromptLayer oferecem self-hosting em planos Enterprise.
+- Reavalie em 90 dias, porque donos, preços e limites mudam nessa categoria.
+- LangSmith, Langfuse e PromptLayer têm planos gratuitos na nuvem. Passe tráfego real por algumas semanas antes de pagar, para ver se combina com sua equipe.
+- O núcleo do Langfuse tem licença MIT e pode ser hospedado de graça sem limite de tempo; alguns recursos corporativos exigem licença paga. O Langfuse Cloud também tem um plano Hobby gratuito (50 mil unidades/mês, 2 usuários) que não é um teste temporário, mas tem limite.
+- Uma equipe de 5 pessoas paga US$ 29/mês no Langfuse Core, mais o consumo acima de 100 mil unidades. No LangSmith Plus, são US$ 195/mês em licenças (US$ 39 × 5) antes do consumo. O PromptLayer é gratuito até 2,5 mil requisições/mês; depois, o Pro custa US$ 49/mês.
+- Não. O PromptLayer foca em versionar prompts, com logs e avaliações, e não tem versão open source. O LangSmith é muito ligado ao ecossistema LangChain, e o Langfuse oferece um núcleo MIT que você pode hospedar.
+- Sim, mas isso aumenta custo e manutenção. Um motivo para manter duas por um tempo é a migração, por exemplo enviar tráfego ao Langfuse enquanto ainda usa a Helicone. No dia a dia, escolha uma.
+- Não. Fazer self-host mantém os dados em infraestrutura que você controla, o que apoia requisitos de residência de dados, mas a conformidade com GDPR e HIPAA também depende dos seus próprios controles de acesso, criptografia, logs de auditoria e acordos de processamento de dados — o self-host é neces
+- A Helicone ainda está disponível em 2026?
+- Em parte. A Mintlify adquiriu a Helicone em março de 2026 e anunciou modo de manutenção; o site agora informa que ela faz parte da Experiential Labs. Em 11/12/2026, a página de cadastro na nuvem informava que os cadastros estão desativados. Usuários existentes ainda podem entrar, e o código Apache 2
+- [Preços do LangSmith — LangChain](https://www.langchain.com/pricing) — página oficial; base dos limites Developer/Plus, US$ 39 por usuário, preço da LSU e retenção
+- [Preços da Helicone](https://www.helicone.ai/pricing) — página oficial; base dos limites dos planos e do aviso sobre a Experiential Labs
+- [Mintlify adquire a Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — anúncio de 3 de março de 2026, incluindo o modo de manutenção
+- [Repositório da Helicone no GitHub](https://github.com/Helicone/helicone) — licença Apache 2.0 e self-hosting com Docker
+- [Preços do PromptLayer](https://www.promptlayer.com/pricing) — página oficial; base dos limites Free/Pro/Team e do self-hosting só no Enterprise
+- [Repositório do Langfuse no GitHub](https://github.com/langfuse/langfuse) — código-fonte e licença
+- LangSmith vs Langfuse vs Helicone vs PromptLayer: tracing, custos, self-hosting e preços. A Helicone mudou de dono e novos cadastros estão desativados.
+- Plataforma de observabilidade com tracing automático para LangChain e LangGraph. Plano Developer gratuito (5 mil traces, 1 usuário); Plus US$ 39/usuário/mês mais consumo.
+- Plataforma de observabilidade e avaliação de LLM com núcleo MIT gratuito em self-hosting. Hobby na nuvem grátis; Core US$ 29/mês. Adquirida pela ClickHouse.
+- Ferramenta open source de observabilidade baseada em proxy. Parte da Experiential Labs; cadastro na nuvem desativado (verificado em 11/12/2026).
+- Versionamento de prompts, registro de requisições e avaliações. Plano gratuito (2,5 mil requisições, 5 usuários); Pro US$ 49/mês. Self-hosting só no Enterprise.
+- O núcleo do Langfuse tem licença MIT e pode ser hospedado de graça sem limite de tempo; alguns recursos corporativos exigem licença paga. O Langfuse Cloud também tem um plano Hobby gratuito (50 mil unidades/mês, 2 usuários) que não é um teste temporário, mas tem limite.
+- A Helicone ainda está disponível em 2026?
+- Em parte. A Mintlify adquiriu a Helicone em março de 2026 e anunciou modo de manutenção; o site agora informa que ela faz parte da Experiential Labs. Em 11/12/2026, a página de cadastro na nuvem informava que os cadastros estão desativados. Usuários existentes ainda podem entrar, e o código Apache 2
+- مقارنة LangSmith وLangfuse وHelicone وPromptLayer: التتبع والتكلفة والاستضافة الذاتية والأسعار. تغيّر مالك Helicone والتسجيل الجديد متوقف.
+- LangSmith يناسب فرق LangChain. نواة Langfuse تُستضاف ذاتياً مجاناً. Helicone له مالك جديد. PromptLayer يجمع إصدارات الـ prompts والسجلات.
+- نواة Langfuse تُستضاف ذاتياً مجاناً (MIT). LangSmith يناسب فرق LangChain. تغيّر مالك Helicone والتسجيل الجديد متوقف.
+- Langfuse: استضافة ذاتية مجانية للمنصة الأساسية
+- Helicone: مالك جديد والتسجيل متوقف
+- PromptLayer: إصدارات الـ prompts مع السجلات
+- **تتتبع LangSmith وLangfuse وHelicone وPromptLayer استدعاءات LLM في بيئة الإنتاج وتسجلها وتراقب تكلفتها.** اختر LangSmith إذا كنت تبني على LangChain، وLangfuse إذا أردت استضافة نواة مفتوحة المصدر ذاتياً ومجاناً، وPromptLayer إذا كانت إدارة إصدارات الـ prompts أولويتك. أصبحت Helicone تابعة لـ Experie
+- LangSmith Plus: ‏39$ لكل مقعد شهرياً إضافة إلى الدفع حسب الاستخدام (وحدات LangChain Standard Units بسعر 1.00$)؛ وتشمل خطة Developer المجانية 5,000 تتبع أساسي شهرياً ومقعداً واحداً
+- Langfuse: النواة برخصة MIT وتُستضاف ذاتياً مجاناً؛ بعض ميزات المؤسسات تتطلب ترخيصاً. خطة Hobby السحابية المجانية تشمل 50,000 وحدة شهرياً لمستخدمَين
+- Helicone: تابعة لـ Experiential Labs والتسجيل السحابي معطّل (تم التحقق في 11-12-2026)؛ الشيفرة مفتوحة المصدر برخصة Apache 2.0
+- استحوذت ClickHouse على Langfuse (أُعلن في يناير 2026)؛ واستحوذت Mintlify على Helicone في مارس 2026، وتذكر Helicone الآن أنها جزء من Experiential Labs
+- LangSmith هو الأعمق تكاملاً مع LangChain وLangGraph: التتبع تلقائي إذا كنت تبني بهما. خطة Plus بسعر 39$ لكل مقعد شهرياً إضافة إلى تكلفة الاستخدام.
+- يتيح Langfuse استضافة كل الميزات الأساسية ذاتياً ومجاناً برخصة MIT؛ أما سجلات التدقيق وRBAC على مستوى المشروع وإدارة الاحتفاظ بالبيانات فتتطلب ترخيص Enterprise. خطة Hobby السحابية مجانية حتى 50,000 وحدة شهرياً ومستخدمَين.
+- Helicone أداة تسجيل تعمل كوكيل (proxy). استحوذت عليها Mintlify في مارس 2026 وأعلنت وضع الصيانة؛ ويذكر موقعها أنها أصبحت جزءاً من Experiential Labs، والتسجيل السحابي معطّل.
+- يجمع PromptLayer بين إدارة إصدارات الـ prompts وتسجيل الطلبات والتقييمات. ليست له نسخة مفتوحة المصدر، والاستضافة الذاتية في خطة Enterprise فقط.
+- للخطط السحابية المجانية حدود: 5,000 تتبع أساسي شهرياً في LangSmith، و50,000 وحدة في Langfuse Hobby، و2,500 طلب في PromptLayer. بعد ذلك تدفع أو تستضيف ذاتياً.
+- إفصاح: روابط المورّدين في هذه الصفحة روابط منتجات عادية. لا تربط PromptQuorum علاقة تسويق بالعمولة بهؤلاء المورّدين الأربعة. PromptQuorum منتجنا الخاص.
+- **نقارن الأدوات الأربع بخمسة معايير للتتبع في الإنتاج: جهد التكامل، والاستضافة الذاتية، وتغطية أطر العمل، والتكلفة عند التوسع، وميزات التقييم.** تستند المقارنة إلى صفحات الأسعار والوثائق وإعلانات المورّدين، لا إلى اختبارات عملية أجريناها.
+- **[LangSmith](https://www.langchain.com/pricing) منصة المراقبة التابعة لـ LangChain: التتبع تلقائي لتطبيقات LangChain وLangGraph.** خارج هذه المنظومة يعمل عبر الـ SDK، لكن إضافة أدوات التتبع تقع عليك. يمكنك البدء بخطة Developer المجانية مع 5,000 تتبع أساسي شهرياً.
+- خطة Developer المجانية: مقعد واحد، حتى 5,000 تتبع أساسي شهرياً ثم الدفع حسب الاستخدام. خطة Plus: ‏39$ لكل مقعد شهرياً، مقاعد غير محدودة، حتى 10,000 تتبع أساسي ضمن الخطة ثم حسب الاستخدام. تُحتسب منتجات مثل Engine وFleet وSandboxes بوحدات LangChain Standard Units (LSU) بسعر 1.00$ للوحدة. تُحفظ التتبعا
+- حسب الاستخدام: التتبعات الزائدة إضافة إلى وحدات LangChain Standard Units بسعر 1.00$
+- تُضاف التتبعات الزائدة ووحدات LSU إلى سعر المقعد البالغ 39$، وقد تتجاوز تكلفة الاستخدام تكلفة المقاعد عند الحمل الكبير. قدّر الاستهلاك بتجربة محدودة قبل التوسع في Plus.
+- Langfuse: استضافة ذاتية مجانية للمنصة الأساسية
+- **[Langfuse](https://langfuse.com/pricing) منصة مفتوحة المصدر ميزاتها الأساسية برخصة MIT ويمكن استضافتها ذاتياً مجاناً.** أعلنت ClickHouse في يناير 2026 استحواذها على Langfuse؛ ويذكر الإعلان أن النواة تبقى برخصة MIT وأن الاستضافة الذاتية مستمرة وأن Langfuse Cloud يواصل العمل. يمكنك الاستضافة ذاتياً 
+- الاستضافة الذاتية (مفتوحة المصدر): مجانية برخصة MIT، وتشمل التتبع وإدارة الـ prompts والتقييمات وSSO للمؤسسات. Cloud Hobby: مجانية، 50,000 وحدة شهرياً، مستخدمان، الوصول إلى البيانات 30 يوماً. Cloud Core: ‏29$ شهرياً، 100,000 وحدة ضمن الخطة، مستخدمون بلا حد، 90 يوماً، و8$ لكل 100,000 وحدة إضافية. Clo
+- يذكر Langfuse تكاملات مع OpenAI SDK وLangChain وLlamaIndex وHaystack وLiteLLM وVercel AI SDK وOllama وAmazon Bedrock، إضافة إلى OpenTelemetry. وللتقييم يوفر مجموعات البيانات والتجارب ومقيّمات LLM-as-judge والتعليق البشري.
+- النواة ذاتية الاستضافة: رخصة MIT ومجانية؛ بعض ميزات المؤسسات بترخيص
+- التكاملات: OpenAI SDK وLangChain وLlamaIndex وHaystack وLiteLLM وVercel AI SDK وOllama وAmazon Bedrock
+- استحوذت عليه ClickHouse (أُعلن في يناير 2026)
+- مجموعات البيانات والتجارب ومقيّمات LLM-as-judge جزء من النسخة المجانية ذاتية الاستضافة. بدلاً من الاشتراك تتحمل البنية التحتية والتشغيل.
+- Helicone: مالك جديد والتسجيل متوقف
+- **[Helicone](https://www.helicone.ai/pricing) أداة مراقبة تعمل كوكيل، لكن تحقق من وضعها قبل اختيارها: تُظهر صفحة التسجيل السحابي أن التسجيل معطّل (تم التحقق في 11-12-2026).** [أعلنت Mintlify في 3 مارس 2026](https://www.mintlify.com/blog/mintlify-acquires-helicone) استحواذها على Helicone وتشغيلها في 
+- لا تزال صفحة الأسعار تعرض هذه الخطط. Hobby (مجانية): 10,000 طلب شهرياً، 1 GB تخزين، احتفاظ 7 أيام، مقعد واحد. Pro: ‏79$ شهرياً، مقاعد غير محدودة، احتفاظ شهر. Team: ‏799$ شهرياً، SOC-2 وHIPAA، احتفاظ 3 أشهر. Enterprise: سعر مخصص، نشر داخلي، SAML SSO. تأكد من المورّد مما هو متاح لك قبل التخطيط على أسا
+- تقنياً، توجّه عنوان URL الأساسي لواجهة API إلى Helicone وتضيف ترويسة، دون الحاجة إلى غلاف SDK. [الشيفرة على GitHub](https://github.com/Helicone/helicone) برخصة Apache 2.0 ويمكن استضافتها ذاتياً عبر Docker. إذا احتجت خدمة مُدارة جديدة فانظر في Langfuse أو LangSmith أو PromptLayer.
+- تعمل كوكيل: غيّر عنوان URL الأساسي وأضف ترويسة، دون غلاف SDK
+- مفتوحة المصدر (Apache 2.0) مع استضافة ذاتية عبر Docker
+- التسجيل السحابي معطّل (تم التحقق في 11-12-2026)؛ استحوذت عليها Mintlify في مارس 2026 وهي الآن جزء من Experiential Labs
+- هل تستخدم Helicone بالفعل؟
+- صدّر البيانات التي تحتاج إلى حفظها، واسأل المورّد عن خارطة الطريق ومعالجة البيانات لدى المالك الجديد، وجرّب خيار تتبع ثانياً بالتوازي قبل أن تضطر إلى الانتقال.
+- PromptLayer: إصدارات الـ prompts مع السجلات
+- **يركّز [PromptLayer](https://www.promptlayer.com/pricing) على إدارة إصدارات الـ prompts، مع تسجيل الطلبات والتقييمات.** يتصل عبر الـ SDK الخاص به وعبر OpenTelemetry. تشمل الخطة المجانية 2,500 طلب شهرياً.
+- المقابل: لا توجد نسخة مفتوحة المصدر، والاستضافة الذاتية في خطة Enterprise فقط. يناسب الفرق التي تريد أن يعدّل غير المهندسين الـ prompts ويديروا إصداراتها ويروا الطلبات المرتبطة في مكان واحد.
+- لا نسخة مفتوحة المصدر؛ الاستضافة الذاتية في Enterprise فقط
+- يتصل عبر الـ SDK الخاص به وOpenTelemetry
+- **لا تتفوق أداة في كل المعايير. LangSmith الأعمق تكاملاً مع LangChain؛ وLangfuse يوفر نواة مجانية ذاتية الاستضافة؛ وPromptLayer يقدّم إدارة الإصدارات؛ وHelicone تهم أساساً من يستخدمها أو يريد استضافة شيفرتها.**
+- لكل خطة سحابية مجانية هنا سقف. الاستضافة الذاتية لـ Langfuse أو Helicone تلغي رسوم المورّد، لكنك تدفع ثمن الخوادم ووقت التشغيل.
+- الفرق التي تحتاج إلى استضافة ذاتية مجانية ← Langfuse
+- نواة برخصة MIT، مجانية عند الاستضافة الذاتية، مع تكاملات كثيرة.
+- فرق تستخدم Helicone حالياً ← خططوا للخطوة التالية
+- تغيّر المالك والتسجيل السحابي معطّل. تأكد من خارطة الطريق مع المورّد أو جرّب بديلاً.
+- فرق تقدّم إدارة إصدارات الـ prompts ← PromptLayer
+- الإصدارات والسجلات والتقييمات في مكان واحد، إذا لم تكن بحاجة إلى مصدر مفتوح.
+- إذا لم تكن لديك بعد أي ميزة LLM في بيئة الإنتاج، فلا تحتاج إلى أي من الأدوات الأربع. ابدأ بالاختبار والتقييم قبل النشر (مثل Promptfoo أو Braintrust أو Vellum، راجع [أدوات اختبار وتقييم الـ prompts 2026](/prompt-engineering/best-prompt-testing-evaluation-tools))، وأضف التتبع عندما تصبح لديك حركة حقيق
+- إذا لم تكن تستخدم LangChain/LangGraph فقيّم Langfuse أيضاً. يعمل مع أطر كثيرة دون اشتراط LangChain.
+- التقليل من تقدير رسوم الاستخدام في LangSmith Plus
+- سعر 39$ للمقعد لا يشمل التتبعات الزائدة ولا وحدات LangChain Standard Units، وقد تتجاوز تكلفتها تكلفة المقاعد عند الأحجام الكبيرة.
+- اختيار Helicone لمشروع جديد دون التحقق من وضعها
+- ما زالت مقارنات قديمة تصف تسجيلاً سريعاً. تغيّر مالك المنتج مرتين في 2026 وتُظهر صفحة التسجيل السحابي أن التسجيل معطّل.
+- تحقق من موقع المورّد قبل التخطيط عليها. لإعداد مُدار جديد ابدأ بـ Langfuse أو LangSmith أو PromptLayer.
+- تحقق من إطار عملك الأساسي: LangChain/LangGraph ← تتبع تلقائي مع LangSmith؛ غير ذلك ← قارن Langfuse وPromptLayer.
+- قرر مبكراً بشأن الاستضافة الذاتية. تنشر Langfuse وHelicone شيفرة مفتوحة يمكنك تشغيلها؛ ويقدمها LangSmith وPromptLayer في خطط Enterprise.
+- أعد التقييم بعد 90 يوماً، لأن الملكية والأسعار والحدود تتغير في هذه الفئة.
+- لدى LangSmith وLangfuse وPromptLayer خطط سحابية مجانية. مرّر حركة حقيقية عبر إحداها لأسابيع قبل الدفع لتعرف هل تناسب فريقك.
+- نواة Langfuse برخصة MIT ويمكن استضافتها ذاتياً مجاناً دون حد زمني؛ وبعض ميزات المؤسسات تتطلب ترخيصاً مدفوعاً. ولدى Langfuse Cloud خطة Hobby مجانية (50,000 وحدة شهرياً ومستخدمان) ليست تجربة مؤقتة لكنها محدودة.
+- يدفع فريق من 5 أشخاص 29$ شهرياً في Langfuse Core، إضافة إلى ما يتجاوز 100,000 وحدة. وفي LangSmith Plus تبلغ المقاعد 195$ شهرياً (39$ × 5) قبل تكلفة الاستخدام. PromptLayer مجاني حتى 2,500 طلب شهرياً، ثم خطة Pro بـ 49$ شهرياً.
+- لا. يركّز PromptLayer على إصدارات الـ prompts مع السجلات والتقييمات، وليست له نسخة مفتوحة المصدر. يرتبط LangSmith ارتباطاً وثيقاً بمنظومة LangChain، ويوفر Langfuse نواة برخصة MIT يمكنك استضافتها.
+- نعم، لكنه يزيد التكلفة والصيانة. من أسباب تشغيل أداتين لفترة هو الانتقال، مثل إرسال البيانات إلى Langfuse بالتوازي مع Helicone. وللعمل اليومي اختر واحدة.
+- لا. تُبقي الاستضافة الذاتية البيانات على بنية تحتية تتحكم بها أنت، مما يدعم متطلبات إقامة البيانات، لكن الامتثال لـ GDPR وHIPAA يعتمد أيضًا على ضوابط الوصول الخاصة بك، والتشفير، وسجلات التدقيق، واتفاقيات معالجة البيانات — الاستضافة الذاتية ضرورية لبعض أوضاع الامتثال، لكنها ليست كافية وحدها. يذكر مست
+- هل ما زالت Helicone متاحة في 2026؟
+- جزئياً. استحوذت Mintlify على Helicone في مارس 2026 وأعلنت وضع الصيانة، ويذكر الموقع الآن أنها جزء من Experiential Labs. في 11-12-2026 أظهرت صفحة التسجيل السحابي أن التسجيل معطّل. ولا يزال بإمكان المستخدمين الحاليين تسجيل الدخول، ويمكن استضافة الشيفرة برخصة Apache 2.0 ذاتياً.
+- [أسعار LangSmith — LangChain](https://www.langchain.com/pricing) — صفحة الأسعار الرسمية؛ أساس حدود Developer/Plus وسعر المقعد 39$ وسعر LSU ومدة الاحتفاظ
+- [أسعار Helicone](https://www.helicone.ai/pricing) — الصفحة الرسمية؛ أساس حدود الخطط وإشعار Experiential Labs
+- [استحواذ Mintlify على Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — إعلان 3 مارس 2026 ويشمل وضع الصيانة
+- [مستودع Helicone على GitHub](https://github.com/Helicone/helicone) — رخصة Apache 2.0 والاستضافة الذاتية عبر Docker
+- [أسعار PromptLayer](https://www.promptlayer.com/pricing) — الصفحة الرسمية؛ أساس حدود Free/Pro/Team وقصر الاستضافة الذاتية على Enterprise
+- [مستودع Langfuse على GitHub](https://github.com/langfuse/langfuse) — الشيفرة المصدرية والرخصة
+- مقارنة LangSmith وLangfuse وHelicone وPromptLayer: التتبع والتكلفة والاستضافة الذاتية والأسعار. تغيّر مالك Helicone والتسجيل الجديد متوقف.
+- منصة مراقبة بتتبع تلقائي لـ LangChain وLangGraph. خطة Developer مجانية (5,000 تتبع ومقعد واحد)؛ وPlus بـ 39$ للمقعد شهرياً إضافة إلى الاستخدام.
+- منصة لمراقبة وتقييم LLM بنواة MIT مجانية عند الاستضافة الذاتية. خطة Hobby السحابية مجانية؛ Core بـ 29$ شهرياً. استحوذت عليها ClickHouse.
+- أداة مراقبة LLM مفتوحة المصدر تعمل كوكيل. تابعة لـ Experiential Labs؛ التسجيل السحابي معطّل (تم التحقق في 11-12-2026).
+- إدارة إصدارات الـ prompts وتسجيل الطلبات والتقييمات. خطة مجانية (2,500 طلب، 5 مستخدمين)؛ Pro بـ 49$ شهرياً. الاستضافة الذاتية في Enterprise فقط.
+- نواة Langfuse برخصة MIT ويمكن استضافتها ذاتياً مجاناً دون حد زمني؛ وبعض ميزات المؤسسات تتطلب ترخيصاً مدفوعاً. ولدى Langfuse Cloud خطة Hobby مجانية (50,000 وحدة شهرياً ومستخدمان) ليست تجربة مؤقتة لكنها محدودة.
+- هل ما زالت Helicone متاحة في 2026؟
+- جزئياً. استحوذت Mintlify على Helicone في مارس 2026 وأعلنت وضع الصيانة، ويذكر الموقع الآن أنها جزء من Experiential Labs. في 11-12-2026 أظهرت صفحة التسجيل السحابي أن التسجيل معطّل. ولا يزال بإمكان المستخدمين الحاليين تسجيل الدخول، ويمكن استضافة الشيفرة برخصة Apache 2.0 ذاتياً.
+- Langfuse vs LangSmith 차이: Helicone·PromptLayer 비교 (2026)
+- Langfuse vs LangSmith 차이와 가격 비교 (2026)
+- LangSmith 가격과 Langfuse와의 차이를 Helicone, PromptLayer까지 비교합니다. Helicone은 소유주가 바뀌었고 신규 가입이 중단되었습니다.
+- LangSmith는 LangChain 팀에 적합합니다. Langfuse는 핵심 기능을 무료로 셀프 호스팅합니다. Helicone은 소유주가 바뀌었습니다. PromptLayer는 prompt 버전 관리와 로깅이 중심입니다.
+- Langfuse는 핵심 기능을 무료로 셀프 호스팅합니다(MIT). LangSmith는 LangChain 팀에 적합합니다. Helicone은 소유주가 바뀌었고 신규 가입이 중단되었습니다.
+- Langfuse: 핵심 플랫폼 무료 셀프 호스팅
+- Helicone: 새 소유주, 신규 가입 중단
+- PromptLayer: prompt 버전 관리와 로깅
+- **LangSmith, Langfuse, Helicone, PromptLayer는 프로덕션의 LLM 호출을 추적·기록하고 비용을 모니터링하는 도구입니다.** LangChain으로 개발한다면 LangSmith, 오픈소스 핵심을 무료로 셀프 호스팅하려면 Langfuse, prompt 버전 관리가 우선이라면 PromptLayer를 선택하십시오. Helicone은 현재 Experiential Labs 소속이며 클라우드 가입 페이지에 가입이 비활성화되었다고 표시됩니다(2026-12-11 확인). 따라서 주로 기존 사용자나 셀프 호스팅용 선택
+- LangSmith 가격: Plus는 좌석당 월 $39에 사용량 과금(LangChain Standard Units, 단위당 $1.00)이 추가됩니다. 무료 Developer는 월 5,000건의 기본 트레이스와 1좌석을 제공합니다
+- Langfuse: 핵심은 MIT 라이선스로 무료 셀프 호스팅이 가능하며 일부 기업용 기능은 라이선스가 필요합니다. 무료 클라우드 Hobby는 월 50,000 unit, 사용자 2명입니다
+- Helicone: Experiential Labs 소속, 클라우드 가입 비활성화(2026-12-11 확인). 코드는 Apache 2.0 오픈소스입니다
+- Langfuse는 ClickHouse가 인수했습니다(2026년 1월 발표). Helicone은 2026년 3월 Mintlify가 인수했고 현재는 Experiential Labs 소속이라고 밝히고 있습니다
+- LangSmith는 LangChain·LangGraph와의 통합이 가장 깊습니다. 이 프레임워크로 개발하면 추적이 자동입니다. Plus는 좌석당 월 $39에 사용량 요금이 추가됩니다.
+- Langfuse는 모든 핵심 기능을 MIT 라이선스로 무료 셀프 호스팅할 수 있습니다. 감사 로그, 프로젝트 단위 RBAC, 데이터 보존 관리 등은 Enterprise 라이선스가 필요합니다. 클라우드 Hobby는 월 50,000 unit, 사용자 2명까지 무료입니다.
+- Helicone은 프록시 방식 로거입니다. 2026년 3월 Mintlify가 인수해 유지보수 모드를 발표했고, 현재 웹사이트는 Experiential Labs 소속이라고 안내하며 클라우드 가입은 비활성화되어 있습니다.
+- PromptLayer는 prompt 버전 관리, 요청 로깅, 평가를 함께 제공합니다. 오픈소스 버전은 없고 셀프 호스팅은 Enterprise 요금제에서만 가능합니다.
+- 클라우드 무료 등급에는 한도가 있습니다. LangSmith는 월 기본 트레이스 5,000건, Langfuse Hobby는 50,000 unit, PromptLayer는 요청 2,500건입니다. 초과하면 결제하거나 셀프 호스팅해야 합니다.
+- 고지: 이 페이지의 공급업체 링크는 일반 제품 링크입니다. PromptQuorum은 이 네 업체와 제휴 수수료 관계가 없습니다. PromptQuorum은 당사의 제품입니다.
+- **프로덕션 추적의 다섯 가지 기준(연동 작업량, 셀프 호스팅, 프레임워크 범위, 규모 확대 시 비용, 평가 기능)으로 네 도구를 비교합니다.** 각 업체의 가격 페이지, 문서, 발표를 바탕으로 한 비교이며 직접 테스트한 결과가 아닙니다.
+- **[LangSmith](https://www.langchain.com/pricing)는 LangChain의 관찰 가능성 플랫폼으로, LangChain과 LangGraph 애플리케이션은 자동으로 추적됩니다.** 그 밖의 환경에서는 SDK로 사용할 수 있지만 계측은 직접 추가해야 합니다. 월 기본 트레이스 5,000건의 무료 Developer 등급으로 시작할 수 있습니다.
+- 무료 Developer: 1좌석, 월 기본 트레이스 5,000건까지, 이후 사용량 과금. Plus: 좌석당 월 $39, 좌석 무제한, 월 기본 트레이스 10,000건 포함, 이후 사용량 과금. Engine, Fleet, Sandboxes 같은 제품은 단위당 $1.00의 LangChain Standard Units(LSU)로 측정합니다. 기본 트레이스는 14일, 확장 트레이스는 180일 보관됩니다. Enterprise는 맞춤 견적이며 셀프 호스팅 또는 하이브리드 배포, SSO, RBAC가 추가됩니다.
+- 사용량 과금: 초과 트레이스와 단위당 $1.00의 LangChain Standard Units
+- 초과 트레이스와 LSU 요금은 좌석당 $39에 추가되므로, 부하가 크면 사용량 요금이 좌석 요금보다 커질 수 있습니다. Plus를 대규모로 도입하기 전에 파일럿으로 소비량을 추정하십시오.
+- Langfuse: 핵심 플랫폼 무료 셀프 호스팅
+- **[Langfuse](https://langfuse.com/pricing)는 핵심 기능이 MIT 라이선스이며 무료로 셀프 호스팅할 수 있는 오픈소스 플랫폼입니다.** ClickHouse는 2026년 1월 Langfuse 인수를 발표했습니다. 발표에 따르면 핵심은 MIT로 유지되고 셀프 호스팅과 Langfuse Cloud 운영도 계속됩니다. 셀프 호스팅하거나 신용카드 없이 클라우드 Hobby로 시작할 수 있습니다.
+- 셀프 호스팅(오픈소스): 무료, MIT 라이선스, 추적·prompt 관리·평가·기업용 SSO 포함. Cloud Hobby: 무료, 월 50,000 unit, 사용자 2명, 데이터 접근 30일. Cloud Core: 월 $29, 월 100,000 unit 포함, 사용자 무제한, 90일, 추가 100,000 unit당 $8. Cloud Pro: 월 $199, 월 100,000 unit 포함, 사용자 무제한, 3년, 기업용 SSO와 프로젝트 단위 RBAC는 월 $300의 Teams 애드온. Cloud Enterprise: 월 $2,499
+- Langfuse는 OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock 연동과 OpenTelemetry를 지원합니다. 평가 기능으로 데이터셋, 실험, LLM-as-judge 평가자, 사람의 주석 작업을 제공합니다.
+- 셀프 호스팅 핵심: MIT 라이선스, 무료. 일부 기업용 기능은 라이선스 필요
+- 연동: OpenAI SDK, LangChain, LlamaIndex, Haystack, LiteLLM, Vercel AI SDK, Ollama, Amazon Bedrock
+- ClickHouse가 인수(2026년 1월 발표)
+- 데이터셋, 실험, LLM-as-judge 평가자는 무료 셀프 호스팅 버전에 포함됩니다. 구독료 대신 인프라와 운영 부담을 직접 집니다.
+- Helicone: 새 소유주, 신규 가입 중단
+- **[Helicone](https://www.helicone.ai/pricing)은 프록시 방식의 관찰 가능성 도구이지만, 선택하기 전에 현재 상태를 확인하십시오. 클라우드 가입 페이지에 가입이 비활성화되었다고 표시됩니다(2026-12-11 확인).** [Mintlify는 2026년 3월 3일](https://www.mintlify.com/blog/mintlify-acquires-helicone) Helicone 인수를 발표하며 보안 업데이트, 버그 수정, 새 모델 지원을 계속하는 유지보수 모드로 운영하겠다고 밝혔습니다. 현재 He
+- 가격 페이지에는 아직 다음 요금제가 있습니다. Hobby(무료): 월 요청 10,000건, 1 GB, 7일 보관, 1좌석. Pro: 월 $79, 좌석 무제한, 1개월 보관. Team: 월 $799, SOC-2 및 HIPAA, 3개월 보관. Enterprise: 맞춤 견적, 온프레미스, SAML SSO. 이를 전제로 계획하기 전에 이용 가능한 범위를 업체에 확인하십시오.
+- 기술적으로는 API 기본 URL을 Helicone으로 지정하고 헤더를 추가하면 되며 SDK 래퍼가 필요 없습니다. [GitHub의 코드](https://github.com/Helicone/helicone)는 Apache 2.0 라이선스이며 Docker로 셀프 호스팅할 수 있습니다. 새 관리형 서비스가 필요하다면 Langfuse, LangSmith, PromptLayer를 검토하십시오.
+- 프록시 방식: 기본 URL 변경과 헤더 추가, SDK 래퍼 불필요
+- 오픈소스(Apache 2.0), Docker 셀프 호스팅
+- 클라우드 가입 비활성화(2026-12-11 확인). 2026년 3월 Mintlify 인수, 현재 Experiential Labs 소속
+- 보관해야 할 데이터를 내보내고, 새 소유주의 로드맵과 데이터 처리 방식을 업체에 문의하십시오. 이전이 불가피해지기 전에 다른 추적 도구를 병행해 시험해 보십시오.
+- PromptLayer: prompt 버전 관리와 로깅
+- **[PromptLayer](https://www.promptlayer.com/pricing)는 prompt 버전 관리를 중심으로 요청 로깅과 평가를 제공합니다.** 자체 SDK와 OpenTelemetry로 연결합니다. 무료 요금제는 월 요청 2,500건입니다.
+- 단점: 오픈소스 버전이 없고 셀프 호스팅은 Enterprise에서만 제공합니다. 비개발자도 prompt를 편집·버전 관리하고 관련 요청을 한곳에서 확인해야 하는 팀에 적합합니다.
+- 오픈소스 버전 없음. 셀프 호스팅은 Enterprise만
+- 자체 SDK와 OpenTelemetry로 연결
+- **모든 기준에서 앞서는 도구는 없습니다. LangSmith는 LangChain 통합이 가장 깊고, Langfuse는 핵심을 무료로 셀프 호스팅하며, PromptLayer는 prompt 버전 관리가 우선입니다. Helicone은 주로 기존 사용자나 코드를 셀프 호스팅하려는 경우에 해당합니다.**
+- 모든 클라우드 무료 등급에는 한도가 있습니다. Langfuse나 Helicone을 셀프 호스팅하면 업체 요금은 없지만 서버와 운영 시간 비용은 듭니다.
+- 무료 셀프 호스팅이 필요한 팀 → Langfuse
+- MIT 라이선스 핵심을 무료로 셀프 호스팅하며 연동이 다양합니다.
+- 이미 Helicone을 쓰는 팀 → 다음 단계 계획
+- 소유주가 바뀌었고 클라우드 가입이 비활성화되었습니다. 업체에 로드맵을 확인하거나 대안을 시험하십시오.
+- prompt 버전 관리가 우선인 팀 → PromptLayer
+- 오픈소스가 필요 없다면 버전 관리, 로깅, 평가를 한곳에서 처리합니다.
+- 아직 프로덕션에 LLM 기능이 없다면 네 도구 모두 필요하지 않습니다. 배포 전 테스트와 평가(예: Promptfoo, Braintrust, Vellum, [prompt 테스트 및 평가 도구 2026](/ko/prompt-engineering/best-prompt-testing-evaluation-tools) 참조)부터 시작하고 실제 트래픽이 생기면 추적을 추가하십시오.
+- LangChain/LangGraph를 쓰지 않는다면 Langfuse도 평가하십시오. LangChain 없이도 여러 프레임워크에서 작동합니다.
+- LangSmith Plus의 사용량 요금 과소평가
+- 좌석당 $39에는 초과 트레이스와 LangChain Standard Units가 포함되지 않으며, 사용량이 많으면 좌석 요금을 넘을 수 있습니다.
+- 상태를 확인하지 않고 새 프로젝트에 Helicone 선택
+- 예전 비교 글은 여전히 빠른 가입을 설명합니다. 그러나 2026년에 소유주가 두 번 바뀌었고 클라우드 가입 페이지에는 가입이 비활성화되었다고 표시됩니다.
+- 계획하기 전에 업체 사이트를 확인하십시오. 새 관리형 환경은 Langfuse, LangSmith, PromptLayer부터 검토하십시오.
+- 주 프레임워크 확인: LangChain/LangGraph → LangSmith 자동 추적, 그 외 → Langfuse와 PromptLayer 비교.
+- 셀프 호스팅 여부는 일찍 결정하십시오. Langfuse와 Helicone은 직접 운영할 수 있는 오픈소스 코드를 공개하고, LangSmith와 PromptLayer는 Enterprise 요금제에서 제공합니다.
+- 90일 후 다시 평가하십시오. 이 분야는 소유주, 가격, 한도가 바뀝니다.
+- LangSmith, Langfuse, PromptLayer에는 무료 클라우드 등급이 있습니다. 결제 전에 몇 주간 실제 트래픽을 보내 팀에 맞는지 확인하십시오.
+- Langfuse 핵심은 MIT 라이선스이며 기간 제한 없이 무료로 셀프 호스팅할 수 있습니다. 일부 기업용 기능은 유료 라이선스가 필요합니다. Langfuse Cloud의 무료 Hobby(월 50,000 unit, 사용자 2명)는 기간 한정 체험이 아니지만 한도가 있습니다.
+- LangSmith 가격은 얼마이며, 소규모 팀은 월 얼마를 냅니까?
+- LangSmith 가격은 Developer 무료(1좌석, 월 기본 트레이스 5,000건), Plus 좌석당 월 $39에 사용량 요금 추가입니다. 5인 팀이면 좌석만 월 $195입니다. Langfuse Core는 월 $29에 100,000 unit 초과분이 추가됩니다. PromptLayer는 월 요청 2,500건까지 무료이고 Pro는 월 $49입니다.
+- 아닙니다. PromptLayer는 prompt 버전 관리를 중심으로 로깅과 평가를 제공하며 오픈소스 버전이 없습니다. LangSmith는 LangChain 생태계와 밀접하고, Langfuse는 셀프 호스팅 가능한 MIT 핵심을 제공합니다.
+- 가능하지만 비용과 유지보수가 늘어납니다. 한동안 두 개를 함께 쓰는 이유는 이전 작업입니다. 예를 들어 Helicone을 쓰면서 Langfuse에도 데이터를 보낼 수 있습니다. 평소에는 하나를 선택하십시오.
+- 아닙니다. 셀프 호스팅은 데이터를 본인이 관리하는 인프라에 유지하므로 데이터 거주지 요구 사항을 뒷받침하지만, GDPR과 HIPAA 준수는 본인의 접근 제어, 암호화, 감사 로그, 데이터 처리 계약에도 달려 있습니다 — 셀프 호스팅은 일부 컴플라이언스 태세에 필요하지만 그것만으로는 충분하지 않습니다. Langfuse의 클라우드 Pro 등급은 HIPAA 지원 여부와 SOC2/ISO27001 보고서를 명시하고 있어, 컴플라이언스 준비가 된 관리형 옵션을 선호하는 팀에게 대안이 됩니다. 이는 법률 자문이 아닙니다.
+- Helicone은 2026년에도 사용할 수 있습니까?
+- 부분적으로 가능합니다. 2026년 3월 Mintlify가 Helicone을 인수해 유지보수 모드를 발표했고, 현재 웹사이트는 Experiential Labs 소속이라고 안내합니다. 2026-12-11 기준 클라우드 가입 페이지에는 가입이 비활성화되었다고 표시되었습니다. 기존 사용자 로그인은 남아 있으며 Apache 2.0 코드는 셀프 호스팅할 수 있습니다.
+- [LangSmith 가격 — LangChain](https://www.langchain.com/pricing) — 공식 가격 페이지. Developer/Plus 한도, 좌석당 $39, LSU 가격, 트레이스 보관 기간의 근거
+- [Helicone 가격](https://www.helicone.ai/pricing) — 공식 가격 페이지. 요금제 한도와 Experiential Labs 공지의 근거
+- [Mintlify의 Helicone 인수](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026년 3월 3일 발표, 유지보수 모드 포함
+- [Helicone GitHub 저장소](https://github.com/Helicone/helicone) — Apache 2.0 라이선스와 Docker 셀프 호스팅
+- [PromptLayer 가격](https://www.promptlayer.com/pricing) — 공식 가격 페이지. Free/Pro/Team 한도와 Enterprise 전용 셀프 호스팅의 근거
+- [Langfuse GitHub 저장소](https://github.com/langfuse/langfuse) — 소스 코드와 라이선스
+- LangSmith 가격과 Langfuse와의 차이를 Helicone, PromptLayer까지 비교합니다. Helicone은 소유주가 바뀌었고 신규 가입이 중단되었습니다.
+- LangChain·LangGraph를 자동 추적하는 관찰 가능성 플랫폼. 무료 Developer(트레이스 5,000건, 1좌석), Plus 좌석당 월 $39와 사용량 요금.
+- MIT 핵심을 무료로 셀프 호스팅할 수 있는 LLM 관찰 가능성·평가 플랫폼. 클라우드 Hobby 무료, Core 월 $29. ClickHouse가 인수.
+- 프록시 방식의 오픈소스 LLM 관찰 가능성 도구. Experiential Labs 소속이며 클라우드 가입 비활성화(2026-12-11 확인).
+- prompt 버전 관리, 요청 로깅, 평가. 무료 등급(요청 2,500건, 사용자 5명), Pro 월 $49. 셀프 호스팅은 Enterprise만.
+- Langfuse 핵심은 MIT 라이선스이며 기간 제한 없이 무료로 셀프 호스팅할 수 있습니다. 일부 기업용 기능은 유료 라이선스가 필요합니다. Langfuse Cloud의 무료 Hobby(월 50,000 unit, 사용자 2명)는 기간 한정 체험이 아니지만 한도가 있습니다.
+- Helicone은 2026년에도 사용할 수 있습니까?
+- 부분적으로 가능합니다. 2026년 3월 Mintlify가 Helicone을 인수해 유지보수 모드를 발표했고, 현재 웹사이트는 Experiential Labs 소속이라고 안내합니다. 2026-12-11 기준 클라우드 가입 페이지에는 가입이 비활성화되었다고 표시되었습니다. 기존 사용자 로그인은 남아 있으며 Apache 2.0 코드는 셀프 호스팅할 수 있습니다.
