@@ -724,3 +724,32 @@
 - [Surfshark: no-logs policy and audits](https://surfshark.com/features/no-logs)
 - [ExpressVPN: company facts and audits](https://www.expressvpn.com/llm-info)
 - [Interim Provisions on International Networking, China (Chinese text)](https://www.cac.gov.cn/1996-02/02/c_126468621.htm)
+
+## 2026-12-11 (vs HEAD)
+- ProtonVPN, wenn Sie einen Gratis-Tarif wollen. Mullvad für ein Konto ohne E-Mail-Adresse (5 €/Monat flat). NordVPN für die meisten angegebenen Länder. Surfshark für unbegrenzte Geräte (~2,49 $/Monat). ExpressVPN, wenn Sie das Lightway-Protokoll nutzen wollen (ab ~2,49 $/Monat).
+- ProtonVPN pour une formule gratuite. Mullvad pour un compte sans adresse e-mail (5 €/mois forfait). NordVPN pour le plus grand nombre de pays annoncés. Surfshark pour des appareils illimités (~2,49 $/mois). ExpressVPN pour son protocole Lightway (à partir de ~2,49 $/mois).
+- ProtonVPN si quieres un plan gratuito. Mullvad para una cuenta sin correo electrónico (5 €/mes fijo). NordVPN por tener más países anunciados. Surfshark para dispositivos ilimitados (~2,49 $/mes). ExpressVPN si quieres su protocolo Lightway (desde ~2,49 $/mes).
+- ProtonVPN, wenn Sie einen Gratis-Tarif wollen. Mullvad für ein Konto ohne E-Mail-Adresse (5 €/Monat flat). NordVPN für die meisten angegebenen Länder. Surfshark für unbegrenzte Geräte (~2,49 $/Monat). ExpressVPN, wenn Sie das Lightway-Protokoll nutzen wollen (ab ~2,49 $/Monat).
+- ExpressVPN holen (ab 2,49 $/Monat)
+- ~2,49 $/Monat (2 J., Basic)
+- Surfshark und der Einstiegstarif Basic von ExpressVPN liegen im 2-Jahres-Plan Stand August 2026 beide bei rund 2,49 $/Monat (Surfshark inklusive unbegrenzter Geräte; ExpressVPN Basic mit niedrigerem Gerätelimit als Advanced/Pro). NordVPN folgt dicht dahinter mit ~3,49 $/Monat auf einem 2-Jahres-Plan
+- ProtonVPN pour une formule gratuite. Mullvad pour un compte sans adresse e-mail (5 €/mois forfait). NordVPN pour le plus grand nombre de pays annoncés. Surfshark pour des appareils illimités (~2,49 $/mois). ExpressVPN pour son protocole Lightway (à partir de ~2,49 $/mois).
+- Obtenir ExpressVPN (dès 2,49 $/mois)
+- ~2,49 $/mois (2 ans, Basic)
+- Surfshark et l\'offre d\'entrée Basic d\'ExpressVPN sont tous deux autour de 2,49 $/mois sur un plan 2 ans en août 2026 (Surfshark avec appareils illimités ; ExpressVPN Basic avec une limite d\'appareils plus basse qu\'Advanced/Pro). NordVPN suit de près à ~3,49 $/mois sur un plan 2 ans.
+- ProtonVPN se você quer um plano gratuito. Mullvad para uma conta sem e-mail (€5/mês fixo). NordVPN pelo maior número de países anunciados. Surfshark para dispositivos ilimitados (~US$ 2,49/mês). ExpressVPN se você quer o protocolo Lightway (a partir de ~US$ 2,49/mês).
+- Dispositivos ilimitados: Surfshark, ~US$ 2,49/mês em plano longo
+- <strong>ProtonVPN</strong> tem sede na Suíça. A Proton afirma que uma auditoria externa da Securitum [verificou sua política sem logs](https://protonvpn.com/features/no-logs-policy). O [plano gratuito](https://protonvpn.com/support/proton-vpn-plans) permite um dispositivo e um servidor sorteado em u
+- <strong>NordVPN</strong> tem sede no Panamá e anuncia mais de 6.700 servidores em 150 países. Segundo a empresa, a Deloitte concluiu o [sexto trabalho de asseguração sem logs](https://nordvpn.com/blog/nordvpn-no-logs-assurance-engagement-2025/), com relatório de dezembro de 2025. O protocolo NordLyn
+- <strong>Surfshark</strong> é operada pela Surfshark B.V. na Holanda; leve isso em conta se a jurisdição importa para você. As conexões simultâneas são ilimitadas e o plano de entrada Starter custa ~US$ 2,49/mês em planos de 2 anos. A Surfshark [anuncia mais de 4.500 servidores em 100 países](https:/
+- <strong>ExpressVPN</strong> tem sede nas Ilhas Virgens Britânicas e pertence à Kape Technologies. Oferece os planos Basic, Advanced e Pro, que mudam no número de dispositivos e extras; o Basic começa em ~US$ 2,49/mês em um plano de 2 anos. A empresa [anuncia servidores em 126 países](https://www.exp
+- Obter Surfshark (~US$ 2,49/mês)
+- Obter ExpressVPN (a partir de ~US$ 2,49/mês)
+- <strong>As cinco citam pelo menos uma auditoria externa; escopo e data variam.</strong> Preços são aproximações de agosto de 2026 (em dólares americanos) — consulte os provedores diretamente para tarifas e promoções atuais.
+- ~US$ 2,49/mês (2 anos, Basic)
+- Em agosto de 2026, Surfshark e o plano de entrada Basic da ExpressVPN estão ambos por volta de US$ 2,49/mês em um plano de 2 anos (Surfshark com dispositivos ilimitados; ExpressVPN Basic com limite de dispositivos menor que Advanced/Pro). NordVPN está próxima, a ~US$ 3,49/mês em um plano de 2 anos.
+- ProtonVPN si quieres un plan gratuito. Mullvad para una cuenta sin correo electrónico (5 €/mes fijo). NordVPN por tener más países anunciados. Surfshark para dispositivos ilimitados (~2,49 $/mes). ExpressVPN si quieres su protocolo Lightway (desde ~2,49 $/mes).
+- <strong>ExpressVPN</strong> tiene su sede en las Islas Vírgenes Británicas y pertenece a Kape Technologies. Ofrece los planes Basic, Advanced y Pro, que cambian en número de dispositivos y extras; Basic parte de 2,49 $/mes en un plan de 2 años. La empresa [anuncia servidores en 126 países](https://w
+- Obtener ExpressVPN (desde 2,49 $/mes)
+- ~2,49 $/mes (2 años, Basic)
+- En agosto de 2026, Surfshark y el plan de entrada Basic de ExpressVPN están ambos en torno a 2,49 $/mes en un plan de 2 años (Surfshark con dispositivos ilimitados; ExpressVPN Basic con un límite de dispositivos menor que Advanced/Pro). NordVPN está cerca con ~3,49 $/mes en un plan de 2 años.
