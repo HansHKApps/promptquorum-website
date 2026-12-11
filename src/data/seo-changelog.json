@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -60743,6 +60743,43 @@
     ],
     "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "e2a2cc9a-1f15-49cd-bcb2-7ec10e788a60",
+    "slug": "/local-llms/glm-5-2-open-weights-frontier-2026",
+    "date": "2026-12-11T17:50:07.893Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "GLM-5.2: Open-Weights LLM Standing 2026",
+        "new": "GLM-5.2 to 5.4: Z.ai Open Weights, Licences, Hardware"
+      },
+      {
+        "field": "metaDescription",
+        "old": "GLM-5.2 led open weights at launch; Kimi K3 overtook it in July 2026...",
+        "new": "GLM-5.2 and 5.3 weights are public (MIT vs a custom licence), GLM-5.4 is not..."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQs (GLM-5.2 ranking/hardware/licence)",
+        "new": "7 FAQs (GLM-5.4 weights, licences, hardware, index, API cost)"
+      }
+    ],
+    "reason": "Full refresh: GLM-5.3 weights/licence, GLM-5.4 proprietary, index v5.0.2; titles/meta/FAQ rewritten in 9 locales",
+    "queries": [
+      "glm 5.2",
+      "glm llm",
+      "glm open weight",
+      "glm 2026"
+    ],
+    "baseline": {
+      "position": 8.24,
+      "impressions": 454,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-11"
+    },
     "deployedAt": null
   }
 ]
