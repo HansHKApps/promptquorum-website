@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "In llama.cpp's published figures, Q4_K_M costs +0.1754 perplexity on Llama-3-8B at 4.89 bits per weight, Q8_0 costs +0.0026 at 8.50 bits, and Q2_K costs +3.5199, so the best level is the largest one that fits your memory."
+            "text": "In llama.cpp's published figures, Q4_K_M costs +0.1754 perplexity on Llama-3-8B at 4.89 bits per weight, Q8_0 costs +0.0026 at 8.50 bits, and Q2_K costs +3.5199, so a sensible rule is to take the largest level that fits in your memory with room for context."
           },
           {
             "type": "plain-terms",
@@ -200,10 +200,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "How to Choose a Level",
         "items": [
-          "**Step 1, fit in memory:** file size is roughly parameters times bits per weight divided by 8 (our calculation). For 8B parameters at Q4_K_M that is about 4.9 GB, matching the 4.58 GiB in the table.",
+          "**Step 1, fit in memory:** file size is roughly parameters times bits per weight divided by 8 (our calculation). For 8B parameters at Q4_K_M that is about 4.6 GiB (4.9 GB), close to the 4.58 GiB in the table.",
           "**Step 2, leave room for context:** the K/V cache and runtime need memory on top of the file.",
           "**Step 3, take the largest type that fits:** from Q4_K_M upward, each step costs more memory and lowers the perplexity change (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Step 4, avoid going under 4 bits unless forced:** Q3_K_M and Q2_K show much larger changes on the test model. A larger model at lower bits can still beat a smaller one at higher bits; test both on your task.",
+          "**Step 4, avoid going under 4 bits unless forced:** Q3_K_M and Q2_K show much larger changes on the test model. A larger model at lower bits may still beat a smaller one at higher bits, so test both on your task.",
           "**Step 5, test your own task:** perplexity measures text prediction, not coding, math or tool use."
         ]
       },
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Según las cifras publicadas por llama.cpp, Q4_K_M cuesta +0.1754 de perplejidad en Llama-3-8B con 4.89 bits por peso, Q8_0 +0.0026 con 8.50 bits y Q2_K +3.5199; por eso el mejor nivel es el más grande que quepa en tu memoria."
+            "text": "Según las cifras publicadas por llama.cpp, Q4_K_M cuesta +0.1754 de perplejidad en Llama-3-8B con 4.89 bits por peso, Q8_0 +0.0026 con 8.50 bits y Q2_K +3.5199; por eso una regla razonable es elegir el nivel más grande que quepa en tu memoria con espacio para el contexto."
           },
           {
             "type": "plain-terms",
@@ -681,10 +681,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "Cómo elegir un nivel",
         "items": [
-          "**Paso 1, que quepa en memoria:** el tamaño del archivo es aproximadamente parámetros por bits por peso dividido entre 8 (nuestro cálculo). Para 8B parámetros en Q4_K_M son unos 4.9 GB, acorde con los 4.58 GiB de la tabla.",
+          "**Paso 1, que quepa en memoria:** el tamaño del archivo es aproximadamente parámetros por bits por peso dividido entre 8 (nuestro cálculo). Para 8B parámetros en Q4_K_M son unos 4.6 GiB (4.9 GB), cerca de los 4.58 GiB de la tabla.",
           "**Paso 2, deja espacio para el contexto:** la caché K/V y el entorno de ejecución necesitan memoria además del archivo.",
           "**Paso 3, toma el tipo más grande que quepa:** de Q4_K_M hacia arriba, cada paso cuesta más memoria y reduce el cambio de perplejidad (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Paso 4, evita bajar de 4 bits salvo necesidad:** Q3_K_M y Q2_K muestran cambios mucho mayores en el modelo de prueba. Un modelo mayor con menos bits aún puede superar a uno menor con más bits; prueba ambos en tu tarea.",
+          "**Paso 4, evita bajar de 4 bits salvo necesidad:** Q3_K_M y Q2_K muestran cambios mucho mayores en el modelo de prueba. Un modelo mayor con menos bits quizá aún supere a uno menor con más bits, así que prueba ambos en tu tarea.",
           "**Paso 5, prueba tu propia tarea:** la perplejidad mide la predicción de texto, no programación, matemáticas ni uso de herramientas."
         ]
       },
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "بحسب الأرقام التي ينشرها llama.cpp، يكلّف Q4_K_M ‏+0.1754 في الحيرة على Llama-3-8B عند 4.89 بت لكل وزن، ويكلّف Q8_0 ‏+0.0026 عند 8.50 بت، ويكلّف Q2_K ‏+3.5199؛ لذلك فإن المستوى المناسب هو الأكبر الذي يتسع في ذاكرتك."
+            "text": "بحسب الأرقام التي ينشرها llama.cpp، يكلّف Q4_K_M ‏+0.1754 في الحيرة على Llama-3-8B عند 4.89 بت لكل وزن، ويكلّف Q8_0 ‏+0.0026 عند 8.50 بت، ويكلّف Q2_K ‏+3.5199؛ لذلك فإن قاعدة معقولة هي اختيار أكبر مستوى يتسع في ذاكرتك مع ترك مساحة للسياق."
           },
           {
             "type": "plain-terms",
@@ -1162,10 +1162,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "كيف تختار المستوى",
         "items": [
-          "**الخطوة 1، أن يتسع في الذاكرة:** حجم الملف تقريبًا المعاملات × البتات لكل وزن ÷ 8 (حسابنا). لـ 8B معامل عند Q4_K_M يكون نحو 4.9 GB، وهو متوافق مع 4.58 GiB في الجدول.",
+          "**الخطوة 1، أن يتسع في الذاكرة:** حجم الملف تقريبًا المعاملات × البتات لكل وزن ÷ 8 (حسابنا). لـ 8B معامل عند Q4_K_M يكون نحو 4.6 GiB (4.9 GB)، وهو قريب من 4.58 GiB في الجدول.",
           "**الخطوة 2، اترك مساحة للسياق:** تحتاج ذاكرة K/V والبيئة التشغيلية إلى ذاكرة فوق حجم الملف.",
           "**الخطوة 3، خذ أكبر نوع يتسع:** من Q4_K_M صعودًا، تكلّف كل خطوة ذاكرة أكثر وتقلّل تغيّر الحيرة (Q5_K_M ‏+0.0569، وQ6_K ‏+0.0217، وQ8_0 ‏+0.0026).",
-          "**الخطوة 4، تجنّب ما دون 4 بت إلا للضرورة:** يظهر Q3_K_M وQ2_K تغيّرات أكبر بكثير على نموذج الاختبار. وقد يتفوق نموذج أكبر ببتات أقل على نموذج أصغر ببتات أكثر؛ اختبرهما على مهمتك.",
+          "**الخطوة 4، تجنّب ما دون 4 بت إلا للضرورة:** يظهر Q3_K_M وQ2_K تغيّرات أكبر بكثير على نموذج الاختبار. وربما يتفوق نموذج أكبر ببتات أقل على نموذج أصغر ببتات أكثر، لذا اختبرهما على مهمتك.",
           "**الخطوة 5، اختبر مهمتك:** تقيس الحيرة توقع النص، لا البرمجة ولا الرياضيات ولا استخدام الأدوات."
         ]
       },
@@ -1531,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Nach den von llama.cpp veröffentlichten Zahlen kostet Q4_K_M bei 4,89 Bit pro Gewicht +0,1754 Perplexity auf Llama-3-8B, Q8_0 bei 8,50 Bit +0,0026 und Q2_K +3,5199; die passende Stufe ist daher die größte, die in Ihren Speicher passt."
+            "text": "Nach den von llama.cpp veröffentlichten Zahlen kostet Q4_K_M bei 4,89 Bit pro Gewicht +0,1754 Perplexity auf Llama-3-8B, Q8_0 bei 8,50 Bit +0,0026 und Q2_K +3,5199; daher ist eine sinnvolle Faustregel, die größte Stufe zu wählen, die mit Platz für den Kontext in Ihren Speicher passt."
           },
           {
             "type": "plain-terms",
@@ -1643,10 +1643,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "So wählen Sie eine Stufe",
         "items": [
-          "**Schritt 1, in den Speicher passen:** Die Dateigröße beträgt grob Parameter mal Bit pro Gewicht geteilt durch 8 (unsere Rechnung). Bei 8B Parametern und Q4_K_M sind das etwa 4,9 GB, passend zu den 4,58 GiB der Tabelle.",
+          "**Schritt 1, in den Speicher passen:** Die Dateigröße beträgt grob Parameter mal Bit pro Gewicht geteilt durch 8 (unsere Rechnung). Bei 8B Parametern und Q4_K_M sind das etwa 4,6 GiB (4,9 GB), nahe an den 4,58 GiB der Tabelle.",
           "**Schritt 2, Platz für den Kontext lassen:** K/V-Cache und Laufzeit brauchen zusätzlich Speicher.",
           "**Schritt 3, den größten passenden Typ nehmen:** Ab Q4_K_M aufwärts kostet jede Stufe mehr Speicher und senkt die Perplexity-Änderung (Q5_K_M +0,0569, Q6_K +0,0217, Q8_0 +0,0026).",
-          "**Schritt 4, unter 4 Bit nur im Notfall:** Q3_K_M und Q2_K zeigen am Testmodell deutlich größere Änderungen. Ein größeres Modell mit weniger Bit kann ein kleineres mit mehr Bit dennoch schlagen; testen Sie beides an Ihrer Aufgabe.",
+          "**Schritt 4, unter 4 Bit nur im Notfall:** Q3_K_M und Q2_K zeigen am Testmodell deutlich größere Änderungen. Ein größeres Modell mit weniger Bit kann ein kleineres mit mehr Bit möglicherweise dennoch übertreffen; testen Sie daher beides an Ihrer Aufgabe.",
           "**Schritt 5, eigene Aufgabe testen:** Perplexity misst Textvorhersage, nicht Coding, Mathematik oder Werkzeugnutzung."
         ]
       },
@@ -2012,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "D’après les chiffres publiés par llama.cpp, Q4_K_M coûte +0.1754 de perplexité sur Llama-3-8B à 4.89 bits par poids, Q8_0 +0.0026 à 8.50 bits et Q2_K +3.5199 ; le bon niveau est donc le plus grand qui tient dans votre mémoire."
+            "text": "D’après les chiffres publiés par llama.cpp, Q4_K_M coûte +0.1754 de perplexité sur Llama-3-8B à 4.89 bits par poids, Q8_0 +0.0026 à 8.50 bits et Q2_K +3.5199 ; une règle raisonnable est donc de prendre le plus grand niveau qui tient dans votre mémoire avec de la place pour le contexte."
           },
           {
             "type": "plain-terms",
@@ -2124,10 +2124,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "Comment choisir un niveau",
         "items": [
-          "**Étape 1, tenir en mémoire :** la taille du fichier vaut environ paramètres fois bits par poids divisé par 8 (notre calcul). Pour 8B paramètres en Q4_K_M, cela donne environ 4.9 GB, cohérent avec les 4.58 GiB du tableau.",
+          "**Étape 1, tenir en mémoire :** la taille du fichier vaut environ paramètres fois bits par poids divisé par 8 (notre calcul). Pour 8B paramètres en Q4_K_M, cela donne environ 4.6 GiB (4.9 GB), proche des 4.58 GiB du tableau.",
           "**Étape 2, garder de la place pour le contexte :** le cache K/V et l’environnement d’exécution demandent de la mémoire en plus du fichier.",
           "**Étape 3, prendre le plus grand type qui tient :** de Q4_K_M vers le haut, chaque palier coûte plus de mémoire et réduit la variation de perplexité (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Étape 4, éviter de descendre sous 4 bits sauf contrainte :** Q3_K_M et Q2_K montrent des écarts bien plus grands sur le modèle de test. Un modèle plus grand à moins de bits peut encore battre un plus petit à plus de bits ; testez les deux sur votre tâche.",
+          "**Étape 4, éviter de descendre sous 4 bits sauf contrainte :** Q3_K_M et Q2_K montrent des écarts bien plus grands sur le modèle de test. Un modèle plus grand à moins de bits peut parfois encore battre un plus petit à plus de bits ; testez donc les deux sur votre tâche.",
           "**Étape 5, tester votre propre tâche :** la perplexité mesure la prédiction de texte, pas le code, les maths ni l’usage d’outils."
         ]
       },
@@ -2493,7 +2493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "llama.cppが公表する数値では、Q4_K_Mは4.89ビット/重みでLlama-3-8Bのperplexityが+0.1754、Q8_0は8.50ビットで+0.0026、Q2_Kは+3.5199です。そのため、最適なレベルはメモリに収まる最大のものです。"
+            "text": "llama.cppが公表する数値では、Q4_K_Mは4.89ビット/重みでLlama-3-8Bのperplexityが+0.1754、Q8_0は8.50ビットで+0.0026、Q2_Kは+3.5199です。そのため、コンテキスト分の余裕を残してメモリに収まる最大のレベルを選ぶのが妥当な目安です。"
           },
           {
             "type": "plain-terms",
@@ -2605,10 +2605,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "レベルの選び方",
         "items": [
-          "**手順1、メモリに収める：** ファイルサイズは、おおよそパラメータ数×ビット/重み÷8です（当サイトの計算）。8BパラメータのQ4_K_Mなら約4.9 GBで、表の4.58 GiBと整合します。",
+          "**手順1、メモリに収める：** ファイルサイズは、おおよそパラメータ数×ビット/重み÷8です（当サイトの計算）。8BパラメータのQ4_K_Mなら約4.6 GiB（4.9 GB）で、表の4.58 GiBに近い値です。",
           "**手順2、コンテキスト分を残す：** K/Vキャッシュと実行環境には、ファイルとは別にメモリが必要です。",
           "**手順3、収まる最大のタイプを選ぶ：** Q4_K_Mより上では、段階が上がるごとにメモリが増え、perplexity変化が小さくなります（Q5_K_M +0.0569、Q6_K +0.0217、Q8_0 +0.0026）。",
-          "**手順4、やむを得ない場合を除き4ビット未満は避ける：** Q3_K_MとQ2_Kはテストモデルで変化がはるかに大きくなります。ビット数が少なくても大きいモデルが、小さいモデルを上回ることはあるので、自分の用途で両方試してください。",
+          "**手順4、やむを得ない場合を除き4ビット未満は避ける：** Q3_K_MとQ2_Kはテストモデルで変化がはるかに大きくなります。ビット数が少なくても大きいモデルが小さいモデルを上回る可能性があるため、自分の用途で両方試してください。",
           "**手順5、自分の用途で試す：** perplexityは文章予測を測るもので、コーディング、数学、ツール利用は測りません。"
         ]
       },
@@ -2974,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "按llama.cpp公布的数据，Q4_K_M在4.89比特每权重时于Llama-3-8B上的困惑度为+0.1754，Q8_0在8.50比特时为+0.0026，Q2_K为+3.5199；因此合适的等级就是内存能容纳的最大等级。"
+            "text": "按llama.cpp公布的数据，Q4_K_M在4.89比特每权重时于Llama-3-8B上的困惑度为+0.1754，Q8_0在8.50比特时为+0.0026，Q2_K为+3.5199；因此一个合理的经验法则是：在给上下文留出空间的前提下，选择内存能容纳的最大等级。"
           },
           {
             "type": "plain-terms",
@@ -3086,10 +3086,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "如何选择等级",
         "items": [
-          "**步骤1，先放得进内存：** 文件大小约等于参数量×每权重比特数÷8（我们的计算）。8B参数在Q4_K_M下约为4.9 GB，与表中的4.58 GiB吻合。",
+          "**步骤1，先放得进内存：** 文件大小约等于参数量×每权重比特数÷8（我们的计算）。8B参数在Q4_K_M下约为4.6 GiB（4.9 GB），与表中的4.58 GiB接近。",
           "**步骤2，给上下文留空间：** K/V缓存和运行环境需要在文件之外额外占用内存。",
           "**步骤3，选能放下的最大类型：** 从Q4_K_M往上，每升一级都更占内存，也使困惑度变化更小（Q5_K_M +0.0569，Q6_K +0.0217，Q8_0 +0.0026）。",
-          "**步骤4，除非迫不得已，避免低于4比特：** 在测试模型上，Q3_K_M和Q2_K的变化大得多。比特更少的大模型仍可能胜过比特更多的小模型；请在自己的任务上两者都测试。",
+          "**步骤4，除非迫不得已，避免低于4比特：** 在测试模型上，Q3_K_M和Q2_K的变化大得多。比特更少的大模型也许仍能胜过比特更多的小模型，所以请在自己的任务上两者都测试。",
           "**步骤5，测试自己的任务：** 困惑度衡量文本预测，而不是编程、数学或工具调用。"
         ]
       },
@@ -3455,7 +3455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Pelos números publicados pelo llama.cpp, o Q4_K_M custa +0.1754 de perplexidade no Llama-3-8B com 4.89 bits por peso, o Q8_0 custa +0.0026 com 8.50 bits e o Q2_K custa +3.5199; por isso, o melhor nível é o maior que caiba na sua memória."
+            "text": "Pelos números publicados pelo llama.cpp, o Q4_K_M custa +0.1754 de perplexidade no Llama-3-8B com 4.89 bits por peso, o Q8_0 custa +0.0026 com 8.50 bits e o Q2_K custa +3.5199; por isso, uma regra sensata é escolher o maior nível que caiba na sua memória com espaço para o contexto."
           },
           {
             "type": "plain-terms",
@@ -3567,10 +3567,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "Como escolher um nível",
         "items": [
-          "**Passo 1, caber na memória:** o tamanho do arquivo é, grosso modo, parâmetros vezes bits por peso dividido por 8 (nosso cálculo). Para 8B parâmetros em Q4_K_M dá cerca de 4.9 GB, coerente com os 4.58 GiB da tabela.",
+          "**Passo 1, caber na memória:** o tamanho do arquivo é, grosso modo, parâmetros vezes bits por peso dividido por 8 (nosso cálculo). Para 8B parâmetros em Q4_K_M dá cerca de 4.6 GiB (4.9 GB), próximo dos 4.58 GiB da tabela.",
           "**Passo 2, deixar espaço para o contexto:** o cache K/V e o ambiente de execução precisam de memória além do arquivo.",
           "**Passo 3, pegar o maior tipo que caiba:** do Q4_K_M para cima, cada degrau custa mais memória e reduz a mudança de perplexidade (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Passo 4, evitar menos de 4 bits, salvo se forçado:** Q3_K_M e Q2_K mostram mudanças bem maiores no modelo de teste. Um modelo maior com menos bits ainda pode superar um menor com mais bits; teste os dois na sua tarefa.",
+          "**Passo 4, evitar menos de 4 bits, salvo se forçado:** Q3_K_M e Q2_K mostram mudanças bem maiores no modelo de teste. Um modelo maior com menos bits talvez ainda supere um menor com mais bits, então teste os dois na sua tarefa.",
           "**Passo 5, testar a sua tarefa:** perplexidade mede previsão de texto, não programação, matemática ou uso de ferramentas."
         ]
       },
@@ -3936,7 +3936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "llama.cpp가 공개한 수치에서 Q4_K_M은 가중치당 4.89비트로 Llama-3-8B perplexity +0.1754, Q8_0은 8.50비트로 +0.0026, Q2_K는 +3.5199이므로, 알맞은 수준은 메모리에 들어가는 가장 큰 수준입니다."
+            "text": "llama.cpp가 공개한 수치에서 Q4_K_M은 가중치당 4.89비트로 Llama-3-8B perplexity +0.1754, Q8_0은 8.50비트로 +0.0026, Q2_K는 +3.5199이므로, 컨텍스트 공간을 남기고 메모리에 들어가는 가장 큰 수준을 고르는 것이 합리적인 기준입니다."
           },
           {
             "type": "plain-terms",
@@ -4048,10 +4048,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "best-choice",
         "title": "수준 고르는 방법",
         "items": [
-          "**1단계, 메모리에 맞추기:** 파일 크기는 대략 파라미터 수 × 가중치당 비트 ÷ 8입니다(저희의 계산). 8B 파라미터의 Q4_K_M은 약 4.9 GB로, 표의 4.58 GiB와 맞습니다.",
+          "**1단계, 메모리에 맞추기:** 파일 크기는 대략 파라미터 수 × 가중치당 비트 ÷ 8입니다(저희의 계산). 8B 파라미터의 Q4_K_M은 약 4.6 GiB(4.9 GB)로, 표의 4.58 GiB에 가깝습니다.",
           "**2단계, 컨텍스트 공간 남기기:** K/V 캐시와 런타임에는 파일 크기 외에 메모리가 더 필요합니다.",
           "**3단계, 들어가는 가장 큰 유형 고르기:** Q4_K_M 이상에서는 한 단계 올라갈 때마다 메모리가 더 들고 perplexity 변화는 작아집니다(Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**4단계, 불가피한 경우가 아니면 4비트 미만 피하기:** 테스트 모델에서 Q3_K_M과 Q2_K는 변화가 훨씬 큽니다. 비트가 적은 큰 모델이 비트가 많은 작은 모델을 이길 수도 있으니 자신의 작업으로 둘 다 시험하십시오.",
+          "**4단계, 불가피한 경우가 아니면 4비트 미만 피하기:** 테스트 모델에서 Q3_K_M과 Q2_K는 변화가 훨씬 큽니다. 비트가 적은 큰 모델이 비트가 많은 작은 모델을 이길 가능성도 있으므로 자신의 작업으로 둘 다 시험하십시오.",
           "**5단계, 자신의 작업으로 시험하기:** perplexity는 텍스트 예측을 측정하며 코딩, 수학, 도구 사용을 측정하지 않습니다."
         ]
       },
