@@ -679,6 +679,7 @@ https://www.promptquorum.com/power-local-llm/ramen-review
 https://www.promptquorum.com/power-local-llm/rapid-mlx-review
 https://www.promptquorum.com/power-local-llm/rapr-ai-review
 https://www.promptquorum.com/power-local-llm/reactive-resume-review
+https://www.promptquorum.com/power-local-llm/readanydoc-review
 https://www.promptquorum.com/power-local-llm/real-esrgan-ai-image-upscaler-review
 https://www.promptquorum.com/power-local-llm/reins-review
 https://www.promptquorum.com/power-local-llm/replace-github-copilot-with-local-llm
