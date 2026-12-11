@@ -133,12 +133,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "Tier 2: a vLLM server for one developer or a small team",
-          "text": "Create a virtual environment and install vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Define a token for the server: `export TOKEN=replace-with-a-long-random-string`. Start the server on the loopback interface: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. The model's licence is listed on its Hugging Face model card. List models: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Send a chat request: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Chat requests need a chat template. If a model ships none, pass one with `--chat-template <file>`."
+          "text": "Create a virtual environment and install vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Define a token for the server: `export TOKEN=\"$(openssl rand -hex 32)\"`. Start the server on the loopback interface: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. The model's licence is listed on its Hugging Face model card. List models: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Send a chat request: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Chat requests need a chat template. If a model ships none, pass one with `--chat-template <file>`."
         },
         {
           "@type": "HowToStep",
           "name": "Tier 3: a shared service for a team",
-          "text": "Run one vLLM instance per GPU group. To split one model across N GPUs, set `--tensor-parallel-size N`; vLLM does not do this automatically. Put a reverse proxy such as nginx in front with TLS, authentication and per-user rate limits (for example `limit_req`). Scrape each instance's `/metrics` endpoint with Prometheus (request counts, latency, tokens generated). Bind the instances to private interfaces so that only the proxy is reachable. Pin tool and model versions, and keep the previous version available for rollback."
+          "text": "Run one vLLM instance per GPU group. To split one model across N GPUs, set `--tensor-parallel-size N`; vLLM does not do this automatically. Put a reverse proxy such as nginx in front with TLS, authentication and per-user rate limits (for example `limit_req`). Scrape each instance's `/metrics` endpoint with Prometheus from the internal network only; `--api-key` does not protect it. Bind the instances to private interfaces so that only the proxy is reachable. Pin tool and model versions, and keep the previous version available for rollback."
         }
       ]
     },
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Tier 2, shared server:** vLLM (Apache-2.0) serves OpenAI-compatible endpoints such as `/v1/chat/completions` with `vllm serve <model>`; a FastAPI wrapper is only needed for custom logic.",
           "**Tier 3, team service:** several vLLM instances behind a reverse proxy with TLS, authentication, rate limits and Prometheus metrics from `/metrics`.",
           "**Editor:** Continue (Apache-2.0) connects VS Code or JetBrains to Ollama or any OpenAI-compatible endpoint through `config.yaml`.",
-          "**Security:** an API bound to 0.0.0.0 has no authentication unless you add it; put authentication and TLS in front of any server other people can reach.",
+          "**Security:** an API bound to 0.0.0.0 has no authentication unless you add it; put authentication and TLS in front of any server other people can reach. `--api-key` does not cover every endpoint (for example `/metrics`).",
           "**Licences:** tool licences and model licences differ; the Llama community licence, for example, is not Apache-2.0. Read each model card."
         ]
       },
@@ -259,6 +259,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licence": "Apache-2.0",
             "Latest release": "v2.0.0-vscode",
             "Release date": "2026-06-19"
+          },
+          {
+            "Tool": "FastAPI",
+            "Licence": "MIT",
+            "Latest release": "0.167.0",
+            "Release date": "2026-12-10"
+          },
+          {
+            "Tool": "nginx",
+            "Licence": "BSD-2-Clause",
+            "Latest release": "release-1.31.11",
+            "Release date": "2026-12-09"
+          },
+          {
+            "Tool": "Prometheus",
+            "Licence": "Apache-2.0",
+            "Latest release": "v3.17.0",
+            "Release date": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -279,13 +297,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Tier 2: a vLLM server for one developer or a small team",
         "numberedItems": [
           "Create a virtual environment and install vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "Define a token for the server: `export TOKEN=replace-with-a-long-random-string`.",
+          "Define a token for the server: `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "Start the server on the loopback interface: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. The model's licence is listed on its Hugging Face model card.",
           "List models: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "Send a chat request: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "Chat requests need a chat template. If a model ships none, pass one with `--chat-template <file>`."
         ],
-        "content": "vLLM already serves OpenAI-compatible endpoints, so no FastAPI wrapper is needed unless you add custom logic. Compatibility is for the supported endpoints (chat completions, completions, embeddings and others listed in the [vLLM docs](https://docs.vllm.ai/en/latest/serving/online_serving/)); client features beyond these may not work. Check the docs for supported hardware, Python and CUDA versions before installing. The `--host 127.0.0.1` flag keeps the server local; if you bind to 0.0.0.0 for other machines, the API is reachable without authentication unless you set `--api-key` and add TLS."
+        "content": "vLLM already serves OpenAI-compatible endpoints, so no FastAPI wrapper is needed unless you add custom logic. Compatibility is for the supported endpoints (chat completions, completions, embeddings and others listed in the [vLLM docs](https://docs.vllm.ai/en/latest/serving/online_serving/)); client features beyond these may not work. Check the docs for supported hardware, Python and CUDA versions before installing. Use `--host 127.0.0.1` to keep the server local; if you bind to 0.0.0.0 for other machines, the API is reachable without authentication unless you set `--api-key` and put a reverse proxy with TLS in front. `--api-key` covers only paths under `/v1`, `/v2`, `/inference` and `/cohere`; `/metrics`, `/health`, `/tokenize` and other endpoints stay open ([vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)), so allow only the paths your users need."
       },
       "tier3": {
         "id": "tier3",
@@ -293,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "Run one vLLM instance per GPU group. To split one model across N GPUs, set `--tensor-parallel-size N`; vLLM does not do this automatically.",
           "Put a reverse proxy such as nginx in front with TLS, authentication and per-user rate limits (for example `limit_req`).",
-          "Scrape each instance's `/metrics` endpoint with Prometheus (request counts, latency, tokens generated).",
+          "Scrape each instance's `/metrics` endpoint with Prometheus from the internal network only; `--api-key` does not protect it.",
           "Bind the instances to private interfaces so that only the proxy is reachable.",
           "Pin tool and model versions, and keep the previous version available for rollback."
         ],
@@ -304,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "How do I connect the editor?",
         "content": [
           "Continue is an open-source extension for VS Code and JetBrains. Its `config.yaml` lists models and their roles; the format changes between versions, so check [docs.continue.dev](https://docs.continue.dev).",
-          "For a vLLM server, add a model with `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` and the token as `apiKey`. For Cursor, GitHub Copilot and other editors, read each vendor's documentation for custom model endpoints; support differs and some requests may still pass through the vendor's servers."
+          "For a vLLM server, add a model with `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` and the token as `apiKey`. For other editors, read each vendor's documentation for custom model endpoints; support differs and some requests may still pass through the vendor's servers."
         ],
         "numberedItems": [
           "Install the Continue extension from your editor's marketplace.",
@@ -399,7 +417,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -574,12 +596,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "Nivel 2: un servidor vLLM para un desarrollador o un equipo pequeño",
-          "text": "Crea un entorno virtual e instala vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Define un token para el servidor: `export TOKEN=replace-with-a-long-random-string`. Inicia el servidor en la interfaz de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licencia del modelo figura en su ficha de Hugging Face. Lista los modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envía una petición de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Las peticiones de chat necesitan una plantilla de chat. Si un modelo no la incluye, pasa una con `--chat-template <file>`."
+          "text": "Crea un entorno virtual e instala vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Define un token para el servidor: `export TOKEN=\"$(openssl rand -hex 32)\"`. Inicia el servidor en la interfaz de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licencia del modelo figura en su ficha de Hugging Face. Lista los modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envía una petición de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Las peticiones de chat necesitan una plantilla de chat. Si un modelo no la incluye, pasa una con `--chat-template <file>`."
         },
         {
           "@type": "HowToStep",
           "name": "Nivel 3: un servicio compartido para un equipo",
-          "text": "Ejecuta una instancia de vLLM por grupo de GPU. Para repartir un modelo entre N GPU, usa `--tensor-parallel-size N`; vLLM no lo hace automáticamente. Pon delante un proxy inverso como nginx con TLS, autenticación y límites de tasa por usuario (por ejemplo `limit_req`). Recoge el endpoint `/metrics` de cada instancia con Prometheus (peticiones, latencia, tokens generados). Enlaza las instancias a interfaces privadas para que solo el proxy sea accesible. Fija las versiones de herramientas y modelos y conserva la anterior para poder volver atrás."
+          "text": "Ejecuta una instancia de vLLM por grupo de GPU. Para repartir un modelo entre N GPU, usa `--tensor-parallel-size N`; vLLM no lo hace automáticamente. Pon delante un proxy inverso como nginx con TLS, autenticación y límites de tasa por usuario (por ejemplo `limit_req`). Recoge el endpoint `/metrics` de cada instancia con Prometheus solo desde la red interna; `--api-key` no lo protege. Enlaza las instancias a interfaces privadas para que solo el proxy sea accesible. Fija las versiones de herramientas y modelos y conserva la anterior para poder volver atrás."
         }
       ]
     },
@@ -656,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Nivel 2, servidor compartido:** vLLM (Apache-2.0) sirve endpoints compatibles con OpenAI como `/v1/chat/completions` con `vllm serve <model>`; un wrapper de FastAPI solo hace falta para lógica propia.",
           "**Nivel 3, servicio de equipo:** varias instancias de vLLM tras un proxy inverso con TLS, autenticación, límites de tasa y métricas de Prometheus en `/metrics`.",
           "**Editor:** Continue (Apache-2.0) conecta VS Code o JetBrains con Ollama o cualquier endpoint compatible con OpenAI mediante `config.yaml`.",
-          "**Seguridad:** una API enlazada a 0.0.0.0 no tiene autenticación salvo que la añadas; pon autenticación y TLS delante de cualquier servidor al que accedan otras personas.",
+          "**Seguridad:** una API enlazada a 0.0.0.0 no tiene autenticación salvo que la añadas; pon autenticación y TLS delante de cualquier servidor al que accedan otras personas. `--api-key` no cubre todos los endpoints (por ejemplo `/metrics`).",
           "**Licencias:** las licencias de herramientas y modelos difieren; la licencia comunitaria de Llama, por ejemplo, no es Apache-2.0. Lee cada ficha de modelo."
         ]
       },
@@ -700,6 +722,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licencia": "Apache-2.0",
             "Última versión": "v2.0.0-vscode",
             "Fecha de versión": "2026-06-19"
+          },
+          {
+            "Herramienta": "FastAPI",
+            "Licencia": "MIT",
+            "Última versión": "0.167.0",
+            "Fecha de versión": "2026-12-10"
+          },
+          {
+            "Herramienta": "nginx",
+            "Licencia": "BSD-2-Clause",
+            "Última versión": "release-1.31.11",
+            "Fecha de versión": "2026-12-09"
+          },
+          {
+            "Herramienta": "Prometheus",
+            "Licencia": "Apache-2.0",
+            "Última versión": "v3.17.0",
+            "Fecha de versión": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -720,13 +760,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Nivel 2: un servidor vLLM para un desarrollador o un equipo pequeño",
         "numberedItems": [
           "Crea un entorno virtual e instala vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "Define un token para el servidor: `export TOKEN=replace-with-a-long-random-string`.",
+          "Define un token para el servidor: `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "Inicia el servidor en la interfaz de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licencia del modelo figura en su ficha de Hugging Face.",
           "Lista los modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "Envía una petición de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "Las peticiones de chat necesitan una plantilla de chat. Si un modelo no la incluye, pasa una con `--chat-template <file>`."
         ],
-        "content": "vLLM ya sirve endpoints compatibles con OpenAI, así que un wrapper de FastAPI solo hace falta para lógica propia. La compatibilidad es para los endpoints admitidos (chat completions, completions, embeddings y otros de la [documentación de vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)); las funciones de cliente fuera de ellos pueden no funcionar. Antes de instalar, consulta la documentación sobre hardware y versiones de Python y CUDA admitidas. `--host 127.0.0.1` mantiene el servidor local; si enlazas a 0.0.0.0 para otras máquinas, la API es accesible sin autenticación salvo que definas `--api-key` y añadas TLS."
+        "content": "vLLM ya sirve endpoints compatibles con OpenAI, así que un wrapper de FastAPI solo hace falta para lógica propia. La compatibilidad es para los endpoints admitidos (chat completions, completions, embeddings y otros de la [documentación de vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)); las funciones de cliente fuera de ellos pueden no funcionar. Antes de instalar, consulta la documentación sobre hardware y versiones de Python y CUDA admitidas. `--host 127.0.0.1` mantiene el servidor local; si enlazas a 0.0.0.0 para otras máquinas, la API es accesible sin autenticación salvo que definas `--api-key` y pongas delante un proxy inverso con TLS. `--api-key` solo cubre las rutas bajo `/v1`, `/v2`, `/inference` y `/cohere`; `/metrics`, `/health`, `/tokenize` y otros endpoints siguen abiertos ([guía de seguridad de vLLM](https://docs.vllm.ai/en/latest/usage/security/)), así que permite solo las rutas que tus usuarios necesitan."
       },
       "tier3": {
         "id": "tier3",
@@ -734,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "Ejecuta una instancia de vLLM por grupo de GPU. Para repartir un modelo entre N GPU, usa `--tensor-parallel-size N`; vLLM no lo hace automáticamente.",
           "Pon delante un proxy inverso como nginx con TLS, autenticación y límites de tasa por usuario (por ejemplo `limit_req`).",
-          "Recoge el endpoint `/metrics` de cada instancia con Prometheus (peticiones, latencia, tokens generados).",
+          "Recoge el endpoint `/metrics` de cada instancia con Prometheus solo desde la red interna; `--api-key` no lo protege.",
           "Enlaza las instancias a interfaces privadas para que solo el proxy sea accesible.",
           "Fija las versiones de herramientas y modelos y conserva la anterior para poder volver atrás."
         ],
@@ -745,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Cómo conecto el editor?",
         "content": [
           "Continue es una extensión de código abierto para VS Code y JetBrains. Su `config.yaml` lista modelos y roles; el formato cambia entre versiones, consulta [docs.continue.dev](https://docs.continue.dev).",
-          "Para un servidor vLLM, añade un modelo con `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` y el token como `apiKey`. Para Cursor, GitHub Copilot y otros editores, lee la documentación de cada proveedor sobre endpoints de modelo personalizados; el soporte difiere y algunas peticiones pueden seguir pasando por los servidores del proveedor."
+          "Para un servidor vLLM, añade un modelo con `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` y el token como `apiKey`. Para otros editores, lee la documentación de cada proveedor sobre endpoints de modelo personalizados; el soporte difiere y algunas peticiones pueden seguir pasando por los servidores del proveedor."
         ],
         "numberedItems": [
           "Instala la extensión Continue desde el marketplace de tu editor.",
@@ -840,7 +880,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -1016,12 +1060,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "المستوى 2: خادم vLLM لمطوّر واحد أو فريق صغير",
-          "text": "أنشئ بيئة افتراضية وثبّت vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. عرّف رمزًا للخادم: `export TOKEN=replace-with-a-long-random-string`. شغّل الخادم على واجهة الاسترجاع المحلي: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. ترخيص النموذج مذكور في بطاقته على Hugging Face. اعرض النماذج: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. أرسل طلب دردشة: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. تحتاج طلبات الدردشة إلى قالب دردشة. إذا لم يأتِ النموذج بقالب، مرّر واحدًا بـ `--chat-template <file>`."
+          "text": "أنشئ بيئة افتراضية وثبّت vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. عرّف رمزًا للخادم: `export TOKEN=\"$(openssl rand -hex 32)\"`. شغّل الخادم على واجهة الاسترجاع المحلي: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. ترخيص النموذج مذكور في بطاقته على Hugging Face. اعرض النماذج: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. أرسل طلب دردشة: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. تحتاج طلبات الدردشة إلى قالب دردشة. إذا لم يأتِ النموذج بقالب، مرّر واحدًا بـ `--chat-template <file>`."
         },
         {
           "@type": "HowToStep",
           "name": "المستوى 3: خدمة مشتركة لفريق",
-          "text": "شغّل نسخة vLLM واحدة لكل مجموعة GPU. ولتقسيم نموذج على N من وحدات GPU اضبط `--tensor-parallel-size N`؛ فلا يفعل vLLM ذلك تلقائيًا. ضع وكيلًا عكسيًا مثل nginx في المقدمة مع TLS ومصادقة وحدود معدّل لكل مستخدم (مثل `limit_req`). اجمع نقطة `/metrics` لكل نسخة عبر Prometheus (عدد الطلبات والتأخير والرموز المولّدة). اربط النسخ بواجهات خاصة بحيث لا يصل إلا الوكيل. ثبّت إصدارات الأدوات والنماذج واحتفظ بالإصدار السابق للتراجع."
+          "text": "شغّل نسخة vLLM واحدة لكل مجموعة GPU. ولتقسيم نموذج على N من وحدات GPU اضبط `--tensor-parallel-size N`؛ فلا يفعل vLLM ذلك تلقائيًا. ضع وكيلًا عكسيًا مثل nginx في المقدمة مع TLS ومصادقة وحدود معدّل لكل مستخدم (مثل `limit_req`). اجمع نقطة `/metrics` لكل نسخة عبر Prometheus من الشبكة الداخلية فقط؛ فـ `--api-key` لا يحميها. اربط النسخ بواجهات خاصة بحيث لا يصل إلا الوكيل. ثبّت إصدارات الأدوات والنماذج واحتفظ بالإصدار السابق للتراجع."
         }
       ]
     },
@@ -1098,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**المستوى 2، خادم مشترك:** يقدّم vLLM (Apache-2.0) نقاط نهاية متوافقة مع OpenAI مثل `/v1/chat/completions` بالأمر `vllm serve <model>`؛ ولا حاجة إلى غلاف FastAPI إلا لمنطق مخصص.",
           "**المستوى 3، خدمة فريق:** عدة نسخ من vLLM خلف وكيل عكسي مع TLS ومصادقة وحدود معدّل ومقاييس Prometheus من `/metrics`.",
           "**المحرر:** يربط Continue (Apache-2.0) محرري VS Code أو JetBrains بـ Ollama أو بأي نقطة نهاية متوافقة مع OpenAI عبر `config.yaml`.",
-          "**الأمان:** واجهة API المرتبطة بـ 0.0.0.0 لا مصادقة فيها ما لم تضفها؛ ضع المصادقة وTLS أمام أي خادم يصل إليه آخرون.",
+          "**الأمان:** واجهة API المرتبطة بـ 0.0.0.0 لا مصادقة فيها ما لم تضفها؛ ضع المصادقة وTLS أمام أي خادم يصل إليه آخرون. لا يغطي `--api-key` كل نقاط النهاية (مثل `/metrics`).",
           "**التراخيص:** تختلف تراخيص الأدوات عن تراخيص النماذج؛ فترخيص Llama المجتمعي مثلًا ليس Apache-2.0. اقرأ بطاقة كل نموذج."
         ]
       },
@@ -1142,6 +1186,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الترخيص": "Apache-2.0",
             "أحدث إصدار": "v2.0.0-vscode",
             "تاريخ الإصدار": "2026-06-19"
+          },
+          {
+            "الأداة": "FastAPI",
+            "الترخيص": "MIT",
+            "أحدث إصدار": "0.167.0",
+            "تاريخ الإصدار": "2026-12-10"
+          },
+          {
+            "الأداة": "nginx",
+            "الترخيص": "BSD-2-Clause",
+            "أحدث إصدار": "release-1.31.11",
+            "تاريخ الإصدار": "2026-12-09"
+          },
+          {
+            "الأداة": "Prometheus",
+            "الترخيص": "Apache-2.0",
+            "أحدث إصدار": "v3.17.0",
+            "تاريخ الإصدار": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -1162,13 +1224,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المستوى 2: خادم vLLM لمطوّر واحد أو فريق صغير",
         "numberedItems": [
           "أنشئ بيئة افتراضية وثبّت vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "عرّف رمزًا للخادم: `export TOKEN=replace-with-a-long-random-string`.",
+          "عرّف رمزًا للخادم: `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "شغّل الخادم على واجهة الاسترجاع المحلي: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. ترخيص النموذج مذكور في بطاقته على Hugging Face.",
           "اعرض النماذج: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "أرسل طلب دردشة: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "تحتاج طلبات الدردشة إلى قالب دردشة. إذا لم يأتِ النموذج بقالب، مرّر واحدًا بـ `--chat-template <file>`."
         ],
-        "content": "يقدّم vLLM بنفسه نقاط نهاية متوافقة مع OpenAI، فلا حاجة إلى غلاف FastAPI إلا لمنطق مخصص. التوافق يخص نقاط النهاية المدعومة (chat completions وcompletions وembeddings وغيرها مما ورد في [وثائق vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/))؛ وقد لا تعمل ميزات العميل خارجها. قبل التثبيت راجع الوثائق لمعرفة العتاد المدعوم وإصدارات Python وCUDA. يُبقي `--host 127.0.0.1` الخادم محليًا؛ وإذا ربطته بـ 0.0.0.0 لأجهزة أخرى فستكون الواجهة متاحة بلا مصادقة ما لم تضبط `--api-key` وتضيف TLS."
+        "content": "يقدّم vLLM بنفسه نقاط نهاية متوافقة مع OpenAI، فلا حاجة إلى غلاف FastAPI إلا لمنطق مخصص. التوافق يخص نقاط النهاية المدعومة (chat completions وcompletions وembeddings وغيرها مما ورد في [وثائق vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/))؛ وقد لا تعمل ميزات العميل خارجها. قبل التثبيت راجع الوثائق لمعرفة العتاد المدعوم وإصدارات Python وCUDA. يُبقي `--host 127.0.0.1` الخادم محليًا؛ وإذا ربطته بـ 0.0.0.0 لأجهزة أخرى فستكون الواجهة متاحة بلا مصادقة ما لم تضبط `--api-key` وتضع أمامها وكيلًا عكسيًا مع TLS. يغطي `--api-key` المسارات تحت `/v1` و`/v2` و`/inference` و`/cohere` فقط؛ أما `/metrics` و`/health` و`/tokenize` ونقاط نهاية أخرى فتبقى مفتوحة ([دليل أمان vLLM](https://docs.vllm.ai/en/latest/usage/security/))، لذا اسمح فقط بالمسارات التي يحتاجها مستخدموك."
       },
       "tier3": {
         "id": "tier3",
@@ -1176,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "شغّل نسخة vLLM واحدة لكل مجموعة GPU. ولتقسيم نموذج على N من وحدات GPU اضبط `--tensor-parallel-size N`؛ فلا يفعل vLLM ذلك تلقائيًا.",
           "ضع وكيلًا عكسيًا مثل nginx في المقدمة مع TLS ومصادقة وحدود معدّل لكل مستخدم (مثل `limit_req`).",
-          "اجمع نقطة `/metrics` لكل نسخة عبر Prometheus (عدد الطلبات والتأخير والرموز المولّدة).",
+          "اجمع نقطة `/metrics` لكل نسخة عبر Prometheus من الشبكة الداخلية فقط؛ فـ `--api-key` لا يحميها.",
           "اربط النسخ بواجهات خاصة بحيث لا يصل إلا الوكيل.",
           "ثبّت إصدارات الأدوات والنماذج واحتفظ بالإصدار السابق للتراجع."
         ],
@@ -1187,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "كيف أربط المحرر؟",
         "content": [
           "Continue إضافة مفتوحة المصدر لـ VS Code وJetBrains. يسرد ملف `config.yaml` النماذج وأدوارها؛ ويتغير التنسيق بين الإصدارات، فراجع [docs.continue.dev](https://docs.continue.dev).",
-          "لخادم vLLM أضف نموذجًا بـ `provider: openai` و`apiBase: http://127.0.0.1:8000/v1` والرمز كـ `apiKey`. أما Cursor وGitHub Copilot ومحررات أخرى فاقرأ وثائق كل جهة بشأن نقاط نهاية النماذج المخصصة؛ يختلف الدعم وقد تمر بعض الطلبات عبر خوادم الجهة."
+          "لخادم vLLM أضف نموذجًا بـ `provider: openai` و`apiBase: http://127.0.0.1:8000/v1` والرمز كـ `apiKey`. أما المحررات الأخرى فاقرأ وثائق كل جهة بشأن نقاط نهاية النماذج المخصصة؛ يختلف الدعم وقد تمر بعض الطلبات عبر خوادم الجهة."
         ],
         "numberedItems": [
           "ثبّت إضافة Continue من متجر إضافات محررك.",
@@ -1282,7 +1344,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -1426,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Nível 2, servidor compartilhado:** o vLLM (Apache-2.0) serve endpoints compatíveis com OpenAI como `/v1/chat/completions` com `vllm serve <model>`; um wrapper FastAPI só é necessário para lógica própria.",
           "**Nível 3, serviço de equipe:** várias instâncias do vLLM atrás de um proxy reverso com TLS, autenticação, limites de taxa e métricas do Prometheus em `/metrics`.",
           "**Editor:** o Continue (Apache-2.0) conecta o VS Code ou o JetBrains ao Ollama ou a qualquer endpoint compatível com OpenAI via `config.yaml`.",
-          "**Segurança:** uma API ligada a 0.0.0.0 não tem autenticação a menos que você a adicione; coloque autenticação e TLS na frente de qualquer servidor que outras pessoas alcancem.",
+          "**Segurança:** uma API ligada a 0.0.0.0 não tem autenticação a menos que você a adicione; coloque autenticação e TLS na frente de qualquer servidor que outras pessoas alcancem. `--api-key` não cobre todos os endpoints (por exemplo `/metrics`).",
           "**Licenças:** licenças de ferramentas e de modelos diferem; a licença comunitária do Llama, por exemplo, não é Apache-2.0. Leia cada model card."
         ]
       },
@@ -1470,6 +1536,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licença": "Apache-2.0",
             "Última versão": "v2.0.0-vscode",
             "Data da versão": "2026-06-19"
+          },
+          {
+            "Ferramenta": "FastAPI",
+            "Licença": "MIT",
+            "Última versão": "0.167.0",
+            "Data da versão": "2026-12-10"
+          },
+          {
+            "Ferramenta": "nginx",
+            "Licença": "BSD-2-Clause",
+            "Última versão": "release-1.31.11",
+            "Data da versão": "2026-12-09"
+          },
+          {
+            "Ferramenta": "Prometheus",
+            "Licença": "Apache-2.0",
+            "Última versão": "v3.17.0",
+            "Data da versão": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -1490,13 +1574,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Nível 2: um servidor vLLM para um desenvolvedor ou uma equipe pequena",
         "numberedItems": [
           "Crie um ambiente virtual e instale o vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "Defina um token para o servidor: `export TOKEN=replace-with-a-long-random-string`.",
+          "Defina um token para o servidor: `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "Inicie o servidor na interface de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. A licença do modelo consta no model card do Hugging Face.",
           "Liste os modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "Envie uma requisição de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "Requisições de chat precisam de um chat template. Se o modelo não trouxer um, passe um com `--chat-template <file>`."
         ],
-        "content": "O vLLM já serve endpoints compatíveis com OpenAI, então um wrapper FastAPI só é necessário para lógica própria. A compatibilidade vale para os endpoints suportados (chat completions, completions, embeddings e outros listados na [documentação do vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)); recursos de cliente além deles podem não funcionar. Antes de instalar, consulte a documentação sobre hardware e versões de Python e CUDA suportados. `--host 127.0.0.1` mantém o servidor local; se você ligar a 0.0.0.0 para outras máquinas, a API fica acessível sem autenticação, a menos que defina `--api-key` e adicione TLS."
+        "content": "O vLLM já serve endpoints compatíveis com OpenAI, então um wrapper FastAPI só é necessário para lógica própria. A compatibilidade vale para os endpoints suportados (chat completions, completions, embeddings e outros listados na [documentação do vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)); recursos de cliente além deles podem não funcionar. Antes de instalar, consulte a documentação sobre hardware e versões de Python e CUDA suportados. `--host 127.0.0.1` mantém o servidor local; se você ligar a 0.0.0.0 para outras máquinas, a API fica acessível sem autenticação, a menos que defina `--api-key` e coloque na frente um proxy reverso com TLS. `--api-key` cobre apenas os caminhos sob `/v1`, `/v2`, `/inference` e `/cohere`; `/metrics`, `/health`, `/tokenize` e outros endpoints continuam abertos ([guia de segurança do vLLM](https://docs.vllm.ai/en/latest/usage/security/)), então libere apenas os caminhos de que seus usuários precisam."
       },
       "tier3": {
         "id": "tier3",
@@ -1504,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "Execute uma instância do vLLM por grupo de GPUs. Para dividir um modelo entre N GPUs, defina `--tensor-parallel-size N`; o vLLM não faz isso automaticamente.",
           "Coloque na frente um proxy reverso como o nginx com TLS, autenticação e limites de taxa por usuário (por exemplo `limit_req`).",
-          "Colete o endpoint `/metrics` de cada instância com o Prometheus (requisições, latência, tokens gerados).",
+          "Colete o endpoint `/metrics` de cada instância com o Prometheus apenas a partir da rede interna; `--api-key` não o protege.",
           "Ligue as instâncias a interfaces privadas para que só o proxy seja alcançável.",
           "Fixe as versões de ferramentas e modelos e mantenha a anterior disponível para rollback."
         ],
@@ -1515,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Como conecto o editor?",
         "content": [
           "O Continue é uma extensão de código aberto para VS Code e JetBrains. O `config.yaml` lista modelos e papéis; o formato muda entre versões, consulte [docs.continue.dev](https://docs.continue.dev).",
-          "Para um servidor vLLM, adicione um modelo com `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` e o token como `apiKey`. Para Cursor, GitHub Copilot e outros editores, leia a documentação de cada fornecedor sobre endpoints de modelo personalizados; o suporte varia e algumas requisições podem continuar passando pelos servidores do fornecedor."
+          "Para um servidor vLLM, adicione um modelo com `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` e o token como `apiKey`. Para outros editores, leia a documentação de cada fornecedor sobre endpoints de modelo personalizados; o suporte varia e algumas requisições podem continuar passando pelos servidores do fornecedor."
         ],
         "numberedItems": [
           "Instale a extensão Continue no marketplace do seu editor.",
@@ -1610,7 +1694,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -1710,12 +1798,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "Nível 2: um servidor vLLM para um desenvolvedor ou uma equipe pequena",
-          "text": "Crie um ambiente virtual e instale o vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Defina um token para o servidor: `export TOKEN=replace-with-a-long-random-string`. Inicie o servidor na interface de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. A licença do modelo consta no model card do Hugging Face. Liste os modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envie uma requisição de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Requisições de chat precisam de um chat template. Se o modelo não trouxer um, passe um com `--chat-template <file>`."
+          "text": "Crie um ambiente virtual e instale o vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Defina um token para o servidor: `export TOKEN=\"$(openssl rand -hex 32)\"`. Inicie o servidor na interface de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. A licença do modelo consta no model card do Hugging Face. Liste os modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envie uma requisição de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Requisições de chat precisam de um chat template. Se o modelo não trouxer um, passe um com `--chat-template <file>`."
         },
         {
           "@type": "HowToStep",
           "name": "Nível 3: um serviço compartilhado para uma equipe",
-          "text": "Execute uma instância do vLLM por grupo de GPUs. Para dividir um modelo entre N GPUs, defina `--tensor-parallel-size N`; o vLLM não faz isso automaticamente. Coloque na frente um proxy reverso como o nginx com TLS, autenticação e limites de taxa por usuário (por exemplo `limit_req`). Colete o endpoint `/metrics` de cada instância com o Prometheus (requisições, latência, tokens gerados). Ligue as instâncias a interfaces privadas para que só o proxy seja alcançável. Fixe as versões de ferramentas e modelos e mantenha a anterior disponível para rollback."
+          "text": "Execute uma instância do vLLM por grupo de GPUs. Para dividir um modelo entre N GPUs, defina `--tensor-parallel-size N`; o vLLM não faz isso automaticamente. Coloque na frente um proxy reverso como o nginx com TLS, autenticação e limites de taxa por usuário (por exemplo `limit_req`). Colete o endpoint `/metrics` de cada instância com o Prometheus apenas a partir da rede interna; `--api-key` não o protege. Ligue as instâncias a interfaces privadas para que só o proxy seja alcançável. Fixe as versões de ferramentas e modelos e mantenha a anterior disponível para rollback."
         }
       ]
     }
@@ -1842,12 +1930,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "Stufe 2: ein vLLM-Server für einen Entwickler oder ein kleines Team",
-          "text": "Erstellen Sie eine virtuelle Umgebung und installieren Sie vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Definieren Sie ein Token für den Server: `export TOKEN=replace-with-a-long-random-string`. Starten Sie den Server auf der Loopback-Schnittstelle: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. Die Lizenz des Modells steht auf seiner Hugging-Face-Model-Card. Modelle auflisten: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Chat-Anfrage senden: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Chat-Anfragen brauchen ein Chat-Template. Liefert ein Modell keines mit, übergeben Sie eines mit `--chat-template <file>`."
+          "text": "Erstellen Sie eine virtuelle Umgebung und installieren Sie vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Definieren Sie ein Token für den Server: `export TOKEN=\"$(openssl rand -hex 32)\"`. Starten Sie den Server auf der Loopback-Schnittstelle: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. Die Lizenz des Modells steht auf seiner Hugging-Face-Model-Card. Modelle auflisten: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Chat-Anfrage senden: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Chat-Anfragen brauchen ein Chat-Template. Liefert ein Modell keines mit, übergeben Sie eines mit `--chat-template <file>`."
         },
         {
           "@type": "HowToStep",
           "name": "Stufe 3: ein gemeinsamer Dienst für ein Team",
-          "text": "Betreiben Sie eine vLLM-Instanz je GPU-Gruppe. Um ein Modell auf N GPUs zu verteilen, setzen Sie `--tensor-parallel-size N`; vLLM tut das nicht automatisch. Stellen Sie einen Reverse Proxy wie nginx davor, mit TLS, Authentifizierung und Rate Limits je Nutzer (zum Beispiel `limit_req`). Lesen Sie den Endpunkt `/metrics` jeder Instanz mit Prometheus aus (Anfragen, Latenz, erzeugte Token). Binden Sie die Instanzen an private Schnittstellen, sodass nur der Proxy erreichbar ist. Fixieren Sie Versionen von Werkzeugen und Modellen und halten Sie die vorherige Version für ein Rollback bereit."
+          "text": "Betreiben Sie eine vLLM-Instanz je GPU-Gruppe. Um ein Modell auf N GPUs zu verteilen, setzen Sie `--tensor-parallel-size N`; vLLM tut das nicht automatisch. Stellen Sie einen Reverse Proxy wie nginx davor, mit TLS, Authentifizierung und Rate Limits je Nutzer (zum Beispiel `limit_req`). Lesen Sie den Endpunkt `/metrics` jeder Instanz mit Prometheus nur aus dem internen Netz aus; `--api-key` schützt ihn nicht. Binden Sie die Instanzen an private Schnittstellen, sodass nur der Proxy erreichbar ist. Fixieren Sie Versionen von Werkzeugen und Modellen und halten Sie die vorherige Version für ein Rollback bereit."
         }
       ]
     },
@@ -1924,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Stufe 2, gemeinsamer Server:** vLLM (Apache-2.0) stellt mit `vllm serve <model>` OpenAI-kompatible Endpunkte wie `/v1/chat/completions` bereit; ein FastAPI-Wrapper ist nur für eigene Logik nötig.",
           "**Stufe 3, Team-Dienst:** mehrere vLLM-Instanzen hinter einem Reverse Proxy mit TLS, Authentifizierung, Rate Limits und Prometheus-Metriken unter `/metrics`.",
           "**Editor:** Continue (Apache-2.0) verbindet VS Code oder JetBrains über `config.yaml` mit Ollama oder jedem OpenAI-kompatiblen Endpunkt.",
-          "**Sicherheit:** Eine an 0.0.0.0 gebundene API hat keine Authentifizierung, sofern Sie keine ergänzen; setzen Sie Authentifizierung und TLS vor jeden Server, den andere erreichen.",
+          "**Sicherheit:** Eine an 0.0.0.0 gebundene API hat keine Authentifizierung, sofern Sie keine ergänzen; setzen Sie Authentifizierung und TLS vor jeden Server, den andere erreichen. `--api-key` deckt nicht jeden Endpunkt ab (zum Beispiel `/metrics`).",
           "**Lizenzen:** Lizenzen der Werkzeuge und der Modelle unterscheiden sich; die Llama Community License ist zum Beispiel nicht Apache-2.0. Lesen Sie jede Model Card."
         ]
       },
@@ -1968,6 +2056,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lizenz": "Apache-2.0",
             "Letzte Version": "v2.0.0-vscode",
             "Release-Datum": "2026-06-19"
+          },
+          {
+            "Werkzeug": "FastAPI",
+            "Lizenz": "MIT",
+            "Letzte Version": "0.167.0",
+            "Release-Datum": "2026-12-10"
+          },
+          {
+            "Werkzeug": "nginx",
+            "Lizenz": "BSD-2-Clause",
+            "Letzte Version": "release-1.31.11",
+            "Release-Datum": "2026-12-09"
+          },
+          {
+            "Werkzeug": "Prometheus",
+            "Lizenz": "Apache-2.0",
+            "Letzte Version": "v3.17.0",
+            "Release-Datum": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -1988,13 +2094,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Stufe 2: ein vLLM-Server für einen Entwickler oder ein kleines Team",
         "numberedItems": [
           "Erstellen Sie eine virtuelle Umgebung und installieren Sie vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "Definieren Sie ein Token für den Server: `export TOKEN=replace-with-a-long-random-string`.",
+          "Definieren Sie ein Token für den Server: `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "Starten Sie den Server auf der Loopback-Schnittstelle: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. Die Lizenz des Modells steht auf seiner Hugging-Face-Model-Card.",
           "Modelle auflisten: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "Chat-Anfrage senden: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "Chat-Anfragen brauchen ein Chat-Template. Liefert ein Modell keines mit, übergeben Sie eines mit `--chat-template <file>`."
         ],
-        "content": "vLLM stellt OpenAI-kompatible Endpunkte bereits selbst bereit, ein FastAPI-Wrapper ist nur für eigene Logik nötig. Die Kompatibilität gilt für die unterstützten Endpunkte (Chat Completions, Completions, Embeddings und weitere laut [vLLM-Dokumentation](https://docs.vllm.ai/en/latest/serving/online_serving/)); Client-Funktionen darüber hinaus funktionieren möglicherweise nicht. Prüfen Sie vor der Installation in der Dokumentation unterstützte Hardware sowie Python- und CUDA-Versionen. Mit `--host 127.0.0.1` bleibt der Server lokal; binden Sie für andere Rechner an 0.0.0.0, ist die API ohne Authentifizierung erreichbar, sofern Sie nicht `--api-key` setzen und TLS ergänzen."
+        "content": "vLLM stellt OpenAI-kompatible Endpunkte bereits selbst bereit, ein FastAPI-Wrapper ist nur für eigene Logik nötig. Die Kompatibilität gilt für die unterstützten Endpunkte (Chat Completions, Completions, Embeddings und weitere laut [vLLM-Dokumentation](https://docs.vllm.ai/en/latest/serving/online_serving/)); Client-Funktionen darüber hinaus funktionieren möglicherweise nicht. Prüfen Sie vor der Installation in der Dokumentation unterstützte Hardware sowie Python- und CUDA-Versionen. Mit `--host 127.0.0.1` bleibt der Server lokal; binden Sie für andere Rechner an 0.0.0.0, ist die API ohne Authentifizierung erreichbar, sofern Sie nicht `--api-key` setzen und einen Reverse Proxy mit TLS davorstellen. `--api-key` deckt nur Pfade unter `/v1`, `/v2`, `/inference` und `/cohere` ab; `/metrics`, `/health`, `/tokenize` und weitere Endpunkte bleiben offen ([vLLM-Sicherheitsleitfaden](https://docs.vllm.ai/en/latest/usage/security/)), geben Sie daher nur die Pfade frei, die Ihre Nutzer brauchen."
       },
       "tier3": {
         "id": "tier3",
@@ -2002,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "Betreiben Sie eine vLLM-Instanz je GPU-Gruppe. Um ein Modell auf N GPUs zu verteilen, setzen Sie `--tensor-parallel-size N`; vLLM tut das nicht automatisch.",
           "Stellen Sie einen Reverse Proxy wie nginx davor, mit TLS, Authentifizierung und Rate Limits je Nutzer (zum Beispiel `limit_req`).",
-          "Lesen Sie den Endpunkt `/metrics` jeder Instanz mit Prometheus aus (Anfragen, Latenz, erzeugte Token).",
+          "Lesen Sie den Endpunkt `/metrics` jeder Instanz mit Prometheus nur aus dem internen Netz aus; `--api-key` schützt ihn nicht.",
           "Binden Sie die Instanzen an private Schnittstellen, sodass nur der Proxy erreichbar ist.",
           "Fixieren Sie Versionen von Werkzeugen und Modellen und halten Sie die vorherige Version für ein Rollback bereit."
         ],
@@ -2013,7 +2119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Wie binde ich den Editor an?",
         "content": [
           "Continue ist eine Open-Source-Erweiterung für VS Code und JetBrains. Ihre `config.yaml` listet Modelle und Rollen; das Format ändert sich zwischen Versionen, prüfen Sie [docs.continue.dev](https://docs.continue.dev).",
-          "Für einen vLLM-Server fügen Sie ein Modell mit `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` und dem Token als `apiKey` hinzu. Für Cursor, GitHub Copilot und andere Editoren lesen Sie die Dokumentation des Anbieters zu eigenen Modell-Endpunkten; die Unterstützung unterscheidet sich, und manche Anfragen laufen womöglich weiter über Server des Anbieters."
+          "Für einen vLLM-Server fügen Sie ein Modell mit `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` und dem Token als `apiKey` hinzu. Für andere Editoren lesen Sie die Dokumentation des Anbieters zu eigenen Modell-Endpunkten; die Unterstützung unterscheidet sich, und manche Anfragen laufen womöglich weiter über Server des Anbieters."
         ],
         "numberedItems": [
           "Installieren Sie die Continue-Erweiterung aus dem Marketplace Ihres Editors.",
@@ -2108,7 +2214,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -2264,12 +2374,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "Niveau 2 : un serveur vLLM pour un développeur ou une petite équipe",
-          "text": "Créez un environnement virtuel et installez vLLM : `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Définissez un jeton pour le serveur : `export TOKEN=replace-with-a-long-random-string`. Démarrez le serveur sur l'interface loopback : `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licence du modèle figure sur sa fiche Hugging Face. Listez les modèles : `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envoyez une requête de chat : `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Les requêtes de chat exigent un modèle de chat (chat template). Si un modèle n'en fournit pas, passez-en un avec `--chat-template <file>`."
+          "text": "Créez un environnement virtuel et installez vLLM : `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Définissez un jeton pour le serveur : `export TOKEN=\"$(openssl rand -hex 32)\"`. Démarrez le serveur sur l'interface loopback : `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licence du modèle figure sur sa fiche Hugging Face. Listez les modèles : `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envoyez une requête de chat : `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Les requêtes de chat exigent un modèle de chat (chat template). Si un modèle n'en fournit pas, passez-en un avec `--chat-template <file>`."
         },
         {
           "@type": "HowToStep",
           "name": "Niveau 3 : un service partagé pour une équipe",
-          "text": "Exécutez une instance vLLM par groupe de GPU. Pour répartir un modèle sur N GPU, définissez `--tensor-parallel-size N` ; vLLM ne le fait pas automatiquement. Placez devant un reverse proxy comme nginx avec TLS, authentification et limites de débit par utilisateur (par exemple `limit_req`). Collectez le point `/metrics` de chaque instance avec Prometheus (requêtes, latence, tokens générés). Liez les instances à des interfaces privées pour que seul le proxy soit accessible. Figez les versions des outils et des modèles et gardez la version précédente pour un retour arrière."
+          "text": "Exécutez une instance vLLM par groupe de GPU. Pour répartir un modèle sur N GPU, définissez `--tensor-parallel-size N` ; vLLM ne le fait pas automatiquement. Placez devant un reverse proxy comme nginx avec TLS, authentification et limites de débit par utilisateur (par exemple `limit_req`). Collectez le point `/metrics` de chaque instance avec Prometheus depuis le réseau interne uniquement ; `--api-key` ne le protège pas. Liez les instances à des interfaces privées pour que seul le proxy soit accessible. Figez les versions des outils et des modèles et gardez la version précédente pour un retour arrière."
         }
       ]
     },
@@ -2346,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Niveau 2, serveur partagé :** vLLM (Apache-2.0) sert des points d'accès compatibles OpenAI comme `/v1/chat/completions` avec `vllm serve <model>` ; un wrapper FastAPI n'est utile que pour une logique spécifique.",
           "**Niveau 3, service d'équipe :** plusieurs instances vLLM derrière un reverse proxy avec TLS, authentification, limites de débit et métriques Prometheus via `/metrics`.",
           "**Éditeur :** Continue (Apache-2.0) relie VS Code ou JetBrains à Ollama ou à tout point d'accès compatible OpenAI via `config.yaml`.",
-          "**Sécurité :** une API liée à 0.0.0.0 n'a pas d'authentification sauf si vous l'ajoutez ; placez authentification et TLS devant tout serveur accessible à d'autres.",
+          "**Sécurité :** une API liée à 0.0.0.0 n'a pas d'authentification sauf si vous l'ajoutez ; placez authentification et TLS devant tout serveur accessible à d'autres. `--api-key` ne couvre pas tous les points d'accès (par exemple `/metrics`).",
           "**Licences :** les licences des outils et des modèles diffèrent ; la licence communautaire Llama, par exemple, n'est pas Apache-2.0. Lisez chaque fiche de modèle."
         ]
       },
@@ -2390,6 +2500,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licence": "Apache-2.0",
             "Dernière version": "v2.0.0-vscode",
             "Date de sortie": "2026-06-19"
+          },
+          {
+            "Outil": "FastAPI",
+            "Licence": "MIT",
+            "Dernière version": "0.167.0",
+            "Date de sortie": "2026-12-10"
+          },
+          {
+            "Outil": "nginx",
+            "Licence": "BSD-2-Clause",
+            "Dernière version": "release-1.31.11",
+            "Date de sortie": "2026-12-09"
+          },
+          {
+            "Outil": "Prometheus",
+            "Licence": "Apache-2.0",
+            "Dernière version": "v3.17.0",
+            "Date de sortie": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -2410,13 +2538,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Niveau 2 : un serveur vLLM pour un développeur ou une petite équipe",
         "numberedItems": [
           "Créez un environnement virtuel et installez vLLM : `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "Définissez un jeton pour le serveur : `export TOKEN=replace-with-a-long-random-string`.",
+          "Définissez un jeton pour le serveur : `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "Démarrez le serveur sur l'interface loopback : `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licence du modèle figure sur sa fiche Hugging Face.",
           "Listez les modèles : `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "Envoyez une requête de chat : `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "Les requêtes de chat exigent un modèle de chat (chat template). Si un modèle n'en fournit pas, passez-en un avec `--chat-template <file>`."
         ],
-        "content": "vLLM sert déjà des points d'accès compatibles OpenAI : un wrapper FastAPI n'est utile que pour une logique spécifique. La compatibilité vaut pour les points d'accès pris en charge (chat completions, completions, embeddings et autres listés dans la [documentation vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)) ; les fonctions client au-delà peuvent ne pas fonctionner. Avant l'installation, consultez la documentation pour le matériel et les versions de Python et CUDA pris en charge. `--host 127.0.0.1` garde le serveur local ; si vous liez à 0.0.0.0 pour d'autres machines, l'API est accessible sans authentification sauf si vous définissez `--api-key` et ajoutez TLS."
+        "content": "vLLM sert déjà des points d'accès compatibles OpenAI : un wrapper FastAPI n'est utile que pour une logique spécifique. La compatibilité vaut pour les points d'accès pris en charge (chat completions, completions, embeddings et autres listés dans la [documentation vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)) ; les fonctions client au-delà peuvent ne pas fonctionner. Avant l'installation, consultez la documentation pour le matériel et les versions de Python et CUDA pris en charge. `--host 127.0.0.1` garde le serveur local ; si vous liez à 0.0.0.0 pour d'autres machines, l'API est accessible sans authentification sauf si vous définissez `--api-key` et placez devant un reverse proxy avec TLS. `--api-key` ne couvre que les chemins sous `/v1`, `/v2`, `/inference` et `/cohere` ; `/metrics`, `/health`, `/tokenize` et d'autres points d'accès restent ouverts ([guide de sécurité vLLM](https://docs.vllm.ai/en/latest/usage/security/)) : n'autorisez que les chemins dont vos utilisateurs ont besoin."
       },
       "tier3": {
         "id": "tier3",
@@ -2424,7 +2552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "Exécutez une instance vLLM par groupe de GPU. Pour répartir un modèle sur N GPU, définissez `--tensor-parallel-size N` ; vLLM ne le fait pas automatiquement.",
           "Placez devant un reverse proxy comme nginx avec TLS, authentification et limites de débit par utilisateur (par exemple `limit_req`).",
-          "Collectez le point `/metrics` de chaque instance avec Prometheus (requêtes, latence, tokens générés).",
+          "Collectez le point `/metrics` de chaque instance avec Prometheus depuis le réseau interne uniquement ; `--api-key` ne le protège pas.",
           "Liez les instances à des interfaces privées pour que seul le proxy soit accessible.",
           "Figez les versions des outils et des modèles et gardez la version précédente pour un retour arrière."
         ],
@@ -2435,7 +2563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Comment connecter l'éditeur ?",
         "content": [
           "Continue est une extension open source pour VS Code et JetBrains. Son `config.yaml` liste les modèles et leurs rôles ; le format change selon les versions, consultez [docs.continue.dev](https://docs.continue.dev).",
-          "Pour un serveur vLLM, ajoutez un modèle avec `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` et le jeton comme `apiKey`. Pour Cursor, GitHub Copilot et d'autres éditeurs, lisez la documentation de chaque éditeur sur les points d'accès de modèle personnalisés ; la prise en charge varie et certaines requêtes peuvent encore transiter par les serveurs de l'éditeur."
+          "Pour un serveur vLLM, ajoutez un modèle avec `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` et le jeton comme `apiKey`. Pour d'autres éditeurs, lisez la documentation de chaque éditeur sur les points d'accès de modèle personnalisés ; la prise en charge varie et certaines requêtes peuvent encore transiter par les serveurs de l'éditeur."
         ],
         "numberedItems": [
           "Installez l'extension Continue depuis la place de marché de votre éditeur.",
@@ -2530,7 +2658,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -2685,12 +2817,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "段階2:1人または小規模チーム向けのvLLMサーバー",
-          "text": "仮想環境を作ってvLLMをインストールします:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。 サーバー用のトークンを定義します:`export TOKEN=replace-with-a-long-random-string`。 ループバックインターフェースでサーバーを起動します:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。モデルのライセンスはHugging Faceのモデルカードに記載されています。 モデルを一覧します:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。 チャットリクエストを送ります:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。 チャットリクエストにはチャットテンプレートが必要です。モデルに付属しない場合は `--chat-template <file>` で渡します。"
+          "text": "仮想環境を作ってvLLMをインストールします:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。 サーバー用のトークンを定義します:`export TOKEN=\"$(openssl rand -hex 32)\"`。 ループバックインターフェースでサーバーを起動します:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。モデルのライセンスはHugging Faceのモデルカードに記載されています。 モデルを一覧します:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。 チャットリクエストを送ります:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。 チャットリクエストにはチャットテンプレートが必要です。モデルに付属しない場合は `--chat-template <file>` で渡します。"
         },
         {
           "@type": "HowToStep",
           "name": "段階3:チーム向けの共有サービス",
-          "text": "GPUグループごとにvLLMインスタンスを1つ動かします。1つのモデルをN個のGPUに分割するには `--tensor-parallel-size N` を設定します。vLLMは自動では行いません。 前段にnginxなどのリバースプロキシを置き、TLS、認証、ユーザーごとのレート制限(例:`limit_req`)を設定します。 各インスタンスの `/metrics` エンドポイントをPrometheusで収集します(リクエスト数、レイテンシ、生成トークン数)。 インスタンスはプライベートインターフェースにバインドし、プロキシだけが到達できるようにします。 ツールとモデルのバージョンを固定し、ロールバック用に前のバージョンを残します。"
+          "text": "GPUグループごとにvLLMインスタンスを1つ動かします。1つのモデルをN個のGPUに分割するには `--tensor-parallel-size N` を設定します。vLLMは自動では行いません。 前段にnginxなどのリバースプロキシを置き、TLS、認証、ユーザーごとのレート制限(例:`limit_req`)を設定します。 各インスタンスの `/metrics` エンドポイントは、内部ネットワークからのみPrometheusで収集します。`--api-key` では保護されません。 インスタンスはプライベートインターフェースにバインドし、プロキシだけが到達できるようにします。 ツールとモデルのバージョンを固定し、ロールバック用に前のバージョンを残します。"
         }
       ]
     },
@@ -2767,7 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**段階2、共有サーバー:** vLLM(Apache-2.0)は `vllm serve <model>` で `/v1/chat/completions` などのOpenAI互換エンドポイントを提供します。FastAPIのラッパーは独自ロジックが必要なときだけです。",
           "**段階3、チーム向けサービス:** 複数のvLLMインスタンスを、TLS、認証、レート制限を備えたリバースプロキシの背後に置き、`/metrics` のPrometheusメトリクスを収集します。",
           "**エディタ:** Continue(Apache-2.0)は `config.yaml` を通じてVS CodeやJetBrainsをOllamaや任意のOpenAI互換エンドポイントにつなぎます。",
-          "**セキュリティ:** 0.0.0.0にバインドしたAPIは、追加しない限り認証がありません。他の人がアクセスできるサーバーの前には認証とTLSを置いてください。",
+          "**セキュリティ:** 0.0.0.0にバインドしたAPIは、追加しない限り認証がありません。他の人がアクセスできるサーバーの前には認証とTLSを置いてください。 `--api-key` はすべてのエンドポイントを対象にしません(例:`/metrics`)。",
           "**ライセンス:** ツールとモデルのライセンスは異なります。たとえばLlama community licenseはApache-2.0ではありません。各モデルカードを読んでください。"
         ]
       },
@@ -2811,6 +2943,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ライセンス": "Apache-2.0",
             "最新リリース": "v2.0.0-vscode",
             "リリース日": "2026-06-19"
+          },
+          {
+            "ツール": "FastAPI",
+            "ライセンス": "MIT",
+            "最新リリース": "0.167.0",
+            "リリース日": "2026-12-10"
+          },
+          {
+            "ツール": "nginx",
+            "ライセンス": "BSD-2-Clause",
+            "最新リリース": "release-1.31.11",
+            "リリース日": "2026-12-09"
+          },
+          {
+            "ツール": "Prometheus",
+            "ライセンス": "Apache-2.0",
+            "最新リリース": "v3.17.0",
+            "リリース日": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -2831,13 +2981,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "段階2:1人または小規模チーム向けのvLLMサーバー",
         "numberedItems": [
           "仮想環境を作ってvLLMをインストールします:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。",
-          "サーバー用のトークンを定義します:`export TOKEN=replace-with-a-long-random-string`。",
+          "サーバー用のトークンを定義します:`export TOKEN=\"$(openssl rand -hex 32)\"`。",
           "ループバックインターフェースでサーバーを起動します:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。モデルのライセンスはHugging Faceのモデルカードに記載されています。",
           "モデルを一覧します:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。",
           "チャットリクエストを送ります:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。",
           "チャットリクエストにはチャットテンプレートが必要です。モデルに付属しない場合は `--chat-template <file>` で渡します。"
         ],
-        "content": "vLLMはOpenAI互換エンドポイントを自前で提供するため、独自ロジックが必要でない限りFastAPIのラッパーは不要です。互換性は対応するエンドポイント(chat completions、completions、embeddingsなど、[vLLMドキュメント](https://docs.vllm.ai/en/latest/serving/online_serving/)に記載のもの)に限られ、それ以外のクライアント機能は動かない場合があります。インストール前に、対応ハードウェアとPython・CUDAのバージョンをドキュメントで確認してください。`--host 127.0.0.1` でサーバーはローカルに限定されます。他のマシン向けに0.0.0.0へバインドすると、`--api-key` とTLSを設定しない限り、認証なしでAPIに到達できます。"
+        "content": "vLLMはOpenAI互換エンドポイントを自前で提供するため、独自ロジックが必要でない限りFastAPIのラッパーは不要です。互換性は対応するエンドポイント(chat completions、completions、embeddingsなど、[vLLMドキュメント](https://docs.vllm.ai/en/latest/serving/online_serving/)に記載のもの)に限られ、それ以外のクライアント機能は動かない場合があります。インストール前に、対応ハードウェアとPython・CUDAのバージョンをドキュメントで確認してください。`--host 127.0.0.1` でサーバーはローカルに限定されます。他のマシン向けに0.0.0.0へバインドすると、`--api-key` を設定し、前段にTLS付きのリバースプロキシを置かない限り、認証なしでAPIに到達できます。`--api-key` が対象とするのは `/v1`、`/v2`、`/inference`、`/cohere` 以下のパスだけで、`/metrics`、`/health`、`/tokenize` などのエンドポイントは開いたままです([vLLMセキュリティガイド](https://docs.vllm.ai/en/latest/usage/security/))。ユーザーに必要なパスだけを許可してください。"
       },
       "tier3": {
         "id": "tier3",
@@ -2845,7 +2995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "GPUグループごとにvLLMインスタンスを1つ動かします。1つのモデルをN個のGPUに分割するには `--tensor-parallel-size N` を設定します。vLLMは自動では行いません。",
           "前段にnginxなどのリバースプロキシを置き、TLS、認証、ユーザーごとのレート制限(例:`limit_req`)を設定します。",
-          "各インスタンスの `/metrics` エンドポイントをPrometheusで収集します(リクエスト数、レイテンシ、生成トークン数)。",
+          "各インスタンスの `/metrics` エンドポイントは、内部ネットワークからのみPrometheusで収集します。`--api-key` では保護されません。",
           "インスタンスはプライベートインターフェースにバインドし、プロキシだけが到達できるようにします。",
           "ツールとモデルのバージョンを固定し、ロールバック用に前のバージョンを残します。"
         ],
@@ -2856,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "エディタにどう接続しますか?",
         "content": [
           "Continueは、VS CodeとJetBrains向けのオープンソース拡張機能です。`config.yaml` にモデルと役割を記述します。形式はバージョンで変わるため、[docs.continue.dev](https://docs.continue.dev) を確認してください。",
-          "vLLMサーバーには、`provider: openai`、`apiBase: http://127.0.0.1:8000/v1`、トークンを `apiKey` としてモデルを追加します。Cursor、GitHub Copilotなど他のエディタについては、カスタムモデルエンドポイントに関する各ベンダーのドキュメントを読んでください。対応は異なり、一部のリクエストはベンダーのサーバーを経由する場合があります。"
+          "vLLMサーバーには、`provider: openai`、`apiBase: http://127.0.0.1:8000/v1`、トークンを `apiKey` としてモデルを追加します。他のエディタについては、カスタムモデルエンドポイントに関する各ベンダーのドキュメントを読んでください。対応は異なり、一部のリクエストはベンダーのサーバーを経由する場合があります。"
         ],
         "numberedItems": [
           "エディタのマーケットプレイスからContinue拡張機能をインストールします。",
@@ -2951,7 +3101,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -3106,12 +3260,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "第 2 级:面向个人或小团队的 vLLM 服务器",
-          "text": "创建虚拟环境并安装 vLLM:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。 为服务器定义令牌:`export TOKEN=replace-with-a-long-random-string`。 在回环接口上启动服务器:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。模型的许可证列在其 Hugging Face 模型卡上。 列出模型:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。 发送聊天请求:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。 聊天请求需要聊天模板。如果模型没有自带,用 `--chat-template <file>` 传入。"
+          "text": "创建虚拟环境并安装 vLLM:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。 为服务器定义令牌:`export TOKEN=\"$(openssl rand -hex 32)\"`。 在回环接口上启动服务器:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。模型的许可证列在其 Hugging Face 模型卡上。 列出模型:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。 发送聊天请求:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。 聊天请求需要聊天模板。如果模型没有自带,用 `--chat-template <file>` 传入。"
         },
         {
           "@type": "HowToStep",
           "name": "第 3 级:面向团队的共享服务",
-          "text": "每组 GPU 运行一个 vLLM 实例。要把一个模型拆分到 N 张 GPU,设置 `--tensor-parallel-size N`;vLLM 不会自动这样做。 在前面放置 nginx 等反向代理,配置 TLS、身份验证和按用户限流(例如 `limit_req`)。 用 Prometheus 采集每个实例的 `/metrics` 端点(请求数、延迟、生成的 tokens)。 把实例绑定到私有接口,只让代理可访问。 固定工具和模型的版本,并保留上一个版本以便回滚。"
+          "text": "每组 GPU 运行一个 vLLM 实例。要把一个模型拆分到 N 张 GPU,设置 `--tensor-parallel-size N`;vLLM 不会自动这样做。 在前面放置 nginx 等反向代理,配置 TLS、身份验证和按用户限流(例如 `limit_req`)。 仅从内部网络用 Prometheus 采集每个实例的 `/metrics` 端点;`--api-key` 并不保护它。 把实例绑定到私有接口,只让代理可访问。 固定工具和模型的版本,并保留上一个版本以便回滚。"
         }
       ]
     },
@@ -3188,7 +3342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**第 2 级,共享服务器:** vLLM(Apache-2.0)用 `vllm serve <model>` 提供 `/v1/chat/completions` 等兼容 OpenAI 的端点;只有需要自定义逻辑时才需要 FastAPI 包装层。",
           "**第 3 级,团队服务:** 在带 TLS、身份验证和限流的反向代理之后部署多个 vLLM 实例,并用 Prometheus 采集 `/metrics` 指标。",
           "**编辑器:** Continue(Apache-2.0)通过 `config.yaml` 把 VS Code 或 JetBrains 连接到 Ollama 或任何兼容 OpenAI 的端点。",
-          "**安全:** 绑定到 0.0.0.0 的 API 除非您自行添加,否则没有身份验证;任何他人可访问的服务器前都要放置身份验证和 TLS。",
+          "**安全:** 绑定到 0.0.0.0 的 API 除非您自行添加,否则没有身份验证;任何他人可访问的服务器前都要放置身份验证和 TLS。 `--api-key` 并不覆盖所有端点(例如 `/metrics`)。",
           "**许可证:** 工具与模型的许可证不同;例如 Llama 社区许可证不是 Apache-2.0。请阅读每个模型卡。"
         ]
       },
@@ -3232,6 +3386,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "许可证": "Apache-2.0",
             "最新版本": "v2.0.0-vscode",
             "发布日期": "2026-06-19"
+          },
+          {
+            "工具": "FastAPI",
+            "许可证": "MIT",
+            "最新版本": "0.167.0",
+            "发布日期": "2026-12-10"
+          },
+          {
+            "工具": "nginx",
+            "许可证": "BSD-2-Clause",
+            "最新版本": "release-1.31.11",
+            "发布日期": "2026-12-09"
+          },
+          {
+            "工具": "Prometheus",
+            "许可证": "Apache-2.0",
+            "最新版本": "v3.17.0",
+            "发布日期": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -3252,13 +3424,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "第 2 级:面向个人或小团队的 vLLM 服务器",
         "numberedItems": [
           "创建虚拟环境并安装 vLLM:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。",
-          "为服务器定义令牌:`export TOKEN=replace-with-a-long-random-string`。",
+          "为服务器定义令牌:`export TOKEN=\"$(openssl rand -hex 32)\"`。",
           "在回环接口上启动服务器:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。模型的许可证列在其 Hugging Face 模型卡上。",
           "列出模型:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。",
           "发送聊天请求:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。",
           "聊天请求需要聊天模板。如果模型没有自带,用 `--chat-template <file>` 传入。"
         ],
-        "content": "vLLM 本身就提供兼容 OpenAI 的端点,除非需要自定义逻辑,否则不必加 FastAPI 包装层。兼容性仅限受支持的端点(chat completions、completions、embeddings 及 [vLLM 文档](https://docs.vllm.ai/en/latest/serving/online_serving/)列出的其他端点);超出这些的客户端功能可能无法使用。安装前请在文档中核对受支持的硬件以及 Python 和 CUDA 版本。`--host 127.0.0.1` 让服务器仅限本机;如果为其他机器绑定到 0.0.0.0,除非设置 `--api-key` 并添加 TLS,否则 API 无需身份验证即可访问。"
+        "content": "vLLM 本身就提供兼容 OpenAI 的端点,除非需要自定义逻辑,否则不必加 FastAPI 包装层。兼容性仅限受支持的端点(chat completions、completions、embeddings 及 [vLLM 文档](https://docs.vllm.ai/en/latest/serving/online_serving/)列出的其他端点);超出这些的客户端功能可能无法使用。安装前请在文档中核对受支持的硬件以及 Python 和 CUDA 版本。`--host 127.0.0.1` 让服务器仅限本机;如果为其他机器绑定到 0.0.0.0,除非设置 `--api-key` 并在前面放置带 TLS 的反向代理,否则 API 无需身份验证即可访问。`--api-key` 只覆盖 `/v1`、`/v2`、`/inference` 和 `/cohere` 下的路径;`/metrics`、`/health`、`/tokenize` 等端点仍然开放([vLLM 安全指南](https://docs.vllm.ai/en/latest/usage/security/)),因此只放行用户需要的路径。"
       },
       "tier3": {
         "id": "tier3",
@@ -3266,7 +3438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "每组 GPU 运行一个 vLLM 实例。要把一个模型拆分到 N 张 GPU,设置 `--tensor-parallel-size N`;vLLM 不会自动这样做。",
           "在前面放置 nginx 等反向代理,配置 TLS、身份验证和按用户限流(例如 `limit_req`)。",
-          "用 Prometheus 采集每个实例的 `/metrics` 端点(请求数、延迟、生成的 tokens)。",
+          "仅从内部网络用 Prometheus 采集每个实例的 `/metrics` 端点;`--api-key` 并不保护它。",
           "把实例绑定到私有接口,只让代理可访问。",
           "固定工具和模型的版本,并保留上一个版本以便回滚。"
         ],
@@ -3277,7 +3449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "如何连接编辑器?",
         "content": [
           "Continue 是适用于 VS Code 和 JetBrains 的开源扩展。其 `config.yaml` 列出模型及其角色;格式在不同版本间会变化,请查看 [docs.continue.dev](https://docs.continue.dev)。",
-          "对于 vLLM 服务器,添加一个模型:`provider: openai`、`apiBase: http://127.0.0.1:8000/v1`,并把令牌作为 `apiKey`。对于 Cursor、GitHub Copilot 等其他编辑器,请阅读各厂商关于自定义模型端点的文档;支持情况不同,部分请求可能仍会经过厂商的服务器。"
+          "对于 vLLM 服务器,添加一个模型:`provider: openai`、`apiBase: http://127.0.0.1:8000/v1`,并把令牌作为 `apiKey`。对于其他编辑器,请阅读各厂商关于自定义模型端点的文档;支持情况不同,部分请求可能仍会经过厂商的服务器。"
         ],
         "numberedItems": [
           "从编辑器的扩展市场安装 Continue 扩展。",
@@ -3372,7 +3544,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
@@ -3538,12 +3714,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "name": "2단계: 개인 또는 소규모 팀용 vLLM 서버",
-          "text": "가상 환경을 만들고 vLLM을 설치합니다: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. 서버용 토큰을 정의합니다: `export TOKEN=replace-with-a-long-random-string`. 루프백 인터페이스에서 서버를 시작합니다: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. 모델의 라이선스는 Hugging Face 모델 카드에 나와 있습니다. 모델을 나열합니다: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. 채팅 요청을 보냅니다: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. 채팅 요청에는 채팅 템플릿이 필요합니다. 모델에 없으면 `--chat-template <file>`로 전달합니다."
+          "text": "가상 환경을 만들고 vLLM을 설치합니다: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. 서버용 토큰을 정의합니다: `export TOKEN=\"$(openssl rand -hex 32)\"`. 루프백 인터페이스에서 서버를 시작합니다: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. 모델의 라이선스는 Hugging Face 모델 카드에 나와 있습니다. 모델을 나열합니다: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. 채팅 요청을 보냅니다: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. 채팅 요청에는 채팅 템플릿이 필요합니다. 모델에 없으면 `--chat-template <file>`로 전달합니다."
         },
         {
           "@type": "HowToStep",
           "name": "3단계: 팀용 공유 서비스",
-          "text": "GPU 그룹마다 vLLM 인스턴스를 하나씩 실행합니다. 모델 하나를 N개의 GPU에 나누려면 `--tensor-parallel-size N`을 설정합니다. vLLM이 자동으로 하지는 않습니다. nginx 같은 리버스 프록시를 앞에 두고 TLS, 인증, 사용자별 요청 제한(예: `limit_req`)을 설정합니다. 각 인스턴스의 `/metrics` 엔드포인트를 Prometheus로 수집합니다(요청 수, 지연 시간, 생성 토큰). 인스턴스를 프라이빗 인터페이스에 바인딩해 프록시만 접근할 수 있게 합니다. 도구와 모델의 버전을 고정하고, 롤백을 위해 이전 버전을 유지합니다."
+          "text": "GPU 그룹마다 vLLM 인스턴스를 하나씩 실행합니다. 모델 하나를 N개의 GPU에 나누려면 `--tensor-parallel-size N`을 설정합니다. vLLM이 자동으로 하지는 않습니다. nginx 같은 리버스 프록시를 앞에 두고 TLS, 인증, 사용자별 요청 제한(예: `limit_req`)을 설정합니다. 각 인스턴스의 `/metrics` 엔드포인트는 내부 네트워크에서만 Prometheus로 수집합니다. `--api-key`는 이를 보호하지 않습니다. 인스턴스를 프라이빗 인터페이스에 바인딩해 프록시만 접근할 수 있게 합니다. 도구와 모델의 버전을 고정하고, 롤백을 위해 이전 버전을 유지합니다."
         }
       ]
     },
@@ -3620,7 +3796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**2단계, 공유 서버:** vLLM(Apache-2.0)은 `vllm serve <model>`로 `/v1/chat/completions` 같은 OpenAI 호환 엔드포인트를 제공합니다. FastAPI 래퍼는 맞춤 로직이 필요할 때만 씁니다.",
           "**3단계, 팀 서비스:** TLS, 인증, 요청 제한을 갖춘 리버스 프록시 뒤에 여러 vLLM 인스턴스를 두고 `/metrics`의 Prometheus 지표를 수집합니다.",
           "**에디터:** Continue(Apache-2.0)는 `config.yaml`을 통해 VS Code나 JetBrains를 Ollama 또는 OpenAI 호환 엔드포인트에 연결합니다.",
-          "**보안:** 0.0.0.0에 바인딩한 API는 직접 추가하지 않는 한 인증이 없습니다. 다른 사람이 접근할 수 있는 서버 앞에는 인증과 TLS를 두십시오.",
+          "**보안:** 0.0.0.0에 바인딩한 API는 직접 추가하지 않는 한 인증이 없습니다. 다른 사람이 접근할 수 있는 서버 앞에는 인증과 TLS를 두십시오. `--api-key`는 모든 엔드포인트를 보호하지 않습니다(예: `/metrics`).",
           "**라이선스:** 도구와 모델의 라이선스는 다릅니다. 예를 들어 Llama 커뮤니티 라이선스는 Apache-2.0이 아닙니다. 각 모델 카드를 읽으십시오."
         ]
       },
@@ -3664,6 +3840,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "라이선스": "Apache-2.0",
             "최신 릴리스": "v2.0.0-vscode",
             "릴리스 날짜": "2026-06-19"
+          },
+          {
+            "도구": "FastAPI",
+            "라이선스": "MIT",
+            "최신 릴리스": "0.167.0",
+            "릴리스 날짜": "2026-12-10"
+          },
+          {
+            "도구": "nginx",
+            "라이선스": "BSD-2-Clause",
+            "최신 릴리스": "release-1.31.11",
+            "릴리스 날짜": "2026-12-09"
+          },
+          {
+            "도구": "Prometheus",
+            "라이선스": "Apache-2.0",
+            "최신 릴리스": "v3.17.0",
+            "릴리스 날짜": "2026-12-11"
           }
         ],
         "tableFormat": true
@@ -3684,13 +3878,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "2단계: 개인 또는 소규모 팀용 vLLM 서버",
         "numberedItems": [
           "가상 환경을 만들고 vLLM을 설치합니다: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
-          "서버용 토큰을 정의합니다: `export TOKEN=replace-with-a-long-random-string`.",
+          "서버용 토큰을 정의합니다: `export TOKEN=\"$(openssl rand -hex 32)\"`.",
           "루프백 인터페이스에서 서버를 시작합니다: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. 모델의 라이선스는 Hugging Face 모델 카드에 나와 있습니다.",
           "모델을 나열합니다: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
           "채팅 요청을 보냅니다: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
           "채팅 요청에는 채팅 템플릿이 필요합니다. 모델에 없으면 `--chat-template <file>`로 전달합니다."
         ],
-        "content": "vLLM은 OpenAI 호환 엔드포인트를 자체적으로 제공하므로, 맞춤 로직이 필요하지 않다면 FastAPI 래퍼는 필요 없습니다. 호환성은 지원되는 엔드포인트(chat completions, completions, embeddings 및 [vLLM 문서](https://docs.vllm.ai/en/latest/serving/online_serving/)에 나열된 것)에 한하며, 그 밖의 클라이언트 기능은 동작하지 않을 수 있습니다. 설치 전에 지원 하드웨어와 Python, CUDA 버전을 문서에서 확인하십시오. `--host 127.0.0.1`은 서버를 로컬로 한정합니다. 다른 기기를 위해 0.0.0.0에 바인딩하면 `--api-key`를 설정하고 TLS를 추가하지 않는 한 인증 없이 API에 접근할 수 있습니다."
+        "content": "vLLM은 OpenAI 호환 엔드포인트를 자체적으로 제공하므로, 맞춤 로직이 필요하지 않다면 FastAPI 래퍼는 필요 없습니다. 호환성은 지원되는 엔드포인트(chat completions, completions, embeddings 및 [vLLM 문서](https://docs.vllm.ai/en/latest/serving/online_serving/)에 나열된 것)에 한하며, 그 밖의 클라이언트 기능은 동작하지 않을 수 있습니다. 설치 전에 지원 하드웨어와 Python, CUDA 버전을 문서에서 확인하십시오. `--host 127.0.0.1`은 서버를 로컬로 한정합니다. 다른 기기를 위해 0.0.0.0에 바인딩하면 `--api-key`를 설정하고 앞단에 TLS를 갖춘 리버스 프록시를 두지 않는 한 인증 없이 API에 접근할 수 있습니다. `--api-key`는 `/v1`, `/v2`, `/inference`, `/cohere` 아래 경로만 보호하며, `/metrics`, `/health`, `/tokenize` 등 다른 엔드포인트는 열려 있습니다([vLLM 보안 가이드](https://docs.vllm.ai/en/latest/usage/security/)). 사용자에게 필요한 경로만 허용하십시오."
       },
       "tier3": {
         "id": "tier3",
@@ -3698,7 +3892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "numberedItems": [
           "GPU 그룹마다 vLLM 인스턴스를 하나씩 실행합니다. 모델 하나를 N개의 GPU에 나누려면 `--tensor-parallel-size N`을 설정합니다. vLLM이 자동으로 하지는 않습니다.",
           "nginx 같은 리버스 프록시를 앞에 두고 TLS, 인증, 사용자별 요청 제한(예: `limit_req`)을 설정합니다.",
-          "각 인스턴스의 `/metrics` 엔드포인트를 Prometheus로 수집합니다(요청 수, 지연 시간, 생성 토큰).",
+          "각 인스턴스의 `/metrics` 엔드포인트는 내부 네트워크에서만 Prometheus로 수집합니다. `--api-key`는 이를 보호하지 않습니다.",
           "인스턴스를 프라이빗 인터페이스에 바인딩해 프록시만 접근할 수 있게 합니다.",
           "도구와 모델의 버전을 고정하고, 롤백을 위해 이전 버전을 유지합니다."
         ],
@@ -3709,7 +3903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "에디터는 어떻게 연결합니까?",
         "content": [
           "Continue는 VS Code와 JetBrains용 오픈 소스 확장 프로그램입니다. `config.yaml`에 모델과 역할을 나열합니다. 형식은 버전마다 바뀌므로 [docs.continue.dev](https://docs.continue.dev)를 확인하십시오.",
-          "vLLM 서버에는 `provider: openai`, `apiBase: http://127.0.0.1:8000/v1`, 토큰을 `apiKey`로 하는 모델을 추가합니다. Cursor, GitHub Copilot 등 다른 에디터는 사용자 지정 모델 엔드포인트에 대한 각 벤더의 문서를 읽으십시오. 지원 여부는 다르며 일부 요청은 여전히 벤더 서버를 거칠 수 있습니다."
+          "vLLM 서버에는 `provider: openai`, `apiBase: http://127.0.0.1:8000/v1`, 토큰을 `apiKey`로 하는 모델을 추가합니다. 다른 에디터는 사용자 지정 모델 엔드포인트에 대한 각 벤더의 문서를 읽으십시오. 지원 여부는 다르며 일부 요청은 여전히 벤더 서버를 거칠 수 있습니다."
         ],
         "numberedItems": [
           "에디터의 마켓플레이스에서 Continue 확장 프로그램을 설치합니다.",
@@ -3804,7 +3998,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
           "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
           "[Continue documentation](https://docs.continue.dev)",
-          "[Continue repository](https://github.com/continuedev/continue)"
+          "[Continue repository](https://github.com/continuedev/continue)",
+          "[vLLM security guide](https://docs.vllm.ai/en/latest/usage/security/)",
+          "[FastAPI releases](https://github.com/fastapi/fastapi/releases)",
+          "[nginx releases](https://github.com/nginx/nginx/releases)",
+          "[Prometheus releases](https://github.com/prometheus/prometheus/releases)"
         ]
       }
     },
