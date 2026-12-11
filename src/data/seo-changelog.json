@@ -61377,5 +61377,301 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "bf51cbd7-f9b0-4455-8027-b4e23e65c939",
+    "slug": "/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:02:40.949Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "How to Double Local LLM Speed: Optimization Guide 2026",
+        "new": "Speed Up a Local LLM in 2026: Ollama, llama.cpp, vLLM"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "how to speed up local llm",
+      "how to make local llm run faster",
+      "local llm optimization"
+    ],
+    "baseline": {
+      "position": 7.27,
+      "impressions": 2439,
+      "clicks": 26,
+      "ctr": 0.01066010660106601,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c29616d0-0f0c-45e9-b1fd-402e6acf85bf",
+    "slug": "/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:02:40.996Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Speed up local LLM inference by 2-3× in 2026: GPU tuning, batch size, quantization. Production optimization techniques with benchmarks included.",
+        "new": "Speed up a local LLM: check GPU offload, flash attention, KV cache quantization, batching, speculative decoding. Flags from Ollama, llama.cpp, vLLM docs."
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "how to speed up local llm",
+      "how to make local llm run faster",
+      "local llm optimization"
+    ],
+    "baseline": {
+      "position": 7.27,
+      "impressions": 2439,
+      "clicks": 26,
+      "ctr": 0.01066010660106601,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "32215f89-8a8b-4508-8513-36ee71106dd1",
+    "slug": "/ja/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:02:41.038Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "ローカルLLM高速化2026：GPU・vLLM・量子化で2-3倍速",
+        "new": "ローカルLLM高速化 2026：Ollama・vLLM"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "ローカルllm 高速化",
+      "llm 高速化",
+      "ollama 高速化"
+    ],
+    "baseline": {
+      "position": 4.99,
+      "impressions": 2204,
+      "clicks": 58,
+      "ctr": 0.02631578947368421,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c2f94ba3-23c7-4ad2-ba46-bdc1e81ed526",
+    "slug": "/ja/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:02:41.080Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ローカルLLM推論を2–3×高速化：GPUチューニング、バッチサイズ、量子化。2026年最新ベンチマーク付き本番最適化テクニック。",
+        "new": "ローカルLLMを高速化：GPUオフロードの確認、Flash Attention、KVキャッシュ量子化、バッチ設定、投機的デコード。Ollama・llama.cpp・vLLMの公式ドキュメント記載のオプション。"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "ローカルllm 高速化",
+      "llm 高速化",
+      "ollama 高速化"
+    ],
+    "baseline": {
+      "position": 4.99,
+      "impressions": 2204,
+      "clicks": 58,
+      "ctr": 0.02631578947368421,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0deaf201-ff78-4512-a275-3ae4f5005a33",
+    "slug": "/ko/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:02:41.122Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "로컬 LLM 속도를 두 배로 높이는 방법: 최적화 가이드 2026",
+        "new": "로컬 LLM 속도 높이기 2026: Ollama, vLLM"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "로컬 llm 속도",
+      "llm 최적화",
+      "llm 앱 최적화"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 1863,
+      "clicks": 146,
+      "ctr": 0.07836822329575953,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "784efadf-84c4-49d0-b0c2-7e5a9184c38d",
+    "slug": "/ko/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:02:41.165Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "2026년 로컬 LLM 추론 속도를 2~3배 향상시키는 방법: GPU 튜닝, 배치 크기, 양자화. 벤치마크 포함 프로덕션 최적화 기법.",
+        "new": "로컬 LLM 속도 높이기: GPU 오프로드 확인, Flash Attention, KV 캐시 양자화, 배치 설정, 추측 디코딩. Ollama, llama.cpp, vLLM 문서의 옵션."
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "로컬 llm 속도",
+      "llm 최적화",
+      "llm 앱 최적화"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 1863,
+      "clicks": 146,
+      "ctr": 0.07836822329575953,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "444f7421-1337-4059-9cfe-270a1f6e7bf5",
+    "slug": "/local-llms/troubleshooting-local-llm-setup",
+    "date": "2026-12-11T18:02:41.217Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Fix Local LLM Errors: OOM, GPU Detection, Port 11434",
+        "new": "Fix Local LLM Errors: OOM, GPU Not Detected, Port 11434"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "0 gpus detected lm studio",
+      "lm studio error surveying hardware",
+      "failed to allocate compute pp buffers"
+    ],
+    "baseline": {
+      "position": 9.71,
+      "impressions": 3269,
+      "clicks": 10,
+      "ctr": 0.0030590394616090547,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "22974e2f-8128-4695-b37b-3bd770958315",
+    "slug": "/local-llms/troubleshooting-local-llm-setup",
+    "date": "2026-12-11T18:02:41.259Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "11 common local LLM errors fixed: OOM kills, GPU not detected, port 11434 refused, slow CPU fallback, unknown remote host. Fix commands for Ollama + LM Studio.",
+        "new": "Fix 12 local LLM errors: out of memory, GPU not detected, port 11434 refused, stops mid-answer, LM Studio load failures. Commands from official docs."
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "0 gpus detected lm studio",
+      "lm studio error surveying hardware",
+      "failed to allocate compute pp buffers"
+    ],
+    "baseline": {
+      "position": 9.71,
+      "impressions": 3269,
+      "clicks": 10,
+      "ctr": 0.0030590394616090547,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "37a569c2-8099-4a4a-b49b-48e9e1bf7c92",
+    "slug": "/ja/local-llms/troubleshooting-local-llm-setup",
+    "date": "2026-12-11T18:02:41.301Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "ローカルLLMエラー修正：OOM・GPU未検出・ポート11434対処法2026",
+        "new": "ローカルLLMのエラー対処：OOM・GPU・途中で止まる"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "ollama 途中で止まる",
+      "ローカルllm 途中で止まる",
+      "llm oom"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 2335,
+      "clicks": 51,
+      "ctr": 0.02184154175588865,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a58241a5-ed26-4d97-b60c-9ba046200aa3",
+    "slug": "/ja/local-llms/troubleshooting-local-llm-setup",
+    "date": "2026-12-11T18:02:41.343Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "OOMエラー、GPU未検出、ポート11434拒否、予期しないリモートホストなど11の頻出ローカルLLMエラーをOllama・LM Studioで修正するコマンド一覧。",
+        "new": "ローカルLLMの12のエラー対処：メモリ不足、GPU未検出、11434ポート拒否、途中で止まる問題、LM Studioの検出・読み込み失敗。コマンド付き。"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-11: title/meta aligned to GSC queries and current body",
+    "queries": [
+      "ollama 途中で止まる",
+      "ローカルllm 途中で止まる",
+      "llm oom"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 2335,
+      "clicks": 51,
+      "ctr": 0.02184154175588865,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "29144afa-bf59-492b-91ba-721b92705ce0",
+    "slug": "/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:16:54.888Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "Ollama defaults to 4096 tokens; split is the most common cause of slow output",
+        "new": "Ollama default context depends on VRAM (4k/32k/256k); split is a frequent cause"
+      }
+    ],
+    "reason": "Review fix 2026-12-11: GPU/CPU split wording softened, Ollama default context now VRAM-dependent per docs",
+    "queries": [
+      "how to speed up local llm"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5283436a-07b3-4d18-9e95-ba0b5cf31b1b",
+    "slug": "/local-llms/troubleshooting-local-llm-setup",
+    "date": "2026-12-11T18:16:54.941Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "context limit wording (4096 vs 2048)",
+        "new": "context default depends on VRAM; set explicitly"
+      }
+    ],
+    "reason": "Review fix 2026-12-11: sudo precondition comment, context default wording",
+    "queries": [
+      "0 gpus detected lm studio"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
