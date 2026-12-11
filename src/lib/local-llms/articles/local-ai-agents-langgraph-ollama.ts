@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "How Do Agents Reason and Plan?",
         "content": [
           "**Agent reasoning depends on the LLM model size and prompt quality.**",
-          "**Reasoning quality depends on the model and the prompt.** Smaller models often make more tool-calling mistakes than larger ones, so test the smallest model that calls your tools correctly before scaling up. The model must also support tool calling, shown by the \"tools\" tag in the Ollama library.",
+          "**Reasoning quality depends on the model and the prompt.** Models differ in how reliably they call tools, and smaller models can make more tool-calling mistakes, so test the smallest model that calls your tools correctly on your own prompts before scaling up. The model must also support tool calling, shown by the \"tools\" tag in the Ollama library.",
           "Prompting technique: Chain-of-Thought (CoT) helps agents think through steps before deciding. Make sure [Ollama is installed and running](/local-llms/how-to-install-ollama) before testing reasoning performance."
         ],
         "codeBlock": "# Example: CoT reasoning prompt for agent\nsystem_prompt = \"\"\"\nYou are a research agent. Break complex tasks into steps:\n1. Identify what information you need\n2. Call appropriate tools to gather information\n3. Analyze results and determine next steps\n4. Return the final answer with sources\nAlways reason step-by-step before calling tools.\n\"\"\"",
@@ -337,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Model without tool support:** tool calling works only with models that carry the \"tools\" tag in the Ollama library.",
           "**Vague tool descriptions:** the model chooses tools from their descriptions, so write them specifically.",
           "**No error handling:** tool calls can fail; handle exceptions or return a clear error message to the model.",
-          "**Context too small:** Ollama's default context depends on VRAM (4k tokens below 24 GiB, 32k from 24 GiB, 256k from 48 GiB, per docs.ollama.com/context-length), and long tool outputs fill it quickly. Set `num_ctx` in `ChatOllama` if needed."
+          "**Context too small:** Ollama's default context depends on VRAM (4k tokens below 24 GiB, 32k from 24 GiB, 256k from 48 GiB, per docs.ollama.com/context-length), and long tool outputs fill it quickly. Set `num_ctx` in `ChatOllama` if needed. The Ollama docs advise at least 64000 tokens of context for tasks such as agents."
         ]
       },
       "faqSection": {
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Why does my agent forget earlier steps?",
-            "a": "Ollama's default context window depends on VRAM: 4k tokens below 24 GiB, 32k from 24 GiB and 256k from 48 GiB (docs.ollama.com/context-length). Agent loops fill it with tool outputs. Raise `num_ctx` in `ChatOllama` or shorten tool outputs."
+            "a": "Ollama's default context window depends on VRAM: 4k tokens below 24 GiB, 32k from 24 GiB and 256k from 48 GiB (docs.ollama.com/context-length). Agent loops fill it with tool outputs. Raise `num_ctx` in `ChatOllama` or shorten tool outputs. The Ollama docs advise at least 64000 tokens of context for tasks such as agents."
           },
           {
             "q": "How many tools should a local agent have?",
@@ -582,7 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Why does my agent forget earlier steps?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ollama's default context window depends on VRAM: 4k tokens below 24 GiB, 32k from 24 GiB and 256k from 48 GiB (docs.ollama.com/context-length). Agent loops fill it with tool outputs. Raise `num_ctx` in `ChatOllama` or shorten tool outputs."
+            "text": "Ollama's default context window depends on VRAM: 4k tokens below 24 GiB, 32k from 24 GiB and 256k from 48 GiB (docs.ollama.com/context-length). Agent loops fill it with tool outputs. Raise `num_ctx` in `ChatOllama` or shorten tool outputs. The Ollama docs advise at least 64000 tokens of context for tasks such as agents."
           }
         },
         {
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Wie denken und planen Agenten?",
         "content": [
           "**Die Agent-Überlegung hängt von der LLM-Modellgröße und Prompt-Qualität ab.**",
-          "**Die Qualität des Schlussfolgerns hängt vom Modell und vom Prompt ab.** Kleinere Modelle machen oft mehr Fehler beim Tool-Calling als größere; testen Sie daher das kleinste Modell, das Ihre Tools korrekt aufruft, bevor Sie hochskalieren. Das Modell muss außerdem Tool-Calling unterstützen, erkennbar am Tag „tools“ in der Ollama-Bibliothek.",
+          "**Die Qualität des Schlussfolgerns hängt vom Modell und vom Prompt ab.** Modelle unterscheiden sich darin, wie zuverlässig sie Tools aufrufen, und kleinere Modelle können mehr Fehler machen; testen Sie daher das kleinste Modell, das Ihre Tools mit Ihren eigenen Prompts korrekt aufruft, bevor Sie hochskalieren. Das Modell muss außerdem Tool-Calling unterstützen, erkennbar am Tag „tools“ in der Ollama-Bibliothek.",
           "Prompt-Technik: Chain-of-Thought (CoT) hilft Agenten, Schritte durchzudenken, bevor sie entscheiden. Stellen Sie sicher, dass [Ollama installiert und ausgeführt wird](/de/local-llms/how-to-install-ollama), bevor Sie die Überlegungsleistung testen."
         ],
         "codeBlock": "# Beispiel: CoT-Überlegungsprompt für Agent\nsystem_prompt = \"\"\"\nSie sind ein Recherche-Agent. Teilen Sie komplexe Aufgaben in Schritte auf:\n1. Ermitteln Sie, welche Informationen Sie benötigen\n2. Rufen Sie geeignete Tools auf, um Informationen zu sammeln\n3. Analysieren Sie Ergebnisse und bestimmen Sie die nächsten Schritte\n4. Geben Sie die endgültige Antwort mit Quellen zurück\nDenken Sie immer Schritt für Schritt nach, bevor Sie Tools aufrufen.\n\"\"\"",
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modell ohne Tool-Unterstützung:** Tool-Calling funktioniert nur mit Modellen, die in der Ollama-Bibliothek den Tag „tools“ tragen.",
           "**Vage Tool-Beschreibungen:** Das Modell wählt Tools anhand ihrer Beschreibungen, schreiben Sie sie also konkret.",
           "**Keine Fehlerbehandlung:** Tool-Aufrufe können scheitern; fangen Sie Ausnahmen ab oder geben Sie dem Modell eine klare Fehlermeldung zurück.",
-          "**Zu kleiner Kontext:** Der Standardkontext von Ollama hängt vom VRAM ab (4k Token unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB, laut docs.ollama.com/context-length), und lange Tool-Ausgaben füllen ihn schnell. Setzen Sie bei Bedarf `num_ctx` in `ChatOllama`."
+          "**Zu kleiner Kontext:** Der Standardkontext von Ollama hängt vom VRAM ab (4k Token unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB, laut docs.ollama.com/context-length), und lange Tool-Ausgaben füllen ihn schnell. Setzen Sie bei Bedarf `num_ctx` in `ChatOllama`. Die Ollama-Dokumentation empfiehlt für Aufgaben wie Agenten mindestens 64000 Token Kontext."
         ]
       },
       "faqSection": {
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Warum vergisst mein Agent frühere Schritte?",
-            "a": "Das Standard-Kontextfenster von Ollama hängt vom VRAM ab: 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB (docs.ollama.com/context-length). Agentenschleifen füllen es mit Tool-Ausgaben. Erhöhen Sie `num_ctx` in `ChatOllama` oder kürzen Sie die Tool-Ausgaben."
+            "a": "Das Standard-Kontextfenster von Ollama hängt vom VRAM ab: 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB (docs.ollama.com/context-length). Agentenschleifen füllen es mit Tool-Ausgaben. Erhöhen Sie `num_ctx` in `ChatOllama` oder kürzen Sie die Tool-Ausgaben. Die Ollama-Dokumentation empfiehlt für Aufgaben wie Agenten mindestens 64000 Token Kontext."
           },
           {
             "q": "Wie viele Tools sollte ein lokaler Agent haben?",
@@ -1189,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Warum vergisst mein Agent frühere Schritte?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Das Standard-Kontextfenster von Ollama hängt vom VRAM ab: 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB (docs.ollama.com/context-length). Agentenschleifen füllen es mit Tool-Ausgaben. Erhöhen Sie `num_ctx` in `ChatOllama` oder kürzen Sie die Tool-Ausgaben."
+            "text": "Das Standard-Kontextfenster von Ollama hängt vom VRAM ab: 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB (docs.ollama.com/context-length). Agentenschleifen füllen es mit Tool-Ausgaben. Erhöhen Sie `num_ctx` in `ChatOllama` oder kürzen Sie die Tool-Ausgaben. Die Ollama-Dokumentation empfiehlt für Aufgaben wie Agenten mindestens 64000 Token Kontext."
           }
         },
         {
@@ -1498,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Comment les agents raisonnent et planifient ?",
         "content": [
           "**Le raisonnement de l'agent dépend de la taille du modèle LLM et de la qualité du prompt.**",
-          "**La qualité du raisonnement dépend du modèle et de la consigne.** Les petits modèles font souvent plus d'erreurs d'appel d'outils que les grands : testez le plus petit modèle qui appelle correctement vos outils avant de monter en taille. Le modèle doit aussi gérer l'appel d'outils, signalé par l'étiquette « tools » dans la bibliothèque Ollama.",
+          "**La qualité du raisonnement dépend du modèle et de la consigne.** Les modèles diffèrent dans la fiabilité de leurs appels d'outils, et les petits modèles peuvent faire plus d'erreurs : testez donc, avec vos propres consignes, le plus petit modèle qui appelle correctement vos outils avant de monter en taille. Le modèle doit aussi gérer l'appel d'outils, signalé par l'étiquette « tools » dans la bibliothèque Ollama.",
           "Technique de prompt : Chain-of-Thought (CoT) aide les agents à penser les étapes avant de décider. Assurez-vous que [Ollama est installé et en cours d'exécution](/fr/local-llms/how-to-install-ollama) avant de tester la performance du raisonnement."
         ],
         "codeBlock": "# Exemple : prompt de raisonnement CoT pour agent\nsystem_prompt = \"\"\"\nVous êtes un agent de recherche. Divisez les tâches complexes en étapes :\n1. Identifiez les informations dont vous avez besoin\n2. Appelez les outils appropriés pour rassembler les informations\n3. Analysez les résultats et déterminez les prochaines étapes\n4. Retournez la réponse finale avec des sources\nRaisonnez toujours étape par étape avant d'appeler les outils.\n\"\"\"",
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modèle sans prise en charge des outils :** l'appel d'outils ne fonctionne qu'avec les modèles portant l'étiquette « tools » dans la bibliothèque Ollama.",
           "**Descriptions d'outils vagues :** le modèle choisit les outils d'après leurs descriptions ; rédigez-les précisément.",
           "**Aucune gestion d'erreurs :** un appel d'outil peut échouer ; gérez les exceptions ou renvoyez au modèle un message d'erreur clair.",
-          "**Contexte trop petit :** le contexte par défaut d'Ollama dépend de la VRAM (4k tokens sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB, selon docs.ollama.com/context-length), et de longues sorties d'outils le remplissent vite. Définissez `num_ctx` dans `ChatOllama` si besoin."
+          "**Contexte trop petit :** le contexte par défaut d'Ollama dépend de la VRAM (4k tokens sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB, selon docs.ollama.com/context-length), et de longues sorties d'outils le remplissent vite. Définissez `num_ctx` dans `ChatOllama` si besoin. La documentation d'Ollama conseille au moins 64000 tokens de contexte pour des tâches comme les agents."
         ]
       },
       "faqSection": {
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Pourquoi mon agent oublie-t-il les étapes précédentes ?",
-            "a": "La fenêtre de contexte par défaut d'Ollama dépend de la VRAM : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB (docs.ollama.com/context-length). Les boucles d'agent la remplissent avec les sorties d'outils. Augmentez `num_ctx` dans `ChatOllama` ou raccourcissez les sorties d'outils."
+            "a": "La fenêtre de contexte par défaut d'Ollama dépend de la VRAM : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB (docs.ollama.com/context-length). Les boucles d'agent la remplissent avec les sorties d'outils. Augmentez `num_ctx` dans `ChatOllama` ou raccourcissez les sorties d'outils. La documentation d'Ollama conseille au moins 64000 tokens de contexte pour des tâches comme les agents."
           },
           {
             "q": "Combien d'outils un agent local doit-il avoir ?",
@@ -1796,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Pourquoi mon agent oublie-t-il les étapes précédentes ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La fenêtre de contexte par défaut d'Ollama dépend de la VRAM : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB (docs.ollama.com/context-length). Les boucles d'agent la remplissent avec les sorties d'outils. Augmentez `num_ctx` dans `ChatOllama` ou raccourcissez les sorties d'outils."
+            "text": "La fenêtre de contexte par défaut d'Ollama dépend de la VRAM : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB (docs.ollama.com/context-length). Les boucles d'agent la remplissent avec les sorties d'outils. Augmentez `num_ctx` dans `ChatOllama` ou raccourcissez les sorties d'outils. La documentation d'Ollama conseille au moins 64000 tokens de contexte pour des tâches comme les agents."
           }
         },
         {
@@ -2105,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "エージェントはどのように推論して計画するか",
         "content": [
           "**エージェントの推論はLLMモデルサイズとプロンプト品質によります。**",
-          "**推論の質はモデルとプロンプトに左右されます。**小さいモデルは大きいモデルよりツール呼び出しを誤りやすいことが多いため、ツールを正しく呼べる最小のモデルを確認してから大きくします。モデルはツール呼び出しに対応している必要があり、Ollamaライブラリの「tools」タグで確認できます。",
+          "**推論の質はモデルとプロンプトに左右されます。**モデルによってツールを確実に呼べるかどうかは異なり、小さいモデルは誤りが増える場合があります。そのため、自分のプロンプトでツールを正しく呼べる最小のモデルを確認してから大きくします。モデルはツール呼び出しに対応している必要があり、Ollamaライブラリの「tools」タグで確認できます。",
           "プロンプト技法：Chain-of-Thought（CoT）はエージェントが決定前にステップを考え抜くのに役立ちます。テスト推論パフォーマンスの前に[Ollamaがインストールされて実行中](/ja/local-llms/how-to-install-ollama)であることを確認してください。"
         ],
         "codeBlock": "# 例：エージェント用CoT推論プロンプト\nsystem_prompt = \"\"\"\n研究エージェントです。複雑なタスクをステップに分割：\n1. 必要な情報を特定\n2. 適切なツールを呼び出して情報を収集\n3. 結果を分析し、次のステップを決定\n4. ソース付きで最終回答を返す\nツールを呼び出す前に常にステップバイステップで推論してください。\n\"\"\"",
@@ -2158,7 +2158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**ツール非対応のモデル：**ツール呼び出しはOllamaライブラリで「tools」タグが付いたモデルでのみ動作します。",
           "**曖昧なツール説明：**モデルは説明からツールを選ぶため、具体的に書きます。",
           "**エラー処理なし：**ツール呼び出しは失敗することがあります。例外を処理するか、明確なエラーメッセージをモデルに返します。",
-          "**コンテキスト不足：**Ollamaの既定のコンテキストはVRAMで決まり（24GiB未満で4kトークン、24GiB以上で32k、48GiB以上で256k。docs.ollama.com/context-length）、長いツール出力はすぐに埋めます。必要なら`ChatOllama`で`num_ctx`を設定します。"
+          "**コンテキスト不足：**Ollamaの既定のコンテキストはVRAMで決まり（24GiB未満で4kトークン、24GiB以上で32k、48GiB以上で256k。docs.ollama.com/context-length）、長いツール出力はすぐに埋めます。必要なら`ChatOllama`で`num_ctx`を設定します。Ollamaの文書は、エージェントなどのタスクには少なくとも64000トークンのコンテキストを推奨しています。"
         ]
       },
       "faqSection": {
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "エージェントが以前のステップを忘れるのはなぜですか？",
-            "a": "Ollamaの既定のコンテキストウィンドウはVRAMで決まります：24GiB未満で4kトークン、24GiB以上で32k、48GiB以上で256k（docs.ollama.com/context-length）。エージェントのループはツール出力でそれを埋めます。`ChatOllama`の`num_ctx`を上げるか、ツール出力を短くしてください。"
+            "a": "Ollamaの既定のコンテキストウィンドウはVRAMで決まります：24GiB未満で4kトークン、24GiB以上で32k、48GiB以上で256k（docs.ollama.com/context-length）。エージェントのループはツール出力でそれを埋めます。`ChatOllama`の`num_ctx`を上げるか、ツール出力を短くしてください。Ollamaの文書は、エージェントなどのタスクには少なくとも64000トークンのコンテキストを推奨しています。"
           },
           {
             "q": "ローカルエージェントのツールはいくつが適切ですか？",
@@ -2402,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "エージェントが以前のステップを忘れるのはなぜですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ollamaの既定のコンテキストウィンドウはVRAMで決まります：24GiB未満で4kトークン、24GiB以上で32k、48GiB以上で256k（docs.ollama.com/context-length）。エージェントのループはツール出力でそれを埋めます。`ChatOllama`の`num_ctx`を上げるか、ツール出力を短くしてください。"
+            "text": "Ollamaの既定のコンテキストウィンドウはVRAMで決まります：24GiB未満で4kトークン、24GiB以上で32k、48GiB以上で256k（docs.ollama.com/context-length）。エージェントのループはツール出力でそれを埋めます。`ChatOllama`の`num_ctx`を上げるか、ツール出力を短くしてください。Ollamaの文書は、エージェントなどのタスクには少なくとも64000トークンのコンテキストを推奨しています。"
           }
         },
         {
@@ -2711,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "智能体如何推理和规划",
         "content": [
           "**智能体推理取决于LLM模型大小和提示质量。**",
-          "**推理质量取决于模型和提示词。**较小的模型在工具调用上往往比较大的模型更容易出错，因此先测试能正确调用你的工具的最小模型，再考虑升级。模型还必须支持工具调用，可在Ollama库中查看“tools”标签。",
+          "**推理质量取决于模型和提示词。**不同模型调用工具的可靠程度不同，较小的模型可能出错更多，因此请用你自己的提示词测试能正确调用工具的最小模型，再考虑升级。模型还必须支持工具调用，可在Ollama库中查看“tools”标签。",
           "提示技术：Chain-of-Thought（CoT）帮助智能体在决策前思考步骤。在测试推理性能之前确保[Ollama已安装并运行](/zh/local-llms/how-to-install-ollama)。"
         ],
         "codeBlock": "# 示例：智能体的CoT推理提示\nsystem_prompt = \"\"\"\n你是一个研究智能体。将复杂任务分解为步骤：\n1. 确定你需要哪些信息\n2. 调用适当的工具来收集信息\n3. 分析结果并确定下一步\n4. 用来源返回最终答案\n在调用工具之前总是逐步推理。\n\"\"\"",
@@ -2764,7 +2764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**模型不支持工具：**只有在Ollama库中带有“tools”标签的模型才支持工具调用。",
           "**工具描述含糊：**模型根据描述选择工具，因此要写得具体。",
           "**缺少错误处理：**工具调用可能失败；请处理异常，或向模型返回清晰的错误信息。",
-          "**上下文太小：**Ollama的默认上下文取决于显存（低于24 GiB为4k token，24 GiB起为32k，48 GiB起为256k，见docs.ollama.com/context-length），较长的工具输出会很快占满。必要时在`ChatOllama`中设置`num_ctx`。"
+          "**上下文太小：**Ollama的默认上下文取决于显存（低于24 GiB为4k token，24 GiB起为32k，48 GiB起为256k，见docs.ollama.com/context-length），较长的工具输出会很快占满。必要时在`ChatOllama`中设置`num_ctx`。Ollama文档建议，智能体等任务至少使用64000个token的上下文。"
         ]
       },
       "faqSection": {
@@ -2815,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "为什么我的智能体会忘记前面的步骤？",
-            "a": "Ollama的默认上下文窗口取决于显存：低于24 GiB为4k token，24 GiB起为32k，48 GiB起为256k（docs.ollama.com/context-length）。智能体循环会用工具输出把它占满。请提高`ChatOllama`中的`num_ctx`，或缩短工具输出。"
+            "a": "Ollama的默认上下文窗口取决于显存：低于24 GiB为4k token，24 GiB起为32k，48 GiB起为256k（docs.ollama.com/context-length）。智能体循环会用工具输出把它占满。请提高`ChatOllama`中的`num_ctx`，或缩短工具输出。Ollama文档建议，智能体等任务至少使用64000个token的上下文。"
           },
           {
             "q": "本地智能体应该有多少个工具？",
@@ -3008,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "为什么我的智能体会忘记前面的步骤？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ollama的默认上下文窗口取决于显存：低于24 GiB为4k token，24 GiB起为32k，48 GiB起为256k（docs.ollama.com/context-length）。智能体循环会用工具输出把它占满。请提高`ChatOllama`中的`num_ctx`，或缩短工具输出。"
+            "text": "Ollama的默认上下文窗口取决于显存：低于24 GiB为4k token，24 GiB起为32k，48 GiB起为256k（docs.ollama.com/context-length）。智能体循环会用工具输出把它占满。请提高`ChatOllama`中的`num_ctx`，或缩短工具输出。Ollama文档建议，智能体等任务至少使用64000个token的上下文。"
           }
         },
         {
@@ -3322,7 +3322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Cómo razonan y planifican los agentes?",
         "content": [
           "**El razonamiento del agente depende del tamaño del modelo LLM y la calidad del prompt.**",
-          "**La calidad del razonamiento depende del modelo y del prompt.** Los modelos pequeños suelen cometer más errores al llamar herramientas que los grandes, así que prueba el modelo más pequeño que llame bien a tus herramientas antes de subir de tamaño. El modelo también debe admitir llamada a herramientas, indicada por la etiqueta «tools» en la biblioteca de Ollama.",
+          "**La calidad del razonamiento depende del modelo y del prompt.** Los modelos difieren en la fiabilidad con que llaman a herramientas, y los modelos pequeños pueden cometer más errores, así que prueba con tus propios prompts el modelo más pequeño que llame bien a tus herramientas antes de subir de tamaño. El modelo también debe admitir llamada a herramientas, indicada por la etiqueta «tools» en la biblioteca de Ollama.",
           "Técnica de prompting: Chain-of-Thought (CoT) ayuda a los agentes a pensar en los pasos antes de decidir. Asegúrate de que [Ollama esté instalado y en ejecución](/es/local-llms/how-to-install-ollama) antes de probar el rendimiento del razonamiento."
         ],
         "codeBlock": "# Ejemplo: prompt de razonamiento CoT para agente\nsystem_prompt = \"\"\"\nYou are a research agent. Break complex tasks into steps:\n1. Identify what information you need\n2. Call appropriate tools to gather information\n3. Analyze results and determine next steps\n4. Return the final answer with sources\nAlways reason step-by-step before calling tools.\n\"\"\"",
@@ -3377,7 +3377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modelo sin soporte de herramientas:** la llamada a herramientas solo funciona con modelos que llevan la etiqueta «tools» en la biblioteca de Ollama.",
           "**Descripciones de herramientas vagas:** el modelo elige herramientas por sus descripciones, así que escríbelas con precisión.",
           "**Sin manejo de errores:** las llamadas a herramientas pueden fallar; gestiona las excepciones o devuelve al modelo un mensaje de error claro.",
-          "**Contexto demasiado pequeño:** el contexto por defecto de Ollama depende de la VRAM (4k tokens por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB, según docs.ollama.com/context-length), y las salidas largas de herramientas lo llenan rápido. Define `num_ctx` en `ChatOllama` si hace falta."
+          "**Contexto demasiado pequeño:** el contexto por defecto de Ollama depende de la VRAM (4k tokens por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB, según docs.ollama.com/context-length), y las salidas largas de herramientas lo llenan rápido. Define `num_ctx` en `ChatOllama` si hace falta. La documentación de Ollama recomienda al menos 64000 tokens de contexto para tareas como los agentes."
         ]
       },
       "faqSection": {
@@ -3428,7 +3428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Por qué mi agente olvida pasos anteriores?",
-            "a": "La ventana de contexto por defecto de Ollama depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB (docs.ollama.com/context-length). Los bucles de agente la llenan con salidas de herramientas. Aumenta `num_ctx` en `ChatOllama` o acorta las salidas de las herramientas."
+            "a": "La ventana de contexto por defecto de Ollama depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB (docs.ollama.com/context-length). Los bucles de agente la llenan con salidas de herramientas. Aumenta `num_ctx` en `ChatOllama` o acorta las salidas de las herramientas. La documentación de Ollama recomienda al menos 64000 tokens de contexto para tareas como los agentes."
           },
           {
             "q": "¿Cuántas herramientas debe tener un agente local?",
@@ -3622,7 +3622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Por qué mi agente olvida pasos anteriores?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La ventana de contexto por defecto de Ollama depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB (docs.ollama.com/context-length). Los bucles de agente la llenan con salidas de herramientas. Aumenta `num_ctx` en `ChatOllama` o acorta las salidas de las herramientas."
+            "text": "La ventana de contexto por defecto de Ollama depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB (docs.ollama.com/context-length). Los bucles de agente la llenan con salidas de herramientas. Aumenta `num_ctx` en `ChatOllama` o acorta las salidas de las herramientas. La documentación de Ollama recomienda al menos 64000 tokens de contexto para tareas como los agentes."
           }
         },
         {
@@ -3936,7 +3936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "كيف يستدل الوكلاء ويخططون؟",
         "content": [
           "**يعتمد استدلال الوكيل على حجم نموذج LLM وجودة المطالبة.**",
-          "**تعتمد جودة الاستدلال على النموذج والموجّه.** كثيرًا ما تخطئ النماذج الأصغر في استدعاء الأدوات أكثر من الأكبر، لذا اختبر أصغر نموذج يستدعي أدواتك بشكل صحيح قبل الانتقال إلى الأكبر. ويجب أن يدعم النموذج استدعاء الأدوات، ويظهر ذلك بالوسم «tools» في مكتبة Ollama.",
+          "**تعتمد جودة الاستدلال على النموذج والموجّه.** تختلف النماذج في مدى موثوقية استدعائها للأدوات، وقد ترتكب النماذج الأصغر أخطاء أكثر، لذا اختبر على موجهاتك الخاصة أصغر نموذج يستدعي أدواتك بشكل صحيح قبل الانتقال إلى الأكبر. ويجب أن يدعم النموذج استدعاء الأدوات، ويظهر ذلك بالوسم «tools» في مكتبة Ollama.",
           "تقنية المطالبة: تساعد Chain-of-Thought (CoT) الوكلاء على التفكير في الخطوات قبل اتخاذ القرار. تأكد من أن [Ollama مثبَّت وقيد التشغيل](/ar/local-llms/how-to-install-ollama) قبل اختبار أداء الاستدلال."
         ],
         "codeBlock": "# Ejemplo: prompt de razonamiento CoT para agente\nsystem_prompt = \"\"\"\nYou are a research agent. Break complex tasks into steps:\n1. Identify what information you need\n2. Call appropriate tools to gather information\n3. Analyze results and determine next steps\n4. Return the final answer with sources\nAlways reason step-by-step before calling tools.\n\"\"\"",
@@ -3991,7 +3991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**نموذج لا يدعم الأدوات:** لا يعمل استدعاء الأدوات إلا مع النماذج التي تحمل الوسم «tools» في مكتبة Ollama.",
           "**أوصاف أدوات غامضة:** يختار النموذج الأدوات من أوصافها، لذا اكتبها بدقة.",
           "**لا معالجة للأخطاء:** قد تفشل استدعاءات الأدوات؛ عالج الاستثناءات أو أعد للنموذج رسالة خطأ واضحة.",
-          "**سياق صغير جدًا:** يعتمد سياق Ollama الافتراضي على VRAM (4k رمز دون 24 GiB، و32k ابتداءً من 24 GiB، و256k ابتداءً من 48 GiB، وفق docs.ollama.com/context-length)، وتملؤه مخرجات الأدوات الطويلة بسرعة. اضبط `num_ctx` في `ChatOllama` عند الحاجة."
+          "**سياق صغير جدًا:** يعتمد سياق Ollama الافتراضي على VRAM (4k رمز دون 24 GiB، و32k ابتداءً من 24 GiB، و256k ابتداءً من 48 GiB، وفق docs.ollama.com/context-length)، وتملؤه مخرجات الأدوات الطويلة بسرعة. اضبط `num_ctx` في `ChatOllama` عند الحاجة. توصي وثائق Ollama بسياق لا يقل عن 64000 رمز لمهام مثل الوكلاء."
         ]
       },
       "faqSection": {
@@ -4042,7 +4042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "لماذا ينسى وكيلي الخطوات السابقة؟",
-            "a": "تعتمد نافذة السياق الافتراضية في Ollama على VRAM: 4k رمز دون 24 GiB، و32k ابتداءً من 24 GiB، و256k ابتداءً من 48 GiB (docs.ollama.com/context-length). وتملؤها حلقات الوكيل بمخرجات الأدوات. ارفع `num_ctx` في `ChatOllama` أو اختصر مخرجات الأدوات."
+            "a": "تعتمد نافذة السياق الافتراضية في Ollama على VRAM: 4k رمز دون 24 GiB، و32k ابتداءً من 24 GiB، و256k ابتداءً من 48 GiB (docs.ollama.com/context-length). وتملؤها حلقات الوكيل بمخرجات الأدوات. ارفع `num_ctx` في `ChatOllama` أو اختصر مخرجات الأدوات. توصي وثائق Ollama بسياق لا يقل عن 64000 رمز لمهام مثل الوكلاء."
           },
           {
             "q": "كم أداة ينبغي أن يملك الوكيل المحلي؟",
@@ -4237,7 +4237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "لماذا ينسى وكيلي الخطوات السابقة؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "تعتمد نافذة السياق الافتراضية في Ollama على VRAM: 4k رمز دون 24 GiB، و32k ابتداءً من 24 GiB، و256k ابتداءً من 48 GiB (docs.ollama.com/context-length). وتملؤها حلقات الوكيل بمخرجات الأدوات. ارفع `num_ctx` في `ChatOllama` أو اختصر مخرجات الأدوات."
+            "text": "تعتمد نافذة السياق الافتراضية في Ollama على VRAM: 4k رمز دون 24 GiB، و32k ابتداءً من 24 GiB، و256k ابتداءً من 48 GiB (docs.ollama.com/context-length). وتملؤها حلقات الوكيل بمخرجات الأدوات. ارفع `num_ctx` في `ChatOllama` أو اختصر مخرجات الأدوات. توصي وثائق Ollama بسياق لا يقل عن 64000 رمز لمهام مثل الوكلاء."
           }
         },
         {
@@ -4551,7 +4551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Como os Agentes Raciocinam e Planejam?",
         "content": [
           "**O raciocínio do agente depende do tamanho do modelo LLM e da qualidade do prompt.**",
-          "**A qualidade do raciocínio depende do modelo e do prompt.** Modelos menores costumam errar mais ao chamar ferramentas do que os maiores; teste o menor modelo que chama suas ferramentas corretamente antes de aumentar. O modelo também precisa suportar chamada de ferramentas, indicada pela tag \"tools\" na biblioteca do Ollama.",
+          "**A qualidade do raciocínio depende do modelo e do prompt.** Os modelos diferem na confiabilidade com que chamam ferramentas, e modelos menores podem errar mais; por isso, teste com seus próprios prompts o menor modelo que chama suas ferramentas corretamente antes de aumentar. O modelo também precisa suportar chamada de ferramentas, indicada pela tag \"tools\" na biblioteca do Ollama.",
           "Técnica de prompting: Chain-of-Thought (CoT) ajuda os agentes a pensar nas etapas antes de decidir. Certifique-se de que o [Ollama esteja instalado e em execução](/pt/local-llms/how-to-install-ollama) antes de testar o desempenho de raciocínio."
         ],
         "codeBlock": "# Exemplo: prompt de raciocínio CoT para agente\nsystem_prompt = \"\"\"\nVocê é um agente de pesquisa. Divida tarefas complexas em etapas:\n1. Identifique quais informações você precisa\n2. Chame as ferramentas apropriadas para reunir informações\n3. Analise os resultados e determine os próximos passos\n4. Retorne a resposta final com fontes\nSempre raciocine passo a passo antes de chamar ferramentas.\n\"\"\"",
@@ -4606,7 +4606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modelo sem suporte a ferramentas:** a chamada de ferramentas só funciona com modelos que têm a tag \"tools\" na biblioteca do Ollama.",
           "**Descrições de ferramentas vagas:** o modelo escolhe ferramentas pelas descrições, então escreva-as com precisão.",
           "**Sem tratamento de erros:** chamadas de ferramentas podem falhar; trate as exceções ou devolva ao modelo uma mensagem de erro clara.",
-          "**Contexto pequeno demais:** o contexto padrão do Ollama depende da VRAM (4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB, segundo docs.ollama.com/context-length), e saídas longas de ferramentas o enchem rápido. Defina `num_ctx` no `ChatOllama` se necessário."
+          "**Contexto pequeno demais:** o contexto padrão do Ollama depende da VRAM (4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB, segundo docs.ollama.com/context-length), e saídas longas de ferramentas o enchem rápido. Defina `num_ctx` no `ChatOllama` se necessário. A documentação do Ollama recomenda pelo menos 64000 tokens de contexto para tarefas como agentes."
         ]
       },
       "faqSection": {
@@ -4657,7 +4657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Por que meu agente esquece passos anteriores?",
-            "a": "A janela de contexto padrão do Ollama depende da VRAM: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB (docs.ollama.com/context-length). Loops de agente a enchem com saídas de ferramentas. Aumente `num_ctx` no `ChatOllama` ou encurte as saídas das ferramentas."
+            "a": "A janela de contexto padrão do Ollama depende da VRAM: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB (docs.ollama.com/context-length). Loops de agente a enchem com saídas de ferramentas. Aumente `num_ctx` no `ChatOllama` ou encurte as saídas das ferramentas. A documentação do Ollama recomenda pelo menos 64000 tokens de contexto para tarefas como agentes."
           },
           {
             "q": "Quantas ferramentas um agente local deve ter?",
@@ -4826,7 +4826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Por que meu agente esquece passos anteriores?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A janela de contexto padrão do Ollama depende da VRAM: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB (docs.ollama.com/context-length). Loops de agente a enchem com saídas de ferramentas. Aumente `num_ctx` no `ChatOllama` ou encurte as saídas das ferramentas."
+            "text": "A janela de contexto padrão do Ollama depende da VRAM: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB (docs.ollama.com/context-length). Loops de agente a enchem com saídas de ferramentas. Aumente `num_ctx` no `ChatOllama` ou encurte as saídas das ferramentas. A documentação do Ollama recomenda pelo menos 64000 tokens de contexto para tarefas como agentes."
           }
         },
         {
@@ -5140,7 +5140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "에이전트는 어떻게 추론하고 계획합니까?",
         "content": [
           "**에이전트의 추론 능력은 LLM 모델 크기와 프롬프트 품질에 따라 달라집니다.**",
-          "**추론 품질은 모델과 프롬프트에 따라 달라집니다.** 작은 모델은 큰 모델보다 도구 호출에서 더 자주 실수하는 경우가 많으므로, 도구를 올바르게 호출하는 가장 작은 모델을 먼저 확인한 뒤 키우십시오. 모델은 도구 호출도 지원해야 하며, Ollama 라이브러리의 「tools」 태그로 확인할 수 있습니다.",
+          "**추론 품질은 모델과 프롬프트에 따라 달라집니다.** 모델마다 도구를 호출하는 신뢰도가 다르고 작은 모델은 실수가 더 많을 수 있으므로, 자신의 프롬프트로 도구를 올바르게 호출하는 가장 작은 모델을 먼저 확인한 뒤 키우십시오. 모델은 도구 호출도 지원해야 하며, Ollama 라이브러리의 「tools」 태그로 확인할 수 있습니다.",
           "프롬프팅 기법: 사고의 연쇄(CoT)는 에이전트가 결정하기 전에 단계별로 생각하는 데 도움이 됩니다. 추론 성능을 테스트하기 전에 [Ollama가 설치되어 실행 중인지](/ko/local-llms/how-to-install-ollama) 확인하십시오."
         ],
         "codeBlock": "# Example: CoT reasoning prompt for agent\nsystem_prompt = \"\"\"\nYou are a research agent. Break complex tasks into steps:\n1. Identify what information you need\n2. Call appropriate tools to gather information\n3. Analyze results and determine next steps\n4. Return the final answer with sources\nAlways reason step-by-step before calling tools.\n\"\"\"",
@@ -5195,7 +5195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**도구를 지원하지 않는 모델:** 도구 호출은 Ollama 라이브러리에서 「tools」 태그가 붙은 모델에서만 동작합니다.",
           "**모호한 도구 설명:** 모델은 설명을 보고 도구를 고르므로 구체적으로 쓰십시오.",
           "**오류 처리 없음:** 도구 호출은 실패할 수 있습니다. 예외를 처리하거나 모델에 명확한 오류 메시지를 돌려주십시오.",
-          "**너무 작은 컨텍스트:** Ollama의 기본 컨텍스트는 VRAM에 따라 달라지며(24GiB 미만 4k 토큰, 24GiB 이상 32k, 48GiB 이상 256k, docs.ollama.com/context-length 기준) 긴 도구 출력은 금방 채웁니다. 필요하면 `ChatOllama`에서 `num_ctx`를 설정하십시오."
+          "**너무 작은 컨텍스트:** Ollama의 기본 컨텍스트는 VRAM에 따라 달라지며(24GiB 미만 4k 토큰, 24GiB 이상 32k, 48GiB 이상 256k, docs.ollama.com/context-length 기준) 긴 도구 출력은 금방 채웁니다. 필요하면 `ChatOllama`에서 `num_ctx`를 설정하십시오. Ollama 문서는 에이전트 같은 작업에는 최소 64000토큰의 컨텍스트를 권장합니다."
         ]
       },
       "faqSection": {
@@ -5246,7 +5246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "에이전트가 이전 단계를 잊는 이유는 무엇입니까?",
-            "a": "Ollama의 기본 컨텍스트 창은 VRAM에 따라 달라집니다: 24GiB 미만 4k 토큰, 24GiB 이상 32k, 48GiB 이상 256k(docs.ollama.com/context-length). 에이전트 루프는 도구 출력으로 이를 채웁니다. `ChatOllama`의 `num_ctx`를 늘리거나 도구 출력을 줄이십시오."
+            "a": "Ollama의 기본 컨텍스트 창은 VRAM에 따라 달라집니다: 24GiB 미만 4k 토큰, 24GiB 이상 32k, 48GiB 이상 256k(docs.ollama.com/context-length). 에이전트 루프는 도구 출력으로 이를 채웁니다. `ChatOllama`의 `num_ctx`를 늘리거나 도구 출력을 줄이십시오. Ollama 문서는 에이전트 같은 작업에는 최소 64000토큰의 컨텍스트를 권장합니다."
           },
           {
             "q": "로컬 에이전트에는 도구가 몇 개 있어야 합니까?",
@@ -5440,7 +5440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "에이전트가 이전 단계를 잊는 이유는 무엇입니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ollama의 기본 컨텍스트 창은 VRAM에 따라 달라집니다: 24GiB 미만 4k 토큰, 24GiB 이상 32k, 48GiB 이상 256k(docs.ollama.com/context-length). 에이전트 루프는 도구 출력으로 이를 채웁니다. `ChatOllama`의 `num_ctx`를 늘리거나 도구 출력을 줄이십시오."
+            "text": "Ollama의 기본 컨텍스트 창은 VRAM에 따라 달라집니다: 24GiB 미만 4k 토큰, 24GiB 이상 32k, 48GiB 이상 256k(docs.ollama.com/context-length). 에이전트 루프는 도구 출력으로 이를 채웁니다. `ChatOllama`의 `num_ctx`를 늘리거나 도구 출력을 줄이십시오. Ollama 문서는 에이전트 같은 작업에는 최소 64000토큰의 컨텍스트를 권장합니다."
           }
         },
         {
