@@ -50077,5 +50077,860 @@
       "t14": "2026-12-25",
       "t28": "2027-01-08"
     }
+  },
+  {
+    "id": "873be782-d3f1-4602-8972-119f9977ffeb",
+    "slug": "/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.486Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 and PlayHT compared for creators in 2026 — voice quality, pricing, and which ones you can actually use commercially.",
+        "new": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 and Qwen3-TTS compared for creators in 2026: voice cloning, pricing and which ones you can use commercially."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "db8f9134-b749-47df-ba34-57b4486576bd",
+    "slug": "/de/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 und PlayHT im Vergleich für Creator 2026 — Stimmqualität, Preise und welche Tools Sie kommerziell nutzen dürfen.",
+        "new": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 und Qwen3-TTS für Creator 2026 verglichen: Stimmklonen, Preise und was Sie kommerziell nutzen dürfen."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "263f80ef-fe5b-49b3-ad52-27fec1011123",
+    "slug": "/fr/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 et PlayHT comparés pour les créateurs en 2026 — qualité vocale, tarifs et droits d’usage commercial réels.",
+        "new": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 et Qwen3-TTS comparés pour les créateurs en 2026 : clonage vocal, tarifs et droits d’usage commercial."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5fe242b9-bb37-4b1c-9967-46f341bbbc64",
+    "slug": "/ja/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2、PlayHTをクリエイター向けに比較。音声品質・料金、そして実際に商用利用できるのはどれかを解説。2026年最新。",
+        "new": "ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2、Qwen3-TTSをクリエイター向けに比較。ボイスクローニング、料金、商用利用の可否を解説。2026年版。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "834c807f-c6df-4e0a-a671-1d2fcfd5780c",
+    "slug": "/zh/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "2026年内容创作者最佳AI语音合成工具对比：ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2与PlayHT，涵盖音质、定价，以及哪些真正可以商用。",
+        "new": "2026年内容创作者AI语音合成工具对比：ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2与Qwen3-TTS，涵盖声音克隆、定价，以及哪些可以商用。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "56637d2e-a496-4641-a419-1c886a69efde",
+    "slug": "/es/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 y PlayHT comparados para creadores en 2026 — calidad de voz, precios y cuáles puedes usar comercialmente.",
+        "new": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 y Qwen3-TTS comparados para creadores en 2026: clonación de voz, precios y cuáles permiten uso comercial."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4d6e125e-07a0-4501-92fb-bdd1234c621c",
+    "slug": "/pt/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 e PlayHT comparados para criadores em 2026 — qualidade de voz, preços e quais você pode usar comercialmente.",
+        "new": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 e Qwen3-TTS comparados para criadores em 2026: clonagem de voz, preços e quais permitem uso comercial."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "56db0fe8-2422-4197-a711-72f3458a5bf9",
+    "slug": "/ar/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "مقارنة ElevenLabs وKokoro-82M وPiper وCoqui XTTS v2 وPlayHT لصنّاع المحتوى في 2026 — جودة الصوت والأسعار وأيها يمكن استخدامه تجاريًا فعلًا.",
+        "new": "مقارنة ElevenLabs وKokoro-82M وPiper وCoqui XTTS v2 وQwen3-TTS لصنّاع المحتوى في 2026: استنساخ الصوت والأسعار وأيها يسمح بالاستخدام التجاري."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "e3718250-284f-4a7a-9337-7f7c6f1cc0d8",
+    "slug": "/ko/prompt-bites/best-ai-text-to-speech-for-content-creators",
+    "date": "2026-12-11T17:09:19.487Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2, PlayHT를 크리에이터 관점에서 비교 — 음질과 가격, 그리고 실제로 상업적으로 사용할 수 있는 도구는 무엇인지 정리했습니다.",
+        "new": "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2, Qwen3-TTS를 크리에이터 관점에서 비교합니다. 보이스 클로닝, 가격, 상업적 사용 가능 여부를 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "07527189-b3e5-4f1d-b34f-b33810918663",
+    "slug": "/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLM UI for Reasoning Tokens (2026)",
+        "new": "Best Local LLM UI for Viewing Reasoning Tokens (2026)"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0c7239d9-260c-4867-b4af-9709fd6647de",
+    "slug": "/de/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Beste lokale LLM-UI für Reasoning-Token (2026)",
+        "new": "Beste lokale LLM-Oberfläche für Reasoning-Token (2026)"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8f94d5e1-8ce6-4f0c-b284-72ba6ebef9ef",
+    "slug": "/fr/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Comparatif Open WebUI, LM Studio, SillyTavern, Jan et LibreChat pour visualiser les tokens de raisonnement d'un LLM local, et ce qu'il faut vérifier avant de choisir.",
+        "new": "Comparatif Open WebUI, LM Studio, SillyTavern, Jan et LibreChat pour voir les tokens de raisonnement d'un LLM local, et quoi vérifier avant de choisir."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c5fbf5a9-605a-4dfb-b37b-5456e274ecdc",
+    "slug": "/ja/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "41699a82-4a44-45f1-9d47-ce040e5c9f1a",
+    "slug": "/zh/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "本地LLM推理token最佳界面（2026年）",
+        "new": "本地LLM推理token最佳界面对比（2026年）"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "e6db216b-c58e-4bbd-b6ac-a40ec3ef60ff",
+    "slug": "/es/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Mejor UI de LLM local para razonamiento (2026)",
+        "new": "Mejor UI de LLM local para ver el razonamiento (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Comparativa de Open WebUI, LM Studio, SillyTavern, Jan y LibreChat para ver los tokens de razonamiento de un LLM local, y qué comprobar antes de elegir una.",
+        "new": "Comparativa de Open WebUI, LM Studio, SillyTavern, Jan y LibreChat para ver los tokens de razonamiento de un LLM local, y qué comprobar antes de elegir."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "71ad1e33-33eb-4f6a-beb9-50c5e6eb3ced",
+    "slug": "/pt/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Melhor UI de LLM local para raciocínio (2026)",
+        "new": "Melhor UI de LLM local para ver o raciocínio (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Comparativo entre Open WebUI, LM Studio, SillyTavern, Jan e LibreChat para ver os tokens de raciocínio de um LLM local, e o que verificar antes de escolher uma.",
+        "new": "Comparativo entre Open WebUI, LM Studio, SillyTavern, Jan e LibreChat para ver os tokens de raciocínio de um LLM local, e o que checar antes de escolher."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "57338309-eb3a-43df-880c-856acad11927",
+    "slug": "/ar/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "أفضل واجهة LLM محلية للاستدلال (2026)",
+        "new": "أفضل واجهة LLM محلية لعرض رموز التفكير (2026)"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "fac04459-a842-4168-b560-7ca6def554d5",
+    "slug": "/ko/prompt-bites/best-local-llm-reasoning-ui",
+    "date": "2026-12-11T17:09:19.542Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "로컬 LLM 추론 토큰 최적 UI (2026년)",
+        "new": "로컬 LLM 추론 토큰 보기에 좋은 UI (2026년)"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "a7147dab-0456-42f5-b0e9-5c57018d4f36",
+    "slug": "/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.575Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 vs RTX 3060 12GB for Ollama (2026)",
+        "new": "RTX 4060 vs RTX 3060 12GB for Ollama: Which? (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "RTX 3060 12GB beats the standard RTX 4060 8GB for Ollama and local LLMs — more VRAM (12 GB vs 8 GB) matters more than the newer architecture. Includes best Ollama models per card and current pricing.",
+        "new": "RTX 3060 12GB beats the RTX 4060 8GB for Ollama and local LLMs: 12 GB vs 8 GB of VRAM and a wider memory bus. See the best models per card and the prices."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "df022948-be68-41e0-a415-6a3515d164a2",
+    "slug": "/ar/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.575Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "بطاقة RTX 3060 12GB تتفوق على RTX 4060 8GB القياسية لتشغيل Ollama وLLM محليًا — سعة VRAM أكبر (12 GB مقابل 8 GB) أهم من الجيل الأحدث. يشمل أفضل نماذج Ollama لكل بطاقة والأسعار الحالية.",
+        "new": "تتفوق RTX 3060 12GB على RTX 4060 8GB في تشغيل Ollama والنماذج المحلية: ‏12 GB مقابل 8 GB من VRAM وناقل ذاكرة أعرض. النماذج المناسبة والأسعار."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "a5e6ca03-1620-4696-9f26-846bddc41dec",
+    "slug": "/de/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.575Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 vs. RTX 3060 12GB für Ollama (2026)",
+        "new": "RTX 4060 vs. RTX 3060 12GB für Ollama: Wahl (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "RTX 3060 12GB schlägt die Standard-RTX 4060 8GB bei Ollama und lokalen LLMs — mehr VRAM (12 GB vs. 8 GB) zählt mehr als die neuere Architektur. Mit den besten Ollama-Modellen je Karte und aktuellen Preisen.",
+        "new": "RTX 3060 12GB schlägt die RTX 4060 8GB bei Ollama und lokalen LLMs: 12 statt 8 GB VRAM, breiterer Speicherbus. Mit besten Modellen je Karte und Preisen."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "33f9b840-83eb-4ab8-8820-25d92f808775",
+    "slug": "/es/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.575Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 vs RTX 3060 12GB para Ollama (2026)",
+        "new": "RTX 4060 vs RTX 3060 12GB para Ollama: ¿cuál? (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "La RTX 3060 12GB supera a la RTX 4060 8GB estándar para Ollama y LLMs locales — más VRAM (12 GB vs 8 GB) importa más que la arquitectura reciente. Incluye los mejores modelos de Ollama por tarjeta y precios actuales.",
+        "new": "La RTX 3060 12GB supera a la RTX 4060 8GB en Ollama y LLMs locales: 12 GB de VRAM frente a 8 y un bus más ancho. Mira los mejores modelos y los precios."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "1458144f-e2eb-4395-beee-433a367cb4aa",
+    "slug": "/fr/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.575Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 vs RTX 3060 12 Go pour Ollama (2026)",
+        "new": "RTX 4060 ou RTX 3060 12 Go pour Ollama : laquelle ? (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "La RTX 3060 12 Go surpasse la RTX 4060 8 Go standard pour Ollama et les LLM locaux — plus de VRAM (12 Go contre 8 Go) compte plus que l'architecture récente. Avec les meilleurs modèles Ollama par carte et les prix actuels.",
+        "new": "La RTX 3060 12 Go surpasse la RTX 4060 8 Go pour Ollama et les LLM locaux : 12 Go de VRAM contre 8 et un bus plus large. Modèles conseillés et les prix."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ced36924-82b5-445f-8aec-2fe46a8f1e1a",
+    "slug": "/ja/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.576Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 vs RTX 3060 12GB Ollama比較 2026",
+        "new": "RTX 4060とRTX 3060 12GB比較（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "RTX 3060 12GBは標準のRTX 4060 8GBよりOllamaとローカルLLMで優れています — VRAM容量(12GB対8GB)が新しいアーキテクチャより重要です。カード別おすすめOllamaモデルと最新価格を掲載。",
+        "new": "OllamaとローカルLLMではRTX 3060 12GBがRTX 4060 8GBより有利です。VRAMは12GB対8GB、メモリバスも広めです。カード別のおすすめモデルと価格を掲載。"
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "cf070625-73da-4880-bb77-ef4060319b4f",
+    "slug": "/ko/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.576Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 대 RTX 3060 12GB Ollama 비교 2026",
+        "new": "RTX 4060 vs 3060 12GB 비교 (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "RTX 3060 12GB가 표준 RTX 4060 8GB보다 Ollama와 로컬 LLM에서 더 우수합니다 — 더 많은 VRAM(12GB 대 8GB)이 최신 아키텍처보다 중요합니다. 카드별 최적 Ollama 모델과 최신 가격을 포함합니다.",
+        "new": "Ollama와 로컬 LLM에서는 RTX 3060 12GB가 RTX 4060 8GB보다 유리합니다. VRAM 12GB 대 8GB, 메모리 버스도 더 넓습니다. 카드별 모델과 가격을 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5cf65783-9ab3-410b-99b5-2553e2f75153",
+    "slug": "/pt/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.576Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RTX 4060 vs RTX 3060 12GB para Ollama (2026)",
+        "new": "RTX 4060 vs RTX 3060 12GB para Ollama: qual? (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "A RTX 3060 12GB supera a RTX 4060 8GB padrão para Ollama e LLMs locais — mais VRAM (12 GB vs 8 GB) importa mais que a arquitetura mais nova. Inclui os melhores modelos de Ollama por placa e preços atuais.",
+        "new": "A RTX 3060 12GB supera a RTX 4060 8GB no Ollama e em LLMs locais: 12 GB de VRAM contra 8 e barramento mais largo. Veja os melhores modelos e os preços."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "316a14e3-ea75-4f69-86c0-36b335166dd6",
+    "slug": "/zh/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+    "date": "2026-12-11T17:09:19.576Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "2026 年 RTX 4060 对比 RTX 3060 12GB Ollama",
+        "new": "RTX 4060 与 3060 12GB 对比（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "RTX 3060 12GB 在 Ollama 与本地 LLM 上胜过标准版 RTX 4060 8GB——更大的显存（12 GB vs 8 GB）比更新的架构更重要。附各显卡最佳 Ollama 模型及最新价格。",
+        "new": "运行 Ollama 与本地大模型时，RTX 3060 12GB 胜过 RTX 4060 8GB：显存 12 GB 对 8 GB，显存位宽也更大。附各显卡推荐模型与价格。"
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "5 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "fc6e161c-a1fe-4d21-a292-d89a0dfa848e",
+    "slug": "/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "SGLang vs vLLM for Local Model Serving?",
+        "new": "SGLang vs vLLM for Local Serving (2026): Which One?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs vLLM for Local Serving | Prompt Bites",
+        "new": "SGLang vs vLLM for Local Serving (2026): Which One?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "A quick guide to picking between SGLang and vLLM for local model serving: how their scheduling and caching approaches differ, and which workloads favor each.",
+        "new": "SGLang vs vLLM 2026: both cache shared prompt prefixes and support structured output. What differs, what vLLM 0.35 and SGLang 1.0 changed, which to use."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "dcc49431-1fd3-4d81-87dd-6faf6785bd16",
+    "slug": "/de/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "SGLang oder vLLM für lokales Model-Serving?",
+        "new": "SGLang vs. vLLM für lokales Serving (2026): Was passt?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs. vLLM für lokales Serving | Prompt Bites",
+        "new": "SGLang vs. vLLM für lokales Serving (2026): Was passt?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ein kurzer Leitfaden zur Wahl zwischen SGLang und vLLM für lokales Model-Serving: wie sich Scheduling und Caching unterscheiden und welche Workloads jeweils profitieren.",
+        "new": "SGLang vs. vLLM 2026: Beide cachen gemeinsame Prompt-Präfixe und können strukturierte Ausgaben. Was sich unterscheidet, was neu ist und was zu wem passt."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "fdafc568-9c8f-4fa0-b67b-810449bec794",
+    "slug": "/fr/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "SGLang ou vLLM pour le serving local de modèles ?",
+        "new": "SGLang ou vLLM pour le serving en local (2026) ?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs vLLM pour le serving local | Prompt Bites",
+        "new": "SGLang ou vLLM pour le serving en local (2026) ?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Un guide rapide pour choisir entre SGLang et vLLM pour le serving local de modèles : différences de scheduling et de cache, et quels workloads favorisent chacun.",
+        "new": "SGLang ou vLLM en 2026 : les deux mettent en cache les préfixes communs et gèrent la sortie structurée. Les vraies différences et lequel choisir."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "91fde89b-dd83-4e17-a5ee-129ca8ca2a73",
+    "slug": "/ja/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカルモデルサービングにはSGLangとvLLMどちらが良いですか?",
+        "new": "SGLangとvLLM、ローカル配信はどっち？(2026年)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs vLLM ローカルサービング比較 | Prompt Bites",
+        "new": "SGLangとvLLM、ローカル配信はどっち？(2026年)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ローカルモデルサービングでSGLangとvLLMのどちらを選ぶかの簡潔なガイドです。スケジューリングとキャッシュの違い、それぞれが向いているワークロードを解説します。",
+        "new": "SGLangとvLLMを2026年の状況で比較。どちらも共通プレフィックスのキャッシュと構造化出力に対応します。実際の違いと選び方を解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6d6a652a-d865-4b08-839a-642d24b44419",
+    "slug": "/zh/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "本地模型服务该选SGLang还是vLLM?",
+        "new": "SGLang 与 vLLM：本地推理服务该选谁（2026）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang对比vLLM本地服务选择 | Prompt Bites",
+        "new": "SGLang 与 vLLM：本地推理服务该选谁（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "快速指南:如何在SGLang和vLLM之间为本地模型服务做选择——两者调度和缓存方式的差异,以及各自更适合哪些工作负载。",
+        "new": "2026 年 SGLang 与 vLLM 对比：两者都能缓存共享的提示前缀，也都支持结构化输出。本文说明实际差异、最新版本变化以及该如何选择。"
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c20b2ade-6d15-4727-875a-f3493e678021",
+    "slug": "/es/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "¿SGLang o vLLM para el serving local de modelos?",
+        "new": "SGLang o vLLM para servir modelos en local (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs vLLM para serving local | Prompt Bites",
+        "new": "SGLang o vLLM para servir modelos en local (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Una guía rápida para elegir entre SGLang y vLLM en el serving local de modelos: en qué difieren su scheduling y su caché, y qué cargas de trabajo favorece cada uno.",
+        "new": "SGLang o vLLM en 2026: ambos guardan en caché los prefijos compartidos y admiten salida estructurada. Qué cambia de verdad y cuál te conviene elegir."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "213631e1-64b2-40f9-8940-ee9fdaffdd45",
+    "slug": "/pt/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "SGLang ou vLLM para servir modelos localmente?",
+        "new": "SGLang ou vLLM para servir modelos locais (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs vLLM para serving local | Prompt Bites",
+        "new": "SGLang ou vLLM para servir modelos locais (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Um guia rápido para escolher entre SGLang e vLLM no serving local de modelos: como o agendamento e o cache diferem, e quais cargas de trabalho favorecem cada um.",
+        "new": "SGLang ou vLLM em 2026: os dois armazenam em cache prefixos compartilhados e aceitam saída estruturada. O que realmente muda e qual escolher."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3a8bdd58-21e6-49dd-80ba-f2d3ff5753ae",
+    "slug": "/ar/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "SGLang أم vLLM لخدمة النماذج محليًا؟",
+        "new": "SGLang أم vLLM لتقديم النماذج محلياً (2026)؟"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang مقابل vLLM للخدمة المحلية | Prompt Bites",
+        "new": "SGLang أم vLLM لتقديم النماذج محلياً (2026)؟"
+      },
+      {
+        "field": "metaDescription",
+        "old": "دليل سريع للاختيار بين SGLang وvLLM لخدمة النماذج محليًا: كيف يختلف الجدولة والتخزين المؤقت بينهما، وأي أحمال العمل يناسب كل منهما.",
+        "new": "مقارنة SGLang وvLLM في 2026: كلاهما يخزّن بدايات الطلبات المشتركة ويدعم المخرجات المهيكلة. ما الذي يختلف فعلاً، وما الجديد، وأيهما تختار."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "61df8b27-0afa-48df-a185-5b2927990ec9",
+    "slug": "/ko/prompt-bites/sglang-vs-vllm-local-serving",
+    "date": "2026-12-11T17:09:19.615Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "로컬 모델 서빙에는 SGLang과 vLLM 중 무엇을 선택해야 합니까?",
+        "new": "SGLang과 vLLM, 로컬 서빙에는 무엇을? (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "SGLang vs vLLM 로컬 서빙 비교 | Prompt Bites",
+        "new": "SGLang과 vLLM, 로컬 서빙에는 무엇을? (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "로컬 모델 서빙에서 SGLang과 vLLM 중 하나를 선택하기 위한 간단한 가이드입니다. 스케줄링과 캐싱 방식의 차이, 각각에 적합한 워크로드를 설명합니다.",
+        "new": "2026년 SGLang과 vLLM 비교: 둘 다 공유 프롬프트 접두부를 캐시하고 구조화 출력을 지원합니다. 실제 차이와 최신 버전, 선택 방법을 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "6 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
   }
 ]
