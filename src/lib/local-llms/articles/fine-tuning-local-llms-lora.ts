@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fine-Tuning Setup With Unsloth",
         "content": [
           "Install with `pip install unsloth` (or `uv pip install unsloth --torch-backend=auto`, per the Unsloth README). Unsloth states that it trains up to 2× faster with 70% less VRAM ([Unsloth README](https://github.com/unslothai/unsloth)); PromptQuorum did not benchmark this.",
-          "The code uses the current TRL API (`SFTConfig`, `processing_class`, `max_length`) and the LoRA settings from Unsloth's guide. PromptQuorum has not run it on a GPU, so compare it with Unsloth's current notebooks if an argument is rejected. Older tutorials pass `tokenizer=` to `SFTTrainer` and `lora_r` to `from_pretrained`; those no longer match current versions.",
+          "The code uses the current TRL API (`SFTConfig`, `processing_class`, `max_length`) and the LoRA settings from Unsloth's guide. PromptQuorum has not run it on a GPU, so compare it with Unsloth's current notebooks if an argument is rejected. Older tutorials pass `tokenizer=` or `max_seq_length` to `SFTTrainer`; current TRL uses `processing_class=` and `SFTConfig(max_length=...)`.",
           "`SFTConfig` enables bf16 by default when fp16 is not set. On GPUs without bfloat16 support, pass `fp16=True, bf16=False`. The last line exports a Q4_K_M GGUF file for Ollama."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Effect": "Lower is more stable but slower to learn"
           },
           {
-            "Hyperparameter": "lora_r",
+            "Hyperparameter": "r (lora_r)",
             "Recommended Value": "16",
             "Typical Range": "8 – 128",
             "Effect": "Higher adds capacity and uses more memory"
@@ -336,7 +336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Training on too little or inconsistent data.** Add clean examples where the model fails instead of repeating the same ones.",
           "**Too many epochs.** Unsloth's guide says more than 3 epochs gives diminishing returns and raises overfitting risk for most instruction datasets.",
           "**No held-out evaluation set.** Accuracy measured on the training data says nothing about new inputs.",
-          "**Copying old API code.** `tokenizer=` or `max_seq_length` on `SFTTrainer` and `lora_r` in `from_pretrained` come from older tutorials; check the version table first.",
+          "**Copying old API code.** Older tutorials pass `tokenizer=` or `max_seq_length` to `SFTTrainer`; current TRL uses `processing_class=` and `SFTConfig(max_length=...)`. Check the version table first.",
           "**No saved checkpoints.** Set `output_dir` and `save_steps` in `SFTConfig` so a crash does not cost you hours of training."
         ]
       },
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I distribute a LoRA fine-tuned model?",
-            "a": "You can share adapter weights without the base model, but users need the base model and both licences apply. Read the base model licence first: Llama models use Meta's own community licence with conditions, and other model families differ. Unsloth states a dual licence of Apache 2.0 and AGPL-3.0 for itself; check which one applies to your use."
+            "a": "You can share adapter weights without the base model, but users need the base model and both licences apply. Read the base model licence first: Llama models use Meta's own community licence with conditions, and other model families differ. Unsloth states that its core package is Apache 2.0 and that some optional components, such as the Unsloth Studio UI, are AGPL-3.0; check the licence of each component you use."
           },
           {
             "q": "How long does LoRA fine-tuning take?",
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Can I distribute a LoRA fine-tuned model?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can share adapter weights without the base model, but users need the base model and both licences apply. Read the base model licence first: Llama models use Meta's own community licence with conditions, and other model families differ. Unsloth states a dual licence of Apache 2.0 and AGPL-3.0 for itself; check which one applies to your use."
+            "text": "You can share adapter weights without the base model, but users need the base model and both licences apply. Read the base model licence first: Llama models use Meta's own community licence with conditions, and other model families differ. Unsloth states that its core package is Apache 2.0 and that some optional components, such as the Unsloth Studio UI, are AGPL-3.0; check the licence of each component you use."
           }
         },
         {
@@ -907,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Configuración de fine-tuning con Unsloth",
         "content": [
           "Instala con `pip install unsloth` (o `uv pip install unsloth --torch-backend=auto`, según el README de Unsloth). Unsloth afirma entrenar hasta 2× más rápido con un 70 % menos de VRAM ([README de Unsloth](https://github.com/unslothai/unsloth)); PromptQuorum no lo ha medido.",
-          "El código usa la API actual de TRL (`SFTConfig`, `processing_class`, `max_length`) y los ajustes LoRA de la guía de Unsloth. PromptQuorum no lo ha ejecutado en una GPU; compáralo con los notebooks actuales de Unsloth si se rechaza algún argumento. Tutoriales antiguos pasan `tokenizer=` a `SFTTrainer` y `lora_r` a `from_pretrained`; eso ya no coincide con las versiones actuales.",
+          "El código usa la API actual de TRL (`SFTConfig`, `processing_class`, `max_length`) y los ajustes LoRA de la guía de Unsloth. PromptQuorum no lo ha ejecutado en una GPU; compáralo con los notebooks actuales de Unsloth si se rechaza algún argumento. Tutoriales antiguos pasan `tokenizer=` o `max_seq_length` a `SFTTrainer`; el TRL actual usa `processing_class=` y `SFTConfig(max_length=...)`.",
           "`SFTConfig` activa bf16 por defecto si no se define fp16. En GPU sin soporte de bfloat16 pasa `fp16=True, bf16=False`. La última línea exporta un archivo GGUF Q4_K_M para Ollama."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Efecto": "Más bajo es más estable pero aprende más despacio"
           },
           {
-            "Hiperparámetro": "lora_r",
+            "Hiperparámetro": "r (lora_r)",
             "Valor recomendado": "16",
             "Rango típico": "8 – 128",
             "Efecto": "Más alto da más capacidad y usa más memoria"
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Entrenar con pocos datos o datos incoherentes.** Añade ejemplos limpios donde el modelo falle en lugar de repetir los mismos.",
           "**Demasiadas épocas.** Según la guía de Unsloth, más de 3 épocas dan rendimientos decrecientes y aumentan el riesgo de sobreajuste en la mayoría de los conjuntos de instrucciones.",
           "**Sin conjunto de evaluación reservado.** La precisión medida con los datos de entrenamiento no dice nada de entradas nuevas.",
-          "**Copiar código de API antiguo.** `tokenizer=` o `max_seq_length` en `SFTTrainer` y `lora_r` en `from_pretrained` vienen de tutoriales antiguos; revisa primero la tabla de versiones.",
+          "**Copiar código de API antiguo.** Tutoriales antiguos pasan `tokenizer=` o `max_seq_length` a `SFTTrainer`; el TRL actual usa `processing_class=` y `SFTConfig(max_length=...)`. Revisa primero la tabla de versiones.",
           "**No guardar puntos de control.** Define `output_dir` y `save_steps` en `SFTConfig` para que un fallo no te cueste horas de entrenamiento."
         ]
       },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo distribuir un modelo con fine-tuning LoRA?",
-            "a": "Puedes compartir los pesos del adaptador sin el modelo base, pero los usuarios necesitan el modelo base y se aplican ambas licencias. Lee primero la licencia del modelo base: los modelos Llama usan la licencia comunitaria propia de Meta, con condiciones, y otras familias difieren. Unsloth indica para sí mismo una doble licencia Apache 2.0 y AGPL-3.0; comprueba cuál se aplica a tu uso."
+            "a": "Puedes compartir los pesos del adaptador sin el modelo base, pero los usuarios necesitan el modelo base y se aplican ambas licencias. Lee primero la licencia del modelo base: los modelos Llama usan la licencia comunitaria propia de Meta, con condiciones, y otras familias difieren. Unsloth indica que su paquete principal usa Apache 2.0 y que algunos componentes opcionales, como la interfaz Unsloth Studio, usan AGPL-3.0; comprueba la licencia de cada componente que uses."
           },
           {
             "q": "¿Cuánto tarda el fine-tuning con LoRA?",
@@ -1252,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Puedo distribuir un modelo con fine-tuning LoRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Puedes compartir los pesos del adaptador sin el modelo base, pero los usuarios necesitan el modelo base y se aplican ambas licencias. Lee primero la licencia del modelo base: los modelos Llama usan la licencia comunitaria propia de Meta, con condiciones, y otras familias difieren. Unsloth indica para sí mismo una doble licencia Apache 2.0 y AGPL-3.0; comprueba cuál se aplica a tu uso."
+            "text": "Puedes compartir los pesos del adaptador sin el modelo base, pero los usuarios necesitan el modelo base y se aplican ambas licencias. Lee primero la licencia del modelo base: los modelos Llama usan la licencia comunitaria propia de Meta, con condiciones, y otras familias difieren. Unsloth indica que su paquete principal usa Apache 2.0 y que algunos componentes opcionales, como la interfaz Unsloth Studio, usan AGPL-3.0; comprueba la licencia de cada componente que uses."
           }
         },
         {
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "إعداد الضبط الدقيق بـ Unsloth",
         "content": [
           "ثبّت الأداة بـ `pip install unsloth` (أو `uv pip install unsloth --torch-backend=auto` وفق ملف README الخاص بـ Unsloth). تذكر Unsloth أنها تدرّب أسرع حتى مرتين مع استهلاك VRAM أقل بنسبة 70% ([README الخاص بـ Unsloth](https://github.com/unslothai/unsloth))؛ ولم تجرِ PromptQuorum اختبار أداء لذلك.",
-          "تستخدم الشيفرة واجهة TRL الحالية (`SFTConfig` و`processing_class` و`max_length`) وإعدادات LoRA من دليل Unsloth. لم تشغّلها PromptQuorum على GPU، فقارنها بدفاتر Unsloth الحالية إذا رُفض أحد المعاملات. تمرّر الدروس القديمة `tokenizer=` إلى `SFTTrainer` و`lora_r` إلى `from_pretrained`؛ وهذا لم يعد يطابق الإصدارات الحالية.",
+          "تستخدم الشيفرة واجهة TRL الحالية (`SFTConfig` و`processing_class` و`max_length`) وإعدادات LoRA من دليل Unsloth. لم تشغّلها PromptQuorum على GPU، فقارنها بدفاتر Unsloth الحالية إذا رُفض أحد المعاملات. تمرّر الدروس القديمة `tokenizer=` أو `max_seq_length` إلى `SFTTrainer`؛ أما TRL الحالية فتستخدم `processing_class=` و`SFTConfig(max_length=...)`.",
           "يفعّل `SFTConfig` الدقة bf16 افتراضيًا عندما لا يُضبط fp16. على وحدات GPU التي لا تدعم bfloat16 مرّر `fp16=True, bf16=False`. يصدّر السطر الأخير ملف GGUF بصيغة Q4_K_M لاستخدامه في Ollama."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التأثير": "الأقل أكثر استقرارًا لكنه أبطأ في التعلّم"
           },
           {
-            "المعامل الفائق": "lora_r",
+            "المعامل الفائق": "r (lora_r)",
             "القيمة الموصى بها": "16",
             "النطاق النموذجي": "8 – 128",
             "التأثير": "الأعلى يمنح سعة أكبر ويستهلك ذاكرة أكثر"
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**التدريب على بيانات قليلة أو غير متسقة.** أضف أمثلة نظيفة حيث يخطئ النموذج بدل تكرار الأمثلة نفسها.",
           "**حلقات تدريب كثيرة جدًا.** يذكر دليل Unsloth أن أكثر من 3 حلقات يعطي عائدًا متناقصًا ويرفع خطر الإفراط في التكيّف في معظم مجموعات التعليمات.",
           "**غياب مجموعة تقييم محجوزة.** الدقة المقاسة على بيانات التدريب لا تدل على أداء المدخلات الجديدة.",
-          "**نسخ شيفرة واجهات قديمة.** `tokenizer=` أو `max_seq_length` في `SFTTrainer` و`lora_r` في `from_pretrained` من دروس قديمة؛ راجع جدول الإصدارات أولًا.",
+          "**نسخ شيفرة واجهات قديمة.** تمرّر الدروس القديمة `tokenizer=` أو `max_seq_length` إلى `SFTTrainer`؛ أما TRL الحالية فتستخدم `processing_class=` و`SFTConfig(max_length=...)`. راجع جدول الإصدارات أولًا.",
           "**عدم حفظ نقاط التحقق.** اضبط `output_dir` و`save_steps` في `SFTConfig` حتى لا يكلفك انهيار البرنامج ساعات من التدريب."
         ]
       },
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يمكنني توزيع نموذج مضبوط بـ LoRA؟",
-            "a": "يمكنك مشاركة أوزان المحوّل دون النموذج الأساسي، لكن المستخدمين يحتاجون النموذج الأساسي وينطبق الترخيصان. اقرأ ترخيص النموذج الأساسي أولًا: تستخدم نماذج Llama ترخيص المجتمع الخاص بـ Meta وله شروط، وتختلف عائلات النماذج الأخرى. وتذكر Unsloth لنفسها ترخيصًا مزدوجًا هو Apache 2.0 وAGPL-3.0؛ تحقق من الترخيص المنطبق على استخدامك."
+            "a": "يمكنك مشاركة أوزان المحوّل دون النموذج الأساسي، لكن المستخدمين يحتاجون النموذج الأساسي وينطبق الترخيصان. اقرأ ترخيص النموذج الأساسي أولًا: تستخدم نماذج Llama ترخيص المجتمع الخاص بـ Meta وله شروط، وتختلف عائلات النماذج الأخرى. وتذكر Unsloth أن حزمتها الأساسية بترخيص Apache 2.0 وأن بعض المكوّنات الاختيارية، مثل واجهة Unsloth Studio، بترخيص AGPL-3.0؛ تحقق من ترخيص كل مكوّن تستخدمه."
           },
           {
             "q": "كم يستغرق ضبط LoRA؟",
@@ -1893,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "هل يمكنني توزيع نموذج مضبوط بـ LoRA؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "يمكنك مشاركة أوزان المحوّل دون النموذج الأساسي، لكن المستخدمين يحتاجون النموذج الأساسي وينطبق الترخيصان. اقرأ ترخيص النموذج الأساسي أولًا: تستخدم نماذج Llama ترخيص المجتمع الخاص بـ Meta وله شروط، وتختلف عائلات النماذج الأخرى. وتذكر Unsloth لنفسها ترخيصًا مزدوجًا هو Apache 2.0 وAGPL-3.0؛ تحقق من الترخيص المنطبق على استخدامك."
+            "text": "يمكنك مشاركة أوزان المحوّل دون النموذج الأساسي، لكن المستخدمين يحتاجون النموذج الأساسي وينطبق الترخيصان. اقرأ ترخيص النموذج الأساسي أولًا: تستخدم نماذج Llama ترخيص المجتمع الخاص بـ Meta وله شروط، وتختلف عائلات النماذج الأخرى. وتذكر Unsloth أن حزمتها الأساسية بترخيص Apache 2.0 وأن بعض المكوّنات الاختيارية، مثل واجهة Unsloth Studio، بترخيص AGPL-3.0؛ تحقق من ترخيص كل مكوّن تستخدمه."
           }
         },
         {
@@ -2131,7 +2131,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quando fazer fine-tuning vs RAG?",
         "content": [
           "Matriz de decisão:",
-          "Antes de investir em fine-tuning com LoRA, verifique se um prompt melhor já resolve o problema: engenharia de prompts é mais rápida, reversível e independente do modelo. Para o framework completo de decisão, veja [engenharia de prompts vs fine-tuning](https://www.promptquorum.com/pt/prompt-engineering/prompt-engineering-vs-fine-tuning)."
+          "Antes de investir em fine-tuning com LoRA, verifique se um prompt melhor já resolve o problema: engenharia de prompts é mais rápida, reversível e independente do modelo. Para o framework completo de decisão, veja [engenharia de prompts vs fine-tuning](https://www.promptquorum.com/pt/prompt-engineering/prompt-engineering-vs-fine-tuning).",
+          "O fine-tuning é um caminho para manter um fluxo de programação produtivo offline. Para a configuração offline completa (modelo, IDE, cache de pacotes, espelho da documentação), veja [LLM de programação local sem internet](/pt/power-local-llm/local-coding-llm-without-internet)."
         ],
         "rows": [
           {
@@ -2188,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Configuração do Unsloth (6 passos)",
         "content": [
           "Instale com `pip install unsloth` (ou `uv pip install unsloth --torch-backend=auto`, conforme o README da Unsloth). A Unsloth afirma treinar até 2× mais rápido com 70% menos VRAM ([README da Unsloth](https://github.com/unslothai/unsloth)); a PromptQuorum não mediu isso.",
-          "O código usa a API atual do TRL (`SFTConfig`, `processing_class`, `max_length`) e as configurações LoRA do guia da Unsloth. A PromptQuorum não o executou em uma GPU; compare com os notebooks atuais da Unsloth se algum argumento for recusado. Tutoriais antigos passam `tokenizer=` ao `SFTTrainer` e `lora_r` ao `from_pretrained`; isso não corresponde mais às versões atuais.",
+          "O código usa a API atual do TRL (`SFTConfig`, `processing_class`, `max_length`) e as configurações LoRA do guia da Unsloth. A PromptQuorum não o executou em uma GPU; compare com os notebooks atuais da Unsloth se algum argumento for recusado. Tutoriais antigos passam `tokenizer=` ou `max_seq_length` ao `SFTTrainer`; o TRL atual usa `processing_class=` e `SFTConfig(max_length=...)`.",
           "O `SFTConfig` ativa bf16 por padrão quando fp16 não está definido. Em GPUs sem suporte a bfloat16, passe `fp16=True, bf16=False`. A última linha exporta um arquivo GGUF Q4_K_M para o Ollama."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -2205,7 +2206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Efeito": "Mais baixo é mais estável, mas aprende mais devagar"
           },
           {
-            "Hiperparâmetro": "lora_r",
+            "Hiperparâmetro": "r (lora_r)",
             "Valor recomendado": "16",
             "Faixa típica": "8 – 128",
             "Efeito": "Mais alto dá mais capacidade e usa mais memória"
@@ -2259,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Treinar com poucos dados ou dados inconsistentes.** Acrescente exemplos limpos onde o modelo errar em vez de repetir os mesmos.",
           "**Épocas demais.** Segundo o guia da Unsloth, mais de 3 épocas dão retornos decrescentes e aumentam o risco de overfitting na maioria dos conjuntos de instruções.",
           "**Sem conjunto de avaliação separado.** A precisão medida nos dados de treinamento não diz nada sobre entradas novas.",
-          "**Copiar código de API antigo.** `tokenizer=` ou `max_seq_length` no `SFTTrainer` e `lora_r` no `from_pretrained` vêm de tutoriais antigos; confira antes a tabela de versões.",
+          "**Copiar código de API antigo.** Tutoriais antigos passam `tokenizer=` ou `max_seq_length` ao `SFTTrainer`; o TRL atual usa `processing_class=` e `SFTConfig(max_length=...)`. Confira antes a tabela de versões.",
           "**Não salvar checkpoints.** Defina `output_dir` e `save_steps` no `SFTConfig` para que uma falha não custe horas de treinamento."
         ]
       },
@@ -2313,7 +2314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso distribuir um modelo com fine-tuning LoRA?",
-            "a": "Você pode compartilhar os pesos do adaptador sem o modelo base, mas os usuários precisam do modelo base e as duas licenças se aplicam. Leia antes a licença do modelo base: os modelos Llama usam a licença comunitária própria da Meta, com condições, e outras famílias diferem. A Unsloth declara para si uma licença dupla Apache 2.0 e AGPL-3.0; verifique qual vale para o seu uso."
+            "a": "Você pode compartilhar os pesos do adaptador sem o modelo base, mas os usuários precisam do modelo base e as duas licenças se aplicam. Leia antes a licença do modelo base: os modelos Llama usam a licença comunitária própria da Meta, com condições, e outras famílias diferem. A Unsloth declara que seu pacote principal usa Apache 2.0 e que alguns componentes opcionais, como a interface Unsloth Studio, usam AGPL-3.0; verifique a licença de cada componente que você usar."
           },
           {
             "q": "Quanto tempo leva o fine-tuning com LoRA?",
@@ -2326,7 +2327,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Leituras relacionadas",
         "items": [
           "[Criar LLMs locais personalizados](/pt/local-llms/create-custom-local-models) -- Fine-tuning vs pré-treinamento vs RAG.",
-          "[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) -- Quando usar RAG em vez de fine-tuning."
+          "[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) -- Quando usar RAG em vez de fine-tuning.",
+          "[Guia de engenharia de prompts](/pt/prompt-engineering) -- Otimize prompts para modelos com fine-tuning.",
+          "[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) -- como os formatos Q4_K_M e GGUF funcionam com modelos com fine-tuning.",
+          "[Engenharia de prompts para modelos locais](/pt/local-llms/prompt-engineering-for-local-models) -- otimize prompts antes do fine-tuning para estabelecer sua linha de base de precisão.",
+          "[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) -- requisitos de VRAM de GPU para treinamento LoRA em cada tamanho de modelo."
         ]
       },
       "sources": {
@@ -2507,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Posso distribuir um modelo com fine-tuning LoRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Você pode compartilhar os pesos do adaptador sem o modelo base, mas os usuários precisam do modelo base e as duas licenças se aplicam. Leia antes a licença do modelo base: os modelos Llama usam a licença comunitária própria da Meta, com condições, e outras famílias diferem. A Unsloth declara para si uma licença dupla Apache 2.0 e AGPL-3.0; verifique qual vale para o seu uso."
+            "text": "Você pode compartilhar os pesos do adaptador sem o modelo base, mas os usuários precisam do modelo base e as duas licenças se aplicam. Leia antes a licença do modelo base: os modelos Llama usam a licença comunitária própria da Meta, com condições, e outras famílias diferem. A Unsloth declara que seu pacote principal usa Apache 2.0 e que alguns componentes opcionais, como a interface Unsloth Studio, usam AGPL-3.0; verifique a licença de cada componente que você usar."
           }
         },
         {
@@ -2803,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fine-Tuning-Setup mit Unsloth",
         "content": [
           "Installation mit `pip install unsloth` (oder `uv pip install unsloth --torch-backend=auto`, laut Unsloth-README). Unsloth gibt an, bis zu 2× schneller mit 70 % weniger VRAM zu trainieren ([Unsloth-README](https://github.com/unslothai/unsloth)); PromptQuorum hat das nicht gemessen.",
-          "Der Code nutzt die aktuelle TRL-API (`SFTConfig`, `processing_class`, `max_length`) und die LoRA-Einstellungen aus der Unsloth-Anleitung. PromptQuorum hat ihn nicht auf einer GPU ausgeführt; vergleichen Sie ihn mit den aktuellen Unsloth-Notebooks, falls ein Argument abgelehnt wird. Ältere Tutorials übergeben `tokenizer=` an `SFTTrainer` und `lora_r` an `from_pretrained`; das passt nicht mehr zu aktuellen Versionen.",
+          "Der Code nutzt die aktuelle TRL-API (`SFTConfig`, `processing_class`, `max_length`) und die LoRA-Einstellungen aus der Unsloth-Anleitung. PromptQuorum hat ihn nicht auf einer GPU ausgeführt; vergleichen Sie ihn mit den aktuellen Unsloth-Notebooks, falls ein Argument abgelehnt wird. Ältere Tutorials übergeben `tokenizer=` oder `max_seq_length` an `SFTTrainer`; aktuelles TRL nutzt `processing_class=` und `SFTConfig(max_length=...)`.",
           "`SFTConfig` aktiviert bf16 standardmäßig, wenn fp16 nicht gesetzt ist. Auf GPUs ohne bfloat16-Unterstützung übergeben Sie `fp16=True, bf16=False`. Die letzte Zeile exportiert eine Q4_K_M-GGUF-Datei für Ollama."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -2820,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Effekt": "Niedriger ist stabiler, lernt aber langsamer"
           },
           {
-            "Hyperparameter": "lora_r",
+            "Hyperparameter": "r (lora_r)",
             "Empfohlener Wert": "16",
             "Typischer Bereich": "8 – 128",
             "Effekt": "Höher gibt mehr Kapazität und braucht mehr Speicher"
@@ -2874,7 +2879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Zu wenige oder inkonsistente Daten.** Ergänzen Sie saubere Beispiele dort, wo das Modell scheitert, statt dieselben zu wiederholen.",
           "**Zu viele Epochen.** Laut Unsloth-Anleitung bringen mehr als 3 Epochen bei den meisten Instruktionsdatensätzen abnehmenden Nutzen und erhöhen das Überanpassungsrisiko.",
           "**Kein zurückgehaltener Evaluationssatz.** Eine auf den Trainingsdaten gemessene Genauigkeit sagt nichts über neue Eingaben.",
-          "**Alten API-Code kopieren.** `tokenizer=` oder `max_seq_length` bei `SFTTrainer` und `lora_r` in `from_pretrained` stammen aus älteren Tutorials; prüfen Sie zuerst die Versionstabelle.",
+          "**Alten API-Code kopieren.** Ältere Tutorials übergeben `tokenizer=` oder `max_seq_length` an `SFTTrainer`; aktuelles TRL nutzt `processing_class=` und `SFTConfig(max_length=...)`. Prüfen Sie zuerst die Versionstabelle.",
           "**Keine gespeicherten Checkpoints.** Setzen Sie `output_dir` und `save_steps` in `SFTConfig`, damit ein Absturz nicht Stunden an Training kostet."
         ]
       },
@@ -2928,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Darf ich ein LoRA-feingetuntes Modell weitergeben?",
-            "a": "Sie können Adaptergewichte ohne das Basismodell teilen, aber Nutzer brauchen das Basismodell, und beide Lizenzen gelten. Lesen Sie zuerst die Lizenz des Basismodells: Llama-Modelle nutzen die eigene Community-Lizenz von Meta mit Bedingungen, andere Modellfamilien weichen ab. Unsloth nennt für sich eine Doppellizenz aus Apache 2.0 und AGPL-3.0; prüfen Sie, welche für Ihre Nutzung gilt."
+            "a": "Sie können Adaptergewichte ohne das Basismodell teilen, aber Nutzer brauchen das Basismodell, und beide Lizenzen gelten. Lesen Sie zuerst die Lizenz des Basismodells: Llama-Modelle nutzen die eigene Community-Lizenz von Meta mit Bedingungen, andere Modellfamilien weichen ab. Unsloth gibt an, dass das Kernpaket unter Apache 2.0 steht und einzelne optionale Komponenten wie die Unsloth-Studio-Oberfläche unter AGPL-3.0; prüfen Sie die Lizenz jeder Komponente, die Sie nutzen."
           },
           {
             "q": "Wie lange dauert LoRA-Fine-Tuning?",
@@ -3149,7 +3154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Darf ich ein LoRA-feingetuntes Modell weitergeben?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sie können Adaptergewichte ohne das Basismodell teilen, aber Nutzer brauchen das Basismodell, und beide Lizenzen gelten. Lesen Sie zuerst die Lizenz des Basismodells: Llama-Modelle nutzen die eigene Community-Lizenz von Meta mit Bedingungen, andere Modellfamilien weichen ab. Unsloth nennt für sich eine Doppellizenz aus Apache 2.0 und AGPL-3.0; prüfen Sie, welche für Ihre Nutzung gilt."
+            "text": "Sie können Adaptergewichte ohne das Basismodell teilen, aber Nutzer brauchen das Basismodell, und beide Lizenzen gelten. Lesen Sie zuerst die Lizenz des Basismodells: Llama-Modelle nutzen die eigene Community-Lizenz von Meta mit Bedingungen, andere Modellfamilien weichen ab. Unsloth gibt an, dass das Kernpaket unter Apache 2.0 steht und einzelne optionale Komponenten wie die Unsloth-Studio-Oberfläche unter AGPL-3.0; prüfen Sie die Lizenz jeder Komponente, die Sie nutzen."
           }
         },
         {
@@ -3445,7 +3450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Configuration du fine-tuning avec Unsloth",
         "content": [
           "Installez avec `pip install unsloth` (ou `uv pip install unsloth --torch-backend=auto`, selon le README d'Unsloth). Unsloth affirme entraîner jusqu'à 2× plus vite avec 70 % de VRAM en moins ([README d'Unsloth](https://github.com/unslothai/unsloth)) ; PromptQuorum ne l'a pas mesuré.",
-          "Le code utilise l'API TRL actuelle (`SFTConfig`, `processing_class`, `max_length`) et les réglages LoRA du guide d'Unsloth. PromptQuorum ne l'a pas exécuté sur un GPU : comparez-le aux notebooks actuels d'Unsloth si un argument est refusé. D'anciens tutoriels passent `tokenizer=` à `SFTTrainer` et `lora_r` à `from_pretrained` ; cela ne correspond plus aux versions actuelles.",
+          "Le code utilise l'API TRL actuelle (`SFTConfig`, `processing_class`, `max_length`) et les réglages LoRA du guide d'Unsloth. PromptQuorum ne l'a pas exécuté sur un GPU : comparez-le aux notebooks actuels d'Unsloth si un argument est refusé. D'anciens tutoriels passent `tokenizer=` ou `max_seq_length` à `SFTTrainer` ; le TRL actuel utilise `processing_class=` et `SFTConfig(max_length=...)`.",
           "`SFTConfig` active bf16 par défaut quand fp16 n'est pas défini. Sur les GPU sans bfloat16, passez `fp16=True, bf16=False`. La dernière ligne exporte un fichier GGUF Q4_K_M pour Ollama."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -3462,7 +3467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Effet": "Plus bas : plus stable, apprentissage plus lent"
           },
           {
-            "Hyperparamètre": "lora_r",
+            "Hyperparamètre": "r (lora_r)",
             "Valeur recommandée": "16",
             "Plage typique": "8 – 128",
             "Effet": "Plus haut : plus de capacité, plus de mémoire"
@@ -3516,7 +3521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Trop peu de données, ou des données incohérentes.** Ajoutez des exemples propres là où le modèle échoue au lieu de répéter les mêmes.",
           "**Trop d'époques.** Selon le guide d'Unsloth, plus de 3 époques apportent des gains décroissants et augmentent le risque de surapprentissage sur la plupart des jeux d'instructions.",
           "**Aucun jeu d'évaluation mis de côté.** Une précision mesurée sur les données d'entraînement ne dit rien des nouvelles entrées.",
-          "**Copier du code d'API ancien.** `tokenizer=` ou `max_seq_length` sur `SFTTrainer` et `lora_r` dans `from_pretrained` viennent d'anciens tutoriels ; consultez d'abord le tableau des versions.",
+          "**Copier du code d'API ancien.** D'anciens tutoriels passent `tokenizer=` ou `max_seq_length` à `SFTTrainer` ; le TRL actuel utilise `processing_class=` et `SFTConfig(max_length=...)`. Consultez d'abord le tableau des versions.",
           "**Aucun point de contrôle enregistré.** Définissez `output_dir` et `save_steps` dans `SFTConfig` pour qu'un plantage ne coûte pas des heures d'entraînement."
         ]
       },
@@ -3570,7 +3575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je distribuer un modèle affiné par LoRA ?",
-            "a": "Vous pouvez partager les poids d'adaptateur sans le modèle de base, mais les utilisateurs ont besoin du modèle de base et les deux licences s'appliquent. Lisez d'abord la licence du modèle de base : les modèles Llama relèvent de la licence communautaire de Meta, assortie de conditions, et d'autres familles diffèrent. Unsloth indique pour lui-même une double licence Apache 2.0 et AGPL-3.0 ; vérifiez laquelle s'applique à votre usage."
+            "a": "Vous pouvez partager les poids d'adaptateur sans le modèle de base, mais les utilisateurs ont besoin du modèle de base et les deux licences s'appliquent. Lisez d'abord la licence du modèle de base : les modèles Llama relèvent de la licence communautaire de Meta, assortie de conditions, et d'autres familles diffèrent. Unsloth indique que son paquet principal est sous Apache 2.0 et que certains composants optionnels, comme l'interface Unsloth Studio, sont sous AGPL-3.0 ; vérifiez la licence de chaque composant que vous utilisez."
           },
           {
             "q": "Combien de temps dure un fine-tuning LoRA ?",
@@ -3791,7 +3796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Puis-je distribuer un modèle affiné par LoRA ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vous pouvez partager les poids d'adaptateur sans le modèle de base, mais les utilisateurs ont besoin du modèle de base et les deux licences s'appliquent. Lisez d'abord la licence du modèle de base : les modèles Llama relèvent de la licence communautaire de Meta, assortie de conditions, et d'autres familles diffèrent. Unsloth indique pour lui-même une double licence Apache 2.0 et AGPL-3.0 ; vérifiez laquelle s'applique à votre usage."
+            "text": "Vous pouvez partager les poids d'adaptateur sans le modèle de base, mais les utilisateurs ont besoin du modèle de base et les deux licences s'appliquent. Lisez d'abord la licence du modèle de base : les modèles Llama relèvent de la licence communautaire de Meta, assortie de conditions, et d'autres familles diffèrent. Unsloth indique que son paquet principal est sous Apache 2.0 et que certains composants optionnels, comme l'interface Unsloth Studio, sont sous AGPL-3.0 ; vérifiez la licence de chaque composant que vous utilisez."
           }
         },
         {
@@ -4087,7 +4092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Unsloth でのファインチューニング設定",
         "content": [
           "インストールは`pip install unsloth`（またはUnsloth READMEにある`uv pip install unsloth --torch-backend=auto`）です。Unslothは最大2倍高速・VRAM70%減と説明しています（[Unsloth README](https://github.com/unslothai/unsloth)）。PromptQuorumはこれを測定していません。",
-          "コードは現行のTRL API（`SFTConfig`、`processing_class`、`max_length`）とUnslothのガイドのLoRA設定を使っています。PromptQuorumはGPUで実行していないため、引数が拒否された場合はUnslothの最新ノートブックと比較してください。古いチュートリアルは`SFTTrainer`に`tokenizer=`、`from_pretrained`に`lora_r`を渡しますが、現行バージョンとは合いません。",
+          "コードは現行のTRL API（`SFTConfig`、`processing_class`、`max_length`）とUnslothのガイドのLoRA設定を使っています。PromptQuorumはGPUで実行していないため、引数が拒否された場合はUnslothの最新ノートブックと比較してください。古いチュートリアルは`SFTTrainer`に`tokenizer=`や`max_seq_length`を渡しますが、現行のTRLは`processing_class=`と`SFTConfig(max_length=...)`を使います。",
           "`SFTConfig`はfp16未指定の場合、bf16を既定で有効にします。bfloat16に非対応のGPUでは`fp16=True, bf16=False`を渡してください。最後の行はOllama向けのQ4_K_M GGUFファイルを出力します。"
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -4104,7 +4109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "効果": "低いほど安定するが学習は遅い"
           },
           {
-            "ハイパーパラメータ": "lora_r",
+            "ハイパーパラメータ": "r (lora_r)",
             "推奨値": "16",
             "典型的な範囲": "8 – 128",
             "効果": "高いほど容量が増え、メモリも増える"
@@ -4158,7 +4163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**データが少ない、または一貫性がない。**同じ例を繰り返すのではなく、モデルが失敗する部分にきれいな例を足します。",
           "**エポックが多すぎる。**Unslothのガイドによると、多くの指示データセットでは3エポックを超えると効果が薄れ、過学習のリスクが上がります。",
           "**取り分けた評価セットがない。**学習データで測った精度は、新しい入力については何も示しません。",
-          "**古いAPIのコードをそのまま使う。**`SFTTrainer`の`tokenizer=`や`max_seq_length`、`from_pretrained`の`lora_r`は古いチュートリアル由来です。まずバージョン表を確認してください。",
+          "**古いAPIのコードをそのまま使う。**古いチュートリアルは`SFTTrainer`に`tokenizer=`や`max_seq_length`を渡しますが、現行のTRLは`processing_class=`と`SFTConfig(max_length=...)`を使います。まずバージョン表を確認してください。",
           "**チェックポイントを保存しない。**`SFTConfig`で`output_dir`と`save_steps`を設定し、クラッシュで何時間もの学習を失わないようにします。"
         ]
       },
@@ -4212,7 +4217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LoRAでファインチューニングしたモデルを配布できますか？",
-            "a": "アダプターの重みだけを共有することはできますが、利用者にはベースモデルが必要で、両方のライセンスが適用されます。まずベースモデルのライセンスを確認してください。LlamaモデルはMetaの独自のコミュニティライセンス（条件付き）で、他のモデルファミリーは異なります。UnslothはApache 2.0とAGPL-3.0のデュアルライセンスと表明しているため、ご利用に当てはまるほうを確認してください。"
+            "a": "アダプターの重みだけを共有することはできますが、利用者にはベースモデルが必要で、両方のライセンスが適用されます。まずベースモデルのライセンスを確認してください。LlamaモデルはMetaの独自のコミュニティライセンス（条件付き）で、他のモデルファミリーは異なります。Unslothは、コアパッケージはApache 2.0、Unsloth Studio UIなど一部のオプション部品はAGPL-3.0と表明しているため、使用する各部品のライセンスを確認してください。"
           },
           {
             "q": "LoRAのファインチューニングにはどのくらい時間がかかりますか？",
@@ -4433,7 +4438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "LoRAでファインチューニングしたモデルを配布できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "アダプターの重みだけを共有することはできますが、利用者にはベースモデルが必要で、両方のライセンスが適用されます。まずベースモデルのライセンスを確認してください。LlamaモデルはMetaの独自のコミュニティライセンス（条件付き）で、他のモデルファミリーは異なります。UnslothはApache 2.0とAGPL-3.0のデュアルライセンスと表明しているため、ご利用に当てはまるほうを確認してください。"
+            "text": "アダプターの重みだけを共有することはできますが、利用者にはベースモデルが必要で、両方のライセンスが適用されます。まずベースモデルのライセンスを確認してください。LlamaモデルはMetaの独自のコミュニティライセンス（条件付き）で、他のモデルファミリーは異なります。Unslothは、コアパッケージはApache 2.0、Unsloth Studio UIなど一部のオプション部品はAGPL-3.0と表明しているため、使用する各部品のライセンスを確認してください。"
           }
         },
         {
@@ -4729,7 +4734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Unsloth 微调设置",
         "content": [
           "用`pip install unsloth`安装（或按Unsloth README使用`uv pip install unsloth --torch-backend=auto`）。Unsloth称训练最多快2倍、显存减少70%（[Unsloth README](https://github.com/unslothai/unsloth)）；PromptQuorum未对此做基准测试。",
-          "代码使用当前的TRL API（`SFTConfig`、`processing_class`、`max_length`）和Unsloth指南中的LoRA设置。PromptQuorum没有在GPU上运行过它；如果某个参数被拒绝，请对照Unsloth最新的notebook。较旧的教程把`tokenizer=`传给`SFTTrainer`、把`lora_r`传给`from_pretrained`，这与当前版本已不一致。",
+          "代码使用当前的TRL API（`SFTConfig`、`processing_class`、`max_length`）和Unsloth指南中的LoRA设置。PromptQuorum没有在GPU上运行过它；如果某个参数被拒绝，请对照Unsloth最新的notebook。较旧的教程把`tokenizer=`或`max_seq_length`传给`SFTTrainer`；当前的TRL使用`processing_class=`和`SFTConfig(max_length=...)`。",
           "未设置fp16时，`SFTConfig`默认启用bf16。在不支持bfloat16的GPU上，请传入`fp16=True, bf16=False`。最后一行导出供Ollama使用的Q4_K_M GGUF文件。"
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -4746,7 +4751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "效果": "越低越稳定，但学习越慢"
           },
           {
-            "超参数": "lora_r",
+            "超参数": "r (lora_r)",
             "推荐值": "16",
             "典型范围": "8 – 128",
             "效果": "越高容量越大，占用内存越多"
@@ -4800,7 +4805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**数据太少或不一致。**在模型出错的地方补充干净样本，而不是重复相同的样本。",
           "**epoch过多。**Unsloth指南指出，对大多数指令数据集，超过3个epoch收益递减并增加过拟合风险。",
           "**没有留出评估集。**在训练数据上测得的准确率无法说明模型对新输入的表现。",
-          "**照搬旧API代码。**`SFTTrainer`上的`tokenizer=`或`max_seq_length`，以及`from_pretrained`中的`lora_r`来自旧教程；请先查看版本表。",
+          "**照搬旧API代码。**较旧的教程把`tokenizer=`或`max_seq_length`传给`SFTTrainer`；当前的TRL使用`processing_class=`和`SFTConfig(max_length=...)`。请先查看版本表。",
           "**没有保存检查点。**在`SFTConfig`中设置`output_dir`和`save_steps`，避免崩溃后损失数小时的训练。"
         ]
       },
@@ -4854,7 +4859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "可以分发LoRA微调后的模型吗？",
-            "a": "可以单独分享适配器权重而不含基础模型，但用户需要基础模型，且两份许可证都适用。请先阅读基础模型的许可证：Llama模型使用Meta自己的社区许可证并附带条件，其他模型系列各不相同。Unsloth声明自身采用Apache 2.0和AGPL-3.0双重许可；请确认哪一个适用于你的使用方式。"
+            "a": "可以单独分享适配器权重而不含基础模型，但用户需要基础模型，且两份许可证都适用。请先阅读基础模型的许可证：Llama模型使用Meta自己的社区许可证并附带条件，其他模型系列各不相同。Unsloth声明其核心包采用Apache 2.0，而Unsloth Studio界面等部分可选组件采用AGPL-3.0；请确认你所使用的每个组件的许可证。"
           },
           {
             "q": "LoRA微调需要多长时间？",
@@ -5075,7 +5080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "可以分发LoRA微调后的模型吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以单独分享适配器权重而不含基础模型，但用户需要基础模型，且两份许可证都适用。请先阅读基础模型的许可证：Llama模型使用Meta自己的社区许可证并附带条件，其他模型系列各不相同。Unsloth声明自身采用Apache 2.0和AGPL-3.0双重许可；请确认哪一个适用于你的使用方式。"
+            "text": "可以单独分享适配器权重而不含基础模型，但用户需要基础模型，且两份许可证都适用。请先阅读基础模型的许可证：Llama模型使用Meta自己的社区许可证并附带条件，其他模型系列各不相同。Unsloth声明其核心包采用Apache 2.0，而Unsloth Studio界面等部分可选组件采用AGPL-3.0；请确认你所使用的每个组件的许可证。"
           }
         },
         {
@@ -5371,7 +5376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Unsloth를 사용한 파인튜닝 설정",
         "content": [
           "`pip install unsloth`로 설치합니다(또는 Unsloth README에 따라 `uv pip install unsloth --torch-backend=auto`). Unsloth는 최대 2배 빠르고 VRAM을 70% 적게 쓴다고 밝힙니다([Unsloth README](https://github.com/unslothai/unsloth)). PromptQuorum은 이를 벤치마크하지 않았습니다.",
-          "코드는 현재 TRL API(`SFTConfig`, `processing_class`, `max_length`)와 Unsloth 가이드의 LoRA 설정을 사용합니다. PromptQuorum은 GPU에서 실행해 보지 않았으므로 인자가 거부되면 Unsloth의 최신 노트북과 비교하십시오. 오래된 튜토리얼은 `SFTTrainer`에 `tokenizer=`를, `from_pretrained`에 `lora_r`를 전달하는데 현재 버전과 맞지 않습니다.",
+          "코드는 현재 TRL API(`SFTConfig`, `processing_class`, `max_length`)와 Unsloth 가이드의 LoRA 설정을 사용합니다. PromptQuorum은 GPU에서 실행해 보지 않았으므로 인자가 거부되면 Unsloth의 최신 노트북과 비교하십시오. 오래된 튜토리얼은 `SFTTrainer`에 `tokenizer=`나 `max_seq_length`를 전달하지만, 현재 TRL은 `processing_class=`와 `SFTConfig(max_length=...)`를 사용합니다.",
           "`SFTConfig`는 fp16을 지정하지 않으면 bf16을 기본으로 켭니다. bfloat16을 지원하지 않는 GPU에서는 `fp16=True, bf16=False`를 전달하십시오. 마지막 줄은 Ollama용 Q4_K_M GGUF 파일을 내보냅니다."
         ],
         "codeBlock": "from unsloth import FastLanguageModel  # import before trl\nfrom datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\n# QLoRA: load the base model in 4-bit\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name=\"unsloth/Llama-3.1-8B-Instruct-bnb-4bit\",\n    max_seq_length=2048,\n    load_in_4bit=True,\n)\n\n# Attach LoRA adapters (settings from Unsloth's LoRA guide)\nmodel = FastLanguageModel.get_peft_model(\n    model,\n    r=16,\n    target_modules=[\"q_proj\", \"k_proj\", \"v_proj\", \"o_proj\",\n                    \"gate_proj\", \"up_proj\", \"down_proj\"],\n    lora_alpha=16,\n    lora_dropout=0,\n    bias=\"none\",\n    use_gradient_checkpointing=\"unsloth\",\n    random_state=3407,\n)\n\n# training.jsonl: one {\"messages\": [...]} conversation per line\ndataset = load_dataset(\"json\", data_files=\"training.jsonl\", split=\"train\")\n\ntrainer = SFTTrainer(\n    model=model,\n    processing_class=tokenizer,\n    train_dataset=dataset,\n    args=SFTConfig(\n        output_dir=\"outputs\",\n        max_length=2048,\n        per_device_train_batch_size=2,\n        gradient_accumulation_steps=8,\n        num_train_epochs=3,\n        learning_rate=2e-4,\n        logging_steps=10,\n        optim=\"adamw_8bit\",\n        seed=3407,\n    ),\n)\ntrainer.train()\n\n# Save the adapter, then export a Q4_K_M GGUF file for Ollama / llama.cpp\nmodel.save_pretrained(\"lora_adapter\")\ntokenizer.save_pretrained(\"lora_adapter\")\nmodel.save_pretrained_gguf(\"gguf_model\", tokenizer, quantization_method=\"q4_k_m\")",
@@ -5388,7 +5393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Effect": "낮을수록 안정적이지만 학습이 느림"
           },
           {
-            "Hyperparameter": "lora_r",
+            "Hyperparameter": "r (lora_r)",
             "Recommended Value": "16",
             "Typical Range": "8 – 128",
             "Effect": "높을수록 용량이 커지고 메모리를 더 씀"
@@ -5442,7 +5447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**데이터가 너무 적거나 일관성이 없음.** 같은 예시를 반복하지 말고 모델이 틀리는 부분에 깨끗한 예시를 추가하십시오.",
           "**에폭이 너무 많음.** Unsloth 가이드에 따르면 대부분의 지시 데이터셋에서 3 에폭을 넘기면 효과가 줄고 과적합 위험이 커집니다.",
           "**따로 떼어 둔 평가 세트가 없음.** 학습 데이터로 잰 정확도는 새로운 입력에 대해 아무것도 알려 주지 않습니다.",
-          "**오래된 API 코드를 그대로 복사함.** `SFTTrainer`의 `tokenizer=`나 `max_seq_length`, `from_pretrained`의 `lora_r`는 오래된 튜토리얼에서 온 것입니다. 먼저 버전 표를 확인하십시오.",
+          "**오래된 API 코드를 그대로 복사함.** 오래된 튜토리얼은 `SFTTrainer`에 `tokenizer=`나 `max_seq_length`를 전달하지만, 현재 TRL은 `processing_class=`와 `SFTConfig(max_length=...)`를 사용합니다. 먼저 버전 표를 확인하십시오.",
           "**체크포인트를 저장하지 않음.** `SFTConfig`에 `output_dir`와 `save_steps`를 설정해 충돌로 몇 시간의 학습을 잃지 않도록 하십시오."
         ]
       },
@@ -5496,7 +5501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LoRA로 파인튜닝한 모델을 배포할 수 있습니까?",
-            "a": "어댑터 가중치만 따로 공유할 수 있지만, 사용자에게는 기본 모델이 필요하고 두 라이선스가 모두 적용됩니다. 먼저 기본 모델의 라이선스를 읽으십시오. Llama 모델은 조건이 붙은 Meta의 자체 커뮤니티 라이선스를 쓰며 다른 모델 계열은 다릅니다. Unsloth는 자체적으로 Apache 2.0과 AGPL-3.0 이중 라이선스를 밝히므로 사용 방식에 어느 쪽이 적용되는지 확인하십시오."
+            "a": "어댑터 가중치만 따로 공유할 수 있지만, 사용자에게는 기본 모델이 필요하고 두 라이선스가 모두 적용됩니다. 먼저 기본 모델의 라이선스를 읽으십시오. Llama 모델은 조건이 붙은 Meta의 자체 커뮤니티 라이선스를 쓰며 다른 모델 계열은 다릅니다. Unsloth는 핵심 패키지는 Apache 2.0이고 Unsloth Studio UI 같은 일부 선택 구성 요소는 AGPL-3.0이라고 밝히므로, 사용하는 각 구성 요소의 라이선스를 확인하십시오."
           },
           {
             "q": "LoRA 파인튜닝에는 시간이 얼마나 걸립니까?",
@@ -5717,7 +5722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "LoRA로 파인튜닝한 모델을 배포할 수 있습니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "어댑터 가중치만 따로 공유할 수 있지만, 사용자에게는 기본 모델이 필요하고 두 라이선스가 모두 적용됩니다. 먼저 기본 모델의 라이선스를 읽으십시오. Llama 모델은 조건이 붙은 Meta의 자체 커뮤니티 라이선스를 쓰며 다른 모델 계열은 다릅니다. Unsloth는 자체적으로 Apache 2.0과 AGPL-3.0 이중 라이선스를 밝히므로 사용 방식에 어느 쪽이 적용되는지 확인하십시오."
+            "text": "어댑터 가중치만 따로 공유할 수 있지만, 사용자에게는 기본 모델이 필요하고 두 라이선스가 모두 적용됩니다. 먼저 기본 모델의 라이선스를 읽으십시오. Llama 모델은 조건이 붙은 Meta의 자체 커뮤니티 라이선스를 쓰며 다른 모델 계열은 다릅니다. Unsloth는 핵심 패키지는 Apache 2.0이고 Unsloth Studio UI 같은 일부 선택 구성 요소는 AGPL-3.0이라고 밝히므로, 사용하는 각 구성 요소의 라이선스를 확인하십시오."
           }
         },
         {
