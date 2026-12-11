@@ -10,6 +10,7 @@ import sharp from 'sharp'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 const ALL = [
+  ['sglang-vs-vllm-local-serving', 'sglang-vs-vllm-local-serving-overview-hero', 'prompt-bites'],
   ['local-llm-raspberry-pi-5', 'local-llm-raspberry-pi-5-overview-hero', 'prompt-bites'],
   ['best-egpu-ollama-macbook', 'best-egpu-ollama-macbook-overview-hero', 'prompt-bites'],
   ['best-budget-ai-laptop-under-1000', 'best-budget-ai-laptop-under-1000-overview-hero', 'prompt-bites'],
