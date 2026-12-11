@@ -61882,5 +61882,55 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "afeb04c7-e168-48ce-8742-495b3399bb7a",
+    "slug": "/local-llms/fine-tuning-local-llms-lora",
+    "date": "2026-12-11T19:07:02.824Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "Unsloth states a dual licence of Apache 2.0 and AGPL-3.0",
+        "new": "Unsloth states core package Apache 2.0, some optional components AGPL-3.0"
+      }
+    ],
+    "reason": "Review fix: Unsloth licence FAQ corrected (core Apache 2.0, optional components AGPL-3.0)",
+    "queries": [
+      "llm fine tuning",
+      "lora local"
+    ],
+    "baseline": {
+      "position": 13.68,
+      "impressions": 1500,
+      "clicks": 6,
+      "ctr": 0.004,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "564f5786-663a-4f58-9597-6d80f313c9a9",
+    "slug": "/local-llms/local-ai-agents-langgraph-ollama",
+    "date": "2026-12-11T19:07:02.939Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "Why does my agent forget earlier steps? (no 64000 advice)",
+        "new": "Same FAQ plus Ollama docs advice of at least 64000 tokens"
+      }
+    ],
+    "reason": "Review fix: context-window FAQ adds Ollama advice of at least 64000 tokens for agents",
+    "queries": [
+      "langgraph ollama",
+      "langchain ollama agent"
+    ],
+    "baseline": {
+      "position": 20.58,
+      "impressions": 347,
+      "clicks": 3,
+      "ctr": 0.008645533141210375,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
