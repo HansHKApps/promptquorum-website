@@ -205,6 +205,8 @@ export interface Programme {
     startedAt: string
     completedAt?: string
   }
+  /** online verification switch on the results screen; absent = on */
+  registerOnline?: boolean
   certificate?: { id: string; learnerName: string; issuedAt: string; /** registered for online verification: the sequential number */ number?: number }
 }
 
