@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // per github.com/exo-explore README: no fixed per-device minimum — only requirement is enough combined memory across the cluster to fit the model; heterogeneous clusters can include CPU-only/integrated-GPU devices, verified 2026-09-13
-  stars: 47260, // github.com/exo-explore/exo, verified via GitHub API 2026-09-05
+  stars: 48767, // github.com/exo-explore/exo, verified via GitHub API 2026-12-11
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['serve'],
@@ -40,6 +40,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, appleSilicon: true, cpuInference: true, distributed: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-13', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-11-06', // GitHub API (latest release or push, whichever is newer), read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/exo-explore/exo',
 }
