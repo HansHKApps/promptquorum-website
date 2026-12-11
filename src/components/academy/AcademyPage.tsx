@@ -17,6 +17,8 @@ import { TERMS } from '@/lib/terms/content'
 import { OpenAcademyButton } from './OpenAcademyButton'
 import { AcademyReport } from './AcademyReport'
 import { ACADEMY_COPY } from './copy'
+import { VideoBlock } from '@/components/VideoBlock'
+import { ACADEMY_VIDEOS, videoObjects } from '@/data/site-videos'
 
 const SITE = 'https://www.promptquorum.com'
 const localizedPath = (lang: AcademyLang) => (lang === 'en' ? ACADEMY_PATH : `/${lang}${ACADEMY_PATH}`)
@@ -100,6 +102,8 @@ export async function AcademyPage({ lang }: { lang: AcademyLang }) {
         </div>
       </section>
 
+      <VideoBlock videos={ACADEMY_VIDEOS} lang={lang} className="mx-auto w-full max-w-[1180px] px-5 pt-12 sm:px-8" />
+
       <section aria-labelledby="academy-how" className="mx-auto w-full max-w-[1180px] px-5 py-12 sm:px-8">
         <h2 id="academy-how" className="text-2xl font-bold tracking-tight">
           {tx.howTitle}
@@ -126,6 +130,9 @@ export async function AcademyPage({ lang }: { lang: AcademyLang }) {
         </p>
       </section>
       <AcademyReport lang={lang} report={report} />
+      {videoObjects(ACADEMY_VIDEOS, 'the PromptQuorum Academy').map((v) => (
+        <script key={v.contentUrl} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
+      ))}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
