@@ -227,6 +227,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'pocketbot':                               'pocketbot',
   'chocky':                                  'chocky',
   'diffusionbear':                           'diffusionbear',
+  'phosphene':                               'phosphene',
   'amical':                                  'amical',
   'argos-translate':                         'argos-translate',
   'linguister':                              'linguister',

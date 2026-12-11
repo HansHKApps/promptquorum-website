@@ -2014,6 +2014,11 @@
     "urlSlug": "diffusionbear-review",
     "url": "/power-local-llm/diffusionbear-review"
   },
+  "phosphene": {
+    "cluster": "power-local-llm",
+    "urlSlug": "phosphene-review",
+    "url": "/power-local-llm/phosphene-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",

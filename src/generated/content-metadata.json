@@ -6404,7 +6404,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 441 listed projects."
+          "title": "The 14 categories of the directory, covering 442 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11216,6 +11216,24 @@
       "dateModified": "2026-12-07",
       "lastFactChecked": null,
       "publishDate": "2026-12-07",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "phosphene-review": {
+      "dateModified": "2026-12-11",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-11",
       "hasSections": true,
       "langs": [
         "en",

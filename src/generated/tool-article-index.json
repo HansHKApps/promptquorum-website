@@ -12208,7 +12208,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 114,
+    "totalCount": 115,
     "capped": true
   },
   "Sokuji": {
@@ -14874,7 +14874,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 303,
+    "totalCount": 304,
     "capped": true
   },
   "Qdrant": {
@@ -17215,6 +17215,28 @@
         "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
         "url": "/power-local-llm/diffusionbear-review",
         "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Phosphene": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "phosphene-review",
+        "title": "Phosphene Review: Free Local AI Video Generator for Apple Silicon Macs",
+        "url": "/power-local-llm/phosphene-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
