@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "Warning: if you set `OLLAMA_HOST=0.0.0.0` or otherwise expose the port, anyone who can reach it can use your model. Ollama has no built-in authentication; use a firewall or an authenticating reverse proxy and treat other local servers the same unless their docs say otherwise."
+            "text": "Warning: if you set `OLLAMA_HOST=0.0.0.0` or otherwise expose the port, anyone who can reach it can use your model. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)); use a firewall or an authenticating reverse proxy and treat other local servers the same unless their docs say otherwise."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is it safe to expose my local model server to the network?",
-            "a": "Not without protection. Ollama has no built-in authentication, and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+            "a": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
           }
         ]
       },
@@ -339,6 +339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
+          "[Ollama API authentication](https://docs.ollama.com/api/authentication) — API authentication — the local API needs no authentication.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE and parameter defaults (checked against Ollama v0.40.22, released 2026-12-05).",
           "[Ollama context length](https://docs.ollama.com/context-length) — default context by VRAM and how to change it.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — the `format` field and the schema tips.",
@@ -510,7 +511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Is it safe to expose my local model server to the network?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not without protection. Ollama has no built-in authentication, and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+            "text": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
           }
         }
       ]
@@ -742,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "Warnung: Wenn Sie `OLLAMA_HOST=0.0.0.0` setzen oder den Port anderweitig freigeben, kann jeder, der ihn erreicht, Ihr Modell nutzen. Ollama hat keine eingebaute Authentifizierung; nutzen Sie eine Firewall oder einen authentifizierenden Reverse-Proxy und behandeln Sie andere lokale Server genauso, sofern deren Doku nichts anderes sagt."
+            "text": "Warnung: Wenn Sie `OLLAMA_HOST=0.0.0.0` setzen oder den Port anderweitig freigeben, kann jeder, der ihn erreicht, Ihr Modell nutzen. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)); nutzen Sie eine Firewall oder einen authentifizierenden Reverse-Proxy und behandeln Sie andere lokale Server genauso, sofern deren Doku nichts anderes sagt."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -862,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist es sicher, meinen lokalen Modellserver im Netzwerk freizugeben?",
-            "a": "Nicht ohne Schutz. Ollama hat keine eingebaute Authentifizierung, und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+            "a": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
           }
         ]
       },
@@ -882,6 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
+          "[Ollama: API-Authentifizierung](https://docs.ollama.com/api/authentication) — API-Authentifizierung — die lokale API braucht keine Authentifizierung.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE und Parameter-Standardwerte (geprüft gegen Ollama v0.40.22, veröffentlicht am 2026-12-05).",
           "[Ollama context length](https://docs.ollama.com/context-length) — Standardkontext nach VRAM und wie man ihn ändert.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — das `format`-Feld und die Schema-Hinweise.",
@@ -1053,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Ist es sicher, meinen lokalen Modellserver im Netzwerk freizugeben?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nicht ohne Schutz. Ollama hat keine eingebaute Authentifizierung, und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+            "text": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
           }
         }
       ]
@@ -1285,7 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "Avertissement : si vous définissez `OLLAMA_HOST=0.0.0.0` ou exposez le port autrement, toute personne qui l’atteint peut utiliser votre modèle. Ollama n’a pas d’authentification intégrée ; utilisez un pare-feu ou un reverse proxy authentifiant, et traitez les autres serveurs locaux de la même façon sauf indication contraire de leur documentation."
+            "text": "Avertissement : si vous définissez `OLLAMA_HOST=0.0.0.0` ou exposez le port autrement, toute personne qui l’atteint peut utiliser votre modèle. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)) ; utilisez un pare-feu ou un reverse proxy authentifiant, et traitez les autres serveurs locaux de la même façon sauf indication contraire de leur documentation."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -1405,7 +1407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Est-il sûr d’exposer mon serveur de modèle local au réseau ?",
-            "a": "Pas sans protection. Ollama n’a pas d’authentification intégrée, et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+            "a": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
           }
         ]
       },
@@ -1425,6 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
+          "[Ollama : authentification de l’API](https://docs.ollama.com/api/authentication) — authentification de l’API — l’API locale n’exige pas d’authentification.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE et valeurs par défaut des paramètres (vérifié avec Ollama v0.40.22, publié le 2026-12-05).",
           "[Ollama context length](https://docs.ollama.com/context-length) — contexte par défaut selon la VRAM et comment le modifier.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — le champ `format` et les conseils sur les schémas.",
@@ -1596,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Est-il sûr d’exposer mon serveur de modèle local au réseau ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pas sans protection. Ollama n’a pas d’authentification intégrée, et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+            "text": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
           }
         }
       ]
@@ -1828,7 +1831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "Advertencia: si configuras `OLLAMA_HOST=0.0.0.0` o expones el puerto de otra forma, cualquiera que lo alcance puede usar tu modelo. Ollama no tiene autenticación integrada; usa un cortafuegos o un proxy inverso con autenticación y trata igual a otros servidores locales salvo que su documentación diga otra cosa."
+            "text": "Advertencia: si configuras `OLLAMA_HOST=0.0.0.0` o expones el puerto de otra forma, cualquiera que lo alcance puede usar tu modelo. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)); usa un cortafuegos o un proxy inverso con autenticación y trata igual a otros servidores locales salvo que su documentación diga otra cosa."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -1948,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Es seguro exponer mi servidor de modelos local a la red?",
-            "a": "No sin protección. Ollama no tiene autenticación integrada, y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+            "a": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
           }
         ]
       },
@@ -1968,6 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
+          "[Ollama: autenticación de la API](https://docs.ollama.com/api/authentication) — autenticación de la API — la API local no requiere autenticación.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE y valores por defecto de parámetros (verificado con Ollama v0.40.22, publicado el 2026-12-05).",
           "[Ollama context length](https://docs.ollama.com/context-length) — contexto por defecto según VRAM y cómo cambiarlo.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — el campo `format` y los consejos sobre esquemas.",
@@ -2139,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Es seguro exponer mi servidor de modelos local a la red?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No sin protección. Ollama no tiene autenticación integrada, y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+            "text": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
           }
         }
       ]
@@ -2371,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "Aviso: se você definir `OLLAMA_HOST=0.0.0.0` ou expuser a porta de outra forma, qualquer pessoa que a alcance poderá usar seu modelo. O Ollama não tem autenticação integrada; use firewall ou um proxy reverso com autenticação e trate outros servidores locais do mesmo modo, salvo se a documentação deles disser o contrário."
+            "text": "Aviso: se você definir `OLLAMA_HOST=0.0.0.0` ou expuser a porta de outra forma, qualquer pessoa que a alcance poderá usar seu modelo. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)); use firewall ou um proxy reverso com autenticação e trate outros servidores locais do mesmo modo, salvo se a documentação deles disser o contrário."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -2491,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "É seguro expor meu servidor de modelo local à rede?",
-            "a": "Não sem proteção. O Ollama não tem autenticação integrada, e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+            "a": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
           }
         ]
       },
@@ -2511,6 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
+          "[Ollama: autenticação da API](https://docs.ollama.com/api/authentication) — autenticação da API — a API local não exige autenticação.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE e padrões de parâmetros (verificado com o Ollama v0.40.22, lançado em 2026-12-05).",
           "[Ollama context length](https://docs.ollama.com/context-length) — contexto padrão por VRAM e como alterá-lo.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — o campo `format` e as dicas sobre esquemas.",
@@ -2682,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "É seguro expor meu servidor de modelo local à rede?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Não sem proteção. O Ollama não tem autenticação integrada, e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+            "text": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
           }
         }
       ]
@@ -2914,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "تحذير: إذا ضبطت `OLLAMA_HOST=0.0.0.0` أو عرّضت المنفذ بأي طريقة أخرى، فيمكن لأي شخص يصل إليه استخدام نموذجك. لا يملك Ollama مصادقة مدمجة؛ استخدم جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة، وعامل الخوادم المحلية الأخرى بالطريقة نفسها ما لم تقل وثائقها خلاف ذلك."
+            "text": "تحذير: إذا ضبطت `OLLAMA_HOST=0.0.0.0` أو عرّضت المنفذ بأي طريقة أخرى، فيمكن لأي شخص يصل إليه استخدام نموذجك. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))؛ استخدم جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة، وعامل الخوادم المحلية الأخرى بالطريقة نفسها ما لم تقل وثائقها خلاف ذلك."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -3034,7 +3039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل من الآمن عرض خادم النموذج المحلي على الشبكة؟",
-            "a": "ليس دون حماية. لا يملك Ollama مصادقة مدمجة، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+            "a": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
           }
         ]
       },
@@ -3054,6 +3059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
+          "[Ollama: مصادقة الواجهة](https://docs.ollama.com/api/authentication) — مصادقة واجهة البرمجة — الواجهة المحلية لا تتطلب مصادقة.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM وTEMPLATE والقيم الافتراضية للمعاملات (تم التحقق مقابل Ollama v0.40.22 الصادر في 2026-12-05).",
           "[Ollama context length](https://docs.ollama.com/context-length) — السياق الافتراضي بحسب VRAM وكيفية تغييره.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — حقل `format` ونصائح المخططات.",
@@ -3225,7 +3231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "هل من الآمن عرض خادم النموذج المحلي على الشبكة؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ليس دون حماية. لا يملك Ollama مصادقة مدمجة، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+            "text": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
           }
         }
       ]
@@ -3457,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "警告：`OLLAMA_HOST=0.0.0.0`を設定するなどしてポートを公開すると、到達できる誰もがモデルを使えます。Ollamaには組み込みの認証がありません。ファイアウォールか認証付きリバースプロキシを使い、他のローカルサーバーも、ドキュメントに別の記載がない限り同様に扱ってください。"
+            "text": "警告：`OLLAMA_HOST=0.0.0.0`を設定するなどしてポートを公開すると、到達できる誰もがモデルを使えます。OllamaのローカルAPIは認証を要求しません（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）。ファイアウォールか認証付きリバースプロキシを使い、他のローカルサーバーも、ドキュメントに別の記載がない限り同様に扱ってください。"
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -3577,7 +3583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ローカルモデルサーバーをネットワークに公開しても安全ですか？",
-            "a": "保護なしでは安全ではありません。Ollamaには組み込みの認証がなく、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+            "a": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
           }
         ]
       },
@@ -3597,6 +3603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
+          "[Ollama: API認証](https://docs.ollama.com/api/authentication) — API認証 — ローカルAPIは認証を要求しません。",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM、TEMPLATE、パラメータ既定値（Ollama v0.40.22、2026-12-05公開で確認）。",
           "[Ollama context length](https://docs.ollama.com/context-length) — VRAM別の既定コンテキストと変更方法。",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — `format`フィールドとスキーマのヒント。",
@@ -3768,7 +3775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "ローカルモデルサーバーをネットワークに公開しても安全ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "保護なしでは安全ではありません。Ollamaには組み込みの認証がなく、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+            "text": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
           }
         }
       ]
@@ -4000,7 +4007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "警告：如果设置`OLLAMA_HOST=0.0.0.0`或以其他方式暴露端口，任何能访问该端口的人都可以使用你的模型。Ollama没有内置认证；请使用防火墙或带认证的反向代理，并对其他本地服务器同样处理，除非其文档另有说明。"
+            "text": "警告：如果设置`OLLAMA_HOST=0.0.0.0`或以其他方式暴露端口，任何能访问该端口的人都可以使用你的模型。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)）；请使用防火墙或带认证的反向代理，并对其他本地服务器同样处理，除非其文档另有说明。"
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -4120,7 +4127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "把本地模型服务器暴露到网络安全吗？",
-            "a": "没有保护就不安全。Ollama没有内置认证，绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+            "a": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
           }
         ]
       },
@@ -4140,6 +4147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
+          "[Ollama：API认证](https://docs.ollama.com/api/authentication) — API认证 — 本地API不要求认证。",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM、TEMPLATE和参数默认值（对照2026-12-05发布的Ollama v0.40.22核对）。",
           "[Ollama context length](https://docs.ollama.com/context-length) — 按显存划分的默认上下文及修改方法。",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — `format`字段与schema建议。",
@@ -4311,7 +4319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "把本地模型服务器暴露到网络安全吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "没有保护就不安全。Ollama没有内置认证，绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+            "text": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
           }
         }
       ]
@@ -4543,7 +4551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "⚠️",
-            "text": "경고: `OLLAMA_HOST=0.0.0.0`을 설정하거나 다른 방식으로 포트를 노출하면, 접속할 수 있는 누구나 모델을 사용할 수 있습니다. Ollama에는 내장 인증이 없습니다. 방화벽이나 인증이 있는 리버스 프록시를 사용하고, 다른 로컬 서버도 문서에 달리 적혀 있지 않은 한 같게 취급하세요."
+            "text": "경고: `OLLAMA_HOST=0.0.0.0`을 설정하거나 다른 방식으로 포트를 노출하면, 접속할 수 있는 누구나 모델을 사용할 수 있습니다. Ollama의 로컬 API는 인증을 요구하지 않습니다([Ollama 문서](https://docs.ollama.com/api/authentication)). 방화벽이나 인증이 있는 리버스 프록시를 사용하고, 다른 로컬 서버도 문서에 달리 적혀 있지 않은 한 같게 취급하세요."
           }
         ],
         "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
@@ -4663,7 +4671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "로컬 모델 서버를 네트워크에 공개해도 안전한가요?",
-            "a": "보호 없이는 안전하지 않습니다. Ollama에는 내장 인증이 없고, 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+            "a": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
           }
         ]
       },
@@ -4683,6 +4691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
+          "[Ollama: API 인증](https://docs.ollama.com/api/authentication) — API 인증 — 로컬 API는 인증을 요구하지 않습니다.",
           "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE, 파라미터 기본값(2026-12-05 출시된 Ollama v0.40.22 기준으로 확인).",
           "[Ollama context length](https://docs.ollama.com/context-length) — VRAM별 기본 컨텍스트와 변경 방법.",
           "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — `format` 필드와 스키마 팁.",
@@ -4854,7 +4863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "로컬 모델 서버를 네트워크에 공개해도 안전한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "보호 없이는 안전하지 않습니다. Ollama에는 내장 인증이 없고, 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+            "text": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
           }
         }
       ]
