@@ -1,10 +1,15 @@
 {
   "created": "2026-12-11",
-  "seed": 11,
+  "wave2Created": "2026-12-11",
+  "seed": [
+    11,
+    23
+  ],
   "minImpr28d": 2000,
   "rule": "Edit every page of the EDIT group (all 9 locales); do not touch any page of the HOLD group until the 84-day check is done. Compare edit vs hold at T+28, T+56, T+84 against the 28 days before the edit.",
   "pairs": [
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/exo-review",
       "hold": "/power-local-llm/local-ai-video-generation-vs-cloud",
@@ -14,6 +19,7 @@
       "holdClicks28d": 39
     },
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/replace-github-copilot-with-local-llm",
       "hold": "/power-local-llm/rapid-mlx-review",
@@ -23,6 +29,7 @@
       "holdClicks28d": 24
     },
     {
+      "wave": 1,
       "cluster": "prompt-bites",
       "edit": "/prompt-bites/best-ssd-fast-model-loading",
       "hold": "/prompt-bites/best-local-llm-6gb-vram",
@@ -32,6 +39,7 @@
       "holdClicks28d": 135
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/text-generation-webui-review",
       "hold": "/local-llms/vram-calculator-local-llm",
@@ -41,6 +49,7 @@
       "holdClicks28d": 57
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/lm-studio-vs-jan-ai",
       "hold": "/local-llms/run-first-local-llm",
@@ -50,6 +59,7 @@
       "holdClicks28d": 25
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/lm-studio-advanced-features",
       "hold": "/local-llms/multi-gpu-local-llms",
@@ -59,6 +69,7 @@
       "holdClicks28d": 87
     },
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/zed-review",
       "hold": "/power-local-llm/jan-review",
@@ -68,6 +79,7 @@
       "holdClicks28d": 31
     },
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/mlc-chat-review",
       "hold": "/power-local-llm/boltai-review",
@@ -77,6 +89,7 @@
       "holdClicks28d": 19
     },
     {
+      "wave": 1,
       "cluster": "balcony-solar",
       "edit": "/balcony-solar/best-balcony-solar-kits-2026",
       "hold": "/balcony-solar/anker-solix-balcony-solar",
@@ -86,6 +99,7 @@
       "holdClicks28d": 14
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/lobechat-review",
       "hold": "/local-llms/apple-silicon-vs-nvidia-gpu-local-llm",
@@ -95,6 +109,7 @@
       "holdClicks28d": 85
     },
     {
+      "wave": 1,
       "cluster": "prompt-bites",
       "edit": "/prompt-bites/which-ollama-models-support-vision",
       "hold": "/prompt-bites/qwen-14b-vs-llama-8b",
@@ -104,6 +119,7 @@
       "holdClicks28d": 13
     },
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/meetily-review",
       "hold": "/power-local-llm/langfuse-review",
@@ -113,6 +129,7 @@
       "holdClicks28d": 13
     },
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/best-monitors-ai-development-2026",
       "hold": "/power-local-llm/dyad-review",
@@ -122,6 +139,7 @@
       "holdClicks28d": 11
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/llamacpp-vs-ollama-vs-vllm",
       "hold": "/local-llms/multilingual-local-llms",
@@ -131,6 +149,7 @@
       "holdClicks28d": 52
     },
     {
+      "wave": 1,
       "cluster": "prompt-bites",
       "edit": "/prompt-bites/best-local-llm-32gb-unified-memory-mac",
       "hold": "/prompt-bites/best-local-llm-benchmarking-tool",
@@ -140,6 +159,7 @@
       "holdClicks28d": 81
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/70b-models-consumer-hardware",
       "hold": "/local-llms/cherry-studio-ai-desktop-client",
@@ -149,6 +169,7 @@
       "holdClicks28d": 64
     },
     {
+      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/best-llm-api-gateway",
       "hold": "/local-llms/mac-vs-windows-vs-linux-local-llm",
@@ -158,6 +179,7 @@
       "holdClicks28d": 65
     },
     {
+      "wave": 1,
       "cluster": "prompt-bites",
       "edit": "/prompt-bites/ollama-latest-version",
       "hold": "/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
@@ -167,6 +189,7 @@
       "holdClicks28d": 178
     },
     {
+      "wave": 1,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/exllamav2-explained",
       "hold": "/power-local-llm/scrypted-review",
@@ -176,6 +199,7 @@
       "holdClicks28d": 26
     },
     {
+      "wave": 1,
       "cluster": "prompt-engineering",
       "edit": "/prompt-engineering/zero-shot-vs-few-shot",
       "hold": "/prompt-engineering/googles-prompting-guide",
@@ -183,6 +207,406 @@
       "holdImpr28d": 2350,
       "editClicks28d": 5,
       "holdClicks28d": 36
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/best-local-reasoning-model-deepseek-r1-2026",
+      "hold": "/local-llms/enterprise-gpu-server-buying-guide",
+      "editImpr28d": 6582,
+      "holdImpr28d": 6745,
+      "editClicks28d": 46,
+      "holdClicks28d": 24
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/macwhisper-review",
+      "hold": "/power-local-llm/easy-diffusion-review",
+      "editImpr28d": 4235,
+      "holdImpr28d": 4160,
+      "editClicks28d": 69,
+      "holdClicks28d": 16
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/whispy-review",
+      "hold": "/power-local-llm/leon-ai-review",
+      "editImpr28d": 2042,
+      "holdImpr28d": 2039,
+      "editClicks28d": 9,
+      "holdClicks28d": 12
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/invokeai-review",
+      "hold": "/power-local-llm/aider-review",
+      "editImpr28d": 5243,
+      "holdImpr28d": 5212,
+      "editClicks28d": 8,
+      "holdClicks28d": 17
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/letta-review",
+      "hold": "/power-local-llm/vllm-explained",
+      "editImpr28d": 4154,
+      "holdImpr28d": 4112,
+      "editClicks28d": 21,
+      "holdClicks28d": 24
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/metagpt-agnai-risuai-explained",
+      "hold": "/power-local-llm/copilot-for-obsidian-review",
+      "editImpr28d": 3100,
+      "holdImpr28d": 3088,
+      "editClicks28d": 8,
+      "holdClicks28d": 22
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/ente-photos-review",
+      "hold": "/power-local-llm/genoffice-review",
+      "editImpr28d": 2940,
+      "holdImpr28d": 2964,
+      "editClicks28d": 24,
+      "holdClicks28d": 20
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/best-laptops-local-llm",
+      "hold": "/local-llms/long-context-local-llms",
+      "editImpr28d": 10337,
+      "holdImpr28d": 11758,
+      "editClicks28d": 100,
+      "holdClicks28d": 128
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/local-llm-commercial-license-guide-business",
+      "hold": "/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+      "editImpr28d": 3509,
+      "holdImpr28d": 3366,
+      "editClicks28d": 37,
+      "holdClicks28d": 71
+    },
+    {
+      "wave": 2,
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
+      "hold": "/prompt-bites/best-llm-right-now",
+      "editImpr28d": 2285,
+      "holdImpr28d": 2348,
+      "editClicks28d": 20,
+      "holdClicks28d": 7
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/airi-review",
+      "hold": "/power-local-llm/sourcegraph-cody-review",
+      "editImpr28d": 4485,
+      "holdImpr28d": 4499,
+      "editClicks28d": 37,
+      "holdClicks28d": 2
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/aichat-review",
+      "hold": "/power-local-llm/deepseek-offline-china-self-hosted-2026",
+      "editImpr28d": 2837,
+      "holdImpr28d": 2799,
+      "editClicks28d": 17,
+      "holdClicks28d": 29
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-cloud-gpu-providers",
+      "hold": "/power-local-llm/local-llm-prompts-for-fiction-writers",
+      "editImpr28d": 5351,
+      "holdImpr28d": 5288,
+      "editClicks28d": 26,
+      "holdClicks28d": 244
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/smart-home-without-subscriptions",
+      "hold": "/smart-home/local-voice-assistant-smart-home",
+      "editImpr28d": 2549,
+      "holdImpr28d": 2652,
+      "editClicks28d": 27,
+      "holdClicks28d": 44
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/local-llms-vs-chatgpt-plus",
+      "hold": "/local-llms/best-7b-models-consumer-hardware",
+      "editImpr28d": 2722,
+      "holdImpr28d": 2626,
+      "editClicks28d": 60,
+      "holdClicks28d": 52
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-tts-for-ollama",
+      "hold": "/power-local-llm/acdsee-photo-studio-ultimate-review",
+      "editImpr28d": 5521,
+      "holdImpr28d": 5503,
+      "editClicks28d": 83,
+      "holdClicks28d": 117
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/galaxy-s26-local-ai-on-device-2026",
+      "hold": "/local-llms/ollama-vs-lm-studio",
+      "editImpr28d": 8946,
+      "holdImpr28d": 8853,
+      "editClicks28d": 147,
+      "holdClicks28d": 71
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/anythingllm-review",
+      "hold": "/power-local-llm/unsloth-review",
+      "editImpr28d": 10046,
+      "holdImpr28d": 10091,
+      "editClicks28d": 51,
+      "holdClicks28d": 31
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/secret-ai-review",
+      "hold": "/power-local-llm/draw-things-review",
+      "editImpr28d": 22589,
+      "holdImpr28d": 21777,
+      "editClicks28d": 105,
+      "holdClicks28d": 209
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/best-smart-home-hubs-2027",
+      "hold": "/smart-home/ikea-matter-ecosystem-guide-2027",
+      "editImpr28d": 7197,
+      "holdImpr28d": 6824,
+      "editClicks28d": 96,
+      "holdClicks28d": 100
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/strata-review",
+      "hold": "/power-local-llm/best-mac-for-local-ai-2026",
+      "editImpr28d": 65194,
+      "holdImpr28d": 39566,
+      "editClicks28d": 589,
+      "holdClicks28d": 777
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/khoj-ai-second-brain-review",
+      "hold": "/power-local-llm/nvidia-g-assist-review",
+      "editImpr28d": 3510,
+      "holdImpr28d": 3518,
+      "editClicks28d": 14,
+      "holdClicks28d": 32
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/matter-1-6-explained",
+      "hold": "/smart-home/nvidia-jetson-orin-nano-smart-home-review",
+      "editImpr28d": 3668,
+      "holdImpr28d": 3479,
+      "editClicks28d": 28,
+      "holdClicks28d": 37
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/local-llm-screenwriting-and-novel-drafting",
+      "hold": "/power-local-llm/tabby-review",
+      "editImpr28d": 5154,
+      "holdImpr28d": 5071,
+      "editClicks28d": 316,
+      "holdClicks28d": 11
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/prompt-engineering-for-local-models",
+      "hold": "/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai",
+      "editImpr28d": 2561,
+      "holdImpr28d": 2347,
+      "editClicks28d": 25,
+      "holdClicks28d": 2
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/openshorts-review",
+      "hold": "/power-local-llm/buzz-captions-review",
+      "editImpr28d": 14805,
+      "holdImpr28d": 14076,
+      "editClicks28d": 34,
+      "holdClicks28d": 216
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+      "hold": "/power-local-llm/xtts-v2-review",
+      "editImpr28d": 5736,
+      "holdImpr28d": 5779,
+      "editClicks28d": 61,
+      "holdClicks28d": 28
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/lemonade-review",
+      "hold": "/power-local-llm/best-local-llm-ide-plugins-2026",
+      "editImpr28d": 9430,
+      "holdImpr28d": 9494,
+      "editClicks28d": 80,
+      "holdClicks28d": 213
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/best-zigbee-thread-dongles-2027",
+      "hold": "/smart-home/home-assistant-energy-dashboard-guide",
+      "editImpr28d": 13893,
+      "holdImpr28d": 11462,
+      "editClicks28d": 238,
+      "holdClicks28d": 217
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-nas-storage-local-ai-models-2026",
+      "hold": "/power-local-llm/openhands-review",
+      "editImpr28d": 7670,
+      "holdImpr28d": 7908,
+      "editClicks28d": 137,
+      "holdClicks28d": 21
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/local-llm-code-development-compared",
+      "hold": "/power-local-llm/llmfit-review",
+      "editImpr28d": 2679,
+      "holdImpr28d": 2704,
+      "editClicks28d": 15,
+      "holdClicks28d": 25
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-local-coding-models-2026",
+      "hold": "/power-local-llm/uncensored-llm-models",
+      "editImpr28d": 4992,
+      "holdImpr28d": 4977,
+      "editClicks28d": 38,
+      "holdClicks28d": 106
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/google-ai-edge-gallery-review",
+      "hold": "/power-local-llm/fluidvoice-review",
+      "editImpr28d": 3309,
+      "holdImpr28d": 3299,
+      "editClicks28d": 31,
+      "holdClicks28d": 9
+    },
+    {
+      "wave": 2,
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/best-local-llm-document-summarization",
+      "hold": "/prompt-bites/best-china-compliant-local-llm",
+      "editImpr28d": 3353,
+      "holdImpr28d": 2946,
+      "editClicks28d": 62,
+      "holdClicks28d": 16
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/backyard-ai-review-local-roleplay",
+      "hold": "/power-local-llm/baserow-review",
+      "editImpr28d": 2661,
+      "holdImpr28d": 2635,
+      "editClicks28d": 53,
+      "holdClicks28d": 12
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/geekom-a9-max-local-ai-review",
+      "hold": "/smart-home/best-local-security-cameras-2027",
+      "editImpr28d": 4247,
+      "holdImpr28d": 4628,
+      "editClicks28d": 72,
+      "holdClicks28d": 59
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+      "hold": "/power-local-llm/modly-review",
+      "editImpr28d": 3990,
+      "holdImpr28d": 3967,
+      "editClicks28d": 75,
+      "holdClicks28d": 49
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/whisper-notes-review",
+      "hold": "/power-local-llm/locally-ai-review",
+      "editImpr28d": 2409,
+      "holdImpr28d": 2409,
+      "editClicks28d": 62,
+      "holdClicks28d": 31
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/ragflow-document-understanding-rag-review",
+      "hold": "/power-local-llm/vane-review",
+      "editImpr28d": 4896,
+      "holdImpr28d": 4769,
+      "editClicks28d": 19,
+      "holdClicks28d": 29
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/openmausbot-review",
+      "hold": "/power-local-llm/rikkahub-review",
+      "editImpr28d": 8037,
+      "holdImpr28d": 8040,
+      "editClicks28d": 93,
+      "holdClicks28d": 37
     }
   ]
 }
