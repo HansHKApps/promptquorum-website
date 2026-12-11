@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/Arynwood-Technology/ArynwoodMCP/releases/tag/v0.5.3',
   },
   verdict: 'Best for Linux or Windows users with 16 GB of RAM who want an Ollama-based chat, document-search and MCP workspace in one app and accept an unsigned alpha under a source-available licence limited to personal or internal use; limited by no macOS build, no enforced offline mode or sandbox and a project about six weeks old.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-23', // GitHub: release v0.5.3 published 2026-10-23T23:33:36Z (latest push 2026-10-23T23:33:38Z), read via the GitHub API 2026-10-24
-  lastUpstreamUpdateSource: 'https://github.com/Arynwood-Technology/ArynwoodMCP/releases/tag/v0.5.3',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-05', // GitHub API pushed_at 2026-12-05T17:44Z; latest release v0.5.5 published 2026-11-03, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/Arynwood-Technology/ArynwoodMCP',
 }
