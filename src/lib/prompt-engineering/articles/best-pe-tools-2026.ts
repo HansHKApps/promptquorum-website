@@ -68,8 +68,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           cssSelector: ['.article-intro', '.key-takeaways'],
         },
       },
-      gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-      gammaDescription: 'The slide deck below covers: 5 prompt engineering tools ranked by use case (Braintrust for evaluation, Vellum for production, Promptfoo for testing, PromptHub for versioning, LangSmith for observability), a side-by-side comparison table, and how to choose the right stack by team size. Download the PDF as a prompt engineering tools reference card.',
       faqSchema: {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
@@ -382,8 +380,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
   audience: 'Entwickler und Produktteams, die AI-Prompt-Pipelines verwalten',
   freshness_tier: 'monthly',
   next_refresh_due: '2027-01-01',
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: 'Das Foliendeck behandelt: 5 Prompt-Engineering-Tools nach Anwendungsfall (Braintrust für Evaluierung, Vellum für Produktion, Promptfoo für Tests, PromptHub für Versionierung, LangSmith für Observability), eine Vergleichstabelle und Entscheidungshilfe nach Teamgröße. PDF als Referenzkarte herunterladen.',
   toc: [
     { label: 'Wichtigste Erkenntnisse', anchor: '#key-takeaways' },
     { label: 'Welches Problem löst welches Tool?', anchor: '#which-problem-each-tool-solves' },
@@ -772,8 +768,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       cssSelector: ['.article-intro', '.key-takeaways'],
     },
   },
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: 'El deck de diapositivas cubre: 5 herramientas de prompt engineering clasificadas por caso de uso (Braintrust para evaluación, Vellum para producción, Promptfoo para testing, PromptHub para versionado, LangSmith para observabilidad), una tabla comparativa y cómo elegir el stack correcto según el tamaño del equipo. Descarga el PDF como tarjeta de referencia de herramientas de PE.',
   faqSchema: {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -1116,8 +1110,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       cssSelector: ['.article-intro', '.key-takeaways'],
     },
   },
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: 'عرض الشرائح يغطي: 5 أدوات هندسة تعليمات مُصنَّفة حسب حالة الاستخدام (Braintrust للتقييم، Vellum للإنتاج، Promptfoo للاختبار، PromptHub للإصدارات، LangSmith للرصد)، جدول مقارنة وكيفية اختيار المجموعة الصحيحة حسب حجم الفريق. حمِّل PDF كبطاقة مرجعية لأدوات هندسة التعليمات.',
   faqSchema: {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -1460,8 +1452,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       cssSelector: ['.article-intro', '.key-takeaways'],
     },
   },
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: 'O deck de slides cobre: 5 ferramentas de prompt engineering classificadas por caso de uso (Braintrust para avaliação, Vellum para produção, Promptfoo para testes, PromptHub para versionamento, LangSmith para observabilidade), uma tabela comparativa e como escolher o stack correto conforme o tamanho da equipe. Baixe o PDF como cartão de referência de ferramentas de PE.',
   faqSchema: {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -1835,8 +1825,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
   audience: 'Développeurs et équipes produit gérant des pipelines de prompts IA',
   freshness_tier: 'monthly',
   next_refresh_due: '2027-01-01',
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: 'Le diaporama couvre : 5 outils de prompt engineering classés par usage (Braintrust pour l\'évaluation, Vellum pour la production, Promptfoo pour les tests, PromptHub pour le versioning, LangSmith pour l\'observabilité), un tableau comparatif et un guide de choix selon la taille d\'équipe. Télécharger le PDF comme carte de référence.',
   toc: [
     { label: 'Points clés', anchor: '#key-takeaways' },
     { label: 'Quel problème résout chaque outil ?', anchor: '#which-problem-each-tool-solves' },
@@ -1913,8 +1901,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
   audience: 'AI Prompt Pipelineを管理する開発者とプロダクトチーム',
   freshness_tier: 'monthly',
   next_refresh_due: '2027-01-01',
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: 'スライドは以下をカバーします：ユースケース別にランク付けされた5つのPrompt Engineeringツール（Braintrust評価、Vellum本番環境、Promptfooテスト、PromptHubバージョン管理、LangSmithオブザーバビリティ）、比較表、チームサイズ別の選択ガイド。PDFをPrompt Engineeringツール参照カードとしてダウンロード。',
   toc: [
     { label: '重要ポイント', anchor: '#key-takeaways' },
     { label: '各ツールはどの問題を解くのか？', anchor: '#which-problem-each-tool-solves' },
@@ -2253,8 +2239,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
   audience: '管理AI提示词管道的开发者和产品团队',
   freshness_tier: 'monthly',
   next_refresh_due: '2027-01-01',
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: '幻灯片涵盖：按使用场景排名的5款提示词工程工具（Braintrust用于评估、Vellum用于生产、Promptfoo用于测试、PromptHub用于版本管理、LangSmith用于可观测性）、功能对比表、按团队规模的工具选择指南。下载PDF作为参考卡。',
   toc: [
     { label: '核心要点', anchor: '#key-takeaways' },
     { label: '各工具解决什么问题？', anchor: '#which-problem-each-tool-solves' },
@@ -2628,8 +2612,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       cssSelector: ['.article-intro', '.key-takeaways'],
     },
   },
-  gammaEmbedUrl: '/presentations/best-prompt-engineering-tools-2026-static.html',
-  gammaDescription: '슬라이드 덱은 사용 사례별로 분류된 5가지 프롬프트 엔지니어링 도구(평가를 위한 Braintrust, 프로덕션을 위한 Vellum, 테스팅을 위한 Promptfoo, 버전 관리를 위한 PromptHub, 관찰 가능성을 위한 LangSmith), 비교 표, 팀 규모별 올바른 스택 선택 방법을 다룹니다. PE 도구 참조 카드로 PDF를 다운로드하십시오.',
   faqSchema: {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
