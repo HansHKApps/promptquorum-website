@@ -1,0 +1,585 @@
+
+## 2026-12-11 (vs HEAD)
+- A step-by-step guide to a personal RAG system on a 16 GB RAM laptop. Stack: Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text. Plan about 30 minutes from installation to chatting with your own PDFs.
+- Build a local RAG chat for your PDFs in about 30 minutes: install Ollama and AnythingLLM, pick an embedder, set chunking, fix common failures.
+- Chat with your own PDFs on your laptop in about 30 minutes: Ollama, Qwen3 8B, AnythingLLM and nomic-embed-text, step by step.
+- **Install Ollama, pull Qwen3 8B, install AnythingLLM, point it at Ollama, switch the embedding model to nomic-embed-text, add your PDFs to a workspace and ask questions. On a 16 GB RAM laptop, plan about 30 minutes; the model download is usually the longest step.**
+- Install Ollama (3 min), pull Qwen3 8B (about 7 min at 100 Mbps), install AnythingLLM (4 min), connect it to Ollama and switch the embedder to nomic-embed-text (3 min), add your PDFs (5 min), test queries (5 min) and set chunking (2 min). That is about 30 minutes on a 16 GB RAM laptop; the times are 
+- Internet is needed for the app and model downloads; with local providers, the answers are generated on your own machine
+- Works on macOS 14+, Windows 10 22H2+ or later, and Linux
+- Step 2: Pull Qwen3 8B (7 min)
+- **Time:** about 30 minutes in total (estimate). The longest single step is usually the 5.2 GB model download: about 7 minutes at 100 Mbps, about 14 minutes at 50 Mbps.
+- **Privacy:** With Ollama, the built-in vector store and a local embedder, your PDFs and prompts are processed on your machine. AnythingLLM sends anonymous usage telemetry by default; you can turn it off under Privacy in the settings.
+- **Change the default embedder:** AnythingLLM starts with all-MiniLM-L6-v2, a small model trained mainly on English. Step 4 switches to nomic-embed-text-v1.5.
+- **Raise the chunk overlap:** AnythingLLM counts chunks in characters, with a documented default of 1,000 characters and 20 overlap. For PDFs, 200 overlap is a reasonable starting point. See Step 7.
+- **Qwen3 8B (Q4_K_M)** — an 8B-parameter chat model from the Qwen team at Alibaba, quantized to a 5.2 GB download. It writes the answers.
+- **AnythingLLM Desktop** — the interface, vector store and RAG pipeline. It ships LanceDB built in, reads PDF, DOCX, TXT, Markdown and EPUB files, and can use Ollama as its LLM provider. This guide was checked against the v1.21.0 documentation.
+- **nomic-embed-text-v1.5** — the embedding model, a 274 MB download with 768-dimensional vectors, run through Ollama.
+- A local RAG system is four pieces — a runtime (Ollama), an answer model (Qwen3 8B), a UI plus vector store (AnythingLLM) and an embedding model (nomic-embed-text-v1.5) — connected on one machine, with no cloud model API needed.
+- Add a PDF, ask a question, get an answer with its source passages. The four pieces split the work: Ollama runs the models, Qwen3 8B writes the answer, AnythingLLM handles chunks and vectors, and nomic-embed-text-v1.5 turns text into the vectors used for retrieval. All four are free to download.
+- AnythingLLM also includes its own local model runtime and a built-in embedder, so it works without Ollama. This guide uses Ollama for both: you set that up in Step 4.
+- **A computer with 16 GB RAM, 20 GB free disk, an internet connection for the downloads, and about 30 minutes.** Ollama needs macOS 14 or newer, Windows 10 22H2 or newer, or Linux. AnythingLLM Desktop 1.21.0 needs macOS 13.3 or newer.
+- **Disk:** 20 GB free leaves headroom. Qwen3 8B is a 5.2 GB download, the embedding model 274 MB, plus both apps and the vector data for your documents.
+- **Network:** the 5.2 GB model takes about 7 minutes at 100 Mbps, 14 minutes at 50 Mbps and 28 minutes at 25 Mbps.
+- **Permissions:** Ollama on Windows installs without administrator rights. On macOS it may ask once to add the `ollama` command to your PATH; the Linux install script uses sudo.
+- ollama --version\n# ollama version is 0.40.x
+- Step 2: Pull Qwen3 8B (7 min)
+- **Run `ollama pull qwen3:8b` in a terminal. This downloads the quantized 5.2 GB model and registers it with Ollama.** On a typical home connection this is the longest single step.
+- **Download size:** 5.2 GB (Q4_K_M). Expect about 7 minutes at 100 Mbps, 14 minutes at 50 Mbps and 28 minutes at 25 Mbps.
+- **Lower-RAM alternative:** with 8 GB RAM, run `ollama pull phi4-mini` (Phi-4 Mini, 2.5 GB download) and select that model in Step 4. Expect weaker answers on long documents.
+- **Download AnythingLLM Desktop from [anythingllm.com](https://anythingllm.com), run the installer and open the app.** The desktop app needs no account for local use.
+- **Windows:** download the `.exe` installer and install for the current user only; the AnythingLLM docs advise against installing for all users. If Windows SmartScreen warns you, check that the file came from the official site before you continue.
+- **Linux:** use the [official installer script](https://docs.anythingllm.com/installation-desktop/linux): `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`, then `chmod +x installer.sh` and `./installer.sh`. It downloads the AppImage and offers to create the AppArmor rule t
+- **First run:** follow the setup screens. When asked for an LLM provider you can pick Ollama right away, or change it later in the settings (Step 4).
+- AnythingLLM can pre-select its own built-in model provider. Check that the LLM provider is set to Ollama and `qwen3:8b` before you judge the answers.
+- **Embedding Preference panel:** the default is the AnythingLLM built-in embedder (all-MiniLM-L6-v2). Run `ollama pull nomic-embed-text` in your terminal first (274 MB), then set the provider to Ollama, select `nomic-embed-text:latest` and save.
+- Why nomic-embed-text-v1.5? It is openly licensed (Apache 2.0), runs through Ollama and accepts longer input than the small default model. For alternatives, see the [embedding model comparison](/power-local-llm/best-embedding-models-local-rag-2026).
+- **Open the document manager for your workspace, upload 5–20 PDFs, move them to the workspace and click "Save and Embed".** AnythingLLM extracts the text, splits it into chunks, embeds each chunk through Ollama and stores the vectors in LanceDB. Files dropped straight into the chat window are attache
+- **Supported formats:** PDF, DOCX, TXT, MD, EPUB and web links. If a PDF has no text at all, AnythingLLM tries its built-in OCR; for poor scans, run your own OCR first (see troubleshooting).
+- **Speed:** parsing and embedding time depends on your hardware, the page count and whether OCR runs. Start with a few files and check the results before you add a large folder.
+- Scanned PDFs can carry a garbled text layer. The file looks fine on screen, but the extracted text is nonsense, and then retrieval fails. Run `pdftotext file.pdf -` (from poppler-utils) to see what the text layer really contains.
+- **Type a question in the workspace chat. AnythingLLM embeds the question, retrieves the best-matching chunks from LanceDB, adds them to the prompt, sends it to Ollama and shows the answer.** How long this takes depends on your hardware and the model.
+- **Open Settings → AI Providers → Text Splitter & Chunking. Keep Text Chunk Size at 1000, raise Text Chunk Overlap from 20 to 200, and save. Then remove your documents from the workspace and embed them again.** Both values are in characters, not tokens.
+- **Why more overlap:** a sentence that is cut at a chunk boundary is then more likely to appear in full in one of the two chunks. A chunk of 1,000 characters is roughly 250 tokens of English text.
+- **Re-embedding:** new splitting settings apply only to documents embedded after the change. Existing documents keep their old chunks until you remove and embed them again.
+- **Max Context Snippets:** in the workspace settings under Vector Database; the default is 4. Try 6–8 if answers miss details, or 2–3 if unrelated chunks distract the model.
+- Test before and after: ask the same 5 questions and compare. Change one setting at a time. The [AnythingLLM text splitting docs](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting) explain both values.
+- Wait a minute: the first request has to load the model into memory. If nothing happens, check that Ollama is running.
+- Weak match between question and chunks: default embedder, little overlap
+- Apply Step 4 (nomic-embed-text) and Step 7 (overlap 200), then remove and re-embed the documents.
+- A different LLM is still selected, or too little context is retrieved
+- The PDF is a scan and the built-in OCR failed or produced poor text
+- Run OCR yourself with [OCRmyPDF](https://ocrmypdf.readthedocs.io): `ocrmypdf input.pdf output.pdf`. Then upload the new file.
+- Check the system requirements first: Ollama needs macOS 14 or newer or Windows 10 22H2 or newer. Download only from [ollama.com/download](https://ollama.com/download). On Linux the install script needs sudo; without it, follow the [manual install instructions](https://docs.ollama.com/linux).
+- The first embed of a session is slow because Ollama has to load the embedding model into memory. Later runs are faster. If it stays very slow, close other apps to free RAM, and check whether OCR is running on scanned files.
+- You can select many files at once. How many work well depends on your RAM, disk and patience during parsing, so add them in batches. For large collections, see the guide on [chatting with 1000 PDFs locally](/power-local-llm/chat-with-1000-pdfs-locally).
+- Remove the password first, for example with `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf` (qpdf is free), then upload the new file. AnythingLLM stores the extracted text on your disk, so delete the unprotected copy and protect the storage folder if the content is sensitive.
+- Try these in order: switch to nomic-embed-text (Step 4), raise the chunk overlap to 200 and re-embed (Step 7), then raise Max Context Snippets from 4 to 6. If results are still off, clean up the documents, for example by removing repeated headers or splitting very long PDFs into chapters.
+- Qwen3 8B is a sensible starting point for 16 GB of RAM. With 8 GB, use Phi-4 Mini (2.5 GB download). With 24 GB or more, you can try a larger model such as `qwen3:14b`. For non-English documents, test a multilingual embedding model too, because the embedder decides which passages are found.
+- Yes. Ollama models are in `~/.ollama/models` on macOS, `%USERPROFILE%\\.ollama\\models` on Windows and usually `/usr/share/ollama/.ollama/models` on Linux with the system service. AnythingLLM Desktop data is in `~/Library/Application Support/anythingllm-desktop/storage` (macOS), `%APPDATA%\\anything
+- Often yes. AnythingLLM tries its built-in OCR when a PDF contains no text. If the result is poor, or the file has a broken text layer, process it first with `ocrmypdf --force-ocr input.pdf output.pdf` ([OCRmyPDF](https://ocrmypdf.readthedocs.io) is open source and uses Tesseract; add languages with 
+- Close AnythingLLM and copy its storage folder to a backup drive: `~/Library/Application Support/anythingllm-desktop/storage` on macOS, `%APPDATA%\\anythingllm-desktop\\storage` on Windows, `~/.config/anythingllm-desktop/storage` on Linux. It holds the parsed documents, the vector database and the ap
+- Why is my local PDF RAG not working or ignoring my document?
+- Check four things. 1) The file is embedded in the workspace, not only attached to one chat. 2) The extracted text is readable; scans can produce nonsense. 3) The document similarity threshold in the workspace settings is not too strict (try a lower value). 4) The embedder matches your language: the 
+- Build a local RAG chat for your PDFs in about 30 minutes: install Ollama and AnythingLLM, pick an embedder, set chunking, fix common failures.
+- Ollama + PDF: Lokales RAG mit AnythingLLM 2026
+- Eine Schritt-für-Schritt-Anleitung zu einem persönlichen RAG-System auf einem Laptop mit 16 GB RAM. Stack: Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text. Plane etwa 30 Minuten von der Installation bis zum Chat mit deinen PDFs ein.
+- Chatte in etwa 30 Minuten lokal mit deinen PDFs: Ollama und AnythingLLM installieren, Embedder wählen, Chunking einstellen, typische Fehler beheben.
+- In etwa 30 Minuten auf dem Laptop mit eigenen PDFs chatten: Ollama, Qwen3 8B, AnythingLLM und nomic-embed-text, Schritt für Schritt.
+- **Installiere Ollama, lade Qwen3 8B, installiere AnythingLLM, verbinde es mit Ollama, wechsle das Embedding-Modell zu nomic-embed-text, füge deine PDFs einem Workspace hinzu und stelle Fragen. Plane auf einem Laptop mit 16 GB RAM etwa 30 Minuten ein; meist dauert der Modell-Download am längsten.**
+- Ollama installieren (3 Min.), Qwen3 8B laden (ca. 7 Min. bei 100 Mbit/s), AnythingLLM installieren (4 Min.), mit Ollama verbinden und den Embedder auf nomic-embed-text umstellen (3 Min.), PDFs hinzufügen (5 Min.), Testfragen stellen (5 Min.) und das Chunking einstellen (2 Min.). Das sind etwa 30 Min
+- Internet brauchst du für die Downloads von App und Modellen; mit lokalen Anbietern entstehen die Antworten auf deinem Rechner
+- Läuft unter macOS 14+, Windows 10 22H2 oder neuer und Linux
+- Schritt 2: Qwen3 8B ziehen (7 Min.)
+- **Zeit:** insgesamt etwa 30 Minuten (Schätzung). Am längsten dauert meist der Download des 5,2-GB-Modells: ca. 7 Minuten bei 100 Mbit/s, ca. 14 Minuten bei 50 Mbit/s.
+- **Datenschutz:** Mit Ollama, dem integrierten Vektorspeicher und einem lokalen Embedder werden deine PDFs und Eingaben auf deinem Rechner verarbeitet. AnythingLLM sendet standardmäßig anonyme Nutzungs-Telemetrie; du kannst sie in den Einstellungen unter Privacy abschalten.
+- **Standard-Embedder wechseln:** AnythingLLM startet mit all-MiniLM-L6-v2, einem kleinen, vor allem auf Englisch trainierten Modell. Schritt 4 stellt auf nomic-embed-text-v1.5 um.
+- **Chunk-Überlappung erhöhen:** AnythingLLM misst Chunks in Zeichen; dokumentierter Standard sind 1.000 Zeichen mit 20 Zeichen Überlappung. Für PDFs ist eine Überlappung von 200 ein vernünftiger Startwert. Siehe Schritt 7.
+- **Qwen3 8B (Q4_K_M)** — ein Chat-Modell mit 8 Milliarden Parametern vom Qwen-Team bei Alibaba, quantisiert als 5,2-GB-Download. Es schreibt die Antworten.
+- **AnythingLLM Desktop** — Oberfläche, Vektorspeicher und RAG-Pipeline. LanceDB ist eingebaut, es liest PDF, DOCX, TXT, Markdown und EPUB und kann Ollama als LLM-Anbieter nutzen. Diese Anleitung wurde mit der Dokumentation zu v1.21.0 abgeglichen.
+- **nomic-embed-text-v1.5** — das Embedding-Modell, 274 MB Download, Vektoren mit 768 Dimensionen, läuft über Ollama.
+- Ein lokales RAG-System besteht aus vier Teilen — Laufzeit (Ollama), Antwortmodell (Qwen3 8B), Oberfläche mit Vektorspeicher (AnythingLLM) und Embedding-Modell (nomic-embed-text-v1.5) — auf einem Rechner verbunden, ohne dass eine Cloud-Modell-API nötig ist.
+- PDF hinzufügen, Frage stellen, Antwort mit Quellstellen erhalten. Die vier Bausteine teilen sich die Arbeit: Ollama führt die Modelle aus, Qwen3 8B schreibt die Antwort, AnythingLLM verwaltet Chunks und Vektoren, nomic-embed-text-v1.5 wandelt Text in die Vektoren für die Suche um. Alle vier kann man
+- AnythingLLM bringt auch eine eigene lokale Modell-Laufzeit und einen eingebauten Embedder mit und funktioniert ohne Ollama. Diese Anleitung nutzt Ollama für beides; das richtest du in Schritt 4 ein.
+- **Ein Rechner mit 16 GB RAM, 20 GB freiem Speicher, Internet für die Downloads und etwa 30 Minuten.** Ollama braucht macOS 14 oder neuer, Windows 10 22H2 oder neuer oder Linux. AnythingLLM Desktop 1.21.0 braucht macOS 13.3 oder neuer.
+- **Speicherplatz:** 20 GB frei lassen Reserve. Qwen3 8B ist ein 5,2-GB-Download, das Embedding-Modell 274 MB, dazu beide Apps und die Vektordaten deiner Dokumente.
+- **Netzwerk:** Das 5,2-GB-Modell dauert ca. 7 Minuten bei 100 Mbit/s, 14 Minuten bei 50 Mbit/s und 28 Minuten bei 25 Mbit/s.
+- **Berechtigungen:** Ollama installiert sich unter Windows ohne Administratorrechte. Unter macOS fragt es eventuell einmal, ob der Befehl `ollama` in den PATH aufgenommen werden darf; das Linux-Installationsskript nutzt sudo.
+- ollama --version\n# ollama version is 0.40.x
+- Schritt 2: Qwen3 8B ziehen (7 Min.)
+- **Führe `ollama pull qwen3:8b` im Terminal aus. Das lädt das quantisierte Modell (5,2 GB) und registriert es in Ollama.** Bei einem normalen Heimanschluss ist das der längste Einzelschritt.
+- **Downloadgröße:** 5,2 GB (Q4_K_M). Rechne mit ca. 7 Minuten bei 100 Mbit/s, 14 Minuten bei 50 Mbit/s und 28 Minuten bei 25 Mbit/s.
+- **Alternative bei wenig RAM:** Mit 8 GB RAM führe `ollama pull phi4-mini` aus (Phi-4 Mini, 2,5 GB Download) und wähle dieses Modell in Schritt 4. Bei langen Dokumenten sind die Antworten schwächer.
+- **Lade AnythingLLM Desktop von [anythingllm.com](https://anythingllm.com), führe das Installationsprogramm aus und öffne die App.** Für die lokale Nutzung braucht die Desktop-App kein Konto.
+- **Windows:** den `.exe`-Installer laden und nur für den aktuellen Benutzer installieren; die AnythingLLM-Dokumentation rät von der Installation für alle Benutzer ab. Warnt Windows SmartScreen, prüfe vor dem Fortfahren, dass die Datei von der offiziellen Seite stammt.
+- **Linux:** nutze das [offizielle Installationsskript](https://docs.anythingllm.com/installation-desktop/linux): `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`, dann `chmod +x installer.sh` und `./installer.sh`. Es lädt das AppImage und bietet an, die unter Ubuntu nötige
+- **Erster Start:** folge den Einrichtungsbildschirmen. Als LLM-Anbieter kannst du gleich Ollama wählen oder das später in den Einstellungen ändern (Schritt 4).
+- AnythingLLM kann den eigenen eingebauten Modellanbieter vorauswählen. Prüfe, dass als LLM-Anbieter Ollama mit `qwen3:8b` eingestellt ist, bevor du die Antworten bewertest.
+- **Bereich Embedding Preference:** Standard ist der eingebaute Embedder von AnythingLLM (all-MiniLM-L6-v2). Führe zuerst `ollama pull nomic-embed-text` im Terminal aus (274 MB), stelle dann den Anbieter auf Ollama, wähle `nomic-embed-text:latest` und speichere.
+- Warum nomic-embed-text-v1.5? Es ist offen lizenziert (Apache 2.0), läuft über Ollama und verarbeitet längere Eingaben als das kleine Standardmodell. Alternativen findest du im [Vergleich der Embedding-Modelle](/de/power-local-llm/best-embedding-models-local-rag-2026).
+- **Öffne die Dokumentverwaltung deines Workspace, lade 5–20 PDFs hoch, verschiebe sie in den Workspace und klicke auf „Save and Embed“.** AnythingLLM extrahiert den Text, zerlegt ihn in Chunks, erzeugt über Ollama die Embeddings und speichert die Vektoren in LanceDB. Dateien, die du direkt ins Chatfe
+- **Formate:** PDF, DOCX, TXT, MD, EPUB und Weblinks. Enthält ein PDF gar keinen Text, versucht AnythingLLM die eingebaute Texterkennung (OCR); bei schlechten Scans führe vorher eigenes OCR aus (siehe Fehlerbehebung).
+- **Dauer:** Parsen und Einbetten hängen von Hardware, Seitenzahl und OCR ab. Beginne mit wenigen Dateien und prüfe die Ergebnisse, bevor du einen großen Ordner hinzufügst.
+- Gescannte PDFs können eine fehlerhafte Textebene haben. Auf dem Bildschirm sieht die Datei gut aus, der extrahierte Text ist aber Unsinn, und die Suche scheitert. Mit `pdftotext file.pdf -` (aus poppler-utils) siehst du, was wirklich in der Textebene steht.
+- **Stelle im Workspace-Chat eine Frage. AnythingLLM bettet die Frage ein, holt die passendsten Chunks aus LanceDB, fügt sie in den Prompt ein, schickt ihn an Ollama und zeigt die Antwort.** Wie lange das dauert, hängt von Hardware und Modell ab.
+- **Öffne Settings → AI Providers → Text Splitter & Chunking. Lass Text Chunk Size auf 1000, erhöhe Text Chunk Overlap von 20 auf 200 und speichere. Entferne dann die Dokumente aus dem Workspace und bette sie neu ein.** Beide Werte zählen Zeichen, nicht Tokens.
+- **Warum mehr Überlappung:** Ein an der Chunk-Grenze zerschnittener Satz steht dann eher vollständig in einem der beiden Chunks. 1.000 Zeichen entsprechen bei englischem Text grob 250 Tokens.
+- **Neu einbetten:** Neue Einstellungen gelten nur für Dokumente, die danach eingebettet werden. Vorhandene behalten ihre alten Chunks, bis du sie entfernst und neu einbettest.
+- **Max Context Snippets:** in den Workspace-Einstellungen unter Vector Database, Standard ist 4. Probiere 6–8, wenn Details fehlen, oder 2–3, wenn unpassende Chunks das Modell ablenken.
+- Teste vorher und nachher mit denselben 5 Fragen und ändere nur eine Einstellung auf einmal. Die [AnythingLLM-Dokumentation zum Text-Splitting](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting) erklärt beide Werte.
+- Eine Minute warten: Beim ersten Aufruf muss das Modell in den Speicher geladen werden. Passiert nichts, prüfe, ob Ollama läuft.
+- Frage und Chunks passen schlecht: Standard-Embedder, wenig Überlappung
+- Schritt 4 (nomic-embed-text) und Schritt 7 (Überlappung 200) anwenden, dann Dokumente entfernen und neu einbetten.
+- Noch ein anderes LLM ausgewählt oder zu wenig Kontext abgerufen
+- Das PDF ist ein Scan, und das eingebaute OCR scheiterte oder lieferte schlechten Text
+- OCR selbst ausführen mit [OCRmyPDF](https://ocrmypdf.readthedocs.io): `ocrmypdf input.pdf output.pdf`. Dann die neue Datei hochladen.
+- Ein lokales RAG-System kann den Datenschutz erleichtern, weil Dokumente nicht an einen Cloud-KI-Anbieter gehen. Es macht eine Verarbeitung aber nicht automatisch DSGVO-konform. Dies ist keine Rechtsberatung.
+- **DSGVO:** Auch bei lokaler Verarbeitung bleibst du für personenbezogene Daten verantwortlich, etwa für Rechtsgrundlage, Zugriffsschutz, Löschfristen und das Verzeichnis der Verarbeitungstätigkeiten (Art. 30).
+- **IT-Sicherheit (BSI-Grundschutz):** Lokal zu arbeiten ersetzt kein Sicherheitskonzept. Kläre Verschlüsselung, Updates, Backups und Zugriffsrechte, und schalte die Telemetrie ab, wenn deine Vorgaben das verlangen.
+- **Für den Mittelstand:** Für Verträge, Rechnungen oder Support-Dokumente ist ein Test auf einem einzelnen Rechner ein günstiger Einstieg, da die Software kostenlos ist. Hardware und Betrieb kosten trotzdem Geld und Zeit.
+- Prüfe zuerst die Systemanforderungen: Ollama braucht macOS 14 oder neuer bzw. Windows 10 22H2 oder neuer. Lade nur von [ollama.com/download](https://ollama.com/download). Unter Linux braucht das Installationsskript sudo; ohne sudo folge der [Anleitung zur manuellen Installation](https://docs.ollama.
+- Das erste Einbetten einer Sitzung ist langsam, weil Ollama das Embedding-Modell erst in den Speicher laden muss. Danach geht es schneller. Bleibt es sehr langsam, schließe andere Programme, um RAM freizugeben, und prüfe, ob bei Scans gerade OCR läuft.
+- Du kannst viele Dateien auf einmal auswählen. Wie viele gut funktionieren, hängt von RAM, Speicherplatz und Parse-Dauer ab, also füge sie in Paketen hinzu. Für große Sammlungen siehe die Anleitung [mit 1000 PDFs lokal chatten](/de/power-local-llm/chat-with-1000-pdfs-locally).
+- Entferne zuerst das Passwort, zum Beispiel mit `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf` (qpdf ist kostenlos), und lade die neue Datei hoch. AnythingLLM speichert den extrahierten Text auf deiner Festplatte; lösche daher die ungeschützte Kopie und sichere den Speicherordner, wenn
+- In dieser Reihenfolge: auf nomic-embed-text wechseln (Schritt 4), Überlappung auf 200 erhöhen und neu einbetten (Schritt 7), dann Max Context Snippets von 4 auf 6 erhöhen. Passt es immer noch nicht, bereinige die Dokumente, etwa indem du wiederholte Kopfzeilen entfernst oder sehr lange PDFs in Kapit
+- Qwen3 8B ist ein vernünftiger Start bei 16 GB RAM. Mit 8 GB nimm Phi-4 Mini (2,5 GB Download). Mit 24 GB oder mehr kannst du ein größeres Modell wie `qwen3:14b` probieren. Bei nicht-englischen Dokumenten teste auch ein mehrsprachiges Embedding-Modell, denn der Embedder entscheidet, welche Stellen ge
+- Ja. Ollama-Modelle liegen unter macOS in `~/.ollama/models`, unter Windows in `%USERPROFILE%\\.ollama\\models` und unter Linux mit Systemdienst meist in `/usr/share/ollama/.ollama/models`. Die Daten von AnythingLLM Desktop liegen in `~/Library/Application Support/anythingllm-desktop/storage` (macOS)
+- Oft ja. AnythingLLM versucht die eingebaute Texterkennung, wenn ein PDF keinen Text enthält. Ist das Ergebnis schlecht oder die Textebene defekt, bearbeite die Datei vorher mit `ocrmypdf --force-ocr input.pdf output.pdf` ([OCRmyPDF](https://ocrmypdf.readthedocs.io) ist Open Source und nutzt Tesserac
+- Schließe AnythingLLM und kopiere den Speicherordner auf ein Backup-Laufwerk: `~/Library/Application Support/anythingllm-desktop/storage` unter macOS, `%APPDATA%\\anythingllm-desktop\\storage` unter Windows, `~/.config/anythingllm-desktop/storage` unter Linux. Er enthält die geparsten Dokumente, die 
+- Ja, wenn deine PDFs personenbezogene Daten enthalten. Läuft alles lokal, entfällt für das Modell in der Regel ein externer Auftragsverarbeiter, deine übrigen Pflichten nach der DSGVO bleiben aber bestehen. Prüfe deinen konkreten Fall mit deinem Datenschutzbeauftragten oder einer Rechtsberatung.
+- Das kann gut passen, wenn sensible Dokumente nicht an Cloud-Anbieter gehen sollen und jemand Updates, Backups und Zugriffsrechte betreut. Die Software ist Open Source; Hardware, Betrieb und die rechtliche Prüfung musst du selbst einplanen.
+- Warum funktioniert mein lokales PDF-RAG nicht oder ignoriert mein Dokument?
+- Prüfe vier Dinge. 1) Die Datei ist im Workspace eingebettet und nicht nur an einen Chat angehängt. 2) Der extrahierte Text ist lesbar; Scans können Unsinn liefern. 3) Der Schwellenwert für die Dokumentähnlichkeit in den Workspace-Einstellungen ist nicht zu streng (probiere einen niedrigeren). 4) Der
+- Chatte in etwa 30 Minuten lokal mit deinen PDFs: Ollama und AnythingLLM installieren, Embedder wählen, Chunking einstellen, typische Fehler beheben.
+- Un guide pas à pas pour monter un RAG personnel sur un portable avec 16 GB de RAM. Composants : Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text. Comptez environ 30 minutes de l’installation à la discussion avec vos PDF.
+- Discutez avec vos PDF en local en environ 30 minutes : installer Ollama et AnythingLLM, choisir l’embedder, régler le découpage, corriger les pannes.
+- Discutez avec vos PDF sur votre portable en environ 30 minutes : Ollama, Qwen3 8B, AnythingLLM et nomic-embed-text, étape par étape.
+- **Installez Ollama, téléchargez Qwen3 8B, installez AnythingLLM, connectez-le à Ollama, passez le modèle d’embedding à nomic-embed-text, ajoutez vos PDF à un espace de travail et posez vos questions. Sur un portable avec 16 GB de RAM, comptez environ 30 minutes ; le téléchargement du modèle est en g
+- Installez Ollama (3 min), téléchargez Qwen3 8B (environ 7 min à 100 Mbit/s), installez AnythingLLM (4 min), connectez-le à Ollama et passez l’embedder sur nomic-embed-text (3 min), ajoutez vos PDF (5 min), testez des questions (5 min) et réglez le découpage (2 min). Soit environ 30 minutes sur un po
+- Internet sert à télécharger les applications et les modèles ; avec des fournisseurs locaux, les réponses sont générées sur votre machine
+- Fonctionne sur macOS 14+, Windows 10 22H2 ou plus récent, et Linux
+- Étape 2: Télécharger Qwen3 8B (7 min)
+- **Durée :** environ 30 minutes au total (estimation). L’étape la plus longue est en général le téléchargement du modèle de 5.2 GB : environ 7 minutes à 100 Mbit/s, 14 minutes à 50 Mbit/s.
+- **Confidentialité :** avec Ollama, la base vectorielle intégrée et un embedder local, vos PDF et vos requêtes sont traités sur votre machine. AnythingLLM envoie par défaut une télémétrie d’usage anonyme ; vous pouvez la désactiver dans les réglages, rubrique Privacy.
+- **Changez l’embedder par défaut :** AnythingLLM démarre avec all-MiniLM-L6-v2, un petit modèle entraîné surtout sur l’anglais. L’étape 4 passe à nomic-embed-text-v1.5.
+- **Augmentez le chevauchement :** AnythingLLM mesure les fragments en caractères ; la valeur par défaut documentée est de 1000 caractères avec 20 de chevauchement. Pour des PDF, 200 est un bon point de départ. Voir l’étape 7.
+- **Qwen3 8B (Q4_K_M)** — un modèle de conversation de 8 milliards de paramètres de l’équipe Qwen d’Alibaba, quantifié en un téléchargement de 5.2 GB. Il rédige les réponses.
+- **AnythingLLM Desktop** — l’interface, la base vectorielle et la chaîne RAG. LanceDB est intégré ; il lit les fichiers PDF, DOCX, TXT, Markdown et EPUB et peut utiliser Ollama comme fournisseur LLM. Ce guide a été vérifié avec la documentation de la v1.21.0.
+- **nomic-embed-text-v1.5** — le modèle d’embedding, 274 MB à télécharger, vecteurs à 768 dimensions, exécuté par Ollama.
+- Un système RAG local réunit quatre pièces — un moteur (Ollama), un modèle de réponse (Qwen3 8B), une interface avec base vectorielle (AnythingLLM) et un modèle d’embedding (nomic-embed-text-v1.5) — sur une même machine, sans API de modèle en cloud.
+- Ajoutez un PDF, posez une question, obtenez une réponse avec les passages sources. Les quatre briques se partagent le travail : Ollama exécute les modèles, Qwen3 8B rédige, AnythingLLM gère les fragments et les vecteurs, nomic-embed-text-v1.5 transforme le texte en vecteurs pour la recherche. Les qu
+- AnythingLLM inclut aussi son propre moteur de modèles local et un embedder intégré, et peut donc fonctionner sans Ollama. Ce guide utilise Ollama pour les deux ; vous le configurez à l’étape 4.
+- **Un ordinateur avec 16 GB de RAM, 20 GB d’espace libre, une connexion pour les téléchargements et environ 30 minutes.** Ollama exige macOS 14 ou plus récent, Windows 10 22H2 ou plus récent, ou Linux. AnythingLLM Desktop 1.21.0 exige macOS 13.3 ou plus récent.
+- **Disque :** 20 GB libres laissent de la marge. Qwen3 8B pèse 5.2 GB, le modèle d’embedding 274 MB, sans compter les deux applications et les données vectorielles.
+- **Réseau :** le modèle de 5.2 GB prend environ 7 minutes à 100 Mbit/s, 14 minutes à 50 Mbit/s et 28 minutes à 25 Mbit/s.
+- **Droits :** sous Windows, Ollama s’installe sans droits administrateur. Sous macOS, il peut demander une fois à ajouter la commande `ollama` au PATH ; le script Linux utilise sudo.
+- ollama --version\n# ollama version is 0.40.x
+- Étape 2: Télécharger Qwen3 8B (7 min)
+- **Exécutez `ollama pull qwen3:8b` dans un terminal. Cela télécharge le modèle quantifié de 5.2 GB et l’enregistre dans Ollama.** Avec une connexion domestique courante, c’est l’étape la plus longue.
+- **Taille :** 5.2 GB (Q4_K_M). Comptez environ 7 minutes à 100 Mbit/s, 14 minutes à 50 Mbit/s et 28 minutes à 25 Mbit/s.
+- **Avec moins de RAM :** avec 8 GB, exécutez `ollama pull phi4-mini` (Phi-4 Mini, 2.5 GB) et sélectionnez ce modèle à l’étape 4. Les réponses seront moins bonnes sur les longs documents.
+- **Téléchargez AnythingLLM Desktop sur [anythingllm.com](https://anythingllm.com), lancez l’installateur et ouvrez l’application.** Aucun compte n’est nécessaire pour un usage local.
+- **Windows :** téléchargez le fichier `.exe` et installez pour l’utilisateur actuel seulement ; la documentation d’AnythingLLM déconseille l’installation pour tous les utilisateurs. Si Windows SmartScreen vous avertit, vérifiez que le fichier vient bien du site officiel avant de continuer.
+- **Linux :** utilisez le [script d’installation officiel](https://docs.anythingllm.com/installation-desktop/linux) : `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`, puis `chmod +x installer.sh` et `./installer.sh`. Il télécharge l’AppImage et propose de créer la règle Ap
+- **Premier lancement :** suivez les écrans de configuration. Vous pouvez choisir Ollama comme fournisseur LLM tout de suite ou le faire plus tard dans les réglages (étape 4).
+- AnythingLLM peut présélectionner son propre fournisseur de modèle intégré. Vérifiez que le fournisseur LLM est bien Ollama avec `qwen3:8b` avant de juger les réponses.
+- **Panneau Embedding Preference :** par défaut, c’est l’embedder intégré d’AnythingLLM (all-MiniLM-L6-v2). Exécutez d’abord `ollama pull nomic-embed-text` dans le terminal (274 MB), puis choisissez Ollama comme fournisseur, sélectionnez `nomic-embed-text:latest` et enregistrez.
+- Pourquoi nomic-embed-text-v1.5 ? Sa licence est ouverte (Apache 2.0), il tourne avec Ollama et accepte des entrées plus longues que le petit modèle par défaut. Pour d’autres choix, voir le [comparatif des modèles d’embedding](/fr/power-local-llm/best-embedding-models-local-rag-2026).
+- **Ouvrez le gestionnaire de documents de votre espace de travail, importez 5 à 20 PDF, déplacez-les dans l’espace et cliquez sur « Save and Embed ».** AnythingLLM extrait le texte, le découpe, calcule les embeddings via Ollama et enregistre les vecteurs dans LanceDB. Les fichiers glissés directement
+- **Formats :** PDF, DOCX, TXT, MD, EPUB et liens web. Si un PDF ne contient aucun texte, AnythingLLM tente son OCR intégré ; pour un scan de mauvaise qualité, passez d’abord votre propre OCR (voir le dépannage).
+- **Durée :** l’analyse et l’indexation dépendent du matériel, du nombre de pages et de l’OCR. Commencez par quelques fichiers et vérifiez les résultats avant d’ajouter un gros dossier.
+- Un PDF scanné peut contenir une couche de texte abîmée : il s’affiche correctement, mais le texte extrait est illisible et la recherche échoue. La commande `pdftotext file.pdf -` (poppler-utils) montre ce que contient réellement cette couche.
+- **Posez une question dans l’espace de travail. AnythingLLM l’encode, récupère les fragments les plus proches dans LanceDB, les ajoute au prompt, l’envoie à Ollama et affiche la réponse.** La durée dépend de votre matériel et du modèle.
+- **Ouvrez Settings → AI Providers → Text Splitter & Chunking. Gardez Text Chunk Size à 1000, passez Text Chunk Overlap de 20 à 200 et enregistrez. Retirez ensuite vos documents de l’espace et indexez-les à nouveau.** Les deux valeurs sont en caractères, pas en tokens.
+- **Pourquoi plus de chevauchement :** une phrase coupée à la limite d’un fragment a plus de chances d’apparaître en entier dans l’un des deux. 1000 caractères représentent environ 250 tokens en anglais.
+- **Réindexation :** les nouveaux réglages ne s’appliquent qu’aux documents indexés ensuite. Les autres gardent leurs anciens fragments jusqu’à ce que vous les retiriez et réindexiez.
+- **Max Context Snippets :** dans les réglages de l’espace, rubrique Vector Database ; 4 par défaut. Essayez 6 à 8 si des détails manquent, ou 2 à 3 si des fragments hors sujet perturbent le modèle.
+- Posez les mêmes 5 questions avant et après, et ne changez qu’un réglage à la fois. La [documentation d’AnythingLLM sur le découpage](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting) explique les deux valeurs.
+- Patientez une minute : au premier appel, le modèle doit être chargé en mémoire. S’il ne se passe rien, vérifiez qu’Ollama fonctionne.
+- Mauvaise correspondance : embedder par défaut, peu de chevauchement
+- Appliquez l’étape 4 (nomic-embed-text) et l’étape 7 (chevauchement 200), puis retirez et réindexez les documents.
+- Un autre LLM est encore sélectionné, ou trop peu de contexte est récupéré
+- Le PDF est un scan et l’OCR intégré a échoué ou donné un texte médiocre
+- Lancez l’OCR vous-même avec [OCRmyPDF](https://ocrmypdf.readthedocs.io) : `ocrmypdf input.pdf output.pdf`, puis importez le nouveau fichier.
+- Un RAG local peut faciliter la protection des données, car les documents ne partent pas chez un fournisseur d’IA en cloud. Il ne rend pas pour autant un traitement conforme au RGPD. Ceci n’est pas un conseil juridique.
+- **CNIL et données sensibles :** consultez les recommandations de la [CNIL](https://www.cnil.fr) sur l’IA ; exécuter le modèle en local ne dispense pas de les appliquer.
+- **RGPD, article 32 (sécurité du traitement) :** une installation locale vous laisse la charge du chiffrement, des mises à jour, des sauvegardes et des droits d’accès. Désactivez la télémétrie si vos règles l’exigent.
+- **Secteurs réglementés :** finance, santé, droit ou secteur public doivent vérifier leurs obligations avec leur délégué à la protection des données avant d’y verser des documents réels.
+- Vérifiez d’abord la configuration requise : Ollama exige macOS 14 ou plus récent, ou Windows 10 22H2 ou plus récent. Téléchargez uniquement depuis [ollama.com/download](https://ollama.com/download). Sous Linux, le script a besoin de sudo ; sinon, suivez [l’installation manuelle](https://docs.ollama.
+- La première indexation d’une session est lente parce qu’Ollama doit charger le modèle d’embedding en mémoire. Les suivantes sont plus rapides. Si la lenteur persiste, fermez d’autres applications pour libérer de la RAM et vérifiez si l’OCR tourne sur des scans.
+- Vous pouvez sélectionner de nombreux fichiers à la fois. La limite pratique dépend de la RAM, du disque et du temps d’analyse : ajoutez-les par lots. Pour de grandes collections, voir le guide [discuter avec 1000 PDF en local](/fr/power-local-llm/chat-with-1000-pdfs-locally).
+- Retirez d’abord le mot de passe, par exemple avec `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf` (qpdf est gratuit), puis importez le nouveau fichier. AnythingLLM enregistre le texte extrait sur votre disque : supprimez la copie non protégée et protégez le dossier de stockage si le co
+- Dans cet ordre : passer à nomic-embed-text (étape 4), porter le chevauchement à 200 et réindexer (étape 7), puis passer Max Context Snippets de 4 à 6. Si cela ne suffit pas, nettoyez les documents, par exemple en supprimant les en-têtes répétés ou en découpant les très longs PDF par chapitre.
+- Qwen3 8B est un point de départ raisonnable avec 16 GB de RAM. Avec 8 GB, prenez Phi-4 Mini (2.5 GB). Avec 24 GB ou plus, essayez un modèle plus grand comme `qwen3:14b`. Pour des documents non anglais, testez aussi un modèle d’embedding multilingue, car c’est lui qui détermine les passages trouvés.
+- Oui. Les modèles Ollama sont dans `~/.ollama/models` sous macOS, `%USERPROFILE%\\.ollama\\models` sous Windows et en général `/usr/share/ollama/.ollama/models` sous Linux avec le service système. Les données d’AnythingLLM Desktop sont dans `~/Library/Application Support/anythingllm-desktop/storage` 
+- Souvent oui. AnythingLLM tente son OCR intégré lorsqu’un PDF ne contient pas de texte. Si le résultat est médiocre ou la couche de texte abîmée, traitez d’abord le fichier avec `ocrmypdf --force-ocr input.pdf output.pdf` ([OCRmyPDF](https://ocrmypdf.readthedocs.io) est open source et s’appuie sur Te
+- Fermez AnythingLLM et copiez son dossier de stockage sur un disque de sauvegarde : `~/Library/Application Support/anythingllm-desktop/storage` sous macOS, `%APPDATA%\\anythingllm-desktop\\storage` sous Windows, `~/.config/anythingllm-desktop/storage` sous Linux. Il contient les documents analysés, l
+- Pourquoi mon RAG local ne fonctionne-t-il pas ou ignore-t-il mon PDF ?
+- Vérifiez quatre points. 1) Le fichier est indexé dans l’espace de travail, pas seulement joint à une discussion. 2) Le texte extrait est lisible ; un scan peut produire n’importe quoi. 3) Le seuil de similarité des documents, dans les réglages de l’espace, n’est pas trop strict (essayez plus bas). 4
+- Discutez avec vos PDF en local en environ 30 minutes : installer Ollama et AnythingLLM, choisir l’embedder, régler le découpage, corriger les pannes.
+- AnythingLLM + Ollama インストール：PDFのローカルRAG構築
+- 16GB RAMのノートPCに個人用RAGを構築する手順ガイドです。構成はOllama、Qwen3 8B、AnythingLLM、nomic-embed-text。インストールからPDFと対話するまで、約30分が目安です。
+- 約30分でPDFと対話できるローカルRAGを構築。OllamaとAnythingLLMのインストール、埋め込みモデルの設定、チャンク調整、よくある不具合の直し方。
+- 約30分でノートPC上のPDFと対話。Ollama、Qwen3 8B、AnythingLLM、nomic-embed-textの手順を順に解説します。
+- **Ollamaをインストールし、Qwen3 8Bを取得し、AnythingLLMを入れてOllamaに接続し、埋め込みモデルをnomic-embed-textに変え、PDFをワークスペースに追加して質問します。16GB RAMのノートPCで約30分が目安で、通常はモデルのダウンロードが一番長くかかります。**
+- Ollamaのインストール(3分)、Qwen3 8Bのダウンロード(100 Mbpsで約7分)、AnythingLLMのインストール(4分)、Ollamaへの接続とembedderのnomic-embed-textへの切り替え(3分)、PDFの追加(5分)、テスト質問(5分)、チャンク設定(2分)で、16GB RAMのノートPCなら合計約30分です。時間は目安で、回線とハードウェアによって変わります。ローカルのプロバイダーを選べば、クラウドAPIなしでチャットできます。
+- アプリとモデルのダウンロードにはインターネットが必要です。ローカルのプロバイダーなら回答は手元のPCで生成されます
+- macOS 14以降、Windows 10 22H2以降、Linuxで動作します
+- ステップ 2: Qwen3 8B をプル (7 分)
+- **所要時間:** 合計約30分(目安)。一番長いのは通常5.2 GBのモデルのダウンロードで、100 Mbpsで約7分、50 Mbpsで約14分です。
+- **プライバシー:** Ollama、内蔵のベクトルDB、ローカルのembedderを使う場合、PDFと質問は手元のPCで処理されます。AnythingLLMは標準で匿名の利用状況テレメトリを送信します。設定のPrivacyで無効にできます。
+- **標準のembedderを変更:** AnythingLLMの初期設定はall-MiniLM-L6-v2という小型モデルで、主に英語で学習されています。ステップ4でnomic-embed-text-v1.5に切り替えます。
+- **チャンクの重なりを増やす:** AnythingLLMはチャンクを文字数で数え、ドキュメント上の標準は1000文字・重なり20文字です。PDFでは重なり200が出発点として妥当です。ステップ7を参照してください。
+- **Qwen3 8B (Q4_K_M)** — AlibabaのQwenチームによる80億パラメータのチャットモデル。量子化版のダウンロードは5.2 GBです。回答を書く役割です。
+- **AnythingLLM Desktop** — 画面、ベクトルDB、RAGの処理をまとめたアプリ。LanceDBを内蔵し、PDF、DOCX、TXT、Markdown、EPUBを読み込め、LLMプロバイダーとしてOllamaを使えます。本ガイドはv1.21.0のドキュメントで確認しています。
+- **nomic-embed-text-v1.5** — 埋め込みモデル。ダウンロードは274 MB、768次元ベクトルで、Ollamaで実行します。
+- ローカルRAGは、実行環境(Ollama)、回答モデル(Qwen3 8B)、画面とベクトルDB(AnythingLLM)、埋め込みモデル(nomic-embed-text-v1.5)の4つを1台のPCでつないだもので、クラウドのモデルAPIは不要です。
+- PDFを追加して質問すると、根拠の箇所つきで回答が返ります。役割は4つです。Ollamaがモデルを実行し、Qwen3 8Bが回答を書き、AnythingLLMがチャンクとベクトルを管理し、nomic-embed-text-v1.5が文章を検索用のベクトルに変換します。4つとも無料でダウンロードできます。
+- AnythingLLMには独自のローカルモデル実行環境と内蔵embedderもあり、Ollamaなしでも動きます。本ガイドでは両方にOllamaを使い、ステップ4で設定します。
+- **16GB RAM、空き容量20GBのPC、ダウンロード用のネット接続、約30分が必要です。** OllamaはmacOS 14以降、Windows 10 22H2以降、またはLinuxが必要です。AnythingLLM Desktop 1.21.0はmacOS 13.3以降が必要です。
+- **ディスク:** 空き20GBあれば余裕があります。Qwen3 8Bは5.2 GB、埋め込みモデルは274 MBで、ほかに2つのアプリと文書のベクトルデータが必要です。
+- **回線:** 5.2 GBのモデルは100 Mbpsで約7分、50 Mbpsで約14分、25 Mbpsで約28分です。
+- **権限:** WindowsのOllamaは管理者権限なしでインストールできます。macOSでは`ollama`コマンドをPATHに追加する許可を一度求められることがあります。Linuxのインストールスクリプトはsudoを使います。
+- ollama --version\n# ollama version is 0.40.x
+- ステップ 2: Qwen3 8B をプル (7 分)
+- **ターミナルで`ollama pull qwen3:8b`を実行します。量子化済みの5.2 GBのモデルがダウンロードされ、Ollamaに登録されます。** 一般的な家庭回線では、これが一番長いステップです。
+- **ダウンロードサイズ:** 5.2 GB (Q4_K_M)。100 Mbpsで約7分、50 Mbpsで約14分、25 Mbpsで約28分です。
+- **RAMが少ない場合:** 8GBなら`ollama pull phi4-mini`(Phi-4 Mini、2.5 GB)を実行し、ステップ4でそのモデルを選びます。長い文書では回答の質が下がります。
+- **[anythingllm.com](https://anythingllm.com)からAnythingLLM Desktopをダウンロードし、インストーラーを実行してアプリを開きます。** ローカルで使うだけならアカウントは不要です。
+- **Windows:** `.exe`インストーラーを使い、現在のユーザーのみにインストールします。AnythingLLMのドキュメントは全ユーザー向けのインストールを推奨していません。Windows SmartScreenの警告が出たら、公式サイトのファイルか確認してから進んでください。
+- **Linux:** [公式インストールスクリプト](https://docs.anythingllm.com/installation-desktop/linux)を使います。`curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`のあと、`chmod +x installer.sh`と`./installer.sh`を実行します。AppImageを取得し、Ubuntuで必要なAppArmorルールの作成も案内されます。
+- **初回起動:** 画面の案内に従います。LLMプロバイダーは最初にOllamaを選んでも、後から設定で変更してもかまいません(ステップ4)。
+- AnythingLLMは内蔵のモデルプロバイダーを初期選択することがあります。回答を評価する前に、LLMプロバイダーがOllamaの`qwen3:8b`になっているか確認してください。
+- **Embedding Preference画面:** 標準はAnythingLLM内蔵のembedder(all-MiniLM-L6-v2)です。先にターミナルで`ollama pull nomic-embed-text`(274 MB)を実行し、プロバイダーをOllamaにして`nomic-embed-text:latest`を選び、保存します。
+- nomic-embed-text-v1.5を使う理由は、オープンなライセンス(Apache 2.0)で、Ollamaで動き、標準の小型モデルより長い入力を扱えることです。他の候補は[埋め込みモデル比較](/ja/power-local-llm/best-embedding-models-local-rag-2026)をご覧ください。
+- **ワークスペースの文書管理画面を開き、PDFを5〜20件アップロードしてワークスペースに移動し、「Save and Embed」をクリックします。** AnythingLLMがテキストを抽出してチャンクに分割し、Ollamaで埋め込みを作成してLanceDBに保存します。チャット欄に直接ドロップしたファイルは、埋め込みではなく全文として添付されます。
+- **対応形式:** PDF、DOCX、TXT、MD、EPUB、Webリンク。テキストがまったくないPDFは内蔵OCRが試されます。画質の悪いスキャンは、先に自分でOCRをかけてください(トラブルシューティング参照)。
+- **処理時間:** 解析と埋め込みの時間はハードウェア、ページ数、OCRの有無で変わります。まず少数のファイルで結果を確認してから、大きなフォルダーを追加してください。
+- スキャンしたPDFはテキスト層が壊れていることがあります。画面では正常に見えても抽出結果が意味不明になり、検索に失敗します。`pdftotext file.pdf -`(poppler-utils)で実際の中身を確認できます。
+- **ワークスペースのチャットに質問を入力します。AnythingLLMは質問をベクトル化し、LanceDBから最も近いチャンクを取り出してプロンプトに加え、Ollamaに送って回答を表示します。** 所要時間はハードウェアとモデルによります。
+- **Settings → AI Providers → Text Splitter & Chunkingを開き、Text Chunk Sizeは1000のまま、Text Chunk Overlapを20から200に上げて保存します。次に文書をワークスペースから外し、もう一度埋め込みます。** どちらの値もトークンではなく文字数です。
+- **重なりを増やす理由:** チャンクの境目で切れた文が、どちらかのチャンクに丸ごと残りやすくなります。英語の1000文字はおよそ250トークンです。
+- **再埋め込み:** 新しい分割設定は、変更後に埋め込んだ文書にだけ適用されます。既存の文書は一度外して埋め込み直すまで古いチャンクのままです。
+- **Max Context Snippets:** ワークスペース設定のVector Databaseにあり、標準は4です。細部が抜けるなら6〜8、無関係なチャンクに引きずられるなら2〜3を試してください。
+- 変更の前後で同じ5つの質問をして比べ、設定は一度に1つだけ変えてください。両方の値は[AnythingLLMのテキスト分割ドキュメント](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting)で説明されています。
+- 1分ほど待ちます。最初のリクエストではモデルをメモリに読み込む必要があります。変化がなければOllamaが起動しているか確認してください。
+- 質問とチャンクの一致が弱い(標準embedder、重なりが少ない)
+- ステップ4(nomic-embed-text)とステップ7(重なり200)を適用し、文書を外して埋め込み直します。
+- 別のLLMが選ばれたまま、または取得する文脈が少なすぎる
+- スキャンPDFで、内蔵OCRが失敗したか精度が低い
+- [OCRmyPDF](https://ocrmypdf.readthedocs.io)で自分でOCRをかけます(`ocrmypdf input.pdf output.pdf`)。その後、新しいファイルをアップロードします。
+- ローカルRAGは文書をクラウドのAI事業者に送らないため、データ保護に役立つ場合があります。ただし、それだけで法令やガイドラインへの適合が保証されるわけではありません。本記事は法的助言ではありません。
+- **社内ガバナンス:** 経済産業省などのAI関連ガイドラインや社内規程を確認してください。ローカル実行は要件の一部を満たしやすくするだけです。
+- **個人情報の扱い:** 手元で処理しても、利用目的、アクセス制御、削除などの責任は残ります。必要に応じてテレメトリを無効にしてください。
+- **導入の進め方:** まず機密情報を含まない文書を使い、1台のPCで試すのがおすすめです。ソフトウェアは無料ですが、ハードウェアと運用の手間はかかります。
+- まず動作要件を確認してください。OllamaはmacOS 14以降、またはWindows 10 22H2以降が必要です。ダウンロードは[ollama.com/download](https://ollama.com/download)からのみ行ってください。Linuxのインストールスクリプトはsudoが必要です。使えない場合は[手動インストール手順](https://docs.ollama.com/linux)に従ってください。
+- 起動後の最初の埋め込みは、Ollamaが埋め込みモデルをメモリに読み込むため遅くなります。2回目以降は速くなります。ずっと遅い場合は、他のアプリを閉じてRAMを空け、スキャンファイルでOCRが動いていないか確認してください。
+- 多数のファイルを一度に選択できます。快適に扱える数はRAM、ディスク、解析時間によるので、分けて追加してください。大量の場合は[1000件のPDFとローカルでチャットする方法](/ja/power-local-llm/chat-with-1000-pdfs-locally)をご覧ください。
+- 先にパスワードを解除します。たとえば`qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf`(qpdfは無料)を実行し、新しいファイルをアップロードします。AnythingLLMは抽出したテキストをディスクに保存するので、機密性が高い場合は解除済みのコピーを削除し、保存フォルダーを保護してください。
+- 順に試してください。nomic-embed-textに切り替え(ステップ4)、重なりを200にして埋め込み直し(ステップ7)、Max Context Snippetsを4から6に上げます。それでも合わない場合は、繰り返しのヘッダーを削る、長いPDFを章ごとに分けるなど文書を整えてください。
+- 16GB RAMならQwen3 8Bが妥当な出発点です。8GBならPhi-4 Mini(2.5 GB)を使ってください。24GB以上なら`qwen3:14b`のような大きいモデルも試せます。日本語の文書では多言語対応の埋め込みモデルも試してください。どの箇所が見つかるかはembedderで決まります。
+- はい。Ollamaのモデルは、macOSでは`~/.ollama/models`、Windowsでは`%USERPROFILE%\\.ollama\\models`、Linuxのシステムサービスでは通常`/usr/share/ollama/.ollama/models`にあります。AnythingLLM Desktopのデータは`~/Library/Application Support/anythingllm-desktop/storage`(macOS)、`%APPDATA%\\anythingllm-desktop\\storage`(Windows)、`~/.config/anythi
+- 多くの場合は使えます。PDFにテキストがないと、AnythingLLMは内蔵OCRを試します。結果が悪い場合やテキスト層が壊れている場合は、先に`ocrmypdf --force-ocr input.pdf output.pdf`で処理してください([OCRmyPDF](https://ocrmypdf.readthedocs.io)はオープンソースでTesseractを使います。日本語は`-l jpn+eng`で指定します)。
+- AnythingLLMを終了し、保存先フォルダーをバックアップ用ドライブにコピーします。macOSは`~/Library/Application Support/anythingllm-desktop/storage`、Windowsは`%APPDATA%\\anythingllm-desktop\\storage`、Linuxは`~/.config/anythingllm-desktop/storage`です。解析済み文書、ベクトルDB、チャット履歴を含むアプリのDBが入っています。バージョン1.21.0以降は、Settings → Admin → General Settingsで保存先を
+- ローカルRAGがPDFを無視する、うまく動かないのはなぜですか？
+- 4点を確認してください。1) ファイルがチャットへの添付だけでなく、ワークスペースに埋め込まれていること。2) 抽出されたテキストが読めること(スキャンは文字化けすることがあります)。3) ワークスペース設定の文書類似度のしきい値が厳しすぎないこと(低めを試してください)。4) embedderが言語に合っていること(標準モデルは主に英語で学習されています)。embedderやチャンク設定を変えたら、埋め込み直してください。
+- 約30分でPDFと対話できるローカルRAGを構築。OllamaとAnythingLLMのインストール、埋め込みモデルの設定、チャンク調整、よくある不具合の直し方。
+- 在16 GB内存笔记本上搭建个人RAG的分步教程。组件：Ollama、Qwen3 8B、AnythingLLM、nomic-embed-text。从安装到与自己的PDF对话，大约需要30分钟。
+- 约30分钟搭建能和PDF对话的本地RAG：安装Ollama与AnythingLLM、选择嵌入模型、设置分块，并解决常见故障。
+- 约30分钟在笔记本上和自己的PDF对话：Ollama、Qwen3 8B、AnythingLLM、nomic-embed-text分步教程。
+- **安装Ollama，下载Qwen3 8B，安装AnythingLLM并连接到Ollama，把嵌入模型换成nomic-embed-text，将PDF加入工作区后提问。在16 GB内存的笔记本上约需30分钟，通常模型下载耗时最长。**
+- 安装Ollama（3分钟）、下载Qwen3 8B（100 Mbps下约7分钟）、安装AnythingLLM（4分钟）、连接Ollama并把嵌入模型换成nomic-embed-text（3分钟）、添加PDF（5分钟）、测试提问（5分钟）、设置分块（2分钟）。在16 GB内存的笔记本上合计约30分钟；这些时间是估计值，取决于网速和硬件。选用本地提供方时，对话不需要云端API。
+- 下载应用和模型需要联网；使用本地提供方时，回答在你的电脑上生成
+- 支持 macOS 14+、Windows 10 22H2 及以上版本和 Linux
+- **时间：** 总计约30分钟（估计）。最耗时的通常是下载5.2 GB的模型：100 Mbps约7分钟，50 Mbps约14分钟。
+- **隐私：** 使用Ollama、内置向量库和本地嵌入模型时，PDF和提问都在你的电脑上处理。AnythingLLM默认发送匿名使用遥测，可在设置的Privacy中关闭。
+- **更换默认嵌入模型：** AnythingLLM默认使用all-MiniLM-L6-v2，这是一个主要用英文训练的小模型。第4步换成nomic-embed-text-v1.5。
+- **增大分块重叠：** AnythingLLM按字符计算分块，文档中的默认值是1000字符、重叠20。处理PDF时，把重叠设为200是合理的起点。见第7步。
+- **Qwen3 8B（Q4_K_M）** — 阿里巴巴通义千问团队的80亿参数对话模型，量化版下载大小为5.2 GB，负责生成回答。
+- **AnythingLLM Desktop** — 界面、向量库和RAG流程一体。内置LanceDB，可读取PDF、DOCX、TXT、Markdown和EPUB，并能用Ollama作为LLM提供方。本教程依据v1.21.0的文档核对。
+- **nomic-embed-text-v1.5** — 嵌入模型，下载大小274 MB，768维向量，通过Ollama运行。
+- 本地RAG由四部分组成——运行时（Ollama）、回答模型（Qwen3 8B）、界面与向量库（AnythingLLM）和嵌入模型（nomic-embed-text-v1.5）——在同一台电脑上连接，不需要云端模型API。
+- 添加PDF、提出问题，就能得到附带来源段落的回答。四个组件分工明确：Ollama运行模型，Qwen3 8B撰写回答，AnythingLLM管理分块和向量，nomic-embed-text-v1.5把文本变成检索用的向量。四者都可免费下载。
+- AnythingLLM自带本地模型运行环境和内置嵌入模型，不装Ollama也能用。本教程两者都用Ollama，在第4步设置。
+- **需要一台16 GB内存、20 GB可用空间的电脑，下载用的网络，以及约30分钟。** Ollama要求macOS 14及以上、Windows 10 22H2及以上或Linux。AnythingLLM Desktop 1.21.0要求macOS 13.3及以上。
+- **磁盘：** 留出20 GB较为宽裕。Qwen3 8B下载5.2 GB，嵌入模型274 MB，另外还有两个应用和文档的向量数据。
+- **网络：** 5.2 GB的模型在100 Mbps下约7分钟，50 Mbps约14分钟，25 Mbps约28分钟。
+- **权限：** Windows上安装Ollama无需管理员权限。macOS上可能会请求一次权限，把`ollama`命令加入PATH；Linux安装脚本需要sudo。
+- ollama --version\n# ollama version is 0.40.x
+- **在终端运行`ollama pull qwen3:8b`，下载5.2 GB的量化模型并注册到Ollama。** 在普通家庭宽带下，这是最耗时的一步。
+- **下载大小：** 5.2 GB（Q4_K_M）。100 Mbps约7分钟，50 Mbps约14分钟，25 Mbps约28分钟。
+- **内存较小时：** 8 GB内存可运行`ollama pull phi4-mini`（Phi-4 Mini，2.5 GB），并在第4步选择该模型。处理长文档时回答质量会差一些。
+- **从[anythingllm.com](https://anythingllm.com)下载AnythingLLM Desktop，运行安装程序并打开应用。** 本地使用无需账号。
+- **Windows：** 下载`.exe`安装包，只为当前用户安装；AnythingLLM文档不建议为所有用户安装。如果Windows SmartScreen弹出警告，请先确认文件来自官网。
+- **Linux：** 使用[官方安装脚本](https://docs.anythingllm.com/installation-desktop/linux)：先运行`curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`，再运行`chmod +x installer.sh`和`./installer.sh`。脚本会下载AppImage，并询问是否创建Ubuntu所需的AppArmor规则。
+- **首次启动：** 按提示完成设置。LLM提供方可以一开始就选Ollama，也可以之后在设置中修改（第4步）。
+- AnythingLLM可能预选它自带的模型提供方。评价回答质量之前，请确认LLM提供方是Ollama且模型为`qwen3:8b`。
+- **Embedding Preference面板：** 默认是AnythingLLM内置嵌入模型（all-MiniLM-L6-v2）。先在终端运行`ollama pull nomic-embed-text`（274 MB），再把提供方设为Ollama，选择`nomic-embed-text:latest`并保存。
+- 为什么选nomic-embed-text-v1.5？它采用开放许可（Apache 2.0），可通过Ollama运行，能处理比默认小模型更长的输入。其他选择见[嵌入模型对比](/zh/power-local-llm/best-embedding-models-local-rag-2026)。
+- **打开工作区的文档管理器，上传5–20个PDF，移到工作区后点击“Save and Embed”。** AnythingLLM提取文本、分块、通过Ollama生成向量并存入LanceDB。直接拖进聊天框的文件会作为全文附加，而不会做嵌入。
+- **支持格式：** PDF、DOCX、TXT、MD、EPUB和网页链接。如果PDF完全没有文字，AnythingLLM会尝试内置OCR；扫描质量差时请先自行OCR（见故障排查）。
+- **耗时：** 解析和嵌入时间取决于硬件、页数以及是否运行OCR。先用少量文件检查效果，再添加大文件夹。
+- 扫描版PDF的文字层可能是乱的：屏幕上看着正常，提取出来却是乱码，检索也就失败了。用`pdftotext file.pdf -`（poppler-utils）可以查看文字层的实际内容。
+- **在工作区聊天框输入问题。AnythingLLM把问题向量化，从LanceDB取出最匹配的分块，加入提示词发给Ollama，然后显示回答。** 耗时取决于硬件和模型。
+- **打开 Settings → AI Providers → Text Splitter & Chunking。Text Chunk Size保持1000，把Text Chunk Overlap从20改为200并保存。然后把文档从工作区移除，重新嵌入。** 两个数值的单位都是字符，不是token。
+- **为什么增加重叠：** 在分块边界被切开的句子，更可能完整地出现在其中一个分块里。1000个英文字符约等于250个token。
+- **重新嵌入：** 新的分块设置只对之后嵌入的文档生效。已有文档要移除后重新嵌入才会改变。
+- **Max Context Snippets：** 位于工作区设置的Vector Database中，默认为4。回答缺细节时试6–8，无关分块干扰模型时试2–3。
+- 修改前后问同样的5个问题做对比，每次只改一项。两个参数的说明见[AnythingLLM分块文档](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting)。
+- 等一分钟：第一次请求需要把模型载入内存。如果一直没反应，请确认Ollama正在运行。
+- 执行第4步（nomic-embed-text）和第7步（重叠200），移除文档后重新嵌入。
+- 用[OCRmyPDF](https://ocrmypdf.readthedocs.io)自行识别：`ocrmypdf input.pdf output.pdf`，然后上传新文件。
+- 先确认系统要求：Ollama需要macOS 14及以上，或Windows 10 22H2及以上。只从[ollama.com/download](https://ollama.com/download)下载。Linux安装脚本需要sudo；没有sudo时按[手动安装说明](https://docs.ollama.com/linux)操作。
+- 每次会话的第一次嵌入较慢，因为Ollama要先把嵌入模型载入内存，之后会快一些。如果一直很慢，请关闭其他应用释放内存，并检查扫描文件是否正在做OCR。
+- 可以一次选很多文件。实际能处理多少取决于内存、磁盘和解析时间，建议分批添加。文档量很大时请看[本地与1000个PDF对话](/zh/power-local-llm/chat-with-1000-pdfs-locally)。
+- 先去掉密码，例如运行`qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf`（qpdf免费），再上传新文件。AnythingLLM会把提取出的文本保存在磁盘上，内容敏感时请删除无密码的副本并保护好存储文件夹。
+- 按顺序尝试：换成nomic-embed-text（第4步），把重叠提高到200并重新嵌入（第7步），再把Max Context Snippets从4提高到6。仍然不准时，请清理文档，例如删除重复页眉，或把很长的PDF按章节拆分。
+- 16 GB内存用Qwen3 8B是合理的起点。8 GB请用Phi-4 Mini（2.5 GB）。24 GB及以上可以试`qwen3:14b`等更大的模型。中文文档建议同时测试多语言嵌入模型，因为能找到哪些段落由嵌入模型决定。
+- 可以。Ollama模型在macOS上位于`~/.ollama/models`，Windows上位于`%USERPROFILE%\\.ollama\\models`，Linux系统服务通常在`/usr/share/ollama/.ollama/models`。AnythingLLM Desktop的数据位于`~/Library/Application Support/anythingllm-desktop/storage`（macOS）、`%APPDATA%\\anythingllm-desktop\\storage`（Windows）或`~/.config/anythingllm-deskto
+- 多数情况下可以。当PDF不含文字时，AnythingLLM会尝试内置OCR。如果识别效果差或文字层损坏，先用`ocrmypdf --force-ocr input.pdf output.pdf`处理（[OCRmyPDF](https://ocrmypdf.readthedocs.io)是开源工具，基于Tesseract；中文用`-l chi_sim+eng`）。
+- 关闭AnythingLLM，把存储文件夹复制到备份盘：macOS为`~/Library/Application Support/anythingllm-desktop/storage`，Windows为`%APPDATA%\\anythingllm-desktop\\storage`，Linux为`~/.config/anythingllm-desktop/storage`。里面有解析后的文档、向量库和包含聊天记录的应用数据库。从1.21.0版起，还可以在 Settings → Admin → General Settings 中更改数据存放位置。
+- 检查四点。1）文件已嵌入工作区，而不只是附加到某次聊天。2）提取出的文字可读，扫描件可能是乱码。3）工作区设置里的文档相似度阈值没有过严（试试调低）。4）嵌入模型适合你的语言：默认模型主要用英文训练。更换嵌入模型或分块设置后要重新嵌入。
+- 约30分钟搭建能和PDF对话的本地RAG：安装Ollama与AnythingLLM、选择嵌入模型、设置分块，并解决常见故障。
+- Guía paso a paso para montar un sistema RAG personal en un portátil con 16 GB de RAM. Componentes: Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text. Calcula unos 30 minutos desde la instalación hasta chatear con tus PDF.
+- Chatea con tus PDF en local en unos 30 minutos: instala Ollama y AnythingLLM, elige el embedder, ajusta los fragmentos y corrige fallos comunes.
+- Chatea con tus PDF en tu portátil en unos 30 minutos: Ollama, Qwen3 8B, AnythingLLM y nomic-embed-text, paso a paso.
+- **Instala Ollama, descarga Qwen3 8B, instala AnythingLLM, conéctalo a Ollama, cambia el modelo de embeddings a nomic-embed-text, añade tus PDF a un espacio de trabajo y pregunta. En un portátil con 16 GB de RAM, calcula unos 30 minutos; la descarga del modelo suele ser el paso más largo.**
+- Instala Ollama (3 min), descarga Qwen3 8B (unos 7 min a 100 Mbps), instala AnythingLLM (4 min), conéctalo a Ollama y cambia el embedder a nomic-embed-text (3 min), añade tus PDF (5 min), prueba preguntas (5 min) y ajusta los fragmentos (2 min). Son unos 30 minutos en un portátil con 16 GB de RAM; lo
+- Necesitas internet para descargar las apps y los modelos; con proveedores locales, las respuestas se generan en tu equipo
+- Funciona en macOS 14+, Windows 10 22H2 o posterior y Linux
+- Paso 2: Descargar Qwen3 8B (7 min)
+- **Tiempo:** unos 30 minutos en total (estimación). El paso más largo suele ser la descarga del modelo de 5.2 GB: unos 7 minutos a 100 Mbps y 14 a 50 Mbps.
+- **Privacidad:** con Ollama, la base vectorial integrada y un embedder local, tus PDF y preguntas se procesan en tu equipo. AnythingLLM envía telemetría de uso anónima por defecto; puedes desactivarla en los ajustes, en Privacy.
+- **Cambia el embedder por defecto:** AnythingLLM empieza con all-MiniLM-L6-v2, un modelo pequeño entrenado sobre todo en inglés. El paso 4 cambia a nomic-embed-text-v1.5.
+- **Sube el solapamiento:** AnythingLLM mide los fragmentos en caracteres; el valor por defecto documentado es 1000 con 20 de solapamiento. Para PDF, 200 es un buen punto de partida. Consulta el paso 7.
+- **Qwen3 8B (Q4_K_M)** — un modelo de chat de 8000 millones de parámetros del equipo Qwen de Alibaba, cuantizado en una descarga de 5.2 GB. Es el que redacta las respuestas.
+- **AnythingLLM Desktop** — la interfaz, la base vectorial y el flujo RAG. Incluye LanceDB, lee PDF, DOCX, TXT, Markdown y EPUB y puede usar Ollama como proveedor LLM. Esta guía se contrastó con la documentación de la v1.21.0.
+- **nomic-embed-text-v1.5** — el modelo de embeddings, una descarga de 274 MB con vectores de 768 dimensiones, ejecutado con Ollama.
+- Un sistema RAG local son cuatro piezas —un runtime (Ollama), un modelo de respuesta (Qwen3 8B), una interfaz con almacén vectorial (AnythingLLM) y un modelo de embeddings (nomic-embed-text-v1.5)— conectadas en un mismo equipo, sin necesidad de una API de modelos en la nube.
+- Añade un PDF, haz una pregunta y recibe una respuesta con los pasajes de origen. Las cuatro piezas se reparten el trabajo: Ollama ejecuta los modelos, Qwen3 8B redacta, AnythingLLM gestiona fragmentos y vectores, y nomic-embed-text-v1.5 convierte el texto en los vectores para la búsqueda. Las cuatro
+- AnythingLLM también incluye su propio motor local de modelos y un embedder integrado, así que funciona sin Ollama. Esta guía usa Ollama para ambos; lo configuras en el paso 4.
+- **Un equipo con 16 GB de RAM, 20 GB libres, conexión para las descargas y unos 30 minutos.** Ollama necesita macOS 14 o posterior, Windows 10 22H2 o posterior, o Linux. AnythingLLM Desktop 1.21.0 necesita macOS 13.3 o posterior.
+- **Disco:** 20 GB libres dejan margen. Qwen3 8B ocupa 5.2 GB, el modelo de embeddings 274 MB, más las dos apps y los datos vectoriales de tus documentos.
+- **Red:** el modelo de 5.2 GB tarda unos 7 minutos a 100 Mbps, 14 a 50 Mbps y 28 a 25 Mbps.
+- **Permisos:** en Windows, Ollama se instala sin permisos de administrador. En macOS puede pedir una vez permiso para añadir el comando `ollama` al PATH; el script de Linux usa sudo.
+- ollama --version\n# ollama version is 0.40.x
+- Paso 2: Descargar Qwen3 8B (7 min)
+- **Ejecuta `ollama pull qwen3:8b` en una terminal. Descarga el modelo cuantizado de 5.2 GB y lo registra en Ollama.** Con una conexión doméstica normal es el paso más largo.
+- **Tamaño:** 5.2 GB (Q4_K_M). Calcula unos 7 minutos a 100 Mbps, 14 a 50 Mbps y 28 a 25 Mbps.
+- **Alternativa con poca RAM:** con 8 GB, ejecuta `ollama pull phi4-mini` (Phi-4 Mini, 2.5 GB) y selecciona ese modelo en el paso 4. Las respuestas serán peores con documentos largos.
+- **Descarga AnythingLLM Desktop desde [anythingllm.com](https://anythingllm.com), ejecuta el instalador y abre la app.** Para usarla en local no necesitas cuenta.
+- **Windows:** descarga el instalador `.exe` e instala solo para el usuario actual; la documentación de AnythingLLM desaconseja instalar para todos los usuarios. Si Windows SmartScreen te avisa, comprueba que el archivo viene del sitio oficial antes de continuar.
+- **Linux:** usa el [script de instalación oficial](https://docs.anythingllm.com/installation-desktop/linux): `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`, luego `chmod +x installer.sh` y `./installer.sh`. Descarga el AppImage y ofrece crear la regla AppArmor que Ubuntu
+- **Primer arranque:** sigue las pantallas de configuración. Puedes elegir Ollama como proveedor LLM desde el principio o cambiarlo después en los ajustes (paso 4).
+- AnythingLLM puede preseleccionar su propio proveedor de modelos integrado. Comprueba que el proveedor LLM es Ollama con `qwen3:8b` antes de juzgar las respuestas.
+- **Panel Embedding Preference:** por defecto usa el embedder integrado de AnythingLLM (all-MiniLM-L6-v2). Ejecuta antes `ollama pull nomic-embed-text` en la terminal (274 MB), elige Ollama como proveedor, selecciona `nomic-embed-text:latest` y guarda.
+- ¿Por qué nomic-embed-text-v1.5? Tiene licencia abierta (Apache 2.0), funciona con Ollama y admite entradas más largas que el modelo pequeño por defecto. Para otras opciones, consulta la [comparativa de modelos de embeddings](/es/power-local-llm/best-embedding-models-local-rag-2026).
+- **Abre el gestor de documentos de tu espacio de trabajo, sube de 5 a 20 PDF, muévelos al espacio y haz clic en "Save and Embed".** AnythingLLM extrae el texto, lo divide en fragmentos, genera los embeddings con Ollama y guarda los vectores en LanceDB. Los archivos que arrastras directamente al chat 
+- **Formatos:** PDF, DOCX, TXT, MD, EPUB y enlaces web. Si un PDF no tiene nada de texto, AnythingLLM prueba su OCR integrado; con escaneos malos, pasa antes tu propio OCR (ver solución de problemas).
+- **Duración:** el análisis y la indexación dependen del equipo, del número de páginas y del OCR. Empieza con pocos archivos y revisa los resultados antes de añadir una carpeta grande.
+- Un PDF escaneado puede tener una capa de texto defectuosa: se ve bien en pantalla, pero el texto extraído no tiene sentido y la búsqueda falla. Con `pdftotext file.pdf -` (poppler-utils) ves lo que contiene realmente.
+- **Escribe una pregunta en el chat del espacio de trabajo. AnythingLLM la convierte en un vector, recupera los fragmentos más parecidos de LanceDB, los añade al prompt, lo envía a Ollama y muestra la respuesta.** Lo que tarda depende de tu equipo y del modelo.
+- **Abre Settings → AI Providers → Text Splitter & Chunking. Deja Text Chunk Size en 1000, sube Text Chunk Overlap de 20 a 200 y guarda. Después quita los documentos del espacio y vuelve a indexarlos.** Ambos valores son caracteres, no tokens.
+- **Por qué más solapamiento:** una frase cortada en el límite de un fragmento tiene más probabilidades de aparecer entera en uno de los dos. 1000 caracteres son unos 250 tokens en inglés.
+- **Reindexar:** los ajustes nuevos solo se aplican a documentos indexados después. Los anteriores conservan sus fragmentos hasta que los quites y los indexes de nuevo.
+- **Max Context Snippets:** en los ajustes del espacio, en Vector Database; por defecto 4. Prueba 6–8 si faltan detalles, o 2–3 si fragmentos irrelevantes distraen al modelo.
+- Haz las mismas 5 preguntas antes y después, y cambia un solo ajuste cada vez. La [documentación de AnythingLLM sobre fragmentación](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting) explica ambos valores.
+- Espera un minuto: la primera petición tiene que cargar el modelo en memoria. Si no pasa nada, comprueba que Ollama está en marcha.
+- Mala coincidencia: embedder por defecto y poco solapamiento
+- Aplica el paso 4 (nomic-embed-text) y el paso 7 (solapamiento 200), quita los documentos y vuelve a indexarlos.
+- Sigue seleccionado otro LLM o se recupera muy poco contexto
+- El PDF es un escaneo y el OCR integrado falló o dio un texto pobre
+- Ejecuta tú el OCR con [OCRmyPDF](https://ocrmypdf.readthedocs.io): `ocrmypdf input.pdf output.pdf`. Luego sube el archivo nuevo.
+- Un RAG local puede facilitar la protección de datos porque los documentos no van a un proveedor de IA en la nube, pero no hace que un tratamiento cumpla la ley por sí solo. Esto no es asesoramiento legal.
+- **RGPD y leyes latinoamericanas:** aunque proceses en local, sigues siendo responsable de los datos personales (base legal, seguridad, plazos de borrado). Las normas varían según el país.
+- **Sectores regulados:** en finanzas, salud, derecho o sector público, revisa tus obligaciones y la configuración, incluida la telemetría, antes de cargar documentos reales.
+- **Cómo empezar:** haz una prueba con documentos sin datos sensibles en un solo equipo. El software es gratuito; el hardware, las copias de seguridad y el mantenimiento corren de tu cuenta.
+- Revisa primero los requisitos: Ollama necesita macOS 14 o posterior, o Windows 10 22H2 o posterior. Descarga solo desde [ollama.com/download](https://ollama.com/download). En Linux el script necesita sudo; si no lo tienes, sigue la [instalación manual](https://docs.ollama.com/linux).
+- La primera indexación de la sesión es lenta porque Ollama tiene que cargar el modelo de embeddings en memoria. Después va más rápido. Si sigue muy lenta, cierra otras apps para liberar RAM y comprueba si se está ejecutando OCR sobre escaneos.
+- Puedes seleccionar muchos archivos a la vez. Cuántos van bien depende de la RAM, el disco y el tiempo de análisis, así que añádelos por tandas. Para colecciones grandes, consulta la guía para [chatear con 1000 PDF en local](/es/power-local-llm/chat-with-1000-pdfs-locally).
+- Quita primero la contraseña, por ejemplo con `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf` (qpdf es gratuito), y sube el archivo nuevo. AnythingLLM guarda el texto extraído en tu disco, así que borra la copia sin protección y protege la carpeta de almacenamiento si el contenido es se
+- En este orden: cambia a nomic-embed-text (paso 4), sube el solapamiento a 200 y reindexa (paso 7) y después sube Max Context Snippets de 4 a 6. Si aún falla, limpia los documentos, por ejemplo quitando encabezados repetidos o dividiendo PDF muy largos por capítulos.
+- Qwen3 8B es un buen punto de partida con 16 GB de RAM. Con 8 GB, usa Phi-4 Mini (2.5 GB). Con 24 GB o más puedes probar un modelo mayor como `qwen3:14b`. Con documentos que no estén en inglés, prueba también un modelo de embeddings multilingüe, porque el embedder decide qué pasajes se encuentran.
+- Sí. Los modelos de Ollama están en `~/.ollama/models` en macOS, `%USERPROFILE%\\.ollama\\models` en Windows y normalmente `/usr/share/ollama/.ollama/models` en Linux con el servicio del sistema. Los datos de AnythingLLM Desktop están en `~/Library/Application Support/anythingllm-desktop/storage` (ma
+- A menudo sí. AnythingLLM prueba su OCR integrado cuando un PDF no contiene texto. Si el resultado es pobre o la capa de texto está dañada, procesa antes el archivo con `ocrmypdf --force-ocr input.pdf output.pdf` ([OCRmyPDF](https://ocrmypdf.readthedocs.io) es de código abierto y usa Tesseract; añade
+- Cierra AnythingLLM y copia su carpeta de almacenamiento a un disco de copia de seguridad: `~/Library/Application Support/anythingllm-desktop/storage` en macOS, `%APPDATA%\\anythingllm-desktop\\storage` en Windows, `~/.config/anythingllm-desktop/storage` en Linux. Contiene los documentos procesados, 
+- ¿Por qué mi RAG local no funciona o ignora mi PDF?
+- Comprueba cuatro cosas. 1) El archivo está indexado en el espacio de trabajo, no solo adjunto a un chat. 2) El texto extraído se puede leer; los escaneos pueden dar basura. 3) El umbral de similitud de documentos en los ajustes del espacio no es demasiado estricto (prueba uno más bajo). 4) El embedd
+- Chatea con tus PDF en local en unos 30 minutos: instala Ollama y AnythingLLM, elige el embedder, ajusta los fragmentos y corrige fallos comunes.
+- Ollama RAG 구축: PDF 로컬 RAG 단계별 가이드
+- RAM 16GB 노트북에 개인용 RAG를 구축하는 단계별 안내입니다. 구성은 Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text입니다. 설치부터 내 PDF와 대화하기까지 약 30분을 예상하십시오.
+- 약 30분 만에 PDF와 대화하는 로컬 RAG를 구축합니다. Ollama와 AnythingLLM 설치, 임베딩 모델 선택, 청크 설정, 자주 생기는 문제 해결.
+- 약 30분 만에 노트북에서 내 PDF와 대화하기: Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text 단계별 안내.
+- **Ollama를 설치하고 Qwen3 8B를 내려받은 뒤, AnythingLLM을 설치해 Ollama에 연결하고, 임베딩 모델을 nomic-embed-text로 바꾸고, PDF를 워크스페이스에 추가해 질문하십시오. RAM 16GB 노트북에서 약 30분이 걸리며, 보통 모델 다운로드가 가장 오래 걸립니다.**
+- Ollama 설치(3분), Qwen3 8B 다운로드(100 Mbps에서 약 7분), AnythingLLM 설치(4분), Ollama 연결 및 임베더를 nomic-embed-text로 변경(3분), PDF 추가(5분), 테스트 질문(5분), 청크 설정(2분) 순서입니다. RAM 16GB 노트북에서 총 30분 정도 걸리며, 시간은 추정치이고 회선과 하드웨어에 따라 달라집니다. 로컬 제공자를 선택하면 클라우드 API 없이 대화할 수 있습니다.
+- 앱과 모델 다운로드에는 인터넷이 필요합니다. 로컬 제공자를 사용하면 답변은 내 컴퓨터에서 생성됩니다
+- macOS 14 이상, Windows 10 22H2 이상, Linux에서 작동합니다
+- **시간:** 총 약 30분(추정). 가장 오래 걸리는 단계는 보통 5.2 GB 모델 다운로드로, 100 Mbps에서 약 7분, 50 Mbps에서 약 14분입니다.
+- **프라이버시:** Ollama, 내장 벡터 저장소, 로컬 임베더를 사용하면 PDF와 질문은 내 컴퓨터에서 처리됩니다. AnythingLLM은 기본적으로 익명 사용 통계(텔레메트리)를 전송하며, 설정의 Privacy에서 끌 수 있습니다.
+- **기본 임베더 변경:** AnythingLLM의 기본값은 주로 영어로 학습된 소형 모델 all-MiniLM-L6-v2입니다. 4단계에서 nomic-embed-text-v1.5로 바꿉니다.
+- **청크 겹침 늘리기:** AnythingLLM은 청크를 문자 수로 계산하며, 문서상 기본값은 1000자와 겹침 20자입니다. PDF에는 겹침 200이 적절한 출발점입니다. 7단계를 참고하십시오.
+- **Qwen3 8B (Q4_K_M)** — Alibaba Qwen 팀의 80억 파라미터 대화 모델로, 양자화 버전의 다운로드 크기는 5.2 GB입니다. 답변을 작성합니다.
+- **AnythingLLM Desktop** — 인터페이스, 벡터 저장소, RAG 파이프라인을 담당합니다. LanceDB가 내장되어 있고 PDF, DOCX, TXT, Markdown, EPUB을 읽으며 Ollama를 LLM 제공자로 쓸 수 있습니다. 이 가이드는 v1.21.0 문서를 기준으로 확인했습니다.
+- **nomic-embed-text-v1.5** — 임베딩 모델입니다. 다운로드 274 MB, 768차원 벡터이며 Ollama로 실행합니다.
+- 로컬 RAG는 런타임(Ollama), 응답 모델(Qwen3 8B), 인터페이스와 벡터 저장소(AnythingLLM), 임베딩 모델(nomic-embed-text-v1.5) 네 가지를 한 컴퓨터에서 연결한 것으로, 클라우드 모델 API가 필요하지 않습니다.
+- PDF를 추가하고 질문하면 출처 구절과 함께 답변을 받습니다. 네 구성 요소가 일을 나눕니다. Ollama는 모델을 실행하고, Qwen3 8B는 답변을 쓰고, AnythingLLM은 청크와 벡터를 관리하며, nomic-embed-text-v1.5는 텍스트를 검색용 벡터로 바꿉니다. 네 가지 모두 무료로 내려받을 수 있습니다.
+- AnythingLLM에는 자체 로컬 모델 실행 환경과 내장 임베더도 있어 Ollama 없이도 작동합니다. 이 가이드는 둘 다 Ollama를 사용하며 4단계에서 설정합니다.
+- **RAM 16GB, 여유 공간 20GB의 컴퓨터, 다운로드용 인터넷, 약 30분이 필요합니다.** Ollama는 macOS 14 이상, Windows 10 22H2 이상 또는 Linux가 필요합니다. AnythingLLM Desktop 1.21.0은 macOS 13.3 이상이 필요합니다.
+- **디스크:** 여유 공간 20GB면 넉넉합니다. Qwen3 8B는 5.2 GB, 임베딩 모델은 274 MB이며, 두 앱과 문서의 벡터 데이터 공간도 필요합니다.
+- **네트워크:** 5.2 GB 모델은 100 Mbps에서 약 7분, 50 Mbps에서 약 14분, 25 Mbps에서 약 28분 걸립니다.
+- **권한:** Windows에서 Ollama는 관리자 권한 없이 설치됩니다. macOS에서는 `ollama` 명령을 PATH에 추가하기 위해 한 번 권한을 요청할 수 있고, Linux 설치 스크립트는 sudo를 사용합니다.
+- ollama --version\n# ollama version is 0.40.x
+- **터미널에서 `ollama pull qwen3:8b`를 실행합니다. 양자화된 5.2 GB 모델을 내려받아 Ollama에 등록합니다.** 일반적인 가정용 회선에서는 가장 오래 걸리는 단계입니다.
+- **다운로드 크기:** 5.2 GB (Q4_K_M). 100 Mbps에서 약 7분, 50 Mbps에서 약 14분, 25 Mbps에서 약 28분입니다.
+- **RAM이 적은 경우:** 8GB라면 `ollama pull phi4-mini`(Phi-4 Mini, 2.5 GB)를 실행하고 4단계에서 이 모델을 선택하십시오. 긴 문서에서는 답변 품질이 떨어집니다.
+- **[anythingllm.com](https://anythingllm.com)에서 AnythingLLM Desktop을 내려받아 설치한 후 앱을 엽니다.** 로컬 사용에는 계정이 필요하지 않습니다.
+- **Windows:** `.exe` 설치 파일을 받아 현재 사용자용으로만 설치합니다. AnythingLLM 문서는 모든 사용자용 설치를 권장하지 않습니다. Windows SmartScreen 경고가 나오면 공식 사이트에서 받은 파일인지 확인한 후 진행하십시오.
+- **Linux:** [공식 설치 스크립트](https://docs.anythingllm.com/installation-desktop/linux)를 사용합니다. `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh` 실행 후 `chmod +x installer.sh`와 `./installer.sh`를 실행합니다. AppImage를 내려받고 Ubuntu에 필요한 AppArmor 규칙 생성을 안내합니다.
+- **첫 실행:** 설정 화면을 따라갑니다. LLM 제공자는 처음에 Ollama를 선택해도 되고 나중에 설정에서 바꿔도 됩니다(4단계).
+- AnythingLLM은 자체 내장 모델 제공자를 미리 선택해 둘 수 있습니다. 답변 품질을 판단하기 전에 LLM 제공자가 Ollama의 `qwen3:8b`인지 확인하십시오.
+- **Embedding Preference 패널:** 기본값은 AnythingLLM 내장 임베더(all-MiniLM-L6-v2)입니다. 먼저 터미널에서 `ollama pull nomic-embed-text`(274 MB)를 실행한 뒤 제공자를 Ollama로 바꾸고 `nomic-embed-text:latest`를 선택해 저장합니다.
+- nomic-embed-text-v1.5를 쓰는 이유는 개방형 라이선스(Apache 2.0)이고, Ollama에서 실행되며, 기본 소형 모델보다 긴 입력을 처리하기 때문입니다. 다른 선택지는 [임베딩 모델 비교](/ko/power-local-llm/best-embedding-models-local-rag-2026)를 참고하십시오.
+- **워크스페이스의 문서 관리 창을 열고 PDF 5~20개를 업로드한 뒤 워크스페이스로 옮기고 "Save and Embed"를 클릭합니다.** AnythingLLM이 텍스트를 추출해 청크로 나누고 Ollama로 임베딩을 만들어 LanceDB에 저장합니다. 채팅창에 바로 끌어다 놓은 파일은 임베딩되지 않고 전체 텍스트로 첨부됩니다.
+- **지원 형식:** PDF, DOCX, TXT, MD, EPUB, 웹 링크. PDF에 텍스트가 전혀 없으면 AnythingLLM이 내장 OCR을 시도합니다. 스캔 품질이 나쁘면 먼저 직접 OCR을 실행하십시오(문제 해결 참고).
+- **소요 시간:** 분석과 임베딩 시간은 하드웨어, 쪽수, OCR 실행 여부에 따라 다릅니다. 파일 몇 개로 결과를 확인한 후 큰 폴더를 추가하십시오.
+- 스캔한 PDF는 텍스트 층이 깨져 있을 수 있습니다. 화면에서는 정상이지만 추출한 텍스트가 엉망이면 검색이 실패합니다. `pdftotext file.pdf -`(poppler-utils)로 실제 내용을 확인할 수 있습니다.
+- **워크스페이스 채팅에 질문을 입력합니다. AnythingLLM은 질문을 벡터로 바꾸고 LanceDB에서 가장 잘 맞는 청크를 찾아 프롬프트에 넣은 뒤 Ollama에 보내 답변을 표시합니다.** 소요 시간은 하드웨어와 모델에 따라 다릅니다.
+- **Settings → AI Providers → Text Splitter & Chunking을 엽니다. Text Chunk Size는 1000으로 두고 Text Chunk Overlap을 20에서 200으로 올린 후 저장합니다. 그런 다음 문서를 워크스페이스에서 제거하고 다시 임베딩합니다.** 두 값 모두 토큰이 아니라 문자 수입니다.
+- **겹침을 늘리는 이유:** 청크 경계에서 잘린 문장이 둘 중 한 청크에 온전히 남을 가능성이 커집니다. 영어 1000자는 약 250토큰입니다.
+- **재임베딩:** 새 분할 설정은 이후에 임베딩하는 문서에만 적용됩니다. 기존 문서는 제거 후 다시 임베딩해야 바뀝니다.
+- **Max Context Snippets:** 워크스페이스 설정의 Vector Database에 있으며 기본값은 4입니다. 세부 내용이 빠지면 6~8, 관련 없는 청크가 방해하면 2~3을 시도하십시오.
+- 변경 전후에 같은 질문 5개로 비교하고 한 번에 한 가지 설정만 바꾸십시오. 두 값은 [AnythingLLM 텍스트 분할 문서](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting)에 설명되어 있습니다.
+- 1분 정도 기다립니다. 첫 요청에서는 모델을 메모리에 올려야 합니다. 반응이 없으면 Ollama가 실행 중인지 확인하십시오.
+- 질문과 청크의 일치가 약함: 기본 임베더, 적은 겹침
+- 4단계(nomic-embed-text)와 7단계(겹침 200)를 적용한 뒤 문서를 제거하고 다시 임베딩합니다.
+- 다른 LLM이 선택되어 있거나 가져오는 문맥이 너무 적음
+- 스캔 PDF인데 내장 OCR이 실패했거나 품질이 낮음
+- [OCRmyPDF](https://ocrmypdf.readthedocs.io)로 직접 OCR을 실행합니다: `ocrmypdf input.pdf output.pdf`. 그런 다음 새 파일을 업로드합니다.
+- 로컬 RAG는 문서를 클라우드 AI 업체에 보내지 않으므로 개인정보 보호에 도움이 될 수 있습니다. 그러나 그것만으로 법 준수가 보장되지는 않습니다. 이 글은 법률 자문이 아닙니다.
+- **개인정보 보호법(PIPA):** 로컬에서 처리해도 처리 근거, 접근 통제, 파기 등 개인정보 처리자의 의무는 그대로 남습니다.
+- **규제 산업:** 금융, 의료, 법률, 공공 부문은 실제 문서를 넣기 전에 해당 규정과 텔레메트리를 포함한 설정을 검토하십시오.
+- **시작 방법:** 민감 정보가 없는 문서로 컴퓨터 한 대에서 먼저 시험하십시오. 소프트웨어는 무료이지만 하드웨어와 운영에는 비용과 시간이 듭니다.
+- 먼저 시스템 요구 사항을 확인하십시오. Ollama는 macOS 14 이상 또는 Windows 10 22H2 이상이 필요합니다. [ollama.com/download](https://ollama.com/download)에서만 내려받으십시오. Linux 설치 스크립트에는 sudo가 필요하며, 없으면 [수동 설치 안내](https://docs.ollama.com/linux)를 따르십시오.
+- 세션의 첫 임베딩은 Ollama가 임베딩 모델을 메모리에 올려야 해서 느립니다. 이후에는 빨라집니다. 계속 느리면 다른 앱을 닫아 RAM을 확보하고, 스캔 파일에서 OCR이 실행 중인지 확인하십시오.
+- 여러 파일을 한 번에 선택할 수 있습니다. 원활하게 처리되는 수는 RAM, 디스크, 분석 시간에 따라 다르므로 나눠서 추가하십시오. 대량 문서는 [PDF 1000개와 로컬에서 대화하기](/ko/power-local-llm/chat-with-1000-pdfs-locally)를 참고하십시오.
+- 먼저 암호를 해제합니다. 예를 들어 `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf`(qpdf는 무료)를 실행한 뒤 새 파일을 업로드하십시오. AnythingLLM은 추출한 텍스트를 디스크에 저장하므로, 민감한 내용이면 암호 없는 사본을 삭제하고 저장 폴더를 보호하십시오.
+- 순서대로 시도하십시오. nomic-embed-text로 변경(4단계), 겹침을 200으로 올리고 재임베딩(7단계), 그다음 Max Context Snippets를 4에서 6으로 올립니다. 그래도 맞지 않으면 반복되는 머리글을 지우거나 긴 PDF를 장별로 나누는 등 문서를 정리하십시오.
+- RAM 16GB에는 Qwen3 8B가 적절한 출발점입니다. 8GB라면 Phi-4 Mini(2.5 GB)를 사용하십시오. 24GB 이상이면 `qwen3:14b` 같은 더 큰 모델도 시도할 수 있습니다. 한국어 문서는 다국어 임베딩 모델도 시험해 보십시오. 어떤 구절이 검색될지는 임베더가 결정합니다.
+- 가능합니다. Ollama 모델은 macOS에서는 `~/.ollama/models`, Windows에서는 `%USERPROFILE%\\.ollama\\models`, Linux 시스템 서비스에서는 보통 `/usr/share/ollama/.ollama/models`에 있습니다. AnythingLLM Desktop 데이터는 `~/Library/Application Support/anythingllm-desktop/storage`(macOS), `%APPDATA%\\anythingllm-desktop\\storage`(Windows), `
+- 대부분 가능합니다. PDF에 텍스트가 없으면 AnythingLLM이 내장 OCR을 시도합니다. 결과가 나쁘거나 텍스트 층이 손상된 경우에는 먼저 `ocrmypdf --force-ocr input.pdf output.pdf`로 처리하십시오([OCRmyPDF](https://ocrmypdf.readthedocs.io)는 Tesseract 기반 오픈 소스이며, 한국어는 `-l kor+eng`로 지정합니다).
+- AnythingLLM을 종료하고 저장 폴더를 백업 드라이브에 복사합니다. macOS는 `~/Library/Application Support/anythingllm-desktop/storage`, Windows는 `%APPDATA%\\anythingllm-desktop\\storage`, Linux는 `~/.config/anythingllm-desktop/storage`입니다. 분석된 문서, 벡터 데이터베이스, 대화 기록이 담긴 앱 데이터베이스가 들어 있습니다. 1.21.0 버전부터는 Settings → Admin → General 
+- 로컬 RAG가 작동하지 않거나 PDF를 무시하는 이유는 무엇입니까?
+- 네 가지를 확인하십시오. 1) 파일이 채팅에 첨부만 된 것이 아니라 워크스페이스에 임베딩되었는지. 2) 추출된 텍스트가 읽을 수 있는지(스캔본은 깨질 수 있습니다). 3) 워크스페이스 설정의 문서 유사도 임계값이 너무 엄격하지 않은지(더 낮춰 보십시오). 4) 임베더가 사용 언어에 맞는지(기본 모델은 주로 영어로 학습되었습니다). 임베더나 청크 설정을 바꾼 뒤에는 다시 임베딩하십시오.
+- 약 30분 만에 PDF와 대화하는 로컬 RAG를 구축합니다. Ollama와 AnythingLLM 설치, 임베딩 모델 선택, 청크 설정, 자주 생기는 문제 해결.
+- Um guia passo a passo para montar um RAG pessoal em um notebook com 16 GB de RAM. Componentes: Ollama, Qwen3 8B, AnythingLLM, nomic-embed-text. Reserve cerca de 30 minutos da instalação até conversar com seus PDFs.
+- Converse com seus PDFs localmente em cerca de 30 minutos: instale Ollama e AnythingLLM, escolha o embedder, ajuste os chunks e resolva falhas comuns.
+- Converse com seus PDFs no notebook em cerca de 30 minutos: Ollama, Qwen3 8B, AnythingLLM e nomic-embed-text, passo a passo.
+- **Instale o Ollama, baixe o Qwen3 8B, instale o AnythingLLM, conecte-o ao Ollama, troque o modelo de embeddings para nomic-embed-text, adicione seus PDFs a um workspace e pergunte. Em um notebook com 16 GB de RAM, reserve cerca de 30 minutos; o download do modelo costuma ser a etapa mais longa.**
+- Instale o Ollama (3 min), baixe o Qwen3 8B (cerca de 7 min a 100 Mbps), instale o AnythingLLM (4 min), conecte-o ao Ollama e troque o embedder para nomic-embed-text (3 min), adicione seus PDFs (5 min), teste perguntas (5 min) e ajuste os chunks (2 min). São cerca de 30 minutos em um notebook com 16 
+- A internet é necessária para baixar os apps e modelos; com provedores locais, as respostas são geradas no seu computador
+- Funciona no macOS 14+, Windows 10 22H2 ou mais recente e Linux
+- Passo 2: Baixar o Qwen3 8B (7 min)
+- **Tempo:** cerca de 30 minutos no total (estimativa). A etapa mais longa costuma ser o download do modelo de 5.2 GB: cerca de 7 minutos a 100 Mbps e 14 a 50 Mbps.
+- **Privacidade:** com Ollama, o banco vetorial integrado e um embedder local, seus PDFs e perguntas são processados no seu computador. O AnythingLLM envia telemetria de uso anônima por padrão; você pode desativá-la nas configurações, em Privacy.
+- **Troque o embedder padrão:** o AnythingLLM começa com o all-MiniLM-L6-v2, um modelo pequeno treinado principalmente em inglês. A etapa 4 muda para o nomic-embed-text-v1.5.
+- **Aumente a sobreposição:** o AnythingLLM mede os chunks em caracteres; o padrão documentado é 1000 com 20 de sobreposição. Para PDFs, 200 é um bom ponto de partida. Veja a etapa 7.
+- **Qwen3 8B (Q4_K_M)** — um modelo de chat com 8 bilhões de parâmetros da equipe Qwen, da Alibaba, quantizado em um download de 5.2 GB. É ele que escreve as respostas.
+- **AnythingLLM Desktop** — a interface, o banco vetorial e o pipeline RAG. Traz o LanceDB embutido, lê PDF, DOCX, TXT, Markdown e EPUB e pode usar o Ollama como provedor de LLM. Este guia foi conferido com a documentação da v1.21.0.
+- **nomic-embed-text-v1.5** — o modelo de embeddings, um download de 274 MB com vetores de 768 dimensões, executado pelo Ollama.
+- Um sistema RAG local são quatro peças — um runtime (Ollama), um modelo de resposta (Qwen3 8B), uma interface com banco vetorial (AnythingLLM) e um modelo de embeddings (nomic-embed-text-v1.5) — conectadas no mesmo computador, sem precisar de API de modelo na nuvem.
+- Adicione um PDF, faça uma pergunta e receba uma resposta com os trechos de origem. As quatro peças dividem o trabalho: o Ollama executa os modelos, o Qwen3 8B escreve, o AnythingLLM cuida dos chunks e vetores, e o nomic-embed-text-v1.5 transforma texto nos vetores usados na busca. As quatro podem se
+- O AnythingLLM também inclui um motor local de modelos próprio e um embedder embutido, então funciona sem o Ollama. Este guia usa o Ollama para os dois; você configura isso na etapa 4.
+- **Um computador com 16 GB de RAM, 20 GB livres, internet para os downloads e cerca de 30 minutos.** O Ollama exige macOS 14 ou mais recente, Windows 10 22H2 ou mais recente, ou Linux. O AnythingLLM Desktop 1.21.0 exige macOS 13.3 ou mais recente.
+- **Disco:** 20 GB livres dão folga. O Qwen3 8B tem 5.2 GB, o modelo de embeddings 274 MB, além dos dois apps e dos dados vetoriais dos documentos.
+- **Rede:** o modelo de 5.2 GB leva cerca de 7 minutos a 100 Mbps, 14 a 50 Mbps e 28 a 25 Mbps.
+- **Permissões:** no Windows, o Ollama instala sem direitos de administrador. No macOS, pode pedir uma vez para adicionar o comando `ollama` ao PATH; o script do Linux usa sudo.
+- ollama --version\n# ollama version is 0.40.x
+- Passo 2: Baixar o Qwen3 8B (7 min)
+- **Execute `ollama pull qwen3:8b` no terminal. Isso baixa o modelo quantizado de 5.2 GB e o registra no Ollama.** Em uma conexão doméstica comum, é a etapa mais longa.
+- **Tamanho:** 5.2 GB (Q4_K_M). Espere cerca de 7 minutos a 100 Mbps, 14 a 50 Mbps e 28 a 25 Mbps.
+- **Alternativa com pouca RAM:** com 8 GB, rode `ollama pull phi4-mini` (Phi-4 Mini, 2.5 GB) e selecione esse modelo na etapa 4. As respostas ficam mais fracas em documentos longos.
+- **Baixe o AnythingLLM Desktop em [anythingllm.com](https://anythingllm.com), execute o instalador e abra o app.** Para uso local não é preciso conta.
+- **Windows:** baixe o instalador `.exe` e instale apenas para o usuário atual; a documentação do AnythingLLM desaconselha instalar para todos os usuários. Se o Windows SmartScreen avisar, confirme que o arquivo veio do site oficial antes de continuar.
+- **Linux:** use o [script oficial de instalação](https://docs.anythingllm.com/installation-desktop/linux): `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh`, depois `chmod +x installer.sh` e `./installer.sh`. Ele baixa o AppImage e oferece criar a regra do AppArmor de que o
+- **Primeira execução:** siga as telas de configuração. Você pode escolher o Ollama como provedor de LLM já no começo ou mudar depois nas configurações (etapa 4).
+- O AnythingLLM pode pré-selecionar o próprio provedor de modelos embutido. Confira se o provedor de LLM é o Ollama com `qwen3:8b` antes de avaliar as respostas.
+- **Painel Embedding Preference:** o padrão é o embedder embutido do AnythingLLM (all-MiniLM-L6-v2). Antes, rode `ollama pull nomic-embed-text` no terminal (274 MB), escolha Ollama como provedor, selecione `nomic-embed-text:latest` e salve.
+- Por que o nomic-embed-text-v1.5? Tem licença aberta (Apache 2.0), roda no Ollama e aceita entradas mais longas que o pequeno modelo padrão. Para alternativas, veja a [comparação de modelos de embeddings](/pt/power-local-llm/best-embedding-models-local-rag-2026).
+- **Abra o gerenciador de documentos do seu workspace, envie de 5 a 20 PDFs, mova-os para o workspace e clique em "Save and Embed".** O AnythingLLM extrai o texto, divide em chunks, gera os embeddings pelo Ollama e guarda os vetores no LanceDB. Arquivos arrastados direto para o chat são anexados como 
+- **Formatos:** PDF, DOCX, TXT, MD, EPUB e links da web. Se um PDF não tiver texto nenhum, o AnythingLLM tenta o OCR embutido; com digitalizações ruins, faça seu próprio OCR antes (veja a solução de problemas).
+- **Duração:** a análise e a indexação dependem do hardware, do número de páginas e do OCR. Comece com poucos arquivos e confira os resultados antes de adicionar uma pasta grande.
+- Um PDF digitalizado pode ter uma camada de texto com defeito: parece normal na tela, mas o texto extraído não faz sentido e a busca falha. O comando `pdftotext file.pdf -` (poppler-utils) mostra o que a camada realmente contém.
+- **Digite uma pergunta no chat do workspace. O AnythingLLM converte a pergunta em vetor, busca os chunks mais parecidos no LanceDB, coloca-os no prompt, envia ao Ollama e mostra a resposta.** O tempo depende do seu hardware e do modelo.
+- **Abra Settings → AI Providers → Text Splitter & Chunking. Mantenha Text Chunk Size em 1000, aumente Text Chunk Overlap de 20 para 200 e salve. Depois remova os documentos do workspace e indexe de novo.** Os dois valores são caracteres, não tokens.
+- **Por que mais sobreposição:** uma frase cortada no limite de um chunk tem mais chance de aparecer inteira em um dos dois. 1000 caracteres são cerca de 250 tokens em inglês.
+- **Reindexação:** as novas configurações valem só para documentos indexados depois. Os antigos mantêm os chunks até você removê-los e indexar de novo.
+- **Max Context Snippets:** nas configurações do workspace, em Vector Database; o padrão é 4. Tente 6–8 se faltarem detalhes, ou 2–3 se trechos irrelevantes atrapalharem o modelo.
+- Faça as mesmas 5 perguntas antes e depois e mude uma configuração por vez. A [documentação do AnythingLLM sobre divisão de texto](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting) explica os dois valores.
+- Espere um minuto: a primeira requisição precisa carregar o modelo na memória. Se nada acontecer, confira se o Ollama está rodando.
+- Correspondência fraca: embedder padrão e pouca sobreposição
+- Aplique a etapa 4 (nomic-embed-text) e a etapa 7 (sobreposição 200), remova os documentos e indexe de novo.
+- Outro LLM ainda está selecionado ou pouco contexto é recuperado
+- O PDF é digitalizado e o OCR embutido falhou ou gerou texto ruim
+- Faça o OCR você mesmo com o [OCRmyPDF](https://ocrmypdf.readthedocs.io): `ocrmypdf input.pdf output.pdf`. Depois envie o novo arquivo.
+- Um RAG local pode ajudar na proteção de dados porque os documentos não vão para um provedor de IA na nuvem, mas isso não garante conformidade por si só. Isto não é aconselhamento jurídico.
+- **LGPD e RGPD:** mesmo processando localmente, você continua responsável pelos dados pessoais (base legal, segurança, prazo de exclusão), no Brasil pela LGPD e em Portugal pelo RGPD.
+- **Setores regulados:** em finanças, saúde, direito ou setor público, revise suas obrigações e as configurações, inclusive a telemetria, antes de carregar documentos reais.
+- **Como começar:** faça um teste em um único computador com documentos sem dados sensíveis. O software é gratuito; hardware, backups e manutenção ficam por sua conta.
+- Confira primeiro os requisitos: o Ollama exige macOS 14 ou mais recente, ou Windows 10 22H2 ou mais recente. Baixe só em [ollama.com/download](https://ollama.com/download). No Linux o script precisa de sudo; sem ele, siga a [instalação manual](https://docs.ollama.com/linux).
+- A primeira indexação da sessão é lenta porque o Ollama precisa carregar o modelo de embeddings na memória. Depois fica mais rápida. Se continuar muito lenta, feche outros apps para liberar RAM e veja se há OCR rodando em arquivos digitalizados.
+- Você pode selecionar muitos arquivos de uma vez. Quantos funcionam bem depende da RAM, do disco e do tempo de análise, então adicione em lotes. Para coleções grandes, veja o guia de [chat com 1000 PDFs localmente](/pt/power-local-llm/chat-with-1000-pdfs-locally).
+- Remova a senha primeiro, por exemplo com `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf` (o qpdf é gratuito), e envie o novo arquivo. O AnythingLLM guarda o texto extraído no seu disco, então apague a cópia sem proteção e proteja a pasta de armazenamento se o conteúdo for sensível.
+- Nesta ordem: troque para nomic-embed-text (etapa 4), aumente a sobreposição para 200 e reindexe (etapa 7) e depois aumente Max Context Snippets de 4 para 6. Se ainda falhar, limpe os documentos, por exemplo removendo cabeçalhos repetidos ou dividindo PDFs muito longos em capítulos.
+- O Qwen3 8B é um bom começo com 16 GB de RAM. Com 8 GB, use o Phi-4 Mini (2.5 GB). Com 24 GB ou mais, dá para testar um modelo maior como `qwen3:14b`. Para documentos que não sejam em inglês, teste também um modelo de embeddings multilíngue, porque é o embedder que decide quais trechos são encontrado
+- Sim. Os modelos do Ollama ficam em `~/.ollama/models` no macOS, `%USERPROFILE%\\.ollama\\models` no Windows e normalmente em `/usr/share/ollama/.ollama/models` no Linux com o serviço do sistema. Os dados do AnythingLLM Desktop ficam em `~/Library/Application Support/anythingllm-desktop/storage` (mac
+- Muitas vezes, sim. O AnythingLLM tenta o OCR embutido quando um PDF não tem texto. Se o resultado for ruim ou a camada de texto estiver quebrada, processe o arquivo antes com `ocrmypdf --force-ocr input.pdf output.pdf` (o [OCRmyPDF](https://ocrmypdf.readthedocs.io) é de código aberto e usa o Tessera
+- Feche o AnythingLLM e copie a pasta de armazenamento para um disco de backup: `~/Library/Application Support/anythingllm-desktop/storage` no macOS, `%APPDATA%\\anythingllm-desktop\\storage` no Windows, `~/.config/anythingllm-desktop/storage` no Linux. Ela contém os documentos processados, o banco ve
+- Por que meu RAG local não funciona ou ignora meu PDF?
+- Confira quatro pontos. 1) O arquivo está indexado no workspace, não só anexado a um chat. 2) O texto extraído é legível; digitalizações podem gerar lixo. 3) O limite de similaridade dos documentos nas configurações do workspace não está rígido demais (tente um valor menor). 4) O embedder serve para 
+- Converse com seus PDFs localmente em cerca de 30 minutos: instale Ollama e AnythingLLM, escolha o embedder, ajuste os chunks e resolva falhas comuns.
+- دليل خطوة بخطوة لبناء نظام RAG شخصي على حاسوب محمول بذاكرة 16 GB. المكوّنات: Ollama وQwen3 8B وAnythingLLM وnomic-embed-text. خصّص نحو 30 دقيقة من التثبيت حتى المحادثة مع ملفاتك.
+- تحدّث مع ملفات PDF محليًا خلال 30 دقيقة تقريبًا: ثبّت Ollama وAnythingLLM، واختر نموذج التضمين، واضبط التقسيم، وعالج الأعطال الشائعة.
+- تحدّث مع ملفات PDF على حاسوبك المحمول خلال 30 دقيقة تقريبًا: Ollama وQwen3 8B وAnythingLLM وnomic-embed-text خطوة بخطوة.
+- **ثبّت Ollama، ونزّل Qwen3 8B، وثبّت AnythingLLM واربطه بـ Ollama، وغيّر نموذج التضمين إلى nomic-embed-text، وأضف ملفات PDF إلى مساحة عمل ثم اسأل. على حاسوب محمول بذاكرة 16 GB خصّص نحو 30 دقيقة، وعادةً ما يكون تنزيل النموذج أطول خطوة.**
+- ثبّت Ollama (3 دقائق)، ونزّل Qwen3 8B (نحو 7 دقائق بسرعة 100 Mbps)، وثبّت AnythingLLM (4 دقائق)، واربطه بـ Ollama وغيّر نموذج التضمين إلى nomic-embed-text (3 دقائق)، وأضف ملفات PDF (5 دقائق)، وجرّب الأسئلة (5 دقائق)، واضبط التقسيم (دقيقتان). المجموع نحو 30 دقيقة على حاسوب محمول بذاكرة 16 GB، وهي تقد
+- تحتاج إلى الإنترنت لتنزيل التطبيقين والنماذج؛ ومع المزوّدين المحليين تُولَّد الإجابات على جهازك
+- يعمل على macOS 14 فأحدث، وWindows 10 22H2 فأحدث، وLinux
+- الخطوة 2: تنزيل Qwen3 8B (7 دقائق)
+- **الوقت:** نحو 30 دقيقة إجمالًا (تقدير). أطول خطوة عادةً هي تنزيل النموذج بحجم 5.2 GB: نحو 7 دقائق بسرعة 100 Mbps و14 دقيقة بسرعة 50 Mbps.
+- **الخصوصية:** مع Ollama وقاعدة المتجهات المدمجة ونموذج تضمين محلي، تُعالَج ملفاتك وأسئلتك على جهازك. يرسل AnythingLLM بيانات استخدام مجهولة الهوية افتراضيًا، ويمكنك إيقافها من قسم Privacy في الإعدادات.
+- **غيّر نموذج التضمين الافتراضي:** يبدأ AnythingLLM بنموذج all-MiniLM-L6-v2 الصغير المدرَّب أساسًا على الإنجليزية. تنتقل الخطوة 4 إلى nomic-embed-text-v1.5.
+- **زد تداخل المقاطع:** يقيس AnythingLLM المقاطع بعدد الأحرف، والقيمة الافتراضية الموثّقة 1000 حرف بتداخل 20. لملفات PDF يُعدّ تداخل 200 نقطة بداية معقولة. راجع الخطوة 7.
+- **Qwen3 8B (Q4_K_M)** — نموذج محادثة بثمانية مليارات معامل من فريق Qwen في Alibaba، بنسخة مكمّمة حجم تنزيلها 5.2 GB. وهو الذي يكتب الإجابات.
+- **AnythingLLM Desktop** — الواجهة وقاعدة المتجهات ومسار RAG. يضم LanceDB، ويقرأ ملفات PDF وDOCX وTXT وMarkdown وEPUB، ويمكنه استخدام Ollama مزوّدًا للنموذج. روجع هذا الدليل على توثيق الإصدار v1.21.0.
+- **nomic-embed-text-v1.5** — نموذج التضمين، حجم تنزيله 274 MB بمتجهات من 768 بُعدًا، ويعمل عبر Ollama.
+- يتكوّن نظام RAG المحلي من أربع قطع — بيئة تشغيل (Ollama)، ونموذج إجابة (Qwen3 8B)، وواجهة مع قاعدة متجهات (AnythingLLM)، ونموذج تضمين (nomic-embed-text-v1.5) — مترابطة على جهاز واحد دون الحاجة إلى API نموذج سحابي.
+- أضف ملف PDF واطرح سؤالًا لتحصل على إجابة مع المقاطع المصدر. تتقاسم المكوّنات الأربعة العمل: Ollama يشغّل النماذج، وQwen3 8B يكتب الإجابة، وAnythingLLM يدير المقاطع والمتجهات، وnomic-embed-text-v1.5 يحوّل النص إلى متجهات للبحث. يمكن تنزيل الأربعة مجانًا.
+- يتضمن AnythingLLM أيضًا بيئة تشغيل نماذج محلية خاصة به ونموذج تضمين مدمجًا، فيعمل دون Ollama. يستخدم هذا الدليل Ollama للاثنين، وتضبط ذلك في الخطوة 4.
+- **حاسوب بذاكرة 16 GB ومساحة حرة 20 GB واتصال للتنزيل ونحو 30 دقيقة.** يتطلب Ollama نظام macOS 14 فأحدث أو Windows 10 22H2 فأحدث أو Linux. ويتطلب AnythingLLM Desktop 1.21.0 نظام macOS 13.3 فأحدث.
+- **القرص:** 20 GB حرة تترك هامشًا كافيًا. حجم Qwen3 8B هو 5.2 GB ونموذج التضمين 274 MB، إضافة إلى التطبيقين وبيانات المتجهات.
+- **الشبكة:** يستغرق النموذج بحجم 5.2 GB نحو 7 دقائق بسرعة 100 Mbps و14 دقيقة بسرعة 50 Mbps و28 دقيقة بسرعة 25 Mbps.
+- **الصلاحيات:** يثبَّت Ollama على Windows دون صلاحيات المدير. على macOS قد يطلب الإذن مرة لإضافة الأمر `ollama` إلى PATH، ويستخدم سكربت Linux الأمر sudo.
+- ollama --version\n# ollama version is 0.40.x
+- الخطوة 2: تنزيل Qwen3 8B (7 دقائق)
+- **نفّذ `ollama pull qwen3:8b` في الطرفية. ينزّل هذا النموذج المكمّم بحجم 5.2 GB ويسجّله في Ollama.** على اتصال منزلي عادي تكون هذه أطول خطوة.
+- **حجم التنزيل:** 5.2 GB (Q4_K_M). توقّع نحو 7 دقائق بسرعة 100 Mbps و14 دقيقة بسرعة 50 Mbps و28 دقيقة بسرعة 25 Mbps.
+- **بديل للذاكرة الأقل:** مع 8 GB نفّذ `ollama pull phi4-mini` (Phi-4 Mini بحجم 2.5 GB) واختر هذا النموذج في الخطوة 4. ستكون الإجابات أضعف مع المستندات الطويلة.
+- **نزّل AnythingLLM Desktop من [anythingllm.com](https://anythingllm.com)، وشغّل المثبّت وافتح التطبيق.** لا تحتاج إلى حساب للاستخدام المحلي.
+- **Windows:** نزّل ملف `.exe` وثبّته للمستخدم الحالي فقط؛ إذ ينصح توثيق AnythingLLM بعدم التثبيت لجميع المستخدمين. إذا ظهر تحذير Windows SmartScreen فتأكد من أن الملف من الموقع الرسمي قبل المتابعة.
+- **Linux:** استخدم [سكربت التثبيت الرسمي](https://docs.anythingllm.com/installation-desktop/linux): `curl -fsSL https://cdn.anythingllm.com/latest/installer.sh -o installer.sh` ثم `chmod +x installer.sh` ثم `./installer.sh`. ينزّل ملف AppImage ويعرض إنشاء قاعدة AppArmor التي يحتاجها Ubuntu.
+- **التشغيل الأول:** اتبع شاشات الإعداد. يمكنك اختيار Ollama مزوّدًا للنموذج فورًا أو تغييره لاحقًا من الإعدادات (الخطوة 4).
+- قد يحدّد AnythingLLM مزوّد النماذج المدمج مسبقًا. تأكد من أن المزوّد هو Ollama مع `qwen3:8b` قبل الحكم على الإجابات.
+- **لوحة Embedding Preference:** الافتراضي هو نموذج التضمين المدمج في AnythingLLM (all-MiniLM-L6-v2). نفّذ أولًا `ollama pull nomic-embed-text` في الطرفية (274 MB)، ثم اجعل المزوّد Ollama واختر `nomic-embed-text:latest` واحفظ.
+- لماذا nomic-embed-text-v1.5؟ رخصته مفتوحة (Apache 2.0)، ويعمل عبر Ollama، ويقبل مدخلات أطول من النموذج الافتراضي الصغير. للبدائل راجع [مقارنة نماذج التضمين](/ar/power-local-llm/best-embedding-models-local-rag-2026).
+- **افتح مدير المستندات في مساحة العمل، وارفع من 5 إلى 20 ملف PDF، وانقلها إلى المساحة ثم انقر "Save and Embed".** يستخرج AnythingLLM النص ويقسّمه إلى مقاطع وينشئ التضمينات عبر Ollama ويخزّن المتجهات في LanceDB. أما الملفات التي تسحبها مباشرة إلى نافذة المحادثة فتُرفق بنصها الكامل دون تضمين.
+- **الصيغ المدعومة:** PDF وDOCX وTXT وMD وEPUB وروابط الويب. إذا خلا ملف PDF من أي نص، يجرّب AnythingLLM التعرّف الضوئي المدمج (OCR)؛ وللمسح الرديء نفّذ OCR بنفسك أولًا (راجع استكشاف الأعطال).
+- **المدة:** يعتمد التحليل والتضمين على العتاد وعدد الصفحات وتشغيل OCR. ابدأ بملفات قليلة وتحقق من النتائج قبل إضافة مجلد كبير.
+- قد تحتوي ملفات PDF الممسوحة ضوئيًا على طبقة نص معطوبة: تبدو سليمة على الشاشة لكن النص المستخرج بلا معنى فيفشل البحث. يعرض الأمر `pdftotext file.pdf -` (من poppler-utils) ما تحتويه الطبقة فعلًا.
+- **اكتب سؤالًا في محادثة مساحة العمل. يحوّل AnythingLLM السؤال إلى متجه، ويسترجع أقرب المقاطع من LanceDB، ويضيفها إلى الموجّه، ويرسله إلى Ollama ثم يعرض الإجابة.** وتعتمد المدة على العتاد والنموذج.
+- **افتح Settings → AI Providers → Text Splitter & Chunking. اترك Text Chunk Size عند 1000، وارفع Text Chunk Overlap من 20 إلى 200 واحفظ. ثم أزل المستندات من مساحة العمل وأعد تضمينها.** القيمتان بعدد الأحرف لا بعدد الرموز (tokens).
+- **لماذا تداخل أكبر:** الجملة المقطوعة عند حدّ المقطع يصبح ظهورها كاملة في أحد المقطعين أرجح. 1000 حرف إنجليزي تعادل نحو 250 رمزًا.
+- **إعادة التضمين:** تسري إعدادات التقسيم الجديدة على المستندات المضمَّنة بعد التغيير فقط. تحتفظ القديمة بمقاطعها حتى تزيلها وتعيد تضمينها.
+- **Max Context Snippets:** في إعدادات مساحة العمل ضمن Vector Database، والافتراضي 4. جرّب 6–8 إذا غابت التفاصيل، أو 2–3 إذا شتّتت المقاطع غير ذات الصلة النموذج.
+- اطرح الأسئلة الخمسة نفسها قبل التغيير وبعده، وغيّر إعدادًا واحدًا في كل مرة. يشرح [توثيق تقسيم النص في AnythingLLM](https://docs.anythingllm.com/setup/embedder-configuration/text-splitting) القيمتين.
+- انتظر دقيقة: يحتاج الطلب الأول إلى تحميل النموذج في الذاكرة. إن لم يحدث شيء فتأكد من أن Ollama يعمل.
+- تطابق ضعيف: نموذج التضمين الافتراضي وتداخل قليل
+- طبّق الخطوة 4 (nomic-embed-text) والخطوة 7 (تداخل 200)، ثم أزل المستندات وأعد تضمينها.
+- نموذج آخر ما زال محددًا، أو السياق المسترجع قليل جدًا
+- الملف ممسوح ضوئيًا وفشل OCR المدمج أو أنتج نصًا رديئًا
+- نفّذ OCR بنفسك باستخدام [OCRmyPDF](https://ocrmypdf.readthedocs.io): `ocrmypdf input.pdf output.pdf`، ثم ارفع الملف الجديد.
+- قد يسهّل نظام RAG المحلي حماية البيانات لأن المستندات لا تُرسل إلى مزوّد ذكاء اصطناعي سحابي، لكنه لا يضمن الامتثال بمفرده. هذا ليس استشارة قانونية.
+- **أنظمة حماية البيانات:** حتى مع المعالجة المحلية تبقى مسؤولًا عن البيانات الشخصية، مثلًا بموجب نظام حماية البيانات الشخصية في السعودية أو القوانين المماثلة في دول المنطقة.
+- **القطاعات المنظَّمة:** في المالية والصحة والقانون والقطاع العام، راجع التزاماتك وإعداداتك، ومنها بيانات الاستخدام المرسلة، قبل تحميل مستندات حقيقية.
+- **كيف تبدأ:** جرّب على جهاز واحد بمستندات لا تحتوي بيانات حساسة. البرنامج مجاني، لكن العتاد والنسخ الاحتياطي والصيانة تكلّف وقتًا ومالًا.
+- تحقق أولًا من المتطلبات: يحتاج Ollama إلى macOS 14 فأحدث أو Windows 10 22H2 فأحدث. نزّل من [ollama.com/download](https://ollama.com/download) فقط. على Linux يحتاج السكربت إلى sudo، وإن لم يتوفر فاتبع [تعليمات التثبيت اليدوي](https://docs.ollama.com/linux).
+- التضمين الأول في الجلسة بطيء لأن Ollama يحتاج إلى تحميل نموذج التضمين في الذاكرة، ثم يصبح أسرع. إذا استمر البطء فأغلق تطبيقات أخرى لتحرير الذاكرة، وتحقق من أن OCR لا يعمل على ملفات ممسوحة.
+- يمكنك تحديد ملفات كثيرة دفعة واحدة. يعتمد العدد العملي على الذاكرة والقرص ووقت التحليل، لذا أضفها على دفعات. للمجموعات الكبيرة راجع دليل [المحادثة مع 1000 ملف PDF محليًا](/ar/power-local-llm/chat-with-1000-pdfs-locally).
+- أزل كلمة المرور أولًا، مثلًا بالأمر `qpdf --password=YOURPASSWORD --decrypt input.pdf output.pdf` (أداة qpdf مجانية)، ثم ارفع الملف الجديد. يخزّن AnythingLLM النص المستخرج على قرصك، لذا احذف النسخة غير المحمية واحمِ مجلد التخزين إذا كان المحتوى حساسًا.
+- بالترتيب: انتقل إلى nomic-embed-text (الخطوة 4)، وارفع التداخل إلى 200 وأعد التضمين (الخطوة 7)، ثم ارفع Max Context Snippets من 4 إلى 6. إن بقيت المشكلة فنظّف المستندات، مثلًا بحذف الترويسات المتكررة أو تقسيم الملفات الطويلة إلى فصول.
+- Qwen3 8B نقطة بداية معقولة مع ذاكرة 16 GB. مع 8 GB استخدم Phi-4 Mini (2.5 GB). ومع 24 GB فأكثر يمكنك تجربة نموذج أكبر مثل `qwen3:14b`. للمستندات العربية جرّب أيضًا نموذج تضمين متعدد اللغات، لأن نموذج التضمين هو الذي يحدد المقاطع التي يُعثر عليها.
+- نعم. توجد نماذج Ollama في `~/.ollama/models` على macOS، و`%USERPROFILE%\\.ollama\\models` على Windows، وعادةً `/usr/share/ollama/.ollama/models` على Linux مع خدمة النظام. وبيانات AnythingLLM Desktop في `~/Library/Application Support/anythingllm-desktop/storage` (macOS) أو `%APPDATA%\\anythingllm-des
+- غالبًا نعم. يجرّب AnythingLLM التعرّف الضوئي المدمج عندما يخلو ملف PDF من النص. إذا كانت النتيجة رديئة أو طبقة النص معطوبة فعالج الملف أولًا بالأمر `ocrmypdf --force-ocr input.pdf output.pdf` ([OCRmyPDF](https://ocrmypdf.readthedocs.io) مفتوح المصدر ويعتمد على Tesseract؛ وللعربية استخدم `-l ara+eng`
+- أغلق AnythingLLM وانسخ مجلد التخزين إلى قرص احتياطي: `~/Library/Application Support/anythingllm-desktop/storage` على macOS، و`%APPDATA%\\anythingllm-desktop\\storage` على Windows، و`~/.config/anythingllm-desktop/storage` على Linux. يحتوي على المستندات المعالجة وقاعدة المتجهات وقاعدة بيانات التطبيق م
+- لماذا لا يعمل RAG المحلي أو يتجاهل ملف PDF؟
+- تحقق من أربعة أمور. 1) أن الملف مضمَّن في مساحة العمل وليس مرفقًا بمحادثة فقط. 2) أن النص المستخرج مقروء، فالملفات الممسوحة قد تنتج نصًا بلا معنى. 3) أن حدّ تشابه المستندات في إعدادات المساحة ليس صارمًا جدًا (جرّب قيمة أقل). 4) أن نموذج التضمين يناسب لغتك، فالافتراضي مدرَّب أساسًا على الإنجليزية. بع
+- تحدّث مع ملفات PDF محليًا خلال 30 دقيقة تقريبًا: ثبّت Ollama وAnythingLLM، واختر نموذج التضمين، واضبط التقسيم، وعالج الأعطال الشائعة.
