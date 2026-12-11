@@ -151,12 +151,11 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
 
 const ROUTING_ON = bannerRoutingOn()
 
-/** The three VPN pages carry picture cards next to each provider's text instead (owner 2026-12-05), so no inline VPN banner here.
+/** These VPN pages carry picture cards next to each provider's text instead (owner 2026-12-05), so no inline VPN banner here.
  *  The ProtonVPN side panels are separate (AffiliateSidePanels) and stay. */
 const NO_INLINE_VPN_BANNER_PAGES: ReadonlySet<string> = new Set([
   '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
   '/prompt-bites/best-vpn-downloading-ai-models',
-  '/prompt-bites/best-vpn-for-ai-development-china-2026',
 ])
 
 export function AffiliateBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }) {

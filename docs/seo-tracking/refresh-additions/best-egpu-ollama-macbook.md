@@ -1,0 +1,348 @@
+
+## 2026-12-11 (vs HEAD)
+- Mac eGPU for Ollama: Apple Silicon vs Intel (2026)
+- Mac eGPU for Ollama: Apple Silicon vs Intel (2026)
+- Ollama cannot use an eGPU on a Mac: Apple Silicon runs on its built-in GPU, Intel Macs are CPU only. What TinyGPU changes and what to buy instead.
+- Ollama cannot use an eGPU on a Mac. On Apple Silicon it runs on the Mac\'s built-in GPU via Metal, so more unified memory is the upgrade that lets you load larger models. On Intel Macs, macOS supports certain AMD eGPUs, but Ollama\'s documentation lists Intel Macs as CPU only. Tiny Corp\'s TinyGPU d
+- None. Ollama cannot use an eGPU on any Mac. On Apple Silicon, buy more unified memory instead. On an Intel Mac, macOS supports certain AMD eGPUs, but Ollama still runs on the CPU. If you need much more local-AI performance, buy a separate NVIDIA GPU system.
+- Ollama on Apple Silicon uses Metal on the GPU built into the chip. It has no eGPU path, with or without the TinyGPU driver.
+- On Intel Macs, Ollama is CPU only. llama.cpp built with Vulkan (MoltenVK) is a manual, community-tested way to use an AMD eGPU.
+- Intel Mac owner? macOS supports certain AMD eGPUs, but Ollama runs on the CPU there; using the eGPU takes another tool such as llama.cpp
+- <strong>Don\'t buy an eGPU for Ollama on any Mac: on Apple Silicon, buy more unified memory, and on Intel Macs Ollama runs on the CPU only.</strong> If your priority shifts from "a MacBook that also runs local AI" to "maximum local-AI performance," a separate NVIDIA GPU system is the better buy. If 
+- ⚠️ Have an Intel Mac? An eGPU works with macOS, but not with Ollama
+- For anyone running Ollama specifically, an eGPU enclosure, a GPU and a power supply are money and effort spent on hardware Ollama will not use on macOS. More unified memory is simpler and needs no extra configuration.
+- Apple\'s August 2026 desktop update set these US starting prices: Mac mini at $899 (M6, up to 32 GB) or $1,699 (M5 Pro, up to 64 GB), and Mac Studio at $2,499 (M5 Max, up to 128 GB) or $5,499 (M5 Ultra, up to 512 GB). Among laptops, Apple lists the MacBook Pro with M5 Max at up to 128 GB. Memory can
+- Intel Macs Support AMD eGPUs, but Ollama Does Not Use Them
+- Apple requires an Intel processor for an eGPU. Its support page lists Intel Macs with Thunderbolt 3, macOS High Sierra 10.13.4 or later, and specific AMD Radeon cards such as the RX 580, RX 5700 XT and RX 6800 XT. NVIDIA cards are not on that list. macOS Tahoe 26 is the last major macOS release for 
+- Ollama\'s macOS documentation lists Intel (x86) Macs as CPU only, so an eGPU does not speed it up. llama.cpp documents a Vulkan build for macOS through MoltenVK, and community users report running models on AMD GPUs in Intel Macs this way, including over an eGPU. It requires compiling it yourself, a
+- Ollama on Apple Silicon sends GPU work to the chip\'s built-in GPU through Metal, and Apple\'s eGPU support requires an Intel Mac. Tiny Corp\'s TinyGPU driver, approved by Apple in April 2026, lets eGPUs do AI compute on Apple Silicon, but its documentation describes use with tinygrad, not Ollama.
+- It depends on the iMac. Intel iMacs with Thunderbolt 3 support listed AMD eGPUs in macOS, but Ollama still runs on the CPU there. Apple Silicon iMacs do not support eGPUs in macOS for graphics; TinyGPU adds compute-only use through tinygrad, which Ollama does not use.
+- The eGPU can work with macOS, but Ollama will not use it: Ollama\'s documentation lists Intel Macs as CPU only. The alternative is to compile llama.cpp with the Vulkan backend through MoltenVK and run models on a supported AMD card. This is a manual setup that community users report working, with re
+- For speed, run a smaller model or a smaller quantization that fits comfortably in memory. To run larger models, you need a Mac with more unified memory, which you choose at purchase; Apple lists the MacBook Pro with M5 Max at up to 128 GB. There is no external accelerator option for Ollama on a Mac.
+- What is the best eGPU for a base model MacBook Pro 16?
+- Check the chip first under Apple menu > About This Mac. On an Apple Silicon 16-inch MacBook Pro, no eGPU works with Ollama. On the 2019 Intel 16-inch model, macOS supports AMD cards from Apple\'s list, such as the Radeon RX 6800 XT, but Ollama still runs on the CPU, so an eGPU is not worth buying fo
+- Can a Mac mini or Mac Studio use an eGPU for local LLMs?
+- Not with Ollama. Apple Silicon Mac mini and Mac Studio models run Ollama on their built-in GPU. TinyGPU can attach an eGPU for tinygrad compute only. For larger models, choose more memory at purchase: Apple lists up to 64 GB for the Mac mini with M5 Pro and up to 512 GB for the Mac Studio with M5 Ul
+- What is TinyGPU and what does it need?
+- TinyGPU is a driver app from Tiny Corp that lets tinygrad use an AMD (RDNA3 or newer) or NVIDIA (Ampere or newer) eGPU on macOS. Its documentation asks for macOS 13.0 or later and a USB4 or Thunderbolt port. You approve a driver extension in System Settings and install a compiler; the NVIDIA compile
+- [Apple Support: Use an external graphics processor with your Mac](https://support.apple.com/en-us/102363)
+- [Ollama documentation: macOS requirements](https://docs.ollama.com/macos)
+- [Ollama documentation: GPU support](https://docs.ollama.com/gpu)
+- [tinygrad documentation: TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [llama.cpp build documentation (Vulkan on macOS)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [Community report: llama.cpp on an Intel MacBook Pro with an eGPU](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple: MacBook Pro technical specifications](https://www.apple.com/macbook-pro/specs/)
+- [Apple: Mac mini technical specifications](https://www.apple.com/mac-mini/specs/)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [heise: report on Tiny Corp announcing Apple approval of its eGPU driver](https://heise.de/-11246984)
+- [MacRumors: macOS Tahoe is the last update for Intel Macs](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom: new Mac mini and Mac Studio](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- eGPU am Mac für Ollama: Apple Silicon vs. Intel (2026)
+- eGPU am Mac für Ollama: Apple Silicon vs. Intel (2026)
+- Ollama nutzt am Mac keine eGPU: Apple Silicon rechnet auf der eingebauten GPU, Intel-Macs nur auf der CPU. Was TinyGPU ändert und was Sie kaufen sollten.
+- Ollama kann an einem Mac keine eGPU nutzen. Auf Apple Silicon läuft es über Metal auf der eingebauten GPU, daher ist mehr Unified Memory das Upgrade, mit dem Sie größere Modelle laden können. Auf Intel-Macs unterstützt macOS bestimmte AMD-eGPUs, die Ollama-Dokumentation führt Intel-Macs aber als rei
+- Keine. Ollama kann an keinem Mac eine eGPU nutzen. Kaufen Sie bei Apple Silicon stattdessen mehr Unified Memory. Auf einem Intel-Mac unterstützt macOS bestimmte AMD-eGPUs, Ollama rechnet aber weiterhin auf der CPU. Brauchen Sie deutlich mehr lokale KI-Leistung, kaufen Sie ein separates NVIDIA-GPU-Sy
+- Ollama nutzt auf Apple Silicon Metal auf der im Chip eingebauten GPU. Einen eGPU-Weg gibt es nicht, weder mit noch ohne den TinyGPU-Treiber.
+- Auf Intel-Macs nutzt Ollama nur die CPU. llama.cpp mit Vulkan (MoltenVK) ist ein manueller, von der Community erprobter Weg, eine AMD-eGPU zu nutzen.
+- Sie haben einen Intel-Mac? macOS unterstützt bestimmte AMD-eGPUs, Ollama rechnet dort aber auf der CPU; für die eGPU braucht es ein anderes Werkzeug wie llama.cpp
+- <strong>Kaufen Sie für Ollama an keinem Mac eine eGPU: Bei Apple Silicon lohnt sich mehr Unified Memory, auf Intel-Macs nutzt Ollama nur die CPU.</strong> Verschiebt sich Ihre Priorität von „ein MacBook, das auch lokale KI ausführt“ zu „maximale lokale KI-Leistung“, ist ein separates NVIDIA-GPU-Syst
+- ⚠️ Sie haben einen Intel-Mac? Die eGPU funktioniert mit macOS, aber nicht mit Ollama
+- Wer gezielt Ollama nutzt, steckt bei eGPU-Gehäuse, GPU und Netzteil Geld und Aufwand in Hardware, die Ollama unter macOS nicht verwendet. Mehr Unified Memory ist einfacher und braucht keine zusätzliche Konfiguration.
+- Mit Apples Desktop-Update vom August 2026 gelten diese US-Einstiegspreise: Mac mini für 899 $ (M6, bis 32 GB) oder 1.699 $ (M5 Pro, bis 64 GB), Mac Studio für 2.499 $ (M5 Max, bis 128 GB) oder 5.499 $ (M5 Ultra, bis 512 GB). Bei den Laptops nennt Apple für das MacBook Pro mit M5 Max bis zu 128 GB. D
+- Intel-Macs unterstützen AMD-eGPUs, Ollama nutzt sie aber nicht
+- Apple setzt für eine eGPU einen Intel-Prozessor voraus. Die Support-Seite nennt Intel-Macs mit Thunderbolt 3, macOS High Sierra 10.13.4 oder neuer und bestimmte AMD-Radeon-Karten wie RX 580, RX 5700 XT und RX 6800 XT. NVIDIA-Karten stehen nicht auf der Liste. macOS Tahoe 26 ist die letzte große macO
+- Die macOS-Dokumentation von Ollama führt Intel-Macs (x86) als reine CPU-Systeme, eine eGPU beschleunigt Ollama also nicht. llama.cpp dokumentiert einen Vulkan-Build für macOS über MoltenVK, und Nutzer aus der Community berichten, so Modelle auf AMD-GPUs in Intel-Macs auszuführen, auch über eine eGPU
+- Ollama schickt GPU-Berechnungen auf Apple Silicon über Metal an die im Chip eingebaute GPU, und Apples eGPU-Unterstützung setzt einen Intel-Mac voraus. Der Treiber TinyGPU von Tiny Corp, im April 2026 von Apple zugelassen, ermöglicht KI-Berechnungen auf eGPUs an Apple Silicon, die Dokumentation besc
+- Das hängt vom iMac ab. Intel-iMacs mit Thunderbolt 3 unterstützen unter macOS die gelisteten AMD-eGPUs, Ollama rechnet dort aber weiterhin auf der CPU. iMacs mit Apple Silicon unterstützen unter macOS keine eGPUs für die Grafik; TinyGPU ergänzt reine Rechennutzung über tinygrad, die Ollama nicht ver
+- Kann ich eine eGPU mit Ollama auf einem Intel-MacBook nutzen?
+- Die eGPU kann mit macOS funktionieren, Ollama nutzt sie aber nicht: Die Ollama-Dokumentation führt Intel-Macs als reine CPU-Systeme. Die Alternative ist, llama.cpp mit dem Vulkan-Backend über MoltenVK zu kompilieren und Modelle auf einer unterstützten AMD-Karte auszuführen. Diese manuelle Einrichtun
+- Für mehr Tempo nehmen Sie ein kleineres Modell oder eine kleinere Quantisierung, die bequem in den Speicher passt. Für größere Modelle brauchen Sie einen Mac mit mehr Unified Memory, den Sie beim Kauf wählen; Apple nennt für das MacBook Pro mit M5 Max bis zu 128 GB. Einen externen Beschleuniger für 
+- Was ist die beste eGPU für ein Basismodell des MacBook Pro 16?
+- Prüfen Sie zuerst den Chip im Apple-Menü unter „Über diesen Mac“. An einem 16-Zoll-MacBook-Pro mit Apple Silicon funktioniert keine eGPU mit Ollama. Beim Intel-Modell von 2019 unterstützt macOS AMD-Karten aus Apples Liste, etwa die Radeon RX 6800 XT, Ollama rechnet aber weiterhin auf der CPU. Allein
+- Kann ein Mac mini oder Mac Studio eine eGPU für lokale LLMs nutzen?
+- Nicht mit Ollama. Mac mini und Mac Studio mit Apple Silicon führen Ollama auf der eingebauten GPU aus. TinyGPU kann eine eGPU nur für Berechnungen mit tinygrad einbinden. Für größere Modelle wählen Sie beim Kauf mehr Speicher: Apple nennt bis zu 64 GB für den Mac mini mit M5 Pro und bis zu 512 GB fü
+- Was ist TinyGPU und was braucht man dafür?
+- TinyGPU ist eine Treiber-App von Tiny Corp, mit der tinygrad unter macOS eine AMD-eGPU (RDNA3 oder neuer) oder NVIDIA-eGPU (Ampere oder neuer) nutzen kann. Die Dokumentation verlangt macOS 13.0 oder neuer und einen USB4- oder Thunderbolt-Anschluss. Sie bestätigen eine Treibererweiterung in den Syste
+- [Apple Support: Externen Grafikprozessor mit dem Mac verwenden (Englisch)](https://support.apple.com/en-us/102363)
+- [Ollama-Dokumentation: macOS-Anforderungen](https://docs.ollama.com/macos)
+- [Ollama-Dokumentation: GPU-Unterstützung](https://docs.ollama.com/gpu)
+- [tinygrad-Dokumentation: TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [llama.cpp-Build-Dokumentation (Vulkan unter macOS)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [Community-Bericht: llama.cpp auf einem Intel-MacBook-Pro mit eGPU](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple: Technische Daten MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple: Technische Daten Mac mini](https://www.apple.com/mac-mini/specs/)
+- [Apple: Technische Daten Mac Studio](https://www.apple.com/mac-studio/specs/)
+- [heise: Bericht zur von Tiny Corp gemeldeten Apple-Zulassung des eGPU-Treibers (Englisch)](https://heise.de/-11246984)
+- [MacRumors: macOS Tahoe ist das letzte Update für Intel-Macs (Englisch)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom: neuer Mac mini und Mac Studio (Englisch)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [GPU-Kaufberatung für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — für den Weg zum separaten NVIDIA-System
+- eGPU Mac pour Ollama : Apple Silicon ou Intel (2026)
+- eGPU Mac pour Ollama : Apple Silicon ou Intel (2026)
+- Ollama n\'utilise aucune eGPU sur Mac : Apple Silicon calcule sur son GPU intégré, les Mac Intel sur le CPU. Ce que change TinyGPU et quoi acheter.
+- Ollama ne peut pas utiliser d\'eGPU sur un Mac. Sur Apple Silicon, il fonctionne sur le GPU intégré via Metal : c\'est donc davantage de mémoire unifiée qui permet de charger de plus grands modèles. Sur les Mac Intel, macOS prend en charge certaines eGPU AMD, mais la documentation d\'Ollama indique 
+- Aucune. Ollama ne peut utiliser d\'eGPU sur aucun Mac. Sur Apple Silicon, achetez plutôt plus de mémoire unifiée. Sur un Mac Intel, macOS prend en charge certaines eGPU AMD, mais Ollama reste sur le CPU. Pour beaucoup plus de performance IA locale, achetez un système NVIDIA séparé.
+- Sur Apple Silicon, Ollama utilise Metal sur le GPU intégré à la puce. Il n\'existe aucune voie eGPU, avec ou sans le pilote TinyGPU.
+- Sur les Mac Intel, Ollama n\'utilise que le CPU. llama.cpp compilé avec Vulkan (MoltenVK) est une méthode manuelle, testée par la communauté, pour exploiter une eGPU AMD.
+- Vous avez un Mac Intel ? macOS prend en charge certaines eGPU AMD, mais Ollama y calcule sur le CPU ; il faut un autre outil, comme llama.cpp, pour utiliser l\'eGPU
+- <strong>N\'achetez d\'eGPU pour Ollama sur aucun Mac : sur Apple Silicon, prenez plus de mémoire unifiée ; sur Mac Intel, Ollama ne tourne que sur le CPU.</strong> Si votre priorité passe de « un MacBook qui fait aussi tourner de l\'IA locale » à « performance IA locale maximale », un système NVIDIA
+- ⚠️ Vous avez un Mac Intel ? L’eGPU fonctionne avec macOS, mais pas avec Ollama
+- Pour qui utilise spécifiquement Ollama, un boîtier eGPU, un GPU et une alimentation représentent de l\'argent et des efforts pour du matériel qu\'Ollama n\'utilisera pas sous macOS. Plus de mémoire unifiée est plus simple et ne demande aucune configuration supplémentaire.
+- La mise à jour des Mac de bureau d\'août 2026 a fixé ces prix de départ aux États-Unis : Mac mini à 899 $ (M6, jusqu\'à 32 Go) ou 1 699 $ (M5 Pro, jusqu\'à 64 Go), et Mac Studio à 2 499 $ (M5 Max, jusqu\'à 128 Go) ou 5 499 $ (M5 Ultra, jusqu\'à 512 Go). Côté portables, Apple propose le MacBook Pro M
+- Les Mac Intel acceptent les eGPU AMD, mais Ollama ne les utilise pas
+- Apple exige un processeur Intel pour utiliser une eGPU. Sa page d\'assistance mentionne les Mac Intel avec Thunderbolt 3, macOS High Sierra 10.13.4 ou ultérieur et des cartes AMD Radeon précises, comme les RX 580, RX 5700 XT et RX 6800 XT. Les cartes NVIDIA ne figurent pas dans cette liste. macOS Ta
+- La documentation macOS d\'Ollama indique que les Mac Intel (x86) fonctionnent sur CPU uniquement : une eGPU n\'accélère donc pas Ollama. llama.cpp documente une compilation Vulkan pour macOS via MoltenVK, et des utilisateurs de la communauté rapportent faire tourner ainsi des modèles sur des GPU AMD
+- Sur Apple Silicon, Ollama envoie les calculs GPU au GPU intégré à la puce via Metal, et la prise en charge des eGPU par Apple exige un Mac Intel. Le pilote TinyGPU de Tiny Corp, approuvé par Apple en avril 2026, permet à des eGPU de faire du calcul IA sur Apple Silicon, mais sa documentation décrit 
+- Cela dépend de l\'iMac. Les iMac Intel avec Thunderbolt 3 acceptent sous macOS les eGPU AMD répertoriées, mais Ollama y reste sur le CPU. Les iMac Apple Silicon ne prennent pas en charge les eGPU sous macOS pour l\'affichage ; TinyGPU ajoute un usage limité au calcul via tinygrad, qu\'Ollama n\'util
+- Puis-je utiliser une eGPU avec Ollama sur un MacBook Intel ?
+- L\'eGPU peut fonctionner avec macOS, mais Ollama ne l\'utilisera pas : sa documentation indique que les Mac Intel fonctionnent sur CPU uniquement. L\'alternative consiste à compiler llama.cpp avec le backend Vulkan via MoltenVK et à exécuter les modèles sur une carte AMD prise en charge. Cette insta
+- Pour gagner en vitesse, utilisez un modèle plus petit ou une quantification plus légère qui tient largement en mémoire. Pour des modèles plus grands, il faut un Mac avec plus de mémoire unifiée, choisie à l\'achat ; Apple propose le MacBook Pro M5 Max avec jusqu\'à 128 Go. Il n\'existe pas d\'accélé
+- Quelle est la meilleure eGPU pour un MacBook Pro 16 pouces de base ?
+- Vérifiez d\'abord la puce dans le menu Apple > À propos de ce Mac. Sur un MacBook Pro 16 pouces Apple Silicon, aucune eGPU ne fonctionne avec Ollama. Sur le modèle Intel de 2019, macOS prend en charge les cartes AMD de la liste d\'Apple, comme la Radeon RX 6800 XT, mais Ollama reste sur le CPU : ach
+- Un Mac mini ou un Mac Studio peut-il utiliser une eGPU pour des LLM locaux ?
+- Pas avec Ollama. Les Mac mini et Mac Studio Apple Silicon exécutent Ollama sur leur GPU intégré. TinyGPU permet de brancher une eGPU pour le calcul avec tinygrad uniquement. Pour des modèles plus grands, prenez plus de mémoire à l\'achat : Apple propose jusqu\'à 64 Go sur le Mac mini M5 Pro et jusqu
+- Qu\'est-ce que TinyGPU et que faut-il pour l\'utiliser ?
+- TinyGPU est une application pilote de Tiny Corp qui permet à tinygrad d\'utiliser sous macOS une eGPU AMD (RDNA3 ou plus récent) ou NVIDIA (Ampere ou plus récent). Sa documentation demande macOS 13.0 ou ultérieur et un port USB4 ou Thunderbolt. Vous autorisez une extension de pilote dans les Réglage
+- [Assistance Apple : utiliser un processeur graphique externe avec le Mac (en anglais)](https://support.apple.com/en-us/102363)
+- [Documentation Ollama : configuration requise sur macOS](https://docs.ollama.com/macos)
+- [Documentation Ollama : prise en charge des GPU](https://docs.ollama.com/gpu)
+- [Documentation tinygrad : TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [Documentation de compilation llama.cpp (Vulkan sur macOS)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [Retour communautaire : llama.cpp sur un MacBook Pro Intel avec eGPU](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple : caractéristiques du MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple : caractéristiques du Mac mini](https://www.apple.com/mac-mini/specs/)
+- [Apple : caractéristiques du Mac Studio](https://www.apple.com/mac-studio/specs/)
+- [heise : annonce par Tiny Corp de l\'approbation de son pilote eGPU par Apple (en anglais)](https://heise.de/-11246984)
+- [MacRumors : macOS Tahoe, dernière mise à jour pour les Mac Intel (en anglais)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom : nouveaux Mac mini et Mac Studio (en anglais)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Guide d\'achat GPU pour LLM local 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — pour la voie du système NVIDIA séparé
+- Mac eGPUとTinyGPU：Ollamaは？（2026年）
+- Mac eGPUとTinyGPU：Ollamaは？（2026年）
+- MacではOllamaがeGPUを使えません。Apple Siliconは内蔵GPU、Intel MacはCPUのみで動作します。TinyGPUで何が変わるのか、代わりに何を買うべきかを解説します。
+- MacではOllamaはeGPUを使えません。Apple SiliconではMetal経由で内蔵GPU上で動くため、より大きなモデルを読み込むためのアップグレードはユニファイドメモリの増量です。Intel MacではmacOSが一部のAMD eGPUに対応していますが、Ollamaの公式ドキュメントではIntel MacはCPUのみとされています。2026年4月にAppleが承認したTiny CorpのTinyGPUドライバを使うと、NVIDIAやAMDのeGPUでApple Silicon上のAI計算ができますが、対象はtinygradであり、Ollamaではありません。お使いのMac以上の
+- MacBookでOllamaに最適なeGPUはどれですか？
+- ありません。どのMacでもOllamaはeGPUを使えません。Apple Siliconならユニファイドメモリを増やしてください。Intel MacはmacOSが一部のAMD eGPUに対応していますが、OllamaはCPUで動作します。大幅に高いローカルAI性能が必要なら、別のNVIDIA GPUマシンを購入してください。
+- Apple SiliconのOllamaは、チップ内蔵GPUをMetal経由で使います。TinyGPUドライバがあってもなくても、eGPUは使えません。
+- Intel MacではOllamaはCPUのみです。Vulkan（MoltenVK）でビルドしたllama.cppは、AMD eGPUを使うための手動の方法で、コミュニティで動作が報告されています。
+- Intel Macの場合は、macOSが一部のAMD eGPUに対応していますがOllamaはCPUで動きます。eGPUを使うにはllama.cppなど別のツールが必要です
+- <strong>どのMacでも、OllamaのためにeGPUを買う必要はありません。Apple Siliconならユニファイドメモリを増やしてください。Intel MacではOllamaはCPUのみで動作します。</strong>優先順位が「ローカルAIも動くMacBook」から「ローカルAI性能の最大化」に変わるなら、別のNVIDIA GPUマシンが適しています。すでにIntel MacとAMD eGPUをお持ちなら、手動設定が必要ですがVulkan版のllama.cppを試せます。
+- ⚠️ Intel Macの場合：eGPUはmacOSでは動きますが、Ollamaでは使えません
+- Ollamaを使う目的でeGPUケース、GPU、電源を揃えても、macOSのOllamaはそのハードウェアを使いません。ユニファイドメモリを増やす方が簡単で、追加の設定も不要です。
+- 2026年8月のデスクトップMac刷新時の米国での開始価格は、Mac miniが$899（M6、最大32 GB）または$1,699（M5 Pro、最大64 GB）、Mac Studioが$2,499（M5 Max、最大128 GB）または$5,499（M5 Ultra、最大512 GB）です。ノートでは、M5 Max搭載のMacBook Proが最大128 GBです。メモリは購入後に増設できません。
+- Intel MacはAMD eGPUに対応するが、Ollamaは使わない
+- Appleの条件では、eGPUを使うにはIntelプロセッサ搭載のMacが必要です。サポートページには、Thunderbolt 3搭載のIntel Mac、macOS High Sierra 10.13.4以降、そしてRX 580、RX 5700 XT、RX 6800 XTなどの特定のAMD Radeonカードが記載されています。NVIDIAカードは一覧にありません。macOS Tahoe 26は、Intel Mac向けの最後のメジャーリリースです。
+- OllamaのmacOSドキュメントではIntel（x86）MacはCPUのみとされているため、eGPUを接続してもOllamaは速くなりません。llama.cppはMoltenVK経由のmacOS向けVulkanビルドを公式に案内しており、この方法でeGPUを含むIntel MacのAMD GPU上でモデルを動かしたというコミュニティの報告があります。自分でコンパイルする必要があり、結果はカードやビルド設定によって異なります。
+- Apple SiliconのOllamaはMetal経由でチップ内蔵GPUに処理を送ります。また、AppleのeGPU対応にはIntel Macが必要です。2026年4月にAppleが承認したTiny CorpのTinyGPUドライバでは、Apple SiliconでeGPUをAI計算に使えますが、ドキュメントが説明しているのはtinygradでの利用であり、Ollamaではありません。
+- iMacの種類によります。Thunderbolt 3を備えたIntel iMacは、macOSで対応リストのAMD eGPUを使えますが、OllamaはCPUで動作します。Apple SiliconのiMacは、macOSのグラフィックス用途ではeGPUに対応していません。TinyGPUを使うとtinygradによる計算専用の利用ができますが、Ollamaはこれを使いません。
+- Intel MacBookでOllamaにeGPUを使えますか？
+- eGPUはmacOSで動作しますが、Ollamaは使いません。Ollamaのドキュメントでは、Intel MacはCPUのみとされています。代わりの方法は、MoltenVK経由のVulkanバックエンドでllama.cppをコンパイルし、対応するAMDカードでモデルを動かすことです。手動の設定が必要で、コミュニティでは動作が報告されていますが、結果はカードによって異なります。
+- 速度を上げるには、メモリに余裕を持って収まる小さなモデルや、より小さい量子化を使ってください。大きなモデルを動かすには、ユニファイドメモリの多いMacが必要で、容量は購入時に選びます。M5 Max搭載のMacBook Proは最大128 GBです。MacのOllama向けの外付けアクセラレータはありません。
+- MacBook Pro 16の基本モデルに最適なeGPUは？
+- まずAppleメニューの「このMacについて」でチップを確認してください。Apple Siliconの16インチMacBook Proでは、どのeGPUもOllamaで使えません。2019年のIntelモデルでは、macOSがRadeon RX 6800 XTなどApple掲載のAMDカードに対応していますが、OllamaはCPUで動くため、Ollama目的だけでeGPUを買う意味はありません。
+- Mac miniやMac StudioでローカルLLM用にeGPUは使えますか？
+- Ollamaでは使えません。Apple SiliconのMac miniとMac Studioは、内蔵GPUでOllamaを実行します。TinyGPUで接続したeGPUは、tinygradの計算にのみ使えます。大きなモデルを動かすなら、購入時にメモリを増やしてください。Mac mini（M5 Pro）は最大64 GB、Mac Studio（M5 Ultra）は最大512 GBです。
+- TinyGPUはTiny Corpのドライバアプリで、macOS上のtinygradがAMD（RDNA3以降）またはNVIDIA（Ampere以降）のeGPUを使えるようにします。ドキュメント上の要件はmacOS 13.0以降と、USB4またはThunderboltポートです。システム設定でドライバ拡張を許可し、コンパイラをインストールします。NVIDIA用のコンパイラにはDocker Desktopが必要です。
+- [Appleサポート：Macで外付けグラフィックプロセッサを使う（英語）](https://support.apple.com/en-us/102363)
+- [Ollamaドキュメント：macOSの要件](https://docs.ollama.com/macos)
+- [Ollamaドキュメント：GPU対応](https://docs.ollama.com/gpu)
+- [tinygradドキュメント：TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [llama.cppビルドドキュメント（macOSのVulkan）](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [コミュニティ報告：eGPUを接続したIntel MacBook Proでのllama.cpp](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple：MacBook Proの仕様](https://www.apple.com/macbook-pro/specs/)
+- [Apple：Mac miniの仕様](https://www.apple.com/mac-mini/specs/)
+- [Apple：Mac Studioの仕様](https://www.apple.com/mac-studio/specs/)
+- [heise：Tiny CorpによるeGPUドライバのApple承認発表の報道（英語）](https://heise.de/-11246984)
+- [MacRumors：macOS TahoeはIntel Mac向け最後のアップデート（英語）](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom：新しいMac miniとMac Studio（英語）](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [2026年ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 別のNVIDIAシステムを選ぶ場合の経路
+- Mac eGPU 跑 Ollama 可行吗？（2026）
+- Mac eGPU 跑 Ollama 可行吗？（2026）
+- Mac 上的 Ollama 无法使用 eGPU：Apple Silicon 使用内置 GPU，Intel Mac 只用 CPU。本文说明 TinyGPU 带来了什么变化，以及应该改买什么来运行更大的本地模型。
+- 在 Mac 上，Ollama 无法使用 eGPU。在 Apple Silicon 上，它通过 Metal 运行在内置 GPU 上，因此想加载更大的模型，应当升级的是统一内存。在 Intel Mac 上，macOS 支持部分 AMD eGPU，但 Ollama 官方文档写明 Intel Mac 仅使用 CPU。Tiny Corp 的 TinyGPU 驱动于 2026 年 4 月获得 Apple 批准，可让 NVIDIA 和 AMD eGPU 在 Apple Silicon 上通过 tinygrad 做 AI 计算，而不是通过 Ollama。如果你需要的本地 AI 性能超过现有 Mac，单独配一台
+- MacBook 跑 Ollama 最适合哪款 eGPU？
+- 没有。任何 Mac 上的 Ollama 都无法使用 eGPU。Apple Silicon 用户应当购买更多统一内存。Intel Mac 上 macOS 支持部分 AMD eGPU，但 Ollama 仍然用 CPU 运行。如果需要高得多的本地 AI 性能，请另外购买一台 NVIDIA GPU 主机。
+- Apple Silicon 上的 Ollama 通过 Metal 使用芯片内置 GPU。无论是否安装 TinyGPU 驱动，都无法使用 eGPU。
+- 在 Intel Mac 上，Ollama 只用 CPU。用 Vulkan（MoltenVK）编译的 llama.cpp 是一种手动方法，社区报告可以借此使用 AMD eGPU。
+- 用的是 Intel Mac？macOS 支持部分 AMD eGPU，但 Ollama 在上面仍用 CPU；要用上 eGPU，需要 llama.cpp 等其他工具
+- <strong>任何 Mac 都不必为 Ollama 购买 eGPU：Apple Silicon 应加大统一内存，Intel Mac 上的 Ollama 只用 CPU。</strong>如果你的目标从“顺便能跑本地 AI 的 MacBook”变成“本地 AI 性能最大化”，单独的 NVIDIA GPU 主机更值得买。如果你已经有 Intel Mac 和 AMD eGPU，可以尝试 Vulkan 版 llama.cpp，但需要手动配置。
+- ⚠️ 用的是 Intel Mac？eGPU 能在 macOS 下工作，但 Ollama 用不上
+- 如果你主要用 Ollama，那么花钱花力气配 eGPU 扩展坞、显卡和电源，换来的是 macOS 上的 Ollama 不会使用的硬件。增加统一内存更简单，也无需额外配置。
+- 2026 年 8 月桌面 Mac 更新后的美国起售价为：Mac mini $899（M6，最高 32 GB）或 $1,699（M5 Pro，最高 64 GB），Mac Studio $2,499（M5 Max，最高 128 GB）或 $5,499（M5 Ultra，最高 512 GB）。笔记本方面，Apple 列出的 M5 Max 版 MacBook Pro 最高可配 128 GB。内存购买后无法扩充。
+- Intel Mac 支持 AMD eGPU，但 Ollama 不会使用
+- Apple 要求使用 eGPU 的 Mac 必须搭载 Intel 处理器。其支持页面列出的条件是：配备 Thunderbolt 3 的 Intel Mac、macOS High Sierra 10.13.4 或更高版本，以及指定的 AMD Radeon 显卡，如 RX 580、RX 5700 XT 和 RX 6800 XT。列表中没有 NVIDIA 显卡。macOS Tahoe 26 是支持 Intel Mac 的最后一个 macOS 大版本。
+- Ollama 的 macOS 文档写明 Intel（x86）Mac 仅使用 CPU，因此 eGPU 不会让 Ollama 变快。llama.cpp 文档提供了通过 MoltenVK 在 macOS 上编译 Vulkan 版本的方法，社区用户报告以此在 Intel Mac 的 AMD GPU（包括 eGPU）上运行模型。你需要自行编译，效果因显卡和编译设置而异。
+- Apple Silicon 上的 Ollama 通过 Metal 把 GPU 计算交给芯片内置 GPU，而 Apple 的 eGPU 支持要求使用 Intel Mac。Tiny Corp 的 TinyGPU 驱动于 2026 年 4 月获得 Apple 批准，可让 eGPU 在 Apple Silicon 上做 AI 计算，但其文档描述的是配合 tinygrad 使用，而非 Ollama。
+- 取决于 iMac 的型号。配备 Thunderbolt 3 的 Intel iMac 可在 macOS 中使用列表内的 AMD eGPU，但 Ollama 仍用 CPU 运行。Apple Silicon iMac 在 macOS 中不支持用 eGPU 处理图形；TinyGPU 增加的只是通过 tinygrad 做计算的用途，Ollama 不使用它。
+- Intel MacBook 上的 Ollama 能用 eGPU 吗？
+- eGPU 可以在 macOS 下工作，但 Ollama 不会使用它：Ollama 文档写明 Intel Mac 仅使用 CPU。替代方法是用 MoltenVK 的 Vulkan 后端编译 llama.cpp，在受支持的 AMD 显卡上运行模型。这需要手动配置，社区用户报告可行，但效果因显卡而异。
+- 想提速，可以换用更小的模型或更低位数的量化版本，让它宽裕地装进内存。想运行更大的模型，则需要统一内存更多的 Mac，容量在购买时选定；Apple 列出的 M5 Max 版 MacBook Pro 最高为 128 GB。Mac 上的 Ollama 没有外置加速方案。
+- 基础款 MacBook Pro 16 最适合哪款 eGPU？
+- 先在苹果菜单的“关于本机”中确认芯片。Apple Silicon 的 16 英寸 MacBook Pro 上，没有任何 eGPU 能配合 Ollama。2019 年的 Intel 款在 macOS 中支持 Apple 列表内的 AMD 显卡，例如 Radeon RX 6800 XT，但 Ollama 仍用 CPU，因此只为 Ollama 购买 eGPU 并不划算。
+- Mac mini 或 Mac Studio 能用 eGPU 跑本地 LLM 吗？
+- 配合 Ollama 不行。Apple Silicon 的 Mac mini 和 Mac Studio 用内置 GPU 运行 Ollama。TinyGPU 接入的 eGPU 只能用于 tinygrad 计算。要跑更大的模型，应在购买时加大内存：M5 Pro 版 Mac mini 最高 64 GB，M5 Ultra 版 Mac Studio 最高 512 GB。
+- TinyGPU 是 Tiny Corp 的驱动应用，让 tinygrad 能在 macOS 上使用 AMD（RDNA3 或更新）或 NVIDIA（Ampere 或更新）的 eGPU。其文档要求 macOS 13.0 或更高版本，以及 USB4 或 Thunderbolt 接口。你需要在系统设置中允许驱动扩展并安装编译器；NVIDIA 编译器需要 Docker Desktop。
+- [Apple 支持：在 Mac 上使用外置图形处理器（英文）](https://support.apple.com/en-us/102363)
+- [Ollama 文档：macOS 系统要求](https://docs.ollama.com/macos)
+- [Ollama 文档：GPU 支持](https://docs.ollama.com/gpu)
+- [tinygrad 文档：TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [llama.cpp 编译文档（macOS 上的 Vulkan）](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [社区报告：在接 eGPU 的 Intel MacBook Pro 上运行 llama.cpp](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple：MacBook Pro 技术规格](https://www.apple.com/macbook-pro/specs/)
+- [Apple：Mac mini 技术规格](https://www.apple.com/mac-mini/specs/)
+- [Apple：Mac Studio 技术规格](https://www.apple.com/mac-studio/specs/)
+- [heise：关于 Tiny Corp 宣布其 eGPU 驱动获 Apple 批准的报道（英文）](https://heise.de/-11246984)
+- [MacRumors：macOS Tahoe 是 Intel Mac 的最后一次更新（英文）](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom：新款 Mac mini 与 Mac Studio（英文）](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [2026本地LLM GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 独立NVIDIA系统路线
+- eGPU على Mac مع Ollama: بين Apple Silicon وIntel (2026)
+- eGPU على Mac مع Ollama: ‏Apple Silicon وIntel (2026)
+- لا يستخدم Ollama أي eGPU على Mac: تعمل أجهزة Apple Silicon بوحدة الرسومات المدمجة، وأجهزة Intel بالمعالج فقط. تعرّف على ما يغيّره TinyGPU وما تشتريه.
+- لا يستطيع Ollama استخدام eGPU على أجهزة Mac. على Apple Silicon يعمل عبر Metal على وحدة معالجة الرسومات المدمجة، لذا فإن زيادة الذاكرة الموحدة هي الترقية التي تتيح تحميل نماذج أكبر. وعلى أجهزة Mac بمعالج Intel يدعم macOS بعض وحدات eGPU من AMD، لكن وثائق Ollama تنص على أن هذه الأجهزة تعمل بالمعالج الم
+- لا توجد. لا يستطيع Ollama استخدام eGPU على أي جهاز Mac. على Apple Silicon اشترِ ذاكرة موحدة أكبر. وعلى أجهزة Intel يدعم macOS بعض وحدات eGPU من AMD، لكن Ollama يظل يعمل على المعالج المركزي. وإذا كنت تحتاج أداءً أكبر بكثير، فاشترِ نظام NVIDIA منفصلاً.
+- يستخدم Ollama على Apple Silicon تقنية Metal على وحدة الرسومات المدمجة في الشريحة. لا يوجد مسار لاستخدام eGPU، مع برنامج TinyGPU أو بدونه.
+- على أجهزة Intel يستخدم Ollama المعالج المركزي فقط. وبناء llama.cpp مع Vulkan (MoltenVK) طريقة يدوية أبلغ مستخدمون عن نجاحها لتشغيل eGPU من AMD.
+- لديك Mac بمعالج Intel؟ يدعم macOS بعض وحدات eGPU من AMD، لكن Ollama يعمل هناك على المعالج المركزي، واستخدام eGPU يتطلب أداة أخرى مثل llama.cpp
+- <strong>لا تشترِ eGPU من أجل Ollama على أي جهاز Mac: على Apple Silicon اشترِ ذاكرة موحدة أكبر، وعلى أجهزة Intel يعمل Ollama على المعالج المركزي فقط.</strong> وإذا تحولت أولويتك من "MacBook يشغّل الذكاء الاصطناعي المحلي أيضاً" إلى "أقصى أداء محلي"، فنظام NVIDIA منفصل هو الشراء الأفضل. وإذا كنت تملك ب
+- ⚠️ لديك Mac بمعالج Intel؟ تعمل eGPU مع macOS، لكن ليس مع Ollama
+- لمن يستخدم Ollama تحديداً، فإن شراء حاوية eGPU ووحدة رسومات ومزوّد طاقة يعني إنفاق المال والجهد على عتاد لن يستخدمه Ollama على macOS. زيادة الذاكرة الموحدة أبسط ولا تحتاج إلى إعداد إضافي.
+- حدّد تحديث أجهزة Mac المكتبية في أغسطس 2026 أسعار البداية التالية في الولايات المتحدة: Mac mini بسعر $899 (شريحة M6 حتى 32 GB) أو $1,699 (شريحة M5 Pro حتى 64 GB)، وMac Studio بسعر $2,499 (شريحة M5 Max حتى 128 GB) أو $5,499 (شريحة M5 Ultra حتى 512 GB). وفي الأجهزة المحمولة تطرح Apple جهاز MacBook Pro
+- أجهزة Intel Mac تدعم eGPU من AMD لكن Ollama لا يستخدمها
+- تشترط Apple وجود معالج Intel لاستخدام eGPU. وتذكر صفحة الدعم أجهزة Intel Mac المزودة بمنفذ Thunderbolt 3 ونظام macOS High Sierra 10.13.4 أو أحدث، وبطاقات AMD Radeon محددة مثل RX 580 وRX 5700 XT وRX 6800 XT. ولا تتضمن القائمة بطاقات NVIDIA. ويُعد macOS Tahoe 26 آخر إصدار رئيسي من macOS لأجهزة Intel.
+- تنص وثائق Ollama لنظام macOS على أن أجهزة Intel (x86) تعمل بالمعالج المركزي فقط، لذا لا تسرّع eGPU برنامج Ollama. وتوثّق llama.cpp طريقة بناء مع Vulkan على macOS عبر MoltenVK، ويفيد مستخدمون في المجتمع بأنهم يشغّلون النماذج بهذه الطريقة على وحدات AMD في أجهزة Intel Mac، بما فيها وحدات eGPU. عليك تجم
+- يرسل Ollama على Apple Silicon العمليات إلى وحدة الرسومات المدمجة في الشريحة عبر Metal، ودعم Apple لوحدات eGPU يتطلب جهازاً بمعالج Intel. ويتيح برنامج TinyGPU من Tiny Corp، الذي وافقت عليه Apple في أبريل 2026، إجراء حسابات الذكاء الاصطناعي على eGPU مع Apple Silicon، لكن وثائقه تصف استخدامه مع tinygra
+- يعتمد ذلك على طراز iMac. تدعم أجهزة iMac بمعالج Intel ومنفذ Thunderbolt 3 وحدات eGPU من AMD المدرجة في macOS، لكن Ollama يظل يعمل على المعالج المركزي. أما أجهزة iMac بشرائح Apple Silicon فلا تدعم eGPU للرسومات في macOS؛ ويضيف TinyGPU استخداماً حسابياً فقط عبر tinygrad لا يستخدمه Ollama.
+- يمكن أن تعمل eGPU مع macOS، لكن Ollama لن يستخدمها، إذ تنص وثائقه على أن أجهزة Intel Mac تعمل بالمعالج المركزي فقط. والبديل هو تجميع llama.cpp مع واجهة Vulkan عبر MoltenVK وتشغيل النماذج على بطاقة AMD مدعومة. وهو إعداد يدوي يفيد مستخدمون بأنه يعمل، مع نتائج تختلف حسب البطاقة.
+- لزيادة السرعة، استخدم نموذجاً أصغر أو تكميماً أصغر يتسع في الذاكرة بأريحية. ولتشغيل نماذج أكبر تحتاج إلى Mac بذاكرة موحدة أكبر تختارها عند الشراء؛ وتطرح Apple جهاز MacBook Pro بشريحة M5 Max بذاكرة تصل إلى 128 GB. ولا يوجد مسرّع خارجي لـ Ollama على Mac.
+- ما أفضل eGPU للطراز الأساسي من MacBook Pro 16؟
+- تحقق أولاً من الشريحة عبر قائمة Apple ثم "حول هذا الـ Mac". على MacBook Pro قياس 16 بوصة بشريحة Apple Silicon لا تعمل أي eGPU مع Ollama. أما طراز Intel لعام 2019 فيدعم فيه macOS بطاقات AMD المدرجة لدى Apple، مثل Radeon RX 6800 XT، لكن Ollama يظل على المعالج المركزي، لذا لا يستحق شراء eGPU من أجل Oll
+- هل يمكن لجهاز Mac mini أو Mac Studio استخدام eGPU للنماذج المحلية؟
+- ليس مع Ollama. تشغّل أجهزة Mac mini وMac Studio بشرائح Apple Silicon برنامج Ollama على وحدة الرسومات المدمجة. ويتيح TinyGPU توصيل eGPU للحوسبة عبر tinygrad فقط. ولنماذج أكبر اختر ذاكرة أكبر عند الشراء: حتى 64 GB في Mac mini بشريحة M5 Pro، وحتى 512 GB في Mac Studio بشريحة M5 Ultra.
+- ما هو TinyGPU وماذا يتطلب؟
+- TinyGPU تطبيق تشغيل من Tiny Corp يتيح لإطار tinygrad استخدام eGPU من AMD (جيل RDNA3 أو أحدث) أو NVIDIA (جيل Ampere أو أحدث) على macOS. وتشترط وثائقه macOS 13.0 أو أحدث ومنفذ USB4 أو Thunderbolt. توافق على إضافة برنامج التشغيل من إعدادات النظام وتثبّت مترجماً، ويتطلب مترجم NVIDIA تطبيق Docker Desktop
+- [دعم Apple: استخدام معالج رسومات خارجي مع Mac (بالإنجليزية)](https://support.apple.com/en-us/102363)
+- [وثائق Ollama: متطلبات macOS](https://docs.ollama.com/macos)
+- [وثائق Ollama: دعم وحدات معالجة الرسومات](https://docs.ollama.com/gpu)
+- [وثائق tinygrad: ‏TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [وثائق بناء llama.cpp ‏(Vulkan على macOS)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [تقرير من المجتمع: llama.cpp على MacBook Pro بمعالج Intel مع eGPU](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple: مواصفات MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple: مواصفات Mac mini](https://www.apple.com/mac-mini/specs/)
+- [Apple: مواصفات Mac Studio](https://www.apple.com/mac-studio/specs/)
+- [heise: تقرير عن إعلان Tiny Corp موافقة Apple على برنامج تشغيل eGPU (بالإنجليزية)](https://heise.de/-11246984)
+- [MacRumors: ‏macOS Tahoe آخر تحديث لأجهزة Intel Mac (بالإنجليزية)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom: ‏Mac mini وMac Studio الجديدان (بالإنجليزية)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- eGPU en Mac para Ollama: Apple Silicon o Intel (2026)
+- eGPU en Mac para Ollama: Apple Silicon o Intel (2026)
+- Ollama no usa ninguna eGPU en Mac: con Apple Silicon calcula en la GPU integrada y en Mac Intel solo en la CPU. Qué cambia TinyGPU y qué comprar.
+- Ollama no puede usar una eGPU en un Mac. En Apple Silicon funciona sobre la GPU integrada mediante Metal, así que la mejora que permite cargar modelos más grandes es tener más memoria unificada. En los Mac Intel, macOS admite ciertas eGPU AMD, pero la documentación de Ollama indica que los Mac Intel
+- ¿Cuál es la mejor eGPU para Ollama en un MacBook?
+- Ninguna. Ollama no puede usar una eGPU en ningún Mac. En Apple Silicon, compra más memoria unificada. En un Mac Intel, macOS admite ciertas eGPU AMD, pero Ollama sigue usando la CPU. Si necesitas mucho más rendimiento de IA local, compra un equipo aparte con GPU NVIDIA.
+- En Apple Silicon, Ollama usa Metal sobre la GPU integrada en el chip. No hay forma de usar una eGPU, con o sin el controlador TinyGPU.
+- En los Mac Intel, Ollama usa solo la CPU. llama.cpp compilado con Vulkan (MoltenVK) es una vía manual, probada por la comunidad, para usar una eGPU AMD.
+- ¿Tienes un Mac Intel? macOS admite ciertas eGPU AMD, pero Ollama usa allí la CPU; para aprovechar la eGPU necesitas otra herramienta, como llama.cpp
+- <strong>No compres una eGPU para Ollama en ningún Mac: en Apple Silicon compra más memoria unificada y en los Mac Intel Ollama funciona solo con la CPU.</strong> Si tu prioridad pasa de "un MacBook que además ejecuta IA local" a "el máximo rendimiento de IA local", es mejor comprar un equipo aparte 
+- ⚠️ ¿Tienes un Mac Intel? La eGPU funciona con macOS, pero no con Ollama
+- Si lo que usas es Ollama, una carcasa eGPU, una GPU y una fuente de alimentación son dinero y esfuerzo en un hardware que Ollama no utilizará en macOS. Más memoria unificada es más sencillo y no requiere configuración adicional.
+- La actualización de los Mac de escritorio de agosto de 2026 fijó estos precios iniciales en EE. UU.: Mac mini desde $899 (M6, hasta 32 GB) o $1,699 (M5 Pro, hasta 64 GB), y Mac Studio desde $2,499 (M5 Max, hasta 128 GB) o $5,499 (M5 Ultra, hasta 512 GB). En portátiles, Apple ofrece el MacBook Pro co
+- Los Mac Intel admiten eGPU AMD, pero Ollama no las usa
+- Apple exige un procesador Intel para usar una eGPU. Su página de soporte indica Mac Intel con Thunderbolt 3, macOS High Sierra 10.13.4 o posterior y tarjetas AMD Radeon concretas, como las RX 580, RX 5700 XT y RX 6800 XT. Las tarjetas NVIDIA no figuran en la lista. macOS Tahoe 26 es la última versió
+- La documentación de Ollama para macOS indica que los Mac Intel (x86) funcionan solo con CPU, así que una eGPU no acelera Ollama. llama.cpp documenta una compilación con Vulkan para macOS mediante MoltenVK, y usuarios de la comunidad cuentan que así ejecutan modelos en GPU AMD de Mac Intel, también c
+- En Apple Silicon, Ollama envía el trabajo de GPU a la GPU integrada del chip mediante Metal, y la compatibilidad de Apple con eGPU exige un Mac Intel. El controlador TinyGPU de Tiny Corp, aprobado por Apple en abril de 2026, permite que las eGPU hagan cómputo de IA en Apple Silicon, pero su document
+- Depende del iMac. Los iMac Intel con Thunderbolt 3 admiten en macOS las eGPU AMD de la lista, pero Ollama sigue usando la CPU. Los iMac con Apple Silicon no admiten eGPU en macOS para gráficos; TinyGPU añade un uso solo de cómputo mediante tinygrad, que Ollama no utiliza.
+- ¿Puedo usar una eGPU con Ollama en un MacBook Intel?
+- La eGPU puede funcionar con macOS, pero Ollama no la usará: su documentación indica que los Mac Intel funcionan solo con CPU. La alternativa es compilar llama.cpp con el backend Vulkan mediante MoltenVK y ejecutar los modelos en una tarjeta AMD compatible. Es una configuración manual que usuarios de
+- Para ganar velocidad, usa un modelo más pequeño o una cuantización menor que quepa holgadamente en memoria. Para ejecutar modelos más grandes necesitas un Mac con más memoria unificada, que se elige al comprarlo; Apple ofrece el MacBook Pro con M5 Max con hasta 128 GB. No existe un acelerador extern
+- ¿Cuál es la mejor eGPU para un MacBook Pro 16 básico?
+- Primero comprueba el chip en el menú Apple > Acerca de este Mac. En un MacBook Pro de 16 pulgadas con Apple Silicon, ninguna eGPU funciona con Ollama. En el modelo Intel de 2019, macOS admite las tarjetas AMD de la lista de Apple, como la Radeon RX 6800 XT, pero Ollama sigue usando la CPU, así que n
+- ¿Puede un Mac mini o un Mac Studio usar una eGPU para LLM locales?
+- Con Ollama, no. Los Mac mini y Mac Studio con Apple Silicon ejecutan Ollama en su GPU integrada. TinyGPU permite conectar una eGPU solo para cómputo con tinygrad. Para modelos más grandes, elige más memoria al comprar: Apple ofrece hasta 64 GB en el Mac mini con M5 Pro y hasta 512 GB en el Mac Studi
+- ¿Qué es TinyGPU y qué requiere?
+- TinyGPU es una aplicación controladora de Tiny Corp que permite a tinygrad usar en macOS una eGPU AMD (RDNA3 o posterior) o NVIDIA (Ampere o posterior). Su documentación pide macOS 13.0 o posterior y un puerto USB4 o Thunderbolt. Debes aprobar una extensión de controlador en Ajustes del Sistema e in
+- [Soporte de Apple: usar un procesador gráfico externo con el Mac (en inglés)](https://support.apple.com/en-us/102363)
+- [Documentación de Ollama: requisitos en macOS](https://docs.ollama.com/macos)
+- [Documentación de Ollama: compatibilidad con GPU](https://docs.ollama.com/gpu)
+- [Documentación de tinygrad: TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [Documentación de compilación de llama.cpp (Vulkan en macOS)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [Informe de la comunidad: llama.cpp en un MacBook Pro Intel con eGPU](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple: especificaciones del MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple: especificaciones del Mac mini](https://www.apple.com/mac-mini/specs/)
+- [Apple: especificaciones del Mac Studio](https://www.apple.com/mac-studio/specs/)
+- [heise: Tiny Corp anuncia que Apple aprobó su controlador eGPU (en inglés)](https://heise.de/-11246984)
+- [MacRumors: macOS Tahoe es la última actualización para Mac Intel (en inglés)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom: nuevos Mac mini y Mac Studio (en inglés)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Guía de compra de GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — para la vía del sistema NVIDIA aparte
+- eGPU no Mac para Ollama: Apple Silicon ou Intel (2026)
+- eGPU no Mac para Ollama: Apple Silicon ou Intel (2026)
+- O Ollama não usa eGPU no Mac: no Apple Silicon ele roda na GPU integrada e nos Macs Intel só na CPU. O que o TinyGPU muda e o que comprar no lugar.
+- O Ollama não consegue usar uma eGPU em um Mac. No Apple Silicon, ele roda na GPU integrada via Metal, então o upgrade que permite carregar modelos maiores é ter mais memória unificada. Nos Macs Intel, o macOS aceita certas eGPUs AMD, mas a documentação do Ollama informa que Macs Intel rodam somente 
+- Qual é a melhor eGPU para o Ollama em um MacBook?
+- Nenhuma. O Ollama não consegue usar eGPU em nenhum Mac. No Apple Silicon, compre mais memória unificada. Em um Mac Intel, o macOS aceita certas eGPUs AMD, mas o Ollama continua na CPU. Se você precisa de muito mais desempenho de IA local, compre um sistema NVIDIA separado.
+- No Apple Silicon, o Ollama usa Metal na GPU integrada ao chip. Não há caminho para eGPU, com ou sem o driver TinyGPU.
+- Nos Macs Intel, o Ollama usa só a CPU. O llama.cpp compilado com Vulkan (MoltenVK) é um caminho manual, testado pela comunidade, para usar uma eGPU AMD.
+- Tem um Mac Intel? O macOS aceita certas eGPUs AMD, mas o Ollama usa a CPU nele; para aproveitar a eGPU é preciso outra ferramenta, como o llama.cpp
+- <strong>Não compre uma eGPU para o Ollama em nenhum Mac: no Apple Silicon, compre mais memória unificada; nos Macs Intel, o Ollama roda somente na CPU.</strong> Se a sua prioridade passar de "um MacBook que também roda IA local" para "desempenho máximo de IA local", um sistema NVIDIA separado é a me
+- ⚠️ Tem um Mac Intel? A eGPU funciona com o macOS, mas não com o Ollama
+- Para quem usa especificamente o Ollama, um gabinete eGPU, uma GPU e uma fonte são dinheiro e trabalho gastos em um hardware que o Ollama não vai usar no macOS. Mais memória unificada é mais simples e não exige configuração extra.
+- A atualização dos Macs de mesa em agosto de 2026 definiu estes preços iniciais nos EUA: Mac mini por $899 (M6, até 32 GB) ou $1,699 (M5 Pro, até 64 GB), e Mac Studio por $2,499 (M5 Max, até 128 GB) ou $5,499 (M5 Ultra, até 512 GB). Entre os notebooks, a Apple oferece o MacBook Pro com M5 Max com até
+- Macs Intel aceitam eGPUs AMD, mas o Ollama não as usa
+- A Apple exige um processador Intel para usar eGPU. A página de suporte cita Macs Intel com Thunderbolt 3, macOS High Sierra 10.13.4 ou posterior e placas AMD Radeon específicas, como RX 580, RX 5700 XT e RX 6800 XT. Placas NVIDIA não estão na lista. O macOS Tahoe 26 é a última versão principal do ma
+- A documentação do Ollama para macOS informa que Macs Intel (x86) rodam somente na CPU, portanto uma eGPU não acelera o Ollama. O llama.cpp documenta uma compilação com Vulkan para macOS via MoltenVK, e usuários da comunidade relatam rodar modelos assim em GPUs AMD de Macs Intel, inclusive via eGPU. 
+- No Apple Silicon, o Ollama envia o trabalho de GPU para a GPU integrada do chip via Metal, e o suporte da Apple a eGPU exige um Mac Intel. O driver TinyGPU, da Tiny Corp, aprovado pela Apple em abril de 2026, permite que eGPUs façam computação de IA no Apple Silicon, mas a documentação descreve o us
+- Depende do iMac. iMacs Intel com Thunderbolt 3 aceitam no macOS as eGPUs AMD da lista, mas o Ollama continua na CPU. iMacs com Apple Silicon não aceitam eGPU no macOS para gráficos; o TinyGPU adiciona uso apenas de computação pelo tinygrad, que o Ollama não utiliza.
+- A eGPU pode funcionar com o macOS, mas o Ollama não vai usá-la: a documentação dele informa que Macs Intel rodam somente na CPU. A alternativa é compilar o llama.cpp com o backend Vulkan via MoltenVK e rodar os modelos em uma placa AMD compatível. É uma configuração manual que usuários da comunidade
+- Para ganhar velocidade, use um modelo menor ou uma quantização menor que caiba com folga na memória. Para rodar modelos maiores, você precisa de um Mac com mais memória unificada, escolhida na compra; a Apple oferece o MacBook Pro com M5 Max com até 128 GB. Não existe acelerador externo para o Ollam
+- Qual é a melhor eGPU para um MacBook Pro 16 básico?
+- Primeiro confira o chip no menu Apple > Sobre Este Mac. Em um MacBook Pro de 16 polegadas com Apple Silicon, nenhuma eGPU funciona com o Ollama. No modelo Intel de 2019, o macOS aceita as placas AMD da lista da Apple, como a Radeon RX 6800 XT, mas o Ollama continua na CPU, então não compensa comprar
+- Um Mac mini ou Mac Studio pode usar eGPU para LLMs locais?
+- Com o Ollama, não. Mac mini e Mac Studio com Apple Silicon rodam o Ollama na GPU integrada. O TinyGPU permite conectar uma eGPU apenas para computação com o tinygrad. Para modelos maiores, escolha mais memória na compra: a Apple oferece até 64 GB no Mac mini com M5 Pro e até 512 GB no Mac Studio com
+- O que é o TinyGPU e o que ele exige?
+- O TinyGPU é um aplicativo de driver da Tiny Corp que permite ao tinygrad usar no macOS uma eGPU AMD (RDNA3 ou mais nova) ou NVIDIA (Ampere ou mais nova). A documentação pede macOS 13.0 ou posterior e uma porta USB4 ou Thunderbolt. Você aprova uma extensão de driver nos Ajustes do Sistema e instala u
+- [Suporte da Apple: usar um processador gráfico externo com o Mac (em inglês)](https://support.apple.com/en-us/102363)
+- [Documentação do Ollama: requisitos no macOS](https://docs.ollama.com/macos)
+- [Documentação do Ollama: suporte a GPU](https://docs.ollama.com/gpu)
+- [Documentação do tinygrad: TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [Documentação de compilação do llama.cpp (Vulkan no macOS)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [Relato da comunidade: llama.cpp em um MacBook Pro Intel com eGPU](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple: especificações do MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple: especificações do Mac mini](https://www.apple.com/mac-mini/specs/)
+- [Apple: especificações do Mac Studio](https://www.apple.com/mac-studio/specs/)
+- [heise: Tiny Corp anuncia que a Apple aprovou seu driver de eGPU (em inglês)](https://heise.de/-11246984)
+- [MacRumors: macOS Tahoe é a última atualização para Macs Intel (em inglês)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom: novos Mac mini e Mac Studio (em inglês)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- Mac eGPU와 Ollama: 애플 실리콘·인텔 (2026)
+- Mac eGPU와 Ollama: 애플 실리콘·인텔 (2026)
+- Mac에서 Ollama는 eGPU를 사용하지 못합니다. Apple Silicon은 내장 GPU로, Intel Mac은 CPU로만 동작합니다. TinyGPU의 변화와 대안을 정리합니다.
+- Mac에서 Ollama는 eGPU를 사용할 수 없습니다. Apple Silicon에서는 Metal을 통해 내장 GPU에서 실행되므로, 더 큰 모델을 불러오려면 통합 메모리를 늘려야 합니다. Intel Mac에서는 macOS가 일부 AMD eGPU를 지원하지만, Ollama 공식 문서는 Intel Mac을 CPU 전용으로 안내합니다. 2026년 4월 Apple이 승인한 Tiny Corp의 TinyGPU 드라이버를 쓰면 NVIDIA와 AMD eGPU로 Apple Silicon에서 AI 연산을 할 수 있지만, 이는 tinygrad를 통한
+- MacBook에서 Ollama에 가장 좋은 eGPU는 무엇입니까?
+- 없습니다. 어떤 Mac에서도 Ollama는 eGPU를 사용할 수 없습니다. Apple Silicon이라면 통합 메모리를 더 구매하십시오. Intel Mac은 macOS가 일부 AMD eGPU를 지원하지만 Ollama는 계속 CPU로 실행됩니다. 훨씬 높은 로컬 AI 성능이 필요하다면 별도의 NVIDIA GPU 시스템을 구매하십시오.
+- Apple Silicon의 Ollama는 칩에 내장된 GPU를 Metal로 사용합니다. TinyGPU 드라이버가 있어도 eGPU는 사용할 수 없습니다.
+- Intel Mac에서 Ollama는 CPU만 사용합니다. Vulkan(MoltenVK)으로 빌드한 llama.cpp는 AMD eGPU를 쓰는 수동 방법이며, 커뮤니티에서 동작이 보고되었습니다.
+- Intel Mac이라면 macOS가 일부 AMD eGPU를 지원하지만 Ollama는 CPU로 실행됩니다. eGPU를 활용하려면 llama.cpp 같은 다른 도구가 필요합니다
+- <strong>어떤 Mac에서도 Ollama용으로 eGPU를 구매하지 마십시오. Apple Silicon은 통합 메모리를 늘리고, Intel Mac에서는 Ollama가 CPU로만 실행됩니다.</strong> 우선순위가 "로컬 AI도 돌아가는 MacBook"에서 "로컬 AI 성능 극대화"로 바뀐다면 별도의 NVIDIA GPU 시스템이 더 나은 선택입니다. 이미 Intel Mac과 AMD eGPU가 있다면 수동 설정이 필요한 Vulkan 버전 llama.cpp를 시도할 수 있습니다.
+- ⚠️ Intel Mac을 사용하십니까? eGPU는 macOS에서는 동작하지만 Ollama에서는 쓸 수 없습니다
+- Ollama를 쓰려는 목적이라면 eGPU 인클로저, GPU, 전원 공급 장치는 macOS의 Ollama가 사용하지 않는 하드웨어에 돈과 노력을 들이는 셈입니다. 통합 메모리를 늘리는 편이 간단하고 추가 설정도 필요 없습니다.
+- 2026년 8월 데스크톱 Mac 업데이트의 미국 시작 가격은 Mac mini $899(M6, 최대 32 GB) 또는 $1,699(M5 Pro, 최대 64 GB), Mac Studio $2,499(M5 Max, 최대 128 GB) 또는 $5,499(M5 Ultra, 최대 512 GB)입니다. 노트북 중에서는 M5 Max MacBook Pro가 최대 128 GB를 제공합니다. 메모리는 구매 후에 늘릴 수 없습니다.
+- Intel Mac은 AMD eGPU를 지원하지만 Ollama는 사용하지 않습니다
+- Apple은 eGPU 사용 조건으로 Intel 프로세서를 요구합니다. 지원 페이지에는 Thunderbolt 3를 갖춘 Intel Mac, macOS High Sierra 10.13.4 이상, 그리고 RX 580, RX 5700 XT, RX 6800 XT 같은 특정 AMD Radeon 카드가 안내되어 있습니다. NVIDIA 카드는 목록에 없습니다. macOS Tahoe 26은 Intel Mac을 지원하는 마지막 주요 macOS 버전입니다.
+- Ollama의 macOS 문서는 Intel(x86) Mac을 CPU 전용으로 안내하므로 eGPU를 연결해도 Ollama는 빨라지지 않습니다. llama.cpp는 MoltenVK를 통한 macOS용 Vulkan 빌드를 문서화하고 있으며, 커뮤니티 사용자들은 이 방법으로 eGPU를 포함한 Intel Mac의 AMD GPU에서 모델을 실행했다고 보고합니다. 직접 컴파일해야 하며 결과는 카드와 빌드 설정에 따라 다릅니다.
+- Apple Silicon의 Ollama는 Metal을 통해 칩 내장 GPU로 연산을 보내며, Apple의 eGPU 지원은 Intel Mac을 요구합니다. 2026년 4월 Apple이 승인한 Tiny Corp의 TinyGPU 드라이버는 Apple Silicon에서 eGPU로 AI 연산을 할 수 있게 하지만, 문서에 설명된 용도는 tinygrad이며 Ollama가 아닙니다.
+- iMac 종류에 따라 다릅니다. Thunderbolt 3를 갖춘 Intel iMac은 macOS에서 목록에 있는 AMD eGPU를 지원하지만 Ollama는 CPU로 실행됩니다. Apple Silicon iMac은 macOS에서 그래픽용 eGPU를 지원하지 않습니다. TinyGPU는 tinygrad를 통한 연산 전용 사용만 추가하며 Ollama는 이를 사용하지 않습니다.
+- Intel MacBook에서 Ollama에 eGPU를 사용할 수 있습니까?
+- eGPU는 macOS에서 동작할 수 있지만 Ollama는 사용하지 않습니다. Ollama 문서는 Intel Mac을 CPU 전용으로 안내합니다. 대안은 MoltenVK를 통한 Vulkan 백엔드로 llama.cpp를 컴파일해 지원되는 AMD 카드에서 모델을 실행하는 것입니다. 수동 설정이 필요하며, 커뮤니티에서 동작이 보고되었지만 결과는 카드마다 다릅니다.
+- 속도를 높이려면 메모리에 여유 있게 들어가는 더 작은 모델이나 더 작은 quantization을 사용하십시오. 더 큰 모델을 실행하려면 통합 메모리가 많은 Mac이 필요하며, 용량은 구매할 때 선택합니다. M5 Max MacBook Pro는 최대 128 GB입니다. Mac의 Ollama용 외장 가속기는 없습니다.
+- MacBook Pro 16 기본 모델에 가장 좋은 eGPU는 무엇입니까?
+- 먼저 Apple 메뉴의 "이 Mac에 관하여"에서 칩을 확인하십시오. Apple Silicon 16인치 MacBook Pro에서는 어떤 eGPU도 Ollama와 함께 동작하지 않습니다. 2019년 Intel 모델은 macOS가 Radeon RX 6800 XT 등 Apple 목록의 AMD 카드를 지원하지만 Ollama는 CPU로 실행되므로, Ollama만을 위해 eGPU를 살 이유는 없습니다.
+- Mac mini나 Mac Studio에서 로컬 LLM용으로 eGPU를 쓸 수 있습니까?
+- Ollama에서는 불가능합니다. Apple Silicon Mac mini와 Mac Studio는 내장 GPU로 Ollama를 실행합니다. TinyGPU로 연결한 eGPU는 tinygrad 연산에만 쓸 수 있습니다. 더 큰 모델을 원하면 구매 시 메모리를 늘리십시오. M5 Pro Mac mini는 최대 64 GB, M5 Ultra Mac Studio는 최대 512 GB입니다.
+- TinyGPU는 Tiny Corp의 드라이버 앱으로, macOS의 tinygrad가 AMD(RDNA3 이상) 또는 NVIDIA(Ampere 이상) eGPU를 사용할 수 있게 합니다. 문서상 요구 사항은 macOS 13.0 이상과 USB4 또는 Thunderbolt 포트입니다. 시스템 설정에서 드라이버 확장을 허용하고 컴파일러를 설치해야 하며, NVIDIA 컴파일러에는 Docker Desktop이 필요합니다.
+- [Apple 지원: Mac에서 외장 그래픽 프로세서 사용하기(영문)](https://support.apple.com/en-us/102363)
+- [Ollama 문서: macOS 요구 사항](https://docs.ollama.com/macos)
+- [Ollama 문서: GPU 지원](https://docs.ollama.com/gpu)
+- [tinygrad 문서: TinyGPU](https://docs.tinygrad.org/tinygpu/)
+- [llama.cpp 빌드 문서(macOS Vulkan)](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
+- [커뮤니티 보고: eGPU를 연결한 Intel MacBook Pro의 llama.cpp](https://github.com/janosdios/llamacpp-blackmagic-egpu-vulkan)
+- [Apple: MacBook Pro 사양](https://www.apple.com/macbook-pro/specs/)
+- [Apple: Mac mini 사양](https://www.apple.com/mac-mini/specs/)
+- [Apple: Mac Studio 사양](https://www.apple.com/mac-studio/specs/)
+- [heise: Tiny Corp의 eGPU 드라이버 Apple 승인 발표 보도(영문)](https://heise.de/-11246984)
+- [MacRumors: macOS Tahoe는 Intel Mac의 마지막 업데이트(영문)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
+- [Apple Newsroom: 새로운 Mac mini와 Mac Studio(영문)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)

@@ -1,0 +1,390 @@
+
+## 2026-12-11 (vs HEAD)
+- Obsidian Local LLM: Ollama & LM Studio Setup (2026)
+- Obsidian Local LLM: Ollama & LM Studio Setup (2026)
+- Connect Obsidian to a local LLM with LM Studio or Ollama: server addresses, setup steps in Copilot, and which AI plugins have had a recent release.
+- <strong>To use a local LLM in Obsidian, run LM Studio or Ollama and point a community plugin such as Copilot at it: http://localhost:1234/v1 for LM Studio, http://localhost:11434/v1 for Ollama.</strong> With a local model and no cloud features switched on, your prompts and note context are processed
+- Obsidian + LM Studio or Ollama: Setup in 4 Steps
+- Obsidian + Ollama + a community plugin pointed at Ollama\'s local OpenAI-compatible endpoint is a straightforward local setup. LM Studio works the same way if you prefer a GUI. Target 32GB of RAM for comfortable headroom running a 7B–14B model alongside Obsidian.
+- Check the last release date first: Copilot and Local LLM Hub had releases in December 2026, while Smart Connections, Text Generator and BMO Chatbot had none in the three months before 11 December 2026
+- <strong>If you already use Obsidian and want private AI inside your vault, Obsidian + Ollama connected through a community plugin is the setup to start with.</strong> The chain is simple: Obsidian → a community plugin → Ollama → your local model. Ollama exposes an OpenAI-compatible API on your machi
+- <strong>Use this if:</strong> you want a simple, well-documented local AI backend with broad plugin support. <strong>Skip it if:</strong> you would rather browse, download and compare models in a graphical interface, where LM Studio fits better.
+- Obsidian + LM Studio or Ollama: Setup in 4 Steps
+- These steps use the Copilot plugin, which needs no paid license for a local model.
+- **1. Start the local server.** In LM Studio, open the Developer tab and switch on "Start server" (address: http://localhost:1234/v1). Ollama serves its API at http://localhost:11434/v1.
+- **2. Install the plugin.** In Obsidian, open Settings → Community plugins → Browse, then install and enable Copilot.
+- **3. Add the provider.** Open Settings → Copilot → BYOK → Add a provider and choose Ollama or LM Studio. Copilot fills in the usual local address; the API key is optional.
+- **4. Pick a model and test.** Add at least one model, click Test, then Save. If the test works but Quick Chat cannot send a message, turn on "Enable CORS" for the provider; in LM Studio you can enable CORS on the server instead to keep streaming.
+- **Long notes:** on machines with less than 24 GB of VRAM, Ollama defaults to a 4k-token context window. Raise it in the Ollama app settings if answers ignore parts of a long note.
+- Ollama also has a desktop app, and LM Studio also has a command-line tool (lms).
+- These five plugins can work with local AI, in different ways. This comparison is based on each project\'s documentation and release page, not on our own testing.
+- ⚠️ means no new release in more than three months. Smart Connections still had code changes in late November 2026; Text Generator\'s newest full release is from April 2026; BMO Chatbot has had no release since July 2024, so check that it still works before relying on it.
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- Chat via Ollama or LM Studio
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- Chat and vault search, local servers
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- Local embeddings; model chat is Pro
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- Text generation, local models
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- Chat via Ollama or LM Studio
+- Individual reviews: [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review) and [Smart Connections](/power-local-llm/smart-connections-review).
+- Your prompts and note context can stay on your machine if the whole chain is local: Obsidian → plugin → localhost → Ollama or LM Studio → a locally downloaded model.
+- Two things can break that chain. Ollama also offers cloud models, which you can switch off with the setting OLLAMA_NO_CLOUD=1. And some plugins sell hosted features: Copilot states that its paid hosted models send the required input to its developer, Brevilabs.
+- Not for the AI request itself, if the plugin points at a localhost address, the model is a local one and no hosted or cloud features are switched on. Check the plugin settings, and watch its network activity if you need to confirm it. Sync services you use for your vault are a separate matter.
+- Which Obsidian plugin works with LM Studio?
+- Copilot, Local LLM Hub and BMO Chatbot all document LM Studio support. Copilot and Local LLM Hub had releases in December 2026; BMO Chatbot has had none since July 2024. In Copilot, add LM Studio under Settings → Copilot → BYOK with the address http://localhost:1234/v1.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Obsidian mit lokalem LLM: Ollama & LM Studio (2026)
+- Obsidian mit lokalem LLM: Ollama & LM Studio (2026)
+- Obsidian mit einem lokalen LLM verbinden: Serveradressen für LM Studio und Ollama, Einrichtung in Copilot und welche KI-Plugins neue Releases haben.
+- <strong>Um ein lokales LLM in Obsidian zu nutzen, starten Sie LM Studio oder Ollama und verbinden ein Community-Plugin wie Copilot damit: http://localhost:1234/v1 für LM Studio, http://localhost:11434/v1 für Ollama.</strong> Mit einem lokalen Modell und ohne aktivierte Cloud-Funktionen werden Ihre P
+- Obsidian + LM Studio oder Ollama: Einrichtung in 4 Schritten
+- Obsidian + Ollama, verbunden über ein Community-Plugin, das auf Ollamas lokalen OpenAI-kompatiblen Endpunkt zeigt, ist ein unkompliziertes lokales Setup. LM Studio funktioniert genauso, falls Sie eine grafische Oberfläche bevorzugen. Zielen Sie auf 32 GB RAM für komfortablen Spielraum bei einem 7B–1
+- Zuerst das letzte Release prüfen: Copilot und Local LLM Hub hatten Releases im Dezember 2026, Smart Connections, Text Generator und BMO Chatbot in den drei Monaten vor dem 11. Dezember 2026 keines
+- <strong>Wenn Sie bereits Obsidian nutzen und private KI in Ihrem Vault wollen, ist Obsidian + Ollama über ein Community-Plugin der richtige Einstieg.</strong> Die Kette ist einfach: Obsidian → ein Community-Plugin → Ollama → Ihr lokales Modell. Ollama stellt standardmäßig eine OpenAI-kompatible API 
+- <strong>Nutzen Sie es, wenn:</strong> Sie ein einfaches, gut dokumentiertes lokales KI-Backend mit breiter Plugin-Unterstützung wollen. <strong>Vermeiden Sie es, wenn:</strong> Sie Modelle lieber in einer grafischen Oberfläche durchsuchen, laden und vergleichen – dann passt LM Studio besser.
+- Obsidian + LM Studio oder Ollama: Einrichtung in 4 Schritten
+- Die Schritte nutzen das Plugin Copilot, das für ein lokales Modell keine kostenpflichtige Lizenz braucht.
+- **1. Lokalen Server starten.** In LM Studio den Tab „Developer“ öffnen und „Start server“ einschalten (Adresse: http://localhost:1234/v1). Ollama stellt seine API unter http://localhost:11434/v1 bereit.
+- **2. Plugin installieren.** In Obsidian Einstellungen → Community-Plugins → Durchsuchen öffnen, Copilot installieren und aktivieren.
+- **3. Anbieter hinzufügen.** Settings → Copilot → BYOK → Add a provider öffnen und Ollama oder LM Studio wählen. Copilot trägt die übliche lokale Adresse ein; der API-Schlüssel ist optional.
+- **4. Modell wählen und testen.** Mindestens ein Modell hinzufügen, auf Test und dann auf Save klicken. Klappt der Test, aber Quick Chat sendet nichts, aktivieren Sie beim Anbieter „Enable CORS“; bei LM Studio können Sie CORS stattdessen im Server einschalten, damit Streaming erhalten bleibt.
+- **Lange Notizen:** Auf Rechnern mit weniger als 24 GB VRAM nutzt Ollama standardmäßig ein Kontextfenster von 4k Tokens. Erhöhen Sie es in den Einstellungen der Ollama-App, wenn Antworten Teile einer langen Notiz ignorieren.
+- Auch Ollama hat eine Desktop-App, und LM Studio hat zusätzlich ein Kommandozeilen-Tool (lms).
+- Diese fünf Plugins arbeiten auf unterschiedliche Weise mit lokaler KI. Der Vergleich beruht auf Dokumentation und Release-Seite der Projekte, nicht auf eigenen Tests.
+- ⚠️ bedeutet: seit mehr als drei Monaten kein neues Release. Bei Smart Connections gab es noch Ende November 2026 Code-Änderungen; das neueste reguläre Release von Text Generator stammt vom April 2026; BMO Chatbot hat seit Juli 2024 kein Release mehr – prüfen Sie vor dem Einsatz, ob es noch funktioni
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- Chat über Ollama oder LM Studio
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- Chat und Vault-Suche, lokale Server
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- Lokale Embeddings; Modell-Chat nur in Pro
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- Texterzeugung, lokale Modelle
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- Chat über Ollama oder LM Studio
+- Einzelne Tests im Überblick: [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review) und [Smart Connections](/power-local-llm/smart-connections-review).
+- Ihre Prompts und Notizinhalte können auf Ihrem Rechner bleiben, wenn die ganze Kette lokal ist: Obsidian → Plugin → localhost → Ollama oder LM Studio → ein lokal heruntergeladenes Modell.
+- Zwei Dinge können diese Kette unterbrechen. Ollama bietet auch Cloud-Modelle an, die Sie mit der Einstellung OLLAMA_NO_CLOUD=1 abschalten können. Und manche Plugins verkaufen gehostete Funktionen: Copilot gibt an, dass seine kostenpflichtigen gehosteten Modelle die nötigen Eingaben an den Entwickler
+- Nicht durch die KI-Anfrage selbst, wenn das Plugin auf eine localhost-Adresse zeigt, das Modell lokal läuft und keine gehosteten oder Cloud-Funktionen aktiv sind. Prüfen Sie die Plugin-Einstellungen und bei Bedarf die Netzwerkaktivität. Synchronisationsdienste für Ihren Vault sind davon unabhängig.
+- Welches Obsidian-Plugin funktioniert mit LM Studio?
+- Copilot, Local LLM Hub und BMO Chatbot dokumentieren Unterstützung für LM Studio. Copilot und Local LLM Hub hatten Releases im Dezember 2026, BMO Chatbot seit Juli 2024 keines. In Copilot fügen Sie LM Studio unter Settings → Copilot → BYOK mit der Adresse http://localhost:1234/v1 hinzu.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- LLM local dans Obsidian : Ollama et LM Studio (2026)
+- LLM local dans Obsidian : Ollama et LM Studio (2026)
+- Connecter Obsidian à un LLM local avec LM Studio ou Ollama : adresses du serveur, configuration dans Copilot et plugins IA mis à jour récemment.
+- <strong>Pour utiliser un LLM local dans Obsidian, lancez LM Studio ou Ollama et reliez-y un plugin communautaire comme Copilot : http://localhost:1234/v1 pour LM Studio, http://localhost:11434/v1 pour Ollama.</strong> Avec un modèle local et sans fonction cloud activée, vos prompts et le contenu des
+- Obsidian + LM Studio ou Ollama : configuration en 4 étapes
+- Obsidian + Ollama, connectés via un plugin communautaire pointé vers l\'endpoint local compatible OpenAI d\'Ollama, est une configuration locale simple à mettre en place. LM Studio fonctionne de la même façon si vous préférez une interface graphique. Visez 32 Go de RAM pour une marge confortable ave
+- Vérifiez d\'abord la dernière version : Copilot et Local LLM Hub ont publié en décembre 2026, tandis que Smart Connections, Text Generator et BMO Chatbot n\'ont rien publié dans les trois mois précédant le 11 décembre 2026
+- <strong>Si vous utilisez déjà Obsidian et voulez de l\'IA privée dans votre coffre de notes, Obsidian + Ollama via un plugin communautaire est la configuration à adopter en premier.</strong> La chaîne est simple : Obsidian → un plugin communautaire → Ollama → votre modèle local. Ollama expose par dé
+- <strong>Utilisez-le si :</strong> vous voulez un backend IA local simple et bien documenté avec une large compatibilité de plugins. <strong>Évitez-le si :</strong> vous préférez parcourir, télécharger et comparer des modèles dans une interface graphique ; LM Studio convient alors mieux.
+- Obsidian + LM Studio ou Ollama : configuration en 4 étapes
+- Ces étapes utilisent le plugin Copilot, qui ne demande aucune licence payante pour un modèle local.
+- **1. Démarrez le serveur local.** Dans LM Studio, ouvrez l\'onglet Developer et activez « Start server » (adresse : http://localhost:1234/v1). Ollama expose son API sur http://localhost:11434/v1.
+- **2. Installez le plugin.** Dans Obsidian, ouvrez Paramètres → Modules complémentaires → Parcourir, puis installez et activez Copilot.
+- **3. Ajoutez le fournisseur.** Ouvrez Settings → Copilot → BYOK → Add a provider et choisissez Ollama ou LM Studio. Copilot remplit l\'adresse locale habituelle ; la clé API est facultative.
+- **4. Choisissez un modèle et testez.** Ajoutez au moins un modèle, cliquez sur Test puis Save. Si le test réussit mais que Quick Chat n\'envoie rien, activez « Enable CORS » pour ce fournisseur ; avec LM Studio, vous pouvez plutôt activer CORS sur le serveur pour garder le streaming.
+- **Notes longues :** avec moins de 24 Go de VRAM, Ollama utilise par défaut une fenêtre de contexte de 4k tokens. Augmentez-la dans les réglages de l\'application Ollama si les réponses ignorent une partie d\'une longue note.
+- Ollama propose aussi une application de bureau, et LM Studio un outil en ligne de commande (lms).
+- Ces cinq plugins utilisent l\'IA locale de façons différentes. La comparaison repose sur la documentation et la page des versions de chaque projet, pas sur nos propres tests.
+- ⚠️ signifie aucune nouvelle version depuis plus de trois mois. Smart Connections recevait encore des modifications de code fin novembre 2026 ; la dernière version stable de Text Generator date d\'avril 2026 ; BMO Chatbot n\'a rien publié depuis juillet 2024, vérifiez qu\'il fonctionne encore avant d
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- Chat via Ollama ou LM Studio
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- Chat et recherche, serveurs locaux
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- Embeddings locaux ; chat en version Pro
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- Génération de texte, modèles locaux
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- Chat via Ollama ou LM Studio
+- Analyses détaillées : [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review) et [Smart Connections](/power-local-llm/smart-connections-review).
+- Vos prompts et le contenu de vos notes peuvent rester sur votre machine si toute la chaîne est locale : Obsidian → plugin → localhost → Ollama ou LM Studio → un modèle téléchargé en local.
+- Deux choses peuvent rompre cette chaîne. Ollama propose aussi des modèles cloud, que vous pouvez désactiver avec le réglage OLLAMA_NO_CLOUD=1. Et certains plugins vendent des fonctions hébergées : Copilot indique que ses modèles hébergés payants envoient les données nécessaires à son développeur, Br
+- Pas par la requête IA elle-même, si le plugin pointe vers une adresse localhost, que le modèle est local et qu\'aucune fonction hébergée ou cloud n\'est activée. Vérifiez les réglages du plugin et, au besoin, son activité réseau. Les services de synchronisation de votre coffre sont une autre questio
+- Quel plugin Obsidian fonctionne avec LM Studio ?
+- Copilot, Local LLM Hub et BMO Chatbot documentent la prise en charge de LM Studio. Copilot et Local LLM Hub ont publié une version en décembre 2026 ; BMO Chatbot aucune depuis juillet 2024. Dans Copilot, ajoutez LM Studio sous Settings → Copilot → BYOK avec l\'adresse http://localhost:1234/v1.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Obsidian LLM連携（LM Studio）2026
+- Obsidian LLM連携（LM Studio）2026
+- ObsidianとローカルLLMの連携方法。LM StudioとOllamaの接続先アドレス、Copilotプラグインの設定手順、最近更新されたAIプラグインを一次情報で確認して整理。
+- <strong>ObsidianでローカルLLMを使うには、LM StudioかOllamaを起動し、Copilotなどのコミュニティプラグインを接続します。接続先はLM Studioがhttp://localhost:1234/v1、Ollamaがhttp://localhost:11434/v1です。</strong>ローカルモデルを使い、クラウド機能を有効にしなければ、プロンプトやノートの内容は手元のコンピューターで処理されます。7B〜14BモデルをObsidianと並行して動かすなら、32GBのRAMが快適な目安です。
+- ObsidianとLM Studio・Ollamaの連携手順（4ステップ）
+- Obsidian + Ollamaを、OllamaのローカルOpenAI互換エンドポイントに対応したコミュニティプラグインで接続するのが、手軽なローカル構成です。グラフィカルなインターフェースを好む場合はLM Studioでも同様に動作します。7B〜14Bモデルを快適に動かすには32GBのRAMを目安にしてください。
+- まず最終リリース日を確認：CopilotとLocal LLM Hubは2026年12月にリリースがあり、Smart Connections、Text Generator、BMO Chatbotは2026年12月11日までの3か月間にリリースがありません
+- <strong>すでにObsidianを使っていて、Vault内でプライベートなAIを使いたいなら、コミュニティプラグイン経由のObsidian + Ollamaがまず試すべき構成です。</strong> 接続の流れはシンプルです：Obsidian → コミュニティプラグイン → Ollama → ローカルモデル。Ollamaはデフォルトで端末上にOpenAI互換APIを公開しており、対応するObsidianプラグインは同じ標準と通信するため、ローカルモデルへのリクエストは手元のコンピューター内にとどまります。
+- <strong>向いている場合:</strong> シンプルで文書化がしっかりしたローカルAIバックエンドと、幅広いプラグイン対応を求める場合。<strong>避けるべき場合:</strong> グラフィカルな画面でモデルを探してダウンロード・比較したい場合は、LM Studioの方が適しています。
+- ObsidianとLM Studio・Ollamaの連携手順（4ステップ）
+- ここではCopilotプラグインを使います。ローカルモデルの利用に有料ライセンスは不要です。
+- **1. ローカルサーバーを起動する。** LM StudioではDeveloperタブを開いて「Start server」をオンにします（アドレス：http://localhost:1234/v1）。OllamaのAPIはhttp://localhost:11434/v1で提供されます。
+- **2. プラグインを入れる。** Obsidianの設定 → コミュニティプラグイン → 閲覧から、Copilotをインストールして有効化します。
+- **3. プロバイダーを追加する。** Settings → Copilot → BYOK → Add a providerでOllamaかLM Studioを選びます。通常のローカルアドレスは自動入力され、APIキーは任意です。
+- **4. モデルを選んでテストする。** モデルを1つ以上追加し、TestのあとSaveを押します。テストは通るのにQuick Chatで送信できない場合は、プロバイダーの「Enable CORS」をオンにします。LM Studioではサーバー側でCORSを有効にすればストリーミングを維持できます。
+- **長いノート：** VRAMが24GB未満の環境では、Ollamaの既定のコンテキスト長は4kトークンです。長いノートの一部が回答に反映されない場合は、Ollamaアプリの設定で増やしてください。
+- Ollamaにもデスクトップアプリがあり、LM Studioにもコマンドラインツール（lms）があります。
+- 次の5つのプラグインは、それぞれ違う形でローカルAIを利用できます。この比較は各プロジェクトのドキュメントとリリースページに基づくもので、当サイトの実機テストではありません。
+- ⚠️は3か月以上新しいリリースがないことを示します。Smart Connectionsは2026年11月下旬にもコード変更がありました。Text Generatorの最新の正式リリースは2026年4月です。BMO Chatbotは2024年7月以降リリースがないため、使う前に動作を確認してください。
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- 個別レビュー：[Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review)、[Smart Connections](/power-local-llm/smart-connections-review)。
+- Obsidian → プラグイン → localhost → OllamaまたはLM Studio → ダウンロード済みのローカルモデル、という流れがすべてローカルであれば、プロンプトとノートの内容は端末内にとどめられます。
+- この流れが崩れる原因は2つあります。Ollamaにはクラウドモデルもあり、OLLAMA_NO_CLOUD=1の設定で無効にできます。また、一部のプラグインはホスト型の有料機能を提供しています。Copilotは、有料のホスト型モデルでは必要な入力が開発元のBrevilabsに送信されると説明しています。
+- プラグインがlocalhostのアドレスを指し、モデルがローカルで、ホスト型やクラウドの機能が無効なら、AIへのリクエストでノートが外部に送られることはありません。プラグインの設定を確認し、必要ならネットワーク通信も確認してください。Vaultの同期サービスは別の問題です。
+- LM Studioに対応するObsidianプラグインはどれですか？
+- Copilot、Local LLM Hub、BMO ChatbotがLM Studio対応を明記しています。CopilotとLocal LLM Hubは2026年12月にリリースがありますが、BMO Chatbotは2024年7月以降ありません。CopilotではSettings → Copilot → BYOKでLM Studioを追加し、アドレスにhttp://localhost:1234/v1を指定します。
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Obsidian本地LLM：LM Studio设置（2026）
+- Obsidian本地LLM：LM Studio设置（2026）
+- 把Obsidian连接到本地LLM：LM Studio与Ollama的服务器地址、在Copilot插件中的设置步骤，以及哪些AI插件近期仍有新版本发布。附发布日期、本地模型支持方式与隐私检查要点。
+- <strong>要在Obsidian中使用本地LLM，先启动LM Studio或Ollama，再让Copilot等社区插件连接它：LM Studio的地址是http://localhost:1234/v1，Ollama是http://localhost:11434/v1。</strong>只要使用本地模型且不开启云端功能，提示词和笔记内容就在你自己的电脑上处理。若要让7B到14B模型与Obsidian并行运行，32GB内存是较舒适的目标。
+- Obsidian连接LM Studio或Ollama：4步设置
+- Obsidian + Ollama，通过一个指向Ollama本地OpenAI兼容端点的社区插件连接，是一种简单易行的本地方案。如果你更喜欢图形界面，LM Studio的工作方式相同。目标是32GB内存，以便7B到14B模型能与Obsidian舒适地并行运行。
+- 先看最近发布日期：Copilot和Local LLM Hub在2026年12月有新版本，而Smart Connections、Text Generator和BMO Chatbot在2026年12月11日之前的三个月内没有发布
+- <strong>如果你已经在使用Obsidian，并希望在知识库中使用私密AI，通过社区插件连接的Obsidian + Ollama是首选的入门方案。</strong> 连接链路很简单：Obsidian → 一个社区插件 → Ollama → 你的本地模型。Ollama默认会在你的设备上暴露一个OpenAI兼容API，兼容的Obsidian插件与这一相同标准通信，因此发给本地模型的请求会留在你的电脑上。
+- <strong>适合使用如果：</strong>你想要一个简单、文档完善、插件生态广泛的本地AI后端。<strong>不建议使用如果：</strong>你更想在图形界面中浏览、下载和比较模型，这种情况下LM Studio更合适。
+- Obsidian连接LM Studio或Ollama：4步设置
+- 以下步骤使用Copilot插件，使用本地模型无需付费许可证。
+- **1. 启动本地服务器。** 在LM Studio中打开Developer标签页，开启“Start server”（地址：http://localhost:1234/v1）。Ollama的API地址是http://localhost:11434/v1。
+- **2. 安装插件。** 在Obsidian中打开设置 → 第三方插件 → 浏览，安装并启用Copilot。
+- **3. 添加提供方。** 打开Settings → Copilot → BYOK → Add a provider，选择Ollama或LM Studio。Copilot会填好常用的本地地址，API密钥可不填。
+- **4. 选模型并测试。** 至少添加一个模型，点击Test，再点Save。如果测试成功但Quick Chat发不出消息，请为该提供方开启“Enable CORS”；使用LM Studio时，也可以改为在服务器端开启CORS以保留流式输出。
+- **长笔记：** 显存低于24GB时，Ollama默认上下文长度为4k token。如果回答忽略了长笔记的部分内容，请在Ollama应用设置中调高。
+- Ollama也有桌面应用，LM Studio也提供命令行工具（lms）。
+- 这五个插件以不同方式使用本地AI。本对比依据各项目的文档和发布页面，并非我们的实测。
+- ⚠️表示超过三个月没有发布新版本。Smart Connections在2026年11月下旬仍有代码改动；Text Generator最新的正式版发布于2026年4月；BMO Chatbot自2024年7月以来没有发布，依赖它之前请先确认能否正常使用。
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- 单独评测：[Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review)、[Smart Connections](/power-local-llm/smart-connections-review)。
+- 如果整条链路都在本地：Obsidian → 插件 → localhost → Ollama或LM Studio → 已下载的本地模型，那么提示词和笔记内容可以留在你的电脑上。
+- 有两种情况会打破这条链路。Ollama也提供云端模型，可用OLLAMA_NO_CLOUD=1设置关闭。另外，有些插件出售托管功能：Copilot说明，其付费托管模型会把所需输入发送给开发方Brevilabs。
+- 只要插件指向localhost地址、模型在本地运行且未开启任何托管或云端功能，AI请求本身不会把笔记发出去。请检查插件设置，需要确认时再查看其网络活动。知识库使用的同步服务则是另一回事。
+- Copilot、Local LLM Hub和BMO Chatbot的文档都写明支持LM Studio。Copilot和Local LLM Hub在2026年12月有新版本，BMO Chatbot自2024年7月以来没有发布。在Copilot中，于Settings → Copilot → BYOK添加LM Studio，地址填http://localhost:1234/v1。
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Obsidian con LLM local: Ollama y LM Studio (2026)
+- Obsidian con LLM local: Ollama y LM Studio (2026)
+- Conecta Obsidian a un LLM local con LM Studio u Ollama: direcciones del servidor, configuración en Copilot y qué plugins de IA tienen versiones recientes.
+- <strong>Para usar un LLM local en Obsidian, inicia LM Studio u Ollama y conecta un plugin de la comunidad como Copilot: http://localhost:1234/v1 para LM Studio y http://localhost:11434/v1 para Ollama.</strong> Con un modelo local y sin funciones en la nube activadas, tus prompts y el contenido de la
+- Obsidian + LM Studio u Ollama: configuración en 4 pasos
+- Obsidian + Ollama, conectados mediante un plugin de la comunidad apuntado al endpoint local compatible con OpenAI de Ollama, es una configuración local sencilla. LM Studio funciona igual si prefieres una interfaz gráfica. Apunta a 32 GB de RAM para tener margen cómodo con un modelo 7B–14B junto a Ob
+- Mira primero la última versión: Copilot y Local LLM Hub publicaron en diciembre de 2026, mientras que Smart Connections, Text Generator y BMO Chatbot no publicaron nada en los tres meses anteriores al 11 de diciembre de 2026
+- <strong>Si ya usas Obsidian y quieres IA privada dentro de tu vault, Obsidian + Ollama mediante un plugin de la comunidad es la configuración con la que empezar.</strong> La cadena es sencilla: Obsidian → un plugin de la comunidad → Ollama → tu modelo local. Ollama expone por defecto una API compati
+- <strong>Úsalo si:</strong> quieres un backend de IA local sencillo y bien documentado con amplio soporte de plugins. <strong>Evítalo si:</strong> prefieres explorar, descargar y comparar modelos en una interfaz gráfica; en ese caso encaja mejor LM Studio.
+- Obsidian + LM Studio u Ollama: configuración en 4 pasos
+- Estos pasos usan el plugin Copilot, que no requiere licencia de pago para un modelo local.
+- **1. Inicia el servidor local.** En LM Studio, abre la pestaña Developer y activa «Start server» (dirección: http://localhost:1234/v1). Ollama ofrece su API en http://localhost:11434/v1.
+- **2. Instala el plugin.** En Obsidian, abre Ajustes → Plugins de la comunidad → Explorar, e instala y activa Copilot.
+- **3. Añade el proveedor.** Abre Settings → Copilot → BYOK → Add a provider y elige Ollama o LM Studio. Copilot rellena la dirección local habitual; la clave API es opcional.
+- **4. Elige un modelo y prueba.** Añade al menos un modelo, pulsa Test y luego Save. Si la prueba funciona pero Quick Chat no envía mensajes, activa «Enable CORS» en el proveedor; con LM Studio puedes activar CORS en el servidor para conservar el streaming.
+- **Notas largas:** con menos de 24 GB de VRAM, Ollama usa por defecto una ventana de contexto de 4k tokens. Auméntala en los ajustes de la app de Ollama si las respuestas ignoran partes de una nota larga.
+- Ollama también tiene app de escritorio, y LM Studio también ofrece una herramienta de línea de comandos (lms).
+- Estos cinco plugins usan IA local de formas distintas. La comparación se basa en la documentación y la página de versiones de cada proyecto, no en pruebas propias.
+- ⚠️ significa sin versión nueva desde hace más de tres meses. Smart Connections todavía tuvo cambios de código a finales de noviembre de 2026; la última versión estable de Text Generator es de abril de 2026; BMO Chatbot no publica desde julio de 2024, así que comprueba que aún funciona antes de depen
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- Chat vía Ollama o LM Studio
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- Chat y búsqueda, servidores locales
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- Embeddings locales; chat en la versión Pro
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- Generación de texto, modelos locales
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- Chat vía Ollama o LM Studio
+- Análisis individuales: [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review) y [Smart Connections](/power-local-llm/smart-connections-review).
+- Tus prompts y el contenido de tus notas pueden quedarse en tu equipo si toda la cadena es local: Obsidian → plugin → localhost → Ollama o LM Studio → un modelo descargado en local.
+- Dos cosas pueden romper esa cadena. Ollama también ofrece modelos en la nube, que puedes desactivar con el ajuste OLLAMA_NO_CLOUD=1. Y algunos plugins venden funciones alojadas: Copilot indica que sus modelos alojados de pago envían los datos necesarios a su desarrollador, Brevilabs.
+- No por la propia solicitud de IA, si el plugin apunta a una dirección localhost, el modelo es local y no hay funciones alojadas o en la nube activadas. Revisa los ajustes del plugin y, si necesitas confirmarlo, su actividad de red. Los servicios de sincronización de tu vault son otra cuestión.
+- ¿Qué plugin de Obsidian funciona con LM Studio?
+- Copilot, Local LLM Hub y BMO Chatbot documentan compatibilidad con LM Studio. Copilot y Local LLM Hub publicaron versiones en diciembre de 2026; BMO Chatbot ninguna desde julio de 2024. En Copilot, añade LM Studio en Settings → Copilot → BYOK con la dirección http://localhost:1234/v1.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Obsidian com LLM local: Ollama e LM Studio (2026)
+- Obsidian com LLM local: Ollama e LM Studio (2026)
+- Conecte o Obsidian a um LLM local com LM Studio ou Ollama: endereços do servidor, configuração no Copilot e quais plugins de IA tiveram versões recentes.
+- <strong>Para usar um LLM local no Obsidian, inicie o LM Studio ou o Ollama e conecte um plugin da comunidade como o Copilot: http://localhost:1234/v1 para o LM Studio e http://localhost:11434/v1 para o Ollama.</strong> Com um modelo local e sem recursos em nuvem ativados, seus prompts e o conteúdo d
+- Obsidian + LM Studio ou Ollama: configuração em 4 passos
+- Obsidian + Ollama, conectados por um plugin da comunidade apontado para o endpoint local compatível com OpenAI do Ollama, é uma configuração local simples. O LM Studio funciona da mesma forma se você preferir uma interface gráfica. Mire em 32 GB de RAM para folga confortável com um modelo 7B–14B ao 
+- Confira primeiro a última versão: Copilot e Local LLM Hub tiveram lançamentos em dezembro de 2026, enquanto Smart Connections, Text Generator e BMO Chatbot não lançaram nada nos três meses antes de 11 de dezembro de 2026
+- <strong>Se você já usa o Obsidian e quer IA privada dentro do seu vault, Obsidian + Ollama via um plugin da comunidade é a configuração para começar.</strong> A cadeia é simples: Obsidian → um plugin da comunidade → Ollama → seu modelo local. O Ollama expõe por padrão uma API compatível com OpenAI n
+- <strong>Use se:</strong> você quer um backend de IA local simples e bem documentado, com amplo suporte a plugins. <strong>Evite se:</strong> você prefere navegar, baixar e comparar modelos em uma interface gráfica; nesse caso o LM Studio serve melhor.
+- Obsidian + LM Studio ou Ollama: configuração em 4 passos
+- Estes passos usam o plugin Copilot, que não exige licença paga para um modelo local.
+- **1. Inicie o servidor local.** No LM Studio, abra a aba Developer e ative "Start server" (endereço: http://localhost:1234/v1). O Ollama disponibiliza a API em http://localhost:11434/v1.
+- **2. Instale o plugin.** No Obsidian, abra Configurações → Plugins da comunidade → Navegar, instale e ative o Copilot.
+- **3. Adicione o provedor.** Abra Settings → Copilot → BYOK → Add a provider e escolha Ollama ou LM Studio. O Copilot preenche o endereço local usual; a chave de API é opcional.
+- **4. Escolha um modelo e teste.** Adicione pelo menos um modelo, clique em Test e depois em Save. Se o teste funcionar mas o Quick Chat não enviar mensagens, ative "Enable CORS" no provedor; no LM Studio, você pode ativar o CORS no servidor para manter o streaming.
+- **Notas longas:** com menos de 24 GB de VRAM, o Ollama usa por padrão uma janela de contexto de 4k tokens. Aumente nas configurações do app Ollama se as respostas ignorarem partes de uma nota longa.
+- O Ollama também tem um app de desktop, e o LM Studio também oferece uma ferramenta de linha de comando (lms).
+- Estes cinco plugins usam IA local de maneiras diferentes. A comparação se baseia na documentação e na página de versões de cada projeto, não em testes próprios.
+- ⚠️ significa sem versão nova há mais de três meses. O Smart Connections ainda teve alterações de código no fim de novembro de 2026; a versão estável mais recente do Text Generator é de abril de 2026; o BMO Chatbot não lança versões desde julho de 2024, então confirme que ainda funciona antes de depe
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- Chat via Ollama ou LM Studio
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- Chat e busca, servidores locais
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- Embeddings locais; chat na versão Pro
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- Geração de texto, modelos locais
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- Chat via Ollama ou LM Studio
+- Análises individuais: [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review) e [Smart Connections](/power-local-llm/smart-connections-review).
+- Seus prompts e o conteúdo das notas podem ficar na sua máquina se toda a cadeia for local: Obsidian → plugin → localhost → Ollama ou LM Studio → um modelo baixado localmente.
+- Duas coisas podem quebrar essa cadeia. O Ollama também oferece modelos em nuvem, que você pode desativar com a configuração OLLAMA_NO_CLOUD=1. E alguns plugins vendem recursos hospedados: o Copilot informa que seus modelos hospedados pagos enviam os dados necessários ao desenvolvedor, a Brevilabs.
+- Não pela requisição de IA em si, se o plugin apontar para um endereço localhost, o modelo for local e nenhum recurso hospedado ou em nuvem estiver ativado. Confira as configurações do plugin e, se precisar confirmar, a atividade de rede. Serviços de sincronização do seu vault são outra questão.
+- Qual plugin do Obsidian funciona com o LM Studio?
+- Copilot, Local LLM Hub e BMO Chatbot documentam suporte ao LM Studio. Copilot e Local LLM Hub tiveram versões em dezembro de 2026; o BMO Chatbot nenhuma desde julho de 2024. No Copilot, adicione o LM Studio em Settings → Copilot → BYOK com o endereço http://localhost:1234/v1.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- ربط Obsidian بنموذج محلي: LM Studio وOllama (2026)
+- ربط Obsidian بنموذج محلي: LM Studio وOllama (2026)
+- اربط Obsidian بنموذج لغوي محلي عبر LM Studio أو Ollama: عناوين الخادم، وخطوات الإعداد في Copilot، وإضافات الذكاء الاصطناعي ذات الإصدارات الحديثة.
+- <strong>لاستخدام نموذج لغوي محلي في Obsidian، شغّل LM Studio أو Ollama ثم صِل به إضافة مجتمعية مثل Copilot: العنوان http://localhost:1234/v1 مع LM Studio وhttp://localhost:11434/v1 مع Ollama.</strong> مع نموذج محلي ودون تفعيل أي ميزات سحابية، تُعالَج أوامرك ومحتوى ملاحظاتك على حاسوبك. وتُعد 32 جيجاب
+- ربط Obsidian بـ LM Studio أو Ollama في 4 خطوات
+- يُعد Obsidian + Ollama، متصلين عبر إضافة مجتمعية موجهة إلى نقطة نهاية Ollama المحلية المتوافقة مع OpenAI، إعدادًا محليًا سهلًا. يعمل LM Studio بالطريقة نفسها إذا كنت تفضل واجهة رسومية. استهدف 32 جيجابايت من الذاكرة لهامش مريح مع نموذج بحجم 7B–14B إلى جانب Obsidian.
+- تحقق أولًا من تاريخ آخر إصدار: صدرت إصدارات لـ Copilot وLocal LLM Hub في ديسمبر 2026، بينما لم يصدر لـ Smart Connections وText Generator وBMO Chatbot أي إصدار خلال الأشهر الثلاثة السابقة لـ 11 ديسمبر 2026
+- <strong>إذا كنت تستخدم Obsidian بالفعل وتريد ذكاءً اصطناعيًا خاصًا داخل خزنتك، فإن Obsidian + Ollama عبر إضافة مجتمعية هو الإعداد الذي تبدأ به.</strong> السلسلة بسيطة: Obsidian ← إضافة مجتمعية ← Ollama ← نموذجك المحلي. يعرض Ollama افتراضيًا واجهة API متوافقة مع OpenAI على جهازك، وتتواصل إضافات Obsid
+- <strong>استخدمه إذا:</strong> أردت خلفية ذكاء اصطناعي محلية بسيطة وموثقة جيدًا مع دعم واسع للإضافات. <strong>تجنبه إذا:</strong> كنت تفضّل تصفح النماذج وتنزيلها ومقارنتها في واجهة رسومية، وعندها يكون LM Studio أنسب.
+- ربط Obsidian بـ LM Studio أو Ollama في 4 خطوات
+- تستخدم هذه الخطوات إضافة Copilot التي لا تتطلب ترخيصًا مدفوعًا مع النموذج المحلي.
+- **1. شغّل الخادم المحلي.** في LM Studio افتح تبويب Developer وفعّل "Start server" (العنوان: http://localhost:1234/v1). ويوفر Ollama واجهته على http://localhost:11434/v1.
+- **2. ثبّت الإضافة.** في Obsidian افتح الإعدادات ← الإضافات المجتمعية ← تصفح، ثم ثبّت Copilot وفعّله.
+- **3. أضف المزوّد.** افتح Settings ← Copilot ← BYOK ← Add a provider واختر Ollama أو LM Studio. يملأ Copilot العنوان المحلي المعتاد، ومفتاح API اختياري.
+- **4. اختر نموذجًا واختبره.** أضف نموذجًا واحدًا على الأقل، ثم اضغط Test وبعدها Save. إذا نجح الاختبار لكن Quick Chat لا يرسل الرسائل، فعّل "Enable CORS" للمزوّد؛ ومع LM Studio يمكنك بدلًا من ذلك تفعيل CORS في الخادم للإبقاء على البث التدريجي.
+- **الملاحظات الطويلة:** على الأجهزة التي تقل ذاكرة الرسوميات فيها عن 24 جيجابايت، يستخدم Ollama افتراضيًا نافذة سياق بحجم 4k رمز. زدها من إعدادات تطبيق Ollama إذا تجاهلت الإجابات أجزاءً من ملاحظة طويلة.
+- لدى Ollama أيضًا تطبيق لسطح المكتب، ولدى LM Studio أيضًا أداة لسطر الأوامر (lms).
+- تستخدم هذه الإضافات الخمس الذكاء الاصطناعي المحلي بطرق مختلفة. تستند المقارنة إلى وثائق كل مشروع وصفحة إصداراته، لا إلى اختبارات أجريناها.
+- تعني العلامة ⚠️ عدم صدور إصدار جديد منذ أكثر من ثلاثة أشهر. شهد Smart Connections تعديلات برمجية حتى أواخر نوفمبر 2026؛ وأحدث إصدار كامل من Text Generator يعود إلى أبريل 2026؛ ولم يصدر BMO Chatbot أي إصدار منذ يوليو 2024، فتأكد من أنه ما زال يعمل قبل الاعتماد عليه.
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- دردشة عبر Ollama أو LM Studio
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- دردشة وبحث في الخزنة عبر خوادم محلية
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- تضمينات محلية؛ الدردشة في نسخة Pro
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- دردشة عبر Ollama أو LM Studio
+- مراجعات مفصلة: [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review) و[Smart Connections](/power-local-llm/smart-connections-review).
+- يمكن أن تبقى أوامرك ومحتوى ملاحظاتك على جهازك إذا كانت السلسلة كلها محلية: Obsidian ← إضافة ← localhost ← Ollama أو LM Studio ← نموذج منزّل محليًا.
+- أمران قد يكسران هذه السلسلة. يقدم Ollama أيضًا نماذج سحابية يمكنك تعطيلها بالإعداد OLLAMA_NO_CLOUD=1. كما تبيع بعض الإضافات ميزات مستضافة: يذكر Copilot أن نماذجه المستضافة المدفوعة ترسل المدخلات اللازمة إلى مطوّره Brevilabs.
+- ليس بسبب طلب الذكاء الاصطناعي نفسه، إذا كانت الإضافة موجهة إلى عنوان localhost وكان النموذج محليًا ولم تُفعَّل أي ميزة مستضافة أو سحابية. راجع إعدادات الإضافة، ونشاطها الشبكي إن أردت التأكد. أما خدمات مزامنة الخزنة فمسألة منفصلة.
+- أي إضافة في Obsidian تعمل مع LM Studio؟
+- توثّق إضافات Copilot وLocal LLM Hub وBMO Chatbot دعمها لـ LM Studio. صدرت إصدارات لـ Copilot وLocal LLM Hub في ديسمبر 2026، ولم يصدر لـ BMO Chatbot أي إصدار منذ يوليو 2024. في Copilot أضف LM Studio من Settings ← Copilot ← BYOK بالعنوان http://localhost:1234/v1.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Obsidian 로컬 LLM: LM Studio·Ollama 2026
+- Obsidian 로컬 LLM: LM Studio·Ollama 2026
+- Obsidian을 LM Studio나 Ollama의 로컬 LLM에 연결하는 방법: 서버 주소, Copilot 플러그인 설정 단계, 최근에도 새 버전이 나온 AI 플러그인을 날짜와 함께 정리했습니다.
+- <strong>Obsidian에서 로컬 LLM을 쓰려면 LM Studio나 Ollama를 실행하고 Copilot 같은 커뮤니티 플러그인을 연결하면 됩니다. 주소는 LM Studio가 http://localhost:1234/v1, Ollama가 http://localhost:11434/v1입니다.</strong> 로컬 모델을 사용하고 클라우드 기능을 켜지 않으면 프롬프트와 노트 내용은 내 컴퓨터에서 처리됩니다. 7B~14B 모델을 Obsidian과 함께 실행하려면 32GB RAM이 편안한 목표입니다.
+- Obsidian과 LM Studio·Ollama 연결: 4단계 설정
+- Obsidian + Ollama를 Ollama의 로컬 OpenAI 호환 엔드포인트를 지정한 커뮤니티 플러그인으로 연결하면 간단한 로컬 구성이 됩니다. GUI를 선호한다면 LM Studio도 동일하게 작동합니다. Obsidian과 함께 7B~14B 모델을 편안하게 실행하려면 32GB RAM을 목표로 하십시오.
+- 먼저 최근 릴리스 날짜를 확인하세요: Copilot과 Local LLM Hub는 2026년 12월에 릴리스가 있었고, Smart Connections, Text Generator, BMO Chatbot은 2026년 12월 11일 이전 3개월 동안 릴리스가 없었습니다
+- <strong>이미 Obsidian을 사용 중이고 vault 내에서 프라이빗 AI를 원한다면, 커뮤니티 플러그인을 통한 Obsidian + Ollama가 먼저 시도할 구성입니다.</strong> 연결 흐름은 간단합니다: Obsidian → 커뮤니티 플러그인 → Ollama → 로컬 모델. Ollama는 기본적으로 기기에 OpenAI 호환 API를 제공하며, 호환되는 Obsidian 플러그인은 동일한 표준과 통신하므로 로컬 모델로 보내는 요청은 내 컴퓨터에 남습니다.
+- <strong>적합한 경우:</strong> 폭넓은 플러그인 지원을 갖춘 간단하고 문서화가 잘된 로컬 AI 백엔드를 원하는 경우. <strong>피해야 할 경우:</strong> 그래픽 화면에서 모델을 탐색하고 내려받아 비교하고 싶다면 LM Studio가 더 잘 맞습니다.
+- Obsidian과 LM Studio·Ollama 연결: 4단계 설정
+- 아래 단계는 Copilot 플러그인을 사용하며, 로컬 모델에는 유료 라이선스가 필요 없습니다.
+- **1. 로컬 서버를 시작합니다.** LM Studio에서 Developer 탭을 열고 "Start server"를 켭니다(주소: http://localhost:1234/v1). Ollama의 API 주소는 http://localhost:11434/v1입니다.
+- **2. 플러그인을 설치합니다.** Obsidian에서 설정 → 커뮤니티 플러그인 → 탐색을 열고 Copilot을 설치해 활성화합니다.
+- **3. 제공자를 추가합니다.** Settings → Copilot → BYOK → Add a provider에서 Ollama 또는 LM Studio를 선택합니다. 일반적인 로컬 주소는 자동으로 채워지며 API 키는 선택 사항입니다.
+- **4. 모델을 고르고 테스트합니다.** 모델을 하나 이상 추가하고 Test를 누른 뒤 Save합니다. 테스트는 성공하는데 Quick Chat이 메시지를 보내지 못하면 해당 제공자의 "Enable CORS"를 켜세요. LM Studio는 서버에서 CORS를 켜면 스트리밍을 유지할 수 있습니다.
+- **긴 노트:** VRAM이 24GB 미만이면 Ollama의 기본 컨텍스트 길이는 4k 토큰입니다. 답변이 긴 노트의 일부를 놓치면 Ollama 앱 설정에서 늘리세요.
+- Ollama에도 데스크톱 앱이 있고, LM Studio에도 명령줄 도구(lms)가 있습니다.
+- 다음 다섯 플러그인은 서로 다른 방식으로 로컬 AI를 사용합니다. 이 비교는 각 프로젝트의 문서와 릴리스 페이지를 바탕으로 하며, 직접 테스트한 결과가 아닙니다.
+- ⚠️는 3개월 넘게 새 릴리스가 없다는 뜻입니다. Smart Connections는 2026년 11월 말에도 코드 변경이 있었습니다. Text Generator의 최신 정식 릴리스는 2026년 4월입니다. BMO Chatbot은 2024년 7월 이후 릴리스가 없으므로 사용 전에 정상 동작하는지 확인하세요.
+- [Copilot](https://github.com/logancyang/obsidian-copilot)
+- [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+- [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)
+- [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin)
+- [BMO Chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)
+- 개별 리뷰: [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review), [Smart Connections](/power-local-llm/smart-connections-review).
+- Obsidian → 플러그인 → localhost → Ollama 또는 LM Studio → 내려받은 로컬 모델로 이어지는 전체 과정이 로컬이면 프롬프트와 노트 내용을 내 기기에 둘 수 있습니다.
+- 이 흐름이 깨지는 경우는 두 가지입니다. Ollama는 클라우드 모델도 제공하며 OLLAMA_NO_CLOUD=1 설정으로 끌 수 있습니다. 또 일부 플러그인은 호스팅 기능을 판매합니다. Copilot은 유료 호스팅 모델이 필요한 입력을 개발사 Brevilabs로 보낸다고 밝히고 있습니다.
+- 플러그인이 localhost 주소를 가리키고, 모델이 로컬이며, 호스팅·클라우드 기능이 꺼져 있다면 AI 요청 자체로 노트가 외부에 전송되지는 않습니다. 플러그인 설정을 확인하고 필요하면 네트워크 활동도 점검하세요. vault 동기화 서비스는 별개의 문제입니다.
+- LM Studio와 함께 쓸 수 있는 Obsidian 플러그인은 무엇인가요?
+- Copilot, Local LLM Hub, BMO Chatbot이 LM Studio 지원을 문서에 명시합니다. Copilot과 Local LLM Hub는 2026년 12월에 릴리스가 있었고, BMO Chatbot은 2024년 7월 이후 없습니다. Copilot에서는 Settings → Copilot → BYOK에서 http://localhost:1234/v1 주소로 LM Studio를 추가합니다.
+- [Copilot for Obsidian: LLM providers](https://github.com/logancyang/obsidian-copilot/blob/master/docs/llm-providers.md)
+- [Copilot for Obsidian README: plans and data handling](https://github.com/logancyang/obsidian-copilot#readme)
+- [Local LLM Hub README](https://github.com/takeshy/obsidian-local-llm-hub#readme)
+- [Smart Connections README](https://github.com/brianpetro/obsidian-smart-connections#readme)
+- [Text Generator releases](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)
+- [BMO Chatbot releases](https://github.com/longy2k/obsidian-bmo-chatbot/releases)
+- [LM Studio: local server](https://lmstudio.ai/docs/developer/core/server)
+- [Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)

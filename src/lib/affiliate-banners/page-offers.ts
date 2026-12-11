@@ -44,7 +44,8 @@ export const AFF_BANNER_PAGE_OFFERS: Readonly<Record<string, readonly OfferId[]>
   '/power-local-llm/best-rag-tools-for-business-documents-2026': ['software', 'nas'],
   '/prompt-bites/best-local-llm-obsidian-integration': ['software', 'mac'],
   '/local-llms/best-nas-storage-local-llm': ['nas', 'mini-pc'],
-  '/prompt-bites/best-vpn-for-ai-development-china-2026': ['vpn', 'cloud-gpu'],
+  // No VPN offer here (owner 2026-12-11): the page says unapproved VPN use breaks mainland China rules.
+  '/prompt-bites/best-vpn-for-ai-development-china-2026': ['cloud-gpu', 'mini-pc'],
   '/balcony-solar/bluetti-balcony-solar': ['solar-kit', 'smart-hub'],
   // B3
   '/smart-home/best-zigbee-thread-dongles-2027': ['smart-hub', 'mini-pc'],

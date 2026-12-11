@@ -1,0 +1,180 @@
+
+## 2026-12-11 (vs HEAD)
+- For local LLMs under $1,500, buy VRAM first: an RTX 5060 laptop (8 GB) with 32 GB RAM, or an RTX 5070 12 GB if the price is close. What fits in each.
+- The RTX 5060 laptop GPU has 8 GB of VRAM. The RTX 5070 laptop GPU comes in two configurations, 8 GB and a newer 12 GB one; [NVIDIA\'s laptop GPU comparison](https://www.nvidia.com/en-us/geforce/laptops/compare/) lists 4,608 CUDA cores for the RTX 5070. For local LLMs the memory is the difference tha
+- Download sizes in the Ollama library give a first check: [qwen3:8b is 5.2 GB and qwen3:14b is 9.3 GB](https://ollama.com/library/qwen3/tags), [gpt-oss:20b is 14 GB](https://ollama.com/library/gpt-oss/tags), qwen3:30b is 19 GB, and [llama3.3:70b is 43 GB](https://ollama.com/library/llama3.3/tags). A 
+- 🟢 Practical on 12 GB / 🟡 CPU offload on 8 GB
+- For 70B-class models, a desktop GPU, a cloud rental, or a high-memory Apple Silicon machine is usually a better route than a sub-$1,500 gaming laptop — see our full laptop guide linked below for that comparison.
+- GPU power limit — a laptop GPU is constrained by the chassis\' thermal and power design; the same GPU name can ship at very different wattages between models. [NVIDIA lists](https://www.nvidia.com/en-us/geforce/laptops/compare/) 45–100 W for the RTX 5060 laptop GPU and 50–100 W for the RTX 5070.
+- For local AI on Windows, NVIDIA is the simpler choice: CUDA is widely supported by Ollama, LM Studio, llama.cpp, and PyTorch. [Ollama\'s GPU documentation](https://docs.ollama.com/gpu) lists support for NVIDIA GPUs with compute capability 5.0 or higher and a recent driver. Its AMD ROCm list for Wind
+- Can a Windows laptop with 8 GB VRAM run local LLMs?
+- They can work, but check the exact chip first. Ollama\'s AMD ROCm list for Windows names desktop Radeon cards and no laptop GPUs; its Vulkan backend covers other GPUs. For a laptop bought mainly for local AI, an NVIDIA GPU with CUDA is the lower-risk choice.
+- Is a gaming laptop good for running local AI?
+- Yes, if it has enough VRAM. A gaming laptop with an NVIDIA RTX GPU is a common way to get a dedicated GPU in this price range. Compare VRAM first, then system RAM, GPU power limit, and cooling. A higher frame rate in games does not mean larger models will fit.
+- [NVIDIA: GeForce laptop GPU comparison](https://www.nvidia.com/en-us/geforce/laptops/compare/) — laptop GPU memory, CUDA cores, and power ranges
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — 12 GB RTX 5070 laptop GPU launch (April 2026)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — supported NVIDIA and AMD GPUs, Vulkan backend
+- [Ollama library: qwen3](https://ollama.com/library/qwen3/tags) — model download sizes
+- [Ollama library: gpt-oss](https://ollama.com/library/gpt-oss/tags) — model download sizes
+- [Ollama library: llama3.3](https://ollama.com/library/llama3.3/tags) — model download sizes
+- [Best Budget AI Laptop Under $1,000](/prompt-bites/best-budget-ai-laptop-under-1000) — the cheaper tier below this one
+- أفضل لابتوب Windows لتشغيل LLM محليًا بأقل من 1,500$
+- لتشغيل LLM محليًا بأقل من 1,500 دولار، ابدأ بذاكرة VRAM: جهاز RTX 5060 (8 GB) مع 32 GB RAM، أو RTX 5070 بسعة 12 GB إن كان السعر متقاربًا.
+- تأتي بطاقة RTX 5060 المحمولة بذاكرة 8 GB VRAM. وتأتي RTX 5070 المحمولة بتكوينين، 8 GB وتكوين أحدث بسعة 12 GB؛ وتذكر [صفحة مقارنة بطاقات الأجهزة المحمولة من NVIDIA](https://www.nvidia.com/en-us/geforce/laptops/compare/) 4,608 أنوية CUDA لبطاقة RTX 5070. الذاكرة هي الفرق الأهم لتشغيل LLM محليًا: نموذج
+- أحجام التنزيل في مكتبة Ollama تعطيك فحصًا أوليًا: [حجم qwen3:8b هو 5.2 GB وحجم qwen3:14b هو 9.3 GB](https://ollama.com/library/qwen3/tags)، و[gpt-oss:20b حجمه 14 GB](https://ollama.com/library/gpt-oss/tags)، وqwen3:30b حجمه 19 GB، و[llama3.3:70b حجمه 43 GB](https://ollama.com/library/llama3.3/tags).
+- 🟢 عملي مع 12 GB / 🟡 تفريغ إلى CPU مع 8 GB
+- بالنسبة لنماذج فئة 70B، تكون GPU سطح المكتب أو الاستئجار السحابي أو جهاز Apple Silicon بذاكرة كبيرة عادةً خيارًا أفضل من جهاز ألعاب محمول بأقل من 1,500 دولار — راجع دليل الأجهزة المحمولة الكامل أدناه لهذه المقارنة.
+- حد طاقة GPU — تتقيد بطاقة GPU المحمولة بتصميم الحرارة والطاقة الخاص بهيكل الجهاز؛ يمكن أن يأتي نفس اسم GPU بقدرات وات مختلفة جدًا بين الطرازات. [تذكر NVIDIA](https://www.nvidia.com/en-us/geforce/laptops/compare/) نطاق 45–100 W لبطاقة RTX 5060 المحمولة و50–100 W لبطاقة RTX 5070.
+- للذكاء الاصطناعي المحلي على Windows، تُعد NVIDIA الخيار الأسهل: دعم CUDA واسع في Ollama وLM Studio وllama.cpp وPyTorch. ووفق [توثيق GPU في Ollama](https://docs.ollama.com/gpu)، تُدعم بطاقات NVIDIA ذات compute capability 5.0 أو أعلى مع برنامج تشغيل حديث. أما قائمة AMD ROCm الخاصة بـ Windows فتذكر بطا
+- هل يستطيع جهاز Windows محمول بذاكرة 8 GB VRAM تشغيل LLM محليًا؟
+- يمكن أن تعمل، لكن تحقق أولًا من الشريحة المحددة. قائمة AMD ROCm في Ollama لنظام Windows تذكر بطاقات Radeon المكتبية ولا تذكر أي بطاقة محمولة؛ وتغطي واجهة Vulkan بطاقات أخرى. إذا كنت تشتري الجهاز أساسًا للذكاء الاصطناعي المحلي، فبطاقة NVIDIA مع CUDA هي الخيار الأقل مخاطرة.
+- هل يصلح جهاز الألعاب المحمول لتشغيل الذكاء الاصطناعي المحلي؟
+- نعم، إذا كانت ذاكرة VRAM فيه كافية. جهاز الألعاب المحمول ببطاقة NVIDIA RTX طريقة شائعة للحصول على GPU منفصلة في هذه الفئة السعرية. قارن VRAM أولًا، ثم RAM للنظام، ثم حد طاقة GPU والتبريد. ارتفاع عدد الإطارات في الألعاب لا يعني أن نماذج أكبر ستتسع.
+- [NVIDIA: مقارنة بطاقات GeForce المحمولة](https://www.nvidia.com/en-us/geforce/laptops/compare/) — ذاكرة بطاقات الأجهزة المحمولة وأنوية CUDA ونطاقات الطاقة
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — إطلاق RTX 5070 المحمولة بسعة 12 GB (أبريل 2026)
+- [Ollama: دعم GPU](https://docs.ollama.com/gpu) — بطاقات NVIDIA وAMD المدعومة وواجهة Vulkan
+- [مكتبة Ollama: qwen3](https://ollama.com/library/qwen3/tags) — أحجام تنزيل النماذج
+- [مكتبة Ollama: gpt-oss](https://ollama.com/library/gpt-oss/tags) — أحجام تنزيل النماذج
+- [مكتبة Ollama: llama3.3](https://ollama.com/library/llama3.3/tags) — أحجام تنزيل النماذج
+- [أفضل جهاز حاسوب محمول للذكاء الاصطناعي بأقل من 1,000 دولار](/ar/prompt-bites/best-budget-ai-laptop-under-1000) — الفئة الأرخص أدناه
+- [أفضل LLM محلي لجهاز حاسوب محمول بذاكرة 16 GB RAM](/ar/prompt-bites/best-local-llm-16gb-ram-laptop) — اختيارات نماذج للأجهزة بذاكرة أقل
+- [ما العتاد اللازم للضبط الدقيق لنموذج 7B محليًا؟](/ar/prompt-bites/fine-tuning-7b-model-locally-hardware) — خطوة للأمام في عمل الضبط الدقيق
+- [هل وحدات NPU في أجهزة Copilot+ PC جيدة لتشغيل LLM محليًا؟](/ar/prompt-bites/best-npu-copilot-pc-local-llm) — لماذا لا تساعد NPU بعد، وما الذي يشغّل فعليًا محادثة LLM المحلية على هذه الأجهزة
+- Lokale LLMs unter 1.500 $: zuerst auf VRAM achten. RTX-5060-Laptop (8 GB) mit 32 GB RAM oder RTX 5070 mit 12 GB bei ähnlichem Preis. Was jeweils passt.
+- Die Laptop-GPU RTX 5060 hat 8 GB VRAM. Die Laptop-GPU RTX 5070 gibt es in zwei Konfigurationen, mit 8 GB und neuer mit 12 GB; [NVIDIAs Vergleich der Laptop-GPUs](https://www.nvidia.com/en-us/geforce/laptops/compare/) nennt für die RTX 5070 4.608 CUDA-Kerne. Für lokale LLMs zählt vor allem der Speich
+- Die Download-Größen in der Ollama-Bibliothek geben eine erste Orientierung: [qwen3:8b hat 5,2 GB und qwen3:14b 9,3 GB](https://ollama.com/library/qwen3/tags), [gpt-oss:20b 14 GB](https://ollama.com/library/gpt-oss/tags), qwen3:30b 19 GB und [llama3.3:70b 43 GB](https://ollama.com/library/llama3.3/ta
+- 🟢 Praktikabel mit 12 GB / 🟡 CPU-Offload bei 8 GB
+- Für Modelle der 70B-Klasse ist eine Desktop-GPU, eine Cloud-Miete oder ein Apple-Silicon-System mit viel Speicher meist der bessere Weg als ein Gaming-Laptop unter 1.500 $ — siehe unseren vollständigen Laptop-Guide unten für diesen Vergleich.
+- GPU-Power-Limit — eine Laptop-GPU wird durch das Thermal- und Power-Design des Gehäuses begrenzt; derselbe GPU-Name kann zwischen Modellen mit sehr unterschiedlicher Wattzahl auftreten. [NVIDIA nennt](https://www.nvidia.com/en-us/geforce/laptops/compare/) 45–100 W für die Laptop-GPU RTX 5060 und 50–
+- Für lokale KI unter Windows ist NVIDIA die einfachere Wahl: CUDA wird von Ollama, LM Studio, llama.cpp und PyTorch breit unterstützt. Laut [GPU-Dokumentation von Ollama](https://docs.ollama.com/gpu) werden NVIDIA-GPUs ab Compute Capability 5.0 mit aktuellem Treiber unterstützt. Die dortige AMD-ROCm-
+- Kann ein Windows-Laptop mit 8 GB VRAM lokale LLMs ausführen?
+- Sie können funktionieren, prüfen Sie aber zuerst den genauen Chip. Die AMD-ROCm-Liste von Ollama für Windows nennt Desktop-Radeon-Karten und keine Laptop-GPUs; das Vulkan-Backend deckt weitere GPUs ab. Wenn Sie den Laptop vor allem für lokale KI kaufen, ist eine NVIDIA-GPU mit CUDA die risikoärmere 
+- Eignet sich ein Gaming-Laptop für lokale KI?
+- Ja, wenn er genug VRAM hat. Ein Gaming-Laptop mit NVIDIA-RTX-GPU ist in dieser Preisklasse ein üblicher Weg zu einer dedizierten GPU. Vergleichen Sie zuerst den VRAM, dann System-RAM, Power-Limit der GPU und Kühlung. Mehr Bilder pro Sekunde in Spielen bedeuten nicht, dass größere Modelle passen.
+- [NVIDIA: Vergleich der GeForce-Laptop-GPUs](https://www.nvidia.com/en-us/geforce/laptops/compare/) — Speicher, CUDA-Kerne und Leistungsbereiche der Laptop-GPUs
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — Start der RTX-5070-Laptop-GPU mit 12 GB (April 2026)
+- [Ollama: GPU-Unterstützung](https://docs.ollama.com/gpu) — unterstützte NVIDIA- und AMD-GPUs, Vulkan-Backend
+- [Ollama-Bibliothek: qwen3](https://ollama.com/library/qwen3/tags) — Download-Größen der Modelle
+- [Ollama-Bibliothek: gpt-oss](https://ollama.com/library/gpt-oss/tags) — Download-Größen der Modelle
+- [Ollama-Bibliothek: llama3.3](https://ollama.com/library/llama3.3/tags) — Download-Größen der Modelle
+- [Bester günstiger KI-Laptop unter 1.000 $](/de/prompt-bites/best-budget-ai-laptop-under-1000) — die günstigere Stufe darunter
+- [Bestes lokales LLM für einen 16-GB-RAM-Laptop](/de/prompt-bites/best-local-llm-16gb-ram-laptop) — Modellauswahl für Geräte mit weniger RAM
+- [Welche Hardware braucht man, um ein 7B-Modell lokal zu fine-tunen?](/de/prompt-bites/fine-tuning-7b-model-locally-hardware) — ein Schritt weiter für Fine-Tuning-Arbeit
+- [Sind Copilot+ PC NPUs gut für lokale LLMs?](/de/prompt-bites/best-npu-copilot-pc-local-llm) — warum die NPU noch nicht hilft und was lokalen LLM-Chat auf diesen Laptops tatsächlich antreibt
+- Mejor Portátil para IA Local por Menos de $1,500 (2026)
+- Para LLMs locales por menos de $1,500, prioriza la VRAM: portátil RTX 5060 (8 GB) con 32 GB de RAM, o RTX 5070 de 12 GB si el precio es parecido.
+- La GPU para portátil RTX 5060 tiene 8 GB de VRAM. La RTX 5070 para portátil existe en dos configuraciones, de 8 GB y una más nueva de 12 GB; la [comparativa de GPU para portátiles de NVIDIA](https://www.nvidia.com/en-us/geforce/laptops/compare/) indica 4,608 núcleos CUDA para la RTX 5070. Para LLMs 
+- El tamaño de descarga en la biblioteca de Ollama sirve como primera comprobación: [qwen3:8b ocupa 5.2 GB y qwen3:14b 9.3 GB](https://ollama.com/library/qwen3/tags), [gpt-oss:20b 14 GB](https://ollama.com/library/gpt-oss/tags), qwen3:30b 19 GB y [llama3.3:70b 43 GB](https://ollama.com/library/llama3.
+- 🟢 Práctico con 12 GB / 🟡 descarga a CPU con 8 GB
+- Para modelos de clase 70B, una GPU de escritorio, un alquiler en la nube o un equipo Apple Silicon con mucha memoria suelen ser una opción mejor que un portátil gaming por menos de $1,500 — consulta nuestra guía completa de portátiles enlazada abajo para esa comparación.
+- Límite de potencia de la GPU — una GPU de portátil está limitada por el diseño térmico y de energía del chasis; el mismo nombre de GPU puede venir con vatajes muy distintos entre modelos. [NVIDIA indica](https://www.nvidia.com/en-us/geforce/laptops/compare/) 45–100 W para la RTX 5060 de portátil y 5
+- Para IA local en Windows, NVIDIA es la opción más sencilla: Ollama, LM Studio, llama.cpp y PyTorch ofrecen amplio soporte de CUDA. Según la [documentación de GPU de Ollama](https://docs.ollama.com/gpu), se admiten GPU NVIDIA con compute capability 5.0 o superior y un controlador reciente. Su lista d
+- ¿Puede un portátil Windows con 8 GB de VRAM ejecutar LLMs locales?
+- Pueden funcionar, pero comprueba antes el chip exacto. La lista de AMD ROCm de Ollama para Windows incluye tarjetas Radeon de escritorio y ninguna GPU de portátil; su backend Vulkan cubre otras GPU. Si compras el portátil sobre todo para IA local, una GPU NVIDIA con CUDA es la opción de menor riesgo
+- ¿Sirve un portátil gaming para ejecutar IA local?
+- Sí, si tiene suficiente VRAM. Un portátil gaming con GPU NVIDIA RTX es una forma habitual de conseguir una GPU dedicada en este rango de precio. Compara primero la VRAM, luego la RAM del sistema, el límite de potencia de la GPU y la refrigeración. Más fotogramas por segundo en juegos no significa qu
+- [NVIDIA: comparativa de GPU GeForce para portátiles](https://www.nvidia.com/en-us/geforce/laptops/compare/) — memoria, núcleos CUDA y rangos de potencia de las GPU de portátil
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — lanzamiento de la RTX 5070 de portátil con 12 GB (abril de 2026)
+- [Ollama: compatibilidad de GPU](https://docs.ollama.com/gpu) — GPU NVIDIA y AMD compatibles, backend Vulkan
+- [Biblioteca de Ollama: qwen3](https://ollama.com/library/qwen3/tags) — tamaños de descarga de los modelos
+- [Biblioteca de Ollama: gpt-oss](https://ollama.com/library/gpt-oss/tags) — tamaños de descarga de los modelos
+- [Biblioteca de Ollama: llama3.3](https://ollama.com/library/llama3.3/tags) — tamaños de descarga de los modelos
+- [Mejor Portátil de IA Económico por Menos de $1,000](/es/prompt-bites/best-budget-ai-laptop-under-1000) — el nivel más económico por debajo de este
+- [Mejor LLM Local para un Portátil con 16 GB de RAM](/es/prompt-bites/best-local-llm-16gb-ram-laptop) — opciones de modelo para máquinas con menos RAM
+- [¿Qué Hardware Necesitas para Hacer Fine-Tuning de un Modelo de 7B Localmente?](/es/prompt-bites/fine-tuning-7b-model-locally-hardware) — un paso adelante para trabajo de fine-tuning
+- [¿Son buenas las NPU de las Copilot+ PC para LLMs locales?](/es/prompt-bites/best-npu-copilot-pc-local-llm) — por qué la NPU aún no ayuda y qué es lo que realmente ejecuta el chat de LLM local en estos portátiles
+- Quel PC portable pour l\'IA locale à moins de 1 500 $ en 2026 ?
+- PC portable pour IA locale à moins de 1 500 $ (2026)
+- Quel PC portable pour l\'IA locale à moins de 1 500 $ ? La VRAM d\'abord : RTX 5060 (8 Go) avec 32 Go de RAM, ou RTX 5070 12 Go à prix proche.
+- Le GPU portable RTX 5060 dispose de 8 Go de VRAM. Le RTX 5070 portable existe en deux configurations, 8 Go et une version plus récente de 12 Go ; le [comparatif des GPU portables de NVIDIA](https://www.nvidia.com/en-us/geforce/laptops/compare/) indique 4 608 cœurs CUDA pour le RTX 5070. Pour les LLM
+- La taille de téléchargement dans la bibliothèque Ollama donne un premier repère : [qwen3:8b pèse 5,2 Go et qwen3:14b 9,3 Go](https://ollama.com/library/qwen3/tags), [gpt-oss:20b 14 Go](https://ollama.com/library/gpt-oss/tags), qwen3:30b 19 Go et [llama3.3:70b 43 Go](https://ollama.com/library/llama3
+- 🟢 Pratique avec 12 Go / 🟡 déchargement CPU en 8 Go
+- Pour les modèles de classe 70B, un GPU de bureau, une location cloud ou une machine Apple Silicon avec beaucoup de mémoire sont généralement une meilleure option qu'un portable gaming à moins de 1 500 $ — voir notre guide complet des portables lié ci-dessous pour cette comparaison.
+- Limite de puissance du GPU — un GPU de portable est contraint par la conception thermique et énergétique du châssis ; le même nom de GPU peut être livré à des wattages très différents selon les modèles. [NVIDIA indique](https://www.nvidia.com/en-us/geforce/laptops/compare/) 45–100 W pour le RTX 5060
+- Pour l\'IA locale sous Windows, NVIDIA est le choix le plus simple : CUDA est largement pris en charge par Ollama, LM Studio, llama.cpp et PyTorch. Selon la [documentation GPU d\'Ollama](https://docs.ollama.com/gpu), les GPU NVIDIA de compute capability 5.0 ou plus, avec un pilote récent, sont pris 
+- Un PC portable Windows avec 8 Go de VRAM peut-il faire tourner des LLM en local ?
+- Ils peuvent fonctionner, mais vérifiez d\'abord la puce exacte. La liste AMD ROCm d\'Ollama pour Windows cite des cartes Radeon de bureau et aucun GPU portable ; son backend Vulkan couvre d\'autres GPU. Pour un portable acheté avant tout pour l\'IA locale, un GPU NVIDIA avec CUDA est le choix le moi
+- Un PC portable gamer convient-il pour l\'IA locale ?
+- Oui, s\'il a assez de VRAM. Un PC portable gamer avec un GPU NVIDIA RTX est un moyen courant d\'obtenir un GPU dédié dans cette gamme de prix. Comparez d\'abord la VRAM, puis la RAM système, la limite de puissance du GPU et le refroidissement. Plus d\'images par seconde en jeu ne signifie pas que de
+- [NVIDIA : comparatif des GPU GeForce portables](https://www.nvidia.com/en-us/geforce/laptops/compare/) — mémoire, cœurs CUDA et plages de puissance des GPU portables
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — lancement du RTX 5070 portable 12 Go (avril 2026)
+- [Ollama : GPU pris en charge](https://docs.ollama.com/gpu) — GPU NVIDIA et AMD pris en charge, backend Vulkan
+- [Bibliothèque Ollama: qwen3](https://ollama.com/library/qwen3/tags) — tailles de téléchargement des modèles
+- [Bibliothèque Ollama: gpt-oss](https://ollama.com/library/gpt-oss/tags) — tailles de téléchargement des modèles
+- [Bibliothèque Ollama: llama3.3](https://ollama.com/library/llama3.3/tags) — tailles de téléchargement des modèles
+- [Meilleur ordinateur portable IA économique à moins de 1 000 $](/fr/prompt-bites/best-budget-ai-laptop-under-1000) — le palier moins cher en dessous de celui-ci
+- [Meilleur LLM local pour un portable à 16 Go de RAM](/fr/prompt-bites/best-local-llm-16gb-ram-laptop) — choix de modèles pour les machines à RAM plus limitée
+- [Quel matériel faut-il pour effectuer un fine-tuning local d\'un modèle 7B ?](/fr/prompt-bites/fine-tuning-7b-model-locally-hardware) — un niveau supérieur pour le fine-tuning
+- [Les NPU des PC Copilot+ sont-elles adaptées aux LLM locaux ?](/fr/prompt-bites/best-npu-copilot-pc-local-llm) — pourquoi la NPU n\'aide pas encore, et ce qui fait réellement tourner le chat LLM local sur ces portables
+- ローカルLLM向け15万円台のWindowsノート（2026）
+- ローカルLLM向けノートPCはVRAMを最優先。RTX 5060（8GB）と32GB RAM、価格が近ければRTX 5070の12GB版。それぞれに収まるモデルと確認点を解説します。
+- RTX 5060ノート向けGPUのVRAMは8GBです。RTX 5070ノート向けGPUには8GB版と新しい12GB版の2構成があり、[NVIDIAのノート向けGPU比較ページ](https://www.nvidia.com/en-us/geforce/laptops/compare/)ではRTX 5070のCUDAコア数は4,608とされています。ローカルLLMでは、最も重要な違いはメモリです。14Bモデルのqwen3:14bは[Ollamaで9.3GBのダウンロード](https://ollama.com/library/qwen3/tags)で、12GBのVRAMには収まる可能性がありま
+- Ollamaライブラリのダウンロードサイズが最初の目安になります。[qwen3:8bは5.2GB、qwen3:14bは9.3GB](https://ollama.com/library/qwen3/tags)、[gpt-oss:20bは14GB](https://ollama.com/library/gpt-oss/tags)、qwen3:30bは19GB、[llama3.3:70bは43GB](https://ollama.com/library/llama3.3/tags)です。コンテキストにもメモリが必要なので、ファイルサイズより余裕を持たせてください。モデルを読み込んだ後に<code>
+- 🟢 12GBなら実用的 / 🟡 8GBはCPUオフロード
+- 70Bクラスのモデルには、デスクトップGPU、クラウドのレンタル、または大容量メモリのApple Siliconマシンの方が、この予算のゲーミングノートより適していることが多いです——この比較については下記の完全なノートPCガイドをご覧ください。
+- GPU電力制限——ノートPCのGPUは筐体の熱設計と電力設計に制約されます。同じGPU名でも、モデルによってワット数が大きく異なることがあります。[NVIDIAの公表値](https://www.nvidia.com/en-us/geforce/laptops/compare/)は、ノート向けRTX 5060が45〜100W、RTX 5070が50〜100Wです。
+- WindowsでローカルAIを使うなら、NVIDIAの方が手間が少ない選択です。Ollama、LM Studio、llama.cpp、PyTorchはCUDAに幅広く対応しています。[OllamaのGPUドキュメント](https://docs.ollama.com/gpu)では、compute capability 5.0以上のNVIDIA GPUと新しいドライバーが対応対象です。同ページのWindows向けAMD ROCm対応一覧にはデスクトップ向けRadeonが並び、ノート向けGPUはありません。ほかのGPU向けにVulkanバックエンドもあるため、AMD搭載ノートを買う前に型番を確認し
+- VRAM 8GBのWindowsノートPCでローカルLLMは動きますか？
+- 動く場合はありますが、まず型番を確認してください。OllamaのWindows向けAMD ROCm対応一覧にはデスクトップ向けRadeonが載っていて、ノート向けGPUはありません。ほかのGPUはVulkanバックエンドが対象です。主にローカルAI用に買うなら、CUDAに対応するNVIDIA GPUの方がリスクが小さい選択です。
+- ゲーミングノートPCはローカルAIに向いていますか？
+- VRAMが足りていれば向いています。NVIDIA RTX GPU搭載のゲーミングノートは、この価格帯で専用GPUを手に入れる一般的な方法です。まずVRAM、次にシステムRAM、GPUの電力上限、冷却を比べてください。ゲームのフレームレートが高くても、より大きなモデルが収まるわけではありません。
+- [NVIDIA：GeForceノート向けGPU比較](https://www.nvidia.com/en-us/geforce/laptops/compare/) — ノート向けGPUのメモリ、CUDAコア数、電力範囲
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — ノート向けRTX 5070 12GB版の発表（2026年4月）
+- [Ollama：GPU対応状況](https://docs.ollama.com/gpu) — 対応するNVIDIA・AMD GPU、Vulkanバックエンド
+- [Ollamaライブラリ: qwen3](https://ollama.com/library/qwen3/tags) — モデルのダウンロードサイズ
+- [Ollamaライブラリ: gpt-oss](https://ollama.com/library/gpt-oss/tags) — モデルのダウンロードサイズ
+- [Ollamaライブラリ: llama3.3](https://ollama.com/library/llama3.3/tags) — モデルのダウンロードサイズ
+- [10万円台のベスト予算AIノートPC](/ja/prompt-bites/best-budget-ai-laptop-under-1000) — このクラスより下の低価格帯
+- 1,500달러 이하 로컬 LLM용 Windows 노트북 (2026)
+- 1,500달러 이하 로컬 LLM용 노트북은 VRAM이 먼저입니다. RTX 5060(8GB)과 RAM 32GB, 가격이 비슷하면 RTX 5070 12GB. 각각에 들어가는 모델을 정리했습니다.
+- RTX 5060 노트북 GPU의 VRAM은 8GB입니다. RTX 5070 노트북 GPU는 8GB와 더 새로운 12GB 두 가지 구성이 있으며, [NVIDIA의 노트북 GPU 비교 페이지](https://www.nvidia.com/en-us/geforce/laptops/compare/)는 RTX 5070의 CUDA 코어를 4,608개로 표기합니다. 로컬 LLM에서는 메모리 차이가 가장 중요합니다. 14B 모델인 qwen3:14b는 [Ollama에서 9.3GB 다운로드](https://ollama.com/library/qwen3/tag
+- Ollama 라이브러리의 다운로드 크기로 먼저 가늠할 수 있습니다. [qwen3:8b는 5.2GB, qwen3:14b는 9.3GB](https://ollama.com/library/qwen3/tags), [gpt-oss:20b는 14GB](https://ollama.com/library/gpt-oss/tags), qwen3:30b는 19GB, [llama3.3:70b는 43GB](https://ollama.com/library/llama3.3/tags)입니다. 컨텍스트에도 메모리가 필요하므로 파일 크기보다 여유를 두십시오. 모델을 
+- 🟢 12GB면 실용적 / 🟡 8GB는 CPU 오프로드
+- 70B급 모델에는 데스크톱 GPU, 클라우드 대여, 또는 대용량 메모리 Apple Silicon 머신이 대체로 1,500달러 이하 게이밍 노트북보다 나은 선택입니다 — 이 비교는 아래의 전체 노트북 가이드를 참고하십시오.
+- GPU 전력 제한 — 노트북 GPU는 섀시의 열 및 전력 설계에 의해 제한됩니다. 동일한 GPU 이름이라도 모델마다 와트 수가 크게 다를 수 있습니다. [NVIDIA 표기](https://www.nvidia.com/en-us/geforce/laptops/compare/) 기준 노트북용 RTX 5060은 45–100W, RTX 5070은 50–100W입니다.
+- Windows에서 로컬 AI를 쓴다면 NVIDIA가 더 간단한 선택입니다. Ollama, LM Studio, llama.cpp, PyTorch가 CUDA를 폭넓게 지원합니다. [Ollama GPU 문서](https://docs.ollama.com/gpu)에 따르면 compute capability 5.0 이상이고 최신 드라이버를 쓰는 NVIDIA GPU가 지원됩니다. 같은 문서의 Windows용 AMD ROCm 목록에는 데스크톱 Radeon 카드만 있고 노트북 GPU는 없습니다. 다른 GPU용 Vulkan 백엔드도 있으므로 AMD 
+- VRAM 8GB인 Windows 노트북에서 로컬 LLM을 실행할 수 있습니까?
+- 작동할 수는 있지만 먼저 정확한 칩을 확인하십시오. Ollama의 Windows용 AMD ROCm 목록에는 데스크톱 Radeon 카드만 있고 노트북 GPU는 없으며, 다른 GPU는 Vulkan 백엔드가 담당합니다. 주로 로컬 AI용으로 산다면 CUDA를 지원하는 NVIDIA GPU가 위험이 더 적습니다.
+- VRAM이 충분하면 적합합니다. NVIDIA RTX GPU가 달린 게이밍 노트북은 이 가격대에서 외장 GPU를 확보하는 흔한 방법입니다. VRAM을 먼저 비교하고, 그다음 시스템 RAM, GPU 전력 한도, 냉각을 보십시오. 게임 프레임이 높다고 더 큰 모델이 들어가는 것은 아닙니다.
+- [NVIDIA: GeForce 노트북 GPU 비교](https://www.nvidia.com/en-us/geforce/laptops/compare/) — 노트북 GPU 메모리, CUDA 코어, 전력 범위
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — 12GB RTX 5070 노트북 GPU 출시(2026년 4월)
+- [Ollama: GPU 지원](https://docs.ollama.com/gpu) — 지원되는 NVIDIA·AMD GPU, Vulkan 백엔드
+- [Ollama 라이브러리: qwen3](https://ollama.com/library/qwen3/tags) — 모델 다운로드 크기
+- [Ollama 라이브러리: gpt-oss](https://ollama.com/library/gpt-oss/tags) — 모델 다운로드 크기
+- [Ollama 라이브러리: llama3.3](https://ollama.com/library/llama3.3/tags) — 모델 다운로드 크기
+- [1,000달러 이하 최고의 예산형 AI 노트북](/ko/prompt-bites/best-budget-ai-laptop-under-1000) — 이 등급 아래의 더 저렴한 계층
+- Melhor Notebook para LLMs Locais Até US$ 1.500 (2026)
+- Para LLMs locais até US$ 1.500, priorize a VRAM: notebook RTX 5060 (8 GB) com 32 GB de RAM, ou RTX 5070 de 12 GB se o preço for bem parecido.
+- A GPU de notebook RTX 5060 tem 8 GB de VRAM. A RTX 5070 de notebook existe em duas configurações, de 8 GB e uma mais nova de 12 GB; a [comparação de GPUs de notebook da NVIDIA](https://www.nvidia.com/en-us/geforce/laptops/compare/) informa 4.608 núcleos CUDA para a RTX 5070. Para LLMs locais, a memó
+- O tamanho do download na biblioteca do Ollama serve como primeira checagem: [qwen3:8b tem 5,2 GB e qwen3:14b tem 9,3 GB](https://ollama.com/library/qwen3/tags), [gpt-oss:20b tem 14 GB](https://ollama.com/library/gpt-oss/tags), qwen3:30b tem 19 GB e [llama3.3:70b tem 43 GB](https://ollama.com/library
+- 🟢 Prático com 12 GB / 🟡 offload para CPU em 8 GB
+- Para modelos da classe 70B, uma GPU de desktop, um aluguel na nuvem ou uma máquina Apple Silicon com bastante memória costumam ser uma opção melhor do que um notebook gamer abaixo de US$ 1.500 — veja nosso guia completo de notebooks abaixo para essa comparação.
+- Limite de energia da GPU — uma GPU de notebook é limitada pelo design térmico e de energia do chassi; o mesmo nome de GPU pode rodar em wattagens bem diferentes entre modelos. A [NVIDIA informa](https://www.nvidia.com/en-us/geforce/laptops/compare/) 45–100 W para a RTX 5060 de notebook e 50–100 W pa
+- Para IA local no Windows, a NVIDIA é a escolha mais simples: Ollama, LM Studio, llama.cpp e PyTorch têm amplo suporte a CUDA. Segundo a [documentação de GPU do Ollama](https://docs.ollama.com/gpu), são suportadas GPUs NVIDIA com compute capability 5.0 ou superior e driver recente. A lista AMD ROCm p
+- Um notebook Windows com 8 GB de VRAM roda LLMs locais?
+- Podem funcionar, mas confira antes o chip exato. A lista AMD ROCm do Ollama para Windows cita placas Radeon de desktop e nenhuma GPU de notebook; o backend Vulkan cobre outras GPUs. Para um notebook comprado principalmente para IA local, uma GPU NVIDIA com CUDA é a escolha de menor risco.
+- Notebook gamer é bom para rodar IA local?
+- Sim, se tiver VRAM suficiente. Um notebook gamer com GPU NVIDIA RTX é uma forma comum de ter uma GPU dedicada nessa faixa de preço. Compare primeiro a VRAM, depois a RAM do sistema, o limite de potência da GPU e o resfriamento. Mais quadros por segundo em jogos não significa que modelos maiores vão 
+- [NVIDIA: comparação de GPUs GeForce para notebooks](https://www.nvidia.com/en-us/geforce/laptops/compare/) — memória, núcleos CUDA e faixas de potência das GPUs de notebook
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — lançamento da RTX 5070 de notebook com 12 GB (abril de 2026)
+- [Ollama: suporte a GPU](https://docs.ollama.com/gpu) — GPUs NVIDIA e AMD suportadas, backend Vulkan
+- [Biblioteca do Ollama: qwen3](https://ollama.com/library/qwen3/tags) — tamanhos de download dos modelos
+- [Biblioteca do Ollama: gpt-oss](https://ollama.com/library/gpt-oss/tags) — tamanhos de download dos modelos
+- [Biblioteca do Ollama: llama3.3](https://ollama.com/library/llama3.3/tags) — tamanhos de download dos modelos
+- [Melhor Notebook de IA Econômico Abaixo de US$ 1.000](/pt/prompt-bites/best-budget-ai-laptop-under-1000) — a faixa mais barata abaixo desta
+- 1500美元以内跑本地LLM，先看显存：RTX 5060笔记本（8GB）配32GB内存；价格接近时选RTX 5070的12GB版。本文说明各能装下哪些模型，以及下单前要检查什么。
+- RTX 5060笔记本GPU有8GB显存。RTX 5070笔记本GPU有两种配置：8GB和较新的12GB；[NVIDIA笔记本GPU对比页](https://www.nvidia.com/en-us/geforce/laptops/compare/)列出RTX 5070有4608个CUDA核心。对本地LLM来说，最重要的区别是显存：14B模型qwen3:14b[在Ollama中的下载体积为9.3GB](https://ollama.com/library/qwen3/tags)，12GB显存有可能装下，8GB则无法完整装下。
+- Ollama模型库中的下载体积可作为初步判断：[qwen3:8b为5.2GB，qwen3:14b为9.3GB](https://ollama.com/library/qwen3/tags)，[gpt-oss:20b为14GB](https://ollama.com/library/gpt-oss/tags)，qwen3:30b为19GB，[llama3.3:70b为43GB](https://ollama.com/library/llama3.3/tags)。上下文也要占用内存，因此要在文件体积之上留出余量。加载模型后运行<code>ollama ps</code>：Processor列会显示
+- 对于70B级别的模型，桌面显卡、云端租用，或大内存的Apple Silicon机型，通常是比1500美元以内游戏本更好的选择——具体对比见下方我们的完整笔记本指南。
+- GPU功耗限制——笔记本显卡受机身散热和功耗设计的制约；同样的GPU名称在不同型号上可能对应差异很大的瓦数。[NVIDIA标注](https://www.nvidia.com/en-us/geforce/laptops/compare/)笔记本版RTX 5060为45–100W，RTX 5070为50–100W。
+- 在Windows上运行本地AI，NVIDIA是更省事的选择：Ollama、LM Studio、llama.cpp和PyTorch都广泛支持CUDA。根据[Ollama的GPU文档](https://docs.ollama.com/gpu)，支持compute capability 5.0及以上、驱动较新的NVIDIA GPU。其中Windows版AMD ROCm支持列表列出的是桌面版Radeon显卡，没有笔记本GPU；Ollama另有Vulkan后端支持其他GPU，因此购买AMD笔记本前请核对具体芯片。
+- 8GB显存的Windows笔记本能运行本地LLM吗？
+- 可能可以，但要先核对具体芯片。Ollama的Windows版AMD ROCm支持列表列出的是桌面版Radeon显卡，没有笔记本GPU；其Vulkan后端覆盖其他GPU。如果买笔记本主要是为了本地AI，带CUDA的NVIDIA GPU风险更低。
+- 适合，前提是显存够用。配备NVIDIA RTX GPU的游戏本是在这个价位获得独立显卡的常见方式。先比较显存，再看系统内存、GPU功耗上限和散热。游戏帧率更高，并不代表能装下更大的模型。
+- [NVIDIA：GeForce笔记本GPU对比](https://www.nvidia.com/en-us/geforce/laptops/compare/) — 笔记本GPU显存、CUDA核心数和功耗范围
+- [TechPowerUp](https://www.techpowerup.com/348595/nvidia-officially-launches-geforce-rtx-5070-laptop-gpu-with-12-gb-gddr7-memory) — 12GB版RTX 5070笔记本GPU发布（2026年4月）
+- [Ollama：GPU支持](https://docs.ollama.com/gpu) — 支持的NVIDIA和AMD GPU、Vulkan后端
+- [Ollama模型库: qwen3](https://ollama.com/library/qwen3/tags) — 模型下载体积
+- [Ollama模型库: gpt-oss](https://ollama.com/library/gpt-oss/tags) — 模型下载体积
+- [Ollama模型库: llama3.3](https://ollama.com/library/llama3.3/tags) — 模型下载体积
+- [1000美元以内最佳预算AI笔记本](/zh/prompt-bites/best-budget-ai-laptop-under-1000) — 这个级别以下更便宜的选择
