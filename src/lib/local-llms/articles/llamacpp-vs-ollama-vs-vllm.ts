@@ -9,2947 +9,2188 @@ import type { LLMArticle } from "@/lib/local-llms/types";
 export const article: Partial<Record<Language, LLMArticle>> = {
     en: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-02-26',
+      next_refresh_due: '2027-06-11',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      title: 'llama.cpp vs Ollama vs vLLM 2026: Speed, Batching & GPU Benchmarks',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-en.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026: Speed, Batching & GPU Benchmarks',
-      intro: '**llama.cpp is fastest per-token for small models; Ollama is simplest; vLLM is best for throughput/batching.** Choose based on use case: casual chat → Ollama; single-user speed → llama.cpp; multi-user/batching → vLLM. All three run the same models and produce identical output--speed/throughput differ.',
-      metaDescription: 'llama.cpp delivers 38 tok/s speed. Ollama offers 5-min simplicity. vLLM provides 250+ throughput. Complete RTX 4090 benchmark matrix and comparison.',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-en.webp",
+      title: "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
+      seoTitle: "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
+      intro: "llama.cpp, Ollama and vLLM all run open-weight language models on your own hardware and all offer an OpenAI-compatible API. They differ in how much you set up yourself and what they are built for. This comparison is based on each project's official documentation; PromptQuorum did not run speed tests.",
+      metaDescription: "llama.cpp vs Ollama vs vLLM compared: is Ollama slower, which handles many users, which runs on Mac, Windows or AMD, and how to start each API server.",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**llama.cpp is fastest per-token for small models; Ollama is simplest; vLLM is best for throughput/batching. Choose based on use case: casual chat → Ollama; single-user speed → llama.cpp; multi-user/batching → vLLM.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Choose Ollama for the shortest route to a running model, llama.cpp when you want control over every setting, and vLLM when one server has to answer many requests at once. All three can handle parallel requests.**",
       audience: 'Developers familiar with Ollama or LM Studio optimizing local LLM workflows',
-      readTime: '9 min',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLM Backend',
-      toc: [
-        { label: 'TLDR', anchor: '#tldr' },
-        { label: 'Speed Comparison Benchmarks', anchor: '#speed' },
-        { label: 'Feature Comparison Table', anchor: '#features' },
-        { label: 'Batching & Throughput', anchor: '#batching' },
-        { label: 'Setup Complexity', anchor: '#setup' },
-        { label: 'API Compatibility', anchor: '#api' },
-        { label: 'When to Use Each', anchor: '#when' },
-        { label: 'Common Misconceptions', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026: Speed, Batching & GPU Benchmarks',
-        'description': 'llama.cpp: 38 tok/s single-token (fastest). Ollama: 5-min setup (simplest). vLLM: 250+ tok/s batched (highest throughput). RTX 4090 benchmarks, feature matrix. April 2026.',
-        'url': 'https://www.promptquorum.com/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      readTime: '5 min',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
+        "description": "llama.cpp vs Ollama vs vLLM compared: is Ollama slower, which handles many users, which runs on Mac, Windows or AMD, and how to start each API server.",
+        "url": "https://www.promptquorum.com/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "en"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'Which should I use as a beginner?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. One command, automatic model downloads, clean interface.',
-            },
+            "@type": "Question",
+            "name": "Is Ollama slower than llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not by a fixed amount. It depends on version, settings, model and hardware. Ollama chooses many settings for you, so compare both with the same model, precision and context length."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Which is fastest?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'For single request: llama.cpp (~3% faster than Ollama). For 10 concurrent requests: vLLM (~7× faster).',
-            },
+            "@type": "Question",
+            "name": "Is vLLM faster than llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLM is designed for throughput with many simultaneous requests. For a single user the result depends on hardware and model, and we have not measured it."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Can I use llama.cpp instead of Ollama?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes, but more setup. Speed gain is negligible (3-5%) for most users.',
-            },
+            "@type": "Question",
+            "name": "Which should a beginner use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama, because one command downloads and runs a model."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Is vLLM production-ready?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Used in real deployments. Steeper learning curve, but worth it for high throughput.',
-            },
+            "@type": "Question",
+            "name": "Does vLLM work on a Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Apple Silicon, yes, through the community-maintained plugin vLLM-Metal. There is also a CPU build."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Can I switch backends without retraining?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp and Ollama use GGUF format (interchangeable). vLLM uses SafeTensors and requires model conversion.',
-            },
+            "@type": "Question",
+            "name": "Can vLLM load GGUF files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, with the separate GGUF plugin. The vLLM documentation calls GGUF support highly experimental and under-optimized."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Which backend is most stable?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama (simple, fewer bugs). llama.cpp is stable too. vLLM updates frequently (more features, occasional breaking changes).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Does vLLM work on Mac?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No. vLLM requires NVIDIA CUDA. For Mac, use llama.cpp or Ollama with Metal acceleration.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Which is faster: llama.cpp, Ollama, or vLLM?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'For single requests: llama.cpp (38 tok/s on RTX 4090). For concurrent users: vLLM (250+ tok/s with continuous batching, 5–7× faster). Ollama is 5–10% slower than llama.cpp but simpler to set up.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Which of llama.cpp, Ollama, or vLLM is fastest?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'For a single request: llama.cpp is approximately 3% faster than Ollama (36 vs 34 tok/s on RTX 4090). For 10 concurrent requests: vLLM is approximately 7× faster due to native batching (250+ tok/s vs 34 tok/s).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Does vLLM work on Mac with Apple Silicon?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No. vLLM requires NVIDIA CUDA and does not support Apple Silicon (M1/M2/M3/M4 Macs). For Mac, use llama.cpp with Metal acceleration or Ollama (which uses llama.cpp internally).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'How does Ollama compare to llama.cpp for token speed in 2026?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama achieves 34-48 tokens/sec (RTX 4090), while llama.cpp reaches 36-52 tokens/sec. Ollama is 5-10% slower due to abstraction overhead, but the difference is negligible for interactive chat. Ollama trades 5% speed for 95% faster setup time.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'What are the performance benchmarks for Ollama vs vLLM vs llama.cpp?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Single-request benchmarks (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Batch throughput (10 concurrent requests): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM dominates for production; llama.cpp and Ollama are equal for single-user.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "Can I run all three on one machine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on different ports, if there is enough memory for the models you load."
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs Ollama vs vLLM: Feature Comparison',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'Compile-from-source inference backend. Fastest single-token latency (38 tok/s on RTX 4090). Manual GGUF model management. OpenAI-compatible API via llama-server. Best quantization support. No native batching.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': 'One-command install, auto model downloads. 36 tok/s. OpenAI-compatible API. Single-batch only. Best for beginners and interactive chat.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'pip install setup. 250+ tok/s batched throughput. Native OpenAI API. Multi-GPU support. Best for production API servers and multi-user deployments.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: 'The slide deck below covers: llama.cpp vs Ollama vs vLLM speed benchmarks (RTX 4090, Llama 3 70B Q4 — 36 vs 34 vs 32 tok/s), feature comparison table (11 features including OpenAI API compat and batching), batch throughput comparison (single request vs 10 concurrent: 36 tok/s vs 250+ tok/s), setup complexity, API compatibility, and 4 common backend selection mistakes. Download the PDF as a local LLM backend selection reference card.',
+      toc: [
+        { label: "Key Takeaways", anchor: "#tldr" },
+        { label: "Side by side: llama.cpp, Ollama and vLLM", anchor: "#features" },
+        { label: "Is Ollama slower than llama.cpp, and is vLLM faster?", anchor: "#speed" },
+        { label: "All three handle several requests at once", anchor: "#batching" },
+        { label: "Hardware and operating systems decide a lot", anchor: "#hardware" },
+        { label: "Ollama needs the fewest steps", anchor: "#setup" },
+        { label: "All three offer an OpenAI-compatible API", anchor: "#api" },
+        { label: "Which one should you use?", anchor: "#when" },
+        { label: "Common mistakes when choosing", anchor: "#mistakes" },
+        { label: "Frequently Asked Questions", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "Key Takeaways",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'llama.cpp is the fastest single-token backend, Ollama is the easiest to set up, and vLLM delivers the highest throughput for concurrent users -- all three run identical models and produce identical output, differing only in speed and setup complexity.' },
-            { type: 'plain-terms', text: 'These are three different programs for running AI models on your own hardware. llama.cpp is the raw, fastest engine but needs manual setup. Ollama wraps it in a one-command install that\'s slightly slower but much easier. vLLM is built for serving many users at once (like a company chatbot) and is dramatically faster when handling multiple requests simultaneously, though it has a steeper learning curve.' },
+            { type: "one-sentence", text: "Ollama is the simplest of the three to start, llama.cpp gives the most direct control, and vLLM is a serving engine designed for many simultaneous requests." },
+            { type: "plain-terms", text: "All three are programs that run an AI model on your own computer or server. Ollama does most of the setup for you, llama.cpp lets you adjust the details, and vLLM is made for a server that many people use." },
           ],
           items: [
-            '**llama.cpp:** Fastest single-token latency (lowest ms/token). Best for interactive chat. Minimal dependencies.',
-            '**Ollama:** Easiest to use. One command, auto-download models. Trade-off: 5-10% slower throughput than llama.cpp.',
-            '**vLLM:** Highest throughput (tokens/sec) on batched requests. Best for production API servers. Steeper learning curve.',
-            'Single-user chat: llama.cpp or Ollama (nearly identical speed).',
-            'Multi-user API: vLLM (3-5× higher throughput).',
-            'Casual use: Ollama (simplicity wins).',
-            'All three produce identical model outputs — speed/throughput differ.',
-            'Can run all three simultaneously on same machine (different ports). They don\'t conflict.',
+            "**Ollama:** install, then `ollama run <model>`. Parallel requests are configurable with `OLLAMA_NUM_PARALLEL`.",
+            "**llama.cpp:** `llama serve` starts an OpenAI-compatible server with continuous batching enabled by default.",
+            "**vLLM:** `vllm serve <model>` on Linux; built around continuous batching.",
+            "**Mac:** llama.cpp and Ollama use Metal; vLLM needs the community plugin vLLM-Metal.",
+            "**Speed:** there is no single ranking. Measure with your model and your hardware.",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: 'Speed Comparison Benchmarks — RTX 4090 24 GB',
-          content: '**llama.cpp leads with 38 tok/s single-token; vLLM dominates at 250+ tok/s batched.** Benchmarked on RTX 4090 24 GB, Llama 3.3 70B Q4_K_M, single request, April 2026:',
+        features: {
+          id: "features",
+          title: "Side by side: llama.cpp, Ollama and vLLM",
+          content: "**The biggest differences are installation, model format and operating system support.**",
+          columns: ["Feature", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/sec': '38', 'ms/token': '26', 'VRAM Used': '39 GB', 'Batch Throughput': 'N/A (no batching)' },
-            { 'Backend': 'Ollama', 'Tokens/sec': '36', 'ms/token': '28', 'VRAM Used': '39 GB', 'Batch Throughput': 'N/A (single-batch)' },
-            { 'Backend': 'vLLM', 'Tokens/sec': '34', 'ms/token': '29', 'VRAM Used': '41 GB', 'Batch Throughput': '250+ tok/s (continuous)' },
+            {"Feature": "Main purpose", "llama.cpp": "Flexible local inference", "Ollama": "Easy local model use", "vLLM": "Serving many requests"},
+            {"Feature": "Install", "llama.cpp": "Package manager or binary", "Ollama": "Installer or script", "vLLM": "Python package"},
+            {"Feature": "Model format", "llama.cpp": "GGUF", "Ollama": "Ollama library, GGUF import", "vLLM": "Hugging Face; GGUF via plugin"},
+            {"Feature": "Parallel requests", "llama.cpp": "Yes, server slots", "Ollama": "Yes, configurable", "vLLM": "Yes, continuous batching"},
+            {"Feature": "Several GPUs", "llama.cpp": "Yes, split modes", "Ollama": "Yes, spreads large models", "vLLM": "Yes"},
+            {"Feature": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "Via vLLM-Metal plugin"},
+            {"Feature": "Windows", "llama.cpp": "Yes", "Ollama": "Yes", "vLLM": "Via WSL"},
+            {"Feature": "License", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['Backend', 'Tokens/sec', 'ms/token', 'VRAM Used', 'Batch Throughput'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-en.svg',
-          imageCaption: 'Speed & throughput comparison: llama.cpp 38 tok/s single-token (26ms), Ollama 36 tok/s, vLLM 34 tok/s single-request, but vLLM 250+ tok/s batched (10 concurrent requests).',
         },
-        'speedRTX3060': {
-          title: 'Speed Comparison — RTX 3060 12 GB',
-          content: 'Benchmarked on RTX 3060 12 GB, Llama 3.1 8B Q4_K_M, single request, April 2026:',
-          rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/sec': '52', 'ms/token': '19', 'VRAM Used': '5.2 GB', 'Batch Throughput': 'N/A' },
-            { 'Backend': 'Ollama', 'Tokens/sec': '48', 'ms/token': '21', 'VRAM Used': '5.4 GB', 'Batch Throughput': 'N/A' },
-            { 'Backend': 'vLLM', 'Tokens/sec': '45', 'ms/token': '22', 'VRAM Used': '6.1 GB', 'Batch Throughput': '180 tok/s (batch=8)' },
-          ],
-          columns: ['Backend', 'Tokens/sec', 'ms/token', 'VRAM Used', 'Batch Throughput'],
-        },
-        'features': {
-          id: 'features',
-          title: 'Feature Comparison Table',
-          content: '**llama.cpp: best quantization & raw speed. Ollama: simplest installation. vLLM: best batching for production.**',
-          rows: [
-            { 'Feature': 'Setup time', 'llama.cpp': '30 min (compile)', 'Ollama': '5 min (one command)', 'vLLM': '15 min (pip install)' },
-            { 'Feature': 'OpenAI-compatible API', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (native)', 'vLLM': '✅ (native)' },
-            { 'Feature': 'Model format', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { 'Feature': 'GPU support', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'CUDA only' },
-            { 'Feature': 'Batching', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ continuous' },
-            { 'Feature': 'Multi-GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ tensor parallel' },
-            { 'Feature': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { 'Feature': 'Chat UI', 'llama.cpp': '❌ (server only)', 'Ollama': '❌ (needs Open WebUI)', 'vLLM': '❌ (API only)' },
-            { 'Feature': 'License', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['Feature', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': {
-          id: 'batching',
-          title: 'Batching & Throughput',
-          content: '**vLLM processes 32+ requests in parallel; llama.cpp and Ollama handle one at a time.** This is where vLLM dominates:',
+        speed: {
+          id: "speed",
+          title: "Is Ollama slower than llama.cpp, and is vLLM faster?",
+          content: "**There is no fixed percentage: speed depends on the model, quantization, context length, hardware, version and number of simultaneous requests.** We have not measured the three against each other, so we give no tokens-per-second figures. To compare them fairly:",
           items: [
-            '**llama.cpp:** No native batching. One request at a time. Latency: 27ms/token. Throughput: 36 tok/s.',
-            '**Ollama:** Single-batch only. Cannot process 2+ requests in parallel. Same throughput as llama.cpp.',
-            '**vLLM:** Native continuous batching (dynamically handles concurrent requests). Processes 32 requests concurrently. Throughput: 250+ tok/s on same RTX 4090.',
-            'vLLM\'s advantage multiplies with concurrent users. For API servers with 10+ users: vLLM is mandatory.',
+            "Use the same model at the same precision and the same context length.",
+            "Check that the whole model is on the GPU in every tool.",
+            "Measure one request and several parallel requests separately; the order can change.",
+            "Use `ollama run <model> --verbose` for Ollama, `llama-bench` for llama.cpp and `vllm bench serve` for vLLM. The tools measure differently, so for a direct comparison send the same requests to each API server and time them.",
           ],
         },
-        'setup': {
-          id: 'setup',
-          title: 'Setup Complexity',
-          content: [
-            '**Ollama is simplest (5 min); vLLM requires Python (15 min); llama.cpp requires compilation (30 min).** Here\'s the breakdown:',
-            '',
-            '**llama.cpp:** Compile from source or download binary. Manual model file management. 30 min setup.',
-            '**Ollama:** `brew install ollama` or download installer. `ollama run llama3.2`. 5 min setup.',
-            '**vLLM:** `pip install vllm`, then `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. 15 min setup (Python + dependencies).',
-            'Winner for simplicity: **Ollama**.',
-          ],
-          image: '/images/mac-vs-windows-vs-linux-local-llm-setup-complexity-en.svg',
-          imageCaption: 'Local LLM setup time by OS: macOS takes 6 minutes with zero terminal commands; Windows takes 15–20 minutes with GUI; Linux Ubuntu requires 40–70 minutes including CUDA installation.'
-        },
-        'api': {
-          id: 'api',
-          title: 'API Compatibility',
-          content: [
-            '**All three now support OpenAI-compatible APIs; Ollama and vLLM are easiest.**',
-            '',
-            '**llama.cpp:** OpenAI-compatible API (via `llama-server`, added late 2024). Works with IDE extensions.',
-            '**Ollama:** OpenAI-compatible API (via `ollama serve` + client library). Works with most IDE extensions.',
-            '**vLLM:** OpenAI-compatible API (native `/v1/chat/completions`). Best compatibility.',
-            'For IDE integration (VS Code, Cursor): Ollama or vLLM. Skip llama.cpp.',
-          ],
-        },
-        'when': {
-          id: 'when',
-          title: 'When to Use Each?',
-          content: [
-            '**llama.cpp:** Minimal dependencies, raw speed. Use if building custom inference engine. Best for Mac (Metal acceleration).',
-            '**Ollama:** Everything-included simplicity. Use for chat UI + personal use. Works on Mac, Linux, Windows.',
-            '**vLLM:** Production API server. Use for multi-user deployments, high throughput requirements. **Requires NVIDIA CUDA — does not run on Apple Silicon (M1/M2/M3/M4).**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-en.svg',
-          imageCaption: 'Backend selection matrix: Ollama best for personal chat (1 user). llama.cpp for custom inference. vLLM only choice for production API with 10+ concurrent users. All three produce identical model outputs.',
-        },
-        'mistakes': {
-          id: 'mistakes',
-          title: 'Common Mistakes When Choosing an Inference Backend',
+        batching: {
+          id: "batching",
+          title: "All three handle several requests at once",
+          content: "**The difference is design focus, not a yes-or-no feature.**",
           items: [
-            '**Mistake: Assuming llama.cpp is always fastest.** This is only true for single-token latency. vLLM wins on throughput for batch requests (7× faster with 10+ concurrent users).',
-            '**Mistake: Dismissing Ollama as slow.** Ollama is only 5–10% slower than raw llama.cpp — a negligible difference for interactive chat where 34 tok/s feels instant.',
-            '**Mistake: Thinking you must pick one backend.** You can run all three simultaneously on different ports. Use Ollama for personal chat, vLLM for your API server.',
-            '**Mistake: Using vLLM for single-user chat.** vLLM\'s advantage is batching. For single-user interactive chat, Ollama\'s simpler setup wins.',
+            "**vLLM:** continuous batching of incoming requests, chunked prefill and prefix caching. It is the one designed around multi-user serving.",
+            "**llama.cpp:** the server supports parallel decoding with several users. Continuous batching is on by default; `--parallel` sets the number of slots.",
+            "**Ollama:** `OLLAMA_NUM_PARALLEL` sets how many requests a model processes at once. Outside MLX on Apple hardware the default is 1, and more slots need more memory.",
           ],
         },
-        'regionalContext': {
-          title: 'Regional Context & Data Residency',
-          content: [
-            '**EU/GDPR:** All three backends run fully on-premises. No data leaves your infrastructure, satisfying GDPR Article 28 (no data processor agreement needed). Recommended for EU financial, healthcare, and legal workloads.',
-            '**Japan/APPI:** On-premises inference satisfies APPI requirements for sensitive personal data. vLLM is used in Japanese enterprise deployments for batch document processing.',
-            '**China/Data Security Law (2021):** Local inference avoids cross-border data transfer restrictions. llama.cpp and Ollama are commonly used in China with Qwen3 models.',
+        hardware: {
+          id: "hardware",
+          title: "Hardware and operating systems decide a lot",
+          content: "**llama.cpp and Ollama run on macOS, Windows and Linux; vLLM is made for Linux.**",
+          items: [
+            "**llama.cpp:** backends include Metal, CUDA and Vulkan. Several GPUs can share a model with `--split-mode`.",
+            "**Ollama:** supports NVIDIA and AMD GPUs, Apple Metal and Vulkan. A model that does not fit on one GPU is spread across all available GPUs.",
+            "**vLLM:** supports NVIDIA, AMD and Intel GPUs and CPUs. Apple Silicon works through the community plugin vLLM-Metal. On Windows, use WSL.",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'Frequently Asked Questions',
+        setup: {
+          id: "setup",
+          title: "Ollama needs the fewest steps",
+          content: "**Each tool can be started with one or two commands once its requirements are met.** The code block shows one way for each; vLLM needs Linux and Python 3.11 to 3.14.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "All three offer an OpenAI-compatible API",
+          content: "**Programs written for the OpenAI API can usually be pointed at any of them by changing the base URL.** Not every OpenAI feature is covered by each server.",
+          items: [
+            "**llama.cpp:** the project says it makes no strong claims of full compatibility, but that it suffices for many apps.",
+            "**Ollama:** base URL `http://localhost:11434/v1/`.",
+            "**vLLM:** OpenAI-compatible server, also with an Anthropic Messages API.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "Which one should you use?",
+          items: [
+            "**You want to chat or code locally with little setup:** Ollama.",
+            "**You want to tune layers, splitting and server options, or run on unusual hardware:** llama.cpp.",
+            "**You are serving a team or an application with many simultaneous users on Linux:** vLLM.",
+            "**You use a Mac:** start with Ollama or llama.cpp.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "Common mistakes when choosing",
+          items: [
+            "**Assuming llama.cpp and Ollama can only take one request at a time.** Both support parallel requests.",
+            "**Assuming vLLM needs an NVIDIA card.** AMD and Intel GPUs and CPUs are supported too.",
+            "**Comparing speed across different quantizations.** A GGUF file and a Hugging Face checkpoint are not necessarily the same precision.",
+            "**Expecting identical answers.** Different formats, defaults and sampling settings can change the output.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "Frequently Asked Questions",
           faqs: [
-            { q: 'Which should I use as a beginner?', a: 'Ollama. One command, automatic model downloads, clean interface.' },
-            { q: 'Which is fastest?', a: 'For single request: llama.cpp (~3% faster than Ollama). For 10 concurrent requests: vLLM (~7× faster).' },
-            { q: 'Can I use llama.cpp instead of Ollama?', a: 'Yes, but more setup. Speed gain is negligible (3-5%) for most users.' },
-            { q: 'Is vLLM production-ready?', a: 'Yes. Used in real deployments. Steeper learning curve, but worth it for high throughput.' },
-            { q: 'Can I switch backends without retraining?', a: 'llama.cpp and Ollama use GGUF format (interchangeable). vLLM uses SafeTensors and requires model conversion.' },
-            { q: 'Which backend is most stable?', a: 'Ollama (simple, fewer bugs). llama.cpp is stable too. vLLM updates frequently (more features, occasional breaking changes).' },
-            { q: 'Does vLLM work on Mac?', a: 'No. vLLM requires NVIDIA CUDA. For Mac, use llama.cpp or Ollama with Metal acceleration.' },
-            { q: 'Which is faster: llama.cpp, Ollama, or vLLM?', a: 'For single requests: llama.cpp (38 tok/s on RTX 4090). For concurrent users: vLLM (250+ tok/s with continuous batching, 5–7× faster). Ollama is 5–10% slower than llama.cpp but simpler to set up.' },
-            { q: 'Which of llama.cpp, Ollama, or vLLM is fastest?', a: 'For a single request: llama.cpp is approximately 3% faster than Ollama (36 vs 34 tok/s on RTX 4090). For 10 concurrent requests: vLLM is approximately 7× faster due to native batching (250+ tok/s vs 34 tok/s).' },
-            { q: 'Does vLLM work on Mac with Apple Silicon?', a: 'No. vLLM requires NVIDIA CUDA and does not support Apple Silicon (M1/M2/M3/M4 Macs). For Mac, use llama.cpp with Metal acceleration or Ollama (which uses llama.cpp internally).' },
-            { q: 'How does Ollama compare to llama.cpp for token speed in 2026?', a: 'Ollama achieves 34-48 tokens/sec (RTX 4090), while llama.cpp reaches 36-52 tokens/sec. Ollama is 5-10% slower due to abstraction overhead, but the difference is negligible for interactive chat. Ollama trades 5% speed for 95% faster setup time.' },
-            { q: 'What are the performance benchmarks for Ollama vs vLLM vs llama.cpp?', a: 'Single-request benchmarks (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Batch throughput (10 concurrent requests): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM dominates for production; llama.cpp and Ollama are equal for single-user.' },
+            { q: "Is Ollama slower than llama.cpp?", a: "Not by a fixed amount. It depends on version, settings, model and hardware. Ollama chooses many settings for you, so compare both with the same model, precision and context length." },
+            { q: "Is vLLM faster than llama.cpp?", a: "vLLM is designed for throughput with many simultaneous requests. For a single user the result depends on hardware and model, and we have not measured it." },
+            { q: "Which should a beginner use?", a: "Ollama, because one command downloads and runs a model." },
+            { q: "Does vLLM work on a Mac?", a: "On Apple Silicon, yes, through the community-maintained plugin vLLM-Metal. There is also a CPU build." },
+            { q: "Can vLLM load GGUF files?", a: "Yes, with the separate GGUF plugin. The vLLM documentation calls GGUF support highly experimental and under-optimized." },
+            { q: "Can I run all three on one machine?", a: "Yes, on different ports, if there is enough memory for the models you load." },
           ],
         },
-        'relatedReading': {
-          title: 'Related Reading',
+        relatedReading: {
+          title: "Related Reading",
           items: [
-            '[Ollama vs LM Studio: Which Should You Choose?](/local-llms/ollama-vs-lm-studio) — Side-by-side comparison of the two most popular local LLM interfaces',
-            '[Best Local LLM Stack by Use Case (2026)](/local-llms/best-local-llm-stack-use-case) — Recommended combinations for chat, coding, and API serving',
-            '[Text Generation WebUI vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — Deeper comparison including AUTOMATIC1111-style frontends',
-            '[Best Local LLM Frontends (2026)](/local-llms/best-local-llm-frontends) — OpenWebUI, Chatbot UI, and 8 other options ranked',
-            '[How to Install Ollama](/local-llms/how-to-install-ollama) — 2-minute setup guide for macOS, Windows & Linux',
-            '[Local LLM OpenAI-Compatible API Guide](/local-llms/local-llm-openai-compatible-api) — Drop-in replacement for the OpenAI API with local models',
-            '[Xinference: Run Llama, Qwen & ChatGLM Locally](/local-llms/xinference-llama-qwen-chatglm-mistral) -- Deploy open-source models via Xinference.',
+            "[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio)",
+            "[How to install Ollama](/local-llms/how-to-install-ollama)",
+            "[Local OpenAI-compatible API guide](/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: 'Sources',
+        sources: {
+          title: "Sources",
           items: [
-            '[llama.cpp GitHub — official repository and benchmarks](https://github.com/ggerganov/llama.cpp)',
-            '[Ollama Documentation — installation, models, API reference](https://ollama.com/docs)',
-            '[vLLM Documentation & Benchmarks — continuous batching and throughput comparison](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[vLLM GitHub Issues — community performance discussions and benchmarks](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     es: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-02-26',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      title: 'llama.cpp vs Ollama vs vLLM 2026: Velocidad, Batching y Benchmarks GPU',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-es.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026: velocidad y benchmarks',
-      intro: '**llama.cpp es el más rápido por token en modelos pequeños; Ollama es el más simple; vLLM es el mejor para throughput y batching.** Elige según tu caso de uso: chat casual → Ollama; velocidad para un solo usuario → llama.cpp; multi-usuario/batching → vLLM. Los tres ejecutan los mismos modelos y producen salidas idénticas — solo difieren en velocidad y throughput.',
-      metaDescription: 'llama.cpp: 38 tok/s (más rápido). Ollama: setup en 5 min (más simple). vLLM: 250+ tok/s en batch (mayor throughput). Benchmarks RTX 4090. 2026.',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-es.webp",
+      title: "llama.cpp vs Ollama vs vLLM 2026: velocidad y GPU",
+      seoTitle: "llama.cpp vs Ollama vs vLLM 2026: velocidad y GPU",
+      intro: "llama.cpp, Ollama y vLLM ejecutan modelos de lenguaje de pesos abiertos en tu propio hardware y todos ofrecen una API compatible con OpenAI. Se diferencian en cuánto tienes que configurar y en para qué están pensados. Esta comparativa se basa en la documentación oficial de cada proyecto; PromptQuorum no ha hecho pruebas de velocidad.",
+      metaDescription: "llama.cpp, Ollama y vLLM comparados: ¿Ollama es más lento?, cuál atiende a muchos usuarios, cuál funciona en Mac, Windows o AMD y cómo arrancar su API.",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**llama.cpp es el más rápido por token en modelos pequeños; Ollama es el más simple; vLLM es el mejor para throughput y batching. Elige según tu caso de uso: chat casual → Ollama; velocidad para un solo usuario → llama.cpp; multi-usuario/batching → vLLM.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Elige Ollama para tener un modelo en marcha por el camino más corto, llama.cpp si quieres controlar cada ajuste y vLLM cuando un servidor debe responder muchas peticiones a la vez. Los tres admiten peticiones en paralelo.**",
       audience: 'Desarrolladores familiarizados con Ollama o LM Studio que optimizan flujos de trabajo con LLM locales',
-      readTime: '9 min de lectura',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLM Backend',
-      toc: [
-        { label: 'Puntos clave', anchor: '#tldr' },
-        { label: 'Benchmarks de velocidad', anchor: '#speed' },
-        { label: 'Tabla comparativa de características', anchor: '#features' },
-        { label: 'Batching y throughput', anchor: '#batching' },
-        { label: 'Complejidad de instalación', anchor: '#setup' },
-        { label: 'Compatibilidad con API', anchor: '#api' },
-        { label: 'Cuándo usar cada uno', anchor: '#when' },
-        { label: 'Errores comunes', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
+      readTime: '5 min de lectura',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026: Velocidad, Batching y Benchmarks GPU',
-        'description': 'llama.cpp: 38 tok/s por token (más rápido). Ollama: 5 minutos de setup (más simple). vLLM: 250+ tok/s en batch (mayor throughput). Benchmarks RTX 4090. Abril 2026.',
-        'url': 'https://www.promptquorum.com/es/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'llama.cpp' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'vLLM' },
-        ],
-        'mentions': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp vs Ollama vs vLLM 2026: velocidad y GPU",
+        "description": "llama.cpp, Ollama y vLLM comparados: ¿Ollama es más lento?, cuál atiende a muchos usuarios, cuál funciona en Mac, Windows o AMD y cómo arrancar su API.",
+        "url": "https://www.promptquorum.com/es/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "es"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': '¿Cuál debo usar como principiante?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. Un comando, descarga automática de modelos, interfaz sencilla.',
-            },
+            "@type": "Question",
+            "name": "¿Es Ollama más lento que llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No en una cantidad fija. Depende de la versión, los ajustes, el modelo y el hardware. Ollama elige muchos ajustes por ti, así que compara con el mismo modelo, precisión y contexto."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Cuál es el más rápido?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Para solicitud única: llama.cpp (~3% más rápido que Ollama). Para 10 solicitudes simultáneas: vLLM (~7× más rápido).',
-            },
+            "@type": "Question",
+            "name": "¿Es vLLM más rápido que llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLM está diseñado para dar rendimiento con muchas peticiones simultáneas. Con un solo usuario el resultado depende del hardware y del modelo, y no lo hemos medido."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Puedo usar llama.cpp en lugar de Ollama?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí, pero requiere más configuración. La mejora de velocidad es insignificante (3–5%) para la mayoría de usuarios.',
-            },
+            "@type": "Question",
+            "name": "¿Cuál conviene a un principiante?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama, porque un solo comando descarga y ejecuta un modelo."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿vLLM está listo para producción?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí. Se usa en despliegues reales. Curva de aprendizaje más pronunciada, pero vale la pena para alto throughput.',
-            },
+            "@type": "Question",
+            "name": "¿Funciona vLLM en un Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En Apple Silicon sí, con el plugin vLLM-Metal que mantiene la comunidad. También existe una versión para CPU."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Puedo cambiar de backend sin reentrenar?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp y Ollama usan el formato GGUF (intercambiables directamente). vLLM usa SafeTensors y requiere conversión del modelo.',
-            },
+            "@type": "Question",
+            "name": "¿Puede vLLM cargar archivos GGUF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, con el plugin GGUF aparte. La documentación de vLLM califica ese soporte de muy experimental y poco optimizado."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Qué backend es el más estable?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama (simple, menos errores). llama.cpp también es estable. vLLM se actualiza frecuentemente (más características, cambios disruptivos ocasionales).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿vLLM funciona en Mac?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No. vLLM requiere NVIDIA CUDA. Para Mac, usa llama.cpp u Ollama con aceleración Metal.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cuál es más rápido: llama.cpp, Ollama o vLLM?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Para solicitudes únicas: llama.cpp (38 tok/s en RTX 4090). Para usuarios simultáneos: vLLM (250+ tok/s con batching continuo, 5–7× más rápido). Ollama es 5–10% más lento que llama.cpp pero más simple de configurar.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cuál de llama.cpp, Ollama o vLLM es el más rápido?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Para una sola solicitud: llama.cpp es aproximadamente 3% más rápido que Ollama (36 vs 34 tok/s en RTX 4090). Para 10 solicitudes simultáneas: vLLM es aproximadamente 7× más rápido gracias al batching nativo (250+ tok/s vs 34 tok/s).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿vLLM funciona en Mac con Apple Silicon?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No. vLLM requiere NVIDIA CUDA y no es compatible con Apple Silicon (M1/M2/M3/M4). Para Mac, usa llama.cpp con aceleración Metal o Ollama (que usa llama.cpp internamente).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cómo se compara Ollama con llama.cpp en velocidad de tokens en 2026?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama alcanza 34–48 tokens/seg (RTX 4090), mientras que llama.cpp llega a 36–52 tokens/seg. Ollama es 5–10% más lento por la sobrecarga de abstracción, pero la diferencia es insignificante para chat interactivo. Ollama cambia 5% de velocidad por un 95% menos de tiempo de configuración.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cuáles son los benchmarks de rendimiento de Ollama vs vLLM vs llama.cpp?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Benchmarks de solicitud única (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Throughput en batch (10 solicitudes simultáneas): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM domina para producción; llama.cpp y Ollama son equivalentes para un solo usuario.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "¿Puedo ejecutar los tres en una misma máquina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, en puertos distintos, si hay memoria suficiente para los modelos cargados."
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs Ollama vs vLLM: Comparativa de características',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'Backend de inferencia compilado desde código fuente. Latencia por token más baja (38 tok/s en RTX 4090). Gestión manual de modelos GGUF. API compatible con OpenAI mediante llama-server. Mejor soporte de cuantización. Sin batching nativo.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': 'Instalación en un comando, descarga automática de modelos. 36 tok/s. API compatible con OpenAI. Solo batch único. Ideal para principiantes y chat interactivo.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'Instalación con pip install. Throughput en batch de 250+ tok/s. API nativa de OpenAI. Soporte multi-GPU. Ideal para servidores API en producción y despliegues multi-usuario.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: 'El siguiente conjunto de diapositivas cubre: comparativa de velocidad llama.cpp vs Ollama vs vLLM (RTX 4090, Llama 3 70B Q4 — 36 vs 34 vs 32 tok/s), tabla comparativa de características (11 características incluyendo compatibilidad con API OpenAI y batching), comparativa de throughput en batch (solicitud única vs 10 simultáneas: 36 tok/s vs 250+ tok/s), complejidad de instalación, compatibilidad con API y 4 errores comunes al seleccionar backend. Descarga el PDF como tarjeta de referencia para selección de backend LLM local.',
+      toc: [
+        { label: "Puntos clave", anchor: "#tldr" },
+        { label: "llama.cpp, Ollama y vLLM frente a frente", anchor: "#features" },
+        { label: "¿Es Ollama más lento que llama.cpp, y vLLM más rápido?", anchor: "#speed" },
+        { label: "Los tres atienden varias peticiones a la vez", anchor: "#batching" },
+        { label: "El hardware y el sistema operativo pesan mucho", anchor: "#hardware" },
+        { label: "Ollama es el que requiere menos pasos", anchor: "#setup" },
+        { label: "Los tres ofrecen una API compatible con OpenAI", anchor: "#api" },
+        { label: "¿Cuál deberías usar?", anchor: "#when" },
+        { label: "Errores comunes al elegir", anchor: "#mistakes" },
+        { label: "Preguntas frecuentes", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "Puntos clave",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'llama.cpp es el backend más rápido por token, Ollama es el más fácil de configurar y vLLM ofrece el mayor throughput con múltiples usuarios -- los tres ejecutan los mismos modelos y producen la misma salida, y solo difieren en velocidad y complejidad de configuración.' },
-            { type: 'plain-terms', text: 'Estos son tres programas distintos para ejecutar modelos de IA en tu propio hardware. llama.cpp es el motor puro y más rápido, pero requiere configuración manual. Ollama lo envuelve en una instalación de un solo comando, algo más lenta pero mucho más sencilla. vLLM está diseñado para atender a muchos usuarios a la vez (como un chatbot corporativo) y es mucho más rápido al manejar varias solicitudes simultáneamente, aunque tiene una curva de aprendizaje más pronunciada.' },
+            { type: "one-sentence", text: "Ollama es el más fácil de arrancar, llama.cpp ofrece el control más directo y vLLM es un motor de servicio diseñado para muchas peticiones simultáneas." },
+            { type: "plain-terms", text: "Los tres son programas que ejecutan un modelo de IA en tu ordenador o servidor. Ollama hace casi toda la configuración, llama.cpp te deja ajustar los detalles y vLLM está pensado para servidores que usan muchas personas." },
           ],
           items: [
-            '**llama.cpp:** Latencia por token más baja (menor ms/token). Ideal para chat interactivo. Dependencias mínimas.',
-            '**Ollama:** El más fácil de usar. Un comando, descarga automática de modelos. Compromiso: 5–10% menos throughput que llama.cpp.',
-            '**vLLM:** Mayor throughput (tokens/seg) en solicitudes en batch. Ideal para servidores API en producción. Curva de aprendizaje más pronunciada.',
-            'Chat para un solo usuario: llama.cpp u Ollama (velocidad casi idéntica).',
-            'API multi-usuario: vLLM (throughput 3–5× mayor).',
-            'Uso casual: Ollama (la simplicidad gana).',
-            'Los tres producen salidas de modelo idénticas — solo difieren la velocidad y el throughput.',
-            'Puedes ejecutar los tres simultáneamente en la misma máquina (puertos diferentes). No entran en conflicto.',
+            "**Ollama:** instala y ejecuta `ollama run <model>`. Las peticiones paralelas se ajustan con `OLLAMA_NUM_PARALLEL`.",
+            "**llama.cpp:** `llama serve` inicia un servidor compatible con OpenAI con batching continuo activado por defecto.",
+            "**vLLM:** `vllm serve <model>` en Linux; construido en torno al batching continuo.",
+            "**Mac:** llama.cpp y Ollama usan Metal; vLLM necesita el plugin comunitario vLLM-Metal.",
+            "**Velocidad:** no hay una clasificación única. Mide con tu modelo y tu hardware.",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: 'Benchmarks de velocidad — RTX 4090 24 GB',
-          content: '**llama.cpp lidera con 38 tok/s por token único; vLLM domina con 250+ tok/s en batch.** Medido en RTX 4090 24 GB, Llama 3.3 70B Q4_K_M, solicitud única, abril de 2026:',
+        features: {
+          id: "features",
+          title: "llama.cpp, Ollama y vLLM frente a frente",
+          content: "**Las mayores diferencias están en la instalación, el formato de modelo y los sistemas operativos.**",
+          columns: ["Aspecto", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/seg': '38', 'ms/token': '26', 'VRAM usada': '39 GB', 'Throughput en batch': 'N/A (sin batching)' },
-            { 'Backend': 'Ollama', 'Tokens/seg': '36', 'ms/token': '28', 'VRAM usada': '39 GB', 'Throughput en batch': 'N/A (batch único)' },
-            { 'Backend': 'vLLM', 'Tokens/seg': '34', 'ms/token': '29', 'VRAM usada': '41 GB', 'Throughput en batch': '250+ tok/s (continuo)' },
+            {"Aspecto": "Uso principal", "llama.cpp": "Inferencia local flexible", "Ollama": "Uso local sencillo", "vLLM": "Atender muchas peticiones"},
+            {"Aspecto": "Instalación", "llama.cpp": "Gestor de paquetes o binario", "Ollama": "Instalador o script", "vLLM": "Paquete de Python"},
+            {"Aspecto": "Formato de modelo", "llama.cpp": "GGUF", "Ollama": "Biblioteca Ollama, importa GGUF", "vLLM": "Hugging Face; GGUF con plugin"},
+            {"Aspecto": "Peticiones paralelas", "llama.cpp": "Sí, slots del servidor", "Ollama": "Sí, configurable", "vLLM": "Sí, batching continuo"},
+            {"Aspecto": "Varias GPU", "llama.cpp": "Sí, modos de reparto", "Ollama": "Sí, reparte modelos grandes", "vLLM": "Sí"},
+            {"Aspecto": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "Con el plugin vLLM-Metal"},
+            {"Aspecto": "Windows", "llama.cpp": "Sí", "Ollama": "Sí", "vLLM": "Mediante WSL"},
+            {"Aspecto": "Licencia", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['Backend', 'Tokens/seg', 'ms/token', 'VRAM usada', 'Throughput en batch'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-es.svg',
-          imageCaption: 'Comparativa de velocidad y throughput: llama.cpp 38 tok/s por token único (26ms), Ollama 36 tok/s, vLLM 34 tok/s en solicitud única, pero vLLM 250+ tok/s en batch (10 solicitudes simultáneas).',
         },
-        'speedRTX3060': {
-          title: 'Benchmarks de velocidad — RTX 3060 12 GB',
-          content: 'Medido en RTX 3060 12 GB, Llama 3.1 8B Q4_K_M, solicitud única, abril de 2026:',
-          rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/seg': '52', 'ms/token': '19', 'VRAM usada': '5.2 GB', 'Throughput en batch': 'N/A' },
-            { 'Backend': 'Ollama', 'Tokens/seg': '48', 'ms/token': '21', 'VRAM usada': '5.4 GB', 'Throughput en batch': 'N/A' },
-            { 'Backend': 'vLLM', 'Tokens/seg': '45', 'ms/token': '22', 'VRAM usada': '6.1 GB', 'Throughput en batch': '180 tok/s (batch=8)' },
-          ],
-          columns: ['Backend', 'Tokens/seg', 'ms/token', 'VRAM usada', 'Throughput en batch'],
-        },
-        'features': {
-          id: 'features',
-          title: 'Tabla comparativa de características',
-          content: '**llama.cpp: mejor cuantización y velocidad bruta. Ollama: instalación más simple. vLLM: mejor batching para producción.**',
-          rows: [
-            { 'Característica': 'Tiempo de instalación', 'llama.cpp': '30 min (compilar)', 'Ollama': '5 min (un comando)', 'vLLM': '15 min (pip install)' },
-            { 'Característica': 'API compatible con OpenAI', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (nativa)', 'vLLM': '✅ (nativa)' },
-            { 'Característica': 'Formato del modelo', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { 'Característica': 'Soporte GPU', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'Solo CUDA' },
-            { 'Característica': 'Batching', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ continuo' },
-            { 'Característica': 'Multi-GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ tensor parallel' },
-            { 'Característica': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { 'Característica': 'Interfaz de chat', 'llama.cpp': '❌ (solo servidor)', 'Ollama': '❌ (requiere Open WebUI)', 'vLLM': '❌ (solo API)' },
-            { 'Característica': 'Licencia', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['Característica', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': {
-          id: 'batching',
-          title: 'Batching y throughput',
-          content: '**vLLM procesa 32+ solicitudes en paralelo; llama.cpp y Ollama procesan una a la vez.** Aquí es donde vLLM domina:',
+        speed: {
+          id: "speed",
+          title: "¿Es Ollama más lento que llama.cpp, y vLLM más rápido?",
+          content: "**No hay un porcentaje fijo: la velocidad depende del modelo, la cuantización, la longitud de contexto, el hardware, la versión y el número de peticiones simultáneas.** No hemos medido los tres entre sí, así que no damos cifras de tokens por segundo. Para compararlos con justicia:",
           items: [
-            '**llama.cpp:** Sin batching nativo. Una solicitud a la vez. Latencia: 27ms/token. Throughput: 36 tok/s.',
-            '**Ollama:** Solo batch único. No puede procesar 2+ solicitudes en paralelo. Mismo throughput que llama.cpp.',
-            '**vLLM:** Batching continuo nativo (gestiona dinámicamente solicitudes simultáneas). Procesa 32 solicitudes simultáneamente. Throughput: 250+ tok/s en el mismo RTX 4090.',
-            'La ventaja de vLLM se multiplica con usuarios simultáneos. Para servidores API con 10+ usuarios: vLLM es obligatorio.',
+            "Usa el mismo modelo con la misma precisión y la misma longitud de contexto.",
+            "Comprueba que el modelo esté entero en la GPU en cada herramienta.",
+            "Mide por separado una sola petición y varias en paralelo; el orden puede cambiar.",
+            "Usa `ollama run <model> --verbose` para Ollama, `llama-bench` para llama.cpp y `vllm bench serve` para vLLM. Miden de forma distinta, así que para una comparación directa envía las mismas peticiones a cada servidor API y cronometra.",
           ],
         },
-        'setup': {
-          id: 'setup',
-          title: 'Complejidad de instalación',
-          content: [
-            '**Ollama es el más simple (5 min); vLLM requiere Python (15 min); llama.cpp requiere compilación (30 min).** Aquí el resumen:',
-            '',
-            '**llama.cpp:** Compilar desde el código fuente o descargar un binario. Gestión manual de archivos de modelo. 30 min de instalación.',
-            '**Ollama:** `brew install ollama` o descargar el instalador. `ollama run llama3.2`. 5 min de instalación.',
-            '**vLLM:** `pip install vllm`, luego `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. 15 min de instalación (Python + dependencias).',
-            'Ganador en simplicidad: **Ollama**.',
-          ],
-          image: '/images/mac-vs-windows-vs-linux-local-llm-setup-complexity-es.svg',
-          imageCaption: 'Tiempo de instalación de LLM local por sistema operativo: macOS tarda 6 minutos sin comandos de terminal; Windows tarda 15–20 minutos con interfaz gráfica; Linux Ubuntu requiere 40–70 minutos incluyendo la instalación de CUDA.',
-        },
-        'api': {
-          id: 'api',
-          title: 'Compatibilidad con API',
-          content: [
-            '**Los tres ahora soportan APIs compatibles con OpenAI; Ollama y vLLM son los más sencillos.**',
-            '',
-            '**llama.cpp:** API compatible con OpenAI (mediante `llama-server`, añadido a finales de 2024). Funciona con extensiones de IDE.',
-            '**Ollama:** API compatible con OpenAI (mediante `ollama serve` + biblioteca cliente). Funciona con la mayoría de extensiones de IDE.',
-            '**vLLM:** API compatible con OpenAI (endpoint nativo `/v1/chat/completions`). Mayor compatibilidad.',
-            'Para integración con IDE (VS Code, Cursor): Ollama o vLLM. Omite llama.cpp.',
-          ],
-        },
-        'when': {
-          id: 'when',
-          title: '¿Cuándo usar cada uno?',
-          content: [
-            '**llama.cpp:** Dependencias mínimas, velocidad bruta. Úsalo si estás construyendo un motor de inferencia personalizado. Ideal para Mac (aceleración Metal).',
-            '**Ollama:** Simplicidad todo-en-uno. Úsalo para interfaz de chat y uso personal. Funciona en Mac, Linux, Windows.',
-            '**vLLM:** Servidor API en producción. Úsalo para despliegues multi-usuario y requisitos de alto throughput. **Requiere NVIDIA CUDA — no funciona en Apple Silicon (M1/M2/M3/M4).**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-es.svg',
-          imageCaption: 'Matriz de selección de backend: Ollama ideal para chat personal (1 usuario). llama.cpp para inferencia personalizada. vLLM es la única opción para API en producción con 10+ usuarios simultáneos. Los tres producen salidas de modelo idénticas.',
-        },
-        'mistakes': {
-          id: 'mistakes',
-          title: 'Errores comunes al elegir un backend de inferencia',
+        batching: {
+          id: "batching",
+          title: "Los tres atienden varias peticiones a la vez",
+          content: "**La diferencia está en el enfoque del diseño, no en tener o no la función.**",
           items: [
-            '**Error: Asumir que llama.cpp siempre es el más rápido.** Esto solo es válido para la latencia por token único. vLLM gana en throughput para solicitudes en batch (7× más rápido con 10+ usuarios simultáneos).',
-            '**Error: Descartar Ollama por ser lento.** Ollama es solo 5–10% más lento que llama.cpp puro — una diferencia insignificante para chat interactivo donde 34 tok/s se siente instantáneo.',
-            '**Error: Creer que debes elegir un solo backend.** Puedes ejecutar los tres simultáneamente en puertos diferentes. Usa Ollama para chat personal, vLLM para tu servidor API.',
-            '**Error: Usar vLLM para chat de un solo usuario.** La ventaja de vLLM es el batching. Para chat interactivo de un solo usuario, la configuración más simple de Ollama gana.',
+            "**vLLM:** batching continuo de las peticiones entrantes, prellenado por fragmentos y caché de prefijos. Es el diseñado para muchos usuarios.",
+            "**llama.cpp:** el servidor admite decodificación paralela para varios usuarios. El batching continuo viene activado; `--parallel` fija el número de slots.",
+            "**Ollama:** `OLLAMA_NUM_PARALLEL` fija cuántas peticiones procesa un modelo a la vez. Fuera de MLX en hardware Apple el valor por defecto es 1, y más slots requieren más memoria.",
           ],
         },
-        'regionalContext': {
-          title: 'Contexto regional y residencia de datos',
-          content: [
-            '**UE/RGPD:** Los tres backends se ejecutan completamente on-premises. Ningún dato sale de tu infraestructura, lo que satisface el Artículo 28 del RGPD (no se necesita acuerdo de procesamiento de datos). Recomendado para cargas de trabajo financieras, sanitarias y legales en la UE.',
-            '**Latinoamérica (LGPD Brasil / Leyes locales):** La inferencia local mantiene los datos dentro de tu infraestructura, cumpliendo con las regulaciones de privacidad de datos locales como la LGPD brasileña y las leyes de protección de datos equivalentes en México, Argentina y Colombia.',
-            '**España (LOPDGDD / AEPD):** La inferencia on-premises satisface los requisitos de la Ley Orgánica de Protección de Datos y Garantía de los Derechos Digitales para el tratamiento de datos personales sensibles. llama.cpp y Ollama son las opciones preferidas para PYMEs.',
+        hardware: {
+          id: "hardware",
+          title: "El hardware y el sistema operativo pesan mucho",
+          content: "**llama.cpp y Ollama funcionan en macOS, Windows y Linux; vLLM está hecho para Linux.**",
+          items: [
+            "**llama.cpp:** entre sus backends están Metal, CUDA y Vulkan. Varias GPU pueden repartirse un modelo con `--split-mode`.",
+            "**Ollama:** admite GPU NVIDIA y AMD, Apple Metal y Vulkan. Un modelo que no cabe en una GPU se reparte entre todas las disponibles.",
+            "**vLLM:** admite GPU NVIDIA, AMD e Intel y también CPU. Apple Silicon funciona con el plugin comunitario vLLM-Metal. En Windows, usa WSL.",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'Preguntas frecuentes',
+        setup: {
+          id: "setup",
+          title: "Ollama es el que requiere menos pasos",
+          content: "**Cumplidos los requisitos, cada herramienta arranca con uno o dos comandos.** El bloque de código muestra una forma para cada una; vLLM necesita Linux y Python 3.11 a 3.14.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "Los tres ofrecen una API compatible con OpenAI",
+          content: "**Un programa escrito para la API de OpenAI suele poder apuntar a cualquiera de ellos cambiando la URL base.** No todos los servidores cubren todas las funciones de OpenAI.",
+          items: [
+            "**llama.cpp:** el proyecto no promete compatibilidad completa, pero indica que basta para muchas aplicaciones.",
+            "**Ollama:** URL base `http://localhost:11434/v1/`.",
+            "**vLLM:** servidor compatible con OpenAI, también con la API Anthropic Messages.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "¿Cuál deberías usar?",
+          items: [
+            "**Chatear o programar en local con poca configuración:** Ollama.",
+            "**Ajustar capas, reparto y opciones del servidor, o usar hardware poco común:** llama.cpp.",
+            "**Dar servicio a un equipo o una aplicación con muchos usuarios simultáneos en Linux:** vLLM.",
+            "**Usas un Mac:** empieza con Ollama o llama.cpp.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "Errores comunes al elegir",
+          items: [
+            "**Pensar que llama.cpp y Ollama solo admiten una petición a la vez.** Ambos admiten peticiones paralelas.",
+            "**Pensar que vLLM necesita una tarjeta NVIDIA.** También admite GPU AMD e Intel y CPU.",
+            "**Comparar velocidad con cuantizaciones distintas.** Un archivo GGUF y un checkpoint de Hugging Face no tienen por qué tener la misma precisión.",
+            "**Esperar respuestas idénticas.** Formatos, valores por defecto y parámetros de muestreo distintos pueden cambiar la salida.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "Preguntas frecuentes",
           faqs: [
-            { q: '¿Cuál debo usar como principiante?', a: 'Ollama. Un comando, descarga automática de modelos, interfaz sencilla.' },
-            { q: '¿Cuál es el más rápido?', a: 'Para solicitud única: llama.cpp (~3% más rápido que Ollama). Para 10 solicitudes simultáneas: vLLM (~7× más rápido).' },
-            { q: '¿Puedo usar llama.cpp en lugar de Ollama?', a: 'Sí, pero requiere más configuración. La mejora de velocidad es insignificante (3–5%) para la mayoría de usuarios.' },
-            { q: '¿vLLM está listo para producción?', a: 'Sí. Se usa en despliegues reales. Curva de aprendizaje más pronunciada, pero vale la pena para alto throughput.' },
-            { q: '¿Puedo cambiar de backend sin reentrenar?', a: 'llama.cpp y Ollama usan el formato GGUF (intercambiables directamente). vLLM usa SafeTensors y requiere conversión del modelo.' },
-            { q: '¿Qué backend es el más estable?', a: 'Ollama (simple, menos errores). llama.cpp también es estable. vLLM se actualiza frecuentemente (más características, cambios disruptivos ocasionales).' },
-            { q: '¿vLLM funciona en Mac?', a: 'No. vLLM requiere NVIDIA CUDA. Para Mac, usa llama.cpp u Ollama con aceleración Metal.' },
-            { q: '¿Cuál es más rápido: llama.cpp, Ollama o vLLM?', a: 'Para solicitudes únicas: llama.cpp (38 tok/s en RTX 4090). Para usuarios simultáneos: vLLM (250+ tok/s con batching continuo, 5–7× más rápido). Ollama es 5–10% más lento que llama.cpp pero más simple de configurar.' },
-            { q: '¿Cuál de llama.cpp, Ollama o vLLM es el más rápido?', a: 'Para una sola solicitud: llama.cpp es aproximadamente 3% más rápido que Ollama (36 vs 34 tok/s en RTX 4090). Para 10 solicitudes simultáneas: vLLM es aproximadamente 7× más rápido gracias al batching nativo (250+ tok/s vs 34 tok/s).' },
-            { q: '¿vLLM funciona en Mac con Apple Silicon?', a: 'No. vLLM requiere NVIDIA CUDA y no es compatible con Apple Silicon (M1/M2/M3/M4). Para Mac, usa llama.cpp con aceleración Metal o Ollama (que usa llama.cpp internamente).' },
-            { q: '¿Cómo se compara Ollama con llama.cpp en velocidad de tokens en 2026?', a: 'Ollama alcanza 34–48 tokens/seg (RTX 4090), mientras que llama.cpp llega a 36–52 tokens/seg. Ollama es 5–10% más lento por la sobrecarga de abstracción, pero la diferencia es insignificante para chat interactivo. Ollama cambia 5% de velocidad por un 95% menos de tiempo de configuración.' },
-            { q: '¿Cuáles son los benchmarks de rendimiento de Ollama vs vLLM vs llama.cpp?', a: 'Benchmarks de solicitud única (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Throughput en batch (10 solicitudes simultáneas): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM domina para producción; llama.cpp y Ollama son equivalentes para un solo usuario.' },
+            { q: "¿Es Ollama más lento que llama.cpp?", a: "No en una cantidad fija. Depende de la versión, los ajustes, el modelo y el hardware. Ollama elige muchos ajustes por ti, así que compara con el mismo modelo, precisión y contexto." },
+            { q: "¿Es vLLM más rápido que llama.cpp?", a: "vLLM está diseñado para dar rendimiento con muchas peticiones simultáneas. Con un solo usuario el resultado depende del hardware y del modelo, y no lo hemos medido." },
+            { q: "¿Cuál conviene a un principiante?", a: "Ollama, porque un solo comando descarga y ejecuta un modelo." },
+            { q: "¿Funciona vLLM en un Mac?", a: "En Apple Silicon sí, con el plugin vLLM-Metal que mantiene la comunidad. También existe una versión para CPU." },
+            { q: "¿Puede vLLM cargar archivos GGUF?", a: "Sí, con el plugin GGUF aparte. La documentación de vLLM califica ese soporte de muy experimental y poco optimizado." },
+            { q: "¿Puedo ejecutar los tres en una misma máquina?", a: "Sí, en puertos distintos, si hay memoria suficiente para los modelos cargados." },
           ],
         },
-        'relatedReading': {
-          title: 'Lecturas relacionadas',
+        relatedReading: {
+          title: "Lecturas relacionadas",
           items: [
-            '[Ollama vs LM Studio: ¿Cuál deberías elegir?](/es/local-llms/ollama-vs-lm-studio) — Comparativa lado a lado de las dos interfaces de LLM local más populares',
-            '[El mejor stack de LLM local por caso de uso (2026)](/es/local-llms/best-local-llm-stack-use-case) — Combinaciones recomendadas para chat, programación y servidores API',
-            '[Text Generation WebUI vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — Comparativa más profunda que incluye frontends al estilo AUTOMATIC1111',
-            '[Mejores frontends de LLM local (2026)](/es/local-llms/best-local-llm-frontends) — OpenWebUI, Chatbot UI y 8 opciones más clasificadas',
-            '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) — Guía de configuración en 2 minutos para macOS, Windows y Linux',
-            '[Guía de API compatible con OpenAI para LLM local](/es/local-llms/local-llm-openai-compatible-api) — Reemplazo directo de la API de OpenAI con modelos locales',
-            '[Xinference: Llama, Qwen y ChatGLM localmente](/es/local-llms/xinference-llama-qwen-chatglm-mistral) -- Despliega modelos open-source con Xinference.',
+            "[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)",
+            "[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama)",
+            "[API local compatible con OpenAI](/es/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: 'Fuentes',
+        sources: {
+          title: "Fuentes",
           items: [
-            '[llama.cpp GitHub — repositorio oficial y benchmarks](https://github.com/ggerganov/llama.cpp)',
-            '[Documentación de Ollama — instalación, modelos, referencia de API](https://ollama.com/docs)',
-            '[Documentación y benchmarks de vLLM — batching continuo y comparativa de throughput](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[Issues de GitHub de vLLM — benchmarks de la comunidad y discusiones de rendimiento](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     ar: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-02-26',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      title: '⁨llama.cpp⁩ مقابل ⁨Ollama⁩ مقابل ⁨vLLM 2026⁩: السرعة والـ ⁨Batching⁩ ومعايير ⁨GPU⁩',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ar.webp',
-      seoTitle: '⁨llama.cpp⁩ مقابل ⁨Ollama⁩ مقابل ⁨vLLM⁩: المقارنة ⁨2026⁩',
-      intro: '**llama.cpp هو الأسرع لكل token على النماذج الصغيرة؛ و Ollama هو الأبسط؛ و vLLM هو الأفضل للإنتاجية والـ batching.** اختر حسب حالة استخدامك: محادثة عادية ← Ollama؛ سرعة لمستخدم واحد ← llama.cpp؛ متعدد المستخدمين/batching ← vLLM. تشغّل الثلاثة النماذج نفسها وتنتج مخرجات متطابقة — وتختلف فقط في السرعة والإنتاجية.',
-      metaDescription: '⁨llama.cpp⁩ يُنجز ⁨38 tok/s⁩ (الأسرع لمستخدم واحد)؛ ⁨vLLM⁩ يصل إلى ⁨250+ tok/s⁩ في الدُّفعة؛ ⁨Ollama⁩ إعداد في ⁨5⁩ دقائق. معايير ⁨RTX 4090 2026⁩.',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ar.webp",
+      title: "llama.cpp وOllama وvLLM في 2026: السرعة ومعالجات GPU",
+      seoTitle: "llama.cpp وOllama وvLLM في 2026: السرعة ومعالجات GPU",
+      intro: "تشغّل llama.cpp وOllama وvLLM نماذج لغوية مفتوحة الأوزان على جهازك، وتوفر جميعها واجهة API متوافقة مع OpenAI. تختلف في مقدار الإعداد المطلوب منك وفي الغرض الذي صُمم له كل منها. تستند هذه المقارنة إلى التوثيق الرسمي لكل مشروع، ولم تُجرِ PromptQuorum اختبارات سرعة.",
+      metaDescription: "مقارنة llama.cpp وOllama وvLLM: هل Ollama أبطأ؟ أيها يخدم عدة مستخدمين، وأيها يعمل على Mac أو Windows أو AMD، وكيف تشغّل خادم API لكل منها.",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**llama.cpp هو الأسرع لكل token على النماذج الصغيرة؛ و Ollama هو الأبسط؛ و vLLM هو الأفضل للإنتاجية والـ batching. اختر حسب حالة استخدامك: محادثة عادية ← Ollama؛ سرعة لمستخدم واحد ← llama.cpp؛ متعدد المستخدمين/batching ← vLLM.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**اختر Ollama لأقصر طريق إلى نموذج يعمل، وllama.cpp إذا أردت التحكم في كل إعداد، وvLLM عندما يتعين على خادم واحد الرد على طلبات كثيرة معًا. وتدعم الأدوات الثلاث الطلبات المتوازية.**",
       audience: 'المطورون الملمّون بـ Ollama أو LM Studio الذين يحسّنون مسارات عمل نماذج LLM المحلية',
-      readTime: '9 دقائق للقراءة',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLM Backend',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#tldr' },
-        { label: 'معايير السرعة', anchor: '#speed' },
-        { label: 'جدول مقارنة الميزات', anchor: '#features' },
-        { label: 'الـ Batching والإنتاجية', anchor: '#batching' },
-        { label: 'تعقيد التثبيت', anchor: '#setup' },
-        { label: 'التوافق مع API', anchor: '#api' },
-        { label: 'متى تستخدم كلًا منها', anchor: '#when' },
-        { label: 'أخطاء شائعة', anchor: '#mistakes' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-      ],
+      readTime: '5 دقائق للقراءة',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp مقابل Ollama مقابل vLLM 2026: السرعة والـ Batching ومعايير GPU',
-        'description': 'llama.cpp: 38 tok/s لكل token (الأسرع). Ollama: 5 دقائق إعداد (الأبسط). vLLM: 250+ tok/s في الدفعة (أعلى إنتاجية). معايير RTX 4090. أبريل 2026.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'llama.cpp' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'vLLM' },
-        ],
-        'mentions': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp وOllama وvLLM في 2026: السرعة ومعالجات GPU",
+        "description": "مقارنة llama.cpp وOllama وvLLM: هل Ollama أبطأ؟ أيها يخدم عدة مستخدمين، وأيها يعمل على Mac أو Windows أو AMD، وكيف تشغّل خادم API لكل منها.",
+        "url": "https://www.promptquorum.com/ar/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "ar"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'أيها يجب أن أستخدم كمبتدئ؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. أمر واحد، تنزيل تلقائي للنماذج، واجهة بسيطة.',
-            },
+            "@type": "Question",
+            "name": "هل Ollama أبطأ من llama.cpp؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ليس بمقدار ثابت، فالأمر يعتمد على الإصدار والإعدادات والنموذج والعتاد. يختار Ollama كثيرًا من الإعدادات نيابة عنك، فقارن بالنموذج والدقة وطول السياق نفسها."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'أيها الأسرع؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'لطلب فردي: llama.cpp (~3% أسرع من Ollama). ولـ 10 طلبات متزامنة: vLLM (~7× أسرع).',
-            },
+            "@type": "Question",
+            "name": "هل vLLM أسرع من llama.cpp؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "صُمم vLLM للإنتاجية العالية مع طلبات متزامنة كثيرة. أما مع مستخدم واحد فتتوقف النتيجة على العتاد والنموذج، ولم نقِسها."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل يمكنني استخدام llama.cpp بدلًا من Ollama؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم، لكنه يتطلب إعدادًا أكثر. تحسين السرعة غير مؤثر (3–5%) لمعظم المستخدمين.',
-            },
+            "@type": "Question",
+            "name": "أيها يناسب المبتدئ؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama، لأن أمرًا واحدًا ينزّل النموذج ويشغّله."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل vLLM جاهز للإنتاج؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم. يُستخدم في عمليات نشر حقيقية. منحنى تعلّم أكثر حدّة، لكنه يستحق ذلك للإنتاجية العالية.',
-            },
+            "@type": "Question",
+            "name": "هل يعمل vLLM على Mac؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم على Apple Silicon عبر الإضافة vLLM-Metal التي يرعاها المجتمع. وتوجد أيضًا نسخة للمعالج المركزي."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل يمكنني تغيير الخلفية دون إعادة تدريب؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'يستخدم llama.cpp و Ollama صيغة GGUF (قابلان للتبديل مباشرةً). ويستخدم vLLM صيغة SafeTensors ويتطلب تحويل النموذج.',
-            },
+            "@type": "Question",
+            "name": "هل يستطيع vLLM تحميل ملفات GGUF؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم باستخدام إضافة GGUF المنفصلة. ويصف توثيق vLLM هذا الدعم بأنه تجريبي للغاية وغير محسّن بالقدر الكافي."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'أي خلفية أكثر استقرارًا؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama (بسيط، أخطاء أقل). و llama.cpp مستقر أيضًا. ويُحدَّث vLLM كثيرًا (ميزات أكثر، تغييرات معطِّلة عرضية).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل يعمل vLLM على Mac؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'لا. يتطلب vLLM NVIDIA CUDA. لـ Mac، استخدم llama.cpp أو Ollama مع تسريع Metal.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'أيها أسرع: llama.cpp أم Ollama أم vLLM؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'للطلبات الفردية: llama.cpp (38 tok/s على RTX 4090). وللمستخدمين المتزامنين: vLLM (250+ tok/s مع batching مستمر، أسرع بـ 5–7×). و Ollama أبطأ بـ 5–10% من llama.cpp لكنه أبسط في الإعداد.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'أي من llama.cpp أو Ollama أو vLLM هو الأسرع؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'لطلب واحد: llama.cpp أسرع بنحو 3% من Ollama (36 مقابل 34 tok/s على RTX 4090). ولـ 10 طلبات متزامنة: vLLM أسرع بنحو 7× بفضل الـ batching الأصلي (250+ tok/s مقابل 34 tok/s).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كيف يُقارن Ollama بـ llama.cpp في سرعة الـ tokens في 2026؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'يبلغ Ollama 34–48 token/ثانية (RTX 4090)، بينما يصل llama.cpp إلى 36–52 token/ثانية. و Ollama أبطأ بـ 5–10% بسبب عبء التجريد، لكن الفرق غير مؤثر للمحادثة التفاعلية. يقايض Ollama 5% من السرعة بـ 95% أقل من وقت الإعداد.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ما معايير أداء Ollama مقابل vLLM مقابل llama.cpp؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'معايير الطلب الفردي (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s، Ollama 36 tok/s، vLLM 34 tok/s. إنتاجية الدفعة (10 طلبات متزامنة): vLLM 250+ tok/s، llama.cpp 36 tok/s، Ollama 36 tok/s. يتفوق vLLM للإنتاج؛ و llama.cpp و Ollama متكافئان لمستخدم واحد.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "هل يمكنني تشغيل الثلاثة على جهاز واحد؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم على منافذ مختلفة، إذا كانت الذاكرة تكفي للنماذج المحمّلة."
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp مقابل Ollama مقابل vLLM: مقارنة الميزات',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'خلفية استدلال مُترجمة من المصدر. أدنى زمن استجابة لكل token (38 tok/s على RTX 4090). إدارة يدوية لنماذج GGUF. API متوافق مع OpenAI عبر llama-server. أفضل دعم تكميم. دون batching أصلي.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': 'تثبيت بأمر واحد، تنزيل تلقائي للنماذج. 36 tok/s. API متوافق مع OpenAI. دفعة واحدة فقط. مثالي للمبتدئين والمحادثة التفاعلية.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'تثبيت بـ pip install. إنتاجية دفعة 250+ tok/s. API أصلي لـ OpenAI. دعم متعدد GPU. مثالي لخوادم API الإنتاجية وعمليات النشر متعددة المستخدمين.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: 'تغطي مجموعة الشرائح التالية: مقارنة السرعة llama.cpp مقابل Ollama مقابل vLLM (RTX 4090, Llama 3 70B Q4 — 36 مقابل 34 مقابل 32 tok/s)، جدول مقارنة الميزات (11 ميزة تشمل التوافق مع OpenAI API والـ batching)، مقارنة إنتاجية الدفعة (طلب فردي مقابل 10 متزامنة: 36 tok/s مقابل 250+ tok/s)، تعقيد التثبيت، التوافق مع API و4 أخطاء شائعة عند اختيار الخلفية. حمّل ملف PDF كبطاقة مرجعية لاختيار خلفية LLM المحلية.',
+      toc: [
+        { label: "أهم النقاط", anchor: "#tldr" },
+        { label: "مقارنة مباشرة بين llama.cpp وOllama وvLLM", anchor: "#features" },
+        { label: "هل Ollama أبطأ من llama.cpp، وهل vLLM أسرع؟", anchor: "#speed" },
+        { label: "الأدوات الثلاث تعالج عدة طلبات في الوقت نفسه", anchor: "#batching" },
+        { label: "العتاد ونظام التشغيل يحسمان الكثير", anchor: "#hardware" },
+        { label: "Ollama يحتاج أقل عدد من الخطوات", anchor: "#setup" },
+        { label: "الثلاثة توفر واجهة API متوافقة مع OpenAI", anchor: "#api" },
+        { label: "أيها ينبغي أن تستخدم؟", anchor: "#when" },
+        { label: "أخطاء شائعة عند الاختيار", anchor: "#mistakes" },
+        { label: "الأسئلة الشائعة", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "أهم النقاط",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'يُعد llama.cpp أسرع خلفية من حيث سرعة الرمز الواحد، وOllama الأسهل في الإعداد، بينما يقدّم vLLM أعلى إنتاجية للمستخدمين المتزامنين -- تُشغّل الثلاثة نفس النماذج وتنتج المخرجات نفسها، ويختلف فقط السرعة وتعقيد الإعداد.' },
-            { type: 'plain-terms', text: 'هذه ثلاثة برامج مختلفة لتشغيل نماذج الذكاء الاصطناعي على عتادك الخاص. llama.cpp هو المحرك الخام الأسرع لكنه يحتاج إعدادًا يدويًا. يُغلّفه Ollama في تثبيت بأمر واحد أبطأ قليلاً لكنه أسهل بكثير. صُمم vLLM لخدمة عدد كبير من المستخدمين في آنٍ واحد (مثل روبوت محادثة لشركة) وهو أسرع بكثير عند التعامل مع طلبات متعددة في وقت واحد، رغم أن منحنى تعلّمه أكثر حدة.' },
+            { type: "one-sentence", text: "Ollama هو الأسهل في البدء، وllama.cpp يمنحك التحكم المباشر الأكبر، وvLLM محرك تقديم مصمم لطلبات متزامنة كثيرة." },
+            { type: "plain-terms", text: "الثلاثة برامج تشغّل نموذج ذكاء اصطناعي على حاسوبك أو خادمك. يتولى Ollama معظم الإعداد، ويتيح llama.cpp ضبط التفاصيل، أما vLLM فمصنوع لخادم يستخدمه كثيرون." },
           ],
           items: [
-            '**llama.cpp:** أدنى زمن استجابة لكل token (أقل ms/token). مثالي للمحادثة التفاعلية. اعتماديات قليلة.',
-            '**Ollama:** الأسهل استخدامًا. أمر واحد، تنزيل تلقائي للنماذج. المقايضة: إنتاجية أقل بـ 5–10% من llama.cpp.',
-            '**vLLM:** أعلى إنتاجية (tokens/ثانية) في الطلبات على دفعات. مثالي لخوادم API الإنتاجية. منحنى تعلّم أكثر حدّة.',
-            'محادثة لمستخدم واحد: llama.cpp أو Ollama (سرعة متطابقة تقريبًا).',
-            'API متعدد المستخدمين: vLLM (إنتاجية أعلى بـ 3–5×).',
-            'استخدام عادي: Ollama (تفوز البساطة).',
-            'تنتج الثلاثة مخرجات نموذج متطابقة — وتختلف فقط السرعة والإنتاجية.',
-            'يمكنك تشغيل الثلاثة في آن واحد على الجهاز نفسه (منافذ مختلفة). لا تتعارض.',
+            "**Ollama:** ثبّته ثم نفّذ `ollama run <model>`. تُضبط الطلبات المتوازية عبر `OLLAMA_NUM_PARALLEL`.",
+            "**llama.cpp:** يشغّل الأمر `llama serve` خادمًا متوافقًا مع OpenAI، والتجميع المستمر مفعّل افتراضيًا.",
+            "**vLLM:** الأمر `vllm serve <model>` على Linux، وهو مبني حول التجميع المستمر.",
+            "**Mac:** يستخدم llama.cpp وOllama تقنية Metal، ويحتاج vLLM إلى الإضافة المجتمعية vLLM-Metal.",
+            "**السرعة:** لا يوجد ترتيب واحد. قِس باستخدام نموذجك وعتادك.",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: 'معايير السرعة — RTX 4090 24 GB',
-          content: '**يتصدّر llama.cpp بـ 38 tok/s لكل token فردي؛ ويتفوق vLLM بـ 250+ tok/s في الدفعة.** قُيس على RTX 4090 24 GB، Llama 3.3 70B Q4_K_M، طلب فردي، أبريل 2026:',
+        features: {
+          id: "features",
+          title: "مقارنة مباشرة بين llama.cpp وOllama وvLLM",
+          content: "**أكبر الفروق في التثبيت وصيغة النموذج وأنظمة التشغيل المدعومة.**",
+          columns: ["الميزة", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'الخلفية': 'llama.cpp', 'Tokens/ثانية': '38', 'ms/token': '26', 'VRAM المستخدمة': '39 GB', 'إنتاجية الدفعة': 'N/A (دون batching)' },
-            { 'الخلفية': 'Ollama', 'Tokens/ثانية': '36', 'ms/token': '28', 'VRAM المستخدمة': '39 GB', 'إنتاجية الدفعة': 'N/A (دفعة واحدة)' },
-            { 'الخلفية': 'vLLM', 'Tokens/ثانية': '34', 'ms/token': '29', 'VRAM المستخدمة': '41 GB', 'إنتاجية الدفعة': '250+ tok/s (مستمر)' },
+            {"الميزة": "الغرض الرئيسي", "llama.cpp": "استدلال محلي مرن", "Ollama": "استخدام محلي سهل", "vLLM": "خدمة طلبات كثيرة"},
+            {"الميزة": "التثبيت", "llama.cpp": "مدير حزم أو ملف تنفيذي", "Ollama": "مثبّت أو سكربت", "vLLM": "حزمة Python"},
+            {"الميزة": "صيغة النموذج", "llama.cpp": "GGUF", "Ollama": "مكتبة Ollama واستيراد GGUF", "vLLM": "Hugging Face وGGUF بإضافة"},
+            {"الميزة": "الطلبات المتوازية", "llama.cpp": "نعم، خانات الخادم", "Ollama": "نعم، قابلة للضبط", "vLLM": "نعم، تجميع مستمر"},
+            {"الميزة": "عدة معالجات GPU", "llama.cpp": "نعم، أنماط تقسيم", "Ollama": "نعم، يوزع النماذج الكبيرة", "vLLM": "نعم"},
+            {"الميزة": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "عبر إضافة vLLM-Metal"},
+            {"الميزة": "Windows", "llama.cpp": "نعم", "Ollama": "نعم", "vLLM": "عبر WSL"},
+            {"الميزة": "الترخيص", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['الخلفية', 'Tokens/ثانية', 'ms/token', 'VRAM المستخدمة', 'إنتاجية الدفعة'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-en.svg',
-          imageCaption: 'مقارنة السرعة والإنتاجية: llama.cpp 38 tok/s لكل token فردي (26ms)، Ollama 36 tok/s، vLLM 34 tok/s في طلب فردي، لكن vLLM 250+ tok/s في الدفعة (10 طلبات متزامنة).',
         },
-        'speedRTX3060': {
-          title: 'معايير السرعة — RTX 3060 12 GB',
-          content: 'قُيس على RTX 3060 12 GB، Llama 3.1 8B Q4_K_M، طلب فردي، أبريل 2026:',
-          rows: [
-            { 'الخلفية': 'llama.cpp', 'Tokens/ثانية': '52', 'ms/token': '19', 'VRAM المستخدمة': '5.2 GB', 'إنتاجية الدفعة': 'N/A' },
-            { 'الخلفية': 'Ollama', 'Tokens/ثانية': '48', 'ms/token': '21', 'VRAM المستخدمة': '5.4 GB', 'إنتاجية الدفعة': 'N/A' },
-            { 'الخلفية': 'vLLM', 'Tokens/ثانية': '45', 'ms/token': '22', 'VRAM المستخدمة': '6.1 GB', 'إنتاجية الدفعة': '180 tok/s (batch=8)' },
-          ],
-          columns: ['الخلفية', 'Tokens/ثانية', 'ms/token', 'VRAM المستخدمة', 'إنتاجية الدفعة'],
-        },
-        'features': {
-          id: 'features',
-          title: 'جدول مقارنة الميزات',
-          content: '**llama.cpp: أفضل تكميم وسرعة خام. Ollama: أبسط تثبيت. vLLM: أفضل batching للإنتاج.**',
-          rows: [
-            { 'الميزة': 'وقت التثبيت', 'llama.cpp': '30 دقيقة (ترجمة)', 'Ollama': '5 دقائق (أمر واحد)', 'vLLM': '15 دقيقة (pip install)' },
-            { 'الميزة': 'API متوافق مع OpenAI', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (أصلي)', 'vLLM': '✅ (أصلي)' },
-            { 'الميزة': 'صيغة النموذج', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { 'الميزة': 'دعم GPU', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'CUDA فقط' },
-            { 'الميزة': 'Batching', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ مستمر' },
-            { 'الميزة': 'متعدد GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ tensor parallel' },
-            { 'الميزة': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { 'الميزة': 'واجهة محادثة', 'llama.cpp': '❌ (خادم فقط)', 'Ollama': '❌ (يتطلب Open WebUI)', 'vLLM': '❌ (API فقط)' },
-            { 'الميزة': 'الترخيص', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['الميزة', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': {
-          id: 'batching',
-          title: 'الـ Batching والإنتاجية',
-          content: '**يعالج vLLM 32+ طلبًا على التوازي؛ ويعالج llama.cpp و Ollama طلبًا واحدًا في كل مرة.** هنا يتفوق vLLM:',
+        speed: {
+          id: "speed",
+          title: "هل Ollama أبطأ من llama.cpp، وهل vLLM أسرع؟",
+          content: "**لا توجد نسبة ثابتة: تعتمد السرعة على النموذج والتكميم وطول السياق والعتاد والإصدار وعدد الطلبات المتزامنة.** لم نقِس الأدوات الثلاث مقابل بعضها، لذلك لا نذكر أرقامًا بالرموز في الثانية. للمقارنة العادلة:",
           items: [
-            '**llama.cpp:** دون batching أصلي. طلب واحد في كل مرة. زمن الاستجابة: 27ms/token. الإنتاجية: 36 tok/s.',
-            '**Ollama:** دفعة واحدة فقط. لا يستطيع معالجة 2+ طلب على التوازي. إنتاجية مماثلة لـ llama.cpp.',
-            '**vLLM:** batching مستمر أصلي (يدير الطلبات المتزامنة ديناميكيًا). يعالج 32 طلبًا في آن واحد. الإنتاجية: 250+ tok/s على RTX 4090 نفسه.',
-            'تتضاعف ميزة vLLM مع المستخدمين المتزامنين. ولخوادم API بـ 10+ مستخدمين: vLLM إلزامي.',
+            "استخدم النموذج نفسه بالدقة نفسها وطول السياق نفسه.",
+            "تأكد من أن النموذج بأكمله على GPU في كل أداة.",
+            "قِس طلبًا واحدًا وعدة طلبات متوازية كلًا على حدة، فقد يتغير الترتيب.",
+            "استخدم `ollama run <model> --verbose` مع Ollama و`llama-bench` مع llama.cpp و`vllm bench serve` مع vLLM. تقيس هذه الأدوات بطرق مختلفة، فللمقارنة المباشرة أرسل الطلبات نفسها إلى كل خادم API وقِس الزمن.",
           ],
         },
-        'setup': {
-          id: 'setup',
-          title: 'تعقيد التثبيت',
-          content: [
-            '**Ollama هو الأبسط (5 دقائق)؛ و vLLM يتطلب Python (15 دقيقة)؛ و llama.cpp يتطلب ترجمة (30 دقيقة).** إليك الملخص:',
-            '',
-            '**llama.cpp:** ترجمة من المصدر أو تنزيل ثنائي. إدارة يدوية لملفات النموذج. 30 دقيقة تثبيت.',
-            '**Ollama:** `brew install ollama` أو تنزيل المثبّت. `ollama run llama3.2`. 5 دقائق تثبيت.',
-            '**vLLM:** `pip install vllm`، ثم `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. 15 دقيقة تثبيت (Python + اعتماديات).',
-            'الفائز في البساطة: **Ollama**.',
-          ],
-          image: '/images/mac-vs-windows-vs-linux-local-llm-setup-complexity-en.svg',
-          imageCaption: 'وقت تثبيت LLM المحلي حسب نظام التشغيل: يستغرق macOS 6 دقائق دون أوامر طرفية؛ ويستغرق Windows 15–20 دقيقة بواجهة رسومية؛ ويتطلب Linux Ubuntu 40–70 دقيقة بما في ذلك تثبيت CUDA.',
-        },
-        'api': {
-          id: 'api',
-          title: 'التوافق مع API',
-          content: [
-            '**يدعم الثلاثة الآن واجهات API متوافقة مع OpenAI؛ و Ollama و vLLM هما الأبسط.**',
-            '',
-            '**llama.cpp:** API متوافق مع OpenAI (عبر `llama-server`، أُضيف أواخر 2024). يعمل مع إضافات IDE.',
-            '**Ollama:** API متوافق مع OpenAI (عبر `ollama serve` + مكتبة عميل). يعمل مع معظم إضافات IDE.',
-            '**vLLM:** API متوافق مع OpenAI (نقطة `/v1/chat/completions` الأصلية). أعلى توافق.',
-            'للتكامل مع IDE (VS Code, Cursor): Ollama أو vLLM. تجاوز llama.cpp.',
-          ],
-        },
-        'when': {
-          id: 'when',
-          title: 'متى تستخدم كلًا منها؟',
-          content: [
-            '**llama.cpp:** اعتماديات قليلة وسرعة خام. استخدمه إذا كنت تبني محرك استدلال مخصصًا. مثالي لـ Mac (تسريع Metal).',
-            '**Ollama:** بساطة الكل في واحد. استخدمه لواجهة المحادثة والاستخدام الشخصي. يعمل على Mac و Linux و Windows.',
-            '**vLLM:** خادم API إنتاجي. استخدمه لعمليات النشر متعددة المستخدمين ومتطلبات الإنتاجية العالية. **يتطلب NVIDIA CUDA — لا يعمل على Apple Silicon (M1/M2/M3/M4).**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-en.svg',
-          imageCaption: 'مصفوفة اختيار الخلفية: Ollama مثالي للمحادثة الشخصية (مستخدم واحد). llama.cpp للاستدلال المخصص. vLLM الخيار الوحيد لـ API الإنتاجي بـ 10+ مستخدمين متزامنين. تنتج الثلاثة مخرجات نموذج متطابقة.',
-        },
-        'mistakes': {
-          id: 'mistakes',
-          title: 'أخطاء شائعة عند اختيار خلفية استدلال',
+        batching: {
+          id: "batching",
+          title: "الأدوات الثلاث تعالج عدة طلبات في الوقت نفسه",
+          content: "**الفرق في تركيز التصميم، لا في وجود الميزة أو غيابها.**",
           items: [
-            '**خطأ: افتراض أن llama.cpp هو الأسرع دائمًا.** هذا صحيح فقط لزمن الاستجابة لكل token فردي. يفوز vLLM في الإنتاجية للطلبات على دفعات (أسرع بـ 7× مع 10+ مستخدمين متزامنين).',
-            '**خطأ: استبعاد Ollama لأنه بطيء.** Ollama أبطأ بـ 5–10% فقط من llama.cpp الخالص — فرق غير مؤثر للمحادثة التفاعلية حيث تبدو 34 tok/s فورية.',
-            '**خطأ: الاعتقاد بأن عليك اختيار خلفية واحدة.** يمكنك تشغيل الثلاثة في آن واحد على منافذ مختلفة. استخدم Ollama للمحادثة الشخصية و vLLM لخادم API لديك.',
-            '**خطأ: استخدام vLLM لمحادثة مستخدم واحد.** ميزة vLLM هي الـ batching. وللمحادثة التفاعلية لمستخدم واحد، يفوز إعداد Ollama الأبسط.',
+            "**vLLM:** تجميع مستمر للطلبات الواردة وتعبئة مسبقة مجزأة وتخزين مؤقت للبادئات. وهو المصمم أساسًا لخدمة عدة مستخدمين.",
+            "**llama.cpp:** يدعم الخادم فك الترميز المتوازي لعدة مستخدمين. التجميع المستمر مفعّل افتراضيًا، ويحدد `--parallel` عدد الخانات.",
+            "**Ollama:** يحدد `OLLAMA_NUM_PARALLEL` عدد الطلبات التي يعالجها النموذج معًا. خارج MLX على عتاد Apple تكون القيمة الافتراضية 1، وزيادة الخانات تحتاج ذاكرة أكبر.",
           ],
         },
-        'regionalContext': {
-          title: 'السياق الإقليمي وإقامة البيانات',
-          content: [
-            '**الاتحاد الأوروبي/GDPR:** تعمل الخلفيات الثلاث بالكامل داخل المقر. لا بيانات تغادر بنيتك التحتية، ما يستوفي المادة 28 من GDPR (لا حاجة لاتفاقية معالجة بيانات). موصى به للأحمال المالية والصحية والقانونية في الاتحاد الأوروبي.',
-            '**دول الخليج (PDPL السعودي / قانون حماية البيانات الإماراتي):** يُبقي الاستدلال المحلي البيانات داخل بنيتك التحتية، ممتثلًا لأنظمة خصوصية البيانات المحلية مثل نظام حماية البيانات الشخصية السعودي وقانون حماية البيانات الاتحادي الإماراتي ومتطلبات سيادة البيانات الخليجية، ويتيح اعتماد نماذج عربية سيادية (Jais, ALLaM, Falcon) محليًا.',
-            '**الصين (قانون أمن البيانات):** يلبّي الاستدلال داخل المقر متطلبات تسجيل CAC ويُبقي البيانات داخل البلد. و llama.cpp و Ollama الخيارات المفضّلة للشركات الصغيرة والمتوسطة.',
+        hardware: {
+          id: "hardware",
+          title: "العتاد ونظام التشغيل يحسمان الكثير",
+          content: "**يعمل llama.cpp وOllama على macOS وWindows وLinux، أما vLLM فمصنوع لنظام Linux.**",
+          items: [
+            "**llama.cpp:** من الواجهات الخلفية Metal وCUDA وVulkan. ويمكن لعدة معالجات GPU تقاسم نموذج باستخدام `--split-mode`.",
+            "**Ollama:** يدعم معالجات NVIDIA وAMD وApple Metal وVulkan. والنموذج الذي لا يتسع له معالج واحد يُوزَّع على كل المعالجات المتاحة.",
+            "**vLLM:** يدعم معالجات NVIDIA وAMD وIntel الرسومية والمعالجات المركزية. ويعمل Apple Silicon عبر الإضافة المجتمعية vLLM-Metal. على Windows استخدم WSL.",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'الأسئلة الشائعة',
+        setup: {
+          id: "setup",
+          title: "Ollama يحتاج أقل عدد من الخطوات",
+          content: "**عند توفر المتطلبات يمكن تشغيل كل أداة بأمر أو أمرين.** يعرض صندوق الشيفرة طريقة لكل منها، ويحتاج vLLM إلى Linux وPython من 3.11 إلى 3.14.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "الثلاثة توفر واجهة API متوافقة مع OpenAI",
+          content: "**يمكن عادةً توجيه برنامج مكتوب لواجهة OpenAI إلى أي منها بتغيير عنوان URL الأساسي.** لا يغطي كل خادم جميع وظائف OpenAI.",
+          items: [
+            "**llama.cpp:** لا يدّعي المشروع توافقًا كاملًا، لكنه يقول إنه يكفي لكثير من التطبيقات.",
+            "**Ollama:** العنوان الأساسي `http://localhost:11434/v1/`.",
+            "**vLLM:** خادم متوافق مع OpenAI، ويوفر أيضًا واجهة Anthropic Messages.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "أيها ينبغي أن تستخدم؟",
+          items: [
+            "**دردشة أو برمجة محلية بإعداد قليل:** Ollama.",
+            "**ضبط الطبقات والتقسيم وخيارات الخادم، أو استخدام عتاد غير شائع:** llama.cpp.",
+            "**خدمة فريق أو تطبيق بمستخدمين متزامنين كثيرين على Linux:** vLLM.",
+            "**تستخدم Mac:** ابدأ بـ Ollama أو llama.cpp.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "أخطاء شائعة عند الاختيار",
+          items: [
+            "**الظن بأن llama.cpp وOllama لا يقبلان إلا طلبًا واحدًا في كل مرة.** كلاهما يدعم الطلبات المتوازية.",
+            "**الظن بأن vLLM يحتاج بطاقة NVIDIA.** فهو يدعم أيضًا معالجات AMD وIntel والمعالجات المركزية.",
+            "**مقارنة السرعة بين تكميمات مختلفة.** ليس بالضرورة أن يكون لملف GGUF ونقطة تحقق Hugging Face الدقة نفسها.",
+            "**توقع إجابات متطابقة.** قد تغيّر الصيغ والإعدادات الافتراضية ومعاملات أخذ العينات الناتج.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "الأسئلة الشائعة",
           faqs: [
-            { q: 'أيها يجب أن أستخدم كمبتدئ؟', a: 'Ollama. أمر واحد، تنزيل تلقائي للنماذج، واجهة بسيطة.' },
-            { q: 'أيها الأسرع؟', a: 'لطلب فردي: llama.cpp (~3% أسرع من Ollama). ولـ 10 طلبات متزامنة: vLLM (~7× أسرع).' },
-            { q: 'هل يمكنني استخدام llama.cpp بدلًا من Ollama؟', a: 'نعم، لكنه يتطلب إعدادًا أكثر. تحسين السرعة غير مؤثر (3–5%) لمعظم المستخدمين.' },
-            { q: 'هل vLLM جاهز للإنتاج؟', a: 'نعم. يُستخدم في عمليات نشر حقيقية. منحنى تعلّم أكثر حدّة، لكنه يستحق ذلك للإنتاجية العالية.' },
-            { q: 'هل يمكنني تغيير الخلفية دون إعادة تدريب؟', a: 'يستخدم llama.cpp و Ollama صيغة GGUF (قابلان للتبديل مباشرةً). ويستخدم vLLM صيغة SafeTensors ويتطلب تحويل النموذج.' },
-            { q: 'أي خلفية أكثر استقرارًا؟', a: 'Ollama (بسيط، أخطاء أقل). و llama.cpp مستقر أيضًا. ويُحدَّث vLLM كثيرًا (ميزات أكثر، تغييرات معطِّلة عرضية).' },
-            { q: 'هل يعمل vLLM على Mac؟', a: 'لا. يتطلب vLLM NVIDIA CUDA. لـ Mac، استخدم llama.cpp أو Ollama مع تسريع Metal.' },
-            { q: 'أيها أسرع: llama.cpp أم Ollama أم vLLM؟', a: 'للطلبات الفردية: llama.cpp (38 tok/s على RTX 4090). وللمستخدمين المتزامنين: vLLM (250+ tok/s مع batching مستمر، أسرع بـ 5–7×). و Ollama أبطأ بـ 5–10% من llama.cpp لكنه أبسط في الإعداد.' },
-            { q: 'أي من llama.cpp أو Ollama أو vLLM هو الأسرع؟', a: 'لطلب واحد: llama.cpp أسرع بنحو 3% من Ollama (36 مقابل 34 tok/s على RTX 4090). ولـ 10 طلبات متزامنة: vLLM أسرع بنحو 7× بفضل الـ batching الأصلي (250+ tok/s مقابل 34 tok/s).' },
-            { q: 'كيف يُقارن Ollama بـ llama.cpp في سرعة الـ tokens في 2026؟', a: 'يبلغ Ollama 34–48 token/ثانية (RTX 4090)، بينما يصل llama.cpp إلى 36–52 token/ثانية. و Ollama أبطأ بـ 5–10% بسبب عبء التجريد، لكن الفرق غير مؤثر للمحادثة التفاعلية. يقايض Ollama 5% من السرعة بـ 95% أقل من وقت الإعداد.' },
-            { q: 'ما معايير أداء Ollama مقابل vLLM مقابل llama.cpp؟', a: 'معايير الطلب الفردي (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s، Ollama 36 tok/s، vLLM 34 tok/s. إنتاجية الدفعة (10 طلبات متزامنة): vLLM 250+ tok/s، llama.cpp 36 tok/s، Ollama 36 tok/s. يتفوق vLLM للإنتاج؛ و llama.cpp و Ollama متكافئان لمستخدم واحد.' },
+            { q: "هل Ollama أبطأ من llama.cpp؟", a: "ليس بمقدار ثابت، فالأمر يعتمد على الإصدار والإعدادات والنموذج والعتاد. يختار Ollama كثيرًا من الإعدادات نيابة عنك، فقارن بالنموذج والدقة وطول السياق نفسها." },
+            { q: "هل vLLM أسرع من llama.cpp؟", a: "صُمم vLLM للإنتاجية العالية مع طلبات متزامنة كثيرة. أما مع مستخدم واحد فتتوقف النتيجة على العتاد والنموذج، ولم نقِسها." },
+            { q: "أيها يناسب المبتدئ؟", a: "Ollama، لأن أمرًا واحدًا ينزّل النموذج ويشغّله." },
+            { q: "هل يعمل vLLM على Mac؟", a: "نعم على Apple Silicon عبر الإضافة vLLM-Metal التي يرعاها المجتمع. وتوجد أيضًا نسخة للمعالج المركزي." },
+            { q: "هل يستطيع vLLM تحميل ملفات GGUF؟", a: "نعم باستخدام إضافة GGUF المنفصلة. ويصف توثيق vLLM هذا الدعم بأنه تجريبي للغاية وغير محسّن بالقدر الكافي." },
+            { q: "هل يمكنني تشغيل الثلاثة على جهاز واحد؟", a: "نعم على منافذ مختلفة، إذا كانت الذاكرة تكفي للنماذج المحمّلة." },
           ],
         },
-        'relatedReading': {
-          title: 'قراءات ذات صلة',
+        relatedReading: {
+          title: "قراءات ذات صلة",
           items: [
-            '[Ollama مقابل LM Studio: أيهما تختار؟](/ar/local-llms/ollama-vs-lm-studio) — مقارنة جنبًا إلى جنب لأشهر واجهتي LLM محلي',
-            '[أفضل حزمة LLM محلي حسب حالة الاستخدام (2026)](/ar/local-llms/best-local-llm-stack-use-case) — تركيبات موصى بها للمحادثة والبرمجة وخوادم API',
-            '[Text Generation WebUI مقابل vLLM مقابل llama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — مقارنة أعمق تشمل واجهات بأسلوب AUTOMATIC1111',
-            '[أفضل واجهات LLM المحلية (2026)](/ar/local-llms/best-local-llm-frontends) — OpenWebUI و Chatbot UI و8 خيارات أخرى مصنّفة',
-            '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — دليل إعداد في دقيقتين لـ macOS و Windows و Linux',
-            '[دليل API متوافق مع OpenAI لـ LLM محلي](/ar/local-llms/local-llm-openai-compatible-api) — بديل مباشر لـ API الخاص بـ OpenAI بنماذج محلية',
-            '[Xinference: تشغيل Llama وQwen وChatGLM محلياً](/ar/local-llms/xinference-llama-qwen-chatglm-mistral) -- نشر النماذج مفتوحة المصدر عبر Xinference.',
+            "[مقارنة Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)",
+            "[طريقة تثبيت Ollama](/ar/local-llms/how-to-install-ollama)",
+            "[واجهة API محلية متوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI وvLLM وllama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: 'المصادر',
+        sources: {
+          title: "المصادر",
           items: [
-            '[llama.cpp GitHub — المستودع الرسمي والمعايير](https://github.com/ggerganov/llama.cpp)',
-            '[توثيق Ollama — التثبيت والنماذج ومرجع API](https://ollama.com/docs)',
-            '[توثيق ومعايير vLLM — batching مستمر ومقارنة إنتاجية](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[مشكلات GitHub لـ vLLM — معايير المجتمع ونقاشات الأداء](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     pt: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-02-26',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      title: 'llama.cpp vs Ollama vs vLLM 2026: Velocidade, Batching e Benchmarks GPU',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-pt.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026: velocidade e benchmarks',
-      intro: '**llama.cpp é o mais rápido por token em modelos pequenos; Ollama é o mais simples; vLLM é o melhor para throughput e batching.** Escolha de acordo com seu caso de uso: chat casual → Ollama; velocidade para um único usuário → llama.cpp; multiusuário/batching → vLLM. Os três executam os mesmos modelos e produzem saídas idênticas — velocidade e throughput diferem.',
-      metaDescription: 'llama.cpp: 38 tok/s (mais rápido). Ollama: setup em 5 min (mais simples). vLLM: 250+ tok/s em batch (maior throughput). Benchmarks RTX 4090. 2026.',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-pt.webp",
+      title: "llama.cpp vs Ollama vs vLLM 2026: velocidade e GPUs",
+      seoTitle: "llama.cpp vs Ollama vs vLLM 2026: velocidade e GPUs",
+      intro: "llama.cpp, Ollama e vLLM rodam modelos de linguagem de pesos abertos no seu próprio hardware e todos oferecem uma API compatível com a OpenAI. Eles diferem no quanto você precisa configurar e no objetivo de cada um. Esta comparação se baseia na documentação oficial dos projetos; a PromptQuorum não fez testes de velocidade.",
+      metaDescription: "llama.cpp, Ollama e vLLM comparados: o Ollama é mais lento? Qual atende muitos usuários, qual roda em Mac, Windows ou AMD e como iniciar cada API.",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-26',
-      leadAnswerBlock: '**llama.cpp é o mais rápido por token em modelos pequenos; Ollama é o mais simples; vLLM é o melhor para throughput e batching. Escolha de acordo com seu caso de uso: chat casual → Ollama; velocidade para um único usuário → llama.cpp; multiusuário/batching → vLLM.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Escolha o Ollama para colocar um modelo no ar pelo caminho mais curto, o llama.cpp se quiser controlar cada ajuste e o vLLM quando um servidor precisa responder a muitas requisições ao mesmo tempo. Os três aceitam requisições paralelas.**",
       audience: 'Desenvolvedores familiarizados com Ollama ou LM Studio que otimizam fluxos de trabalho com LLMs locais',
-      readTime: '9 min de leitura',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLM Backend',
-      toc: [
-        { label: 'Pontos principais', anchor: '#tldr' },
-        { label: 'Benchmarks de velocidade', anchor: '#speed' },
-        { label: 'Tabela comparativa de recursos', anchor: '#features' },
-        { label: 'Batching e throughput', anchor: '#batching' },
-        { label: 'Complexidade de instalação', anchor: '#setup' },
-        { label: 'Compatibilidade com API', anchor: '#api' },
-        { label: 'Quando usar cada um', anchor: '#when' },
-        { label: 'Erros comuns', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
+      readTime: '5 min de leitura',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026: Velocidade, Batching e Benchmarks GPU',
-        'description': 'llama.cpp: 38 tok/s por token (mais rápido). Ollama: 5 min de setup (mais simples). vLLM: 250+ tok/s em batch (maior throughput). Benchmarks RTX 4090. Abril 2026.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'inLanguage': 'pt-BR',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-26',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'Thing', 'name': 'llama.cpp' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp vs Ollama vs vLLM 2026: velocidade e GPUs",
+        "description": "llama.cpp, Ollama e vLLM comparados: o Ollama é mais lento? Qual atende muitos usuários, qual roda em Mac, Windows ou AMD e como iniciar cada API.",
+        "url": "https://www.promptquorum.com/pt/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "pt-BR"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'Qual devo usar como iniciante?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. Um comando, download automático de modelos, interface limpa.',
-            },
+            "@type": "Question",
+            "name": "O Ollama é mais lento que o llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não em um valor fixo. Depende da versão, dos ajustes, do modelo e do hardware. O Ollama escolhe muitos ajustes por você, então compare com o mesmo modelo, precisão e contexto."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Qual é o mais rápido?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Para solicitação única: llama.cpp (~3% mais rápido que Ollama). Para 10 solicitações simultâneas: vLLM (~7× mais rápido).',
-            },
+            "@type": "Question",
+            "name": "O vLLM é mais rápido que o llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O vLLM é projetado para vazão com muitas requisições simultâneas. Com um único usuário o resultado depende do hardware e do modelo, e não o medimos."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Posso usar llama.cpp em vez do Ollama?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sim, mas requer mais configuração. O ganho de velocidade é insignificante (3–5%) para a maioria dos usuários.',
-            },
+            "@type": "Question",
+            "name": "Qual é o melhor para iniciantes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Ollama, porque um único comando baixa e roda um modelo."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'vLLM está pronto para produção?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sim. Usado em deploys reais. Curva de aprendizado mais íngreme, mas vale a pena para alto throughput.',
-            },
+            "@type": "Question",
+            "name": "O vLLM funciona no Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Em Apple Silicon sim, com o plugin vLLM-Metal mantido pela comunidade. Também há uma versão para CPU."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Posso mudar de backend sem retreinar?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp e Ollama usam o formato GGUF (intercambiáveis diretamente). vLLM usa SafeTensors e requer conversão do modelo.',
-            },
+            "@type": "Question",
+            "name": "O vLLM carrega arquivos GGUF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, com o plugin GGUF separado. A documentação do vLLM chama esse suporte de altamente experimental e pouco otimizado."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Qual backend é o mais estável?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama (simples, menos bugs). llama.cpp também é estável. vLLM é atualizado frequentemente (mais recursos, mudanças ocasionais).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM funciona no Mac?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Não. vLLM requer NVIDIA CUDA. Para Mac, use llama.cpp ou Ollama com aceleração Metal.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Qual é mais rápido: llama.cpp, Ollama ou vLLM?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Para solicitações únicas: llama.cpp (38 tok/s na RTX 4090). Para usuários simultâneos: vLLM (250+ tok/s com batching contínuo, 5–7× mais rápido). Ollama é 5–10% mais lento que o llama.cpp, mas mais simples de configurar.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Qual dos três, llama.cpp, Ollama ou vLLM, é o mais rápido?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Para uma única solicitação: llama.cpp é aproximadamente 3% mais rápido que o Ollama (36 vs 34 tok/s na RTX 4090). Para 10 solicitações simultâneas: vLLM é aproximadamente 7× mais rápido devido ao batching nativo (250+ tok/s vs 34 tok/s).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'O vLLM funciona no Mac com Apple Silicon?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Não. O vLLM requer NVIDIA CUDA e não é compatível com Apple Silicon (M1/M2/M3/M4). Para Mac, use o llama.cpp com aceleração Metal ou o Ollama (que usa o llama.cpp internamente).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Como o Ollama se compara ao llama.cpp em velocidade de tokens em 2026?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'O Ollama atinge 34–48 tokens/s (RTX 4090), enquanto o llama.cpp alcança 36–52 tokens/s. O Ollama é 5–10% mais lento devido à sobrecarga de abstração, mas a diferença é insignificante para chat interativo. O Ollama troca 5% de velocidade por um tempo de configuração 95% mais rápido.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quais são os benchmarks de desempenho de Ollama vs vLLM vs llama.cpp?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Benchmarks de solicitação única (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Throughput em batch (10 solicitações simultâneas): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. O vLLM domina para produção; llama.cpp e Ollama são equivalentes para um único usuário.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "Posso rodar os três na mesma máquina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, em portas diferentes, se houver memória suficiente para os modelos carregados."
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs Ollama vs vLLM: Comparativo de recursos',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'Backend de inferência compilado do código-fonte. Menor latência por token (38 tok/s na RTX 4090). Gerenciamento manual de modelos GGUF. API compatível com OpenAI via llama-server. Melhor suporte de quantização. Sem batching nativo.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': 'Instalação em um comando, download automático de modelos. 36 tok/s. API compatível com OpenAI. Apenas batch único. Ideal para iniciantes e chat interativo.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'Instalação via pip install. Throughput em batch de 250+ tok/s. API nativa OpenAI. Suporte multi-GPU. Ideal para servidores API em produção e deploys multiusuário.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: 'O conjunto de slides abaixo cobre: benchmarks de velocidade llama.cpp vs Ollama vs vLLM (RTX 4090, Llama 3 70B Q4 — 36 vs 34 vs 32 tok/s), tabela comparativa de recursos, comparativo de throughput em batch (solicitação única vs 10 simultâneas: 36 tok/s vs 250+ tok/s), complexidade de instalação, compatibilidade com API e 4 erros comuns na seleção de backend. Baixe o PDF como cartão de referência para seleção de backend LLM local.',
+      toc: [
+        { label: "Principais pontos", anchor: "#tldr" },
+        { label: "llama.cpp, Ollama e vLLM lado a lado", anchor: "#features" },
+        { label: "O Ollama é mais lento que o llama.cpp, e o vLLM é mais rápido?", anchor: "#speed" },
+        { label: "Os três atendem várias requisições ao mesmo tempo", anchor: "#batching" },
+        { label: "Hardware e sistema operacional pesam muito", anchor: "#hardware" },
+        { label: "O Ollama é o que exige menos passos", anchor: "#setup" },
+        { label: "Os três oferecem uma API compatível com a OpenAI", anchor: "#api" },
+        { label: "Qual você deve usar?", anchor: "#when" },
+        { label: "Erros comuns na escolha", anchor: "#mistakes" },
+        { label: "Perguntas frequentes", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "Principais pontos",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'O llama.cpp é o backend mais rápido por token, o Ollama é o mais fácil de configurar, e o vLLM oferece o maior throughput para usuários simultâneos -- os três rodam modelos idênticos e produzem a mesma saída, diferindo apenas na velocidade e na complexidade de configuração.' },
-            { type: 'plain-terms', text: 'Esses são três programas diferentes para rodar modelos de IA no seu próprio hardware. O llama.cpp é o motor bruto e mais rápido, mas exige configuração manual. O Ollama o envolve em uma instalação de um único comando, um pouco mais lenta, mas muito mais fácil. O vLLM foi feito para atender muitos usuários ao mesmo tempo (como um chatbot corporativo) e é muito mais rápido ao lidar com várias solicitações simultâneas, embora tenha uma curva de aprendizado mais acentuada.' },
+            { type: "one-sentence", text: "O Ollama é o mais simples de iniciar, o llama.cpp dá o controle mais direto e o vLLM é um motor de serviço projetado para muitas requisições simultâneas." },
+            { type: "plain-terms", text: "Os três são programas que rodam um modelo de IA no seu computador ou servidor. O Ollama faz quase toda a configuração, o llama.cpp permite ajustar os detalhes e o vLLM é feito para servidores usados por muitas pessoas." },
           ],
           items: [
-            '**llama.cpp:** Menor latência por token (menor ms/token). Ideal para chat interativo. Dependências mínimas.',
-            '**Ollama:** O mais fácil de usar. Um comando, download automático de modelos. Trade-off: 5–10% menos throughput que o llama.cpp.',
-            '**vLLM:** Maior throughput (tokens/s) em solicitações em batch. Ideal para servidores API em produção. Curva de aprendizado mais íngreme.',
-            'Chat para um único usuário: llama.cpp ou Ollama (velocidade quase idêntica).',
-            'API multiusuário: vLLM (throughput 3–5× maior).',
-            'Uso casual: Ollama (a simplicidade vence).',
-            'Os três produzem saídas de modelo idênticas — apenas velocidade e throughput diferem.',
-            'Você pode executar os três simultaneamente na mesma máquina (portas diferentes). Não entram em conflito.',
+            "**Ollama:** instale e execute `ollama run <model>`. As requisições paralelas são ajustadas com `OLLAMA_NUM_PARALLEL`.",
+            "**llama.cpp:** `llama serve` inicia um servidor compatível com a OpenAI, com batching contínuo ativado por padrão.",
+            "**vLLM:** `vllm serve <model>` no Linux; construído em torno do batching contínuo.",
+            "**Mac:** llama.cpp e Ollama usam Metal; o vLLM precisa do plugin comunitário vLLM-Metal.",
+            "**Velocidade:** não existe um ranking único. Meça com o seu modelo e o seu hardware.",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: 'Benchmarks de velocidade — RTX 4090 24 GB',
-          content: '**llama.cpp lidera com 38 tok/s por token único; vLLM domina com 250+ tok/s em batch.** Medido na RTX 4090 24 GB, Llama 3.3 70B Q4_K_M, solicitação única, abril de 2026:',
+        features: {
+          id: "features",
+          title: "llama.cpp, Ollama e vLLM lado a lado",
+          content: "**As maiores diferenças estão na instalação, no formato do modelo e nos sistemas operacionais.**",
+          columns: ["Aspecto", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/s': '38', 'ms/token': '26', 'VRAM usada': '39 GB', 'Throughput em batch': 'N/A (sem batching)' },
-            { 'Backend': 'Ollama', 'Tokens/s': '36', 'ms/token': '28', 'VRAM usada': '39 GB', 'Throughput em batch': 'N/A (batch único)' },
-            { 'Backend': 'vLLM', 'Tokens/s': '34', 'ms/token': '29', 'VRAM usada': '41 GB', 'Throughput em batch': '250+ tok/s (contínuo)' },
+            {"Aspecto": "Foco principal", "llama.cpp": "Inferência local flexível", "Ollama": "Uso local simples", "vLLM": "Atender muitas requisições"},
+            {"Aspecto": "Instalação", "llama.cpp": "Gerenciador de pacotes ou binário", "Ollama": "Instalador ou script", "vLLM": "Pacote Python"},
+            {"Aspecto": "Formato de modelo", "llama.cpp": "GGUF", "Ollama": "Biblioteca Ollama, importa GGUF", "vLLM": "Hugging Face; GGUF com plugin"},
+            {"Aspecto": "Requisições paralelas", "llama.cpp": "Sim, slots do servidor", "Ollama": "Sim, configurável", "vLLM": "Sim, batching contínuo"},
+            {"Aspecto": "Várias GPUs", "llama.cpp": "Sim, modos de divisão", "Ollama": "Sim, divide modelos grandes", "vLLM": "Sim"},
+            {"Aspecto": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "Com o plugin vLLM-Metal"},
+            {"Aspecto": "Windows", "llama.cpp": "Sim", "Ollama": "Sim", "vLLM": "Via WSL"},
+            {"Aspecto": "Licença", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['Backend', 'Tokens/s', 'ms/token', 'VRAM usada', 'Throughput em batch'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-en.svg',
-          imageCaption: 'Comparativo de velocidade e throughput: llama.cpp 38 tok/s por token único (26ms), Ollama 36 tok/s, vLLM 34 tok/s em solicitação única, mas vLLM 250+ tok/s em batch (10 solicitações simultâneas).',
         },
-        'speedRTX3060': {
-          title: 'Benchmarks de velocidade — RTX 3060 12 GB',
-          content: 'Medido na RTX 3060 12 GB, Llama 3.1 8B Q4_K_M, solicitação única, abril de 2026:',
-          rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/s': '52', 'ms/token': '19', 'VRAM usada': '5.2 GB', 'Throughput em batch': 'N/A' },
-            { 'Backend': 'Ollama', 'Tokens/s': '48', 'ms/token': '21', 'VRAM usada': '5.4 GB', 'Throughput em batch': 'N/A' },
-            { 'Backend': 'vLLM', 'Tokens/s': '45', 'ms/token': '22', 'VRAM usada': '6.1 GB', 'Throughput em batch': '180 tok/s (batch=8)' },
-          ],
-          columns: ['Backend', 'Tokens/s', 'ms/token', 'VRAM usada', 'Throughput em batch'],
-        },
-        'features': {
-          id: 'features',
-          title: 'Tabela comparativa de recursos',
-          content: '**llama.cpp: melhor quantização e velocidade bruta. Ollama: instalação mais simples. vLLM: melhor batching para produção.**',
-          rows: [
-            { 'Recurso': 'Tempo de instalação', 'llama.cpp': '30 min (compilar)', 'Ollama': '5 min (um comando)', 'vLLM': '15 min (pip install)' },
-            { 'Recurso': 'API compatível com OpenAI', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (nativa)', 'vLLM': '✅ (nativa)' },
-            { 'Recurso': 'Formato do modelo', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { 'Recurso': 'Suporte GPU', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'Somente CUDA' },
-            { 'Recurso': 'Batching', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ contínuo' },
-            { 'Recurso': 'Multi-GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ tensor parallel' },
-            { 'Recurso': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { 'Recurso': 'Interface de chat', 'llama.cpp': '❌ (apenas servidor)', 'Ollama': '❌ (requer Open WebUI)', 'vLLM': '❌ (apenas API)' },
-            { 'Recurso': 'Licença', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['Recurso', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': {
-          id: 'batching',
-          title: 'Batching e throughput',
-          content: '**vLLM processa 32+ solicitações em paralelo; llama.cpp e Ollama processam uma de cada vez.** Aqui é onde o vLLM domina:',
+        speed: {
+          id: "speed",
+          title: "O Ollama é mais lento que o llama.cpp, e o vLLM é mais rápido?",
+          content: "**Não há um percentual fixo: a velocidade depende do modelo, da quantização, do tamanho do contexto, do hardware, da versão e do número de requisições simultâneas.** Não medimos os três entre si, por isso não informamos tokens por segundo. Para comparar de forma justa:",
           items: [
-            '**llama.cpp:** Sem batching nativo. Uma solicitação por vez. Latência: 27ms/token. Throughput: 36 tok/s.',
-            '**Ollama:** Apenas batch único. Não consegue processar 2+ solicitações em paralelo. Mesmo throughput que llama.cpp.',
-            '**vLLM:** Batching contínuo nativo (gerencia dinamicamente solicitações simultâneas). Processa 32 solicitações simultaneamente. Throughput: 250+ tok/s na mesma RTX 4090.',
-            'A vantagem do vLLM se multiplica com usuários simultâneos. Para servidores API com 10+ usuários: vLLM é obrigatório.',
+            "Use o mesmo modelo, com a mesma precisão e o mesmo tamanho de contexto.",
+            "Confira se o modelo está inteiro na GPU em cada ferramenta.",
+            "Meça separadamente uma requisição única e várias em paralelo; a ordem pode mudar.",
+            "Use `ollama run <model> --verbose` no Ollama, `llama-bench` no llama.cpp e `vllm bench serve` no vLLM. Elas medem de formas diferentes, então para uma comparação direta envie as mesmas requisições a cada servidor de API e cronometre.",
           ],
         },
-        'setup': {
-          id: 'setup',
-          title: 'Complexidade de instalação',
-          content: [
-            '**Ollama é o mais simples (5 min); vLLM requer Python (15 min); llama.cpp requer compilação (30 min).** Resumo:',
-            '',
-            '**llama.cpp:** Compilar do código-fonte ou baixar um binário. Gerenciamento manual de arquivos de modelo. 30 min de instalação.',
-            '**Ollama:** `brew install ollama` ou baixar o instalador. `ollama run llama3.2`. 5 min de instalação.',
-            '**vLLM:** `pip install vllm`, depois `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. 15 min de instalação (Python + dependências).',
-            'Vencedor em simplicidade: **Ollama**.',
-          ],
-          image: '/images/mac-vs-windows-vs-linux-local-llm-setup-complexity-en.svg',
-          imageCaption: 'Tempo de instalação de LLM local por sistema operacional: macOS leva 6 minutos sem comandos de terminal; Windows leva 15–20 minutos com interface gráfica; Linux Ubuntu requer 40–70 minutos incluindo instalação do CUDA.',
-        },
-        'api': {
-          id: 'api',
-          title: 'Compatibilidade com API',
-          content: [
-            '**Os três agora suportam APIs compatíveis com OpenAI; Ollama e vLLM são os mais fáceis.**',
-            '',
-            '**llama.cpp:** API compatível com OpenAI (via `llama-server`, adicionado no final de 2024). Funciona com extensões de IDE.',
-            '**Ollama:** API compatível com OpenAI (via `ollama serve` + biblioteca cliente). Funciona com a maioria das extensões de IDE.',
-            '**vLLM:** API compatível com OpenAI (endpoint nativo `/v1/chat/completions`). Maior compatibilidade.',
-            'Para integração com IDE (VS Code, Cursor): Ollama ou vLLM. Pule o llama.cpp.',
-          ],
-        },
-        'when': {
-          id: 'when',
-          title: 'Quando usar cada um?',
-          content: [
-            '**llama.cpp:** Dependências mínimas, velocidade bruta. Use se estiver construindo um motor de inferência personalizado. Melhor para Mac (aceleração Metal).',
-            '**Ollama:** Simplicidade tudo-em-um. Use para interface de chat e uso pessoal. Funciona em Mac, Linux, Windows.',
-            '**vLLM:** Servidor API em produção. Use para deploys multiusuário e requisitos de alto throughput. **Requer NVIDIA CUDA — não funciona em Apple Silicon (M1/M2/M3/M4).**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-en.svg',
-          imageCaption: 'Matriz de seleção de backend: Ollama ideal para chat pessoal (1 usuário). llama.cpp para inferência personalizada. vLLM é a única opção para API em produção com 10+ usuários simultâneos. Os três produzem saídas de modelo idênticas.',
-        },
-        'mistakes': {
-          id: 'mistakes',
-          title: 'Erros comuns ao escolher um backend de inferência',
+        batching: {
+          id: "batching",
+          title: "Os três atendem várias requisições ao mesmo tempo",
+          content: "**A diferença está no foco do projeto, não em ter ou não o recurso.**",
           items: [
-            '**Erro: Assumir que llama.cpp é sempre o mais rápido.** Isso só é verdade para latência por token único. vLLM vence em throughput para solicitações em batch (7× mais rápido com 10+ usuários simultâneos).',
-            '**Erro: Descartar o Ollama por ser lento.** Ollama é apenas 5–10% mais lento que o llama.cpp puro — uma diferença insignificante para chat interativo onde 34 tok/s parece instantâneo.',
-            '**Erro: Achar que você deve escolher apenas um backend.** Você pode executar os três simultaneamente em portas diferentes. Use Ollama para chat pessoal, vLLM para seu servidor API.',
-            '**Erro: Usar vLLM para chat de um único usuário.** A vantagem do vLLM é o batching. Para chat interativo de um único usuário, a configuração mais simples do Ollama vence.',
+            "**vLLM:** batching contínuo das requisições, prefill em blocos e cache de prefixos. É o projetado para muitos usuários.",
+            "**llama.cpp:** o servidor aceita decodificação paralela para vários usuários. O batching contínuo vem ativado; `--parallel` define o número de slots.",
+            "**Ollama:** `OLLAMA_NUM_PARALLEL` define quantas requisições um modelo processa ao mesmo tempo. Fora do MLX em hardware Apple, o padrão é 1, e mais slots exigem mais memória.",
           ],
         },
-        'regionalContext': {
-          title: 'Contexto regional e residência de dados',
-          content: [
-            '**Brasil (LGPD / ANPD):** Os três backends executam completamente on-premises. Nenhum dado sai da sua infraestrutura, atendendo à LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) e às diretrizes da ANPD. Recomendado para cargas de trabalho financeiras, de saúde e jurídicas no Brasil.',
-            '**UE/GDPR:** A inferência on-premises satisfaz o Artigo 28 do GDPR (nenhum acordo de processador de dados necessário). Recomendado para setores financeiros, de saúde e jurídicos da UE.',
-            '**América Latina (leis locais):** A inferência local mantém os dados dentro da sua infraestrutura, cumprindo regulamentações de privacidade locais equivalentes no México, Argentina e Colômbia.',
+        hardware: {
+          id: "hardware",
+          title: "Hardware e sistema operacional pesam muito",
+          content: "**llama.cpp e Ollama rodam em macOS, Windows e Linux; o vLLM é feito para Linux.**",
+          items: [
+            "**llama.cpp:** os backends incluem Metal, CUDA e Vulkan. Várias GPUs podem dividir um modelo com `--split-mode`.",
+            "**Ollama:** suporta GPUs NVIDIA e AMD, Apple Metal e Vulkan. Um modelo que não cabe em uma GPU é distribuído entre todas as disponíveis.",
+            "**vLLM:** suporta GPUs NVIDIA, AMD e Intel e também CPUs. Apple Silicon funciona com o plugin comunitário vLLM-Metal. No Windows, use o WSL.",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'Perguntas frequentes',
+        setup: {
+          id: "setup",
+          title: "O Ollama é o que exige menos passos",
+          content: "**Com os requisitos atendidos, cada ferramenta inicia com um ou dois comandos.** O bloco de código mostra uma forma para cada; o vLLM precisa de Linux e Python 3.11 a 3.14.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "Os três oferecem uma API compatível com a OpenAI",
+          content: "**Um programa escrito para a API da OpenAI geralmente pode apontar para qualquer um deles trocando a URL base.** Nem todo servidor cobre todos os recursos da OpenAI.",
+          items: [
+            "**llama.cpp:** o projeto não promete compatibilidade total, mas diz que ela basta para muitos aplicativos.",
+            "**Ollama:** URL base `http://localhost:11434/v1/`.",
+            "**vLLM:** servidor compatível com a OpenAI, também com a API Anthropic Messages.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "Qual você deve usar?",
+          items: [
+            "**Conversar ou programar localmente com pouca configuração:** Ollama.",
+            "**Ajustar camadas, divisão e opções do servidor, ou usar hardware incomum:** llama.cpp.",
+            "**Atender uma equipe ou aplicação com muitos usuários simultâneos no Linux:** vLLM.",
+            "**Você usa Mac:** comece com Ollama ou llama.cpp.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "Erros comuns na escolha",
+          items: [
+            "**Achar que llama.cpp e Ollama só aceitam uma requisição por vez.** Os dois aceitam requisições paralelas.",
+            "**Achar que o vLLM exige uma placa NVIDIA.** GPUs AMD e Intel e CPUs também são suportadas.",
+            "**Comparar velocidade com quantizações diferentes.** Um arquivo GGUF e um checkpoint do Hugging Face não têm necessariamente a mesma precisão.",
+            "**Esperar respostas idênticas.** Formatos, padrões e parâmetros de amostragem diferentes podem mudar a saída.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "Perguntas frequentes",
           faqs: [
-            { q: 'Qual devo usar como iniciante?', a: 'Ollama. Um comando, download automático de modelos, interface limpa.' },
-            { q: 'Qual é o mais rápido?', a: 'Para solicitação única: llama.cpp (~3% mais rápido que Ollama). Para 10 solicitações simultâneas: vLLM (~7× mais rápido).' },
-            { q: 'Posso usar llama.cpp em vez do Ollama?', a: 'Sim, mas requer mais configuração. O ganho de velocidade é insignificante (3–5%) para a maioria dos usuários.' },
-            { q: 'vLLM está pronto para produção?', a: 'Sim. Usado em deploys reais. Curva de aprendizado mais íngreme, mas vale a pena para alto throughput.' },
-            { q: 'Posso mudar de backend sem retreinar?', a: 'llama.cpp e Ollama usam o formato GGUF (intercambiáveis diretamente). vLLM usa SafeTensors e requer conversão do modelo.' },
-            { q: 'Qual backend é o mais estável?', a: 'Ollama (simples, menos bugs). llama.cpp também é estável. vLLM é atualizado frequentemente (mais recursos, mudanças ocasionais).' },
-            { q: 'vLLM funciona no Mac?', a: 'Não. vLLM requer NVIDIA CUDA. Para Mac, use llama.cpp ou Ollama com aceleração Metal.' },
-            { q: 'Qual é mais rápido: llama.cpp, Ollama ou vLLM?', a: 'Para solicitações únicas: llama.cpp (38 tok/s na RTX 4090). Para usuários simultâneos: vLLM (250+ tok/s com batching contínuo, 5–7× mais rápido). Ollama é 5–10% mais lento que o llama.cpp, mas mais simples de configurar.' },
-            { q: 'Qual dos três, llama.cpp, Ollama ou vLLM, é o mais rápido?', a: 'Para uma única solicitação: llama.cpp é aproximadamente 3% mais rápido que o Ollama (36 vs 34 tok/s na RTX 4090). Para 10 solicitações simultâneas: vLLM é aproximadamente 7× mais rápido devido ao batching nativo (250+ tok/s vs 34 tok/s).' },
-            { q: 'O vLLM funciona no Mac com Apple Silicon?', a: 'Não. O vLLM requer NVIDIA CUDA e não é compatível com Apple Silicon (M1/M2/M3/M4). Para Mac, use o llama.cpp com aceleração Metal ou o Ollama (que usa o llama.cpp internamente).' },
-            { q: 'Como o Ollama se compara ao llama.cpp em velocidade de tokens em 2026?', a: 'O Ollama atinge 34–48 tokens/s (RTX 4090), enquanto o llama.cpp alcança 36–52 tokens/s. O Ollama é 5–10% mais lento devido à sobrecarga de abstração, mas a diferença é insignificante para chat interativo. O Ollama troca 5% de velocidade por um tempo de configuração 95% mais rápido.' },
-            { q: 'Quais são os benchmarks de desempenho de Ollama vs vLLM vs llama.cpp?', a: 'Benchmarks de solicitação única (RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Throughput em batch (10 solicitações simultâneas): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. O vLLM domina para produção; llama.cpp e Ollama são equivalentes para um único usuário.' },
+            { q: "O Ollama é mais lento que o llama.cpp?", a: "Não em um valor fixo. Depende da versão, dos ajustes, do modelo e do hardware. O Ollama escolhe muitos ajustes por você, então compare com o mesmo modelo, precisão e contexto." },
+            { q: "O vLLM é mais rápido que o llama.cpp?", a: "O vLLM é projetado para vazão com muitas requisições simultâneas. Com um único usuário o resultado depende do hardware e do modelo, e não o medimos." },
+            { q: "Qual é o melhor para iniciantes?", a: "O Ollama, porque um único comando baixa e roda um modelo." },
+            { q: "O vLLM funciona no Mac?", a: "Em Apple Silicon sim, com o plugin vLLM-Metal mantido pela comunidade. Também há uma versão para CPU." },
+            { q: "O vLLM carrega arquivos GGUF?", a: "Sim, com o plugin GGUF separado. A documentação do vLLM chama esse suporte de altamente experimental e pouco otimizado." },
+            { q: "Posso rodar os três na mesma máquina?", a: "Sim, em portas diferentes, se houver memória suficiente para os modelos carregados." },
           ],
         },
-        'relatedReading': {
-          title: 'Leitura relacionada',
+        relatedReading: {
+          title: "Leituras relacionadas",
           items: [
-            '[Ollama vs LM Studio: Qual escolher?](/pt/local-llms/ollama-vs-lm-studio) — Comparativo lado a lado das duas interfaces de LLM local mais populares',
-            '[Melhor stack de LLM local por caso de uso (2026)](/pt/local-llms/best-local-llm-stack-use-case) — Combinações recomendadas para chat, programação e servidores API',
-            '[LLM local com API compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) — Substituto direto da API OpenAI com modelos locais',
-            '[Xinference: Execute Llama, Qwen e ChatGLM Localmente](/pt/local-llms/xinference-llama-qwen-chatglm-mistral) -- Implante modelos com Xinference.',
+            "[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)",
+            "[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama)",
+            "[API local compatível com a OpenAI](/pt/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI vs vLLM vs llama.cpp](/pt/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: 'Fontes',
+        sources: {
+          title: "Fontes",
           items: [
-            '[llama.cpp GitHub — repositório oficial e benchmarks](https://github.com/ggerganov/llama.cpp)',
-            '[Documentação do Ollama — instalação, modelos, referência de API](https://ollama.com/docs)',
-            '[Documentação e benchmarks do vLLM — batching contínuo e comparativo de throughput](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[Issues do GitHub do vLLM — benchmarks da comunidade e discussões de desempenho](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     de: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Schnittstellen',
-      title: 'llama.cpp vs Ollama vs vLLM 2026: Geschwindigkeit & GPU-Benchmarks',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-de.webp',
-      seoTitle: 'llama.cpp vs. Ollama vs. vLLM 2026: Welche Engine?',
-      intro: '**llama.cpp ist am schnellsten pro Token bei kleinen Modellen; Ollama ist am einfachsten; vLLM ist am besten für Durchsatz und Batching.** Wählen Sie nach Anwendungsfall – gelegentlicher Chat → Ollama; Einzelnutzer-Geschwindigkeit → llama.cpp; Multi-User/Batching → vLLM. Alle drei führen dieselben Modelle aus und erzeugen identische Ausgaben – Geschwindigkeit und Durchsatz unterscheiden sich.',
-      metaDescription: 'llama.cpp: 38 Tok/s Single-Token (schnellstes). Ollama: 5-Min-Setup (einfachstes). vLLM: 250+ Tok/s Batch (höchster Durchsatz). RTX 4090 Benchmarks.',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-de.webp",
+      title: "llama.cpp vs Ollama vs vLLM 2026: Tempo, Setup und GPUs",
+      seoTitle: "llama.cpp vs Ollama vs vLLM 2026: Tempo, Setup und GPUs",
+      intro: "llama.cpp, Ollama und vLLM führen Sprachmodelle mit offenen Gewichten auf eigener Hardware aus und bieten alle eine OpenAI-kompatible API. Sie unterscheiden sich darin, wie viel Sie selbst einrichten und wofür sie gebaut sind. Dieser Vergleich beruht auf der offiziellen Dokumentation der Projekte; PromptQuorum hat keine Geschwindigkeitstests durchgeführt.",
+      metaDescription: "llama.cpp, Ollama und vLLM im Vergleich: Ist Ollama langsamer, was bedient viele Nutzer, was läuft auf Mac, Windows oder AMD und wie startet die API?",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**llama.cpp ist am schnellsten pro Token bei kleinen Modellen; Ollama ist am einfachsten; vLLM ist am besten für Durchsatz und Batching. Wählen Sie nach Anwendungsfall – gelegentlicher Chat → Ollama; Einzelnutzer-Geschwindigkeit → llama.cpp; Multi-User/Batching → vLLM.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Nehmen Sie Ollama für den kürzesten Weg zum laufenden Modell, llama.cpp, wenn Sie jede Einstellung selbst steuern wollen, und vLLM, wenn ein Server viele Anfragen gleichzeitig beantworten muss. Alle drei können Anfragen parallel verarbeiten.**",
       audience: 'Entwickler, die mit Ollama oder LM Studio vertraut sind und ihren lokalen LLM-Workflow optimieren möchten',
-      readTime: '9 Min. Lesezeit',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLM-Backend',
-      toc: [
-        { label: 'Zusammenfassung', anchor: '#tldr' },
-        { label: 'Geschwindigkeits-Benchmarks', anchor: '#speed' },
-        { label: 'Feature-Vergleichstabelle', anchor: '#features' },
-        { label: 'Batching & Durchsatz', anchor: '#batching' },
-        { label: 'Setup-Aufwand', anchor: '#setup' },
-        { label: 'API-Kompatibilität', anchor: '#api' },
-        { label: 'Wann welches Backend?', anchor: '#when' },
-        { label: 'Häufige Missverständnisse', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026: Geschwindigkeit & GPU-Benchmarks',
-        'description': 'llama.cpp: 38 Tok/s Single-Token (schnellstes). Ollama: 5-Min-Setup (einfachstes). vLLM: 250+ Tok/s Batch (höchster Durchsatz). RTX 4090 Benchmarks. April 2026.',
-        'url': 'https://www.promptquorum.com/de/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      readTime: '5 Min. Lesezeit',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp vs Ollama vs vLLM 2026: Tempo, Setup und GPUs",
+        "description": "llama.cpp, Ollama und vLLM im Vergleich: Ist Ollama langsamer, was bedient viele Nutzer, was läuft auf Mac, Windows oder AMD und wie startet die API?",
+        "url": "https://www.promptquorum.com/de/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "de"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'Welches Backend sollte ich als Einsteiger verwenden?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. Ein Befehl, automatische Modell-Downloads, übersichtliche Oberfläche.',
-            },
+            "@type": "Question",
+            "name": "Ist Ollama langsamer als llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nicht um einen festen Betrag. Es hängt von Version, Einstellungen, Modell und Hardware ab. Ollama wählt viele Einstellungen selbst, vergleichen Sie also mit gleichem Modell, gleicher Genauigkeit und Kontextlänge."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Welches ist am schnellsten?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Bei einer Einzelanfrage: llama.cpp (~3 % schneller als Ollama). Bei 10 gleichzeitigen Anfragen: vLLM (~7× schneller).',
-            },
+            "@type": "Question",
+            "name": "Ist vLLM schneller als llama.cpp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLM ist auf Durchsatz bei vielen gleichzeitigen Anfragen ausgelegt. Bei einem einzelnen Nutzer hängt das Ergebnis von Hardware und Modell ab; wir haben es nicht gemessen."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Kann ich llama.cpp statt Ollama verwenden?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja, aber mehr Aufwand beim Setup. Der Geschwindigkeitsvorteil ist für die meisten Nutzer vernachlässigbar (3–5 %).',
-            },
+            "@type": "Question",
+            "name": "Was eignet sich für Einsteiger?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama, weil ein Befehl ein Modell herunterlädt und startet."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Ist vLLM produktionsreif?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. In echten Deployments im Einsatz. Steilere Lernkurve, aber lohnenswert für hohen Durchsatz.',
-            },
+            "@type": "Question",
+            "name": "Läuft vLLM auf einem Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Auf Apple Silicon ja, über das von der Community gepflegte Plugin vLLM-Metal. Außerdem gibt es eine CPU-Variante."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Kann ich Backends wechseln ohne Neutraining?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp und Ollama verwenden das GGUF-Format (direkt austauschbar). vLLM verwendet SafeTensors und erfordert eine Modellkonvertierung.',
-            },
+            "@type": "Question",
+            "name": "Kann vLLM GGUF-Dateien laden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, mit dem separaten GGUF-Plugin. Die vLLM-Dokumentation nennt die GGUF-Unterstützung hochexperimentell und wenig optimiert."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Welches Backend ist am stabilsten?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama (einfach, weniger Fehler). llama.cpp ist ebenfalls stabil. vLLM wird häufig aktualisiert (mehr Features, gelegentliche Breaking Changes).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Funktioniert vLLM auf dem Mac?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Nein. vLLM erfordert NVIDIA CUDA. Für Mac: llama.cpp oder Ollama mit Metal-Beschleunigung verwenden.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Muss ich die DSGVO bei der Nutzung dieser Backends beachten?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Alle drei laufen vollständig On-Premises. Keine Daten verlassen Ihre Infrastruktur, daher ist kein Auftragsverarbeitungsvertrag nach DSGVO Art. 28 erforderlich. Die lokale Inferenz ist gemäß BSI-Grundschutz-Katalogen für sensible Daten geeignet.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Sind diese Backends für den deutschen Mittelstand geeignet?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. Ollama eignet sich besonders für KMUs im DACH-Raum: einfacher Einstieg, keine Drittanbieter-Abhängigkeiten, Betrieb im eigenen Rechenzentrum. vLLM bei höherem Anfragevolumen. BSI-Grundschutz empfiehlt On-Premises für kritische Daten.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Was ist schneller: llama.cpp, Ollama oder vLLM?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Einzelne Anfragen: llama.cpp (38 Tok/s auf RTX 4090). Gleichzeitige Benutzer: vLLM (250+ Tok/s mit kontinuierlichem Batching, 5–7× schneller). Ollama ist 5–10 % langsamer als llama.cpp, aber einfacher einzurichten.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "Kann ich alle drei auf einem Rechner betreiben?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, auf verschiedenen Ports, wenn der Speicher für die geladenen Modelle reicht."
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs. Ollama vs. vLLM: Feature-Vergleich',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'Compile-from-source-Inferenz-Backend. Schnellste Einzel-Token-Latenz (36 Tok/s). Manuelle GGUF-Modellverwaltung. OpenAI-kompatible API via llama-server. Beste Quantisierungsunterstützung. Kein natives Batching.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': 'Ein-Befehl-Installation, automatische Modell-Downloads. 34 Tok/s. OpenAI-kompatible API. Nur Single-Batch. Ideal für Einsteiger und interaktiven Chat.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'pip-install-Setup. 250+ Tok/s Batch-Durchsatz. Native OpenAI-API. Multi-GPU-Unterstützung. Ideal für produktive API-Server und Multi-User-Deployments.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: 'Der nachfolgende Foliensatz behandelt: Geschwindigkeitsvergleich llama.cpp vs. Ollama vs. vLLM (RTX 4090, Llama 3 70B Q4 — 36 vs. 34 vs. 32 Tok/s), Feature-Vergleichstabelle (11 Merkmale inkl. OpenAI-API-Kompatibilität und Batch-Verarbeitung), Batch-Durchsatz-Vergleich (Einzelanfrage vs. 10 gleichzeitige Anfragen: 36 Tok/s vs. 250+ Tok/s), Setup-Aufwand, API-Kompatibilität und 4 häufige Fehler bei der Backend-Wahl. Laden Sie das PDF als Referenzkarte für lokale LLM-Backends herunter.',
+      toc: [
+        { label: "Das Wichtigste in Kürze", anchor: "#tldr" },
+        { label: "llama.cpp, Ollama und vLLM im direkten Vergleich", anchor: "#features" },
+        { label: "Ist Ollama langsamer als llama.cpp, und ist vLLM schneller?", anchor: "#speed" },
+        { label: "Alle drei verarbeiten mehrere Anfragen gleichzeitig", anchor: "#batching" },
+        { label: "Hardware und Betriebssystem entscheiden viel", anchor: "#hardware" },
+        { label: "Ollama braucht die wenigsten Schritte", anchor: "#setup" },
+        { label: "Alle drei bieten eine OpenAI-kompatible API", anchor: "#api" },
+        { label: "Welches Tool sollten Sie nehmen?", anchor: "#when" },
+        { label: "Häufige Fehler bei der Auswahl", anchor: "#mistakes" },
+        { label: "Häufige Fragen", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "Das Wichtigste in Kürze",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'llama.cpp ist das schnellste Backend pro Token, Ollama am einfachsten einzurichten, und vLLM liefert den höchsten Durchsatz bei gleichzeitigen Nutzern -- alle drei führen identische Modelle aus und erzeugen identische Ausgaben, sie unterscheiden sich nur in Geschwindigkeit und Einrichtungsaufwand.' },
-            { type: 'plain-terms', text: 'Dies sind drei verschiedene Programme, um KI-Modelle auf Ihrer eigenen Hardware auszuführen. llama.cpp ist die rohe, schnellste Engine, benötigt aber manuelle Einrichtung. Ollama verpackt es in eine Ein-Befehl-Installation, die etwas langsamer, aber deutlich einfacher ist. vLLM ist für die Bedienung vieler Nutzer gleichzeitig gebaut (wie ein Firmen-Chatbot) und deutlich schneller bei mehreren gleichzeitigen Anfragen, hat aber eine steilere Lernkurve.' },
+            { type: "one-sentence", text: "Ollama ist am einfachsten zu starten, llama.cpp bietet die direkteste Kontrolle, und vLLM ist eine Serving-Engine für viele gleichzeitige Anfragen." },
+            { type: "plain-terms", text: "Alle drei sind Programme, die ein KI-Modell auf Ihrem Rechner oder Server ausführen. Ollama nimmt Ihnen die meiste Einrichtung ab, llama.cpp lässt Sie Details einstellen, und vLLM ist für Server gedacht, die viele Menschen nutzen." },
           ],
           items: [
-            '**llama.cpp:** Schnellste Einzel-Token-Latenz (niedrigstes ms/Token). Ideal für interaktiven Chat. Minimale Abhängigkeiten.',
-            '**Ollama:** Einfachste Nutzung. Ein Befehl, automatische Modell-Downloads. Trade-off: 5–10 % geringerer Durchsatz als llama.cpp.',
-            '**vLLM:** Höchster Durchsatz (Token/Sek.) bei Batch-Anfragen. Ideal für produktive API-Server. Steilere Lernkurve.',
-            'Einzelnutzer-Chat: llama.cpp oder Ollama (nahezu gleiche Geschwindigkeit).',
-            'Multi-User-API: vLLM (3–5× höherer Durchsatz).',
-            'Gelegentliche Nutzung: Ollama (Einfachheit gewinnt).',
-            'Alle drei erzeugen identische Modellausgaben – Geschwindigkeit und Durchsatz unterscheiden sich.',
-            'Alle drei können gleichzeitig auf derselben Maschine laufen (verschiedene Ports). Sie konfliktieren nicht.',
+            "**Ollama:** installieren, dann `ollama run <model>`. Parallele Anfragen stellen Sie mit `OLLAMA_NUM_PARALLEL` ein.",
+            "**llama.cpp:** `llama serve` startet einen OpenAI-kompatiblen Server, Continuous Batching ist standardmäßig aktiv.",
+            "**vLLM:** `vllm serve <model>` unter Linux; rund um Continuous Batching gebaut.",
+            "**Mac:** llama.cpp und Ollama nutzen Metal; vLLM braucht das Community-Plugin vLLM-Metal.",
+            "**Tempo:** Es gibt keine allgemeine Rangfolge. Messen Sie mit Ihrem Modell auf Ihrer Hardware.",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: 'Geschwindigkeits-Benchmarks — RTX 4090 24 GB',
-          content: '**llama.cpp führt mit 38 Tok/s bei Einzelanfragen; vLLM dominiert mit 250+ Tok/s im Batch-Betrieb.** Gemessen auf RTX 4090 24 GB, Llama 3.3 70B Q4_K_M, Einzelanfrage, April 2026:',
+        features: {
+          id: "features",
+          title: "llama.cpp, Ollama und vLLM im direkten Vergleich",
+          content: "**Die größten Unterschiede liegen bei Installation, Modellformat und Betriebssystemen.**",
+          columns: ["Merkmal", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'Backend': 'llama.cpp', 'Token/Sek.': '38', 'ms/Token': '26', 'VRAM-Nutzung': '39 GB', 'Batch-Durchsatz': 'N/A (kein Batch)' },
-            { 'Backend': 'Ollama', 'Token/Sek.': '36', 'ms/Token': '28', 'VRAM-Nutzung': '39 GB', 'Batch-Durchsatz': 'N/A (Einzel-Batch)' },
-            { 'Backend': 'vLLM', 'Token/Sek.': '34', 'ms/Token': '29', 'VRAM-Nutzung': '41 GB', 'Batch-Durchsatz': '250+ Tok/s (kontinuierlich)' },
+            {"Merkmal": "Hauptzweck", "llama.cpp": "Flexible lokale Inferenz", "Ollama": "Einfache lokale Nutzung", "vLLM": "Viele Anfragen bedienen"},
+            {"Merkmal": "Installation", "llama.cpp": "Paketmanager oder Binary", "Ollama": "Installer oder Skript", "vLLM": "Python-Paket"},
+            {"Merkmal": "Modellformat", "llama.cpp": "GGUF", "Ollama": "Ollama-Bibliothek, GGUF-Import", "vLLM": "Hugging Face; GGUF per Plugin"},
+            {"Merkmal": "Parallele Anfragen", "llama.cpp": "Ja, Server-Slots", "Ollama": "Ja, einstellbar", "vLLM": "Ja, Continuous Batching"},
+            {"Merkmal": "Mehrere GPUs", "llama.cpp": "Ja, Split-Modi", "Ollama": "Ja, verteilt große Modelle", "vLLM": "Ja"},
+            {"Merkmal": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "Per Plugin vLLM-Metal"},
+            {"Merkmal": "Windows", "llama.cpp": "Ja", "Ollama": "Ja", "vLLM": "Über WSL"},
+            {"Merkmal": "Lizenz", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['Backend', 'Token/Sek.', 'ms/Token', 'VRAM-Nutzung', 'Batch-Durchsatz'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-de.svg',
-          imageCaption: 'Geschwindigkeit & Durchsatz im Vergleich: llama.cpp 38 Tok/s Einzel-Token (26 ms), Ollama 36 Tok/s, vLLM 34 Tok/s bei Einzelanfrage, aber vLLM 250+ Tok/s im Batch-Betrieb (10 gleichzeitige Anfragen).',
         },
-        'speedRTX3060': {
-          title: 'Geschwindigkeits-Benchmarks — RTX 3060 12 GB',
-          content: 'Gemessen auf RTX 3060 12 GB, Llama 3.1 8B Q4_K_M, Einzelanfrage, April 2026:',
-          rows: [
-            { 'Backend': 'llama.cpp', 'Token/Sek.': '52', 'ms/Token': '19', 'VRAM-Nutzung': '5,2 GB', 'Batch-Durchsatz': 'N/A' },
-            { 'Backend': 'Ollama', 'Token/Sek.': '48', 'ms/Token': '21', 'VRAM-Nutzung': '5,4 GB', 'Batch-Durchsatz': 'N/A' },
-            { 'Backend': 'vLLM', 'Token/Sek.': '45', 'ms/Token': '22', 'VRAM-Nutzung': '6,1 GB', 'Batch-Durchsatz': '180 Tok/s (Batch=8)' },
-          ],
-          columns: ['Backend', 'Token/Sek.', 'ms/Token', 'VRAM-Nutzung', 'Batch-Durchsatz'],
-        },
-        'features': {
-          id: 'features',
-          title: 'Feature-Vergleichstabelle',
-          content: '**llama.cpp: beste Quantisierung & rohе Geschwindigkeit. Ollama: einfachste Installation. vLLM: bestes Batching für Production.**',
-          rows: [
-            { 'Merkmal': 'Installationszeit', 'llama.cpp': '30 Min. (Kompilieren)', 'Ollama': '5 Min. (ein Befehl)', 'vLLM': '15 Min. (pip install)' },
-            { 'Merkmal': 'OpenAI-kompatibler API', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (nativ)', 'vLLM': '✅ (nativ)' },
-            { 'Merkmal': 'Modellformat', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { 'Merkmal': 'GPU-Unterstützung', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'Nur CUDA' },
-            { 'Merkmal': 'Batch-Verarbeitung', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ kontinuierlich' },
-            { 'Merkmal': 'Multi-GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ Tensor-parallel' },
-            { 'Merkmal': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { 'Merkmal': 'Chat-Oberfläche', 'llama.cpp': '❌ (nur Server)', 'Ollama': '❌ (Open WebUI nötig)', 'vLLM': '❌ (nur API)' },
-            { 'Merkmal': 'Lizenz', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['Merkmal', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': {
-          id: 'batching',
-          title: 'Batching & Durchsatz',
-          content: '**vLLM verarbeitet 32+ Anfragen parallel; llama.cpp und Ollama verarbeiten jeweils eine gleichzeitig.** Hier dominiert vLLM:',
+        speed: {
+          id: "speed",
+          title: "Ist Ollama langsamer als llama.cpp, und ist vLLM schneller?",
+          content: "**Einen festen Prozentwert gibt es nicht: Das Tempo hängt von Modell, Quantisierung, Kontextlänge, Hardware, Version und der Zahl gleichzeitiger Anfragen ab.** Wir haben die drei nicht gegeneinander gemessen und nennen deshalb keine Tokens pro Sekunde. So vergleichen Sie fair:",
           items: [
-            '**llama.cpp:** Kein natives Batching. Eine Anfrage gleichzeitig. Latenz: 27 ms/Token. Durchsatz: 36 Tok/s.',
-            '**Ollama:** Nur Single-Batch. Kann nicht 2+ Anfragen parallel verarbeiten. Gleicher Durchsatz wie llama.cpp.',
-            '**vLLM:** Natives Continuous-Batching (verarbeitet gleichzeitige Anfragen dynamisch). Verarbeitet 32 Anfragen gleichzeitig. Durchsatz: 250+ Tok/s auf derselben RTX 4090.',
-            'vLLMs Vorteil multipliziert sich mit gleichzeitigen Nutzern. Für API-Server mit 10+ Nutzern: vLLM ist Pflicht.',
+            "Dasselbe Modell in derselben Genauigkeit und mit derselben Kontextlänge verwenden.",
+            "Prüfen, dass das Modell in jedem Tool vollständig auf der GPU liegt.",
+            "Eine einzelne Anfrage und mehrere parallele Anfragen getrennt messen; die Reihenfolge kann sich ändern.",
+            "`ollama run <model> --verbose` für Ollama, `llama-bench` für llama.cpp und `vllm bench serve` für vLLM nutzen. Die Werkzeuge messen unterschiedlich, für einen direkten Vergleich schicken Sie deshalb dieselben Anfragen an jeden API-Server und stoppen die Zeit.",
           ],
         },
-        'setup': {
-          id: 'setup',
-          title: 'Setup-Aufwand',
-          content: [
-            '**Ollama ist am einfachsten (5 Min.); vLLM erfordert Python (15 Min.); llama.cpp erfordert Kompilierung (30 Min.).** Hier der Überblick:',
-            '',
-            '**llama.cpp:** Quellcode kompilieren oder Binary herunterladen. Manuelle Modell-Dateiverwaltung. Setup: 30 Min.',
-            '**Ollama:** `brew install ollama` oder Installer herunterladen. `ollama run llama3.2`. Setup: 5 Min.',
-            '**vLLM:** `pip install vllm`, dann `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. Setup: 15 Min. (Python + Abhängigkeiten).',
-            'Sieger bei Einfachheit: **Ollama**.',
-          ],
-        },
-        'api': {
-          id: 'api',
-          title: 'API-Kompatibilität',
-          content: [
-            '**Alle drei unterstützen jetzt OpenAI-kompatible APIs; Ollama und vLLM sind am einfachsten.**',
-            '',
-            '**llama.cpp:** OpenAI-kompatible API (via `llama-server`, seit Ende 2024). Funktioniert mit IDE-Erweiterungen.',
-            '**Ollama:** OpenAI-kompatible API (via `ollama serve` + Client-Bibliothek). Funktioniert mit den meisten IDE-Erweiterungen.',
-            '**vLLM:** OpenAI-kompatible API (natives `/v1/chat/completions`). Beste Kompatibilität.',
-            'Für IDE-Integration (VS Code, Cursor): Ollama oder vLLM. llama.cpp überspringen.',
-          ],
-        },
-        'when': {
-          id: 'when',
-          title: 'Wann welches Backend verwenden?',
-          content: [
-            '**llama.cpp:** Minimale Abhängigkeiten, reine Geschwindigkeit. Verwenden Sie es beim Entwickeln einer eigenen Inferenz-Engine. Ideal für Mac (Metal-Beschleunigung).',
-            '**Ollama:** Alles-inklusive-Einfachheit. Verwenden Sie es für Chat-UI und private Nutzung. Funktioniert auf Mac, Linux und Windows.',
-            '**vLLM:** Produktiver API-Server. Verwenden Sie es für Multi-User-Deployments und hohe Durchsatzanforderungen. **Erfordert NVIDIA CUDA – läuft nicht auf Apple Silicon (M1/M2/M3/M4).**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-de.svg',
-          imageCaption: 'Backend-Auswahlmatrix: Ollama ideal für persönlichen Chat (1 Nutzer). llama.cpp für benutzerdefinierte Inferenz. vLLM einzige Wahl für produktive APIs mit 10+ gleichzeitigen Nutzern. Alle drei erzeugen identische Modellausgaben.',
-        },
-        'mistakes': {
-          id: 'mistakes',
-          title: 'Häufige Fehler bei der Wahl des Inference-Backends',
+        batching: {
+          id: "batching",
+          title: "Alle drei verarbeiten mehrere Anfragen gleichzeitig",
+          content: "**Der Unterschied liegt im Schwerpunkt, nicht darin, ob die Funktion vorhanden ist.**",
           items: [
-            '**Fehler: Annahme, dass llama.cpp immer am schnellsten ist.** Dies gilt nur für die Einzel-Token-Latenz. vLLM gewinnt beim Durchsatz für Batch-Anfragen (7× schneller mit 10+ gleichzeitigen Nutzern).',
-            '**Fehler: Ollama als langsam abzustempeln.** Ollama ist nur 5–10 % langsamer als reines llama.cpp – ein vernachlässigbarer Unterschied für interaktiven Chat, bei dem 34 Tok/s sich sofort anfühlt.',
-            '**Fehler: Zu glauben, man müsse sich für ein Backend entscheiden.** Sie können alle drei gleichzeitig auf verschiedenen Ports betreiben. Nutzen Sie Ollama für den persönlichen Chat, vLLM für Ihren API-Server.',
-            '**Fehler: vLLM für Einzelnutzer-Chat einsetzen.** vLLMs Vorteil liegt im Batching. Für interaktiven Einzelnutzer-Chat gewinnt Ollamas einfacheres Setup.',
+            "**vLLM:** Continuous Batching eingehender Anfragen, Chunked Prefill und Prefix-Caching. Es ist von Grund auf für viele Nutzer ausgelegt.",
+            "**llama.cpp:** Der Server unterstützt paralleles Decoding für mehrere Nutzer. Continuous Batching ist standardmäßig an; `--parallel` legt die Zahl der Slots fest.",
+            "**Ollama:** `OLLAMA_NUM_PARALLEL` bestimmt, wie viele Anfragen ein Modell gleichzeitig bearbeitet. Außerhalb von MLX auf Apple-Hardware ist der Standard 1, und mehr Slots brauchen mehr Speicher.",
           ],
         },
-        'regionalContext': {
-          title: 'Regionaler Kontext & Datenspeicherung',
-          content: [
-            '**EU/DSGVO:** Alle drei Backends laufen vollständig On-Premises. Da keine Daten Ihre Infrastruktur verlassen, entfällt nach DSGVO Art. 28 die Pflicht zum Abschluss eines Auftragsverarbeitungsvertrags. Die BSI-Grundschutz-Kataloge empfehlen On-Premises-Inferenz für kritische Verarbeitungstätigkeiten in den Bereichen Finanzen, Gesundheit und Recht. Für DACH-Unternehmen (Deutschland, Österreich, Schweiz) entspricht lokale Inferenz den IT-Sicherheitsstandards für den Umgang mit personenbezogenen und unternehmenskritischen Daten.',
-            '**Japan/APPI:** On-Premises-Inferenz erfüllt die APPI-Anforderungen für sensible personenbezogene Daten. vLLM wird in japanischen Unternehmensdeployments für die Batch-Dokumentenverarbeitung eingesetzt.',
-            '**China/Datensicherheitsgesetz (2021):** Lokale Inferenz vermeidet Beschränkungen bei grenzüberschreitenden Datenübertragungen. llama.cpp und Ollama werden in China häufig mit Qwen3-Modellen eingesetzt.',
+        hardware: {
+          id: "hardware",
+          title: "Hardware und Betriebssystem entscheiden viel",
+          content: "**llama.cpp und Ollama laufen unter macOS, Windows und Linux; vLLM ist für Linux gemacht.**",
+          items: [
+            "**llama.cpp:** Backends sind unter anderem Metal, CUDA und Vulkan. Mit `--split-mode` teilen sich mehrere GPUs ein Modell.",
+            "**Ollama:** unterstützt NVIDIA- und AMD-GPUs, Apple Metal und Vulkan. Passt ein Modell nicht auf eine GPU, wird es auf alle verfügbaren verteilt.",
+            "**vLLM:** unterstützt GPUs von NVIDIA, AMD und Intel sowie CPUs. Apple Silicon läuft über das Community-Plugin vLLM-Metal. Unter Windows nutzen Sie WSL.",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen',
+        setup: {
+          id: "setup",
+          title: "Ollama braucht die wenigsten Schritte",
+          content: "**Sind die Voraussetzungen erfüllt, startet jedes Tool mit ein oder zwei Befehlen.** Der Codeblock zeigt je einen Weg; vLLM braucht Linux und Python 3.11 bis 3.14.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "Alle drei bieten eine OpenAI-kompatible API",
+          content: "**Programme für die OpenAI-API lassen sich meist auf jedes der drei umstellen, indem Sie die Basis-URL ändern.** Nicht jede OpenAI-Funktion wird von jedem Server abgedeckt.",
+          items: [
+            "**llama.cpp:** Das Projekt verspricht keine vollständige Kompatibilität, nach seiner Erfahrung reicht sie aber für viele Apps.",
+            "**Ollama:** Basis-URL `http://localhost:11434/v1/`.",
+            "**vLLM:** OpenAI-kompatibler Server, zusätzlich mit Anthropic Messages API.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "Welches Tool sollten Sie nehmen?",
+          items: [
+            "**Lokal chatten oder programmieren mit wenig Aufwand:** Ollama.",
+            "**Layer, Aufteilung und Serveroptionen selbst einstellen oder ungewöhnliche Hardware nutzen:** llama.cpp.",
+            "**Ein Team oder eine Anwendung mit vielen gleichzeitigen Nutzern unter Linux bedienen:** vLLM.",
+            "**Sie nutzen einen Mac:** Beginnen Sie mit Ollama oder llama.cpp.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "Häufige Fehler bei der Auswahl",
+          items: [
+            "**Annehmen, llama.cpp und Ollama könnten nur eine Anfrage auf einmal.** Beide unterstützen parallele Anfragen.",
+            "**Annehmen, vLLM brauche eine NVIDIA-Karte.** Auch AMD- und Intel-GPUs sowie CPUs werden unterstützt.",
+            "**Tempo bei verschiedenen Quantisierungen vergleichen.** Eine GGUF-Datei und ein Hugging-Face-Checkpoint haben nicht zwingend dieselbe Genauigkeit.",
+            "**Identische Antworten erwarten.** Andere Formate, Voreinstellungen und Sampling-Werte können die Ausgabe verändern.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "Häufige Fragen",
           faqs: [
-            { q: 'Welches Backend sollte ich als Einsteiger verwenden?', a: 'Ollama. Ein Befehl, automatische Modell-Downloads, übersichtliche Oberfläche.' },
-            { q: 'Welches ist am schnellsten?', a: 'Bei einer Einzelanfrage: llama.cpp (~3 % schneller als Ollama). Bei 10 gleichzeitigen Anfragen: vLLM (~7× schneller).' },
-            { q: 'Kann ich llama.cpp statt Ollama verwenden?', a: 'Ja, aber mehr Aufwand beim Setup. Der Geschwindigkeitsvorteil ist für die meisten Nutzer vernachlässigbar (3–5 %).' },
-            { q: 'Ist vLLM produktionsreif?', a: 'Ja. In echten Deployments im Einsatz. Steilere Lernkurve, aber lohnenswert für hohen Durchsatz.' },
-            { q: 'Kann ich Backends wechseln ohne Neutraining?', a: 'llama.cpp und Ollama verwenden das GGUF-Format (direkt austauschbar). vLLM verwendet SafeTensors und erfordert eine Modellkonvertierung.' },
-            { q: 'Welches Backend ist am stabilsten?', a: 'Ollama (einfach, weniger Fehler). llama.cpp ist ebenfalls stabil. vLLM wird häufig aktualisiert (mehr Features, gelegentliche Breaking Changes).' },
-            { q: 'Funktioniert vLLM auf dem Mac?', a: 'Nein. vLLM erfordert NVIDIA CUDA. Für Mac: llama.cpp oder Ollama mit Metal-Beschleunigung verwenden.' },
-            { q: 'Muss ich die DSGVO bei der Nutzung dieser Backends beachten?', a: 'Alle drei laufen vollständig On-Premises. Keine Daten verlassen Ihre Infrastruktur, daher ist kein Auftragsverarbeitungsvertrag nach DSGVO Art. 28 erforderlich. Die lokale Inferenz ist gemäß BSI-Grundschutz-Katalogen für sensible Daten geeignet.' },
-            { q: 'Sind diese Backends für den deutschen Mittelstand geeignet?', a: 'Ja. Ollama eignet sich besonders für KMUs im DACH-Raum: einfacher Einstieg, keine Drittanbieter-Abhängigkeiten, Betrieb im eigenen Rechenzentrum. vLLM bei höherem Anfragevolumen. BSI-Grundschutz empfiehlt On-Premises für kritische Daten.' },
-            { q: 'Was ist schneller: llama.cpp, Ollama oder vLLM?', a: 'Einzelne Anfragen: llama.cpp (38 Tok/s auf RTX 4090). Gleichzeitige Benutzer: vLLM (250+ Tok/s mit kontinuierlichem Batching, 5–7× schneller). Ollama ist 5–10 % langsamer als llama.cpp, aber einfacher einzurichten.' },
+            { q: "Ist Ollama langsamer als llama.cpp?", a: "Nicht um einen festen Betrag. Es hängt von Version, Einstellungen, Modell und Hardware ab. Ollama wählt viele Einstellungen selbst, vergleichen Sie also mit gleichem Modell, gleicher Genauigkeit und Kontextlänge." },
+            { q: "Ist vLLM schneller als llama.cpp?", a: "vLLM ist auf Durchsatz bei vielen gleichzeitigen Anfragen ausgelegt. Bei einem einzelnen Nutzer hängt das Ergebnis von Hardware und Modell ab; wir haben es nicht gemessen." },
+            { q: "Was eignet sich für Einsteiger?", a: "Ollama, weil ein Befehl ein Modell herunterlädt und startet." },
+            { q: "Läuft vLLM auf einem Mac?", a: "Auf Apple Silicon ja, über das von der Community gepflegte Plugin vLLM-Metal. Außerdem gibt es eine CPU-Variante." },
+            { q: "Kann vLLM GGUF-Dateien laden?", a: "Ja, mit dem separaten GGUF-Plugin. Die vLLM-Dokumentation nennt die GGUF-Unterstützung hochexperimentell und wenig optimiert." },
+            { q: "Kann ich alle drei auf einem Rechner betreiben?", a: "Ja, auf verschiedenen Ports, wenn der Speicher für die geladenen Modelle reicht." },
           ],
         },
-        'relatedReading': {
-          title: 'Weiterführende Artikel',
+        relatedReading: {
+          title: "Weiterlesen",
           items: [
-            '[Ollama vs. LM Studio: Was sollten Sie wählen?](/de/local-llms/ollama-vs-lm-studio) — Direkter Vergleich der zwei beliebtesten lokalen LLM-Oberflächen',
-            '[Bester lokaler LLM-Stack nach Anwendungsfall (2026)](/de/local-llms/best-local-llm-stack-use-case) — Empfohlene Kombinationen für Chat, Coding und API-Serving',
-            '[Text Generation WebUI vs. vLLM vs. llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — Tieferer Vergleich einschließlich AUTOMATIC1111-ähnlicher Frontends',
-            '[Beste lokale LLM-Frontends (2026)](/de/local-llms/best-local-llm-frontends) — OpenWebUI, Chatbot UI und 8 weitere Optionen im Ranking',
-            '[Ollama installieren](/de/local-llms/how-to-install-ollama) — 2-Minuten-Setup-Anleitung für macOS, Windows & Linux',
-            '[Lokale LLM OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api) — Drop-in-Ersatz für die OpenAI API mit lokalen Modellen',
-            '[Xinference: Llama, Qwen & ChatGLM Lokal Ausführen](/de/local-llms/xinference-llama-qwen-chatglm-mistral) -- Open-Source-Modelle mit Xinference bereitstellen.',
+            "[Ollama vs LM Studio](/de/local-llms/ollama-vs-lm-studio)",
+            "[Ollama installieren](/de/local-llms/how-to-install-ollama)",
+            "[Lokale OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI vs vLLM vs llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: 'Quellen',
+        sources: {
+          title: "Quellen",
           items: [
-            '[llama.cpp GitHub – offizielles Repository und Benchmarks](https://github.com/ggerganov/llama.cpp)',
-            '[Ollama-Dokumentation – Installation, Modelle, API-Referenz](https://ollama.com/docs)',
-            '[vLLM-Dokumentation & Benchmarks – Continuous Batching und Durchsatz-Vergleich](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[vLLM GitHub Issues – Community-Benchmarks und Performance-Diskussionen](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     fr: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Outils & Interfaces',
-      title: 'llama.cpp vs Ollama vs vLLM 2026 : Vitesse & Benchmarks GPU',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-fr.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026 : Vitesse & Benchmarks GPU',
-      intro: '**llama.cpp est le plus rapide par token ; Ollama est le plus simple ; vLLM offre le meilleur débit en mode batch.** Choisissez selon votre cas d\'usage : chat occasionnel → Ollama ; vitesse monoposte → llama.cpp ; multi-utilisateurs/batch → vLLM. Les trois exécutent les mêmes modèles et produisent des sorties identiques — seuls la vitesse et le débit diffèrent.',
-      metaDescription: 'llama.cpp : 38 tok/s par token (plus rapide). Ollama : 5 min (plus simple). vLLM : 250+ tok/s batch (meilleur débit). Benchmarks RTX 4090.',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-fr.webp",
+      title: "llama.cpp vs Ollama vs vLLM 2026 : vitesse et GPU",
+      seoTitle: "llama.cpp vs Ollama vs vLLM 2026 : vitesse et GPU",
+      intro: "llama.cpp, Ollama et vLLM exécutent des modèles de langage à poids ouverts sur votre propre matériel et proposent tous une API compatible OpenAI. Ils diffèrent par ce que vous devez configurer et par leur usage prévu. Ce comparatif s'appuie sur la documentation officielle de chaque projet ; PromptQuorum n'a réalisé aucun test de vitesse.",
+      metaDescription: "llama.cpp, Ollama et vLLM comparés : Ollama est-il plus lent, lequel sert de nombreux utilisateurs et lequel tourne sur Mac, Windows ou GPU AMD ?",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-26',
-      leadAnswerBlock: '**llama.cpp est le plus rapide par token ; Ollama est le plus simple ; vLLM offre le meilleur débit en mode batch. Choisissez selon votre cas d\'usage : chat occasionnel → Ollama ; vitesse monoposte → llama.cpp ; multi-utilisateurs/batch → vLLM.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Choisissez Ollama pour lancer un modèle au plus vite, llama.cpp pour contrôler chaque réglage, et vLLM lorsqu'un serveur doit répondre à de nombreuses requêtes en même temps. Les trois gèrent les requêtes parallèles.**",
       audience: 'Développeurs familiers avec Ollama ou LM Studio souhaitant optimiser leurs workflows LLM locaux',
-      readTime: '9 min de lecture',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLM Backend',
-      toc: [
-        { label: 'Points clés', anchor: '#tldr' },
-        { label: 'Benchmarks de vitesse', anchor: '#speed' },
-        { label: 'Tableau comparatif', anchor: '#features' },
-        { label: 'Batching & débit', anchor: '#batching' },
-        { label: 'Complexité d\'installation', anchor: '#setup' },
-        { label: 'Compatibilité API', anchor: '#api' },
-        { label: 'Quand utiliser chaque backend ?', anchor: '#when' },
-        { label: 'Erreurs courantes', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026 : Vitesse & Benchmarks GPU',
-        'description': 'llama.cpp : 38 tok/s par token (plus rapide). Ollama : 5 min (plus simple). vLLM : 250+ tok/s batch (meilleur débit). Benchmarks RTX 4090. Avril 2026.',
-        'url': 'https://www.promptquorum.com/fr/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-26',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      readTime: '5 min de lecture',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp vs Ollama vs vLLM 2026 : vitesse et GPU",
+        "description": "llama.cpp, Ollama et vLLM comparés : Ollama est-il plus lent, lequel sert de nombreux utilisateurs et lequel tourne sur Mac, Windows ou GPU AMD ?",
+        "url": "https://www.promptquorum.com/fr/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "fr"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'Quel backend utiliser en tant que débutant ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. Une commande, téléchargement automatique des modèles, interface claire.',
-            },
+            "@type": "Question",
+            "name": "Ollama est-il plus lent que llama.cpp ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pas d'une valeur fixe. Cela dépend de la version, des réglages, du modèle et du matériel. Ollama choisit beaucoup de réglages lui-même : comparez avec le même modèle, la même précision et le même contexte."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Lequel est le plus rapide ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Pour une requête unique : llama.cpp (~3 % plus rapide qu\'Ollama). Pour 10 requêtes simultanées : vLLM (~7× plus rapide).',
-            },
+            "@type": "Question",
+            "name": "vLLM est-il plus rapide que llama.cpp ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLM est conçu pour le débit avec de nombreuses requêtes simultanées. Pour un seul utilisateur, le résultat dépend du matériel et du modèle ; nous ne l'avons pas mesuré."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Puis-je utiliser llama.cpp à la place d\'Ollama ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui, mais installation plus complexe. Le gain de vitesse est négligeable (3–5 %) pour la plupart des usages.',
-            },
+            "@type": "Question",
+            "name": "Que choisir quand on débute ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama, car une seule commande télécharge et lance un modèle."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'vLLM est-il prêt pour la production ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui. Utilisé dans de vrais déploiements. Courbe d\'apprentissage plus élevée, mais idéal pour un débit élevé.',
-            },
+            "@type": "Question",
+            "name": "vLLM fonctionne-t-il sur Mac ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sur Apple Silicon, oui, grâce au plugin communautaire vLLM-Metal. Une version CPU existe aussi."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Puis-je changer de backend sans réentraîner ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp et Ollama utilisent le format GGUF (interchangeables directement). vLLM utilise SafeTensors et nécessite une conversion du modèle.',
-            },
+            "@type": "Question",
+            "name": "vLLM peut-il charger des fichiers GGUF ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, avec le plugin GGUF séparé. La documentation de vLLM qualifie ce support de très expérimental et peu optimisé."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Quel backend est le plus stable ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama (architecture simple, moins de bugs). llama.cpp est également stable. vLLM se met à jour fréquemment (nouvelles fonctionnalités, changements majeurs occasionnels).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM fonctionne-t-il sur Mac ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Non. vLLM nécessite NVIDIA CUDA. Pour Mac, utilisez llama.cpp ou Ollama avec accélération Metal.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Lequel est le plus rapide : llama.cpp, Ollama ou vLLM ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Requêtes uniques : llama.cpp (38 tok/s sur RTX 4090). Utilisateurs simultanés : vLLM (250+ tok/s avec traitement par lots continu, 5–7× plus rapide). Ollama est 5–10% plus lent que llama.cpp mais plus simple à configurer.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Lequel de llama.cpp, Ollama ou vLLM est le plus rapide ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Pour une requête unique : llama.cpp est environ 3 % plus rapide qu\'Ollama (36 vs 34 tok/s sur RTX 4090). Pour 10 requêtes simultanées : vLLM est environ 7× plus rapide grâce au batching natif (250+ tok/s vs 34 tok/s).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment Ollama se compare-t-il à llama.cpp en termes de vitesse de tokens en 2026 ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama atteint 34–48 tokens/s (RTX 4090), tandis que llama.cpp atteint 36–52 tokens/s. Ollama est 5–10 % plus lent en raison de la surcharge d\'abstraction, mais la différence est négligeable pour le chat interactif. Ollama échange 5 % de vitesse contre un temps de configuration 95 % plus rapide.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quels sont les benchmarks de performance d\'Ollama vs vLLM vs llama.cpp ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Benchmarks à requête unique (RTX 4090, Llama 70B Q4) : llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Débit en batch (10 requêtes simultanées) : vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM domine pour la production ; llama.cpp et Ollama sont équivalents pour un utilisateur unique.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "Puis-je faire tourner les trois sur une seule machine ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, sur des ports différents, si la mémoire suffit pour les modèles chargés."
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs Ollama vs vLLM : Comparaison des fonctionnalités',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'Backend d\'inférence compilé depuis les sources. Latence par token la plus faible (36 tok/s). Gestion manuelle des modèles GGUF. API compatible OpenAI via llama-server. Meilleure prise en charge de la quantification. Pas de batching natif.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': 'Installation en une commande, téléchargement automatique des modèles. 34 tok/s. API compatible OpenAI. Batch unique seulement. Idéal pour les débutants et le chat interactif.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'Installation via pip. Débit batch de 250+ tok/s. API OpenAI native. Support multi-GPU. Idéal pour les serveurs API en production et les déploiements multi-utilisateurs.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre : la comparaison de vitesse llama.cpp vs Ollama vs vLLM (RTX 4090, Llama 3 70B Q4 — 36 vs 34 vs 32 tok/s), le tableau comparatif (11 fonctionnalités dont compatibilité API OpenAI et traitement batch), la comparaison de débit batch (requête unique vs 10 simultanées : 36 tok/s vs 250+ tok/s), la complexité d\'installation, la compatibilité API et 4 erreurs courantes de sélection de backend. Téléchargez le PDF comme référence de sélection de backend LLM local.',
+      toc: [
+        { label: "L'essentiel", anchor: "#tldr" },
+        { label: "llama.cpp, Ollama et vLLM côte à côte", anchor: "#features" },
+        { label: "Ollama est-il plus lent que llama.cpp, et vLLM plus rapide ?", anchor: "#speed" },
+        { label: "Les trois traitent plusieurs requêtes à la fois", anchor: "#batching" },
+        { label: "Le matériel et le système comptent beaucoup", anchor: "#hardware" },
+        { label: "Ollama demande le moins d'étapes", anchor: "#setup" },
+        { label: "Les trois proposent une API compatible OpenAI", anchor: "#api" },
+        { label: "Lequel choisir ?", anchor: "#when" },
+        { label: "Erreurs fréquentes au moment de choisir", anchor: "#mistakes" },
+        { label: "Questions fréquentes", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "L'essentiel",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: "llama.cpp est le backend le plus rapide par token, Ollama le plus simple à configurer, et vLLM offre le meilleur débit pour les utilisateurs simultanés -- les trois exécutent des modèles identiques et produisent une sortie identique, ne différant que par la vitesse et la complexité de configuration." },
-            { type: 'plain-terms', text: "Ce sont trois programmes différents pour exécuter des modèles d'IA sur votre propre matériel. llama.cpp est le moteur brut, le plus rapide, mais nécessite une configuration manuelle. Ollama l'enveloppe dans une installation en une commande, un peu plus lente mais bien plus simple. vLLM est conçu pour servir de nombreux utilisateurs à la fois (comme un chatbot d'entreprise) et est nettement plus rapide pour traiter plusieurs requêtes simultanément, bien qu'il ait une courbe d'apprentissage plus raide." },
+            { type: "one-sentence", text: "Ollama est le plus simple à démarrer, llama.cpp offre le contrôle le plus direct, et vLLM est un moteur de service conçu pour de nombreuses requêtes simultanées." },
+            { type: "plain-terms", text: "Les trois sont des programmes qui font tourner un modèle d'IA sur votre ordinateur ou serveur. Ollama fait l'essentiel de la configuration, llama.cpp permet d'ajuster les détails, et vLLM vise les serveurs utilisés par beaucoup de personnes." },
           ],
           items: [
-            '**llama.cpp :** Latence par token la plus faible. Idéal pour le chat interactif. Dépendances minimales.',
-            '**Ollama :** Le plus simple. Une commande, téléchargement auto des modèles. Légèrement plus lent que llama.cpp (5–10 %).',
-            '**vLLM :** Meilleur débit sur les requêtes batch. Idéal pour les serveurs API en production. Courbe d\'apprentissage plus élevée.',
-            'Chat monoposte : llama.cpp ou Ollama (vitesses quasi identiques).',
-            'API multi-utilisateurs : vLLM (débit 3–5× supérieur).',
-            'Usage occasionnel : Ollama (simplicité imbattable).',
-            'Les trois produisent des sorties identiques — seuls la vitesse et le débit diffèrent.',
-            'Les trois peuvent coexister sur la même machine (ports différents), sans conflit.',
+            "**Ollama :** installez, puis `ollama run <model>`. Les requêtes parallèles se règlent avec `OLLAMA_NUM_PARALLEL`.",
+            "**llama.cpp :** `llama serve` lance un serveur compatible OpenAI, avec le batching continu activé par défaut.",
+            "**vLLM :** `vllm serve <model>` sous Linux ; construit autour du batching continu.",
+            "**Mac :** llama.cpp et Ollama utilisent Metal ; vLLM nécessite le plugin communautaire vLLM-Metal.",
+            "**Vitesse :** il n'existe pas de classement unique. Mesurez avec votre modèle et votre matériel.",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: 'Benchmarks de vitesse — RTX 4090 24 Go',
-          content: '**llama.cpp mène avec 38 tok/s en mode monoposte ; vLLM domine avec 250+ tok/s en batch.** Mesuré sur RTX 4090 24 Go, Llama 3.3 70B Q4_K_M, requête unique, avril 2026 :',
+        features: {
+          id: "features",
+          title: "llama.cpp, Ollama et vLLM côte à côte",
+          content: "**Les principales différences portent sur l'installation, le format des modèles et les systèmes pris en charge.**",
+          columns: ["Critère", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/s': '38', 'ms/token': '26', 'VRAM utilisé': '39 Go', 'Débit par lots': 'N/A (pas de batch)' },
-            { 'Backend': 'Ollama', 'Tokens/s': '36', 'ms/token': '28', 'VRAM utilisé': '39 Go', 'Débit par lots': 'N/A (lot unique)' },
-            { 'Backend': 'vLLM', 'Tokens/s': '34', 'ms/token': '29', 'VRAM utilisé': '41 Go', 'Débit par lots': '250+ tok/s (continu)' },
+            {"Critère": "Usage principal", "llama.cpp": "Inférence locale flexible", "Ollama": "Usage local simple", "vLLM": "Servir beaucoup de requêtes"},
+            {"Critère": "Installation", "llama.cpp": "Gestionnaire de paquets ou binaire", "Ollama": "Installeur ou script", "vLLM": "Paquet Python"},
+            {"Critère": "Format de modèle", "llama.cpp": "GGUF", "Ollama": "Bibliothèque Ollama, import GGUF", "vLLM": "Hugging Face ; GGUF via plugin"},
+            {"Critère": "Requêtes parallèles", "llama.cpp": "Oui, slots du serveur", "Ollama": "Oui, réglable", "vLLM": "Oui, batching continu"},
+            {"Critère": "Plusieurs GPU", "llama.cpp": "Oui, modes de répartition", "Ollama": "Oui, répartit les gros modèles", "vLLM": "Oui"},
+            {"Critère": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "Via le plugin vLLM-Metal"},
+            {"Critère": "Windows", "llama.cpp": "Oui", "Ollama": "Oui", "vLLM": "Via WSL"},
+            {"Critère": "Licence", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['Backend', 'Tokens/s', 'ms/token', 'VRAM utilisé', 'Débit par lots'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-fr.svg',
-          imageCaption: 'Vitesse & débit comparés : llama.cpp 38 tok/s (26 ms/token), Ollama 36 tok/s, vLLM 34 tok/s en monoposte, mais vLLM 250+ tok/s en batch (10 requêtes simultanées).',
         },
-        'speedRTX3060': {
-          title: 'Benchmarks de vitesse — RTX 3060 12 Go',
-          content: 'Mesuré sur RTX 3060 12 Go, Llama 3.1 8B Q4_K_M, requête unique, avril 2026 :',
-          rows: [
-            { 'Backend': 'llama.cpp', 'Tokens/s': '52', 'ms/token': '19', 'VRAM utilisé': '5.2 Go', 'Débit par lots': 'N/A' },
-            { 'Backend': 'Ollama', 'Tokens/s': '48', 'ms/token': '21', 'VRAM utilisé': '5.4 Go', 'Débit par lots': 'N/A' },
-            { 'Backend': 'vLLM', 'Tokens/s': '45', 'ms/token': '22', 'VRAM utilisé': '6.1 Go', 'Débit par lots': '180 tok/s (lot=8)' },
-          ],
-          columns: ['Backend', 'Tokens/s', 'ms/token', 'VRAM utilisé', 'Débit par lots'],
-        },
-        'features': { id: 'features',
-          title: 'Tableau comparatif',
-          content: '**llama.cpp : meilleure quantification & vitesse brute. Ollama : installation la plus simple. vLLM : meilleur batching pour la production.**',
-          rows: [
-            { 'Fonctionnalité': 'Temps d\'installation', 'llama.cpp': '30 min (compilation)', 'Ollama': '5 min (une commande)', 'vLLM': '15 min (pip install)' },
-            { 'Fonctionnalité': 'API OpenAI-compatible', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (native)', 'vLLM': '✅ (native)' },
-            { 'Fonctionnalité': 'Format de modèle', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { 'Fonctionnalité': 'Support GPU', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'CUDA uniquement' },
-            { 'Fonctionnalité': 'Traitement par lots', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ continu' },
-            { 'Fonctionnalité': 'Multi-GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ parallèle tenseur' },
-            { 'Fonctionnalité': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { 'Fonctionnalité': 'Interface de chat', 'llama.cpp': '❌ (serveur uniquement)', 'Ollama': '❌ (requiert Open WebUI)', 'vLLM': '❌ (API uniquement)' },
-            { 'Fonctionnalité': 'Licence', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['Fonctionnalité', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': { id: 'batching',
-          title: 'Batching & débit',
-          content: '**vLLM traite 32+ requêtes en parallèle ; llama.cpp et Ollama traitent une requête à la fois.** Voici l\'avantage de vLLM :',
+        speed: {
+          id: "speed",
+          title: "Ollama est-il plus lent que llama.cpp, et vLLM plus rapide ?",
+          content: "**Il n'y a pas de pourcentage fixe : la vitesse dépend du modèle, de la quantification, de la longueur de contexte, du matériel, de la version et du nombre de requêtes simultanées.** Nous n'avons pas mesuré les trois entre eux et ne donnons donc aucun chiffre en tokens par seconde. Pour comparer équitablement :",
           items: [
-            '**llama.cpp :** Pas de batching natif. Une requête à la fois. Latence : 27 ms/token. Débit : 36 tok/s.',
-            '**Ollama :** Batch unique seulement. Impossible de traiter 2+ requêtes en parallèle. Même débit que llama.cpp.',
-            '**vLLM :** Batching continu natif (gère dynamiquement les requêtes simultanées). Traite 32 requêtes en même temps. Débit : 250+ tok/s sur le même RTX 4090.',
-            'L\'avantage de vLLM se multiplie avec le nombre d\'utilisateurs. Pour des serveurs API avec 10+ utilisateurs : vLLM est incontournable.',
+            "Utilisez le même modèle, à la même précision et avec la même longueur de contexte.",
+            "Vérifiez que le modèle est entièrement sur le GPU dans chaque outil.",
+            "Mesurez séparément une requête seule et plusieurs requêtes parallèles ; l'ordre peut changer.",
+            "Utilisez `ollama run <model> --verbose` pour Ollama, `llama-bench` pour llama.cpp et `vllm bench serve` pour vLLM. Ces outils ne mesurent pas de la même façon : pour une comparaison directe, envoyez les mêmes requêtes à chaque serveur API et chronométrez.",
           ],
         },
-        'setup': { id: 'setup',
-          title: 'Complexité d\'installation',
-          content: [
-            '**Ollama est le plus simple (5 min) ; vLLM nécessite Python (15 min) ; llama.cpp nécessite une compilation (30 min).**',
-            '',
-            '**llama.cpp :** Compilation depuis les sources ou téléchargement d\'un binaire. Gestion manuelle des fichiers modèles. 30 min.',
-            '**Ollama :** `brew install ollama` ou téléchargement de l\'installeur. `ollama run llama3.2`. 5 min.',
-            '**vLLM :** `pip install vllm`, puis `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. 15 min (Python + dépendances).',
-            'Vainqueur pour la simplicité : **Ollama**.',
-          ],
-        },
-        'api': { id: 'api',
-          title: 'Compatibilité API',
-          content: [
-            '**Les trois supportent désormais les API compatibles OpenAI ; Ollama et vLLM sont les plus simples.**',
-            '',
-            '**llama.cpp :** API compatible OpenAI (via `llama-server`, ajouté fin 2024). Compatible avec les extensions IDE.',
-            '**Ollama :** API compatible OpenAI (via `ollama serve` + bibliothèque cliente). Compatible avec la plupart des extensions IDE.',
-            '**vLLM :** API compatible OpenAI (endpoint natif `/v1/chat/completions`). Meilleure compatibilité.',
-            'Pour l\'intégration IDE (VS Code, Cursor) : Ollama ou vLLM. Évitez llama.cpp.',
-          ],
-        },
-        'when': { id: 'when',
-          title: 'Quand utiliser chaque backend ?',
-          content: [
-            '**llama.cpp :** Dépendances minimales, vitesse brute. Idéal pour construire un moteur d\'inférence personnalisé. Meilleur choix sur Mac (accélération Metal).',
-            '**Ollama :** Simplicité tout-en-un. Idéal pour les interfaces de chat et l\'usage personnel. Compatible Mac, Linux, Windows.',
-            '**vLLM :** Serveur API en production. Idéal pour les déploiements multi-utilisateurs et les besoins de débit élevé. **Nécessite NVIDIA CUDA — incompatible avec Apple Silicon (M1/M2/M3/M4).**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-fr.svg',
-          imageCaption: 'Matrice de sélection du backend : Ollama idéal pour le chat personnel (1 utilisateur). llama.cpp pour l\'inférence personnalisée. vLLM seul choix pour les API en production avec 10+ utilisateurs simultanés. Les trois produisent des sorties identiques.',
-        },
-        'mistakes': { id: 'mistakes',
-          title: 'Erreurs courantes dans le choix du backend',
+        batching: {
+          id: "batching",
+          title: "Les trois traitent plusieurs requêtes à la fois",
+          content: "**La différence tient à l'orientation de la conception, pas à la présence ou l'absence de la fonction.**",
           items: [
-            '**Erreur : Supposer que llama.cpp est toujours le plus rapide.** C\'est vrai uniquement pour la latence par token. vLLM est jusqu\'à 7× plus rapide pour les requêtes batch (10+ utilisateurs simultanés).',
-            '**Erreur : Sous-estimer Ollama.** Ollama n\'est que 5–10 % plus lent que llama.cpp pur — une différence négligeable pour le chat interactif où 34 tok/s paraît instantané.',
-            '**Erreur : Croire qu\'il faut choisir un seul backend.** Les trois peuvent coexister sur des ports différents. Ollama pour le chat personnel, vLLM pour votre serveur API.',
-            '**Erreur : Utiliser vLLM pour un chat monoposte.** L\'avantage de vLLM est le batching. Pour un utilisateur unique, l\'installation plus simple d\'Ollama est préférable.',
+            "**vLLM :** batching continu des requêtes entrantes, préremplissage par morceaux et cache de préfixes. C'est celui qui est conçu pour de nombreux utilisateurs.",
+            "**llama.cpp :** le serveur prend en charge le décodage parallèle pour plusieurs utilisateurs. Le batching continu est actif par défaut ; `--parallel` fixe le nombre de slots.",
+            "**Ollama :** `OLLAMA_NUM_PARALLEL` fixe le nombre de requêtes qu'un modèle traite simultanément. Hors MLX sur matériel Apple, la valeur par défaut est 1, et davantage de slots demandent plus de mémoire.",
           ],
         },
-        'regionalContext': {
-          title: 'Contexte régional & résidence des données',
-          content: [
-            '**UE/RGPD :** Les trois backends fonctionnent entièrement on-premises. Aucune donnée ne quitte votre infrastructure, ce qui dispense de la conclusion d\'un accord de sous-traitance au sens de l\'article 28 du RGPD. La CNIL recommande l\'inférence locale pour le traitement de données professionnelles sensibles (financières, médicales, juridiques). Recommandé pour les secteurs financier, santé et juridique en Europe.',
-            '**Japon/APPI :** L\'inférence on-premises satisfait aux exigences de l\'APPI pour les données personnelles sensibles. vLLM est utilisé dans des déploiements d\'entreprise japonais pour le traitement de documents en batch.',
-            '**Chine/Loi sur la sécurité des données (2021) :** L\'inférence locale évite les restrictions au transfert transfrontalier de données. llama.cpp et Ollama sont couramment utilisés en Chine avec les modèles Qwen3.',
+        hardware: {
+          id: "hardware",
+          title: "Le matériel et le système comptent beaucoup",
+          content: "**llama.cpp et Ollama tournent sous macOS, Windows et Linux ; vLLM est conçu pour Linux.**",
+          items: [
+            "**llama.cpp :** les backends incluent Metal, CUDA et Vulkan. Plusieurs GPU peuvent se partager un modèle avec `--split-mode`.",
+            "**Ollama :** prend en charge les GPU NVIDIA et AMD, Apple Metal et Vulkan. Un modèle trop grand pour un GPU est réparti sur tous les GPU disponibles.",
+            "**vLLM :** prend en charge les GPU NVIDIA, AMD et Intel ainsi que les CPU. Apple Silicon passe par le plugin communautaire vLLM-Metal. Sous Windows, utilisez WSL.",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'Questions fréquemment posées',
+        setup: {
+          id: "setup",
+          title: "Ollama demande le moins d'étapes",
+          content: "**Une fois les prérequis réunis, chaque outil démarre en une ou deux commandes.** Le bloc de code montre une méthode pour chacun ; vLLM exige Linux et Python 3.11 à 3.14.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "Les trois proposent une API compatible OpenAI",
+          content: "**Un programme écrit pour l'API OpenAI peut généralement viser l'un des trois en changeant l'URL de base.** Chaque serveur ne couvre pas toutes les fonctions d'OpenAI.",
+          items: [
+            "**llama.cpp :** le projet ne revendique pas une compatibilité complète, mais indique qu'elle suffit pour de nombreuses applications.",
+            "**Ollama :** URL de base `http://localhost:11434/v1/`.",
+            "**vLLM :** serveur compatible OpenAI, avec aussi une API Anthropic Messages.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "Lequel choisir ?",
+          items: [
+            "**Discuter ou coder en local avec peu de configuration :** Ollama.",
+            "**Régler les couches, la répartition et le serveur, ou utiliser un matériel inhabituel :** llama.cpp.",
+            "**Servir une équipe ou une application avec beaucoup d'utilisateurs simultanés sous Linux :** vLLM.",
+            "**Vous êtes sur Mac :** commencez par Ollama ou llama.cpp.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "Erreurs fréquentes au moment de choisir",
+          items: [
+            "**Croire que llama.cpp et Ollama ne traitent qu'une requête à la fois.** Les deux gèrent les requêtes parallèles.",
+            "**Croire que vLLM exige une carte NVIDIA.** Les GPU AMD et Intel et les CPU sont aussi pris en charge.",
+            "**Comparer la vitesse avec des quantifications différentes.** Un fichier GGUF et un checkpoint Hugging Face n'ont pas forcément la même précision.",
+            "**Attendre des réponses identiques.** Les formats, réglages par défaut et paramètres d'échantillonnage peuvent modifier le résultat.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "Questions fréquentes",
           faqs: [
-            { q: 'Quel backend utiliser en tant que débutant ?', a: 'Ollama. Une commande, téléchargement automatique des modèles, interface claire.' },
-            { q: 'Lequel est le plus rapide ?', a: 'Pour une requête unique : llama.cpp (~3 % plus rapide qu\'Ollama). Pour 10 requêtes simultanées : vLLM (~7× plus rapide).' },
-            { q: 'Puis-je utiliser llama.cpp à la place d\'Ollama ?', a: 'Oui, mais installation plus complexe. Le gain de vitesse est négligeable (3–5 %) pour la plupart des usages.' },
-            { q: 'vLLM est-il prêt pour la production ?', a: 'Oui. Utilisé dans de vrais déploiements. Courbe d\'apprentissage plus élevée, mais idéal pour un débit élevé.' },
-            { q: 'Puis-je changer de backend sans réentraîner ?', a: 'llama.cpp et Ollama utilisent le format GGUF (interchangeables directement). vLLM utilise SafeTensors et nécessite une conversion du modèle.' },
-            { q: 'Quel backend est le plus stable ?', a: 'Ollama (architecture simple, moins de bugs). llama.cpp est également stable. vLLM se met à jour fréquemment (nouvelles fonctionnalités, changements majeurs occasionnels).' },
-            { q: 'vLLM fonctionne-t-il sur Mac ?', a: 'Non. vLLM nécessite NVIDIA CUDA. Pour Mac, utilisez llama.cpp ou Ollama avec accélération Metal.' },
-            { q: 'Lequel est le plus rapide : llama.cpp, Ollama ou vLLM ?', a: 'Requêtes uniques : llama.cpp (38 tok/s sur RTX 4090). Utilisateurs simultanés : vLLM (250+ tok/s avec traitement par lots continu, 5–7× plus rapide). Ollama est 5–10% plus lent que llama.cpp mais plus simple à configurer.' },
-            { q: 'Lequel de llama.cpp, Ollama ou vLLM est le plus rapide ?', a: 'Pour une requête unique : llama.cpp est environ 3 % plus rapide qu\'Ollama (36 vs 34 tok/s sur RTX 4090). Pour 10 requêtes simultanées : vLLM est environ 7× plus rapide grâce au batching natif (250+ tok/s vs 34 tok/s).' },
-            { q: 'Comment Ollama se compare-t-il à llama.cpp en termes de vitesse de tokens en 2026 ?', a: 'Ollama atteint 34–48 tokens/s (RTX 4090), tandis que llama.cpp atteint 36–52 tokens/s. Ollama est 5–10 % plus lent en raison de la surcharge d\'abstraction, mais la différence est négligeable pour le chat interactif. Ollama échange 5 % de vitesse contre un temps de configuration 95 % plus rapide.' },
-            { q: 'Quels sont les benchmarks de performance d\'Ollama vs vLLM vs llama.cpp ?', a: 'Benchmarks à requête unique (RTX 4090, Llama 70B Q4) : llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. Débit en batch (10 requêtes simultanées) : vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM domine pour la production ; llama.cpp et Ollama sont équivalents pour un utilisateur unique.' },
+            { q: "Ollama est-il plus lent que llama.cpp ?", a: "Pas d'une valeur fixe. Cela dépend de la version, des réglages, du modèle et du matériel. Ollama choisit beaucoup de réglages lui-même : comparez avec le même modèle, la même précision et le même contexte." },
+            { q: "vLLM est-il plus rapide que llama.cpp ?", a: "vLLM est conçu pour le débit avec de nombreuses requêtes simultanées. Pour un seul utilisateur, le résultat dépend du matériel et du modèle ; nous ne l'avons pas mesuré." },
+            { q: "Que choisir quand on débute ?", a: "Ollama, car une seule commande télécharge et lance un modèle." },
+            { q: "vLLM fonctionne-t-il sur Mac ?", a: "Sur Apple Silicon, oui, grâce au plugin communautaire vLLM-Metal. Une version CPU existe aussi." },
+            { q: "vLLM peut-il charger des fichiers GGUF ?", a: "Oui, avec le plugin GGUF séparé. La documentation de vLLM qualifie ce support de très expérimental et peu optimisé." },
+            { q: "Puis-je faire tourner les trois sur une seule machine ?", a: "Oui, sur des ports différents, si la mémoire suffit pour les modèles chargés." },
           ],
         },
-        'relatedReading': {
-          title: 'Articles connexes',
+        relatedReading: {
+          title: "À lire aussi",
           items: [
-            '[Ollama vs LM Studio : Lequel choisir ?](/fr/local-llms/ollama-vs-lm-studio) — Comparaison côte à côte des deux interfaces LLM locales les plus populaires',
-            '[Meilleure stack LLM locale par cas d\'usage (2026)](/fr/local-llms/best-local-llm-stack-use-case) — Combinaisons recommandées pour le chat, le code et le serving API',
-            '[Text Generation WebUI vs vLLM vs llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — Comparaison approfondie incluant les frontends de type AUTOMATIC1111',
-            '[Meilleurs frontends LLM locaux (2026)](/fr/local-llms/best-local-llm-frontends) — OpenWebUI, Chatbot UI et 8 autres options classées',
-            '[Installer Ollama](/fr/local-llms/how-to-install-ollama) — Guide d\'installation en 2 minutes pour macOS, Windows & Linux',
-            '[API compatible OpenAI pour LLM local](/fr/local-llms/local-llm-openai-compatible-api) — Remplacement drop-in de l\'API OpenAI avec des modèles locaux',
-            '[Xinference: Exécuter Llama, Qwen et ChatGLM en Local](/fr/local-llms/xinference-llama-qwen-chatglm-mistral) -- Déployez des modèles open-source avec Xinference.',
+            "[Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)",
+            "[Installer Ollama](/fr/local-llms/how-to-install-ollama)",
+            "[API locale compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI vs vLLM vs llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: 'Sources',
+        sources: {
+          title: "Sources",
           items: [
-            '[llama.cpp GitHub — dépôt officiel et benchmarks](https://github.com/ggerganov/llama.cpp)',
-            '[Documentation Ollama — installation, modèles, référence API](https://ollama.com/docs)',
-            '[Documentation vLLM & benchmarks — batching continu et comparaison de débit](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[Issues GitHub vLLM — benchmarks communautaires et discussions sur les performances](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     ja: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'ツール＆インターフェイス',
-      title: 'llama.cpp vs Ollama vs vLLM 2026：速度・バッチ処理・GPU性能比較',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ja.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026：速度・バッチ処理・GPU性能比較',
-      intro: '**llama.cppはトークンあたりの速度が最速、Ollamaは最もシンプル、vLLMはスループット/バッチ処理が最高です。** 選択基準：カジュアルなチャット → Ollama；シングルユーザーの速度重視 → llama.cpp；マルチユーザー/バッチ処理 → vLLM。3つとも同じモデルを実行し、同一の出力を生成します — 速度とスループットのみ異なります。',
-      metaDescription: 'llama.cpp：シングルトークン最速（38 tok/s）。Ollama：最も簡単（5分）。vLLM：最大スループット（250+ tok/s）。RTX 4090ベンチマーク。',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ja.webp",
+      title: "llama.cpp・Ollamaの違いとvLLM 2026",
+      seoTitle: "llama.cpp・Ollamaの違いとvLLM 2026",
+      intro: "llama.cpp、Ollama、vLLMはいずれもオープンウェイトの言語モデルを自分のハードウェアで動かし、OpenAI互換APIを提供します。違いは、自分で設定する量と想定している用途です。この比較は各プロジェクトの公式ドキュメントに基づいており、PromptQuorumは速度テストを行っていません。",
+      metaDescription: "llama.cpp、Ollama、vLLMを比較。Ollamaは遅いのか、多人数に向くのはどれか、Mac・Windows・AMDでの対応、各APIサーバーの起動方法を公式ドキュメントに基づいて解説します。",
       publishDate: '2026-04-05',
-      dateModified: '2026-08-26',
-      leadAnswerBlock: '**llama.cppはトークンあたりの速度が最速、Ollamaは最もシンプル、vLLMはスループット/バッチ処理が最高です。選択基準：カジュアルなチャット → Ollama；シングルユーザーの速度重視 → llama.cpp；マルチユーザー/バッチ処理 → vLLM。**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**最短でモデルを動かすならOllama、設定を細かく制御したいならllama.cpp、1台のサーバーで多数のリクエストを同時にさばくならvLLMを選びます。3つとも並列リクエストに対応しています。**",
       audience: 'ローカルLLMワークフローを最適化したい、OllamaやLM Studioに慣れた開発者',
-      readTime: '9分で読める',
       educationalLevel: 'Intermediate',
       primaryTerm: 'LLMバックエンド',
-      toc: [
-        { label: '重要ポイント', anchor: '#tldr' },
-        { label: '速度ベンチマーク', anchor: '#speed' },
-        { label: '機能比較表', anchor: '#features' },
-        { label: 'バッチ処理とスループット', anchor: '#batching' },
-        { label: 'セットアップの複雑さ', anchor: '#setup' },
-        { label: 'API互換性', anchor: '#api' },
-        { label: '使い分けガイド', anchor: '#when' },
-        { label: 'よくある誤解', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026：速度・バッチ処理・GPU性能比較',
-        'description': 'llama.cpp：シングルトークン最速（38 tok/s）。Ollama：最も簡単（5分）。vLLM：最大スループット（250+ tok/s）。RTX 4090ベンチマーク。2026年4月。',
-        'url': 'https://www.promptquorum.com/ja/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-26',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      readTime: '5分で読める',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp・Ollamaの違いとvLLM 2026",
+        "description": "llama.cpp、Ollama、vLLMを比較。Ollamaは遅いのか、多人数に向くのはどれか、Mac・Windows・AMDでの対応、各APIサーバーの起動方法を公式ドキュメントに基づいて解説します。",
+        "url": "https://www.promptquorum.com/ja/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "ja"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': '初心者にはどのバックエンドが向いていますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollamaです、1コマンド、モデルは自動DL、シンプルなインターフェイス。',
-            },
+            "@type": "Question",
+            "name": "llama.cppとOllamaの違いは何ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollamaはインストールとモデル管理をまとめて行うツールで、少ない操作でモデルを動かせます。llama.cppはサーバーや分割などの設定を直接指定できる推論ソフトです。どちらもOpenAI互換APIと並列リクエストに対応しています。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': '最も速いのはどれですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'シングルリクエスト：llama.cpp（Ollamaより約3%高速）。10同時リクエスト：vLLM（約7倍高速）。',
-            },
+            "@type": "Question",
+            "name": "Ollamaはllama.cppより遅いですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "一定の差があるわけではありません。バージョン、設定、モデル、ハードウェアによります。Ollamaは多くの設定を自動で決めるため、モデル、精度、コンテキスト長をそろえて比べてください。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'llama.cppをOllamaの代わりに使えますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '使えますがセットアップがより複雑。速度向上は3−5%でほとんどのユーザーには無視できる差です。',
-            },
+            "@type": "Question",
+            "name": "vLLMはllama.cppより速いですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLMは多数の同時リクエストでのスループットを重視した設計です。1人で使う場合はハードウェアとモデル次第で、当サイトでは測定していません。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'vLLMは本番環境で利用できますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。実際の本番環境で利用されています。学習コストは高いですが、高スループットには最適。',
-            },
+            "@type": "Question",
+            "name": "初心者にはどれが向いていますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollamaです。1つのコマンドでモデルのダウンロードと実行ができます。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': '再学習なしにバックエンドを切り替えられますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cppとOllamaはGGUF形式（直接交換可能）。vLLMはSafeTensorsを使用しモデル変換が必要。',
-            },
+            "@type": "Question",
+            "name": "vLLMはMacで使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Apple Siliconでは、コミュニティが保守するプラグインvLLM-Metalで使えます。CPU版もあります。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': '最も安定しているのはどれですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama（シンプルな構造、バグが少ない）。llama.cppも安定。vLLMは頻繁に更新（新機能多い一方、Breaking Changesあり）。',
-            },
+            "@type": "Question",
+            "name": "vLLMはGGUFファイルを読み込めますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "別途GGUFプラグインを入れれば可能です。vLLMのドキュメントは、この対応を非常に実験的で最適化が不十分だとしています。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'vLLMはMacで動作しますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'いいえ。vLLMはNVIDIA CUDA必須。MacではMetal加速のllama.cppまたはOllamaを使用してください。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'llama.cpp、Ollama、vLLMの中で最も速いのはどれですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'シングルリクエスト：llama.cpp（RTX 4090で38 tok/s）。同時ユーザー：vLLM（連続バッチで250+ tok/s、5–7倍高速）。Ollamaはllama.cppより5–10%遅いですが、セットアップがより簡単です。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLMはMac Apple Siliconで動作しますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'いいえ。vLLMはNVIDIA CUDAが必要で、Apple Siliconには対応していません。Macではllama.cpp（Metal使用）またはOllama（llama.cpp内部使用）を使用してください。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'llama.cpp、Ollama、vLLMの中で最も速いのはどれですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'シングルリクエスト時：llama.cppがOllamaより約3%高速（RTX 4090で36 vs 34トークン/秒）。10同時リクエスト時：vLLMがネイティブバッチにより約7倍高速（250+トークン/秒 vs 34トークン/秒）。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '2026年時点でOllamaとllama.cppのトークン速度はどう比較されますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollamaは34〜48トークン/秒（RTX 4090）を達成し、llama.cppは36〜52トークン/秒に達します。Ollamaは抽象化のオーバーヘッドにより5〜10%遅くなりますが、インタラクティブなチャットではその差は無視できます。Ollamaは5%の速度と引き換えに、セットアップ時間を95%短縮します。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Ollama vs vLLM vs llama.cppのパフォーマンスベンチマークはどうなっていますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'シングルリクエストベンチマーク（RTX 4090、Llama 70B Q4）：llama.cpp 38トークン/秒、Ollama 36トークン/秒、vLLM 34トークン/秒。バッチスループット（10同時リクエスト）：vLLM 250+トークン/秒、llama.cpp 36トークン/秒、Ollama 36トークン/秒。vLLMは本番環境で圧倒的優位、llama.cppとOllamaはシングルユーザーでは同等です。',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "3つを1台で同時に動かせますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "読み込むモデル分のメモリがあれば、別々のポートで動かせます。"
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs Ollama vs vLLM: 機能比較',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': 'ソースコンパイル型の推論バックエンド。最速のシングルトークンレイテンシ（RTX 4090で38トークン/秒）。GGUFモデルの手動管理。llama-server経由のOpenAI互换API。最高の量子化対応。ネイティブバッチなし。' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': '1コマンドインストール、モデル自動ダウンロード。36トークン/秒。OpenAI互换API。シングルバッチのみ。初心者とインタラクティブなチャットに最適。' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'pip installセットアップ。250+トークン/秒のバッチスループット。ネイティブOpenAI API。マルチGPU対応。本番環境のAPIサーバーとマルチユーザーデプロイに最適。' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: '以下のスライドデッキは次の内容をカバーしています：llama.cpp vs Ollama vs vLLMの速度比較（RTX 4090、Llama 3 70B Q4 — 36 vs 34 vs 32トークン/秒）、機能比較表（OpenAI API互换性・バッチ処理を含む）、バッチスループット比較（シングル vs 10同時リクエスト）、セットアップの複雑さ、API互换性、バックエンド選択の4つのよくある誤解。PDFをローカルLLMバックエンド選択リファレンスカードとしてダウンロードできます。',
+      toc: [
+        { label: "要点", anchor: "#tldr" },
+        { label: "llama.cpp・Ollama・vLLMの比較表", anchor: "#features" },
+        { label: "Ollamaはllama.cppより遅い？ vLLMは速い？", anchor: "#speed" },
+        { label: "3つとも複数のリクエストを同時に処理できる", anchor: "#batching" },
+        { label: "ハードウェアとOSで選択肢が変わる", anchor: "#hardware" },
+        { label: "手順が最も少ないのはOllama", anchor: "#setup" },
+        { label: "3つともOpenAI互換APIを提供する", anchor: "#api" },
+        { label: "どれを使うべきか", anchor: "#when" },
+        { label: "選ぶときによくある誤解", anchor: "#mistakes" },
+        { label: "よくある質問", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "要点",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'llama.cppは単一トークンの速度が最速のバックエンドで、Ollamaは最も簡単にセットアップでき、vLLMは同時ユーザー向けに最高のスループットを提供します -- 3つとも同一のモデルを実行し、同一の出力を生成しますが、速度とセットアップの複雑さのみが異なります。' },
-            { type: 'plain-terms', text: 'これらは、自分のハードウェア上でAIモデルを実行するための3つの異なるプログラムです。llama.cppは生の最速エンジンですが、手動セットアップが必要です。Ollamaはそれを1コマンドインストールでラップし、やや遅いですがはるかに簡単です。vLLMは多数のユーザーに同時対応するために構築されており（企業のチャットボットのように）、複数のリクエストを同時に処理する際に劇的に高速ですが、学習曲線はより急です。' },
+            { type: "one-sentence", text: "Ollamaは始めるのが最も簡単で、llama.cppは細かく直接制御でき、vLLMは多数の同時リクエスト向けに設計された推論サーバーです。" },
+            { type: "plain-terms", text: "3つとも、AIモデルを自分のパソコンやサーバーで動かすプログラムです。Ollamaは設定の大部分を自動で行い、llama.cppは細部を調整でき、vLLMは多くの人が使うサーバー向けです。" },
           ],
           items: [
-            '**llama.cpp：** シングルトークンレイテンシが最低。インタラクティブなチャットに最適。依存関係が最少。',
-            '**Ollama：** 最も簡単な操作性。で1コマンド、モデルは自動ダウンロード。トレードオフ：llama.cppよりスループットが5−10%低下。',
-            '**vLLM：** バッチリクエストで最高スループット。本番環境のAPIサーバーに最適。学習コストは高め。',
-            'シングルユーザーチャット：llama.cppまたはOllama（速度はほぼ同等）。',
-            'マルチユーザー API：vLLM（3−5倍高いスループット）。',
-            'カジュアルな利用：Ollama（シンプルさが最大の利点）。',
-            '3つとも同一のモデル出力を生成—速度とスループットのみ異なります。',
-            '3つとも同じマシンで同時実行可能（異なるポート）。競合しません。',
+            "**Ollama：** インストール後に`ollama run <model>`。並列数は`OLLAMA_NUM_PARALLEL`で設定します。",
+            "**llama.cpp：** `llama serve`でOpenAI互換サーバーが起動し、連続バッチ処理は既定で有効です。",
+            "**vLLM：** Linuxで`vllm serve <model>`。連続バッチ処理を中心に設計されています。",
+            "**Mac：** llama.cppとOllamaはMetalを使います。vLLMはコミュニティ製プラグインvLLM-Metalが必要です。",
+            "**速度：** 一律の順位はありません。使うモデルとハードウェアで測定してください。",
           ],
         },
-        'speed': {
-          id: 'speed',
-          title: '速度ベンチマーク',
-          content: '**llama.cppがシングルリクエストで38トークン/秒でリード；vLLMがバッチで250+トークン/秒で圧倒。** RTX 4090 24GB、Llama 3.3 70B Q4_K_M、シングルリクエスト、2026年4月計測：',
+        features: {
+          id: "features",
+          title: "llama.cpp・Ollama・vLLMの比較表",
+          content: "**大きな違いは、インストール方法、モデル形式、対応OSです。**",
+          columns: ["項目", "llama.cpp", "Ollama", "vLLM"],
           rows: [
-            { 'バックエンド': 'llama.cpp', 'トークン/秒': '38', 'ms/トークン': '26', 'VRAM使用量': '39 GB', 'バッチスループット': 'N/A（バッチなし）' },
-            { 'バックエンド': 'Ollama', 'トークン/秒': '36', 'ms/トークン': '28', 'VRAM使用量': '39 GB', 'バッチスループット': 'N/A（シングルバッチ）' },
-            { 'バックエンド': 'vLLM', 'トークン/秒': '34', 'ms/トークン': '29', 'VRAM使用量': '41 GB', 'バッチスループット': '250+ tok/s（連続）' },
+            {"項目": "主な用途", "llama.cpp": "柔軟なローカル推論", "Ollama": "手軽なローカル利用", "vLLM": "多数のリクエスト処理"},
+            {"項目": "インストール", "llama.cpp": "パッケージ管理かバイナリ", "Ollama": "インストーラーかスクリプト", "vLLM": "Pythonパッケージ"},
+            {"項目": "モデル形式", "llama.cpp": "GGUF", "Ollama": "Ollamaライブラリ、GGUF取込", "vLLM": "Hugging Face、GGUFは追加"},
+            {"項目": "並列リクエスト", "llama.cpp": "対応（サーバースロット）", "Ollama": "対応（設定可能）", "vLLM": "対応（連続バッチ）"},
+            {"項目": "複数GPU", "llama.cpp": "対応（分割モード）", "Ollama": "対応（大型モデルを分散）", "vLLM": "対応"},
+            {"項目": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "vLLM-Metalプラグイン"},
+            {"項目": "Windows", "llama.cpp": "対応", "Ollama": "対応", "vLLM": "WSL経由"},
+            {"項目": "ライセンス", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
-          columns: ['バックエンド', 'トークン/秒', 'ms/トークン', 'VRAM使用量', 'バッチスループット'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-ja.svg',
-          imageCaption: '速度・スループット比較：llama.cpp 38トークン/秒（26ms/トークン）、Ollama 36トークン/秒、vLLMシングルリクエスト時34トークン/秒、バッチ時250+トークン/秒（10同時リクエスト）。RTX 4090 24GB、Llama 3.3 70B Q4_K_M。',
         },
-        'speedRTX3060': {
-          title: 'RTX 3060 12GB — Llama 3.1 8B Q4_K_M',
-          content: 'RTX 3060 12GB、Llama 3.1 8B Q4_K_M、シングルリクエスト、2026年4月計測：',
-          rows: [
-            { 'バックエンド': 'llama.cpp', 'トークン/秒': '52', 'ms/トークン': '19', 'VRAM使用量': '5.2 GB', 'バッチスループット': 'N/A' },
-            { 'バックエンド': 'Ollama', 'トークン/秒': '48', 'ms/トークン': '21', 'VRAM使用量': '5.4 GB', 'バッチスループット': 'N/A' },
-            { 'バックエンド': 'vLLM', 'トークン/秒': '45', 'ms/トークン': '22', 'VRAM使用量': '6.1 GB', 'バッチスループット': '180 tok/s（batch=8）' },
-          ],
-          columns: ['バックエンド', 'トークン/秒', 'ms/トークン', 'VRAM使用量', 'バッチスループット'],
-        },
-        'features': {
-          id: 'features',
-          title: '機能比較表',
-          content: '**3つすべてOpenAI互換APIに対応；バッチ処理ではvLLMが優位；Ollamaはセットアップが最も簡単。**',
-          rows: [
-            { '機能': 'セットアップ時間', 'llama.cpp': '30分（コンパイル）', 'Ollama': '5分（単一コマンド）', 'vLLM': '15分（pip install）' },
-            { '機能': 'OpenAI互換API', 'llama.cpp': '✅（llama-server経由）', 'Ollama': '✅（ネイティブ）', 'vLLM': '✅（ネイティブ）' },
-            { '機能': 'モデル形式', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { '機能': 'GPUサポート', 'llama.cpp': 'CUDA、ROCm、Metal', 'Ollama': 'CUDA、ROCm、Metal', 'vLLM': 'CUDAのみ' },
-            { '機能': 'バッチ処理', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ 連続' },
-            { '機能': 'マルチGPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ テンソル並列' },
-            { '機能': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { '機能': 'チャットUI', 'llama.cpp': '❌（サーバーのみ）', 'Ollama': '❌（Open WebUI必要）', 'vLLM': '❌（APIのみ）' },
-            { '機能': 'ライセンス', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['機能', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-        },
-        'batching': {
-          id: 'batching',
-          title: 'バッチ処理とスループット',
-          content: '**vLLMは32+リクエストを並列処理；llama.cppとOllamaは1件ずつ処理。** vLLMが優位な理由：',
+        speed: {
+          id: "speed",
+          title: "Ollamaはllama.cppより遅い？ vLLMは速い？",
+          content: "**決まった割合はありません。速度はモデル、量子化、コンテキスト長、ハードウェア、バージョン、同時リクエスト数によって変わります。** 当サイトは3つを比較測定していないため、トークン毎秒の数値は掲載しません。公平に比べるには次のようにします。",
           items: [
-            '**llama.cpp：** ネイティブバッチなし、1リクエストずつ処理。レイテンシ：27ms/トークン。スループット：36トークン/秒。',
-            '**Ollama：** シングルバッチのみ。2+リクエストの並列処理不可。スループットはllama.cppと同等。',
-            '**vLLM：** ネイティブ継続バッチ（同時リクエストを動的処理）。32リクエストを並列処理。スループット：同一RTX 4090で250+トークン/秒。',
-            'vLLMの優位性は同時ユーザー数に比例して拡大、0+ユーザーのAPIサーバーにはvLLM必須。',
+            "同じモデルを、同じ精度とコンテキスト長で使う。",
+            "どのツールでもモデル全体がGPUに載っていることを確認する。",
+            "単一リクエストと複数の並列リクエストを分けて測る。順位が変わることがあります。",
+            "Ollamaは`ollama run <model> --verbose`、llama.cppは`llama-bench`、vLLMは`vllm bench serve`で測れます。測り方が異なるため、直接比べる場合は同じリクエストを各APIサーバーに送って時間を計ります。",
           ],
         },
-        'setup': {
-          id: 'setup',
-          title: 'セットアップの複雑さ',
-          content: [
-            '**Ollamaが最もシンプル（5分）；vLLMはPython必要！15分）；llama.cppはコンパイル必要！30分）。**',
-            '',
-            '**llama.cpp：** ソースからコンパイルまたはバイナリをDL。モデルファイルは手動管理。絀30分。',
-            '**Ollama：** `brew install ollama`またはインストーラーDL。`ollama run llama3.2`。約5分。',
-            '**vLLM：** `pip install vllm`、次に`python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`。絀15分（Python + 依存関係）。',
-            'シンプルさの勝者：**Ollama**。',
-          ],
-        },
-        'api': {
-          id: 'api',
-          title: 'API互换性',
-          content: [
-            '**3つとも現在OpenAI互换APIをサポート；OllamaとvLLMが最も簡単。**',
-            '',
-            '**llama.cpp：** OpenAI互换API（`llama-server`経由、2024年末追加）。IDE拡張機能で動作。',
-            '**Ollama：** OpenAI互换API（`ollama serve` + クライアントライブラリ経由）。ほとんどのIDE拡張機能で動作。',
-            '**vLLM：** OpenAI互换API（ネイティブ `/v1/chat/completions`）。最高の互换性。',
-            'IDE連携（VS Code、Cursor）にはOllamaまたはvLLMを使用。llama.cppはスキップ可能。',
-          ],
-        },
-        'when': {
-          id: 'when',
-          title: '使い分けガイド',
-          content: [
-            '**llama.cpp：** 最小依存関係、純粋な速度重視。カスタム推論エンジン構築に最適。MacではMetal加速で最高性能。',
-            '**Ollama：** オールインワンのシンプルさ。チャットUIと個人利用に最適。Mac、Linux、Windows対応。',
-            '**vLLM：** 本番環境のAPIサーバー。マルチユーザーデプロイと高スループット要件に最適。**NVIDIA CUDA必須 — Apple Silicon（M1/M2/M3/M4）では動作しません。**',
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-ja.svg',
-          imageCaption: 'バックエンド選択マトリクス：Ollamaが個人チャット（1ユーザー）に最適。llama.cppはカスタム推論向け。vLLMは10+同時ユーザーの本番環境APIには唯一の選択肢。。3つとも同一のモデル出力を生成。',
-        },
-        'mistakes': {
-          id: 'mistakes',
-          title: '推論バックエンド選択でよくある誤解',
+        batching: {
+          id: "batching",
+          title: "3つとも複数のリクエストを同時に処理できる",
+          content: "**違いは機能の有無ではなく、設計の重点です。**",
           items: [
-            '**誤解：llama.cppが常に最速。** シングルトークンレイテンシのみ真。バッチリクエストのスループットではvLLMが7倍高速（10+同時ユーザー時）。',
-            '**誤解：Ollamaが遅い。** Ollamaはllama.cppより5−10%遅いのみ — インタラクティブチャットでは34トークン/秒は即座に感じられるため無視できる差。',
-            '**誤解：1つのバックエンドを選ばなければならない。** 異なるポートで。3つ同時実行可能。個人チャットにOllama、APIサーバーにvLLMを使い分け可能。',
-            '**誤解：シングルユーザーチャットにvLLMを使う。** vLLMの優位性はバッチ処理にあります。シングルユーザーのインタラクティブチャットにはOllamaのシンプルなセットアップが優れています。',
+            "**vLLM：** 受信リクエストの連続バッチ処理、分割プリフィル、プレフィックスキャッシュを備え、多人数向けの提供を中心に設計されています。",
+            "**llama.cpp：** サーバーは複数ユーザーの並列デコードに対応します。連続バッチ処理は既定で有効で、`--parallel`でスロット数を指定します。",
+            "**Ollama：** `OLLAMA_NUM_PARALLEL`でモデルが同時に処理する数を指定します。Apple向けのMLX以外では既定値は1で、増やすほどメモリが必要です。",
           ],
         },
-        'regionalContext': {
-          title: '地域コンテキスト & データレジデンシー',
-          content: [
-            '**日本（METI AIガバナンス）：** 経济産業省（METI）の「AI原則実践のためのガバナンスガイドラインVer.1.1」（2024年）は、機密性の高い業務データの処理において、オンプレミス推論による完全なデータ管理を推奨しています。vLLMはバッチドキュメント処理に活用する日本企業の本番環境でも使われています。llama.cppとOllamaはAPPI（個人情報保護法）対応の機密データ推論に適しています。',
-            '**東アジア・アジア太平洋（データレジデンシー）：** 日本のAPPI、韓国のPIPA、台湾のPDPAはいずれもローカル推論でオンプレミス処理要件を満たせます。中国のデータセキュリティ法（2021年）対応にはllama.cppまたはOllamaをQwen3モデルと一緒に利用する企業が多数あります。',
-            '**グローバル（EU GDPR対応）：** 3つのバックエンドはすべてオンプレミスで動作します。データがインフラ外に出ないため、GDPR第28条に基づくDPA（データ処理契約）が不要です。',
+        hardware: {
+          id: "hardware",
+          title: "ハードウェアとOSで選択肢が変わる",
+          content: "**llama.cppとOllamaはmacOS、Windows、Linuxで動きます。vLLMはLinux向けです。**",
+          items: [
+            "**llama.cpp：** Metal、CUDA、Vulkanなどに対応します。`--split-mode`で複数GPUにモデルを分割できます。",
+            "**Ollama：** NVIDIAとAMDのGPU、Apple Metal、Vulkanに対応します。1枚のGPUに収まらないモデルは、利用可能な全GPUに分散されます。",
+            "**vLLM：** NVIDIA、AMD、IntelのGPUとCPUに対応します。Apple Siliconはコミュニティ製のvLLM-Metalで動き、WindowsではWSLを使います。",
           ],
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'よくある質問',
+        setup: {
+          id: "setup",
+          title: "手順が最も少ないのはOllama",
+          content: "**前提条件がそろえば、どれも1〜2個のコマンドで起動できます。** 以下はそれぞれの一例です。vLLMにはLinuxとPython 3.11〜3.14が必要です。",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "3つともOpenAI互換APIを提供する",
+          content: "**OpenAI API向けのプログラムは、多くの場合ベースURLを変えるだけで接続できます。** ただし、すべての機能が各サーバーで使えるわけではありません。",
+          items: [
+            "**llama.cpp：** 完全な互換性は保証していませんが、多くのアプリには十分だと説明しています。",
+            "**Ollama：** ベースURLは`http://localhost:11434/v1/`です。",
+            "**vLLM：** OpenAI互換サーバーで、Anthropic Messages APIにも対応します。",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "どれを使うべきか",
+          items: [
+            "**少ない設定でローカルのチャットやコーディングをしたい：** Ollama。",
+            "**レイヤー、分割、サーバー設定を調整したい、または特殊なハードウェアを使う：** llama.cpp。",
+            "**Linuxで多くの同時ユーザーがいるチームやアプリに提供する：** vLLM。",
+            "**Macを使っている：** まずOllamaかllama.cppから。",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "選ぶときによくある誤解",
+          items: [
+            "**llama.cppとOllamaは一度に1件しか処理できないと考える。** どちらも並列リクエストに対応しています。",
+            "**vLLMにはNVIDIA製GPUが必須だと考える。** AMDやIntelのGPU、CPUにも対応しています。",
+            "**異なる量子化のまま速度を比べる。** GGUFファイルとHugging Faceのチェックポイントは精度が同じとは限りません。",
+            "**同じ回答が返ると期待する。** 形式、既定値、サンプリング設定の違いで出力は変わります。",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "よくある質問",
           faqs: [
-            { q: '初心者にはどのバックエンドが向いていますか？', a: 'Ollamaです、1コマンド、モデルは自動DL、シンプルなインターフェイス。' },
-            { q: '最も速いのはどれですか？', a: 'シングルリクエスト：llama.cpp（Ollamaより約3%高速）。10同時リクエスト：vLLM（約7倍高速）。' },
-            { q: 'llama.cppをOllamaの代わりに使えますか？', a: '使えますがセットアップがより複雑。速度向上は3−5%でほとんどのユーザーには無視できる差です。' },
-            { q: 'vLLMは本番環境で利用できますか？', a: 'はい。実際の本番環境で利用されています。学習コストは高いですが、高スループットには最適。' },
-            { q: '再学習なしにバックエンドを切り替えられますか？', a: 'llama.cppとOllamaはGGUF形式（直接交換可能）。vLLMはSafeTensorsを使用しモデル変換が必要。' },
-            { q: '最も安定しているのはどれですか？', a: 'Ollama（シンプルな構造、バグが少ない）。llama.cppも安定。vLLMは頻繁に更新（新機能多い一方、Breaking Changesあり）。' },
-            { q: 'vLLMはMacで動作しますか？', a: 'いいえ。vLLMはNVIDIA CUDA必須。MacではMetal加速のllama.cppまたはOllamaを使用してください。' },
-            { q: 'llama.cpp、Ollama、vLLMの中で最も速いのはどれですか？', a: 'シングルリクエスト：llama.cpp（RTX 4090で38 tok/s）。同時ユーザー：vLLM（連続バッチで250+ tok/s、5–7倍高速）。Ollamaはllama.cppより5–10%遅いですが、セットアップがより簡単です。' },
-            { q: 'vLLMはMac Apple Siliconで動作しますか？', a: 'いいえ。vLLMはNVIDIA CUDAが必要で、Apple Siliconには対応していません。Macではllama.cpp（Metal使用）またはOllama（llama.cpp内部使用）を使用してください。' },
-            { q: 'llama.cpp、Ollama、vLLMの中で最も速いのはどれですか？', a: 'シングルリクエスト時：llama.cppがOllamaより約3%高速（RTX 4090で36 vs 34トークン/秒）。10同時リクエスト時：vLLMがネイティブバッチにより約7倍高速（250+トークン/秒 vs 34トークン/秒）。' },
-            { q: '2026年時点でOllamaとllama.cppのトークン速度はどう比較されますか？', a: 'Ollamaは34〜48トークン/秒（RTX 4090）を達成し、llama.cppは36〜52トークン/秒に達します。Ollamaは抽象化のオーバーヘッドにより5〜10%遅くなりますが、インタラクティブなチャットではその差は無視できます。Ollamaは5%の速度と引き換えに、セットアップ時間を95%短縮します。' },
-            { q: 'Ollama vs vLLM vs llama.cppのパフォーマンスベンチマークはどうなっていますか？', a: 'シングルリクエストベンチマーク（RTX 4090、Llama 70B Q4）：llama.cpp 38トークン/秒、Ollama 36トークン/秒、vLLM 34トークン/秒。バッチスループット（10同時リクエスト）：vLLM 250+トークン/秒、llama.cpp 36トークン/秒、Ollama 36トークン/秒。vLLMは本番環境で圧倒的優位、llama.cppとOllamaはシングルユーザーでは同等です。' },
+            { q: "llama.cppとOllamaの違いは何ですか？", a: "Ollamaはインストールとモデル管理をまとめて行うツールで、少ない操作でモデルを動かせます。llama.cppはサーバーや分割などの設定を直接指定できる推論ソフトです。どちらもOpenAI互換APIと並列リクエストに対応しています。" },
+            { q: "Ollamaはllama.cppより遅いですか？", a: "一定の差があるわけではありません。バージョン、設定、モデル、ハードウェアによります。Ollamaは多くの設定を自動で決めるため、モデル、精度、コンテキスト長をそろえて比べてください。" },
+            { q: "vLLMはllama.cppより速いですか？", a: "vLLMは多数の同時リクエストでのスループットを重視した設計です。1人で使う場合はハードウェアとモデル次第で、当サイトでは測定していません。" },
+            { q: "初心者にはどれが向いていますか？", a: "Ollamaです。1つのコマンドでモデルのダウンロードと実行ができます。" },
+            { q: "vLLMはMacで使えますか？", a: "Apple Siliconでは、コミュニティが保守するプラグインvLLM-Metalで使えます。CPU版もあります。" },
+            { q: "vLLMはGGUFファイルを読み込めますか？", a: "別途GGUFプラグインを入れれば可能です。vLLMのドキュメントは、この対応を非常に実験的で最適化が不十分だとしています。" },
+            { q: "3つを1台で同時に動かせますか？", a: "読み込むモデル分のメモリがあれば、別々のポートで動かせます。" },
           ],
         },
-        'relatedReading': {
-          title: '関連記事',
+        relatedReading: {
+          title: "関連記事",
           items: [
-            '[Ollama vs LM Studio: どちらを選ぶ？](/ja/local-llms/ollama-vs-lm-studio) — 最も人気のローカルLLMインターフェイス2つの並列比較',
-            '[ユースケース別ベストローカルLLMスタック（2026）](/ja/local-llms/best-local-llm-stack-use-case) — チャット、コーディング、APIサービング向け推奨構成',
-            '[Text Generation WebUI vs vLLM vs llama.cpp](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — AUTOMATIC1111系フロントエンドを含む詳細比較',
-            '[ベストローカルLLMフロントエンド（2026）](/ja/local-llms/best-local-llm-frontends) — OpenWebUI、Chatbot UIなざ8その他の選択肢ランキング',
-            '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — macOS、Windows & Linux向、2分セットアップガイド',
-            '[ローカルLLM OpenAI互换APIガイド](/ja/local-llms/local-llm-openai-compatible-api) — ローカルモデルによるOpenAI APIのドロップイン代替',
-            '[Xinference: Llama、Qwen、ChatGLMをローカルで実行する](/ja/local-llms/xinference-llama-qwen-chatglm-mistral) -- XinferenceでオープンソースモデルをDeployする。',
+            "[OllamaとLM Studioの比較](/ja/local-llms/ollama-vs-lm-studio)",
+            "[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)",
+            "[OpenAI互換のローカルAPI](/ja/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI・vLLM・llama.cpp比較](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
-        'sources': {
-          title: '参考文献',
+        sources: {
+          title: "出典",
           items: [
-            '[llama.cpp GitHub — 公式リポジトリとベンチマーク](https://github.com/ggerganov/llama.cpp)',
-            '[Ollamaドキュメント — インストール、モデル、APIリファレンス](https://ollama.com/docs)',
-            '[vLLMドキュメント & ベンチマーク — 継続バッチとスループット比較](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[vLLM GitHub Issues — コミュニティベンチマークとパフォーマンス議論](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
     },
     zh: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: '工具与接口',
-      title: 'llama.cpp vs Ollama vs vLLM：选择哪个推理后端？',
-      heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-zh.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026：速度、批处理与GPU性能对比',
-      intro: '**llama.cpp单请求速度最快（38 tok/s）；Ollama安装最简单，5分钟即可运行；vLLM批处理吞吐量最高（250+ tok/s，10并发请求）。三者产生相同的模型输出——差异仅在速度、安装复杂度和并发处理能力。** 本文基于 2026 年4月实测数据，测试硬件：RTX 4090，Llama 3.3 70B Q4_K_M量化模型。',
-      metaDescription: 'llama.cpp：单token最快（38 tok/s）。Ollama：最简单（5分钟）。vLLM：批处理吞吐量最高（250+ tok/s）。RTX 4090实测。',
-      twitterDescription: 'llama.cpp 38 tok/s 单请求最快。Ollama 5分钟安装最简单。vLLM 批处理 250+ tok/s。三者输出相同。',
-      publishDate: '2026-04-19',
-      dateModified: '2026-08-26',
-      leadAnswerBlock: '**llama.cpp单请求最快（38 tok/s）；Ollama安装最简单；vLLM批处理吞吐量最高（250+ tok/s）。三者产生相同的模型输出——差异仅在速度、功能与批处理。**',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-zh.webp",
+      title: "llama.cpp、Ollama、vLLM比较2026",
+      seoTitle: "llama.cpp、Ollama、vLLM比较2026",
+      intro: "llama.cpp、Ollama 和 vLLM 都能在你自己的硬件上运行开放权重语言模型，并且都提供兼容 OpenAI 的 API。区别在于需要你自行配置多少，以及各自面向的用途。本对比基于各项目的官方文档；PromptQuorum 没有做速度测试。",
+      metaDescription: "对比 llama.cpp、Ollama 和 vLLM：Ollama 是否更慢，哪个适合多用户，在 Mac、Windows、AMD 上的支持情况，以及各自如何启动 API 服务器。内容基于官方文档。",
+      publishDate: '2026-04-05',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**想最快跑起一个模型选 Ollama，想控制每一项设置选 llama.cpp，需要一台服务器同时响应大量请求则选 vLLM。三者都支持并行请求。**",
       audience: '评估本地LLM推理后端选择的开发者和技术用户',
-      readTime: '阅读约9分钟',
       educationalLevel: 'Intermediate',
       primaryTerm: '推理后端选择',
-      toc: [
-        { label: '核心要点', anchor: '#tldr' },
-        { label: '性能标准', anchor: '#speed-benchmarks' },
-        { label: '功能对比', anchor: '#feature-comparison' },
-        { label: '安装复杂度', anchor: '#setup-complexity' },
-        { label: 'API兼容性', anchor: '#api-compatibility' },
-        { label: '使用场景', anchor: '#when-to-use-each' },
-        { label: 'vLLM批处理详解', anchor: '#vllm-batching' },
-        { label: '常见错误', anchor: '#common-mistakes' },
-        { label: '常见问题', anchor: '#faq' },
-        { label: '参考文献', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'tldr',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'llama.cpp是单token速度最快的后端，Ollama是最容易配置的，而vLLM为并发用户提供最高的吞吐量——三者运行相同的模型并产生相同的输出，仅在速度和配置复杂度上有所差异。' },
-            { type: 'plain-terms', text: '这是三个用于在您自己的硬件上运行AI模型的不同程序。llama.cpp是最原始、最快的引擎，但需要手动配置。Ollama将其封装成一条命令即可安装，速度略慢但简单得多。vLLM专为同时服务大量用户而设计（如企业聊天机器人），在处理多个并发请求时速度显著更快，但学习曲线更陡峭。' },
-          ],
-          title: '核心要点',
-          items: [
-            '**llama.cpp：** 单请求最快（38 tok/s，26ms）。依赖最少。最适合自定义推理引擎。',
-            '**Ollama：** 安装最简单（5分钟，一条命令）。比llama.cpp慢 5–10%——对处理速度影响可忽略不计。',
-            '**vLLM：** 批处理吸吐量最高（250+ tok/s）。生产API服务的唯一选择。',
-            '单用户聊天：llama.cpp或Ollama（速度几乎相同）。',
-            '多用户API服务：vLLM（批处理内置支持，吸吐量提升 3–5倍）。',
-            '三者产生**相同的模型输出**——差异仅在速度和功能。',
-            '可同时在不同端口运行三者——它们不会冲突。',
-          ],
-        },
-        speedBenchmarks: {
-          id: 'speed-benchmarks',
-          title: '性能标准——RTX 4090，Llama 3.3 70B Q4_K_M',
-          content: '**llama.cpp单请求最快（38 tok/s）；vLLM批处理吞吐量最高（250+ tok/s）。** RTX 4090 24GB、Llama 3.3 70B Q4_K_M、单请求、2026年4月计测：',
-          columns: ['后端', 'token/s', 'ms/token', 'VRAM用量', '批处理吞吐量'],
-          rows: [
-            { '后端': 'llama.cpp', 'token/s': '38', 'ms/token': '26', 'VRAM用量': '39 GB', '批处理吞吐量': 'N/A（无批处理）' },
-            { '后端': 'Ollama', 'token/s': '36', 'ms/token': '28', 'VRAM用量': '39 GB', '批处理吞吐量': 'N/A（单批处理）' },
-            { '后端': 'vLLM', 'token/s': '34', 'ms/token': '29', 'VRAM用量': '41 GB', '批处理吞吐量': '250+ tok/s（连续）' },
-          ],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-zh.svg',
-          imageCaption: 'llama.cpp、Ollama和vLLM在RTX 4090上运行Llama 3.3 70B Q4_K_M的速度对比（token/s）',
-        },
-        speedRTX3060: {
-          title: 'RTX 3060 12GB — Llama 3.1 8B Q4_K_M',
-          content: 'RTX 3060 12GB、Llama 3.1 8B Q4_K_M、单请求、2026年4月计测：',
-          columns: ['后端', 'token/s', 'ms/token', 'VRAM用量', '批处理吞吐量'],
-          rows: [
-            { '后端': 'llama.cpp', 'token/s': '52', 'ms/token': '19', 'VRAM用量': '5.2 GB', '批处理吞吐量': 'N/A' },
-            { '后端': 'Ollama', 'token/s': '48', 'ms/token': '21', 'VRAM用量': '5.4 GB', '批处理吞吐量': 'N/A' },
-            { '后端': 'vLLM', 'token/s': '45', 'ms/token': '22', 'VRAM用量': '6.1 GB', '批处理吞吐量': '180 tok/s（batch=8）' },
-          ],
-        },
-        featureComparison: {
-          id: 'feature-comparison',
-          title: '功能对比',
-          columns: ['功能', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
-          rows: [
-            { '功能': '安装时间', 'llama.cpp': '30分钟（编译）', 'Ollama': '5分钟（单命令）', 'vLLM': '15分钟（pip install）' },
-            { '功能': 'OpenAI兼容API', 'llama.cpp': '✅（llama-server经由）', 'Ollama': '✅（原生）', 'vLLM': '✅（原生）' },
-            { '功能': '模型格式', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { '功能': 'GPU支持', 'llama.cpp': 'CUDA、ROCm、Metal', 'Ollama': 'CUDA、ROCm、Metal', 'vLLM': '仅CUDA' },
-            { '功能': '批处理', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ 连续' },
-            { '功能': '多GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ 张量并行' },
-            { '功能': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { '功能': '聊天界面', 'llama.cpp': '❌（仅服务器）', 'Ollama': '❌（需Open WebUI）', 'vLLM': '❌（仅API）' },
-            { '功能': '许可证', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-zh.svg',
-          imageCaption: 'llama.cpp、Ollama和vLLM根据用例的后端选择指南矩阵',
-        },
-        setupComplexity: {
-          id: 'setup-complexity',
-          title: '安装复杂度对比',
-          items: [
-            '**Ollama——5分钟：** `brew install ollama` → `ollama run llama3.2`。完成。',
-            '**vLLM——15分钟：** `pip install vllm` → `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3`。',
-            '**llama.cpp——30分钟：** 需要编译源码（或下载二进制）。需手动管理模型文件。',
-            '大多数用户的首选：**Ollama**',
-          ],
-        },
-        apiCompatibility: {
-          id: 'api-compatibility',
-          title: 'API兼容性',
-          items: [
-            '**llama.cpp：** 通过llama-server提供OpenAI兼容API。支持大多数IDE插件。',
-            '**Ollama：** 通过 `ollama serve` 提供OpenAI兼容接口。支持VS Code、Cursor插件。',
-            '**vLLM：** 原生支持OpenAI标准 `/v1/chat/completions`。兼容性最佳。',
-            '适用IDE插件（VS Code、Cursor）：使用**Ollama或vLLM**——跳过llama.cpp。',
-          ],
-        },
-        whenToUseEach: {
-          id: 'when-to-use-each',
-          title: '使用场景指南',
-          items: [
-            '**llama.cpp：** 自定义推理引擎、依赖最少化、单请求最优速度。',
-            '**Ollama：** 个人聊天、开发试验、最简单的工作流。',
-            '**vLLM：** 生产API服务器、多用户部署、高吸吐量场景。',
-            '可同时在不同端口运行三者——它们不会冲突。',
-          ],
-        },
-        vllmBatching: {
-          id: 'vllm-batching',
-          title: 'vLLM批处理详解',
-          items: [
-            '**llama.cpp：** 无原生批处理。请求排队处理。吸吐量：38 tok/s。',
-            '**Ollama：** 仅支持单批次。无法并行处理多个请求。吸吐量：36 tok/s。',
-            '**vLLM：** 原生批处理（连续批处理）。可同时处理 32 个请求。吸吐量：250+ tok/s。',
-            '有 10+ 并发用户的API服务器：**vLLM是唯一可行选择。**',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '4个常见错误',
-          numberedItems: [
-            '**认为llama.cpp总是最快。** 单 token 处确实最快。但 vLLM 在 10+ 并发请求时快 7 倍。',
-            '**认为Ollama太慢。** 它比llama.cpp慢 5–10%——对 34 tok/s来说影响可忽略不计。',
-            '**认为必须只选一个。** 在不同端口运行三者。聊天用Ollama，API用vLLM。',
-            '**单用户聊天也用vLLM。** 它的优势在于批处理。单用户场景 Ollama 更简单、足够用。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '常见问题',
-          faqs: [
-            { q: '初学者应该用哪个？', a: 'Ollama。一条命令安装，模型自动下载，界面清晰。与llama.cpp的性能差异在 5% 以内。' },
-            { q: 'llama.cpp、Ollama和vLLM哪个最快？', a: '单请求：llama.cpp（比Ollama快约3%）。刐10个并发请求：vLLM（因原生批处理快约7倍）。' },
-            { q: '可以用llama.cpp替代Ollama吗？', a: '可以。但需要编译源码。速度提升 3–5%——对大多数用户可忽略不计。Ollama是更好的默认选择。' },
-            { q: 'vLLM是否适合生产环境？', a: '是的。已经在真实生产环境中部署。学习曲线较降，但对于 10+ 并发用户的高吸吐量 API 服务值得。' },
-            { q: '切换后端需要重新训练模型吗？', a: '不需要。llama.cpp和Ollama使用GGUF；vLLM使用SafeTensors格式。模型可在后端间迁移。输出完全相同。' },
-            { q: '哪个后端最稳定？', a: 'Ollama（架构简单，依赖少）。llama.cpp也很稳定。vLLM更新频繁、出现破嚄性变更的频率较高。' },
-            { q: '哪个后端支持最多模型格式？', a: 'llama.cpp——支持最多 GGUF 量化类型（Q3、Q4、Q5、Q6、Q8）。Ollama封装了llama.cpp，具有相同格式支持。vLLM主要支持 HuggingFace 模型。' },
-            { q: 'vLLM支持Mac Apple Silicon吗？', a: '不支持。vLLM需要NVIDIA CUDA，不支持Apple Silicon。Mac用户请使用llama.cpp（Metal）或Ollama（内部使用llama.cpp）。' },
-            { q: '2026年Ollama与llama.cpp相比token速度如何？', a: 'Ollama达到34–48 tokens/秒（RTX 4090），而llama.cpp达到36–52 tokens/秒。Ollama由于抽象层开销慢5–10%，但对于交互式聊天而言差异可忽略不计。Ollama以5%的速度换取95%更快的安装时间。' },
-            { q: 'Ollama vs vLLM vs llama.cpp的性能基准是什么？', a: '单请求基准测试（RTX 4090，Llama 70B Q4）：llama.cpp 38 tok/s，Ollama 36 tok/s，vLLM 34 tok/s。批处理吞吐量（10个并发请求）：vLLM 250+ tok/s，llama.cpp 36 tok/s，Ollama 36 tok/s。vLLM在生产环境中占主导地位；llama.cpp和Ollama在单用户场景下相当。' },
-          ],
-        },
-        regionalContext: {
-          title: '中国及亚太地区应用场景',
-          items: [
-            '**中国（数据安全法）：** 根据2021年《数据安全法》，重要数据必须在境内存储。本地LLM推理（llama.cpp、Ollama、vLLM）可让数据完全留在本地，满足合规要求。Qwen3等国产模型尤适合国内企业部署。',
-            '**亚太地区（数据跨境）：** 新加坡、日本、韩国、澳大利亚等地均有跥境传输限制。本地推理可根据 PDPA、APPI、K-ISMS等地区性法规满足合规要求。',
-            '**企业部署：** 金融、医疗、法律行业将敏感数据处理在本地。单内部工具用Ollama，多用户企业服务用vLLM。',
-          ],
-        },
-        relatedReading: {
-          title: '相关阅读',
-          items: [
-            '[Ollama vs LM Studio：该选哪个？](/zh/local-llms/ollama-vs-lm-studio) — 两款最受欢迎的本地LLM界面并列对比',
-            '[按用例分类的最佳本地LLM技术栈（2026）](/zh/local-llms/best-local-llm-stack-use-case) — 聊天、编程和API服务的推荐组合',
-            '[Text Generation WebUI vs vLLM vs llama.cpp](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — 包含AUTOMATIC1111风格前端的深入对比',
-            '[最佳本地LLM前端（2026）](/zh/local-llms/best-local-llm-frontends) — OpenWebUI、Chatbot UI等8个选项排名',
-            '[如何安装Ollama](/zh/local-llms/how-to-install-ollama) — macOS、Windows和Linux的2分钟安装指南',
-            '[本地LLM OpenAI兼容API指南](/zh/local-llms/local-llm-openai-compatible-api) — 使用本地模型直接替代OpenAI API',
-            '[Xinference：本地运行Llama、Qwen和ChatGLM](/zh/local-llms/xinference-llama-qwen-chatglm-mistral) -- 通过Xinference部署开源模型。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '参考文献',
-          items: [
-            '[llama.cpp GitHub — 官方仓库与基准测试](https://github.com/ggerganov/llama.cpp)',
-            '[Ollama官方文档 — 安装、模型与API参考](https://ollama.com/docs)',
-            '[vLLM文档与基准测试 — 连续批处理与吸吐量对比](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[vLLM GitHub Issues — 社区基准测试与性能讨论](https://github.com/vllm-project/vllm/issues)',
-          ],
-        },
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: '下方幻灯片包含：llama.cpp vs Ollama vs vLLM 速度基准（RTX 4090，Llama 3.3 70B Q4_K_M — 38 vs 36 vs 34 tok/s）、功能对比表（9项功能，包括OpenAI API兼容性、批处理和GPU支持）、批处理吞吐量对比（单请求 vs 10并发：38 tok/s vs 250+ tok/s）、4个常见后端选择错误。下载PDF作为本地LLM后端选择参考卡。',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'llama.cpp vs Ollama vs vLLM：选择哪个推理后端？',
-        description: 'llama.cpp：单token最快（38 tok/s）。Ollama：最简单（5分钟）。vLLM：批处理吞吐量最高（250+ tok/s）。RTX 4090实测。',
-        url: 'https://www.promptquorum.com/zh/local-llms/llamacpp-vs-ollama-vs-vllm',
-        inLanguage: 'zh',
-        datePublished: '2026-04-19',
-        dateModified: '2026-08-26',
-        author: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        about: [
-          { '@type': 'Thing', name: 'llama.cpp' },
-          { '@type': 'Thing', name: 'Ollama' },
-          { '@type': 'Thing', name: 'vLLM' },
-          { '@type': 'Thing', name: '本地LLM推理' },
-          { '@type': 'Thing', name: '大语言模型部署' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'OpenWebUI' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro', '.key-takeaways'],
-        },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '如何选择合适的本地LLM推理后端',
-        inLanguage: 'zh',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: '确定用例',
-            text: '内容创作或单用户聊天选Ollama；生产API服务选vLLM；自定义推理选llama.cpp。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: '安装首选后端',
-            text: '运行 `brew install ollama`（macOS）或 `pip install vllm`（服务器）安装首选后端。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: '下载模型',
-            text: '运行 `ollama pull llama3`下载模型，或通过HuggingFace获取vLLM支持的模型。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: '测试API',
-            text: '运行 `curl http://localhost:11434/v1/chat/completions` 测试API，确认运行正常。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: '可选：添加前端',
-            text: '添加OpenWebUI作为任一后端的前端界面。',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'zh',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': '初学者应该用哪个？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama。一条命令安装，模型自动下载，界面清晰。与llama.cpp的性能差异在 5% 以内。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'llama.cpp、Ollama和vLLM哪个最快？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '单请求：llama.cpp（比Ollama快约3%）。刐10个并发请求：vLLM（因原生批处理快约7倍）。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '可以用llama.cpp替代Ollama吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '可以。但需要编译源码。速度提升 3–5%——对大多数用户可忽略不计。Ollama是更好的默认选择。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM是否适合生产环境？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '是的。已经在真实生产环境中部署。学习曲线较降，但对于 10+ 并发用户的高吸吐量 API 服务值得。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '切换后端需要重新训练模型吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '不需要。llama.cpp和Ollama使用GGUF；vLLM使用SafeTensors格式。模型可在后端间迁移。输出完全相同。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '哪个后端最稳定？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama（架构简单，依赖少）。llama.cpp也很稳定。vLLM更新频繁、出现破嚄性变更的频率较高。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '哪个后端支持最多模型格式？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp——支持最多 GGUF 量化类型（Q3、Q4、Q5、Q6、Q8）。Ollama封装了llama.cpp，具有相同格式支持。vLLM主要支持 HuggingFace 模型。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM支持Mac Apple Silicon吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '不支持。vLLM需要NVIDIA CUDA，不支持Apple Silicon。Mac用户请使用llama.cpp（Metal）或Ollama（内部使用llama.cpp）。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '2026年Ollama与llama.cpp相比token速度如何？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama达到34–48 tokens/秒（RTX 4090），而llama.cpp达到36–52 tokens/秒。Ollama由于抽象层开销慢5–10%，但对于交互式聊天而言差异可忽略不计。Ollama以5%的速度换取95%更快的安装时间。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Ollama vs vLLM vs llama.cpp的性能基准是什么？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '单请求基准测试（RTX 4090，Llama 70B Q4）：llama.cpp 38 tok/s，Ollama 36 tok/s，vLLM 34 tok/s。批处理吞吐量（10个并发请求）：vLLM 250+ tok/s，llama.cpp 36 tok/s，Ollama 36 tok/s。vLLM在生产环境中占主导地位；llama.cpp和Ollama在单用户场景下相当。',
-            },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'llama.cpp vs Ollama vs vLLM 后端选择指南',
-        inLanguage: 'zh',
-        numberOfItems: 3,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'llama.cpp',
-            description: '单请求最快（36 tok/s），依赖最少。最适合自定义推理引擎。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Ollama',
-            description: '安装最简单，5分钟流程。单用户聊天和开发展示的最佳选择。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'vLLM',
-            description: '批处理吸吐量最高（250+ tok/s）。生产API服务的唯一实用选择。',
-          },
-        ],
-      },
-    },
-  ko: {
-      freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-02-26',
-      designSkin: 'hub',
-      theme: '도구 및 인터페이스',
-      title: 'llama.cpp vs Ollama vs vLLM 2026: 속도, 배칭 및 GPU 벤치마크',
-    heroImage: '/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ko.webp',
-      seoTitle: 'llama.cpp vs Ollama vs vLLM 2026: 속도, 배칭 및 GPU 벤치마크',
-      intro: '**llama.cpp는 소규모 모델에서 토큰당 속도가 가장 빠르고, Ollama는 가장 사용이 간편하며, vLLM은 처리량과 배칭에 가장 적합합니다.** 사용 사례에 따라 선택하십시오: 일반 채팅 → Ollama, 단일 사용자 속도 → llama.cpp, 다중 사용자/배칭 → vLLM. 세 가지 모두 동일한 모델을 실행하며 동일한 출력 결과를 생성합니다. 속도와 처리량만 차이가 납니다.',
-      metaDescription: 'llama.cpp는 38 tok/s 속도를 제공합니다. Ollama는 5분 설치의 간편함을 제공합니다. vLLM은 250+ tok/s 처리량을 제공합니다. RTX 4090 완전 벤치마크 매트릭스 및 비교.',
-      publishDate: '2026-04-05',
-      dateModified: '2026-08-26',
-      leadAnswerBlock: '**llama.cpp는 소규모 모델에서 토큰당 속도가 가장 빠르고, Ollama는 가장 사용이 간편하며, vLLM은 처리량과 배칭에 가장 적합합니다. 사용 사례에 따라 선택하십시오: 일반 채팅 → Ollama, 단일 사용자 속도 → llama.cpp, 다중 사용자/배칭 → vLLM.**',
-      audience: 'Ollama 또는 LM Studio에 익숙하고 로컬 LLM 워크플로를 최적화하려는 개발자',
-      readTime: '9분',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'LLM 백엔드',
-      toc: [
-        { label: '요약', anchor: '#tldr' },
-        { label: '속도 비교 벤치마크', anchor: '#speed' },
-        { label: '기능 비교 표', anchor: '#features' },
-        { label: '배칭 및 처리량', anchor: '#batching' },
-        { label: '설치 복잡도', anchor: '#setup' },
-        { label: 'API 호환성', anchor: '#api' },
-        { label: '각 도구의 사용 시기', anchor: '#when' },
-        { label: '일반적인 오해', anchor: '#mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-      ],
+      readTime: '阅读约5分钟',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'llama.cpp vs Ollama vs vLLM 2026: 속도, 배칭 및 GPU 벤치마크',
-        'description': 'llama.cpp: 38 tok/s 단일 토큰(최고 속도). Ollama: 5분 설치(가장 간편). vLLM: 250+ tok/s 배칭 처리(최고 처리량). RTX 4090 벤치마크, 기능 매트릭스. 2026년 4월.',
-        'url': 'https://www.promptquorum.com/ko/local-llms/llamacpp-vs-ollama-vs-vllm',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-26',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'llama.cpp' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp、Ollama、vLLM比较2026",
+        "description": "对比 llama.cpp、Ollama 和 vLLM：Ollama 是否更慢，哪个适合多用户，在 Mac、Windows、AMD 上的支持情况，以及各自如何启动 API 服务器。内容基于官方文档。",
+        "url": "https://www.promptquorum.com/zh/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "zh"
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': '초보자에게 어떤 것을 권장합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama. 명령 하나로 자동 모델 다운로드, 깔끔한 인터페이스.',
-            },
+            "@type": "Question",
+            "name": "Ollama 比 llama.cpp 慢吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "没有固定差距，取决于版本、设置、模型和硬件。Ollama 会自动决定很多设置，比较时请保持模型、精度和上下文长度一致。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': '어느 것이 가장 빠릅니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '단일 요청의 경우: llama.cpp(Ollama보다 약 3% 빠름). 10개의 동시 요청의 경우: vLLM(약 7배 빠름).',
-            },
+            "@type": "Question",
+            "name": "vLLM 比 llama.cpp 快吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLM 的设计目标是在大量并发请求下提高吞吐量。单用户时结果取决于硬件和模型，我们没有测量过。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Ollama 대신 llama.cpp를 사용할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '가능하지만 설정이 더 많이 필요합니다. 대부분의 사용자에게 속도 향상은 미미합니다(3~5%).',
-            },
+            "@type": "Question",
+            "name": "新手应该用哪个？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama，一条命令就能下载并运行模型。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'vLLM은 프로덕션 환경에서 사용할 준비가 되어 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '예. 실제 배포에 사용됩니다. 학습 곡선이 가파르지만 높은 처리량에는 충분한 가치가 있습니다.',
-            },
+            "@type": "Question",
+            "name": "vLLM 能在 Mac 上运行吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在 Apple Silicon 上可以，通过社区维护的插件 vLLM-Metal。另外也有 CPU 版本。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': '재훈련 없이 백엔드를 전환할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'llama.cpp와 Ollama는 GGUF 형식을 사용합니다(교체 가능). vLLM은 SafeTensors를 사용하므로 모델 변환이 필요합니다.',
-            },
+            "@type": "Question",
+            "name": "vLLM 能加载 GGUF 文件吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以，需要单独安装 GGUF 插件。vLLM 文档称该支持高度实验性且优化不足。"
+            }
           },
           {
-            '@type': 'Question',
-            'name': '어떤 백엔드가 가장 안정적입니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama(단순하고 버그가 적음). llama.cpp도 안정적입니다. vLLM은 자주 업데이트됩니다(더 많은 기능, 가끔 호환성이 깨지는 변경 사항).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM은 Mac에서 작동합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '아니오. vLLM은 NVIDIA CUDA가 필요합니다. Mac에서는 Metal 가속이 적용된 llama.cpp 또는 Ollama를 사용하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'llama.cpp, Ollama, vLLM 중 어느 것이 가장 빠릅니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '단일 요청 기준: llama.cpp(RTX 4090에서 38 tok/s). 동시 사용자 기준: vLLM(연속 배칭으로 250+ tok/s, 5~7배 빠름). Ollama는 llama.cpp보다 5~10% 느리지만 설치가 더 간편합니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'llama.cpp, Ollama, vLLM 중 어느 것이 가장 빠릅니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '단일 요청 기준: llama.cpp가 Ollama보다 약 3% 빠릅니다(RTX 4090에서 36 대 34 tok/s). 10개의 동시 요청 기준: vLLM은 네이티브 배칭으로 인해 약 7배 더 빠릅니다(250+ tok/s 대 34 tok/s).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM은 Apple Silicon이 탑재된 Mac에서 작동합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '아니오. vLLM은 NVIDIA CUDA가 필요하며 Apple Silicon(M1/M2/M3/M4 Mac)을 지원하지 않습니다. Mac에서는 Metal 가속이 적용된 llama.cpp나 Ollama(내부적으로 llama.cpp를 사용)를 사용하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '2026년 기준 Ollama와 llama.cpp의 토큰 속도를 어떻게 비교합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ollama는 34~48 tokens/sec(RTX 4090)를 달성하고, llama.cpp는 36~52 tokens/sec에 도달합니다. Ollama는 추상화 오버헤드로 인해 5~10% 더 느리지만, 대화형 채팅에서 그 차이는 무시할 수 있습니다. Ollama는 5%의 속도를 포기하는 대신 95% 더 빠른 설치 시간을 제공합니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Ollama vs vLLM vs llama.cpp의 성능 벤치마크는 어떻습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '단일 요청 벤치마크(RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. 배치 처리량(10개의 동시 요청): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM은 프로덕션 환경에서 우세하고, llama.cpp와 Ollama는 단일 사용자 환경에서 동등합니다.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "三者能装在同一台机器上运行吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以，使用不同端口，只要内存足够加载模型。"
+            }
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'llama.cpp vs Ollama vs vLLM: 기능 비교',
-        'numberOfItems': 3,
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'llama.cpp', 'description': '소스 컴파일 추론 백엔드. 가장 빠른 단일 토큰 레이턴시(RTX 4090에서 38 tok/s). 수동 GGUF 모델 관리. llama-server를 통한 OpenAI 호환 API. 최고의 양자화 지원. 네이티브 배칭 없음.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Ollama', 'description': '명령 하나로 설치, 자동 모델 다운로드. 36 tok/s. OpenAI 호환 API. 단일 배치만 가능. 초보자와 대화형 채팅에 최적.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'vLLM', 'description': 'pip install로 설치. 250+ tok/s 배치 처리량. 네이티브 OpenAI API. 다중 GPU 지원. 프로덕션 API 서버와 다중 사용자 배포에 최적.' },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/llamacpp-vs-ollama-vs-vllm-static.html',
-      gammaDescription: '아래 슬라이드에서는 다음 내용을 다룹니다: llama.cpp vs Ollama vs vLLM 속도 벤치마크(RTX 4090, Llama 3 70B Q4 — 36 대 34 대 32 tok/s), 기능 비교 표(OpenAI API 호환성 및 배칭을 포함한 11가지 기능), 배치 처리량 비교(단일 요청 대 10개 동시: 36 tok/s 대 250+ tok/s), 설치 복잡도, API 호환성, 그리고 4가지 일반적인 백엔드 선택 실수. PDF를 로컬 LLM 백엔드 선택 참조 카드로 다운로드하십시오.',
+      toc: [
+        { label: "要点", anchor: "#tldr" },
+        { label: "llama.cpp、Ollama、vLLM 逐项对比", anchor: "#features" },
+        { label: "Ollama 比 llama.cpp 慢吗？vLLM 更快吗？", anchor: "#speed" },
+        { label: "三者都能同时处理多个请求", anchor: "#batching" },
+        { label: "硬件和操作系统很关键", anchor: "#hardware" },
+        { label: "Ollama 的步骤最少", anchor: "#setup" },
+        { label: "三者都提供兼容 OpenAI 的 API", anchor: "#api" },
+        { label: "应该用哪一个？", anchor: "#when" },
+        { label: "选择时的常见误区", anchor: "#mistakes" },
+        { label: "常见问题", anchor: "#faq" },
+      ],
       sections: {
         tldr: {
-          id: 'tldr',
+          id: "tldr",
+          title: "要点",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'llama.cpp는 단일 토큰 속도가 가장 빠른 백엔드이고, Ollama는 설정이 가장 쉬우며, vLLM은 동시 사용자 처리량이 가장 높습니다 -- 세 가지 모두 동일한 모델을 실행하고 동일한 출력을 생성하며, 속도와 설정 복잡도만 다릅니다.' },
-            { type: 'plain-terms', text: '이 세 가지는 자신의 하드웨어에서 AI 모델을 실행하기 위한 서로 다른 프로그램입니다. llama.cpp는 가장 빠른 원시 엔진이지만 수동 설정이 필요합니다. Ollama는 이를 명령어 하나로 설치할 수 있게 감싸며, 약간 느리지만 훨씬 쉽습니다. vLLM은 (기업용 챗봇처럼) 많은 사용자를 동시에 처리하도록 설계되어 여러 요청을 동시에 처리할 때 훨씬 빠르지만, 학습 곡선이 더 가파릅니다.' },
+            { type: "one-sentence", text: "Ollama 上手最简单，llama.cpp 的控制最直接，vLLM 是为大量并发请求设计的推理服务引擎。" },
+            { type: "plain-terms", text: "三者都是在你的电脑或服务器上运行 AI 模型的程序。Ollama 替你完成大部分设置，llama.cpp 让你调整细节，vLLM 面向多人使用的服务器。" },
           ],
           items: [
-            '**llama.cpp:** 가장 빠른 단일 토큰 레이턴시(최저 ms/token). 대화형 채팅에 최적. 최소한의 의존성.',
-            '**Ollama:** 가장 사용하기 쉬움. 명령 하나로 자동 모델 다운로드. 단점: llama.cpp보다 처리량이 5~10% 낮음.',
-            '**vLLM:** 배치 요청에서 최고의 처리량(tokens/sec). 프로덕션 API 서버에 최적. 학습 곡선이 가파름.',
-            '단일 사용자 채팅: llama.cpp 또는 Ollama(속도가 거의 동일).',
-            '다중 사용자 API: vLLM(처리량이 3~5배 높음).',
-            '일반 사용: Ollama(간편함이 우선).',
-            '세 가지 모두 동일한 모델 출력 결과를 생성합니다 — 속도와 처리량만 다릅니다.',
-            '동일한 시스템에서 세 가지 모두 동시에 실행할 수 있습니다(다른 포트). 충돌하지 않습니다.',
+            "**Ollama：** 安装后运行 `ollama run <model>`，并行请求数用 `OLLAMA_NUM_PARALLEL` 设置。",
+            "**llama.cpp：** `llama serve` 启动兼容 OpenAI 的服务器，连续批处理默认开启。",
+            "**vLLM：** 在 Linux 上运行 `vllm serve <model>`，围绕连续批处理构建。",
+            "**Mac：** llama.cpp 和 Ollama 使用 Metal；vLLM 需要社区插件 vLLM-Metal。",
+            "**速度：** 没有统一的排名，请用你的模型和硬件实测。",
+          ],
+        },
+        features: {
+          id: "features",
+          title: "llama.cpp、Ollama、vLLM 逐项对比",
+          content: "**最大的区别在于安装方式、模型格式和支持的操作系统。**",
+          columns: ["项目", "llama.cpp", "Ollama", "vLLM"],
+          rows: [
+            {"项目": "主要用途", "llama.cpp": "灵活的本地推理", "Ollama": "简便的本地使用", "vLLM": "服务大量请求"},
+            {"项目": "安装", "llama.cpp": "包管理器或二进制文件", "Ollama": "安装程序或脚本", "vLLM": "Python 包"},
+            {"项目": "模型格式", "llama.cpp": "GGUF", "Ollama": "Ollama 模型库，可导入 GGUF", "vLLM": "Hugging Face；GGUF 需插件"},
+            {"项目": "并行请求", "llama.cpp": "支持（服务器槽位）", "Ollama": "支持（可配置）", "vLLM": "支持（连续批处理）"},
+            {"项目": "多 GPU", "llama.cpp": "支持（多种切分模式）", "Ollama": "支持（分摊大模型）", "vLLM": "支持"},
+            {"项目": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "通过 vLLM-Metal 插件"},
+            {"项目": "Windows", "llama.cpp": "支持", "Ollama": "支持", "vLLM": "通过 WSL"},
+            {"项目": "许可证", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
           ],
         },
         speed: {
-          id: 'speed',
-          title: '속도 비교 벤치마크 — RTX 4090 24 GB',
-          content: '**llama.cpp는 단일 토큰에서 38 tok/s로 앞서고, vLLM은 배칭에서 250+ tok/s로 압도합니다.** RTX 4090 24 GB, Llama 3.3 70B Q4_K_M, 단일 요청, 2026년 4월 벤치마크:',
-          rows: [
-            { '백엔드': 'llama.cpp', 'Tokens/sec': '38', 'ms/token': '26', 'VRAM 사용량': '39 GB', '배치 처리량': 'N/A (배칭 없음)' },
-            { '백엔드': 'Ollama', 'Tokens/sec': '36', 'ms/token': '28', 'VRAM 사용량': '39 GB', '배치 처리량': 'N/A (단일 배치)' },
-            { '백엔드': 'vLLM', 'Tokens/sec': '34', 'ms/token': '29', 'VRAM 사용량': '41 GB', '배치 처리량': '250+ tok/s (연속)' },
+          id: "speed",
+          title: "Ollama 比 llama.cpp 慢吗？vLLM 更快吗？",
+          content: "**没有固定的百分比：速度取决于模型、量化方式、上下文长度、硬件、版本和并发请求数。** 我们没有对三者做对比测量，因此不给出每秒 token 数。要公平比较：",
+          items: [
+            "使用同一模型、相同精度和相同上下文长度。",
+            "确认每个工具都把整个模型放在 GPU 上。",
+            "单个请求和多个并行请求分开测量，排名可能不同。",
+            "Ollama 用 `ollama run <model> --verbose`，llama.cpp 用 `llama-bench`，vLLM 用 `vllm bench serve`。三者测量方式不同，直接比较时应向各 API 服务器发送相同请求并计时。",
           ],
-          columns: ['백엔드', 'Tokens/sec', 'ms/token', 'VRAM 사용량', '배치 처리량'],
-          image: '/images/llamacpp-ollama-vllm-speed-comparison-en.svg',
-          imageCaption: '속도 및 처리량 비교: llama.cpp 38 tok/s 단일 토큰(26ms), Ollama 36 tok/s, vLLM 34 tok/s 단일 요청, 하지만 vLLM 250+ tok/s 배칭(10개의 동시 요청).',
-        },
-        speedRTX3060: {
-          title: '속도 비교 — RTX 3060 12 GB',
-          content: 'RTX 3060 12 GB, Llama 3.1 8B Q4_K_M, 단일 요청, 2026년 4월 벤치마크:',
-          rows: [
-            { '백엔드': 'llama.cpp', 'Tokens/sec': '52', 'ms/token': '19', 'VRAM 사용량': '5.2 GB', '배치 처리량': 'N/A' },
-            { '백엔드': 'Ollama', 'Tokens/sec': '48', 'ms/token': '21', 'VRAM 사용량': '5.4 GB', '배치 처리량': 'N/A' },
-            { '백엔드': 'vLLM', 'Tokens/sec': '45', 'ms/token': '22', 'VRAM 사용량': '6.1 GB', '배치 처리량': '180 tok/s (batch=8)' },
-          ],
-          columns: ['백엔드', 'Tokens/sec', 'ms/token', 'VRAM 사용량', '배치 처리량'],
-        },
-        features: {
-          id: 'features',
-          title: '기능 비교 표',
-          content: '**llama.cpp: 최고의 양자화 및 원시 속도. Ollama: 가장 간단한 설치. vLLM: 프로덕션용 최고의 배칭.**',
-          rows: [
-            { '기능': '설치 시간', 'llama.cpp': '30분 (컴파일)', 'Ollama': '5분 (명령 하나)', 'vLLM': '15분 (pip install)' },
-            { '기능': 'OpenAI 호환 API', 'llama.cpp': '✅ (llama-server)', 'Ollama': '✅ (네이티브)', 'vLLM': '✅ (네이티브)' },
-            { '기능': '모델 형식', 'llama.cpp': 'GGUF', 'Ollama': 'GGUF', 'vLLM': 'SafeTensors / HF' },
-            { '기능': 'GPU 지원', 'llama.cpp': 'CUDA, ROCm, Metal', 'Ollama': 'CUDA, ROCm, Metal', 'vLLM': 'CUDA 전용' },
-            { '기능': '배칭', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ 연속' },
-            { '기능': '다중 GPU', 'llama.cpp': '❌', 'Ollama': '❌', 'vLLM': '✅ 텐서 병렬' },
-            { '기능': 'Apple Silicon', 'llama.cpp': '✅ Metal', 'Ollama': '✅ Metal', 'vLLM': '❌' },
-            { '기능': '채팅 UI', 'llama.cpp': '❌ (서버 전용)', 'Ollama': '❌ (Open WebUI 필요)', 'vLLM': '❌ (API 전용)' },
-            { '기능': '라이선스', 'llama.cpp': 'MIT', 'Ollama': 'MIT', 'vLLM': 'Apache 2.0' },
-          ],
-          columns: ['기능', '[llama.cpp](https://github.com/ggerganov/llama.cpp)', '[Ollama](https://ollama.com)', '[vLLM](https://github.com/vllm-project/vllm)'],
         },
         batching: {
-          id: 'batching',
-          title: '배칭 및 처리량',
-          content: '**vLLM은 32개 이상의 요청을 병렬로 처리하지만, llama.cpp와 Ollama는 한 번에 하나씩만 처리합니다.** vLLM이 우위를 점하는 영역은 다음과 같습니다:',
+          id: "batching",
+          title: "三者都能同时处理多个请求",
+          content: "**区别在于设计重点，而不是有没有这个功能。**",
           items: [
-            '**llama.cpp:** 네이티브 배칭 없음. 한 번에 하나의 요청. 레이턴시: 27ms/token. 처리량: 36 tok/s.',
-            '**Ollama:** 단일 배치만 가능. 2개 이상의 요청을 병렬로 처리할 수 없음. llama.cpp와 동일한 처리량.',
-            '**vLLM:** 네이티브 연속 배칭(동시 요청을 동적으로 처리). 32개 요청을 동시에 처리. 동일한 RTX 4090에서 처리량: 250+ tok/s.',
-            '동시 사용자가 많을수록 vLLM의 장점이 극대화됩니다. 10명 이상의 사용자가 있는 API 서버에서는 vLLM이 필수입니다.',
+            "**vLLM：** 对传入请求做连续批处理，支持分块预填充和前缀缓存，是专为多用户服务设计的。",
+            "**llama.cpp：** 服务器支持多用户并行解码，连续批处理默认开启，`--parallel` 设置槽位数。",
+            "**Ollama：** `OLLAMA_NUM_PARALLEL` 设置一个模型同时处理的请求数。除 Apple 硬件上的 MLX 外默认值为 1，槽位越多占用内存越多。",
+          ],
+        },
+        hardware: {
+          id: "hardware",
+          title: "硬件和操作系统很关键",
+          content: "**llama.cpp 和 Ollama 可在 macOS、Windows、Linux 上运行；vLLM 面向 Linux。**",
+          items: [
+            "**llama.cpp：** 后端包括 Metal、CUDA 和 Vulkan，可用 `--split-mode` 让多块 GPU 分担一个模型。",
+            "**Ollama：** 支持 NVIDIA 和 AMD GPU、Apple Metal 与 Vulkan。单块 GPU 放不下的模型会分摊到所有可用 GPU。",
+            "**vLLM：** 支持 NVIDIA、AMD、Intel GPU 以及 CPU。Apple Silicon 通过社区插件 vLLM-Metal 支持；Windows 上请使用 WSL。",
           ],
         },
         setup: {
-          id: 'setup',
-          title: '설치 복잡도',
-          content: [
-            '**Ollama가 가장 간단합니다(5분). vLLM은 Python이 필요합니다(15분). llama.cpp는 컴파일이 필요합니다(30분).** 상세 내용은 다음과 같습니다:',
-            '',
-            '**llama.cpp:** 소스에서 컴파일하거나 바이너리를 다운로드하십시오. 수동 모델 파일 관리. 30분 설치.',
-            '**Ollama:** `brew install ollama` 또는 인스톨러를 다운로드하십시오. `ollama run llama3.2`. 5분 설치.',
-            '**vLLM:** `pip install vllm`, 이후 `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct`. 15분 설치(Python + 의존성).',
-            '간편함의 승자: **Ollama**.',
-          ],
-          image: '/images/mac-vs-windows-vs-linux-local-llm-setup-complexity-en.svg',
-          imageCaption: 'OS별 로컬 LLM 설치 시간: macOS는 터미널 명령 없이 6분, Windows는 GUI로 15~20분, Linux Ubuntu는 CUDA 설치를 포함하여 40~70분이 필요합니다.',
+          id: "setup",
+          title: "Ollama 的步骤最少",
+          content: "**满足前置条件后，每个工具一两条命令即可启动。** 代码块各给出一种方式；vLLM 需要 Linux 和 Python 3.11 至 3.14。",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
         },
         api: {
-          id: 'api',
-          title: 'API 호환성',
-          content: [
-            '**세 가지 모두 이제 OpenAI 호환 API를 지원하며, Ollama와 vLLM이 가장 간편합니다.**',
-            '',
-            '**llama.cpp:** OpenAI 호환 API(`llama-server`를 통해, 2024년 말 추가). IDE 확장과 함께 작동합니다.',
-            '**Ollama:** OpenAI 호환 API(`ollama serve` + 클라이언트 라이브러리를 통해). 대부분의 IDE 확장과 함께 작동합니다.',
-            '**vLLM:** OpenAI 호환 API(네이티브 `/v1/chat/completions`). 최고의 호환성.',
-            'IDE 통합(VS Code, Cursor)의 경우: Ollama 또는 vLLM. llama.cpp는 건너뛰십시오.',
+          id: "api",
+          title: "三者都提供兼容 OpenAI 的 API",
+          content: "**为 OpenAI API 编写的程序通常只需修改基础 URL 即可连接任意一个。** 但并非每个服务器都覆盖全部功能。",
+          items: [
+            "**llama.cpp：** 项目并未强调完全兼容，但表示足以支持许多应用。",
+            "**Ollama：** 基础 URL 为 `http://localhost:11434/v1/`。",
+            "**vLLM：** 兼容 OpenAI 的服务器，同时提供 Anthropic Messages API。",
           ],
         },
         when: {
-          id: 'when',
-          title: '각 도구를 언제 사용해야 합니까?',
-          content: [
-            '**llama.cpp:** 최소한의 의존성, 원시 속도. 커스텀 추론 엔진을 구축하는 경우 사용하십시오. Mac에 최적(Metal 가속).',
-            '**Ollama:** 올인원 간편함. 채팅 UI + 개인 사용에 적합합니다. Mac, Linux, Windows에서 작동합니다.',
-            '**vLLM:** 프로덕션 API 서버. 다중 사용자 배포, 고처리량 요구 사항에 사용하십시오. **NVIDIA CUDA가 필요합니다 — Apple Silicon(M1/M2/M3/M4)에서는 작동하지 않습니다.**',
+          id: "when",
+          title: "应该用哪一个？",
+          items: [
+            "**想少配置就在本地聊天或写代码：** Ollama。",
+            "**想调整层数、切分和服务器参数，或使用少见硬件：** llama.cpp。",
+            "**在 Linux 上为大量并发用户的团队或应用提供服务：** vLLM。",
+            "**使用 Mac：** 先从 Ollama 或 llama.cpp 开始。",
           ],
-          image: '/images/llamacpp-ollama-vllm-backend-selection-en.svg',
-          imageCaption: '백엔드 선택 매트릭스: Ollama는 개인 채팅(1명 사용자)에 최적. llama.cpp는 커스텀 추론에 적합. vLLM은 10명 이상의 동시 사용자가 있는 프로덕션 API에서 유일한 선택지. 세 가지 모두 동일한 모델 출력을 생성합니다.',
         },
         mistakes: {
-          id: 'mistakes',
-          title: '추론 백엔드 선택 시 일반적인 실수',
+          id: "mistakes",
+          title: "选择时的常见误区",
           items: [
-            '**실수: llama.cpp가 항상 가장 빠르다고 가정하는 것.** 이는 단일 토큰 레이턴시에서만 사실입니다. vLLM은 배치 요청의 처리량에서 우위를 점합니다(10명 이상의 동시 사용자에서 7배 빠름).',
-            '**실수: Ollama가 느리다고 무시하는 것.** Ollama는 순수 llama.cpp보다 5~10%만 느립니다 — 34 tok/s가 즉각적으로 느껴지는 대화형 채팅에서는 무시할 수 있는 차이입니다.',
-            '**실수: 하나의 백엔드만 선택해야 한다고 생각하는 것.** 세 가지 모두 다른 포트에서 동시에 실행할 수 있습니다. 개인 채팅에는 Ollama, API 서버에는 vLLM을 사용하십시오.',
-            '**실수: 단일 사용자 채팅에 vLLM을 사용하는 것.** vLLM의 장점은 배칭입니다. 단일 사용자 대화형 채팅에서는 Ollama의 더 간단한 설치가 우위를 점합니다.',
-          ],
-        },
-        regionalContext: {
-          title: '지역 컨텍스트 및 데이터 거주',
-          content: [
-            '**한국/개인정보보호법(PIPA):** 세 백엔드 모두 완전히 온프레미스에서 실행되므로 데이터가 국내 인프라를 벗어나지 않아 개인정보보호법의 국외 이전 제한 요건을 충족합니다. 금융·의료·공공 부문에서는 Ollama의 간편한 설치가 내부 검증 환경 구축에, vLLM은 대규모 사내 API 서비스에 적합합니다.',
-            '**EU/GDPR:** 세 가지 백엔드 모두 완전히 온프레미스에서 실행됩니다. 데이터가 인프라를 벗어나지 않으므로 GDPR 제28조를 준수합니다(데이터 처리자 계약이 필요 없음). EU 금융, 의료, 법률 워크로드에 권장됩니다.',
-            '**일본/APPI:** 온프레미스 추론은 민감한 개인 데이터에 대한 APPI 요건을 충족합니다. vLLM은 일본 기업의 배치 문서 처리 배포에 사용됩니다.',
-            '**중국/데이터 보안법(2021):** 로컬 추론은 국경 간 데이터 전송 제한을 피합니다. llama.cpp와 Ollama는 Qwen3 모델과 함께 중국에서 일반적으로 사용됩니다.',
+            "**以为 llama.cpp 和 Ollama 一次只能处理一个请求。** 两者都支持并行请求。",
+            "**以为 vLLM 必须用 NVIDIA 显卡。** 它也支持 AMD、Intel GPU 和 CPU。",
+            "**用不同量化版本比较速度。** GGUF 文件和 Hugging Face 检查点的精度不一定相同。",
+            "**期望回答完全一致。** 格式、默认值和采样参数不同都会改变输出。",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: '자주 묻는 질문',
+          id: "faq",
+          title: "常见问题",
           faqs: [
-            { q: '초보자에게 어떤 것을 권장합니까?', a: 'Ollama. 명령 하나로 자동 모델 다운로드, 깔끔한 인터페이스.' },
-            { q: '어느 것이 가장 빠릅니까?', a: '단일 요청의 경우: llama.cpp(Ollama보다 약 3% 빠름). 10개의 동시 요청의 경우: vLLM(약 7배 빠름).' },
-            { q: 'Ollama 대신 llama.cpp를 사용할 수 있습니까?', a: '가능하지만 설정이 더 많이 필요합니다. 대부분의 사용자에게 속도 향상은 미미합니다(3~5%).' },
-            { q: 'vLLM은 프로덕션 환경에서 사용할 준비가 되어 있습니까?', a: '예. 실제 배포에 사용됩니다. 학습 곡선이 가파르지만 높은 처리량에는 충분한 가치가 있습니다.' },
-            { q: '재훈련 없이 백엔드를 전환할 수 있습니까?', a: 'llama.cpp와 Ollama는 GGUF 형식을 사용합니다(교체 가능). vLLM은 SafeTensors를 사용하므로 모델 변환이 필요합니다.' },
-            { q: '어떤 백엔드가 가장 안정적입니까?', a: 'Ollama(단순하고 버그가 적음). llama.cpp도 안정적입니다. vLLM은 자주 업데이트됩니다(더 많은 기능, 가끔 호환성이 깨지는 변경 사항).' },
-            { q: 'vLLM은 Mac에서 작동합니까?', a: '아니오. vLLM은 NVIDIA CUDA가 필요합니다. Mac에서는 Metal 가속이 적용된 llama.cpp 또는 Ollama를 사용하십시오.' },
-            { q: 'llama.cpp, Ollama, vLLM 중 어느 것이 가장 빠릅니까?', a: '단일 요청 기준: llama.cpp(RTX 4090에서 38 tok/s). 동시 사용자 기준: vLLM(연속 배칭으로 250+ tok/s, 5~7배 빠름). Ollama는 llama.cpp보다 5~10% 느리지만 설치가 더 간편합니다.' },
-            { q: 'llama.cpp, Ollama, vLLM 중 어느 것이 가장 빠릅니까?', a: '단일 요청 기준: llama.cpp가 Ollama보다 약 3% 빠릅니다(RTX 4090에서 36 대 34 tok/s). 10개의 동시 요청 기준: vLLM은 네이티브 배칭으로 인해 약 7배 더 빠릅니다(250+ tok/s 대 34 tok/s).' },
-            { q: 'vLLM은 Apple Silicon이 탑재된 Mac에서 작동합니까?', a: '아니오. vLLM은 NVIDIA CUDA가 필요하며 Apple Silicon(M1/M2/M3/M4 Mac)을 지원하지 않습니다. Mac에서는 Metal 가속이 적용된 llama.cpp나 Ollama(내부적으로 llama.cpp를 사용)를 사용하십시오.' },
-            { q: '2026년 기준 Ollama와 llama.cpp의 토큰 속도를 어떻게 비교합니까?', a: 'Ollama는 34~48 tokens/sec(RTX 4090)를 달성하고, llama.cpp는 36~52 tokens/sec에 도달합니다. Ollama는 추상화 오버헤드로 인해 5~10% 더 느리지만, 대화형 채팅에서 그 차이는 무시할 수 있습니다. Ollama는 5%의 속도를 포기하는 대신 95% 더 빠른 설치 시간을 제공합니다.' },
-            { q: 'Ollama vs vLLM vs llama.cpp의 성능 벤치마크는 어떻습니까?', a: '단일 요청 벤치마크(RTX 4090, Llama 70B Q4): llama.cpp 38 tok/s, Ollama 36 tok/s, vLLM 34 tok/s. 배치 처리량(10개의 동시 요청): vLLM 250+ tok/s, llama.cpp 36 tok/s, Ollama 36 tok/s. vLLM은 프로덕션 환경에서 우세하고, llama.cpp와 Ollama는 단일 사용자 환경에서 동등합니다.' },
+            { q: "Ollama 比 llama.cpp 慢吗？", a: "没有固定差距，取决于版本、设置、模型和硬件。Ollama 会自动决定很多设置，比较时请保持模型、精度和上下文长度一致。" },
+            { q: "vLLM 比 llama.cpp 快吗？", a: "vLLM 的设计目标是在大量并发请求下提高吞吐量。单用户时结果取决于硬件和模型，我们没有测量过。" },
+            { q: "新手应该用哪个？", a: "Ollama，一条命令就能下载并运行模型。" },
+            { q: "vLLM 能在 Mac 上运行吗？", a: "在 Apple Silicon 上可以，通过社区维护的插件 vLLM-Metal。另外也有 CPU 版本。" },
+            { q: "vLLM 能加载 GGUF 文件吗？", a: "可以，需要单独安装 GGUF 插件。vLLM 文档称该支持高度实验性且优化不足。" },
+            { q: "三者能装在同一台机器上运行吗？", a: "可以，使用不同端口，只要内存足够加载模型。" },
           ],
         },
         relatedReading: {
-          title: '관련 읽기',
+          title: "相关阅读",
           items: [
-            '[Ollama vs LM Studio: 어느 것을 선택해야 합니까?](/ko/local-llms/ollama-vs-lm-studio) — 가장 인기 있는 두 가지 로컬 LLM 인터페이스의 나란히 비교',
-            '[사용 사례별 최고의 로컬 LLM 스택(2026)](/ko/local-llms/best-local-llm-stack-use-case) — 채팅, 코딩, API 서빙에 대한 권장 조합',
-            '[Text Generation WebUI vs vLLM vs llama.cpp](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) — AUTOMATIC1111 스타일 프론트엔드를 포함한 심층 비교',
-            '[최고의 로컬 LLM 프론트엔드(2026)](/ko/local-llms/best-local-llm-frontends) — OpenWebUI, Chatbot UI 및 8가지 다른 옵션 순위',
-            '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — macOS, Windows 및 Linux를 위한 2분 설치 가이드',
-            '[로컬 LLM OpenAI 호환 API 가이드](/ko/local-llms/local-llm-openai-compatible-api) — 로컬 모델로 OpenAI API를 대체하는 방법',
-            '[Xinference: Llama, Qwen 및 ChatGLM 로컬 실행](/ko/local-llms/xinference-llama-qwen-chatglm-mistral) -- Xinference로 오픈소스 모델을 배포하세요.',
+            "[Ollama 与 LM Studio 对比](/zh/local-llms/ollama-vs-lm-studio)",
+            "[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)",
+            "[兼容 OpenAI 的本地 API](/zh/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI、vLLM、llama.cpp 对比](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          title: '출처',
+          title: "来源",
           items: [
-            '[llama.cpp GitHub — 공식 저장소 및 벤치마크](https://github.com/ggerganov/llama.cpp)',
-            '[Ollama 문서 — 설치, 모델, API 참조](https://ollama.com/docs)',
-            '[vLLM 문서 및 벤치마크 — 연속 배칭 및 처리량 비교](https://docs.vllm.ai/en/latest/performance_benchmark/benchmarks.html)',
-            '[vLLM GitHub Issues — 커뮤니티 성능 토론 및 벤치마크](https://github.com/vllm-project/vllm/issues)',
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
+          ],
+        },
+      },
+    },
+    ko: {
+      freshness_tier: 'semi_annual',
+      designSkin: 'hub',
+      theme: '도구 및 인터페이스',
+      heroImage: "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ko.webp",
+      title: "llama.cpp와 Ollama 차이, vLLM 비교 2026",
+      seoTitle: "llama.cpp와 Ollama 차이, vLLM 비교 2026",
+      intro: "llama.cpp, Ollama, vLLM은 모두 오픈 웨이트 언어 모델을 직접 보유한 하드웨어에서 실행하며 OpenAI 호환 API를 제공합니다. 차이는 직접 설정해야 하는 범위와 각 도구가 겨냥한 용도입니다. 이 비교는 각 프로젝트의 공식 문서를 바탕으로 하며, PromptQuorum은 속도 테스트를 하지 않았습니다.",
+      metaDescription: "llama.cpp, Ollama, vLLM 비교: Ollama가 더 느린지, 다중 사용자에 맞는 도구, Mac·Windows·AMD 지원, API 서버 실행 방법을 공식 문서로 정리했습니다.",
+      publishDate: '2026-04-05',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**가장 빨리 모델을 실행하려면 Ollama, 모든 설정을 직접 다루려면 llama.cpp, 서버 한 대가 많은 요청에 동시에 응답해야 한다면 vLLM을 선택하세요. 세 가지 모두 병렬 요청을 처리합니다.**",
+      audience: 'Ollama 또는 LM Studio에 익숙하고 로컬 LLM 워크플로를 최적화하려는 개발자',
+      educationalLevel: 'Intermediate',
+      primaryTerm: 'LLM 백엔드',
+      readTime: '5분',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "llama.cpp와 Ollama 차이, vLLM 비교 2026",
+        "description": "llama.cpp, Ollama, vLLM 비교: Ollama가 더 느린지, 다중 사용자에 맞는 도구, Mac·Windows·AMD 지원, API 서버 실행 방법을 공식 문서로 정리했습니다.",
+        "url": "https://www.promptquorum.com/ko/local-llms/llamacpp-vs-ollama-vs-vllm",
+        "datePublished": "2026-04-05",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "ko"
+      },
+      faqSchema: {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "llama.cpp와 Ollama의 차이는 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ollama는 설치와 모델 관리를 대신해 주어 적은 단계로 모델을 실행하는 도구이고, llama.cpp는 서버와 GPU 분할 같은 설정을 직접 지정하는 추론 소프트웨어입니다. 둘 다 OpenAI 호환 API와 병렬 요청을 지원합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ollama는 llama.cpp보다 느린가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "일정한 차이가 있는 것은 아닙니다. 버전, 설정, 모델, 하드웨어에 따라 다릅니다. Ollama는 많은 설정을 자동으로 정하므로 모델, 정밀도, 컨텍스트 길이를 맞춰 비교하세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "vLLM은 llama.cpp보다 빠른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "vLLM은 동시 요청이 많을 때의 처리량을 목표로 설계되었습니다. 단일 사용자의 결과는 하드웨어와 모델에 달려 있으며 측정하지 않았습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "초보자에게는 무엇이 좋나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "명령 하나로 모델을 내려받아 실행하는 Ollama입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "vLLM은 Mac에서 동작하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Apple Silicon에서는 커뮤니티가 관리하는 vLLM-Metal 플러그인으로 동작합니다. CPU 버전도 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "vLLM이 GGUF 파일을 읽을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "별도의 GGUF 플러그인을 설치하면 가능합니다. vLLM 문서는 이 지원이 매우 실험적이며 최적화가 부족하다고 밝힙니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "세 가지를 한 컴퓨터에서 함께 실행할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "불러오는 모델을 담을 메모리가 충분하면 서로 다른 포트로 실행할 수 있습니다."
+            }
+          }
+        ]
+      },
+      toc: [
+        { label: "핵심 요약", anchor: "#tldr" },
+        { label: "llama.cpp, Ollama, vLLM 항목별 비교", anchor: "#features" },
+        { label: "Ollama는 llama.cpp보다 느릴까? vLLM은 더 빠를까?", anchor: "#speed" },
+        { label: "세 가지 모두 여러 요청을 동시에 처리한다", anchor: "#batching" },
+        { label: "하드웨어와 운영체제가 선택을 좌우한다", anchor: "#hardware" },
+        { label: "단계가 가장 적은 것은 Ollama", anchor: "#setup" },
+        { label: "세 가지 모두 OpenAI 호환 API를 제공한다", anchor: "#api" },
+        { label: "어떤 것을 써야 할까?", anchor: "#when" },
+        { label: "선택할 때 흔한 실수", anchor: "#mistakes" },
+        { label: "자주 묻는 질문", anchor: "#faq" },
+      ],
+      sections: {
+        tldr: {
+          id: "tldr",
+          title: "핵심 요약",
+          isTldr: true,
+          snippetBlocks: [
+            { type: "one-sentence", text: "Ollama는 시작하기 가장 쉽고, llama.cpp는 가장 직접적인 제어를 제공하며, vLLM은 많은 동시 요청을 위해 설계된 서빙 엔진입니다." },
+            { type: "plain-terms", text: "세 가지 모두 AI 모델을 내 컴퓨터나 서버에서 실행하는 프로그램입니다. Ollama는 설정 대부분을 대신해 주고, llama.cpp는 세부 조정이 가능하며, vLLM은 많은 사람이 쓰는 서버용입니다." },
+          ],
+          items: [
+            "**Ollama:** 설치한 뒤 `ollama run <model>`. 병렬 요청 수는 `OLLAMA_NUM_PARALLEL`로 설정합니다.",
+            "**llama.cpp:** `llama serve`로 OpenAI 호환 서버를 실행하며 연속 배칭이 기본으로 켜져 있습니다.",
+            "**vLLM:** Linux에서 `vllm serve <model>`. 연속 배칭을 중심으로 만들어졌습니다.",
+            "**Mac:** llama.cpp와 Ollama는 Metal을 사용하고, vLLM은 커뮤니티 플러그인 vLLM-Metal이 필요합니다.",
+            "**속도:** 하나의 순위는 없습니다. 사용하는 모델과 하드웨어로 측정하세요.",
+          ],
+        },
+        features: {
+          id: "features",
+          title: "llama.cpp, Ollama, vLLM 항목별 비교",
+          content: "**가장 큰 차이는 설치 방식, 모델 형식, 지원 운영체제입니다.**",
+          columns: ["항목", "llama.cpp", "Ollama", "vLLM"],
+          rows: [
+            {"항목": "주 용도", "llama.cpp": "유연한 로컬 추론", "Ollama": "간편한 로컬 사용", "vLLM": "다수 요청 처리"},
+            {"항목": "설치", "llama.cpp": "패키지 관리자 또는 바이너리", "Ollama": "설치 프로그램 또는 스크립트", "vLLM": "Python 패키지"},
+            {"항목": "모델 형식", "llama.cpp": "GGUF", "Ollama": "Ollama 라이브러리, GGUF 가져오기", "vLLM": "Hugging Face, GGUF는 플러그인"},
+            {"항목": "병렬 요청", "llama.cpp": "지원(서버 슬롯)", "Ollama": "지원(설정 가능)", "vLLM": "지원(연속 배칭)"},
+            {"항목": "다중 GPU", "llama.cpp": "지원(분할 모드)", "Ollama": "지원(큰 모델 분산)", "vLLM": "지원"},
+            {"항목": "Apple Silicon", "llama.cpp": "Metal", "Ollama": "Metal", "vLLM": "vLLM-Metal 플러그인"},
+            {"항목": "Windows", "llama.cpp": "지원", "Ollama": "지원", "vLLM": "WSL 사용"},
+            {"항목": "라이선스", "llama.cpp": "MIT", "Ollama": "MIT", "vLLM": "Apache 2.0"},
+          ],
+        },
+        speed: {
+          id: "speed",
+          title: "Ollama는 llama.cpp보다 느릴까? vLLM은 더 빠를까?",
+          content: "**정해진 비율은 없습니다. 속도는 모델, 양자화, 컨텍스트 길이, 하드웨어, 버전, 동시 요청 수에 따라 달라집니다.** 세 도구를 서로 측정하지 않았으므로 초당 토큰 수치는 제시하지 않습니다. 공정하게 비교하려면 다음을 지키세요.",
+          items: [
+            "같은 모델을 같은 정밀도와 컨텍스트 길이로 사용합니다.",
+            "모든 도구에서 모델 전체가 GPU에 올라갔는지 확인합니다.",
+            "단일 요청과 여러 병렬 요청을 따로 측정합니다. 순위가 바뀔 수 있습니다.",
+            "Ollama는 `ollama run <model> --verbose`, llama.cpp는 `llama-bench`, vLLM은 `vllm bench serve`를 사용합니다. 측정 방식이 다르므로 직접 비교할 때는 같은 요청을 각 API 서버에 보내 시간을 잽니다.",
+          ],
+        },
+        batching: {
+          id: "batching",
+          title: "세 가지 모두 여러 요청을 동시에 처리한다",
+          content: "**차이는 기능의 유무가 아니라 설계의 초점입니다.**",
+          items: [
+            "**vLLM:** 들어오는 요청의 연속 배칭, 청크 단위 프리필, 프리픽스 캐싱을 갖췄으며 다중 사용자 서빙을 중심으로 설계되었습니다.",
+            "**llama.cpp:** 서버가 여러 사용자의 병렬 디코딩을 지원합니다. 연속 배칭은 기본으로 켜져 있고 `--parallel`로 슬롯 수를 정합니다.",
+            "**Ollama:** `OLLAMA_NUM_PARALLEL`로 모델이 동시에 처리하는 요청 수를 정합니다. Apple 하드웨어의 MLX 외에는 기본값이 1이며, 슬롯이 늘면 메모리가 더 필요합니다.",
+          ],
+        },
+        hardware: {
+          id: "hardware",
+          title: "하드웨어와 운영체제가 선택을 좌우한다",
+          content: "**llama.cpp와 Ollama는 macOS, Windows, Linux에서 실행되고, vLLM은 Linux용입니다.**",
+          items: [
+            "**llama.cpp:** Metal, CUDA, Vulkan 등의 백엔드를 지원합니다. `--split-mode`로 여러 GPU가 모델을 나눠 담을 수 있습니다.",
+            "**Ollama:** NVIDIA와 AMD GPU, Apple Metal, Vulkan을 지원합니다. GPU 한 개에 들어가지 않는 모델은 사용 가능한 모든 GPU에 분산됩니다.",
+            "**vLLM:** NVIDIA, AMD, Intel GPU와 CPU를 지원합니다. Apple Silicon은 커뮤니티 플러그인 vLLM-Metal로 실행하고, Windows에서는 WSL을 사용합니다.",
+          ],
+        },
+        setup: {
+          id: "setup",
+          title: "단계가 가장 적은 것은 Ollama",
+          content: "**요구 사항이 갖춰지면 각 도구는 명령 한두 개로 시작됩니다.** 코드 블록은 도구별 한 가지 방법입니다. vLLM은 Linux와 Python 3.11~3.14가 필요합니다.",
+          codeBlock: "# Ollama\nollama run gemma4\n\n# llama.cpp (OpenAI-compatible server)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# vLLM (Linux)\nuv pip install vllm\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          codeLanguage: "bash",
+        },
+        api: {
+          id: "api",
+          title: "세 가지 모두 OpenAI 호환 API를 제공한다",
+          content: "**OpenAI API용 프로그램은 대개 기본 URL만 바꾸면 어느 쪽에도 연결할 수 있습니다.** 다만 모든 서버가 모든 기능을 지원하지는 않습니다.",
+          items: [
+            "**llama.cpp:** 완전한 호환을 내세우지는 않지만 많은 앱에는 충분하다고 설명합니다.",
+            "**Ollama:** 기본 URL은 `http://localhost:11434/v1/`입니다.",
+            "**vLLM:** OpenAI 호환 서버이며 Anthropic Messages API도 제공합니다.",
+          ],
+        },
+        when: {
+          id: "when",
+          title: "어떤 것을 써야 할까?",
+          items: [
+            "**설정을 최소화해 로컬에서 채팅이나 코딩:** Ollama.",
+            "**레이어, 분할, 서버 옵션을 조정하거나 흔치 않은 하드웨어 사용:** llama.cpp.",
+            "**Linux에서 동시 사용자가 많은 팀이나 애플리케이션 서비스:** vLLM.",
+            "**Mac 사용자:** Ollama나 llama.cpp로 시작하세요.",
+          ],
+        },
+        mistakes: {
+          id: "mistakes",
+          title: "선택할 때 흔한 실수",
+          items: [
+            "**llama.cpp와 Ollama가 한 번에 요청 하나만 처리한다고 생각하기.** 둘 다 병렬 요청을 지원합니다.",
+            "**vLLM에 NVIDIA 카드가 꼭 필요하다고 생각하기.** AMD, Intel GPU와 CPU도 지원합니다.",
+            "**서로 다른 양자화로 속도 비교하기.** GGUF 파일과 Hugging Face 체크포인트의 정밀도가 같다고 할 수 없습니다.",
+            "**똑같은 답변 기대하기.** 형식, 기본값, 샘플링 설정에 따라 출력이 달라질 수 있습니다.",
+          ],
+        },
+        faqSection: {
+          id: "faq",
+          title: "자주 묻는 질문",
+          faqs: [
+            { q: "llama.cpp와 Ollama의 차이는 무엇인가요?", a: "Ollama는 설치와 모델 관리를 대신해 주어 적은 단계로 모델을 실행하는 도구이고, llama.cpp는 서버와 GPU 분할 같은 설정을 직접 지정하는 추론 소프트웨어입니다. 둘 다 OpenAI 호환 API와 병렬 요청을 지원합니다." },
+            { q: "Ollama는 llama.cpp보다 느린가요?", a: "일정한 차이가 있는 것은 아닙니다. 버전, 설정, 모델, 하드웨어에 따라 다릅니다. Ollama는 많은 설정을 자동으로 정하므로 모델, 정밀도, 컨텍스트 길이를 맞춰 비교하세요." },
+            { q: "vLLM은 llama.cpp보다 빠른가요?", a: "vLLM은 동시 요청이 많을 때의 처리량을 목표로 설계되었습니다. 단일 사용자의 결과는 하드웨어와 모델에 달려 있으며 측정하지 않았습니다." },
+            { q: "초보자에게는 무엇이 좋나요?", a: "명령 하나로 모델을 내려받아 실행하는 Ollama입니다." },
+            { q: "vLLM은 Mac에서 동작하나요?", a: "Apple Silicon에서는 커뮤니티가 관리하는 vLLM-Metal 플러그인으로 동작합니다. CPU 버전도 있습니다." },
+            { q: "vLLM이 GGUF 파일을 읽을 수 있나요?", a: "별도의 GGUF 플러그인을 설치하면 가능합니다. vLLM 문서는 이 지원이 매우 실험적이며 최적화가 부족하다고 밝힙니다." },
+            { q: "세 가지를 한 컴퓨터에서 함께 실행할 수 있나요?", a: "불러오는 모델을 담을 메모리가 충분하면 서로 다른 포트로 실행할 수 있습니다." },
+          ],
+        },
+        relatedReading: {
+          title: "관련 글",
+          items: [
+            "[Ollama와 LM Studio 비교](/ko/local-llms/ollama-vs-lm-studio)",
+            "[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)",
+            "[OpenAI 호환 로컬 API](/ko/local-llms/local-llm-openai-compatible-api)",
+            "[Text Generation WebUI, vLLM, llama.cpp 비교](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
+          ],
+        },
+        sources: {
+          title: "출처",
+          items: [
+            "[llama.cpp: README](https://github.com/ggml-org/llama.cpp)",
+            "[llama.cpp: server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)",
+            "[llama.cpp: multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)",
+            "[Ollama: README](https://github.com/ollama/ollama)",
+            "[Ollama: FAQ](https://docs.ollama.com/faq)",
+            "[Ollama: GPU support](https://docs.ollama.com/gpu)",
+            "[Ollama: OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)",
+            "[vLLM: README](https://github.com/vllm-project/vllm)",
+            "[vLLM: GPU installation](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html)",
+            "[vLLM: GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf.html)",
           ],
         },
       },
