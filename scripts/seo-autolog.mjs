@@ -151,6 +151,14 @@ for (const line of diff) {
   }
 }
 
+// Randomised holdout (seo-holdout.mjs): warn when a page that must stay untouched was changed.
+try {
+  const ho = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/seo-holdout.json'), 'utf8'))
+  const held = new Set(ho.pairs.map((x) => x.hold))
+  const grp = (slug) => '/' + slug.replace(/^\//, '').replace(/^(ar|de|es|fr|hi|ja|ko|pt|zh)\//, '')
+  const hit = [...new Set(newEntries.map((e) => grp(e.slug)).filter((g) => held.has(g)))]
+  if (hit.length) console.log(`WARNING: ${hit.length} changed page group(s) are in the HOLD group of the holdout test (do not edit until the test ends): ${hit.join(', ')}`)
+} catch { /* no holdout file */ }
 const byField = {}
 for (const e of newEntries) for (const f of e.fields) byField[f.field] = (byField[f.field] ?? 0) + 1
 console.log(`seo-autolog ${base.slice(0, 9)}..${head}: ${filesSeen} changed article file(s), ${newEntries.length} page entr${newEntries.length === 1 ? 'y' : 'ies'} to log, ${skippedLogged} already logged by hand, ${parseFailures} parse failure(s).`)

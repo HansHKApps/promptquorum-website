@@ -1,0 +1,188 @@
+{
+  "created": "2026-12-11",
+  "seed": 11,
+  "minImpr28d": 2000,
+  "rule": "Edit every page of the EDIT group (all 9 locales); do not touch any page of the HOLD group until the 84-day check is done. Compare edit vs hold at T+28, T+56, T+84 against the 28 days before the edit.",
+  "pairs": [
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/exo-review",
+      "hold": "/power-local-llm/local-ai-video-generation-vs-cloud",
+      "editImpr28d": 7255,
+      "holdImpr28d": 6986,
+      "editClicks28d": 52,
+      "holdClicks28d": 39
+    },
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/replace-github-copilot-with-local-llm",
+      "hold": "/power-local-llm/rapid-mlx-review",
+      "editImpr28d": 2406,
+      "holdImpr28d": 2376,
+      "editClicks28d": 40,
+      "holdClicks28d": 24
+    },
+    {
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/best-ssd-fast-model-loading",
+      "hold": "/prompt-bites/best-local-llm-6gb-vram",
+      "editImpr28d": 9913,
+      "holdImpr28d": 10001,
+      "editClicks28d": 48,
+      "holdClicks28d": 135
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/text-generation-webui-review",
+      "hold": "/local-llms/vram-calculator-local-llm",
+      "editImpr28d": 3810,
+      "holdImpr28d": 3991,
+      "editClicks28d": 21,
+      "holdClicks28d": 57
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/lm-studio-vs-jan-ai",
+      "hold": "/local-llms/run-first-local-llm",
+      "editImpr28d": 2782,
+      "holdImpr28d": 2784,
+      "editClicks28d": 38,
+      "holdClicks28d": 25
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/lm-studio-advanced-features",
+      "hold": "/local-llms/multi-gpu-local-llms",
+      "editImpr28d": 6153,
+      "holdImpr28d": 6493,
+      "editClicks28d": 89,
+      "holdClicks28d": 87
+    },
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/zed-review",
+      "hold": "/power-local-llm/jan-review",
+      "editImpr28d": 8874,
+      "holdImpr28d": 8817,
+      "editClicks28d": 38,
+      "holdClicks28d": 31
+    },
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/mlc-chat-review",
+      "hold": "/power-local-llm/boltai-review",
+      "editImpr28d": 4728,
+      "holdImpr28d": 4690,
+      "editClicks28d": 62,
+      "holdClicks28d": 19
+    },
+    {
+      "cluster": "balcony-solar",
+      "edit": "/balcony-solar/best-balcony-solar-kits-2026",
+      "hold": "/balcony-solar/anker-solix-balcony-solar",
+      "editImpr28d": 4264,
+      "holdImpr28d": 3727,
+      "editClicks28d": 87,
+      "holdClicks28d": 14
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/lobechat-review",
+      "hold": "/local-llms/apple-silicon-vs-nvidia-gpu-local-llm",
+      "editImpr28d": 3063,
+      "holdImpr28d": 2841,
+      "editClicks28d": 14,
+      "holdClicks28d": 85
+    },
+    {
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/which-ollama-models-support-vision",
+      "hold": "/prompt-bites/qwen-14b-vs-llama-8b",
+      "editImpr28d": 2071,
+      "holdImpr28d": 2075,
+      "editClicks28d": 13,
+      "holdClicks28d": 13
+    },
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/meetily-review",
+      "hold": "/power-local-llm/langfuse-review",
+      "editImpr28d": 2086,
+      "holdImpr28d": 2080,
+      "editClicks28d": 18,
+      "holdClicks28d": 13
+    },
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-monitors-ai-development-2026",
+      "hold": "/power-local-llm/dyad-review",
+      "editImpr28d": 2599,
+      "holdImpr28d": 2593,
+      "editClicks28d": 77,
+      "holdClicks28d": 11
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/llamacpp-vs-ollama-vs-vllm",
+      "hold": "/local-llms/multilingual-local-llms",
+      "editImpr28d": 5344,
+      "holdImpr28d": 5756,
+      "editClicks28d": 58,
+      "holdClicks28d": 52
+    },
+    {
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/best-local-llm-32gb-unified-memory-mac",
+      "hold": "/prompt-bites/best-local-llm-benchmarking-tool",
+      "editImpr28d": 4323,
+      "holdImpr28d": 4410,
+      "editClicks28d": 134,
+      "holdClicks28d": 81
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/70b-models-consumer-hardware",
+      "hold": "/local-llms/cherry-studio-ai-desktop-client",
+      "editImpr28d": 15149,
+      "holdImpr28d": 16036,
+      "editClicks28d": 167,
+      "holdClicks28d": 64
+    },
+    {
+      "cluster": "local-llms",
+      "edit": "/local-llms/best-llm-api-gateway",
+      "hold": "/local-llms/mac-vs-windows-vs-linux-local-llm",
+      "editImpr28d": 4748,
+      "holdImpr28d": 4818,
+      "editClicks28d": 31,
+      "holdClicks28d": 65
+    },
+    {
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/ollama-latest-version",
+      "hold": "/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+      "editImpr28d": 6851,
+      "holdImpr28d": 7471,
+      "editClicks28d": 30,
+      "holdClicks28d": 178
+    },
+    {
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/exllamav2-explained",
+      "hold": "/power-local-llm/scrypted-review",
+      "editImpr28d": 3776,
+      "holdImpr28d": 3806,
+      "editClicks28d": 20,
+      "holdClicks28d": 26
+    },
+    {
+      "cluster": "prompt-engineering",
+      "edit": "/prompt-engineering/zero-shot-vs-few-shot",
+      "hold": "/prompt-engineering/googles-prompting-guide",
+      "editImpr28d": 2546,
+      "holdImpr28d": 2350,
+      "editClicks28d": 5,
+      "holdClicks28d": 36
+    }
+  ]
+}
