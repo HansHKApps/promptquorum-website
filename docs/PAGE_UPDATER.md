@@ -228,6 +228,8 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 
 **If no GSC data comes back (after the 28 d -> 90 d -> ladder):** do not ask the operator to paste. Data returned → run the analyses above. Empty → switch to No-GSC mode below and run the FULL refresh process anyway (Steps 1–6 all still run). Never stop the update, and never skip the meta review, because data is missing. Never fabricate query data.
 
+**Owner decisions 2026-12-11:** (1) freshness is the main driver of the gains seen so far (impressions and CTR), not position; the refresh tool does not improve rankings on existing queries by itself. (2) Internal linking across the site is planned as a separate linking project, not done page by page inside refresh runs; in this step only add links where a page genuinely needs one.
+
 ### Step 0.5: Competitor Gap Check (MANDATORY when GSC data exists; owner decision 2026-12-11)
 
 **Why:** a same-query test on 28 refreshed pages against 84 untouched pages (desktop, 4 Sep-8 Oct vs 13 Nov-10 Dec 2026) showed no proven position gain: refreshed pages stayed flat, untouched pages slipped. Step 0 widens query coverage (more impressions); nothing in the protocol looked at who ranks above the page. This step does.
@@ -240,7 +242,7 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 3. Add the missing sections, table rows, FAQ entries or examples to the page, and add internal links to the page from 2 to 3 related pages (and from the page to related pages) using the query's wording as anchor text.
 4. Record in the Step 6 report: query, position, impressions, the 3 competitor URLs, the gap found, what was added. A query with no real gap is reported as "no gap", never filled with filler.
 
-**Measure it:** log the page with `seo:log` as usual, then compare same-query position against never-edited control pages at T+28/T+56 (fixed pre-window impression weights, queries present in both windows with at least 5 impressions before). Position per query is the success measure of this step, not page-level impressions.
+**Measure it (tool: `npm run seo:qpos -- --pre pre.csv --post post.csv --from <date> --to <date>`, added 2026-12-11):** pull `[page,query]` rows per window and device with the gsc tool (slices until row_count < row_limit), then run it; it prints same-query position change for edited vs never-logged control pages with a bootstrap range. Also log the page with `seo:log` as usual, then compare same-query position against never-edited control pages at T+28/T+56 (fixed pre-window impression weights, queries present in both windows with at least 5 impressions before). Position per query is the success measure of this step, not page-level impressions.
 
 #### No-GSC mode: the Data-Free Meta Review
 
