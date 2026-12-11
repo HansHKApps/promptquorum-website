@@ -1,0 +1,814 @@
+
+## 2026-12-11 (vs HEAD)
+- Is Plug-In Solar Legal in the UK? 2026 Rules
+- Is Plug-In Solar Legal in the UK? 2026 Legal Requirements
+- Plug-in solar is legal in Great Britain under SI 2026/848. Legal requirements: 800 VA cap, no battery, a register-listed kit, and no timber balconies.
+- Yes, plug-in solar is legal in Great Britain, but only on conditions: a complete kit that meets the government product specification, registered with your network operator, and mounted on a surface the specification allows. This guide covers the legal requirements and what was on sale at launch.
+- plug in solar legal requirements
+- plug in solar legislation
+- is plug in solar legal uk
+- **Plug-in solar is legal in Great Britain since 27 August 2026** under SI 2026/848, for complete kits that meet the government product specification: maximum 800 VA AC output, no battery, a moulded BS 1363 plug, and registration with your network operator.
+- Yes, in Great Britain (England, Scotland and Wales) since 27 August 2026. SI 2026/848 amended the Plugs and Sockets Regulations 1994 and the ESQCR 2002 to create a legal route for plug-in solar devices that meet version 2 of the government Interim Product Specification. The kit is capped at 800 VA A
+- In force since 27 August 2026 in Great Britain; Northern Ireland has its own grid rules
+- No battery: battery-equipped systems fall outside this route
+- Complete kits only, meeting the government product specification and listed on the ENA type test register
+- Register with your network operator at [myplugin.solar](https://myplugin.solar/); one device per household
+- Government estimate: about £70 to £110 a year saved, depending on how the panels face
+- G98: Register Your Kit With the Network
+- SI 2026/848 came into force on 27 August 2026 and is what makes plugging a small solar device into a standard UK socket lawful in Great Britain. A wiring-standard update alone (BS 7671 Amendment 4, April 2026) did not do that.
+- The cap is 800 VA AC output and 3.5 A maximum current, with up to 2,000 W of DC panels behind it. Above 960 W of panels, the specification advises considering a professional check of your wiring first.
+- Batteries are excluded. Battery systems such as EcoFlow STREAM battery units, Anker SOLIX Solarbank and Zendure SolarFlow do not qualify for the plug-in route.
+- At launch on 27 August 2026, the complete kits we found listed as Compliant on the ENA register were four UKSOL models from 460 W to 920 W. The register has grown since, so check it for the exact model you want.
+- Launch prices were £699–£965 (27 August 2026), above the £400–£600 band the government cited for similar kits in Europe.
+- The government specification rules out timber balconies, timber cladding, ACM, MCM and HPL cladding, and buildings under external wall safety remediation.
+- You register the device with your Distribution Network Operator, and current grid rules allow one plug-in device per household.
+- G98, free; register before use
+- The government Interim Product Specification refers to BS 7671:2018+A4:2026, the current edition of the IET Wiring Regulations, published in April 2026. A wiring standard is not the law on what may be sold and plugged in. That changed with the statutory instrument in August.
+- Great Britain only for the grid rules. Northern Ireland uses a separate document, G98/NI, and the product specification says its application to Northern Ireland is still subject to further consideration. Ask NIE Networks before you buy.
+- This article is general information, not legal or electrical advice. Rules and guidance can change. Check the linked official documents, and ask a qualified electrician about your own wiring and your landlord or local planning authority about permissions.
+- Before you plug in, the specification tells users to check that the home has modern residual current protection (RCBO) and wiring in good condition, and to have an electrician check older fuse boards. Only one device per circuit, no extension leads or adaptors, and the supplied warning label goes on
+- Type tested to G98, listed on ENA register
+- Panel oversizing up to 2,000 W DC behind an 800 VA inverter is allowed and raises output on dull days. Above 960 W of panels, consider having an electrician assess your installation first.
+- **Our pick from the launch line-up: the UKSOL Pro Compact 460 W Ground Mount Kit, the lowest-priced complete kit we found listed as Compliant on the ENA register when the law changed.** UKSOL registered four kits on 18–19 August 2026. More manufacturers have appeared on the [ENA register](https://co
+- **Choose based on your space:** if you have a solid balcony floor, terrace or patio and do not want fixings in the building, look at a ground-mount kit. If you have a permitted surface and permission, a two-panel kit such as the 890 W Duo gives more output. None of these goes on a timber balcony.
+- EcoFlow STREAM, Anker SOLIX Solarbank and Zendure SolarFlow battery units are often marketed as balcony solar. A system with a battery is not a plug-in solar device under SI 2026/848. Ask an electrician about a hardwired installation if you want storage.
+- **Consider this if you do not want fixings in the building.** It is a single 460 W panel on a foldable ground frame with a ballast tray and an 800 W micro-inverter, so it needs solid floor space rather than a fixing point. It is not a way around the timber-balcony ban, and you may still need your la
+- **Consider this if you have a surface the specification allows and written permission for the mount.** Two panels behind the same 800 VA inverter mean the inverter runs closer to its cap for more of the day, which is where the extra yield comes from.
+- If Price Decides It: Wait
+- **Not buying yet is a legitimate answer.** At launch the government named Currys, B&Q, Screwfix and Amazon as working on the rollout and said Argos and Wickes had committed to stocking kits. Argos and Currys have since listed kits online, so check current prices there instead of relying on launch fi
+- **Winter changes the maths:** panels generate far less in the darker months, so waiting until spring costs little generation. **Buy now if** you have a suitable spot ready; **wait if** price decides whether you buy at all.
+- Whichever shop you use, check the exact model on the ENA register before you pay. A familiar retailer name does not replace that check.
+- **Ask the seller for the model reference, search the ENA type test register and check that the status reads Compliant.** The government response says products are listed on that register, and the specification says type testing alone does not demonstrate G98 compliance.
+- An entry can show a status other than Compliant. Read the status field.
+- **The government specification bans installation on timber balconies and timber cladding, so check what your balcony is made of first.** The ban also covers aluminium and metal composite cladding (ACM, MCM), high-pressure laminate (HPL) cladding, and buildings under external wall or building safety 
+- Any attachment must be reversible and must not harm the structure, fire performance or weatherproofing of the building. Cable ties, rope, tape or straps alone are not permitted, and panels must not be fixed to a wall that separates two homes. **Check permissions before buying:** landlord or freehold
+- **Ask before you mount anything outside** if you rent or own a leasehold flat: leases often restrict changes to the outside appearance. Keep escape routes clear, and if you are unsure what your cladding is, ask the building owner or managing agent.
+- If your balcony or wall cladding is wood, do not put a plug-in solar kit on it. If you do not know what the cladding is, ask your building manager before buying.
+- G98: Register Your Kit With Your Network Operator
+- **You must tell your Distribution Network Operator about a plug-in solar device: register it at [myplugin.solar](https://myplugin.solar/), the route the Energy Networks Association points households to.** Network operator [Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-
+- Do not rely on the 28-day after-installation window you may read about: that is the general G98 rule for installer-fitted generation. Register before you plug in. Tell the network operator as well when you remove the device. In Northern Ireland, ask NIE Networks.
+- Current G98 rules allow one plug-in device per household, even though the product specification would permit one per circuit once G98 changes. **If you want more output, choose one larger kit** rather than two small ones.
+- Plug the kit directly into a wall socket. Extension leads, multi-way adaptors, RCD adaptors and travel adaptors are not permitted.
+- **The government estimates a saving of about £110 a year with 800 W of panels facing south at a 30° tilt, and about £70 with panels mounted vertically facing east or west.** Both examples assume someone is home all day and use the energy price cap for July to September 2026.
+- Payback figures are simple price-divided-by-saving arithmetic on the launch prices and the government savings estimate, with no allowance for electricity price changes or degradation. The estimate assumes 800 W of panels, so a 460 W kit would save less. A sanity check, not a forecast.
+- Self-consumption decides the saving. The government estimate counts only electricity you use at home, with nothing for exported power, so run the dishwasher or washing machine around midday.
+- If nobody uses power during the day, expect to save less than the government examples, which assume someone is home. Timers on daytime appliances are the cheapest fix.
+- **Skip it if your only mounting option is timber or banned cladding, if you want battery storage, or if you can fit a rooftop system.** A rooftop array is much larger than an 800 VA kit.
+- In March 2026 the [IET urged households](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products) to check their wiring first, warning that some older RCDs were
+- Your balcony or cladding is timber, ACM, MCM or HPL, or the building is under fire safety remediation.
+- You want storage: batteries are outside this route, so ask an electrician about a hardwired system.
+- You are in Northern Ireland and have not yet confirmed the position with NIE Networks.
+- Price is your deciding factor and the payback above is too long for you.
+- Buying a battery system and assuming it is covered. Plug-in solar with storage is outside SI 2026/848. Check for a battery before you check anything else.
+- Treating any ENA register entry as proof. Read the status field and match the exact model number.
+- Plugging in without registering. Registration with your network operator is free and mandatory.
+- Mounting before checking permissions. Landlord or freeholder consent, and planning or listed building consent where they apply, come before purchase.
+- What are the legal requirements for plug-in solar in the UK?
+- A complete device meeting the government Interim Product Specification and listed on the ENA type test register; no more than 800 VA output; no battery; plugged directly into a wall socket; one per household; registered with your network operator; not mounted on timber balconies or banned cladding; 
+- Is plug-in solar legal in the UK?
+- Yes, in Great Britain, since 27 August 2026. SI 2026/848 created a legal route to sell and use plug-in solar devices that meet the government Interim Product Specification, version 2. Northern Ireland has its own grid connection rules.
+- Not for a compliant kit on a suitable installation. You need one if your consumer unit uses old fuses without RCBOs and has to be checked or upgraded, if any wiring or socket work is needed, or if you cannot identify your circuits. Above 960 W of panels, a professional assessment is advised.
+- The government estimates about £110 a year for 800 W of panels facing south at a 30° tilt and about £70 for vertical panels facing east or west, in a home occupied all day. Smaller kits, shade or an empty house during the day reduce that.
+- No. The government product specification does not permit installation on timber balconies or timber cladding systems.
+- How do I register plug-in solar with my network operator?
+- Register at myplugin.solar with your name, postcode and the make and model of the device. Electricity North West states this is legally required before you use it. Notify your network operator again if you remove the device.
+- Not under this route. SI 2026/848 excludes devices designed to take power from your home wiring and store it. A battery system needs a different, installer-fitted route.
+- One per household under current G98 grid rules. The product specification refers to one per circuit, but Ofgem approved the grid rules with a one-per-household limit.
+- Which kits were listed when the law changed?
+- At our check on 27 August 2026: four UKSOL kits (Pro Compact 460 W ground mount, Pro Compact 515 W hybrid, Pro Duo 890 W hybrid and Pro Advanced 920 W hybrid), registered as Compliant on 18–19 August 2026. The ENA register has added other products since.
+- No. April 2026 brought Amendment 4 to the BS 7671 wiring regulations. The law that allows sale and use of plug-in solar, SI 2026/848, took effect on 27 August 2026.
+- [SI 2026/848, legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [GB Plug-in Solar Device Interim Product Specification, version 2.0 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [Plug-in solar: government response, July 2026 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [Plug-in solar: impact assessment, including savings estimates (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [Ofgem decision on G98 amendment for plug-in micro-generation, 11 August 2026](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [GOV.UK announcement, 26 August 2026](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West: plug-in solar registration](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [ENA type test register: plug-in solar devices](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET: check electrical safety before using plug-in solar, March 2026](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- Is Plug-In Solar Legal in the UK? 2026 Rules
+- Plug-in solar is legal in Great Britain under SI 2026/848: legal requirements, the 800 VA cap, the battery exclusion, network registration, mounting bans and savings.
+- ¿Es legal la solar enchufable en Reino Unido? Normas 2026
+- Solar enchufable en Reino Unido 2026: ¿legal? Requisitos
+- La solar enchufable es legal en Gran Bretaña con el SI 2026/848. Requisitos: máximo 800 VA, sin batería, kit en el registro ENA y no en madera.
+- Sí, la solar enchufable es legal en Gran Bretaña, pero con condiciones: un kit completo que cumpla la especificación de producto del Gobierno, registrado ante tu operador de red y montado en una superficie permitida. Esta guía explica los requisitos legales y qué se vendía en el lanzamiento.
+- **La solar enchufable es legal en Gran Bretaña desde el 27 de agosto de 2026** (SI 2026/848) para kits completos que cumplan la especificación del Gobierno: máximo 800 VA de salida CA, sin batería, enchufe BS 1363 moldeado y registro ante tu operador de red.
+- Sí, en Gran Bretaña (Inglaterra, Escocia y Gales) desde el 27 de agosto de 2026. El SI 2026/848 modificó las Plugs and Sockets Regulations 1994 y las ESQCR 2002 para crear una vía legal para los dispositivos solares enchufables que cumplan la versión 2 de la especificación provisional del Gobierno. 
+- En vigor desde el 27 de agosto de 2026 en Gran Bretaña; Irlanda del Norte tiene normas de red propias
+- Máximo 800 VA de salida CA, 3.5 A de corriente y hasta 2,000 W de paneles CC
+- Sin batería: los sistemas con almacenamiento quedan fuera de esta vía
+- Solo kits completos que cumplan la especificación y figuren en el registro de tipos de la ENA
+- Regístralo ante tu operador de red en [myplugin.solar](https://myplugin.solar/); un dispositivo por hogar
+- Estimación del Gobierno: unas £70 a £110 de ahorro al año, según la orientación
+- G98: registra tu kit ante la red
+- El SI 2026/848 entró en vigor el 27 de agosto de 2026 y es lo que hace legal en Gran Bretaña enchufar un pequeño dispositivo solar a una toma normal. La actualización de la norma de cableado por sí sola (BS 7671 Amendment 4, abril de 2026) no lo permitió.
+- El límite es de 800 VA de salida CA y 3.5 A, con hasta 2,000 W de paneles. Por encima de 960 W de paneles, la especificación aconseja valorar una revisión profesional de la instalación.
+- Las baterías quedan excluidas. Sistemas con batería como las unidades de EcoFlow STREAM, Anker SOLIX Solarbank y Zendure SolarFlow no entran en la vía enchufable.
+- En el lanzamiento (consultado el 27 de agosto de 2026), los kits completos que encontramos como Compliant en el registro ENA eran cuatro modelos de UKSOL de 460 W a 920 W. El registro ha crecido desde entonces: comprueba allí tu modelo exacto.
+- Los precios de lanzamiento fueron de £699–£965 (27 de agosto de 2026), por encima del rango de £400–£600 que el Gobierno citó para kits similares en Europa.
+- La especificación del Gobierno excluye balcones de madera, revestimientos de madera, ACM, MCM y HPL, y edificios con obras de seguridad contra incendios en la fachada.
+- Registras el dispositivo ante tu operador de distribución, y las normas actuales permiten un solo dispositivo enchufable por hogar.
+- G98, gratis; regístralo antes de usarlo
+- La especificación provisional remite a BS 7671:2018+A4:2026, la edición actual de las IET Wiring Regulations, publicada en abril de 2026. Una norma de cableado no es la ley sobre lo que puede venderse y enchufarse. Eso cambió con el reglamento de agosto.
+- Las normas de red son solo para Gran Bretaña. Irlanda del Norte usa un documento distinto, G98/NI, y la especificación indica que su aplicación allí aún está en estudio. Consulta a NIE Networks antes de comprar.
+- Este artículo es información general, no asesoramiento legal ni eléctrico. Las normas y guías pueden cambiar. Consulta los documentos oficiales enlazados y pregunta a un electricista cualificado sobre tu instalación y a tu casero o ayuntamiento sobre los permisos.
+- Antes de enchufar, la especificación pide comprobar que la vivienda tenga protección diferencial moderna (RCBO) y un cableado en buen estado, y que un electricista revise los cuadros antiguos con fusibles. Solo un dispositivo por circuito, sin alargadores ni adaptadores, y la etiqueta de aviso inclu
+- Ensayado según G98, en el registro ENA
+- Se permiten hasta 2,000 W de paneles tras un inversor de 800 VA, lo que mejora la producción en días nublados. Por encima de 960 W, valora que un electricista revise antes tu instalación.
+- **Nuestra elección de la oferta de lanzamiento: el kit de suelo UKSOL Pro Compact 460 W, el kit completo de menor precio que encontramos como Compliant en el registro ENA cuando cambió la ley.** UKSOL registró cuatro kits el 18–19 de agosto de 2026. Desde entonces han aparecido más fabricantes en el
+- **Elige según tu espacio:** si tienes un suelo de balcón firme, una terraza o un patio y no quieres fijar nada al edificio, mira un kit de suelo. Con una superficie permitida y autorización, un kit de dos paneles como el Duo de 890 W produce más. Ninguno va en un balcón de madera.
+- Las unidades con batería de EcoFlow STREAM, Anker SOLIX Solarbank y Zendure SolarFlow se anuncian a menudo como solar de balcón. Un sistema con batería no es un dispositivo solar enchufable según el SI 2026/848. Si quieres almacenamiento, pregunta a un electricista por una instalación fija.
+- **Valóralo si no quieres fijar nada al edificio.** Es un panel de 460 W sobre un soporte de suelo plegable con bandeja de lastre y microinversor de 800 W, así que necesita suelo firme y no un punto de anclaje. No sirve para esquivar la prohibición de balcones de madera, y puede que igualmente necesi
+- **Valóralo si tienes una superficie permitida y permiso por escrito para el soporte.** Dos paneles tras el mismo inversor de 800 VA hacen que trabaje cerca del límite durante más horas; de ahí sale la producción extra.
+- Si decide el precio: espera
+- **No comprar todavía es una respuesta válida.** En el lanzamiento el Gobierno nombró a Currys, B&Q, Screwfix y Amazon como participantes y dijo que Argos y Wickes se habían comprometido a vender kits. Argos y Currys ya los ofrecen en línea: consulta allí los precios actuales en lugar de fiarte de lo
+- **El invierno cambia las cuentas:** en los meses oscuros los paneles producen mucho menos, así que esperar a la primavera cuesta poca producción. **Compra ahora si** tienes un sitio adecuado listo; **espera si** el precio decide la compra.
+- Compres donde compres, comprueba el modelo exacto en el registro ENA antes de pagar. El nombre de una tienda conocida no sustituye esa comprobación.
+- **Pide al vendedor la referencia del modelo, búscala en el registro de tipos de la ENA y comprueba que el estado sea Compliant.** La respuesta del Gobierno indica que los productos figuran en ese registro, y la especificación dice que el ensayo de tipo por sí solo no demuestra el cumplimiento de G98
+- Una entrada puede mostrar un estado distinto de Compliant. Lee el campo de estado.
+- **La especificación del Gobierno prohíbe instalar en balcones y revestimientos de madera, así que averigua primero de qué es tu balcón.** La prohibición incluye revestimientos de composite de aluminio o metal (ACM, MCM), laminado de alta presión (HPL) y edificios con obras de fachada o de seguridad.
+- Toda fijación debe ser reversible y no dañar la estructura, el comportamiento al fuego ni la estanqueidad del edificio. No se permite sujetar solo con bridas, cuerdas, cinta o correas, y no se pueden fijar paneles a una pared que separe dos viviendas. **Revisa los permisos antes de comprar:** puede 
+- **Pregunta antes de montar nada fuera** si alquilas o tienes un piso en leasehold: los contratos suelen limitar cambios en el aspecto exterior. Mantén libres las vías de evacuación y, si no sabes de qué es el revestimiento, pregunta al propietario o administrador.
+- Si tu balcón o el revestimiento de la pared es de madera, no pongas allí un kit solar enchufable. Si no sabes qué material es, pregunta a la administración del edificio antes de comprar.
+- G98: registra tu kit ante tu operador de red
+- **Debes comunicar el dispositivo a tu operador de distribución (DNO): regístralo en [myplugin.solar](https://myplugin.solar/), la vía a la que la Energy Networks Association remite a los hogares.** El operador [Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/g
+- No te fíes del plazo de 28 días tras la instalación: es la regla general de G98 para equipos montados por un instalador. Regístralo antes de enchufarlo. Avisa también al operador cuando lo retires. En Irlanda del Norte, consulta a NIE Networks.
+- Las normas G98 actuales permiten un dispositivo enchufable por hogar, aunque la especificación admitiría uno por circuito cuando G98 cambie. **Si quieres más potencia, elige un kit más grande** en vez de dos pequeños.
+- Enchufa el kit directamente a una toma de pared. No se permiten alargadores, regletas, adaptadores RCD ni adaptadores de viaje.
+- **El Gobierno estima un ahorro de unas £110 al año con 800 W de paneles al sur inclinados 30°, y de unas £70 con paneles verticales al este u oeste.** Ambos ejemplos suponen que alguien está en casa todo el día y usan el tope de precios de julio a septiembre de 2026.
+- Menos que la estimación de 800 W
+- La amortización es precio dividido por ahorro, con los precios de lanzamiento y la estimación del Gobierno, sin contar cambios de tarifa ni degradación. La estimación supone 800 W de paneles, así que un kit de 460 W ahorraría menos. Es una comprobación orientativa, no una previsión.
+- El autoconsumo decide el ahorro. La estimación del Gobierno solo cuenta la electricidad que usas en casa, nada por la exportada, así que pon el lavavajillas o la lavadora al mediodía.
+- Si de día nadie consume, ahorrarás menos que en los ejemplos del Gobierno, que suponen que hay alguien en casa. Los temporizadores son la solución más barata.
+- **Descártalo si solo puedes montarlo en madera o en revestimientos prohibidos, si quieres batería o si puedes instalar en el tejado.** Una instalación en tejado es mucho mayor que un kit de 800 VA.
+- En marzo de 2026 [la IET pidió a los hogares](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products) revisar antes el cableado, advirtiendo de que algunos dif
+- Tu balcón o revestimiento es de madera, ACM, MCM o HPL, o el edificio está en obras de seguridad contra incendios.
+- Quieres almacenamiento: las baterías quedan fuera, así que pregunta a un electricista por un sistema fijo.
+- Estás en Irlanda del Norte y aún no has confirmado la situación con NIE Networks.
+- El precio es decisivo y la amortización anterior te parece demasiado larga.
+- Comprar un sistema con batería creyendo que está cubierto. La solar enchufable con almacenamiento queda fuera del SI 2026/848. Comprueba primero si lleva batería.
+- Tomar cualquier entrada del registro ENA como prueba. Lee el estado y compara el número de modelo exacto.
+- Enchufar sin registrar. El registro ante el operador de red es gratuito y obligatorio.
+- Montar antes de revisar permisos. El consentimiento del casero o propietario, y la licencia cuando proceda, van antes de la compra.
+- ¿Cuáles son los requisitos legales de la solar enchufable en el Reino Unido?
+- Un dispositivo completo que cumpla la especificación provisional del Gobierno y figure en el registro de tipos de la ENA; máximo 800 VA; sin batería; enchufado directamente a una toma de pared; uno por hogar; registrado ante tu operador de red; no montado en balcones de madera ni revestimientos proh
+- ¿Es legal la solar enchufable en el Reino Unido?
+- Sí, en Gran Bretaña, desde el 27 de agosto de 2026. El SI 2026/848 creó una vía legal para vender y usar dispositivos solares enchufables que cumplan la versión 2 de la especificación provisional del Gobierno. Irlanda del Norte tiene sus propias normas de conexión.
+- No para un kit conforme en una instalación adecuada. Lo necesitas si tu cuadro tiene fusibles antiguos sin RCBO y hay que revisarlo o actualizarlo, si hacen falta obras de cableado o enchufes, o si no sabes identificar tus circuitos. Por encima de 960 W de paneles se aconseja una revisión profesiona
+- ¿Cuánto puedo ahorrar de verdad?
+- El Gobierno estima unas £110 al año con 800 W de paneles al sur a 30° y unas £70 con paneles verticales al este u oeste, en una casa ocupada todo el día. Kits más pequeños, sombras o una casa vacía de día reducen la cifra.
+- No. La especificación del Gobierno no permite instalar en balcones ni revestimientos de madera.
+- ¿Cómo registro la solar enchufable ante mi operador de red?
+- Regístrate en myplugin.solar con tu nombre, código postal y la marca y modelo del dispositivo. Electricity North West indica que es obligatorio por ley antes de usarlo. Avisa de nuevo si lo retiras.
+- No por esta vía. El SI 2026/848 excluye dispositivos diseñados para tomar electricidad de casa y almacenarla. Un sistema con batería requiere otra vía, con instalador.
+- Uno por hogar según las normas de red G98 actuales. La especificación habla de uno por circuito, pero Ofgem aprobó las normas de red con el límite de uno por hogar.
+- ¿Qué kits figuraban cuando cambió la ley?
+- En nuestra consulta del 27 de agosto de 2026: cuatro kits de UKSOL (Pro Compact 460 W de suelo, Pro Compact 515 W híbrido, Pro Duo 890 W híbrido y Pro Advanced 920 W híbrido), registrados como Compliant el 18–19 de agosto de 2026. El registro ENA ha añadido otros productos desde entonces.
+- No. En abril de 2026 llegó la Amendment 4 de la norma de cableado BS 7671. La ley que permite la venta y el uso, el SI 2026/848, entró en vigor el 27 de agosto de 2026.
+- [SI 2026/848, legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [Especificación provisional de producto para solar enchufable, versión 2.0 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [Respuesta del Gobierno sobre solar enchufable, julio de 2026 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [Evaluación de impacto con estimaciones de ahorro (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [Decisión de Ofgem sobre la modificación de G98, 11 de agosto de 2026](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [Anuncio en GOV.UK, 26 de agosto de 2026](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West: registro de solar enchufable](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [Registro de tipos ENA: dispositivos solares enchufables](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET: revisar la seguridad eléctrica antes de usar solar enchufable, marzo de 2026](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- ¿Es legal la solar enchufable en Reino Unido? Normas 2026
+- La solar enchufable es legal en Gran Bretaña con el SI 2026/848: requisitos, límite de 800 VA, exclusión de baterías, registro, montaje prohibido y ahorro.
+- Solar plug-in é legal no Reino Unido? Regras de 2026
+- Solar plug-in no Reino Unido 2026: é legal? As regras
+- Solar plug-in é legal na Grã-Bretanha pelo SI 2026/848. Exigências: até 800 VA, sem bateria, kit no registro da ENA e nada de varanda de madeira.
+- Sim, o solar plug-in é legal na Grã-Bretanha, mas com condições: um kit completo que atenda à especificação de produto do governo, registrado na distribuidora e instalado em uma superfície permitida. Este guia explica os requisitos legais e o que estava à venda no lançamento.
+- **O solar plug-in é legal na Grã-Bretanha desde 27 de agosto de 2026** (SI 2026/848) para kits completos que atendam à especificação do governo: máximo de 800 VA em CA, sem bateria, plugue BS 1363 moldado e registro na distribuidora.
+- Sim, na Grã-Bretanha (Inglaterra, Escócia e País de Gales) desde 27 de agosto de 2026. O SI 2026/848 alterou o Plugs and Sockets Regulations 1994 e o ESQCR 2002 para criar um caminho legal para aparelhos solares plug-in que atendam à versão 2 da especificação provisória do governo. O kit é limitado 
+- Em vigor desde 27 de agosto de 2026 na Grã-Bretanha; a Irlanda do Norte tem regras próprias
+- Máximo de 800 VA em CA, 3.5 A de corrente e até 2,000 W de painéis CC
+- Sem bateria: sistemas com armazenamento ficam fora desse caminho
+- Somente kits completos que atendam à especificação e constem no registro da ENA
+- Registre na distribuidora em [myplugin.solar](https://myplugin.solar/); um aparelho por residência
+- Estimativa do governo: cerca de £70 a £110 de economia por ano, conforme a orientação
+- G98: registre seu kit na rede
+- O SI 2026/848 entrou em vigor em 27 de agosto de 2026 e é o que torna legal, na Grã-Bretanha, ligar um pequeno aparelho solar numa tomada comum. A atualização da norma de instalações sozinha (BS 7671 Amendment 4, abril de 2026) não fez isso.
+- O limite é de 800 VA em CA e 3.5 A, com até 2,000 W de painéis. Acima de 960 W de painéis, a especificação aconselha considerar uma avaliação profissional da instalação.
+- Baterias estão excluídas. Sistemas com bateria como as unidades EcoFlow STREAM, Anker SOLIX Solarbank e Zendure SolarFlow não se enquadram no caminho plug-in.
+- No lançamento (verificado em 27 de agosto de 2026), os kits completos que encontramos como Compliant no registro da ENA eram quatro modelos da UKSOL, de 460 W a 920 W. O registro cresceu desde então: confira lá o seu modelo exato.
+- Os preços de lançamento eram de £699–£965 (27 de agosto de 2026), acima da faixa de £400–£600 que o governo citou para kits semelhantes na Europa.
+- A especificação do governo proíbe varandas de madeira, revestimentos de madeira, ACM, MCM e HPL, e prédios em obras de segurança contra incêndio na fachada.
+- Você registra o aparelho na distribuidora, e as regras atuais permitem um aparelho plug-in por residência.
+- G98, grátis; registre antes de usar
+- A especificação provisória remete à BS 7671:2018+A4:2026, a edição atual das IET Wiring Regulations, publicada em abril de 2026. Uma norma de instalações não é a lei sobre o que pode ser vendido e ligado. Isso mudou com o regulamento de agosto.
+- As regras de rede valem só para a Grã-Bretanha. A Irlanda do Norte usa um documento separado, G98/NI, e a especificação diz que sua aplicação lá ainda está em análise. Consulte a NIE Networks antes de comprar.
+- Este artigo é informação geral, não aconselhamento jurídico nem elétrico. Regras e orientações podem mudar. Confira os documentos oficiais indicados e consulte um eletricista qualificado sobre a sua instalação e o locador ou a prefeitura sobre autorizações.
+- Antes de ligar, a especificação orienta verificar se a casa tem proteção residual moderna (RCBO) e fiação em bom estado, e pedir a um eletricista que revise quadros antigos com fusíveis. Só um aparelho por circuito, sem extensões ou adaptadores, e a etiqueta de aviso que vem no kit deve ficar no qua
+- Ensaio de tipo G98, no registro da ENA
+- São permitidos até 2,000 W de painéis em um inversor de 800 VA, o que ajuda em dias nublados. Acima de 960 W, considere pedir a um eletricista que avalie a instalação.
+- **Nossa escolha entre as opções de lançamento: o kit de piso UKSOL Pro Compact 460 W, o kit completo mais barato que encontramos como Compliant no registro da ENA quando a lei mudou.** A UKSOL registrou quatro kits em 18–19 de agosto de 2026. Desde então surgiram outros fabricantes no [registro da E
+- **Escolha conforme seu espaço:** se você tem um piso de varanda firme, terraço ou quintal e não quer fixar nada no prédio, veja um kit de piso. Com superfície permitida e autorização, um kit de dois painéis como o Duo de 890 W gera mais. Nenhum deles vai em varanda de madeira.
+- As unidades com bateria EcoFlow STREAM, Anker SOLIX Solarbank e Zendure SolarFlow costumam ser vendidas como solar de varanda. Um sistema com bateria não é um aparelho solar plug-in segundo o SI 2026/848. Se quiser armazenamento, pergunte a um eletricista sobre uma instalação fixa.
+- **Considere se não quiser fixar nada no prédio.** É um painel de 460 W em uma estrutura de piso dobrável com bandeja de lastro e microinversor de 800 W, então precisa de piso firme e não de ponto de fixação. Isso não contorna a proibição de varandas de madeira, e talvez você ainda precise de autoriz
+- **Considere se tiver uma superfície permitida e autorização por escrito para o suporte.** Dois painéis no mesmo inversor de 800 VA fazem ele operar perto do limite por mais horas; é daí que vem a geração extra.
+- Se o preço decide: espere
+- **Não comprar ainda é uma resposta válida.** No lançamento o governo citou Currys, B&Q, Screwfix e Amazon como participantes e disse que Argos e Wickes haviam se comprometido a vender kits. Argos e Currys já os oferecem on-line: confira os preços atuais em vez de confiar nos do lançamento.
+- **O inverno muda a conta:** nos meses escuros os painéis geram bem menos, então esperar a primavera custa pouca geração. **Compre agora se** tiver um local adequado pronto; **espere se** o preço decidir a compra.
+- Seja qual for a loja, confira o modelo exato no registro da ENA antes de pagar. O nome de uma loja conhecida não substitui essa checagem.
+- **Peça ao vendedor a referência do modelo, pesquise no registro da ENA e confirme que o status é Compliant.** A resposta do governo diz que os produtos são listados nesse registro, e a especificação diz que o ensaio de tipo sozinho não comprova conformidade com a G98.
+- Uma entrada pode mostrar um status diferente de Compliant. Leia o campo de status.
+- **A especificação do governo proíbe instalar em varandas e revestimentos de madeira; descubra primeiro de que é feita sua varanda.** A proibição também vale para revestimentos compostos de alumínio ou metal (ACM, MCM), laminado de alta pressão (HPL) e prédios em obras de fachada ou de segurança.
+- Toda fixação precisa ser reversível e não pode prejudicar a estrutura, o comportamento ao fogo ou a vedação do prédio. Só abraçadeiras, cordas, fitas ou cintas não são permitidas, e não se pode fixar painéis em parede que separa duas moradias. **Verifique as autorizações antes de comprar:** podem se
+- **Pergunte antes de instalar algo do lado de fora** se você aluga ou tem um apartamento em leasehold: contratos costumam restringir mudanças na aparência externa. Mantenha as rotas de fuga livres e, se não souber o material do revestimento, pergunte ao dono ou à administração.
+- Se sua varanda ou o revestimento da parede for de madeira, não coloque ali um kit solar plug-in. Se não souber o material, pergunte à administração do prédio antes de comprar.
+- G98: registre seu kit na distribuidora
+- **Você precisa informar o aparelho à distribuidora (DNO): registre em [myplugin.solar](https://myplugin.solar/), o caminho para o qual a Energy Networks Association direciona as residências.** A distribuidora [Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/ge
+- Não conte com o prazo de 28 dias após a instalação: essa é a regra geral da G98 para equipamentos montados por instalador. Registre antes de ligar. Avise também a distribuidora quando retirar o aparelho. Na Irlanda do Norte, consulte a NIE Networks.
+- As regras atuais da G98 permitem um aparelho plug-in por residência, embora a especificação admita um por circuito quando a G98 mudar. **Se quiser mais potência, escolha um kit maior** em vez de dois pequenos.
+- Ligue o kit direto em uma tomada de parede. Extensões, benjamins, adaptadores DR e adaptadores de viagem não são permitidos.
+- **O governo estima economia de cerca de £110 por ano com 800 W de painéis voltados para o sul a 30°, e cerca de £70 com painéis verticais para leste ou oeste.** Os dois exemplos supõem alguém em casa o dia todo e usam o teto de preços de julho a setembro de 2026.
+- Menos que a estimativa de 800 W
+- O retorno é o preço dividido pela economia, com os preços de lançamento e a estimativa do governo, sem variação de tarifa nem degradação. A estimativa supõe 800 W de painéis, então um kit de 460 W economizaria menos. É uma checagem, não uma previsão.
+- O autoconsumo define a economia. A estimativa do governo conta só a energia usada em casa, nada pela exportada; ligue a lava-louças ou a máquina de lavar por volta do meio-dia.
+- Se ninguém consome durante o dia, a economia será menor que nos exemplos do governo, que supõem alguém em casa. Temporizadores são a solução mais barata.
+- **Pule se a única opção for madeira ou revestimento proibido, se quiser bateria ou se puder instalar no telhado.** Um sistema no telhado é bem maior que um kit de 800 VA.
+- Em março de 2026 [a IET pediu às famílias](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products) que verificassem a fiação antes, alertando que alguns dispos
+- Sua varanda ou revestimento é de madeira, ACM, MCM ou HPL, ou o prédio está em obras de segurança contra incêndio.
+- Você quer armazenamento: baterias ficam fora, então pergunte a um eletricista sobre um sistema fixo.
+- Você está na Irlanda do Norte e ainda não confirmou a situação com a NIE Networks.
+- O preço é decisivo e o retorno acima é longo demais para você.
+- Comprar um sistema com bateria achando que está coberto. Solar plug-in com armazenamento fica fora do SI 2026/848. Verifique primeiro se há bateria.
+- Tratar qualquer entrada no registro da ENA como prova. Leia o status e compare o número exato do modelo.
+- Ligar sem registrar. O registro na distribuidora é gratuito e obrigatório.
+- Instalar antes de verificar autorizações. A permissão do locador ou proprietário, e licenças quando couber, vêm antes da compra.
+- Quais são os requisitos legais do solar plug-in no Reino Unido?
+- Um aparelho completo conforme a especificação provisória do governo e listado no registro da ENA; no máximo 800 VA; sem bateria; ligado direto na tomada de parede; um por residência; registrado na distribuidora; fora de varandas de madeira e revestimentos proibidos; e as autorizações do locador, pro
+- Solar plug-in é legal no Reino Unido?
+- Sim, na Grã-Bretanha, desde 27 de agosto de 2026. O SI 2026/848 criou um caminho legal para vender e usar aparelhos solares plug-in que atendam à versão 2 da especificação provisória do governo. A Irlanda do Norte tem regras de conexão próprias.
+- Não para um kit em conformidade numa instalação adequada. Precisa se o seu quadro tem fusíveis antigos sem RCBO a verificar ou trocar, se for preciso obra de fiação ou tomada, ou se não souber identificar os circuitos. Acima de 960 W de painéis, recomenda-se avaliação profissional.
+- Quanto posso realmente economizar?
+- O governo estima cerca de £110 por ano para 800 W voltados ao sul a 30° e cerca de £70 para painéis verticais a leste ou oeste, numa casa ocupada o dia todo. Kits menores, sombra ou casa vazia de dia reduzem o valor.
+- Posso colocar um painel solar plug-in em varanda de madeira?
+- Não. A especificação do governo não permite instalação em varandas ou revestimentos de madeira.
+- Como registro o solar plug-in na distribuidora?
+- Registre-se em myplugin.solar com nome, código postal e marca e modelo do aparelho. A Electricity North West afirma que é obrigatório por lei antes do uso. Avise novamente se retirar o aparelho.
+- Posso adicionar bateria a um kit solar plug-in?
+- Não por esse caminho. O SI 2026/848 exclui aparelhos feitos para puxar energia da casa e armazená-la. Um sistema com bateria exige outro caminho, com instalador.
+- Um por residência pelas regras de rede G98 atuais. A especificação fala em um por circuito, mas a Ofgem aprovou as regras de rede com o limite de um por residência.
+- Quais kits estavam listados quando a lei mudou?
+- Na nossa verificação de 27 de agosto de 2026: quatro kits da UKSOL (Pro Compact 460 W de piso, Pro Compact 515 W híbrido, Pro Duo 890 W híbrido e Pro Advanced 920 W híbrido), registrados como Compliant em 18–19 de agosto de 2026. O registro da ENA ganhou outros produtos desde então.
+- O Reino Unido não legalizou o solar de varanda em abril de 2026?
+- Não. Abril de 2026 trouxe a Amendment 4 da norma BS 7671. A lei que permite venda e uso, o SI 2026/848, entrou em vigor em 27 de agosto de 2026.
+- [SI 2026/848, legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [Especificação provisória de produto para solar plug-in, versão 2.0 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [Resposta do governo sobre solar plug-in, julho de 2026 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [Avaliação de impacto com estimativas de economia (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [Decisão da Ofgem sobre a alteração da G98, 11 de agosto de 2026](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [Anúncio no GOV.UK, 26 de agosto de 2026](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West: registro de solar plug-in](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [Registro da ENA: aparelhos solares plug-in](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET: verifique a segurança elétrica antes de usar solar plug-in, março de 2026](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- Solar plug-in é legal no Reino Unido? Regras de 2026
+- Solar plug-in é legal na Grã-Bretanha pelo SI 2026/848: requisitos, limite de 800 VA, baterias excluídas, registro, locais proibidos e economia.
+- Le solaire plug-in est-il légal au Royaume-Uni ? Règles 2026
+- Solaire plug-in au Royaume-Uni 2026 : légal ? Les règles
+- Le solaire plug-in est légal en Grande-Bretagne (SI 2026/848). Exigences : 800 VA maximum, sans batterie, kit au registre ENA, pas de balcon en bois.
+- Oui, le solaire plug-in est légal en Grande-Bretagne, mais sous conditions : un kit complet conforme à la spécification produit du gouvernement, déclaré au gestionnaire de réseau et fixé sur un support autorisé. Ce guide détaille les exigences légales et l\'offre au lancement.
+- **Le solaire plug-in est légal en Grande-Bretagne depuis le 27 août 2026** (SI 2026/848) pour les kits complets conformes à la spécification du gouvernement : 800 VA maximum en sortie AC, sans batterie, fiche BS 1363 moulée et enregistrement auprès du gestionnaire de réseau.
+- Oui, en Grande-Bretagne (Angleterre, Écosse et pays de Galles) depuis le 27 août 2026. Le SI 2026/848 a modifié les Plugs and Sockets Regulations 1994 et les ESQCR 2002 pour ouvrir une voie légale aux appareils solaires plug-in conformes à la version 2 de la spécification provisoire du gouvernement.
+- En vigueur depuis le 27 août 2026 en Grande-Bretagne ; l\'Irlande du Nord a ses propres règles
+- 800 VA AC maximum, 3.5 A maximum, jusqu\'à 2 000 W de panneaux DC
+- Sans batterie : les systèmes avec stockage ne relèvent pas de ce régime
+- Uniquement des kits complets conformes à la spécification et inscrits au registre ENA
+- Enregistrement auprès du réseau sur [myplugin.solar](https://myplugin.solar/) ; un appareil par foyer
+- Estimation du gouvernement : environ £70 à £110 d\'économies par an selon l\'orientation
+- G98 : enregistrez votre kit auprès du réseau
+- Le SI 2026/848, en vigueur depuis le 27 août 2026, est ce qui rend légal en Grande-Bretagne le branchement d\'un petit appareil solaire sur une prise ordinaire. La seule mise à jour de la norme de câblage (BS 7671 Amendment 4, avril 2026) ne le permettait pas.
+- La limite est de 800 VA en sortie AC et 3.5 A, avec jusqu\'à 2 000 W de panneaux. Au-delà de 960 W de panneaux, la spécification conseille d\'envisager un contrôle de l\'installation par un professionnel.
+- Les batteries sont exclues. Les systèmes à batterie tels que les unités EcoFlow STREAM, Anker SOLIX Solarbank et Zendure SolarFlow ne relèvent pas du régime plug-in.
+- Au lancement (vérifié le 27 août 2026), les kits complets que nous avons trouvés en statut Compliant au registre ENA étaient quatre modèles UKSOL de 460 W à 920 W. Le registre s\'est étoffé depuis : vérifiez-y votre modèle exact.
+- Les prix de lancement étaient de £699–£965 (27 août 2026), au-dessus de la fourchette de £400–£600 citée par le gouvernement pour des kits similaires en Europe.
+- La spécification exclut les balcons en bois, les bardages bois, ACM, MCM et HPL, ainsi que les bâtiments en travaux de sécurité incendie des façades.
+- Vous enregistrez l\'appareil auprès de votre gestionnaire de réseau, et les règles actuelles autorisent un seul appareil plug-in par foyer.
+- G98, gratuit ; avant la mise en service
+- La spécification provisoire renvoie à BS 7671:2018+A4:2026, l\'édition actuelle des IET Wiring Regulations, publiée en avril 2026. Une norme de câblage n\'est pas la loi sur ce qui peut être vendu et branché. Cela n\'a changé qu\'avec le règlement d\'août.
+- Les règles de réseau ne valent que pour la Grande-Bretagne. L\'Irlande du Nord utilise un document distinct, G98/NI, et la spécification indique que son application y reste à l\'étude. Interrogez NIE Networks avant d\'acheter.
+- Cet article est une information générale et ne constitue pas un conseil juridique ou électrique. Les règles et recommandations peuvent changer. Consultez les documents officiels cités, un électricien qualifié pour votre installation, et votre bailleur ou la mairie pour les autorisations.
+- Avant de brancher, la spécification demande de vérifier que le logement dispose d\'une protection différentielle moderne (RCBO) et d\'un câblage en bon état, et de faire contrôler les anciens tableaux à fusibles par un électricien. Un seul appareil par circuit, ni rallonge ni adaptateur, et l\'étiqu
+- Essai de type G98, au registre ENA
+- Jusqu\'à 2 000 W de panneaux derrière un onduleur de 800 VA sont autorisés et améliorent la production par temps gris. Au-delà de 960 W, envisagez de faire évaluer votre installation par un électricien.
+- **Notre choix parmi l\'offre de lancement : le kit au sol UKSOL Pro Compact 460 W, le kit complet le moins cher que nous ayons trouvé en statut Compliant au registre ENA quand la loi a changé.** UKSOL a enregistré quatre kits les 18–19 août 2026. D\'autres fabricants sont apparus depuis au [registre
+- **Choisissez selon votre espace :** avec un sol de balcon solide, une terrasse ou un patio et sans vouloir fixer quoi que ce soit au bâtiment, regardez un kit au sol. Avec un support autorisé et une permission, un kit à deux panneaux comme le Duo 890 W produit davantage. Aucun ne va sur un balcon en
+- Les unités à batterie EcoFlow STREAM, Anker SOLIX Solarbank et Zendure SolarFlow sont souvent présentées comme du solaire de balcon. Un système avec batterie n\'est pas un appareil solaire plug-in au sens du SI 2026/848. Pour du stockage, demandez à un électricien une installation fixe.
+- **À envisager si vous ne voulez rien fixer au bâtiment.** Un panneau de 460 W sur un châssis au sol pliable avec bac de lestage et micro-onduleur de 800 W : il lui faut un sol solide plutôt qu\'un point de fixation. Cela ne contourne pas l\'interdiction des balcons en bois, et l\'accord du bailleur 
+- **À envisager avec un support autorisé et un accord écrit pour la fixation.** Deux panneaux derrière le même onduleur de 800 VA le font travailler près de son plafond plus longtemps : c\'est de là que vient le surplus de production.
+- Si le prix décide : attendez
+- **Ne pas acheter tout de suite est une réponse légitime.** Au lancement, le gouvernement a cité Currys, B&Q, Screwfix et Amazon comme partenaires et indiqué qu\'Argos et Wickes s\'étaient engagés à vendre des kits. Argos et Currys en proposent désormais en ligne : consultez-y les prix actuels plutôt
+- **L\'hiver change le calcul :** les panneaux produisent bien moins pendant les mois sombres, attendre le printemps coûte donc peu. **Achetez maintenant si** vous avez un emplacement adapté ; **attendez si** le prix décide de l\'achat.
+- Quel que soit le vendeur, vérifiez le modèle exact au registre ENA avant de payer. Un nom d\'enseigne connu ne remplace pas ce contrôle.
+- **Demandez au vendeur la référence du modèle, cherchez-la au registre ENA et vérifiez que le statut est Compliant.** La réponse du gouvernement indique que les produits figurent à ce registre, et la spécification précise que l\'essai de type seul ne démontre pas la conformité G98.
+- Une entrée peut afficher un autre statut que Compliant. Lisez le champ de statut.
+- **La spécification du gouvernement interdit la pose sur balcons et bardages en bois : vérifiez d\'abord le matériau de votre balcon.** L\'interdiction vise aussi les bardages composites aluminium ou métal (ACM, MCM), les stratifiés haute pression (HPL) et les bâtiments en travaux de façade ou de séc
+- Toute fixation doit être réversible et ne pas nuire à la structure, au comportement au feu ou à l\'étanchéité du bâtiment. Les seuls colliers, cordes, adhésifs ou sangles sont interdits, et les panneaux ne doivent pas être fixés à un mur séparant deux logements. **Vérifiez les autorisations avant d\
+- **Demandez avant de rien fixer à l\'extérieur** si vous êtes locataire ou en leasehold : les baux limitent souvent les changements d\'aspect extérieur. Laissez les issues de secours libres et, en cas de doute sur le bardage, interrogez le propriétaire ou le gestionnaire.
+- Si votre balcon ou le bardage est en bois, n\'y installez pas de kit solaire plug-in. Si vous ignorez le matériau, demandez au gestionnaire de l\'immeuble avant d\'acheter.
+- G98 : enregistrez votre kit auprès de votre gestionnaire de réseau
+- **Vous devez signaler l\'appareil à votre gestionnaire de réseau (DNO) : enregistrez-le sur [myplugin.solar](https://myplugin.solar/), la voie vers laquelle l\'Energy Networks Association oriente les particuliers.** Le gestionnaire [Electricity North West](https://www.enwl.co.uk/get-connected/apply-
+- Ne vous fiez pas au délai de 28 jours après installation : c\'est la règle G98 générale pour les équipements posés par un installateur. Enregistrez avant de brancher. Prévenez aussi le réseau si vous retirez l\'appareil. En Irlande du Nord, consultez NIE Networks.
+- Les règles G98 actuelles autorisent un appareil plug-in par foyer, même si la spécification en permettrait un par circuit une fois G98 modifiée. **Pour plus de puissance, choisissez un kit plus grand** plutôt que deux petits.
+- Branchez le kit directement sur une prise murale. Rallonges, multiprises, adaptateurs différentiels et adaptateurs de voyage sont interdits.
+- **Le gouvernement estime l\'économie à environ £110 par an avec 800 W de panneaux plein sud inclinés à 30°, et à environ £70 avec des panneaux verticaux est ou ouest.** Les deux exemples supposent une présence toute la journée et le plafond tarifaire de juillet à septembre 2026.
+- Le retour sur investissement est le prix divisé par l\'économie, avec les prix de lancement et l\'estimation du gouvernement, sans évolution des tarifs ni dégradation. L\'estimation suppose 800 W de panneaux ; un kit de 460 W économiserait moins. Un ordre de grandeur, pas une prévision.
+- L\'autoconsommation fait l\'économie. L\'estimation du gouvernement ne compte que l\'électricité consommée chez vous, rien pour l\'injection : lancez lave-vaisselle ou lave-linge vers midi.
+- Si personne ne consomme en journée, vous économiserez moins que dans les exemples du gouvernement, qui supposent une présence. Les programmateurs sont la solution la moins chère.
+- **Passez votre tour si seul le bois ou un bardage interdit est disponible, si vous voulez une batterie ou si la toiture est possible.** Une installation en toiture est bien plus grande qu\'un kit de 800 VA.
+- En mars 2026, [l\'IET a invité les foyers](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products) à faire vérifier leur câblage, certains anciens différentiel
+- Votre balcon ou bardage est en bois, ACM, MCM ou HPL, ou le bâtiment est en travaux de sécurité incendie.
+- Vous voulez du stockage : les batteries sont exclues, demandez à un électricien un système fixe.
+- Vous êtes en Irlande du Nord et n\'avez pas encore confirmé la situation auprès de NIE Networks.
+- Le prix est décisif et le retour sur investissement ci-dessus vous paraît trop long.
+- Acheter un système à batterie en le croyant couvert. Le solaire plug-in avec stockage est hors du SI 2026/848. Vérifiez d\'abord s\'il y a une batterie.
+- Prendre toute entrée du registre ENA pour une preuve. Lisez le statut et comparez la référence exacte.
+- Brancher sans enregistrer. L\'enregistrement auprès du réseau est gratuit et obligatoire.
+- Fixer avant d\'avoir vérifié les autorisations. L\'accord du bailleur ou propriétaire, et les permis le cas échéant, précèdent l\'achat.
+- Quelles sont les exigences légales du solaire plug-in au Royaume-Uni ?
+- Un appareil complet conforme à la spécification provisoire du gouvernement et inscrit au registre ENA ; 800 VA maximum ; pas de batterie ; branché directement sur une prise murale ; un par foyer ; enregistré auprès du réseau ; pas sur un balcon en bois ni un bardage interdit ; et les autorisations d
+- Le solaire plug-in est-il légal au Royaume-Uni ?
+- Oui, en Grande-Bretagne, depuis le 27 août 2026. Le SI 2026/848 permet de vendre et d\'utiliser des appareils solaires plug-in conformes à la version 2 de la spécification provisoire du gouvernement. L\'Irlande du Nord a ses propres règles de raccordement.
+- Faut-il un électricien pour installer un kit solaire plug-in ?
+- Pas pour un kit conforme sur une installation adaptée. Il en faut un si votre tableau a d\'anciens fusibles sans RCBO à contrôler ou remplacer, si des travaux de câblage ou de prise sont nécessaires, ou si vous ne savez pas identifier vos circuits. Au-delà de 960 W de panneaux, un avis professionnel
+- Le gouvernement estime environ £110 par an pour 800 W plein sud à 30° et environ £70 pour des panneaux verticaux est ou ouest, dans un logement occupé toute la journée. Un kit plus petit, l\'ombre ou un logement vide le jour réduisent ce chiffre.
+- Non. La spécification du gouvernement n\'autorise pas la pose sur des balcons ou bardages en bois.
+- Comment déclarer le solaire plug-in au gestionnaire de réseau ?
+- Enregistrez-vous sur myplugin.solar avec vos nom, code postal, marque et modèle. Electricity North West indique que c\'est une obligation légale avant utilisation. Signalez aussi le retrait de l\'appareil.
+- Pas dans ce cadre. Le SI 2026/848 exclut les appareils conçus pour prélever l\'électricité du logement et la stocker. Un système à batterie passe par une autre voie, avec un installateur.
+- Un par foyer selon les règles de réseau G98 actuelles. La spécification parle d\'un par circuit, mais l\'Ofgem a approuvé les règles avec la limite d\'un par foyer.
+- Quels kits figuraient au registre quand la loi a changé ?
+- Lors de notre vérification du 27 août 2026 : quatre kits UKSOL (Pro Compact 460 W au sol, Pro Compact 515 W hybride, Pro Duo 890 W hybride et Pro Advanced 920 W hybride), enregistrés Compliant les 18–19 août 2026. Le registre ENA a depuis ajouté d\'autres produits.
+- Non. Avril 2026 a apporté l\'Amendment 4 à la norme de câblage BS 7671. La loi autorisant la vente et l\'usage, le SI 2026/848, est entrée en vigueur le 27 août 2026.
+- [SI 2026/848, legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [Spécification provisoire du solaire plug-in, version 2.0 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [Réponse du gouvernement sur le solaire plug-in, juillet 2026 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [Étude d\'impact avec estimations d\'économies (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [Décision de l\'Ofgem sur la modification de G98, 11 août 2026](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [Annonce GOV.UK, 26 août 2026](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West : enregistrement du solaire plug-in](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [Registre ENA : appareils solaires plug-in](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET : vérifier la sécurité électrique avant d\'utiliser le solaire plug-in, mars 2026](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- Le solaire plug-in est-il légal au Royaume-Uni ? Règles 2026
+- Le solaire plug-in est légal en Grande-Bretagne (SI 2026/848) : exigences, limite de 800 VA, batteries exclues, enregistrement, supports interdits et économies.
+- Ist Plug-in-Solar in Großbritannien legal? Regeln 2026
+- Plug-in-Solar Großbritannien 2026: Ist es legal? Regeln
+- Plug-in-Solar ist in Großbritannien laut SI 2026/848 legal. Vorgaben: maximal 800 VA, keine Batterie, Gerät im ENA-Register, keine Holzbalkone.
+- Ja, Plug-in-Solar ist in Großbritannien legal, aber nur unter Bedingungen: ein vollständiges Set, das die Produktspezifikation der Regierung erfüllt, beim Netzbetreiber registriert und auf einem zulässigen Untergrund montiert ist. Dieser Leitfaden erklärt die rechtlichen Anforderungen und was zum St
+- **Plug-in-Solar ist in Großbritannien seit dem 27. August 2026 legal** (SI 2026/848), für vollständige Sets nach der Produktspezifikation der Regierung: maximal 800 VA AC-Leistung, keine Batterie, ein angegossener BS-1363-Stecker und die Registrierung beim Netzbetreiber.
+- Ja, in Großbritannien (England, Schottland und Wales) seit dem 27. August 2026. Die Verordnung SI 2026/848 hat die Plugs and Sockets Regulations 1994 und die ESQCR 2002 geändert und einen legalen Weg für steckerfertige Solargeräte geschaffen, die Version 2 der vorläufigen Produktspezifikation der Re
+- Seit dem 27. August 2026 in Großbritannien in Kraft; Nordirland hat eigene Netzregeln
+- Maximal 800 VA AC-Leistung, maximal 3,5 A Strom, bis zu 2.000 W DC-Modulleistung
+- Keine Batterie: Systeme mit Speicher fallen nicht unter diese Regelung
+- Nur vollständige Sets, die die Produktspezifikation erfüllen und im ENA-Typprüfregister stehen
+- Beim Netzbetreiber unter [myplugin.solar](https://myplugin.solar/) registrieren; ein Gerät pro Haushalt
+- Schätzung der Regierung: etwa £70 bis £110 Ersparnis pro Jahr, je nach Ausrichtung
+- G98: Set beim Netzbetreiber registrieren
+- SI 2026/848 trat am 27. August 2026 in Kraft und macht es in Großbritannien erst rechtmäßig, ein kleines Solargerät in eine normale Steckdose zu stecken. Die Änderung der Installationsnorm allein (BS 7671 Amendment 4, April 2026) hat das nicht bewirkt.
+- Die Grenze liegt bei 800 VA AC-Leistung und 3,5 A, mit bis zu 2.000 W Modulleistung dahinter. Ab mehr als 960 W Modulleistung rät die Spezifikation, die Elektroinstallation vorher fachlich prüfen zu lassen.
+- Batterien sind ausgeschlossen. Speichersysteme wie die Batteriegeräte von EcoFlow STREAM, Anker SOLIX Solarbank und Zendure SolarFlow fallen nicht unter die Plug-in-Regelung.
+- Zum Start (Stand 27. August 2026) waren die vollständigen Sets, die wir als Compliant im ENA-Register fanden, vier UKSOL-Modelle von 460 W bis 920 W. Das Register ist seither gewachsen; prüfen Sie dort Ihr genaues Modell.
+- Die Preise zum Start lagen bei £699–£965 (27. August 2026), über der Spanne von £400–£600, die die Regierung für ähnliche Sets in Europa nannte.
+- Die Spezifikation der Regierung schließt Holzbalkone, Holzverkleidungen, ACM-, MCM- und HPL-Fassaden sowie Gebäude mit laufender Brandschutzsanierung der Außenwände aus.
+- Sie registrieren das Gerät bei Ihrem Netzbetreiber; die aktuellen Netzregeln erlauben ein Plug-in-Gerät pro Haushalt.
+- G98, kostenlos; vor der Nutzung registrieren
+- Die vorläufige Produktspezifikation verweist auf BS 7671:2018+A4:2026, die aktuelle Ausgabe der IET Wiring Regulations vom April 2026. Eine Installationsnorm ist aber nicht das Gesetz darüber, was verkauft und eingesteckt werden darf. Das hat erst die Verordnung im August geändert.
+- Die Netzregeln gelten nur für Großbritannien. Nordirland nutzt ein eigenes Dokument, G98/NI, und laut Produktspezifikation wird die Anwendung auf Nordirland noch geprüft. Fragen Sie vor dem Kauf bei NIE Networks nach.
+- Dieser Artikel ist eine allgemeine Information und keine Rechts- oder Elektroberatung. Regeln und Leitlinien können sich ändern. Prüfen Sie die verlinkten amtlichen Dokumente und fragen Sie eine Elektrofachkraft zu Ihrer Installation sowie Vermieter oder Baubehörde zu Genehmigungen.
+- Vor dem Einstecken sollen Nutzer laut Spezifikation prüfen, ob die Wohnung über modernen Fehlerstromschutz (RCBO) und eine intakte Installation verfügt, und ältere Sicherungskästen von einer Elektrofachkraft prüfen lassen. Nur ein Gerät pro Stromkreis, keine Verlängerungen oder Adapter, und das mitg
+- Typgeprüft nach G98, im ENA-Register
+- Bis zu 2.000 W Modulleistung hinter einem 800-VA-Wechselrichter sind erlaubt und erhöhen den Ertrag an trüben Tagen. Bei mehr als 960 W sollten Sie erwägen, die Installation vorher von einer Elektrofachkraft prüfen zu lassen.
+- **Unsere Wahl aus dem Startangebot: das UKSOL Pro Compact 460 W Bodenmontage-Set, das günstigste vollständige Set, das wir bei Inkrafttreten als Compliant im ENA-Register fanden.** UKSOL registrierte am 18.–19. August 2026 vier Sets. Seitdem sind weitere Hersteller im [ENA-Register](https://connect-
+- **Entscheiden Sie nach Ihrem Platz:** Wenn Sie einen massiven Balkonboden, eine Terrasse oder einen Hof haben und nichts am Gebäude befestigen wollen, kommt ein Set zur Bodenaufstellung infrage. Mit zulässigem Untergrund und Genehmigung liefert ein Set mit zwei Modulen wie das 890-W-Duo mehr Ertrag.
+- Die Batteriegeräte von EcoFlow STREAM, Anker SOLIX Solarbank und Zendure SolarFlow werden oft als Balkonsolar vermarktet. Ein System mit Batterie ist kein Plug-in-Solargerät im Sinne von SI 2026/848. Wenn Sie Speicher möchten, fragen Sie eine Elektrofachkraft nach einer fest installierten Anlage.
+- **Eine Option, wenn Sie nichts am Gebäude befestigen wollen.** Ein einzelnes 460-W-Modul auf klappbarem Bodengestell mit Ballastwanne und 800-W-Mikrowechselrichter; es braucht eine feste Stellfläche statt eines Befestigungspunkts. Das umgeht das Verbot für Holzbalkone nicht, und die Zustimmung des V
+- **Eine Option, wenn Sie einen zulässigen Untergrund und eine schriftliche Genehmigung für die Halterung haben.** Zwei Module hinter demselben 800-VA-Wechselrichter lassen ihn länger am Tag nahe an der Grenze arbeiten; daher kommt der Mehrertrag.
+- Wenn der Preis entscheidet: abwarten
+- **Noch nicht zu kaufen ist eine legitime Antwort.** Zum Start nannte die Regierung Currys, B&Q, Screwfix und Amazon als Beteiligte und erklärte, Argos und Wickes hätten zugesagt, Sets anzubieten. Argos und Currys führen inzwischen Sets online; prüfen Sie dort die aktuellen Preise statt sich auf die 
+- **Der Winter ändert die Rechnung:** In den dunklen Monaten erzeugen Module deutlich weniger, Warten bis zum Frühjahr kostet also wenig Ertrag. **Kaufen Sie jetzt,** wenn ein geeigneter Platz bereitsteht; **warten Sie,** wenn der Preis über den Kauf entscheidet.
+- Prüfen Sie unabhängig vom Händler vor dem Bezahlen das genaue Modell im ENA-Register. Ein bekannter Händlername ersetzt diese Prüfung nicht.
+- **Fragen Sie den Verkäufer nach der Modellbezeichnung, suchen Sie im ENA-Typprüfregister und prüfen Sie, ob der Status Compliant lautet.** Laut Antwort der Regierung werden Produkte in diesem Register geführt, und laut Spezifikation belegt eine Typprüfung allein noch keine G98-Konformität.
+- Ein Eintrag kann einen anderen Status als Compliant zeigen. Lesen Sie das Statusfeld.
+- **Die Spezifikation der Regierung verbietet die Montage an Holzbalkonen und Holzverkleidungen. Prüfen Sie deshalb zuerst, woraus Ihr Balkon besteht.** Das Verbot gilt auch für Aluminium- und Metallverbundfassaden (ACM, MCM), Hochdrucklaminat (HPL) und Gebäude mit laufender Sanierung der Außenwände o
+- Jede Befestigung muss rückbaubar sein und darf Statik, Brandverhalten und Wetterschutz des Gebäudes nicht beeinträchtigen. Nur Kabelbinder, Seile, Klebeband oder Gurte sind nicht zulässig, und Module dürfen nicht an Trennwänden zwischen zwei Wohnungen befestigt werden. **Klären Sie Genehmigungen vor
+- **Fragen Sie, bevor Sie außen etwas montieren,** wenn Sie mieten oder eine Leasehold-Wohnung besitzen: Verträge beschränken oft Änderungen am Erscheinungsbild. Halten Sie Fluchtwege frei, und fragen Sie bei unklarer Fassade den Gebäudeeigentümer oder die Verwaltung.
+- Ist Ihr Balkon oder die Wandverkleidung aus Holz, bringen Sie dort kein Plug-in-Solarset an. Wenn Sie das Material nicht kennen, fragen Sie vor dem Kauf die Hausverwaltung.
+- G98: Set beim Netzbetreiber registrieren
+- **Sie müssen Ihrem Netzbetreiber (DNO) ein Plug-in-Solargerät melden: Registrieren Sie es unter [myplugin.solar](https://myplugin.solar/), dem Weg, auf den die Energy Networks Association private Haushalte verweist.** Der Netzbetreiber [Electricity North West](https://www.enwl.co.uk/get-connected/ap
+- Verlassen Sie sich nicht auf die Frist von 28 Tagen nach der Installation: Das ist die allgemeine G98-Regel für Anlagen, die ein Installateur anschließt. Registrieren Sie vor dem Einstecken. Melden Sie dem Netzbetreiber auch, wenn Sie das Gerät entfernen. In Nordirland fragen Sie NIE Networks.
+- Die aktuellen G98-Regeln erlauben ein Plug-in-Gerät pro Haushalt, obwohl die Produktspezifikation nach einer Änderung von G98 eines pro Stromkreis zuließe. **Wenn Sie mehr Leistung wollen, wählen Sie ein größeres Set** statt zwei kleiner.
+- Stecken Sie das Set direkt in eine Wandsteckdose. Verlängerungskabel, Mehrfachstecker, FI-Adapter und Reiseadapter sind nicht zulässig.
+- **Die Regierung schätzt die Ersparnis auf etwa £110 pro Jahr bei 800 W Modulen nach Süden mit 30° Neigung und auf etwa £70 bei senkrechter Montage nach Osten oder Westen.** Beide Beispiele nehmen an, dass tagsüber jemand zu Hause ist, und rechnen mit der Preisobergrenze von Juli bis September 2026.
+- Unter der 800-W-Schätzung
+- Die Amortisation ist einfach Preis geteilt durch Ersparnis, auf Basis der Startpreise und der Regierungsschätzung, ohne Strompreisänderungen oder Alterung. Die Schätzung setzt 800 W Module voraus, ein 460-W-Set spart also weniger. Eine Plausibilitätsprüfung, keine Prognose.
+- Der Eigenverbrauch entscheidet über die Ersparnis. Die Schätzung der Regierung zählt nur Strom, den Sie selbst nutzen, nichts für Einspeisung. Lassen Sie Spül- oder Waschmaschine also mittags laufen.
+- Wenn tagsüber niemand Strom nutzt, sparen Sie weniger als in den Beispielen der Regierung, die Anwesenheit annehmen. Zeitschaltuhren für Tagesverbraucher sind die günstigste Abhilfe.
+- **Verzichten Sie, wenn nur Holz oder verbotene Verkleidungen zur Montage bleiben, wenn Sie Speicher wollen oder eine Dachanlage möglich ist.** Eine Dachanlage ist deutlich größer als ein 800-VA-Set.
+- Im März 2026 [riet die IET den Haushalten](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products), zuerst die Verkabelung prüfen zu lassen, weil manche ältere
+- Ihr Balkon oder die Verkleidung besteht aus Holz, ACM, MCM oder HPL, oder das Gebäude wird brandschutztechnisch saniert.
+- Sie wollen Speicher: Batterien fallen nicht unter diese Regelung, fragen Sie eine Elektrofachkraft nach einer fest installierten Anlage.
+- Sie wohnen in Nordirland und haben die Lage noch nicht mit NIE Networks geklärt.
+- Der Preis entscheidet und die oben genannte Amortisation ist Ihnen zu lang.
+- Ein Batteriesystem kaufen und annehmen, es sei abgedeckt. Plug-in-Solar mit Speicher fällt nicht unter SI 2026/848. Prüfen Sie zuerst, ob eine Batterie dabei ist.
+- Jeden Eintrag im ENA-Register als Nachweis werten. Lesen Sie den Status und vergleichen Sie die genaue Modellnummer.
+- Einstecken ohne Registrierung. Die Registrierung beim Netzbetreiber ist kostenlos und Pflicht.
+- Montieren, bevor Genehmigungen geklärt sind. Zustimmung von Vermieter oder Eigentümer sowie Bau- oder Denkmalschutzgenehmigung, wo nötig, kommen vor dem Kauf.
+- Welche rechtlichen Anforderungen gelten für Plug-in-Solar in Großbritannien?
+- Ein vollständiges Gerät nach der vorläufigen Produktspezifikation der Regierung, im ENA-Typprüfregister gelistet; höchstens 800 VA; keine Batterie; direkt in eine Wandsteckdose gesteckt; eines pro Haushalt; beim Netzbetreiber registriert; nicht an Holzbalkonen oder verbotenen Verkleidungen; dazu all
+- Ist Plug-in-Solar in Großbritannien legal?
+- Ja, in Großbritannien seit dem 27. August 2026. SI 2026/848 schafft einen legalen Weg für Verkauf und Nutzung von Plug-in-Solargeräten, die Version 2 der vorläufigen Produktspezifikation der Regierung erfüllen. Nordirland hat eigene Regeln für den Netzanschluss.
+- Brauche ich für ein Plug-in-Solarset einen Elektriker?
+- Nicht für ein konformes Set an einer geeigneten Installation. Sie brauchen einen, wenn Ihr Sicherungskasten alte Schmelzsicherungen ohne FI/LS-Schalter (RCBO) hat und geprüft oder erneuert werden muss, wenn Arbeiten an Leitungen oder Steckdosen nötig sind oder Sie Ihre Stromkreise nicht zuordnen kön
+- Wie viel kann ich wirklich sparen?
+- Die Regierung schätzt etwa £110 pro Jahr für 800 W Module nach Süden mit 30° Neigung und etwa £70 für senkrechte Module nach Osten oder Westen, bei ganztägig bewohntem Haushalt. Kleinere Sets, Schatten oder tagsüber leere Wohnungen senken den Wert.
+- Darf ich ein Plug-in-Solarmodul an einem Holzbalkon anbringen?
+- Nein. Die Produktspezifikation der Regierung erlaubt keine Montage an Holzbalkonen oder Holzverkleidungen.
+- Wie registriere ich Plug-in-Solar beim Netzbetreiber?
+- Registrieren Sie sich unter myplugin.solar mit Name, Postleitzahl sowie Marke und Modell des Geräts. Laut Electricity North West ist das vor der Nutzung gesetzlich vorgeschrieben. Melden Sie sich erneut, wenn Sie das Gerät entfernen.
+- Kann ich ein Plug-in-Solarset um eine Batterie ergänzen?
+- Nicht in diesem Rahmen. SI 2026/848 schließt Geräte aus, die Strom aus der Hausinstallation aufnehmen und speichern sollen. Ein Batteriesystem braucht einen anderen Weg mit Installateur.
+- Wie viele Plug-in-Solarsets darf ich betreiben?
+- Nach den aktuellen G98-Netzregeln eines pro Haushalt. Die Produktspezifikation spricht von einem pro Stromkreis, Ofgem hat die Netzregeln aber mit der Grenze von einem pro Haushalt genehmigt.
+- Welche Sets waren beim Inkrafttreten gelistet?
+- Bei unserer Prüfung am 27. August 2026: vier UKSOL-Sets (Pro Compact 460 W Bodenmontage, Pro Compact 515 W Hybrid, Pro Duo 890 W Hybrid und Pro Advanced 920 W Hybrid), am 18.–19. August 2026 als Compliant registriert. Seitdem sind weitere Produkte ins ENA-Register gekommen.
+- Wurde Balkonsolar in Großbritannien nicht schon im April 2026 legalisiert?
+- Nein. Im April 2026 kam Amendment 4 zur Installationsnorm BS 7671. Das Gesetz, das Verkauf und Nutzung erlaubt, SI 2026/848, trat am 27. August 2026 in Kraft.
+- [SI 2026/848, legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [Vorläufige Produktspezifikation für Plug-in-Solar, Version 2.0 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [Antwort der Regierung zu Plug-in-Solar, Juli 2026 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [Folgenabschätzung mit Schätzungen zur Ersparnis (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [Ofgem-Entscheidung zur G98-Änderung für steckerfertige Erzeuger, 11. August 2026](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [Mitteilung auf GOV.UK, 26. August 2026](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West: Registrierung von Plug-in-Solar](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [ENA-Typprüfregister: Plug-in-Solargeräte](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET: Elektrik vor der Nutzung von Plug-in-Solar prüfen, März 2026](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- Ist Plug-in-Solar in Großbritannien legal? Regeln 2026
+- Plug-in-Solar ist in Großbritannien laut SI 2026/848 legal: Anforderungen, 800-VA-Grenze, Batterieverbot, Registrierung, Montageverbote und Ersparnis.
+- 英国でプラグインソーラーは合法？2026年のルール
+- 英国のプラグインソーラーは合法？2026年の法的要件
+- 英国グレートブリテンではSI 2026/848によりプラグインソーラーは合法です。要件は最大800 VA、蓄電池なし、ENA登録製品、木製バルコニーへの設置禁止です。
+- はい、プラグインソーラーはグレートブリテンで合法ですが条件があります。政府の製品仕様を満たす完成キットであること、配電事業者に登録すること、認められた場所に設置することです。このガイドでは法的要件と発売時点の販売状況を解説します。
+- **プラグインソーラーは2026年8月27日からグレートブリテンで合法です**（SI 2026/848）。政府の製品仕様を満たす完成キットが対象で、AC出力は最大800 VA、蓄電池なし、成形されたBS 1363プラグ、配電事業者への登録が必要です。
+- はい、グレートブリテン（イングランド、スコットランド、ウェールズ）では2026年8月27日から合法です。SI 2026/848がPlugs and Sockets Regulations 1994とESQCR 2002を改正し、政府の暫定製品仕様バージョン2を満たすプラグインソーラー機器の合法ルートを設けました。キットはAC出力800 VAが上限で、蓄電池は付けられません。適合キットは自分でコンセントに差し込む前提ですが、配電事業者（DNO）への登録、住宅の配線が適しているかの確認、大家や建物所有者・行政から必要な許可の取得が必要です。木製バルコニーや数種類の外装材には設置できません。北アイル
+- グレートブリテンでは2026年8月27日から施行。北アイルランドは独自の系統ルール
+- AC出力は最大800 VA、電流は最大3.5 A、DCパネルは最大2,000 W
+- 蓄電池は不可：蓄電機能のあるシステムはこの制度の対象外
+- 製品仕様を満たしENAの型式試験登録に掲載された完成キットのみ
+- [myplugin.solar](https://myplugin.solar/)で配電事業者に登録。1世帯につき1台
+- 政府の試算：パネルの向きにより年間約£70〜£110の節約
+- SI 2026/848は2026年8月27日に施行され、これにより小型ソーラー機器を一般のコンセントに差すことがグレートブリテンで合法になりました。配線規格の改定（BS 7671 Amendment 4、2026年4月）だけでは合法になりませんでした。
+- 上限はAC出力800 VA、電流3.5 Aで、パネルは最大2,000 Wです。パネルが960 Wを超える場合、仕様は事前に専門家による配線点検を検討するよう勧めています。
+- 蓄電池は対象外です。EcoFlow STREAMの蓄電ユニット、Anker SOLIX Solarbank、Zendure SolarFlowなどの蓄電システムはプラグイン制度の対象になりません。
+- 発売時点（2026年8月27日確認）でENA登録でCompliantと確認できた完成キットは、UKSOLの460〜920 Wの4モデルでした。その後登録製品は増えているため、購入したい型番を登録で確認してください。
+- 発売時の価格は£699〜£965（2026年8月27日）で、政府が欧州の同等キットとして挙げた£400〜£600を上回ります。
+- 政府の仕様は、木製バルコニー、木製外装、ACM・MCM・HPL外装、外壁の防火改修中の建物への設置を認めていません。
+- 機器は配電事業者に登録します。現行の系統ルールではプラグイン機器は1世帯1台です。
+- 政府の暫定製品仕様は、2026年4月に発行されたIET配線規則の現行版 BS 7671:2018+A4:2026 を参照しています。ただし配線規格は、何を販売して差し込めるかを定める法律ではありません。それを変えたのは8月の法令です。
+- 系統ルールはグレートブリテンのみが対象です。北アイルランドは別文書のG98/NIを使い、製品仕様は北アイルランドへの適用をなお検討中としています。購入前にNIE Networksに確認してください。
+- この記事は一般的な情報であり、法律や電気工事の助言ではありません。ルールや指針は変わる可能性があります。リンク先の公式文書を確認し、配線については有資格の電気工事士に、許可については大家や行政に相談してください。
+- 差し込む前に、仕様は住宅に最新の漏電保護（RCBO）があり配線が良好かを確認し、古いヒューズ式の分電盤は電気工事士に点検してもらうよう求めています。1回路につき1台、延長コードやアダプターは使わず、付属の注意ラベルは分電盤かその近くに貼ります。
+- 800 VAのインバーターに最大2,000 WのDCパネルを接続でき、曇りの日の発電量が増えます。960 Wを超える場合は、電気工事士による事前点検を検討してください。
+- **発売時の製品からの当サイトのおすすめは、UKSOL Pro Compact 460 W 地上設置キットです。法改正時にENA登録でCompliantと確認できた完成キットのうち最安でした。** UKSOLは2026年8月18〜19日に4キットを登録しました。その後は他メーカーも[ENA登録](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)に追加されているため、購入前に最新の掲載を比較してください。
+- **設置場所で選びます。** しっかりしたバルコニーの床やテラスがあり建物に固定したくない場合は地上設置キット、認められた面と許可がある場合は890 W Duoのような2枚キットが多く発電します。いずれも木製バルコニーには設置できません。
+- EcoFlow STREAM、Anker SOLIX Solarbank、Zendure SolarFlowの蓄電ユニットはバルコニーソーラーとして販売されることがあります。蓄電池付きシステムはSI 2026/848のプラグインソーラー機器ではありません。蓄電が必要なら、固定配線の設置を電気工事士に相談してください。
+- **建物に固定したくない場合の選択肢です。** 460 Wパネル1枚を重し受け付きの折りたたみ式地上フレームに載せ、800 Wマイクロインバーターを使います。固定点ではなく安定した床面が必要です。木製バルコニー禁止の抜け道にはならず、大家の許可が必要な場合もあります。
+- **認められた面があり、固定の書面許可がある場合の選択肢です。** 同じ800 VAインバーターにパネル2枚を接続すると上限近くで稼働する時間が長くなり、それが発電量の増加につながります。
+- **今は買わないという判断も妥当です。** 発売時、政府はCurrys、B&Q、Screwfix、Amazonを協力企業として挙げ、ArgosとWickesが販売を約束したと発表しました。現在はArgosとCurrysがオンラインでキットを掲載しているため、発売時の価格ではなく現在の価格を確認してください。
+- **冬は計算が変わります。** 日照の少ない時期は発電量が大きく下がるため、春まで待っても失う発電はわずかです。**設置場所が整っていれば今購入、** **価格が決め手なら待つ**のがよいでしょう。
+- どの店で買う場合も、支払う前に型番をENA登録で確認してください。有名な販売店でもこの確認の代わりにはなりません。
+- **販売者に型番を確認し、ENAの型式試験登録で検索して、ステータスがCompliantであることを確かめてください。** 政府の回答では製品はこの登録に掲載されるとされ、仕様では型式試験だけではG98適合の証明にならないとされています。
+- 掲載があってもCompliant以外のステータスの場合があります。ステータス欄を読んでください。
+- **政府の仕様は木製バルコニーと木製外装への設置を禁止しています。まずバルコニーの材質を確認してください。** アルミ・金属複合パネル（ACM、MCM）、高圧ラミネート（HPL）外装、外壁や建物安全の改修中の建物も対象外です。
+- 固定方法は取り外し可能で、建物の構造・防火性能・防水性を損なわないものでなければなりません。結束バンドやロープ、テープ、ベルトだけの固定は不可で、住戸の境界となる壁にも固定できません。**購入前に許可を確認してください。** 大家や所有者の同意、建築許可、指定建造物の許可が必要な場合があります。
+- **賃貸やリースホールドの住戸では、屋外に何かを取り付ける前に相談してください。** 契約で外観の変更が制限されていることがよくあります。避難経路をふさがず、外装材が不明なら所有者や管理会社に尋ねてください。
+- バルコニーや外壁が木製なら、プラグインソーラーキットは設置しないでください。材質が分からなければ、購入前に管理会社に確認しましょう。
+- **プラグインソーラー機器は配電事業者（DNO）への届け出が必要です。Energy Networks Associationが家庭向けに案内している[myplugin.solar](https://myplugin.solar/)で登録します。** 配電事業者の[Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)は、使用前の登録が法律上の義務であると説明しています。氏名、郵便番号、機器のメーカー
+- 「設置後28日以内」という期限に頼らないでください。これは工事業者が設置する発電設備向けの一般的なG98ルールです。差し込む前に登録し、撤去したときも事業者に連絡してください。北アイルランドではNIE Networksに確認してください。
+- 現行のG98ではプラグイン機器は1世帯1台です。G98が改定されれば製品仕様上は1回路1台が可能になります。**出力を増やしたい場合は、小型2台ではなく大きいキット1台を選んでください。**
+- キットは壁のコンセントに直接差し込んでください。延長コード、タコ足、RCDアダプター、旅行用アダプターは使えません。
+- **政府の試算では、800 Wのパネルを南向き30°で設置すると年間約£110、東西向きに垂直設置すると約£70の節約です。** どちらも日中も在宅の世帯を想定し、2026年7〜9月の料金上限で計算しています。
+- 回収年数は発売時価格を政府の節約試算で割った単純計算で、電気料金の変動や劣化は含みません。試算は800 Wのパネルが前提のため、460 Wキットの節約はこれより少なくなります。目安であり予測ではありません。
+- 節約額は自家消費で決まります。政府の試算は家で使った電気だけを数え、系統へ出た分は含みません。食洗機や洗濯機は昼ごろに動かしましょう。
+- 日中に誰も電気を使わない場合、在宅を想定した政府の例より節約は少なくなります。タイマーの利用が最も安い対策です。
+- **設置できる場所が木材や禁止外装しかない場合、蓄電池が欲しい場合、屋根に設置できる場合は見送ってください。** 屋根の太陽光は800 VAキットよりはるかに大規模です。
+- 2026年3月、[IETは各家庭に事前の配線確認を呼びかけ](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)、古いRCDの中には回路に電気が逆流することを想定していないものがあると警告しました。
+- バルコニーや外装が木材・ACM・MCM・HPLである、または建物が防火改修中である。
+- 蓄電したい：蓄電池は対象外のため、固定配線のシステムを電気工事士に相談してください。
+- 北アイルランドに住んでいて、まだNIE Networksに確認していない。
+- 蓄電システムを買って対象だと思い込むこと。蓄電機能付きはSI 2026/848の対象外です。まず蓄電池の有無を確認してください。
+- ENA登録に載っていれば大丈夫と考えること。ステータスを読み、型番が一致するか確認してください。
+- 登録せずに差し込むこと。配電事業者への登録は無料で必須です。
+- 許可を確認する前に取り付けること。大家や所有者の同意、必要な建築関連の許可は購入前に取ります。
+- 政府の暫定製品仕様を満たしENA型式試験登録に掲載された完成品であること、最大800 VA、蓄電池なし、壁のコンセントに直接接続、1世帯1台、配電事業者への登録、木製バルコニーや禁止外装に設置しないこと、そして物件に必要な大家・所有者・行政の許可です。
+- はい、グレートブリテンでは2026年8月27日から合法です。SI 2026/848により、政府の暫定製品仕様バージョン2を満たすプラグインソーラー機器の販売と使用が認められました。北アイルランドは独自の接続ルールがあります。
+- プラグインソーラーの設置に電気工事士は必要ですか？
+- 適した配線の住宅に適合キットを使うなら不要です。分電盤がRCBOのない古いヒューズ式で点検や交換が必要な場合、配線やコンセントの工事が必要な場合、回路が特定できない場合は必要です。パネルが960 Wを超える場合は専門家の点検が推奨されます。
+- 政府の試算は、終日在宅の世帯で800 Wを南向き30°に設置した場合約£110、東西向きの垂直設置で約£70です。小さいキット、日陰、日中の不在があると減ります。
+- 木製バルコニーにプラグインソーラーパネルを設置できますか？
+- できません。政府の製品仕様は木製バルコニーと木製外装への設置を認めていません。
+- プラグインソーラーは配電事業者にどう登録しますか？
+- myplugin.solarで氏名、郵便番号、機器のメーカーと型番を登録します。Electricity North Westは使用前の登録が法的義務だと説明しています。撤去するときも連絡してください。
+- プラグインソーラーキットに蓄電池を追加できますか？
+- この制度ではできません。SI 2026/848は、家の配線から電気を取り込んで蓄える設計の機器を除外しています。蓄電システムは工事業者による別のルートになります。
+- 現行のG98系統ルールでは1世帯1台です。製品仕様は1回路1台としていますが、Ofgemは1世帯1台の制限付きで系統ルールを承認しました。
+- 2026年8月27日の確認では、UKSOLの4キット（Pro Compact 460 W地上設置、Pro Compact 515 Wハイブリッド、Pro Duo 890 Wハイブリッド、Pro Advanced 920 Wハイブリッド）が8月18〜19日にCompliantとして登録されていました。その後ENA登録には他の製品も追加されています。
+- 英国は2026年4月にバルコニーソーラーを合法化したのでは？
+- いいえ。2026年4月は配線規格BS 7671のAmendment 4です。販売と使用を認める法令SI 2026/848は2026年8月27日に施行されました。
+- [SI 2026/848（legislation.gov.uk）](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [プラグインソーラー機器の暫定製品仕様 バージョン2.0（DESNZ）](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [政府回答 2026年7月（DESNZ）](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [節約額の試算を含む影響評価（DESNZ）](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [G98改定に関するOfgemの決定 2026年8月11日](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [GOV.UK発表 2026年8月26日](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West：プラグインソーラーの登録](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [ENA型式試験登録：プラグインソーラー機器](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET：使用前の電気安全確認を呼びかけ 2026年3月](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- 英国でプラグインソーラーは合法？2026年のルール
+- プラグインソーラーはSI 2026/848により合法です。法的要件、800 VA上限、蓄電池の除外、登録、設置禁止の場所、節約額を解説します。
+- 英国插电式光伏合法吗？2026年法律要求与安装规则
+- 根据SI 2026/848，插电式光伏在大不列颠合法。法律要求：交流输出最高800 VA、不带电池、型号须列入ENA登记册、使用前向配电网运营商登记，且不得装在木质阳台上。
+- 是的，插电式光伏在大不列颠合法，但有条件：必须是符合政府产品规范的整套设备，向配电网运营商登记，并安装在允许的表面上。本指南说明法律要求以及上市时能买到什么。
+- **自2026年8月27日起，插电式光伏在大不列颠合法**（SI 2026/848），适用于符合政府产品规范的整套设备：交流输出最高800 VA、不带电池、使用一体成型的BS 1363插头，并向配电网运营商登记。
+- 合法，在大不列颠（英格兰、苏格兰和威尔士）自2026年8月27日起。SI 2026/848修订了Plugs and Sockets Regulations 1994和ESQCR 2002，为符合政府临时产品规范第2版的插电式光伏设备开辟了合法途径。套件交流输出上限为800 VA，且不得带电池。合规套件设计为用户自行插入插座，但你必须向配电网运营商（DNO）登记，确认家中线路适合，并取得房东、产权人或规划部门要求的许可。木质阳台和多种外墙饰面禁止安装。北爱尔兰有自己的电网规则。
+- 自2026年8月27日起在大不列颠生效；北爱尔兰有自己的电网规则
+- 交流输出最高800 VA，电流最高3.5 A，直流组件最高2,000 W
+- 仅限符合产品规范并列入ENA型式试验登记册的整套设备
+- 在[myplugin.solar](https://myplugin.solar/)向配电网运营商登记；每户一台
+- SI 2026/848于2026年8月27日生效，正是它让在大不列颠把小型光伏设备插入普通插座变得合法。仅靠布线标准更新（BS 7671 Amendment 4，2026年4月）并不能做到这一点。
+- 上限为交流输出800 VA、电流3.5 A，组件最高2,000 W。组件超过960 W时，规范建议事先考虑请专业人员检查线路。
+- 电池被排除在外。EcoFlow STREAM电池单元、Anker SOLIX Solarbank和Zendure SolarFlow等带电池的系统不适用插电式途径。
+- 上市时（2026年8月27日核查），我们在ENA登记册上查到状态为Compliant的整套设备是UKSOL的四个型号（460 W至920 W）。此后登记册已增加，请在其中核对你要买的具体型号。
+- 上市价格为£699–£965（2026年8月27日），高于政府为欧洲同类套件引用的£400–£600区间。
+- 政府规范禁止在木质阳台、木质外墙饰面、ACM、MCM和HPL饰面以及正在进行外墙消防整改的建筑上安装。
+- 设备需向配电网运营商登记，现行电网规则每户只允许一台插电设备。
+- 政府临时产品规范引用了BS 7671:2018+A4:2026，即2026年4月发布的IET布线规范现行版本。但布线标准并不是关于哪些产品可以销售和插入使用的法律，改变这一点的是8月的法规。
+- 电网规则仅适用于大不列颠。北爱尔兰使用单独的文件G98/NI，产品规范称其在北爱尔兰的适用仍在研究中。购买前请咨询NIE Networks。
+- 本文仅为一般信息，不构成法律或电气建议。规则和指引可能变化。请查阅文中链接的官方文件，线路问题请咨询合格电工，许可问题请咨询房东或当地规划部门。
+- 插电前，规范要求用户确认家中装有现代漏电保护（RCBO）且线路状况良好，老式保险丝配电箱须请电工检查。每条回路只接一台，不用延长线或转换器，并把随附的警示标签贴在配电箱上或旁边。
+- 允许在800 VA逆变器后接最高2,000 W直流组件，可提高阴天发电量。超过960 W时，建议考虑先请电工评估线路。
+- **在上市产品中我们的选择是UKSOL Pro Compact 460 W地面支架套件，它是法律生效时我们在ENA登记册上查到状态为Compliant的最便宜整套设备。** UKSOL于2026年8月18–19日登记了四款套件。此后[ENA登记册](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)上出现了更多厂商，购买前请比较最新条目。
+- **按你的场地选择：** 如果有坚实的阳台地面或露台、又不想在建筑上打固定件，可考虑地面支架套件；如果有允许安装的表面并已获许可，像890 W Duo这样的双组件套件发电更多。两者都不能装在木质阳台上。
+- EcoFlow STREAM、Anker SOLIX Solarbank和Zendure SolarFlow的电池单元常被当作阳台光伏销售。带电池的系统不是SI 2026/848定义的插电式光伏设备。如需储能，请向电工咨询固定布线安装。
+- **如果不想在建筑上固定任何东西，可以考虑它。** 单块460 W组件装在带配重盘的可折叠地面支架上，配800 W微型逆变器，需要稳固的地面而非固定点。它不能绕开木质阳台禁令，你仍可能需要房东许可。
+- **如果有允许安装的表面并取得固定件的书面许可，可以考虑它。** 两块组件接同一台800 VA逆变器，使其一天中更长时间接近上限运行，额外发电量由此而来。
+- **暂时不买也是合理的选择。** 上市时政府提到Currys、B&Q、Screwfix和Amazon参与推广，并称Argos和Wickes承诺销售。目前Argos和Currys已在网上列出套件，请查看当前价格，不要依赖上市价。
+- **冬季算法不同：** 光照少的月份组件发电大幅减少，等到春天损失的发电很少。**如果安装位置已就绪就现在买；如果价格决定买不买，就再等等。**
+- 无论在哪里购买，付款前都要在ENA登记册上核对具体型号。知名零售商的名字不能代替这一步。
+- **向卖家索要型号，在ENA型式试验登记册中搜索，确认状态为Compliant。** 政府回应称产品会列入该登记册，规范则指出仅完成型式试验并不能证明符合G98。
+- 条目可能显示Compliant以外的状态。请看状态栏。
+- **政府规范禁止在木质阳台和木质外墙饰面上安装，请先弄清阳台是什么材料。** 禁令还包括铝或金属复合板（ACM、MCM）、高压层压板（HPL）饰面，以及正在进行外墙或建筑安全整改的建筑。
+- 任何固定方式都必须可拆除，且不得损害建筑结构、防火性能或防水。仅用扎带、绳索、胶带或绑带固定不被允许，也不得固定在两户之间的分隔墙上。**购买前确认许可：** 可能需要房东或产权人同意、规划许可以及保护建筑许可。
+- **如果你租房或住leasehold公寓，在室外安装任何东西前先询问：** 租约常限制改变外观。保持逃生通道畅通，不确定外墙材料时请问业主或物业。
+- 如果你的阳台或外墙饰面是木头的，不要在上面装插电式光伏套件。不清楚材料时，购买前先问物业。
+- **插电式光伏设备必须告知配电网运营商（DNO）：请在[myplugin.solar](https://myplugin.solar/)登记，这是Energy Networks Association指引家庭用户使用的途径。** 配电网运营商[Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)称，使用前登记是法律要求。需要姓名、邮编以及设备品牌和型号。
+- 不要依赖“安装后28天内”的说法：那是安装商施工的发电设备适用的一般G98规则。插电前先登记；拆除设备时也要告知运营商。在北爱尔兰请咨询NIE Networks。
+- 现行G98规则每户只允许一台插电设备，尽管产品规范在G98修改后可允许每条回路一台。**如需更大功率，请选一套更大的套件**，而不是两套小的。
+- 套件须直接插入墙上插座。不允许使用延长线、多位插排、RCD转换器和旅行转换插头。
+- **政府估算：800 W组件朝南、倾角30°时每年约省£110，朝东或西垂直安装时约省£70。** 两个例子都假设全天有人在家，并按2026年7月至9月的电价上限计算。
+- 回收期是用上市价格除以政府节省估算得出的简单计算，未考虑电价变化和衰减。估算以800 W组件为前提，460 W套件节省会更少。仅供参考，不是预测。
+- 节省多少取决于自用。政府估算只计算家里用掉的电，外送部分不计价值，所以尽量在中午开洗碗机或洗衣机。
+- 如果白天无人用电，节省会低于政府假设有人在家的例子。给白天的电器加定时器是最省钱的办法。
+- **如果只能装在木材或禁用饰面上、想要电池储能，或可以装屋顶系统，就不必考虑。** 屋顶系统比800 VA套件大得多。
+- 2026年3月，[IET呼吁各家庭](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)先检查线路，并提醒一些老式RCD并非为电流回馈到回路而设计。
+- 你的阳台或饰面是木材、ACM、MCM或HPL，或建筑正在消防整改。
+- 你想要储能：电池不在此途径内，请向电工咨询固定布线系统。
+- 你在北爱尔兰且尚未向NIE Networks确认。
+- 买了带电池的系统却以为受此规则覆盖。带储能的插电光伏不在SI 2026/848范围内。先确认有没有电池。
+- 把ENA登记册上的任何条目都当作证明。要看状态并核对准确型号。
+- 未确认许可就安装。房东或产权人同意以及适用的规划许可应在购买前取得。
+- 须为符合政府临时产品规范并列入ENA型式试验登记册的整套设备；最高800 VA；不带电池；直接插入墙上插座；每户一台；向配电网运营商登记；不装在木质阳台或禁用饰面上；并取得房产所需的房东、产权人或规划许可。
+- 在大不列颠合法，自2026年8月27日起。SI 2026/848允许销售和使用符合政府临时产品规范第2版的插电式光伏设备。北爱尔兰有自己的并网规则。
+- 在线路合适的住宅使用合规套件不需要。如果配电箱是没有RCBO的老式保险丝需要检查或升级、需要任何线路或插座施工，或无法辨认回路，则需要电工。组件超过960 W时建议专业评估。
+- 政府估算：在全天有人的家庭，800 W组件朝南30°每年约£110，朝东西垂直安装约£70。套件更小、有遮挡或白天无人都会减少。
+- 不能。政府产品规范不允许在木质阳台或木质外墙饰面上安装。
+- 在myplugin.solar填写姓名、邮编和设备品牌型号。Electricity North West称使用前登记是法律要求。拆除设备时也请告知。
+- 在此途径下不可以。SI 2026/848排除了设计为从家中线路取电储存的设备。电池系统需走安装商施工的其他途径。
+- 按现行G98电网规则每户一套。产品规范说的是每条回路一台，但Ofgem批准的电网规则限定每户一台。
+- 我们2026年8月27日核查时：UKSOL的四款套件（Pro Compact 460 W地面支架、Pro Compact 515 W混合、Pro Duo 890 W混合、Pro Advanced 920 W混合）于8月18–19日登记为Compliant。此后ENA登记册又增加了其他产品。
+- 不是。2026年4月出台的是布线标准BS 7671的Amendment 4。允许销售和使用的法律SI 2026/848于2026年8月27日生效。
+- [SI 2026/848（legislation.gov.uk）](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [插电式光伏设备临时产品规范 2.0版（DESNZ）](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [政府回应 2026年7月（DESNZ）](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [含节省估算的影响评估（DESNZ）](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [Ofgem关于G98修订的决定 2026年8月11日](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [GOV.UK公告 2026年8月26日](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West：插电式光伏登记](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [ENA型式试验登记册：插电式光伏设备](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET：使用前检查用电安全 2026年3月](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- 插电式光伏依据SI 2026/848在大不列颠合法：法律要求、800 VA上限、排除电池、电网登记、禁装位置和节省金额。
+- 영국에서 플러그인 태양광은 합법입니까? 2026년 규정
+- 영국 플러그인 태양광 합법 여부와 2026년 법적 요건
+- SI 2026/848에 따라 그레이트브리튼에서 플러그인 태양광은 합법입니다. 최대 800 VA, 배터리 불가, ENA 등록 제품, 목재 발코니 설치 금지가 요건입니다.
+- 예, 플러그인 태양광은 그레이트브리튼에서 합법이지만 조건이 있습니다. 정부 제품 규격을 충족하는 완제품 키트를 배전망 사업자에 등록하고 허용된 표면에 설치해야 합니다. 이 가이드는 법적 요건과 출시 당시 판매 제품을 정리합니다.
+- **플러그인 태양광은 2026년 8월 27일부터 그레이트브리튼에서 합법입니다**(SI 2026/848). 정부 제품 규격을 충족하는 완제품 키트가 대상이며, AC 출력 최대 800 VA, 배터리 없음, 일체형 BS 1363 플러그, 배전망 사업자 등록이 필요합니다.
+- 예, 그레이트브리튼(잉글랜드, 스코틀랜드, 웨일스)에서 2026년 8월 27일부터 합법입니다. SI 2026/848은 Plugs and Sockets Regulations 1994와 ESQCR 2002를 개정해 정부 잠정 제품 규격 2판을 충족하는 플러그인 태양광 기기의 합법 경로를 만들었습니다. 키트는 AC 출력 800 VA가 상한이며 배터리를 달 수 없습니다. 적합한 키트는 직접 콘센트에 꽂도록 설계되었지만, 배전망 사업자(DNO)에 등록하고 가정 배선이 적합한지 확인하며 집주인, 건물 소유자, 도시계획 당국이 요구하는 허가를 
+- 그레이트브리튼에서 2026년 8월 27일부터 시행 중이며 북아일랜드는 별도 전력망 규정
+- AC 출력 최대 800 VA, 전류 최대 3.5 A, DC 패널 최대 2,000 W
+- 배터리 불가: 저장 기능이 있는 시스템은 이 경로에서 제외됩니다
+- 제품 규격을 충족하고 ENA 형식시험 등록부에 오른 완제품 키트만 해당
+- [myplugin.solar](https://myplugin.solar/)에서 배전망 사업자에 등록, 가구당 1대
+- 정부 추정: 패널 방향에 따라 연간 약 £70~£110 절약
+- SI 2026/848은 2026년 8월 27일 시행되었으며, 이로써 그레이트브리튼에서 소형 태양광 기기를 일반 콘센트에 꽂는 것이 합법이 되었습니다. 배선 표준 개정(BS 7671 Amendment 4, 2026년 4월)만으로는 그렇게 되지 않았습니다.
+- 상한은 AC 출력 800 VA와 3.5 A이며 패널은 최대 2,000 W입니다. 패널이 960 W를 넘으면 규격은 사전에 전문가의 배선 점검을 고려하라고 권고합니다.
+- 배터리는 제외됩니다. EcoFlow STREAM 배터리 장치, Anker SOLIX Solarbank, Zendure SolarFlow 같은 배터리 시스템은 플러그인 경로에 해당하지 않습니다.
+- 출시 당시(2026년 8월 27일 확인) ENA 등록부에서 Compliant로 확인한 완제품 키트는 UKSOL의 460~920 W 모델 4종이었습니다. 이후 등록부가 늘었으므로 원하는 모델을 직접 확인하십시오.
+- 출시 가격은 £699~£965(2026년 8월 27일)로, 정부가 유럽의 유사 키트에 대해 인용한 £400~£600보다 높습니다.
+- 정부 규격은 목재 발코니, 목재 외장, ACM·MCM·HPL 외장, 외벽 화재 안전 보수 중인 건물에는 설치를 허용하지 않습니다.
+- 기기는 배전망 사업자에 등록하며, 현행 전력망 규정은 가구당 플러그인 기기 1대만 허용합니다.
+- 정부 잠정 제품 규격은 2026년 4월 발행된 IET 배선 규정의 현행판 BS 7671:2018+A4:2026을 참조합니다. 그러나 배선 표준은 무엇을 팔고 꽂을 수 있는지를 정하는 법이 아닙니다. 이를 바꾼 것은 8월의 법령입니다.
+- 전력망 규정은 그레이트브리튼에만 적용됩니다. 북아일랜드는 별도 문서 G98/NI를 사용하며, 제품 규격은 북아일랜드 적용을 아직 검토 중이라고 밝힙니다. 구매 전에 NIE Networks에 문의하십시오.
+- 이 글은 일반 정보이며 법률 또는 전기 자문이 아닙니다. 규정과 지침은 바뀔 수 있습니다. 링크된 공식 문서를 확인하고, 배선은 자격 있는 전기 기술자에게, 허가는 집주인이나 지역 당국에 문의하십시오.
+- 꽂기 전에 규격은 집에 최신 누전 보호(RCBO)가 있고 배선 상태가 좋은지 확인하며, 구형 퓨즈 분전반은 전기 기술자에게 점검받으라고 요구합니다. 회로당 1대만 연결하고 연장선이나 어댑터를 쓰지 말며, 동봉된 경고 라벨을 분전반이나 그 근처에 붙이십시오.
+- 800 VA 인버터에 최대 2,000 W의 DC 패널을 연결할 수 있어 흐린 날 발전량이 늘어납니다. 960 W를 넘으면 전기 기술자의 사전 점검을 고려하십시오.
+- **출시 제품 중 당사의 선택은 UKSOL Pro Compact 460 W 바닥 거치 키트입니다. 법 시행 당시 ENA 등록부에서 Compliant로 확인한 완제품 중 가장 저렴했습니다.** UKSOL은 2026년 8월 18~19일에 키트 4종을 등록했습니다. 이후 [ENA 등록부](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)에 다른 제조사도 추가되었으므로 구매 전 최신 항목을 비교하십시오.
+- **공간에 따라 선택하십시오.** 단단한 발코니 바닥이나 테라스가 있고 건물에 고정하고 싶지 않다면 바닥 거치 키트를, 허용된 표면과 허가가 있다면 890 W Duo 같은 패널 2장 키트가 더 많이 발전합니다. 어느 것도 목재 발코니에는 설치할 수 없습니다.
+- EcoFlow STREAM, Anker SOLIX Solarbank, Zendure SolarFlow의 배터리 장치는 흔히 발코니 태양광으로 판매됩니다. 배터리가 있는 시스템은 SI 2026/848의 플러그인 태양광 기기가 아닙니다. 저장이 필요하면 전기 기술자에게 고정 배선 설치를 문의하십시오.
+- **건물에 아무것도 고정하고 싶지 않을 때의 선택지입니다.** 460 W 패널 1장을 무게추 받침이 있는 접이식 바닥 프레임에 올리고 800 W 마이크로인버터를 씁니다. 고정점 대신 단단한 바닥이 필요합니다. 목재 발코니 금지를 피하는 방법은 아니며 집주인 허가가 필요할 수 있습니다.
+- **허용된 표면과 고정에 대한 서면 허가가 있을 때의 선택지입니다.** 같은 800 VA 인버터에 패널 2장을 연결하면 상한에 가깝게 작동하는 시간이 길어지며, 추가 발전량은 여기서 나옵니다.
+- **아직 사지 않는 것도 타당한 답입니다.** 출시 당시 정부는 Currys, B&Q, Screwfix, Amazon을 참여 업체로 들었고 Argos와 Wickes가 판매를 약속했다고 밝혔습니다. 현재 Argos와 Currys가 온라인에서 키트를 판매 목록에 올렸으므로 출시가 대신 현재 가격을 확인하십시오.
+- **겨울에는 계산이 달라집니다.** 해가 짧은 달에는 발전량이 크게 줄어 봄까지 기다려도 손실이 작습니다. **설치 장소가 준비되었다면 지금 구매하고, 가격이 구매 여부를 좌우한다면 기다리십시오.**
+- 어느 매장에서 사든 결제 전에 ENA 등록부에서 정확한 모델을 확인하십시오. 유명 판매점 이름이 이 확인을 대신하지 않습니다.
+- **판매자에게 모델 번호를 요청해 ENA 형식시험 등록부에서 검색하고 상태가 Compliant인지 확인하십시오.** 정부 답변서는 제품이 이 등록부에 오른다고 하며, 규격은 형식시험만으로는 G98 적합성이 입증되지 않는다고 명시합니다.
+- 등재되어 있어도 Compliant가 아닌 상태일 수 있습니다. 상태 항목을 읽으십시오.
+- **정부 규격은 목재 발코니와 목재 외장에 설치를 금지하므로 먼저 발코니 재질을 확인하십시오.** 금지 대상에는 알루미늄·금속 복합 패널(ACM, MCM), 고압 라미네이트(HPL) 외장, 외벽 또는 건물 안전 보수 중인 건물도 포함됩니다.
+- 모든 고정 방식은 원상복구가 가능해야 하며 건물의 구조, 방화 성능, 방수를 해치면 안 됩니다. 케이블 타이, 밧줄, 테이프, 끈만으로 고정하는 것은 허용되지 않고, 두 세대를 나누는 벽에도 고정할 수 없습니다. **구매 전에 허가를 확인하십시오.** 집주인이나 소유자 동의, 건축 허가, 문화재 건물 허가가 필요할 수 있습니다.
+- **임차 중이거나 leasehold 아파트라면 외부에 설치하기 전에 문의하십시오.** 계약에서 외관 변경을 제한하는 경우가 많습니다. 대피로를 막지 말고, 외장재를 모르면 건물주나 관리업체에 물어보십시오.
+- 발코니나 외벽 마감이 목재라면 플러그인 태양광 키트를 설치하지 마십시오. 재질을 모르면 구매 전에 관리사무소에 문의하십시오.
+- **플러그인 태양광 기기는 배전망 사업자(DNO)에 알려야 합니다. Energy Networks Association이 가정용으로 안내하는 [myplugin.solar](https://myplugin.solar/)에서 등록하십시오.** 배전망 사업자 [Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)는 사용 전 등록이 법적 의무라고 밝힙니다. 이름, 우편번호
+- "설치 후 28일 이내"라는 기한에 의존하지 마십시오. 이는 설치업자가 시공하는 발전 설비의 일반 G98 규정입니다. 꽂기 전에 등록하고, 기기를 철거할 때도 사업자에게 알리십시오. 북아일랜드에서는 NIE Networks에 문의하십시오.
+- 현행 G98 규정은 가구당 플러그인 기기 1대를 허용합니다. G98이 바뀌면 제품 규격상 회로당 1대가 가능해집니다. **더 큰 출력을 원하면 작은 것 두 대보다 큰 키트 하나를 선택하십시오.**
+- 키트는 벽 콘센트에 직접 꽂으십시오. 연장선, 멀티탭, RCD 어댑터, 여행용 어댑터는 허용되지 않습니다.
+- **정부는 800 W 패널을 남향 30°로 설치하면 연간 약 £110, 동향이나 서향 수직 설치면 약 £70 절약한다고 추정합니다.** 두 예시 모두 종일 집에 사람이 있다고 가정하고 2026년 7~9월 요금 상한을 사용합니다.
+- 회수 기간은 출시 가격을 정부 절약 추정액으로 나눈 단순 계산이며 요금 변동과 성능 저하는 반영하지 않았습니다. 추정은 800 W 패널 기준이므로 460 W 키트의 절약액은 더 적습니다. 참고용이며 예측이 아닙니다.
+- 절약액은 자가 소비가 결정합니다. 정부 추정은 집에서 쓴 전기만 계산하고 내보낸 전기는 가치를 두지 않으므로 식기세척기나 세탁기는 한낮에 돌리십시오.
+- 낮에 전기를 쓰는 사람이 없으면, 재실을 가정한 정부 예시보다 절약액이 적습니다. 타이머가 가장 저렴한 해결책입니다.
+- **설치할 곳이 목재나 금지 외장재뿐이거나, 배터리를 원하거나, 지붕 설치가 가능하다면 건너뛰십시오.** 지붕 태양광은 800 VA 키트보다 훨씬 큽니다.
+- 2026년 3월 [IET는 가정에 배선 점검을 먼저 하라고 촉구하며](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products) 일부 구형 RCD는 회로로 전기가 역류하는 상황을 고려해 설계되지 않았다고 경고했습니다.
+- 발코니나 외장재가 목재, ACM, MCM, HPL이거나 건물이 화재 안전 보수 중인 경우.
+- 저장 기능을 원하는 경우: 배터리는 제외되므로 전기 기술자에게 고정 배선 시스템을 문의하십시오.
+- 북아일랜드에 살면서 아직 NIE Networks에 확인하지 않은 경우.
+- 가격이 결정 요인이고 위 회수 기간이 너무 긴 경우.
+- 배터리 시스템을 사고 적용 대상이라고 생각하는 것. 저장 기능이 있으면 SI 2026/848 범위 밖입니다. 먼저 배터리 유무를 확인하십시오.
+- ENA 등록부에 있기만 하면 증명된다고 여기는 것. 상태를 읽고 정확한 모델 번호를 대조하십시오.
+- 등록하지 않고 꽂는 것. 배전망 사업자 등록은 무료이며 필수입니다.
+- 허가 확인 전에 설치하는 것. 집주인이나 소유자 동의와 해당 시 건축 허가는 구매 전에 받아야 합니다.
+- 영국 플러그인 태양광의 법적 요건은 무엇입니까?
+- 정부 잠정 제품 규격을 충족하고 ENA 형식시험 등록부에 오른 완제품, 최대 800 VA, 배터리 없음, 벽 콘센트에 직접 연결, 가구당 1대, 배전망 사업자 등록, 목재 발코니와 금지 외장재 설치 금지, 그리고 해당 부동산에 필요한 집주인·소유자·당국 허가입니다.
+- 예, 그레이트브리튼에서는 2026년 8월 27일부터 합법입니다. SI 2026/848에 따라 정부 잠정 제품 규격 2판을 충족하는 플러그인 태양광 기기를 팔고 쓸 수 있습니다. 북아일랜드는 별도의 계통 연계 규정이 있습니다.
+- 플러그인 태양광 키트 설치에 전기 기술자가 필요합니까?
+- 적합한 배선에 적합 키트를 쓰면 필요 없습니다. 분전반이 RCBO 없는 구형 퓨즈라 점검이나 교체가 필요하거나, 배선·콘센트 공사가 필요하거나, 회로를 구분할 수 없으면 필요합니다. 패널이 960 W를 넘으면 전문가 점검이 권장됩니다.
+- 정부는 종일 재실 가구 기준으로 800 W 남향 30° 설치 시 연간 약 £110, 동향·서향 수직 설치 시 약 £70로 추정합니다. 작은 키트, 그늘, 낮 시간 부재는 이를 줄입니다.
+- 목재 발코니에 플러그인 태양광 패널을 설치할 수 있습니까?
+- 아니요. 정부 제품 규격은 목재 발코니와 목재 외장 설치를 허용하지 않습니다.
+- 플러그인 태양광은 배전망 사업자에 어떻게 등록합니까?
+- myplugin.solar에서 이름, 우편번호, 기기 제조사와 모델로 등록합니다. Electricity North West는 사용 전 등록이 법적 의무라고 밝힙니다. 기기를 철거하면 다시 알리십시오.
+- 플러그인 태양광 키트에 배터리를 추가할 수 있습니까?
+- 이 경로에서는 불가합니다. SI 2026/848은 가정 배선에서 전기를 받아 저장하도록 설계된 기기를 제외합니다. 배터리 시스템은 설치업자가 시공하는 다른 경로가 필요합니다.
+- 플러그인 태양광 키트는 몇 대까지 가능합니까?
+- 현행 G98 전력망 규정상 가구당 1대입니다. 제품 규격은 회로당 1대를 말하지만, Ofgem은 가구당 1대 제한으로 전력망 규정을 승인했습니다.
+- 2026년 8월 27일 확인 당시 UKSOL 키트 4종(Pro Compact 460 W 바닥 거치, Pro Compact 515 W 하이브리드, Pro Duo 890 W 하이브리드, Pro Advanced 920 W 하이브리드)이 8월 18~19일에 Compliant로 등록되어 있었습니다. 이후 ENA 등록부에 다른 제품도 추가되었습니다.
+- 영국은 2026년 4월에 발코니 태양광을 합법화하지 않았습니까?
+- 아닙니다. 2026년 4월은 배선 표준 BS 7671의 Amendment 4였습니다. 판매와 사용을 허용한 법령 SI 2026/848은 2026년 8월 27일 시행되었습니다.
+- [SI 2026/848(legislation.gov.uk)](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [플러그인 태양광 기기 잠정 제품 규격 2.0판(DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [정부 답변서, 2026년 7월(DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [절약 추정이 담긴 영향 평가(DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [G98 개정에 관한 Ofgem 결정, 2026년 8월 11일](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [GOV.UK 발표, 2026년 8월 26일](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West: 플러그인 태양광 등록](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [ENA 형식시험 등록부: 플러그인 태양광 기기](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET: 사용 전 전기 안전 점검 당부, 2026년 3월](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- 영국에서 플러그인 태양광은 합법입니까? 2026년 규정
+- 플러그인 태양광은 SI 2026/848에 따라 합법입니다. 법적 요건, 800 VA 상한, 배터리 제외, 등록, 설치 금지 장소와 절약액을 설명합니다.
+- هل الطاقة الشمسية بالقابس قانونية في بريطانيا؟ قواعد 2026
+- الطاقة الشمسية بالقابس في بريطانيا 2026: الشروط
+- الطاقة الشمسية بالقابس قانونية في بريطانيا العظمى بموجب SI 2026/848: حد 800 VA، دون بطارية، جهاز في سجل ENA، ولا تركيب على شرفات خشبية.
+- نعم، الطاقة الشمسية بالقابس قانونية في بريطانيا العظمى، لكن بشروط: طقم كامل يستوفي المواصفة الحكومية، ومسجّل لدى مشغّل الشبكة، ومركّب على سطح مسموح به. يوضّح هذا الدليل المتطلبات القانونية وما كان معروضًا عند الإطلاق.
+- **الطاقة الشمسية بالقابس قانونية في بريطانيا العظمى منذ 27 أغسطس 2026** بموجب SI 2026/848، للأطقم الكاملة التي تستوفي المواصفة الحكومية: خرج تيار متردد لا يتجاوز 800 VA، دون بطارية، وقابس BS 1363 مصبوب، وتسجيل لدى مشغّل الشبكة.
+- نعم، في بريطانيا العظمى (إنجلترا واسكتلندا وويلز) منذ 27 أغسطس 2026. عدّلت اللائحة SI 2026/848 كلًّا من Plugs and Sockets Regulations 1994 وESQCR 2002 لإنشاء مسار قانوني لأجهزة الطاقة الشمسية بالقابس التي تستوفي الإصدار 2 من المواصفة المؤقتة الحكومية. الطقم محدود بخرج 800 VA ولا يجوز أن يحتوي على بط
+- سارية منذ 27 أغسطس 2026 في بريطانيا العظمى؛ ولأيرلندا الشمالية قواعد شبكة خاصة
+- خرج أقصاه 800 VA، وتيار أقصاه 3.5 A، وألواح تيار مستمر حتى 2,000 W
+- دون بطارية: الأنظمة المزوّدة بتخزين خارج هذا المسار
+- أطقم كاملة فقط تستوفي المواصفة ومدرجة في سجل ENA للاختبارات النوعية
+- سجّل لدى مشغّل الشبكة عبر [myplugin.solar](https://myplugin.solar/)؛ جهاز واحد لكل منزل
+- تقدير الحكومة: توفير نحو £70 إلى £110 سنويًا حسب اتجاه الألواح
+- G98: سجّل طقمك لدى الشبكة
+- دخلت SI 2026/848 حيّز التنفيذ في 27 أغسطس 2026، وهي التي جعلت توصيل جهاز شمسي صغير بمقبس عادي قانونيًا في بريطانيا العظمى. أما تحديث معيار التمديدات وحده (BS 7671 Amendment 4، أبريل 2026) فلم يفعل ذلك.
+- الحد 800 VA خرجًا و3.5 A تيارًا، مع ألواح حتى 2,000 W. وفوق 960 W من الألواح تنصح المواصفة بالنظر في فحص مهني للتمديدات أولًا.
+- البطاريات مستثناة. أنظمة البطاريات مثل وحدات EcoFlow STREAM وAnker SOLIX Solarbank وZendure SolarFlow لا تندرج ضمن مسار القابس.
+- عند الإطلاق (تحققنا في 27 أغسطس 2026) كانت الأطقم الكاملة التي وجدناها بحالة Compliant في سجل ENA أربعة طرازات من UKSOL بين 460 W و920 W. وقد اتسع السجل منذ ذلك، فتحقق فيه من طرازك تحديدًا.
+- كانت أسعار الإطلاق £699–£965 (27 أغسطس 2026)، أعلى من نطاق £400–£600 الذي ذكرته الحكومة لأطقم مماثلة في أوروبا.
+- تمنع المواصفة الحكومية التركيب على الشرفات الخشبية، والكسوة الخشبية وكسوة ACM وMCM وHPL، والمباني الخاضعة لأعمال معالجة سلامة الحريق في الواجهات.
+- تسجّل الجهاز لدى مشغّل شبكة التوزيع، وتسمح قواعد الشبكة الحالية بجهاز قابس واحد لكل منزل.
+- G98، مجانًا؛ سجّل قبل الاستخدام
+- تشير المواصفة المؤقتة إلى BS 7671:2018+A4:2026، وهي الطبعة الحالية من IET Wiring Regulations الصادرة في أبريل 2026. غير أن معيار التمديدات ليس القانون الذي يحدد ما يجوز بيعه وتوصيله، فذلك تغيّر بلائحة أغسطس.
+- قواعد الشبكة تخص بريطانيا العظمى فقط. تستخدم أيرلندا الشمالية وثيقة منفصلة هي G98/NI، وتقول المواصفة إن تطبيقها هناك ما زال قيد الدراسة. اسأل NIE Networks قبل الشراء.
+- هذا المقال معلومات عامة وليس استشارة قانونية أو كهربائية. قد تتغير القواعد والإرشادات. راجع الوثائق الرسمية المرتبطة، واستشر كهربائيًا مؤهلًا بشأن تمديداتك، والمؤجّر أو جهة التخطيط بشأن الأذونات.
+- قبل التوصيل تطلب المواصفة التأكد من وجود حماية حديثة من التيار المتسرب (RCBO) وسلامة التمديدات، وأن يفحص كهربائي لوحات المصهرات القديمة. جهاز واحد لكل دائرة، دون وصلات تمديد أو محولات، ويُلصق ملصق التحذير المرفق على لوحة التوزيع أو بجانبها.
+- مختبر نوعيًا وفق G98 ومدرج في ENA
+- يُسمح بألواح حتى 2,000 W خلف عاكس 800 VA، ما يزيد الإنتاج في الأيام الغائمة. وفوق 960 W فكّر في أن يقيّم كهربائي تمديداتك أولًا.
+- **اختيارنا من عروض الإطلاق: طقم UKSOL Pro Compact 460 W الأرضي، وهو أرخص طقم كامل وجدناه بحالة Compliant في سجل ENA عند تغيّر القانون.** سجّلت UKSOL أربعة أطقم في 18–19 أغسطس 2026. وظهرت منذ ذلك شركات أخرى في [سجل ENA](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type
+- **اختر حسب مساحتك:** إن كانت لديك أرضية شرفة صلبة أو فناء ولا تريد تثبيت شيء في المبنى فانظر في طقم أرضي. وإن توفر سطح مسموح وإذن، فطقم بلوحين مثل Duo بقدرة 890 W ينتج أكثر. ولا يوضع أي منها على شرفة خشبية.
+- كثيرًا ما تُسوَّق وحدات البطاريات من EcoFlow STREAM وAnker SOLIX Solarbank وZendure SolarFlow على أنها طاقة شمسية للشرفة. النظام ذو البطارية ليس جهاز طاقة شمسية بالقابس بموجب SI 2026/848. إن أردت التخزين فاسأل كهربائيًا عن تركيب ثابت.
+- **خيار يستحق النظر إن كنت لا تريد تثبيت شيء في المبنى.** لوح واحد 460 W على إطار أرضي قابل للطي مع صينية أثقال وعاكس صغير 800 W، فيحتاج إلى أرضية صلبة لا إلى نقطة تثبيت. ولا يلتف ذلك على منع الشرفات الخشبية، وقد تحتاج رغم ذلك إلى إذن المؤجّر.
+- **خيار يستحق النظر إن كان لديك سطح مسموح وإذن مكتوب للتثبيت.** لوحان خلف العاكس نفسه 800 VA يجعلانه يعمل قرب حدّه ساعات أطول، ومن هنا يأتي الإنتاج الإضافي.
+- إذا كان السعر هو الفيصل: انتظر
+- **عدم الشراء الآن إجابة مشروعة.** عند الإطلاق ذكرت الحكومة Currys وB&Q وScrewfix وAmazon بوصفها مشاركة، وقالت إن Argos وWickes التزمتا بعرض الأطقم. وتعرض Argos وCurrys الأطقم على الإنترنت الآن، فراجع الأسعار الحالية بدل الاعتماد على أسعار الإطلاق.
+- **الشتاء يغيّر الحساب:** تنتج الألواح أقل بكثير في الأشهر المعتمة، فالانتظار حتى الربيع يكلّف إنتاجًا قليلًا. **اشترِ الآن إن** كان المكان المناسب جاهزًا، **وانتظر إن** كان السعر هو ما يحسم قرارك.
+- أيًّا كان المتجر، تحقق من الطراز بدقة في سجل ENA قبل الدفع. اسم متجر معروف لا يغني عن ذلك.
+- **اطلب من البائع رمز الطراز، وابحث عنه في سجل ENA للاختبارات النوعية، وتأكد أن الحالة Compliant.** تقول استجابة الحكومة إن المنتجات تُدرج في هذا السجل، وتقول المواصفة إن الاختبار النوعي وحده لا يثبت الامتثال لـG98.
+- قد يظهر الإدخال بحالة غير Compliant. اقرأ حقل الحالة.
+- **تمنع المواصفة الحكومية التركيب على الشرفات والكسوة الخشبية، فاعرف أولًا مادة شرفتك.** ويشمل المنع كسوة الألمنيوم أو المعادن المركبة (ACM وMCM)، والرقائق عالية الضغط (HPL)، والمباني الخاضعة لأعمال إصلاح الواجهات أو السلامة.
+- يجب أن يكون أي تثبيت قابلًا للإزالة وألا يضر ببنية المبنى أو مقاومته للحريق أو عزله. لا يُسمح بالتثبيت بأربطة أو حبال أو أشرطة وحدها، ولا بتثبيت الألواح على جدار يفصل بين مسكنين. **تحقق من الأذونات قبل الشراء:** قد يلزم موافقة المؤجّر أو المالك، وإذن التخطيط، وإذن المباني المدرجة.
+- **اسأل قبل تركيب أي شيء في الخارج** إن كنت مستأجرًا أو تملك شقة بعقد leasehold، فالعقود كثيرًا ما تقيّد تغيير المظهر الخارجي. أبقِ مسارات الإخلاء خالية، وإن جهلت مادة الكسوة فاسأل المالك أو إدارة المبنى.
+- إن كانت شرفتك أو كسوة الجدار من الخشب فلا تضع عليها طقم طاقة شمسية بالقابس. وإن لم تعرف المادة فاسأل إدارة المبنى قبل الشراء.
+- G98: سجّل طقمك لدى مشغّل الشبكة
+- **يجب إبلاغ مشغّل شبكة التوزيع (DNO) بالجهاز: سجّله في [myplugin.solar](https://myplugin.solar/)، وهو المسار الذي توجّه إليه Energy Networks Association الأسر.** ويذكر المشغّل [Electricity North West](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-sola
+- لا تعتمد على مهلة 28 يومًا بعد التركيب، فهي قاعدة G98 العامة للمعدات التي يركّبها فني. سجّل قبل توصيل القابس، وأبلغ المشغّل أيضًا عند إزالة الجهاز. وفي أيرلندا الشمالية اسأل NIE Networks.
+- تسمح قواعد G98 الحالية بجهاز قابس واحد لكل منزل، وإن كانت المواصفة تتيح جهازًا لكل دائرة بعد تعديل G98. **إن أردت قدرة أكبر فاختر طقمًا أكبر** بدلًا من طقمين صغيرين.
+- صِل الطقم مباشرة بمقبس في الجدار. لا يُسمح بوصلات التمديد أو الموزّعات أو محولات RCD أو محولات السفر.
+- **تقدّر الحكومة التوفير بنحو £110 سنويًا مع ألواح 800 W جنوبية بميل 30°، ونحو £70 مع ألواح رأسية شرقية أو غربية.** ويفترض المثالان وجود شخص في المنزل طوال اليوم ويستخدمان سقف الأسعار من يوليو إلى سبتمبر 2026.
+- مدة الاسترداد هي السعر مقسومًا على التوفير، بأسعار الإطلاق وتقدير الحكومة، دون احتساب تغيّر الأسعار أو تراجع الأداء. ويفترض التقدير ألواحًا بقدرة 800 W، فطقم 460 W يوفّر أقل. إنها مراجعة تقريبية لا توقع.
+- الاستهلاك الذاتي هو ما يحدد التوفير. لا يحتسب تقدير الحكومة إلا الكهرباء المستهلكة في المنزل، فشغّل غسالة الصحون أو الملابس وقت الظهيرة.
+- إن لم يستهلك أحد الكهرباء نهارًا فسيكون توفيرك أقل من أمثلة الحكومة التي تفترض وجود شخص في المنزل. المؤقتات أرخص حل.
+- **تجاوزه إن لم يتوفر إلا الخشب أو كسوة ممنوعة، أو إن أردت بطارية، أو إن أمكنك التركيب على السطح.** فنظام السطح أكبر بكثير من طقم 800 VA.
+- في مارس 2026 [دعت IET الأسر](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products) إلى فحص التمديدات أولًا، محذّرة من أن بعض قواطع RCD القديمة لم تُصمّم لتيا
+- شرفتك أو الكسوة من الخشب أو ACM أو MCM أو HPL، أو المبنى يخضع لأعمال سلامة الحريق.
+- تريد التخزين: البطاريات خارج المسار، فاسأل كهربائيًا عن نظام ثابت.
+- تقيم في أيرلندا الشمالية ولم تتأكد بعد من NIE Networks.
+- السعر هو العامل الحاسم ومدة الاسترداد أعلاه طويلة بالنسبة إليك.
+- شراء نظام ببطارية وافتراض أنه مشمول. الطاقة الشمسية بالقابس مع تخزين خارج SI 2026/848. تحقق أولًا من وجود بطارية.
+- اعتبار أي إدخال في سجل ENA دليلًا كافيًا. اقرأ الحالة وطابق رقم الطراز بدقة.
+- التوصيل دون تسجيل. التسجيل لدى مشغّل الشبكة مجاني وإلزامي.
+- التركيب قبل التحقق من الأذونات. موافقة المؤجّر أو المالك وإذن التخطيط عند اللزوم تسبق الشراء.
+- ما المتطلبات القانونية للطاقة الشمسية بالقابس في المملكة المتحدة؟
+- جهاز كامل يستوفي المواصفة المؤقتة الحكومية ومدرج في سجل ENA؛ بحد 800 VA؛ دون بطارية؛ موصول مباشرة بمقبس جداري؛ واحد لكل منزل؛ مسجّل لدى مشغّل الشبكة؛ غير مركّب على شرفة خشبية أو كسوة ممنوعة؛ مع ما يتطلبه عقارك من إذن المؤجّر أو المالك أو جهة التخطيط.
+- هل الطاقة الشمسية بالقابس قانونية في المملكة المتحدة؟
+- نعم، في بريطانيا العظمى منذ 27 أغسطس 2026. أنشأت SI 2026/848 مسارًا قانونيًا لبيع واستخدام أجهزة تستوفي الإصدار 2 من المواصفة المؤقتة الحكومية. ولأيرلندا الشمالية قواعد توصيل خاصة.
+- هل أحتاج إلى كهربائي لتركيب طقم طاقة شمسية بالقابس؟
+- ليس لطقم مطابق على تمديدات مناسبة. تحتاجه إن كانت لوحة التوزيع بمصهرات قديمة دون RCBO وتتطلب فحصًا أو ترقية، أو لزمت أعمال تمديد أو مقابس، أو لم تستطع تحديد دوائرك. وفوق 960 W من الألواح يُنصح بتقييم مهني.
+- كم يمكنني أن أوفّر فعلًا؟
+- تقدّر الحكومة نحو £110 سنويًا لألواح 800 W جنوبية بميل 30° ونحو £70 لألواح رأسية شرقية أو غربية، في منزل مشغول طوال اليوم. ويقل ذلك مع طقم أصغر أو ظل أو منزل خالٍ نهارًا.
+- هل يمكنني وضع لوح شمسي بالقابس على شرفة خشبية؟
+- لا. لا تسمح المواصفة الحكومية بالتركيب على الشرفات أو الكسوة الخشبية.
+- كيف أسجّل الطاقة الشمسية بالقابس لدى مشغّل الشبكة؟
+- سجّل في myplugin.solar باسمك ورمزك البريدي ونوع الجهاز وطرازه. ويذكر Electricity North West أن ذلك إلزامي قانونًا قبل الاستخدام. وأبلغ مجددًا إن أزلت الجهاز.
+- هل يمكنني إضافة بطارية إلى طقم الطاقة الشمسية بالقابس؟
+- ليس ضمن هذا المسار. تستثني SI 2026/848 الأجهزة المصممة لسحب الكهرباء من المنزل وتخزينها. ونظام البطاريات يحتاج إلى مسار آخر مع فني تركيب.
+- طقم واحد لكل منزل وفق قواعد الشبكة G98 الحالية. تتحدث المواصفة عن جهاز لكل دائرة، لكن Ofgem اعتمدت قواعد الشبكة بحد جهاز واحد لكل منزل.
+- ما الأطقم المدرجة حين تغيّر القانون؟
+- عند تحققنا في 27 أغسطس 2026: أربعة أطقم من UKSOL (Pro Compact 460 W أرضي، وPro Compact 515 W هجين، وPro Duo 890 W هجين، وPro Advanced 920 W هجين) سُجّلت بحالة Compliant في 18–19 أغسطس 2026. وأضاف سجل ENA منتجات أخرى منذ ذلك.
+- ألم تُشرّع بريطانيا طاقة الشرفة الشمسية في أبريل 2026؟
+- لا. شهد أبريل 2026 صدور Amendment 4 لمعيار التمديدات BS 7671. أما القانون الذي يجيز البيع والاستخدام SI 2026/848 فدخل حيز التنفيذ في 27 أغسطس 2026.
+- [SI 2026/848 على legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/848/made)
+- [المواصفة المؤقتة لأجهزة الطاقة الشمسية بالقابس، الإصدار 2.0 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a60a03c47af652afa0c89f5/plug-in-solar-final-_interim-product-specification.pdf)
+- [استجابة الحكومة، يوليو 2026 (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58dd1e24d4d0ad06d945e1/plug-in-solar-government-response-july-2026.pdf)
+- [تقييم الأثر متضمنًا تقديرات التوفير (DESNZ)](https://assets.publishing.service.gov.uk/media/6a58f6be5ca06bf11ccb435d/plug-in-solar-final-stage-impact-assessment.pdf)
+- [قرار Ofgem بشأن تعديل G98، 11 أغسطس 2026](https://www.ofgem.gov.uk/sites/default/files/2026-08/Ofgem-decision-to-Approve-DCRP-MP-26-02-Proposed-Amendment-to-facilitate-Plug-in-Microgeneration.pdf)
+- [إعلان GOV.UK، 26 أغسطس 2026](https://www.gov.uk/government/news/households-can-save-as-plug-in-solar-panels-come-to-market)
+- [Electricity North West: تسجيل الطاقة الشمسية بالقابس](https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/generation-and-storage/plug-in-solar/)
+- [سجل ENA: أجهزة الطاقة الشمسية بالقابس](https://connect-direct.energynetworks.org/device-databases/search-gen?device_type_id=14)
+- [IET: تحقق من السلامة الكهربائية قبل الاستخدام، مارس 2026](https://www.theiet.org/media/press-releases/press-releases-2026/press-releases-2026-january-march/24-march-2026-iet-urges-households-to-check-electrical-safety-before-using-plug-in-solar-products)
+- هل الطاقة الشمسية بالقابس قانونية في بريطانيا؟ قواعد 2026
+- الطاقة الشمسية بالقابس قانونية في بريطانيا العظمى بموجب SI 2026/848: المتطلبات وحد 800 VA واستثناء البطاريات والتسجيل وأماكن المنع والتوفير.
+
+## 2026-12-11 (vs HEAD)
+- Before you plug in, the specification tells users to check that the home has modern residual current protection (RCBO) and wiring in good condition, and to have an electrician check older fuse boards. Only one device per circuit, no extension leads or adaptors, and the supplied warning label goes on
+- Official guidance differs on timing: the [London Fire Brigade](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/) says to inform your network operator within 28 days after installing plug-in solar, while Electricity N
+- Register at myplugin.solar with your name, postcode and the make and model of the device. Electricity North West states this is legally required before you use it. The London Fire Brigade instead says within 28 days after installation; registering before you plug in satisfies both. Notify your netwo
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- Antes de enchufar, la especificación pide comprobar que la vivienda tenga protección diferencial moderna (RCBO) y un cableado en buen estado, y que un electricista revise los cuadros antiguos con fusibles. Solo un dispositivo por circuito, sin alargadores ni adaptadores, y la etiqueta de aviso inclu
+- Las indicaciones oficiales difieren en el plazo: la [London Fire Brigade](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/) dice que hay que avisar al operador de red en los 28 días posteriores a la instalación, mien
+- Regístrate en myplugin.solar con tu nombre, código postal y la marca y modelo del dispositivo. Electricity North West indica que es obligatorio por ley antes de usarlo. La London Fire Brigade indica en cambio un plazo de 28 días tras la instalación; registrarlo antes de enchufarlo cumple ambas. Avis
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- Antes de ligar, a especificação orienta verificar se a casa tem proteção residual moderna (RCBO) e fiação em bom estado, e pedir a um eletricista que revise quadros antigos com fusíveis. Só um aparelho por circuito, sem extensões ou adaptadores, e a etiqueta de aviso que vem no kit deve ficar no qua
+- As orientações oficiais divergem quanto ao prazo: o [London Fire Brigade](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/) diz para informar a distribuidora em até 28 dias após a instalação, enquanto a Electricity N
+- Registre-se em myplugin.solar com nome, código postal e marca e modelo do aparelho. A Electricity North West afirma que é obrigatório por lei antes do uso. Já o London Fire Brigade fala em até 28 dias após a instalação; registrar antes de ligar atende às duas orientações. Avise novamente se retirar 
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- Avant de brancher, la spécification demande de vérifier que le logement dispose d\'une protection différentielle moderne (RCBO) et d\'un câblage en bon état, et de faire contrôler les anciens tableaux à fusibles par un électricien. Un seul appareil par circuit, ni rallonge ni adaptateur, et l\'étiqu
+- Les consignes officielles divergent sur le délai : la [London Fire Brigade](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/) demande d\'informer le réseau dans les 28 jours suivant l\'installation, tandis qu\'Electr
+- Enregistrez-vous sur myplugin.solar avec vos nom, code postal, marque et modèle. Electricity North West indique que c\'est une obligation légale avant utilisation. La London Fire Brigade indique quant à elle un délai de 28 jours après l\'installation ; enregistrer avant de brancher satisfait les deu
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- Vor dem Einstecken sollen Nutzer laut Spezifikation prüfen, ob die Wohnung über modernen Fehlerstromschutz (RCBO) und eine intakte Installation verfügt, und ältere Sicherungskästen von einer Elektrofachkraft prüfen lassen. Nur ein Gerät pro Stromkreis, keine Verlängerungen oder Adapter, und das mitg
+- Die offiziellen Angaben zur Frist weichen voneinander ab: Die [London Fire Brigade](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/) nennt eine Meldung beim Netzbetreiber innerhalb von 28 Tagen nach der Installation
+- Registrieren Sie sich unter myplugin.solar mit Name, Postleitzahl sowie Marke und Modell des Geräts. Laut Electricity North West ist das vor der Nutzung gesetzlich vorgeschrieben. Die London Fire Brigade nennt dagegen 28 Tage nach der Installation; wer vor dem Einstecken registriert, erfüllt beides.
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- 差し込む前に、仕様は住宅に最新の漏電保護（RCBO）があり配線が良好かを確認し、古いヒューズ式の分電盤は電気工事士に点検してもらうよう求めています。1回路につき1台、延長コードやアダプターは使わず、付属の注意ラベルは分電盤かその近くに貼ります。また設置前に、住宅や建物の保険に影響しないかを確認し、保険会社に問い合わせてください。破損・劣化した、または規格に合わないコンセントには接続せず、不安があれば電気工事士に点検してもらってください。
+- 登録の期限は公的な案内でも分かれています。[ロンドン消防局](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)は設置後28日以内に配電事業者へ知らせるよう案内し、Electricity North Westは使用前としています。差し込む前に登録すれば両方を満たせます。撤去したときも事業者に連絡してください。北アイルランドではNIE Networksに確認してください。
+- myplugin.solarで氏名、郵便番号、機器のメーカーと型番を登録します。Electricity North Westは使用前の登録が法的義務だと説明しています。一方、ロンドン消防局は設置後28日以内としています。差し込む前に登録すれば両方を満たせます。撤去するときも連絡してください。
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- 插电前，规范要求用户确认家中装有现代漏电保护（RCBO）且线路状况良好，老式保险丝配电箱须请电工检查。每条回路只接一台，不用延长线或转换器，并把随附的警示标签贴在配电箱上或旁边。安装前还应确认设备是否影响您的住房或楼宇保险，并向保险公司咨询。切勿接到损坏、老化或不合规的插座上；如有疑问，请电工检查。
+- 官方说法在登记时限上并不一致：[伦敦消防局](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)称应在安装后28天内告知配电网运营商，而Electricity North West称须在使用前登记。插电前登记即可同时满足两者。拆除设备时也要告知运营商。在北爱尔兰请咨询NIE Networks。
+- 在myplugin.solar填写姓名、邮编和设备品牌型号。Electricity North West称使用前登记是法律要求。而伦敦消防局的说法是安装后28天内；插电前登记即可同时满足两者。拆除设备时也请告知。
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- 꽂기 전에 규격은 집에 최신 누전 보호(RCBO)가 있고 배선 상태가 좋은지 확인하며, 구형 퓨즈 분전반은 전기 기술자에게 점검받으라고 요구합니다. 회로당 1대만 연결하고 연장선이나 어댑터를 쓰지 말며, 동봉된 경고 라벨을 분전반이나 그 근처에 붙이십시오. 설치 전에 주택이나 건물 보험에 영향이 있는지도 확인하고 보험사에 문의하십시오. 손상되거나 노후했거나 규격에 맞지 않는 콘센트에는 연결하지 말고, 확실하지 않으면 전기 기술자에게 점검받으십시오.
+- 등록 기한에 대한 공식 안내는 서로 다릅니다. [런던 소방청](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)은 설치 후 28일 이내에 배전망 사업자에게 알리라고 안내하고, Electricity North West는 사용 전이라고 밝힙니다. 꽂기 전에 등록하면 둘 다 충족합니다. 기기를 철거할 때도 사업자에게 알리십시오. 북아일랜드에서는 NIE
+- myplugin.solar에서 이름, 우편번호, 기기 제조사와 모델로 등록합니다. Electricity North West는 사용 전 등록이 법적 의무라고 밝힙니다. 반면 런던 소방청은 설치 후 28일 이내라고 안내합니다. 꽂기 전에 등록하면 둘 다 충족합니다. 기기를 철거하면 다시 알리십시오.
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
+- قبل التوصيل تطلب المواصفة التأكد من وجود حماية حديثة من التيار المتسرب (RCBO) وسلامة التمديدات، وأن يفحص كهربائي لوحات المصهرات القديمة. جهاز واحد لكل دائرة، دون وصلات تمديد أو محولات، ويُلصق ملصق التحذير المرفق على لوحة التوزيع أو بجانبها. وتحقّق أيضًا قبل التركيب مما إذا كان الجهاز يؤثر في تأمين م
+- تختلف الإرشادات الرسمية في المهلة: تقول [فرقة إطفاء لندن](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/) بإبلاغ مشغّل الشبكة خلال 28 يومًا بعد التركيب، بينما تقول Electricity North West إن ذلك قبل الاستخدام. والتس
+- سجّل في myplugin.solar باسمك ورمزك البريدي ونوع الجهاز وطرازه. ويذكر Electricity North West أن ذلك إلزامي قانونًا قبل الاستخدام. أما فرقة إطفاء لندن فتحدد 28 يومًا بعد التركيب؛ والتسجيل قبل توصيل القابس يستوفي الاثنين. وأبلغ مجددًا إن أزلت الجهاز.
+- [London Fire Brigade: plug-in solar safety advice](https://www.london-fire.gov.uk/safety/the-home/plug-in-solar-panels/plug-in-solar-panels-safety-advice-for-residents-and-homeowners/)
