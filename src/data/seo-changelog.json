@@ -60781,5 +60781,32 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "47964c82-f996-44ec-843f-a4d68444e4b4",
+    "slug": "/local-llms/best-local-rag-tools",
+    "date": "2026-12-11T18:03:06.723Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "(previous)",
+        "new": "Best Local RAG Tools 2026: 10 Open-Source Options"
+      }
+    ],
+    "reason": "Full refresh: tools, versions, licences, runnable code",
+    "queries": [
+      "best local rag",
+      "rag tools",
+      "local rag",
+      "local llm rag"
+    ],
+    "baseline": {
+      "position": 10.89,
+      "impressions": 1467,
+      "clicks": 19,
+      "ctr": 0.012951601908657124,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
