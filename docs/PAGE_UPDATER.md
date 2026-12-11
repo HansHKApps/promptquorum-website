@@ -388,6 +388,17 @@ It is read-only, needs no GSC data, and covers all locale blocks in one run (`~/
 
 **Why:** a refresh changes exactly the things that create liability — numbers, model names, recommendations, compliance framing — and Step 5 propagation is where a hedged EN sentence becomes an absolute DE/FR/JA one. The June 2026 legal review (`docs/german-legal-review.md`) found seven Abmahnung-grade sentences that all entered the site through refresh and translation passes. "Updated but not risk-checked" is the same failure class as Anti-Pattern #1.
 
+**Refresh integrity check (owner decision 2026-12-11, mandatory for every run that applies Step 0.5; run it right BEFORE the risk-checker).** The risk-checker reads legal and reputational wording only; it does not see what a refresh removed, what it added, or whether added text came from a competitor page. Because the owner does not read the added content, this check is the guard:
+
+```
+npm run check:refresh-integrity -- src/lib/<cluster>/articles/<slug>.ts --base <commit before the run> --competitor <saved-competitor-text-1> --competitor <text-2> --competitor <text-3> --log
+```
+
+- **Removed or replaced text = FAIL.** A competitor-gap refresh only adds sections, rows, FAQ entries and examples; it never removes or rewrites what already ranks. Each removed line is justified in the Step 6 report (for example a risk-checker fix or a verified-wrong fact) or restored.
+- **Copy overlap = FAIL.** During Step 0.5, save each competitor page's text to a scratch file; any 8+ consecutive words shared with added text must be rewritten from primary sources.
+- **Additions log.** `--log` appends every new text line to `docs/seo-tracking/refresh-additions/<slug>.md`, so a page that later drops in position can be inspected for what it gained.
+- Report the result line in Step 6 next to `Risk gate`. Any later text edit re-opens both checks.
+
 #### Risk patterns the independent reviews actually found (2026-11-20)
 
 The table below lists patterns that survived writing and translation passes and were only caught by independent review. Use it as a secondary checklist during the risk-checker run and when reviewing each other's work.
