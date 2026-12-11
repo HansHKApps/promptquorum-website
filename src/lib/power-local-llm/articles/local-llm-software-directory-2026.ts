@@ -67,7 +67,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'For RAG: AnythingLLM (easiest), PrivateGPT (offline-leaning), Open WebUI (built-in RAG inside the chat UI).',
           'For agents: LangChain or CrewAI for multi-step orchestration and autonomous workflows.',
           'For voice/audio: Whisper.cpp + Piper TTS for fully-local speech-to-text and text-to-speech, XTTS v2 for voice cloning.',
-          'For images: Stable Diffusion with ComfyUI or AUTOMATIC1111 WebUI for local image generation with no cloud calls.',
+          'For images: Stable Diffusion with ComfyUI or AUTOMATIC1111 WebUI for local image generation.',
           'For mobile: PocketPal AI on Android, Private LLM or Enchanted on iOS — all run actually-useful 2-4B models on flagship phones.',
           'For notes: Smart Connections in Obsidian or Copilot for Obsidian to add semantic search and LLM chat to your vault.',
         ],
@@ -88,8 +88,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: 'The slide deck below covers: a 9-layer local LLM stack overview (runtimes through specialized plugins); 6-tool comparison tables for runtimes (Ollama/llama.cpp/vLLM/LocalAI/ExLlamaV2/MLX-LM), desktop apps, web UIs, coding assistants, RAG systems, and agent frameworks; a 9-row real-world stacks table (goal, stack, hardware floor); 5-step stack selection guide; and FAQ. Download the PDF as a local LLM software directory reference card.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -257,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-en.svg',
-        imageCaption: 'IDE integrations: Twinny for inline autocomplete in VS Code and JetBrains, Cline for autonomous agent file edits, PearAI and Windsurf for full AI-first IDE environments — all connect to Ollama via the OpenAI-compatible API.',
+        imageCaption: 'IDE integrations: Twinny for inline autocomplete in VS Code, Cline for autonomous agent file edits, PearAI and Windsurf for full AI-first IDE environments — all connect to Ollama via the OpenAI-compatible API.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -311,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '6. Agent Frameworks & Orchestration',
         itemHeadings: true,
         content:
-          '**Agent frameworks turn one-shot LLM calls into multi-step workflows — plan, act, observe, repeat.** LangChain remains the general-purpose default; CrewAI and AutoGen specialise in role-based multi-agent setups; LangGraph is the right pick when state management matters across long-running flows. New entrants like SuperAGI, GPT Engineer, and CAMEL add specialized workflow patterns. All frameworks below run cleanly against a local Ollama backend.',
+          '**Agent frameworks turn one-shot LLM calls into multi-step workflows — plan, act, observe, repeat.** LangChain remains the general-purpose default; CrewAI and AutoGen specialise in role-based multi-agent setups; LangGraph is the right pick when state management matters across long-running flows. GPT Engineer and CAMEL add specialized workflow patterns. All frameworks below run cleanly against a local Ollama backend.',
         columns: ['Tool', 'Link', 'Description', 'License', 'Stars'],
         rows: [
           { 'Tool': '**LangChain**', 'Link': '[langchain.com](https://langchain.com)', 'Description': 'General-purpose LLM application framework', 'License': 'MIT' },
@@ -432,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. Image Generation & Visual AI',
         itemHeadings: true,
         content:
-          '**Image generation and visual AI systems create images, video, and visual content entirely on your own hardware with no cloud calls.** Stable Diffusion is the foundation; ComfyUI and AUTOMATIC1111 WebUI are the most mature UIs; Invoke AI focuses on user experience; Fooocus and StableSwarmUI streamline workflow; ControlNet adds precision control; Real-ESRGAN handles upscaling; AnimateDiff generates video. All run on consumer GPUs with 6-24 GB VRAM.',
+          '**Image generation and visual AI systems create images, video, and visual content entirely on your own hardware.** Stable Diffusion is the foundation; ComfyUI and AUTOMATIC1111 WebUI are the most mature UIs; Invoke AI focuses on user experience; Fooocus and StableSwarmUI streamline workflow; ControlNet adds precision control; Real-ESRGAN handles upscaling; AnimateDiff generates video. All run on consumer GPUs with 6-24 GB VRAM.',
         columns: ['Tool', 'Link', 'Description', 'License', 'Stars'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Description': 'Foundational open-source image generation model', 'License': 'OpenRAIL' },
@@ -500,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Goal': 'Coding', 'Stack': 'Ollama + Cline', 'Hardware floor': '16 GB RAM + GPU recommended' },
           { 'Goal': 'Roleplay / creative', 'Stack': 'KoboldCpp + SillyTavern', 'Hardware floor': '16 GB RAM, GPU recommended' },
           { 'Goal': 'Privacy-first business', 'Stack': 'Ollama + Open WebUI + PrivateGPT', 'Hardware floor': '32 GB RAM + 12 GB VRAM' },
-          { 'Goal': 'Mobile / on-the-go', 'Stack': 'MLC Chat or PocketPal AI', 'Hardware floor': 'iPhone 13+ / Pixel 7+' },
+          { 'Goal': 'Mobile / on-the-go', 'Stack': 'PocketPal AI', 'Hardware floor': 'iPhone 13+ / Pixel 7+' },
           { 'Goal': 'Apple Silicon', 'Stack': 'Ollama (MLX backend) or LM Studio', 'Hardware floor': 'M2/M3/M4/M5 with 16+ GB unified' },
           { 'Goal': 'Multi-user team', 'Stack': 'vLLM + Open WebUI', 'Hardware floor': '32+ GB RAM + multi-GPU' },
           { 'Goal': 'Image generation', 'Stack': 'Stable Diffusion + ComfyUI or Invoke AI', 'Hardware floor': '6+ GB VRAM GPU' },
@@ -540,8 +538,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Yes — most stacks combine 2-4 tools. A common setup: Ollama as the runtime, Open WebUI for chat, AnythingLLM for document chat, and Cline for coding — all four run against the same Ollama instance on a single machine. The "Common Real-World Stacks" table above lists the recipes that work without conflict.',
           },
           {
-            q: 'Which tools work fully offline with no telemetry?',
-            a: 'Ollama, llama.cpp, vLLM, Jan, GPT4All, Open WebUI, AnythingLLM, PrivateGPT, Cline, Aider, KoboldCpp, Llamafile, MLX-LM, and most of the AGPL/MIT-licensed apps in this directory work fully offline once the model is downloaded. LM Studio states it has no telemetry, but its update checks and model search contact its servers; several closed-source tools send background requests, so verify by running a packet capture once after install. Browser-based UIs (Open WebUI, LibreChat) are local-only when configured to use a local backend.',
+            q: 'Which tools can work offline?',
+            a: 'Ollama, llama.cpp, Jan, GPT4All, Open WebUI, AnythingLLM, KoboldCpp, Llamafile and MLX-LM can run a downloaded model without an internet connection when set up with a local backend. That does not mean an app never connects: model downloads, update checks, analytics or optional cloud features may use the network, and defaults differ between apps and versions. Check each app’s privacy settings and documentation, and monitor its network traffic if this matters to you.',
           },
           {
             q: 'Are any of these commercial-licensed (not free for commercial use)?',
@@ -549,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which tools support Apple Silicon (M-series chips) natively?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, MLC Chat, AnythingLLM, and most Electron/Tauri apps run natively on Apple Silicon and use the Metal backend. MLX-LM is Apple-specific and the fastest for large models on M-series. vLLM, TensorRT-LLM, and ExLlamaV2 are NVIDIA-focused and either do not run or run poorly on Apple Silicon — for Apple users, Ollama with the Metal backend is the default.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM, and most Electron/Tauri apps run natively on Apple Silicon and use the Metal backend. MLX-LM is Apple-specific and the fastest for large models on M-series. vLLM, TensorRT-LLM, and ExLlamaV2 are NVIDIA-focused and either do not run or run poorly on Apple Silicon — for Apple users, Ollama with the Metal backend is the default.',
           },
           {
             q: 'Do all these tools support GGUF model format?',
@@ -573,15 +571,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I do image generation locally without cloud calls?',
-            a: 'Yes — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI, and others in the Images & Video category run entirely on local hardware. Stable Diffusion needs 6+ GB VRAM (RTX 3060, RTX 4060, or equivalent); Fooocus and other optimized UIs can run on cards with 4-6 GB. Real-ESRGAN upscales generated images; ControlNet adds spatial control (edges, poses, depth maps); AnimateDiff generates video from text. All run without sending data to external servers.',
+            a: 'Yes — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI, and others in the Images & Video category run entirely on local hardware. Stable Diffusion needs 6+ GB VRAM (RTX 3060, RTX 4060, or equivalent); Fooocus and other optimized UIs can run on cards with 4-6 GB. Real-ESRGAN upscales generated images; ControlNet adds spatial control (edges, poses, depth maps); AnimateDiff generates video from text. Image generation runs on your own hardware. Apps may still connect to the internet to download models, check for updates or offer optional online features, so check each app’s settings.',
           },
           {
             q: 'What local LLM tools work on Android and iOS?',
-            a: 'PocketPal AI, MLC Chat, and AnythingLLM Mobile run on both iOS and Android and are free and open source (MIT or Apache 2.0). Enchanted (free, Apache 2.0), Private LLM (paid), and Locally AI (freemium) cover iPhone and Mac, and Layla (freemium) is Android-only. On a flagship phone, expect usable speed from models in the 2-4B parameter range.',
+            a: 'PocketPal AI and AnythingLLM Mobile run on both iOS and Android and are free and open source (MIT or Apache 2.0). Enchanted (free, Apache 2.0), Private LLM (paid), and Locally AI (freemium) cover iPhone and Mac, and Layla (freemium) is Android-only. On a flagship phone, expect usable speed from models in the 2-4B parameter range.',
           },
           {
             q: 'Which local LLM clients and GUIs are available?',
-            a: 'Desktop chat apps with a graphical interface include LM Studio, Jan, and GPT4All. Open WebUI, LibreChat, and LobeChat run in the browser, and Chatbox is a lightweight cross-platform client. On phones, PocketPal AI and MLC Chat cover iOS and Android. All of them connect to a local runtime such as Ollama or run models themselves; use the platform and license filters in the directory to narrow the list.',
+            a: 'Desktop chat apps with a graphical interface include LM Studio, Jan, and GPT4All. Open WebUI, LibreChat, and LobeChat run in the browser, and Chatbox is a lightweight cross-platform client. On phones, PocketPal AI covers iOS and Android. All of them connect to a local runtime such as Ollama or run models themselves; use the platform and license filters in the directory to narrow the list.',
           },
           {
             q: 'What are the best alternatives to Open WebUI?',
@@ -676,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Für RAG: AnythingLLM (am einfachsten), PrivateGPT (offline-fokussiert), Open WebUI (integriertes RAG in der Chat-Oberfläche).',
           'Für Agenten: LangChain oder CrewAI für mehrstufige Orchestrierung und autonome Workflows.',
           'Für Sprache/Audio: Whisper.cpp + Piper TTS für vollständig lokale Sprache-zu-Text- und Text-zu-Sprache-Verarbeitung, XTTS v2 für Voice-Cloning.',
-          'Für Bilder: Stable Diffusion mit ComfyUI oder AUTOMATIC1111 WebUI für lokale Bildgenerierung ohne Cloud-Aufrufe.',
+          'Für Bilder: Stable Diffusion mit ComfyUI oder AUTOMATIC1111 WebUI für lokale Bildgenerierung.',
           'Für Mobile: PocketPal AI auf Android, Private LLM oder Enchanted auf iOS — alle führen praxistaugliche 2-4B-Modelle auf aktuellen Smartphones aus.',
           'Für Notizen: Smart Connections in Obsidian oder Copilot for Obsidian für semantische Suche und LLM-Chat in Ihrem Vault.',
         ],
@@ -703,8 +701,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Weiterführende Lektüre', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: 'Die Präsentation zeigt: eine 10-Schichten-Übersicht des lokalen LLM-Stacks (von Laufzeitumgebungen bis Bildgeneration); 6-Tool-Vergleichstabellen für Laufzeitumgebungen (Ollama/llama.cpp/vLLM), Desktop-Apps, Web-UIs, IDE-Assistenten, RAG-Systeme und Agenten-Frameworks; eine 10+-Zeilen-Stacks-Tabelle (Ziel, Stack, Hardware-Minimum); eine 5-Schritte-Stack-Auswahlhilfe; sowie FAQ. Als PDF-Referenzkarte für lokale LLM-Software herunterladen.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -714,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Wählen Sie zuerst eine Laufzeitumgebung.** Ollama ist für die meisten Leserinnen und Leser die richtige Standardwahl; llama.cpp ist die grundlegende Engine hinter den meisten anderen Tools; vLLM ist die Produktionsalternative für Multi-User-Setups auf echten GPUs.',
           '**Die meisten Schichten oberhalb der Laufzeitumgebung sind optional.** Eine Desktop-App ODER ein Web-UI reicht für den Chat aus. Fügen Sie eine IDE-Integration nur dann hinzu, wenn Sie Code-Unterstützung wünschen; Terminal-Tools nur dann, wenn Sie CLI-Workflows möchten; ein RAG-System nur dann, wenn Sie mit eigenen Dokumenten chatten möchten; ein Agenten-Framework nur dann, wenn One-Shot-Aufrufe nicht mehr ausreichen; Bildgenerierung nur dann, wenn Sie visuelle Ausgaben benötigen.',
           '**Lizenzen sind relevant für den kommerziellen Einsatz.** MIT und Apache 2.0 dominieren das Ökosystem. AGPL findet sich bei einigen UIs (text-generation-webui, KoboldCpp, SillyTavern) — für den Privatgebrauch unproblematisch, bei kommerziellen Deployments sorgfältig prüfen. Die Spalte „Lizenz" unten benennt jede Lizenz explizit.',
-          '**Multi-Tool-Stacks sind die Norm.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion ist ein Single-Machine-Setup, das Chat, RAG, Coding und Bildgenerierung ohne Kompromisse abdeckt. Die Tabelle „Praktische Einsatz-Stacks" unten nennt die Rezepte, die in 2026 tatsächlich funktionieren.',
+          '**Multi-Tool-Stacks sind die Norm.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion ist ein Single-Machine-Setup, das Chat, RAG, Coding und Bildgenerierung ohne Kompromisse abdeckt. Die Tabelle „Praktische Einsatz-Stacks" unten nennt die Rezepte, die in 2026 tatsächlich funktionieren.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-de.svg',
         imageCaption: 'Die ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien des Verzeichnisses mit ' + TOTAL_TOOL_COUNT + ' gelisteten Projekten.',
@@ -843,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE & Code-Editoren',
         itemHeadings: true,
         content:
-          '**IDE-Integrationen und KI-first Code-Editoren verbinden ein lokales LLM über OpenAI-kompatible APIs mit Ihrem Editor.** Die Wahl hängt vom Arbeitsablauf ab: Autovervollständigung im Editor (Continue.dev, Twinny), autonome Agenten-Edits (Cline, OpenHands) oder vollständige IDE-Umgebungen (PearAI, Windsurf). Alle funktionieren mit jeder Laufzeitumgebung, die das OpenAI Chat Completions-Protokoll unterstützt — Ollama ist 2026 das verbreitetste Backend.',
+          '**IDE-Integrationen und KI-first Code-Editoren verbinden ein lokales LLM über OpenAI-kompatible APIs mit Ihrem Editor.** Die Wahl hängt vom Arbeitsablauf ab: Autovervollständigung im Editor (Twinny), autonome Agenten-Edits (Cline, OpenHands) oder vollständige IDE-Umgebungen (PearAI, Windsurf). Alle funktionieren mit jeder Laufzeitumgebung, die das OpenAI Chat Completions-Protokoll unterstützt — Ollama ist 2026 das verbreitetste Backend.',
         columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz', 'Sterne'],
         rows: [
           { 'Tool': '[**Continue.dev**](/de/power-local-llm/continue-dev-review)', 'Link': '[continue.dev](https://continue.dev)', 'Beschreibung': 'Eingestellt (Hersteller 2026 von Cursor übernommen)', 'Lizenz': 'Apache 2.0' },
@@ -872,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-de.svg',
-        imageCaption: 'IDE-Integrationen: Continue.dev für Inline-Autovervollständigung in VS Code und JetBrains, Cline für autonome Agenten-Dateibearbeitung, PearAI und Windsurf für vollständige KI-first IDE-Umgebungen — alle verbinden sich über die OpenAI-kompatible API mit Ollama.',
+        imageCaption: 'IDE-Integrationen: Twinny für Inline-Autovervollständigung in VS Code, Cline für autonome Agenten-Dateibearbeitung, PearAI und Windsurf für vollständige KI-first IDE-Umgebungen — alle verbinden sich über die OpenAI-kompatible API mit Ollama.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -1046,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. Bildgenerierung & Visuelle KI',
         itemHeadings: true,
         content:
-          '**Bildgenerierungs- und Visuelle-KI-Systeme erstellen Bilder, Video und visuelle Inhalte vollständig auf Ihrer eigenen Hardware, ohne Cloud-Aufrufe.** Stable Diffusion ist die Grundlage; ComfyUI und AUTOMATIC1111 WebUI sind die ausgereiftesten UIs; Invoke AI setzt auf Benutzerfreundlichkeit; Fooocus und StableSwarmUI vereinfachen den Workflow; ControlNet ergänzt präzise Steuerung; Real-ESRGAN übernimmt das Upscaling; AnimateDiff generiert Video. Alle laufen auf Consumer-GPUs mit 6–24 GB VRAM.',
+          '**Bildgenerierungs- und Visuelle-KI-Systeme erstellen Bilder, Video und visuelle Inhalte vollständig auf Ihrer eigenen Hardware.** Stable Diffusion ist die Grundlage; ComfyUI und AUTOMATIC1111 WebUI sind die ausgereiftesten UIs; Invoke AI setzt auf Benutzerfreundlichkeit; Fooocus und StableSwarmUI vereinfachen den Workflow; ControlNet ergänzt präzise Steuerung; Real-ESRGAN übernimmt das Upscaling; AnimateDiff generiert Video. Alle laufen auf Consumer-GPUs mit 6–24 GB VRAM.',
         columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz', 'Sterne'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Beschreibung': 'Grundlegendes Open-Source-Bildgenerierungsmodell', 'Lizenz': 'OpenRAIL' },
@@ -1111,10 +1107,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ziel': 'Einfacher Chat', 'Stack': 'LM Studio standalone', 'Hardware-Mindestanforderung': '16 GB RAM, keine GPU erforderlich' },
           { 'Ziel': 'Bestes Gleichgewicht für Power-User', 'Stack': 'Ollama + Open WebUI', 'Hardware-Mindestanforderung': '16 GB RAM, GPU optional' },
           { 'Ziel': 'Dokumenten-Chat', 'Stack': 'Ollama + AnythingLLM', 'Hardware-Mindestanforderung': '16 GB RAM, GPU optional' },
-          { 'Ziel': 'Coding', 'Stack': 'Ollama + Continue.dev', 'Hardware-Mindestanforderung': '16 GB RAM + GPU empfohlen' },
+          { 'Ziel': 'Coding', 'Stack': 'Ollama + Cline', 'Hardware-Mindestanforderung': '16 GB RAM + GPU empfohlen' },
           { 'Ziel': 'Rollenspiel / Kreatives Schreiben', 'Stack': 'KoboldCpp + SillyTavern', 'Hardware-Mindestanforderung': '16 GB RAM, GPU empfohlen' },
           { 'Ziel': 'Datenschutz-kritischer Einsatz', 'Stack': 'Ollama + Open WebUI + PrivateGPT', 'Hardware-Mindestanforderung': '32 GB RAM + 12 GB VRAM' },
-          { 'Ziel': 'Mobile / Unterwegs', 'Stack': 'MLC Chat oder PocketPal AI', 'Hardware-Mindestanforderung': 'iPhone 13+ / Pixel 7+' },
+          { 'Ziel': 'Mobile / Unterwegs', 'Stack': 'PocketPal AI', 'Hardware-Mindestanforderung': 'iPhone 13+ / Pixel 7+' },
           { 'Ziel': 'Apple Silicon', 'Stack': 'Ollama (MLX-Backend) oder LM Studio', 'Hardware-Mindestanforderung': 'M2/M3/M4/M5 mit 16+ GB Unified Memory' },
           { 'Ziel': 'Multi-User-Team', 'Stack': 'vLLM + Open WebUI', 'Hardware-Mindestanforderung': '32+ GB RAM + mehrere GPUs' },
         ],
@@ -1149,11 +1145,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich mehrere Tools aus dieser Liste gleichzeitig verwenden?',
-            a: 'Ja — die meisten Stacks kombinieren 2–4 Tools. Ein verbreitetes Setup: Ollama als Laufzeitumgebung, Open WebUI für den Chat, AnythingLLM für den Dokumenten-Chat und Continue.dev für das Coding — alle vier laufen gegen dieselbe Ollama-Instanz auf einem einzigen Rechner. Die Tabelle „Praktische Einsatz-Stacks" oben nennt die Rezepte, die konfliktfrei funktionieren.',
+            a: 'Ja — die meisten Stacks kombinieren 2–4 Tools. Ein verbreitetes Setup: Ollama als Laufzeitumgebung, Open WebUI für den Chat, AnythingLLM für den Dokumenten-Chat und Cline für das Coding — alle vier laufen gegen dieselbe Ollama-Instanz auf einem einzigen Rechner. Die Tabelle „Praktische Einsatz-Stacks" oben nennt die Rezepte, die konfliktfrei funktionieren.',
           },
           {
-            q: 'Welche Tools funktionieren vollständig offline ohne Telemetrie?',
-            a: 'Ollama, llama.cpp, vLLM, Jan, GPT4All, Open WebUI, AnythingLLM, PrivateGPT, Continue.dev, Aider, KoboldCpp, Llamafile, MLX-LM und die meisten AGPL/MIT-lizenzierten Apps in diesem Verzeichnis sind nach dem Modell-Download vollständig offline nutzbar. LM Studio gibt an, keine Telemetrie zu nutzen, doch Update-Prüfungen und Modellsuche kontaktieren seine Server; einige proprietäre Tools senden Hintergrundanfragen — überprüfen Sie dies daher durch einen Paketmitschnitt nach der Installation. Browser-basierte UIs (Open WebUI, LibreChat) sind lokal, wenn sie mit einem lokalen Backend konfiguriert sind.',
+            q: 'Welche Tools funktionieren offline?',
+            a: 'Ollama, llama.cpp, Jan, GPT4All, Open WebUI, AnythingLLM, KoboldCpp, Llamafile und MLX-LM können ein heruntergeladenes Modell ohne Internetverbindung ausführen, wenn sie mit einem lokalen Backend eingerichtet sind. Das heißt nicht, dass eine App nie eine Verbindung aufbaut: Modell-Downloads, Update-Prüfungen, Nutzungsstatistiken oder optionale Cloud-Funktionen können das Netzwerk nutzen, und die Voreinstellungen unterscheiden sich je nach App und Version. Prüfen Sie die Datenschutzeinstellungen und die Dokumentation jeder App und kontrollieren Sie bei Bedarf den Netzwerkverkehr.',
           },
           {
             q: 'Sind einige dieser Tools kommerziell lizenziert (nicht frei für kommerzielle Nutzung)?',
@@ -1161,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Tools unterstützen Apple Silicon (M-Serie) nativ?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, MLC Chat, AnythingLLM und die meisten Electron/Tauri-Apps laufen nativ auf Apple Silicon und nutzen das Metal-Backend. MLX-LM ist Apple-spezifisch und auf M-Series-Geräten für große Modelle am schnellsten. vLLM, TensorRT-LLM und ExLlamaV2 sind NVIDIA-fokussiert und laufen auf Apple Silicon entweder nicht oder nur eingeschränkt — für Apple-Nutzer ist Ollama mit Metal-Backend die Standardempfehlung.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM und die meisten Electron/Tauri-Apps laufen nativ auf Apple Silicon und nutzen das Metal-Backend. MLX-LM ist Apple-spezifisch und auf M-Series-Geräten für große Modelle am schnellsten. vLLM, TensorRT-LLM und ExLlamaV2 sind NVIDIA-fokussiert und laufen auf Apple Silicon entweder nicht oder nur eingeschränkt — für Apple-Nutzer ist Ollama mit Metal-Backend die Standardempfehlung.',
           },
           {
             q: 'Unterstützen alle diese Tools das GGUF-Modellformat?',
@@ -1184,8 +1180,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Fortlaufend — einzelne Einträge werden aktualisiert, sobald sich Projekte, Preise, Lizenzen, Plattformen und Hardware-Anforderungen ändern; größere strukturelle Überprüfungen finden vierteljährlich statt. Einzelne Änderungen (ein Projekt wird inaktiv, ein neues Tool gewinnt relevanten Marktanteil, eine Lizenz ändert sich) werden als Patch in den bestehenden Eintrag eingepflegt. Vollständig neue Kategorien oder Schichten warten auf die vierteljährliche Überarbeitung, um die Struktur stabil zu halten.',
           },
           {
-            q: 'Kann ich Bildgenerierung lokal ohne Cloud-Aufrufe durchführen?',
-            a: 'Ja — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI und weitere Tools aus Schicht 10 laufen vollständig auf lokaler Hardware. Stable Diffusion benötigt mindestens 6 GB VRAM (RTX 3060, RTX 4060 oder vergleichbar); Fooocus und andere optimierte UIs laufen bereits auf Karten mit 4–6 GB. Real-ESRGAN vergrößert generierte Bilder; ControlNet ergänzt räumliche Steuerung (Kanten, Posen, Tiefenkarten); AnimateDiff generiert Video aus Text. Alle laufen, ohne Daten an externe Server zu senden.',
+            q: 'Kann ich Bildgenerierung lokal durchführen?',
+            a: 'Ja — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI und weitere Tools aus der Kategorie Bilder & Video laufen vollständig auf lokaler Hardware. Stable Diffusion benötigt mindestens 6 GB VRAM (RTX 3060, RTX 4060 oder vergleichbar); Fooocus und andere optimierte UIs laufen bereits auf Karten mit 4–6 GB. Real-ESRGAN vergrößert generierte Bilder; ControlNet ergänzt räumliche Steuerung (Kanten, Posen, Tiefenkarten); AnimateDiff generiert Video aus Text. Die Bilderzeugung läuft auf Ihrer eigenen Hardware. Apps können sich dennoch mit dem Internet verbinden, um Modelle herunterzuladen, Updates zu prüfen oder optionale Online-Funktionen anzubieten; prüfen Sie daher die Einstellungen jeder App.',
           },
           {
             q: 'Muss ich bei der Verwendung dieser Tools die DSGVO beachten?',
@@ -1197,11 +1193,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche lokalen LLM-Tools laufen auf Android und iOS?',
-            a: 'PocketPal AI, MLC Chat und AnythingLLM Mobile laufen auf iOS und Android und sind kostenlos sowie Open Source (MIT oder Apache 2.0). Enchanted (kostenlos, Apache 2.0), Private LLM (kostenpflichtig) und Locally AI (Freemium) decken iPhone und Mac ab, Layla (Freemium) gibt es nur für Android. Auf einem Flaggschiff-Smartphone sind Modelle mit 2–4 Mrd. Parametern flüssig nutzbar.',
+            a: 'PocketPal AI und AnythingLLM Mobile laufen auf iOS und Android und sind kostenlos sowie Open Source (MIT oder Apache 2.0). Enchanted (kostenlos, Apache 2.0), Private LLM (kostenpflichtig) und Locally AI (Freemium) decken iPhone und Mac ab, Layla (Freemium) gibt es nur für Android. Auf einem Flaggschiff-Smartphone sind Modelle mit 2–4 Mrd. Parametern flüssig nutzbar.',
           },
           {
             q: 'Welche lokalen LLM-Clients und GUIs gibt es?',
-            a: 'Desktop-Chat-Apps mit grafischer Oberfläche sind zum Beispiel LM Studio, Jan und GPT4All. Open WebUI, LibreChat und LobeChat laufen im Browser, Chatbox ist ein schlanker plattformübergreifender Client. Auf dem Smartphone decken PocketPal AI und MLC Chat iOS und Android ab. Alle verbinden sich mit einer lokalen Runtime wie Ollama oder führen Modelle selbst aus; mit den Plattform- und Lizenzfiltern im Verzeichnis lässt sich die Liste eingrenzen.',
+            a: 'Desktop-Chat-Apps mit grafischer Oberfläche sind zum Beispiel LM Studio, Jan und GPT4All. Open WebUI, LibreChat und LobeChat laufen im Browser, Chatbox ist ein schlanker plattformübergreifender Client. Auf dem Smartphone deckt PocketPal AI iOS und Android ab. Alle verbinden sich mit einer lokalen Runtime wie Ollama oder führen Modelle selbst aus; mit den Plattform- und Lizenzfiltern im Verzeichnis lässt sich die Liste eingrenzen.',
           },
           {
             q: 'Was sind die besten Alternativen zu Open WebUI?',
@@ -1294,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pour le RAG : AnythingLLM (le plus simple), PrivateGPT (hors ligne), Open WebUI (RAG intégré dans l\'interface de chat).',
           'Pour les agents : LangChain ou CrewAI pour l\'orchestration multi-étapes et les workflows autonomes.',
           'Pour la voix/audio : Whisper.cpp + Piper TTS pour la reconnaissance et la synthèse vocale entièrement locales, XTTS v2 pour le clonage de voix.',
-          'Pour les images : Stable Diffusion avec ComfyUI ou AUTOMATIC1111 WebUI pour la génération d\'images locale sans appel cloud.',
+          'Pour les images : Stable Diffusion avec ComfyUI ou AUTOMATIC1111 WebUI pour la génération d\'images locale.',
           'Sur mobile : PocketPal AI sur Android, Private LLM ou Enchanted sur iOS — tous exécutent des modèles 2-4B utilisables sur les téléphones haut de gamme.',
           'Pour les notes : Smart Connections dans Obsidian ou Copilot for Obsidian pour ajouter recherche sémantique et chat LLM à votre vault.',
         ],
@@ -1321,8 +1317,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: 'La présentation ci-dessous couvre : un aperçu de la stack LLM locale en 9 couches (des runtimes aux plugins spécialisés) ; des tableaux de comparaison de 6 outils pour les runtimes (Ollama/llama.cpp/vLLM), les apps bureau, les interfaces web, les assistants de codage, les systèmes RAG et les frameworks d\'agents ; un tableau de stacks réels en 9 lignes (objectif, stack, matériel minimum) ; un guide de sélection en 5 étapes ; et une FAQ. Téléchargez le PDF comme carte de référence pour les logiciels LLM locaux.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1332,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Choisissez d\'abord un runtime.** Ollama est la valeur par défaut pour la plupart des utilisateurs ; llama.cpp est le moteur fondateur derrière la plupart des autres outils ; vLLM est le choix de production pour les déploiements multi-utilisateurs sur GPU.',
           '**La plupart des couches au-dessus du runtime sont optionnelles.** Une application bureau OU une interface web suffit pour le chat. Ajoutez une intégration IDE uniquement si vous souhaitez une assistance au code ; des outils terminal uniquement pour des workflows CLI ; un système RAG uniquement pour interroger vos documents ; un framework d\'agents uniquement quand les appels ponctuels ne suffisent plus ; la génération d\'images uniquement si vous avez besoin de sorties visuelles.',
           '**La licence compte pour un usage commercial.** MIT et Apache 2.0 dominent l\'écosystème. AGPL apparaît sur quelques interfaces (text-generation-webui, KoboldCpp, SillyTavern) — acceptable pour un usage personnel, à examiner avec soin pour un déploiement commercial.',
-          '**Les stacks multi-outils sont la norme.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion couvre le chat, le RAG, le codage et la génération d\'images sur une seule machine, sans compromis. Le tableau « Stacks courants en production » ci-dessous liste les recettes qui fonctionnent réellement en 2026.',
+          '**Les stacks multi-outils sont la norme.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion couvre le chat, le RAG, le codage et la génération d\'images sur une seule machine, sans compromis. Le tableau « Stacks courants en production » ci-dessous liste les recettes qui fonctionnent réellement en 2026.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-fr.svg',
         imageCaption: 'Les ' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories de l’annuaire, qui recense ' + TOTAL_TOOL_COUNT + ' projets.',
@@ -1461,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE & éditeurs de code',
         itemHeadings: true,
         content:
-          '**Les intégrations IDE et les éditeurs de code IA-first connectent un LLM local à votre éditeur via des API compatibles OpenAI.** Le choix dépend du workflow : autocomplétion dans l\'éditeur (Continue.dev, Twinny), éditions autonomes par agent (Cline, OpenHands) ou environnements IDE complets (PearAI, Windsurf). Tous fonctionnent avec un runtime supportant le protocole OpenAI Chat Completions — Ollama est le backend le plus courant en 2026.',
+          '**Les intégrations IDE et les éditeurs de code IA-first connectent un LLM local à votre éditeur via des API compatibles OpenAI.** Le choix dépend du workflow : autocomplétion dans l\'éditeur (Twinny), éditions autonomes par agent (Cline, OpenHands) ou environnements IDE complets (PearAI, Windsurf). Tous fonctionnent avec un runtime supportant le protocole OpenAI Chat Completions — Ollama est le backend le plus courant en 2026.',
         columns: ['Tool', 'Link', 'Description', 'Licence', 'Étoiles'],
         rows: [
           { 'Tool': '[**Continue.dev**](/fr/power-local-llm/continue-dev-review)', 'Link': '[continue.dev](https://continue.dev)', 'Description': 'Abandonné (éditeur racheté par Cursor, 2026)', 'Licence': 'Apache 2.0' },
@@ -1490,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-fr.svg',
-        imageCaption: 'Intégrations IDE : Continue.dev pour l\'autocomplétion inline dans VS Code et JetBrains, Cline pour les modifications autonomes par agent, PearAI et Windsurf pour des environnements IDE complets IA-first — tous connectés à Ollama via l\'API compatible OpenAI.',
+        imageCaption: 'Intégrations IDE : Twinny pour l\'autocomplétion inline dans VS Code, Cline pour les modifications autonomes par agent, PearAI et Windsurf pour des environnements IDE complets IA-first — tous connectés à Ollama via l\'API compatible OpenAI.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -1664,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. Génération d\'images & IA visuelle',
         itemHeadings: true,
         content:
-          '**Les systèmes de génération d\'images et d\'IA visuelle créent des images, des vidéos et du contenu visuel entièrement sur votre propre matériel, sans appel cloud.** Stable Diffusion est la base ; ComfyUI et AUTOMATIC1111 WebUI sont les interfaces les plus abouties ; Invoke AI privilégie l\'expérience utilisateur ; Fooocus et StableSwarmUI simplifient le workflow ; ControlNet ajoute un contrôle précis ; Real-ESRGAN gère l\'agrandissement ; AnimateDiff génère de la vidéo. Tous fonctionnent sur des GPU grand public avec 6-24 Go de VRAM.',
+          '**Les systèmes de génération d\'images et d\'IA visuelle créent des images, des vidéos et du contenu visuel entièrement sur votre propre matériel.** Stable Diffusion est la base ; ComfyUI et AUTOMATIC1111 WebUI sont les interfaces les plus abouties ; Invoke AI privilégie l\'expérience utilisateur ; Fooocus et StableSwarmUI simplifient le workflow ; ControlNet ajoute un contrôle précis ; Real-ESRGAN gère l\'agrandissement ; AnimateDiff génère de la vidéo. Tous fonctionnent sur des GPU grand public avec 6-24 Go de VRAM.',
         columns: ['Tool', 'Link', 'Description', 'Licence', 'Étoiles'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Description': 'Modèle fondateur open source de génération d\'images', 'Licence': 'OpenRAIL' },
@@ -1728,10 +1722,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Objectif': 'Chat occasionnel', 'Stack': 'LM Studio standalone', 'Matériel minimum': '16 Go RAM, pas de GPU' },
           { 'Objectif': 'Meilleur équilibre pour utilisateurs avancés', 'Stack': 'Ollama + Open WebUI', 'Matériel minimum': '16 Go RAM, GPU optionnel' },
           { 'Objectif': 'Chat sur documents', 'Stack': 'Ollama + AnythingLLM', 'Matériel minimum': '16 Go RAM, GPU optionnel' },
-          { 'Objectif': 'Codage', 'Stack': 'Ollama + Continue.dev', 'Matériel minimum': '16 Go RAM + GPU recommandé' },
+          { 'Objectif': 'Codage', 'Stack': 'Ollama + Cline', 'Matériel minimum': '16 Go RAM + GPU recommandé' },
           { 'Objectif': 'Jeu de rôle / créatif', 'Stack': 'KoboldCpp + SillyTavern', 'Matériel minimum': '16 Go RAM, GPU recommandé' },
           { 'Objectif': 'Confidentialité professionnelle', 'Stack': 'Ollama + Open WebUI + PrivateGPT', 'Matériel minimum': '32 Go RAM + 12 Go VRAM' },
-          { 'Objectif': 'Mobile / nomade', 'Stack': 'MLC Chat ou PocketPal AI', 'Matériel minimum': 'iPhone 13+ / Pixel 7+' },
+          { 'Objectif': 'Mobile / nomade', 'Stack': 'PocketPal AI', 'Matériel minimum': 'iPhone 13+ / Pixel 7+' },
           { 'Objectif': 'Apple Silicon', 'Stack': 'Ollama (backend MLX) ou LM Studio', 'Matériel minimum': 'M2/M3/M4/M5 avec 16+ Go unifié' },
           { 'Objectif': 'Équipe multi-utilisateurs', 'Stack': 'vLLM + Open WebUI', 'Matériel minimum': '32+ Go RAM + multi-GPU' },
         ],
@@ -1766,11 +1760,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je utiliser plusieurs outils de cette liste simultanément ?',
-            a: 'Oui — la plupart des stacks combinent 2 à 4 outils. Une configuration courante : Ollama comme runtime, Open WebUI pour le chat, AnythingLLM pour le chat sur documents et Continue.dev pour le codage — les quatre s\'appuient sur la même instance Ollama sur une seule machine. Le tableau « Stacks courants en production » liste les recettes qui fonctionnent sans conflit.',
+            a: 'Oui — la plupart des stacks combinent 2 à 4 outils. Une configuration courante : Ollama comme runtime, Open WebUI pour le chat, AnythingLLM pour le chat sur documents et Cline pour le codage — les quatre s\'appuient sur la même instance Ollama sur une seule machine. Le tableau « Stacks courants en production » liste les recettes qui fonctionnent sans conflit.',
           },
           {
-            q: 'Quels outils fonctionnent entièrement hors ligne sans télémétrie ?',
-            a: 'Ollama, llama.cpp, vLLM, Jan, GPT4All, Open WebUI, AnythingLLM, PrivateGPT, Continue.dev, Aider, KoboldCpp, Llamafile, MLX-LM et la plupart des applications sous licence AGPL/MIT fonctionnent entièrement hors ligne une fois le modèle téléchargé. LM Studio indique ne pas utiliser de télémétrie, mais ses vérifications de mise à jour et sa recherche de modèles contactent ses serveurs ; plusieurs outils propriétaires envoient des requêtes en arrière-plan — vérifiez donc avec une capture réseau après l\'installation. Les interfaces web (Open WebUI, LibreChat) sont locales lorsqu\'elles sont configurées avec un backend local.',
+            q: 'Quels outils peuvent fonctionner hors ligne ?',
+            a: 'Ollama, llama.cpp, Jan, GPT4All, Open WebUI, AnythingLLM, KoboldCpp, Llamafile et MLX-LM peuvent exécuter un modèle téléchargé sans connexion internet lorsqu’ils sont configurés avec un backend local. Cela ne signifie pas qu’une application ne se connecte jamais : téléchargement de modèles, recherche de mises à jour, statistiques d’usage ou fonctions cloud facultatives peuvent utiliser le réseau, et les réglages par défaut varient selon l’application et la version. Vérifiez les paramètres de confidentialité et la documentation de chaque application, et surveillez son trafic réseau si c’est important pour vous.',
           },
           {
             q: 'Certains de ces outils sont-ils sous licence commerciale (non libres pour un usage commercial) ?',
@@ -1778,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quels outils supportent Apple Silicon (puces M) nativement ?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, MLC Chat, AnythingLLM et la plupart des applications Electron/Tauri fonctionnent nativement sur Apple Silicon avec le backend Metal. MLX-LM est spécifique à Apple et le plus rapide sur M-series pour les grands modèles. vLLM, TensorRT-LLM et ExLlamaV2 sont centrés NVIDIA et ne fonctionnent pas ou mal sur Apple Silicon — pour les utilisateurs Apple, Ollama avec le backend Metal est la recommandation par défaut.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM et la plupart des applications Electron/Tauri fonctionnent nativement sur Apple Silicon avec le backend Metal. MLX-LM est spécifique à Apple et le plus rapide sur M-series pour les grands modèles. vLLM, TensorRT-LLM et ExLlamaV2 sont centrés NVIDIA et ne fonctionnent pas ou mal sur Apple Silicon — pour les utilisateurs Apple, Ollama avec le backend Metal est la recommandation par défaut.',
           },
           {
             q: 'Tous ces outils supportent-ils le format GGUF ?',
@@ -1801,16 +1795,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'En continu — chaque fiche est mise à jour dès que les projets, les prix, les licences, les plateformes ou les exigences matérielles évoluent, avec des révisions structurelles plus larges chaque trimestre. Les modifications individuelles (un projet devient inactif, un nouvel outil gagne des parts de marché, une licence change) sont intégrées comme correctifs. Les catégories ou couches entièrement nouvelles (comme l\'ajout de la couche génération d\'images en août 2026) sont ajoutées lors des révisions trimestrielles pour maintenir la stabilité de la structure. La section « Sources » liste les index communautaires utilisés pour surveiller l\'écosystème entre les révisions.',
           },
           {
-            q: 'Puis-je faire de la génération d\'images en local, sans appel cloud ?',
-            a: 'Oui — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI et d\'autres outils du niveau 10 fonctionnent entièrement sur votre matériel local. Stable Diffusion nécessite 6+ Go de VRAM (RTX 3060, RTX 4060 ou équivalent) ; Fooocus et d\'autres interfaces optimisées peuvent tourner avec 4-6 Go. Real-ESRGAN agrandit les images générées ; ControlNet ajoute un contrôle spatial (contours, poses, cartes de profondeur) ; AnimateDiff génère de la vidéo à partir de texte. Aucune donnée n\'est envoyée à des serveurs externes.',
+            q: 'Puis-je faire de la génération d\'images en local, ?',
+            a: 'Oui — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI et d\'autres outils de la catégorie Images et vidéo fonctionnent entièrement sur votre matériel local. Stable Diffusion nécessite 6+ Go de VRAM (RTX 3060, RTX 4060 ou équivalent) ; Fooocus et d\'autres interfaces optimisées peuvent tourner avec 4-6 Go. Real-ESRGAN agrandit les images générées ; ControlNet ajoute un contrôle spatial (contours, poses, cartes de profondeur) ; AnimateDiff génère de la vidéo à partir de texte. La génération d’images s’exécute sur votre propre matériel. Les applications peuvent toutefois se connecter à internet pour télécharger des modèles, rechercher des mises à jour ou proposer des fonctions en ligne facultatives : vérifiez leurs réglages.',
           },
           {
             q: 'Quels outils LLM locaux fonctionnent sur Android et iOS ?',
-            a: 'PocketPal AI, MLC Chat et AnythingLLM Mobile fonctionnent sur iOS et Android et sont gratuits et open source (MIT ou Apache 2.0). Enchanted (gratuit, Apache 2.0), Private LLM (payant) et Locally AI (freemium) couvrent iPhone et Mac, et Layla (freemium) est réservé à Android. Sur un smartphone haut de gamme, les modèles de 2 à 4 milliards de paramètres offrent une vitesse correcte.',
+            a: 'PocketPal AI et AnythingLLM Mobile fonctionnent sur iOS et Android et sont gratuits et open source (MIT ou Apache 2.0). Enchanted (gratuit, Apache 2.0), Private LLM (payant) et Locally AI (freemium) couvrent iPhone et Mac, et Layla (freemium) est réservé à Android. Sur un smartphone haut de gamme, les modèles de 2 à 4 milliards de paramètres offrent une vitesse correcte.',
           },
           {
             q: 'Quels clients et interfaces (GUI) LLM locaux existe-t-il ?',
-            a: 'Les apps de chat de bureau avec interface graphique incluent LM Studio, Jan et GPT4All. Open WebUI, LibreChat et LobeChat fonctionnent dans le navigateur, et Chatbox est un client multiplateforme léger. Sur mobile, PocketPal AI et MLC Chat couvrent iOS et Android. Tous se connectent à un runtime local comme Ollama ou exécutent eux-mêmes les modèles ; les filtres de plateforme et de licence du répertoire permettent de restreindre la liste.',
+            a: 'Les apps de chat de bureau avec interface graphique incluent LM Studio, Jan et GPT4All. Open WebUI, LibreChat et LobeChat fonctionnent dans le navigateur, et Chatbox est un client multiplateforme léger. Sur mobile, PocketPal AI couvre iOS et Android. Tous se connectent à un runtime local comme Ollama ou exécutent eux-mêmes les modèles ; les filtres de plateforme et de licence du répertoire permettent de restreindre la liste.',
           },
           {
             q: 'Quelles sont les meilleures alternatives à Open WebUI ?',
@@ -1903,7 +1897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'RAG用：AnythingLLM（最も簡単）、PrivateGPT（オフライン重視）、Open WebUI（チャットUIにRAG内蔵）。',
           'エージェント用：LangChain、CrewAIでマルチステップオーケストレーションと自律ワークフロー。',
           '音声/オーディオ用：Whisper.cpp + Piper TTSで完全ローカルな音声認識と音声合成、XTTS v2でボイスクローニング。',
-          '画像用：Stable Diffusionを ComfyUIまたはAUTOMATIC1111 WebUIと組み合わせ、クラウド呼び出しなしでローカル画像生成。',
+          '画像用：Stable Diffusionを ComfyUIまたはAUTOMATIC1111 WebUIと組み合わせローカル画像生成。',
           'モバイル用：AndroidはPocketPal AI、iOSはPrivate LLMまたはEnchanted — いずれもフラッグシップ機で実用的な2-4Bモデルを動作。',
           'ノート用：ObsidianのSmart ConnectionsやCopilot for Obsidianで、Vaultにセマンティック検索とLLMチャットを追加。',
         ],
@@ -1930,8 +1924,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: '関連資料', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: '以下のスライドデッキでは：ローカルLLMスタックの9層概要（ランタイムから専門プラグインまで）；ランタイム（Ollama/llama.cpp/vLLM）、デスクトップアプリ、Web UI、コーディングアシスタント、RAGシステム、エージェントフレームワークの6ツール比較表；目的・スタック・最低ハードウェアの9行実用スタック表；5ステップのスタック選択ガイド；よくある質問を掲載しています。PDFをローカルLLMソフトウェア参照カードとしてダウンロードしてください。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1941,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**まずランタイムを選ぶ。** Ollamaはほとんどの読者に適したデフォルト。llama.cppは他の多くのツールの基盤エンジン。vLLMはマルチユーザーGPUデプロイの本番向け選択肢です。',
           '**ランタイム上の層はほとんどがオプション。** チャットにはデスクトップアプリまたはWeb UIのどちらか一方で十分です。コード支援が必要な場合のみIDE統合を追加。CLIワークフローが必要な場合のみターミナルツールを追加。自分のドキュメントを参照したい場合のみRAGシステムを追加。ワンショット呼び出しでは足りなくなった場合のみエージェントフレームワークを追加。ビジュアル出力が必要な場合のみ画像生成を追加してください。',
           '**ライセンスは商用利用で重要。** MITとApache 2.0がエコシステムを占めています。AGPLは一部のUI（text-generation-webui、KoboldCpp、SillyTavern）に見られます — 個人利用は問題なし、商用デプロイは要確認。',
-          '**マルチツールスタックが標準的。** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusionは1台のマシンでチャット・RAG・コーディング・画像生成を妥協なくカバーします。下の「実用的なスタック構成」テーブルに実際に機能する組み合わせを掲載しています。',
+          '**マルチツールスタックが標準的。** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusionは1台のマシンでチャット・RAG・コーディング・画像生成を妥協なくカバーします。下の「実用的なスタック構成」テーブルに実際に機能する組み合わせを掲載しています。',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-ja.svg',
         imageCaption: 'ディレクトリの' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリ（掲載' + TOTAL_TOOL_COUNT + 'プロジェクト）。',
@@ -2070,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE & コードエディタ',
         itemHeadings: true,
         content:
-          '**IDE統合とAIファーストのコードエディターは、OpenAI互換APIを介してローカルLLMをエディタに接続します。** 選択はワークフロー次第です：エディタ内自動補完（Continue.dev、Twinny）、自律エージェント編集（Cline、OpenHands）、完全なIDE環境（PearAI、Windsurf）。すべてOpenAI Chat Completionsプロトコルに対応するランタイムで動作します。2026年最も一般的なバックエンドはOllamaです。',
+          '**IDE統合とAIファーストのコードエディターは、OpenAI互換APIを介してローカルLLMをエディタに接続します。** 選択はワークフロー次第です：エディタ内自動補完（Twinny）、自律エージェント編集（Cline、OpenHands）、完全なIDE環境（PearAI、Windsurf）。すべてOpenAI Chat Completionsプロトコルに対応するランタイムで動作します。2026年最も一般的なバックエンドはOllamaです。',
         columns: ['Tool', 'Link', '概要', 'ライセンス', 'スター'],
         rows: [
           { 'Tool': '[**Continue.dev**](/ja/power-local-llm/continue-dev-review)', 'Link': '[continue.dev](https://continue.dev)', '概要': '提供終了(2026年にCursorが開発元を買収)', 'ライセンス': 'Apache 2.0' },
@@ -2099,7 +2091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-ja.svg',
-        imageCaption: 'IDE統合：Continue.devはVS Code・JetBrainsでのインライン自動補完、Clineは自律エージェントによるファイル編集、PearAIとWindsurfは完全なAIファーストIDE環境を提供 — すべてOllamaのOpenAI互換APIで接続。',
+        imageCaption: 'IDE統合：TwinnyはVS Codeでのインライン自動補完、Clineは自律エージェントによるファイル編集、PearAIとWindsurfは完全なAIファーストIDE環境を提供 — すべてOllamaのOpenAI互換APIで接続。',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -2274,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. 画像生成 & ビジュアルAI',
         itemHeadings: true,
         content:
-          '**画像生成・ビジュアルAIシステムは、クラウド呼び出しなしで自分のハードウェアだけで画像・動画・ビジュアルコンテンツを生成します。** Stable Diffusionが基盤です。ComfyUIとAUTOMATIC1111 WebUIが最も成熟したUIです。Invoke AIはユーザー体験を重視しています。FooocusとStableSwarmUIはワークフローを簡略化します。ControlNetは精密な制御を追加します。Real-ESRGANはアップスケーリングを担当します。AnimateDiffは動画を生成します。すべてVRAM 6〜24GBのコンシューマーGPUで動作します。',
+          '**画像生成・ビジュアルAIシステムは自分のハードウェアだけで画像・動画・ビジュアルコンテンツを生成します。** Stable Diffusionが基盤です。ComfyUIとAUTOMATIC1111 WebUIが最も成熟したUIです。Invoke AIはユーザー体験を重視しています。FooocusとStableSwarmUIはワークフローを簡略化します。ControlNetは精密な制御を追加します。Real-ESRGANはアップスケーリングを担当します。AnimateDiffは動画を生成します。すべてVRAM 6〜24GBのコンシューマーGPUで動作します。',
         columns: ['Tool', 'Link', '概要', 'ライセンス', 'スター'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', '概要': '基盤となるオープンソース画像生成モデル', 'ライセンス': 'OpenRAIL' },
@@ -2339,10 +2331,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '目的': 'カジュアルなチャット', 'スタック': 'LM Studio standalone', '最低ハードウェア': '16GB RAM、GPU不要' },
           { '目的': 'パワーユーザーのベストバランス', 'スタック': 'Ollama + Open WebUI', '最低ハードウェア': '16GB RAM、GPU任意' },
           { '目的': 'ドキュメントチャット', 'スタック': 'Ollama + AnythingLLM', '最低ハードウェア': '16GB RAM、GPU任意' },
-          { '目的': 'コーディング', 'スタック': 'Ollama + Continue.dev', '最低ハードウェア': '16GB RAM + GPU推奨' },
+          { '目的': 'コーディング', 'スタック': 'Ollama + Cline', '最低ハードウェア': '16GB RAM + GPU推奨' },
           { '目的': 'ロールプレイ / クリエイティブ', 'スタック': 'KoboldCpp + SillyTavern', '最低ハードウェア': '16GB RAM、GPU推奨' },
           { '目的': 'プライバシー重視業務', 'スタック': 'Ollama + Open WebUI + PrivateGPT', '最低ハードウェア': '32GB RAM + 12GB VRAM' },
-          { '目的': 'モバイル / 外出先', 'スタック': 'MLC Chat または PocketPal AI', '最低ハードウェア': 'iPhone 13+ / Pixel 7+' },
+          { '目的': 'モバイル / 外出先', 'スタック': 'PocketPal AI', '最低ハードウェア': 'iPhone 13+ / Pixel 7+' },
           { '目的': 'Apple Silicon', 'スタック': 'Ollama（MLXバックエンド）またはLM Studio', '最低ハードウェア': 'M2/M3/M4/M5 16GB+統合メモリ' },
           { '目的': 'マルチユーザーチーム', 'スタック': 'vLLM + Open WebUI', '最低ハードウェア': '32GB+ RAM + マルチGPU' },
         ],
@@ -2377,11 +2369,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'このリストから複数のツールを同時に使えますか？',
-            a: 'はい — ほとんどのスタックは2〜4つのツールを組み合わせます。一般的な構成：Ollamaをランタイムに、Open WebUIをチャットに、AnythingLLMをドキュメントチャットに、Continue.devをコーディングに — 4つすべてが1台のマシン上の同じOllamaインスタンスを使います。「実用的なスタック構成」テーブルに競合なく動作する組み合わせを掲載しています。',
+            a: 'はい — ほとんどのスタックは2〜4つのツールを組み合わせます。一般的な構成：Ollamaをランタイムに、Open WebUIをチャットに、AnythingLLMをドキュメントチャットに、Clineをコーディングに — 4つすべてが1台のマシン上の同じOllamaインスタンスを使います。「実用的なスタック構成」テーブルに競合なく動作する組み合わせを掲載しています。',
           },
           {
-            q: 'テレメトリなしで完全オフライン動作するツールはどれですか？',
-            a: 'Ollama、llama.cpp、vLLM、Jan、GPT4All、Open WebUI、AnythingLLM、PrivateGPT、Continue.dev、Aider、KoboldCpp、Llamafile、MLX-LM、およびこのディレクトリのAGPL/MITライセンスのほとんどのアプリは、モデルダウンロード後に完全オフラインで動作します。LM Studioはテレメトリを使用しないと明記していますが、アップデート確認とモデル検索は同社のサーバーに接続します。いくつかのプロプライエタリツールはバックグラウンドで通信を行うため、インストール後にパケットキャプチャで確認してください。ブラウザベースのUI（Open WebUI、LibreChat）はローカルバックエンドで設定された場合のみローカルです。',
+            q: 'オフラインで使えるツールはどれですか？',
+            a: 'Ollama、llama.cpp、Jan、GPT4All、Open WebUI、AnythingLLM、KoboldCpp、Llamafile、MLX-LMは、ローカルバックエンドで設定すれば、ダウンロード済みのモデルをインターネット接続なしで実行できます。ただし、アプリが一切通信しないという意味ではありません。モデルのダウンロード、更新確認、利用状況の分析、任意のクラウド機能で通信する場合があり、初期設定はアプリやバージョンによって異なります。各アプリのプライバシー設定とドキュメントを確認し、必要に応じて通信内容を監視してください。',
           },
           {
             q: '商用ライセンス（商用利用不可）のツールはありますか？',
@@ -2389,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Apple Silicon（Mシリーズ）をネイティブサポートするツールはどれですか？',
-            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、MLC Chat、AnythingLLM、ほとんどのElectron/TauriアプリがApple SiliconでネイティブにMetalバックエンドを使って動作します。MLX-LMはApple専用でMシリーズの大型モデルに最速です。vLLM、TensorRT-LLM、ExLlamaV2はNVIDIA重視でApple Siliconでは動作しないか性能が低いです — Appleユーザーにはメタルバックエンドのollamaがデフォルト推奨です。',
+            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、AnythingLLM、ほとんどのElectron/TauriアプリがApple SiliconでネイティブにMetalバックエンドを使って動作します。MLX-LMはApple専用でMシリーズの大型モデルに最速です。vLLM、TensorRT-LLM、ExLlamaV2はNVIDIA重視でApple Siliconでは動作しないか性能が低いです — Appleユーザーにはメタルバックエンドのollamaがデフォルト推奨です。',
           },
           {
             q: 'これらのツールはすべてGGUFモデル形式をサポートしていますか？',
@@ -2413,15 +2405,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '画像生成をクラウド呼び出しなしでローカルに行えますか？',
-            a: 'はい — Stable Diffusion、ComfyUI、Invoke AI、AUTOMATIC1111 WebUIなど、Tier 10のツールはすべてローカルハードウェア上で完結します。Stable Diffusionには6GB以上のVRAM（RTX 3060、RTX 4060など）が必要です。Fooocusなどの最適化UIは4〜6GBのカードでも動作します。Real-ESRGANは生成画像をアップスケールし、ControlNetは空間的な制御（エッジ・ポーズ・深度マップ）を追加、AnimateDiffはテキストから動画を生成します。すべて外部サーバーへデータを送信せずに動作します。',
+            a: 'はい — Stable Diffusion、ComfyUI、Invoke AI、AUTOMATIC1111 WebUIなど、画像＆動画カテゴリのツールはすべてローカルハードウェア上で完結します。Stable Diffusionには6GB以上のVRAM（RTX 3060、RTX 4060など）が必要です。Fooocusなどの最適化UIは4〜6GBのカードでも動作します。Real-ESRGANは生成画像をアップスケールし、ControlNetは空間的な制御（エッジ・ポーズ・深度マップ）を追加、AnimateDiffはテキストから動画を生成します。画像生成はお使いのハードウェア上で実行されます。ただし、モデルのダウンロード、更新確認、任意のオンライン機能のためにインターネットに接続する場合があるため、各アプリの設定を確認してください。',
           },
           {
             q: 'AndroidとiOSで使えるローカルLLMツールは？',
-            a: 'PocketPal AI、MLC Chat、AnythingLLM MobileはiOSとAndroidの両方で動作し、無料のオープンソース（MITまたはApache 2.0）です。Enchanted（無料、Apache 2.0）、Private LLM（有料）、Locally AI（フリーミアム）はiPhoneとMacに対応し、Layla（フリーミアム）はAndroid専用です。ハイエンドのスマートフォンでは、2〜4Bパラメータ級のモデルが実用的な速度で動きます。',
+            a: 'PocketPal AI、AnythingLLM MobileはiOSとAndroidの両方で動作し、無料のオープンソース（MITまたはApache 2.0）です。Enchanted（無料、Apache 2.0）、Private LLM（有料）、Locally AI（フリーミアム）はiPhoneとMacに対応し、Layla（フリーミアム）はAndroid専用です。ハイエンドのスマートフォンでは、2〜4Bパラメータ級のモデルが実用的な速度で動きます。',
           },
           {
             q: 'ローカルLLMのクライアント（GUI）アプリにはどんなものがありますか？',
-            a: 'グラフィカルなデスクトップ向けチャットアプリには、LM Studio、Jan、GPT4Allがあります。Open WebUI、LibreChat、LobeChatはブラウザで動作し、Chatboxは軽量なクロスプラットフォームクライアントです。スマートフォンでは、PocketPal AIとMLC ChatがiOSとAndroidに対応しています。いずれもOllamaなどのローカルランタイムに接続するか、モデルを自分で実行します。ディレクトリのプラットフォーム・ライセンスフィルターで絞り込めます。',
+            a: 'グラフィカルなデスクトップ向けチャットアプリには、LM Studio、Jan、GPT4Allがあります。Open WebUI、LibreChat、LobeChatはブラウザで動作し、Chatboxは軽量なクロスプラットフォームクライアントです。スマートフォンでは、PocketPal AIがiOSとAndroidに対応しています。いずれもOllamaなどのローカルランタイムに接続するか、モデルを自分で実行します。ディレクトリのプラットフォーム・ライセンスフィルターで絞り込めます。',
           },
           {
             q: 'Open WebUIのおすすめ代替ツールは？',
@@ -2541,8 +2533,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: '#faq' },
       { label: '延伸阅读', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: '以下幻灯片包含：本地LLM技术栈9层概览（从运行时到专业化插件）；运行时（Ollama/llama.cpp/vLLM）、桌面应用、Web界面、编程助手、RAG系统及智能体框架的6工具对比表；包含目标、技术栈与最低硬件配置的9行实用技术栈表；5步技术栈选择指南；以及常见问题。将PDF作为本地LLM软件参考卡下载。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2552,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**优先选择运行时。**Ollama是大多数用户的默认选择；llama.cpp是大多数其他工具底层的核心引擎；vLLM适合在真实GPU上为多用户提供并发推理服务。',
           '**运行时以上的大多数层都是可选的。**聊天只需一个桌面应用或Web界面即可。仅当需要代码辅助时才添加IDE集成；仅当需要CLI工作流时才添加终端工具；仅当需要基于自有文档问答时才添加RAG系统；仅当单次调用不够用时才添加智能体框架；仅当需要视觉输出时才添加图像生成。',
           '**商业使用时许可证至关重要。**MIT和Apache 2.0许可证主导生态系统。少数Web界面（text-generation-webui、KoboldCpp、SillyTavern）采用AGPL——个人使用无碍，商业部署前需仔细评估。下方"许可证"列已明确列出每个项目的许可证。',
-          '**多工具组合技术栈是常态。**Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion在单台机器上即可同时覆盖聊天、RAG、编程和图像生成需求，互不冲突。下方"常见实用技术栈"表格列出了2026年经验证、实际可用的配方。',
+          '**多工具组合技术栈是常态。**Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion在单台机器上即可同时覆盖聊天、RAG、编程和图像生成需求，互不冲突。下方"常见实用技术栈"表格列出了2026年经验证、实际可用的配方。',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-zh.svg',
         imageCaption: '本目录的' + TOTAL_CATEGORY_GROUP_COUNT + '大类别，共收录' + TOTAL_TOOL_COUNT + '个项目。',
@@ -2681,7 +2671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE与代码编辑器',
         itemHeadings: true,
         content:
-          '**IDE集成与AI优先代码编辑器通过OpenAI兼容API将本地LLM接入编辑器。**具体选择取决于工作流：编辑器内自动补全（Continue.dev、Twinny）、自主智能体编辑（Cline、OpenHands），或完整IDE环境（PearAI、Windsurf）。均可与任何支持OpenAI Chat Completions协议的运行时配合使用——Ollama是2026年最常见的后端。',
+          '**IDE集成与AI优先代码编辑器通过OpenAI兼容API将本地LLM接入编辑器。**具体选择取决于工作流：编辑器内自动补全（Twinny）、自主智能体编辑（Cline、OpenHands），或完整IDE环境（PearAI、Windsurf）。均可与任何支持OpenAI Chat Completions协议的运行时配合使用——Ollama是2026年最常见的后端。',
         columns: ['Tool', 'Link', '描述', '许可证', '星标'],
         rows: [
           { 'Tool': '[**Continue.dev**](/zh/power-local-llm/continue-dev-review)', 'Link': '[continue.dev](https://continue.dev)', '描述': '已停止维护(开发商2026年被Cursor收购)', '许可证': 'Apache 2.0' },
@@ -2710,7 +2700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-zh.svg',
-        imageCaption: 'IDE集成对比：Continue.dev用于VS Code和JetBrains行内自动补全，Cline用于自主智能体文件编辑，PearAI和Windsurf提供完整的AI优先IDE环境——均通过OpenAI兼容API连接Ollama。',
+        imageCaption: 'IDE集成对比：Twinny用于VS Code行内自动补全，Cline用于自主智能体文件编辑，PearAI和Windsurf提供完整的AI优先IDE环境——均通过OpenAI兼容API连接Ollama。',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -2885,7 +2875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. 图像生成与视觉AI',
         itemHeadings: true,
         content:
-          '**图像生成与视觉AI系统完全在自有硬件上生成图像、视频等视觉内容，无需任何云端调用。**Stable Diffusion是基础模型；ComfyUI和AUTOMATIC1111 WebUI是最成熟的两款UI；Invoke AI专注于用户体验；Fooocus和StableSwarmUI简化了工作流程；ControlNet增加了精确控制能力；Real-ESRGAN负责图像放大；AnimateDiff用于生成视频。以上工具均可在配备6-24 GB显存的消费级GPU上运行。',
+          '**图像生成与视觉AI系统完全在自有硬件上生成图像、视频等视觉内容。**Stable Diffusion是基础模型；ComfyUI和AUTOMATIC1111 WebUI是最成熟的两款UI；Invoke AI专注于用户体验；Fooocus和StableSwarmUI简化了工作流程；ControlNet增加了精确控制能力；Real-ESRGAN负责图像放大；AnimateDiff用于生成视频。以上工具均可在配备6-24 GB显存的消费级GPU上运行。',
         columns: ['Tool', 'Link', '描述', '许可证', '星标'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', '描述': '基础性开源图像生成模型', '许可证': 'OpenRAIL' },
@@ -2950,10 +2940,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '目标': '日常随意聊天', '技术栈': 'LM Studio单独运行', '最低硬件要求': '16 GB内存，无需GPU' },
           { '目标': '高级用户最佳平衡', '技术栈': 'Ollama + Open WebUI', '最低硬件要求': '16 GB内存，可选GPU' },
           { '目标': '文档问答', '技术栈': 'Ollama + AnythingLLM', '最低硬件要求': '16 GB内存，可选GPU' },
-          { '目标': '编程开发', '技术栈': 'Ollama + Continue.dev', '最低硬件要求': '16 GB内存 + 推荐GPU' },
+          { '目标': '编程开发', '技术栈': 'Ollama + Cline', '最低硬件要求': '16 GB内存 + 推荐GPU' },
           { '目标': '角色扮演/创意写作', '技术栈': 'KoboldCpp + SillyTavern', '最低硬件要求': '16 GB内存，推荐GPU' },
           { '目标': '隐私优先的企业场景', '技术栈': 'Ollama + Open WebUI + PrivateGPT', '最低硬件要求': '32 GB内存 + 12 GB VRAM' },
-          { '目标': '移动/外出使用', '技术栈': 'MLC Chat或PocketPal AI', '最低硬件要求': 'iPhone 13+/Pixel 7+' },
+          { '目标': '移动/外出使用', '技术栈': 'PocketPal AI', '最低硬件要求': 'iPhone 13+/Pixel 7+' },
           { '目标': 'Apple Silicon', '技术栈': 'Ollama（MLX后端）或LM Studio', '最低硬件要求': 'M2/M3/M4/M5，16+ GB统一内存' },
           { '目标': '多用户团队', '技术栈': 'vLLM + Open WebUI', '最低硬件要求': '32+ GB内存 + 多GPU' },
         ],
@@ -2988,11 +2978,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我可以同时使用此列表中的多个工具吗？',
-            a: '可以——大多数技术栈会组合2-4个工具。常见配置：Ollama作为运行时，Open WebUI用于聊天，AnythingLLM用于文档问答，Continue.dev用于编程——这四个工具可在单台机器上同时运行，共享同一个Ollama实例。上方"常见实用技术栈"表格列出了互不冲突的配方。',
+            a: '可以——大多数技术栈会组合2-4个工具。常见配置：Ollama作为运行时，Open WebUI用于聊天，AnythingLLM用于文档问答，Cline用于编程——这四个工具可在单台机器上同时运行，共享同一个Ollama实例。上方"常见实用技术栈"表格列出了互不冲突的配方。',
           },
           {
-            q: '哪些工具支持完全离线使用且无遥测？',
-            a: 'Ollama、llama.cpp、vLLM、Jan、GPT4All、Open WebUI、AnythingLLM、PrivateGPT、Continue.dev、Aider、KoboldCpp、Llamafile、MLX-LM以及本目录中大多数AGPL/MIT许可证应用在模型下载完成后均可完全离线使用。LM Studio声明不含遥测，但其更新检查和模型搜索会连接其服务器；部分闭源工具会在后台发送请求，因此建议安装后运行一次抓包验证。基于本地后端配置的Web界面（Open WebUI、LibreChat）仅在本地运行。',
+            q: '哪些工具可以离线使用？',
+            a: 'Ollama、llama.cpp、Jan、GPT4All、Open WebUI、AnythingLLM、KoboldCpp、Llamafile和MLX-LM在配置本地后端后，可以在没有网络连接的情况下运行已下载的模型。但这并不表示应用从不联网：下载模型、检查更新、使用情况统计或可选的云功能都可能使用网络，默认设置也因应用和版本而异。请查看各应用的隐私设置和文档，如有需要，请监控其网络流量。',
           },
           {
             q: '这些工具中是否有商业许可限制？',
@@ -3000,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '哪些工具原生支持Apple Silicon（M系列芯片）？',
-            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、MLC Chat、AnythingLLM以及大多数Electron/Tauri应用均可原生运行于Apple Silicon并使用Metal后端。MLX-LM专为Apple设计，是M系列芯片上大型模型的最快选择。vLLM、TensorRT-LLM和ExLlamaV2以NVIDIA为主，在Apple Silicon上无法运行或性能欠佳——对于Apple用户，使用Metal后端的Ollama是默认选择。',
+            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、AnythingLLM以及大多数Electron/Tauri应用均可原生运行于Apple Silicon并使用Metal后端。MLX-LM专为Apple设计，是M系列芯片上大型模型的最快选择。vLLM、TensorRT-LLM和ExLlamaV2以NVIDIA为主，在Apple Silicon上无法运行或性能欠佳——对于Apple用户，使用Metal后端的Ollama是默认选择。',
           },
           {
             q: '这些工具都支持GGUF模型格式吗？',
@@ -3024,15 +3014,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我能否在不联网的情况下本地生成图像？',
-            a: '可以——Stable Diffusion、ComfyUI、Invoke AI、AUTOMATIC1111 WebUI以及第10层中的其他工具均完全运行在本地硬件上。Stable Diffusion需要6 GB以上显存（RTX 3060、RTX 4060或同等级别）；Fooocus等优化后的UI可在4-6 GB显存的显卡上运行。Real-ESRGAN用于放大生成的图像；ControlNet提供空间控制（边缘、姿态、深度图）；AnimateDiff可根据文本生成视频。以上工具均无需向外部服务器发送任何数据。',
+            a: '可以——Stable Diffusion、ComfyUI、Invoke AI、AUTOMATIC1111 WebUI以及“图像与视频”类别中的其他工具均完全运行在本地硬件上。Stable Diffusion需要6 GB以上显存（RTX 3060、RTX 4060或同等级别）；Fooocus等优化后的UI可在4-6 GB显存的显卡上运行。Real-ESRGAN用于放大生成的图像；ControlNet提供空间控制（边缘、姿态、深度图）；AnimateDiff可根据文本生成视频。图像生成在您自己的硬件上运行。不过应用仍可能联网下载模型、检查更新或提供可选的在线功能，请检查各应用的设置。',
           },
           {
             q: '哪些本地LLM工具可以在Android和iOS上运行？',
-            a: 'PocketPal AI、MLC Chat和AnythingLLM Mobile同时支持iOS和Android，均为免费开源（MIT或Apache 2.0）。Enchanted（免费，Apache 2.0）、Private LLM（付费）和Locally AI（免费增值）支持iPhone和Mac，Layla（免费增值）仅支持Android。在旗舰手机上，2–4B参数的模型可以达到可用的速度。',
+            a: 'PocketPal AI和AnythingLLM Mobile同时支持iOS和Android，均为免费开源（MIT或Apache 2.0）。Enchanted（免费，Apache 2.0）、Private LLM（付费）和Locally AI（免费增值）支持iPhone和Mac，Layla（免费增值）仅支持Android。在旗舰手机上，2–4B参数的模型可以达到可用的速度。',
           },
           {
             q: '有哪些本地LLM客户端和图形界面（GUI）应用？',
-            a: '带图形界面的桌面聊天应用有LM Studio、Jan和GPT4All。Open WebUI、LibreChat和LobeChat在浏览器中运行，Chatbox是轻量级跨平台客户端。手机端，PocketPal AI和MLC Chat同时支持iOS和Android。它们要么连接Ollama等本地运行时，要么自行运行模型；可用目录中的平台和许可证筛选缩小范围。',
+            a: '带图形界面的桌面聊天应用有LM Studio、Jan和GPT4All。Open WebUI、LibreChat和LobeChat在浏览器中运行，Chatbox是轻量级跨平台客户端。手机端，PocketPal AI同时支持iOS和Android。它们要么连接Ollama等本地运行时，要么自行运行模型；可用目录中的平台和许可证筛选缩小范围。',
           },
           {
             q: 'Open WebUI有哪些好用的替代品？',
@@ -3125,7 +3115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para RAG: AnythingLLM (el más fácil), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro de la interfaz de chat).',
           'Para agentes: LangChain o CrewAI para orquestación de varios pasos y flujos de trabajo autónomos.',
           'Para voz/audio: Whisper.cpp + Piper TTS para conversión de voz a texto y texto a voz totalmente local, XTTS v2 para clonación de voz.',
-          'Para imágenes: Stable Diffusion con ComfyUI o AUTOMATIC1111 WebUI para generación de imágenes local sin llamadas a la nube.',
+          'Para imágenes: Stable Diffusion con ComfyUI o AUTOMATIC1111 WebUI para generación de imágenes local.',
           'Para móvil: PocketPal AI en Android, Private LLM o Enchanted en iOS — todos ejecutan modelos 2-4B realmente útiles en teléfonos de gama alta.',
           'Para notas: Smart Connections en Obsidian o Copilot for Obsidian para añadir búsqueda semántica y chat LLM a tu vault.',
         ],
@@ -3152,8 +3142,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: 'La presentación a continuación cubre: una visión general del stack LLM local en 9 capas (desde runtimes hasta plugins especializados); tablas de comparación de 6 herramientas para runtimes (Ollama/llama.cpp/vLLM/LocalAI/ExLlamaV2/MLX-LM), apps de escritorio, interfaces web, asistentes de código, sistemas RAG y frameworks de agentes; una tabla de stacks del mundo real de 9 filas (objetivo, stack, hardware mínimo); una guía de selección de stack en 5 pasos; y FAQ. Descarga el PDF como tarjeta de referencia del directorio de software LLM local.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3163,7 +3151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Elige primero un runtime.** Ollama es la opción predeterminada adecuada para la mayoría de los lectores; llama.cpp es el motor fundamental detrás de la mayoría de las otras herramientas; vLLM es la opción de producción para despliegues multiusuario en GPU real.',
           '**La mayoría de las capas por encima del runtime son opcionales.** Una app de escritorio O una interfaz web es suficiente para el chat. Agrega una integración IDE solo cuando quieras asistencia de código; herramientas de terminal solo cuando quieras workflows CLI; un sistema RAG solo cuando quieras chatear con tus propios documentos; un framework de agentes solo cuando las llamadas de un solo paso dejen de ser suficientes; generación de imágenes solo cuando necesites salida visual.',
           '**La licencia importa para el uso comercial.** MIT y Apache 2.0 dominan el ecosistema. AGPL aparece en algunas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfecto para uso personal, más deliberado para despliegues comerciales. La columna "Licencia" a continuación nombra cada una explícitamente.',
-          '**Los stacks multiherramienta son la norma.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion es una configuración de una sola máquina que cubre chat, RAG, código y generación de imágenes sin compromiso. La tabla "Stacks comunes en producción" a continuación nombra las recetas que realmente funcionan en 2026.',
+          '**Los stacks multiherramienta son la norma.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion es una configuración de una sola máquina que cubre chat, RAG, código y generación de imágenes sin compromiso. La tabla "Stacks comunes en producción" a continuación nombra las recetas que realmente funcionan en 2026.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-es.svg',
         imageCaption: 'Las ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías del directorio, con ' + TOTAL_TOOL_COUNT + ' proyectos listados.',
@@ -3292,7 +3280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE y editores de código',
         itemHeadings: true,
         content:
-          '**Las integraciones IDE y los editores de código con IA nativa conectan un LLM local a tu editor mediante APIs compatibles con OpenAI.** La elección depende del flujo de trabajo: autocompletado en el editor (Continue.dev, Twinny), ediciones de agente autónomo (Cline, OpenHands) o entornos IDE completos (PearAI, Windsurf). Todos funcionan con cualquier runtime que soporte el protocolo OpenAI Chat Completions — Ollama es el backend más común en 2026.',
+          '**Las integraciones IDE y los editores de código con IA nativa conectan un LLM local a tu editor mediante APIs compatibles con OpenAI.** La elección depende del flujo de trabajo: autocompletado en el editor (Twinny), ediciones de agente autónomo (Cline, OpenHands) o entornos IDE completos (PearAI, Windsurf). Todos funcionan con cualquier runtime que soporte el protocolo OpenAI Chat Completions — Ollama es el backend más común en 2026.',
         columns: ['Tool', 'Link', 'Descripción', 'Licencia', 'Estrellas'],
         rows: [
           { 'Tool': '[**Continue.dev**](/es/power-local-llm/continue-dev-review)', 'Link': '[continue.dev](https://continue.dev)', 'Descripción': 'Descontinuado (Cursor adquirió al fabricante, 2026)', 'Licencia': 'Apache 2.0' },
@@ -3321,7 +3309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-es.svg',
-        imageCaption: 'Integraciones IDE: Continue.dev para autocompletado inline en VS Code y JetBrains, Cline para ediciones autónomas de agente, PearAI y Windsurf para entornos IDE completos centrados en IA — todos se conectan a Ollama mediante la API compatible con OpenAI.',
+        imageCaption: 'Integraciones IDE: Twinny para autocompletado inline en VS Code, Cline para ediciones autónomas de agente, PearAI y Windsurf para entornos IDE completos centrados en IA — todos se conectan a Ollama mediante la API compatible con OpenAI.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -3496,7 +3484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. Generación de imágenes e IA visual',
         itemHeadings: true,
         content:
-          '**Los sistemas de generación de imágenes e IA visual crean imágenes, video y contenido visual enteramente en tu propio hardware sin llamadas a la nube.** Stable Diffusion es la base; ComfyUI y AUTOMATIC1111 WebUI son las interfaces más maduras; Invoke AI se centra en la experiencia de usuario; Fooocus y StableSwarmUI simplifican el flujo de trabajo; ControlNet añade control de precisión; Real-ESRGAN se encarga del escalado; AnimateDiff genera video. Todos funcionan en GPUs de consumo con 6-24 GB VRAM.',
+          '**Los sistemas de generación de imágenes e IA visual crean imágenes, video y contenido visual enteramente en tu propio hardware.** Stable Diffusion es la base; ComfyUI y AUTOMATIC1111 WebUI son las interfaces más maduras; Invoke AI se centra en la experiencia de usuario; Fooocus y StableSwarmUI simplifican el flujo de trabajo; ControlNet añade control de precisión; Real-ESRGAN se encarga del escalado; AnimateDiff genera video. Todos funcionan en GPUs de consumo con 6-24 GB VRAM.',
         columns: ['Tool', 'Link', 'Descripción', 'Licencia', 'Estrellas'],
         rows: [
           { 'Tool': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Descripción': 'Modelo fundacional open-source de generación de imágenes', 'Licencia': 'OpenRAIL' },
@@ -3561,10 +3549,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Objetivo': 'Chat casual', 'Stack': 'LM Studio standalone', 'Hardware mínimo': '16 GB RAM, sin GPU' },
           { 'Objetivo': 'Mejor equilibrio para usuarios avanzados', 'Stack': 'Ollama + Open WebUI', 'Hardware mínimo': '16 GB RAM, GPU opcional' },
           { 'Objetivo': 'Chat de documentos', 'Stack': 'Ollama + AnythingLLM', 'Hardware mínimo': '16 GB RAM, GPU opcional' },
-          { 'Objetivo': 'Código', 'Stack': 'Ollama + Continue.dev', 'Hardware mínimo': '16 GB RAM + GPU recomendada' },
+          { 'Objetivo': 'Código', 'Stack': 'Ollama + Cline', 'Hardware mínimo': '16 GB RAM + GPU recomendada' },
           { 'Objetivo': 'Juego de rol / creativo', 'Stack': 'KoboldCpp + SillyTavern', 'Hardware mínimo': '16 GB RAM, GPU recomendada' },
           { 'Objetivo': 'Empresa con privacidad ante todo', 'Stack': 'Ollama + Open WebUI + PrivateGPT', 'Hardware mínimo': '32 GB RAM + 12 GB VRAM' },
-          { 'Objetivo': 'Móvil / en movimiento', 'Stack': 'MLC Chat o PocketPal AI', 'Hardware mínimo': 'iPhone 13+ / Pixel 7+' },
+          { 'Objetivo': 'Móvil / en movimiento', 'Stack': 'PocketPal AI', 'Hardware mínimo': 'iPhone 13+ / Pixel 7+' },
           { 'Objetivo': 'Apple Silicon', 'Stack': 'Ollama (backend MLX) o LM Studio', 'Hardware mínimo': 'M2/M3/M4/M5 con 16+ GB unificada' },
           { 'Objetivo': 'Equipo multiusuario', 'Stack': 'vLLM + Open WebUI', 'Hardware mínimo': '32+ GB RAM + multi-GPU' },
         ],
@@ -3599,11 +3587,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar varias herramientas de esta lista al mismo tiempo?',
-            a: 'Sí — la mayoría de los stacks combinan 2-4 herramientas. Una configuración común: Ollama como runtime, Open WebUI para chat, AnythingLLM para chat de documentos y Continue.dev para código — las cuatro funcionan con la misma instancia de Ollama en una sola máquina. La tabla "Stacks comunes en producción" arriba lista las recetas que funcionan sin conflicto.',
+            a: 'Sí — la mayoría de los stacks combinan 2-4 herramientas. Una configuración común: Ollama como runtime, Open WebUI para chat, AnythingLLM para chat de documentos y Cline para código — las cuatro funcionan con la misma instancia de Ollama en una sola máquina. La tabla "Stacks comunes en producción" arriba lista las recetas que funcionan sin conflicto.',
           },
           {
-            q: '¿Qué herramientas funcionan completamente offline sin telemetría?',
-            a: 'Ollama, llama.cpp, vLLM, Jan, GPT4All, Open WebUI, AnythingLLM, PrivateGPT, Continue.dev, Aider, KoboldCpp, Llamafile, MLX-LM y la mayoría de las apps con licencia AGPL/MIT de este directorio funcionan completamente offline una vez descargado el modelo. LM Studio indica que no tiene telemetría, pero sus comprobaciones de actualizaciones y la búsqueda de modelos contactan con sus servidores; varias herramientas de código cerrado envían solicitudes en segundo plano, así que verifica con una captura de paquetes una vez después de instalar. Las interfaces web (Open WebUI, LibreChat) son solo locales cuando se configuran para usar un backend local.',
+            q: '¿Qué herramientas pueden funcionar sin conexión?',
+            a: 'Ollama, llama.cpp, Jan, GPT4All, Open WebUI, AnythingLLM, KoboldCpp, Llamafile y MLX-LM pueden ejecutar un modelo ya descargado sin conexión a internet cuando se configuran con un backend local. Eso no significa que una app nunca se conecte: la descarga de modelos, la búsqueda de actualizaciones, las estadísticas de uso o las funciones opcionales en la nube pueden usar la red, y los ajustes predeterminados varían según la app y la versión. Revisa la configuración de privacidad y la documentación de cada app, y vigila su tráfico de red si te importa.',
           },
           {
             q: '¿Alguna de estas herramientas tiene licencia comercial (no gratuita para uso comercial)?',
@@ -3611,7 +3599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué herramientas soportan Apple Silicon (chips de la serie M) de forma nativa?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, MLC Chat, AnythingLLM y la mayoría de las apps Electron/Tauri funcionan de forma nativa en Apple Silicon y usan el backend Metal. MLX-LM es específico de Apple y el más rápido para modelos grandes en chips M-series. vLLM, TensorRT-LLM y ExLlamaV2 están centrados en NVIDIA y no funcionan o funcionan mal en Apple Silicon — para usuarios de Apple, Ollama con el backend Metal es la opción por defecto.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM y la mayoría de las apps Electron/Tauri funcionan de forma nativa en Apple Silicon y usan el backend Metal. MLX-LM es específico de Apple y el más rápido para modelos grandes en chips M-series. vLLM, TensorRT-LLM y ExLlamaV2 están centrados en NVIDIA y no funcionan o funcionan mal en Apple Silicon — para usuarios de Apple, Ollama con el backend Metal es la opción por defecto.',
           },
           {
             q: '¿Todas estas herramientas soportan el formato de modelo GGUF?',
@@ -3634,16 +3622,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'De forma continua: las entradas individuales se actualizan cuando cambian los proyectos, los precios, las licencias, las plataformas o los requisitos de hardware, con revisiones estructurales más amplias cada trimestre. Los cambios individuales (un proyecto queda inactivo, una nueva herramienta gana cuota significativa, una licencia cambia) se aplican como parches a la entrada existente. Las categorías o capas completamente nuevas esperan a la revisión trimestral para mantener estable la estructura. La sección "Fuentes" arriba lista los índices comunitarios utilizados para monitorear lo que el ecosistema está haciendo entre revisiones.',
           },
           {
-            q: '¿Puedo generar imágenes localmente sin llamadas a la nube?',
-            a: 'Sí — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI y otras herramientas del Nivel 10 funcionan completamente en hardware local. Stable Diffusion necesita 6+ GB VRAM (RTX 3060, RTX 4060 o equivalente); Fooocus y otras interfaces optimizadas pueden funcionar con tarjetas de 4-6 GB. Real-ESRGAN amplía las imágenes generadas; ControlNet añade control espacial (bordes, poses, mapas de profundidad); AnimateDiff genera video a partir de texto. Todas funcionan sin enviar datos a servidores externos.',
+            q: '¿Puedo generar imágenes localmente?',
+            a: 'Sí — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI y otras herramientas de la categoría Imágenes y vídeo funcionan completamente en hardware local. Stable Diffusion necesita 6+ GB VRAM (RTX 3060, RTX 4060 o equivalente); Fooocus y otras interfaces optimizadas pueden funcionar con tarjetas de 4-6 GB. Real-ESRGAN amplía las imágenes generadas; ControlNet añade control espacial (bordes, poses, mapas de profundidad); AnimateDiff genera video a partir de texto. La generación de imágenes se ejecuta en tu propio hardware. Aun así, las apps pueden conectarse a internet para descargar modelos, buscar actualizaciones u ofrecer funciones en línea opcionales; revisa los ajustes de cada una.',
           },
           {
             q: '¿Qué herramientas de LLM local funcionan en Android y iOS?',
-            a: 'PocketPal AI, MLC Chat y AnythingLLM Mobile funcionan en iOS y Android y son gratuitas y de código abierto (MIT o Apache 2.0). Enchanted (gratuita, Apache 2.0), Private LLM (de pago) y Locally AI (freemium) cubren iPhone y Mac, y Layla (freemium) es solo para Android. En un móvil de gama alta, los modelos de 2 a 4 mil millones de parámetros ofrecen una velocidad aceptable.',
+            a: 'PocketPal AI y AnythingLLM Mobile funcionan en iOS y Android y son gratuitas y de código abierto (MIT o Apache 2.0). Enchanted (gratuita, Apache 2.0), Private LLM (de pago) y Locally AI (freemium) cubren iPhone y Mac, y Layla (freemium) es solo para Android. En un móvil de gama alta, los modelos de 2 a 4 mil millones de parámetros ofrecen una velocidad aceptable.',
           },
           {
             q: '¿Qué clientes y GUI de LLM local existen?',
-            a: 'Las apps de chat de escritorio con interfaz gráfica incluyen LM Studio, Jan y GPT4All. Open WebUI, LibreChat y LobeChat funcionan en el navegador, y Chatbox es un cliente multiplataforma ligero. En el móvil, PocketPal AI y MLC Chat cubren iOS y Android. Todos se conectan a un runtime local como Ollama o ejecutan los modelos por sí mismos; usa los filtros de plataforma y licencia del directorio para acotar la lista.',
+            a: 'Las apps de chat de escritorio con interfaz gráfica incluyen LM Studio, Jan y GPT4All. Open WebUI, LibreChat y LobeChat funcionan en el navegador, y Chatbox es un cliente multiplataforma ligero. En el móvil, PocketPal AI cubre iOS y Android. Todos se conectan a un runtime local como Ollama o ejecutan los modelos por sí mismos; usa los filtros de plataforma y licencia del directorio para acotar la lista.',
           },
           {
             q: '¿Cuáles son las mejores alternativas a Open WebUI?',
@@ -3750,7 +3738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para RAG: AnythingLLM (o mais fácil), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro da interface de chat).',
           'Para agentes: LangChain ou CrewAI para orquestração multietapas e fluxos de trabalho autônomos.',
           'Para voz/áudio: Whisper.cpp + Piper TTS para reconhecimento de voz e síntese de voz totalmente locais, XTTS v2 para clonagem de voz.',
-          'Para imagens: Stable Diffusion com ComfyUI ou AUTOMATIC1111 WebUI para geração de imagens local sem chamadas à nuvem.',
+          'Para imagens: Stable Diffusion com ComfyUI ou AUTOMATIC1111 WebUI para geração de imagens local.',
           'Para mobile: PocketPal AI no Android, Private LLM ou Enchanted no iOS — todos executam modelos 2–4B realmente úteis em telefones de alta gama.',
           'Para notas: Smart Connections no Obsidian ou Copilot for Obsidian para adicionar busca semântica e chat LLM ao seu vault.',
         ],
@@ -3777,8 +3765,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: 'A apresentação cobre: uma visão geral do stack LLM local em 9 camadas (de runtimes a plugins especializados); tabelas de comparação de 6 ferramentas para runtimes (Ollama/llama.cpp/vLLM/LocalAI/ExLlamaV2/MLX-LM), apps de desktop, interfaces web, assistentes de código, sistemas RAG e frameworks de agentes; uma tabela de stacks do mundo real de 9 linhas (objetivo, stack, hardware mínimo); um guia de seleção de stack em 5 passos; e FAQ. Baixe o PDF como cartão de referência do diretório de software LLM local.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3788,7 +3774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Escolha primeiro um runtime.** Ollama é a opção padrão adequada para a maioria dos leitores; llama.cpp é o motor fundamental por trás da maioria das outras ferramentas; vLLM é a opção de produção para implantações multiusuário em GPU real.',
           '**A maioria das camadas acima do runtime são opcionais.** Um app de desktop OU uma interface web é suficiente para o chat. Adicione uma integração IDE apenas quando quiser assistência de código; ferramentas de terminal apenas quando quiser fluxos de trabalho CLI; um sistema RAG apenas quando quiser conversar com seus próprios documentos; um framework de agentes apenas quando as chamadas de uma única etapa deixarem de ser suficientes; geração de imagens apenas quando precisar de saída visual.',
           '**A licença importa para uso comercial.** MIT e Apache 2.0 dominam o ecossistema. AGPL aparece em algumas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfeito para uso pessoal, mais deliberado para implantações comerciais.',
-          '**Os stacks de múltiplas ferramentas são a norma.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion é uma configuração de uma única máquina que cobre chat, RAG, código e geração de imagens sem compromisso.',
+          '**Os stacks de múltiplas ferramentas são a norma.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion é uma configuração de uma única máquina que cobre chat, RAG, código e geração de imagens sem compromisso.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-pt.svg',
         imageCaption: 'As ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias do diretório, com ' + TOTAL_TOOL_COUNT + ' projetos listados.',
@@ -3917,7 +3903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE e editores de código',
         itemHeadings: true,
         content:
-          '**As integrações IDE e os editores de código com IA conectam um LLM local ao seu editor via APIs compatíveis com OpenAI.** A escolha depende do fluxo de trabalho: autocompletar no editor (Continue.dev, Twinny), edições de agente autônomo (Cline, OpenHands) ou ambientes IDE completos (PearAI, Windsurf). Todos funcionam com qualquer runtime que fale o protocolo OpenAI Chat Completions — o Ollama é o backend mais comum em 2026.',
+          '**As integrações IDE e os editores de código com IA conectam um LLM local ao seu editor via APIs compatíveis com OpenAI.** A escolha depende do fluxo de trabalho: autocompletar no editor (Twinny), edições de agente autônomo (Cline, OpenHands) ou ambientes IDE completos (PearAI, Windsurf). Todos funcionam com qualquer runtime que fale o protocolo OpenAI Chat Completions — o Ollama é o backend mais comum em 2026.',
         columns: ['Ferramenta', 'Link', 'Descrição', 'Licença', 'Estrelas'],
         rows: [
           { 'Ferramenta': '[**Continue.dev**](/pt/power-local-llm/continue-dev-review)', 'Link': '[continue.dev](https://continue.dev)', 'Descrição': 'Descontinuado (a Cursor adquiriu a fabricante, 2026)', 'Licença': 'Apache 2.0' },
@@ -3946,7 +3932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-es.svg',
-        imageCaption: 'Integrações IDE: Continue.dev para autocompletar inline no VS Code e JetBrains, Cline para edições autônomas de agente, PearAI e Windsurf para ambientes IDE completos focados em IA — todos se conectam ao Ollama via API compatível com OpenAI.',
+        imageCaption: 'Integrações IDE: Twinny para autocompletar inline no VS Code, Cline para edições autônomas de agente, PearAI e Windsurf para ambientes IDE completos focados em IA — todos se conectam ao Ollama via API compatível com OpenAI.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -4121,7 +4107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. Geração de imagens e IA visual',
         itemHeadings: true,
         content:
-          '**Os sistemas de geração de imagens e IA visual criam imagens, vídeos e conteúdo visual inteiramente no seu próprio hardware, sem chamadas à nuvem.** O Stable Diffusion é a base; ComfyUI e AUTOMATIC1111 WebUI são as interfaces mais maduras; Invoke AI foca na experiência do usuário; Fooocus e StableSwarmUI simplificam o fluxo de trabalho; ControlNet adiciona controle de precisão; Real-ESRGAN cuida do upscaling; AnimateDiff gera vídeo. Todos rodam em GPUs de consumo com 6–24 GB de VRAM.',
+          '**Os sistemas de geração de imagens e IA visual criam imagens, vídeos e conteúdo visual inteiramente no seu próprio hardware.** O Stable Diffusion é a base; ComfyUI e AUTOMATIC1111 WebUI são as interfaces mais maduras; Invoke AI foca na experiência do usuário; Fooocus e StableSwarmUI simplificam o fluxo de trabalho; ControlNet adiciona controle de precisão; Real-ESRGAN cuida do upscaling; AnimateDiff gera vídeo. Todos rodam em GPUs de consumo com 6–24 GB de VRAM.',
         columns: ['Ferramenta', 'Link', 'Descrição', 'Licença', 'Estrelas'],
         rows: [
           { 'Ferramenta': '**Stable Diffusion**', 'Link': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'Descrição': 'Modelo fundacional open-source de geração de imagens', 'Licença': 'OpenRAIL' },
@@ -4186,10 +4172,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Objetivo': 'Chat casual', 'Stack': 'LM Studio standalone', 'Hardware mínimo': '16 GB RAM, sem GPU' },
           { 'Objetivo': 'Melhor equilíbrio para usuários avançados', 'Stack': 'Ollama + Open WebUI', 'Hardware mínimo': '16 GB RAM, GPU opcional' },
           { 'Objetivo': 'Chat de documentos', 'Stack': 'Ollama + AnythingLLM', 'Hardware mínimo': '16 GB RAM, GPU opcional' },
-          { 'Objetivo': 'Código', 'Stack': 'Ollama + Continue.dev', 'Hardware mínimo': '16 GB RAM + GPU recomendada' },
+          { 'Objetivo': 'Código', 'Stack': 'Ollama + Cline', 'Hardware mínimo': '16 GB RAM + GPU recomendada' },
           { 'Objetivo': 'Roleplay / criativo', 'Stack': 'KoboldCpp + SillyTavern', 'Hardware mínimo': '16 GB RAM, GPU recomendada' },
           { 'Objetivo': 'Empresa com privacidade em primeiro lugar', 'Stack': 'Ollama + Open WebUI + PrivateGPT', 'Hardware mínimo': '32 GB RAM + 12 GB VRAM' },
-          { 'Objetivo': 'Mobile / em movimento', 'Stack': 'MLC Chat ou PocketPal AI', 'Hardware mínimo': 'iPhone 13+ / Pixel 7+' },
+          { 'Objetivo': 'Mobile / em movimento', 'Stack': 'PocketPal AI', 'Hardware mínimo': 'iPhone 13+ / Pixel 7+' },
           { 'Objetivo': 'Apple Silicon', 'Stack': 'Ollama (backend MLX) ou LM Studio', 'Hardware mínimo': 'M2/M3/M4/M5 com 16+ GB unificada' },
           { 'Objetivo': 'Equipe multiusuário', 'Stack': 'vLLM + Open WebUI', 'Hardware mínimo': '32+ GB RAM + multi-GPU' },
         ],
@@ -4224,11 +4210,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usar várias ferramentas desta lista ao mesmo tempo?',
-            a: 'Sim — a maioria dos stacks combina 2–4 ferramentas. Uma configuração comum: Ollama como runtime, Open WebUI para chat, AnythingLLM para chat de documentos e Continue.dev para código — as quatro funcionam com a mesma instância do Ollama em uma única máquina. A tabela "Stacks comuns em produção" acima lista as receitas que funcionam sem conflito.',
+            a: 'Sim — a maioria dos stacks combina 2–4 ferramentas. Uma configuração comum: Ollama como runtime, Open WebUI para chat, AnythingLLM para chat de documentos e Cline para código — as quatro funcionam com a mesma instância do Ollama em uma única máquina. A tabela "Stacks comuns em produção" acima lista as receitas que funcionam sem conflito.',
           },
           {
-            q: 'Quais ferramentas funcionam completamente offline sem telemetria?',
-            a: 'Ollama, llama.cpp, vLLM, Jan, GPT4All, Open WebUI, AnythingLLM, PrivateGPT, Continue.dev, Aider, KoboldCpp, Llamafile, MLX-LM e a maioria dos apps com licença AGPL/MIT deste diretório funcionam completamente offline uma vez baixado o modelo. O LM Studio afirma não ter telemetria, mas suas verificações de atualização e a busca de modelos contatam seus servidores; várias ferramentas de código fechado enviam requisições em segundo plano, então verifique com uma captura de pacotes uma vez após a instalação.',
+            q: 'Quais ferramentas podem funcionar offline?',
+            a: 'Ollama, llama.cpp, Jan, GPT4All, Open WebUI, AnythingLLM, KoboldCpp, Llamafile e MLX-LM podem executar um modelo já baixado sem conexão com a internet quando configurados com um backend local. Isso não significa que um app nunca se conecte: download de modelos, verificação de atualizações, estatísticas de uso ou recursos opcionais em nuvem podem usar a rede, e os padrões variam conforme o app e a versão. Confira as configurações de privacidade e a documentação de cada app e monitore o tráfego de rede se isso for importante para você.',
           },
           {
             q: 'Alguma dessas ferramentas tem licença comercial (não gratuita para uso comercial)?',
@@ -4236,7 +4222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais ferramentas suportam Apple Silicon (chips da série M) nativamente?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, MLC Chat, AnythingLLM e a maioria dos apps Electron/Tauri funcionam nativamente no Apple Silicon e usam o backend Metal. MLX-LM é específico da Apple e o mais rápido para modelos grandes em chips M-series. vLLM, TensorRT-LLM e ExLlamaV2 estão focados na NVIDIA e não funcionam ou funcionam mal no Apple Silicon.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM e a maioria dos apps Electron/Tauri funcionam nativamente no Apple Silicon e usam o backend Metal. MLX-LM é específico da Apple e o mais rápido para modelos grandes em chips M-series. vLLM, TensorRT-LLM e ExLlamaV2 estão focados na NVIDIA e não funcionam ou funcionam mal no Apple Silicon.',
           },
           {
             q: 'Todas essas ferramentas suportam o formato de modelo GGUF?',
@@ -4259,16 +4245,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'De forma contínua: as entradas individuais são atualizadas quando mudam projetos, preços, licenças, plataformas ou requisitos de hardware, com revisões estruturais maiores a cada trimestre. As mudanças individuais (um projeto fica inativo, uma nova ferramenta ganha participação significativa, uma licença muda) são aplicadas como patches à entrada existente. Categorias ou camadas completamente novas aguardam a revisão trimestral para manter a estrutura estável.',
           },
           {
-            q: 'Posso fazer geração de imagens localmente sem chamadas à nuvem?',
-            a: 'Sim — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI e outras ferramentas do Nível 10 rodam inteiramente em hardware local. O Stable Diffusion precisa de 6+ GB de VRAM (RTX 3060, RTX 4060 ou equivalente); o Fooocus e outras interfaces otimizadas podem rodar em placas com 4–6 GB. O Real-ESRGAN amplia imagens geradas; o ControlNet adiciona controle espacial (bordas, poses, mapas de profundidade); o AnimateDiff gera vídeo a partir de texto. Todos funcionam sem enviar dados a servidores externos.',
+            q: 'Posso fazer geração de imagens localmente?',
+            a: 'Sim — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI e outras ferramentas da categoria Imagens e vídeo rodam inteiramente em hardware local. O Stable Diffusion precisa de 6+ GB de VRAM (RTX 3060, RTX 4060 ou equivalente); o Fooocus e outras interfaces otimizadas podem rodar em placas com 4–6 GB. O Real-ESRGAN amplia imagens geradas; o ControlNet adiciona controle espacial (bordas, poses, mapas de profundidade); o AnimateDiff gera vídeo a partir de texto. A geração de imagens roda no seu próprio hardware. Os apps ainda podem se conectar à internet para baixar modelos, verificar atualizações ou oferecer recursos online opcionais; confira as configurações de cada um.',
           },
           {
             q: 'Quais ferramentas de LLM local funcionam no Android e no iOS?',
-            a: 'PocketPal AI, MLC Chat e AnythingLLM Mobile funcionam em iOS e Android e são gratuitos e de código aberto (MIT ou Apache 2.0). Enchanted (gratuito, Apache 2.0), Private LLM (pago) e Locally AI (freemium) cobrem iPhone e Mac, e o Layla (freemium) é exclusivo para Android. Em um celular topo de linha, modelos de 2 a 4 bilhões de parâmetros têm velocidade utilizável.',
+            a: 'PocketPal AI e AnythingLLM Mobile funcionam em iOS e Android e são gratuitos e de código aberto (MIT ou Apache 2.0). Enchanted (gratuito, Apache 2.0), Private LLM (pago) e Locally AI (freemium) cobrem iPhone e Mac, e o Layla (freemium) é exclusivo para Android. Em um celular topo de linha, modelos de 2 a 4 bilhões de parâmetros têm velocidade utilizável.',
           },
           {
             q: 'Quais clientes e GUIs de LLM local existem?',
-            a: 'Os apps de chat para desktop com interface gráfica incluem LM Studio, Jan e GPT4All. Open WebUI, LibreChat e LobeChat funcionam no navegador, e o Chatbox é um cliente multiplataforma leve. No celular, PocketPal AI e MLC Chat cobrem iOS e Android. Todos se conectam a um runtime local como o Ollama ou executam os modelos por conta própria; use os filtros de plataforma e licença do diretório para restringir a lista.',
+            a: 'Os apps de chat para desktop com interface gráfica incluem LM Studio, Jan e GPT4All. Open WebUI, LibreChat e LobeChat funcionam no navegador, e o Chatbox é um cliente multiplataforma leve. No celular, PocketPal AI cobre iOS e Android. Todos se conectam a um runtime local como o Ollama ou executam os modelos por conta própria; use os filtros de plataforma e licença do diretório para restringir a lista.',
           },
           {
             q: 'Quais são as melhores alternativas ao Open WebUI?',
@@ -4374,7 +4360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لـRAG: AnythingLLM (الأسهل)، PrivateGPT (موجَّه للعمل دون اتصال)، Open WebUI (RAG مدمج داخل واجهة الدردشة).',
           'للعملاء الذكيين: LangChain أو CrewAI للتنسيق متعدد الخطوات وسير العمل المستقل.',
           'للصوت/الوسائط الصوتية: Whisper.cpp + Piper TTS لتحويل الصوت إلى نص ونص إلى صوت محلياً بالكامل، XTTS v2 لاستنساخ الصوت.',
-          'للصور: Stable Diffusion مع ComfyUI أو AUTOMATIC1111 WebUI لتوليد الصور محلياً دون أي استدعاء سحابي.',
+          'للصور: Stable Diffusion مع ComfyUI أو AUTOMATIC1111 WebUI لتوليد الصور محلياً.',
           'للمحمول: PocketPal AI على Android، Private LLM أو Enchanted على iOS — كلها تشغِّل نماذج 2-4B مفيدة فعلاً على الهواتف الراقية.',
           'للملاحظات: Smart Connections في Obsidian أو Copilot for Obsidian لإضافة بحث دلالي ودردشة LLM إلى مكتبتك.',
         ],
@@ -4401,8 +4387,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: 'العرض التقديمي أدناه يغطي: نظرة عامة على stack النماذج اللغوية المحلية بـ9 طبقات (من الـruntimes إلى الإضافات المتخصصة)؛ جداول مقارنة 6 أدوات للـruntimes (Ollama/llama.cpp/vLLM/LocalAI/ExLlamaV2/MLX-LM) وتطبيقات سطح المكتب وواجهات الويب ومساعدو الكود وأنظمة RAG وأطر العملاء؛ جدول stacks من العالم الحقيقي بـ9 صفوف (الهدف والـstack والحد الأدنى من الأجهزة)؛ دليل اختيار الـstack بـ5 خطوات؛ والأسئلة الشائعة. حمِّل PDF كبطاقة مرجعية لدليل برامج النماذج اللغوية المحلية.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -4412,7 +4396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**اختر runtime أولاً.** Ollama هو الخيار الافتراضي المناسب لمعظم القراء؛ llama.cpp هو المحرك الأساسي وراء معظم الأدوات الأخرى؛ vLLM هو الخيار الإنتاجي لنشر متعدد المستخدمين على GPU حقيقي.',
           '**معظم الطبقات فوق runtime اختيارية.** تطبيق سطح مكتب أو واجهة ويب واحدة كافية للدردشة. أضف تكامل IDE فقط عند الحاجة لمساعدة في الكود؛ أضف أدوات طرفية فقط عند الرغبة في سير عمل CLI؛ أضف نظام RAG فقط عند الرغبة في الدردشة مع مستنداتك؛ أضف إطار عملاء ذكيين فقط حين لا تعود استدعاءات الخطوة الواحدة كافية؛ أضف توليد الصور فقط عند الحاجة لمخرجات بصرية.',
           '**الترخيص مهم للاستخدام التجاري.** MIT وApache 2.0 يسيطران على المنظومة. AGPL يظهر في بعض الواجهات (text-generation-webui وKoboldCpp وSillyTavern) — مثالي للاستخدام الشخصي، يتطلب تأملاً أكثر للنشر التجاري.',
-          '**الـstacks متعددة الأدوات هي القاعدة.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion هو إعداد جهاز واحد يغطي الدردشة وRAG والكود وتوليد الصور بدون تنازلات.',
+          '**الـstacks متعددة الأدوات هي القاعدة.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion هو إعداد جهاز واحد يغطي الدردشة وRAG والكود وتوليد الصور بدون تنازلات.',
         ],
         image: '/images/local-llm-software-directory-2026-layer-map-ar.svg',
         imageCaption: 'فئات الدليل وعددها ' + TOTAL_CATEGORY_GROUP_COUNT + '، وتضم ' + TOTAL_TOOL_COUNT + ' مشروعاً مدرجاً.',
@@ -4541,7 +4525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE ومحررات الكود',
         itemHeadings: true,
         content:
-          '**تربط تكاملات IDE ومحررات الكود القائمة على الذكاء الاصطناعي نموذجاً لغوياً محلياً بمحررك عبر APIs متوافقة مع OpenAI.** يعتمد الاختيار على سير العمل: الإكمال التلقائي في المحرر (Continue.dev وTwinny)، أو تعديلات العميل الذكي المستقل (Cline وOpenHands)، أو بيئات IDE كاملة (PearAI وWindsurf). تعمل جميعها مع أي runtime يدعم بروتوكول OpenAI Chat Completions — Ollama هو الـbackend الأكثر شيوعاً في 2026.',
+          '**تربط تكاملات IDE ومحررات الكود القائمة على الذكاء الاصطناعي نموذجاً لغوياً محلياً بمحررك عبر APIs متوافقة مع OpenAI.** يعتمد الاختيار على سير العمل: الإكمال التلقائي في المحرر (Twinny)، أو تعديلات العميل الذكي المستقل (Cline وOpenHands)، أو بيئات IDE كاملة (PearAI وWindsurf). تعمل جميعها مع أي runtime يدعم بروتوكول OpenAI Chat Completions — Ollama هو الـbackend الأكثر شيوعاً في 2026.',
         columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص', 'النجوم'],
         rows: [
           { 'الأداة': '[**Continue.dev**](/ar/power-local-llm/continue-dev-review)', 'الرابط': '[continue.dev](https://continue.dev)', 'الوصف': 'متوقف (استحوذت Cursor على الشركة المصنعة، 2026)', 'الترخيص': 'Apache 2.0' },
@@ -4570,7 +4554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-es.svg',
-        imageCaption: 'تكاملات IDE: Continue.dev للإكمال التلقائي المضمَّن في VS Code وJetBrains، Cline لتعديلات الملفات بواسطة عميل ذكي مستقل، وPearAI وWindsurf لبيئات IDE كاملة تركز على الذكاء الاصطناعي — كلها تتصل بـOllama عبر API متوافقة مع OpenAI.',
+        imageCaption: 'تكاملات IDE: Twinny للإكمال التلقائي المضمَّن في VS Code، Cline لتعديلات الملفات بواسطة عميل ذكي مستقل، وPearAI وWindsurf لبيئات IDE كاملة تركز على الذكاء الاصطناعي — كلها تتصل بـOllama عبر API متوافقة مع OpenAI.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -4745,7 +4729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. توليد الصور والذكاء الاصطناعي البصري',
         itemHeadings: true,
         content:
-          '**تُنشئ أنظمة توليد الصور والذكاء الاصطناعي البصري صوراً وفيديو ومحتوى بصرياً بالكامل على أجهزتك الخاصة دون أي استدعاء سحابي.** Stable Diffusion هو الأساس؛ ComfyUI وAUTOMATIC1111 WebUI هما الواجهتان الأكثر نضجاً؛ يركز Invoke AI على تجربة المستخدم؛ يبسِّط Fooocus وStableSwarmUI سير العمل؛ يضيف ControlNet تحكماً دقيقاً؛ يتولى Real-ESRGAN تكبير الصور؛ يولِّد AnimateDiff الفيديو. تعمل جميعها على بطاقات GPU الاستهلاكية بـ6-24 GB VRAM.',
+          '**تُنشئ أنظمة توليد الصور والذكاء الاصطناعي البصري صوراً وفيديو ومحتوى بصرياً بالكامل على أجهزتك الخاصة.** Stable Diffusion هو الأساس؛ ComfyUI وAUTOMATIC1111 WebUI هما الواجهتان الأكثر نضجاً؛ يركز Invoke AI على تجربة المستخدم؛ يبسِّط Fooocus وStableSwarmUI سير العمل؛ يضيف ControlNet تحكماً دقيقاً؛ يتولى Real-ESRGAN تكبير الصور؛ يولِّد AnimateDiff الفيديو. تعمل جميعها على بطاقات GPU الاستهلاكية بـ6-24 GB VRAM.',
         columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص', 'النجوم'],
         rows: [
           { 'الأداة': '**Stable Diffusion**', 'الرابط': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', 'الوصف': 'نموذج توليد صور تأسيسي مفتوح المصدر', 'الترخيص': 'OpenRAIL' },
@@ -4810,10 +4794,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الهدف': 'دردشة عادية', 'الـstack': 'LM Studio standalone', 'الحد الأدنى من الأجهزة': '16 GB RAM، بدون GPU' },
           { 'الهدف': 'أفضل توازن للمستخدمين المتقدمين', 'الـstack': 'Ollama + Open WebUI', 'الحد الأدنى من الأجهزة': '16 GB RAM، GPU اختياري' },
           { 'الهدف': 'دردشة مستندات', 'الـstack': 'Ollama + AnythingLLM', 'الحد الأدنى من الأجهزة': '16 GB RAM، GPU اختياري' },
-          { 'الهدف': 'كود', 'الـstack': 'Ollama + Continue.dev', 'الحد الأدنى من الأجهزة': '16 GB RAM + GPU موصى به' },
+          { 'الهدف': 'كود', 'الـstack': 'Ollama + Cline', 'الحد الأدنى من الأجهزة': '16 GB RAM + GPU موصى به' },
           { 'الهدف': 'لعب أدوار / إبداعي', 'الـstack': 'KoboldCpp + SillyTavern', 'الحد الأدنى من الأجهزة': '16 GB RAM، GPU موصى به' },
           { 'الهدف': 'مؤسسي مع الخصوصية أولاً', 'الـstack': 'Ollama + Open WebUI + PrivateGPT', 'الحد الأدنى من الأجهزة': '32 GB RAM + 12 GB VRAM' },
-          { 'الهدف': 'محمول / في التنقل', 'الـstack': 'MLC Chat أو PocketPal AI', 'الحد الأدنى من الأجهزة': 'iPhone 13+ / Pixel 7+' },
+          { 'الهدف': 'محمول / في التنقل', 'الـstack': 'PocketPal AI', 'الحد الأدنى من الأجهزة': 'iPhone 13+ / Pixel 7+' },
           { 'الهدف': 'Apple Silicon', 'الـstack': 'Ollama (backend MLX) أو LM Studio', 'الحد الأدنى من الأجهزة': 'M2/M3/M4/M5 مع 16+ GB موحدة' },
           { 'الهدف': 'فريق متعدد المستخدمين', 'الـstack': 'vLLM + Open WebUI', 'الحد الأدنى من الأجهزة': '32+ GB RAM + multi-GPU' },
         ],
@@ -4848,11 +4832,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام عدة أدوات من هذه القائمة في نفس الوقت؟',
-            a: 'نعم — معظم الـstacks تجمع 2-4 أدوات. إعداد شائع: Ollama كـruntime وOpen WebUI للدردشة وAnythingLLM لدردشة المستندات وContinue.dev للكود — الأربعة تعمل مع نفس نسخة Ollama على جهاز واحد.',
+            a: 'نعم — معظم الـstacks تجمع 2-4 أدوات. إعداد شائع: Ollama كـruntime وOpen WebUI للدردشة وAnythingLLM لدردشة المستندات وCline للكود — الأربعة تعمل مع نفس نسخة Ollama على جهاز واحد.',
           },
           {
-            q: 'ما الأدوات التي تعمل بالكامل بدون اتصال بدون قياس عن بُعد؟',
-            a: 'Ollama وllama.cpp وvLLM وJan وGPT4All وOpen WebUI وAnythingLLM وPrivateGPT وContinue.dev وAider وKoboldCpp وLlamafile وMLX-LM ومعظم التطبيقات برخصة AGPL/MIT في هذا الدليل تعمل بالكامل بدون اتصال بعد تنزيل النموذج.',
+            q: 'ما الأدوات التي يمكنها العمل دون اتصال؟',
+            a: 'يمكن لـ Ollama وllama.cpp وJan وGPT4All وOpen WebUI وAnythingLLM وKoboldCpp وLlamafile وMLX-LM تشغيل نموذج سبق تنزيله دون اتصال بالإنترنت عند إعدادها مع backend محلي. لكن هذا لا يعني أن التطبيق لا يتصل أبداً: فقد يستخدم الشبكة لتنزيل النماذج أو التحقق من التحديثات أو إحصاءات الاستخدام أو ميزات سحابية اختيارية، وتختلف الإعدادات الافتراضية بحسب التطبيق والإصدار. راجع إعدادات الخصوصية ووثائق كل تطبيق، وراقب حركة الشبكة إن كان ذلك مهماً لك.',
           },
           {
             q: 'هل أي من هذه الأدوات مرخصة تجارياً (غير مجانية للاستخدام التجاري)؟',
@@ -4860,7 +4844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الأدوات التي تدعم Apple Silicon (رقائق سلسلة M) بشكل أصلي؟',
-            a: 'Ollama وllama.cpp وMLX-LM وLM Studio وJan وEnchanted وGPT4All وMLC Chat وAnythingLLM ومعظم تطبيقات Electron/Tauri تعمل بشكل أصلي على Apple Silicon وتستخدم backend Metal. MLX-LM خاص بـApple والأسرع للنماذج الكبيرة على رقائق M-series. vLLM وTensorRT-LLM وExLlamaV2 متمحورة حول NVIDIA.',
+            a: 'Ollama وllama.cpp وMLX-LM وLM Studio وJan وEnchanted وGPT4All وAnythingLLM ومعظم تطبيقات Electron/Tauri تعمل بشكل أصلي على Apple Silicon وتستخدم backend Metal. MLX-LM خاص بـApple والأسرع للنماذج الكبيرة على رقائق M-series. vLLM وTensorRT-LLM وExLlamaV2 متمحورة حول NVIDIA.',
           },
           {
             q: 'هل تدعم كل هذه الأدوات تنسيق نموذج GGUF؟',
@@ -4884,15 +4868,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني توليد الصور محلياً دون أي استدعاءات سحابية؟',
-            a: 'نعم — Stable Diffusion وComfyUI وInvoke AI وAUTOMATIC1111 WebUI وغيرها في فئة الصور والفيديو تعمل بالكامل على الأجهزة المحلية. يحتاج Stable Diffusion إلى 6+ GB VRAM (RTX 3060 أو RTX 4060 أو ما يعادلها)؛ يمكن لـFooocus وواجهات محسَّنة أخرى العمل على بطاقات بـ4-6 GB. يُكبِّر Real-ESRGAN الصور المولَّدة؛ يضيف ControlNet تحكماً مكانياً (حواف، أوضاع، خرائط عمق)؛ يولِّد AnimateDiff فيديو من نص. تعمل جميعها دون إرسال بيانات إلى خوادم خارجية.',
+            a: 'نعم — Stable Diffusion وComfyUI وInvoke AI وAUTOMATIC1111 WebUI وغيرها في فئة الصور والفيديو تعمل بالكامل على الأجهزة المحلية. يحتاج Stable Diffusion إلى 6+ GB VRAM (RTX 3060 أو RTX 4060 أو ما يعادلها)؛ يمكن لـFooocus وواجهات محسَّنة أخرى العمل على بطاقات بـ4-6 GB. يُكبِّر Real-ESRGAN الصور المولَّدة؛ يضيف ControlNet تحكماً مكانياً (حواف، أوضاع، خرائط عمق)؛ يولِّد AnimateDiff فيديو من نص. يجري توليد الصور على عتادك الخاص. ومع ذلك قد تتصل التطبيقات بالإنترنت لتنزيل النماذج أو التحقق من التحديثات أو تقديم ميزات اختيارية عبر الإنترنت، لذا راجع إعدادات كل تطبيق.',
           },
           {
             q: 'ما أدوات النماذج اللغوية المحلية التي تعمل على Android وiOS؟',
-            a: 'تعمل PocketPal AI وMLC Chat وAnythingLLM Mobile على iOS وAndroid معاً، وهي مجانية ومفتوحة المصدر (MIT أو Apache 2.0). أما Enchanted (مجاني، Apache 2.0) وPrivate LLM (مدفوع) وLocally AI (مجاني جزئياً) فتغطي iPhone وMac، وتقتصر Layla (مجاني جزئياً) على Android. على هاتف رائد، تعمل النماذج بحجم 2–4 مليار معامل بسرعة مقبولة.',
+            a: 'تعمل PocketPal AI وAnythingLLM Mobile على iOS وAndroid معاً، وهي مجانية ومفتوحة المصدر (MIT أو Apache 2.0). أما Enchanted (مجاني، Apache 2.0) وPrivate LLM (مدفوع) وLocally AI (مجاني جزئياً) فتغطي iPhone وMac، وتقتصر Layla (مجاني جزئياً) على Android. على هاتف رائد، تعمل النماذج بحجم 2–4 مليار معامل بسرعة مقبولة.',
           },
           {
             q: 'ما العملاء وواجهات الاستخدام الرسومية (GUI) المتاحة للنماذج اللغوية المحلية؟',
-            a: 'تشمل تطبيقات الدردشة المكتبية ذات الواجهة الرسومية LM Studio وJan وGPT4All. يعمل Open WebUI وLibreChat وLobeChat في المتصفح، أما Chatbox فهو عميل خفيف متعدد المنصات. وعلى الهاتف يغطي PocketPal AI وMLC Chat نظامي iOS وAndroid. تتصل جميعها بمشغّل محلي مثل Ollama أو تشغّل النماذج بنفسها؛ استخدم مرشحات المنصة والترخيص في الدليل لتضييق القائمة.',
+            a: 'تشمل تطبيقات الدردشة المكتبية ذات الواجهة الرسومية LM Studio وJan وGPT4All. يعمل Open WebUI وLibreChat وLobeChat في المتصفح، أما Chatbox فهو عميل خفيف متعدد المنصات. وعلى الهاتف يغطي PocketPal AI نظامي iOS وAndroid. تتصل جميعها بمشغّل محلي مثل Ollama أو تشغّل النماذج بنفسها؛ استخدم مرشحات المنصة والترخيص في الدليل لتضييق القائمة.',
           },
           {
             q: 'ما أفضل بدائل Open WebUI؟',
@@ -4998,7 +4982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'RAG용: AnythingLLM(가장 쉬운), PrivateGPT(오프라인 중심), Open WebUI(채팅 UI 내 RAG 내장).',
           '에이전트용: LangChain, CrewAI로 멀티스텝 오케스트레이션 및 자율 워크플로.',
           '음성/오디오용: Whisper.cpp + Piper TTS로 완전 로컬 음성 인식 및 음성 합성, XTTS v2로 음성 복제.',
-          '이미지용: Stable Diffusion을 ComfyUI 또는 AUTOMATIC1111 WebUI와 결합해 클라우드 호출 없이 로컬 이미지 생성.',
+          '이미지용: Stable Diffusion을 ComfyUI 또는 AUTOMATIC1111 WebUI와 결합해 로컬 이미지 생성.',
           '모바일용: Android는 PocketPal AI, iOS는 Private LLM 또는 Enchanted — 모두 플래그십 폰에서 실용적인 2-4B 모델 실행 가능.',
           '노트용: Obsidian의 Smart Connections 또는 Copilot for Obsidian으로 vault에 시맨틱 검색과 LLM 채팅 추가.',
         ],
@@ -5025,8 +5009,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: '관련 읽기', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/local-llm-software-directory-2026-static.html',
-    gammaDescription: '이 프레젠테이션은 다음 내용을 다룹니다: 9개 레이어(런타임부터 전문 플러그인까지)의 로컬 LLM 스택 개요, 런타임(Ollama/llama.cpp/vLLM/LocalAI/ExLlamaV2/MLX-LM), 데스크톱 앱, 웹 UI, 코딩 어시스턴트, RAG 시스템, 에이전트 프레임워크에 대한 6개 도구 비교 표, 9행으로 구성된 실제 스택 표(목표, 스택, 최소 하드웨어), 5단계 스택 선택 가이드, FAQ. 로컬 LLM 소프트웨어 디렉토리 참조 카드로 PDF를 다운로드하십시오.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -5036,7 +5018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**먼저 런타임을 선택하십시오.** Ollama는 대부분의 독자에게 적합한 기본 선택입니다. llama.cpp는 대부분의 다른 도구 뒤에 있는 기반 엔진이며, vLLM은 실제 GPU에서 멀티유저 배포 시 프로덕션 선택입니다.',
           '**런타임 위의 대부분 레이어는 선택적입니다.** 채팅에는 데스크톱 앱 OR 웹 UI 하나로 충분합니다. 코드 지원이 필요할 때만 IDE 통합을, CLI 워크플로가 필요할 때만 터미널 도구를, 자신의 문서와 대화할 때만 RAG 시스템을, 단일 단계 호출로 충분하지 않을 때만 에이전트 프레임워크를, 시각적 출력이 필요할 때만 이미지 생성을 추가하십시오.',
           '**상업적 사용 시 라이선스가 중요합니다.** MIT와 Apache 2.0이 생태계를 지배합니다. AGPL은 일부 인터페이스(text-generation-webui, KoboldCpp, SillyTavern)에 적용됩니다 — 개인 사용에는 적합하지만 상업적 배포 시에는 더 신중하게 검토해야 합니다.',
-          '**멀티툴 스택이 일반적입니다.** Ollama + Open WebUI + AnythingLLM + Continue.dev + Stable Diffusion은 채팅, RAG, 코딩, 이미지 생성을 타협 없이 커버하는 단일 머신 구성입니다. 아래의 "실제 사용 스택" 표에 2026년에 실제로 작동하는 레시피가 나열되어 있습니다.',
+          '**멀티툴 스택이 일반적입니다.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion은 채팅, RAG, 코딩, 이미지 생성을 타협 없이 커버하는 단일 머신 구성입니다. 아래의 "실제 사용 스택" 표에 2026년에 실제로 작동하는 레시피가 나열되어 있습니다.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '2026년 로컬 LLM 생태계는 실행 및 배포, 채팅 및 어시스턴트, 코드 및 개발, 지식 및 검색, 음성 및 오디오, 이미지 및 비디오, 학습 및 운영, 최전선, 기타 및 틈새의 ' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리에 걸쳐 ' + TOTAL_TOOL_COUNT + '개의 활성 프로젝트를 보유하고 있습니다.' },
@@ -5169,7 +5151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '4a. IDE 및 코드 편집기',
         itemHeadings: true,
         content:
-          '**IDE 연동 및 AI 우선 코드 편집기는 OpenAI 호환 API를 통해 로컬 LLM을 편집기에 연결합니다.** 선택은 워크플로에 따라 달라집니다: 편집기 내 자동 완성(Continue.dev, Twinny), 자율 에이전트 편집(Cline, OpenHands), 또는 완전한 IDE 환경(PearAI, Windsurf). 모두 OpenAI Chat Completions 프로토콜을 지원하는 런타임에서 작동합니다 — 2026년에는 Ollama가 가장 일반적인 백엔드입니다.',
+          '**IDE 연동 및 AI 우선 코드 편집기는 OpenAI 호환 API를 통해 로컬 LLM을 편집기에 연결합니다.** 선택은 워크플로에 따라 달라집니다: 편집기 내 자동 완성(Twinny), 자율 에이전트 편집(Cline, OpenHands), 또는 완전한 IDE 환경(PearAI, Windsurf). 모두 OpenAI Chat Completions 프로토콜을 지원하는 런타임에서 작동합니다 — 2026년에는 Ollama가 가장 일반적인 백엔드입니다.',
         columns: ['도구', '링크', '설명', '라이선스', '스타'],
         rows: [
           { '도구': '[**Continue.dev**](/ko/power-local-llm/continue-dev-review)', '링크': '[continue.dev](https://continue.dev)', '설명': '단종됨 (2026년 Cursor가 제작사 인수)', '라이선스': 'Apache 2.0' },
@@ -5198,7 +5180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-software-directory-2026-coding-patterns-es.svg',
-        imageCaption: 'IDE 연동: VS Code 및 JetBrains에서 인라인 자동 완성을 위한 Continue.dev, 자율 에이전트 파일 편집을 위한 Cline, 완전한 AI 우선 IDE 환경을 위한 PearAI와 Windsurf — 모두 OpenAI 호환 API를 통해 Ollama에 연결됩니다.',
+        imageCaption: 'IDE 연동: VS Code에서 인라인 자동 완성을 위한 Twinny, 자율 에이전트 파일 편집을 위한 Cline, 완전한 AI 우선 IDE 환경을 위한 PearAI와 Windsurf — 모두 OpenAI 호환 API를 통해 Ollama에 연결됩니다.',
       },
       terminalTools: {
         id: 'terminal-tools',
@@ -5373,7 +5355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '10. 이미지 생성 및 시각 AI',
         itemHeadings: true,
         content:
-          '**이미지 생성 및 시각 AI 시스템은 클라우드 호출 없이 직접 소유한 하드웨어에서 완전히 이미지, 영상 및 시각 콘텐츠를 생성합니다.** Stable Diffusion이 기반이며, ComfyUI와 AUTOMATIC1111 WebUI가 가장 성숙한 UI입니다. Invoke AI는 사용자 경험에 중점을 두고, Fooocus와 StableSwarmUI는 워크플로를 간소화하며, ControlNet은 정밀 제어를 추가하고, Real-ESRGAN은 업스케일링을 담당하며, AnimateDiff는 영상을 생성합니다. 모두 6-24 GB VRAM의 소비자용 GPU에서 동작합니다.',
+          '**이미지 생성 및 시각 AI 시스템은 직접 소유한 하드웨어에서 완전히 이미지, 영상 및 시각 콘텐츠를 생성합니다.** Stable Diffusion이 기반이며, ComfyUI와 AUTOMATIC1111 WebUI가 가장 성숙한 UI입니다. Invoke AI는 사용자 경험에 중점을 두고, Fooocus와 StableSwarmUI는 워크플로를 간소화하며, ControlNet은 정밀 제어를 추가하고, Real-ESRGAN은 업스케일링을 담당하며, AnimateDiff는 영상을 생성합니다. 모두 6-24 GB VRAM의 소비자용 GPU에서 동작합니다.',
         columns: ['도구', '링크', '설명', '라이선스', '스타'],
         rows: [
           { '도구': '**Stable Diffusion**', '링크': '[stability.ai/stable-diffusion](https://stability.ai/stable-diffusion)', '설명': '기반이 되는 오픈소스 이미지 생성 모델', '라이선스': 'OpenRAIL' },
@@ -5438,10 +5420,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '목표': '일상적인 채팅', '스택': 'LM Studio 단독', '최소 하드웨어': '16 GB RAM, GPU 불필요' },
           { '목표': '파워유저를 위한 최고의 균형', '스택': 'Ollama + Open WebUI', '최소 하드웨어': '16 GB RAM, GPU 선택사항' },
           { '목표': '문서 채팅', '스택': 'Ollama + AnythingLLM', '최소 하드웨어': '16 GB RAM, GPU 선택사항' },
-          { '목표': '코딩', '스택': 'Ollama + Continue.dev', '최소 하드웨어': '16 GB RAM + GPU 권장' },
+          { '목표': '코딩', '스택': 'Ollama + Cline', '최소 하드웨어': '16 GB RAM + GPU 권장' },
           { '목표': '롤플레이 / 창작', '스택': 'KoboldCpp + SillyTavern', '최소 하드웨어': '16 GB RAM, GPU 권장' },
           { '목표': '프라이버시 우선 기업', '스택': 'Ollama + Open WebUI + PrivateGPT', '최소 하드웨어': '32 GB RAM + 12 GB VRAM' },
-          { '목표': '모바일 / 이동 중', '스택': 'MLC Chat 또는 PocketPal AI', '최소 하드웨어': 'iPhone 13+ / Pixel 7+' },
+          { '목표': '모바일 / 이동 중', '스택': 'PocketPal AI', '최소 하드웨어': 'iPhone 13+ / Pixel 7+' },
           { '목표': 'Apple Silicon', '스택': 'Ollama (MLX 백엔드) 또는 LM Studio', '최소 하드웨어': 'M2/M3/M4/M5 16 GB+ 통합 메모리' },
           { '목표': '멀티유저 팀', '스택': 'vLLM + Open WebUI', '최소 하드웨어': '32 GB+ RAM + 멀티 GPU' },
         ],
@@ -5476,11 +5458,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 목록에서 여러 도구를 동시에 사용할 수 있습니까?',
-            a: '네 — 대부분의 스택은 2-4개의 도구를 결합합니다. 일반적인 구성: Ollama를 런타임으로, Open WebUI를 채팅용으로, AnythingLLM을 문서 채팅용으로, Continue.dev를 코딩용으로 — 4개 모두 단일 머신의 동일한 Ollama 인스턴스와 함께 작동합니다. 위의 "실제 사용 스택" 표에는 충돌 없이 작동하는 레시피가 나열되어 있습니다.',
+            a: '네 — 대부분의 스택은 2-4개의 도구를 결합합니다. 일반적인 구성: Ollama를 런타임으로, Open WebUI를 채팅용으로, AnythingLLM을 문서 채팅용으로, Cline를 코딩용으로 — 4개 모두 단일 머신의 동일한 Ollama 인스턴스와 함께 작동합니다. 위의 "실제 사용 스택" 표에는 충돌 없이 작동하는 레시피가 나열되어 있습니다.',
           },
           {
-            q: '텔레메트리 없이 완전 오프라인으로 작동하는 도구는 무엇입니까?',
-            a: 'Ollama, llama.cpp, vLLM, Jan, GPT4All, Open WebUI, AnythingLLM, PrivateGPT, Continue.dev, Aider, KoboldCpp, Llamafile, MLX-LM 및 이 디렉토리의 대부분 AGPL/MIT 라이선스 앱은 모델이 다운로드되면 완전 오프라인으로 작동합니다. LM Studio는 텔레메트리가 없다고 밝히고 있지만 업데이트 확인과 모델 검색은 해당 서버에 접속하며, 일부 비공개 소스 도구는 백그라운드 요청을 보내므로 설치 후 한 번 패킷 캡처로 확인하십시오. 웹 인터페이스(Open WebUI, LibreChat)는 로컬 백엔드를 사용하도록 구성된 경우에만 로컬입니다.',
+            q: '오프라인에서 사용할 수 있는 도구는 무엇인가요?',
+            a: 'Ollama, llama.cpp, Jan, GPT4All, Open WebUI, AnythingLLM, KoboldCpp, Llamafile, MLX-LM은 로컬 백엔드로 설정하면 다운로드한 모델을 인터넷 연결 없이 실행할 수 있습니다. 하지만 앱이 전혀 통신하지 않는다는 뜻은 아닙니다. 모델 다운로드, 업데이트 확인, 사용 통계, 선택적 클라우드 기능은 네트워크를 사용할 수 있으며 기본 설정은 앱과 버전에 따라 다릅니다. 각 앱의 개인정보 설정과 문서를 확인하고, 중요하다면 네트워크 트래픽을 점검하십시오.',
           },
           {
             q: '이 도구 중 일부는 상업적 라이선스(상업적 사용에 무료가 아닌)가 있습니까?',
@@ -5488,7 +5470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '네이티브로 Apple Silicon(M 시리즈 칩)을 지원하는 도구는 무엇입니까?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, MLC Chat, AnythingLLM 및 대부분의 Electron/Tauri 앱은 Apple Silicon에서 네이티브로 작동하며 Metal 백엔드를 사용합니다. MLX-LM은 Apple 전용이며 M 시리즈 칩의 대형 모델에 가장 빠릅니다. vLLM, TensorRT-LLM, ExLlamaV2는 NVIDIA 중심이며 Apple Silicon에서 작동하지 않거나 제대로 작동하지 않습니다 — Apple 사용자에게는 Metal 백엔드가 있는 Ollama가 기본 선택입니다.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM 및 대부분의 Electron/Tauri 앱은 Apple Silicon에서 네이티브로 작동하며 Metal 백엔드를 사용합니다. MLX-LM은 Apple 전용이며 M 시리즈 칩의 대형 모델에 가장 빠릅니다. vLLM, TensorRT-LLM, ExLlamaV2는 NVIDIA 중심이며 Apple Silicon에서 작동하지 않거나 제대로 작동하지 않습니다 — Apple 사용자에게는 Metal 백엔드가 있는 Ollama가 기본 선택입니다.',
           },
           {
             q: '이 도구들은 모두 GGUF 모델 형식을 지원합니까?',
@@ -5511,16 +5493,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '지속적으로 — 프로젝트, 가격, 라이선스, 플랫폼, 하드웨어 요구 사항이 바뀔 때마다 개별 항목을 업데이트하며, 더 큰 구조 검토는 분기마다 진행합니다. 개별 변경사항(프로젝트가 비활성화, 새 도구가 상당한 점유율을 획득, 라이선스 변경)은 기존 항목에 패치로 적용됩니다. 완전히 새로운 카테고리나 레이어(2026년 8월의 이미지 생성 계층 추가와 같은)는 구조를 안정적으로 유지하기 위해 분기별 검토 시점에 추가됩니다. 위의 "출처" 섹션에는 검토 사이에 생태계 동향을 모니터링하는 데 사용되는 커뮤니티 인덱스가 나열되어 있습니다.',
           },
           {
-            q: '클라우드 호출 없이 로컬에서 이미지 생성을 할 수 있습니까?',
-            a: '네 — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI 등 10번 계층에 속한 도구들은 모두 로컬 하드웨어에서 완전히 동작합니다. Stable Diffusion은 6 GB 이상의 VRAM(RTX 3060, RTX 4060 또는 동급)이 필요하며, Fooocus를 비롯한 최적화된 UI는 4-6 GB급 카드에서도 동작합니다. Real-ESRGAN은 생성된 이미지를 업스케일하고, ControlNet은 공간적 제어(윤곽선, 포즈, 깊이 맵)를 추가하며, AnimateDiff는 텍스트로부터 영상을 생성합니다. 모두 데이터를 외부 서버로 전송하지 않고 동작합니다.',
+            q: '로컬에서 이미지 생성을 할 수 있습니까?',
+            a: '네 — Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI 등 이미지·영상 카테고리의 도구들은 모두 로컬 하드웨어에서 완전히 동작합니다. Stable Diffusion은 6 GB 이상의 VRAM(RTX 3060, RTX 4060 또는 동급)이 필요하며, Fooocus를 비롯한 최적화된 UI는 4-6 GB급 카드에서도 동작합니다. Real-ESRGAN은 생성된 이미지를 업스케일하고, ControlNet은 공간적 제어(윤곽선, 포즈, 깊이 맵)를 추가하며, AnimateDiff는 텍스트로부터 영상을 생성합니다. 이미지 생성은 사용자의 하드웨어에서 실행됩니다. 다만 모델 다운로드, 업데이트 확인, 선택적 온라인 기능을 위해 인터넷에 연결할 수 있으므로 각 앱의 설정을 확인하십시오.',
           },
           {
             q: 'Android와 iOS에서 쓸 수 있는 로컬 LLM 도구는 무엇인가요?',
-            a: 'PocketPal AI, MLC Chat, AnythingLLM Mobile은 iOS와 Android를 모두 지원하며 무료 오픈소스(MIT 또는 Apache 2.0)입니다. Enchanted(무료, Apache 2.0), Private LLM(유료), Locally AI(프리미엄)는 iPhone과 Mac을 지원하고, Layla(프리미엄)는 Android 전용입니다. 플래그십 스마트폰에서는 2~4B 파라미터급 모델을 실용적인 속도로 쓸 수 있습니다.',
+            a: 'PocketPal AI, AnythingLLM Mobile은 iOS와 Android를 모두 지원하며 무료 오픈소스(MIT 또는 Apache 2.0)입니다. Enchanted(무료, Apache 2.0), Private LLM(유료), Locally AI(프리미엄)는 iPhone과 Mac을 지원하고, Layla(프리미엄)는 Android 전용입니다. 플래그십 스마트폰에서는 2~4B 파라미터급 모델을 실용적인 속도로 쓸 수 있습니다.',
           },
           {
             q: '로컬 LLM 클라이언트와 GUI 앱에는 어떤 것이 있나요?',
-            a: 'GUI를 갖춘 데스크톱 채팅 앱으로는 LM Studio, Jan, GPT4All이 있습니다. Open WebUI, LibreChat, LobeChat은 브라우저에서 실행되고, Chatbox는 가벼운 크로스 플랫폼 클라이언트입니다. 모바일에서는 PocketPal AI와 MLC Chat이 iOS와 Android를 모두 지원합니다. 모두 Ollama 같은 로컬 런타임에 연결하거나 모델을 직접 실행하며, 디렉토리의 플랫폼·라이선스 필터로 목록을 좁힐 수 있습니다.',
+            a: 'GUI를 갖춘 데스크톱 채팅 앱으로는 LM Studio, Jan, GPT4All이 있습니다. Open WebUI, LibreChat, LobeChat은 브라우저에서 실행되고, Chatbox는 가벼운 크로스 플랫폼 클라이언트입니다. 모바일에서는 PocketPal AI가 iOS와 Android를 모두 지원합니다. 모두 Ollama 같은 로컬 런타임에 연결하거나 모델을 직접 실행하며, 디렉토리의 플랫폼·라이선스 필터로 목록을 좁힐 수 있습니다.',
           },
           {
             q: 'Open WebUI의 가장 좋은 대안은 무엇인가요?',
