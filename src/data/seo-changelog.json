@@ -50077,5 +50077,43 @@
       "t14": "2026-12-25",
       "t28": "2027-01-08"
     }
+  },
+  {
+    "id": "1e345f79-b10d-4ec1-abab-5c167b62f6e5",
+    "slug": "/balcony-solar/plug-in-balcony-solar-uk-rules",
+    "date": "2026-12-11T17:06:06.136Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Plug-In Solar UK 2026: Rules, 800VA Limit, Legal Kits",
+        "new": "Is Plug-In Solar Legal in the UK? 2026 Legal Requirements"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Plug-in solar became legal in Great Britain on 27 August 2026 under SI 2026/848 — but only four kits were ENA-certified on day one. Here is what you can buy.",
+        "new": "Plug-in solar is legal in Great Britain under SI 2026/848. Legal requirements: 800 VA cap, no battery, a register-listed kit, and no timber balconies."
+      },
+      {
+        "field": "faq",
+        "old": "9 FAQs",
+        "new": "10 FAQs; added legal-requirements question, rewrote legality, mounting, registration, savings answers"
+      }
+    ],
+    "reason": "full refresh: legal-status wording aligned to GSC queries, facts corrected to primary sources",
+    "queries": [
+      "plug in solar legal requirements",
+      "plug in solar legislation",
+      "plug in solar rules",
+      "is plug in solar legal uk",
+      "is plug in solar legal in the uk"
+    ],
+    "baseline": {
+      "position": 13.9,
+      "impressions": 609,
+      "clicks": 6,
+      "ctr": 0.009852216748768473,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
