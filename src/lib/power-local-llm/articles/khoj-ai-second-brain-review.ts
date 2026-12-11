@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Khoj sigue manteniéndose y todavía se puede usar?',
-        answer: 'Compruébelo antes de depender de él. El último commit en GitHub es del 2 de agosto de 2026, más de tres meses antes de nuestra revisión del 11 de diciembre de 2026, así que Khoj podría estar sin mantenimiento. Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026; el autoalojamiento con Docker o pip es ahora la única forma de usar Khoj.',
+        answer: 'Compruébalo antes de depender de él. El último commit en GitHub es del 2 de agosto de 2026, más de tres meses antes de nuestra revisión del 11 de diciembre de 2026, así que Khoj podría estar sin mantenimiento. Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026; el autoalojamiento con Docker o pip es ahora la única forma de usar Khoj.',
         bullets: [
           'Cierre de Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)): 15 de abril de 2026',
           'Repositorio de GitHub: más de 36.000 estrellas, no archivado, con commits continuos',
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Khoj sigue manteniéndose?', a: 'Compruébelo antes de depender de él. El último commit en GitHub es del 2 de agosto de 2026, más de tres meses antes de nuestra revisión del 11 de diciembre de 2026, así que Khoj podría estar sin mantenimiento. Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026; el autoalojamiento con Docker o pip es ahora la única forma de usar Khoj.' },
+          { q: '¿Khoj sigue manteniéndose?', a: 'Compruébalo antes de depender de él. El último commit en GitHub es del 2 de agosto de 2026, más de tres meses antes de nuestra revisión del 11 de diciembre de 2026, así que Khoj podría estar sin mantenimiento. Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026; el autoalojamiento con Docker o pip es ahora la única forma de usar Khoj.' },
           { q: '¿Qué pasó con Khoj Cloud?', a: 'Khoj Cloud, la versión alojada en app.khoj.dev, cerró el 15 de abril de 2026. El equipo afirmó que el proyecto subyacente "sigue siendo totalmente de código abierto" y dirigió a los usuarios al autoalojamiento vía docs.khoj.dev.' },
           { q: '¿Bajo qué licencia se publica Khoj?', a: 'AGPL 3.0 (GNU Affero General Public License versión 3), una licencia copyleft. Autoalojar de forma privada no obliga a publicar nada; ofrecer una versión modificada de Khoj como servicio de red a otros sí obliga a publicar el código fuente modificado, según la sección 13 de la AGPL.' },
           { q: '¿Es AGPL 3.0 lo mismo que GPL?', a: 'No. La GPL estándar solo exige publicar el código fuente si distribuyes el software en sí. La AGPL añade una cláusula de uso en red: ejecutar una versión modificada como servicio con el que otros interactúan por red también activa la obligación de publicar — cerrando el llamado vacío legal del SaaS.' },

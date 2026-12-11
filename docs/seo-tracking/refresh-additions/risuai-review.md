@@ -1,0 +1,29 @@
+
+## 2026-12-11 (vs 393144d70)
+- You want a fully closed, point-and-click desktop app with a built-in character library and no self-hosting or API-key setup at all — [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026) offered that, but it has shut down
+- **[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026)** (shut down) — a closed-source desktop app (Windows/Mac) that offered point-and-click simplicity with a built-in Character Hub; it was a lower-configuration alternative to RisuAI's open-source, backend-agnostic approach.
+- [Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.
+- Sie wollen eine vollständig geschlossene Point-and-click-Desktop-App mit eingebauter Charakterbibliothek und ganz ohne Self-Hosting oder API-Schlüssel — [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) bot das, wurde aber eingestellt
+- **[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)** (eingestellt) — eine Closed-Source-Desktop-App (Windows/Mac) mit Point-and-click-Bedienung und eingebautem Character Hub; sie war eine konfigurationsärmere Alternative zu RisuAIs Open-Source-Ansatz, der jedes Backend unter
+- [Backyard AI Review (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- Vous voulez une application de bureau fermée, en quelques clics, avec une bibliothèque de personnages intégrée et sans auto-hébergement ni clé d’API — [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) l’offrait, mais a fermé
+- **[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)** (fermé) — une application de bureau propriétaire (Windows/Mac) en quelques clics avec un Character Hub intégré ; c’était une alternative plus simple à configurer que l’approche open source et indépendante du backend de Ris
+- [Avis Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.
+- Quieres una app de escritorio totalmente cerrada, de apuntar y hacer clic, con biblioteca de personajes integrada y sin autoalojamiento ni claves de API — [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) la ofrecía, pero ha cerrado
+- **[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)** (cerrado) — una app de escritorio de código cerrado (Windows/Mac) de apuntar y hacer clic con un Character Hub integrado; era una alternativa con menos configuración que el enfoque de código abierto y agnóstico de backend 
+- [Reseña de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.
+- Você quer um app de desktop totalmente fechado, de apontar e clicar, com biblioteca de personagens embutida e sem self-hosting nem chave de API — o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) oferecia isso, mas foi encerrado
+- **[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)** (encerrado) — um app de desktop de código fechado (Windows/Mac) de apontar e clicar, com Character Hub embutido; era uma alternativa com menos configuração que a abordagem open source e agnóstica de backend do RisuAI.
+- [Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.
+- 完全クローズドでクリックだけで使えるデスクトップアプリ（キャラクターライブラリ内蔵、セルフホストやAPIキーの設定は一切なし）がほしい場合——[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)がそれを提供していましたが、サービスを終了しました
+- **[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)**（サービス終了）——クリックだけで使えるクローズドソースのデスクトップアプリ（Windows/Mac）で、Character Hubを内蔵していました。RisuAIのオープンソースでバックエンドを選ばない方式より設定の少ない代替でした。
+- [Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.
+- 你想要完全封闭、点击即用、内置角色库、完全不需要自托管或 API 密钥的桌面应用——[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) 曾提供这样的体验，但已停止服务
+- **[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)**（已停服）——一款闭源桌面应用（Windows/Mac），点击即用并内置 Character Hub；它曾是比 RisuAI 的开源、后端无关方案配置更少的替代选择。
+- [Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.
+- إذا كنت تريد تطبيق سطح مكتب مغلقًا بالكامل بنقرات بسيطة ومكتبة شخصيات مدمجة ودون أي استضافة ذاتية أو مفاتيح API — فقد قدّم [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) ذلك لكنه توقف
+- **[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)** (متوقف) — تطبيق سطح مكتب مغلق المصدر (Windows/Mac) ببساطة النقر ومعه Character Hub مدمج؛ وكان بديلًا أقل إعدادًا من نهج RisuAI المفتوح المصدر والمستقل عن الخلفية.
+- [مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- 완전히 폐쇄형이고 클릭만으로 쓰는, 캐릭터 라이브러리가 내장되고 셀프 호스팅이나 API 키 설정이 전혀 없는 데스크톱 앱을 원한다면 — [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)가 그런 앱이었지만 서비스를 종료했습니다
+- **[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)**(서비스 종료) — 클릭만으로 쓰는 폐쇄형 데스크톱 앱(Windows/Mac)으로 Character Hub가 내장되어 있었습니다. RisuAI의 오픈소스, 백엔드 무관 방식보다 설정이 적은 대안이었습니다.
+- [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.

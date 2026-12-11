@@ -1,0 +1,26 @@
+
+## 2026-12-11 (vs 393144d70)
+- [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)
+- Desktop apps deprecated; service shut down
+- [Backyard AI Review: Local AI Character Chat and Roleplay (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.
+- [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)
+- Desktop-Apps abgekündigt; Dienst eingestellt
+- [Backyard-AI-Rezension: lokaler KI-Charakter-Chat und Rollenspiel (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)
+- Apps de escritorio sin soporte; servicio cerrado
+- [Análisis de Backyard AI: chat de personajes de IA local y rol (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.
+- [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)
+- Applications de bureau abandonnées ; service fermé
+- [Avis Backyard AI : chat de personnage IA local et jeu de rôle (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.
+- [Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)
+- [Backyard AI レビュー:ローカルAIキャラクターチャットとロールプレイ (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.
+- [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)
+- Apps de desktop descontinuados; serviço encerrado
+- [Análise do Backyard AI: chat de personagens de IA local e roleplay (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.
+- [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)
+- أُوقف دعم تطبيقات سطح المكتب؛ توقفت الخدمة
+- [مراجعة Backyard AI: دردشة شخصيات ذكاء اصطناعي محلية ولعب أدوار (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)
+- [Backyard AI 评测:本地 AI 角色聊天与角色扮演 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.
+- [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)
+- [Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
