@@ -651,6 +651,7 @@ https://www.promptquorum.com/power-local-llm/perfect-memory-review
 https://www.promptquorum.com/power-local-llm/phantasm-review
 https://www.promptquorum.com/power-local-llm/phone-harness-review
 https://www.promptquorum.com/power-local-llm/phoneclaw-review
+https://www.promptquorum.com/power-local-llm/phosphene-review
 https://www.promptquorum.com/power-local-llm/photoprism-review
 https://www.promptquorum.com/power-local-llm/photoview-review
 https://www.promptquorum.com/power-local-llm/picoclaw-review
