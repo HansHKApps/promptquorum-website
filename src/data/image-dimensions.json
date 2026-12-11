@@ -28769,66 +28769,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/llamacpp-ollama-vllm-backend-selection-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/llamacpp-ollama-vllm-backend-selection-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/llamacpp-ollama-vllm-backend-selection-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/llamacpp-ollama-vllm-backend-selection-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/llamacpp-ollama-vllm-backend-selection-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/llamacpp-ollama-vllm-backend-selection-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/llamacpp-ollama-vllm-speed-comparison-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/llamacpp-ollama-vllm-speed-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/llamacpp-ollama-vllm-speed-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/llamacpp-ollama-vllm-speed-comparison-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/llamacpp-ollama-vllm-speed-comparison-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/llamacpp-ollama-vllm-speed-comparison-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
   "/images/llamacpp-vs-ollama-vs-vllm-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -29488,16 +29428,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
   },
   "/images/lm-studio-advanced-features-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
