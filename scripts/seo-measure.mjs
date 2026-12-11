@@ -7,7 +7,8 @@
  * whether CTR moved — and whether position moved enough to explain it.
  *
  *   npm run seo:measure -- --status
- *       Which logged changes are due for a T+14 / T+28 re-pull, overdue, or already measured.
+ *       Which logged changes are due for a T+14 / T+28 / T+56 / T+84 re-pull, overdue, or already measured.
+ *       T+28, T+56 and T+84 each use their own 28-day window after the change, against the same stored baseline.
  *
  *   npm run seo:measure -- --export pages.csv --exported 2026-11-07 [--window 28d] [--write]
  *       Compare each baselined entry with its row in a GSC "Pages" export
@@ -143,7 +144,13 @@ if (has('status')) {
     const t14 = addDays(start, 14), t28 = addDays(start, 28)
     const done = (e.results ?? []).map((r) => r.tPlus)
     let state
-    if (done.includes('T+28')) state = 'measured T+28'
+    // Follow-up slots after the 14-day look: T+28 (days 1-28), T+56 (days 29-56), T+84 (days 57-84),
+    // each a separate 28-day window compared against the same stored baseline.
+    if (done.includes('T+84')) state = 'measured T+84 (complete)'
+    else if (age >= 84) state = age > 91 ? 'T+84 OVERDUE' : 'T+84 DUE'
+    else if (done.includes('T+56')) state = `measured T+56, T+84 in ${84 - age}d`
+    else if (age >= 56) state = age > 63 ? 'T+56 OVERDUE' : 'T+56 DUE'
+    else if (done.includes('T+28')) state = `measured T+28, T+56 in ${56 - age}d`
     else if (age >= 28) state = age > 35 ? 'T+28 OVERDUE' : 'T+28 DUE'
     else if (age >= 14) state = done.includes('T+14') ? 'T+14 measured, T+28 pending' : age > 21 ? 'T+14 OVERDUE' : 'T+14 DUE'
     else state = `wait (${14 - age}d to T+14)`
@@ -187,7 +194,7 @@ for (const e of [...data].sort((a, b) => a.date.localeCompare(b.date))) {
   if (start === null) { skipped.pending++; continue }
   const age = daysBetween(start, exportedOn)
   if (age < 14) { skipped.tooEarly++; continue }
-  const tPlus = age >= 28 ? 'T+28' : 'T+14'
+  const tPlus = age >= 84 ? 'T+84' : age >= 56 ? 'T+56' : age >= 28 ? 'T+28' : 'T+14'
   const now = pages.get(slugOf(e.slug))
   if (!now) { skipped.notInExport.push(e.slug); continue }
   const b = e.baseline
@@ -195,6 +202,13 @@ for (const e of [...data].sort((a, b) => a.date.localeCompare(b.date))) {
   const nowDays = Number.isFinite(Number(windowLabel.replace(/\D/g, ''))) && /d$/.test(windowLabel) ? Number(windowLabel.replace(/\D/g, '')) : windowLabel === '3mo' ? 90 : 28
   const flags = []
   if (approx(e)) flags.push('start date approximate (no deploy date logged)')
+  // The export is the trailing window ending on exportedOn; each slot should cover its own 28 days after the start.
+  const slotDays = Number(tPlus.slice(2))
+  if (slotDays >= 28) {
+    const winStart = addDays(exportedOn, -(nowDays - 1)), slotStart = addDays(start, slotDays - 28)
+    const off = daysBetween(slotStart, winStart)
+    if (Math.abs(off) > 7) flags.push(`window starts ${off > 0 ? off + 'd after' : -off + 'd before'} the ${tPlus} slot (${slotStart}..${addDays(start, slotDays - 1)}) — re-pull for a cleaner read`)
+  }
   if (bw.assumed) flags.push('baseline window assumed 28d')
   if (bw.days !== nowDays) flags.push(`window mismatch ${bw.days}d vs ${nowDays}d — compare per-day`)
   if (!b.position) flags.push('no baseline position')
