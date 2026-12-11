@@ -4,7 +4,7 @@ import type { PEArticle } from '@/lib/prompt-engineering/types';
 export const article: Partial<Record<Language, PEArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-11',
     theme: 'Evaluation & Reliability',
     designSkin: 'hub',
     heroImage: '/images/how-to-reduce-prompt-brittleness-overview-hero-en.webp',
@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'How to Reduce Prompt Brittleness: 7 Techniques',
     twitterDescription: 'Prompts break silently on input variations. 7 techniques: structured output, few-shot anchoring, defensive instructions, parameterization, regression testing, version pinning, output validation.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8 min read',
     educationalLevel: 'Advanced',
     audience: 'Developers and prompt engineers managing prompts in production',
@@ -29,7 +29,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7 techniques: structured output, few-shot examples, defensive instructions, input parameterization, regression testing, model version pinning, output validation',
       '5 root causes: implicit format expectations, happy-path testing, model version sensitivity, context contamination, over-specific phrasing',
       'Temperature range for brittleness testing: 0.0, 0.5, and 1.0',
-      'Model version aliases (e.g., `gpt-5`) update silently; always pin a dated identifier in production',
+      'Model version aliases (e.g., `gpt-5.5`) update silently; always pin a dated identifier in production',
     ],
     toc: [
       { label: 'Prompt Brittleness Is a Silent Failure Mode', anchor: 'what-is-prompt-brittleness' },
@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Write defensive instructions** — Specify what the model should do when the input is missing, ambiguous, or outside scope. Example: "If no date is found, return `null`. Do not guess." Without this, the model fills gaps with plausible-sounding defaults.',
           '**Parameterise inputs** — Replace hardcoded values and inline examples with named variables (`{{customer_name}}`, `{{document_text}}`). Parameterised prompts are easier to test systematically and prevent accidental over-fitting to example values.',
           '**Build a regression test set before deploying** — Assemble 20+ test cases covering the expected distribution plus 5+ edge cases. Run the test set before every model upgrade or prompt change.',
-          '**Pin model versions in production** — Use versioned model identifiers (e.g., `gpt-5-2025-08-07`) in production. Update only after running the full regression suite against the new version.',
+          '**Pin model versions in production** — Use versioned model identifiers (e.g., `gpt-5.5-2026-04-23`) in production. Update only after running the full regression suite against the new version.',
           '**Add an output validation layer** — Validate model output programmatically before passing it downstream. Check type, schema, length, or required field presence. Return a controlled fallback — not the raw model output — on validation failure.',
         ],
         callouts: [
@@ -175,7 +175,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'No model version pinning',
-            problem: 'Using an alias like `gpt-5` instead of a versioned model ID means any provider update silently changes model behavior. Teams discover the regression only when users report wrong outputs.',
+            problem: 'Using an alias like `gpt-5.5` instead of a versioned model ID means any provider update silently changes model behavior. Teams discover the regression only when users report wrong outputs.',
             fix: 'Use versioned model identifiers in production deployments. Document which version the prompt was tuned on. Upgrade only after running the regression suite against the new version.',
           },
           {
@@ -243,6 +243,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'What is the difference between prompt brittleness and prompt injection?',
             a: 'Prompt brittleness is a reliability failure: the prompt breaks on legitimate input variations outside its test distribution. Prompt injection is a security failure: a malicious actor deliberately crafts input to override prompt instructions. Both are prompt design flaws, but brittleness is addressed by robustness techniques, while injection requires input sanitization and privilege separation. See [prompt injection and security](/prompt-engineering/prompt-injection-and-security) for injection-specific mitigations.',
           },
+          {
+            q: 'Does pinning a dated model version keep a prompt stable permanently?',
+            a: 'No. A dated snapshot only freezes behaviour until the provider retires it. OpenAI\'s deprecations page lists gpt-5 and gpt-5-2025-08-07 with a shutdown date of 11 December 2026 (announced on 11 June 2026) and recommends gpt-6.2-sol as the replacement. Pinning therefore buys time to run your regression suite on the replacement, it does not remove the migration. Track each provider\'s deprecation page and re-run the full test set well before the shutdown date.',
+          },
         ],
       },
       relatedReading: {
@@ -277,7 +281,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'en',
       about: [
@@ -307,7 +311,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'Prompt-Brittleness reduzieren: 7 Techniken (2026)',
     twitterDescription: '7 Techniken gegen stille Prompt-Fehler in Produktion. Structured Output, Regressionstests, Version-Pinning — das komplette Playbook.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Advanced',
     audience: 'Entwickler und Prompt-Ingenieure, die Prompts in der Produktion verwalten',
@@ -319,7 +323,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7 Techniken: strukturierte Ausgabe, Few-Shot-Beispiele, defensive Anweisungen, Eingabeparametrisierung, Regressionstests, Model-Version-Pinning, Output-Validierung',
       '5 Grundursachen: implizite Formaterwartungen, Happy-Path-Tests, Modellversions-Empfindlichkeit, Kontext-Kontamination, zu spezifische Formulierungen',
       'Temperaturbereich für Brittleness-Tests: 0,0, 0,5 und 1,0',
-      'Modellversion-Aliase (z. B. `gpt-5`) aktualisieren sich stillschweigend; pinnen Sie immer einen datierten Identifikator in der Produktion',
+      'Modellversion-Aliase (z. B. `gpt-5.5`) aktualisieren sich stillschweigend; pinnen Sie immer einen datierten Identifikator in der Produktion',
     ],
     toc: [
       { label: 'Prompt-Brittleness ist ein stiller Fehlermodus', anchor: 'what-is-prompt-brittleness' },
@@ -388,7 +392,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Defensive Anweisungen schreiben** — Geben Sie an, was das Modell tun soll, wenn die Eingabe fehlend, mehrdeutig oder außerhalb des Geltungsbereichs ist. Beispiel: „Wenn kein Datum gefunden wird, geben Sie `null` zurück. Raten Sie nicht." Ohne dies füllt das Modell Lücken mit plausibel klingenden Standardwerten.',
           '**Eingaben parametrisieren** — Ersetzen Sie hartcodierte Werte und Inline-Beispiele durch benannte Variablen (`{{customer_name}}`, `{{document_text}}`). Parametrisierte Prompts sind leichter zu testen und verhindern versehentliche Überanpassung an Beispielwerte.',
           '**Vor der Bereitstellung einen Regressions-Testsatz erstellen** — Stellen Sie 20+ Testfälle zusammen, die die erwartete Verteilung plus 5+ Randfälle abdecken. Führen Sie den Testsatz vor jedem Modell-Upgrade oder Prompt-Änderung aus.',
-          '**Modellversionen in der Produktion pinnen** — Verwenden Sie versionierte Modell-Identifikatoren (z. B. `gpt-5-2025-08-07`) in der Produktion. Aktualisieren Sie nur nach Ausführung der vollständigen Regressions-Suite gegen die neue Version.',
+          '**Modellversionen in der Produktion pinnen** — Verwenden Sie versionierte Modell-Identifikatoren (z. B. `gpt-5.5-2026-04-23`) in der Produktion. Aktualisieren Sie nur nach Ausführung der vollständigen Regressions-Suite gegen die neue Version.',
           '**Eine Output-Validierungsschicht hinzufügen** — Validieren Sie die Modellausgabe programmgesteuert, bevor Sie sie weitergeben. Überprüfen Sie Typ, Schema, Länge oder erforderliche Feldpräsenz. Geben Sie bei Validierungsfehlern ein kontrolliertes Fallback zurück — nicht die rohe Modellausgabe.',
         ],
         callouts: [
@@ -465,7 +469,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Kein Modellversions-Pinning',
-            problem: 'Die Verwendung eines Alias wie `gpt-5` anstelle einer versionierten Modell-ID bedeutet, dass jedes Provider-Update das Modellverhalten stillschweigend ändert. Teams entdecken die Regression nur, wenn Benutzer falsche Ausgaben melden.',
+            problem: 'Die Verwendung eines Alias wie `gpt-5.5` anstelle einer versionierten Modell-ID bedeutet, dass jedes Provider-Update das Modellverhalten stillschweigend ändert. Teams entdecken die Regression nur, wenn Benutzer falsche Ausgaben melden.',
             fix: 'Verwenden Sie versionierte Modell-Identifikatoren in Produktions-Deployments. Dokumentieren Sie, welche Version der Prompt abgestimmt wurde. Aktualisieren Sie nur nach Ausführung der Regressions-Suite gegen die neue Version.',
           },
           {
@@ -541,6 +545,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'Sind diese Brittleness-Techniken für den deutschen Mittelstand geeignet?',
             a: 'Absolut. Mittelstand-Unternehmen mit begrenzten IT-Ressourcen profitieren besonders von strukturierten Ausgabe- und Regressions-Testsets — diese verhindern teure Support-Eskalationen. Few-Shot-Beispiele und Model-Version-Pinning sind mit Minimalkonfiguration implementierbar. BSI IT-Grundschutz-Standards in Deutschland erfordern nachweisbare Qualitätssicherung für AI-Systeme; Regression-Testing liefert diese Dokumentation. Starten Sie mit 3 Prompts, und skalieren Sie basierend auf Ergebnissen.',
           },
+          {
+            q: 'Hält das Festlegen einer datierten Modellversion einen Prompt dauerhaft stabil?',
+            a: 'Nein. Ein datierter Snapshot friert das Verhalten nur ein, bis der Anbieter ihn abschaltet. Die Deprecations-Seite von OpenAI führt gpt-5 und gpt-5-2025-08-07 mit dem Abschaltdatum 11. Dezember 2026 (angekündigt am 11. Juni 2026) und empfiehlt gpt-6.2-sol als Ersatz. Das Festlegen verschafft also Zeit, Ihre Regressionssuite auf dem Nachfolger laufen zu lassen, erspart die Migration aber nicht. Beobachten Sie die Deprecation-Seite jedes Anbieters und führen Sie das vollständige Testset deutlich vor dem Abschaltdatum erneut aus.',
+          },
         ],
       },
       relatedReading: {
@@ -575,7 +583,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/de/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'de',
       about: [
@@ -605,7 +613,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'Fragilidad de prompts: 7 técnicas',
     twitterDescription: '7 técnicas para evitar que tus prompts fallen silenciosamente en producción. Salida estructurada, pruebas de regresión, version pinning.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8 min de lectura',
     educationalLevel: 'Advanced',
     audience: 'Desarrolladores y prompt engineers que gestionan prompts en producción',
@@ -617,7 +625,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7 técnicas: salida estructurada, ejemplos few-shot, instrucciones defensivas, parametrización de entrada, pruebas de regresión, version pinning del modelo, validación de salida',
       '5 causas raíz: expectativas de formato implícitas, pruebas solo del happy path, sensibilidad a la versión del modelo, contaminación de contexto, redacción demasiado específica',
       'Rango de temperatura para pruebas de fragilidad: 0.0, 0.5 y 1.0',
-      'Los alias de versión del modelo (por ejemplo, `gpt-5`) se actualizan silenciosamente; siempre fija un identificador con fecha en producción',
+      'Los alias de versión del modelo (por ejemplo, `gpt-5.5`) se actualizan silenciosamente; siempre fija un identificador con fecha en producción',
     ],
     toc: [
       { label: 'La fragilidad de prompts es un modo de fallo silencioso', anchor: 'what-is-prompt-brittleness' },
@@ -686,7 +694,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Escribe instrucciones defensivas** — Especifica qué debe hacer el modelo cuando la entrada falta, es ambigua o está fuera del alcance. Ejemplo: "Si no se encuentra ninguna fecha, devuelve `null`. No adivines." Sin esto, el modelo rellena los huecos con valores predeterminados plausibles.',
           '**Parametriza las entradas** — Reemplaza los valores codificados de forma fija y los ejemplos en línea con variables nombradas (`{{customer_name}}`, `{{document_text}}`). Los prompts parametrizados son más fáciles de probar sistemáticamente y previenen el sobreajuste accidental a los valores de ejemplo.',
           '**Construye un conjunto de pruebas de regresión antes del despliegue** — Reúne 20+ casos de prueba que cubran la distribución esperada más 5+ casos límite. Ejecuta el conjunto de pruebas antes de cada actualización del modelo o cambio del prompt.',
-          '**Fija las versiones del modelo en producción** — Usa identificadores de modelo versionados (por ejemplo, `gpt-5-2025-08-07`) en producción. Actualiza solo tras ejecutar la suite de regresión completa contra la nueva versión.',
+          '**Fija las versiones del modelo en producción** — Usa identificadores de modelo versionados (por ejemplo, `gpt-5.5-2026-04-23`) en producción. Actualiza solo tras ejecutar la suite de regresión completa contra la nueva versión.',
           '**Añade una capa de validación de salida** — Valida la salida del modelo de forma programática antes de pasarla a los sistemas posteriores. Comprueba tipo, esquema, longitud o presencia de campos requeridos. Devuelve un fallback controlado — no la salida bruta del modelo — ante fallos de validación.',
         ],
         callouts: [
@@ -763,7 +771,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Sin version pinning del modelo',
-            problem: 'Usar un alias como `gpt-5` en lugar de un identificador de modelo versionado significa que cualquier actualización del proveedor cambia silenciosamente el comportamiento del modelo. Los equipos descubren la regresión solo cuando los usuarios reportan salidas incorrectas.',
+            problem: 'Usar un alias como `gpt-5.5` en lugar de un identificador de modelo versionado significa que cualquier actualización del proveedor cambia silenciosamente el comportamiento del modelo. Los equipos descubren la regresión solo cuando los usuarios reportan salidas incorrectas.',
             fix: 'Usa identificadores de modelo versionados en los despliegues de producción. Documenta en qué versión se ajustó el prompt. Actualiza solo tras ejecutar la suite de regresión contra la nueva versión.',
           },
           {
@@ -831,6 +839,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: '¿Cuál es la diferencia entre fragilidad de prompts e injection de prompts?',
             a: 'La fragilidad de prompts es un fallo de fiabilidad: el prompt se rompe en variaciones de entrada legítimas fuera de su distribución de pruebas. La prompt injection es un fallo de seguridad: un actor malicioso crea deliberadamente una entrada para anular las instrucciones del prompt. Ambos son defectos de diseño del prompt, pero la fragilidad se aborda con técnicas de robustez, mientras que la injection requiere saneamiento de entrada y separación de privilegios. Consulta [prompt injection y seguridad](/es/prompt-engineering/prompt-injection-and-security) para mitigaciones específicas de injection.',
           },
+          {
+            q: '¿Fijar una versión de modelo con fecha mantiene estable un prompt para siempre?',
+            a: 'No. Una instantánea con fecha solo congela el comportamiento hasta que el proveedor la retira. La página de obsolescencias de OpenAI incluye gpt-5 y gpt-5-2025-08-07 con fecha de cierre el 11 de diciembre de 2026 (anunciada el 11 de junio de 2026) y recomienda gpt-6.2-sol como sustituto. Fijar la versión, por tanto, da tiempo para ejecutar tu suite de regresión con el sustituto, pero no elimina la migración. Sigue la página de obsolescencias de cada proveedor y vuelve a ejecutar el conjunto de pruebas completo mucho antes de la fecha de cierre.',
+          },
         ],
       },
       relatedReading: {
@@ -865,7 +877,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/es/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'es',
       about: [
@@ -896,7 +908,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'Fragilidade de prompts: 7 técnicas',
     twitterDescription: '7 técnicas para evitar que seus prompts falhem silenciosamente em produção. Saída estruturada, testes de regressão, version pinning.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8 min de leitura',
     educationalLevel: 'Advanced',
     audience: 'Desenvolvedores e engenheiros de prompts que gerenciam prompts em produção',
@@ -908,7 +920,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7 técnicas: saída estruturada, exemplos few-shot, instruções defensivas, parametrização de entrada, testes de regressão, version pinning do modelo, validação de saída',
       '5 causas raiz: expectativas de formato implícitas, testes apenas do happy path, sensibilidade à versão do modelo, contaminação de contexto, redação excessivamente específica',
       'Faixa de temperatura para testes de fragilidade: 0.0, 0.5 e 1.0',
-      'Aliases de versão do modelo (ex.: `gpt-5`) se atualizam silenciosamente; sempre fixe um identificador com data em produção',
+      'Aliases de versão do modelo (ex.: `gpt-5.5`) se atualizam silenciosamente; sempre fixe um identificador com data em produção',
     ],
     toc: [
       { label: 'Fragilidade de prompts é um modo de falha silencioso', anchor: 'what-is-prompt-brittleness' },
@@ -977,7 +989,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Escreva instruções defensivas** — Especifique o que o modelo deve fazer quando a entrada estiver ausente, ambígua ou fora do escopo. Exemplo: "Se nenhuma data for encontrada, retorne `null`. Não adivinhe." Sem isso, o modelo preenche lacunas com padrões plausíveis.',
           '**Parametrize as entradas** — Substitua valores codificados e exemplos inline por variáveis nomeadas (`{{nome_do_cliente}}`, `{{texto_do_documento}}`). Prompts parametrizados são mais fáceis de testar sistematicamente e evitam o superajuste acidental a valores de exemplo.',
           '**Monte um conjunto de testes de regressão antes de implantar** — Reúna 20+ casos de teste cobrindo a distribuição esperada mais 5+ casos limítrofes. Execute o conjunto de testes antes de cada atualização de modelo ou mudança de prompt.',
-          '**Fixe as versões do modelo em produção** — Use identificadores de modelo versionados (ex.: `gpt-5-2025-08-07`) em produção. Atualize somente após executar a suíte de regressão completa contra a nova versão.',
+          '**Fixe as versões do modelo em produção** — Use identificadores de modelo versionados (ex.: `gpt-5.5-2026-04-23`) em produção. Atualize somente após executar a suíte de regressão completa contra a nova versão.',
           '**Adicione uma camada de validação de saída** — Valide a saída do modelo programaticamente antes de passá-la para sistemas subsequentes. Verifique tipo, schema, comprimento ou presença de campos obrigatórios. Retorne um fallback controlado — não a saída bruta do modelo — em caso de falhas de validação.',
         ],
         callouts: [
@@ -1054,7 +1066,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Sem version pinning do modelo',
-            problem: 'Usar um alias como `gpt-5` em vez de um identificador de modelo versionado significa que qualquer atualização do provedor altera silenciosamente o comportamento do modelo. As equipes descobrem a regressão somente quando os usuários reportam saídas incorretas.',
+            problem: 'Usar um alias como `gpt-5.5` em vez de um identificador de modelo versionado significa que qualquer atualização do provedor altera silenciosamente o comportamento do modelo. As equipes descobrem a regressão somente quando os usuários reportam saídas incorretas.',
             fix: 'Use identificadores de modelo versionados nas implantações de produção. Documente em qual versão o prompt foi ajustado. Atualize somente após executar a suíte de regressão contra a nova versão.',
           },
           {
@@ -1122,6 +1134,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'Qual é a diferença entre fragilidade de prompts e injeção de prompts?',
             a: 'A fragilidade de prompts é uma falha de confiabilidade: o prompt quebra em variações de entrada legítimas fora de sua distribuição de testes. A injeção de prompts é uma falha de segurança: um agente malicioso cria deliberadamente uma entrada para substituir as instruções do prompt. Ambas são defeitos de design do prompt, mas a fragilidade é abordada com técnicas de robustez, enquanto a injeção requer sanitização de entrada e separação de privilégios. Consulte [injeção de prompts e segurança](/pt/prompt-engineering/prompt-injection-and-security) para mitigações específicas de injeção.',
           },
+          {
+            q: 'Fixar uma versão de modelo datada mantém um prompt estável para sempre?',
+            a: 'Não. Um snapshot datado só congela o comportamento até o provedor aposentá-lo. A página de descontinuações da OpenAI lista gpt-5 e gpt-5-2025-08-07 com data de encerramento em 11 de dezembro de 2026 (anunciada em 11 de junho de 2026) e recomenda o gpt-6.2-sol como substituto. Fixar a versão, portanto, ganha tempo para rodar sua suíte de regressão no substituto, mas não elimina a migração. Acompanhe a página de descontinuações de cada provedor e execute o conjunto de testes completo bem antes da data de encerramento.',
+          },
         ],
       },
       relatedReading: {
@@ -1156,7 +1172,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/pt/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'pt-BR',
       about: [
@@ -1187,7 +1203,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'Fragilité des Prompts : 7 Techniques (2026)',
     twitterDescription: '7 techniques pour empêcher vos prompts de casser silencieusement en production. Output structuré, tests de régression, version pinning.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8 min de lecture',
     educationalLevel: 'Advanced',
     audience: 'Développeurs et ingénieurs de prompts gérant des prompts en production',
@@ -1199,7 +1215,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7 techniques : sortie structurée, exemples few-shot, instructions défensives, paramétrisation des entrées, tests de régression, verrouillage de version du modèle, validation de sortie',
       '5 causes racines : attentes de format implicites, tests happy-path uniquement, sensibilité à la version du modèle, contamination du contexte, formulations trop spécifiques',
       'Plage de température pour les tests de fragilité : 0.0, 0.5 et 1.0',
-      'Les alias de version du modèle (par ex. `gpt-5`) se mettent à jour silencieusement ; épinglez toujours un identifiant daté en production',
+      'Les alias de version du modèle (par ex. `gpt-5.5`) se mettent à jour silencieusement ; épinglez toujours un identifiant daté en production',
     ],
     toc: [
       { label: 'La fragilité des prompts : un mode de défaillance silencieux', anchor: 'what-is-prompt-brittleness' },
@@ -1268,7 +1284,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Écrire des instructions défensives** — Spécifiez ce que le modèle doit faire quand l\'entrée est manquante, ambiguë ou hors du champ. Exemple : \"Si aucune date n\'est trouvée, retournez `null`. Ne devinez pas.\" Sans ceci, le modèle remplit les lacunes avec des valeurs par défaut plausiblement sonnantes.',
           '**Paramétrer les entrées** — Remplacez les valeurs codées en dur et les exemples en ligne par des variables nommées (`{{customer_name}}`, `{{document_text}}`). Les prompts paramétrés sont plus faciles à tester systématiquement et préviennent le surapprentissage accidentel aux valeurs d\'exemple.',
           '**Construire un ensemble de tests de régression avant le déploiement** — Assemblez 20+ cas de test couvrant la distribution attendue plus 5+ cas limites. Exécutez l\'ensemble de tests avant chaque mise à niveau du modèle ou changement de prompt.',
-          '**Épingler les versions du modèle en production** — Utilisez des identifiants de modèle versionnés (par ex. `gpt-5-2025-08-07`) en production. Mettez à jour uniquement après avoir exécuté la suite complète de régression contre la nouvelle version.',
+          '**Épingler les versions du modèle en production** — Utilisez des identifiants de modèle versionnés (par ex. `gpt-5.5-2026-04-23`) en production. Mettez à jour uniquement après avoir exécuté la suite complète de régression contre la nouvelle version.',
           '**Ajouter une couche de validation de sortie** — Validez la sortie du modèle par programmation avant de la transmettre en aval. Vérifiez le type, le schéma, la longueur ou la présence de champs obligatoires. Retournez un fallback contrôlé — pas la sortie brute du modèle — en cas d\'échec de validation.',
         ],
         callouts: [
@@ -1345,7 +1361,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Pas d\'épinglage de version du modèle',
-            problem: 'Utiliser un alias comme `gpt-5` au lieu d\'un ID de modèle versionné signifie que toute mise à jour du fournisseur change silencieusement le comportement du modèle. Les équipes découvrent la régression uniquement quand les utilisateurs signalent des sorties incorrectes.',
+            problem: 'Utiliser un alias comme `gpt-5.5` au lieu d\'un ID de modèle versionné signifie que toute mise à jour du fournisseur change silencieusement le comportement du modèle. Les équipes découvrent la régression uniquement quand les utilisateurs signalent des sorties incorrectes.',
             fix: 'Utilisez des identifiants de modèle versionnés dans les déploiements de production. Documentez quelle version le prompt a été réglé. Mettez à jour uniquement après avoir exécuté la suite de régression contre la nouvelle version.',
           },
           {
@@ -1421,6 +1437,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'Comment la fragilité s\'applique-t-elle à la conformité avec la CNIL en France ?',
             a: 'Quand les prompts gèrent des données sensibles professionnelles (données financières, dossiers médicaux, informations juridiques), la CNIL recommande des contrôles de fiabilité explicites. L\'épinglage de version du modèle et les tests de régression démontrent que vous maintenez une cohérence de traitement requise pour la conformité avec le Règlement général sur la protection des données (RGPD). La validation de sortie s\'aligne sur les obligations de contrôle d\'accès et d\'intégrité des données.',
           },
+          {
+            q: 'Épingler une version de modèle datée garde-t-il un prompt stable pour toujours ?',
+            a: 'Non. Un instantané daté ne fige le comportement que jusqu\'à ce que le fournisseur le retire. La page des dépréciations d\'OpenAI indique gpt-5 et gpt-5-2025-08-07 avec une date d\'arrêt au 11 décembre 2026 (annoncée le 11 juin 2026) et recommande gpt-6.2-sol comme remplaçant. L\'épinglage gagne donc du temps pour exécuter votre suite de régression sur le remplaçant, mais n\'évite pas la migration. Suivez la page de dépréciations de chaque fournisseur et relancez le jeu de tests complet bien avant la date d\'arrêt.',
+          },
         ],
       },
       relatedReading: {
@@ -1455,7 +1475,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/fr/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'fr',
       about: [
@@ -1485,7 +1505,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'プロンプト脆弱性を低減する7つのテクニック',
     twitterDescription: '本番環境でプロンプトが静かに壊れるのを防ぐ7つのテクニック。構造化出力、回帰テスト、バージョン固定。',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8分で読める',
     educationalLevel: 'Advanced',
     audience: '本番環境でプロンプトを管理する開発者とプロンプトエンジニア',
@@ -1497,7 +1517,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7つのテクニック：構造化出力、Few-Shot例、防御的指示、入力パラメータ化、回帰テスト、モデルバージョン固定、出力検証',
       '5つの根本原因：暗黙的な形式の期待、ハッピーパステスト、モデルバージョン感度、コンテキスト汚染、過度に特定のフレーズ',
       '脆弱性テストの温度範囲：0.0、0.5、1.0',
-      'モデルバージョンエイリアス（例：`gpt-5`）は静かに更新されます。本番環境では常に日付付き識別子をピンします。',
+      'モデルバージョンエイリアス（例：`gpt-5.5`）は静かに更新されます。本番環境では常に日付付き識別子をピンします。',
     ],
     toc: [
       { label: 'プロンプト脆弱性の定義と仕組み', anchor: 'what-is-prompt-brittleness' },
@@ -1566,7 +1586,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**防御的指示を書く** — 入力が欠落している、あいまいである、または範囲外の場合にモデルが何をすべきかを指定します。例：「日付が見つからない場合は、`null`を返します。推測しないでください。」これなしで、モデルはもっともらしく聞こえるデフォルト値でギャップを埋めます。',
           '**入力をパラメータ化する** — ハードコードされた値とインライン例を名前付き変数（`{{customer_name}}`、`{{document_text}}`）に置き換えます。パラメータ化されたプロンプトはテストが容易で、例の値への偶発的なオーバーフィッティングを防ぎます。',
           '**デプロイ前に回帰テストセットを構築する** — 予想される分布プラス5以上のエッジケースをカバーする20以上のテストケースを組み立てます。モデルのアップグレードまたはプロンプトの変更の前にテストセットを実行します。',
-          '**本番環境でモデルバージョンをピンします** — 本番環境ではバージョン付きモデル識別子（例：`gpt-5-2025-08-07`）を使用します。新しいバージョンに対して完全な回帰スイートを実行した後にのみ更新します。',
+          '**本番環境でモデルバージョンをピンします** — 本番環境ではバージョン付きモデル識別子（例：`gpt-5.5-2026-04-23`）を使用します。新しいバージョンに対して完全な回帰スイートを実行した後にのみ更新します。',
           '**出力検証レイヤーを追加する** — 下流に渡す前に、モデル出力をプログラムで検証します。タイプ、スキーマ、長さ、または必要なフィールドの存在を確認します。検証失敗時に — 生のモデル出力ではなく — 制御されたフォールバックを返します。',
         ],
         callouts: [
@@ -1643,7 +1663,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'モデルバージョン固定なし',
-            problem: '`gpt-5`のようなエイリアスをバージョン付きモデルIDの代わりに使用すると、プロバイダの更新によってモデルの動作が静かに変わります。チームはユーザーが誤った出力を報告して初めてリグレッションに気づきます。',
+            problem: '`gpt-5.5`のようなエイリアスをバージョン付きモデルIDの代わりに使用すると、プロバイダの更新によってモデルの動作が静かに変わります。チームはユーザーが誤った出力を報告して初めてリグレッションに気づきます。',
             fix: '本番環境のデプロイメントではバージョン付きモデル識別子を使用します。プロンプトがどのバージョンで調整されたかを文書化します。新しいバージョンに対して回帰スイートを実行した後にのみアップグレードします。',
           },
           {
@@ -1711,6 +1731,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'プロンプト脆弱性とプロンプト注入の違いは何ですか？',
             a: 'プロンプト脆弱性は信頼性の失敗です：プロンプトはテスト分布の外の合法的な入力バリエーションで破損します。プロンプト注入はセキュリティの失敗です：悪意のあるアクターがプロンプト指示をオーバーライドするために入力を意図的に作成します。どちらもプロンプト設計の欠陥ですが、脆弱性は堅牢性テクニックで対処され、注入は入力サニタイゼーションと特権分離が必要です。注入固有の緩和については、[プロンプト注入とセキュリティ](/ja/prompt-engineering/prompt-injection-and-security)を参照してください。',
           },
+          {
+            q: '日付付きのモデルバージョンを固定すれば、プロンプトは永久に安定しますか？',
+            a: 'いいえ。日付付きスナップショットが動作を固定するのは、提供元が提供終了にするまでです。OpenAIの非推奨ページには、gpt-5とgpt-5-2025-08-07が2026年12月11日に終了（2026年6月11日に告知）と記載され、後継としてgpt-6.2-solが推奨されています。したがって、固定は後継モデルで回帰テストを実行する時間を稼ぐだけで、移行そのものはなくなりません。各提供元の非推奨ページを確認し、終了日よりかなり前にテストセット全体を再実行してください。',
+          },
         ],
       },
       relatedReading: {
@@ -1745,7 +1769,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/ja/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'ja',
       about: [
@@ -1775,7 +1799,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: '减少Prompt脆弱性：7种技术',
     twitterDescription: '7种技术防止Prompt在生产环境中静默失败。结构化输出、回归测试、版本固定。',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '阅读约8分钟',
     educationalLevel: 'Advanced',
     audience: '在生产环境中管理Prompt的开发者和Prompt工程师',
@@ -1787,7 +1811,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7种技术：结构化输出、Few-Shot示例、防御性指令、输入参数化、回归测试、模型版本固定、输出验证',
       '5个根本原因：隐含的格式期望、仅正常路径测试、模型版本敏感性、上下文污染、过度特定的措辞',
       '脆弱性测试的温度范围：0.0、0.5、1.0',
-      '模型版本别名（例如`gpt-5`）会静默更新；始终在生产环境中固定带日期的标识符。',
+      '模型版本别名（例如`gpt-5.5`）会静默更新；始终在生产环境中固定带日期的标识符。',
     ],
     toc: [
       { label: 'Prompt脆弱性：一种静默失败模式', anchor: 'what-is-prompt-brittleness' },
@@ -1856,7 +1880,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**编写防御性指令** — 指定当输入缺失、模糊或超出范围时模型应该做什么。示例："如果找不到日期，返回`null`。不要猜测。"没有这个，模型会用看似合理的默认值填补空白。',
           '**参数化输入** — 用命名变量（`{{customer_name}}`、`{{document_text}}`）替换硬编码值和内联示例。参数化Prompt更容易系统地测试，防止意外过拟合示例值。',
           '**部署前构建回归测试集** — 组装20多个测试案例，覆盖预期分布加5个以上的边界情况。在每次模型升级或Prompt更改前运行测试集。',
-          '**在生产环境中固定模型版本** — 在生产中使用带版本的模型标识符（例如`gpt-5-2025-08-07`）。仅在对新版本运行完整回归套件后更新。',
+          '**在生产环境中固定模型版本** — 在生产中使用带版本的模型标识符（例如`gpt-5.5-2026-04-23`）。仅在对新版本运行完整回归套件后更新。',
           '**添加输出验证层** — 在向下游传递前以编程方式验证模型输出。检查类型、架构、长度或必需字段存在。验证失败时返回受控回退 — 不是原始模型输出。',
         ],
         callouts: [
@@ -1933,7 +1957,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: '无模型版本固定',
-            problem: '使用别名如`gpt-5`而不是带版本的模型ID意味着任何提供商更新会静默改变模型行为。团队仅在用户报告不正确的输出时发现回归。',
+            problem: '使用别名如`gpt-5.5`而不是带版本的模型ID意味着任何提供商更新会静默改变模型行为。团队仅在用户报告不正确的输出时发现回归。',
             fix: '在生产部署中使用带版本的模型标识符。文档化Prompt调整的版本。仅在对新版本运行回归套件后升级。',
           },
           {
@@ -2001,6 +2025,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'Prompt脆弱性和Prompt注入的区别是什么？',
             a: 'Prompt脆弱性是可靠性失败：Prompt在其测试分布外的合法输入变化中破损。Prompt注入是安全失败：恶意行为者故意创建输入以覆盖Prompt指令。两者都是Prompt设计缺陷，但脆弱性通过稳健性技术解决，注入需要输入清理和特权分离。参见[Prompt注入和安全](/zh/prompt-engineering/prompt-injection-and-security)了解注入特定的缓解。',
           },
+          {
+            q: '固定带日期的模型版本能让提示词永久保持稳定吗？',
+            a: '不能。带日期的快照只在提供方将其下线之前冻结行为。OpenAI 的弃用页面列出 gpt-5 和 gpt-5-2025-08-07 的停用日期为 2026 年 12 月 11 日（2026 年 6 月 11 日公布），并推荐 gpt-6.2-sol 作为替代。因此，固定版本只是为在替代模型上运行回归测试争取时间，并不能免去迁移。请关注各提供方的弃用页面，并在停用日期之前很早就重新运行完整测试集。',
+          },
         ],
       },
       relatedReading: {
@@ -2035,7 +2063,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/zh/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'zh',
       about: [
@@ -2066,7 +2094,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: 'هشاشة الـ prompt: 7 تقنيات',
     twitterDescription: '⁨7⁩ تقنيات لمنع فشل الـ ⁨prompts⁩ الصامت في بيئة الإنتاج. الإخراج المهيكل، واختبار الانحدار، وتثبيت الإصدار.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Advanced',
     audience: 'المطوِّرون ومهندسو الـ prompt الذين يديرون الـ prompts في بيئة الإنتاج',
@@ -2078,7 +2106,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7 تقنيات: الإخراج المهيكل، وأمثلة few-shot، والتعليمات الدفاعية، وقوالب المدخلات، واختبار الانحدار، وتثبيت إصدار النموذج، والتحقق من الإخراج',
       '5 أسباب جذرية: توقعات تنسيق ضمنية، واختبار المسار السعيد فقط، والحساسية لإصدار النموذج، وتلوُّث السياق، والصياغة المفرطة في التحديد',
       'نطاق درجة الحرارة لاختبار الهشاشة: 0.0 و0.5 و1.0',
-      'أسماء الإصدارات المختصرة (مثل `gpt-5`) تُحدَّث بصمت؛ استخدم دائمًا معرِّفًا مُؤرَّخًا في الإنتاج',
+      'أسماء الإصدارات المختصرة (مثل `gpt-5.5`) تُحدَّث بصمت؛ استخدم دائمًا معرِّفًا مُؤرَّخًا في الإنتاج',
     ],
     toc: [
       { label: 'هشاشة الـ prompt: وضع فشل صامت', anchor: 'what-is-prompt-brittleness' },
@@ -2147,7 +2175,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**اكتب تعليمات دفاعية** — حدِّد ما يجب على النموذج فعله عند غياب المدخل أو غموضه أو خروجه عن النطاق. مثال: "إذا لم تُعثر على تاريخ، أعِد `null`. لا تخمِّن." دون ذلك يملأ النموذج الفراغات بقيم افتراضية معقولة.',
           '**قوْلِب المدخلات** — استبدِل القيم المُضمَّنة بثبات والأمثلة المُدرَجة مباشرةً بمتغيِّرات مُسمَّاة (`{{customer_name}}`، `{{document_text}}`). الـ prompts المُقوْلَبة أسهل في الاختبار المنهجي وتمنع الضبط الزائد العرضي على قيم الأمثلة.',
           '**ابنِ مجموعة اختبار انحدار قبل النشر** — اجمع 20+ حالة اختبار تُغطي التوزيع المتوقَّع إضافةً إلى 5+ حالات حافة. شغِّل مجموعة الاختبار قبل كل تحديث للنموذج أو تغيير في الـ prompt.',
-          '**ثبِّت إصدارات النموذج في الإنتاج** — استخدم معرِّفات نموذج مُصدَّرة (مثل `gpt-5-2025-08-07`) في الإنتاج. حدِّث فقط بعد تشغيل مجموعة الانحدار الكاملة مقابل الإصدار الجديد.',
+          '**ثبِّت إصدارات النموذج في الإنتاج** — استخدم معرِّفات نموذج مُصدَّرة (مثل `gpt-5.5-2026-04-23`) في الإنتاج. حدِّث فقط بعد تشغيل مجموعة الانحدار الكاملة مقابل الإصدار الجديد.',
           '**أضِف طبقة تحقق من الإخراج** — تحقَّق من إخراج النموذج برمجيًا قبل تمريره للأنظمة اللاحقة. تحقَّق من النوع والمخطط والطول ووجود الحقول المطلوبة. أعِد استجابةً احتياطية مُتحكَّمًا بها — لا الإخراج الخام للنموذج — عند فشل التحقق.',
         ],
         callouts: [
@@ -2224,7 +2252,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'عدم تثبيت إصدار النموذج',
-            problem: 'استخدام اسم مختصر مثل `gpt-5` بدلًا من معرِّف نموذج مُصدَّر يعني أن أي تحديث من المزوِّد يُغيِّر سلوك النموذج بصمت. تكتشف الفِرَق الانحدارَ فقط عندما يُبلِّغ المستخدمون عن إخراجات خاطئة.',
+            problem: 'استخدام اسم مختصر مثل `gpt-5.5` بدلًا من معرِّف نموذج مُصدَّر يعني أن أي تحديث من المزوِّد يُغيِّر سلوك النموذج بصمت. تكتشف الفِرَق الانحدارَ فقط عندما يُبلِّغ المستخدمون عن إخراجات خاطئة.',
             fix: 'استخدم معرِّفات نموذج مُصدَّرة في عمليات نشر الإنتاج. وثِّق الإصدار الذي ضُبِط عليه الـ prompt. حدِّث فقط بعد تشغيل مجموعة الانحدار مقابل الإصدار الجديد.',
           },
           {
@@ -2292,6 +2320,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'ما الفرق بين هشاشة الـ prompt وحقن الـ prompt؟',
             a: 'هشاشة الـ prompt هي إخفاق موثوقية: يتعطَّل الـ prompt على تباينات مدخلات مشروعة خارج توزيع اختباره. حقن الـ prompt هو إخفاق أمني: يُنشئ جهةٌ خبيثة مدخلًا عمدًا لتجاوز تعليمات الـ prompt. كلاهما خلل في تصميم الـ prompt، لكن الهشاشة تُعالَج بتقنيات المتانة، بينما يستلزم الحقن تعقيم المدخلات وفصل الصلاحيات. اطَّلع على [حقن الـ prompt والأمان](/ar/prompt-engineering/prompt-injection-and-security) للتخفيفات المحددة للحقن.',
           },
+          {
+            q: 'هل يُبقي تثبيت إصدار نموذج مؤرَّخ الموجِّه مستقرًا إلى الأبد؟',
+            a: 'لا. اللقطة المؤرَّخة تثبّت السلوك فقط إلى أن يسحبها المزوّد. تدرج صفحة الإيقاف في OpenAI النموذجين gpt-5 وgpt-5-2025-08-07 بتاريخ إيقاف 11 ديسمبر 2026 (أُعلن في 11 يونيو 2026) وتوصي بـ gpt-6.2-sol بديلاً. لذلك يمنحك التثبيت وقتًا لتشغيل مجموعة اختبارات الانحدار على البديل، لكنه لا يلغي الترحيل. تابع صفحة الإيقاف لدى كل مزوّد، وأعد تشغيل مجموعة الاختبار الكاملة قبل تاريخ الإيقاف بوقت كافٍ.',
+          },
         ],
       },
       relatedReading: {
@@ -2326,7 +2358,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/ar/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'ar',
       about: [
@@ -2357,7 +2389,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: '프롬프트 취약성 줄이기: 7가지 기법',
     twitterDescription: '프롬프트는 입력 변형 시 조용히 실패합니다. 7가지 기법: 구조화된 출력, few-shot 앵커링, 방어적 지시문, 파라미터화, 회귀 테스트, 버전 고정, 출력 검증.',
     publishDate: '2026-04-29',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     readTime: '8분 읽기',
     educationalLevel: 'Advanced',
     audience: '프로덕션에서 프롬프트를 관리하는 개발자 및 프롬프트 엔지니어',
@@ -2369,7 +2401,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '7가지 기법: 구조화된 출력, few-shot 예시, 방어적 지시문, 입력 파라미터화, 회귀 테스트, 모델 버전 고정, 출력 검증',
       '5가지 근본 원인: 암묵적 형식 기대, 해피 패스 테스트, 모델 버전 민감성, 컨텍스트 오염, 과도하게 구체적인 표현',
       '취약성 테스트를 위한 온도 범위: 0.0, 0.5, 1.0',
-      '모델 버전 별칭(예: `gpt-5`)은 자동으로 업데이트됩니다. 프로덕션에서는 항상 날짜가 포함된 식별자를 고정하십시오.',
+      '모델 버전 별칭(예: `gpt-5.5`)은 자동으로 업데이트됩니다. 프로덕션에서는 항상 날짜가 포함된 식별자를 고정하십시오.',
     ],
     toc: [
       { label: '프롬프트 취약성은 조용한 실패 모드입니다', anchor: 'what-is-prompt-brittleness' },
@@ -2438,7 +2470,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**방어적 지시문 작성** — 입력이 누락되거나, 모호하거나, 범위를 벗어났을 때 모델이 해야 할 일을 지정하십시오. 예: "날짜를 찾을 수 없으면 `null`을 반환하십시오. 추측하지 마십시오." 이것 없이는 모델이 그럴듯한 기본값으로 공백을 채웁니다.',
           '**입력 파라미터화** — 하드코딩된 값과 인라인 예시를 명명된 변수(`{{customer_name}}`, `{{document_text}}`)로 교체하십시오. 파라미터화된 프롬프트는 체계적으로 테스트하기 더 쉽고 예시 값에 대한 우발적 과적합을 방지합니다.',
           '**배포 전 회귀 테스트 세트 구축** — 예상 분포와 5개 이상의 엣지 케이스를 포괄하는 20개 이상의 테스트 케이스를 수집하십시오. 모든 모델 업그레이드 또는 프롬프트 변경 전에 테스트 세트를 실행하십시오.',
-          '**프로덕션에서 모델 버전 고정** — 프로덕션에서는 버전이 지정된 모델 식별자(예: `gpt-5-2025-08-07`)를 사용하십시오. 새 버전에 대해 전체 회귀 테스트를 실행한 후에만 업데이트하십시오.',
+          '**프로덕션에서 모델 버전 고정** — 프로덕션에서는 버전이 지정된 모델 식별자(예: `gpt-5.5-2026-04-23`)를 사용하십시오. 새 버전에 대해 전체 회귀 테스트를 실행한 후에만 업데이트하십시오.',
           '**출력 검증 레이어 추가** — 다운스트림으로 전달하기 전에 모델 출력을 프로그래밍 방식으로 검증하십시오. 유형, 스키마, 길이, 또는 필수 필드 존재 여부를 확인하십시오. 검증 실패 시 원시 모델 출력이 아닌 제어된 폴백을 반환하십시오.',
         ],
         callouts: [
@@ -2515,7 +2547,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: '모델 버전 고정 없음',
-            problem: '버전이 지정된 모델 ID 대신 `gpt-5`와 같은 별칭을 사용하면 제공자 업데이트가 모델 동작을 자동으로 변경합니다. 팀은 사용자가 잘못된 출력을 보고할 때까지만 회귀를 발견합니다.',
+            problem: '버전이 지정된 모델 ID 대신 `gpt-5.5`와 같은 별칭을 사용하면 제공자 업데이트가 모델 동작을 자동으로 변경합니다. 팀은 사용자가 잘못된 출력을 보고할 때까지만 회귀를 발견합니다.',
             fix: '프로덕션 배포에서 버전이 지정된 모델 식별자를 사용하십시오. 프롬프트가 어떤 버전에 맞게 조정되었는지 문서화하십시오. 새 버전에 대해 회귀 테스트를 실행한 후에만 업그레이드하십시오.',
           },
           {
@@ -2583,6 +2615,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: '프롬프트 취약성과 프롬프트 주입의 차이는 무엇입니까?',
             a: '프롬프트 취약성은 신뢰성 실패입니다. 프롬프트가 테스트 분포를 벗어난 합법적인 입력 변형에서 깨집니다. 프롬프트 주입은 보안 실패입니다. 악의적인 행위자가 의도적으로 프롬프트 지시문을 무시하도록 입력을 조작합니다. 둘 다 프롬프트 설계 결함이지만, 취약성은 강건성 기법으로 해결되는 반면 주입은 입력 위생 처리와 권한 분리가 필요합니다. 주입별 완화에 대해서는 [프롬프트 주입 및 보안](/ko/prompt-engineering/prompt-injection-and-security)을 참조하십시오.',
           },
+          {
+            q: '날짜가 붙은 모델 버전을 고정하면 프롬프트가 영구적으로 안정적일까요?',
+            a: '아니요. 날짜가 붙은 스냅샷은 제공업체가 이를 종료하기 전까지만 동작을 고정합니다. OpenAI의 지원 중단 페이지에는 gpt-5와 gpt-5-2025-08-07이 2026년 12월 11일 종료(2026년 6월 11일 공지)로 올라 있으며 대체 모델로 gpt-6.2-sol을 권장합니다. 따라서 버전 고정은 대체 모델에서 회귀 테스트를 돌릴 시간을 벌어줄 뿐 마이그레이션 자체를 없애지는 않습니다. 각 제공업체의 지원 중단 페이지를 확인하고, 종료일보다 한참 앞서 전체 테스트 세트를 다시 실행하세요.',
+          },
         ],
       },
       relatedReading: {
@@ -2617,7 +2653,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/ko/prompt-engineering/how-to-reduce-prompt-brittleness',
       inLanguage: 'ko',
       about: [
