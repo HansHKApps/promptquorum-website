@@ -1,2602 +1,2502 @@
-// Auto-generated from src/lib/local-llms/content.ts
 // Slug: double-local-llm-speed
-// Generated: 2026-05-03T11:33:08.370Z
+// Refreshed 2026-12-11 (full-depth refresh; JSON-LD is generated from the visible sections)
 
 import type { Language } from "@/lib/blog/blogContent";
 
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Hardware & Performance',
-      title: 'How to Double Local LLM Speed: Optimization Techniques',
-      heroImage: '/images/double-local-llm-speed-overview-hero-en.webp',
-      seoTitle: 'How to Double Local LLM Speed: Optimization Guide 2026',
-      intro: 'Local LLMs can be 2-3× faster with proper optimization. Techniques include: disabling logging, reducing batch size, optimizing quantization, using faster inference engines, and GPU memory tuning. Combining these techniques can achieve 2× speed improvement with no quality loss.',
-      metaDescription: 'Speed up local LLM inference by 2-3× in 2026: GPU tuning, batch size, quantization. Production optimization techniques with benchmarks included.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Local LLMs can be 2-3× faster with proper optimization. Techniques include: disabling logging, reducing batch size, optimizing quantization, using faster inference engines, and GPU memory tuning.**',
-      audience: 'Engineers deploying local LLMs in production or enterprise environments',
-      readTime: '10 min read',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'local LLM speed optimization',
-      toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'How Does GPU Memory Utilization Affect Speed?', anchor: '#gpu-memory' },
-        { label: 'What Batch Size Maximizes Throughput?', anchor: '#batch-size' },
-        { label: 'Which Inference Engine Is Fastest?', anchor: '#engine-tuning' },
-        { label: 'Does Quantization Speed Up Inference?', anchor: '#quantization-speed' },
-        { label: 'How Much Speed Can You Realistically Gain?', anchor: '#practical-gains' },
-        { label: 'Common Mistakes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Local LLMs can run 2-3x faster with no quality loss by combining GPU memory tuning, disabling verbose logging, reducing batch size for single-user chat, choosing a faster inference engine, and matching quantization to your hardware.' },
-            { type: 'plain-terms', text: "If your local model feels slow, it's usually a settings problem, not a hardware limit. Turning off debug logging, adjusting how many requests get batched together, picking a leaner inference engine like llama.cpp over a heavier one, and making sure the GPU is actually being used fully can often double your tokens-per-second without changing anything about the model itself." },
-          ],
-          items: [
-            '**Disable logging/debugging** (easy): ~10% speed gain.',
-            '**Use Q4 quantization** (easy): Same speed, smaller VRAM.',
-            '**Optimize batch size** (medium): 2-3× speed for batch processing.',
-            '**Use vLLM instead of Ollama** (hard): 2-5× speed for concurrent requests.',
-            '**GPU memory utilization 90%+** (medium): 15-20% speed gain.',
-            'Combining all techniques: ~2-3× total speedup.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'How Does GPU Memory Utilization Affect Speed?',
-          content: [
-            '**By default, most tools use 70–80% of GPU VRAM — leaving free memory idle.** Increasing to 90–95% improves speed by 15–20% by allowing the engine to pre-allocate more KV cache:',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: 'Local LLM speed optimization techniques by difficulty: disabling debug logging (easy, +10%), GPU memory utilization 90-95% (medium, +15-20%) and batch size 1 to 32 (medium, 2-4× throughput), switching Ollama to vLLM (hard, 5-10× on concurrent requests).',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: 'What Batch Size Maximizes Throughput?',
-          content: [
-            '**For batch processing (multiple prompts), increasing batch size from 1 to 32 yields 2–4× throughput improvement.**',
-            'Single request = limited pipeline utilization. Batch 32 requests = 2–4× throughput.',
-            'Trade-off: Higher latency per individual request (they wait for batch to complete).',
-          ],
-          rows: [
-            { 'Batch Size': '1 (single)', 'Throughput': '50 tokens/sec', 'Latency/Request': 'Minimum', 'Use Case': 'Real-time chat' },
-            { 'Batch Size': '8', 'Throughput': '120 tokens/sec', 'Latency/Request': 'Acceptable', 'Use Case': 'Light concurrency' },
-            { 'Batch Size': '32', 'Throughput': '200 tokens/sec', 'Latency/Request': 'High', 'Use Case': 'Batch API' },
-            { 'Batch Size': '64+', 'Throughput': '250+ tokens/sec', 'Latency/Request': 'Very high', 'Use Case': 'Offline batch' },
-          ],
-          columns: ['Batch Size', 'Throughput', 'Latency/Request', 'Use Case'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: 'Which Inference Engine Is Fastest: vLLM vs Ollama vs llama.cpp?',
-          content: [
-            '**vLLM**: 5–10× faster than Ollama for concurrent requests — use for production APIs serving multiple users.',
-            '**llama.cpp**: Fastest for single requests on consumer hardware — use for personal local setups.',
-            '**Ollama**: Best developer experience for single-user setups; comparable to llama.cpp for single requests.',
-            '**Text-Generation-WebUI**: Slowest, but most features — for experimentation only, not production.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: 'Does Quantization Actually Speed Up Inference?',
-          content: [
-            '**On modern GPUs (RTX 40-series), Q4 and Q5 run at the same speed as FP16 — quantize for VRAM reduction, not speed.**',
-            'Indirect speed benefits of quantization:',
-            '- Smaller model file = faster cold-start loading from disk',
-            '- Reduced memory bandwidth = slightly faster (10–15%) on older or memory-constrained hardware',
-            'Quantization is primarily for VRAM reduction, not raw token throughput.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: 'How Much Speed Can You Realistically Gain?',
-          content: [
-            '**Example: Optimizing a 7B model on RTX 4090 — step by step:**',
-          ],
-          rows: [
-            { 'Change': 'Default Ollama (baseline)', 'Speed': '120 tok/sec', 'Cumulative Gain': '—' },
-            { 'Change': 'Disable debug logging', 'Speed': '132 tok/sec', 'Cumulative Gain': '+10%' },
-            { 'Change': 'GPU memory → 95%', 'Speed': '150 tok/sec', 'Cumulative Gain': '+25% total' },
-            { 'Change': 'Switch to vLLM (batch)', 'Speed': '300 tok/sec (batch)', 'Cumulative Gain': '+2.5× (batch)' },
-            { 'Change': 'All optimizations combined', 'Speed': '300 tok/sec', 'Cumulative Gain': '+2.5× throughput' },
-          ],
-          columns: ['Change', 'Speed', 'Cumulative Gain'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: '7B model speed optimization on RTX 4090: baseline Ollama at 120 tok/sec, 132 tok/sec after disabling debug logging, 150 tok/sec after GPU memory tuning to 95%, and 300 tok/sec after switching to vLLM — a 2.5× cumulative gain.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Common Speed Optimization Mistakes',
-          items: [
-            '**Pushing GPU memory to 100%.** Risks out-of-memory crashes. Safe max is 90-95%.',
-            '**Lowering batch size for speed.** Batch size does not affect single-request latency. Only helps throughput.',
-            '**Over-quantizing for speed.** Q4 is roughly the same speed as FP16. Quantize for VRAM, not speed.',
-            '**Changing inference engine mid-deployment.** Switching Ollama → vLLM → llama.cpp introduces bugs. Pick one, optimize it.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Frequently Asked Questions',
-          faqs: [
-            {
-              q: 'What is the single most effective way to speed up local LLM inference?',
-              a: 'Switching from Ollama to vLLM for concurrent requests provides the largest single speedup — 5–10× throughput improvement for batch processing. For single requests, increasing GPU memory utilization from 70% to 90–95% yields 15–20% speed gain. Disable debug logging for an additional 10%.',
-            },
-            {
-              q: 'Does batch processing improve single-request latency?',
-              a: 'No — batch size affects throughput (total tokens per second across all requests), not single-request latency. To reduce latency on one request, optimize GPU memory utilization and use a faster engine (vLLM or llama.cpp). Larger batches increase per-request wait time.',
-            },
-            {
-              q: 'How much faster is vLLM than Ollama?',
-              a: 'For single requests, vLLM and Ollama perform similarly (both reach ~120–150 tok/sec on an RTX 4090 with a 7B model). For concurrent requests, vLLM is 5–10× faster due to continuous batching and PagedAttention. Use Ollama for personal/single-user setups; switch to vLLM for APIs serving multiple users.',
-            },
-            {
-              q: 'Does quantization speed up inference?',
-              a: "Quantization's primary benefit is VRAM reduction, not speed. On modern NVIDIA GPUs (RTX 40-series), Q4 and Q5 run at the same speed as FP16. The indirect speed benefit: a smaller Q4 model loads faster from disk and may allow slightly larger batch sizes within the same VRAM.",
-            },
-            {
-              q: 'What GPU memory utilization should I set for maximum speed?',
-              a: 'Set GPU memory utilization to 90–95% in vLLM (`--gpu-memory-utilization 0.92`). This allows the engine to pre-allocate more memory for KV cache, improving throughput. Avoid 100% — it causes OOM crashes when generation exceeds predictions. The 5–10% safety margin is non-negotiable.',
-            },
-            {
-              q: 'Why is my local LLM slower after the first prompt?',
-              a: 'The first prompt loads the model into VRAM (cold start), which can take 10–30 seconds. Subsequent prompts run at full speed. Keep the server running (do not restart between sessions). With Ollama, set OLLAMA_KEEP_ALIVE=24h to prevent model unloading after inactivity.',
-            },
-            {
-              q: 'Can CPU-only inference be sped up meaningfully?',
-              a: 'Limited gains are possible: use llama.cpp with -t flag to set thread count to physical core count (not logical), enable AVX2/AVX-512 instruction sets, and use Q4_K_M quantization. Realistic ceiling: 8–12 tok/sec on a modern i9. For interactive chat, GPU hardware is the only path to acceptable latency.',
-            },
-            {
-              q: 'How does context length affect inference speed?',
-              a: 'Longer context windows slow inference because the attention mechanism scales quadratically with context length. A 4K context prompt is ~4× slower to process than a 1K prompt. Keep system prompts under 500 tokens and use context summarization for long conversations to maintain speed.',
-            },
-            {
-              q: 'What is PagedAttention and why does it speed up vLLM?',
-              a: 'PagedAttention is vLLM\'s KV cache management system. Instead of pre-allocating a fixed memory block per request, it pages memory dynamically — like virtual memory in an OS. This eliminates VRAM fragmentation, allows more concurrent requests, and improves GPU utilization from ~55% (naive) to 90%+.',
-            },
-            {
-              q: 'Is there a speed difference between GGUF and safetensors model formats?',
-              a: 'Yes. GGUF (used by llama.cpp and Ollama) is optimized for CPU/consumer GPU inference with built-in quantization. Safetensors (used by vLLM and HuggingFace) is faster for full-precision GPU inference. For RTX 40-series GPUs running FP16, safetensors + vLLM typically outperforms GGUF + Ollama by 10–20%.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Engine comparison.',
-            '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- Hardware tuning.',
-            '[Multi-GPU Local LLMs](/local-llms/multi-gpu-local-llms) -- Scaling techniques.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            'vLLM Optimization Guide -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Ollama Performance Tips -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
+  "en": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Hardware & Performance",
+    "title": "How to Speed Up a Local LLM: Settings That Change Tokens per Second",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-en.webp",
+    "seoTitle": "Speed Up a Local LLM in 2026: Ollama, llama.cpp, vLLM",
+    "intro": "A local LLM gets faster when the whole model sits on the GPU, the context is no larger than needed, and the engine matches the workload: single-user chat or many parallel requests. This guide covers the settings documented by Ollama, llama.cpp and vLLM, and how to measure your own gain. It gives no speedup figures, because the gain depends on your hardware, model and prompt.",
+    "metaDescription": "Speed up a local LLM: check GPU offload, flash attention, KV cache quantization, batching, speculative decoding. Flags from Ollama, llama.cpp, vLLM docs.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Local LLM speed mostly comes from four things: keeping the whole model on the GPU, a context window and KV cache that fit in memory, batch settings that match your workload, and an engine built for it. Measure tokens per second before and after every change.**",
+    "audience": "Engineers deploying local LLMs in production or enterprise environments",
+    "readTime": "10 min read",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "local LLM speed optimization",
+    "toc": [
+      {
+        "label": "Key Takeaways",
+        "anchor": "#key-takeaways"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'How to Double Local LLM Speed: Optimization Guide 2026',
-        description: 'Speed up local LLM inference by 2-3× in 2026: GPU tuning, batch size, quantization. Production optimization techniques with benchmarks included.',
-        url: 'https://www.promptquorum.com/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'en',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Local LLM inference optimization' },
-          { '@type': 'Thing', name: 'GPU memory utilization' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'GGUF quantization' },
+      {
+        "label": "Is the Whole Model on the GPU?",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "Which Batch Settings Matter?",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "Which Engine Fits Your Workload?",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Do Flash Attention and KV Cache Quantization Help?",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "Does Quantization Speed Up Inference?",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "What Is Speculative Decoding?",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "How Do You Measure a Change?",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "A local LLM runs faster when the whole model is on the GPU, the context and KV cache fit in memory, and the engine and batch settings match your workload; measure tokens per second before and after each change."
+          },
+          {
+            "type": "plain-terms",
+            "text": "If a local model feels slow, first check where it runs: a model that spills from the GPU into system memory is usually much slower. After that, the settings that matter depend on whether you chat alone or serve several people at once. Change one setting at a time and compare tokens per second."
+          }
         ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
+        "items": [
+          "**Check GPU offload first.** `ollama ps` shows a Processor column such as `100% GPU` or a CPU/GPU split ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**Keep the context as small as the task allows.** Ollama defaults to a 4096-token context; a larger context needs more memory.",
+          "**Flash attention and KV cache quantization save memory,** which can let a model or context stay on the GPU. Ollama lists `q8_0` as about half the memory of `f16`.",
+          "**Batching raises total throughput, not single-request speed.** It matters when several requests run at once.",
+          "**Speculative decoding** in llama.cpp pairs a large model with a small draft model; the llama.cpp docs give no speedup figure.",
+          "**Measure your own gain** with `ollama run <model> --verbose` or `llama-bench`; numbers from other machines do not transfer."
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "Is the Whole Model on the GPU?",
+        "content": [
+          "**The first check is whether the model fits in GPU memory, because a model that is split between GPU and CPU runs at the pace of the slower part.** In Ollama, `ollama ps` lists the Processor for each loaded model: `100% GPU`, `100% CPU` or a split such as `48%/52% CPU/GPU` ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), read 2026-12-11).",
+          "If the model is split, use a smaller model, a lower quantization, a shorter context or a quantized KV cache (next sections). In llama.cpp, `-ngl` sets how many layers go to VRAM and accepts a number, `auto` or `all`.",
+          "In vLLM, `--gpu-memory-utilization` sets the share of GPU memory the engine may use for weights, activations and KV cache. The default depends on platform and version: the current vLLM optimization page lists 1.0 on CUDA and ROCm with the extensible KV cache and 0.92 elsewhere, so read the page for your version before copying a value. Leave headroom if other programs use the same GPU."
         ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'How to Double Local LLM Inference Speed',
-        description: 'Step-by-step guide to achieving 2–3× speedup on local LLM inference using GPU tuning, vLLM, batch size optimization, and quantization.',
-        inLanguage: 'en',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Disable debug logging', text: 'Turn off verbose/debug logging in your inference engine. In Ollama: set OLLAMA_DEBUG=0. In vLLM: remove --log-level debug flag. Gain: ~10% speed improvement.' },
-          { '@type': 'HowToStep', position: 2, name: 'Increase GPU memory utilization', text: 'Set --gpu-memory-utilization 0.92 in vLLM, or OLLAMA_GPU_THRESHOLD=0.95 in Ollama. This pre-allocates more VRAM for the KV cache. Gain: 15–20% throughput improvement.' },
-          { '@type': 'HowToStep', position: 3, name: 'Optimize batch size for throughput', text: 'For batch workloads, increase batch size from 1 to 8–32. Single request stays at batch 1. Set --max-num-seqs 32 in vLLM. Gain: 2–4× throughput for concurrent workloads.' },
-          { '@type': 'HowToStep', position: 4, name: 'Switch to vLLM for production APIs', text: 'Replace Ollama with vLLM for APIs serving multiple concurrent users. Install: pip install vllm. Start: vllm serve <model> --port 8000. Gain: 5–10× throughput for concurrent requests.' },
-          { '@type': 'HowToStep', position: 5, name: 'Use Q5_K_M quantization', text: 'Use Q5_K_M GGUF format for 7B–13B models. Reduces VRAM by 50–60% with <1% quality loss. Allows larger batch sizes within same VRAM budget, indirectly improving throughput.' },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "Which Batch and Parallel Settings Matter?",
+        "content": [
+          "**Batch and parallel settings change how many requests are served together, so they raise total throughput for several users but do not make one request finish sooner.** For a single user chatting, the defaults are usually the right starting point.",
+          "The table lists the documented defaults and guidance from each project (documentation read 2026-12-11). vLLM recommends smaller `max_num_batched_tokens` for better inter-token latency and larger values for time to first token and throughput; it names values above 8192 for throughput on large GPUs."
         ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'en',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'What is the single most effective way to speed up local LLM inference?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Switching from Ollama to vLLM for concurrent requests provides the largest single speedup — 5–10× throughput improvement for batch processing. For single requests, increasing GPU memory utilization from 70% to 90–95% yields 15–20% speed gain. Disable debug logging for an additional 10%.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Does batch processing improve single-request latency?',
-            acceptedAnswer: { '@type': 'Answer', text: 'No — batch size affects throughput, not single-request latency. To reduce latency on one request, optimize GPU memory utilization and use a faster engine (vLLM or llama.cpp). Larger batches increase per-request wait time.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'How much faster is vLLM than Ollama?',
-            acceptedAnswer: { '@type': 'Answer', text: 'For single requests, vLLM and Ollama perform similarly (~120–150 tok/sec on RTX 4090 with 7B model). For concurrent requests, vLLM is 5–10× faster due to continuous batching and PagedAttention.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Does quantization speed up inference?',
-            acceptedAnswer: { '@type': 'Answer', text: "Quantization's primary benefit is VRAM reduction, not speed. On modern NVIDIA GPUs (RTX 40-series), Q4 and Q5 run at the same speed as FP16. The indirect speed benefit: a smaller Q4 model loads faster from disk and may allow slightly larger batch sizes within the same VRAM." },
-          },
-          {
-            '@type': 'Question',
-            name: 'What GPU memory utilization should I set for maximum speed?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Set GPU memory utilization to 90–95% in vLLM (--gpu-memory-utilization 0.92). This pre-allocates more memory for KV cache, improving throughput. Avoid 100% — it causes OOM crashes. The 5–10% safety margin is non-negotiable.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Why is my local LLM slower after the first prompt?',
-            acceptedAnswer: { '@type': 'Answer', text: 'The first prompt loads the model into VRAM (cold start), which can take 10–30 seconds. Subsequent prompts run at full speed. Keep the server running between sessions. With Ollama, set OLLAMA_KEEP_ALIVE=24h to prevent model unloading after inactivity.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Can CPU-only inference be sped up meaningfully?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Limited gains are possible: use llama.cpp with thread count set to physical core count, enable AVX2/AVX-512 instruction sets, and use Q4_K_M quantization. Realistic ceiling: 8–12 tok/sec on a modern i9. For interactive chat, GPU hardware is the only path to acceptable latency.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'How does context length affect inference speed?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Longer context windows slow inference because the attention mechanism scales quadratically with context length. A 4K context prompt is ~4× slower to process than a 1K prompt. Keep system prompts under 500 tokens and use context summarization for long conversations.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'What is PagedAttention and why does it speed up vLLM?',
-            acceptedAnswer: { '@type': 'Answer', text: "PagedAttention is vLLM's KV cache management system that pages memory dynamically — like virtual memory in an OS. This eliminates VRAM fragmentation, allows more concurrent requests, and improves GPU utilization from ~55% (naive) to 90%+." },
-          },
-          {
-            '@type': 'Question',
-            name: 'Is there a speed difference between GGUF and safetensors model formats?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Yes. GGUF is optimized for CPU/consumer GPU inference with built-in quantization. Safetensors is faster for full-precision GPU inference. For RTX 40-series GPUs running FP16, safetensors + vLLM typically outperforms GGUF + Ollama by 10–20%.' },
-          },
+        "columns": [
+          "Setting",
+          "Engine",
+          "Default or guidance"
         ],
+        "rows": [
+          {
+            "Setting": "`-b` / `-ub`",
+            "Engine": "llama.cpp server",
+            "Default or guidance": "2048 / 512"
+          },
+          {
+            "Setting": "`-np` (server slots)",
+            "Engine": "llama.cpp server",
+            "Default or guidance": "auto (-1)"
+          },
+          {
+            "Setting": "`-cb` continuous batching",
+            "Engine": "llama.cpp server",
+            "Default or guidance": "enabled"
+          },
+          {
+            "Setting": "`OLLAMA_NUM_PARALLEL`",
+            "Engine": "Ollama",
+            "Default or guidance": "1 on most backends"
+          },
+          {
+            "Setting": "`OLLAMA_MAX_QUEUE`",
+            "Engine": "Ollama",
+            "Default or guidance": "512 queued requests"
+          },
+          {
+            "Setting": "`max_num_batched_tokens`",
+            "Engine": "vLLM",
+            "Default or guidance": "above 8192 for throughput"
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Top Local LLM Speed Optimization Techniques',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'GPU Memory Utilization 90–95%', description: 'Increase from default 70–80% to 90–95% for 15–20% speed gain.' },
-          { '@type': 'ListItem', position: 2, name: 'Inference Engine (vLLM)', description: 'Switch from Ollama to vLLM for 5–10× throughput on concurrent requests.' },
-          { '@type': 'ListItem', position: 3, name: 'Batch Size Optimization', description: 'Use batch size 32+ for throughput-intensive workloads.' },
-          { '@type': 'ListItem', position: 4, name: 'Q5_K_M Quantization', description: 'Reduce VRAM without speed loss on RTX 40-series GPUs.' },
-          { '@type': 'ListItem', position: 5, name: 'Disable Debug Logging', description: 'Turn off debug/verbose logging for ~10% speed improvement.' },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "Which Engine Fits Your Workload?",
+        "content": [
+          "**Pick the engine for the workload, then tune it; no engine is faster in every case.** The comparison below only describes what each project documents, not a speed ranking."
         ],
+        "items": [
+          "**vLLM:** built for serving many requests; its documentation describes chunked prefill (enabled by default whenever possible) and its PagedAttention paper describes paged KV cache memory ([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). Typical use: an API shared by several users on a GPU server.",
+          "**llama.cpp:** runs GGUF models on CPU, GPU or both and exposes the most flags (`-ngl`, `-fa`, `-ctk`, `-ctv`, `-md`). Typical use: one user who wants control over every setting.",
+          "**Ollama:** provides a simple CLI and local API for running models; its server settings are environment variables such as `OLLAMA_FLASH_ATTENTION` and `OLLAMA_NUM_PARALLEL`. Typical use: personal setups and local apps.",
+          "Switching engines changes model formats (GGUF versus safetensors) and flags, so test on your own model before committing. See [Text-Generation-WebUI vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)."
+        ]
       },
-    },
-    es: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Hardware & Performance',
-      title: 'Cómo duplicar la velocidad de LLMs locales: Técnicas de optimización',
-      heroImage: '/images/double-local-llm-speed-overview-hero-es.webp',
-      seoTitle: 'Cómo duplicar la velocidad de LLMs locales: guía 2026',
-      intro: 'Los LLMs locales pueden ser 2-3× más rápidos con la optimización adecuada. Las técnicas incluyen: deshabilitar el logging, reducir el batch size, optimizar la cuantización, usar motores de inferencia más rápidos y ajustar la memoria GPU. A partir de abril de 2026, combinar estas técnicas puede lograr una mejora de velocidad de 2× sin pérdida de calidad.',
-      metaDescription: 'Acelera la inferencia de LLMs locales 2-3× en 2026: ajuste GPU, batch size, cuantización. Técnicas de optimización en producción con benchmarks incluidos.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Los LLMs locales pueden ser 2-3× más rápidos con la optimización adecuada. Las técnicas incluyen: deshabilitar el logging, reducir el batch size, optimizar la cuantización, usar motores de inferencia más rápidos y ajustar la memoria GPU.**',
-      audience: 'Ingenieros que despliegan LLMs locales en entornos de producción o empresariales',
-      readTime: '10 min de lectura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'optimización de velocidad de LLM local',
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: '¿Cómo afecta el uso de memoria GPU a la velocidad?', anchor: '#gpu-memory' },
-        { label: '¿Qué batch size maximiza el throughput?', anchor: '#batch-size' },
-        { label: '¿Qué motor de inferencia es el más rápido?', anchor: '#engine-tuning' },
-        { label: '¿La cuantización acelera la inferencia?', anchor: '#quantization-speed' },
-        { label: '¿Cuánta velocidad puedes ganar de forma realista?', anchor: '#practical-gains' },
-        { label: 'Errores comunes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Lectura relacionada', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Los LLM locales pueden ejecutarse 2-3 veces más rápido sin pérdida de calidad combinando el ajuste de memoria de GPU, desactivando el registro detallado, reduciendo el tamaño de lote para chat de un solo usuario, eligiendo un motor de inferencia más rápido y ajustando la cuantización a tu hardware.' },
-            { type: 'plain-terms', text: 'Si tu modelo local se siente lento, normalmente es un problema de configuración, no un límite del hardware. Desactivar el registro detallado, ajustar cuántas solicitudes se agrupan, elegir un motor de inferencia más ligero como llama.cpp en lugar de uno más pesado, y asegurarte de que la GPU se esté usando al máximo suele poder duplicar tus tokens por segundo sin cambiar nada del modelo en sí.' },
-          ],
-          title: 'Puntos clave',
-          items: [
-            '**Deshabilitar logging/debugging** (fácil): ~10% de mejora de velocidad.',
-            '**Usar cuantización Q4** (fácil): Misma velocidad, menos VRAM.',
-            '**Optimizar batch size** (medio): 2-3× de velocidad para procesamiento por lotes.',
-            '**Usar vLLM en lugar de Ollama** (difícil): 2-5× de velocidad para solicitudes concurrentes.',
-            '**Uso de memoria GPU 90%+** (medio): 15-20% de mejora de velocidad.',
-            'Combinando todas las técnicas: ~2-3× de aceleración total.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: '¿Cómo afecta el uso de memoria GPU a la velocidad?',
-          content: [
-            '**Por defecto, la mayoría de las herramientas usan el 70–80% del VRAM de la GPU, dejando memoria libre sin usar.** Aumentar al 90–95% mejora la velocidad un 15–20% al permitir que el motor pre-asigne más caché KV:',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: 'Técnicas de optimización de velocidad para LLMs locales por dificultad: deshabilitar el logging de debug (fácil, +10%), uso de memoria GPU 90–95% (medio, +15–20%) y batch size de 1 a 32 (medio, 2–4× de throughput), cambiar de Ollama a vLLM (difícil, 5–10× en solicitudes concurrentes).',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: '¿Qué batch size maximiza el throughput?',
-          content: [
-            '**Para el procesamiento por lotes (múltiples prompts), aumentar el batch size de 1 a 32 produce una mejora de throughput de 2–4×.**',
-            'Una solicitud individual = utilización limitada del pipeline. Batch de 32 solicitudes = 2–4× de throughput.',
-            'Compromiso: Mayor latencia por solicitud individual (esperan a que se complete el lote).',
-          ],
-          rows: [
-            { 'Batch Size': '1 (individual)', 'Throughput': '50 tokens/seg', 'Latencia/Solicitud': 'Mínima', 'Caso de uso': 'Chat en tiempo real' },
-            { 'Batch Size': '8', 'Throughput': '120 tokens/seg', 'Latencia/Solicitud': 'Aceptable', 'Caso de uso': 'Concurrencia ligera' },
-            { 'Batch Size': '32', 'Throughput': '200 tokens/seg', 'Latencia/Solicitud': 'Alta', 'Caso de uso': 'API por lotes' },
-            { 'Batch Size': '64+', 'Throughput': '250+ tokens/seg', 'Latencia/Solicitud': 'Muy alta', 'Caso de uso': 'Lotes offline' },
-          ],
-          columns: ['Batch Size', 'Throughput', 'Latencia/Solicitud', 'Caso de uso'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: '¿Qué motor de inferencia es el más rápido: vLLM vs Ollama vs llama.cpp?',
-          content: [
-            '**vLLM**: 5–10× más rápido que Ollama para solicitudes concurrentes — úsalo para APIs de producción que sirven a múltiples usuarios.',
-            '**llama.cpp**: El más rápido para solicitudes individuales en hardware de consumo — úsalo para configuraciones locales personales.',
-            '**Ollama**: Mejor experiencia de desarrollo para configuraciones de un solo usuario; comparable a llama.cpp para solicitudes individuales.',
-            '**Text-Generation-WebUI**: El más lento, pero con más características — solo para experimentación, no para producción.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: '¿La cuantización realmente acelera la inferencia?',
-          content: [
-            '**En GPUs modernas (RTX serie 40), Q4 y Q5 corren a la misma velocidad que FP16 — cuantiza para reducir VRAM, no para ganar velocidad.**',
-            'Beneficios indirectos de velocidad de la cuantización:',
-            '- Archivo de modelo más pequeño = carga de arranque en frío más rápida desde disco',
-            '- Menor ancho de banda de memoria = ligeramente más rápido (10–15%) en hardware antiguo o con memoria limitada',
-            'La cuantización es principalmente para reducir VRAM, no para aumentar el throughput de tokens bruto.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: '¿Cuánta velocidad puedes ganar de forma realista?',
-          content: [
-            '**Ejemplo: Optimizando un modelo 7B en RTX 4090 — paso a paso:**',
-          ],
-          rows: [
-            { 'Cambio': 'Ollama por defecto (línea base)', 'Velocidad': '120 tok/seg', 'Ganancia acumulada': '—' },
-            { 'Cambio': 'Deshabilitar logging de debug', 'Velocidad': '132 tok/seg', 'Ganancia acumulada': '+10%' },
-            { 'Cambio': 'Memoria GPU → 95%', 'Velocidad': '150 tok/seg', 'Ganancia acumulada': '+25% total' },
-            { 'Cambio': 'Cambiar a vLLM (lotes)', 'Velocidad': '300 tok/seg (lotes)', 'Ganancia acumulada': '+2.5× (lotes)' },
-            { 'Cambio': 'Todas las optimizaciones combinadas', 'Velocidad': '300 tok/seg', 'Ganancia acumulada': '+2.5× throughput' },
-          ],
-          columns: ['Cambio', 'Velocidad', 'Ganancia acumulada'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'Optimización de velocidad de un modelo 7B en RTX 4090: Ollama base a 120 tok/seg, 132 tok/seg tras deshabilitar el logging de debug, 150 tok/seg tras ajustar la memoria GPU al 95%, y 300 tok/seg tras cambiar a vLLM — una ganancia acumulada de 2.5×.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Errores comunes en la optimización de velocidad',
-          items: [
-            '**Llevar la memoria GPU al 100%.** Riesgo de crashes por falta de memoria. El máximo seguro es 90-95%.',
-            '**Bajar el batch size para ganar velocidad.** El batch size no afecta la latencia de solicitudes individuales. Solo ayuda al throughput.',
-            '**Cuantizar en exceso para ganar velocidad.** Q4 tiene aproximadamente la misma velocidad que FP16. Cuantiza para reducir VRAM, no para ganar velocidad.',
-            '**Cambiar el motor de inferencia a mitad del despliegue.** Cambiar Ollama → vLLM → llama.cpp introduce errores. Elige uno y optimízalo.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Preguntas frecuentes',
-          faqs: [
-            {
-              q: '¿Cuál es la forma más efectiva de acelerar la inferencia de LLMs locales?',
-              a: 'Cambiar de Ollama a vLLM para solicitudes concurrentes proporciona la mayor aceleración individual — una mejora de throughput de 5–10× para el procesamiento por lotes. Para solicitudes individuales, aumentar el uso de memoria GPU del 70% al 90–95% da un 15–20% de mejora de velocidad. Deshabilitar el logging de debug aporta un 10% adicional.',
-            },
-            {
-              q: '¿El procesamiento por lotes mejora la latencia de solicitudes individuales?',
-              a: 'No — el batch size afecta el throughput (tokens totales por segundo en todas las solicitudes), no la latencia de solicitudes individuales. Para reducir la latencia de una solicitud, optimiza el uso de memoria GPU y usa un motor más rápido (vLLM o llama.cpp). Los lotes más grandes aumentan el tiempo de espera por solicitud.',
-            },
-            {
-              q: '¿Cuánto más rápido es vLLM que Ollama?',
-              a: 'Para solicitudes individuales, vLLM y Ollama tienen un rendimiento similar (ambos alcanzan ~120–150 tok/seg en una RTX 4090 con un modelo 7B). Para solicitudes concurrentes, vLLM es 5–10× más rápido gracias al batching continuo y PagedAttention. Usa Ollama para configuraciones personales/de un solo usuario; cambia a vLLM para APIs que sirven a múltiples usuarios.',
-            },
-            {
-              q: '¿La cuantización acelera la inferencia?',
-              a: 'El beneficio principal de la cuantización es la reducción de VRAM, no la velocidad. En GPUs NVIDIA modernas (RTX serie 40), Q4 y Q5 corren a la misma velocidad que FP16. El beneficio indirecto de velocidad: un modelo Q4 más pequeño carga más rápido desde el disco y puede permitir batch sizes ligeramente más grandes dentro del mismo presupuesto de VRAM.',
-            },
-            {
-              q: '¿Qué uso de memoria GPU debo configurar para máxima velocidad?',
-              a: 'Configura el uso de memoria GPU al 90–95% en vLLM (`--gpu-memory-utilization 0.92`). Esto permite al motor pre-asignar más memoria para el caché KV, mejorando el throughput. Evita el 100% — provoca crashes OOM cuando la generación supera las predicciones. El margen de seguridad del 5–10% es innegociable.',
-            },
-            {
-              q: '¿Por qué mi LLM local es más lento después del primer prompt?',
-              a: 'El primer prompt carga el modelo en VRAM (arranque en frío), lo que puede tomar 10–30 segundos. Los prompts posteriores corren a velocidad completa. Mantén el servidor en ejecución (no lo reinicies entre sesiones). Con Ollama, configura OLLAMA_KEEP_ALIVE=24h para evitar que el modelo se descargue tras inactividad.',
-            },
-            {
-              q: '¿Puede acelerarse de forma significativa la inferencia solo con CPU?',
-              a: 'Se pueden obtener ganancias limitadas: usa llama.cpp con el flag -t para ajustar el número de hilos al de núcleos físicos (no lógicos), habilita los conjuntos de instrucciones AVX2/AVX-512 y usa la cuantización Q4_K_M. Techo realista: 8–12 tok/seg en un i9 moderno. Para chat interactivo, el hardware GPU es el único camino hacia una latencia aceptable.',
-            },
-            {
-              q: '¿Cómo afecta la longitud del contexto a la velocidad de inferencia?',
-              a: 'Las ventanas de contexto más largas ralentizan la inferencia porque el mecanismo de atención escala cuadráticamente con la longitud del contexto. Un prompt con contexto de 4K es ~4× más lento de procesar que uno de 1K. Mantén los prompts del sistema por debajo de 500 tokens y usa resumen de contexto para conversaciones largas y mantener la velocidad.',
-            },
-            {
-              q: '¿Qué es PagedAttention y por qué acelera vLLM?',
-              a: 'PagedAttention es el sistema de gestión del caché KV de vLLM. En lugar de pre-asignar un bloque de memoria fijo por solicitud, gestiona la memoria de forma dinámica mediante paginación — como la memoria virtual en un sistema operativo. Esto elimina la fragmentación de VRAM, permite más solicitudes concurrentes y mejora la utilización de la GPU del ~55% (naive) al 90%+.',
-            },
-            {
-              q: '¿Hay diferencia de velocidad entre los formatos de modelo GGUF y safetensors?',
-              a: 'Sí. GGUF (usado por llama.cpp y Ollama) está optimizado para inferencia en CPU/GPU de consumo con cuantización integrada. Safetensors (usado por vLLM y HuggingFace) es más rápido para inferencia GPU de precisión completa. Para GPUs RTX serie 40 que ejecutan FP16, safetensors + vLLM supera típicamente a GGUF + Ollama en un 10–20%.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectura relacionada',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Comparación de motores.',
-            '[Guía de hardware para LLMs locales](/es/local-llms/local-llm-hardware-guide) -- Ajuste de hardware.',
-            '[LLMs locales con múltiples GPUs](/es/local-llms/multi-gpu-local-llms) -- Técnicas de escalado.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            'Guía de optimización vLLM -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Consejos de rendimiento de Ollama -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Cómo duplicar la velocidad de LLMs locales: Guía de optimización 2026',
-        description: 'Acelera la inferencia de LLMs locales 2-3× en 2026: ajuste GPU, batch size, cuantización. Técnicas de optimización en producción con benchmarks incluidos.',
-        url: 'https://www.promptquorum.com/es/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'es',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Optimización de inferencia de LLM local' },
-          { '@type': 'Thing', name: 'Uso de memoria GPU' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'Cuantización GGUF' },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Do Flash Attention and KV Cache Quantization Help?",
+        "content": [
+          "**Both mainly save memory, which helps speed only when it keeps the model and context on the GPU.** Ollama uses flash attention automatically when the backend and devices support it, and `OLLAMA_FLASH_ATTENTION=1` forces it on ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), read 2026-12-11).",
+          "`OLLAMA_KV_CACHE_TYPE` quantizes the KV cache when flash attention is on and applies to all models. The default is `f16`. Ollama describes `q8_0` as about half the memory of `f16` with a very small loss in precision, and `q4_0` as about a quarter with a small to medium loss that can show more at large contexts. It notes that models with a high GQA count, such as Qwen2, may be affected more.",
+          "In llama.cpp, `-fa` accepts `on`, `off` or `auto` (default `auto`), and `-ctk` / `-ctv` set the K and V cache types (default `f16`) ([llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md), read 2026-12-11). Check `llama-server --help` for the cache types your build accepts."
         ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "Does Quantization Speed Up Inference?",
+        "content": [
+          "**Quantization mainly reduces the memory a model needs; whether it also raises tokens per second depends on the hardware, so measure it.** A smaller file means less data to load and more room for context and KV cache.",
+          "Do not assume that Q4 and Q5 run at the same speed as FP16 or that they are always faster: no primary source behind this page supports a general rule. Compare two quantizations of the same model with `llama-bench` on your machine. Background: [LLM Quantization Explained](/local-llms/llm-quantization-explained)."
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "What Is Speculative Decoding?",
+        "content": [
+          "**Speculative decoding lets a small draft model propose tokens that the large target model then verifies, which can raise generation speed when the drafts are often right.** The llama.cpp documentation calls the speedup substantial in that case but gives no figure ([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md), read 2026-12-11).",
+          "llama.cpp supports draft models (`-md`), model-specific drafts, and draftless n-gram modes. The same page recommends `ngram-simple` for rewriting source code and `ngram-mod` for iterating over text, reasoning models and summarization. With sampling other than greedy, output can differ between implementations and devices.",
+          "Flag names have changed between releases (the old `--draft-max` is removed in current docs), so run `llama-server --help` for your version."
         ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Cómo duplicar la velocidad de inferencia de LLMs locales',
-        description: 'Guía paso a paso para lograr una aceleración de 2–3× en la inferencia de LLMs locales usando ajuste GPU, vLLM, optimización de batch size y cuantización.',
-        inLanguage: 'es',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Deshabilitar el logging de debug', text: 'Desactiva el logging verbose/debug en tu motor de inferencia. En Ollama: configura OLLAMA_DEBUG=0. En vLLM: elimina el flag --log-level debug. Ganancia: ~10% de mejora de velocidad.' },
-          { '@type': 'HowToStep', position: 2, name: 'Aumentar el uso de memoria GPU', text: 'Configura --gpu-memory-utilization 0.92 en vLLM, o OLLAMA_GPU_THRESHOLD=0.95 en Ollama. Esto pre-asigna más VRAM para el caché KV. Ganancia: 15–20% de mejora de throughput.' },
-          { '@type': 'HowToStep', position: 3, name: 'Optimizar el batch size para throughput', text: 'Para cargas de trabajo por lotes, aumenta el batch size de 1 a 8–32. La solicitud individual permanece en batch 1. Configura --max-num-seqs 32 en vLLM. Ganancia: 2–4× de throughput para cargas de trabajo concurrentes.' },
-          { '@type': 'HowToStep', position: 4, name: 'Cambiar a vLLM para APIs de producción', text: 'Reemplaza Ollama con vLLM para APIs que sirven a múltiples usuarios concurrentes. Instala: pip install vllm. Inicia: vllm serve <model> --port 8000. Ganancia: 5–10× de throughput para solicitudes concurrentes.' },
-          { '@type': 'HowToStep', position: 5, name: 'Usar cuantización Q5_K_M', text: 'Usa el formato GGUF Q5_K_M para modelos de 7B–13B. Reduce el VRAM un 50–60% con <1% de pérdida de calidad. Permite batch sizes más grandes dentro del mismo presupuesto de VRAM, mejorando indirectamente el throughput.' },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "How Do You Measure Whether a Change Helped?",
+        "content": [
+          "**Change one setting at a time and compare tokens per second on the same prompt, model and context length.** Results from other machines, including benchmark tables online, do not transfer to your hardware."
         ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'es',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '¿Cuál es la forma más efectiva de acelerar la inferencia de LLMs locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Cambiar de Ollama a vLLM para solicitudes concurrentes proporciona la mayor aceleración individual — una mejora de throughput de 5–10× para el procesamiento por lotes. Para solicitudes individuales, aumentar el uso de memoria GPU del 70% al 90–95% da un 15–20% de mejora de velocidad. Deshabilitar el logging de debug aporta un 10% adicional.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿El procesamiento por lotes mejora la latencia de solicitudes individuales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'No — el batch size afecta el throughput, no la latencia de solicitudes individuales. Para reducir la latencia de una solicitud, optimiza el uso de memoria GPU y usa un motor más rápido (vLLM o llama.cpp). Los lotes más grandes aumentan el tiempo de espera por solicitud.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cuánto más rápido es vLLM que Ollama?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Para solicitudes individuales, vLLM y Ollama tienen un rendimiento similar (~120–150 tok/seg en RTX 4090 con modelo 7B). Para solicitudes concurrentes, vLLM es 5–10× más rápido gracias al batching continuo y PagedAttention.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿La cuantización acelera la inferencia?',
-            acceptedAnswer: { '@type': 'Answer', text: 'El beneficio principal de la cuantización es la reducción de VRAM, no la velocidad. En GPUs NVIDIA modernas (RTX serie 40), Q4 y Q5 corren a la misma velocidad que FP16. El beneficio indirecto de velocidad: un modelo Q4 más pequeño carga más rápido desde el disco y puede permitir batch sizes ligeramente más grandes dentro del mismo VRAM.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué uso de memoria GPU debo configurar para máxima velocidad?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Configura el uso de memoria GPU al 90–95% en vLLM (--gpu-memory-utilization 0.92). Esto pre-asigna más memoria para el caché KV, mejorando el throughput. Evita el 100% — provoca crashes OOM. El margen de seguridad del 5–10% es innegociable.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Por qué mi LLM local es más lento después del primer prompt?',
-            acceptedAnswer: { '@type': 'Answer', text: 'El primer prompt carga el modelo en VRAM (arranque en frío), lo que puede tomar 10–30 segundos. Los prompts posteriores corren a velocidad completa. Mantén el servidor en ejecución entre sesiones. Con Ollama, configura OLLAMA_KEEP_ALIVE=24h para evitar que el modelo se descargue tras inactividad.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Puede acelerarse de forma significativa la inferencia solo con CPU?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Se pueden obtener ganancias limitadas: usa llama.cpp con el número de hilos ajustado al de núcleos físicos, habilita los conjuntos de instrucciones AVX2/AVX-512 y usa la cuantización Q4_K_M. Techo realista: 8–12 tok/seg en un i9 moderno. Para chat interactivo, el hardware GPU es el único camino hacia una latencia aceptable.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cómo afecta la longitud del contexto a la velocidad de inferencia?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Las ventanas de contexto más largas ralentizan la inferencia porque el mecanismo de atención escala cuadráticamente con la longitud del contexto. Un prompt con contexto de 4K es ~4× más lento de procesar que uno de 1K. Mantén los prompts del sistema por debajo de 500 tokens y usa resumen de contexto para conversaciones largas.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué es PagedAttention y por qué acelera vLLM?',
-            acceptedAnswer: { '@type': 'Answer', text: 'PagedAttention es el sistema de gestión del caché KV de vLLM que gestiona la memoria de forma dinámica mediante paginación — como la memoria virtual en un sistema operativo. Esto elimina la fragmentación de VRAM, permite más solicitudes concurrentes y mejora la utilización de la GPU del ~55% (naive) al 90%+.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Hay diferencia de velocidad entre los formatos de modelo GGUF y safetensors?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Sí. GGUF está optimizado para inferencia en CPU/GPU de consumo con cuantización integrada. Safetensors es más rápido para inferencia GPU de precisión completa. Para GPUs RTX serie 40 que ejecutan FP16, safetensors + vLLM supera típicamente a GGUF + Ollama en un 10–20%.' },
-          },
+        "numberedItems": [
+          "Close other GPU-heavy programs and note the engine version.",
+          "Run the baseline three times with the same prompt and record the eval rate.",
+          "Change one setting, run three times again, and compare.",
+          "Keep the change only if the gain is larger than the spread between runs and the output quality is acceptable."
         ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Mejores técnicas de optimización de velocidad para LLMs locales',
-        inLanguage: 'es',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Uso de memoria GPU 90–95%', description: 'Aumentar del 70–80% predeterminado al 90–95% para una mejora de velocidad del 15–20%.' },
-          { '@type': 'ListItem', position: 2, name: 'Motor de inferencia (vLLM)', description: 'Cambiar de Ollama a vLLM para 5–10× de throughput en solicitudes concurrentes.' },
-          { '@type': 'ListItem', position: 3, name: 'Optimización del batch size', description: 'Usar batch size de 32+ para cargas de trabajo intensivas en throughput.' },
-          { '@type': 'ListItem', position: 4, name: 'Cuantización Q5_K_M', description: 'Reducir VRAM sin pérdida de velocidad en GPUs RTX serie 40.' },
-          { '@type': 'ListItem', position: 5, name: 'Deshabilitar el logging de debug', description: 'Desactivar el logging debug/verbose para una mejora de velocidad de ~10%.' },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Speed Optimization Mistakes",
+        "items": [
+          "**Tuning before checking offload.** A model split between GPU and CPU is the usual cause of slow output; run `ollama ps` first.",
+          "**Setting GPU memory utilization to the maximum on a shared GPU.** Other programs and the display need memory too; vLLM suggests values below 1.0 to reserve it.",
+          "**Treating batch size as a latency setting.** Batching raises total throughput; one request does not finish sooner.",
+          "**Trusting copied numbers.** Speedups quoted for other hardware, models or prompts rarely hold on your machine.",
+          "**Changing several settings at once.** You cannot tell which one helped or hurt."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "What is the most effective way to speed up local LLM inference?",
+            "a": "Start by checking that the whole model runs on the GPU (`ollama ps` in Ollama). A model split between GPU and CPU is the most common cause of slow output. After that, reduce context size, try flash attention and a quantized KV cache, and measure each change with `ollama run <model> --verbose` or `llama-bench`."
+          },
+          {
+            "q": "Does batch processing improve single-request latency?",
+            "a": "No. Batching raises total throughput across several requests. For one request, larger batches can increase the wait. vLLM documents that smaller `max_num_batched_tokens` values give better inter-token latency and larger values give better time to first token and throughput."
+          },
+          {
+            "q": "Is vLLM faster than Ollama?",
+            "a": "It depends on the workload. vLLM documents features for serving many requests, such as chunked prefill. For one user on a consumer GPU, the difference may be small or reversed, and this page has no measurement that says otherwise. Test your own model with both."
+          },
+          {
+            "q": "Does quantization speed up inference?",
+            "a": "Its main effect is lower memory use. Whether tokens per second rise depends on the hardware and engine, so compare two quantizations of the same model with `llama-bench` instead of assuming."
+          },
+          {
+            "q": "What GPU memory utilization should I set in vLLM?",
+            "a": "`--gpu-memory-utilization` sets the share of GPU memory vLLM may use. The default depends on platform and version, so check the docs for your version. Set a value below 1.0 when other processes use the same GPU."
+          },
+          {
+            "q": "Why is my local LLM slow on the first prompt?",
+            "a": "The first request loads the model into memory. Ollama keeps a model loaded for 5 minutes by default; `OLLAMA_KEEP_ALIVE` changes this (a negative value keeps it loaded) and the API `keep_alive` parameter overrides it."
+          },
+          {
+            "q": "Can CPU-only inference be sped up?",
+            "a": "Somewhat. In llama.cpp, `-t` sets the CPU threads for generation, so test values near the number of physical cores. A smaller model or lower quantization also helps. For interactive chat with larger models, a GPU is usually needed."
+          },
+          {
+            "q": "How does context length affect speed?",
+            "a": "A larger context needs more memory and more work per request. Ollama defaults to 4096 tokens and `OLLAMA_CONTEXT_LENGTH` changes it. Use only the context the task needs, and see [Long-Context Local LLMs](/local-llms/long-context-local-llms). The Ollama Modelfile reference lists 2048 for `num_ctx`, so the two Ollama pages disagree; set `num_ctx` explicitly if it matters."
+          },
+          {
+            "q": "What is speculative decoding?",
+            "a": "A small draft model proposes tokens and the large model verifies them. llama.cpp supports it with `-md` and draftless n-gram modes. Its documentation gives no speedup figure, and results depend on how often the drafts are right."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Engine comparison.",
+          "[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- Hardware tuning.",
+          "[Multi-GPU Local LLMs](/local-llms/multi-gpu-local-llms) -- Scaling techniques.",
+          "[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- Memory and quality trade-offs.",
+          "[Fix Local LLM Errors](/local-llms/troubleshooting-local-llm-setup) -- GPU not detected, out of memory."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "Ollama. FAQ (flash attention, KV cache type, keep-alive, parallel requests, context length). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- read 2026-12-11.",
+          "llama.cpp. Server README (flags and defaults). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- read 2026-12-11.",
+          "llama.cpp. Speculative decoding. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- read 2026-12-11.",
+          "vLLM. Optimization and tuning. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- read 2026-12-11.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "de": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Hardware & Performance",
+    "title": "Lokales LLM schneller machen: Einstellungen, die Tokens pro Sekunde verändern",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-de.webp",
+    "seoTitle": "Lokales LLM beschleunigen 2026: Ollama, llama.cpp, vLLM",
+    "intro": "Ein lokales LLM wird schneller, wenn das ganze Modell auf der GPU liegt, der Kontext nicht größer ist als nötig und die Engine zum Einsatz passt: Chat für eine Person oder viele parallele Anfragen. Dieser Leitfaden behandelt die in der Dokumentation von Ollama, llama.cpp und vLLM beschriebenen Einstellungen und zeigt, wie Sie Ihren eigenen Gewinn messen. Er nennt keine Beschleunigungswerte, weil der Gewinn von Hardware, Modell und Prompt abhängt.",
+    "metaDescription": "Lokales LLM beschleunigen: GPU-Offload prüfen, Flash Attention, KV-Cache-Quantisierung, Batching, Speculative Decoding. Flags aus Ollama und llama.cpp.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Die Geschwindigkeit eines lokalen LLM hängt vor allem von vier Dingen ab: das ganze Modell auf der GPU, ein Kontext und KV-Cache, die in den Speicher passen, Batch-Einstellungen passend zur Last und eine dafür gebaute Engine. Messen Sie Tokens pro Sekunde vor und nach jeder Änderung.**",
+    "audience": "Entwickler, die lokale LLMs in Produktions- oder Unternehmensumgebungen einsetzen",
+    "readTime": "10 Min. Lesezeit",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "lokale LLM-Geschwindigkeitsoptimierung",
+    "toc": [
+      {
+        "label": "Zusammenfassung",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Liegt das ganze Modell auf der GPU?",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "Welche Batch-Einstellungen zählen?",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "Welche Engine passt zu Ihrer Last?",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Helfen Flash Attention und KV-Cache-Quantisierung?",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "Beschleunigt Quantisierung die Inferenz?",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "Was ist Speculative Decoding?",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "Wie messen Sie eine Änderung?",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Weiterführende Artikel",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Ein lokales LLM läuft schneller, wenn das ganze Modell auf der GPU liegt, Kontext und KV-Cache in den Speicher passen und Engine sowie Batch-Einstellungen zur Last passen; messen Sie Tokens pro Sekunde vor und nach jeder Änderung."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Wenn sich ein lokales Modell langsam anfühlt, prüfen Sie zuerst, wo es läuft: Ein Modell, das von der GPU in den Arbeitsspeicher überläuft, ist meist deutlich langsamer. Danach hängt es davon ab, ob Sie allein chatten oder mehrere Personen gleichzeitig bedienen. Ändern Sie jeweils eine Einstellung und vergleichen Sie die Tokens pro Sekunde."
+          }
         ],
+        "items": [
+          "**Prüfen Sie zuerst das GPU-Offload.** `ollama ps` zeigt eine Spalte Processor, etwa `100% GPU` oder eine CPU/GPU-Aufteilung ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**Halten Sie den Kontext so klein, wie die Aufgabe erlaubt.** Ollama verwendet standardmäßig 4096 Tokens Kontext; ein größerer Kontext braucht mehr Speicher.",
+          "**Flash Attention und KV-Cache-Quantisierung sparen Speicher** und können so Modell oder Kontext auf der GPU halten. Ollama beschreibt `q8_0` mit etwa der Hälfte des Speichers von `f16`.",
+          "**Batching erhöht den Gesamtdurchsatz, nicht die Geschwindigkeit einer einzelnen Anfrage.** Es lohnt sich bei mehreren gleichzeitigen Anfragen.",
+          "**Speculative Decoding** in llama.cpp kombiniert ein großes Modell mit einem kleinen Entwurfsmodell; die llama.cpp-Dokumentation nennt keinen Beschleunigungswert.",
+          "**Messen Sie Ihren eigenen Gewinn** mit `ollama run <Modell> --verbose` oder `llama-bench`; Zahlen von anderen Rechnern lassen sich nicht übertragen."
+        ]
       },
-    },
-    ar: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Hardware & Performance',
-      title: 'كيف تضاعف سرعة نماذج ⁨LLM⁩ المحلية: تقنيات التحسين',
-      heroImage: '/images/double-local-llm-speed-overview-hero-ar.webp',
-      seoTitle: 'مضاعفة سرعة ⁨LLM⁩ المحلي: ضبط ⁨GPU⁩ والتكميم وحجم الدفعة',
-      intro: 'يمكن أن تكون نماذج LLM المحلية أسرع بـ 2-3× بالتحسين الصحيح. تشمل التقنيات: تعطيل التسجيل، تقليل حجم الدفعة، تحسين التكميم، استخدام محركات استدلال أسرع، وضبط ذاكرة GPU. اعتباراً من أبريل 2026، يمكن لدمج هذه التقنيات تحقيق تحسّن سرعة بمقدار 2× دون فقدان جودة.',
-      metaDescription: 'الجمع بين تعطيل التسجيل وتحسين التكميم وضبط ⁨GPU⁩ يرفع سرعة الاستدلال ⁨2⁩–⁨3⁩× دون فقدان جودة. تقنيات عملية مدعومة بمعايير قياسية للنشر في الإنتاج.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**يمكن أن تكون نماذج LLM المحلية أسرع بـ 2-3× بالتحسين الصحيح. تشمل التقنيات: تعطيل التسجيل، تقليل حجم الدفعة، تحسين التكميم، استخدام محركات استدلال أسرع، وضبط ذاكرة GPU.**',
-      audience: 'المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات',
-      readTime: '10 دقائق للقراءة',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'تحسين سرعة LLM المحلي',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'كيف يؤثر استخدام ذاكرة GPU على السرعة؟', anchor: '#gpu-memory' },
-        { label: 'أي حجم دفعة يعظّم الإنتاجية؟', anchor: '#batch-size' },
-        { label: 'أي محرك استدلال هو الأسرع؟', anchor: '#engine-tuning' },
-        { label: 'هل يسرّع التكميم الاستدلال؟', anchor: '#quantization-speed' },
-        { label: 'كم سرعة يمكنك كسبها واقعياً؟', anchor: '#practical-gains' },
-        { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'يمكن لنماذج LLM المحلية أن تعمل بسرعة أكبر بمقدار 2-3 أضعاف دون فقدان الجودة من خلال ضبط ذاكرة GPU، وتعطيل التسجيل المفصّل، وتقليل حجم الدفعة للدردشة أحادية المستخدم، واختيار محرك استدلال أسرع، ومطابقة التكميم مع عتادك.' },
-            { type: 'plain-terms', text: 'إذا شعرت أن نموذجك المحلي بطيء، فالسبب غالباً مشكلة في الإعدادات وليس حداً في العتاد. إيقاف تسجيل التصحيح المفصّل، وضبط عدد الطلبات المجمّعة معاً، واختيار محرك استدلال أخف مثل llama.cpp بدلاً من محرك أثقل، والتأكد من استخدام GPU بكامل طاقته، غالباً ما يضاعف عدد التوكنات في الثانية دون تغيير أي شيء في النموذج نفسه.' },
-          ],
-          title: 'النقاط الرئيسية',
-          items: [
-            '**تعطيل التسجيل/التصحيح** (سهل): ~10% تحسّن سرعة.',
-            '**استخدام تكميم Q4** (سهل): السرعة نفسها، VRAM أقل.',
-            '**تحسين حجم الدفعة** (متوسط): 2-3× سرعة للمعالجة الدفعية.',
-            '**استخدام vLLM بدلاً من Ollama** (صعب): 2-5× سرعة للطلبات المتزامنة.',
-            '**استخدام ذاكرة GPU بنسبة 90%+** (متوسط): 15-20% تحسّن سرعة.',
-            'بدمج جميع التقنيات: ~2-3× تسارع إجمالي.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'كيف يؤثر استخدام ذاكرة GPU على السرعة؟',
-          content: [
-            '**افتراضياً، تستخدم معظم الأدوات 70–80% من VRAM في GPU، تاركةً ذاكرة حرة غير مستخدمة.** رفعها إلى 90–95% يحسّن السرعة بنسبة 15–20% بالسماح للمحرك بتخصيص مزيد من ذاكرة KV المؤقتة مسبقاً:',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: 'تقنيات تحسين سرعة LLM المحلي حسب الصعوبة: تعطيل تسجيل التصحيح (سهل، +10%)، استخدام ذاكرة GPU بنسبة 90–95% (متوسط، +15–20%) وحجم دفعة من 1 إلى 32 (متوسط، 2–4× إنتاجية)، التبديل من Ollama إلى vLLM (صعب، 5–10× في الطلبات المتزامنة).',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: 'أي حجم دفعة يعظّم الإنتاجية؟',
-          content: [
-            '**للمعالجة الدفعية (مطالبات متعددة)، رفع حجم الدفعة من 1 إلى 32 يحقق تحسّن إنتاجية بمقدار 2–4×.**',
-            'طلب فردي = استخدام محدود لخط الأنابيب. دفعة من 32 طلباً = 2–4× إنتاجية.',
-            'المفاضلة: زمن استجابة أعلى لكل طلب فردي (تنتظر اكتمال الدفعة).',
-          ],
-          rows: [
-            { 'حجم الدفعة': '1 (فردي)', 'الإنتاجية': '50 رمز/ثانية', 'زمن الاستجابة/الطلب': 'أدنى', 'حالة الاستخدام': 'دردشة في الوقت الفعلي' },
-            { 'حجم الدفعة': '8', 'الإنتاجية': '120 رمز/ثانية', 'زمن الاستجابة/الطلب': 'مقبول', 'حالة الاستخدام': 'تزامن خفيف' },
-            { 'حجم الدفعة': '32', 'الإنتاجية': '200 رمز/ثانية', 'زمن الاستجابة/الطلب': 'عالٍ', 'حالة الاستخدام': 'API دفعي' },
-            { 'حجم الدفعة': '64+', 'الإنتاجية': '250+ رمز/ثانية', 'زمن الاستجابة/الطلب': 'عالٍ جداً', 'حالة الاستخدام': 'دفعات دون اتصال' },
-          ],
-          columns: ['حجم الدفعة', 'الإنتاجية', 'زمن الاستجابة/الطلب', 'حالة الاستخدام'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: 'أي محرك استدلال هو الأسرع: vLLM مقابل Ollama مقابل llama.cpp؟',
-          content: [
-            '**vLLM**: أسرع بـ 5–10× من Ollama للطلبات المتزامنة — استخدمه لواجهات API الإنتاجية التي تخدم مستخدمين متعددين.',
-            '**llama.cpp**: الأسرع للطلبات الفردية على العتاد الاستهلاكي — استخدمه للإعدادات المحلية الشخصية.',
-            '**Ollama**: أفضل تجربة تطوير لإعدادات المستخدم الواحد؛ مماثل لـ llama.cpp للطلبات الفردية.',
-            '**Text-Generation-WebUI**: الأبطأ، لكن بميزات أكثر — للتجربة فقط، لا للإنتاج.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: 'هل يسرّع التكميم الاستدلال فعلاً؟',
-          content: [
-            '**على وحدات GPU الحديثة (سلسلة RTX 40)، يعمل Q4 وQ5 بالسرعة نفسها كـ FP16 — كمّم لتقليل VRAM، لا لكسب السرعة.**',
-            'فوائد السرعة غير المباشرة للتكميم:',
-            '- ملف نموذج أصغر = تحميل بدء بارد أسرع من القرص',
-            '- عرض نطاق ذاكرة أقل = أسرع قليلاً (10–15%) على العتاد القديم أو محدود الذاكرة',
-            'التكميم أساساً لتقليل VRAM، لا لزيادة إنتاجية الرموز الخام.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: 'كم سرعة يمكنك كسبها واقعياً؟',
-          content: [
-            '**مثال: تحسين نموذج 7B على RTX 4090 — خطوة بخطوة:**',
-          ],
-          rows: [
-            { 'التغيير': 'Ollama افتراضي (خط الأساس)', 'السرعة': '120 رمز/ثانية', 'المكسب التراكمي': '—' },
-            { 'التغيير': 'تعطيل تسجيل التصحيح', 'السرعة': '132 رمز/ثانية', 'المكسب التراكمي': '+10%' },
-            { 'التغيير': 'ذاكرة GPU ← 95%', 'السرعة': '150 رمز/ثانية', 'المكسب التراكمي': '+25% إجمالاً' },
-            { 'التغيير': 'التبديل إلى vLLM (دفعات)', 'السرعة': '300 رمز/ثانية (دفعات)', 'المكسب التراكمي': '+2.5× (دفعات)' },
-            { 'التغيير': 'جميع التحسينات مجتمعة', 'السرعة': '300 رمز/ثانية', 'المكسب التراكمي': '+2.5× إنتاجية' },
-          ],
-          columns: ['التغيير', 'السرعة', 'المكسب التراكمي'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'تحسين سرعة نموذج 7B على RTX 4090: Ollama الأساسي عند 120 رمز/ثانية، 132 رمز/ثانية بعد تعطيل تسجيل التصحيح، 150 رمز/ثانية بعد ضبط ذاكرة GPU إلى 95%، و300 رمز/ثانية بعد التبديل إلى vLLM — مكسب تراكمي 2.5×.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'الأخطاء الشائعة في تحسين السرعة',
-          items: [
-            '**رفع ذاكرة GPU إلى 100%.** خطر الأعطال بسبب نفاد الذاكرة. الحد الأقصى الآمن 90-95%.',
-            '**خفض حجم الدفعة لكسب السرعة.** لا يؤثر حجم الدفعة على زمن استجابة الطلبات الفردية. يساعد الإنتاجية فقط.',
-            '**التكميم المفرط لكسب السرعة.** Q4 بنفس سرعة FP16 تقريباً. كمّم لتقليل VRAM، لا لكسب السرعة.',
-            '**تغيير محرك الاستدلال في منتصف النشر.** التبديل Ollama ← vLLM ← llama.cpp يُدخل أخطاء. اختر واحداً وحسّنه.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'الأسئلة الشائعة',
-          faqs: [
-            {
-              q: 'ما الطريقة الأكثر فعالية لتسريع استدلال نماذج LLM المحلية؟',
-              a: 'يوفّر التبديل من Ollama إلى vLLM للطلبات المتزامنة أكبر تسارع منفرد — تحسّن إنتاجية بمقدار 5–10× للمعالجة الدفعية. للطلبات الفردية، رفع استخدام ذاكرة GPU من 70% إلى 90–95% يعطي 15–20% تحسّن سرعة. تعطيل تسجيل التصحيح يضيف 10% إضافية.',
-            },
-            {
-              q: 'هل تحسّن المعالجة الدفعية زمن استجابة الطلبات الفردية؟',
-              a: 'لا — يؤثر حجم الدفعة على الإنتاجية (إجمالي الرموز في الثانية عبر جميع الطلبات)، لا على زمن استجابة الطلبات الفردية. لتقليل زمن استجابة طلب، حسّن استخدام ذاكرة GPU واستخدم محركاً أسرع (vLLM أو llama.cpp). الدفعات الأكبر تزيد زمن الانتظار لكل طلب.',
-            },
-            {
-              q: 'كم أسرع vLLM من Ollama؟',
-              a: 'للطلبات الفردية، يقدّم vLLM وOllama أداءً متماثلاً (كلاهما يبلغ ~120–150 رمز/ثانية على RTX 4090 بنموذج 7B). للطلبات المتزامنة، vLLM أسرع بـ 5–10× بفضل التجميع المستمر وPagedAttention. استخدم Ollama للإعدادات الشخصية/أحادية المستخدم؛ انتقل إلى vLLM لواجهات API التي تخدم مستخدمين متعددين.',
-            },
-            {
-              q: 'هل يسرّع التكميم الاستدلال؟',
-              a: 'الفائدة الرئيسية للتكميم هي تقليل VRAM، لا السرعة. على وحدات GPU من NVIDIA الحديثة (سلسلة RTX 40)، يعمل Q4 وQ5 بنفس سرعة FP16. الفائدة غير المباشرة للسرعة: نموذج Q4 الأصغر يُحمَّل أسرع من القرص ويمكن أن يسمح بأحجام دفعات أكبر قليلاً ضمن ميزانية VRAM نفسها.',
-            },
-            {
-              q: 'أي استخدام ذاكرة GPU ينبغي أن أضبط لأقصى سرعة؟',
-              a: 'اضبط استخدام ذاكرة GPU إلى 90–95% في vLLM (`--gpu-memory-utilization 0.92`). يسمح هذا للمحرك بتخصيص مزيد من الذاكرة لذاكرة KV المؤقتة مسبقاً، مما يحسّن الإنتاجية. تجنّب 100% — يسبّب أعطال OOM عندما يتجاوز التوليد التنبؤات. هامش الأمان 5–10% غير قابل للتفاوض.',
-            },
-            {
-              q: 'لماذا يكون LLM المحلي أبطأ بعد المطالبة الأولى؟',
-              a: 'تحمّل المطالبة الأولى النموذج في VRAM (بدء بارد)، وقد يستغرق ذلك 10–30 ثانية. المطالبات اللاحقة تعمل بالسرعة الكاملة. أبقِ الخادم قيد التشغيل (لا تعد تشغيله بين الجلسات). مع Ollama، اضبط OLLAMA_KEEP_ALIVE=24h لمنع تفريغ النموذج بعد الخمول.',
-            },
-            {
-              q: 'هل يمكن تسريع الاستدلال بشكل ملحوظ باستخدام CPU فقط؟',
-              a: 'يمكن تحقيق مكاسب محدودة: استخدم llama.cpp مع علم -t لضبط عدد الخيوط إلى عدد الأنوية الفيزيائية (لا المنطقية)، وفعّل مجموعتي تعليمات AVX2/AVX-512، واستخدم تكميم Q4_K_M. السقف الواقعي: 8–12 رمز/ثانية على i9 حديث. للدردشة التفاعلية، عتاد GPU هو السبيل الوحيد لزمن استجابة مقبول.',
-            },
-            {
-              q: 'كيف يؤثر طول السياق على سرعة الاستدلال؟',
-              a: 'نوافذ السياق الأطول تبطئ الاستدلال لأن آلية الانتباه تتوسع تربيعياً مع طول السياق. مطالبة بسياق 4K أبطأ في المعالجة بـ ~4× من مطالبة بسياق 1K. أبقِ مطالبات النظام دون 500 رمز واستخدم تلخيص السياق للمحادثات الطويلة للحفاظ على السرعة.',
-            },
-            {
-              q: 'ما PagedAttention ولماذا يسرّع vLLM؟',
-              a: 'PagedAttention هو نظام إدارة ذاكرة KV المؤقتة في vLLM. بدلاً من تخصيص كتلة ذاكرة ثابتة لكل طلب مسبقاً، يدير الذاكرة ديناميكياً عبر الترقيم — كالذاكرة الافتراضية في نظام التشغيل. يلغي هذا تجزئة VRAM، ويسمح بمزيد من الطلبات المتزامنة، ويحسّن استخدام GPU من ~55% (ساذج) إلى 90%+.',
-            },
-            {
-              q: 'هل هناك فرق سرعة بين صيغتي النموذج GGUF وsafetensors؟',
-              a: 'نعم. GGUF (تستخدمه llama.cpp وOllama) مُحسَّن للاستدلال على CPU/GPU الاستهلاكية بتكميم مدمج. safetensors (تستخدمه vLLM وHuggingFace) أسرع للاستدلال على GPU بدقة كاملة. لوحدات GPU من سلسلة RTX 40 التي تشغّل FP16، يتفوق safetensors + vLLM عادةً على GGUF + Ollama بنسبة 10–20%.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[Text-Generation-WebUI مقابل vLLM مقابل llama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- مقارنة المحركات.',
-            '[دليل عتاد نماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) -- ضبط العتاد.',
-            '[نماذج LLM المحلية بوحدات GPU متعددة](/ar/local-llms/multi-gpu-local-llms) -- تقنيات التوسيع.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            'دليل تحسين vLLM -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'نصائح أداء Ollama -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'كيف تضاعف سرعة نماذج LLM المحلية: دليل التحسين 2026',
-        description: 'سرّع استدلال نماذج LLM المحلية بـ 2-3× في 2026: ضبط GPU، حجم الدفعة، التكميم. تقنيات تحسين في الإنتاج مع معايير مدرجة.',
-        url: 'https://www.promptquorum.com/ar/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'ar',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'تحسين استدلال LLM المحلي' },
-          { '@type': 'Thing', name: 'استخدام ذاكرة GPU' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'تكميم GGUF' },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "Liegt das ganze Modell auf der GPU?",
+        "content": [
+          "**Zuerst prüfen Sie, ob das Modell in den GPU-Speicher passt, denn ein zwischen GPU und CPU aufgeteiltes Modell läuft im Tempo des langsameren Teils.** In Ollama listet `ollama ps` für jedes geladene Modell den Prozessor: `100% GPU`, `100% CPU` oder eine Aufteilung wie `48%/52% CPU/GPU` ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), gelesen am 2026-12-11).",
+          "Ist das Modell aufgeteilt, nehmen Sie ein kleineres Modell, eine niedrigere Quantisierung, einen kürzeren Kontext oder einen quantisierten KV-Cache (nächste Abschnitte). In llama.cpp legt `-ngl` fest, wie viele Schichten in den VRAM kommen; erlaubt sind eine Zahl, `auto` oder `all`.",
+          "In vLLM legt `--gpu-memory-utilization` fest, welchen Anteil des GPU-Speichers die Engine für Gewichte, Aktivierungen und KV-Cache nutzen darf. Der Standardwert hängt von Plattform und Version ab: Die aktuelle vLLM-Optimierungsseite nennt 1.0 für CUDA und ROCm mit dem erweiterbaren KV-Cache und 0.92 sonst. Lesen Sie die Seite zu Ihrer Version, bevor Sie einen Wert übernehmen. Lassen Sie Reserve, wenn andere Programme dieselbe GPU nutzen."
         ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "Welche Batch- und Parallelitäts-Einstellungen zählen?",
+        "content": [
+          "**Batch- und Parallelitäts-Einstellungen bestimmen, wie viele Anfragen gemeinsam bedient werden; sie erhöhen den Gesamtdurchsatz für mehrere Nutzer, lassen aber eine einzelne Anfrage nicht schneller fertig werden.** Für eine einzelne Person im Chat sind die Standardwerte meist der richtige Ausgangspunkt.",
+          "Die Tabelle nennt die dokumentierten Standardwerte und Hinweise der Projekte (Dokumentation gelesen am 2026-12-11). vLLM empfiehlt kleinere `max_num_batched_tokens` für bessere Latenz zwischen Tokens und größere Werte für Zeit bis zum ersten Token und Durchsatz; für Durchsatz auf großen GPUs nennt es Werte über 8192."
         ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'كيف تضاعف سرعة استدلال نماذج LLM المحلية',
-        description: 'دليل خطوة بخطوة لتحقيق تسارع 2–3× في استدلال نماذج LLM المحلية باستخدام ضبط GPU وvLLM وتحسين حجم الدفعة والتكميم.',
-        inLanguage: 'ar',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'تعطيل تسجيل التصحيح', text: 'عطّل التسجيل المطوّل/التصحيح في محرك الاستدلال. في Ollama: اضبط OLLAMA_DEBUG=0. في vLLM: أزل علم --log-level debug. المكسب: ~10% تحسّن سرعة.' },
-          { '@type': 'HowToStep', position: 2, name: 'رفع استخدام ذاكرة GPU', text: 'اضبط --gpu-memory-utilization 0.92 في vLLM، أو OLLAMA_GPU_THRESHOLD=0.95 في Ollama. يخصّص هذا مزيداً من VRAM لذاكرة KV المؤقتة. المكسب: 15–20% تحسّن إنتاجية.' },
-          { '@type': 'HowToStep', position: 3, name: 'تحسين حجم الدفعة للإنتاجية', text: 'لأعباء العمل الدفعية، ارفع حجم الدفعة من 1 إلى 8–32. يبقى الطلب الفردي عند الدفعة 1. اضبط --max-num-seqs 32 في vLLM. المكسب: 2–4× إنتاجية لأعباء العمل المتزامنة.' },
-          { '@type': 'HowToStep', position: 4, name: 'التبديل إلى vLLM لواجهات API الإنتاجية', text: 'استبدل Ollama بـ vLLM لواجهات API التي تخدم مستخدمين متزامنين متعددين. ثبّت: pip install vllm. ابدأ: vllm serve <model> --port 8000. المكسب: 5–10× إنتاجية للطلبات المتزامنة.' },
-          { '@type': 'HowToStep', position: 5, name: 'استخدام تكميم Q5_K_M', text: 'استخدم صيغة GGUF Q5_K_M لنماذج 7B–13B. تقلّل VRAM بنسبة 50–60% مع أقل من 1% فقدان جودة. تسمح بأحجام دفعات أكبر ضمن ميزانية VRAM نفسها، محسّنةً الإنتاجية بشكل غير مباشر.' },
+        "columns": [
+          "Einstellung",
+          "Engine",
+          "Standard oder Hinweis"
         ],
+        "rows": [
+          {
+            "Einstellung": "`-b` / `-ub`",
+            "Engine": "llama.cpp Server",
+            "Standard oder Hinweis": "2048 / 512"
+          },
+          {
+            "Einstellung": "`-np` (Server-Slots)",
+            "Engine": "llama.cpp Server",
+            "Standard oder Hinweis": "auto (-1)"
+          },
+          {
+            "Einstellung": "`-cb` Continuous Batching",
+            "Engine": "llama.cpp Server",
+            "Standard oder Hinweis": "aktiviert"
+          },
+          {
+            "Einstellung": "`OLLAMA_NUM_PARALLEL`",
+            "Engine": "Ollama",
+            "Standard oder Hinweis": "1 bei den meisten Backends"
+          },
+          {
+            "Einstellung": "`OLLAMA_MAX_QUEUE`",
+            "Engine": "Ollama",
+            "Standard oder Hinweis": "512 Anfragen in der Warteschlange"
+          },
+          {
+            "Einstellung": "`max_num_batched_tokens`",
+            "Engine": "vLLM",
+            "Standard oder Hinweis": "über 8192 für Durchsatz"
+          }
+        ]
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'ما الطريقة الأكثر فعالية لتسريع استدلال نماذج LLM المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'يوفّر التبديل من Ollama إلى vLLM للطلبات المتزامنة أكبر تسارع منفرد — تحسّن إنتاجية بمقدار 5–10× للمعالجة الدفعية. للطلبات الفردية، رفع استخدام ذاكرة GPU من 70% إلى 90–95% يعطي 15–20% تحسّن سرعة. تعطيل تسجيل التصحيح يضيف 10% إضافية.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل تحسّن المعالجة الدفعية زمن استجابة الطلبات الفردية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'لا — يؤثر حجم الدفعة على الإنتاجية، لا على زمن استجابة الطلبات الفردية. لتقليل زمن استجابة طلب، حسّن استخدام ذاكرة GPU واستخدم محركاً أسرع (vLLM أو llama.cpp). الدفعات الأكبر تزيد زمن الانتظار لكل طلب.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'كم أسرع vLLM من Ollama؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'للطلبات الفردية، يقدّم vLLM وOllama أداءً متماثلاً (~120–150 رمز/ثانية على RTX 4090 بنموذج 7B). للطلبات المتزامنة، vLLM أسرع بـ 5–10× بفضل التجميع المستمر وPagedAttention.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل يسرّع التكميم الاستدلال؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'الفائدة الرئيسية للتكميم هي تقليل VRAM، لا السرعة. على وحدات GPU من NVIDIA الحديثة (سلسلة RTX 40)، يعمل Q4 وQ5 بنفس سرعة FP16. الفائدة غير المباشرة للسرعة: نموذج Q4 الأصغر يُحمَّل أسرع من القرص ويمكن أن يسمح بأحجام دفعات أكبر قليلاً ضمن VRAM نفسها.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'أي استخدام ذاكرة GPU ينبغي أن أضبط لأقصى سرعة؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'اضبط استخدام ذاكرة GPU إلى 90–95% في vLLM (--gpu-memory-utilization 0.92). يخصّص هذا مزيداً من الذاكرة لذاكرة KV المؤقتة، محسّناً الإنتاجية. تجنّب 100% — يسبّب أعطال OOM. هامش الأمان 5–10% غير قابل للتفاوض.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'لماذا يكون LLM المحلي أبطأ بعد المطالبة الأولى؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'تحمّل المطالبة الأولى النموذج في VRAM (بدء بارد)، وقد يستغرق ذلك 10–30 ثانية. المطالبات اللاحقة تعمل بالسرعة الكاملة. أبقِ الخادم قيد التشغيل بين الجلسات. مع Ollama، اضبط OLLAMA_KEEP_ALIVE=24h لمنع تفريغ النموذج بعد الخمول.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل يمكن تسريع الاستدلال بشكل ملحوظ باستخدام CPU فقط؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'يمكن تحقيق مكاسب محدودة: استخدم llama.cpp مع عدد خيوط مضبوط إلى عدد الأنوية الفيزيائية، وفعّل مجموعتي تعليمات AVX2/AVX-512، واستخدم تكميم Q4_K_M. السقف الواقعي: 8–12 رمز/ثانية على i9 حديث. للدردشة التفاعلية، عتاد GPU هو السبيل الوحيد لزمن استجابة مقبول.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'كيف يؤثر طول السياق على سرعة الاستدلال؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'نوافذ السياق الأطول تبطئ الاستدلال لأن آلية الانتباه تتوسع تربيعياً مع طول السياق. مطالبة بسياق 4K أبطأ في المعالجة بـ ~4× من مطالبة بسياق 1K. أبقِ مطالبات النظام دون 500 رمز واستخدم تلخيص السياق للمحادثات الطويلة.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ما PagedAttention ولماذا يسرّع vLLM؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'PagedAttention هو نظام إدارة ذاكرة KV المؤقتة في vLLM الذي يدير الذاكرة ديناميكياً عبر الترقيم — كالذاكرة الافتراضية في نظام التشغيل. يلغي هذا تجزئة VRAM، ويسمح بمزيد من الطلبات المتزامنة، ويحسّن استخدام GPU من ~55% (ساذج) إلى 90%+.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل هناك فرق سرعة بين صيغتي النموذج GGUF وsafetensors؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'نعم. GGUF مُحسَّن للاستدلال على CPU/GPU الاستهلاكية بتكميم مدمج. safetensors أسرع للاستدلال على GPU بدقة كاملة. لوحدات GPU من سلسلة RTX 40 التي تشغّل FP16، يتفوق safetensors + vLLM عادةً على GGUF + Ollama بنسبة 10–20%.' },
-          },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "Welche Engine passt zu Ihrer Last?",
+        "content": [
+          "**Wählen Sie die Engine nach der Last und stimmen Sie sie dann ab; keine Engine ist in jedem Fall am schnellsten.** Der Vergleich beschreibt nur, was die Projekte dokumentieren, und ist keine Geschwindigkeitsrangliste."
         ],
+        "items": [
+          "**vLLM:** für viele gleichzeitige Anfragen gebaut; die Dokumentation beschreibt Chunked Prefill (wenn möglich standardmäßig aktiv), das PagedAttention-Paper beschreibt einen seitenweise verwalteten KV-Cache ([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). Typischer Einsatz: eine API für mehrere Nutzer auf einem GPU-Server.",
+          "**llama.cpp:** führt GGUF-Modelle auf CPU, GPU oder beidem aus und bietet die meisten Flags (`-ngl`, `-fa`, `-ctk`, `-ctv`, `-md`). Typischer Einsatz: eine Person, die jede Einstellung selbst steuern will.",
+          "**Ollama:** bietet eine einfache CLI und lokale API zum Ausführen von Modellen; Servereinstellungen sind Umgebungsvariablen wie `OLLAMA_FLASH_ATTENTION` und `OLLAMA_NUM_PARALLEL`. Typischer Einsatz: persönliche Setups und lokale Apps.",
+          "Ein Engine-Wechsel ändert Modellformate (GGUF oder Safetensors) und Flags; testen Sie deshalb mit Ihrem eigenen Modell, bevor Sie sich festlegen. Siehe [Text-Generation-WebUI vs vLLM vs llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)."
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'أفضل تقنيات تحسين السرعة لنماذج LLM المحلية',
-        inLanguage: 'ar',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'استخدام ذاكرة GPU 90–95%', description: 'رفعها من 70–80% الافتراضي إلى 90–95% لتحسّن سرعة 15–20%.' },
-          { '@type': 'ListItem', position: 2, name: 'محرك الاستدلال (vLLM)', description: 'التبديل من Ollama إلى vLLM لـ 5–10× إنتاجية في الطلبات المتزامنة.' },
-          { '@type': 'ListItem', position: 3, name: 'تحسين حجم الدفعة', description: 'استخدام حجم دفعة 32+ لأعباء العمل المكثفة للإنتاجية.' },
-          { '@type': 'ListItem', position: 4, name: 'تكميم Q5_K_M', description: 'تقليل VRAM دون فقدان سرعة على وحدات GPU من سلسلة RTX 40.' },
-          { '@type': 'ListItem', position: 5, name: 'تعطيل تسجيل التصحيح', description: 'تعطيل التسجيل المطوّل/التصحيح لتحسّن سرعة ~10%.' },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Helfen Flash Attention und KV-Cache-Quantisierung?",
+        "content": [
+          "**Beides spart vor allem Speicher; das hilft der Geschwindigkeit nur, wenn dadurch Modell und Kontext auf der GPU bleiben.** Ollama nutzt Flash Attention automatisch, wenn Backend und Geräte es unterstützen, und `OLLAMA_FLASH_ATTENTION=1` erzwingt es ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), gelesen am 2026-12-11).",
+          "`OLLAMA_KV_CACHE_TYPE` quantisiert den KV-Cache, wenn Flash Attention aktiv ist, und gilt für alle Modelle. Standard ist `f16`. Ollama beschreibt `q8_0` mit etwa der Hälfte des Speichers von `f16` bei sehr kleinem Genauigkeitsverlust und `q4_0` mit etwa einem Viertel bei kleinem bis mittlerem Verlust, der bei großem Kontext stärker auffallen kann. Modelle mit hoher GQA-Zahl, etwa Qwen2, können stärker betroffen sein.",
+          "In llama.cpp akzeptiert `-fa` die Werte `on`, `off` oder `auto` (Standard `auto`); `-ctk` / `-ctv` setzen die Typen von K- und V-Cache (Standard `f16`) ([llama.cpp-Server-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md), gelesen am 2026-12-11). Welche Cache-Typen Ihr Build akzeptiert, zeigt `llama-server --help`."
         ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
       },
-    },
-    pt: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: 'Hardware & Performance',
-      title: 'Como duplicar a velocidade de LLMs locais: Técnicas de otimização',
-      heroImage: '/images/double-local-llm-speed-overview-hero-pt.webp',
-      seoTitle: 'Como duplicar a velocidade de LLMs locais: guia 2026',
-      intro: 'LLMs locais podem ser 2–3× mais rápidos com a otimização adequada. As técnicas incluem: desabilitar o logging, reduzir o batch size, otimizar a quantização, usar motores de inferência mais rápidos e ajustar a memória GPU. A partir de abril de 2026, combinar essas técnicas pode alcançar uma melhoria de velocidade de 2× sem perda de qualidade.',
-      metaDescription: 'Acelere a inferência de LLMs locais 2–3× em 2026: ajuste de GPU, batch size, quantização. Técnicas de otimização em produção com benchmarks incluídos.',
-      publishDate: '2026-04-04',
-      leadAnswerBlock: '**LLMs locais podem ser 2–3× mais rápidos com a otimização adequada. As técnicas incluem: desabilitar o logging, reduzir o batch size, otimizar a quantização, usar motores de inferência mais rápidos e ajustar a memória GPU.**',
-      audience: 'Engenheiros implantando LLMs locais em ambientes de produção ou empresariais',
-      readTime: '10 min de leitura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'otimização de velocidade de LLM local',
-      toc: [
-        { label: 'Pontos principais', anchor: '#key-takeaways' },
-        { label: 'Como o uso de memória GPU afeta a velocidade?', anchor: '#gpu-memory' },
-        { label: 'Qual batch size maximiza o throughput?', anchor: '#batch-size' },
-        { label: 'Qual motor de inferência é o mais rápido?', anchor: '#engine-tuning' },
-        { label: 'A quantização acelera a inferência?', anchor: '#quantization-speed' },
-        { label: 'Quanto de velocidade você pode ganhar de forma realista?', anchor: '#practical-gains' },
-        { label: 'Erros comuns', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Leitura relacionada', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Os LLMs locais podem rodar de 2 a 3 vezes mais rápido sem perda de qualidade combinando o ajuste de memória da GPU, desativando o log detalhado, reduzindo o tamanho do lote para chat de usuário único, escolhendo um motor de inferência mais rápido e ajustando a quantização ao seu hardware.' },
-            { type: 'plain-terms', text: 'Se o seu modelo local parece lento, geralmente é um problema de configuração, não um limite de hardware. Desativar o log detalhado, ajustar quantas solicitações são agrupadas, escolher um motor de inferência mais leve como o llama.cpp em vez de um mais pesado, e garantir que a GPU esteja sendo totalmente usada costuma dobrar seus tokens por segundo sem mudar nada no modelo em si.' },
-          ],
-          title: 'Pontos principais',
-          items: [
-            'Trocar para um motor de inferência mais rápido (vLLM, llama.cpp com Metal/CUDA) dá a maior melhoria: 1,5–2× de aumento de velocidade.',
-            'Quantização Q4_K_M vs. Q8_0 aumenta a velocidade em 1,3–1,5× com perda mínima de qualidade.',
-            'Aumentar a taxa de utilização de KV cache (context_size, batch_size) dá 1,2–1,4× de melhoria.',
-            'Desabilitar logging e telemetria desnecessários dá 1,1–1,2× — pequeno mas gratuito.',
-            'Combinar todas as técnicas: melhoria realista de 2–3× vs. configuração padrão.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'Como o uso de memória GPU afeta a velocidade de inferência?',
-          content: '**Uso de memória GPU ≥ 90% é o ponto ideal para tokens/segundo máximo.** Abaixo de 80%, você está deixando largura de banda de memória na mesa.',
-          items: [
-            '**Regra:** Carregue o maior modelo que caiba na sua VRAM. Um modelo de 13B em 12 GB VRAM é mais rápido que um modelo de 7B em 4 GB VRAM.',
-            '**Quantização:** Q4_K_M usa ~4 GB para 7B (vs. 14 GB para FP16). Se couber na VRAM, use Q4_K_M — mais rápido que offloading para RAM.',
-            '**Offloading:** Quando o modelo não cabe na VRAM, parte vai para RAM. Offloading para RAM desacelera a inferência em 5–10× — evite se possível.',
-            '**Monitoramento:** Use `nvidia-smi` (NVIDIA) ou `sudo powermetrics` (Apple) para verificar a utilização de VRAM em tempo real.',
-          ],
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: 'Qual batch size maximiza o throughput?',
-          content: '**Para inferência interativa (chat), batch_size=1 é o ideal. Para processamento de múltiplas solicitações (servidores de produção), batch_size=8–16 maximiza o throughput.**',
-          items: [
-            '**Batch size 1 (interativo):** Minimiza a latência da primeira resposta. Ideal para uso pessoal e chat.',
-            '**Batch size 8–16 (servidor):** Maximiza o throughput total para múltiplos usuários simultâneos.',
-            '**Context size:** Aumente context_length apenas se precisar de conversas longas. Contextos grandes usam mais memória e desaceleram a inferência.',
-          ],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: 'Qual motor de inferência é o mais rápido?',
-          content: '**Para hardware NVIDIA, vLLM é 1,5–2× mais rápido que Ollama para cargas de trabalho de servidor. Para uso pessoal, Ollama com configuração padrão é suficiente.**',
-          items: [
-            '**llama.cpp (base do Ollama):** Melhor compatibilidade, funciona em CPU+GPU. Padrão para uso pessoal.',
-            '**vLLM:** Melhor throughput para servidores. Requer GPU NVIDIA com CUDA. 1,5–2× mais rápido para múltiplos usuários.',
-            '**ExLlamaV2:** Mais rápido para hardware NVIDIA com modelos quantizados. Mais difícil de configurar.',
-            '**Apple Silicon (Metal):** Ollama com suporte Metal está otimizado. Não troque de motor no Mac — Metal já é eficiente.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: 'A quantização acelera a inferência local?',
-          content: '**Sim — Q4_K_M é 1,3–1,5× mais rápido que Q8_0 para a maioria dos modelos, com apenas 5–10% de queda de qualidade.**',
-          items: [
-            '**FP16 (sem quantização):** Qualidade máxima, velocidade mais lenta, requer 2× a VRAM.',
-            '**Q8_0:** Qualidade quase máxima (99%), velocidade moderada. Use quando a qualidade importa mais.',
-            '**Q4_K_M:** Melhor equilíbrio velocidade/qualidade. Recomendado para a maioria dos casos.',
-            '**Q2_K:** Mais rápido, mas perda de qualidade perceptível. Evite exceto para testes de velocidade.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: 'Quanto de velocidade você pode ganhar de forma realista?',
-          content: '**Expectativas realistas: 1,5–2× de melhoria de velocidade com esforço médio. 2–3× requer ajuste profundo.**',
-          items: [
-            'Troca de motor (Ollama → vLLM): +50–100% de velocidade para cargas de servidor.',
-            'Quantização (Q8_0 → Q4_K_M): +30–50% de velocidade.',
-            'Ajuste de GPU (utilização de memória): +20–40% de velocidade.',
-            'Desabilitar logging: +10–20% de velocidade.',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erros comuns ao otimizar LLMs locais',
-          items: [
-            '**Usar quantização Q2_K para velocidade.** A perda de qualidade é perceptível. Q4_K_M oferece melhor equilíbrio.',
-            '**Aumentar o context_size sem necessidade.** Contextos grandes usam mais VRAM e desaceleram a inferência. Use apenas o contexto que precisa.',
-            '**Ignorar o bottleneck de RAM.** Se o modelo não cabe na VRAM e usa RAM, a otimização de GPU tem impacto limitado. Resolva o bottleneck de memória primeiro.',
-            '**Trocar de motor sem testar.** Cada motor tem trade-offs. Meça antes e depois com os mesmos prompts.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Perguntas frequentes sobre otimização de velocidade de LLM',
-          faqs: [
-            { q: 'Quanto mais rápido ficará meu LLM local com otimização?', a: 'Na maioria dos casos, 1,5–2× de melhoria de velocidade com ajuste básico. Combinar mudança de motor + quantização + ajuste de GPU pode chegar a 2–3×.' },
-            { q: 'A quantização muda a qualidade das respostas?', a: 'Q4_K_M é 5–10% de queda de qualidade vs. FP16. Imperceptível na maioria das tarefas. Q2_K é notável — evite exceto para testes de velocidade.' },
-            { q: 'Preciso de uma GPU para alcançar 2× de velocidade?', a: 'Não — você pode obter melhorias de velocidade significativas com quantização e ajuste de motor mesmo em CPU. Mas uma GPU discreta é a melhoria de velocidade mais impactante.' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Leitura relacionada',
-          items: [
-            '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) -- Q4_K_M vs. Q8_0 comparados.',
-            '[Melhores GPUs para LLMs locais](/pt/local-llms/best-gpus-for-local-llms) -- Escolha de GPU para máximo de tokens/segundo.',
-          ],
-        },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "Beschleunigt Quantisierung die Inferenz?",
+        "content": [
+          "**Quantisierung senkt vor allem den Speicherbedarf eines Modells; ob auch die Tokens pro Sekunde steigen, hängt von der Hardware ab, also messen Sie.** Eine kleinere Datei bedeutet weniger zu ladende Daten und mehr Platz für Kontext und KV-Cache.",
+          "Gehen Sie nicht davon aus, dass Q4 und Q5 genauso schnell wie FP16 sind oder immer schneller: Keine Primärquelle dieser Seite stützt eine allgemeine Regel. Vergleichen Sie zwei Quantisierungen desselben Modells mit `llama-bench` auf Ihrem Rechner. Hintergrund: [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained)."
+        ]
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Como duplicar a velocidade de LLMs locais: Técnicas de otimização',
-        description: 'Acelere a inferência de LLMs locais 2–3× em 2026: ajuste de GPU, batch size, quantização.',
-        url: 'https://www.promptquorum.com/pt/local-llms/double-local-llm-speed',
-        inLanguage: 'pt-BR',
-        datePublished: '2026-04-04',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'pt-BR',
-        mainEntity: [
-          { '@type': 'Question', name: 'Quanto mais rápido ficará meu LLM local com otimização?', acceptedAnswer: { '@type': 'Answer', text: 'Na maioria dos casos, 1,5–2× de melhoria de velocidade com ajuste básico. Combinar mudança de motor + quantização + ajuste de GPU pode chegar a 2–3×.' } },
-          { '@type': 'Question', name: 'A quantização muda a qualidade das respostas?', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M é 5–10% de queda de qualidade vs. FP16. Imperceptível na maioria das tarefas. Q2_K é notável — evite exceto para testes de velocidade.' } },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "Was ist Speculative Decoding?",
+        "content": [
+          "**Beim Speculative Decoding schlägt ein kleines Entwurfsmodell Tokens vor, die das große Zielmodell prüft; das kann die Erzeugung beschleunigen, wenn die Entwürfe oft stimmen.** Die llama.cpp-Dokumentation nennt die Beschleunigung in diesem Fall erheblich, gibt aber keinen Wert an ([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md), gelesen am 2026-12-11).",
+          "llama.cpp unterstützt Entwurfsmodelle (`-md`), modellspezifische Entwürfe und Modi ohne Entwurfsmodell (n-gram). Dieselbe Seite empfiehlt `ngram-simple` zum Umschreiben von Quellcode und `ngram-mod` zum Iterieren über Text, für Reasoning-Modelle und Zusammenfassungen. Bei anderem Sampling als Greedy kann die Ausgabe zwischen Implementierungen und Geräten abweichen.",
+          "Flag-Namen haben sich zwischen Versionen geändert (das alte `--draft-max` ist in der aktuellen Dokumentation entfernt); prüfen Sie daher `llama-server --help` für Ihre Version."
         ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Como Duplicar a Velocidade de Inferência de LLMs Locais',
-        description: 'Guia passo a passo para alcançar 2–3× de aumento de velocidade na inferência de LLMs locais com ajuste de GPU, vLLM, otimização de batch size e quantização.',
-        inLanguage: 'pt-BR',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Desabilitar o logging de debug', text: 'Desative o logging verbose/debug no seu motor de inferência. No Ollama: defina OLLAMA_DEBUG=0. No vLLM: remova a flag --log-level debug. Ganho: ~10% de melhoria de velocidade.' },
-          { '@type': 'HowToStep', position: 2, name: 'Aumentar a utilização de memória GPU', text: 'Defina --gpu-memory-utilization 0.92 no vLLM, ou OLLAMA_GPU_THRESHOLD=0.95 no Ollama. Isso pré-aloca mais VRAM para o cache KV. Ganho: 15–20% de melhoria de throughput.' },
-          { '@type': 'HowToStep', position: 3, name: 'Otimizar o batch size para throughput', text: 'Para cargas de trabalho em lote, aumente o batch size de 1 para 8–32. Uma solicitação única permanece no batch 1. Defina --max-num-seqs 32 no vLLM. Ganho: 2–4× de throughput para cargas de trabalho concorrentes.' },
-          { '@type': 'HowToStep', position: 4, name: 'Mudar para vLLM em APIs de produção', text: 'Substitua o Ollama por vLLM em APIs que atendem múltiplos usuários simultâneos. Instale: pip install vllm. Inicie: vllm serve <model> --port 8000. Ganho: 5–10× de throughput para solicitações concorrentes.' },
-          { '@type': 'HowToStep', position: 5, name: 'Usar quantização Q5_K_M', text: 'Use o formato GGUF Q5_K_M para modelos de 7B–13B. Reduz o VRAM em 50–60% com <1% de perda de qualidade. Permite batch sizes maiores dentro do mesmo orçamento de VRAM, melhorando indiretamente o throughput.' },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "Wie messen Sie, ob eine Änderung geholfen hat?",
+        "content": [
+          "**Ändern Sie jeweils eine Einstellung und vergleichen Sie die Tokens pro Sekunde bei gleichem Prompt, Modell und gleicher Kontextlänge.** Ergebnisse von anderen Rechnern, auch Benchmark-Tabellen im Netz, lassen sich nicht auf Ihre Hardware übertragen."
         ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Principais técnicas de otimização de velocidade para LLMs locais',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Utilização de memória GPU 90–95%', description: 'Aumente do padrão de 70–80% para 90–95% para um ganho de velocidade de 15–20%.' },
-          { '@type': 'ListItem', position: 2, name: 'Motor de inferência (vLLM)', description: 'Mude do Ollama para o vLLM para 5–10× de throughput em solicitações concorrentes.' },
-          { '@type': 'ListItem', position: 3, name: 'Otimização do batch size', description: 'Use batch size 32+ para cargas de trabalho intensivas em throughput.' },
-          { '@type': 'ListItem', position: 4, name: 'Quantização Q5_K_M', description: 'Reduza o VRAM sem perda de velocidade em GPUs RTX série 40.' },
-          { '@type': 'ListItem', position: 5, name: 'Desabilitar logging de debug', description: 'Desative o logging de debug/verbose para ~10% de melhoria de velocidade.' },
+        "numberedItems": [
+          "Schließen Sie andere GPU-intensive Programme und notieren Sie die Engine-Version.",
+          "Führen Sie die Ausgangslage dreimal mit demselben Prompt aus und notieren Sie die Eval-Rate.",
+          "Ändern Sie eine Einstellung, messen Sie erneut dreimal und vergleichen Sie.",
+          "Behalten Sie die Änderung nur, wenn der Gewinn größer ist als die Streuung zwischen den Läufen und die Ausgabequalität reicht."
         ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
       },
-    },
-    de: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Hardware & Performance',
-      title: 'Lokale LLMs beschleunigen: Optimierungstechniken für 2026',
-      heroImage: '/images/double-local-llm-speed-overview-hero-de.webp',
-      seoTitle: 'Lokale LLMs beschleunigen 2026: GPU, vLLM & Quantisierung',
-      intro: 'Lokale LLMs können mit gezielter Optimierung 2–3× schneller laufen. Techniken umfassen: Logging deaktivieren, Batch-Größe anpassen, Quantisierung optimieren, schnellere Inference-Engines einsetzen und GPU-Speicher-Tuning. Durch die Kombination aller Techniken ist ab August 2026 eine 2× Geschwindigkeitsverbesserung ohne Qualitätsverlust erreichbar.',
-      metaDescription: 'Lokale LLM-Inferenz 2–3× schneller: GPU-Tuning, Batch-Größe, Quantisierung. Produktionstechniken mit Benchmarks für 2026.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Lokale LLMs können mit gezielter Optimierung 2–3× schneller laufen. Techniken: Logging deaktivieren, Batch-Größe optimieren, Quantisierung einsetzen, schnellere Inference-Engines verwenden und GPU-Speicher tunen.**',
-      audience: 'Entwickler, die lokale LLMs in Produktions- oder Unternehmensumgebungen einsetzen',
-      readTime: '10 Min. Lesezeit',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'lokale LLM-Geschwindigkeitsoptimierung',
-      toc: [
-        { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-        { label: 'Wie beeinflusst die GPU-Speicher-Auslastung die Geschwindigkeit?', anchor: '#gpu-memory' },
-        { label: 'Welche Batch-Größe maximiert den Durchsatz?', anchor: '#batch-size' },
-        { label: 'Welche Inference-Engine ist am schnellsten?', anchor: '#engine-tuning' },
-        { label: 'Beschleunigt Quantisierung wirklich die Inferenz?', anchor: '#quantization-speed' },
-        { label: 'Wie viel Geschwindigkeit ist realistisch erreichbar?', anchor: '#practical-gains' },
-        { label: 'Häufige Fehler', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Weiterführende Links', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Lokale LLMs können 2-3x schneller laufen ohne Qualitätsverlust, indem man GPU-Speicher optimiert, ausführliches Logging deaktiviert, die Batch-Größe für Single-User-Chat reduziert, eine schnellere Inference-Engine wählt und die Quantisierung an die eigene Hardware anpasst.' },
-            { type: 'plain-terms', text: 'Wenn das lokale Modell langsam wirkt, liegt das meist an den Einstellungen, nicht an der Hardware. Ausführliches Debug-Logging abzuschalten, die Anzahl gebündelter Anfragen anzupassen, eine schlankere Inference-Engine wie llama.cpp statt einer schwereren zu wählen und sicherzustellen, dass die GPU tatsächlich voll genutzt wird, verdoppelt oft die Tokens pro Sekunde, ohne am Modell selbst etwas zu ändern.' },
-          ],
-          title: 'Zusammenfassung',
-          items: [
-            '**Logging/Debugging deaktivieren** (einfach): ~10% Geschwindigkeitsgewinn.',
-            '**Q4-Quantisierung verwenden** (einfach): Gleiche Geschwindigkeit, weniger VRAM.',
-            '**Batch-Größe optimieren** (mittel): 2–3× Geschwindigkeit bei Batch-Verarbeitung.',
-            '**vLLM statt Ollama** (aufwendig): 2–5× Geschwindigkeit bei gleichzeitigen Anfragen.',
-            '**GPU-Speicher-Auslastung 90%+** (mittel): 15–20% Geschwindigkeitsgewinn.',
-            'Kombination aller Techniken: ~2–3× Gesamtbeschleunigung.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'Wie beeinflusst die GPU-Speicher-Auslastung die Geschwindigkeit?',
-          content: [
-            '**Standardmäßig verwenden die meisten Tools 70–80% des GPU-VRAMs — der Rest bleibt ungenutzt.** Eine Erhöhung auf 90–95% verbessert die Geschwindigkeit um 15–20%, da die Engine mehr KV-Cache vorab belegen kann:',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: 'Geschwindigkeitsoptimierungen für lokale LLMs nach Schwierigkeitsgrad: Debug-Logging deaktivieren (einfach, +10%), GPU-Speicher-Auslastung 90–95% (mittel, +15–20%) und Batch-Größe 1 bis 32 (mittel, 2–4× Durchsatz), Wechsel von Ollama zu vLLM (aufwendig, 5–10× bei gleichzeitigen Anfragen).',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: 'Welche Batch-Größe maximiert den Durchsatz?',
-          content: [
-            '**Bei der Batch-Verarbeitung (mehrere Prompts gleichzeitig) ergibt eine Erhöhung der Batch-Größe von 1 auf 32 eine 2–4× Durchsatzverbesserung.**',
-            'Einzelanfrage = begrenzte Pipeline-Auslastung. Batch mit 32 Anfragen = 2–4× Durchsatz.',
-            'Kompromiss: Höhere Latenz pro Einzelanfrage (Anfragen warten auf Batch-Abschluss).',
-          ],
-          rows: [
-            { 'Batch-Größe': '1 (Einzel)', 'Durchsatz': '50 Tokens/Sek', 'Latenz/Anfrage': 'Minimal', 'Anwendungsfall': 'Echtzeit-Chat' },
-            { 'Batch-Größe': '8', 'Durchsatz': '120 Tokens/Sek', 'Latenz/Anfrage': 'Akzeptabel', 'Anwendungsfall': 'Leichte Parallelität' },
-            { 'Batch-Größe': '32', 'Durchsatz': '200 Tokens/Sek', 'Latenz/Anfrage': 'Hoch', 'Anwendungsfall': 'Batch-API' },
-            { 'Batch-Größe': '64+', 'Durchsatz': '250+ Tokens/Sek', 'Latenz/Anfrage': 'Sehr hoch', 'Anwendungsfall': 'Offline-Batch' },
-          ],
-          columns: ['Batch-Größe', 'Durchsatz', 'Latenz/Anfrage', 'Anwendungsfall'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: 'Welche Inference-Engine ist am schnellsten: vLLM vs Ollama vs llama.cpp?',
-          content: [
-            '**vLLM**: 5–10× schneller als Ollama bei gleichzeitigen Anfragen — für Produktions-APIs mit mehreren Nutzern.',
-            '**llama.cpp**: Am schnellsten für Einzelanfragen auf Consumer-Hardware — für lokale Setups für Einzelnutzer.',
-            '**Ollama**: Beste Entwicklererfahrung für Einzelnutzer; vergleichbar mit llama.cpp bei Einzelanfragen.',
-            '**Text-Generation-WebUI**: Am langsamsten, aber meiste Funktionen — nur für Experimente, nicht Produktion.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: 'Beschleunigt Quantisierung wirklich die Inferenz?',
-          content: [
-            '**Auf modernen GPUs (RTX 40-Serie) laufen Q4 und Q5 mit derselben Geschwindigkeit wie FP16 — quantisieren Sie für VRAM-Reduzierung, nicht für Geschwindigkeit.**',
-            'Indirekte Geschwindigkeitsvorteile der Quantisierung:',
-            '- Kleinere Modelldatei = schnelleres Cold-Start-Laden von der Festplatte',
-            '- Reduzierte Speicherbandbreite = etwas schneller (10–15%) auf älterer oder speicherbeschränkter Hardware',
-            'Quantisierung dient primär der VRAM-Reduzierung, nicht dem rohen Token-Durchsatz.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: 'Wie viel Geschwindigkeit ist realistisch erreichbar?',
-          content: [
-            '**Beispiel: Optimierung eines 7B-Modells auf RTX 4090 — Schritt für Schritt:**',
-          ],
-          rows: [
-            { 'Änderung': 'Standard Ollama (Ausgangspunkt)', 'Geschwindigkeit': '120 Tok/Sek', 'Kumulativer Gewinn': '—' },
-            { 'Änderung': 'Debug-Logging deaktivieren', 'Geschwindigkeit': '132 Tok/Sek', 'Kumulativer Gewinn': '+10%' },
-            { 'Änderung': 'GPU-Speicher → 95%', 'Geschwindigkeit': '150 Tok/Sek', 'Kumulativer Gewinn': '+25% gesamt' },
-            { 'Änderung': 'Wechsel zu vLLM (Batch)', 'Geschwindigkeit': '300 Tok/Sek (Batch)', 'Kumulativer Gewinn': '+2,5× (Batch)' },
-            { 'Änderung': 'Alle Optimierungen kombiniert', 'Geschwindigkeit': '300 Tok/Sek', 'Kumulativer Gewinn': '+2,5× Durchsatz' },
-          ],
-          columns: ['Änderung', 'Geschwindigkeit', 'Kumulativer Gewinn'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'Geschwindigkeitsoptimierung eines 7B-Modells auf der RTX 4090: Standard-Ollama bei 120 Tok/Sek, 132 Tok/Sek nach Deaktivieren des Debug-Loggings, 150 Tok/Sek nach GPU-Speicher-Tuning auf 95%, und 300 Tok/Sek nach Wechsel zu vLLM — ein kumulativer Gewinn von 2,5×.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Häufige Fehler bei der Geschwindigkeitsoptimierung',
-          items: [
-            '**GPU-Speicher auf 100% setzen.** Riskiert Out-of-Memory-Abstürze. Sicheres Maximum: 90–95%.',
-            '**Batch-Größe für Geschwindigkeit reduzieren.** Die Batch-Größe beeinflusst nicht die Latenz bei Einzelanfragen. Hilft nur beim Durchsatz.',
-            '**Zu starke Quantisierung für Geschwindigkeit.** Q4 ist auf RTX 40-GPUs ungefähr so schnell wie FP16. Für VRAM quantisieren, nicht für Geschwindigkeit.',
-            '**Inference-Engine mitten im Deployment wechseln.** Wechsel zwischen Ollama, vLLM und llama.cpp führt zu Bugs. Eine Engine wählen und optimieren.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen',
-          faqs: [
-            { q: 'Was ist der wirksamste einzelne Weg, lokale LLM-Inferenz zu beschleunigen?', a: 'Der Wechsel von Ollama zu vLLM für gleichzeitige Anfragen bietet die größte Einzelbeschleunigung — 5–10× Durchsatzverbesserung bei Batch-Verarbeitung. Bei Einzelanfragen erzielt die Erhöhung der GPU-Speicher-Auslastung von 70% auf 90–95% einen 15–20% Geschwindigkeitsgewinn. Das Deaktivieren von Debug-Logging bringt zusätzliche 10%.' },
-            { q: 'Verbessert Batch-Verarbeitung die Latenz bei Einzelanfragen?', a: 'Nein — die Batch-Größe beeinflusst den Durchsatz (Tokens pro Sekunde über alle Anfragen), nicht die Latenz bei Einzelanfragen. Um die Latenz zu reduzieren, optimieren Sie die GPU-Speicher-Auslastung und verwenden Sie eine schnellere Engine (vLLM oder llama.cpp).' },
-            { q: 'Wie viel schneller ist vLLM als Ollama?', a: 'Bei Einzelanfragen ähnliche Leistung (beide ~120–150 Tok/Sek auf RTX 4090 mit 7B-Modell). Bei gleichzeitigen Anfragen ist vLLM 5–10× schneller dank Continuous Batching und PagedAttention.' },
-            { q: 'Beschleunigt Quantisierung die Inferenz?', a: 'Der primäre Vorteil der Quantisierung ist VRAM-Reduzierung, nicht Geschwindigkeit. Auf modernen NVIDIA-GPUs (RTX 40-Serie) laufen Q4 und Q5 mit derselben Geschwindigkeit wie FP16.' },
-            { q: 'Welche GPU-Speicher-Auslastung sollte ich einstellen?', a: 'Stellen Sie die GPU-Speicher-Auslastung in vLLM auf 90–95% ein (--gpu-memory-utilization 0.92). Vermeiden Sie 100% — es verursacht OOM-Abstürze.' },
-            { q: 'Warum ist mein lokales LLM nach dem ersten Prompt langsamer?', a: 'Der erste Prompt lädt das Modell in den VRAM (Cold Start), was 10–30 Sekunden dauern kann. Halten Sie den Server aktiv. Mit Ollama: OLLAMA_KEEP_ALIVE=24h setzen.' },
-            { q: 'Kann die Inferenz mit reiner CPU-Nutzung sinnvoll beschleunigt werden?', a: 'Begrenzte Verbesserungen: llama.cpp mit Thread-Anzahl gleich physischen Kernen, AVX2/AVX-512 aktivieren, Q4_K_M-Quantisierung. Realistisches Maximum: 8–12 Tok/Sek auf i9. Für interaktiven Chat ist GPU der einzige Weg.' },
-            { q: 'Wie beeinflusst die Kontextlänge die Inferenzgeschwindigkeit?', a: 'Längere Kontextfenster verlangsamen die Inferenz quadratisch. Ein 4K-Kontext-Prompt ist ~4× langsamer als 1K. System-Prompts unter 500 Tokens halten.' },
-            { q: 'Was ist PagedAttention und warum beschleunigt es vLLM?', a: 'PagedAttention paginiert den KV-Cache dynamisch — wie virtueller Speicher in einem OS. Dies eliminiert VRAM-Fragmentierung und verbessert die GPU-Auslastung von ~55% auf 90%+.' },
-            { q: 'Gibt es einen Geschwindigkeitsunterschied zwischen GGUF und Safetensors?', a: 'Ja. GGUF ist für CPU/Consumer-GPU optimiert. Safetensors ist schneller für Vollpräzisions-GPU-Inferenz. Für RTX 40-Serie mit FP16 übertrifft Safetensors + vLLM GGUF + Ollama um 10–20%.' },
-            { q: 'Muss ich bei der Verwendung lokaler LLMs die DSGVO beachten?', a: 'Lokale LLM-Inferenz verarbeitet alle Daten ausschließlich auf Ihrer eigenen Hardware ohne Transfer zu externen Diensten — vollständig DSGVO-konform (Artikel 28). Die BSI-Grundschutz-Kataloge empfehlen lokale Inferenz für sensible Unternehmensdaten in der DACH-Region (Deutschland, Österreich, Schweiz).' },
-            { q: 'Ist lokale LLM-Optimierung für den deutschen Mittelstand geeignet?', a: 'Ja. Ein RTX 4090-Server (~2.000 €) kann mit vLLM 10–20 gleichzeitige interne Nutzer bedienen — wirtschaftlicher als Cloud-APIs ab ca. 1.000 Anfragen/Tag. Vollständige Datensouveränität und BSI-Grundschutz-Konformität sind inklusive.' },
-            { q: 'Welche GPU-Speicher-Auslastung für maximale Geschwindigkeit?', a: '90–95% in vLLM (--gpu-memory-utilization 0.92). 100% vermeiden.' },
-            { q: 'Was ist PagedAttention?', a: 'vLLMs dynamisches KV-Cache-System — eliminiert VRAM-Fragmentierung, verbessert GPU-Auslastung auf 90%+.' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Weiterführende Links',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Engine-Vergleich.',
-            '[Lokaler LLM Hardware-Leitfaden](/de/local-llms/local-llm-hardware-guide) -- Hardware-Tuning.',
-            '[Multi-GPU Lokale LLMs](/de/local-llms/multi-gpu-local-llms) -- Skalierungstechniken.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Quellen',
-          items: [
-            'vLLM Optimierungsleitfaden -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Ollama Performance-Tipps -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler bei der Geschwindigkeitsoptimierung",
+        "items": [
+          "**Optimieren, bevor das Offload geprüft ist.** Ein zwischen GPU und CPU aufgeteiltes Modell ist die übliche Ursache langsamer Ausgabe; führen Sie zuerst `ollama ps` aus.",
+          "**GPU-Speicher-Auslastung auf einer geteilten GPU auf das Maximum setzen.** Auch andere Programme und die Anzeige brauchen Speicher; vLLM nennt Werte unter 1.0, um ihn zu reservieren.",
+          "**Die Batch-Größe als Latenz-Einstellung verstehen.** Batching erhöht den Gesamtdurchsatz; eine einzelne Anfrage wird nicht schneller fertig.",
+          "**Kopierten Zahlen vertrauen.** Beschleunigungen für andere Hardware, Modelle oder Prompts gelten auf Ihrem Rechner selten.",
+          "**Mehrere Einstellungen gleichzeitig ändern.** Sie erkennen nicht, welche geholfen oder geschadet hat."
+        ]
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Lokale LLMs beschleunigen 2026: GPU, vLLM & Quantisierung',
-        description: 'Lokale LLM-Inferenz 2–3× schneller: GPU-Tuning, Batch-Größe, Quantisierung. Produktionstechniken mit Benchmarks für 2026.',
-        url: 'https://www.promptquorum.com/de/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'de',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Lokale LLM-Inferenz Optimierung' },
-          { '@type': 'Thing', name: 'GPU-Speicher-Auslastung' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'GGUF-Quantisierung' },
+      "faqSection": {
+        "id": "faq",
+        "title": "Häufig gestellte Fragen",
+        "faqs": [
+          {
+            "q": "Was ist der wirksamste Weg, die lokale LLM-Inferenz zu beschleunigen?",
+            "a": "Prüfen Sie zuerst, ob das ganze Modell auf der GPU läuft (`ollama ps` in Ollama). Ein zwischen GPU und CPU aufgeteiltes Modell ist die häufigste Ursache langsamer Ausgabe. Danach verkleinern Sie den Kontext, probieren Flash Attention und einen quantisierten KV-Cache aus und messen jede Änderung mit `ollama run <Modell> --verbose` oder `llama-bench`."
+          },
+          {
+            "q": "Verbessert Batch-Verarbeitung die Latenz einer einzelnen Anfrage?",
+            "a": "Nein. Batching erhöht den Gesamtdurchsatz über mehrere Anfragen. Bei einer einzelnen Anfrage können größere Batches die Wartezeit erhöhen. vLLM dokumentiert, dass kleinere `max_num_batched_tokens` eine bessere Latenz zwischen Tokens und größere Werte eine bessere Zeit bis zum ersten Token und mehr Durchsatz liefern."
+          },
+          {
+            "q": "Ist vLLM schneller als Ollama?",
+            "a": "Das hängt von der Last ab. vLLM dokumentiert Funktionen für viele gleichzeitige Anfragen, etwa Chunked Prefill. Für eine Person auf einer Consumer-GPU kann der Unterschied klein oder umgekehrt sein; diese Seite hat keine Messung, die etwas anderes zeigt. Testen Sie Ihr Modell mit beiden."
+          },
+          {
+            "q": "Beschleunigt Quantisierung die Inferenz?",
+            "a": "Ihr Hauptnutzen ist geringerer Speicherbedarf. Ob die Tokens pro Sekunde steigen, hängt von Hardware und Engine ab; vergleichen Sie zwei Quantisierungen desselben Modells mit `llama-bench`, statt es anzunehmen."
+          },
+          {
+            "q": "Welche GPU-Speicher-Auslastung sollte ich in vLLM einstellen?",
+            "a": "`--gpu-memory-utilization` legt fest, welchen Anteil des GPU-Speichers vLLM nutzen darf. Der Standard hängt von Plattform und Version ab; prüfen Sie die Dokumentation Ihrer Version. Wählen Sie einen Wert unter 1.0, wenn andere Prozesse dieselbe GPU nutzen."
+          },
+          {
+            "q": "Warum ist mein lokales LLM beim ersten Prompt langsam?",
+            "a": "Die erste Anfrage lädt das Modell in den Speicher. Ollama hält ein Modell standardmäßig 5 Minuten geladen; `OLLAMA_KEEP_ALIVE` ändert das (ein negativer Wert hält es geladen), und der API-Parameter `keep_alive` hat Vorrang."
+          },
+          {
+            "q": "Lässt sich die reine CPU-Inferenz beschleunigen?",
+            "a": "Etwas. In llama.cpp legt `-t` die CPU-Threads für die Erzeugung fest; testen Sie Werte nahe der Zahl der physischen Kerne. Auch ein kleineres Modell oder eine niedrigere Quantisierung hilft. Für interaktiven Chat mit größeren Modellen braucht man meist eine GPU."
+          },
+          {
+            "q": "Wie wirkt sich die Kontextlänge auf die Geschwindigkeit aus?",
+            "a": "Ein größerer Kontext braucht mehr Speicher und mehr Rechenarbeit pro Anfrage. Ollama verwendet standardmäßig 4096 Tokens, `OLLAMA_CONTEXT_LENGTH` ändert das. Nutzen Sie nur den Kontext, den die Aufgabe braucht, siehe [Lokale LLMs mit langem Kontext](/de/local-llms/long-context-local-llms). Die Modelfile-Referenz von Ollama nennt für `num_ctx` den Wert 2048, die beiden Ollama-Seiten widersprechen sich also; setzen Sie `num_ctx` ausdrücklich, wenn es darauf ankommt."
+          },
+          {
+            "q": "Was ist Speculative Decoding?",
+            "a": "Ein kleines Entwurfsmodell schlägt Tokens vor, das große Modell prüft sie. llama.cpp unterstützt es mit `-md` und n-gram-Modi ohne Entwurfsmodell. Die Dokumentation nennt keinen Beschleunigungswert; das Ergebnis hängt davon ab, wie oft die Entwürfe stimmen."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterführende Artikel",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Engine-Vergleich.",
+          "[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) -- Hardware-Abstimmung.",
+          "[Multi-GPU für lokale LLMs](/de/local-llms/multi-gpu-local-llms) -- Skalierungstechniken.",
+          "[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) -- Speicher und Qualität im Abwägen.",
+          "[Lokale LLM-Fehler beheben](/de/local-llms/troubleshooting-local-llm-setup) -- GPU nicht erkannt, zu wenig Speicher."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "Ollama. FAQ (Flash Attention, KV-Cache-Typ, Keep-Alive, parallele Anfragen, Kontextlänge). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- gelesen am 2026-12-11.",
+          "llama.cpp. Server-README (Flags und Standardwerte). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- gelesen am 2026-12-11.",
+          "llama.cpp. Speculative Decoding. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- gelesen am 2026-12-11.",
+          "vLLM. Optimierung und Tuning. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- gelesen am 2026-12-11.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "fr": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Hardware & Performance",
+    "title": "Accélérer un LLM local : les réglages qui changent les tokens par seconde",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-fr.webp",
+    "seoTitle": "Accélérer un LLM local en 2026 : Ollama, llama.cpp, vLLM",
+    "intro": "Un LLM local va plus vite lorsque tout le modèle tient sur le GPU, que le contexte n'est pas plus grand que nécessaire et que le moteur correspond à l'usage : chat à un seul utilisateur ou nombreuses requêtes parallèles. Ce guide présente les réglages documentés par Ollama, llama.cpp et vLLM et la façon de mesurer votre propre gain. Il ne donne aucun chiffre d'accélération, car le gain dépend de votre matériel, de votre modèle et de votre prompt.",
+    "metaDescription": "Accélérer un LLM local : déchargement GPU, Flash Attention, cache KV quantifié, batching, décodage spéculatif. Options des docs Ollama, llama.cpp et vLLM.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**La vitesse d'un LLM local dépend surtout de quatre points : le modèle entier sur le GPU, un contexte et un cache KV qui tiennent en mémoire, des réglages de batch adaptés à la charge et un moteur conçu pour elle. Mesurez les tokens par seconde avant et après chaque changement.**",
+    "audience": "Ingénieurs déployant des LLM locaux en production ou en entreprise",
+    "readTime": "10 min de lecture",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "optimisation vitesse LLM local",
+    "toc": [
+      {
+        "label": "Points clés",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Le modèle entier est-il sur le GPU ?",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "Quels réglages de batch comptent ?",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "Quel moteur convient à votre charge ?",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Flash Attention et quantification du cache KV aident-ils ?",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "La quantification accélère-t-elle l'inférence ?",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "Qu'est-ce que le décodage spéculatif ?",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "Comment mesurer un changement ?",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "Erreurs courantes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lectures associées",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Un LLM local est plus rapide lorsque le modèle entier est sur le GPU, que le contexte et le cache KV tiennent en mémoire et que le moteur et les réglages de batch correspondent à la charge ; mesurez les tokens par seconde avant et après chaque changement."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Si un modèle local semble lent, vérifiez d'abord où il s'exécute : un modèle qui déborde du GPU vers la mémoire système est généralement bien plus lent. Ensuite, les réglages utiles dépendent de votre usage : chat seul ou plusieurs personnes en même temps. Changez un seul réglage à la fois et comparez les tokens par seconde."
+          }
         ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+        "items": [
+          "**Vérifiez d'abord le déchargement GPU.** `ollama ps` affiche une colonne Processor, par exemple `100% GPU` ou une répartition CPU/GPU ([FAQ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**Gardez le contexte aussi petit que la tâche le permet.** Ollama utilise par défaut un contexte de 4096 tokens ; un contexte plus grand demande plus de mémoire.",
+          "**Flash Attention et la quantification du cache KV économisent de la mémoire,** ce qui peut garder modèle ou contexte sur le GPU. Ollama décrit `q8_0` comme environ la moitié de la mémoire de `f16`.",
+          "**Le batching augmente le débit total, pas la vitesse d'une requête isolée.** Il compte quand plusieurs requêtes s'exécutent en même temps.",
+          "**Le décodage spéculatif** de llama.cpp associe un grand modèle à un petit modèle brouillon ; la documentation de llama.cpp ne donne aucun chiffre d'accélération.",
+          "**Mesurez votre propre gain** avec `ollama run <modèle> --verbose` ou `llama-bench` ; les chiffres d'autres machines ne se transposent pas."
+        ]
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Wie man die lokale LLM-Inferenzgeschwindigkeit verdoppelt',
-        description: 'Schritt-für-Schritt-Anleitung für 2–3× Beschleunigung der lokalen LLM-Inferenz durch GPU-Tuning, vLLM, Batch-Größen-Optimierung und Quantisierung.',
-        inLanguage: 'de',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Debug-Logging deaktivieren', text: 'Ausführliches Debug-Logging ausschalten. In Ollama: OLLAMA_DEBUG=0. In vLLM: --log-level debug entfernen. Gewinn: ~10%.' },
-          { '@type': 'HowToStep', position: 2, name: 'GPU-Speicher-Auslastung erhöhen', text: '--gpu-memory-utilization 0.92 in vLLM oder OLLAMA_GPU_THRESHOLD=0.95 in Ollama. Gewinn: 15–20%.' },
-          { '@type': 'HowToStep', position: 3, name: 'Batch-Größe für Durchsatz optimieren', text: 'Batch-Größe von 1 auf 8–32 erhöhen. --max-num-seqs 32 in vLLM. Gewinn: 2–4× Durchsatz.' },
-          { '@type': 'HowToStep', position: 4, name: 'Für Produktions-APIs zu vLLM wechseln', text: 'pip install vllm. vllm serve <model> --port 8000. Gewinn: 5–10× Durchsatz bei gleichzeitigen Anfragen.' },
-          { '@type': 'HowToStep', position: 5, name: 'Q5_K_M-Quantisierung verwenden', text: 'Q5_K_M GGUF für 7B–13B-Modelle. Reduziert VRAM um 50–60% mit <1% Qualitätsverlust.' },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "Le modèle entier est-il sur le GPU ?",
+        "content": [
+          "**Vérifiez d'abord que le modèle tient dans la mémoire du GPU, car un modèle réparti entre GPU et CPU avance au rythme de la partie la plus lente.** Dans Ollama, `ollama ps` indique le processeur de chaque modèle chargé : `100% GPU`, `100% CPU` ou une répartition comme `48%/52% CPU/GPU` ([FAQ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "Si le modèle est réparti, utilisez un modèle plus petit, une quantification plus basse, un contexte plus court ou un cache KV quantifié (sections suivantes). Dans llama.cpp, `-ngl` fixe le nombre de couches en VRAM et accepte un nombre, `auto` ou `all`.",
+          "Dans vLLM, `--gpu-memory-utilization` fixe la part de mémoire GPU que le moteur peut utiliser pour les poids, les activations et le cache KV. La valeur par défaut dépend de la plateforme et de la version : la page d'optimisation actuelle de vLLM indique 1.0 sur CUDA et ROCm avec le cache KV extensible et 0.92 ailleurs ; lisez la page de votre version avant de copier une valeur. Laissez de la marge si d'autres programmes utilisent le même GPU."
         ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'de',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': 'Was ist der wirksamste einzelne Weg, lokale LLM-Inferenz zu beschleunigen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Der Wechsel von Ollama zu vLLM für gleichzeitige Anfragen bietet die größte Einzelbeschleunigung — 5–10× Durchsatzverbesserung bei Batch-Verarbeitung. Bei Einzelanfragen erzielt die Erhöhung der GPU-Speicher-Auslastung von 70% auf 90–95% einen 15–20% Geschwindigkeitsgewinn. Das Deaktivieren von Debug-Logging bringt zusätzliche 10%.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Verbessert Batch-Verarbeitung die Latenz bei Einzelanfragen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Nein — die Batch-Größe beeinflusst den Durchsatz (Tokens pro Sekunde über alle Anfragen), nicht die Latenz bei Einzelanfragen. Um die Latenz zu reduzieren, optimieren Sie die GPU-Speicher-Auslastung und verwenden Sie eine schnellere Engine (vLLM oder llama.cpp).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie viel schneller ist vLLM als Ollama?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Bei Einzelanfragen ähnliche Leistung (beide ~120–150 Tok/Sek auf RTX 4090 mit 7B-Modell). Bei gleichzeitigen Anfragen ist vLLM 5–10× schneller dank Continuous Batching und PagedAttention.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Beschleunigt Quantisierung die Inferenz?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Der primäre Vorteil der Quantisierung ist VRAM-Reduzierung, nicht Geschwindigkeit. Auf modernen NVIDIA-GPUs (RTX 40-Serie) laufen Q4 und Q5 mit derselben Geschwindigkeit wie FP16.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Welche GPU-Speicher-Auslastung sollte ich einstellen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Stellen Sie die GPU-Speicher-Auslastung in vLLM auf 90–95% ein (--gpu-memory-utilization 0.92). Vermeiden Sie 100% — es verursacht OOM-Abstürze.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Warum ist mein lokales LLM nach dem ersten Prompt langsamer?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Der erste Prompt lädt das Modell in den VRAM (Cold Start), was 10–30 Sekunden dauern kann. Halten Sie den Server aktiv. Mit Ollama: OLLAMA_KEEP_ALIVE=24h setzen.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Kann die Inferenz mit reiner CPU-Nutzung sinnvoll beschleunigt werden?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Begrenzte Verbesserungen: llama.cpp mit Thread-Anzahl gleich physischen Kernen, AVX2/AVX-512 aktivieren, Q4_K_M-Quantisierung. Realistisches Maximum: 8–12 Tok/Sek auf i9. Für interaktiven Chat ist GPU der einzige Weg.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie beeinflusst die Kontextlänge die Inferenzgeschwindigkeit?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Längere Kontextfenster verlangsamen die Inferenz quadratisch. Ein 4K-Kontext-Prompt ist ~4× langsamer als 1K. System-Prompts unter 500 Tokens halten.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Was ist PagedAttention und warum beschleunigt es vLLM?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PagedAttention paginiert den KV-Cache dynamisch — wie virtueller Speicher in einem OS. Dies eliminiert VRAM-Fragmentierung und verbessert die GPU-Auslastung von ~55% auf 90%+.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Gibt es einen Geschwindigkeitsunterschied zwischen GGUF und Safetensors?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. GGUF ist für CPU/Consumer-GPU optimiert. Safetensors ist schneller für Vollpräzisions-GPU-Inferenz. Für RTX 40-Serie mit FP16 übertrifft Safetensors + vLLM GGUF + Ollama um 10–20%.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Muss ich bei der Verwendung lokaler LLMs die DSGVO beachten?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Lokale LLM-Inferenz verarbeitet alle Daten ausschließlich auf Ihrer eigenen Hardware ohne Transfer zu externen Diensten — vollständig DSGVO-konform (Artikel 28). Die BSI-Grundschutz-Kataloge empfehlen lokale Inferenz für sensible Unternehmensdaten in der DACH-Region (Deutschland, Österreich, Schweiz).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Ist lokale LLM-Optimierung für den deutschen Mittelstand geeignet?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. Ein RTX 4090-Server (~2.000 €) kann mit vLLM 10–20 gleichzeitige interne Nutzer bedienen — wirtschaftlicher als Cloud-APIs ab ca. 1.000 Anfragen/Tag. Vollständige Datensouveränität und BSI-Grundschutz-Konformität sind inklusive.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Welche GPU-Speicher-Auslastung für maximale Geschwindigkeit?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '90–95% in vLLM (--gpu-memory-utilization 0.92). 100% vermeiden.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Was ist PagedAttention?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'vLLMs dynamisches KV-Cache-System — eliminiert VRAM-Fragmentierung, verbessert GPU-Auslastung auf 90%+.',
-            },
-          },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "Quels réglages de batch et de parallélisme comptent ?",
+        "content": [
+          "**Les réglages de batch et de parallélisme déterminent combien de requêtes sont servies ensemble : ils augmentent le débit total pour plusieurs utilisateurs, mais ne terminent pas une requête isolée plus tôt.** Pour un seul utilisateur en chat, les valeurs par défaut sont généralement un bon point de départ.",
+          "Le tableau donne les valeurs par défaut et les recommandations documentées par chaque projet (documentation lue le 2026-12-11). vLLM recommande de plus petites valeurs de `max_num_batched_tokens` pour une meilleure latence entre tokens et de plus grandes pour le délai avant le premier token et le débit ; il cite des valeurs supérieures à 8192 pour le débit sur de grands GPU."
         ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Top Techniken zur lokalen LLM-Geschwindigkeitsoptimierung',
-        inLanguage: 'de',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'GPU-Speicher-Auslastung 90–95%', description: 'Von Standard 70–80% auf 90–95% erhöhen für 15–20% Geschwindigkeitsgewinn.' },
-          { '@type': 'ListItem', position: 2, name: 'Inference-Engine (vLLM)', description: 'Von Ollama zu vLLM wechseln für 5–10× Durchsatz bei gleichzeitigen Anfragen.' },
-          { '@type': 'ListItem', position: 3, name: 'Batch-Größen-Optimierung', description: 'Batch-Größe 32+ für durchsatzintensive Workloads verwenden.' },
-          { '@type': 'ListItem', position: 4, name: 'Q5_K_M-Quantisierung', description: 'VRAM reduzieren ohne Geschwindigkeitsverlust auf RTX 40-Serie GPUs.' },
-          { '@type': 'ListItem', position: 5, name: 'Debug-Logging deaktivieren', description: 'Debug-/ausführliches Logging ausschalten für ~10% Geschwindigkeitsverbesserung.' },
+        "columns": [
+          "Réglage",
+          "Moteur",
+          "Défaut ou conseil"
         ],
+        "rows": [
+          {
+            "Réglage": "`-b` / `-ub`",
+            "Moteur": "serveur llama.cpp",
+            "Défaut ou conseil": "2048 / 512"
+          },
+          {
+            "Réglage": "`-np` (slots serveur)",
+            "Moteur": "serveur llama.cpp",
+            "Défaut ou conseil": "auto (-1)"
+          },
+          {
+            "Réglage": "`-cb` batching continu",
+            "Moteur": "serveur llama.cpp",
+            "Défaut ou conseil": "activé"
+          },
+          {
+            "Réglage": "`OLLAMA_NUM_PARALLEL`",
+            "Moteur": "Ollama",
+            "Défaut ou conseil": "1 sur la plupart des backends"
+          },
+          {
+            "Réglage": "`OLLAMA_MAX_QUEUE`",
+            "Moteur": "Ollama",
+            "Défaut ou conseil": "512 requêtes en file"
+          },
+          {
+            "Réglage": "`max_num_batched_tokens`",
+            "Moteur": "vLLM",
+            "Défaut ou conseil": "au-delà de 8192 pour le débit"
+          }
+        ]
       },
-    },
-    fr: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Hardware & Performance',
-      title: 'Doubler la Vitesse des LLM Locaux : Techniques d\'Optimisation 2026',
-      heroImage: '/images/double-local-llm-speed-overview-hero-fr.webp',
-      seoTitle: 'LLM Locaux 2-3× Plus Rapides 2026 : GPU, vLLM & Quantification',
-      intro: 'Les LLM locaux peuvent fonctionner 2–3× plus vite avec une optimisation appropriée. Les techniques incluent : désactiver la journalisation, ajuster la taille de lot, optimiser la quantification, utiliser des moteurs d\'inférence plus rapides et régler la mémoire GPU. La CNIL recommande l\'inférence locale pour les données professionnelles sensibles (financières, médicales, juridiques). En combinant toutes les techniques, un gain de 2× est atteignable en avril 2026 sans perte de qualité.',
-      metaDescription: 'LLM locaux 2–3× plus rapides en 2026 : réglage GPU, taille de lot, quantification. Techniques de production avec benchmarks inclus.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Les LLM locaux peuvent fonctionner 2–3× plus vite. Techniques clés : désactiver la journalisation, optimiser la taille de lot, quantifier, utiliser vLLM et régler la mémoire GPU.**',
-      audience: 'Ingénieurs déployant des LLM locaux en production ou en entreprise',
-      readTime: '10 min de lecture',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'optimisation vitesse LLM local',
-      toc: [
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'Comment l\'utilisation mémoire GPU affecte-t-elle la vitesse ?', anchor: '#gpu-memory' },
-        { label: 'Quelle taille de lot maximise le débit ?', anchor: '#batch-size' },
-        { label: 'Quel moteur d\'inférence est le plus rapide ?', anchor: '#engine-tuning' },
-        { label: 'La quantification accélère-t-elle vraiment l\'inférence ?', anchor: '#quantization-speed' },
-        { label: 'Quel gain de vitesse est réaliste ?', anchor: '#practical-gains' },
-        { label: 'Erreurs fréquentes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Lecture complémentaire', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "Les LLM locaux peuvent tourner 2 à 3 fois plus vite sans perte de qualité en combinant l'optimisation de la mémoire GPU, la désactivation des logs détaillés, la réduction de la taille de lot pour un chat mono-utilisateur, le choix d'un moteur d'inférence plus rapide, et l'adaptation de la quantification à votre matériel." },
-            { type: 'plain-terms', text: "Si votre modèle local semble lent, c'est généralement un problème de configuration, pas une limite matérielle. Désactiver les logs détaillés, ajuster le nombre de requêtes regroupées, choisir un moteur d'inférence plus léger comme llama.cpp plutôt qu'un plus lourd, et s'assurer que le GPU est pleinement utilisé peut souvent doubler vos tokens par seconde sans rien changer au modèle lui-même." },
-          ],
-          title: 'Points clés',
-          items: [
-            '**Désactiver la journalisation/débogage** (facile) : ~10% de gain de vitesse.',
-            '**Utiliser la quantification Q4** (facile) : même vitesse, moins de VRAM.',
-            '**Optimiser la taille de lot** (moyen) : 2–3× la vitesse pour le traitement par lot.',
-            '**Utiliser vLLM plutôt qu\'Ollama** (avancé) : 2–5× la vitesse pour les requêtes concurrentes.',
-            '**Utilisation mémoire GPU 90%+** (moyen) : gain de 15–20%.',
-            'Combinaison de toutes les techniques : ~2–3× d\'accélération totale.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'Comment l\'utilisation de la mémoire GPU affecte-t-elle la vitesse ?',
-          content: [
-            '**Par défaut, la plupart des outils utilisent 70–80% du VRAM GPU — laissant la mémoire libre inutilisée.** Augmenter à 90–95% améliore la vitesse de 15–20% en permettant au moteur de pré-allouer davantage de cache KV :',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: 'Techniques d\'optimisation de vitesse pour LLM local par niveau de difficulté : désactiver la journalisation de débogage (facile, +10%), utilisation mémoire GPU 90–95% (moyen, +15–20%) et taille de lot de 1 à 32 (moyen, 2–4× de débit), passer d\'Ollama à vLLM (avancé, 5–10× sur les requêtes concurrentes).',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: 'Quelle taille de lot maximise le débit ?',
-          content: [
-            '**Pour le traitement par lot (plusieurs prompts), augmenter la taille de lot de 1 à 32 donne 2–4× d\'amélioration du débit.**',
-            'Requête unique = utilisation pipeline limitée. Lot de 32 requêtes = 2–4× de débit.',
-            'Compromis : latence plus élevée par requête individuelle (elles attendent la complétion du lot).',
-          ],
-          rows: [
-            { 'Taille de lot': '1 (unique)', 'Débit': '50 tokens/sec', 'Latence/Requête': 'Minimale', 'Cas d\'usage': 'Chat temps réel' },
-            { 'Taille de lot': '8', 'Débit': '120 tokens/sec', 'Latence/Requête': 'Acceptable', 'Cas d\'usage': 'Légère concurrence' },
-            { 'Taille de lot': '32', 'Débit': '200 tokens/sec', 'Latence/Requête': 'Élevée', 'Cas d\'usage': 'API par lot' },
-            { 'Taille de lot': '64+', 'Débit': '250+ tokens/sec', 'Latence/Requête': 'Très élevée', 'Cas d\'usage': 'Traitement hors ligne' },
-          ],
-          columns: ['Taille de lot', 'Débit', 'Latence/Requête', 'Cas d\'usage'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: 'Quel moteur d\'inférence est le plus rapide : vLLM vs Ollama vs llama.cpp ?',
-          content: [
-            '**vLLM** : 5–10× plus rapide qu\'Ollama pour les requêtes concurrentes — pour les API de production avec plusieurs utilisateurs.',
-            '**llama.cpp** : Le plus rapide pour les requêtes uniques sur matériel grand public — pour les configurations locales mono-utilisateur.',
-            '**Ollama** : Meilleure expérience développeur pour usage mono-utilisateur ; comparable à llama.cpp pour les requêtes uniques.',
-            '**Text-Generation-WebUI** : Le plus lent, mais le plus de fonctionnalités — pour l\'expérimentation uniquement, pas la production.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: 'La quantification accélère-t-elle vraiment l\'inférence ?',
-          content: [
-            '**Sur les GPU modernes (RTX 40-series), Q4 et Q5 fonctionnent à la même vitesse que FP16 — quantifiez pour réduire le VRAM, pas pour la vitesse.**',
-            'Avantages de vitesse indirects de la quantification :',
-            '- Fichier modèle plus petit = chargement à froid plus rapide depuis le disque',
-            '- Bande passante mémoire réduite = légèrement plus rapide (10–15%) sur matériel plus ancien ou limité en mémoire',
-            'La quantification est principalement pour la réduction de VRAM, pas le débit de tokens brut.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: 'Quel gain de vitesse est réaliste ?',
-          content: [
-            '**Exemple : Optimisation d\'un modèle 7B sur RTX 4090 — étape par étape :**',
-          ],
-          rows: [
-            { 'Modification': 'Ollama par défaut (référence)', 'Vitesse': '120 tok/sec', 'Gain cumulatif': '—' },
-            { 'Modification': 'Désactiver journalisation debug', 'Vitesse': '132 tok/sec', 'Gain cumulatif': '+10%' },
-            { 'Modification': 'Mémoire GPU → 95%', 'Vitesse': '150 tok/sec', 'Gain cumulatif': '+25% total' },
-            { 'Modification': 'Passage à vLLM (lot)', 'Vitesse': '300 tok/sec (lot)', 'Gain cumulatif': '+2.5× (lot)' },
-            { 'Modification': 'Toutes optimisations combinées', 'Vitesse': '300 tok/sec', 'Gain cumulatif': '+2.5× débit' },
-          ],
-          columns: ['Modification', 'Vitesse', 'Gain cumulatif'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'Optimisation de vitesse d\'un modèle 7B sur RTX 4090 : Ollama par défaut à 120 tok/sec, 132 tok/sec après désactivation de la journalisation de débogage, 150 tok/sec après ajustement de la mémoire GPU à 95%, et 300 tok/sec après passage à vLLM — un gain cumulatif de 2,5×.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erreurs fréquentes d\'optimisation de vitesse',
-          items: [
-            '**Pousser la mémoire GPU à 100%.** Risque de plantages mémoire insuffisante. Maximum sûr : 90–95%.',
-            '**Réduire la taille de lot pour la vitesse.** La taille de lot n\'affecte pas la latence des requêtes uniques. Aide uniquement le débit.',
-            '**Sur-quantifier pour la vitesse.** Q4 est approximativement à la même vitesse que FP16. Quantifier pour le VRAM, pas la vitesse.',
-            '**Changer de moteur d\'inférence en cours de déploiement.** Passer d\'Ollama à vLLM à llama.cpp introduit des bugs. Choisir un moteur et l\'optimiser.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Questions fréquemment posées',
-          faqs: [
-            { q: 'Quelle est la méthode la plus efficace pour accélérer l\'inférence LLM locale ?', a: 'Passer d\'Ollama à vLLM pour les requêtes concurrentes offre la plus grande accélération — 5–10× d\'amélioration du débit pour le traitement par lot. Pour les requêtes uniques, augmenter l\'utilisation mémoire GPU de 70% à 90–95% donne 15–20% de gain. Désactiver la journalisation debug apporte 10% supplémentaires.' },
-            { q: 'Le traitement par lot améliore-t-il la latence des requêtes uniques ?', a: 'Non — la taille de lot affecte le débit (tokens par seconde sur toutes les requêtes), pas la latence des requêtes uniques. Pour réduire la latence d\'une requête, optimisez l\'utilisation mémoire GPU et utilisez un moteur plus rapide (vLLM ou llama.cpp).' },
-            { q: 'Combien vLLM est-il plus rapide qu\'Ollama ?', a: 'Pour les requêtes uniques, vLLM et Ollama ont des performances similaires (tous deux ~120–150 tok/sec sur RTX 4090 avec modèle 7B). Pour les requêtes concurrentes, vLLM est 5–10× plus rapide grâce au batching continu et PagedAttention.' },
-            { q: 'La quantification accélère-t-elle l\'inférence ?', a: 'L\'avantage principal de la quantification est la réduction du VRAM, pas la vitesse. Sur les GPU NVIDIA modernes (RTX 40-series), Q4 et Q5 fonctionnent à la même vitesse que FP16. L\'avantage de vitesse indirect : un modèle Q4 plus petit se charge plus vite depuis le disque.' },
-            { q: 'Quelle utilisation mémoire GPU définir pour une vitesse maximale ?', a: 'Régler l\'utilisation mémoire GPU à 90–95% dans vLLM (--gpu-memory-utilization 0.92). Éviter 100% — cela provoque des plantages OOM. La marge de sécurité de 5–10% est non négociable.' },
-            { q: 'Pourquoi mon LLM local est-il plus lent après le premier prompt ?', a: 'Le premier prompt charge le modèle en VRAM (démarrage à froid), ce qui peut prendre 10–30 secondes. Garder le serveur actif entre les sessions. Avec Ollama, définir OLLAMA_KEEP_ALIVE=24h pour éviter le déchargement du modèle.' },
-            { q: 'L\'inférence CPU seul peut-elle être accélérée de façon significative ?', a: 'Des gains limités sont possibles : utiliser llama.cpp avec -t pour le nombre de threads égal aux cœurs physiques, activer AVX2/AVX-512, utiliser la quantification Q4_K_M. Plafond réaliste : 8–12 tok/sec sur un i9 moderne. Pour le chat interactif, le GPU est la seule voie vers une latence acceptable.' },
-            { q: 'Comment la longueur du contexte affecte-t-elle la vitesse d\'inférence ?', a: 'Des fenêtres de contexte plus longues ralentissent l\'inférence car le mécanisme d\'attention évolue quadratiquement avec la longueur du contexte. Un prompt de 4K de contexte est ~4× plus lent à traiter qu\'un prompt de 1K. Garder les prompts système sous 500 tokens.' },
-            { q: 'Qu\'est-ce que PagedAttention et pourquoi accélère-t-il vLLM ?', a: 'PagedAttention est le système de gestion du cache KV de vLLM. Au lieu de pré-allouer un bloc mémoire fixe par requête, il pagine la mémoire dynamiquement — comme la mémoire virtuelle dans un OS. Cela élimine la fragmentation VRAM et améliore l\'utilisation GPU de ~55% à 90%+.' },
-            { q: 'Y a-t-il une différence de vitesse entre les formats GGUF et safetensors ?', a: 'Oui. GGUF (utilisé par llama.cpp et Ollama) est optimisé pour l\'inférence CPU/GPU grand public avec quantification intégrée. Safetensors (utilisé par vLLM et HuggingFace) est plus rapide pour l\'inférence GPU en pleine précision. Pour les RTX 40-series avec FP16, safetensors + vLLM surpasse typiquement GGUF + Ollama de 10–20%.' },
-            { q: 'Qu\'est-ce que PagedAttention ?', a: 'Système de gestion du cache KV de vLLM — élimine la fragmentation VRAM, améliore l\'utilisation GPU de ~55% à 90%+.' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lecture complémentaire',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Comparaison des moteurs.',
-            '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) -- Réglage matériel.',
-            '[LLM locaux multi-GPU](/fr/local-llms/multi-gpu-local-llms) -- Techniques de mise à l\'échelle.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            'Guide d\'optimisation vLLM -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Conseils de performance Ollama -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
-      },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'LLM Locaux 2–3× Plus Rapides 2026 : GPU, vLLM & Quantification',
-        description: 'LLM locaux 2–3× plus rapides en 2026 : réglage GPU, taille de lot, quantification. Techniques de production avec benchmarks.',
-        url: 'https://www.promptquorum.com/fr/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'fr',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Optimisation inférence LLM local' },
-          { '@type': 'Thing', name: 'Utilisation mémoire GPU' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'Quantification GGUF' },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "Quel moteur convient à votre charge ?",
+        "content": [
+          "**Choisissez le moteur selon la charge, puis réglez-le ; aucun moteur n'est le plus rapide dans tous les cas.** La comparaison ci-dessous décrit seulement ce que chaque projet documente et ne constitue pas un classement de vitesse."
         ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+        "items": [
+          "**vLLM :** conçu pour servir de nombreuses requêtes ; sa documentation décrit le prefill par morceaux (activé par défaut quand c'est possible) et son article PagedAttention décrit un cache KV géré par pages ([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). Usage typique : une API partagée sur un serveur GPU.",
+          "**llama.cpp :** exécute des modèles GGUF sur CPU, GPU ou les deux et expose le plus d'options (`-ngl`, `-fa`, `-ctk`, `-ctv`, `-md`). Usage typique : une personne qui veut contrôler chaque réglage.",
+          "**Ollama :** fournit une CLI simple et une API locale pour exécuter des modèles ; ses réglages serveur sont des variables d'environnement comme `OLLAMA_FLASH_ATTENTION` et `OLLAMA_NUM_PARALLEL`. Usage typique : installations personnelles et applications locales.",
+          "Changer de moteur modifie les formats de modèle (GGUF ou safetensors) et les options ; testez avec votre propre modèle avant de vous engager. Voir [Text-Generation-WebUI vs vLLM vs llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)."
+        ]
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Comment doubler la vitesse d\'inférence LLM local',
-        description: 'Guide étape par étape pour atteindre 2–3× d\'accélération de l\'inférence LLM locale.',
-        inLanguage: 'fr',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Désactiver la journalisation debug', text: 'Désactiver la journalisation verbose/debug. Dans Ollama : OLLAMA_DEBUG=0. Dans vLLM : supprimer --log-level debug. Gain : ~10%.' },
-          { '@type': 'HowToStep', position: 2, name: 'Augmenter l\'utilisation mémoire GPU', text: '--gpu-memory-utilization 0.92 dans vLLM ou OLLAMA_GPU_THRESHOLD=0.95 dans Ollama. Pré-alloue plus de VRAM pour le cache KV. Gain : 15–20%.' },
-          { '@type': 'HowToStep', position: 3, name: 'Optimiser la taille de lot', text: 'Pour les charges par lot, augmenter de 1 à 8–32. --max-num-seqs 32 dans vLLM. Gain : 2–4× débit.' },
-          { '@type': 'HowToStep', position: 4, name: 'Passer à vLLM pour les API de production', text: 'pip install vllm. vllm serve <model> --port 8000. Gain : 5–10× débit pour les requêtes concurrentes.' },
-          { '@type': 'HowToStep', position: 5, name: 'Utiliser la quantification Q5_K_M', text: 'Format Q5_K_M GGUF pour les modèles 7B–13B. Réduit le VRAM de 50–60% avec <1% de perte de qualité.' },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Flash Attention et quantification du cache KV aident-ils ?",
+        "content": [
+          "**Les deux économisent surtout de la mémoire, ce qui n'accélère que si le modèle et le contexte restent ainsi sur le GPU.** Ollama utilise Flash Attention automatiquement lorsque le backend et les périphériques le permettent, et `OLLAMA_FLASH_ATTENTION=1` le force ([FAQ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "`OLLAMA_KV_CACHE_TYPE` quantifie le cache KV lorsque Flash Attention est actif et s'applique à tous les modèles. La valeur par défaut est `f16`. Ollama décrit `q8_0` comme environ la moitié de la mémoire de `f16` avec une très faible perte de précision, et `q4_0` comme environ un quart avec une perte faible à moyenne, plus visible sur les grands contextes. Les modèles à fort nombre de GQA, comme Qwen2, peuvent être plus touchés.",
+          "Dans llama.cpp, `-fa` accepte `on`, `off` ou `auto` (défaut `auto`), et `-ctk` / `-ctv` fixent les types du cache K et V (défaut `f16`) ([README du serveur llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)). `llama-server --help` indique les types acceptés par votre build."
         ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'fr',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': 'Quelle est la méthode la plus efficace pour accélérer l\'inférence LLM locale ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Passer d\'Ollama à vLLM pour les requêtes concurrentes offre la plus grande accélération — 5–10× d\'amélioration du débit pour le traitement par lot. Pour les requêtes uniques, augmenter l\'utilisation mémoire GPU de 70% à 90–95% donne 15–20% de gain. Désactiver la journalisation debug apporte 10% supplémentaires.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Le traitement par lot améliore-t-il la latence des requêtes uniques ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Non — la taille de lot affecte le débit (tokens par seconde sur toutes les requêtes), pas la latence des requêtes uniques. Pour réduire la latence d\'une requête, optimisez l\'utilisation mémoire GPU et utilisez un moteur plus rapide (vLLM ou llama.cpp).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Combien vLLM est-il plus rapide qu\'Ollama ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Pour les requêtes uniques, vLLM et Ollama ont des performances similaires (tous deux ~120–150 tok/sec sur RTX 4090 avec modèle 7B). Pour les requêtes concurrentes, vLLM est 5–10× plus rapide grâce au batching continu et PagedAttention.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'La quantification accélère-t-elle l\'inférence ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'L\'avantage principal de la quantification est la réduction du VRAM, pas la vitesse. Sur les GPU NVIDIA modernes (RTX 40-series), Q4 et Q5 fonctionnent à la même vitesse que FP16. L\'avantage de vitesse indirect : un modèle Q4 plus petit se charge plus vite depuis le disque.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quelle utilisation mémoire GPU définir pour une vitesse maximale ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Régler l\'utilisation mémoire GPU à 90–95% dans vLLM (--gpu-memory-utilization 0.92). Éviter 100% — cela provoque des plantages OOM. La marge de sécurité de 5–10% est non négociable.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Pourquoi mon LLM local est-il plus lent après le premier prompt ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Le premier prompt charge le modèle en VRAM (démarrage à froid), ce qui peut prendre 10–30 secondes. Garder le serveur actif entre les sessions. Avec Ollama, définir OLLAMA_KEEP_ALIVE=24h pour éviter le déchargement du modèle.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'L\'inférence CPU seul peut-elle être accélérée de façon significative ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Des gains limités sont possibles : utiliser llama.cpp avec -t pour le nombre de threads égal aux cœurs physiques, activer AVX2/AVX-512, utiliser la quantification Q4_K_M. Plafond réaliste : 8–12 tok/sec sur un i9 moderne. Pour le chat interactif, le GPU est la seule voie vers une latence acceptable.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment la longueur du contexte affecte-t-elle la vitesse d\'inférence ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Des fenêtres de contexte plus longues ralentissent l\'inférence car le mécanisme d\'attention évolue quadratiquement avec la longueur du contexte. Un prompt de 4K de contexte est ~4× plus lent à traiter qu\'un prompt de 1K. Garder les prompts système sous 500 tokens.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Qu\'est-ce que PagedAttention et pourquoi accélère-t-il vLLM ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PagedAttention est le système de gestion du cache KV de vLLM. Au lieu de pré-allouer un bloc mémoire fixe par requête, il pagine la mémoire dynamiquement — comme la mémoire virtuelle dans un OS. Cela élimine la fragmentation VRAM et améliore l\'utilisation GPU de ~55% à 90%+.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Y a-t-il une différence de vitesse entre les formats GGUF et safetensors ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui. GGUF (utilisé par llama.cpp et Ollama) est optimisé pour l\'inférence CPU/GPU grand public avec quantification intégrée. Safetensors (utilisé par vLLM et HuggingFace) est plus rapide pour l\'inférence GPU en pleine précision. Pour les RTX 40-series avec FP16, safetensors + vLLM surpasse typiquement GGUF + Ollama de 10–20%.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Qu\'est-ce que PagedAttention ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Système de gestion du cache KV de vLLM — élimine la fragmentation VRAM, améliore l\'utilisation GPU de ~55% à 90%+.',
-            },
-          },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "La quantification accélère-t-elle l'inférence ?",
+        "content": [
+          "**La quantification réduit surtout la mémoire nécessaire au modèle ; savoir si elle augmente aussi les tokens par seconde dépend du matériel, alors mesurez.** Un fichier plus petit signifie moins de données à charger et plus de place pour le contexte et le cache KV.",
+          "Ne supposez pas que Q4 et Q5 vont aussi vite que FP16, ni qu'ils sont toujours plus rapides : aucune source primaire de cette page ne soutient une règle générale. Comparez deux quantifications du même modèle avec `llama-bench` sur votre machine. Contexte : [Quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained)."
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "Qu'est-ce que le décodage spéculatif ?",
+        "content": [
+          "**Le décodage spéculatif laisse un petit modèle brouillon proposer des tokens que le grand modèle cible vérifie, ce qui peut accélérer la génération quand les propositions sont souvent justes.** La documentation de llama.cpp qualifie l'accélération de substantielle dans ce cas, sans donner de chiffre ([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)).",
+          "llama.cpp prend en charge les modèles brouillons (`-md`), les brouillons propres à un modèle et des modes sans brouillon (n-gram). La même page recommande `ngram-simple` pour réécrire du code source et `ngram-mod` pour itérer sur du texte, les modèles de raisonnement et les résumés. Avec un échantillonnage autre que glouton, la sortie peut différer selon l'implémentation et le périphérique.",
+          "Les noms d'options ont changé entre versions (l'ancien `--draft-max` est supprimé dans la documentation actuelle) ; exécutez `llama-server --help` pour votre version."
         ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Meilleures techniques d\'optimisation de vitesse LLM local',
-        inLanguage: 'fr',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Utilisation mémoire GPU 90–95%', description: 'Augmenter de 70–80% à 90–95% pour 15–20% de gain de vitesse.' },
-          { '@type': 'ListItem', position: 2, name: 'Moteur d\'inférence (vLLM)', description: 'Passer d\'Ollama à vLLM pour 5–10× de débit sur requêtes concurrentes.' },
-          { '@type': 'ListItem', position: 3, name: 'Optimisation taille de lot', description: 'Utiliser taille de lot 32+ pour charges intensives en débit.' },
-          { '@type': 'ListItem', position: 4, name: 'Quantification Q5_K_M', description: 'Réduire VRAM sans perte de vitesse sur GPU RTX 40-series.' },
-          { '@type': 'ListItem', position: 5, name: 'Désactiver journalisation debug', description: 'Désactiver la journalisation verbose pour ~10% de gain de vitesse.' },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "Comment mesurer l'effet d'un changement ?",
+        "content": [
+          "**Changez un réglage à la fois et comparez les tokens par seconde avec le même prompt, le même modèle et la même longueur de contexte.** Les résultats d'autres machines, y compris les tableaux de benchmarks en ligne, ne se transposent pas à votre matériel."
         ],
-      },
-    },
-    ja: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'ハードウェア＆パフォーマンス',
-      title: 'ローカルLLMを2-3倍高速化：最適化テクニック2026',
-      heroImage: '/images/double-local-llm-speed-overview-hero-ja.webp',
-      seoTitle: 'ローカルLLM高速化2026：GPU・vLLM・量子化で2-3倍速',
-      intro: 'ローカルLLMは適切な最適化により2–3×高速化できます。主な手法：ログ無効化、バッチサイズ調整、量子化最適化、高速推論エンジン（vLLM）への切り替え、GPUメモリチューニング。2026年4月時点で、すべての手法を組み合わせることで品質低下なく2×の速度改善を達成できます。',
-      metaDescription: 'ローカルLLM推論を2–3×高速化：GPUチューニング、バッチサイズ、量子化。2026年最新ベンチマーク付き本番最適化テクニック。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**ローカルLLMは適切な最適化により2–3×高速化できます。手法：ログ無効化、バッチサイズ最適化、量子化、高速推論エンジン、GPUメモリチューニング。**',
-      audience: '本番・企業環境でローカルLLMをデプロイするエンジニア',
-      readTime: '10分で読める',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'ローカルLLM速度最適化',
-      toc: [
-        { label: '重要ポイント', anchor: '#key-takeaways' },
-        { label: 'GPUメモリ使用率は速度にどう影響するか？', anchor: '#gpu-memory' },
-        { label: 'スループットを最大化するバッチサイズは？', anchor: '#batch-size' },
-        { label: '最速の推論エンジンは？', anchor: '#engine-tuning' },
-        { label: '量子化は推論を高速化するか？', anchor: '#quantization-speed' },
-        { label: '現実的に得られる速度改善は？', anchor: '#practical-gains' },
-        { label: 'よくある間違い', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: '関連記事', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'ローカルLLMは、GPUメモリの調整、詳細なログの無効化、シングルユーザーチャット向けのバッチサイズ縮小、より高速な推論エンジンの選択、ハードウェアに合わせた量子化により、品質を落とさずに2〜3倍高速化できます。' },
-            { type: 'plain-terms', text: 'ローカルモデルが遅く感じる場合、それは通常ハードウェアの限界ではなく設定の問題です。詳細なデバッグログを無効にし、まとめて処理するリクエスト数を調整し、より重いエンジンではなくllama.cppのような軽量な推論エンジンを選び、GPUが実際にフル活用されているか確認するだけで、モデル自体を変えることなくトークン数を毎秒2倍にできることがよくあります。' },
-          ],
-          title: '重要ポイント',
-          items: [
-            '**ログ/デバッグ無効化**（簡単）：~10%の速度向上。',
-            '**Q4量子化使用**（簡単）：同じ速度でVRAM削減。',
-            '**バッチサイズ最適化**（中級）：バッチ処理で2–3×速度向上。',
-            '**OllamaからvLLMへ切り替え**（上級）：並行リクエストで2–5×速度向上。',
-            '**GPUメモリ使用率90%+**（中級）：15–20%速度向上。',
-            '全手法の組み合わせ：~2–3×の総合高速化。',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'GPUメモリ使用率は速度にどう影響するか？',
-          content: [
-            '**多くのツールはデフォルトでGPU VRAMの70–80%のみ使用し、残りを未使用のままにしています。** 90–95%に増やすと、エンジンがKVキャッシュを多く事前確保できるため速度が15–20%向上します：',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: '難易度別のローカルLLM速度最適化手法：デバッグログの無効化（簡単、+10%）、GPUメモリ使用率90–95%（中級、+15–20%）とバッチサイズ1から32（中級、スループット2–4×）、OllamaからvLLMへの切り替え（上級、並行リクエストで5–10×）。',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: 'スループットを最大化するバッチサイズは？',
-          content: [
-            '**バッチ処理（複数プロンプト同時処理）では、バッチサイズを1から32に増やすと2–4×のスループット向上が得られます。**',
-            '単一リクエスト = パイプライン利用率が低い。バッチ32リクエスト = 2–4×スループット。',
-            'トレードオフ：個別リクエストの遅延が増加（バッチ完了まで待機）。',
-          ],
-          rows: [
-            { 'バッチサイズ': '1（単一）', 'スループット': '50 tok/sec', 'レイテンシ/リクエスト': '最小', 'ユースケース': 'リアルタイムチャット' },
-            { 'バッチサイズ': '8', 'スループット': '120 tok/sec', 'レイテンシ/リクエスト': '許容範囲', 'ユースケース': '軽度の並行処理' },
-            { 'バッチサイズ': '32', 'スループット': '200 tok/sec', 'レイテンシ/リクエスト': '高', 'ユースケース': 'バッチAPI' },
-            { 'バッチサイズ': '64+', 'スループット': '250+ tok/sec', 'レイテンシ/リクエスト': '非常に高い', 'ユースケース': 'オフラインバッチ' },
-          ],
-          columns: ['バッチサイズ', 'スループット', 'レイテンシ/リクエスト', 'ユースケース'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: '最速の推論エンジンは？vLLM vs Ollama vs llama.cpp',
-          content: [
-            '**vLLM**：並行リクエストでOllamaより5–10×高速 — 複数ユーザーを抱える本番APIに最適。',
-            '**llama.cpp**：コンシューマーハードウェアでの単一リクエストが最速 — 個人ローカルセットアップに最適。',
-            '**Ollama**：単一ユーザー向け最高の開発者体験；単一リクエストではllama.cppと同等。',
-            '**Text-Generation-WebUI**：最も低速だが機能豊富 — 実験用のみ、本番環境には不適。',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: '量子化は推論を高速化するか？',
-          content: [
-            '**現代のGPU（RTX 40シリーズ）では、Q4とQ5はFP16と同じ速度で動作します — 速度向上ではなくVRAM削減のために量子化してください。**',
-            '量子化の間接的な速度メリット：',
-            '- 小さいモデルファイル = ディスクからの起動時読み込みが速い',
-            '- メモリ帯域幅の削減 = 古いメモリ制限ハードウェアでわずかに高速（10–15%）',
-            '量子化は主にVRAM削減のためで、生のトークンスループット向上ではありません。',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: '現実的に得られる速度改善は？',
-          content: [
-            '**例：RTX 4090で7Bモデルを最適化 — ステップバイステップ：**',
-          ],
-          rows: [
-            { '変更': 'Ollamaデフォルト（ベースライン）', '速度': '120 tok/sec', '累計ゲイン': '—' },
-            { '変更': 'デバッグログ無効化', '速度': '132 tok/sec', '累計ゲイン': '+10%' },
-            { '変更': 'GPUメモリ → 95%', '速度': '150 tok/sec', '累計ゲイン': '+25%合計' },
-            { '変更': 'vLLMへ切り替え（バッチ）', '速度': '300 tok/sec（バッチ）', '累計ゲイン': '+2.5×（バッチ）' },
-            { '変更': '全最適化組み合わせ', '速度': '300 tok/sec', '累計ゲイン': '+2.5×スループット' },
-          ],
-          columns: ['変更', '速度', '累計ゲイン'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'RTX 4090上の7Bモデルの速度最適化：デフォルトのOllamaは120 tok/sec、デバッグログ無効化後は132 tok/sec、GPUメモリを95%に調整後は150 tok/sec、vLLMへ切り替え後は300 tok/sec — 累計2.5×の向上。',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'よくある速度最適化の間違い',
-          items: [
-            '**GPUメモリを100%に設定。** メモリ不足クラッシュのリスク。安全な最大値は90–95%。',
-            '**速度のためにバッチサイズを下げる。** バッチサイズは単一リクエストの遅延に影響しません。スループットにのみ効果あり。',
-            '**速度のために過度に量子化。** Q4はFP16とほぼ同じ速度です。VRAMのために量子化し、速度のためではありません。',
-            '**デプロイ途中で推論エンジンを切り替え。** Ollama → vLLM → llama.cppへの切り替えはバグを引き起こします。一つを選んで最適化してください。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'よくある質問',
-          faqs: [
-            { q: 'ローカルLLM推論を高速化する最も効果的な方法は？', a: '並行リクエストにOllamaからvLLMへ切り替えると最大の高速化が得られます — バッチ処理で5–10×のスループット向上。単一リクエストでは、GPUメモリ使用率を70%から90–95%に増やすと15–20%の速度向上。デバッグログ無効化でさらに10%。' },
-            { q: 'バッチ処理は単一リクエストの遅延を改善するか？', a: 'いいえ — バッチサイズはスループット（全リクエストのtoken/sec）に影響しますが、単一リクエストの遅延には影響しません。遅延を下げるにはGPUメモリ使用率を最適化し、より高速なエンジン（vLLMまたはllama.cpp）を使用してください。' },
-            { q: 'vLLMはOllamaより何倍速いか？', a: '単一リクエストでは両者は同様（RTX 4090で7Bモデル使用時に両方とも~120–150 tok/sec）。並行リクエストでは、Continuous BatchingとPagedAttentionによりvLLMが5–10×高速。' },
-            { q: '量子化は推論を高速化するか？', a: '量子化の主なメリットはVRAM削減で、速度向上ではありません。現代のNVIDIA GPU（RTX 40シリーズ）では、Q4とQ5はFP16と同じ速度で動作します。間接的な速度メリット：小さいQ4モデルはディスクからより速く読み込まれます。' },
-            { q: '最大速度のためにGPUメモリ使用率は何%に設定すべきか？', a: 'vLLMで90–95%に設定（--gpu-memory-utilization 0.92）。これによりエンジンがKVキャッシュ用により多くのメモリを事前確保できます。100%は避けてください — OOMクラッシュを引き起こします。' },
-            { q: 'なぜ最初のプロンプト後にローカルLLMが遅くなるのか？', a: '最初のプロンプトはモデルをVRAMにロードします（コールドスタート）。これには10–30秒かかる場合があります。セッション間でサーバーを起動したままにしてください。Ollamaでは、非アクティブ後のモデルアンロードを防ぐためOLLAMA_KEEP_ALIVE=24hを設定。' },
-            { q: 'CPUのみの推論を意味のある形で高速化できるか？', a: '限定的な改善が可能です：llama.cppで-tフラグを使用して物理コア数（論理コア数ではなく）に設定、AVX2/AVX-512命令セットを有効化、Q4_K_M量子化を使用。現実的な上限：最新i9で8–12 tok/sec。インタラクティブチャットにはGPUハードウェアが唯一の選択肢。' },
-            { q: 'コンテキスト長は推論速度にどう影響するか？', a: 'Attentionメカニズムがコンテキスト長に対して2次的にスケールするため、長いコンテキストウィンドウは推論を遅くします。4Kコンテキストのプロンプトは1Kより~4×遅い。システムプロンプトは500トークン未満に保ってください。' },
-            { q: 'PagedAttentionとは何か、なぜvLLMを高速化するのか？', a: 'PagedAttentionはvLLMのKVキャッシュ管理システムです。リクエストごとに固定メモリブロックを事前確保する代わりに、OSの仮想メモリのようにメモリを動的にページングします。これによりVRAMの断片化が解消され、GPU利用率が~55%から90%+に向上します。' },
-            { q: 'GGUFとsafetensorsモデル形式の速度差はあるか？', a: 'はい。GGUF（llama.cppとOllamaが使用）は組み込み量子化付きのCPU/コンシューマーGPU推論に最適化。Safetensors（vLLMとHuggingFaceが使用）は全精度GPU推論に高速。RTX 40シリーズでFP16を実行する場合、safetensors + vLLMは通常GGUF + Ollamaより10–20%優れています。' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '関連記事',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- エンジン比較。',
-            '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- ハードウェアチューニング。',
-            '[マルチGPUローカルLLM](/ja/local-llms/multi-gpu-local-llms) -- スケーリング技術。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'ソース',
-          items: [
-            'vLLM最適化ガイド -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Ollamaパフォーマンスヒント -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
-      },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'ローカルLLM高速化2026：GPU・vLLM・量子化で2-3倍速',
-        description: 'ローカルLLM推論を2–3×高速化：GPUチューニング、バッチサイズ、量子化。2026年最新ベンチマーク付き本番最適化テクニック。',
-        url: 'https://www.promptquorum.com/ja/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'ja',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'ローカルLLM推論最適化' },
-          { '@type': 'Thing', name: 'GPUメモリ使用率' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'GGUF量子化' },
+        "numberedItems": [
+          "Fermez les autres programmes gourmands en GPU et notez la version du moteur.",
+          "Exécutez la référence trois fois avec le même prompt et notez le débit d'évaluation.",
+          "Changez un réglage, mesurez de nouveau trois fois et comparez.",
+          "Gardez le changement seulement si le gain dépasse l'écart entre les exécutions et si la qualité de sortie reste acceptable."
         ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'ローカルLLM推論速度を倍増させる方法',
-        description: 'GPUチューニング、vLLM、バッチサイズ最適化、量子化を使用してローカルLLM推論を2–3×高速化するステップバイステップガイド。',
-        inLanguage: 'ja',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'デバッグログを無効化', text: 'Ollamaではs OLLAMA_DEBUG=0を設定。vLLMでは--log-level debugフラグを削除。ゲイン：~10%。' },
-          { '@type': 'HowToStep', position: 2, name: 'GPUメモリ使用率を増加', text: 'vLLMで--gpu-memory-utilization 0.92、またはOllamaでOLLAMA_GPU_THRESHOLD=0.95を設定。ゲイン：15–20%。' },
-          { '@type': 'HowToStep', position: 3, name: 'スループットのためにバッチサイズを最適化', text: 'バッチワークロードでは1から8–32に増加。vLLMで--max-num-seqs 32を設定。ゲイン：2–4×スループット。' },
-          { '@type': 'HowToStep', position: 4, name: '本番APIにvLLMへ切り替え', text: 'pip install vllm。vllm serve <model> --port 8000。ゲイン：並行リクエストで5–10×スループット。' },
-          { '@type': 'HowToStep', position: 5, name: 'Q5_K_M量子化を使用', text: '7B–13Bモデルにはq5_K_M GGUFフォーマット。VRAMを50–60%削減し品質損失は<1%。' },
-        ],
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs courantes d'optimisation de la vitesse",
+        "items": [
+          "**Régler avant d'avoir vérifié le déchargement.** Un modèle réparti entre GPU et CPU est la cause habituelle d'une sortie lente ; lancez d'abord `ollama ps`.",
+          "**Fixer l'utilisation de la mémoire GPU au maximum sur un GPU partagé.** D'autres programmes et l'affichage ont aussi besoin de mémoire ; vLLM suggère des valeurs inférieures à 1.0 pour en réserver.",
+          "**Traiter la taille de batch comme un réglage de latence.** Le batching augmente le débit total ; une requête isolée ne se termine pas plus tôt.",
+          "**Se fier à des chiffres copiés.** Les accélérations citées pour un autre matériel, modèle ou prompt se vérifient rarement chez vous.",
+          "**Changer plusieurs réglages à la fois.** Vous ne savez pas lequel a aidé ou nui."
+        ]
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ja',
-        mainEntity: [
+      "faqSection": {
+        "id": "faq",
+        "title": "Questions fréquentes",
+        "faqs": [
           {
-            '@type': 'Question',
-            'name': 'ローカルLLM推論を高速化する最も効果的な方法は？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '並行リクエストにOllamaからvLLMへ切り替えると最大の高速化が得られます — バッチ処理で5–10×のスループット向上。単一リクエストでは、GPUメモリ使用率を70%から90–95%に増やすと15–20%の速度向上。デバッグログ無効化でさらに10%。',
-            },
+            "q": "Quel est le moyen le plus efficace d'accélérer l'inférence d'un LLM local ?",
+            "a": "Vérifiez d'abord que le modèle entier tourne sur le GPU (`ollama ps` dans Ollama). Un modèle réparti entre GPU et CPU est la cause la plus fréquente d'une sortie lente. Ensuite, réduisez le contexte, essayez Flash Attention et un cache KV quantifié, et mesurez chaque changement avec `ollama run <modèle> --verbose` ou `llama-bench`."
           },
           {
-            '@type': 'Question',
-            'name': 'バッチ処理は単一リクエストの遅延を改善するか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'いいえ — バッチサイズはスループット（全リクエストのtoken/sec）に影響しますが、単一リクエストの遅延には影響しません。遅延を下げるにはGPUメモリ使用率を最適化し、より高速なエンジン（vLLMまたはllama.cpp）を使用してください。',
-            },
+            "q": "Le traitement par lots améliore-t-il la latence d'une requête isolée ?",
+            "a": "Non. Le batching augmente le débit total sur plusieurs requêtes. Pour une seule requête, de plus gros batchs peuvent allonger l'attente. vLLM documente que de plus petites valeurs de `max_num_batched_tokens` donnent une meilleure latence entre tokens et de plus grandes un meilleur délai avant le premier token et un meilleur débit."
           },
           {
-            '@type': 'Question',
-            'name': 'vLLMはOllamaより何倍速いか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '単一リクエストでは両者は同様（RTX 4090で7Bモデル使用時に両方とも~120–150 tok/sec）。並行リクエストでは、Continuous BatchingとPagedAttentionによりvLLMが5–10×高速。',
-            },
+            "q": "vLLM est-il plus rapide qu'Ollama ?",
+            "a": "Cela dépend de la charge. vLLM documente des fonctions pour servir de nombreuses requêtes, comme le prefill par morceaux. Pour un seul utilisateur sur un GPU grand public, l'écart peut être faible ou inversé, et cette page n'a aucune mesure disant le contraire. Testez votre modèle avec les deux."
           },
           {
-            '@type': 'Question',
-            'name': '量子化は推論を高速化するか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '量子化の主なメリットはVRAM削減で、速度向上ではありません。現代のNVIDIA GPU（RTX 40シリーズ）では、Q4とQ5はFP16と同じ速度で動作します。間接的な速度メリット：小さいQ4モデルはディスクからより速く読み込まれます。',
-            },
+            "q": "La quantification accélère-t-elle l'inférence ?",
+            "a": "Son effet principal est une mémoire réduite. Que les tokens par seconde augmentent dépend du matériel et du moteur ; comparez deux quantifications du même modèle avec `llama-bench` au lieu de le supposer."
           },
           {
-            '@type': 'Question',
-            'name': '最大速度のためにGPUメモリ使用率は何%に設定すべきか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'vLLMで90–95%に設定（--gpu-memory-utilization 0.92）。これによりエンジンがKVキャッシュ用により多くのメモリを事前確保できます。100%は避けてください — OOMクラッシュを引き起こします。',
-            },
+            "q": "Quelle utilisation de la mémoire GPU régler dans vLLM ?",
+            "a": "`--gpu-memory-utilization` fixe la part de mémoire GPU que vLLM peut utiliser. La valeur par défaut dépend de la plateforme et de la version ; consultez la documentation de votre version. Choisissez une valeur inférieure à 1.0 si d'autres processus utilisent le même GPU."
           },
           {
-            '@type': 'Question',
-            'name': 'なぜ最初のプロンプト後にローカルLLMが遅くなるのか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '最初のプロンプトはモデルをVRAMにロードします（コールドスタート）。これには10–30秒かかる場合があります。セッション間でサーバーを起動したままにしてください。Ollamaでは、非アクティブ後のモデルアンロードを防ぐためOLLAMA_KEEP_ALIVE=24hを設定。',
-            },
+            "q": "Pourquoi mon LLM local est-il lent au premier prompt ?",
+            "a": "La première requête charge le modèle en mémoire. Ollama garde un modèle chargé 5 minutes par défaut ; `OLLAMA_KEEP_ALIVE` modifie cette durée (une valeur négative le garde chargé) et le paramètre d'API `keep_alive` a priorité."
           },
           {
-            '@type': 'Question',
-            'name': 'CPUのみの推論を意味のある形で高速化できるか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '限定的な改善が可能です：llama.cppで-tフラグを使用して物理コア数（論理コア数ではなく）に設定、AVX2/AVX-512命令セットを有効化、Q4_K_M量子化を使用。現実的な上限：最新i9で8–12 tok/sec。インタラクティブチャットにはGPUハードウェアが唯一の選択肢。',
-            },
+            "q": "L'inférence CPU seule peut-elle être accélérée ?",
+            "a": "Un peu. Dans llama.cpp, `-t` fixe les threads CPU pour la génération ; testez des valeurs proches du nombre de cœurs physiques. Un modèle plus petit ou une quantification plus basse aide aussi. Pour un chat interactif avec de plus gros modèles, un GPU est généralement nécessaire."
           },
           {
-            '@type': 'Question',
-            'name': 'コンテキスト長は推論速度にどう影響するか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Attentionメカニズムがコンテキスト長に対して2次的にスケールするため、長いコンテキストウィンドウは推論を遅くします。4Kコンテキストのプロンプトは1Kより~4×遅い。システムプロンプトは500トークン未満に保ってください。',
-            },
+            "q": "Comment la longueur du contexte affecte-t-elle la vitesse ?",
+            "a": "Un contexte plus grand demande plus de mémoire et plus de calcul par requête. Ollama utilise 4096 tokens par défaut, et `OLLAMA_CONTEXT_LENGTH` le modifie. N'utilisez que le contexte nécessaire ; voir [LLM locaux à long contexte](/fr/local-llms/long-context-local-llms). La référence Modelfile d'Ollama indique 2048 pour `num_ctx` : les deux pages d'Ollama se contredisent, donc définissez `num_ctx` explicitement si cela compte."
           },
           {
-            '@type': 'Question',
-            'name': 'PagedAttentionとは何か、なぜvLLMを高速化するのか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PagedAttentionはvLLMのKVキャッシュ管理システムです。リクエストごとに固定メモリブロックを事前確保する代わりに、OSの仮想メモリのようにメモリを動的にページングします。これによりVRAMの断片化が解消され、GPU利用率が~55%から90%+に向上します。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'GGUFとsafetensorsモデル形式の速度差はあるか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。GGUF（llama.cppとOllamaが使用）は組み込み量子化付きのCPU/コンシューマーGPU推論に最適化。Safetensors（vLLMとHuggingFaceが使用）は全精度GPU推論に高速。RTX 40シリーズでFP16を実行する場合、safetensors + vLLMは通常GGUF + Ollamaより10–20%優れています。',
-            },
-          },
-        ],
+            "q": "Qu'est-ce que le décodage spéculatif ?",
+            "a": "Un petit modèle brouillon propose des tokens et le grand modèle les vérifie. llama.cpp le prend en charge avec `-md` et des modes n-gram sans brouillon. Sa documentation ne donne aucun chiffre d'accélération, et le résultat dépend de la fréquence à laquelle les propositions sont justes."
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'ローカルLLM速度最適化のトップテクニック',
-        inLanguage: 'ja',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'GPUメモリ使用率90–95%', description: 'デフォルト70–80%から90–95%に増加させて15–20%の速度向上。' },
-          { '@type': 'ListItem', position: 2, name: '推論エンジン（vLLM）', description: 'OllamaからvLLMへ切り替えて並行リクエストで5–10×スループット。' },
-          { '@type': 'ListItem', position: 3, name: 'バッチサイズ最適化', description: 'スループット集約ワークロードにバッチサイズ32+を使用。' },
-          { '@type': 'ListItem', position: 4, name: 'Q5_K_M量子化', description: 'RTX 40シリーズGPUで速度損失なしにVRAMを削減。' },
-          { '@type': 'ListItem', position: 5, name: 'デバッグログ無効化', description: 'デバッグ/詳細ログを無効化して~10%の速度向上。' },
-        ],
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lectures associées",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Comparatif des moteurs.",
+          "[Guide matériel des LLM locaux](/fr/local-llms/local-llm-hardware-guide) -- Réglage matériel.",
+          "[LLM locaux multi-GPU](/fr/local-llms/multi-gpu-local-llms) -- Techniques de montée en charge.",
+          "[Quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained) -- Mémoire et qualité.",
+          "[Corriger les erreurs de LLM local](/fr/local-llms/troubleshooting-local-llm-setup) -- GPU non détecté, mémoire insuffisante."
+        ]
       },
-    },
-    zh: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: '硬件与性能',
-      title: '如何将本地LLM速度翻倍：优化技术指南',
-      heroImage: '/images/double-local-llm-speed-overview-hero-zh.webp',
-      seoTitle: '本地LLM速度翻倍：2026年优化指南',
-      intro: '通过适当优化，本地LLM可以提速2-3倍。技术包括：禁用日志、优化批处理大小、优化量化、使用更快的推理引擎以及GPU显存调优。截至2026年4月，综合使用这些技术可在不损失质量的情况下实现2倍速度提升。',
-      metaDescription: '2026年本地LLM推理提速2-3倍：GPU调优、批处理大小、量化。包含基准测试的生产优化技术。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**通过适当优化，本地LLM可以提速2-3倍。技术包括：禁用日志、减少批处理大小、优化量化、使用更快的推理引擎和GPU显存调优。**',
-      audience: '在生产或企业环境中部署本地LLM的工程师',
-      readTime: '阅读约10分钟',
-      educationalLevel: 'Advanced',
-      primaryTerm: '本地LLM速度优化',
-      toc: [
-        { label: '核心要点', anchor: '#key-takeaways' },
-        { label: 'GPU显存使用率如何影响速度？', anchor: '#gpu-memory' },
-        { label: '哪种批处理大小能最大化吞吐量？', anchor: '#batch-size' },
-        { label: '哪种推理引擎最快？', anchor: '#engine-tuning' },
-        { label: '量化真的能加速推理吗？', anchor: '#quantization-speed' },
-        { label: '实际能获得多少速度提升？', anchor: '#practical-gains' },
-        { label: '常见错误', anchor: '#common-mistakes' },
-        { label: '常见问题', anchor: '#faq' },
-        { label: '延伸阅读', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '本地LLM可以通过调整GPU内存、禁用详细日志、减小单用户聊天的批处理大小、选择更快的推理引擎，以及根据硬件匹配量化，在不损失质量的情况下实现2-3倍提速。' },
-            { type: 'plain-terms', text: '如果你的本地模型感觉很慢，通常是设置问题，而不是硬件限制。关闭详细调试日志、调整批处理请求数量、选择像llama.cpp这样更轻量的推理引擎而不是更重的引擎，并确保GPU被充分利用，往往能在不改变模型本身的情况下让每秒令牌数翻倍。' },
-          ],
-          items: [
-            '**禁用日志/调试**（简单）：约10%速度提升。',
-            '**使用Q4量化**（简单）：相同速度，更少显存占用。',
-            '**优化批处理大小**（中等）：批处理速度提升2-3倍。',
-            '**用vLLM替代Ollama**（难）：并发请求速度提升2-5倍。',
-            '**GPU显存使用率90%+**（中等）：速度提升15-20%。',
-            '综合所有技术：约2-3倍总体加速。',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'GPU显存使用率如何影响速度？',
-          content: [
-            '**默认情况下，大多数工具使用GPU显存的70–80%——空置的显存处于闲置状态。** 提升至90–95%可通过允许引擎预分配更多KV缓存来改善速度15–20%：',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: '按难度划分的本地LLM速度优化技术：禁用调试日志（简单，+10%）、GPU显存使用率90–95%（中等，+15–20%）和批处理大小从1到32（中等，吞吐量2–4倍）、从Ollama切换到vLLM（难，并发请求5–10倍）。',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: '哪种批处理大小能最大化吞吐量？',
-          content: [
-            '**对于批量处理（多提示词），将批处理大小从1增加到32可获得2–4倍的吞吐量提升。**',
-            '单个请求 = 有限的流水线利用率。批量32个请求 = 2–4倍吞吐量。',
-            '权衡：每个独立请求的延迟更高（等待批次完成）。',
-          ],
-          rows: [
-            { '批处理大小': '1（单个）', '吞吐量': '50 tokens/sec', '延迟/请求': '最小', '使用场景': '实时对话' },
-            { '批处理大小': '8', '吞吐量': '120 tokens/sec', '延迟/请求': '可接受', '使用场景': '轻度并发' },
-            { '批处理大小': '32', '吞吐量': '200 tokens/sec', '延迟/请求': '较高', '使用场景': '批量API' },
-            { '批处理大小': '64+', '吞吐量': '250+ tokens/sec', '延迟/请求': '非常高', '使用场景': '离线批处理' },
-          ],
-          columns: ['批处理大小', '吞吐量', '延迟/请求', '使用场景'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: '哪种推理引擎最快：vLLM vs Ollama vs llama.cpp？',
-          content: [
-            '**vLLM**：并发请求比Ollama快5–10倍——用于服务多用户的生产API。',
-            '**llama.cpp**：消费级硬件上单个请求最快——用于个人本地设置。',
-            '**Ollama**：单用户设置开发体验最佳；单请求性能与llama.cpp相当。',
-            '**Text-Generation-WebUI**：最慢但功能最多——仅用于实验，不适合生产。',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: '量化真的能加速推理吗？',
-          content: [
-            '**在现代GPU（RTX 40系列）上，Q4和Q5的运行速度与FP16相同——量化是为了减少显存占用，而非提速。**',
-            '量化的间接速度优势：',
-            '- 模型文件更小 = 从磁盘加载时冷启动更快',
-            '- 降低内存带宽需求 = 旧款或内存受限硬件上速度略快（10–15%）',
-            '量化主要用于减少显存占用，而非提升原始token吞吐量。',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: '实际能获得多少速度提升？',
-          content: [
-            '**示例：在RTX 4090上逐步优化7B模型：**',
-          ],
-          rows: [
-            { '变更': '默认Ollama（基准）', '速度': '120 tok/sec', '累计提升': '—' },
-            { '变更': '禁用调试日志', '速度': '132 tok/sec', '累计提升': '+10%' },
-            { '变更': 'GPU显存 → 95%', '速度': '150 tok/sec', '累计提升': '+25%（总计）' },
-            { '变更': '切换到vLLM（批处理）', '速度': '300 tok/sec（批处理）', '累计提升': '+2.5×（批处理）' },
-            { '变更': '综合所有优化', '速度': '300 tok/sec', '累计提升': '+2.5×吞吐量' },
-          ],
-          columns: ['变更', '速度', '累计提升'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'RTX 4090上7B模型的速度优化：默认Ollama为120 tok/sec，禁用调试日志后为132 tok/sec，GPU显存调至95%后为150 tok/sec，切换到vLLM后为300 tok/sec — 累计提升2.5倍。',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '常见速度优化错误',
-          items: [
-            '**将GPU显存设置为100%。** 存在内存溢出崩溃风险。安全上限为90-95%。',
-            '**降低批处理大小以提速。** 批处理大小不影响单请求延迟。仅影响吞吐量。',
-            '**过度量化以提速。** Q4速度与FP16大致相同。量化是为了减少显存，而非提速。',
-            '**部署中途更换推理引擎。** 切换Ollama → vLLM → llama.cpp会引入Bug。选定一个，优化它。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '常见问题',
-          faqs: [
-            { q: '加速本地LLM推理最有效的单一方法是什么？', a: '对于并发请求，从Ollama切换到vLLM可提供最大单一加速——批处理吞吐量提升5–10倍。对于单个请求，将GPU显存使用率从70%提升至90–95%可获得15–20%的速度提升。禁用调试日志可额外提升10%。' },
-            { q: '批处理能改善单请求延迟吗？', a: '不能——批处理大小影响吞吐量（每秒总token数），而非单请求延迟。要降低单个请求的延迟，需优化GPU显存使用率并使用更快的引擎（vLLM或llama.cpp）。批次越大，每个请求的等待时间越长。' },
-            { q: 'vLLM比Ollama快多少？', a: '单个请求时，vLLM和Ollama性能相近（RTX 4090运行7B模型均约120–150 tok/sec）。并发请求时，vLLM因连续批处理和PagedAttention快5–10倍。个人/单用户场景用Ollama；多用户API场景切换到vLLM。' },
-            { q: '量化能加速推理吗？', a: '量化的主要优势是减少显存占用，而非提速。在现代NVIDIA GPU（RTX 40系列）上，Q4和Q5的运行速度与FP16相同。间接速度优势：Q4模型文件更小，从磁盘加载更快，且可能在相同显存预算内允许更大的批处理大小。' },
-            { q: '为获得最大速度，GPU显存使用率应设置为多少？', a: '在vLLM中将GPU显存使用率设置为90–95%（--gpu-memory-utilization 0.92）。这允许引擎为KV缓存预分配更多内存，提升吞吐量。避免100%——会导致OOM崩溃。5–10%的安全余量不可忽视。' },
-            { q: '为什么本地LLM在第一次提示后变慢了？', a: '第一次提示会将模型加载到显存中（冷启动），可能需要10–30秒。后续提示以全速运行。保持服务器运行（不要在会话之间重启）。使用Ollama时，设置OLLAMA_KEEP_ALIVE=24h以防止模型在不活动后卸载。' },
-            { q: '仅CPU推理能有效提速吗？', a: '可以获得有限提升：使用llama.cpp并将线程数设置为物理核心数（非逻辑核心）、启用AVX2/AVX-512指令集，使用Q4_K_M量化。现代i9的现实上限：8–12 tok/sec。对于交互式对话，GPU是唯一能实现可接受延迟的路径。' },
-            { q: '上下文长度如何影响推理速度？', a: '上下文窗口越长，推理越慢，因为注意力机制随上下文长度呈二次方扩展。处理4K上下文提示的速度约比1K提示慢4倍。将系统提示保持在500 token以下，并对长对话使用上下文摘要以保持速度。' },
-            { q: 'PagedAttention是什么？为什么它能加速vLLM？', a: 'PagedAttention是vLLM的KV缓存管理系统。它动态分页内存——类似操作系统的虚拟内存。这消除了显存碎片化，允许更多并发请求，并将GPU利用率从约55%（朴素方法）提升至90%+。' },
-            { q: 'GGUF和safetensors模型格式之间有速度差异吗？', a: '有。GGUF针对内置量化的CPU/消费级GPU推理进行了优化。Safetensors对全精度GPU推理更快。对于运行FP16的RTX 40系列GPU，safetensors + vLLM通常比GGUF + Ollama快10–20%。' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '延伸阅读',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- 推理引擎对比。',
-            '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) -- 硬件调优。',
-            '[多GPU本地LLM](/zh/local-llms/multi-gpu-local-llms) -- 扩展技术。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '参考来源',
-          items: [
-            'vLLM优化指南 -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Ollama性能技巧 -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "Ollama. FAQ (Flash Attention, type de cache KV, keep-alive, requêtes parallèles, longueur de contexte). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- lu le 2026-12-11.",
+          "llama.cpp. README du serveur (options et valeurs par défaut). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- lu le 2026-12-11.",
+          "llama.cpp. Décodage spéculatif. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- lu le 2026-12-11.",
+          "vLLM. Optimisation et réglage. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- lu le 2026-12-11.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "es": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Hardware & Performance",
+    "title": "Cómo acelerar un LLM local: ajustes que cambian los tokens por segundo",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-es.webp",
+    "seoTitle": "Acelerar un LLM local en 2026: Ollama, llama.cpp, vLLM",
+    "intro": "Un LLM local va más rápido cuando todo el modelo cabe en la GPU, el contexto no es mayor de lo necesario y el motor encaja con el uso: chat de una persona o muchas solicitudes en paralelo. Esta guía cubre los ajustes documentados por Ollama, llama.cpp y vLLM y cómo medir tu propia mejora. No da cifras de aceleración, porque la mejora depende de tu hardware, tu modelo y tu prompt.",
+    "metaDescription": "Acelera un LLM local: revisa descarga a GPU, Flash Attention, caché KV cuantizada, batching y decodificación especulativa. Opciones de Ollama, llama.cpp.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**La velocidad de un LLM local depende sobre todo de cuatro cosas: el modelo completo en la GPU, un contexto y una caché KV que quepan en memoria, ajustes de batch acordes con la carga y un motor pensado para ella. Mide los tokens por segundo antes y después de cada cambio.**",
+    "audience": "Ingenieros que despliegan LLMs locales en entornos de producción o empresariales",
+    "readTime": "10 min de lectura",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "optimización de velocidad de LLM local",
+    "toc": [
+      {
+        "label": "Puntos clave",
+        "anchor": "#key-takeaways"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: '如何将本地LLM速度翻倍：2026年优化指南',
-        description: '2026年本地LLM推理提速2-3倍：GPU调优、批处理大小、量化。包含基准测试的生产优化技术。',
-        url: 'https://www.promptquorum.com/zh/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'zh',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: '本地LLM推理优化' },
-          { '@type': 'Thing', name: 'GPU显存使用率' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'GGUF量化' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+      {
+        "label": "¿Está todo el modelo en la GPU?",
+        "anchor": "#gpu-memory"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '如何将本地LLM推理速度翻倍',
-        description: '使用GPU调优、vLLM、批处理大小优化和量化实现本地LLM推理2–3倍加速的分步指南。',
-        inLanguage: 'zh',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: '禁用调试日志', text: 'Ollama中设置OLLAMA_DEBUG=0。vLLM中删除--log-level debug标志。收益：约10%速度提升。' },
-          { '@type': 'HowToStep', position: 2, name: '提高GPU显存使用率', text: 'vLLM中设置--gpu-memory-utilization 0.92，或Ollama中设置OLLAMA_GPU_THRESHOLD=0.95。收益：15–20%。' },
-          { '@type': 'HowToStep', position: 3, name: '针对吞吐量优化批处理大小', text: '批量工作负载中从1增加到8–32。vLLM中设置--max-num-seqs 32。收益：并发工作负载2–4×吞吐量。' },
-          { '@type': 'HowToStep', position: 4, name: '生产API切换到vLLM', text: 'pip install vllm。vllm serve <model> --port 8000。收益：并发请求5–10×吞吐量。' },
-          { '@type': 'HowToStep', position: 5, name: '使用Q5_K_M量化', text: '7B–13B模型使用Q5_K_M GGUF格式。显存减少50–60%，质量损失<1%。' },
-        ],
+      {
+        "label": "¿Qué ajustes de batch importan?",
+        "anchor": "#batch-size"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'zh',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': '加速本地LLM推理最有效的单一方法是什么？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '对于并发请求，从Ollama切换到vLLM可提供最大单一加速——批处理吞吐量提升5–10倍。对于单个请求，将GPU显存使用率从70%提升至90–95%可获得15–20%的速度提升。禁用调试日志可额外提升10%。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '批处理能改善单请求延迟吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '不能——批处理大小影响吞吐量（每秒总token数），而非单请求延迟。要降低单个请求的延迟，需优化GPU显存使用率并使用更快的引擎（vLLM或llama.cpp）。批次越大，每个请求的等待时间越长。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'vLLM比Ollama快多少？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '单个请求时，vLLM和Ollama性能相近（RTX 4090运行7B模型均约120–150 tok/sec）。并发请求时，vLLM因连续批处理和PagedAttention快5–10倍。个人/单用户场景用Ollama；多用户API场景切换到vLLM。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '量化能加速推理吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '量化的主要优势是减少显存占用，而非提速。在现代NVIDIA GPU（RTX 40系列）上，Q4和Q5的运行速度与FP16相同。间接速度优势：Q4模型文件更小，从磁盘加载更快，且可能在相同显存预算内允许更大的批处理大小。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '为获得最大速度，GPU显存使用率应设置为多少？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '在vLLM中将GPU显存使用率设置为90–95%（--gpu-memory-utilization 0.92）。这允许引擎为KV缓存预分配更多内存，提升吞吐量。避免100%——会导致OOM崩溃。5–10%的安全余量不可忽视。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '为什么本地LLM在第一次提示后变慢了？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '第一次提示会将模型加载到显存中（冷启动），可能需要10–30秒。后续提示以全速运行。保持服务器运行（不要在会话之间重启）。使用Ollama时，设置OLLAMA_KEEP_ALIVE=24h以防止模型在不活动后卸载。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '仅CPU推理能有效提速吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '可以获得有限提升：使用llama.cpp并将线程数设置为物理核心数（非逻辑核心）、启用AVX2/AVX-512指令集，使用Q4_K_M量化。现代i9的现实上限：8–12 tok/sec。对于交互式对话，GPU是唯一能实现可接受延迟的路径。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '上下文长度如何影响推理速度？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '上下文窗口越长，推理越慢，因为注意力机制随上下文长度呈二次方扩展。处理4K上下文提示的速度约比1K提示慢4倍。将系统提示保持在500 token以下，并对长对话使用上下文摘要以保持速度。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'PagedAttention是什么？为什么它能加速vLLM？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PagedAttention是vLLM的KV缓存管理系统。它动态分页内存——类似操作系统的虚拟内存。这消除了显存碎片化，允许更多并发请求，并将GPU利用率从约55%（朴素方法）提升至90%+。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'GGUF和safetensors模型格式之间有速度差异吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '有。GGUF针对内置量化的CPU/消费级GPU推理进行了优化。Safetensors对全精度GPU推理更快。对于运行FP16的RTX 40系列GPU，safetensors + vLLM通常比GGUF + Ollama快10–20%。',
-            },
-          },
-        ],
+      {
+        "label": "¿Qué motor encaja con tu carga?",
+        "anchor": "#engine-tuning"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: '本地LLM速度优化顶级技术',
-        inLanguage: 'zh',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'GPU显存使用率90–95%', description: '从默认70–80%提升至90–95%，获得15–20%速度提升。' },
-          { '@type': 'ListItem', position: 2, name: '推理引擎（vLLM）', description: '从Ollama切换到vLLM，并发请求吞吐量提升5–10倍。' },
-          { '@type': 'ListItem', position: 3, name: '批处理大小优化', description: '吞吐量密集型工作负载使用32+批处理大小。' },
-          { '@type': 'ListItem', position: 4, name: 'Q5_K_M量化', description: 'RTX 40系列GPU上无速度损失地减少显存。' },
-          { '@type': 'ListItem', position: 5, name: '禁用调试日志', description: '关闭调试/详细日志，获得约10%速度提升。' },
-        ],
+      {
+        "label": "¿Ayudan Flash Attention y la cuantización de la caché KV?",
+        "anchor": "#flash-attention-kv-cache"
       },
-    },
-  ko: {
-      freshness_tier: 'annual',
-      designSkin: 'hub',
-      theme: '하드웨어 및 성능',
-      title: '로컬 LLM 속도를 두 배로 높이는 방법: 최적화 기법',
-    heroImage: '/images/double-local-llm-speed-overview-hero-ko.webp',
-      seoTitle: '로컬 LLM 속도를 두 배로 높이는 방법: 최적화 가이드 2026',
-      intro: '올바른 최적화를 적용하면 로컬 LLM을 2~3배 더 빠르게 실행할 수 있습니다. 주요 기법으로는 로깅 비활성화, 배치 크기 축소, 양자화 최적화, 더 빠른 추론 엔진 사용, GPU 메모리 튜닝 등이 있습니다. 2026년 4월 기준으로 이러한 기법을 조합하면 품질 손실 없이 약 2배의 속도 향상을 달성할 수 있습니다.',
-      metaDescription: '2026년 로컬 LLM 추론 속도를 2~3배 향상시키는 방법: GPU 튜닝, 배치 크기, 양자화. 벤치마크 포함 프로덕션 최적화 기법.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**올바른 최적화를 적용하면 로컬 LLM을 2~3배 더 빠르게 실행할 수 있습니다. 주요 기법으로는 로깅 비활성화, 배치 크기 축소, 양자화 최적화, 더 빠른 추론 엔진 사용, GPU 메모리 튜닝이 있습니다.**',
-      audience: '프로덕션 또는 엔터프라이즈 환경에서 로컬 LLM을 배포하는 엔지니어',
-      readTime: '10분 읽기',
-      educationalLevel: 'Advanced',
-      primaryTerm: '로컬 LLM 속도 최적화',
-      toc: [
-        { label: '핵심 요약', anchor: '#key-takeaways' },
-        { label: 'GPU 메모리 활용률이 속도에 미치는 영향', anchor: '#gpu-memory' },
-        { label: '처리량을 극대화하는 배치 크기', anchor: '#batch-size' },
-        { label: '가장 빠른 추론 엔진은?', anchor: '#engine-tuning' },
-        { label: '양자화가 추론 속도를 높이는가?', anchor: '#quantization-speed' },
-        { label: '현실적으로 기대할 수 있는 속도 향상', anchor: '#practical-gains' },
-        { label: '흔한 실수', anchor: '#common-mistakes' },
-        { label: '자주 묻는 질문', anchor: '#faq' },
-        { label: '관련 읽을거리', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '로컬 LLM은 GPU 메모리 조정, 상세 로깅 비활성화, 단일 사용자 채팅용 배치 크기 축소, 더 빠른 추론 엔진 선택, 하드웨어에 맞는 양자화를 결합하면 품질 저하 없이 2~3배 빨라질 수 있습니다.' },
-            { type: 'plain-terms', text: '로컬 모델이 느리게 느껴진다면 보통 하드웨어의 한계가 아니라 설정 문제입니다. 상세 디버그 로깅을 끄고, 요청을 얼마나 묶어서 처리할지 조정하고, 더 무거운 엔진 대신 llama.cpp 같은 가벼운 추론 엔진을 선택하고, GPU가 실제로 완전히 활용되고 있는지 확인하는 것만으로도 모델 자체를 바꾸지 않고 초당 토큰 수를 두 배로 늘릴 수 있는 경우가 많습니다.' },
-          ],
-          items: [
-            '**로깅/디버깅 비활성화** (쉬움): 약 10% 속도 향상.',
-            '**Q4 양자화 사용** (쉬움): 동일한 속도, 더 적은 VRAM.',
-            '**배치 크기 최적화** (중간): 배치 처리 시 2~3배 속도 향상.',
-            '**Ollama 대신 vLLM 사용** (어려움): 동시 요청 시 2~5배 속도 향상.',
-            '**GPU 메모리 활용률 90% 이상** (중간): 15~20% 속도 향상.',
-            '모든 기법 조합 시: 총 약 2~3배 속도 향상.',
-          ],
-        },
-        gpuMemory: {
-          id: 'gpu-memory',
-          title: 'GPU 메모리 활용률이 속도에 미치는 영향',
-          content: [
-            '**대부분의 도구는 기본적으로 GPU VRAM의 70~80%만 사용하여 나머지 메모리를 유휴 상태로 방치합니다.** 90~95%로 늘리면 엔진이 더 많은 KV 캐시를 미리 할당할 수 있어 15~20% 속도 향상이 가능합니다:',
-          ],
-          codeBlock: '# vLLM: increase GPU memory utilization\nvllm serve meta-llama/Llama-3.2-3B-Instruct \\\n  --gpu-memory-utilization 0.95\n\n# Ollama: environment variable\nexport OLLAMA_GPU_THRESHOLD=0.95  # Use 95% of GPU\nollama run llama3.2:3b\n\n# LM Studio: Settings → GPU acceleration slider (move to 100%)',
-          codeLanguage: 'bash',
-          image: '/images/double-local-llm-speed-optimization-tiers-en.svg',
-          imageCaption: '난이도별 로컬 LLM 속도 최적화 기법: 디버그 로깅 비활성화(쉬움, +10%), GPU 메모리 활용률 90–95%(중간, +15–20%)와 배치 크기 1에서 32(중간, 처리량 2–4배), Ollama에서 vLLM으로 전환(어려움, 동시 요청 시 5–10배).',
-        },
-        batchSize: {
-          id: 'batch-size',
-          title: '처리량을 극대화하는 배치 크기',
-          content: [
-            '**배치 처리(복수 프롬프트)의 경우, 배치 크기를 1에서 32로 늘리면 처리량이 2~4배 향상됩니다.**',
-            '단일 요청 = 제한된 파이프라인 활용. 32개 요청 배치 = 2~4배 처리량.',
-            '트레이드오프: 개별 요청당 지연 시간이 높아집니다(배치 완료를 기다려야 함).',
-          ],
-          rows: [
-            { 'Batch Size': '1 (단일)', 'Throughput': '50 tokens/sec', 'Latency/Request': '최소', 'Use Case': '실시간 채팅' },
-            { 'Batch Size': '8', 'Throughput': '120 tokens/sec', 'Latency/Request': '허용 가능', 'Use Case': '경량 동시성' },
-            { 'Batch Size': '32', 'Throughput': '200 tokens/sec', 'Latency/Request': '높음', 'Use Case': '배치 API' },
-            { 'Batch Size': '64+', 'Throughput': '250+ tokens/sec', 'Latency/Request': '매우 높음', 'Use Case': '오프라인 배치' },
-          ],
-          columns: ['Batch Size', 'Throughput', 'Latency/Request', 'Use Case'],
-        },
-        engineTuning: {
-          id: 'engine-tuning',
-          title: '가장 빠른 추론 엔진: vLLM vs Ollama vs llama.cpp',
-          content: [
-            '**vLLM**: 동시 요청 처리 시 Ollama보다 5~10배 빠름 — 다수의 사용자에게 서비스하는 프로덕션 API에 적합.',
-            '**llama.cpp**: 소비자용 하드웨어에서 단일 요청 처리가 가장 빠름 — 개인 로컬 환경에 적합.',
-            '**Ollama**: 단일 사용자 환경에서 최고의 개발자 경험 제공; 단일 요청에서 llama.cpp와 비슷한 성능.',
-            '**Text-Generation-WebUI**: 가장 느리지만 기능이 가장 많음 — 실험용에만 적합하며 프로덕션에는 부적합.',
-          ],
-        },
-        quantizationSpeed: {
-          id: 'quantization-speed',
-          title: '양자화가 실제로 추론 속도를 높이는가?',
-          content: [
-            '**최신 GPU(RTX 40 시리즈)에서 Q4와 Q5는 FP16과 동일한 속도로 실행됩니다 — 속도가 아닌 VRAM 절감을 위해 양자화하십시오.**',
-            '양자화의 간접적인 속도 이점:',
-            '- 더 작은 모델 파일 = 디스크에서 더 빠른 콜드 스타트 로딩',
-            '- 줄어든 메모리 대역폭 = 구형 또는 메모리가 제한된 하드웨어에서 약 10~15% 더 빠름',
-            '양자화는 주로 VRAM 절감을 위한 것이며 원시 토큰 처리량 향상을 위한 것이 아닙니다.',
-          ],
-        },
-        practicalGains: {
-          id: 'practical-gains',
-          title: '현실적으로 기대할 수 있는 속도 향상',
-          content: [
-            '**예시: RTX 4090에서 7B 모델 최적화 — 단계별:**',
-          ],
-          rows: [
-            { 'Change': '기본 Ollama (기준)', 'Speed': '120 tok/sec', 'Cumulative Gain': '—' },
-            { 'Change': '디버그 로깅 비활성화', 'Speed': '132 tok/sec', 'Cumulative Gain': '+10%' },
-            { 'Change': 'GPU 메모리 → 95%', 'Speed': '150 tok/sec', 'Cumulative Gain': '+25% 합계' },
-            { 'Change': 'vLLM으로 전환 (배치)', 'Speed': '300 tok/sec (배치)', 'Cumulative Gain': '+2.5× (배치)' },
-            { 'Change': '모든 최적화 적용', 'Speed': '300 tok/sec', 'Cumulative Gain': '+2.5× 처리량' },
-          ],
-          columns: ['Change', 'Speed', 'Cumulative Gain'],
-          image: '/images/double-local-llm-speed-baseline-to-vllm-en.svg',
-          imageCaption: 'RTX 4090에서 7B 모델 속도 최적화: 기본 Ollama 120 tok/sec, 디버그 로깅 비활성화 후 132 tok/sec, GPU 메모리 95% 조정 후 150 tok/sec, vLLM 전환 후 300 tok/sec — 누적 2.5배 향상.',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '흔한 속도 최적화 실수',
-          items: [
-            '**GPU 메모리를 100%로 설정.** 메모리 부족 충돌 위험이 있습니다. 안전한 최대값은 90~95%입니다.',
-            '**속도를 위해 배치 크기 낮추기.** 배치 크기는 단일 요청 지연 시간에 영향을 주지 않습니다. 처리량에만 도움이 됩니다.',
-            '**속도를 위해 과도한 양자화.** Q4는 FP16과 속도가 거의 동일합니다. 속도가 아닌 VRAM을 위해 양자화하십시오.',
-            '**배포 도중 추론 엔진 변경.** Ollama → vLLM → llama.cpp 전환은 버그를 유발합니다. 하나를 선택하여 최적화하십시오.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '자주 묻는 질문',
-          faqs: [
-            {
-              q: '로컬 LLM 추론 속도를 높이는 가장 효과적인 단일 방법은 무엇입니까?',
-              a: '동시 요청 처리를 위해 Ollama에서 vLLM으로 전환하면 가장 큰 단일 속도 향상을 얻을 수 있습니다 — 배치 처리 시 5~10배 처리량 향상. 단일 요청의 경우, GPU 메모리 활용률을 70%에서 90~95%로 높이면 15~20% 속도 향상이 가능합니다. 디버그 로깅 비활성화로 추가 10%를 얻을 수 있습니다.',
-            },
-            {
-              q: '배치 처리가 단일 요청 지연 시간을 개선합니까?',
-              a: '아닙니다 — 배치 크기는 처리량(모든 요청에 걸친 초당 총 토큰 수)에 영향을 미치며 단일 요청 지연 시간에는 영향을 주지 않습니다. 한 요청의 지연 시간을 줄이려면 GPU 메모리 활용률을 최적화하고 더 빠른 엔진(vLLM 또는 llama.cpp)을 사용하십시오. 배치 크기가 클수록 요청당 대기 시간이 늘어납니다.',
-            },
-            {
-              q: 'vLLM은 Ollama보다 얼마나 빠릅니까?',
-              a: '단일 요청의 경우 vLLM과 Ollama는 비슷한 성능을 보입니다(RTX 4090에서 7B 모델로 약 120~150 tok/sec). 동시 요청의 경우 vLLM은 연속 배치 처리와 PagedAttention 덕분에 5~10배 빠릅니다. 개인/단일 사용자 환경에는 Ollama를, 다수의 사용자에게 서비스하는 API에는 vLLM으로 전환하십시오.',
-            },
-            {
-              q: '양자화가 추론 속도를 높입니까?',
-              a: '양자화의 주요 이점은 속도가 아닌 VRAM 절감입니다. 최신 NVIDIA GPU(RTX 40 시리즈)에서 Q4와 Q5는 FP16과 동일한 속도로 실행됩니다. 간접적인 속도 이점: 더 작은 Q4 모델은 디스크에서 더 빠르게 로드되며 동일한 VRAM 내에서 약간 더 큰 배치 크기를 허용할 수 있습니다.',
-            },
-            {
-              q: '최대 속도를 위해 GPU 메모리 활용률을 어떻게 설정해야 합니까?',
-              a: 'vLLM에서 GPU 메모리 활용률을 90~95%로 설정하십시오(`--gpu-memory-utilization 0.92`). 이렇게 하면 엔진이 KV 캐시를 위해 더 많은 메모리를 미리 할당하여 처리량이 향상됩니다. 100%는 피하십시오 — 생성이 예측을 초과할 때 OOM 충돌이 발생합니다. 5~10%의 안전 마진은 필수입니다.',
-            },
-            {
-              q: '첫 번째 프롬프트 이후 로컬 LLM이 왜 느려집니까?',
-              a: '첫 번째 프롬프트는 모델을 VRAM에 로드합니다(콜드 스타트). 이 과정이 10~30초 걸릴 수 있습니다. 이후 프롬프트는 전속력으로 실행됩니다. 세션 사이에 서버를 재시작하지 마십시오. Ollama의 경우 비활성 후 모델 언로딩을 방지하려면 OLLAMA_KEEP_ALIVE=24h를 설정하십시오.',
-            },
-            {
-              q: 'CPU 전용 추론을 의미 있게 가속할 수 있습니까?',
-              a: '제한적인 향상이 가능합니다: llama.cpp에서 -t 플래그로 스레드 수를 물리적 코어 수(논리적 코어 수 아님)로 설정하고, AVX2/AVX-512 명령어 세트를 활성화하며, Q4_K_M 양자화를 사용하십시오. 최신 i9에서 현실적인 상한선은 8~12 tok/sec입니다. 대화형 채팅에서 허용 가능한 지연 시간을 달성하려면 GPU 하드웨어가 유일한 방법입니다.',
-            },
-            {
-              q: '컨텍스트 길이가 추론 속도에 어떤 영향을 미칩니까?',
-              a: '어텐션 메커니즘이 컨텍스트 길이에 대해 이차적으로 확장되기 때문에 컨텍스트 창이 길수록 추론이 느려집니다. 4K 컨텍스트 프롬프트는 1K 프롬프트보다 약 4배 더 느리게 처리됩니다. 시스템 프롬프트는 500 토큰 미만으로 유지하고 속도를 유지하려면 긴 대화에 컨텍스트 요약을 사용하십시오.',
-            },
-            {
-              q: 'PagedAttention이란 무엇이며 왜 vLLM의 속도를 높입니까?',
-              a: 'PagedAttention은 vLLM의 KV 캐시 관리 시스템입니다. 요청당 고정된 메모리 블록을 미리 할당하는 대신 OS의 가상 메모리처럼 메모리를 동적으로 페이징합니다. 이를 통해 VRAM 단편화를 제거하고 더 많은 동시 요청을 허용하며 GPU 활용률을 약 55%(기본)에서 90% 이상으로 향상시킵니다.',
-            },
-            {
-              q: 'GGUF와 safetensors 모델 형식 간에 속도 차이가 있습니까?',
-              a: '있습니다. GGUF(llama.cpp 및 Ollama에서 사용)는 내장 양자화를 통한 CPU/소비자용 GPU 추론에 최적화되어 있습니다. Safetensors(vLLM 및 HuggingFace에서 사용)는 전정밀도 GPU 추론에 더 빠릅니다. FP16을 실행하는 RTX 40 시리즈 GPU에서 safetensors + vLLM은 일반적으로 GGUF + Ollama보다 10~20% 더 빠릅니다.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '관련 읽을거리',
-          items: [
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- 엔진 비교.',
-            '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- 하드웨어 튜닝.',
-            '[멀티 GPU 로컬 LLM](/ko/local-llms/multi-gpu-local-llms) -- 확장 기법.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '출처',
-          items: [
-            'vLLM Optimization Guide -- docs.vllm.ai/en/dev_guide/performance_tuning.html',
-            'Ollama Performance Tips -- github.com/ollama/ollama/blob/main/docs/troubleshooting.md',
-          ],
-        },
+      {
+        "label": "¿La cuantización acelera la inferencia?",
+        "anchor": "#quantization-speed"
       },
-    schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: '로컬 LLM 속도를 두 배로 높이는 방법: 최적화 가이드 2026',
-        description: '2026년 로컬 LLM 추론 속도를 2~3배 향상시키는 방법: GPU 튜닝, 배치 크기, 양자화. 벤치마크 포함 프로덕션 최적화 기법.',
-        url: 'https://www.promptquorum.com/local-llms/double-local-llm-speed',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'ko',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: '로컬 LLM 추론 최적화' },
-          { '@type': 'Thing', name: 'GPU 메모리 활용률' },
-          { '@type': 'Thing', name: 'vLLM PagedAttention' },
-          { '@type': 'Thing', name: 'GGUF 양자화' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'vLLM' },
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+      {
+        "label": "¿Qué es la decodificación especulativa?",
+        "anchor": "#speculative-decoding"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '로컬 LLM 추론 속도를 두 배로 높이는 방법',
-        description: 'GPU 튜닝, vLLM, 배치 크기 최적화, 양자화를 사용하여 로컬 LLM 추론에서 2~3배 속도 향상을 달성하는 단계별 가이드.',
-        inLanguage: 'ko',
-        totalTime: 'PT30M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: '디버그 로깅 비활성화', text: '추론 엔진에서 상세/디버그 로깅을 끕니다. Ollama에서: OLLAMA_DEBUG=0 설정. vLLM에서: --log-level debug 플래그 제거. 향상: 약 10% 속도 향상.' },
-          { '@type': 'HowToStep', position: 2, name: 'GPU 메모리 활용률 증가', text: 'vLLM에서 --gpu-memory-utilization 0.92를 설정하거나 Ollama에서 OLLAMA_GPU_THRESHOLD=0.95를 설정합니다. 이렇게 하면 KV 캐시를 위해 더 많은 VRAM이 미리 할당됩니다. 향상: 15~20% 처리량 향상.' },
-          { '@type': 'HowToStep', position: 3, name: '처리량을 위한 배치 크기 최적화', text: '배치 작업의 경우 배치 크기를 1에서 8~32로 늘립니다. 단일 요청은 배치 1로 유지합니다. vLLM에서 --max-num-seqs 32를 설정합니다. 향상: 동시 작업에서 2~4배 처리량.' },
-          { '@type': 'HowToStep', position: 4, name: '프로덕션 API에 vLLM으로 전환', text: '여러 동시 사용자에게 서비스하는 API의 Ollama를 vLLM으로 교체합니다. 설치: pip install vllm. 시작: vllm serve <model> --port 8000. 향상: 동시 요청에서 5~10배 처리량.' },
-          { '@type': 'HowToStep', position: 5, name: 'Q5_K_M 양자화 사용', text: '7B~13B 모델에 Q5_K_M GGUF 형식을 사용합니다. VRAM을 50~60% 줄이면서 품질 손실은 1% 미만입니다. 동일한 VRAM 예산 내에서 더 큰 배치 크기를 허용하여 간접적으로 처리량을 향상시킵니다.' },
-        ],
+      {
+        "label": "¿Cómo medir un cambio?",
+        "anchor": "#practical-gains"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ko',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '로컬 LLM 추론 속도를 높이는 가장 효과적인 단일 방법은 무엇입니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '동시 요청 처리를 위해 Ollama에서 vLLM으로 전환하면 가장 큰 단일 속도 향상을 얻을 수 있습니다 — 배치 처리 시 5~10배 처리량 향상. 단일 요청의 경우, GPU 메모리 활용률을 70%에서 90~95%로 높이면 15~20% 속도 향상이 가능합니다. 디버그 로깅 비활성화로 추가 10%를 얻을 수 있습니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: '배치 처리가 단일 요청 지연 시간을 개선합니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '아닙니다 — 배치 크기는 처리량에 영향을 미치며 단일 요청 지연 시간에는 영향을 주지 않습니다. 한 요청의 지연 시간을 줄이려면 GPU 메모리 활용률을 최적화하고 더 빠른 엔진(vLLM 또는 llama.cpp)을 사용하십시오. 배치 크기가 클수록 요청당 대기 시간이 늘어납니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'vLLM은 Ollama보다 얼마나 빠릅니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '단일 요청의 경우 vLLM과 Ollama는 비슷한 성능을 보입니다(RTX 4090에서 7B 모델로 약 120~150 tok/sec). 동시 요청의 경우 vLLM은 연속 배치 처리와 PagedAttention 덕분에 5~10배 빠릅니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: '양자화가 추론 속도를 높입니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '양자화의 주요 이점은 속도가 아닌 VRAM 절감입니다. 최신 NVIDIA GPU(RTX 40 시리즈)에서 Q4와 Q5는 FP16과 동일한 속도로 실행됩니다. 간접적인 속도 이점: 더 작은 Q4 모델은 디스크에서 더 빠르게 로드되며 동일한 VRAM 내에서 약간 더 큰 배치 크기를 허용할 수 있습니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: '최대 속도를 위해 GPU 메모리 활용률을 어떻게 설정해야 합니까?',
-            acceptedAnswer: { '@type': 'Answer', text: 'vLLM에서 GPU 메모리 활용률을 90~95%로 설정하십시오(--gpu-memory-utilization 0.92). 이렇게 하면 엔진이 KV 캐시를 위해 더 많은 메모리를 미리 할당하여 처리량이 향상됩니다. 100%는 피하십시오 — OOM 충돌이 발생합니다. 5~10%의 안전 마진은 필수입니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: '첫 번째 프롬프트 이후 로컬 LLM이 왜 느려집니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '첫 번째 프롬프트는 모델을 VRAM에 로드합니다(콜드 스타트). 이 과정이 10~30초 걸릴 수 있습니다. 이후 프롬프트는 전속력으로 실행됩니다. 세션 사이에 서버를 재시작하지 마십시오. Ollama의 경우 비활성 후 모델 언로딩을 방지하려면 OLLAMA_KEEP_ALIVE=24h를 설정하십시오.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'CPU 전용 추론을 의미 있게 가속할 수 있습니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '제한적인 향상이 가능합니다: llama.cpp에서 스레드 수를 물리적 코어 수로 설정하고, AVX2/AVX-512 명령어 세트를 활성화하며, Q4_K_M 양자화를 사용하십시오. 최신 i9에서 현실적인 상한선은 8~12 tok/sec입니다. 대화형 채팅에서 허용 가능한 지연 시간을 달성하려면 GPU 하드웨어가 유일한 방법입니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: '컨텍스트 길이가 추론 속도에 어떤 영향을 미칩니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '어텐션 메커니즘이 컨텍스트 길이에 대해 이차적으로 확장되기 때문에 컨텍스트 창이 길수록 추론이 느려집니다. 4K 컨텍스트 프롬프트는 1K 프롬프트보다 약 4배 더 느리게 처리됩니다. 시스템 프롬프트는 500 토큰 미만으로 유지하고 속도를 유지하려면 긴 대화에 컨텍스트 요약을 사용하십시오.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'PagedAttention이란 무엇이며 왜 vLLM의 속도를 높입니까?',
-            acceptedAnswer: { '@type': 'Answer', text: 'PagedAttention은 vLLM의 KV 캐시 관리 시스템으로 OS의 가상 메모리처럼 메모리를 동적으로 페이징합니다. 이를 통해 VRAM 단편화를 제거하고 더 많은 동시 요청을 허용하며 GPU 활용률을 약 55%(기본)에서 90% 이상으로 향상시킵니다.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'GGUF와 safetensors 모델 형식 간에 속도 차이가 있습니까?',
-            acceptedAnswer: { '@type': 'Answer', text: '있습니다. GGUF는 내장 양자화를 통한 CPU/소비자용 GPU 추론에 최적화되어 있습니다. Safetensors는 전정밀도 GPU 추론에 더 빠릅니다. FP16을 실행하는 RTX 40 시리즈 GPU에서 safetensors + vLLM은 일반적으로 GGUF + Ollama보다 10~20% 더 빠릅니다.' },
-          },
-        ],
+      {
+        "label": "Errores comunes",
+        "anchor": "#common-mistakes"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: '최고의 로컬 LLM 속도 최적화 기법',
-        numberOfItems: 5,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'GPU 메모리 활용률 90~95%', description: '기본 70~80%에서 90~95%로 늘려 15~20% 속도 향상.' },
-          { '@type': 'ListItem', position: 2, name: '추론 엔진 (vLLM)', description: 'Ollama에서 vLLM으로 전환하여 동시 요청에서 5~10배 처리량 향상.' },
-          { '@type': 'ListItem', position: 3, name: '배치 크기 최적화', description: '처리량 집약적 작업에서 배치 크기 32 이상 사용.' },
-          { '@type': 'ListItem', position: 4, name: 'Q5_K_M 양자화', description: 'RTX 40 시리즈 GPU에서 속도 손실 없이 VRAM 절감.' },
-          { '@type': 'ListItem', position: 5, name: '디버그 로깅 비활성화', description: '디버그/상세 로깅을 끄면 약 10% 속도 향상.' },
-        ],
+      {
+        "label": "Preguntas frecuentes",
+        "anchor": "#faq"
       },
-    },
-  };
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Un LLM local va más rápido cuando todo el modelo está en la GPU, el contexto y la caché KV caben en memoria y el motor y los ajustes de batch encajan con la carga; mide los tokens por segundo antes y después de cada cambio."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Si un modelo local se siente lento, revisa primero dónde se ejecuta: un modelo que se desborda de la GPU a la memoria del sistema suele ser mucho más lento. Después, los ajustes útiles dependen de si chateas solo o atiendes a varias personas a la vez. Cambia un solo ajuste cada vez y compara los tokens por segundo."
+          }
+        ],
+        "items": [
+          "**Revisa primero la descarga a GPU.** `ollama ps` muestra una columna Processor, como `100% GPU` o un reparto CPU/GPU ([FAQ de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**Mantén el contexto tan pequeño como permita la tarea.** Ollama usa por defecto un contexto de 4096 tokens; un contexto mayor necesita más memoria.",
+          "**Flash Attention y la cuantización de la caché KV ahorran memoria,** lo que puede mantener el modelo o el contexto en la GPU. Ollama describe `q8_0` como cerca de la mitad de la memoria de `f16`.",
+          "**El batching aumenta el rendimiento total, no la velocidad de una solicitud aislada.** Importa cuando varias solicitudes se ejecutan a la vez.",
+          "**La decodificación especulativa** de llama.cpp combina un modelo grande con uno pequeño de borrador; la documentación de llama.cpp no da una cifra de aceleración.",
+          "**Mide tu propia mejora** con `ollama run <modelo> --verbose` o `llama-bench`; las cifras de otras máquinas no se trasladan."
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "¿Está todo el modelo en la GPU?",
+        "content": [
+          "**Lo primero es comprobar que el modelo cabe en la memoria de la GPU, porque un modelo repartido entre GPU y CPU avanza al ritmo de la parte más lenta.** En Ollama, `ollama ps` muestra el procesador de cada modelo cargado: `100% GPU`, `100% CPU` o un reparto como `48%/52% CPU/GPU` ([FAQ de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "Si el modelo está repartido, usa un modelo más pequeño, una cuantización menor, un contexto más corto o una caché KV cuantizada (secciones siguientes). En llama.cpp, `-ngl` fija cuántas capas van a la VRAM y acepta un número, `auto` o `all`.",
+          "En vLLM, `--gpu-memory-utilization` fija la fracción de memoria de la GPU que el motor puede usar para pesos, activaciones y caché KV. El valor por defecto depende de la plataforma y la versión: la página de optimización actual de vLLM indica 1.0 en CUDA y ROCm con la caché KV extensible y 0.92 en otros casos; lee la página de tu versión antes de copiar un valor. Deja margen si otros programas usan la misma GPU."
+        ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "¿Qué ajustes de batch y paralelismo importan?",
+        "content": [
+          "**Los ajustes de batch y paralelismo determinan cuántas solicitudes se atienden juntas: elevan el rendimiento total para varios usuarios, pero no hacen que una solicitud aislada termine antes.** Para una sola persona en chat, los valores por defecto suelen ser el mejor punto de partida.",
+          "La tabla recoge los valores por defecto y las recomendaciones documentados por cada proyecto (documentación leída el 2026-12-11). vLLM recomienda valores menores de `max_num_batched_tokens` para mejor latencia entre tokens y mayores para el tiempo hasta el primer token y el rendimiento; para rendimiento en GPU grandes menciona valores superiores a 8192."
+        ],
+        "columns": [
+          "Ajuste",
+          "Motor",
+          "Valor o consejo"
+        ],
+        "rows": [
+          {
+            "Ajuste": "`-b` / `-ub`",
+            "Motor": "servidor llama.cpp",
+            "Valor o consejo": "2048 / 512"
+          },
+          {
+            "Ajuste": "`-np` (slots del servidor)",
+            "Motor": "servidor llama.cpp",
+            "Valor o consejo": "auto (-1)"
+          },
+          {
+            "Ajuste": "`-cb` batching continuo",
+            "Motor": "servidor llama.cpp",
+            "Valor o consejo": "activado"
+          },
+          {
+            "Ajuste": "`OLLAMA_NUM_PARALLEL`",
+            "Motor": "Ollama",
+            "Valor o consejo": "1 en la mayoría de backends"
+          },
+          {
+            "Ajuste": "`OLLAMA_MAX_QUEUE`",
+            "Motor": "Ollama",
+            "Valor o consejo": "512 solicitudes en cola"
+          },
+          {
+            "Ajuste": "`max_num_batched_tokens`",
+            "Motor": "vLLM",
+            "Valor o consejo": "más de 8192 para rendimiento"
+          }
+        ]
+      },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "¿Qué motor encaja con tu carga?",
+        "content": [
+          "**Elige el motor según la carga y después ajústalo; ningún motor es el más rápido en todos los casos.** La comparación solo describe lo que documenta cada proyecto y no es un ranking de velocidad."
+        ],
+        "items": [
+          "**vLLM:** pensado para atender muchas solicitudes; su documentación describe el prefill por fragmentos (activado por defecto cuando es posible) y su artículo sobre PagedAttention describe una caché KV gestionada por páginas ([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). Uso típico: una API compartida en un servidor con GPU.",
+          "**llama.cpp:** ejecuta modelos GGUF en CPU, GPU o ambos y expone más opciones (`-ngl`, `-fa`, `-ctk`, `-ctv`, `-md`). Uso típico: una persona que quiere controlar cada ajuste.",
+          "**Ollama:** ofrece una CLI sencilla y una API local para ejecutar modelos; sus ajustes de servidor son variables de entorno como `OLLAMA_FLASH_ATTENTION` y `OLLAMA_NUM_PARALLEL`. Uso típico: instalaciones personales y apps locales.",
+          "Cambiar de motor modifica los formatos de modelo (GGUF o safetensors) y las opciones; prueba con tu propio modelo antes de decidir. Consulta [Text-Generation-WebUI vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)."
+        ]
+      },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "¿Ayudan Flash Attention y la cuantización de la caché KV?",
+        "content": [
+          "**Ambas ahorran sobre todo memoria, lo que solo acelera si así el modelo y el contexto permanecen en la GPU.** Ollama usa Flash Attention automáticamente cuando el backend y los dispositivos lo admiten, y `OLLAMA_FLASH_ATTENTION=1` lo fuerza ([FAQ de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "`OLLAMA_KV_CACHE_TYPE` cuantiza la caché KV cuando Flash Attention está activo y se aplica a todos los modelos. El valor por defecto es `f16`. Ollama describe `q8_0` como cerca de la mitad de la memoria de `f16` con una pérdida de precisión muy pequeña, y `q4_0` como cerca de un cuarto con una pérdida de pequeña a media que puede notarse más con contextos grandes. Los modelos con un GQA alto, como Qwen2, pueden verse más afectados.",
+          "En llama.cpp, `-fa` acepta `on`, `off` o `auto` (por defecto `auto`), y `-ctk` / `-ctv` fijan los tipos de la caché K y V (por defecto `f16`) ([README del servidor de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)). `llama-server --help` muestra los tipos que acepta tu compilación."
+        ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "¿La cuantización acelera la inferencia?",
+        "content": [
+          "**La cuantización reduce sobre todo la memoria que necesita el modelo; que además suba los tokens por segundo depende del hardware, así que mídelo.** Un archivo más pequeño supone menos datos que cargar y más espacio para contexto y caché KV.",
+          "No supongas que Q4 y Q5 van igual de rápido que FP16 ni que siempre son más rápidos: ninguna fuente primaria de esta página respalda una regla general. Compara dos cuantizaciones del mismo modelo con `llama-bench` en tu máquina. Contexto: [Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained)."
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "¿Qué es la decodificación especulativa?",
+        "content": [
+          "**En la decodificación especulativa, un modelo pequeño de borrador propone tokens que el modelo grande verifica, lo que puede acelerar la generación cuando los borradores suelen acertar.** La documentación de llama.cpp califica la aceleración de sustancial en ese caso, pero no da una cifra ([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)).",
+          "llama.cpp admite modelos de borrador (`-md`), borradores específicos de un modelo y modos sin borrador (n-gram). La misma página recomienda `ngram-simple` para reescribir código fuente y `ngram-mod` para iterar sobre texto, modelos de razonamiento y resúmenes. Con un muestreo distinto del voraz, la salida puede diferir entre implementaciones y dispositivos.",
+          "Los nombres de las opciones han cambiado entre versiones (el antiguo `--draft-max` se eliminó en la documentación actual); ejecuta `llama-server --help` para tu versión."
+        ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
+      },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "¿Cómo medir si un cambio ayudó?",
+        "content": [
+          "**Cambia un ajuste cada vez y compara los tokens por segundo con el mismo prompt, modelo y longitud de contexto.** Los resultados de otras máquinas, incluidas las tablas de benchmarks en internet, no se trasladan a tu hardware."
+        ],
+        "numberedItems": [
+          "Cierra otros programas que usen mucho la GPU y anota la versión del motor.",
+          "Ejecuta la línea base tres veces con el mismo prompt y anota la velocidad de evaluación.",
+          "Cambia un ajuste, mide otras tres veces y compara.",
+          "Conserva el cambio solo si la mejora supera la variación entre ejecuciones y la calidad de la salida es aceptable."
+        ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes al optimizar la velocidad",
+        "items": [
+          "**Ajustar antes de revisar la descarga a GPU.** Un modelo repartido entre GPU y CPU es la causa habitual de una salida lenta; ejecuta primero `ollama ps`.",
+          "**Poner la utilización de memoria de la GPU al máximo en una GPU compartida.** Otros programas y la pantalla también necesitan memoria; vLLM sugiere valores menores de 1.0 para reservarla.",
+          "**Tratar el tamaño de batch como un ajuste de latencia.** El batching eleva el rendimiento total; una solicitud aislada no termina antes.",
+          "**Fiarse de cifras copiadas.** Las aceleraciones citadas para otro hardware, modelo o prompt rara vez se cumplen en tu máquina.",
+          "**Cambiar varios ajustes a la vez.** No sabrás cuál ayudó o perjudicó."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Cuál es la forma más eficaz de acelerar la inferencia de un LLM local?",
+            "a": "Comprueba primero que todo el modelo se ejecuta en la GPU (`ollama ps` en Ollama). Un modelo repartido entre GPU y CPU es la causa más común de una salida lenta. Después reduce el contexto, prueba Flash Attention y una caché KV cuantizada, y mide cada cambio con `ollama run <modelo> --verbose` o `llama-bench`."
+          },
+          {
+            "q": "¿El procesamiento por lotes mejora la latencia de una solicitud aislada?",
+            "a": "No. El batching aumenta el rendimiento total entre varias solicitudes. Para una sola solicitud, lotes mayores pueden alargar la espera. vLLM documenta que valores menores de `max_num_batched_tokens` dan mejor latencia entre tokens y valores mayores dan mejor tiempo hasta el primer token y más rendimiento."
+          },
+          {
+            "q": "¿Es vLLM más rápido que Ollama?",
+            "a": "Depende de la carga. vLLM documenta funciones para atender muchas solicitudes, como el prefill por fragmentos. Para una persona con una GPU de consumo, la diferencia puede ser pequeña o inversa, y esta página no tiene ninguna medición que diga lo contrario. Prueba tu modelo con ambos."
+          },
+          {
+            "q": "¿La cuantización acelera la inferencia?",
+            "a": "Su efecto principal es reducir la memoria. Que suban los tokens por segundo depende del hardware y del motor; compara dos cuantizaciones del mismo modelo con `llama-bench` en lugar de suponerlo."
+          },
+          {
+            "q": "¿Qué utilización de memoria de GPU debo fijar en vLLM?",
+            "a": "`--gpu-memory-utilization` fija la fracción de memoria de la GPU que vLLM puede usar. El valor por defecto depende de la plataforma y la versión; consulta la documentación de tu versión. Elige un valor menor de 1.0 si otros procesos usan la misma GPU."
+          },
+          {
+            "q": "¿Por qué mi LLM local es lento con el primer prompt?",
+            "a": "La primera solicitud carga el modelo en memoria. Ollama mantiene un modelo cargado 5 minutos por defecto; `OLLAMA_KEEP_ALIVE` lo cambia (un valor negativo lo mantiene cargado) y el parámetro de API `keep_alive` tiene prioridad."
+          },
+          {
+            "q": "¿Se puede acelerar la inferencia solo con CPU?",
+            "a": "Algo. En llama.cpp, `-t` fija los hilos de CPU para la generación; prueba valores cercanos al número de núcleos físicos. Un modelo más pequeño o una cuantización menor también ayuda. Para chat interactivo con modelos grandes suele hacer falta una GPU."
+          },
+          {
+            "q": "¿Cómo afecta la longitud del contexto a la velocidad?",
+            "a": "Un contexto mayor necesita más memoria y más trabajo por solicitud. Ollama usa 4096 tokens por defecto y `OLLAMA_CONTEXT_LENGTH` lo cambia. Usa solo el contexto que necesita la tarea; consulta [LLM locales de contexto largo](/es/local-llms/long-context-local-llms). La referencia de Modelfile de Ollama indica 2048 para `num_ctx`, así que las dos páginas de Ollama no coinciden; define `num_ctx` explícitamente si importa."
+          },
+          {
+            "q": "¿Qué es la decodificación especulativa?",
+            "a": "Un modelo pequeño de borrador propone tokens y el modelo grande los verifica. llama.cpp la admite con `-md` y modos n-gram sin borrador. Su documentación no da una cifra de aceleración, y el resultado depende de con qué frecuencia aciertan los borradores."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Comparación de motores.",
+          "[Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) -- Ajuste de hardware.",
+          "[LLM locales con varias GPU](/es/local-llms/multi-gpu-local-llms) -- Técnicas de escalado.",
+          "[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- Memoria y calidad.",
+          "[Solucionar errores de LLM local](/es/local-llms/troubleshooting-local-llm-setup) -- GPU no detectada, falta de memoria."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "Ollama. FAQ (Flash Attention, tipo de caché KV, keep-alive, solicitudes paralelas, longitud de contexto). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- leído el 2026-12-11.",
+          "llama.cpp. README del servidor (opciones y valores por defecto). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- leído el 2026-12-11.",
+          "llama.cpp. Decodificación especulativa. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- leído el 2026-12-11.",
+          "vLLM. Optimización y ajuste. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- leído el 2026-12-11.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "pt": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Hardware & Performance",
+    "title": "Como acelerar um LLM local: ajustes que mudam os tokens por segundo",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-pt.webp",
+    "seoTitle": "Acelerar um LLM local em 2026: Ollama, llama.cpp, vLLM",
+    "intro": "Um LLM local fica mais rápido quando o modelo inteiro cabe na GPU, o contexto não é maior que o necessário e o motor combina com o uso: chat para uma pessoa ou muitas requisições em paralelo. Este guia cobre os ajustes documentados por Ollama, llama.cpp e vLLM e como medir o seu próprio ganho. Ele não traz números de aceleração, porque o ganho depende do seu hardware, do modelo e do prompt.",
+    "metaDescription": "Acelere um LLM local: veja o offload na GPU, Flash Attention, cache KV quantizado, batching e decodificação especulativa. Opções de Ollama e llama.cpp.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**A velocidade de um LLM local depende principalmente de quatro coisas: o modelo inteiro na GPU, um contexto e um cache KV que caibam na memória, ajustes de batch adequados à carga e um motor feito para ela. Meça os tokens por segundo antes e depois de cada mudança.**",
+    "audience": "Engenheiros implantando LLMs locais em ambientes de produção ou empresariais",
+    "readTime": "10 min de leitura",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "otimização de velocidade de LLM local",
+    "toc": [
+      {
+        "label": "Pontos principais",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "O modelo inteiro está na GPU?",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "Quais ajustes de batch importam?",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "Qual motor combina com a sua carga?",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Flash Attention e quantização do cache KV ajudam?",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "A quantização acelera a inferência?",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "O que é decodificação especulativa?",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "Como medir uma mudança?",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Perguntas frequentes",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Um LLM local roda mais rápido quando o modelo inteiro está na GPU, o contexto e o cache KV cabem na memória e o motor e os ajustes de batch combinam com a carga; meça os tokens por segundo antes e depois de cada mudança."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Se um modelo local parece lento, verifique primeiro onde ele roda: um modelo que transborda da GPU para a memória do sistema costuma ficar bem mais lento. Depois, os ajustes úteis dependem de você conversar sozinho ou atender várias pessoas ao mesmo tempo. Mude um ajuste por vez e compare os tokens por segundo."
+          }
+        ],
+        "items": [
+          "**Verifique primeiro o offload para a GPU.** `ollama ps` mostra uma coluna Processor, como `100% GPU` ou uma divisão CPU/GPU ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**Mantenha o contexto tão pequeno quanto a tarefa permitir.** O Ollama usa por padrão um contexto de 4096 tokens; um contexto maior exige mais memória.",
+          "**Flash Attention e a quantização do cache KV economizam memória,** o que pode manter modelo ou contexto na GPU. O Ollama descreve `q8_0` como cerca de metade da memória de `f16`.",
+          "**O batching aumenta o throughput total, não a velocidade de uma requisição isolada.** Ele importa quando várias requisições rodam ao mesmo tempo.",
+          "**A decodificação especulativa** do llama.cpp combina um modelo grande com um modelo rascunho pequeno; a documentação do llama.cpp não informa um número de aceleração.",
+          "**Meça o seu próprio ganho** com `ollama run <modelo> --verbose` ou `llama-bench`; números de outras máquinas não se transferem."
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "O modelo inteiro está na GPU?",
+        "content": [
+          "**A primeira verificação é se o modelo cabe na memória da GPU, porque um modelo dividido entre GPU e CPU anda no ritmo da parte mais lenta.** No Ollama, `ollama ps` lista o processador de cada modelo carregado: `100% GPU`, `100% CPU` ou uma divisão como `48%/52% CPU/GPU` ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "Se o modelo estiver dividido, use um modelo menor, uma quantização mais baixa, um contexto mais curto ou um cache KV quantizado (próximas seções). No llama.cpp, `-ngl` define quantas camadas vão para a VRAM e aceita um número, `auto` ou `all`.",
+          "No vLLM, `--gpu-memory-utilization` define a fração da memória da GPU que o motor pode usar para pesos, ativações e cache KV. O padrão depende da plataforma e da versão: a página de otimização atual do vLLM indica 1.0 em CUDA e ROCm com o cache KV extensível e 0.92 nos demais casos; leia a página da sua versão antes de copiar um valor. Deixe folga se outros programas usam a mesma GPU."
+        ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "Quais ajustes de batch e paralelismo importam?",
+        "content": [
+          "**Os ajustes de batch e paralelismo definem quantas requisições são atendidas juntas: aumentam o throughput total para vários usuários, mas não fazem uma requisição isolada terminar antes.** Para uma pessoa conversando sozinha, os padrões costumam ser o melhor ponto de partida.",
+          "A tabela traz os padrões e as orientações documentados por cada projeto (documentação lida em 2026-12-11). O vLLM recomenda valores menores de `max_num_batched_tokens` para melhor latência entre tokens e maiores para o tempo até o primeiro token e o throughput; para throughput em GPUs grandes, cita valores acima de 8192."
+        ],
+        "columns": [
+          "Ajuste",
+          "Motor",
+          "Padrão ou orientação"
+        ],
+        "rows": [
+          {
+            "Ajuste": "`-b` / `-ub`",
+            "Motor": "servidor llama.cpp",
+            "Padrão ou orientação": "2048 / 512"
+          },
+          {
+            "Ajuste": "`-np` (slots do servidor)",
+            "Motor": "servidor llama.cpp",
+            "Padrão ou orientação": "auto (-1)"
+          },
+          {
+            "Ajuste": "`-cb` batching contínuo",
+            "Motor": "servidor llama.cpp",
+            "Padrão ou orientação": "ativado"
+          },
+          {
+            "Ajuste": "`OLLAMA_NUM_PARALLEL`",
+            "Motor": "Ollama",
+            "Padrão ou orientação": "1 na maioria dos backends"
+          },
+          {
+            "Ajuste": "`OLLAMA_MAX_QUEUE`",
+            "Motor": "Ollama",
+            "Padrão ou orientação": "512 requisições na fila"
+          },
+          {
+            "Ajuste": "`max_num_batched_tokens`",
+            "Motor": "vLLM",
+            "Padrão ou orientação": "acima de 8192 para throughput"
+          }
+        ]
+      },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "Qual motor combina com a sua carga?",
+        "content": [
+          "**Escolha o motor pela carga e depois ajuste-o; nenhum motor é o mais rápido em todos os casos.** A comparação descreve apenas o que cada projeto documenta e não é um ranking de velocidade."
+        ],
+        "items": [
+          "**vLLM:** feito para atender muitas requisições; a documentação descreve o prefill em blocos (ativado por padrão quando possível) e o artigo do PagedAttention descreve um cache KV gerenciado por páginas ([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). Uso típico: uma API compartilhada em um servidor com GPU.",
+          "**llama.cpp:** executa modelos GGUF em CPU, GPU ou ambos e expõe mais opções (`-ngl`, `-fa`, `-ctk`, `-ctv`, `-md`). Uso típico: uma pessoa que quer controlar cada ajuste.",
+          "**Ollama:** oferece uma CLI simples e uma API local para executar modelos; seus ajustes de servidor são variáveis de ambiente como `OLLAMA_FLASH_ATTENTION` e `OLLAMA_NUM_PARALLEL`. Uso típico: instalações pessoais e apps locais.",
+          "Trocar de motor muda os formatos de modelo (GGUF ou safetensors) e as opções; teste com o seu próprio modelo antes de decidir. Veja [Text-Generation-WebUI vs vLLM vs llama.cpp](/pt/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)."
+        ]
+      },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Flash Attention e quantização do cache KV ajudam?",
+        "content": [
+          "**Ambos economizam principalmente memória, o que só acelera se com isso o modelo e o contexto permanecem na GPU.** O Ollama usa Flash Attention automaticamente quando o backend e os dispositivos o suportam, e `OLLAMA_FLASH_ATTENTION=1` o força ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "`OLLAMA_KV_CACHE_TYPE` quantiza o cache KV quando o Flash Attention está ativo e vale para todos os modelos. O padrão é `f16`. O Ollama descreve `q8_0` como cerca de metade da memória de `f16` com perda de precisão muito pequena, e `q4_0` como cerca de um quarto, com perda de pequena a média que pode aparecer mais em contextos grandes. Modelos com GQA alto, como o Qwen2, podem ser mais afetados.",
+          "No llama.cpp, `-fa` aceita `on`, `off` ou `auto` (padrão `auto`), e `-ctk` / `-ctv` definem os tipos do cache K e V (padrão `f16`) ([README do servidor do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)). `llama-server --help` mostra os tipos que o seu build aceita."
+        ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "A quantização acelera a inferência?",
+        "content": [
+          "**A quantização reduz principalmente a memória de que o modelo precisa; se ela também aumenta os tokens por segundo depende do hardware, então meça.** Um arquivo menor significa menos dados para carregar e mais espaço para contexto e cache KV.",
+          "Não presuma que Q4 e Q5 rodam tão rápido quanto FP16 nem que são sempre mais rápidos: nenhuma fonte primária desta página sustenta uma regra geral. Compare duas quantizações do mesmo modelo com `llama-bench` na sua máquina. Contexto: [Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained)."
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "O que é decodificação especulativa?",
+        "content": [
+          "**Na decodificação especulativa, um modelo rascunho pequeno propõe tokens que o modelo grande verifica, o que pode acelerar a geração quando os rascunhos costumam estar certos.** A documentação do llama.cpp descreve a aceleração como substancial nesse caso, sem informar um número ([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)).",
+          "O llama.cpp suporta modelos rascunho (`-md`), rascunhos específicos de um modelo e modos sem rascunho (n-gram). A mesma página recomenda `ngram-simple` para reescrever código-fonte e `ngram-mod` para iterar sobre texto, modelos de raciocínio e resumos. Com amostragem diferente da gananciosa, a saída pode variar entre implementações e dispositivos.",
+          "Os nomes das opções mudaram entre versões (o antigo `--draft-max` foi removido na documentação atual); execute `llama-server --help` para a sua versão."
+        ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
+      },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "Como medir se uma mudança ajudou?",
+        "content": [
+          "**Mude um ajuste por vez e compare os tokens por segundo com o mesmo prompt, modelo e tamanho de contexto.** Resultados de outras máquinas, inclusive tabelas de benchmark na internet, não se transferem para o seu hardware."
+        ],
+        "numberedItems": [
+          "Feche outros programas pesados de GPU e anote a versão do motor.",
+          "Execute a linha de base três vezes com o mesmo prompt e anote a taxa de avaliação.",
+          "Mude um ajuste, meça mais três vezes e compare.",
+          "Mantenha a mudança só se o ganho for maior que a variação entre execuções e a qualidade da saída for aceitável."
+        ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns ao otimizar a velocidade",
+        "items": [
+          "**Ajustar antes de verificar o offload.** Um modelo dividido entre GPU e CPU é a causa habitual de saída lenta; rode `ollama ps` primeiro.",
+          "**Colocar a utilização de memória da GPU no máximo em uma GPU compartilhada.** Outros programas e a tela também precisam de memória; o vLLM sugere valores abaixo de 1.0 para reservá-la.",
+          "**Tratar o tamanho do batch como ajuste de latência.** O batching aumenta o throughput total; uma requisição isolada não termina antes.",
+          "**Confiar em números copiados.** Acelerações citadas para outro hardware, modelo ou prompt raramente se repetem na sua máquina.",
+          "**Mudar vários ajustes ao mesmo tempo.** Você não saberá qual ajudou ou atrapalhou."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "Qual é a forma mais eficaz de acelerar a inferência de um LLM local?",
+            "a": "Verifique primeiro se o modelo inteiro roda na GPU (`ollama ps` no Ollama). Um modelo dividido entre GPU e CPU é a causa mais comum de saída lenta. Depois reduza o contexto, teste Flash Attention e um cache KV quantizado e meça cada mudança com `ollama run <modelo> --verbose` ou `llama-bench`."
+          },
+          {
+            "q": "O processamento em lote melhora a latência de uma requisição isolada?",
+            "a": "Não. O batching aumenta o throughput total entre várias requisições. Para uma única requisição, lotes maiores podem aumentar a espera. O vLLM documenta que valores menores de `max_num_batched_tokens` dão melhor latência entre tokens e valores maiores dão melhor tempo até o primeiro token e mais throughput."
+          },
+          {
+            "q": "O vLLM é mais rápido que o Ollama?",
+            "a": "Depende da carga. O vLLM documenta recursos para atender muitas requisições, como o prefill em blocos. Para uma pessoa com uma GPU de consumo, a diferença pode ser pequena ou inversa, e esta página não tem medição que diga o contrário. Teste o seu modelo com os dois."
+          },
+          {
+            "q": "A quantização acelera a inferência?",
+            "a": "Seu efeito principal é menor uso de memória. Se os tokens por segundo sobem depende do hardware e do motor; compare duas quantizações do mesmo modelo com `llama-bench` em vez de presumir."
+          },
+          {
+            "q": "Qual utilização de memória da GPU devo definir no vLLM?",
+            "a": "`--gpu-memory-utilization` define a fração da memória da GPU que o vLLM pode usar. O padrão depende da plataforma e da versão; consulte a documentação da sua versão. Escolha um valor abaixo de 1.0 se outros processos usam a mesma GPU."
+          },
+          {
+            "q": "Por que meu LLM local é lento no primeiro prompt?",
+            "a": "A primeira requisição carrega o modelo na memória. O Ollama mantém um modelo carregado por 5 minutos por padrão; `OLLAMA_KEEP_ALIVE` muda isso (um valor negativo o mantém carregado) e o parâmetro de API `keep_alive` tem prioridade."
+          },
+          {
+            "q": "A inferência somente em CPU pode ser acelerada?",
+            "a": "Um pouco. No llama.cpp, `-t` define as threads de CPU para a geração; teste valores próximos ao número de núcleos físicos. Um modelo menor ou uma quantização mais baixa também ajuda. Para chat interativo com modelos maiores, geralmente é preciso uma GPU."
+          },
+          {
+            "q": "Como o tamanho do contexto afeta a velocidade?",
+            "a": "Um contexto maior exige mais memória e mais trabalho por requisição. O Ollama usa 4096 tokens por padrão e `OLLAMA_CONTEXT_LENGTH` o altera. Use só o contexto de que a tarefa precisa; veja [LLMs locais de contexto longo](/pt/local-llms/long-context-local-llms). A referência do Modelfile do Ollama lista 2048 para `num_ctx`, então as duas páginas do Ollama divergem; defina `num_ctx` explicitamente se isso importar."
+          },
+          {
+            "q": "O que é decodificação especulativa?",
+            "a": "Um modelo rascunho pequeno propõe tokens e o modelo grande os verifica. O llama.cpp a suporta com `-md` e modos n-gram sem rascunho. A documentação não informa número de aceleração, e o resultado depende de com que frequência os rascunhos acertam."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leitura relacionada",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/pt/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Comparação de motores.",
+          "[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) -- Ajuste de hardware.",
+          "[LLMs locais com várias GPUs](/pt/local-llms/multi-gpu-local-llms) -- Técnicas de escala.",
+          "[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) -- Memória e qualidade.",
+          "[Corrigir erros de LLM local](/pt/local-llms/troubleshooting-local-llm-setup) -- GPU não detectada, falta de memória."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "Ollama. FAQ (Flash Attention, tipo de cache KV, keep-alive, requisições paralelas, tamanho de contexto). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- lido em 2026-12-11.",
+          "llama.cpp. README do servidor (opções e padrões). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- lido em 2026-12-11.",
+          "llama.cpp. Decodificação especulativa. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- lido em 2026-12-11.",
+          "vLLM. Otimização e ajuste. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- lido em 2026-12-11.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "ja": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "ハードウェア＆パフォーマンス",
+    "title": "ローカルLLMを高速化する方法：トークン/秒を左右する設定",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-ja.webp",
+    "seoTitle": "ローカルLLM高速化 2026：Ollama・vLLM",
+    "intro": "ローカルLLMは、モデル全体がGPUに載り、コンテキストが必要以上に大きくなく、用途（1人のチャットか多数の並列リクエストか）に合うエンジンを使うと速くなります。このガイドでは、Ollama・llama.cpp・vLLMのドキュメントにある設定と、自分の環境での効果の測り方を説明します。効果はハードウェア・モデル・プロンプトで変わるため、高速化の数値は載せていません。",
+    "metaDescription": "ローカルLLMを高速化：GPUオフロードの確認、Flash Attention、KVキャッシュ量子化、バッチ設定、投機的デコード。Ollama・llama.cpp・vLLMの公式ドキュメント記載のオプション。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**ローカルLLMの速度は主に4点で決まります。モデル全体をGPUに載せること、メモリに収まるコンテキストとKVキャッシュ、負荷に合ったバッチ設定、そして用途に合うエンジンです。変更の前後でトークン/秒を測定してください。**",
+    "audience": "本番・企業環境でローカルLLMをデプロイするエンジニア",
+    "readTime": "10分で読める",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "ローカルLLM速度最適化",
+    "toc": [
+      {
+        "label": "重要ポイント",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "モデル全体がGPUに載っていますか",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "どのバッチ設定が重要ですか",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "負荷に合うエンジンはどれですか",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Flash AttentionとKVキャッシュ量子化は効きますか",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "量子化は推論を速くしますか",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "投機的デコードとは何ですか",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "変更の効果をどう測りますか",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "ローカルLLMは、モデル全体がGPUに載り、コンテキストとKVキャッシュがメモリに収まり、エンジンとバッチ設定が負荷に合っているときに速くなります。変更の前後でトークン/秒を測定してください。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "ローカルモデルが遅いと感じたら、まず動作場所を確認します。GPUからシステムメモリにあふれたモデルは、たいてい大きく遅くなります。その後は、1人で使うのか複数人で同時に使うのかで有効な設定が変わります。設定は1つずつ変更し、トークン/秒を比較してください。"
+          }
+        ],
+        "items": [
+          "**まずGPUオフロードを確認します。** `ollama ps` のProcessor列に `100% GPU` やCPU/GPUの割合が表示されます（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
+          "**コンテキストはタスクに必要な最小限にします。** Ollamaの既定は4096トークンで、大きくするとメモリが増えます。",
+          "**Flash AttentionとKVキャッシュ量子化はメモリを節約します。** その結果、モデルやコンテキストをGPUに保てる場合があります。Ollamaは `q8_0` を `f16` の約半分のメモリと説明しています。",
+          "**バッチ処理は全体のスループットを上げますが、1リクエストの速度は上げません。** 複数リクエストが同時に動く場合に有効です。",
+          "**投機的デコード**（llama.cpp）は大きなモデルと小さなドラフトモデルを組み合わせます。llama.cppのドキュメントに高速化の数値はありません。",
+          "**自分の環境で効果を測ります。** `ollama run <モデル> --verbose` か `llama-bench` を使います。他のマシンの数値は当てはまりません。"
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "モデル全体がGPUに載っていますか",
+        "content": [
+          "**最初に、モデルがGPUメモリに収まるかを確認します。GPUとCPUに分割されたモデルは、遅い側の速度で動くためです。** Ollamaでは `ollama ps` が読み込み済みモデルごとにProcessorを表示します。`100% GPU`、`100% CPU`、または `48%/52% CPU/GPU` のような分割です（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
+          "分割されている場合は、小さいモデル、低い量子化、短いコンテキスト、量子化したKVキャッシュを試します（次のセクション）。llama.cppでは `-ngl` でVRAMに置く層数を指定し、数値・`auto`・`all` を使えます。",
+          "vLLMでは `--gpu-memory-utilization` で、重み・活性化・KVキャッシュに使えるGPUメモリの割合を指定します。既定値はプラットフォームとバージョンで異なります。現在のvLLM最適化ページでは、CUDAとROCmで拡張可能なKVキャッシュ使用時に1.0、それ以外で0.92とされています。値をコピーする前に、お使いのバージョンのページを確認してください。同じGPUを他のプログラムが使う場合は余裕を残します。"
+        ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "どのバッチ・並列設定が重要ですか",
+        "content": [
+          "**バッチ・並列設定は、いくつのリクエストをまとめて処理するかを決めます。複数ユーザー向けの全体スループットは上がりますが、1リクエストが早く終わるわけではありません。** 1人でチャットする場合は、既定値から始めるのが通常は適切です。",
+          "表は各プロジェクトのドキュメントにある既定値と推奨です（2026-12-11 確認）。vLLMは、トークン間レイテンシを重視するなら `max_num_batched_tokens` を小さく、最初のトークンまでの時間とスループットを重視するなら大きくするよう案内し、大型GPUでのスループットには8192超の値を挙げています。"
+        ],
+        "columns": [
+          "設定",
+          "エンジン",
+          "既定値・目安"
+        ],
+        "rows": [
+          {
+            "設定": "`-b` / `-ub`",
+            "エンジン": "llama.cppサーバー",
+            "既定値・目安": "2048 / 512"
+          },
+          {
+            "設定": "`-np`（サーバースロット）",
+            "エンジン": "llama.cppサーバー",
+            "既定値・目安": "auto (-1)"
+          },
+          {
+            "設定": "`-cb` 連続バッチ処理",
+            "エンジン": "llama.cppサーバー",
+            "既定値・目安": "有効"
+          },
+          {
+            "設定": "`OLLAMA_NUM_PARALLEL`",
+            "エンジン": "Ollama",
+            "既定値・目安": "多くのバックエンドで1"
+          },
+          {
+            "設定": "`OLLAMA_MAX_QUEUE`",
+            "エンジン": "Ollama",
+            "既定値・目安": "待機512件"
+          },
+          {
+            "設定": "`max_num_batched_tokens`",
+            "エンジン": "vLLM",
+            "既定値・目安": "スループット重視は8192超"
+          }
+        ]
+      },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "負荷に合うエンジンはどれですか",
+        "content": [
+          "**エンジンは負荷で選び、そのうえで調整します。あらゆる場合に最速のエンジンはありません。** 以下は各プロジェクトが文書化している内容の説明で、速度ランキングではありません。"
+        ],
+        "items": [
+          "**vLLM：** 多数のリクエストを処理する用途向け。ドキュメントにはチャンク化プレフィル（可能な場合は既定で有効）、PagedAttention論文にはページ単位のKVキャッシュ管理の説明があります（[Kwon et al., 2023](https://arxiv.org/abs/2309.06180)）。典型的な用途：GPUサーバー上の共有API。",
+          "**llama.cpp：** GGUFモデルをCPU・GPU・両方で実行でき、オプションが最も豊富です（`-ngl`、`-fa`、`-ctk`、`-ctv`、`-md`）。典型的な用途：全設定を自分で制御したい個人。",
+          "**Ollama：** モデル実行用のシンプルなCLIとローカルAPIを提供します。サーバー設定は `OLLAMA_FLASH_ATTENTION`、`OLLAMA_NUM_PARALLEL` などの環境変数です。典型的な用途：個人の環境とローカルアプリ。",
+          "エンジンを変えるとモデル形式（GGUFかsafetensors）とオプションが変わるため、決める前に自分のモデルで試してください。[Text-Generation-WebUI vs vLLM vs llama.cpp](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) も参照してください。"
+        ]
+      },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Flash AttentionとKVキャッシュ量子化は効きますか",
+        "content": [
+          "**どちらも主にメモリを節約します。速度向上につながるのは、それでモデルとコンテキストがGPUに収まる場合だけです。** OllamaはバックエンドとデバイスがFlash Attentionに対応していれば自動で使い、`OLLAMA_FLASH_ATTENTION=1` で強制できます（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
+          "`OLLAMA_KV_CACHE_TYPE` はFlash Attentionが有効なときにKVキャッシュを量子化し、全モデルに適用されます。既定は `f16` です。Ollamaは `q8_0` を `f16` の約半分のメモリで精度低下はごく小さい、`q4_0` を約4分の1で精度低下は小〜中程度（大きなコンテキストで目立つ場合あり）と説明しています。GQA数が多いモデル（Qwen2など）は影響が大きい場合があります。",
+          "llama.cppでは `-fa` が `on`・`off`・`auto`（既定 `auto`）、`-ctk` / `-ctv` がK・Vキャッシュの型（既定 `f16`）を指定します（[llama.cppサーバーREADME](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)）。ビルドが受け付ける型は `llama-server --help` で確認します。"
+        ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "量子化は推論を速くしますか",
+        "content": [
+          "**量子化は主にモデルに必要なメモリを減らします。トークン/秒も上がるかはハードウェア次第なので、測定してください。** ファイルが小さいと読み込むデータが減り、コンテキストとKVキャッシュに使える余地が増えます。",
+          "Q4やQ5がFP16と同じ速度、または常に速いと決めつけないでください。このページの一次情報には一般則を裏付けるものがありません。同じモデルの2つの量子化を、自分のマシンで `llama-bench` により比較します。背景：[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)。"
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "投機的デコードとは何ですか",
+        "content": [
+          "**投機的デコードでは、小さなドラフトモデルがトークンを提案し、大きなターゲットモデルが検証します。ドラフトが当たることが多いと、生成が速くなる場合があります。** llama.cppのドキュメントはその場合の高速化を substantial（大きい）としていますが、数値は示していません（[speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)）。",
+          "llama.cppはドラフトモデル（`-md`）、モデル固有のドラフト、ドラフトモデル不要のn-gramモードに対応します。同ページは、ソースコードの書き換えには `ngram-simple`、テキストの反復・推論モデル・要約には `ngram-mod` を推奨しています。貪欲サンプリング以外では、実装やデバイスによって出力が異なる場合があります。",
+          "オプション名はバージョン間で変わっています（旧 `--draft-max` は現行ドキュメントで削除）。お使いのバージョンでは `llama-server --help` を確認してください。"
+        ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
+      },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "変更の効果をどう測りますか",
+        "content": [
+          "**設定は1つずつ変更し、同じプロンプト・モデル・コンテキスト長でトークン/秒を比較します。** 他のマシンの結果は、ネット上のベンチマーク表も含め、お使いのハードウェアには当てはまりません。"
+        ],
+        "numberedItems": [
+          "GPUを使う他のプログラムを閉じ、エンジンのバージョンを記録します。",
+          "同じプロンプトでベースラインを3回実行し、eval rateを記録します。",
+          "設定を1つ変えて3回測り直し、比較します。",
+          "効果が実行間のばらつきより大きく、出力品質が許容できる場合だけ変更を残します。"
+        ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "高速化でよくある間違い",
+        "items": [
+          "**オフロードを確認する前に調整する。** GPUとCPUに分割されたモデルが遅さの典型的な原因です。まず `ollama ps` を実行します。",
+          "**共有GPUでメモリ使用率を最大にする。** 他のプログラムや画面表示にもメモリが必要です。vLLMは確保のため1.0未満の値を挙げています。",
+          "**バッチサイズをレイテンシ設定と考える。** バッチ処理は全体のスループットを上げます。1リクエストが早く終わるわけではありません。",
+          "**コピーした数値を信じる。** 他のハードウェア・モデル・プロンプトの高速化率は、自分の環境ではまず再現しません。",
+          "**複数の設定を同時に変える。** どれが効いた（悪化させた）のか分かりません。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "ローカルLLMの推論を速くする最も効果的な方法は何ですか。",
+            "a": "まずモデル全体がGPUで動いているか確認します（Ollamaでは `ollama ps`）。GPUとCPUに分割されたモデルが、遅さの最も一般的な原因です。その後、コンテキストを減らし、Flash Attentionと量子化KVキャッシュを試し、各変更を `ollama run <モデル> --verbose` か `llama-bench` で測定します。"
+          },
+          {
+            "q": "バッチ処理は1リクエストのレイテンシを改善しますか。",
+            "a": "いいえ。バッチ処理は複数リクエスト全体のスループットを上げます。1リクエストでは、大きなバッチで待ち時間が増える場合があります。vLLMは、`max_num_batched_tokens` が小さいほどトークン間レイテンシが良く、大きいほど最初のトークンまでの時間とスループットが良いと文書化しています。"
+          },
+          {
+            "q": "vLLMはOllamaより速いですか。",
+            "a": "負荷によります。vLLMはチャンク化プレフィルなど、多数のリクエストを処理する機能を文書化しています。コンシューマーGPUで1人が使う場合、差は小さいか逆になることもあり、このページにはそれを覆す測定結果はありません。自分のモデルで両方を試してください。"
+          },
+          {
+            "q": "量子化は推論を速くしますか。",
+            "a": "主な効果はメモリ削減です。トークン/秒が上がるかはハードウェアとエンジン次第なので、想定せず、同じモデルの2つの量子化を `llama-bench` で比較してください。"
+          },
+          {
+            "q": "vLLMではGPUメモリ使用率をいくつにすべきですか。",
+            "a": "`--gpu-memory-utilization` はvLLMが使えるGPUメモリの割合です。既定値はプラットフォームとバージョンで異なるため、お使いのバージョンのドキュメントを確認してください。他のプロセスが同じGPUを使う場合は1.0未満にします。"
+          },
+          {
+            "q": "最初のプロンプトだけ遅いのはなぜですか。",
+            "a": "最初のリクエストでモデルをメモリに読み込むためです。Ollamaは既定でモデルを5分間読み込んだままにします。`OLLAMA_KEEP_ALIVE` で変更でき（負の値で常駐）、APIの `keep_alive` パラメータが優先されます。"
+          },
+          {
+            "q": "CPUのみの推論は速くできますか。",
+            "a": "多少は可能です。llama.cppでは `-t` で生成時のCPUスレッド数を指定します。物理コア数付近の値を試してください。小さいモデルや低い量子化も有効です。大きなモデルの対話的チャットには、通常GPUが必要です。"
+          },
+          {
+            "q": "コンテキスト長は速度にどう影響しますか。",
+            "a": "コンテキストが大きいと、リクエストごとにメモリと処理が増えます。Ollamaの既定は4096トークンで、`OLLAMA_CONTEXT_LENGTH` で変更できます。必要な分だけ使ってください。[長いコンテキストのローカルLLM](/ja/local-llms/long-context-local-llms)も参照してください。 OllamaのModelfileリファレンスでは `num_ctx` が2048と記載されており、Ollamaの2つのページが食い違っています。重要な場合は `num_ctx` を明示的に設定してください。"
+          },
+          {
+            "q": "投機的デコードとは何ですか。",
+            "a": "小さなドラフトモデルがトークンを提案し、大きなモデルが検証します。llama.cppは `-md` とドラフト不要のn-gramモードで対応しています。ドキュメントに高速化の数値はなく、結果はドラフトが当たる頻度に依存します。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- エンジン比較。",
+          "[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- ハードウェアの調整。",
+          "[マルチGPUのローカルLLM](/ja/local-llms/multi-gpu-local-llms) -- スケーリング手法。",
+          "[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) -- メモリと品質。",
+          "[ローカルLLMエラーの解決](/ja/local-llms/troubleshooting-local-llm-setup) -- GPU未検出、メモリ不足。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "出典",
+        "items": [
+          "Ollama. FAQ（Flash Attention、KVキャッシュ型、keep-alive、並列リクエスト、コンテキスト長）。[github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- 2026-12-11 確認。",
+          "llama.cpp. サーバーREADME（オプションと既定値）。[github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- 2026-12-11 確認。",
+          "llama.cpp. 投機的デコード。[github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- 2026-12-11 確認。",
+          "vLLM. 最適化とチューニング。[docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- 2026-12-11 確認。",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "zh": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "硬件与性能",
+    "title": "如何加速本地LLM：影响每秒token数的设置",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-zh.webp",
+    "seoTitle": "本地LLM加速指南 2026：Ollama、vLLM",
+    "intro": "当整个模型都在GPU上、上下文不超过实际需要、并且推理引擎与使用场景（单人聊天或大量并发请求）相匹配时，本地LLM会更快。本指南介绍Ollama、llama.cpp和vLLM文档中记载的设置，以及如何测量自己的提速效果。文中不给出任何提速数字，因为效果取决于你的硬件、模型和提示词。",
+    "metaDescription": "加速本地LLM：检查GPU卸载、Flash Attention、KV缓存量化、批处理设置、推测解码。Ollama、llama.cpp、vLLM文档中的参数。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**本地LLM的速度主要取决于四点：整个模型在GPU上、上下文和KV缓存能放进内存、批处理设置与负载匹配、引擎适合该负载。每次改动前后都要测量每秒token数。**",
+    "audience": "在生产或企业环境中部署本地LLM的工程师",
+    "readTime": "阅读约10分钟",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "本地LLM速度优化",
+    "toc": [
+      {
+        "label": "核心要点",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "整个模型都在GPU上吗？",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "哪些批处理设置重要？",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "哪种引擎适合你的负载？",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Flash Attention和KV缓存量化有帮助吗？",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "量化能加快推理吗？",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "什么是推测解码？",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "如何测量改动的效果？",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "#faq"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "当整个模型在GPU上、上下文和KV缓存能放进内存、引擎和批处理设置与负载匹配时，本地LLM运行更快；每次改动前后都要测量每秒token数。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "如果本地模型感觉很慢，先检查它在哪里运行：模型从GPU溢出到系统内存时，通常会慢很多。之后哪些设置有用，取决于你是自己聊天还是同时服务多人。每次只改一个设置，并比较每秒token数。"
+          }
+        ],
+        "items": [
+          "**先检查GPU卸载。** `ollama ps` 的Processor列会显示 `100% GPU` 或CPU/GPU的分配比例（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
+          "**上下文只设为任务所需的大小。** Ollama默认上下文为4096个token；上下文越大，占用内存越多。",
+          "**Flash Attention和KV缓存量化可节省内存，** 从而可能让模型或上下文留在GPU上。Ollama称 `q8_0` 约为 `f16` 一半的内存。",
+          "**批处理提高总吞吐量，而不是单个请求的速度。** 多个请求同时运行时才有意义。",
+          "**推测解码**（llama.cpp）把大模型与小的草稿模型配合使用；llama.cpp文档没有给出提速数字。",
+          "**测量你自己的提速效果：** 使用 `ollama run <模型> --verbose` 或 `llama-bench`；其他机器上的数字无法直接套用。"
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "整个模型都在GPU上吗？",
+        "content": [
+          "**首先检查模型能否放进GPU显存，因为被拆分到GPU和CPU的模型会按较慢一方的速度运行。** 在Ollama中，`ollama ps` 会列出每个已加载模型的处理器：`100% GPU`、`100% CPU`，或类似 `48%/52% CPU/GPU` 的拆分（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
+          "如果模型被拆分，可以改用更小的模型、更低的量化、更短的上下文或量化的KV缓存（见后续章节）。在llama.cpp中，`-ngl` 设置放入显存的层数，可取数字、`auto` 或 `all`。",
+          "在vLLM中，`--gpu-memory-utilization` 设置引擎可用于权重、激活和KV缓存的GPU显存比例。默认值因平台和版本而异：当前vLLM优化页面写明，CUDA和ROCm在使用可扩展KV缓存时为1.0，其他情况为0.92；复制数值前请阅读你所用版本的页面。如果其他程序也使用同一块GPU，请留出余量。"
+        ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "哪些批处理和并行设置重要？",
+        "content": [
+          "**批处理和并行设置决定同时处理多少请求：它们提高多用户场景的总吞吐量，但不会让单个请求更早完成。** 对于一个人聊天，默认值通常是合适的起点。",
+          "下表列出各项目文档中的默认值和建议（文档阅读于2026-12-11）。vLLM建议：较小的 `max_num_batched_tokens` 带来更好的token间延迟，较大的值带来更好的首token时间和吞吐量；在大型GPU上追求吞吐量时，它提到高于8192的值。"
+        ],
+        "columns": [
+          "设置",
+          "引擎",
+          "默认值或建议"
+        ],
+        "rows": [
+          {
+            "设置": "`-b` / `-ub`",
+            "引擎": "llama.cpp服务器",
+            "默认值或建议": "2048 / 512"
+          },
+          {
+            "设置": "`-np`（服务器槽位）",
+            "引擎": "llama.cpp服务器",
+            "默认值或建议": "auto (-1)"
+          },
+          {
+            "设置": "`-cb` 连续批处理",
+            "引擎": "llama.cpp服务器",
+            "默认值或建议": "已启用"
+          },
+          {
+            "设置": "`OLLAMA_NUM_PARALLEL`",
+            "引擎": "Ollama",
+            "默认值或建议": "多数后端为1"
+          },
+          {
+            "设置": "`OLLAMA_MAX_QUEUE`",
+            "引擎": "Ollama",
+            "默认值或建议": "512个排队请求"
+          },
+          {
+            "设置": "`max_num_batched_tokens`",
+            "引擎": "vLLM",
+            "默认值或建议": "追求吞吐量时高于8192"
+          }
+        ]
+      },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "哪种引擎适合你的负载？",
+        "content": [
+          "**根据负载选择引擎，然后再调优；没有哪种引擎在所有情况下都最快。** 下面只描述各项目文档中记载的内容，不是速度排名。"
+        ],
+        "items": [
+          "**vLLM：** 面向同时处理大量请求；文档介绍了分块预填充（在可能时默认启用），PagedAttention论文介绍了按页管理的KV缓存（[Kwon et al., 2023](https://arxiv.org/abs/2309.06180)）。典型用途：GPU服务器上多人共用的API。",
+          "**llama.cpp：** 可在CPU、GPU或两者上运行GGUF模型，开放的参数最多（`-ngl`、`-fa`、`-ctk`、`-ctv`、`-md`）。典型用途：想自行控制每项设置的个人用户。",
+          "**Ollama：** 提供简单的命令行和本地API来运行模型；服务器设置是环境变量，如 `OLLAMA_FLASH_ATTENTION` 和 `OLLAMA_NUM_PARALLEL`。典型用途：个人环境和本地应用。",
+          "更换引擎会改变模型格式（GGUF或safetensors）和参数，所以决定前请用自己的模型测试。参见 [Text-Generation-WebUI vs vLLM vs llama.cpp](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)。"
+        ]
+      },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Flash Attention和KV缓存量化有帮助吗？",
+        "content": [
+          "**两者主要是节省内存；只有当这让模型和上下文留在GPU上时，才会带来提速。** 当后端和设备支持时，Ollama会自动使用Flash Attention，`OLLAMA_FLASH_ATTENTION=1` 可强制开启（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
+          "`OLLAMA_KV_CACHE_TYPE` 在启用Flash Attention时量化KV缓存，并作用于所有模型，默认为 `f16`。Ollama称 `q8_0` 约为 `f16` 一半的内存、精度损失很小；`q4_0` 约为四分之一、精度损失为小到中等，在大上下文下可能更明显。GQA数较高的模型（如Qwen2）可能受影响更大。",
+          "在llama.cpp中，`-fa` 接受 `on`、`off` 或 `auto`（默认 `auto`），`-ctk` / `-ctv` 设置K和V缓存的类型（默认 `f16`）（[llama.cpp服务器README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)）。你的构建支持哪些缓存类型，请用 `llama-server --help` 查看。"
+        ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "量化能加快推理吗？",
+        "content": [
+          "**量化主要减少模型所需的内存；每秒token数是否也会提高取决于硬件，所以请实测。** 文件更小意味着要加载的数据更少，并为上下文和KV缓存留出更多空间。",
+          "不要假定Q4和Q5与FP16一样快，也不要假定它们总是更快：本页的任何一手来源都不支持这样的一般规律。请在自己的机器上用 `llama-bench` 比较同一模型的两种量化。背景：[LLM量化详解](/zh/local-llms/llm-quantization-explained)。"
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "什么是推测解码？",
+        "content": [
+          "**推测解码由小的草稿模型提出token，再由大的目标模型验证；当草稿经常正确时，可以加快生成速度。** llama.cpp文档称这种情况下提速显著（substantial），但没有给出数字（[speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)）。",
+          "llama.cpp支持草稿模型（`-md`）、特定模型专用草稿，以及无需草稿模型的n-gram模式。同一页建议：改写源代码用 `ngram-simple`，迭代文本、推理模型和摘要用 `ngram-mod`。使用贪心以外的采样时，不同实现和设备上的输出可能不同。",
+          "参数名称在不同版本间有变化（旧的 `--draft-max` 在当前文档中已移除）；请对你的版本运行 `llama-server --help`。"
+        ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
+      },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "如何测量改动是否有效？",
+        "content": [
+          "**每次只改一个设置，并在相同提示词、模型和上下文长度下比较每秒token数。** 其他机器上的结果（包括网上的基准表）无法套用到你的硬件上。"
+        ],
+        "numberedItems": [
+          "关闭其他占用GPU的程序，并记录引擎版本。",
+          "用同一提示词运行基线三次，记录eval rate。",
+          "改动一个设置，再测三次并比较。",
+          "只有当提升大于多次运行之间的波动、且输出质量可接受时，才保留该改动。"
+        ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "加速时的常见错误",
+        "items": [
+          "**没检查卸载就开始调优。** 模型被拆分到GPU和CPU是输出慢的常见原因；先运行 `ollama ps`。",
+          "**在共用GPU上把显存利用率设到最大。** 其他程序和显示也需要显存；vLLM建议使用低于1.0的值来预留。",
+          "**把批大小当作延迟设置。** 批处理提高总吞吐量；单个请求不会更早完成。",
+          "**轻信复制来的数字。** 针对其他硬件、模型或提示词的提速数字，很少能在你的机器上复现。",
+          "**同时改多个设置。** 你无法知道哪个有帮助或有副作用。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "加速本地LLM推理最有效的方法是什么？",
+            "a": "先检查整个模型是否在GPU上运行（Ollama中用 `ollama ps`）。模型被拆分到GPU和CPU是输出慢的最常见原因。之后缩小上下文，尝试Flash Attention和量化KV缓存，并用 `ollama run <模型> --verbose` 或 `llama-bench` 测量每项改动。"
+          },
+          {
+            "q": "批处理能改善单个请求的延迟吗？",
+            "a": "不能。批处理提高多个请求的总吞吐量。对单个请求，更大的批次可能增加等待时间。vLLM文档指出：较小的 `max_num_batched_tokens` 带来更好的token间延迟，较大的值带来更好的首token时间和吞吐量。"
+          },
+          {
+            "q": "vLLM比Ollama快吗？",
+            "a": "取决于负载。vLLM文档记载了面向大量请求的功能，如分块预填充。对于消费级GPU上的单个用户，差距可能很小甚至相反，本页没有相反的测量数据。请用你的模型分别测试两者。"
+          },
+          {
+            "q": "量化能加快推理吗？",
+            "a": "它的主要作用是降低内存占用。每秒token数是否提高取决于硬件和引擎；请用 `llama-bench` 比较同一模型的两种量化，而不是想当然。"
+          },
+          {
+            "q": "在vLLM中应把GPU显存利用率设为多少？",
+            "a": "`--gpu-memory-utilization` 设置vLLM可使用的GPU显存比例。默认值因平台和版本而异，请查看你所用版本的文档。如果其他进程也使用同一块GPU，请设为低于1.0的值。"
+          },
+          {
+            "q": "为什么第一次提示词时本地LLM很慢？",
+            "a": "第一次请求要把模型加载到内存。Ollama默认让模型保持加载5分钟；`OLLAMA_KEEP_ALIVE` 可修改（负值表示一直保持加载），API的 `keep_alive` 参数优先。"
+          },
+          {
+            "q": "纯CPU推理能加速吗？",
+            "a": "能小幅改善。在llama.cpp中，`-t` 设置生成时使用的CPU线程数，可尝试接近物理核心数的值。更小的模型或更低的量化也有帮助。对于较大模型的交互式聊天，通常需要GPU。"
+          },
+          {
+            "q": "上下文长度如何影响速度？",
+            "a": "上下文越大，每个请求需要的内存和计算越多。Ollama默认4096个token，可用 `OLLAMA_CONTEXT_LENGTH` 修改。只使用任务需要的上下文，另见[长上下文本地LLM](/zh/local-llms/long-context-local-llms)。 Ollama的Modelfile参考页将 `num_ctx` 列为2048，两个Ollama页面存在出入；如有影响，请显式设置 `num_ctx`。"
+          },
+          {
+            "q": "什么是推测解码？",
+            "a": "小的草稿模型提出token，大模型进行验证。llama.cpp通过 `-md` 以及无需草稿模型的n-gram模式支持它。文档没有给出提速数字，结果取决于草稿的命中频率。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- 引擎对比。",
+          "[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) -- 硬件调优。",
+          "[多GPU本地LLM](/zh/local-llms/multi-gpu-local-llms) -- 扩展技术。",
+          "[LLM量化详解](/zh/local-llms/llm-quantization-explained) -- 内存与质量。",
+          "[修复本地LLM错误](/zh/local-llms/troubleshooting-local-llm-setup) -- GPU未检测到、内存不足。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "Ollama. FAQ（Flash Attention、KV缓存类型、keep-alive、并行请求、上下文长度）。[github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- 阅读于2026-12-11。",
+          "llama.cpp. 服务器README（参数和默认值）。[github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- 阅读于2026-12-11。",
+          "llama.cpp. 推测解码。[github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- 阅读于2026-12-11。",
+          "vLLM. 优化与调优。[docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- 阅读于2026-12-11。",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "ar": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Hardware & Performance",
+    "title": "كيف تسرّع نموذج LLM محليًا: إعدادات تغيّر عدد الرموز في الثانية",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-ar.webp",
+    "seoTitle": "تسريع LLM المحلي 2026: Ollama وllama.cpp وvLLM",
+    "intro": "يصبح نموذج LLM المحلي أسرع عندما يكون النموذج كاملًا على وحدة GPU، ولا يزيد السياق عن الحاجة، ويناسب المحرّك طريقة الاستخدام: محادثة لشخص واحد أو طلبات متوازية كثيرة. يشرح هذا الدليل الإعدادات الموثّقة في Ollama وllama.cpp وvLLM وكيفية قياس مكسبك بنفسك. لا يذكر أي أرقام للتسريع، لأن المكسب يتوقف على جهازك ونموذجك والـ prompt.",
+    "metaDescription": "تسريع LLM المحلي: افحص نقل الطبقات إلى GPU وFlash Attention وتكميم ذاكرة KV وإعدادات الدفعات والفك التخميني. خيارات موثّقة في Ollama وllama.cpp وvLLM.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**تعتمد سرعة LLM المحلي أساسًا على أربعة أمور: النموذج كاملًا على GPU، وسياق وذاكرة KV تتسعان في الذاكرة، وإعدادات دفعات تناسب الحِمل، ومحرّك مصمم له. قِس الرموز في الثانية قبل كل تغيير وبعده.**",
+    "audience": "المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات",
+    "readTime": "10 دقائق للقراءة",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "تحسين سرعة LLM المحلي",
+    "toc": [
+      {
+        "label": "النقاط الرئيسية",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "هل النموذج كاملًا على GPU؟",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "أي إعدادات الدفعات تهم؟",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "أي محرّك يناسب حِملك؟",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "هل تساعد Flash Attention وتكميم ذاكرة KV؟",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "هل يسرّع التكميم الاستدلال؟",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "ما الفك التخميني؟",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "كيف تقيس أثر التغيير؟",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "#faq"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "يعمل LLM المحلي أسرع عندما يكون النموذج كاملًا على GPU وتتسع الذاكرة للسياق وذاكرة KV ويناسب المحرّك وإعدادات الدفعات الحِمل؛ قِس الرموز في الثانية قبل كل تغيير وبعده."
+          },
+          {
+            "type": "plain-terms",
+            "text": "إذا بدا النموذج المحلي بطيئًا فافحص أولًا أين يعمل: النموذج الذي يفيض من GPU إلى ذاكرة النظام يكون عادةً أبطأ بكثير. بعد ذلك تعتمد الإعدادات المفيدة على ما إذا كنت تتحدث وحدك أو تخدم عدة أشخاص معًا. غيّر إعدادًا واحدًا في كل مرة وقارن الرموز في الثانية."
+          }
+        ],
+        "items": [
+          "**افحص نقل الطبقات إلى GPU أولًا.** يعرض `ollama ps` عمود Processor مثل `100% GPU` أو توزيعًا بين CPU وGPU ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**أبقِ السياق بأصغر حجم تسمح به المهمة.** القيمة الافتراضية في Ollama هي 4096 رمزًا، والسياق الأكبر يحتاج ذاكرة أكثر.",
+          "**يوفّر Flash Attention وتكميم ذاكرة KV الذاكرة،** وقد يبقي ذلك النموذج أو السياق على GPU. يصف Ollama النوع `q8_0` بأنه نحو نصف ذاكرة `f16`.",
+          "**تزيد الدفعات الإنتاجية الكلية، لا سرعة طلب واحد.** وتهم عند تشغيل عدة طلبات معًا.",
+          "**الفك التخميني** في llama.cpp يقرن نموذجًا كبيرًا بنموذج مسودة صغير؛ ولا تذكر وثائق llama.cpp رقمًا للتسريع.",
+          "**قِس مكسبك بنفسك** باستخدام `ollama run <النموذج> --verbose` أو `llama-bench`؛ فأرقام الأجهزة الأخرى لا تنطبق عليك."
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "هل النموذج كاملًا على GPU؟",
+        "content": [
+          "**الفحص الأول هو هل يتسع النموذج في ذاكرة GPU، لأن النموذج المقسّم بين GPU وCPU يسير بسرعة الجزء الأبطأ.** في Ollama يعرض `ollama ps` معالج كل نموذج محمّل: `100% GPU` أو `100% CPU` أو توزيعًا مثل `48%/52% CPU/GPU` ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "إذا كان النموذج مقسّمًا فاستخدم نموذجًا أصغر أو تكميمًا أقل أو سياقًا أقصر أو ذاكرة KV مكمّمة (الأقسام التالية). في llama.cpp يحدد `-ngl` عدد الطبقات في VRAM ويقبل رقمًا أو `auto` أو `all`.",
+          "في vLLM يحدد `--gpu-memory-utilization` نسبة ذاكرة GPU التي يستخدمها المحرّك للأوزان والتنشيطات وذاكرة KV. القيمة الافتراضية تعتمد على المنصة والإصدار: تذكر صفحة التحسين الحالية في vLLM القيمة 1.0 على CUDA وROCm مع ذاكرة KV القابلة للتوسع و0.92 في الحالات الأخرى، فاقرأ صفحة إصدارك قبل نسخ قيمة. اترك هامشًا إذا كانت برامج أخرى تستخدم GPU نفسها."
+        ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "أي إعدادات الدفعات والتوازي تهم؟",
+        "content": [
+          "**تحدد إعدادات الدفعات والتوازي عدد الطلبات التي تُخدَم معًا: فهي ترفع الإنتاجية الكلية لعدة مستخدمين لكنها لا تجعل طلبًا واحدًا ينتهي أبكر.** وبالنسبة لشخص واحد يتحدث، تكون القيم الافتراضية عادةً نقطة البداية المناسبة.",
+          "يعرض الجدول القيم الافتراضية والتوجيهات الموثّقة لدى كل مشروع (قُرئت الوثائق في 2026-12-11). يوصي vLLM بقيم أصغر لـ `max_num_batched_tokens` لتحسين التأخير بين الرموز وبقيم أكبر لزمن الرمز الأول والإنتاجية، ويذكر قيمًا فوق 8192 للإنتاجية على وحدات GPU الكبيرة."
+        ],
+        "columns": [
+          "الإعداد",
+          "المحرّك",
+          "الافتراضي أو التوجيه"
+        ],
+        "rows": [
+          {
+            "الإعداد": "`-b` / `-ub`",
+            "المحرّك": "خادم llama.cpp",
+            "الافتراضي أو التوجيه": "2048 / 512"
+          },
+          {
+            "الإعداد": "`-np` (فتحات الخادم)",
+            "المحرّك": "خادم llama.cpp",
+            "الافتراضي أو التوجيه": "auto (-1)"
+          },
+          {
+            "الإعداد": "`-cb` الدفعات المستمرة",
+            "المحرّك": "خادم llama.cpp",
+            "الافتراضي أو التوجيه": "مفعّل"
+          },
+          {
+            "الإعداد": "`OLLAMA_NUM_PARALLEL`",
+            "المحرّك": "Ollama",
+            "الافتراضي أو التوجيه": "1 في معظم الواجهات الخلفية"
+          },
+          {
+            "الإعداد": "`OLLAMA_MAX_QUEUE`",
+            "المحرّك": "Ollama",
+            "الافتراضي أو التوجيه": "512 طلبًا في الانتظار"
+          },
+          {
+            "الإعداد": "`max_num_batched_tokens`",
+            "المحرّك": "vLLM",
+            "الافتراضي أو التوجيه": "فوق 8192 للإنتاجية"
+          }
+        ]
+      },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "أي محرّك يناسب حِملك؟",
+        "content": [
+          "**اختر المحرّك حسب الحِمل ثم اضبطه؛ لا يوجد محرّك هو الأسرع في كل الحالات.** المقارنة أدناه تصف فقط ما يوثّقه كل مشروع، وليست ترتيبًا للسرعة."
+        ],
+        "items": [
+          "**vLLM:** مصمم لخدمة طلبات كثيرة؛ تصف وثائقه الملء المسبق المجزّأ (مفعّل افتراضيًا متى أمكن) وتصف ورقة PagedAttention ذاكرة KV المُدارة بصفحات ([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). الاستخدام المعتاد: واجهة API مشتركة على خادم GPU.",
+          "**llama.cpp:** يشغّل نماذج GGUF على CPU أو GPU أو كليهما ويوفّر أكثر الخيارات (`-ngl` و`-fa` و`-ctk` و`-ctv` و`-md`). الاستخدام المعتاد: شخص يريد التحكم في كل إعداد.",
+          "**Ollama:** يوفّر واجهة أوامر بسيطة وAPI محلية لتشغيل النماذج؛ وإعدادات خادمه متغيرات بيئة مثل `OLLAMA_FLASH_ATTENTION` و`OLLAMA_NUM_PARALLEL`. الاستخدام المعتاد: الإعدادات الشخصية والتطبيقات المحلية.",
+          "تبديل المحرّك يغيّر صيغ النماذج (GGUF أو safetensors) والخيارات، فاختبر بنموذجك قبل أن تلتزم. راجع [Text-Generation-WebUI vs vLLM vs llama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)."
+        ]
+      },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "هل تساعد Flash Attention وتكميم ذاكرة KV؟",
+        "content": [
+          "**كلاهما يوفّر الذاكرة أساسًا، ولا يسرّع إلا إذا أبقى ذلك النموذج والسياق على GPU.** يستخدم Ollama خاصية Flash Attention تلقائيًا عندما تدعمها الواجهة الخلفية والأجهزة، ويفرضها `OLLAMA_FLASH_ATTENTION=1` ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "يكمّم `OLLAMA_KV_CACHE_TYPE` ذاكرة KV عند تفعيل Flash Attention ويسري على كل النماذج، وقيمته الافتراضية `f16`. يصف Ollama النوع `q8_0` بأنه نحو نصف ذاكرة `f16` مع فقد دقة صغير جدًا، والنوع `q4_0` بأنه نحو الربع مع فقد صغير إلى متوسط قد يظهر أكثر مع السياقات الكبيرة. وقد تتأثر النماذج ذات عدد GQA المرتفع، مثل Qwen2، أكثر.",
+          "في llama.cpp يقبل `-fa` القيم `on` و`off` و`auto` (الافتراضي `auto`)، ويحدد `-ctk` / `-ctv` نوعي ذاكرة K وV (الافتراضي `f16`) ([README خادم llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)). يعرض `llama-server --help` الأنواع التي يقبلها بناؤك."
+        ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "هل يسرّع التكميم الاستدلال؟",
+        "content": [
+          "**يقلّل التكميم أساسًا الذاكرة التي يحتاجها النموذج؛ أما ارتفاع الرموز في الثانية فيعتمد على العتاد، لذا قِس.** الملف الأصغر يعني بيانات أقل للتحميل ومساحة أكبر للسياق وذاكرة KV.",
+          "لا تفترض أن Q4 وQ5 بسرعة FP16 نفسها أو أنهما أسرع دائمًا: لا يدعم أي مصدر أولي في هذه الصفحة قاعدة عامة. قارن تكميمين لنموذج واحد بواسطة `llama-bench` على جهازك. خلفية: [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained)."
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "ما الفك التخميني؟",
+        "content": [
+          "**في الفك التخميني يقترح نموذج مسودة صغير رموزًا يتحقق منها النموذج الهدف الكبير، وقد يسرّع ذلك التوليد عندما تكون المسودات صحيحة في الغالب.** تصف وثائق llama.cpp التسريع في هذه الحالة بأنه substantial (كبير) دون ذكر رقم ([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)).",
+          "يدعم llama.cpp نماذج المسودة (`-md`) ومسودات خاصة بنماذج معيّنة وأوضاعًا بلا نموذج مسودة (n-gram). وتوصي الصفحة نفسها بـ `ngram-simple` لإعادة كتابة الشيفرة المصدرية وبـ `ngram-mod` للتكرار على النصوص ونماذج الاستدلال والتلخيص. ومع أخذ عينات غير الجشع قد تختلف المخرجات بين التطبيقات والأجهزة.",
+          "تغيّرت أسماء الخيارات بين الإصدارات (أُزيل الخيار القديم `--draft-max` في الوثائق الحالية)، فشغّل `llama-server --help` لإصدارك."
+        ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
+      },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "كيف تقيس أن التغيير أفاد؟",
+        "content": [
+          "**غيّر إعدادًا واحدًا في كل مرة وقارن الرموز في الثانية بالـ prompt والنموذج وطول السياق نفسها.** نتائج الأجهزة الأخرى، بما فيها جداول القياس على الإنترنت، لا تنطبق على عتادك."
+        ],
+        "numberedItems": [
+          "أغلق البرامج الأخرى الثقيلة على GPU وسجّل إصدار المحرّك.",
+          "شغّل خط الأساس ثلاث مرات بالـ prompt نفسه وسجّل معدل التقييم.",
+          "غيّر إعدادًا واحدًا وقِس ثلاث مرات أخرى ثم قارن.",
+          "احتفظ بالتغيير فقط إذا كان المكسب أكبر من التفاوت بين التشغيلات وكانت جودة المخرجات مقبولة."
+        ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة في تحسين السرعة",
+        "items": [
+          "**الضبط قبل فحص النقل إلى GPU.** النموذج المقسّم بين GPU وCPU هو السبب المعتاد للمخرجات البطيئة؛ شغّل `ollama ps` أولًا.",
+          "**رفع استخدام ذاكرة GPU إلى الحد الأقصى على GPU مشتركة.** تحتاج البرامج الأخرى والشاشة إلى ذاكرة أيضًا؛ يقترح vLLM قيمًا أقل من 1.0 لحجزها.",
+          "**اعتبار حجم الدفعة إعداد تأخير.** تزيد الدفعات الإنتاجية الكلية، ولا ينتهي الطلب الواحد أبكر.",
+          "**الوثوق بأرقام منسوخة.** نادرًا ما تتكرر على جهازك التسريعات المذكورة لعتاد أو نماذج أو prompts أخرى.",
+          "**تغيير عدة إعدادات معًا.** لن تعرف أيها أفاد أو أضرّ."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "ما أكثر الطرق فعالية لتسريع استدلال LLM المحلي؟",
+            "a": "افحص أولًا أن النموذج كاملًا يعمل على GPU (`ollama ps` في Ollama). النموذج المقسّم بين GPU وCPU هو السبب الأكثر شيوعًا للمخرجات البطيئة. بعد ذلك قلّل السياق وجرّب Flash Attention وذاكرة KV مكمّمة، وقِس كل تغيير بواسطة `ollama run <النموذج> --verbose` أو `llama-bench`."
+          },
+          {
+            "q": "هل تحسّن المعالجة بالدفعات زمن استجابة الطلب الواحد؟",
+            "a": "لا. تزيد الدفعات الإنتاجية الكلية عبر عدة طلبات. وللطلب الواحد قد تزيد الدفعات الأكبر زمن الانتظار. يوثّق vLLM أن القيم الأصغر لـ `max_num_batched_tokens` تعطي تأخيرًا أفضل بين الرموز، وأن القيم الأكبر تعطي زمنًا أفضل للرمز الأول وإنتاجية أعلى."
+          },
+          {
+            "q": "هل vLLM أسرع من Ollama؟",
+            "a": "يعتمد على الحِمل. يوثّق vLLM ميزات لخدمة طلبات كثيرة مثل الملء المسبق المجزّأ. وبالنسبة لشخص واحد على GPU استهلاكية قد يكون الفرق صغيرًا أو معكوسًا، وليس في هذه الصفحة قياس يخالف ذلك. جرّب نموذجك مع الاثنين."
+          },
+          {
+            "q": "هل يسرّع التكميم الاستدلال؟",
+            "a": "تأثيره الرئيسي هو خفض استهلاك الذاكرة. أما ارتفاع الرموز في الثانية فيعتمد على العتاد والمحرّك؛ قارن تكميمين لنموذج واحد بواسطة `llama-bench` بدل الافتراض."
+          },
+          {
+            "q": "ما قيمة استخدام ذاكرة GPU التي أضبطها في vLLM؟",
+            "a": "يحدد `--gpu-memory-utilization` نسبة ذاكرة GPU التي يستخدمها vLLM. تعتمد القيمة الافتراضية على المنصة والإصدار، فراجع وثائق إصدارك. اختر قيمة أقل من 1.0 إذا كانت عمليات أخرى تستخدم GPU نفسها."
+          },
+          {
+            "q": "لماذا يكون LLM المحلي بطيئًا عند أول prompt؟",
+            "a": "يحمّل الطلب الأول النموذج في الذاكرة. يُبقي Ollama النموذج محمّلًا 5 دقائق افتراضيًا؛ ويغيّر `OLLAMA_KEEP_ALIVE` ذلك (القيمة السالبة تُبقيه محمّلًا) ويسبقه معامل API المسمّى `keep_alive`."
+          },
+          {
+            "q": "هل يمكن تسريع الاستدلال على CPU فقط؟",
+            "a": "قليلًا. في llama.cpp يحدد `-t` عدد خيوط CPU للتوليد؛ جرّب قيمًا قريبة من عدد الأنوية الفعلية. ويساعد أيضًا نموذج أصغر أو تكميم أقل. وللمحادثة التفاعلية مع نماذج أكبر تلزم GPU عادةً."
+          },
+          {
+            "q": "كيف يؤثر طول السياق في السرعة؟",
+            "a": "السياق الأكبر يحتاج ذاكرة أكثر وعملًا أكثر لكل طلب. يستخدم Ollama افتراضيًا 4096 رمزًا ويغيّره `OLLAMA_CONTEXT_LENGTH`. استخدم السياق الذي تحتاجه المهمة فقط، وراجع [نماذج LLM المحلية ذات السياق الطويل](/ar/local-llms/long-context-local-llms). تذكر صفحة مرجع Modelfile في Ollama القيمة 2048 لـ `num_ctx`، فالصفحتان في Ollama متعارضتان؛ اضبط `num_ctx` صراحةً إذا كان الأمر مهمًا."
+          },
+          {
+            "q": "ما الفك التخميني؟",
+            "a": "يقترح نموذج مسودة صغير رموزًا ويتحقق منها النموذج الكبير. يدعمه llama.cpp عبر `-md` وأوضاع n-gram بلا نموذج مسودة. لا تذكر الوثائق رقمًا للتسريع، وتعتمد النتيجة على مدى تكرار صحة المسودات."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- مقارنة المحرّكات.",
+          "[دليل عتاد LLM المحلي](/ar/local-llms/local-llm-hardware-guide) -- ضبط العتاد.",
+          "[نماذج LLM المحلية بعدة GPU](/ar/local-llms/multi-gpu-local-llms) -- تقنيات التوسّع.",
+          "[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) -- الذاكرة والجودة.",
+          "[إصلاح أخطاء LLM المحلي](/ar/local-llms/troubleshooting-local-llm-setup) -- عدم اكتشاف GPU ونقص الذاكرة."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "Ollama. الأسئلة الشائعة (Flash Attention ونوع ذاكرة KV وkeep-alive والطلبات المتوازية وطول السياق). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- قُرئ في 2026-12-11.",
+          "llama.cpp. README الخادم (الخيارات والقيم الافتراضية). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- قُرئ في 2026-12-11.",
+          "llama.cpp. الفك التخميني. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- قُرئ في 2026-12-11.",
+          "vLLM. التحسين والضبط. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- قُرئ في 2026-12-11.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  },
+  "ko": {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "하드웨어 및 성능",
+    "title": "로컬 LLM 속도 높이기: 초당 토큰 수를 바꾸는 설정",
+    "heroImage": "/images/double-local-llm-speed-overview-hero-ko.webp",
+    "seoTitle": "로컬 LLM 속도 높이기 2026: Ollama, vLLM",
+    "intro": "로컬 LLM은 모델 전체가 GPU에 올라가고, 컨텍스트가 필요 이상으로 크지 않으며, 사용 방식(1인 채팅 또는 다수의 병렬 요청)에 맞는 엔진을 쓸 때 더 빨라집니다. 이 가이드는 Ollama, llama.cpp, vLLM 문서에 나온 설정과 자신의 환경에서 효과를 측정하는 방법을 다룹니다. 효과는 하드웨어, 모델, 프롬프트에 따라 달라지므로 속도 향상 수치는 싣지 않습니다.",
+    "metaDescription": "로컬 LLM 속도 높이기: GPU 오프로드 확인, Flash Attention, KV 캐시 양자화, 배치 설정, 추측 디코딩. Ollama, llama.cpp, vLLM 문서의 옵션.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**로컬 LLM 속도는 주로 네 가지로 결정됩니다. 모델 전체를 GPU에 올리기, 메모리에 들어가는 컨텍스트와 KV 캐시, 부하에 맞는 배치 설정, 그리고 그 부하에 맞는 엔진입니다. 변경 전후로 초당 토큰 수를 측정하십시오.**",
+    "audience": "프로덕션 또는 엔터프라이즈 환경에서 로컬 LLM을 배포하는 엔지니어",
+    "readTime": "10분 읽기",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "로컬 LLM 속도 최적화",
+    "toc": [
+      {
+        "label": "핵심 내용",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "모델 전체가 GPU에 올라가 있습니까?",
+        "anchor": "#gpu-memory"
+      },
+      {
+        "label": "어떤 배치 설정이 중요합니까?",
+        "anchor": "#batch-size"
+      },
+      {
+        "label": "어떤 엔진이 부하에 맞습니까?",
+        "anchor": "#engine-tuning"
+      },
+      {
+        "label": "Flash Attention과 KV 캐시 양자화가 도움이 됩니까?",
+        "anchor": "#flash-attention-kv-cache"
+      },
+      {
+        "label": "양자화가 추론을 빠르게 합니까?",
+        "anchor": "#quantization-speed"
+      },
+      {
+        "label": "추측 디코딩이란 무엇입니까?",
+        "anchor": "#speculative-decoding"
+      },
+      {
+        "label": "변경의 효과를 어떻게 측정합니까?",
+        "anchor": "#practical-gains"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "자주 묻는 질문",
+        "anchor": "#faq"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "#related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "로컬 LLM은 모델 전체가 GPU에 올라가 있고, 컨텍스트와 KV 캐시가 메모리에 들어가며, 엔진과 배치 설정이 부하에 맞을 때 더 빠르게 실행됩니다. 변경 전후로 초당 토큰 수를 측정하십시오."
+          },
+          {
+            "type": "plain-terms",
+            "text": "로컬 모델이 느리게 느껴지면 먼저 어디에서 실행되는지 확인하십시오. GPU에서 시스템 메모리로 넘친 모델은 보통 훨씬 느립니다. 그다음에 유효한 설정은 혼자 채팅하는지, 여러 사람이 동시에 쓰는지에 따라 다릅니다. 설정은 한 번에 하나만 바꾸고 초당 토큰 수를 비교하십시오."
+          }
+        ],
+        "items": [
+          "**먼저 GPU 오프로드를 확인하십시오.** `ollama ps`의 Processor 열에 `100% GPU` 또는 CPU/GPU 분할이 표시됩니다([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "**컨텍스트는 작업에 필요한 만큼만 사용하십시오.** Ollama의 기본값은 4096 토큰이며, 컨텍스트가 커지면 메모리가 더 필요합니다.",
+          "**Flash Attention과 KV 캐시 양자화는 메모리를 절약합니다.** 그 덕분에 모델이나 컨텍스트를 GPU에 둘 수 있을 수 있습니다. Ollama는 `q8_0`을 `f16` 메모리의 약 절반으로 설명합니다.",
+          "**배치 처리는 전체 처리량을 높이지만 단일 요청의 속도는 높이지 않습니다.** 여러 요청이 동시에 실행될 때 의미가 있습니다.",
+          "**추측 디코딩**(llama.cpp)은 큰 모델과 작은 초안 모델을 함께 사용합니다. llama.cpp 문서는 속도 향상 수치를 제시하지 않습니다.",
+          "**직접 효과를 측정하십시오.** `ollama run <모델> --verbose` 또는 `llama-bench`를 사용합니다. 다른 기기의 수치는 그대로 적용되지 않습니다."
+        ]
+      },
+      "gpuMemory": {
+        "id": "gpu-memory",
+        "title": "모델 전체가 GPU에 올라가 있습니까?",
+        "content": [
+          "**가장 먼저 모델이 GPU 메모리에 들어가는지 확인하십시오. GPU와 CPU로 나뉜 모델은 더 느린 쪽의 속도로 동작하기 때문입니다.** Ollama에서는 `ollama ps`가 로드된 모델별 프로세서를 보여 줍니다. `100% GPU`, `100% CPU`, 또는 `48%/52% CPU/GPU` 같은 분할입니다([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "모델이 나뉘어 있다면 더 작은 모델, 더 낮은 양자화, 더 짧은 컨텍스트, 양자화된 KV 캐시를 사용하십시오(다음 섹션). llama.cpp에서는 `-ngl`이 VRAM에 올릴 레이어 수를 정하며 숫자, `auto`, `all`을 받습니다.",
+          "vLLM에서는 `--gpu-memory-utilization`이 가중치, 활성화, KV 캐시에 쓸 수 있는 GPU 메모리 비율을 정합니다. 기본값은 플랫폼과 버전에 따라 다릅니다. 현재 vLLM 최적화 페이지는 CUDA와 ROCm에서 확장 가능한 KV 캐시 사용 시 1.0, 그 외에는 0.92로 안내합니다. 값을 복사하기 전에 사용 중인 버전의 페이지를 확인하십시오. 같은 GPU를 다른 프로그램이 쓴다면 여유를 남기십시오."
+        ],
+        "codeBlock": "# Ollama: is the model fully on the GPU? Read the PROCESSOR column\nollama ps\n\n# llama.cpp: offload all layers to the GPU\nllama-server -m ./model.gguf -ngl all\n\n# vLLM: fraction of GPU memory the engine may use\nvllm serve Qwen/Qwen2.5-7B-Instruct --gpu-memory-utilization 0.90",
+        "codeLanguage": "bash"
+      },
+      "batchSize": {
+        "id": "batch-size",
+        "title": "어떤 배치 및 병렬 설정이 중요합니까?",
+        "content": [
+          "**배치 및 병렬 설정은 몇 개의 요청을 함께 처리할지 정합니다. 여러 사용자에 대한 전체 처리량은 높아지지만, 단일 요청이 더 빨리 끝나지는 않습니다.** 혼자 채팅한다면 기본값에서 시작하는 것이 보통 적절합니다.",
+          "표는 각 프로젝트 문서의 기본값과 권장 사항입니다(2026-12-11 확인). vLLM은 토큰 간 지연을 중시하면 `max_num_batched_tokens`를 작게, 첫 토큰까지의 시간과 처리량을 중시하면 크게 설정하라고 안내하며, 대형 GPU에서의 처리량을 위해 8192를 넘는 값을 언급합니다."
+        ],
+        "columns": [
+          "설정",
+          "엔진",
+          "기본값 또는 권장"
+        ],
+        "rows": [
+          {
+            "설정": "`-b` / `-ub`",
+            "엔진": "llama.cpp 서버",
+            "기본값 또는 권장": "2048 / 512"
+          },
+          {
+            "설정": "`-np`(서버 슬롯)",
+            "엔진": "llama.cpp 서버",
+            "기본값 또는 권장": "auto (-1)"
+          },
+          {
+            "설정": "`-cb` 연속 배치",
+            "엔진": "llama.cpp 서버",
+            "기본값 또는 권장": "활성화"
+          },
+          {
+            "설정": "`OLLAMA_NUM_PARALLEL`",
+            "엔진": "Ollama",
+            "기본값 또는 권장": "대부분의 백엔드에서 1"
+          },
+          {
+            "설정": "`OLLAMA_MAX_QUEUE`",
+            "엔진": "Ollama",
+            "기본값 또는 권장": "대기 요청 512개"
+          },
+          {
+            "설정": "`max_num_batched_tokens`",
+            "엔진": "vLLM",
+            "기본값 또는 권장": "처리량 목적은 8192 초과"
+          }
+        ]
+      },
+      "engineTuning": {
+        "id": "engine-tuning",
+        "title": "어떤 엔진이 부하에 맞습니까?",
+        "content": [
+          "**엔진은 부하에 맞춰 고른 다음 조정하십시오. 모든 경우에 가장 빠른 엔진은 없습니다.** 아래 비교는 각 프로젝트가 문서화한 내용을 설명할 뿐이며 속도 순위가 아닙니다."
+        ],
+        "items": [
+          "**vLLM:** 많은 요청을 처리하도록 만들어졌습니다. 문서는 청크 프리필(가능한 경우 기본 활성화)을, PagedAttention 논문은 페이지 단위의 KV 캐시 관리를 설명합니다([Kwon et al., 2023](https://arxiv.org/abs/2309.06180)). 전형적인 용도: GPU 서버의 공유 API.",
+          "**llama.cpp:** GGUF 모델을 CPU, GPU 또는 둘 다에서 실행하며 옵션이 가장 많습니다(`-ngl`, `-fa`, `-ctk`, `-ctv`, `-md`). 전형적인 용도: 모든 설정을 직접 제어하려는 개인.",
+          "**Ollama:** 모델 실행을 위한 간단한 CLI와 로컬 API를 제공합니다. 서버 설정은 `OLLAMA_FLASH_ATTENTION`, `OLLAMA_NUM_PARALLEL` 같은 환경 변수입니다. 전형적인 용도: 개인 환경과 로컬 앱.",
+          "엔진을 바꾸면 모델 형식(GGUF 또는 safetensors)과 옵션이 달라지므로, 결정하기 전에 자신의 모델로 시험하십시오. [Text-Generation-WebUI vs vLLM vs llama.cpp](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)를 참고하십시오."
+        ]
+      },
+      "flashKv": {
+        "id": "flash-attention-kv-cache",
+        "title": "Flash Attention과 KV 캐시 양자화가 도움이 됩니까?",
+        "content": [
+          "**둘 다 주로 메모리를 절약하며, 그 덕분에 모델과 컨텍스트가 GPU에 남을 때만 속도에 도움이 됩니다.** Ollama는 백엔드와 장치가 지원하면 Flash Attention을 자동으로 사용하며, `OLLAMA_FLASH_ATTENTION=1`로 강제할 수 있습니다([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
+          "`OLLAMA_KV_CACHE_TYPE`은 Flash Attention이 켜져 있을 때 KV 캐시를 양자화하며 모든 모델에 적용됩니다. 기본값은 `f16`입니다. Ollama는 `q8_0`을 `f16` 메모리의 약 절반에 정밀도 손실이 매우 작다고, `q4_0`을 약 4분의 1에 작음~중간 정도의 손실(큰 컨텍스트에서 더 두드러질 수 있음)이라고 설명합니다. GQA 수가 큰 모델(예: Qwen2)은 영향이 더 클 수 있습니다.",
+          "llama.cpp에서 `-fa`는 `on`, `off`, `auto`(기본값 `auto`)를 받고, `-ctk` / `-ctv`는 K·V 캐시 유형(기본값 `f16`)을 정합니다([llama.cpp 서버 README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)). 빌드가 받는 캐시 유형은 `llama-server --help`로 확인하십시오."
+        ],
+        "codeBlock": "# Ollama (Linux/macOS shell): set before starting the server\nOLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve\n\n# llama.cpp: flash attention plus 8-bit K and V cache\nllama-server -m ./model.gguf -ngl all -fa on -ctk q8_0 -ctv q8_0",
+        "codeLanguage": "bash"
+      },
+      "quantizationSpeed": {
+        "id": "quantization-speed",
+        "title": "양자화가 추론을 빠르게 합니까?",
+        "content": [
+          "**양자화는 주로 모델에 필요한 메모리를 줄입니다. 초당 토큰 수도 오르는지는 하드웨어에 따라 다르므로 직접 측정하십시오.** 파일이 작으면 불러올 데이터가 줄고 컨텍스트와 KV 캐시를 위한 공간이 늘어납니다.",
+          "Q4와 Q5가 FP16과 같은 속도이거나 항상 더 빠르다고 가정하지 마십시오. 이 페이지의 어떤 1차 출처도 일반 규칙을 뒷받침하지 않습니다. 같은 모델의 두 양자화를 자신의 기기에서 `llama-bench`로 비교하십시오. 배경: [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)."
+        ]
+      },
+      "speculativeDecoding": {
+        "id": "speculative-decoding",
+        "title": "추측 디코딩이란 무엇입니까?",
+        "content": [
+          "**추측 디코딩에서는 작은 초안 모델이 토큰을 제안하고 큰 대상 모델이 이를 검증합니다. 초안이 자주 맞으면 생성 속도가 빨라질 수 있습니다.** llama.cpp 문서는 그 경우의 속도 향상을 substantial(상당함)이라고 하지만 수치는 제시하지 않습니다([speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)).",
+          "llama.cpp는 초안 모델(`-md`), 모델 전용 초안, 초안 모델이 필요 없는 n-gram 모드를 지원합니다. 같은 페이지는 소스 코드 재작성에는 `ngram-simple`을, 텍스트 반복·추론 모델·요약에는 `ngram-mod`를 권장합니다. 탐욕(greedy)이 아닌 샘플링에서는 구현과 장치에 따라 출력이 다를 수 있습니다.",
+          "옵션 이름은 버전 사이에 바뀌었습니다(이전 `--draft-max`는 현재 문서에서 제거됨). 사용 중인 버전에서 `llama-server --help`를 실행하십시오."
+        ],
+        "codeBlock": "# llama.cpp: target model plus a smaller draft model\nllama-server -m ./target-model.gguf -md ./draft-model.gguf -ngl all",
+        "codeLanguage": "bash"
+      },
+      "practicalGains": {
+        "id": "practical-gains",
+        "title": "변경의 효과를 어떻게 측정합니까?",
+        "content": [
+          "**설정은 한 번에 하나만 바꾸고, 같은 프롬프트·모델·컨텍스트 길이에서 초당 토큰 수를 비교하십시오.** 다른 기기의 결과는 온라인 벤치마크 표를 포함해 사용 중인 하드웨어에 그대로 적용되지 않습니다."
+        ],
+        "numberedItems": [
+          "GPU를 많이 쓰는 다른 프로그램을 닫고 엔진 버전을 기록합니다.",
+          "같은 프롬프트로 기준 측정을 세 번 실행하고 eval rate를 기록합니다.",
+          "설정 하나를 바꾸고 다시 세 번 측정해 비교합니다.",
+          "향상 폭이 실행 간 편차보다 크고 출력 품질이 허용 가능할 때만 변경을 유지합니다."
+        ],
+        "codeBlock": "# Ollama: prints prompt eval rate and eval rate (tokens/s) after the answer\nollama run llama3.2 --verbose\n\n# llama.cpp: repeatable benchmark of prompt processing and generation\nllama-bench -m ./model.gguf -ngl 99",
+        "codeLanguage": "bash"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "속도 최적화에서 흔한 실수",
+        "items": [
+          "**오프로드를 확인하기 전에 튜닝하기.** GPU와 CPU로 나뉜 모델이 느린 출력의 흔한 원인입니다. 먼저 `ollama ps`를 실행하십시오.",
+          "**공유 GPU에서 메모리 사용률을 최대로 설정하기.** 다른 프로그램과 화면 출력도 메모리가 필요합니다. vLLM은 메모리를 남기기 위해 1.0 미만의 값을 제안합니다.",
+          "**배치 크기를 지연 시간 설정으로 보기.** 배치 처리는 전체 처리량을 높이며, 단일 요청이 더 빨리 끝나지는 않습니다.",
+          "**복사한 수치를 믿기.** 다른 하드웨어, 모델, 프롬프트에서 나온 속도 향상은 자신의 환경에서 재현되기 어렵습니다.",
+          "**여러 설정을 한꺼번에 바꾸기.** 어떤 것이 도움이 되었는지 또는 해가 되었는지 알 수 없습니다."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "로컬 LLM 추론을 빠르게 하는 가장 효과적인 방법은 무엇입니까?",
+            "a": "먼저 모델 전체가 GPU에서 실행되는지 확인하십시오(Ollama에서는 `ollama ps`). GPU와 CPU로 나뉜 모델이 느린 출력의 가장 흔한 원인입니다. 그다음 컨텍스트를 줄이고, Flash Attention과 양자화된 KV 캐시를 시험하며, 각 변경을 `ollama run <모델> --verbose` 또는 `llama-bench`로 측정하십시오."
+          },
+          {
+            "q": "배치 처리가 단일 요청의 지연 시간을 개선합니까?",
+            "a": "아니요. 배치 처리는 여러 요청 전체의 처리량을 높입니다. 단일 요청에서는 배치가 커지면 대기 시간이 늘 수 있습니다. vLLM은 `max_num_batched_tokens`가 작을수록 토큰 간 지연이, 클수록 첫 토큰까지의 시간과 처리량이 좋아진다고 문서화합니다."
+          },
+          {
+            "q": "vLLM이 Ollama보다 빠릅니까?",
+            "a": "부하에 따라 다릅니다. vLLM은 청크 프리필처럼 많은 요청을 처리하는 기능을 문서화합니다. 일반 소비자용 GPU에서 한 명이 쓰는 경우 차이가 작거나 반대일 수 있으며, 이 페이지에는 이를 반박하는 측정이 없습니다. 자신의 모델로 둘 다 시험하십시오."
+          },
+          {
+            "q": "양자화가 추론을 빠르게 합니까?",
+            "a": "주된 효과는 메모리 절감입니다. 초당 토큰 수가 오르는지는 하드웨어와 엔진에 따라 다르므로, 가정하지 말고 같은 모델의 두 양자화를 `llama-bench`로 비교하십시오."
+          },
+          {
+            "q": "vLLM에서 GPU 메모리 사용률을 얼마로 설정해야 합니까?",
+            "a": "`--gpu-memory-utilization`은 vLLM이 사용할 수 있는 GPU 메모리 비율을 정합니다. 기본값은 플랫폼과 버전에 따라 다르므로 사용 중인 버전의 문서를 확인하십시오. 같은 GPU를 다른 프로세스가 쓴다면 1.0 미만으로 설정하십시오."
+          },
+          {
+            "q": "첫 프롬프트에서만 로컬 LLM이 느린 이유는 무엇입니까?",
+            "a": "첫 요청에서 모델을 메모리에 로드하기 때문입니다. Ollama는 기본적으로 모델을 5분간 로드된 상태로 유지합니다. `OLLAMA_KEEP_ALIVE`로 바꿀 수 있고(음수 값은 계속 유지), API의 `keep_alive` 매개변수가 우선합니다."
+          },
+          {
+            "q": "CPU만으로 하는 추론도 빠르게 할 수 있습니까?",
+            "a": "어느 정도는 가능합니다. llama.cpp에서 `-t`는 생성 시 CPU 스레드 수를 정하므로 물리 코어 수 근처의 값을 시험하십시오. 더 작은 모델이나 더 낮은 양자화도 도움이 됩니다. 더 큰 모델의 대화형 채팅에는 보통 GPU가 필요합니다."
+          },
+          {
+            "q": "컨텍스트 길이는 속도에 어떤 영향을 줍니까?",
+            "a": "컨텍스트가 클수록 요청마다 메모리와 연산이 더 필요합니다. Ollama의 기본값은 4096 토큰이며 `OLLAMA_CONTEXT_LENGTH`로 바꿀 수 있습니다. 작업에 필요한 만큼만 사용하십시오. [긴 컨텍스트 로컬 LLM](/ko/local-llms/long-context-local-llms)도 참고하십시오. Ollama의 Modelfile 참조 페이지는 `num_ctx`를 2048로 표기하므로 두 Ollama 페이지가 서로 다릅니다. 중요하다면 `num_ctx`를 명시적으로 설정하십시오."
+          },
+          {
+            "q": "추측 디코딩이란 무엇입니까?",
+            "a": "작은 초안 모델이 토큰을 제안하고 큰 모델이 이를 검증합니다. llama.cpp는 `-md`와 초안 모델이 필요 없는 n-gram 모드로 지원합니다. 문서에는 속도 향상 수치가 없으며, 결과는 초안이 얼마나 자주 맞는지에 따라 달라집니다."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 글",
+        "items": [
+          "[Text-Generation-WebUI vs vLLM vs llama.cpp](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- 엔진 비교.",
+          "[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- 하드웨어 튜닝.",
+          "[멀티 GPU 로컬 LLM](/ko/local-llms/multi-gpu-local-llms) -- 확장 기법.",
+          "[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- 메모리와 품질.",
+          "[로컬 LLM 오류 해결](/ko/local-llms/troubleshooting-local-llm-setup) -- GPU 미검출, 메모리 부족."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "Ollama. FAQ(Flash Attention, KV 캐시 유형, keep-alive, 병렬 요청, 컨텍스트 길이). [github.com/ollama/ollama/blob/main/docs/faq.mdx](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) -- 2026-12-11 확인.",
+          "llama.cpp. 서버 README(옵션과 기본값). [github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- 2026-12-11 확인.",
+          "llama.cpp. 추측 디코딩. [github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) -- 2026-12-11 확인.",
+          "vLLM. 최적화와 튜닝. [docs.vllm.ai/en/latest/configuration/optimization/](https://docs.vllm.ai/en/latest/configuration/optimization/) -- 2026-12-11 확인.",
+          "Kwon et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. [arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)."
+        ]
+      }
+    }
+  }
+};
