@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For',
@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MetaGPT multi-agent framework',
       'open-source AI agent vs AI roleplay chat',
     ],
-    leadAnswerBlock: '**MetaGPT, Agnai, and RisuAI are three unrelated open-source projects that get grouped together in "AI agent" search results, but only one of them writes software.** MetaGPT is a multi-agent framework: it assigns AI agents roles such as Product Manager, Architect, Engineer, and QA to turn a one-line requirement into design docs, code, and tests. Agnai and RisuAI are both self-hostable AI companion and roleplay chat platforms — you create AI characters and talk to them, and both connect to local or cloud LLM backends rather than shipping their own model. If you want to automate a software task, MetaGPT is the tool. If you want to chat with an AI character, Agnai or RisuAI is the tool — and choosing between those two is a separate, narrower question this article only touches lightly.',
+    leadAnswerBlock: '⚠️ **MetaGPT has gone more than three months without a commit and may be unmaintained, so check the project before relying on it.** **MetaGPT, Agnai, and RisuAI are three unrelated open-source projects that get grouped together in "AI agent" search results, but only one of them writes software.** MetaGPT is a multi-agent framework: it assigns AI agents roles such as Product Manager, Architect, Engineer, and QA to turn a one-line requirement into design docs, code, and tests. Agnai and RisuAI are both self-hostable AI companion and roleplay chat platforms — you create AI characters and talk to them, and both connect to local or cloud LLM backends rather than shipping their own model. If you want to automate a software task, MetaGPT is the tool. If you want to chat with an AI character, Agnai or RisuAI is the tool — and choosing between those two is a separate, narrower question this article only touches lightly.',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -366,6 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Do MetaGPT, Agnai, and RisuAI include their own AI models?', a: 'No. All three connect to an external model backend you choose or configure — MetaGPT through its framework settings, and Agnai and RisuAI through local or cloud LLM connections. None ships a fixed built-in model.' },
           { q: 'Is MetaGPT free and open-source?', a: 'Yes, MetaGPT is distributed as an open-source project, publicly viewable on its GitHub repository, maintained under the FoundationAgents organization.' },
           { q: 'Can MetaGPT replace a software developer?', a: 'No. MetaGPT automates parts of the process — turning a requirement into a design doc, code, and tests through role-based agents — but the output still requires human review, testing, and correction before use in production.' },
+          { q: "Are MetaGPT, Agnai and RisuAI still maintained?", a: "RisuAI and Agnai show recent activity in their GitHub commit histories ([RisuAI](https://github.com/kwaroran/Risuai/commits), [Agnai](https://github.com/agnaistic/agnai/commits)). [MetaGPT's commit history](https://github.com/FoundationAgents/MetaGPT/commits) shows no commit for more than three months, so it may be unmaintained." },
         ],
       },
       sources: {
@@ -395,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'en',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -413,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI: Wofür jedes KI-Agenten-Tool wirklich gedacht ist',
@@ -432,7 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MetaGPT Multi-Agent-Framework',
       'Open-Source-KI-Agent vs KI-Rollenspiel-Chat',
     ],
-    leadAnswerBlock: '**MetaGPT, Agnai und RisuAI sind drei voneinander unabhängige Open-Source-Projekte, die in „KI-Agent"-Suchergebnissen zusammen auftauchen, aber nur eines davon schreibt Software.** MetaGPT ist ein Multi-Agent-Framework: Es weist KI-Agenten Rollen wie Product Manager, Architekt, Entwickler und QA zu, um aus einer einzeiligen Anforderung Design-Dokumente, Code und Tests zu machen. Agnai und RisuAI sind beide selbst hostbare KI-Begleiter- und Rollenspiel-Chat-Plattformen — man erstellt KI-Charaktere und spricht mit ihnen, und beide verbinden sich mit lokalen oder Cloud-LLM-Backends, statt ein eigenes Modell mitzuliefern. Wer eine Softwareaufgabe automatisieren will, für den ist MetaGPT das richtige Tool. Wer mit einem KI-Charakter chatten will, für den ist Agnai oder RisuAI das richtige Tool — und die Wahl zwischen diesen beiden ist eine separate, engere Frage, die dieser Artikel nur am Rande streift.',
+    leadAnswerBlock: '⚠️ **MetaGPT hat seit über drei Monaten keinen Commit erhalten und wird möglicherweise nicht mehr gepflegt, prüfen Sie das Projekt vor dem Einsatz.** **MetaGPT, Agnai und RisuAI sind drei voneinander unabhängige Open-Source-Projekte, die in „KI-Agent"-Suchergebnissen zusammen auftauchen, aber nur eines davon schreibt Software.** MetaGPT ist ein Multi-Agent-Framework: Es weist KI-Agenten Rollen wie Product Manager, Architekt, Entwickler und QA zu, um aus einer einzeiligen Anforderung Design-Dokumente, Code und Tests zu machen. Agnai und RisuAI sind beide selbst hostbare KI-Begleiter- und Rollenspiel-Chat-Plattformen — man erstellt KI-Charaktere und spricht mit ihnen, und beide verbinden sich mit lokalen oder Cloud-LLM-Backends, statt ein eigenes Modell mitzuliefern. Wer eine Softwareaufgabe automatisieren will, für den ist MetaGPT das richtige Tool. Wer mit einem KI-Charakter chatten will, für den ist Agnai oder RisuAI das richtige Tool — und die Wahl zwischen diesen beiden ist eine separate, engere Frage, die dieser Artikel nur am Rande streift.',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -762,6 +763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Bringen MetaGPT, Agnai und RisuAI eigene KI-Modelle mit?', a: 'Nein. Alle drei verbinden sich mit einem selbst gewählten oder konfigurierten externen Modell-Backend — MetaGPT über seine Framework-Einstellungen, Agnai und RisuAI über lokale oder Cloud-LLM-Verbindungen. Keines liefert ein festes, eingebautes Modell mit.' },
           { q: 'Ist MetaGPT kostenlos und quelloffen?', a: 'Ja, MetaGPT wird als Open-Source-Projekt vertrieben, öffentlich einsehbar in seinem GitHub-Repository, gepflegt unter der Organisation FoundationAgents.' },
           { q: 'Kann MetaGPT einen Softwareentwickler ersetzen?', a: 'Nein. MetaGPT automatisiert Teile des Prozesses — eine Anforderung über rollenbasierte Agenten in ein Design-Dokument, Code und Tests zu verwandeln —, aber die Ausgabe braucht weiterhin menschliche Prüfung, Tests und Korrektur vor dem produktiven Einsatz.' },
+          { q: "Werden MetaGPT, Agnai und RisuAI noch gepflegt?", a: "RisuAI und Agnai zeigen in ihrer GitHub-Historie Aktivität aus jüngerer Zeit ([RisuAI](https://github.com/kwaroran/Risuai/commits), [Agnai](https://github.com/agnaistic/agnai/commits)). In der [Commit-Historie von MetaGPT](https://github.com/FoundationAgents/MetaGPT/commits) gibt es seit über drei Monaten keinen Commit; das Projekt wird möglicherweise nicht mehr gepflegt." },
         ],
       },
       sources: {
@@ -791,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'de',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -809,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI : à quoi sert vraiment chaque outil d\'agent IA',
@@ -828,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework multi-agents MetaGPT',
       'agent IA open source vs chat de jeu de rôle IA',
     ],
-    leadAnswerBlock: "**MetaGPT, Agnai et RisuAI sont trois projets open source indépendants qui se retrouvent regroupés dans les résultats de recherche « agent IA », mais un seul d'entre eux écrit du logiciel.** MetaGPT est un framework multi-agents : il attribue à des agents IA des rôles comme chef de produit, architecte, ingénieur et QA pour transformer une exigence d'une ligne en documents de conception, code et tests. Agnai et RisuAI sont deux plateformes de chat de compagnon IA et de jeu de rôle auto-hébergeables — on y crée des personnages IA et on discute avec eux, et les deux se connectent à des backends LLM locaux ou cloud plutôt que d'embarquer leur propre modèle. Pour automatiser une tâche logicielle, MetaGPT est l'outil. Pour discuter avec un personnage IA, Agnai ou RisuAI est l'outil — et choisir entre ces deux-là est une question distincte, plus étroite, que cet article ne fait qu'effleurer.",
+    leadAnswerBlock: "⚠️ **MetaGPT n'a reçu aucun commit depuis plus de trois mois et n'est peut-être plus maintenu : vérifiez le projet avant de vous y fier.** **MetaGPT, Agnai et RisuAI sont trois projets open source indépendants qui se retrouvent regroupés dans les résultats de recherche « agent IA », mais un seul d'entre eux écrit du logiciel.** MetaGPT est un framework multi-agents : il attribue à des agents IA des rôles comme chef de produit, architecte, ingénieur et QA pour transformer une exigence d'une ligne en documents de conception, code et tests. Agnai et RisuAI sont deux plateformes de chat de compagnon IA et de jeu de rôle auto-hébergeables — on y crée des personnages IA et on discute avec eux, et les deux se connectent à des backends LLM locaux ou cloud plutôt que d'embarquer leur propre modèle. Pour automatiser une tâche logicielle, MetaGPT est l'outil. Pour discuter avec un personnage IA, Agnai ou RisuAI est l'outil — et choisir entre ces deux-là est une question distincte, plus étroite, que cet article ne fait qu'effleurer.",
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -1158,6 +1160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'MetaGPT, Agnai et RisuAI incluent-ils leurs propres modèles IA ?', a: "Non. Les trois se connectent à un backend de modèle externe choisi ou configuré — MetaGPT via ses paramètres de framework, Agnai et RisuAI via des connexions LLM locales ou cloud. Aucun n'embarque de modèle intégré fixe." },
           { q: 'MetaGPT est-il gratuit et open source ?', a: "Oui, MetaGPT est distribué comme projet open source, visible publiquement sur son dépôt GitHub, maintenu sous l'organisation FoundationAgents." },
           { q: 'MetaGPT peut-il remplacer un développeur logiciel ?', a: "Non. MetaGPT automatise des parties du processus — transformer une exigence en document de conception, code et tests via des agents à rôles —, mais le résultat nécessite encore relecture humaine, tests et correction avant utilisation en production." },
+          { q: "MetaGPT, Agnai et RisuAI sont-ils encore maintenus ?", a: "RisuAI et Agnai montrent une activité récente dans leur historique GitHub ([RisuAI](https://github.com/kwaroran/Risuai/commits), [Agnai](https://github.com/agnaistic/agnai/commits)). L'[historique de MetaGPT](https://github.com/FoundationAgents/MetaGPT/commits) ne montre aucun commit depuis plus de trois mois : il n'est peut-être plus maintenu." },
         ],
       },
       sources: {
@@ -1187,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'fr',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -1205,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT・Agnai・RisuAIの違い：それぞれのAIエージェントツールが本当に得意なこと',
@@ -1224,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MetaGPT マルチエージェント フレームワーク',
       'オープンソース AIエージェント と AIロールプレイチャット の違い',
     ],
-    leadAnswerBlock: '**MetaGPT、Agnai、RisuAIは「AIエージェント」の検索結果でひとまとめにされがちな、互いに無関係な三つのオープンソースプロジェクトです。しかしソフトウェアを書くのはそのうち一つだけです。** MetaGPTはマルチエージェントフレームワークで、プロダクトマネージャー・アーキテクト・エンジニア・QAといった役割をAIエージェントに割り当て、一行の要件から設計書・コード・テストを作り出します。AgnaiとRisuAIはどちらも自己ホスト可能なAIコンパニオン・ロールプレイチャットのプラットフォームで、AIキャラクターを作成して会話するためのものであり、自前のモデルを搭載する代わりにローカルまたはクラウドのLLMバックエンドに接続します。ソフトウェア作業を自動化したいならMetaGPT、AIキャラクターと会話したいならAgnaiかRisuAIが適したツールです — この二つのどちらを選ぶかは別の、より狭い問いであり、この記事では軽く触れるにとどめます。',
+    leadAnswerBlock: '⚠️ **MetaGPTは3か月以上コミットがなく、メンテナンスされていない可能性があります。利用前にプロジェクトを確認してください。** **MetaGPT、Agnai、RisuAIは「AIエージェント」の検索結果でひとまとめにされがちな、互いに無関係な三つのオープンソースプロジェクトです。しかしソフトウェアを書くのはそのうち一つだけです。** MetaGPTはマルチエージェントフレームワークで、プロダクトマネージャー・アーキテクト・エンジニア・QAといった役割をAIエージェントに割り当て、一行の要件から設計書・コード・テストを作り出します。AgnaiとRisuAIはどちらも自己ホスト可能なAIコンパニオン・ロールプレイチャットのプラットフォームで、AIキャラクターを作成して会話するためのものであり、自前のモデルを搭載する代わりにローカルまたはクラウドのLLMバックエンドに接続します。ソフトウェア作業を自動化したいならMetaGPT、AIキャラクターと会話したいならAgnaiかRisuAIが適したツールです — この二つのどちらを選ぶかは別の、より狭い問いであり、この記事では軽く触れるにとどめます。',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -1554,6 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'MetaGPT、Agnai、RisuAIは自前のAIモデルを含んでいますか?', a: 'いいえ。三つとも、自分で選択または設定した外部のモデルバックエンドに接続します — MetaGPTはそのフレームワーク設定を通じて、AgnaiとRisuAIはローカルまたはクラウドのLLM接続を通じてです。固定の内蔵モデルを含むものはありません。' },
           { q: 'MetaGPTは無料でオープンソースですか?', a: 'はい、MetaGPTはオープンソースプロジェクトとして配布されており、FoundationAgents組織のもとで保守されているGitHubリポジトリで公開されています。' },
           { q: 'MetaGPTはソフトウェア開発者の代わりになりますか?', a: 'いいえ。MetaGPTは要件を役割ベースのエージェントを通じて設計書・コード・テストに変える工程の一部を自動化しますが、その成果物は本番投入前に依然として人間によるレビュー・テスト・修正を必要とします。' },
+          { q: "MetaGPT、Agnai、RisuAIは現在もメンテナンスされていますか？", a: "RisuAIとAgnaiはGitHubのコミット履歴に最近の活動があります（[RisuAI](https://github.com/kwaroran/Risuai/commits)、[Agnai](https://github.com/agnaistic/agnai/commits)）。[MetaGPTのコミット履歴](https://github.com/FoundationAgents/MetaGPT/commits)には3か月以上コミットがなく、メンテナンスされていない可能性があります。" },
         ],
       },
       sources: {
@@ -1583,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'ja',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -1601,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI：这三个 AI 智能体工具各自到底是干什么用的',
@@ -1620,7 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MetaGPT 多智能体框架',
       '开源 AI 智能体 与 AI 角色扮演聊天 区别',
     ],
-    leadAnswerBlock: '**MetaGPT、Agnai 和 RisuAI 是三个互不相关的开源项目，在"AI 智能体"搜索结果中被归到一起，但其中只有一个真正会写软件。** MetaGPT 是一个多智能体框架：它把产品经理、架构师、工程师、QA 这些角色分配给 AI 智能体，把一行需求变成设计文档、代码和测试。Agnai 和 RisuAI 都是可自托管的 AI 陪伴/角色扮演聊天平台——用户在其中创建 AI 角色并与之对话，二者都连接本地或云端 LLM 后端，而不是自带模型。如果想自动化一项软件任务，MetaGPT 是对的工具；如果想和一个 AI 角色聊天，Agnai 或 RisuAI 才是对的工具——而在这两者之间做选择是另一个更窄的问题，本文只是略微提及。',
+    leadAnswerBlock: '⚠️ **MetaGPT 已超过三个月没有任何提交，可能已无人维护，依赖它之前请先查看项目状态。** **MetaGPT、Agnai 和 RisuAI 是三个互不相关的开源项目，在"AI 智能体"搜索结果中被归到一起，但其中只有一个真正会写软件。** MetaGPT 是一个多智能体框架：它把产品经理、架构师、工程师、QA 这些角色分配给 AI 智能体，把一行需求变成设计文档、代码和测试。Agnai 和 RisuAI 都是可自托管的 AI 陪伴/角色扮演聊天平台——用户在其中创建 AI 角色并与之对话，二者都连接本地或云端 LLM 后端，而不是自带模型。如果想自动化一项软件任务，MetaGPT 是对的工具；如果想和一个 AI 角色聊天，Agnai 或 RisuAI 才是对的工具——而在这两者之间做选择是另一个更窄的问题，本文只是略微提及。',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -1950,6 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'MetaGPT、Agnai 和 RisuAI 都自带 AI 模型吗？', a: '都不自带。三者都连接一个自己选择或配置的外部模型后端——MetaGPT 通过其框架设置，Agnai 和 RisuAI 通过本地或云端 LLM 连接。没有哪个自带固定的内置模型。' },
           { q: 'MetaGPT 是免费且开源的吗？', a: '是的，MetaGPT 作为开源项目分发，在其 GitHub 仓库中公开可见，由 FoundationAgents 组织维护。' },
           { q: 'MetaGPT 能取代软件开发者吗？', a: '不能。MetaGPT 自动化了流程的一部分——通过基于角色的智能体把需求转化为设计文档、代码和测试——但成果在投入生产使用前仍需要人工审核、测试和修正。' },
+          { q: "MetaGPT、Agnai 和 RisuAI 还在维护吗？", a: "RisuAI 和 Agnai 的 GitHub 提交记录显示近期仍有活动（[RisuAI](https://github.com/kwaroran/Risuai/commits)、[Agnai](https://github.com/agnaistic/agnai/commits)）。[MetaGPT 的提交记录](https://github.com/FoundationAgents/MetaGPT/commits)显示已超过三个月没有提交，可能已无人维护。" },
         ],
       },
       sources: {
@@ -1979,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'zh',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -1997,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI: para qué sirve realmente cada herramienta de agentes IA',
@@ -2016,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework multiagente MetaGPT',
       'agente de IA open source vs chat de roleplay con IA',
     ],
-    leadAnswerBlock: '**MetaGPT, Agnai y RisuAI son tres proyectos open source independientes que aparecen agrupados en resultados de búsqueda de "agente de IA", pero solo uno de ellos escribe software.** MetaGPT es un framework multiagente: asigna a agentes de IA roles como Product Manager, Arquitecto, Ingeniero y QA para convertir un requisito de una línea en documentos de diseño, código y pruebas. Agnai y RisuAI son dos plataformas de chat de compañero y roleplay con IA autoalojables — creas personajes de IA y hablas con ellos, y ambas se conectan a backends LLM locales o en la nube en lugar de traer su propio modelo. Si quieres automatizar una tarea de software, MetaGPT es la herramienta. Si quieres chatear con un personaje de IA, Agnai o RisuAI es la herramienta — y elegir entre estas dos es una pregunta separada, más concreta, que este artículo solo roza.',
+    leadAnswerBlock: '⚠️ **MetaGPT lleva más de tres meses sin ningún commit y podría estar sin mantenimiento: revisa el proyecto antes de depender de él.** **MetaGPT, Agnai y RisuAI son tres proyectos open source independientes que aparecen agrupados en resultados de búsqueda de "agente de IA", pero solo uno de ellos escribe software.** MetaGPT es un framework multiagente: asigna a agentes de IA roles como Product Manager, Arquitecto, Ingeniero y QA para convertir un requisito de una línea en documentos de diseño, código y pruebas. Agnai y RisuAI son dos plataformas de chat de compañero y roleplay con IA autoalojables — creas personajes de IA y hablas con ellos, y ambas se conectan a backends LLM locales o en la nube en lugar de traer su propio modelo. Si quieres automatizar una tarea de software, MetaGPT es la herramienta. Si quieres chatear con un personaje de IA, Agnai o RisuAI es la herramienta — y elegir entre estas dos es una pregunta separada, más concreta, que este artículo solo roza.',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -2346,6 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿MetaGPT, Agnai y RisuAI incluyen sus propios modelos de IA?', a: 'No. Los tres se conectan a un backend de modelo externo que eliges o configuras — MetaGPT mediante la configuración de su framework, y Agnai y RisuAI mediante conexiones LLM locales o en la nube. Ninguno trae un modelo fijo integrado.' },
           { q: '¿Es MetaGPT gratuito y open source?', a: 'Sí, MetaGPT se distribuye como proyecto open source, visible públicamente en su repositorio de GitHub, mantenido bajo la organización FoundationAgents.' },
           { q: '¿Puede MetaGPT reemplazar a un desarrollador de software?', a: 'No. MetaGPT automatiza partes del proceso — convertir un requisito en un documento de diseño, código y pruebas mediante agentes con roles —, pero el resultado sigue necesitando revisión humana, pruebas y corrección antes de usarse en producción.' },
+          { q: "¿Siguen manteniéndose MetaGPT, Agnai y RisuAI?", a: "RisuAI y Agnai muestran actividad reciente en su historial de GitHub ([RisuAI](https://github.com/kwaroran/Risuai/commits), [Agnai](https://github.com/agnaistic/agnai/commits)). El [historial de MetaGPT](https://github.com/FoundationAgents/MetaGPT/commits) no muestra ningún commit desde hace más de tres meses, así que podría estar sin mantenimiento." },
         ],
       },
       sources: {
@@ -2375,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'es',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -2393,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI: para que serve cada ferramenta de agentes de IA',
@@ -2412,7 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework multiagente MetaGPT',
       'agente de IA open source vs chat de roleplay com IA',
     ],
-    leadAnswerBlock: '**MetaGPT, Agnai e RisuAI são três projetos open source independentes que aparecem agrupados em resultados de busca de "agente de IA", mas apenas um deles escreve software.** O MetaGPT é um framework multiagente: atribui a agentes de IA papéis como Product Manager, Arquiteto, Engenheiro e QA para transformar um requisito de uma linha em documentos de design, código e testes. Agnai e RisuAI são duas plataformas de chat de companhia e roleplay com IA auto-hospedáveis — você cria personagens de IA e conversa com eles, e ambas se conectam a backends LLM locais ou na nuvem em vez de trazer seu próprio modelo. Se você quer automatizar uma tarefa de software, o MetaGPT é a ferramenta certa. Se quer conversar com um personagem de IA, Agnai ou RisuAI é a ferramenta certa — e escolher entre esses dois é uma questão separada, mais específica, que este artigo apenas toca de leve.',
+    leadAnswerBlock: '⚠️ **O MetaGPT está há mais de três meses sem nenhum commit e pode estar sem manutenção: confira o projeto antes de depender dele.** **MetaGPT, Agnai e RisuAI são três projetos open source independentes que aparecem agrupados em resultados de busca de "agente de IA", mas apenas um deles escreve software.** O MetaGPT é um framework multiagente: atribui a agentes de IA papéis como Product Manager, Arquiteto, Engenheiro e QA para transformar um requisito de uma linha em documentos de design, código e testes. Agnai e RisuAI são duas plataformas de chat de companhia e roleplay com IA auto-hospedáveis — você cria personagens de IA e conversa com eles, e ambas se conectam a backends LLM locais ou na nuvem em vez de trazer seu próprio modelo. Se você quer automatizar uma tarefa de software, o MetaGPT é a ferramenta certa. Se quer conversar com um personagem de IA, Agnai ou RisuAI é a ferramenta certa — e escolher entre esses dois é uma questão separada, mais específica, que este artigo apenas toca de leve.',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -2742,6 +2748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'MetaGPT, Agnai e RisuAI incluem seus próprios modelos de IA?', a: 'Não. Os três se conectam a um backend de modelo externo escolhido ou configurado por você — o MetaGPT por meio de suas configurações de framework, e Agnai e RisuAI por meio de conexões LLM locais ou na nuvem. Nenhum traz um modelo fixo embutido.' },
           { q: 'O MetaGPT é gratuito e open source?', a: 'Sim, o MetaGPT é distribuído como projeto open source, visível publicamente em seu repositório GitHub, mantido sob a organização FoundationAgents.' },
           { q: 'O MetaGPT pode substituir um desenvolvedor de software?', a: 'Não. O MetaGPT automatiza partes do processo — transformar um requisito em um documento de design, código e testes por meio de agentes com papéis —, mas o resultado ainda precisa de revisão humana, testes e correção antes do uso em produção.' },
+          { q: "MetaGPT, Agnai e RisuAI ainda têm manutenção?", a: "RisuAI e Agnai mostram atividade recente no histórico do GitHub ([RisuAI](https://github.com/kwaroran/Risuai/commits), [Agnai](https://github.com/agnaistic/agnai/commits)). O [histórico do MetaGPT](https://github.com/FoundationAgents/MetaGPT/commits) não mostra nenhum commit há mais de três meses, então ele pode estar sem manutenção." },
         ],
       },
       sources: {
@@ -2771,7 +2778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -2789,7 +2796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT مقابل Agnai مقابل RisuAI: ما الذي تُستخدم فيه كل أداة وكلاء ذكاء اصطناعي فعليًا',
@@ -2808,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'إطار عمل MetaGPT متعدد الوكلاء',
       'وكيل ذكاء اصطناعي مفتوح المصدر مقابل دردشة تقمص أدوار بالذكاء الاصطناعي',
     ],
-    leadAnswerBlock: '**MetaGPT وAgnai وRisuAI ثلاثة مشاريع مفتوحة المصدر مستقلة عن بعضها، تُجمَع في نتائج بحث "وكيل الذكاء الاصطناعي"، لكن واحدة منها فقط تكتب برمجيات فعليًا.** MetaGPT إطار عمل متعدد الوكلاء: يُسند لوكلاء الذكاء الاصطناعي أدوارًا مثل مدير المنتج والمهندس المعماري والمطور ومختبر الجودة لتحويل متطلب من سطر واحد إلى مستندات تصميم وأكواد واختبارات. أما Agnai وRisuAI فهما منصتا دردشة رفيق/تقمص أدوار بالذكاء الاصطناعي قابلتان للاستضافة الذاتية — تُنشئ فيهما شخصيات ذكاء اصطناعي وتتحدث معها، وكلاهما يتصل بخوادم LLM محلية أو سحابية بدلًا من تضمين نموذجه الخاص. إذا أردت أتمتة مهمة برمجية، فـMetaGPT هي الأداة المناسبة. وإذا أردت الدردشة مع شخصية ذكاء اصطناعي، فـAgnai أو RisuAI هي الأداة المناسبة — أما الاختيار بينهما فمسألة منفصلة وأضيق، لا يتطرق إليها هذا المقال إلا بشكل خفيف.',
+    leadAnswerBlock: '⚠️ **لم يتلقَّ MetaGPT أي commit منذ أكثر من ثلاثة أشهر وربما لم يعد قيد الصيانة، فتحقق من المشروع قبل الاعتماد عليه.** **MetaGPT وAgnai وRisuAI ثلاثة مشاريع مفتوحة المصدر مستقلة عن بعضها، تُجمَع في نتائج بحث "وكيل الذكاء الاصطناعي"، لكن واحدة منها فقط تكتب برمجيات فعليًا.** MetaGPT إطار عمل متعدد الوكلاء: يُسند لوكلاء الذكاء الاصطناعي أدوارًا مثل مدير المنتج والمهندس المعماري والمطور ومختبر الجودة لتحويل متطلب من سطر واحد إلى مستندات تصميم وأكواد واختبارات. أما Agnai وRisuAI فهما منصتا دردشة رفيق/تقمص أدوار بالذكاء الاصطناعي قابلتان للاستضافة الذاتية — تُنشئ فيهما شخصيات ذكاء اصطناعي وتتحدث معها، وكلاهما يتصل بخوادم LLM محلية أو سحابية بدلًا من تضمين نموذجه الخاص. إذا أردت أتمتة مهمة برمجية، فـMetaGPT هي الأداة المناسبة. وإذا أردت الدردشة مع شخصية ذكاء اصطناعي، فـAgnai أو RisuAI هي الأداة المناسبة — أما الاختيار بينهما فمسألة منفصلة وأضيق، لا يتطرق إليها هذا المقال إلا بشكل خفيف.',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -3138,6 +3145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل تتضمن MetaGPT وAgnai وRisuAI نماذج ذكاء اصطناعي خاصة بها؟', a: 'لا. تتصل الثلاثة بخادم نموذج خارجي تختاره أو تُهيئه — MetaGPT عبر إعدادات إطار عملها، وAgnai وRisuAI عبر اتصالات LLM محلية أو سحابية. لا تتضمن أي منها نموذجًا ثابتًا مضمّنًا.' },
           { q: 'هل MetaGPT مجانية ومفتوحة المصدر؟', a: 'نعم، تُوزَّع MetaGPT كمشروع مفتوح المصدر، متاح للاطلاع العام على مستودعها في GitHub، وتُصان تحت منظمة FoundationAgents.' },
           { q: 'هل يمكن لـMetaGPT أن تحل محل مطور برمجيات؟', a: 'لا. تُؤتمت MetaGPT أجزاء من العملية — تحويل متطلب إلى مستند تصميم وأكواد واختبارات عبر وكلاء بأدوار محددة — لكن المخرجات ما زالت بحاجة إلى مراجعة واختبار وتصحيح بشري قبل الاستخدام في الإنتاج.' },
+          { q: "هل ما زالت MetaGPT وAgnai وRisuAI قيد الصيانة؟", a: "يُظهر سجل GitHub نشاطًا حديثًا لكل من [RisuAI](https://github.com/kwaroran/Risuai/commits) و[Agnai](https://github.com/agnaistic/agnai/commits). أما [سجل MetaGPT](https://github.com/FoundationAgents/MetaGPT/commits) فلا يُظهر أي commit منذ أكثر من ثلاثة أشهر، لذا ربما لم يعد قيد الصيانة." },
         ],
       },
       sources: {
@@ -3167,7 +3175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'ar',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -3185,7 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'MetaGPT vs Agnai vs RisuAI: 각 AI 에이전트 도구가 실제로 하는 일',
@@ -3204,7 +3212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MetaGPT 멀티 에이전트 프레임워크',
       '오픈소스 AI 에이전트 와 AI 롤플레이 채팅 차이',
     ],
-    leadAnswerBlock: '**MetaGPT, Agnai, RisuAI는 "AI 에이전트" 검색 결과에서 하나로 묶이는 세 개의 서로 무관한 오픈소스 프로젝트이지만, 그중 실제로 소프트웨어를 작성하는 것은 하나뿐입니다.** MetaGPT는 멀티 에이전트 프레임워크로, 제품 관리자, 아키텍트, 엔지니어, QA 같은 역할을 AI 에이전트에게 부여해 한 줄짜리 요구사항을 설계 문서, 코드, 테스트로 바꿉니다. Agnai와 RisuAI는 모두 자체 호스팅이 가능한 AI 컴패니언/롤플레이 채팅 플랫폼으로, AI 캐릭터를 만들고 대화하는 용도이며, 자체 모델을 탑재하는 대신 로컬 또는 클라우드 LLM 백엔드에 연결됩니다. 소프트웨어 작업을 자동화하고 싶다면 MetaGPT가 맞는 도구입니다. AI 캐릭터와 대화하고 싶다면 Agnai나 RisuAI가 맞는 도구입니다 — 이 둘 중 어느 것을 선택할지는 별개의, 더 좁은 질문이며 이 글은 그 부분만 가볍게 다룹니다.',
+    leadAnswerBlock: '⚠️ **MetaGPT는 3개월 넘게 커밋이 없어 유지보수가 중단되었을 수 있으니 사용 전에 프로젝트를 확인하세요.** **MetaGPT, Agnai, RisuAI는 "AI 에이전트" 검색 결과에서 하나로 묶이는 세 개의 서로 무관한 오픈소스 프로젝트이지만, 그중 실제로 소프트웨어를 작성하는 것은 하나뿐입니다.** MetaGPT는 멀티 에이전트 프레임워크로, 제품 관리자, 아키텍트, 엔지니어, QA 같은 역할을 AI 에이전트에게 부여해 한 줄짜리 요구사항을 설계 문서, 코드, 테스트로 바꿉니다. Agnai와 RisuAI는 모두 자체 호스팅이 가능한 AI 컴패니언/롤플레이 채팅 플랫폼으로, AI 캐릭터를 만들고 대화하는 용도이며, 자체 모델을 탑재하는 대신 로컬 또는 클라우드 LLM 백엔드에 연결됩니다. 소프트웨어 작업을 자동화하고 싶다면 MetaGPT가 맞는 도구입니다. AI 캐릭터와 대화하고 싶다면 Agnai나 RisuAI가 맞는 도구입니다 — 이 둘 중 어느 것을 선택할지는 별개의, 더 좁은 질문이며 이 글은 그 부분만 가볍게 다룹니다.',
     quickAnswerTop: {
       en: {
         question: "What's the difference between MetaGPT, Agnai, and RisuAI?",
@@ -3534,6 +3542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'MetaGPT, Agnai, RisuAI는 자체 AI 모델을 포함하나요?', a: '아니요. 셋 다 직접 선택하거나 설정한 외부 모델 백엔드에 연결됩니다 — MetaGPT는 프레임워크 설정을 통해, Agnai와 RisuAI는 로컬 또는 클라우드 LLM 연결을 통해서입니다. 고정 내장 모델을 갖춘 것은 하나도 없습니다.' },
           { q: 'MetaGPT는 무료이며 오픈소스인가요?', a: '네, MetaGPT는 오픈소스 프로젝트로 배포되며, FoundationAgents 조직 아래에서 유지 관리되는 GitHub 저장소에서 공개적으로 확인할 수 있습니다.' },
           { q: 'MetaGPT가 소프트웨어 개발자를 대체할 수 있나요?', a: '아니요. MetaGPT는 역할 기반 에이전트를 통해 요구사항을 설계 문서, 코드, 테스트로 바꾸는 과정의 일부를 자동화하지만, 그 결과물은 프로덕션에 사용하기 전에 여전히 사람의 검토, 테스트, 수정이 필요합니다.' },
+          { q: "MetaGPT, Agnai, RisuAI는 아직 유지보수되고 있나요?", a: "RisuAI와 Agnai는 GitHub 커밋 기록에서 최근 활동이 확인됩니다([RisuAI](https://github.com/kwaroran/Risuai/commits), [Agnai](https://github.com/agnaistic/agnai/commits)). [MetaGPT 커밋 기록](https://github.com/FoundationAgents/MetaGPT/commits)에는 3개월 넘게 커밋이 없어 유지보수가 중단되었을 수 있습니다." },
         ],
       },
       sources: {
@@ -3563,7 +3572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/metagpt-agnai-risuai-explained',
       inLanguage: 'ko',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',

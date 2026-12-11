@@ -1,0 +1,29 @@
+
+## 2026-12-11 (vs 393144d70)
+- ⚠️ **No MetaGPT update since 21 January 2026: it may be unmaintained, so check the project before relying on it.** **MetaGPT, Agnai, and RisuAI are three unrelated open-source projects that get grouped together in "AI agent" search results, but only one of them writes software.** MetaGPT is a multi-
+- Are MetaGPT, Agnai and RisuAI still maintained?
+- RisuAI and Agnai are: their latest commits on GitHub are dated [11 December 2026](https://github.com/kwaroran/Risuai/commits) and [25 November 2026](https://github.com/agnaistic/agnai/commits). MetaGPT's latest commit is dated [21 January 2026](https://github.com/FoundationAgents/MetaGPT/commits), s
+- ⚠️ **Kein MetaGPT-Update seit dem 21. Januar 2026: Das Projekt wird möglicherweise nicht mehr gepflegt, prüfen Sie es vor dem Einsatz.** **MetaGPT, Agnai und RisuAI sind drei voneinander unabhängige Open-Source-Projekte, die in „KI-Agent"-Suchergebnissen zusammen auftauchen, aber nur eines davon sch
+- Werden MetaGPT, Agnai und RisuAI noch gepflegt?
+- RisuAI und Agnai ja: Ihre jüngsten Commits auf GitHub stammen vom [11. Dezember 2026](https://github.com/kwaroran/Risuai/commits) und vom [25. November 2026](https://github.com/agnaistic/agnai/commits). Der jüngste Commit von MetaGPT stammt vom [21. Januar 2026](https://github.com/FoundationAgents/M
+- ⚠️ **Aucune mise à jour de MetaGPT depuis le 21 janvier 2026 : il n'est peut-être plus maintenu, vérifiez le projet avant de vous y fier.** **MetaGPT, Agnai et RisuAI sont trois projets open source indépendants qui se retrouvent regroupés dans les résultats de recherche « agent IA », mais un seul d'
+- MetaGPT, Agnai et RisuAI sont-ils encore maintenus ?
+- RisuAI et Agnai, oui : leurs derniers commits sur GitHub datent du [11 décembre 2026](https://github.com/kwaroran/Risuai/commits) et du [25 novembre 2026](https://github.com/agnaistic/agnai/commits). Le dernier commit de MetaGPT date du [21 janvier 2026](https://github.com/FoundationAgents/MetaGPT/c
+- ⚠️ **MetaGPTは2026年1月21日以降更新がありません。メンテナンスされていない可能性があるため、利用前にプロジェクトを確認してください。** **MetaGPT、Agnai、RisuAIは「AIエージェント」の検索結果でひとまとめにされがちな、互いに無関係な三つのオープンソースプロジェクトです。しかしソフトウェアを書くのはそのうち一つだけです。** MetaGPTはマルチエージェントフレームワークで、プロダクトマネージャー・アーキテクト・エンジニア・QAといった役割をAIエージェントに割り当て、一行の要件から設計書・コード・テストを作り出します。AgnaiとRisuAIはどちらも
+- MetaGPT、Agnai、RisuAIは現在もメンテナンスされていますか？
+- RisuAIとAgnaiは続いています。GitHubの最新コミットはそれぞれ[2026年12月11日](https://github.com/kwaroran/Risuai/commits)と[2026年11月25日](https://github.com/agnaistic/agnai/commits)です。MetaGPTの最新コミットは[2026年1月21日](https://github.com/FoundationAgents/MetaGPT/commits)のため、メンテナンスされていない可能性があります。2026年12月11日に確認しました。
+- ⚠️ **MetaGPT 自 2026年1月21日以来没有更新，可能已无人维护，依赖它之前请先查看项目状态。** **MetaGPT、Agnai 和 RisuAI 是三个互不相关的开源项目，在"AI 智能体"搜索结果中被归到一起，但其中只有一个真正会写软件。** MetaGPT 是一个多智能体框架：它把产品经理、架构师、工程师、QA 这些角色分配给 AI 智能体，把一行需求变成设计文档、代码和测试。Agnai 和 RisuAI 都是可自托管的 AI 陪伴/角色扮演聊天平台——用户在其中创建 AI 角色并与之对话，二者都连接本地或云端 LLM 后端，而不是自带模型。如果想自动化一项软件任务，Me
+- MetaGPT、Agnai 和 RisuAI 还在维护吗？
+- RisuAI 和 Agnai 仍在维护：它们在 GitHub 上的最新提交分别是 [2026年12月11日](https://github.com/kwaroran/Risuai/commits) 和 [2026年11月25日](https://github.com/agnaistic/agnai/commits)。MetaGPT 的最新提交是 [2026年1月21日](https://github.com/FoundationAgents/MetaGPT/commits)，可能已无人维护。核查日期：2026年12月11日。
+- ⚠️ **MetaGPT no se actualiza desde el 21 de enero de 2026: podría estar sin mantenimiento, revisa el proyecto antes de depender de él.** **MetaGPT, Agnai y RisuAI son tres proyectos open source independientes que aparecen agrupados en resultados de búsqueda de "agente de IA", pero solo uno de ellos 
+- ¿Siguen manteniéndose MetaGPT, Agnai y RisuAI?
+- RisuAI y Agnai sí: sus últimos commits en GitHub son del [11 de diciembre de 2026](https://github.com/kwaroran/Risuai/commits) y del [25 de noviembre de 2026](https://github.com/agnaistic/agnai/commits). El último commit de MetaGPT es del [21 de enero de 2026](https://github.com/FoundationAgents/Met
+- ⚠️ **MetaGPT sem atualizações desde 21 de janeiro de 2026: pode estar sem manutenção, confira o projeto antes de depender dele.** **MetaGPT, Agnai e RisuAI são três projetos open source independentes que aparecem agrupados em resultados de busca de "agente de IA", mas apenas um deles escreve softwar
+- MetaGPT, Agnai e RisuAI ainda têm manutenção?
+- RisuAI e Agnai sim: os commits mais recentes no GitHub são de [11 de dezembro de 2026](https://github.com/kwaroran/Risuai/commits) e [25 de novembro de 2026](https://github.com/agnaistic/agnai/commits). O commit mais recente do MetaGPT é de [21 de janeiro de 2026](https://github.com/FoundationAgents
+- ⚠️ **لا تحديث لـ MetaGPT منذ 21 يناير 2026: ربما لم يعد قيد الصيانة، فتحقق من المشروع قبل الاعتماد عليه.** **MetaGPT وAgnai وRisuAI ثلاثة مشاريع مفتوحة المصدر مستقلة عن بعضها، تُجمَع في نتائج بحث "وكيل الذكاء الاصطناعي"، لكن واحدة منها فقط تكتب برمجيات فعليًا.** MetaGPT إطار عمل متعدد الوكلاء: يُسند
+- هل ما زالت MetaGPT وAgnai وRisuAI قيد الصيانة؟
+- RisuAI وAgnai نعم: يعود أحدث commit لهما على GitHub إلى [11 ديسمبر 2026](https://github.com/kwaroran/Risuai/commits) و[25 نوفمبر 2026](https://github.com/agnaistic/agnai/commits). أما أحدث commit لـ MetaGPT فيعود إلى [21 يناير 2026](https://github.com/FoundationAgents/MetaGPT/commits)، لذا ربما لم ي
+- ⚠️ **MetaGPT는 2026년 1월 21일 이후 업데이트가 없습니다. 유지보수가 중단되었을 수 있으니 사용 전에 프로젝트를 확인하세요.** **MetaGPT, Agnai, RisuAI는 "AI 에이전트" 검색 결과에서 하나로 묶이는 세 개의 서로 무관한 오픈소스 프로젝트이지만, 그중 실제로 소프트웨어를 작성하는 것은 하나뿐입니다.** MetaGPT는 멀티 에이전트 프레임워크로, 제품 관리자, 아키텍트, 엔지니어, QA 같은 역할을 AI 에이전트에게 부여해 한 줄짜리 요구사항을 설계 문서, 코드, 테스트로 바꿉니다. Agnai와
+- MetaGPT, Agnai, RisuAI는 아직 유지보수되고 있나요?
+- RisuAI와 Agnai는 그렇습니다. GitHub의 최신 커밋 날짜가 각각 [2026년 12월 11일](https://github.com/kwaroran/Risuai/commits)과 [2026년 11월 25일](https://github.com/agnaistic/agnai/commits)입니다. MetaGPT의 최신 커밋은 [2026년 1월 21일](https://github.com/FoundationAgents/MetaGPT/commits)이어서 유지보수가 중단되었을 수 있습니다. 2026년 12월 11일에 확인했습니다.
