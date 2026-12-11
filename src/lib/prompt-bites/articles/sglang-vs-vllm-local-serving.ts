@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/sglang-vs-vllm-local-serving-overview-hero-en.webp',
     title: "SGLang vs vLLM for Local Serving (2026): Which One?",
     seoTitle: "SGLang vs vLLM for Local Serving (2026): Which One?",
-    metaDescription: "SGLang vs vLLM 2026: both cache shared prompt prefixes and support structured output. What differs, what vLLM 0.35 and SGLang 1.0 changed, which to use.",
+    metaDescription: "SGLang vs vLLM 2026: both cache shared prompt prefixes and support structured output. What differs, what SGLang 1.0 changed, and which one you should use.",
     publishDate: '2026-07-15',
     dateModified: "2026-12-11",
     freshness_tier: "semi_annual",
