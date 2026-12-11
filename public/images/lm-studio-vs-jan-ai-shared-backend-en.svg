@@ -5,7 +5,7 @@
   <!-- LM Studio app box -->
   <rect x="60" y="60" width="300" height="120" rx="6" fill="#FFFFFF" stroke="#7D5260" stroke-width="2"/>
   <rect x="60" y="60" width="300" height="4" rx="0" fill="#7D5260"/>
-  <text x="210" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7D5260" text-anchor="middle">LM Studio 0.4.26</text>
+  <text x="210" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7D5260" text-anchor="middle">LM Studio 0.4.31</text>
   <text x="80" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#49454F">Polished UI, built-in model store</text>
   <text x="80" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#49454F">Closed source, free for work</text>
   <text x="80" y="144" font-family="'SF Mono', Monaco, monospace" font-size="11" font-weight="700" fill="#1C1B1F">Windows / macOS / Linux</text>
@@ -14,7 +14,7 @@
   <!-- Jan AI app box -->
   <rect x="440" y="60" width="300" height="120" rx="6" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
   <rect x="440" y="60" width="300" height="4" rx="0" fill="#6750A4"/>
-  <text x="590" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#6750A4" text-anchor="middle">Jan AI 0.8.6</text>
+  <text x="590" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#6750A4" text-anchor="middle">Jan AI 0.8.8</text>
   <text x="460" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#49454F">Open source (Apache 2.0)</text>
   <text x="460" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#49454F">MCP servers and extensions</text>
   <text x="460" y="144" font-family="'SF Mono', Monaco, monospace" font-size="11" font-weight="700" fill="#1C1B1F">Windows / macOS / Linux</text>
