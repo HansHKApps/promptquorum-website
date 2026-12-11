@@ -228,6 +228,20 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 
 **If no GSC data comes back (after the 28 d -> 90 d -> ladder):** do not ask the operator to paste. Data returned → run the analyses above. Empty → switch to No-GSC mode below and run the FULL refresh process anyway (Steps 1–6 all still run). Never stop the update, and never skip the meta review, because data is missing. Never fabricate query data.
 
+### Step 0.5: Competitor Gap Check (MANDATORY when GSC data exists; owner decision 2026-12-11)
+
+**Why:** a same-query test on 28 refreshed pages against 84 untouched pages (desktop, 4 Sep-8 Oct vs 13 Nov-10 Dec 2026) showed no proven position gain: refreshed pages stayed flat, untouched pages slipped. Step 0 widens query coverage (more impressions); nothing in the protocol looked at who ranks above the page. This step does.
+
+**Which queries:** from the Step 0 pull, take queries with average position 4 to 15 and at least 50 impressions in the window, max 3 per page (highest impressions first). Skip brand-name head queries, typos and operator/off-topic queries. Skip queries already at position 1 to 3.
+
+**What to do, per selected query (WebSearch, then WebFetch of the top 3 results; max 3 queries x 3 pages per page):**
+1. Open the pages ranking 1 to 3 for the query. Note which sub-topics, questions, tables, examples, numbers, tools and sources they cover.
+2. List what they cover that the page does not (the gap). Do not copy text; take the topics and structure only, then write it from primary sources in the site's own words (GEO rules, copyright rules apply).
+3. Add the missing sections, table rows, FAQ entries or examples to the page, and add internal links to the page from 2 to 3 related pages (and from the page to related pages) using the query's wording as anchor text.
+4. Record in the Step 6 report: query, position, impressions, the 3 competitor URLs, the gap found, what was added. A query with no real gap is reported as "no gap", never filled with filler.
+
+**Measure it:** log the page with `seo:log` as usual, then compare same-query position against never-edited control pages at T+28/T+56 (fixed pre-window impression weights, queries present in both windows with at least 5 impressions before). Position per query is the success measure of this step, not page-level impressions.
+
 #### No-GSC mode: the Data-Free Meta Review
 
 When no GSC data exists, review the meta fields against the page itself instead of query data. Intent proxy = the page's own content + web research + the freshness tier. For **every locale block** (en, de, fr, ja, zh, es, pt, ar, ko), check and fix:
