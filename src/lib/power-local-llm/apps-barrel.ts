@@ -171,6 +171,7 @@ import { app as app_wafflenote } from './apps/wafflenote'
 import { app as app_vostlinx } from './apps/vostlinx'
 import { app as app_outlier } from './apps/outlier'
 import { app as app_readanydoc } from './apps/readanydoc'
+import { app as app_chattermate } from './apps/chattermate'
 import { app as app_pocketbot } from './apps/pocketbot'
 import { app as app_chocky } from './apps/chocky'
 import { app as app_diffusionbear } from './apps/diffusionbear'
@@ -853,6 +854,7 @@ export const localAiApps: ToolRecord[] = [
   app_vostlinx,
   app_outlier,
   app_readanydoc,
+  app_chattermate,
   app_pocketbot,
   app_chocky,
   app_diffusionbear,

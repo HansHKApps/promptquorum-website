@@ -818,6 +818,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'parrot-review',
   'xberg-review',
   'readanydoc-review',
+  'chattermate-review',
 
   // PDF parser reviews — 2026-11-16
   'marker-review',

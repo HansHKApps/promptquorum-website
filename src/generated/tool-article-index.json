@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 208,
+    "totalCount": 209,
     "capped": true
   },
   "vLLM": {
@@ -17131,6 +17131,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "ChatterMate": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chattermate-review",
+        "title": "ChatterMate Review: Self-Hosted AI Customer Support With a Local Model",
+        "url": "/power-local-llm/chattermate-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Pocketbot": {
