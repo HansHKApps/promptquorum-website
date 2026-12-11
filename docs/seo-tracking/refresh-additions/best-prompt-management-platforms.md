@@ -1,0 +1,728 @@
+
+## 2026-12-11 (vs HEAD)
+- Best Prompt Management Tools & Platforms 2026
+- Compare prompt management tools 2026: PromptHub, PromptLayer, LangSmith, Langfuse and Portkey on versioning, review, release control and listed prices.
+- **Prompt management platforms solve three problems: where to store prompts, how to version them, and how to release them to production.** PromptHub offers Git-style review, PromptLayer pairs a prompt registry with request logging, LangSmith ties prompt versions to tracing, and Langfuse is the open-s
+- **A prompt management platform stores, versions and releases AI prompts for teams. Pick PromptHub for merge-request review, PromptLayer for release labels plus request logs, LangSmith if you already trace with it, and Langfuse if you need to self-host.**
+- PromptHub: Git-Style Review
+- PromptLayer: Registry and Logging
+- LangSmith: Versions and Tracing
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: Git-style versioning with branches and merge requests for team review
+- PromptLayer: prompt registry with release labels such as prod and staging, plus request logging
+- LangSmith: prompt commits, tags and staging/production environments next to tracing
+- Langfuse: open-source prompt versioning with labels; can be self-hosted
+- Portkey: gateway with prompt versions; renamed Prisma AIRS AI Gateway under Palo Alto Networks
+- Vellum: confirm in writing that the developer platform is still sold before starting a new project on it
+- **Prompt management platforms answer the question "where do our prompts live?"** Without one, teams often edit prompts in notebooks or application code, lose track of which version is live, and cannot roll back quickly. A management platform adds version history, team review, controlled releases (st
+- PromptHub: Git-Style Versioning and Review
+- **[PromptHub](https://www.prompthub.us) treats prompts like code: versions, branches and merge requests.** After editing a prompt you open a merge request so colleagues can review the change before it is deployed. An API fetches or runs the latest prompt from a branch, and evaluator pipelines can ru
+- Fits teams that want a code-review-style workflow for prompts
+- The free plan covers public prompts only; private prompts need a paid plan
+- Vellum: Check the Current Status First
+- **Vellum’s public website now presents a personal AI assistant, not a prompt platform.** Its [pricing page](https://www.vellum.ai/pricing) lists only assistant plans, while the [developer documentation](https://docs.vellum.ai) for Prompts, Workflows and Deployments, including release tags, is still 
+- Existing customers: ask Vellum in writing about the future of your deployments and export your prompts
+- New projects: compare the other tools here first
+- Pricing: we found no public price for the developer platform
+- PromptLayer: Prompt Registry and Request Logging
+- **[PromptLayer](https://www.promptlayer.com) combines a prompt registry with request logging.** The [registry](https://docs.promptlayer.com/features/prompt-registry/overview) keeps versions with commit messages and diffs. Release labels such as prod or staging decide which version your application l
+- Fits teams that want prompt releases and request logs in one product
+- Check the plan: the pricing page lists deployment approvals under Enterprise
+- LangSmith: Prompt Versions Next to Tracing
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts) versions prompts and traces the application that uses them.** Every saved change creates a commit, tags point to specific commits, and staging and production environments let you promote or [roll back a version](https://docs.langchai
+- Fits teams already using LangChain or LangSmith tracing
+- Prompt Hub and Playground are listed on every plan
+- Pricing: Developer $0/seat; Plus $39/seat/mo (usage billed on top)
+- Portkey: Gateway, Now Prisma AIRS AI Gateway
+- **Portkey is a gateway that routes requests to many LLM providers and also versions prompts.** Its [prompt versioning](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning) keeps immutable versions that you publish and tag with labels such as production or staging. [Palo Alto 
+- Fits teams that need multi-provider routing and fallbacks along with prompt versions
+- Confirm which entity holds your contract and support agreement
+- Pricing: no public list price found; the old pricing page redirects to Palo Alto Networks
+- Langfuse: Open-Source Prompt Management
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview) is an open-source platform that stores and versions prompts and links them to traces.** Labels manage releases across environments, and SDKs cache prompts on the client side. [ClickHouse acquired Langfuse](https://langfuse.com/blog/j
+- Fits teams that want to run prompt management on their own infrastructure
+- Non-developers can edit prompts in the web UI
+- Pricing: open source to self-host; see the vendor site for cloud plans
+- **For most teams, using an existing tool is less work than building one.** A home-grown system needs a prompt store, versioning, an API, permissions, audit logs and a UI, and someone has to maintain them. Build only if you have requirements no tool covers; if data residency is the issue, look at a s
+- **Feature overview, based on each vendor’s own documentation:**
+- Free / $12/mo / $20/user/mo
+- Release labels, approvals
+- **Start from your biggest problem.** Need non-developers and developers to review changes: PromptHub. Need to switch live versions without a deploy, with logs: PromptLayer. Already tracing with LangSmith: use its prompts. Must self-host: Langfuse. Need routing and fallbacks across providers: a gatew
+- Keeping prompts in spreadsheets or chat threads: nobody can tell which version is live. Put them in one versioned place.
+- Releasing prompt changes without a test set: collect real inputs with expected results and run them before each release.
+- Overwriting the live prompt directly: use labels or environments so you can roll back to the previous version.
+- Not checking vendor status: several tools in this market changed owners or direction. Keep an export of your prompts. [Humanloop](https://humanloop.com), for example, has announced it is sunsetting its platform.
+- Prompt management means storing prompts outside application code, versioning every change, reviewing changes and controlling which version runs in production.
+- As soon as several people edit prompts, you need to know who changed what, which version is live and how to go back. A platform provides that history and release control.
+- Which prompt management tools support approval workflows?
+- PromptHub uses merge requests for team review and approval. PromptLayer lets you protect release labels with approval flows; its pricing page lists deployment approvals under the Enterprise plan.
+- How do I roll back to a previous prompt version?
+- Point the production label, tag or environment back to the earlier version. PromptLayer, LangSmith, Langfuse and Portkey all let your application load prompts by version or label.
+- Is there an open-source prompt management tool?
+- Yes. Langfuse is open source, can be self-hosted, and includes prompt versioning with labels.
+- Is Vellum still a prompt management platform?
+- Vellum’s developer documentation for prompt deployments is still online, but its public website and pricing page now present a personal AI assistant. Ask Vellum about the current offer before relying on it.
+- What happened to Portkey?
+- Palo Alto Networks completed its acquisition of Portkey on May 29, 2026. Portkey now appears as Prisma AIRS AI Gateway.
+- Only if existing tools cannot meet a specific requirement. Otherwise you would maintain versioning, permissions and audit logs yourself.
+- Is prompt management the same as AI-search (AEO) prompt tracking?
+- No. Prompt management controls the prompts your own application sends to a model. AEO prompt tracking watches how AI assistants answer questions about your brand, which these tools are not built for.
+- [PromptHub: prompt versioning](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: pricing](https://www.prompthub.us/pricing)
+- [PromptLayer: prompt registry documentation](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: pricing](https://www.promptlayer.com/pricing)
+- [LangSmith: manage prompts](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: pricing](https://www.langchain.com/pricing)
+- [Langfuse: prompt management](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: joining ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: acquisition of Portkey completed](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: prompt versioning documentation](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: developer documentation](https://docs.vellum.ai)
+- Beste Prompt-Management-Tools 2026 im Vergleich
+- Prompt-Management-Tools 2026 im Vergleich: PromptHub, PromptLayer, LangSmith, Langfuse und Portkey – Versionierung, Review, Release-Steuerung und Preise.
+- **Prompt-Management-Plattformen lösen drei Probleme: Wo Prompts gespeichert werden, wie man sie versioniert und wie man sie produktiv ausrollt.** PromptHub bietet Review im Git-Stil, PromptLayer verbindet eine Prompt-Registry mit Request-Logging, LangSmith verknüpft Prompt-Versionen mit Tracing, und
+- **Eine Prompt-Management-Plattform speichert, versioniert und veröffentlicht KI-Prompts für Teams. Wählen Sie PromptHub für Reviews per Merge Request, PromptLayer für Release-Labels plus Request-Logs, LangSmith, wenn Sie dort bereits tracen, und Langfuse, wenn Sie selbst hosten müssen.**
+- PromptHub: Review im Git-Stil
+- PromptLayer: Registry und Logging
+- LangSmith: Versionen und Tracing
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: Versionierung im Git-Stil mit Branches und Merge Requests für Team-Reviews
+- PromptLayer: Prompt-Registry mit Release-Labels wie prod und staging sowie Request-Logging
+- LangSmith: Prompt-Commits, Tags und Staging-/Production-Umgebungen neben dem Tracing
+- Langfuse: Open-Source-Prompt-Versionierung mit Labels, selbst hostbar
+- Portkey: Gateway mit Prompt-Versionen; unter Palo Alto Networks in Prisma AIRS AI Gateway umbenannt
+- Vellum: vor einem neuen Projekt schriftlich bestätigen lassen, dass die Entwicklerplattform noch angeboten wird
+- **Prompt-Management-Plattformen beantworten die Frage „Wo liegen unsere Prompts?“** Ohne sie bearbeiten Teams Prompts oft in Notebooks oder im Anwendungscode, verlieren den Überblick, welche Version live ist, und können nicht schnell zurückrollen. Eine Plattform ergänzt Versionsverlauf, Team-Review,
+- PromptHub: Versionierung und Review im Git-Stil
+- **[PromptHub](https://www.prompthub.us) behandelt Prompts wie Code: Versionen, Branches und Merge Requests.** Nach einer Änderung eröffnen Sie einen Merge Request, damit Kolleginnen und Kollegen sie vor dem Deployment prüfen. Eine API ruft den neuesten Prompt eines Branches ab oder führt ihn aus, un
+- Passt zu Teams, die einen code-review-ähnlichen Ablauf für Prompts wollen
+- Der kostenlose Tarif deckt nur öffentliche Prompts ab; private Prompts erfordern einen Bezahltarif
+- Preise: kostenlos; Pro 12 $/Monat; Team 20 $/Nutzer/Monat
+- Vellum: zuerst den aktuellen Stand prüfen
+- **Die öffentliche Website von Vellum zeigt heute einen persönlichen KI-Assistenten, keine Prompt-Plattform.** Die [Preisseite](https://www.vellum.ai/pricing) listet nur Assistenten-Tarife, die [Entwicklerdokumentation](https://docs.vellum.ai) zu Prompts, Workflows und Deployments samt Release-Tags i
+- Bestandskunden: schriftlich nach der Zukunft Ihrer Deployments fragen und Prompts exportieren
+- Neue Projekte: zuerst die anderen Tools hier vergleichen
+- Preise: Wir haben keinen öffentlichen Preis für die Entwicklerplattform gefunden
+- PromptLayer: Prompt-Registry und Request-Logging
+- **[PromptLayer](https://www.promptlayer.com) kombiniert eine Prompt-Registry mit Request-Logging.** Die [Registry](https://docs.promptlayer.com/features/prompt-registry/overview) hält Versionen mit Commit-Nachrichten und Diffs fest. Release-Labels wie prod oder staging bestimmen, welche Version Ihre
+- Passt zu Teams, die Prompt-Releases und Request-Logs in einem Produkt wollen
+- Tarif prüfen: Die Preisseite führt Deployment-Freigaben unter Enterprise auf
+- Preise: kostenlos; Pro 49 $/Monat; Team 500 $/Monat
+- LangSmith: Prompt-Versionen neben dem Tracing
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts) versioniert Prompts und tract die Anwendung, die sie nutzt.** Jede gespeicherte Änderung erzeugt einen Commit, Tags verweisen auf bestimmte Commits, und mit Staging- und Production-Umgebungen lassen sich Versionen ohne Codeänderung [
+- Passt zu Teams, die bereits LangChain oder LangSmith-Tracing nutzen
+- Prompt Hub und Playground sind in allen Tarifen aufgeführt
+- Preise: Developer 0 $/Seat; Plus 39 $/Seat/Monat (Nutzung wird zusätzlich abgerechnet)
+- Portkey: Gateway, jetzt Prisma AIRS AI Gateway
+- **Portkey ist ein Gateway, das Anfragen an viele LLM-Anbieter weiterleitet und auch Prompts versioniert.** Die [Prompt-Versionierung](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning) speichert unveränderliche Versionen, die Sie veröffentlichen und mit Labels wie productio
+- Passt zu Teams, die Routing und Fallbacks über mehrere Anbieter zusammen mit Prompt-Versionen brauchen
+- Klären Sie, welche Rechtseinheit Ihren Vertrag und Support verantwortet
+- Preise: kein öffentlicher Listenpreis gefunden; die alte Preisseite leitet zu Palo Alto Networks weiter
+- Langfuse: Prompt-Management als Open Source
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview) ist eine Open-Source-Plattform, die Prompts speichert, versioniert und mit Traces verknüpft.** Labels steuern Releases über Umgebungen hinweg, und die SDKs cachen Prompts clientseitig. [ClickHouse hat Langfuse übernommen](https://lan
+- Passt zu Teams, die Prompt-Management auf eigener Infrastruktur betreiben wollen
+- Auch Nicht-Entwickler können Prompts in der Web-Oberfläche bearbeiten
+- Preise: Open Source zum Selbsthosten; Cloud-Tarife siehe Anbieterseite
+- Bauen oder kaufen: lohnt sich eine Eigenentwicklung?
+- **Für die meisten Teams ist ein vorhandenes Tool weniger Arbeit als eine Eigenentwicklung.** Ein eigenes System braucht Prompt-Speicher, Versionierung, API, Berechtigungen, Audit-Logs und Oberfläche – und jemanden, der das pflegt. Bauen Sie nur bei Anforderungen, die kein Tool abdeckt; geht es um Da
+- **Funktionsüberblick nach den Dokumentationen der Anbieter:**
+- Kostenlos / 12 $ / 20 $/Nutzer
+- Release-Labels, Freigaben
+- Kostenlos / 49 $ / 500 $/Monat
+- Open Source; Cloud-Tarife
+- Die richtige Wahl für Ihr Team
+- **Gehen Sie vom größten Problem aus.** Entwickler und Nicht-Entwickler sollen Änderungen prüfen: PromptHub. Live-Versionen ohne Deployment wechseln, mit Logs: PromptLayer. Sie tracen bereits mit LangSmith: dessen Prompts nutzen. Self-Hosting ist Pflicht: Langfuse. Routing und Fallbacks über Anbieter
+- Prompts in Tabellen oder Chatverläufen ablegen: Niemand weiß, welche Version live ist. Nutzen Sie einen zentralen, versionierten Ort.
+- Änderungen ohne Testset ausrollen: Sammeln Sie echte Eingaben mit erwarteten Ergebnissen und prüfen Sie sie vor jedem Release.
+- Den Live-Prompt direkt überschreiben: Mit Labels oder Umgebungen können Sie zur vorigen Version zurück.
+- Den Anbieterstatus nicht prüfen: Mehrere Tools in diesem Markt haben Eigentümer oder Ausrichtung gewechselt. Halten Sie einen Export Ihrer Prompts bereit. [Humanloop](https://humanloop.com) etwa hat die Einstellung seiner Plattform angekündigt.
+- Prompt-Management heißt, Prompts außerhalb des Anwendungscodes zu speichern, jede Änderung zu versionieren, Änderungen zu prüfen und zu steuern, welche Version in der Produktion läuft.
+- Warum brauche ich eine Prompt-Management-Plattform?
+- Sobald mehrere Personen Prompts bearbeiten, müssen Sie wissen, wer was geändert hat, welche Version live ist und wie Sie zurückkehren. Eine Plattform liefert Verlauf und Release-Steuerung.
+- Welche Prompt-Management-Tools unterstützen Freigabe-Workflows?
+- PromptHub nutzt Merge Requests für Review und Freigabe. Bei PromptLayer lassen sich Release-Labels mit Freigabe-Abläufen schützen; die Preisseite führt Deployment-Freigaben im Enterprise-Tarif auf.
+- Wie kehre ich zu einer früheren Prompt-Version zurück?
+- Setzen Sie das Production-Label, den Tag oder die Umgebung wieder auf die frühere Version. Bei PromptLayer, LangSmith, Langfuse und Portkey kann Ihre Anwendung Prompts per Version oder Label laden.
+- Gibt es ein Open-Source-Tool für Prompt-Management?
+- Ja. Langfuse ist Open Source, selbst hostbar und bietet Prompt-Versionierung mit Labels.
+- Ist Vellum noch eine Prompt-Management-Plattform?
+- Die Entwicklerdokumentation zu Prompt-Deployments ist noch online, doch Website und Preisseite zeigen heute einen persönlichen KI-Assistenten. Fragen Sie Vellum nach dem aktuellen Angebot, bevor Sie darauf bauen.
+- Was ist mit Portkey passiert?
+- Palo Alto Networks hat die Übernahme von Portkey am 29. Mai 2026 abgeschlossen. Portkey tritt jetzt als Prisma AIRS AI Gateway auf.
+- Sollte ich stattdessen eine eigene Prompt-Datenbank bauen?
+- Nur wenn vorhandene Tools eine konkrete Anforderung nicht erfüllen. Sonst pflegen Sie Versionierung, Berechtigungen und Audit-Logs selbst.
+- Ist Prompt-Management dasselbe wie Prompt-Tracking für KI-Suche (AEO)?
+- Nein. Prompt-Management steuert die Prompts, die Ihre eigene Anwendung an ein Modell sendet. AEO-Tracking beobachtet, wie KI-Assistenten Fragen zu Ihrer Marke beantworten; dafür sind diese Tools nicht gebaut.
+- Muss ich bei Prompt-Management-Tools die DSGVO beachten?
+- Wenn Prompts oder Logs personenbezogene Daten enthalten, gilt die DSGVO; bei einem Cloud-Anbieter brauchen Sie in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28. Self-Hosting kann die Datenflüsse vereinfachen, erfüllt die Pflichten aber nicht automatisch. Dies ist keine Rechtsberatung.
+- Sind diese Tools für den deutschen Mittelstand geeignet?
+- Das hängt von Team und Datenlage ab. Kostenlose Einstiegstarife eignen sich zum Testen; prüfen Sie vorab Datenverarbeitungsort, Vertrag und Sicherheitsnachweise des Anbieters, etwa nach BSI C5.
+- [PromptHub: Prompt-Versionierung](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: Preise](https://www.prompthub.us/pricing)
+- [PromptLayer: Dokumentation zur Prompt-Registry](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: Preise](https://www.promptlayer.com/pricing)
+- [LangSmith: Prompts verwalten](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: Preise](https://www.langchain.com/pricing)
+- [Langfuse: Prompt-Management](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: Zusammenschluss mit ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: Übernahme von Portkey abgeschlossen](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: Dokumentation zur Prompt-Versionierung](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: Mitteilung zur Einstellung der Personal Assistant Platform](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: Entwicklerdokumentation](https://docs.vellum.ai)
+- Mejores herramientas de gestión de prompts 2026
+- Herramientas de gestión de prompts 2026: compara PromptHub, PromptLayer, LangSmith, Langfuse y Portkey en versiones, revisión, despliegue y precios.
+- **Las plataformas de gestión de prompts resuelven tres problemas: dónde guardar los prompts, cómo versionarlos y cómo llevarlos a producción.** PromptHub ofrece revisión al estilo Git, PromptLayer une un registro de prompts con el logging de peticiones, LangSmith vincula las versiones con el tracing
+- **Una plataforma de gestión de prompts almacena, versiona y publica prompts de IA para equipos. Elige PromptHub para revisar con merge requests, PromptLayer para etiquetas de publicación y logs, LangSmith si ya lo usas para tracing y Langfuse si necesitas alojarlo tú.**
+- PromptHub: revisión tipo Git
+- PromptLayer: registro y logs
+- LangSmith: versiones y tracing
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: versionado al estilo Git con ramas y merge requests para revisión en equipo
+- PromptLayer: registro de prompts con etiquetas como prod y staging, más logging de peticiones
+- LangSmith: commits, tags y entornos de staging y producción junto al tracing
+- Langfuse: versionado de prompts de código abierto con etiquetas; se puede autoalojar
+- Portkey: gateway con versiones de prompts; con Palo Alto Networks pasa a llamarse Prisma AIRS AI Gateway
+- Vellum: confirma por escrito que la plataforma para desarrolladores sigue a la venta antes de empezar un proyecto
+- **Las plataformas de gestión de prompts responden a la pregunta «¿dónde viven nuestros prompts?»** Sin una, los equipos suelen editarlos en notebooks o en el código, pierden de vista qué versión está activa y no pueden revertir con rapidez. La plataforma añade historial de versiones, revisión en equ
+- PromptHub: versionado y revisión tipo Git
+- **[PromptHub](https://www.prompthub.us) trata los prompts como código: versiones, ramas y merge requests.** Tras editar un prompt abres un merge request para que tu equipo revise el cambio antes de desplegarlo. Una API obtiene o ejecuta el último prompt de una rama, y los pipelines de evaluación pue
+- Encaja en equipos que quieren un flujo parecido a la revisión de código
+- El plan gratuito solo cubre prompts públicos; los privados requieren un plan de pago
+- Precios: Gratis; Pro $12/mes; Team $20/usuario/mes
+- Vellum: comprueba primero su situación
+- **La web pública de Vellum presenta hoy un asistente personal de IA, no una plataforma de prompts.** Su [página de precios](https://www.vellum.ai/pricing) solo muestra planes del asistente, aunque la [documentación para desarrolladores](https://docs.vellum.ai) sobre Prompts, Workflows y Deployments,
+- Clientes actuales: pregunta por escrito por el futuro de tus despliegues y exporta tus prompts
+- Proyectos nuevos: compara antes las demás herramientas
+- Precios: no encontramos un precio público de la plataforma para desarrolladores
+- PromptLayer: registro de prompts y logging
+- **[PromptLayer](https://www.promptlayer.com) combina un registro de prompts con el logging de peticiones.** El [registro](https://docs.promptlayer.com/features/prompt-registry/overview) guarda versiones con mensajes de commit y diffs. Etiquetas como prod o staging deciden qué versión carga tu aplica
+- Encaja en equipos que quieren publicaciones y logs en un solo producto
+- Revisa el plan: la página de precios sitúa las aprobaciones de despliegue en Enterprise
+- Precios: Gratis; Pro $49/mes; Team $500/mes
+- LangSmith: versiones junto al tracing
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts) versiona prompts y traza la aplicación que los usa.** Cada cambio guardado crea un commit, los tags apuntan a commits concretos y los entornos de staging y producción permiten [promover o revertir una versión](https://docs.langchain.
+- Encaja en equipos que ya usan LangChain o el tracing de LangSmith
+- Prompt Hub y Playground figuran en todos los planes
+- Precios: Developer $0/seat; Plus $39/seat/mes (el uso se factura aparte)
+- Portkey: gateway, ahora Prisma AIRS AI Gateway
+- **Portkey es un gateway que dirige peticiones a muchos proveedores de LLM y también versiona prompts.** Su [versionado de prompts](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning) guarda versiones inmutables que publicas y etiquetas como production o staging. [Palo Alto N
+- Encaja en equipos que necesitan enrutado entre proveedores y fallbacks además de versiones
+- Confirma qué entidad gestiona tu contrato y soporte
+- Precios: sin precio público; la antigua página de precios redirige a Palo Alto Networks
+- Langfuse: gestión de prompts de código abierto
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview) es una plataforma de código abierto que guarda y versiona prompts y los vincula con las trazas.** Las etiquetas gestionan publicaciones entre entornos y los SDK almacenan los prompts en caché en el cliente. [ClickHouse adquirió Langf
+- Encaja en equipos que quieren gestionar prompts en su propia infraestructura
+- Los no desarrolladores pueden editar prompts en la interfaz web
+- Precios: código abierto para autoalojar; consulta los planes cloud en la web del proveedor
+- **Para la mayoría de equipos, usar una herramienta existente da menos trabajo que construirla.** Un sistema propio necesita almacén de prompts, versionado, API, permisos, registros de auditoría e interfaz, y alguien que lo mantenga. Construye solo si tienes requisitos que ninguna herramienta cubre; 
+- **Resumen de funciones según la documentación de cada proveedor:**
+- Gratis / $12/mes / $20/usuario
+- Gratis / $49/mes / $500/mes
+- Código abierto; planes cloud
+- **Empieza por tu mayor problema.** Desarrolladores y no desarrolladores deben revisar cambios: PromptHub. Cambiar la versión activa sin desplegar, con logs: PromptLayer. Ya trazas con LangSmith: usa sus prompts. Tienes que autoalojar: Langfuse. Enrutado y fallbacks entre proveedores: un gateway como
+- Guardar prompts en hojas de cálculo o chats: nadie sabe qué versión está activa. Usa un único lugar con versiones.
+- Publicar cambios sin conjunto de pruebas: reúne entradas reales con resultados esperados y ejecútalas antes de cada publicación.
+- Sobrescribir el prompt activo: usa etiquetas o entornos para poder volver a la versión anterior.
+- No vigilar la situación del proveedor: varias herramientas han cambiado de dueño o de rumbo. Conserva una exportación de tus prompts. [Humanloop](https://humanloop.com), por ejemplo, anunció el cierre de su plataforma.
+- [Braintrust vs PromptHub vs Vellum vs Promptfoo (2026)](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- ¿Qué es la gestión de prompts?
+- Es guardar los prompts fuera del código, versionar cada cambio, revisarlos y controlar qué versión se ejecuta en producción.
+- En cuanto varias personas editan prompts necesitas saber quién cambió qué, qué versión está activa y cómo volver atrás. La plataforma aporta ese historial y control.
+- ¿Qué herramientas de gestión de prompts admiten flujos de aprobación?
+- PromptHub usa merge requests para revisar y aprobar. PromptLayer permite proteger etiquetas con flujos de aprobación; su página de precios sitúa las aprobaciones de despliegue en el plan Enterprise.
+- ¿Cómo vuelvo a una versión anterior de un prompt?
+- Apunta de nuevo la etiqueta, el tag o el entorno de producción a la versión anterior. En PromptLayer, LangSmith, Langfuse y Portkey tu aplicación puede cargar prompts por versión o etiqueta.
+- ¿Hay una herramienta de gestión de prompts de código abierto?
+- Sí. Langfuse es de código abierto, se puede autoalojar e incluye versionado con etiquetas.
+- ¿Vellum sigue siendo una plataforma de gestión de prompts?
+- Su documentación sobre despliegue de prompts sigue en línea, pero la web y la página de precios presentan hoy un asistente personal de IA. Pregunta a Vellum por la oferta actual antes de depender de ella.
+- Palo Alto Networks completó la adquisición de Portkey el 29 de mayo de 2026. Ahora aparece como Prisma AIRS AI Gateway.
+- ¿Debería crear mi propia base de datos de prompts?
+- Solo si ninguna herramienta cumple un requisito concreto. Si no, tendrás que mantener tú el versionado, los permisos y la auditoría.
+- ¿La gestión de prompts es lo mismo que el seguimiento de prompts AEO?
+- No. La gestión de prompts controla lo que tu aplicación envía a un modelo. El seguimiento AEO observa cómo responden los asistentes de IA sobre tu marca, y estas herramientas no están pensadas para eso.
+- [PromptHub: versionado de prompts](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: precios](https://www.prompthub.us/pricing)
+- [PromptLayer: documentación del registro de prompts](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: precios](https://www.promptlayer.com/pricing)
+- [LangSmith: gestionar prompts](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: precios](https://www.langchain.com/pricing)
+- [Langfuse: gestión de prompts](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: unión a ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: adquisición de Portkey completada](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: documentación de versionado](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: aviso de cierre de Personal Assistant Platform](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: documentación para desarrolladores](https://docs.vellum.ai)
+- أفضل أدوات إدارة البرومبت 2026: مقارنة المنصات
+- مقارنة أدوات إدارة البرومبت 2026: ‏PromptHub وPromptLayer وLangSmith وLangfuse وPortkey من حيث الإصدارات والمراجعة والنشر والأسعار المعلنة.
+- **تحل منصات إدارة البرومبت ثلاث مشكلات: أين تُخزَّن البرومبتات، وكيف تُدار إصداراتها، وكيف تُنشر في بيئة الإنتاج.** يقدّم PromptHub مراجعة على طريقة Git، ويجمع PromptLayer بين سجل للبرومبتات وتسجيل الطلبات، ويربط LangSmith الإصدارات بالتتبّع، وLangfuse هو الخيار مفتوح المصدر. أصبح Portkey تابعاً لشر
+- **منصة إدارة البرومبت تخزّن برومبتات الفرق وتدير إصداراتها ونشرها. اختر PromptHub للمراجعة عبر merge requests، وPromptLayer لوسوم النشر مع السجلات، وLangSmith إن كنت تستخدمه للتتبّع، وLangfuse إن احتجت إلى الاستضافة الذاتية.**
+- PromptHub: مراجعة على طريقة Git
+- PromptLayer: السجل والتتبّع
+- LangSmith: الإصدارات والتتبّع
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: إدارة إصدارات على طريقة Git مع فروع وطلبات دمج لمراجعة الفريق
+- PromptLayer: سجل برومبتات بوسوم مثل prod وstaging مع تسجيل الطلبات
+- LangSmith: ‏commits ووسوم وبيئتا staging وproduction إلى جانب التتبّع
+- Langfuse: إدارة إصدارات مفتوحة المصدر مع وسوم، ويمكن استضافتها ذاتياً
+- Portkey: بوابة مع إصدارات للبرومبت، وأصبح اسمه Prisma AIRS AI Gateway لدى Palo Alto Networks
+- Vellum: احصل على تأكيد كتابي بأن منصة المطورين ما زالت متاحة قبل بدء مشروع جديد عليها
+- **تجيب منصات إدارة البرومبت عن سؤال: أين توجد برومبتاتنا؟** من دونها تعدّل الفرق البرومبتات غالباً في دفاتر العمل أو داخل الشيفرة، ولا تعرف أي إصدار يعمل حالياً، ولا تستطيع التراجع بسرعة. تضيف المنصة سجلاً للإصدارات ومراجعة جماعية ونشراً منضبطاً (staging ثم production)، وفي كثير من المنتجات تسجيلاً 
+- PromptHub: الإصدارات والمراجعة على طريقة Git
+- **يتعامل [PromptHub](https://www.prompthub.us) مع البرومبت كأنه شيفرة: إصدارات وفروع وطلبات دمج.** بعد التعديل تفتح طلب دمج ليراجعه زملاؤك قبل النشر. وتتيح واجهة API جلب أحدث برومبت من فرع أو تشغيله، ويمكن تشغيل مسارات التقييم مع كل commit أو دمج.
+- يناسب الفرق التي تريد مسار مراجعة يشبه مراجعة الشيفرة
+- الخطة المجانية للبرومبتات العامة فقط، والبرومبتات الخاصة تتطلب خطة مدفوعة
+- الأسعار: مجاني؛ Pro بـ 12 $ شهرياً؛ Team بـ 20 $ لكل مستخدم شهرياً
+- Vellum: تحقّق من الوضع الحالي أولاً
+- **يعرض موقع Vellum العام اليوم مساعداً شخصياً بالذكاء الاصطناعي لا منصة برومبت.** تعرض [صفحة الأسعار](https://www.vellum.ai/pricing) خطط المساعد فقط، بينما لا تزال [وثائق المطورين](https://docs.vellum.ai) الخاصة بـ Prompts وWorkflows وDeployments ووسوم الإصدار متاحة. كما [أعلنت Vellum إيقاف منصة الم
+- العملاء الحاليون: اسألوا كتابياً عن مستقبل عمليات النشر لديكم وصدّروا البرومبتات
+- المشاريع الجديدة: قارنوا الأدوات الأخرى أولاً
+- الأسعار: لم نعثر على سعر معلن لمنصة المطورين
+- PromptLayer: سجل البرومبت وتسجيل الطلبات
+- **يجمع [PromptLayer](https://www.promptlayer.com) بين سجل للبرومبتات وتسجيل الطلبات.** يحفظ [السجل](https://docs.promptlayer.com/features/prompt-registry/overview) الإصدارات مع رسائل commit والفروقات. وتحدد وسوم مثل prod أو staging الإصدار الذي يحمّله تطبيقك، فيتغير البرومبت دون نشر شيفرة. ويمكن حما
+- يناسب الفرق التي تريد النشر والسجلات في منتج واحد
+- راجع الخطة: تضع صفحة الأسعار موافقات النشر ضمن Enterprise
+- الأسعار: مجاني؛ Pro بـ 49 $ شهرياً؛ Team بـ 500 $ شهرياً
+- LangSmith: الإصدارات إلى جانب التتبّع
+- **يدير [LangSmith](https://docs.langchain.com/langsmith/manage-prompts) إصدارات البرومبت ويتتبّع التطبيق الذي يستخدمها.** كل تغيير محفوظ ينشئ commit، وتشير الوسوم إلى commits محددة، وتتيح بيئتا staging وproduction [ترقية إصدار أو التراجع عنه](https://docs.langchain.com/langsmith/prompt-engineering-c
+- يناسب الفرق التي تستخدم LangChain أو تتبّع LangSmith
+- يظهر Prompt Hub وPlayground في جميع الخطط
+- الأسعار: Developer بـ 0 $ للمقعد؛ Plus بـ 39 $ للمقعد شهرياً (ويُحتسب الاستخدام إضافياً)
+- Portkey: بوابة أصبحت Prisma AIRS AI Gateway
+- **Portkey بوابة توجّه الطلبات إلى مزودي LLM متعددين وتدير إصدارات البرومبت أيضاً.** تحفظ [إدارة الإصدارات](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning) نسخاً ثابتة تنشرها وتضع عليها وسوماً مثل production أو staging. وقد [أتمّت Palo Alto Networks استحواذها على Portkey]
+- يناسب الفرق التي تحتاج إلى التوجيه بين المزودين والبدائل عند الفشل مع الإصدارات
+- تأكد من الجهة القانونية المسؤولة عن عقدك ودعمك
+- الأسعار: لا يوجد سعر معلن؛ صفحة الأسعار القديمة تحيل إلى Palo Alto Networks
+- Langfuse: إدارة برومبت مفتوحة المصدر
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview) منصة مفتوحة المصدر تخزّن البرومبتات وتدير إصداراتها وتربطها بالتتبّعات.** تنظّم الوسوم النشر بين البيئات، وتخزّن حزم SDK البرومبتات مؤقتاً لدى العميل. وقد [استحوذت ClickHouse على Langfuse](https://langfuse.com/blog/joining-clickhouse
+- يناسب الفرق التي تريد إدارة البرومبت على بنيتها التحتية
+- يستطيع غير المطورين تعديل البرومبتات من الواجهة
+- الأسعار: مفتوح المصدر للاستضافة الذاتية، وخطط السحابة في موقع المزود
+- **بالنسبة لمعظم الفرق، استخدام أداة جاهزة أقل جهداً من البناء.** يحتاج النظام الخاص إلى تخزين وإدارة إصدارات وAPI وصلاحيات وسجلات تدقيق وواجهة، ومن يصونها. ابنِ فقط إذا كان لديك متطلب لا تغطيه أي أداة، وإن كانت المسألة موقع البيانات فانظر أولاً في أداة تُستضاف ذاتياً مثل Langfuse. وإذا كان عدد قليل 
+- **نظرة على الميزات وفق وثائق كل مزود:**
+- مجاني / 12 $ / 20 $ للمستخدم
+- مجاني / 49 $ / 500 $ شهرياً
+- **ابدأ من أكبر مشكلة لديك.** مراجعة التغييرات بين المطورين وغيرهم: PromptHub. تبديل الإصدار النشط دون نشر مع سجلات: PromptLayer. تستخدم تتبّع LangSmith: استخدم برومبتاته. تحتاج إلى استضافة ذاتية: Langfuse. التوجيه بين المزودين: بوابة مثل Portkey. أداة واحدة تكفي عادة للبداية.
+- حفظ البرومبتات في جداول أو محادثات: لا أحد يعرف الإصدار النشط. اجمعها في مكان واحد بإصدارات.
+- النشر دون مجموعة اختبار: اجمع مدخلات حقيقية ونتائج متوقعة وشغّلها قبل كل نشر.
+- الكتابة فوق البرومبت النشط: استخدم الوسوم أو البيئات لتتمكن من التراجع.
+- إهمال متابعة المزود: تغيّر مالك عدة أدوات أو اتجاهها. احتفظ بنسخة مصدّرة من برومبتاتك. فقد أعلنت [Humanloop](https://humanloop.com) مثلاً إيقاف منصتها.
+- [Braintrust مقابل PromptHub مقابل Vellum مقابل Promptfoo (2026)](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- هي حفظ البرومبتات خارج شيفرة التطبيق، وإدارة إصدار لكل تغيير، ومراجعته، والتحكم في الإصدار العامل في الإنتاج.
+- لماذا أحتاج إلى منصة لإدارة البرومبت؟
+- حين يعدّل عدة أشخاص البرومبتات تحتاج إلى معرفة من غيّر ماذا، وأي إصدار يعمل، وكيف تتراجع.
+- ما الأدوات التي تدعم مسارات الموافقة؟
+- يستخدم PromptHub طلبات الدمج للمراجعة والموافقة. ويتيح PromptLayer حماية الوسوم بموافقات، وتضع صفحة أسعاره موافقات النشر ضمن خطة Enterprise.
+- كيف أعود إلى إصدار سابق من البرومبت؟
+- أعد توجيه وسم الإنتاج أو البيئة إلى الإصدار السابق. في PromptLayer وLangSmith وLangfuse وPortkey يستطيع تطبيقك تحميل البرومبت برقم الإصدار أو الوسم.
+- هل توجد أداة مفتوحة المصدر لإدارة البرومبت؟
+- نعم، Langfuse مفتوح المصدر ويمكن استضافته ذاتياً ويتضمن إدارة إصدارات مع وسوم.
+- هل ما زالت Vellum منصة لإدارة البرومبت؟
+- وثائق نشر البرومبت ما زالت متاحة، لكن الموقع وصفحة الأسعار يعرضان اليوم مساعداً شخصياً. اسأل Vellum عن العرض الحالي قبل الاعتماد عليه.
+- أتمّت Palo Alto Networks استحواذها عليه في 29 مايو 2026، ويظهر الآن باسم Prisma AIRS AI Gateway.
+- هل أبني قاعدة بيانات برومبت خاصة بي؟
+- فقط إذا لم تلبِّ أي أداة متطلباً محدداً، وإلا فستصون الإصدارات والصلاحيات والتدقيق بنفسك.
+- هل إدارة البرومبت هي نفسها تتبّع البرومبت لأغراض AEO؟
+- لا. إدارة البرومبت تتحكم فيما يرسله تطبيقك إلى النموذج، أما تتبّع AEO فيراقب كيف تجيب المساعدات الذكية عن علامتك، وهذه الأدوات لم تُصمم لذلك.
+- [PromptHub: إدارة إصدارات البرومبت](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: الأسعار](https://www.prompthub.us/pricing)
+- [PromptLayer: وثائق سجل البرومبت](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: الأسعار](https://www.promptlayer.com/pricing)
+- [LangSmith: إدارة البرومبت](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: الأسعار](https://www.langchain.com/pricing)
+- [Langfuse: إدارة البرومبت](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: الانضمام إلى ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: إتمام الاستحواذ على Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: وثائق إدارة الإصدارات](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: إعلان إيقاف منصة المساعد الشخصي](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: وثائق المطورين](https://docs.vellum.ai)
+- Melhores ferramentas de gestão de prompts em 2026
+- Ferramentas de gestão de prompts 2026: compare PromptHub, PromptLayer, LangSmith, Langfuse e Portkey em versões, revisão, publicação e preços.
+- **Plataformas de gestão de prompts resolvem três problemas: onde guardar os prompts, como versioná-los e como colocá-los em produção.** O PromptHub oferece revisão no estilo Git, o PromptLayer junta um registro de prompts ao logging de requisições, o LangSmith liga versões ao tracing e o Langfuse é 
+- **Uma plataforma de gestão de prompts armazena, versiona e publica prompts de IA para equipes. Escolha o PromptHub para revisar com merge requests, o PromptLayer para rótulos de publicação e logs, o LangSmith se você já o usa para tracing e o Langfuse se precisa hospedar por conta própria.**
+- PromptHub: revisão estilo Git
+- PromptLayer: registro e logs
+- LangSmith: versões e tracing
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: versionamento no estilo Git com branches e merge requests para revisão em equipe
+- PromptLayer: registro de prompts com rótulos como prod e staging, além de logging de requisições
+- LangSmith: commits, tags e ambientes de staging e produção junto do tracing
+- Langfuse: versionamento de prompts de código aberto com rótulos; pode ser auto-hospedado
+- Portkey: gateway com versões de prompts; na Palo Alto Networks passou a se chamar Prisma AIRS AI Gateway
+- Vellum: confirme por escrito que a plataforma para desenvolvedores ainda é vendida antes de um projeto novo
+- **Plataformas de gestão de prompts respondem à pergunta "onde ficam os nossos prompts?"** Sem uma, as equipes costumam editá-los em notebooks ou no código, perdem a noção de qual versão está no ar e não conseguem reverter rápido. A plataforma adiciona histórico de versões, revisão em equipe, publica
+- PromptHub: versionamento e revisão estilo Git
+- **O [PromptHub](https://www.prompthub.us) trata prompts como código: versões, branches e merge requests.** Depois de editar um prompt, você abre um merge request para a equipe revisar antes do deploy. Uma API busca ou executa o prompt mais recente de um branch, e pipelines de avaliação podem rodar e
+- Indicado para equipes que querem um fluxo parecido com code review
+- O plano gratuito cobre apenas prompts públicos; prompts privados exigem plano pago
+- Preços: Grátis; Pro $12/mês; Team $20/usuário/mês
+- Vellum: verifique primeiro a situação atual
+- **O site público da Vellum hoje apresenta um assistente pessoal de IA, não uma plataforma de prompts.** A [página de preços](https://www.vellum.ai/pricing) lista só planos do assistente, mas a [documentação para desenvolvedores](https://docs.vellum.ai) sobre Prompts, Workflows e Deployments, incluin
+- Clientes atuais: pergunte por escrito sobre o futuro dos seus deployments e exporte seus prompts
+- Projetos novos: compare antes as outras ferramentas
+- Preços: não encontramos preço público da plataforma para desenvolvedores
+- PromptLayer: registro de prompts e logging
+- **O [PromptLayer](https://www.promptlayer.com) combina um registro de prompts com o logging de requisições.** O [registro](https://docs.promptlayer.com/features/prompt-registry/overview) guarda versões com mensagens de commit e diffs. Rótulos como prod ou staging definem qual versão sua aplicação ca
+- Indicado para equipes que querem publicações e logs em um só produto
+- Confira o plano: a página de preços coloca as aprovações de deploy no Enterprise
+- Preços: Grátis; Pro $49/mês; Team $500/mês
+- LangSmith: versões junto do tracing
+- **O [LangSmith](https://docs.langchain.com/langsmith/manage-prompts) versiona prompts e rastreia a aplicação que os usa.** Cada alteração salva cria um commit, tags apontam para commits específicos e os ambientes de staging e produção permitem [promover ou reverter uma versão](https://docs.langchain
+- Indicado para equipes que já usam LangChain ou o tracing do LangSmith
+- Prompt Hub e Playground aparecem em todos os planos
+- Preços: Developer $0/assento; Plus $39/assento/mês (uso cobrado à parte)
+- Portkey: gateway, agora Prisma AIRS AI Gateway
+- **O Portkey é um gateway que direciona requisições a vários provedores de LLM e também versiona prompts.** O [versionamento de prompts](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning) guarda versões imutáveis que você publica e rotula como production ou staging. A [Palo 
+- Indicado para equipes que precisam de roteamento entre provedores e fallbacks além das versões
+- Confirme qual entidade responde pelo seu contrato e suporte
+- Preços: sem preço público; a antiga página de preços redireciona para a Palo Alto Networks
+- Langfuse: gestão de prompts de código aberto
+- **O [Langfuse](https://langfuse.com/docs/prompt-management/overview) é uma plataforma de código aberto que armazena e versiona prompts e os liga aos traces.** Rótulos controlam publicações entre ambientes, e os SDKs mantêm os prompts em cache no cliente. A [ClickHouse adquiriu o Langfuse](https://la
+- Indicado para equipes que querem gerenciar prompts na própria infraestrutura
+- Quem não é desenvolvedor pode editar prompts na interface web
+- Preços: código aberto para auto-hospedar; veja os planos cloud no site do fornecedor
+- **Para a maioria das equipes, usar uma ferramenta pronta dá menos trabalho do que construir.** Um sistema próprio precisa de armazenamento, versionamento, API, permissões, logs de auditoria e interface, além de alguém para manter. Construa só se houver um requisito que nenhuma ferramenta atende; se 
+- **Visão geral dos recursos conforme a documentação de cada fornecedor:**
+- Grátis / $12/mês / $20/usuário
+- Grátis / $49/mês / $500/mês
+- Código aberto; planos cloud
+- **Comece pelo seu maior problema.** Desenvolvedores e não desenvolvedores precisam revisar mudanças: PromptHub. Trocar a versão ativa sem deploy, com logs: PromptLayer. Já usa o tracing do LangSmith: use os prompts dele. Precisa auto-hospedar: Langfuse. Roteamento e fallbacks entre provedores: um ga
+- Guardar prompts em planilhas ou chats: ninguém sabe qual versão está no ar. Use um único lugar versionado.
+- Publicar sem conjunto de testes: reúna entradas reais com resultados esperados e rode-as antes de cada publicação.
+- Sobrescrever o prompt ativo: use rótulos ou ambientes para poder voltar à versão anterior.
+- Não acompanhar o fornecedor: várias ferramentas mudaram de dono ou de rumo. Mantenha uma exportação dos seus prompts. A [Humanloop](https://humanloop.com), por exemplo, anunciou o encerramento da plataforma.
+- [Braintrust vs PromptHub vs Vellum vs Promptfoo (2026)](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- O que é gestão de prompts?
+- É guardar prompts fora do código, versionar cada alteração, revisá-la e controlar qual versão roda em produção.
+- Preciso de uma plataforma de gestão de prompts?
+- Quando várias pessoas editam prompts, você precisa saber quem mudou o quê, qual versão está no ar e como voltar. A plataforma oferece esse histórico e controle.
+- Quais ferramentas têm fluxos de aprovação?
+- O PromptHub usa merge requests para revisar e aprovar. O PromptLayer permite proteger rótulos com aprovação; a página de preços coloca as aprovações de deploy no plano Enterprise.
+- Como volto a uma versão anterior de um prompt?
+- Aponte o rótulo, a tag ou o ambiente de produção para a versão anterior. No PromptLayer, LangSmith, Langfuse e Portkey, a aplicação pode carregar prompts por versão ou rótulo.
+- Existe ferramenta de gestão de prompts de código aberto?
+- Sim. O Langfuse é de código aberto, pode ser auto-hospedado e tem versionamento com rótulos.
+- A Vellum ainda é uma plataforma de gestão de prompts?
+- A documentação sobre deploy de prompts continua no ar, mas o site e a página de preços hoje apresentam um assistente pessoal. Pergunte à Vellum sobre a oferta atual antes de depender dela.
+- O que aconteceu com o Portkey?
+- A Palo Alto Networks concluiu a aquisição em 29 de maio de 2026. O Portkey aparece agora como Prisma AIRS AI Gateway.
+- Devo criar meu próprio banco de prompts?
+- Só se nenhuma ferramenta atender a um requisito específico. Caso contrário, você terá de manter versões, permissões e auditoria.
+- Gestão de prompts é o mesmo que monitoramento de prompts para AEO?
+- Não. A gestão de prompts controla o que a sua aplicação envia a um modelo. O monitoramento AEO observa como assistentes de IA respondem sobre a sua marca, e essas ferramentas não foram feitas para isso.
+- [PromptHub: versionamento de prompts](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: preços](https://www.prompthub.us/pricing)
+- [PromptLayer: documentação do registro de prompts](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: preços](https://www.promptlayer.com/pricing)
+- [LangSmith: gerenciar prompts](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: preços](https://www.langchain.com/pricing)
+- [Langfuse: gestão de prompts](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: entrada na ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: aquisição do Portkey concluída](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: documentação de versionamento](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: aviso de encerramento da Personal Assistant Platform](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: documentação para desenvolvedores](https://docs.vellum.ai)
+- Meilleurs outils de gestion de prompts en 2026
+- Outils de gestion de prompts 2026 : comparez PromptHub, PromptLayer, LangSmith, Langfuse et Portkey sur les versions, la revue, la publication et les prix.
+- **Les plateformes de gestion de prompts résolvent trois problèmes : où stocker les prompts, comment les versionner et comment les mettre en production.** PromptHub propose une revue de type Git, PromptLayer associe un registre de prompts à la journalisation des requêtes, LangSmith relie les versions
+- **Une plateforme de gestion de prompts stocke, versionne et publie les prompts d’une équipe. Choisissez PromptHub pour la revue par merge request, PromptLayer pour les labels de publication et les logs, LangSmith si vous l’utilisez déjà pour le traçage, et Langfuse si vous devez auto-héberger.**
+- Qu’est-ce que la gestion de prompts ?
+- PromptHub : revue de type Git
+- Vellum : situation actuelle
+- PromptLayer : registre et logs
+- LangSmith : versions et traçage
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub : versions de type Git avec branches et merge requests pour la revue en équipe
+- PromptLayer : registre de prompts avec labels (prod, staging) et journalisation des requêtes
+- LangSmith : commits, tags et environnements staging/production à côté du traçage
+- Langfuse : gestion de versions open source avec labels, auto-hébergeable
+- Portkey : passerelle avec versions de prompts, renommée Prisma AIRS AI Gateway chez Palo Alto Networks
+- Vellum : faites confirmer par écrit que la plateforme développeur est toujours vendue avant un nouveau projet
+- Qu’est-ce que la gestion de prompts ?
+- **Une plateforme de gestion de prompts répond à la question « où se trouvent nos prompts ? »** Sans elle, les équipes les modifient souvent dans des notebooks ou dans le code, ne savent plus quelle version est en ligne et peinent à revenir en arrière. Elle ajoute un historique, la revue en équipe, d
+- PromptHub : versions et revue de type Git
+- **[PromptHub](https://www.prompthub.us) traite les prompts comme du code : versions, branches et merge requests.** Après une modification, vous ouvrez une merge request pour que l’équipe la relise avant déploiement. Une API récupère ou exécute le dernier prompt d’une branche, et des pipelines d’éval
+- Convient aux équipes qui veulent une revue proche de la revue de code
+- L’offre gratuite couvre uniquement les prompts publics ; les prompts privés exigent une offre payante
+- Tarifs : gratuit ; Pro 12 $/mois ; Team 20 $/utilisateur/mois
+- Vellum : vérifiez d’abord sa situation
+- **Le site public de Vellum présente aujourd’hui un assistant personnel, pas une plateforme de prompts.** Sa [page tarifs](https://www.vellum.ai/pricing) ne liste que les offres de l’assistant, mais la [documentation développeur](https://docs.vellum.ai) sur les Prompts, Workflows et Deployments, avec
+- Clients actuels : demandez par écrit l’avenir de vos déploiements et exportez vos prompts
+- Nouveaux projets : comparez d’abord les autres outils
+- Tarifs : nous n’avons trouvé aucun prix public pour la plateforme développeur
+- PromptLayer : registre de prompts et logs
+- **[PromptLayer](https://www.promptlayer.com) associe un registre de prompts à la journalisation des requêtes.** Le [registre](https://docs.promptlayer.com/features/prompt-registry/overview) conserve les versions avec messages de commit et diffs. Des labels comme prod ou staging indiquent quelle vers
+- Convient aux équipes qui veulent publications et logs dans un seul produit
+- Vérifiez l’offre : la page tarifs place les validations de déploiement dans Enterprise
+- Tarifs : gratuit ; Pro 49 $/mois ; Team 500 $/mois
+- LangSmith : les versions à côté du traçage
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts) versionne les prompts et trace l’application qui les utilise.** Chaque modification enregistrée crée un commit, des tags pointent vers des commits précis, et les environnements staging et production permettent de [promouvoir ou resta
+- Convient aux équipes qui utilisent déjà LangChain ou le traçage LangSmith
+- Prompt Hub et Playground figurent dans toutes les offres
+- Tarifs : Developer 0 $/siège ; Plus 39 $/siège/mois (usage facturé en plus)
+- Portkey : passerelle, désormais Prisma AIRS AI Gateway
+- **Portkey est une passerelle qui route les requêtes vers de nombreux fournisseurs de LLM et versionne aussi les prompts.** Son [versionnage](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning) conserve des versions immuables que vous publiez et étiquetez (production, staging
+- Convient aux équipes qui ont besoin de routage multi-fournisseurs et de replis en plus des versions
+- Vérifiez quelle entité porte votre contrat et votre support
+- Tarifs : aucun prix public trouvé ; l’ancienne page tarifs redirige vers Palo Alto Networks
+- Langfuse : la gestion de prompts open source
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview) est une plateforme open source qui stocke et versionne les prompts et les relie aux traces.** Des labels gèrent les publications entre environnements, et les SDK mettent les prompts en cache côté client. [ClickHouse a racheté Langfus
+- Convient aux équipes qui veulent gérer les prompts sur leur propre infrastructure
+- Les non-développeurs peuvent modifier les prompts dans l’interface web
+- Tarifs : open source en auto-hébergement ; offres cloud sur le site de l’éditeur
+- **Pour la plupart des équipes, un outil existant demande moins de travail qu’un développement maison.** Il faut sinon un stockage, la gestion des versions, une API, des droits, des journaux d’audit et une interface, puis les maintenir. Ne construisez que pour un besoin qu’aucun outil ne couvre ; pou
+- **Fonctions d’après la documentation de chaque éditeur :**
+- Gratuit / 12 $ / 20 $/utilisateur
+- Gratuit / 49 $ / 500 $/mois
+- Open source ; offres cloud
+- Routage multi-fournisseurs
+- **Partez de votre principal problème.** Développeurs et non-développeurs doivent relire les changements : PromptHub. Changer la version active sans déploiement, avec des logs : PromptLayer. Vous tracez déjà avec LangSmith : utilisez ses prompts. Auto-hébergement obligatoire : Langfuse. Routage et re
+- Garder les prompts dans des tableurs ou des messageries : personne ne sait quelle version est en ligne. Centralisez-les avec des versions.
+- Publier sans jeu de test : réunissez des entrées réelles avec les résultats attendus et exécutez-les avant chaque publication.
+- Écraser le prompt en ligne : utilisez des labels ou des environnements pour pouvoir revenir en arrière.
+- Ne pas suivre la situation de l’éditeur : plusieurs outils ont changé de propriétaire ou de cap. Gardez un export de vos prompts. [Humanloop](https://humanloop.com), par exemple, a annoncé l’arrêt de sa plateforme.
+- Qu’est-ce que la gestion de prompts ?
+- C’est stocker les prompts hors du code, versionner chaque modification, la relire et maîtriser la version exécutée en production.
+- Pourquoi utiliser une plateforme de gestion de prompts ?
+- Dès que plusieurs personnes modifient les prompts, il faut savoir qui a changé quoi, quelle version est en ligne et comment revenir en arrière.
+- Quels outils proposent des workflows de validation ?
+- PromptHub utilise des merge requests pour relire et approuver. PromptLayer permet de protéger des labels par une validation ; sa page tarifs place les validations de déploiement dans l’offre Enterprise.
+- Comment revenir à une version précédente d’un prompt ?
+- Repointez le label, le tag ou l’environnement de production vers l’ancienne version. Avec PromptLayer, LangSmith, Langfuse et Portkey, l’application peut charger un prompt par version ou par label.
+- Existe-t-il un outil open source de gestion de prompts ?
+- Oui. Langfuse est open source, auto-hébergeable et propose des versions avec labels.
+- Vellum est-il toujours une plateforme de gestion de prompts ?
+- Sa documentation sur le déploiement de prompts reste en ligne, mais son site et sa page tarifs présentent désormais un assistant personnel. Demandez à Vellum quelle est l’offre actuelle avant d’en dépendre.
+- Palo Alto Networks a finalisé son acquisition le 29 mai 2026. Portkey apparaît désormais sous le nom Prisma AIRS AI Gateway.
+- Faut-il créer sa propre base de prompts ?
+- Seulement si aucun outil ne répond à un besoin précis. Sinon, vous maintiendrez vous-même versions, droits et audit.
+- La gestion de prompts est-elle la même chose que le suivi de prompts AEO ?
+- Non. La gestion de prompts contrôle ce que votre application envoie à un modèle. Le suivi AEO observe comment les assistants IA parlent de votre marque, ce pour quoi ces outils ne sont pas conçus.
+- Faut-il tenir compte du RGPD et de la CNIL ?
+- Oui si les prompts ou les logs contiennent des données personnelles : vérifiez la base légale, le contrat de sous-traitance et le lieu d’hébergement, et consultez les recommandations de la CNIL. L’auto-hébergement ne suffit pas à lui seul à assurer la conformité. Ceci n’est pas un conseil juridique.
+- Ces outils conviennent-ils aux PME ?
+- Cela dépend de l’équipe et des données. Les offres gratuites permettent de tester ; vérifiez d’abord l’hébergement et le contrat de l’éditeur.
+- [PromptHub : versionnage des prompts](https://prompthub.us/features/prompt-versioning)
+- [PromptHub : tarifs](https://www.prompthub.us/pricing)
+- [PromptLayer : documentation du registre](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer : tarifs](https://www.promptlayer.com/pricing)
+- [LangSmith : gérer les prompts](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain : tarifs](https://www.langchain.com/pricing)
+- [Langfuse : gestion de prompts](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse : rapprochement avec ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks : acquisition de Portkey finalisée](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey : documentation du versionnage](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum : annonce de fermeture de la Personal Assistant Platform](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum : documentation développeur](https://docs.vellum.ai)
+- プロンプト管理ツール比較 2026: バージョン管理と公開
+- プロンプト管理ツール2026を比較。PromptHub、PromptLayer、LangSmith、Langfuse、Portkeyのバージョン管理、レビュー、公開方法、料金を整理しました。
+- **プロンプト管理プラットフォームは、プロンプトの保存場所、バージョン管理、本番への反映という3つの課題を解決します。** PromptHubはGit風のレビュー、PromptLayerはプロンプトレジストリとリクエストログ、LangSmithはバージョンとトレースの連携、Langfuseはオープンソースが特徴です。PortkeyはPalo Alto Networks傘下になり、Vellumの公開サイトは現在パーソナルアシスタントを紹介しています。
+- **プロンプト管理プラットフォームは、チームのプロンプトを保存し、バージョン管理して公開するツールです。マージリクエストでのレビューならPromptHub、公開ラベルとログならPromptLayer、トレースで利用中ならLangSmith、自社ホストが必要ならLangfuseが候補です。**
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: ブランチとマージリクエストでチームレビューするGit風のバージョン管理
+- PromptLayer: prodやstagingなどの公開ラベル付きレジストリとリクエストログ
+- LangSmith: コミット、タグ、staging/production環境をトレースと併用
+- Langfuse: ラベル付きのオープンソースプロンプト管理。自社ホストが可能
+- Portkey: プロンプトのバージョン管理を持つゲートウェイ。Palo Alto Networks傘下でPrisma AIRS AI Gatewayに改称
+- Vellum: 新規案件で使う前に、開発者向けプラットフォームの提供継続を書面で確認
+- **プロンプト管理プラットフォームは「プロンプトをどこに置くか」という問題に答えます。**ない場合、ノートブックやコード内で編集しがちで、どのバージョンが本番かわからず、すぐに戻せません。プラットフォームは、履歴、チームレビュー、段階的な公開（stagingからproductionへ）、製品によっては利用状況とコストの記録を提供します。
+- PromptHub: Git風のバージョン管理とレビュー
+- **[PromptHub](https://www.prompthub.us)はプロンプトをコードのように扱い、バージョン、ブランチ、マージリクエストを備えます。**編集後にマージリクエストを開くと、デプロイ前に同僚がレビューできます。APIでブランチの最新プロンプトを取得・実行でき、コミットやマージ時に評価パイプラインを実行できます。
+- 無料プランは公開プロンプトのみ。非公開プロンプトは有料プランが必要
+- 料金: 無料、Pro $12/月、Team $20/ユーザー/月
+- **Vellumの公開サイトは現在、プロンプト基盤ではなくパーソナルAIアシスタントを紹介しています。**[料金ページ](https://www.vellum.ai/pricing)はアシスタントのプランのみですが、Prompts、Workflows、Deployments（リリースタグを含む）の[開発者向けドキュメント](https://docs.vellum.ai)は公開されたままです。また、[ホスト型のPersonal Assistant Platformの終了](https://www.vellum.ai/vellum-assistant-platform-shutdown)が告知され
+- 既存ユーザー: 今後の提供について書面で確認し、プロンプトをエクスポート
+- 料金: 開発者向けプラットフォームの公開価格は見つかりませんでした
+- PromptLayer: プロンプトレジストリとリクエストログ
+- **[PromptLayer](https://www.promptlayer.com)はプロンプトレジストリとリクエストログを組み合わせた製品です。**[レジストリ](https://docs.promptlayer.com/features/prompt-registry/overview)はコミットメッセージと差分付きでバージョンを保持します。prodやstagingなどのラベルでアプリが読み込む版を指定でき、コードをデプロイせずに変更できます。重要なラベルは承認フローで保護できます。
+- 料金ページではデプロイ承認はEnterpriseに記載
+- 料金: 無料、Pro $49/月、Team $500/月
+- LangSmith: トレースと一体のバージョン管理
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts)はプロンプトをバージョン管理し、それを使うアプリをトレースします。**保存のたびにコミットが作られ、タグで特定の版を指し、staging/production環境でコードを変えずに[版の昇格や切り戻し](https://docs.langchain.com/langsmith/prompt-engineering-concepts)ができます。
+- すでにLangChainやLangSmithのトレースを使うチーム向け
+- Prompt HubとPlaygroundは全プランに記載
+- 料金: Developer $0/席、Plus $39/席/月（利用量は別途課金）
+- Portkey: ゲートウェイ（現Prisma AIRS AI Gateway）
+- **Portkeyは複数のLLMプロバイダーへリクエストを振り分けるゲートウェイで、プロンプトの版管理も備えます。**[バージョン管理](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)では変更不可の版を公開し、productionやstagingなどのラベルを付けます。[Palo Alto Networksは2026年5月29日にPortkeyの買収を完了](https://www.paloaltonetworks.com/company/press/2026/palo-alto-netw
+- 版管理に加えて複数プロバイダーのルーティングやフォールバックが必要なチーム向け
+- 料金: 公開価格は見つからず、旧料金ページはPalo Alto Networksへ転送されます
+- Langfuse: オープンソースのプロンプト管理
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview)はプロンプトを保存・版管理し、トレースと結び付けるオープンソース基盤です。**ラベルで環境ごとの公開を管理し、SDKはクライアント側でプロンプトをキャッシュします。2026年1月に[ClickHouseがLangfuseを買収](https://langfuse.com/blog/joining-clickhouse)し、ライセンス変更の予定はなく、セルフホストのサポートも継続すると発表されています。
+- 料金: セルフホストはオープンソース。クラウドプランは公式サイトを参照
+- **多くのチームでは、既存ツールの導入のほうが自作より手間がかかりません。**自作には保存、版管理、API、権限、監査ログ、画面と、その保守が必要です。既存ツールで満たせない要件がある場合のみ自作を検討し、データの保管場所が課題ならまずLangfuseのようなセルフホスト型を検討してください。少数の開発者だけが管理するなら、Gitのファイルで足りることもあります。
+- **最も困っている点から決めます。**開発者と非開発者でレビューしたいならPromptHub。デプロイなしで本番の版を切り替え、ログも見たいならPromptLayer。LangSmithでトレース中ならそのプロンプト機能。セルフホスト必須ならLangfuse。プロバイダー間のルーティングが必要ならPortkeyのようなゲートウェイ。最初は1つで十分なことが多いです。
+- 表計算やチャットでプロンプトを管理する：どれが本番かわからなくなります。版管理された1か所にまとめてください。
+- テストセットなしで公開する：実際の入力と期待結果を集め、公開前に確認してください。
+- 本番プロンプトを直接上書きする：ラベルや環境を使い、前の版に戻せるようにしてください。
+- 提供元の状況を確認しない：所有者や方針が変わったツールがあります。プロンプトはエクスポートしておきましょう。たとえば[Humanloop](https://humanloop.com)はプラットフォームの終了を告知しています。
+- プロンプトをコードの外に保存し、変更ごとに版を残し、レビューして、本番で動く版を制御することです。
+- 複数人が編集すると、誰が何を変えたか、どの版が本番か、どう戻すかを把握する必要があるためです。
+- PromptHubはマージリクエストでレビューと承認を行います。PromptLayerはラベルを承認フローで保護できます（料金ページではデプロイ承認はEnterpriseに記載）。
+- 本番用のラベル、タグ、環境を以前の版に向け直します。PromptLayer、LangSmith、Langfuse、Portkeyでは版やラベルを指定して読み込めます。
+- オープンソースのプロンプト管理ツールはありますか？
+- はい。Langfuseはオープンソースでセルフホストでき、ラベル付きの版管理があります。
+- Vellumは今もプロンプト管理プラットフォームですか？
+- プロンプトのデプロイに関するドキュメントは公開中ですが、サイトと料金ページは現在パーソナルAIアシスタントを案内しています。利用前に提供状況を確認してください。
+- Palo Alto Networksが2026年5月29日に買収を完了し、現在はPrisma AIRS AI Gatewayという名称です。
+- 既存ツールで満たせない要件がある場合のみです。それ以外では版管理や権限、監査を自分で保守することになります。
+- プロンプト管理はAEOのプロンプト追跡と同じですか？
+- いいえ。プロンプト管理は自社アプリがモデルに送るプロンプトを管理します。AEOの追跡はAIアシスタントが自社ブランドについてどう答えるかを監視するもので、これらのツールの目的ではありません。
+- プロンプトやログに個人情報が含まれる場合、個人情報保護法（APPI）が関係します。クラウド利用では保存場所や委託先の扱いを確認してください。セルフホストだけで法令対応が完了するわけではありません。これは法的助言ではありません。
+- チーム体制と扱うデータによります。無料プランで試し、保存場所、契約条件、セキュリティ認証を事前に確認してください。
+- [PromptHub: プロンプトのバージョン管理](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: 料金](https://www.prompthub.us/pricing)
+- [PromptLayer: プロンプトレジストリのドキュメント](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: 料金](https://www.promptlayer.com/pricing)
+- [LangSmith: プロンプト管理](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: 料金](https://www.langchain.com/pricing)
+- [Langfuse: プロンプト管理](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: ClickHouseへの参画](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: Portkey買収完了](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: バージョン管理ドキュメント](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: Personal Assistant Platform終了のお知らせ](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: 開発者向けドキュメント](https://docs.vellum.ai)
+- 2026年提示词管理工具对比：PromptHub、PromptLayer、LangSmith、Langfuse 和 Portkey 的版本控制、评审流程、发布方式与公开价格一览。
+- **提示词管理平台解决三个问题：提示词存在哪里、如何做版本控制、如何发布到生产环境。** PromptHub 提供类似 Git 的评审流程，PromptLayer 把提示词注册表与请求日志结合起来，LangSmith 将版本与链路追踪关联，Langfuse 是开源选项。Portkey 现已归属 Palo Alto Networks，Vellum 的公开网站目前展示的是个人助手。
+- **提示词管理平台为团队存储、管理版本并发布提示词。需要合并请求评审选 PromptHub，需要发布标签加日志选 PromptLayer，已在用其追踪功能选 LangSmith，必须自托管选 Langfuse。**
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub：类似 Git 的版本控制，支持分支和合并请求评审
+- PromptLayer：带 prod、staging 等发布标签的提示词注册表和请求日志
+- LangSmith：提交、标签和 staging/production 环境，与追踪功能结合
+- Langfuse：开源提示词版本管理，支持标签，可自托管
+- Portkey：带提示词版本功能的网关，归属 Palo Alto Networks 后更名为 Prisma AIRS AI Gateway
+- Vellum：在新项目中使用前，请书面确认开发者平台仍在提供
+- **提示词管理平台回答的是“我们的提示词放在哪里”这个问题。**没有平台时，团队常在笔记本或代码里直接修改，说不清线上是哪一版，也无法快速回滚。平台提供版本历史、团队评审、受控发布（先 staging 后 production），许多产品还记录用量和成本。
+- **[PromptHub](https://www.prompthub.us) 像管理代码一样管理提示词：版本、分支和合并请求。**修改后发起合并请求，让同事在部署前评审。API 可以获取或运行某个分支上的最新提示词，评估流水线可在提交或合并时运行。
+- 价格：免费；Pro $12/月；Team $20/用户/月
+- **Vellum 的公开网站目前展示的是个人 AI 助手，而不是提示词平台。**[价格页](https://www.vellum.ai/pricing)只列出助手套餐，但关于 Prompts、Workflows 和 Deployments（含发布标签）的[开发者文档](https://docs.vellum.ai)仍可访问。Vellum 还[宣布关闭其托管的 Personal Assistant Platform](https://www.vellum.ai/vellum-assistant-platform-shutdown)，云端数据将于2026年12月13日删除；该公告未提及开发者平台。
+- 现有客户：书面询问部署服务的后续安排，并导出提示词
+- **[PromptLayer](https://www.promptlayer.com) 将提示词注册表与请求日志结合。**[注册表](https://docs.promptlayer.com/features/prompt-registry/overview)保存带提交说明和差异对比的版本。prod、staging 等标签决定应用加载哪个版本，无需部署代码即可修改提示词。重要标签可用审批流程保护。
+- 注意套餐：价格页将部署审批列在 Enterprise 版
+- 价格：免费；Pro $49/月；Team $500/月
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts) 管理提示词版本，并追踪使用它们的应用。**每次保存都会生成一个提交，标签指向特定提交，借助 staging 和 production 环境，可以不改代码就[发布或回滚版本](https://docs.langchain.com/langsmith/prompt-engineering-concepts)。
+- 适合已经使用 LangChain 或 LangSmith 追踪的团队
+- 所有套餐都列有 Prompt Hub 和 Playground
+- 价格：Developer $0/席位；Plus $39/席位/月（用量另计）
+- Portkey：网关，现名 Prisma AIRS AI Gateway
+- **Portkey 是在多个 LLM 服务商之间路由请求的网关，也支持提示词版本管理。**其[版本功能](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)保存不可修改的版本，可发布并打上 production、staging 等标签。[Palo Alto Networks 于2026年5月29日完成对 Portkey 的收购](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-ac
+- 适合除版本管理外还需要多服务商路由和故障切换的团队
+- 价格：未找到公开价格；原价格页会跳转到 Palo Alto Networks
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview) 是一个开源平台，存储并管理提示词版本，并与追踪记录关联。**标签用于管理各环境的发布，SDK 在客户端缓存提示词。[ClickHouse 于2026年1月收购了 Langfuse](https://langfuse.com/blog/joining-clickhouse)；公告称没有变更许可的计划，并继续支持自托管。
+- **对大多数团队来说，使用现有工具比自建省事。**自建需要存储、版本控制、API、权限、审计日志和界面，还要有人维护。只有现有工具无法满足某项要求时才自建；如果问题在于数据存放位置，先看看 Langfuse 这类可自托管的工具。如果只有少数开发者维护提示词，Git 里的文件可能就够了。
+- **从最突出的问题入手。**需要开发和非开发人员评审修改：PromptHub。希望不部署就切换线上版本并查看日志：PromptLayer。已用 LangSmith 追踪：直接用它的提示词功能。必须自托管：Langfuse。需要跨服务商路由和故障切换：Portkey 这类网关。起步时通常一个工具就够。
+- 把提示词放在表格或聊天记录里：没人知道线上是哪一版。应集中到一个有版本管理的地方。
+- 没有测试集就发布：收集真实输入和期望结果，每次发布前先运行。
+- 直接覆盖线上提示词：使用标签或环境，以便回滚到上一版。
+- 不关注供应商状态：一些工具更换了所有者或方向。请保留提示词导出文件。例如 [Humanloop](https://humanloop.com) 已宣布停用其平台。
+- 就是把提示词存放在应用代码之外，为每次修改保留版本、进行评审，并控制生产环境运行哪一版。
+- 一旦多人修改提示词，就需要知道谁改了什么、线上是哪一版、如何回退。
+- PromptHub 通过合并请求进行评审和批准。PromptLayer 可用审批流程保护发布标签，其价格页将部署审批列在 Enterprise 版。
+- 把生产标签、tag 或环境重新指向旧版本。PromptLayer、LangSmith、Langfuse 和 Portkey 都支持应用按版本或标签加载提示词。
+- 有。Langfuse 开源、可自托管，支持带标签的版本管理。
+- 它的提示词部署文档仍可访问，但官网和价格页目前展示的是个人 AI 助手。使用前请向 Vellum 确认。
+- Palo Alto Networks 于2026年5月29日完成收购，Portkey 现名 Prisma AIRS AI Gateway。
+- 只有现有工具无法满足特定要求时才需要。否则版本、权限和审计都得自己维护。
+- 不是。提示词管理控制你的应用发给模型的内容；AEO 追踪是监测 AI 助手如何回答与你品牌有关的问题，这些工具并非为此设计。
+- 如果提示词或日志包含个人信息或重要数据，应评估《数据安全法》《个人信息保护法》以及数据出境要求。自托管本身并不等于合规。本文不构成法律意见。
+- 取决于团队规模和数据类型。可先用免费版试用，并事先确认数据存放位置、合同条款和所在地的合规要求。
+- [PromptHub：提示词版本管理](https://prompthub.us/features/prompt-versioning)
+- [PromptHub：价格](https://www.prompthub.us/pricing)
+- [PromptLayer：提示词注册表文档](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer：价格](https://www.promptlayer.com/pricing)
+- [LangSmith：管理提示词](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain：价格](https://www.langchain.com/pricing)
+- [Langfuse：提示词管理](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse：加入 ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks：完成对 Portkey 的收购](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey：版本管理文档](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum：Personal Assistant Platform 关闭公告](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum：开发者文档](https://docs.vellum.ai)
+- 2026년 프롬프트 관리 도구 비교: PromptHub, PromptLayer, LangSmith, Langfuse, Portkey의 버전 관리, 검토, 배포 방식과 공개 가격을 정리했습니다.
+- **프롬프트 관리 플랫폼은 프롬프트를 어디에 저장하고, 어떻게 버전을 관리하며, 어떻게 프로덕션에 반영할지를 해결합니다.** PromptHub는 Git 방식의 검토를, PromptLayer는 프롬프트 레지스트리와 요청 로깅을, LangSmith는 버전과 트레이싱의 연결을 제공하며 Langfuse는 오픈 소스 선택지입니다. Portkey는 이제 Palo Alto Networks 소속이고, Vellum의 공개 웹사이트는 현재 개인 비서 제품을 소개합니다.
+- **프롬프트 관리 플랫폼은 팀의 프롬프트를 저장하고 버전을 관리하며 배포하는 도구입니다. 머지 리퀘스트 검토는 PromptHub, 릴리스 라벨과 로그는 PromptLayer, 이미 트레이싱에 쓰고 있다면 LangSmith, 자체 호스팅이 필요하면 Langfuse를 선택하십시오.**
+- https://www.promptlayer.com
+- https://www.langchain.com/langsmith
+- Portkey (Prisma AIRS AI Gateway)
+- PromptHub: 브랜치와 머지 리퀘스트로 팀 검토를 하는 Git 방식 버전 관리
+- PromptLayer: prod, staging 같은 릴리스 라벨을 갖춘 프롬프트 레지스트리와 요청 로깅
+- LangSmith: 커밋, 태그, staging/production 환경을 트레이싱과 함께 제공
+- Langfuse: 라벨을 지원하는 오픈 소스 프롬프트 버전 관리, 자체 호스팅 가능
+- Portkey: 프롬프트 버전 기능이 있는 게이트웨이. Palo Alto Networks 인수 후 Prisma AIRS AI Gateway로 변경
+- Vellum: 새 프로젝트에 쓰기 전에 개발자 플랫폼이 계속 제공되는지 서면으로 확인하십시오
+- **프롬프트 관리 플랫폼은 "우리 프롬프트는 어디에 있는가"라는 질문에 답합니다.** 플랫폼이 없으면 팀은 노트북이나 코드에서 프롬프트를 고치다가 어떤 버전이 운영 중인지 모르게 되고 빠르게 되돌리기 어렵습니다. 플랫폼은 버전 이력, 팀 검토, 단계적 배포(staging 후 production)를 제공하며, 많은 제품이 사용량과 비용도 기록합니다.
+- PromptHub: Git 방식 버전 관리와 검토
+- **[PromptHub](https://www.prompthub.us)는 프롬프트를 코드처럼 다룹니다. 버전, 브랜치, 머지 리퀘스트를 지원합니다.** 수정 후 머지 리퀘스트를 열면 배포 전에 동료가 검토할 수 있습니다. API로 브랜치의 최신 프롬프트를 가져오거나 실행할 수 있고, 커밋이나 머지 때 평가 파이프라인을 실행할 수 있습니다.
+- 코드 리뷰와 비슷한 흐름을 원하는 팀에 적합합니다
+- 무료 플랜은 공개 프롬프트만 지원하며 비공개 프롬프트는 유료 플랜이 필요합니다
+- 가격: 무료, Pro $12/월, Team $20/사용자/월
+- **Vellum의 공개 웹사이트는 현재 프롬프트 플랫폼이 아니라 개인 AI 비서를 소개합니다.** [가격 페이지](https://www.vellum.ai/pricing)에는 비서 요금제만 있지만, 릴리스 태그를 포함한 Prompts, Workflows, Deployments [개발자 문서](https://docs.vellum.ai)는 여전히 공개되어 있습니다. 또한 Vellum은 [호스팅형 Personal Assistant Platform 종료를 발표](https://www.vellum.ai/vellum-assistant-platf
+- 기존 고객: 배포 서비스의 향후 계획을 서면으로 문의하고 프롬프트를 내보내 두십시오
+- 신규 프로젝트: 다른 도구를 먼저 비교하십시오
+- 가격: 개발자 플랫폼의 공개 가격은 찾지 못했습니다
+- PromptLayer: 프롬프트 레지스트리와 요청 로깅
+- **[PromptLayer](https://www.promptlayer.com)는 프롬프트 레지스트리와 요청 로깅을 결합한 제품입니다.** [레지스트리](https://docs.promptlayer.com/features/prompt-registry/overview)는 커밋 메시지와 diff가 있는 버전을 보관합니다. prod, staging 같은 라벨이 애플리케이션이 불러올 버전을 정하므로 코드 배포 없이 프롬프트를 바꿀 수 있습니다. 중요한 라벨은 승인 절차로 보호할 수 있습니다.
+- 배포 관리와 로그를 한 제품에서 원하는 팀에 적합합니다
+- 요금제를 확인하십시오. 가격 페이지는 배포 승인을 Enterprise에 표시합니다
+- 가격: 무료, Pro $49/월, Team $500/월
+- LangSmith: 트레이싱과 함께하는 버전 관리
+- **[LangSmith](https://docs.langchain.com/langsmith/manage-prompts)는 프롬프트 버전을 관리하고 이를 사용하는 애플리케이션을 트레이싱합니다.** 저장할 때마다 커밋이 생성되고, 태그가 특정 커밋을 가리키며, staging과 production 환경으로 코드 변경 없이 [버전을 승격하거나 되돌릴](https://docs.langchain.com/langsmith/prompt-engineering-concepts) 수 있습니다.
+- 이미 LangChain이나 LangSmith 트레이싱을 쓰는 팀에 적합합니다
+- Prompt Hub와 Playground는 모든 요금제에 포함되어 있습니다
+- 가격: Developer $0/좌석, Plus $39/좌석/월(사용량 별도 청구)
+- Portkey: 게이트웨이, 현재 Prisma AIRS AI Gateway
+- **Portkey는 여러 LLM 제공업체로 요청을 라우팅하는 게이트웨이이며 프롬프트 버전 관리도 지원합니다.** [버전 관리](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)는 변경 불가능한 버전을 게시하고 production, staging 같은 라벨을 붙입니다. [Palo Alto Networks는 2026년 5월 29일 Portkey 인수를 완료](https://www.paloaltonetworks.com/company/press/2026
+- 버전 관리와 함께 다중 제공업체 라우팅과 폴백이 필요한 팀에 적합합니다
+- 가격: 공개 가격을 찾지 못했으며 기존 가격 페이지는 Palo Alto Networks로 이동합니다
+- **[Langfuse](https://langfuse.com/docs/prompt-management/overview)는 프롬프트를 저장하고 버전을 관리하며 트레이스와 연결하는 오픈 소스 플랫폼입니다.** 라벨로 환경별 배포를 관리하고 SDK가 클라이언트 측에서 프롬프트를 캐시합니다. 2026년 1월 [ClickHouse가 Langfuse를 인수](https://langfuse.com/blog/joining-clickhouse)했으며, 발표에 따르면 라이선스 변경 계획은 없고 자체 호스팅도 계속 지원합니다.
+- 자체 인프라에서 프롬프트를 관리하려는 팀에 적합합니다
+- 개발자가 아니어도 웹 화면에서 수정할 수 있습니다
+- 가격: 자체 호스팅은 오픈 소스이며 클라우드 요금제는 공식 사이트를 참고하십시오
+- **대부분의 팀은 기존 도구를 쓰는 편이 직접 만드는 것보다 일이 적습니다.** 직접 구축하려면 저장소, 버전 관리, API, 권한, 감사 로그, 화면이 필요하고 계속 유지보수해야 합니다. 기존 도구가 충족하지 못하는 요구가 있을 때만 구축하십시오. 데이터 보관 위치가 문제라면 Langfuse 같은 자체 호스팅 도구를 먼저 검토하십시오. 소수의 개발자만 관리한다면 Git 파일로도 충분할 수 있습니다.
+- **각 업체 문서를 기준으로 한 기능 요약입니다.**
+- **가장 큰 문제부터 보십시오.** 개발자와 비개발자가 함께 검토해야 하면 PromptHub, 배포 없이 운영 버전을 바꾸고 로그를 보려면 PromptLayer, 이미 LangSmith로 트레이싱 중이면 그 프롬프트 기능, 자체 호스팅이 필수면 Langfuse, 제공업체 간 라우팅이 필요하면 Portkey 같은 게이트웨이가 맞습니다. 처음에는 대개 하나로 충분합니다.
+- 스프레드시트나 채팅에 프롬프트 보관: 어떤 버전이 운영 중인지 알 수 없습니다. 버전이 관리되는 한 곳에 모으십시오.
+- 테스트 세트 없이 배포: 실제 입력과 기대 결과를 모아 배포 전에 실행하십시오.
+- 운영 프롬프트를 바로 덮어쓰기: 라벨이나 환경을 사용해 이전 버전으로 되돌릴 수 있게 하십시오.
+- 업체 상황을 확인하지 않기: 소유주나 방향이 바뀐 도구가 있습니다. 프롬프트를 내보내 두십시오. 예를 들어 [Humanloop](https://humanloop.com)는 플랫폼 종료를 발표했습니다.
+- [Braintrust vs PromptHub vs Vellum vs Promptfoo (2026)](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- 프롬프트를 애플리케이션 코드 밖에 저장하고, 변경마다 버전을 남기고 검토하며, 프로덕션에서 실행되는 버전을 통제하는 것입니다.
+- 여러 사람이 프롬프트를 수정하면 누가 무엇을 바꿨는지, 어떤 버전이 운영 중인지, 어떻게 되돌리는지 알아야 하기 때문입니다.
+- PromptHub는 머지 리퀘스트로 검토와 승인을 합니다. PromptLayer는 릴리스 라벨을 승인 절차로 보호할 수 있으며, 가격 페이지는 배포 승인을 Enterprise 요금제에 표시합니다.
+- 프로덕션 라벨, 태그 또는 환경을 이전 버전으로 다시 지정합니다. PromptLayer, LangSmith, Langfuse, Portkey는 버전이나 라벨로 프롬프트를 불러올 수 있습니다.
+- 있습니다. Langfuse는 오픈 소스이며 자체 호스팅이 가능하고 라벨이 있는 버전 관리를 제공합니다.
+- Vellum은 아직 프롬프트 관리 플랫폼입니까?
+- 프롬프트 배포 문서는 여전히 공개되어 있지만 웹사이트와 가격 페이지는 현재 개인 AI 비서를 소개합니다. 사용 전에 Vellum에 확인하십시오.
+- Palo Alto Networks가 2026년 5월 29일 인수를 완료했으며 현재 Prisma AIRS AI Gateway라는 이름을 씁니다.
+- 프롬프트 데이터베이스를 직접 만들어야 합니까?
+- 기존 도구가 특정 요구를 충족하지 못할 때만입니다. 그렇지 않으면 버전, 권한, 감사 기능을 직접 유지해야 합니다.
+- 프롬프트 관리와 AEO 프롬프트 추적은 같은 것입니까?
+- 아닙니다. 프롬프트 관리는 자사 애플리케이션이 모델에 보내는 프롬프트를 다룹니다. AEO 추적은 AI 비서가 브랜드에 대해 어떻게 답하는지 살피는 것으로, 이 도구들의 목적이 아닙니다.
+- [PromptHub: 프롬프트 버전 관리](https://prompthub.us/features/prompt-versioning)
+- [PromptHub: 가격](https://www.prompthub.us/pricing)
+- [PromptLayer: 프롬프트 레지스트리 문서](https://docs.promptlayer.com/features/prompt-registry/overview)
+- [PromptLayer: 가격](https://www.promptlayer.com/pricing)
+- [LangSmith: 프롬프트 관리](https://docs.langchain.com/langsmith/manage-prompts)
+- [LangChain: 가격](https://www.langchain.com/pricing)
+- [Langfuse: 프롬프트 관리](https://langfuse.com/docs/prompt-management/overview)
+- [Langfuse: ClickHouse 합류](https://langfuse.com/blog/joining-clickhouse)
+- [Palo Alto Networks: Portkey 인수 완료](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)
+- [Portkey: 버전 관리 문서](https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning)
+- [Vellum: Personal Assistant Platform 종료 공지](https://www.vellum.ai/vellum-assistant-platform-shutdown)
+- [Vellum: 개발자 문서](https://docs.vellum.ai)

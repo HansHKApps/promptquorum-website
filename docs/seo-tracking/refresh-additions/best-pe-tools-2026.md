@@ -1,0 +1,1209 @@
+
+## 2026-12-11 (vs HEAD)
+- Promptfoo is free, Braintrust Pro is $249/mo. Compare 7 prompt engineering tools by the problem they solve, plus what changed at Vellum in 2026.
+- **Prompt engineering tools solve different bottlenecks: PromptQuorum for multi-model dispatch, Braintrust and Confident AI for evaluation, Promptfoo for testing, PromptHub for versioning, and LangSmith for tracing. Vellum, often listed for production deployment, now markets a personal AI assistant i
+- 2026-12-11 — product status checked on vendor pages; Vellum, LangSmith, Braintrust, and compliance statements corrected
+- Prompt engineering tools in 2026 by job: Braintrust (eval), Promptfoo (testing), PromptHub (versioning), LangSmith (tracing), plus the current status of Vellum.
+- What are the top prompt engineering tools in 2026?
+- Widely compared options in 2026 are Braintrust for evaluation, Confident AI for automated LLM evaluation, Promptfoo for open-source CI/CD testing, PromptHub for versioning, LangSmith for tracing and observability, and PromptQuorum for multi-model comparison. Vellum is often listed too, but its websi
+- Braintrust is a strong choice for evaluation, supporting LLM-as-judge scoring, human feedback loops, and dataset management for building ground truth. It lets teams define evals, run them automatically, score with humans, and compile into a reusable eval dataset. Promptfoo is the free alternative fo
+- Yes, prompt versioning matters as soon as more than one person edits prompts. Without it, teams cannot track which version shipped, roll back after a regression, or see who changed what. PromptHub is built around Git-style versioning, and Braintrust and LangSmith also keep prompt version histories.
+- Several do. Promptfoo has a built-in Ollama provider, and LM Studio or other local servers connect through its OpenAI-compatible provider settings (set the base URL). For other tools, check their custom provider documentation for OpenAI-compatible endpoints.
+- Yes. A common combination is Promptfoo for CI/CD testing, Braintrust or Confident AI for evaluation campaigns, and LangSmith for production tracing. Avoid paying for overlapping features: Braintrust and Promptfoo both cover testing.
+- Braintrust has a free Starter plan (1 GB processed data, 10k scores, unlimited users) and Pro at $249/month. Promptfoo\'s Community edition is free and open source, with paid Enterprise plans. PromptHub is free for public prompts and $20/user/month (Team). LangSmith Developer is $0/seat (5k traces/m
+- How do LangSmith and Vellum compare for LangChain teams?
+- LangSmith is made by LangChain and offers tracing, evaluation, and versioned prompts, so it is the more direct choice for LangChain teams. Vellum was a separate LLM development platform, but its website now markets a personal AI assistant, and we could not confirm a current Vellum integration with L
+- It depends on what you need. Promptfoo\'s Community edition is free and open source; red teaming is capped at 10k probes per month. Braintrust Starter includes 1 GB processed data, 10k scores, and unlimited users. Confident AI\'s free tier includes 1 GB-month of trace spans and 5 test runs/week for 
+- Previously marketed as an LLM development platform; the website now sells a personal AI assistant. No prompt engineering plan is listed.
+- Open-source CLI for CI/CD prompt testing with a built-in Ollama provider. Community edition is free.
+- Tracing, evaluation, and versioned prompts from LangChain. Developer $0/seat; Plus $39/seat/month.
+- Once prompts reach end users, add tracing and monitoring with a tool such as LangSmith or Braintrust to watch latency, cost, and output quality.
+- **Vellum** — formerly marketed as an LLM development platform; its website now sells a personal AI assistant, so confirm support before relying on it
+- **Promptfoo** — open-source CI/CD testing; YAML config, GitHub Actions integration; free Community edition
+- **LangSmith** — tracing, evaluation, and versioned prompts from LangChain; works with other frameworks too; Developer free / Plus $39/seat/mo
+- PromptQuorum: Multi-model dispatch (compare GPT, Claude, Gemini, and 25+ models side by side before evaluating, testing, or deploying)
+- Vellum: Website now markets a personal AI assistant; check platform support before adopting it
+- 5 prompt engineering bottlenecks mapped to tools. The graphic predates Vellum\'s change of focus: for deployment and monitoring, check LangSmith or Braintrust.
+- **[PromptQuorum](/features) focuses on one step: dispatching one prompt to many AI models at once and comparing the outputs side by side.** Braintrust also has a playground for model comparison, but it is built around evaluation and observability. PromptQuorum lets you see how GPT, Claude, Gemini, a
+- **Braintrust is an evaluation and observability platform; it announced an [$80M Series B](https://www.braintrust.dev/blog/announcing-series-b) in February 2026.** It covers production tracing (spans, latency, cost), LLM-as-judge and human feedback loops, CI/CD quality gates, versioned prompts, and a
+- Pricing: Free Starter (1 GB processed data, 10k scores, unlimited users); Pro $249/month; Enterprise custom
+- Is Vellum Still a Prompt Engineering Tool? What Changed in 2026
+- **Vellum\'s website no longer markets a prompt engineering platform; it sells a personal AI assistant.** The company has announced that its hosted assistant platform is shutting down, with data exports closing on December 13, 2026 ([shutdown notice](https://www.vellum.ai/vellum-assistant-platform-sh
+- Documented developer features: prompt versioning, workflows, evaluations, deployments
+- Existing users: export your prompts and test data and plan an alternative
+- Alternatives for the same job: LangSmith (prompt environments, tracing) or Braintrust (prompt versions, evals)
+- Pricing: no prompt engineering plan is listed on vellum.ai; its pricing page covers the personal assistant
+- **Promptfoo is a free, open-source option.** CLI tool, runs tests from YAML config, integrates with CI/CD, includes red teaming (jailbreak detection, toxicity scoring). Start here for testing without cost.
+- Built-in Ollama provider; LM Studio and other local servers connect via the OpenAI-compatible provider settings
+- Part of OpenAI since the March 2026 acquisition announcement; the project states it remains open source and MIT licensed
+- **LangSmith, from LangChain, covers tracing, evaluation, and versioned prompts.** It logs prompts, model calls, and token counts in production so you can debug failures and build test datasets. It integrates closely with LangChain and also works with other frameworks and model providers.
+- Close fit for LangChain applications in production
+- **Confident AI (built on the open-source DeepEval framework) is an alternative to Braintrust for automated evaluation.** Where Braintrust centers on human-in-the-loop feedback and dataset accumulation, Confident AI emphasizes pre-built metrics: the vendor lists 50+ research-backed metrics (such as a
+- **Here is the feature breakdown across the seven tools.** The ratings are our editorial summary of vendor documentation, not test results.
+- **All teams — model selection:** Start with PromptQuorum (free) to compare GPT, Claude, Gemini, and local models side by side before committing to a stack.
+- **Shipping to production:** LangSmith or Braintrust (tracing/monitoring) + Promptfoo (CI/CD testing) + Braintrust or Confident AI (offline evals)
+- **LangChain-heavy:** LangSmith (closest LangChain integration) + Promptfoo (unit tests) + Confident AI or Braintrust (offline evals)
+- **Enterprise (governance matters):** PromptHub (version history and permissions) + Braintrust or Confident AI (eval governance) + LangSmith (production tracing)
+- Tool stack recommendations by team type. The graphic predates Vellum\'s change of focus: where it shows Vellum, consider LangSmith or Braintrust.
+- **Add production tooling last:** When you ship prompts to end users, add tracing and monitoring (LangSmith or Braintrust).
+- Add versioning on day 1 with PromptHub or Git. Treat every prompt change like a code commit: review before merge.
+- Use a prompt-aware tool such as LangSmith or Braintrust, which record the prompt, the response, and cost for each call.
+- 4 common mistakes: buying overlapping tools, skipping CI/CD testing, delayed versioning, and relying only on generic observability. Where the graphic shows Vellum, consider LangSmith or Braintrust.
+- **Where your prompt data is processed affects which tools you can use.** Check the vendor\'s current terms before selecting a plan; this is not legal advice.
+- **Braintrust:** The vendor lists SOC 2 Type II compliance, a HIPAA Business Associate Agreement on Enterprise, and on-premises or hosted deployment on Enterprise ([pricing](https://www.braintrust.dev/pricing)).
+- **Vellum:** Its website now markets a different product; ask the vendor about data handling and support for any existing platform account.
+- **Promptfoo:** Runs on your own machine or infrastructure. Test prompts are still sent to whichever model provider you configure.
+- **LangSmith:** The pricing page says cloud data resides in the US or EU; self-hosted and hybrid deployment are Enterprise options.
+- **PromptQuorum:** Per its [privacy policy](/privacy), prompts, API keys, and responses are handled in your browser and sent directly to the AI providers you choose, so those providers\' data terms apply.
+- What are the top prompt engineering tools in 2026?
+- Widely compared options in 2026 are Braintrust for evaluation, Confident AI for automated LLM evaluation, Promptfoo for open-source CI/CD testing, PromptHub for versioning, LangSmith for tracing and observability, and PromptQuorum for multi-model comparison. Vellum is often listed too, but its websi
+- Braintrust is a strong choice for evaluation, supporting LLM-as-judge scoring, human feedback loops, and dataset management for building ground truth. It lets teams define evals, run them automatically, score with humans, and compile into a reusable eval dataset. Promptfoo is the free alternative fo
+- Yes, prompt versioning matters as soon as more than one person edits prompts. Without it, teams cannot track which version shipped, roll back after a regression, or see who changed what. PromptHub is built around Git-style versioning, and Braintrust and LangSmith also keep prompt version histories.
+- Several do. Promptfoo has a built-in Ollama provider, and LM Studio or other local servers connect through its OpenAI-compatible provider settings (set the base URL). For other tools, check their custom provider documentation for OpenAI-compatible endpoints.
+- Yes. A common combination is Promptfoo for CI/CD testing, Braintrust or Confident AI for evaluation campaigns, and LangSmith for production tracing. Avoid paying for overlapping features: Braintrust and Promptfoo both cover testing.
+- Braintrust has a free Starter plan (1 GB processed data, 10k scores, unlimited users) and Pro at $249/month. Promptfoo\'s Community edition is free and open source, with paid Enterprise plans. PromptHub is free for public prompts and $20/user/month (Team). LangSmith Developer is $0/seat (5k traces/m
+- How do LangSmith and Vellum compare for LangChain teams?
+- LangSmith is made by LangChain and offers tracing, evaluation, and versioned prompts, so it is the more direct choice for LangChain teams. Vellum was a separate LLM development platform, but its website now markets a personal AI assistant, and we could not confirm a current Vellum integration with L
+- It depends on what you need. Promptfoo\'s Community edition is free and open source; red teaming is capped at 10k probes per month. Braintrust Starter includes 1 GB processed data, 10k scores, and unlimited users. Confident AI\'s free tier includes 1 GB-month of trace spans and 5 test runs/week for 
+- [Vellum shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — Vellum\'s announcement about its hosted assistant platform; [developer changelog](https://docs.vellum.ai/changelog)
+- [PromptHub Pricing](https://www.prompthub.us/pricing) — Plans for the prompt versioning and collaboration platform
+- [LangSmith Documentation](https://docs.langchain.com/langsmith/home) — Official docs; plans on the [LangChain pricing page](https://www.langchain.com/pricing)
+- [Confident AI Pricing](https://www.confident-ai.com/pricing) — Plans for the DeepEval-based evaluation platform; [Braintrust Pricing](https://www.braintrust.dev/pricing); [Promptfoo Pricing](https://www.promptfoo.dev/pricing/)
+- Promptfoo ist kostenlos, Braintrust Pro kostet 249 $/Monat. 7 Prompt-Engineering-Tools nach Einsatzzweck verglichen – und was sich bei Vellum geändert hat.
+- **Prompt-Engineering-Tools lösen unterschiedliche Engpässe: PromptQuorum für Multi-Modell-Dispatch, Braintrust und Confident AI für Evaluierung, Promptfoo für Tests, PromptHub für Versionierung und LangSmith für Tracing. Vellum, oft für Production genannt, bewirbt inzwischen einen persönlichen KI-As
+- 2026-12-11 — Produktstatus auf Anbieterseiten geprüft; Angaben zu Vellum, LangSmith, Braintrust und Compliance korrigiert
+- Vellum: Was sich geändert hat
+- **Vellum** — früher als LLM-Entwicklungsplattform vermarktet; die Website bewirbt jetzt einen persönlichen KI-Assistenten, also vorab den Support klären
+- **Promptfoo** — Open-Source-Testing für CI/CD; YAML-Konfiguration, Integration mit GitHub Actions; kostenlose Community-Edition
+- **LangSmith** — Tracing, Evaluierung und versionierte Prompts von LangChain; funktioniert auch mit anderen Frameworks; Developer kostenlos / Plus 39 $/Seat/Monat
+- **Vellum:** Website bewirbt jetzt einen persönlichen KI-Assistenten; Plattform-Support vor dem Einsatz prüfen
+- **LangSmith:** Tracing, Evaluierung und Prompt-Versionen, eng mit LangChain integriert — kostenloser Einstieg, bezahlte Tarife
+- 5 Prompt-Engineering-Engpässe und passende Tools. Die Grafik ist älter als Vellums Kurswechsel: Für Deployment und Monitoring prüfen Sie LangSmith oder Braintrust.
+- **PromptQuorum konzentriert sich auf einen Schritt: denselben Prompt an viele Modelle senden und die Antworten nebeneinander vergleichen.** Bevor Sie Evaluierungs- oder Testing-Tools einführen, entscheiden Sie, welches Modell (GPT, Claude, Gemini, Llama usw.) für Ihren Anwendungsfall am besten passt
+- **Braintrust ist eine Plattform für Evaluierung und Observability und hat im Februar 2026 eine [Series B über 80 Mio. USD](https://www.braintrust.dev/blog/announcing-series-b) bekanntgegeben.** Neben dem Eval-Loop (LLM-Richter, Human-Feedback, Datensatz-Management) bietet sie Production-Tracing (Spa
+- Preise: Starter kostenlos (1 GB verarbeitete Daten, 10.000 Scores, unbegrenzte Nutzer); Pro 249 $/Monat; Enterprise auf Anfrage
+- Ist Vellum noch ein Prompt-Engineering-Tool? Was sich 2026 geändert hat
+- **Die Vellum-Website bewirbt keine Prompt-Engineering-Plattform mehr, sondern einen persönlichen KI-Assistenten.** Das Unternehmen hat angekündigt, die gehostete Assistenten-Plattform einzustellen; Datenexporte enden am 13. Dezember 2026 ([Abschaltungshinweis](https://www.vellum.ai/vellum-assistant-
+- Dokumentierte Entwicklerfunktionen: Prompt-Versionierung, Workflows, Evaluierungen, Deployments
+- Bestandskunden: Prompts und Testdaten exportieren und eine Alternative einplanen
+- Alternativen für dieselbe Aufgabe: LangSmith (Prompt-Umgebungen, Tracing) oder Braintrust (Prompt-Versionen, Evals)
+- Preise: Auf vellum.ai ist kein Prompt-Engineering-Tarif gelistet; die Preisseite betrifft den persönlichen Assistenten
+- Seit der im März 2026 angekündigten Übernahme Teil von OpenAI; laut Projekt weiterhin Open Source unter MIT-Lizenz
+- **LangSmith von LangChain deckt Tracing, Evaluierung und versionierte Prompts ab.** Es protokolliert jeden Schritt einer Chain (Retrieval, Transformation, LLM-Aufruf, Parsing) und hilft beim Debuggen. Es ist eng mit LangChain integriert und funktioniert auch mit anderen Frameworks und Modellanbieter
+- **Confident AI (basierend auf dem Open-Source-Framework DeepEval) ist eine Alternative zu Braintrust für automatisierte Evaluierung.** Während Braintrust auf Human-in-the-Loop-Feedback und Datensätze setzt, betont Confident AI vorgefertigte Metriken: Der Anbieter nennt 50+ forschungsbasierte Metrike
+- Vergleich der Tools. Die Grafik ist älter als Vellums Kurswechsel: Vellum listet derzeit keinen Prompt-Engineering-Tarif.
+- **Wachstum (3–10 Entwickler):** Ergänzen Sie LangSmith oder Braintrust für Tracing, wenn Ihr Prompt in Production geht.
+- **Production mit LangChain:** Braintrust oder Confident AI + LangSmith + PromptHub. LangSmith ist eng mit LangChain integriert.
+- **Enterprise:** PromptHub (Governance) + Braintrust oder Confident AI (Qualität) + LangSmith (Tracing). PromptQuorum für Modelltests vor der Evaluierung.
+- Tool-Stack-Empfehlungen nach Teamtyp. Die Grafik ist älter als Vellums Kurswechsel: Wo Vellum steht, prüfen Sie LangSmith oder Braintrust.
+- **Versionierung früh hinzufügen.** Behandeln Sie jeden Prompt wie Code: Review, Merge, Rollback. Mit PromptHub oder Git.
+- **Production-Monitoring zum Schluss.** LangSmith oder Braintrust. Erst wenn Sie wissen, was zu überwachen ist.
+- Versionierung mit PromptHub oder Git ab Tag 1 hinzufügen. Behandeln Sie jede Prompt-Änderung wie einen Code-Commit: Review vor Merge.
+- Prompt-spezifische Tools wie LangSmith oder Braintrust nutzen. Sie erfassen Prompt, Antwort und Kosten je Aufruf.
+- 4 häufige Fehler: überlappende Tools, fehlende CI/CD-Tests, späte Versionierung, nur generische Observability. Wo die Grafik Vellum zeigt, prüfen Sie LangSmith oder Braintrust.
+- **DSGVO Artikel 28:** Verarbeitet ein SaaS-Tool für Sie personenbezogene Daten aus Prompts, ist in der Regel ein Auftragsverarbeitungsvertrag nötig. Fragen Sie jeden Anbieter danach. Dies ist keine Rechtsberatung.
+- **BSI IT-Grundschutz:** Wenn Ihre Organisation danach arbeitet, prüfen Sie je Tool Datenstandort, Verträge und Self-Hosting-Optionen. Lokale Modelle (Ollama, LM Studio) halten die Modellverarbeitung auf eigener Hardware; eine Konformität folgt daraus nicht automatisch.
+- **Datenschutz-Folgen:** Evaluierungs-Tools wie Braintrust speichern Evals und Datensätze. Enthalten diese personenbezogene Daten, braucht es nach DSGVO eine Rechtsgrundlage, etwa eine Einwilligung. Das wird oft übersehen.
+- Häufig verglichen werden 2026 Braintrust (Evaluierung), Confident AI (automatisierte LLM-Evaluierung), Promptfoo (Tests), PromptHub (Versionierung), LangSmith (Tracing) und PromptQuorum (Multi-Modell-Vergleich). Vellum steht oft auch auf solchen Listen, die Website bewirbt inzwischen aber einen pers
+- Mehrere ja. Promptfoo hat einen eingebauten Ollama-Provider; LM Studio und andere lokale Server lassen sich über die OpenAI-kompatiblen Provider-Einstellungen anbinden. Bei den anderen Tools prüfen Sie die Dokumentation zu eigenen, OpenAI-kompatiblen Endpunkten.
+- Ja. Typisches Setup: PromptQuorum (Modellvergleich) + Promptfoo (CI/CD-Tests) + PromptHub (Versionierung). Für Production-Tracing später LangSmith, für Evaluierung Braintrust, wenn Qualität kritisch ist.
+- Braintrust hat einen kostenlosen Starter-Tarif (1 GB verarbeitete Daten, 10.000 Scores, unbegrenzte Nutzer) und Pro für 249 $/Monat. Die Community-Edition von Promptfoo ist kostenlos und Open Source, Enterprise kostet extra. PromptHub ist für öffentliche Prompts kostenlos, Team kostet 20 $/Nutzer/Mo
+- Das hängt vom Bedarf ab. Promptfoo Community ist kostenlos und Open Source; Red Teaming ist auf 10.000 Probes pro Monat begrenzt. Braintrust Starter enthält 1 GB verarbeitete Daten, 10.000 Scores und unbegrenzte Nutzer. Confident AI bietet kostenlos 1 GB-Monat Trace-Spans und 5 Test-Runs/Woche für 2
+- Ja. Enthalten Ihre Prompts personenbezogene Daten, brauchen Sie eine Rechtsgrundlage, und mit Anbietern, die diese Daten in Ihrem Auftrag verarbeiten, in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Lokale Modelle (Ollama, LM Studio) halten die Modellverarbeitung auf eigener Hard
+- Das hängt von Ihren Anforderungen an den Datenstandort ab. Prüfen Sie je Anbieter, wo Daten verarbeitet werden, ob ein Auftragsverarbeitungsvertrag angeboten wird und ob Self-Hosting möglich ist (bei Braintrust, LangSmith und Confident AI laut Anbieter im Enterprise-Tarif). Promptfoo läuft lokal, se
+- Wie unterscheiden sich LangSmith und Vellum für LangChain-Teams?
+- LangSmith stammt von LangChain und bietet Tracing, Evaluierung und versionierte Prompts; für LangChain-Teams ist es die direktere Wahl. Vellum war eine eigene LLM-Entwicklungsplattform, die Website bewirbt inzwischen aber einen persönlichen KI-Assistenten. Eine aktuelle Vellum-Integration mit LangCh
+- [Vellum-Abschaltungshinweis](https://www.vellum.ai/vellum-assistant-platform-shutdown) — Ankündigung zur Assistenten-Plattform; [Entwickler-Changelog](https://docs.vellum.ai/changelog)
+- [PromptHub-Preise](https://www.prompthub.us/pricing) — Tarife der Versionierungsplattform
+- [LangSmith Dokumentation](https://docs.langchain.com/langsmith/home) — Offizielle Doku; Tarife auf der [LangChain-Preisseite](https://www.langchain.com/pricing)
+- [Confident AI Preise](https://www.confident-ai.com/pricing); [Braintrust Preise](https://www.braintrust.dev/pricing); [Promptfoo Preise](https://www.promptfoo.dev/pricing/)
+- Prompt-Engineering-Tools 2026 nach Aufgabe: Braintrust (Eval), Promptfoo (Tests), PromptHub (Versionierung), LangSmith (Tracing) und der Stand bei Vellum.
+- Häufig verglichen werden 2026 Braintrust (Evaluierung), Confident AI (automatisierte LLM-Evaluierung), Promptfoo (Tests), PromptHub (Versionierung), LangSmith (Tracing) und PromptQuorum (Multi-Modell-Vergleich). Vellum steht oft auch auf solchen Listen, die Website bewirbt inzwischen aber einen pers
+- Mehrere ja. Promptfoo hat einen eingebauten Ollama-Provider; LM Studio und andere lokale Server lassen sich über die OpenAI-kompatiblen Provider-Einstellungen anbinden. Bei den anderen Tools prüfen Sie die Dokumentation zu eigenen, OpenAI-kompatiblen Endpunkten.
+- Ja. Typisches Setup: PromptQuorum (Modellvergleich) + Promptfoo (CI/CD-Tests) + PromptHub (Versionierung). Für Production-Tracing später LangSmith, für Evaluierung Braintrust, wenn Qualität kritisch ist.
+- Braintrust hat einen kostenlosen Starter-Tarif (1 GB verarbeitete Daten, 10.000 Scores, unbegrenzte Nutzer) und Pro für 249 $/Monat. Die Community-Edition von Promptfoo ist kostenlos und Open Source, Enterprise kostet extra. PromptHub ist für öffentliche Prompts kostenlos, Team kostet 20 $/Nutzer/Mo
+- Das hängt vom Bedarf ab. Promptfoo Community ist kostenlos und Open Source; Red Teaming ist auf 10.000 Probes pro Monat begrenzt. Braintrust Starter enthält 1 GB verarbeitete Daten, 10.000 Scores und unbegrenzte Nutzer. Confident AI bietet kostenlos 1 GB-Monat Trace-Spans und 5 Test-Runs/Woche für 2
+- Ja. Enthalten Ihre Prompts personenbezogene Daten, brauchen Sie eine Rechtsgrundlage, und mit Anbietern, die diese Daten in Ihrem Auftrag verarbeiten, in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Lokale Modelle (Ollama, LM Studio) halten die Modellverarbeitung auf eigener Hard
+- Das hängt von Ihren Anforderungen an den Datenstandort ab. Prüfen Sie je Anbieter, wo Daten verarbeitet werden, ob ein Auftragsverarbeitungsvertrag angeboten wird und ob Self-Hosting möglich ist (bei Braintrust, LangSmith und Confident AI laut Anbieter im Enterprise-Tarif). Promptfoo läuft lokal, se
+- Wie unterscheiden sich LangSmith und Vellum für LangChain-Teams?
+- LangSmith stammt von LangChain und bietet Tracing, Evaluierung und versionierte Prompts; für LangChain-Teams ist es die direktere Wahl. Vellum war eine eigene LLM-Entwicklungsplattform, die Website bewirbt inzwischen aber einen persönlichen KI-Assistenten. Eine aktuelle Vellum-Integration mit LangCh
+- Behandeln Sie jeden Prompt wie Code: Review, Merge, Rollback. Mit PromptHub oder Git.
+- LangSmith oder Braintrust. Erst wenn Sie wissen, was zu überwachen ist.
+- Früher als LLM-Entwicklungsplattform vermarktet; die Website bewirbt jetzt einen persönlichen KI-Assistenten. Kein Prompt-Engineering-Tarif gelistet.
+- Promptfoo es gratis y Braintrust Pro cuesta $249/mes. Compara 7 herramientas de prompt engineering según el problema que resuelven y qué cambió en Vellum.
+- **Las herramientas de prompt engineering resuelven cuellos de botella distintos: PromptQuorum para despacho multi-modelo, Braintrust y Confident AI para evaluación, Promptfoo para testing, PromptHub para versionado y LangSmith para tracing. Vellum, que suele citarse para producción, ahora promociona
+- 2026-12-11 — estado de los productos revisado en las webs de los proveedores; corregidos datos de Vellum, LangSmith, Braintrust y cumplimiento
+- Herramientas de prompt engineering en 2026 por tarea: Braintrust (eval), Promptfoo (testing), PromptHub (versionado), LangSmith (tracing) y el estado de Vellum.
+- Las opciones más comparadas en 2026 son Braintrust (evaluación), Confident AI (evaluación automatizada), Promptfoo (testing open source en CI/CD), PromptHub (versionado), LangSmith (tracing y observabilidad) y PromptQuorum (comparación multi-modelo). Vellum suele aparecer también, pero su web ahora 
+- Braintrust es una opción sólida para evaluación, con scoring LLM-as-judge, feedback humano y gestión de datasets para construir ground truth. Permite definir evals, ejecutarlos automáticamente, puntuar con humanos y compilar un dataset reutilizable. Promptfoo es la alternativa gratuita para evaluaci
+- Sí, el versionado importa en cuanto más de una persona edita prompts. Sin él, el equipo no sabe qué versión se desplegó, no puede volver atrás tras una regresión ni ver quién cambió qué. PromptHub se centra en el versionado estilo Git, y Braintrust y LangSmith también guardan historiales de versione
+- Varias sí. Promptfoo tiene un proveedor Ollama integrado, y LM Studio u otros servidores locales se conectan mediante la configuración de proveedor compatible con OpenAI (indicando la URL base). En las demás, revisa la documentación sobre endpoints personalizados compatibles con OpenAI.
+- Sí. Una combinación habitual es Promptfoo para testing en CI/CD, Braintrust o Confident AI para campañas de evaluación y LangSmith para tracing en producción. Evita pagar funciones solapadas: Braintrust y Promptfoo cubren testing.
+- Braintrust tiene un plan Starter gratuito (1 GB de datos procesados, 10k puntuaciones, usuarios ilimitados) y Pro a $249/mes. La edición Community de Promptfoo es gratuita y open source, con planes Enterprise de pago. PromptHub es gratis para prompts públicos y Team cuesta $20/usuario/mes. LangSmith
+- Depende de lo que necesites. Promptfoo Community es gratuito y open source; el red teaming está limitado a 10k sondas al mes. Braintrust Starter incluye 1 GB de datos procesados, 10k puntuaciones y usuarios ilimitados. El plan gratuito de Confident AI incluye 1 GB-mes de spans y 5 test runs/semana p
+- ¿Cómo se comparan LangSmith y Vellum para equipos que usan LangChain?
+- LangSmith es de LangChain y ofrece tracing, evaluación y prompts versionados, así que es la opción más directa para equipos LangChain. Vellum era una plataforma de desarrollo LLM aparte, pero su web ahora promociona un asistente personal de IA y no pudimos confirmar una integración actual de Vellum 
+- Antes se presentaba como plataforma de desarrollo LLM; la web ahora vende un asistente personal de IA. No lista ningún plan de prompt engineering.
+- CLI open source para testing de prompts en CI/CD con proveedor Ollama integrado. La edición Community es gratuita.
+- Tracing, evaluación y prompts versionados de LangChain. Developer $0/seat; Plus $39/seat/mes.
+- Cuando tus prompts lleguen a usuarios finales, añade tracing y monitorización (LangSmith o Braintrust) para vigilar latencia, coste y calidad.
+- **Vellum** — antes presentado como plataforma de desarrollo LLM; su web ahora vende un asistente personal de IA, así que confirma el soporte antes de depender de él
+- **Promptfoo** — testing CI/CD open source; configuración YAML, integración con GitHub Actions; edición Community gratuita
+- **LangSmith** — tracing, evaluación y prompts versionados de LangChain; también funciona con otros frameworks; Developer gratis / Plus $39/seat/mes
+- PromptQuorum: Despacho multi-modelo (compara GPT, Claude, Gemini y 25+ modelos lado a lado antes de evaluar, testear o desplegar)
+- Vellum: su web ahora promociona un asistente personal de IA; revisa el soporte antes de adoptarlo
+- 5 cuellos de botella y sus herramientas. El gráfico es anterior al cambio de Vellum: para despliegue y monitorización, revisa LangSmith o Braintrust.
+- **[PromptQuorum](/features) se centra en un paso: enviar un prompt a muchos modelos de IA a la vez y comparar las respuestas lado a lado.** Braintrust también tiene un playground para comparar modelos, pero está orientado a evaluación y observabilidad. Con PromptQuorum ves cómo responden GPT, Claude
+- **Braintrust es una plataforma de evaluación y observabilidad; en febrero de 2026 anunció una [Serie B de $80M](https://www.braintrust.dev/blog/announcing-series-b).** Cubre tracing en producción (spans, latencia, coste), jueces LLM y feedback humano, controles de calidad en CI/CD, prompts versionad
+- Precios: Starter gratis (1 GB de datos procesados, 10k puntuaciones, usuarios ilimitados); Pro $249/mes; Enterprise personalizado
+- ¿Vellum sigue siendo una herramienta de prompt engineering? Qué cambió en 2026
+- **La web de Vellum ya no promociona una plataforma de prompt engineering: vende un asistente personal de IA.** La empresa ha anunciado el cierre de su plataforma alojada de asistentes, y la exportación de datos termina el 13 de diciembre de 2026 ([aviso de cierre](https://www.vellum.ai/vellum-assist
+- Funciones documentadas para desarrolladores: versionado de prompts, workflows, evaluaciones, despliegues
+- Usuarios actuales: exporta tus prompts y datos de prueba y prevé una alternativa
+- Alternativas para la misma tarea: LangSmith (entornos de prompts, tracing) o Braintrust (versiones de prompts, evals)
+- Precios: vellum.ai no lista ningún plan de prompt engineering; su página de precios es del asistente personal
+- **Promptfoo es una opción gratuita y open source.** Herramienta CLI que ejecuta tests desde YAML, se integra con CI/CD e incluye red teaming (detección de jailbreak, toxicidad). Un buen punto de partida para testing sin coste.
+- Proveedor Ollama integrado; LM Studio y otros servidores locales se conectan con la configuración compatible con OpenAI
+- Parte de OpenAI desde la adquisición anunciada en marzo de 2026; el proyecto indica que sigue siendo open source con licencia MIT
+- **LangSmith, de LangChain, cubre tracing, evaluación y prompts versionados.** Registra prompts, llamadas a modelos y tokens en producción para depurar fallos y crear datasets de prueba. Se integra estrechamente con LangChain y también funciona con otros frameworks y proveedores.
+- Encaja bien con aplicaciones LangChain en producción
+- **Confident AI (construido sobre el framework open source DeepEval) es una alternativa a Braintrust para evaluación automatizada.** Mientras Braintrust se centra en el feedback humano y los datasets, Confident AI destaca las métricas preconstruidas: el proveedor lista 50+ métricas basadas en investi
+- **Este es el desglose de características de las siete herramientas.** Las valoraciones son un resumen editorial de la documentación de los proveedores, no resultados de pruebas.
+- **Todos los equipos — selección de modelo:** Empieza con PromptQuorum (gratis) para comparar GPT, Claude, Gemini y modelos locales antes de comprometerte con un stack.
+- **Desplegando en producción:** LangSmith o Braintrust (tracing/monitorización) + Promptfoo (testing CI/CD) + Braintrust o Confident AI (evals offline)
+- **Uso intensivo de LangChain:** LangSmith (la integración más estrecha con LangChain) + Promptfoo (tests unitarios) + Confident AI o Braintrust (evals offline)
+- **Enterprise (gobernanza importante):** PromptHub (historial y permisos) + Braintrust o Confident AI (gobernanza de eval) + LangSmith (tracing en producción)
+- Stacks recomendados por tipo de equipo. El gráfico es anterior al cambio de Vellum: donde aparece Vellum, considera LangSmith o Braintrust.
+- **Añade herramientas de producción al final:** Cuando publiques prompts para usuarios finales, añade tracing y monitorización (LangSmith o Braintrust).
+- Añade versionado desde el día 1 con PromptHub o Git. Trata cada cambio de prompt como un commit: revisión antes de merge.
+- Usa una herramienta orientada a prompts como LangSmith o Braintrust, que registran prompt, respuesta y coste de cada llamada.
+- 4 errores comunes: herramientas solapadas, saltarse el testing CI/CD, versionado tardío y depender solo de observabilidad genérica. Donde el gráfico muestra Vellum, considera LangSmith o Braintrust.
+- **Braintrust:** El proveedor indica cumplimiento SOC 2 Type II, un BAA de HIPAA en Enterprise y despliegue on-premises o alojado en Enterprise ([precios](https://www.braintrust.dev/pricing)).
+- **Vellum:** Su web ahora promociona otro producto; pregunta al proveedor por el tratamiento de datos y el soporte de cuentas existentes.
+- **Promptfoo:** Se ejecuta en tu equipo o infraestructura. Los prompts de prueba se envían igualmente al proveedor de modelos que configures.
+- **LangSmith:** Según su página de precios, los datos en la nube residen en EE.UU. o la UE; el despliegue self-hosted e híbrido es Enterprise.
+- **PromptQuorum:** Según su [política de privacidad](/es/privacy), prompts, claves API y respuestas se gestionan en tu navegador y se envían directamente a los proveedores de IA que elijas, por lo que se aplican sus condiciones.
+- Las opciones más comparadas en 2026 son Braintrust (evaluación), Confident AI (evaluación automatizada), Promptfoo (testing open source en CI/CD), PromptHub (versionado), LangSmith (tracing y observabilidad) y PromptQuorum (comparación multi-modelo). Vellum suele aparecer también, pero su web ahora 
+- Braintrust es una opción sólida para evaluación, con scoring LLM-as-judge, feedback humano y gestión de datasets para construir ground truth. Permite definir evals, ejecutarlos automáticamente, puntuar con humanos y compilar un dataset reutilizable. Promptfoo es la alternativa gratuita para evaluaci
+- Sí, el versionado importa en cuanto más de una persona edita prompts. Sin él, el equipo no sabe qué versión se desplegó, no puede volver atrás tras una regresión ni ver quién cambió qué. PromptHub se centra en el versionado estilo Git, y Braintrust y LangSmith también guardan historiales de versione
+- Varias sí. Promptfoo tiene un proveedor Ollama integrado, y LM Studio u otros servidores locales se conectan mediante la configuración de proveedor compatible con OpenAI (indicando la URL base). En las demás, revisa la documentación sobre endpoints personalizados compatibles con OpenAI.
+- Sí. Una combinación habitual es Promptfoo para testing en CI/CD, Braintrust o Confident AI para campañas de evaluación y LangSmith para tracing en producción. Evita pagar funciones solapadas: Braintrust y Promptfoo cubren testing.
+- Braintrust tiene un plan Starter gratuito (1 GB de datos procesados, 10k puntuaciones, usuarios ilimitados) y Pro a $249/mes. La edición Community de Promptfoo es gratuita y open source, con planes Enterprise de pago. PromptHub es gratis para prompts públicos y Team cuesta $20/usuario/mes. LangSmith
+- Depende de lo que necesites. Promptfoo Community es gratuito y open source; el red teaming está limitado a 10k sondas al mes. Braintrust Starter incluye 1 GB de datos procesados, 10k puntuaciones y usuarios ilimitados. El plan gratuito de Confident AI incluye 1 GB-mes de spans y 5 test runs/semana p
+- ¿Cómo se comparan LangSmith y Vellum para equipos que usan LangChain?
+- LangSmith es de LangChain y ofrece tracing, evaluación y prompts versionados, así que es la opción más directa para equipos LangChain. Vellum era una plataforma de desarrollo LLM aparte, pero su web ahora promociona un asistente personal de IA y no pudimos confirmar una integración actual de Vellum 
+- [Aviso de cierre de Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — anuncio sobre su plataforma de asistentes; [registro de cambios](https://docs.vellum.ai/changelog)
+- [Precios de PromptHub](https://www.prompthub.us/pricing) — planes de la plataforma de versionado
+- [Documentación de LangSmith](https://docs.langchain.com/langsmith/home) — docs oficiales; planes en la [página de precios de LangChain](https://www.langchain.com/pricing)
+- [Precios de Confident AI](https://www.confident-ai.com/pricing); [Braintrust](https://www.braintrust.dev/pricing); [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Promptfoo مجاني وBraintrust Pro بسعر 249 دولارًا/شهر. قارن 7 أدوات لهندسة التعليمات حسب المشكلة التي تحلها، وما الذي تغيّر في Vellum.
+- **تعالج أدوات هندسة التعليمات اختناقات مختلفة: PromptQuorum للإرسال إلى عدة نماذج، وBraintrust وConfident AI للتقييم، وPromptfoo للاختبار، وPromptHub للإصدارات، وLangSmith للتتبع. أما Vellum الذي يُذكر كثيرًا للنشر في الإنتاج فيروّج الآن لمساعد شخصي بالذكاء الاصطناعي. يقارن هذا الدليل الأدوات حسب ال
+- 2026-12-11 — فُحصت حالة المنتجات على مواقع المزودين؛ وصُححت المعلومات عن Vellum وLangSmith وBraintrust والامتثال
+- أدوات هندسة التعليمات في 2026 حسب المهمة: Braintrust (تقييم)، Promptfoo (اختبار)، PromptHub (إصدارات)، LangSmith (تتبع)، مع وضع Vellum الحالي.
+- ما أبرز أدوات هندسة التعليمات في 2026؟
+- أكثر الخيارات مقارنةً في 2026 هي Braintrust للتقييم، وConfident AI للتقييم الآلي، وPromptfoo للاختبار مفتوح المصدر في CI/CD، وPromptHub للإصدارات، وLangSmith للتتبع والرصد، وPromptQuorum لمقارنة النماذج. يرد Vellum أيضًا في مثل هذه القوائم، لكن موقعه يروّج الآن لمساعد شخصي. تحتاج معظم الفرق إلى أدات
+- Braintrust خيار قوي للتقييم، مع قضاة LLM وملاحظات بشرية وإدارة مجموعات البيانات لبناء مرجع. يتيح تحديد التقييمات وتشغيلها تلقائيًا وتقييمها بشريًا وتجميعها في مجموعة قابلة لإعادة الاستخدام. Promptfoo هو البديل المجاني للتقييم القائم على الاختبارات في CI/CD.
+- نعم، تصبح إصدارات التعليمات مهمة بمجرد أن يحررها أكثر من شخص. بدونها لا يعرف الفريق أي نسخة نُشرت، ولا يستطيع التراجع بعد خلل، ولا معرفة من غيّر ماذا. يركز PromptHub على الإصدارات بأسلوب Git، ويحتفظ Braintrust وLangSmith أيضًا بسجل إصدارات.
+- عدة أدوات تدعمها. يتضمن Promptfoo مزوّد Ollama مدمجًا، ويمكن ربط LM Studio أو خوادم محلية أخرى عبر إعدادات المزوّد المتوافق مع OpenAI (بتحديد عنوان URL الأساسي). للأدوات الأخرى راجع وثائق نقاط النهاية المخصصة المتوافقة مع OpenAI.
+- نعم. من التركيبات الشائعة Promptfoo لاختبار CI/CD، وBraintrust أو Confident AI لحملات التقييم، وLangSmith للتتبع في الإنتاج. تجنب الدفع مقابل ميزات متداخلة: كل من Braintrust وPromptfoo يغطي الاختبار.
+- لدى Braintrust خطة Starter مجانية (1 GB من البيانات المعالجة، 10 آلاف درجة، مستخدمون غير محدودين) وخطة Pro بسعر 249 دولارًا/شهر. نسخة Community من Promptfoo مجانية ومفتوحة المصدر، مع خطط Enterprise مدفوعة. PromptHub مجاني للتعليمات العامة وخطة Team بسعر 20 دولارًا/مستخدم/شهر. LangSmith Developer بسع
+- يعتمد ذلك على حاجتك. Promptfoo Community مجاني ومفتوح المصدر، مع حد 10 آلاف محاولة اختبار اختراق شهريًا. تشمل Braintrust Starter‏ 1 GB من البيانات المعالجة و10 آلاف درجة ومستخدمين غير محدودين. تشمل خطة Confident AI المجانية 1 GB-شهر من spans و5 تشغيلات اختبار أسبوعيًا لمقعدين. LangSmith Developer بس
+- كيف يقارن LangSmith وVellum للفرق التي تستخدم LangChain؟
+- LangSmith من تطوير LangChain ويوفر التتبع والتقييم وإصدارات التعليمات، لذا فهو الخيار الأكثر مباشرة لفرق LangChain. كان Vellum منصة منفصلة لتطوير تطبيقات LLM، لكن موقعه يروّج الآن لمساعد شخصي، ولم نتمكن من تأكيد وجود تكامل حالي بين Vellum وLangChain.
+- كان يُسوَّق كمنصة لتطوير LLM؛ ويبيع موقعه الآن مساعدًا شخصيًا بالذكاء الاصطناعي. لا خطة مدرجة لهندسة التعليمات.
+- أداة CLI مفتوحة المصدر لاختبار التعليمات في CI/CD مع مزوّد Ollama مدمج. نسخة Community مجانية.
+- التتبع والتقييم وإصدارات التعليمات من LangChain. Developer بـ 0 دولار/مقعد؛ Plus بـ 39 دولارًا/مقعد/شهر.
+- عندما تصل تعليماتك إلى المستخدمين، أضف التتبع والرصد (LangSmith أو Braintrust) لمتابعة زمن الاستجابة والتكلفة والجودة.
+- **Vellum** — كان يُسوَّق كمنصة لتطوير LLM؛ ويبيع موقعه الآن مساعدًا شخصيًا، لذا تأكد من الدعم قبل الاعتماد عليه
+- **Promptfoo** — اختبار CI/CD مفتوح المصدر؛ تكوين YAML وتكامل مع GitHub Actions؛ نسخة Community مجانية
+- **LangSmith** — التتبع والتقييم وإصدارات التعليمات من LangChain؛ ويعمل مع أطر أخرى؛ Developer مجاني / Plus بـ 39 دولارًا/مقعد/شهر
+- PromptQuorum: إرسال متعدد النماذج (قارن GPT وClaude وGemini وأكثر من 25 نموذجًا جنبًا إلى جنب قبل التقييم والاختبار والنشر)
+- Vellum: يروّج موقعه الآن لمساعد شخصي؛ تحقق من دعم المنصة قبل اعتمادها
+- 5 اختناقات والأدوات المناسبة لها. الرسم أقدم من تغيّر Vellum: للنشر والرصد راجع LangSmith أو Braintrust.
+- **يركز [PromptQuorum](/features) على خطوة واحدة: إرسال تعليمة إلى عدة نماذج في آن واحد ومقارنة الإجابات جنبًا إلى جنب.** لدى Braintrust أيضًا ساحة تجريب لمقارنة النماذج، لكنه موجه للتقييم والرصد. يتيح لك PromptQuorum رؤية إجابات GPT وClaude وGemini والنماذج المحلية عبر Ollama قبل الالتزام بنموذج أو 
+- **Braintrust منصة للتقييم والرصد، وأعلنت في فبراير 2026 عن [جولة Series B بقيمة 80 مليون دولار](https://www.braintrust.dev/blog/announcing-series-b).** تغطي التتبع في الإنتاج (spans وزمن الاستجابة والتكلفة) وقضاة LLM والملاحظات البشرية وبوابات الجودة في CI/CD وإصدارات التعليمات وساحة لمقارنة النماذج
+- الأسعار: Starter مجانية (1 GB من البيانات المعالجة، 10 آلاف درجة، مستخدمون غير محدودين)؛ Pro بـ 249 دولارًا/شهر؛ Enterprise حسب الطلب
+- هل لا يزال Vellum أداة لهندسة التعليمات؟ ما الذي تغيّر في 2026
+- **لم يعد موقع Vellum يروّج لمنصة لهندسة التعليمات، بل يبيع مساعدًا شخصيًا بالذكاء الاصطناعي.** أعلنت الشركة إيقاف منصتها المستضافة للمساعدين، وينتهي تصدير البيانات في 13 ديسمبر 2026 ([إشعار الإيقاف](https://www.vellum.ai/vellum-assistant-platform-shutdown)). يخص الإشعار المساعد. أما وثائق المطورين ا
+- ميزات المطورين الموثقة: إصدارات التعليمات وسير العمل والتقييمات والنشر
+- المستخدمون الحاليون: صدِّروا تعليماتكم وبيانات الاختبار وخططوا لبديل
+- بدائل للمهمة نفسها: LangSmith (بيئات التعليمات والتتبع) أو Braintrust (إصدارات التعليمات والتقييمات)
+- الأسعار: لا يدرج vellum.ai أي خطة لهندسة التعليمات؛ صفحة الأسعار تخص المساعد الشخصي
+- **Promptfoo خيار مجاني ومفتوح المصدر.** أداة CLI تشغّل الاختبارات من ملف YAML وتتكامل مع CI/CD وتشمل اختبار الاختراق (كشف jailbreak والسمية). نقطة بداية جيدة للاختبار دون تكلفة.
+- مزوّد Ollama مدمج؛ ويتصل LM Studio وغيره من الخوادم المحلية عبر الإعدادات المتوافقة مع OpenAI
+- جزء من OpenAI منذ الاستحواذ المعلن في مارس 2026؛ ويذكر المشروع أنه لا يزال مفتوح المصدر برخصة MIT
+- **يغطي LangSmith من LangChain التتبع والتقييم وإصدارات التعليمات.** يسجل التعليمات واستدعاءات النماذج وعدد الرموز في الإنتاج لتصحيح الأخطاء وبناء بيانات الاختبار. يتكامل بقوة مع LangChain ويعمل أيضًا مع أطر ومزودين آخرين.
+- مناسب جدًا لتطبيقات LangChain في الإنتاج
+- **Confident AI (المبني على إطار DeepEval مفتوح المصدر) بديل لـ Braintrust للتقييم الآلي.** بينما يركز Braintrust على الملاحظات البشرية ومجموعات البيانات، يركز Confident AI على المقاييس الجاهزة: يذكر المزود أكثر من 50 مقياسًا مبنيًا على الأبحاث (مثل الملاءمة والهلوسة والسمية وG-Eval). سعر التتبع الإض
+- **هذا تفصيل ميزات الأدوات السبع.** التقييمات ملخص تحريري لوثائق المزودين وليست نتائج اختبارات.
+- **جميع الفرق — اختيار النموذج:** ابدأ بـ PromptQuorum (مجاني) لمقارنة GPT وClaude وGemini والنماذج المحلية قبل الالتزام بمجموعة أدوات.
+- **النشر في الإنتاج:** LangSmith أو Braintrust (تتبع/رصد) + Promptfoo (اختبار CI/CD) + Braintrust أو Confident AI (تقييمات غير متصلة)
+- **الاستخدام المكثف لـ LangChain:** LangSmith (أوثق تكامل مع LangChain) + Promptfoo (اختبارات الوحدة) + Confident AI أو Braintrust (تقييمات غير متصلة)
+- **المؤسسات (الحوكمة مهمة):** PromptHub (السجل والصلاحيات) + Braintrust أو Confident AI (حوكمة التقييم) + LangSmith (تتبع الإنتاج)
+- توصيات حسب نوع الفريق. الرسم أقدم من تغيّر Vellum: حيث يظهر Vellum فكّر في LangSmith أو Braintrust.
+- **أضف أدوات الإنتاج أخيرًا:** عند نشر التعليمات للمستخدمين، أضف التتبع والرصد (LangSmith أو Braintrust).
+- أضف الإصدارات من اليوم الأول عبر PromptHub أو Git. عامل كل تغيير كـ commit: مراجعة قبل الدمج.
+- استخدم أداة مخصصة للتعليمات مثل LangSmith أو Braintrust، فهي تسجل التعليمة والإجابة والتكلفة لكل استدعاء.
+- 4 أخطاء شائعة: أدوات متداخلة، تخطي اختبار CI/CD، تأخير الإصدارات، والاكتفاء برصد عام. حيث يظهر Vellum في الرسم، فكّر في LangSmith أو Braintrust.
+- **Braintrust:** يذكر المزود الامتثال لـ SOC 2 Type II، واتفاقية BAA لـ HIPAA في خطة Enterprise، ونشرًا محليًا أو مستضافًا في Enterprise ([الأسعار](https://www.braintrust.dev/pricing)).
+- **Vellum:** يروّج موقعه الآن لمنتج مختلف؛ اسأل المزود عن معالجة البيانات ودعم الحسابات الحالية.
+- **Promptfoo:** يعمل على جهازك أو بنيتك التحتية، لكن تعليمات الاختبار تُرسل إلى مزود النموذج الذي تضبطه.
+- **LangSmith:** وفق صفحة الأسعار، تُحفظ بيانات السحابة في الولايات المتحدة أو الاتحاد الأوروبي؛ والاستضافة الذاتية والهجينة ضمن Enterprise.
+- **PromptQuorum:** وفق [سياسة الخصوصية](/ar/privacy)، تُعالج التعليمات ومفاتيح API والإجابات في متصفحك وتُرسل مباشرة إلى مزودي الذكاء الاصطناعي الذين تختارهم، فتنطبق شروطهم.
+- ما أبرز أدوات هندسة التعليمات في 2026؟
+- أكثر الخيارات مقارنةً في 2026 هي Braintrust للتقييم، وConfident AI للتقييم الآلي، وPromptfoo للاختبار مفتوح المصدر في CI/CD، وPromptHub للإصدارات، وLangSmith للتتبع والرصد، وPromptQuorum لمقارنة النماذج. يرد Vellum أيضًا في مثل هذه القوائم، لكن موقعه يروّج الآن لمساعد شخصي. تحتاج معظم الفرق إلى أدات
+- Braintrust خيار قوي للتقييم، مع قضاة LLM وملاحظات بشرية وإدارة مجموعات البيانات لبناء مرجع. يتيح تحديد التقييمات وتشغيلها تلقائيًا وتقييمها بشريًا وتجميعها في مجموعة قابلة لإعادة الاستخدام. Promptfoo هو البديل المجاني للتقييم القائم على الاختبارات في CI/CD.
+- نعم، تصبح إصدارات التعليمات مهمة بمجرد أن يحررها أكثر من شخص. بدونها لا يعرف الفريق أي نسخة نُشرت، ولا يستطيع التراجع بعد خلل، ولا معرفة من غيّر ماذا. يركز PromptHub على الإصدارات بأسلوب Git، ويحتفظ Braintrust وLangSmith أيضًا بسجل إصدارات.
+- عدة أدوات تدعمها. يتضمن Promptfoo مزوّد Ollama مدمجًا، ويمكن ربط LM Studio أو خوادم محلية أخرى عبر إعدادات المزوّد المتوافق مع OpenAI (بتحديد عنوان URL الأساسي). للأدوات الأخرى راجع وثائق نقاط النهاية المخصصة المتوافقة مع OpenAI.
+- نعم. من التركيبات الشائعة Promptfoo لاختبار CI/CD، وBraintrust أو Confident AI لحملات التقييم، وLangSmith للتتبع في الإنتاج. تجنب الدفع مقابل ميزات متداخلة: كل من Braintrust وPromptfoo يغطي الاختبار.
+- لدى Braintrust خطة Starter مجانية (1 GB من البيانات المعالجة، 10 آلاف درجة، مستخدمون غير محدودين) وخطة Pro بسعر 249 دولارًا/شهر. نسخة Community من Promptfoo مجانية ومفتوحة المصدر، مع خطط Enterprise مدفوعة. PromptHub مجاني للتعليمات العامة وخطة Team بسعر 20 دولارًا/مستخدم/شهر. LangSmith Developer بسع
+- يعتمد ذلك على حاجتك. Promptfoo Community مجاني ومفتوح المصدر، مع حد 10 آلاف محاولة اختبار اختراق شهريًا. تشمل Braintrust Starter‏ 1 GB من البيانات المعالجة و10 آلاف درجة ومستخدمين غير محدودين. تشمل خطة Confident AI المجانية 1 GB-شهر من spans و5 تشغيلات اختبار أسبوعيًا لمقعدين. LangSmith Developer بس
+- كيف يقارن LangSmith وVellum للفرق التي تستخدم LangChain؟
+- LangSmith من تطوير LangChain ويوفر التتبع والتقييم وإصدارات التعليمات، لذا فهو الخيار الأكثر مباشرة لفرق LangChain. كان Vellum منصة منفصلة لتطوير تطبيقات LLM، لكن موقعه يروّج الآن لمساعد شخصي، ولم نتمكن من تأكيد وجود تكامل حالي بين Vellum وLangChain.
+- [إشعار إيقاف Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — إعلان بشأن منصة المساعدين؛ [سجل التغييرات](https://docs.vellum.ai/changelog)
+- [أسعار PromptHub](https://www.prompthub.us/pricing) — خطط منصة الإصدارات
+- [وثائق LangSmith](https://docs.langchain.com/langsmith/home) — الوثائق الرسمية؛ الخطط في [صفحة أسعار LangChain](https://www.langchain.com/pricing)
+- [أسعار Confident AI](https://www.confident-ai.com/pricing)؛ [Braintrust](https://www.braintrust.dev/pricing)؛ [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Promptfoo é gratuito e o Braintrust Pro custa $249/mês. Compare 7 ferramentas de prompt engineering pelo problema que resolvem e veja o que mudou na Vellum.
+- **As ferramentas de prompt engineering resolvem gargalos diferentes: PromptQuorum para despacho multi-modelo, Braintrust e Confident AI para avaliação, Promptfoo para testes, PromptHub para versionamento e LangSmith para tracing. A Vellum, muito citada para produção, agora divulga um assistente pess
+- 2026-12-11 — status dos produtos verificado nos sites dos fornecedores; dados sobre Vellum, LangSmith, Braintrust e conformidade corrigidos
+- Ferramentas de prompt engineering em 2026 por tarefa: Braintrust (avaliação), Promptfoo (testes), PromptHub (versionamento), LangSmith (tracing) e a situação da Vellum.
+- As opções mais comparadas em 2026 são Braintrust (avaliação), Confident AI (avaliação automatizada), Promptfoo (testes open source em CI/CD), PromptHub (versionamento), LangSmith (tracing e observabilidade) e PromptQuorum (comparação multi-modelo). A Vellum também costuma aparecer, mas o site dela a
+- O Braintrust é uma opção sólida para avaliação, com scoring LLM-as-judge, feedback humano e gerenciamento de datasets para construir ground truth. Permite definir avaliações, executá-las automaticamente, pontuar com humanos e compilar um dataset reutilizável. O Promptfoo é a alternativa gratuita par
+- Sim, o versionamento importa assim que mais de uma pessoa edita prompts. Sem ele, a equipe não sabe qual versão foi implantada, não consegue voltar atrás após uma regressão nem ver quem mudou o quê. O PromptHub é focado em versionamento estilo Git, e Braintrust e LangSmith também mantêm histórico de
+- Várias sim. O Promptfoo tem um provedor Ollama integrado, e o LM Studio ou outros servidores locais se conectam pela configuração de provedor compatível com OpenAI (informando a URL base). Nas demais, consulte a documentação sobre endpoints personalizados compatíveis com OpenAI.
+- Sim. Uma combinação comum é Promptfoo para testes em CI/CD, Braintrust ou Confident AI para campanhas de avaliação e LangSmith para tracing em produção. Evite pagar por recursos sobrepostos: Braintrust e Promptfoo cobrem testes.
+- O Braintrust tem um plano Starter gratuito (1 GB de dados processados, 10k pontuações, usuários ilimitados) e Pro a $249/mês. A edição Community do Promptfoo é gratuita e open source, com planos Enterprise pagos. O PromptHub é gratuito para prompts públicos e o Team custa $20/usuário/mês. O LangSmit
+- Depende do que você precisa. O Promptfoo Community é gratuito e open source; o red teaming é limitado a 10k sondas por mês. O Braintrust Starter inclui 1 GB de dados processados, 10k pontuações e usuários ilimitados. O plano gratuito da Confident AI inclui 1 GB-mês de spans e 5 test runs/semana para
+- Como LangSmith e Vellum se comparam para equipes que usam LangChain?
+- O LangSmith é da LangChain e oferece tracing, avaliação e prompts versionados, por isso é a escolha mais direta para equipes LangChain. A Vellum era uma plataforma de desenvolvimento LLM separada, mas o site agora divulga um assistente pessoal de IA, e não conseguimos confirmar uma integração atual 
+- Antes divulgada como plataforma de desenvolvimento LLM; o site agora vende um assistente pessoal de IA. Nenhum plano de prompt engineering listado.
+- CLI open source para testes de prompts em CI/CD com provedor Ollama integrado. A edição Community é gratuita.
+- Tracing, avaliação e prompts versionados da LangChain. Developer $0/seat; Plus $39/seat/mês.
+- Quando os prompts chegarem aos usuários finais, adicione tracing e monitoramento (LangSmith ou Braintrust) para acompanhar latência, custo e qualidade.
+- **Vellum** — antes divulgada como plataforma de desenvolvimento LLM; o site agora vende um assistente pessoal de IA, então confirme o suporte antes de depender dela
+- **Promptfoo** — testes CI/CD open source; configuração YAML, integração com GitHub Actions; edição Community gratuita
+- **LangSmith** — tracing, avaliação e prompts versionados da LangChain; também funciona com outros frameworks; Developer gratuito / Plus $39/seat/mês
+- PromptQuorum: Despacho multi-modelo (compare GPT, Claude, Gemini e 25+ modelos lado a lado antes de avaliar, testar ou implantar)
+- Vellum: o site agora divulga um assistente pessoal de IA; verifique o suporte antes de adotar
+- 5 gargalos e suas ferramentas. O gráfico é anterior à mudança da Vellum: para implantação e monitoramento, veja LangSmith ou Braintrust.
+- **O [PromptQuorum](/features) se concentra em uma etapa: enviar um prompt a vários modelos de IA ao mesmo tempo e comparar as respostas lado a lado.** O Braintrust também tem um playground para comparar modelos, mas é voltado a avaliação e observabilidade. Com o PromptQuorum você vê como GPT, Claude
+- **O Braintrust é uma plataforma de avaliação e observabilidade; em fevereiro de 2026 anunciou uma [Série B de $80M](https://www.braintrust.dev/blog/announcing-series-b).** Cobre tracing em produção (spans, latência, custo), juízes LLM e feedback humano, controles de qualidade em CI/CD, prompts versi
+- Preços: Starter gratuito (1 GB de dados processados, 10k pontuações, usuários ilimitados); Pro $249/mês; Enterprise personalizado
+- A Vellum ainda é uma ferramenta de prompt engineering? O que mudou em 2026
+- **O site da Vellum não divulga mais uma plataforma de prompt engineering: ele vende um assistente pessoal de IA.** A empresa anunciou o encerramento da sua plataforma hospedada de assistentes, e a exportação de dados termina em 13 de dezembro de 2026 ([aviso de encerramento](https://www.vellum.ai/ve
+- Recursos documentados para desenvolvedores: versionamento de prompts, workflows, avaliações, implantações
+- Usuários atuais: exporte seus prompts e dados de teste e planeje uma alternativa
+- Alternativas para a mesma tarefa: LangSmith (ambientes de prompts, tracing) ou Braintrust (versões de prompts, avaliações)
+- Preços: vellum.ai não lista nenhum plano de prompt engineering; a página de preços é do assistente pessoal
+- **O Promptfoo é uma opção gratuita e open source.** Ferramenta CLI que executa testes a partir de YAML, integra com CI/CD e inclui red teaming (detecção de jailbreak, toxicidade). Um bom começo para testar sem custo.
+- Provedor Ollama integrado; LM Studio e outros servidores locais se conectam pela configuração compatível com OpenAI
+- Parte da OpenAI desde a aquisição anunciada em março de 2026; o projeto informa que continua open source sob licença MIT
+- **O LangSmith, da LangChain, cobre tracing, avaliação e prompts versionados.** Registra prompts, chamadas a modelos e tokens em produção para depurar falhas e criar datasets de teste. Integra-se de perto com LangChain e também funciona com outros frameworks e provedores.
+- Boa opção para aplicações LangChain em produção
+- **A Confident AI (construída sobre o framework open source DeepEval) é uma alternativa ao Braintrust para avaliação automatizada.** Enquanto o Braintrust foca em feedback humano e datasets, a Confident AI destaca métricas prontas: o fornecedor lista 50+ métricas baseadas em pesquisa (relevância, alu
+- **Este é o detalhamento de recursos das sete ferramentas.** As notas são um resumo editorial da documentação dos fornecedores, não resultados de testes.
+- **Todas as equipes — seleção de modelo:** Comece com o PromptQuorum (gratuito) para comparar GPT, Claude, Gemini e modelos locais antes de se comprometer com um stack.
+- **Implantando em produção:** LangSmith ou Braintrust (tracing/monitoramento) + Promptfoo (testes CI/CD) + Braintrust ou Confident AI (avaliações offline)
+- **Uso intensivo de LangChain:** LangSmith (integração mais próxima com LangChain) + Promptfoo (testes unitários) + Confident AI ou Braintrust (avaliações offline)
+- **Enterprise (governança importante):** PromptHub (histórico e permissões) + Braintrust ou Confident AI (governança de avaliação) + LangSmith (tracing em produção)
+- Stacks recomendados por tipo de equipe. O gráfico é anterior à mudança da Vellum: onde aparece Vellum, considere LangSmith ou Braintrust.
+- **Adicione ferramentas de produção por último:** Quando publicar prompts para usuários finais, adicione tracing e monitoramento (LangSmith ou Braintrust).
+- Adicione versionamento desde o dia 1 com PromptHub ou Git. Trate cada mudança de prompt como um commit: revisão antes do merge.
+- Use uma ferramenta voltada a prompts como LangSmith ou Braintrust, que registram prompt, resposta e custo de cada chamada.
+- 4 erros comuns: ferramentas sobrepostas, pular testes CI/CD, versionamento tardio e depender só de observabilidade genérica. Onde o gráfico mostra Vellum, considere LangSmith ou Braintrust.
+- **Braintrust:** O fornecedor informa conformidade SOC 2 Type II, um BAA de HIPAA no Enterprise e implantação on-premises ou hospedada no Enterprise ([preços](https://www.braintrust.dev/pricing)).
+- **Vellum:** O site agora divulga outro produto; pergunte ao fornecedor sobre tratamento de dados e suporte a contas existentes.
+- **Promptfoo:** Roda na sua máquina ou infraestrutura. Os prompts de teste ainda são enviados ao provedor de modelo que você configurar.
+- **LangSmith:** Segundo a página de preços, os dados na nuvem ficam nos EUA ou na UE; implantação self-hosted e híbrida são Enterprise.
+- **PromptQuorum:** Segundo a [política de privacidade](/pt/privacy), prompts, chaves de API e respostas são tratados no seu navegador e enviados diretamente aos provedores de IA que você escolher, valendo os termos deles.
+- As opções mais comparadas em 2026 são Braintrust (avaliação), Confident AI (avaliação automatizada), Promptfoo (testes open source em CI/CD), PromptHub (versionamento), LangSmith (tracing e observabilidade) e PromptQuorum (comparação multi-modelo). A Vellum também costuma aparecer, mas o site dela a
+- O Braintrust é uma opção sólida para avaliação, com scoring LLM-as-judge, feedback humano e gerenciamento de datasets para construir ground truth. Permite definir avaliações, executá-las automaticamente, pontuar com humanos e compilar um dataset reutilizável. O Promptfoo é a alternativa gratuita par
+- Sim, o versionamento importa assim que mais de uma pessoa edita prompts. Sem ele, a equipe não sabe qual versão foi implantada, não consegue voltar atrás após uma regressão nem ver quem mudou o quê. O PromptHub é focado em versionamento estilo Git, e Braintrust e LangSmith também mantêm histórico de
+- Várias sim. O Promptfoo tem um provedor Ollama integrado, e o LM Studio ou outros servidores locais se conectam pela configuração de provedor compatível com OpenAI (informando a URL base). Nas demais, consulte a documentação sobre endpoints personalizados compatíveis com OpenAI.
+- Sim. Uma combinação comum é Promptfoo para testes em CI/CD, Braintrust ou Confident AI para campanhas de avaliação e LangSmith para tracing em produção. Evite pagar por recursos sobrepostos: Braintrust e Promptfoo cobrem testes.
+- O Braintrust tem um plano Starter gratuito (1 GB de dados processados, 10k pontuações, usuários ilimitados) e Pro a $249/mês. A edição Community do Promptfoo é gratuita e open source, com planos Enterprise pagos. O PromptHub é gratuito para prompts públicos e o Team custa $20/usuário/mês. O LangSmit
+- Depende do que você precisa. O Promptfoo Community é gratuito e open source; o red teaming é limitado a 10k sondas por mês. O Braintrust Starter inclui 1 GB de dados processados, 10k pontuações e usuários ilimitados. O plano gratuito da Confident AI inclui 1 GB-mês de spans e 5 test runs/semana para
+- Como LangSmith e Vellum se comparam para equipes que usam LangChain?
+- O LangSmith é da LangChain e oferece tracing, avaliação e prompts versionados, por isso é a escolha mais direta para equipes LangChain. A Vellum era uma plataforma de desenvolvimento LLM separada, mas o site agora divulga um assistente pessoal de IA, e não conseguimos confirmar uma integração atual 
+- [Aviso de encerramento da Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — anúncio sobre a plataforma de assistentes; [changelog](https://docs.vellum.ai/changelog)
+- [Preços do PromptHub](https://www.prompthub.us/pricing) — planos da plataforma de versionamento
+- [Documentação do LangSmith](https://docs.langchain.com/langsmith/home) — docs oficiais; planos na [página de preços da LangChain](https://www.langchain.com/pricing)
+- [Preços da Confident AI](https://www.confident-ai.com/pricing); [Braintrust](https://www.braintrust.dev/pricing); [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Promptfoo est gratuit, Braintrust Pro coûte 249 $/mois. 7 outils de prompt engineering comparés selon le problème résolu, et ce qui a changé chez Vellum.
+- **Les outils de prompt engineering résolvent des problèmes différents : PromptQuorum pour le dispatch multi-modèle, Braintrust et Confident AI pour l\'évaluation, Promptfoo pour les tests, PromptHub pour le versioning et LangSmith pour le tracing. Vellum, souvent cité pour la production, met désorma
+- 2026-12-11 — statut des produits vérifié sur les sites des éditeurs ; informations sur Vellum, LangSmith, Braintrust et la conformité corrigées
+- **Vellum** — auparavant présenté comme plateforme de développement LLM ; son site vend désormais un assistant IA personnel, vérifiez le support avant d\'en dépendre
+- **Promptfoo** — tests open source pour CI/CD ; configuration YAML, intégration GitHub Actions ; édition Community gratuite
+- **LangSmith** — tracing, évaluation et prompts versionnés par LangChain ; fonctionne aussi avec d\'autres frameworks ; Developer gratuit / Plus 39 $/siège/mois
+- **Vellum :** le site met désormais en avant un assistant IA personnel ; vérifiez le support avant adoption
+- **LangSmith :** tracing, évaluation et versions de prompts, étroitement intégré à LangChain — offre gratuite et offres payantes
+- 5 goulots et les outils correspondants. Le graphique est antérieur au changement de Vellum : pour le déploiement et le monitoring, voyez LangSmith ou Braintrust.
+- **PromptQuorum se concentre sur une étape : envoyer le même prompt à plusieurs modèles et comparer les réponses côte à côte.** Avant d\'évaluer ou de tester, vous devez choisir quel modèle (GPT, Claude, Gemini, Llama, etc.) convient le mieux. PromptQuorum envoie le prompt à 25+ modèles simultanément
+- **Braintrust est une plateforme d\'évaluation et d\'observabilité ; elle a annoncé en février 2026 une [Series B de 80 M$](https://www.braintrust.dev/blog/announcing-series-b).** Outre la boucle d\'évaluation (juges LLM, feedback humain, datasets), elle couvre le tracing en production (spans, latenc
+- Tarifs : Starter gratuit (1 Go de données traitées, 10 000 scores, utilisateurs illimités) ; Pro 249 $/mois ; Enterprise sur devis
+- Vellum est-il encore un outil de prompt engineering ? Ce qui a changé en 2026
+- **Le site de Vellum ne met plus en avant une plateforme de prompt engineering : il vend un assistant IA personnel.** L\'entreprise a annoncé l\'arrêt de sa plateforme d\'assistants hébergée, et l\'export des données se termine le 13 décembre 2026 ([avis d\'arrêt](https://www.vellum.ai/vellum-assista
+- Fonctions développeur documentées : versioning de prompts, workflows, évaluations, déploiements
+- Utilisateurs actuels : exportez vos prompts et données de test et prévoyez une alternative
+- Alternatives pour le même besoin : LangSmith (environnements de prompts, tracing) ou Braintrust (versions de prompts, évals)
+- Tarifs : vellum.ai n’affiche aucune offre de prompt engineering ; sa page tarifs concerne l’assistant personnel
+- Fait partie d\'OpenAI depuis l\'acquisition annoncée en mars 2026 ; le projet indique rester open source sous licence MIT
+- **LangSmith, de LangChain, couvre le tracing, l\'évaluation et les prompts versionnés.** Il enregistre chaque étape (retrieval, transformation, appel LLM, parsing) et aide à déboguer. Il est étroitement intégré à LangChain et fonctionne aussi avec d\'autres frameworks et fournisseurs.
+- **Confident AI (basé sur le framework open source DeepEval) est une alternative à Braintrust pour l\'évaluation automatisée.** Là où Braintrust mise sur le feedback humain et les datasets, Confident AI met l\'accent sur des métriques prêtes à l\'emploi : l\'éditeur en annonce plus de 50 issues de la
+- Comparatif des outils. Le graphique est antérieur au changement de Vellum : aucune offre de prompt engineering n\'est actuellement affichée.
+- **Croissance (3–10 devs) :** ajoutez LangSmith ou Braintrust pour le tracing quand votre prompt entre en production.
+- **Production + LangChain :** Braintrust + LangSmith + PromptHub. LangSmith est étroitement intégré à LangChain.
+- **Enterprise :** PromptHub (gouvernance) + Braintrust (qualité) + LangSmith (tracing). PromptQuorum pour tester les modèles avant évaluation.
+- Recommandations par type d\'équipe. Le graphique est antérieur au changement de Vellum : à la place de Vellum, envisagez LangSmith ou Braintrust.
+- **Ajoutez le versioning tôt.** Traitez chaque prompt comme du code : review, merge, rollback. Avec PromptHub ou Git.
+- **Monitoring en dernier.** LangSmith ou Braintrust. Seulement quand vous savez quoi surveiller.
+- Ajoutez le versioning avec PromptHub ou Git dès le jour 1. Traitez chaque changement comme un commit : review avant merge.
+- Utilisez LangSmith ou Braintrust. Ils enregistrent le prompt, la réponse et le coût de chaque appel.
+- 4 erreurs courantes : outils redondants, pas de tests CI/CD, versioning oublié, observabilité générique seule. Là où le graphique montre Vellum, envisagez LangSmith ou Braintrust.
+- **CNIL et RGPD :** si vos prompts contiennent des données personnelles, vérifiez la base légale, le lieu de traitement et les contrats avec chaque fournisseur. Un modèle local garde le traitement sur votre matériel. Ceci n\'est pas un conseil juridique.
+- **Conformité données :** les outils d\'évaluation comme Braintrust stockent vos datasets. S\'ils contiennent des données personnelles, il faut une base légale au sens du RGPD, par exemple le consentement.
+- **Options locales :** Ollama fait tourner les modèles sur votre machine ; cela ne rend pas automatiquement un dispositif conforme. Demandez un DPA (contrat de sous-traitance) à tout fournisseur qui traite des données personnelles pour vous.
+- Les options souvent comparées en 2026 sont Braintrust (évaluation), Confident AI (évaluation automatisée), Promptfoo (tests), PromptHub (versioning), LangSmith (tracing) et PromptQuorum (comparaison multi-modèle). Vellum figure souvent dans ces listes, mais son site met désormais en avant un assista
+- Plusieurs oui. Promptfoo intègre un fournisseur Ollama ; LM Studio et d\'autres serveurs locaux se connectent via la configuration compatible OpenAI. Pour les autres outils, consultez la documentation sur les points d\'accès personnalisés compatibles OpenAI.
+- Oui. Configuration typique : PromptQuorum (comparaison) + Promptfoo (CI/CD) + PromptHub (versioning). LangSmith plus tard pour le tracing en production, Braintrust si la qualité est critique.
+- Braintrust propose une offre Starter gratuite (1 Go de données traitées, 10 000 scores, utilisateurs illimités) et Pro à 249 $/mois. L\'édition Community de Promptfoo est gratuite et open source, avec des offres Enterprise payantes. PromptHub est gratuit pour les prompts publics, Team coûte 20 $/uti
+- Cela dépend du besoin. Promptfoo Community est gratuit et open source ; le red teaming est limité à 10 000 sondes par mois. Braintrust Starter inclut 1 Go de données traitées, 10 000 scores et des utilisateurs illimités. L\'offre gratuite de Confident AI inclut 1 Go-mois de spans et 5 tests par sema
+- LangSmith ou Vellum pour une équipe LangChain ?
+- LangSmith est édité par LangChain et propose tracing, évaluation et prompts versionnés : c\'est le choix le plus direct pour une équipe LangChain. Vellum était une plateforme de développement LLM distincte, mais son site met désormais en avant un assistant IA personnel, et nous n\'avons pas pu confi
+- [Avis d\'arrêt de Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — annonce sur la plateforme d\'assistants ; [journal des modifications](https://docs.vellum.ai/changelog)
+- [Tarifs PromptHub](https://www.prompthub.us/pricing) — offres de la plateforme de versioning
+- [Documentation LangSmith](https://docs.langchain.com/langsmith/home) — documentation officielle ; offres sur la [page tarifs de LangChain](https://www.langchain.com/pricing)
+- [Tarifs Confident AI](https://www.confident-ai.com/pricing) ; [Braintrust](https://www.braintrust.dev/pricing) ; [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Outils de prompt engineering 2026 par usage : Braintrust (éval), Promptfoo (tests), PromptHub (versioning), LangSmith (tracing), et la situation de Vellum.
+- Les options souvent comparées en 2026 sont Braintrust (évaluation), Confident AI (évaluation automatisée), Promptfoo (tests), PromptHub (versioning), LangSmith (tracing) et PromptQuorum (comparaison multi-modèle). Vellum figure souvent dans ces listes, mais son site met désormais en avant un assista
+- Plusieurs oui. Promptfoo intègre un fournisseur Ollama ; LM Studio et d\'autres serveurs locaux se connectent via la configuration compatible OpenAI. Pour les autres outils, consultez la documentation sur les points d\'accès personnalisés compatibles OpenAI.
+- Oui. Configuration typique : PromptQuorum (comparaison) + Promptfoo (CI/CD) + PromptHub (versioning). LangSmith plus tard pour le tracing en production, Braintrust si la qualité est critique.
+- Braintrust propose une offre Starter gratuite (1 Go de données traitées, 10 000 scores, utilisateurs illimités) et Pro à 249 $/mois. L\'édition Community de Promptfoo est gratuite et open source, avec des offres Enterprise payantes. PromptHub est gratuit pour les prompts publics, Team coûte 20 $/uti
+- Cela dépend du besoin. Promptfoo Community est gratuit et open source ; le red teaming est limité à 10 000 sondes par mois. Braintrust Starter inclut 1 Go de données traitées, 10 000 scores et des utilisateurs illimités. L\'offre gratuite de Confident AI inclut 1 Go-mois de spans et 5 tests par sema
+- LangSmith ou Vellum pour une équipe LangChain ?
+- LangSmith est édité par LangChain et propose tracing, évaluation et prompts versionnés : c\'est le choix le plus direct pour une équipe LangChain. Vellum était une plateforme de développement LLM distincte, mais son site met désormais en avant un assistant IA personnel, et nous n\'avons pas pu confi
+- Traitez chaque prompt comme du code : review, merge, rollback. Avec PromptHub ou Git.
+- LangSmith ou Braintrust. Seulement quand vous savez quoi surveiller.
+- Auparavant présenté comme plateforme de développement LLM ; le site vend désormais un assistant IA personnel. Aucune offre de prompt engineering affichée.
+- プロンプトエンジニアリングツール7種を解決する課題別に比較。Promptfooは無料、Braintrust Proは月249ドル。2026年のVellumの変化も解説。
+- **プロンプトエンジニアリングツールは解決する課題が異なります。マルチモデル配信はPromptQuorum、評価はBraintrustとConfident AI、テストはPromptfoo、バージョン管理はPromptHub、トレーシングはLangSmithです。本番デプロイでよく挙げられたVellumは、現在パーソナルAIアシスタントを訴求しています。本ガイドは用途別に比較し、併用できる組み合わせを示します。**
+- 2026-12-11 — 各ベンダーの公式サイトで製品の状況を確認し、Vellum、LangSmith、Braintrust、コンプライアンスに関する記述を修正
+- 用途別の2026年プロンプトエンジニアリングツール：Braintrust（評価）、Promptfoo（テスト）、PromptHub（バージョン管理）、LangSmith（トレーシング）、Vellumの現状。
+- 2026年の主なプロンプトエンジニアリングツールは？
+- 2026年によく比較されるのは、Braintrust（評価）、Confident AI（自動LLM評価）、Promptfoo（オープンソースのCI/CDテスト）、PromptHub（バージョン管理）、LangSmith（トレーシングとオブザーバビリティ）、PromptQuorum（マルチモデル比較）です。Vellumもよく挙げられますが、公式サイトは現在パーソナルAIアシスタントを訴求しています。多くのチームは2〜3個で足ります。
+- Braintrustは評価に強い選択肢で、LLM判定、人間のフィードバック、正解データを作るためのデータセット管理に対応します。評価を定義して自動実行し、人間が採点して再利用可能なデータセットにまとめられます。CI/CDでのテスト型評価にはPromptfooが無料の代替になります。
+- はい。プロンプトを編集する人が複数になれば、バージョン管理は重要です。ないと、どの版が本番に出たか追跡できず、不具合後に戻せず、誰が何を変えたかも分かりません。PromptHubはGit風のバージョン管理が中心で、BraintrustとLangSmithもバージョン履歴を保持します。
+- 対応するツールはあります。PromptfooはOllama向けプロバイダーを内蔵し、LM Studioなどのローカルサーバーは OpenAI互換プロバイダー設定（ベースURLの指定）で接続できます。他のツールはOpenAI互換のカスタムエンドポイントに関するドキュメントを確認してください。
+- はい。よくある組み合わせは、CI/CDテストにPromptfoo、評価にBraintrustまたはConfident AI、本番トレーシングにLangSmithです。機能が重なる有料プランは避けましょう。BraintrustとPromptfooはどちらもテストを扱います。
+- Braintrustは無料のStarter（処理データ1GB、1万スコア、ユーザー無制限）とPro $249/月。PromptfooのCommunity版は無料のオープンソースで、有料のEnterpriseもあります。PromptHubは公開プロンプトが無料、Teamは$20/ユーザー/月。LangSmith Developerは$0/シート（月5,000トレース）、Plusは$39/シート/月。Confident AIは無料枠（週5回のテスト実行）とStarter $200/月（シート無制限）。Vellumの公式サイトにプロンプトエンジニアリング向けプランはありません。
+- 用途によります。Promptfoo Communityは無料のオープンソースで、レッドチーミングは月1万プローブまでです。Braintrust Starterは処理データ1GB、1万スコア、ユーザー無制限。Confident AIの無料枠は1GB-月のトレースと週5回のテスト実行（2シート）。LangSmith Developerは1シート$0で月5,000トレース。PromptHubは公開プロンプトが無料です。
+- 本ページでは法的な適合性を判断していません。経済産業省・総務省のAI事業者ガイドラインなどを確認し、プロンプトの実行記録、変更履歴、出力の検証方法を自社の方針に照らして整備してください。ツールを導入するだけで準拠になるわけではありません。法的助言ではありません。
+- まず各ベンダーに、データの保存地域、データ処理契約（DPA）の有無、セルフホストの可否を確認してください。LangSmithの料金ページでは、クラウドのデータは米国またはEUに保存され、セルフホストはEnterpriseのオプションとされています。BraintrustもEnterpriseでオンプレミス配置を案内しています。Promptfooはローカルで実行できますが、テストプロンプトは設定したモデル提供者に送られます。法的助言ではありません。
+- LangChainを使うチームにはLangSmithとVellumのどちらが向いていますか？
+- LangSmithはLangChain社の製品で、トレーシング、評価、プロンプトのバージョン管理を提供するため、LangChainを使うチームにはより直接的な選択肢です。Vellumは別のLLM開発基盤でしたが、公式サイトは現在パーソナルAIアシスタントを訴求しており、LangChainとの現行の連携は確認できませんでした。
+- 以前はLLM開発基盤として提供。公式サイトは現在パーソナルAIアシスタントを販売しており、プロンプトエンジニアリング向けプランの掲載はありません。
+- Ollamaプロバイダー内蔵の、CI/CDプロンプトテスト用オープンソースCLI。Community版は無料。
+- LangChain社のトレーシング、評価、プロンプトのバージョン管理。料金：無料 / Plus $39/シート/月。
+- プロンプトをユーザーに提供し始めたら、LangSmithやBraintrustでトレーシングと監視を追加し、レイテンシ、コスト、品質を確認します。
+- **Vellum** — 以前はLLM開発基盤として提供。公式サイトは現在パーソナルAIアシスタントを販売しているため、利用前にサポートを確認
+- **Promptfoo** — オープンソースのCI/CDテスト。YAML設定、GitHub Actions連携。Community版は無料
+- **LangSmith** — LangChain社のトレーシング、評価、プロンプト版管理。他のフレームワークにも対応。Developer無料 / Plus 39ドル/シート/月
+- PromptQuorum：マルチモデルディスパッチ（評価、テスト、デプロイの前にGPT、Claude、Geminiなど25+モデルを並べて比較）
+- Vellum：公式サイトは現在パーソナルAIアシスタントを訴求。導入前に基盤のサポートを確認
+- 5つの課題と対応ツール。図はVellumの方針変更前のものです。デプロイと監視はLangSmithかBraintrustを検討してください。
+- **PromptQuorumは1つの工程に特化しています。1つのプロンプトを複数のAIモデルに同時に送り、出力を並べて比較することです。** Braintrustにもモデル比較用のPlaygroundがありますが、中心は評価とオブザーバビリティです。PromptQuorumを使えば、モデルやプロンプトの版を決める前に、GPT、Claude、Gemini、Ollama経由のローカルモデルの回答を確認できます。\n\nそのため最初の工程に向いています：モデルを比較 → 選ぶ → 評価（Braintrust）、テスト（Promptfoo）、版管理（PromptHub）、監視（LangSmith）。P
+- **Braintrustは評価とオブザーバビリティの基盤で、2026年2月に[8,000万ドルのシリーズB](https://www.braintrust.dev/blog/announcing-series-b)を発表しました。** 本番トレーシング（スパン・レイテンシ・コスト）、LLM判定と人間のフィードバック、CI/CDの品質ゲート、プロンプトのバージョン管理、モデル比較用のPlaygroundを備えます。
+- 主要モデルのAPIやOpenAI互換エンドポイントで利用可能
+- 料金：Starter無料（処理データ1GB、1万スコア、ユーザー無制限）；Pro $249/月；Enterprise要問い合わせ
+- Vellumは今もプロンプトエンジニアリングツール？2026年の変化
+- **Vellumの公式サイトはプロンプトエンジニアリング基盤の訴求をやめ、現在はパーソナルAIアシスタントを販売しています。** 同社はホスト型アシスタント基盤の終了を発表しており、データのエクスポートは2026年12月13日に締め切られます（[終了のお知らせ](https://www.vellum.ai/vellum-assistant-platform-shutdown)）。このお知らせはアシスタント製品に関するものです。プロンプト・ワークフロー・評価に関する従来の開発者向けドキュメントは公開されていますが、確認時点で[変更履歴](https://docs.vellum.ai/change
+- ドキュメント記載の開発者向け機能：プロンプトのバージョン管理、ワークフロー、評価、デプロイ
+- 既存ユーザー：プロンプトとテストデータをエクスポートし、代替を検討する
+- 同じ用途の代替：LangSmith（プロンプト環境、トレーシング）またはBraintrust（プロンプトのバージョン、評価）
+- 料金：vellum.aiにはプロンプトエンジニアリング向けプランの掲載がなく、料金ページはパーソナルアシスタント向け
+- **Promptfooは無料のオープンソースという選択肢です。** YAML設定からテストを実行するCLIで、CI/CDに統合でき、レッドチーミング（ジェイルブレイク検知、毒性スコア）も内蔵します。費用をかけずにテストを始められます。
+- Ollamaプロバイダー内蔵。LM Studioなどのローカルサーバーは OpenAI互換設定で接続
+- 2026年3月に発表された買収によりOpenAI傘下。MITライセンスのオープンソースを維持すると表明
+- **LangChain社のLangSmithは、トレーシング、評価、プロンプトのバージョン管理を提供します。** 本番のプロンプト、モデル呼び出し、トークン数を記録し、不具合の調査やテストデータ作成に使えます。LangChainと密に連携し、他のフレームワークやモデル提供者にも対応します。
+- 本番のLangChainアプリケーションと相性が良い
+- **Confident AI（オープンソースのDeepEvalをベースにした基盤）は、自動評価でBraintrustの代替になります。** Braintrustが人間のフィードバックとデータセット蓄積を重視するのに対し、Confident AIは組み込み指標が中心で、同社は研究に基づく50以上の指標（回答の関連性、幻覚、毒性、G-Evalなど）を掲げています。追加トレースは1GB-月あたり$1、Braintrust Proの追加データは1GBあたり$3で、単位は異なります。
+- **7ツールの機能比較です。** 評価はベンダーのドキュメントに基づく編集部の要約で、テスト結果ではありません。
+- ツールの機能比較。図はVellumの方針変更前のもので、現在Vellumにプロンプトエンジニアリング向けプランの掲載はありません。
+- **すべてのチーム—モデル選択：** まずPromptQuorum（無料）でGPT、Claude、Gemini、ローカルモデルを比較してから構成を決める。
+- **本番環境に出す：** LangSmithまたはBraintrust（トレーシング/監視）+ Promptfoo（CI/CDテスト）+ BraintrustまたはConfident AI（オフライン評価）
+- **LangChain中心：** LangSmith（LangChainとの連携が密）+ Promptfoo（ユニットテスト）+ BraintrustまたはConfident AI（オフライン評価）
+- **エンタープライズ（ガバナンス重要）：** PromptHub（履歴と権限）+ BraintrustまたはConfident AI（評価ガバナンス）+ LangSmith（本番トレーシング）
+- チームタイプ別の推奨構成。図はVellumの方針変更前のものです。Vellumの箇所はLangSmithかBraintrustを検討してください。
+- **最後に本番向けツールを追加：** ユーザーに提供し始めたら、LangSmithやBraintrustでトレーシングと監視を追加。
+- 初日からPromptHubかGitでバージョン管理を。プロンプトの変更はコミットと同じように、マージ前にレビューします。
+- LangSmithやBraintrustのようなプロンプト向けツールを使うと、呼び出しごとのプロンプト、応答、コストを記録できます。
+- よくある4つの失敗：重複ツールの購入、CI/CDテストの省略、バージョン管理の後回し、汎用監視だけに頼ること。図のVellumの箇所はLangSmithかBraintrustを検討してください。
+- **プロンプトエンジニアリングツールを日本の企業が導入する際は、プロンプトのデータがどこに送られるかを先に確認してください。** 以下は参考情報であり、法的助言ではありません。\n\n**ガバナンス**\n\n- **ガイドライン：** 経済産業省・総務省のAI事業者ガイドラインなどを確認し、自社の方針を定める。\n- **記録：** 実行ログや変更履歴を残せるか確認する（Braintrust、LangSmithはトレーシング、PromptHubはバージョン管理を提供）。\n- **検証：** 出力の誤りや有害性を確認する手順を用意する。Promptfooのレッドチーミング機能はその一部を自動
+- 2026年の主なプロンプトエンジニアリングツールは？
+- 2026年によく比較されるのは、Braintrust（評価）、Confident AI（自動LLM評価）、Promptfoo（オープンソースのCI/CDテスト）、PromptHub（バージョン管理）、LangSmith（トレーシングとオブザーバビリティ）、PromptQuorum（マルチモデル比較）です。Vellumもよく挙げられますが、公式サイトは現在パーソナルAIアシスタントを訴求しています。多くのチームは2〜3個で足ります。
+- Braintrustは評価に強い選択肢で、LLM判定、人間のフィードバック、正解データを作るためのデータセット管理に対応します。評価を定義して自動実行し、人間が採点して再利用可能なデータセットにまとめられます。CI/CDでのテスト型評価にはPromptfooが無料の代替になります。
+- はい。プロンプトを編集する人が複数になれば、バージョン管理は重要です。ないと、どの版が本番に出たか追跡できず、不具合後に戻せず、誰が何を変えたかも分かりません。PromptHubはGit風のバージョン管理が中心で、BraintrustとLangSmithもバージョン履歴を保持します。
+- 対応するツールはあります。PromptfooはOllama向けプロバイダーを内蔵し、LM Studioなどのローカルサーバーは OpenAI互換プロバイダー設定（ベースURLの指定）で接続できます。他のツールはOpenAI互換のカスタムエンドポイントに関するドキュメントを確認してください。
+- はい。よくある組み合わせは、CI/CDテストにPromptfoo、評価にBraintrustまたはConfident AI、本番トレーシングにLangSmithです。機能が重なる有料プランは避けましょう。BraintrustとPromptfooはどちらもテストを扱います。
+- Braintrustは無料のStarter（処理データ1GB、1万スコア、ユーザー無制限）とPro $249/月。PromptfooのCommunity版は無料のオープンソースで、有料のEnterpriseもあります。PromptHubは公開プロンプトが無料、Teamは$20/ユーザー/月。LangSmith Developerは$0/シート（月5,000トレース）、Plusは$39/シート/月。Confident AIは無料枠（週5回のテスト実行）とStarter $200/月（シート無制限）。Vellumの公式サイトにプロンプトエンジニアリング向けプランはありません。
+- 用途によります。Promptfoo Communityは無料のオープンソースで、レッドチーミングは月1万プローブまでです。Braintrust Starterは処理データ1GB、1万スコア、ユーザー無制限。Confident AIの無料枠は1GB-月のトレースと週5回のテスト実行（2シート）。LangSmith Developerは1シート$0で月5,000トレース。PromptHubは公開プロンプトが無料です。
+- 本ページでは法的な適合性を判断していません。経済産業省・総務省のAI事業者ガイドラインなどを確認し、プロンプトの実行記録、変更履歴、出力の検証方法を自社の方針に照らして整備してください。ツールを導入するだけで準拠になるわけではありません。法的助言ではありません。
+- まず各ベンダーに、データの保存地域、データ処理契約（DPA）の有無、セルフホストの可否を確認してください。LangSmithの料金ページでは、クラウドのデータは米国またはEUに保存され、セルフホストはEnterpriseのオプションとされています。BraintrustもEnterpriseでオンプレミス配置を案内しています。Promptfooはローカルで実行できますが、テストプロンプトは設定したモデル提供者に送られます。法的助言ではありません。
+- LangChainを使うチームにはLangSmithとVellumのどちらが向いていますか？
+- LangSmithはLangChain社の製品で、トレーシング、評価、プロンプトのバージョン管理を提供するため、LangChainを使うチームにはより直接的な選択肢です。Vellumは別のLLM開発基盤でしたが、公式サイトは現在パーソナルAIアシスタントを訴求しており、LangChainとの現行の連携は確認できませんでした。
+- [Vellum終了のお知らせ](https://www.vellum.ai/vellum-assistant-platform-shutdown) — アシスタント基盤に関する発表；[変更履歴](https://docs.vellum.ai/changelog)
+- [PromptHub料金](https://www.prompthub.us/pricing) — バージョン管理基盤のプラン
+- [LangSmith ドキュメント](https://docs.langchain.com/langsmith/home) — 公式ドキュメント；プランは[LangChain料金ページ](https://www.langchain.com/pricing)；[Braintrust料金](https://www.braintrust.dev/pricing)；[Confident AI料金](https://www.confident-ai.com/pricing)；[Promptfoo料金](https://www.promptfoo.dev/pricing/)
+- Promptfoo 免费，Braintrust Pro 每月 249 美元。按解决的问题对比 7 款提示词工程工具，并说明 Vellum 在 2026 年的变化。
+- **提示词工程工具解决的瓶颈各不相同：PromptQuorum 用于多模型分发，Braintrust 和 Confident AI 用于评估，Promptfoo 用于测试，PromptHub 用于版本管理，LangSmith 用于追踪。常被用于生产部署的 Vellum，官网现在推广的是个人 AI 助理。本指南按任务对比这些工具，并说明哪些可以搭配使用。**
+- 2026-12-11 — 已在供应商官网核对产品状态；更正了有关 Vellum、LangSmith、Braintrust 和合规的内容
+- 按任务划分的 2026 年提示词工程工具：Braintrust（评估）、Promptfoo（测试）、PromptHub（版本管理）、LangSmith（追踪），以及 Vellum 的现状。
+- 2026 年常被比较的工具包括：Braintrust（评估）、Confident AI（自动化 LLM 评估）、Promptfoo（开源 CI/CD 测试）、PromptHub（版本管理）、LangSmith（追踪与可观测性）和 PromptQuorum（多模型对比）。Vellum 也常被列入，但其官网现在推广的是个人 AI 助理。多数团队只需要两到三款。
+- Braintrust 是评估方面的有力选择，支持 LLM 评判、人工反馈和用于构建基准数据的数据集管理。团队可以定义评估、自动运行、人工评分，再汇总成可复用的数据集。Promptfoo 是在 CI/CD 中做测试式评估的免费方案。
+- 是的。一旦超过一个人编辑提示词，版本管理就很重要。没有它，团队无法知道上线的是哪个版本、无法在回归后回滚，也无法查看谁改了什么。PromptHub 专注于类 Git 的版本管理，Braintrust 和 LangSmith 也保存提示词版本历史。
+- 有几款支持。Promptfoo 内置 Ollama 提供商，LM Studio 等本地服务器可通过其 OpenAI 兼容提供商设置（指定基础 URL）接入。其他工具请查阅其自定义 OpenAI 兼容端点的文档。
+- 可以。常见组合是用 Promptfoo 做 CI/CD 测试，用 Braintrust 或 Confident AI 做评估，用 LangSmith 做生产追踪。避免为重叠功能重复付费：Braintrust 和 Promptfoo 都覆盖测试。
+- Braintrust 提供免费的 Starter 套餐（1 GB 处理数据、1 万次评分、用户数不限），Pro 为 $249/月。Promptfoo 社区版免费开源，另有付费企业版。PromptHub 公开提示词免费，Team 为 $20/用户/月。LangSmith Developer 为 $0/席位（每月 5000 条追踪），Plus 为 $39/席位/月。Confident AI 有免费层（每周 5 次测试运行），Starter 为 $200/月（席位不限）。Vellum 官网未列出提示词工程套餐。
+- 取决于你的需求。Promptfoo 社区版免费开源，红队测试每月上限 1 万次探测。Braintrust Starter 含 1 GB 处理数据、1 万次评分、用户数不限。Confident AI 免费层含 1 GB-月追踪数据和每周 5 次测试运行（2 个席位）。LangSmith Developer 单席位 $0，每月 5000 条追踪。PromptHub 公开提示词免费。
+- 对使用 LangChain 的团队来说，LangSmith 和 Vellum 怎么比？
+- LangSmith 由 LangChain 开发，提供追踪、评估和提示词版本管理，因此对 LangChain 团队是更直接的选择。Vellum 原是一个独立的 LLM 开发平台，但其官网现在推广的是个人 AI 助理，我们无法确认 Vellum 目前与 LangChain 的集成情况。
+- 此前定位为 LLM 开发平台；官网现在销售个人 AI 助理，未列出提示词工程套餐。
+- 用于 CI/CD 提示词测试的开源 CLI，内置 Ollama 提供商。社区版免费。
+- LangChain 推出的追踪、评估和提示词版本管理工具。提供免费层。
+- 提示词面向用户后，添加 LangSmith 或 Braintrust 做追踪和监控，关注延迟、成本和质量。
+- **Vellum** —— 此前定位为 LLM 开发平台；官网现在销售个人 AI 助理，依赖前请先确认支持情况
+- **Promptfoo** —— 开源的 CI/CD 测试；YAML 配置，集成 GitHub Actions；社区版免费
+- **LangSmith** —— LangChain 的追踪、评估和提示词版本管理；也支持其他框架；Developer免费 / Plus 39美元/席位/月
+- PromptQuorum：多模型分发（在评估、测试或部署前并排比较 GPT、Claude、Gemini 和 25+ 模型）
+- Vellum：官网现推广个人 AI 助理；采用前请确认平台支持情况
+- 5 个瓶颈与对应工具。该图早于 Vellum 的转向：部署和监控请考虑 LangSmith 或 Braintrust。
+- **PromptQuorum 专注于一个环节：把同一提示词同时发给多个 AI 模型并并排比较结果。** Braintrust 也有用于模型对比的 Playground，但它以评估和可观测性为核心。用 PromptQuorum，可以在选定模型或提示词版本之前，看看 GPT、Claude、Gemini 和通过 Ollama 运行的本地模型分别如何回答。\n\n因此它是自然的第一步：比较模型 → 选一个 → 然后评估（Braintrust）、测试（Promptfoo）、管理版本（PromptHub）、监控（LangSmith）。PromptQuorum 是我们自己的产品。
+- **Braintrust 是评估与可观测性平台，并于 2026 年 2 月宣布完成 [8000 万美元 B 轮融资](https://www.braintrust.dev/blog/announcing-series-b)。** 功能包括生产追踪（spans、延迟、成本）、LLM 评判与人工反馈、CI/CD 质量门控、提示词版本管理，以及用于模型对比的 Playground。
+- 可配合主流模型 API 和 OpenAI 兼容端点使用
+- 定价：Starter 免费（1 GB 处理数据、1 万次评分、用户数不限）；Pro $249/月；企业版询价
+- Vellum 还是提示词工程工具吗？2026 年发生了什么变化
+- **Vellum 官网已不再推广提示词工程平台，而是销售个人 AI 助理。** 该公司已宣布其托管助理平台停止服务，数据导出于 2026 年 12 月 13 日截止（[停服公告](https://www.vellum.ai/vellum-assistant-platform-shutdown)）。该公告针对的是助理产品。原有关于提示词、工作流和评估的开发者文档仍可访问，但我们查看时其[更新日志](https://docs.vellum.ai/changelog)在 2026 年 2 月 4 日之后没有新条目。在基于它开发之前，请向 Vellum 确认支持状态。
+- 文档中列出的开发者功能：提示词版本管理、工作流、评估、部署
+- 同类替代：LangSmith（提示词环境、追踪）或 Braintrust（提示词版本、评估）
+- 价格：vellum.ai 未列出任何提示词工程套餐；其价格页面针对个人助理
+- **Promptfoo 是一个免费的开源选择。** CLI 工具，从 YAML 配置运行测试，可接入 CI/CD，内置红队测试（越狱检测、毒性评分）。适合零成本起步。
+- 内置 Ollama 提供商；LM Studio 等本地服务器可通过 OpenAI 兼容设置接入
+- 自 2026 年 3 月宣布收购起归属 OpenAI；项目方表示仍保持开源（MIT 许可）
+- **LangChain 推出的 LangSmith 提供追踪、评估和提示词版本管理。** 它记录生产环境中的提示词、模型调用和令牌数，便于调试和构建测试数据集。它与 LangChain 集成紧密，也支持其他框架和模型提供商。
+- **Confident AI（基于开源框架 DeepEval）是自动化评估方面 Braintrust 的替代方案。** Braintrust 侧重人工反馈和数据集积累，Confident AI 侧重预置指标：供应商列出 50 多个基于研究的指标（如答案相关性、幻觉、毒性、G-Eval）。其超额追踪价格为每 GB-月 1 美元，Braintrust Pro 超额数据为每 GB 3 美元；两者计量单位不同。
+- **以下是 7 款工具的功能对比。** 评级是我们根据供应商文档所做的编辑归纳，并非测试结果。
+- 工具功能对比。该图早于 Vellum 的转向：Vellum 目前未列出提示词工程套餐。
+- **所有团队——模型选择：** 从免费的 PromptQuorum 开始，在确定工具组合前并排比较 GPT、Claude、Gemini 和本地模型。
+- **生产交付：** LangSmith 或 Braintrust（追踪/监控）+ Promptfoo（CI/CD测试）+ Braintrust 或 Confident AI（离线评估）
+- **LangChain重度用户：** LangSmith（与 LangChain 集成最紧密）+ Promptfoo（单元测试）+ Braintrust或Confident AI（离线评估）
+- **企业（治理很重要）：** PromptHub（版本历史与权限）+ Braintrust或Confident AI（评估治理）+ LangSmith（生产追踪）
+- 按团队类型的工具组合建议。该图早于 Vellum 的转向：图中出现 Vellum 处，可考虑 LangSmith 或 Braintrust。
+- **最后添加生产工具：** 提示词面向用户后，添加 LangSmith 或 Braintrust 做追踪和监控。
+- 从第 1 天就用 PromptHub 或 Git 做版本管理。把每个提示词变更当代码提交对待：审查后合并。
+- 使用 LangSmith 或 Braintrust 等面向提示词的工具，记录每次调用的提示词、响应和成本。
+- 常见的 4 个错误：购买重叠工具、跳过 CI/CD 测试、延迟版本管理、只依赖通用可观测性。图中出现 Vellum 处，可考虑 LangSmith 或 Braintrust。
+- **在中国使用提示词工程工具，需要先弄清提示词数据会传到哪里。** 以下内容仅供参考，不构成法律意见。\n\n- **数据分类：** 《数据安全法》和《个人信息保护法》对重要数据和个人信息的处理及出境有要求，请先确认你的提示词是否包含这类数据。\n- **本地推理：** 通过 Ollama 运行本地模型，模型处理发生在你自己的硬件上；但这并不自动代表合规。\n- **云端工具：** 使用 Braintrust、LangSmith、Confident AI 等境外服务前，请向供应商确认数据存储地区、数据处理协议和自托管选项（据供应商介绍，自托管多属企业版）。LangSmith 价格页面写明云端数
+- 2026 年常被比较的工具包括：Braintrust（评估）、Confident AI（自动化 LLM 评估）、Promptfoo（开源 CI/CD 测试）、PromptHub（版本管理）、LangSmith（追踪与可观测性）和 PromptQuorum（多模型对比）。Vellum 也常被列入，但其官网现在推广的是个人 AI 助理。多数团队只需要两到三款。
+- Braintrust 是评估方面的有力选择，支持 LLM 评判、人工反馈和用于构建基准数据的数据集管理。团队可以定义评估、自动运行、人工评分，再汇总成可复用的数据集。Promptfoo 是在 CI/CD 中做测试式评估的免费方案。
+- 是的。一旦超过一个人编辑提示词，版本管理就很重要。没有它，团队无法知道上线的是哪个版本、无法在回归后回滚，也无法查看谁改了什么。PromptHub 专注于类 Git 的版本管理，Braintrust 和 LangSmith 也保存提示词版本历史。
+- 有几款支持。Promptfoo 内置 Ollama 提供商，LM Studio 等本地服务器可通过其 OpenAI 兼容提供商设置（指定基础 URL）接入。其他工具请查阅其自定义 OpenAI 兼容端点的文档。
+- 可以。常见组合是用 Promptfoo 做 CI/CD 测试，用 Braintrust 或 Confident AI 做评估，用 LangSmith 做生产追踪。避免为重叠功能重复付费：Braintrust 和 Promptfoo 都覆盖测试。
+- Braintrust 提供免费的 Starter 套餐（1 GB 处理数据、1 万次评分、用户数不限），Pro 为 $249/月。Promptfoo 社区版免费开源，另有付费企业版。PromptHub 公开提示词免费，Team 为 $20/用户/月。LangSmith Developer 为 $0/席位（每月 5000 条追踪），Plus 为 $39/席位/月。Confident AI 有免费层（每周 5 次测试运行），Starter 为 $200/月（席位不限）。Vellum 官网未列出提示词工程套餐。
+- 取决于你的需求。Promptfoo 社区版免费开源，红队测试每月上限 1 万次探测。Braintrust Starter 含 1 GB 处理数据、1 万次评分、用户数不限。Confident AI 免费层含 1 GB-月追踪数据和每周 5 次测试运行（2 个席位）。LangSmith Developer 单席位 $0，每月 5000 条追踪。PromptHub 公开提示词免费。
+- 对使用 LangChain 的团队来说，LangSmith 和 Vellum 怎么比？
+- LangSmith 由 LangChain 开发，提供追踪、评估和提示词版本管理，因此对 LangChain 团队是更直接的选择。Vellum 原是一个独立的 LLM 开发平台，但其官网现在推广的是个人 AI 助理，我们无法确认 Vellum 目前与 LangChain 的集成情况。
+- [Vellum 停服公告](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 关于其助理平台的公告；[开发者更新日志](https://docs.vellum.ai/changelog)
+- [PromptHub 价格](https://www.prompthub.us/pricing) — 提示词版本管理平台套餐
+- [LangSmith文档](https://docs.langchain.com/langsmith/home) — 官方文档；套餐见 [LangChain 价格页](https://www.langchain.com/pricing)；[Braintrust 价格](https://www.braintrust.dev/pricing)；[Confident AI 价格](https://www.confident-ai.com/pricing)；[Promptfoo 价格](https://www.promptfoo.dev/pricing/)
+- Promptfoo는 무료, Braintrust Pro는 월 $249입니다. 7가지 프롬프트 엔지니어링 도구를 해결하는 문제별로 비교하고 Vellum의 변화를 정리합니다.
+- **프롬프트 엔지니어링 도구는 각기 다른 병목을 해결합니다. 멀티모델 디스패치는 PromptQuorum, 평가는 Braintrust와 Confident AI, 테스트는 Promptfoo, 버전 관리는 PromptHub, 트레이싱은 LangSmith입니다. 프로덕션 배포용으로 자주 언급되던 Vellum은 현재 개인 AI 어시스턴트를 내세웁니다. 이 가이드는 작업별로 도구를 비교하고 함께 쓸 조합을 보여 줍니다.**
+- 2026-12-11 — 공급업체 사이트에서 제품 상태를 확인하고 Vellum, LangSmith, Braintrust, 규정 준수 관련 내용을 수정함
+- 작업별 2026년 프롬프트 엔지니어링 도구: Braintrust(평가), Promptfoo(테스트), PromptHub(버전 관리), LangSmith(트레이싱)와 Vellum의 현재 상황.
+- 2026년의 주요 프롬프트 엔지니어링 도구는 무엇입니까?
+- 2026년에 자주 비교되는 도구는 Braintrust(평가), Confident AI(자동 LLM 평가), Promptfoo(오픈소스 CI/CD 테스트), PromptHub(버전 관리), LangSmith(트레이싱·관찰 가능성), PromptQuorum(멀티모델 비교)입니다. Vellum도 자주 언급되지만 현재 웹사이트는 개인 AI 어시스턴트를 내세웁니다. 대부분의 팀은 2~3개면 충분합니다.
+- Braintrust는 평가에 강한 선택지로, LLM 판정, 사람의 피드백, 기준 데이터를 만들기 위한 데이터셋 관리를 지원합니다. 평가를 정의해 자동 실행하고 사람이 점수를 매겨 재사용 가능한 데이터셋으로 만들 수 있습니다. Promptfoo는 CI/CD의 테스트 기반 평가를 위한 무료 대안입니다.
+- 예. 두 명 이상이 프롬프트를 편집하면 버전 관리가 중요해집니다. 버전 관리가 없으면 어떤 버전이 배포됐는지 알 수 없고, 회귀가 생겨도 되돌리거나 누가 무엇을 바꿨는지 확인할 수 없습니다. PromptHub는 Git 방식 버전 관리에 초점을 두며, Braintrust와 LangSmith도 버전 기록을 보관합니다.
+- 여러 도구가 지원합니다. Promptfoo에는 Ollama 공급자가 내장되어 있고, LM Studio 등 로컬 서버는 OpenAI 호환 공급자 설정(기본 URL 지정)으로 연결합니다. 다른 도구는 OpenAI 호환 사용자 지정 엔드포인트 문서를 확인하십시오.
+- 예. 흔한 조합은 CI/CD 테스트에 Promptfoo, 평가에 Braintrust 또는 Confident AI, 프로덕션 트레이싱에 LangSmith를 쓰는 것입니다. 겹치는 기능에 이중으로 비용을 내지 마십시오. Braintrust와 Promptfoo는 모두 테스트를 다룹니다.
+- Braintrust는 무료 Starter(처리 데이터 1 GB, 점수 1만 개, 무제한 사용자)와 월 $249 Pro가 있습니다. Promptfoo Community 버전은 무료 오픈소스이며 유료 Enterprise가 있습니다. PromptHub는 공개 프롬프트가 무료이고 Team은 사용자당 월 $20입니다. LangSmith Developer는 시트당 $0(월 5천 트레이스), Plus는 시트당 월 $39입니다. Confident AI는 무료(주 5회 테스트 실행), Starter는 월 $200(좌석 무제한)입니다. Vellum 
+- 필요에 따라 다릅니다. Promptfoo Community는 무료 오픈소스이며 레드 티밍은 월 1만 프로브로 제한됩니다. Braintrust Starter는 처리 데이터 1 GB, 점수 1만 개, 무제한 사용자를 포함합니다. Confident AI 무료 플랜은 1 GB-월의 트레이스 span과 주 5회 테스트 실행(2석)을 제공합니다. LangSmith Developer는 1석 $0, 월 5천 트레이스입니다. PromptHub는 공개 프롬프트가 무료입니다.
+- LangChain 팀에게 LangSmith와 Vellum은 어떻게 다릅니까?
+- LangSmith는 LangChain이 만든 도구로 트레이싱, 평가, 프롬프트 버전 관리를 제공하므로 LangChain 팀에게 더 직접적인 선택입니다. Vellum은 별도의 LLM 개발 플랫폼이었지만 현재 웹사이트는 개인 AI 어시스턴트를 내세우며, 현재의 Vellum-LangChain 연동은 확인하지 못했습니다.
+- 이전에는 LLM 개발 플랫폼으로 소개되었으나 현재 웹사이트는 개인 AI 어시스턴트를 판매합니다. 프롬프트 엔지니어링 요금제는 없습니다.
+- Ollama 공급자가 내장된 프롬프트 CI/CD 테스트용 오픈소스 CLI. Community 버전은 무료.
+- LangChain의 트레이싱, 평가, 프롬프트 버전 관리 도구. Developer 시트당 $0; Plus 시트당 월 $39.
+- 프롬프트가 최종 사용자에게 제공되면 LangSmith나 Braintrust로 트레이싱과 모니터링을 추가해 지연 시간, 비용, 품질을 확인하십시오.
+- **Vellum** — 이전에는 LLM 개발 플랫폼으로 소개됨. 현재 웹사이트는 개인 AI 어시스턴트를 판매하므로 사용 전 지원 여부를 확인하십시오
+- **Promptfoo** — 오픈소스 CI/CD 테스팅. YAML 구성, GitHub Actions 통합. Community 버전 무료
+- **LangSmith** — LangChain의 트레이싱, 평가, 프롬프트 버전 관리. 다른 프레임워크도 지원. Developer 무료 / Plus 시트당 월 $39
+- PromptQuorum: 멀티모델 디스패치 (평가, 테스트, 배포 전에 GPT, Claude, Gemini 및 25개 이상의 모델을 나란히 비교)
+- Vellum: 현재 웹사이트는 개인 AI 어시스턴트를 소개합니다. 도입 전 플랫폼 지원을 확인하십시오
+- 5가지 병목과 해당 도구. 이 그림은 Vellum의 방향 전환 이전 것입니다. 배포·모니터링에는 LangSmith나 Braintrust를 검토하십시오.
+- **[PromptQuorum](/features)은 한 단계에 집중합니다. 하나의 프롬프트를 여러 AI 모델에 동시에 보내고 답변을 나란히 비교하는 것입니다.** Braintrust에도 모델 비교용 Playground가 있지만 평가와 관찰 가능성이 중심입니다. PromptQuorum으로는 모델이나 프롬프트 버전을 정하기 전에 GPT, Claude, Gemini, Ollama 로컬 모델의 답변을 확인할 수 있습니다.\n\n따라서 자연스러운 첫 단계입니다: 모델 비교 → 선택 → 평가(Braintrust), 테스트(Promptfoo),
+- **Braintrust는 평가·관찰 가능성 플랫폼으로, 2026년 2월 [8천만 달러 Series B](https://www.braintrust.dev/blog/announcing-series-b)를 발표했습니다.** 프로덕션 트레이싱(span, 지연 시간, 비용), LLM 판정과 사람 피드백, CI/CD 품질 게이트, 프롬프트 버전 관리, 모델 비교용 Playground를 제공합니다. 핵심 흐름은 평가 정의, 자동 실행, 사람의 채점, 기준 데이터셋 구축입니다.
+- 가격: Starter 무료(처리 데이터 1 GB, 점수 1만 개, 무제한 사용자). Pro 월 $249. Enterprise 맞춤형
+- Vellum은 아직 프롬프트 엔지니어링 도구일까? 2026년에 달라진 점
+- **Vellum 웹사이트는 더 이상 프롬프트 엔지니어링 플랫폼을 내세우지 않고 개인 AI 어시스턴트를 판매합니다.** 회사는 호스팅형 어시스턴트 플랫폼의 종료를 발표했으며, 데이터 내보내기는 2026년 12월 13일에 마감됩니다([종료 공지](https://www.vellum.ai/vellum-assistant-platform-shutdown)). 이 공지는 어시스턴트에 관한 것입니다. 프롬프트, 워크플로, 평가에 관한 기존 개발자 문서는 아직 온라인에 있지만, 확인 시점에 [변경 로그](https://docs.vellum.ai/c
+- 문서에 있는 개발자 기능: 프롬프트 버전 관리, 워크플로, 평가, 배포
+- 기존 사용자: 프롬프트와 테스트 데이터를 내보내고 대안을 준비하십시오
+- 같은 용도의 대안: LangSmith(프롬프트 환경, 트레이싱) 또는 Braintrust(프롬프트 버전, 평가)
+- 가격: vellum.ai에는 프롬프트 엔지니어링 요금제가 없으며, 가격 페이지는 개인 어시스턴트용입니다
+- **Promptfoo는 무료 오픈소스 선택지입니다.** YAML 구성으로 테스트를 실행하는 CLI 도구로 CI/CD와 통합되며 레드 티밍(탈옥 탐지, 유해성 점수)을 포함합니다. 비용 없이 테스트를 시작하기에 좋습니다.
+- Ollama 공급자 내장. LM Studio 등 로컬 서버는 OpenAI 호환 설정으로 연결
+- 2026년 3월 인수 발표 이후 OpenAI 소속. 프로젝트 측은 MIT 라이선스 오픈소스로 유지된다고 밝힘
+- **LangChain의 LangSmith는 트레이싱, 평가, 프롬프트 버전 관리를 제공합니다.** 프로덕션의 프롬프트, 모델 호출, 토큰 수를 기록해 오류를 디버깅하고 테스트 데이터를 만들 수 있습니다. LangChain과 긴밀하게 통합되며 다른 프레임워크와 모델 공급자도 지원합니다.
+- 프로덕션의 LangChain 애플리케이션에 잘 맞음
+- **Confident AI(오픈소스 DeepEval 프레임워크 기반)는 자동 평가 분야에서 Braintrust의 대안입니다.** Braintrust가 사람 피드백과 데이터셋 축적에 초점을 두는 반면 Confident AI는 사전 구축 메트릭을 강조합니다. 공급업체는 50개 이상의 연구 기반 메트릭(응답 관련성, 환각, 유해성, G-Eval 등)을 제시합니다. 추가 트레이싱은 GB-월당 $1, Braintrust Pro의 추가 데이터는 GB당 $3이며 두 단위는 다릅니다.
+- **7가지 도구의 기능 비교입니다.** 등급은 공급업체 문서를 바탕으로 한 편집부 요약이며 테스트 결과가 아닙니다.
+- **모든 팀 — 모델 선택:** 스택을 정하기 전에 PromptQuorum(무료)으로 GPT, Claude, Gemini, 로컬 모델을 나란히 비교하십시오.
+- **프로덕션 배포:** LangSmith 또는 Braintrust(트레이싱/모니터링) + Promptfoo(CI/CD 테스팅) + Braintrust 또는 Confident AI(오프라인 평가)
+- **LangChain 집중 사용:** LangSmith(가장 긴밀한 LangChain 통합) + Promptfoo(단위 테스트) + Confident AI 또는 Braintrust(오프라인 평가)
+- **엔터프라이즈(거버넌스 중요):** PromptHub(버전 기록과 권한) + Braintrust 또는 Confident AI(평가 거버넌스) + LangSmith(프로덕션 트레이싱)
+- 팀 유형별 권장 구성. 이 그림은 Vellum의 방향 전환 이전 것이므로 Vellum 자리에는 LangSmith나 Braintrust를 검토하십시오.
+- **마지막으로 프로덕션 도구 추가:** 프롬프트가 최종 사용자에게 제공되면 LangSmith나 Braintrust로 트레이싱과 모니터링을 추가하십시오.
+- 1일차부터 PromptHub나 Git으로 버전 관리를 하십시오. 프롬프트 변경은 코드 커밋처럼 병합 전에 검토하십시오.
+- LangSmith나 Braintrust처럼 프롬프트에 맞춘 도구를 사용하십시오. 호출마다 프롬프트, 응답, 비용을 기록합니다.
+- 흔한 실수 4가지: 겹치는 도구 구매, CI/CD 테스트 생략, 늦은 버전 관리, 일반 관찰 도구에만 의존. 그림의 Vellum 자리에는 LangSmith나 Braintrust를 검토하십시오.
+- **Braintrust:** 공급업체는 SOC 2 Type II 준수, Enterprise의 HIPAA BAA, Enterprise의 온프레미스 또는 호스팅 배포를 안내합니다([가격](https://www.braintrust.dev/pricing)).
+- **Vellum:** 웹사이트가 현재 다른 제품을 내세우므로 데이터 처리와 기존 계정 지원을 공급업체에 문의하십시오.
+- **Promptfoo:** 자체 컴퓨터나 인프라에서 실행됩니다. 단, 테스트 프롬프트는 설정한 모델 공급자에게 전송됩니다.
+- **LangSmith:** 가격 페이지에 따르면 클라우드 데이터는 미국 또는 EU에 저장되며, 자체 호스팅과 하이브리드 배포는 Enterprise 옵션입니다.
+- **PromptQuorum:** [개인정보 처리방침](/ko/privacy)에 따르면 프롬프트, API 키, 응답은 브라우저에서 처리되어 선택한 AI 공급자에게 직접 전송되므로 해당 공급자의 약관이 적용됩니다.
+- 2026년의 주요 프롬프트 엔지니어링 도구는 무엇입니까?
+- 2026년에 자주 비교되는 도구는 Braintrust(평가), Confident AI(자동 LLM 평가), Promptfoo(오픈소스 CI/CD 테스트), PromptHub(버전 관리), LangSmith(트레이싱·관찰 가능성), PromptQuorum(멀티모델 비교)입니다. Vellum도 자주 언급되지만 현재 웹사이트는 개인 AI 어시스턴트를 내세웁니다. 대부분의 팀은 2~3개면 충분합니다.
+- Braintrust는 평가에 강한 선택지로, LLM 판정, 사람의 피드백, 기준 데이터를 만들기 위한 데이터셋 관리를 지원합니다. 평가를 정의해 자동 실행하고 사람이 점수를 매겨 재사용 가능한 데이터셋으로 만들 수 있습니다. Promptfoo는 CI/CD의 테스트 기반 평가를 위한 무료 대안입니다.
+- 예. 두 명 이상이 프롬프트를 편집하면 버전 관리가 중요해집니다. 버전 관리가 없으면 어떤 버전이 배포됐는지 알 수 없고, 회귀가 생겨도 되돌리거나 누가 무엇을 바꿨는지 확인할 수 없습니다. PromptHub는 Git 방식 버전 관리에 초점을 두며, Braintrust와 LangSmith도 버전 기록을 보관합니다.
+- 여러 도구가 지원합니다. Promptfoo에는 Ollama 공급자가 내장되어 있고, LM Studio 등 로컬 서버는 OpenAI 호환 공급자 설정(기본 URL 지정)으로 연결합니다. 다른 도구는 OpenAI 호환 사용자 지정 엔드포인트 문서를 확인하십시오.
+- 예. 흔한 조합은 CI/CD 테스트에 Promptfoo, 평가에 Braintrust 또는 Confident AI, 프로덕션 트레이싱에 LangSmith를 쓰는 것입니다. 겹치는 기능에 이중으로 비용을 내지 마십시오. Braintrust와 Promptfoo는 모두 테스트를 다룹니다.
+- Braintrust는 무료 Starter(처리 데이터 1 GB, 점수 1만 개, 무제한 사용자)와 월 $249 Pro가 있습니다. Promptfoo Community 버전은 무료 오픈소스이며 유료 Enterprise가 있습니다. PromptHub는 공개 프롬프트가 무료이고 Team은 사용자당 월 $20입니다. LangSmith Developer는 시트당 $0(월 5천 트레이스), Plus는 시트당 월 $39입니다. Confident AI는 무료(주 5회 테스트 실행), Starter는 월 $200(좌석 무제한)입니다. Vellum 
+- 필요에 따라 다릅니다. Promptfoo Community는 무료 오픈소스이며 레드 티밍은 월 1만 프로브로 제한됩니다. Braintrust Starter는 처리 데이터 1 GB, 점수 1만 개, 무제한 사용자를 포함합니다. Confident AI 무료 플랜은 1 GB-월의 트레이스 span과 주 5회 테스트 실행(2석)을 제공합니다. LangSmith Developer는 1석 $0, 월 5천 트레이스입니다. PromptHub는 공개 프롬프트가 무료입니다.
+- LangChain 팀에게 LangSmith와 Vellum은 어떻게 다릅니까?
+- LangSmith는 LangChain이 만든 도구로 트레이싱, 평가, 프롬프트 버전 관리를 제공하므로 LangChain 팀에게 더 직접적인 선택입니다. Vellum은 별도의 LLM 개발 플랫폼이었지만 현재 웹사이트는 개인 AI 어시스턴트를 내세우며, 현재의 Vellum-LangChain 연동은 확인하지 못했습니다.
+- [Vellum 종료 공지](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 어시스턴트 플랫폼 관련 발표; [변경 로그](https://docs.vellum.ai/changelog)
+- [PromptHub 가격](https://www.prompthub.us/pricing) — 버전 관리 플랫폼 요금제
+- [LangSmith 문서](https://docs.langchain.com/langsmith/home) — 공식 문서; 요금제는 [LangChain 가격 페이지](https://www.langchain.com/pricing)
+- [Confident AI 가격](https://www.confident-ai.com/pricing); [Braintrust](https://www.braintrust.dev/pricing); [Promptfoo](https://www.promptfoo.dev/pricing/)
+
+## 2026-12-11 (vs HEAD)
+- Promptfoo is free, Braintrust Pro is $249/mo. Compare 7 prompt engineering tools by the problem they solve, plus what changed at Vellum in 2026.
+- **Prompt engineering tools solve different bottlenecks: PromptQuorum for multi-model dispatch, Braintrust and Confident AI for evaluation, Promptfoo for testing, PromptHub for versioning, and LangSmith for tracing. Vellum, often listed for production deployment, now markets a personal AI assistant i
+- 2026-12-11 — product status checked on vendor pages; Vellum, LangSmith, Braintrust, and compliance statements corrected
+- Prompt engineering tools in 2026 by job: Braintrust (eval), Promptfoo (testing), PromptHub (versioning), LangSmith (tracing), plus the current status of Vellum.
+- What are the top prompt engineering tools in 2026?
+- Widely compared options in 2026 are Braintrust for evaluation, Confident AI for automated LLM evaluation, Promptfoo for open-source CI/CD testing, PromptHub for versioning, LangSmith for tracing and observability, and PromptQuorum for multi-model comparison. Vellum is often listed too, but its websi
+- Braintrust is a strong choice for evaluation, supporting LLM-as-judge scoring, human feedback loops, and dataset management for building ground truth. It lets teams define evals, run them automatically, score with humans, and compile into a reusable eval dataset. Promptfoo is the free alternative fo
+- Yes, prompt versioning matters as soon as more than one person edits prompts. Without it, teams cannot track which version shipped, roll back after a regression, or see who changed what. PromptHub is built around Git-style versioning, and Braintrust and LangSmith also keep prompt version histories.
+- Several do. Promptfoo has a built-in Ollama provider, and LM Studio or other local servers connect through its OpenAI-compatible provider settings (set the base URL). For other tools, check their custom provider documentation for OpenAI-compatible endpoints.
+- Yes. A common combination is Promptfoo for CI/CD testing, Braintrust or Confident AI for evaluation campaigns, and LangSmith for production tracing. Avoid paying for overlapping features: Braintrust and Promptfoo both cover testing.
+- Braintrust has a free Starter plan (1 GB processed data, 10k scores, unlimited users) and Pro at $249/month. Promptfoo\'s Community edition is free and open source, with paid Enterprise plans. PromptHub is free for public prompts and $20/user/month (Team). LangSmith Developer is $0/seat (5k traces/m
+- How do LangSmith and Vellum compare for LangChain teams?
+- LangSmith is made by LangChain and offers tracing, evaluation, and versioned prompts, so it is the more direct choice for LangChain teams. Vellum was a separate LLM development platform, but its website now markets a personal AI assistant, and we could not confirm a current Vellum integration with L
+- It depends on what you need. Promptfoo\'s Community edition is free and open source; red teaming is capped at 10k probes per month. Braintrust Starter includes 1 GB processed data, 10k scores, and unlimited users. Confident AI\'s free tier includes 1 GB-month of trace spans and 5 test runs/week for 
+- Switch to Braintrust when your team needs to score output quality beyond pass/fail — for example, tone, factual accuracy, or brand adherence. Promptfoo excels at binary correctness tests in CI/CD. Braintrust adds human-in-the-loop scoring, LLM judges, and a ground truth dataset that improves over ti
+- Previously marketed as an LLM development platform; the website now sells a personal AI assistant. No prompt engineering plan is listed.
+- Open-source CLI for CI/CD prompt testing with a built-in Ollama provider. Community edition is free.
+- Tracing, evaluation, and versioned prompts from LangChain. Developer $0/seat; Plus $39/seat/month.
+- Once prompts reach end users, add tracing and monitoring with a tool such as LangSmith or Braintrust to watch latency, cost, and output quality.
+- **Confident AI** — 50+ built-in eval metrics and red teaming; a Braintrust alternative; $200/mo Starter
+- **Vellum** — formerly marketed as an LLM development platform; its website now sells a personal AI assistant, so confirm support before relying on it
+- **Promptfoo** — open-source CI/CD testing; YAML config, GitHub Actions integration; free Community edition
+- **LangSmith** — tracing, evaluation, and versioned prompts from LangChain; works with other frameworks too; Developer free / Plus $39/seat/mo
+- PromptQuorum: Multi-model dispatch (compare GPT, Claude, Gemini, and 25+ models side by side before evaluating, testing, or deploying)
+- Vellum: Website now markets a personal AI assistant; check platform support before adopting it
+- 5 prompt engineering bottlenecks mapped to tools. The graphic predates Vellum\'s change of focus: for deployment and monitoring, check LangSmith or Braintrust.
+- **[PromptQuorum](/features) focuses on one step: dispatching one prompt to many AI models at once and comparing the outputs side by side.** Braintrust also has a playground for model comparison, but it is built around evaluation and observability. PromptQuorum lets you see how GPT, Claude, Gemini, a
+- **Braintrust is an evaluation and observability platform; it announced an [$80M Series B](https://www.braintrust.dev/blog/announcing-series-b) in February 2026.** It covers production tracing (spans, latency, cost), LLM-as-judge and human feedback loops, CI/CD quality gates, versioned prompts, and a
+- Pricing: Free Starter (1 GB processed data, 10k scores, unlimited users); Pro $249/month; Enterprise custom
+- Is Vellum Still a Prompt Engineering Tool? What Changed in 2026
+- **Vellum\'s website no longer markets a prompt engineering platform; it sells a personal AI assistant.** The company has announced that its hosted assistant platform is shutting down, with data exports closing on December 13, 2026 ([shutdown notice](https://www.vellum.ai/vellum-assistant-platform-sh
+- Documented developer features: prompt versioning, workflows, evaluations, deployments
+- Existing users: export your prompts and test data and plan an alternative
+- Alternatives for the same job: LangSmith (prompt environments, tracing) or Braintrust (prompt versions, evals)
+- Pricing: no prompt engineering plan is listed on vellum.ai; its pricing page covers the personal assistant
+- **Promptfoo is a free, open-source option.** CLI tool, runs tests from YAML config, integrates with CI/CD, includes red teaming (jailbreak detection, toxicity scoring). Start here for testing without cost.
+- Built-in Ollama provider; LM Studio and other local servers connect via the OpenAI-compatible provider settings
+- Part of OpenAI since the March 2026 acquisition announcement; the project states it remains open source and MIT licensed
+- **LangSmith, from LangChain, covers tracing, evaluation, and versioned prompts.** It logs prompts, model calls, and token counts in production so you can debug failures and build test datasets. It integrates closely with LangChain and also works with other frameworks and model providers.
+- Close fit for LangChain applications in production
+- **Confident AI (built on the open-source DeepEval framework) is an alternative to Braintrust for automated evaluation.** Where Braintrust centers on human-in-the-loop feedback and dataset accumulation, Confident AI emphasizes pre-built metrics: the vendor lists 50+ research-backed metrics (such as a
+- **Here is the feature breakdown across the seven tools.** The ratings are our editorial summary of vendor documentation, not test results.
+- **All teams — model selection:** Start with PromptQuorum (free) to compare GPT, Claude, Gemini, and local models side by side before committing to a stack.
+- **Shipping to production:** LangSmith or Braintrust (tracing/monitoring) + Promptfoo (CI/CD testing) + Braintrust or Confident AI (offline evals)
+- **LangChain-heavy:** LangSmith (closest LangChain integration) + Promptfoo (unit tests) + Confident AI or Braintrust (offline evals)
+- **Enterprise (governance matters):** PromptHub (version history and permissions) + Braintrust or Confident AI (eval governance) + LangSmith (production tracing)
+- Tool stack recommendations by team type. The graphic predates Vellum\'s change of focus: where it shows Vellum, consider LangSmith or Braintrust.
+- **Add production tooling last:** When you ship prompts to end users, add tracing and monitoring (LangSmith or Braintrust).
+- Add versioning on day 1 with PromptHub or Git. Treat every prompt change like a code commit: review before merge.
+- Use a prompt-aware tool such as LangSmith or Braintrust, which record the prompt, the response, and cost for each call.
+- 4 common mistakes: buying overlapping tools, skipping CI/CD testing, delayed versioning, and relying only on generic observability. Where the graphic shows Vellum, consider LangSmith or Braintrust.
+- **Where your prompt data is processed affects which tools you can use.** Check the vendor\'s current terms before selecting a plan; this is not legal advice.
+- **Braintrust:** The vendor lists SOC 2 Type II compliance, a HIPAA Business Associate Agreement on Enterprise, and on-premises or hosted deployment on Enterprise ([pricing](https://www.braintrust.dev/pricing)).
+- **Vellum:** Its website now markets a different product; ask the vendor about data handling and support for any existing platform account.
+- **Promptfoo:** Runs on your own machine or infrastructure. Test prompts are still sent to whichever model provider you configure.
+- **LangSmith:** The pricing page says cloud data resides in the US or EU; self-hosted and hybrid deployment are Enterprise options.
+- **PromptQuorum:** Per its [privacy policy](/privacy), prompts, API keys, and responses are handled in your browser and sent directly to the AI providers you choose, so those providers\' data terms apply.
+- What are the top prompt engineering tools in 2026?
+- Widely compared options in 2026 are Braintrust for evaluation, Confident AI for automated LLM evaluation, Promptfoo for open-source CI/CD testing, PromptHub for versioning, LangSmith for tracing and observability, and PromptQuorum for multi-model comparison. Vellum is often listed too, but its websi
+- Braintrust is a strong choice for evaluation, supporting LLM-as-judge scoring, human feedback loops, and dataset management for building ground truth. It lets teams define evals, run them automatically, score with humans, and compile into a reusable eval dataset. Promptfoo is the free alternative fo
+- Yes, prompt versioning matters as soon as more than one person edits prompts. Without it, teams cannot track which version shipped, roll back after a regression, or see who changed what. PromptHub is built around Git-style versioning, and Braintrust and LangSmith also keep prompt version histories.
+- Several do. Promptfoo has a built-in Ollama provider, and LM Studio or other local servers connect through its OpenAI-compatible provider settings (set the base URL). For other tools, check their custom provider documentation for OpenAI-compatible endpoints.
+- Yes. A common combination is Promptfoo for CI/CD testing, Braintrust or Confident AI for evaluation campaigns, and LangSmith for production tracing. Avoid paying for overlapping features: Braintrust and Promptfoo both cover testing.
+- Braintrust has a free Starter plan (1 GB processed data, 10k scores, unlimited users) and Pro at $249/month. Promptfoo\'s Community edition is free and open source, with paid Enterprise plans. PromptHub is free for public prompts and $20/user/month (Team). LangSmith Developer is $0/seat (5k traces/m
+- How do LangSmith and Vellum compare for LangChain teams?
+- LangSmith is made by LangChain and offers tracing, evaluation, and versioned prompts, so it is the more direct choice for LangChain teams. Vellum was a separate LLM development platform, but its website now markets a personal AI assistant, and we could not confirm a current Vellum integration with L
+- It depends on what you need. Promptfoo\'s Community edition is free and open source; red teaming is capped at 10k probes per month. Braintrust Starter includes 1 GB processed data, 10k scores, and unlimited users. Confident AI\'s free tier includes 1 GB-month of trace spans and 5 test runs/week for 
+- Switch to Braintrust when your team needs to score output quality beyond pass/fail — for example, tone, factual accuracy, or brand adherence. Promptfoo excels at binary correctness tests in CI/CD. Braintrust adds human-in-the-loop scoring, LLM judges, and a ground truth dataset that improves over ti
+- [Vellum shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — Vellum\'s announcement about its hosted assistant platform; [developer changelog](https://docs.vellum.ai/changelog)
+- [PromptHub Pricing](https://www.prompthub.us/pricing) — Plans for the prompt versioning and collaboration platform
+- [LangSmith Documentation](https://docs.langchain.com/langsmith/home) — Official docs; plans on the [LangChain pricing page](https://www.langchain.com/pricing)
+- [Confident AI Pricing](https://www.confident-ai.com/pricing) — Plans for the DeepEval-based evaluation platform; [Braintrust Pricing](https://www.braintrust.dev/pricing); [Promptfoo Pricing](https://www.promptfoo.dev/pricing/)
+- Promptfoo ist kostenlos, Braintrust Pro kostet 249 $/Monat. 7 Prompt-Engineering-Tools nach Einsatzzweck verglichen – und was sich bei Vellum geändert hat.
+- **Prompt-Engineering-Tools lösen unterschiedliche Engpässe: PromptQuorum für Multi-Modell-Dispatch, Braintrust und Confident AI für Evaluierung, Promptfoo für Tests, PromptHub für Versionierung und LangSmith für Tracing. Vellum, oft für Production genannt, bewirbt inzwischen einen persönlichen KI-As
+- 2026-12-11 — Produktstatus auf Anbieterseiten geprüft; Angaben zu Vellum, LangSmith, Braintrust und Compliance korrigiert
+- Vellum: Was sich geändert hat
+- **Confident AI** — über 50 integrierte Evaluationsmetriken und Red Teaming; eine Braintrust-Alternative; 200 $/Monat Starter
+- **Vellum** — früher als LLM-Entwicklungsplattform vermarktet; die Website bewirbt jetzt einen persönlichen KI-Assistenten, also vorab den Support klären
+- **Promptfoo** — Open-Source-Testing für CI/CD; YAML-Konfiguration, Integration mit GitHub Actions; kostenlose Community-Edition
+- **LangSmith** — Tracing, Evaluierung und versionierte Prompts von LangChain; funktioniert auch mit anderen Frameworks; Developer kostenlos / Plus 39 $/Seat/Monat
+- **Vellum:** Website bewirbt jetzt einen persönlichen KI-Assistenten; Plattform-Support vor dem Einsatz prüfen
+- **LangSmith:** Tracing, Evaluierung und Prompt-Versionen, eng mit LangChain integriert — kostenloser Einstieg, bezahlte Tarife
+- 5 Prompt-Engineering-Engpässe und passende Tools. Die Grafik ist älter als Vellums Kurswechsel: Für Deployment und Monitoring prüfen Sie LangSmith oder Braintrust.
+- **PromptQuorum konzentriert sich auf einen Schritt: denselben Prompt an viele Modelle senden und die Antworten nebeneinander vergleichen.** Bevor Sie Evaluierungs- oder Testing-Tools einführen, entscheiden Sie, welches Modell (GPT, Claude, Gemini, Llama usw.) für Ihren Anwendungsfall am besten passt
+- **Braintrust ist eine Plattform für Evaluierung und Observability und hat im Februar 2026 eine [Series B über 80 Mio. USD](https://www.braintrust.dev/blog/announcing-series-b) bekanntgegeben.** Neben dem Eval-Loop (LLM-Richter, Human-Feedback, Datensatz-Management) bietet sie Production-Tracing (Spa
+- Preise: Starter kostenlos (1 GB verarbeitete Daten, 10.000 Scores, unbegrenzte Nutzer); Pro 249 $/Monat; Enterprise auf Anfrage
+- Ist Vellum noch ein Prompt-Engineering-Tool? Was sich 2026 geändert hat
+- **Die Vellum-Website bewirbt keine Prompt-Engineering-Plattform mehr, sondern einen persönlichen KI-Assistenten.** Das Unternehmen hat angekündigt, die gehostete Assistenten-Plattform einzustellen; Datenexporte enden am 13. Dezember 2026 ([Abschaltungshinweis](https://www.vellum.ai/vellum-assistant-
+- Dokumentierte Entwicklerfunktionen: Prompt-Versionierung, Workflows, Evaluierungen, Deployments
+- Bestandskunden: Prompts und Testdaten exportieren und eine Alternative einplanen
+- Alternativen für dieselbe Aufgabe: LangSmith (Prompt-Umgebungen, Tracing) oder Braintrust (Prompt-Versionen, Evals)
+- Preise: Auf vellum.ai ist kein Prompt-Engineering-Tarif gelistet; die Preisseite betrifft den persönlichen Assistenten
+- Seit der im März 2026 angekündigten Übernahme Teil von OpenAI; laut Projekt weiterhin Open Source unter MIT-Lizenz
+- **LangSmith von LangChain deckt Tracing, Evaluierung und versionierte Prompts ab.** Es protokolliert jeden Schritt einer Chain (Retrieval, Transformation, LLM-Aufruf, Parsing) und hilft beim Debuggen. Es ist eng mit LangChain integriert und funktioniert auch mit anderen Frameworks und Modellanbieter
+- **Confident AI (basierend auf dem Open-Source-Framework DeepEval) ist eine Alternative zu Braintrust für automatisierte Evaluierung.** Während Braintrust auf Human-in-the-Loop-Feedback und Datensätze setzt, betont Confident AI vorgefertigte Metriken: Der Anbieter nennt 50+ forschungsbasierte Metrike
+- **Diese Vergleichstabelle zeigt, wie die sieben Tools auf Dimensionen wie Speed, Evaluierungs-Fähigkeiten, Versionierung, Produktions-Monitoring, Preis unterscheiden. Die Bewertungen sind eine redaktionelle Einschätzung auf Basis der Anbieterdokumentation, keine Testergebnisse.**
+- Vergleich der Tools. Die Grafik ist älter als Vellums Kurswechsel: Vellum listet derzeit keinen Prompt-Engineering-Tarif.
+- **Wachstum (3–10 Entwickler):** Ergänzen Sie LangSmith oder Braintrust für Tracing, wenn Ihr Prompt in Production geht.
+- **Production mit LangChain:** Braintrust oder Confident AI + LangSmith + PromptHub. LangSmith ist eng mit LangChain integriert.
+- **Enterprise:** PromptHub (Governance) + Braintrust oder Confident AI (Qualität) + LangSmith (Tracing). PromptQuorum für Modelltests vor der Evaluierung.
+- Tool-Stack-Empfehlungen nach Teamtyp. Die Grafik ist älter als Vellums Kurswechsel: Wo Vellum steht, prüfen Sie LangSmith oder Braintrust.
+- **Versionierung früh hinzufügen.** Behandeln Sie jeden Prompt wie Code: Review, Merge, Rollback. Mit PromptHub oder Git.
+- **Production-Monitoring zum Schluss.** LangSmith oder Braintrust. Erst wenn Sie wissen, was zu überwachen ist.
+- Versionierung mit PromptHub oder Git ab Tag 1 hinzufügen. Behandeln Sie jede Prompt-Änderung wie einen Code-Commit: Review vor Merge.
+- Prompt-spezifische Tools wie LangSmith oder Braintrust nutzen. Sie erfassen Prompt, Antwort und Kosten je Aufruf.
+- 4 häufige Fehler: überlappende Tools, fehlende CI/CD-Tests, späte Versionierung, nur generische Observability. Wo die Grafik Vellum zeigt, prüfen Sie LangSmith oder Braintrust.
+- **DSGVO Artikel 28:** Verarbeitet ein SaaS-Tool für Sie personenbezogene Daten aus Prompts, ist in der Regel ein Auftragsverarbeitungsvertrag nötig. Fragen Sie jeden Anbieter danach. Dies ist keine Rechtsberatung.
+- **BSI IT-Grundschutz:** Wenn Ihre Organisation danach arbeitet, prüfen Sie je Tool Datenstandort, Verträge und Self-Hosting-Optionen. Lokale Modelle (Ollama, LM Studio) halten die Modellverarbeitung auf eigener Hardware; eine Konformität folgt daraus nicht automatisch.
+- **Datenschutz-Folgen:** Evaluierungs-Tools wie Braintrust speichern Evals und Datensätze. Enthalten diese personenbezogene Daten, braucht es nach DSGVO eine Rechtsgrundlage, etwa eine Einwilligung. Das wird oft übersehen.
+- Häufig verglichen werden 2026 Braintrust (Evaluierung), Confident AI (automatisierte LLM-Evaluierung), Promptfoo (Tests), PromptHub (Versionierung), LangSmith (Tracing) und PromptQuorum (Multi-Modell-Vergleich). Vellum steht oft auch auf solchen Listen, die Website bewirbt inzwischen aber einen pers
+- Promptfoo testet ob Prompts zu erwarteten Ausgaben passen — binäre Pass/Fail. Braintrust misst Output-Qualität auf Dimensionen wie Ton, Genauigkeit, Markeneinhaltung — mit LLM-Richtern oder Menschen. Promptfoo lässt sich kostenlos in CI/CD nutzen. Braintrust bietet nuanciertere Bewertungen; Pro kost
+- Mehrere ja. Promptfoo hat einen eingebauten Ollama-Provider; LM Studio und andere lokale Server lassen sich über die OpenAI-kompatiblen Provider-Einstellungen anbinden. Bei den anderen Tools prüfen Sie die Dokumentation zu eigenen, OpenAI-kompatiblen Endpunkten.
+- Ja. Typisches Setup: PromptQuorum (Modellvergleich) + Promptfoo (CI/CD-Tests) + PromptHub (Versionierung). Für Production-Tracing später LangSmith, für Evaluierung Braintrust, wenn Qualität kritisch ist.
+- Braintrust hat einen kostenlosen Starter-Tarif (1 GB verarbeitete Daten, 10.000 Scores, unbegrenzte Nutzer) und Pro für 249 $/Monat. Die Community-Edition von Promptfoo ist kostenlos und Open Source, Enterprise kostet extra. PromptHub ist für öffentliche Prompts kostenlos, Team kostet 20 $/Nutzer/Mo
+- Das hängt vom Bedarf ab. Promptfoo Community ist kostenlos und Open Source; Red Teaming ist auf 10.000 Probes pro Monat begrenzt. Braintrust Starter enthält 1 GB verarbeitete Daten, 10.000 Scores und unbegrenzte Nutzer. Confident AI bietet kostenlos 1 GB-Monat Trace-Spans und 5 Test-Runs/Woche für 2
+- Wechseln Sie zu Braintrust wenn Ihr Team jenseits von Pass/Fail-Tests Output-Qualität messsen muss — zum Beispiel Ton, Genauigkeit oder Markeneinhaltung. Promptfoo exzelliert in binären Korrektheits-Tests in CI/CD. Braintrust fügt Human-in-the-Loop-Scoring, LLM-Richter und einen akkumulierten Datens
+- Ja. Enthalten Ihre Prompts personenbezogene Daten, brauchen Sie eine Rechtsgrundlage, und mit Anbietern, die diese Daten in Ihrem Auftrag verarbeiten, in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Lokale Modelle (Ollama, LM Studio) halten die Modellverarbeitung auf eigener Hard
+- Das hängt von Ihren Anforderungen an den Datenstandort ab. Prüfen Sie je Anbieter, wo Daten verarbeitet werden, ob ein Auftragsverarbeitungsvertrag angeboten wird und ob Self-Hosting möglich ist (bei Braintrust, LangSmith und Confident AI laut Anbieter im Enterprise-Tarif). Promptfoo läuft lokal, se
+- Wie unterscheiden sich LangSmith und Vellum für LangChain-Teams?
+- LangSmith stammt von LangChain und bietet Tracing, Evaluierung und versionierte Prompts; für LangChain-Teams ist es die direktere Wahl. Vellum war eine eigene LLM-Entwicklungsplattform, die Website bewirbt inzwischen aber einen persönlichen KI-Assistenten. Eine aktuelle Vellum-Integration mit LangCh
+- [Vellum-Abschaltungshinweis](https://www.vellum.ai/vellum-assistant-platform-shutdown) — Ankündigung zur Assistenten-Plattform; [Entwickler-Changelog](https://docs.vellum.ai/changelog)
+- [PromptHub-Preise](https://www.prompthub.us/pricing) — Tarife der Versionierungsplattform
+- [LangSmith Dokumentation](https://docs.langchain.com/langsmith/home) — Offizielle Doku; Tarife auf der [LangChain-Preisseite](https://www.langchain.com/pricing)
+- [Confident AI Preise](https://www.confident-ai.com/pricing); [Braintrust Preise](https://www.braintrust.dev/pricing); [Promptfoo Preise](https://www.promptfoo.dev/pricing/)
+- Prompt-Engineering-Tools 2026 nach Aufgabe: Braintrust (Eval), Promptfoo (Tests), PromptHub (Versionierung), LangSmith (Tracing) und der Stand bei Vellum.
+- Häufig verglichen werden 2026 Braintrust (Evaluierung), Confident AI (automatisierte LLM-Evaluierung), Promptfoo (Tests), PromptHub (Versionierung), LangSmith (Tracing) und PromptQuorum (Multi-Modell-Vergleich). Vellum steht oft auch auf solchen Listen, die Website bewirbt inzwischen aber einen pers
+- Promptfoo testet ob Prompts zu erwarteten Ausgaben passen — binäre Pass/Fail. Braintrust misst Output-Qualität auf Dimensionen wie Ton, Genauigkeit, Markeneinhaltung — mit LLM-Richtern oder Menschen. Promptfoo lässt sich kostenlos in CI/CD nutzen. Braintrust bietet nuanciertere Bewertungen; Pro kost
+- Mehrere ja. Promptfoo hat einen eingebauten Ollama-Provider; LM Studio und andere lokale Server lassen sich über die OpenAI-kompatiblen Provider-Einstellungen anbinden. Bei den anderen Tools prüfen Sie die Dokumentation zu eigenen, OpenAI-kompatiblen Endpunkten.
+- Ja. Typisches Setup: PromptQuorum (Modellvergleich) + Promptfoo (CI/CD-Tests) + PromptHub (Versionierung). Für Production-Tracing später LangSmith, für Evaluierung Braintrust, wenn Qualität kritisch ist.
+- Braintrust hat einen kostenlosen Starter-Tarif (1 GB verarbeitete Daten, 10.000 Scores, unbegrenzte Nutzer) und Pro für 249 $/Monat. Die Community-Edition von Promptfoo ist kostenlos und Open Source, Enterprise kostet extra. PromptHub ist für öffentliche Prompts kostenlos, Team kostet 20 $/Nutzer/Mo
+- Das hängt vom Bedarf ab. Promptfoo Community ist kostenlos und Open Source; Red Teaming ist auf 10.000 Probes pro Monat begrenzt. Braintrust Starter enthält 1 GB verarbeitete Daten, 10.000 Scores und unbegrenzte Nutzer. Confident AI bietet kostenlos 1 GB-Monat Trace-Spans und 5 Test-Runs/Woche für 2
+- Wechseln Sie zu Braintrust wenn Ihr Team jenseits von Pass/Fail-Tests Output-Qualität messsen muss — zum Beispiel Ton, Genauigkeit oder Markeneinhaltung. Promptfoo exzelliert in binären Korrektheits-Tests in CI/CD. Braintrust fügt Human-in-the-Loop-Scoring, LLM-Richter und einen akkumulierten Datens
+- Ja. Enthalten Ihre Prompts personenbezogene Daten, brauchen Sie eine Rechtsgrundlage, und mit Anbietern, die diese Daten in Ihrem Auftrag verarbeiten, in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Lokale Modelle (Ollama, LM Studio) halten die Modellverarbeitung auf eigener Hard
+- Das hängt von Ihren Anforderungen an den Datenstandort ab. Prüfen Sie je Anbieter, wo Daten verarbeitet werden, ob ein Auftragsverarbeitungsvertrag angeboten wird und ob Self-Hosting möglich ist (bei Braintrust, LangSmith und Confident AI laut Anbieter im Enterprise-Tarif). Promptfoo läuft lokal, se
+- Wie unterscheiden sich LangSmith und Vellum für LangChain-Teams?
+- LangSmith stammt von LangChain und bietet Tracing, Evaluierung und versionierte Prompts; für LangChain-Teams ist es die direktere Wahl. Vellum war eine eigene LLM-Entwicklungsplattform, die Website bewirbt inzwischen aber einen persönlichen KI-Assistenten. Eine aktuelle Vellum-Integration mit LangCh
+- Behandeln Sie jeden Prompt wie Code: Review, Merge, Rollback. Mit PromptHub oder Git.
+- LangSmith oder Braintrust. Erst wenn Sie wissen, was zu überwachen ist.
+- Früher als LLM-Entwicklungsplattform vermarktet; die Website bewirbt jetzt einen persönlichen KI-Assistenten. Kein Prompt-Engineering-Tarif gelistet.
+- Promptfoo es gratis y Braintrust Pro cuesta $249/mes. Compara 7 herramientas de prompt engineering según el problema que resuelven y qué cambió en Vellum.
+- **Las herramientas de prompt engineering resuelven cuellos de botella distintos: PromptQuorum para despacho multi-modelo, Braintrust y Confident AI para evaluación, Promptfoo para testing, PromptHub para versionado y LangSmith para tracing. Vellum, que suele citarse para producción, ahora promociona
+- 2026-12-11 — estado de los productos revisado en las webs de los proveedores; corregidos datos de Vellum, LangSmith, Braintrust y cumplimiento
+- Herramientas de prompt engineering en 2026 por tarea: Braintrust (eval), Promptfoo (testing), PromptHub (versionado), LangSmith (tracing) y el estado de Vellum.
+- Las opciones más comparadas en 2026 son Braintrust (evaluación), Confident AI (evaluación automatizada), Promptfoo (testing open source en CI/CD), PromptHub (versionado), LangSmith (tracing y observabilidad) y PromptQuorum (comparación multi-modelo). Vellum suele aparecer también, pero su web ahora 
+- Braintrust es una opción sólida para evaluación, con scoring LLM-as-judge, feedback humano y gestión de datasets para construir ground truth. Permite definir evals, ejecutarlos automáticamente, puntuar con humanos y compilar un dataset reutilizable. Promptfoo es la alternativa gratuita para evaluaci
+- Sí, el versionado importa en cuanto más de una persona edita prompts. Sin él, el equipo no sabe qué versión se desplegó, no puede volver atrás tras una regresión ni ver quién cambió qué. PromptHub se centra en el versionado estilo Git, y Braintrust y LangSmith también guardan historiales de versione
+- Varias sí. Promptfoo tiene un proveedor Ollama integrado, y LM Studio u otros servidores locales se conectan mediante la configuración de proveedor compatible con OpenAI (indicando la URL base). En las demás, revisa la documentación sobre endpoints personalizados compatibles con OpenAI.
+- Sí. Una combinación habitual es Promptfoo para testing en CI/CD, Braintrust o Confident AI para campañas de evaluación y LangSmith para tracing en producción. Evita pagar funciones solapadas: Braintrust y Promptfoo cubren testing.
+- Braintrust tiene un plan Starter gratuito (1 GB de datos procesados, 10k puntuaciones, usuarios ilimitados) y Pro a $249/mes. La edición Community de Promptfoo es gratuita y open source, con planes Enterprise de pago. PromptHub es gratis para prompts públicos y Team cuesta $20/usuario/mes. LangSmith
+- Depende de lo que necesites. Promptfoo Community es gratuito y open source; el red teaming está limitado a 10k sondas al mes. Braintrust Starter incluye 1 GB de datos procesados, 10k puntuaciones y usuarios ilimitados. El plan gratuito de Confident AI incluye 1 GB-mes de spans y 5 test runs/semana p
+- Cambia a Braintrust cuando tu equipo necesite puntuar la calidad del output más allá de pass/fail — por ejemplo, tono, precisión factual o alineación con la marca. Promptfoo destaca en tests de corrección binaria en CI/CD. Braintrust añade scoring human-in-the-loop, jueces LLM y un dataset de ground
+- ¿Cómo se comparan LangSmith y Vellum para equipos que usan LangChain?
+- LangSmith es de LangChain y ofrece tracing, evaluación y prompts versionados, así que es la opción más directa para equipos LangChain. Vellum era una plataforma de desarrollo LLM aparte, pero su web ahora promociona un asistente personal de IA y no pudimos confirmar una integración actual de Vellum 
+- Antes se presentaba como plataforma de desarrollo LLM; la web ahora vende un asistente personal de IA. No lista ningún plan de prompt engineering.
+- CLI open source para testing de prompts en CI/CD con proveedor Ollama integrado. La edición Community es gratuita.
+- Tracing, evaluación y prompts versionados de LangChain. Developer $0/seat; Plus $39/seat/mes.
+- Cuando tus prompts lleguen a usuarios finales, añade tracing y monitorización (LangSmith o Braintrust) para vigilar latencia, coste y calidad.
+- **Confident AI** — 50+ métricas de eval integradas y red teaming; una alternativa a Braintrust; $200/mes Starter
+- **Vellum** — antes presentado como plataforma de desarrollo LLM; su web ahora vende un asistente personal de IA, así que confirma el soporte antes de depender de él
+- **Promptfoo** — testing CI/CD open source; configuración YAML, integración con GitHub Actions; edición Community gratuita
+- **LangSmith** — tracing, evaluación y prompts versionados de LangChain; también funciona con otros frameworks; Developer gratis / Plus $39/seat/mes
+- PromptQuorum: Despacho multi-modelo (compara GPT, Claude, Gemini y 25+ modelos lado a lado antes de evaluar, testear o desplegar)
+- Vellum: su web ahora promociona un asistente personal de IA; revisa el soporte antes de adoptarlo
+- 5 cuellos de botella y sus herramientas. El gráfico es anterior al cambio de Vellum: para despliegue y monitorización, revisa LangSmith o Braintrust.
+- **[PromptQuorum](/features) se centra en un paso: enviar un prompt a muchos modelos de IA a la vez y comparar las respuestas lado a lado.** Braintrust también tiene un playground para comparar modelos, pero está orientado a evaluación y observabilidad. Con PromptQuorum ves cómo responden GPT, Claude
+- **Braintrust es una plataforma de evaluación y observabilidad; en febrero de 2026 anunció una [Serie B de $80M](https://www.braintrust.dev/blog/announcing-series-b).** Cubre tracing en producción (spans, latencia, coste), jueces LLM y feedback humano, controles de calidad en CI/CD, prompts versionad
+- Precios: Starter gratis (1 GB de datos procesados, 10k puntuaciones, usuarios ilimitados); Pro $249/mes; Enterprise personalizado
+- ¿Vellum sigue siendo una herramienta de prompt engineering? Qué cambió en 2026
+- **La web de Vellum ya no promociona una plataforma de prompt engineering: vende un asistente personal de IA.** La empresa ha anunciado el cierre de su plataforma alojada de asistentes, y la exportación de datos termina el 13 de diciembre de 2026 ([aviso de cierre](https://www.vellum.ai/vellum-assist
+- Funciones documentadas para desarrolladores: versionado de prompts, workflows, evaluaciones, despliegues
+- Usuarios actuales: exporta tus prompts y datos de prueba y prevé una alternativa
+- Alternativas para la misma tarea: LangSmith (entornos de prompts, tracing) o Braintrust (versiones de prompts, evals)
+- Precios: vellum.ai no lista ningún plan de prompt engineering; su página de precios es del asistente personal
+- **Promptfoo es una opción gratuita y open source.** Herramienta CLI que ejecuta tests desde YAML, se integra con CI/CD e incluye red teaming (detección de jailbreak, toxicidad). Un buen punto de partida para testing sin coste.
+- Proveedor Ollama integrado; LM Studio y otros servidores locales se conectan con la configuración compatible con OpenAI
+- Parte de OpenAI desde la adquisición anunciada en marzo de 2026; el proyecto indica que sigue siendo open source con licencia MIT
+- **LangSmith, de LangChain, cubre tracing, evaluación y prompts versionados.** Registra prompts, llamadas a modelos y tokens en producción para depurar fallos y crear datasets de prueba. Se integra estrechamente con LangChain y también funciona con otros frameworks y proveedores.
+- Encaja bien con aplicaciones LangChain en producción
+- **Confident AI (construido sobre el framework open source DeepEval) es una alternativa a Braintrust para evaluación automatizada.** Mientras Braintrust se centra en el feedback humano y los datasets, Confident AI destaca las métricas preconstruidas: el proveedor lista 50+ métricas basadas en investi
+- **Este es el desglose de características de las siete herramientas.** Las valoraciones son un resumen editorial de la documentación de los proveedores, no resultados de pruebas.
+- **Todos los equipos — selección de modelo:** Empieza con PromptQuorum (gratis) para comparar GPT, Claude, Gemini y modelos locales antes de comprometerte con un stack.
+- **Desplegando en producción:** LangSmith o Braintrust (tracing/monitorización) + Promptfoo (testing CI/CD) + Braintrust o Confident AI (evals offline)
+- **Uso intensivo de LangChain:** LangSmith (la integración más estrecha con LangChain) + Promptfoo (tests unitarios) + Confident AI o Braintrust (evals offline)
+- **Enterprise (gobernanza importante):** PromptHub (historial y permisos) + Braintrust o Confident AI (gobernanza de eval) + LangSmith (tracing en producción)
+- Stacks recomendados por tipo de equipo. El gráfico es anterior al cambio de Vellum: donde aparece Vellum, considera LangSmith o Braintrust.
+- **Añade herramientas de producción al final:** Cuando publiques prompts para usuarios finales, añade tracing y monitorización (LangSmith o Braintrust).
+- Añade versionado desde el día 1 con PromptHub o Git. Trata cada cambio de prompt como un commit: revisión antes de merge.
+- Usa una herramienta orientada a prompts como LangSmith o Braintrust, que registran prompt, respuesta y coste de cada llamada.
+- 4 errores comunes: herramientas solapadas, saltarse el testing CI/CD, versionado tardío y depender solo de observabilidad genérica. Donde el gráfico muestra Vellum, considera LangSmith o Braintrust.
+- **Los requisitos de residencia de datos afectan qué herramientas son viables para equipos en la UE, sanidad, finanzas y sectores regulados.** Revísalos antes de seleccionar un plan de pago. Esto no es asesoramiento legal.
+- **Braintrust:** El proveedor indica cumplimiento SOC 2 Type II, un BAA de HIPAA en Enterprise y despliegue on-premises o alojado en Enterprise ([precios](https://www.braintrust.dev/pricing)).
+- **Vellum:** Su web ahora promociona otro producto; pregunta al proveedor por el tratamiento de datos y el soporte de cuentas existentes.
+- **Promptfoo:** Se ejecuta en tu equipo o infraestructura. Los prompts de prueba se envían igualmente al proveedor de modelos que configures.
+- **LangSmith:** Según su página de precios, los datos en la nube residen en EE.UU. o la UE; el despliegue self-hosted e híbrido es Enterprise.
+- **PromptQuorum:** Según su [política de privacidad](/es/privacy), prompts, claves API y respuestas se gestionan en tu navegador y se envían directamente a los proveedores de IA que elijas, por lo que se aplican sus condiciones.
+- Las opciones más comparadas en 2026 son Braintrust (evaluación), Confident AI (evaluación automatizada), Promptfoo (testing open source en CI/CD), PromptHub (versionado), LangSmith (tracing y observabilidad) y PromptQuorum (comparación multi-modelo). Vellum suele aparecer también, pero su web ahora 
+- Braintrust es una opción sólida para evaluación, con scoring LLM-as-judge, feedback humano y gestión de datasets para construir ground truth. Permite definir evals, ejecutarlos automáticamente, puntuar con humanos y compilar un dataset reutilizable. Promptfoo es la alternativa gratuita para evaluaci
+- Sí, el versionado importa en cuanto más de una persona edita prompts. Sin él, el equipo no sabe qué versión se desplegó, no puede volver atrás tras una regresión ni ver quién cambió qué. PromptHub se centra en el versionado estilo Git, y Braintrust y LangSmith también guardan historiales de versione
+- Varias sí. Promptfoo tiene un proveedor Ollama integrado, y LM Studio u otros servidores locales se conectan mediante la configuración de proveedor compatible con OpenAI (indicando la URL base). En las demás, revisa la documentación sobre endpoints personalizados compatibles con OpenAI.
+- Sí. Una combinación habitual es Promptfoo para testing en CI/CD, Braintrust o Confident AI para campañas de evaluación y LangSmith para tracing en producción. Evita pagar funciones solapadas: Braintrust y Promptfoo cubren testing.
+- Braintrust tiene un plan Starter gratuito (1 GB de datos procesados, 10k puntuaciones, usuarios ilimitados) y Pro a $249/mes. La edición Community de Promptfoo es gratuita y open source, con planes Enterprise de pago. PromptHub es gratis para prompts públicos y Team cuesta $20/usuario/mes. LangSmith
+- Depende de lo que necesites. Promptfoo Community es gratuito y open source; el red teaming está limitado a 10k sondas al mes. Braintrust Starter incluye 1 GB de datos procesados, 10k puntuaciones y usuarios ilimitados. El plan gratuito de Confident AI incluye 1 GB-mes de spans y 5 test runs/semana p
+- Cambia a Braintrust cuando tu equipo necesite puntuar la calidad del output más allá de pass/fail — por ejemplo, tono, precisión factual o alineación con la marca. Promptfoo destaca en tests de corrección binaria en CI/CD. Braintrust añade scoring human-in-the-loop, jueces LLM y un dataset de ground
+- ¿Cómo se comparan LangSmith y Vellum para equipos que usan LangChain?
+- LangSmith es de LangChain y ofrece tracing, evaluación y prompts versionados, así que es la opción más directa para equipos LangChain. Vellum era una plataforma de desarrollo LLM aparte, pero su web ahora promociona un asistente personal de IA y no pudimos confirmar una integración actual de Vellum 
+- [Aviso de cierre de Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — anuncio sobre su plataforma de asistentes; [registro de cambios](https://docs.vellum.ai/changelog)
+- [Precios de PromptHub](https://www.prompthub.us/pricing) — planes de la plataforma de versionado
+- [Documentación de LangSmith](https://docs.langchain.com/langsmith/home) — docs oficiales; planes en la [página de precios de LangChain](https://www.langchain.com/pricing)
+- [Precios de Confident AI](https://www.confident-ai.com/pricing); [Braintrust](https://www.braintrust.dev/pricing); [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Promptfoo مجاني وBraintrust Pro بسعر 249 دولارًا/شهر. قارن 7 أدوات لهندسة التعليمات حسب المشكلة التي تحلها، وما الذي تغيّر في Vellum.
+- **تعالج أدوات هندسة التعليمات اختناقات مختلفة: PromptQuorum للإرسال إلى عدة نماذج، وBraintrust وConfident AI للتقييم، وPromptfoo للاختبار، وPromptHub للإصدارات، وLangSmith للتتبع. أما Vellum الذي يُذكر كثيرًا للنشر في الإنتاج فيروّج الآن لمساعد شخصي بالذكاء الاصطناعي. يقارن هذا الدليل الأدوات حسب ال
+- 2026-12-11 — فُحصت حالة المنتجات على مواقع المزودين؛ وصُححت المعلومات عن Vellum وLangSmith وBraintrust والامتثال
+- أدوات هندسة التعليمات في 2026 حسب المهمة: Braintrust (تقييم)، Promptfoo (اختبار)، PromptHub (إصدارات)، LangSmith (تتبع)، مع وضع Vellum الحالي.
+- ما أبرز أدوات هندسة التعليمات في 2026؟
+- أكثر الخيارات مقارنةً في 2026 هي Braintrust للتقييم، وConfident AI للتقييم الآلي، وPromptfoo للاختبار مفتوح المصدر في CI/CD، وPromptHub للإصدارات، وLangSmith للتتبع والرصد، وPromptQuorum لمقارنة النماذج. يرد Vellum أيضًا في مثل هذه القوائم، لكن موقعه يروّج الآن لمساعد شخصي. تحتاج معظم الفرق إلى أدات
+- Braintrust خيار قوي للتقييم، مع قضاة LLM وملاحظات بشرية وإدارة مجموعات البيانات لبناء مرجع. يتيح تحديد التقييمات وتشغيلها تلقائيًا وتقييمها بشريًا وتجميعها في مجموعة قابلة لإعادة الاستخدام. Promptfoo هو البديل المجاني للتقييم القائم على الاختبارات في CI/CD.
+- نعم، تصبح إصدارات التعليمات مهمة بمجرد أن يحررها أكثر من شخص. بدونها لا يعرف الفريق أي نسخة نُشرت، ولا يستطيع التراجع بعد خلل، ولا معرفة من غيّر ماذا. يركز PromptHub على الإصدارات بأسلوب Git، ويحتفظ Braintrust وLangSmith أيضًا بسجل إصدارات.
+- عدة أدوات تدعمها. يتضمن Promptfoo مزوّد Ollama مدمجًا، ويمكن ربط LM Studio أو خوادم محلية أخرى عبر إعدادات المزوّد المتوافق مع OpenAI (بتحديد عنوان URL الأساسي). للأدوات الأخرى راجع وثائق نقاط النهاية المخصصة المتوافقة مع OpenAI.
+- نعم. من التركيبات الشائعة Promptfoo لاختبار CI/CD، وBraintrust أو Confident AI لحملات التقييم، وLangSmith للتتبع في الإنتاج. تجنب الدفع مقابل ميزات متداخلة: كل من Braintrust وPromptfoo يغطي الاختبار.
+- لدى Braintrust خطة Starter مجانية (1 GB من البيانات المعالجة، 10 آلاف درجة، مستخدمون غير محدودين) وخطة Pro بسعر 249 دولارًا/شهر. نسخة Community من Promptfoo مجانية ومفتوحة المصدر، مع خطط Enterprise مدفوعة. PromptHub مجاني للتعليمات العامة وخطة Team بسعر 20 دولارًا/مستخدم/شهر. LangSmith Developer بسع
+- يعتمد ذلك على حاجتك. Promptfoo Community مجاني ومفتوح المصدر، مع حد 10 آلاف محاولة اختبار اختراق شهريًا. تشمل Braintrust Starter‏ 1 GB من البيانات المعالجة و10 آلاف درجة ومستخدمين غير محدودين. تشمل خطة Confident AI المجانية 1 GB-شهر من spans و5 تشغيلات اختبار أسبوعيًا لمقعدين. LangSmith Developer بس
+- انتقل إلى Braintrust حين يحتاج فريقك تسجيل جودة المخرج بما يتجاوز pass/fail — على سبيل المثال، النبرة أو الدقة الواقعية أو التوافق مع العلامة التجارية. Promptfoo يتفوق في اختبارات الصحة الثنائية في CI/CD. Braintrust يضيف تسجيل human-in-the-loop وقضاة LLM ومجموعة بيانات ground truth تتحسن بمرور الوقت
+- كيف يقارن LangSmith وVellum للفرق التي تستخدم LangChain؟
+- LangSmith من تطوير LangChain ويوفر التتبع والتقييم وإصدارات التعليمات، لذا فهو الخيار الأكثر مباشرة لفرق LangChain. كان Vellum منصة منفصلة لتطوير تطبيقات LLM، لكن موقعه يروّج الآن لمساعد شخصي، ولم نتمكن من تأكيد وجود تكامل حالي بين Vellum وLangChain.
+- كان يُسوَّق كمنصة لتطوير LLM؛ ويبيع موقعه الآن مساعدًا شخصيًا بالذكاء الاصطناعي. لا خطة مدرجة لهندسة التعليمات.
+- أداة CLI مفتوحة المصدر لاختبار التعليمات في CI/CD مع مزوّد Ollama مدمج. نسخة Community مجانية.
+- التتبع والتقييم وإصدارات التعليمات من LangChain. Developer بـ 0 دولار/مقعد؛ Plus بـ 39 دولارًا/مقعد/شهر.
+- عندما تصل تعليماتك إلى المستخدمين، أضف التتبع والرصد (LangSmith أو Braintrust) لمتابعة زمن الاستجابة والتكلفة والجودة.
+- **Confident AI** — 50+ مقياس تقييم مدمج وred teaming؛ بديل لـ Braintrust؛ 200 دولار/شهر Starter
+- **Vellum** — كان يُسوَّق كمنصة لتطوير LLM؛ ويبيع موقعه الآن مساعدًا شخصيًا، لذا تأكد من الدعم قبل الاعتماد عليه
+- **Promptfoo** — اختبار CI/CD مفتوح المصدر؛ تكوين YAML وتكامل مع GitHub Actions؛ نسخة Community مجانية
+- **LangSmith** — التتبع والتقييم وإصدارات التعليمات من LangChain؛ ويعمل مع أطر أخرى؛ Developer مجاني / Plus بـ 39 دولارًا/مقعد/شهر
+- PromptQuorum: إرسال متعدد النماذج (قارن GPT وClaude وGemini وأكثر من 25 نموذجًا جنبًا إلى جنب قبل التقييم والاختبار والنشر)
+- Vellum: يروّج موقعه الآن لمساعد شخصي؛ تحقق من دعم المنصة قبل اعتمادها
+- 5 اختناقات والأدوات المناسبة لها. الرسم أقدم من تغيّر Vellum: للنشر والرصد راجع LangSmith أو Braintrust.
+- **يركز [PromptQuorum](/features) على خطوة واحدة: إرسال تعليمة إلى عدة نماذج في آن واحد ومقارنة الإجابات جنبًا إلى جنب.** لدى Braintrust أيضًا ساحة تجريب لمقارنة النماذج، لكنه موجه للتقييم والرصد. يتيح لك PromptQuorum رؤية إجابات GPT وClaude وGemini والنماذج المحلية عبر Ollama قبل الالتزام بنموذج أو 
+- **Braintrust منصة للتقييم والرصد، وأعلنت في فبراير 2026 عن [جولة Series B بقيمة 80 مليون دولار](https://www.braintrust.dev/blog/announcing-series-b).** تغطي التتبع في الإنتاج (spans وزمن الاستجابة والتكلفة) وقضاة LLM والملاحظات البشرية وبوابات الجودة في CI/CD وإصدارات التعليمات وساحة لمقارنة النماذج
+- الأسعار: Starter مجانية (1 GB من البيانات المعالجة، 10 آلاف درجة، مستخدمون غير محدودين)؛ Pro بـ 249 دولارًا/شهر؛ Enterprise حسب الطلب
+- هل لا يزال Vellum أداة لهندسة التعليمات؟ ما الذي تغيّر في 2026
+- **لم يعد موقع Vellum يروّج لمنصة لهندسة التعليمات، بل يبيع مساعدًا شخصيًا بالذكاء الاصطناعي.** أعلنت الشركة إيقاف منصتها المستضافة للمساعدين، وينتهي تصدير البيانات في 13 ديسمبر 2026 ([إشعار الإيقاف](https://www.vellum.ai/vellum-assistant-platform-shutdown)). يخص الإشعار المساعد. أما وثائق المطورين ا
+- ميزات المطورين الموثقة: إصدارات التعليمات وسير العمل والتقييمات والنشر
+- المستخدمون الحاليون: صدِّروا تعليماتكم وبيانات الاختبار وخططوا لبديل
+- بدائل للمهمة نفسها: LangSmith (بيئات التعليمات والتتبع) أو Braintrust (إصدارات التعليمات والتقييمات)
+- الأسعار: لا يدرج vellum.ai أي خطة لهندسة التعليمات؛ صفحة الأسعار تخص المساعد الشخصي
+- **Promptfoo خيار مجاني ومفتوح المصدر.** أداة CLI تشغّل الاختبارات من ملف YAML وتتكامل مع CI/CD وتشمل اختبار الاختراق (كشف jailbreak والسمية). نقطة بداية جيدة للاختبار دون تكلفة.
+- مزوّد Ollama مدمج؛ ويتصل LM Studio وغيره من الخوادم المحلية عبر الإعدادات المتوافقة مع OpenAI
+- جزء من OpenAI منذ الاستحواذ المعلن في مارس 2026؛ ويذكر المشروع أنه لا يزال مفتوح المصدر برخصة MIT
+- **يغطي LangSmith من LangChain التتبع والتقييم وإصدارات التعليمات.** يسجل التعليمات واستدعاءات النماذج وعدد الرموز في الإنتاج لتصحيح الأخطاء وبناء بيانات الاختبار. يتكامل بقوة مع LangChain ويعمل أيضًا مع أطر ومزودين آخرين.
+- مناسب جدًا لتطبيقات LangChain في الإنتاج
+- **Confident AI (المبني على إطار DeepEval مفتوح المصدر) بديل لـ Braintrust للتقييم الآلي.** بينما يركز Braintrust على الملاحظات البشرية ومجموعات البيانات، يركز Confident AI على المقاييس الجاهزة: يذكر المزود أكثر من 50 مقياسًا مبنيًا على الأبحاث (مثل الملاءمة والهلوسة والسمية وG-Eval). سعر التتبع الإض
+- **هذا تفصيل ميزات الأدوات السبع.** التقييمات ملخص تحريري لوثائق المزودين وليست نتائج اختبارات.
+- **جميع الفرق — اختيار النموذج:** ابدأ بـ PromptQuorum (مجاني) لمقارنة GPT وClaude وGemini والنماذج المحلية قبل الالتزام بمجموعة أدوات.
+- **النشر في الإنتاج:** LangSmith أو Braintrust (تتبع/رصد) + Promptfoo (اختبار CI/CD) + Braintrust أو Confident AI (تقييمات غير متصلة)
+- **الاستخدام المكثف لـ LangChain:** LangSmith (أوثق تكامل مع LangChain) + Promptfoo (اختبارات الوحدة) + Confident AI أو Braintrust (تقييمات غير متصلة)
+- **المؤسسات (الحوكمة مهمة):** PromptHub (السجل والصلاحيات) + Braintrust أو Confident AI (حوكمة التقييم) + LangSmith (تتبع الإنتاج)
+- توصيات حسب نوع الفريق. الرسم أقدم من تغيّر Vellum: حيث يظهر Vellum فكّر في LangSmith أو Braintrust.
+- **أضف أدوات الإنتاج أخيرًا:** عند نشر التعليمات للمستخدمين، أضف التتبع والرصد (LangSmith أو Braintrust).
+- أضف الإصدارات من اليوم الأول عبر PromptHub أو Git. عامل كل تغيير كـ commit: مراجعة قبل الدمج.
+- استخدم أداة مخصصة للتعليمات مثل LangSmith أو Braintrust، فهي تسجل التعليمة والإجابة والتكلفة لكل استدعاء.
+- 4 أخطاء شائعة: أدوات متداخلة، تخطي اختبار CI/CD، تأخير الإصدارات، والاكتفاء برصد عام. حيث يظهر Vellum في الرسم، فكّر في LangSmith أو Braintrust.
+- **متطلبات إقامة البيانات تؤثر على أي الأدوات قابلة للتطبيق للفرق في الاتحاد الأوروبي والرعاية الصحية والمالية والقطاعات المنظَّمة.** راجعها قبل اختيار خطة مدفوعة. هذا ليس استشارة قانونية.
+- **Braintrust:** يذكر المزود الامتثال لـ SOC 2 Type II، واتفاقية BAA لـ HIPAA في خطة Enterprise، ونشرًا محليًا أو مستضافًا في Enterprise ([الأسعار](https://www.braintrust.dev/pricing)).
+- **Vellum:** يروّج موقعه الآن لمنتج مختلف؛ اسأل المزود عن معالجة البيانات ودعم الحسابات الحالية.
+- **Promptfoo:** يعمل على جهازك أو بنيتك التحتية، لكن تعليمات الاختبار تُرسل إلى مزود النموذج الذي تضبطه.
+- **LangSmith:** وفق صفحة الأسعار، تُحفظ بيانات السحابة في الولايات المتحدة أو الاتحاد الأوروبي؛ والاستضافة الذاتية والهجينة ضمن Enterprise.
+- **PromptQuorum:** وفق [سياسة الخصوصية](/ar/privacy)، تُعالج التعليمات ومفاتيح API والإجابات في متصفحك وتُرسل مباشرة إلى مزودي الذكاء الاصطناعي الذين تختارهم، فتنطبق شروطهم.
+- ما أبرز أدوات هندسة التعليمات في 2026؟
+- أكثر الخيارات مقارنةً في 2026 هي Braintrust للتقييم، وConfident AI للتقييم الآلي، وPromptfoo للاختبار مفتوح المصدر في CI/CD، وPromptHub للإصدارات، وLangSmith للتتبع والرصد، وPromptQuorum لمقارنة النماذج. يرد Vellum أيضًا في مثل هذه القوائم، لكن موقعه يروّج الآن لمساعد شخصي. تحتاج معظم الفرق إلى أدات
+- Braintrust خيار قوي للتقييم، مع قضاة LLM وملاحظات بشرية وإدارة مجموعات البيانات لبناء مرجع. يتيح تحديد التقييمات وتشغيلها تلقائيًا وتقييمها بشريًا وتجميعها في مجموعة قابلة لإعادة الاستخدام. Promptfoo هو البديل المجاني للتقييم القائم على الاختبارات في CI/CD.
+- نعم، تصبح إصدارات التعليمات مهمة بمجرد أن يحررها أكثر من شخص. بدونها لا يعرف الفريق أي نسخة نُشرت، ولا يستطيع التراجع بعد خلل، ولا معرفة من غيّر ماذا. يركز PromptHub على الإصدارات بأسلوب Git، ويحتفظ Braintrust وLangSmith أيضًا بسجل إصدارات.
+- عدة أدوات تدعمها. يتضمن Promptfoo مزوّد Ollama مدمجًا، ويمكن ربط LM Studio أو خوادم محلية أخرى عبر إعدادات المزوّد المتوافق مع OpenAI (بتحديد عنوان URL الأساسي). للأدوات الأخرى راجع وثائق نقاط النهاية المخصصة المتوافقة مع OpenAI.
+- نعم. من التركيبات الشائعة Promptfoo لاختبار CI/CD، وBraintrust أو Confident AI لحملات التقييم، وLangSmith للتتبع في الإنتاج. تجنب الدفع مقابل ميزات متداخلة: كل من Braintrust وPromptfoo يغطي الاختبار.
+- لدى Braintrust خطة Starter مجانية (1 GB من البيانات المعالجة، 10 آلاف درجة، مستخدمون غير محدودين) وخطة Pro بسعر 249 دولارًا/شهر. نسخة Community من Promptfoo مجانية ومفتوحة المصدر، مع خطط Enterprise مدفوعة. PromptHub مجاني للتعليمات العامة وخطة Team بسعر 20 دولارًا/مستخدم/شهر. LangSmith Developer بسع
+- يعتمد ذلك على حاجتك. Promptfoo Community مجاني ومفتوح المصدر، مع حد 10 آلاف محاولة اختبار اختراق شهريًا. تشمل Braintrust Starter‏ 1 GB من البيانات المعالجة و10 آلاف درجة ومستخدمين غير محدودين. تشمل خطة Confident AI المجانية 1 GB-شهر من spans و5 تشغيلات اختبار أسبوعيًا لمقعدين. LangSmith Developer بس
+- انتقل إلى Braintrust حين يحتاج فريقك تسجيل جودة المخرج بما يتجاوز pass/fail — على سبيل المثال، النبرة أو الدقة الواقعية أو التوافق مع العلامة التجارية. Promptfoo يتفوق في اختبارات الصحة الثنائية في CI/CD. Braintrust يضيف تسجيل human-in-the-loop وقضاة LLM ومجموعة بيانات ground truth تتحسن بمرور الوقت
+- كيف يقارن LangSmith وVellum للفرق التي تستخدم LangChain؟
+- LangSmith من تطوير LangChain ويوفر التتبع والتقييم وإصدارات التعليمات، لذا فهو الخيار الأكثر مباشرة لفرق LangChain. كان Vellum منصة منفصلة لتطوير تطبيقات LLM، لكن موقعه يروّج الآن لمساعد شخصي، ولم نتمكن من تأكيد وجود تكامل حالي بين Vellum وLangChain.
+- [إشعار إيقاف Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — إعلان بشأن منصة المساعدين؛ [سجل التغييرات](https://docs.vellum.ai/changelog)
+- [أسعار PromptHub](https://www.prompthub.us/pricing) — خطط منصة الإصدارات
+- [وثائق LangSmith](https://docs.langchain.com/langsmith/home) — الوثائق الرسمية؛ الخطط في [صفحة أسعار LangChain](https://www.langchain.com/pricing)
+- [أسعار Confident AI](https://www.confident-ai.com/pricing)؛ [Braintrust](https://www.braintrust.dev/pricing)؛ [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Promptfoo é gratuito e o Braintrust Pro custa $249/mês. Compare 7 ferramentas de prompt engineering pelo problema que resolvem e veja o que mudou na Vellum.
+- **As ferramentas de prompt engineering resolvem gargalos diferentes: PromptQuorum para despacho multi-modelo, Braintrust e Confident AI para avaliação, Promptfoo para testes, PromptHub para versionamento e LangSmith para tracing. A Vellum, muito citada para produção, agora divulga um assistente pess
+- 2026-12-11 — status dos produtos verificado nos sites dos fornecedores; dados sobre Vellum, LangSmith, Braintrust e conformidade corrigidos
+- Ferramentas de prompt engineering em 2026 por tarefa: Braintrust (avaliação), Promptfoo (testes), PromptHub (versionamento), LangSmith (tracing) e a situação da Vellum.
+- As opções mais comparadas em 2026 são Braintrust (avaliação), Confident AI (avaliação automatizada), Promptfoo (testes open source em CI/CD), PromptHub (versionamento), LangSmith (tracing e observabilidade) e PromptQuorum (comparação multi-modelo). A Vellum também costuma aparecer, mas o site dela a
+- O Braintrust é uma opção sólida para avaliação, com scoring LLM-as-judge, feedback humano e gerenciamento de datasets para construir ground truth. Permite definir avaliações, executá-las automaticamente, pontuar com humanos e compilar um dataset reutilizável. O Promptfoo é a alternativa gratuita par
+- Sim, o versionamento importa assim que mais de uma pessoa edita prompts. Sem ele, a equipe não sabe qual versão foi implantada, não consegue voltar atrás após uma regressão nem ver quem mudou o quê. O PromptHub é focado em versionamento estilo Git, e Braintrust e LangSmith também mantêm histórico de
+- Várias sim. O Promptfoo tem um provedor Ollama integrado, e o LM Studio ou outros servidores locais se conectam pela configuração de provedor compatível com OpenAI (informando a URL base). Nas demais, consulte a documentação sobre endpoints personalizados compatíveis com OpenAI.
+- Sim. Uma combinação comum é Promptfoo para testes em CI/CD, Braintrust ou Confident AI para campanhas de avaliação e LangSmith para tracing em produção. Evite pagar por recursos sobrepostos: Braintrust e Promptfoo cobrem testes.
+- O Braintrust tem um plano Starter gratuito (1 GB de dados processados, 10k pontuações, usuários ilimitados) e Pro a $249/mês. A edição Community do Promptfoo é gratuita e open source, com planos Enterprise pagos. O PromptHub é gratuito para prompts públicos e o Team custa $20/usuário/mês. O LangSmit
+- Depende do que você precisa. O Promptfoo Community é gratuito e open source; o red teaming é limitado a 10k sondas por mês. O Braintrust Starter inclui 1 GB de dados processados, 10k pontuações e usuários ilimitados. O plano gratuito da Confident AI inclui 1 GB-mês de spans e 5 test runs/semana para
+- Mude para Braintrust quando sua equipe precisar pontuar a qualidade da saída além de pass/fail — por exemplo, tom, precisão factual ou alinhamento com a marca. Promptfoo se destaca em testes de correção binária em CI/CD. Braintrust adiciona scoring human-in-the-loop, juízes LLM e um dataset de groun
+- Como LangSmith e Vellum se comparam para equipes que usam LangChain?
+- O LangSmith é da LangChain e oferece tracing, avaliação e prompts versionados, por isso é a escolha mais direta para equipes LangChain. A Vellum era uma plataforma de desenvolvimento LLM separada, mas o site agora divulga um assistente pessoal de IA, e não conseguimos confirmar uma integração atual 
+- Antes divulgada como plataforma de desenvolvimento LLM; o site agora vende um assistente pessoal de IA. Nenhum plano de prompt engineering listado.
+- CLI open source para testes de prompts em CI/CD com provedor Ollama integrado. A edição Community é gratuita.
+- Tracing, avaliação e prompts versionados da LangChain. Developer $0/seat; Plus $39/seat/mês.
+- Quando os prompts chegarem aos usuários finais, adicione tracing e monitoramento (LangSmith ou Braintrust) para acompanhar latência, custo e qualidade.
+- **Confident AI** — 50+ métricas de avaliação integradas e red teaming; uma alternativa ao Braintrust; $200/mês Starter
+- **Vellum** — antes divulgada como plataforma de desenvolvimento LLM; o site agora vende um assistente pessoal de IA, então confirme o suporte antes de depender dela
+- **Promptfoo** — testes CI/CD open source; configuração YAML, integração com GitHub Actions; edição Community gratuita
+- **LangSmith** — tracing, avaliação e prompts versionados da LangChain; também funciona com outros frameworks; Developer gratuito / Plus $39/seat/mês
+- PromptQuorum: Despacho multi-modelo (compare GPT, Claude, Gemini e 25+ modelos lado a lado antes de avaliar, testar ou implantar)
+- Vellum: o site agora divulga um assistente pessoal de IA; verifique o suporte antes de adotar
+- 5 gargalos e suas ferramentas. O gráfico é anterior à mudança da Vellum: para implantação e monitoramento, veja LangSmith ou Braintrust.
+- **O [PromptQuorum](/features) se concentra em uma etapa: enviar um prompt a vários modelos de IA ao mesmo tempo e comparar as respostas lado a lado.** O Braintrust também tem um playground para comparar modelos, mas é voltado a avaliação e observabilidade. Com o PromptQuorum você vê como GPT, Claude
+- **O Braintrust é uma plataforma de avaliação e observabilidade; em fevereiro de 2026 anunciou uma [Série B de $80M](https://www.braintrust.dev/blog/announcing-series-b).** Cobre tracing em produção (spans, latência, custo), juízes LLM e feedback humano, controles de qualidade em CI/CD, prompts versi
+- Preços: Starter gratuito (1 GB de dados processados, 10k pontuações, usuários ilimitados); Pro $249/mês; Enterprise personalizado
+- A Vellum ainda é uma ferramenta de prompt engineering? O que mudou em 2026
+- **O site da Vellum não divulga mais uma plataforma de prompt engineering: ele vende um assistente pessoal de IA.** A empresa anunciou o encerramento da sua plataforma hospedada de assistentes, e a exportação de dados termina em 13 de dezembro de 2026 ([aviso de encerramento](https://www.vellum.ai/ve
+- Recursos documentados para desenvolvedores: versionamento de prompts, workflows, avaliações, implantações
+- Usuários atuais: exporte seus prompts e dados de teste e planeje uma alternativa
+- Alternativas para a mesma tarefa: LangSmith (ambientes de prompts, tracing) ou Braintrust (versões de prompts, avaliações)
+- Preços: vellum.ai não lista nenhum plano de prompt engineering; a página de preços é do assistente pessoal
+- **O Promptfoo é uma opção gratuita e open source.** Ferramenta CLI que executa testes a partir de YAML, integra com CI/CD e inclui red teaming (detecção de jailbreak, toxicidade). Um bom começo para testar sem custo.
+- Provedor Ollama integrado; LM Studio e outros servidores locais se conectam pela configuração compatível com OpenAI
+- Parte da OpenAI desde a aquisição anunciada em março de 2026; o projeto informa que continua open source sob licença MIT
+- **O LangSmith, da LangChain, cobre tracing, avaliação e prompts versionados.** Registra prompts, chamadas a modelos e tokens em produção para depurar falhas e criar datasets de teste. Integra-se de perto com LangChain e também funciona com outros frameworks e provedores.
+- Boa opção para aplicações LangChain em produção
+- **A Confident AI (construída sobre o framework open source DeepEval) é uma alternativa ao Braintrust para avaliação automatizada.** Enquanto o Braintrust foca em feedback humano e datasets, a Confident AI destaca métricas prontas: o fornecedor lista 50+ métricas baseadas em pesquisa (relevância, alu
+- **Este é o detalhamento de recursos das sete ferramentas.** As notas são um resumo editorial da documentação dos fornecedores, não resultados de testes.
+- **Todas as equipes — seleção de modelo:** Comece com o PromptQuorum (gratuito) para comparar GPT, Claude, Gemini e modelos locais antes de se comprometer com um stack.
+- **Implantando em produção:** LangSmith ou Braintrust (tracing/monitoramento) + Promptfoo (testes CI/CD) + Braintrust ou Confident AI (avaliações offline)
+- **Uso intensivo de LangChain:** LangSmith (integração mais próxima com LangChain) + Promptfoo (testes unitários) + Confident AI ou Braintrust (avaliações offline)
+- **Enterprise (governança importante):** PromptHub (histórico e permissões) + Braintrust ou Confident AI (governança de avaliação) + LangSmith (tracing em produção)
+- Stacks recomendados por tipo de equipe. O gráfico é anterior à mudança da Vellum: onde aparece Vellum, considere LangSmith ou Braintrust.
+- **Adicione ferramentas de produção por último:** Quando publicar prompts para usuários finais, adicione tracing e monitoramento (LangSmith ou Braintrust).
+- Adicione versionamento desde o dia 1 com PromptHub ou Git. Trate cada mudança de prompt como um commit: revisão antes do merge.
+- Use uma ferramenta voltada a prompts como LangSmith ou Braintrust, que registram prompt, resposta e custo de cada chamada.
+- 4 erros comuns: ferramentas sobrepostas, pular testes CI/CD, versionamento tardio e depender só de observabilidade genérica. Onde o gráfico mostra Vellum, considere LangSmith ou Braintrust.
+- **Os requisitos de residência de dados afetam quais ferramentas são viáveis para equipes no Brasil, UE, saúde, finanças e setores regulados.** Revise-os antes de selecionar um plano pago. Isto não é aconselhamento jurídico.
+- **Braintrust:** O fornecedor informa conformidade SOC 2 Type II, um BAA de HIPAA no Enterprise e implantação on-premises ou hospedada no Enterprise ([preços](https://www.braintrust.dev/pricing)).
+- **Vellum:** O site agora divulga outro produto; pergunte ao fornecedor sobre tratamento de dados e suporte a contas existentes.
+- **Promptfoo:** Roda na sua máquina ou infraestrutura. Os prompts de teste ainda são enviados ao provedor de modelo que você configurar.
+- **LangSmith:** Segundo a página de preços, os dados na nuvem ficam nos EUA ou na UE; implantação self-hosted e híbrida são Enterprise.
+- **PromptQuorum:** Segundo a [política de privacidade](/pt/privacy), prompts, chaves de API e respostas são tratados no seu navegador e enviados diretamente aos provedores de IA que você escolher, valendo os termos deles.
+- As opções mais comparadas em 2026 são Braintrust (avaliação), Confident AI (avaliação automatizada), Promptfoo (testes open source em CI/CD), PromptHub (versionamento), LangSmith (tracing e observabilidade) e PromptQuorum (comparação multi-modelo). A Vellum também costuma aparecer, mas o site dela a
+- O Braintrust é uma opção sólida para avaliação, com scoring LLM-as-judge, feedback humano e gerenciamento de datasets para construir ground truth. Permite definir avaliações, executá-las automaticamente, pontuar com humanos e compilar um dataset reutilizável. O Promptfoo é a alternativa gratuita par
+- Sim, o versionamento importa assim que mais de uma pessoa edita prompts. Sem ele, a equipe não sabe qual versão foi implantada, não consegue voltar atrás após uma regressão nem ver quem mudou o quê. O PromptHub é focado em versionamento estilo Git, e Braintrust e LangSmith também mantêm histórico de
+- Várias sim. O Promptfoo tem um provedor Ollama integrado, e o LM Studio ou outros servidores locais se conectam pela configuração de provedor compatível com OpenAI (informando a URL base). Nas demais, consulte a documentação sobre endpoints personalizados compatíveis com OpenAI.
+- Sim. Uma combinação comum é Promptfoo para testes em CI/CD, Braintrust ou Confident AI para campanhas de avaliação e LangSmith para tracing em produção. Evite pagar por recursos sobrepostos: Braintrust e Promptfoo cobrem testes.
+- O Braintrust tem um plano Starter gratuito (1 GB de dados processados, 10k pontuações, usuários ilimitados) e Pro a $249/mês. A edição Community do Promptfoo é gratuita e open source, com planos Enterprise pagos. O PromptHub é gratuito para prompts públicos e o Team custa $20/usuário/mês. O LangSmit
+- Depende do que você precisa. O Promptfoo Community é gratuito e open source; o red teaming é limitado a 10k sondas por mês. O Braintrust Starter inclui 1 GB de dados processados, 10k pontuações e usuários ilimitados. O plano gratuito da Confident AI inclui 1 GB-mês de spans e 5 test runs/semana para
+- Mude para Braintrust quando sua equipe precisar pontuar a qualidade da saída além de pass/fail — por exemplo, tom, precisão factual ou alinhamento com a marca. Promptfoo se destaca em testes de correção binária em CI/CD. Braintrust adiciona scoring human-in-the-loop, juízes LLM e um dataset de groun
+- Como LangSmith e Vellum se comparam para equipes que usam LangChain?
+- O LangSmith é da LangChain e oferece tracing, avaliação e prompts versionados, por isso é a escolha mais direta para equipes LangChain. A Vellum era uma plataforma de desenvolvimento LLM separada, mas o site agora divulga um assistente pessoal de IA, e não conseguimos confirmar uma integração atual 
+- [Aviso de encerramento da Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — anúncio sobre a plataforma de assistentes; [changelog](https://docs.vellum.ai/changelog)
+- [Preços do PromptHub](https://www.prompthub.us/pricing) — planos da plataforma de versionamento
+- [Documentação do LangSmith](https://docs.langchain.com/langsmith/home) — docs oficiais; planos na [página de preços da LangChain](https://www.langchain.com/pricing)
+- [Preços da Confident AI](https://www.confident-ai.com/pricing); [Braintrust](https://www.braintrust.dev/pricing); [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Promptfoo est gratuit, Braintrust Pro coûte 249 $/mois. 7 outils de prompt engineering comparés selon le problème résolu, et ce qui a changé chez Vellum.
+- **Les outils de prompt engineering résolvent des problèmes différents : PromptQuorum pour le dispatch multi-modèle, Braintrust et Confident AI pour l\'évaluation, Promptfoo pour les tests, PromptHub pour le versioning et LangSmith pour le tracing. Vellum, souvent cité pour la production, met désorma
+- 2026-12-11 — statut des produits vérifié sur les sites des éditeurs ; informations sur Vellum, LangSmith, Braintrust et la conformité corrigées
+- **Confident AI** — plus de 50 métriques d\'évaluation intégrées et red teaming ; une alternative à Braintrust ; 200 $/mois en Starter
+- **Vellum** — auparavant présenté comme plateforme de développement LLM ; son site vend désormais un assistant IA personnel, vérifiez le support avant d\'en dépendre
+- **Promptfoo** — tests open source pour CI/CD ; configuration YAML, intégration GitHub Actions ; édition Community gratuite
+- **LangSmith** — tracing, évaluation et prompts versionnés par LangChain ; fonctionne aussi avec d\'autres frameworks ; Developer gratuit / Plus 39 $/siège/mois
+- **Vellum :** le site met désormais en avant un assistant IA personnel ; vérifiez le support avant adoption
+- **LangSmith :** tracing, évaluation et versions de prompts, étroitement intégré à LangChain — offre gratuite et offres payantes
+- 5 goulots et les outils correspondants. Le graphique est antérieur au changement de Vellum : pour le déploiement et le monitoring, voyez LangSmith ou Braintrust.
+- **PromptQuorum se concentre sur une étape : envoyer le même prompt à plusieurs modèles et comparer les réponses côte à côte.** Avant d\'évaluer ou de tester, vous devez choisir quel modèle (GPT, Claude, Gemini, Llama, etc.) convient le mieux. PromptQuorum envoie le prompt à 25+ modèles simultanément
+- **Braintrust est une plateforme d\'évaluation et d\'observabilité ; elle a annoncé en février 2026 une [Series B de 80 M$](https://www.braintrust.dev/blog/announcing-series-b).** Outre la boucle d\'évaluation (juges LLM, feedback humain, datasets), elle couvre le tracing en production (spans, latenc
+- Tarifs : Starter gratuit (1 Go de données traitées, 10 000 scores, utilisateurs illimités) ; Pro 249 $/mois ; Enterprise sur devis
+- Vellum est-il encore un outil de prompt engineering ? Ce qui a changé en 2026
+- **Le site de Vellum ne met plus en avant une plateforme de prompt engineering : il vend un assistant IA personnel.** L\'entreprise a annoncé l\'arrêt de sa plateforme d\'assistants hébergée, et l\'export des données se termine le 13 décembre 2026 ([avis d\'arrêt](https://www.vellum.ai/vellum-assista
+- Fonctions développeur documentées : versioning de prompts, workflows, évaluations, déploiements
+- Utilisateurs actuels : exportez vos prompts et données de test et prévoyez une alternative
+- Alternatives pour le même besoin : LangSmith (environnements de prompts, tracing) ou Braintrust (versions de prompts, évals)
+- Tarifs : vellum.ai n’affiche aucune offre de prompt engineering ; sa page tarifs concerne l’assistant personnel
+- Fait partie d\'OpenAI depuis l\'acquisition annoncée en mars 2026 ; le projet indique rester open source sous licence MIT
+- **LangSmith, de LangChain, couvre le tracing, l\'évaluation et les prompts versionnés.** Il enregistre chaque étape (retrieval, transformation, appel LLM, parsing) et aide à déboguer. Il est étroitement intégré à LangChain et fonctionne aussi avec d\'autres frameworks et fournisseurs.
+- **Confident AI (basé sur le framework open source DeepEval) est une alternative à Braintrust pour l\'évaluation automatisée.** Là où Braintrust mise sur le feedback humain et les datasets, Confident AI met l\'accent sur des métriques prêtes à l\'emploi : l\'éditeur en annonce plus de 50 issues de la
+- **Ce tableau montre comment les sept outils se comparent sur rapidité, évaluation, versioning, monitoring, tarifs. Les notes sont une synthèse éditoriale de la documentation des éditeurs, pas des résultats de tests.**
+- Comparatif des outils. Le graphique est antérieur au changement de Vellum : aucune offre de prompt engineering n\'est actuellement affichée.
+- **Croissance (3–10 devs) :** ajoutez LangSmith ou Braintrust pour le tracing quand votre prompt entre en production.
+- **Production + LangChain :** Braintrust + LangSmith + PromptHub. LangSmith est étroitement intégré à LangChain.
+- **Enterprise :** PromptHub (gouvernance) + Braintrust (qualité) + LangSmith (tracing). PromptQuorum pour tester les modèles avant évaluation.
+- Recommandations par type d\'équipe. Le graphique est antérieur au changement de Vellum : à la place de Vellum, envisagez LangSmith ou Braintrust.
+- **Ajoutez le versioning tôt.** Traitez chaque prompt comme du code : review, merge, rollback. Avec PromptHub ou Git.
+- **Monitoring en dernier.** LangSmith ou Braintrust. Seulement quand vous savez quoi surveiller.
+- Ajoutez le versioning avec PromptHub ou Git dès le jour 1. Traitez chaque changement comme un commit : review avant merge.
+- Utilisez LangSmith ou Braintrust. Ils enregistrent le prompt, la réponse et le coût de chaque appel.
+- 4 erreurs courantes : outils redondants, pas de tests CI/CD, versioning oublié, observabilité générique seule. Là où le graphique montre Vellum, envisagez LangSmith ou Braintrust.
+- **CNIL et RGPD :** si vos prompts contiennent des données personnelles, vérifiez la base légale, le lieu de traitement et les contrats avec chaque fournisseur. Un modèle local garde le traitement sur votre matériel. Ceci n\'est pas un conseil juridique.
+- **Conformité données :** les outils d\'évaluation comme Braintrust stockent vos datasets. S\'ils contiennent des données personnelles, il faut une base légale au sens du RGPD, par exemple le consentement.
+- **Options locales :** Ollama fait tourner les modèles sur votre machine ; cela ne rend pas automatiquement un dispositif conforme. Demandez un DPA (contrat de sous-traitance) à tout fournisseur qui traite des données personnelles pour vous.
+- Les options souvent comparées en 2026 sont Braintrust (évaluation), Confident AI (évaluation automatisée), Promptfoo (tests), PromptHub (versioning), LangSmith (tracing) et PromptQuorum (comparaison multi-modèle). Vellum figure souvent dans ces listes, mais son site met désormais en avant un assista
+- Promptfoo teste si les prompts correspondent aux sorties attendues — binaire. Braintrust évalue la qualité sur des dimensions (ton, précision, factualité) avec juges ou humains. Promptfoo s\'utilise gratuitement en CI/CD. Braintrust offre une évaluation plus nuancée ; Pro coûte 249 $/mois et une off
+- Plusieurs oui. Promptfoo intègre un fournisseur Ollama ; LM Studio et d\'autres serveurs locaux se connectent via la configuration compatible OpenAI. Pour les autres outils, consultez la documentation sur les points d\'accès personnalisés compatibles OpenAI.
+- Oui. Configuration typique : PromptQuorum (comparaison) + Promptfoo (CI/CD) + PromptHub (versioning). LangSmith plus tard pour le tracing en production, Braintrust si la qualité est critique.
+- Braintrust propose une offre Starter gratuite (1 Go de données traitées, 10 000 scores, utilisateurs illimités) et Pro à 249 $/mois. L\'édition Community de Promptfoo est gratuite et open source, avec des offres Enterprise payantes. PromptHub est gratuit pour les prompts publics, Team coûte 20 $/uti
+- Cela dépend du besoin. Promptfoo Community est gratuit et open source ; le red teaming est limité à 10 000 sondes par mois. Braintrust Starter inclut 1 Go de données traitées, 10 000 scores et des utilisateurs illimités. L\'offre gratuite de Confident AI inclut 1 Go-mois de spans et 5 tests par sema
+- Basculez vers Braintrust quand vous avez besoin de noter la qualité au-delà du binaire — par exemple, ton, précision ou respect de la marque. Promptfoo excelle aux tests corrects en CI/CD. Braintrust ajoute le scoring humain, les juges LLM et un dataset accumulé qui s\'améliore.
+- LangSmith ou Vellum pour une équipe LangChain ?
+- LangSmith est édité par LangChain et propose tracing, évaluation et prompts versionnés : c\'est le choix le plus direct pour une équipe LangChain. Vellum était une plateforme de développement LLM distincte, mais son site met désormais en avant un assistant IA personnel, et nous n\'avons pas pu confi
+- [Avis d\'arrêt de Vellum](https://www.vellum.ai/vellum-assistant-platform-shutdown) — annonce sur la plateforme d\'assistants ; [journal des modifications](https://docs.vellum.ai/changelog)
+- [Tarifs PromptHub](https://www.prompthub.us/pricing) — offres de la plateforme de versioning
+- [Documentation LangSmith](https://docs.langchain.com/langsmith/home) — documentation officielle ; offres sur la [page tarifs de LangChain](https://www.langchain.com/pricing)
+- [Tarifs Confident AI](https://www.confident-ai.com/pricing) ; [Braintrust](https://www.braintrust.dev/pricing) ; [Promptfoo](https://www.promptfoo.dev/pricing/)
+- Outils de prompt engineering 2026 par usage : Braintrust (éval), Promptfoo (tests), PromptHub (versioning), LangSmith (tracing), et la situation de Vellum.
+- Les options souvent comparées en 2026 sont Braintrust (évaluation), Confident AI (évaluation automatisée), Promptfoo (tests), PromptHub (versioning), LangSmith (tracing) et PromptQuorum (comparaison multi-modèle). Vellum figure souvent dans ces listes, mais son site met désormais en avant un assista
+- Promptfoo teste si les prompts correspondent aux sorties attendues — binaire. Braintrust évalue la qualité sur des dimensions (ton, précision, factualité) avec juges ou humains. Promptfoo s\'utilise gratuitement en CI/CD. Braintrust offre une évaluation plus nuancée ; Pro coûte 249 $/mois et une off
+- Plusieurs oui. Promptfoo intègre un fournisseur Ollama ; LM Studio et d\'autres serveurs locaux se connectent via la configuration compatible OpenAI. Pour les autres outils, consultez la documentation sur les points d\'accès personnalisés compatibles OpenAI.
+- Oui. Configuration typique : PromptQuorum (comparaison) + Promptfoo (CI/CD) + PromptHub (versioning). LangSmith plus tard pour le tracing en production, Braintrust si la qualité est critique.
+- Braintrust propose une offre Starter gratuite (1 Go de données traitées, 10 000 scores, utilisateurs illimités) et Pro à 249 $/mois. L\'édition Community de Promptfoo est gratuite et open source, avec des offres Enterprise payantes. PromptHub est gratuit pour les prompts publics, Team coûte 20 $/uti
+- Cela dépend du besoin. Promptfoo Community est gratuit et open source ; le red teaming est limité à 10 000 sondes par mois. Braintrust Starter inclut 1 Go de données traitées, 10 000 scores et des utilisateurs illimités. L\'offre gratuite de Confident AI inclut 1 Go-mois de spans et 5 tests par sema
+- Basculez vers Braintrust quand vous avez besoin de noter la qualité au-delà du binaire — par exemple, ton, précision ou respect de la marque. Promptfoo excelle aux tests corrects en CI/CD. Braintrust ajoute le scoring humain, les juges LLM et un dataset accumulé qui s\'améliore.
+- LangSmith ou Vellum pour une équipe LangChain ?
+- LangSmith est édité par LangChain et propose tracing, évaluation et prompts versionnés : c\'est le choix le plus direct pour une équipe LangChain. Vellum était une plateforme de développement LLM distincte, mais son site met désormais en avant un assistant IA personnel, et nous n\'avons pas pu confi
+- Traitez chaque prompt comme du code : review, merge, rollback. Avec PromptHub ou Git.
+- LangSmith ou Braintrust. Seulement quand vous savez quoi surveiller.
+- Auparavant présenté comme plateforme de développement LLM ; le site vend désormais un assistant IA personnel. Aucune offre de prompt engineering affichée.
+- プロンプトエンジニアリングツール7種を解決する課題別に比較。Promptfooは無料、Braintrust Proは月249ドル。2026年のVellumの変化も解説。
+- **プロンプトエンジニアリングツールは解決する課題が異なります。マルチモデル配信はPromptQuorum、評価はBraintrustとConfident AI、テストはPromptfoo、バージョン管理はPromptHub、トレーシングはLangSmithです。本番デプロイでよく挙げられたVellumは、現在パーソナルAIアシスタントを訴求しています。本ガイドは用途別に比較し、併用できる組み合わせを示します。**
+- 2026-12-11 — 各ベンダーの公式サイトで製品の状況を確認し、Vellum、LangSmith、Braintrust、コンプライアンスに関する記述を修正
+- 用途別の2026年プロンプトエンジニアリングツール：Braintrust（評価）、Promptfoo（テスト）、PromptHub（バージョン管理）、LangSmith（トレーシング）、Vellumの現状。
+- 2026年の主なプロンプトエンジニアリングツールは？
+- 2026年によく比較されるのは、Braintrust（評価）、Confident AI（自動LLM評価）、Promptfoo（オープンソースのCI/CDテスト）、PromptHub（バージョン管理）、LangSmith（トレーシングとオブザーバビリティ）、PromptQuorum（マルチモデル比較）です。Vellumもよく挙げられますが、公式サイトは現在パーソナルAIアシスタントを訴求しています。多くのチームは2〜3個で足ります。
+- Braintrustは評価に強い選択肢で、LLM判定、人間のフィードバック、正解データを作るためのデータセット管理に対応します。評価を定義して自動実行し、人間が採点して再利用可能なデータセットにまとめられます。CI/CDでのテスト型評価にはPromptfooが無料の代替になります。
+- はい。プロンプトを編集する人が複数になれば、バージョン管理は重要です。ないと、どの版が本番に出たか追跡できず、不具合後に戻せず、誰が何を変えたかも分かりません。PromptHubはGit風のバージョン管理が中心で、BraintrustとLangSmithもバージョン履歴を保持します。
+- 対応するツールはあります。PromptfooはOllama向けプロバイダーを内蔵し、LM Studioなどのローカルサーバーは OpenAI互換プロバイダー設定（ベースURLの指定）で接続できます。他のツールはOpenAI互換のカスタムエンドポイントに関するドキュメントを確認してください。
+- はい。よくある組み合わせは、CI/CDテストにPromptfoo、評価にBraintrustまたはConfident AI、本番トレーシングにLangSmithです。機能が重なる有料プランは避けましょう。BraintrustとPromptfooはどちらもテストを扱います。
+- Braintrustは無料のStarter（処理データ1GB、1万スコア、ユーザー無制限）とPro $249/月。PromptfooのCommunity版は無料のオープンソースで、有料のEnterpriseもあります。PromptHubは公開プロンプトが無料、Teamは$20/ユーザー/月。LangSmith Developerは$0/シート（月5,000トレース）、Plusは$39/シート/月。Confident AIは無料枠（週5回のテスト実行）とStarter $200/月（シート無制限）。Vellumの公式サイトにプロンプトエンジニアリング向けプランはありません。
+- 用途によります。Promptfoo Communityは無料のオープンソースで、レッドチーミングは月1万プローブまでです。Braintrust Starterは処理データ1GB、1万スコア、ユーザー無制限。Confident AIの無料枠は1GB-月のトレースと週5回のテスト実行（2シート）。LangSmith Developerは1シート$0で月5,000トレース。PromptHubは公開プロンプトが無料です。
+- チームがパス/フェイルを超えて出力品質をスコアリングする必要がある場合Braintrustに切り替えてください——例えば、トーン、事実的正確性、またはブランドアドヒアランス。Promptfooはビナリ正確性テストをCI/CDで優れています。Braintrustは人間イン・ザ・ループスコアリング、LLM判定、時間とともに改善されるグラウンドトゥルースデータセットを追加します。
+- 本ページでは法的な適合性を判断していません。経済産業省・総務省のAI事業者ガイドラインなどを確認し、プロンプトの実行記録、変更履歴、出力の検証方法を自社の方針に照らして整備してください。ツールを導入するだけで準拠になるわけではありません。法的助言ではありません。
+- まず各ベンダーに、データの保存地域、データ処理契約（DPA）の有無、セルフホストの可否を確認してください。LangSmithの料金ページでは、クラウドのデータは米国またはEUに保存され、セルフホストはEnterpriseのオプションとされています。BraintrustもEnterpriseでオンプレミス配置を案内しています。Promptfooはローカルで実行できますが、テストプロンプトは設定したモデル提供者に送られます。法的助言ではありません。
+- LangChainを使うチームにはLangSmithとVellumのどちらが向いていますか？
+- LangSmithはLangChain社の製品で、トレーシング、評価、プロンプトのバージョン管理を提供するため、LangChainを使うチームにはより直接的な選択肢です。Vellumは別のLLM開発基盤でしたが、公式サイトは現在パーソナルAIアシスタントを訴求しており、LangChainとの現行の連携は確認できませんでした。
+- 以前はLLM開発基盤として提供。公式サイトは現在パーソナルAIアシスタントを販売しており、プロンプトエンジニアリング向けプランの掲載はありません。
+- Ollamaプロバイダー内蔵の、CI/CDプロンプトテスト用オープンソースCLI。Community版は無料。
+- LangChain社のトレーシング、評価、プロンプトのバージョン管理。料金：無料 / Plus $39/シート/月。
+- プロンプトをユーザーに提供し始めたら、LangSmithやBraintrustでトレーシングと監視を追加し、レイテンシ、コスト、品質を確認します。
+- **Confident AI** — 50以上の組み込み評価メトリクスとレッドチーミング。Braintrustの代替。Starter 200ドル/月
+- **Vellum** — 以前はLLM開発基盤として提供。公式サイトは現在パーソナルAIアシスタントを販売しているため、利用前にサポートを確認
+- **Promptfoo** — オープンソースのCI/CDテスト。YAML設定、GitHub Actions連携。Community版は無料
+- **LangSmith** — LangChain社のトレーシング、評価、プロンプト版管理。他のフレームワークにも対応。Developer無料 / Plus 39ドル/シート/月
+- PromptQuorum：マルチモデルディスパッチ（評価、テスト、デプロイの前にGPT、Claude、Geminiなど25+モデルを並べて比較）
+- Vellum：公式サイトは現在パーソナルAIアシスタントを訴求。導入前に基盤のサポートを確認
+- 5つの課題と対応ツール。図はVellumの方針変更前のものです。デプロイと監視はLangSmithかBraintrustを検討してください。
+- **PromptQuorumは1つの工程に特化しています。1つのプロンプトを複数のAIモデルに同時に送り、出力を並べて比較することです。** Braintrustにもモデル比較用のPlaygroundがありますが、中心は評価とオブザーバビリティです。PromptQuorumを使えば、モデルやプロンプトの版を決める前に、GPT、Claude、Gemini、Ollama経由のローカルモデルの回答を確認できます。\n\nそのため最初の工程に向いています：モデルを比較 → 選ぶ → 評価（Braintrust）、テスト（Promptfoo）、版管理（PromptHub）、監視（LangSmith）。P
+- **Braintrustは評価とオブザーバビリティの基盤で、2026年2月に[8,000万ドルのシリーズB](https://www.braintrust.dev/blog/announcing-series-b)を発表しました。** 本番トレーシング（スパン・レイテンシ・コスト）、LLM判定と人間のフィードバック、CI/CDの品質ゲート、プロンプトのバージョン管理、モデル比較用のPlaygroundを備えます。
+- 主要モデルのAPIやOpenAI互換エンドポイントで利用可能
+- 料金：Starter無料（処理データ1GB、1万スコア、ユーザー無制限）；Pro $249/月；Enterprise要問い合わせ
+- Vellumは今もプロンプトエンジニアリングツール？2026年の変化
+- **Vellumの公式サイトはプロンプトエンジニアリング基盤の訴求をやめ、現在はパーソナルAIアシスタントを販売しています。** 同社はホスト型アシスタント基盤の終了を発表しており、データのエクスポートは2026年12月13日に締め切られます（[終了のお知らせ](https://www.vellum.ai/vellum-assistant-platform-shutdown)）。このお知らせはアシスタント製品に関するものです。プロンプト・ワークフロー・評価に関する従来の開発者向けドキュメントは公開されていますが、確認時点で[変更履歴](https://docs.vellum.ai/change
+- ドキュメント記載の開発者向け機能：プロンプトのバージョン管理、ワークフロー、評価、デプロイ
+- 既存ユーザー：プロンプトとテストデータをエクスポートし、代替を検討する
+- 同じ用途の代替：LangSmith（プロンプト環境、トレーシング）またはBraintrust（プロンプトのバージョン、評価）
+- 料金：vellum.aiにはプロンプトエンジニアリング向けプランの掲載がなく、料金ページはパーソナルアシスタント向け
+- **Promptfooは無料のオープンソースという選択肢です。** YAML設定からテストを実行するCLIで、CI/CDに統合でき、レッドチーミング（ジェイルブレイク検知、毒性スコア）も内蔵します。費用をかけずにテストを始められます。
+- Ollamaプロバイダー内蔵。LM Studioなどのローカルサーバーは OpenAI互換設定で接続
+- 2026年3月に発表された買収によりOpenAI傘下。MITライセンスのオープンソースを維持すると表明
+- **LangChain社のLangSmithは、トレーシング、評価、プロンプトのバージョン管理を提供します。** 本番のプロンプト、モデル呼び出し、トークン数を記録し、不具合の調査やテストデータ作成に使えます。LangChainと密に連携し、他のフレームワークやモデル提供者にも対応します。
+- 本番のLangChainアプリケーションと相性が良い
+- **Confident AI（オープンソースのDeepEvalをベースにした基盤）は、自動評価でBraintrustの代替になります。** Braintrustが人間のフィードバックとデータセット蓄積を重視するのに対し、Confident AIは組み込み指標が中心で、同社は研究に基づく50以上の指標（回答の関連性、幻覚、毒性、G-Evalなど）を掲げています。追加トレースは1GB-月あたり$1、Braintrust Proの追加データは1GBあたり$3で、単位は異なります。
+- **7ツールの機能比較です。** 評価はベンダーのドキュメントに基づく編集部の要約で、テスト結果ではありません。
+- ツールの機能比較。図はVellumの方針変更前のもので、現在Vellumにプロンプトエンジニアリング向けプランの掲載はありません。
+- **すべてのチーム—モデル選択：** まずPromptQuorum（無料）でGPT、Claude、Gemini、ローカルモデルを比較してから構成を決める。
+- **本番環境に出す：** LangSmithまたはBraintrust（トレーシング/監視）+ Promptfoo（CI/CDテスト）+ BraintrustまたはConfident AI（オフライン評価）
+- **LangChain中心：** LangSmith（LangChainとの連携が密）+ Promptfoo（ユニットテスト）+ BraintrustまたはConfident AI（オフライン評価）
+- **エンタープライズ（ガバナンス重要）：** PromptHub（履歴と権限）+ BraintrustまたはConfident AI（評価ガバナンス）+ LangSmith（本番トレーシング）
+- チームタイプ別の推奨構成。図はVellumの方針変更前のものです。Vellumの箇所はLangSmithかBraintrustを検討してください。
+- **最後に本番向けツールを追加：** ユーザーに提供し始めたら、LangSmithやBraintrustでトレーシングと監視を追加。
+- 初日からPromptHubかGitでバージョン管理を。プロンプトの変更はコミットと同じように、マージ前にレビューします。
+- LangSmithやBraintrustのようなプロンプト向けツールを使うと、呼び出しごとのプロンプト、応答、コストを記録できます。
+- よくある4つの失敗：重複ツールの購入、CI/CDテストの省略、バージョン管理の後回し、汎用監視だけに頼ること。図のVellumの箇所はLangSmithかBraintrustを検討してください。
+- **プロンプトエンジニアリングツールを日本の企業が導入する際は、プロンプトのデータがどこに送られるかを先に確認してください。** 以下は参考情報であり、法的助言ではありません。\n\n**ガバナンス**\n\n- **ガイドライン：** 経済産業省・総務省のAI事業者ガイドラインなどを確認し、自社の方針を定める。\n- **記録：** 実行ログや変更履歴を残せるか確認する（Braintrust、LangSmithはトレーシング、PromptHubはバージョン管理を提供）。\n- **検証：** 出力の誤りや有害性を確認する手順を用意する。Promptfooのレッドチーミング機能はその一部を自動
+- 2026年の主なプロンプトエンジニアリングツールは？
+- 2026年によく比較されるのは、Braintrust（評価）、Confident AI（自動LLM評価）、Promptfoo（オープンソースのCI/CDテスト）、PromptHub（バージョン管理）、LangSmith（トレーシングとオブザーバビリティ）、PromptQuorum（マルチモデル比較）です。Vellumもよく挙げられますが、公式サイトは現在パーソナルAIアシスタントを訴求しています。多くのチームは2〜3個で足ります。
+- Braintrustは評価に強い選択肢で、LLM判定、人間のフィードバック、正解データを作るためのデータセット管理に対応します。評価を定義して自動実行し、人間が採点して再利用可能なデータセットにまとめられます。CI/CDでのテスト型評価にはPromptfooが無料の代替になります。
+- はい。プロンプトを編集する人が複数になれば、バージョン管理は重要です。ないと、どの版が本番に出たか追跡できず、不具合後に戻せず、誰が何を変えたかも分かりません。PromptHubはGit風のバージョン管理が中心で、BraintrustとLangSmithもバージョン履歴を保持します。
+- 対応するツールはあります。PromptfooはOllama向けプロバイダーを内蔵し、LM Studioなどのローカルサーバーは OpenAI互換プロバイダー設定（ベースURLの指定）で接続できます。他のツールはOpenAI互換のカスタムエンドポイントに関するドキュメントを確認してください。
+- はい。よくある組み合わせは、CI/CDテストにPromptfoo、評価にBraintrustまたはConfident AI、本番トレーシングにLangSmithです。機能が重なる有料プランは避けましょう。BraintrustとPromptfooはどちらもテストを扱います。
+- Braintrustは無料のStarter（処理データ1GB、1万スコア、ユーザー無制限）とPro $249/月。PromptfooのCommunity版は無料のオープンソースで、有料のEnterpriseもあります。PromptHubは公開プロンプトが無料、Teamは$20/ユーザー/月。LangSmith Developerは$0/シート（月5,000トレース）、Plusは$39/シート/月。Confident AIは無料枠（週5回のテスト実行）とStarter $200/月（シート無制限）。Vellumの公式サイトにプロンプトエンジニアリング向けプランはありません。
+- 用途によります。Promptfoo Communityは無料のオープンソースで、レッドチーミングは月1万プローブまでです。Braintrust Starterは処理データ1GB、1万スコア、ユーザー無制限。Confident AIの無料枠は1GB-月のトレースと週5回のテスト実行（2シート）。LangSmith Developerは1シート$0で月5,000トレース。PromptHubは公開プロンプトが無料です。
+- チームがパス/フェイルを超えて出力品質をスコアリングする必要がある場合Braintrustに切り替えてください——例えば、トーン、事実的正確性、またはブランドアドヒアランス。Promptfooはビナリ正確性テストをCI/CDで優れています。Braintrustは人間イン・ザ・ループスコアリング、LLM判定、時間とともに改善されるグラウンドトゥルースデータセットを追加します。
+- 本ページでは法的な適合性を判断していません。経済産業省・総務省のAI事業者ガイドラインなどを確認し、プロンプトの実行記録、変更履歴、出力の検証方法を自社の方針に照らして整備してください。ツールを導入するだけで準拠になるわけではありません。法的助言ではありません。
+- まず各ベンダーに、データの保存地域、データ処理契約（DPA）の有無、セルフホストの可否を確認してください。LangSmithの料金ページでは、クラウドのデータは米国またはEUに保存され、セルフホストはEnterpriseのオプションとされています。BraintrustもEnterpriseでオンプレミス配置を案内しています。Promptfooはローカルで実行できますが、テストプロンプトは設定したモデル提供者に送られます。法的助言ではありません。
+- LangChainを使うチームにはLangSmithとVellumのどちらが向いていますか？
+- LangSmithはLangChain社の製品で、トレーシング、評価、プロンプトのバージョン管理を提供するため、LangChainを使うチームにはより直接的な選択肢です。Vellumは別のLLM開発基盤でしたが、公式サイトは現在パーソナルAIアシスタントを訴求しており、LangChainとの現行の連携は確認できませんでした。
+- [Vellum終了のお知らせ](https://www.vellum.ai/vellum-assistant-platform-shutdown) — アシスタント基盤に関する発表；[変更履歴](https://docs.vellum.ai/changelog)
+- [PromptHub料金](https://www.prompthub.us/pricing) — バージョン管理基盤のプラン
+- [LangSmith ドキュメント](https://docs.langchain.com/langsmith/home) — 公式ドキュメント；プランは[LangChain料金ページ](https://www.langchain.com/pricing)；[Braintrust料金](https://www.braintrust.dev/pricing)；[Confident AI料金](https://www.confident-ai.com/pricing)；[Promptfoo料金](https://www.promptfoo.dev/pricing/)
+- Promptfoo 免费，Braintrust Pro 每月 249 美元。按解决的问题对比 7 款提示词工程工具，并说明 Vellum 在 2026 年的变化。
+- **提示词工程工具解决的瓶颈各不相同：PromptQuorum 用于多模型分发，Braintrust 和 Confident AI 用于评估，Promptfoo 用于测试，PromptHub 用于版本管理，LangSmith 用于追踪。常被用于生产部署的 Vellum，官网现在推广的是个人 AI 助理。本指南按任务对比这些工具，并说明哪些可以搭配使用。**
+- 2026-12-11 — 已在供应商官网核对产品状态；更正了有关 Vellum、LangSmith、Braintrust 和合规的内容
+- 按任务划分的 2026 年提示词工程工具：Braintrust（评估）、Promptfoo（测试）、PromptHub（版本管理）、LangSmith（追踪），以及 Vellum 的现状。
+- 2026 年常被比较的工具包括：Braintrust（评估）、Confident AI（自动化 LLM 评估）、Promptfoo（开源 CI/CD 测试）、PromptHub（版本管理）、LangSmith（追踪与可观测性）和 PromptQuorum（多模型对比）。Vellum 也常被列入，但其官网现在推广的是个人 AI 助理。多数团队只需要两到三款。
+- Braintrust 是评估方面的有力选择，支持 LLM 评判、人工反馈和用于构建基准数据的数据集管理。团队可以定义评估、自动运行、人工评分，再汇总成可复用的数据集。Promptfoo 是在 CI/CD 中做测试式评估的免费方案。
+- 是的。一旦超过一个人编辑提示词，版本管理就很重要。没有它，团队无法知道上线的是哪个版本、无法在回归后回滚，也无法查看谁改了什么。PromptHub 专注于类 Git 的版本管理，Braintrust 和 LangSmith 也保存提示词版本历史。
+- 有几款支持。Promptfoo 内置 Ollama 提供商，LM Studio 等本地服务器可通过其 OpenAI 兼容提供商设置（指定基础 URL）接入。其他工具请查阅其自定义 OpenAI 兼容端点的文档。
+- 可以。常见组合是用 Promptfoo 做 CI/CD 测试，用 Braintrust 或 Confident AI 做评估，用 LangSmith 做生产追踪。避免为重叠功能重复付费：Braintrust 和 Promptfoo 都覆盖测试。
+- Braintrust 提供免费的 Starter 套餐（1 GB 处理数据、1 万次评分、用户数不限），Pro 为 $249/月。Promptfoo 社区版免费开源，另有付费企业版。PromptHub 公开提示词免费，Team 为 $20/用户/月。LangSmith Developer 为 $0/席位（每月 5000 条追踪），Plus 为 $39/席位/月。Confident AI 有免费层（每周 5 次测试运行），Starter 为 $200/月（席位不限）。Vellum 官网未列出提示词工程套餐。
+- 取决于你的需求。Promptfoo 社区版免费开源，红队测试每月上限 1 万次探测。Braintrust Starter 含 1 GB 处理数据、1 万次评分、用户数不限。Confident AI 免费层含 1 GB-月追踪数据和每周 5 次测试运行（2 个席位）。LangSmith Developer 单席位 $0，每月 5000 条追踪。PromptHub 公开提示词免费。
+- 当团队需要在二元判决之外对输出质量评分时切换到Braintrust——例如语调、事实准确性或品牌一致性。Promptfoo擅长CI/CD中的二元正确性测试。Braintrust增加人工环路评分、LLM评判和不断改进的标注数据集。
+- 对使用 LangChain 的团队来说，LangSmith 和 Vellum 怎么比？
+- LangSmith 由 LangChain 开发，提供追踪、评估和提示词版本管理，因此对 LangChain 团队是更直接的选择。Vellum 原是一个独立的 LLM 开发平台，但其官网现在推广的是个人 AI 助理，我们无法确认 Vellum 目前与 LangChain 的集成情况。
+- 此前定位为 LLM 开发平台；官网现在销售个人 AI 助理，未列出提示词工程套餐。
+- 用于 CI/CD 提示词测试的开源 CLI，内置 Ollama 提供商。社区版免费。
+- LangChain 推出的追踪、评估和提示词版本管理工具。提供免费层。
+- 提示词面向用户后，添加 LangSmith 或 Braintrust 做追踪和监控，关注延迟、成本和质量。
+- **Confident AI** —— 50多项内置评估指标和红队测试；Braintrust的替代方案；Starter 200美元/月
+- **Vellum** —— 此前定位为 LLM 开发平台；官网现在销售个人 AI 助理，依赖前请先确认支持情况
+- **Promptfoo** —— 开源的 CI/CD 测试；YAML 配置，集成 GitHub Actions；社区版免费
+- **LangSmith** —— LangChain 的追踪、评估和提示词版本管理；也支持其他框架；Developer免费 / Plus 39美元/席位/月
+- PromptQuorum：多模型分发（在评估、测试或部署前并排比较 GPT、Claude、Gemini 和 25+ 模型）
+- Vellum：官网现推广个人 AI 助理；采用前请确认平台支持情况
+- 5 个瓶颈与对应工具。该图早于 Vellum 的转向：部署和监控请考虑 LangSmith 或 Braintrust。
+- **PromptQuorum 专注于一个环节：把同一提示词同时发给多个 AI 模型并并排比较结果。** Braintrust 也有用于模型对比的 Playground，但它以评估和可观测性为核心。用 PromptQuorum，可以在选定模型或提示词版本之前，看看 GPT、Claude、Gemini 和通过 Ollama 运行的本地模型分别如何回答。\n\n因此它是自然的第一步：比较模型 → 选一个 → 然后评估（Braintrust）、测试（Promptfoo）、管理版本（PromptHub）、监控（LangSmith）。PromptQuorum 是我们自己的产品。
+- **Braintrust 是评估与可观测性平台，并于 2026 年 2 月宣布完成 [8000 万美元 B 轮融资](https://www.braintrust.dev/blog/announcing-series-b)。** 功能包括生产追踪（spans、延迟、成本）、LLM 评判与人工反馈、CI/CD 质量门控、提示词版本管理，以及用于模型对比的 Playground。
+- 可配合主流模型 API 和 OpenAI 兼容端点使用
+- 定价：Starter 免费（1 GB 处理数据、1 万次评分、用户数不限）；Pro $249/月；企业版询价
+- Vellum 还是提示词工程工具吗？2026 年发生了什么变化
+- **Vellum 官网已不再推广提示词工程平台，而是销售个人 AI 助理。** 该公司已宣布其托管助理平台停止服务，数据导出于 2026 年 12 月 13 日截止（[停服公告](https://www.vellum.ai/vellum-assistant-platform-shutdown)）。该公告针对的是助理产品。原有关于提示词、工作流和评估的开发者文档仍可访问，但我们查看时其[更新日志](https://docs.vellum.ai/changelog)在 2026 年 2 月 4 日之后没有新条目。在基于它开发之前，请向 Vellum 确认支持状态。
+- 文档中列出的开发者功能：提示词版本管理、工作流、评估、部署
+- 同类替代：LangSmith（提示词环境、追踪）或 Braintrust（提示词版本、评估）
+- 价格：vellum.ai 未列出任何提示词工程套餐；其价格页面针对个人助理
+- **Promptfoo 是一个免费的开源选择。** CLI 工具，从 YAML 配置运行测试，可接入 CI/CD，内置红队测试（越狱检测、毒性评分）。适合零成本起步。
+- 内置 Ollama 提供商；LM Studio 等本地服务器可通过 OpenAI 兼容设置接入
+- 自 2026 年 3 月宣布收购起归属 OpenAI；项目方表示仍保持开源（MIT 许可）
+- **LangChain 推出的 LangSmith 提供追踪、评估和提示词版本管理。** 它记录生产环境中的提示词、模型调用和令牌数，便于调试和构建测试数据集。它与 LangChain 集成紧密，也支持其他框架和模型提供商。
+- **Confident AI（基于开源框架 DeepEval）是自动化评估方面 Braintrust 的替代方案。** Braintrust 侧重人工反馈和数据集积累，Confident AI 侧重预置指标：供应商列出 50 多个基于研究的指标（如答案相关性、幻觉、毒性、G-Eval）。其超额追踪价格为每 GB-月 1 美元，Braintrust Pro 超额数据为每 GB 3 美元；两者计量单位不同。
+- **以下是 7 款工具的功能对比。** 评级是我们根据供应商文档所做的编辑归纳，并非测试结果。
+- 工具功能对比。该图早于 Vellum 的转向：Vellum 目前未列出提示词工程套餐。
+- **所有团队——模型选择：** 从免费的 PromptQuorum 开始，在确定工具组合前并排比较 GPT、Claude、Gemini 和本地模型。
+- **生产交付：** LangSmith 或 Braintrust（追踪/监控）+ Promptfoo（CI/CD测试）+ Braintrust 或 Confident AI（离线评估）
+- **LangChain重度用户：** LangSmith（与 LangChain 集成最紧密）+ Promptfoo（单元测试）+ Braintrust或Confident AI（离线评估）
+- **企业（治理很重要）：** PromptHub（版本历史与权限）+ Braintrust或Confident AI（评估治理）+ LangSmith（生产追踪）
+- 按团队类型的工具组合建议。该图早于 Vellum 的转向：图中出现 Vellum 处，可考虑 LangSmith 或 Braintrust。
+- **最后添加生产工具：** 提示词面向用户后，添加 LangSmith 或 Braintrust 做追踪和监控。
+- 从第 1 天就用 PromptHub 或 Git 做版本管理。把每个提示词变更当代码提交对待：审查后合并。
+- 使用 LangSmith 或 Braintrust 等面向提示词的工具，记录每次调用的提示词、响应和成本。
+- 常见的 4 个错误：购买重叠工具、跳过 CI/CD 测试、延迟版本管理、只依赖通用可观测性。图中出现 Vellum 处，可考虑 LangSmith 或 Braintrust。
+- **在中国使用提示词工程工具，需要先弄清提示词数据会传到哪里。** 以下内容仅供参考，不构成法律意见。\n\n- **数据分类：** 《数据安全法》和《个人信息保护法》对重要数据和个人信息的处理及出境有要求，请先确认你的提示词是否包含这类数据。\n- **本地推理：** 通过 Ollama 运行本地模型，模型处理发生在你自己的硬件上；但这并不自动代表合规。\n- **云端工具：** 使用 Braintrust、LangSmith、Confident AI 等境外服务前，请向供应商确认数据存储地区、数据处理协议和自托管选项（据供应商介绍，自托管多属企业版）。LangSmith 价格页面写明云端数
+- 2026 年常被比较的工具包括：Braintrust（评估）、Confident AI（自动化 LLM 评估）、Promptfoo（开源 CI/CD 测试）、PromptHub（版本管理）、LangSmith（追踪与可观测性）和 PromptQuorum（多模型对比）。Vellum 也常被列入，但其官网现在推广的是个人 AI 助理。多数团队只需要两到三款。
+- Braintrust 是评估方面的有力选择，支持 LLM 评判、人工反馈和用于构建基准数据的数据集管理。团队可以定义评估、自动运行、人工评分，再汇总成可复用的数据集。Promptfoo 是在 CI/CD 中做测试式评估的免费方案。
+- 是的。一旦超过一个人编辑提示词，版本管理就很重要。没有它，团队无法知道上线的是哪个版本、无法在回归后回滚，也无法查看谁改了什么。PromptHub 专注于类 Git 的版本管理，Braintrust 和 LangSmith 也保存提示词版本历史。
+- 有几款支持。Promptfoo 内置 Ollama 提供商，LM Studio 等本地服务器可通过其 OpenAI 兼容提供商设置（指定基础 URL）接入。其他工具请查阅其自定义 OpenAI 兼容端点的文档。
+- 可以。常见组合是用 Promptfoo 做 CI/CD 测试，用 Braintrust 或 Confident AI 做评估，用 LangSmith 做生产追踪。避免为重叠功能重复付费：Braintrust 和 Promptfoo 都覆盖测试。
+- Braintrust 提供免费的 Starter 套餐（1 GB 处理数据、1 万次评分、用户数不限），Pro 为 $249/月。Promptfoo 社区版免费开源，另有付费企业版。PromptHub 公开提示词免费，Team 为 $20/用户/月。LangSmith Developer 为 $0/席位（每月 5000 条追踪），Plus 为 $39/席位/月。Confident AI 有免费层（每周 5 次测试运行），Starter 为 $200/月（席位不限）。Vellum 官网未列出提示词工程套餐。
+- 取决于你的需求。Promptfoo 社区版免费开源，红队测试每月上限 1 万次探测。Braintrust Starter 含 1 GB 处理数据、1 万次评分、用户数不限。Confident AI 免费层含 1 GB-月追踪数据和每周 5 次测试运行（2 个席位）。LangSmith Developer 单席位 $0，每月 5000 条追踪。PromptHub 公开提示词免费。
+- 当团队需要在二元判决之外对输出质量评分时切换到Braintrust——例如语调、事实准确性或品牌一致性。Promptfoo擅长CI/CD中的二元正确性测试。Braintrust增加人工环路评分、LLM评判和不断改进的标注数据集。
+- 对使用 LangChain 的团队来说，LangSmith 和 Vellum 怎么比？
+- LangSmith 由 LangChain 开发，提供追踪、评估和提示词版本管理，因此对 LangChain 团队是更直接的选择。Vellum 原是一个独立的 LLM 开发平台，但其官网现在推广的是个人 AI 助理，我们无法确认 Vellum 目前与 LangChain 的集成情况。
+- [Vellum 停服公告](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 关于其助理平台的公告；[开发者更新日志](https://docs.vellum.ai/changelog)
+- [PromptHub 价格](https://www.prompthub.us/pricing) — 提示词版本管理平台套餐
+- [LangSmith文档](https://docs.langchain.com/langsmith/home) — 官方文档；套餐见 [LangChain 价格页](https://www.langchain.com/pricing)；[Braintrust 价格](https://www.braintrust.dev/pricing)；[Confident AI 价格](https://www.confident-ai.com/pricing)；[Promptfoo 价格](https://www.promptfoo.dev/pricing/)
+- Promptfoo는 무료, Braintrust Pro는 월 $249입니다. 7가지 프롬프트 엔지니어링 도구를 해결하는 문제별로 비교하고 Vellum의 변화를 정리합니다.
+- **프롬프트 엔지니어링 도구는 각기 다른 병목을 해결합니다. 멀티모델 디스패치는 PromptQuorum, 평가는 Braintrust와 Confident AI, 테스트는 Promptfoo, 버전 관리는 PromptHub, 트레이싱은 LangSmith입니다. 프로덕션 배포용으로 자주 언급되던 Vellum은 현재 개인 AI 어시스턴트를 내세웁니다. 이 가이드는 작업별로 도구를 비교하고 함께 쓸 조합을 보여 줍니다.**
+- 2026-12-11 — 공급업체 사이트에서 제품 상태를 확인하고 Vellum, LangSmith, Braintrust, 규정 준수 관련 내용을 수정함
+- 작업별 2026년 프롬프트 엔지니어링 도구: Braintrust(평가), Promptfoo(테스트), PromptHub(버전 관리), LangSmith(트레이싱)와 Vellum의 현재 상황.
+- 2026년의 주요 프롬프트 엔지니어링 도구는 무엇입니까?
+- 2026년에 자주 비교되는 도구는 Braintrust(평가), Confident AI(자동 LLM 평가), Promptfoo(오픈소스 CI/CD 테스트), PromptHub(버전 관리), LangSmith(트레이싱·관찰 가능성), PromptQuorum(멀티모델 비교)입니다. Vellum도 자주 언급되지만 현재 웹사이트는 개인 AI 어시스턴트를 내세웁니다. 대부분의 팀은 2~3개면 충분합니다.
+- Braintrust는 평가에 강한 선택지로, LLM 판정, 사람의 피드백, 기준 데이터를 만들기 위한 데이터셋 관리를 지원합니다. 평가를 정의해 자동 실행하고 사람이 점수를 매겨 재사용 가능한 데이터셋으로 만들 수 있습니다. Promptfoo는 CI/CD의 테스트 기반 평가를 위한 무료 대안입니다.
+- 예. 두 명 이상이 프롬프트를 편집하면 버전 관리가 중요해집니다. 버전 관리가 없으면 어떤 버전이 배포됐는지 알 수 없고, 회귀가 생겨도 되돌리거나 누가 무엇을 바꿨는지 확인할 수 없습니다. PromptHub는 Git 방식 버전 관리에 초점을 두며, Braintrust와 LangSmith도 버전 기록을 보관합니다.
+- 여러 도구가 지원합니다. Promptfoo에는 Ollama 공급자가 내장되어 있고, LM Studio 등 로컬 서버는 OpenAI 호환 공급자 설정(기본 URL 지정)으로 연결합니다. 다른 도구는 OpenAI 호환 사용자 지정 엔드포인트 문서를 확인하십시오.
+- 예. 흔한 조합은 CI/CD 테스트에 Promptfoo, 평가에 Braintrust 또는 Confident AI, 프로덕션 트레이싱에 LangSmith를 쓰는 것입니다. 겹치는 기능에 이중으로 비용을 내지 마십시오. Braintrust와 Promptfoo는 모두 테스트를 다룹니다.
+- Braintrust는 무료 Starter(처리 데이터 1 GB, 점수 1만 개, 무제한 사용자)와 월 $249 Pro가 있습니다. Promptfoo Community 버전은 무료 오픈소스이며 유료 Enterprise가 있습니다. PromptHub는 공개 프롬프트가 무료이고 Team은 사용자당 월 $20입니다. LangSmith Developer는 시트당 $0(월 5천 트레이스), Plus는 시트당 월 $39입니다. Confident AI는 무료(주 5회 테스트 실행), Starter는 월 $200(좌석 무제한)입니다. Vellum 
+- 필요에 따라 다릅니다. Promptfoo Community는 무료 오픈소스이며 레드 티밍은 월 1만 프로브로 제한됩니다. Braintrust Starter는 처리 데이터 1 GB, 점수 1만 개, 무제한 사용자를 포함합니다. Confident AI 무료 플랜은 1 GB-월의 트레이스 span과 주 5회 테스트 실행(2석)을 제공합니다. LangSmith Developer는 1석 $0, 월 5천 트레이스입니다. PromptHub는 공개 프롬프트가 무료입니다.
+- 팀이 pass/fail 이상으로 출력 품질을 점수 매겨야 할 때 Braintrust로 전환하십시오 — 예를 들어 어조, 사실적 정확성 또는 브랜드 정렬. Promptfoo는 CI/CD에서 이진 정확성 테스트에 뛰어납니다. Braintrust는 human-in-the-loop 점수 매기기, LLM 판사, 시간이 지남에 따라 개선되는 ground truth 데이터셋을 추가합니다.
+- LangChain 팀에게 LangSmith와 Vellum은 어떻게 다릅니까?
+- LangSmith는 LangChain이 만든 도구로 트레이싱, 평가, 프롬프트 버전 관리를 제공하므로 LangChain 팀에게 더 직접적인 선택입니다. Vellum은 별도의 LLM 개발 플랫폼이었지만 현재 웹사이트는 개인 AI 어시스턴트를 내세우며, 현재의 Vellum-LangChain 연동은 확인하지 못했습니다.
+- 이전에는 LLM 개발 플랫폼으로 소개되었으나 현재 웹사이트는 개인 AI 어시스턴트를 판매합니다. 프롬프트 엔지니어링 요금제는 없습니다.
+- Ollama 공급자가 내장된 프롬프트 CI/CD 테스트용 오픈소스 CLI. Community 버전은 무료.
+- LangChain의 트레이싱, 평가, 프롬프트 버전 관리 도구. Developer 시트당 $0; Plus 시트당 월 $39.
+- 프롬프트가 최종 사용자에게 제공되면 LangSmith나 Braintrust로 트레이싱과 모니터링을 추가해 지연 시간, 비용, 품질을 확인하십시오.
+- **Confident AI** — 50개 이상의 내장 평가 메트릭과 red teaming. Braintrust의 대안. Starter 월 $200(좌석 무제한)
+- **Vellum** — 이전에는 LLM 개발 플랫폼으로 소개됨. 현재 웹사이트는 개인 AI 어시스턴트를 판매하므로 사용 전 지원 여부를 확인하십시오
+- **Promptfoo** — 오픈소스 CI/CD 테스팅. YAML 구성, GitHub Actions 통합. Community 버전 무료
+- **LangSmith** — LangChain의 트레이싱, 평가, 프롬프트 버전 관리. 다른 프레임워크도 지원. Developer 무료 / Plus 시트당 월 $39
+- PromptQuorum: 멀티모델 디스패치 (평가, 테스트, 배포 전에 GPT, Claude, Gemini 및 25개 이상의 모델을 나란히 비교)
+- Vellum: 현재 웹사이트는 개인 AI 어시스턴트를 소개합니다. 도입 전 플랫폼 지원을 확인하십시오
+- 5가지 병목과 해당 도구. 이 그림은 Vellum의 방향 전환 이전 것입니다. 배포·모니터링에는 LangSmith나 Braintrust를 검토하십시오.
+- **[PromptQuorum](/features)은 한 단계에 집중합니다. 하나의 프롬프트를 여러 AI 모델에 동시에 보내고 답변을 나란히 비교하는 것입니다.** Braintrust에도 모델 비교용 Playground가 있지만 평가와 관찰 가능성이 중심입니다. PromptQuorum으로는 모델이나 프롬프트 버전을 정하기 전에 GPT, Claude, Gemini, Ollama 로컬 모델의 답변을 확인할 수 있습니다.\n\n따라서 자연스러운 첫 단계입니다: 모델 비교 → 선택 → 평가(Braintrust), 테스트(Promptfoo),
+- **Braintrust는 평가·관찰 가능성 플랫폼으로, 2026년 2월 [8천만 달러 Series B](https://www.braintrust.dev/blog/announcing-series-b)를 발표했습니다.** 프로덕션 트레이싱(span, 지연 시간, 비용), LLM 판정과 사람 피드백, CI/CD 품질 게이트, 프롬프트 버전 관리, 모델 비교용 Playground를 제공합니다. 핵심 흐름은 평가 정의, 자동 실행, 사람의 채점, 기준 데이터셋 구축입니다.
+- 가격: Starter 무료(처리 데이터 1 GB, 점수 1만 개, 무제한 사용자). Pro 월 $249. Enterprise 맞춤형
+- Vellum은 아직 프롬프트 엔지니어링 도구일까? 2026년에 달라진 점
+- **Vellum 웹사이트는 더 이상 프롬프트 엔지니어링 플랫폼을 내세우지 않고 개인 AI 어시스턴트를 판매합니다.** 회사는 호스팅형 어시스턴트 플랫폼의 종료를 발표했으며, 데이터 내보내기는 2026년 12월 13일에 마감됩니다([종료 공지](https://www.vellum.ai/vellum-assistant-platform-shutdown)). 이 공지는 어시스턴트에 관한 것입니다. 프롬프트, 워크플로, 평가에 관한 기존 개발자 문서는 아직 온라인에 있지만, 확인 시점에 [변경 로그](https://docs.vellum.ai/c
+- 문서에 있는 개발자 기능: 프롬프트 버전 관리, 워크플로, 평가, 배포
+- 기존 사용자: 프롬프트와 테스트 데이터를 내보내고 대안을 준비하십시오
+- 같은 용도의 대안: LangSmith(프롬프트 환경, 트레이싱) 또는 Braintrust(프롬프트 버전, 평가)
+- 가격: vellum.ai에는 프롬프트 엔지니어링 요금제가 없으며, 가격 페이지는 개인 어시스턴트용입니다
+- **Promptfoo는 무료 오픈소스 선택지입니다.** YAML 구성으로 테스트를 실행하는 CLI 도구로 CI/CD와 통합되며 레드 티밍(탈옥 탐지, 유해성 점수)을 포함합니다. 비용 없이 테스트를 시작하기에 좋습니다.
+- Ollama 공급자 내장. LM Studio 등 로컬 서버는 OpenAI 호환 설정으로 연결
+- 2026년 3월 인수 발표 이후 OpenAI 소속. 프로젝트 측은 MIT 라이선스 오픈소스로 유지된다고 밝힘
+- **LangChain의 LangSmith는 트레이싱, 평가, 프롬프트 버전 관리를 제공합니다.** 프로덕션의 프롬프트, 모델 호출, 토큰 수를 기록해 오류를 디버깅하고 테스트 데이터를 만들 수 있습니다. LangChain과 긴밀하게 통합되며 다른 프레임워크와 모델 공급자도 지원합니다.
+- 프로덕션의 LangChain 애플리케이션에 잘 맞음
+- **Confident AI(오픈소스 DeepEval 프레임워크 기반)는 자동 평가 분야에서 Braintrust의 대안입니다.** Braintrust가 사람 피드백과 데이터셋 축적에 초점을 두는 반면 Confident AI는 사전 구축 메트릭을 강조합니다. 공급업체는 50개 이상의 연구 기반 메트릭(응답 관련성, 환각, 유해성, G-Eval 등)을 제시합니다. 추가 트레이싱은 GB-월당 $1, Braintrust Pro의 추가 데이터는 GB당 $3이며 두 단위는 다릅니다.
+- **7가지 도구의 기능 비교입니다.** 등급은 공급업체 문서를 바탕으로 한 편집부 요약이며 테스트 결과가 아닙니다.
+- **모든 팀 — 모델 선택:** 스택을 정하기 전에 PromptQuorum(무료)으로 GPT, Claude, Gemini, 로컬 모델을 나란히 비교하십시오.
+- **프로덕션 배포:** LangSmith 또는 Braintrust(트레이싱/모니터링) + Promptfoo(CI/CD 테스팅) + Braintrust 또는 Confident AI(오프라인 평가)
+- **LangChain 집중 사용:** LangSmith(가장 긴밀한 LangChain 통합) + Promptfoo(단위 테스트) + Confident AI 또는 Braintrust(오프라인 평가)
+- **엔터프라이즈(거버넌스 중요):** PromptHub(버전 기록과 권한) + Braintrust 또는 Confident AI(평가 거버넌스) + LangSmith(프로덕션 트레이싱)
+- 팀 유형별 권장 구성. 이 그림은 Vellum의 방향 전환 이전 것이므로 Vellum 자리에는 LangSmith나 Braintrust를 검토하십시오.
+- **마지막으로 프로덕션 도구 추가:** 프롬프트가 최종 사용자에게 제공되면 LangSmith나 Braintrust로 트레이싱과 모니터링을 추가하십시오.
+- 1일차부터 PromptHub나 Git으로 버전 관리를 하십시오. 프롬프트 변경은 코드 커밋처럼 병합 전에 검토하십시오.
+- LangSmith나 Braintrust처럼 프롬프트에 맞춘 도구를 사용하십시오. 호출마다 프롬프트, 응답, 비용을 기록합니다.
+- 흔한 실수 4가지: 겹치는 도구 구매, CI/CD 테스트 생략, 늦은 버전 관리, 일반 관찰 도구에만 의존. 그림의 Vellum 자리에는 LangSmith나 Braintrust를 검토하십시오.
+- **데이터 상주 요구 사항은 EU, 의료, 금융 및 규제 산업의 팀에서 어떤 도구가 적합한지에 영향을 미칩니다.** 유료 플랜을 선택하기 전에 검토하십시오. 법률 자문이 아닙니다.
+- **Braintrust:** 공급업체는 SOC 2 Type II 준수, Enterprise의 HIPAA BAA, Enterprise의 온프레미스 또는 호스팅 배포를 안내합니다([가격](https://www.braintrust.dev/pricing)).
+- **Vellum:** 웹사이트가 현재 다른 제품을 내세우므로 데이터 처리와 기존 계정 지원을 공급업체에 문의하십시오.
+- **Promptfoo:** 자체 컴퓨터나 인프라에서 실행됩니다. 단, 테스트 프롬프트는 설정한 모델 공급자에게 전송됩니다.
+- **LangSmith:** 가격 페이지에 따르면 클라우드 데이터는 미국 또는 EU에 저장되며, 자체 호스팅과 하이브리드 배포는 Enterprise 옵션입니다.
+- **PromptQuorum:** [개인정보 처리방침](/ko/privacy)에 따르면 프롬프트, API 키, 응답은 브라우저에서 처리되어 선택한 AI 공급자에게 직접 전송되므로 해당 공급자의 약관이 적용됩니다.
+- 2026년의 주요 프롬프트 엔지니어링 도구는 무엇입니까?
+- 2026년에 자주 비교되는 도구는 Braintrust(평가), Confident AI(자동 LLM 평가), Promptfoo(오픈소스 CI/CD 테스트), PromptHub(버전 관리), LangSmith(트레이싱·관찰 가능성), PromptQuorum(멀티모델 비교)입니다. Vellum도 자주 언급되지만 현재 웹사이트는 개인 AI 어시스턴트를 내세웁니다. 대부분의 팀은 2~3개면 충분합니다.
+- Braintrust는 평가에 강한 선택지로, LLM 판정, 사람의 피드백, 기준 데이터를 만들기 위한 데이터셋 관리를 지원합니다. 평가를 정의해 자동 실행하고 사람이 점수를 매겨 재사용 가능한 데이터셋으로 만들 수 있습니다. Promptfoo는 CI/CD의 테스트 기반 평가를 위한 무료 대안입니다.
+- 예. 두 명 이상이 프롬프트를 편집하면 버전 관리가 중요해집니다. 버전 관리가 없으면 어떤 버전이 배포됐는지 알 수 없고, 회귀가 생겨도 되돌리거나 누가 무엇을 바꿨는지 확인할 수 없습니다. PromptHub는 Git 방식 버전 관리에 초점을 두며, Braintrust와 LangSmith도 버전 기록을 보관합니다.
+- 여러 도구가 지원합니다. Promptfoo에는 Ollama 공급자가 내장되어 있고, LM Studio 등 로컬 서버는 OpenAI 호환 공급자 설정(기본 URL 지정)으로 연결합니다. 다른 도구는 OpenAI 호환 사용자 지정 엔드포인트 문서를 확인하십시오.
+- 예. 흔한 조합은 CI/CD 테스트에 Promptfoo, 평가에 Braintrust 또는 Confident AI, 프로덕션 트레이싱에 LangSmith를 쓰는 것입니다. 겹치는 기능에 이중으로 비용을 내지 마십시오. Braintrust와 Promptfoo는 모두 테스트를 다룹니다.
+- Braintrust는 무료 Starter(처리 데이터 1 GB, 점수 1만 개, 무제한 사용자)와 월 $249 Pro가 있습니다. Promptfoo Community 버전은 무료 오픈소스이며 유료 Enterprise가 있습니다. PromptHub는 공개 프롬프트가 무료이고 Team은 사용자당 월 $20입니다. LangSmith Developer는 시트당 $0(월 5천 트레이스), Plus는 시트당 월 $39입니다. Confident AI는 무료(주 5회 테스트 실행), Starter는 월 $200(좌석 무제한)입니다. Vellum 
+- 필요에 따라 다릅니다. Promptfoo Community는 무료 오픈소스이며 레드 티밍은 월 1만 프로브로 제한됩니다. Braintrust Starter는 처리 데이터 1 GB, 점수 1만 개, 무제한 사용자를 포함합니다. Confident AI 무료 플랜은 1 GB-월의 트레이스 span과 주 5회 테스트 실행(2석)을 제공합니다. LangSmith Developer는 1석 $0, 월 5천 트레이스입니다. PromptHub는 공개 프롬프트가 무료입니다.
+- 팀이 pass/fail 이상으로 출력 품질을 점수 매겨야 할 때 Braintrust로 전환하십시오 — 예를 들어 어조, 사실적 정확성 또는 브랜드 정렬. Promptfoo는 CI/CD에서 이진 정확성 테스트에 뛰어납니다. Braintrust는 human-in-the-loop 점수 매기기, LLM 판사, 시간이 지남에 따라 개선되는 ground truth 데이터셋을 추가합니다.
+- LangChain 팀에게 LangSmith와 Vellum은 어떻게 다릅니까?
+- LangSmith는 LangChain이 만든 도구로 트레이싱, 평가, 프롬프트 버전 관리를 제공하므로 LangChain 팀에게 더 직접적인 선택입니다. Vellum은 별도의 LLM 개발 플랫폼이었지만 현재 웹사이트는 개인 AI 어시스턴트를 내세우며, 현재의 Vellum-LangChain 연동은 확인하지 못했습니다.
+- [Vellum 종료 공지](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 어시스턴트 플랫폼 관련 발표; [변경 로그](https://docs.vellum.ai/changelog)
+- [PromptHub 가격](https://www.prompthub.us/pricing) — 버전 관리 플랫폼 요금제
+- [LangSmith 문서](https://docs.langchain.com/langsmith/home) — 공식 문서; 요금제는 [LangChain 가격 페이지](https://www.langchain.com/pricing)
+- [Confident AI 가격](https://www.confident-ai.com/pricing); [Braintrust](https://www.braintrust.dev/pricing); [Promptfoo](https://www.promptfoo.dev/pricing/)
