@@ -1,0 +1,174 @@
+
+## 2026-12-11 (vs HEAD)
+- Best Local LLM UI for Viewing Reasoning Tokens (2026)
+- <strong>Open WebUI is our pick for viewing reasoning tokens from local models: it shows a model's thinking in a collapsible \"Thought\" block above the final answer and works with Ollama and OpenAI-compatible backends.</strong> LM Studio is the simpler choice if you want a desktop app with model dow
+- Open WebUI shows reasoning in a collapsible Thought block and integrates natively with Ollama. LM Studio is the simpler desktop app, with thinking controls for supported models. SillyTavern suits prompt and character work, Jan is an open-source desktop alternative to LM Studio, and LibreChat fits de
+- Open WebUI shows model thinking in a collapsible \"Thought\" block and connects natively to Ollama; it is source-available under its own license
+- LM Studio offers thinking controls for supported models and is free to use at home and at work
+- Overall pick: Open WebUI, with a collapsible reasoning display, native Ollama support and self-hosting
+- Lightweight pick: Jan, an open-source (Apache 2.0) desktop app
+- Developer pick: LibreChat, a self-hosted chat platform for several model providers
+- Open WebUI is our pick for viewing reasoning tokens from local models, with LM Studio as the simpler beginner alternative.
+- <strong>Open WebUI</strong> is a self-hosted, browser-based interface built around Ollama that also connects to OpenAI-compatible APIs. It reads reasoning from a separate field or from tags such as &lt;think&gt; and shows it in a collapsible \"Thought\" block ([documentation](https://docs.openwebui.
+- <strong>LM Studio</strong> is a desktop app for Windows, macOS and Linux that combines model search, download and chat. For supported models it shows a thinking control: some offer a simple on/off switch, others several reasoning-effort levels. LM Studio is closed source and [free to use at home and
+- <strong>SillyTavern</strong> (AGPL-3.0) is a highly configurable frontend built around prompt presets, character cards and lorebooks that connects to KoboldAI, Ollama, OpenAI-compatible APIs and many other backends. You can inspect reasoning output with it, but its strength is control over prompts a
+- <strong>Jan</strong> is a free, open-source (Apache 2.0) desktop app from Menlo Research. Its [changelog](https://www.jan.ai/changelog) for version 0.8.3 describes a combined timeline for reasoning and tool use. Whether reasoning displays cleanly still depends on the model's chat template. Latest re
+- <strong>LibreChat</strong> (MIT license) is a self-hosted chat platform for several model providers, including local OpenAI-compatible backends. It has reasoning settings per provider; its \"thinkingDisplay\" option applies to Anthropic's Claude models, not to local ones. Latest release: [v0.8.9](ht
+- Open WebUI License, self-hosted
+- Closed source, free incl. work
+- Which local reasoning models can I use with these UIs?
+- Common examples are Qwen3, DeepSeek-R1 and GPT-OSS, which [Ollama's thinking documentation](https://docs.ollama.com/capabilities/thinking) uses to show how reasoning is returned separately from the answer. Which one fits depends mainly on your RAM or VRAM.
+- How do I change the reasoning effort or turn thinking off?
+- In Open WebUI, open Advanced Params and set \"think (Ollama)\" to true, false or a level such as low, medium or high ([documentation](https://docs.openwebui.com/features/models/reasoning-models)). In LM Studio, use the thinking control shown for the model. Not every model supports every level.
+- Beste lokale LLM-Oberfläche für Reasoning-Token (2026)
+- <strong>Open WebUI ist unsere Wahl, um Reasoning-Token lokaler Modelle zu sehen: Es zeigt das Nachdenken in einem einklappbaren „Thought“-Block über der Antwort und arbeitet mit Ollama und OpenAI-kompatiblen Backends.</strong> LM Studio ist die einfachere Wahl, wenn Sie statt einer selbst gehosteten
+- Open WebUI zeigt das Reasoning in einem einklappbaren Thought-Block und bindet Ollama nativ ein. LM Studio ist die einfachere Desktop-App mit Thinking-Steuerung für unterstützte Modelle. SillyTavern eignet sich für Prompt- und Charakterarbeit, Jan ist eine Open-Source-Alternative zu LM Studio, und L
+- Open WebUI zeigt das Nachdenken des Modells in einem einklappbaren „Thought“-Block und bindet Ollama nativ ein; der Quellcode steht unter eigener Lizenz
+- LM Studio bietet Thinking-Steuerung für unterstützte Modelle und ist privat wie beruflich kostenlos
+- Gesamtsieger: Open WebUI mit einklappbarer Reasoning-Anzeige, nativer Ollama-Anbindung und Self-Hosting
+- Schlanke Alternative: Jan, eine Open-Source-Desktop-App (Apache 2.0)
+- Für Entwickler: LibreChat, eine selbst gehostete Chat-Plattform für mehrere Modellanbieter
+- Open WebUI ist unsere Wahl für die Anzeige von Reasoning-Token lokaler Modelle, LM Studio die einfachere Alternative für Einsteiger.
+- <strong>Open WebUI</strong> ist eine selbst gehostete Browser-Oberfläche rund um Ollama, die sich auch mit OpenAI-kompatiblen APIs verbindet. Sie liest das Reasoning aus einem eigenen Feld oder aus Tags wie &lt;think&gt; und zeigt es in einem einklappbaren „Thought“-Block ([Dokumentation](https://do
+- <strong>LM Studio</strong> ist eine Desktop-App für Windows, macOS und Linux, die Modellsuche, Download und Chat bündelt. Für unterstützte Modelle zeigt sie eine Thinking-Steuerung: manche mit Ein/Aus-Schalter, andere mit mehreren Reasoning-Effort-Stufen. LM Studio ist nicht quelloffen und [privat w
+- <strong>SillyTavern</strong> (AGPL-3.0) ist eine sehr konfigurierbare Oberfläche rund um Prompt-Presets, Charakterkarten und Lorebooks, die sich mit KoboldAI, Ollama, OpenAI-kompatiblen APIs und vielen weiteren Backends verbindet. Reasoning-Ausgaben lassen sich damit prüfen, die Stärke liegt aber in
+- <strong>Jan</strong> ist eine kostenlose Open-Source-Desktop-App (Apache 2.0) von Menlo Research. Das [Changelog](https://www.jan.ai/changelog) zu Version 0.8.3 beschreibt eine gemeinsame Zeitleiste für Reasoning und Tool-Nutzung. Ob das Reasoning sauber angezeigt wird, hängt weiterhin vom Chat-Temp
+- <strong>LibreChat</strong> (MIT-Lizenz) ist eine selbst gehostete Chat-Plattform für mehrere Modellanbieter, auch für lokale OpenAI-kompatible Backends. Sie bietet Reasoning-Einstellungen je Anbieter; die Option „thinkingDisplay“ gilt für Claude-Modelle von Anthropic, nicht für lokale. Neueste Versi
+- Open WebUI License, Self-Hosting
+- Proprietär, auch beruflich gratis
+- Welche lokalen Reasoning-Modelle kann ich mit diesen Oberflächen nutzen?
+- Gängige Beispiele sind Qwen3, DeepSeek-R1 und GPT-OSS; an ihnen zeigt [Ollamas Thinking-Dokumentation](https://docs.ollama.com/capabilities/thinking), wie das Reasoning getrennt von der Antwort zurückkommt. Welches passt, hängt vor allem von Ihrem RAM oder VRAM ab.
+- Wie ändere ich den Reasoning-Aufwand oder schalte das Denken ab?
+- In Open WebUI öffnen Sie die Advanced Params und setzen „think (Ollama)“ auf true, false oder eine Stufe wie low, medium oder high ([Dokumentation](https://docs.openwebui.com/features/models/reasoning-models)). In LM Studio nutzen Sie die beim Modell angezeigte Thinking-Steuerung. Nicht jedes Modell
+- Comparatif Open WebUI, LM Studio, SillyTavern, Jan et LibreChat pour voir les tokens de raisonnement d'un LLM local, et quoi vérifier avant de choisir.
+- <strong>Open WebUI est notre choix pour voir les tokens de raisonnement des modèles locaux : la réflexion s’affiche dans un bloc « Thought » repliable au-dessus de la réponse, avec Ollama et les backends compatibles OpenAI.</strong> LM Studio est plus simple si vous préférez une application de burea
+- Open WebUI affiche le raisonnement dans un bloc Thought repliable et s’intègre nativement à Ollama. LM Studio est l’application de bureau plus simple, avec un réglage de réflexion pour les modèles compatibles. SillyTavern convient au travail sur les prompts et personnages, Jan est une alternative op
+- Open WebUI affiche la réflexion dans un bloc « Thought » repliable et se connecte nativement à Ollama ; son code est disponible sous sa propre licence
+- LM Studio propose un réglage de réflexion pour les modèles compatibles et est gratuit à la maison comme au travail
+- Choix global : Open WebUI, avec raisonnement repliable, intégration Ollama native et auto-hébergement
+- Alternative légère : Jan, application de bureau open source (Apache 2.0)
+- Pour les développeurs : LibreChat, plateforme de chat auto-hébergée multi-fournisseurs
+- Open WebUI est notre choix pour voir le raisonnement des modèles locaux, LM Studio l’alternative plus simple pour débuter.
+- <strong>Open WebUI</strong> est une interface web auto-hébergée, pensée pour Ollama et compatible avec les API de type OpenAI. Elle lit le raisonnement dans un champ séparé ou dans des balises comme &lt;think&gt; et l’affiche dans un bloc « Thought » repliable ([documentation](https://docs.openwebui
+- <strong>LM Studio</strong> est une application de bureau pour Windows, macOS et Linux qui réunit recherche, téléchargement et chat. Pour les modèles compatibles, elle affiche un réglage de réflexion : simple interrupteur pour certains, plusieurs niveaux d’effort pour d’autres. LM Studio est propriét
+- <strong>SillyTavern</strong> (AGPL-3.0) est une interface très configurable autour de préréglages de prompts, fiches de personnages et lorebooks, reliée à KoboldAI, Ollama, aux API compatibles OpenAI et à de nombreux autres backends. On peut y inspecter le raisonnement, mais sa force est le contrôle
+- <strong>Jan</strong> est une application de bureau gratuite et open source (Apache 2.0) de Menlo Research. Le [journal des versions](https://www.jan.ai/changelog) de la 0.8.3 décrit une chronologie unique pour le raisonnement et les outils. La qualité d’affichage dépend toujours du gabarit de chat d
+- <strong>LibreChat</strong> (licence MIT) est une plateforme de chat auto-hébergée pour plusieurs fournisseurs, y compris des backends locaux compatibles OpenAI. Elle propose des réglages de raisonnement par fournisseur ; l’option « thinkingDisplay » concerne les modèles Claude d’Anthropic, pas les m
+- Open WebUI License, auto-hébergé
+- Propriétaire, gratuit au travail
+- Quels modèles de raisonnement locaux utiliser avec ces interfaces ?
+- Qwen3, DeepSeek-R1 et GPT-OSS sont des exemples courants ; la [documentation « thinking » d’Ollama](https://docs.ollama.com/capabilities/thinking) s’en sert pour montrer comment le raisonnement est renvoyé à part. Le choix dépend surtout de votre RAM ou VRAM.
+- Comment régler l’effort de raisonnement ou désactiver la réflexion ?
+- Dans Open WebUI, ouvrez les Advanced Params et réglez « think (Ollama) » sur true, false ou un niveau comme low, medium ou high ([documentation](https://docs.openwebui.com/features/models/reasoning-models)). Dans LM Studio, utilisez le réglage affiché pour le modèle. Tous les modèles n’acceptent pas
+- <strong>ローカルモデルの推論トークンを見るなら、私たちのおすすめはOpen WebUIです。思考内容を回答の上の折りたためる「Thought」ブロックに表示し、OllamaやOpenAI互換バックエンドで使えます。</strong>自分でホストするブラウザアプリより、モデルのダウンロード機能付きのデスクトップアプリがよい場合はLM Studioが手軽です。表示はモデルの出力形式にも左右されるため、使う予定のモデルで試してください。
+- Open WebUIは推論を折りたためるThoughtブロックに表示し、Ollamaとネイティブに連携します。LM Studioは対応モデル向けの思考設定がある手軽なデスクトップアプリです。SillyTavernはプロンプトやキャラクター作業向き、JanはLM Studioに代わるオープンソース、LibreChatは複数プロバイダーを使う開発者向きです。
+- Open WebUIはモデルの思考を折りたためる「Thought」ブロックに表示し、Ollamaと直接連携します。独自ライセンスでソースを公開しています
+- LM Studioは対応モデルに思考の設定があり、個人でも仕事でも無料で使えます
+- 総合おすすめ：Open WebUI。推論の折りたたみ表示、Ollama連携、セルフホスト対応
+- 軽量な選択肢：Jan。オープンソース(Apache 2.0)のデスクトップアプリ
+- 開発者向け：LibreChat。複数のプロバイダーに対応するセルフホスト型チャット
+- ローカルモデルの推論表示ならOpen WebUIがおすすめで、初心者にはLM Studioが手軽です。
+- <strong>Open WebUI</strong>はOllamaを中心とするセルフホスト型のブラウザUIで、OpenAI互換APIにも接続できます。推論を専用フィールドや&lt;think&gt;などのタグから読み取り、折りたためる「Thought」ブロックに表示します([ドキュメント](https://docs.openwebui.com/features/models/reasoning-models))。[ライセンス](https://github.com/open-webui/open-webui/blob/main/LICENSE)はソース公開型でMITではありません。小規模な利
+- <strong>LM Studio</strong>はWindows、macOS、Linux向けのデスクトップアプリで、モデルの検索、ダウンロード、チャットをまとめて行えます。対応モデルでは思考の設定が表示され、オン/オフのみのものと複数の推論レベルを選べるものがあります。非オープンソースで、[個人でも仕事でも無料](https://lmstudio.ai/blog/free-for-work)です。最新版は[0.4.31](https://lmstudio.ai/changelog/lmstudio)(2026年12月9日)です。弱点は設定がモデル次第で、外部から取り込んだファイルでは出ない
+- <strong>SillyTavern</strong>(AGPL-3.0)は、プロンプトプリセット、キャラクターカード、ロアブックを中心とした設定の自由度が高いUIで、KoboldAI、Ollama、OpenAI互換APIなど多くのバックエンドに接続できます。推論の確認もできますが、強みはプロンプトと文脈の制御です。最新版は[1.19.1](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)(2026年11月19日)です。弱点は習得に時間がかかること。プロンプト設計やキャラクター利用に向いています。
+- <strong>Jan</strong>はMenlo Researchによる無料のオープンソース(Apache 2.0)デスクトップアプリです。バージョン0.8.3の[変更履歴](https://www.jan.ai/changelog)には、推論とツール利用をまとめて表示するタイムラインが記載されています。きれいに表示できるかはモデルのチャットテンプレートにも左右されます。最新版は[v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8)(2026年10月28日)です。LM Studioに代わるオープンソースを求める人向けです。
+- <strong>LibreChat</strong>(MITライセンス)は複数プロバイダー対応のセルフホスト型チャットで、ローカルのOpenAI互換バックエンドも使えます。推論の設定はプロバイダーごとにあり、「thinkingDisplay」はAnthropicのClaude向けで、ローカルモデル向けではありません。最新版は[v0.8.9](https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.8.9)(2026年11月17日)です。弱点はYAMLの設定と自前の運用が必要なこと。ローカルとクラウドを併用する開発者向けです。
+- Open WebUI License、セルフホスト
+- 代表例はQwen3、DeepSeek-R1、GPT-OSSです。[Ollamaの思考機能のドキュメント](https://docs.ollama.com/capabilities/thinking)では、これらを例に推論が回答と別に返る仕組みを説明しています。どれが合うかは主にRAMやVRAMで決まります。
+- Open WebUIではAdvanced Paramsを開き、「think (Ollama)」をtrue、false、またはlow・medium・highなどのレベルに設定します([ドキュメント](https://docs.openwebui.com/features/models/reasoning-models))。LM Studioではモデルに表示される思考の設定を使います。すべてのレベルに対応するとは限りません。
+- 本地LLM推理token最佳界面对比（2026年）
+- <strong>想看本地模型的推理过程，我们推荐 Open WebUI：它把思考内容放在回答上方可折叠的“Thought”区块里，支持 Ollama 和兼容 OpenAI 的后端。</strong>如果你更想要自带模型下载的桌面应用，而不是自行部署的网页应用，LM Studio 更省事。实际显示效果仍取决于模型的输出格式，请用你打算使用的模型实测。
+- Open WebUI 用可折叠的 Thought 区块显示推理，并原生支持 Ollama。LM Studio 是更简单的桌面应用，对支持的模型提供思考开关。SillyTavern 适合提示词和角色玩法，Jan 是 LM Studio 的开源替代品，LibreChat 适合同时使用多家模型服务的开发者。
+- Open WebUI 用可折叠的“Thought”区块显示模型思考，原生连接 Ollama；它以自有许可证公开源码
+- LM Studio 对支持的模型提供思考设置，个人和工作使用都免费
+- 综合首选：Open WebUI，推理可折叠、原生支持 Ollama、可自行部署
+- 轻量之选：Jan，开源（Apache 2.0）桌面应用
+- 开发者之选：LibreChat，支持多家模型服务的自部署聊天平台
+- 查看本地模型推理过程，我们推荐 Open WebUI；新手可以选更简单的 LM Studio。
+- <strong>Open WebUI</strong> 是以 Ollama 为核心的自部署网页界面，也能连接兼容 OpenAI 的 API。它从独立字段或 &lt;think&gt; 等标签中读取推理内容，并显示在可折叠的“Thought”区块里（[文档](https://docs.openwebui.com/features/models/reasoning-models)）。它的[许可证](https://github.com/open-webui/open-webui/blob/main/LICENSE)公开源码但并非 MIT：限制移除 Open WebUI 品牌标识，小规模部署等情形除
+- <strong>LM Studio</strong> 是支持 Windows、macOS 和 Linux 的桌面应用，集模型搜索、下载和聊天于一体。对支持的模型会显示思考设置：有的是开关，有的可选多档推理强度。它不开源，[个人和工作使用都免费](https://lmstudio.ai/blog/free-for-work)。最新版本：[0.4.31](https://lmstudio.ai/changelog/lmstudio)（2026 年 12 月 9 日）。不足：设置取决于模型，从别处导入的文件可能没有。适合：不想搭服务器或 Docker、下载即用的人。
+- <strong>SillyTavern</strong>（AGPL-3.0）是高度可配置的前端，围绕提示词预设、角色卡和世界书构建，可连接 KoboldAI、Ollama、兼容 OpenAI 的 API 等许多后端。它能查看推理内容，但强项在于控制提示词和上下文。最新版本：[1.19.1](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)（2026 年 11 月 19 日）。不足：上手门槛较高。适合：提示词工程和角色类玩法。
+- <strong>Jan</strong> 是 Menlo Research 推出的免费开源（Apache 2.0）桌面应用。其 0.8.3 版的[更新日志](https://www.jan.ai/changelog)介绍了把推理与工具调用合并显示的时间线。能否清晰显示仍取决于模型的对话模板。最新版本：[v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8)（2026 年 10 月 28 日）。适合：想要开源版 LM Studio 体验的用户。
+- <strong>LibreChat</strong>（MIT 许可证）是支持多家模型服务的自部署聊天平台，也能接本地的 OpenAI 兼容后端。它按服务商提供推理设置；其中的“thinkingDisplay”选项针对 Anthropic 的 Claude 模型，而非本地模型。最新版本：[v0.8.9](https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.8.9)（2026 年 11 月 17 日）。不足：需要配置 YAML 文件并自己运行服务。适合：本地与云端模型并用的开发者。
+- 常见的有 Qwen3、DeepSeek-R1 和 GPT-OSS，[Ollama 的思考功能文档](https://docs.ollama.com/capabilities/thinking)就用它们说明推理内容如何与回答分开返回。选哪个主要看你的内存或显存。
+- 在 Open WebUI 中打开 Advanced Params，把“think (Ollama)”设为 true、false 或 low、medium、high 等级别（[文档](https://docs.openwebui.com/features/models/reasoning-models)）。在 LM Studio 中使用模型对应的思考设置。并非每个模型都支持所有级别。
+- Mejor UI de LLM local para ver el razonamiento (2026)
+- Comparativa de Open WebUI, LM Studio, SillyTavern, Jan y LibreChat para ver los tokens de razonamiento de un LLM local, y qué comprobar antes de elegir.
+- <strong>Open WebUI es nuestra elección para ver los tokens de razonamiento de modelos locales: muestra el razonamiento en un bloque «Thought» plegable sobre la respuesta y funciona con Ollama y backends compatibles con OpenAI.</strong> LM Studio es más sencillo si prefieres una app de escritorio con
+- Open WebUI muestra el razonamiento en un bloque Thought plegable y se integra de forma nativa con Ollama. LM Studio es la app de escritorio más sencilla, con control de razonamiento en los modelos compatibles. SillyTavern sirve para prompts y personajes, Jan es una alternativa de código abierto a LM
+- Open WebUI muestra el razonamiento en un bloque «Thought» plegable y se conecta de forma nativa a Ollama; su código está disponible bajo licencia propia
+- LM Studio ofrece control de razonamiento en modelos compatibles y es gratis en casa y en el trabajo
+- Elección general: Open WebUI, con razonamiento plegable, soporte nativo de Ollama y autoalojamiento
+- Opción ligera: Jan, app de escritorio de código abierto (Apache 2.0)
+- Para desarrolladores: LibreChat, plataforma de chat autoalojada para varios proveedores
+- Open WebUI es nuestra elección para ver el razonamiento de modelos locales, y LM Studio la alternativa más sencilla para empezar.
+- <strong>Open WebUI</strong> es una interfaz web autoalojada pensada para Ollama que también se conecta a APIs compatibles con OpenAI. Lee el razonamiento de un campo aparte o de etiquetas como &lt;think&gt; y lo muestra en un bloque «Thought» plegable ([documentación](https://docs.openwebui.com/feat
+- <strong>LM Studio</strong> es una app de escritorio para Windows, macOS y Linux que reúne búsqueda, descarga y chat. En modelos compatibles muestra un control de razonamiento: unos con interruptor, otros con varios niveles de esfuerzo. Es de código cerrado y [gratis en casa y en el trabajo](https://
+- <strong>SillyTavern</strong> (AGPL-3.0) es una interfaz muy configurable basada en preajustes de prompts, fichas de personaje y lorebooks, que se conecta a KoboldAI, Ollama, APIs compatibles con OpenAI y muchos otros backends. Permite revisar el razonamiento, pero su fuerte es el control de prompts 
+- <strong>Jan</strong> es una app de escritorio gratuita y de código abierto (Apache 2.0) de Menlo Research. El [registro de cambios](https://www.jan.ai/changelog) de la 0.8.3 describe una línea de tiempo conjunta para razonamiento y herramientas. Que se vea bien depende también de la plantilla de cha
+- <strong>LibreChat</strong> (licencia MIT) es una plataforma de chat autoalojada para varios proveedores, incluidos backends locales compatibles con OpenAI. Tiene ajustes de razonamiento por proveedor; su opción «thinkingDisplay» se aplica a los modelos Claude de Anthropic, no a los locales. Última v
+- Open WebUI License, autoalojado
+- Código cerrado, gratis en el trabajo
+- ¿Qué modelos locales de razonamiento puedo usar con estas interfaces?
+- Ejemplos habituales son Qwen3, DeepSeek-R1 y GPT-OSS; la [documentación de razonamiento de Ollama](https://docs.ollama.com/capabilities/thinking) los usa para mostrar cómo se devuelve separado de la respuesta. Cuál te conviene depende sobre todo de tu RAM o VRAM.
+- ¿Cómo cambio el esfuerzo de razonamiento o lo desactivo?
+- En Open WebUI, abre Advanced Params y pon «think (Ollama)» en true, false o un nivel como low, medium o high ([documentación](https://docs.openwebui.com/features/models/reasoning-models)). En LM Studio usa el control que aparece para el modelo. No todos los modelos admiten todos los niveles.
+- Melhor UI de LLM local para ver o raciocínio (2026)
+- Comparativo entre Open WebUI, LM Studio, SillyTavern, Jan e LibreChat para ver os tokens de raciocínio de um LLM local, e o que checar antes de escolher.
+- <strong>O Open WebUI é a nossa escolha para ver os tokens de raciocínio de modelos locais: ele mostra o raciocínio em um bloco “Thought” recolhível acima da resposta e funciona com Ollama e backends compatíveis com OpenAI.</strong> O LM Studio é mais simples se você prefere um app de desktop com dow
+- O Open WebUI mostra o raciocínio em um bloco Thought recolhível e integra o Ollama de forma nativa. O LM Studio é o app de desktop mais simples, com controle de raciocínio nos modelos compatíveis. O SillyTavern serve para prompts e personagens, o Jan é uma alternativa de código aberto ao LM Studio e
+- O Open WebUI mostra o raciocínio em um bloco “Thought” recolhível e se conecta nativamente ao Ollama; o código é disponibilizado sob licença própria
+- O LM Studio tem controle de raciocínio nos modelos compatíveis e é gratuito em casa e no trabalho
+- Escolha geral: Open WebUI, com raciocínio recolhível, suporte nativo ao Ollama e auto-hospedagem
+- Opção leve: Jan, app de desktop de código aberto (Apache 2.0)
+- Para desenvolvedores: LibreChat, plataforma de chat auto-hospedada para vários provedores
+- O Open WebUI é a nossa escolha para ver o raciocínio de modelos locais, e o LM Studio a alternativa mais simples para começar.
+- <strong>Open WebUI</strong> é uma interface web auto-hospedada feita para o Ollama que também se conecta a APIs compatíveis com OpenAI. Ele lê o raciocínio em um campo separado ou em tags como &lt;think&gt; e o mostra em um bloco “Thought” recolhível ([documentação](https://docs.openwebui.com/featur
+- <strong>LM Studio</strong> é um app de desktop para Windows, macOS e Linux que reúne busca, download e chat. Em modelos compatíveis mostra um controle de raciocínio: alguns com liga/desliga, outros com vários níveis de esforço. É de código fechado e [gratuito em casa e no trabalho](https://lmstudio.
+- <strong>SillyTavern</strong> (AGPL-3.0) é uma interface muito configurável baseada em presets de prompt, fichas de personagem e lorebooks, que se conecta a KoboldAI, Ollama, APIs compatíveis com OpenAI e muitos outros backends. Dá para inspecionar o raciocínio, mas o forte é o controle de prompts e 
+- <strong>Jan</strong> é um app de desktop gratuito e de código aberto (Apache 2.0) da Menlo Research. O [changelog](https://www.jan.ai/changelog) da versão 0.8.3 descreve uma linha do tempo única para raciocínio e uso de ferramentas. A exibição ainda depende do template de chat do modelo. Versão mais
+- <strong>LibreChat</strong> (licença MIT) é uma plataforma de chat auto-hospedada para vários provedores, inclusive backends locais compatíveis com OpenAI. Há ajustes de raciocínio por provedor; a opção “thinkingDisplay” vale para os modelos Claude da Anthropic, não para os locais. Versão mais recent
+- Open WebUI License, auto-hospedado
+- Código fechado, grátis no trabalho
+- Quais modelos locais de raciocínio posso usar com essas interfaces?
+- Exemplos comuns são Qwen3, DeepSeek-R1 e GPT-OSS; a [documentação de thinking do Ollama](https://docs.ollama.com/capabilities/thinking) usa esses modelos para mostrar como o raciocínio volta separado da resposta. A escolha depende principalmente da sua RAM ou VRAM.
+- Como mudar o esforço de raciocínio ou desligar o pensamento?
+- No Open WebUI, abra Advanced Params e defina “think (Ollama)” como true, false ou um nível como low, medium ou high ([documentação](https://docs.openwebui.com/features/models/reasoning-models)). No LM Studio, use o controle mostrado para o modelo. Nem todo modelo aceita todos os níveis.
+- أفضل واجهة LLM محلية لعرض رموز التفكير (2026)
+- <strong>اختيارنا لعرض رموز التفكير في النماذج المحلية هو Open WebUI: يعرض تفكير النموذج في قسم «Thought» قابل للطي فوق الإجابة، ويعمل مع Ollama والخوادم المتوافقة مع OpenAI.</strong> ويعد LM Studio أبسط إن كنت تفضّل تطبيقاً مكتبياً يتضمن تنزيل النماذج على تطبيق ويب تستضيفه بنفسك. ويظل العرض مرتبطاً 
+- يعرض Open WebUI التفكير في قسم Thought قابل للطي ويتكامل مباشرة مع Ollama. وLM Studio تطبيق مكتبي أبسط يوفر التحكم بالتفكير للنماذج المدعومة. ويناسب SillyTavern العمل على الموجهات والشخصيات، وJan بديل مفتوح المصدر لـ LM Studio، أما LibreChat فيلائم المطورين الذين يستخدمون عدة مزودين.
+- يعرض Open WebUI تفكير النموذج في قسم «Thought» قابل للطي ويتصل مباشرة بـ Ollama، ومصدره متاح بترخيص خاص به
+- يوفر LM Studio التحكم بالتفكير للنماذج المدعومة، وهو مجاني في المنزل والعمل
+- الاختيار العام: Open WebUI بعرض قابل للطي للتفكير ودعم مباشر لـ Ollama واستضافة ذاتية
+- خيار خفيف: Jan، تطبيق مكتبي مفتوح المصدر (Apache 2.0)
+- للمطورين: LibreChat، منصة محادثة ذاتية الاستضافة لعدة مزودين
+- اختيارنا لعرض تفكير النماذج المحلية هو Open WebUI، ويأتي LM Studio بديلاً أبسط للمبتدئين.
+- <strong>Open WebUI</strong> واجهة ويب تستضيفها بنفسك، مبنية حول Ollama وتتصل أيضاً بواجهات متوافقة مع OpenAI. تقرأ التفكير من حقل منفصل أو من وسوم مثل &lt;think&gt; وتعرضه في قسم «Thought» قابل للطي ([التوثيق](https://docs.openwebui.com/features/models/reasoning-models)). [ترخيصها](https://github.co
+- <strong>LM Studio</strong> تطبيق مكتبي لأنظمة Windows وmacOS وLinux يجمع البحث عن النماذج وتنزيلها والمحادثة. يعرض للنماذج المدعومة أداة تحكم بالتفكير: بعضها بمفتاح تشغيل وإيقاف وبعضها بعدة مستويات. وهو مغلق المصدر و[مجاني في المنزل والعمل](https://lmstudio.ai/blog/free-for-work). أحدث إصدار: [0.4.3
+- <strong>SillyTavern</strong> (AGPL-3.0) واجهة واسعة الإعداد مبنية حول قوالب الموجهات وبطاقات الشخصيات وكتب العالم، وتتصل بـ KoboldAI وOllama والواجهات المتوافقة مع OpenAI وغيرها. يمكنك فحص التفكير بها، لكن قوتها في التحكم بالموجهات والسياق. أحدث إصدار: [1.19.1](https://github.com/SillyTavern/SillyTa
+- <strong>Jan</strong> تطبيق مكتبي مجاني مفتوح المصدر (Apache 2.0) من Menlo Research. يصف [سجل التغييرات](https://www.jan.ai/changelog) للإصدار 0.8.3 خطاً زمنياً موحداً للتفكير واستخدام الأدوات. ويظل وضوح العرض مرتبطاً بقالب المحادثة للنموذج. أحدث إصدار: [v0.8.8](https://github.com/janhq/jan/releases/
+- <strong>LibreChat</strong> (ترخيص MIT) منصة محادثة ذاتية الاستضافة لعدة مزودين، منها الخوادم المحلية المتوافقة مع OpenAI. فيها إعدادات للتفكير حسب المزود، وخيار «thinkingDisplay» يخص نماذج Claude من Anthropic لا النماذج المحلية. أحدث إصدار: [v0.8.9](https://github.com/LibreChat-AI/LibreChat/releases
+- Open WebUI License، ذاتي الاستضافة
+- ما نماذج التفكير المحلية التي يمكنني استخدامها مع هذه الواجهات؟
+- من الأمثلة الشائعة Qwen3 وDeepSeek-R1 وGPT-OSS، ويستخدمها [توثيق التفكير في Ollama](https://docs.ollama.com/capabilities/thinking) لشرح إرجاع التفكير منفصلاً عن الإجابة. ويتوقف الأنسب أساساً على حجم RAM أو VRAM لديك.
+- كيف أغير جهد التفكير أو أوقفه؟
+- في Open WebUI افتح Advanced Params واضبط «think (Ollama)» على true أو false أو مستوى مثل low أو medium أو high ([التوثيق](https://docs.openwebui.com/features/models/reasoning-models)). وفي LM Studio استخدم أداة التحكم الظاهرة للنموذج. لا تدعم كل النماذج كل المستويات.
+- 로컬 LLM 추론 토큰 보기에 좋은 UI (2026년)
+- <strong>로컬 모델의 추론 토큰을 보려면 Open WebUI를 추천합니다. 모델의 생각을 답변 위의 접을 수 있는 \"Thought\" 블록에 보여 주며, Ollama와 OpenAI 호환 백엔드에서 작동합니다.</strong> 직접 호스팅하는 웹 앱보다 모델 다운로드가 내장된 데스크톱 앱을 원한다면 LM Studio가 더 간단합니다. 표시 결과는 모델의 출력 형식에도 좌우되므로 사용할 모델로 직접 시험해 보십시오.
+- Open WebUI는 추론을 접을 수 있는 Thought 블록에 보여 주고 Ollama와 기본 연동됩니다. LM Studio는 지원 모델에 추론 설정을 제공하는 더 간단한 데스크톱 앱입니다. SillyTavern은 프롬프트와 캐릭터 작업에, Jan은 LM Studio의 오픈 소스 대안으로, LibreChat은 여러 공급자를 쓰는 개발자에게 맞습니다.
+- Open WebUI는 모델의 생각을 접을 수 있는 \"Thought\" 블록에 표시하고 Ollama에 기본 연결됩니다. 자체 라이선스로 소스를 공개합니다
+- LM Studio는 지원 모델에 추론 설정을 제공하며 개인과 업무 용도 모두 무료입니다
+- 종합 추천: Open WebUI. 접을 수 있는 추론 표시, Ollama 기본 지원, 자체 호스팅
+- 가벼운 선택: Jan. 오픈 소스(Apache 2.0) 데스크톱 앱
+- 개발자용: LibreChat. 여러 모델 공급자를 지원하는 자체 호스팅 채팅 플랫폼
+- 로컬 모델의 추론을 보려면 Open WebUI를 추천하며, 초보자에게는 LM Studio가 더 간단합니다.
+- <strong>Open WebUI</strong>는 Ollama를 중심으로 한 자체 호스팅 웹 UI로 OpenAI 호환 API에도 연결됩니다. 별도 필드나 &lt;think&gt; 같은 태그에서 추론을 읽어 접을 수 있는 \"Thought\" 블록에 표시합니다([문서](https://docs.openwebui.com/features/models/reasoning-models)). [라이선스](https://github.com/open-webui/open-webui/blob/main/LICENSE)는 소스를 공개하지만 MIT가 아니며
+- <strong>LM Studio</strong>는 모델 검색, 다운로드, 채팅을 한데 묶은 Windows, macOS, Linux용 데스크톱 앱입니다. 지원 모델에는 추론 설정이 나타나며, 켜기/끄기만 되는 모델도 있고 여러 단계를 고를 수 있는 모델도 있습니다. 소스 비공개이며 [개인과 업무 용도 모두 무료](https://lmstudio.ai/blog/free-for-work)입니다. 최신 버전: [0.4.31](https://lmstudio.ai/changelog/lmstudio), 2026년 12월 9일. 단점: 설정은 모델
+- <strong>SillyTavern</strong>(AGPL-3.0)은 프롬프트 프리셋, 캐릭터 카드, 로어북 중심의 설정 폭이 넓은 프런트엔드로 KoboldAI, Ollama, OpenAI 호환 API 등 많은 백엔드에 연결됩니다. 추론 확인도 가능하지만 강점은 프롬프트와 문맥 제어입니다. 최신 버전: [1.19.1](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1), 2026년 11월 19일. 단점: 익히기가 더 어렵습니다. 프롬프트 엔지니어링과 캐릭터 작업에 적합
+- <strong>Jan</strong>은 Menlo Research의 무료 오픈 소스(Apache 2.0) 데스크톱 앱입니다. 0.8.3 버전 [변경 기록](https://www.jan.ai/changelog)에는 추론과 도구 사용을 함께 보여 주는 타임라인이 나옵니다. 깔끔한 표시 여부는 모델의 채팅 템플릿에도 달려 있습니다. 최신 버전: [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8), 2026년 10월 28일. LM Studio의 오픈 소스 대안을 원하는 사용자에게 적합합
+- <strong>LibreChat</strong>(MIT 라이선스)은 로컬 OpenAI 호환 백엔드를 포함해 여러 공급자를 지원하는 자체 호스팅 채팅 플랫폼입니다. 공급자별 추론 설정이 있으며, \"thinkingDisplay\" 옵션은 Anthropic의 Claude 모델용이고 로컬 모델용이 아닙니다. 최신 버전: [v0.8.9](https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.8.9), 2026년 11월 17일. 단점: YAML 파일을 설정하고 서비스를 직접 운영해야 합니다.
+- Open WebUI License, 자체 호스팅
+- 이 UI들에서 어떤 로컬 추론 모델을 쓸 수 있습니까?
+- 흔한 예는 Qwen3, DeepSeek-R1, GPT-OSS이며, [Ollama의 thinking 문서](https://docs.ollama.com/capabilities/thinking)는 이 모델들로 추론이 답변과 분리되어 반환되는 방식을 설명합니다. 어떤 모델이 맞는지는 주로 RAM이나 VRAM에 달려 있습니다.
+- 추론 강도를 바꾸거나 생각 기능을 끄려면 어떻게 합니까?
+- Open WebUI에서는 Advanced Params를 열어 \"think (Ollama)\"를 true, false 또는 low, medium, high 같은 단계로 설정합니다([문서](https://docs.openwebui.com/features/models/reasoning-models)). LM Studio에서는 해당 모델에 표시되는 추론 설정을 사용합니다. 모든 모델이 모든 단계를 지원하지는 않습니다.

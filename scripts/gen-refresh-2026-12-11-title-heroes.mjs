@@ -10,6 +10,9 @@ import sharp from 'sharp'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 const ALL = [
+  ['best-ai-text-to-speech-for-content-creators', 'best-ai-text-to-speech-for-content-creators-overview-hero', 'prompt-bites'],
+  ['rtx-4060-vs-rtx-3060-12gb', 'rtx-4060-vs-rtx-3060-12gb-overview-hero', 'prompt-bites'],
+  ['sglang-vs-vllm-local-serving', 'sglang-vs-vllm-local-serving-overview-hero', 'prompt-bites'],
   ['local-llm-raspberry-pi-5', 'local-llm-raspberry-pi-5-overview-hero', 'prompt-bites'],
   ['best-egpu-ollama-macbook', 'best-egpu-ollama-macbook-overview-hero', 'prompt-bites'],
   ['best-budget-ai-laptop-under-1000', 'best-budget-ai-laptop-under-1000-overview-hero', 'prompt-bites'],
