@@ -282,7 +282,7 @@
       ]
     },
     "local-llm-on-laptop": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1676,7 +1676,7 @@
       ]
     },
     "multimodal-local-llms": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -4960,7 +4960,7 @@
       "images": []
     },
     "how-to-reduce-prompt-brittleness": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-29",
       "hasSections": true,
@@ -6687,7 +6687,7 @@
       "images": []
     },
     "run-ai-on-tablet-ipad-android": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -9855,7 +9855,7 @@
       "images": []
     },
     "private-llm-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -10647,7 +10647,7 @@
       "images": []
     },
     "tokforge-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-03",
       "hasSections": true,
@@ -10737,7 +10737,7 @@
       "images": []
     },
     "secret-ai-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-19",
       "hasSections": true,
@@ -11709,7 +11709,7 @@
       "images": []
     },
     "llamatik-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-19",
       "hasSections": true,
@@ -11943,7 +11943,7 @@
       "images": []
     },
     "frankly-ai-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12015,7 +12015,7 @@
       "images": []
     },
     "coil-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12141,7 +12141,7 @@
       "images": []
     },
     "speechbrain-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -12213,7 +12213,7 @@
       "images": []
     },
     "arynwood-mcp-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13059,7 +13059,7 @@
       "images": []
     },
     "anarlog-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13383,7 +13383,7 @@
       "images": []
     },
     "ensu-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13455,7 +13455,7 @@
       "images": []
     },
     "caelum-review": {
-      "dateModified": "2026-10-21",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-19",
       "hasSections": true,
@@ -13599,7 +13599,7 @@
       "images": []
     },
     "compactifai-app-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13653,7 +13653,7 @@
       "images": []
     },
     "genva-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -14535,7 +14535,7 @@
       "images": []
     },
     "omlx-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-18",
       "hasSections": true,
@@ -15255,7 +15255,7 @@
       "images": []
     },
     "mlx-audio-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -15435,7 +15435,7 @@
       "images": []
     },
     "ecc-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -19848,7 +19848,7 @@
       "images": []
     },
     "eu-800w-balcony-solar-standard-2027": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -19992,7 +19992,7 @@
       "images": []
     },
     "balcony-solar-industry-overview": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -20035,7 +20035,7 @@
       ]
     },
     "balcony-solar-global-market-overview": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -20827,7 +20827,7 @@
       ]
     },
     "jackery-balcony-solar": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
@@ -20870,7 +20870,7 @@
       ]
     },
     "bluetti-balcony-solar": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
