@@ -26,6 +26,7 @@ import { Content } from './Content'
 import { LessonView } from './LessonView'
 import { QuizRouter } from './QuizRouter'
 import { ResultsView } from './ResultsView'
+import { ResultsBoundary } from './ResultsBoundary'
 import { ShareBar } from './ShareBar'
 import { FreeWishLine, LessonTuner, TuneBadge } from './TopicTuner'
 import { SHARE_COPY, shareCopyFor } from './copy/share'
@@ -188,7 +189,9 @@ export function AcademyApp({ lang, topics }: { lang: AcademyLang; topics: TopicS
       ) : state.view === 'quiz' && state.programme ? (
         <QuizRouter tx={ltx} programme={state.programme} update={update} postJson={postJson} errorText={(code) => errorText(ltx, code)} />
       ) : state.view === 'results' && state.programme && programmeScore(state.programme) ? (
-        <ResultsView tx={tx} lang={lang} programme={state.programme} update={update} />
+        <ResultsBoundary key={state.programme.id} message={tx.errorGeneric} backLabel={tx.backToProgramme} onBack={() => update((s) => ({ ...s, view: 'programme' }))}>
+          <ResultsView tx={tx} lang={lang} programme={state.programme} update={update} />
+        </ResultsBoundary>
       ) : state.view === 'lesson' && state.programme ? (
         <>
           {/* Keyed by lesson: tutor and wand chats never carry over into another lesson. */}
