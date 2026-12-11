@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   reviewSlug: 'lm-studio-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { desktopApp: true, builtInEngine: true, voice: true },
-  lastVerifiedDate: '2026-11-14',
-  lastUpstreamUpdate: '2026-10-31', // LM Studio 0.4.28, official changelog, re-read 2026-11-14
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-09', // LM Studio 0.4.31, official changelog, re-read 2026-12-11
   lastUpstreamUpdateSource: 'https://lmstudio.ai/changelog/lmstudio',
 }

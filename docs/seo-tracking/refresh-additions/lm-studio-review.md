@@ -1,0 +1,38 @@
+
+## 2026-12-11 (vs HEAD~1)
+- Current version is 0.4.31, released December 9, 2026, per the official [changelog](https://lmstudio.ai/changelog/lmstudio)
+- LM Studio has no fixed hardware minimum beyond running one of the supported platforms above — the practical limit is whichever model you load, since larger models need more RAM (or VRAM, for GPU acceleration) to run at usable speed. Note that the official macOS build specifically requires Apple Sili
+- The current version is 0.4.31, released December 9, 2026, per the official [changelog](https://lmstudio.ai/changelog/lmstudio). Version 0.4.0, released in January 2026, added the headless `llmster` daemon, parallel requests, and a redesigned interface.
+- Official release notes for each LM Studio version, used to confirm version 0.4.31 and its release date.
+- Die aktuelle Version ist 0.4.31, veröffentlicht am 9. Dezember 2026, laut offiziellem [Changelog](https://lmstudio.ai/changelog/lmstudio)
+- LM Studio hat außer dem Betrieb auf einer der oben genannten unterstützten Plattformen keine feste Hardware-Mindestanforderung — die praktische Grenze setzt das jeweils geladene Modell, da größere Modelle mehr RAM (oder VRAM für GPU-Beschleunigung) für nutzbare Geschwindigkeit benötigen. Beachten Si
+- Die aktuelle Version ist 0.4.31, veröffentlicht am 9. Dezember 2026, laut offiziellem [Changelog](https://lmstudio.ai/changelog/lmstudio). Version 0.4.0 vom Januar 2026 brachte den Headless-Daemon `llmster`, parallele Anfragen und eine überarbeitete Oberfläche.
+- Offizielle Release Notes zu jeder LM-Studio-Version, verwendet zur Bestätigung von Version 0.4.31 und ihres Veröffentlichungsdatums.
+- La version actuelle est la 0.4.31, publiée le 9 décembre 2026, selon le [journal des modifications](https://lmstudio.ai/changelog/lmstudio) officiel
+- LM Studio n\'a pas de configuration matérielle minimale fixe au-delà de faire tourner l\'une des plateformes prises en charge ci-dessus — la limite pratique dépend du modèle chargé, les modèles plus volumineux nécessitant plus de RAM (ou de VRAM, pour l\'accélération GPU) pour une vitesse utilisable
+- La version actuelle est la 0.4.31, publiée le 9 décembre 2026, selon le [journal des modifications](https://lmstudio.ai/changelog/lmstudio) officiel. La version 0.4.0, sortie en janvier 2026, a introduit le démon sans interface `llmster`, les requêtes parallèles et une interface repensée.
+- Notes de version officielles de chaque version de LM Studio, utilisées pour confirmer la version 0.4.31 et sa date de publication.
+- La versión actual es la 0.4.31, publicada el 9 de diciembre de 2026, según el [registro de cambios](https://lmstudio.ai/changelog/lmstudio) oficial
+- LM Studio no tiene un mínimo de hardware fijo más allá de ejecutar una de las plataformas compatibles anteriores — el límite práctico depende del modelo que cargue, ya que los modelos más grandes necesitan más RAM (o VRAM, para aceleración por GPU) para una velocidad utilizable. Tenga en cuenta que 
+- La versión actual es la 0.4.31, publicada el 9 de diciembre de 2026, según el [registro de cambios](https://lmstudio.ai/changelog/lmstudio) oficial. La versión 0.4.0, de enero de 2026, añadió el demonio sin interfaz `llmster`, las solicitudes en paralelo y una interfaz rediseñada.
+- Notas de versión oficiales de cada versión de LM Studio, usadas para confirmar la versión 0.4.31 y su fecha de publicación.
+- A versão atual é a 0.4.31, lançada em 9 de dezembro de 2026, segundo o [changelog](https://lmstudio.ai/changelog/lmstudio) oficial
+- O LM Studio não tem um mínimo de hardware fixo além de rodar uma das plataformas suportadas acima — o limite prático depende do modelo carregado, já que modelos maiores exigem mais RAM (ou VRAM, para aceleração por GPU) para velocidade utilizável. Observe que o build oficial para macOS exige especif
+- A versão atual é a 0.4.31, lançada em 9 de dezembro de 2026, segundo o [changelog](https://lmstudio.ai/changelog/lmstudio) oficial. A versão 0.4.0, de janeiro de 2026, trouxe o daemon sem interface `llmster`, solicitações em paralelo e uma interface redesenhada.
+- Notas de versão oficiais de cada versão do LM Studio, usadas para confirmar a versão 0.4.31 e sua data de lançamento.
+- 現行バージョンは0.4.31で、公式の[変更履歴](https://lmstudio.ai/changelog/lmstudio)によれば2026年12月9日にリリースされました
+- LM Studio自体には、上記の対応プラットフォームのいずれかを実行できること以外に固定のハードウェア最小要件はありません——実際の制約はどのモデルを読み込むかによります。大きなモデルほど、使い物になる速度で動かすためにより多くのRAM（GPUアクセラレーションを使う場合はVRAM）が必要になるためです。なお、公式macOSビルドは特にApple Siliconを必要とし、現行のドキュメントによればIntel Mac向けの対応ビルドはありません。 現行バージョンは0.4.31で、公式の[変更履歴](https://lmstudio.ai/changelog/lmstudio)によれば2026
+- 現行バージョンは0.4.31で、公式の[変更履歴](https://lmstudio.ai/changelog/lmstudio)によれば2026年12月9日にリリースされました。2026年1月の0.4.0では、ヘッドレスデーモン`llmster`、並列リクエスト、刷新されたUIが加わりました。
+- 各バージョンの公式リリースノート。バージョン0.4.31とそのリリース日の確認に使用。
+- 当前版本为0.4.31，根据官方[更新日志](https://lmstudio.ai/changelog/lmstudio)，发布于2026年12月9日
+- 除了能运行上述受支持的平台之一外，LM Studio本身没有固定的最低硬件要求——实际限制取决于您加载的模型，因为更大的模型需要更多RAM（若使用GPU加速则是VRAM）才能达到可用的速度。请注意，官方macOS构建版本特别要求Apple Silicon；根据当前文档，没有受支持的Intel Mac构建版本。 当前版本为0.4.31，根据官方[更新日志](https://lmstudio.ai/changelog/lmstudio)，发布于2026年12月9日。
+- 当前版本为0.4.31，根据官方[更新日志](https://lmstudio.ai/changelog/lmstudio)，发布于2026年12月9日。2026年1月发布的0.4.0新增了无界面守护进程`llmster`、并行请求和重新设计的界面。
+- 每个LM Studio版本的官方发布说明，用于确认0.4.31版本及其发布日期。
+- 현재 버전은 0.4.31이며, 공식 [변경 내역](https://lmstudio.ai/changelog/lmstudio)에 따르면 2026년 12월 9일에 출시되었습니다
+- LM Studio 자체는 위에 나열된 지원 플랫폼 중 하나를 실행할 수 있는 것 외에는 고정된 최소 하드웨어 요구 사항이 없습니다 — 실질적인 한계는 로드하는 모델에 따라 달라집니다. 더 큰 모델일수록 사용 가능한 속도로 실행하려면 더 많은 RAM(GPU 가속의 경우 VRAM)이 필요합니다. 공식 macOS 빌드는 특별히 Apple Silicon이 필요하며, 현재 문서에 따르면 지원되는 Intel Mac 빌드는 없습니다. 현재 버전은 0.4.31이며, 공식 [변경 내역](https://lmstudio.ai/changelog/lmst
+- 현재 버전은 0.4.31이며, 공식 [변경 내역](https://lmstudio.ai/changelog/lmstudio)에 따르면 2026년 12월 9일에 출시되었습니다. 2026년 1월의 0.4.0에서는 헤드리스 데몬 `llmster`, 병렬 요청, 새롭게 디자인된 인터페이스가 추가되었습니다.
+- LM Studio 각 버전의 공식 릴리스 노트로, 0.4.31 버전과 출시일을 확인하는 데 사용했습니다.
+- الإصدار الحالي هو 0.4.31، وقد صدر في 9 ديسمبر 2026 وفقًا لـ[سجل التغييرات](https://lmstudio.ai/changelog/lmstudio) الرسمي
+- لا يفرض LM Studio بحد ذاته حدًّا أدنى ثابتًا للعتاد بخلاف تشغيل إحدى المنصّات المدعومة أعلاه — والقيد الفعلي هو النموذج الذي تُحمِّله، إذ تحتاج النماذج الأكبر حجمًا إلى ذاكرة RAM أكثر (أو VRAM لتسريع GPU) لتحقيق سرعة قابلة للاستخدام. لاحظ أن البناء الرسمي لـmacOS يتطلب تحديدًا شريحة Apple Silicon؛ و
+- الإصدار الحالي هو 0.4.31، وقد صدر في 9 ديسمبر 2026 وفقًا لـ[سجل التغييرات](https://lmstudio.ai/changelog/lmstudio) الرسمي. أضاف الإصدار 0.4.0 الصادر في يناير 2026 خدمة `llmster` العاملة دون واجهة رسومية، والطلبات المتوازية، وواجهة مُعاد تصميمها.
+- ملاحظات الإصدار الرسمية لكل إصدار من LM Studio، استُخدمت لتأكيد الإصدار 0.4.31 وتاريخ صدوره.
