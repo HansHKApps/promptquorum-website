@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Check GPU offload first.** `ollama ps` shows a Processor column such as `100% GPU` or a CPU/GPU split ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**Keep the context as small as the task allows.** Ollama defaults to a 4096-token context; a larger context needs more memory.",
+          "**Keep the context as small as the task allows.** Ollama's default context depends on VRAM (4k below 24 GiB, 32k from 24 GiB, 256k from 48 GiB); a larger context needs more memory.",
           "**Flash attention and KV cache quantization save memory,** which can let a model or context stay on the GPU. Ollama lists `q8_0` as about half the memory of `f16`.",
           "**Batching raises total throughput, not single-request speed.** It matters when several requests run at once.",
           "**Speculative decoding** in llama.cpp pairs a large model with a small draft model; the llama.cpp docs give no speedup figure.",
@@ -210,7 +210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Common Speed Optimization Mistakes",
         "items": [
-          "**Tuning before checking offload.** A model split between GPU and CPU is the usual cause of slow output; run `ollama ps` first.",
+          "**Tuning before checking offload.** A model split between GPU and CPU is a frequent cause of slow output; run `ollama ps` first.",
           "**Setting GPU memory utilization to the maximum on a shared GPU.** Other programs and the display need memory too; vLLM suggests values below 1.0 to reserve it.",
           "**Treating batch size as a latency setting.** Batching raises total throughput; one request does not finish sooner.",
           "**Trusting copied numbers.** Speedups quoted for other hardware, models or prompts rarely hold on your machine.",
@@ -223,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "What is the most effective way to speed up local LLM inference?",
-            "a": "Start by checking that the whole model runs on the GPU (`ollama ps` in Ollama). A model split between GPU and CPU is the most common cause of slow output. After that, reduce context size, try flash attention and a quantized KV cache, and measure each change with `ollama run <model> --verbose` or `llama-bench`."
+            "a": "Start by checking that the whole model runs on the GPU (`ollama ps` in Ollama). A model split between GPU and CPU is a frequent cause of slow output. After that, reduce context size, try flash attention and a quantized KV cache, and measure each change with `ollama run <model> --verbose` or `llama-bench`."
           },
           {
             "q": "Does batch processing improve single-request latency?",
@@ -251,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How does context length affect speed?",
-            "a": "A larger context needs more memory and more work per request. Ollama defaults to 4096 tokens and `OLLAMA_CONTEXT_LENGTH` changes it. Use only the context the task needs, and see [Long-Context Local LLMs](/local-llms/long-context-local-llms). The Ollama Modelfile reference lists 2048 for `num_ctx`, so the two Ollama pages disagree; set `num_ctx` explicitly if it matters."
+            "a": "A larger context needs more memory and more work per request. Ollama's default context depends on VRAM: 4k below 24 GiB, 32k from 24 GiB and 256k from 48 GiB ([Ollama docs](https://docs.ollama.com/context-length), read 2026-12-11). `OLLAMA_CONTEXT_LENGTH` or `num_ctx` overrides it; set one explicitly if it matters. Use only the context the task needs, and see [Long-Context Local LLMs](/local-llms/long-context-local-llms)."
           },
           {
             "q": "What is speculative decoding?",
@@ -362,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Prüfen Sie zuerst das GPU-Offload.** `ollama ps` zeigt eine Spalte Processor, etwa `100% GPU` oder eine CPU/GPU-Aufteilung ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**Halten Sie den Kontext so klein, wie die Aufgabe erlaubt.** Ollama verwendet standardmäßig 4096 Tokens Kontext; ein größerer Kontext braucht mehr Speicher.",
+          "**Halten Sie den Kontext so klein, wie die Aufgabe erlaubt.** Der Standardkontext von Ollama hängt vom VRAM ab (4k unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB); ein größerer Kontext braucht mehr Speicher.",
           "**Flash Attention und KV-Cache-Quantisierung sparen Speicher** und können so Modell oder Kontext auf der GPU halten. Ollama beschreibt `q8_0` mit etwa der Hälfte des Speichers von `f16`.",
           "**Batching erhöht den Gesamtdurchsatz, nicht die Geschwindigkeit einer einzelnen Anfrage.** Es lohnt sich bei mehreren gleichzeitigen Anfragen.",
           "**Speculative Decoding** in llama.cpp kombiniert ein großes Modell mit einem kleinen Entwurfsmodell; die llama.cpp-Dokumentation nennt keinen Beschleunigungswert.",
@@ -487,7 +487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Häufige Fehler bei der Geschwindigkeitsoptimierung",
         "items": [
-          "**Optimieren, bevor das Offload geprüft ist.** Ein zwischen GPU und CPU aufgeteiltes Modell ist die übliche Ursache langsamer Ausgabe; führen Sie zuerst `ollama ps` aus.",
+          "**Optimieren, bevor das Offload geprüft ist.** Ein zwischen GPU und CPU aufgeteiltes Modell ist eine häufige Ursache langsamer Ausgabe; führen Sie zuerst `ollama ps` aus.",
           "**GPU-Speicher-Auslastung auf einer geteilten GPU auf das Maximum setzen.** Auch andere Programme und die Anzeige brauchen Speicher; vLLM nennt Werte unter 1.0, um ihn zu reservieren.",
           "**Die Batch-Größe als Latenz-Einstellung verstehen.** Batching erhöht den Gesamtdurchsatz; eine einzelne Anfrage wird nicht schneller fertig.",
           "**Kopierten Zahlen vertrauen.** Beschleunigungen für andere Hardware, Modelle oder Prompts gelten auf Ihrem Rechner selten.",
@@ -500,7 +500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Was ist der wirksamste Weg, die lokale LLM-Inferenz zu beschleunigen?",
-            "a": "Prüfen Sie zuerst, ob das ganze Modell auf der GPU läuft (`ollama ps` in Ollama). Ein zwischen GPU und CPU aufgeteiltes Modell ist die häufigste Ursache langsamer Ausgabe. Danach verkleinern Sie den Kontext, probieren Flash Attention und einen quantisierten KV-Cache aus und messen jede Änderung mit `ollama run <Modell> --verbose` oder `llama-bench`."
+            "a": "Prüfen Sie zuerst, ob das ganze Modell auf der GPU läuft (`ollama ps` in Ollama). Ein zwischen GPU und CPU aufgeteiltes Modell ist eine häufige Ursache langsamer Ausgabe. Danach verkleinern Sie den Kontext, probieren Flash Attention und einen quantisierten KV-Cache aus und messen jede Änderung mit `ollama run <Modell> --verbose` oder `llama-bench`."
           },
           {
             "q": "Verbessert Batch-Verarbeitung die Latenz einer einzelnen Anfrage?",
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wie wirkt sich die Kontextlänge auf die Geschwindigkeit aus?",
-            "a": "Ein größerer Kontext braucht mehr Speicher und mehr Rechenarbeit pro Anfrage. Ollama verwendet standardmäßig 4096 Tokens, `OLLAMA_CONTEXT_LENGTH` ändert das. Nutzen Sie nur den Kontext, den die Aufgabe braucht, siehe [Lokale LLMs mit langem Kontext](/de/local-llms/long-context-local-llms). Die Modelfile-Referenz von Ollama nennt für `num_ctx` den Wert 2048, die beiden Ollama-Seiten widersprechen sich also; setzen Sie `num_ctx` ausdrücklich, wenn es darauf ankommt."
+            "a": "Ein größerer Kontext braucht mehr Speicher und mehr Rechenarbeit pro Anfrage. Der Standardkontext von Ollama hängt vom VRAM ab: 4k unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB ([Ollama-Dokumentation](https://docs.ollama.com/context-length), gelesen am 2026-12-11). `OLLAMA_CONTEXT_LENGTH` oder `num_ctx` überschreibt ihn; setzen Sie einen der beiden ausdrücklich, wenn es darauf ankommt. Nutzen Sie nur den Kontext, den die Aufgabe braucht, siehe [Lokale LLMs mit langem Kontext](/de/local-llms/long-context-local-llms)."
           },
           {
             "q": "Was ist Speculative Decoding?",
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Vérifiez d'abord le déchargement GPU.** `ollama ps` affiche une colonne Processor, par exemple `100% GPU` ou une répartition CPU/GPU ([FAQ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**Gardez le contexte aussi petit que la tâche le permet.** Ollama utilise par défaut un contexte de 4096 tokens ; un contexte plus grand demande plus de mémoire.",
+          "**Gardez le contexte aussi petit que la tâche le permet.** Le contexte par défaut d'Ollama dépend de la VRAM (4k sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB) ; un contexte plus grand demande plus de mémoire.",
           "**Flash Attention et la quantification du cache KV économisent de la mémoire,** ce qui peut garder modèle ou contexte sur le GPU. Ollama décrit `q8_0` comme environ la moitié de la mémoire de `f16`.",
           "**Le batching augmente le débit total, pas la vitesse d'une requête isolée.** Il compte quand plusieurs requêtes s'exécutent en même temps.",
           "**Le décodage spéculatif** de llama.cpp associe un grand modèle à un petit modèle brouillon ; la documentation de llama.cpp ne donne aucun chiffre d'accélération.",
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Erreurs courantes d'optimisation de la vitesse",
         "items": [
-          "**Régler avant d'avoir vérifié le déchargement.** Un modèle réparti entre GPU et CPU est la cause habituelle d'une sortie lente ; lancez d'abord `ollama ps`.",
+          "**Régler avant d'avoir vérifié le déchargement.** Un modèle réparti entre GPU et CPU est une cause fréquente d'une sortie lente ; lancez d'abord `ollama ps`.",
           "**Fixer l'utilisation de la mémoire GPU au maximum sur un GPU partagé.** D'autres programmes et l'affichage ont aussi besoin de mémoire ; vLLM suggère des valeurs inférieures à 1.0 pour en réserver.",
           "**Traiter la taille de batch comme un réglage de latence.** Le batching augmente le débit total ; une requête isolée ne se termine pas plus tôt.",
           "**Se fier à des chiffres copiés.** Les accélérations citées pour un autre matériel, modèle ou prompt se vérifient rarement chez vous.",
@@ -777,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Quel est le moyen le plus efficace d'accélérer l'inférence d'un LLM local ?",
-            "a": "Vérifiez d'abord que le modèle entier tourne sur le GPU (`ollama ps` dans Ollama). Un modèle réparti entre GPU et CPU est la cause la plus fréquente d'une sortie lente. Ensuite, réduisez le contexte, essayez Flash Attention et un cache KV quantifié, et mesurez chaque changement avec `ollama run <modèle> --verbose` ou `llama-bench`."
+            "a": "Vérifiez d'abord que le modèle entier tourne sur le GPU (`ollama ps` dans Ollama). Un modèle réparti entre GPU et CPU est une cause fréquente d'une sortie lente. Ensuite, réduisez le contexte, essayez Flash Attention et un cache KV quantifié, et mesurez chaque changement avec `ollama run <modèle> --verbose` ou `llama-bench`."
           },
           {
             "q": "Le traitement par lots améliore-t-il la latence d'une requête isolée ?",
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Comment la longueur du contexte affecte-t-elle la vitesse ?",
-            "a": "Un contexte plus grand demande plus de mémoire et plus de calcul par requête. Ollama utilise 4096 tokens par défaut, et `OLLAMA_CONTEXT_LENGTH` le modifie. N'utilisez que le contexte nécessaire ; voir [LLM locaux à long contexte](/fr/local-llms/long-context-local-llms). La référence Modelfile d'Ollama indique 2048 pour `num_ctx` : les deux pages d'Ollama se contredisent, donc définissez `num_ctx` explicitement si cela compte."
+            "a": "Un contexte plus grand demande plus de mémoire et plus de calcul par requête. Le contexte par défaut d'Ollama dépend de la VRAM : 4k sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB ([documentation Ollama](https://docs.ollama.com/context-length), lue le 2026-12-11). `OLLAMA_CONTEXT_LENGTH` ou `num_ctx` le remplace ; fixez l'un des deux explicitement si cela compte. N'utilisez que le contexte nécessaire ; voir [LLM locaux à long contexte](/fr/local-llms/long-context-local-llms)."
           },
           {
             "q": "Qu'est-ce que le décodage spéculatif ?",
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Revisa primero la descarga a GPU.** `ollama ps` muestra una columna Processor, como `100% GPU` o un reparto CPU/GPU ([FAQ de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**Mantén el contexto tan pequeño como permita la tarea.** Ollama usa por defecto un contexto de 4096 tokens; un contexto mayor necesita más memoria.",
+          "**Mantén el contexto tan pequeño como permita la tarea.** El contexto por defecto de Ollama depende de la VRAM (4k por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB); un contexto mayor necesita más memoria.",
           "**Flash Attention y la cuantización de la caché KV ahorran memoria,** lo que puede mantener el modelo o el contexto en la GPU. Ollama describe `q8_0` como cerca de la mitad de la memoria de `f16`.",
           "**El batching aumenta el rendimiento total, no la velocidad de una solicitud aislada.** Importa cuando varias solicitudes se ejecutan a la vez.",
           "**La decodificación especulativa** de llama.cpp combina un modelo grande con uno pequeño de borrador; la documentación de llama.cpp no da una cifra de aceleración.",
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Errores comunes al optimizar la velocidad",
         "items": [
-          "**Ajustar antes de revisar la descarga a GPU.** Un modelo repartido entre GPU y CPU es la causa habitual de una salida lenta; ejecuta primero `ollama ps`.",
+          "**Ajustar antes de revisar la descarga a GPU.** Un modelo repartido entre GPU y CPU es una causa frecuente de una salida lenta; ejecuta primero `ollama ps`.",
           "**Poner la utilización de memoria de la GPU al máximo en una GPU compartida.** Otros programas y la pantalla también necesitan memoria; vLLM sugiere valores menores de 1.0 para reservarla.",
           "**Tratar el tamaño de batch como un ajuste de latencia.** El batching eleva el rendimiento total; una solicitud aislada no termina antes.",
           "**Fiarse de cifras copiadas.** Las aceleraciones citadas para otro hardware, modelo o prompt rara vez se cumplen en tu máquina.",
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Cuál es la forma más eficaz de acelerar la inferencia de un LLM local?",
-            "a": "Comprueba primero que todo el modelo se ejecuta en la GPU (`ollama ps` en Ollama). Un modelo repartido entre GPU y CPU es la causa más común de una salida lenta. Después reduce el contexto, prueba Flash Attention y una caché KV cuantizada, y mide cada cambio con `ollama run <modelo> --verbose` o `llama-bench`."
+            "a": "Comprueba primero que todo el modelo se ejecuta en la GPU (`ollama ps` en Ollama). Un modelo repartido entre GPU y CPU es una causa frecuente de una salida lenta. Después reduce el contexto, prueba Flash Attention y una caché KV cuantizada, y mide cada cambio con `ollama run <modelo> --verbose` o `llama-bench`."
           },
           {
             "q": "¿El procesamiento por lotes mejora la latencia de una solicitud aislada?",
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cómo afecta la longitud del contexto a la velocidad?",
-            "a": "Un contexto mayor necesita más memoria y más trabajo por solicitud. Ollama usa 4096 tokens por defecto y `OLLAMA_CONTEXT_LENGTH` lo cambia. Usa solo el contexto que necesita la tarea; consulta [LLM locales de contexto largo](/es/local-llms/long-context-local-llms). La referencia de Modelfile de Ollama indica 2048 para `num_ctx`, así que las dos páginas de Ollama no coinciden; define `num_ctx` explícitamente si importa."
+            "a": "Un contexto mayor necesita más memoria y más trabajo por solicitud. El contexto por defecto de Ollama depende de la VRAM: 4k por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB ([documentación de Ollama](https://docs.ollama.com/context-length), leída el 2026-12-11). `OLLAMA_CONTEXT_LENGTH` o `num_ctx` lo sustituye; fija uno de los dos explícitamente si importa. Usa solo el contexto que necesita la tarea; consulta [LLM locales de contexto largo](/es/local-llms/long-context-local-llms)."
           },
           {
             "q": "¿Qué es la decodificación especulativa?",
@@ -1193,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Verifique primeiro o offload para a GPU.** `ollama ps` mostra uma coluna Processor, como `100% GPU` ou uma divisão CPU/GPU ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**Mantenha o contexto tão pequeno quanto a tarefa permitir.** O Ollama usa por padrão um contexto de 4096 tokens; um contexto maior exige mais memória.",
+          "**Mantenha o contexto tão pequeno quanto a tarefa permitir.** O contexto padrão do Ollama depende da VRAM (4k abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB); um contexto maior exige mais memória.",
           "**Flash Attention e a quantização do cache KV economizam memória,** o que pode manter modelo ou contexto na GPU. O Ollama descreve `q8_0` como cerca de metade da memória de `f16`.",
           "**O batching aumenta o throughput total, não a velocidade de uma requisição isolada.** Ele importa quando várias requisições rodam ao mesmo tempo.",
           "**A decodificação especulativa** do llama.cpp combina um modelo grande com um modelo rascunho pequeno; a documentação do llama.cpp não informa um número de aceleração.",
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Erros comuns ao otimizar a velocidade",
         "items": [
-          "**Ajustar antes de verificar o offload.** Um modelo dividido entre GPU e CPU é a causa habitual de saída lenta; rode `ollama ps` primeiro.",
+          "**Ajustar antes de verificar o offload.** Um modelo dividido entre GPU e CPU é uma causa frequente de saída lenta; rode `ollama ps` primeiro.",
           "**Colocar a utilização de memória da GPU no máximo em uma GPU compartilhada.** Outros programas e a tela também precisam de memória; o vLLM sugere valores abaixo de 1.0 para reservá-la.",
           "**Tratar o tamanho do batch como ajuste de latência.** O batching aumenta o throughput total; uma requisição isolada não termina antes.",
           "**Confiar em números copiados.** Acelerações citadas para outro hardware, modelo ou prompt raramente se repetem na sua máquina.",
@@ -1331,7 +1331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Qual é a forma mais eficaz de acelerar a inferência de um LLM local?",
-            "a": "Verifique primeiro se o modelo inteiro roda na GPU (`ollama ps` no Ollama). Um modelo dividido entre GPU e CPU é a causa mais comum de saída lenta. Depois reduza o contexto, teste Flash Attention e um cache KV quantizado e meça cada mudança com `ollama run <modelo> --verbose` ou `llama-bench`."
+            "a": "Verifique primeiro se o modelo inteiro roda na GPU (`ollama ps` no Ollama). Um modelo dividido entre GPU e CPU é uma causa frequente de saída lenta. Depois reduza o contexto, teste Flash Attention e um cache KV quantizado e meça cada mudança com `ollama run <modelo> --verbose` ou `llama-bench`."
           },
           {
             "q": "O processamento em lote melhora a latência de uma requisição isolada?",
@@ -1359,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Como o tamanho do contexto afeta a velocidade?",
-            "a": "Um contexto maior exige mais memória e mais trabalho por requisição. O Ollama usa 4096 tokens por padrão e `OLLAMA_CONTEXT_LENGTH` o altera. Use só o contexto de que a tarefa precisa; veja [LLMs locais de contexto longo](/pt/local-llms/long-context-local-llms). A referência do Modelfile do Ollama lista 2048 para `num_ctx`, então as duas páginas do Ollama divergem; defina `num_ctx` explicitamente se isso importar."
+            "a": "Um contexto maior exige mais memória e mais trabalho por requisição. O contexto padrão do Ollama depende da VRAM: 4k abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB ([documentação do Ollama](https://docs.ollama.com/context-length), lida em 2026-12-11). `OLLAMA_CONTEXT_LENGTH` ou `num_ctx` o substitui; defina um dos dois explicitamente se isso importar. Use só o contexto de que a tarefa precisa; veja [LLMs locais de contexto longo](/pt/local-llms/long-context-local-llms)."
           },
           {
             "q": "O que é decodificação especulativa?",
@@ -1470,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**まずGPUオフロードを確認します。** `ollama ps` のProcessor列に `100% GPU` やCPU/GPUの割合が表示されます（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
-          "**コンテキストはタスクに必要な最小限にします。** Ollamaの既定は4096トークンで、大きくするとメモリが増えます。",
+          "**コンテキストはタスクに必要な最小限にします。** Ollamaの既定のコンテキストはVRAMで決まります（24 GiB未満は4k、24 GiB以上は32k、48 GiB以上は256k）。大きくするとメモリが増えます。",
           "**Flash AttentionとKVキャッシュ量子化はメモリを節約します。** その結果、モデルやコンテキストをGPUに保てる場合があります。Ollamaは `q8_0` を `f16` の約半分のメモリと説明しています。",
           "**バッチ処理は全体のスループットを上げますが、1リクエストの速度は上げません。** 複数リクエストが同時に動く場合に有効です。",
           "**投機的デコード**（llama.cpp）は大きなモデルと小さなドラフトモデルを組み合わせます。llama.cppのドキュメントに高速化の数値はありません。",
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "高速化でよくある間違い",
         "items": [
-          "**オフロードを確認する前に調整する。** GPUとCPUに分割されたモデルが遅さの典型的な原因です。まず `ollama ps` を実行します。",
+          "**オフロードを確認する前に調整する。** GPUとCPUに分割されたモデルは、遅さのよくある原因の一つです。まず `ollama ps` を実行します。",
           "**共有GPUでメモリ使用率を最大にする。** 他のプログラムや画面表示にもメモリが必要です。vLLMは確保のため1.0未満の値を挙げています。",
           "**バッチサイズをレイテンシ設定と考える。** バッチ処理は全体のスループットを上げます。1リクエストが早く終わるわけではありません。",
           "**コピーした数値を信じる。** 他のハードウェア・モデル・プロンプトの高速化率は、自分の環境ではまず再現しません。",
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ローカルLLMの推論を速くする最も効果的な方法は何ですか。",
-            "a": "まずモデル全体がGPUで動いているか確認します（Ollamaでは `ollama ps`）。GPUとCPUに分割されたモデルが、遅さの最も一般的な原因です。その後、コンテキストを減らし、Flash Attentionと量子化KVキャッシュを試し、各変更を `ollama run <モデル> --verbose` か `llama-bench` で測定します。"
+            "a": "まずモデル全体がGPUで動いているか確認します（Ollamaでは `ollama ps`）。GPUとCPUに分割されたモデルは、遅さのよくある原因の一つです。その後、コンテキストを減らし、Flash Attentionと量子化KVキャッシュを試し、各変更を `ollama run <モデル> --verbose` か `llama-bench` で測定します。"
           },
           {
             "q": "バッチ処理は1リクエストのレイテンシを改善しますか。",
@@ -1636,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "コンテキスト長は速度にどう影響しますか。",
-            "a": "コンテキストが大きいと、リクエストごとにメモリと処理が増えます。Ollamaの既定は4096トークンで、`OLLAMA_CONTEXT_LENGTH` で変更できます。必要な分だけ使ってください。[長いコンテキストのローカルLLM](/ja/local-llms/long-context-local-llms)も参照してください。 OllamaのModelfileリファレンスでは `num_ctx` が2048と記載されており、Ollamaの2つのページが食い違っています。重要な場合は `num_ctx` を明示的に設定してください。"
+            "a": "コンテキストが大きいと、リクエストごとにメモリと処理が増えます。Ollamaの既定のコンテキストはVRAMで決まります。24 GiB未満は4k、24 GiB以上は32k、48 GiB以上は256kです（[Ollamaドキュメント](https://docs.ollama.com/context-length)、2026-12-11確認）。`OLLAMA_CONTEXT_LENGTH` または `num_ctx` で上書きでき、重要な場合はどちらかを明示的に設定してください。必要な分だけ使ってください。[長いコンテキストのローカルLLM](/ja/local-llms/long-context-local-llms)も参照してください。"
           },
           {
             "q": "投機的デコードとは何ですか。",
@@ -1747,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**先检查GPU卸载。** `ollama ps` 的Processor列会显示 `100% GPU` 或CPU/GPU的分配比例（[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。",
-          "**上下文只设为任务所需的大小。** Ollama默认上下文为4096个token；上下文越大，占用内存越多。",
+          "**上下文只设为任务所需的大小。** Ollama的默认上下文取决于显存（低于24 GiB为4k，24 GiB起为32k，48 GiB起为256k）；上下文越大，占用内存越多。",
           "**Flash Attention和KV缓存量化可节省内存，** 从而可能让模型或上下文留在GPU上。Ollama称 `q8_0` 约为 `f16` 一半的内存。",
           "**批处理提高总吞吐量，而不是单个请求的速度。** 多个请求同时运行时才有意义。",
           "**推测解码**（llama.cpp）把大模型与小的草稿模型配合使用；llama.cpp文档没有给出提速数字。",
@@ -1872,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "加速时的常见错误",
         "items": [
-          "**没检查卸载就开始调优。** 模型被拆分到GPU和CPU是输出慢的常见原因；先运行 `ollama ps`。",
+          "**没检查卸载就开始调优。** 模型被拆分到GPU和CPU是输出慢的一个常见原因；先运行 `ollama ps`。",
           "**在共用GPU上把显存利用率设到最大。** 其他程序和显示也需要显存；vLLM建议使用低于1.0的值来预留。",
           "**把批大小当作延迟设置。** 批处理提高总吞吐量；单个请求不会更早完成。",
           "**轻信复制来的数字。** 针对其他硬件、模型或提示词的提速数字，很少能在你的机器上复现。",
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "加速本地LLM推理最有效的方法是什么？",
-            "a": "先检查整个模型是否在GPU上运行（Ollama中用 `ollama ps`）。模型被拆分到GPU和CPU是输出慢的最常见原因。之后缩小上下文，尝试Flash Attention和量化KV缓存，并用 `ollama run <模型> --verbose` 或 `llama-bench` 测量每项改动。"
+            "a": "先检查整个模型是否在GPU上运行（Ollama中用 `ollama ps`）。模型被拆分到GPU和CPU是输出慢的一个常见原因。之后缩小上下文，尝试Flash Attention和量化KV缓存，并用 `ollama run <模型> --verbose` 或 `llama-bench` 测量每项改动。"
           },
           {
             "q": "批处理能改善单个请求的延迟吗？",
@@ -1913,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "上下文长度如何影响速度？",
-            "a": "上下文越大，每个请求需要的内存和计算越多。Ollama默认4096个token，可用 `OLLAMA_CONTEXT_LENGTH` 修改。只使用任务需要的上下文，另见[长上下文本地LLM](/zh/local-llms/long-context-local-llms)。 Ollama的Modelfile参考页将 `num_ctx` 列为2048，两个Ollama页面存在出入；如有影响，请显式设置 `num_ctx`。"
+            "a": "上下文越大，每个请求需要的内存和计算越多。Ollama的默认上下文取决于显存：低于24 GiB为4k，24 GiB起为32k，48 GiB起为256k（[Ollama文档](https://docs.ollama.com/context-length)，2026-12-11查阅）。可用 `OLLAMA_CONTEXT_LENGTH` 或 `num_ctx` 覆盖；如有影响，请显式设置其中之一。只使用任务需要的上下文，另见[长上下文本地LLM](/zh/local-llms/long-context-local-llms)。"
           },
           {
             "q": "什么是推测解码？",
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**افحص نقل الطبقات إلى GPU أولًا.** يعرض `ollama ps` عمود Processor مثل `100% GPU` أو توزيعًا بين CPU وGPU ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**أبقِ السياق بأصغر حجم تسمح به المهمة.** القيمة الافتراضية في Ollama هي 4096 رمزًا، والسياق الأكبر يحتاج ذاكرة أكثر.",
+          "**أبقِ السياق بأصغر حجم تسمح به المهمة.** يعتمد السياق الافتراضي في Ollama على VRAM (4k تحت 24 GiB، و32k من 24 GiB، و256k من 48 GiB)، والسياق الأكبر يحتاج ذاكرة أكثر.",
           "**يوفّر Flash Attention وتكميم ذاكرة KV الذاكرة،** وقد يبقي ذلك النموذج أو السياق على GPU. يصف Ollama النوع `q8_0` بأنه نحو نصف ذاكرة `f16`.",
           "**تزيد الدفعات الإنتاجية الكلية، لا سرعة طلب واحد.** وتهم عند تشغيل عدة طلبات معًا.",
           "**الفك التخميني** في llama.cpp يقرن نموذجًا كبيرًا بنموذج مسودة صغير؛ ولا تذكر وثائق llama.cpp رقمًا للتسريع.",
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "أخطاء شائعة في تحسين السرعة",
         "items": [
-          "**الضبط قبل فحص النقل إلى GPU.** النموذج المقسّم بين GPU وCPU هو السبب المعتاد للمخرجات البطيئة؛ شغّل `ollama ps` أولًا.",
+          "**الضبط قبل فحص النقل إلى GPU.** النموذج المقسّم بين GPU وCPU هو أحد الأسباب الشائعة للمخرجات البطيئة؛ شغّل `ollama ps` أولًا.",
           "**رفع استخدام ذاكرة GPU إلى الحد الأقصى على GPU مشتركة.** تحتاج البرامج الأخرى والشاشة إلى ذاكرة أيضًا؛ يقترح vLLM قيمًا أقل من 1.0 لحجزها.",
           "**اعتبار حجم الدفعة إعداد تأخير.** تزيد الدفعات الإنتاجية الكلية، ولا ينتهي الطلب الواحد أبكر.",
           "**الوثوق بأرقام منسوخة.** نادرًا ما تتكرر على جهازك التسريعات المذكورة لعتاد أو نماذج أو prompts أخرى.",
@@ -2162,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ما أكثر الطرق فعالية لتسريع استدلال LLM المحلي؟",
-            "a": "افحص أولًا أن النموذج كاملًا يعمل على GPU (`ollama ps` في Ollama). النموذج المقسّم بين GPU وCPU هو السبب الأكثر شيوعًا للمخرجات البطيئة. بعد ذلك قلّل السياق وجرّب Flash Attention وذاكرة KV مكمّمة، وقِس كل تغيير بواسطة `ollama run <النموذج> --verbose` أو `llama-bench`."
+            "a": "افحص أولًا أن النموذج كاملًا يعمل على GPU (`ollama ps` في Ollama). النموذج المقسّم بين GPU وCPU هو أحد الأسباب الشائعة للمخرجات البطيئة. بعد ذلك قلّل السياق وجرّب Flash Attention وذاكرة KV مكمّمة، وقِس كل تغيير بواسطة `ollama run <النموذج> --verbose` أو `llama-bench`."
           },
           {
             "q": "هل تحسّن المعالجة بالدفعات زمن استجابة الطلب الواحد؟",
@@ -2190,7 +2190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كيف يؤثر طول السياق في السرعة؟",
-            "a": "السياق الأكبر يحتاج ذاكرة أكثر وعملًا أكثر لكل طلب. يستخدم Ollama افتراضيًا 4096 رمزًا ويغيّره `OLLAMA_CONTEXT_LENGTH`. استخدم السياق الذي تحتاجه المهمة فقط، وراجع [نماذج LLM المحلية ذات السياق الطويل](/ar/local-llms/long-context-local-llms). تذكر صفحة مرجع Modelfile في Ollama القيمة 2048 لـ `num_ctx`، فالصفحتان في Ollama متعارضتان؛ اضبط `num_ctx` صراحةً إذا كان الأمر مهمًا."
+            "a": "السياق الأكبر يحتاج ذاكرة أكثر وعملًا أكثر لكل طلب. يعتمد السياق الافتراضي في Ollama على VRAM: 4k تحت 24 GiB، و32k من 24 GiB، و256k من 48 GiB ([وثائق Ollama](https://docs.ollama.com/context-length)، قُرئت في 2026-12-11). يمكن تجاوزه بـ `OLLAMA_CONTEXT_LENGTH` أو `num_ctx`؛ اضبط أحدهما صراحةً إذا كان الأمر مهمًا. استخدم السياق الذي تحتاجه المهمة فقط، وراجع [نماذج LLM المحلية ذات السياق الطويل](/ar/local-llms/long-context-local-llms)."
           },
           {
             "q": "ما الفك التخميني؟",
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**먼저 GPU 오프로드를 확인하십시오.** `ollama ps`의 Processor 열에 `100% GPU` 또는 CPU/GPU 분할이 표시됩니다([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).",
-          "**컨텍스트는 작업에 필요한 만큼만 사용하십시오.** Ollama의 기본값은 4096 토큰이며, 컨텍스트가 커지면 메모리가 더 필요합니다.",
+          "**컨텍스트는 작업에 필요한 만큼만 사용하십시오.** Ollama의 기본 컨텍스트는 VRAM에 따라 달라집니다(24 GiB 미만 4k, 24 GiB부터 32k, 48 GiB부터 256k). 컨텍스트가 커지면 메모리가 더 필요합니다.",
           "**Flash Attention과 KV 캐시 양자화는 메모리를 절약합니다.** 그 덕분에 모델이나 컨텍스트를 GPU에 둘 수 있을 수 있습니다. Ollama는 `q8_0`을 `f16` 메모리의 약 절반으로 설명합니다.",
           "**배치 처리는 전체 처리량을 높이지만 단일 요청의 속도는 높이지 않습니다.** 여러 요청이 동시에 실행될 때 의미가 있습니다.",
           "**추측 디코딩**(llama.cpp)은 큰 모델과 작은 초안 모델을 함께 사용합니다. llama.cpp 문서는 속도 향상 수치를 제시하지 않습니다.",
@@ -2426,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "속도 최적화에서 흔한 실수",
         "items": [
-          "**오프로드를 확인하기 전에 튜닝하기.** GPU와 CPU로 나뉜 모델이 느린 출력의 흔한 원인입니다. 먼저 `ollama ps`를 실행하십시오.",
+          "**오프로드를 확인하기 전에 튜닝하기.** GPU와 CPU로 나뉜 모델은 느린 출력의 흔한 원인 중 하나입니다. 먼저 `ollama ps`를 실행하십시오.",
           "**공유 GPU에서 메모리 사용률을 최대로 설정하기.** 다른 프로그램과 화면 출력도 메모리가 필요합니다. vLLM은 메모리를 남기기 위해 1.0 미만의 값을 제안합니다.",
           "**배치 크기를 지연 시간 설정으로 보기.** 배치 처리는 전체 처리량을 높이며, 단일 요청이 더 빨리 끝나지는 않습니다.",
           "**복사한 수치를 믿기.** 다른 하드웨어, 모델, 프롬프트에서 나온 속도 향상은 자신의 환경에서 재현되기 어렵습니다.",
@@ -2439,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "로컬 LLM 추론을 빠르게 하는 가장 효과적인 방법은 무엇입니까?",
-            "a": "먼저 모델 전체가 GPU에서 실행되는지 확인하십시오(Ollama에서는 `ollama ps`). GPU와 CPU로 나뉜 모델이 느린 출력의 가장 흔한 원인입니다. 그다음 컨텍스트를 줄이고, Flash Attention과 양자화된 KV 캐시를 시험하며, 각 변경을 `ollama run <모델> --verbose` 또는 `llama-bench`로 측정하십시오."
+            "a": "먼저 모델 전체가 GPU에서 실행되는지 확인하십시오(Ollama에서는 `ollama ps`). GPU와 CPU로 나뉜 모델은 느린 출력의 흔한 원인 중 하나입니다. 그다음 컨텍스트를 줄이고, Flash Attention과 양자화된 KV 캐시를 시험하며, 각 변경을 `ollama run <모델> --verbose` 또는 `llama-bench`로 측정하십시오."
           },
           {
             "q": "배치 처리가 단일 요청의 지연 시간을 개선합니까?",
@@ -2467,7 +2467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "컨텍스트 길이는 속도에 어떤 영향을 줍니까?",
-            "a": "컨텍스트가 클수록 요청마다 메모리와 연산이 더 필요합니다. Ollama의 기본값은 4096 토큰이며 `OLLAMA_CONTEXT_LENGTH`로 바꿀 수 있습니다. 작업에 필요한 만큼만 사용하십시오. [긴 컨텍스트 로컬 LLM](/ko/local-llms/long-context-local-llms)도 참고하십시오. Ollama의 Modelfile 참조 페이지는 `num_ctx`를 2048로 표기하므로 두 Ollama 페이지가 서로 다릅니다. 중요하다면 `num_ctx`를 명시적으로 설정하십시오."
+            "a": "컨텍스트가 클수록 요청마다 메모리와 연산이 더 필요합니다. Ollama의 기본 컨텍스트는 VRAM에 따라 달라집니다. 24 GiB 미만은 4k, 24 GiB부터 32k, 48 GiB부터 256k입니다([Ollama 문서](https://docs.ollama.com/context-length), 2026-12-11 확인). `OLLAMA_CONTEXT_LENGTH` 또는 `num_ctx`로 덮어쓸 수 있으며, 중요하다면 둘 중 하나를 명시적으로 설정하십시오. 작업에 필요한 만큼만 사용하십시오. [긴 컨텍스트 로컬 LLM](/ko/local-llms/long-context-local-llms)도 참고하십시오."
           },
           {
             "q": "추측 디코딩이란 무엇입니까?",
