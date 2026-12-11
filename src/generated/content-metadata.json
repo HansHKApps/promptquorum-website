@@ -16716,8 +16716,8 @@
       "images": []
     },
     "bestVpnDownloadingAiModels": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": null,
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-05-22",
       "hasSections": true,
       "langs": [
@@ -16995,7 +16995,7 @@
       "images": []
     },
     "bestAiTextToSpeechForContentCreators": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -17742,7 +17742,7 @@
       "images": []
     },
     "sglangVsVllmLocalServing": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,
@@ -17832,7 +17832,7 @@
       "images": []
     },
     "bestLocalLlmReasoningUi": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,
@@ -18721,7 +18721,7 @@
       ]
     },
     "frigate-nvr-home-assistant-setup": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-08-27",
       "hasSections": true,
@@ -20723,8 +20723,8 @@
       ]
     },
     "plug-in-balcony-solar-uk-rules": {
-      "dateModified": "2026-08-27",
-      "lastFactChecked": "2026-08-27",
+      "dateModified": "2026-12-11",
+      "lastFactChecked": "2026-12-11",
       "publishDate": "2026-08-27",
       "hasSections": true,
       "langs": [
