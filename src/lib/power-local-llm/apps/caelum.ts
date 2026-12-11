@@ -50,12 +50,12 @@ export const app: ToolRecord = {
   compare: { offline: true },
   reviewSlug: 'caelum-review',
   pqReview: {
-    date: '2026-10-19',
+    date: '2026-12-11',
     version: '1.3.1',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.reactnativeai',
   },
   verdict: 'Only worth a look for Android users who want a free, account-less chat and document app and accept an unmaintained, closed-source project with no named model and a website that no longer resolves.',
-  lastVerifiedDate: '2026-10-19',
+  lastVerifiedDate: '2026-12-11',
   lastUpstreamUpdate: '2025-08-14', // Google Play "Updated on Aug 14, 2025" (v1.3.1, the 10th official release)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.reactnativeai',
 }
