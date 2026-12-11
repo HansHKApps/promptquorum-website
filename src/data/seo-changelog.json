@@ -62298,6 +62298,31 @@
     "deployedAt": null
   },
   {
+    "id": "a9e58ff5-bc2e-4807-9a32-58145eb767ed",
+    "slug": "local-llms/local-llm-setup-for-teams",
+    "date": "2026-12-11T18:56:31.023Z",
+    "fields": [
+      {
+        "field": "title,metaDescription,faq",
+        "old": "previous title/meta/FAQ (2026-08-28)",
+        "new": "Local LLM Server for Teams: Setup, Access & Security; security-focused meta; 8 new FAQs"
+      }
+    ],
+    "queries": [
+      "llm teams",
+      "llm server",
+      "local llm for a small team"
+    ],
+    "baseline": {
+      "position": 12.8,
+      "impressions": 496,
+      "clicks": 3,
+      "ctr": 0.006048387096774193,
+      "period": "2026-09-13..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "c6cfe077-372d-44aa-bf16-f9209b5e276e",
     "slug": "/local-llms/best-local-llms-code-review",
     "date": "2026-12-11T18:57:36.654Z",
