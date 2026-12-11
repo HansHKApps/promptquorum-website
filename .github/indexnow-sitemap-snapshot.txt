@@ -336,6 +336,7 @@ https://www.promptquorum.com/power-local-llm/chapper-review
 https://www.promptquorum.com/power-local-llm/chat-with-1000-pdfs-locally
 https://www.promptquorum.com/power-local-llm/chaterminal-review
 https://www.promptquorum.com/power-local-llm/chatterbox-vs-elevenlabs
+https://www.promptquorum.com/power-local-llm/chattermate-review
 https://www.promptquorum.com/power-local-llm/chatty-mini-review
 https://www.promptquorum.com/power-local-llm/chocky-review
 https://www.promptquorum.com/power-local-llm/chroma-review
