@@ -1,0 +1,236 @@
+
+## 2026-12-11 (vs HEAD)
+- Best Budget AI Laptop Under $1000 (2026) Compared
+- Best budget AI laptops under $1,000 for local LLMs in 2026: RTX 5050 or 4060 (8 GB VRAM) vs RTX 4050 (6 GB), CPU-only, Copilot+ and MacBook options.
+- The best budget AI laptop under $1,000 for local LLMs is a discounted gaming laptop with an NVIDIA RTX 5050 or RTX 4060 GPU (8 GB VRAM) and 16 GB of RAM, with the 6 GB RTX 4050 as the cheaper step down — checked August 26, 2026, models like the Acer Nitro V, ASUS TUF F16, and Lenovo LOQ regularly se
+- Don\'t sacrifice VRAM for a faster CPU — aim for 8 GB (RTX 5050 or 4060); the RTX 4050 laptop GPU has 6 GB, which leaves less room for 7B-8B models
+- Budget fallback if no GPU deal is available: Ryzen 7 (or Core i7) + 16 GB RAM, CPU inference at roughly 3-7 tok/s on 7B Q4 models (estimate)
+- <strong>For local AI under $1,000, PromptQuorum would rather buy a discounted gaming laptop with an NVIDIA GPU than a CPU-only laptop at the same price.</strong> CUDA plus 6-8 GB of dedicated VRAM gives GPU-accelerated inference with Ollama, llama.cpp, and most other local-AI tools — a real speed ad
+- What to look for: RTX 5050 or RTX 4060 (8 GB VRAM), 16 GB RAM minimum, 512 GB SSD minimum. The RTX 4050 laptop GPU has 6 GB of VRAM: a Llama 3.1 8B Q4_K_M download is 4.9 GB, so it fits with little room left for long context. Buy on the spec combination, not on brand.
+- 6 GB VRAM: 7B-8B Q4, short context
+- If you genuinely can\'t find a suitable RTX 4050/4060/5050 laptop under $1,000 — stock and deals vary by region and time — a Ryzen 7 (or Intel Core i7) with 16 GB of RAM is the fallback, not the first choice. It runs 3B and 7-8B models on CPU at roughly 3-7 tokens per second (an estimate, not our me
+- An NVIDIA laptop (RTX 4050/4060/5050) is best for CUDA + GPU acceleration + flexibility across local-AI tools. A MacBook Air is best for quiet, fanless operation and unified memory: CPU and GPU share one pool, so a model is not limited to a separate 6-8 GB of VRAM, although macOS and your apps use p
+- A discounted gaming laptop with an NVIDIA RTX 5050 or RTX 4060 GPU (8 GB VRAM) and 16 GB of RAM; an RTX 4050 (6 GB) works if it is clearly cheaper. GPU acceleration via Ollama or llama.cpp beats CPU-only inference at a similar price. If you can\'t find that deal, a 16 GB-RAM Ryzen 7 / Core i7 withou
+- 8 GB of VRAM (RTX 5050 or RTX 4060 laptops) is the practical target for 7B-8B quantized models. The RTX 4050 laptop GPU has 6 GB, which still runs them with shorter context or with some layers on the CPU. Don\'t choose a faster CPU over more VRAM.
+- Yes, but its price moved: the current M5-generation MacBook Air starts at $1,299, above the M4 generation\'s $999 starting price. Its unified memory (16 GB on the base model) is shared by CPU and GPU, which helps with local models — but budget for the current price, not the old one.
+- Usually not practically. Many budget laptops lack Thunderbolt, USB4 or OCuLink, the usual eGPU interfaces, and even when supported, eGPU inference is bottlenecked by PCIe bandwidth. Buying a laptop with a real discrete GPU already inside, or saving for a unified-memory MacBook, is the more reliable 
+- Is a Copilot+ "AI PC" under $1,000 good for local LLMs?
+- Not because of its NPU. Many affordable "AI PCs" are sold on NPU performance for Windows AI features, while Ollama\'s GPU documentation lists NVIDIA, AMD and Apple GPUs and no NPU. For local LLMs, compare RAM (16 GB or more) and GPU VRAM instead.
+- Is the MacBook Neo good for local LLMs?
+- Only for small models. The MacBook Neo comes with 8 GB of unified memory and no larger option, shared between macOS, your apps and the model. It started at $699 in the US after Apple\'s June 2026 price increase. For 7B-8B models, a 16 GB laptop is the safer choice.
+- [Are Copilot+ PC NPUs Good for Local LLMs?](/prompt-bites/best-npu-copilot-pc-local-llm) — what the NPU does and does not do
+- [Best Windows Laptop for Local LLMs Under $1,500](/prompt-bites/best-windows-laptop-local-llm-under-1500) — the next budget tier up
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/en-us/geforce/laptops/compare/) — laptop GPU memory: RTX 4050 6 GB, RTX 4060 and RTX 5050 8 GB
+- [Apple: MacBook Air](https://www.apple.com/macbook-air/specs/) — specifications of the M5 MacBook Air
+- [Apple: MacBook Neo](https://www.apple.com/macbook-neo/specs/) — 8 GB unified memory
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — download size of Llama 3.1 8B Q4_K_M (4.9 GB)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — supported GPU hardware
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — US prices after the June 25, 2026 increase
+- Beste KI-Laptops unter 1.000 € (2026) im Vergleich
+- Beste günstige KI-Laptops unter 1.000 € für lokale LLMs 2026: RTX 5050 oder 4060 (8 GB VRAM), RTX 4050 (6 GB), Nur-CPU, Copilot+ und MacBook.
+- Das beste Budget-KI-Notebook unter 1.000 € für lokale LLMs ist ein reduziertes Gaming-Notebook mit einer NVIDIA RTX 5050 oder RTX 4060 GPU (8 GB VRAM) und 16 GB RAM, die RTX 4050 mit 6 GB ist die günstigere Stufe darunter — Stand 26. August 2026 verkaufen sich Modelle wie das Acer Nitro V, das ASUS 
+- VRAM nicht zugunsten einer schnelleren CPU opfern — 8 GB (RTX 5050 oder 4060) anpeilen; die RTX 4050 im Notebook hat nur 6 GB und damit weniger Platz für 7B-8B-Modelle
+- Budget-Fallback ohne GPU-Angebot: Ryzen 7 (oder Core i7) + 16 GB RAM, CPU-Inferenz mit grob 3-7 Tok/s bei 7B-Q4-Modellen (Schätzung)
+- <strong>Für lokale KI unter 1.000 € würde PromptQuorum eher ein reduziertes Gaming-Notebook mit NVIDIA-GPU kaufen als ein reines CPU-Notebook zum gleichen Preis.</strong> CUDA plus 6-8 GB dedizierter VRAM ermöglichen GPU-beschleunigte Inferenz mit Ollama, llama.cpp und den meisten anderen lokalen KI
+- Worauf zu achten ist: RTX 5050 oder RTX 4060 (8 GB VRAM), mindestens 16 GB RAM, mindestens 512 GB SSD. Die RTX 4050 im Notebook hat 6 GB VRAM: Der Download von Llama 3.1 8B Q4_K_M ist 4,9 GB groß, er passt also, lässt aber wenig Platz für langen Kontext. Nach der Ausstattung kaufen, nicht nach der M
+- 6 GB VRAM: 7B-8B Q4, kurzer Kontext
+- 3B-8B, ~3-7 Tok/s (geschätzt)
+- Wer wirklich kein passendes RTX-4050/4060/5050-Notebook unter 1.000 € findet — Verfügbarkeit und Angebote schwanken je nach Region und Zeitpunkt —, greift zum Ryzen 7 (oder Intel Core i7) mit 16 GB RAM als Fallback, nicht als erste Wahl. Er betreibt 3B- und 7-8B-Modelle auf der CPU mit etwa 3-7 Toke
+- <strong>Hinweis zum Preis: Das MacBook Air liegt nicht mehr „knapp über 1.000 €".</strong> Seit Apples Preiserhöhung vom 25. Juni 2026 startet die M5-Generation laut [Macwelt](https://www.macwelt.de/article/3176416/apple-macbooks-ipads-teurer.html) bei 1.399 € (13 Zoll) / 1.699 € (15 Zoll); im Hande
+- Ein NVIDIA-Notebook (RTX 4050/4060/5050) eignet sich am besten für CUDA, GPU-Beschleunigung und Flexibilität über lokale KI-Tools hinweg. Ein MacBook Air eignet sich am besten für lüfterlosen Betrieb und Unified Memory: CPU und GPU teilen sich einen Speicher, ein Modell ist also nicht auf separate 6
+- Die Einschätzung von PromptQuorum: Unter 1.000 € lohnt sich das RTX-GPU-Angebot. Ab etwa 1.400 € lohnt sich der direkte Vergleich mit der Speicherkonfiguration eines MacBook Air vor der Entscheidung — was richtig ist, hängt davon ab, ob CUDA-Kompatibilität oder Unified-Memory-Effizienz für die eigen
+- Ein reduziertes Gaming-Notebook mit einer NVIDIA RTX 5050 oder RTX 4060 GPU (8 GB VRAM) und 16 GB RAM; eine RTX 4050 (6 GB) reicht, wenn sie deutlich günstiger ist. GPU-Beschleunigung über Ollama oder llama.cpp schlägt reine CPU-Inferenz bei ähnlichem Preis. Wer dieses Angebot nicht findet: Ein Ryze
+- 8 GB VRAM (Notebooks mit RTX 5050 oder RTX 4060) sind das praktische Ziel für quantisierte 7B-8B-Modelle. Die RTX 4050 im Notebook hat 6 GB und führt sie noch mit kürzerem Kontext oder mit einigen Schichten auf der CPU aus. Nicht eine schnellere CPU statt mehr VRAM wählen.
+- Ja, aber der Preis hat sich verschoben: Seit der Preiserhöhung vom Juni 2026 startet das MacBook Air mit M5 bei 1.399 € statt zuvor 1.199 €. Sein Unified Memory (16 GB im Basismodell) wird von CPU und GPU gemeinsam genutzt, was bei lokalen Modellen hilft — aber mit dem aktuellen Preis kalkulieren.
+- Meistens nicht praktikabel. Vielen Budget-Notebooks fehlen Thunderbolt, USB4 oder OCuLink, die üblichen eGPU-Schnittstellen, und selbst wenn unterstützt, bremst die PCIe-Bandbreite die eGPU-Inferenz. Ein Notebook mit bereits eingebauter dedizierter GPU zu kaufen oder auf ein Unified-Memory-MacBook z
+- Auf die gesetzliche Gewährleistung von 2 Jahren bei Neugeräten (auch bei reduzierten Auslaufmodellen) sowie auf den Verkäufer achten — Angebote von Amazon.de, MediaMarkt/Saturn oder Notebooksbilliger.de bieten in der Regel deutschen Kundenservice und ein Rückgaberecht, während sich diese Rechte bei 
+- Lohnt sich ein günstiger Copilot+-„KI-PC" unter 1.000 € für lokale LLMs?
+- Nicht wegen der NPU. Viele erschwingliche KI-PCs werben mit NPU-Leistung für Windows-KI-Funktionen, die GPU-Dokumentation von Ollama nennt dagegen GPUs von NVIDIA, AMD und Apple und keine NPU. Für lokale LLMs besser RAM (mindestens 16 GB) und VRAM vergleichen.
+- Ist das MacBook Neo gut für lokale LLMs?
+- Nur für kleine Modelle. Das MacBook Neo hat 8 GB Unified Memory ohne größere Option, die sich macOS, Apps und Modell teilen. In Deutschland startet es seit der Preiserhöhung vom Juni 2026 bei 799 €. Für 7B-8B-Modelle ist ein Notebook mit 16 GB die sicherere Wahl.
+- [Sind Copilot+ PC NPUs gut für lokale LLMs?](/de/prompt-bites/best-npu-copilot-pc-local-llm) — was die NPU leistet und was nicht
+- [Bester Windows-Laptop für lokale LLMs unter 1.500 $](/de/prompt-bites/best-windows-laptop-local-llm-under-1500) — die nächste Preisklasse
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/de-de/geforce/laptops/compare/) — Grafikspeicher der Notebook-GPUs: RTX 4050 6 GB, RTX 4060 und RTX 5050 8 GB
+- [Apple: MacBook Air](https://www.apple.com/de/macbook-air/specs/) — technische Daten des MacBook Air mit M5
+- [Apple: MacBook Neo](https://www.apple.com/de/macbook-neo/specs/) — 8 GB Unified Memory
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — Downloadgröße von Llama 3.1 8B Q4_K_M (4,9 GB)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — unterstützte GPU-Hardware (englisch)
+- [Macwelt: Apple erhöht Preise](https://www.macwelt.de/article/3176416/apple-macbooks-ipads-teurer.html) — Euro-Preise seit dem 25. Juni 2026
+- Meilleur PC portable IA 2026 à moins de 1 000 $
+- Les meilleurs PC portables IA à moins de 1 000 $ pour les LLM locaux en 2026 : RTX 5050 ou 4060 (8 Go), RTX 4050 (6 Go), CPU seul, Copilot+ et MacBook.
+- Le meilleur PC portable IA à moins de 1 000 $ pour les LLM locaux est un portable gaming en promo avec un GPU NVIDIA RTX 5050 ou RTX 4060 (8 Go de VRAM) et 16 Go de RAM, la RTX 4050 à 6 Go étant l'échelon moins cher — vérifié le 26 août 2026, des modèles comme l'Acer Nitro V, l'ASUS TUF F16 et le Le
+- Ne sacrifiez pas la VRAM pour un CPU plus rapide — visez 8 Go (RTX 5050 ou 4060) ; la RTX 4050 pour portable n\'a que 6 Go, donc moins de place pour les modèles 7B-8B
+- Solution de repli si aucune offre GPU n'est disponible : Ryzen 7 (ou Core i7) + 16 Go de RAM, inférence CPU à environ 3-7 tok/s sur des modèles 7B Q4 (estimation)
+- <strong>Pour l'IA locale à moins de 1 000 $, PromptQuorum privilégie un portable gaming en promo avec un GPU NVIDIA plutôt qu'un portable CPU seul au même prix.</strong> CUDA et 6 à 8 Go de VRAM dédiée permettent une inférence accélérée par GPU avec Ollama, llama.cpp et la plupart des autres outils 
+- À rechercher : RTX 5050 ou RTX 4060 (8 Go de VRAM), 16 Go de RAM minimum, 512 Go de SSD minimum. La RTX 4050 pour portable a 6 Go de VRAM : Llama 3.1 8B Q4_K_M pèse 4.9 Go au téléchargement, il tient donc, mais avec peu de marge pour un long contexte. Achetez sur la configuration, pas sur la marque.
+- 6 Go : 7B-8B Q4, contexte court
+- Bon si nettement moins cher
+- 3B-8B, ~3-7 tok/s (estim.)
+- Si vous ne trouvez vraiment aucun portable RTX 4050/4060/5050 adapté sous 1 000 $ — le stock et les offres varient selon la région et la période — un Ryzen 7 (ou Intel Core i7) avec 16 Go de RAM est la solution de repli, pas le premier choix. Il fait tourner les modèles 3B et 7-8B sur CPU à environ 
+- Un portable NVIDIA (RTX 4050/4060/5050) convient mieux pour CUDA, l\'accélération GPU et la flexibilité entre outils d\'IA locale. Un MacBook Air convient mieux pour le fonctionnement sans ventilateur et la mémoire unifiée : CPU et GPU partagent la même mémoire, un modèle n\'est donc pas limité à 6-
+- Un portable gaming en promo avec un GPU NVIDIA RTX 5050 ou RTX 4060 (8 Go de VRAM) et 16 Go de RAM ; une RTX 4050 (6 Go) convient si elle est nettement moins chère. L\'accélération GPU via Ollama ou llama.cpp bat l\'inférence CPU seule à prix comparable. Si vous ne trouvez pas cette offre, un Ryzen 
+- 8 Go de VRAM (portables RTX 5050 ou RTX 4060) sont l\'objectif pratique pour les modèles 7B-8B quantifiés. La RTX 4050 pour portable a 6 Go : elle les exécute encore avec un contexte plus court ou quelques couches sur le CPU. Ne choisissez pas un CPU plus rapide au détriment de la VRAM.
+- Oui, mais son prix a changé : aux États-Unis, le MacBook Air M5 démarre à 1 299 $, contre 999 $ pour la génération M4. Sa mémoire unifiée (16 Go sur le modèle de base) est partagée entre CPU et GPU, ce qui aide pour les modèles locaux — mais budgétez le prix actuel, pas l\'ancien.
+- En général non, pas de façon pratique. Beaucoup de portables petit budget n'ont ni Thunderbolt, ni USB4, ni OCuLink, les interfaces eGPU habituelles, et même quand c'est supporté, l'inférence eGPU est plombée par la bande passante PCIe. Acheter un portable avec un vrai GPU dédié intégré, ou économis
+- Un « PC IA » Copilot+ abordable est-il adapté aux LLM locaux ?
+- Pas grâce à son NPU. Beaucoup de PC IA abordables mettent en avant le NPU pour les fonctions IA de Windows, alors que la documentation GPU d\'Ollama liste des GPU NVIDIA, AMD et Apple, et aucun NPU. Pour les LLM locaux, comparez plutôt la RAM (16 Go ou plus) et la VRAM.
+- Le MacBook Neo est-il adapté aux LLM locaux ?
+- Seulement pour les petits modèles. Le MacBook Neo a 8 Go de mémoire unifiée, sans option supérieure, partagés entre macOS, les applications et le modèle. Aux États-Unis, il démarre à 699 $ depuis la hausse de juin 2026. Pour les modèles 7B-8B, un portable de 16 Go est plus sûr.
+- [Les NPU des PC Copilot+ sont-elles adaptées aux LLM locaux ?](/fr/prompt-bites/best-npu-copilot-pc-local-llm) — ce que fait le NPU, et ce qu\'il ne fait pas
+- [Meilleur portable Windows pour LLM local à moins de 1 500 $](/fr/prompt-bites/best-windows-laptop-local-llm-under-1500) — la gamme de budget supérieure
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/fr-fr/geforce/laptops/compare/) — mémoire des GPU portables : RTX 4050 6 Go, RTX 4060 et RTX 5050 8 Go
+- [Apple: MacBook Air](https://www.apple.com/fr/macbook-air/specs/) — caractéristiques du MacBook Air M5
+- [Apple: MacBook Neo](https://www.apple.com/fr/macbook-neo/specs/) — 8 Go de mémoire unifiée
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — taille de Llama 3.1 8B Q4_K_M (4.9 Go)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — matériel GPU pris en charge (en anglais)
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — prix américains après la hausse du 25 juin 2026 (en anglais)
+- ローカルLLM向け予算AIノートPCを比較（2026）：RTX 5050/4060（VRAM 8GB）、RTX 4050（6GB）、CPU限定機、Copilot+ PC、MacBookの選び方を解説します。
+- ローカルLLM向けに1,000ドル以下で選ぶベストAIノートPCは、NVIDIA RTX 5050またはRTX 4060（VRAM 8GB）搭載＆RAM 16GBの値引きゲーミングノートです。VRAM 6GBのRTX 4050はその下の安価な選択肢です。2026年8月26日時点の確認では、Acer Nitro V、ASUS TUF F16、Lenovo LOQなどのモデルがこれらのGPU搭載で約580〜1,000ドルの価格帯に定期的に出回っています。OllamaやCUDA対応llama.cppによるGPU推論は、CPU限定推論を大きく上回ります。GPU搭載モデルが見つからない場合の現実的な代替
+- CPUの速さのためにVRAMを犠牲にしない — 目安はVRAM 8GB（RTX 5050か4060）。ノート向けRTX 4050は6GBで、7B-8Bモデルの余裕が小さくなります
+- GPU搭載機が見つからない場合の予算代替案：Ryzen 7（またはCore i7）+ RAM 16GB、7B Q4モデルでCPU推論は約3〜7 tok/s（推定）
+- <strong>1,000ドル以下のローカルAI用途では、PromptQuorumは同価格帯のCPU限定ノートより、NVIDIA GPU搭載の値引きゲーミングノートを選びます。</strong>CUDAと6〜8GBの専用VRAMの組み合わせは、Ollama、llama.cpp、その他多くのローカルAIツールでGPU推論を可能にします — これは見た目のスペックではなく、CPU限定推論に対する実際の速度優位です。
+- 確認すべきスペック：RTX 5050またはRTX 4060（VRAM 8GB）、RAM 16GB以上、SSD 512GB以上。ノート向けRTX 4050のVRAMは6GBです。Llama 3.1 8B Q4_K_Mのダウンロードサイズは4.9GBなので載りますが、長いコンテキストの余裕はわずかです。ブランドではなくスペックで選びましょう。
+- 在庫やセール状況は地域や時期によって異なるため、1,000ドル以下で適切なRTX 4050/4060/5050ノートがどうしても見つからない場合、Ryzen 7（またはIntel Core i7）+ RAM 16GBが代替案です。第一候補ではありません。CPU上で3Bおよび7-8Bモデルを約3〜7トークン/秒（推定値で、当サイトの実測ではありません）で実行します — 長文生成には遅いですが、短いプロンプトや学習用途には許容範囲です。
+- NVIDIAノート（RTX 4050/4060/5050）は、CUDA＋GPU加速＋各種ローカルAIツールとの柔軟な互換性で優れています。MacBook Airはファンレス動作とユニファイドメモリが強みです。CPUとGPUが同じメモリを共有するため、モデルは6〜8GBの専用VRAMに制限されません。ただしmacOSとアプリもその一部を使います。
+- NVIDIA RTX 5050またはRTX 4060（VRAM 8GB）搭載＆RAM 16GBの値引きゲーミングノートです。大幅に安ければRTX 4050（6GB）も選べます。Ollamaやllama.cpp経由のGPU加速は、同価格帯のCPU限定推論を上回ります。そのセールが見つからない場合でも、独立GPUなしのRAM 16GB Ryzen 7 / Core i7機はCPUベースの学習・推論に使えますが、目に見えて遅くなります。より大きなモデルの本格的な学習には、1,000ドル以下のノートPCではなくクラウドGPU（Colab、RunPod）を使いましょう — ローカル機はプロトタイピングと
+- 7B-8Bの量子化モデルにはVRAM 8GB（RTX 5050またはRTX 4060搭載ノート）が実用的な目安です。ノート向けRTX 4050は6GBで、コンテキストを短くするか一部のレイヤーをCPUに回せば動かせます。より速いCPUのためにVRAMを削らないでください。
+- はい、ただし価格は変わりました。米国では現行のM5世代MacBook Airは1,299ドルからで、M4世代の999ドルより高くなっています。ユニファイドメモリ（基本モデルは16GB）はCPUとGPUで共有され、ローカルモデルに有利ですが、旧価格ではなく現行価格で予算を組んでください。
+- 実用面では基本的に難しいです。多くの予算ノートPCには、一般的なeGPUインターフェースであるThunderbolt、USB4、OCuLinkが搭載されておらず、対応していてもPCIe帯域幅がボトルネックになりeGPU推論の性能は伸びません。最初から実際のディスクリートGPUを搭載したノートPCを選ぶか、ユニファイドメモリのMacBookのために予算を貯める方が確実な方法です。
+- 安価なCopilot+ PC（AI PC）はローカルLLMに向いていますか？
+- NPUが理由で選ぶのはおすすめしません。手頃なAI PCの多くはWindowsのAI機能向けのNPU性能を訴求していますが、OllamaのGPUドキュメントに挙がっているのはNVIDIA・AMD・AppleのGPUで、NPUはありません。ローカルLLMならRAM（16GB以上）とVRAMを比較してください。
+- MacBook NeoはローカルLLMに向いていますか？
+- 小型モデル向けです。MacBook Neoのユニファイドメモリは8GBのみで、macOS、アプリ、モデルで共有します。米国では2026年6月の値上げ後、699ドルからです。7B-8Bモデルを使うなら16GBのノートPCが安全です。
+- [Copilot+ PCのNPUはローカルLLMに有用か？](/ja/prompt-bites/best-npu-copilot-pc-local-llm) — NPUでできること・できないこと
+- [1,500ドル以下のローカルLLM向けWindowsノート](/ja/prompt-bites/best-windows-laptop-local-llm-under-1500) — 一つ上の予算帯
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/ja-jp/geforce/laptops/compare/) — ノート向けGPUのメモリ：RTX 4050は6GB、RTX 4060とRTX 5050は8GB
+- [Apple: MacBook Air](https://www.apple.com/jp/macbook-air/specs/) — M5 MacBook Airの仕様
+- [Apple: MacBook Neo](https://www.apple.com/jp/macbook-neo/specs/) — ユニファイドメモリ8GB
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — Llama 3.1 8B Q4_K_Mのサイズ（4.9GB）
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — 対応GPU（英語）
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — 2026年6月25日の値上げ後の米国価格（英語）
+- Las mejores laptops de IA bajo $1,000 en 2026: RTX 5050 o 4060 (8 GB de VRAM), RTX 4050 (6 GB), solo CPU, Copilot+ y MacBook comparados.
+- El mejor laptop de IA económica por menos de $1,000 para LLMs locales es un laptop gaming rebajado con GPU NVIDIA RTX 5050 o RTX 4060 (8 GB de VRAM) y 16 GB de RAM, con la RTX 4050 de 6 GB como escalón más barato — verificado el 26 de agosto de 2026, modelos como el Acer Nitro V, el ASUS TUF F16 y e
+- No sacrifiques VRAM por una CPU más rápida — apunta a 8 GB (RTX 5050 o 4060); la RTX 4050 para laptop tiene 6 GB y deja menos espacio para modelos 7B-8B
+- Alternativa económica si no hay oferta con GPU disponible: Ryzen 7 (o Core i7) + 16 GB de RAM, inferencia en CPU a unos 3-7 tok/s en modelos 7B Q4 (estimación)
+- <strong>Para IA local por menos de $1,000, PromptQuorum prefiere comprar un laptop gaming rebajado con GPU NVIDIA antes que un laptop solo CPU al mismo precio.</strong> CUDA más 6-8 GB de VRAM dedicada ofrecen inferencia acelerada por GPU con Ollama, llama.cpp y la mayoría de las demás herramientas 
+- Qué buscar: RTX 5050 o RTX 4060 (8 GB de VRAM), 16 GB de RAM como mínimo, 512 GB de SSD como mínimo. La RTX 4050 para laptop tiene 6 GB de VRAM: Llama 3.1 8B Q4_K_M ocupa 4.9 GB de descarga, así que cabe, pero con poco margen para contexto largo. Compra por especificaciones, no por marca.
+- 6 GB de VRAM: 7B-8B Q4, contexto corto
+- Bien si es mucho más barata
+- Si realmente no encuentras un laptop RTX 4050/4060/5050 adecuado por menos de $1,000 — el stock y las ofertas varían según la región y el momento — un Ryzen 7 (o Intel Core i7) con 16 GB de RAM es la alternativa, no la primera opción. Ejecuta modelos de 3B y 7-8B en CPU a aproximadamente 3-7 tokens 
+- Un laptop NVIDIA (RTX 4050/4060/5050) es mejor para CUDA + aceleración GPU + flexibilidad entre herramientas de IA local. Un MacBook Air es mejor para funcionar sin ventilador y por su memoria unificada: CPU y GPU comparten la misma memoria, así que un modelo no se limita a 6-8 GB de VRAM separada, 
+- Un laptop gaming rebajado con GPU NVIDIA RTX 5050 o RTX 4060 (8 GB de VRAM) y 16 GB de RAM; una RTX 4050 (6 GB) sirve si es claramente más barata. La aceleración GPU con Ollama o llama.cpp supera a la inferencia solo en CPU a un precio similar. Si no encuentras esa oferta, un Ryzen 7 / Core i7 con 1
+- 8 GB de VRAM (laptops con RTX 5050 o RTX 4060) es el objetivo práctico para modelos cuantizados de 7B-8B. La RTX 4050 para laptop tiene 6 GB y aún los ejecuta con contexto más corto o con algunas capas en la CPU. No elijas una CPU más rápida en lugar de más VRAM.
+- Sí, pero su precio cambió: en EE. UU. el MacBook Air M5 empieza en $1,299, por encima de los $999 de la generación M4. Su memoria unificada (16 GB en el modelo base) se comparte entre CPU y GPU, lo que ayuda con modelos locales — pero presupuesta según el precio actual.
+- Normalmente no de forma práctica. Muchos laptops económicos carecen de Thunderbolt, USB4 u OCuLink, las interfaces eGPU habituales, e incluso cuando son compatibles, la inferencia con eGPU se ve limitada por el ancho de banda PCIe. Comprar un laptop con una GPU dedicada real ya incorporada, o ahorra
+- ¿Qué opciones de PC de IA asequibles hay y sirve una Copilot+ para LLMs locales?
+- Por menos de $1,000 hay equipos Copilot+ con NPU y laptops gaming con GPU RTX. Para LLMs locales no elijas por la NPU: la documentación de GPU de Ollama enumera GPU de NVIDIA, AMD y Apple, y ninguna NPU. Compara la RAM (16 GB o más) y la VRAM.
+- ¿El MacBook Neo sirve para LLMs locales?
+- Solo para modelos pequeños. El MacBook Neo tiene 8 GB de memoria unificada, sin opción mayor, compartidos entre macOS, las apps y el modelo. En EE. UU. empieza en $699 desde la subida de junio de 2026. Para modelos 7B-8B, una laptop de 16 GB es más segura.
+- [¿Son buenas las NPU de las Copilot+ PC para LLMs locales?](/es/prompt-bites/best-npu-copilot-pc-local-llm) — qué hace la NPU y qué no
+- [Mejor laptop Windows para LLM local por menos de $1,500](/es/prompt-bites/best-windows-laptop-local-llm-under-1500) — el siguiente rango de presupuesto
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/es-es/geforce/laptops/compare/) — memoria de las GPU para laptop: RTX 4050 6 GB, RTX 4060 y RTX 5050 8 GB
+- [Apple: MacBook Air](https://www.apple.com/es/macbook-air/specs/) — especificaciones del MacBook Air M5
+- [Apple: MacBook Neo](https://www.apple.com/es/macbook-neo/specs/) — 8 GB de memoria unificada
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — tamaño de Llama 3.1 8B Q4_K_M (4.9 GB)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — hardware GPU compatible (en inglés)
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — precios en EE. UU. tras la subida del 25 de junio de 2026 (en inglés)
+- Os melhores notebooks de IA até $1.000 em 2026: RTX 5050 ou 4060 (8 GB de VRAM), RTX 4050 (6 GB), só CPU, Copilot+ e MacBook comparados.
+- O melhor notebook IA econômico por menos de $1.000 para LLMs locais é um notebook gamer com desconto equipado com GPU NVIDIA RTX 5050 ou RTX 4060 (8 GB de VRAM) e 16 GB de RAM, com a RTX 4050 de 6 GB como degrau mais barato — conferido em 26 de agosto de 2026, modelos como o Acer Nitro V, o ASUS TUF
+- Não abra mão de VRAM por uma CPU mais rápida — mire em 8 GB (RTX 5050 ou 4060); a RTX 4050 de notebook tem 6 GB e deixa menos espaço para modelos 7B-8B
+- Alternativa econômica se nenhuma oferta com GPU estiver disponível: Ryzen 7 (ou Core i7) + 16 GB de RAM, inferência em CPU a cerca de 3-7 tok/s em modelos 7B Q4 (estimativa)
+- <strong>Para IA local por menos de $1.000, o PromptQuorum prefere comprar um notebook gamer com desconto e GPU NVIDIA a um notebook só de CPU no mesmo preço.</strong> CUDA mais 6-8 GB de VRAM dedicada entregam inferência acelerada por GPU com Ollama, llama.cpp e a maioria das outras ferramentas de I
+- O que procurar: RTX 5050 ou RTX 4060 (8 GB de VRAM), 16 GB de RAM no mínimo, 512 GB de SSD no mínimo. A RTX 4050 de notebook tem 6 GB de VRAM: o download do Llama 3.1 8B Q4_K_M tem 4.9 GB, então cabe, mas com pouca folga para contexto longo. Compre pelas especificações, não pela marca.
+- 6 GB de VRAM: 7B-8B Q4, contexto curto
+- Bom se for bem mais barato
+- Se você genuinamente não encontrar um notebook RTX 4050/4060/5050 adequado por menos de $1.000 — estoque e ofertas variam por região e época — um Ryzen 7 (ou Intel Core i7) com 16 GB de RAM é a alternativa, não a primeira escolha. Ele executa modelos 3B e 7-8B na CPU a aproximadamente 3-7 tokens por
+- Um notebook NVIDIA (RTX 4050/4060/5050) é melhor para CUDA + aceleração por GPU + flexibilidade entre ferramentas de IA local. Um MacBook Air é melhor para operar sem ventoinha e pela memória unificada: CPU e GPU compartilham a mesma memória, então um modelo não fica limitado a 6-8 GB de VRAM separa
+- Um notebook gamer com desconto e GPU NVIDIA RTX 5050 ou RTX 4060 (8 GB de VRAM) e 16 GB de RAM; uma RTX 4050 (6 GB) serve se for bem mais barata. A aceleração por GPU via Ollama ou llama.cpp supera a inferência só de CPU em preço similar. Se você não encontrar essa oferta, um Ryzen 7 / Core i7 com 1
+- 8 GB de VRAM (notebooks com RTX 5050 ou RTX 4060) é a meta prática para modelos quantizados de 7B-8B. A RTX 4050 de notebook tem 6 GB e ainda os executa com contexto menor ou com algumas camadas na CPU. Não escolha uma CPU mais rápida em vez de mais VRAM.
+- Sim, mas o preço mudou: nos EUA, o MacBook Air M5 começa em $1.299, acima dos $999 da geração M4. A memória unificada (16 GB no modelo básico) é compartilhada entre CPU e GPU, o que ajuda com modelos locais — mas planeje o orçamento pelo preço atual.
+- Geralmente não é prático. Muitos notebooks econômicos não têm Thunderbolt, USB4 nem OCuLink, as interfaces eGPU usuais, e mesmo quando há suporte, a inferência via eGPU fica limitada pela largura de banda do PCIe. Comprar um notebook com uma GPU dedicada de verdade já embutida, ou economizar para um
+- Um "PC com IA" Copilot+ barato serve para LLMs locais?
+- Não por causa da NPU. Muitos PCs com IA acessíveis destacam a NPU para recursos de IA do Windows, mas a documentação de GPU do Ollama lista GPUs da NVIDIA, AMD e Apple, e nenhuma NPU. Para LLMs locais, compare a RAM (16 GB ou mais) e a VRAM.
+- O MacBook Neo é bom para LLMs locais?
+- Só para modelos pequenos. O MacBook Neo tem 8 GB de memória unificada, sem opção maior, divididos entre macOS, apps e modelo. Nos EUA, começa em $699 desde o aumento de junho de 2026. Para modelos 7B-8B, um notebook de 16 GB é mais seguro.
+- [As NPUs dos PCs Copilot+ São Boas para LLMs Locais?](/pt/prompt-bites/best-npu-copilot-pc-local-llm) — o que a NPU faz e o que não faz
+- [Melhor notebook Windows para LLM local por menos de $1.500](/pt/prompt-bites/best-windows-laptop-local-llm-under-1500) — a próxima faixa de orçamento
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/pt-br/geforce/laptops/compare/) — memória das GPUs de notebook: RTX 4050 6 GB, RTX 4060 e RTX 5050 8 GB
+- [Apple: MacBook Air](https://www.apple.com/br/macbook-air/specs/) — especificações do MacBook Air M5
+- [Apple: MacBook Neo](https://www.apple.com/br/macbook-neo/specs/) — 8 GB de memória unificada
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — tamanho do Llama 3.1 8B Q4_K_M (4.9 GB)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — hardware de GPU compatível (em inglês)
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — preços nos EUA após o aumento de 25 de junho de 2026 (em inglês)
+- أفضل الحواسب المحمولة للذكاء الاصطناعي المحلي بأقل من 1,000 دولار في 2026: مقارنة RTX 5050 و4060 (8 GB) وRTX 4050 (6 GB) وCPU فقط وMacBook.
+- أفضل حاسب محمول للذكاء الاصطناعي بأقل من 1,000 دولار للنماذج اللغوية الكبيرة المحلية هو حاسب ألعاب مخفّض بمعالج رسومات NVIDIA RTX 5050 أو RTX 4060 (بذاكرة 8 GB VRAM) و16 GB من RAM، مع RTX 4050 بذاكرة 6 GB كخيار أرخص — وفق آخر تحديث بتاريخ 26 أغسطس 2026، تتوفر أجهزة مثل Acer Nitro V وASUS TUF F16 وLe
+- لا تُضحِّ بذاكرة VRAM مقابل معالج أسرع — استهدف 8 GB (RTX 5050 أو 4060)؛ معالج RTX 4050 المحمول فيه 6 GB فقط، ما يترك مساحة أقل لنماذج 7B-8B
+- الخيار الاحتياطي إن لم يتوفر عرض بمعالج رسومات: Ryzen 7 (أو Core i7) + 16 GB RAM، استدلال CPU بمعدل ~3-7 رمز/ثانية تقديرياً على نماذج 7B بتكميم Q4
+- <strong>للذكاء الاصطناعي المحلي بأقل من 1,000 دولار، تُفضّل PromptQuorum شراء حاسب ألعاب مخفّض بمعالج رسومات NVIDIA على حاسب بمعالج CPU فقط بالسعر نفسه.</strong> يمنح CUDA مع 6-8 GB من VRAM المخصصة استدلالاً مُسرَّعاً بمعالج الرسومات مع Ollama وllama.cpp ومعظم أدوات الذكاء الاصطناعي المحلية الأخرى —
+- ما يجب البحث عنه: RTX 5050 أو RTX 4060 (بذاكرة 8 GB VRAM)، و16 GB RAM كحد أدنى، وقرص SSD بسعة 512 GB كحد أدنى. معالج RTX 4050 المحمول فيه 6 GB من VRAM: حجم تنزيل Llama 3.1 8B Q4_K_M هو 4.9 GB، فهو يتسع لكن مع هامش ضيق للسياق الطويل. اشترِ بناءً على المواصفات لا العلامة التجارية.
+- 6 GB VRAM: نماذج 7B-8B بسياق قصير
+- 3B-8B، ~3-7 رمز/ثانية (تقدير)
+- إذا تعذّر فعلاً العثور على حاسب مناسب بمعالج RTX 4050/4060/5050 بأقل من 1,000 دولار — يختلف توفر المخزون والعروض حسب المنطقة والوقت — فإن Ryzen 7 (أو Intel Core i7) مع 16 GB RAM هو الخيار الاحتياطي، لا الاختيار الأول. يشغّل نماذج 3B و7-8B على CPU بمعدل يتراوح بين 3 و7 رموز في الثانية تقريباً (تقدير 
+- حاسب بمعالج NVIDIA (RTX 4050/4060/5050) هو الأفضل لـCUDA وتسريع معالج الرسومات والمرونة عبر أدوات الذكاء الاصطناعي المحلية. أما MacBook Air فهو الأفضل للعمل دون مروحة وللذاكرة الموحدة: يتشارك CPU وGPU الذاكرة نفسها، فلا يقتصر النموذج على 6-8 GB من VRAM منفصلة، وإن كان macOS وتطبيقاتك يستخدمون جزءاً 
+- حاسب ألعاب مخفّض بمعالج رسومات NVIDIA RTX 5050 أو RTX 4060 (8 GB VRAM) و16 GB من RAM؛ ويصلح RTX 4050 (6 GB) إن كان أرخص بوضوح. يتفوق الاستدلال المُسرَّع بمعالج الرسومات عبر Ollama أو llama.cpp على الاستدلال القائم على CPU فقط بسعر مماثل. إن تعذّر إيجاد هذا العرض، فإن حاسب Ryzen 7 / Core i7 بذاكرة 16
+- 8 GB من VRAM (حواسب RTX 5050 أو RTX 4060) هي الهدف العملي لنماذج 7B-8B المُكمَّمة. معالج RTX 4050 المحمول فيه 6 GB، ويشغّلها بسياق أقصر أو بوضع بعض الطبقات على CPU. لا تختر معالجاً أسرع على حساب مزيد من VRAM.
+- نعم، لكن سعره تغيّر: في الولايات المتحدة يبدأ MacBook Air بمعالج M5 من 1,299 دولار، بعد أن كان سعر بداية جيل M4 هو 999 دولاراً. ذاكرته الموحدة (16 GB في الطراز الأساسي) مشتركة بين CPU وGPU، وهذا يفيد النماذج المحلية — لكن ضع ميزانيتك على السعر الحالي.
+- عادةً لا، من الناحية العملية. تفتقر كثير من الحاسبات المحمولة الاقتصادية إلى Thunderbolt أو USB4 أو OCuLink، وهي الواجهات المعتادة لـeGPU، وحتى عند دعمها يبقى استدلال eGPU مقيّداً بعرض نطاق PCIe. شراء حاسب يحتوي على معالج رسومات منفصل حقيقي مدمج بالفعل، أو الادّخار لجهاز MacBook بذاكرة موحدة، هو الم
+- هل يصلح حاسب Copilot+ الاقتصادي (AI PC) للنماذج اللغوية المحلية؟
+- ليس بسبب وحدة NPU. كثير من هذه الحواسب يروّج لأداء NPU في ميزات الذكاء الاصطناعي في Windows، بينما تذكر وثائق GPU في Ollama معالجات رسومات من NVIDIA وAMD وApple ولا تذكر NPU. للنماذج المحلية قارن الذاكرة RAM (16 GB أو أكثر) وذاكرة VRAM.
+- هل MacBook Neo مناسب للنماذج اللغوية المحلية؟
+- للنماذج الصغيرة فقط. يأتي MacBook Neo بذاكرة موحدة سعتها 8 GB دون خيار أكبر، ويتشاركها macOS والتطبيقات والنموذج. يبدأ سعره في الولايات المتحدة من 699 دولاراً بعد زيادة يونيو 2026. لنماذج 7B-8B يبقى حاسب بذاكرة 16 GB خياراً أأمن.
+- [هل وحدات NPU في أجهزة Copilot+ PC جيدة لتشغيل LLM محليًا؟](/ar/prompt-bites/best-npu-copilot-pc-local-llm) — ما تفعله NPU وما لا تفعله
+- [أفضل حاسب Windows للنماذج المحلية بأقل من 1,500 دولار](/ar/prompt-bites/best-windows-laptop-local-llm-under-1500) — فئة الميزانية التالية
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/en-us/geforce/laptops/compare/) — ذاكرة معالجات الرسومات المحمولة: RTX 4050 بسعة 6 GB، وRTX 4060 وRTX 5050 بسعة 8 GB (بالإنجليزية)
+- [Apple: MacBook Air](https://www.apple.com/macbook-air/specs/) — مواصفات MacBook Air بمعالج M5 (بالإنجليزية)
+- [Apple: MacBook Neo](https://www.apple.com/macbook-neo/specs/) — ذاكرة موحدة 8 GB (بالإنجليزية)
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — حجم Llama 3.1 8B Q4_K_M‏ (4.9 GB)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — معالجات الرسومات المدعومة (بالإنجليزية)
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — الأسعار الأمريكية بعد زيادة 25 يونيو 2026 (بالإنجليزية)
+- 2026年1,000美元以下本地LLM笔记本对比：RTX 5050/4060（8GB显存）、RTX 4050（6GB）、纯CPU机型、Copilot+ PC与MacBook怎么选。
+- 1,000美元以下最适合本地LLM的AI笔记本，是搭载NVIDIA RTX 5050或RTX 4060显卡（8GB VRAM）、16GB内存的打折游戏本，6GB显存的RTX 4050是更便宜的次选 — 截至2026年8月26日核实，Acer Nitro V、ASUS TUF F16、Lenovo LOQ等机型常以这些显卡配置在580-1,000美元区间出售，通过Ollama或llama.cpp进行GPU加速推理，速度大幅领先纯CPU推理。如果找不到合适的GPU优惠，纯CPU的Ryzen 7 + 16GB笔记本是真正的备选方案，而非首选。做本地LLM时，不要为了更快的CPU牺牲VRAM。
+- 不要为了更快的CPU牺牲VRAM — 目标是8GB（RTX 5050或4060）；笔记本版RTX 4050只有6GB，留给7B-8B模型的空间更小
+- 找不到GPU优惠时的预算备选：Ryzen 7（或Core i7）+ 16GB内存，7B Q4模型CPU推理约3-7 tok/s（估算）
+- <strong>1,000美元以下的本地AI笔记本，PromptQuorum更倾向于选择打折的NVIDIA GPU游戏本，而不是同价位的纯CPU机型。</strong>CUDA加上6-8GB独立显存能为Ollama、llama.cpp等大多数本地AI工具提供GPU加速推理 — 相比纯CPU推理有真实的速度优势，而不只是宣传参数。
+- 选购要点：RTX 5050或RTX 4060（8GB VRAM）、内存至少16GB、SSD至少512GB。笔记本版RTX 4050只有6GB显存：Llama 3.1 8B Q4_K_M下载体积为4.9GB，能装下，但长上下文余量很小。按配置选，不要只看品牌。
+- 如果确实找不到1,000美元以下合适的RTX 4050/4060/5050笔记本 — 库存和优惠因地区和时间而异 — Ryzen 7（或Intel Core i7）+ 16GB内存是备选方案，而非首选。它能以CPU大约每秒3-7个token（估算值，非本站实测）的速度运行3B和7-8B模型：长文生成慢，短prompt和学习用途尚可接受。
+- NVIDIA笔记本（RTX 4050/4060/5050）最适合需要CUDA + GPU加速，以及在各类本地AI工具间灵活切换的场景。MacBook Air的优势是无风扇运行和统一内存：CPU与GPU共享同一内存，模型不受6-8GB独立显存限制，不过macOS和应用也会占用一部分。
+- 搭载NVIDIA RTX 5050或RTX 4060显卡（8GB VRAM）、16GB内存的打折游戏本；如果便宜很多，RTX 4050（6GB）也可以。通过Ollama或llama.cpp进行GPU加速，在同价位下胜过纯CPU推理。如果找不到这样的优惠，无独立显卡的16GB内存Ryzen 7 / Core i7同样能用于CPU学习和推理，只是明显更慢。要真正训练更大的模型，请使用云端GPU（Colab、RunPod），而不是任何1,000美元以下的笔记本 — 本地机器用于原型验证和推理，而非训练。
+- 运行7B-8B量化模型，8GB VRAM（RTX 5050或RTX 4060笔记本）是实用目标。笔记本版RTX 4050只有6GB，缩短上下文或把部分层放到CPU上仍可运行。不要为了更快的CPU而放弃VRAM。
+- 是的，但价格变了：在美国，M5版MacBook Air起售价1,299美元，高于M4世代的999美元。它的统一内存（基础款16GB）由CPU和GPU共享，对本地模型有利 — 但预算要按当前价格算。
+- 通常不太现实。很多预算笔记本缺少Thunderbolt、USB4或OCuLink这些常见的eGPU接口，即使支持，eGPU推理也会被PCIe带宽卡住。购买本身就带独立显卡的笔记本，或攒钱买统一内存的MacBook，是更可靠的路径。
+- 平价Copilot+ AI PC适合跑本地LLM吗？
+- 不要因为NPU而买。很多平价AI PC主打用于Windows AI功能的NPU性能，而Ollama的GPU文档列出的是NVIDIA、AMD和Apple的GPU，没有NPU。跑本地LLM应比较内存（16GB以上）和显存。
+- 只适合小模型。MacBook Neo只有8GB统一内存，没有更大选项，由macOS、应用和模型共享。2026年6月涨价后，美国起售价为699美元。要跑7B-8B模型，16GB内存的笔记本更稳妥。
+- [Copilot+ PC的NPU对本地LLM有用吗？](/zh/prompt-bites/best-npu-copilot-pc-local-llm) — NPU能做什么、不能做什么
+- [1,500美元以下跑本地LLM的Windows笔记本](/zh/prompt-bites/best-windows-laptop-local-llm-under-1500) — 更高一档预算
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.cn/geforce/laptops/compare/) — 笔记本GPU显存：RTX 4050为6GB，RTX 4060和RTX 5050为8GB
+- [Apple: MacBook Air](https://www.apple.com.cn/macbook-air/specs/) — M5 MacBook Air规格
+- [Apple: MacBook Neo](https://www.apple.com.cn/macbook-neo/specs/) — 8GB统一内存
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — Llama 3.1 8B Q4_K_M体积（4.9GB）
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — 支持的GPU硬件（英文）
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — 2026年6月25日涨价后的美国价格（英文）
+- 2026년 1,000달러 이하 로컬 LLM 노트북 비교: RTX 5050/4060(VRAM 8GB), RTX 4050(6GB), CPU 전용, Copilot+ PC, MacBook 선택법을 정리했습니다.
+- 1,000달러 이하 로컬 LLM용 최고의 예산형 AI 노트북은 NVIDIA RTX 5050 또는 RTX 4060 GPU(8GB VRAM)와 16GB RAM을 갖춘 할인된 게이밍 노트북이며, VRAM 6GB의 RTX 4050은 더 저렴한 차선입니다 — 2026년 8월 26일 기준으로 Acer Nitro V, ASUS TUF F16, Lenovo LOQ 같은 모델이 이 GPU 구성으로 580-1,000달러 구간에서 꾸준히 판매되고 있으며, Ollama나 llama.cpp를 통한 GPU 가속 추론은 CPU 전용 추론을 큰 차이로 앞섭니다
+- 더 빠른 CPU를 위해 VRAM을 희생하지 마십시오 — 8GB(RTX 5050 또는 4060)를 목표로 하십시오. 노트북용 RTX 4050은 6GB라서 7B-8B 모델에 여유가 적습니다
+- GPU 매물이 없을 때의 예산형 대안: Ryzen 7(또는 Core i7) + 16GB RAM, 7B Q4 모델에서 CPU 추론 약 초당 3-7 토큰(추정)
+- <strong>1,000달러 이하에서 로컬 AI를 위한 노트북을 고른다면, PromptQuorum은 같은 가격의 CPU 전용 노트북보다 NVIDIA GPU가 탑재된 할인 게이밍 노트북을 선택합니다.</strong> CUDA와 6-8GB 전용 VRAM의 조합은 Ollama, llama.cpp를 비롯한 대부분의 로컬 AI 도구에서 GPU 가속 추론을 제공합니다 — 이는 단순한 마케팅 스펙이 아니라 CPU 전용 추론 대비 실질적인 속도 우위입니다.
+- 확인할 사양: RTX 5050 또는 RTX 4060(8GB VRAM), 최소 16GB RAM, 최소 512GB SSD. 노트북용 RTX 4050의 VRAM은 6GB입니다. Llama 3.1 8B Q4_K_M의 다운로드 크기는 4.9GB여서 올라가지만 긴 컨텍스트를 위한 여유는 적습니다. 브랜드가 아니라 사양을 보고 구매하십시오.
+- VRAM 6GB: 7B-8B Q4, 짧은 컨텍스트
+- 1,000달러 이하에서 적합한 RTX 4050/4060/5050 노트북을 정말 찾을 수 없다면 — 재고와 할인은 지역과 시기에 따라 달라집니다 — Ryzen 7(또는 Intel Core i7) + 16GB RAM이 대안이 됩니다. 다만 이는 첫 번째 선택이 아니라 차선책입니다. CPU에서 3B 및 7-8B 모델을 초당 약 3-7 토큰(자체 측정이 아닌 추정치)으로 실행하며, 긴 생성에는 느리지만 짧은 프롬프트와 학습 용도로는 무난합니다.
+- NVIDIA 노트북(RTX 4050/4060/5050)은 CUDA와 GPU 가속, 다양한 로컬 AI 도구와의 호환성에서 강점을 가집니다. MacBook Air는 팬 없는 작동과 유니파이드 메모리가 강점입니다. CPU와 GPU가 같은 메모리를 공유하므로 모델이 6-8GB의 별도 VRAM에 제한되지 않지만, macOS와 앱도 그 일부를 사용합니다.
+- NVIDIA RTX 5050 또는 RTX 4060 GPU(8GB VRAM)와 16GB RAM을 갖춘 할인된 게이밍 노트북입니다. 훨씬 저렴하다면 RTX 4050(6GB)도 괜찮습니다. Ollama나 llama.cpp를 통한 GPU 가속은 비슷한 가격의 CPU 전용 추론을 앞섭니다. 이런 매물을 찾지 못했다면, 전용 GPU가 없는 16GB RAM Ryzen 7 / Core i7도 CPU 기반 학습과 추론에는 여전히 쓸 수 있지만 눈에 띄게 느립니다. 더 큰 모델의 실제 학습에는 1,000달러 이하 노트북 대신 클라우드 GPU(Cola
+- 7B-8B 양자화 모델에는 8GB VRAM(RTX 5050 또는 RTX 4060 노트북)이 실용적인 목표입니다. 노트북용 RTX 4050은 6GB이며, 컨텍스트를 줄이거나 일부 레이어를 CPU에 두면 실행할 수 있습니다. 더 많은 VRAM 대신 더 빠른 CPU를 선택하지 마십시오.
+- 예, 다만 가격이 바뀌었습니다. 미국에서 M5 MacBook Air는 1,299달러부터이며, M4 세대 시작가 999달러보다 높습니다. 유니파이드 메모리(기본 모델 16GB)를 CPU와 GPU가 공유해 로컬 모델에 유리하지만, 예산은 현재 가격 기준으로 잡으십시오.
+- 대체로 현실적이지 않습니다. 많은 예산형 노트북에는 일반적인 eGPU 인터페이스인 Thunderbolt, USB4, OCuLink가 없으며, 지원되더라도 eGPU 추론은 PCIe 대역폭에 의해 병목이 발생합니다. 이미 전용 GPU가 내장된 노트북을 구매하거나, 유니파이드 메모리 MacBook을 위해 저축하는 편이 더 확실한 방법입니다.
+- 저렴한 Copilot+ AI PC는 로컬 LLM에 적합합니까?
+- NPU 때문에 선택할 이유는 없습니다. 저렴한 AI PC 상당수는 Windows AI 기능용 NPU 성능을 내세우지만, Ollama의 GPU 문서에는 NVIDIA, AMD, Apple GPU가 나오고 NPU는 없습니다. 로컬 LLM에는 RAM(16GB 이상)과 VRAM을 비교하십시오.
+- MacBook Neo는 로컬 LLM에 적합합니까?
+- 작은 모델에만 적합합니다. MacBook Neo의 유니파이드 메모리는 8GB 하나뿐이며 macOS, 앱, 모델이 함께 씁니다. 2026년 6월 가격 인상 후 미국 시작가는 699달러입니다. 7B-8B 모델에는 16GB 노트북이 더 안전합니다.
+- [Copilot+ PC의 NPU는 로컬 LLM에 유용한가?](/ko/prompt-bites/best-npu-copilot-pc-local-llm) — NPU가 하는 일과 하지 못하는 일
+- [1,500달러 이하 로컬 LLM용 Windows 노트북](/ko/prompt-bites/best-windows-laptop-local-llm-under-1500) — 한 단계 위 예산대
+- [NVIDIA: GeForce RTX Laptop GPUs](https://www.nvidia.com/ko-kr/geforce/laptops/compare/) — 노트북 GPU 메모리: RTX 4050 6GB, RTX 4060과 RTX 5050 8GB
+- [Apple: MacBook Air](https://www.apple.com/kr/macbook-air/specs/) — M5 MacBook Air 사양
+- [Apple: MacBook Neo](https://www.apple.com/kr/macbook-neo/specs/) — 유니파이드 메모리 8GB
+- [Ollama: llama3.1 tags](https://ollama.com/library/llama3.1/tags) — Llama 3.1 8B Q4_K_M 크기(4.9GB)
+- [Ollama: GPU support](https://docs.ollama.com/gpu) — 지원 GPU 하드웨어(영어)
+- [9to5Mac: Apple price increases](https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad/) — 2026년 6월 25일 인상 후 미국 가격(영어)

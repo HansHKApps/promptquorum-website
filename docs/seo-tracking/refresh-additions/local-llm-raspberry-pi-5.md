@@ -1,0 +1,345 @@
+
+## 2026-12-11 (vs HEAD)
+- Yes, a Raspberry Pi 5 runs 1B-3B models with Ollama. Get the setup commands, tokens per second, and how the AI HAT+ 2 compared with the CPU in tests.
+- <strong>Yes — a Raspberry Pi 5 runs a local LLM, and Ollama is the easiest way to do it: the 8GB board handles 1B-3B models like Llama 3.2 1B, Llama 3.2 3B, or Qwen3 1.7B on its CPU alone.</strong> The official Raspberry Pi AI HAT+ 2 moves the model onto a Hailo-10H NPU with its own memory, but in i
+- Install Ollama on the Pi 5
+- AI HAT+ 2: Offload, Not Speed
+- Yes. The Pi 5 (8GB) runs 1B-3B models via Ollama or llama.cpp on its CPU alone, which is about the practical range. The official Raspberry Pi AI HAT+ 2 (Hailo-10H NPU) takes that work off the CPU through its own Hailo Ollama server, but independent tests found it slower than the CPU for LLM text gen
+- AI HAT+ 2: runs the model on its own NPU and 8GB of RAM, freeing the Pi; in independent tests it was not faster for LLMs.
+- The official Raspberry Pi AI HAT+ 2 adds a Hailo-10H NPU with its own Hailo Ollama server, but independent tests found it slower than the Pi 5 CPU for LLMs
+- A Raspberry Pi 5 runs local LLMs in the 1B-3B parameter range via Ollama on its CPU; the Raspberry Pi AI HAT+ 2 can take over that work on a Hailo-10H NPU, although independent tests did not find it faster.
+- In plain terms: a Pi 5 can run small AI models at a modest pace. The AI HAT+ 2 add-on lets the rest of the Pi stay free while a model runs, but in the tests cited here it did not generate text any faster.
+- In <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software\'s January 2026 test</a>, Ollama on the CPU produced about 9-12 tokens per second with 1.5B models and about 4.8 with Llama 3.2 3
+- How to Install Ollama on a Raspberry Pi 5
+- <strong>Install Ollama on 64-bit Raspberry Pi OS with the <a href="https://docs.ollama.com/linux">official Linux install script</a>, then start a small model with one command.</strong> The first run downloads the model: <a href="https://ollama.com/library/llama3.2/tags">llama3.2:1b is about 1.3 GB a
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- How Many Tokens per Second Does a Pi 5 Reach?
+- <strong>Expect roughly 9-12 tokens per second with 1.5B models and under 5 with a 3B model on the CPU.</strong> These are third-party figures from <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/
+- AI HAT+ 2: Frees the CPU, Not Faster in LLM Tests
+- <strong>The official Raspberry Pi AI HAT+ 2 adds a Hailo-10H NPU and 8GB of dedicated memory to a Pi 5, so a model can run without using the Pi\'s own CPU and RAM much.</strong> <a href="https://www.raspberrypi.com/documentation/computers/ai.html">Raspberry Pi\'s documentation</a> covers LLMs on it 
+- Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">rates it at 40 TOPS (INT4)</a> and listed five models of 1B-1.5B parameters at launch. <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.
+- Buy it if you want the CPU free for other jobs, such as camera and vision workloads, and are comfortable with a young software stack. Raspberry Pi launched it in January 2026. If you only want faster chat answers, skip it.
+- <strong>A GPU PC wins clearly on model size and speed; the AI HAT+ 2 mainly changes where a small model runs; in the cited tests it did not add speed.</strong>
+- Small models on a separate NPU
+- Keeping the CPU free, vision projects
+- <strong>Simplest: a bare Pi 5 8GB for 1B-3B models and experimentation.</strong> Add the AI HAT+ 2 only if the CPU has to stay free for other work such as vision. Best performance overall: a GPU PC or a <a href="/local-llms/best-mini-pcs-local-llm">mini PC built for local LLMs</a> — for 7B+ models, 
+- Yes, according to Raspberry Pi\'s own documentation. The Hailo-10H NPU runs a set of small models from the Hailo GenAI Model Zoo through a Hailo Ollama server, accessible via API calls or a browser-based chat UI.
+- What is the best LLM for a Raspberry Pi 5?
+- Start with Llama 3.2 1B or Qwen3 1.7B if response speed matters, and try Llama 3.2 3B if you prefer a larger model and can wait: in CNX Software\'s CPU test it ran at about 4.8 tokens per second, against roughly 9-12 for 1.5B models.
+- Is the AI HAT+ 2 faster than the Raspberry Pi 5 CPU for LLMs?
+- Not in the independent tests cited here. CNX Software measured 6.7 tokens per second on the NPU against 9.0 on the CPU with DeepSeek-R1 1.5B, and Jeff Geerling reported the CPU ahead in most cases. Its benefit is offloading the CPU and RAM.
+- Is a 16GB Raspberry Pi 5 better for local LLMs?
+- It helps with model size, not speed: 16GB leaves room for larger quantized models, but the processor is the same, and larger models answer more slowly. For 1B-3B models, 8GB is enough.
+- [How Much RAM Does a 7B Model Need?](/prompt-bites/how-much-ram-for-7b-model) — why 7B is a stretch for a Pi 5 CPU
+- [Raspberry Pi documentation: AI](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi: Introducing the AI HAT+ 2](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software: AI HAT+ 2 review](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling: AI HAT+ 2](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo: model list](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Ollama documentation: Linux](https://docs.ollama.com/linux)
+- [Ollama library: llama3.2 tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama library: qwen3 tags](https://ollama.com/library/qwen3/tags)
+- نعم، يشغّل Raspberry Pi 5 نماذج 1B-3B عبر Ollama. إليك أوامر التثبيت وعدد الرموز في الثانية ومقارنة AI HAT+ 2 بالمعالج في اختبارات مستقلة.
+- <strong>نعم — يمكن لجهاز Raspberry Pi 5 تشغيل LLM محلي، وOllama هي أسهل طريقة لذلك: يتعامل اللوح بذاكرة 8GB مع نماذج 1B-3B مثل Llama 3.2 1B وLlama 3.2 3B وQwen3 1.7B باستخدام المعالج وحده.</strong> تنقل إضافة Raspberry Pi AI HAT+ 2 الرسمية النموذج إلى وحدة Hailo-10H ذات ذاكرة خاصة، لكنها كانت في اخت
+- AI HAT+ 2: تخفيف الحمل لا السرعة
+- نعم. يشغّل Pi 5 (8GB) نماذج 1B-3B عبر Ollama أو llama.cpp على المعالج وحده، وهذا تقريبًا النطاق العملي. تتولى إضافة Raspberry Pi AI HAT+ 2 الرسمية (وحدة Hailo-10H) هذا العمل بدل المعالج عبر خادم Hailo Ollama الخاص بها، لكن اختبارات مستقلة وجدتها أبطأ من المعالج في توليد نصوص LLM.
+- AI HAT+ 2: تشغّل النموذج على وحدتها الخاصة بذاكرة 8GB وتريح الجهاز؛ لكنها لم تكن أسرع مع LLM في اختبارات مستقلة.
+- تضيف Raspberry Pi AI HAT+ 2 الرسمية وحدة Hailo-10H مع خادم Hailo Ollama خاص بها، لكن اختبارات مستقلة وجدتها أبطأ من معالج Pi 5 مع LLM
+- يشغّل Raspberry Pi 5 نماذج LLM محلية بحجم 1B-3B معامل عبر Ollama على المعالج؛ ويمكن لإضافة Raspberry Pi AI HAT+ 2 تولي هذا العمل على وحدة Hailo-10H، وإن لم تجدها الاختبارات المستقلة أسرع.
+- بعبارة بسيطة: يستطيع Pi 5 تشغيل نماذج ذكاء اصطناعي صغيرة بسرعة متواضعة. تترك إضافة AI HAT+ 2 بقية الجهاز متفرغًا أثناء عمل النموذج، لكنها لم تولّد النص أسرع في الاختبارات المذكورة هنا.
+- في <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">اختبار CNX Software في يناير 2026</a> أنتج Ollama على المعالج نحو 9-12 رمزًا في الثانية مع نماذج 1.5B ونحو 4.8 مع Llama 3.2 3B، وهذا أبطأ بكثي
+- كيفية تثبيت Ollama على Raspberry Pi 5
+- <strong>ثبّت Ollama على نظام Raspberry Pi OS بإصدار 64 بت باستخدام <a href="https://docs.ollama.com/linux">سكربت التثبيت الرسمي لنظام Linux</a>، ثم شغّل نموذجًا صغيرًا بأمر واحد.</strong> يُنزَّل النموذج عند أول تشغيل: <a href="https://ollama.com/library/llama3.2/tags">حجم llama3.2:1b نحو 1.3 GB وحج
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- ما سرعة LLM المحلي على Raspberry Pi 5؟
+- <strong>على المعالج، توقّع نحو 9-12 رمزًا في الثانية مع نماذج 1.5B وأقل من 5 مع نموذج 3B.</strong> هذه أرقام من <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a> وليست قياساتنا: 
+- AI HAT+ 2: تريح المعالج لكنها لم تكن أسرع في الاختبارات
+- <strong>تضيف Raspberry Pi AI HAT+ 2 الرسمية إلى Pi 5 وحدة Hailo-10H وذاكرة مخصصة بسعة 8GB، فيعمل النموذج دون أن يشغل كثيرًا من معالج الجهاز وذاكرته.</strong> تشرح <a href="https://www.raspberrypi.com/documentation/computers/ai.html">وثائق Raspberry Pi</a> تشغيل LLM عليها عبر خادم Hailo Ollama يمكن ا
+- تذكر Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">أداءً قدره 40 TOPS (INT4)</a>، وأعلنت عند الإطلاق خمسة نماذج بحجم 1B-1.5B معامل. وتضم <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MOD
+- اشترِها إذا أردت أن يبقى المعالج متفرغًا لمهام أخرى مثل الكاميرا والرؤية الحاسوبية، ولا يزعجك برنامج ما زال حديثًا. أطلقتها Raspberry Pi في يناير 2026. أما إذا أردت إجابات دردشة أسرع فقط فلا تحتاج إليها.
+- <strong>يتفوق حاسوب بطاقة GPU بوضوح في حجم النماذج والسرعة؛ أما AI HAT+ 2 فتغيّر أساسًا مكان تشغيل النموذج الصغير، ولم تضف سرعة في الاختبارات المذكورة.</strong>
+- نماذج صغيرة على NPU منفصلة
+- إبقاء المعالج متفرغًا ومشاريع الرؤية
+- <strong>الأبسط: جهاز Pi 5 بذاكرة 8GB دون إضافات لنماذج 1B-3B والتجارب.</strong> أضف AI HAT+ 2 فقط إذا وجب أن يبقى المعالج متفرغًا لمهام أخرى مثل الرؤية. أفضل أداء عمومًا: حاسوب ببطاقة GPU أو <a href="/ar/local-llms/best-mini-pcs-local-llm">mini PC مخصص لـ LLM المحلي</a> — فمع نماذج 7B فأكثر لا يقترب
+- نعم، وفق وثائق Raspberry Pi الرسمية. تشغّل وحدة Hailo-10H مجموعة من النماذج الصغيرة من Hailo GenAI Model Zoo عبر خادم Hailo Ollama، ويمكن استخدامه عبر API أو واجهة دردشة في المتصفح.
+- ما أفضل LLM لجهاز Raspberry Pi 5؟
+- ابدأ بـ Llama 3.2 1B أو Qwen3 1.7B إذا كانت السرعة مهمة، وجرّب Llama 3.2 3B إذا فضّلت نموذجًا أكبر ويمكنك الانتظار: ففي اختبار المعالج لدى CNX Software بلغ نحو 4.8 رموز في الثانية، مقابل 9-12 تقريبًا لنماذج 1.5B.
+- هل AI HAT+ 2 أسرع من معالج Raspberry Pi 5 مع LLM؟
+- ليس في الاختبارات المستقلة المذكورة هنا. قاست CNX Software مع DeepSeek-R1 1.5B ‏6.7 رموز في الثانية على NPU مقابل 9.0 على المعالج، وذكر Jeff Geerling أن المعالج تقدّم في معظم الحالات. فائدتها هي تخفيف الحمل عن المعالج والذاكرة.
+- هل Raspberry Pi 5 بذاكرة 16GB أفضل لنماذج LLM المحلية؟
+- يفيد في حجم النموذج لا في السرعة: تتسع 16GB لنماذج مكمَّمة أكبر، لكن المعالج نفسه، والنماذج الأكبر تجيب أبطأ. تكفي 8GB لنماذج 1B-3B.
+- [كم RAM يحتاجه نموذج 7B؟](/prompt-bites/how-much-ram-for-7b-model) — لماذا يُعد 7B ثقيلًا على معالج Pi 5
+- [وثائق Raspberry Pi: الذكاء الاصطناعي (بالإنجليزية)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi: الإعلان عن AI HAT+ 2 (بالإنجليزية)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software: مراجعة AI HAT+ 2 (بالإنجليزية)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling: ‏AI HAT+ 2 (بالإنجليزية)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo: قائمة النماذج](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [وثائق Ollama: ‏Linux](https://docs.ollama.com/linux)
+- [مكتبة Ollama: وسوم llama3.2](https://ollama.com/library/llama3.2/tags)
+- [مكتبة Ollama: وسوم qwen3](https://ollama.com/library/qwen3/tags)
+- Ja, der Raspberry Pi 5 betreibt 1B-3B-Modelle mit Ollama. Mit Installationsbefehlen, Tokens pro Sekunde und dem AI HAT+ 2 im Vergleich zur CPU.
+- <strong>Ja — ein Raspberry Pi 5 betreibt ein lokales LLM, und Ollama ist der einfachste Weg dahin: Das 8-GB-Board bewältigt 1B-3B-Modelle wie Llama 3.2 1B, Llama 3.2 3B oder Qwen3 1.7B allein auf der CPU.</strong> Der offizielle Raspberry Pi AI HAT+ 2 verlagert das Modell auf eine Hailo-10H-NPU mit 
+- Ollama auf dem Pi 5 installieren
+- Tempo: Tokens pro Sekunde
+- AI HAT+ 2: Entlastung statt Tempo
+- Ja. Der Pi 5 (8 GB) betreibt 1B-3B-Modelle über Ollama oder llama.cpp allein auf der CPU — das ist etwa der praktische Bereich. Der offizielle Raspberry Pi AI HAT+ 2 (Hailo-10H-NPU) nimmt der CPU diese Arbeit über einen eigenen Hailo-Ollama-Server ab, war in unabhängigen Tests bei der LLM-Textausgab
+- AI HAT+ 2: führt das Modell auf eigener NPU mit 8 GB RAM aus und entlastet den Pi; in unabhängigen Tests war er bei LLMs nicht schneller.
+- Der offizielle Raspberry Pi AI HAT+ 2 bringt eine Hailo-10H-NPU mit eigenem Hailo-Ollama-Server mit, war in unabhängigen Tests bei LLMs aber langsamer als die Pi-5-CPU
+- Ein Raspberry Pi 5 betreibt lokale LLMs mit 1B-3B Parametern über Ollama auf der CPU; der Raspberry Pi AI HAT+ 2 kann diese Arbeit auf eine Hailo-10H-NPU verlagern, war in unabhängigen Tests aber nicht schneller.
+- Einfach gesagt: Ein Pi 5 kann kleine KI-Modelle in gemächlichem Tempo ausführen. Mit dem AI HAT+ 2 bleibt der Rest des Pi frei, während ein Modell läuft, in den hier zitierten Tests erzeugte er den Text aber nicht schneller.
+- Im <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">Test von CNX Software vom Januar 2026</a> lieferte Ollama auf der CPU etwa 9-12 Tokens pro Sekunde mit 1,5B-Modellen und etwa 4,8 mit Llama 3.
+- Ollama auf dem Raspberry Pi 5 installieren
+- <strong>Installieren Sie Ollama unter dem 64-Bit-Raspberry-Pi-OS mit dem <a href="https://docs.ollama.com/linux">offiziellen Linux-Installationsskript</a> und starten Sie dann mit einem Befehl ein kleines Modell.</strong> Beim ersten Start wird das Modell geladen: <a href="https://ollama.com/library
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- Wie schnell ist ein lokales LLM auf dem Raspberry Pi 5?
+- <strong>Rechnen Sie auf der CPU mit etwa 9-12 Tokens pro Sekunde bei 1,5B-Modellen und unter 5 bei einem 3B-Modell.</strong> Die Werte stammen von <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/
+- AI HAT+ 2: entlastet die CPU, in LLM-Tests nicht schneller
+- <strong>Der offizielle Raspberry Pi AI HAT+ 2 ergänzt den Pi 5 um eine Hailo-10H-NPU und 8 GB eigenen Speicher, sodass ein Modell CPU und RAM des Pi kaum beansprucht.</strong> Die <a href="https://www.raspberrypi.com/documentation/computers/ai.html">Dokumentation von Raspberry Pi</a> beschreibt LLMs
+- Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">gibt 40 TOPS (INT4) an</a> und nannte zum Start fünf Modelle mit 1B-1,5B Parametern. Die <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODEL
+- Kaufen Sie ihn, wenn die CPU für andere Aufgaben wie Kamera- und Bildverarbeitung frei bleiben soll und Sie mit einem jungen Software-Stack zurechtkommen. Raspberry Pi hat ihn im Januar 2026 vorgestellt. Wenn Sie nur schnellere Chat-Antworten wollen, können Sie ihn weglassen.
+- <strong>Ein GPU-PC liegt bei Modellgröße und Tempo klar vorn; der AI HAT+ 2 ändert vor allem, wo ein kleines Modell läuft; mehr Tempo brachte er in den zitierten Tests nicht.</strong>
+- Kleine Modelle auf separater NPU
+- CPU frei halten, Vision-Projekte
+- <strong>Am einfachsten: ein Pi 5 mit 8 GB ohne Zusatz für 1B-3B-Modelle und Experimente.</strong> Den AI HAT+ 2 brauchen Sie nur, wenn die CPU für andere Aufgaben wie Bildverarbeitung frei bleiben muss. Beste Gesamtleistung: ein GPU-PC oder ein <a href="/de/local-llms/best-mini-pcs-local-llm">Mini-P
+- Ja, laut der Dokumentation von Raspberry Pi. Die Hailo-10H-NPU betreibt eine Auswahl kleiner Modelle aus dem Hailo-GenAI-Model-Zoo über einen Hailo-Ollama-Server, erreichbar per API oder Chat-Oberfläche im Browser.
+- Welches LLM eignet sich am besten für den Raspberry Pi 5?
+- Beginnen Sie mit Llama 3.2 1B oder Qwen3 1.7B, wenn das Antworttempo zählt, und testen Sie Llama 3.2 3B, wenn Sie ein größeres Modell bevorzugen und warten können: Im CPU-Test von CNX Software lief es mit etwa 4,8 Tokens pro Sekunde, 1,5B-Modelle mit etwa 9-12.
+- Ist der AI HAT+ 2 bei LLMs schneller als die CPU des Raspberry Pi 5?
+- Nicht in den hier zitierten unabhängigen Tests. CNX Software maß mit DeepSeek-R1 1.5B 6,7 Tokens pro Sekunde auf der NPU gegenüber 9,0 auf der CPU, und bei Jeff Geerling lag die CPU meist vorn. Sein Nutzen ist die Entlastung von CPU und RAM.
+- Ist ein Raspberry Pi 5 mit 16 GB besser für lokale LLMs?
+- Er hilft bei der Modellgröße, nicht beim Tempo: 16 GB bieten Platz für größere quantisierte Modelle, der Prozessor ist aber derselbe, und größere Modelle antworten langsamer. Für 1B-3B-Modelle reichen 8 GB.
+- [Wie viel RAM braucht ein 7B-Modell?](/de/prompt-bites/how-much-ram-for-7b-model) — warum 7B für eine Pi-5-CPU grenzwertig ist
+- [Raspberry-Pi-Dokumentation: AI (englisch)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi: Vorstellung des AI HAT+ 2 (englisch)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software: Test des AI HAT+ 2 (englisch)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling: AI HAT+ 2 (englisch)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo: Modellliste](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Ollama-Dokumentation: Linux](https://docs.ollama.com/linux)
+- [Ollama-Bibliothek: llama3.2-Tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama-Bibliothek: qwen3-Tags](https://ollama.com/library/qwen3/tags)
+- Sí, una Raspberry Pi 5 ejecuta modelos de 1B-3B con Ollama. Comandos de instalación, tokens por segundo y la AI HAT+ 2 frente a la CPU en pruebas.
+- <strong>Sí — una Raspberry Pi 5 ejecuta un LLM local, y Ollama es la forma más fácil de hacerlo: la placa de 8GB maneja modelos de 1B-3B como Llama 3.2 1B, Llama 3.2 3B o Qwen3 1.7B usando solo la CPU.</strong> La Raspberry Pi AI HAT+ 2 oficial traslada el modelo a una NPU Hailo-10H con memoria prop
+- Instalar Ollama en la Pi 5
+- Velocidad: tokens por segundo
+- AI HAT+ 2: descarga, no velocidad
+- Sí. La Pi 5 (8GB) ejecuta modelos de 1B-3B con Ollama o llama.cpp usando solo la CPU, que es aproximadamente el rango práctico. La Raspberry Pi AI HAT+ 2 oficial (NPU Hailo-10H) quita ese trabajo a la CPU mediante su propio servidor Hailo Ollama, pero pruebas independientes la encontraron más lenta 
+- AI HAT+ 2: ejecuta el modelo en su propia NPU con 8GB de RAM y libera la Pi; en pruebas independientes no fue más rápida con LLM.
+- La Raspberry Pi AI HAT+ 2 oficial añade una NPU Hailo-10H con su propio servidor Hailo Ollama, pero pruebas independientes la encontraron más lenta que la CPU de la Pi 5 con LLM
+- Una Raspberry Pi 5 ejecuta LLM locales de 1B-3B parámetros con Ollama en su CPU; la Raspberry Pi AI HAT+ 2 puede asumir ese trabajo en una NPU Hailo-10H, aunque las pruebas independientes no la encontraron más rápida.
+- En términos simples: una Pi 5 puede ejecutar modelos de IA pequeños a un ritmo modesto. La placa AI HAT+ 2 deja libre el resto de la Pi mientras corre un modelo, pero en las pruebas citadas aquí no generó texto más rápido.
+- En la <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">prueba de CNX Software de enero de 2026</a>, Ollama en la CPU produjo unos 9-12 tokens por segundo con modelos de 1.5B y unos 4.8 con Llama
+- Cómo instalar Ollama en una Raspberry Pi 5
+- <strong>Instala Ollama en Raspberry Pi OS de 64 bits con el <a href="https://docs.ollama.com/linux">script oficial de instalación para Linux</a> y arranca un modelo pequeño con un solo comando.</strong> La primera ejecución descarga el modelo: <a href="https://ollama.com/library/llama3.2/tags">llama
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- ¿Qué tan rápido es un LLM local en una Raspberry Pi 5?
+- <strong>Con la CPU, cuenta con unos 9-12 tokens por segundo en modelos de 1.5B y menos de 5 con un modelo de 3B.</strong> Son cifras de terceros, de <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workload
+- AI HAT+ 2: libera la CPU, no fue más rápida en pruebas
+- <strong>La Raspberry Pi AI HAT+ 2 oficial añade a la Pi 5 una NPU Hailo-10H y 8GB de memoria propia, así que un modelo puede correr sin ocupar apenas la CPU y la RAM de la Pi.</strong> La <a href="https://www.raspberrypi.com/documentation/computers/ai.html">documentación de Raspberry Pi</a> explica 
+- Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">le atribuye 40 TOPS (INT4)</a> y anunció cinco modelos de 1B-1.5B parámetros en el lanzamiento. La <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/
+- Cómprala si quieres la CPU libre para otras tareas, como cámara y visión artificial, y te manejas con un software todavía joven. Raspberry Pi la lanzó en enero de 2026. Si solo buscas respuestas de chat más rápidas, puedes prescindir de ella.
+- <strong>Un PC con GPU gana claramente en tamaño de modelo y velocidad; la AI HAT+ 2 cambia sobre todo dónde corre un modelo pequeño; en las pruebas citadas no aportó más velocidad.</strong>
+- Modelos pequeños en una NPU aparte
+- Mantener libre la CPU, proyectos de visión
+- <strong>Lo más sencillo: una Pi 5 de 8GB sin accesorios para modelos de 1B-3B y experimentos.</strong> Añade la AI HAT+ 2 solo si la CPU debe quedar libre para otras tareas, como visión. Mejor rendimiento general: un PC con GPU o una <a href="/es/local-llms/best-mini-pcs-local-llm">mini PC diseñada 
+- Sí, según la documentación de Raspberry Pi. La NPU Hailo-10H ejecuta un conjunto de modelos pequeños del Hailo GenAI Model Zoo mediante un servidor Hailo Ollama, accesible por API o desde una interfaz de chat en el navegador.
+- ¿Cuál es el mejor LLM para una Raspberry Pi 5?
+- Empieza con Llama 3.2 1B o Qwen3 1.7B si te importa la velocidad, y prueba Llama 3.2 3B si prefieres un modelo mayor y puedes esperar: en la prueba de CPU de CNX Software rindió unos 4.8 tokens por segundo, frente a unos 9-12 de los modelos de 1.5B.
+- ¿Es la AI HAT+ 2 más rápida que la CPU de la Raspberry Pi 5 con LLM?
+- No en las pruebas independientes citadas aquí. CNX Software midió 6.7 tokens por segundo en la NPU frente a 9.0 en la CPU con DeepSeek-R1 1.5B, y Jeff Geerling vio la CPU por delante en la mayoría de los casos. Su ventaja es liberar CPU y RAM.
+- ¿Es mejor una Raspberry Pi 5 de 16GB para LLM locales?
+- Ayuda con el tamaño del modelo, no con la velocidad: 16GB dejan sitio a modelos cuantizados más grandes, pero el procesador es el mismo y los modelos grandes responden más despacio. Para modelos de 1B-3B bastan 8GB.
+- [¿Cuánta RAM Necesita un Modelo de 7B?](/es/prompt-bites/how-much-ram-for-7b-model) — por qué 7B le queda grande a la CPU de una Pi 5
+- [Documentación de Raspberry Pi: AI (en inglés)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi: presentación de la AI HAT+ 2 (en inglés)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software: análisis de la AI HAT+ 2 (en inglés)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling: AI HAT+ 2 (en inglés)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo: lista de modelos](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Documentación de Ollama: Linux](https://docs.ollama.com/linux)
+- [Biblioteca de Ollama: etiquetas de llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca de Ollama: etiquetas de qwen3](https://ollama.com/library/qwen3/tags)
+- Oui, un Raspberry Pi 5 exécute des modèles 1B-3B avec Ollama. Commandes d’installation, tokens par seconde et l’AI HAT+ 2 face au CPU en test.
+- <strong>Oui — un Raspberry Pi 5 exécute un LLM local, et Ollama est le moyen le plus simple d’y parvenir : la carte 8 Go gère des modèles 1B-3B comme Llama 3.2 1B, Llama 3.2 3B ou Qwen3 1.7B avec le seul CPU.</strong> Le Raspberry Pi AI HAT+ 2 officiel déplace le modèle sur un NPU Hailo-10H doté de 
+- Installer Ollama sur le Pi 5
+- Vitesse : tokens par seconde
+- AI HAT+ 2 : soulager, pas accélérer
+- Oui. Le Pi 5 (8 Go) exécute des modèles 1B-3B via Ollama ou llama.cpp avec le seul CPU, ce qui correspond à peu près à la plage praticable. Le Raspberry Pi AI HAT+ 2 officiel (NPU Hailo-10H) décharge le CPU grâce à son propre serveur Hailo Ollama, mais des tests indépendants l’ont trouvé plus lent q
+- AI HAT+ 2 : exécute le modèle sur son NPU avec 8 Go de RAM et libère le Pi ; dans des tests indépendants, il n’était pas plus rapide avec les LLM.
+- Le Raspberry Pi AI HAT+ 2 officiel ajoute un NPU Hailo-10H avec son propre serveur Hailo Ollama, mais des tests indépendants l’ont trouvé plus lent que le CPU du Pi 5 avec les LLM
+- Un Raspberry Pi 5 exécute des LLM locaux de 1B-3B paramètres via Ollama sur son CPU ; le Raspberry Pi AI HAT+ 2 peut reprendre ce travail sur un NPU Hailo-10H, sans être plus rapide dans les tests indépendants.
+- En termes simples : un Pi 5 peut faire tourner de petits modèles d’IA à un rythme modeste. La carte AI HAT+ 2 laisse le reste du Pi disponible pendant qu’un modèle tourne, mais, dans les tests cités ici, elle n’a pas généré le texte plus vite.
+- Dans le <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">test de CNX Software de janvier 2026</a>, Ollama sur le CPU a produit environ 9 à 12 tokens par seconde avec des modèles 1,5B et environ 
+- Comment installer Ollama sur un Raspberry Pi 5
+- <strong>Installez Ollama sur Raspberry Pi OS 64 bits avec le <a href="https://docs.ollama.com/linux">script d’installation Linux officiel</a>, puis lancez un petit modèle en une commande.</strong> Le premier lancement télécharge le modèle : <a href="https://ollama.com/library/llama3.2/tags">llama3.2
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- Quelle est la vitesse d’un LLM local sur un Raspberry Pi 5 ?
+- <strong>Comptez sur le CPU environ 9 à 12 tokens par seconde avec des modèles 1,5B et moins de 5 avec un modèle 3B.</strong> Ces chiffres viennent de <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloa
+- AI HAT+ 2 : il libère le CPU, sans gain de vitesse en test
+- <strong>Le Raspberry Pi AI HAT+ 2 officiel ajoute au Pi 5 un NPU Hailo-10H et 8 Go de mémoire dédiée : un modèle peut tourner sans beaucoup solliciter le CPU et la RAM du Pi.</strong> La <a href="https://www.raspberrypi.com/documentation/computers/ai.html">documentation de Raspberry Pi</a> décrit l’
+- Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">annonce 40 TOPS (INT4)</a> et citait cinq modèles de 1B-1,5B paramètres au lancement. La <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODEL
+- Achetez-le si le CPU doit rester libre pour d’autres tâches, comme la caméra et la vision, et si un logiciel encore jeune ne vous gêne pas. Raspberry Pi l’a lancé en janvier 2026. Si vous voulez seulement des réponses plus rapides, vous pouvez vous en passer.
+- <strong>Un PC avec GPU l’emporte nettement sur la taille des modèles et la vitesse ; l’AI HAT+ 2 change surtout l’endroit où tourne un petit modèle ; dans les tests cités, il n’a pas apporté de vitesse.</strong>
+- Petits modèles sur un NPU séparé
+- Garder le CPU libre, projets de vision
+- <strong>Le plus simple : un Pi 5 8 Go sans extension pour des modèles 1B-3B et des essais.</strong> N’ajoutez l’AI HAT+ 2 que si le CPU doit rester libre pour d’autres tâches comme la vision. Meilleure performance globale : un PC équipé d’un GPU ou un <a href="/fr/local-llms/best-mini-pcs-local-llm"
+- Oui, selon la documentation de Raspberry Pi. Le NPU Hailo-10H fait tourner un ensemble de petits modèles du Hailo GenAI Model Zoo via un serveur Hailo Ollama, accessible par API ou depuis une interface de chat dans le navigateur.
+- Quel est le meilleur LLM pour un Raspberry Pi 5 ?
+- Commencez par Llama 3.2 1B ou Qwen3 1.7B si la vitesse compte, et essayez Llama 3.2 3B si vous préférez un modèle plus grand et pouvez patienter : dans le test CPU de CNX Software, il tournait à environ 4,8 tokens par seconde, contre 9 à 12 pour les modèles 1,5B.
+- L’AI HAT+ 2 est-il plus rapide que le CPU du Raspberry Pi 5 pour les LLM ?
+- Pas dans les tests indépendants cités ici. CNX Software a mesuré 6,7 tokens par seconde sur le NPU contre 9,0 sur le CPU avec DeepSeek-R1 1.5B, et Jeff Geerling a trouvé le CPU devant dans la plupart des cas. Son intérêt est de soulager le CPU et la RAM.
+- Un Raspberry Pi 5 16 Go est-il préférable pour les LLM locaux ?
+- Il aide pour la taille du modèle, pas pour la vitesse : 16 Go laissent de la place à des modèles quantifiés plus grands, mais le processeur est le même et les grands modèles répondent plus lentement. Pour des modèles 1B-3B, 8 Go suffisent.
+- [De combien de RAM un modèle 7B a-t-il besoin ?](/fr/prompt-bites/how-much-ram-for-7b-model) — pourquoi le 7B est limite pour le CPU d’un Pi 5
+- [Documentation Raspberry Pi : AI (en anglais)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi : présentation de l’AI HAT+ 2 (en anglais)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software : test de l’AI HAT+ 2 (en anglais)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling : AI HAT+ 2 (en anglais)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo : liste des modèles](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Documentation Ollama : Linux](https://docs.ollama.com/linux)
+- [Bibliothèque Ollama : tags llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Bibliothèque Ollama : tags qwen3](https://ollama.com/library/qwen3/tags)
+- Raspberry Pi 5のLLM：Ollama (2026)
+- Raspberry Pi 5はOllamaで1B-3Bモデルを動かせます。インストール手順、毎秒トークン数、AI HAT+ 2とCPUを比べた第三者テストの結果をまとめました。
+- <strong>はい — Raspberry Pi 5でローカルLLMは動きます。最も簡単な方法はOllamaです。8GBボードはLlama 3.2 1B、Llama 3.2 3B、Qwen3 1.7BのようなモデルをCPUだけで扱えます。</strong>公式のRaspberry Pi AI HAT+ 2は、専用メモリを持つHailo-10H NPUにモデルを移せますが、第三者テストではテキスト生成がPiのCPUより遅い結果でした。
+- はい。Pi 5(8GB)はOllamaかllama.cppを使い、CPUだけで1B-3Bモデルを動かせます。これがおおよその実用範囲です。公式のRaspberry Pi AI HAT+ 2(Hailo-10H NPU)は専用のHailo OllamaサーバーでこのCPU負荷を肩代わりしますが、第三者テストではLLMの生成速度がCPUより遅い結果でした。
+- AI HAT+ 2: 専用NPUと8GBのRAMでモデルを実行しPiを解放。ただし第三者テストではLLMは速くなりませんでした。
+- 公式のRaspberry Pi AI HAT+ 2はHailo-10H NPUと専用のHailo Ollamaサーバーを追加しますが、第三者テストではLLMがPi 5のCPUより遅い結果でした
+- Raspberry Pi 5はCPU上のOllamaで1B-3BパラメータのローカルLLMを動かせます。Raspberry Pi AI HAT+ 2はその処理をHailo-10H NPUに移せますが、第三者テストでは速くなりませんでした。
+- 簡単に言うと、Pi 5は小さなAIモデルを控えめな速度で動かせます。AI HAT+ 2を追加するとモデル実行中もPi本体に余裕が残りますが、ここで引用したテストでは生成は速くなりませんでした。
+- <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Softwareの2026年1月のテスト</a>では、CPU上のOllamaは1.5Bモデルで毎秒およそ9-12トークン、Llama 3.2 3Bで約4.8トークンでした。デスクトップGPUよりかなり遅いものの、短い質問や実験には使えます。
+- Raspberry Pi 5にOllamaをインストールする方法
+- <strong>64ビット版Raspberry Pi OSに<a href="https://docs.ollama.com/linux">公式のLinux用インストールスクリプト</a>でOllamaを入れ、コマンド1つで小さなモデルを起動します。</strong>初回はモデルをダウンロードします。<a href="https://ollama.com/library/llama3.2/tags">llama3.2:1bは約1.3 GB、llama3.2:3bは約2.0 GB</a>、<a href="https://ollama.com/library/qwen3/tags">qwen3:
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- Raspberry Pi 5のローカルLLMはどのくらい速い?
+- <strong>CPUでは1.5Bモデルで毎秒およそ9-12トークン、3Bモデルでは5トークン未満が目安です。</strong>これは当サイトの測定ではなく<a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>の数値です。CPUの測定はCompute Module 5(Pi 5と同じプロセッサ)、NPUの測定は
+- AI HAT+ 2：CPUは空くが、テストでは速くならず
+- <strong>公式のRaspberry Pi AI HAT+ 2はPi 5にHailo-10H NPUと8GBの専用メモリを追加し、Pi本体のCPUとRAMをあまり使わずにモデルを動かせます。</strong><a href="https://www.raspberrypi.com/documentation/computers/ai.html">Raspberry Piのドキュメント</a>では、ネットワーク経由やブラウザのチャットUIから使えるHailo OllamaサーバーでLLMを動かす手順が説明されています。
+- Raspberry Piの<a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">公称値は40 TOPS(INT4)</a>で、発売時には1B-1.5Bパラメータの5モデルが挙げられました。<a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst">Hailoのモデル一覧</a>には現在Qwen3 1.7
+- カメラや画像認識など他の処理のためにCPUを空けたく、まだ新しいソフトウェアでも問題ない場合に向いています。発売は2026年1月です。チャットの回答を速くしたいだけなら不要です。
+- <strong>モデルサイズと速度ではGPU PCが明確に上です。AI HAT+ 2が主に変えるのは小型モデルを動かす場所で、引用したテストでは速度は向上しませんでした。</strong>
+- <strong>最も手軽: 1B-3Bモデルと実験には素のPi 5 8GB。</strong>AI HAT+ 2は、画像認識などのためにCPUを空けておく必要がある場合のみ追加してください。総合性能ならGPU PCか<a href="/ja/local-llms/best-mini-pcs-local-llm">ローカルLLM向けミニPC</a> — 7B以上のモデルでは、どのPi構成も及びません。
+- はい、Raspberry Piのドキュメントによれば対応しています。Hailo-10H NPUは、Hailo GenAI Model Zooの小型モデル群をHailo Ollamaサーバー経由で実行し、APIやブラウザのチャットUIから利用できます。
+- 速度重視ならLlama 3.2 1BかQwen3 1.7Bから始めてください。大きめのモデルを使いたく待てるならLlama 3.2 3Bです。CNX SoftwareのCPUテストでは、1.5Bモデルが毎秒約9-12トークンなのに対し約4.8トークンでした。
+- LLMではAI HAT+ 2はRaspberry Pi 5のCPUより速いですか?
+- ここで引用した第三者テストでは速くありません。CNX Softwareの測定ではDeepSeek-R1 1.5BがNPUで毎秒6.7トークン、CPUで9.0トークンで、Jeff Geerling氏も多くの場合CPUが上と報告しています。利点はCPUとRAMの負荷を減らせることです。
+- ローカルLLMには16GBのRaspberry Pi 5のほうがよいですか?
+- 速度ではなく、扱えるモデルの大きさで有利です。16GBならより大きな量子化モデルが入りますが、プロセッサは同じで、大きいモデルほど応答は遅くなります。1B-3Bモデルなら8GBで足ります。
+- [7Bモデルにはどれだけのメモリが必要?](/ja/prompt-bites/how-much-ram-for-7b-model) — Pi 5のCPUで7Bが厳しい理由
+- [Raspberry Pi公式ドキュメント：AI(英語)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi：AI HAT+ 2の発表(英語)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software：AI HAT+ 2レビュー(英語)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling：AI HAT+ 2(英語)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo：モデル一覧](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Ollamaドキュメント：Linux](https://docs.ollama.com/linux)
+- [Ollamaライブラリ：llama3.2のタグ](https://ollama.com/library/llama3.2/tags)
+- [Ollamaライブラリ：qwen3のタグ](https://ollama.com/library/qwen3/tags)
+- 라즈베리파이 5 로컬 LLM: Ollama 설치 (2026)
+- 라즈베리파이 5는 Ollama로 1B-3B LLM을 구동합니다. 설치 명령, 초당 토큰 수, AI HAT+ 2와 CPU를 비교한 외부 테스트 결과를 정리했습니다.
+- <strong>예 — 라즈베리파이 5(Raspberry Pi 5)에서 로컬 LLM을 구동할 수 있으며, Ollama가 가장 쉬운 방법입니다. 8GB 보드는 Llama 3.2 1B, Llama 3.2 3B, Qwen3 1.7B 같은 모델을 CPU만으로 처리합니다.</strong> 공식 Raspberry Pi AI HAT+ 2는 자체 메모리를 갖춘 Hailo-10H NPU로 모델을 옮기지만, 외부 테스트에서는 텍스트 생성이 CPU보다 느렸습니다.
+- 예. Pi 5(8GB)는 Ollama나 llama.cpp로 CPU만으로 1B-3B 모델을 구동하며, 이것이 대략적인 실용 범위입니다. 공식 Raspberry Pi AI HAT+ 2(Hailo-10H NPU)는 자체 Hailo Ollama 서버로 CPU의 작업을 대신하지만, 외부 테스트에서는 LLM 텍스트 생성이 CPU보다 느렸습니다.
+- AI HAT+ 2: 자체 NPU와 8GB RAM에서 모델을 실행해 Pi의 부담을 덜지만, 외부 테스트에서 LLM이 더 빨라지지는 않았습니다.
+- 공식 Raspberry Pi AI HAT+ 2는 Hailo-10H NPU와 자체 Hailo Ollama 서버를 추가하지만, 외부 테스트에서는 LLM 속도가 Pi 5 CPU보다 느렸습니다
+- 라즈베리파이 5는 CPU에서 Ollama로 1B-3B 파라미터의 로컬 LLM을 구동합니다. Raspberry Pi AI HAT+ 2는 이 작업을 Hailo-10H NPU로 옮길 수 있지만, 외부 테스트에서 더 빠르지는 않았습니다.
+- 쉽게 말해, Pi 5는 작은 AI 모델을 크지 않은 속도로 돌릴 수 있습니다. AI HAT+ 2를 달면 모델이 도는 동안 Pi 본체에 여유가 생기지만, 여기에 인용한 테스트에서 생성 속도가 빨라지지는 않았습니다.
+- <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software의 2026년 1월 테스트</a>에서 CPU의 Ollama는 1.5B 모델로 초당 약 9-12 토큰, Llama 3.2 3B로 약 4.8 토큰을 냈습니다. 데스크톱 GPU보다 훨씬 느리지만 짧은 질문과 실험에는 쓸 만합니다.
+- <strong>64비트 Raspberry Pi OS에서 <a href="https://docs.ollama.com/linux">공식 Linux 설치 스크립트</a>로 Ollama를 설치한 다음, 명령 하나로 작은 모델을 실행합니다.</strong> 처음 실행하면 모델을 내려받습니다. <a href="https://ollama.com/library/llama3.2/tags">llama3.2:1b는 약 1.3 GB, llama3.2:3b는 약 2.0 GB</a>, <a href="https://ollama.com/library/qwen
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- 라즈베리파이 5의 로컬 LLM은 얼마나 빠릅니까?
+- <strong>CPU 기준으로 1.5B 모델은 초당 약 9-12 토큰, 3B 모델은 5 토큰 미만입니다.</strong> 자체 측정이 아니라 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>의 수치입니다. CPU 측정에는 Compute Module 5(Pi 5와 같은 프로세서),
+- AI HAT+ 2: CPU는 비워 주지만 테스트에서 더 빠르지 않았습니다
+- <strong>공식 Raspberry Pi AI HAT+ 2는 Pi 5에 Hailo-10H NPU와 8GB 전용 메모리를 더해, Pi의 CPU와 RAM을 거의 쓰지 않고 모델을 구동합니다.</strong> <a href="https://www.raspberrypi.com/documentation/computers/ai.html">Raspberry Pi 공식 문서</a>는 네트워크나 브라우저 채팅 UI로 접속하는 Hailo Ollama 서버를 통한 LLM 실행 방법을 설명합니다.
+- Raspberry Pi가 <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">밝힌 성능은 40 TOPS(INT4)</a>이며, 출시 당시 1B-1.5B 파라미터 모델 5개가 제시되었습니다. <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst">Hailo의 모델 목록</a>에는
+- 카메라나 비전 처리 같은 다른 작업을 위해 CPU를 비워 두고 싶고 아직 성숙 중인 소프트웨어도 괜찮다면 구매할 만합니다. 2026년 1월에 출시되었습니다. 채팅 답변만 빠르게 하고 싶다면 필요하지 않습니다.
+- <strong>모델 크기와 속도에서는 GPU PC가 확실히 앞섭니다. AI HAT+ 2가 주로 바꾸는 것은 작은 모델이 실행되는 위치이며, 인용한 테스트에서 속도는 늘지 않았습니다.</strong>
+- <strong>가장 간단한 선택: 1B-3B 모델과 실험에는 추가 보드 없는 Pi 5 8GB.</strong> AI HAT+ 2는 비전 처리 등 다른 작업을 위해 CPU를 비워야 할 때만 추가하십시오. 전반적인 성능은 GPU PC나 <a href="/ko/local-llms/best-mini-pcs-local-llm">로컬 LLM용 미니 PC</a>가 가장 좋습니다 — 7B 이상 모델에서는 어떤 Pi 구성도 따라가지 못합니다.
+- 예, Raspberry Pi 공식 문서에 따르면 지원합니다. Hailo-10H NPU는 Hailo Ollama 서버를 통해 Hailo GenAI Model Zoo의 소형 모델들을 실행하며, API나 브라우저 채팅 UI로 사용할 수 있습니다.
+- 라즈베리파이 5에 가장 적합한 LLM은 무엇입니까?
+- 속도가 중요하면 Llama 3.2 1B나 Qwen3 1.7B로 시작하고, 더 큰 모델을 원하고 기다릴 수 있다면 Llama 3.2 3B를 써 보십시오. CNX Software의 CPU 테스트에서 1.5B 모델은 초당 약 9-12 토큰, 이 모델은 약 4.8 토큰이었습니다.
+- LLM에서 AI HAT+ 2가 라즈베리파이 5 CPU보다 빠릅니까?
+- 여기에 인용한 외부 테스트에서는 그렇지 않았습니다. CNX Software의 DeepSeek-R1 1.5B 측정에서 NPU는 초당 6.7 토큰, CPU는 9.0 토큰이었고, Jeff Geerling도 대부분 CPU가 앞섰다고 보고했습니다. 장점은 CPU와 RAM의 부담을 덜어 주는 것입니다.
+- 로컬 LLM에는 16GB 라즈베리파이 5가 더 좋습니까?
+- 속도가 아니라 모델 크기 면에서 유리합니다. 16GB는 더 큰 양자화 모델을 담을 수 있지만 프로세서가 같고, 모델이 클수록 응답은 느려집니다. 1B-3B 모델이라면 8GB로 충분합니다.
+- [7B 모델에는 얼마나 많은 RAM이 필요한가?](/ko/prompt-bites/how-much-ram-for-7b-model) — Pi 5 CPU에 7B가 버거운 이유
+- [Raspberry Pi 공식 문서: AI(영문)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi: AI HAT+ 2 발표(영문)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software: AI HAT+ 2 리뷰(영문)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling: AI HAT+ 2(영문)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo: 모델 목록](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Ollama 문서: Linux](https://docs.ollama.com/linux)
+- [Ollama 라이브러리: llama3.2 태그](https://ollama.com/library/llama3.2/tags)
+- [Ollama 라이브러리: qwen3 태그](https://ollama.com/library/qwen3/tags)
+- Sim, o Raspberry Pi 5 roda modelos de 1B-3B com Ollama. Veja comandos de instalação, tokens por segundo e o AI HAT+ 2 comparado à CPU em testes.
+- <strong>Sim — um Raspberry Pi 5 roda um LLM local, e o Ollama é o jeito mais fácil: a placa de 8GB dá conta de modelos de 1B-3B como Llama 3.2 1B, Llama 3.2 3B ou Qwen3 1.7B só com a CPU.</strong> O Raspberry Pi AI HAT+ 2 oficial leva o modelo para uma NPU Hailo-10H com memória própria, mas em teste
+- Instalar o Ollama no Pi 5
+- Velocidade: tokens por segundo
+- AI HAT+ 2: alívio, não velocidade
+- Sim. O Pi 5 (8GB) roda modelos de 1B-3B com Ollama ou llama.cpp só na CPU, que é mais ou menos a faixa prática. O Raspberry Pi AI HAT+ 2 oficial (NPU Hailo-10H) tira esse trabalho da CPU por meio do próprio servidor Hailo Ollama, mas testes independentes o acharam mais lento que a CPU na geração de 
+- AI HAT+ 2: roda o modelo na própria NPU com 8GB de RAM e libera o Pi; em testes independentes não foi mais rápido com LLMs.
+- O Raspberry Pi AI HAT+ 2 oficial adiciona uma NPU Hailo-10H com servidor Hailo Ollama próprio, mas testes independentes o acharam mais lento que a CPU do Pi 5 com LLMs
+- Um Raspberry Pi 5 roda LLMs locais de 1B-3B parâmetros com Ollama na CPU; o Raspberry Pi AI HAT+ 2 pode assumir esse trabalho em uma NPU Hailo-10H, embora testes independentes não o tenham achado mais rápido.
+- Em termos simples: um Pi 5 consegue rodar modelos de IA pequenos em um ritmo modesto. A placa AI HAT+ 2 deixa o resto do Pi livre enquanto um modelo roda, mas nos testes citados aqui não gerou texto mais rápido.
+- No <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">teste da CNX Software de janeiro de 2026</a>, o Ollama na CPU gerou cerca de 9-12 tokens por segundo com modelos de 1.5B e cerca de 4.8 com o 
+- Como instalar o Ollama no Raspberry Pi 5
+- <strong>Instale o Ollama no Raspberry Pi OS de 64 bits com o <a href="https://docs.ollama.com/linux">script oficial de instalação para Linux</a> e depois inicie um modelo pequeno com um comando.</strong> A primeira execução baixa o modelo: <a href="https://ollama.com/library/llama3.2/tags">llama3.2:
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- Qual a velocidade de um LLM local no Raspberry Pi 5?
+- <strong>Na CPU, espere cerca de 9-12 tokens por segundo com modelos de 1.5B e menos de 5 com um modelo de 3B.</strong> São números de terceiros, da <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads
+- AI HAT+ 2: libera a CPU, não foi mais rápido em testes
+- <strong>O Raspberry Pi AI HAT+ 2 oficial adiciona ao Pi 5 uma NPU Hailo-10H e 8GB de memória própria, então um modelo roda sem ocupar quase nada da CPU e da RAM do Pi.</strong> A <a href="https://www.raspberrypi.com/documentation/computers/ai.html">documentação da Raspberry Pi</a> explica o uso de L
+- A Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">informa 40 TOPS (INT4)</a> e listou cinco modelos de 1B-1.5B parâmetros no lançamento. A <a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MOD
+- Compre se quiser a CPU livre para outras tarefas, como câmera e visão computacional, e se não se incomodar com um software ainda novo. A Raspberry Pi lançou a placa em janeiro de 2026. Se você só quer respostas mais rápidas no chat, pode dispensar.
+- <strong>Um PC com GPU vence com folga em tamanho de modelo e velocidade; o AI HAT+ 2 muda principalmente onde um modelo pequeno roda; nos testes citados não trouxe mais velocidade.</strong>
+- Modelos pequenos em uma NPU separada
+- Manter a CPU livre, projetos de visão
+- <strong>O mais simples: um Pi 5 de 8GB sem acessórios para modelos de 1B-3B e experimentos.</strong> Adicione o AI HAT+ 2 apenas se a CPU precisar ficar livre para outras tarefas, como visão. Melhor desempenho geral: um PC com GPU ou um <a href="/pt/local-llms/best-mini-pcs-local-llm">mini PC feito 
+- Sim, segundo a documentação da Raspberry Pi. A NPU Hailo-10H roda um conjunto de modelos pequenos do Hailo GenAI Model Zoo por meio de um servidor Hailo Ollama, acessível por API ou por uma interface de chat no navegador.
+- Qual é o melhor LLM para o Raspberry Pi 5?
+- Comece com Llama 3.2 1B ou Qwen3 1.7B se a velocidade importa, e experimente o Llama 3.2 3B se preferir um modelo maior e puder esperar: no teste de CPU da CNX Software ele ficou em cerca de 4.8 tokens por segundo, contra 9-12 dos modelos de 1.5B.
+- O AI HAT+ 2 é mais rápido que a CPU do Raspberry Pi 5 com LLMs?
+- Não nos testes independentes citados aqui. A CNX Software mediu 6.7 tokens por segundo na NPU contra 9.0 na CPU com o DeepSeek-R1 1.5B, e Jeff Geerling viu a CPU na frente na maioria dos casos. A vantagem é aliviar a CPU e a RAM.
+- Um Raspberry Pi 5 de 16GB é melhor para LLMs locais?
+- Ele ajuda no tamanho do modelo, não na velocidade: 16GB comportam modelos quantizados maiores, mas o processador é o mesmo e modelos grandes respondem mais devagar. Para modelos de 1B-3B, 8GB bastam.
+- [Quanta RAM um Modelo de 7B Precisa?](/pt/prompt-bites/how-much-ram-for-7b-model) — por que 7B é pesado demais para a CPU de um Pi 5
+- [Documentação da Raspberry Pi: AI (em inglês)](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi: apresentação do AI HAT+ 2 (em inglês)](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software: análise do AI HAT+ 2 (em inglês)](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling: AI HAT+ 2 (em inglês)](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo: lista de modelos](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Documentação do Ollama: Linux](https://docs.ollama.com/linux)
+- [Biblioteca do Ollama: tags do llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca do Ollama: tags do qwen3](https://ollama.com/library/qwen3/tags)
+- Raspberry Pi 5 本地LLM：Ollama 2026
+- 可以：Raspberry Pi 5 能用 Ollama 运行 1B-3B 模型。本文给出安装命令、每秒 token 数，以及 AI HAT+ 2 与 CPU 的第三方实测对比结果。
+- <strong>可以——Raspberry Pi 5 能运行本地 LLM，最简单的方式是 Ollama：8GB 版本仅靠 CPU 就能运行 Llama 3.2 1B、Llama 3.2 3B 或 Qwen3 1.7B 等 1B-3B 模型。</strong>官方 Raspberry Pi AI HAT+ 2 可把模型放到自带内存的 Hailo-10H NPU 上运行，但在第三方测试中，它生成文本比树莓派的 CPU 更慢。
+- 可以。Pi 5（8GB）仅靠 CPU 就能通过 Ollama 或 llama.cpp 运行 1B-3B 模型，这大致是实用范围。官方 Raspberry Pi AI HAT+ 2（Hailo-10H NPU）通过自带的 Hailo Ollama 服务器分担 CPU 的工作，但第三方测试发现它生成 LLM 文本比 CPU 慢。
+- AI HAT+ 2：用自带 NPU 和 8GB 内存运行模型，让树莓派腾出资源；第三方测试中运行 LLM 并没有更快。
+- 官方 Raspberry Pi AI HAT+ 2 增加了 Hailo-10H NPU 和专用的 Hailo Ollama 服务器，但第三方测试发现它运行 LLM 比 Pi 5 的 CPU 慢
+- Raspberry Pi 5 可通过 Ollama 在 CPU 上运行 1B-3B 参数的本地 LLM；Raspberry Pi AI HAT+ 2 可以把这项工作转到 Hailo-10H NPU 上，但第三方测试并未发现它更快。
+- 简单来说：Pi 5 能以不算快的速度运行小型 AI 模型。加装 AI HAT+ 2 后，模型运行时树莓派本身更空闲，但在本文引用的测试中，生成速度并没有更快。
+- 在 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software 2026 年 1 月的测试</a>中，Ollama 在 CPU 上运行 1.5B 模型约为每秒 9-12 个 token，Llama 3.2 3B 约为 4.8 个——远慢于台式机 GPU，但足以应付简短提问和实验。
+- 如何在 Raspberry Pi 5 上安装 Ollama
+- <strong>在 64 位 Raspberry Pi OS 上用<a href="https://docs.ollama.com/linux">官方 Linux 安装脚本</a>安装 Ollama，然后用一条命令启动小模型。</strong>首次运行会下载模型：<a href="https://ollama.com/library/llama3.2/tags">llama3.2:1b 约 1.3 GB，llama3.2:3b 约 2.0 GB</a>，<a href="https://ollama.com/library/qwen3/tags">qwen3:1.7b 约 1.4 GB</a>
+- curl -fsSL https://ollama.com/install.sh | sh\nollama run llama3.2:1b --verbose
+- Raspberry Pi 5 上的本地 LLM 有多快？
+- <strong>仅用 CPU 时，1.5B 模型大约每秒 9-12 个 token，3B 模型不到 5 个。</strong>这是 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a> 的第三方数据，并非本站实测：CPU 测试使用 Compute Module 5（与 Pi 5 处理器相同），NPU 测试使用
+- AI HAT+ 2：解放 CPU，但实测中 LLM 并未更快
+- <strong>官方 Raspberry Pi AI HAT+ 2 为 Pi 5 增加了 Hailo-10H NPU 和 8GB 专用内存，模型运行时几乎不占用树莓派自身的 CPU 和内存。</strong><a href="https://www.raspberrypi.com/documentation/computers/ai.html">Raspberry Pi 官方文档</a>介绍了如何通过 Hailo Ollama 服务器运行 LLM，可经网络或浏览器聊天界面访问。
+- Raspberry Pi <a href="https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/">标称 40 TOPS（INT4）</a>，发布时列出了五个 1B-1.5B 参数的模型。<a href="https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst">Hailo 的模型列表</a>现在还包括 Qwen3 1.7B、Gemma 
+- 如果需要让 CPU 空出来处理摄像头和视觉等任务，并能接受尚不成熟的软件，可以购买。它于 2026 年 1 月发布。如果只想让聊天回答更快，则不必购买。
+- <strong>在模型规模和速度上，GPU 电脑明显胜出；AI HAT+ 2 主要改变的是小模型在哪里运行；在引用的测试中并未提升速度。</strong>
+- <strong>最简单：用不带扩展板的 8GB 版 Pi 5 运行 1B-3B 模型和做实验。</strong>只有当 CPU 需要留给视觉等其他任务时，才需要加装 AI HAT+ 2。综合性能最好的是 GPU 电脑或<a href="/zh/local-llms/best-mini-pcs-local-llm">适合本地 LLM 的迷你主机</a>——运行 7B 以上模型，任何树莓派配置都相差很远。
+- 支持，依据是 Raspberry Pi 的官方文档。Hailo-10H NPU 通过 Hailo Ollama 服务器运行 Hailo GenAI Model Zoo 中的一组小模型，可通过 API 或浏览器聊天界面访问。
+- Raspberry Pi 5 上最适合运行哪个 LLM？
+- 看重速度就从 Llama 3.2 1B 或 Qwen3 1.7B 开始；想用更大的模型且愿意等待，可以试 Llama 3.2 3B：在 CNX Software 的 CPU 测试中，它约为每秒 4.8 个 token，而 1.5B 模型约为 9-12 个。
+- 运行 LLM 时，AI HAT+ 2 比 Raspberry Pi 5 的 CPU 快吗？
+- 在本文引用的第三方测试中并不快。CNX Software 用 DeepSeek-R1 1.5B 测得 NPU 每秒 6.7 个 token，CPU 为 9.0 个；Jeff Geerling 也发现多数情况下 CPU 领先。它的价值在于减轻 CPU 和内存负担。
+- 16GB 版 Raspberry Pi 5 更适合本地 LLM 吗？
+- 它有利于装下更大的模型，而不是提速：16GB 能容纳更大的量化模型，但处理器相同，模型越大回答越慢。运行 1B-3B 模型，8GB 就够了。
+- [7B 模型需要多少内存？](/zh/prompt-bites/how-much-ram-for-7b-model) — 为什么 7B 对 Pi 5 的 CPU 来说很吃力
+- [Raspberry Pi 官方文档：AI（英文）](https://www.raspberrypi.com/documentation/computers/ai.html)
+- [Raspberry Pi：AI HAT+ 2 发布公告（英文）](https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/)
+- [CNX Software：AI HAT+ 2 评测（英文）](https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/)
+- [Jeff Geerling：AI HAT+ 2（英文）](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/)
+- [Hailo GenAI Model Zoo：模型列表](https://github.com/hailo-ai/hailo_model_zoo_genai/blob/main/docs/MODELS.rst)
+- [Ollama 文档：Linux](https://docs.ollama.com/linux)
+- [Ollama 模型库：llama3.2 标签](https://ollama.com/library/llama3.2/tags)
+- [Ollama 模型库：qwen3 标签](https://ollama.com/library/qwen3/tags)
