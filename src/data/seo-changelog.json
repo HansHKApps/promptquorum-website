@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -60742,6 +60742,549 @@
       }
     ],
     "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "1e95dd20-41ea-4e54-9652-7da397211667",
+    "slug": "/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.019Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs web UI for local LLMs 2026: comparison on interfaces, features, sharing, scalability. When to use each for production deployment.",
+        "new": "Desktop app or web UI for local LLMs 2026: LM Studio, Jan, Open WebUI and Enchanted compared on setup, sharing, API access, licences and last update dates."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": {
+      "position": 11.03,
+      "impressions": 808,
+      "clicks": 3,
+      "ctr": 0.0037128712871287127,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fee37630-fe5b-470b-9a27-58bd8815c74a",
+    "slug": "/es/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.143Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs Web UI para LLMs locales 2026: compara interfaces, funciones, compatibilidad y escalabilidad. Cuándo usar cada uno en producción.",
+        "new": "App de escritorio o interfaz web para LLM locales 2026: LM Studio, Jan, Open WebUI y Enchanted comparados en instalación, API y licencias."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "47275993-9ce0-4c9f-96a7-c328741ab5f6",
+    "slug": "/ar/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.264Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "⁨LM Studio⁩ و⁨Jan AI⁩ أسهل للمستخدمين العامين. ⁨Open WebUI⁩ قابل للمشاركة وأقوى للإنتاج. قارن الميزات والتوافق وقابلية التوسّع في نشر ⁨LLM⁩ المحلي.",
+        "new": "تطبيق سطح المكتب أم واجهة ويب للنماذج المحلية: مقارنة LM Studio وJan وOpen WebUI وEnchanted في التثبيت والمشاركة وواجهة API والتراخيص وتواريخ التحديث."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c5d110b4-b6b1-4740-935f-7e42ff049925",
+    "slug": "/pt/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.385Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs Web UI para LLMs locais 2026: compare interfaces, recursos, compatibilidade e escalabilidade. Quando usar cada um em produção.",
+        "new": "App de desktop ou interface web para LLMs locais 2026: LM Studio, Jan, Open WebUI e Enchanted comparados em instalação, API e licenças."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3c4d6b29-f730-4d45-ac38-2cdbaf043f9f",
+    "slug": "/de/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.506Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs Web-UI für lokale LLMs 2026: Vergleich von Oberflächen, Funktionen, Freigabe, Skalierbarkeit. Wann welche für Produktionsbereitstellung wählen.",
+        "new": "Desktop-App oder Web-UI für lokale LLMs 2026: LM Studio, Jan, Open WebUI und Enchanted im Vergleich zu Setup, Freigabe, API, Lizenzen und Update-Datum."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "baeab9ab-8e51-4515-bf5c-a2f7f18dadfa",
+    "slug": "/fr/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.626Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Bureau vs interface Web pour LLM locaux 2026: comparaison d'interfaces, fonctionnalités, partage, scalabilité. Quand utiliser chacun pour production.",
+        "new": "Application de bureau ou interface web pour LLM locaux 2026 : LM Studio, Jan, Open WebUI et Enchanted comparés (installation, API, licences, mises à jour)."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b01f4f79-461b-4524-bfff-81520cd25a69",
+    "slug": "/ja/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.746Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "デスクトップ対Webインターフェース 2026: インターフェース、機能、共有、スケーラビリティの比較。本番展開に各を使用する時期。",
+        "new": "ローカルLLMのデスクトップアプリとWeb UIを比較。LM Studio、Jan、Open WebUI、Enchantedの導入、共有、API、ライセンス、更新日を整理します。"
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d4b2c98e-265f-4c9f-a71e-e089922043f3",
+    "slug": "/zh/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.868Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "桌面应用对Web界面 2026: 界面、功能、共享、可扩展性比较。何时在本地LLM生产部署中使用各种。",
+        "new": "本地 LLM 桌面应用与 Web UI 对比:LM Studio、Jan、Open WebUI、Enchanted 的安装、共享、API、许可证与更新日期。"
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4394d821-1815-4640-b400-35acb5249e02",
+    "slug": "/ko/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.989Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "로컬 LLM용 데스크톱 vs 웹 UI 2026: 인터페이스, 기능, 공유, 확장성 비교. 프로덕션 배포 시 각 방식의 활용 시점을 안내합니다.",
+        "new": "로컬 LLM 데스크톱 앱 vs 웹 UI 비교: LM Studio, Jan, Open WebUI, Enchanted의 설치, 공유, API, 라이선스, 업데이트 날짜를 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "23647680-2725-4e88-8e05-45c653357931",
+    "slug": "/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:58.578Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama commands explained 2026: pull, run, list, rm, serve, create, with examples. Complete CLI reference covers 95% of use cases.",
+        "new": "Ollama commands 2026: pull, run, list, rm, ps, stop, serve, launch and create, with current model tags plus Modelfile and environment variable examples."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": {
+      "position": 11.1,
+      "impressions": 3522,
+      "clicks": 10,
+      "ctr": 0.0028392958546280523,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "25f5cf48-f53e-4c09-85e0-f06ab87273de",
+    "slug": "/pt/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:58.703Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Comandos Ollama explicados 2026: pull, run, list, rm, serve, create com exemplos. Referência CLI completa cobre 95% dos casos de uso.",
+        "new": "Comandos do Ollama 2026: pull, run, list, rm, ps, stop, serve, launch e create, com tags de modelos atuais e exemplos de Modelfile e variáveis de ambiente."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "1a6015e8-a723-4326-ae20-1d3567bb3dca",
+    "slug": "/de/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:58.827Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama-Befehle erklärt 2026: pull, run, list, rm, serve, create mit Beispielen. Vollständige CLI-Referenz deckt 95% der Anwendungsfälle ab.",
+        "new": "Ollama-Befehle 2026: pull, run, list, rm, ps, stop, serve, launch und create mit Modell-Tags sowie Beispielen zu Modelfile und Umgebungsvariablen."
+      },
+      {
+        "field": "faqs",
+        "old": "8 FAQ item(s)",
+        "new": "11 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "fafe86c4-1c5d-4eb2-a366-9b31f4a78647",
+    "slug": "/fr/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:58.955Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Commandes Ollama expliquées 2026: pull, run, list, rm, serve, create avec exemples. Référence CLI complète couvre 95% des cas d'usage.",
+        "new": "Commandes Ollama 2026 : pull, run, list, rm, ps, stop, serve, launch, create, avec tags de modèles, exemples de Modelfile et variables d'environnement."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f05fc247-0444-4bb3-ae53-3bdd157d491e",
+    "slug": "/ja/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:59.081Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama コマンド説明 2026: pull, run, list, rm, serve, create と例。完全な CLI リファレンスが 95% の使用ケースをカバー。",
+        "new": "Ollama コマンド解説 2026：pull・run・list・rm・ps・stop・serve・launch・create を、現行のモデルタグと Modelfile・環境変数の例とともに紹介します。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "228195d4-3da7-424a-8e56-6365c04a6589",
+    "slug": "/es/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:59.207Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Comandos de Ollama explicados 2026: pull, run, list, rm, serve, create con ejemplos. Referencia CLI completa cubre el 95% de los casos de uso.",
+        "new": "Comandos de Ollama 2026: pull, run, list, rm, ps, stop, serve, launch y create, con etiquetas de modelos y ejemplos de Modelfile y variables de entorno."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b4956b50-d9a0-40ff-a393-ecc1966e190e",
+    "slug": "/ar/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:59.333Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "⁨6⁩ أوامر ⁨Ollama⁩ الأساسية تغطي ⁨95%⁩ من حالات الاستخدام: ⁨pull⁩، ⁨run⁩، ⁨list⁩، ⁨rm⁩، ⁨serve⁩، ⁨create⁩ مع أمثلة عملية وجدول تكميم ⁨GGUF⁩.",
+        "new": "أوامر Ollama 2026: pull وrun وlist وrm وps وstop وserve وlaunch وcreate، مع وسوم النماذج الحالية وأمثلة على Modelfile ومتغيرات البيئة."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c33fd377-e0fc-4ec0-abc6-41b6314e514c",
+    "slug": "/zh/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:59.459Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama 命令详解 2026：pull、run、list、rm、serve、create 等完整 CLI 参考。涵盖 95% 的实际使用场景。",
+        "new": "Ollama 命令详解 2026：pull、run、list、rm、ps、stop、serve、launch、create，附当前模型标签以及 Modelfile 和环境变量示例。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ebfff7db-9873-441f-aa78-40e872b5c54e",
+    "slug": "/ko/local-llms/ollama-command-guide",
+    "date": "2026-12-11T18:01:59.584Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama 명령어 완전 해설 2026: pull, run, list, rm, serve, create 예시 포함. 사용 사례의 95%를 커버하는 완전한 CLI 레퍼런스.",
+        "new": "Ollama 명령어 2026: pull, run, list, rm, ps, stop, serve, launch, create를 최신 모델 태그와 Modelfile·환경 변수 예제와 함께 설명합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "ollama pull command",
+      "ollama commands",
+      "ollama 명령어",
+      "comandos ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "fa433b16-5588-4042-9435-75a07ad9ca1b",
+    "slug": "/local-llms/local-llm-openai-compatible-api",
+    "date": "2026-12-11T18:15:26.114Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Official LM Studio & Ollama OpenAI API Docs (2026)",
+        "new": "LM Studio & Ollama OpenAI-Compatible API Guide (2026)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: title/meta cover vLLM and llama-server, GSC queries on localhost:1234 / llama-server / LM Studio API / exposing a local API",
+    "queries": [
+      "http://localhost:1234/v1",
+      "lm studio api",
+      "llama-server openai compatible api",
+      "how do i expose a local llm api?"
+    ],
+    "baseline": {
+      "position": 10.97,
+      "impressions": 8871,
+      "clicks": 8,
+      "ctr": 0.0009018149024912637,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "dcd6b532-982f-4891-9278-7a8a0a75ed5a",
+    "slug": "/local-llms/local-llm-openai-compatible-api",
+    "date": "2026-12-11T18:16:58.218Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "call create() exactly as you would with the real OpenAI API -- no other changes needed",
+        "new": "call create() as with the OpenAI API; change base_url and api_key; check compatibility notes"
+      }
+    ],
+    "reason": "Node FAQ reworded: no overstated compatibility (change base_url/api_key, check compatibility notes)",
+    "queries": [
+      "how do i use openai-compatible api for open-source llms?"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "21deaa0f-9fdb-44b4-bdc5-e5bc9a942323",
+    "slug": "/local-llms/local-llm-openai-compatible-api",
+    "date": "2026-12-11T18:20:01.922Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "drop-in replacement for OpenAI in any LangChain pipeline",
+        "new": "basic chat/streaming/embeddings usually work; test tools and structured output"
+      }
+    ],
+    "reason": "LangChain FAQ reworded (no drop-in claim), Ollama internet and parallel-request wording hedged",
+    "queries": [
+      "how do i use openai-compatible api for open-source llms?"
+    ],
     "baseline": null,
     "deployedAt": null
   }
