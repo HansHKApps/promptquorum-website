@@ -26,7 +26,7 @@ export const app: ToolRecord = {
   categories: ['dictation', 'speech-to-text'],
   interfaces: ['desktop'],
   locality: 'hybrid', // Sprich Lokal (Mac) runs on the device per the maker; Sprich Cloud (Windows + Mac) processes audio on the maker's EU server (sprich.ai/en/terms, 2026-12-11)
-  platforms: ['mac', 'windows'], // Local app: Apple Silicon, macOS 15+. Cloud app: Windows 10 22H2/11 and Apple Silicon macOS 14+ (sprich.ai/en/download, 2026-12-11)
+  platforms: ['mac', 'win'], // Local app: Apple Silicon, macOS 15+. Cloud app: Windows 10 22H2/11 and Apple Silicon macOS 14+ (sprich.ai/en/download, 2026-12-11)
   worksWith: [],
   engine: 'builtin', // ships its own on-device models: Parakeet + a fine-tuned post-processing model (maker, 2026-11-10; Whisper is not used, the policy entry is outdated); downloaded inside the app
   license: 'Proprietary (closed source)', // no source repo or licence statement found; the site does not say "closed source" in words
