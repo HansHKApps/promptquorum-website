@@ -44239,5 +44239,155 @@
       "t14": "2026-12-24",
       "t28": "2027-01-07"
     }
+  },
+  {
+    "id": "de435e1d-239c-4f17-a94a-62a3083b4de9",
+    "slug": "/power-local-llm/best-mac-for-local-ai-2026",
+    "date": "2026-12-11T08:30:37.179Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short 6x95XaV99wo after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8aece332-eeb7-4242-939f-e7552810936f",
+    "slug": "/local-llms/best-laptops-local-llm",
+    "date": "2026-12-11T08:30:37.294Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short G5ZpmnLj9bQ after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5215b5fb-e1c7-492b-a45e-22ca5cbc0928",
+    "slug": "/local-llms/best-mini-pcs-local-llm",
+    "date": "2026-12-11T08:30:37.407Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short 8Jzx6SPeeTY after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f22b9cd5-205f-4a3f-a85a-875b075d791e",
+    "slug": "/power-local-llm/best-gpu-buying-guide-local-llm-2026",
+    "date": "2026-12-11T08:30:37.528Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short -X0gfkyeve8 after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d59b345a-f5c1-479d-8cd3-eec3e2b0de1c",
+    "slug": "/local-llms/best-cpu-only-llm",
+    "date": "2026-12-11T08:30:37.640Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short 4DiCHBk3tIA after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "cf5d36bb-a646-4094-bad8-de03c0b5bb49",
+    "slug": "/local-llms/gpu-vs-cpu-vs-apple-silicon",
+    "date": "2026-12-11T08:30:37.756Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short m17_OBhCtj0 after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b420cb68-7020-400d-8b3e-423b050e9ad1",
+    "slug": "/local-llms/used-gpus-for-local-llms",
+    "date": "2026-12-11T08:30:37.870Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short wlalBKbeYV4 after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "2aaeffdf-4106-418b-a8e7-f4629697a2a0",
+    "slug": "/local-llms/best-gpus-for-local-llms",
+    "date": "2026-12-11T08:30:37.984Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short ubwmqbsRWTQ after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "bce478ed-440e-4f73-ad25-d50f4eab5bbd",
+    "slug": "/power-local-llm/local-ai-workstation-build-guide",
+    "date": "2026-12-11T08:30:38.099Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short NkIjacgY5Ag after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "cf03c0ed-342f-49d4-b54b-8f3a3090aa27",
+    "slug": "/power-local-llm/olares-one-local-ai-review",
+    "date": "2026-12-11T08:30:38.213Z",
+    "fields": [
+      {
+        "field": "videoShort",
+        "old": "none",
+        "new": "YouTube Short VxynS2zxgGE after the 2-minute video"
+      }
+    ],
+    "reason": "Short embed test, controls: /local-llms/how-much-unified-memory-for-local-llm, /local-llms/70b-models-consumer-hardware, /prompt-bites/vram-for-70b-model, /smart-home/gmktec-g3-plus-local-ai-review, /smart-home/best-zigbee-thread-dongles-2027",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

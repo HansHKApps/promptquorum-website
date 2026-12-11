@@ -1,6 +1,7 @@
 {
   "_comment": "Two videos per page (PromptQuorum channel). IDs, uploadDate (ISO) and durationSeconds come from YouTube Studio once published. scripts/validate-page-videos.mjs fails the build while any is empty. placement = article section key AFTER which the full video renders (2-min video is always afterIntro). Titles stay English like the videos.",
   "best-mac-for-local-ai-2026": {
+    "embedShort": {"id": "6x95XaV99wo", "title": "Best Mac for local AI: Mac mini M5 Pro in 30 seconds", "durationSeconds": 26},
     "twoMin": {
       "id": "X9twb7tz1Ko",
       "title": "Best Mac for local AI in 2026: the 2-minute summary",
@@ -18,6 +19,7 @@
     }
   },
   "best-mini-pcs-local-llm": {
+    "embedShort": {"id": "8Jzx6SPeeTY", "title": "Can a mini PC run a 70B model? Mac mini M5 Pro in 30 seconds", "durationSeconds": 24},
     "twoMin": {
       "id": "zYxUO6rPDWM",
       "title": "Best mini PCs for local LLMs: the 2-minute summary",
@@ -35,6 +37,7 @@
     }
   },
   "best-laptops-local-llm": {
+    "embedShort": {"id": "G5ZpmnLj9bQ", "title": "Best laptop for local AI? MacBook Pro 14 M5 Pro in 30 seconds", "durationSeconds": 29},
     "twoMin": {
       "id": "q38pOx5aVrQ",
       "title": "Best laptops for local LLMs: the 2-minute summary",
@@ -69,6 +72,7 @@
     }
   },
   "local-ai-workstation-build-guide": {
+    "embedShort": {"id": "NkIjacgY5Ag", "title": "Best PC build for local AI? The mid build in 30 seconds", "durationSeconds": 29},
     "twoMin": {
       "id": "re7iVIl7A78",
       "title": "Local AI workstation build guide: the 2-minute summary",
@@ -103,6 +107,7 @@
     }
   },
   "olares-one-local-ai-review": {
+    "embedShort": {"id": "VxynS2zxgGE", "title": "Olares One: worth $4,999? RTX 5090 Mobile AI box in 30 seconds", "durationSeconds": 26},
     "twoMin": {
       "id": "xufuAZd_QZA",
       "title": "Olares One review: the 2-minute summary",
@@ -120,6 +125,7 @@
     }
   },
   "best-gpu-buying-guide-local-llm-2026": {
+    "embedShort": {"id": "-X0gfkyeve8", "title": "GPU prices jumped in 2026: RTX 5090 at 2.5x launch price", "durationSeconds": 29},
     "twoMin": {
       "id": "Jt2aMfLeeaM",
       "title": "Best GPU for local LLMs in 2026: the 2-minute summary",
@@ -144,6 +150,7 @@
     ]
   },
   "best-gpus-for-local-llms": {
+    "embedShort": {"id": "ubwmqbsRWTQ", "title": "Fastest GPU for local AI? The speed ranking", "durationSeconds": 27},
     "twoMin": {
       "id": "f1kE6ZQx96I",
       "title": "Best GPUs for local LLMs: the 2-minute summary",
@@ -173,6 +180,7 @@
     ]
   },
   "used-gpus-for-local-llms": {
+    "embedShort": {"id": "wlalBKbeYV4", "title": "Is a used GPU always cheaper than new? Not always", "durationSeconds": 25},
     "twoMin": {
       "id": "3bJ-ldfpDyY",
       "title": "Used GPUs for local LLMs: the 2-minute summary",
@@ -289,6 +297,7 @@
     ]
   },
   "gpu-vs-cpu-vs-apple-silicon": {
+    "embedShort": {"id": "m17_OBhCtj0", "title": "GPU or Mac for local AI: which uses less power?", "durationSeconds": 30},
     "twoMin": {
       "id": "Rp6jnO6cF3I",
       "title": "GPU vs CPU vs Apple Silicon for local LLMs: the 2-minute summary",
@@ -318,6 +327,7 @@
     ]
   },
   "best-cpu-only-llm": {
+    "embedShort": {"id": "4DiCHBk3tIA", "title": "Local AI without a GPU? The top pick", "durationSeconds": 27},
     "twoMin": {
       "id": "g7_p8ZBJTCc",
       "title": "Best CPU-only local LLMs: the 2-minute summary",
