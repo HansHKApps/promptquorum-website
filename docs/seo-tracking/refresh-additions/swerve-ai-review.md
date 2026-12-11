@@ -1,0 +1,38 @@
+
+## 2026-12-11 (vs 393144d70)
+- [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)
+- **Anyone who needs offline or on-device chat.** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) used to run characters on your own computer but has shut down; see [RisuAI](/power-local-llm/risuai-review) for open-source options.
+- If you want characters on your own hardware, try [RisuAI](/power-local-llm/risuai-review) and [Agnai](/power-local-llm/agnai-review) (both open source); [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) has shut down.
+- [Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.
+- [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)
+- **Alle, die Offline- oder On-Device-Chat brauchen.** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) ließ Charaktere früher auf dem eigenen Rechner laufen, wurde aber eingestellt; Open-Source-Optionen finden Sie unter [RisuAI](/de/power-local-llm/risuai-review).
+- Wenn Sie Charaktere auf eigener Hardware wollen, probieren Sie [RisuAI](/de/power-local-llm/risuai-review) und [Agnai](/de/power-local-llm/agnai-review) (beide Open Source); [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) wurde eingestellt.
+- [Backyard AI Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)
+- **Toute personne qui a besoin d’un chat hors ligne ou sur l’appareil.** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) faisait tourner des personnages sur votre ordinateur mais a fermé ; voyez [RisuAI](/fr/power-local-llm/risuai-review) pour des options open source.
+- Si vous voulez des personnages sur votre propre matériel, essayez [RisuAI](/fr/power-local-llm/risuai-review) et [Agnai](/fr/power-local-llm/agnai-review) (tous deux open source) ; [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) a fermé.
+- [Test de Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.
+- [Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)
+- **オフラインやオンデバイスのチャットが必要な人。** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はキャラクターを自分のPCで動かせましたが、サービスを終了しました。オープンソースの選択肢は[RisuAI](/ja/power-local-llm/risuai-review)を参照してください。
+- 自分のハードウェアでキャラクターを動かしたいなら[RisuAI](/ja/power-local-llm/risuai-review)と[Agnai](/ja/power-local-llm/agnai-review)（どちらもオープンソース）を試してください。[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はサービスを終了しました。
+- [Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.
+- [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)
+- **需要离线或设备端聊天的人。** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 曾让角色在你自己的电脑上运行，但已停止服务；开源方案请参阅 [RisuAI](/zh/power-local-llm/risuai-review)。
+- 如果你想在自己的硬件上运行角色，可以试试 [RisuAI](/zh/power-local-llm/risuai-review)和[Agnai](/zh/power-local-llm/agnai-review)（均为开源）；[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 已停止服务。
+- [Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.
+- [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)
+- **Cualquiera que necesite chat sin conexión o en el dispositivo.** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ejecutaba personajes en tu propio equipo, pero ha cerrado; mira [RisuAI](/es/power-local-llm/risuai-review) para opciones de código abierto.
+- Si quieres personajes en tu propio hardware, prueba [RisuAI](/es/power-local-llm/risuai-review) y [Agnai](/es/power-local-llm/agnai-review) (ambos de código abierto); [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ha cerrado.
+- [Reseña de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.
+- [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)
+- **Qualquer pessoa que precise de chat offline ou no dispositivo.** O [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) executava personagens no seu próprio computador, mas foi encerrado; veja [RisuAI](/pt/power-local-llm/risuai-review) para opções open source.
+- Se você quer personagens no seu próprio hardware, experimente [RisuAI](/pt/power-local-llm/risuai-review) e [Agnai](/pt/power-local-llm/agnai-review) (ambos open source); o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) foi encerrado.
+- [Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.
+- [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)
+- **أي شخص يحتاج إلى دردشة دون اتصال أو على الجهاز.** كان [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) يشغّل الشخصيات على حاسوبك لكنه توقف؛ راجع [RisuAI](/ar/power-local-llm/risuai-review) لخيارات مفتوحة المصدر.
+- إذا كنت تريد الشخصيات على جهازك الخاص فجرّب [RisuAI](/ar/power-local-llm/risuai-review) و[Agnai](/ar/power-local-llm/agnai-review) (كلاهما مفتوح المصدر)؛ أما [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) فقد توقف.
+- [مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)
+- **오프라인 또는 온디바이스 채팅이 필요한 사람.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 캐릭터를 내 컴퓨터에서 실행했지만 서비스를 종료했습니다. 오픈소스 선택지는 [RisuAI](/ko/power-local-llm/risuai-review)를 참고하세요.
+- 내 하드웨어에서 캐릭터를 쓰고 싶다면 [RisuAI](/ko/power-local-llm/risuai-review)와 [Agnai](/ko/power-local-llm/agnai-review)(둘 다 오픈소스)를 써 보세요. [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 서비스를 종료했습니다.
+- [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
