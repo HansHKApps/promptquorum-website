@@ -1,0 +1,2085 @@
+
+## 2026-12-11 (vs fbb2dac75246e170f1346b5f0a849eefd4496342)
+- Chat with PDFs and spreadsheets on your own computer: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. No Python needed.
+- AnythingLLM, LM Studio and Jan can all chat with your documents on your own computer. File types, OCR, telemetry and licenses compared.
+- **AnythingLLM, LM Studio and Jan are three desktop apps that let you add a PDF and ask questions about it without setting up a vector database or Python. AnythingLLM reads the most file types, including scanned PDFs through built-in OCR. LM Studio is the simplest: attach a PDF, DOCX or TXT file to a
+- Which local AI app has built-in RAG for chatting with PDFs?
+- Pick AnythingLLM for the widest file support, scanned PDFs and reusable workspaces. Pick LM Studio for a quick question about a PDF, Word or text file. Pick Jan if you want an open-source app where you can adjust chunk size and the number of retrieved passages. All three process documents locally wh
+- AnythingLLM: MIT license, built-in OCR, workspaces that keep documents across chats
+- LM Studio: proprietary, attach PDF, DOCX or TXT directly to a chat
+- Jan: Apache 2.0, attachments built in, adjustable retrieval settings
+- Test every app with questions about your own documents and verify the cited passage
+- How This Comparison Was Made
+- **AnythingLLM** reads PDF, Office files, EPUB, text, web pages, audio and images, and runs OCR on PDFs that contain no text.
+- **LM Studio** needs the fewest steps: attach a PDF, DOCX or TXT file to a chat. Short documents go to the model in full, long ones are searched with RAG.
+- **Jan** has document attachments built in, reads PDF, Office files, CSV and HTML, and lets you change chunk size, overlap and Top-K.
+- **Privacy differs:** LM Studio states it has no telemetry, Jan asks before collecting analytics, AnythingLLM collects anonymous usage events that you can switch off.
+- **Local does not mean compliant:** processing files on your own computer helps, but it does not by itself satisfy GDPR, HIPAA or professional secrecy rules.
+- How Do AnythingLLM, LM Studio and Jan Compare in 2026?
+- The table summarizes what each project documents or ships in its source code. It is not a speed or accuracy benchmark.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD, more
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Latest upstream releases: AnythingLLM 1.21.0 on December 11, 2026; LM Studio 0.4.31 on December 9, 2026; Jan 0.8.8 on October 28, 2026.
+- **Choose by file type first, then by how often you reuse the same documents.**
+- One PDF and a quick question
+- A folder of documents you query again and again
+- Scanned PDFs or photos of pages
+- EPUB books, web pages or audio recordings
+- Spreadsheets in an app with opt-in analytics
+- You want to tune chunk size and Top-K inside a chat app
+- Your rules require open-source software
+- How This Comparison Was Made
+- **This is a desk comparison, not a hands-on test.** We read the official documentation, privacy pages and public source code of the three projects. We did not measure speed, memory use or answer accuracy, so this page gives no scores for them.
+- AnythingLLM: The Widest File Support
+- **AnythingLLM organizes documents into workspaces, so the same files stay available across conversations.** You can either attach a file to one thread (full text) or embed it into the workspace (RAG).
+- **Install:** desktop app for macOS, Windows and Linux from [anythingllm.com](https://anythingllm.com).
+- **File types:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, images, and audio or video files that are transcribed to text.
+- **Scanned PDFs:** if a PDF has no text, AnythingLLM runs OCR on it. The OCR language defaults to English.
+- **Embedding model:** the built-in default is all-MiniLM-L6-v2, which its model list labels as English. You can switch to other built-in models, including a multilingual one, or to Ollama, LM Studio, LocalAI or cloud providers. Switching means embedding your documents again.
+- **Retrieval:** by default 4 text snippets are passed to the model, with chunks of 1,000 characters.
+- **Usage data:** anonymous telemetry is on by default. Turn it off under Privacy in the app settings.
+- Create one workspace per project. An embedded document is available to every thread in that workspace, and in multi-user Docker setups to every user with access to it.
+- LM Studio: The Fewest Steps
+- **In LM Studio you attach a document to a chat and ask.** According to the [LM Studio documentation](https://lmstudio.ai/docs/app/basics/rag), a file that fits into the model context is added in full; a very long one is searched with RAG.
+- **Install:** desktop app for macOS, Windows and Linux from [lmstudio.ai](https://lmstudio.ai).
+- **File types:** the documentation lists .pdf, .docx and .txt. Convert spreadsheets or e-books first.
+- **Scope:** attachments belong to the chat session where you added them.
+- **Asking well:** the documentation advises putting as much context as possible into your question, which helps retrieval find the right passage.
+- **Privacy:** the [privacy policy](https://lmstudio.ai/app-privacy) says the app has no telemetry and that local chats and documents are not transmitted. Update checks and model searches do contact the company servers.
+- **Cloud option:** LM Studio also offers paid cloud services. If you use them, your prompts and attached files are sent for processing.
+- The company also released LM Studio Bionic, a separate agent app. This section is about the LM Studio desktop app.
+- Jan: Open Source With Adjustable Retrieval
+- **Jan includes document attachments in the app; you do not need to install a separate extension.** Short files are added to the chat in full, longer ones are split into chunks and embedded locally.
+- **Install:** desktop app for macOS, Windows and Linux from [jan.ai](https://jan.ai).
+- **File types:** the document parser handles PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown and other text files.
+- **File size:** the default limit is 100 MB per document and can be raised to 200 MB.
+- **Retrieval settings:** defaults are chunks of 512 characters, 64 characters overlap and Top-K 3. All three can be changed.
+- **Embedding model:** if none is set, Jan installs all-MiniLM-L6-v2.
+- **Usage data:** according to Jan’s [privacy page](https://jan.ai/docs/desktop/privacy), nothing is collected until you agree.
+- If Jan misses facts in a long document, raise Top-K or the chunk size and ask again. More retrieved text needs a larger context window.
+- Which Questions Show Whether Document Chat Works?
+- **Run the same five questions in each app on a document you know well.** The answers tell you more than any general ranking.
+- What is the notice period in this contract?
+- Gives the number and the clause
+- Quote the sentence about termination.
+- Matches the file word for word
+- Which sections mention both A and B?
+- Does the document contradict itself on price?
+- Ask for something the file does not contain.
+- Says it is not in the document
+- How Do You Check the Citations?
+- **Treat a citation as a pointer to check, not as proof.** Retrieval can pick the wrong passage, and a local model can misread the right one.
+- **Open the passage:** AnythingLLM shows source citations with its answers. Open them and read the text.
+- **Search the original:** if an app names only a file, search that file for the quoted words.
+- **Watch for full-text mode:** when a short file is added in full, there may be no separate retrieved passage to inspect.
+- **High-stakes use:** have a person verify every legal, medical or financial statement against the source.
+- What Happens With Large Documents?
+- **All three switch to or offer retrieval when a document is too large for the model context.** None of the sources we read states a reliable maximum number of documents, so treat any such number with caution.
+- **AnythingLLM:** if an attachment would exceed the context window, the app offers to embed it instead.
+- **LM Studio:** very long documents are handled with RAG automatically.
+- **Jan:** in Auto mode, a file is inlined only if it stays below 75% of the model context; otherwise it is embedded.
+- **Summaries are harder:** retrieval returns a few passages, so "summarize the whole book" can miss most of it. Summarize chapter by chapter.
+- **Move to a server setup when several people need the same documents or you need control the desktop apps do not give.**
+- **Team access:** AnythingLLM multi-user support and permissions are available in the Docker version.
+- **Custom chunking:** for semantic or hierarchical chunking, build a pipeline with LlamaIndex or LangChain.
+- **One search across many sources:** use a shared vector database such as Qdrant or PostgreSQL with pgvector.
+- **An API for your own software:** run a server product such as AnythingLLM in Docker or Open WebUI.
+- Which desktop tool can index PDFs and spreadsheets for local AI?
+- AnythingLLM reads PDF and XLSX files, and Jan reads PDF, XLSX and CSV. LM Studio’s documentation lists only PDF, DOCX and TXT for chat attachments. Check results on large tables carefully, because splitting a table into chunks can separate values from their column headers.
+- Can these apps read scanned PDFs?
+- AnythingLLM runs OCR automatically when a PDF contains no text. We found no OCR step documented for LM Studio or in Jan’s document parser, so add a text layer first with a tool such as OCRmyPDF.
+- Yes, after you have downloaded the app, a chat model and, where needed, an embedding model or OCR language data. Model downloads, update checks and web page import need a connection.
+- Do my documents leave my computer?
+- With a local model and local embedder, document processing happens on your machine. It changes if you connect a cloud model, a cloud embedder or cloud services. Usage statistics are a separate matter: check each app’s privacy setting.
+- Can I use them for sensitive medical or legal records?
+- Local processing reduces who can see the data, but it does not make your use compliant with GDPR, HIPAA or professional secrecy duties. You still need disk encryption, access control, a retention rule and, for organizations, approval from your data protection officer. This is not legal advice.
+- How many documents can I load?
+- We did not find a fixed maximum in the sources we read. The practical limit depends on your memory, disk space, embedding model and document length. Add files in batches and test retrieval as you go.
+- Where does AnythingLLM store my documents?
+- The desktop app uses ~/Library/Application Support/anythingllm-desktop/storage on macOS, %APPDATA%\\anythingllm-desktop\\storage on Windows and ~/.config/anythingllm-desktop/storage on Linux, according to its documentation.
+- Do the answers cite their sources?
+- AnythingLLM shows source citations in the chat. Jan’s retrieval setting limits how many citations are returned. LM Studio’s document chat page does not describe a citation feature, so ask the model to quote the passage and check it.
+- Can I change the embedding model?
+- In AnythingLLM yes, in the settings, followed by re-embedding your documents. Jan uses a local embedding model that it installs by default. LM Studio’s document chat page does not describe a way to choose one.
+- AnythingLLM (MIT) and Jan (Apache 2.0) are open source. LM Studio is proprietary; its terms permit personal and internal business use and say some features may be paid.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): server-style RAG tools compared.
+- [Local RAG on your PDFs, step by step](/power-local-llm/local-rag-on-your-pdfs-step-by-step): the Ollama and AnythingLLM tutorial.
+- [Best embedding models for local RAG](/power-local-llm/best-embedding-models-local-rag-2026): when retrieval quality matters.
+- [LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all): the apps beyond document chat.
+- [Chat with 1,000+ PDFs locally](/power-local-llm/chat-with-1000-pdfs-locally): for large libraries.
+- [RAG explained](/prompt-engineering/rag-explained): how retrieval works.
+- [Power Local LLM hub](/power-local-llm): all guides.
+- [file types in the AnythingLLM source code](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM documentation on attaching and embedding documents](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM README, including telemetry](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLM storage locations](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studio documentation on chatting with documents](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studio privacy policy](https://lmstudio.ai/app-privacy)
+- [LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)
+- [Jan document settings in the source code](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Jan privacy page](https://jan.ai/docs/desktop/privacy)
+- [Jan releases](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio and Jan compared on built-in document chat: file types, OCR, privacy and licenses, based on official documentation and source code.
+- Local AI desktop apps with built-in RAG
+- Document chat with workspaces, built-in OCR and a wide range of file types. MIT license.
+- Attach PDF, DOCX or TXT files to a chat; long documents are searched with RAG. Proprietary.
+- Built-in document attachments with adjustable retrieval settings. Apache 2.0.
+- PDFs lokal chatten 2026: Integriertes RAG, keine Vektor-DB
+- Mit PDFs und Tabellen auf dem eigenen Rechner chatten: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz.
+- AnythingLLM, LM Studio und Jan chatten mit Ihren Dokumenten auf dem eigenen Rechner. Dateiformate, OCR, Telemetrie und Lizenzen im Vergleich.
+- **AnythingLLM, LM Studio und Jan sind drei Desktop-Apps, in denen Sie eine PDF hinzufügen und Fragen dazu stellen, ohne eine Vektordatenbank oder Python einzurichten. AnythingLLM liest die meisten Dateiformate, dank integrierter OCR auch gescannte PDFs. LM Studio ist am einfachsten: PDF, DOCX oder T
+- Welche lokale KI-App hat integriertes RAG zum Chatten mit PDFs?
+- Wählen Sie AnythingLLM für die breiteste Formatunterstützung, gescannte PDFs und wiederverwendbare Arbeitsbereiche. Wählen Sie LM Studio für eine schnelle Frage zu einer PDF-, Word- oder Textdatei. Wählen Sie Jan, wenn Sie eine Open-Source-App wollen, in der sich Chunk-Größe und Zahl der abgerufenen
+- AnythingLLM: MIT-Lizenz, integrierte OCR, Arbeitsbereiche behalten Dokumente über Chats hinweg
+- LM Studio: proprietär, PDF, DOCX oder TXT direkt an den Chat anhängen
+- Jan: Apache 2.0, Anhänge eingebaut, Abruf-Einstellungen anpassbar
+- Testen Sie jede App mit Fragen zu eigenen Dokumenten und prüfen Sie die zitierte Stelle
+- So entstand der Vergleich
+- Wann integriertes RAG nicht reicht
+- **AnythingLLM** liest PDF, Office-Dateien, EPUB, Text, Webseiten, Audio und Bilder und führt bei PDFs ohne Text eine OCR aus.
+- **LM Studio** braucht die wenigsten Schritte: PDF, DOCX oder TXT an den Chat anhängen. Kurze Dokumente gehen vollständig an das Modell, lange werden per RAG durchsucht.
+- **Jan** hat Dokumentanhänge eingebaut, liest PDF, Office-Dateien, CSV und HTML und lässt Chunk-Größe, Überlappung und Top-K ändern.
+- **Beim Datenschutz gibt es Unterschiede:** LM Studio gibt an, keine Telemetrie zu haben, Jan fragt vor der Erfassung, AnythingLLM sammelt anonyme Nutzungsereignisse, die sich abschalten lassen.
+- **Lokal heißt nicht automatisch DSGVO-konform:** Die Verarbeitung auf dem eigenen Rechner hilft, erfüllt aber allein weder die DSGVO noch Berufsgeheimnispflichten.
+- Wie unterscheiden sich AnythingLLM, LM Studio und Jan 2026?
+- Die Tabelle fasst zusammen, was die Projekte dokumentieren oder im Quellcode ausliefern. Sie ist kein Benchmark für Tempo oder Genauigkeit.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD u. a.
+- Keine Telemetrie (Anbieter)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Analyse nur mit Zustimmung
+- Letzte Veröffentlichungen: AnythingLLM 1.21.0 am 11. Dezember 2026; LM Studio 0.4.31 am 9. Dezember 2026; Jan 0.8.8 am 28. Oktober 2026.
+- **Entscheiden Sie zuerst nach Dateiformat, dann danach, wie oft Sie dieselben Dokumente nutzen.**
+- Eine PDF und eine kurze Frage
+- Ein Ordner, den Sie immer wieder befragen
+- Gescannte PDFs oder fotografierte Seiten
+- EPUB-Bücher, Webseiten oder Tonaufnahmen
+- Tabellen in einer App mit Opt-in-Analyse
+- Chunk-Größe und Top-K in einer Chat-App einstellen
+- Ihre Vorgaben verlangen Open Source
+- So entstand dieser Vergleich
+- **Dies ist ein Vergleich nach Aktenlage, kein Praxistest.** Wir haben die offizielle Dokumentation, die Datenschutzseiten und den öffentlichen Quellcode der drei Projekte gelesen. Tempo, Speicherbedarf und Antwortgenauigkeit haben wir nicht gemessen, deshalb vergibt diese Seite dafür keine Noten.
+- AnythingLLM: Die breiteste Formatunterstützung
+- **AnythingLLM ordnet Dokumente in Arbeitsbereiche, sodass dieselben Dateien in mehreren Unterhaltungen verfügbar bleiben.** Sie können eine Datei an einen Thread anhängen (Volltext) oder in den Arbeitsbereich einbetten (RAG).
+- **Installation:** Desktop-App für macOS, Windows und Linux von [anythingllm.com](https://anythingllm.com).
+- **Dateiformate:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, Bilder sowie Audio- und Videodateien, die transkribiert werden.
+- **Gescannte PDFs:** Enthält eine PDF keinen Text, führt AnythingLLM eine OCR aus. Voreingestellte OCR-Sprache ist Englisch; bei deutschen Scans das Ergebnis prüfen.
+- **Embedding-Modell:** Standard ist das eingebaute all-MiniLM-L6-v2, in der Modellliste als englisch gekennzeichnet. Für deutsche Texte können Sie auf ein mehrsprachiges Modell wechseln, auch Ollama, LM Studio, LocalAI oder Cloud-Anbieter sind möglich. Danach müssen die Dokumente neu eingebettet werd
+- **Abruf:** Standardmäßig erhält das Modell 4 Textausschnitte, die Chunks sind 1.000 Zeichen lang.
+- **Nutzungsdaten:** Anonyme Telemetrie ist voreingestellt aktiv und lässt sich in den Einstellungen unter Privacy abschalten.
+- Legen Sie pro Projekt einen Arbeitsbereich an. Ein eingebettetes Dokument ist in jedem Thread des Bereichs verfügbar, im Mehrbenutzerbetrieb mit Docker auch für alle Berechtigten.
+- LM Studio: Die wenigsten Schritte
+- **In LM Studio hängen Sie ein Dokument an den Chat an und fragen.** Laut [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/basics/rag) wird eine Datei, die in den Kontext passt, vollständig übergeben; eine sehr lange wird per RAG durchsucht.
+- **Installation:** Desktop-App für macOS, Windows und Linux von [lmstudio.ai](https://lmstudio.ai).
+- **Dateiformate:** Die Dokumentation nennt .pdf, .docx und .txt. Tabellen und E-Books vorher umwandeln.
+- **Geltungsbereich:** Anhänge gehören zu der Chat-Sitzung, in der Sie sie hinzugefügt haben.
+- **Gut fragen:** Die Dokumentation rät, möglichst viel Kontext in die Frage zu packen, damit der Abruf die richtige Stelle findet.
+- **Datenschutz:** Laut [Datenschutzerklärung](https://lmstudio.ai/app-privacy) hat die App keine Telemetrie, lokale Chats und Dokumente werden nicht übertragen. Update-Prüfung und Modellsuche kontaktieren die Server des Anbieters.
+- **Cloud-Option:** LM Studio bietet auch kostenpflichtige Cloud-Dienste an. Wenn Sie diese nutzen, werden Eingaben und angehängte Dateien zur Verarbeitung übertragen.
+- Der Anbieter hat außerdem LM Studio Bionic veröffentlicht, eine separate Agenten-App. Dieser Abschnitt behandelt die Desktop-App LM Studio.
+- Jan: Open Source mit einstellbarem Abruf
+- **Jan bringt Dokumentanhänge in der App mit; eine separate Erweiterung müssen Sie nicht installieren.** Kurze Dateien gehen vollständig in den Chat, längere werden zerlegt und lokal eingebettet.
+- **Installation:** Desktop-App für macOS, Windows und Linux von [jan.ai](https://jan.ai).
+- **Dateiformate:** Der Dokument-Parser verarbeitet PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown und weitere Textdateien.
+- **Dateigröße:** Standardlimit 100 MB je Dokument, erhöhbar auf 200 MB.
+- **Abruf-Einstellungen:** Voreingestellt sind 512 Zeichen je Chunk, 64 Zeichen Überlappung und Top-K 3. Alle drei Werte sind änderbar.
+- **Embedding-Modell:** Ist keines gewählt, installiert Jan all-MiniLM-L6-v2.
+- **Nutzungsdaten:** Laut Jans [Datenschutzseite](https://jan.ai/docs/desktop/privacy) wird nichts erfasst, bevor Sie zustimmen.
+- Übersieht Jan Fakten in einem langen Dokument, erhöhen Sie Top-K oder die Chunk-Größe. Mehr abgerufener Text braucht ein größeres Kontextfenster.
+- Welche Fragen zeigen, ob der Dokumenten-Chat funktioniert?
+- **Stellen Sie in jeder App dieselben fünf Fragen zu einem Dokument, das Sie gut kennen.** Das sagt mehr aus als jede allgemeine Rangliste.
+- Wie lang ist die Kündigungsfrist?
+- Zitiere den Satz zur Kündigung.
+- Stimmt wörtlich mit der Datei überein
+- Welche Abschnitte nennen A und B?
+- Widerspricht sich das Dokument beim Preis?
+- Fragen Sie nach etwas, das nicht darin steht.
+- Sagt, dass es nicht im Dokument steht
+- Wie prüfen Sie die Zitate?
+- **Ein Zitat ist ein Hinweis zum Nachprüfen, kein Beweis.** Der Abruf kann die falsche Stelle wählen, und ein lokales Modell kann die richtige falsch lesen.
+- **Stelle öffnen:** AnythingLLM zeigt Quellenangaben zu den Antworten. Öffnen und nachlesen.
+- **Im Original suchen:** Nennt eine App nur die Datei, suchen Sie darin nach den zitierten Wörtern.
+- **Volltextmodus beachten:** Wird eine kurze Datei vollständig übergeben, gibt es unter Umständen keine einzelne abgerufene Stelle.
+- **Bei wichtigen Entscheidungen:** Jede rechtliche, medizinische oder finanzielle Aussage von einem Menschen an der Quelle prüfen lassen.
+- Was passiert bei großen Dokumenten?
+- **Alle drei nutzen Abruf oder bieten ihn an, wenn ein Dokument nicht in den Kontext passt.** Keine der gelesenen Quellen nennt eine verlässliche Höchstzahl an Dokumenten.
+- **AnythingLLM:** Würde ein Anhang das Kontextfenster sprengen, bietet die App an, ihn einzubetten.
+- **LM Studio:** Sehr lange Dokumente werden automatisch per RAG verarbeitet.
+- **Jan:** Im Auto-Modus wird eine Datei nur direkt eingefügt, wenn sie unter 75 % des Modellkontexts bleibt, sonst wird sie eingebettet.
+- **Zusammenfassungen sind schwieriger:** Der Abruf liefert nur einige Passagen. Fassen Sie lange Bücher kapitelweise zusammen.
+- Wann reicht integriertes RAG nicht mehr?
+- **Wechseln Sie auf eine Serverlösung, wenn mehrere Personen dieselben Dokumente brauchen oder Ihnen die Kontrolle der Desktop-Apps nicht reicht.**
+- **Teamzugriff:** Mehrbenutzerbetrieb und Berechtigungen gibt es bei AnythingLLM in der Docker-Version.
+- **Eigenes Chunking:** Für semantisches oder hierarchisches Chunking eine Pipeline mit LlamaIndex oder LangChain bauen.
+- **Eine Suche über viele Quellen:** Eine gemeinsame Vektordatenbank wie Qdrant oder PostgreSQL mit pgvector nutzen.
+- **API für eigene Software:** Ein Serverprodukt wie AnythingLLM in Docker oder Open WebUI betreiben.
+- Welches Desktop-Tool indexiert PDFs und Tabellen für lokale KI?
+- AnythingLLM liest PDF und XLSX, Jan liest PDF, XLSX und CSV. Die Dokumentation von LM Studio nennt für Chat-Anhänge nur PDF, DOCX und TXT. Prüfen Sie Ergebnisse aus großen Tabellen genau, denn beim Zerlegen können Werte von ihren Spaltenüberschriften getrennt werden.
+- Können diese Apps gescannte PDFs lesen?
+- AnythingLLM führt automatisch eine OCR aus, wenn eine PDF keinen Text enthält. Für LM Studio und im Dokument-Parser von Jan haben wir keine OCR gefunden. Ergänzen Sie dort vorher eine Textebene, etwa mit OCRmyPDF.
+- Ja, nachdem App, Chat-Modell und gegebenenfalls Embedding-Modell oder OCR-Sprachdaten heruntergeladen sind. Modell-Downloads, Update-Prüfungen und der Import von Webseiten brauchen eine Verbindung.
+- Verlassen meine Dokumente den Rechner?
+- Mit lokalem Modell und lokalem Embedder werden die Dokumente auf Ihrem Gerät verarbeitet. Das ändert sich, wenn Sie ein Cloud-Modell, einen Cloud-Embedder oder Cloud-Dienste verbinden. Nutzungsstatistiken sind ein eigenes Thema: Prüfen Sie die Datenschutzeinstellung jeder App.
+- Kann ich damit sensible Medizin- oder Rechtsunterlagen verarbeiten?
+- Lokale Verarbeitung verringert den Kreis derer, die Zugriff haben, macht Ihre Nutzung aber nicht automatisch konform mit DSGVO, HIPAA oder Berufsgeheimnispflichten. Sie brauchen weiterhin Festplattenverschlüsselung, Zugriffskontrolle, Löschregeln und in Organisationen die Freigabe durch den Datensch
+- Wie viele Dokumente kann ich laden?
+- In den gelesenen Quellen haben wir keine feste Obergrenze gefunden. Praktisch begrenzen Arbeitsspeicher, Plattenplatz, Embedding-Modell und Dokumentlänge. Fügen Sie Dateien schrittweise hinzu und testen Sie den Abruf.
+- Wo speichert AnythingLLM meine Dokumente?
+- Laut Dokumentation nutzt die Desktop-App ~/Library/Application Support/anythingllm-desktop/storage unter macOS, %APPDATA%\\anythingllm-desktop\\storage unter Windows und ~/.config/anythingllm-desktop/storage unter Linux.
+- Nennen die Antworten ihre Quellen?
+- AnythingLLM zeigt Quellenangaben im Chat. Bei Jan begrenzt eine Abruf-Einstellung die Zahl der zurückgegebenen Zitate. Die Seite von LM Studio zum Dokumenten-Chat beschreibt keine Zitierfunktion; lassen Sie das Modell die Stelle zitieren und prüfen Sie sie.
+- Kann ich das Embedding-Modell wechseln?
+- In AnythingLLM ja, in den Einstellungen, danach müssen die Dokumente neu eingebettet werden. Jan nutzt ein lokales Embedding-Modell, das es standardmäßig installiert. Die LM-Studio-Seite zum Dokumenten-Chat beschreibt keine Auswahl.
+- AnythingLLM (MIT) und Jan (Apache 2.0) sind Open Source. LM Studio ist proprietär; die Bedingungen erlauben private und interne geschäftliche Nutzung und weisen darauf hin, dass einzelne Funktionen kostenpflichtig sein können.
+- Ja, sobald Sie personenbezogene Daten verarbeiten und die Nutzung nicht rein privat ist. Lokale Verarbeitung kann eine Auftragsverarbeitung durch Cloud-Anbieter vermeiden, ersetzt aber weder Rechtsgrundlage noch technische und organisatorische Maßnahmen, Löschkonzept oder Betroffenenrechte. Lassen S
+- Eignet sich AnythingLLM für den Mittelstand?
+- Für einzelne Arbeitsplätze reicht die Desktop-App; für gemeinsame Nutzung gibt es Mehrbenutzerbetrieb in der Docker-Version. Ob das Ihren Sicherheitsvorgaben, etwa nach BSI IT-Grundschutz, genügt, hängt von Ihrem Betrieb und Ihrer Konfiguration ab und muss intern geprüft werden.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): serverartige RAG-Tools im Vergleich.
+- [Lokales RAG für Ihre PDFs Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step): Anleitung mit Ollama und AnythingLLM.
+- [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026): wenn die Trefferqualität zählt.
+- [LM Studio vs Jan vs GPT4All](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all): die Apps jenseits des Dokumenten-Chats.
+- [Mit 1.000+ PDFs lokal chatten](/de/power-local-llm/chat-with-1000-pdfs-locally): für große Bibliotheken.
+- [RAG erklärt](/de/prompt-engineering/rag-explained): wie Abruf funktioniert.
+- [Power Local LLM Hub](/de/power-local-llm): alle Anleitungen.
+- [Dateiformate im Quellcode von AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM-Dokumentation zum Anhängen und Einbetten](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM-README inklusive Telemetrie](https://github.com/Mintplex-Labs/anything-llm)
+- [Speicherorte von AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM-Studio-Dokumentation zum Chat mit Dokumenten](https://lmstudio.ai/docs/app/basics/rag)
+- [Datenschutzerklärung von LM Studio](https://lmstudio.ai/app-privacy)
+- [Änderungsprotokoll von LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Dokument-Einstellungen im Quellcode von Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Datenschutzseite von Jan](https://jan.ai/docs/desktop/privacy)
+- [Jan-Releases](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio und Jan im Vergleich beim integrierten Dokumenten-Chat: Dateiformate, OCR, Datenschutz und Lizenzen, laut Dokumentation und Quellcode.
+- Lokale KI-Desktop-Apps mit integriertem RAG
+- Dokumenten-Chat mit Arbeitsbereichen, integrierter OCR und vielen Dateiformaten. MIT-Lizenz.
+- PDF, DOCX oder TXT an den Chat anhängen; lange Dokumente werden per RAG durchsucht. Proprietär.
+- Eingebaute Dokumentanhänge mit einstellbarem Abruf. Apache 2.0.
+- Discutez avec vos PDF et tableurs sur votre ordinateur : AnythingLLM, LM Studio et Jan comparés sur les formats, l’OCR, la confidentialité et les licences.
+- AnythingLLM, LM Studio et Jan discutent avec vos documents sur votre ordinateur. Formats, OCR, télémétrie et licences comparés.
+- **AnythingLLM, LM Studio et Jan sont trois applications de bureau qui permettent d’ajouter un PDF et de poser des questions sans configurer de base vectorielle ni Python. AnythingLLM lit le plus de formats, y compris les PDF scannés grâce à son OCR intégré. LM Studio est le plus simple : joignez un 
+- Quelle application IA locale intègre le RAG pour discuter avec des PDF ?
+- Choisissez AnythingLLM pour la plus large prise en charge des formats, les PDF scannés et des espaces de travail réutilisables. Choisissez LM Studio pour une question rapide sur un fichier PDF, Word ou texte. Choisissez Jan si vous voulez une application open source où régler la taille des fragments
+- AnythingLLM : licence MIT, OCR intégré, espaces de travail qui conservent les documents
+- LM Studio : propriétaire, PDF, DOCX ou TXT joints directement à la conversation
+- Jan : Apache 2.0, pièces jointes intégrées, réglages de récupération modifiables
+- Testez chaque application sur vos propres documents et vérifiez le passage cité
+- Quand passer à plus grand
+- **AnythingLLM** lit PDF, fichiers bureautiques, EPUB, texte, pages web, audio et images, et lance un OCR sur les PDF sans texte.
+- **LM Studio** demande le moins d’étapes : joignez un PDF, DOCX ou TXT. Les documents courts sont transmis en entier, les longs sont explorés par RAG.
+- **Jan** intègre les pièces jointes, lit PDF, fichiers bureautiques, CSV et HTML, et permet de modifier taille des fragments, chevauchement et Top-K.
+- **La confidentialité diffère :** LM Studio déclare n’avoir aucune télémétrie, Jan demande votre accord avant toute analyse, AnythingLLM collecte des événements anonymes désactivables.
+- **Local ne veut pas dire conforme :** traiter les fichiers sur votre ordinateur aide, mais ne suffit pas à respecter le RGPD ni le secret professionnel.
+- Comment se comparent AnythingLLM, LM Studio et Jan en 2026 ?
+- Le tableau résume ce que chaque projet documente ou livre dans son code source. Ce n’est pas un test de vitesse ni de précision.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD, etc.
+- Pas de télémétrie (éditeur)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Dernières versions : AnythingLLM 1.21.0 le 11 décembre 2026 ; LM Studio 0.4.31 le 9 décembre 2026 ; Jan 0.8.8 le 28 octobre 2026.
+- **Choisissez d’abord selon le format des fichiers, puis selon la fréquence de réutilisation.**
+- Un PDF et une question rapide
+- Un dossier interrogé régulièrement
+- PDF scannés ou pages photographiées
+- Livres EPUB, pages web ou enregistrements
+- Tableurs dans une appli à analyse sur accord
+- Régler fragments et Top-K dans une appli de chat
+- L’open source est obligatoire
+- Comment cette comparaison a été réalisée
+- **Il s’agit d’une comparaison sur documents, pas d’un essai pratique.** Nous avons lu la documentation officielle, les pages de confidentialité et le code source public des trois projets. Nous n’avons mesuré ni la vitesse, ni la mémoire, ni la précision : cette page ne donne donc aucune note sur ces
+- AnythingLLM : le plus large choix de formats
+- **AnythingLLM range les documents dans des espaces de travail, disponibles d’une conversation à l’autre.** Vous pouvez joindre un fichier à un fil (texte intégral) ou l’intégrer à l’espace (RAG).
+- **Installation :** application pour macOS, Windows et Linux sur [anythingllm.com](https://anythingllm.com).
+- **Formats :** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, images, ainsi que fichiers audio et vidéo transcrits.
+- **PDF scannés :** si un PDF ne contient pas de texte, AnythingLLM lance un OCR. La langue par défaut est l’anglais ; vérifiez le résultat sur un document français.
+- **Modèle d’embedding :** par défaut all-MiniLM-L6-v2, indiqué comme anglais dans la liste des modèles. Vous pouvez choisir un modèle multilingue, Ollama, LM Studio, LocalAI ou un service cloud, puis réintégrer vos documents.
+- **Récupération :** 4 extraits par défaut, avec des fragments de 1 000 caractères.
+- **Données d’usage :** la télémétrie anonyme est activée par défaut et se désactive dans les réglages, rubrique Privacy.
+- Créez un espace de travail par projet. Un document intégré est accessible dans tous les fils de cet espace et, en mode multi-utilisateur avec Docker, à toutes les personnes autorisées.
+- LM Studio : le moins d’étapes
+- **Dans LM Studio, vous joignez un document à la conversation puis posez votre question.** Selon la [documentation de LM Studio](https://lmstudio.ai/docs/app/basics/rag), un fichier qui tient dans le contexte est ajouté en entier ; un très long fichier est traité par RAG.
+- **Installation :** application pour macOS, Windows et Linux sur [lmstudio.ai](https://lmstudio.ai).
+- **Formats :** la documentation cite .pdf, .docx et .txt. Convertissez d’abord tableurs et livres numériques.
+- **Portée :** les pièces jointes appartiennent à la session où vous les avez ajoutées.
+- **Bien interroger :** la documentation conseille de donner le plus de contexte possible dans la question.
+- **Confidentialité :** la [politique de confidentialité](https://lmstudio.ai/app-privacy) indique qu’il n’y a pas de télémétrie et que les conversations et documents locaux ne sont pas transmis. La recherche de mises à jour et de modèles contacte toutefois les serveurs de l’éditeur.
+- **Option cloud :** LM Studio propose aussi des services cloud payants. Si vous les utilisez, vos requêtes et fichiers joints sont envoyés pour traitement.
+- L’éditeur a aussi publié LM Studio Bionic, une application d’agent distincte. Cette section concerne l’application de bureau LM Studio.
+- Jan : open source et récupération réglable
+- **Jan intègre les pièces jointes dans l’application ; aucune extension séparée n’est à installer.** Les fichiers courts sont ajoutés en entier, les plus longs sont découpés et indexés localement.
+- **Installation :** application pour macOS, Windows et Linux sur [jan.ai](https://jan.ai).
+- **Formats :** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown et autres fichiers texte.
+- **Taille :** 100 MB par document par défaut, jusqu’à 200 MB.
+- **Récupération :** par défaut des fragments de 512 caractères, 64 de chevauchement et Top-K 3, tous modifiables.
+- **Modèle d’embedding :** si aucun n’est défini, Jan installe all-MiniLM-L6-v2.
+- **Données d’usage :** selon la [page de confidentialité](https://jan.ai/docs/desktop/privacy) de Jan, rien n’est collecté sans votre accord.
+- Si Jan manque des informations dans un long document, augmentez Top-K ou la taille des fragments. Plus de texte récupéré exige une fenêtre de contexte plus grande.
+- Quelles questions montrent que la discussion avec documents fonctionne ?
+- **Posez les cinq mêmes questions dans chaque application sur un document que vous connaissez bien.**
+- Quel est le préavis de ce contrat ?
+- Donne le chiffre et la clause
+- Cite la phrase sur la résiliation.
+- Reprend le fichier mot pour mot
+- Quelles sections mentionnent A et B ?
+- Le document se contredit-il sur le prix ?
+- Demandez une information absente du fichier.
+- Indique qu’elle n’y figure pas
+- Comment vérifier les citations ?
+- **Une citation est une piste à vérifier, pas une preuve.** La récupération peut choisir le mauvais passage, et un modèle local peut mal lire le bon.
+- **Ouvrir le passage :** AnythingLLM affiche les sources de ses réponses. Ouvrez-les et lisez.
+- **Chercher dans l’original :** si une application ne nomme que le fichier, cherchez-y les mots cités.
+- **Mode texte intégral :** quand un fichier court est ajouté en entier, il n’y a pas forcément de passage récupéré à examiner.
+- **Enjeux élevés :** faites vérifier par une personne toute affirmation juridique, médicale ou financière.
+- Que se passe-t-il avec les gros documents ?
+- **Les trois utilisent ou proposent la récupération quand un document dépasse le contexte du modèle.** Aucune des sources consultées n’indique un nombre maximal fiable de documents.
+- **AnythingLLM :** si une pièce jointe dépasse le contexte, l’application propose de l’intégrer.
+- **LM Studio :** les très longs documents passent automatiquement par le RAG.
+- **Jan :** en mode Auto, un fichier n’est inséré directement que sous 75 % du contexte ; sinon il est indexé.
+- **Les résumés sont plus difficiles :** la récupération ne renvoie que quelques passages. Résumez chapitre par chapitre.
+- Quand le RAG intégré ne suffit-il plus ?
+- **Passez à un serveur quand plusieurs personnes partagent les mêmes documents ou quand il vous faut plus de contrôle.**
+- **Travail en équipe :** chez AnythingLLM, le multi-utilisateur et les permissions sont dans la version Docker.
+- **Découpage sur mesure :** construisez un pipeline avec LlamaIndex ou LangChain.
+- **Recherche sur plusieurs sources :** utilisez une base vectorielle commune comme Qdrant ou PostgreSQL avec pgvector.
+- **API pour vos logiciels :** exécutez AnythingLLM sous Docker ou Open WebUI.
+- Quel outil de bureau indexe PDF et tableurs pour une IA locale ?
+- AnythingLLM lit les PDF et XLSX, Jan les PDF, XLSX et CSV. La documentation de LM Studio ne cite que PDF, DOCX et TXT pour les pièces jointes. Vérifiez bien les réponses sur de grands tableaux, car le découpage peut séparer les valeurs de leurs en-têtes.
+- Ces applications lisent-elles les PDF scannés ?
+- AnythingLLM lance automatiquement un OCR quand un PDF ne contient pas de texte. Nous n’avons trouvé aucun OCR pour LM Studio ni dans l’analyseur de documents de Jan : ajoutez d’abord une couche de texte, par exemple avec OCRmyPDF.
+- Le RAG intégré fonctionne-t-il hors ligne ?
+- Oui, une fois téléchargés l’application, un modèle de chat et, si nécessaire, un modèle d’embedding ou les données OCR. Les téléchargements, les mises à jour et l’import de pages web nécessitent une connexion.
+- Mes documents quittent-ils mon ordinateur ?
+- Avec un modèle et un embedder locaux, le traitement se fait sur votre machine. Ce n’est plus le cas si vous connectez un modèle ou un service cloud. Les statistiques d’usage sont une question distincte : vérifiez les réglages de chaque application.
+- Puis-je les utiliser pour des dossiers médicaux ou juridiques sensibles ?
+- Le traitement local réduit le nombre d’acteurs ayant accès aux données, mais ne rend pas votre usage conforme au RGPD, à HIPAA ou au secret professionnel. Il faut aussi chiffrer le disque, contrôler les accès, fixer une durée de conservation et, en entreprise, obtenir l’accord du délégué à la protec
+- Combien de documents puis-je charger ?
+- Nous n’avons trouvé aucun maximum fixe dans les sources consultées. La limite dépend de la mémoire, du disque, du modèle d’embedding et de la longueur des documents. Ajoutez les fichiers par lots et testez.
+- Où AnythingLLM stocke-t-il mes documents ?
+- Selon sa documentation, dans ~/Library/Application Support/anythingllm-desktop/storage sur macOS, %APPDATA%\\anythingllm-desktop\\storage sur Windows et ~/.config/anythingllm-desktop/storage sur Linux.
+- Les réponses citent-elles leurs sources ?
+- AnythingLLM affiche les sources dans la conversation. Chez Jan, un réglage limite le nombre de citations renvoyées. La page de LM Studio sur les documents ne décrit pas de fonction de citation : demandez au modèle de citer le passage, puis vérifiez.
+- Puis-je changer de modèle d’embedding ?
+- Oui dans AnythingLLM, puis il faut réintégrer les documents. Jan utilise un modèle d’embedding local installé par défaut. La page de LM Studio sur les documents ne décrit pas ce choix.
+- Ces applications sont-elles gratuites ?
+- AnythingLLM (MIT) et Jan (Apache 2.0) sont open source. LM Studio est propriétaire ; ses conditions autorisent l’usage personnel et professionnel interne et précisent que certaines fonctions peuvent être payantes.
+- [AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) : les outils RAG côté serveur.
+- [RAG local sur vos PDF, pas à pas](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) : le tutoriel Ollama et AnythingLLM.
+- [Modèles d’embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026) : pour améliorer la récupération.
+- [LM Studio, Jan et GPT4All](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) : les applications au-delà des documents.
+- [Discuter avec plus de 1 000 PDF](/fr/power-local-llm/chat-with-1000-pdfs-locally) : pour les grandes bibliothèques.
+- [Le RAG expliqué](/fr/prompt-engineering/rag-explained) : comment fonctionne la récupération.
+- [Hub Power Local LLM](/fr/power-local-llm) : tous les guides.
+- [formats dans le code source d’AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [documentation AnythingLLM sur les pièces jointes et l’intégration](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [README d’AnythingLLM, télémétrie comprise](https://github.com/Mintplex-Labs/anything-llm)
+- [emplacements de stockage d’AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [documentation LM Studio sur les documents](https://lmstudio.ai/docs/app/basics/rag)
+- [politique de confidentialité de LM Studio](https://lmstudio.ai/app-privacy)
+- [journal des modifications de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [réglages documents dans le code source de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [page de confidentialité de Jan](https://jan.ai/docs/desktop/privacy)
+- [versions de Jan](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio et Jan comparés sur la discussion avec documents : formats, OCR, confidentialité et licences, d’après la documentation et le code source.
+- Applications IA locales de bureau avec RAG intégré
+- Discussion avec documents, espaces de travail, OCR intégré et nombreux formats. Licence MIT.
+- Joindre PDF, DOCX ou TXT ; les longs documents passent par le RAG. Propriétaire.
+- Pièces jointes intégrées avec récupération réglable. Apache 2.0.
+- RAG内蔵アプリ2026：AnythingLLM・Jan・LM Studio比較
+- 無料で始めるローカルRAG。AnythingLLMデスクトップ版、Jan、LM Studioを対応ファイル形式・OCR・プライバシー・ライセンスで比較。Python不要です。
+- AnythingLLM、Jan、LM StudioはPC上で文書とチャットできます。対応形式、OCR、利用データ、ライセンスを比較します。
+- **AnythingLLM、LM Studio、Janは、ベクトルDBやPythonを準備せずに、PDFを追加して質問できるデスクトップアプリです。AnythingLLMは対応形式が最も広く、内蔵OCRでスキャンPDFも読めます。LM Studioは最も手軽で、PDF・DOCX・TXTをチャットに添付するだけです。JanはオープンソースのApache 2.0で、表計算やプレゼン資料も読めます。アプリとモデルをダウンロードした後は、3つとも文書を手元のPCで処理できます。**
+- PDFとチャットできるRAG内蔵のローカルAIアプリはどれですか？
+- 対応形式の広さ、スキャンPDF、繰り返し使えるワークスペースが必要ならAnythingLLM。PDFやWord、テキストについてすぐ質問したいならLM Studio。チャンクサイズや取得件数を調整できるオープンソースアプリがよければJanです。ローカルモデルを使う場合、3つとも文書はローカルで処理されます。
+- AnythingLLM：MITライセンス、OCR内蔵、文書を保持するワークスペース
+- LM Studio：プロプライエタリ。PDF・DOCX・TXTをチャットに直接添付
+- Jan：Apache 2.0、添付機能を内蔵、検索設定を変更可能
+- **AnythingLLM**はPDF、Officeファイル、EPUB、テキスト、Webページ、音声、画像に対応し、文字情報のないPDFにはOCRをかけます。
+- **LM Studio**は手順が最少です。短い文書は全文がモデルに渡り、長い文書はRAGで検索されます。
+- **Jan**は文書添付を内蔵し、PDF、Office、CSV、HTMLを読めます。チャンクサイズ、オーバーラップ、Top-Kを変更できます。
+- **データの扱いは異なります：** LM Studioはテレメトリなしと表明、Janは収集前に同意を求め、AnythingLLMは匿名の利用イベントを収集します（無効化可能）。
+- **ローカル処理＝法令遵守ではありません：** 手元で処理することは助けになりますが、それだけで個人情報保護法や守秘義務を満たすわけではありません。
+- AnythingLLM・LM Studio・Jan の違い（2026）
+- 各プロジェクトのドキュメントとソースコードに基づくまとめです。速度や精度のベンチマークではありません。
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD ほか
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- 最新リリース：AnythingLLM 1.21.0（2026年12月11日）、LM Studio 0.4.31（2026年12月9日）、Jan 0.8.8（2026年10月28日）。
+- **まずファイル形式で、次に同じ文書を何度使うかで選びます。**
+- **これは実機テストではなく、資料に基づく比較です。** 3つのプロジェクトの公式ドキュメント、プライバシーページ、公開ソースコードを確認しました。速度、メモリ使用量、回答精度は測定していないため、点数は付けていません。
+- **AnythingLLMは文書をワークスペースで管理し、複数の会話で同じファイルを使えます。** スレッドに添付（全文）するか、ワークスペースに埋め込む（RAG）かを選べます。
+- **インストール：** [anythingllm.com](https://anythingllm.com)からmacOS・Windows・Linux向けのデスクトップ版を入手します。
+- **対応形式：** PDF、DOCX、PPTX、XLSX、ODT、ODP、EPUB、TXT、MD、HTML、CSV、JSON、MBOX、画像、文字起こしされる音声・動画。
+- **スキャンPDF：** 文字がないPDFにはOCRを実行します。既定のOCR言語は英語のため、日本語の結果は確認してください。
+- **埋め込みモデル：** 既定はall-MiniLM-L6-v2で、モデル一覧では英語向けとされています。多言語モデル、Ollama、LM Studio、LocalAI、クラウドに変更でき、変更後は再埋め込みが必要です。
+- **検索：** 既定で4件の抜粋をモデルに渡し、チャンクは1,000文字です。
+- **利用データ：** 匿名テレメトリは既定で有効です。設定のPrivacyで停止できます。
+- プロジェクトごとにワークスペースを作りましょう。埋め込んだ文書は全スレッドで使え、Docker版のマルチユーザー環境では権限のある全員が利用できます。
+- **LM Studioは文書をチャットに添付して質問するだけです。** [公式ドキュメント](https://lmstudio.ai/docs/app/basics/rag)によると、コンテキストに収まるファイルは全文が追加され、非常に長いファイルはRAGで処理されます。
+- **インストール：** [lmstudio.ai](https://lmstudio.ai)からmacOS・Windows・Linux版を入手します。
+- **対応形式：** ドキュメントに記載があるのは.pdf、.docx、.txtです。
+- **範囲：** 添付は追加したチャットに属します。
+- **質問のコツ：** 質問にできるだけ文脈を含めるよう推奨されています。
+- **プライバシー：** [プライバシーポリシー](https://lmstudio.ai/app-privacy)では、テレメトリはなく、ローカルのチャットや文書は送信されないとされています。更新確認やモデル検索では同社サーバーに接続します。
+- **クラウド：** 有料のクラウドサービスもあり、利用する場合はプロンプトと添付ファイルが送信されます。
+- 同社は別アプリのエージェント「LM Studio Bionic」も公開しています。ここではデスクトップ版LM Studioを扱います。
+- **Janは文書添付を内蔵しており、別の拡張機能を入れる必要はありません。** 短いファイルは全文がチャットに入り、長いものは分割してローカルで埋め込まれます。
+- **インストール：** [jan.ai](https://jan.ai)からmacOS・Windows・Linux版を入手します。
+- **対応形式：** PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、Markdownなど。
+- **サイズ上限：** 既定は1文書100 MB、最大200 MB。
+- **検索設定：** 既定はチャンク512文字、重なり64文字、Top-K 3で、すべて変更できます。
+- **埋め込みモデル：** 未設定の場合、all-MiniLM-L6-v2がインストールされます。
+- **利用データ：** [プライバシーページ](https://jan.ai/docs/desktop/privacy)によると、同意するまで何も収集されません。
+- 長い文書で情報が漏れる場合は、Top-Kかチャンクサイズを増やします。取得量を増やすと大きなコンテキストが必要です。
+- **内容をよく知っている文書で、各アプリに同じ5つの質問をします。**
+- **引用は確認すべき手がかりであり、証拠ではありません。** 検索が誤った箇所を選ぶことも、モデルが正しい箇所を読み違えることもあります。
+- **箇所を開く：** AnythingLLMは回答の出典を表示します。開いて読んでください。
+- **原本を検索：** ファイル名しか示されない場合は、引用された語句を原本で検索します。
+- **全文モード：** 短いファイルが全文で渡る場合、確認できる抜粋がないことがあります。
+- **重要な用途：** 法律・医療・金融に関する内容は人が原典で確認します。
+- **文書がコンテキストに収まらない場合、3つとも検索方式を使うか提案します。** 確認した資料には、信頼できる最大文書数の記載はありませんでした。
+- **AnythingLLM：** 添付がコンテキストを超える場合、埋め込みを提案します。
+- **LM Studio：** 非常に長い文書は自動的にRAGになります。
+- **Jan：** Autoモードではコンテキストの75％未満なら全文、超える場合は埋め込みます。
+- **要約は苦手：** 検索で得られるのは一部の抜粋です。章ごとに要約してください。
+- **複数人で同じ文書を使う場合や、より細かい制御が必要な場合はサーバー構成に移ります。**
+- **チーム利用：** AnythingLLMのマルチユーザーと権限管理はDocker版です。
+- **独自のチャンク分割：** LlamaIndexやLangChainで構築します。
+- **複数ソースの横断検索：** Qdrantやpgvectorなどの共通ベクトルDBを使います。
+- **API利用：** Docker版AnythingLLMやOpen WebUIを運用します。
+- PDFと表計算ファイルを索引化できるデスクトップツールは？
+- AnythingLLMはPDFとXLSX、JanはPDF、XLSX、CSVに対応します。LM Studioのドキュメントに記載された添付形式はPDF、DOCX、TXTのみです。大きな表は分割で見出しと値が離れることがあるため、結果を確認してください。
+- AnythingLLMは文字がないPDFに自動でOCRを実行します。LM StudioとJanの文書解析にはOCRが見当たりませんでした。OCRmyPDFなどで先にテキスト層を追加してください。
+- はい。アプリ、チャットモデル、必要に応じて埋め込みモデルやOCRデータをダウンロードした後は使えます。ダウンロード、更新確認、Webページの取り込みには接続が必要です。
+- ローカルモデルとローカル埋め込みを使う場合、処理はPC内です。クラウドのモデルやサービスを接続すると変わります。利用統計は別の話なので、各アプリの設定を確認してください。
+- ローカル処理はデータに触れる相手を減らしますが、それだけで個人情報保護法や守秘義務、HIPAAへの対応にはなりません。ディスク暗号化、アクセス管理、保存期間のルール、組織では担当部門の承認が必要です。これは法的助言ではありません。
+- 確認した資料に固定の上限はありませんでした。メモリ、ディスク、埋め込みモデル、文書の長さに左右されます。少しずつ追加して検索結果を確かめてください。
+- AnythingLLMの文書はどこに保存されますか？
+- 公式ドキュメントによると、macOSは~/Library/Application Support/anythingllm-desktop/storage、Windowsは%APPDATA%\\anythingllm-desktop\\storage、Linuxは~/.config/anythingllm-desktop/storageです。
+- AnythingLLMはチャット内に出典を表示します。Janには返す引用数を制限する設定があります。LM Studioの文書チャットの説明には引用機能の記載がないため、該当箇所を引用させて確認してください。
+- AnythingLLMは変更できますが、文書の再埋め込みが必要です。Janは既定でインストールするローカルモデルを使います。LM Studioの文書チャットの説明には選択方法がありません。
+- AnythingLLM（MIT）とJan（Apache 2.0）はオープンソースです。LM Studioはプロプライエタリで、利用規約は個人利用と社内業務利用を認め、一部機能は有料の場合があるとしています。
+- [AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)：サーバー型のRAGツール。
+- [PDF向けローカルRAGの構築手順](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step)：OllamaとAnythingLLMのチュートリアル。
+- [ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026)：検索品質を高めたい場合。
+- [LM Studio・Jan・GPT4All比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文書チャット以外の比較。
+- [1,000件以上のPDFとローカルでチャット](/ja/power-local-llm/chat-with-1000-pdfs-locally)：大規模な文書向け。
+- [RAGの解説](/ja/prompt-engineering/rag-explained)：検索拡張の仕組み。
+- [Power Local LLMハブ](/ja/power-local-llm)：すべてのガイド。
+- [AnythingLLMのソースコード（対応形式）](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLMドキュメント：添付と埋め込み](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLMのREADME（テレメトリを含む）](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLMの保存場所](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studioドキュメント：文書とのチャット](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studioのプライバシーポリシー](https://lmstudio.ai/app-privacy)
+- [LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)
+- [Janのソースコード（文書設定）](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Janのプライバシーページ](https://jan.ai/docs/desktop/privacy)
+- [Janのリリース](https://github.com/janhq/jan/releases)
+- AnythingLLM、LM Studio、Janの内蔵文書チャットを、公式ドキュメントとソースコードに基づき対応形式・OCR・プライバシー・ライセンスで比較します。
+- ワークスペース、内蔵OCR、幅広い形式に対応する文書チャット。MITライセンス。
+- PDF・DOCX・TXTをチャットに添付。長い文書はRAGで検索。プロプライエタリ。
+- 検索設定を調整できる文書添付を内蔵。Apache 2.0。
+- 内置RAG应用2026：AnythingLLM、LM Studio、Jan对比
+- 在自己的电脑上与PDF和表格对话：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。无需向量数据库和Python。
+- AnythingLLM、LM Studio和Jan都能在本机与文档对话。对比文件格式、OCR、使用数据和许可证。
+- **AnythingLLM、LM Studio和Jan是三款桌面应用，添加PDF即可提问，无需配置向量数据库或Python。AnythingLLM支持的格式最多，内置OCR可读取扫描版PDF。LM Studio最简单：把PDF、DOCX或TXT附到对话中即可。Jan是开源软件（Apache 2.0），还能读取表格和演示文稿。下载好应用和模型后，三款都能在本机处理文档。**
+- 需要最广的格式支持、扫描版PDF和可复用的工作区，选AnythingLLM。想快速询问一个PDF、Word或文本文件，选LM Studio。想要可调整分块大小和检索段落数的开源应用，选Jan。使用本地模型时，三款都在本机处理文档。
+- AnythingLLM：MIT许可证，内置OCR，工作区长期保存文档
+- LM Studio：专有软件，PDF、DOCX、TXT直接附到对话
+- Jan：Apache 2.0，内置附件功能，检索参数可调
+- **AnythingLLM**可读取PDF、Office文件、EPUB、文本、网页、音频和图片，对没有文字层的PDF执行OCR。
+- **LM Studio**步骤最少：短文档全文交给模型，长文档用RAG检索。
+- **Jan**内置文档附件，支持PDF、Office、CSV和HTML，可修改分块大小、重叠量和Top-K。
+- **数据处理方式不同：** LM Studio声明没有遥测，Jan收集前征求同意，AnythingLLM收集可关闭的匿名使用事件。
+- **本地不等于合规：** 在本机处理有帮助，但仅凭这一点并不满足数据保护法规或保密义务。
+- 2026年AnythingLLM、LM Studio与Jan有何区别？
+- 下表总结各项目文档和源代码中的内容，并非速度或准确率测试。
+- PDF、DOCX、PPTX、XLSX、EPUB、TXT、MD等
+- PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、MD
+- 最新版本发布日期：AnythingLLM 1.21.0为2026年12月11日；LM Studio 0.4.31为2026年12月9日；Jan 0.8.8为2026年10月28日。
+- **先看文件格式，再看是否反复使用同一批文档。**
+- **这是基于资料的对比，不是实机测试。** 我们阅读了三个项目的官方文档、隐私页面和公开源代码。没有测量速度、内存占用或回答准确率，因此本页不给这些项目打分。
+- **AnythingLLM用工作区管理文档，同一批文件可在多个对话中使用。** 你可以把文件附到某个会话（全文），或嵌入工作区（RAG）。
+- **安装：** 从[anythingllm.com](https://anythingllm.com)下载macOS、Windows或Linux桌面版。
+- **格式：** PDF、DOCX、PPTX、XLSX、ODT、ODP、EPUB、TXT、MD、HTML、CSV、JSON、MBOX、图片，以及可转写的音频和视频。
+- **扫描版PDF：** 若PDF没有文字，会执行OCR。OCR默认语言是英语，中文结果请核对。
+- **嵌入模型：** 默认all-MiniLM-L6-v2，模型列表标注为英语。中文资料可换用多语言模型，也可用Ollama、LM Studio、LocalAI或云服务；更换后需重新嵌入。
+- **检索：** 默认向模型提供4个片段，分块为1,000字符。
+- **使用数据：** 匿名遥测默认开启，可在设置的Privacy中关闭。
+- 每个项目建一个工作区。嵌入的文档对该工作区的所有会话可见，在Docker多用户模式下对所有有权限的用户可见。
+- **在LM Studio中把文档附到对话即可提问。** 根据[官方文档](https://lmstudio.ai/docs/app/basics/rag)，能放进模型上下文的文件会全文加入，很长的文件则用RAG处理。
+- **安装：** 从[lmstudio.ai](https://lmstudio.ai)下载macOS、Windows或Linux版。
+- **格式：** 文档列出.pdf、.docx和.txt。表格和电子书需先转换。
+- **提问技巧：** 官方建议在问题中提供尽可能多的上下文。
+- **隐私：** [隐私政策](https://lmstudio.ai/app-privacy)称应用没有遥测，本地对话和文档不会传输。检查更新和搜索模型会连接公司服务器。
+- **云服务：** LM Studio也提供付费云服务；使用时，提示词和附件会发送到云端处理。
+- 该公司还发布了独立的智能体应用LM Studio Bionic。本节讨论的是LM Studio桌面应用。
+- **Jan内置文档附件功能，无需另装扩展。** 短文件全文加入对话，较长的文件会分块并在本地嵌入。
+- **安装：** 从[jan.ai](https://jan.ai)下载macOS、Windows或Linux版。
+- **格式：** PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、Markdown及其他文本文件。
+- **大小限制：** 默认单个文档100 MB，最高可调到200 MB。
+- **检索参数：** 默认分块512字符、重叠64字符、Top-K 3，均可修改。
+- **嵌入模型：** 未设置时，Jan会安装all-MiniLM-L6-v2。
+- **使用数据：** 根据Jan的[隐私页面](https://jan.ai/docs/desktop/privacy)，未经同意不收集任何数据。
+- 如果Jan遗漏长文档中的信息，请调高Top-K或分块大小。检索文本越多，需要的上下文窗口越大。
+- **选一份你熟悉的文档，在每款应用中问同样的五个问题。**
+- **引用只是核查线索，不是证据。** 检索可能选错段落，本地模型也可能读错正确的段落。
+- **打开原文段落：** AnythingLLM会显示回答来源，请打开阅读。
+- **在原件中搜索：** 若应用只给出文件名，请在原件中搜索引用的词句。
+- **注意全文模式：** 短文件全文加入时，可能没有单独的检索段落可查。
+- **高风险用途：** 法律、医疗、财务内容须由人对照原文核实。
+- **当文档超出上下文时，三款应用都会使用或提供检索方式。** 我们查阅的资料中没有可靠的文档数量上限。
+- **AnythingLLM：** 附件超出上下文窗口时，会提示改为嵌入。
+- **LM Studio：** 很长的文档自动使用RAG。
+- **Jan：** Auto模式下，低于上下文75%的文件直接插入，否则做嵌入。
+- **总结较难：** 检索只返回少量段落，请分章节总结。
+- **当多人需要同一批文档，或需要更细的控制时，改用服务器方案。**
+- **团队访问：** AnythingLLM的多用户和权限功能在Docker版中。
+- **自定义分块：** 用LlamaIndex或LangChain搭建流程。
+- **跨来源检索：** 使用Qdrant或PostgreSQL加pgvector等统一向量库。
+- **给自有软件提供API：** 运行Docker版AnythingLLM或Open WebUI。
+- AnythingLLM支持PDF和XLSX，Jan支持PDF、XLSX和CSV。LM Studio文档中列出的附件格式只有PDF、DOCX和TXT。大表格分块后数值可能与表头分离，请仔细核对。
+- 当PDF没有文字时，AnythingLLM会自动执行OCR。我们未在LM Studio文档或Jan的解析代码中发现OCR，请先用OCRmyPDF等工具添加文字层。
+- 可以，前提是已下载应用、对话模型，以及需要时的嵌入模型或OCR语言数据。下载、检查更新和导入网页需要联网。
+- 使用本地模型和本地嵌入时，处理在本机完成。若连接云端模型或服务则不同。使用统计是另一回事，请检查各应用的隐私设置。
+- 本地处理减少了能接触数据的一方，但并不意味着符合《个人信息保护法》《数据安全法》、HIPAA或保密义务。仍需磁盘加密、访问控制、保存期限规则，机构还需合规部门批准。本文不构成法律意见。
+- 查阅的资料中没有固定上限，取决于内存、磁盘、嵌入模型和文档长度。建议分批添加并测试检索效果。
+- 据官方文档：macOS为~/Library/Application Support/anythingllm-desktop/storage，Windows为%APPDATA%\\anythingllm-desktop\\storage，Linux为~/.config/anythingllm-desktop/storage。
+- AnythingLLM在对话中显示来源。Jan有限制返回引用数量的设置。LM Studio的文档对话页面未描述引用功能，可让模型引用原文后自行核对。
+- AnythingLLM可以，之后需重新嵌入文档。Jan使用默认安装的本地嵌入模型。LM Studio的相关页面未说明如何选择。
+- AnythingLLM（MIT）和Jan（Apache 2.0）是开源软件。LM Studio是专有软件；条款允许个人和企业内部使用，并说明部分功能可能收费。
+- [AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)：服务器型RAG工具。
+- [分步搭建PDF本地RAG](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step)：Ollama与AnythingLLM教程。
+- [本地RAG的嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)：提升检索质量。
+- [LM Studio、Jan与GPT4All对比](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文档对话之外的比较。
+- [本地与1,000多个PDF对话](/zh/power-local-llm/chat-with-1000-pdfs-locally)：面向大型资料库。
+- [RAG原理](/zh/prompt-engineering/rag-explained)：检索如何工作。
+- [Power Local LLM专题](/zh/power-local-llm)：全部指南。
+- [AnythingLLM源代码中的文件格式](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM文档：附加与嵌入](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM README（含遥测说明）](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLM存储位置](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studio文档：与文档对话](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studio隐私政策](https://lmstudio.ai/app-privacy)
+- [LM Studio更新日志](https://lmstudio.ai/changelog/lmstudio)
+- [Jan源代码中的文档设置](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Jan隐私页面](https://jan.ai/docs/desktop/privacy)
+- [Jan版本发布](https://github.com/janhq/jan/releases)
+- 依据官方文档和源代码，从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio和Jan的内置文档对话。
+- 带工作区和内置OCR、支持多种格式的文档对话。MIT许可证。
+- 把PDF、DOCX或TXT附到对话，长文档用RAG检索。专有软件。
+- 内置文档附件，检索参数可调。Apache 2.0。
+- Chatea con PDFs y hojas de cálculo en tu equipo: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Sin Python.
+- AnythingLLM, LM Studio y Jan chatean con tus documentos en tu propio equipo. Formatos, OCR, telemetría y licencias comparados.
+- Principiantes y profesionales que quieren chatear con PDFs, contratos y notas en local sin configurar una base vectorial ni Python.
+- **AnythingLLM, LM Studio y Jan son tres apps de escritorio en las que puedes añadir un PDF y hacer preguntas sin configurar una base de datos vectorial ni Python. AnythingLLM lee más formatos, incluidos PDFs escaneados gracias a su OCR integrado. LM Studio es la más sencilla: adjuntas un PDF, DOCX o
+- ¿Qué app de IA local tiene RAG integrado para chatear con PDFs?
+- Elige AnythingLLM si necesitas más formatos, PDFs escaneados y espacios de trabajo reutilizables. Elige LM Studio para una pregunta rápida sobre un PDF, Word o archivo de texto. Elige Jan si quieres una app de código abierto en la que ajustar el tamaño de fragmento y el número de pasajes recuperados
+- AnythingLLM: licencia MIT, OCR integrado, espacios de trabajo que conservan documentos
+- LM Studio: propietario, adjunta PDF, DOCX o TXT directamente al chat
+- Jan: Apache 2.0, adjuntos integrados, ajustes de recuperación modificables
+- Prueba cada app con tus documentos y verifica el pasaje citado
+- Cómo se hizo la comparación
+- **AnythingLLM** lee PDF, archivos de Office, EPUB, texto, páginas web, audio e imágenes, y aplica OCR a los PDFs sin texto.
+- **LM Studio** requiere menos pasos: adjunta un PDF, DOCX o TXT. Los documentos cortos se envían completos y los largos se consultan con RAG.
+- **Jan** incluye adjuntos, lee PDF, Office, CSV y HTML, y permite cambiar tamaño de fragmento, solapamiento y Top-K.
+- **La privacidad varía:** LM Studio declara no tener telemetría, Jan pide permiso antes de recopilar analíticas y AnythingLLM recopila eventos anónimos que puedes desactivar.
+- **Local no significa conforme:** procesar archivos en tu equipo ayuda, pero por sí solo no cumple el RGPD ni el secreto profesional.
+- ¿En qué se diferencian AnythingLLM, LM Studio y Jan en 2026?
+- La tabla resume lo que cada proyecto documenta o incluye en su código. No es una prueba de velocidad ni de precisión.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD y más
+- Sin telemetría (fabricante)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Últimas versiones: AnythingLLM 1.21.0 el 11 de diciembre de 2026; LM Studio 0.4.31 el 9 de diciembre de 2026; Jan 0.8.8 el 28 de octubre de 2026.
+- **Decide primero por el formato de archivo y después por la frecuencia con que reutilizas los documentos.**
+- Un PDF y una pregunta rápida
+- Una carpeta que consultas una y otra vez
+- PDFs escaneados o fotos de páginas
+- Libros EPUB, páginas web o audios
+- Hojas de cálculo con analíticas opcionales
+- Ajustar fragmentos y Top-K en una app de chat
+- Exigen software de código abierto
+- Cómo se hizo esta comparación
+- **Es una comparación documental, no una prueba práctica.** Leímos la documentación oficial, las páginas de privacidad y el código público de los tres proyectos. No medimos velocidad, memoria ni precisión, así que esta página no puntúa esos aspectos.
+- AnythingLLM: la mayor variedad de formatos
+- **AnythingLLM organiza los documentos en espacios de trabajo, disponibles en varias conversaciones.** Puedes adjuntar un archivo a un hilo (texto completo) o incrustarlo en el espacio (RAG).
+- **Instalación:** app para macOS, Windows y Linux en [anythingllm.com](https://anythingllm.com).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, imágenes y archivos de audio o vídeo que se transcriben.
+- **PDFs escaneados:** si un PDF no tiene texto, aplica OCR. El idioma predeterminado es el inglés; revisa el resultado en documentos en español.
+- **Modelo de embeddings:** por defecto all-MiniLM-L6-v2, marcado como inglés en su lista. Puedes elegir un modelo multilingüe, Ollama, LM Studio, LocalAI o un proveedor en la nube, y volver a incrustar tus documentos.
+- **Recuperación:** 4 fragmentos por defecto, de 1.000 caracteres.
+- **Datos de uso:** la telemetría anónima viene activada y se desactiva en los ajustes, en Privacy.
+- Crea un espacio por proyecto. Un documento incrustado está disponible en todos los hilos del espacio y, en modo multiusuario con Docker, para todos los usuarios con acceso.
+- LM Studio: los menos pasos
+- **En LM Studio adjuntas un documento al chat y preguntas.** Según la [documentación de LM Studio](https://lmstudio.ai/docs/app/basics/rag), un archivo que cabe en el contexto se añade completo; uno muy largo se consulta con RAG.
+- **Instalación:** app para macOS, Windows y Linux en [lmstudio.ai](https://lmstudio.ai).
+- **Formatos:** la documentación indica .pdf, .docx y .txt. Convierte antes hojas de cálculo y libros electrónicos.
+- **Alcance:** los adjuntos pertenecen a la sesión de chat donde los añadiste.
+- **Preguntar bien:** la documentación recomienda dar todo el contexto posible en la pregunta.
+- **Privacidad:** la [política de privacidad](https://lmstudio.ai/app-privacy) dice que no hay telemetría y que los chats y documentos locales no se transmiten. La búsqueda de actualizaciones y modelos sí contacta con los servidores de la empresa.
+- **Opción en la nube:** LM Studio también ofrece servicios de pago en la nube. Si los usas, tus mensajes y adjuntos se envían para procesarse.
+- La empresa también ha lanzado LM Studio Bionic, una app de agentes independiente. Esta sección trata la app de escritorio LM Studio.
+- Jan: código abierto con recuperación ajustable
+- **Jan incluye los adjuntos de documentos; no hace falta instalar una extensión aparte.** Los archivos cortos se añaden completos y los largos se dividen e indexan en local.
+- **Instalación:** app para macOS, Windows y Linux en [jan.ai](https://jan.ai).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown y otros archivos de texto.
+- **Tamaño:** 100 MB por documento por defecto, ampliable a 200 MB.
+- **Recuperación:** por defecto fragmentos de 512 caracteres, 64 de solapamiento y Top-K 3, todos modificables.
+- **Modelo de embeddings:** si no hay ninguno, Jan instala all-MiniLM-L6-v2.
+- **Datos de uso:** según la [página de privacidad](https://jan.ai/docs/desktop/privacy) de Jan, no se recopila nada hasta que aceptes.
+- Si Jan pasa por alto datos de un documento largo, sube Top-K o el tamaño de fragmento. Recuperar más texto exige una ventana de contexto mayor.
+- ¿Qué preguntas demuestran que el chat con documentos funciona?
+- **Haz las mismas cinco preguntas en cada app sobre un documento que conozcas bien.**
+- ¿Cuál es el plazo de preaviso del contrato?
+- Da la cifra y la cláusula
+- Cita la frase sobre la rescisión.
+- Coincide palabra por palabra
+- ¿Qué secciones mencionan A y B?
+- Nombra todas las secciones
+- ¿Se contradice el documento sobre el precio?
+- Pide algo que el archivo no contiene.
+- Dice que no está en el documento
+- ¿Cómo se verifican las citas?
+- **Una cita es una pista que hay que comprobar, no una prueba.** La recuperación puede elegir el pasaje equivocado y un modelo local puede leer mal el correcto.
+- **Abre el pasaje:** AnythingLLM muestra las fuentes de sus respuestas. Ábrelas y léelas.
+- **Busca en el original:** si una app solo nombra el archivo, busca en él las palabras citadas.
+- **Modo de texto completo:** cuando un archivo corto se añade entero, puede no haber un pasaje recuperado que revisar.
+- **Casos sensibles:** que una persona compruebe toda afirmación legal, médica o financiera.
+- ¿Qué pasa con los documentos grandes?
+- **Las tres usan u ofrecen recuperación cuando un documento no cabe en el contexto.** Ninguna de las fuentes consultadas da un máximo fiable de documentos.
+- **AnythingLLM:** si un adjunto supera el contexto, la app ofrece incrustarlo.
+- **LM Studio:** los documentos muy largos pasan automáticamente por RAG.
+- **Jan:** en modo Auto, un archivo solo se inserta directamente si queda por debajo del 75 % del contexto; si no, se indexa.
+- **Resumir es más difícil:** la recuperación devuelve pocos pasajes. Resume capítulo por capítulo.
+- ¿Cuándo se queda corto el RAG integrado?
+- **Pasa a un servidor cuando varias personas necesiten los mismos documentos o requieras más control.**
+- **Equipos:** en AnythingLLM, el multiusuario y los permisos están en la versión Docker.
+- **Fragmentación propia:** crea un flujo con LlamaIndex o LangChain.
+- **Búsqueda en muchas fuentes:** usa una base vectorial común como Qdrant o PostgreSQL con pgvector.
+- **API para tu software:** ejecuta AnythingLLM en Docker u Open WebUI.
+- ¿Qué herramienta de escritorio indexa PDFs y hojas de cálculo para IA local?
+- AnythingLLM lee PDF y XLSX, y Jan lee PDF, XLSX y CSV. La documentación de LM Studio solo indica PDF, DOCX y TXT para adjuntos. Revisa bien las respuestas sobre tablas grandes, porque al fragmentarlas los valores pueden separarse de sus encabezados.
+- ¿Pueden leer PDFs escaneados?
+- AnythingLLM aplica OCR automáticamente cuando un PDF no tiene texto. No encontramos OCR en LM Studio ni en el analizador de documentos de Jan: añade antes una capa de texto, por ejemplo con OCRmyPDF.
+- Sí, una vez descargados la app, un modelo de chat y, si hace falta, el modelo de embeddings o los datos de OCR. Descargas, actualizaciones e importación de páginas web requieren conexión.
+- ¿Salen mis documentos del equipo?
+- Con modelo y embeddings locales, el procesamiento ocurre en tu equipo. Cambia si conectas un modelo o servicio en la nube. Las estadísticas de uso son otro asunto: revisa los ajustes de cada app.
+- ¿Puedo usarlas con historiales médicos o documentos legales sensibles?
+- El procesamiento local reduce quién puede ver los datos, pero no hace que tu uso cumpla el RGPD, HIPAA ni el secreto profesional. Necesitas además cifrado de disco, control de acceso, plazos de conservación y, en organizaciones, el visto bueno del delegado de protección de datos. Esto no es asesoram
+- ¿Cuántos documentos puedo cargar?
+- No encontramos un máximo fijo en las fuentes consultadas. Depende de la memoria, el disco, el modelo de embeddings y la longitud. Añade archivos por lotes y prueba la recuperación.
+- ¿Dónde guarda AnythingLLM mis documentos?
+- Según su documentación, en ~/Library/Application Support/anythingllm-desktop/storage en macOS, %APPDATA%\\anythingllm-desktop\\storage en Windows y ~/.config/anythingllm-desktop/storage en Linux.
+- ¿Las respuestas citan sus fuentes?
+- AnythingLLM muestra las fuentes en el chat. En Jan, un ajuste limita cuántas citas se devuelven. La página de LM Studio sobre documentos no describe una función de citas: pide al modelo que cite el pasaje y compruébalo.
+- ¿Puedo cambiar el modelo de embeddings?
+- En AnythingLLM sí, y después hay que volver a incrustar los documentos. Jan usa un modelo local que instala por defecto. La página de LM Studio sobre documentos no describe esa opción.
+- AnythingLLM (MIT) y Jan (Apache 2.0) son de código abierto. LM Studio es propietario; sus términos permiten uso personal y empresarial interno e indican que algunas funciones pueden ser de pago.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): herramientas RAG tipo servidor.
+- [RAG local con tus PDFs paso a paso](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step): tutorial con Ollama y AnythingLLM.
+- [Modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026): para mejorar la recuperación.
+- [LM Studio vs Jan vs GPT4All](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all): las apps más allá de los documentos.
+- [Chatear con más de 1.000 PDFs](/es/power-local-llm/chat-with-1000-pdfs-locally): para bibliotecas grandes.
+- [RAG explicado](/es/prompt-engineering/rag-explained): cómo funciona la recuperación.
+- [Hub Power Local LLM](/es/power-local-llm): todas las guías.
+- [formatos en el código de AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [documentación de AnythingLLM sobre adjuntar e incrustar](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [README de AnythingLLM, con telemetría](https://github.com/Mintplex-Labs/anything-llm)
+- [ubicaciones de almacenamiento de AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [documentación de LM Studio sobre documentos](https://lmstudio.ai/docs/app/basics/rag)
+- [política de privacidad de LM Studio](https://lmstudio.ai/app-privacy)
+- [registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [ajustes de documentos en el código de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [página de privacidad de Jan](https://jan.ai/docs/desktop/privacy)
+- [versiones de Jan](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio y Jan comparados en chat con documentos: formatos, OCR, privacidad y licencias, según la documentación oficial y el código.
+- Apps de escritorio de IA local con RAG integrado
+- Chat con documentos, espacios de trabajo, OCR integrado y muchos formatos. Licencia MIT.
+- Adjunta PDF, DOCX o TXT; los documentos largos se consultan con RAG. Propietario.
+- Adjuntos integrados con recuperación ajustable. Apache 2.0.
+- Converse com PDFs e planilhas no seu computador: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Sem Python.
+- AnythingLLM, LM Studio e Jan conversam com seus documentos no seu próprio computador. Formatos, OCR, telemetria e licenças comparados.
+- Iniciantes e profissionais que querem conversar com PDFs, contratos e notas localmente sem configurar banco vetorial nem Python.
+- **AnythingLLM, LM Studio e Jan são três apps de desktop em que você adiciona um PDF e faz perguntas sem configurar um banco de dados vetorial nem Python. O AnythingLLM lê mais formatos, inclusive PDFs digitalizados, graças ao OCR integrado. O LM Studio é o mais simples: anexe um PDF, DOCX ou TXT ao 
+- Qual app de IA local tem RAG integrado para conversar com PDFs?
+- Escolha o AnythingLLM para ter mais formatos, PDFs digitalizados e espaços de trabalho reutilizáveis. Escolha o LM Studio para uma pergunta rápida sobre um PDF, Word ou arquivo de texto. Escolha o Jan se quiser um app de código aberto em que dá para ajustar o tamanho dos trechos e quantos são recupe
+- AnythingLLM: licença MIT, OCR integrado, espaços de trabalho que guardam documentos
+- LM Studio: proprietário, anexe PDF, DOCX ou TXT direto no chat
+- Jan: Apache 2.0, anexos integrados, ajustes de recuperação editáveis
+- Teste cada app com seus documentos e confira o trecho citado
+- Como a comparação foi feita
+- **AnythingLLM** lê PDF, arquivos do Office, EPUB, texto, páginas web, áudio e imagens, e aplica OCR em PDFs sem texto.
+- **LM Studio** exige menos passos: anexe um PDF, DOCX ou TXT. Documentos curtos vão inteiros ao modelo; os longos são consultados com RAG.
+- **Jan** já vem com anexos, lê PDF, Office, CSV e HTML e permite mudar tamanho do trecho, sobreposição e Top-K.
+- **A privacidade varia:** o LM Studio declara não ter telemetria, o Jan pede permissão antes de coletar dados e o AnythingLLM coleta eventos anônimos que podem ser desativados.
+- **Local não significa conforme:** processar arquivos no seu computador ajuda, mas sozinho não atende à LGPD nem ao sigilo profissional.
+- Quais as diferenças entre AnythingLLM, LM Studio e Jan em 2026?
+- A tabela resume o que cada projeto documenta ou traz no código-fonte. Não é um teste de velocidade nem de precisão.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD e mais
+- Sem telemetria (fabricante)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Últimas versões: AnythingLLM 1.21.0 em 11 de dezembro de 2026; LM Studio 0.4.31 em 9 de dezembro de 2026; Jan 0.8.8 em 28 de outubro de 2026.
+- **Decida primeiro pelo formato do arquivo e depois pela frequência com que reutiliza os documentos.**
+- Um PDF e uma pergunta rápida
+- Uma pasta que você consulta várias vezes
+- PDFs digitalizados ou fotos de páginas
+- Livros EPUB, páginas web ou áudios
+- Planilhas em app com análise opcional
+- Ajustar trechos e Top-K em um app de chat
+- Exigência de código aberto
+- Como esta comparação foi feita
+- **É uma comparação documental, não um teste prático.** Lemos a documentação oficial, as páginas de privacidade e o código público dos três projetos. Não medimos velocidade, memória nem precisão, por isso esta página não dá notas nesses pontos.
+- AnythingLLM: a maior variedade de formatos
+- **O AnythingLLM organiza documentos em espaços de trabalho, disponíveis em várias conversas.** Você pode anexar um arquivo a uma conversa (texto completo) ou incorporá-lo ao espaço (RAG).
+- **Instalação:** app para macOS, Windows e Linux em [anythingllm.com](https://anythingllm.com).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, imagens e arquivos de áudio ou vídeo que são transcritos.
+- **PDFs digitalizados:** se o PDF não tem texto, o app aplica OCR. O idioma padrão é o inglês; confira o resultado em documentos em português.
+- **Modelo de embeddings:** o padrão é all-MiniLM-L6-v2, marcado como inglês na lista. Você pode escolher um modelo multilíngue, Ollama, LM Studio, LocalAI ou um provedor em nuvem, e então reincorporar os documentos.
+- **Recuperação:** 4 trechos por padrão, com 1.000 caracteres.
+- **Dados de uso:** a telemetria anônima vem ativada e pode ser desligada nas configurações, em Privacy.
+- Crie um espaço por projeto. Um documento incorporado fica disponível em todas as conversas do espaço e, no modo multiusuário com Docker, para todos com acesso.
+- LM Studio: o menor número de passos
+- **No LM Studio você anexa um documento ao chat e pergunta.** Segundo a [documentação do LM Studio](https://lmstudio.ai/docs/app/basics/rag), um arquivo que cabe no contexto é incluído inteiro; um muito longo é consultado com RAG.
+- **Instalação:** app para macOS, Windows e Linux em [lmstudio.ai](https://lmstudio.ai).
+- **Formatos:** a documentação lista .pdf, .docx e .txt. Converta antes planilhas e e-books.
+- **Alcance:** os anexos pertencem à sessão de chat em que foram adicionados.
+- **Perguntar bem:** a documentação recomenda colocar o máximo de contexto na pergunta.
+- **Privacidade:** a [política de privacidade](https://lmstudio.ai/app-privacy) diz que não há telemetria e que conversas e documentos locais não são transmitidos. A busca por atualizações e modelos contata os servidores da empresa.
+- **Opção em nuvem:** o LM Studio também oferece serviços pagos em nuvem. Se você usá-los, prompts e anexos são enviados para processamento.
+- A empresa também lançou o LM Studio Bionic, um app de agentes separado. Esta seção trata do app de desktop LM Studio.
+- Jan: código aberto com recuperação ajustável
+- **O Jan já inclui anexos de documentos; não é preciso instalar extensão à parte.** Arquivos curtos entram inteiros no chat; os longos são divididos e indexados localmente.
+- **Instalação:** app para macOS, Windows e Linux em [jan.ai](https://jan.ai).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown e outros arquivos de texto.
+- **Tamanho:** 100 MB por documento por padrão, até 200 MB.
+- **Recuperação:** por padrão trechos de 512 caracteres, 64 de sobreposição e Top-K 3, todos editáveis.
+- **Modelo de embeddings:** se nenhum estiver definido, o Jan instala all-MiniLM-L6-v2.
+- **Dados de uso:** segundo a [página de privacidade](https://jan.ai/docs/desktop/privacy) do Jan, nada é coletado sem sua permissão.
+- Se o Jan deixar passar informações de um documento longo, aumente o Top-K ou o tamanho do trecho. Mais texto recuperado exige uma janela de contexto maior.
+- Quais perguntas mostram se o chat com documentos funciona?
+- **Faça as mesmas cinco perguntas em cada app sobre um documento que você conhece bem.**
+- Qual é o aviso prévio deste contrato?
+- Informa o número e a cláusula
+- Cite a frase sobre rescisão.
+- Quais seções citam A e B?
+- O documento se contradiz sobre o preço?
+- Peça algo que o arquivo não contém.
+- Diz que não está no documento
+- Como conferir as citações?
+- **Uma citação é uma pista a verificar, não uma prova.** A recuperação pode escolher o trecho errado, e um modelo local pode ler mal o certo.
+- **Abra o trecho:** o AnythingLLM mostra as fontes das respostas. Abra e leia.
+- **Busque no original:** se o app só citar o arquivo, procure nele as palavras citadas.
+- **Modo de texto completo:** quando um arquivo curto entra inteiro, pode não haver trecho recuperado para conferir.
+- **Casos sensíveis:** peça que uma pessoa verifique qualquer afirmação jurídica, médica ou financeira.
+- O que acontece com documentos grandes?
+- **Os três usam ou oferecem recuperação quando o documento não cabe no contexto.** Nenhuma das fontes consultadas informa um máximo confiável de documentos.
+- **AnythingLLM:** se um anexo ultrapassa o contexto, o app oferece incorporá-lo.
+- **LM Studio:** documentos muito longos passam automaticamente por RAG.
+- **Jan:** no modo Auto, o arquivo só é inserido direto se ficar abaixo de 75% do contexto; senão é indexado.
+- **Resumos são mais difíceis:** a recuperação traz poucos trechos. Resuma capítulo por capítulo.
+- Quando o RAG integrado não basta?
+- **Migre para um servidor quando várias pessoas precisarem dos mesmos documentos ou quando precisar de mais controle.**
+- **Equipes:** no AnythingLLM, multiusuário e permissões estão na versão Docker.
+- **Divisão personalizada:** monte um fluxo com LlamaIndex ou LangChain.
+- **Busca em várias fontes:** use um banco vetorial comum, como Qdrant ou PostgreSQL com pgvector.
+- **API para seu software:** rode AnythingLLM no Docker ou Open WebUI.
+- Qual ferramenta de desktop indexa PDFs e planilhas para IA local?
+- O AnythingLLM lê PDF e XLSX, e o Jan lê PDF, XLSX e CSV. A documentação do LM Studio lista apenas PDF, DOCX e TXT para anexos. Confira bem respostas sobre tabelas grandes, pois a divisão pode separar valores dos cabeçalhos.
+- Eles leem PDFs digitalizados?
+- O AnythingLLM aplica OCR automaticamente quando o PDF não tem texto. Não encontramos OCR no LM Studio nem no leitor de documentos do Jan: adicione antes uma camada de texto, por exemplo com OCRmyPDF.
+- Sim, depois de baixados o app, um modelo de chat e, quando necessário, o modelo de embeddings ou os dados de OCR. Downloads, atualizações e importação de páginas web precisam de conexão.
+- Meus documentos saem do computador?
+- Com modelo e embeddings locais, o processamento acontece na sua máquina. Isso muda se você conectar um modelo ou serviço em nuvem. Estatísticas de uso são outra questão: confira as configurações de cada app.
+- Posso usar com prontuários médicos ou documentos jurídicos sensíveis?
+- O processamento local reduz quem pode ver os dados, mas não torna seu uso conforme com a LGPD, HIPAA ou o sigilo profissional. Você ainda precisa de criptografia de disco, controle de acesso, prazo de retenção e, em empresas, o aval do encarregado de dados. Isto não é aconselhamento jurídico.
+- Quantos documentos posso carregar?
+- Não encontramos um máximo fixo nas fontes consultadas. Depende de memória, disco, modelo de embeddings e tamanho dos documentos. Adicione em lotes e teste a recuperação.
+- Onde o AnythingLLM guarda meus documentos?
+- Segundo a documentação, em ~/Library/Application Support/anythingllm-desktop/storage no macOS, %APPDATA%\\anythingllm-desktop\\storage no Windows e ~/.config/anythingllm-desktop/storage no Linux.
+- As respostas citam as fontes?
+- O AnythingLLM mostra as fontes no chat. No Jan, um ajuste limita quantas citações são retornadas. A página do LM Studio sobre documentos não descreve um recurso de citação: peça ao modelo que cite o trecho e confira.
+- Posso trocar o modelo de embeddings?
+- No AnythingLLM sim, e depois é preciso reincorporar os documentos. O Jan usa um modelo local instalado por padrão. A página do LM Studio sobre documentos não descreve essa opção.
+- Esses apps são gratuitos?
+- AnythingLLM (MIT) e Jan (Apache 2.0) são de código aberto. O LM Studio é proprietário; seus termos permitem uso pessoal e empresarial interno e dizem que alguns recursos podem ser pagos.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): ferramentas RAG do tipo servidor.
+- [RAG local nos seus PDFs passo a passo](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step): tutorial com Ollama e AnythingLLM.
+- [Modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026): para melhorar a recuperação.
+- [LM Studio vs Jan vs GPT4All](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all): os apps além dos documentos.
+- [Converse com mais de 1.000 PDFs](/pt/power-local-llm/chat-with-1000-pdfs-locally): para acervos grandes.
+- [RAG explicado](/pt/prompt-engineering/rag-explained): como funciona a recuperação.
+- [Hub Power Local LLM](/pt/power-local-llm): todos os guias.
+- [formatos no código do AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [documentação do AnythingLLM sobre anexar e incorporar](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [README do AnythingLLM, com telemetria](https://github.com/Mintplex-Labs/anything-llm)
+- [locais de armazenamento do AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [documentação do LM Studio sobre documentos](https://lmstudio.ai/docs/app/basics/rag)
+- [política de privacidade do LM Studio](https://lmstudio.ai/app-privacy)
+- [histórico de versões do LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [ajustes de documentos no código do Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [página de privacidade do Jan](https://jan.ai/docs/desktop/privacy)
+- [versões do Jan](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio e Jan comparados no chat com documentos: formatos, OCR, privacidade e licenças, com base na documentação oficial e no código.
+- Apps de desktop de IA local com RAG integrado
+- Chat com documentos, espaços de trabalho, OCR integrado e muitos formatos. Licença MIT.
+- Anexe PDF, DOCX ou TXT; documentos longos são consultados com RAG. Proprietário.
+- Anexos integrados com recuperação ajustável. Apache 2.0.
+- تحدّث مع ملفات PDF والجداول على جهازك: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص.
+- تتيح AnythingLLM وLM Studio وJan الدردشة مع مستنداتك على جهازك. مقارنة الصيغ والتعرف الضوئي وبيانات الاستخدام والتراخيص.
+- المبتدئون والموظفون الذين يريدون الدردشة محلياً مع ملفات PDF والعقود والملاحظات دون إعداد قاعدة بيانات متجهية أو Python.
+- **AnythingLLM وLM Studio وJan ثلاثة تطبيقات لسطح المكتب تتيح لك إضافة ملف PDF وطرح الأسئلة عنه دون إعداد قاعدة بيانات متجهية أو Python. يقرأ AnythingLLM أكبر عدد من الصيغ، ومنها ملفات PDF الممسوحة ضوئياً بفضل OCR المدمج. وLM Studio هو الأبسط: أرفق ملف PDF أو DOCX أو TXT بالمحادثة. أما Jan فمفتوح الم
+- أي تطبيق ذكاء اصطناعي محلي يتضمن RAG مدمجاً للدردشة مع ملفات PDF؟
+- اختر AnythingLLM لأوسع دعم للصيغ وللملفات الممسوحة ضوئياً ولمساحات عمل قابلة لإعادة الاستخدام. اختر LM Studio لسؤال سريع عن ملف PDF أو Word أو نصي. اختر Jan إن أردت تطبيقاً مفتوح المصدر تضبط فيه حجم المقاطع وعدد الفقرات المسترجعة. ومع نموذج محلي تعالج الثلاثة المستندات محلياً.
+- AnythingLLM: ترخيص MIT، وOCR مدمج، ومساحات عمل تحتفظ بالمستندات
+- LM Studio: برنامج مملوك، ترفق PDF أو DOCX أو TXT بالمحادثة مباشرة
+- Jan: ترخيص Apache 2.0، المرفقات مدمجة، وإعدادات الاسترجاع قابلة للتعديل
+- اختبر كل تطبيق بمستنداتك وتحقق من الفقرة المستشهد بها
+- **AnythingLLM** يقرأ PDF وملفات Office وEPUB والنصوص وصفحات الويب والصوت والصور، ويشغّل OCR على ملفات PDF الخالية من النص.
+- **LM Studio** يتطلب أقل الخطوات: المستندات القصيرة تُرسل كاملة إلى النموذج والطويلة يُبحث فيها عبر RAG.
+- **Jan** يتضمن إرفاق المستندات، ويقرأ PDF وOffice وCSV وHTML، ويتيح تغيير حجم المقطع والتداخل وTop-K.
+- **الخصوصية تختلف:** يصرّح LM Studio بأنه بلا قياس عن بُعد، ويطلب Jan موافقتك قبل جمع التحليلات، ويجمع AnythingLLM أحداث استخدام مجهولة يمكنك إيقافها.
+- **المحلي لا يعني الامتثال:** المعالجة على جهازك مفيدة، لكنها وحدها لا تستوفي أنظمة حماية البيانات أو واجبات السرية المهنية.
+- كيف تختلف AnythingLLM وLM Studio وJan في 2026؟
+- يلخّص الجدول ما توثقه المشاريع أو تتضمنه شيفرتها المصدرية، وليس اختباراً للسرعة أو الدقة.
+- PDF وDOCX وPPTX وXLSX وEPUB وTXT وMD وغيرها
+- بلا قياس عن بُعد (حسب الشركة)
+- PDF وDOCX وPPTX وXLSX وCSV وHTML وTXT وMD
+- أحدث الإصدارات: AnythingLLM 1.21.0 في 11 ديسمبر 2026، وLM Studio 0.4.31 في 9 ديسمبر 2026، وJan 0.8.8 في 28 أكتوبر 2026.
+- **اختر أولاً حسب صيغة الملف، ثم حسب تكرار استخدامك للمستندات نفسها.**
+- ملفات ممسوحة ضوئياً أو صور صفحات
+- كتب EPUB أو صفحات ويب أو تسجيلات
+- جداول في تطبيق تحليلاته بالموافقة
+- المصدر المفتوح شرط إلزامي
+- **هذه مقارنة مكتبية وليست تجربة عملية.** قرأنا الوثائق الرسمية وصفحات الخصوصية والشيفرة المصدرية العامة للمشاريع الثلاثة. لم نقس السرعة أو استهلاك الذاكرة أو دقة الإجابات، لذلك لا تمنح هذه الصفحة درجات لها.
+- AnythingLLM: أوسع دعم للصيغ
+- **ينظّم AnythingLLM المستندات في مساحات عمل تبقى متاحة عبر المحادثات.** يمكنك إرفاق ملف بمحادثة واحدة (النص كاملاً) أو تضمينه في مساحة العمل (RAG).
+- **التثبيت:** تطبيق لأنظمة macOS وWindows وLinux من [anythingllm.com](https://anythingllm.com).
+- **الصيغ:** PDF وDOCX وPPTX وXLSX وODT وODP وEPUB وTXT وMD وHTML وCSV وJSON وMBOX والصور وملفات الصوت والفيديو التي تُحوّل إلى نص.
+- **الملفات الممسوحة:** إذا خلا ملف PDF من النص يشغّل التطبيق OCR. اللغة الافتراضية هي الإنجليزية، فراجع النتائج في المستندات العربية.
+- **نموذج التضمين:** الافتراضي all-MiniLM-L6-v2 ومصنّف في قائمة النماذج للإنجليزية. يمكنك اختيار نموذج متعدد اللغات أو Ollama أو LM Studio أو LocalAI أو مزود سحابي، ثم إعادة تضمين المستندات.
+- **الاسترجاع:** تُمرَّر 4 مقتطفات افتراضياً، وحجم المقطع 1000 حرف.
+- **بيانات الاستخدام:** القياس المجهول عن بُعد مفعّل افتراضياً، ويمكن إيقافه من قسم Privacy في الإعدادات.
+- أنشئ مساحة عمل لكل مشروع. المستند المضمَّن متاح لكل المحادثات في المساحة، وفي وضع تعدد المستخدمين عبر Docker لكل من يملك صلاحية الوصول.
+- **في LM Studio ترفق المستند بالمحادثة ثم تسأل.** وفقاً [لوثائق LM Studio](https://lmstudio.ai/docs/app/basics/rag)، يُضاف الملف كاملاً إذا اتسع له سياق النموذج، أما الطويل جداً فيُعالج عبر RAG.
+- **التثبيت:** تطبيق لأنظمة macOS وWindows وLinux من [lmstudio.ai](https://lmstudio.ai).
+- **الصيغ:** تذكر الوثائق ‎.pdf و‎.docx و‎.txt فقط.
+- **النطاق:** المرفقات تخص المحادثة التي أضفتها فيها.
+- **صياغة السؤال:** تنصح الوثائق بتضمين أكبر قدر من السياق في السؤال.
+- **الخصوصية:** تقول [سياسة الخصوصية](https://lmstudio.ai/app-privacy) إن التطبيق بلا قياس عن بُعد وإن المحادثات والمستندات المحلية لا تُرسل. لكن فحص التحديثات والبحث عن النماذج يتصلان بخوادم الشركة.
+- **الخيار السحابي:** يقدم LM Studio أيضاً خدمات سحابية مدفوعة، وعند استخدامها تُرسل أوامرك ومرفقاتك للمعالجة.
+- أطلقت الشركة كذلك LM Studio Bionic، وهو تطبيق وكيل منفصل. هذا القسم عن تطبيق LM Studio لسطح المكتب.
+- Jan: مفتوح المصدر مع استرجاع قابل للضبط
+- **يتضمن Jan إرفاق المستندات ضمن التطبيق دون الحاجة إلى إضافة منفصلة.** تُضاف الملفات القصيرة كاملة، وتُقسّم الأطول وتُضمَّن محلياً.
+- **التثبيت:** تطبيق لأنظمة macOS وWindows وLinux من [jan.ai](https://jan.ai).
+- **الصيغ:** PDF وDOCX وPPTX وXLSX وCSV وHTML وTXT وMarkdown وملفات نصية أخرى.
+- **الحجم:** الحد الافتراضي 100 MB للمستند ويمكن رفعه إلى 200 MB.
+- **الاسترجاع:** الافتراضي مقاطع من 512 حرفاً وتداخل 64 حرفاً وTop-K 3، وكلها قابلة للتغيير.
+- **نموذج التضمين:** إن لم يُحدَّد نموذج يثبّت Jan النموذج all-MiniLM-L6-v2.
+- **بيانات الاستخدام:** وفق [صفحة الخصوصية](https://jan.ai/docs/desktop/privacy) لا يُجمع شيء قبل موافقتك.
+- إذا فاتت Jan معلومات في مستند طويل فارفع Top-K أو حجم المقطع. النص المسترجع الأكبر يتطلب نافذة سياق أوسع.
+- ما الأسئلة التي تكشف إن كانت الدردشة مع المستندات تعمل؟
+- **اطرح الأسئلة الخمسة نفسها في كل تطبيق على مستند تعرفه جيداً.**
+- ما مهلة الإشعار في هذا العقد؟
+- اقتبس الجملة الخاصة بإنهاء العقد.
+- أي الأقسام تذكر أ و ب معاً؟
+- هل يتناقض المستند بشأن السعر؟
+- اسأل عن شيء لا يحتويه الملف.
+- كيف تتحقق من الاستشهادات؟
+- **الاستشهاد دليل يحتاج إلى فحص وليس برهاناً.** قد يختار الاسترجاع فقرة خاطئة، وقد يسيء النموذج المحلي قراءة الصحيحة.
+- **افتح الفقرة:** يعرض AnythingLLM مصادر إجاباته، فافتحها واقرأها.
+- **ابحث في الأصل:** إن ذكر التطبيق اسم الملف فقط فابحث فيه عن الكلمات المقتبسة.
+- **وضع النص الكامل:** عند إضافة ملف قصير كاملاً قد لا توجد فقرة مسترجعة لفحصها.
+- **الحالات الحساسة:** ينبغي أن يتحقق إنسان من كل معلومة قانونية أو طبية أو مالية.
+- ماذا يحدث مع المستندات الكبيرة؟
+- **تستخدم التطبيقات الثلاثة الاسترجاع أو تعرضه عندما يتجاوز المستند سياق النموذج.** ولم نجد في المصادر حداً أقصى موثوقاً لعدد المستندات.
+- **AnythingLLM:** إذا تجاوز المرفق نافذة السياق يعرض التطبيق تضمينه.
+- **LM Studio:** تُعالج المستندات الطويلة جداً عبر RAG تلقائياً.
+- **Jan:** في الوضع التلقائي يُدرج الملف مباشرة إذا كان دون 75% من السياق، وإلا يُضمَّن.
+- **التلخيص أصعب:** يعيد الاسترجاع فقرات قليلة، فلخّص فصلاً بعد فصل.
+- **انتقل إلى إعداد على خادم عندما يحتاج عدة أشخاص إلى المستندات نفسها أو تحتاج إلى تحكم أكبر.**
+- **الفرق:** تعدد المستخدمين والصلاحيات في AnythingLLM متاحان في نسخة Docker.
+- **تقسيم مخصص:** ابنِ مساراً باستخدام LlamaIndex أو LangChain.
+- **بحث عبر مصادر متعددة:** استخدم قاعدة متجهية موحدة مثل Qdrant أو PostgreSQL مع pgvector.
+- **واجهة برمجية لبرامجك:** شغّل AnythingLLM على Docker أو Open WebUI.
+- ما أداة سطح المكتب التي تفهرس PDF والجداول لذكاء اصطناعي محلي؟
+- يقرأ AnythingLLM ملفات PDF وXLSX، ويقرأ Jan ملفات PDF وXLSX وCSV. أما وثائق LM Studio فتذكر PDF وDOCX وTXT فقط. راجع نتائج الجداول الكبيرة بعناية لأن التقسيم قد يفصل القيم عن عناوين الأعمدة.
+- هل تقرأ ملفات PDF الممسوحة ضوئياً؟
+- يشغّل AnythingLLM تلقائياً OCR عند خلو الملف من النص. لم نجد OCR في LM Studio ولا في محلل المستندات لدى Jan، فأضف طبقة نصية أولاً بأداة مثل OCRmyPDF.
+- هل يعمل RAG المدمج دون اتصال؟
+- نعم، بعد تنزيل التطبيق ونموذج الدردشة وعند الحاجة نموذج التضمين أو بيانات OCR. أما التنزيل وفحص التحديثات واستيراد صفحات الويب فتحتاج إلى اتصال.
+- مع نموذج وتضمين محليين تتم المعالجة على جهازك. ويتغير ذلك إذا ربطت نموذجاً أو خدمة سحابية. أما إحصاءات الاستخدام فمسألة مستقلة، فراجع إعدادات كل تطبيق.
+- هل يمكن استخدامها مع سجلات طبية أو قانونية حساسة؟
+- المعالجة المحلية تقلل من يمكنه الاطلاع على البيانات، لكنها لا تجعل استخدامك ممتثلاً لنظام حماية البيانات الشخصية أو GDPR أو HIPAA أو السرية المهنية. ما زلت تحتاج إلى تشفير القرص وضبط الوصول ومدة للاحتفاظ، وفي المؤسسات إلى موافقة مسؤول حماية البيانات. هذه ليست استشارة قانونية.
+- كم مستنداً يمكنني تحميله؟
+- لم نجد حداً ثابتاً في المصادر التي قرأناها. يعتمد ذلك على الذاكرة والقرص ونموذج التضمين وطول المستندات. أضف الملفات على دفعات واختبر الاسترجاع.
+- أين يخزن AnythingLLM مستنداتي؟
+- وفق وثائقه: ‎~/Library/Application Support/anythingllm-desktop/storage على macOS، و‎%APPDATA%\\anythingllm-desktop\\storage على Windows، و‎~/.config/anythingllm-desktop/storage على Linux.
+- هل تذكر الإجابات مصادرها؟
+- يعرض AnythingLLM المصادر في المحادثة. وفي Jan إعداد يحدد عدد الاستشهادات المعادة. ولا تصف صفحة LM Studio الخاصة بالمستندات ميزة استشهاد، فاطلب من النموذج اقتباس الفقرة ثم تحقق منها.
+- هل يمكنني تغيير نموذج التضمين؟
+- نعم في AnythingLLM، ثم يجب إعادة تضمين المستندات. ويستخدم Jan نموذجاً محلياً يثبته افتراضياً. ولا تصف صفحة LM Studio طريقة للاختيار.
+- AnythingLLM (MIT) وJan (Apache 2.0) مفتوحا المصدر. أما LM Studio فمملوك، وتسمح شروطه بالاستخدام الشخصي والداخلي في العمل وتذكر أن بعض الميزات قد تكون مدفوعة.
+- [مقارنة AnythingLLM وPrivateGPT وOpen WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): أدوات RAG على الخادم.
+- [RAG محلي لملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step): دليل Ollama وAnythingLLM.
+- [نماذج التضمين لـRAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026): لتحسين الاسترجاع.
+- [LM Studio مقابل Jan مقابل GPT4All](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all): مقارنة أوسع للتطبيقات.
+- [الدردشة مع أكثر من 1000 ملف PDF](/ar/power-local-llm/chat-with-1000-pdfs-locally): للمكتبات الكبيرة.
+- [شرح RAG](/ar/prompt-engineering/rag-explained): كيف يعمل الاسترجاع.
+- [مركز Power Local LLM](/ar/power-local-llm): كل الأدلة.
+- [صيغ الملفات في شيفرة AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [وثائق AnythingLLM حول الإرفاق والتضمين](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [ملف README لـAnythingLLM ويشمل القياس عن بُعد](https://github.com/Mintplex-Labs/anything-llm)
+- [مواقع التخزين في AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [وثائق LM Studio حول الدردشة مع المستندات](https://lmstudio.ai/docs/app/basics/rag)
+- [سياسة خصوصية LM Studio](https://lmstudio.ai/app-privacy)
+- [سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [إعدادات المستندات في شيفرة Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [صفحة خصوصية Jan](https://jan.ai/docs/desktop/privacy)
+- [إصدارات Jan](https://github.com/janhq/jan/releases)
+- مقارنة الدردشة المدمجة مع المستندات في AnythingLLM وLM Studio وJan: الصيغ وOCR والخصوصية والتراخيص، استناداً إلى الوثائق الرسمية والشيفرة المصدرية.
+- تطبيقات ذكاء اصطناعي محلي لسطح المكتب مع RAG مدمج
+- دردشة مع المستندات بمساحات عمل وOCR مدمج وصيغ كثيرة. ترخيص MIT.
+- أرفق PDF أو DOCX أو TXT، وتُبحث المستندات الطويلة عبر RAG. برنامج مملوك.
+- إرفاق مدمج للمستندات مع إعدادات استرجاع قابلة للضبط. Apache 2.0.
+- https://www.promptquorum.com/ar/power-local-llm
+- https://www.promptquorum.com/ar/power-local-llm/local-ai-app-with-built-in-rag
+- 내 PC에서 PDF·스프레드시트와 대화하기: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python이 필요 없습니다.
+- AnythingLLM, LM Studio, Jan은 내 PC에서 문서와 대화할 수 있습니다. 지원 형식, OCR, 사용 데이터, 라이선스를 비교합니다.
+- 벡터 DB나 Python 설정 없이 PDF, 계약서, 메모와 로컬에서 대화하려는 초보자와 실무자.
+- **AnythingLLM, LM Studio, Jan은 벡터 데이터베이스나 Python 설정 없이 PDF를 추가하고 질문할 수 있는 데스크톱 앱입니다. AnythingLLM은 지원 형식이 가장 많고 내장 OCR로 스캔 PDF도 읽습니다. LM Studio는 가장 간단하며 PDF, DOCX, TXT를 채팅에 첨부하면 됩니다. Jan은 오픈 소스(Apache 2.0)이며 스프레드시트와 프레젠테이션도 읽습니다. 앱과 모델을 내려받은 뒤에는 세 앱 모두 문서를 내 컴퓨터에서 처리할 수 있습니다.**
+- PDF와 대화할 수 있는 RAG 내장 로컬 AI 앱은 무엇입니까?
+- 가장 많은 형식, 스캔 PDF, 재사용 가능한 워크스페이스가 필요하면 AnythingLLM을, PDF·Word·텍스트 파일에 빠르게 질문하려면 LM Studio를, 청크 크기와 검색 구절 수를 조절할 수 있는 오픈 소스 앱을 원하면 Jan을 선택하십시오. 로컬 모델을 쓰면 세 앱 모두 문서를 로컬에서 처리합니다.
+- AnythingLLM: MIT 라이선스, 내장 OCR, 문서를 유지하는 워크스페이스
+- LM Studio: 독점 소프트웨어, PDF·DOCX·TXT를 채팅에 바로 첨부
+- Jan: Apache 2.0, 첨부 기능 내장, 검색 설정 조절 가능
+- 본인 문서로 시험하고 인용된 구절을 확인하십시오
+- **AnythingLLM**은 PDF, Office 파일, EPUB, 텍스트, 웹페이지, 오디오, 이미지를 읽고 텍스트가 없는 PDF에는 OCR을 실행합니다.
+- **LM Studio**는 단계가 가장 적습니다. 짧은 문서는 전체가 모델에 전달되고 긴 문서는 RAG로 검색합니다.
+- **Jan**은 문서 첨부를 내장하고 PDF, Office, CSV, HTML을 읽으며 청크 크기, 중첩, Top-K를 바꿀 수 있습니다.
+- **개인정보 처리 방식이 다릅니다:** LM Studio는 텔레메트리가 없다고 밝히고, Jan은 수집 전에 동의를 구하며, AnythingLLM은 끌 수 있는 익명 사용 이벤트를 수집합니다.
+- **로컬이 곧 법규 준수는 아닙니다:** 내 PC에서 처리하면 도움이 되지만 그것만으로 개인정보 보호법이나 비밀유지 의무를 충족하지는 않습니다.
+- 2026년 AnythingLLM, LM Studio, Jan은 어떻게 다릅니까?
+- 각 프로젝트의 문서와 소스 코드에 있는 내용을 정리한 표이며, 속도나 정확도 벤치마크가 아닙니다.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD 등
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- 최신 릴리스: AnythingLLM 1.21.0(2026년 12월 11일), LM Studio 0.4.31(2026년 12월 9일), Jan 0.8.8(2026년 10월 28일).
+- **먼저 파일 형식으로, 다음으로 같은 문서를 얼마나 자주 쓰는지로 고르십시오.**
+- **실제 사용 테스트가 아닌 자료 기반 비교입니다.** 세 프로젝트의 공식 문서, 개인정보 페이지, 공개 소스 코드를 확인했습니다. 속도, 메모리 사용량, 답변 정확도는 측정하지 않았으므로 점수를 매기지 않습니다.
+- AnythingLLM: 가장 폭넓은 형식 지원
+- **AnythingLLM은 문서를 워크스페이스로 관리해 여러 대화에서 같은 파일을 쓸 수 있습니다.** 파일을 한 스레드에 첨부(전체 텍스트)하거나 워크스페이스에 임베딩(RAG)할 수 있습니다.
+- **설치:** [anythingllm.com](https://anythingllm.com)에서 macOS, Windows, Linux용 데스크톱 앱을 내려받습니다.
+- **지원 형식:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, 이미지, 텍스트로 변환되는 오디오·비디오.
+- **스캔 PDF:** PDF에 텍스트가 없으면 OCR을 실행합니다. 기본 OCR 언어는 영어이므로 한국어 결과는 확인하십시오.
+- **임베딩 모델:** 기본값은 all-MiniLM-L6-v2이며 모델 목록에 영어용으로 표시되어 있습니다. 다국어 모델, Ollama, LM Studio, LocalAI, 클라우드로 바꿀 수 있고 바꾼 뒤에는 다시 임베딩해야 합니다.
+- **검색:** 기본적으로 4개의 조각을 모델에 전달하며 청크는 1,000자입니다.
+- **사용 데이터:** 익명 텔레메트리가 기본으로 켜져 있으며 설정의 Privacy에서 끌 수 있습니다.
+- 프로젝트마다 워크스페이스를 만드십시오. 임베딩한 문서는 해당 워크스페이스의 모든 스레드에서, Docker 다중 사용자 환경에서는 권한이 있는 모든 사용자가 쓸 수 있습니다.
+- **LM Studio에서는 문서를 채팅에 첨부하고 질문하면 됩니다.** [LM Studio 문서](https://lmstudio.ai/docs/app/basics/rag)에 따르면 컨텍스트에 들어가는 파일은 전체가 추가되고, 매우 긴 파일은 RAG로 처리합니다.
+- **설치:** [lmstudio.ai](https://lmstudio.ai)에서 macOS, Windows, Linux용을 내려받습니다.
+- **지원 형식:** 문서에는 .pdf, .docx, .txt가 명시되어 있습니다.
+- **범위:** 첨부 파일은 추가한 채팅 세션에 속합니다.
+- **질문 요령:** 질문에 가능한 한 많은 맥락을 담으라고 안내합니다.
+- **개인정보:** [개인정보 처리방침](https://lmstudio.ai/app-privacy)은 텔레메트리가 없고 로컬 대화와 문서는 전송되지 않는다고 밝힙니다. 업데이트 확인과 모델 검색은 회사 서버에 접속합니다.
+- **클라우드 옵션:** 유료 클라우드 서비스도 있으며, 사용하면 프롬프트와 첨부 파일이 전송됩니다.
+- 회사는 별도의 에이전트 앱인 LM Studio Bionic도 출시했습니다. 이 절은 LM Studio 데스크톱 앱을 다룹니다.
+- Jan RAG: 검색 설정을 조절하는 오픈 소스
+- **Jan은 문서 첨부 기능을 내장하고 있어 별도 확장 기능을 설치할 필요가 없습니다.** 짧은 파일은 전체가 채팅에 들어가고 긴 파일은 나누어 로컬에서 임베딩합니다.
+- **설치:** [jan.ai](https://jan.ai)에서 macOS, Windows, Linux용을 내려받습니다.
+- **지원 형식:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown 등.
+- **파일 크기:** 기본 한도는 문서당 100 MB이며 200 MB까지 올릴 수 있습니다.
+- **검색 설정:** 기본값은 청크 512자, 중첩 64자, Top-K 3이며 모두 변경할 수 있습니다.
+- **임베딩 모델:** 설정이 없으면 all-MiniLM-L6-v2를 설치합니다.
+- **사용 데이터:** Jan의 [개인정보 페이지](https://jan.ai/docs/desktop/privacy)에 따르면 동의하기 전에는 아무것도 수집하지 않습니다.
+- 긴 문서에서 내용을 놓치면 Top-K나 청크 크기를 늘리십시오. 검색 텍스트가 많을수록 더 큰 컨텍스트가 필요합니다.
+- 문서 채팅이 제대로 작동하는지 어떻게 확인합니까?
+- **잘 아는 문서로 각 앱에 같은 다섯 가지 질문을 하십시오.**
+- **인용은 확인해야 할 단서이지 증거가 아닙니다.** 검색이 틀린 구절을 고를 수 있고, 로컬 모델이 맞는 구절을 잘못 읽을 수도 있습니다.
+- **구절 열기:** AnythingLLM은 답변의 출처를 표시합니다. 열어서 읽으십시오.
+- **원본 검색:** 파일명만 알려 주면 인용된 단어를 원본에서 검색하십시오.
+- **전체 텍스트 모드:** 짧은 파일이 전체로 전달되면 확인할 개별 구절이 없을 수 있습니다.
+- **중요한 용도:** 법률·의료·재무 내용은 사람이 원문과 대조해야 합니다.
+- **문서가 컨텍스트에 들어가지 않으면 세 앱 모두 검색 방식을 사용하거나 제안합니다.** 확인한 자료에는 신뢰할 만한 최대 문서 수가 없었습니다.
+- **AnythingLLM:** 첨부가 컨텍스트를 초과하면 임베딩을 제안합니다.
+- **LM Studio:** 매우 긴 문서는 자동으로 RAG를 사용합니다.
+- **Jan:** Auto 모드에서는 컨텍스트의 75% 미만일 때만 직접 넣고, 그 이상이면 임베딩합니다.
+- **요약은 더 어렵습니다:** 검색은 몇 개 구절만 가져오므로 장별로 요약하십시오.
+- **여러 사람이 같은 문서를 써야 하거나 더 세밀한 제어가 필요하면 서버 구성으로 옮기십시오.**
+- **팀 사용:** AnythingLLM의 다중 사용자와 권한 기능은 Docker 버전에 있습니다.
+- **맞춤 청킹:** LlamaIndex나 LangChain으로 구성합니다.
+- **여러 출처 통합 검색:** Qdrant나 pgvector 같은 공용 벡터 DB를 사용합니다.
+- **자체 소프트웨어용 API:** Docker의 AnythingLLM이나 Open WebUI를 운영합니다.
+- PDF와 스프레드시트를 색인하는 데스크톱 도구는 무엇입니까?
+- AnythingLLM은 PDF와 XLSX를, Jan은 PDF, XLSX, CSV를 읽습니다. LM Studio 문서에 나온 첨부 형식은 PDF, DOCX, TXT뿐입니다. 큰 표는 나뉘면서 값과 열 제목이 분리될 수 있으니 확인하십시오.
+- AnythingLLM은 PDF에 텍스트가 없으면 자동으로 OCR을 실행합니다. LM Studio와 Jan의 문서 파서에서는 OCR을 확인하지 못했으므로 OCRmyPDF 등으로 먼저 텍스트 레이어를 추가하십시오.
+- 예. 앱, 채팅 모델, 필요한 경우 임베딩 모델이나 OCR 언어 데이터를 내려받은 뒤에는 작동합니다. 다운로드, 업데이트 확인, 웹페이지 가져오기에는 연결이 필요합니다.
+- 로컬 모델과 로컬 임베더를 쓰면 처리는 내 PC에서 이루어집니다. 클라우드 모델이나 서비스를 연결하면 달라집니다. 사용 통계는 별개이므로 각 앱의 설정을 확인하십시오.
+- 민감한 의료·법률 문서에 사용할 수 있습니까?
+- 로컬 처리는 데이터에 접근하는 주체를 줄이지만, 그것만으로 개인정보 보호법, HIPAA, 비밀유지 의무를 충족하지는 않습니다. 디스크 암호화, 접근 통제, 보관 기간 규칙이 필요하고 조직에서는 개인정보 보호책임자의 승인이 필요합니다. 법률 자문이 아닙니다.
+- 확인한 자료에는 고정된 상한이 없었습니다. 메모리, 디스크, 임베딩 모델, 문서 길이에 따라 다릅니다. 나누어 추가하면서 검색 결과를 시험하십시오.
+- AnythingLLM은 문서를 어디에 저장합니까?
+- 공식 문서에 따르면 macOS는 ~/Library/Application Support/anythingllm-desktop/storage, Windows는 %APPDATA%\\anythingllm-desktop\\storage, Linux는 ~/.config/anythingllm-desktop/storage입니다.
+- AnythingLLM은 채팅에 출처를 표시합니다. Jan에는 반환하는 인용 수를 제한하는 설정이 있습니다. LM Studio의 문서 채팅 안내에는 인용 기능 설명이 없으므로 해당 구절을 인용하게 한 뒤 확인하십시오.
+- AnythingLLM에서는 가능하며 이후 문서를 다시 임베딩해야 합니다. Jan은 기본으로 설치하는 로컬 모델을 사용합니다. LM Studio의 문서 채팅 안내에는 선택 방법이 없습니다.
+- AnythingLLM(MIT)과 Jan(Apache 2.0)은 오픈 소스입니다. LM Studio는 독점 소프트웨어이며, 약관은 개인 및 사내 업무 사용을 허용하고 일부 기능은 유료일 수 있다고 안내합니다.
+- [AnythingLLM, PrivateGPT, Open WebUI 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): 서버형 RAG 도구.
+- [PDF 로컬 RAG 단계별 구축](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step): Ollama와 AnythingLLM 튜토리얼.
+- [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026): 검색 품질을 높일 때.
+- [LM Studio, Jan, GPT4All 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all): 문서 채팅 외의 비교.
+- [1,000개 이상의 PDF와 로컬 채팅](/ko/power-local-llm/chat-with-1000-pdfs-locally): 대규모 자료용.
+- [RAG 설명](/ko/prompt-engineering/rag-explained): 검색 증강의 원리.
+- [Power Local LLM 허브](/ko/power-local-llm): 전체 가이드.
+- [AnythingLLM 소스 코드의 지원 형식](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM 문서: 첨부와 임베딩](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM README(텔레메트리 포함)](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLM 저장 위치](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studio 문서: 문서와 채팅](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studio 개인정보 처리방침](https://lmstudio.ai/app-privacy)
+- [LM Studio 변경 기록](https://lmstudio.ai/changelog/lmstudio)
+- [Jan 소스 코드의 문서 설정](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Jan 개인정보 페이지](https://jan.ai/docs/desktop/privacy)
+- [Jan 릴리스](https://github.com/janhq/jan/releases)
+- 공식 문서와 소스 코드를 바탕으로 AnythingLLM, LM Studio, Jan의 내장 문서 채팅을 지원 형식, OCR, 개인정보, 라이선스로 비교합니다.
+- 워크스페이스, 내장 OCR, 다양한 형식을 지원하는 문서 채팅. MIT 라이선스.
+- PDF, DOCX, TXT를 채팅에 첨부하고 긴 문서는 RAG로 검색. 독점.
+- 검색 설정을 조절할 수 있는 문서 첨부 내장. Apache 2.0.
+
+## 2026-12-11 (vs HEAD)
+- Chat with PDFs and spreadsheets on your own computer: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. No Python needed.
+- AnythingLLM, LM Studio and Jan can all chat with your documents on your own computer. File types, OCR, telemetry and licenses compared.
+- **AnythingLLM, LM Studio and Jan are three desktop apps that let you add a PDF and ask questions about it without setting up a vector database or Python. AnythingLLM reads the most file types, including scanned PDFs through built-in OCR. LM Studio keeps it simple: attach a PDF, DOCX or TXT file to a
+- Which local AI app has built-in RAG for chatting with PDFs?
+- Pick AnythingLLM for the widest file support, scanned PDFs and reusable workspaces. Pick LM Studio for a quick question about a PDF, Word or text file. Pick Jan if you want an open-source app where you can adjust chunk size and the number of retrieved passages. All three process documents locally wh
+- AnythingLLM: MIT license, built-in OCR, workspaces that keep documents across chats
+- LM Studio: proprietary, attach PDF, DOCX or TXT directly to a chat
+- Jan: Apache 2.0, attachments built in, adjustable retrieval settings
+- Test every app with questions about your own documents and verify the cited passage
+- How This Comparison Was Made
+- **AnythingLLM** reads PDF, Office files, EPUB, text, web pages, audio and images, and runs OCR on PDFs that contain no text.
+- **LM Studio** needs very little setup: attach a PDF, DOCX or TXT file to a chat. Short documents go to the model in full, long ones are searched with RAG.
+- **Jan** has document attachments built in, reads PDF, Office files, CSV and HTML, and lets you change chunk size, overlap and Top-K.
+- **Privacy differs:** LM Studio states it has no telemetry, Jan asks before collecting analytics, AnythingLLM collects anonymous usage events that you can switch off.
+- **Local does not mean compliant:** processing files on your own computer helps, but it does not by itself satisfy GDPR, HIPAA or professional secrecy rules.
+- How Do AnythingLLM, LM Studio and Jan Compare in 2026?
+- The table summarizes what each project documents or ships in its source code. It is not a speed or accuracy benchmark.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD, more
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Latest upstream releases: AnythingLLM 1.21.0 on December 11, 2026; LM Studio 0.4.31 on December 9, 2026; Jan 0.8.8 on October 28, 2026.
+- **Choose by file type first, then by how often you reuse the same documents.**
+- One PDF and a quick question
+- A folder of documents you query again and again
+- Scanned PDFs or photos of pages
+- EPUB books, web pages or audio recordings
+- Spreadsheets in an app with opt-in analytics
+- You want to tune chunk size and Top-K inside a chat app
+- Your rules require open-source software
+- How This Comparison Was Made
+- **This is a desk comparison, not a hands-on test.** We read the official documentation, privacy pages and public source code of the three projects. We did not measure speed, memory use or answer accuracy, so this page gives no scores for them.
+- AnythingLLM: The Widest File Support
+- **AnythingLLM organizes documents into workspaces, so the same files stay available across conversations.** You can either attach a file to one thread (full text) or embed it into the workspace (RAG).
+- **Install:** desktop app for macOS, Windows and Linux from [anythingllm.com](https://anythingllm.com).
+- **File types:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, images, and audio or video files that are transcribed to text.
+- **Scanned PDFs:** if a PDF has no text, AnythingLLM runs OCR on it. The OCR language defaults to English.
+- **Embedding model:** the built-in default is all-MiniLM-L6-v2, which its model list labels as English. You can switch to other built-in models, including a multilingual one, or to Ollama, LM Studio, LocalAI or cloud providers. Switching means embedding your documents again.
+- **Retrieval:** by default 4 text snippets are passed to the model, with chunks of 1,000 characters.
+- **Usage data:** anonymous telemetry is on by default. Turn it off under Privacy in the app settings.
+- Create one workspace per project. An embedded document is available to every thread in that workspace, and in multi-user Docker setups to every user with access to it.
+- LM Studio: Attach a File and Ask
+- **In LM Studio you attach a document to a chat and ask.** According to the [LM Studio documentation](https://lmstudio.ai/docs/app/basics/rag), a file that fits into the model context is added in full; a very long one is searched with RAG.
+- **Install:** desktop app for macOS, Windows and Linux from [lmstudio.ai](https://lmstudio.ai).
+- **File types:** the documentation lists .pdf, .docx and .txt. Convert spreadsheets or e-books first.
+- **Scope:** attachments belong to the chat session where you added them.
+- **Asking well:** the documentation advises putting as much context as possible into your question, which helps retrieval find the right passage.
+- **Privacy:** the [privacy policy](https://lmstudio.ai/app-privacy) says the app has no telemetry and that local chats and documents are not transmitted. Update checks and model searches do contact the company servers.
+- **Cloud option:** LM Studio also offers paid cloud services. If you use them, your prompts and attached files are sent for processing.
+- The company also released LM Studio Bionic, a separate agent app. This section is about the LM Studio desktop app.
+- Jan: Open Source With Adjustable Retrieval
+- **Jan includes document attachments in the app; you do not need to install a separate extension.** Short files are added to the chat in full, longer ones are split into chunks and embedded locally.
+- **Install:** desktop app for macOS, Windows and Linux from [jan.ai](https://jan.ai).
+- **File types:** the document parser handles PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown and other text files.
+- **File size:** the default limit is 100 MB per document and can be raised to 200 MB.
+- **Retrieval settings:** defaults are chunks of 512 characters, 64 characters overlap and Top-K 3. All three can be changed.
+- **Embedding model:** if none is set, Jan installs all-MiniLM-L6-v2.
+- **Usage data:** according to Jan’s [privacy page](https://jan.ai/docs/desktop/privacy), nothing is collected until you agree.
+- If Jan misses facts in a long document, raise Top-K or the chunk size and ask again. More retrieved text needs a larger context window.
+- Which Questions Show Whether Document Chat Works?
+- **Run the same five questions in each app on a document you know well.** The answers tell you more than any general ranking.
+- What is the notice period in this contract?
+- Gives the number and the clause
+- Quote the sentence about termination.
+- Matches the file word for word
+- Which sections mention both A and B?
+- Does the document contradict itself on price?
+- Ask for something the file does not contain.
+- Says it is not in the document
+- How Do You Check the Citations?
+- **Treat a citation as a pointer to check, not as proof.** Retrieval can pick the wrong passage, and a local model can misread the right one.
+- **Open the passage:** AnythingLLM shows source citations with its answers. Open them and read the text.
+- **Search the original:** if an app names only a file, search that file for the quoted words.
+- **Watch for full-text mode:** when a short file is added in full, there may be no separate retrieved passage to inspect.
+- **High-stakes use:** have a person verify every legal, medical or financial statement against the source.
+- What Happens With Large Documents?
+- **All three switch to or offer retrieval when a document is too large for the model context.** None of the sources we read states a reliable maximum number of documents, so treat any such number with caution.
+- **AnythingLLM:** if an attachment would exceed the context window, the app offers to embed it instead.
+- **LM Studio:** very long documents are handled with RAG automatically.
+- **Jan:** in Auto mode, a file is inlined only if it stays below 75% of the model context; otherwise it is embedded.
+- **Summaries are harder:** retrieval returns a few passages, so "summarize the whole book" can miss most of it. Summarize chapter by chapter.
+- **Move to a server setup when several people need the same documents or you need control the desktop apps do not give.**
+- **Team access:** AnythingLLM multi-user support and permissions are available in the Docker version.
+- **Custom chunking:** for semantic or hierarchical chunking, build a pipeline with LlamaIndex or LangChain.
+- **One search across many sources:** use a shared vector database such as Qdrant or PostgreSQL with pgvector.
+- **An API for your own software:** run a server product such as AnythingLLM in Docker or Open WebUI.
+- Which desktop tool can index PDFs and spreadsheets for local AI?
+- AnythingLLM reads PDF and XLSX files, and Jan reads PDF, XLSX and CSV. LM Studio’s documentation lists only PDF, DOCX and TXT for chat attachments. Check results on large tables carefully, because splitting a table into chunks can separate values from their column headers.
+- Can these apps read scanned PDFs?
+- AnythingLLM runs OCR automatically when a PDF contains no text. We found no OCR step documented for LM Studio or in Jan’s document parser, so add a text layer first with a tool such as OCRmyPDF.
+- Yes, after you have downloaded the app, a chat model and, where needed, an embedding model or OCR language data. Model downloads, update checks and web page import need a connection.
+- Do my documents leave my computer?
+- With a local model and local embedder, document processing happens on your machine. It changes if you connect a cloud model, a cloud embedder or cloud services. Usage statistics are a separate matter: check each app’s privacy setting.
+- Can I use them for sensitive medical or legal records?
+- Local processing reduces who can see the data, but it does not make your use compliant with GDPR, HIPAA or professional secrecy duties. You still need disk encryption, access control, a retention rule and, for organizations, approval from your data protection officer. This is not legal advice.
+- How many documents can I load?
+- We did not find a fixed maximum in the sources we read. The practical limit depends on your memory, disk space, embedding model and document length. Add files in batches and test retrieval as you go.
+- Where does AnythingLLM store my documents?
+- The desktop app uses ~/Library/Application Support/anythingllm-desktop/storage on macOS, %APPDATA%\\anythingllm-desktop\\storage on Windows and ~/.config/anythingllm-desktop/storage on Linux, according to its documentation.
+- Do the answers cite their sources?
+- AnythingLLM shows source citations in the chat. Jan’s retrieval setting limits how many citations are returned. LM Studio’s document chat page does not describe a citation feature, so ask the model to quote the passage and check it.
+- Can I change the embedding model?
+- In AnythingLLM yes, in the settings, followed by re-embedding your documents. Jan uses a local embedding model that it installs by default. LM Studio’s document chat page does not describe a way to choose one.
+- AnythingLLM (MIT) and Jan (Apache 2.0) are open source. LM Studio is proprietary; its terms permit personal and internal business use and say some features may be paid.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): server-style RAG tools compared.
+- [Local RAG on your PDFs, step by step](/power-local-llm/local-rag-on-your-pdfs-step-by-step): the Ollama and AnythingLLM tutorial.
+- [Best embedding models for local RAG](/power-local-llm/best-embedding-models-local-rag-2026): when retrieval quality matters.
+- [LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all): the apps beyond document chat.
+- [Chat with 1,000+ PDFs locally](/power-local-llm/chat-with-1000-pdfs-locally): for large libraries.
+- [RAG explained](/prompt-engineering/rag-explained): how retrieval works.
+- [Power Local LLM hub](/power-local-llm): all guides.
+- [file types in the AnythingLLM source code](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM documentation on attaching and embedding documents](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM README, including telemetry](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLM storage locations](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studio documentation on chatting with documents](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studio privacy policy](https://lmstudio.ai/app-privacy)
+- [LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)
+- [Jan document settings in the source code](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Jan privacy page](https://jan.ai/docs/desktop/privacy)
+- [Jan releases](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio and Jan compared on built-in document chat: file types, OCR, privacy and licenses, based on official documentation and source code.
+- Local AI desktop apps with built-in RAG
+- Document chat with workspaces, built-in OCR and a wide range of file types. MIT license.
+- Attach PDF, DOCX or TXT files to a chat; long documents are searched with RAG. Proprietary.
+- Built-in document attachments with adjustable retrieval settings. Apache 2.0.
+- PDFs lokal chatten 2026: Integriertes RAG, keine Vektor-DB
+- Mit PDFs und Tabellen auf dem eigenen Rechner chatten: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz.
+- AnythingLLM, LM Studio und Jan chatten mit Ihren Dokumenten auf dem eigenen Rechner. Dateiformate, OCR, Telemetrie und Lizenzen im Vergleich.
+- **AnythingLLM, LM Studio und Jan sind drei Desktop-Apps, in denen Sie eine PDF hinzufügen und Fragen dazu stellen, ohne eine Vektordatenbank oder Python einzurichten. AnythingLLM liest von den dreien die meisten Dokumentarten, dank integrierter OCR auch gescannte PDFs. LM Studio hält es einfach: PDF
+- Welche lokale KI-App hat integriertes RAG zum Chatten mit PDFs?
+- Wählen Sie AnythingLLM für die breiteste Formatunterstützung, gescannte PDFs und wiederverwendbare Arbeitsbereiche. Wählen Sie LM Studio für eine schnelle Frage zu einer PDF-, Word- oder Textdatei. Wählen Sie Jan, wenn Sie eine Open-Source-App wollen, in der sich Chunk-Größe und Zahl der abgerufenen
+- AnythingLLM: MIT-Lizenz, integrierte OCR, Arbeitsbereiche behalten Dokumente über Chats hinweg
+- LM Studio: proprietär, PDF, DOCX oder TXT direkt an den Chat anhängen
+- Jan: Apache 2.0, Anhänge eingebaut, Abruf-Einstellungen anpassbar
+- Testen Sie jede App mit Fragen zu eigenen Dokumenten und prüfen Sie die zitierte Stelle
+- So entstand der Vergleich
+- Wann integriertes RAG nicht reicht
+- **AnythingLLM** liest PDF, Office-Dateien, EPUB, Text, Webseiten, Audio und Bilder und führt bei PDFs ohne Text eine OCR aus.
+- **LM Studio** braucht sehr wenig Einrichtung: PDF, DOCX oder TXT an den Chat anhängen. Kurze Dokumente gehen vollständig an das Modell, lange werden per RAG durchsucht.
+- **Jan** hat Dokumentanhänge eingebaut, liest PDF, Office-Dateien, CSV und HTML und lässt Chunk-Größe, Überlappung und Top-K ändern.
+- **Beim Datenschutz gibt es Unterschiede:** LM Studio gibt an, keine Telemetrie zu haben, Jan fragt vor der Erfassung, AnythingLLM sammelt anonyme Nutzungsereignisse, die sich abschalten lassen.
+- **Lokal heißt nicht automatisch DSGVO-konform:** Die Verarbeitung auf dem eigenen Rechner hilft, erfüllt aber allein weder die DSGVO noch Berufsgeheimnispflichten.
+- Wie unterscheiden sich AnythingLLM, LM Studio und Jan 2026?
+- Die Tabelle fasst zusammen, was die Projekte dokumentieren oder im Quellcode ausliefern. Sie ist kein Benchmark für Tempo oder Genauigkeit.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD u. a.
+- Keine Telemetrie (Anbieter)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Analyse nur mit Zustimmung
+- Letzte Veröffentlichungen: AnythingLLM 1.21.0 am 11. Dezember 2026; LM Studio 0.4.31 am 9. Dezember 2026; Jan 0.8.8 am 28. Oktober 2026.
+- **Entscheiden Sie zuerst nach Dateiformat, dann danach, wie oft Sie dieselben Dokumente nutzen.**
+- Eine PDF und eine kurze Frage
+- Ein Ordner, den Sie immer wieder befragen
+- Gescannte PDFs oder fotografierte Seiten
+- EPUB-Bücher, Webseiten oder Tonaufnahmen
+- Tabellen in einer App mit Opt-in-Analyse
+- Chunk-Größe und Top-K in einer Chat-App einstellen
+- Ihre Vorgaben verlangen Open Source
+- So entstand dieser Vergleich
+- **Dies ist ein Vergleich nach Aktenlage, kein Praxistest.** Wir haben die offizielle Dokumentation, die Datenschutzseiten und den öffentlichen Quellcode der drei Projekte gelesen. Tempo, Speicherbedarf und Antwortgenauigkeit haben wir nicht gemessen, deshalb vergibt diese Seite dafür keine Noten.
+- AnythingLLM: Die breiteste Formatunterstützung
+- **AnythingLLM ordnet Dokumente in Arbeitsbereiche, sodass dieselben Dateien in mehreren Unterhaltungen verfügbar bleiben.** Sie können eine Datei an einen Thread anhängen (Volltext) oder in den Arbeitsbereich einbetten (RAG).
+- **Installation:** Desktop-App für macOS, Windows und Linux von [anythingllm.com](https://anythingllm.com).
+- **Dateiformate:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, Bilder sowie Audio- und Videodateien, die transkribiert werden.
+- **Gescannte PDFs:** Enthält eine PDF keinen Text, führt AnythingLLM eine OCR aus. Voreingestellte OCR-Sprache ist Englisch; bei deutschen Scans das Ergebnis prüfen.
+- **Embedding-Modell:** Standard ist das eingebaute all-MiniLM-L6-v2, in der Modellliste als englisch gekennzeichnet. Für deutsche Texte können Sie auf ein mehrsprachiges Modell wechseln, auch Ollama, LM Studio, LocalAI oder Cloud-Anbieter sind möglich. Danach müssen die Dokumente neu eingebettet werd
+- **Abruf:** Standardmäßig erhält das Modell 4 Textausschnitte, die Chunks sind 1.000 Zeichen lang.
+- **Nutzungsdaten:** Anonyme Telemetrie ist voreingestellt aktiv und lässt sich in den Einstellungen unter Privacy abschalten.
+- Legen Sie pro Projekt einen Arbeitsbereich an. Ein eingebettetes Dokument ist in jedem Thread des Bereichs verfügbar, im Mehrbenutzerbetrieb mit Docker auch für alle Berechtigten.
+- LM Studio: Datei anhängen und fragen
+- **In LM Studio hängen Sie ein Dokument an den Chat an und fragen.** Laut [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/basics/rag) wird eine Datei, die in den Kontext passt, vollständig übergeben; eine sehr lange wird per RAG durchsucht.
+- **Installation:** Desktop-App für macOS, Windows und Linux von [lmstudio.ai](https://lmstudio.ai).
+- **Dateiformate:** Die Dokumentation nennt .pdf, .docx und .txt. Tabellen und E-Books vorher umwandeln.
+- **Geltungsbereich:** Anhänge gehören zu der Chat-Sitzung, in der Sie sie hinzugefügt haben.
+- **Gut fragen:** Die Dokumentation rät, möglichst viel Kontext in die Frage zu packen, damit der Abruf die richtige Stelle findet.
+- **Datenschutz:** Laut [Datenschutzerklärung](https://lmstudio.ai/app-privacy) hat die App keine Telemetrie, lokale Chats und Dokumente werden nicht übertragen. Update-Prüfung und Modellsuche kontaktieren die Server des Anbieters.
+- **Cloud-Option:** LM Studio bietet auch kostenpflichtige Cloud-Dienste an. Wenn Sie diese nutzen, werden Eingaben und angehängte Dateien zur Verarbeitung übertragen.
+- Der Anbieter hat außerdem LM Studio Bionic veröffentlicht, eine separate Agenten-App. Dieser Abschnitt behandelt die Desktop-App LM Studio.
+- Jan: Open Source mit einstellbarem Abruf
+- **Jan bringt Dokumentanhänge in der App mit; eine separate Erweiterung müssen Sie nicht installieren.** Kurze Dateien gehen vollständig in den Chat, längere werden zerlegt und lokal eingebettet.
+- **Installation:** Desktop-App für macOS, Windows und Linux von [jan.ai](https://jan.ai).
+- **Dateiformate:** Der Dokument-Parser verarbeitet PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown und weitere Textdateien.
+- **Dateigröße:** Standardlimit 100 MB je Dokument, erhöhbar auf 200 MB.
+- **Abruf-Einstellungen:** Voreingestellt sind 512 Zeichen je Chunk, 64 Zeichen Überlappung und Top-K 3. Alle drei Werte sind änderbar.
+- **Embedding-Modell:** Ist keines gewählt, installiert Jan all-MiniLM-L6-v2.
+- **Nutzungsdaten:** Laut Jans [Datenschutzseite](https://jan.ai/docs/desktop/privacy) wird nichts erfasst, bevor Sie zustimmen.
+- Übersieht Jan Fakten in einem langen Dokument, erhöhen Sie Top-K oder die Chunk-Größe. Mehr abgerufener Text braucht ein größeres Kontextfenster.
+- Welche Fragen zeigen, ob der Dokumenten-Chat funktioniert?
+- **Stellen Sie in jeder App dieselben fünf Fragen zu einem Dokument, das Sie gut kennen.** Das sagt mehr aus als jede allgemeine Rangliste.
+- Wie lang ist die Kündigungsfrist?
+- Zitiere den Satz zur Kündigung.
+- Stimmt wörtlich mit der Datei überein
+- Welche Abschnitte nennen A und B?
+- Widerspricht sich das Dokument beim Preis?
+- Fragen Sie nach etwas, das nicht darin steht.
+- Sagt, dass es nicht im Dokument steht
+- Wie prüfen Sie die Zitate?
+- **Ein Zitat ist ein Hinweis zum Nachprüfen, kein Beweis.** Der Abruf kann die falsche Stelle wählen, und ein lokales Modell kann die richtige falsch lesen.
+- **Stelle öffnen:** AnythingLLM zeigt Quellenangaben zu den Antworten. Öffnen und nachlesen.
+- **Im Original suchen:** Nennt eine App nur die Datei, suchen Sie darin nach den zitierten Wörtern.
+- **Volltextmodus beachten:** Wird eine kurze Datei vollständig übergeben, gibt es unter Umständen keine einzelne abgerufene Stelle.
+- **Bei wichtigen Entscheidungen:** Jede rechtliche, medizinische oder finanzielle Aussage von einem Menschen an der Quelle prüfen lassen.
+- Was passiert bei großen Dokumenten?
+- **Alle drei nutzen Abruf oder bieten ihn an, wenn ein Dokument nicht in den Kontext passt.** Keine der gelesenen Quellen nennt eine verlässliche Höchstzahl an Dokumenten.
+- **AnythingLLM:** Würde ein Anhang das Kontextfenster sprengen, bietet die App an, ihn einzubetten.
+- **LM Studio:** Sehr lange Dokumente werden automatisch per RAG verarbeitet.
+- **Jan:** Im Auto-Modus wird eine Datei nur direkt eingefügt, wenn sie unter 75 % des Modellkontexts bleibt, sonst wird sie eingebettet.
+- **Zusammenfassungen sind schwieriger:** Der Abruf liefert nur einige Passagen. Fassen Sie lange Bücher kapitelweise zusammen.
+- Wann reicht integriertes RAG nicht mehr?
+- **Wechseln Sie auf eine Serverlösung, wenn mehrere Personen dieselben Dokumente brauchen oder Ihnen die Kontrolle der Desktop-Apps nicht reicht.**
+- **Teamzugriff:** Mehrbenutzerbetrieb und Berechtigungen gibt es bei AnythingLLM in der Docker-Version.
+- **Eigenes Chunking:** Für semantisches oder hierarchisches Chunking eine Pipeline mit LlamaIndex oder LangChain bauen.
+- **Eine Suche über viele Quellen:** Eine gemeinsame Vektordatenbank wie Qdrant oder PostgreSQL mit pgvector nutzen.
+- **API für eigene Software:** Ein Serverprodukt wie AnythingLLM in Docker oder Open WebUI betreiben.
+- Welches Desktop-Tool indexiert PDFs und Tabellen für lokale KI?
+- AnythingLLM liest PDF und XLSX, Jan liest PDF, XLSX und CSV. Die Dokumentation von LM Studio nennt für Chat-Anhänge nur PDF, DOCX und TXT. Prüfen Sie Ergebnisse aus großen Tabellen genau, denn beim Zerlegen können Werte von ihren Spaltenüberschriften getrennt werden.
+- Können diese Apps gescannte PDFs lesen?
+- AnythingLLM führt automatisch eine OCR aus, wenn eine PDF keinen Text enthält. Für LM Studio und im Dokument-Parser von Jan haben wir keine OCR gefunden. Ergänzen Sie dort vorher eine Textebene, etwa mit OCRmyPDF.
+- Ja, nachdem App, Chat-Modell und gegebenenfalls Embedding-Modell oder OCR-Sprachdaten heruntergeladen sind. Modell-Downloads, Update-Prüfungen und der Import von Webseiten brauchen eine Verbindung.
+- Verlassen meine Dokumente den Rechner?
+- Mit lokalem Modell und lokalem Embedder werden die Dokumente auf Ihrem Gerät verarbeitet. Das ändert sich, wenn Sie ein Cloud-Modell, einen Cloud-Embedder oder Cloud-Dienste verbinden. Nutzungsstatistiken sind ein eigenes Thema: Prüfen Sie die Datenschutzeinstellung jeder App.
+- Kann ich damit sensible Medizin- oder Rechtsunterlagen verarbeiten?
+- Lokale Verarbeitung verringert den Kreis derer, die Zugriff haben, macht Ihre Nutzung aber nicht automatisch konform mit DSGVO, HIPAA oder Berufsgeheimnispflichten. Sie brauchen weiterhin Festplattenverschlüsselung, Zugriffskontrolle, Löschregeln und in Organisationen die Freigabe durch den Datensch
+- Wie viele Dokumente kann ich laden?
+- In den gelesenen Quellen haben wir keine feste Obergrenze gefunden. Praktisch begrenzen Arbeitsspeicher, Plattenplatz, Embedding-Modell und Dokumentlänge. Fügen Sie Dateien schrittweise hinzu und testen Sie den Abruf.
+- Wo speichert AnythingLLM meine Dokumente?
+- Laut Dokumentation nutzt die Desktop-App ~/Library/Application Support/anythingllm-desktop/storage unter macOS, %APPDATA%\\anythingllm-desktop\\storage unter Windows und ~/.config/anythingllm-desktop/storage unter Linux.
+- Nennen die Antworten ihre Quellen?
+- AnythingLLM zeigt Quellenangaben im Chat. Bei Jan begrenzt eine Abruf-Einstellung die Zahl der zurückgegebenen Zitate. Die Seite von LM Studio zum Dokumenten-Chat beschreibt keine Zitierfunktion; lassen Sie das Modell die Stelle zitieren und prüfen Sie sie.
+- Kann ich das Embedding-Modell wechseln?
+- In AnythingLLM ja, in den Einstellungen, danach müssen die Dokumente neu eingebettet werden. Jan nutzt ein lokales Embedding-Modell, das es standardmäßig installiert. Die LM-Studio-Seite zum Dokumenten-Chat beschreibt keine Auswahl.
+- AnythingLLM (MIT) und Jan (Apache 2.0) sind Open Source. LM Studio ist proprietär; die Bedingungen erlauben private und interne geschäftliche Nutzung und weisen darauf hin, dass einzelne Funktionen kostenpflichtig sein können.
+- Ja, sobald Sie personenbezogene Daten verarbeiten und die Nutzung nicht rein privat ist. Lokale Verarbeitung kann eine Auftragsverarbeitung durch Cloud-Anbieter vermeiden, ersetzt aber weder Rechtsgrundlage noch technische und organisatorische Maßnahmen, Löschkonzept oder Betroffenenrechte. Lassen S
+- Eignet sich AnythingLLM für den Mittelstand?
+- Für einzelne Arbeitsplätze reicht die Desktop-App; für gemeinsame Nutzung gibt es Mehrbenutzerbetrieb in der Docker-Version. Ob das Ihren Sicherheitsvorgaben, etwa nach BSI IT-Grundschutz, genügt, hängt von Ihrem Betrieb und Ihrer Konfiguration ab und muss intern geprüft werden.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): serverartige RAG-Tools im Vergleich.
+- [Lokales RAG für Ihre PDFs Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step): Anleitung mit Ollama und AnythingLLM.
+- [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026): wenn die Trefferqualität zählt.
+- [LM Studio vs Jan vs GPT4All](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all): die Apps jenseits des Dokumenten-Chats.
+- [Mit 1.000+ PDFs lokal chatten](/de/power-local-llm/chat-with-1000-pdfs-locally): für große Bibliotheken.
+- [RAG erklärt](/de/prompt-engineering/rag-explained): wie Abruf funktioniert.
+- [Power Local LLM Hub](/de/power-local-llm): alle Anleitungen.
+- [Dateiformate im Quellcode von AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM-Dokumentation zum Anhängen und Einbetten](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM-README inklusive Telemetrie](https://github.com/Mintplex-Labs/anything-llm)
+- [Speicherorte von AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM-Studio-Dokumentation zum Chat mit Dokumenten](https://lmstudio.ai/docs/app/basics/rag)
+- [Datenschutzerklärung von LM Studio](https://lmstudio.ai/app-privacy)
+- [Änderungsprotokoll von LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Dokument-Einstellungen im Quellcode von Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Datenschutzseite von Jan](https://jan.ai/docs/desktop/privacy)
+- [Jan-Releases](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio und Jan im Vergleich beim integrierten Dokumenten-Chat: Dateiformate, OCR, Datenschutz und Lizenzen, laut Dokumentation und Quellcode.
+- Lokale KI-Desktop-Apps mit integriertem RAG
+- Dokumenten-Chat mit Arbeitsbereichen, integrierter OCR und vielen Dateiformaten. MIT-Lizenz.
+- PDF, DOCX oder TXT an den Chat anhängen; lange Dokumente werden per RAG durchsucht. Proprietär.
+- Eingebaute Dokumentanhänge mit einstellbarem Abruf. Apache 2.0.
+- Discutez avec vos PDF et tableurs sur votre ordinateur : AnythingLLM, LM Studio et Jan comparés sur les formats, l’OCR, la confidentialité et les licences.
+- AnythingLLM, LM Studio et Jan discutent avec vos documents sur votre ordinateur. Formats, OCR, télémétrie et licences comparés.
+- **AnythingLLM, LM Studio et Jan sont trois applications de bureau qui permettent d’ajouter un PDF et de poser des questions sans configurer de base vectorielle ni Python. AnythingLLM lit le plus de formats, y compris les PDF scannés grâce à son OCR intégré. LM Studio reste simple : joignez un fichie
+- Quelle application IA locale intègre le RAG pour discuter avec des PDF ?
+- Choisissez AnythingLLM pour la plus large prise en charge des formats, les PDF scannés et des espaces de travail réutilisables. Choisissez LM Studio pour une question rapide sur un fichier PDF, Word ou texte. Choisissez Jan si vous voulez une application open source où régler la taille des fragments
+- AnythingLLM : licence MIT, OCR intégré, espaces de travail qui conservent les documents
+- LM Studio : propriétaire, PDF, DOCX ou TXT joints directement à la conversation
+- Jan : Apache 2.0, pièces jointes intégrées, réglages de récupération modifiables
+- Testez chaque application sur vos propres documents et vérifiez le passage cité
+- Quand passer à plus grand
+- **AnythingLLM** lit PDF, fichiers bureautiques, EPUB, texte, pages web, audio et images, et lance un OCR sur les PDF sans texte.
+- **LM Studio** demande très peu de réglages : joignez un PDF, DOCX ou TXT. Les documents courts sont transmis en entier, les longs sont explorés par RAG.
+- **Jan** intègre les pièces jointes, lit PDF, fichiers bureautiques, CSV et HTML, et permet de modifier taille des fragments, chevauchement et Top-K.
+- **La confidentialité diffère :** LM Studio déclare n’avoir aucune télémétrie, Jan demande votre accord avant toute analyse, AnythingLLM collecte des événements anonymes désactivables.
+- **Local ne veut pas dire conforme :** traiter les fichiers sur votre ordinateur aide, mais ne suffit pas à respecter le RGPD ni le secret professionnel.
+- Comment se comparent AnythingLLM, LM Studio et Jan en 2026 ?
+- Le tableau résume ce que chaque projet documente ou livre dans son code source. Ce n’est pas un test de vitesse ni de précision.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD, etc.
+- Pas de télémétrie (éditeur)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Dernières versions : AnythingLLM 1.21.0 le 11 décembre 2026 ; LM Studio 0.4.31 le 9 décembre 2026 ; Jan 0.8.8 le 28 octobre 2026.
+- **Choisissez d’abord selon le format des fichiers, puis selon la fréquence de réutilisation.**
+- Un PDF et une question rapide
+- Un dossier interrogé régulièrement
+- PDF scannés ou pages photographiées
+- Livres EPUB, pages web ou enregistrements
+- Tableurs dans une appli à analyse sur accord
+- Régler fragments et Top-K dans une appli de chat
+- L’open source est obligatoire
+- Comment cette comparaison a été réalisée
+- **Il s’agit d’une comparaison sur documents, pas d’un essai pratique.** Nous avons lu la documentation officielle, les pages de confidentialité et le code source public des trois projets. Nous n’avons mesuré ni la vitesse, ni la mémoire, ni la précision : cette page ne donne donc aucune note sur ces
+- AnythingLLM : le plus large choix de formats
+- **AnythingLLM range les documents dans des espaces de travail, disponibles d’une conversation à l’autre.** Vous pouvez joindre un fichier à un fil (texte intégral) ou l’intégrer à l’espace (RAG).
+- **Installation :** application pour macOS, Windows et Linux sur [anythingllm.com](https://anythingllm.com).
+- **Formats :** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, images, ainsi que fichiers audio et vidéo transcrits.
+- **PDF scannés :** si un PDF ne contient pas de texte, AnythingLLM lance un OCR. La langue par défaut est l’anglais ; vérifiez le résultat sur un document français.
+- **Modèle d’embedding :** par défaut all-MiniLM-L6-v2, indiqué comme anglais dans la liste des modèles. Vous pouvez choisir un modèle multilingue, Ollama, LM Studio, LocalAI ou un service cloud, puis réintégrer vos documents.
+- **Récupération :** 4 extraits par défaut, avec des fragments de 1 000 caractères.
+- **Données d’usage :** la télémétrie anonyme est activée par défaut et se désactive dans les réglages, rubrique Privacy.
+- Créez un espace de travail par projet. Un document intégré est accessible dans tous les fils de cet espace et, en mode multi-utilisateur avec Docker, à toutes les personnes autorisées.
+- LM Studio : joindre un fichier et demander
+- **Dans LM Studio, vous joignez un document à la conversation puis posez votre question.** Selon la [documentation de LM Studio](https://lmstudio.ai/docs/app/basics/rag), un fichier qui tient dans le contexte est ajouté en entier ; un très long fichier est traité par RAG.
+- **Installation :** application pour macOS, Windows et Linux sur [lmstudio.ai](https://lmstudio.ai).
+- **Formats :** la documentation cite .pdf, .docx et .txt. Convertissez d’abord tableurs et livres numériques.
+- **Portée :** les pièces jointes appartiennent à la session où vous les avez ajoutées.
+- **Bien interroger :** la documentation conseille de donner le plus de contexte possible dans la question.
+- **Confidentialité :** la [politique de confidentialité](https://lmstudio.ai/app-privacy) indique qu’il n’y a pas de télémétrie et que les conversations et documents locaux ne sont pas transmis. La recherche de mises à jour et de modèles contacte toutefois les serveurs de l’éditeur.
+- **Option cloud :** LM Studio propose aussi des services cloud payants. Si vous les utilisez, vos requêtes et fichiers joints sont envoyés pour traitement.
+- L’éditeur a aussi publié LM Studio Bionic, une application d’agent distincte. Cette section concerne l’application de bureau LM Studio.
+- Jan : open source et récupération réglable
+- **Jan intègre les pièces jointes dans l’application ; aucune extension séparée n’est à installer.** Les fichiers courts sont ajoutés en entier, les plus longs sont découpés et indexés localement.
+- **Installation :** application pour macOS, Windows et Linux sur [jan.ai](https://jan.ai).
+- **Formats :** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown et autres fichiers texte.
+- **Taille :** 100 MB par document par défaut, jusqu’à 200 MB.
+- **Récupération :** par défaut des fragments de 512 caractères, 64 de chevauchement et Top-K 3, tous modifiables.
+- **Modèle d’embedding :** si aucun n’est défini, Jan installe all-MiniLM-L6-v2.
+- **Données d’usage :** selon la [page de confidentialité](https://jan.ai/docs/desktop/privacy) de Jan, rien n’est collecté sans votre accord.
+- Si Jan manque des informations dans un long document, augmentez Top-K ou la taille des fragments. Plus de texte récupéré exige une fenêtre de contexte plus grande.
+- Quelles questions montrent que la discussion avec documents fonctionne ?
+- **Posez les cinq mêmes questions dans chaque application sur un document que vous connaissez bien.**
+- Quel est le préavis de ce contrat ?
+- Donne le chiffre et la clause
+- Cite la phrase sur la résiliation.
+- Reprend le fichier mot pour mot
+- Quelles sections mentionnent A et B ?
+- Le document se contredit-il sur le prix ?
+- Demandez une information absente du fichier.
+- Indique qu’elle n’y figure pas
+- Comment vérifier les citations ?
+- **Une citation est une piste à vérifier, pas une preuve.** La récupération peut choisir le mauvais passage, et un modèle local peut mal lire le bon.
+- **Ouvrir le passage :** AnythingLLM affiche les sources de ses réponses. Ouvrez-les et lisez.
+- **Chercher dans l’original :** si une application ne nomme que le fichier, cherchez-y les mots cités.
+- **Mode texte intégral :** quand un fichier court est ajouté en entier, il n’y a pas forcément de passage récupéré à examiner.
+- **Enjeux élevés :** faites vérifier par une personne toute affirmation juridique, médicale ou financière.
+- Que se passe-t-il avec les gros documents ?
+- **Les trois utilisent ou proposent la récupération quand un document dépasse le contexte du modèle.** Aucune des sources consultées n’indique un nombre maximal fiable de documents.
+- **AnythingLLM :** si une pièce jointe dépasse le contexte, l’application propose de l’intégrer.
+- **LM Studio :** les très longs documents passent automatiquement par le RAG.
+- **Jan :** en mode Auto, un fichier n’est inséré directement que sous 75 % du contexte ; sinon il est indexé.
+- **Les résumés sont plus difficiles :** la récupération ne renvoie que quelques passages. Résumez chapitre par chapitre.
+- Quand le RAG intégré ne suffit-il plus ?
+- **Passez à un serveur quand plusieurs personnes partagent les mêmes documents ou quand il vous faut plus de contrôle.**
+- **Travail en équipe :** chez AnythingLLM, le multi-utilisateur et les permissions sont dans la version Docker.
+- **Découpage sur mesure :** construisez un pipeline avec LlamaIndex ou LangChain.
+- **Recherche sur plusieurs sources :** utilisez une base vectorielle commune comme Qdrant ou PostgreSQL avec pgvector.
+- **API pour vos logiciels :** exécutez AnythingLLM sous Docker ou Open WebUI.
+- Quel outil de bureau indexe PDF et tableurs pour une IA locale ?
+- AnythingLLM lit les PDF et XLSX, Jan les PDF, XLSX et CSV. La documentation de LM Studio ne cite que PDF, DOCX et TXT pour les pièces jointes. Vérifiez bien les réponses sur de grands tableaux, car le découpage peut séparer les valeurs de leurs en-têtes.
+- Ces applications lisent-elles les PDF scannés ?
+- AnythingLLM lance automatiquement un OCR quand un PDF ne contient pas de texte. Nous n’avons trouvé aucun OCR pour LM Studio ni dans l’analyseur de documents de Jan : ajoutez d’abord une couche de texte, par exemple avec OCRmyPDF.
+- Le RAG intégré fonctionne-t-il hors ligne ?
+- Oui, une fois téléchargés l’application, un modèle de chat et, si nécessaire, un modèle d’embedding ou les données OCR. Les téléchargements, les mises à jour et l’import de pages web nécessitent une connexion.
+- Mes documents quittent-ils mon ordinateur ?
+- Avec un modèle et un embedder locaux, le traitement se fait sur votre machine. Ce n’est plus le cas si vous connectez un modèle ou un service cloud. Les statistiques d’usage sont une question distincte : vérifiez les réglages de chaque application.
+- Puis-je les utiliser pour des dossiers médicaux ou juridiques sensibles ?
+- Le traitement local réduit le nombre d’acteurs ayant accès aux données, mais ne rend pas votre usage conforme au RGPD, à HIPAA ou au secret professionnel. Il faut aussi chiffrer le disque, contrôler les accès, fixer une durée de conservation et, en entreprise, obtenir l’accord du délégué à la protec
+- Combien de documents puis-je charger ?
+- Nous n’avons trouvé aucun maximum fixe dans les sources consultées. La limite dépend de la mémoire, du disque, du modèle d’embedding et de la longueur des documents. Ajoutez les fichiers par lots et testez.
+- Où AnythingLLM stocke-t-il mes documents ?
+- Selon sa documentation, dans ~/Library/Application Support/anythingllm-desktop/storage sur macOS, %APPDATA%\\anythingllm-desktop\\storage sur Windows et ~/.config/anythingllm-desktop/storage sur Linux.
+- Les réponses citent-elles leurs sources ?
+- AnythingLLM affiche les sources dans la conversation. Chez Jan, un réglage limite le nombre de citations renvoyées. La page de LM Studio sur les documents ne décrit pas de fonction de citation : demandez au modèle de citer le passage, puis vérifiez.
+- Puis-je changer de modèle d’embedding ?
+- Oui dans AnythingLLM, puis il faut réintégrer les documents. Jan utilise un modèle d’embedding local installé par défaut. La page de LM Studio sur les documents ne décrit pas ce choix.
+- Ces applications sont-elles gratuites ?
+- AnythingLLM (MIT) et Jan (Apache 2.0) sont open source. LM Studio est propriétaire ; ses conditions autorisent l’usage personnel et professionnel interne et précisent que certaines fonctions peuvent être payantes.
+- [AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) : les outils RAG côté serveur.
+- [RAG local sur vos PDF, pas à pas](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) : le tutoriel Ollama et AnythingLLM.
+- [Modèles d’embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026) : pour améliorer la récupération.
+- [LM Studio, Jan et GPT4All](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) : les applications au-delà des documents.
+- [Discuter avec plus de 1 000 PDF](/fr/power-local-llm/chat-with-1000-pdfs-locally) : pour les grandes bibliothèques.
+- [Le RAG expliqué](/fr/prompt-engineering/rag-explained) : comment fonctionne la récupération.
+- [Hub Power Local LLM](/fr/power-local-llm) : tous les guides.
+- [formats dans le code source d’AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [documentation AnythingLLM sur les pièces jointes et l’intégration](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [README d’AnythingLLM, télémétrie comprise](https://github.com/Mintplex-Labs/anything-llm)
+- [emplacements de stockage d’AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [documentation LM Studio sur les documents](https://lmstudio.ai/docs/app/basics/rag)
+- [politique de confidentialité de LM Studio](https://lmstudio.ai/app-privacy)
+- [journal des modifications de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [réglages documents dans le code source de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [page de confidentialité de Jan](https://jan.ai/docs/desktop/privacy)
+- [versions de Jan](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio et Jan comparés sur la discussion avec documents : formats, OCR, confidentialité et licences, d’après la documentation et le code source.
+- Applications IA locales de bureau avec RAG intégré
+- Discussion avec documents, espaces de travail, OCR intégré et nombreux formats. Licence MIT.
+- Joindre PDF, DOCX ou TXT ; les longs documents passent par le RAG. Propriétaire.
+- Pièces jointes intégrées avec récupération réglable. Apache 2.0.
+- RAG内蔵アプリ2026：AnythingLLM・Jan・LM Studio比較
+- 無料で始めるローカルRAG。AnythingLLMデスクトップ版、Jan、LM Studioを対応ファイル形式・OCR・プライバシー・ライセンスで比較。Python不要です。
+- AnythingLLM、Jan、LM StudioはPC上で文書とチャットできます。対応形式、OCR、利用データ、ライセンスを比較します。
+- **AnythingLLM、LM Studio、Janは、ベクトルDBやPythonを準備せずに、PDFを追加して質問できるデスクトップアプリです。AnythingLLMは対応形式が最も広く、内蔵OCRでスキャンPDFも読めます。LM Studioは手軽で、PDF・DOCX・TXTをチャットに添付するだけです。JanはオープンソースのApache 2.0で、表計算やプレゼン資料も読めます。アプリとモデルをダウンロードした後は、3つとも文書を手元のPCで処理できます。**
+- PDFとチャットできるRAG内蔵のローカルAIアプリはどれですか？
+- 対応形式の広さ、スキャンPDF、繰り返し使えるワークスペースが必要ならAnythingLLM。PDFやWord、テキストについてすぐ質問したいならLM Studio。チャンクサイズや取得件数を調整できるオープンソースアプリがよければJanです。ローカルモデルを使う場合、3つとも文書はローカルで処理されます。
+- AnythingLLM：MITライセンス、OCR内蔵、文書を保持するワークスペース
+- LM Studio：プロプライエタリ。PDF・DOCX・TXTをチャットに直接添付
+- Jan：Apache 2.0、添付機能を内蔵、検索設定を変更可能
+- **AnythingLLM**はPDF、Officeファイル、EPUB、テキスト、Webページ、音声、画像に対応し、文字情報のないPDFにはOCRをかけます。
+- **LM Studio**は準備がほとんど要りません。短い文書は全文がモデルに渡り、長い文書はRAGで検索されます。
+- **Jan**は文書添付を内蔵し、PDF、Office、CSV、HTMLを読めます。チャンクサイズ、オーバーラップ、Top-Kを変更できます。
+- **データの扱いは異なります：** LM Studioはテレメトリなしと表明、Janは収集前に同意を求め、AnythingLLMは匿名の利用イベントを収集します（無効化可能）。
+- **ローカル処理＝法令遵守ではありません：** 手元で処理することは助けになりますが、それだけで個人情報保護法や守秘義務を満たすわけではありません。
+- AnythingLLM・LM Studio・Jan の違い（2026）
+- 各プロジェクトのドキュメントとソースコードに基づくまとめです。速度や精度のベンチマークではありません。
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD ほか
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- 最新リリース：AnythingLLM 1.21.0（2026年12月11日）、LM Studio 0.4.31（2026年12月9日）、Jan 0.8.8（2026年10月28日）。
+- **まずファイル形式で、次に同じ文書を何度使うかで選びます。**
+- **これは実機テストではなく、資料に基づく比較です。** 3つのプロジェクトの公式ドキュメント、プライバシーページ、公開ソースコードを確認しました。速度、メモリ使用量、回答精度は測定していないため、点数は付けていません。
+- **AnythingLLMは文書をワークスペースで管理し、複数の会話で同じファイルを使えます。** スレッドに添付（全文）するか、ワークスペースに埋め込む（RAG）かを選べます。
+- **インストール：** [anythingllm.com](https://anythingllm.com)からmacOS・Windows・Linux向けのデスクトップ版を入手します。
+- **対応形式：** PDF、DOCX、PPTX、XLSX、ODT、ODP、EPUB、TXT、MD、HTML、CSV、JSON、MBOX、画像、文字起こしされる音声・動画。
+- **スキャンPDF：** 文字がないPDFにはOCRを実行します。既定のOCR言語は英語のため、日本語の結果は確認してください。
+- **埋め込みモデル：** 既定はall-MiniLM-L6-v2で、モデル一覧では英語向けとされています。多言語モデル、Ollama、LM Studio、LocalAI、クラウドに変更でき、変更後は再埋め込みが必要です。
+- **検索：** 既定で4件の抜粋をモデルに渡し、チャンクは1,000文字です。
+- **利用データ：** 匿名テレメトリは既定で有効です。設定のPrivacyで停止できます。
+- プロジェクトごとにワークスペースを作りましょう。埋め込んだ文書は全スレッドで使え、Docker版のマルチユーザー環境では権限のある全員が利用できます。
+- **LM Studioは文書をチャットに添付して質問するだけです。** [公式ドキュメント](https://lmstudio.ai/docs/app/basics/rag)によると、コンテキストに収まるファイルは全文が追加され、非常に長いファイルはRAGで処理されます。
+- **インストール：** [lmstudio.ai](https://lmstudio.ai)からmacOS・Windows・Linux版を入手します。
+- **対応形式：** ドキュメントに記載があるのは.pdf、.docx、.txtです。
+- **範囲：** 添付は追加したチャットに属します。
+- **質問のコツ：** 質問にできるだけ文脈を含めるよう推奨されています。
+- **プライバシー：** [プライバシーポリシー](https://lmstudio.ai/app-privacy)では、テレメトリはなく、ローカルのチャットや文書は送信されないとされています。更新確認やモデル検索では同社サーバーに接続します。
+- **クラウド：** 有料のクラウドサービスもあり、利用する場合はプロンプトと添付ファイルが送信されます。
+- 同社は別アプリのエージェント「LM Studio Bionic」も公開しています。ここではデスクトップ版LM Studioを扱います。
+- **Janは文書添付を内蔵しており、別の拡張機能を入れる必要はありません。** 短いファイルは全文がチャットに入り、長いものは分割してローカルで埋め込まれます。
+- **インストール：** [jan.ai](https://jan.ai)からmacOS・Windows・Linux版を入手します。
+- **対応形式：** PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、Markdownなど。
+- **サイズ上限：** 既定は1文書100 MB、最大200 MB。
+- **検索設定：** 既定はチャンク512文字、重なり64文字、Top-K 3で、すべて変更できます。
+- **埋め込みモデル：** 未設定の場合、all-MiniLM-L6-v2がインストールされます。
+- **利用データ：** [プライバシーページ](https://jan.ai/docs/desktop/privacy)によると、同意するまで何も収集されません。
+- 長い文書で情報が漏れる場合は、Top-Kかチャンクサイズを増やします。取得量を増やすと大きなコンテキストが必要です。
+- **内容をよく知っている文書で、各アプリに同じ5つの質問をします。**
+- **引用は確認すべき手がかりであり、証拠ではありません。** 検索が誤った箇所を選ぶことも、モデルが正しい箇所を読み違えることもあります。
+- **箇所を開く：** AnythingLLMは回答の出典を表示します。開いて読んでください。
+- **原本を検索：** ファイル名しか示されない場合は、引用された語句を原本で検索します。
+- **全文モード：** 短いファイルが全文で渡る場合、確認できる抜粋がないことがあります。
+- **重要な用途：** 法律・医療・金融に関する内容は人が原典で確認します。
+- **文書がコンテキストに収まらない場合、3つとも検索方式を使うか提案します。** 確認した資料には、信頼できる最大文書数の記載はありませんでした。
+- **AnythingLLM：** 添付がコンテキストを超える場合、埋め込みを提案します。
+- **LM Studio：** 非常に長い文書は自動的にRAGになります。
+- **Jan：** Autoモードではコンテキストの75％未満なら全文、超える場合は埋め込みます。
+- **要約は苦手：** 検索で得られるのは一部の抜粋です。章ごとに要約してください。
+- **複数人で同じ文書を使う場合や、より細かい制御が必要な場合はサーバー構成に移ります。**
+- **チーム利用：** AnythingLLMのマルチユーザーと権限管理はDocker版です。
+- **独自のチャンク分割：** LlamaIndexやLangChainで構築します。
+- **複数ソースの横断検索：** Qdrantやpgvectorなどの共通ベクトルDBを使います。
+- **API利用：** Docker版AnythingLLMやOpen WebUIを運用します。
+- PDFと表計算ファイルを索引化できるデスクトップツールは？
+- AnythingLLMはPDFとXLSX、JanはPDF、XLSX、CSVに対応します。LM Studioのドキュメントに記載された添付形式はPDF、DOCX、TXTのみです。大きな表は分割で見出しと値が離れることがあるため、結果を確認してください。
+- AnythingLLMは文字がないPDFに自動でOCRを実行します。LM StudioとJanの文書解析にはOCRが見当たりませんでした。OCRmyPDFなどで先にテキスト層を追加してください。
+- はい。アプリ、チャットモデル、必要に応じて埋め込みモデルやOCRデータをダウンロードした後は使えます。ダウンロード、更新確認、Webページの取り込みには接続が必要です。
+- ローカルモデルとローカル埋め込みを使う場合、処理はPC内です。クラウドのモデルやサービスを接続すると変わります。利用統計は別の話なので、各アプリの設定を確認してください。
+- ローカル処理はデータに触れる相手を減らしますが、それだけで個人情報保護法や守秘義務、HIPAAへの対応にはなりません。ディスク暗号化、アクセス管理、保存期間のルール、組織では担当部門の承認が必要です。これは法的助言ではありません。
+- 確認した資料に固定の上限はありませんでした。メモリ、ディスク、埋め込みモデル、文書の長さに左右されます。少しずつ追加して検索結果を確かめてください。
+- AnythingLLMの文書はどこに保存されますか？
+- 公式ドキュメントによると、macOSは~/Library/Application Support/anythingllm-desktop/storage、Windowsは%APPDATA%\\anythingllm-desktop\\storage、Linuxは~/.config/anythingllm-desktop/storageです。
+- AnythingLLMはチャット内に出典を表示します。Janには返す引用数を制限する設定があります。LM Studioの文書チャットの説明には引用機能の記載がないため、該当箇所を引用させて確認してください。
+- AnythingLLMは変更できますが、文書の再埋め込みが必要です。Janは既定でインストールするローカルモデルを使います。LM Studioの文書チャットの説明には選択方法がありません。
+- AnythingLLM（MIT）とJan（Apache 2.0）はオープンソースです。LM Studioはプロプライエタリで、利用規約は個人利用と社内業務利用を認め、一部機能は有料の場合があるとしています。
+- [AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)：サーバー型のRAGツール。
+- [PDF向けローカルRAGの構築手順](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step)：OllamaとAnythingLLMのチュートリアル。
+- [ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026)：検索品質を高めたい場合。
+- [LM Studio・Jan・GPT4All比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文書チャット以外の比較。
+- [1,000件以上のPDFとローカルでチャット](/ja/power-local-llm/chat-with-1000-pdfs-locally)：大規模な文書向け。
+- [RAGの解説](/ja/prompt-engineering/rag-explained)：検索拡張の仕組み。
+- [Power Local LLMハブ](/ja/power-local-llm)：すべてのガイド。
+- [AnythingLLMのソースコード（対応形式）](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLMドキュメント：添付と埋め込み](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLMのREADME（テレメトリを含む）](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLMの保存場所](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studioドキュメント：文書とのチャット](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studioのプライバシーポリシー](https://lmstudio.ai/app-privacy)
+- [LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)
+- [Janのソースコード（文書設定）](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Janのプライバシーページ](https://jan.ai/docs/desktop/privacy)
+- [Janのリリース](https://github.com/janhq/jan/releases)
+- AnythingLLM、LM Studio、Janの内蔵文書チャットを、公式ドキュメントとソースコードに基づき対応形式・OCR・プライバシー・ライセンスで比較します。
+- ワークスペース、内蔵OCR、幅広い形式に対応する文書チャット。MITライセンス。
+- PDF・DOCX・TXTをチャットに添付。長い文書はRAGで検索。プロプライエタリ。
+- 検索設定を調整できる文書添付を内蔵。Apache 2.0。
+- 内置RAG应用2026：AnythingLLM、LM Studio、Jan对比
+- 在自己的电脑上与PDF和表格对话：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。无需向量数据库和Python。
+- AnythingLLM、LM Studio和Jan都能在本机与文档对话。对比文件格式、OCR、使用数据和许可证。
+- **AnythingLLM、LM Studio和Jan是三款桌面应用，添加PDF即可提问，无需配置向量数据库或Python。AnythingLLM支持的格式最多，内置OCR可读取扫描版PDF。LM Studio很简单：把PDF、DOCX或TXT附到对话中即可。Jan是开源软件（Apache 2.0），还能读取表格和演示文稿。下载好应用和模型后，三款都能在本机处理文档。**
+- 需要最广的格式支持、扫描版PDF和可复用的工作区，选AnythingLLM。想快速询问一个PDF、Word或文本文件，选LM Studio。想要可调整分块大小和检索段落数的开源应用，选Jan。使用本地模型时，三款都在本机处理文档。
+- AnythingLLM：MIT许可证，内置OCR，工作区长期保存文档
+- LM Studio：专有软件，PDF、DOCX、TXT直接附到对话
+- Jan：Apache 2.0，内置附件功能，检索参数可调
+- **AnythingLLM**可读取PDF、Office文件、EPUB、文本、网页、音频和图片，对没有文字层的PDF执行OCR。
+- **LM Studio**几乎无需设置：短文档全文交给模型，长文档用RAG检索。
+- **Jan**内置文档附件，支持PDF、Office、CSV和HTML，可修改分块大小、重叠量和Top-K。
+- **数据处理方式不同：** LM Studio声明没有遥测，Jan收集前征求同意，AnythingLLM收集可关闭的匿名使用事件。
+- **本地不等于合规：** 在本机处理有帮助，但仅凭这一点并不满足数据保护法规或保密义务。
+- 2026年AnythingLLM、LM Studio与Jan有何区别？
+- 下表总结各项目文档和源代码中的内容，并非速度或准确率测试。
+- PDF、DOCX、PPTX、XLSX、EPUB、TXT、MD等
+- PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、MD
+- 最新版本发布日期：AnythingLLM 1.21.0为2026年12月11日；LM Studio 0.4.31为2026年12月9日；Jan 0.8.8为2026年10月28日。
+- **先看文件格式，再看是否反复使用同一批文档。**
+- **这是基于资料的对比，不是实机测试。** 我们阅读了三个项目的官方文档、隐私页面和公开源代码。没有测量速度、内存占用或回答准确率，因此本页不给这些项目打分。
+- **AnythingLLM用工作区管理文档，同一批文件可在多个对话中使用。** 你可以把文件附到某个会话（全文），或嵌入工作区（RAG）。
+- **安装：** 从[anythingllm.com](https://anythingllm.com)下载macOS、Windows或Linux桌面版。
+- **格式：** PDF、DOCX、PPTX、XLSX、ODT、ODP、EPUB、TXT、MD、HTML、CSV、JSON、MBOX、图片，以及可转写的音频和视频。
+- **扫描版PDF：** 若PDF没有文字，会执行OCR。OCR默认语言是英语，中文结果请核对。
+- **嵌入模型：** 默认all-MiniLM-L6-v2，模型列表标注为英语。中文资料可换用多语言模型，也可用Ollama、LM Studio、LocalAI或云服务；更换后需重新嵌入。
+- **检索：** 默认向模型提供4个片段，分块为1,000字符。
+- **使用数据：** 匿名遥测默认开启，可在设置的Privacy中关闭。
+- 每个项目建一个工作区。嵌入的文档对该工作区的所有会话可见，在Docker多用户模式下对所有有权限的用户可见。
+- **在LM Studio中把文档附到对话即可提问。** 根据[官方文档](https://lmstudio.ai/docs/app/basics/rag)，能放进模型上下文的文件会全文加入，很长的文件则用RAG处理。
+- **安装：** 从[lmstudio.ai](https://lmstudio.ai)下载macOS、Windows或Linux版。
+- **格式：** 文档列出.pdf、.docx和.txt。表格和电子书需先转换。
+- **提问技巧：** 官方建议在问题中提供尽可能多的上下文。
+- **隐私：** [隐私政策](https://lmstudio.ai/app-privacy)称应用没有遥测，本地对话和文档不会传输。检查更新和搜索模型会连接公司服务器。
+- **云服务：** LM Studio也提供付费云服务；使用时，提示词和附件会发送到云端处理。
+- 该公司还发布了独立的智能体应用LM Studio Bionic。本节讨论的是LM Studio桌面应用。
+- **Jan内置文档附件功能，无需另装扩展。** 短文件全文加入对话，较长的文件会分块并在本地嵌入。
+- **安装：** 从[jan.ai](https://jan.ai)下载macOS、Windows或Linux版。
+- **格式：** PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、Markdown及其他文本文件。
+- **大小限制：** 默认单个文档100 MB，最高可调到200 MB。
+- **检索参数：** 默认分块512字符、重叠64字符、Top-K 3，均可修改。
+- **嵌入模型：** 未设置时，Jan会安装all-MiniLM-L6-v2。
+- **使用数据：** 根据Jan的[隐私页面](https://jan.ai/docs/desktop/privacy)，未经同意不收集任何数据。
+- 如果Jan遗漏长文档中的信息，请调高Top-K或分块大小。检索文本越多，需要的上下文窗口越大。
+- **选一份你熟悉的文档，在每款应用中问同样的五个问题。**
+- **引用只是核查线索，不是证据。** 检索可能选错段落，本地模型也可能读错正确的段落。
+- **打开原文段落：** AnythingLLM会显示回答来源，请打开阅读。
+- **在原件中搜索：** 若应用只给出文件名，请在原件中搜索引用的词句。
+- **注意全文模式：** 短文件全文加入时，可能没有单独的检索段落可查。
+- **高风险用途：** 法律、医疗、财务内容须由人对照原文核实。
+- **当文档超出上下文时，三款应用都会使用或提供检索方式。** 我们查阅的资料中没有可靠的文档数量上限。
+- **AnythingLLM：** 附件超出上下文窗口时，会提示改为嵌入。
+- **LM Studio：** 很长的文档自动使用RAG。
+- **Jan：** Auto模式下，低于上下文75%的文件直接插入，否则做嵌入。
+- **总结较难：** 检索只返回少量段落，请分章节总结。
+- **当多人需要同一批文档，或需要更细的控制时，改用服务器方案。**
+- **团队访问：** AnythingLLM的多用户和权限功能在Docker版中。
+- **自定义分块：** 用LlamaIndex或LangChain搭建流程。
+- **跨来源检索：** 使用Qdrant或PostgreSQL加pgvector等统一向量库。
+- **给自有软件提供API：** 运行Docker版AnythingLLM或Open WebUI。
+- AnythingLLM支持PDF和XLSX，Jan支持PDF、XLSX和CSV。LM Studio文档中列出的附件格式只有PDF、DOCX和TXT。大表格分块后数值可能与表头分离，请仔细核对。
+- 当PDF没有文字时，AnythingLLM会自动执行OCR。我们未在LM Studio文档或Jan的解析代码中发现OCR，请先用OCRmyPDF等工具添加文字层。
+- 可以，前提是已下载应用、对话模型，以及需要时的嵌入模型或OCR语言数据。下载、检查更新和导入网页需要联网。
+- 使用本地模型和本地嵌入时，处理在本机完成。若连接云端模型或服务则不同。使用统计是另一回事，请检查各应用的隐私设置。
+- 本地处理减少了能接触数据的一方，但并不意味着符合《个人信息保护法》《数据安全法》、HIPAA或保密义务。仍需磁盘加密、访问控制、保存期限规则，机构还需合规部门批准。本文不构成法律意见。
+- 查阅的资料中没有固定上限，取决于内存、磁盘、嵌入模型和文档长度。建议分批添加并测试检索效果。
+- 据官方文档：macOS为~/Library/Application Support/anythingllm-desktop/storage，Windows为%APPDATA%\\anythingllm-desktop\\storage，Linux为~/.config/anythingllm-desktop/storage。
+- AnythingLLM在对话中显示来源。Jan有限制返回引用数量的设置。LM Studio的文档对话页面未描述引用功能，可让模型引用原文后自行核对。
+- AnythingLLM可以，之后需重新嵌入文档。Jan使用默认安装的本地嵌入模型。LM Studio的相关页面未说明如何选择。
+- AnythingLLM（MIT）和Jan（Apache 2.0）是开源软件。LM Studio是专有软件；条款允许个人和企业内部使用，并说明部分功能可能收费。
+- [AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)：服务器型RAG工具。
+- [分步搭建PDF本地RAG](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step)：Ollama与AnythingLLM教程。
+- [本地RAG的嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)：提升检索质量。
+- [LM Studio、Jan与GPT4All对比](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文档对话之外的比较。
+- [本地与1,000多个PDF对话](/zh/power-local-llm/chat-with-1000-pdfs-locally)：面向大型资料库。
+- [RAG原理](/zh/prompt-engineering/rag-explained)：检索如何工作。
+- [Power Local LLM专题](/zh/power-local-llm)：全部指南。
+- [AnythingLLM源代码中的文件格式](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM文档：附加与嵌入](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM README（含遥测说明）](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLM存储位置](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studio文档：与文档对话](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studio隐私政策](https://lmstudio.ai/app-privacy)
+- [LM Studio更新日志](https://lmstudio.ai/changelog/lmstudio)
+- [Jan源代码中的文档设置](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Jan隐私页面](https://jan.ai/docs/desktop/privacy)
+- [Jan版本发布](https://github.com/janhq/jan/releases)
+- 依据官方文档和源代码，从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio和Jan的内置文档对话。
+- 带工作区和内置OCR、支持多种格式的文档对话。MIT许可证。
+- 把PDF、DOCX或TXT附到对话，长文档用RAG检索。专有软件。
+- 内置文档附件，检索参数可调。Apache 2.0。
+- Chatea con PDFs y hojas de cálculo en tu equipo: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Sin Python.
+- AnythingLLM, LM Studio y Jan chatean con tus documentos en tu propio equipo. Formatos, OCR, telemetría y licencias comparados.
+- Principiantes y profesionales que quieren chatear con PDFs, contratos y notas en local sin configurar una base vectorial ni Python.
+- **AnythingLLM, LM Studio y Jan son tres apps de escritorio en las que puedes añadir un PDF y hacer preguntas sin configurar una base de datos vectorial ni Python. AnythingLLM lee más formatos, incluidos PDFs escaneados gracias a su OCR integrado. LM Studio es muy sencilla: adjuntas un PDF, DOCX o TX
+- ¿Qué app de IA local tiene RAG integrado para chatear con PDFs?
+- Elige AnythingLLM si necesitas más formatos, PDFs escaneados y espacios de trabajo reutilizables. Elige LM Studio para una pregunta rápida sobre un PDF, Word o archivo de texto. Elige Jan si quieres una app de código abierto en la que ajustar el tamaño de fragmento y el número de pasajes recuperados
+- AnythingLLM: licencia MIT, OCR integrado, espacios de trabajo que conservan documentos
+- LM Studio: propietario, adjunta PDF, DOCX o TXT directamente al chat
+- Jan: Apache 2.0, adjuntos integrados, ajustes de recuperación modificables
+- Prueba cada app con tus documentos y verifica el pasaje citado
+- Cómo se hizo la comparación
+- **AnythingLLM** lee PDF, archivos de Office, EPUB, texto, páginas web, audio e imágenes, y aplica OCR a los PDFs sin texto.
+- **LM Studio** requiere muy poca configuración: adjunta un PDF, DOCX o TXT. Los documentos cortos se envían completos y los largos se consultan con RAG.
+- **Jan** incluye adjuntos, lee PDF, Office, CSV y HTML, y permite cambiar tamaño de fragmento, solapamiento y Top-K.
+- **La privacidad varía:** LM Studio declara no tener telemetría, Jan pide permiso antes de recopilar analíticas y AnythingLLM recopila eventos anónimos que puedes desactivar.
+- **Local no significa conforme:** procesar archivos en tu equipo ayuda, pero por sí solo no cumple el RGPD ni el secreto profesional.
+- ¿En qué se diferencian AnythingLLM, LM Studio y Jan en 2026?
+- La tabla resume lo que cada proyecto documenta o incluye en su código. No es una prueba de velocidad ni de precisión.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD y más
+- Sin telemetría (fabricante)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Últimas versiones: AnythingLLM 1.21.0 el 11 de diciembre de 2026; LM Studio 0.4.31 el 9 de diciembre de 2026; Jan 0.8.8 el 28 de octubre de 2026.
+- **Decide primero por el formato de archivo y después por la frecuencia con que reutilizas los documentos.**
+- Un PDF y una pregunta rápida
+- Una carpeta que consultas una y otra vez
+- PDFs escaneados o fotos de páginas
+- Libros EPUB, páginas web o audios
+- Hojas de cálculo con analíticas opcionales
+- Ajustar fragmentos y Top-K en una app de chat
+- Exigen software de código abierto
+- Cómo se hizo esta comparación
+- **Es una comparación documental, no una prueba práctica.** Leímos la documentación oficial, las páginas de privacidad y el código público de los tres proyectos. No medimos velocidad, memoria ni precisión, así que esta página no puntúa esos aspectos.
+- AnythingLLM: la mayor variedad de formatos
+- **AnythingLLM organiza los documentos en espacios de trabajo, disponibles en varias conversaciones.** Puedes adjuntar un archivo a un hilo (texto completo) o incrustarlo en el espacio (RAG).
+- **Instalación:** app para macOS, Windows y Linux en [anythingllm.com](https://anythingllm.com).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, imágenes y archivos de audio o vídeo que se transcriben.
+- **PDFs escaneados:** si un PDF no tiene texto, aplica OCR. El idioma predeterminado es el inglés; revisa el resultado en documentos en español.
+- **Modelo de embeddings:** por defecto all-MiniLM-L6-v2, marcado como inglés en su lista. Puedes elegir un modelo multilingüe, Ollama, LM Studio, LocalAI o un proveedor en la nube, y volver a incrustar tus documentos.
+- **Recuperación:** 4 fragmentos por defecto, de 1.000 caracteres.
+- **Datos de uso:** la telemetría anónima viene activada y se desactiva en los ajustes, en Privacy.
+- Crea un espacio por proyecto. Un documento incrustado está disponible en todos los hilos del espacio y, en modo multiusuario con Docker, para todos los usuarios con acceso.
+- LM Studio: adjuntar y preguntar
+- **En LM Studio adjuntas un documento al chat y preguntas.** Según la [documentación de LM Studio](https://lmstudio.ai/docs/app/basics/rag), un archivo que cabe en el contexto se añade completo; uno muy largo se consulta con RAG.
+- **Instalación:** app para macOS, Windows y Linux en [lmstudio.ai](https://lmstudio.ai).
+- **Formatos:** la documentación indica .pdf, .docx y .txt. Convierte antes hojas de cálculo y libros electrónicos.
+- **Alcance:** los adjuntos pertenecen a la sesión de chat donde los añadiste.
+- **Preguntar bien:** la documentación recomienda dar todo el contexto posible en la pregunta.
+- **Privacidad:** la [política de privacidad](https://lmstudio.ai/app-privacy) dice que no hay telemetría y que los chats y documentos locales no se transmiten. La búsqueda de actualizaciones y modelos sí contacta con los servidores de la empresa.
+- **Opción en la nube:** LM Studio también ofrece servicios de pago en la nube. Si los usas, tus mensajes y adjuntos se envían para procesarse.
+- La empresa también ha lanzado LM Studio Bionic, una app de agentes independiente. Esta sección trata la app de escritorio LM Studio.
+- Jan: código abierto con recuperación ajustable
+- **Jan incluye los adjuntos de documentos; no hace falta instalar una extensión aparte.** Los archivos cortos se añaden completos y los largos se dividen e indexan en local.
+- **Instalación:** app para macOS, Windows y Linux en [jan.ai](https://jan.ai).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown y otros archivos de texto.
+- **Tamaño:** 100 MB por documento por defecto, ampliable a 200 MB.
+- **Recuperación:** por defecto fragmentos de 512 caracteres, 64 de solapamiento y Top-K 3, todos modificables.
+- **Modelo de embeddings:** si no hay ninguno, Jan instala all-MiniLM-L6-v2.
+- **Datos de uso:** según la [página de privacidad](https://jan.ai/docs/desktop/privacy) de Jan, no se recopila nada hasta que aceptes.
+- Si Jan pasa por alto datos de un documento largo, sube Top-K o el tamaño de fragmento. Recuperar más texto exige una ventana de contexto mayor.
+- ¿Qué preguntas demuestran que el chat con documentos funciona?
+- **Haz las mismas cinco preguntas en cada app sobre un documento que conozcas bien.**
+- ¿Cuál es el plazo de preaviso del contrato?
+- Da la cifra y la cláusula
+- Cita la frase sobre la rescisión.
+- Coincide palabra por palabra
+- ¿Qué secciones mencionan A y B?
+- Nombra todas las secciones
+- ¿Se contradice el documento sobre el precio?
+- Pide algo que el archivo no contiene.
+- Dice que no está en el documento
+- ¿Cómo se verifican las citas?
+- **Una cita es una pista que hay que comprobar, no una prueba.** La recuperación puede elegir el pasaje equivocado y un modelo local puede leer mal el correcto.
+- **Abre el pasaje:** AnythingLLM muestra las fuentes de sus respuestas. Ábrelas y léelas.
+- **Busca en el original:** si una app solo nombra el archivo, busca en él las palabras citadas.
+- **Modo de texto completo:** cuando un archivo corto se añade entero, puede no haber un pasaje recuperado que revisar.
+- **Casos sensibles:** que una persona compruebe toda afirmación legal, médica o financiera.
+- ¿Qué pasa con los documentos grandes?
+- **Las tres usan u ofrecen recuperación cuando un documento no cabe en el contexto.** Ninguna de las fuentes consultadas da un máximo fiable de documentos.
+- **AnythingLLM:** si un adjunto supera el contexto, la app ofrece incrustarlo.
+- **LM Studio:** los documentos muy largos pasan automáticamente por RAG.
+- **Jan:** en modo Auto, un archivo solo se inserta directamente si queda por debajo del 75 % del contexto; si no, se indexa.
+- **Resumir es más difícil:** la recuperación devuelve pocos pasajes. Resume capítulo por capítulo.
+- ¿Cuándo se queda corto el RAG integrado?
+- **Pasa a un servidor cuando varias personas necesiten los mismos documentos o requieras más control.**
+- **Equipos:** en AnythingLLM, el multiusuario y los permisos están en la versión Docker.
+- **Fragmentación propia:** crea un flujo con LlamaIndex o LangChain.
+- **Búsqueda en muchas fuentes:** usa una base vectorial común como Qdrant o PostgreSQL con pgvector.
+- **API para tu software:** ejecuta AnythingLLM en Docker u Open WebUI.
+- ¿Qué herramienta de escritorio indexa PDFs y hojas de cálculo para IA local?
+- AnythingLLM lee PDF y XLSX, y Jan lee PDF, XLSX y CSV. La documentación de LM Studio solo indica PDF, DOCX y TXT para adjuntos. Revisa bien las respuestas sobre tablas grandes, porque al fragmentarlas los valores pueden separarse de sus encabezados.
+- ¿Pueden leer PDFs escaneados?
+- AnythingLLM aplica OCR automáticamente cuando un PDF no tiene texto. No encontramos OCR en LM Studio ni en el analizador de documentos de Jan: añade antes una capa de texto, por ejemplo con OCRmyPDF.
+- Sí, una vez descargados la app, un modelo de chat y, si hace falta, el modelo de embeddings o los datos de OCR. Descargas, actualizaciones e importación de páginas web requieren conexión.
+- ¿Salen mis documentos del equipo?
+- Con modelo y embeddings locales, el procesamiento ocurre en tu equipo. Cambia si conectas un modelo o servicio en la nube. Las estadísticas de uso son otro asunto: revisa los ajustes de cada app.
+- ¿Puedo usarlas con historiales médicos o documentos legales sensibles?
+- El procesamiento local reduce quién puede ver los datos, pero no hace que tu uso cumpla el RGPD, HIPAA ni el secreto profesional. Necesitas además cifrado de disco, control de acceso, plazos de conservación y, en organizaciones, el visto bueno del delegado de protección de datos. Esto no es asesoram
+- ¿Cuántos documentos puedo cargar?
+- No encontramos un máximo fijo en las fuentes consultadas. Depende de la memoria, el disco, el modelo de embeddings y la longitud. Añade archivos por lotes y prueba la recuperación.
+- ¿Dónde guarda AnythingLLM mis documentos?
+- Según su documentación, en ~/Library/Application Support/anythingllm-desktop/storage en macOS, %APPDATA%\\anythingllm-desktop\\storage en Windows y ~/.config/anythingllm-desktop/storage en Linux.
+- ¿Las respuestas citan sus fuentes?
+- AnythingLLM muestra las fuentes en el chat. En Jan, un ajuste limita cuántas citas se devuelven. La página de LM Studio sobre documentos no describe una función de citas: pide al modelo que cite el pasaje y compruébalo.
+- ¿Puedo cambiar el modelo de embeddings?
+- En AnythingLLM sí, y después hay que volver a incrustar los documentos. Jan usa un modelo local que instala por defecto. La página de LM Studio sobre documentos no describe esa opción.
+- AnythingLLM (MIT) y Jan (Apache 2.0) son de código abierto. LM Studio es propietario; sus términos permiten uso personal y empresarial interno e indican que algunas funciones pueden ser de pago.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): herramientas RAG tipo servidor.
+- [RAG local con tus PDFs paso a paso](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step): tutorial con Ollama y AnythingLLM.
+- [Modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026): para mejorar la recuperación.
+- [LM Studio vs Jan vs GPT4All](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all): las apps más allá de los documentos.
+- [Chatear con más de 1.000 PDFs](/es/power-local-llm/chat-with-1000-pdfs-locally): para bibliotecas grandes.
+- [RAG explicado](/es/prompt-engineering/rag-explained): cómo funciona la recuperación.
+- [Hub Power Local LLM](/es/power-local-llm): todas las guías.
+- [formatos en el código de AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [documentación de AnythingLLM sobre adjuntar e incrustar](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [README de AnythingLLM, con telemetría](https://github.com/Mintplex-Labs/anything-llm)
+- [ubicaciones de almacenamiento de AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [documentación de LM Studio sobre documentos](https://lmstudio.ai/docs/app/basics/rag)
+- [política de privacidad de LM Studio](https://lmstudio.ai/app-privacy)
+- [registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [ajustes de documentos en el código de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [página de privacidad de Jan](https://jan.ai/docs/desktop/privacy)
+- [versiones de Jan](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio y Jan comparados en chat con documentos: formatos, OCR, privacidad y licencias, según la documentación oficial y el código.
+- Apps de escritorio de IA local con RAG integrado
+- Chat con documentos, espacios de trabajo, OCR integrado y muchos formatos. Licencia MIT.
+- Adjunta PDF, DOCX o TXT; los documentos largos se consultan con RAG. Propietario.
+- Adjuntos integrados con recuperación ajustable. Apache 2.0.
+- Converse com PDFs e planilhas no seu computador: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Sem Python.
+- AnythingLLM, LM Studio e Jan conversam com seus documentos no seu próprio computador. Formatos, OCR, telemetria e licenças comparados.
+- Iniciantes e profissionais que querem conversar com PDFs, contratos e notas localmente sem configurar banco vetorial nem Python.
+- **AnythingLLM, LM Studio e Jan são três apps de desktop em que você adiciona um PDF e faz perguntas sem configurar um banco de dados vetorial nem Python. O AnythingLLM lê mais formatos, inclusive PDFs digitalizados, graças ao OCR integrado. O LM Studio é bem simples: anexe um PDF, DOCX ou TXT ao cha
+- Qual app de IA local tem RAG integrado para conversar com PDFs?
+- Escolha o AnythingLLM para ter mais formatos, PDFs digitalizados e espaços de trabalho reutilizáveis. Escolha o LM Studio para uma pergunta rápida sobre um PDF, Word ou arquivo de texto. Escolha o Jan se quiser um app de código aberto em que dá para ajustar o tamanho dos trechos e quantos são recupe
+- AnythingLLM: licença MIT, OCR integrado, espaços de trabalho que guardam documentos
+- LM Studio: proprietário, anexe PDF, DOCX ou TXT direto no chat
+- Jan: Apache 2.0, anexos integrados, ajustes de recuperação editáveis
+- Teste cada app com seus documentos e confira o trecho citado
+- Como a comparação foi feita
+- **AnythingLLM** lê PDF, arquivos do Office, EPUB, texto, páginas web, áudio e imagens, e aplica OCR em PDFs sem texto.
+- **LM Studio** exige pouquíssima configuração: anexe um PDF, DOCX ou TXT. Documentos curtos vão inteiros ao modelo; os longos são consultados com RAG.
+- **Jan** já vem com anexos, lê PDF, Office, CSV e HTML e permite mudar tamanho do trecho, sobreposição e Top-K.
+- **A privacidade varia:** o LM Studio declara não ter telemetria, o Jan pede permissão antes de coletar dados e o AnythingLLM coleta eventos anônimos que podem ser desativados.
+- **Local não significa conforme:** processar arquivos no seu computador ajuda, mas sozinho não atende à LGPD nem ao sigilo profissional.
+- Quais as diferenças entre AnythingLLM, LM Studio e Jan em 2026?
+- A tabela resume o que cada projeto documenta ou traz no código-fonte. Não é um teste de velocidade nem de precisão.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD e mais
+- Sem telemetria (fabricante)
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- Últimas versões: AnythingLLM 1.21.0 em 11 de dezembro de 2026; LM Studio 0.4.31 em 9 de dezembro de 2026; Jan 0.8.8 em 28 de outubro de 2026.
+- **Decida primeiro pelo formato do arquivo e depois pela frequência com que reutiliza os documentos.**
+- Um PDF e uma pergunta rápida
+- Uma pasta que você consulta várias vezes
+- PDFs digitalizados ou fotos de páginas
+- Livros EPUB, páginas web ou áudios
+- Planilhas em app com análise opcional
+- Ajustar trechos e Top-K em um app de chat
+- Exigência de código aberto
+- Como esta comparação foi feita
+- **É uma comparação documental, não um teste prático.** Lemos a documentação oficial, as páginas de privacidade e o código público dos três projetos. Não medimos velocidade, memória nem precisão, por isso esta página não dá notas nesses pontos.
+- AnythingLLM: a maior variedade de formatos
+- **O AnythingLLM organiza documentos em espaços de trabalho, disponíveis em várias conversas.** Você pode anexar um arquivo a uma conversa (texto completo) ou incorporá-lo ao espaço (RAG).
+- **Instalação:** app para macOS, Windows e Linux em [anythingllm.com](https://anythingllm.com).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, imagens e arquivos de áudio ou vídeo que são transcritos.
+- **PDFs digitalizados:** se o PDF não tem texto, o app aplica OCR. O idioma padrão é o inglês; confira o resultado em documentos em português.
+- **Modelo de embeddings:** o padrão é all-MiniLM-L6-v2, marcado como inglês na lista. Você pode escolher um modelo multilíngue, Ollama, LM Studio, LocalAI ou um provedor em nuvem, e então reincorporar os documentos.
+- **Recuperação:** 4 trechos por padrão, com 1.000 caracteres.
+- **Dados de uso:** a telemetria anônima vem ativada e pode ser desligada nas configurações, em Privacy.
+- Crie um espaço por projeto. Um documento incorporado fica disponível em todas as conversas do espaço e, no modo multiusuário com Docker, para todos com acesso.
+- LM Studio: anexar e perguntar
+- **No LM Studio você anexa um documento ao chat e pergunta.** Segundo a [documentação do LM Studio](https://lmstudio.ai/docs/app/basics/rag), um arquivo que cabe no contexto é incluído inteiro; um muito longo é consultado com RAG.
+- **Instalação:** app para macOS, Windows e Linux em [lmstudio.ai](https://lmstudio.ai).
+- **Formatos:** a documentação lista .pdf, .docx e .txt. Converta antes planilhas e e-books.
+- **Alcance:** os anexos pertencem à sessão de chat em que foram adicionados.
+- **Perguntar bem:** a documentação recomenda colocar o máximo de contexto na pergunta.
+- **Privacidade:** a [política de privacidade](https://lmstudio.ai/app-privacy) diz que não há telemetria e que conversas e documentos locais não são transmitidos. A busca por atualizações e modelos contata os servidores da empresa.
+- **Opção em nuvem:** o LM Studio também oferece serviços pagos em nuvem. Se você usá-los, prompts e anexos são enviados para processamento.
+- A empresa também lançou o LM Studio Bionic, um app de agentes separado. Esta seção trata do app de desktop LM Studio.
+- Jan: código aberto com recuperação ajustável
+- **O Jan já inclui anexos de documentos; não é preciso instalar extensão à parte.** Arquivos curtos entram inteiros no chat; os longos são divididos e indexados localmente.
+- **Instalação:** app para macOS, Windows e Linux em [jan.ai](https://jan.ai).
+- **Formatos:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown e outros arquivos de texto.
+- **Tamanho:** 100 MB por documento por padrão, até 200 MB.
+- **Recuperação:** por padrão trechos de 512 caracteres, 64 de sobreposição e Top-K 3, todos editáveis.
+- **Modelo de embeddings:** se nenhum estiver definido, o Jan instala all-MiniLM-L6-v2.
+- **Dados de uso:** segundo a [página de privacidade](https://jan.ai/docs/desktop/privacy) do Jan, nada é coletado sem sua permissão.
+- Se o Jan deixar passar informações de um documento longo, aumente o Top-K ou o tamanho do trecho. Mais texto recuperado exige uma janela de contexto maior.
+- Quais perguntas mostram se o chat com documentos funciona?
+- **Faça as mesmas cinco perguntas em cada app sobre um documento que você conhece bem.**
+- Qual é o aviso prévio deste contrato?
+- Informa o número e a cláusula
+- Cite a frase sobre rescisão.
+- Quais seções citam A e B?
+- O documento se contradiz sobre o preço?
+- Peça algo que o arquivo não contém.
+- Diz que não está no documento
+- Como conferir as citações?
+- **Uma citação é uma pista a verificar, não uma prova.** A recuperação pode escolher o trecho errado, e um modelo local pode ler mal o certo.
+- **Abra o trecho:** o AnythingLLM mostra as fontes das respostas. Abra e leia.
+- **Busque no original:** se o app só citar o arquivo, procure nele as palavras citadas.
+- **Modo de texto completo:** quando um arquivo curto entra inteiro, pode não haver trecho recuperado para conferir.
+- **Casos sensíveis:** peça que uma pessoa verifique qualquer afirmação jurídica, médica ou financeira.
+- O que acontece com documentos grandes?
+- **Os três usam ou oferecem recuperação quando o documento não cabe no contexto.** Nenhuma das fontes consultadas informa um máximo confiável de documentos.
+- **AnythingLLM:** se um anexo ultrapassa o contexto, o app oferece incorporá-lo.
+- **LM Studio:** documentos muito longos passam automaticamente por RAG.
+- **Jan:** no modo Auto, o arquivo só é inserido direto se ficar abaixo de 75% do contexto; senão é indexado.
+- **Resumos são mais difíceis:** a recuperação traz poucos trechos. Resuma capítulo por capítulo.
+- Quando o RAG integrado não basta?
+- **Migre para um servidor quando várias pessoas precisarem dos mesmos documentos ou quando precisar de mais controle.**
+- **Equipes:** no AnythingLLM, multiusuário e permissões estão na versão Docker.
+- **Divisão personalizada:** monte um fluxo com LlamaIndex ou LangChain.
+- **Busca em várias fontes:** use um banco vetorial comum, como Qdrant ou PostgreSQL com pgvector.
+- **API para seu software:** rode AnythingLLM no Docker ou Open WebUI.
+- Qual ferramenta de desktop indexa PDFs e planilhas para IA local?
+- O AnythingLLM lê PDF e XLSX, e o Jan lê PDF, XLSX e CSV. A documentação do LM Studio lista apenas PDF, DOCX e TXT para anexos. Confira bem respostas sobre tabelas grandes, pois a divisão pode separar valores dos cabeçalhos.
+- Eles leem PDFs digitalizados?
+- O AnythingLLM aplica OCR automaticamente quando o PDF não tem texto. Não encontramos OCR no LM Studio nem no leitor de documentos do Jan: adicione antes uma camada de texto, por exemplo com OCRmyPDF.
+- Sim, depois de baixados o app, um modelo de chat e, quando necessário, o modelo de embeddings ou os dados de OCR. Downloads, atualizações e importação de páginas web precisam de conexão.
+- Meus documentos saem do computador?
+- Com modelo e embeddings locais, o processamento acontece na sua máquina. Isso muda se você conectar um modelo ou serviço em nuvem. Estatísticas de uso são outra questão: confira as configurações de cada app.
+- Posso usar com prontuários médicos ou documentos jurídicos sensíveis?
+- O processamento local reduz quem pode ver os dados, mas não torna seu uso conforme com a LGPD, HIPAA ou o sigilo profissional. Você ainda precisa de criptografia de disco, controle de acesso, prazo de retenção e, em empresas, o aval do encarregado de dados. Isto não é aconselhamento jurídico.
+- Quantos documentos posso carregar?
+- Não encontramos um máximo fixo nas fontes consultadas. Depende de memória, disco, modelo de embeddings e tamanho dos documentos. Adicione em lotes e teste a recuperação.
+- Onde o AnythingLLM guarda meus documentos?
+- Segundo a documentação, em ~/Library/Application Support/anythingllm-desktop/storage no macOS, %APPDATA%\\anythingllm-desktop\\storage no Windows e ~/.config/anythingllm-desktop/storage no Linux.
+- As respostas citam as fontes?
+- O AnythingLLM mostra as fontes no chat. No Jan, um ajuste limita quantas citações são retornadas. A página do LM Studio sobre documentos não descreve um recurso de citação: peça ao modelo que cite o trecho e confira.
+- Posso trocar o modelo de embeddings?
+- No AnythingLLM sim, e depois é preciso reincorporar os documentos. O Jan usa um modelo local instalado por padrão. A página do LM Studio sobre documentos não descreve essa opção.
+- Esses apps são gratuitos?
+- AnythingLLM (MIT) e Jan (Apache 2.0) são de código aberto. O LM Studio é proprietário; seus termos permitem uso pessoal e empresarial interno e dizem que alguns recursos podem ser pagos.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): ferramentas RAG do tipo servidor.
+- [RAG local nos seus PDFs passo a passo](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step): tutorial com Ollama e AnythingLLM.
+- [Modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026): para melhorar a recuperação.
+- [LM Studio vs Jan vs GPT4All](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all): os apps além dos documentos.
+- [Converse com mais de 1.000 PDFs](/pt/power-local-llm/chat-with-1000-pdfs-locally): para acervos grandes.
+- [RAG explicado](/pt/prompt-engineering/rag-explained): como funciona a recuperação.
+- [Hub Power Local LLM](/pt/power-local-llm): todos os guias.
+- [formatos no código do AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [documentação do AnythingLLM sobre anexar e incorporar](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [README do AnythingLLM, com telemetria](https://github.com/Mintplex-Labs/anything-llm)
+- [locais de armazenamento do AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [documentação do LM Studio sobre documentos](https://lmstudio.ai/docs/app/basics/rag)
+- [política de privacidade do LM Studio](https://lmstudio.ai/app-privacy)
+- [histórico de versões do LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [ajustes de documentos no código do Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [página de privacidade do Jan](https://jan.ai/docs/desktop/privacy)
+- [versões do Jan](https://github.com/janhq/jan/releases)
+- AnythingLLM, LM Studio e Jan comparados no chat com documentos: formatos, OCR, privacidade e licenças, com base na documentação oficial e no código.
+- Apps de desktop de IA local com RAG integrado
+- Chat com documentos, espaços de trabalho, OCR integrado e muitos formatos. Licença MIT.
+- Anexe PDF, DOCX ou TXT; documentos longos são consultados com RAG. Proprietário.
+- Anexos integrados com recuperação ajustável. Apache 2.0.
+- تحدّث مع ملفات PDF والجداول على جهازك: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص.
+- تتيح AnythingLLM وLM Studio وJan الدردشة مع مستنداتك على جهازك. مقارنة الصيغ والتعرف الضوئي وبيانات الاستخدام والتراخيص.
+- المبتدئون والموظفون الذين يريدون الدردشة محلياً مع ملفات PDF والعقود والملاحظات دون إعداد قاعدة بيانات متجهية أو Python.
+- **AnythingLLM وLM Studio وJan ثلاثة تطبيقات لسطح المكتب تتيح لك إضافة ملف PDF وطرح الأسئلة عنه دون إعداد قاعدة بيانات متجهية أو Python. يقرأ AnythingLLM أكبر عدد من الصيغ، ومنها ملفات PDF الممسوحة ضوئياً بفضل OCR المدمج. وLM Studio بسيط: أرفق ملف PDF أو DOCX أو TXT بالمحادثة. أما Jan فمفتوح المصدر (
+- أي تطبيق ذكاء اصطناعي محلي يتضمن RAG مدمجاً للدردشة مع ملفات PDF؟
+- اختر AnythingLLM لأوسع دعم للصيغ وللملفات الممسوحة ضوئياً ولمساحات عمل قابلة لإعادة الاستخدام. اختر LM Studio لسؤال سريع عن ملف PDF أو Word أو نصي. اختر Jan إن أردت تطبيقاً مفتوح المصدر تضبط فيه حجم المقاطع وعدد الفقرات المسترجعة. ومع نموذج محلي تعالج الثلاثة المستندات محلياً.
+- AnythingLLM: ترخيص MIT، وOCR مدمج، ومساحات عمل تحتفظ بالمستندات
+- LM Studio: برنامج مملوك، ترفق PDF أو DOCX أو TXT بالمحادثة مباشرة
+- Jan: ترخيص Apache 2.0، المرفقات مدمجة، وإعدادات الاسترجاع قابلة للتعديل
+- اختبر كل تطبيق بمستنداتك وتحقق من الفقرة المستشهد بها
+- **AnythingLLM** يقرأ PDF وملفات Office وEPUB والنصوص وصفحات الويب والصوت والصور، ويشغّل OCR على ملفات PDF الخالية من النص.
+- **LM Studio** يحتاج إلى إعداد قليل جداً: المستندات القصيرة تُرسل كاملة إلى النموذج والطويلة يُبحث فيها عبر RAG.
+- **Jan** يتضمن إرفاق المستندات، ويقرأ PDF وOffice وCSV وHTML، ويتيح تغيير حجم المقطع والتداخل وTop-K.
+- **الخصوصية تختلف:** يصرّح LM Studio بأنه بلا قياس عن بُعد، ويطلب Jan موافقتك قبل جمع التحليلات، ويجمع AnythingLLM أحداث استخدام مجهولة يمكنك إيقافها.
+- **المحلي لا يعني الامتثال:** المعالجة على جهازك مفيدة، لكنها وحدها لا تستوفي أنظمة حماية البيانات أو واجبات السرية المهنية.
+- كيف تختلف AnythingLLM وLM Studio وJan في 2026؟
+- يلخّص الجدول ما توثقه المشاريع أو تتضمنه شيفرتها المصدرية، وليس اختباراً للسرعة أو الدقة.
+- PDF وDOCX وPPTX وXLSX وEPUB وTXT وMD وغيرها
+- بلا قياس عن بُعد (حسب الشركة)
+- PDF وDOCX وPPTX وXLSX وCSV وHTML وTXT وMD
+- أحدث الإصدارات: AnythingLLM 1.21.0 في 11 ديسمبر 2026، وLM Studio 0.4.31 في 9 ديسمبر 2026، وJan 0.8.8 في 28 أكتوبر 2026.
+- **اختر أولاً حسب صيغة الملف، ثم حسب تكرار استخدامك للمستندات نفسها.**
+- ملفات ممسوحة ضوئياً أو صور صفحات
+- كتب EPUB أو صفحات ويب أو تسجيلات
+- جداول في تطبيق تحليلاته بالموافقة
+- المصدر المفتوح شرط إلزامي
+- **هذه مقارنة مكتبية وليست تجربة عملية.** قرأنا الوثائق الرسمية وصفحات الخصوصية والشيفرة المصدرية العامة للمشاريع الثلاثة. لم نقس السرعة أو استهلاك الذاكرة أو دقة الإجابات، لذلك لا تمنح هذه الصفحة درجات لها.
+- AnythingLLM: أوسع دعم للصيغ
+- **ينظّم AnythingLLM المستندات في مساحات عمل تبقى متاحة عبر المحادثات.** يمكنك إرفاق ملف بمحادثة واحدة (النص كاملاً) أو تضمينه في مساحة العمل (RAG).
+- **التثبيت:** تطبيق لأنظمة macOS وWindows وLinux من [anythingllm.com](https://anythingllm.com).
+- **الصيغ:** PDF وDOCX وPPTX وXLSX وODT وODP وEPUB وTXT وMD وHTML وCSV وJSON وMBOX والصور وملفات الصوت والفيديو التي تُحوّل إلى نص.
+- **الملفات الممسوحة:** إذا خلا ملف PDF من النص يشغّل التطبيق OCR. اللغة الافتراضية هي الإنجليزية، فراجع النتائج في المستندات العربية.
+- **نموذج التضمين:** الافتراضي all-MiniLM-L6-v2 ومصنّف في قائمة النماذج للإنجليزية. يمكنك اختيار نموذج متعدد اللغات أو Ollama أو LM Studio أو LocalAI أو مزود سحابي، ثم إعادة تضمين المستندات.
+- **الاسترجاع:** تُمرَّر 4 مقتطفات افتراضياً، وحجم المقطع 1000 حرف.
+- **بيانات الاستخدام:** القياس المجهول عن بُعد مفعّل افتراضياً، ويمكن إيقافه من قسم Privacy في الإعدادات.
+- أنشئ مساحة عمل لكل مشروع. المستند المضمَّن متاح لكل المحادثات في المساحة، وفي وضع تعدد المستخدمين عبر Docker لكل من يملك صلاحية الوصول.
+- LM Studio: أرفق الملف واسأل
+- **في LM Studio ترفق المستند بالمحادثة ثم تسأل.** وفقاً [لوثائق LM Studio](https://lmstudio.ai/docs/app/basics/rag)، يُضاف الملف كاملاً إذا اتسع له سياق النموذج، أما الطويل جداً فيُعالج عبر RAG.
+- **التثبيت:** تطبيق لأنظمة macOS وWindows وLinux من [lmstudio.ai](https://lmstudio.ai).
+- **الصيغ:** تذكر الوثائق ‎.pdf و‎.docx و‎.txt فقط.
+- **النطاق:** المرفقات تخص المحادثة التي أضفتها فيها.
+- **صياغة السؤال:** تنصح الوثائق بتضمين أكبر قدر من السياق في السؤال.
+- **الخصوصية:** تقول [سياسة الخصوصية](https://lmstudio.ai/app-privacy) إن التطبيق بلا قياس عن بُعد وإن المحادثات والمستندات المحلية لا تُرسل. لكن فحص التحديثات والبحث عن النماذج يتصلان بخوادم الشركة.
+- **الخيار السحابي:** يقدم LM Studio أيضاً خدمات سحابية مدفوعة، وعند استخدامها تُرسل أوامرك ومرفقاتك للمعالجة.
+- أطلقت الشركة كذلك LM Studio Bionic، وهو تطبيق وكيل منفصل. هذا القسم عن تطبيق LM Studio لسطح المكتب.
+- Jan: مفتوح المصدر مع استرجاع قابل للضبط
+- **يتضمن Jan إرفاق المستندات ضمن التطبيق دون الحاجة إلى إضافة منفصلة.** تُضاف الملفات القصيرة كاملة، وتُقسّم الأطول وتُضمَّن محلياً.
+- **التثبيت:** تطبيق لأنظمة macOS وWindows وLinux من [jan.ai](https://jan.ai).
+- **الصيغ:** PDF وDOCX وPPTX وXLSX وCSV وHTML وTXT وMarkdown وملفات نصية أخرى.
+- **الحجم:** الحد الافتراضي 100 MB للمستند ويمكن رفعه إلى 200 MB.
+- **الاسترجاع:** الافتراضي مقاطع من 512 حرفاً وتداخل 64 حرفاً وTop-K 3، وكلها قابلة للتغيير.
+- **نموذج التضمين:** إن لم يُحدَّد نموذج يثبّت Jan النموذج all-MiniLM-L6-v2.
+- **بيانات الاستخدام:** وفق [صفحة الخصوصية](https://jan.ai/docs/desktop/privacy) لا يُجمع شيء قبل موافقتك.
+- إذا فاتت Jan معلومات في مستند طويل فارفع Top-K أو حجم المقطع. النص المسترجع الأكبر يتطلب نافذة سياق أوسع.
+- ما الأسئلة التي تكشف إن كانت الدردشة مع المستندات تعمل؟
+- **اطرح الأسئلة الخمسة نفسها في كل تطبيق على مستند تعرفه جيداً.**
+- ما مهلة الإشعار في هذا العقد؟
+- اقتبس الجملة الخاصة بإنهاء العقد.
+- أي الأقسام تذكر أ و ب معاً؟
+- هل يتناقض المستند بشأن السعر؟
+- اسأل عن شيء لا يحتويه الملف.
+- كيف تتحقق من الاستشهادات؟
+- **الاستشهاد دليل يحتاج إلى فحص وليس برهاناً.** قد يختار الاسترجاع فقرة خاطئة، وقد يسيء النموذج المحلي قراءة الصحيحة.
+- **افتح الفقرة:** يعرض AnythingLLM مصادر إجاباته، فافتحها واقرأها.
+- **ابحث في الأصل:** إن ذكر التطبيق اسم الملف فقط فابحث فيه عن الكلمات المقتبسة.
+- **وضع النص الكامل:** عند إضافة ملف قصير كاملاً قد لا توجد فقرة مسترجعة لفحصها.
+- **الحالات الحساسة:** ينبغي أن يتحقق إنسان من كل معلومة قانونية أو طبية أو مالية.
+- ماذا يحدث مع المستندات الكبيرة؟
+- **تستخدم التطبيقات الثلاثة الاسترجاع أو تعرضه عندما يتجاوز المستند سياق النموذج.** ولم نجد في المصادر حداً أقصى موثوقاً لعدد المستندات.
+- **AnythingLLM:** إذا تجاوز المرفق نافذة السياق يعرض التطبيق تضمينه.
+- **LM Studio:** تُعالج المستندات الطويلة جداً عبر RAG تلقائياً.
+- **Jan:** في الوضع التلقائي يُدرج الملف مباشرة إذا كان دون 75% من السياق، وإلا يُضمَّن.
+- **التلخيص أصعب:** يعيد الاسترجاع فقرات قليلة، فلخّص فصلاً بعد فصل.
+- **انتقل إلى إعداد على خادم عندما يحتاج عدة أشخاص إلى المستندات نفسها أو تحتاج إلى تحكم أكبر.**
+- **الفرق:** تعدد المستخدمين والصلاحيات في AnythingLLM متاحان في نسخة Docker.
+- **تقسيم مخصص:** ابنِ مساراً باستخدام LlamaIndex أو LangChain.
+- **بحث عبر مصادر متعددة:** استخدم قاعدة متجهية موحدة مثل Qdrant أو PostgreSQL مع pgvector.
+- **واجهة برمجية لبرامجك:** شغّل AnythingLLM على Docker أو Open WebUI.
+- ما أداة سطح المكتب التي تفهرس PDF والجداول لذكاء اصطناعي محلي؟
+- يقرأ AnythingLLM ملفات PDF وXLSX، ويقرأ Jan ملفات PDF وXLSX وCSV. أما وثائق LM Studio فتذكر PDF وDOCX وTXT فقط. راجع نتائج الجداول الكبيرة بعناية لأن التقسيم قد يفصل القيم عن عناوين الأعمدة.
+- هل تقرأ ملفات PDF الممسوحة ضوئياً؟
+- يشغّل AnythingLLM تلقائياً OCR عند خلو الملف من النص. لم نجد OCR في LM Studio ولا في محلل المستندات لدى Jan، فأضف طبقة نصية أولاً بأداة مثل OCRmyPDF.
+- هل يعمل RAG المدمج دون اتصال؟
+- نعم، بعد تنزيل التطبيق ونموذج الدردشة وعند الحاجة نموذج التضمين أو بيانات OCR. أما التنزيل وفحص التحديثات واستيراد صفحات الويب فتحتاج إلى اتصال.
+- مع نموذج وتضمين محليين تتم المعالجة على جهازك. ويتغير ذلك إذا ربطت نموذجاً أو خدمة سحابية. أما إحصاءات الاستخدام فمسألة مستقلة، فراجع إعدادات كل تطبيق.
+- هل يمكن استخدامها مع سجلات طبية أو قانونية حساسة؟
+- المعالجة المحلية تقلل من يمكنه الاطلاع على البيانات، لكنها لا تجعل استخدامك ممتثلاً لنظام حماية البيانات الشخصية أو GDPR أو HIPAA أو السرية المهنية. ما زلت تحتاج إلى تشفير القرص وضبط الوصول ومدة للاحتفاظ، وفي المؤسسات إلى موافقة مسؤول حماية البيانات. هذه ليست استشارة قانونية.
+- كم مستنداً يمكنني تحميله؟
+- لم نجد حداً ثابتاً في المصادر التي قرأناها. يعتمد ذلك على الذاكرة والقرص ونموذج التضمين وطول المستندات. أضف الملفات على دفعات واختبر الاسترجاع.
+- أين يخزن AnythingLLM مستنداتي؟
+- وفق وثائقه: ‎~/Library/Application Support/anythingllm-desktop/storage على macOS، و‎%APPDATA%\\anythingllm-desktop\\storage على Windows، و‎~/.config/anythingllm-desktop/storage على Linux.
+- هل تذكر الإجابات مصادرها؟
+- يعرض AnythingLLM المصادر في المحادثة. وفي Jan إعداد يحدد عدد الاستشهادات المعادة. ولا تصف صفحة LM Studio الخاصة بالمستندات ميزة استشهاد، فاطلب من النموذج اقتباس الفقرة ثم تحقق منها.
+- هل يمكنني تغيير نموذج التضمين؟
+- نعم في AnythingLLM، ثم يجب إعادة تضمين المستندات. ويستخدم Jan نموذجاً محلياً يثبته افتراضياً. ولا تصف صفحة LM Studio طريقة للاختيار.
+- AnythingLLM (MIT) وJan (Apache 2.0) مفتوحا المصدر. أما LM Studio فمملوك، وتسمح شروطه بالاستخدام الشخصي والداخلي في العمل وتذكر أن بعض الميزات قد تكون مدفوعة.
+- [مقارنة AnythingLLM وPrivateGPT وOpen WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): أدوات RAG على الخادم.
+- [RAG محلي لملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step): دليل Ollama وAnythingLLM.
+- [نماذج التضمين لـRAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026): لتحسين الاسترجاع.
+- [LM Studio مقابل Jan مقابل GPT4All](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all): مقارنة أوسع للتطبيقات.
+- [الدردشة مع أكثر من 1000 ملف PDF](/ar/power-local-llm/chat-with-1000-pdfs-locally): للمكتبات الكبيرة.
+- [شرح RAG](/ar/prompt-engineering/rag-explained): كيف يعمل الاسترجاع.
+- [مركز Power Local LLM](/ar/power-local-llm): كل الأدلة.
+- [صيغ الملفات في شيفرة AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [وثائق AnythingLLM حول الإرفاق والتضمين](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [ملف README لـAnythingLLM ويشمل القياس عن بُعد](https://github.com/Mintplex-Labs/anything-llm)
+- [مواقع التخزين في AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)
+- [وثائق LM Studio حول الدردشة مع المستندات](https://lmstudio.ai/docs/app/basics/rag)
+- [سياسة خصوصية LM Studio](https://lmstudio.ai/app-privacy)
+- [سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [إعدادات المستندات في شيفرة Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [صفحة خصوصية Jan](https://jan.ai/docs/desktop/privacy)
+- [إصدارات Jan](https://github.com/janhq/jan/releases)
+- مقارنة الدردشة المدمجة مع المستندات في AnythingLLM وLM Studio وJan: الصيغ وOCR والخصوصية والتراخيص، استناداً إلى الوثائق الرسمية والشيفرة المصدرية.
+- تطبيقات ذكاء اصطناعي محلي لسطح المكتب مع RAG مدمج
+- دردشة مع المستندات بمساحات عمل وOCR مدمج وصيغ كثيرة. ترخيص MIT.
+- أرفق PDF أو DOCX أو TXT، وتُبحث المستندات الطويلة عبر RAG. برنامج مملوك.
+- إرفاق مدمج للمستندات مع إعدادات استرجاع قابلة للضبط. Apache 2.0.
+- https://www.promptquorum.com/ar/power-local-llm
+- https://www.promptquorum.com/ar/power-local-llm/local-ai-app-with-built-in-rag
+- 내 PC에서 PDF·스프레드시트와 대화하기: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python이 필요 없습니다.
+- AnythingLLM, LM Studio, Jan은 내 PC에서 문서와 대화할 수 있습니다. 지원 형식, OCR, 사용 데이터, 라이선스를 비교합니다.
+- 벡터 DB나 Python 설정 없이 PDF, 계약서, 메모와 로컬에서 대화하려는 초보자와 실무자.
+- **AnythingLLM, LM Studio, Jan은 벡터 데이터베이스나 Python 설정 없이 PDF를 추가하고 질문할 수 있는 데스크톱 앱입니다. AnythingLLM은 지원 형식이 가장 많고 내장 OCR로 스캔 PDF도 읽습니다. LM Studio는 간단하며 PDF, DOCX, TXT를 채팅에 첨부하면 됩니다. Jan은 오픈 소스(Apache 2.0)이며 스프레드시트와 프레젠테이션도 읽습니다. 앱과 모델을 내려받은 뒤에는 세 앱 모두 문서를 내 컴퓨터에서 처리할 수 있습니다.**
+- PDF와 대화할 수 있는 RAG 내장 로컬 AI 앱은 무엇입니까?
+- 가장 많은 형식, 스캔 PDF, 재사용 가능한 워크스페이스가 필요하면 AnythingLLM을, PDF·Word·텍스트 파일에 빠르게 질문하려면 LM Studio를, 청크 크기와 검색 구절 수를 조절할 수 있는 오픈 소스 앱을 원하면 Jan을 선택하십시오. 로컬 모델을 쓰면 세 앱 모두 문서를 로컬에서 처리합니다.
+- AnythingLLM: MIT 라이선스, 내장 OCR, 문서를 유지하는 워크스페이스
+- LM Studio: 독점 소프트웨어, PDF·DOCX·TXT를 채팅에 바로 첨부
+- Jan: Apache 2.0, 첨부 기능 내장, 검색 설정 조절 가능
+- 본인 문서로 시험하고 인용된 구절을 확인하십시오
+- **AnythingLLM**은 PDF, Office 파일, EPUB, 텍스트, 웹페이지, 오디오, 이미지를 읽고 텍스트가 없는 PDF에는 OCR을 실행합니다.
+- **LM Studio**는 설정이 거의 필요 없습니다. 짧은 문서는 전체가 모델에 전달되고 긴 문서는 RAG로 검색합니다.
+- **Jan**은 문서 첨부를 내장하고 PDF, Office, CSV, HTML을 읽으며 청크 크기, 중첩, Top-K를 바꿀 수 있습니다.
+- **개인정보 처리 방식이 다릅니다:** LM Studio는 텔레메트리가 없다고 밝히고, Jan은 수집 전에 동의를 구하며, AnythingLLM은 끌 수 있는 익명 사용 이벤트를 수집합니다.
+- **로컬이 곧 법규 준수는 아닙니다:** 내 PC에서 처리하면 도움이 되지만 그것만으로 개인정보 보호법이나 비밀유지 의무를 충족하지는 않습니다.
+- 2026년 AnythingLLM, LM Studio, Jan은 어떻게 다릅니까?
+- 각 프로젝트의 문서와 소스 코드에 있는 내용을 정리한 표이며, 속도나 정확도 벤치마크가 아닙니다.
+- PDF, DOCX, PPTX, XLSX, EPUB, TXT, MD 등
+- PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD
+- 최신 릴리스: AnythingLLM 1.21.0(2026년 12월 11일), LM Studio 0.4.31(2026년 12월 9일), Jan 0.8.8(2026년 10월 28일).
+- **먼저 파일 형식으로, 다음으로 같은 문서를 얼마나 자주 쓰는지로 고르십시오.**
+- **실제 사용 테스트가 아닌 자료 기반 비교입니다.** 세 프로젝트의 공식 문서, 개인정보 페이지, 공개 소스 코드를 확인했습니다. 속도, 메모리 사용량, 답변 정확도는 측정하지 않았으므로 점수를 매기지 않습니다.
+- AnythingLLM: 가장 폭넓은 형식 지원
+- **AnythingLLM은 문서를 워크스페이스로 관리해 여러 대화에서 같은 파일을 쓸 수 있습니다.** 파일을 한 스레드에 첨부(전체 텍스트)하거나 워크스페이스에 임베딩(RAG)할 수 있습니다.
+- **설치:** [anythingllm.com](https://anythingllm.com)에서 macOS, Windows, Linux용 데스크톱 앱을 내려받습니다.
+- **지원 형식:** PDF, DOCX, PPTX, XLSX, ODT, ODP, EPUB, TXT, MD, HTML, CSV, JSON, MBOX, 이미지, 텍스트로 변환되는 오디오·비디오.
+- **스캔 PDF:** PDF에 텍스트가 없으면 OCR을 실행합니다. 기본 OCR 언어는 영어이므로 한국어 결과는 확인하십시오.
+- **임베딩 모델:** 기본값은 all-MiniLM-L6-v2이며 모델 목록에 영어용으로 표시되어 있습니다. 다국어 모델, Ollama, LM Studio, LocalAI, 클라우드로 바꿀 수 있고 바꾼 뒤에는 다시 임베딩해야 합니다.
+- **검색:** 기본적으로 4개의 조각을 모델에 전달하며 청크는 1,000자입니다.
+- **사용 데이터:** 익명 텔레메트리가 기본으로 켜져 있으며 설정의 Privacy에서 끌 수 있습니다.
+- 프로젝트마다 워크스페이스를 만드십시오. 임베딩한 문서는 해당 워크스페이스의 모든 스레드에서, Docker 다중 사용자 환경에서는 권한이 있는 모든 사용자가 쓸 수 있습니다.
+- **LM Studio에서는 문서를 채팅에 첨부하고 질문하면 됩니다.** [LM Studio 문서](https://lmstudio.ai/docs/app/basics/rag)에 따르면 컨텍스트에 들어가는 파일은 전체가 추가되고, 매우 긴 파일은 RAG로 처리합니다.
+- **설치:** [lmstudio.ai](https://lmstudio.ai)에서 macOS, Windows, Linux용을 내려받습니다.
+- **지원 형식:** 문서에는 .pdf, .docx, .txt가 명시되어 있습니다.
+- **범위:** 첨부 파일은 추가한 채팅 세션에 속합니다.
+- **질문 요령:** 질문에 가능한 한 많은 맥락을 담으라고 안내합니다.
+- **개인정보:** [개인정보 처리방침](https://lmstudio.ai/app-privacy)은 텔레메트리가 없고 로컬 대화와 문서는 전송되지 않는다고 밝힙니다. 업데이트 확인과 모델 검색은 회사 서버에 접속합니다.
+- **클라우드 옵션:** 유료 클라우드 서비스도 있으며, 사용하면 프롬프트와 첨부 파일이 전송됩니다.
+- 회사는 별도의 에이전트 앱인 LM Studio Bionic도 출시했습니다. 이 절은 LM Studio 데스크톱 앱을 다룹니다.
+- Jan RAG: 검색 설정을 조절하는 오픈 소스
+- **Jan은 문서 첨부 기능을 내장하고 있어 별도 확장 기능을 설치할 필요가 없습니다.** 짧은 파일은 전체가 채팅에 들어가고 긴 파일은 나누어 로컬에서 임베딩합니다.
+- **설치:** [jan.ai](https://jan.ai)에서 macOS, Windows, Linux용을 내려받습니다.
+- **지원 형식:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown 등.
+- **파일 크기:** 기본 한도는 문서당 100 MB이며 200 MB까지 올릴 수 있습니다.
+- **검색 설정:** 기본값은 청크 512자, 중첩 64자, Top-K 3이며 모두 변경할 수 있습니다.
+- **임베딩 모델:** 설정이 없으면 all-MiniLM-L6-v2를 설치합니다.
+- **사용 데이터:** Jan의 [개인정보 페이지](https://jan.ai/docs/desktop/privacy)에 따르면 동의하기 전에는 아무것도 수집하지 않습니다.
+- 긴 문서에서 내용을 놓치면 Top-K나 청크 크기를 늘리십시오. 검색 텍스트가 많을수록 더 큰 컨텍스트가 필요합니다.
+- 문서 채팅이 제대로 작동하는지 어떻게 확인합니까?
+- **잘 아는 문서로 각 앱에 같은 다섯 가지 질문을 하십시오.**
+- **인용은 확인해야 할 단서이지 증거가 아닙니다.** 검색이 틀린 구절을 고를 수 있고, 로컬 모델이 맞는 구절을 잘못 읽을 수도 있습니다.
+- **구절 열기:** AnythingLLM은 답변의 출처를 표시합니다. 열어서 읽으십시오.
+- **원본 검색:** 파일명만 알려 주면 인용된 단어를 원본에서 검색하십시오.
+- **전체 텍스트 모드:** 짧은 파일이 전체로 전달되면 확인할 개별 구절이 없을 수 있습니다.
+- **중요한 용도:** 법률·의료·재무 내용은 사람이 원문과 대조해야 합니다.
+- **문서가 컨텍스트에 들어가지 않으면 세 앱 모두 검색 방식을 사용하거나 제안합니다.** 확인한 자료에는 신뢰할 만한 최대 문서 수가 없었습니다.
+- **AnythingLLM:** 첨부가 컨텍스트를 초과하면 임베딩을 제안합니다.
+- **LM Studio:** 매우 긴 문서는 자동으로 RAG를 사용합니다.
+- **Jan:** Auto 모드에서는 컨텍스트의 75% 미만일 때만 직접 넣고, 그 이상이면 임베딩합니다.
+- **요약은 더 어렵습니다:** 검색은 몇 개 구절만 가져오므로 장별로 요약하십시오.
+- **여러 사람이 같은 문서를 써야 하거나 더 세밀한 제어가 필요하면 서버 구성으로 옮기십시오.**
+- **팀 사용:** AnythingLLM의 다중 사용자와 권한 기능은 Docker 버전에 있습니다.
+- **맞춤 청킹:** LlamaIndex나 LangChain으로 구성합니다.
+- **여러 출처 통합 검색:** Qdrant나 pgvector 같은 공용 벡터 DB를 사용합니다.
+- **자체 소프트웨어용 API:** Docker의 AnythingLLM이나 Open WebUI를 운영합니다.
+- PDF와 스프레드시트를 색인하는 데스크톱 도구는 무엇입니까?
+- AnythingLLM은 PDF와 XLSX를, Jan은 PDF, XLSX, CSV를 읽습니다. LM Studio 문서에 나온 첨부 형식은 PDF, DOCX, TXT뿐입니다. 큰 표는 나뉘면서 값과 열 제목이 분리될 수 있으니 확인하십시오.
+- AnythingLLM은 PDF에 텍스트가 없으면 자동으로 OCR을 실행합니다. LM Studio와 Jan의 문서 파서에서는 OCR을 확인하지 못했으므로 OCRmyPDF 등으로 먼저 텍스트 레이어를 추가하십시오.
+- 예. 앱, 채팅 모델, 필요한 경우 임베딩 모델이나 OCR 언어 데이터를 내려받은 뒤에는 작동합니다. 다운로드, 업데이트 확인, 웹페이지 가져오기에는 연결이 필요합니다.
+- 로컬 모델과 로컬 임베더를 쓰면 처리는 내 PC에서 이루어집니다. 클라우드 모델이나 서비스를 연결하면 달라집니다. 사용 통계는 별개이므로 각 앱의 설정을 확인하십시오.
+- 민감한 의료·법률 문서에 사용할 수 있습니까?
+- 로컬 처리는 데이터에 접근하는 주체를 줄이지만, 그것만으로 개인정보 보호법, HIPAA, 비밀유지 의무를 충족하지는 않습니다. 디스크 암호화, 접근 통제, 보관 기간 규칙이 필요하고 조직에서는 개인정보 보호책임자의 승인이 필요합니다. 법률 자문이 아닙니다.
+- 확인한 자료에는 고정된 상한이 없었습니다. 메모리, 디스크, 임베딩 모델, 문서 길이에 따라 다릅니다. 나누어 추가하면서 검색 결과를 시험하십시오.
+- AnythingLLM은 문서를 어디에 저장합니까?
+- 공식 문서에 따르면 macOS는 ~/Library/Application Support/anythingllm-desktop/storage, Windows는 %APPDATA%\\anythingllm-desktop\\storage, Linux는 ~/.config/anythingllm-desktop/storage입니다.
+- AnythingLLM은 채팅에 출처를 표시합니다. Jan에는 반환하는 인용 수를 제한하는 설정이 있습니다. LM Studio의 문서 채팅 안내에는 인용 기능 설명이 없으므로 해당 구절을 인용하게 한 뒤 확인하십시오.
+- AnythingLLM에서는 가능하며 이후 문서를 다시 임베딩해야 합니다. Jan은 기본으로 설치하는 로컬 모델을 사용합니다. LM Studio의 문서 채팅 안내에는 선택 방법이 없습니다.
+- AnythingLLM(MIT)과 Jan(Apache 2.0)은 오픈 소스입니다. LM Studio는 독점 소프트웨어이며, 약관은 개인 및 사내 업무 사용을 허용하고 일부 기능은 유료일 수 있다고 안내합니다.
+- [AnythingLLM, PrivateGPT, Open WebUI 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): 서버형 RAG 도구.
+- [PDF 로컬 RAG 단계별 구축](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step): Ollama와 AnythingLLM 튜토리얼.
+- [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026): 검색 품질을 높일 때.
+- [LM Studio, Jan, GPT4All 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all): 문서 채팅 외의 비교.
+- [1,000개 이상의 PDF와 로컬 채팅](/ko/power-local-llm/chat-with-1000-pdfs-locally): 대규모 자료용.
+- [RAG 설명](/ko/prompt-engineering/rag-explained): 검색 증강의 원리.
+- [Power Local LLM 허브](/ko/power-local-llm): 전체 가이드.
+- [AnythingLLM 소스 코드의 지원 형식](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)
+- [AnythingLLM 문서: 첨부와 임베딩](https://docs.anythingllm.com/chatting-with-documents/introduction)
+- [AnythingLLM README(텔레메트리 포함)](https://github.com/Mintplex-Labs/anything-llm)
+- [AnythingLLM 저장 위치](https://docs.anythingllm.com/installation-desktop/storage)
+- [LM Studio 문서: 문서와 채팅](https://lmstudio.ai/docs/app/basics/rag)
+- [LM Studio 개인정보 처리방침](https://lmstudio.ai/app-privacy)
+- [LM Studio 변경 기록](https://lmstudio.ai/changelog/lmstudio)
+- [Jan 소스 코드의 문서 설정](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)
+- [Jan 개인정보 페이지](https://jan.ai/docs/desktop/privacy)
+- [Jan 릴리스](https://github.com/janhq/jan/releases)
+- 공식 문서와 소스 코드를 바탕으로 AnythingLLM, LM Studio, Jan의 내장 문서 채팅을 지원 형식, OCR, 개인정보, 라이선스로 비교합니다.
+- 워크스페이스, 내장 OCR, 다양한 형식을 지원하는 문서 채팅. MIT 라이선스.
+- PDF, DOCX, TXT를 채팅에 첨부하고 긴 문서는 RAG로 검색. 독점.
+- 검색 설정을 조절할 수 있는 문서 첨부 내장. Apache 2.0.
