@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Environment variables change how the server behaves.** Run `ollama serve --help` to list the variables your version supports.',
           ],
           items: [
-            '`OLLAMA_HOST` -- Bind address (default `127.0.0.1:11434`). `0.0.0.0:11434` makes the API reachable from other devices on your network.',
+            '`OLLAMA_HOST` -- Bind address (default `127.0.0.1:11434`). `0.0.0.0:11434` makes the API reachable from other devices on your network. Ollama has no built-in authentication, so only do this behind a firewall or an authenticated reverse proxy.',
             '`OLLAMA_MODELS` -- Where models are stored (see the storage FAQ for the default paths).',
             '`OLLAMA_KEEP_ALIVE` -- How long a model stays loaded after its last request (default 5 minutes).',
             '`OLLAMA_CONTEXT_LENGTH` -- Default context window in tokens (default depends on VRAM: 4k under 24 GiB, 32k from 24 GiB, 256k from 48 GiB).',
@@ -593,7 +593,7 @@ schema: {
           id: 'env-variables',
           title: 'Variáveis de ambiente importantes',
           items: [
-            '`OLLAMA_HOST` -- Endereço de escuta (padrão `127.0.0.1:11434`). `0.0.0.0:11434` torna a API acessível a outros dispositivos da rede.',
+            '`OLLAMA_HOST` -- Endereço de escuta (padrão `127.0.0.1:11434`). `0.0.0.0:11434` torna a API acessível a outros dispositivos da rede. O Ollama não tem autenticação integrada, então faça isso apenas atrás de um firewall ou de um proxy reverso com autenticação.',
             '`OLLAMA_MODELS` -- Onde os modelos ficam armazenados (caminhos padrão na FAQ sobre armazenamento).',
             '`OLLAMA_KEEP_ALIVE` -- Por quanto tempo um modelo permanece carregado após a última requisição (padrão 5 minutos).',
             '`OLLAMA_CONTEXT_LENGTH` -- Janela de contexto padrão em tokens (depende da VRAM: 4k abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB).',
@@ -602,7 +602,7 @@ schema: {
             '`OLLAMA_FLASH_ATTENTION` -- `1` força o Flash Attention, `0` o desativa (normalmente o Ollama decide sozinho).',
             '`OLLAMA_KV_CACHE_TYPE` -- Quantização do cache K/V: `f16` (padrão), `q8_0` ou `q4_0`; requer Flash Attention.',
           ],
-          codeBlock: '# Exemplos de configuração\nexport OLLAMA_HOST=0.0.0.0       # Permitir acesso da rede local\nexport OLLAMA_KEEP_ALIVE=30m     # Manter modelo em memória por 30 min\nexport OLLAMA_MODELS=/data/models # Usar diretório alternativo de modelos\n\n# Reiniciar Ollama após mudanças\nkillall ollama && ollama serve',
+          codeBlock: '# Exemplos de configuração\nexport OLLAMA_KEEP_ALIVE=30m     # Manter modelo em memória por 30 min\nexport OLLAMA_MODELS=/data/models # Usar diretório alternativo de modelos\n\n# Reiniciar Ollama após mudanças\nkillall ollama && ollama serve',
           codeLanguage: 'bash',
           content: [
             '**As variáveis de ambiente alteram o comportamento do servidor.** Execute `ollama serve --help` para listar as variáveis que a sua versão aceita.',
@@ -885,7 +885,7 @@ schema: {
             '**Umgebungsvariablen ändern das Verhalten des Servers.** Mit `ollama serve --help` listen Sie die Variablen auf, die Ihre Version unterstützt.',
           ],
           items: [
-            '`OLLAMA_HOST` -- Bindeadresse (Standard `127.0.0.1:11434`). Mit `0.0.0.0:11434` ist die API von anderen Geräten im Netzwerk erreichbar.',
+            '`OLLAMA_HOST` -- Bindeadresse (Standard `127.0.0.1:11434`). Mit `0.0.0.0:11434` ist die API von anderen Geräten im Netzwerk erreichbar. Ollama hat keine eingebaute Authentifizierung; tun Sie das nur hinter einer Firewall oder einem Reverse-Proxy mit Authentifizierung.',
             '`OLLAMA_MODELS` -- Speicherort der Modelle (Standardpfade siehe FAQ zum Speicherort).',
             '`OLLAMA_KEEP_ALIVE` -- Wie lange ein Modell nach der letzten Anfrage geladen bleibt (Standard 5 Minuten).',
             '`OLLAMA_CONTEXT_LENGTH` -- Standard-Kontextfenster in Token (Standard abhängig vom VRAM: 4k unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB).',
@@ -1271,7 +1271,7 @@ schema: {
             '**Les variables d\'environnement modifient le comportement du serveur.** Lancez `ollama serve --help` pour lister celles que votre version prend en charge.',
           ],
           items: [
-            '`OLLAMA_HOST` -- Adresse d\'écoute (par défaut `127.0.0.1:11434`). `0.0.0.0:11434` rend l\'API accessible depuis d\'autres appareils du réseau.',
+            '`OLLAMA_HOST` -- Adresse d\'écoute (par défaut `127.0.0.1:11434`). `0.0.0.0:11434` rend l\'API accessible depuis d\'autres appareils du réseau. Ollama n\'a pas d\'authentification intégrée : ne le faites que derrière un pare-feu ou un reverse proxy avec authentification.',
             '`OLLAMA_MODELS` -- Emplacement de stockage des modèles (chemins par défaut dans la FAQ sur le stockage).',
             '`OLLAMA_KEEP_ALIVE` -- Durée pendant laquelle un modèle reste chargé après la dernière requête (par défaut 5 minutes).',
             '`OLLAMA_CONTEXT_LENGTH` -- Fenêtre de contexte par défaut en tokens (dépend de la VRAM : 4k sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB).',
@@ -1633,7 +1633,7 @@ schema: {
           title: 'どの環境変数を設定できるか？',
           content: ['**環境変数でサーバーの動作を変更できます。** `ollama serve --help` を実行すると、お使いのバージョンが対応する環境変数を確認できます。'],
           items: [
-            '`OLLAMA_HOST` -- 待ち受けアドレス（既定 `127.0.0.1:11434`）。`0.0.0.0:11434` にすると同じネットワーク上の他のデバイスから API に接続できます。',
+            '`OLLAMA_HOST` -- 待ち受けアドレス（既定 `127.0.0.1:11434`）。`0.0.0.0:11434` にすると同じネットワーク上の他のデバイスから API に接続できます。 Ollama には認証機能が組み込まれていないため、ファイアウォールまたは認証付きのリバースプロキシの内側でのみ行ってください。',
             '`OLLAMA_MODELS` -- モデルの保存先（既定のパスはモデルの保存場所の FAQ を参照）。',
             '`OLLAMA_KEEP_ALIVE` -- 最後のリクエスト後にモデルをロードしたままにする時間（既定 5 分）。',
             '`OLLAMA_CONTEXT_LENGTH` -- 既定のコンテキストウィンドウ（トークン数）。VRAM により変わります（24 GiB 未満は 4k、24 GiB 以上は 32k、48 GiB 以上は 256k）。',
@@ -1979,7 +1979,7 @@ schema: {
             '**Las variables de entorno cambian el comportamiento del servidor.** Ejecuta `ollama serve --help` para ver las variables que admite tu versión.',
           ],
           items: [
-            '`OLLAMA_HOST` -- Dirección de escucha (por defecto `127.0.0.1:11434`). `0.0.0.0:11434` hace que la API sea accesible desde otros dispositivos de la red.',
+            '`OLLAMA_HOST` -- Dirección de escucha (por defecto `127.0.0.1:11434`). `0.0.0.0:11434` hace que la API sea accesible desde otros dispositivos de la red. Ollama no tiene autenticación integrada, así que hazlo solo detrás de un cortafuegos o de un proxy inverso con autenticación.',
             '`OLLAMA_MODELS` -- Dónde se guardan los modelos (rutas por defecto en la FAQ sobre almacenamiento).',
             '`OLLAMA_KEEP_ALIVE` -- Cuánto tiempo sigue cargado un modelo tras la última petición (por defecto 5 minutos).',
             '`OLLAMA_CONTEXT_LENGTH` -- Ventana de contexto por defecto en tokens (depende de la VRAM: 4k por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB).',
@@ -2347,7 +2347,7 @@ schema: {
             '**تغيّر متغيرات البيئة سلوك الخادم.** شغّل `ollama serve --help` لعرض المتغيرات التي يدعمها إصدارك.',
           ],
           items: [
-            '`OLLAMA_HOST` -- عنوان الاستماع (الافتراضي `127.0.0.1:11434`). يجعل `0.0.0.0:11434` الواجهة متاحة للأجهزة الأخرى في شبكتك.',
+            '`OLLAMA_HOST` -- عنوان الاستماع (الافتراضي `127.0.0.1:11434`). يجعل `0.0.0.0:11434` الواجهة متاحة للأجهزة الأخرى في شبكتك. لا يتضمن Ollama مصادقة مدمجة، لذا افعل ذلك فقط خلف جدار حماية أو وكيل عكسي بمصادقة.',
             '`OLLAMA_MODELS` -- مكان تخزين النماذج (المسارات الافتراضية في سؤال مكان التخزين).',
             '`OLLAMA_KEEP_ALIVE` -- مدة بقاء النموذج محمَّلًا بعد آخر طلب (الافتراضي 5 دقائق).',
             '`OLLAMA_CONTEXT_LENGTH` -- نافذة السياق الافتراضية بالرموز (تعتمد على ذاكرة الفيديو: 4k دون 24 GiB، و32k من 24 GiB، و256k من 48 GiB).',
@@ -2711,7 +2711,7 @@ schema: {
           title: '哪些环境变量控制 Ollama？',
           content: ['**环境变量可以改变服务器的行为。** 运行 `ollama serve --help` 可列出你所用版本支持的变量。'],
           items: [
-            '`OLLAMA_HOST` -- 绑定地址（默认 `127.0.0.1:11434`）。设为 `0.0.0.0:11434` 后，网络中的其他设备也能访问该 API。',
+            '`OLLAMA_HOST` -- 绑定地址（默认 `127.0.0.1:11434`）。设为 `0.0.0.0:11434` 后，网络中的其他设备也能访问该 API。 Ollama 没有内置身份验证,因此只能在防火墙或带身份验证的反向代理之后这样做。',
             '`OLLAMA_MODELS` -- 模型的存放位置（默认路径见存储位置的 FAQ）。',
             '`OLLAMA_KEEP_ALIVE` -- 最后一次请求后模型保持加载的时间（默认 5 分钟）。',
             '`OLLAMA_CONTEXT_LENGTH` -- 默认上下文窗口（token 数）；默认值取决于显存（低于 24 GiB 为 4k，24 GiB 起为 32k，48 GiB 起为 256k）。',
@@ -3120,7 +3120,7 @@ schema: {
           title: 'Ollama를 제어하는 환경 변수는 무엇입니까?',
           content: ['**환경 변수로 서버 동작을 바꿀 수 있습니다.** `ollama serve --help`를 실행하면 사용 중인 버전이 지원하는 변수를 볼 수 있습니다.'],
           items: [
-            '`OLLAMA_HOST` -- 바인딩 주소(기본값 `127.0.0.1:11434`). `0.0.0.0:11434`로 설정하면 같은 네트워크의 다른 기기에서 API에 접근할 수 있습니다.',
+            '`OLLAMA_HOST` -- 바인딩 주소(기본값 `127.0.0.1:11434`). `0.0.0.0:11434`로 설정하면 같은 네트워크의 다른 기기에서 API에 접근할 수 있습니다. Ollama에는 내장 인증이 없으므로 방화벽이나 인증이 있는 리버스 프록시 뒤에서만 사용하세요.',
             '`OLLAMA_MODELS` -- 모델 저장 위치(기본 경로는 저장 위치 FAQ 참조).',
             '`OLLAMA_KEEP_ALIVE` -- 마지막 요청 후 모델을 로드된 상태로 유지하는 시간(기본값 5분).',
             '`OLLAMA_CONTEXT_LENGTH` -- 기본 컨텍스트 창(토큰 수). 기본값은 VRAM에 따라 달라집니다(24 GiB 미만 4k, 24 GiB부터 32k, 48 GiB부터 256k).',
