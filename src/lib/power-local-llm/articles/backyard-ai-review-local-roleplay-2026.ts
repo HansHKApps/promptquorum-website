@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -18,11 +18,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AI Review: Local AI Character Chat and Roleplay',
     seoTitle: 'Backyard AI Review: Local Roleplay & Character Chat',
     intro:
-      'Backyard AI ([backyard.ai](https://backyard.ai)), formerly named Faraday.dev, is a free, closed-source desktop app for Windows and Mac built specifically for AI character chat and roleplay. It runs open-source models — Llama, Mistral, Gemma, and community-tuned roleplay fine-tunes such as Fimbulvetr 10.7B — entirely on your own hardware, with no account and no credit card required for local use. Its Character Hub gives you thousands of user-created personas to chat with out of the box, and an optional paid Backyard Cloud tier adds hosted inference for readers without a capable local GPU. The practical question is not whether local roleplay is possible — SillyTavern and RisuAI already prove that — it is whether Backyard AI\'s point-and-click simplicity is worth its closed-source model and curated character library compared with the more open, more configurable frontends covered elsewhere on this site.',
+      "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
     metaDescription:
-      'Backyard AI review 2026: free local roleplay app for Windows and Mac. Character Hub, Fimbulvetr 10.7B, Backyard Cloud pricing ($7/$18/$35), hardware needs, and how it compares with Loci AI and SillyTavern.',
+      "Backyard AI has shut down: desktop apps deprecated in June 2025, data download window closed in November 2026. See alternatives for local roleplay.",
     twitterDescription:
-      'Backyard AI review 2026: free local character chat for Windows/Mac, Character Hub, optional Backyard Cloud tiers, and how it stacks up against SillyTavern, Loci AI, and RisuAI.',
+      "Backyard AI has shut down: desktop apps deprecated in June 2025, data download window closed in November 2026. See alternatives for local roleplay.",
     audience:
       'Roleplay and AI-character-chat users deciding between Backyard AI\'s low-friction local app, its paid cloud tiers, and more configurable local frontends like SillyTavern, Agnai, or RisuAI — covers setup, hardware needs, pricing, and privacy trade-offs.',
     readTime: '9 min read',
@@ -46,20 +46,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16 GB VRAM gaming GPU', 'RTX 4090 24 GB', 'Apple Silicon 36 GB+ unified memory'],
     leadAnswerBlock:
-      '**Backyard AI is the pick for readers who want AI character chat and roleplay running on their own machine without configuring a frontend.** The free desktop app for Windows and Mac needs no account, no credit card, and no manual setup of backends like koboldcpp or text-generation-webui — install it, pick a character from the built-in Character Hub or a community roleplay model like Fimbulvetr 10.7B, and start chatting entirely offline. Readers without a capable GPU can pay for Backyard Cloud ($7–$35/month) to run larger hosted models instead. Readers who want deep prompt-template control, group chats, or a fully open-source stack should compare it with [SillyTavern](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) or [Loci AI](/power-local-llm/loci-ai-review-offline-local-ai).',
+      "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AI has shut down and is no longer an option for new users.",
+          "The desktop apps were deprecated on 25 June 2025.",
+          "For local roleplay, look at SillyTavern or RisuAI instead.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -301,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Backyard AI free?',
-            a: 'Yes, for local mode. The desktop app for Windows and Mac is free to download, needs no account or credit card, and lets you chat with locally downloaded models offline at no cost. Backyard Cloud, the optional hosted tier for larger models and mobile/web access, has a free plan plus three paid tiers: Standard ($7/month), Advanced ($18/month), and Pro ($35/month).',
+            a: "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
           },
           {
             q: 'What was Backyard AI called before?',
@@ -345,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Backyard AI earns its place as the lowest-friction entry point into local AI character chat covered on this site. The combination of a free desktop app, no account requirement, and a Character Hub stocked with thousands of ready-made personas removes the two biggest barriers to trying local roleplay: backend configuration and character-card writing. For readers who outgrow the local model ceiling, Backyard Cloud\'s $7–$35/month tiers scale up to 70B-class models (Midnight Rose 70B, Magnum 72B) without requiring a hardware upgrade, and the referral program pays account credit rather than cash — worth knowing so expectations are set correctly. The trade-off is real: the app is closed-source, offers no group chats, and limits local model choice to a curated list, so readers who want an auditable, fully open, deeply customizable stack should use SillyTavern instead. For everyone else who wants roleplay working in minutes rather than hours, Backyard AI is a strong first stop.',
+          "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
       },
       sources: {
         id: 'sources',
@@ -374,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -382,11 +380,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard-AI-Rezension: Lokaler KI-Charakter-Chat und Rollenspiel',
     seoTitle: 'Backyard-AI-Rezension: Lokales Rollenspiel & Charakter-Chat',
     intro:
-      'Backyard AI ([backyard.ai](https://backyard.ai)), früher Faraday.dev genannt, ist eine kostenlose, closed-source Desktop-App für Windows und Mac, die speziell für KI-Charakter-Chat und Rollenspiel entwickelt wurde. Sie führt Open-Source-Modelle — Llama, Mistral, Gemma und community-getunte Rollenspiel-Fine-Tunes wie Fimbulvetr 10.7B — vollständig auf Ihrer eigenen Hardware aus, ohne Konto und ohne Kreditkarte für die lokale Nutzung. Der Character Hub liefert von Anfang an tausende von Community-erstellten Personas zum sofortigen Chatten, und eine optionale kostenpflichtige Backyard-Cloud-Stufe bietet gehostete Inferenz für Leser ohne leistungsfähige lokale GPU. Die praktische Frage ist nicht, ob lokales Rollenspiel möglich ist — SillyTavern und RisuAI beweisen das bereits —, sondern ob die Klick-und-fertig-Einfachheit von Backyard AI angesichts des closed-source Modells und der kuratierten Charakter-Bibliothek den offeneren, konfigurierbareren Frontends dieser Seite vorzuziehen ist.',
+      "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
     metaDescription:
-      'Backyard-AI-Rezension 2026: kostenlose lokale Rollenspiel-App für Windows und Mac. Character Hub, Fimbulvetr 10.7B, Backyard-Cloud-Preise (7 $/18 $/35 $), Hardware-Bedarf und Vergleich mit Loci AI und SillyTavern.',
+      "Backyard AI wurde eingestellt: Desktop-Apps seit Juni 2025 abgekündigt, Frist zum Datendownload im November 2026 abgelaufen. Alternativen für lokales Rollenspiel.",
     twitterDescription:
-      'Backyard-AI-Rezension 2026: kostenloser lokaler Charakter-Chat für Windows/Mac, Character Hub, optionale Backyard-Cloud-Stufen und Vergleich mit SillyTavern, Loci AI und RisuAI.',
+      "Backyard AI wurde eingestellt: Desktop-Apps seit Juni 2025 abgekündigt, Frist zum Datendownload im November 2026 abgelaufen. Alternativen für lokales Rollenspiel.",
     audience:
       'Rollenspiel- und KI-Charakter-Chat-Nutzer, die zwischen der unkomplizierten lokalen App von Backyard AI, ihren kostenpflichtigen Cloud-Stufen und konfigurierbareren lokalen Frontends wie SillyTavern, Agnai oder RisuAI entscheiden — behandelt Einrichtung, Hardware-Bedarf, Preise und Datenschutz-Kompromisse.',
     readTime: '9 Min. Lesezeit',
@@ -409,20 +407,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16 GB VRAM Gaming-GPU', 'RTX 4090 24 GB', 'Apple Silicon 36 GB+ Unified Memory'],
     leadAnswerBlock:
-      '**Backyard AI ist die richtige Wahl für Leser, die KI-Charakter-Chat und Rollenspiel auf dem eigenen Rechner nutzen wollen, ohne ein Frontend konfigurieren zu müssen.** Die kostenlose Desktop-App für Windows und Mac benötigt kein Konto, keine Kreditkarte und keine manuelle Einrichtung von Backends wie koboldcpp oder text-generation-webui — installieren, einen Charakter aus dem integrierten Character Hub oder ein Community-Rollenspielmodell wie Fimbulvetr 10.7B wählen, und vollständig offline loschatten. Leser ohne leistungsfähige GPU können für Backyard Cloud (7–35 $/Monat) bezahlen, um größere gehostete Modelle zu nutzen. Wer tiefe Prompt-Template-Kontrolle, Gruppenchats oder einen vollständig quelloffenen Stack möchte, sollte [SillyTavern](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) oder [Loci AI](/de/power-local-llm/loci-ai-review-offline-local-ai) vergleichen.',
+      "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AI wurde eingestellt und ist für neue Nutzer keine Option mehr.",
+          "Die Desktop-Apps wurden am 25. Juni 2025 abgekündigt.",
+          "Für lokales Rollenspiel bieten sich SillyTavern oder RisuAI an.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       de: {
         question: 'Sollte ich Backyard AI für lokales Rollenspiel und Charakter-Chat nutzen?',
@@ -435,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Optionale Backyard-Cloud-Stufen (7 $/18 $/35 $ pro Monat) bieten gehostete Inferenz für größere Modelle ohne lokale GPU.',
           'Closed-Source-App — anders als SillyTavern ist der Frontend-Code selbst nicht für Audit oder Änderungen offen.',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -677,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Backyard AI kostenlos?',
-            a: 'Ja, für den lokalen Modus. Die Desktop-App für Windows und Mac ist kostenlos herunterladbar, benötigt kein Konto oder Kreditkarte und lässt Sie kostenlos offline mit lokal heruntergeladenen Modellen chatten. Backyard Cloud, die optionale gehostete Stufe für größere Modelle und mobilen/Web-Zugriff, hat einen kostenlosen Plan plus drei kostenpflichtige Stufen: Standard (7 $/Monat), Advanced (18 $/Monat) und Pro (35 $/Monat).',
+            a: "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
           },
           {
             q: 'Wie hieß Backyard AI vorher?',
@@ -721,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Backyard AI verdient seinen Platz als der reibungsloseste Einstiegspunkt in lokalen KI-Charakter-Chat auf dieser Seite. Die Kombination aus kostenloser Desktop-App, keinem Kontozwang und einem mit tausenden fertigen Personas gefüllten Character Hub beseitigt die beiden größten Hürden beim Ausprobieren von lokalem Rollenspiel: Backend-Konfiguration und Charakterkarten-Schreiben. Für Leser, die die lokale Modellobergrenze überschreiten, skalieren die 7–35-$/Monat-Stufen von Backyard Cloud bis zu Modellen der 70B-Klasse (Midnight Rose 70B, Magnum 72B) ohne Hardware-Upgrade, und das Empfehlungsprogramm zahlt Kontogutschrift statt Bargeld — gut zu wissen, damit die Erwartungen korrekt gesetzt sind. Der Kompromiss ist real: Die App ist closed-source, bietet keine Gruppenchats und begrenzt die lokale Modellwahl auf eine kuratierte Liste, sodass Leser, die einen auditierbaren, vollständig offenen, tief anpassbaren Stack wollen, stattdessen SillyTavern nutzen sollten. Für alle anderen, die Rollenspiel in Minuten statt Stunden zum Laufen bringen wollen, ist Backyard AI eine starke erste Anlaufstelle.',
+          "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
       },
       sources: {
         id: 'sources',
@@ -750,7 +746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -758,11 +754,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis de Backyard AI: Chat de Personajes IA y Roleplay Local',
     seoTitle: 'Backyard AI: Roleplay Local y Chat de Personajes',
     intro:
-      'Backyard AI ([backyard.ai](https://backyard.ai)), antes llamada Faraday.dev, es una app de escritorio gratuita y de código cerrado para Windows y Mac, creada específicamente para el chat de personajes IA y el roleplay. Ejecuta modelos de código abierto — Llama, Mistral, Gemma y ajustes finos de roleplay de la comunidad como Fimbulvetr 10.7B — completamente en tu propio equipo, sin cuenta ni tarjeta de crédito para el uso local. Su Character Hub ofrece de entrada miles de personas creadas por usuarios para chatear, y una capa opcional de pago, Backyard Cloud, añade inferencia alojada para quienes no tienen una GPU local potente. La pregunta práctica no es si el roleplay local es posible — SillyTavern y RisuAI ya lo demuestran —, sino si la sencillez de "instalar y listo" de Backyard AI compensa su modelo de código cerrado y su biblioteca de personajes curada frente a los frontends más abiertos y configurables que cubrimos en este sitio.',
+      "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
     metaDescription:
-      'Backyard AI 2026: app gratuita de roleplay local para Windows y Mac. Character Hub, Fimbulvetr 10.7B, precios de Backyard Cloud ($7/$18/$35), requisitos de hardware y comparación con Loci AI y SillyTavern.',
+      "Backyard AI ha cerrado: apps de escritorio sin soporte desde junio de 2025 y plazo de descarga de datos terminado en noviembre de 2026. Alternativas para roleplay local.",
     twitterDescription:
-      'Backyard AI 2026: chat de personajes local gratis para Windows/Mac, Character Hub, niveles opcionales de Backyard Cloud y comparación con SillyTavern, Loci AI y RisuAI.',
+      "Backyard AI ha cerrado: apps de escritorio sin soporte desde junio de 2025 y plazo de descarga de datos terminado en noviembre de 2026. Alternativas para roleplay local.",
     audience:
       'Usuarios de roleplay y chat de personajes IA que deciden entre la app local sin fricción de Backyard AI, sus niveles de pago en la nube y frontends locales más configurables como SillyTavern, Agnai o RisuAI — cubre configuración, requisitos de hardware, precios y compromisos de privacidad.',
     readTime: '9 min de lectura',
@@ -785,20 +781,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['GPU gaming 16 GB VRAM', 'RTX 4090 24 GB', 'Apple Silicon 36 GB+ memoria unificada'],
     leadAnswerBlock:
-      '**Backyard AI es la opción para quienes quieren chat de personajes IA y roleplay en su propio equipo sin configurar un frontend.** La app de escritorio gratuita para Windows y Mac no necesita cuenta, tarjeta de crédito ni configuración manual de backends como koboldcpp o text-generation-webui — instálala, elige un personaje del Character Hub integrado o un modelo de roleplay de la comunidad como Fimbulvetr 10.7B, y empieza a chatear totalmente offline. Quienes no tengan una GPU potente pueden pagar Backyard Cloud ($7–$35/mes) para ejecutar modelos alojados más grandes. Quienes quieran control profundo de plantillas de prompt, chats grupales o una pila totalmente de código abierto deberían comparar con [SillyTavern](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) o [Loci AI](/es/power-local-llm/loci-ai-review-offline-local-ai).',
+      "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AI ha cerrado y ya no es una opción para nuevos usuarios.",
+          "Las apps de escritorio dejaron de tener soporte el 25 de junio de 2025.",
+          "Para roleplay local, mira SillyTavern o RisuAI.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       es: {
         question: '¿Debería usar Backyard AI para roleplay local y chat de personajes?',
@@ -811,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Niveles opcionales de Backyard Cloud ($7/$18/$35 al mes) añaden inferencia alojada para modelos más grandes sin GPU local.',
           'App de código cerrado — a diferencia de SillyTavern, el código del frontend no está abierto para auditoría o modificación.',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1053,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis Backyard AI?',
-            a: 'Sí, en modo local. La app de escritorio para Windows y Mac es gratis de descargar, no necesita cuenta ni tarjeta de crédito, y te permite chatear gratis y offline con modelos descargados localmente. Backyard Cloud, el nivel opcional alojado para modelos más grandes y acceso móvil/web, tiene un plan gratuito más tres niveles de pago: Standard ($7/mes), Advanced ($18/mes) y Pro ($35/mes).',
+            a: "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
           },
           {
             q: '¿Cómo se llamaba antes Backyard AI?',
@@ -1097,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Backyard AI se gana su lugar como el punto de entrada con menos fricción al chat de personajes IA local que cubrimos en este sitio. La combinación de una app de escritorio gratuita, sin requisito de cuenta y un Character Hub repleto de miles de personas ya hechas elimina las dos mayores barreras para probar el roleplay local: la configuración de backend y la escritura de fichas de personaje. Para quienes superen el techo del modelo local, los niveles de $7–$35/mes de Backyard Cloud escalan hasta modelos de clase 70B (Midnight Rose 70B, Magnum 72B) sin necesitar una mejora de hardware, y el programa de referidos paga crédito en cuenta en lugar de efectivo — bueno saberlo para ajustar expectativas. El compromiso es real: la app es de código cerrado, no ofrece chats grupales y limita la elección de modelo local a una lista curada, así que quienes quieran una pila auditable, totalmente abierta y profundamente personalizable deberían usar SillyTavern en su lugar. Para todos los demás que quieren tener el roleplay funcionando en minutos en lugar de horas, Backyard AI es una parada inicial sólida.',
+          "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
       },
       sources: {
         id: 'sources',
@@ -1126,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1134,11 +1128,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis sur Backyard AI: chat de personnages IA et roleplay local',
     seoTitle: 'Backyard AI: roleplay local et chat de personnages',
     intro:
-      'Backyard AI ([backyard.ai](https://backyard.ai)), anciennement Faraday.dev, est une application de bureau gratuite et à code fermé pour Windows et Mac, conçue spécifiquement pour le chat de personnages IA et le roleplay. Elle exécute des modèles open source — Llama, Mistral, Gemma et des fine-tunes de roleplay communautaires comme Fimbulvetr 10.7B — entièrement sur votre propre machine, sans compte ni carte bancaire pour l\'usage local. Son Character Hub propose d\'emblée des milliers de personas créés par la communauté, et une offre payante optionnelle, Backyard Cloud, ajoute une inférence hébergée pour les lecteurs sans GPU local puissant. La question pratique n\'est pas de savoir si le roleplay local est possible — SillyTavern et RisuAI le prouvent déjà — mais si la simplicité "installer et jouer" de Backyard AI compense son modèle à code fermé et sa bibliothèque de personnages sélectionnée face aux frontends plus ouverts et configurables traités sur ce site.',
+      "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
     metaDescription:
-      'Avis Backyard AI 2026 : app de roleplay local gratuite pour Windows et Mac. Character Hub, Fimbulvetr 10.7B, tarifs Backyard Cloud (7 $/18 $/35 $), besoins matériels et comparaison avec Loci AI et SillyTavern.',
+      "Backyard AI a fermé : applications de bureau abandonnées en juin 2025, délai de téléchargement des données clos en novembre 2026. Les alternatives pour le roleplay local.",
     twitterDescription:
-      'Backyard AI 2026 : chat de personnages local gratuit pour Windows/Mac, Character Hub, offres Backyard Cloud optionnelles, comparaison avec SillyTavern, Loci AI et RisuAI.',
+      "Backyard AI a fermé : applications de bureau abandonnées en juin 2025, délai de téléchargement des données clos en novembre 2026. Les alternatives pour le roleplay local.",
     audience:
       'Utilisateurs de roleplay et de chat de personnages IA hésitant entre l\'application locale sans friction de Backyard AI, ses offres cloud payantes et des frontends locaux plus configurables comme SillyTavern, Agnai ou RisuAI — configuration, besoins matériels, tarifs et compromis de confidentialité.',
     readTime: '9 min de lecture',
@@ -1161,20 +1155,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['GPU gaming 16 Go VRAM', 'RTX 4090 24 Go', 'Apple Silicon 36 Go+ mémoire unifiée'],
     leadAnswerBlock:
-      '**Backyard AI est le bon choix pour les lecteurs qui veulent du chat de personnages IA et du roleplay sur leur propre machine sans configurer de frontend.** L\'application de bureau gratuite pour Windows et Mac ne nécessite ni compte, ni carte bancaire, ni configuration manuelle d\'un backend comme koboldcpp ou text-generation-webui — installez-la, choisissez un personnage dans le Character Hub intégré ou un modèle de roleplay communautaire comme Fimbulvetr 10.7B, et commencez à discuter entièrement hors ligne. Les lecteurs sans GPU puissant peuvent payer Backyard Cloud (7-35 $/mois) pour exécuter des modèles hébergés plus grands. Ceux qui veulent un contrôle poussé des templates de prompt, des chats de groupe ou une pile entièrement open source devraient comparer avec [SillyTavern](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) ou [Loci AI](/fr/power-local-llm/loci-ai-review-offline-local-ai).',
+      "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AI a fermé et n'est plus une option pour les nouveaux utilisateurs.",
+          "Les applications de bureau ont été abandonnées le 25 juin 2025.",
+          "Pour le roleplay local, regardez plutôt SillyTavern ou RisuAI.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       fr: {
         question: 'Dois-je utiliser Backyard AI pour le roleplay local et le chat de personnages ?',
@@ -1187,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Offres Backyard Cloud optionnelles (7 $/18 $/35 $ par mois) ajoutant une inférence hébergée pour des modèles plus grands sans GPU local.',
           'Application à code fermé — contrairement à SillyTavern, le code du frontend n\'est pas ouvert à l\'audit ou à la modification.',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1429,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AI est-elle gratuite ?',
-            a: 'Oui, en mode local. L\'application de bureau pour Windows et Mac est gratuite à télécharger, ne nécessite ni compte ni carte bancaire, et permet de discuter gratuitement hors ligne avec des modèles téléchargés localement. Backyard Cloud, l\'offre hébergée optionnelle pour des modèles plus grands et l\'accès mobile/web, propose un plan gratuit plus trois offres payantes : Standard (7 $/mois), Advanced (18 $/mois) et Pro (35 $/mois).',
+            a: "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
           },
           {
             q: 'Comment s\'appelait Backyard AI avant ?',
@@ -1473,7 +1465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Backyard AI mérite sa place comme le point d\'entrée le plus simple vers le chat de personnages IA local traité sur ce site. La combinaison d\'une application de bureau gratuite, sans obligation de compte, et d\'un Character Hub garni de milliers de personas prêts à l\'emploi supprime les deux plus grands obstacles à l\'essai du roleplay local : la configuration du backend et l\'écriture de fiches de personnage. Pour les lecteurs qui dépassent le plafond des modèles locaux, les offres à 7-35 $/mois de Backyard Cloud montent en puissance jusqu\'à des modèles de classe 70B (Midnight Rose 70B, Magnum 72B) sans nécessiter de mise à niveau matérielle, et le programme de parrainage verse un crédit de compte plutôt qu\'en espèces — bon à savoir pour ajuster ses attentes. Le compromis est réel : l\'application est à code fermé, n\'offre pas de chats de groupe, et limite le choix de modèle local à une liste sélectionnée, donc les lecteurs voulant une pile auditable, entièrement ouverte et profondément personnalisable devraient plutôt utiliser SillyTavern. Pour tous les autres qui veulent faire fonctionner le roleplay en quelques minutes plutôt qu\'en quelques heures, Backyard AI est une excellente première étape.',
+          "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
       },
       sources: {
         id: 'sources',
@@ -1502,7 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1510,11 +1502,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AIレビュー:ローカルAIキャラクターチャットとロールプレイ',
     seoTitle: 'Backyard AI レビュー:ローカルロールプレイとキャラクターチャット',
     intro:
-      'Backyard AI(backyard.ai、旧Faraday.dev)は、AIキャラクターチャットとロールプレイのために作られた、WindowsとMac向けの無料・クローズドソースのデスクトップアプリです。Llama、Mistral、Gemma、そしてFimbulvetr 10.7Bのようなコミュニティ製ロールプレイ用ファインチューンモデルを、アカウントもクレジットカードも不要でご自身のハードウェア上で完全に実行できます。Character Hub(キャラクターハブ)には数千のユーザー作成ペルソナが最初から用意されており、有料オプションのBackyard Cloudでは強力なローカルGPUを持たない読者向けにホスト型推論を提供します。実際の論点はローカルロールプレイが可能かどうかではありません — SillyTavernやRisuAIがすでに実証済みです。論点は、Backyard AIのクリックだけで使える手軽さが、クローズドソースモデルと厳選されたキャラクターライブラリという代償に見合うか、このサイトで扱うよりオープンで設定自由度の高いフロントエンドと比べてどうか、という点です。',
+      "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
     metaDescription:
-      'Backyard AIレビュー2026:WindowsとMac向け無料ローカルロールプレイアプリ。Character Hub、Fimbulvetr 10.7B、Backyard Cloud料金(7/18/35ドル)、必要ハードウェア、Loci AIやSillyTavernとの比較。',
+      "Backyard AIはサービス終了。デスクトップアプリは2025年6月に非推奨化され、データのダウンロード受付も2026年11月に終了しました。ローカルロールプレイの代替を紹介します。",
     twitterDescription:
-      'Backyard AIレビュー2026:Windows/Mac向け無料ローカルキャラクターチャット、Character Hub、有料Backyard Cloudプラン、SillyTavern・Loci AI・RisuAIとの比較。',
+      "Backyard AIはサービス終了。デスクトップアプリは2025年6月に非推奨化され、データのダウンロード受付も2026年11月に終了しました。ローカルロールプレイの代替を紹介します。",
     audience:
       'Backyard AIの手軽なローカルアプリ、有料クラウドプラン、SillyTavern・Agnai・RisuAIのような自由度の高いローカルフロントエンドの間で迷っているロールプレイ・AIキャラクターチャットユーザー向け — セットアップ、必要ハードウェア、料金、プライバシーのトレードオフを解説します。',
     readTime: '9分で読める',
@@ -1537,20 +1529,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16GB VRAMのゲーミングGPU', 'RTX 4090 24GB', 'Apple Silicon 36GB以上のユニファイドメモリ'],
     leadAnswerBlock:
-      '**Backyard AIは、フロントエンドを設定せずに自分のマシンでAIキャラクターチャットとロールプレイをしたい読者に最適です。** WindowsとMac向けの無料デスクトップアプリは、アカウントもクレジットカードも、koboldcppやtext-generation-webuiのようなバックエンドの手動設定も不要です。インストールして、内蔵のCharacter HubからキャラクターやFimbulvetr 10.7Bのようなコミュニティ製ロールプレイモデルを選べば、完全オフラインでチャットを開始できます。強力なGPUを持たない読者は、Backyard Cloud(月額7〜35ドル)を利用してより大きなホスト型モデルを実行できます。深いプロンプトテンプレート制御、グループチャット、完全オープンソースのスタックを求める読者は、[SillyTavern](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)や[Loci AI](/ja/power-local-llm/loci-ai-review-offline-local-ai)と比較してください。',
+      "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AIはサービスを終了し、新規ユーザーは利用できません。",
+          "デスクトップアプリは2025年6月25日に非推奨になりました。",
+          "ローカルロールプレイにはSillyTavernやRisuAIを検討してください。",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       ja: {
         question: 'ローカルロールプレイとキャラクターチャットにはBackyard AIを使うべきですか?',
@@ -1563,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'オプションのBackyard Cloudプラン(月額7/18/35ドル)でローカルGPUなしでも大きなモデルのホスト型推論を利用可能。',
           'クローズドソースアプリ — SillyTavernと異なり、フロントエンドのコード自体は監査や改変のために公開されていない。',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1805,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AIは無料ですか?',
-            a: 'はい、ローカルモードは無料です。WindowsとMac向けのデスクトップアプリは無料でダウンロードでき、アカウントもクレジットカードも不要で、ローカルにダウンロードしたモデルとオフラインで無料でチャットできます。より大きなモデルとモバイル・Webアクセスのためのオプションのホスト型プランであるBackyard Cloudには、無料プランに加えて3つの有料プランがあります:Standard(月額7ドル)、Advanced(月額18ドル)、Pro(月額35ドル)。',
+            a: "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
           },
           {
             q: 'Backyard AIの旧名は何ですか?',
@@ -1849,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Backyard AIは、当サイトで扱うローカルAIキャラクターチャットの中で最も摩擦の少ない入口としての地位を確立しています。無料のデスクトップアプリ、アカウント不要、数千の既製ペルソナを揃えたCharacter Hubの組み合わせは、ローカルロールプレイを試す上での2大障壁 — バックエンドの設定とキャラクターカードの作成 — を取り除きます。ローカルモデルの上限を超えたい読者には、Backyard Cloudの月額7〜35ドルのプランがハードウェアのアップグレードなしで70Bクラスのモデル(Midnight Rose 70B、Magnum 72B)までスケールアップでき、紹介プログラムは現金ではなくアカウントクレジットを支払う点も期待値を正しく設定するために知っておく価値があります。トレードオフは実在します:アプリはクローズドソースで、グループチャットはなく、ローカルモデルの選択肢は厳選リストに限られるため、監査可能で完全にオープン、深くカスタマイズ可能なスタックを求める読者は代わりにSillyTavernを使うべきです。それ以外の、数時間ではなく数分でロールプレイを動かしたい人にとって、Backyard AIは強力な最初の選択肢です。',
+          "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
       },
       sources: {
         id: 'sources',
@@ -1878,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1886,11 +1876,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AI评测:本地AI角色聊天与角色扮演',
     seoTitle: 'Backyard AI 评测:本地角色扮演与角色聊天',
     intro:
-      'Backyard AI(backyard.ai,前身为Faraday.dev)是一款免费、闭源的Windows和Mac桌面应用,专为AI角色聊天和角色扮演打造。它可以在你自己的硬件上完全本地运行开源模型——Llama、Mistral、Gemma,以及Fimbulvetr 10.7B这类社区调优的角色扮演模型——本地使用无需账号、无需信用卡。其Character Hub开箱即用地提供数千个用户创建的角色供你聊天,而可选的付费Backyard Cloud则为没有强力本地GPU的用户提供托管推理。真正的问题不在于本地角色扮演是否可行——SillyTavern和RisuAI早已证明这一点——而在于Backyard AI这种即装即用的简便性,相对于其闭源模型和精选角色库,是否值得,尤其是与本站介绍的更开放、更可配置的前端相比。',
+      "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
     metaDescription:
-      'Backyard AI 2026评测:适用于Windows和Mac的免费本地角色扮演应用。Character Hub、Fimbulvetr 10.7B、Backyard Cloud定价($7/$18/$35)、硬件需求,以及与Loci AI、SillyTavern的对比。',
+      "Backyard AI 已停止服务：桌面应用于 2025年6月弃用，数据下载期限已于 2026年11月结束。附本地角色扮演替代方案。",
     twitterDescription:
-      'Backyard AI 2026评测:Windows/Mac免费本地角色聊天,Character Hub,可选Backyard Cloud订阅,以及与SillyTavern、Loci AI、RisuAI的对比。',
+      "Backyard AI 已停止服务：桌面应用于 2025年6月弃用，数据下载期限已于 2026年11月结束。附本地角色扮演替代方案。",
     audience:
       '在Backyard AI低门槛本地应用、付费云端方案与SillyTavern、Agnai、RisuAI等更可配置的本地前端之间做选择的角色扮演与AI角色聊天用户——涵盖安装配置、硬件需求、定价与隐私权衡。',
     readTime: '阅读约9分钟',
@@ -1913,20 +1903,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16GB显存游戏GPU', 'RTX 4090 24GB', 'Apple Silicon 36GB以上统一内存'],
     leadAnswerBlock:
-      '**如果你想在自己的设备上进行AI角色聊天和角色扮演,又不想配置前端,Backyard AI是首选。** 这款适用于Windows和Mac的免费桌面应用不需要账号、不需要信用卡,也不需要手动配置koboldcpp或text-generation-webui这类后端——安装后,从内置Character Hub中选一个角色,或选择Fimbulvetr 10.7B这类社区角色扮演模型,即可完全离线开始聊天。没有强力GPU的用户可以付费使用Backyard Cloud(每月7-35美元)运行更大的托管模型。如果你想要更深入的提示词模板控制、群聊功能或完全开源的技术栈,应该对比[SillyTavern](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)或[Loci AI](/zh/power-local-llm/loci-ai-review-offline-local-ai)。',
+      "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AI 已停止服务，新用户无法再选用。",
+          "桌面应用已于 2025年6月25日弃用。",
+          "本地角色扮演可考虑 SillyTavern 或 RisuAI。",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       zh: {
         question: '本地角色扮演和角色聊天应该用Backyard AI吗?',
@@ -1939,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可选的Backyard Cloud订阅(每月7/18/35美元)为没有本地GPU的用户提供更大模型的托管推理。',
           '闭源应用——与SillyTavern不同,前端代码本身不开放供审计或修改。',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2181,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AI是免费的吗?',
-            a: '是的,本地模式免费。适用于Windows和Mac的桌面应用可免费下载,无需账号或信用卡,可免费离线聊天使用本地下载的模型。可选的托管订阅Backyard Cloud用于更大模型和移动端/网页访问,提供免费档外加三个付费档:Standard($7/月)、Advanced($18/月)和Pro($35/月)。',
+            a: "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
           },
           {
             q: 'Backyard AI以前叫什么名字?',
@@ -2225,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Backyard AI凭借摩擦最小的入门体验,在本站介绍的本地AI角色聊天中占据一席之地。免费桌面应用、无需账号,加上装满数千个现成人设的Character Hub,消除了尝试本地角色扮演的两大障碍:后端配置和角色卡编写。对于超出本地模型上限的用户,Backyard Cloud每月7-35美元的订阅可在无需升级硬件的情况下,扩展到70B级模型(Midnight Rose 70B、Magnum 72B),而推荐计划支付的是账户抵扣而非现金——了解这一点有助于设定正确预期。这种权衡是真实存在的:该应用闭源,不提供群聊,本地模型选择也限定在精选列表内,因此想要可审计、完全开放、深度可定制技术栈的用户应改用SillyTavern。对于其他想在几分钟而非几小时内让角色扮演运转起来的用户,Backyard AI是一个强有力的第一站选择。',
+          "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
       },
       sources: {
         id: 'sources',
@@ -2254,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -2262,11 +2250,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do Backyard AI: Chat de Personagens IA e Roleplay Local',
     seoTitle: 'Backyard AI: Roleplay Local e Chat de Personagens',
     intro:
-      'O Backyard AI ([backyard.ai](https://backyard.ai)), antes chamado Faraday.dev, é um aplicativo de desktop gratuito e de código fechado para Windows e Mac, criado especificamente para chat de personagens IA e roleplay. Ele executa modelos de código aberto — Llama, Mistral, Gemma e ajustes finos de roleplay da comunidade, como o Fimbulvetr 10.7B — totalmente no seu próprio hardware, sem necessidade de conta ou cartão de crédito para uso local. O Character Hub oferece de cara milhares de personas criadas por usuários para você conversar, e um nível pago opcional, o Backyard Cloud, adiciona inferência hospedada para quem não tem uma GPU local potente. A questão prática não é se o roleplay local é possível — o SillyTavern e o RisuAI já provam isso — mas sim se a simplicidade "instalou e já era" do Backyard AI compensa seu modelo de código fechado e sua biblioteca de personagens curada, em comparação com os frontends mais abertos e configuráveis cobertos neste site.',
+      "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
     metaDescription:
-      'Backyard AI 2026: app gratuito de roleplay local para Windows e Mac. Character Hub, Fimbulvetr 10.7B, preços do Backyard Cloud ($7/$18/$35), requisitos de hardware e comparação com Loci AI e SillyTavern.',
+      "O Backyard AI foi encerrado: apps de desktop descontinuados em junho de 2025 e prazo para baixar dados encerrado em novembro de 2026. Alternativas para roleplay local.",
     twitterDescription:
-      'Backyard AI 2026: chat de personagens local gratuito para Windows/Mac, Character Hub, planos opcionais do Backyard Cloud e comparação com SillyTavern, Loci AI e RisuAI.',
+      "O Backyard AI foi encerrado: apps de desktop descontinuados em junho de 2025 e prazo para baixar dados encerrado em novembro de 2026. Alternativas para roleplay local.",
     audience:
       'Usuários de roleplay e chat de personagens IA que estão decidindo entre o app local sem fricção do Backyard AI, seus planos pagos na nuvem e frontends locais mais configuráveis como SillyTavern, Agnai ou RisuAI — aborda configuração, requisitos de hardware, preços e trade-offs de privacidade.',
     readTime: '9 min de leitura',
@@ -2289,20 +2277,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['GPU gamer com 16 GB de VRAM', 'RTX 4090 24 GB', 'Apple Silicon com 36 GB+ de memória unificada'],
     leadAnswerBlock:
-      '**O Backyard AI é a escolha certa para quem quer chat de personagens IA e roleplay na própria máquina sem configurar um frontend.** O aplicativo de desktop gratuito para Windows e Mac não precisa de conta, cartão de crédito nem configuração manual de backends como koboldcpp ou text-generation-webui — instale, escolha um personagem no Character Hub integrado ou um modelo de roleplay da comunidade como o Fimbulvetr 10.7B, e comece a conversar totalmente offline. Quem não tem uma GPU potente pode pagar pelo Backyard Cloud ($7–$35/mês) para rodar modelos hospedados maiores. Quem quer controle profundo de templates de prompt, chats em grupo ou uma stack totalmente open source deve comparar com [SillyTavern](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) ou [Loci AI](/pt/power-local-llm/loci-ai-review-offline-local-ai).',
+      "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "O Backyard AI foi encerrado e não é mais uma opção para novos usuários.",
+          "Os apps de desktop foram descontinuados em 25 de junho de 2025.",
+          "Para roleplay local, veja o SillyTavern ou o RisuAI.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       pt: {
         question: 'Devo usar o Backyard AI para roleplay local e chat de personagens?',
@@ -2315,7 +2301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Planos opcionais do Backyard Cloud ($7/$18/$35 por mês) adicionam inferência hospedada para modelos maiores sem GPU local.',
           'App de código fechado — diferente do SillyTavern, o código do frontend em si não está aberto para auditoria ou modificação.',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2557,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Backyard AI é gratuito?',
-            a: 'Sim, no modo local. O app de desktop para Windows e Mac é gratuito para baixar, não exige conta nem cartão de crédito, e permite conversar offline de graça com modelos baixados localmente. O Backyard Cloud, o nível hospedado opcional para modelos maiores e acesso móvel/web, tem um plano gratuito mais três níveis pagos: Standard ($7/mês), Advanced ($18/mês) e Pro ($35/mês).',
+            a: "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
           },
           {
             q: 'Como o Backyard AI se chamava antes?',
@@ -2601,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Backyard AI merece seu lugar como o ponto de entrada com menos fricção para o chat de personagens IA local coberto neste site. A combinação de um app de desktop gratuito, sem exigência de conta, e um Character Hub cheio de milhares de personas já prontas remove as duas maiores barreiras para experimentar roleplay local: configuração de backend e escrita de fichas de personagem. Para usuários que ultrapassam o teto do modelo local, os níveis de $7–$35/mês do Backyard Cloud escalam até modelos de classe 70B (Midnight Rose 70B, Magnum 72B) sem exigir upgrade de hardware, e o programa de indicação paga crédito na conta em vez de dinheiro — bom saber isso para ajustar as expectativas. O trade-off é real: o app é de código fechado, não oferece chats em grupo e limita a escolha de modelo local a uma lista curada, então usuários que querem uma stack auditável, totalmente aberta e profundamente personalizável devem usar o SillyTavern em vez disso. Para todos os outros que querem colocar o roleplay para funcionar em minutos em vez de horas, o Backyard AI é uma ótima primeira parada.',
+          "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
       },
       sources: {
         id: 'sources',
@@ -2630,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -2638,11 +2624,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Backyard AI: محادثة الشخصيات بالذكاء الاصطناعي ولعب الأدوار محلياً',
     seoTitle: 'مراجعة Backyard AI: لعب الأدوار المحلي ومحادثة الشخصيات',
     intro:
-      'Backyard AI ([backyard.ai](https://backyard.ai))، الذي كان يُعرف سابقاً باسم Faraday.dev، هو تطبيق سطح مكتب مجاني ومغلق المصدر لأنظمة Windows و Mac، صُمم خصيصاً لمحادثة الشخصيات بالذكاء الاصطناعي ولعب الأدوار. يشغّل نماذج مفتوحة المصدر — Llama و Mistral و Gemma، وإصدارات مضبوطة من المجتمع لِلعب الأدوار مثل Fimbulvetr 10.7B — بالكامل على جهازك الخاص، دون حساب أو بطاقة ائتمان للاستخدام المحلي. يوفّر Character Hub الخاص به منذ البداية آلاف الشخصيات التي أنشأها المستخدمون للمحادثة، بينما تضيف طبقة Backyard Cloud المدفوعة الاختيارية استدلالاً مستضافاً للقراء الذين لا يملكون بطاقة رسومات محلية قوية. السؤال العملي ليس ما إذا كان لعب الأدوار المحلي ممكناً — فقد أثبت SillyTavern و RisuAI ذلك بالفعل — بل ما إذا كانت بساطة Backyard AI في "التثبيت والاستخدام مباشرة" تستحق نموذجه المغلق المصدر ومكتبة شخصياته المنسّقة، مقارنة بالواجهات الأكثر انفتاحاً وقابلية للتخصيص التي يغطيها هذا الموقع.',
+      "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
     metaDescription:
-      'مراجعة Backyard AI 2026: تطبيق مجاني للعب الأدوار المحلي على Windows و Mac. Character Hub، وFimbulvetr 10.7B، وأسعار Backyard Cloud ($7/$18/$35)، ومتطلبات الأجهزة، ومقارنة مع Loci AI وSillyTavern.',
+      "توقفت خدمة Backyard AI: أُوقف دعم تطبيقات سطح المكتب في يونيو 2025 وانتهت مهلة تنزيل البيانات في نوفمبر 2026. إليك بدائل لعب الأدوار محليًا.",
     twitterDescription:
-      'مراجعة Backyard AI 2026: محادثة شخصيات محلية مجانية لأنظمة Windows/Mac، مع Character Hub وخطط Backyard Cloud الاختيارية، ومقارنة مع SillyTavern وLoci AI وRisuAI.',
+      "توقفت خدمة Backyard AI: أُوقف دعم تطبيقات سطح المكتب في يونيو 2025 وانتهت مهلة تنزيل البيانات في نوفمبر 2026. إليك بدائل لعب الأدوار محليًا.",
     audience:
       'مستخدمو لعب الأدوار ومحادثة الشخصيات بالذكاء الاصطناعي الذين يقررون بين تطبيق Backyard AI المحلي السلس، وخططه السحابية المدفوعة، والواجهات المحلية الأكثر قابلية للتخصيص مثل SillyTavern وAgnai وRisuAI — يغطي الإعداد ومتطلبات الأجهزة والأسعار ومفاضلات الخصوصية.',
     readTime: '9 دقائق للقراءة',
@@ -2665,20 +2651,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['بطاقة رسومات ألعاب بذاكرة VRAM سعة 16 GB', 'RTX 4090 24 GB', 'Apple Silicon بذاكرة موحدة 36 GB فأكثر'],
     leadAnswerBlock:
-      '**يُعد Backyard AI الخيار المناسب للقراء الذين يريدون محادثة شخصيات بالذكاء الاصطناعي ولعب أدوار على جهازهم الخاص دون إعداد واجهة أمامية.** لا يحتاج تطبيق سطح المكتب المجاني لأنظمة Windows و Mac إلى حساب أو بطاقة ائتمان أو إعداد يدوي لخلفيات مثل koboldcpp أو text-generation-webui — قم بتثبيته، واختر شخصية من Character Hub المدمج أو نموذج لعب أدوار من المجتمع مثل Fimbulvetr 10.7B، وابدأ المحادثة دون اتصال بالإنترنت بالكامل. يمكن للقراء الذين لا يملكون بطاقة رسومات قوية الاشتراك في Backyard Cloud (7-35 دولاراً شهرياً) لتشغيل نماذج مستضافة أكبر. من يريد تحكماً عميقاً في قوالب الأوامر، أو محادثات جماعية، أو مكدساً مفتوح المصدر بالكامل، يجب أن يقارن مع [SillyTavern](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) أو [Loci AI](/ar/power-local-llm/loci-ai-review-offline-local-ai).',
+      "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "توقفت خدمة Backyard AI ولم تعد خيارًا للمستخدمين الجدد.",
+          "أُوقف دعم تطبيقات سطح المكتب في 25 يونيو 2025.",
+          "للعب الأدوار محليًا، جرّب SillyTavern أو RisuAI.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       ar: {
         question: 'هل يجب أن أستخدم Backyard AI للعب الأدوار المحلي ومحادثة الشخصيات؟',
@@ -2691,7 +2675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'خطط Backyard Cloud الاختيارية (7/18/35 دولاراً شهرياً) تضيف استدلالاً مستضافاً لنماذج أكبر دون بطاقة رسومات محلية.',
           'تطبيق مغلق المصدر — على عكس SillyTavern، كود الواجهة الأمامية نفسه غير متاح للتدقيق أو التعديل.',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2933,7 +2917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Backyard AI مجاني؟',
-            a: 'نعم، في الوضع المحلي. تطبيق سطح المكتب لأنظمة Windows و Mac مجاني للتنزيل، ولا يحتاج إلى حساب أو بطاقة ائتمان، ويتيح لك المحادثة مجاناً دون اتصال بالإنترنت مع نماذج تم تنزيلها محلياً. أما Backyard Cloud، الطبقة المستضافة الاختيارية للنماذج الأكبر والوصول عبر الجوال/الويب، فلديها خطة مجانية بالإضافة إلى ثلاث خطط مدفوعة: Standard (7 دولارات/شهرياً)، وAdvanced (18 دولاراً/شهرياً)، وPro (35 دولاراً/شهرياً).',
+            a: "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
           },
           {
             q: 'ما الاسم السابق لـ Backyard AI؟',
@@ -2977,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يستحق Backyard AI مكانته كأسهل نقطة دخول لمحادثة الشخصيات المحلية بالذكاء الاصطناعي التي يغطيها هذا الموقع. الجمع بين تطبيق سطح مكتب مجاني، بلا حاجة لحساب، وCharacter Hub مليء بآلاف الشخصيات الجاهزة، يزيل أكبر عقبتين أمام تجربة لعب الأدوار المحلي: إعداد الخلفية وكتابة بطاقات الشخصيات. بالنسبة للقراء الذين يتجاوزون سقف النموذج المحلي، تتوسع خطط Backyard Cloud بسعر 7-35 دولاراً شهرياً إلى نماذج من فئة 70B (Midnight Rose 70B وMagnum 72B) دون الحاجة إلى ترقية الجهاز، ويدفع برنامج الإحالة رصيداً في الحساب بدلاً من نقود — من المفيد معرفة ذلك لضبط التوقعات بشكل صحيح. المقايضة حقيقية: التطبيق مغلق المصدر، ولا يوفر محادثات جماعية، ويحصر اختيار النموذج المحلي في قائمة منسّقة، لذا يجب على القراء الذين يريدون مكدساً قابلاً للتدقيق ومفتوحاً بالكامل وقابلاً للتخصيص العميق استخدام SillyTavern بدلاً من ذلك. بالنسبة لكل من يريد تشغيل لعب الأدوار في دقائق بدلاً من ساعات، يُعد Backyard AI محطة أولى قوية.',
+          "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
       },
       sources: {
         id: 'sources',
@@ -3006,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-02',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-02',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -3014,11 +2998,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이',
     seoTitle: 'Backyard AI 리뷰: 로컬 롤플레이와 캐릭터 채팅',
     intro:
-      'Backyard AI(backyard.ai, 이전 명칭 Faraday.dev)는 AI 캐릭터 채팅과 롤플레이를 위해 특별히 제작된 Windows 및 Mac용 무료 폐쇄형 소스 데스크톱 앱입니다. Llama, Mistral, Gemma, 그리고 Fimbulvetr 10.7B와 같은 커뮤니티 제작 롤플레이 파인튜닝 모델을 계정이나 신용카드 없이 사용자의 하드웨어에서 완전히 로컬로 실행합니다. Character Hub는 처음부터 수천 개의 사용자 제작 페르소나를 제공하며, 강력한 로컬 GPU가 없는 독자를 위한 유료 옵션인 Backyard Cloud는 호스팅 추론을 추가로 제공합니다. 실질적인 질문은 로컬 롤플레이가 가능한지가 아닙니다 — SillyTavern과 RisuAI가 이미 이를 입증했습니다. 문제는 Backyard AI의 설치만 하면 되는 단순함이, 본 사이트에서 다루는 더 개방적이고 설정 자유도가 높은 프런트엔드와 비교했을 때 폐쇄형 소스 모델과 선별된 캐릭터 라이브러리라는 대가를 치를 가치가 있는지입니다.',
+      "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
     metaDescription:
-      'Backyard AI 2026 리뷰: Windows와 Mac용 무료 로컬 롤플레이 앱입니다. Character Hub, Fimbulvetr 10.7B, Backyard Cloud 요금제($7/$18/$35), 필요 하드웨어, Loci AI 및 SillyTavern과의 비교를 다룹니다.',
+      "Backyard AI 서비스 종료: 데스크톱 앱은 2025년 6월 지원이 중단되었고 데이터 다운로드 기간도 2026년 11월에 끝났습니다. 로컬 롤플레이 대안을 확인하세요.",
     twitterDescription:
-      'Backyard AI 2026 리뷰: Windows/Mac용 무료 로컬 캐릭터 채팅, Character Hub, 선택적 Backyard Cloud 요금제, SillyTavern·Loci AI·RisuAI와의 비교.',
+      "Backyard AI 서비스 종료: 데스크톱 앱은 2025년 6월 지원이 중단되었고 데이터 다운로드 기간도 2026년 11월에 끝났습니다. 로컬 롤플레이 대안을 확인하세요.",
     audience:
       'Backyard AI의 손쉬운 로컬 앱, 유료 클라우드 요금제, SillyTavern·Agnai·RisuAI 같은 설정 자유도가 높은 로컬 프런트엔드 사이에서 고민하는 롤플레이 및 AI 캐릭터 채팅 사용자를 위한 콘텐츠입니다 — 설정, 필요 하드웨어, 요금제, 프라이버시 트레이드오프를 다룹니다.',
     readTime: '9분 읽기',
@@ -3041,20 +3025,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16GB VRAM 게이밍 GPU', 'RTX 4090 24GB', 'Apple Silicon 36GB 이상 통합 메모리'],
     leadAnswerBlock:
-      '**Backyard AI는 프런트엔드를 설정하지 않고 자신의 기기에서 AI 캐릭터 채팅과 롤플레이를 하고 싶은 독자에게 적합합니다.** Windows와 Mac용 무료 데스크톱 앱은 계정도, 신용카드도, koboldcpp나 text-generation-webui 같은 백엔드의 수동 설정도 필요하지 않습니다. 설치한 뒤 내장된 Character Hub에서 캐릭터를 고르거나 Fimbulvetr 10.7B 같은 커뮤니티 롤플레이 모델을 선택하면 완전히 오프라인으로 채팅을 시작할 수 있습니다. 강력한 GPU가 없는 독자는 Backyard Cloud(월 7~35달러)를 결제해 더 큰 호스팅 모델을 실행할 수 있습니다. 깊은 프롬프트 템플릿 제어, 그룹 채팅, 완전한 오픈소스 스택을 원하는 독자는 [SillyTavern](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)이나 [Loci AI](/ko/power-local-llm/loci-ai-review-offline-local-ai)와 비교해야 합니다.',
+      "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          'Use Backyard AI if you want a free, no-setup desktop app for AI character chat that runs open-source models entirely on your own Windows or Mac machine, with a built-in Character Hub of user-made personas. Skip it if you need an open-source, fully auditable stack, deep prompt-template customization, or group chat features — SillyTavern gives you all three at the cost of a harder setup.',
+          "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
         bullets: [
-          'Free desktop app for Windows and Mac; no account or credit card required for local mode.',
-          'Runs Llama, Mistral, Gemma, and roleplay fine-tunes like Fimbulvetr 10.7B fully offline.',
-          'Character Hub: thousands of user-created AI characters and personas built in.',
-          'Optional Backyard Cloud tiers ($7/$18/$35 per month) add hosted inference for larger models without a local GPU.',
-          'Closed-source app — unlike SillyTavern, the frontend code itself is not open for audit or modification.',
+          "Backyard AI는 서비스를 종료해 신규 사용자가 선택할 수 없습니다.",
+          "데스크톱 앱은 2025년 6월 25일 지원이 중단되었습니다.",
+          "로컬 롤플레이에는 SillyTavern이나 RisuAI를 살펴보세요.",
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
       ko: {
         question: '로컬 롤플레이와 캐릭터 채팅에 Backyard AI를 사용해야 합니까?',
@@ -3067,7 +3049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '선택적 Backyard Cloud 요금제(월 7/18/35달러)는 로컬 GPU 없이도 더 큰 모델의 호스팅 추론을 추가합니다.',
           '폐쇄형 소스 앱입니다 — SillyTavern과 달리 프런트엔드 코드 자체는 검증이나 수정을 위해 공개되어 있지 않습니다.',
         ],
-        updatedDate: '2026-09-02',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -3309,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AI는 무료입니까?',
-            a: '네, 로컬 모드는 무료입니다. Windows와 Mac용 데스크톱 앱은 무료로 다운로드할 수 있고 계정이나 신용카드가 필요 없으며, 로컬로 다운로드한 모델과 오프라인으로 무료 채팅할 수 있습니다. 더 큰 모델과 모바일/웹 액세스를 위한 선택적 호스팅 요금제인 Backyard Cloud는 무료 요금제와 함께 세 가지 유료 요금제를 제공합니다: Standard(월 7달러), Advanced(월 18달러), Pro(월 35달러).',
+            a: "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
           },
           {
             q: 'Backyard AI의 이전 이름은 무엇입니까?',
@@ -3353,7 +3335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Backyard AI는 본 사이트에서 다루는 로컬 AI 캐릭터 채팅 중 가장 마찰이 적은 진입점으로서의 위치를 확보하고 있습니다. 무료 데스크톱 앱, 계정 불필요, 그리고 수천 개의 완성된 페르소나로 채워진 Character Hub의 조합은 로컬 롤플레이를 시도하는 데 가장 큰 두 가지 장벽인 백엔드 설정과 캐릭터 카드 작성을 없앱니다. 로컬 모델의 한계를 넘어서고 싶은 독자에게는, 월 7~35달러의 Backyard Cloud 요금제가 하드웨어 업그레이드 없이도 70B급 모델(Midnight Rose 70B, Magnum 72B)까지 확장되며, 추천 프로그램은 현금이 아니라 계정 크레딧을 지급합니다 — 기대치를 올바르게 설정하는 데 알아둘 만한 사실입니다. 트레이드오프는 실재합니다: 이 앱은 폐쇄형 소스이고, 그룹 채팅을 제공하지 않으며, 로컬 모델 선택을 선별된 목록으로 제한하므로, 검증 가능하고 완전히 개방적이며 깊이 커스터마이징 가능한 스택을 원하는 독자는 대신 SillyTavern을 사용해야 합니다. 몇 시간이 아니라 몇 분 만에 롤플레이를 시작하고 싶은 다른 모든 사람에게, Backyard AI는 강력한 첫 번째 선택지입니다.',
+          "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
       },
       sources: {
         id: 'sources',

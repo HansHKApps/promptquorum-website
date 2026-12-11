@@ -1,0 +1,91 @@
+
+## 2026-12-11 (vs 393144d70)
+- ⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says th
+- Backyard AI has shut down: desktop apps deprecated in June 2025, data download window closed in November 2026. See alternatives for local roleplay.
+- Backyard AI has shut down: desktop apps deprecated in June 2025, data download window closed in November 2026. See alternatives for local roleplay.
+- ⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says th
+- ⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says th
+- Backyard AI has shut down and is no longer an option for new users.
+- The desktop apps were deprecated on 25 June 2025.
+- For local roleplay, look at SillyTavern or RisuAI instead.
+- ⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says th
+- ⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says th
+- ⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [back
+- Backyard AI wurde eingestellt: Desktop-Apps seit Juni 2025 abgekündigt, Frist zum Datendownload im November 2026 abgelaufen. Alternativen für lokales Rollenspiel.
+- Backyard AI wurde eingestellt: Desktop-Apps seit Juni 2025 abgekündigt, Frist zum Datendownload im November 2026 abgelaufen. Alternativen für lokales Rollenspiel.
+- ⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [back
+- ⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [back
+- Backyard AI wurde eingestellt und ist für neue Nutzer keine Option mehr.
+- Die Desktop-Apps wurden am 25. Juni 2025 abgekündigt.
+- Für lokales Rollenspiel bieten sich SillyTavern oder RisuAI an.
+- ⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [back
+- ⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [back
+- ⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyar
+- Backyard AI ha cerrado: apps de escritorio sin soporte desde junio de 2025 y plazo de descarga de datos terminado en noviembre de 2026. Alternativas para roleplay local.
+- Backyard AI ha cerrado: apps de escritorio sin soporte desde junio de 2025 y plazo de descarga de datos terminado en noviembre de 2026. Alternativas para roleplay local.
+- ⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyar
+- ⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyar
+- Backyard AI ha cerrado y ya no es una opción para nuevos usuarios.
+- Las apps de escritorio dejaron de tener soporte el 25 de junio de 2025.
+- Para roleplay local, mira SillyTavern o RisuAI.
+- ⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyar
+- ⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyar
+- ⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyar
+- Backyard AI a fermé : applications de bureau abandonnées en juin 2025, délai de téléchargement des données clos en novembre 2026. Les alternatives pour le roleplay local.
+- Backyard AI a fermé : applications de bureau abandonnées en juin 2025, délai de téléchargement des données clos en novembre 2026. Les alternatives pour le roleplay local.
+- ⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyar
+- ⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyar
+- Backyard AI a fermé et n'est plus une option pour les nouveaux utilisateurs.
+- Les applications de bureau ont été abandonnées le 25 juin 2025.
+- Pour le roleplay local, regardez plutôt SillyTavern ou RisuAI.
+- ⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyar
+- ⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyar
+- ⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。
+- Backyard AIはサービス終了。デスクトップアプリは2025年6月に非推奨化され、データのダウンロード受付も2026年11月に終了しました。ローカルロールプレイの代替を紹介します。
+- Backyard AIはサービス終了。デスクトップアプリは2025年6月に非推奨化され、データのダウンロード受付も2026年11月に終了しました。ローカルロールプレイの代替を紹介します。
+- ⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。
+- ⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。
+- Backyard AIはサービスを終了し、新規ユーザーは利用できません。
+- デスクトップアプリは2025年6月25日に非推奨になりました。
+- ローカルロールプレイにはSillyTavernやRisuAIを検討してください。
+- ⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。
+- ⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。
+- ⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。
+- Backyard AI 已停止服务：桌面应用于 2025年6月弃用，数据下载期限已于 2026年11月结束。附本地角色扮演替代方案。
+- Backyard AI 已停止服务：桌面应用于 2025年6月弃用，数据下载期限已于 2026年11月结束。附本地角色扮演替代方案。
+- ⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。
+- ⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。
+- Backyard AI 已停止服务，新用户无法再选用。
+- 本地角色扮演可考虑 SillyTavern 或 RisuAI。
+- ⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。
+- ⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。
+- ⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.a
+- O Backyard AI foi encerrado: apps de desktop descontinuados em junho de 2025 e prazo para baixar dados encerrado em novembro de 2026. Alternativas para roleplay local.
+- O Backyard AI foi encerrado: apps de desktop descontinuados em junho de 2025 e prazo para baixar dados encerrado em novembro de 2026. Alternativas para roleplay local.
+- ⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.a
+- ⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.a
+- O Backyard AI foi encerrado e não é mais uma opção para novos usuários.
+- Os apps de desktop foram descontinuados em 25 de junho de 2025.
+- Para roleplay local, veja o SillyTavern ou o RisuAI.
+- ⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.a
+- ⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.a
+- ⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة ال
+- توقفت خدمة Backyard AI: أُوقف دعم تطبيقات سطح المكتب في يونيو 2025 وانتهت مهلة تنزيل البيانات في نوفمبر 2026. إليك بدائل لعب الأدوار محليًا.
+- توقفت خدمة Backyard AI: أُوقف دعم تطبيقات سطح المكتب في يونيو 2025 وانتهت مهلة تنزيل البيانات في نوفمبر 2026. إليك بدائل لعب الأدوار محليًا.
+- ⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة ال
+- ⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة ال
+- توقفت خدمة Backyard AI ولم تعد خيارًا للمستخدمين الجدد.
+- أُوقف دعم تطبيقات سطح المكتب في 25 يونيو 2025.
+- للعب الأدوار محليًا، جرّب SillyTavern أو RisuAI.
+- ⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة ال
+- ⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة ال
+- ⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.
+- Backyard AI 서비스 종료: 데스크톱 앱은 2025년 6월 지원이 중단되었고 데이터 다운로드 기간도 2026년 11월에 끝났습니다. 로컬 롤플레이 대안을 확인하세요.
+- Backyard AI 서비스 종료: 데스크톱 앱은 2025년 6월 지원이 중단되었고 데이터 다운로드 기간도 2026년 11월에 끝났습니다. 로컬 롤플레이 대안을 확인하세요.
+- ⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.
+- ⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.
+- Backyard AI는 서비스를 종료해 신규 사용자가 선택할 수 없습니다.
+- 데스크톱 앱은 2025년 6월 25일 지원이 중단되었습니다.
+- 로컬 롤플레이에는 SillyTavern이나 RisuAI를 살펴보세요.
+- ⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.
+- ⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.

@@ -36,5 +36,6 @@ export const app: ToolRecord = {
   reviewSlug: 'backyard-ai-review-local-roleplay-2026', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { lorebooks: true },
-  lastVerifiedDate: null, // TODO: not derivable from source article
+  upstreamStatus: { state: 'unmaintained', since: '2025-06-25' }, // desktop apps deprecated per backyard.ai/changelog; service since shut down (backyard.ai, backyard.ai/docs), checked 2026-12-11
+  lastVerifiedDate: '2026-12-11',
 }
