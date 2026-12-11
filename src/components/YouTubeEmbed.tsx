@@ -21,6 +21,8 @@ interface Props {
   grouped?: boolean
   /** The video is spoken in the page's language, so no "narration in English" note. */
   ownLanguage?: boolean
+  /** Overrides the default width cap (320 vertical, 720 wide). */
+  maxWidth?: number | string
 }
 
 /**
@@ -29,7 +31,7 @@ interface Props {
  * youtube-nocookie.com, is created only after the click. The aspect-ratio box is reserved
  * up front so layout shift is zero.
  */
-export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = 'en', slot, topic, grouped, ownLanguage }: Props) {
+export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = 'en', slot, topic, grouped, ownLanguage, maxWidth }: Props) {
   const [active, setActive] = useState(false)
   const labels = VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en']
   const pv = slot ? PAGE_VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en'] : null
@@ -59,7 +61,7 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
     )}
     <figure
       className="yt-embed my-8 mx-auto w-full"
-      style={{ maxWidth: vertical ? 320 : 720 }}
+      style={{ maxWidth: maxWidth ?? (vertical ? 320 : 720) }}
       data-video-id={id}
     >
       <div
@@ -71,6 +73,7 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
             title={heading}
+            loading="lazy"
             className="absolute inset-0 h-full w-full"
             allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen

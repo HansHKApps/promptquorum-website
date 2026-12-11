@@ -1,0 +1,29 @@
+
+## 2026-12-11 (vs 5f5ad6262)
+- Maintenance: version 1.3.66 was released on 21 October 2026 and the releases page shows new versions every few weeks, so no stale-project warning applies. A newer mobile release, [1.3.71](https://github.com/ente-io/ente/releases/tag/photos-v1.3.71), followed on 30 November 2026.
+- Is Ente Photos fully open source, including the server?
+- Yes, according to the maker. Ente says its apps were open source from the start, and on 1 March 2024 it [released the server code as well](https://ente.com/blog/open-sourcing-our-server/). Apps and server now sit in one [GitHub repository](https://github.com/ente-io/ente) under AGPL-3.0. Ente states
+- Pflege: Version 1.3.66 erschien am 21. Oktober 2026, und die Release-Seite zeigt alle paar Wochen neue Versionen; ein Warnhinweis für veraltete Projekte entfällt daher. Am 30. November 2026 folgte mit [1.3.71](https://github.com/ente-io/ente/releases/tag/photos-v1.3.71) eine neuere Mobilversion.
+- Ist Ente Photos vollständig quelloffen, auch der Server?
+- Ja, laut Hersteller. Ente gibt an, dass die Apps von Anfang an quelloffen waren, und hat am 1. März 2024 [auch den Servercode veröffentlicht](https://ente.com/blog/open-sourcing-our-server/). Apps und Server liegen heute in einem gemeinsamen [GitHub-Repository](https://github.com/ente-io/ente) unter
+- Mantenimiento: la versión 1.3.66 se publicó el 21 de octubre de 2026 y la página de versiones muestra nuevas entregas cada pocas semanas, así que no se aplica ninguna advertencia de proyecto abandonado. Después, el 30 de noviembre de 2026, salió una versión móvil más reciente, la [1.3.71](https://gi
+- ¿Ente Photos es totalmente de código abierto, incluido el servidor?
+- Sí, según el fabricante. Ente afirma que sus apps fueron de código abierto desde el principio y el 1 de marzo de 2024 [publicó también el código del servidor](https://ente.com/blog/open-sourcing-our-server/). Las apps y el servidor están ahora en un mismo [repositorio de GitHub](https://github.com/e
+- Maintenance : la version 1.3.66 est sortie le 21 octobre 2026 et la page des versions montre de nouvelles versions toutes les quelques semaines, donc aucun avertissement de projet abandonné ne s’applique. Une version mobile plus récente, la [1.3.71](https://github.com/ente-io/ente/releases/tag/photo
+- Ente Photos est-il entièrement open source, serveur compris ?
+- Oui, selon l’éditeur. Ente indique que ses applications étaient open source dès le départ et a [publié aussi le code du serveur](https://ente.com/blog/open-sourcing-our-server/) le 1er mars 2024. Applications et serveur sont réunis dans un même [dépôt GitHub](https://github.com/ente-io/ente) sous li
+- メンテナンス：バージョン1.3.66は2026年10月21日に公開され、リリースページには数週間ごとに新バージョンが並ぶため、更新停止の警告は該当しません。その後、2026年11月30日に新しいモバイル版[1.3.71](https://github.com/ente-io/ente/releases/tag/photos-v1.3.71)が公開されました。
+- Ente Photosはサーバーも含めて完全にオープンソースですか。
+- 提供元によれば、はい。Enteはアプリは当初からオープンソースだったとしており、2024年3月1日に[サーバーのコードも公開しました](https://ente.com/blog/open-sourcing-our-server/)。現在はアプリとサーバーがAGPL-3.0の一つの[GitHubリポジトリ](https://github.com/ente-io/ente)にまとまっています。Enteは自社のクラウドサービスもこのコードで動いていると述べていますが、PromptQuorumは確認していません。
+- Manutenção: a versão 1.3.66 saiu em 21 de outubro de 2026 e a página de versões mostra lançamentos a cada poucas semanas, então nenhum aviso de projeto abandonado se aplica. Depois disso, em 30 de novembro de 2026, saiu uma versão móvel mais nova, a [1.3.71](https://github.com/ente-io/ente/releases/
+- O Ente Photos é totalmente de código aberto, inclusive o servidor?
+- Sim, segundo o fabricante. A Ente afirma que os apps eram de código aberto desde o início e, em 1º de março de 2024, [liberou também o código do servidor](https://ente.com/blog/open-sourcing-our-server/). Hoje os apps e o servidor ficam em um mesmo [repositório no GitHub](https://github.com/ente-io/
+- الصيانة: صدر الإصدار 1.3.66 في 21 أكتوبر 2026، وتُظهر صفحة الإصدارات نسخًا جديدة كل بضعة أسابيع، لذلك لا ينطبق تحذير المشروع المتوقف. ثم صدر إصدار أحدث لتطبيق الهاتف، [1.3.71](https://github.com/ente-io/ente/releases/tag/photos-v1.3.71)، في 30 نوفمبر 2026.
+- هل Ente Photos مفتوح المصدر بالكامل، بما في ذلك الخادم؟
+- نعم، بحسب المطوّر. تقول Ente إن تطبيقاتها كانت مفتوحة المصدر منذ البداية، وفي 1 مارس 2024 [نشرت شيفرة الخادم أيضًا](https://ente.com/blog/open-sourcing-our-server/). وتوجد التطبيقات والخادم الآن في [مستودع GitHub](https://github.com/ente-io/ente) واحد برخصة AGPL-3.0. وتذكر Ente أن خدمتها السحابية تع
+- 维护情况：1.3.66 版于 2026 年 10 月 21 日发布，发布页面显示每隔几周就有新版本，因此不适用停止维护警告。之后，更新的移动版 [1.3.71](https://github.com/ente-io/ente/releases/tag/photos-v1.3.71) 于 2026 年 11 月 30 日发布。
+- Ente Photos 是否完全开源，包括服务器？
+- 据厂商称，是的。Ente 表示其应用从一开始就是开源的，并于 2024 年 3 月 1 日[公开了服务器代码](https://ente.com/blog/open-sourcing-our-server/)。目前应用和服务器位于同一个 [GitHub 仓库](https://github.com/ente-io/ente)，采用 AGPL-3.0 许可证。Ente 称其自家云服务运行的就是这套代码；PromptQuorum 未对此进行核实。
+- 유지 관리: 버전 1.3.66은 2026년 10월 21일에 출시되었고 릴리스 페이지에 몇 주마다 새 버전이 올라오므로, 중단된 프로젝트 경고는 해당하지 않습니다. 이후 2026년 11월 30일에 더 새로운 모바일 버전 [1.3.71](https://github.com/ente-io/ente/releases/tag/photos-v1.3.71)이 출시되었습니다.
+- Ente Photos는 서버까지 완전한 오픈소스입니까?
+- 제작사에 따르면 그렇습니다. Ente는 앱이 처음부터 오픈소스였다고 밝히며, 2024년 3월 1일에 [서버 코드도 공개했습니다](https://ente.com/blog/open-sourcing-our-server/). 현재 앱과 서버는 AGPL-3.0 라이선스의 [GitHub 저장소](https://github.com/ente-io/ente) 하나에 함께 있습니다. Ente는 자사 클라우드 서비스가 이 코드로 운영된다고 밝히지만, PromptQuorum은 이를 확인하지 않았습니다.

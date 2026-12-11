@@ -444,6 +444,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'pocketbot-review':                       'pocketbot-review',
   'chocky-review':                          'chocky-review',
   'diffusionbear-review':                   'diffusionbear-review',
+  'phosphene-review':                       'phosphene-review',
   'amical-review':                          'amical-review',
   'argos-translate-review':                 'argos-translate-review',
   'linguister-review':                      'linguister-review',

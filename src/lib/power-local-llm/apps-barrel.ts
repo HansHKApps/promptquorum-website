@@ -175,6 +175,7 @@ import { app as app_chattermate } from './apps/chattermate'
 import { app as app_pocketbot } from './apps/pocketbot'
 import { app as app_chocky } from './apps/chocky'
 import { app as app_diffusionbear } from './apps/diffusionbear'
+import { app as app_phosphene } from './apps/phosphene'
 import { app as app_amical } from './apps/amical'
 import { app as app_argos_translate } from './apps/argos-translate'
 import { app as app_linguister } from './apps/linguister'
@@ -858,6 +859,7 @@ export const localAiApps: ToolRecord[] = [
   app_pocketbot,
   app_chocky,
   app_diffusionbear,
+  app_phosphene,
   app_amical,
   app_argos_translate,
   app_linguister,
