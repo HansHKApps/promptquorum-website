@@ -7,1936 +7,3833 @@ import type { Language } from "@/lib/blog/blogContent";
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'Best Local LLM Stack for Developers',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-en.webp',
-      dateModified: '2026-08-28',
-      seoTitle: 'Local LLM Dev Stack: CLI → API → Production Setup Guide 2026',
-      intro: '**Developers should use vLLM + FastAPI + VS Code Copilot extension for production-grade local LLM inference.** This stack enables real-time code completions, batch processing, and OpenAI API compatibility without vendor lock-in. Alternative (simpler): Ollama + llama.cpp CLI for one-off scripts.',
-      metaDescription: 'Build a local LLM dev environment in 3 tiers: (1) Ollama CLI in 5 min, (2) vLLM + FastAPI server in 30 min, (3) production multi-GPU with nginx and Prometheus. VS Code and Cursor IDE integration.',
-      twitterDescription: '3-tier local LLM dev stack: Ollama CLI (5 min) → vLLM API (30 min) → production multi-GPU (2 hrs). VS Code + Cursor. July 2026.',
-      publishDate: '2026-04-05',
-      leadAnswerBlock: '**Developers should use vLLM + FastAPI + VS Code Copilot extension for production-grade local LLM inference. This stack enables real-time code completions, batch processing, and OpenAI API compatibility without vendor lock-in.**',
-      audience: 'Engineers deploying local LLMs in production or enterprise environments',
-      readTime: '10 min',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: 'TLDR', anchor: '#key-takeaways' },
-        { label: 'The Three Tiers', anchor: '#tiers' },
-        { label: 'Tier 1: CLI Quick Start (5 minutes)', anchor: '#tier1' },
-        { label: 'Tier 2: API Server with FastAPI (30 minutes)', anchor: '#tier2' },
-        { label: 'Tier 3: Production Multi-User (2 hours)', anchor: '#tier3' },
-        { label: 'IDE Integration (VS Code, Cursor)', anchor: '#ide' },
-        { label: 'Debugging & Monitoring', anchor: '#monitoring' },
-        { label: 'Regional Context & Compliance', anchor: '#regional' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related' },
-        { label: 'Sources', anchor: '#sources' },
+  "en": {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Tools & Interfaces",
+    "title": "Local LLM Developer Stack: Ollama, vLLM, llama.cpp and Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-en.webp",
+    "dateModified": "2026-12-11",
+    "seoTitle": "Local LLM Developer Stack",
+    "intro": "A local LLM developer stack has three layers: a runtime that serves a model on your hardware, an API that your tools call, and an editor integration. This page walks through three setups from one laptop to a shared GPU server, with the tools, licences and latest releases each one relies on.",
+    "metaDescription": "A three-tier local LLM developer stack: Ollama for one machine, vLLM for a shared server, plus Continue in the editor. Versions, licences and setup steps.",
+    "twitterDescription": "A three-tier local LLM developer stack: Ollama for one machine, vLLM for a shared server, plus Continue in the editor. Versions, licences and setup steps.",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Start with Ollama on one machine; move to vLLM when several developers need a shared OpenAI-compatible server on GPU hardware; connect an editor through an extension such as Continue. Each tool's licence and your model's licence are separate, so check both.**",
+    "audience": "Engineers deploying local LLMs in production or enterprise environments",
+    "readTime": "10 min",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "Key Takeaways",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Tools and licences",
+        "anchor": "#tools"
+      },
+      {
+        "label": "Tier 1: Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "Tier 2: vLLM server",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "Tier 3: team service",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "Editor integration",
+        "anchor": "#ide"
+      },
+      {
+        "label": "Debugging and monitoring",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "Compliance",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "Common mistakes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Frequently Asked Questions",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Local LLM Developer Stack",
+      "description": "A three-tier local LLM developer stack: Ollama for one machine, vLLM for a shared server, plus Continue in the editor. Versions, licences and setup steps.",
+      "url": "https://www.promptquorum.com/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Best Local LLM Stack for Developers (July 2026)',
-        'description': 'Production-grade local LLM stack: vLLM, FastAPI API server, IDE integration with VS Code Copilot, real-time code completions, 30-50 tokens/second.',
-        'url': 'https://www.promptquorum.com/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'How to Set Up a Local LLM Developer Stack',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Install Ollama (Tier 1)', 'text': 'Run `brew install ollama` on macOS or download the Windows installer. Then run `ollama run llama3.2` to start a local model.' },
-          { '@type': 'HowToStep', 'name': 'Install vLLM (Tier 2)', 'text': 'Install Python 3.10+ and run `pip install vllm torch`. Start the server with `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.' },
-          { '@type': 'HowToStep', 'name': 'Configure IDE integration', 'text': 'Install the Continue extension in VS Code. Set the API endpoint to `http://localhost:8000/v1` and the model name to `meta-llama/Llama-3.3-8B-Instruct`.' },
-          { '@type': 'HowToStep', 'name': 'Set up Tier 3 production stack', 'text': 'Deploy 2 vLLM instances, configure nginx load balancer, set up Prometheus metrics collection, and add rate limiting per user.' },
-          { '@type': 'HowToStep', 'name': 'Monitor and debug', 'text': 'Check vLLM stdout logs for OOM and CUDA errors. Use Prometheus /metrics endpoint for request latency and token throughput tracking.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Which tier should I use?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Tier 1 if solo (casual use). Tier 2 if single dev + IDE integration. Tier 3 if team + 24/7 service.' } },
-          { '@type': 'Question', 'name': 'Can I use vLLM instead of Ollama?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes, but more setup. vLLM is faster (batching) and more flexible (Python API).' } },
-          { '@type': 'Question', 'name': 'How do I serve models across multiple GPUs?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM: `--tensor-parallel-size 2`. Splits model across 2 GPUs for 2× throughput.' } },
-          { '@type': 'Question', 'name': 'What if vLLM OOMs?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Use smaller quantization (Q4 vs. Q8), lower batch size, or allocate less VRAM per model. Check `nvidia-smi`.' } },
-          { '@type': 'Question', 'name': 'Is Tier 3 production-ready?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes, with monitoring. Add Prometheus, Grafana, alerting (Alertmanager). Standard infrastructure patterns.' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: 'The slide deck below covers the three-tier local LLM developer stack (Ollama → vLLM API → production multi-user), IDE integration with VS Code and Cursor, debugging and monitoring with Prometheus, and regional compliance context. Download the PDF as a Local LLM Developer Stack reference card.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Developers building production-grade local LLM inference should use vLLM + FastAPI + a VS Code Copilot extension for real-time code completions, batch processing, and OpenAI API compatibility without vendor lock-in, or the simpler Ollama + llama.cpp CLI combo for one-off scripts.' },
-            { type: 'plain-terms', text: "There are two ways to set up local AI for development, depending on what you need. If you just want to run a quick script or test a prompt, Ollama's CLI takes minutes to get going. If you're building something that needs to feel like a real production API -- served over a network, handling many requests, wired into your editor -- vLLM behind a FastAPI server is the stack that scales." },
-          ],
-          items: [
-            '**Tier 1 (simple):** `ollama run llama3.2` + OpenWebUI. No code required.',
-            '**Tier 2 (standard):** vLLM + FastAPI wrapper. Python 3.10+, pip install 2 packages, 30 min setup.',
-            '**Tier 3 (production):** vLLM + nginx load balancer + monitoring (Prometheus). Multi-GPU, multi-user, fault-tolerant.',
-            '**IDE integration:** VS Code Copilot or Cursor with vLLM OpenAI API endpoint.',
-            '**Batch processing:** Send 10 prompts at once, get 10 responses in parallel (not sequential).',
-            '**Cost:** Zero (open source) vs. $20/mo (Claude Pro) or $200/mo (large team cloud).',
-            '**Speed:** Tier 2 achieves 30-50 tok/s for coding. Tier 3 achieves 200+ tok/s across users.',
-            '**Complexity:** Tier 1 (1/10), Tier 2 (4/10), Tier 3 (8/10).',
-          ],
-        },
-        'tiers': {
-          id: 'tiers',
-          title: 'The Three Tiers',
-          content: 'Choose based on use case:',
-          items: [
-            '**Tier 1:** Solo dev, casual chat, no API server. Ollama + chat UI.',
-            '**Tier 2:** Single developer, IDE integration, custom scripts. vLLM + FastAPI.',
-            '**Tier 3:** Team deployment, 5+ developers, always-on service. vLLM + nginx + monitoring.',
-          ],
-        },
-        'tier1': {
-          id: 'tier1',
-          title: 'Tier 1: CLI Quick Start (5 minutes)',
-          numberedItems: [
-            '`brew install ollama` (macOS) or download Windows installer.',
-            '`ollama run llama3.2` (downloads & runs 8B model).',
-            'Open browser: `http://localhost:11434` (Ollama web UI).',
-            'Start chatting. Done.',
-          ],
-          content: 'For coding: install VS Code extension "Continue" (`continue.dev`), point to Ollama API, get completions in real-time.',
-        },
-        'tier2': {
-          id: 'tier2',
-          title: 'Tier 2: API Server with FastAPI (30 minutes)',
-          numberedItems: [
-            'Install Python 3.10+: `python --version`.',
-            'Install vLLM: `pip install vllm torch`.',
-            'Start vLLM server: `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.',
-            'Test endpoint: `curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`.',
-            'Integrate into IDE: point Copilot extension to `http://localhost:8000`.',
-            'Batch requests: send multiple prompts in parallel, vLLM processes all at once.',
-          ],
-          content: 'Why FastAPI: OpenAI-compatible endpoint. Drop-in replacement for real OpenAI API in your code.',
-        },
-        'tier3': {
-          id: 'tier3',
-          title: 'Tier 3: Production Multi-User (2 hours)',
-          numberedItems: [
-            'Deploy 2 vLLM instances on separate GPUs (GPU 0, GPU 1).',
-            'Configure nginx to load-balance requests across both instances.',
-            'Set up Prometheus for metrics collection (request latency, tokens/sec, errors).',
-            'Add rate limiting per user (token bucket algorithm).',
-            'Deploy on cloud VM or on-prem server with 10Gbps network.',
-            'Monitor via Grafana dashboard (optional).',
-          ],
-          content: 'Scales to 50+ concurrent developers (5 tok/s each) on dual-GPU rig. Cost: electricity only (~$100/month if 24/7).',
-        },
-        'ide': {
-          id: 'ide',
-          title: 'IDE Integration (VS Code, Cursor)',
-          content: [
-            '**Setup for real-time code completions:**',
-            'Alternative (native IDE support): Cursor Editor has built-in local LLM support (no extension needed).',
-          ],
-          numberedItems: [
-            'Install "Continue" extension (`continue.dev`).',
-            'Open extension settings, configure custom API: `http://localhost:8000/v1` (vLLM endpoint).',
-            'Set model name to match vLLM server (`meta-llama/Llama-3.3-8B-Instruct`).',
-            'Press Ctrl+Shift+Space (or cmd+shift+space) to trigger completion.',
-            'Completions stream in real-time (10-20 tok/s).',
-          ],
-        },
-        'monitoring': {
-          id: 'monitoring',
-          title: 'Debugging & Monitoring',
-          items: [
-            '**vLLM logs:** Check stdout for errors (model loading, OOM, CUDA errors).',
-            '**Prometheus metrics:** vLLM exports `/metrics` endpoint (request count, latency histogram, tokens generated).',
-            '**Token counting:** Use `tiktoken` library to count tokens before sending (avoid OOM surprises).',
-            '**Latency profiling:** Add timestamp logging before/after vLLM call to identify bottlenecks.',
-          ],
-        },
-        'regional': {
-          id: 'regional',
-          title: 'Regional Context & Compliance',
-          items: [
-            '**EU / GDPR (Europe):** Local inference satisfies GDPR Article 28 -- no data leaves your infrastructure. No DPA required. Recommended for healthcare, legal, and financial workloads. BSI-Grundschutz-Kataloge certified for German enterprise deployments.',
-            '**Japan / METI:** METI AI Governance Guidelines 2024 recommend on-premise inference for sensitive enterprise data. vLLM + Tier 3 setup meets METI audit trail requirements.',
-            '**China / PIPL:** China\'s Personal Information Protection Law (2021) mandates data residency. Tier 2/3 local stack keeps all inference in-country. Compatible with Alibaba Cloud and Tencent Cloud GPU instances.',
-            '**United States:** No federal AI data residency mandate as of 2026. HIPAA-covered entities must ensure PHI never leaves controlled infrastructure -- Tier 2/3 satisfies this by default.',
-          ],
-        },
-        'mistakes': {
-          title: 'Common Setup Mistakes',
-          items: [
-            'Running vLLM on same GPU as another process (Discord, gaming). Causes GPU out-of-memory errors.',
-            'Sending requests with no timeout. If vLLM hangs, client hangs forever. Always set `timeout=60` in requests.',
-            'Assuming vLLM auto-scales across multiple GPUs. Requires explicit `--tensor-parallel-size` flag.',
-            'Forgetting to set CUDA_VISIBLE_DEVICES if multi-GPU. vLLM uses all GPUs by default.',
-            'Using Llama 3.3 models in 2026. Meta deprecated Llama 3.3 for commercial use in January 2026. Use Llama 3.1 8B Instruct (Apache 2.0 license, no restrictions).',
-            '**Using Llama 3.3 when Llama 3.3 is available.** Llama 3.1 8B Instruct has better instruction-following and is the recommended default. Use `ollama run llama3.1:8b-instruct`.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Frequently Asked Questions',
-          faqs: [
-            { q: 'Which tier should I use?', a: 'Tier 1 if solo (casual use). Tier 2 if single dev + IDE integration. Tier 3 if team + 24/7 service.' },
-            { q: 'Can I use vLLM instead of Ollama?', a: 'Yes, but more setup. vLLM is faster (batching) and more flexible (Python API).' },
-            { q: 'How do I serve models across multiple GPUs?', a: 'vLLM: `--tensor-parallel-size 2`. Splits model across 2 GPUs for 2× throughput.' },
-            { q: 'Can I fine-tune on top of vLLM inference?', a: 'No. Fine-tune separately (HuggingFace Transformers), then load fine-tuned model in vLLM.' },
-            { q: 'What if vLLM OOMs?', a: 'Use smaller quantization (Q4 vs. Q8), lower batch size, or allocate less VRAM per model. Check `nvidia-smi`.' },
-            { q: 'Is Tier 3 production-ready?', a: 'Yes, with monitoring. Add Prometheus, Grafana, alerting (Alertmanager). Standard infrastructure patterns.' },
-          ],
-        },
-        'relatedReading': {
-          id: 'related',
-          title: 'Related Reading',
-          items: [
-            '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) -- Choose your IDE: Cursor, Continue.dev, Cody, Tabnine with local LLM support.',
-            '[OpenAI-Compatible API with Local LLMs](/local-llms/local-llm-openai-compatible-api)',
-            '[Ollama installation and setup guide](/local-llms/how-to-install-ollama)',
-            '[Local LLMs with VS Code & Cursor](/local-llms/local-llms-with-vscode-cursor)',
-            '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora)',
-            '[Headless Local LLMs: Running Models Without a UI (2026)](/local-llms/headless-local-llms) -- headless local LLM deployment',
-            '[Xinference: Run Llama, Qwen & ChatGLM Locally](/local-llms/xinference-llama-qwen-chatglm-mistral) -- Deploy open-source models via Xinference.',
-          ],
-        },
-        'sources': {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- Official vLLM API server setup guide',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- IDE extension config for custom OpenAI endpoints',
-            '[Meta Llama 3.3 Model Card](https://ai.meta.com/llama/) -- Meta. Updated instruct model, Apache 2.0. Recommended replacement for Llama 3.1 8B.',
-            '[Qwen3-Coder Model Card](https://huggingface.co/Qwen/Qwen3-Coder-7B-Instruct) -- Alibaba. 82% HumanEval, Apache 2.0 license. Top-performing coding model under 8 GB VRAM in our testing.',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Best Local LLM Stack for Developers (July 2026)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: 'Tier 1 (simple): `ollama run llama3.2` + OpenWebUI. No code required.' },
-          { '@type': 'ListItem', position: 2, name: 'Tier 2 (standard): vLLM + FastAPI wrapper. Python 3.10+, pip install 2 packages, 30 min setup.' },
-          { '@type': 'ListItem', position: 3, name: 'Tier 3 (production): vLLM + nginx load balancer + monitoring (Prometheus). Multi-GPU, multi-user, fault-tolerant.' },
-          { '@type': 'ListItem', position: 4, name: 'IDE integration: VS Code Copilot or Cursor with vLLM OpenAI API endpoint.' },
-          { '@type': 'ListItem', position: 5, name: 'Batch processing: Send 10 prompts at once, get 10 responses in parallel (not sequential).' },
-          { '@type': 'ListItem', position: 6, name: 'Cost: Zero (open source) vs. $20/mo (Claude Pro) or $200/mo (large team cloud).' },
-          { '@type': 'ListItem', position: 7, name: 'Speed: Tier 2 achieves 30-50 tok/s for coding. Tier 3 achieves 200+ tok/s across users.' },
-          { '@type': 'ListItem', position: 8, name: 'Complexity: Tier 1 (1/10), Tier 2 (4/10), Tier 3 (8/10).' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    es: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'Mejor Stack Local de LLM para Desarrolladores',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-es.webp',
-      seoTitle: 'Stack LLM local para devs 2026: de CLI a producción',
-      intro: '**Los desarrolladores deberían usar vLLM + FastAPI + la extensión de VS Code Copilot para inferencia local de LLM de nivel producción.** Este stack permite completaciones de código en tiempo real, procesamiento por lotes y compatibilidad con la API de OpenAI sin dependencia de un proveedor. Alternativa (más simple): Ollama + llama.cpp CLI para scripts puntuales.',
-      metaDescription: 'Entorno de desarrollo local con LLM en 3 niveles: Ollama CLI (5 min), vLLM + FastAPI (30 min) y producción multi-GPU. Integra con VS Code y Cursor.',
-      twitterDescription: 'Stack local LLM en 3 niveles: Ollama CLI (5 min) → vLLM API (30 min) → producción multi-GPU (2 h). VS Code + Cursor. Abril 2026.',
-      publishDate: '2026-04-05',
-      leadAnswerBlock: '**Los desarrolladores deberían usar vLLM + FastAPI + la extensión de VS Code Copilot para inferencia local de LLM de nivel producción. Este stack permite completaciones de código en tiempo real, procesamiento por lotes y compatibilidad con la API de OpenAI sin dependencia de un proveedor.**',
-      audience: 'Ingenieros que despliegan LLMs locales en entornos de producción o empresariales',
-      readTime: '10 min de lectura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'Los tres niveles', anchor: '#tiers' },
-        { label: 'Nivel 1: Inicio rápido con CLI (5 minutos)', anchor: '#tier1' },
-        { label: 'Nivel 2: Servidor API con FastAPI (30 minutos)', anchor: '#tier2' },
-        { label: 'Nivel 3: Producción multiusuario (2 horas)', anchor: '#tier3' },
-        { label: 'Integración con IDE (VS Code, Cursor)', anchor: '#ide' },
-        { label: 'Depuración y monitoreo', anchor: '#monitoring' },
-        { label: 'Contexto regional y cumplimiento normativo', anchor: '#regional' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Lecturas relacionadas', anchor: '#related' },
-        { label: 'Fuentes', anchor: '#sources' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Local LLM Developer Stack",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Tier 1: Ollama on one machine",
+          "text": "Install Ollama from [ollama.com/download](https://ollama.com/download) and confirm with `ollama --version`. Pick a model from the [Ollama library](https://ollama.com/library) that fits your VRAM, then run `ollama run qwen2.5-coder:7b`. The first run downloads the weights. Check the API with `curl http://localhost:11434/api/tags`. The OpenAI-compatible base URL is `http://localhost:11434/v1`. See what is loaded and whether it runs on GPU or CPU with `ollama ps`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Tier 2: a vLLM server for one developer or a small team",
+          "text": "Create a virtual environment and install vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Define a token for the server: `export TOKEN=replace-with-a-long-random-string`. Start the server on the loopback interface: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. The model's licence is listed on its Hugging Face model card. List models: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Send a chat request: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Chat requests need a chat template. If a model ships none, pass one with `--chat-template <file>`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Tier 3: a shared service for a team",
+          "text": "Run one vLLM instance per GPU group. To split one model across N GPUs, set `--tensor-parallel-size N`; vLLM does not do this automatically. Put a reverse proxy such as nginx in front with TLS, authentication and per-user rate limits (for example `limit_req`). Scrape each instance's `/metrics` endpoint with Prometheus (request counts, latency, tokens generated). Bind the instances to private interfaces so that only the proxy is reachable. Pin tool and model versions, and keep the previous version available for rollback."
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I use Ollama or vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama suits one person on one machine. vLLM suits a shared GPU server that several people call. Both offer OpenAI-compatible endpoints for the supported request types."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need FastAPI in front of vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. vLLM serves OpenAI-compatible endpoints itself. Add a wrapper only if you need custom logic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Ollama's default context length?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on VRAM: 4k tokens under 24 GiB, 32k from 24 GiB and 256k from 48 GiB, according to the Ollama docs. Change it with OLLAMA_CONTEXT_LENGTH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I expose the server to my team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only behind authentication and TLS, for example a reverse proxy. A server bound to 0.0.0.0 has no authentication by default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which licences do these tools use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama and llama.cpp use MIT; vLLM and Continue use Apache-2.0; Open WebUI uses a BSD-3-Clause-style licence with a branding clause. Models carry their own licences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a local stack make our company code compliant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not by itself. It can remove a separate model vendor from the path, but lawful basis, security and documentation still apply. See our compliance page; this is not legal advice."
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "A local developer stack usually starts with Ollama on one machine, moves to vLLM when a team needs a shared OpenAI-compatible server, and connects to the editor through an extension such as Continue."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Pick a program that runs the model (Ollama for one person, vLLM for a team server), point your editor extension at its local address, and keep the server private unless you add authentication."
+          }
+        ],
+        "items": [
+          "**Tier 1, one machine:** Ollama (MIT licence) runs a model with `ollama run <model>` and serves an API on `http://localhost:11434`.",
+          "**Tier 2, shared server:** vLLM (Apache-2.0) serves OpenAI-compatible endpoints such as `/v1/chat/completions` with `vllm serve <model>`; a FastAPI wrapper is only needed for custom logic.",
+          "**Tier 3, team service:** several vLLM instances behind a reverse proxy with TLS, authentication, rate limits and Prometheus metrics from `/metrics`.",
+          "**Editor:** Continue (Apache-2.0) connects VS Code or JetBrains to Ollama or any OpenAI-compatible endpoint through `config.yaml`.",
+          "**Security:** an API bound to 0.0.0.0 has no authentication unless you add it; put authentication and TLS in front of any server other people can reach.",
+          "**Licences:** tool licences and model licences differ; the Llama community licence, for example, is not Apache-2.0. Read each model card."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "Which tools does the stack use, and under which licences?",
+        "content": "Versions and dates are the latest GitHub releases on 2026-12-11: [Ollama](https://github.com/ollama/ollama/releases), [vLLM](https://github.com/vllm-project/vllm/releases), [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), [Open WebUI](https://github.com/open-webui/open-webui/releases) and [Continue](https://github.com/continuedev/continue/releases). Continue's repository was last pushed to on 2026-12-09. No tool listed has gone more than three months without an upstream update, so no stale warning applies. Open WebUI's [licence](https://github.com/open-webui/open-webui/blob/main/LICENSE) is BSD-3-Clause-style with a clause that requires keeping the Open WebUI branding, with exceptions for deployments with 50 or fewer end users in a rolling 30 days, written permission or an enterprise licence. llama.cpp's `llama-server` is an alternative runtime with an OpenAI-compatible HTTP server.",
+        "columns": [
+          "Tool",
+          "Licence",
+          "Latest release",
+          "Release date"
+        ],
+        "rows": [
+          {
+            "Tool": "Ollama",
+            "Licence": "MIT",
+            "Latest release": "v0.40.22",
+            "Release date": "2026-12-05"
+          },
+          {
+            "Tool": "vLLM",
+            "Licence": "Apache-2.0",
+            "Latest release": "v0.35.0",
+            "Release date": "2026-12-08"
+          },
+          {
+            "Tool": "llama.cpp",
+            "Licence": "MIT",
+            "Latest release": "v1.1.1",
+            "Release date": "2026-12-04"
+          },
+          {
+            "Tool": "Open WebUI",
+            "Licence": "BSD-3-Clause + branding clause",
+            "Latest release": "v0.14.0",
+            "Release date": "2026-12-07"
+          },
+          {
+            "Tool": "Continue",
+            "Licence": "Apache-2.0",
+            "Latest release": "v2.0.0-vscode",
+            "Release date": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "Tier 1: Ollama on one machine",
+        "numberedItems": [
+          "Install Ollama from [ollama.com/download](https://ollama.com/download) and confirm with `ollama --version`.",
+          "Pick a model from the [Ollama library](https://ollama.com/library) that fits your VRAM, then run `ollama run qwen2.5-coder:7b`. The first run downloads the weights.",
+          "Check the API with `curl http://localhost:11434/api/tags`. The OpenAI-compatible base URL is `http://localhost:11434/v1`.",
+          "See what is loaded and whether it runs on GPU or CPU with `ollama ps`."
+        ],
+        "content": "Ollama's default context length depends on available VRAM: 4k tokens under 24 GiB, 32k from 24 GiB and 256k from 48 GiB ([Ollama docs](https://docs.ollama.com/context-length)). Change it with `OLLAMA_CONTEXT_LENGTH` when starting the server. Ollama listens on localhost by default; setting `OLLAMA_HOST=0.0.0.0` exposes an API with no authentication to your network."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "Tier 2: a vLLM server for one developer or a small team",
+        "numberedItems": [
+          "Create a virtual environment and install vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "Define a token for the server: `export TOKEN=replace-with-a-long-random-string`.",
+          "Start the server on the loopback interface: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. The model's licence is listed on its Hugging Face model card.",
+          "List models: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "Send a chat request: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "Chat requests need a chat template. If a model ships none, pass one with `--chat-template <file>`."
+        ],
+        "content": "vLLM already serves OpenAI-compatible endpoints, so no FastAPI wrapper is needed unless you add custom logic. Compatibility is for the supported endpoints (chat completions, completions, embeddings and others listed in the [vLLM docs](https://docs.vllm.ai/en/latest/serving/online_serving/)); client features beyond these may not work. Check the docs for supported hardware, Python and CUDA versions before installing. The `--host 127.0.0.1` flag keeps the server local; if you bind to 0.0.0.0 for other machines, the API is reachable without authentication unless you set `--api-key` and add TLS."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "Tier 3: a shared service for a team",
+        "numberedItems": [
+          "Run one vLLM instance per GPU group. To split one model across N GPUs, set `--tensor-parallel-size N`; vLLM does not do this automatically.",
+          "Put a reverse proxy such as nginx in front with TLS, authentication and per-user rate limits (for example `limit_req`).",
+          "Scrape each instance's `/metrics` endpoint with Prometheus (request counts, latency, tokens generated).",
+          "Bind the instances to private interfaces so that only the proxy is reachable.",
+          "Pin tool and model versions, and keep the previous version available for rollback."
+        ],
+        "content": "Capacity depends on model, GPU, context length and concurrency. Measure it on your own hardware with your own prompts before promising a number to a team."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "How do I connect the editor?",
+        "content": [
+          "Continue is an open-source extension for VS Code and JetBrains. Its `config.yaml` lists models and their roles; the format changes between versions, so check [docs.continue.dev](https://docs.continue.dev).",
+          "For a vLLM server, add a model with `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` and the token as `apiKey`. For Cursor, GitHub Copilot and other editors, read each vendor's documentation for custom model endpoints; support differs and some requests may still pass through the vendor's servers."
+        ],
+        "numberedItems": [
+          "Install the Continue extension from your editor's marketplace.",
+          "Open its `config.yaml` and add the model block below.",
+          "Select the model for chat, edit and autocomplete.",
+          "Test with a short prompt and watch `ollama ps` or the vLLM log to confirm the request arrives."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "How do I debug and monitor the stack?",
+        "items": [
+          "**Logs:** vLLM writes to stdout (model loading, out-of-memory and CUDA errors). Ollama's server log location depends on the OS; see the [Ollama troubleshooting docs](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Metrics:** vLLM exposes Prometheus metrics at `/metrics`.",
+          "**Token counts:** use the tokenizer that belongs to your model; counts from another vendor's tokenizer can differ.",
+          "**Latency:** log timestamps before and after each request in your client to find where time goes."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "Does a local stack meet our compliance needs?",
+        "items": [
+          "Running a model on hardware you control means prompts and code go to a server you operate rather than to a separate model vendor. That can simplify a compliance assessment, but it does not by itself satisfy GDPR, HIPAA, PIPL or other rules.",
+          "Check telemetry, update checks, plugins and any editor features that route requests through a vendor service. See [Enterprise Compliance for Local LLMs](/local-llms/enterprise-compliance-local-llms) for what each framework asks. Not legal advice."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common setup mistakes",
+        "items": [
+          "Sharing one GPU with games or other heavy processes, which can cause out-of-memory errors.",
+          "Sending client requests with no timeout; set one (for example `timeout=60` in Python `requests`).",
+          "Assuming vLLM spreads a model over several GPUs by itself; it needs `--tensor-parallel-size`.",
+          "Binding a server to 0.0.0.0 without authentication and TLS.",
+          "Assuming Ollama's default context length is fixed; it depends on VRAM.",
+          "Treating tool licences as model licences; each model has its own licence on its model card."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "Should I use Ollama or vLLM?",
+            "a": "Ollama suits one person on one machine. vLLM suits a shared GPU server that several people call. Both offer OpenAI-compatible endpoints for the supported request types."
+          },
+          {
+            "q": "Do I need FastAPI in front of vLLM?",
+            "a": "No. vLLM serves OpenAI-compatible endpoints itself. Add a wrapper only if you need custom logic."
+          },
+          {
+            "q": "What is Ollama's default context length?",
+            "a": "It depends on VRAM: 4k tokens under 24 GiB, 32k from 24 GiB and 256k from 48 GiB, according to the Ollama docs. Change it with OLLAMA_CONTEXT_LENGTH."
+          },
+          {
+            "q": "Can I expose the server to my team?",
+            "a": "Only behind authentication and TLS, for example a reverse proxy. A server bound to 0.0.0.0 has no authentication by default."
+          },
+          {
+            "q": "Which licences do these tools use?",
+            "a": "Ollama and llama.cpp use MIT; vLLM and Continue use Apache-2.0; Open WebUI uses a BSD-3-Clause-style licence with a branding clause. Models carry their own licences."
+          },
+          {
+            "q": "Does a local stack make our company code compliant?",
+            "a": "Not by itself. It can remove a separate model vendor from the path, but lawful basis, security and documentation still apply. See our compliance page; this is not legal advice."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm)",
+          "[OpenAI-Compatible API with Local LLMs](/local-llms/local-llm-openai-compatible-api)",
+          "[Ollama installation and setup guide](/local-llms/how-to-install-ollama)",
+          "[Local LLMs with VS Code & Cursor](/local-llms/local-llms-with-vscode-cursor)",
+          "[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora)",
+          "[Headless Local LLMs: Running Models Without a UI (2026)](/local-llms/headless-local-llms) -- headless local LLM deployment",
+          "[Xinference: Run Llama, Qwen & ChatGLM Locally](/local-llms/xinference-llama-qwen-chatglm-mistral) -- Deploy open-source models via Xinference."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Local LLM Developer Stack",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tier 1: Ollama on one machine",
+          "description": "Ollama serves a model and an API on localhost."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tier 2: vLLM server",
+          "description": "vLLM serves OpenAI-compatible endpoints on GPU hardware."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tier 3: shared team service",
+          "description": "A reverse proxy, authentication and metrics turn vLLM into a team service."
+        }
+      ]
+    },
+    "next_refresh_due": "2027-06-11"
+  },
+  "es": {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Tools & Interfaces",
+    "title": "Stack de desarrollo con LLM local: Ollama, vLLM, llama.cpp y Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-es.webp",
+    "seoTitle": "Stack de desarrollo con LLM local",
+    "intro": "Un stack de desarrollo con LLM local tiene tres capas: un runtime que sirve un modelo en tu hardware, una API que llaman tus herramientas y una integración con el editor. Esta página recorre tres configuraciones, del portátil al servidor GPU compartido, con las herramientas, licencias y últimas versiones de cada una.",
+    "metaDescription": "Un stack local de LLM en tres niveles: Ollama para un equipo, vLLM para un servidor compartido y Continue en el editor. Versiones, licencias y pasos.",
+    "twitterDescription": "Un stack local de LLM en tres niveles: Ollama para un equipo, vLLM para un servidor compartido y Continue en el editor. Versiones, licencias y pasos.",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Empieza con Ollama en una máquina; pasa a vLLM cuando varios desarrolladores necesiten un servidor compatible con OpenAI compartido en hardware GPU; conecta el editor con una extensión como Continue. La licencia de cada herramienta y la del modelo son independientes: revisa ambas.**",
+    "audience": "Ingenieros que despliegan LLMs locales en entornos de producción o empresariales",
+    "readTime": "10 min de lectura",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "Puntos clave",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Herramientas y licencias",
+        "anchor": "#tools"
+      },
+      {
+        "label": "Nivel 1: Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "Nivel 2: servidor vLLM",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "Nivel 3: servicio de equipo",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "Integración con el editor",
+        "anchor": "#ide"
+      },
+      {
+        "label": "Depuración y monitorización",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "Cumplimiento",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Stack de desarrollo con LLM local",
+      "description": "Un stack local de LLM en tres niveles: Ollama para un equipo, vLLM para un servidor compartido y Continue en el editor. Versiones, licencias y pasos.",
+      "url": "https://www.promptquorum.com/es/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "vLLM"
+        },
+        {
+          "@type": "Thing",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Continue.dev"
+        }
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Mejor Stack Local de LLM para Desarrolladores (julio 2026)',
-        'description': 'Stack de nivel producción: vLLM, FastAPI, integración IDE con VS Code Copilot, completaciones de código en tiempo real, 30-50 tokens/segundo. Sin dependencia de proveedor.',
-        'url': 'https://www.promptquorum.com/es/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'Thing', 'name': 'vLLM' },
-          { '@type': 'Thing', 'name': 'FastAPI' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'Continue.dev' },
-        ],
-        'mentions': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Cómo configurar un stack de desarrollador con LLM local',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Instalar Ollama (Nivel 1)', 'text': 'Ejecutar `brew install ollama` en macOS o descargar el instalador para Windows. Luego ejecutar `ollama run llama3.2` para iniciar un modelo local.' },
-          { '@type': 'HowToStep', 'name': 'Instalar vLLM (Nivel 2)', 'text': 'Instalar Python 3.10+ y ejecutar `pip install vllm torch`. Iniciar el servidor con `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.' },
-          { '@type': 'HowToStep', 'name': 'Configurar la integración con el IDE', 'text': 'Instalar la extensión Continue en VS Code. Configurar el endpoint de la API como `http://localhost:8000/v1` y el nombre del modelo como `meta-llama/Llama-3.3-8B-Instruct`.' },
-          { '@type': 'HowToStep', 'name': 'Configurar el stack de producción de Nivel 3', 'text': 'Desplegar 2 instancias de vLLM, configurar el balanceador de carga nginx, establecer la recolección de métricas con Prometheus y añadir limitación de tasa por usuario.' },
-          { '@type': 'HowToStep', 'name': 'Monitorear y depurar', 'text': 'Revisar los logs de stdout de vLLM en busca de errores OOM y CUDA. Usar el endpoint /metrics de Prometheus para rastrear la latencia de solicitudes y el rendimiento de tokens.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '¿Qué nivel debo usar?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Nivel 1 para uso individual (casual). Nivel 2 para un desarrollador con integración de IDE. Nivel 3 para equipos con servicio 24/7.' } },
-          { '@type': 'Question', 'name': '¿Puedo usar vLLM en lugar de Ollama?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, pero requiere más configuración. vLLM es más rápido (procesamiento por lotes) y más flexible (API de Python).' } },
-          { '@type': 'Question', 'name': '¿Cómo sirvo modelos en múltiples GPUs?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM: `--tensor-parallel-size 2`. Divide el modelo en 2 GPUs para el doble de rendimiento.' } },
-          { '@type': 'Question', 'name': '¿Qué hago si vLLM genera OOM?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Usa una cuantización más pequeña (Q4 en lugar de Q8), reduce el tamaño del lote o asigna menos VRAM por modelo. Consulta `nvidia-smi`.' } },
-          { '@type': 'Question', 'name': '¿El Nivel 3 está listo para producción?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, con monitoreo. Agrega Prometheus, Grafana y alertas (Alertmanager). Patrones de infraestructura estándar.' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: 'La presentación de diapositivas a continuación cubre el stack de desarrollador con LLM local en tres niveles (Ollama → vLLM API → producción multiusuario), la integración con IDE usando VS Code y Cursor, la depuración y monitoreo con Prometheus, y el contexto regional de cumplimiento normativo. Descarga el PDF como tarjeta de referencia del Stack de Desarrollador con LLM Local.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Los desarrolladores que construyen inferencia local de nivel producción deberían usar vLLM + FastAPI + una extensión de VS Code Copilot para completaciones de código en tiempo real, procesamiento por lotes y compatibilidad con la API de OpenAI sin dependencia de proveedor, o la combinación más simple Ollama + llama.cpp CLI para scripts puntuales.' },
-            { type: 'plain-terms', text: 'Hay dos formas de configurar la IA local para desarrollo, según lo que necesites. Si solo quieres ejecutar un script rápido o probar un prompt, la CLI de Ollama te pone en marcha en minutos. Si estás construyendo algo que debe sentirse como una API de producción real -- servida en red, manejando muchas solicitudes, integrada en tu editor -- vLLM detrás de un servidor FastAPI es el stack que escala.' },
-          ],
-          items: [
-            '**Nivel 1 (simple):** `ollama run llama3.2` + OpenWebUI. No se requiere código.',
-            '**Nivel 2 (estándar):** vLLM + wrapper de FastAPI. Python 3.10+, pip install de 2 paquetes, configuración en 30 min.',
-            '**Nivel 3 (producción):** vLLM + balanceador de carga nginx + monitoreo (Prometheus). Multi-GPU, multiusuario, tolerante a fallos.',
-            '**Integración IDE:** VS Code Copilot o Cursor con el endpoint de la API OpenAI de vLLM.',
-            '**Procesamiento por lotes:** Envía 10 prompts a la vez, recibe 10 respuestas en paralelo (no de forma secuencial).',
-            '**Costo:** Cero (código abierto) vs. $20/mes (Claude Pro) o $200/mes (equipo grande en la nube).',
-            '**Velocidad:** El Nivel 2 alcanza 30-50 tok/s para programación. El Nivel 3 alcanza 200+ tok/s entre usuarios.',
-            '**Complejidad:** Nivel 1 (1/10), Nivel 2 (4/10), Nivel 3 (8/10).',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
         },
-        'tiers': {
-          id: 'tiers',
-          title: 'Los tres niveles',
-          content: 'Elige según el caso de uso:',
-          items: [
-            '**Nivel 1:** Desarrollador individual, uso casual, sin servidor API. Ollama + interfaz de chat.',
-            '**Nivel 2:** Desarrollador individual, integración con IDE, scripts personalizados. vLLM + FastAPI.',
-            '**Nivel 3:** Despliegue en equipo, 5+ desarrolladores, servicio siempre activo. vLLM + nginx + monitoreo.',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
         },
-        'tier1': {
-          id: 'tier1',
-          title: 'Nivel 1: Inicio rápido con CLI (5 minutos)',
-          numberedItems: [
-            '`brew install ollama` (macOS) o descargar el instalador para Windows.',
-            '`ollama run llama3.2` (descarga y ejecuta el modelo 8B).',
-            'Abrir el navegador: `http://localhost:11434` (interfaz web de Ollama).',
-            'Comenzar a chatear. Listo.',
-          ],
-          content: 'Para programación: instala la extensión "Continue" de VS Code (`continue.dev`), apúntala a la API de Ollama y obtén completaciones en tiempo real.',
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        'tier2': {
-          id: 'tier2',
-          title: 'Nivel 2: Servidor API con FastAPI (30 minutos)',
-          numberedItems: [
-            'Instalar Python 3.10+: `python --version`.',
-            'Instalar vLLM: `pip install vllm torch`.',
-            'Iniciar el servidor vLLM: `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.',
-            'Probar el endpoint: `curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`.',
-            'Integrar en el IDE: apuntar la extensión Copilot a `http://localhost:8000`.',
-            'Solicitudes por lotes: envía múltiples prompts en paralelo; vLLM los procesa todos a la vez.',
-          ],
-          content: 'Por qué FastAPI: endpoint compatible con OpenAI. Reemplazo directo de la API real de OpenAI en tu código.',
-        },
-        'tier3': {
-          id: 'tier3',
-          title: 'Nivel 3: Producción multiusuario (2 horas)',
-          numberedItems: [
-            'Desplegar 2 instancias de vLLM en GPUs separadas (GPU 0, GPU 1).',
-            'Configurar nginx para balancear las solicitudes entre ambas instancias.',
-            'Configurar Prometheus para la recolección de métricas (latencia de solicitudes, tokens/seg, errores).',
-            'Añadir limitación de tasa por usuario (algoritmo de token bucket).',
-            'Desplegar en una VM en la nube o servidor on-premises con red de 10 Gbps.',
-            'Monitorear mediante el panel de Grafana (opcional).',
-          ],
-          content: 'Escala a 50+ desarrolladores simultáneos (5 tok/s cada uno) en un equipo de doble GPU. Costo: solo electricidad (~$100/mes si está activo 24/7).',
-        },
-        'ide': {
-          id: 'ide',
-          title: 'Integración con IDE (VS Code, Cursor)',
-          content: [
-            '**Configuración para completaciones de código en tiempo real:**',
-            'Alternativa (soporte nativo del IDE): Cursor Editor tiene soporte integrado para LLMs locales (no se requiere extensión).',
-          ],
-          numberedItems: [
-            'Instalar la extensión "Continue" (`continue.dev`).',
-            'Abrir la configuración de la extensión y configurar la API personalizada: `http://localhost:8000/v1` (endpoint de vLLM).',
-            'Establecer el nombre del modelo para que coincida con el servidor vLLM (`meta-llama/Llama-3.3-8B-Instruct`).',
-            'Presionar Ctrl+Shift+Space (o cmd+shift+space) para activar la completación.',
-            'Las completaciones se transmiten en tiempo real (10-20 tok/s).',
-          ],
-        },
-        'monitoring': {
-          id: 'monitoring',
-          title: 'Depuración y monitoreo',
-          items: [
-            '**Logs de vLLM:** Revisa stdout en busca de errores (carga del modelo, OOM, errores CUDA).',
-            '**Métricas de Prometheus:** vLLM exporta el endpoint `/metrics` (recuento de solicitudes, histograma de latencia, tokens generados).',
-            '**Conteo de tokens:** Usa la biblioteca `tiktoken` para contar tokens antes de enviar (evita sorpresas por OOM).',
-            '**Perfilado de latencia:** Agrega registro de marcas de tiempo antes/después de la llamada a vLLM para identificar cuellos de botella.',
-          ],
-        },
-        'regional': {
-          id: 'regional',
-          title: 'Contexto regional y cumplimiento normativo',
-          items: [
-            '**UE / RGPD (Europa):** La inferencia local satisface el Artículo 28 del RGPD -- ningún dato sale de tu infraestructura. No se requiere un DPA. Recomendado para cargas de trabajo en salud, derecho y finanzas.',
-            '**Japón / METI:** Las Directrices de Gobernanza de IA del METI 2024 recomiendan la inferencia on-premises para datos empresariales sensibles. La configuración de vLLM + Nivel 3 cumple los requisitos de auditoría del METI.',
-            '**China / PIPL:** La Ley de Protección de Información Personal de China (2021) exige la residencia de datos. El stack local de Nivel 2/3 mantiene toda la inferencia dentro del país. Compatible con instancias GPU de Alibaba Cloud y Tencent Cloud.',
-            '**Estados Unidos:** No existe un mandato federal de residencia de datos de IA a partir de 2026. Las entidades cubiertas por HIPAA deben garantizar que la PHI nunca salga de la infraestructura controlada -- el Nivel 2/3 lo cumple por defecto.',
-          ],
-        },
-        'mistakes': {
-          title: 'Errores comunes de configuración',
-          items: [
-            'Ejecutar vLLM en la misma GPU que otro proceso (Discord, juegos). Causa errores de GPU out-of-memory.',
-            'Enviar solicitudes sin tiempo de espera. Si vLLM se cuelga, el cliente espera indefinidamente. Establece siempre `timeout=60` en las solicitudes.',
-            'Asumir que vLLM escala automáticamente en múltiples GPUs. Requiere el flag explícito `--tensor-parallel-size`.',
-            'Olvidar establecer CUDA_VISIBLE_DEVICES en configuraciones multi-GPU. vLLM usa todas las GPUs por defecto.',
-            'Usar modelos Llama 3.3 en 2026. Meta desaprobó Llama 3.3 para uso comercial en enero de 2026. Usa Llama 3.1 8B Instruct (licencia Apache 2.0, sin restricciones).',
-            '**Usar Llama 3.3 cuando Llama 3.3 está disponible.** Llama 3.1 8B Instruct tiene mejor seguimiento de instrucciones y es el predeterminado recomendado. Usa `ollama run llama3.1:8b-instruct`.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Preguntas frecuentes',
-          faqs: [
-            { q: '¿Qué nivel debo usar?', a: 'Nivel 1 para uso individual (casual). Nivel 2 para un desarrollador con integración de IDE. Nivel 3 para equipos con servicio 24/7.' },
-            { q: '¿Puedo usar vLLM en lugar de Ollama?', a: 'Sí, pero requiere más configuración. vLLM es más rápido (procesamiento por lotes) y más flexible (API de Python).' },
-            { q: '¿Cómo sirvo modelos en múltiples GPUs?', a: 'vLLM: `--tensor-parallel-size 2`. Divide el modelo en 2 GPUs para el doble de rendimiento.' },
-            { q: '¿Puedo hacer fine-tuning sobre la inferencia de vLLM?', a: 'No. Realiza el fine-tuning por separado (HuggingFace Transformers) y luego carga el modelo ajustado en vLLM.' },
-            { q: '¿Qué hago si vLLM genera OOM?', a: 'Usa una cuantización más pequeña (Q4 en lugar de Q8), reduce el tamaño del lote o asigna menos VRAM por modelo. Consulta `nvidia-smi`.' },
-            { q: '¿El Nivel 3 está listo para producción?', a: 'Sí, con monitoreo. Agrega Prometheus, Grafana y alertas (Alertmanager). Patrones de infraestructura estándar.' },
-          ],
-        },
-        'relatedReading': {
-          id: 'related',
-          title: 'Lecturas relacionadas',
-          items: [
-            '[Mejor asistente de codificación con IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) -- Elige tu IDE: Cursor, Continue.dev, Cody, Tabnine con soporte para LLMs locales.',
-            '[API compatible con OpenAI con LLMs locales](/es/local-llms/local-llm-openai-compatible-api)',
-            '[Guía de instalación y configuración de Ollama](/es/local-llms/how-to-install-ollama)',
-            '[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor)',
-            '[Fine-Tuning de LLMs locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora)',
-            '[LLMs locales headless: ejecutar modelos sin interfaz de usuario (2026)](/es/local-llms/headless-local-llms) -- despliegue headless de LLMs locales',
-            '[Xinference: Llama, Qwen y ChatGLM localmente](/es/local-llms/xinference-llama-qwen-chatglm-mistral) -- Despliega modelos open-source con Xinference.',
-          ],
-        },
-        'sources': {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- Guía oficial de configuración del servidor API de vLLM',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- Configuración de la extensión IDE para endpoints OpenAI personalizados',
-            '[Meta Llama 3.3 Model Card](https://ai.meta.com/llama/) -- Meta. Modelo instruct actualizado, Apache 2.0. Reemplazo recomendado de Llama 3.1 8B.',
-            '[Qwen3-Coder Model Card](https://huggingface.co/Qwen/Qwen3-Coder-7B-Instruct) -- Alibaba. 82% HumanEval, licencia Apache 2.0. Modelo de programación con mejor rendimiento por debajo de 8 GB de VRAM en nuestras pruebas.',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Mejor Stack Local de LLM para Desarrolladores (julio 2026)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: 'Nivel 1 (simple): `ollama run llama3.2` + OpenWebUI. No se requiere código.' },
-          { '@type': 'ListItem', position: 2, name: 'Nivel 2 (estándar): vLLM + wrapper de FastAPI. Python 3.10+, pip install de 2 paquetes, configuración en 30 min.' },
-          { '@type': 'ListItem', position: 3, name: 'Nivel 3 (producción): vLLM + balanceador de carga nginx + monitoreo (Prometheus). Multi-GPU, multiusuario, tolerante a fallos.' },
-          { '@type': 'ListItem', position: 4, name: 'Integración IDE: VS Code Copilot o Cursor con el endpoint de la API OpenAI de vLLM.' },
-          { '@type': 'ListItem', position: 5, name: 'Procesamiento por lotes: Envía 10 prompts a la vez, recibe 10 respuestas en paralelo (no de forma secuencial).' },
-          { '@type': 'ListItem', position: 6, name: 'Costo: Cero (código abierto) vs. $20/mes (Claude Pro) o $200/mes (equipo grande en la nube).' },
-          { '@type': 'ListItem', position: 7, name: 'Velocidad: El Nivel 2 alcanza 30-50 tok/s para programación. El Nivel 3 alcanza 200+ tok/s entre usuarios.' },
-          { '@type': 'ListItem', position: 8, name: 'Complejidad: Nivel 1 (1/10), Nivel 2 (4/10), Nivel 3 (8/10).' },
-        ],
-      },
-    },
-    ar: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'أفضل حزمة ⁨LLM⁩ محلية للمطورين (⁩)',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-ar.webp',
-      seoTitle: 'حزمة ⁨LLM⁩ المحلية للمطورين ⁨2026⁩: ⁨Ollama⁩ إلى ⁨vLLM⁩',
-      intro: '**ينبغي للمطورين استخدام vLLM + FastAPI + امتداد VS Code Copilot للاستدلال المحلي لـ LLM بمستوى الإنتاج.** تتيح هذه الحزمة إكمال الكود في الوقت الفعلي والمعالجة على دفعات والتوافق مع واجهة OpenAI دون الاعتماد على مزود واحد. البديل (الأبسط): Ollama + llama.cpp CLI للسكربتات العَرَضية.',
-      metaDescription: '⁨3⁩ مستويات: ⁨Ollama CLI⁩ جاهز في ⁨5⁩ دقائق، ⁨vLLM + FastAPI⁩ في ⁨30⁩ دقيقة، ونشر متعدد ⁨GPU⁩ للإنتاج. تكامل مع ⁨VS Code⁩ و⁨Cursor⁩ وواجهة ⁨OpenAI⁩.',
-      twitterDescription: 'حزمة ⁨LLM⁩ محلية من ⁨3⁩ مستويات: ⁨Ollama CLI⁩ (⁨5⁩ دقائق) ← ⁨vLLM API⁩ (⁨30⁩ دقيقة) ← إنتاج متعدد ⁨GPU⁩ (ساعتان). ⁨VS Code + Cursor⁩. يوليو ⁨2026⁩.',
-      publishDate: '2026-04-05',
-      leadAnswerBlock: '**ينبغي للمطورين استخدام vLLM + FastAPI + امتداد VS Code Copilot للاستدلال المحلي لـ LLM بمستوى الإنتاج. تتيح هذه الحزمة إكمال الكود في الوقت الفعلي والمعالجة على دفعات والتوافق مع واجهة OpenAI دون الاعتماد على مزود واحد.**',
-      audience: 'المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات',
-      readTime: '10 دقائق للقراءة',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'المستويات الثلاثة', anchor: '#tiers' },
-        { label: 'المستوى 1: بدء سريع بـ CLI (5 دقائق)', anchor: '#tier1' },
-        { label: 'المستوى 2: خادم API بـ FastAPI (30 دقيقة)', anchor: '#tier2' },
-        { label: 'المستوى 3: إنتاج متعدد المستخدمين (ساعتان)', anchor: '#tier3' },
-        { label: 'التكامل مع IDE (VS Code وCursor)', anchor: '#ide' },
-        { label: 'التصحيح والمراقبة', anchor: '#monitoring' },
-        { label: 'السياق الإقليمي والامتثال التنظيمي', anchor: '#regional' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related' },
-        { label: 'المصادر', anchor: '#sources' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'أفضل حزمة LLM محلية للمطورين (يوليو 2026)',
-        'description': 'حزمة بمستوى الإنتاج: vLLM وFastAPI وتكامل IDE مع VS Code Copilot وإكمال الكود في الوقت الفعلي و30-50 token/ثانية. دون الاعتماد على مزود.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'ar',
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'Thing', 'name': 'vLLM' },
-          { '@type': 'Thing', 'name': 'FastAPI' },
-          { '@type': 'Thing', 'name': 'Ollama' },
-          { '@type': 'Thing', 'name': 'Continue.dev' },
-        ],
-        'mentions': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'كيفية إعداد حزمة مطوِّر بـ LLM محلي',
-        'inLanguage': 'ar',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'تثبيت Ollama (المستوى 1)', 'text': 'شغِّل `brew install ollama` على macOS أو نزِّل المثبِّت لنظام Windows. ثم شغِّل `ollama run llama3.2` لبدء نموذج محلي.' },
-          { '@type': 'HowToStep', 'name': 'تثبيت vLLM (المستوى 2)', 'text': 'ثبِّت Python 3.10+ وشغِّل `pip install vllm torch`. ابدأ الخادم بـ `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.' },
-          { '@type': 'HowToStep', 'name': 'إعداد التكامل مع IDE', 'text': 'ثبِّت امتداد Continue في VS Code. اضبط نقطة نهاية API على `http://localhost:8000/v1` واسم النموذج على `meta-llama/Llama-3.3-8B-Instruct`.' },
-          { '@type': 'HowToStep', 'name': 'إعداد حزمة إنتاج المستوى 3', 'text': 'انشر نسختين من vLLM، واضبط موازِن تحميل nginx، وفعِّل جمع المقاييس بـ Prometheus، وأضِف تحديد المعدل لكل مستخدم.' },
-          { '@type': 'HowToStep', 'name': 'المراقبة والتصحيح', 'text': 'راجع سجلات stdout الخاصة بـ vLLM بحثًا عن أخطاء OOM وCUDA. استخدم نقطة نهاية /metrics الخاصة بـ Prometheus لتتبع زمن استجابة الطلبات ومعدل توليد الـ token.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'inLanguage': 'ar',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'أي مستوى ينبغي أن أستخدم؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'المستوى 1 للاستخدام الفردي (العَرَضي). المستوى 2 لمطوِّر واحد بتكامل IDE. المستوى 3 للفرق بخدمة على مدار الساعة.' } },
-          { '@type': 'Question', 'name': 'هل يمكنني استخدام vLLM بدلًا من Ollama؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم، لكنه يتطلب مزيدًا من الإعداد. vLLM أسرع (المعالجة على دفعات) وأكثر مرونة (واجهة Python).' } },
-          { '@type': 'Question', 'name': 'كيف أُقدِّم النماذج على عدة وحدات GPU؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM: `--tensor-parallel-size 2`. يقسِّم النموذج على وحدتي GPU لمضاعفة معدل المعالجة.' } },
-          { '@type': 'Question', 'name': 'ماذا أفعل إذا أنتج vLLM خطأ OOM؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'استخدم تكميمًا أصغر (Q4 بدلًا من Q8)، أو قلِّل حجم الدفعة، أو خصِّص قدرًا أقل من VRAM لكل نموذج. راجع `nvidia-smi`.' } },
-          { '@type': 'Question', 'name': 'هل المستوى 3 جاهز للإنتاج؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم، مع المراقبة. أضِف Prometheus وGrafana والتنبيهات (Alertmanager). أنماط بنية تحتية قياسية.' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: 'يغطي العرض التقديمي أدناه حزمة المطوِّر بـ LLM المحلي من ثلاثة مستويات (Ollama ← vLLM API ← إنتاج متعدد المستخدمين)، والتكامل مع IDE باستخدام VS Code وCursor، والتصحيح والمراقبة بـ Prometheus، والسياق الإقليمي للامتثال التنظيمي. نزِّل ملف PDF بوصفه بطاقة مرجعية لحزمة المطوِّر بـ LLM المحلي.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'يجب على المطورين الذين يبنون استدلالاً محلياً بمستوى الإنتاج استخدام vLLM + FastAPI + امتداد VS Code Copilot لإكمال الكود في الوقت الفعلي والمعالجة على دفعات والتوافق مع واجهة OpenAI دون الاعتماد على مزود واحد، أو مزيج Ollama + llama.cpp CLI الأبسط للسكربتات العَرَضية.' },
-            { type: 'plain-terms', text: 'هناك طريقتان لإعداد الذكاء الاصطناعي المحلي للتطوير، حسب حاجتك. إذا كنت تريد فقط تشغيل سكربت سريع أو اختبار موجّه، فإن واجهة سطر أوامر Ollama تجهزك خلال دقائق. إذا كنت تبني شيئاً يجب أن يبدو مثل API إنتاجي حقيقي -- يُقدَّم عبر الشبكة، ويتعامل مع طلبات كثيرة، ومدمج في محررك -- فإن vLLM خلف خادم FastAPI هو الحزمة القابلة للتوسع.' },
-          ],
-          items: [
-            '**المستوى 1 (بسيط):** `ollama run llama3.2` + OpenWebUI. لا يلزم كود.',
-            '**المستوى 2 (قياسي):** vLLM + غلاف FastAPI. Python 3.10+، تثبيت pip لحزمتين، إعداد في 30 دقيقة.',
-            '**المستوى 3 (إنتاج):** vLLM + موازِن تحميل nginx + مراقبة (Prometheus). متعدد GPU، متعدد المستخدمين، متحمِّل للأعطال.',
-            '**التكامل مع IDE:** VS Code Copilot أو Cursor مع نقطة نهاية واجهة OpenAI الخاصة بـ vLLM.',
-            '**المعالجة على دفعات:** أرسل 10 مطالبات في آن واحد، واستقبل 10 ردود بالتوازي (لا على نحو متسلسل).',
-            '**التكلفة:** صفر (مفتوح المصدر) مقابل 20 دولارًا/شهر (Claude Pro) أو 200 دولار/شهر (فريق كبير في السحابة).',
-            '**السرعة:** يبلغ المستوى 2 سرعة 30-50 token/ثانية للبرمجة. ويبلغ المستوى 3 سرعة 200+ token/ثانية بين المستخدمين.',
-            '**التعقيد:** المستوى 1 (1/10)، المستوى 2 (4/10)، المستوى 3 (8/10).',
-          ],
-        },
-        'tiers': {
-          id: 'tiers',
-          title: 'المستويات الثلاثة',
-          content: 'اختر بناءً على حالة الاستخدام:',
-          items: [
-            '**المستوى 1:** مطوِّر فردي، استخدام عَرَضي، بلا خادم API. Ollama + واجهة محادثة.',
-            '**المستوى 2:** مطوِّر فردي، تكامل مع IDE، سكربتات مخصصة. vLLM + FastAPI.',
-            '**المستوى 3:** نشر للفريق، 5+ مطورين، خدمة دائمة التشغيل. vLLM + nginx + مراقبة.',
-          ],
-        },
-        'tier1': {
-          id: 'tier1',
-          title: 'المستوى 1: بدء سريع بـ CLI (5 دقائق)',
-          numberedItems: [
-            '`brew install ollama` (macOS) أو تنزيل المثبِّت لنظام Windows.',
-            '`ollama run llama3.2` (تنزيل النموذج 8B وتشغيله).',
-            'افتح المتصفح: `http://localhost:11434` (واجهة ويب Ollama).',
-            'ابدأ المحادثة. انتهى الأمر.',
-          ],
-          content: 'للبرمجة: ثبِّت امتداد "Continue" في VS Code (`continue.dev`)، ووجِّهه إلى واجهة Ollama، واحصل على إكمالات في الوقت الفعلي.',
-        },
-        'tier2': {
-          id: 'tier2',
-          title: 'المستوى 2: خادم API بـ FastAPI (30 دقيقة)',
-          numberedItems: [
-            'ثبِّت Python 3.10+: `python --version`.',
-            'ثبِّت vLLM: `pip install vllm torch`.',
-            'ابدأ خادم vLLM: `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.',
-            'اختبر نقطة النهاية: `curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`.',
-            'الدمج في IDE: وجِّه امتداد Copilot إلى `http://localhost:8000`.',
-            'الطلبات على دفعات: أرسل عدة مطالبات بالتوازي؛ يعالجها vLLM جميعًا في آن واحد.',
-          ],
-          content: 'لماذا FastAPI: نقطة نهاية متوافقة مع OpenAI. بديل مباشر لواجهة OpenAI الفعلية في كودك.',
-        },
-        'tier3': {
-          id: 'tier3',
-          title: 'المستوى 3: إنتاج متعدد المستخدمين (ساعتان)',
-          numberedItems: [
-            'انشر نسختين من vLLM على وحدات GPU منفصلة (GPU 0، GPU 1).',
-            'اضبط nginx لموازنة الطلبات بين النسختين.',
-            'اضبط Prometheus لجمع المقاييس (زمن استجابة الطلبات، token/ثانية، الأخطاء).',
-            'أضِف تحديد المعدل لكل مستخدم (خوارزمية token bucket).',
-            'انشر على VM سحابية أو خادم محلي بشبكة 10 Gbps.',
-            'راقب عبر لوحة Grafana (اختياري).',
-          ],
-          content: 'يتوسع إلى 50+ مطورًا متزامنًا (5 token/ثانية لكل منهم) على جهاز بـ GPU مزدوجة. التكلفة: الكهرباء فقط (نحو 100 دولار/شهر إذا كان نشطًا على مدار الساعة).',
-        },
-        'ide': {
-          id: 'ide',
-          title: 'التكامل مع IDE (VS Code وCursor)',
-          content: [
-            '**الإعداد لإكمال الكود في الوقت الفعلي:**',
-            'البديل (دعم IDE الأصلي): يتمتع محرر Cursor بدعم مدمج لنماذج LLM المحلية (لا يلزم امتداد).',
-          ],
-          numberedItems: [
-            'ثبِّت امتداد "Continue" (`continue.dev`).',
-            'افتح إعدادات الامتداد واضبط واجهة API المخصصة: `http://localhost:8000/v1` (نقطة نهاية vLLM).',
-            'اضبط اسم النموذج ليطابق خادم vLLM (`meta-llama/Llama-3.3-8B-Instruct`).',
-            'اضغط Ctrl+Shift+Space (أو cmd+shift+space) لتفعيل الإكمال.',
-            'تُبَث الإكمالات في الوقت الفعلي (10-20 token/ثانية).',
-          ],
-        },
-        'monitoring': {
-          id: 'monitoring',
-          title: 'التصحيح والمراقبة',
-          items: [
-            '**سجلات vLLM:** راجع stdout بحثًا عن الأخطاء (تحميل النموذج، OOM، أخطاء CUDA).',
-            '**مقاييس Prometheus:** يصدِّر vLLM نقطة نهاية `/metrics` (عدد الطلبات، مدرَّج تكراري لزمن الاستجابة، الـ token المولَّدة).',
-            '**عد الـ token:** استخدم مكتبة `tiktoken` لعد الـ token قبل الإرسال (تجنب مفاجآت OOM).',
-            '**تحليل زمن الاستجابة:** أضِف تسجيل الطوابع الزمنية قبل/بعد استدعاء vLLM لتحديد الاختناقات.',
-          ],
-        },
-        'regional': {
-          id: 'regional',
-          title: 'السياق الإقليمي والامتثال التنظيمي',
-          items: [
-            '**الاتحاد الأوروبي / RGPD (أوروبا):** يلبي الاستدلال المحلي المادة 28 من اللائحة العامة لحماية البيانات -- لا تغادر أي بيانات بنيتك التحتية. لا يلزم اتفاق معالجة بيانات. موصى به لأحمال العمل في الرعاية الصحية والقانون والمالية.',
-            '**اليابان / METI:** توصي إرشادات حوكمة الذكاء الاصطناعي الصادرة عن METI 2024 بالاستدلال المحلي للبيانات المؤسسية الحساسة. يفي إعداد vLLM + المستوى 3 بمتطلبات التدقيق الخاصة بـ METI.',
-            '**الصين / PIPL:** يتطلب قانون حماية المعلومات الشخصية الصيني (2021) إقامة البيانات. تُبقي الحزمة المحلية من المستوى 2/3 كل الاستدلال داخل البلاد. متوافق مع نسخ GPU من Alibaba Cloud وTencent Cloud.',
-            '**الولايات المتحدة:** لا يوجد تفويض فيدرالي لإقامة بيانات الذكاء الاصطناعي اعتبارًا من 2026. يجب على الكيانات الخاضعة لـ HIPAA ضمان عدم مغادرة المعلومات الصحية المحمية للبنية التحتية الخاضعة للرقابة -- يفي المستوى 2/3 بذلك افتراضيًا.',
-          ],
-        },
-        'mistakes': {
-          title: 'أخطاء الإعداد الشائعة',
-          items: [
-            'تشغيل vLLM على GPU نفسها مع عملية أخرى (Discord، الألعاب). يسبب أخطاء نفاد ذاكرة GPU.',
-            'إرسال الطلبات دون مهلة. إذا تعطل vLLM، ينتظر العميل إلى ما لا نهاية. اضبط دائمًا `timeout=60` في الطلبات.',
-            'افتراض أن vLLM يتوسع تلقائيًا على عدة وحدات GPU. يتطلب علامة `--tensor-parallel-size` الصريحة.',
-            'نسيان ضبط CUDA_VISIBLE_DEVICES في إعدادات متعددة GPU. يستخدم vLLM جميع وحدات GPU افتراضيًا.',
-            'استخدام نماذج Llama 3.3 في 2026. أوقفت Meta دعم Llama 3.3 للاستخدام التجاري في يناير 2026. استخدم Llama 3.1 8B Instruct (رخصة Apache 2.0، بلا قيود).',
-            '**استخدام Llama 3.3 عندما يتوفر Llama 3.3.** يتمتع Llama 3.1 8B Instruct باتباع أفضل للتعليمات وهو الافتراضي الموصى به. استخدم `ollama run llama3.1:8b-instruct`.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'الأسئلة الشائعة',
-          faqs: [
-            { q: 'أي مستوى ينبغي أن أستخدم؟', a: 'المستوى 1 للاستخدام الفردي (العَرَضي). المستوى 2 لمطوِّر واحد بتكامل IDE. المستوى 3 للفرق بخدمة على مدار الساعة.' },
-            { q: 'هل يمكنني استخدام vLLM بدلًا من Ollama؟', a: 'نعم، لكنه يتطلب مزيدًا من الإعداد. vLLM أسرع (المعالجة على دفعات) وأكثر مرونة (واجهة Python).' },
-            { q: 'كيف أُقدِّم النماذج على عدة وحدات GPU؟', a: 'vLLM: `--tensor-parallel-size 2`. يقسِّم النموذج على وحدتي GPU لمضاعفة معدل المعالجة.' },
-            { q: 'هل يمكنني إجراء الضبط الدقيق فوق استدلال vLLM؟', a: 'لا. أجرِ الضبط الدقيق على نحو منفصل (HuggingFace Transformers) ثم حمِّل النموذج المُعدَّل في vLLM.' },
-            { q: 'ماذا أفعل إذا أنتج vLLM خطأ OOM؟', a: 'استخدم تكميمًا أصغر (Q4 بدلًا من Q8)، أو قلِّل حجم الدفعة، أو خصِّص قدرًا أقل من VRAM لكل نموذج. راجع `nvidia-smi`.' },
-            { q: 'هل المستوى 3 جاهز للإنتاج؟', a: 'نعم، مع المراقبة. أضِف Prometheus وGrafana والتنبيهات (Alertmanager). أنماط بنية تحتية قياسية.' },
-          ],
-        },
-        'relatedReading': {
-          id: 'related',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[أفضل مساعد برمجة بالذكاء الاصطناعي لـ LLM المحلي](/ar/local-llms/best-ai-coding-assistant-local-llm) -- اختر IDE الخاص بك: Cursor وContinue.dev وCody وTabnine بدعم نماذج LLM المحلية.',
-            '[واجهة API متوافقة مع OpenAI باستخدام نماذج LLM المحلية](/ar/local-llms/local-llm-openai-compatible-api)',
-            '[دليل تثبيت وإعداد Ollama](/ar/local-llms/how-to-install-ollama)',
-            '[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor)',
-            '[الضبط الدقيق لنماذج LLM المحلية باستخدام LoRA](/ar/local-llms/fine-tuning-local-llms-lora)',
-            '[نماذج LLM المحلية بلا واجهة (headless): تشغيل النماذج دون واجهة مستخدم (2026)](/ar/local-llms/headless-local-llms) -- نشر نماذج LLM المحلية بلا واجهة',
-            '[Xinference: تشغيل Llama وQwen وChatGLM محلياً](/ar/local-llms/xinference-llama-qwen-chatglm-mistral) -- نشر النماذج مفتوحة المصدر عبر Xinference.',
-          ],
-        },
-        'sources': {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- الدليل الرسمي لإعداد خادم API الخاص بـ vLLM',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- إعداد امتداد IDE لنقاط نهاية OpenAI المخصصة',
-            '[Meta Llama 3.3 Model Card](https://ai.meta.com/llama/) -- Meta. نموذج instruct محدَّث، Apache 2.0. بديل موصى به لـ Llama 3.1 8B.',
-            '[Qwen3-Coder Model Card](https://huggingface.co/Qwen/Qwen3-Coder-7B-Instruct) -- Alibaba. 82% HumanEval، رخصة Apache 2.0. النموذج الأعلى أداءً للبرمجة بأقل من 8 GB من VRAM وفق اختباراتنا.',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'أفضل حزمة LLM محلية للمطورين (يوليو 2026)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: 'المستوى 1 (بسيط): `ollama run llama3.2` + OpenWebUI. لا يلزم كود.' },
-          { '@type': 'ListItem', position: 2, name: 'المستوى 2 (قياسي): vLLM + غلاف FastAPI. Python 3.10+، تثبيت pip لحزمتين، إعداد في 30 دقيقة.' },
-          { '@type': 'ListItem', position: 3, name: 'المستوى 3 (إنتاج): vLLM + موازِن تحميل nginx + مراقبة (Prometheus). متعدد GPU، متعدد المستخدمين، متحمِّل للأعطال.' },
-          { '@type': 'ListItem', position: 4, name: 'التكامل مع IDE: VS Code Copilot أو Cursor مع نقطة نهاية واجهة OpenAI الخاصة بـ vLLM.' },
-          { '@type': 'ListItem', position: 5, name: 'المعالجة على دفعات: أرسل 10 مطالبات في آن واحد، واستقبل 10 ردود بالتوازي (لا على نحو متسلسل).' },
-          { '@type': 'ListItem', position: 6, name: 'التكلفة: صفر (مفتوح المصدر) مقابل 20 دولارًا/شهر (Claude Pro) أو 200 دولار/شهر (فريق كبير في السحابة).' },
-          { '@type': 'ListItem', position: 7, name: 'السرعة: يبلغ المستوى 2 سرعة 30-50 token/ثانية للبرمجة. ويبلغ المستوى 3 سرعة 200+ token/ثانية بين المستخدمين.' },
-          { '@type': 'ListItem', position: 8, name: 'التعقيد: المستوى 1 (1/10)، المستوى 2 (4/10)، المستوى 3 (8/10).' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    pt: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'Melhor Stack de LLM Local para Desenvolvedores',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-pt.webp',
-      seoTitle: 'Stack LLM local para devs 2026: do CLI à produção',
-      intro: '**Os desenvolvedores devem usar vLLM + FastAPI + extensão VS Code Copilot para inferência de LLM local em nível de produção.** Esse stack permite completações de código em tempo real, processamento em batch e compatibilidade com a API OpenAI sem dependência de fornecedor. Alternativa (mais simples): Ollama + llama.cpp CLI para scripts pontuais.',
-      metaDescription: 'Ambiente de desenvolvimento local com LLM em 3 níveis: Ollama CLI (5 min), vLLM + FastAPI (30 min) e produção multi-GPU. Integre com VS Code e Cursor.',
-      publishDate: '2026-04-05',
-      leadAnswerBlock: '**Os desenvolvedores devem usar vLLM + FastAPI + extensão VS Code Copilot para inferência de LLM local em nível de produção. Esse stack permite completações de código em tempo real, processamento em batch e compatibilidade com a API OpenAI sem dependência de fornecedor.**',
-      audience: 'Desenvolvedores que querem integrar LLMs locais em seus fluxos de trabalho de desenvolvimento',
-      readTime: '10 min de leitura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'Stack de LLM local',
-      toc: [
-        { label: 'Pontos principais', anchor: '#tldr' },
-        { label: 'Nível 1: Ollama CLI', anchor: '#tier-1' },
-        { label: 'FAQ', anchor: '#faq' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Stack de desarrollo con LLM local",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Nivel 1: Ollama en una máquina",
+          "text": "Instala Ollama desde [ollama.com/download](https://ollama.com/download) y comprueba con `ollama --version`. Elige en la [biblioteca de Ollama](https://ollama.com/library) un modelo que quepa en tu VRAM y ejecuta `ollama run qwen2.5-coder:7b`. La primera ejecución descarga los pesos. Comprueba la API con `curl http://localhost:11434/api/tags`. La URL base compatible con OpenAI es `http://localhost:11434/v1`. Mira qué está cargado y si corre en GPU o CPU con `ollama ps`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Nivel 2: un servidor vLLM para un desarrollador o un equipo pequeño",
+          "text": "Crea un entorno virtual e instala vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Define un token para el servidor: `export TOKEN=replace-with-a-long-random-string`. Inicia el servidor en la interfaz de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licencia del modelo figura en su ficha de Hugging Face. Lista los modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envía una petición de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Las peticiones de chat necesitan una plantilla de chat. Si un modelo no la incluye, pasa una con `--chat-template <file>`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Nivel 3: un servicio compartido para un equipo",
+          "text": "Ejecuta una instancia de vLLM por grupo de GPU. Para repartir un modelo entre N GPU, usa `--tensor-parallel-size N`; vLLM no lo hace automáticamente. Pon delante un proxy inverso como nginx con TLS, autenticación y límites de tasa por usuario (por ejemplo `limit_req`). Recoge el endpoint `/metrics` de cada instancia con Prometheus (peticiones, latencia, tokens generados). Enlaza las instancias a interfaces privadas para que solo el proxy sea accesible. Fija las versiones de herramientas y modelos y conserva la anterior para poder volver atrás."
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Ollama o vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama encaja con una persona en una máquina. vLLM encaja con un servidor GPU compartido al que llaman varias personas. Ambos ofrecen endpoints compatibles con OpenAI para los tipos de petición admitidos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito FastAPI delante de vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. vLLM sirve endpoints compatibles con OpenAI por sí mismo. Añade un wrapper solo para lógica propia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la longitud de contexto por defecto de Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB, según la documentación de Ollama. Cámbiala con OLLAMA_CONTEXT_LENGTH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo exponer el servidor a mi equipo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo tras autenticación y TLS, por ejemplo con un proxy inverso. Un servidor enlazado a 0.0.0.0 no tiene autenticación por defecto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué licencias usan estas herramientas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama y llama.cpp usan MIT; vLLM y Continue Apache-2.0; Open WebUI una licencia de estilo BSD-3-Clause con cláusula de marca. Los modelos tienen sus propias licencias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Un stack local hace que el código de nuestra empresa cumpla la normativa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por sí solo no. Puede quitar del camino a un proveedor de modelo aparte, pero la base jurídica, la seguridad y la documentación siguen aplicándose. Consulta nuestra página de cumplimiento; no es asesoría legal."
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Un stack local suele empezar con Ollama en una máquina, pasar a vLLM cuando un equipo necesita un servidor compatible con OpenAI compartido y conectarse al editor con una extensión como Continue."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Elige un programa que ejecute el modelo (Ollama para una persona, vLLM para un servidor de equipo), apunta la extensión del editor a su dirección local y mantén el servidor privado mientras no añadas autenticación."
+          }
+        ],
+        "items": [
+          "**Nivel 1, una máquina:** Ollama (licencia MIT) ejecuta un modelo con `ollama run <model>` y sirve una API en `http://localhost:11434`.",
+          "**Nivel 2, servidor compartido:** vLLM (Apache-2.0) sirve endpoints compatibles con OpenAI como `/v1/chat/completions` con `vllm serve <model>`; un wrapper de FastAPI solo hace falta para lógica propia.",
+          "**Nivel 3, servicio de equipo:** varias instancias de vLLM tras un proxy inverso con TLS, autenticación, límites de tasa y métricas de Prometheus en `/metrics`.",
+          "**Editor:** Continue (Apache-2.0) conecta VS Code o JetBrains con Ollama o cualquier endpoint compatible con OpenAI mediante `config.yaml`.",
+          "**Seguridad:** una API enlazada a 0.0.0.0 no tiene autenticación salvo que la añadas; pon autenticación y TLS delante de cualquier servidor al que accedan otras personas.",
+          "**Licencias:** las licencias de herramientas y modelos difieren; la licencia comunitaria de Llama, por ejemplo, no es Apache-2.0. Lee cada ficha de modelo."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "¿Qué herramientas usa el stack y con qué licencias?",
+        "content": "Las versiones y fechas son las últimas publicaciones de GitHub a 2026-12-11: [Ollama](https://github.com/ollama/ollama/releases), [vLLM](https://github.com/vllm-project/vllm/releases), [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), [Open WebUI](https://github.com/open-webui/open-webui/releases) y [Continue](https://github.com/continuedev/continue/releases). El repositorio de Continue recibió su último push el 2026-12-09. Ninguna herramienta listada lleva más de tres meses sin actualización upstream, así que no se aplica aviso de obsolescencia. La [licencia](https://github.com/open-webui/open-webui/blob/main/LICENSE) de Open WebUI es de estilo BSD-3-Clause con una cláusula que exige conservar la marca Open WebUI, con excepciones para despliegues de 50 usuarios finales o menos en 30 días móviles, permiso escrito o licencia enterprise. `llama-server` de llama.cpp es un runtime alternativo con servidor HTTP compatible con OpenAI.",
+        "columns": [
+          "Herramienta",
+          "Licencia",
+          "Última versión",
+          "Fecha de versión"
+        ],
+        "rows": [
+          {
+            "Herramienta": "Ollama",
+            "Licencia": "MIT",
+            "Última versión": "v0.40.22",
+            "Fecha de versión": "2026-12-05"
+          },
+          {
+            "Herramienta": "vLLM",
+            "Licencia": "Apache-2.0",
+            "Última versión": "v0.35.0",
+            "Fecha de versión": "2026-12-08"
+          },
+          {
+            "Herramienta": "llama.cpp",
+            "Licencia": "MIT",
+            "Última versión": "v1.1.1",
+            "Fecha de versión": "2026-12-04"
+          },
+          {
+            "Herramienta": "Open WebUI",
+            "Licencia": "BSD-3-Clause + branding clause",
+            "Última versión": "v0.14.0",
+            "Fecha de versión": "2026-12-07"
+          },
+          {
+            "Herramienta": "Continue",
+            "Licencia": "Apache-2.0",
+            "Última versión": "v2.0.0-vscode",
+            "Fecha de versión": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "Nivel 1: Ollama en una máquina",
+        "numberedItems": [
+          "Instala Ollama desde [ollama.com/download](https://ollama.com/download) y comprueba con `ollama --version`.",
+          "Elige en la [biblioteca de Ollama](https://ollama.com/library) un modelo que quepa en tu VRAM y ejecuta `ollama run qwen2.5-coder:7b`. La primera ejecución descarga los pesos.",
+          "Comprueba la API con `curl http://localhost:11434/api/tags`. La URL base compatible con OpenAI es `http://localhost:11434/v1`.",
+          "Mira qué está cargado y si corre en GPU o CPU con `ollama ps`."
+        ],
+        "content": "La longitud de contexto por defecto de Ollama depende de la VRAM disponible: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB ([documentación de Ollama](https://docs.ollama.com/context-length)). Cámbiala con `OLLAMA_CONTEXT_LENGTH` al iniciar el servidor. Ollama escucha en localhost por defecto; `OLLAMA_HOST=0.0.0.0` expone en tu red una API sin autenticación."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "Nivel 2: un servidor vLLM para un desarrollador o un equipo pequeño",
+        "numberedItems": [
+          "Crea un entorno virtual e instala vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "Define un token para el servidor: `export TOKEN=replace-with-a-long-random-string`.",
+          "Inicia el servidor en la interfaz de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licencia del modelo figura en su ficha de Hugging Face.",
+          "Lista los modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "Envía una petición de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "Las peticiones de chat necesitan una plantilla de chat. Si un modelo no la incluye, pasa una con `--chat-template <file>`."
+        ],
+        "content": "vLLM ya sirve endpoints compatibles con OpenAI, así que un wrapper de FastAPI solo hace falta para lógica propia. La compatibilidad es para los endpoints admitidos (chat completions, completions, embeddings y otros de la [documentación de vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)); las funciones de cliente fuera de ellos pueden no funcionar. Antes de instalar, consulta la documentación sobre hardware y versiones de Python y CUDA admitidas. `--host 127.0.0.1` mantiene el servidor local; si enlazas a 0.0.0.0 para otras máquinas, la API es accesible sin autenticación salvo que definas `--api-key` y añadas TLS."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "Nivel 3: un servicio compartido para un equipo",
+        "numberedItems": [
+          "Ejecuta una instancia de vLLM por grupo de GPU. Para repartir un modelo entre N GPU, usa `--tensor-parallel-size N`; vLLM no lo hace automáticamente.",
+          "Pon delante un proxy inverso como nginx con TLS, autenticación y límites de tasa por usuario (por ejemplo `limit_req`).",
+          "Recoge el endpoint `/metrics` de cada instancia con Prometheus (peticiones, latencia, tokens generados).",
+          "Enlaza las instancias a interfaces privadas para que solo el proxy sea accesible.",
+          "Fija las versiones de herramientas y modelos y conserva la anterior para poder volver atrás."
+        ],
+        "content": "La capacidad depende del modelo, la GPU, la longitud de contexto y la concurrencia. Mídela en tu hardware con tus propios prompts antes de prometer una cifra a un equipo."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "¿Cómo conecto el editor?",
+        "content": [
+          "Continue es una extensión de código abierto para VS Code y JetBrains. Su `config.yaml` lista modelos y roles; el formato cambia entre versiones, consulta [docs.continue.dev](https://docs.continue.dev).",
+          "Para un servidor vLLM, añade un modelo con `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` y el token como `apiKey`. Para Cursor, GitHub Copilot y otros editores, lee la documentación de cada proveedor sobre endpoints de modelo personalizados; el soporte difiere y algunas peticiones pueden seguir pasando por los servidores del proveedor."
+        ],
+        "numberedItems": [
+          "Instala la extensión Continue desde el marketplace de tu editor.",
+          "Abre su `config.yaml` y añade el bloque de modelo de abajo.",
+          "Selecciona el modelo para chat, edición y autocompletado.",
+          "Prueba con un prompt corto y mira `ollama ps` o el registro de vLLM para confirmar que llega la petición."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "¿Cómo depuro y monitorizo el stack?",
+        "items": [
+          "**Registros:** vLLM escribe en stdout (carga del modelo, errores de memoria y CUDA). La ubicación del registro del servidor de Ollama depende del sistema; consulta la [solución de problemas de Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Métricas:** vLLM expone métricas de Prometheus en `/metrics`.",
+          "**Conteo de tokens:** usa el tokenizador propio de tu modelo; los conteos con el tokenizador de otro proveedor pueden diferir.",
+          "**Latencia:** registra marcas de tiempo antes y después de cada petición en tu cliente para ver dónde se va el tiempo."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "¿Un stack local cubre nuestras necesidades de cumplimiento?",
+        "items": [
+          "Ejecutar un modelo en hardware que controlas significa que prompts y código van a un servidor que operas tú en lugar de a un proveedor de modelo aparte. Eso puede simplificar una evaluación de cumplimiento, pero por sí solo no satisface el RGPD, HIPAA, la PIPL ni otras normas.",
+          "Revisa la telemetría, las comprobaciones de actualización, los plugins y las funciones del editor que enrutan peticiones por un servicio del proveedor. Consulta [Cumplimiento empresarial con LLMs locales](/es/local-llms/enterprise-compliance-local-llms) para ver qué pide cada marco. No es asesoría legal."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores de configuración frecuentes",
+        "items": [
+          "Compartir una GPU con juegos u otros procesos pesados, lo que puede causar errores de memoria.",
+          "Enviar peticiones de cliente sin tiempo de espera; define uno (por ejemplo `timeout=60` en Python `requests`).",
+          "Suponer que vLLM reparte un modelo entre varias GPU por sí solo; necesita `--tensor-parallel-size`.",
+          "Enlazar un servidor a 0.0.0.0 sin autenticación ni TLS.",
+          "Suponer que la longitud de contexto por defecto de Ollama es fija; depende de la VRAM.",
+          "Confundir licencias de herramientas con licencias de modelos; cada modelo tiene la suya en su ficha."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Ollama o vLLM?",
+            "a": "Ollama encaja con una persona en una máquina. vLLM encaja con un servidor GPU compartido al que llaman varias personas. Ambos ofrecen endpoints compatibles con OpenAI para los tipos de petición admitidos."
+          },
+          {
+            "q": "¿Necesito FastAPI delante de vLLM?",
+            "a": "No. vLLM sirve endpoints compatibles con OpenAI por sí mismo. Añade un wrapper solo para lógica propia."
+          },
+          {
+            "q": "¿Cuál es la longitud de contexto por defecto de Ollama?",
+            "a": "Depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB, según la documentación de Ollama. Cámbiala con OLLAMA_CONTEXT_LENGTH."
+          },
+          {
+            "q": "¿Puedo exponer el servidor a mi equipo?",
+            "a": "Solo tras autenticación y TLS, por ejemplo con un proxy inverso. Un servidor enlazado a 0.0.0.0 no tiene autenticación por defecto."
+          },
+          {
+            "q": "¿Qué licencias usan estas herramientas?",
+            "a": "Ollama y llama.cpp usan MIT; vLLM y Continue Apache-2.0; Open WebUI una licencia de estilo BSD-3-Clause con cláusula de marca. Los modelos tienen sus propias licencias."
+          },
+          {
+            "q": "¿Un stack local hace que el código de nuestra empresa cumpla la normativa?",
+            "a": "Por sí solo no. Puede quitar del camino a un proveedor de modelo aparte, pero la base jurídica, la seguridad y la documentación siguen aplicándose. Consulta nuestra página de cumplimiento; no es asesoría legal."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Mejor asistente de codificación con IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm)",
+          "[API compatible con OpenAI con LLMs locales](/es/local-llms/local-llm-openai-compatible-api)",
+          "[Guía de instalación y configuración de Ollama](/es/local-llms/how-to-install-ollama)",
+          "[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor)",
+          "[Fine-Tuning de LLMs locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora)",
+          "[LLMs locales headless: ejecutar modelos sin interfaz de usuario (2026)](/es/local-llms/headless-local-llms) -- despliegue headless de LLMs locales",
+          "[Xinference: Llama, Qwen y ChatGLM localmente](/es/local-llms/xinference-llama-qwen-chatglm-mistral) -- Despliega modelos open-source con Xinference."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Stack de desarrollo con LLM local",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Nivel 1: Ollama en una máquina",
+          "description": "Ollama sirve un modelo y una API en localhost."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Nivel 2: servidor vLLM",
+          "description": "vLLM sirve endpoints compatibles con OpenAI en hardware GPU."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nivel 3: servicio compartido de equipo",
+          "description": "Un proxy inverso, autenticación y métricas convierten vLLM en un servicio de equipo."
+        }
+      ]
+    },
+    "dateModified": "2026-12-11"
+  },
+  "ar": {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Tools & Interfaces",
+    "title": "حزمة تطوير LLM المحلية: Ollama وvLLM وllama.cpp وContinue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-ar.webp",
+    "seoTitle": "حزمة تطوير LLM المحلية",
+    "intro": "لحزمة تطوير LLM المحلية ثلاث طبقات: بيئة تشغيل تقدّم النموذج على أجهزتك، وواجهة API تستدعيها أدواتك، وتكامل مع المحرر. تعرض هذه الصفحة ثلاثة إعدادات من حاسوب محمول واحد إلى خادم GPU مشترك، مع الأدوات والتراخيص وأحدث الإصدارات لكل منها.",
+    "metaDescription": "حزمة تطوير LLM محلية بثلاث مراحل: Ollama لجهاز واحد وvLLM لخادم مشترك وContinue في المحرر. الإصدارات والتراخيص وخطوات الإعداد.",
+    "twitterDescription": "حزمة تطوير LLM محلية بثلاث مراحل: Ollama لجهاز واحد وvLLM لخادم مشترك وContinue في المحرر. الإصدارات والتراخيص وخطوات الإعداد.",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**ابدأ بـ Ollama على جهاز واحد؛ وانتقل إلى vLLM عندما يحتاج عدة مطورين إلى خادم مشترك متوافق مع OpenAI على أجهزة GPU؛ واربط المحرر عبر إضافة مثل Continue. ترخيص كل أداة وترخيص النموذج منفصلان، فتحقق من الاثنين.**",
+    "audience": "المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات",
+    "readTime": "10 دقائق للقراءة",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "النقاط الرئيسية",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "الأدوات والتراخيص",
+        "anchor": "#tools"
+      },
+      {
+        "label": "المستوى 1: Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "المستوى 2: خادم vLLM",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "المستوى 3: خدمة الفريق",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "تكامل المحرر",
+        "anchor": "#ide"
+      },
+      {
+        "label": "التصحيح والمراقبة",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "الامتثال",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "#faq"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "حزمة تطوير LLM المحلية",
+      "description": "حزمة تطوير LLM محلية بثلاث مراحل: Ollama لجهاز واحد وvLLM لخادم مشترك وContinue في المحرر. الإصدارات والتراخيص وخطوات الإعداد.",
+      "url": "https://www.promptquorum.com/ar/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "inLanguage": "ar",
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "vLLM"
+        },
+        {
+          "@type": "Thing",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Continue.dev"
+        }
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Melhor Stack de LLM Local para Desenvolvedores (julho 2026)',
-        'description': 'Stack de LLM local para desenvolvedores: Ollama CLI, vLLM + FastAPI e produção multi-GPU. Com integração VS Code e Cursor.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/local-llm-developer-stack',
-        'inLanguage': 'pt-BR',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      sections: {
-        tldr: {
-          id: 'tldr',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Desenvolvedores que constroem inferência local de nível produção devem usar vLLM + FastAPI + uma extensão VS Code Copilot para completações de código em tempo real, processamento em lote e compatibilidade com a API OpenAI sem dependência de fornecedor, ou a combinação mais simples Ollama + llama.cpp CLI para scripts pontuais.' },
-            { type: 'plain-terms', text: 'Há duas formas de configurar IA local para desenvolvimento, dependendo do que você precisa. Se você só quer rodar um script rápido ou testar um prompt, a CLI do Ollama te coloca em funcionamento em minutos. Se você está construindo algo que precisa parecer uma API de produção de verdade -- servida em rede, lidando com muitas requisições, integrada ao seu editor -- o vLLM atrás de um servidor FastAPI é o stack que escala.' },
-          ],
-          items: [
-            'Nível 1 (simples): `ollama run llama3.2` + OpenWebUI. Sem código necessário.',
-            'Nível 2 (padrão): vLLM + wrapper FastAPI. Python 3.10+, pip install de 2 pacotes, configuração em 30 min.',
-            'Nível 3 (produção): vLLM + balanceador de carga nginx + monitoramento (Prometheus). Multi-GPU, multiusuário, tolerante a falhas.',
-            'Integração com IDE: VS Code Copilot ou Cursor com o endpoint da API OpenAI do vLLM.',
-            'Processamento em batch: envie 10 prompts de uma vez, receba 10 respostas em paralelo.',
-            'Custo: zero (open source) vs. $20/mês (Claude Pro) ou $200/mês (grande equipe na nuvem).',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
         },
-        'tier1': {
-          id: 'tier-1',
-          title: 'Nível 1: Ollama CLI',
-          numberedItems: [
-            '`brew install ollama` (macOS) ou baixe o instalador para Windows.',
-            '`ollama run llama3.2` (baixa e executa o modelo de 8B).',
-            'Abra o navegador: `http://localhost:11434` (interface web do Ollama).',
-            'Comece a conversar. Pronto.',
-          ],
-          content: 'Para programação: instale a extensão do VS Code "Continue" (`continue.dev`), aponte para a API do Ollama e obtenha completações em tempo real.',
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
         },
-        'faqSection': {
-          id: 'faq',
-          title: 'Perguntas Frequentes',
-          faqs: [
-            { q: 'Qual nível devo usar?', a: 'Nível 1 se for uso solo (casual). Nível 2 se for um único desenvolvedor com integração de IDE. Nível 3 se for equipe com serviço 24/7.' },
-            { q: 'Posso usar vLLM em vez do Ollama?', a: 'Sim, mas exige mais configuração. O vLLM é mais rápido (batching) e mais flexível (API Python).' },
-            { q: 'Como sirvo modelos em múltiplas GPUs?', a: 'vLLM: `--tensor-parallel-size 2`. Divide o modelo entre 2 GPUs, dobrando o throughput.' },
-            { q: 'Posso fazer fine-tuning sobre a inferência do vLLM?', a: 'Não. Faça o fine-tuning separadamente (HuggingFace Transformers) e depois carregue o modelo ajustado no vLLM.' },
-            { q: 'E se o vLLM apresentar erro de OOM?', a: 'Use uma quantização menor (Q4 em vez de Q8), reduza o tamanho do batch ou aloque menos VRAM por modelo. Verifique com `nvidia-smi`.' },
-            { q: 'O Nível 3 está pronto para produção?', a: 'Sim, com monitoramento. Adicione Prometheus, Grafana e alertas (Alertmanager). Padrões de infraestrutura convencionais.' },
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Melhor Stack de LLM Local para Desenvolvedores (julho 2026)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: 'Nível 1 (simples): `ollama run llama3.2` + OpenWebUI. Sem código necessário.' },
-          { '@type': 'ListItem', position: 2, name: 'Nível 2 (padrão): vLLM + wrapper FastAPI. Python 3.10+, pip install de 2 pacotes, configuração em 30 min.' },
-          { '@type': 'ListItem', position: 3, name: 'Nível 3 (produção): vLLM + balanceador de carga nginx + monitoramento (Prometheus). Multi-GPU, multiusuário, tolerante a falhas.' },
-          { '@type': 'ListItem', position: 4, name: 'Integração com IDE: VS Code Copilot ou Cursor com o endpoint da API OpenAI do vLLM.' },
-          { '@type': 'ListItem', position: 5, name: 'Processamento em batch: envie 10 prompts de uma vez, receba 10 respostas em paralelo (não sequencial).' },
-          { '@type': 'ListItem', position: 6, name: 'Custo: zero (open source) vs. $20/mês (Claude Pro) ou $200/mês (grande equipe na nuvem).' },
-          { '@type': 'ListItem', position: 7, name: 'Velocidade: o Nível 2 atinge 30-50 tok/s para codificação. O Nível 3 atinge mais de 200 tok/s entre usuários.' },
-          { '@type': 'ListItem', position: 8, name: 'Complexidade: Nível 1 (1/10), Nível 2 (4/10), Nível 3 (8/10).' },
-        ],
-      },
-    },
-    de: {
-      designSkin: 'hub',
-      theme: 'Tools & Oberflächen',
-      title: 'Best Local LLM Stack für Entwickler',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-de.webp',
-      seoTitle: 'Lokaler LLM-Entwickler-Stack 2026: Tools & Setup',
-      intro: '**Entwickler sollten vLLM + FastAPI + VS Code Copilot-Erweiterung für produktionsreifen lokalen LLM-Betrieb verwenden.** Dieser Stack ermöglicht Echtzeit-Code-Vervollständigungen, Batch-Verarbeitung und OpenAI-API-Kompatibilität ohne Vendor Lock-in. Alternative (einfacher): Ollama + llama.cpp CLI für einzelne Skripte.',
-      metaDescription: 'Lokaler LLM-Entwickler-Stack 2026: Ollama, Continue, Aider und VS Code für KI-Entwicklung ohne Cloud. Tools, IDE-Integration und Workflow.',
-      twitterDescription: '3-Stufen lokaler LLM-Dev-Stack: Ollama CLI (5 Min) → vLLM API (30 Min) → Produktion Multi-GPU (2 Std). VS Code + Cursor. Juli 2026.',
-      publishDate: '2026-04-05',
-      readTime: '10 Min. Lesezeit',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-        { label: 'Die drei Stufen', anchor: '#key-takeaways' },
-        { label: 'FAQ', anchor: '#faq' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Best Local LLM Stack für Entwickler (Juli 2026)',
-        'description': 'Produktionsreifer Stack: vLLM, FastAPI, IDE-Integration VS Code, Echtzeit-Code-Vervollständigung, 30-50 Token/Sekunde. DSGVO-kompatible Architektur (keine Inferenzdaten an Drittanbieter), kein Vendor Lock-in.',
-        'url': 'https://www.promptquorum.com/de/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Wie man einen lokalen LLM-Developer-Stack einrichtet',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Ollama installieren (Stufe 1)', 'text': '`brew install ollama` auf macOS ausführen oder den Windows-Installer herunterladen. Dann `ollama run llama3.2` starten, um ein lokales Modell zu laden.' },
-          { '@type': 'HowToStep', 'name': 'vLLM installieren (Stufe 2)', 'text': 'Python 3.10+ installieren und `pip install vllm torch` ausführen. Server starten mit `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.' },
-          { '@type': 'HowToStep', 'name': 'IDE-Integration konfigurieren', 'text': 'Continue-Erweiterung in VS Code installieren. API-Endpunkt auf `http://localhost:8000/v1` setzen, Modellname auf `meta-llama/Llama-3.3-8B-Instruct`.' },
-          { '@type': 'HowToStep', 'name': 'Stufe-3-Produktionsstack einrichten', 'text': '2 vLLM-Instanzen bereitstellen, nginx Load Balancer konfigurieren, Prometheus-Metrikerfassung einrichten und Rate-Limiting pro Nutzer hinzufügen.' },
-          { '@type': 'HowToStep', 'name': 'Überwachen und debuggen', 'text': 'vLLM-stdout-Logs auf OOM- und CUDA-Fehler prüfen. Prometheus-/metrics-Endpunkt für Anfragelatenzen und Token-Durchsatz verwenden.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Welche Stufe soll ich verwenden?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Stufe 1 für Einzelnutzer (gelegentlicher Gebrauch). Stufe 2 für einzelne Entwickler mit IDE-Integration. Stufe 3 für Teams mit 24/7-Betrieb.' } },
-          { '@type': 'Question', 'name': 'Kann ich vLLM statt Ollama verwenden?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, aber mit mehr Aufwand. vLLM ist schneller (Batching) und flexibler (Python-API).' } },
-          { '@type': 'Question', 'name': 'Wie betreibe ich Modelle über mehrere GPUs?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM: `--tensor-parallel-size 2`. Teilt das Modell auf 2 GPUs auf und verdoppelt den Durchsatz.' } },
-          { '@type': 'Question', 'name': 'Was tun, wenn vLLM OOM auslöst?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Kleinere Quantisierung verwenden (Q4 statt Q8), Batch-Größe reduzieren oder weniger VRAM pro Modell zuweisen. `nvidia-smi` prüfen.' } },
-          { '@type': 'Question', 'name': 'Ist Stufe 3 produktionsreif?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, mit Monitoring. Prometheus, Grafana und Alerting (Alertmanager) hinzufügen. Standardmäßige Infrastrukturmuster.' } },
-          { '@type': 'Question', 'name': 'Muss ich bei der Verwendung des lokalen LLM-Stacks die DSGVO beachten?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Lokale Inferenz erfüllt DSGVO-Artikel 28 ohne zusätzlichen Aufwand: Alle Daten verbleiben in Ihrer eigenen Infrastruktur, kein Auftragsverarbeiter wird benötigt und keine Drittlandübermittlung findet statt. Das BSI-Grundschutz-Kompendium empfiehlt lokale Verarbeitung für besonders schützenswerte Daten.' } },
-          { '@type': 'Question', 'name': 'Ist der lokale LLM-Stack für den deutschen Mittelstand geeignet?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. KMU profitieren von vollständiger Datensouveränität gemäß BSI-Grundschutz und IT-Sicherheitsgesetz 2.0, keinen laufenden API-Kosten und einer OpenAI-kompatiblen API für ERP- und CRM-Integration. Stufe 2 ist für die meisten Mittelstandsanwendungen ausreichend und in unter 30 Minuten einsatzbereit.' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: 'Das Foliendeck unten behandelt den dreistufigen lokalen LLM-Developer-Stack (Ollama → vLLM API → Multi-User-Produktion), IDE-Integration mit VS Code und Cursor, Debugging und Monitoring mit Prometheus sowie regionale Compliance-Anforderungen. Laden Sie die PDF als Local LLM Developer Stack Referenzkarte herunter.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Entwickler, die produktionsreife lokale LLM-Inferenz aufbauen, sollten vLLM + FastAPI + eine VS Code Copilot-Erweiterung für Echtzeit-Code-Vervollständigungen, Batch-Verarbeitung und OpenAI-API-Kompatibilität ohne Vendor-Lock-in verwenden, oder die einfachere Ollama + llama.cpp-CLI-Kombination für einzelne Skripte.' },
-            { type: 'plain-terms', text: 'Es gibt zwei Wege, lokale KI für die Entwicklung einzurichten, je nach Bedarf. Wer nur ein schnelles Skript ausführen oder einen Prompt testen möchte, ist mit der Ollama-CLI in wenigen Minuten startklar. Wer etwas baut, das sich wie eine echte Produktions-API anfühlen muss -- übers Netzwerk bereitgestellt, viele Anfragen verarbeitend, in den Editor integriert -- fährt mit vLLM hinter einem FastAPI-Server als skalierbarem Stack am besten.' },
-          ],
-          items: [
-            '**Stufe 1 (einfach):** `ollama run llama3.2` + OpenWebUI. Kein Code erforderlich.',
-            '**Stufe 2 (Standard):** vLLM + FastAPI-Wrapper. Python 3.10+, pip install 2 Pakete, 30 Minuten Einrichtung.',
-            '**Stufe 3 (Produktion):** vLLM + nginx Load Balancer + Monitoring (Prometheus). Multi-GPU, mehrere Nutzer, fehlertolerant.',
-            '**IDE-Integration:** VS Code Copilot oder Cursor mit vLLM OpenAI-API-Endpunkt.',
-            '**Batch-Verarbeitung:** 10 Prompts gleichzeitig senden, 10 Antworten parallel erhalten (nicht sequenziell).',
-            '**Kosten:** Null (Open Source) vs. 20 $/Monat (Claude Pro) oder 200 $/Monat (großes Team, Cloud).',
-            '**Geschwindigkeit:** Stufe 2 erreicht 30-50 Tok/s beim Coding. Stufe 3 erreicht 200+ Tok/s über mehrere Nutzer.',
-            '**Komplexität:** Stufe 1 (1/10), Stufe 2 (4/10), Stufe 3 (8/10).',
-          ],
-        },
-        'tiers': {
-          title: 'Die drei Stufen',
-          content: 'Auswahl je nach Anwendungsfall:',
-          items: [
-            '**Stufe 1:** Einzelentwickler, gelegentliche Nutzung, kein API-Server. Ollama + Chat-UI.',
-            '**Stufe 2:** Einzelentwickler, IDE-Integration, eigene Skripte. vLLM + FastAPI.',
-            '**Stufe 3:** Team-Deployment, 5+ Entwickler, Dauerbetrieb. vLLM + nginx + Monitoring.',
-          ],
-        },
-        'tier1': {
-          title: 'Stufe 1: CLI-Schnellstart (5 Minuten)',
-          numberedItems: [
-            '`brew install ollama` (macOS) oder Windows-Installer herunterladen.',
-            '`ollama run llama3.2` (lädt 8B-Modell herunter und startet es).',
-            'Browser öffnen: `http://localhost:11434` (Ollama Web-UI).',
-            'Chatten beginnen. Fertig.',
-          ],
-          content: 'Für Coding: VS Code-Erweiterung „Continue" (`continue.dev`) installieren, auf Ollama-API verweisen und Echtzeit-Vervollständigungen erhalten.',
-        },
-        'tier2': {
-          title: 'Stufe 2: API-Server mit FastAPI (30 Minuten)',
-          numberedItems: [
-            'Python 3.10+ installieren: `python --version`.',
-            'vLLM installieren: `pip install vllm torch`.',
-            'vLLM-Server starten: `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.',
-            'Endpunkt testen: `curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`.',
-            'In IDE integrieren: Copilot-Erweiterung auf `http://localhost:8000` verweisen.',
-            'Batch-Anfragen: mehrere Prompts parallel senden, vLLM verarbeitet alle gleichzeitig.',
-          ],
-          content: 'Warum FastAPI: OpenAI-kompatibler Endpunkt. Drop-in-Ersatz für die echte OpenAI-API im eigenen Code.',
-        },
-        'tier3': {
-          title: 'Stufe 3: Produktivbetrieb für mehrere Nutzer (2 Stunden)',
-          numberedItems: [
-            '2 vLLM-Instanzen auf separaten GPUs bereitstellen (GPU 0, GPU 1).',
-            'nginx konfigurieren, um Anfragen auf beide Instanzen zu verteilen.',
-            'Prometheus für Metrikerfassung einrichten (Anfragelatenzen, Tokens/Sekunde, Fehler).',
-            'Rate-Limiting pro Nutzer hinzufügen (Token-Bucket-Algorithmus).',
-            'Auf Cloud-VM oder lokalem Server mit 10-Gbit/s-Netzwerk bereitstellen.',
-            'Optional: Grafana-Dashboard für die Überwachung einrichten.',
-          ],
-          content: 'Skaliert auf 50+ gleichzeitige Entwickler (je 5 Tok/s) auf einem Dual-GPU-Rechner. Kosten: nur Stromverbrauch (ca. 100 €/Monat bei 24/7-Betrieb).',
-        },
-        'ide': {
-          title: 'IDE-Integration (VS Code, Cursor)',
-          content: [
-            '**Einrichtung für Echtzeit-Code-Vervollständigungen:**',
-            'Alternative (nativer IDE-Support): Der Cursor Editor bietet integrierte Unterstützung für lokale LLMs (keine Erweiterung erforderlich).',
-          ],
-          numberedItems: [
-            '„Continue"-Erweiterung installieren (`continue.dev`).',
-            'Erweiterungseinstellungen öffnen, benutzerdefinierte API konfigurieren: `http://localhost:8000/v1` (vLLM-Endpunkt).',
-            'Modellnamen auf vLLM-Server abstimmen (`meta-llama/Llama-3.3-8B-Instruct`).',
-            'Strg+Umschalt+Leertaste (oder cmd+shift+space) drücken, um Vervollständigung auszulösen.',
-            'Vervollständigungen werden in Echtzeit gestreamt (10-20 Tok/s).',
-          ],
-        },
-        'monitoring': {
-          title: 'Fehlersuche & Monitoring',
-          items: [
-            '**vLLM-Logs:** stdout auf Fehler prüfen (Modell-Laden, OOM, CUDA-Fehler).',
-            '**Prometheus-Metriken:** vLLM exportiert den `/metrics`-Endpunkt (Anfragezahl, Latenz-Histogramm, generierte Tokens).',
-            '**Token-Zählung:** Bibliothek `tiktoken` verwenden, um Tokens vor dem Senden zu zählen (OOM-Überraschungen vermeiden).',
-            '**Latenz-Profiling:** Zeitstempel-Logging vor/nach dem vLLM-Aufruf hinzufügen, um Engpässe zu identifizieren.',
-          ],
-        },
-        'regional': {
-          title: 'Regionale Rahmenbedingungen & Compliance',
-          items: [
-            '**EU / DSGVO (Europa):** Lokale Inferenz erfüllt DSGVO-Artikel 28 - keine Daten verlassen die eigene Infrastruktur. Kein Auftragsverarbeitungsvertrag erforderlich. Empfohlen für Gesundheitswesen, Rechts- und Finanzdienstleistungen. BSI-Grundschutz-Kataloge konform für deutsche Unternehmensdeployments. DACH-Unternehmen (Deutschland, Österreich, Schweiz) erreichen vollständige Datensouveränität ohne US-Cloud-Abhängigkeit.',
-            '**Japan / METI:** Die METI AI Governance Guidelines 2024 empfehlen On-Premise-Inferenz für sensible Unternehmensdaten. Das vLLM + Stufe-3-Setup erfüllt die METI-Anforderungen an Audit-Trails.',
-            '**China / PIPL:** Das Gesetz zum Schutz personenbezogener Daten Chinas (2021) schreibt Datenresidenz vor. Der lokale Stufe-2/3-Stack hält alle Inferenzen im Land. Kompatibel mit GPU-Instanzen von Alibaba Cloud und Tencent Cloud.',
-            '**Vereinigte Staaten:** Kein bundesweites KI-Datensouveränitätsmandat (Stand 2026). HIPAA-pflichtige Einrichtungen müssen sicherstellen, dass PHI die kontrollierte Infrastruktur nicht verlässt - Stufe 2/3 erfüllt dies standardmäßig.',
-          ],
-        },
-        'mistakes': {
-          title: 'Häufige Einrichtungsfehler',
-          items: [
-            'vLLM auf derselben GPU betreiben wie einen anderen Prozess (Discord, Gaming). Verursacht GPU-Out-of-Memory-Fehler.',
-            'Anfragen ohne Timeout senden. Wenn vLLM hängt, wartet der Client endlos. Immer `timeout=60` in Anfragen setzen.',
-            'Davon ausgehen, dass vLLM automatisch über mehrere GPUs skaliert. Erfordert explizites Flag `--tensor-parallel-size`.',
-            'CUDA_VISIBLE_DEVICES bei Multi-GPU vergessen. vLLM verwendet standardmäßig alle GPUs.',
-            'Llama-2-Modelle im Jahr 2026 verwenden. Meta hat Llama 3.3 für kommerzielle Nutzung im Januar 2026 eingestellt. Verwenden Sie Llama 3.1 8B Instruct (Apache-2.0-Lizenz, keine Einschränkungen).',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen',
-          faqs: [
-            { q: 'Welche Stufe soll ich verwenden?', a: 'Stufe 1 für Einzelnutzer (gelegentlicher Gebrauch). Stufe 2 für einzelne Entwickler mit IDE-Integration. Stufe 3 für Teams mit 24/7-Betrieb.' },
-            { q: 'Kann ich vLLM statt Ollama verwenden?', a: 'Ja, aber mit mehr Aufwand. vLLM ist schneller (Batching) und flexibler (Python-API).' },
-            { q: 'Wie betreibe ich Modelle über mehrere GPUs?', a: 'vLLM: `--tensor-parallel-size 2`. Teilt das Modell auf 2 GPUs auf und verdoppelt den Durchsatz.' },
-            { q: 'Kann ich auf vLLM-Inferenz fine-tunen?', a: 'Nein. Fine-Tuning separat durchführen (HuggingFace Transformers), dann das fine-getunete Modell in vLLM laden.' },
-            { q: 'Was tun, wenn vLLM OOM auslöst?', a: 'Kleinere Quantisierung verwenden (Q4 statt Q8), Batch-Größe reduzieren oder weniger VRAM pro Modell zuweisen. `nvidia-smi` prüfen.' },
-            { q: 'Ist Stufe 3 produktionsreif?', a: 'Ja, mit Monitoring. Prometheus, Grafana und Alerting (Alertmanager) hinzufügen. Standardmäßige Infrastrukturmuster.' },
-            { q: 'Muss ich bei der Verwendung des lokalen LLM-Stacks die DSGVO beachten?', a: 'Lokale Inferenz erfüllt DSGVO-Artikel 28 ohne zusätzlichen Aufwand: Alle Daten verbleiben in Ihrer eigenen Infrastruktur, kein Auftragsverarbeiter wird benötigt und keine Drittlandübermittlung findet statt. Das BSI-Grundschutz-Kompendium empfiehlt lokale Verarbeitung für besonders schützenswerte Daten. Für Gesundheits-, Rechts- und Finanzdienstleistungen in Deutschland ist Stufe 2/3 die datenschutzrechtlich bevorzugte Lösung.' },
-            { q: 'Ist der lokale LLM-Stack für den deutschen Mittelstand geeignet?', a: 'Ja. Mittelständische Unternehmen profitieren von vollständiger Datensouveränität gemäß BSI-Grundschutz und IT-Sicherheitsgesetz 2.0, keinen laufenden API-Kosten und einer OpenAI-kompatiblen API für ERP- und CRM-Integration. Stufe 2 (vLLM + FastAPI) ist für die meisten Mittelstandsanwendungen ausreichend und in unter 30 Minuten einsatzbereit.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Weiterführende Lektüre',
-          items: [
-            '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) -- Wählen Sie Ihre IDE: Cursor, Continue.dev, Cody, Tabnine mit Unterstützung für lokale LLMs.',
-            '[OpenAI-kompatible API mit lokalen LLMs](/de/local-llms/local-llm-openai-compatible-api)',
-            '[Ollama-Installations- und Einrichtungsanleitung](/de/local-llms/how-to-install-ollama)',
-            '[Lokale LLMs mit VS Code & Cursor](/de/local-llms/local-llms-with-vscode-cursor)',
-            '[Fine-Tuning lokaler LLMs mit LoRA](/de/local-llms/fine-tuning-local-llms-lora)',
-            '[Headless Local LLMs: Modelle ohne Benutzeroberfläche ausführen (2026)](/de/local-llms/headless-local-llms) -- Headless lokale LLM Bereitstellung',
-            '[Xinference: Llama, Qwen & ChatGLM Lokal Ausführen](/de/local-llms/xinference-llama-qwen-chatglm-mistral) -- Open-Source-Modelle mit Xinference bereitstellen.',
-          ],
-        },
-        'sources': {
-          title: 'Quellen',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- Offizielle vLLM-API-Server-Einrichtungsanleitung',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- IDE-Erweiterungskonfiguration für benutzerdefinierte OpenAI-Endpunkte',
-            '[Meta Llama 3.3 Model Card](https://llama.meta.com/llama3/) -- Offizielle Llama-3.1-Lizenz und Spezifikationen',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Best Local LLM Stack für Entwickler (Juli 2026)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: 'Stufe 1 (einfach): `ollama run llama3.2` + OpenWebUI. Kein Code erforderlich.' },
-          { '@type': 'ListItem', position: 2, name: 'Stufe 2 (Standard): vLLM + FastAPI-Wrapper. Python 3.10+, pip install 2 Pakete, 30 Minuten Einrichtung.' },
-          { '@type': 'ListItem', position: 3, name: 'Stufe 3 (Produktion): vLLM + nginx Load Balancer + Monitoring (Prometheus). Multi-GPU, mehrere Nutzer, fehlertolerant.' },
-          { '@type': 'ListItem', position: 4, name: 'IDE-Integration: VS Code Copilot oder Cursor mit vLLM OpenAI-API-Endpunkt.' },
-          { '@type': 'ListItem', position: 5, name: 'Batch-Verarbeitung: 10 Prompts gleichzeitig senden, 10 Antworten parallel erhalten (nicht sequenziell).' },
-          { '@type': 'ListItem', position: 6, name: 'Kosten: Null (Open Source) vs. 20 $/Monat (Claude Pro) oder 200 $/Monat (großes Team, Cloud).' },
-          { '@type': 'ListItem', position: 7, name: 'Geschwindigkeit: Stufe 2 erreicht 30-50 Tok/s beim Coding. Stufe 3 erreicht 200+ Tok/s über mehrere Nutzer.' },
-          { '@type': 'ListItem', position: 8, name: 'Komplexität: Stufe 1 (1/10), Stufe 2 (4/10), Stufe 3 (8/10).' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    fr: {
-      designSkin: 'hub',
-      theme: 'Outils & Interfaces',
-      title: 'Meilleur Stack LLM Local pour Développeurs',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-fr.webp',
-      seoTitle: 'Stack LLM Local Dev : CLI → API → Production Guide 2026',
-      intro: '**Les développeurs devraient utiliser vLLM + FastAPI + l\'extension VS Code Copilot pour une inférence LLM locale de qualité production.** Ce stack permet des complétions de code en temps réel, le traitement par lots et la compatibilité OpenAI API sans dépendance fournisseur. Alternative (plus simple) : Ollama + llama.cpp CLI pour des scripts ponctuels.',
-      metaDescription: 'Environnement LLM local en 3 niveaux : (1) Ollama CLI en 5 min, (2) vLLM + FastAPI en 30 min, (3) production multi-GPU avec nginx et Prometheus. Intégration VS Code et Cursor.',
-      twitterDescription: 'Stack LLM local 3 niveaux : Ollama CLI (5 min) → vLLM API (30 min) → production multi-GPU (2h). VS Code + Cursor. Avril 2026.',
-      publishDate: '2026-04-05',
-      readTime: '10 min de lecture',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'Les trois niveaux', anchor: '#key-takeaways' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Sources', anchor: '#sources' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "حزمة تطوير LLM المحلية",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "المستوى 1: Ollama على جهاز واحد",
+          "text": "ثبّت Ollama من [ollama.com/download](https://ollama.com/download) وتأكد بالأمر `ollama --version`. اختر من [مكتبة Ollama](https://ollama.com/library) نموذجًا يناسب VRAM لديك ثم شغّل `ollama run qwen2.5-coder:7b`. يحمّل التشغيل الأول الأوزان. تحقق من الواجهة بالأمر `curl http://localhost:11434/api/tags`. عنوان URL الأساسي المتوافق مع OpenAI هو `http://localhost:11434/v1`. اعرف ما هو محمّل وهل يعمل على GPU أم CPU بالأمر `ollama ps`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "المستوى 2: خادم vLLM لمطوّر واحد أو فريق صغير",
+          "text": "أنشئ بيئة افتراضية وثبّت vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. عرّف رمزًا للخادم: `export TOKEN=replace-with-a-long-random-string`. شغّل الخادم على واجهة الاسترجاع المحلي: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. ترخيص النموذج مذكور في بطاقته على Hugging Face. اعرض النماذج: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. أرسل طلب دردشة: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. تحتاج طلبات الدردشة إلى قالب دردشة. إذا لم يأتِ النموذج بقالب، مرّر واحدًا بـ `--chat-template <file>`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "المستوى 3: خدمة مشتركة لفريق",
+          "text": "شغّل نسخة vLLM واحدة لكل مجموعة GPU. ولتقسيم نموذج على N من وحدات GPU اضبط `--tensor-parallel-size N`؛ فلا يفعل vLLM ذلك تلقائيًا. ضع وكيلًا عكسيًا مثل nginx في المقدمة مع TLS ومصادقة وحدود معدّل لكل مستخدم (مثل `limit_req`). اجمع نقطة `/metrics` لكل نسخة عبر Prometheus (عدد الطلبات والتأخير والرموز المولّدة). اربط النسخ بواجهات خاصة بحيث لا يصل إلا الوكيل. ثبّت إصدارات الأدوات والنماذج واحتفظ بالإصدار السابق للتراجع."
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل أستخدم Ollama أم vLLM؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يناسب Ollama شخصًا واحدًا على جهاز واحد. ويناسب vLLM خادم GPU مشتركًا يستدعيه عدة أشخاص. كلاهما يوفّر نقاط نهاية متوافقة مع OpenAI لأنواع الطلبات المدعومة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أحتاج FastAPI أمام vLLM؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. يقدّم vLLM نقاط نهاية متوافقة مع OpenAI بنفسه. أضف غلافًا فقط لمنطق مخصص."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما طول السياق الافتراضي في Ollama؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد على VRAM: وفق وثائق Ollama، 4k رمز تحت 24 GiB و32k من 24 GiB و256k من 48 GiB. غيّره بـ OLLAMA_CONTEXT_LENGTH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني فتح الخادم لفريقي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "فقط خلف مصادقة وTLS، مثل وكيل عكسي. الخادم المرتبط بـ 0.0.0.0 لا مصادقة فيه افتراضيًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما تراخيص هذه الأدوات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يستخدم Ollama وllama.cpp ترخيص MIT؛ وvLLM وContinue ترخيص Apache-2.0؛ وOpen WebUI ترخيصًا من نمط BSD-3-Clause مع بند العلامة. وللنماذج تراخيصها الخاصة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تجعل الحزمة المحلية شيفرة شركتنا ممتثلة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ليس بمفردها. قد تزيل مزوّد نموذج منفصلًا من المسار، لكن الأساس القانوني والأمان والتوثيق تبقى سارية. راجع صفحة الامتثال لدينا؛ وليست استشارة قانونية."
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "تبدأ حزمة التطوير المحلية عادةً بـ Ollama على جهاز واحد، وتنتقل إلى vLLM عندما يحتاج فريق إلى خادم مشترك متوافق مع OpenAI، وتتصل بالمحرر عبر إضافة مثل Continue."
+          },
+          {
+            "type": "plain-terms",
+            "text": "اختر برنامجًا يشغّل النموذج (Ollama لشخص واحد وvLLM لخادم فريق)، ووجّه إضافة المحرر إلى عنوانه المحلي، وأبقِ الخادم خاصًا ما لم تضف مصادقة."
+          }
+        ],
+        "items": [
+          "**المستوى 1، جهاز واحد:** يشغّل Ollama (ترخيص MIT) نموذجًا بالأمر `ollama run <model>` ويقدّم API على `http://localhost:11434`.",
+          "**المستوى 2، خادم مشترك:** يقدّم vLLM (Apache-2.0) نقاط نهاية متوافقة مع OpenAI مثل `/v1/chat/completions` بالأمر `vllm serve <model>`؛ ولا حاجة إلى غلاف FastAPI إلا لمنطق مخصص.",
+          "**المستوى 3، خدمة فريق:** عدة نسخ من vLLM خلف وكيل عكسي مع TLS ومصادقة وحدود معدّل ومقاييس Prometheus من `/metrics`.",
+          "**المحرر:** يربط Continue (Apache-2.0) محرري VS Code أو JetBrains بـ Ollama أو بأي نقطة نهاية متوافقة مع OpenAI عبر `config.yaml`.",
+          "**الأمان:** واجهة API المرتبطة بـ 0.0.0.0 لا مصادقة فيها ما لم تضفها؛ ضع المصادقة وTLS أمام أي خادم يصل إليه آخرون.",
+          "**التراخيص:** تختلف تراخيص الأدوات عن تراخيص النماذج؛ فترخيص Llama المجتمعي مثلًا ليس Apache-2.0. اقرأ بطاقة كل نموذج."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "ما الأدوات التي تستخدمها الحزمة وبأي تراخيص؟",
+        "content": "الإصدارات والتواريخ هي أحدث إصدارات GitHub بتاريخ 2026-12-11: [Ollama](https://github.com/ollama/ollama/releases) و[vLLM](https://github.com/vllm-project/vllm/releases) و[llama.cpp](https://github.com/ggml-org/llama.cpp/releases) و[Open WebUI](https://github.com/open-webui/open-webui/releases) و[Continue](https://github.com/continuedev/continue/releases). آخر دفع إلى مستودع Continue كان في 2026-12-09. لا توجد أداة مدرجة مضى أكثر من ثلاثة أشهر دون تحديث من المصدر، لذا لا ينطبق تحذير التوقف. [ترخيص](https://github.com/open-webui/open-webui/blob/main/LICENSE) Open WebUI من نمط BSD-3-Clause مع بند يشترط الإبقاء على علامة Open WebUI، مع استثناءات للنشر الذي يضم 50 مستخدمًا نهائيًا أو أقل خلال 30 يومًا متتالية أو بإذن كتابي أو بترخيص مؤسسي. أما `llama-server` في llama.cpp فهو بيئة تشغيل بديلة بخادم HTTP متوافق مع OpenAI.",
+        "columns": [
+          "الأداة",
+          "الترخيص",
+          "أحدث إصدار",
+          "تاريخ الإصدار"
+        ],
+        "rows": [
+          {
+            "الأداة": "Ollama",
+            "الترخيص": "MIT",
+            "أحدث إصدار": "v0.40.22",
+            "تاريخ الإصدار": "2026-12-05"
+          },
+          {
+            "الأداة": "vLLM",
+            "الترخيص": "Apache-2.0",
+            "أحدث إصدار": "v0.35.0",
+            "تاريخ الإصدار": "2026-12-08"
+          },
+          {
+            "الأداة": "llama.cpp",
+            "الترخيص": "MIT",
+            "أحدث إصدار": "v1.1.1",
+            "تاريخ الإصدار": "2026-12-04"
+          },
+          {
+            "الأداة": "Open WebUI",
+            "الترخيص": "BSD-3-Clause + branding clause",
+            "أحدث إصدار": "v0.14.0",
+            "تاريخ الإصدار": "2026-12-07"
+          },
+          {
+            "الأداة": "Continue",
+            "الترخيص": "Apache-2.0",
+            "أحدث إصدار": "v2.0.0-vscode",
+            "تاريخ الإصدار": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "المستوى 1: Ollama على جهاز واحد",
+        "numberedItems": [
+          "ثبّت Ollama من [ollama.com/download](https://ollama.com/download) وتأكد بالأمر `ollama --version`.",
+          "اختر من [مكتبة Ollama](https://ollama.com/library) نموذجًا يناسب VRAM لديك ثم شغّل `ollama run qwen2.5-coder:7b`. يحمّل التشغيل الأول الأوزان.",
+          "تحقق من الواجهة بالأمر `curl http://localhost:11434/api/tags`. عنوان URL الأساسي المتوافق مع OpenAI هو `http://localhost:11434/v1`.",
+          "اعرف ما هو محمّل وهل يعمل على GPU أم CPU بالأمر `ollama ps`."
+        ],
+        "content": "يعتمد طول السياق الافتراضي في Ollama على VRAM المتاحة: 4k رمز تحت 24 GiB و32k من 24 GiB و256k من 48 GiB ([وثائق Ollama](https://docs.ollama.com/context-length)). غيّره بـ `OLLAMA_CONTEXT_LENGTH` عند تشغيل الخادم. يستمع Ollama إلى localhost افتراضيًا؛ وضبط `OLLAMA_HOST=0.0.0.0` يعرّض واجهة API بلا مصادقة على شبكتك."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "المستوى 2: خادم vLLM لمطوّر واحد أو فريق صغير",
+        "numberedItems": [
+          "أنشئ بيئة افتراضية وثبّت vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "عرّف رمزًا للخادم: `export TOKEN=replace-with-a-long-random-string`.",
+          "شغّل الخادم على واجهة الاسترجاع المحلي: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. ترخيص النموذج مذكور في بطاقته على Hugging Face.",
+          "اعرض النماذج: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "أرسل طلب دردشة: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "تحتاج طلبات الدردشة إلى قالب دردشة. إذا لم يأتِ النموذج بقالب، مرّر واحدًا بـ `--chat-template <file>`."
+        ],
+        "content": "يقدّم vLLM بنفسه نقاط نهاية متوافقة مع OpenAI، فلا حاجة إلى غلاف FastAPI إلا لمنطق مخصص. التوافق يخص نقاط النهاية المدعومة (chat completions وcompletions وembeddings وغيرها مما ورد في [وثائق vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/))؛ وقد لا تعمل ميزات العميل خارجها. قبل التثبيت راجع الوثائق لمعرفة العتاد المدعوم وإصدارات Python وCUDA. يُبقي `--host 127.0.0.1` الخادم محليًا؛ وإذا ربطته بـ 0.0.0.0 لأجهزة أخرى فستكون الواجهة متاحة بلا مصادقة ما لم تضبط `--api-key` وتضيف TLS."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "المستوى 3: خدمة مشتركة لفريق",
+        "numberedItems": [
+          "شغّل نسخة vLLM واحدة لكل مجموعة GPU. ولتقسيم نموذج على N من وحدات GPU اضبط `--tensor-parallel-size N`؛ فلا يفعل vLLM ذلك تلقائيًا.",
+          "ضع وكيلًا عكسيًا مثل nginx في المقدمة مع TLS ومصادقة وحدود معدّل لكل مستخدم (مثل `limit_req`).",
+          "اجمع نقطة `/metrics` لكل نسخة عبر Prometheus (عدد الطلبات والتأخير والرموز المولّدة).",
+          "اربط النسخ بواجهات خاصة بحيث لا يصل إلا الوكيل.",
+          "ثبّت إصدارات الأدوات والنماذج واحتفظ بالإصدار السابق للتراجع."
+        ],
+        "content": "تعتمد السعة على النموذج وGPU وطول السياق وعدد الطلبات المتزامنة. قِسها على أجهزتك وبمطالباتك قبل أن تعد فريقًا برقم."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "كيف أربط المحرر؟",
+        "content": [
+          "Continue إضافة مفتوحة المصدر لـ VS Code وJetBrains. يسرد ملف `config.yaml` النماذج وأدوارها؛ ويتغير التنسيق بين الإصدارات، فراجع [docs.continue.dev](https://docs.continue.dev).",
+          "لخادم vLLM أضف نموذجًا بـ `provider: openai` و`apiBase: http://127.0.0.1:8000/v1` والرمز كـ `apiKey`. أما Cursor وGitHub Copilot ومحررات أخرى فاقرأ وثائق كل جهة بشأن نقاط نهاية النماذج المخصصة؛ يختلف الدعم وقد تمر بعض الطلبات عبر خوادم الجهة."
+        ],
+        "numberedItems": [
+          "ثبّت إضافة Continue من متجر إضافات محررك.",
+          "افتح ملف `config.yaml` الخاص بها وأضف كتلة النموذج أدناه.",
+          "اختر النموذج للدردشة والتحرير والإكمال التلقائي.",
+          "جرّب بمطالبة قصيرة وراقب `ollama ps` أو سجل vLLM للتأكد من وصول الطلب."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "كيف أصحّح الأخطاء وأراقب الحزمة؟",
+        "items": [
+          "**السجلات:** يكتب vLLM إلى stdout (تحميل النموذج وأخطاء الذاكرة وCUDA). يختلف موقع سجل خادم Ollama بحسب نظام التشغيل؛ راجع [استكشاف أخطاء Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**المقاييس:** يوفّر vLLM مقاييس Prometheus على `/metrics`.",
+          "**عدّ الرموز:** استخدم المُجزّئ الخاص بنموذجك؛ فقد تختلف الأعداد عند استخدام مُجزّئ جهة أخرى.",
+          "**التأخير:** سجّل الطوابع الزمنية قبل كل طلب وبعده في عميلك لمعرفة أين يذهب الوقت."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "هل تلبي الحزمة المحلية احتياجات الامتثال لدينا؟",
+        "items": [
+          "تشغيل نموذج على أجهزة تتحكم بها يعني أن الطلبات والشيفرة تذهب إلى خادم تشغّله بنفسك لا إلى مزوّد نموذج منفصل. قد يبسّط ذلك تقييم الامتثال، لكنه لا يحقق بمفرده متطلبات GDPR أو HIPAA أو PIPL أو غيرها.",
+          "افحص القياسات عن بُعد وفحص التحديثات والإضافات وميزات المحرر التي تمرّر الطلبات عبر خدمة جهة ما. راجع [الامتثال المؤسسي لنماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms) لمعرفة ما يطلبه كل إطار. ليست استشارة قانونية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء إعداد شائعة",
+        "items": [
+          "مشاركة GPU مع الألعاب أو عمليات ثقيلة أخرى، مما قد يسبب أخطاء نفاد الذاكرة.",
+          "إرسال طلبات العميل دون مهلة؛ اضبط مهلة (مثل `timeout=60` في Python `requests`).",
+          "افتراض أن vLLM يوزع النموذج على عدة وحدات GPU بنفسه؛ فهذا يحتاج `--tensor-parallel-size`.",
+          "ربط الخادم بـ 0.0.0.0 دون مصادقة وTLS.",
+          "افتراض أن طول السياق الافتراضي في Ollama ثابت؛ فهو يعتمد على VRAM.",
+          "الخلط بين ترخيص الأداة وترخيص النموذج؛ فلكل نموذج ترخيصه في بطاقته."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "هل أستخدم Ollama أم vLLM؟",
+            "a": "يناسب Ollama شخصًا واحدًا على جهاز واحد. ويناسب vLLM خادم GPU مشتركًا يستدعيه عدة أشخاص. كلاهما يوفّر نقاط نهاية متوافقة مع OpenAI لأنواع الطلبات المدعومة."
+          },
+          {
+            "q": "هل أحتاج FastAPI أمام vLLM؟",
+            "a": "لا. يقدّم vLLM نقاط نهاية متوافقة مع OpenAI بنفسه. أضف غلافًا فقط لمنطق مخصص."
+          },
+          {
+            "q": "ما طول السياق الافتراضي في Ollama؟",
+            "a": "يعتمد على VRAM: وفق وثائق Ollama، 4k رمز تحت 24 GiB و32k من 24 GiB و256k من 48 GiB. غيّره بـ OLLAMA_CONTEXT_LENGTH."
+          },
+          {
+            "q": "هل يمكنني فتح الخادم لفريقي؟",
+            "a": "فقط خلف مصادقة وTLS، مثل وكيل عكسي. الخادم المرتبط بـ 0.0.0.0 لا مصادقة فيه افتراضيًا."
+          },
+          {
+            "q": "ما تراخيص هذه الأدوات؟",
+            "a": "يستخدم Ollama وllama.cpp ترخيص MIT؛ وvLLM وContinue ترخيص Apache-2.0؛ وOpen WebUI ترخيصًا من نمط BSD-3-Clause مع بند العلامة. وللنماذج تراخيصها الخاصة."
+          },
+          {
+            "q": "هل تجعل الحزمة المحلية شيفرة شركتنا ممتثلة؟",
+            "a": "ليس بمفردها. قد تزيل مزوّد نموذج منفصلًا من المسار، لكن الأساس القانوني والأمان والتوثيق تبقى سارية. راجع صفحة الامتثال لدينا؛ وليست استشارة قانونية."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[أفضل مساعد برمجة بالذكاء الاصطناعي لـ LLM المحلي](/ar/local-llms/best-ai-coding-assistant-local-llm)",
+          "[واجهة API متوافقة مع OpenAI باستخدام نماذج LLM المحلية](/ar/local-llms/local-llm-openai-compatible-api)",
+          "[دليل تثبيت وإعداد Ollama](/ar/local-llms/how-to-install-ollama)",
+          "[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor)",
+          "[الضبط الدقيق لنماذج LLM المحلية باستخدام LoRA](/ar/local-llms/fine-tuning-local-llms-lora)",
+          "[نماذج LLM المحلية بلا واجهة (headless): تشغيل النماذج دون واجهة مستخدم (2026)](/ar/local-llms/headless-local-llms) -- نشر نماذج LLM المحلية بلا واجهة",
+          "[Xinference: تشغيل Llama وQwen وChatGLM محلياً](/ar/local-llms/xinference-llama-qwen-chatglm-mistral) -- نشر النماذج مفتوحة المصدر عبر Xinference."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "حزمة تطوير LLM المحلية",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "المستوى 1: Ollama على جهاز واحد",
+          "description": "يقدّم Ollama نموذجًا وواجهة API على localhost."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المستوى 2: خادم vLLM",
+          "description": "يقدّم vLLM نقاط نهاية متوافقة مع OpenAI على أجهزة GPU."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "المستوى 3: خدمة فريق مشتركة",
+          "description": "الوكيل العكسي والمصادقة والمقاييس تجعل vLLM خدمة فريق."
+        }
+      ]
+    },
+    "dateModified": "2026-12-11"
+  },
+  "pt": {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Tools & Interfaces",
+    "title": "Stack de desenvolvimento com LLM local: Ollama, vLLM, llama.cpp e Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-pt.webp",
+    "seoTitle": "Stack de desenvolvimento com LLM local",
+    "intro": "Um stack de desenvolvimento com LLM local tem três camadas: um runtime que serve um modelo no seu hardware, uma API que suas ferramentas chamam e uma integração com o editor. Esta página percorre três configurações, do notebook ao servidor GPU compartilhado, com as ferramentas, licenças e últimas versões de cada uma.",
+    "metaDescription": "Um stack local de LLM em três níveis: Ollama para uma máquina, vLLM para um servidor compartilhado e Continue no editor. Versões, licenças e passos.",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**Comece com o Ollama em uma máquina; passe para o vLLM quando vários desenvolvedores precisarem de um servidor compatível com OpenAI compartilhado em hardware GPU; conecte o editor com uma extensão como o Continue. A licença de cada ferramenta e a do modelo são separadas: confira as duas.**",
+    "audience": "Desenvolvedores que querem integrar LLMs locais em seus fluxos de trabalho de desenvolvimento",
+    "readTime": "10 min de leitura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "Stack de LLM local",
+    "toc": [
+      {
+        "label": "Pontos principais",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Ferramentas e licenças",
+        "anchor": "#tools"
+      },
+      {
+        "label": "Nível 1: Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "Nível 2: servidor vLLM",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "Nível 3: serviço de equipe",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "Integração com o editor",
+        "anchor": "#ide"
+      },
+      {
+        "label": "Depuração e monitoramento",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "Conformidade",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Perguntas Frequentes",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Stack de desenvolvimento com LLM local",
+      "description": "Um stack local de LLM em três níveis: Ollama para uma máquina, vLLM para um servidor compartilhado e Continue no editor. Versões, licenças e passos.",
+      "url": "https://www.promptquorum.com/pt/local-llms/local-llm-developer-stack",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Um stack local costuma começar com o Ollama em uma máquina, passar para o vLLM quando uma equipe precisa de um servidor compatível com OpenAI compartilhado e se conectar ao editor com uma extensão como o Continue."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Escolha um programa que execute o modelo (Ollama para uma pessoa, vLLM para um servidor de equipe), aponte a extensão do editor para o endereço local dele e mantenha o servidor privado enquanto você não adicionar autenticação."
+          }
+        ],
+        "items": [
+          "**Nível 1, uma máquina:** o Ollama (licença MIT) executa um modelo com `ollama run <model>` e serve uma API em `http://localhost:11434`.",
+          "**Nível 2, servidor compartilhado:** o vLLM (Apache-2.0) serve endpoints compatíveis com OpenAI como `/v1/chat/completions` com `vllm serve <model>`; um wrapper FastAPI só é necessário para lógica própria.",
+          "**Nível 3, serviço de equipe:** várias instâncias do vLLM atrás de um proxy reverso com TLS, autenticação, limites de taxa e métricas do Prometheus em `/metrics`.",
+          "**Editor:** o Continue (Apache-2.0) conecta o VS Code ou o JetBrains ao Ollama ou a qualquer endpoint compatível com OpenAI via `config.yaml`.",
+          "**Segurança:** uma API ligada a 0.0.0.0 não tem autenticação a menos que você a adicione; coloque autenticação e TLS na frente de qualquer servidor que outras pessoas alcancem.",
+          "**Licenças:** licenças de ferramentas e de modelos diferem; a licença comunitária do Llama, por exemplo, não é Apache-2.0. Leia cada model card."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "Quais ferramentas o stack usa e com quais licenças?",
+        "content": "Versões e datas são os últimos releases do GitHub em 2026-12-11: [Ollama](https://github.com/ollama/ollama/releases), [vLLM](https://github.com/vllm-project/vllm/releases), [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), [Open WebUI](https://github.com/open-webui/open-webui/releases) e [Continue](https://github.com/continuedev/continue/releases). O repositório do Continue recebeu o último push em 2026-12-09. Nenhuma ferramenta listada passou mais de três meses sem atualização upstream, então não se aplica aviso de obsolescência. A [licença](https://github.com/open-webui/open-webui/blob/main/LICENSE) do Open WebUI é no estilo BSD-3-Clause com uma cláusula que exige manter a marca Open WebUI, com exceções para implantações de até 50 usuários finais em 30 dias corridos, permissão por escrito ou licença enterprise. O `llama-server` do llama.cpp é um runtime alternativo com servidor HTTP compatível com OpenAI.",
+        "columns": [
+          "Ferramenta",
+          "Licença",
+          "Última versão",
+          "Data da versão"
+        ],
+        "rows": [
+          {
+            "Ferramenta": "Ollama",
+            "Licença": "MIT",
+            "Última versão": "v0.40.22",
+            "Data da versão": "2026-12-05"
+          },
+          {
+            "Ferramenta": "vLLM",
+            "Licença": "Apache-2.0",
+            "Última versão": "v0.35.0",
+            "Data da versão": "2026-12-08"
+          },
+          {
+            "Ferramenta": "llama.cpp",
+            "Licença": "MIT",
+            "Última versão": "v1.1.1",
+            "Data da versão": "2026-12-04"
+          },
+          {
+            "Ferramenta": "Open WebUI",
+            "Licença": "BSD-3-Clause + branding clause",
+            "Última versão": "v0.14.0",
+            "Data da versão": "2026-12-07"
+          },
+          {
+            "Ferramenta": "Continue",
+            "Licença": "Apache-2.0",
+            "Última versão": "v2.0.0-vscode",
+            "Data da versão": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "Nível 1: Ollama em uma máquina",
+        "numberedItems": [
+          "Instale o Ollama em [ollama.com/download](https://ollama.com/download) e confirme com `ollama --version`.",
+          "Escolha na [biblioteca do Ollama](https://ollama.com/library) um modelo que caiba na sua VRAM e execute `ollama run qwen2.5-coder:7b`. A primeira execução baixa os pesos.",
+          "Verifique a API com `curl http://localhost:11434/api/tags`. A URL base compatível com OpenAI é `http://localhost:11434/v1`.",
+          "Veja o que está carregado e se roda em GPU ou CPU com `ollama ps`."
+        ],
+        "content": "O comprimento de contexto padrão do Ollama depende da VRAM disponível: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB ([documentação do Ollama](https://docs.ollama.com/context-length)). Altere com `OLLAMA_CONTEXT_LENGTH` ao iniciar o servidor. O Ollama escuta em localhost por padrão; `OLLAMA_HOST=0.0.0.0` expõe na sua rede uma API sem autenticação."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "Nível 2: um servidor vLLM para um desenvolvedor ou uma equipe pequena",
+        "numberedItems": [
+          "Crie um ambiente virtual e instale o vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "Defina um token para o servidor: `export TOKEN=replace-with-a-long-random-string`.",
+          "Inicie o servidor na interface de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. A licença do modelo consta no model card do Hugging Face.",
+          "Liste os modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "Envie uma requisição de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "Requisições de chat precisam de um chat template. Se o modelo não trouxer um, passe um com `--chat-template <file>`."
+        ],
+        "content": "O vLLM já serve endpoints compatíveis com OpenAI, então um wrapper FastAPI só é necessário para lógica própria. A compatibilidade vale para os endpoints suportados (chat completions, completions, embeddings e outros listados na [documentação do vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)); recursos de cliente além deles podem não funcionar. Antes de instalar, consulte a documentação sobre hardware e versões de Python e CUDA suportados. `--host 127.0.0.1` mantém o servidor local; se você ligar a 0.0.0.0 para outras máquinas, a API fica acessível sem autenticação, a menos que defina `--api-key` e adicione TLS."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "Nível 3: um serviço compartilhado para uma equipe",
+        "numberedItems": [
+          "Execute uma instância do vLLM por grupo de GPUs. Para dividir um modelo entre N GPUs, defina `--tensor-parallel-size N`; o vLLM não faz isso automaticamente.",
+          "Coloque na frente um proxy reverso como o nginx com TLS, autenticação e limites de taxa por usuário (por exemplo `limit_req`).",
+          "Colete o endpoint `/metrics` de cada instância com o Prometheus (requisições, latência, tokens gerados).",
+          "Ligue as instâncias a interfaces privadas para que só o proxy seja alcançável.",
+          "Fixe as versões de ferramentas e modelos e mantenha a anterior disponível para rollback."
+        ],
+        "content": "A capacidade depende do modelo, da GPU, do comprimento de contexto e da concorrência. Meça no seu hardware com seus próprios prompts antes de prometer um número a uma equipe."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "Como conecto o editor?",
+        "content": [
+          "O Continue é uma extensão de código aberto para VS Code e JetBrains. O `config.yaml` lista modelos e papéis; o formato muda entre versões, consulte [docs.continue.dev](https://docs.continue.dev).",
+          "Para um servidor vLLM, adicione um modelo com `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` e o token como `apiKey`. Para Cursor, GitHub Copilot e outros editores, leia a documentação de cada fornecedor sobre endpoints de modelo personalizados; o suporte varia e algumas requisições podem continuar passando pelos servidores do fornecedor."
+        ],
+        "numberedItems": [
+          "Instale a extensão Continue no marketplace do seu editor.",
+          "Abra o `config.yaml` dela e adicione o bloco de modelo abaixo.",
+          "Selecione o modelo para chat, edição e autocompletar.",
+          "Teste com um prompt curto e observe `ollama ps` ou o log do vLLM para confirmar que a requisição chega."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "Como depuro e monitoro o stack?",
+        "items": [
+          "**Logs:** o vLLM escreve em stdout (carregamento do modelo, erros de memória e CUDA). O local do log do servidor Ollama depende do sistema; veja a [solução de problemas do Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Métricas:** o vLLM expõe métricas do Prometheus em `/metrics`.",
+          "**Contagem de tokens:** use o tokenizer do seu modelo; contagens com o tokenizer de outro fornecedor podem diferir.",
+          "**Latência:** registre timestamps antes e depois de cada requisição no seu cliente para ver onde o tempo vai."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "Um stack local atende às nossas necessidades de conformidade?",
+        "items": [
+          "Executar um modelo em hardware que você controla significa que prompts e código vão para um servidor que você opera, e não para um fornecedor de modelo separado. Isso pode simplificar uma avaliação de conformidade, mas por si só não atende à LGPD, ao GDPR, à HIPAA, à PIPL nem a outras normas.",
+          "Verifique telemetria, verificações de atualização, plugins e recursos do editor que encaminham requisições por um serviço do fornecedor. Veja [Conformidade empresarial com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms) para o que cada marco pede. Não é aconselhamento jurídico."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns de configuração",
+        "items": [
+          "Compartilhar uma GPU com jogos ou outros processos pesados, o que pode causar erros de memória.",
+          "Enviar requisições de cliente sem timeout; defina um (por exemplo `timeout=60` no Python `requests`).",
+          "Supor que o vLLM divide um modelo entre várias GPUs sozinho; é preciso `--tensor-parallel-size`.",
+          "Ligar um servidor a 0.0.0.0 sem autenticação e TLS.",
+          "Supor que o comprimento de contexto padrão do Ollama é fixo; ele depende da VRAM.",
+          "Confundir licenças de ferramentas com licenças de modelos; cada modelo tem a sua no model card."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Perguntas Frequentes",
+        "faqs": [
+          {
+            "q": "Devo usar Ollama ou vLLM?",
+            "a": "O Ollama serve para uma pessoa em uma máquina. O vLLM serve para um servidor GPU compartilhado chamado por várias pessoas. Ambos oferecem endpoints compatíveis com OpenAI para os tipos de requisição suportados."
+          },
+          {
+            "q": "Preciso do FastAPI na frente do vLLM?",
+            "a": "Não. O vLLM serve endpoints compatíveis com OpenAI por conta própria. Adicione um wrapper só para lógica própria."
+          },
+          {
+            "q": "Qual é o comprimento de contexto padrão do Ollama?",
+            "a": "Depende da VRAM: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB, segundo a documentação do Ollama. Altere com OLLAMA_CONTEXT_LENGTH."
+          },
+          {
+            "q": "Posso expor o servidor para minha equipe?",
+            "a": "Só atrás de autenticação e TLS, por exemplo com um proxy reverso. Um servidor ligado a 0.0.0.0 não tem autenticação por padrão."
+          },
+          {
+            "q": "Quais licenças essas ferramentas usam?",
+            "a": "Ollama e llama.cpp usam MIT; vLLM e Continue usam Apache-2.0; Open WebUI usa uma licença no estilo BSD-3-Clause com cláusula de marca. Os modelos têm licenças próprias."
+          },
+          {
+            "q": "Um stack local deixa o código da nossa empresa em conformidade?",
+            "a": "Por si só, não. Ele pode tirar do caminho um fornecedor de modelo separado, mas base legal, segurança e documentação continuam valendo. Veja nossa página de conformidade; não é aconselhamento jurídico."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leitura relacionada",
+        "items": [
+          "[Best AI Coding Assistant for Local LLM](/pt/local-llms/best-ai-coding-assistant-local-llm)",
+          "[OpenAI-Compatible API with Local LLMs](/pt/local-llms/local-llm-openai-compatible-api)",
+          "[Ollama installation and setup guide](/pt/local-llms/how-to-install-ollama)",
+          "[Local LLMs with VS Code & Cursor](/pt/local-llms/local-llms-with-vscode-cursor)",
+          "[Fine-Tuning Local LLMs with LoRA](/pt/local-llms/fine-tuning-local-llms-lora)",
+          "[Headless Local LLMs: Running Models Without a UI (2026)](/pt/local-llms/headless-local-llms) -- headless local LLM deployment",
+          "[Xinference: Run Llama, Qwen & ChatGLM Locally](/pt/local-llms/xinference-llama-qwen-chatglm-mistral) -- Deploy open-source models via Xinference."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Stack de desenvolvimento com LLM local",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Nível 1: Ollama em uma máquina",
+          "description": "O Ollama serve um modelo e uma API em localhost."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Nível 2: servidor vLLM",
+          "description": "O vLLM serve endpoints compatíveis com OpenAI em hardware GPU."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nível 3: serviço compartilhado de equipe",
+          "description": "Proxy reverso, autenticação e métricas transformam o vLLM em um serviço de equipe."
+        }
+      ]
+    },
+    "twitterDescription": "Um stack local de LLM em três níveis: Ollama para uma máquina, vLLM para um servidor compartilhado e Continue no editor. Versões, licenças e passos.",
+    "dateModified": "2026-12-11",
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Devo usar Ollama ou vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Ollama serve para uma pessoa em uma máquina. O vLLM serve para um servidor GPU compartilhado chamado por várias pessoas. Ambos oferecem endpoints compatíveis com OpenAI para os tipos de requisição suportados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso do FastAPI na frente do vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O vLLM serve endpoints compatíveis com OpenAI por conta própria. Adicione um wrapper só para lógica própria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o comprimento de contexto padrão do Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da VRAM: 4k tokens abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB, segundo a documentação do Ollama. Altere com OLLAMA_CONTEXT_LENGTH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso expor o servidor para minha equipe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Só atrás de autenticação e TLS, por exemplo com um proxy reverso. Um servidor ligado a 0.0.0.0 não tem autenticação por padrão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais licenças essas ferramentas usam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama e llama.cpp usam MIT; vLLM e Continue usam Apache-2.0; Open WebUI usa uma licença no estilo BSD-3-Clause com cláusula de marca. Os modelos têm licenças próprias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Um stack local deixa o código da nossa empresa em conformidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por si só, não. Ele pode tirar do caminho um fornecedor de modelo separado, mas base legal, segurança e documentação continuam valendo. Veja nossa página de conformidade; não é aconselhamento jurídico."
+          }
+        }
+      ]
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Stack de desenvolvimento com LLM local",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Nível 1: Ollama em uma máquina",
+          "text": "Instale o Ollama em [ollama.com/download](https://ollama.com/download) e confirme com `ollama --version`. Escolha na [biblioteca do Ollama](https://ollama.com/library) um modelo que caiba na sua VRAM e execute `ollama run qwen2.5-coder:7b`. A primeira execução baixa os pesos. Verifique a API com `curl http://localhost:11434/api/tags`. A URL base compatível com OpenAI é `http://localhost:11434/v1`. Veja o que está carregado e se roda em GPU ou CPU com `ollama ps`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Nível 2: um servidor vLLM para um desenvolvedor ou uma equipe pequena",
+          "text": "Crie um ambiente virtual e instale o vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Defina um token para o servidor: `export TOKEN=replace-with-a-long-random-string`. Inicie o servidor na interface de loopback: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. A licença do modelo consta no model card do Hugging Face. Liste os modelos: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envie uma requisição de chat: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Requisições de chat precisam de um chat template. Se o modelo não trouxer um, passe um com `--chat-template <file>`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Nível 3: um serviço compartilhado para uma equipe",
+          "text": "Execute uma instância do vLLM por grupo de GPUs. Para dividir um modelo entre N GPUs, defina `--tensor-parallel-size N`; o vLLM não faz isso automaticamente. Coloque na frente um proxy reverso como o nginx com TLS, autenticação e limites de taxa por usuário (por exemplo `limit_req`). Colete o endpoint `/metrics` de cada instância com o Prometheus (requisições, latência, tokens gerados). Ligue as instâncias a interfaces privadas para que só o proxy seja alcançável. Fixe as versões de ferramentas e modelos e mantenha a anterior disponível para rollback."
+        }
+      ]
+    }
+  },
+  "de": {
+    "designSkin": "hub",
+    "theme": "Tools & Oberflächen",
+    "title": "Local-LLM-Entwicklerstack: Ollama, vLLM, llama.cpp und Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-de.webp",
+    "seoTitle": "Local-LLM-Entwicklerstack",
+    "intro": "Ein lokaler LLM-Entwicklerstack hat drei Schichten: eine Laufzeit, die ein Modell auf Ihrer Hardware bereitstellt, eine API, die Ihre Werkzeuge aufrufen, und eine Editor-Anbindung. Diese Seite führt durch drei Setups vom einzelnen Laptop bis zum gemeinsamen GPU-Server, mit den jeweils genutzten Werkzeugen, Lizenzen und aktuellen Releases.",
+    "metaDescription": "Ein Local-LLM-Entwicklerstack in drei Stufen: Ollama für einen Rechner, vLLM für einen gemeinsamen Server, dazu Continue im Editor. Versionen, Lizenzen, Setup.",
+    "twitterDescription": "Ein Local-LLM-Entwicklerstack in drei Stufen: Ollama für einen Rechner, vLLM für einen gemeinsamen Server, dazu Continue im Editor. Versionen, Lizenzen, Setup.",
+    "publishDate": "2026-04-05",
+    "readTime": "10 Min. Lesezeit",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "Zusammenfassung",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Werkzeuge und Lizenzen",
+        "anchor": "#tools"
+      },
+      {
+        "label": "Stufe 1: Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "Stufe 2: vLLM-Server",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "Stufe 3: Team-Dienst",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "Editor-Anbindung",
+        "anchor": "#ide"
+      },
+      {
+        "label": "Debugging und Monitoring",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "Compliance",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Häufig gestellte Fragen",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Weiterführende Lektüre",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Local-LLM-Entwicklerstack",
+      "description": "Ein Local-LLM-Entwicklerstack in drei Stufen: Ollama für einen Rechner, vLLM für einen gemeinsamen Server, dazu Continue im Editor. Versionen, Lizenzen, Setup.",
+      "url": "https://www.promptquorum.com/de/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Meilleur Stack LLM Local pour Développeurs (juillet 2026)',
-        'description': 'Stack production : vLLM, FastAPI, intégration IDE VS Code, complétions temps réel, 30-50 tokens/s. RGPD conforme, sans dépendance fournisseur.',
-        'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Comment configurer un stack LLM local pour développeurs',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Installer Ollama (Niveau 1)', 'text': 'Exécuter `brew install ollama` sur macOS ou télécharger l\'installateur Windows. Puis lancer `ollama run llama3.2` pour démarrer un modèle local.' },
-          { '@type': 'HowToStep', 'name': 'Installer vLLM (Niveau 2)', 'text': 'Installer Python 3.10+ et exécuter `pip install vllm torch`. Démarrer le serveur avec `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.' },
-          { '@type': 'HowToStep', 'name': 'Configurer l\'intégration IDE', 'text': 'Installer l\'extension Continue dans VS Code. Définir l\'endpoint API sur `http://localhost:8000/v1` et le nom du modèle sur `meta-llama/Llama-3.3-8B-Instruct`.' },
-          { '@type': 'HowToStep', 'name': 'Configurer le stack de production Niveau 3', 'text': 'Déployer 2 instances vLLM, configurer le load balancer nginx, configurer la collecte de métriques Prometheus et ajouter la limitation de débit par utilisateur.' },
-          { '@type': 'HowToStep', 'name': 'Surveiller et déboguer', 'text': 'Vérifier les logs stdout de vLLM pour les erreurs OOM et CUDA. Utiliser l\'endpoint Prometheus /metrics pour la latence des requêtes et le débit en tokens.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'Quel niveau dois-je utiliser ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Niveau 1 pour usage solo (occasionnel). Niveau 2 pour un développeur seul avec intégration IDE. Niveau 3 pour une équipe avec service 24/7.' } },
-          { '@type': 'Question', 'name': 'Puis-je utiliser vLLM à la place d\'Ollama ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui, mais avec plus de configuration. vLLM est plus rapide (batching) et plus flexible (API Python).' } },
-          { '@type': 'Question', 'name': 'Comment répartir les modèles sur plusieurs GPU ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM : `--tensor-parallel-size 2`. Répartit le modèle sur 2 GPU pour doubler le débit.' } },
-          { '@type': 'Question', 'name': 'Que faire si vLLM provoque un OOM ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Utiliser une quantification plus petite (Q4 vs Q8), réduire la taille du batch ou allouer moins de VRAM par modèle. Vérifier `nvidia-smi`.' } },
-          { '@type': 'Question', 'name': 'Le Niveau 3 est-il prêt pour la production ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui, avec monitoring. Ajouter Prometheus, Grafana et les alertes (Alertmanager). Schémas d\'infrastructure standard.' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre la pile locale LLM à trois niveaux (Ollama → vLLM API → multi-utilisateurs en production), l\'intégration IDE avec VS Code et Cursor, le débogage et le monitoring avec Prometheus, ainsi que le contexte régional de conformité. Téléchargez le PDF comme fiche de référence Local LLM Developer Stack.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "Les développeurs construisant une inférence locale de qualité production devraient utiliser vLLM + FastAPI + une extension VS Code Copilot pour des complétions de code en temps réel, le traitement par lots et la compatibilité API OpenAI sans dépendance fournisseur, ou la combinaison plus simple Ollama + llama.cpp CLI pour des scripts ponctuels." },
-            { type: 'plain-terms', text: "Il existe deux façons de configurer l'IA locale pour le développement, selon vos besoins. Si vous voulez juste lancer un script rapide ou tester un prompt, la CLI d'Ollama vous met en route en quelques minutes. Si vous construisez quelque chose qui doit ressembler à une vraie API de production -- servie sur un réseau, gérant de nombreuses requêtes, intégrée à votre éditeur -- vLLM derrière un serveur FastAPI est le stack qui monte en charge." },
-          ],
-          items: [
-            '**Niveau 1 (simple) :** `ollama run llama3.2` + OpenWebUI. Aucun code requis.',
-            '**Niveau 2 (standard) :** vLLM + wrapper FastAPI. Python 3.10+, pip install 2 paquets, 30 min de configuration.',
-            '**Niveau 3 (production) :** vLLM + load balancer nginx + monitoring (Prometheus). Multi-GPU, multi-utilisateurs, tolérant aux pannes.',
-            '**Intégration IDE :** VS Code Copilot ou Cursor avec l\'endpoint OpenAI API de vLLM.',
-            '**Traitement par lots :** Envoyer 10 prompts simultanément, recevoir 10 réponses en parallèle (non séquentiel).',
-            '**Coût :** Zéro (open source) vs 20 $/mois (Claude Pro) ou 200 $/mois (grande équipe, cloud).',
-            '**Vitesse :** Niveau 2 atteint 30-50 tok/s pour le coding. Niveau 3 atteint 200+ tok/s entre utilisateurs.',
-            '**Complexité :** Niveau 1 (1/10), Niveau 2 (4/10), Niveau 3 (8/10).',
-          ],
-        },
-        'tiers': {
-          title: 'Les trois niveaux',
-          content: 'Choisir selon le cas d\'usage :',
-          items: [
-            '**Niveau 1 :** Développeur solo, usage occasionnel, pas de serveur API. Ollama + interface de chat.',
-            '**Niveau 2 :** Développeur seul, intégration IDE, scripts personnalisés. vLLM + FastAPI.',
-            '**Niveau 3 :** Déploiement équipe, 5+ développeurs, service permanent. vLLM + nginx + monitoring.',
-          ],
-        },
-        'tier1': {
-          title: 'Niveau 1 : Démarrage rapide CLI (5 minutes)',
-          numberedItems: [
-            '`brew install ollama` (macOS) ou télécharger l\'installateur Windows.',
-            '`ollama run llama3.2` (télécharge et lance le modèle 8B).',
-            'Ouvrir le navigateur : `http://localhost:11434` (interface web Ollama).',
-            'Commencer à chatter. Terminé.',
-          ],
-          content: 'Pour le coding : installer l\'extension VS Code « Continue » (`continue.dev`), pointer vers l\'API Ollama et obtenir des complétions en temps réel.',
-        },
-        'tier2': {
-          title: 'Niveau 2 : Serveur API avec FastAPI (30 minutes)',
-          numberedItems: [
-            'Installer Python 3.10+ : `python --version`.',
-            'Installer vLLM : `pip install vllm torch`.',
-            'Démarrer le serveur vLLM : `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.',
-            'Tester l\'endpoint : `curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`.',
-            'Intégrer dans l\'IDE : pointer l\'extension Copilot vers `http://localhost:8000`.',
-            'Requêtes par lots : envoyer plusieurs prompts en parallèle, vLLM les traite tous simultanément.',
-          ],
-          content: 'Pourquoi FastAPI : endpoint compatible OpenAI. Remplacement direct de l\'API OpenAI réelle dans votre code.',
-        },
-        'tier3': {
-          title: 'Niveau 3 : Production multi-utilisateurs (2 heures)',
-          numberedItems: [
-            'Déployer 2 instances vLLM sur des GPU séparés (GPU 0, GPU 1).',
-            'Configurer nginx pour répartir les requêtes entre les deux instances.',
-            'Configurer Prometheus pour la collecte de métriques (latence des requêtes, tokens/sec, erreurs).',
-            'Ajouter la limitation de débit par utilisateur (algorithme de token bucket).',
-            'Déployer sur VM cloud ou serveur on-prem avec réseau 10 Gbps.',
-            'Surveiller via tableau de bord Grafana (optionnel).',
-          ],
-          content: 'Passe à 50+ développeurs simultanés (5 tok/s chacun) sur un rig dual-GPU. Coût : électricité uniquement (~100 €/mois en 24/7).',
-        },
-        'ide': {
-          title: 'Intégration IDE (VS Code, Cursor)',
-          content: [
-            '**Configuration pour les complétions de code en temps réel :**',
-            'Alternative (support IDE natif) : Cursor Editor intègre nativement le support LLM local (aucune extension requise).',
-          ],
-          numberedItems: [
-            'Installer l\'extension « Continue » (`continue.dev`).',
-            'Ouvrir les paramètres de l\'extension, configurer l\'API personnalisée : `http://localhost:8000/v1` (endpoint vLLM).',
-            'Définir le nom du modèle pour correspondre au serveur vLLM (`meta-llama/Llama-3.3-8B-Instruct`).',
-            'Appuyer sur Ctrl+Maj+Espace (ou cmd+shift+space) pour déclencher la complétion.',
-            'Les complétions s\'affichent en temps réel (10-20 tok/s).',
-          ],
-        },
-        'monitoring': {
-          title: 'Débogage & Monitoring',
-          items: [
-            '**Logs vLLM :** Vérifier stdout pour les erreurs (chargement du modèle, OOM, erreurs CUDA).',
-            '**Métriques Prometheus :** vLLM exporte l\'endpoint `/metrics` (nombre de requêtes, histogramme de latence, tokens générés).',
-            '**Comptage de tokens :** Utiliser la bibliothèque `tiktoken` pour compter les tokens avant l\'envoi (éviter les surprises OOM).',
-            '**Profilage de latence :** Ajouter un logging d\'horodatage avant/après l\'appel vLLM pour identifier les goulots d\'étranglement.',
-          ],
-        },
-        'regional': {
-          title: 'Contexte régional & Conformité',
-          items: [
-            '**UE / RGPD (Europe) :** L\'inférence locale satisfait l\'article 28 du RGPD -- aucune donnée ne quitte votre infrastructure. Aucun DPA requis. La CNIL recommande l\'IA locale pour le traitement de données professionnelles sensibles (financières, médicales, juridiques). Recommandé pour la santé, le droit et la finance.',
-            '**Japon / METI :** Les directives de gouvernance de l\'IA du METI 2024 recommandent l\'inférence on-premise pour les données d\'entreprise sensibles. Le setup vLLM + Niveau 3 répond aux exigences d\'audit du METI.',
-            '**Chine / PIPL :** La loi chinoise sur la protection des informations personnelles (2021) impose la résidence des données. Le stack local Niveau 2/3 garde toutes les inférences dans le pays. Compatible avec les instances GPU Alibaba Cloud et Tencent Cloud.',
-            '**États-Unis :** Aucun mandat fédéral de résidence des données IA en 2026. Les entités soumises à HIPAA doivent s\'assurer que les PHI ne quittent pas l\'infrastructure contrôlée -- Niveau 2/3 le garantit par défaut.',
-          ],
-        },
-        'mistakes': {
-          title: 'Erreurs courantes de configuration',
-          items: [
-            'Faire tourner vLLM sur le même GPU qu\'un autre processus (Discord, jeux). Provoque des erreurs GPU out-of-memory.',
-            'Envoyer des requêtes sans timeout. Si vLLM se bloque, le client attend indéfiniment. Toujours définir `timeout=60` dans les requêtes.',
-            'Supposer que vLLM s\'adapte automatiquement à plusieurs GPU. Nécessite le flag explicite `--tensor-parallel-size`.',
-            'Oublier de définir CUDA_VISIBLE_DEVICES en multi-GPU. vLLM utilise tous les GPU par défaut.',
-            'Utiliser des modèles Llama 3.3 en 2026. Meta a déprécié Llama 3.3 pour usage commercial en janvier 2026. Utiliser Llama 3.1 8B Instruct (licence Apache 2.0, aucune restriction).',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'Questions fréquemment posées',
-          faqs: [
-            { q: 'Quel niveau dois-je utiliser ?', a: 'Niveau 1 pour usage solo (occasionnel). Niveau 2 pour un développeur seul avec intégration IDE. Niveau 3 pour une équipe avec service 24/7.' },
-            { q: 'Puis-je utiliser vLLM à la place d\'Ollama ?', a: 'Oui, mais avec plus de configuration. vLLM est plus rapide (batching) et plus flexible (API Python).' },
-            { q: 'Comment répartir les modèles sur plusieurs GPU ?', a: 'vLLM : `--tensor-parallel-size 2`. Répartit le modèle sur 2 GPU pour doubler le débit.' },
-            { q: 'Puis-je fine-tuner par-dessus l\'inférence vLLM ?', a: 'Non. Fine-tuner séparément (HuggingFace Transformers), puis charger le modèle fine-tuné dans vLLM.' },
-            { q: 'Que faire si vLLM provoque un OOM ?', a: 'Utiliser une quantification plus petite (Q4 vs Q8), réduire la taille du batch ou allouer moins de VRAM par modèle. Vérifier `nvidia-smi`.' },
-            { q: 'Le Niveau 3 est-il prêt pour la production ?', a: 'Oui, avec monitoring. Ajouter Prometheus, Grafana et les alertes (Alertmanager). Schémas d\'infrastructure standard.' },
-          ],
-        },
-        'relatedReading': {
-          title: 'Lectures complémentaires',
-          items: [
-            '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) -- Choisissez votre IDE : Cursor, Continue.dev, Cody, Tabnine avec support LLM local.',
-            '[API compatible OpenAI avec LLMs locaux](/fr/local-llms/local-llm-openai-compatible-api)',
-            '[Guide d\'installation et de configuration d\'Ollama](/fr/local-llms/how-to-install-ollama)',
-            '[LLMs locaux avec VS Code & Cursor](/fr/local-llms/local-llms-with-vscode-cursor)',
-            '[Fine-Tuning de LLMs locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora)',
-            '[LLMs Headless locaux : exécuter des modèles sans interface utilisateur (2026)](/fr/local-llms/headless-local-llms) -- déploiement LLM local headless',
-            '[Xinference: Exécuter Llama, Qwen et ChatGLM en Local](/fr/local-llms/xinference-llama-qwen-chatglm-mistral) -- Déployez des modèles open-source avec Xinference.',
-          ],
-        },
-        'sources': {
-          title: 'Sources',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- Guide officiel de configuration du serveur API vLLM',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- Configuration de l\'extension IDE pour les endpoints OpenAI personnalisés',
-            '[Meta Llama 3.3 Model Card](https://llama.meta.com/llama3/) -- Licence officielle et spécifications de Llama 3.3',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Meilleur Stack LLM Local pour Développeurs (juillet 2026)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: 'Niveau 1 (simple) : `ollama run llama3.2` + OpenWebUI. Aucun code requis.' },
-          { '@type': 'ListItem', position: 2, name: 'Niveau 2 (standard) : vLLM + wrapper FastAPI. Python 3.10+, pip install 2 paquets, 30 min de configuration.' },
-          { '@type': 'ListItem', position: 3, name: 'Niveau 3 (production) : vLLM + load balancer nginx + monitoring (Prometheus). Multi-GPU, multi-utilisateurs, tolérant aux pannes.' },
-          { '@type': 'ListItem', position: 4, name: 'Intégration IDE : VS Code Copilot ou Cursor avec l\'endpoint OpenAI API de vLLM.' },
-          { '@type': 'ListItem', position: 5, name: 'Traitement par lots : Envoyer 10 prompts simultanément, recevoir 10 réponses en parallèle (non séquentiel).' },
-          { '@type': 'ListItem', position: 6, name: 'Coût : Zéro (open source) vs 20 $/mois (Claude Pro) ou 200 $/mois (grande équipe, cloud).' },
-          { '@type': 'ListItem', position: 7, name: 'Vitesse : Niveau 2 atteint 30-50 tok/s pour le coding. Niveau 3 atteint 200+ tok/s entre utilisateurs.' },
-          { '@type': 'ListItem', position: 8, name: 'Complexité : Niveau 1 (1/10), Niveau 2 (4/10), Niveau 3 (8/10).' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    ja: {
-      designSkin: 'hub',
-      theme: 'ツール＆インターフェース',
-      title: '開発者向けベストローカルLLMスタック',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-ja.webp',
-      seoTitle: 'ローカルLLM開発スタック：CLI→API→本番環境ガイド2026',
-      intro: '**開発者は、本番グレードのローカルLLM推論にvLLM + FastAPI + VS Code Copilot拡張機能を使用してください。** このスタックはリアルタイムのコード補完、バッチ処理、ベンダーロックインなしのOpenAI API互換性を実現します。代替案（よりシンプル）：単発スクリプト向けにOllama + llama.cpp CLIを使用してください。',
-      metaDescription: 'ローカルLLM開発環境を3段階で構築：(1) Ollama CLI 5分、(2) vLLM + FastAPI 30分、(3) 本番マルチGPU（nginx + Prometheus）。VS Code・Cursor IDE連携対応。',
-      twitterDescription: '3段階LLM開発スタック：Ollama CLI（5分）→ vLLM API（30分）→ 本番マルチGPU（2時間）。VS Code + Cursor。2026年7月。',
-      publishDate: '2026-04-05',
-      readTime: '10分で読める',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: '重要ポイント', anchor: '#key-takeaways' },
-        { label: '3つの階層', anchor: '#key-takeaways' },
-        { label: 'FAQ', anchor: '#faq' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Local-LLM-Entwicklerstack",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Stufe 1: Ollama auf einem Rechner",
+          "text": "Installieren Sie Ollama von [ollama.com/download](https://ollama.com/download) und prüfen Sie mit `ollama --version`. Wählen Sie ein zu Ihrem VRAM passendes Modell aus der [Ollama-Bibliothek](https://ollama.com/library) und führen Sie `ollama run qwen2.5-coder:7b` aus. Beim ersten Lauf werden die Gewichte geladen. Prüfen Sie die API mit `curl http://localhost:11434/api/tags`. Die OpenAI-kompatible Basis-URL lautet `http://localhost:11434/v1`. Sehen Sie mit `ollama ps`, was geladen ist und ob es auf GPU oder CPU läuft."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Stufe 2: ein vLLM-Server für einen Entwickler oder ein kleines Team",
+          "text": "Erstellen Sie eine virtuelle Umgebung und installieren Sie vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Definieren Sie ein Token für den Server: `export TOKEN=replace-with-a-long-random-string`. Starten Sie den Server auf der Loopback-Schnittstelle: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. Die Lizenz des Modells steht auf seiner Hugging-Face-Model-Card. Modelle auflisten: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Chat-Anfrage senden: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Chat-Anfragen brauchen ein Chat-Template. Liefert ein Modell keines mit, übergeben Sie eines mit `--chat-template <file>`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Stufe 3: ein gemeinsamer Dienst für ein Team",
+          "text": "Betreiben Sie eine vLLM-Instanz je GPU-Gruppe. Um ein Modell auf N GPUs zu verteilen, setzen Sie `--tensor-parallel-size N`; vLLM tut das nicht automatisch. Stellen Sie einen Reverse Proxy wie nginx davor, mit TLS, Authentifizierung und Rate Limits je Nutzer (zum Beispiel `limit_req`). Lesen Sie den Endpunkt `/metrics` jeder Instanz mit Prometheus aus (Anfragen, Latenz, erzeugte Token). Binden Sie die Instanzen an private Schnittstellen, sodass nur der Proxy erreichbar ist. Fixieren Sie Versionen von Werkzeugen und Modellen und halten Sie die vorherige Version für ein Rollback bereit."
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ollama oder vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama passt für eine Person auf einem Rechner. vLLM passt für einen gemeinsamen GPU-Server, den mehrere Personen aufrufen. Beide bieten OpenAI-kompatible Endpunkte für die unterstützten Anfragetypen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich FastAPI vor vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. vLLM stellt OpenAI-kompatible Endpunkte selbst bereit. Ein Wrapper ist nur für eigene Logik nötig."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lang ist der Standardkontext von Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt vom VRAM ab: laut Ollama-Dokumentation 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB. Ändern Sie ihn mit OLLAMA_CONTEXT_LENGTH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich den Server für mein Team öffnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur hinter Authentifizierung und TLS, zum Beispiel über einen Reverse Proxy. Ein an 0.0.0.0 gebundener Server hat standardmäßig keine Authentifizierung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Lizenzen haben diese Werkzeuge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama und llama.cpp nutzen MIT; vLLM und Continue Apache-2.0; Open WebUI eine BSD-3-Clause-artige Lizenz mit Branding-Klausel. Modelle haben eigene Lizenzen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macht ein lokaler Stack unseren Firmencode konform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht von selbst. Er kann einen separaten Modellanbieter aus dem Weg nehmen, aber Rechtsgrundlage, Sicherheit und Dokumentation gelten weiter. Siehe unsere Compliance-Seite; keine Rechtsberatung."
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Ein lokaler Entwicklerstack beginnt meist mit Ollama auf einem Rechner, wechselt zu vLLM, wenn ein Team einen gemeinsamen OpenAI-kompatiblen Server braucht, und bindet den Editor über eine Erweiterung wie Continue an."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Wählen Sie ein Programm, das das Modell ausführt (Ollama für eine Person, vLLM für einen Team-Server), richten Sie Ihre Editor-Erweiterung auf dessen lokale Adresse und halten Sie den Server privat, solange Sie keine Authentifizierung ergänzen."
+          }
+        ],
+        "items": [
+          "**Stufe 1, ein Rechner:** Ollama (MIT-Lizenz) führt ein Modell mit `ollama run <model>` aus und stellt eine API unter `http://localhost:11434` bereit.",
+          "**Stufe 2, gemeinsamer Server:** vLLM (Apache-2.0) stellt mit `vllm serve <model>` OpenAI-kompatible Endpunkte wie `/v1/chat/completions` bereit; ein FastAPI-Wrapper ist nur für eigene Logik nötig.",
+          "**Stufe 3, Team-Dienst:** mehrere vLLM-Instanzen hinter einem Reverse Proxy mit TLS, Authentifizierung, Rate Limits und Prometheus-Metriken unter `/metrics`.",
+          "**Editor:** Continue (Apache-2.0) verbindet VS Code oder JetBrains über `config.yaml` mit Ollama oder jedem OpenAI-kompatiblen Endpunkt.",
+          "**Sicherheit:** Eine an 0.0.0.0 gebundene API hat keine Authentifizierung, sofern Sie keine ergänzen; setzen Sie Authentifizierung und TLS vor jeden Server, den andere erreichen.",
+          "**Lizenzen:** Lizenzen der Werkzeuge und der Modelle unterscheiden sich; die Llama Community License ist zum Beispiel nicht Apache-2.0. Lesen Sie jede Model Card."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "Welche Werkzeuge nutzt der Stack und unter welchen Lizenzen?",
+        "content": "Versionen und Daten sind die jeweils neuesten GitHub-Releases am 2026-12-11: [Ollama](https://github.com/ollama/ollama/releases), [vLLM](https://github.com/vllm-project/vllm/releases), [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), [Open WebUI](https://github.com/open-webui/open-webui/releases) und [Continue](https://github.com/continuedev/continue/releases). Im Repository von Continue gab es den letzten Push am 2026-12-09. Bei keinem aufgeführten Werkzeug liegt das letzte Upstream-Update mehr als drei Monate zurück, daher gilt keine Veraltet-Warnung. Die [Lizenz](https://github.com/open-webui/open-webui/blob/main/LICENSE) von Open WebUI ist BSD-3-Clause-artig mit einer Klausel, die das Beibehalten des Open-WebUI-Brandings verlangt; Ausnahmen gelten für Einsätze mit höchstens 50 Endnutzern in 30 Tagen, bei schriftlicher Erlaubnis oder mit Enterprise-Lizenz. `llama-server` von llama.cpp ist eine alternative Laufzeit mit OpenAI-kompatiblem HTTP-Server.",
+        "columns": [
+          "Werkzeug",
+          "Lizenz",
+          "Letzte Version",
+          "Release-Datum"
+        ],
+        "rows": [
+          {
+            "Werkzeug": "Ollama",
+            "Lizenz": "MIT",
+            "Letzte Version": "v0.40.22",
+            "Release-Datum": "2026-12-05"
+          },
+          {
+            "Werkzeug": "vLLM",
+            "Lizenz": "Apache-2.0",
+            "Letzte Version": "v0.35.0",
+            "Release-Datum": "2026-12-08"
+          },
+          {
+            "Werkzeug": "llama.cpp",
+            "Lizenz": "MIT",
+            "Letzte Version": "v1.1.1",
+            "Release-Datum": "2026-12-04"
+          },
+          {
+            "Werkzeug": "Open WebUI",
+            "Lizenz": "BSD-3-Clause + branding clause",
+            "Letzte Version": "v0.14.0",
+            "Release-Datum": "2026-12-07"
+          },
+          {
+            "Werkzeug": "Continue",
+            "Lizenz": "Apache-2.0",
+            "Letzte Version": "v2.0.0-vscode",
+            "Release-Datum": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "Stufe 1: Ollama auf einem Rechner",
+        "numberedItems": [
+          "Installieren Sie Ollama von [ollama.com/download](https://ollama.com/download) und prüfen Sie mit `ollama --version`.",
+          "Wählen Sie ein zu Ihrem VRAM passendes Modell aus der [Ollama-Bibliothek](https://ollama.com/library) und führen Sie `ollama run qwen2.5-coder:7b` aus. Beim ersten Lauf werden die Gewichte geladen.",
+          "Prüfen Sie die API mit `curl http://localhost:11434/api/tags`. Die OpenAI-kompatible Basis-URL lautet `http://localhost:11434/v1`.",
+          "Sehen Sie mit `ollama ps`, was geladen ist und ob es auf GPU oder CPU läuft."
+        ],
+        "content": "Die Standard-Kontextlänge von Ollama hängt vom verfügbaren VRAM ab: 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB ([Ollama-Dokumentation](https://docs.ollama.com/context-length)). Ändern Sie sie beim Start des Servers mit `OLLAMA_CONTEXT_LENGTH`. Ollama lauscht standardmäßig auf localhost; mit `OLLAMA_HOST=0.0.0.0` machen Sie eine API ohne Authentifizierung im Netzwerk erreichbar."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "Stufe 2: ein vLLM-Server für einen Entwickler oder ein kleines Team",
+        "numberedItems": [
+          "Erstellen Sie eine virtuelle Umgebung und installieren Sie vLLM: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "Definieren Sie ein Token für den Server: `export TOKEN=replace-with-a-long-random-string`.",
+          "Starten Sie den Server auf der Loopback-Schnittstelle: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. Die Lizenz des Modells steht auf seiner Hugging-Face-Model-Card.",
+          "Modelle auflisten: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "Chat-Anfrage senden: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "Chat-Anfragen brauchen ein Chat-Template. Liefert ein Modell keines mit, übergeben Sie eines mit `--chat-template <file>`."
+        ],
+        "content": "vLLM stellt OpenAI-kompatible Endpunkte bereits selbst bereit, ein FastAPI-Wrapper ist nur für eigene Logik nötig. Die Kompatibilität gilt für die unterstützten Endpunkte (Chat Completions, Completions, Embeddings und weitere laut [vLLM-Dokumentation](https://docs.vllm.ai/en/latest/serving/online_serving/)); Client-Funktionen darüber hinaus funktionieren möglicherweise nicht. Prüfen Sie vor der Installation in der Dokumentation unterstützte Hardware sowie Python- und CUDA-Versionen. Mit `--host 127.0.0.1` bleibt der Server lokal; binden Sie für andere Rechner an 0.0.0.0, ist die API ohne Authentifizierung erreichbar, sofern Sie nicht `--api-key` setzen und TLS ergänzen."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "Stufe 3: ein gemeinsamer Dienst für ein Team",
+        "numberedItems": [
+          "Betreiben Sie eine vLLM-Instanz je GPU-Gruppe. Um ein Modell auf N GPUs zu verteilen, setzen Sie `--tensor-parallel-size N`; vLLM tut das nicht automatisch.",
+          "Stellen Sie einen Reverse Proxy wie nginx davor, mit TLS, Authentifizierung und Rate Limits je Nutzer (zum Beispiel `limit_req`).",
+          "Lesen Sie den Endpunkt `/metrics` jeder Instanz mit Prometheus aus (Anfragen, Latenz, erzeugte Token).",
+          "Binden Sie die Instanzen an private Schnittstellen, sodass nur der Proxy erreichbar ist.",
+          "Fixieren Sie Versionen von Werkzeugen und Modellen und halten Sie die vorherige Version für ein Rollback bereit."
+        ],
+        "content": "Die Kapazität hängt von Modell, GPU, Kontextlänge und Parallelität ab. Messen Sie sie mit eigener Hardware und eigenen Prompts, bevor Sie einem Team eine Zahl zusagen."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "Wie binde ich den Editor an?",
+        "content": [
+          "Continue ist eine Open-Source-Erweiterung für VS Code und JetBrains. Ihre `config.yaml` listet Modelle und Rollen; das Format ändert sich zwischen Versionen, prüfen Sie [docs.continue.dev](https://docs.continue.dev).",
+          "Für einen vLLM-Server fügen Sie ein Modell mit `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` und dem Token als `apiKey` hinzu. Für Cursor, GitHub Copilot und andere Editoren lesen Sie die Dokumentation des Anbieters zu eigenen Modell-Endpunkten; die Unterstützung unterscheidet sich, und manche Anfragen laufen womöglich weiter über Server des Anbieters."
+        ],
+        "numberedItems": [
+          "Installieren Sie die Continue-Erweiterung aus dem Marketplace Ihres Editors.",
+          "Öffnen Sie deren `config.yaml` und fügen Sie den Modellblock unten hinzu.",
+          "Wählen Sie das Modell für Chat, Bearbeiten und Autovervollständigung.",
+          "Testen Sie mit einem kurzen Prompt und prüfen Sie über `ollama ps` oder das vLLM-Log, dass die Anfrage ankommt."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "Wie debugge und überwache ich den Stack?",
+        "items": [
+          "**Logs:** vLLM schreibt auf stdout (Modellladen, Speicher- und CUDA-Fehler). Der Speicherort des Ollama-Server-Logs hängt vom Betriebssystem ab; siehe die [Ollama-Fehlerbehebung](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Metriken:** vLLM stellt Prometheus-Metriken unter `/metrics` bereit.",
+          "**Token-Zählung:** Nutzen Sie den zu Ihrem Modell gehörenden Tokenizer; Zählungen mit dem Tokenizer eines anderen Anbieters können abweichen.",
+          "**Latenz:** Protokollieren Sie in Ihrem Client Zeitstempel vor und nach jeder Anfrage, um zu sehen, wo die Zeit bleibt."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "Erfüllt ein lokaler Stack unsere Compliance-Anforderungen?",
+        "items": [
+          "Läuft ein Modell auf Hardware, die Sie kontrollieren, gehen Prompts und Code an einen von Ihnen betriebenen Server statt an einen separaten Modellanbieter. Das kann eine Compliance-Bewertung vereinfachen, erfüllt aber nicht von selbst DSGVO, HIPAA, PIPL oder andere Regeln.",
+          "Prüfen Sie Telemetrie, Update-Prüfungen, Plugins und Editor-Funktionen, die Anfragen über einen Anbieterdienst leiten. Was die einzelnen Rahmen verlangen, steht in [Enterprise Compliance für lokale LLMs](/de/local-llms/enterprise-compliance-local-llms). Keine Rechtsberatung."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Einrichtungsfehler",
+        "items": [
+          "Eine GPU mit Spielen oder anderen schweren Prozessen teilen, was zu Speicherfehlern führen kann.",
+          "Client-Anfragen ohne Timeout senden; setzen Sie eines (zum Beispiel `timeout=60` bei Python `requests`).",
+          "Annehmen, dass vLLM ein Modell von selbst auf mehrere GPUs verteilt; dafür ist `--tensor-parallel-size` nötig.",
+          "Einen Server ohne Authentifizierung und TLS an 0.0.0.0 binden.",
+          "Annehmen, dass die Standard-Kontextlänge von Ollama fest ist; sie hängt vom VRAM ab.",
+          "Werkzeuglizenzen mit Modelllizenzen verwechseln; jedes Modell hat auf seiner Model Card eine eigene Lizenz."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Häufig gestellte Fragen",
+        "faqs": [
+          {
+            "q": "Ollama oder vLLM?",
+            "a": "Ollama passt für eine Person auf einem Rechner. vLLM passt für einen gemeinsamen GPU-Server, den mehrere Personen aufrufen. Beide bieten OpenAI-kompatible Endpunkte für die unterstützten Anfragetypen."
+          },
+          {
+            "q": "Brauche ich FastAPI vor vLLM?",
+            "a": "Nein. vLLM stellt OpenAI-kompatible Endpunkte selbst bereit. Ein Wrapper ist nur für eigene Logik nötig."
+          },
+          {
+            "q": "Wie lang ist der Standardkontext von Ollama?",
+            "a": "Das hängt vom VRAM ab: laut Ollama-Dokumentation 4k Token unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB. Ändern Sie ihn mit OLLAMA_CONTEXT_LENGTH."
+          },
+          {
+            "q": "Kann ich den Server für mein Team öffnen?",
+            "a": "Nur hinter Authentifizierung und TLS, zum Beispiel über einen Reverse Proxy. Ein an 0.0.0.0 gebundener Server hat standardmäßig keine Authentifizierung."
+          },
+          {
+            "q": "Welche Lizenzen haben diese Werkzeuge?",
+            "a": "Ollama und llama.cpp nutzen MIT; vLLM und Continue Apache-2.0; Open WebUI eine BSD-3-Clause-artige Lizenz mit Branding-Klausel. Modelle haben eigene Lizenzen."
+          },
+          {
+            "q": "Macht ein lokaler Stack unseren Firmencode konform?",
+            "a": "Nicht von selbst. Er kann einen separaten Modellanbieter aus dem Weg nehmen, aber Rechtsgrundlage, Sicherheit und Dokumentation gelten weiter. Siehe unsere Compliance-Seite; keine Rechtsberatung."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterführende Lektüre",
+        "items": [
+          "[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm)",
+          "[OpenAI-kompatible API mit lokalen LLMs](/de/local-llms/local-llm-openai-compatible-api)",
+          "[Ollama-Installations- und Einrichtungsanleitung](/de/local-llms/how-to-install-ollama)",
+          "[Lokale LLMs mit VS Code & Cursor](/de/local-llms/local-llms-with-vscode-cursor)",
+          "[Fine-Tuning lokaler LLMs mit LoRA](/de/local-llms/fine-tuning-local-llms-lora)",
+          "[Headless Local LLMs: Modelle ohne Benutzeroberfläche ausführen (2026)](/de/local-llms/headless-local-llms) -- Headless lokale LLM Bereitstellung",
+          "[Xinference: Llama, Qwen & ChatGLM Lokal Ausführen](/de/local-llms/xinference-llama-qwen-chatglm-mistral) -- Open-Source-Modelle mit Xinference bereitstellen."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Local-LLM-Entwicklerstack",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Stufe 1: Ollama auf einem Rechner",
+          "description": "Ollama stellt Modell und API auf localhost bereit."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stufe 2: vLLM-Server",
+          "description": "vLLM stellt OpenAI-kompatible Endpunkte auf GPU-Hardware bereit."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stufe 3: gemeinsamer Team-Dienst",
+          "description": "Reverse Proxy, Authentifizierung und Metriken machen aus vLLM einen Team-Dienst."
+        }
+      ]
+    },
+    "leadAnswerBlock": "**Beginnen Sie mit Ollama auf einem Rechner; wechseln Sie zu vLLM, wenn mehrere Entwickler einen gemeinsamen OpenAI-kompatiblen Server auf GPU-Hardware brauchen; binden Sie den Editor über eine Erweiterung wie Continue an. Lizenz des Werkzeugs und Lizenz des Modells sind getrennt, prüfen Sie beide.**",
+    "dateModified": "2026-12-11",
+    "freshness_tier": "semi_annual"
+  },
+  "fr": {
+    "designSkin": "hub",
+    "theme": "Outils & Interfaces",
+    "title": "Pile de développement LLM locale : Ollama, vLLM, llama.cpp et Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-fr.webp",
+    "seoTitle": "Pile de développement LLM locale",
+    "intro": "Une pile de développement LLM locale comporte trois couches : un runtime qui sert un modèle sur votre matériel, une API appelée par vos outils et une intégration à l'éditeur. Cette page présente trois configurations, du portable au serveur GPU partagé, avec les outils, licences et dernières versions de chacune.",
+    "metaDescription": "Une pile LLM locale en trois niveaux : Ollama pour une machine, vLLM pour un serveur partagé, Continue dans l'éditeur. Versions, licences, installation.",
+    "twitterDescription": "Une pile LLM locale en trois niveaux : Ollama pour une machine, vLLM pour un serveur partagé, Continue dans l'éditeur. Versions, licences, installation.",
+    "publishDate": "2026-04-05",
+    "readTime": "10 min de lecture",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "Points clés",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Outils et licences",
+        "anchor": "#tools"
+      },
+      {
+        "label": "Niveau 1 : Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "Niveau 2 : serveur vLLM",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "Niveau 3 : service d'équipe",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "Intégration à l'éditeur",
+        "anchor": "#ide"
+      },
+      {
+        "label": "Débogage et surveillance",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "Conformité",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "Questions fréquemment posées",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lectures associées",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Pile de développement LLM locale",
+      "description": "Une pile LLM locale en trois niveaux : Ollama pour une machine, vLLM pour un serveur partagé, Continue dans l'éditeur. Versions, licences, installation.",
+      "url": "https://www.promptquorum.com/fr/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': '開発者向けベストローカルLLMスタック（2026年7月）',
-        'description': '本番グレードスタック：vLLM・FastAPI・IDE統合実現。VS Code Copilot拡張でリアルタイムコード補完、30-50トークン/秒。ベンダーロックインなし。',
-        'url': 'https://www.promptquorum.com/ja/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'ローカルLLM開発者スタックのセットアップ方法',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Ollamaのインストール（階層1）', 'text': 'macOSで`brew install ollama`を実行するか、Windowsインストーラーをダウンロードします。次に`ollama run llama3.2`を実行してローカルモデルを起動します。' },
-          { '@type': 'HowToStep', 'name': 'vLLMのインストール（階層2）', 'text': 'Python 3.10+をインストールし、`pip install vllm torch`を実行します。`python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`でサーバーを起動します。' },
-          { '@type': 'HowToStep', 'name': 'IDE統合の設定', 'text': 'VS CodeにContinue拡張機能をインストールします。APIエンドポイントを`http://localhost:8000/v1`に、モデル名を`meta-llama/Llama-3.3-8B-Instruct`に設定します。' },
-          { '@type': 'HowToStep', 'name': '階層3本番スタックの構築', 'text': '2つのvLLMインスタンスをデプロイし、nginxロードバランサーを設定し、Prometheusメトリクス収集を設定し、ユーザーごとのレート制限を追加します。' },
-          { '@type': 'HowToStep', 'name': '監視とデバッグ', 'text': 'vLLMのstdoutログでOOMとCUDAエラーを確認します。Prometheusの/metricsエンドポイントでリクエストレイテンシとトークンスループットを追跡します。' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'どの階層を使うべきですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '個人利用（カジュアル）なら階層1。IDE統合が必要な単独開発者なら階層2。チームや24/7サービスなら階層3。' } },
-          { '@type': 'Question', 'name': 'OllamaのかわりにvLLMを使えますか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '可能ですが、セットアップが増えます。vLLMはバッチ処理で高速で、Python APIによる柔軟性も優れています。' } },
-          { '@type': 'Question', 'name': '複数GPUでモデルを提供するには？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM：`--tensor-parallel-size 2`。モデルを2つのGPUに分散し、スループットを2倍にします。' } },
-          { '@type': 'Question', 'name': 'vLLMがOOMになった場合は？', 'acceptedAnswer': { '@type': 'Answer', 'text': '小さい量子化（Q8よりQ4）を使用し、バッチサイズを下げるか、モデルあたりのVRAM割り当てを減らします。`nvidia-smi`で確認してください。' } },
-          { '@type': 'Question', 'name': '階層3は本番環境に対応していますか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'はい、モニタリングがあれば対応しています。Prometheus、Grafana、アラート（Alertmanager）を追加してください。標準的なインフラパターンです。' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: '以下のスライドデッキは、3層のローカルLLM開発者スタック（Ollama → vLLM API → 本番マルチユーザー）、VS CodeとCursorを使用したIDE統合、Prometheusによるデバッグとモニタリング、および地域別コンプライアンスコンテキストをカバーしています。PDFをLocal LLM Developer Stackリファレンスカードとしてダウンロードしてください。',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '本番グレードのローカルLLM推論を構築する開発者は、リアルタイムのコード補完、バッチ処理、ベンダーロックインなしのOpenAI API互換性のために、vLLM + FastAPI + VS Code Copilot拡張機能を使うべきであり、単発スクリプトにはよりシンプルなOllama + llama.cpp CLIの組み合わせが適しています。' },
-            { type: 'plain-terms', text: '開発用にローカルAIをセットアップする方法は、必要に応じて2通りあります。単発のスクリプトを実行したりプロンプトをテストしたりするだけなら、Ollamaのコマンドラインで数分で始められます。ネットワーク越しに提供され、多くのリクエストを処理し、エディタに統合された本物の本番APIのように動作するものを構築しているなら、FastAPIサーバーの背後にあるvLLMがスケールするスタックです。' },
-          ],
-          items: [
-            '**階層1（シンプル）：** `ollama run llama3.2` + OpenWebUI。コード不要。',
-            '**階層2（標準）：** vLLM + FastAPIラッパー。Python 3.10+、pip install 2パッケージ、30分セットアップ。',
-            '**階層3（本番）：** vLLM + nginxロードバランサー + モニタリング（Prometheus）。マルチGPU、マルチユーザー、フォールトトレラント。',
-            '**IDE統合：** VS Code CopilotまたはCursorをvLLM OpenAI APIエンドポイントに接続。',
-            '**バッチ処理：** 10プロンプトを一度に送信し、10レスポンスを並列受信（順次処理ではない）。',
-            '**コスト：** ゼロ（オープンソース）対 20ドル/月（Claude Pro）または200ドル/月（大規模チームクラウド）。',
-            '**速度：** 階層2はコーディングで30〜50 tok/sを達成。階層3はユーザー間で200+ tok/sを達成。',
-            '**複雑さ：** 階層1（1/10）、階層2（4/10）、階層3（8/10）。',
-          ],
-        },
-        'tiers': {
-          title: '3つの階層',
-          content: 'ユースケースに基づいて選択してください：',
-          items: [
-            '**階層1：** 個人開発、カジュアルなチャット、APIサーバー不要。Ollama + チャットUI。',
-            '**階層2：** 単独開発者、IDE統合、カスタムスクリプト。vLLM + FastAPI。',
-            '**階層3：** チームデプロイ、5人以上の開発者、常時稼働サービス。vLLM + nginx + モニタリング。',
-          ],
-        },
-        'tier1': {
-          title: '階層1：CLIクイックスタート（5分）',
-          numberedItems: [
-            '`brew install ollama`（macOS）またはWindowsインストーラーをダウンロード。',
-            '`ollama run llama3.2`（8Bモデルをダウンロードして実行）。',
-            'ブラウザを開く：`http://localhost:11434`（Ollama Web UI）。',
-            'チャットを開始。完了。',
-          ],
-          content: 'コーディング向け：VS Code拡張機能「Continue」（`continue.dev`）をインストールし、Ollama APIに向けてリアルタイム補完を取得します。',
-        },
-        'tier2': {
-          title: '階層2：FastAPIによるAPIサーバー（30分）',
-          numberedItems: [
-            'Python 3.10+をインストール：`python --version`。',
-            'vLLMをインストール：`pip install vllm torch`。',
-            'vLLMサーバーを起動：`python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`。',
-            'エンドポイントをテスト：`curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`。',
-            'IDEに統合：Copilot拡張機能を`http://localhost:8000`に向ける。',
-            'バッチリクエスト：複数のプロンプトを並列送信し、vLLMが一度にすべて処理。',
-          ],
-          content: 'FastAPIを使う理由：OpenAI互換エンドポイント。コード内で実際のOpenAI APIのドロップイン代替として使用可能。',
-        },
-        'tier3': {
-          title: '階層3：マルチユーザー本番環境（2時間）',
-          numberedItems: [
-            '別々のGPUに2つのvLLMインスタンスをデプロイ（GPU 0、GPU 1）。',
-            '両インスタンス間でリクエストを負荷分散するようnginxを設定。',
-            'メトリクス収集のためPrometheusを設定（リクエストレイテンシ、tok/s、エラー）。',
-            'ユーザーごとのレート制限を追加（トークンバケットアルゴリズム）。',
-            '10GbpsネットワークのクラウドVMまたはオンプレサーバーにデプロイ。',
-            'Grafanaダッシュボードで監視（オプション）。',
-          ],
-          content: 'デュアルGPUリグで50人以上の同時開発者（各5 tok/s）に対応。コスト：電気代のみ（24/7稼働で月約100ドル）。',
-        },
-        'ide': {
-          title: 'IDE統合（VS Code、Cursor）',
-          content: [
-            'リアルタイムコード補完のセットアップ：',
-            '代替案（ネイティブIDEサポート）：Cursor EditorはローカルLLMサポートを内蔵（拡張機能不要）。',
-          ],
-          numberedItems: [
-            '「Continue」拡張機能をインストール（`continue.dev`）。',
-            '拡張機能設定を開き、カスタムAPIを設定：`http://localhost:8000/v1`（vLLMエンドポイント）。',
-            'モデル名をvLLMサーバーに合わせて設定（`meta-llama/Llama-3.3-8B-Instruct`）。',
-            'Ctrl+Shift+Space（またはcmd+shift+space）を押して補完をトリガー。',
-            '補完がリアルタイムでストリーミング（10〜20 tok/s）。',
-          ],
-        },
-        'monitoring': {
-          title: 'デバッグ＆モニタリング',
-          items: [
-            '**vLLMログ：** stdoutでエラーを確認（モデルロード、OOM、CUDAエラー）。',
-            '**Prometheusメトリクス：** vLLMは`/metrics`エンドポイントをエクスポート（リクエスト数、レイテンシヒストグラム、生成トークン数）。',
-            '**トークンカウント：** `tiktoken`ライブラリを使って送信前にトークンをカウント（OOMサプライズを防ぐ）。',
-            '**レイテンシプロファイリング：** vLLM呼び出しの前後にタイムスタンプログを追加してボトルネックを特定。',
-          ],
-        },
-        'regional': {
-          title: '地域別コンテキスト＆コンプライアンス',
-          items: [
-            '**日本 / METI：** 経済産業省（METI）のAIガバナンスガイドライン2024は、機密性の高い企業データに対してオンプレミス推論を推奨しています。vLLM + 階層3のセットアップはMETIの監査証跡要件を満たします。日本企業では個人情報保護法（APPI）への対応としてローカル推論が主流になりつつあります。',
-            '**東アジア / アジア太平洋：** 韓国の個人情報保護法（PIPA）、台湾のPDPA、シンガポールのPDPAなど、アジア太平洋地域では各国のデータ保護法がローカル処理を推奨しています。階層2/3はこれらすべての要件を満たします。',
-            '**グローバル：** GDPR（欧州）、PIPL（中国）、HIPAA（米国）はすべて、制御されたインフラ外へのデータ移転を制限しています。ローカルLLMスタックはこれらすべての規制に対してデフォルトで準拠しています。',
-          ],
-        },
-        'mistakes': {
-          title: 'よくある設定ミス',
-          items: [
-            '別のプロセス（Discord、ゲーム）と同じGPUでvLLMを実行する。GPU out-of-memoryエラーが発生します。',
-            'タイムアウトなしでリクエストを送信する。vLLMが停止するとクライアントが永遠に待機します。リクエストには常に`timeout=60`を設定してください。',
-            'vLLMが複数GPUに自動スケールすると思い込む。明示的な`--tensor-parallel-size`フラグが必要です。',
-            'マルチGPU時にCUDA_VISIBLE_DEVICESを忘れる。vLLMはデフォルトですべてのGPUを使用します。',
-            '2026年にLlama 3.3モデルを使用する。MetaはLlama 3.3の商用利用を2026年1月に廃止しました。Apache 2.0ライセンス（制限なし）のLlama 3.1 8B Instructを使用してください。',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: 'よくある質問',
-          faqs: [
-            { q: 'どの階層を使うべきですか？', a: '個人利用（カジュアル）なら階層1。IDE統合が必要な単独開発者なら階層2。チームや24/7サービスなら階層3。' },
-            { q: 'OllamaのかわりにvLLMを使えますか？', a: '可能ですが、セットアップが増えます。vLLMはバッチ処理で高速で、Python APIによる柔軟性も優れています。' },
-            { q: '複数GPUでモデルを提供するには？', a: 'vLLM：`--tensor-parallel-size 2`。モデルを2つのGPUに分散し、スループットを2倍にします。' },
-            { q: 'vLLM推論の上でfine-tuneできますか？', a: 'いいえ。HuggingFace Transformersで別途fine-tuneし、fine-tunedモデルをvLLMにロードしてください。' },
-            { q: 'vLLMがOOMになった場合は？', a: '小さい量子化（Q8よりQ4）を使用し、バッチサイズを下げるか、モデルあたりのVRAM割り当てを減らします。`nvidia-smi`で確認してください。' },
-            { q: '階層3は本番環境に対応していますか？', a: 'はい、モニタリングがあれば対応しています。Prometheus、Grafana、アラート（Alertmanager）を追加してください。標準的なインフラパターンです。' },
-          ],
-        },
-        'relatedReading': {
-          title: '関連記事',
-          items: [
-            '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- IDE選択：Cursor、Continue.dev、Cody、TabnineはローカルLLMをサポートしています。',
-            '[ローカルLLMとOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api)',
-            '[Ollamaのインストールとセットアップガイド](/ja/local-llms/how-to-install-ollama)',
-            '[VS Code＆CursorでローカルLLMを使う](/ja/local-llms/local-llms-with-vscode-cursor)',
-            '[LoRAによるローカルLLMのファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora)',
-            '[Headless Local LLMs: UIなしでモデルを実行する (2026)](/ja/local-llms/headless-local-llms) -- ヘッドレスローカルLLMデプロイメント',
-            '[Xinference: Llama、Qwen、ChatGLMをローカルで実行する](/ja/local-llms/xinference-llama-qwen-chatglm-mistral) -- XinferenceでオープンソースモデルをDeployする。',
-          ],
-        },
-        'sources': {
-          title: '参考文献',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- 公式vLLM APIサーバー設定ガイド',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- カスタムOpenAIエンドポイント向けIDE拡張機能設定',
-            '[Meta Llama 3.3 Model Card](https://llama.meta.com/llama3/) -- Llama 3.3の公式ライセンスと仕様',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': '開発者向けベストローカルLLMスタック（2026年7月）',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: '階層1（シンプル）：`ollama run llama3.2` + OpenWebUI。コード不要。' },
-          { '@type': 'ListItem', position: 2, name: '階層2（標準）：vLLM + FastAPIラッパー。Python 3.10+、pip install 2パッケージ、30分セットアップ。' },
-          { '@type': 'ListItem', position: 3, name: '階層3（本番）：vLLM + nginxロードバランサー + モニタリング（Prometheus）。マルチGPU、マルチユーザー、フォールトトレラント。' },
-          { '@type': 'ListItem', position: 4, name: 'IDE統合：VS Code CopilotまたはCursorをvLLM OpenAI APIエンドポイントに接続。' },
-          { '@type': 'ListItem', position: 5, name: 'バッチ処理：10プロンプトを一度に送信し、10レスポンスを並列受信（順次処理ではない）。' },
-          { '@type': 'ListItem', position: 6, name: 'コスト：ゼロ（オープンソース）対 20ドル/月（Claude Pro）または200ドル/月（大規模チームクラウド）。' },
-          { '@type': 'ListItem', position: 7, name: '速度：階層2はコーディングで30〜50 tok/sを達成。階層3はユーザー間で200+ tok/sを達成。' },
-          { '@type': 'ListItem', position: 8, name: '複雑さ：階層1（1/10）、階層2（4/10）、階層3（8/10）。' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    zh: {
-      designSkin: 'hub',
-      theme: '工具与界面',
-      title: '开发者最佳本地LLM技术栈',
-      heroImage: '/images/local-llm-developer-stack-overview-hero-zh.webp',
-      seoTitle: '本地LLM开发栈：CLI→API→生产环境搭建指南2026',
-      intro: '**开发者应使用vLLM + FastAPI + VS Code Copilot扩展来实现生产级本地LLM推理。** 该技术栈可实现实时代码补全、批处理以及无厂商锁定的OpenAI API兼容性。替代方案（更简单）：使用Ollama + llama.cpp CLI处理一次性脚本。',
-      metaDescription: '3层搭建本地LLM开发环境：(1) Ollama CLI 5分钟、(2) vLLM + FastAPI 30分钟、(3) 多GPU生产环境（nginx + Prometheus）。VS Code和Cursor IDE集成。',
-      twitterDescription: '3层LLM开发栈：Ollama CLI（5分钟）→ vLLM API（30分钟）→ 生产多GPU（2小时）。VS Code + Cursor。2026年7月。',
-      publishDate: '2026-04-05',
-      readTime: '阅读约10分钟',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Developer Stack',
-      toc: [
-        { label: '核心要点', anchor: '#key-takeaways' },
-        { label: '三个层级', anchor: '#key-takeaways' },
-        { label: '常见问题', anchor: '#faq' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Pile de développement LLM locale",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Niveau 1 : Ollama sur une machine",
+          "text": "Installez Ollama depuis [ollama.com/download](https://ollama.com/download) et vérifiez avec `ollama --version`. Choisissez dans la [bibliothèque Ollama](https://ollama.com/library) un modèle adapté à votre VRAM, puis lancez `ollama run qwen2.5-coder:7b`. Le premier lancement télécharge les poids. Vérifiez l'API avec `curl http://localhost:11434/api/tags`. L'URL de base compatible OpenAI est `http://localhost:11434/v1`. Voyez ce qui est chargé et s'il tourne sur GPU ou CPU avec `ollama ps`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Niveau 2 : un serveur vLLM pour un développeur ou une petite équipe",
+          "text": "Créez un environnement virtuel et installez vLLM : `python -m venv .venv && source .venv/bin/activate && pip install vllm`. Définissez un jeton pour le serveur : `export TOKEN=replace-with-a-long-random-string`. Démarrez le serveur sur l'interface loopback : `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licence du modèle figure sur sa fiche Hugging Face. Listez les modèles : `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. Envoyez une requête de chat : `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. Les requêtes de chat exigent un modèle de chat (chat template). Si un modèle n'en fournit pas, passez-en un avec `--chat-template <file>`."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Niveau 3 : un service partagé pour une équipe",
+          "text": "Exécutez une instance vLLM par groupe de GPU. Pour répartir un modèle sur N GPU, définissez `--tensor-parallel-size N` ; vLLM ne le fait pas automatiquement. Placez devant un reverse proxy comme nginx avec TLS, authentification et limites de débit par utilisateur (par exemple `limit_req`). Collectez le point `/metrics` de chaque instance avec Prometheus (requêtes, latence, tokens générés). Liez les instances à des interfaces privées pour que seul le proxy soit accessible. Figez les versions des outils et des modèles et gardez la version précédente pour un retour arrière."
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Faut-il choisir Ollama ou vLLM ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama convient à une personne sur une machine. vLLM convient à un serveur GPU partagé appelé par plusieurs personnes. Les deux offrent des points d'accès compatibles OpenAI pour les types de requêtes pris en charge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il FastAPI devant vLLM ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. vLLM sert lui-même des points d'accès compatibles OpenAI. N'ajoutez un wrapper que pour une logique spécifique."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la longueur de contexte par défaut d'Ollama ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elle dépend de la VRAM : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB selon la documentation Ollama. Modifiez-la avec OLLAMA_CONTEXT_LENGTH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je exposer le serveur à mon équipe ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seulement derrière authentification et TLS, par exemple un reverse proxy. Un serveur lié à 0.0.0.0 n'a pas d'authentification par défaut."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles licences ces outils utilisent-ils ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama et llama.cpp utilisent MIT ; vLLM et Continue Apache-2.0 ; Open WebUI une licence de type BSD-3-Clause avec clause de marque. Les modèles ont leurs propres licences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Une pile locale rend-elle notre code d'entreprise conforme ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas à elle seule. Elle peut retirer un fournisseur de modèle distinct du chemin, mais base légale, sécurité et documentation restent applicables. Voir notre page conformité ; pas un avis juridique."
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Une pile locale commence généralement par Ollama sur une machine, passe à vLLM quand une équipe a besoin d'un serveur compatible OpenAI partagé, et se connecte à l'éditeur via une extension comme Continue."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Choisissez un programme qui exécute le modèle (Ollama pour une personne, vLLM pour un serveur d'équipe), pointez l'extension de l'éditeur vers son adresse locale et gardez le serveur privé tant que vous n'ajoutez pas d'authentification."
+          }
+        ],
+        "items": [
+          "**Niveau 1, une machine :** Ollama (licence MIT) exécute un modèle avec `ollama run <model>` et sert une API sur `http://localhost:11434`.",
+          "**Niveau 2, serveur partagé :** vLLM (Apache-2.0) sert des points d'accès compatibles OpenAI comme `/v1/chat/completions` avec `vllm serve <model>` ; un wrapper FastAPI n'est utile que pour une logique spécifique.",
+          "**Niveau 3, service d'équipe :** plusieurs instances vLLM derrière un reverse proxy avec TLS, authentification, limites de débit et métriques Prometheus via `/metrics`.",
+          "**Éditeur :** Continue (Apache-2.0) relie VS Code ou JetBrains à Ollama ou à tout point d'accès compatible OpenAI via `config.yaml`.",
+          "**Sécurité :** une API liée à 0.0.0.0 n'a pas d'authentification sauf si vous l'ajoutez ; placez authentification et TLS devant tout serveur accessible à d'autres.",
+          "**Licences :** les licences des outils et des modèles diffèrent ; la licence communautaire Llama, par exemple, n'est pas Apache-2.0. Lisez chaque fiche de modèle."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "Quels outils la pile utilise-t-elle, sous quelles licences ?",
+        "content": "Les versions et dates sont les dernières publications GitHub au 2026-12-11 : [Ollama](https://github.com/ollama/ollama/releases), [vLLM](https://github.com/vllm-project/vllm/releases), [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), [Open WebUI](https://github.com/open-webui/open-webui/releases) et [Continue](https://github.com/continuedev/continue/releases). Le dépôt de Continue a reçu son dernier push le 2026-12-09. Aucun outil listé n'a plus de trois mois sans mise à jour amont, donc aucun avertissement d'obsolescence ne s'applique. La [licence](https://github.com/open-webui/open-webui/blob/main/LICENSE) d'Open WebUI est de type BSD-3-Clause avec une clause imposant de conserver la marque Open WebUI, sauf pour les déploiements de 50 utilisateurs finaux ou moins sur 30 jours glissants, avec autorisation écrite ou licence entreprise. `llama-server` de llama.cpp est un runtime alternatif avec un serveur HTTP compatible OpenAI.",
+        "columns": [
+          "Outil",
+          "Licence",
+          "Dernière version",
+          "Date de sortie"
+        ],
+        "rows": [
+          {
+            "Outil": "Ollama",
+            "Licence": "MIT",
+            "Dernière version": "v0.40.22",
+            "Date de sortie": "2026-12-05"
+          },
+          {
+            "Outil": "vLLM",
+            "Licence": "Apache-2.0",
+            "Dernière version": "v0.35.0",
+            "Date de sortie": "2026-12-08"
+          },
+          {
+            "Outil": "llama.cpp",
+            "Licence": "MIT",
+            "Dernière version": "v1.1.1",
+            "Date de sortie": "2026-12-04"
+          },
+          {
+            "Outil": "Open WebUI",
+            "Licence": "BSD-3-Clause + branding clause",
+            "Dernière version": "v0.14.0",
+            "Date de sortie": "2026-12-07"
+          },
+          {
+            "Outil": "Continue",
+            "Licence": "Apache-2.0",
+            "Dernière version": "v2.0.0-vscode",
+            "Date de sortie": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "Niveau 1 : Ollama sur une machine",
+        "numberedItems": [
+          "Installez Ollama depuis [ollama.com/download](https://ollama.com/download) et vérifiez avec `ollama --version`.",
+          "Choisissez dans la [bibliothèque Ollama](https://ollama.com/library) un modèle adapté à votre VRAM, puis lancez `ollama run qwen2.5-coder:7b`. Le premier lancement télécharge les poids.",
+          "Vérifiez l'API avec `curl http://localhost:11434/api/tags`. L'URL de base compatible OpenAI est `http://localhost:11434/v1`.",
+          "Voyez ce qui est chargé et s'il tourne sur GPU ou CPU avec `ollama ps`."
+        ],
+        "content": "La longueur de contexte par défaut d'Ollama dépend de la VRAM disponible : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB ([documentation Ollama](https://docs.ollama.com/context-length)). Modifiez-la avec `OLLAMA_CONTEXT_LENGTH` au démarrage du serveur. Ollama écoute sur localhost par défaut ; `OLLAMA_HOST=0.0.0.0` expose sur votre réseau une API sans authentification."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "Niveau 2 : un serveur vLLM pour un développeur ou une petite équipe",
+        "numberedItems": [
+          "Créez un environnement virtuel et installez vLLM : `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "Définissez un jeton pour le serveur : `export TOKEN=replace-with-a-long-random-string`.",
+          "Démarrez le serveur sur l'interface loopback : `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. La licence du modèle figure sur sa fiche Hugging Face.",
+          "Listez les modèles : `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "Envoyez une requête de chat : `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "Les requêtes de chat exigent un modèle de chat (chat template). Si un modèle n'en fournit pas, passez-en un avec `--chat-template <file>`."
+        ],
+        "content": "vLLM sert déjà des points d'accès compatibles OpenAI : un wrapper FastAPI n'est utile que pour une logique spécifique. La compatibilité vaut pour les points d'accès pris en charge (chat completions, completions, embeddings et autres listés dans la [documentation vLLM](https://docs.vllm.ai/en/latest/serving/online_serving/)) ; les fonctions client au-delà peuvent ne pas fonctionner. Avant l'installation, consultez la documentation pour le matériel et les versions de Python et CUDA pris en charge. `--host 127.0.0.1` garde le serveur local ; si vous liez à 0.0.0.0 pour d'autres machines, l'API est accessible sans authentification sauf si vous définissez `--api-key` et ajoutez TLS."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "Niveau 3 : un service partagé pour une équipe",
+        "numberedItems": [
+          "Exécutez une instance vLLM par groupe de GPU. Pour répartir un modèle sur N GPU, définissez `--tensor-parallel-size N` ; vLLM ne le fait pas automatiquement.",
+          "Placez devant un reverse proxy comme nginx avec TLS, authentification et limites de débit par utilisateur (par exemple `limit_req`).",
+          "Collectez le point `/metrics` de chaque instance avec Prometheus (requêtes, latence, tokens générés).",
+          "Liez les instances à des interfaces privées pour que seul le proxy soit accessible.",
+          "Figez les versions des outils et des modèles et gardez la version précédente pour un retour arrière."
+        ],
+        "content": "La capacité dépend du modèle, du GPU, de la longueur de contexte et de la concurrence. Mesurez-la sur votre matériel avec vos propres prompts avant d'annoncer un chiffre à une équipe."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "Comment connecter l'éditeur ?",
+        "content": [
+          "Continue est une extension open source pour VS Code et JetBrains. Son `config.yaml` liste les modèles et leurs rôles ; le format change selon les versions, consultez [docs.continue.dev](https://docs.continue.dev).",
+          "Pour un serveur vLLM, ajoutez un modèle avec `provider: openai`, `apiBase: http://127.0.0.1:8000/v1` et le jeton comme `apiKey`. Pour Cursor, GitHub Copilot et d'autres éditeurs, lisez la documentation de chaque éditeur sur les points d'accès de modèle personnalisés ; la prise en charge varie et certaines requêtes peuvent encore transiter par les serveurs de l'éditeur."
+        ],
+        "numberedItems": [
+          "Installez l'extension Continue depuis la place de marché de votre éditeur.",
+          "Ouvrez son `config.yaml` et ajoutez le bloc de modèle ci-dessous.",
+          "Sélectionnez le modèle pour le chat, l'édition et l'autocomplétion.",
+          "Testez avec une courte requête et surveillez `ollama ps` ou le journal vLLM pour confirmer l'arrivée de la requête."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "Comment déboguer et surveiller la pile ?",
+        "items": [
+          "**Journaux :** vLLM écrit sur stdout (chargement du modèle, erreurs de mémoire et CUDA). L'emplacement du journal du serveur Ollama dépend du système ; voir le [dépannage Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Métriques :** vLLM expose des métriques Prometheus sur `/metrics`.",
+          "**Comptage de tokens :** utilisez le tokenizer propre à votre modèle ; les comptes d'un tokenizer d'un autre éditeur peuvent différer.",
+          "**Latence :** journalisez des horodatages avant et après chaque requête dans votre client pour voir où passe le temps."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "Une pile locale répond-elle à nos besoins de conformité ?",
+        "items": [
+          "Exécuter un modèle sur du matériel que vous contrôlez signifie que prompts et code vont vers un serveur que vous exploitez plutôt que vers un fournisseur de modèle distinct. Cela peut simplifier une évaluation de conformité, mais ne satisfait pas à lui seul le RGPD, HIPAA, la PIPL ou d'autres règles.",
+          "Vérifiez la télémétrie, les contrôles de mise à jour, les plugins et les fonctions d'éditeur qui acheminent des requêtes via un service tiers. Voir [Conformité entreprise des LLM locaux](/fr/local-llms/enterprise-compliance-local-llms) pour ce que demande chaque cadre. Pas un avis juridique."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs d'installation fréquentes",
+        "items": [
+          "Partager un GPU avec des jeux ou d'autres processus lourds, ce qui peut provoquer des erreurs de mémoire.",
+          "Envoyer des requêtes client sans délai d'expiration ; définissez-en un (par exemple `timeout=60` avec Python `requests`).",
+          "Supposer que vLLM répartit seul un modèle sur plusieurs GPU ; il faut `--tensor-parallel-size`.",
+          "Lier un serveur à 0.0.0.0 sans authentification ni TLS.",
+          "Supposer que la longueur de contexte par défaut d'Ollama est fixe ; elle dépend de la VRAM.",
+          "Confondre licence d'outil et licence de modèle ; chaque modèle a sa propre licence sur sa fiche."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Questions fréquemment posées",
+        "faqs": [
+          {
+            "q": "Faut-il choisir Ollama ou vLLM ?",
+            "a": "Ollama convient à une personne sur une machine. vLLM convient à un serveur GPU partagé appelé par plusieurs personnes. Les deux offrent des points d'accès compatibles OpenAI pour les types de requêtes pris en charge."
+          },
+          {
+            "q": "Faut-il FastAPI devant vLLM ?",
+            "a": "Non. vLLM sert lui-même des points d'accès compatibles OpenAI. N'ajoutez un wrapper que pour une logique spécifique."
+          },
+          {
+            "q": "Quelle est la longueur de contexte par défaut d'Ollama ?",
+            "a": "Elle dépend de la VRAM : 4k tokens sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB selon la documentation Ollama. Modifiez-la avec OLLAMA_CONTEXT_LENGTH."
+          },
+          {
+            "q": "Puis-je exposer le serveur à mon équipe ?",
+            "a": "Seulement derrière authentification et TLS, par exemple un reverse proxy. Un serveur lié à 0.0.0.0 n'a pas d'authentification par défaut."
+          },
+          {
+            "q": "Quelles licences ces outils utilisent-ils ?",
+            "a": "Ollama et llama.cpp utilisent MIT ; vLLM et Continue Apache-2.0 ; Open WebUI une licence de type BSD-3-Clause avec clause de marque. Les modèles ont leurs propres licences."
+          },
+          {
+            "q": "Une pile locale rend-elle notre code d'entreprise conforme ?",
+            "a": "Pas à elle seule. Elle peut retirer un fournisseur de modèle distinct du chemin, mais base légale, sécurité et documentation restent applicables. Voir notre page conformité ; pas un avis juridique."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lectures complémentaires",
+        "items": [
+          "[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm)",
+          "[API compatible OpenAI avec LLMs locaux](/fr/local-llms/local-llm-openai-compatible-api)",
+          "[Guide d'installation et de configuration d'Ollama](/fr/local-llms/how-to-install-ollama)",
+          "[LLMs locaux avec VS Code & Cursor](/fr/local-llms/local-llms-with-vscode-cursor)",
+          "[Fine-Tuning de LLMs locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora)",
+          "[LLMs Headless locaux : exécuter des modèles sans interface utilisateur (2026)](/fr/local-llms/headless-local-llms) -- déploiement LLM local headless",
+          "[Xinference: Exécuter Llama, Qwen et ChatGLM en Local](/fr/local-llms/xinference-llama-qwen-chatglm-mistral) -- Déployez des modèles open-source avec Xinference."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Pile de développement LLM locale",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Niveau 1 : Ollama sur une machine",
+          "description": "Ollama sert un modèle et une API sur localhost."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Niveau 2 : serveur vLLM",
+          "description": "vLLM sert des points d'accès compatibles OpenAI sur du matériel GPU."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Niveau 3 : service d'équipe partagé",
+          "description": "Reverse proxy, authentification et métriques font de vLLM un service d'équipe."
+        }
+      ]
+    },
+    "leadAnswerBlock": "**Commencez avec Ollama sur une machine ; passez à vLLM quand plusieurs développeurs ont besoin d'un serveur compatible OpenAI partagé sur du matériel GPU ; connectez l'éditeur via une extension comme Continue. La licence de chaque outil et celle du modèle sont distinctes : vérifiez les deux.**",
+    "dateModified": "2026-12-11",
+    "freshness_tier": "semi_annual"
+  },
+  "ja": {
+    "designSkin": "hub",
+    "theme": "ツール＆インターフェース",
+    "title": "ローカルLLM開発スタック:Ollama、vLLM、llama.cpp、Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-ja.webp",
+    "seoTitle": "ローカルLLM開発スタック",
+    "intro": "ローカルLLMの開発スタックは3層です。自社ハードウェアでモデルを提供するランタイム、ツールが呼び出すAPI、エディタ連携です。このページでは1台のノートPCから共有GPUサーバーまでの3つの構成を、使うツール、ライセンス、最新リリースとともに説明します。",
+    "metaDescription": "ローカルLLM開発スタックを3段階で解説。1台ならOllama、共有サーバーならvLLM、エディタ連携はContinue。バージョン、ライセンス、手順。",
+    "twitterDescription": "ローカルLLM開発スタックを3段階で解説。1台ならOllama、共有サーバーならvLLM、エディタ連携はContinue。バージョン、ライセンス、手順。",
+    "publishDate": "2026-04-05",
+    "readTime": "10分で読める",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "重要ポイント",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "ツールとライセンス",
+        "anchor": "#tools"
+      },
+      {
+        "label": "段階1:Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "段階2:vLLMサーバー",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "段階3:チーム向けサービス",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "エディタ連携",
+        "anchor": "#ide"
+      },
+      {
+        "label": "デバッグと監視",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "コンプライアンス",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "よくある誤り",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "よくある質問",
+        "anchor": "#faq"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "出典",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "ローカルLLM開発スタック",
+      "description": "ローカルLLM開発スタックを3段階で解説。1台ならOllama、共有サーバーならvLLM、エディタ連携はContinue。バージョン、ライセンス、手順。",
+      "url": "https://www.promptquorum.com/ja/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "name": "PromptQuorum"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': '开发者最佳本地LLM技术栈（2026年7月）',
-        'description': '生产级技术栈：vLLM、FastAPI、IDE集成实现实时代码补全。30-50令牌/秒，符合PIPL合规，无厂商锁定。',
-        'url': 'https://www.promptquorum.com/zh/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': '如何搭建本地LLM开发者技术栈',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': '安装Ollama（层级一）', 'text': '在macOS上运行`brew install ollama`或下载Windows安装程序。然后运行`ollama run llama3.2`启动本地模型。' },
-          { '@type': 'HowToStep', 'name': '安装vLLM（层级二）', 'text': '安装Python 3.10+并运行`pip install vllm torch`。使用`python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`启动服务器。' },
-          { '@type': 'HowToStep', 'name': '配置IDE集成', 'text': '在VS Code中安装Continue扩展。将API端点设置为`http://localhost:8000/v1`，模型名称设置为`meta-llama/Llama-3.3-8B-Instruct`。' },
-          { '@type': 'HowToStep', 'name': '搭建层级三生产技术栈', 'text': '部署2个vLLM实例，配置nginx负载均衡，设置Prometheus指标收集，并为每个用户添加速率限制。' },
-          { '@type': 'HowToStep', 'name': '监控与调试', 'text': '检查vLLM的stdout日志中的OOM和CUDA错误。使用Prometheus /metrics端点跟踪请求延迟和令牌吞吐量。' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '应该使用哪个层级？', 'acceptedAnswer': { '@type': 'Answer', 'text': '个人使用（临时用途）选层级一。单人开发加IDE集成选层级二。团队和24/7服务选层级三。' } },
-          { '@type': 'Question', 'name': '可以用vLLM代替Ollama吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '可以，但配置更复杂。vLLM批处理更快，Python API更灵活。' } },
-          { '@type': 'Question', 'name': '如何在多个GPU上提供模型服务？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM：`--tensor-parallel-size 2`。将模型分布到2个GPU上，吞吐量翻倍。' } },
-          { '@type': 'Question', 'name': 'vLLM出现OOM怎么办？', 'acceptedAnswer': { '@type': 'Answer', 'text': '使用更小的量化（Q4而非Q8），降低批量大小，或减少每个模型的VRAM分配。检查`nvidia-smi`。' } },
-          { '@type': 'Question', 'name': '层级三适合生产环境吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '是的，配合监控可以。添加Prometheus、Grafana和告警（Alertmanager）。标准基础设施模式。' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: '下面的幻灯片演示涵盖三层本地LLM开发者堆栈（Ollama → vLLM API → 多用户生产），VS Code和Cursor的IDE集成，Prometheus调试和监控，以及区域合规性背景。将PDF下载为本地LLM开发者堆栈参考卡。',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '构建生产级本地LLM推理的开发者应使用vLLM + FastAPI + VS Code Copilot扩展，以实现实时代码补全、批处理和无厂商锁定的OpenAI API兼容性，或使用更简单的Ollama + llama.cpp CLI组合处理一次性脚本。' },
-            { type: 'plain-terms', text: '根据你的需求，有两种方式配置本地AI开发环境。如果你只想运行一个快速脚本或测试提示词，Ollama的命令行几分钟就能上手。如果你正在构建需要像真正生产环境API一样运行的东西——通过网络提供服务、处理大量请求、集成到你的编辑器中——那么FastAPI服务器背后的vLLM就是能够扩展的技术栈。' },
-          ],
-          items: [
-            '**层级一（简单）：** `ollama run llama3.2` + OpenWebUI。无需编写代码。',
-            '**层级二（标准）：** vLLM + FastAPI封装。Python 3.10+，pip安装2个包，30分钟完成配置。',
-            '**层级三（生产）：** vLLM + nginx负载均衡 + 监控（Prometheus）。多GPU、多用户、高容错。',
-            '**IDE集成：** VS Code Copilot或Cursor连接vLLM OpenAI API端点。',
-            '**批处理：** 一次发送10个提示词，并行接收10个响应（非顺序处理）。',
-            '**成本：** 零费用（开源）对比每月20美元（Claude Pro）或每月200美元（大型团队云服务）。',
-            '**速度：** 层级二编码场景达到30-50 tok/s。层级三跨用户达到200+ tok/s。',
-            '**复杂度：** 层级一（1/10），层级二（4/10），层级三（8/10）。',
-          ],
-        },
-        'tiers': {
-          title: '三个层级',
-          content: '根据使用场景选择：',
-          items: [
-            '**层级一：** 个人开发、日常聊天、无需API服务器。Ollama + 聊天界面。',
-            '**层级二：** 单人开发、IDE集成、自定义脚本。vLLM + FastAPI。',
-            '**层级三：** 团队部署、5人以上开发者、全天候服务。vLLM + nginx + 监控。',
-          ],
-        },
-        'tier1': {
-          title: '层级一：CLI快速启动（5分钟）',
-          numberedItems: [
-            '`brew install ollama`（macOS）或下载Windows安装程序。',
-            '`ollama run llama3.2`（下载并运行8B模型）。',
-            '打开浏览器：`http://localhost:11434`（Ollama网页界面）。',
-            '开始聊天。完成。',
-          ],
-          content: '用于编程：安装VS Code扩展「Continue」（`continue.dev`），指向Ollama API，实时获取代码补全。',
-        },
-        'tier2': {
-          title: '层级二：FastAPI接口服务（30分钟）',
-          numberedItems: [
-            '安装Python 3.10+：`python --version`。',
-            '安装vLLM：`pip install vllm torch`。',
-            '启动vLLM服务器：`python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`。',
-            '测试端点：`curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`。',
-            '集成到IDE：将Copilot扩展指向`http://localhost:8000`。',
-            '批量请求：并行发送多个提示词，vLLM同时处理所有请求。',
-          ],
-          content: '为什么用FastAPI：兼容OpenAI的端点。在您的代码中可直接替换真实的OpenAI API。',
-        },
-        'tier3': {
-          title: '层级三：多用户生产环境（2小时）',
-          numberedItems: [
-            '在独立GPU上部署2个vLLM实例（GPU 0、GPU 1）。',
-            '配置nginx在两个实例之间进行负载均衡。',
-            '设置Prometheus进行指标收集（请求延迟、令牌/秒、错误率）。',
-            '为每个用户添加速率限制（令牌桶算法）。',
-            '在云VM或配备10Gbps网络的本地服务器上部署。',
-            '通过Grafana仪表板进行监控（可选）。',
-          ],
-          content: '双GPU服务器可支持50+名并发开发者（每人5 tok/s）。成本：仅电费（24/7运行约每月100美元）。',
-        },
-        'ide': {
-          title: 'IDE集成（VS Code、Cursor）',
-          content: [
-            '实时代码补全配置：',
-            '替代方案（原生IDE支持）：Cursor编辑器内置本地LLM支持（无需扩展）。',
-          ],
-          numberedItems: [
-            '安装「Continue」扩展（`continue.dev`）。',
-            '打开扩展设置，配置自定义API：`http://localhost:8000/v1`（vLLM端点）。',
-            '设置模型名称以匹配vLLM服务器（`meta-llama/Llama-3.3-8B-Instruct`）。',
-            '按Ctrl+Shift+Space（或cmd+shift+space）触发补全。',
-            '补全实时流式传输（10-20 tok/s）。',
-          ],
-        },
-        'monitoring': {
-          title: '调试与监控',
-          items: [
-            '**vLLM日志：** 检查stdout中的错误（模型加载、OOM、CUDA错误）。',
-            '**Prometheus指标：** vLLM导出`/metrics`端点（请求数、延迟直方图、生成令牌数）。',
-            '**令牌计数：** 使用`tiktoken`库在发送前计算令牌数（避免OOM意外）。',
-            '**延迟分析：** 在vLLM调用前后添加时间戳日志以识别瓶颈。',
-          ],
-        },
-        'regional': {
-          title: '区域合规要求',
-          items: [
-            '**中国（数据安全法）：** 中国2021年《数据安全法》和《个人信息保护法》要求数据本地化存储。本地LLM推理确保所有数据留在境内，完全符合监管要求。Qwen3系列模型特别适合中国企业部署，推荐金融、医疗、法律行业优先选用。',
-            '**亚太地区（数据跨境）：** 韩国《个人信息保护法》（PIPA）、新加坡《个人数据保护法》（PDPA）、澳大利亚《隐私法》均对跨境数据传输有严格限制。层级2/3本地推理栈满足所有亚太地区数据驻留要求，无需跨境数据传输合规审批。',
-            '**企业部署：** 银行、医院、律所等监管敏感行业可通过层级三实现完全合规的AI推理基础设施。配合Prometheus监控和nginx访问控制，可满足等保2.0三级及以上要求。企业可在阿里云或腾讯云GPU实例上部署，数据完全留在中国境内。',
-          ],
-        },
-        'mistakes': {
-          title: '常见配置错误',
-          items: [
-            '在与其他进程（Discord、游戏）相同的GPU上运行vLLM。导致GPU内存不足错误。',
-            '发送请求时不设置超时。如果vLLM挂起，客户端将永远等待。请始终在请求中设置`timeout=60`。',
-            '假设vLLM能自动跨多个GPU扩展。需要明确设置`--tensor-parallel-size`标志。',
-            '多GPU时忘记设置CUDA_VISIBLE_DEVICES。vLLM默认使用所有GPU。',
-            '在2026年使用Llama 3.3模型。Meta于2026年1月废弃了Llama 3.3的商业使用。请使用Llama 3.1 8B Instruct（Apache 2.0许可证，无限制）。',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: '常见问题',
-          faqs: [
-            { q: '应该使用哪个层级？', a: '个人使用（临时用途）选层级一。单人开发加IDE集成选层级二。团队和24/7服务选层级三。' },
-            { q: '可以用vLLM代替Ollama吗？', a: '可以，但配置更复杂。vLLM批处理更快，Python API更灵活。' },
-            { q: '如何在多个GPU上提供模型服务？', a: 'vLLM：`--tensor-parallel-size 2`。将模型分布到2个GPU上，吞吐量翻倍。' },
-            { q: '能在vLLM推理基础上进行微调吗？', a: '不能。请使用HuggingFace Transformers单独进行微调，然后将微调后的模型加载到vLLM中。' },
-            { q: 'vLLM出现OOM怎么办？', a: '使用更小的量化（Q4而非Q8），降低批量大小，或减少每个模型的VRAM分配。检查`nvidia-smi`。' },
-            { q: '层级三适合生产环境吗？', a: '是的，配合监控可以。添加Prometheus、Grafana和告警（Alertmanager）。标准基础设施模式。' },
-          ],
-        },
-        'relatedReading': {
-          title: '延伸阅读',
-          items: [
-            '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- 选择您的IDE：Cursor、Continue.dev、Cody、Tabnine支持本地LLM。',
-            '[本地LLM与OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api)',
-            '[Ollama安装与配置指南](/zh/local-llms/how-to-install-ollama)',
-            '[在VS Code和Cursor中使用本地LLM](/zh/local-llms/local-llms-with-vscode-cursor)',
-            '[使用LoRA对本地LLM进行微调](/zh/local-llms/fine-tuning-local-llms-lora)',
-            '[Headless本地LLMs: 无界面运行模型 (2026)](/zh/local-llms/headless-local-llms) -- 无界面本地LLM部署',
-            '[Xinference: 本地运行Llama、Qwen和ChatGLM](/zh/local-llms/xinference-llama-qwen-chatglm-mistral) -- 通過Xinference部署开源模型。',
-          ],
-        },
-        'sources': {
-          title: '参考资料',
-          items: [
-            '[vLLM OpenAI-Compatible Server Documentation](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- vLLM API服务器官方配置指南',
-            '[Continue.dev Configuration Documentation](https://docs.continue.dev/reference/Model%20Providers/openai) -- 自定义OpenAI端点的IDE扩展配置文档',
-            '[Meta Llama 3.3 Model Card](https://llama.meta.com/llama3/) -- Llama 3.3官方许可证与规格说明',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': '开发者最佳本地LLM技术栈（2026年7月）',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: '层级一（简单）：`ollama run llama3.2` + OpenWebUI。无需编写代码。' },
-          { '@type': 'ListItem', position: 2, name: '层级二（标准）：vLLM + FastAPI封装。Python 3.10+，pip安装2个包，30分钟完成配置。' },
-          { '@type': 'ListItem', position: 3, name: '层级三（生产）：vLLM + nginx负载均衡 + 监控（Prometheus）。多GPU、多用户、高容错。' },
-          { '@type': 'ListItem', position: 4, name: 'IDE集成：VS Code Copilot或Cursor连接vLLM OpenAI API端点。' },
-          { '@type': 'ListItem', position: 5, name: '批处理：一次发送10个提示词，并行接收10个响应（非顺序处理）。' },
-          { '@type': 'ListItem', position: 6, name: '成本：零费用（开源）对比每月20美元（Claude Pro）或每月200美元（大型团队云服务）。' },
-          { '@type': 'ListItem', position: 7, name: '速度：层级二编码场景达到30-50 tok/s。层级三跨用户达到200+ tok/s。' },
-          { '@type': 'ListItem', position: 8, name: '复杂度：层级一（1/10），层级二（4/10），层级三（8/10）。' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-  ko: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: '도구 및 인터페이스',
-      title: '개발자를 위한 최고의 로컬 LLM 스택',
-    heroImage: '/images/local-llm-developer-stack-overview-hero-ko.webp',
-      seoTitle: '로컬 LLM 개발 스택: CLI → API → 프로덕션 설정 가이드 2026',
-      intro: '**개발자는 프로덕션 수준의 로컬 LLM 추론을 위해 vLLM + FastAPI + VS Code Copilot 확장을 사용해야 합니다.** 이 스택은 벤더 종속 없이 실시간 코드 완성, 배치 처리, OpenAI API 호환성을 제공합니다. 대안(더 간단한 방법): 일회성 스크립트에는 Ollama + llama.cpp CLI를 사용하십시오.',
-      metaDescription: '3단계로 로컬 LLM 개발 환경을 구축하십시오: (1) 5분 만에 Ollama CLI, (2) 30분 만에 vLLM + FastAPI 서버, (3) nginx와 Prometheus를 사용한 프로덕션 멀티 GPU. VS Code 및 Cursor IDE 통합.',
-      twitterDescription: '3단계 로컬 LLM 개발 스택: Ollama CLI (5분) → vLLM API (30분) → 프로덕션 멀티 GPU (2시간). VS Code + Cursor. 2026년 7월.',
-      publishDate: '2026-04-05',
-      leadAnswerBlock: '**개발자는 프로덕션 수준의 로컬 LLM 추론을 위해 vLLM + FastAPI + VS Code Copilot 확장을 사용해야 합니다. 이 스택은 벤더 종속 없이 실시간 코드 완성, 배치 처리, OpenAI API 호환성을 제공합니다.**',
-      audience: '프로덕션 또는 엔터프라이즈 환경에서 로컬 LLM을 배포하는 엔지니어',
-      readTime: '10분',
-      educationalLevel: 'Advanced',
-      primaryTerm: '개발자 스택',
-      aboutTopics: ['로컬 LLM', '개발자 스택', 'vLLM', 'FastAPI', 'IDE 통합'],
-      toc: [
-        { label: 'TL;DR', anchor: '#key-takeaways' },
-        { label: '3단계 구성', anchor: '#tiers' },
-        { label: '1단계: CLI 빠른 시작 (5분)', anchor: '#tier1' },
-        { label: '2단계: FastAPI API 서버 (30분)', anchor: '#tier2' },
-        { label: '3단계: 프로덕션 멀티 사용자 (2시간)', anchor: '#tier3' },
-        { label: 'IDE 통합 (VS Code, Cursor)', anchor: '#ide' },
-        { label: '디버깅 및 모니터링', anchor: '#monitoring' },
-        { label: '지역별 맥락 및 컴플라이언스', anchor: '#regional' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: '관련 자료', anchor: '#related' },
-        { label: '출처', anchor: '#sources' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "ローカルLLM開発スタック",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "段階1:1台のマシンでOllama",
+          "text": "[ollama.com/download](https://ollama.com/download) からOllamaをインストールし、`ollama --version` で確認します。 [Ollamaライブラリ](https://ollama.com/library)からVRAMに収まるモデルを選び、`ollama run qwen2.5-coder:7b` を実行します。初回はウェイトをダウンロードします。 `curl http://localhost:11434/api/tags` でAPIを確認します。OpenAI互換のベースURLは `http://localhost:11434/v1` です。 `ollama ps` で、何がロードされ、GPUとCPUのどちらで動いているかを確認します。"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "段階2:1人または小規模チーム向けのvLLMサーバー",
+          "text": "仮想環境を作ってvLLMをインストールします:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。 サーバー用のトークンを定義します:`export TOKEN=replace-with-a-long-random-string`。 ループバックインターフェースでサーバーを起動します:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。モデルのライセンスはHugging Faceのモデルカードに記載されています。 モデルを一覧します:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。 チャットリクエストを送ります:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。 チャットリクエストにはチャットテンプレートが必要です。モデルに付属しない場合は `--chat-template <file>` で渡します。"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "段階3:チーム向けの共有サービス",
+          "text": "GPUグループごとにvLLMインスタンスを1つ動かします。1つのモデルをN個のGPUに分割するには `--tensor-parallel-size N` を設定します。vLLMは自動では行いません。 前段にnginxなどのリバースプロキシを置き、TLS、認証、ユーザーごとのレート制限(例:`limit_req`)を設定します。 各インスタンスの `/metrics` エンドポイントをPrometheusで収集します(リクエスト数、レイテンシ、生成トークン数)。 インスタンスはプライベートインターフェースにバインドし、プロキシだけが到達できるようにします。 ツールとモデルのバージョンを固定し、ロールバック用に前のバージョンを残します。"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OllamaとvLLMのどちらを使うべきですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollamaは1台のマシンの1人向けです。vLLMは複数人が呼び出す共有GPUサーバー向けです。どちらも、対応するリクエスト種別についてOpenAI互換エンドポイントを提供します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "vLLMの前にFastAPIは必要ですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。vLLMはOpenAI互換エンドポイントを自前で提供します。ラッパーは独自ロジックが必要なときだけ追加します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollamaの既定のコンテキスト長は?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VRAMで決まります。Ollamaのドキュメントによると、24 GiB未満は4kトークン、24 GiB以上は32k、48 GiB以上は256kです。OLLAMA_CONTEXT_LENGTHで変更できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "サーバーをチームに公開してよいですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "認証とTLSの背後に限ります(例:リバースプロキシ)。0.0.0.0にバインドしたサーバーには既定で認証がありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "これらのツールのライセンスは?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollamaとllama.cppはMIT、vLLMとContinueはApache-2.0、Open WebUIはブランディング条項付きのBSD-3-Clause系ライセンスです。モデルには独自のライセンスがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ローカルスタックで社内コードはコンプライアンスを満たしますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "それだけでは満たしません。別のモデル提供者を経路から外せる場合はありますが、適法性の根拠、セキュリティ、文書化は引き続き必要です。コンプライアンスのページを参照してください。法的助言ではありません。"
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "ローカル開発スタックは、通常1台のマシンでOllamaから始め、チームで共有のOpenAI互換サーバーが必要になったらvLLMへ移り、Continueなどの拡張機能でエディタに接続します。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "モデルを動かすプログラム(個人ならOllama、チームのサーバーならvLLM)を選び、エディタ拡張機能をそのローカルアドレスに向け、認証を追加するまではサーバーを非公開にしておきます。"
+          }
+        ],
+        "items": [
+          "**段階1、1台のマシン:** Ollama(MITライセンス)は `ollama run <model>` でモデルを動かし、`http://localhost:11434` でAPIを提供します。",
+          "**段階2、共有サーバー:** vLLM(Apache-2.0)は `vllm serve <model>` で `/v1/chat/completions` などのOpenAI互換エンドポイントを提供します。FastAPIのラッパーは独自ロジックが必要なときだけです。",
+          "**段階3、チーム向けサービス:** 複数のvLLMインスタンスを、TLS、認証、レート制限を備えたリバースプロキシの背後に置き、`/metrics` のPrometheusメトリクスを収集します。",
+          "**エディタ:** Continue(Apache-2.0)は `config.yaml` を通じてVS CodeやJetBrainsをOllamaや任意のOpenAI互換エンドポイントにつなぎます。",
+          "**セキュリティ:** 0.0.0.0にバインドしたAPIは、追加しない限り認証がありません。他の人がアクセスできるサーバーの前には認証とTLSを置いてください。",
+          "**ライセンス:** ツールとモデルのライセンスは異なります。たとえばLlama community licenseはApache-2.0ではありません。各モデルカードを読んでください。"
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "スタックはどのツールを使い、どのライセンスですか?",
+        "content": "バージョンと日付は2026-12-11時点のGitHubの最新リリースです:[Ollama](https://github.com/ollama/ollama/releases)、[vLLM](https://github.com/vllm-project/vllm/releases)、[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)、[Open WebUI](https://github.com/open-webui/open-webui/releases)、[Continue](https://github.com/continuedev/continue/releases)。Continueのリポジトリへの最終pushは2026-12-09です。掲載したツールで上流の更新が3か月以上ないものはなく、停滞警告は適用されません。Open WebUIの[ライセンス](https://github.com/open-webui/open-webui/blob/main/LICENSE)はBSD-3-Clause系で、Open WebUIのブランディングの維持を求める条項があります。直近30日のエンドユーザーが50人以下の導入、書面による許可、エンタープライズライセンスは例外です。llama.cppの `llama-server` はOpenAI互換のHTTPサーバーを備えた代替ランタイムです。",
+        "columns": [
+          "ツール",
+          "ライセンス",
+          "最新リリース",
+          "リリース日"
+        ],
+        "rows": [
+          {
+            "ツール": "Ollama",
+            "ライセンス": "MIT",
+            "最新リリース": "v0.40.22",
+            "リリース日": "2026-12-05"
+          },
+          {
+            "ツール": "vLLM",
+            "ライセンス": "Apache-2.0",
+            "最新リリース": "v0.35.0",
+            "リリース日": "2026-12-08"
+          },
+          {
+            "ツール": "llama.cpp",
+            "ライセンス": "MIT",
+            "最新リリース": "v1.1.1",
+            "リリース日": "2026-12-04"
+          },
+          {
+            "ツール": "Open WebUI",
+            "ライセンス": "BSD-3-Clause + branding clause",
+            "最新リリース": "v0.14.0",
+            "リリース日": "2026-12-07"
+          },
+          {
+            "ツール": "Continue",
+            "ライセンス": "Apache-2.0",
+            "最新リリース": "v2.0.0-vscode",
+            "リリース日": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "段階1:1台のマシンでOllama",
+        "numberedItems": [
+          "[ollama.com/download](https://ollama.com/download) からOllamaをインストールし、`ollama --version` で確認します。",
+          "[Ollamaライブラリ](https://ollama.com/library)からVRAMに収まるモデルを選び、`ollama run qwen2.5-coder:7b` を実行します。初回はウェイトをダウンロードします。",
+          "`curl http://localhost:11434/api/tags` でAPIを確認します。OpenAI互換のベースURLは `http://localhost:11434/v1` です。",
+          "`ollama ps` で、何がロードされ、GPUとCPUのどちらで動いているかを確認します。"
+        ],
+        "content": "Ollamaの既定のコンテキスト長は利用可能なVRAMで決まります:24 GiB未満は4kトークン、24 GiB以上は32k、48 GiB以上は256kです([Ollamaドキュメント](https://docs.ollama.com/context-length))。変更はサーバー起動時に `OLLAMA_CONTEXT_LENGTH` で行います。Ollamaは既定でlocalhostで待ち受けます。`OLLAMA_HOST=0.0.0.0` にすると、認証のないAPIがネットワークに公開されます。"
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "段階2:1人または小規模チーム向けのvLLMサーバー",
+        "numberedItems": [
+          "仮想環境を作ってvLLMをインストールします:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。",
+          "サーバー用のトークンを定義します:`export TOKEN=replace-with-a-long-random-string`。",
+          "ループバックインターフェースでサーバーを起動します:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。モデルのライセンスはHugging Faceのモデルカードに記載されています。",
+          "モデルを一覧します:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。",
+          "チャットリクエストを送ります:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。",
+          "チャットリクエストにはチャットテンプレートが必要です。モデルに付属しない場合は `--chat-template <file>` で渡します。"
+        ],
+        "content": "vLLMはOpenAI互換エンドポイントを自前で提供するため、独自ロジックが必要でない限りFastAPIのラッパーは不要です。互換性は対応するエンドポイント(chat completions、completions、embeddingsなど、[vLLMドキュメント](https://docs.vllm.ai/en/latest/serving/online_serving/)に記載のもの)に限られ、それ以外のクライアント機能は動かない場合があります。インストール前に、対応ハードウェアとPython・CUDAのバージョンをドキュメントで確認してください。`--host 127.0.0.1` でサーバーはローカルに限定されます。他のマシン向けに0.0.0.0へバインドすると、`--api-key` とTLSを設定しない限り、認証なしでAPIに到達できます。"
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "段階3:チーム向けの共有サービス",
+        "numberedItems": [
+          "GPUグループごとにvLLMインスタンスを1つ動かします。1つのモデルをN個のGPUに分割するには `--tensor-parallel-size N` を設定します。vLLMは自動では行いません。",
+          "前段にnginxなどのリバースプロキシを置き、TLS、認証、ユーザーごとのレート制限(例:`limit_req`)を設定します。",
+          "各インスタンスの `/metrics` エンドポイントをPrometheusで収集します(リクエスト数、レイテンシ、生成トークン数)。",
+          "インスタンスはプライベートインターフェースにバインドし、プロキシだけが到達できるようにします。",
+          "ツールとモデルのバージョンを固定し、ロールバック用に前のバージョンを残します。"
+        ],
+        "content": "処理能力はモデル、GPU、コンテキスト長、同時接続数で変わります。チームに数値を約束する前に、自社のハードウェアと自社のプロンプトで測定してください。"
+      },
+      "ide": {
+        "id": "ide",
+        "title": "エディタにどう接続しますか?",
+        "content": [
+          "Continueは、VS CodeとJetBrains向けのオープンソース拡張機能です。`config.yaml` にモデルと役割を記述します。形式はバージョンで変わるため、[docs.continue.dev](https://docs.continue.dev) を確認してください。",
+          "vLLMサーバーには、`provider: openai`、`apiBase: http://127.0.0.1:8000/v1`、トークンを `apiKey` としてモデルを追加します。Cursor、GitHub Copilotなど他のエディタについては、カスタムモデルエンドポイントに関する各ベンダーのドキュメントを読んでください。対応は異なり、一部のリクエストはベンダーのサーバーを経由する場合があります。"
+        ],
+        "numberedItems": [
+          "エディタのマーケットプレイスからContinue拡張機能をインストールします。",
+          "`config.yaml` を開き、下のモデルブロックを追加します。",
+          "チャット、編集、オートコンプリートにモデルを選びます。",
+          "短いプロンプトで試し、`ollama ps` またはvLLMのログでリクエストが届くことを確認します。"
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "スタックのデバッグと監視はどうしますか?",
+        "items": [
+          "**ログ:** vLLMはstdoutに出力します(モデルのロード、メモリ不足、CUDAエラー)。OllamaのサーバーログはOSで場所が異なります。[Ollamaのトラブルシューティング](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md)を参照してください。",
+          "**メトリクス:** vLLMは `/metrics` でPrometheusメトリクスを公開します。",
+          "**トークン数:** モデル固有のトークナイザーを使ってください。他社のトークナイザーでは数が異なることがあります。",
+          "**レイテンシ:** クライアントで各リクエストの前後にタイムスタンプを記録し、時間がかかっている箇所を特定します。"
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "ローカルスタックでコンプライアンス要件を満たせますか?",
+        "items": [
+          "自社で管理するハードウェアでモデルを動かすと、プロンプトとコードは別のモデル提供者ではなく自社運用のサーバーに送られます。コンプライアンス評価が簡単になることはありますが、それだけでGDPR、HIPAA、PIPLなどの規則を満たすわけではありません。",
+          "テレメトリ、更新確認、プラグイン、ベンダーのサービス経由でリクエストを送るエディタ機能を確認してください。各枠組みの要求は[ローカルLLMのコンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)を参照してください。法的助言ではありません。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるセットアップの誤り",
+        "items": [
+          "ゲームなど負荷の高い処理とGPUを共有し、メモリ不足エラーを招く。",
+          "タイムアウトなしでクライアントのリクエストを送る。設定してください(例:Python `requests` の `timeout=60`)。",
+          "vLLMがモデルを複数GPUに自動で分割すると思い込む。`--tensor-parallel-size` が必要です。",
+          "認証とTLSなしでサーバーを0.0.0.0にバインドする。",
+          "Ollamaの既定コンテキスト長が固定だと思い込む。VRAMで変わります。",
+          "ツールのライセンスとモデルのライセンスを混同する。各モデルのライセンスはモデルカードにあります。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "OllamaとvLLMのどちらを使うべきですか?",
+            "a": "Ollamaは1台のマシンの1人向けです。vLLMは複数人が呼び出す共有GPUサーバー向けです。どちらも、対応するリクエスト種別についてOpenAI互換エンドポイントを提供します。"
+          },
+          {
+            "q": "vLLMの前にFastAPIは必要ですか?",
+            "a": "いいえ。vLLMはOpenAI互換エンドポイントを自前で提供します。ラッパーは独自ロジックが必要なときだけ追加します。"
+          },
+          {
+            "q": "Ollamaの既定のコンテキスト長は?",
+            "a": "VRAMで決まります。Ollamaのドキュメントによると、24 GiB未満は4kトークン、24 GiB以上は32k、48 GiB以上は256kです。OLLAMA_CONTEXT_LENGTHで変更できます。"
+          },
+          {
+            "q": "サーバーをチームに公開してよいですか?",
+            "a": "認証とTLSの背後に限ります(例:リバースプロキシ)。0.0.0.0にバインドしたサーバーには既定で認証がありません。"
+          },
+          {
+            "q": "これらのツールのライセンスは?",
+            "a": "Ollamaとllama.cppはMIT、vLLMとContinueはApache-2.0、Open WebUIはブランディング条項付きのBSD-3-Clause系ライセンスです。モデルには独自のライセンスがあります。"
+          },
+          {
+            "q": "ローカルスタックで社内コードはコンプライアンスを満たしますか?",
+            "a": "それだけでは満たしません。別のモデル提供者を経路から外せる場合はありますが、適法性の根拠、セキュリティ、文書化は引き続き必要です。コンプライアンスのページを参照してください。法的助言ではありません。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm)",
+          "[ローカルLLMとOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api)",
+          "[Ollamaのインストールとセットアップガイド](/ja/local-llms/how-to-install-ollama)",
+          "[VS Code＆CursorでローカルLLMを使う](/ja/local-llms/local-llms-with-vscode-cursor)",
+          "[LoRAによるローカルLLMのファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora)",
+          "[Headless Local LLMs: UIなしでモデルを実行する (2026)](/ja/local-llms/headless-local-llms) -- ヘッドレスローカルLLMデプロイメント",
+          "[Xinference: Llama、Qwen、ChatGLMをローカルで実行する](/ja/local-llms/xinference-llama-qwen-chatglm-mistral) -- XinferenceでオープンソースモデルをDeployする。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "参考文献",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "ローカルLLM開発スタック",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "段階1:1台のマシンでOllama",
+          "description": "OllamaはlocalhostでモデルとAPIを提供します。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "段階2:vLLMサーバー",
+          "description": "vLLMはGPUハードウェア上でOpenAI互換エンドポイントを提供します。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "段階3:チーム向け共有サービス",
+          "description": "リバースプロキシ、認証、メトリクスでvLLMがチーム向けサービスになります。"
+        }
+      ]
+    },
+    "leadAnswerBlock": "**まず1台のマシンでOllamaを使い、複数の開発者がGPUハードウェア上の共有OpenAI互換サーバーを必要とするならvLLMへ移り、エディタにはContinueなどの拡張機能で接続します。ツールのライセンスとモデルのライセンスは別なので、両方を確認してください。**",
+    "dateModified": "2026-12-11",
+    "freshness_tier": "semi_annual"
+  },
+  "zh": {
+    "designSkin": "hub",
+    "theme": "工具与界面",
+    "title": "本地大模型开发技术栈:Ollama、vLLM、llama.cpp 与 Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-zh.webp",
+    "seoTitle": "本地大模型开发技术栈",
+    "intro": "本地大模型开发栈分三层:在您的硬件上提供模型的运行时、供工具调用的 API,以及编辑器集成。本文介绍从单台笔记本到共享 GPU 服务器的三种配置,并列出各自使用的工具、许可证和最新版本。",
+    "metaDescription": "三级本地大模型开发栈:单机用 Ollama,共享服务器用 vLLM,编辑器用 Continue。含版本、许可证和搭建步骤。",
+    "twitterDescription": "三级本地大模型开发栈:单机用 Ollama,共享服务器用 vLLM,编辑器用 Continue。含版本、许可证和搭建步骤。",
+    "publishDate": "2026-04-05",
+    "readTime": "阅读约10分钟",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "Developer Stack",
+    "toc": [
+      {
+        "label": "核心要点",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "工具与许可证",
+        "anchor": "#tools"
+      },
+      {
+        "label": "第 1 级:Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "第 2 级:vLLM 服务器",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "第 3 级:团队服务",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "编辑器集成",
+        "anchor": "#ide"
+      },
+      {
+        "label": "调试与监控",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "合规",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "#faq"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "来源",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "本地大模型开发技术栈",
+      "description": "三级本地大模型开发栈:单机用 Ollama,共享服务器用 vLLM,编辑器用 Continue。含版本、许可证和搭建步骤。",
+      "url": "https://www.promptquorum.com/zh/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "name": "PromptQuorum"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': '개발자를 위한 최고의 로컬 LLM 스택 (2026년 7월)',
-        'description': '프로덕션 수준 로컬 LLM 스택: vLLM, FastAPI API 서버, VS Code Copilot과의 IDE 통합, 실시간 코드 완성, 초당 30-50 토큰.',
-        'url': 'https://www.promptquorum.com/local-llms/local-llm-developer-stack',
-        'datePublished': '2026-04-05',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Advanced',
-        'about': [
-          { '@type': 'SoftwareApplication', 'name': 'vLLM' },
-          { '@type': 'SoftwareApplication', 'name': 'FastAPI' },
-          { '@type': 'SoftwareApplication', 'name': 'Ollama' },
-          { '@type': 'SoftwareApplication', 'name': 'Continue.dev' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': '로컬 LLM 개발자 스택 설정 방법',
-        'totalTime': 'PT120M',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Ollama 설치 (1단계)', 'text': 'macOS에서 `brew install ollama`를 실행하거나 Windows 설치 프로그램을 다운로드하십시오. 그런 다음 `ollama run llama3.2`를 실행하여 로컬 모델을 시작하십시오.' },
-          { '@type': 'HowToStep', 'name': 'vLLM 설치 (2단계)', 'text': 'Python 3.10+ 이상을 설치하고 `pip install vllm torch`를 실행하십시오. `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000` 명령으로 서버를 시작하십시오.' },
-          { '@type': 'HowToStep', 'name': 'IDE 통합 설정', 'text': 'VS Code에 Continue 확장을 설치하십시오. API 엔드포인트를 `http://localhost:8000/v1`로, 모델 이름을 `meta-llama/Llama-3.3-8B-Instruct`로 설정하십시오.' },
-          { '@type': 'HowToStep', 'name': '3단계 프로덕션 스택 설정', 'text': 'vLLM 인스턴스 2개를 배포하고, nginx 로드 밸런서를 구성하고, Prometheus 메트릭 수집을 설정하고, 사용자별 속도 제한을 추가하십시오.' },
-          { '@type': 'HowToStep', 'name': '모니터링 및 디버깅', 'text': 'OOM 및 CUDA 오류에 대한 vLLM stdout 로그를 확인하십시오. 요청 지연 시간 및 토큰 처리량 추적을 위해 Prometheus /metrics 엔드포인트를 사용하십시오.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '어떤 단계를 사용해야 합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '혼자 사용하는 경우 1단계, 단일 개발자 + IDE 통합은 2단계, 팀 + 24/7 서비스는 3단계를 사용하십시오.' } },
-          { '@type': 'Question', 'name': 'Ollama 대신 vLLM을 사용할 수 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '가능합니다만 설정이 더 복잡합니다. vLLM은 더 빠르고(배치 처리) 더 유연합니다(Python API).' } },
-          { '@type': 'Question', 'name': '여러 GPU에서 모델을 서빙하려면 어떻게 해야 합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'vLLM: `--tensor-parallel-size 2`. 모델을 2개의 GPU에 분산하여 처리량을 2배로 늘립니다.' } },
-          { '@type': 'Question', 'name': 'vLLM이 OOM 오류를 발생시키면 어떻게 해야 합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '더 작은 양자화(Q4 대 Q8)를 사용하거나, 배치 크기를 줄이거나, 모델당 VRAM 할당량을 줄이십시오. `nvidia-smi`를 확인하십시오.' } },
-          { '@type': 'Question', 'name': '3단계는 프로덕션 준비가 되어 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '모니터링을 추가하면 가능합니다. Prometheus, Grafana, 알림(Alertmanager)을 추가하십시오. 표준 인프라 패턴입니다.' } },
-        ],
-      },
-      gammaEmbedUrl: '/presentations/local-llm-developer-stack-static.html',
-      gammaDescription: '아래 슬라이드 덱은 3단계 로컬 LLM 개발자 스택(Ollama → vLLM API → 프로덕션 멀티 사용자), VS Code 및 Cursor와의 IDE 통합, Prometheus를 사용한 디버깅 및 모니터링, 지역별 컴플라이언스 맥락을 다룹니다. PDF를 로컬 LLM 개발자 스택 참조 카드로 다운로드하십시오.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '프로덕션 수준의 로컬 LLM 추론을 구축하는 개발자는 실시간 코드 완성, 배치 처리, 벤더 종속 없는 OpenAI API 호환성을 위해 vLLM + FastAPI + VS Code Copilot 확장을 사용해야 하며, 일회성 스크립트에는 더 간단한 Ollama + llama.cpp CLI 조합을 사용하면 됩니다.' },
-            { type: 'plain-terms', text: '필요에 따라 개발용 로컬 AI를 설정하는 방법은 두 가지입니다. 빠른 스크립트를 실행하거나 프롬프트를 테스트하고 싶을 뿐이라면 Ollama CLI로 몇 분 만에 시작할 수 있습니다. 네트워크로 제공되고 많은 요청을 처리하며 에디터에 통합되는 진짜 프로덕션 API처럼 느껴져야 하는 무언가를 만들고 있다면, FastAPI 서버 뒤에 있는 vLLM이 확장 가능한 스택입니다.' },
-          ],
-          items: [
-            '**1단계 (간단):** `ollama run llama3.2` + OpenWebUI. 코드 불필요.',
-            '**2단계 (표준):** vLLM + FastAPI 래퍼. Python 3.10+, pip으로 패키지 2개 설치, 30분 설정.',
-            '**3단계 (프로덕션):** vLLM + nginx 로드 밸런서 + 모니터링(Prometheus). 멀티 GPU, 멀티 사용자, 결함 허용.',
-            '**IDE 통합:** vLLM OpenAI API 엔드포인트와 함께 VS Code Copilot 또는 Cursor 사용.',
-            '**배치 처리:** 한 번에 프롬프트 10개 전송, 10개의 응답을 병렬로 수신(순차 처리 아님).',
-            '**비용:** 무료(오픈소스) 대 월 $20(Claude Pro) 또는 월 $200(대규모 팀 클라우드).',
-            '**속도:** 2단계는 코딩에서 초당 30-50 토큰 달성. 3단계는 사용자 전체에서 초당 200+ 토큰 달성.',
-            '**복잡도:** 1단계(1/10), 2단계(4/10), 3단계(8/10).',
-          ],
-        },
-        'tiers': {
-          id: 'tiers',
-          title: '3단계 구성',
-          content: '사용 사례에 따라 선택하십시오:',
-          items: [
-            '**1단계:** 개인 개발자, 일반적인 채팅, API 서버 불필요. Ollama + 채팅 UI.',
-            '**2단계:** 단일 개발자, IDE 통합, 커스텀 스크립트. vLLM + FastAPI.',
-            '**3단계:** 팀 배포, 개발자 5명 이상, 상시 서비스. vLLM + nginx + 모니터링.',
-          ],
-        },
-        'tier1': {
-          id: 'tier1',
-          title: '1단계: CLI 빠른 시작 (5분)',
-          numberedItems: [
-            '`brew install ollama` (macOS) 또는 Windows 설치 프로그램 다운로드.',
-            '`ollama run llama3.2` (8B 모델 다운로드 및 실행).',
-            '브라우저 열기: `http://localhost:11434` (Ollama 웹 UI).',
-            '채팅 시작. 완료.',
-          ],
-          content: '코딩용: VS Code 확장 "Continue" (`continue.dev`)를 설치하고, Ollama API에 연결하면 실시간 코드 완성을 받을 수 있습니다.',
-        },
-        'tier2': {
-          id: 'tier2',
-          title: '2단계: FastAPI API 서버 (30분)',
-          numberedItems: [
-            'Python 3.10+ 설치: `python --version`.',
-            'vLLM 설치: `pip install vllm torch`.',
-            'vLLM 서버 시작: `python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-3.3-8B-Instruct --port 8000`.',
-            '엔드포인트 테스트: `curl http://localhost:8000/v1/chat/completions -d \'{"model": "Llama-3.1-8B-Instruct", "messages": [{"role": "user", "content": "Write Python code for Fibonacci"}]}\' -H "Content-Type: application/json"`.',
-            'IDE 통합: Copilot 확장을 `http://localhost:8000`으로 연결.',
-            '배치 요청: 여러 프롬프트를 병렬로 전송, vLLM이 한꺼번에 처리.',
-          ],
-          content: 'FastAPI를 사용하는 이유: OpenAI 호환 엔드포인트. 코드에서 실제 OpenAI API의 대체 드롭인.',
-        },
-        'tier3': {
-          id: 'tier3',
-          title: '3단계: 프로덕션 멀티 사용자 (2시간)',
-          numberedItems: [
-            '별도의 GPU에 vLLM 인스턴스 2개 배포(GPU 0, GPU 1).',
-            '양쪽 인스턴스에 요청을 분산하도록 nginx 구성.',
-            '메트릭 수집을 위해 Prometheus 설정(요청 지연 시간, 초당 토큰, 오류).',
-            '사용자별 속도 제한 추가(토큰 버킷 알고리즘).',
-            '10Gbps 네트워크를 갖춘 클라우드 VM 또는 온프레미스 서버에 배포.',
-            'Grafana 대시보드로 모니터링(선택 사항).',
-          ],
-          content: '듀얼 GPU 장비에서 동시 개발자 50명 이상 처리 가능(각각 초당 5 토큰). 비용: 전기료만 해당(24/7 운영 시 월 약 $100).',
-        },
-        'ide': {
-          id: 'ide',
-          title: 'IDE 통합 (VS Code, Cursor)',
-          content: [
-            '**실시간 코드 완성 설정:**',
-            '대안(네이티브 IDE 지원): Cursor 에디터는 로컬 LLM을 기본 지원합니다(확장 불필요).',
-          ],
-          numberedItems: [
-            '"Continue" 확장 설치(`continue.dev`).',
-            '확장 설정을 열고, 커스텀 API 구성: `http://localhost:8000/v1` (vLLM 엔드포인트).',
-            '모델 이름을 vLLM 서버에 맞게 설정(`meta-llama/Llama-3.3-8B-Instruct`).',
-            'Ctrl+Shift+Space(또는 cmd+shift+space)를 눌러 완성 트리거.',
-            '완성이 실시간으로 스트리밍됩니다(초당 10-20 토큰).',
-          ],
-        },
-        'monitoring': {
-          id: 'monitoring',
-          title: '디버깅 및 모니터링',
-          items: [
-            '**vLLM 로그:** 오류에 대한 stdout 확인(모델 로딩, OOM, CUDA 오류).',
-            '**Prometheus 메트릭:** vLLM이 `/metrics` 엔드포인트 노출(요청 수, 지연 시간 히스토그램, 생성된 토큰).',
-            '**토큰 카운팅:** 전송 전에 `tiktoken` 라이브러리로 토큰 수 계산(OOM 예기치 않은 상황 방지).',
-            '**지연 시간 프로파일링:** vLLM 호출 전후에 타임스탬프 로깅을 추가하여 병목 현상 파악.',
-          ],
-        },
-        'regional': {
-          id: 'regional',
-          title: '지역별 맥락 및 컴플라이언스',
-          items: [
-            '**EU / GDPR (유럽):** 로컬 추론은 GDPR 제28조를 충족합니다 -- 데이터가 인프라를 벗어나지 않습니다. DPA 불필요. 의료, 법률, 금융 워크로드에 권장됩니다. 독일 기업 배포를 위한 BSI-Grundschutz-Kataloge 인증.',
-            '**일본 / METI:** 2024년 METI AI 거버넌스 가이드라인은 민감한 기업 데이터를 위한 온프레미스 추론을 권장합니다. vLLM + 3단계 설정은 METI 감사 추적 요건을 충족합니다.',
-            '**중국 / PIPL:** 중국 개인정보보호법(2021)은 데이터 거주지를 의무화합니다. 2/3단계 로컬 스택은 모든 추론을 국내에 유지합니다. Alibaba Cloud 및 Tencent Cloud GPU 인스턴스와 호환됩니다.',
-            '**미국:** 2026년 기준 연방 AI 데이터 거주지 의무 없음. HIPAA 적용 기관은 PHI가 통제된 인프라를 벗어나지 않도록 해야 합니다 -- 2/3단계는 기본적으로 이를 충족합니다.',
-          ],
-        },
-        'mistakes': {
-          title: '일반적인 설정 실수',
-          items: [
-            '다른 프로세스(Discord, 게임)와 동일한 GPU에서 vLLM 실행. GPU 메모리 부족 오류 발생.',
-            '타임아웃 없이 요청 전송. vLLM이 중단되면 클라이언트도 영원히 중단됩니다. 항상 요청에 `timeout=60`을 설정하십시오.',
-            'vLLM이 여러 GPU에서 자동으로 확장된다고 가정. 명시적인 `--tensor-parallel-size` 플래그 필요.',
-            '멀티 GPU에서 CUDA_VISIBLE_DEVICES 설정 누락. vLLM은 기본적으로 모든 GPU를 사용합니다.',
-            '2026년에 Llama 3.3 모델 사용. Meta는 2026년 1월 상업적 사용에서 Llama 3.3을 폐기했습니다. Apache 2.0 라이선스로 제한 없는 Llama 3.1 8B Instruct를 사용하십시오.',
-            '**Llama 3.3를 사용할 수 있을 때 Llama 3.3을 사용하는 경우.** Llama 3.1 8B Instruct는 더 나은 명령어 따르기 기능을 제공하며, 권장 기본값입니다. `ollama run llama3.1:8b-instruct`를 사용하십시오.',
-          ],
-        },
-        'faqSection': {
-          id: 'faq',
-          title: '자주 묻는 질문',
-          faqs: [
-            { q: '어떤 단계를 사용해야 합니까?', a: '혼자 사용하는 경우 1단계, 단일 개발자 + IDE 통합은 2단계, 팀 + 24/7 서비스는 3단계를 사용하십시오.' },
-            { q: 'Ollama 대신 vLLM을 사용할 수 있습니까?', a: '가능합니다만 설정이 더 복잡합니다. vLLM은 더 빠르고(배치 처리) 더 유연합니다(Python API).' },
-            { q: '여러 GPU에서 모델을 서빙하려면 어떻게 해야 합니까?', a: 'vLLM: `--tensor-parallel-size 2`. 모델을 2개의 GPU에 분산하여 처리량을 2배로 늘립니다.' },
-            { q: 'vLLM 추론 위에서 파인튜닝할 수 있습니까?', a: '불가능합니다. 파인튜닝은 별도로(HuggingFace Transformers), 그런 다음 파인튜닝된 모델을 vLLM에 로드하십시오.' },
-            { q: 'vLLM이 OOM 오류를 발생시키면 어떻게 해야 합니까?', a: '더 작은 양자화(Q4 대 Q8)를 사용하거나, 배치 크기를 줄이거나, 모델당 VRAM 할당량을 줄이십시오. `nvidia-smi`를 확인하십시오.' },
-            { q: '3단계는 프로덕션 준비가 되어 있습니까?', a: '모니터링을 추가하면 가능합니다. Prometheus, Grafana, 알림(Alertmanager)을 추가하십시오. 표준 인프라 패턴입니다.' },
-          ],
-        },
-        'relatedReading': {
-          id: 'related',
-          title: '관련 자료',
-          items: [
-            '[로컬 LLM을 위한 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) -- IDE 선택: 로컬 LLM을 지원하는 Cursor, Continue.dev, Cody, Tabnine.',
-            '[로컬 LLM으로 OpenAI 호환 API 사용](/ko/local-llms/local-llm-openai-compatible-api)',
-            '[Ollama 설치 및 설정 가이드](/ko/local-llms/how-to-install-ollama)',
-            '[VS Code 및 Cursor와 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)',
-            '[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora)',
-            '[헤드리스 로컬 LLM: UI 없이 모델 실행하기 (2026)](/ko/local-llms/headless-local-llms) -- 헤드리스 로컬 LLM 배포',
-            '[Xinference: Llama, Qwen 및 ChatGLM 로컬 실행](/ko/local-llms/xinference-llama-qwen-chatglm-mistral) -- Xinference로 오픈소스 모델을 배포하세요.',
-          ],
-        },
-        'sources': {
-          id: 'sources',
-          title: '출처',
-          items: [
-            '[vLLM OpenAI 호환 서버 문서](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) -- 공식 vLLM API 서버 설정 가이드',
-            '[Continue.dev 구성 문서](https://docs.continue.dev/reference/Model%20Providers/openai) -- 커스텀 OpenAI 엔드포인트를 위한 IDE 확장 구성',
-            '[Meta Llama 3.3 모델 카드](https://ai.meta.com/llama/) -- Meta. 업데이트된 instruct 모델, Apache 2.0. Llama 3.1 8B 권장 대체 모델.',
-            '[Qwen3-Coder 모델 카드](https://huggingface.co/Qwen/Qwen3-Coder-7B-Instruct) -- Alibaba. 82% HumanEval, Apache 2.0 라이선스. 테스트 기준 8 GB VRAM 미만에서 가장 뛰어난 성능의 코딩 모델.',
-          ],
-        },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': '개발자를 위한 최고의 로컬 LLM 스택 (2026년 7월)',
-        'itemListElement': [
-          { '@type': 'ListItem', position: 1, name: '1단계 (간단): `ollama run llama3.2` + OpenWebUI. 코드 불필요.' },
-          { '@type': 'ListItem', position: 2, name: '2단계 (표준): vLLM + FastAPI 래퍼. Python 3.10+, pip으로 패키지 2개 설치, 30분 설정.' },
-          { '@type': 'ListItem', position: 3, name: '3단계 (프로덕션): vLLM + nginx 로드 밸런서 + 모니터링(Prometheus). 멀티 GPU, 멀티 사용자, 결함 허용.' },
-          { '@type': 'ListItem', position: 4, name: 'IDE 통합: vLLM OpenAI API 엔드포인트와 함께 VS Code Copilot 또는 Cursor 사용.' },
-          { '@type': 'ListItem', position: 5, name: '배치 처리: 한 번에 프롬프트 10개 전송, 10개의 응답을 병렬로 수신(순차 처리 아님).' },
-          { '@type': 'ListItem', position: 6, name: '비용: 무료(오픈소스) 대 월 $20(Claude Pro) 또는 월 $200(대규모 팀 클라우드).' },
-          { '@type': 'ListItem', position: 7, name: '속도: 2단계는 코딩에서 초당 30-50 토큰 달성. 3단계는 사용자 전체에서 초당 200+ 토큰 달성.' },
-          { '@type': 'ListItem', position: 8, name: '복잡도: 1단계(1/10), 2단계(4/10), 3단계(8/10).' },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-  };
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "本地大模型开发技术栈",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "第 1 级:单机运行 Ollama",
+          "text": "从 [ollama.com/download](https://ollama.com/download) 安装 Ollama,并用 `ollama --version` 确认。 从 [Ollama 模型库](https://ollama.com/library)选择适合您显存的模型,然后运行 `ollama run qwen2.5-coder:7b`。首次运行会下载权重。 用 `curl http://localhost:11434/api/tags` 检查 API。兼容 OpenAI 的基础 URL 是 `http://localhost:11434/v1`。 用 `ollama ps` 查看已加载的模型以及它运行在 GPU 还是 CPU 上。"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "第 2 级:面向个人或小团队的 vLLM 服务器",
+          "text": "创建虚拟环境并安装 vLLM:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。 为服务器定义令牌:`export TOKEN=replace-with-a-long-random-string`。 在回环接口上启动服务器:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。模型的许可证列在其 Hugging Face 模型卡上。 列出模型:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。 发送聊天请求:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。 聊天请求需要聊天模板。如果模型没有自带,用 `--chat-template <file>` 传入。"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "第 3 级:面向团队的共享服务",
+          "text": "每组 GPU 运行一个 vLLM 实例。要把一个模型拆分到 N 张 GPU,设置 `--tensor-parallel-size N`;vLLM 不会自动这样做。 在前面放置 nginx 等反向代理,配置 TLS、身份验证和按用户限流(例如 `limit_req`)。 用 Prometheus 采集每个实例的 `/metrics` 端点(请求数、延迟、生成的 tokens)。 把实例绑定到私有接口,只让代理可访问。 固定工具和模型的版本,并保留上一个版本以便回滚。"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "该选 Ollama 还是 vLLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama 适合一个人在一台机器上用。vLLM 适合多人调用的共享 GPU 服务器。两者都为受支持的请求类型提供兼容 OpenAI 的端点。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "vLLM 前面需要 FastAPI 吗?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。vLLM 自己提供兼容 OpenAI 的端点。只有需要自定义逻辑时才加包装层。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama 的默认上下文长度是多少?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "取决于显存:据 Ollama 文档,低于 24 GiB 为 4k tokens,24 GiB 起为 32k,48 GiB 起为 256k。用 OLLAMA_CONTEXT_LENGTH 修改。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以把服务器开放给团队吗?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "只能放在身份验证和 TLS 之后,例如反向代理。绑定到 0.0.0.0 的服务器默认没有身份验证。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这些工具用什么许可证?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama 和 llama.cpp 用 MIT;vLLM 和 Continue 用 Apache-2.0;Open WebUI 用带品牌条款、类似 BSD-3-Clause 的许可证。模型有各自的许可证。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "本地技术栈能让公司代码合规吗?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本身不能。它可以把单独的模型供应商从链路中去掉,但法律依据、安全和文档仍然适用。请参阅我们的合规页面;不构成法律意见。"
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "本地开发栈通常从单机 Ollama 开始,当团队需要共享的兼容 OpenAI 服务器时转向 vLLM,并通过 Continue 等扩展连接编辑器。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "选择一个运行模型的程序(个人用 Ollama,团队服务器用 vLLM),把编辑器扩展指向它的本地地址;在加上身份验证之前,保持服务器私有。"
+          }
+        ],
+        "items": [
+          "**第 1 级,单机:** Ollama(MIT 许可证)用 `ollama run <model>` 运行模型,并在 `http://localhost:11434` 提供 API。",
+          "**第 2 级,共享服务器:** vLLM(Apache-2.0)用 `vllm serve <model>` 提供 `/v1/chat/completions` 等兼容 OpenAI 的端点;只有需要自定义逻辑时才需要 FastAPI 包装层。",
+          "**第 3 级,团队服务:** 在带 TLS、身份验证和限流的反向代理之后部署多个 vLLM 实例,并用 Prometheus 采集 `/metrics` 指标。",
+          "**编辑器:** Continue(Apache-2.0)通过 `config.yaml` 把 VS Code 或 JetBrains 连接到 Ollama 或任何兼容 OpenAI 的端点。",
+          "**安全:** 绑定到 0.0.0.0 的 API 除非您自行添加,否则没有身份验证;任何他人可访问的服务器前都要放置身份验证和 TLS。",
+          "**许可证:** 工具与模型的许可证不同;例如 Llama 社区许可证不是 Apache-2.0。请阅读每个模型卡。"
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "这套栈使用哪些工具,许可证是什么?",
+        "content": "版本与日期为 2026-12-11 时 GitHub 上的最新发布:[Ollama](https://github.com/ollama/ollama/releases)、[vLLM](https://github.com/vllm-project/vllm/releases)、[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)、[Open WebUI](https://github.com/open-webui/open-webui/releases)、[Continue](https://github.com/continuedev/continue/releases)。Continue 仓库最近一次推送是 2026-12-09。列出的工具都没有超过三个月未更新,因此不适用停更警告。Open WebUI 的[许可证](https://github.com/open-webui/open-webui/blob/main/LICENSE)类似 BSD-3-Clause,并附有要求保留 Open WebUI 品牌标识的条款;例外包括滚动 30 天内终端用户不超过 50 人、获得书面许可或持有企业许可证。llama.cpp 的 `llama-server` 是另一种运行时,带有兼容 OpenAI 的 HTTP 服务器。",
+        "columns": [
+          "工具",
+          "许可证",
+          "最新版本",
+          "发布日期"
+        ],
+        "rows": [
+          {
+            "工具": "Ollama",
+            "许可证": "MIT",
+            "最新版本": "v0.40.22",
+            "发布日期": "2026-12-05"
+          },
+          {
+            "工具": "vLLM",
+            "许可证": "Apache-2.0",
+            "最新版本": "v0.35.0",
+            "发布日期": "2026-12-08"
+          },
+          {
+            "工具": "llama.cpp",
+            "许可证": "MIT",
+            "最新版本": "v1.1.1",
+            "发布日期": "2026-12-04"
+          },
+          {
+            "工具": "Open WebUI",
+            "许可证": "BSD-3-Clause + branding clause",
+            "最新版本": "v0.14.0",
+            "发布日期": "2026-12-07"
+          },
+          {
+            "工具": "Continue",
+            "许可证": "Apache-2.0",
+            "最新版本": "v2.0.0-vscode",
+            "发布日期": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "第 1 级:单机运行 Ollama",
+        "numberedItems": [
+          "从 [ollama.com/download](https://ollama.com/download) 安装 Ollama,并用 `ollama --version` 确认。",
+          "从 [Ollama 模型库](https://ollama.com/library)选择适合您显存的模型,然后运行 `ollama run qwen2.5-coder:7b`。首次运行会下载权重。",
+          "用 `curl http://localhost:11434/api/tags` 检查 API。兼容 OpenAI 的基础 URL 是 `http://localhost:11434/v1`。",
+          "用 `ollama ps` 查看已加载的模型以及它运行在 GPU 还是 CPU 上。"
+        ],
+        "content": "Ollama 的默认上下文长度取决于可用显存:低于 24 GiB 为 4k tokens,24 GiB 起为 32k,48 GiB 起为 256k([Ollama 文档](https://docs.ollama.com/context-length))。启动服务器时用 `OLLAMA_CONTEXT_LENGTH` 修改。Ollama 默认只监听 localhost;设置 `OLLAMA_HOST=0.0.0.0` 会把没有身份验证的 API 暴露给您的网络。"
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "第 2 级:面向个人或小团队的 vLLM 服务器",
+        "numberedItems": [
+          "创建虚拟环境并安装 vLLM:`python -m venv .venv && source .venv/bin/activate && pip install vllm`。",
+          "为服务器定义令牌:`export TOKEN=replace-with-a-long-random-string`。",
+          "在回环接口上启动服务器:`vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`。模型的许可证列在其 Hugging Face 模型卡上。",
+          "列出模型:`curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`。",
+          "发送聊天请求:`curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`。",
+          "聊天请求需要聊天模板。如果模型没有自带,用 `--chat-template <file>` 传入。"
+        ],
+        "content": "vLLM 本身就提供兼容 OpenAI 的端点,除非需要自定义逻辑,否则不必加 FastAPI 包装层。兼容性仅限受支持的端点(chat completions、completions、embeddings 及 [vLLM 文档](https://docs.vllm.ai/en/latest/serving/online_serving/)列出的其他端点);超出这些的客户端功能可能无法使用。安装前请在文档中核对受支持的硬件以及 Python 和 CUDA 版本。`--host 127.0.0.1` 让服务器仅限本机;如果为其他机器绑定到 0.0.0.0,除非设置 `--api-key` 并添加 TLS,否则 API 无需身份验证即可访问。"
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "第 3 级:面向团队的共享服务",
+        "numberedItems": [
+          "每组 GPU 运行一个 vLLM 实例。要把一个模型拆分到 N 张 GPU,设置 `--tensor-parallel-size N`;vLLM 不会自动这样做。",
+          "在前面放置 nginx 等反向代理,配置 TLS、身份验证和按用户限流(例如 `limit_req`)。",
+          "用 Prometheus 采集每个实例的 `/metrics` 端点(请求数、延迟、生成的 tokens)。",
+          "把实例绑定到私有接口,只让代理可访问。",
+          "固定工具和模型的版本,并保留上一个版本以便回滚。"
+        ],
+        "content": "容量取决于模型、GPU、上下文长度和并发数。在向团队承诺任何数字之前,请在自己的硬件上用自己的提示词实测。"
+      },
+      "ide": {
+        "id": "ide",
+        "title": "如何连接编辑器?",
+        "content": [
+          "Continue 是适用于 VS Code 和 JetBrains 的开源扩展。其 `config.yaml` 列出模型及其角色;格式在不同版本间会变化,请查看 [docs.continue.dev](https://docs.continue.dev)。",
+          "对于 vLLM 服务器,添加一个模型:`provider: openai`、`apiBase: http://127.0.0.1:8000/v1`,并把令牌作为 `apiKey`。对于 Cursor、GitHub Copilot 等其他编辑器,请阅读各厂商关于自定义模型端点的文档;支持情况不同,部分请求可能仍会经过厂商的服务器。"
+        ],
+        "numberedItems": [
+          "从编辑器的扩展市场安装 Continue 扩展。",
+          "打开其 `config.yaml`,添加下面的模型配置块。",
+          "为聊天、编辑和自动补全选择该模型。",
+          "用一个简短提示词测试,并通过 `ollama ps` 或 vLLM 日志确认请求已到达。"
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "如何调试和监控?",
+        "items": [
+          "**日志:** vLLM 输出到 stdout(模型加载、内存不足和 CUDA 错误)。Ollama 服务器日志的位置因操作系统而异;参见 [Ollama 故障排查文档](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md)。",
+          "**指标:** vLLM 在 `/metrics` 提供 Prometheus 指标。",
+          "**Token 计数:** 使用您所用模型自带的分词器;其他厂商分词器的计数可能不同。",
+          "**延迟:** 在客户端记录每次请求前后的时间戳,找出耗时所在。"
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "本地技术栈能满足我们的合规需求吗?",
+        "items": [
+          "在您掌控的硬件上运行模型,意味着提示词和代码发往您自己运营的服务器,而不是单独的模型供应商。这可能简化合规评估,但本身并不会满足 GDPR、HIPAA、PIPL 或其他规则。",
+          "检查遥测、更新检查、插件,以及通过厂商服务转发请求的编辑器功能。各框架的具体要求见[本地大模型企业合规指南](/zh/local-llms/enterprise-compliance-local-llms)。不构成法律意见。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见的配置错误",
+        "items": [
+          "与游戏或其他重负载进程共用 GPU,可能导致内存不足错误。",
+          "发送客户端请求时不设超时;请设置(例如 Python `requests` 中的 `timeout=60`)。",
+          "以为 vLLM 会自动把模型分到多张 GPU;这需要 `--tensor-parallel-size`。",
+          "把服务器绑定到 0.0.0.0 却没有身份验证和 TLS。",
+          "以为 Ollama 的默认上下文长度是固定的;它取决于显存。",
+          "把工具许可证当成模型许可证;每个模型在其模型卡上有自己的许可证。"
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "该选 Ollama 还是 vLLM?",
+            "a": "Ollama 适合一个人在一台机器上用。vLLM 适合多人调用的共享 GPU 服务器。两者都为受支持的请求类型提供兼容 OpenAI 的端点。"
+          },
+          {
+            "q": "vLLM 前面需要 FastAPI 吗?",
+            "a": "不需要。vLLM 自己提供兼容 OpenAI 的端点。只有需要自定义逻辑时才加包装层。"
+          },
+          {
+            "q": "Ollama 的默认上下文长度是多少?",
+            "a": "取决于显存:据 Ollama 文档,低于 24 GiB 为 4k tokens,24 GiB 起为 32k,48 GiB 起为 256k。用 OLLAMA_CONTEXT_LENGTH 修改。"
+          },
+          {
+            "q": "可以把服务器开放给团队吗?",
+            "a": "只能放在身份验证和 TLS 之后,例如反向代理。绑定到 0.0.0.0 的服务器默认没有身份验证。"
+          },
+          {
+            "q": "这些工具用什么许可证?",
+            "a": "Ollama 和 llama.cpp 用 MIT;vLLM 和 Continue 用 Apache-2.0;Open WebUI 用带品牌条款、类似 BSD-3-Clause 的许可证。模型有各自的许可证。"
+          },
+          {
+            "q": "本地技术栈能让公司代码合规吗?",
+            "a": "本身不能。它可以把单独的模型供应商从链路中去掉,但法律依据、安全和文档仍然适用。请参阅我们的合规页面;不构成法律意见。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "延伸阅读",
+        "items": [
+          "[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm)",
+          "[本地LLM与OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api)",
+          "[Ollama安装与配置指南](/zh/local-llms/how-to-install-ollama)",
+          "[在VS Code和Cursor中使用本地LLM](/zh/local-llms/local-llms-with-vscode-cursor)",
+          "[使用LoRA对本地LLM进行微调](/zh/local-llms/fine-tuning-local-llms-lora)",
+          "[Headless本地LLMs: 无界面运行模型 (2026)](/zh/local-llms/headless-local-llms) -- 无界面本地LLM部署",
+          "[Xinference: 本地运行Llama、Qwen和ChatGLM](/zh/local-llms/xinference-llama-qwen-chatglm-mistral) -- 通過Xinference部署开源模型。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "参考资料",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "本地大模型开发技术栈",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "第 1 级:单机 Ollama",
+          "description": "Ollama 在 localhost 提供模型和 API。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "第 2 级:vLLM 服务器",
+          "description": "vLLM 在 GPU 硬件上提供兼容 OpenAI 的端点。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "第 3 级:团队共享服务",
+          "description": "反向代理、身份验证和指标让 vLLM 成为团队服务。"
+        }
+      ]
+    },
+    "leadAnswerBlock": "**先在一台机器上用 Ollama;当多名开发者需要在 GPU 硬件上共享一个兼容 OpenAI 的服务器时,改用 vLLM;通过 Continue 等扩展连接编辑器。工具的许可证与模型的许可证是分开的,两者都要查看。**",
+    "dateModified": "2026-12-11",
+    "freshness_tier": "semi_annual"
+  },
+  "ko": {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "도구 및 인터페이스",
+    "title": "로컬 LLM 개발 스택: Ollama, vLLM, llama.cpp, Continue",
+    "heroImage": "/images/local-llm-developer-stack-overview-hero-ko.webp",
+    "seoTitle": "로컬 LLM 개발 스택",
+    "intro": "로컬 LLM 개발 스택은 세 계층입니다. 자체 하드웨어에서 모델을 제공하는 런타임, 도구가 호출하는 API, 에디터 연동입니다. 이 페이지는 노트북 한 대부터 공유 GPU 서버까지 세 가지 구성을, 각각이 쓰는 도구, 라이선스, 최신 릴리스와 함께 설명합니다.",
+    "metaDescription": "3단계 로컬 LLM 개발 스택: 한 대는 Ollama, 공유 서버는 vLLM, 에디터는 Continue. 버전, 라이선스, 설정 단계.",
+    "twitterDescription": "3단계 로컬 LLM 개발 스택: 한 대는 Ollama, 공유 서버는 vLLM, 에디터는 Continue. 버전, 라이선스, 설정 단계.",
+    "publishDate": "2026-04-05",
+    "leadAnswerBlock": "**한 대의 기기에서 Ollama로 시작하고, 여러 개발자가 GPU 하드웨어의 공유 OpenAI 호환 서버를 필요로 하면 vLLM으로 옮기고, Continue 같은 확장 프로그램으로 에디터를 연결합니다. 도구의 라이선스와 모델의 라이선스는 별개이므로 둘 다 확인하십시오.**",
+    "audience": "프로덕션 또는 엔터프라이즈 환경에서 로컬 LLM을 배포하는 엔지니어",
+    "readTime": "10분",
+    "educationalLevel": "Advanced",
+    "primaryTerm": "개발자 스택",
+    "aboutTopics": [
+      "로컬 LLM",
+      "개발자 스택",
+      "vLLM",
+      "FastAPI",
+      "IDE 통합"
+    ],
+    "toc": [
+      {
+        "label": "핵심 내용",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "도구와 라이선스",
+        "anchor": "#tools"
+      },
+      {
+        "label": "1단계: Ollama",
+        "anchor": "#tier1"
+      },
+      {
+        "label": "2단계: vLLM 서버",
+        "anchor": "#tier2"
+      },
+      {
+        "label": "3단계: 팀 서비스",
+        "anchor": "#tier3"
+      },
+      {
+        "label": "에디터 연동",
+        "anchor": "#ide"
+      },
+      {
+        "label": "디버깅과 모니터링",
+        "anchor": "#monitoring"
+      },
+      {
+        "label": "컴플라이언스",
+        "anchor": "#compliance"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "자주 묻는 질문",
+        "anchor": "#faq"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "출처",
+        "anchor": "#sources"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "로컬 LLM 개발 스택",
+      "description": "3단계 로컬 LLM 개발 스택: 한 대는 Ollama, 공유 서버는 vLLM, 에디터는 Continue. 버전, 라이선스, 설정 단계.",
+      "url": "https://www.promptquorum.com/local-llms/local-llm-developer-stack",
+      "datePublished": "2026-04-05",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Kuepper",
+        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Advanced",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "vLLM"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FastAPI"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Continue.dev"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "로컬 LLM 개발 스택",
+      "totalTime": "PT120M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "1단계: 한 대의 기기에서 Ollama",
+          "text": "[ollama.com/download](https://ollama.com/download)에서 Ollama를 설치하고 `ollama --version`으로 확인합니다. [Ollama 라이브러리](https://ollama.com/library)에서 VRAM에 맞는 모델을 고른 뒤 `ollama run qwen2.5-coder:7b`를 실행합니다. 처음 실행하면 가중치를 내려받습니다. `curl http://localhost:11434/api/tags`로 API를 확인합니다. OpenAI 호환 기본 URL은 `http://localhost:11434/v1`입니다. `ollama ps`로 무엇이 로드되었고 GPU와 CPU 중 어디서 실행되는지 확인합니다."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "2단계: 개인 또는 소규모 팀용 vLLM 서버",
+          "text": "가상 환경을 만들고 vLLM을 설치합니다: `python -m venv .venv && source .venv/bin/activate && pip install vllm`. 서버용 토큰을 정의합니다: `export TOKEN=replace-with-a-long-random-string`. 루프백 인터페이스에서 서버를 시작합니다: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. 모델의 라이선스는 Hugging Face 모델 카드에 나와 있습니다. 모델을 나열합니다: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`. 채팅 요청을 보냅니다: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`. 채팅 요청에는 채팅 템플릿이 필요합니다. 모델에 없으면 `--chat-template <file>`로 전달합니다."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "3단계: 팀용 공유 서비스",
+          "text": "GPU 그룹마다 vLLM 인스턴스를 하나씩 실행합니다. 모델 하나를 N개의 GPU에 나누려면 `--tensor-parallel-size N`을 설정합니다. vLLM이 자동으로 하지는 않습니다. nginx 같은 리버스 프록시를 앞에 두고 TLS, 인증, 사용자별 요청 제한(예: `limit_req`)을 설정합니다. 각 인스턴스의 `/metrics` 엔드포인트를 Prometheus로 수집합니다(요청 수, 지연 시간, 생성 토큰). 인스턴스를 프라이빗 인터페이스에 바인딩해 프록시만 접근할 수 있게 합니다. 도구와 모델의 버전을 고정하고, 롤백을 위해 이전 버전을 유지합니다."
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ollama와 vLLM 중 무엇을 써야 합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama는 한 대의 기기를 쓰는 한 사람에게 맞습니다. vLLM은 여러 사람이 호출하는 공유 GPU 서버에 맞습니다. 둘 다 지원되는 요청 유형에 대해 OpenAI 호환 엔드포인트를 제공합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "vLLM 앞에 FastAPI가 필요합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. vLLM이 OpenAI 호환 엔드포인트를 자체적으로 제공합니다. 맞춤 로직이 필요할 때만 래퍼를 추가하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama의 기본 컨텍스트 길이는 얼마입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VRAM에 따라 다릅니다. Ollama 문서에 따르면 24 GiB 미만은 4k 토큰, 24 GiB부터 32k, 48 GiB부터 256k입니다. OLLAMA_CONTEXT_LENGTH로 변경합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "서버를 팀에 공개해도 됩니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "인증과 TLS 뒤에서만(예: 리버스 프록시) 가능합니다. 0.0.0.0에 바인딩한 서버는 기본적으로 인증이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이 도구들은 어떤 라이선스를 씁니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ollama와 llama.cpp는 MIT, vLLM과 Continue는 Apache-2.0, Open WebUI는 브랜딩 조항이 있는 BSD-3-Clause 계열 라이선스입니다. 모델에는 자체 라이선스가 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로컬 스택이면 회사 코드가 규정을 충족합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "그것만으로는 아닙니다. 별도의 모델 공급자를 경로에서 뺄 수는 있지만, 법적 근거, 보안, 문서화는 여전히 적용됩니다. 컴플라이언스 페이지를 참고하십시오. 법률 자문이 아닙니다."
+          }
+        }
+      ]
+    },
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "로컬 개발 스택은 보통 한 대의 기기에서 Ollama로 시작해, 팀이 공유 OpenAI 호환 서버를 필요로 하면 vLLM으로 옮기고, Continue 같은 확장 프로그램으로 에디터에 연결합니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "모델을 실행하는 프로그램(개인은 Ollama, 팀 서버는 vLLM)을 고르고, 에디터 확장 프로그램을 그 로컬 주소로 향하게 하며, 인증을 추가하기 전에는 서버를 비공개로 유지합니다."
+          }
+        ],
+        "items": [
+          "**1단계, 한 대의 기기:** Ollama(MIT 라이선스)는 `ollama run <model>`로 모델을 실행하고 `http://localhost:11434`에서 API를 제공합니다.",
+          "**2단계, 공유 서버:** vLLM(Apache-2.0)은 `vllm serve <model>`로 `/v1/chat/completions` 같은 OpenAI 호환 엔드포인트를 제공합니다. FastAPI 래퍼는 맞춤 로직이 필요할 때만 씁니다.",
+          "**3단계, 팀 서비스:** TLS, 인증, 요청 제한을 갖춘 리버스 프록시 뒤에 여러 vLLM 인스턴스를 두고 `/metrics`의 Prometheus 지표를 수집합니다.",
+          "**에디터:** Continue(Apache-2.0)는 `config.yaml`을 통해 VS Code나 JetBrains를 Ollama 또는 OpenAI 호환 엔드포인트에 연결합니다.",
+          "**보안:** 0.0.0.0에 바인딩한 API는 직접 추가하지 않는 한 인증이 없습니다. 다른 사람이 접근할 수 있는 서버 앞에는 인증과 TLS를 두십시오.",
+          "**라이선스:** 도구와 모델의 라이선스는 다릅니다. 예를 들어 Llama 커뮤니티 라이선스는 Apache-2.0이 아닙니다. 각 모델 카드를 읽으십시오."
+        ]
+      },
+      "tools": {
+        "id": "tools",
+        "title": "스택은 어떤 도구를 쓰고 라이선스는 무엇입니까?",
+        "content": "버전과 날짜는 2026-12-11 기준 GitHub 최신 릴리스입니다: [Ollama](https://github.com/ollama/ollama/releases), [vLLM](https://github.com/vllm-project/vllm/releases), [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), [Open WebUI](https://github.com/open-webui/open-webui/releases), [Continue](https://github.com/continuedev/continue/releases). Continue 저장소의 마지막 push는 2026-12-09입니다. 나열한 도구 중 상위 업데이트가 3개월 넘게 없는 것은 없으므로 정체 경고는 적용되지 않습니다. Open WebUI의 [라이선스](https://github.com/open-webui/open-webui/blob/main/LICENSE)는 BSD-3-Clause 계열이며 Open WebUI 브랜딩 유지를 요구하는 조항이 있습니다. 최근 30일간 최종 사용자가 50명 이하인 배포, 서면 허가, 엔터프라이즈 라이선스는 예외입니다. llama.cpp의 `llama-server`는 OpenAI 호환 HTTP 서버를 갖춘 대체 런타임입니다.",
+        "columns": [
+          "도구",
+          "라이선스",
+          "최신 릴리스",
+          "릴리스 날짜"
+        ],
+        "rows": [
+          {
+            "도구": "Ollama",
+            "라이선스": "MIT",
+            "최신 릴리스": "v0.40.22",
+            "릴리스 날짜": "2026-12-05"
+          },
+          {
+            "도구": "vLLM",
+            "라이선스": "Apache-2.0",
+            "최신 릴리스": "v0.35.0",
+            "릴리스 날짜": "2026-12-08"
+          },
+          {
+            "도구": "llama.cpp",
+            "라이선스": "MIT",
+            "최신 릴리스": "v1.1.1",
+            "릴리스 날짜": "2026-12-04"
+          },
+          {
+            "도구": "Open WebUI",
+            "라이선스": "BSD-3-Clause + branding clause",
+            "최신 릴리스": "v0.14.0",
+            "릴리스 날짜": "2026-12-07"
+          },
+          {
+            "도구": "Continue",
+            "라이선스": "Apache-2.0",
+            "최신 릴리스": "v2.0.0-vscode",
+            "릴리스 날짜": "2026-06-19"
+          }
+        ],
+        "tableFormat": true
+      },
+      "tier1": {
+        "id": "tier1",
+        "title": "1단계: 한 대의 기기에서 Ollama",
+        "numberedItems": [
+          "[ollama.com/download](https://ollama.com/download)에서 Ollama를 설치하고 `ollama --version`으로 확인합니다.",
+          "[Ollama 라이브러리](https://ollama.com/library)에서 VRAM에 맞는 모델을 고른 뒤 `ollama run qwen2.5-coder:7b`를 실행합니다. 처음 실행하면 가중치를 내려받습니다.",
+          "`curl http://localhost:11434/api/tags`로 API를 확인합니다. OpenAI 호환 기본 URL은 `http://localhost:11434/v1`입니다.",
+          "`ollama ps`로 무엇이 로드되었고 GPU와 CPU 중 어디서 실행되는지 확인합니다."
+        ],
+        "content": "Ollama의 기본 컨텍스트 길이는 사용 가능한 VRAM에 따라 다릅니다. 24 GiB 미만은 4k 토큰, 24 GiB부터 32k, 48 GiB부터 256k입니다([Ollama 문서](https://docs.ollama.com/context-length)). 서버를 시작할 때 `OLLAMA_CONTEXT_LENGTH`로 변경합니다. Ollama는 기본적으로 localhost에서 대기하며, `OLLAMA_HOST=0.0.0.0`으로 설정하면 인증 없는 API가 네트워크에 노출됩니다."
+      },
+      "tier2": {
+        "id": "tier2",
+        "title": "2단계: 개인 또는 소규모 팀용 vLLM 서버",
+        "numberedItems": [
+          "가상 환경을 만들고 vLLM을 설치합니다: `python -m venv .venv && source .venv/bin/activate && pip install vllm`.",
+          "서버용 토큰을 정의합니다: `export TOKEN=replace-with-a-long-random-string`.",
+          "루프백 인터페이스에서 서버를 시작합니다: `vllm serve Qwen/Qwen2.5-Coder-7B-Instruct --host 127.0.0.1 --port 8000 --api-key $TOKEN`. 모델의 라이선스는 Hugging Face 모델 카드에 나와 있습니다.",
+          "모델을 나열합니다: `curl http://127.0.0.1:8000/v1/models -H \"Authorization: Bearer $TOKEN\"`.",
+          "채팅 요청을 보냅니다: `curl http://127.0.0.1:8000/v1/chat/completions -H \"Authorization: Bearer $TOKEN\" -H \"Content-Type: application/json\" -d '{\"model\":\"Qwen/Qwen2.5-Coder-7B-Instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python function that returns the nth Fibonacci number.\"}]}'`.",
+          "채팅 요청에는 채팅 템플릿이 필요합니다. 모델에 없으면 `--chat-template <file>`로 전달합니다."
+        ],
+        "content": "vLLM은 OpenAI 호환 엔드포인트를 자체적으로 제공하므로, 맞춤 로직이 필요하지 않다면 FastAPI 래퍼는 필요 없습니다. 호환성은 지원되는 엔드포인트(chat completions, completions, embeddings 및 [vLLM 문서](https://docs.vllm.ai/en/latest/serving/online_serving/)에 나열된 것)에 한하며, 그 밖의 클라이언트 기능은 동작하지 않을 수 있습니다. 설치 전에 지원 하드웨어와 Python, CUDA 버전을 문서에서 확인하십시오. `--host 127.0.0.1`은 서버를 로컬로 한정합니다. 다른 기기를 위해 0.0.0.0에 바인딩하면 `--api-key`를 설정하고 TLS를 추가하지 않는 한 인증 없이 API에 접근할 수 있습니다."
+      },
+      "tier3": {
+        "id": "tier3",
+        "title": "3단계: 팀용 공유 서비스",
+        "numberedItems": [
+          "GPU 그룹마다 vLLM 인스턴스를 하나씩 실행합니다. 모델 하나를 N개의 GPU에 나누려면 `--tensor-parallel-size N`을 설정합니다. vLLM이 자동으로 하지는 않습니다.",
+          "nginx 같은 리버스 프록시를 앞에 두고 TLS, 인증, 사용자별 요청 제한(예: `limit_req`)을 설정합니다.",
+          "각 인스턴스의 `/metrics` 엔드포인트를 Prometheus로 수집합니다(요청 수, 지연 시간, 생성 토큰).",
+          "인스턴스를 프라이빗 인터페이스에 바인딩해 프록시만 접근할 수 있게 합니다.",
+          "도구와 모델의 버전을 고정하고, 롤백을 위해 이전 버전을 유지합니다."
+        ],
+        "content": "처리 용량은 모델, GPU, 컨텍스트 길이, 동시 요청 수에 따라 다릅니다. 팀에 수치를 약속하기 전에 자체 하드웨어와 자체 프롬프트로 측정하십시오."
+      },
+      "ide": {
+        "id": "ide",
+        "title": "에디터는 어떻게 연결합니까?",
+        "content": [
+          "Continue는 VS Code와 JetBrains용 오픈 소스 확장 프로그램입니다. `config.yaml`에 모델과 역할을 나열합니다. 형식은 버전마다 바뀌므로 [docs.continue.dev](https://docs.continue.dev)를 확인하십시오.",
+          "vLLM 서버에는 `provider: openai`, `apiBase: http://127.0.0.1:8000/v1`, 토큰을 `apiKey`로 하는 모델을 추가합니다. Cursor, GitHub Copilot 등 다른 에디터는 사용자 지정 모델 엔드포인트에 대한 각 벤더의 문서를 읽으십시오. 지원 여부는 다르며 일부 요청은 여전히 벤더 서버를 거칠 수 있습니다."
+        ],
+        "numberedItems": [
+          "에디터의 마켓플레이스에서 Continue 확장 프로그램을 설치합니다.",
+          "`config.yaml`을 열고 아래 모델 블록을 추가합니다.",
+          "채팅, 편집, 자동 완성에 사용할 모델을 선택합니다.",
+          "짧은 프롬프트로 테스트하고 `ollama ps` 또는 vLLM 로그로 요청이 도착하는지 확인합니다."
+        ],
+        "codeBlock": "name: Local developer stack\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Qwen2.5-Coder 7B (Ollama)\n    provider: ollama\n    model: qwen2.5-coder:7b\n    roles:\n      - chat\n      - edit\n      - autocomplete",
+        "codeLanguage": "yaml"
+      },
+      "monitoring": {
+        "id": "monitoring",
+        "title": "스택을 어떻게 디버깅하고 모니터링합니까?",
+        "items": [
+          "**로그:** vLLM은 stdout에 출력합니다(모델 로딩, 메모리 부족, CUDA 오류). Ollama 서버 로그 위치는 OS에 따라 다릅니다. [Ollama 문제 해결 문서](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md)를 참고하십시오.",
+          "**지표:** vLLM은 `/metrics`에서 Prometheus 지표를 제공합니다.",
+          "**토큰 수:** 사용하는 모델에 맞는 토크나이저를 쓰십시오. 다른 벤더의 토크나이저로 센 값은 다를 수 있습니다.",
+          "**지연 시간:** 클라이언트에서 각 요청 전후의 타임스탬프를 기록해 시간이 어디서 소요되는지 찾습니다."
+        ]
+      },
+      "compliance": {
+        "id": "compliance",
+        "title": "로컬 스택이 우리의 컴플라이언스 요건을 충족합니까?",
+        "items": [
+          "직접 관리하는 하드웨어에서 모델을 실행하면 프롬프트와 코드가 별도의 모델 공급자가 아니라 직접 운영하는 서버로 갑니다. 컴플라이언스 평가가 단순해질 수 있지만, 그것만으로 GDPR, HIPAA, PIPL 등의 규정을 충족하지는 않습니다.",
+          "텔레메트리, 업데이트 확인, 플러그인, 벤더 서비스를 통해 요청을 보내는 에디터 기능을 확인하십시오. 각 체계가 요구하는 바는 [로컬 LLM 기업 컴플라이언스](/ko/local-llms/enterprise-compliance-local-llms)를 참고하십시오. 법률 자문이 아닙니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 설정 실수",
+        "items": [
+          "게임이나 다른 무거운 프로세스와 GPU를 공유해 메모리 부족 오류를 일으키는 것.",
+          "타임아웃 없이 클라이언트 요청을 보내는 것. 설정하십시오(예: Python `requests`의 `timeout=60`).",
+          "vLLM이 모델을 여러 GPU에 자동으로 나눈다고 가정하는 것. `--tensor-parallel-size`가 필요합니다.",
+          "인증과 TLS 없이 서버를 0.0.0.0에 바인딩하는 것.",
+          "Ollama의 기본 컨텍스트 길이가 고정이라고 가정하는 것. VRAM에 따라 다릅니다.",
+          "도구 라이선스와 모델 라이선스를 혼동하는 것. 각 모델은 모델 카드에 자체 라이선스가 있습니다."
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "Ollama와 vLLM 중 무엇을 써야 합니까?",
+            "a": "Ollama는 한 대의 기기를 쓰는 한 사람에게 맞습니다. vLLM은 여러 사람이 호출하는 공유 GPU 서버에 맞습니다. 둘 다 지원되는 요청 유형에 대해 OpenAI 호환 엔드포인트를 제공합니다."
+          },
+          {
+            "q": "vLLM 앞에 FastAPI가 필요합니까?",
+            "a": "아니요. vLLM이 OpenAI 호환 엔드포인트를 자체적으로 제공합니다. 맞춤 로직이 필요할 때만 래퍼를 추가하십시오."
+          },
+          {
+            "q": "Ollama의 기본 컨텍스트 길이는 얼마입니까?",
+            "a": "VRAM에 따라 다릅니다. Ollama 문서에 따르면 24 GiB 미만은 4k 토큰, 24 GiB부터 32k, 48 GiB부터 256k입니다. OLLAMA_CONTEXT_LENGTH로 변경합니다."
+          },
+          {
+            "q": "서버를 팀에 공개해도 됩니까?",
+            "a": "인증과 TLS 뒤에서만(예: 리버스 프록시) 가능합니다. 0.0.0.0에 바인딩한 서버는 기본적으로 인증이 없습니다."
+          },
+          {
+            "q": "이 도구들은 어떤 라이선스를 씁니까?",
+            "a": "Ollama와 llama.cpp는 MIT, vLLM과 Continue는 Apache-2.0, Open WebUI는 브랜딩 조항이 있는 BSD-3-Clause 계열 라이선스입니다. 모델에는 자체 라이선스가 있습니다."
+          },
+          {
+            "q": "로컬 스택이면 회사 코드가 규정을 충족합니까?",
+            "a": "그것만으로는 아닙니다. 별도의 모델 공급자를 경로에서 뺄 수는 있지만, 법적 근거, 보안, 문서화는 여전히 적용됩니다. 컴플라이언스 페이지를 참고하십시오. 법률 자문이 아닙니다."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 자료",
+        "items": [
+          "[로컬 LLM을 위한 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm)",
+          "[로컬 LLM으로 OpenAI 호환 API 사용](/ko/local-llms/local-llm-openai-compatible-api)",
+          "[Ollama 설치 및 설정 가이드](/ko/local-llms/how-to-install-ollama)",
+          "[VS Code 및 Cursor와 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)",
+          "[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora)",
+          "[헤드리스 로컬 LLM: UI 없이 모델 실행하기 (2026)](/ko/local-llms/headless-local-llms) -- 헤드리스 로컬 LLM 배포",
+          "[Xinference: Llama, Qwen 및 ChatGLM 로컬 실행](/ko/local-llms/xinference-llama-qwen-chatglm-mistral) -- Xinference로 오픈소스 모델을 배포하세요."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[Ollama releases](https://github.com/ollama/ollama/releases)",
+          "[Ollama context length](https://docs.ollama.com/context-length)",
+          "[vLLM OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/)",
+          "[vLLM releases](https://github.com/vllm-project/vllm/releases)",
+          "[llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)",
+          "[Open WebUI licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)",
+          "[Continue documentation](https://docs.continue.dev)",
+          "[Continue repository](https://github.com/continuedev/continue)"
+        ]
+      }
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "로컬 LLM 개발 스택",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "1단계: 한 대의 기기에서 Ollama",
+          "description": "Ollama는 localhost에서 모델과 API를 제공합니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2단계: vLLM 서버",
+          "description": "vLLM은 GPU 하드웨어에서 OpenAI 호환 엔드포인트를 제공합니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "3단계: 팀용 공유 서비스",
+          "description": "리버스 프록시, 인증, 지표가 vLLM을 팀 서비스로 만듭니다."
+        }
+      ]
+    },
+    "dateModified": "2026-12-11"
+  }
+}
