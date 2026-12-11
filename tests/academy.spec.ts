@@ -408,6 +408,8 @@ function finishedProgramme(language: string, subject: string, lessonsDone = true
 
 async function openResults(page: Page, programme: ReturnType<typeof seededProgramme>) {
   await preset(page)
+  // Answer the "create a cabinet?" question in advance; its popup would cover the results screen.
+  await page.addInitScript(() => localStorage.setItem('pq_academy_cabinet', 'declined'))
   await page.addInitScript(
     ([k, v]) => {
       if (!localStorage.getItem(k)) localStorage.setItem(k, v)
@@ -544,7 +546,8 @@ test.describe('master spec v1', () => {
     })
     await openResults(page, finishedProgramme('en', 'Local LLMs'))
     await page.getByLabel(/your name for the certificate/i).fill('Test Person')
-    await page.getByLabel(/register this certificate/i).check()
+    await page.getByText(/register this certificate so that others/i).click()
+    await expect(page.getByLabel(/register this certificate/i)).toBeChecked()
     const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /download certificate/i }).click()])
     expect(download.suggestedFilename()).toMatch(/^PromptQuorum-Academy-Certificate-/)
     if (process.env.PQ_SAVE_PDFS) (await import('node:fs')).copyFileSync((await download.path())!, `${process.env.PQ_SAVE_PDFS}/cert-registered.pdf`)
@@ -559,7 +562,41 @@ test.describe('master spec v1', () => {
     if (process.env.PQ_SAVE_PDFS) (await import('node:fs')).copyFileSync((await doc.path())!, `${process.env.PQ_SAVE_PDFS}/doc.pdf`)
   })
 
-  test('results: certificate language, unticked registry opt-in, documentation button', async ({ page }) => {
+  test('registry switch off: the window stays usable, the choice survives reopening, download sends no registration', async ({ page }) => {
+    const calls: string[] = []
+    await page.route('**/api/academy/register', async (route) => {
+      calls.push(route.request().url())
+      await route.fulfill({ json: { number: 7, existing: false } })
+    })
+    await openResults(page, finishedProgramme('en', 'Local LLMs'))
+    const dialog = page.getByRole('dialog', { name: 'PromptQuorum Academy' })
+    const toggle = page.getByRole('switch', { name: /register this certificate/i })
+    await expect(toggle).not.toBeChecked()
+    await page.getByText(/register this certificate so that others/i).click()
+    await expect(toggle).toBeChecked()
+    await page.getByText(/register this certificate so that others/i).click()
+    await expect(toggle).not.toBeChecked()
+    // The clipped window must not have been scrolled by focusing the hidden checkbox.
+    expect(await dialog.evaluate((el) => el.scrollTop)).toBe(0)
+    await expect(dialog.getByRole('button', { name: /close/i }).first()).toBeInViewport()
+    await expect(page.getByText(/register this certificate so that others/i)).toBeInViewport()
+    await page.getByLabel(/your name for the certificate/i).fill('Test Person')
+    await expect(toggle).not.toBeChecked()
+    await page.keyboard.press('Escape')
+    if (await dialog.isVisible()) await dialog.getByRole('button', { name: /close/i }).first().click()
+    await expect(dialog).toHaveCount(0)
+    await page.reload()
+    await openTool(page)
+    await page.getByRole('button', { name: /^continue$/i }).click()
+    await expect(toggle).not.toBeChecked()
+    await page.getByLabel(/your name for the certificate/i).fill('Test Person')
+    const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /download certificate/i }).click()])
+    if (process.env.PQ_SAVE_PDFS) (await import('node:fs')).copyFileSync((await download.path())!, `${process.env.PQ_SAVE_PDFS}/cert-unregistered.pdf`)
+    expect(calls).toEqual([])
+    await expect(page.getByText(/Registered as No\./)).toHaveCount(0)
+  })
+
+  test('results: certificate language, registry switch off by default, documentation button', async ({ page }) => {
     await openResults(page, finishedProgramme('en', 'Local LLMs'))
     await expect(page.getByLabel(/language of the certificate/i)).toBeVisible()
     await expect(page.getByLabel(/register this certificate/i)).not.toBeChecked()
