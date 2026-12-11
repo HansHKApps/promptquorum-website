@@ -22846,7 +22846,7 @@
     "title": "Local LLM Apps & Software Directory: 441 Tools for Running AI Locally (2026)",
     "excerpt": "Compare 441 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/directory",
     "cluster": "power-local-llm"
   },
@@ -22855,7 +22855,7 @@
     "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 441 Apps zum lokalen Ausführen (2026)",
     "excerpt": "Vergleichen Sie 441 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/de/directory",
     "cluster": "power-local-llm"
   },
@@ -22864,7 +22864,7 @@
     "title": "Répertoire des logiciels et outils LLM locaux : 441 apps pour exécuter l'IA en local (2026)",
     "excerpt": "Comparez 441 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/fr/directory",
     "cluster": "power-local-llm"
   },
@@ -22873,7 +22873,7 @@
     "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす441のアプリ＆ツール（2026年版）",
     "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを441件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/ja/directory",
     "cluster": "power-local-llm"
   },
@@ -22882,7 +22882,7 @@
     "title": "本地AI工具与LLM应用目录：441款软件，在本地运行AI（2026）",
     "excerpt": "对比441款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/zh/directory",
     "cluster": "power-local-llm"
   },
@@ -22891,7 +22891,7 @@
     "title": "Directorio de herramientas y software de LLM local: 441 apps para ejecutar IA en local (2026)",
     "excerpt": "Compara 441 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/es/directory",
     "cluster": "power-local-llm"
   },
@@ -22900,7 +22900,7 @@
     "title": "O diretório completo de software de IA e LLM local: 441 apps e ferramentas para executar IA localmente (2026)",
     "excerpt": "Explore 441 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/pt/directory",
     "cluster": "power-local-llm"
   },
@@ -22909,7 +22909,7 @@
     "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 441 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
     "excerpt": "تصفّح 441 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/ar/directory",
     "cluster": "power-local-llm"
   },
@@ -22918,7 +22918,7 @@
     "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 441개 앱과 도구 (2026)",
     "excerpt": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 441개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-11",
     "url": "/ko/directory",
     "cluster": "power-local-llm"
   },
@@ -28597,7 +28597,7 @@
     "title": "Letta Review: Memory, ADE, Pricing, Alternatives",
     "excerpt": "Letta (formerly MemGPT) is a free, Apache 2.0 framework for stateful agents with self-editing memory. Verified history, ADE, pricing, and code examples.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28606,7 +28606,7 @@
     "title": "Letta-Rezension: Gedächtnis, ADE, Preise, Alternativen",
     "excerpt": "Letta (ehemals MemGPT) ist ein kostenloses Apache-2.0-Framework für zustandsbehaftete Agenten mit selbstbearbeitendem Gedächtnis. Geprüfte Geschichte, ADE, Preise und Code-Beispiele.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28615,7 +28615,7 @@
     "title": "Letta: mémoire, ADE, tarifs, alternatives",
     "excerpt": "Letta (anciennement MemGPT) est un framework gratuit sous licence Apache 2.0 pour agents avec état et mémoire auto-éditable. Historique vérifié, ADE, tarifs et exemples de code.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28624,7 +28624,7 @@
     "title": "Letta徹底レビュー: 記憶・ADE・料金・代替ツール",
     "excerpt": "Letta(旧MemGPT)は自己編集記憶を持つステートフルエージェント向けの無料Apache 2.0フレームワーク。検証済みの沿革・ADE・料金・コード例を解説。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28633,7 +28633,7 @@
     "title": "Letta评测：记忆、ADE、定价与替代方案",
     "excerpt": "Letta（原MemGPT）是一个免费的Apache 2.0框架，用于构建具有自我编辑记忆的有状态智能体。经核实的历史沿革、ADE、定价与代码示例。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28642,7 +28642,7 @@
     "title": "Letta: memoria, ADE, precios y alternativas",
     "excerpt": "Letta (antes MemGPT) es un framework gratuito bajo Apache 2.0 para agentes con estado y memoria autoeditable. Historia verificada, ADE, precios y ejemplos de código.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28651,7 +28651,7 @@
     "title": "Letta: memória, ADE, preços e alternativas",
     "excerpt": "Letta (antes MemGPT) é um framework gratuito sob Apache 2.0 para agentes com estado e memória autoeditável. Histórico verificado, ADE, preços e exemplos de código.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28660,7 +28660,7 @@
     "title": "مراجعة Letta: الذاكرة وADE والأسعار والبدائل",
     "excerpt": "‏Letta (المعروف سابقًا باسم MemGPT) إطار عمل مجاني بترخيص Apache 2.0 لعملاء ذوي حالة بذاكرة قابلة للتعديل الذاتي. تاريخ موثّق وADE وأسعار وأمثلة برمجية.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -28669,7 +28669,7 @@
     "title": "Letta 리뷰: 메모리, ADE, 가격, 대안",
     "excerpt": "Letta(구 MemGPT)는 자가 편집 메모리를 갖춘 스테이트풀 에이전트를 위한 무료 Apache 2.0 프레임워크입니다. 검증된 연혁, ADE, 가격, 코드 예제를 다룹니다.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/letta-review",
     "cluster": "power-local-llm"
   },
@@ -29650,7 +29650,7 @@
     "title": "RAGFlow Review: Citation-Grade RAG for Complex Documents",
     "excerpt": "RAGFlow review 2026: open-source (Apache 2.0) RAG engine with layout-aware document parsing and traceable citations. Self-hosting, setup, and comparison vs Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29659,7 +29659,7 @@
     "title": "RAGFlow-Rezension: Dokumentenverständnis & Zitate ab 16 GB RAM",
     "excerpt": "RAGFlow-Rezension 2026: Open-Source-RAG-Engine (Apache 2.0) mit layoutbewusster Dokumentenanalyse und nachvollziehbaren Zitaten. Self-Hosting, Setup und Vergleich zu Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29668,7 +29668,7 @@
     "title": "RAGFlow: moteur RAG pour documents complexes (guide)",
     "excerpt": "RAGFlow, guide 2026 : moteur RAG open source (Apache 2.0) avec analyse de documents sensible à la mise en page et citations traçables. Auto-hébergement, installation, comparaison avec Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29677,7 +29677,7 @@
     "title": "RAGFlow徹底比較：表・スキャンPDFに強い引用付きRAGエンジン",
     "excerpt": "RAGFlowレビュー2026：レイアウト認識の文書解析と追跡可能な引用を備えたオープンソース（Apache 2.0）RAGエンジン。セルフホスト手順とQuivr・Dify・LlamaIndexとの比較。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29686,7 +29686,7 @@
     "title": "RAGFlow：深度文档理解RAG引擎,支持引用溯源与本地部署",
     "excerpt": "RAGFlow 2026评测:开源(Apache 2.0)RAG引擎,具备版面感知文档解析与可追溯引用。自托管部署步骤,以及与Quivr、Dify、LlamaIndex的对比。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29695,7 +29695,7 @@
     "title": "RAGFlow: motor RAG con citas verificables para documentos complejos",
     "excerpt": "RAGFlow 2026: motor RAG de código abierto (Apache 2.0) con análisis de documentos sensible al diseño y citas verificables. Autoalojamiento, instalación y comparación con Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29704,7 +29704,7 @@
     "title": "RAGFlow: RAG com citações rastreáveis para documentos complexos",
     "excerpt": "RAGFlow, avaliação 2026: motor RAG open source (Apache 2.0) com análise de documentos sensível ao layout e citações rastreáveis. Auto-hospedagem, instalação e comparação com Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29713,7 +29713,7 @@
     "title": "مراجعة RAGFlow: محرك RAG لفهم المستندات المعقدة والاستشهادات الموثوقة",
     "excerpt": "مراجعة RAGFlow 2026: محرك RAG مفتوح المصدر (Apache 2.0) بتحليل مستندات واعٍ بالتخطيط واستشهادات قابلة للتتبع. الاستضافة الذاتية والإعداد والمقارنة مع Quivr وDify وLlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29722,7 +29722,7 @@
     "title": "RAGFlow 리뷰: 복잡한 문서 이해와 인용 추적 RAG 엔진",
     "excerpt": "RAGFlow 리뷰 2026: 레이아웃 인식 문서 분석과 추적 가능한 인용을 갖춘 오픈소스(Apache 2.0) RAG 엔진. 셀프호스팅 설치 방법과 Quivr·Dify·LlamaIndex와의 비교.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29812,7 +29812,7 @@
     "title": "Lemonade Review: AMD-Sponsored Local AI Server for NPU and GPU",
     "excerpt": "Lemonade (Apache 2.0) is an AMD-sponsored, open-source local AI server with an OpenAI-compatible API, optimized for Ryzen AI NPUs and Radeon GPUs. Verified specs for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29821,7 +29821,7 @@
     "title": "Lemonade Review: AMD-gesponserter lokaler KI-Server für NPU und GPU",
     "excerpt": "Lemonade (Apache 2.0) ist ein AMD-gesponserter, quelloffener lokaler KI-Server mit OpenAI-kompatibler API, optimiert für Ryzen-AI-NPUs und Radeon-GPUs. Geprüfte Angaben für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29830,7 +29830,7 @@
     "title": "Lemonade Review: le serveur d'IA local sponsorisé par AMD pour NPU et GPU",
     "excerpt": "Lemonade (Apache 2.0) est un serveur d'IA local open source sponsorisé par AMD, avec API compatible OpenAI, optimisé pour les NPU Ryzen AI et GPU Radeon. Fiche vérifiée 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29839,7 +29839,7 @@
     "title": "Lemonadeレビュー：NPUとGPU向けAMDスポンサーのローカルAIサーバー",
     "excerpt": "Lemonade（Apache 2.0）はAMDがスポンサーするオープンソースのローカルAIサーバーで、OpenAI互換APIを備え、Ryzen AI NPUとRadeon GPUに最適化。2026年時点の検証済み仕様。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29848,7 +29848,7 @@
     "title": "Lemonade评测：面向NPU和GPU的AMD赞助本地AI服务器",
     "excerpt": "Lemonade（Apache 2.0）是AMD赞助的开源本地AI服务器，具备OpenAI兼容API，针对Ryzen AI NPU和Radeon GPU优化。2026年验证规格。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29857,7 +29857,7 @@
     "title": "Lemonade Review: el servidor de IA local patrocinado por AMD para NPU y GPU",
     "excerpt": "Lemonade (Apache 2.0) es un servidor de IA local de código abierto patrocinado por AMD, con API compatible con OpenAI, optimizado para NPU Ryzen AI y GPU Radeon. Datos verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29866,7 +29866,7 @@
     "title": "Lemonade Review: o servidor de IA local patrocinado pela AMD para NPU e GPU",
     "excerpt": "Lemonade (Apache 2.0) é um servidor de IA local de código aberto patrocinado pela AMD, com API compatível com OpenAI, otimizado para NPUs Ryzen AI e GPUs Radeon. Especificações verificadas para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29875,7 +29875,7 @@
     "title": "مراجعة Lemonade: خادم الذكاء الاصطناعي المحلي المدعوم من AMD لوحدات NPU وGPU",
     "excerpt": "Lemonade (رخصة Apache 2.0) خادم ذكاء اصطناعي محلي مفتوح المصدر مدعوم من AMD، بواجهة برمجية متوافقة مع OpenAI، مُحسَّن لوحدات Ryzen AI NPU وبطاقات Radeon. مواصفات موثقة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -29884,7 +29884,7 @@
     "title": "Lemonade 리뷰: NPU와 GPU를 위한 AMD 후원 로컬 AI 서버",
     "excerpt": "Lemonade(Apache 2.0)는 AMD가 후원하는 오픈소스 로컬 AI 서버로, OpenAI 호환 API를 갖추고 Ryzen AI NPU와 Radeon GPU에 최적화되어 있습니다. 2026년 검증된 사양.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30055,7 +30055,7 @@
     "title": "Khoj Review: Self-Hosted AI Second Brain, No Cloud Left",
     "excerpt": "Khoj is an open-source (AGPL 3.0), self-hostable AI second brain that syncs with Obsidian and Notion. Khoj Cloud was sunset — self-hosting is now the only way to run it.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30064,7 +30064,7 @@
     "title": "Khoj-Rezension: Selbst gehostetes KI-Zweitgehirn, keine Cloud mehr",
     "excerpt": "Khoj ist ein quelloffenes (AGPL 3.0), selbst hostbares KI-Zweitgehirn, das mit Obsidian und Notion synchronisiert. Khoj Cloud wurde eingestellt — nur noch Self-Hosting ist möglich.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30073,7 +30073,7 @@
     "title": "Khoj: le second cerveau IA autohébergé, sans option cloud",
     "excerpt": "Khoj est un second cerveau IA open source (AGPL 3.0), autohébergeable, qui se synchronise avec Obsidian et Notion. Khoj Cloud a fermé — seul l'autohébergement reste possible.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30082,7 +30082,7 @@
     "title": "Khoj レビュー:セルフホスト型AIセカンドブレイン、クラウド版は終了",
     "excerpt": "Khojはオープンソース(AGPL 3.0)のセルフホスト型AIセカンドブレインで、ObsidianとNotionに同期する。Khoj Cloudは終了し、セルフホストのみが選択肢となった。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30091,7 +30091,7 @@
     "title": "Khoj 评测:自托管AI第二大脑,云端版已停止服务",
     "excerpt": "Khoj是开源(AGPL 3.0)、可自托管的AI第二大脑,可与Obsidian和Notion同步。Khoj Cloud已停止服务,自托管成为唯一可用方式。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30100,7 +30100,7 @@
     "title": "Khoj: el segundo cerebro de IA autoalojado, sin nube",
     "excerpt": "Khoj es un segundo cerebro de IA de código abierto (AGPL 3.0), autoalojable, que sincroniza con Obsidian y Notion. Khoj Cloud fue discontinuado — solo queda la opción de autoalojarlo.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30109,7 +30109,7 @@
     "title": "Khoj: o segundo cérebro de IA autogerenciado, sem nuvem",
     "excerpt": "O Khoj é um segundo cérebro de IA open source (AGPL 3.0), auto-hospedável, que sincroniza com Obsidian e Notion. O Khoj Cloud foi descontinuado — só resta a opção de self-hosting.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30118,7 +30118,7 @@
     "title": "مراجعة Khoj: دماغ ثانٍ بالذكاء الاصطناعي مستضاف ذاتيًا، بلا سحابة",
     "excerpt": "Khoj دماغ ثانٍ بالذكاء الاصطناعي مفتوح المصدر (AGPL 3.0) قابل للاستضافة الذاتية، يتزامن مع Obsidian وNotion. توقفت خدمة Khoj Cloud — الاستضافة الذاتية هي الخيار الوحيد المتبقي.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -30127,7 +30127,7 @@
     "title": "Khoj 리뷰: 셀프 호스팅 AI 세컨드 브레인, 클라우드는 종료",
     "excerpt": "Khoj는 오픈소스(AGPL 3.0) 셀프 호스팅 AI 세컨드 브레인으로 Obsidian, Notion과 동기화된다. Khoj Cloud는 종료되었고, 이제 셀프 호스팅만 가능하다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/khoj-ai-second-brain-review",
     "cluster": "power-local-llm"
   },
@@ -36371,81 +36371,81 @@
   {
     "lang": "en",
     "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
-    "excerpt": "Ollama has no built-in text-to-speech. Compare Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox on resource use, latency, and license to pick the right local TTS engine to pipe your Ollama output through.",
+    "excerpt": "Ollama has built-in text-to-speech with Phonon on Apple Silicon Macs. Compare it with Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox for other setups.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Beste TTS für Ollama (2026): Sprachausgabe für ein lokales LLM-Setup",
-    "excerpt": "Ollama hat keine eingebaute Text-zu-Sprache-Funktion. Vergleich von Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox nach Ressourcenverbrauch, Latenz und Lizenz, um die richtige lokale TTS-Engine für Ihre Ollama-Ausgabe zu finden.",
+    "excerpt": "Ollama hat mit Phonon eine eingebaute Sprachausgabe für Macs mit Apple Silicon. Vergleich mit Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Meilleur TTS pour Ollama (2026) : ajouter une sortie vocale à un LLM local",
-    "excerpt": "Ollama n'a pas de synthèse vocale intégrée. Comparez Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox selon la consommation de ressources, la latence et la licence pour choisir le bon moteur TTS local avec Ollama.",
+    "excerpt": "Ollama intègre la synthèse vocale avec Phonon sur Mac Apple Silicon. Comparez avec Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Ollamaに最適なTTSエンジン(2026年):ローカルLLMに音声出力を追加する方法",
-    "excerpt": "OllamaにはTTS機能が組み込まれていません。Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxをリソース消費量、レイテンシ、ライセンスで比較し、Ollamaの出力を渡すのに適したローカルTTSエンジンを選びます。",
+    "excerpt": "OllamaはApple Silicon搭載MacでPhononによる読み上げに対応。Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxと比較します。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Ollama最佳TTS引擎(2026):为本地LLM添加语音输出",
-    "excerpt": "Ollama没有内置文本转语音功能。按资源占用、延迟和许可证比较Piper、Kokoro、XTTS v2、Coqui TTS、Bark和Chatterbox,为Ollama输出选择合适的本地TTS引擎。",
+    "excerpt": "Ollama 在 Apple Silicon Mac 上通过 Phonon 内置了文本转语音。对比 Piper、Kokoro、XTTS v2、Coqui TTS、Bark 和 Chatterbox。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Mejor TTS para Ollama (2026): añade salida de voz a tu LLM local",
-    "excerpt": "Ollama no tiene síntesis de voz integrada. Compara Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox por uso de recursos, latencia y licencia para elegir el motor TTS local adecuado para conectar a Ollama.",
+    "excerpt": "Ollama tiene texto a voz integrado con Phonon en Mac con Apple Silicon. Compáralo con Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Melhor TTS para Ollama (2026): adicione saída de voz ao seu LLM local",
-    "excerpt": "O Ollama não tem síntese de voz embutida. Compare Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox por uso de recursos, latência e licença para escolher o mecanismo TTS local certo para a saída do Ollama.",
+    "excerpt": "O Ollama tem texto para fala nativo com o Phonon em Macs com Apple Silicon. Compare com Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "أفضل محرك TTS لـ Ollama (2026): إضافة مخرجات صوتية إلى نموذج LLM محلي",
-    "excerpt": "لا يملك Ollama تحويل نص إلى كلام مدمج. قارن بين Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox من حيث استهلاك الموارد وزمن الاستجابة والترخيص لاختيار محرك TTS المحلي المناسب لمخرجات Ollama.",
+    "excerpt": "يوفر Ollama تحويل النص إلى كلام عبر Phonon على أجهزة Mac بمعالج Apple Silicon. قارنه مع Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Ollama에 가장 적합한 TTS(2026년): 로컬 LLM에 음성 출력 추가하기",
-    "excerpt": "Ollama에는 텍스트 음성 변환 기능이 내장되어 있지 않습니다. Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox를 리소스 사용량, 지연 시간, 라이선스 기준으로 비교하여 Ollama 출력에 연결할 로컬 TTS 엔진을 선택하세요.",
+    "excerpt": "Ollama는 Apple Silicon Mac에서 Phonon으로 음성 변환을 지원합니다. Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox와 비교합니다.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/best-tts-for-ollama",
     "cluster": "power-local-llm"
   },
@@ -37183,7 +37183,7 @@
     "title": "Google AI Edge Gallery Review: Gemma 4 On-Device Chat for iPhone",
     "excerpt": "Google AI Edge Gallery review: free iPhone, iPad and Mac app (v1.0.13) that runs Gemma 4 on-device. Features, privacy label and a PocketPal AI comparison.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37192,7 +37192,7 @@
     "title": "Google-AI-Edge-Gallery-Rezension: Gemma 4 On-Device-Chat fürs iPhone",
     "excerpt": "Google-AI-Edge-Gallery-Rezension: kostenlose iPhone-, iPad- und Mac-App (v1.0.13) mit Gemma 4 auf dem Gerät. Funktionen, Datenschutz, PocketPal-Vergleich.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37201,7 +37201,7 @@
     "title": "Google AI Edge Gallery: test — chat Gemma 4 sur l'appareil pour iPhone",
     "excerpt": "Test Google AI Edge Gallery : app gratuite iPhone, iPad et Mac (v1.0.13) avec Gemma 4 sur l'appareil. Fonctions, confidentialité, comparaison PocketPal AI.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37210,7 +37210,7 @@
     "title": "Google AI Edge Gallery レビュー：iPhone向けGemma 4オンデバイスチャット",
     "excerpt": "Google AI Edge Gallery レビュー：iPhone・iPad・Mac向け無料アプリ（v1.0.13）でGemma 4をオンデバイス実行。機能、プライバシー、PocketPal AIとの比較。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37219,7 +37219,7 @@
     "title": "Google AI Edge Gallery 评测：iPhone 上的 Gemma 4 设备端聊天",
     "excerpt": "Google AI Edge Gallery 评测：免费的 iPhone、iPad、Mac 应用（v1.0.13），在设备端运行 Gemma 4。功能、隐私标签，以及与 PocketPal AI 的比较。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37228,7 +37228,7 @@
     "title": "Google AI Edge Gallery: reseña — chat Gemma 4 en el dispositivo para iPhone",
     "excerpt": "Reseña de Google AI Edge Gallery: app gratuita para iPhone, iPad y Mac (v1.0.13) con Gemma 4 en el dispositivo. Funciones, privacidad y PocketPal AI.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37237,7 +37237,7 @@
     "title": "Google AI Edge Gallery: análise — chat Gemma 4 no dispositivo para iPhone",
     "excerpt": "Análise do Google AI Edge Gallery: app gratuito para iPhone, iPad e Mac (v1.0.13) com Gemma 4 no dispositivo. Recursos, privacidade e PocketPal AI.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37246,7 +37246,7 @@
     "title": "مراجعة Google AI Edge Gallery: دردشة Gemma 4 على الجهاز لـiPhone",
     "excerpt": "مراجعة Google AI Edge Gallery: تطبيق مجاني لأجهزة iPhone وiPad وMac (v1.0.13) يشغّل Gemma 4 على الجهاز. الميزات وملصق الخصوصية والمقارنة مع PocketPal AI.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -37255,7 +37255,7 @@
     "title": "Google AI Edge Gallery 리뷰: iPhone용 Gemma 4 온디바이스 채팅",
     "excerpt": "Google AI Edge Gallery 리뷰: iPhone·iPad·Mac용 무료 앱(v1.0.13), Gemma 4 온디바이스 실행. 기능, 개인정보 보호, PocketPal AI 비교.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/google-ai-edge-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -40018,7 +40018,7 @@
     "title": "InvokeAI Review: Professional-Grade Stable Diffusion Studio",
     "excerpt": "InvokeAI review 2026: free Apache-2.0 unified-canvas Stable Diffusion/FLUX studio. Covers the Adobe acquisition of Invoke, current model support, VRAM needs, and honest comparison with ComfyUI and AUTOMATIC1111.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40027,7 +40027,7 @@
     "title": "InvokeAI-Rezension: Professionelles Stable-Diffusion-Studio",
     "excerpt": "InvokeAI-Rezension 2026: kostenloses Apache-2.0-Studio mit Unified Canvas für Stable Diffusion/FLUX. Mit der Adobe-Übernahme von Invoke, aktuellem Modell-Support, VRAM-Bedarf und ehrlichem Vergleich mit ComfyUI und AUTOMATIC1111.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40036,7 +40036,7 @@
     "title": "Test d'InvokeAI: Studio Stable Diffusion Professionnel",
     "excerpt": "Test InvokeAI 2026 : studio gratuit sous licence Apache-2.0 avec canevas unifié pour Stable Diffusion/FLUX. Rachat d'Invoke par Adobe, modèles pris en charge, besoins en VRAM et comparaison honnête avec ComfyUI et AUTOMATIC1111.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40045,7 +40045,7 @@
     "title": "InvokeAIレビュー:プロ向けStable Diffusionスタジオ",
     "excerpt": "InvokeAIレビュー2026:Stable Diffusion/FLUX向けの無料Apache-2.0統合キャンバススタジオ。AdobeによるInvoke買収、現在の対応モデル、VRAM要件、ComfyUIやAUTOMATIC1111との正直な比較を解説。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40054,7 +40054,7 @@
     "title": "InvokeAI评测:专业级Stable Diffusion工作室",
     "excerpt": "InvokeAI 2026评测:面向Stable Diffusion/FLUX的免费Apache-2.0统一画布工作室。涵盖Adobe收购Invoke事件、当前支持的模型、VRAM要求,以及与ComfyUI和AUTOMATIC1111的客观比较。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40063,7 +40063,7 @@
     "title": "Análisis de InvokeAI: Estudio Profesional de Stable Diffusion",
     "excerpt": "InvokeAI 2026: estudio gratuito con licencia Apache-2.0 y lienzo unificado para Stable Diffusion/FLUX. Incluye la adquisición de Invoke por Adobe, modelos compatibles, requisitos de VRAM y comparación honesta con ComfyUI y AUTOMATIC1111.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40072,7 +40072,7 @@
     "title": "Análise do InvokeAI: Estúdio Profissional de Stable Diffusion",
     "excerpt": "Análise do InvokeAI 2026: estúdio gratuito com licença Apache-2.0 e tela unificada para Stable Diffusion/FLUX. Cobre a aquisição da Invoke pela Adobe, modelos compatíveis, requisitos de VRAM e comparação honesta com ComfyUI e AUTOMATIC1111.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40081,7 +40081,7 @@
     "title": "مراجعة InvokeAI: استوديو احترافي لـ Stable Diffusion",
     "excerpt": "مراجعة InvokeAI 2026: استوديو مجاني برخصة Apache-2.0 بلوحة موحدة لـ Stable Diffusion/FLUX. تغطي استحواذ Adobe على Invoke، والنماذج المدعومة حالياً، ومتطلبات VRAM، ومقارنة صادقة مع ComfyUI وAUTOMATIC1111.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -40090,7 +40090,7 @@
     "title": "InvokeAI 리뷰: 전문가급 Stable Diffusion 스튜디오",
     "excerpt": "InvokeAI 2026 리뷰: Stable Diffusion/FLUX를 위한 무료 Apache-2.0 통합 캔버스 스튜디오. Adobe의 Invoke 인수, 현재 지원 모델, VRAM 요구사항, ComfyUI 및 AUTOMATIC1111과의 정직한 비교.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/invokeai-review",
     "cluster": "power-local-llm"
   },
@@ -42124,7 +42124,7 @@
     "title": "Whisper Notes Review: Offline Speech-to-Text for iPhone, iPad and Mac",
     "excerpt": "Whisper Notes review: $7.99 one-time offline speech-to-text app for iPhone, iPad and Apple silicon Mac with speaker labels. Not hands-on tested.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42133,7 +42133,7 @@
     "title": "Whisper Notes Rezension: Offline-Spracherkennung für iPhone, iPad und Mac",
     "excerpt": "Whisper Notes Rezension: Offline-Spracherkennung für iPhone, iPad und Mac für einmalig 8,99 € im deutschen App Store, mit Sprecherzuordnung.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42142,7 +42142,7 @@
     "title": "Test de Whisper Notes : reconnaissance vocale hors ligne pour iPhone, iPad et Mac",
     "excerpt": "Test de Whisper Notes : reconnaissance vocale hors ligne pour iPhone, iPad et Mac à 8,99 € une fois sur l’App Store français. Sans essai pratique.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42151,7 +42151,7 @@
     "title": "Whisper Notesレビュー：iPhone・iPad・Mac向けのオフライン音声認識アプリ",
     "excerpt": "Whisper Notesレビュー：日本のApp Storeで800円の買い切り、話者ラベル対応のiPhone・iPad・Apple silicon Mac向けオフライン音声認識アプリ。実機テストなし。",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42160,7 +42160,7 @@
     "title": "Whisper Notes评测：适用于iPhone、iPad和Mac的离线语音转文字应用",
     "excerpt": "Whisper Notes评测：一次性买断7.99美元的离线语音转文字应用，支持iPhone、iPad和Apple芯片Mac，带说话人标注，无需云端。未做实际测试。",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42169,7 +42169,7 @@
     "title": "Reseña de Whisper Notes: voz a texto sin conexión para iPhone, iPad y Mac",
     "excerpt": "Reseña de Whisper Notes: voz a texto sin conexión para iPhone, iPad y Mac por 8,99 € una vez en la App Store de España. Sin prueba práctica.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42178,7 +42178,7 @@
     "title": "Análise do Whisper Notes: voz para texto offline para iPhone, iPad e Mac",
     "excerpt": "Análise do Whisper Notes: voz para texto offline para iPhone, iPad e Mac por R$ 19,90 uma única vez na App Store brasileira. Sem teste prático.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42187,7 +42187,7 @@
     "title": "مراجعة Whisper Notes: تحويل الكلام إلى نص دون اتصال لأجهزة iPhone وiPad وMac",
     "excerpt": "مراجعة Whisper Notes: تطبيق نسخ دون اتصال بسعر 7.99 دولار لمرة واحدة لأجهزة iPhone وiPad وMac بمعالج Apple silicon مع تمييز المتحدثين. دون اختبار عملي.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -42196,7 +42196,7 @@
     "title": "Whisper Notes 리뷰: iPhone, iPad, Mac용 오프라인 음성 인식 앱",
     "excerpt": "Whisper Notes 리뷰: 한국 App Store에서 6,000원에 한 번 결제하는 화자 구분 지원 오프라인 음성 인식 앱입니다. 직접 테스트는 하지 않았습니다.",
     "publishDate": "2026-10-18",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/whisper-notes-review",
     "cluster": "power-local-llm"
   },
@@ -43501,7 +43501,7 @@
     "title": "OpenMausBot Review: Is This Open-Source Grok Bot Local AI?",
     "excerpt": "OpenMausBot review: open-source Grok Bot alternative on Claude, Codex or Grok agents. Not local by default; Ollama and LM Studio can connect. Free.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43510,7 +43510,7 @@
     "title": "OpenMausBot Rezension: Ist der Open-Source-Grok-Bot lokale KI?",
     "excerpt": "OpenMausBot Rezension: Open-Source-Alternative zum Grok Bot auf Claude-, Codex- oder Grok-Agenten. Standardmäßig nicht lokal; Ollama möglich. Gratis.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43519,7 +43519,7 @@
     "title": "Test d'OpenMausBot : ce bot Grok open source est-il une IA locale ?",
     "excerpt": "Test d'OpenMausBot : alternative open source à Grok Bot sur agents Claude, Codex ou Grok. Pas locale par défaut ; Ollama, LM Studio possibles. Gratuit.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43528,7 +43528,7 @@
     "title": "OpenMausBot レビュー：オープンソースのGrok BotはローカルAIか",
     "excerpt": "OpenMausBotのレビュー：Claude、Codex、Grokのエージェントで動くオープンソース版Grok Bot。標準ではクラウド、OllamaやLM Studioも接続可能。無料、Apache 2.0。",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43537,7 +43537,7 @@
     "title": "OpenMausBot评测：这款开源Grok Bot是本地AI吗？",
     "excerpt": "OpenMausBot评测：基于Claude、Codex或Grok智能体的开源Grok Bot替代品，默认不在本地运行，可接入Ollama和LM Studio。免费，Apache 2.0。",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43546,7 +43546,7 @@
     "title": "Reseña de OpenMausBot: ¿es este bot Grok abierto IA local?",
     "excerpt": "Reseña de OpenMausBot: alternativa abierta a Grok Bot con agentes Claude, Codex o Grok. No es local por defecto; se conectan Ollama y LM Studio. Gratis.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43555,7 +43555,7 @@
     "title": "Análise do OpenMausBot: este bot Grok de código aberto é IA local?",
     "excerpt": "Análise do OpenMausBot: alternativa aberta ao Grok Bot com agentes Claude, Codex ou Grok. Não é local por padrão; Ollama e LM Studio podem ser conectados.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43564,7 +43564,7 @@
     "title": "مراجعة OpenMausBot: هل بوت Grok مفتوح المصدر ذكاء اصطناعي محلي؟",
     "excerpt": "مراجعة OpenMausBot: بديل مفتوح المصدر لـ Grok Bot يعمل بوكلاء Claude وCodex وGrok. ليس محليًا افتراضيًا، ويمكن ربط Ollama وLM Studio. مجاني، Apache 2.0.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43573,7 +43573,7 @@
     "title": "OpenMausBot 리뷰: 오픈소스 Grok Bot, 로컬 AI일까?",
     "excerpt": "OpenMausBot 리뷰: Claude, Codex, Grok 에이전트 기반 오픈소스 Grok Bot 대안. 기본은 로컬 아님, Ollama 연결 가능. 무료, Apache 2.0.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/openmausbot-review",
     "cluster": "power-local-llm"
   },
@@ -43906,7 +43906,7 @@
     "title": "Whispy Review: Private Audio Transcription for Mac and Windows",
     "excerpt": "Whispy review: Mac and Windows app that, per its maker, transcribes audio on your computer with no cloud mode. Free core, Pro from $8 a month. Not tested.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43915,7 +43915,7 @@
     "title": "Whispy Rezension: Private Audio-Transkription für Mac und Windows",
     "excerpt": "Whispy Rezension: Mac- und Windows-App, die laut Hersteller lokal transkribiert, ganz ohne Cloud-Modus. Gratis-Kern, Pro ab 8 $/Monat. Nicht getestet.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43924,7 +43924,7 @@
     "title": "Test de Whispy : transcription audio privée pour Mac et Windows",
     "excerpt": "Test de Whispy : application Mac et Windows qui, selon l'éditeur, transcrit en local, sans mode cloud. Base gratuite, Pro dès 8 $/mois. Non testée.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43933,7 +43933,7 @@
     "title": "Whispy レビュー：Mac・Windows向けプライベート文字起こしアプリ",
     "excerpt": "Whispyのレビュー：開発元によると、クラウドモードなしでMac・Windows上で音声を文字起こしするアプリ。基本機能は無料、Proは月8ドルから。実機検証なし。",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43942,7 +43942,7 @@
     "title": "Whispy评测：适用于Mac和Windows的私密音频转录应用",
     "excerpt": "Whispy评测：适用于Mac和Windows的应用，据开发者称没有任何云端模式，在你的电脑上转录音频。核心功能免费，Pro每月8美元起，未经实测。",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43951,7 +43951,7 @@
     "title": "Reseña de Whispy: transcripción de audio privada para Mac y Windows",
     "excerpt": "Reseña de Whispy: app para Mac y Windows que, según su fabricante, transcribe audio en tu equipo, sin nube. Base gratis; Pro desde $8/mes. No probada.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43960,7 +43960,7 @@
     "title": "Análise do Whispy: transcrição de áudio privada para Mac e Windows",
     "excerpt": "Análise do Whispy: app para Mac e Windows que, segundo o fabricante, transcreve áudio no seu PC, sem nuvem. Base grátis; Pro de US$ 8/mês. Não testado.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43969,7 +43969,7 @@
     "title": "مراجعة Whispy: تفريغ صوتي خاص لأجهزة Mac وWindows",
     "excerpt": "مراجعة Whispy: تطبيق لأجهزة Mac وWindows يفرّغ الصوت على حاسوبك دون وضع سحابي بحسب مطوّره. التطبيق الأساسي مجاني وPro من 8 USD شهريًا. لم يُختبر.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -43978,7 +43978,7 @@
     "title": "Whispy 리뷰: Mac·Windows용 비공개 오디오 전사 앱",
     "excerpt": "Whispy 리뷰: 개발사에 따르면 클라우드 모드 없이 PC에서 전사하는 Mac·Windows 앱. 기본 기능 무료, Pro 월 8 USD부터. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/whispy-review",
     "cluster": "power-local-llm"
   },
@@ -46660,7 +46660,7 @@
     "title": "Strata Review: A 125B-Parameter Open Model on a Gaming PC",
     "excerpt": "Strata review: free, MIT-licensed engine and app that runs a 125B open model on a gaming PC. Requirements, installers, local API and unverified claims.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46669,7 +46669,7 @@
     "title": "Strata-Rezension: Ein Open-Modell mit 125B Parametern auf dem Gaming-PC",
     "excerpt": "Strata-Rezension: kostenlose MIT-Engine und App, die ein 125B-Open-Modell auf dem Gaming-PC ausführt. Anforderungen, Installer, lokale API, offene Punkte.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46678,7 +46678,7 @@
     "title": "Test de Strata : un modèle ouvert de 125B sur un PC de jeu",
     "excerpt": "Test de Strata : application gratuite sous licence MIT qui fait tourner un modèle ouvert de 125B sur un PC de jeu. Prérequis, API locale, zones d’ombre.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46687,7 +46687,7 @@
     "title": "Strataレビュー：ゲーミングPCで動く125Bパラメータのオープンモデル",
     "excerpt": "Strataのレビュー：125BのオープンモデルをゲーミングPCで動かす無料のMITライセンス製アプリ。必要環境、インストーラー、ローカルAPI、未確認の点を解説します。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46696,7 +46696,7 @@
     "title": "Strata 评测：在游戏电脑上运行 125B 参数开源模型",
     "excerpt": "Strata 评测：免费、MIT 许可的引擎与应用，可在游戏电脑上运行 125B 开源模型。涵盖配置要求、安装包、本地 API 及未核实的说法。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46705,7 +46705,7 @@
     "title": "Reseña de Strata: un modelo abierto de 125B en un PC gamer",
     "excerpt": "Reseña de Strata: motor y app gratuitos con licencia MIT que ejecutan un modelo abierto de 125B en un PC gamer. Requisitos, instaladores, API local, dudas.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46714,7 +46714,7 @@
     "title": "Análise do Strata: um modelo aberto de 125B parâmetros em um PC gamer",
     "excerpt": "Análise do Strata: app gratuito com licença MIT que roda um modelo aberto de 125B em PC gamer. Requisitos, instaladores, API local e dúvidas em aberto.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46723,7 +46723,7 @@
     "title": "مراجعة Strata: نموذج مفتوح بـ 125 مليار معامل على حاسوب ألعاب",
     "excerpt": "مراجعة Strata: محرك وتطبيق مجاني برخصة MIT يشغّل نموذجًا مفتوحًا بـ 125B على حاسوب ألعاب. المتطلبات وواجهة API المحلية وادعاءات لم يُتحقق منها.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -46732,7 +46732,7 @@
     "title": "Strata 리뷰: 게이밍 PC에서 125B 파라미터 오픈 모델 실행",
     "excerpt": "Strata 리뷰: 게이밍 PC에서 125B 오픈 모델을 실행하는 무료 MIT 라이선스 앱. 요구 사양, 설치 파일, 로컬 API, 확인하지 못한 주장을 정리했습니다.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -49333,7 +49333,7 @@
     "title": "AIRI Review: Open-Source AI Companion with Voice Chat and Game Integrations",
     "excerpt": "AIRI is a free MIT-licensed AI companion for browser, Windows, macOS and Linux with voice chat and Live2D or VRM characters. Setup, privacy, limits.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49342,7 +49342,7 @@
     "title": "AIRI-Rezension: Open-Source-KI-Begleiter mit Sprachchat und Spiel-Anbindungen",
     "excerpt": "AIRI ist ein kostenloser KI-Begleiter (MIT) für Browser, Windows, macOS und Linux mit Sprachchat und Live2D-/VRM-Figuren. Setup, Datenschutz, Grenzen.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49351,7 +49351,7 @@
     "title": "Avis sur AIRI : compagnon IA open source avec chat vocal et intégrations de jeux",
     "excerpt": "AIRI est un compagnon IA gratuit (MIT) pour navigateur, Windows, macOS et Linux, avec chat vocal et personnages Live2D ou VRM. Confidentialité et limites.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49360,7 +49360,7 @@
     "title": "AIRIレビュー：音声チャットとゲーム連携を備えたオープンソースAIコンパニオン",
     "excerpt": "AIRIは、ブラウザ・Windows・macOS・Linuxで使えるMITライセンスの無料AIコンパニオンです。音声チャットとLive2D/VRMキャラクターに対応。プライバシーと制限も解説します。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49369,7 +49369,7 @@
     "title": "AIRI 评测：支持语音聊天与游戏集成的开源 AI 伴侣",
     "excerpt": "AIRI 是采用 MIT 许可证的免费 AI 伴侣，支持浏览器、Windows、macOS 和 Linux，提供语音聊天与 Live2D/VRM 角色。本文说明获取方式、隐私与局限。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49378,7 +49378,7 @@
     "title": "Reseña de AIRI: compañero de IA de código abierto con chat de voz e integraciones con juegos",
     "excerpt": "AIRI es un compañero de IA gratuito (MIT) para navegador, Windows, macOS y Linux, con chat de voz y personajes Live2D o VRM. Privacidad y límites.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49387,7 +49387,7 @@
     "title": "Análise do AIRI: companheiro de IA de código aberto com chat de voz e integrações com jogos",
     "excerpt": "O AIRI é um companheiro de IA gratuito (MIT) para navegador, Windows, macOS e Linux, com chat de voz e personagens Live2D ou VRM. Privacidade e limites.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49396,7 +49396,7 @@
     "title": "مراجعة AIRI: رفيق ذكاء اصطناعي مفتوح المصدر مع محادثة صوتية وتكامل مع الألعاب",
     "excerpt": "AIRI رفيق ذكاء اصطناعي مجاني (MIT) للمتصفح وWindows وmacOS وLinux، بمحادثة صوتية وشخصيات Live2D أو VRM. طرق الحصول عليه والمتطلبات والخصوصية والقيود.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -49405,7 +49405,7 @@
     "title": "AIRI 리뷰: 음성 채팅과 게임 연동을 갖춘 오픈소스 AI 컴패니언",
     "excerpt": "AIRI는 브라우저, Windows, macOS, Linux에서 쓰는 MIT 라이선스 무료 AI 컴패니언으로, 음성 채팅과 Live2D·VRM 캐릭터를 지원합니다. 개인정보와 한계를 정리했습니다.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/airi-review",
     "cluster": "power-local-llm"
   },
@@ -52411,7 +52411,7 @@
     "title": "Ente Photos Review: Encrypted Backup with On-Device AI Search",
     "excerpt": "Ente Photos review: encrypted photo backup with optional face recognition and magic search running on your device. What is local, what is cloud; untested.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52420,7 +52420,7 @@
     "title": "Ente-Photos-Rezension: verschlüsselte Sicherung mit KI-Suche auf dem Gerät",
     "excerpt": "Ente-Photos-Rezension: verschlüsselte Sicherung mit Gesichtserkennung und Magic Search auf dem Gerät. Was lokal läuft, was in der Cloud liegt.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52429,7 +52429,7 @@
     "title": "Test d’Ente Photos : sauvegarde chiffrée avec recherche IA sur l’appareil",
     "excerpt": "Test d’Ente Photos : sauvegarde chiffrée avec reconnaissance faciale et Magic Search sur l’appareil. Ce qui est local, ce qui va au cloud ; non testée.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52438,7 +52438,7 @@
     "title": "Ente Photosレビュー：端末内AI検索を備えた暗号化バックアップ",
     "excerpt": "Ente Photosレビュー：顔認識とMagic Searchを端末上で任意に実行できる暗号化写真バックアップです。ローカルで動く部分とクラウドにある部分を整理します。未検証。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52447,7 +52447,7 @@
     "title": "Ente Photos 评测：带端侧 AI 搜索的加密照片备份",
     "excerpt": "Ente Photos 评测：带可选人脸识别和 Magic Search 的加密照片备份，AI 在设备上运行。哪些在本地、哪些在云端一并说明；未实测。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52456,7 +52456,7 @@
     "title": "Reseña de Ente Photos: copia cifrada con búsqueda de IA en el dispositivo",
     "excerpt": "Reseña de Ente Photos: copia cifrada con reconocimiento facial y Magic Search en el dispositivo. Qué es local y qué va a la nube; sin probar.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52465,7 +52465,7 @@
     "title": "Análise do Ente Photos: backup criptografado com busca de IA no aparelho",
     "excerpt": "Análise do Ente Photos: backup criptografado com reconhecimento facial e Magic Search no aparelho. O que é local e o que vai à nuvem; não testado.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52474,7 +52474,7 @@
     "title": "مراجعة Ente Photos: نسخ احتياطي مشفّر مع بحث بالذكاء الاصطناعي على الجهاز",
     "excerpt": "مراجعة Ente Photos: نسخ احتياطي مشفّر للصور مع تعرّف اختياري على الوجوه وMagic Search على الجهاز. ما يعمل محليًا وما يبقى في السحابة؛ لم يُختبر.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -52483,7 +52483,7 @@
     "title": "Ente Photos 리뷰: 온디바이스 AI 검색을 갖춘 암호화 백업",
     "excerpt": "Ente Photos 리뷰: 얼굴 인식과 Magic Search를 기기에서 선택적으로 실행하는 암호화 사진 백업입니다. 로컬과 클라우드의 구분을 정리했으며 직접 테스트하지는 않았습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/ente-photos-review",
     "cluster": "power-local-llm"
   },
@@ -54598,7 +54598,7 @@
     "title": "AnythingLLM Review: Open-Source RAG and Document Chat",
     "excerpt": "AnythingLLM is a free, open-source RAG app for chatting with your own documents — MIT-licensed, self-hostable via Docker, or a signed desktop app. Downloads and pricing.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54607,7 +54607,7 @@
     "title": "AnythingLLM Review: Open-Source-RAG und Dokumenten-Chat",
     "excerpt": "AnythingLLM ist eine kostenlose, quelloffene RAG-App zum Chatten mit eigenen Dokumenten — MIT-lizenziert, per Docker selbst hostbar oder als signierte Desktop-App. Downloads und Preise.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54616,7 +54616,7 @@
     "title": "Avis AnythingLLM : RAG et chat documentaire open source",
     "excerpt": "AnythingLLM est une application RAG gratuite et open source pour discuter avec vos documents — licence MIT, auto-hébergeable via Docker, ou app de bureau signée. Téléchargements et prix.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54625,7 +54625,7 @@
     "title": "AnythingLLMレビュー：オープンソースのRAG・ドキュメントチャット",
     "excerpt": "AnythingLLMは自分のドキュメントとチャットできる無料のオープンソースRAGアプリ。MITライセンス、Docker経由でセルフホスト可能、または署名済みデスクトップアプリ。ダウンロードと料金。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54634,7 +54634,7 @@
     "title": "AnythingLLM 评测：开源 RAG 与文档聊天",
     "excerpt": "AnythingLLM 是一款免费开源的 RAG 应用，可与你自己的文档聊天——MIT 许可、可通过 Docker 自托管，或作为签名桌面应用运行。下载与定价。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54643,7 +54643,7 @@
     "title": "Reseña de AnythingLLM: RAG y chat documental de código abierto",
     "excerpt": "AnythingLLM es una app RAG gratuita y open source para chatear con tus documentos — licencia MIT, autoalojable vía Docker, o app de escritorio firmada. Descargas y precios.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54652,7 +54652,7 @@
     "title": "Análise do AnythingLLM: RAG e chat de documentos open source",
     "excerpt": "AnythingLLM é um app RAG gratuito e open source para conversar com seus documentos — licença MIT, hospedável via Docker, ou app de desktop assinado. Downloads e preços.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54661,7 +54661,7 @@
     "title": "مراجعة AnythingLLM: استرجاع معزز بالتوليد ودردشة مستندات مفتوحة المصدر",
     "excerpt": "AnythingLLM تطبيق RAG مجاني ومفتوح المصدر للدردشة مع مستنداتك الخاصة — برخصة MIT، قابل للاستضافة الذاتية عبر Docker، أو كتطبيق سطح مكتب موقّع. التنزيلات والأسعار.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54670,7 +54670,7 @@
     "title": "AnythingLLM 리뷰: 오픈소스 RAG 및 문서 채팅",
     "excerpt": "AnythingLLM은 자신의 문서와 대화할 수 있는 무료 오픈소스 RAG 앱입니다 — MIT 라이선스, Docker로 자체 호스팅 가능, 또는 서명된 데스크톱 앱. 다운로드 및 가격.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -55003,7 +55003,7 @@
     "title": "aichat Review: One Rust CLI, 20+ AI Providers",
     "excerpt": "aichat is a free, open-source Rust CLI with 10,400+ GitHub stars, chat REPL, shell assistant, and RAG across 20+ AI providers. Here is what it does and how to avoid naming mix-ups.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55012,7 +55012,7 @@
     "title": "aichat Review: Eine Rust-CLI, 20+ KI-Anbieter",
     "excerpt": "aichat ist eine kostenlose, quelloffene Rust-CLI mit über 10.400 GitHub-Stars, Chat-REPL, Shell-Assistent und RAG über 20+ KI-Anbieter hinweg. Was es tut und wie Sie Namensverwechslungen vermeiden.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55021,7 +55021,7 @@
     "title": "aichat Review : une CLI Rust, 20+ fournisseurs IA",
     "excerpt": "aichat est une CLI Rust gratuite et open source avec plus de 10 400 étoiles GitHub, un REPL de chat, un assistant shell et du RAG sur 20+ fournisseurs IA. Ce qu'il fait et comment éviter les confusions de nom.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55030,7 +55030,7 @@
     "title": "aichatレビュー：1つのRust製CLI、20以上のAIプロバイダー",
     "excerpt": "aichatはGitHubスター10,400以上を持つ無料・オープンソースのRust製CLIで、チャットREPL、シェルアシスタント、20以上のAIプロバイダーにまたがるRAGを備えます。何をするか、名前の混同を避ける方法を解説します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55039,7 +55039,7 @@
     "title": "aichat评测：一个Rust CLI，20多个AI提供商",
     "excerpt": "aichat是一款免费开源的Rust CLI，GitHub星标超10,400，具备聊天REPL、Shell助手，并支持20多个AI提供商的RAG。了解它的功能以及如何避免名称混淆。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55048,7 +55048,7 @@
     "title": "Reseña de aichat: un CLI en Rust, más de 20 proveedores de IA",
     "excerpt": "aichat es un CLI en Rust gratuito y de código abierto con más de 10.400 estrellas en GitHub, REPL de chat, asistente de shell y RAG en más de 20 proveedores de IA. Qué hace y cómo evitar confusiones de nombre.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55057,7 +55057,7 @@
     "title": "Review do aichat: um CLI em Rust, mais de 20 provedores de IA",
     "excerpt": "O aichat é um CLI em Rust gratuito e de código aberto com mais de 10.400 estrelas no GitHub, REPL de chat, assistente de shell e RAG em mais de 20 provedores de IA. O que ele faz e como evitar confusões de nome.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55066,7 +55066,7 @@
     "title": "مراجعة aichat: أداة CLI واحدة بلغة Rust، أكثر من 20 مزوّد ذكاء اصطناعي",
     "excerpt": "aichat هي أداة CLI مجانية ومفتوحة المصدر بلغة Rust بأكثر من 10,400 نجمة على GitHub، وREPL للمحادثة، ومساعد shell، وRAG عبر أكثر من 20 مزوّد ذكاء اصطناعي. إليك ما تفعله وكيف تتجنب الخلط في الاسم.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -55075,7 +55075,7 @@
     "title": "aichat 리뷰: Rust CLI 하나로 20개 이상의 AI 제공업체 이용",
     "excerpt": "aichat은 GitHub 스타 10,400개 이상을 보유한 무료 오픈소스 Rust CLI로, 채팅 REPL, 셸 어시스턴트, 20개 이상의 AI 제공업체에 걸친 RAG를 제공합니다. 이 도구가 무엇을 하는지, 이름 혼동을 피하는 방법을 소개합니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/aichat-review",
     "cluster": "power-local-llm"
   },
@@ -62374,7 +62374,7 @@
     "title": "OpenShorts Review: Open-Source AI Clip Maker for Vertical Shorts",
     "excerpt": "OpenShorts turns long videos into captioned vertical clips. Self-host free with Docker or use the cloud. Local or cloud AI, pricing, privacy, open points.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62383,7 +62383,7 @@
     "title": "OpenShorts im Test: quelloffener KI-Clip-Maker für vertikale Shorts",
     "excerpt": "OpenShorts macht aus langen Videos Hochformat-Clips mit Untertiteln. Gratis selbst hosten oder Cloud nutzen. KI lokal oder Cloud, Preise, Datenschutz.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62392,7 +62392,7 @@
     "title": "Test d'OpenShorts : générateur de clips IA open source pour shorts verticaux",
     "excerpt": "OpenShorts transforme de longues vidéos en clips verticaux sous-titrés. Auto-hébergement gratuit ou cloud. IA locale ou cloud, tarifs, vie privée.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62401,7 +62401,7 @@
     "title": "OpenShortsレビュー：縦型ショート向けのオープンソースAIクリップ作成ツール",
     "excerpt": "OpenShortsは長い動画を字幕付きの縦型クリップに変えます。Dockerで無料セルフホストまたはクラウド利用。ローカルかクラウドか、料金、プライバシーを解説。",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62410,7 +62410,7 @@
     "title": "OpenShorts 评测：面向竖屏短视频的开源 AI 剪辑工具",
     "excerpt": "OpenShorts 把长视频剪成带字幕的竖屏片段。可用 Docker 免费自托管，也可用云服务。本地还是云端 AI、价格、隐私与未核实事项。",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62419,7 +62419,7 @@
     "title": "Análisis de OpenShorts: generador de clips con IA de código abierto para shorts verticales",
     "excerpt": "OpenShorts convierte vídeos largos en clips verticales subtitulados. Autoalójalo gratis o usa la nube. IA local o en la nube, precios y privacidad.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62428,7 +62428,7 @@
     "title": "Análise do OpenShorts: gerador de clipes com IA de código aberto para shorts verticais",
     "excerpt": "O OpenShorts transforma vídeos longos em clipes verticais legendados. Hospede grátis com Docker ou use a nuvem. IA local ou na nuvem, preços, privacidade.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62437,7 +62437,7 @@
     "title": "مراجعة OpenShorts: أداة مفتوحة المصدر بالذكاء الاصطناعي لإنشاء مقاطع رأسية قصيرة",
     "excerpt": "يحوّل OpenShorts الفيديوهات الطويلة إلى مقاطع رأسية مع ترجمة. استضفه مجاناً عبر Docker أو استخدم السحابة. الذكاء الاصطناعي محلياً أو سحابياً والخصوصية.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -62446,7 +62446,7 @@
     "title": "OpenShorts 리뷰: 세로형 쇼츠를 만드는 오픈소스 AI 클립 제작 도구",
     "excerpt": "OpenShorts는 긴 영상을 자막이 들어간 세로 클립으로 바꿉니다. Docker로 무료 직접 호스팅하거나 클라우드 이용. 로컬·클라우드 AI, 가격, 개인정보를 정리합니다.",
     "publishDate": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/openshorts-review",
     "cluster": "power-local-llm"
   },
@@ -82948,7 +82948,7 @@
     "title": "Best Zigbee & Thread USB Dongles for Home Assistant (2026)",
     "excerpt": "Best Zigbee and Thread USB dongles for Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE coordinators, current prices, and which one to buy.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -82957,7 +82957,7 @@
     "title": "Die besten Zigbee- & Thread-USB-Dongles für Home Assistant (2026)",
     "excerpt": "Die besten Zigbee- und Thread-USB-Dongles für Home Assistant (2026): ZBT-2 vs. SONOFF vs. ConBee III vs. Ethernet/PoE-Koordinatoren, aktuelle Preise und Kaufempfehlung.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/de/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -82966,7 +82966,7 @@
     "title": "Meilleurs dongles USB Zigbee & Thread pour Home Assistant (2026)",
     "excerpt": "Meilleurs dongles USB Zigbee et Thread pour Home Assistant (2026) : ZBT-2 vs SONOFF vs ConBee III vs coordinateurs Ethernet/PoE, prix actuels et lequel acheter.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/fr/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -82975,7 +82975,7 @@
     "title": "Home Assistant向け最良のZigbee & Thread USBドングル(2026年版)",
     "excerpt": "Home Assistant向け最良のZigbee・Thread USBドングル(2026年版):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoEコーディネーター比較、現在の価格とおすすめ。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/ja/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -82984,7 +82984,7 @@
     "title": "Home Assistant最佳Zigbee与Thread USB加密狗指南(2026年)",
     "excerpt": "Home Assistant最佳Zigbee与Thread USB加密狗(2026年):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE协调器对比,当前价格与购买建议。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/zh/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -82993,7 +82993,7 @@
     "title": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026)",
     "excerpt": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordinadores Ethernet/PoE, precios actuales y cuál comprar.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/es/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -83002,7 +83002,7 @@
     "title": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026)",
     "excerpt": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordenadores Ethernet/PoE, preços atuais e qual comprar.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/pt/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -83011,7 +83011,7 @@
     "title": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026)",
     "excerpt": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026): مقارنة ZBT-2 مقابل SONOFF مقابل ConBee III مقابل منسقات Ethernet/PoE، الأسعار الحالية وما الذي يجب شراؤه.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/ar/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -83020,7 +83020,7 @@
     "title": "Home Assistant를 위한 최고의 Zigbee & Thread USB 동글(2026년)",
     "excerpt": "Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글(2026년): ZBT-2 대 SONOFF 대 ConBee III 대 Ethernet/PoE 코디네이터 비교, 현재 가격 및 구매 추천.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-08-25",
+    "dateModified": "2026-12-11",
     "url": "/ko/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -83029,7 +83029,7 @@
     "title": "Best Smart Home Hub for Local Control in 2026: Home Assistant vs Hubitat vs Homey",
     "excerpt": "Best smart home hub for local control in 2026: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (and Homey Pro alternatives) vs Aqara M3 vs IKEA DIRIGERA — prices, protocols, Japan notes.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83038,7 +83038,7 @@
     "title": "Der beste Smart-Home-Hub für lokale Steuerung 2026: Home Assistant vs. Hubitat vs. Homey",
     "excerpt": "Der beste Smart-Home-Hub für lokale Steuerung 2026: Home Assistant Green vs. Hubitat C-8 Pro vs. Homey Pro (und Homey-Pro-Alternativen) vs. Aqara M3 vs. IKEA DIRIGERA — Preise, Protokolle, Hinweise für Japan.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/de/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83047,7 +83047,7 @@
     "title": "Meilleur hub domotique pour le contrôle local en 2026 : Home Assistant vs Hubitat vs Homey",
     "excerpt": "Meilleur hub domotique pour le contrôle local en 2026 : Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (et alternatives à Homey Pro) vs Aqara M3 vs IKEA DIRIGERA — prix, protocoles, notes Japon.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/fr/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83056,7 +83056,7 @@
     "title": "2026年ローカル制御向けベストスマートホームハブ：Home Assistant対Hubitat対Homey",
     "excerpt": "2026年ローカル制御向けベストスマートホームハブ：Home Assistant Green対Hubitat C-8 Pro対Homey Pro（代替機種も）対Aqara M3対IKEA DIRIGERA — 価格、対応プロトコル、日本向けの注意点。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ja/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83065,7 +83065,7 @@
     "title": "2026年本地控制最佳智能家居中枢：Home Assistant对比Hubitat对比Homey",
     "excerpt": "2026年本地控制最佳智能家居中枢：Home Assistant Green对比Hubitat C-8 Pro对比Homey Pro（含Homey Pro替代方案）对比Aqara M3对比IKEA DIRIGERA——价格、协议与日本使用说明。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/zh/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83074,7 +83074,7 @@
     "title": "El mejor hub domótico para control local en 2026: Home Assistant vs Hubitat vs Homey",
     "excerpt": "El mejor hub domótico para control local en 2026: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (y alternativas a Homey Pro) vs Aqara M3 vs IKEA DIRIGERA — precios, protocolos y notas sobre Japón.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/es/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83083,7 +83083,7 @@
     "title": "Melhor hub de casa inteligente para controle local em 2026: Home Assistant vs Hubitat vs Homey",
     "excerpt": "Melhor hub de casa inteligente para controle local em 2026: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (e alternativas ao Homey Pro) vs Aqara M3 vs IKEA DIRIGERA — preços, protocolos, notas sobre o Japão.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/pt/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83092,7 +83092,7 @@
     "title": "أفضل محور منزل ذكي للتحكم المحلي في ⁨2026⁩: Home Assistant مقابل Hubitat مقابل Homey",
     "excerpt": "أفضل محور منزل ذكي للتحكم المحلي في ⁨2026⁩: Home Assistant Green مقابل Hubitat C-8 Pro مقابل Homey Pro (وبدائله) مقابل Aqara M3 مقابل IKEA DIRIGERA — الأسعار والبروتوكولات وملاحظات اليابان.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ar/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
@@ -83101,7 +83101,7 @@
     "title": "2026년 로컬 제어를 위한 최고의 스마트홈 허브: Home Assistant vs Hubitat vs Homey",
     "excerpt": "2026년 로컬 제어를 위한 최고의 스마트홈 허브: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro(및 Homey Pro 대안) vs Aqara M3 vs IKEA DIRIGERA — 가격, 프로토콜, 일본 참고 사항.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ko/smart-home/best-smart-home-hubs-2027",
     "cluster": "smart-home"
   },
