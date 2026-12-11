@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Web UIs** (Open WebUI): run as a server (Docker, pip or uv) and open in a browser from any device that can reach it; the first account created becomes the administrator.',
             'The line is blurring: Open WebUI also offers a native desktop app for macOS, Windows and Linux, and Enchanted is a native iOS and macOS client, not a web UI.',
             'Both styles can use the same backend (for example an Ollama server), so you can try one and then the other without downloading models again.',
-            'Licences differ: LM Studio is proprietary but free to use, Jan is open source under its own licence file, and Open WebUI uses a source-available licence with a branding clause (see the table below).',
+            'Licences differ: LM Studio is proprietary but free to use, Jan is open source under Apache 2.0, and Open WebUI uses a source-available licence with a branding clause (see the table below).',
           ],
         },
         desktopApps: {
@@ -65,7 +65,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**Desktop apps are native applications that you install and run on your own computer.** Examples: [LM Studio](https://lmstudio.ai) and [Jan](https://jan.ai).',
             '**Advantages:** installation like normal software, model download and GPU settings inside the app, and no server to manage. LM Studio and Jan can each start a local OpenAI-compatible server (LM Studio on `localhost:1234`, Jan on `localhost:1337`) for other tools on the same machine.',
-            '**Limits:** they are built for one user on one machine. LM Studio has a "Serve on Local Network" setting for its API server, and its documentation recommends turning on authentication when you use it; that opens the API, not a multi-user chat interface.',
+            '**Limits:** They are built for one user on one machine. LM Studio has a "Serve on Local Network" setting for its API server, which opens the API to other devices, not a multi-user chat interface. By default the API needs no authentication; you can require API tokens in Server Settings (LM Studio 0.4.0 or newer).',
           ],
         },
         webUIs: {
@@ -112,13 +112,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               Tool: 'Jan',
               'Latest release': 'v0.8.8 (October 28, 2026)',
               'Last update': 'November 23, 2026',
-              Licence: 'Open source (own licence file)',
+              Licence: 'Apache 2.0',
             },
             {
               Tool: 'Open WebUI',
               'Latest release': 'v0.14.0 (December 7, 2026)',
               'Last update': 'December 11, 2026',
-              Licence: 'Open WebUI License (not OSI-approved)',
+              Licence: 'Open WebUI License (source-available, branding clause)',
             },
             {
               Tool: 'Enchanted',
@@ -166,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Thinking desktop is always simpler.** A desktop app is simpler to start, but it serves one user; a web UI fits better once a second person or device needs access.',
             '**Not realizing you can combine them.** Open WebUI can connect to an Ollama server or to LM Studio\'s OpenAI-compatible server, so you do not have to choose one tool for everything.',
             '**Assuming a web UI needs server expertise.** One Docker command or `pip install open-webui` starts it ([quick start](https://docs.openwebui.com/getting-started/quick-start/)); you still own updates and network exposure.',
-            '**Treating a desktop app as a server.** LM Studio and Jan target one user; LM Studio can serve its API on the local network, and its documentation recommends enabling authentication when you do.',
+            '**Treating a desktop app as a server.** LM Studio and Jan target one user; LM Studio can serve its API on the local network, where by default it needs no authentication unless you require API tokens in Server Settings (LM Studio 0.4.0 or newer).',
             '**Treating Enchanted as a web UI.** It is a native iOS, macOS and visionOS client that needs your own Ollama server ([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
@@ -351,7 +351,7 @@ schema: {
             '**Interfaces web** (Open WebUI): funcionan como servidor (Docker, pip o uv) y se abren en el navegador desde cualquier dispositivo que lo alcance; la primera cuenta creada pasa a ser administradora.',
             'La línea se difumina: Open WebUI también ofrece una app de escritorio nativa para macOS, Windows y Linux, y Enchanted es un cliente nativo de iOS y macOS, no una interfaz web.',
             'Ambos tipos pueden usar el mismo backend (por ejemplo un servidor Ollama), así que puedes probar uno y luego el otro sin volver a descargar modelos.',
-            'Las licencias difieren: LM Studio es propietario pero gratuito, Jan es de código abierto con su propio archivo de licencia, y Open WebUI usa una licencia de código disponible con una cláusula de marca (consulta la tabla de abajo).',
+            'Las licencias difieren: LM Studio es propietario pero gratuito, Jan es de código abierto bajo Apache 2.0, y Open WebUI usa una licencia de código disponible con una cláusula de marca (consulta la tabla de abajo).',
           ],
         },
         desktopApps: {
@@ -360,7 +360,7 @@ schema: {
           content: [
             '**Las apps de escritorio son aplicaciones nativas que instalas y ejecutas en tu propio equipo.** Ejemplos: [LM Studio](https://lmstudio.ai) y [Jan](https://jan.ai).',
             '**Ventajas:** instalación como software normal, descarga de modelos y ajustes de GPU dentro de la app, y ningún servidor que gestionar. LM Studio y Jan pueden iniciar cada uno un servidor local compatible con OpenAI (LM Studio en `localhost:1234`, Jan en `localhost:1337`) para otras herramientas de la misma máquina.',
-            '**Límites:** están pensadas para un usuario en una máquina. LM Studio tiene el ajuste «Serve on Local Network» para su servidor de API, y su documentación recomienda activar la autenticación al usarlo; eso abre la API, no una interfaz de chat multiusuario.',
+            '**Límites:** están pensadas para un usuario en una máquina. LM Studio tiene el ajuste «Serve on Local Network» para su servidor de API, que abre la API a otros dispositivos; no es una interfaz de chat multiusuario. Por defecto la API no requiere autenticación; puedes exigir tokens de API en los ajustes del servidor (LM Studio 0.4.0 o posterior).',
           ],
         },
         webUIs: {
@@ -423,13 +423,13 @@ schema: {
               Herramienta: 'Jan',
               'Última versión': 'v0.8.8 (28 de octubre de 2026)',
               'Última actualización': '23 de noviembre de 2026',
-              Licencia: 'Código abierto (archivo de licencia propio)',
+              Licencia: 'Apache 2.0',
             },
             {
               Herramienta: 'Open WebUI',
               'Última versión': 'v0.14.0 (7 de diciembre de 2026)',
               'Última actualización': '11 de diciembre de 2026',
-              Licencia: 'Open WebUI License (no aprobada por la OSI)',
+              Licencia: 'Open WebUI License (código disponible, cláusula de marca)',
             },
             {
               Herramienta: 'Enchanted',
@@ -477,7 +477,7 @@ schema: {
             '**Pensar que el escritorio siempre es más sencillo.** Una app de escritorio es más fácil de empezar, pero atiende a un solo usuario; cuando una segunda persona o dispositivo necesita acceso, encaja mejor una interfaz web.',
             '**No darse cuenta de que se pueden combinar.** Open WebUI puede conectarse a un servidor Ollama o al servidor compatible con OpenAI de LM Studio; no hace falta elegir una sola herramienta para todo.',
             '**Suponer que una interfaz web exige conocimientos de servidores.** Un comando de Docker o `pip install open-webui` la inicia ([inicio rápido](https://docs.openwebui.com/getting-started/quick-start/)); las actualizaciones y la exposición a la red siguen siendo cosa tuya.',
-            '**Tratar una app de escritorio como servidor.** LM Studio y Jan están pensadas para un usuario; LM Studio puede servir su API en la red local y su documentación recomienda activar la autenticación al hacerlo.',
+            '**Tratar una app de escritorio como servidor.** LM Studio y Jan están pensadas para un usuario; LM Studio puede servir su API en la red local. Por defecto la API no requiere autenticación; puedes exigir tokens de API en los ajustes del servidor (LM Studio 0.4.0 o posterior).',
             '**Tomar Enchanted por una interfaz web.** Es un cliente nativo de iOS, macOS y visionOS que necesita tu propio servidor Ollama ([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
@@ -663,7 +663,7 @@ schema: {
             '**واجهات الويب** (Open WebUI): تعمل كخادم (Docker أو pip أو uv) وتُفتح في المتصفح من أي جهاز يصل إليه؛ ويصبح أول حساب يُنشأ هو المسؤول.',
             'الحد بينهما يتلاشى: يوفر Open WebUI أيضًا تطبيق سطح مكتب أصليًا لأنظمة macOS وWindows وLinux، وEnchanted عميل أصلي لنظامي iOS وmacOS وليس واجهة ويب.',
             'يمكن للنوعين استخدام الخلفية نفسها (مثل خادم Ollama)، فيمكنك تجربة أحدهما ثم الآخر دون إعادة تنزيل النماذج.',
-            'تختلف التراخيص: LM Studio مملوك لكنه مجاني الاستخدام، وJan مفتوح المصدر بملف ترخيص خاص، وOpen WebUI يستخدم ترخيصًا مرئي المصدر مع بند للعلامة التجارية (انظر الجدول أدناه).',
+            'تختلف التراخيص: LM Studio مملوك لكنه مجاني الاستخدام، وJan مفتوح المصدر بترخيص Apache 2.0، وOpen WebUI يستخدم ترخيصًا مرئي المصدر مع بند للعلامة التجارية (انظر الجدول أدناه).',
           ],
         },
         desktopApps: {
@@ -672,7 +672,7 @@ schema: {
           content: [
             '**تطبيقات سطح المكتب هي تطبيقات أصلية تثبّتها وتشغّلها على جهازك.** أمثلة: [LM Studio](https://lmstudio.ai) و[Jan](https://jan.ai).',
             '**المزايا:** تثبيت كأي برنامج عادي، وتنزيل النماذج وإعدادات GPU داخل التطبيق، دون خادم تديره. يستطيع LM Studio وJan تشغيل خادم محلي متوافق مع OpenAI (LM Studio على `localhost:1234` وJan على `localhost:1337`) لأدوات أخرى على الجهاز نفسه.',
-            '**الحدود:** صُممت لمستخدم واحد على جهاز واحد. يوفر LM Studio إعداد «Serve on Local Network» لخادم API، وتوصي وثائقه بتفعيل المصادقة عند استخدامه؛ وهذا يفتح الـ API وليس واجهة دردشة متعددة المستخدمين.',
+            '**الحدود:** صُممت لمستخدم واحد على جهاز واحد. يوفر LM Studio إعداد «Serve on Local Network» لخادم API، وهو يفتح الـ API لأجهزة أخرى وليس واجهة دردشة متعددة المستخدمين. افتراضيًا لا تتطلب الـ API مصادقة؛ ويمكنك اشتراط رموز API في إعدادات الخادم (LM Studio الإصدار 0.4.0 أو أحدث).',
           ],
         },
         webUIs: {
@@ -727,13 +727,13 @@ schema: {
               'الأداة': 'Jan',
               'أحدث إصدار': 'v0.8.8 (28 أكتوبر 2026)',
               'آخر تحديث': '23 نوفمبر 2026',
-              'الترخيص': 'مفتوح المصدر (ملف ترخيص خاص)',
+              'الترخيص': 'Apache 2.0',
             },
             {
               'الأداة': 'Open WebUI',
               'أحدث إصدار': 'v0.14.0 (7 ديسمبر 2026)',
               'آخر تحديث': '11 ديسمبر 2026',
-              'الترخيص': 'Open WebUI License (غير معتمد من OSI)',
+              'الترخيص': 'Open WebUI License (مرئي المصدر، مع بند العلامة التجارية)',
             },
             {
               'الأداة': 'Enchanted',
@@ -781,7 +781,7 @@ schema: {
             '**افتراض أن سطح المكتب أبسط دائمًا.** تطبيق سطح المكتب أسهل في البدء لكنه يخدم مستخدمًا واحدًا؛ وعندما يحتاج شخص ثانٍ أو جهاز ثانٍ إلى الوصول تكون واجهة الويب أنسب.',
             '**عدم إدراك إمكانية الجمع بينهما.** يستطيع Open WebUI الاتصال بخادم Ollama أو بخادم LM Studio المتوافق مع OpenAI؛ فلا حاجة لاختيار أداة واحدة لكل شيء.',
             '**افتراض أن واجهة الويب تتطلب خبرة في الخوادم.** أمر Docker واحد أو `pip install open-webui` يشغّلها ([البدء السريع](https://docs.openwebui.com/getting-started/quick-start/))؛ أما التحديثات وفتح الشبكة فتبقى مسؤوليتك.',
-            '**التعامل مع تطبيق سطح المكتب كخادم.** صُمم LM Studio وJan لمستخدم واحد؛ ويمكن لـ LM Studio تقديم API على الشبكة المحلية، وتوصي الوثائق حينها بتفعيل المصادقة.',
+            '**التعامل مع تطبيق سطح المكتب كخادم.** صُمم LM Studio وJan لمستخدم واحد؛ ويمكن لـ LM Studio تقديم API على الشبكة المحلية. افتراضيًا لا تتطلب الـ API مصادقة؛ ويمكنك اشتراط رموز API في إعدادات الخادم (LM Studio الإصدار 0.4.0 أو أحدث).',
             '**اعتبار Enchanted واجهة ويب.** هو عميل أصلي لأنظمة iOS وmacOS وvisionOS يحتاج إلى خادم Ollama خاص بك ([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
@@ -968,7 +968,7 @@ schema: {
             '**Interfaces web** (Open WebUI): rodam como servidor (Docker, pip ou uv) e abrem no navegador a partir de qualquer dispositivo que o alcance; a primeira conta criada se torna administradora.',
             'A linha está ficando tênue: o Open WebUI também oferece um app de desktop nativo para macOS, Windows e Linux, e o Enchanted é um cliente nativo de iOS e macOS, não uma interface web.',
             'Os dois tipos podem usar o mesmo backend (por exemplo um servidor Ollama), então você pode testar um e depois o outro sem baixar os modelos de novo.',
-            'As licenças diferem: o LM Studio é proprietário, mas gratuito para usar, o Jan é de código aberto com seu próprio arquivo de licença, e o Open WebUI usa uma licença de código disponível com cláusula de marca (veja a tabela abaixo).',
+            'As licenças diferem: o LM Studio é proprietário, mas gratuito para usar, o Jan é de código aberto sob Apache 2.0, e o Open WebUI usa uma licença de código disponível com cláusula de marca (veja a tabela abaixo).',
           ],
         },
         desktopApps: {
@@ -977,7 +977,7 @@ schema: {
           content: [
             '**Apps de desktop são aplicativos nativos que você instala e executa no seu próprio computador.** Exemplos: [LM Studio](https://lmstudio.ai) e [Jan](https://jan.ai).',
             '**Vantagens:** instalação como software comum, download de modelos e ajustes de GPU dentro do app e nenhum servidor para gerenciar. O LM Studio e o Jan podem iniciar cada um um servidor local compatível com a OpenAI (LM Studio em `localhost:1234`, Jan em `localhost:1337`) para outras ferramentas da mesma máquina.',
-            '**Limites:** foram feitos para um usuário em uma máquina. O LM Studio tem a opção "Serve on Local Network" para o servidor de API, e a documentação recomenda ativar a autenticação ao usá-la; isso abre a API, não uma interface de chat multiusuário.',
+            '**Limites:** foram feitos para um usuário em uma máquina. O LM Studio tem a opção "Serve on Local Network" para o servidor de API, que abre a API a outros dispositivos; não é uma interface de chat multiusuário. Por padrão a API não exige autenticação; você pode exigir tokens de API nas configurações do servidor (LM Studio 0.4.0 ou mais recente).',
           ],
         },
         webUIs: {
@@ -1036,13 +1036,13 @@ schema: {
               Ferramenta: 'Jan',
               'Versão mais recente': 'v0.8.8 (28 de outubro de 2026)',
               'Última atualização': '23 de novembro de 2026',
-              'Licença': 'Código aberto (arquivo de licença próprio)',
+              'Licença': 'Apache 2.0',
             },
             {
               Ferramenta: 'Open WebUI',
               'Versão mais recente': 'v0.14.0 (7 de dezembro de 2026)',
               'Última atualização': '11 de dezembro de 2026',
-              'Licença': 'Open WebUI License (não aprovada pela OSI)',
+              'Licença': 'Open WebUI License (código disponível, cláusula de marca)',
             },
             {
               Ferramenta: 'Enchanted',
@@ -1090,7 +1090,7 @@ schema: {
             '**Achar que o desktop é sempre mais simples.** Um app de desktop é mais fácil de começar, mas atende um único usuário; quando uma segunda pessoa ou dispositivo precisa de acesso, uma interface web se encaixa melhor.',
             '**Não perceber que dá para combinar.** O Open WebUI pode se conectar a um servidor Ollama ou ao servidor compatível com a OpenAI do LM Studio; não é preciso escolher uma única ferramenta para tudo.',
             '**Achar que uma interface web exige conhecimento de servidor.** Um comando Docker ou `pip install open-webui` a inicia ([início rápido](https://docs.openwebui.com/getting-started/quick-start/)); atualizações e exposição à rede continuam sendo sua responsabilidade.',
-            '**Tratar um app de desktop como servidor.** LM Studio e Jan visam um usuário; o LM Studio pode servir sua API na rede local, e a documentação recomenda ativar a autenticação nesse caso.',
+            '**Tratar um app de desktop como servidor.** LM Studio e Jan visam um usuário; o LM Studio pode servir sua API na rede local. Por padrão a API não exige autenticação; você pode exigir tokens de API nas configurações do servidor (LM Studio 0.4.0 ou mais recente).',
             '**Tratar o Enchanted como interface web.** Ele é um cliente nativo de iOS, macOS e visionOS que precisa do seu próprio servidor Ollama ([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
@@ -1276,7 +1276,7 @@ schema: {
             '**Web-UIs** (Open WebUI): laufen als Server (Docker, pip oder uv) und werden im Browser von jedem Gerät geöffnet, das ihn erreicht; das zuerst angelegte Konto wird zum Administrator.',
             'Die Grenze verschwimmt: Open WebUI bietet auch eine native Desktop-App für macOS, Windows und Linux, und Enchanted ist ein nativer iOS- und macOS-Client, keine Web-UI.',
             'Beide Arten können dasselbe Backend nutzen (zum Beispiel einen Ollama-Server); Sie können also erst die eine und dann die andere ausprobieren, ohne Modelle erneut herunterzuladen.',
-            'Die Lizenzen unterscheiden sich: LM Studio ist proprietär, aber kostenlos nutzbar, Jan ist Open Source mit eigener Lizenzdatei, und Open WebUI nutzt eine quelloffen einsehbare Lizenz mit Branding-Klausel (siehe Tabelle unten).',
+            'Die Lizenzen unterscheiden sich: LM Studio ist proprietär, aber kostenlos nutzbar, Jan ist Open Source unter Apache 2.0, und Open WebUI nutzt eine quelloffen einsehbare Lizenz mit Branding-Klausel (siehe Tabelle unten).',
           ],
         },
         desktopApps: {
@@ -1285,7 +1285,7 @@ schema: {
           content: [
             '**Desktop-Apps sind native Anwendungen, die Sie auf Ihrem eigenen Rechner installieren und ausführen.** Beispiele: [LM Studio](https://lmstudio.ai) und [Jan](https://jan.ai).',
             '**Vorteile:** Installation wie bei normaler Software, Modell-Download und GPU-Einstellungen in der App und kein Server zu verwalten. LM Studio und Jan können jeweils einen lokalen OpenAI-kompatiblen Server starten (LM Studio auf `localhost:1234`, Jan auf `localhost:1337`), den andere Werkzeuge auf demselben Rechner nutzen.',
-            '**Grenzen:** Sie sind für eine Person an einem Rechner gebaut. LM Studio hat für seinen API-Server die Einstellung „Serve on Local Network“, und die Dokumentation empfiehlt, dabei die Authentifizierung zu aktivieren; das öffnet die API, aber keine Mehrbenutzer-Chatoberfläche.',
+            '**Grenzen:** Sie sind für eine Person an einem Rechner gebaut. LM Studio hat für seinen API-Server die Einstellung „Serve on Local Network“; das öffnet die API für andere Geräte, ist aber keine Mehrbenutzer-Chatoberfläche. Standardmäßig verlangt die API keine Authentifizierung; in den Server-Einstellungen lassen sich API-Tokens vorschreiben (LM Studio 0.4.0 oder neuer).',
           ],
         },
         webUIs: {
@@ -1336,13 +1336,13 @@ schema: {
               Werkzeug: 'Jan',
               'Neueste Version': 'v0.8.8 (28. Oktober 2026)',
               'Letzte Aktualisierung': '23. November 2026',
-              Lizenz: 'Open Source (eigene Lizenzdatei)',
+              Lizenz: 'Apache 2.0',
             },
             {
               Werkzeug: 'Open WebUI',
               'Neueste Version': 'v0.14.0 (7. Dezember 2026)',
               'Letzte Aktualisierung': '11. Dezember 2026',
-              Lizenz: 'Open WebUI License (nicht OSI-anerkannt)',
+              Lizenz: 'Open WebUI License (quelloffen einsehbar, Branding-Klausel)',
             },
             {
               Werkzeug: 'Enchanted',
@@ -1390,7 +1390,7 @@ schema: {
             '**Annehmen, Desktop sei immer einfacher.** Eine Desktop-App ist leichter zu starten, bedient aber nur eine Person; sobald eine zweite Person oder ein zweites Gerät Zugriff braucht, passt eine Web-UI besser.',
             '**Nicht merken, dass sich beide kombinieren lassen.** Open WebUI kann sich mit einem Ollama-Server oder dem OpenAI-kompatiblen Server von LM Studio verbinden; Sie müssen sich nicht für ein einziges Werkzeug entscheiden.',
             '**Annehmen, eine Web-UI erfordere Server-Know-how.** Ein Docker-Befehl oder `pip install open-webui` startet sie ([Schnellstart](https://docs.openwebui.com/getting-started/quick-start/)); Updates und Netzwerkfreigabe verantworten Sie weiterhin selbst.',
-            '**Eine Desktop-App als Server behandeln.** LM Studio und Jan zielen auf eine Person; LM Studio kann seine API im lokalen Netzwerk bereitstellen, und die Dokumentation empfiehlt dann, die Authentifizierung zu aktivieren.',
+            '**Eine Desktop-App als Server behandeln.** LM Studio und Jan zielen auf eine Person; LM Studio kann seine API im lokalen Netzwerk bereitstellen. Standardmäßig verlangt die API keine Authentifizierung; in den Server-Einstellungen lassen sich API-Tokens vorschreiben (LM Studio 0.4.0 oder neuer).',
             '**Enchanted für eine Web-UI halten.** Es ist ein nativer iOS-, macOS- und visionOS-Client, der einen eigenen Ollama-Server braucht ([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
@@ -1575,7 +1575,7 @@ schema: {
             '**Interfaces web** (Open WebUI) : elles tournent comme un serveur (Docker, pip ou uv) et s\'ouvrent dans un navigateur depuis tout appareil qui l\'atteint ; le premier compte créé devient administrateur.',
             'La frontière s\'estompe : Open WebUI propose aussi une application de bureau native pour macOS, Windows et Linux, et Enchanted est un client natif iOS et macOS, pas une interface web.',
             'Les deux types peuvent utiliser le même backend (par exemple un serveur Ollama) : vous pouvez essayer l\'un puis l\'autre sans retélécharger les modèles.',
-            'Les licences diffèrent : LM Studio est propriétaire mais gratuit à l\'usage, Jan est open source avec son propre fichier de licence, et Open WebUI utilise une licence à code source disponible avec une clause de marque (voir le tableau ci-dessous).',
+            'Les licences diffèrent : LM Studio est propriétaire mais gratuit à l\'usage, Jan est open source sous Apache 2.0, et Open WebUI utilise une licence à code source disponible avec une clause de marque (voir le tableau ci-dessous).',
           ],
         },
         desktopApps: {
@@ -1584,7 +1584,7 @@ schema: {
           content: [
             '**Les applications de bureau sont des applications natives que vous installez et exécutez sur votre propre ordinateur.** Exemples : [LM Studio](https://lmstudio.ai) et [Jan](https://jan.ai).',
             '**Avantages :** installation comme un logiciel ordinaire, téléchargement des modèles et réglages GPU dans l\'application, aucun serveur à gérer. LM Studio et Jan peuvent chacun lancer un serveur local compatible OpenAI (LM Studio sur `localhost:1234`, Jan sur `localhost:1337`) pour d\'autres outils de la même machine.',
-            '**Limites :** elles sont conçues pour un utilisateur sur une machine. LM Studio propose le réglage « Serve on Local Network » pour son serveur d\'API, et sa documentation recommande d\'activer l\'authentification dans ce cas ; cela ouvre l\'API, pas une interface de chat multi-utilisateurs.',
+            '**Limites :** elles sont conçues pour un utilisateur sur une machine. LM Studio propose le réglage « Serve on Local Network » pour son serveur d\'API, qui ouvre l\'API à d\'autres appareils ; ce n\'est pas une interface de chat multi-utilisateurs. Par défaut, l\'API n\'exige aucune authentification ; vous pouvez exiger des jetons d\'API dans les paramètres du serveur (LM Studio 0.4.0 ou plus récent).',
           ],
         },
         webUIs: {
@@ -1647,13 +1647,13 @@ schema: {
               Outil: 'Jan',
               'Dernière version': 'v0.8.8 (28 octobre 2026)',
               'Dernière mise à jour': '23 novembre 2026',
-              Licence: 'Open source (fichier de licence propre)',
+              Licence: 'Apache 2.0',
             },
             {
               Outil: 'Open WebUI',
               'Dernière version': 'v0.14.0 (7 décembre 2026)',
               'Dernière mise à jour': '11 décembre 2026',
-              Licence: 'Open WebUI License (non approuvée OSI)',
+              Licence: 'Open WebUI License (code source disponible, clause de marque)',
             },
             {
               Outil: 'Enchanted',
@@ -1701,7 +1701,7 @@ schema: {
             '**Croire que le bureau est toujours plus simple.** Une application de bureau est plus simple à démarrer, mais elle ne sert qu\'une personne ; dès qu\'une deuxième personne ou un deuxième appareil a besoin d\'accéder, une interface web convient mieux.',
             '**Ne pas voir qu\'on peut les combiner.** Open WebUI peut se connecter à un serveur Ollama ou au serveur compatible OpenAI de LM Studio ; inutile de choisir un seul outil pour tout.',
             '**Croire qu\'une interface web exige des compétences serveur.** Une commande Docker ou `pip install open-webui` suffit à la lancer ([démarrage rapide](https://docs.openwebui.com/getting-started/quick-start/)) ; les mises à jour et l\'exposition réseau restent à votre charge.',
-            '**Traiter une application de bureau comme un serveur.** LM Studio et Jan visent un seul utilisateur ; LM Studio peut servir son API sur le réseau local, et sa documentation recommande alors d\'activer l\'authentification.',
+            '**Traiter une application de bureau comme un serveur.** LM Studio et Jan visent un seul utilisateur ; LM Studio peut servir son API sur le réseau local. Par défaut, l\'API n\'exige aucune authentification ; vous pouvez exiger des jetons d\'API dans les paramètres du serveur (LM Studio 0.4.0 ou plus récent).',
             '**Prendre Enchanted pour une interface web.** C\'est un client natif iOS, macOS et visionOS qui nécessite votre propre serveur Ollama ([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
@@ -1886,7 +1886,7 @@ schema: {
             '**Web UI**(Open WebUI): サーバー(Docker、pip、uv)として動き、届く端末ならどこからでもブラウザで開けます。最初に作成したアカウントが管理者になります。',
             '境界はあいまいになっています。Open WebUIにはmacOS、Windows、Linux向けのネイティブデスクトップアプリもあり、EnchantedはWeb UIではなくiOSとmacOS向けのネイティブクライアントです。',
             '両方とも同じバックエンド(例えばOllamaサーバー)を使えるので、モデルを再ダウンロードせずに一方を試してからもう一方を試せます。',
-            'ライセンスは異なります。LM Studioはプロプライエタリですが無料で使え、Janは独自のライセンスファイルを持つオープンソース、Open WebUIはブランド表示条項付きのソース公開ライセンスです(下の表を参照)。',
+            'ライセンスは異なります。LM Studioはプロプライエタリですが無料で使え、JanはApache 2.0のオープンソース、Open WebUIはブランド表示条項付きのソース公開ライセンスです(下の表を参照)。',
           ],
         },
         desktopApps: {
@@ -1895,7 +1895,7 @@ schema: {
           content: [
             '**デスクトップアプリは、自分のPCにインストールして実行するネイティブアプリです。** 例: [LM Studio](https://lmstudio.ai)、[Jan](https://jan.ai)。',
             '**利点:** 通常のソフトと同じ手順で導入でき、モデルのダウンロードとGPU設定がアプリ内で完結し、サーバー管理が不要です。LM StudioとJanはそれぞれOpenAI互換のローカルサーバー(LM Studioは`localhost:1234`、Janは`localhost:1337`)を起動でき、同じPC上の他のツールから使えます。',
-            '**制約:** 1人が1台で使う前提です。LM StudioにはAPIサーバー用の「Serve on Local Network」設定があり、ドキュメントでは有効にする際に認証を有効にすることを推奨しています。これはAPIを開くもので、複数ユーザー向けのチャット画面ではありません。',
+            '**制約:** 1人が1台で使う前提です。LM StudioにはAPIサーバー用の「Serve on Local Network」設定があり、APIを他の端末に開放しますが、複数ユーザー向けのチャット画面ではありません。標準ではAPIに認証は不要で、サーバー設定でAPIトークンを必須にできます(LM Studio 0.4.0以降)。',
           ],
         },
         webUIs: {
@@ -1938,12 +1938,12 @@ schema: {
               '最終更新日': '2026年12月9日',
               'ライセンス': 'プロプライエタリ(無料で利用可)',
             },
-            { 'ツール': 'Jan', '最新バージョン': 'v0.8.8 (2026年10月28日)', '最終更新日': '2026年11月23日', 'ライセンス': 'オープンソース(独自のライセンスファイル)' },
+            { 'ツール': 'Jan', '最新バージョン': 'v0.8.8 (2026年10月28日)', '最終更新日': '2026年11月23日', 'ライセンス': 'Apache 2.0' },
             {
               'ツール': 'Open WebUI',
               '最新バージョン': 'v0.14.0 (2026年12月7日)',
               '最終更新日': '2026年12月11日',
-              'ライセンス': 'Open WebUI License(OSI非承認)',
+              'ライセンス': 'Open WebUI License(ソース公開、ブランド表示条項付き)',
             },
             { 'ツール': 'Enchanted', '最新バージョン': 'v1.8.2 (2026年6月15日)', '最終更新日': '2026年7月7日', 'ライセンス': 'Apache 2.0' },
           ],
@@ -1986,7 +1986,7 @@ schema: {
             '**デスクトップが常に簡単だと考える。** デスクトップアプリは始めやすいものの1人向けで、2人目や別の端末が必要になるとWeb UIのほうが合います。',
             '**組み合わせられることに気づかない。** Open WebUIはOllamaサーバーやLM StudioのOpenAI互換サーバーに接続できるので、1つのツールだけを選ぶ必要はありません。',
             '**Web UIにはサーバーの知識が必要と思い込む。** Dockerコマンド1つか`pip install open-webui`で起動できます([クイックスタート](https://docs.openwebui.com/getting-started/quick-start/))。ただし更新とネットワーク公開は自分の責任です。',
-            '**デスクトップアプリをサーバーとして扱う。** LM StudioとJanは1ユーザー向けです。LM StudioはAPIをローカルネットワークに公開でき、その場合ドキュメントは認証の有効化を推奨しています。',
+            '**デスクトップアプリをサーバーとして扱う。** LM StudioとJanは1ユーザー向けです。LM StudioはAPIをローカルネットワークに公開できます。標準ではAPIに認証は不要で、サーバー設定でAPIトークンを必須にできます(LM Studio 0.4.0以降)。',
             '**EnchantedをWeb UIだと思う。** iOS、macOS、visionOS向けのネイティブクライアントで、自分のOllamaサーバーが必要です([README](https://github.com/gluonfield/enchanted))。',
           ],
         },
@@ -2171,7 +2171,7 @@ schema: {
             '**Web UI**(Open WebUI):作为服务器运行(Docker、pip 或 uv),任何能连到它的设备都可在浏览器中打开;第一个创建的账户成为管理员。',
             '界线正在变模糊:Open WebUI 也提供 macOS、Windows、Linux 的原生桌面应用,Enchanted 是 iOS 和 macOS 的原生客户端,不是 Web UI。',
             '两类都可以使用同一个后端(例如 Ollama 服务器),因此可以先试一个再试另一个,无需重新下载模型。',
-            '许可证不同:LM Studio 是专有软件但可免费使用,Jan 是开源并带有自己的许可证文件,Open WebUI 使用带品牌条款的源码可见许可证(见下表)。',
+            '许可证不同:LM Studio 是专有软件但可免费使用,Jan 是 Apache 2.0 开源,Open WebUI 使用带品牌条款的源码可见许可证(见下表)。',
           ],
         },
         desktopApps: {
@@ -2180,7 +2180,7 @@ schema: {
           content: [
             '**桌面应用是安装并运行在你自己电脑上的原生应用。** 示例:[LM Studio](https://lmstudio.ai) 和 [Jan](https://jan.ai)。',
             '**优点:** 像普通软件一样安装,模型下载和 GPU 设置都在应用内完成,无需管理服务器。LM Studio 和 Jan 都能启动兼容 OpenAI 的本地服务器(LM Studio 为 `localhost:1234`,Jan 为 `localhost:1337`),供同一台机器上的其他工具使用。',
-            '**限制:** 它们面向一台机器上的一个用户。LM Studio 的 API 服务器有“Serve on Local Network”设置,文档建议启用时同时开启身份验证;这开放的是 API,不是多用户聊天界面。',
+            '**限制:** 它们面向一台机器上的一个用户。LM Studio 的 API 服务器有“Serve on Local Network”设置,会向其他设备开放 API,但这不是多用户聊天界面。默认情况下 API 不需要身份验证;你可以在服务器设置中要求使用 API 令牌(LM Studio 0.4.0 及以上版本)。',
           ],
         },
         webUIs: {
@@ -2218,12 +2218,12 @@ schema: {
           columns: ['工具', '最新版本', '最近更新', '许可证'],
           rows: [
             { '工具': 'LM Studio', '最新版本': 'Bionic 1.2.6 (2026年12月9日)', '最近更新': '2026年12月9日', '许可证': '专有软件;可免费使用' },
-            { '工具': 'Jan', '最新版本': 'v0.8.8 (2026年10月28日)', '最近更新': '2026年11月23日', '许可证': '开源(自有许可证文件)' },
+            { '工具': 'Jan', '最新版本': 'v0.8.8 (2026年10月28日)', '最近更新': '2026年11月23日', '许可证': 'Apache 2.0' },
             {
               '工具': 'Open WebUI',
               '最新版本': 'v0.14.0 (2026年12月7日)',
               '最近更新': '2026年12月11日',
-              '许可证': 'Open WebUI License(未获 OSI 认证)',
+              '许可证': 'Open WebUI License(源码可见,含品牌条款)',
             },
             { '工具': 'Enchanted', '最新版本': 'v1.8.2 (2026年6月15日)', '最近更新': '2026年7月7日', '许可证': 'Apache 2.0' },
           ],
@@ -2266,7 +2266,7 @@ schema: {
             '**以为桌面应用总是更简单。** 桌面应用更容易上手,但只服务一个用户;当第二个人或设备需要访问时,Web UI 更合适。',
             '**没有意识到两者可以组合。** Open WebUI 可以连接 Ollama 服务器或 LM Studio 的兼容 OpenAI 服务器,不必只选一个工具。',
             '**以为 Web UI 需要服务器专业知识。** 一条 Docker 命令或 `pip install open-webui` 即可启动([快速入门](https://docs.openwebui.com/getting-started/quick-start/));更新和网络暴露仍由你自己负责。',
-            '**把桌面应用当服务器用。** LM Studio 和 Jan 面向单个用户;LM Studio 可以把 API 提供给局域网,文档建议此时启用身份验证。',
+            '**把桌面应用当服务器用。** LM Studio 和 Jan 面向单个用户;LM Studio 可以把 API 提供给局域网。默认情况下 API 不需要身份验证;你可以在服务器设置中要求使用 API 令牌(LM Studio 0.4.0 及以上版本)。',
             '**把 Enchanted 当成 Web UI。** 它是 iOS、macOS、visionOS 的原生客户端,需要你自己的 Ollama 服务器([README](https://github.com/gluonfield/enchanted))。',
           ],
         },
@@ -2501,7 +2501,7 @@ schema: {
             '**웹 UI**(Open WebUI): 서버(Docker, pip, uv)로 실행되며, 서버에 닿는 기기라면 어디서든 브라우저로 엽니다. 처음 만든 계정이 관리자가 됩니다.',
             '경계가 흐려지고 있습니다. Open WebUI는 macOS, Windows, Linux용 네이티브 데스크톱 앱도 제공하고, Enchanted는 웹 UI가 아니라 iOS와 macOS용 네이티브 클라이언트입니다.',
             '두 유형 모두 같은 백엔드(예: Ollama 서버)를 쓸 수 있으므로 모델을 다시 내려받지 않고 하나를 써 본 뒤 다른 하나를 써 볼 수 있습니다.',
-            '라이선스는 다릅니다. LM Studio는 독점 소프트웨어이지만 무료로 사용할 수 있고, Jan은 자체 라이선스 파일이 있는 오픈 소스이며, Open WebUI는 브랜딩 조항이 있는 소스 공개 라이선스를 사용합니다(아래 표 참조).',
+            '라이선스는 다릅니다. LM Studio는 독점 소프트웨어이지만 무료로 사용할 수 있고, Jan은 Apache 2.0 오픈 소스이며, Open WebUI는 브랜딩 조항이 있는 소스 공개 라이선스를 사용합니다(아래 표 참조).',
           ],
         },
         desktopApps: {
@@ -2510,7 +2510,7 @@ schema: {
           content: [
             '**데스크톱 앱은 내 컴퓨터에 설치해 실행하는 네이티브 앱입니다.** 예: [LM Studio](https://lmstudio.ai), [Jan](https://jan.ai).',
             '**장점:** 일반 소프트웨어처럼 설치하고, 모델 다운로드와 GPU 설정을 앱 안에서 처리하며, 관리할 서버가 없습니다. LM Studio와 Jan은 각각 OpenAI 호환 로컬 서버(LM Studio는 `localhost:1234`, Jan은 `localhost:1337`)를 실행해 같은 컴퓨터의 다른 도구가 쓸 수 있습니다.',
-            '**한계:** 한 컴퓨터에서 한 사람이 쓰도록 만들어졌습니다. LM Studio에는 API 서버용 "Serve on Local Network" 설정이 있으며, 문서는 이를 켤 때 인증을 활성화하라고 권장합니다. 이는 API를 여는 것이지 다중 사용자 채팅 화면이 아닙니다.',
+            '**한계:** 한 컴퓨터에서 한 사람이 쓰도록 만들어졌습니다. LM Studio에는 API 서버용 "Serve on Local Network" 설정이 있으며, 이는 API를 다른 기기에 열어 줄 뿐 다중 사용자 채팅 화면이 아닙니다. 기본적으로 API는 인증이 필요 없으며, 서버 설정에서 API 토큰을 필수로 지정할 수 있습니다(LM Studio 0.4.0 이상).',
           ],
         },
         webUIs: {
@@ -2553,12 +2553,12 @@ schema: {
               '마지막 업데이트': '2026년 12월 9일',
               '라이선스': '독점, 무료 사용 가능',
             },
-            { '도구': 'Jan', '최신 버전': 'v0.8.8 (2026년 10월 28일)', '마지막 업데이트': '2026년 11월 23일', '라이선스': '오픈 소스(자체 라이선스 파일)' },
+            { '도구': 'Jan', '최신 버전': 'v0.8.8 (2026년 10월 28일)', '마지막 업데이트': '2026년 11월 23일', '라이선스': 'Apache 2.0' },
             {
               '도구': 'Open WebUI',
               '최신 버전': 'v0.14.0 (2026년 12월 7일)',
               '마지막 업데이트': '2026년 12월 11일',
-              '라이선스': 'Open WebUI License(OSI 미승인)',
+              '라이선스': 'Open WebUI License(소스 공개, 브랜딩 조항)',
             },
             { '도구': 'Enchanted', '최신 버전': 'v1.8.2 (2026년 6월 15일)', '마지막 업데이트': '2026년 7월 7일', '라이선스': 'Apache 2.0' },
           ],
@@ -2601,7 +2601,7 @@ schema: {
             '**데스크톱이 항상 더 간단하다고 생각합니다.** 데스크톱 앱은 시작하기 쉽지만 한 사람만 지원합니다. 두 번째 사람이나 기기가 접속해야 하면 웹 UI가 더 맞습니다.',
             '**둘을 조합할 수 있다는 점을 놓칩니다.** Open WebUI는 Ollama 서버나 LM Studio의 OpenAI 호환 서버에 연결할 수 있으므로 하나의 도구만 고를 필요가 없습니다.',
             '**웹 UI에 서버 지식이 필요하다고 가정합니다.** Docker 명령 하나나 `pip install open-webui`로 시작할 수 있습니다([빠른 시작](https://docs.openwebui.com/getting-started/quick-start/)). 다만 업데이트와 네트워크 노출은 직접 책임져야 합니다.',
-            '**데스크톱 앱을 서버처럼 취급합니다.** LM Studio와 Jan은 한 명의 사용자를 위한 도구입니다. LM Studio는 API를 로컬 네트워크에 제공할 수 있으며, 이때 문서는 인증을 활성화하라고 권장합니다.',
+            '**데스크톱 앱을 서버처럼 취급합니다.** LM Studio와 Jan은 한 명의 사용자를 위한 도구입니다. LM Studio는 API를 로컬 네트워크에 제공할 수 있습니다. 기본적으로 API는 인증이 필요 없으며, 서버 설정에서 API 토큰을 필수로 지정할 수 있습니다(LM Studio 0.4.0 이상).',
             '**Enchanted를 웹 UI로 착각합니다.** iOS, macOS, visionOS용 네이티브 클라이언트이며 별도의 Ollama 서버가 필요합니다([README](https://github.com/gluonfield/enchanted)).',
           ],
         },
