@@ -1057,8 +1057,8 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
             {renderLinks(article.intro)}
           </p>
         )}
-        {videosFor(slug, 'afterIntro').map((v) => (
-          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+        {videosFor(slug, 'afterIntro', lang).map((v) => (
+          <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
 
         {/* Quick Answer Block — Top of page for featured snippet */}
@@ -1218,8 +1218,8 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
                       {key === 'relatedReading' && <AffiliateBannerSlot at="AP3" />}
                       {directoryFunnel && key === 'relatedReading' && <DirectoryBlock data={directoryFunnel} position="end" />}
                       {sectionEl}
-                      {videosFor(slug, key).map((v) => (
-                        <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} topic={article.title} />
+                      {videosFor(slug, key, lang).map((v) => (
+                        <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
                       ))}
                       {i === mid && <PilotPromoSlot at="P2" />}
                       {i === bmid && <AffiliateBannerSlot at="AP2" />}
