@@ -546,7 +546,8 @@ test.describe('master spec v1', () => {
     })
     await openResults(page, finishedProgramme('en', 'Local LLMs'))
     await page.getByLabel(/your name for the certificate/i).fill('Test Person')
-    await page.getByLabel(/register this certificate/i).check()
+    await page.getByText(/register this certificate so that others/i).click()
+    await expect(page.getByLabel(/register this certificate/i)).toBeChecked()
     const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /download certificate/i }).click()])
     expect(download.suggestedFilename()).toMatch(/^PromptQuorum-Academy-Certificate-/)
     if (process.env.PQ_SAVE_PDFS) (await import('node:fs')).copyFileSync((await download.path())!, `${process.env.PQ_SAVE_PDFS}/cert-registered.pdf`)
@@ -570,6 +571,8 @@ test.describe('master spec v1', () => {
     await openResults(page, finishedProgramme('en', 'Local LLMs'))
     const dialog = page.getByRole('dialog', { name: 'PromptQuorum Academy' })
     const toggle = page.getByRole('switch', { name: /register this certificate/i })
+    await expect(toggle).not.toBeChecked()
+    await page.getByText(/register this certificate so that others/i).click()
     await expect(toggle).toBeChecked()
     await page.getByText(/register this certificate so that others/i).click()
     await expect(toggle).not.toBeChecked()
@@ -593,10 +596,10 @@ test.describe('master spec v1', () => {
     await expect(page.getByText(/Registered as No\./)).toHaveCount(0)
   })
 
-  test('results: certificate language, registry switch on by default, documentation button', async ({ page }) => {
+  test('results: certificate language, registry switch off by default, documentation button', async ({ page }) => {
     await openResults(page, finishedProgramme('en', 'Local LLMs'))
     await expect(page.getByLabel(/language of the certificate/i)).toBeVisible()
-    await expect(page.getByLabel(/register this certificate/i)).toBeChecked()
+    await expect(page.getByLabel(/register this certificate/i)).not.toBeChecked()
     await expect(page.getByRole('button', { name: /download course documentation/i })).toBeVisible()
     await expect(page.getByRole('group', { name: /how was this program/i })).toBeVisible()
   })

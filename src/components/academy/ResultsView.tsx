@@ -53,9 +53,9 @@ export function ResultsView({ tx, lang, programme, update }: { tx: AcademyCopy; 
   const [certError, setCertError] = useState(false)
   // The certificate and the Course Documentation are written in a language chosen here (default: the programme language if the site has it).
   const [certLang, setCertLang] = useState<AcademyLang>(isSiteLang(programme.language) ? programme.language : lang)
-  // Online registry (on by default): only when on, a record is stored and a QR code is printed.
+  // Online registry (off by default, opt-in): only when switched on, a record is stored and a QR code is printed.
   // The choice is kept with the program, so it survives closing and reopening the window.
-  const register = programme.registerOnline ?? true
+  const register = programme.registerOnline ?? false
   const setRegister = (on: boolean) => update((s) => (s.programme ? { ...s, programme: { ...s.programme, registerOnline: on } } : s))
   const [regError, setRegError] = useState(false)
   const [docBlob, setDocBlob] = useState<{ blob: Blob; filename: string } | null>(null)
