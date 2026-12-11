@@ -4,18 +4,18 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey: Best LLM Gateway 2026',
     seoTitle: 'Best LLM API Gateway 2026: LiteLLM vs OpenRouter',
-    metaDescription: 'LiteLLM’s proxy is free and self-hosted, OpenRouter adds ~5.5% on funded credits, and Portkey now ships inside Palo Alto’s Prisma AIRS. August 2026 pricing.',
+    metaDescription: 'LiteLLM’s proxy is free and self-hosted, OpenRouter adds ~5.5% on funded credits, and Portkey is now part of Palo Alto’s Prisma AIRS. Fees compared.',
     educationalLevel: 'Advanced',
     audience: 'Developers building multi-model LLM applications',
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11 min read',
     primaryTerm: 'LLM API gateway',
     targetKeywords: [
@@ -25,18 +25,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'self-hosted LLM proxy',
       'OpenRouter fees',
     ],
-    leadAnswerBlock: '**LiteLLM is the best LLM API gateway for most developers in 2026: the open-source proxy is free, self-hosted, and routes 100+ provider APIs through one OpenAI-compatible interface with no per-request markup. OpenRouter is the better pick when you want 380+ models today with zero infrastructure — it charges roughly 5.5% on Stripe credit purchases instead. Portkey is no longer an independent gateway: Palo Alto Networks completed its acquisition on 29 May 2026 and is folding it into the Prisma AIRS security platform. OpenRouter itself is no longer independent either: Stripe reportedly agreed to acquire it in a deal reported at more than $7 billion, announced August 2026.**',
+    leadAnswerBlock: '**LiteLLM is the best LLM API gateway for most developers in 2026: the open-source proxy is free, self-hosted, and routes 100+ provider APIs through one OpenAI-compatible interface with no per-request markup. OpenRouter is the better pick when you want 700+ models today with zero infrastructure — it charges roughly 5.5% on Stripe credit purchases instead. Portkey is no longer an independent gateway: Palo Alto Networks completed its acquisition on 29 May 2026 and is folding it into the Prisma AIRS security platform. OpenRouter itself is no longer independent either: Stripe announced the acquisition on 19 August 2026, and it was reported closed on 10 November 2026.**',
     quickAnswerTop: {
       question: 'What is the best LLM API gateway in 2026?',
-      answer: '**LiteLLM wins for teams that can run a service; OpenRouter wins for teams that cannot.** LiteLLM’s open-source core costs nothing regardless of volume and keeps routing logic and data residency under your control. OpenRouter removes all infrastructure work and charges ~5.5% on Stripe credit purchases (5% via crypto) plus a 5% BYOK fee above its free allowance — and is itself now reportedly being acquired by Stripe, in a deal valued at more than $7 billion (announced August 2026). Portkey now ships only as the AI gateway inside Palo Alto Networks’ Prisma AIRS platform — evaluate it as an enterprise security purchase, not a lightweight indie tool.',
+      answer: '**LiteLLM wins for teams that can run a service; OpenRouter wins for teams that cannot.** LiteLLM’s open-source core costs nothing regardless of volume and keeps routing logic and data residency under your control. OpenRouter removes all infrastructure work and charges ~5.5% on Stripe credit purchases (5% via crypto) plus a 5% BYOK fee above its free allowance — and is itself now owned by Stripe (reported closed on 10 November 2026). Portkey now ships only as the AI gateway inside Palo Alto Networks’ Prisma AIRS platform — evaluate it as an enterprise security purchase, not a lightweight indie tool.',
       bullets: [
-        '**Best overall:** LiteLLM — free, self-hosted, ~57.5k GitHub stars, 100+ provider APIs',
-        '**Best zero-setup:** OpenRouter — 380+ models from one API key, ~5.5% credit-purchase fee, reportedly being acquired by Stripe',
+        '**Best overall:** LiteLLM — free, self-hosted, ~65k GitHub stars, 100+ provider APIs',
+        '**Best zero-setup:** OpenRouter — 700+ models from one API key, ~5.5% credit-purchase fee, now owned by Stripe',
         '**Enterprise security buy:** Portkey / Prisma AIRS — $49/mo Production tier, now Palo Alto-owned',
         '**Crossover point:** self-hosting wins once 5.5% of your monthly model spend exceeds your proxy hosting bill',
         '⚠️ None of the three has a public affiliate or referral program — every link here is a plain product link',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
@@ -62,11 +62,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**LiteLLM’s open-source proxy is free at any volume** — 100+ provider APIs behind one OpenAI-compatible endpoint, with spend tracking, budgets, and rate limiting in the free tier.',
-          'OpenRouter charges no subscription but takes ~5.5% on Stripe credit purchases ($0.80 minimum), 5% via crypto, plus a 5% BYOK fee above $25,000/month (pay-as-you-go) or $200,000/month (enterprise).',
-          'Stripe reportedly agreed to acquire OpenRouter in a deal reported at more than $7 billion (announced August 2026) — no pricing or product changes have been announced yet, but treat it the way you would any newly acquired vendor.',
+          'OpenRouter charges no subscription but takes ~5.5% on Stripe credit purchases ($0.80 minimum), 5% via crypto, plus a 5% BYOK fee above $25,000/month (pay-as-you-go) or a custom allowance (enterprise).',
+          'Stripe announced its acquisition of OpenRouter on 19 August 2026, and it was reported closed on 10 November 2026. Treat it the way you would any newly acquired vendor.',
           'Portkey was acquired by Palo Alto Networks (completed 29 May 2026) and is being folded into Prisma AIRS — treat it as an enterprise security purchase now.',
-          'LiteLLM’s GitHub repo carries ~57.5k stars and ~11.0k forks — the clearest public adoption signal of the three.',
-          'OpenRouter lists 380+ models and is the fastest path from signup to a working multi-model call.',
+          'LiteLLM’s GitHub repo carries ~65k stars and ~14k forks — the clearest public adoption signal of the three.',
+          'OpenRouter lists 700+ models and is the fastest path from signup to a working multi-model call.',
           'The honest crossover: self-hosting is cheaper the moment 5.5% of your monthly model spend exceeds what you pay to run the proxy.',
           '**Skip a gateway entirely** if you call one provider at low, predictable volume with no second provider planned.',
         ],
@@ -80,18 +80,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'You already operate services and can patch a proxy — LiteLLM adds no per-request markup at any volume',
             'Monthly model spend is high enough that a 5%+ fee is real money (above roughly $500/month it exceeds most small-instance hosting bills)',
-            'You need to control exactly which provider serves a failed request — e.g. staying inside an EU data-residency boundary',
+            'You want the routing rules and logs to live on your own infrastructure — e.g. to document an EU data-residency boundary',
             'You need air-gapped deployment (LiteLLM Enterprise supports this explicitly)',
           ],
           cloudIf: [
             'You have no DevOps capacity and do not want to own a running service',
-            'You want to be calling 380+ models within the hour — OpenRouter needs an API key and nothing else',
+            'You want to be calling 700+ models within the hour — OpenRouter needs an API key and nothing else',
             'Your spend is modest enough that ~5.5% on funded credits is a rounding error next to the time saved',
             'You are already buying Palo Alto Networks security tooling and want the gateway governed inside Prisma AIRS',
           ],
           quick: [
-            'Free and self-hosted → **LiteLLM** (Apache-licensed OSS core, ~57.5k stars)',
-            'Zero infrastructure, models today → **OpenRouter** (380+ models, ~5.5% credit fee)',
+            'Free and self-hosted → **LiteLLM** (MIT-licensed OSS core, ~65k stars)',
+            'Zero infrastructure, models today → **OpenRouter** (700+ models, ~5.5% credit fee)',
             'Enterprise AI security governance → **Portkey / Prisma AIRS** ($49/mo Production, custom Enterprise)',
             'One provider, low volume → **no gateway** — call the SDK directly',
           ],
@@ -132,14 +132,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparison: {
         id: 'comparison',
         title: 'LiteLLM vs OpenRouter vs Portkey: Full Comparison',
-        content: '**No single gateway wins every category: LiteLLM wins on cost and control, OpenRouter on setup speed, Prisma AIRS on enterprise governance.** Prices and program details verified against each vendor’s own pages on 27 August 2026 — recheck if this page has been live more than 90 days, since gateway pricing has moved repeatedly this year.',
+        content: '**No single gateway wins every category: LiteLLM wins on cost and control, OpenRouter on setup speed, Prisma AIRS on enterprise governance.** Prices and program details verified against each vendor’s own pages on 27 August 2026; OpenRouter’s fees and model count were rechecked on 11 December 2026 — recheck if this page has been live more than 90 days, since gateway pricing has moved repeatedly this year.',
         tableFormat: true,
         columns: ['Factor', '[LiteLLM](https://www.litellm.ai)', '[OpenRouter](https://openrouter.ai)', '[Portkey (Prisma AIRS)](https://portkey.ai)'],
         rows: [
           { Factor: 'Best for', LiteLLM: 'Self-hosted teams wanting full control, no fees', OpenRouter: 'Fast multi-model work with no infrastructure', 'Portkey (Prisma AIRS)': 'Enterprises already buying Palo Alto security tooling' },
           { Factor: 'Pricing', LiteLLM: 'Free (OSS core); custom annual (Enterprise)', OpenRouter: 'No subscription; ~5.5% Stripe credit fee, 5% crypto', 'Portkey (Prisma AIRS)': 'Free 10k logs/mo; $49/mo Production; custom Enterprise' },
           { Factor: 'Self-hosting', LiteLLM: 'Yes — core design, plus a managed proxy option', OpenRouter: 'No — hosted-only API access', 'Portkey (Prisma AIRS)': 'Private cloud deployment on Enterprise' },
-          { Factor: 'Providers / models', LiteLLM: '100+ provider APIs', OpenRouter: '380+ models listed', 'Portkey (Prisma AIRS)': 'Gateway repo previously advertised 1,600+ LLMs' },
+          { Factor: 'Providers / models', LiteLLM: '100+ provider APIs', OpenRouter: '700+ models listed', 'Portkey (Prisma AIRS)': 'Gateway repo previously advertised 1,600+ LLMs' },
           { Factor: 'Fallback / failover', LiteLLM: 'Yes — configurable chains in the OSS tier', OpenRouter: 'Yes — automatic, platform-level', 'Portkey (Prisma AIRS)': 'Yes — fallbacks and load balancing on all tiers' },
           { Factor: 'Cost tracking', LiteLLM: 'Yes — spend tracking and budgets in OSS', OpenRouter: 'Yes — per-request credit dashboard', 'Portkey (Prisma AIRS)': 'Yes — cost attribution, virtual-key budgets' },
           { Factor: 'Rate limiting', LiteLLM: 'Yes — OSS tier', OpenRouter: 'Global, account-level (not self-configurable)', 'Portkey (Prisma AIRS)': 'Granular controls on Enterprise' },
@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Pricing captured before May 2026 no longer describes Portkey. Confirm current Prisma AIRS terms with Palo Alto Networks before quoting a figure from an older article or screenshot.',
+            text: 'Pricing captured before May 2026 no longer describes Portkey. Confirm current Prisma AIRS terms with Palo Alto Networks before quoting a figure from an older article or screenshot. As of 11 December 2026, portkey.ai/pricing redirects to a Palo Alto Networks page that shows no prices, so the Portkey prices here date from 27 August 2026.',
           },
         ],
       },
@@ -166,8 +166,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — Best Overall Gateway',
-            tagline: 'Free, self-hosted, ~57.5k GitHub stars — the closest thing to a default',
-            verdict: 'LiteLLM’s core proxy is free and open source, routing 100+ provider APIs through one OpenAI-compatible endpoint. It is the only option here with no percentage markup on model spend, which is what makes it the cheapest choice in absolute dollars at meaningful volume. Its ~57.5k stars and ~11.0k forks (August 2026) are the strongest public maintenance signal of the three tools — relevant when you are betting a production routing layer on a project still being maintained in two years. The cost you do pay is operational: you run, monitor, and upgrade a service.',
+            tagline: 'Free, self-hosted, ~65k GitHub stars — the closest thing to a default',
+            verdict: 'LiteLLM’s core proxy is free and open source, routing 100+ provider APIs through one OpenAI-compatible endpoint. It is the only option here with no percentage markup on model spend, which is what makes it the cheapest choice in absolute dollars at meaningful volume. Its ~65k stars and ~14k forks (11 December 2026) are the strongest public maintenance signal of the three tools — relevant when you are betting a production routing layer on a project still being maintained in two years. The cost you do pay is operational: you run, monitor, and upgrade a service.',
             pros: [
               'No per-request or percentage fee — free at any volume',
               'Fallback chains, budgets, and rate limits all in the free OSS tier',
@@ -202,24 +202,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       hostedTrack: {
         id: 'hosted-track',
         title: 'The Hosted Track: OpenRouter and Prisma AIRS',
-        content: 'There are honest, non-marketing reasons to rent the gateway instead of running it. You skip driver-free but still real infrastructure work: uptime, upgrades, secrets management, and the on-call rotation that comes with any service in the request path. A hosted gateway also gets you provider coverage you would otherwise integrate one at a time.\n\n**The tradeoff is a percentage fee that scales with spend and less granular control over failover.** That is a good trade at modest volume and a bad one at high volume — the [cost section below](#cost-at-scale) gives the exact crossover arithmetic.',
+        content: 'There are honest, non-marketing reasons to rent the gateway instead of running it. You skip real infrastructure work: uptime, upgrades, secrets management, and the on-call rotation that comes with any service in the request path. A hosted gateway also gets you provider coverage you would otherwise integrate one at a time.\n\n**The tradeoff is a percentage fee that scales with spend and less granular control over failover.** That is a good trade at modest volume and a bad one at high volume — the [cost section below](#cost-at-scale) gives the exact crossover arithmetic.',
         rankedItems: [
           {
             rank: 1,
             name: 'OpenRouter — Best Zero-Setup Gateway',
-            tagline: '380+ models from one API key, no server to run',
-            verdict: 'OpenRouter is the fastest path from nothing to a working multi-model application: sign up, take an API key, and call 500+ listed models the same day. There is no subscription — the fee sits on funding the account, at roughly 5.5% on Stripe credit purchases ($0.80 minimum) or 5% via crypto. Its BYOK fee of 5% only applies once monthly BYOK-routed spend passes $25,000 (pay-as-you-go) or $200,000 (enterprise tier), so light users pay nothing extra there. Fallback is automatic but platform-level: when a provider errors, OpenRouter can route to an equivalent model without you configuring the chain. OpenRouter itself changed hands in 2026: Stripe reportedly agreed to acquire it in a deal reported at more than $7 billion, announced that August. No pricing or API changes have been announced as a result, but the same re-verification caution that applies to Portkey below now applies here too.',
+            tagline: '700+ models from one API key, no server to run',
+            verdict: 'OpenRouter is the fastest path from nothing to a working multi-model application: sign up, take an API key, and call 700+ listed models the same day. There is no subscription — the fee sits on funding the account, at roughly 5.5% on Stripe credit purchases ($0.80 minimum) or 5% via crypto. Its BYOK fee of 5% only applies once monthly BYOK-routed spend passes $25,000 (pay-as-you-go) or a custom allowance (enterprise tier), so light users pay nothing extra there. Fallback is automatic but platform-level: when a provider errors, OpenRouter can route to an equivalent model without you configuring the chain. OpenRouter itself changed hands in 2026: Stripe announced the acquisition on 19 August, and it was reported closed on 10 November. In its announcement OpenRouter said the product would keep operating, but the same re-verification caution that applies to Portkey below now applies here too.',
             pros: [
               'No infrastructure at all — an API key is the entire setup',
-              '380+ models listed, far more than you would integrate by hand',
+              '700+ models listed, far more than you would integrate by hand',
               'No subscription; light BYOK users stay inside the free allowance',
               'Automatic provider fallback with no configuration',
             ],
             cons: [
               'The ~5.5% credit fee compounds and gets expensive at high volume',
               'Rate limiting is global and account-level, not self-configurable',
-              'Less control over exactly which provider serves a failed request — a problem under strict data-residency rules',
-              'No longer independent — Stripe reportedly agreed to acquire OpenRouter in 2026, so pricing and roadmap may shift as the deal integrates',
+              'Routing is configured per request or account on a hosted service, not on infrastructure you run',
+              'No longer independent — Stripe acquired OpenRouter in 2026, so pricing and roadmap may change over time',
             ],
             affiliateLinks: [
               {
@@ -289,7 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: 'The fee applies to credits you buy, not to each request — and OpenRouter’s separate 5% BYOK fee only starts above $25,000/month of BYOK-routed spend (pay-as-you-go) or $200,000/month (enterprise). Below that allowance, BYOK adds nothing.',
+            text: 'The fee applies to credits you buy, not to each request — and OpenRouter’s separate 5% BYOK fee only starts above $25,000/month of BYOK-routed spend (pay-as-you-go) or a custom allowance (enterprise). Below that allowance, BYOK adds nothing. OpenRouter also lists a Business plan with an 8% fee on credit purchases; the table uses the 5.5% Standard fee.',
           },
         ],
         note: 'Use LiteLLM if monthly model spend is high enough that a 5%+ markup is real money in absolute terms. Use OpenRouter if your spend is modest enough that the fee costs less than the engineering hours you would spend running a proxy. For the same build-vs-rent arithmetic applied to hardware, see the [local LLM cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -309,20 +309,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: 'How Does Each Gateway Handle Fallback and Failover?',
-        content: '**All three support automatic fallback when a provider fails — the difference is who writes the failover policy.** LiteLLM and Portkey both let you define fallback chains and load-balancing rules in configuration you control. OpenRouter handles it at the platform level: when a provider errors it can route to an equivalent model automatically, with less granular control over exactly which one.',
+        content: '**All three support automatic fallback when a provider fails — the difference is where the failover policy lives.** LiteLLM keeps it in configuration on your own servers, Portkey in its platform. OpenRouter routes automatically by default, and its provider routing settings let you set the provider order, restrict which providers are used, or switch fallback off.',
         items: [
           '**LiteLLM** — fallback chains defined in your own config; the most control over which backup model serves a failed request',
           '**Portkey / Prisma AIRS** — automatic fallbacks and load balancing available on all tiers, configured in the platform',
-          '**OpenRouter** — automatic, platform-level provider fallback; no chain to configure and no guarantee about which provider takes over',
+          '**OpenRouter** — automatic provider fallback by default; provider order and allow-lists are configurable, and fallback can be switched off',
         ],
-        note: 'For teams with a hard requirement about which backup model serves a failed request — staying inside an EU data-residency boundary, for example — LiteLLM’s self-hosted config is the only one of the three that lets you state the policy yourself.',
+        note: 'If you have a hard data-residency requirement, check each option in writing: LiteLLM runs on your own servers, and OpenRouter documents an EU endpoint (eu.openrouter.ai) and provider restrictions. See [OpenRouter provider routing](https://openrouter.ai/docs/guides/routing/provider-selection).',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Who Should Use Each Gateway?',
         content: '**Developers with infrastructure should default to LiteLLM; teams that want no-ops multi-model access should use OpenRouter; enterprises inside a Palo Alto stack should evaluate Prisma AIRS.** Beyond that split, team size, compliance requirements, and tolerance for operational overhead decide the rest.',
         items: [
-          '**Solo developers and small startups prototyping across models** → OpenRouter. One API key, 380+ models, no server to babysit. Skip it if you are cost-sensitive at high volume — the credit fee compounds.',
+          '**Solo developers and small startups prototyping across models** → OpenRouter. One API key, 700+ models, no server to babysit. Skip it if you are cost-sensitive at high volume — the credit fee compounds.',
           '**Platform teams running production multi-model apps** → self-hosted LiteLLM. Free, the community default, and you keep control of routing and data residency. Avoid it with no capacity to operate a service.',
           '**Enterprises already procuring Palo Alto Networks products** → Portkey inside Prisma AIRS. It now ships as a governance and security layer, so the pitch is different than it was a year ago.',
           '**Regulated industries needing air-gapped deployment** → LiteLLM Enterprise supports this explicitly; verify current Prisma AIRS deployment options directly with Palo Alto Networks, since acquisition integrations change what is offered short-term. See also [enterprise compliance for local LLMs](/local-llms/enterprise-compliance-local-llms).',
@@ -332,11 +332,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'LLM Gateways in the EU, Japan, and China',
-        content: 'Where the gateway runs decides where your prompts go. That makes gateway choice a compliance decision in three major markets, not just a cost one.',
+        content: 'Where the gateway runs decides where your prompts go. That makes gateway choice a compliance decision in three major markets, not just a cost one. This is general information, not legal advice.',
         subsections: [
           {
             title: 'European Union',
-            content: 'A hosted gateway routes prompt content to whichever provider it selects, which can constitute a cross-border transfer under GDPR Articles 44–49 if that provider sits outside the EEA. A self-hosted LiteLLM instance lets you pin the fallback chain to EU-region endpoints only and log exactly what left the boundary — which is also what makes GDPR Article 5 data-minimisation defensible in an audit. German organisations answering to the BfDI and BSI cloud-security guidance generally need that routing policy written down and enforced in configuration, not delegated to a vendor’s automatic model substitution.',
+            content: 'A hosted gateway routes prompt content to whichever provider it selects, which can constitute a cross-border transfer under GDPR Articles 44–49 if that provider sits outside the EEA. A self-hosted LiteLLM instance lets you pin the fallback chain to EU-region endpoints only and log exactly what left the boundary — which is also what makes GDPR Article 5 data-minimisation defensible in an audit. For German organisations, a routing policy that is written down and enforced in configuration is easier to defend in an audit; check which BfDI and BSI guidance applies to you.',
           },
           {
             title: 'Japan',
@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'China',
-            content: 'Under the Data Security Law (数据安全法) and CAC cross-border data rules, routing prompt content to overseas model providers is the compliance problem — not the gateway itself. Deployments serving mainland users typically run the gateway on domestic infrastructure and route only to compliant domestic models such as Qwen2.5 or Baichuan. LiteLLM’s self-hosted proxy is the workable option here; OpenRouter’s automatic routing to whichever provider is available is exactly the behaviour CAC rules do not permit.',
+            content: 'Under the Data Security Law (数据安全法) and CAC cross-border data rules, routing prompt content to overseas model providers is the compliance problem — not the gateway itself. Deployments serving mainland users typically run the gateway on domestic infrastructure and route only to compliant domestic models such as Qwen2.5 or Baichuan. A self-hosted proxy such as LiteLLM makes it easier to restrict routing to approved domestic providers; confirm your setup with a lawyer who knows the CAC rules.',
           },
         ],
         note: 'Use a self-hosted gateway in any market where you must be able to state, in writing, which provider handled a given request. Use a hosted gateway where no cross-border transfer restriction applies to your data.',
@@ -371,7 +371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Treating GitHub stars as a feature comparison',
-            whyItMatters: 'LiteLLM’s ~57.5k stars indicate community trust and the likelihood the project is still maintained in two years — not that it has more features than Portkey or OpenRouter. Check the comparison table, not the adoption signal.',
+            whyItMatters: 'LiteLLM’s ~65k stars indicate community trust and the likelihood the project is still maintained in two years — not that it has more features than Portkey or OpenRouter. Check the comparison table, not the adoption signal.',
           },
         ],
       },
@@ -392,10 +392,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'What is an LLM API gateway?', a: 'It is a routing layer that gives your application one consistent API for calling multiple LLM providers, typically adding fallback, cost tracking, and rate limiting on top of the raw provider APIs. You call the gateway; it handles provider-specific formatting and authentication. The benefit only materialises once you have more than one provider in production.' },
             { q: 'Is LiteLLM really free?', a: 'The open-source core is free and self-hosted with no licence fee, per LiteLLM’s own pricing page. There is no per-request markup at any volume. The Enterprise tier — SSO, SCIM, dedicated support, air-gapped deployment — uses custom annual pricing sized to your request volume and includes a 30-day trial.' },
-            { q: 'Does OpenRouter charge per request?', a: 'Not directly. OpenRouter’s fee is on funding your account: roughly 5.5% on Stripe credit purchases with a $0.80 minimum, or 5% via crypto. A separate 5% BYOK fee applies only once monthly BYOK-routed spend exceeds $25,000 on pay-as-you-go or $200,000 on the enterprise tier.' },
+            { q: 'Does OpenRouter charge per request?', a: 'Not directly. OpenRouter’s fee is on funding your account: roughly 5.5% on Stripe credit purchases with a $0.80 minimum, or 5% via crypto. A separate 5% BYOK fee applies only once monthly BYOK-routed spend exceeds $25,000 on pay-as-you-go or a custom allowance on the enterprise tier.' },
             { q: 'Is Portkey still an independent company?', a: 'No. Palo Alto Networks completed its acquisition of Portkey on 29 May 2026 and is integrating it as the core AI gateway inside its Prisma AIRS security platform, per Palo Alto Networks’ own press release. Treat any pre-May-2026 pricing or roadmap information as potentially stale.' },
-            { q: 'Is OpenRouter still an independent company?', a: 'No. Stripe reportedly agreed to acquire OpenRouter in a deal reported at more than $7 billion, announced in August 2026. As of this writing no pricing, fee, or product changes have been announced as a result of the deal, but — as with Portkey above — treat OpenRouter’s roadmap and terms as subject to change once the acquisition integrates, and re-verify current pricing directly with OpenRouter before budgeting against it.' },
-            { q: 'Which gateway supports the most providers?', a: 'OpenRouter lists 380+ models on its own site. LiteLLM’s documentation describes 100+ provider integrations — a different unit, since one provider exposes many models. Portkey’s gateway repository has previously advertised 1,600+ LLMs, though that figure should be re-verified given the acquisition.' },
+            { q: 'Is OpenRouter still an independent company?', a: 'No. Stripe announced the acquisition of OpenRouter on 19 August 2026, and it was reported closed on 10 November 2026. Check the current fee schedule before you commit, because a new owner can change it.' },
+            { q: 'Which gateway supports the most providers?', a: 'As of 11 December 2026, OpenRouter’s pricing page lists 700+ models. LiteLLM’s documentation describes 100+ provider integrations — a different unit, since one provider exposes many models. Portkey’s gateway repository has previously advertised 1,600+ LLMs, though that figure should be re-verified given the acquisition.' },
             { q: 'Can I self-host Portkey?', a: 'Portkey/Prisma AIRS offered private cloud deployment at the Enterprise tier per pre-acquisition pricing pages. Confirm current self-hosting terms directly with Palo Alto Networks, since acquisition integrations frequently change deployment options in the first year.' },
             { q: 'Do any of these three have an affiliate program?', a: 'No checkable public affiliate or referral program was found for LiteLLM, Portkey, or OpenRouter. Every product link on this page is a plain, disclosed product link that earns PromptQuorum nothing. If that changes, this page will be updated with disclosure language matching the actual program terms.' },
             { q: 'How do I decide between self-hosting and a hosted gateway?', a: 'Compare 5.5% of your monthly model spend against what it costs you to run a small always-on service. Below that crossover, OpenRouter is cheaper once your time is counted; above it, self-hosted LiteLLM wins on absolute dollars. Add a second test for compliance: if you must be able to state which provider handled a request, self-host regardless of the arithmetic.' },
@@ -424,6 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks completes acquisition of Portkey', description: 'Acquisition completion date and Prisma AIRS integration plan.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway on GitHub', description: 'Open-source gateway repository and provider-count claims.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Reporting on the Stripe acquisition of OpenRouter, deal size, and stated rationale.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Report that the acquisition closed on 10 November 2026.' },
         ],
       },
       relatedReading: {
@@ -442,9 +443,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey: Best LLM Gateway 2026',
-      description: 'Comparison of LiteLLM, OpenRouter, and Portkey/Prisma AIRS as LLM API gateways: real pricing, self-hosting options, failover control, and the acquisitions — Palo Alto Networks buying Portkey and Stripe agreeing to buy OpenRouter — that changed both hosted vendors’ category.',
+      description: 'Comparison of LiteLLM, OpenRouter, and Portkey/Prisma AIRS as LLM API gateways: real pricing, self-hosting options, failover control, and the acquisitions — Palo Alto Networks buying Portkey and Stripe buying OpenRouter — that changed both hosted vendors’ category.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/local-llms/best-llm-api-gateway',
       inLanguage: 'en',
       proficiencyLevel: 'Advanced',
@@ -488,7 +489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Does OpenRouter charge per request?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Not directly. OpenRouter’s fee is on funding your account: roughly 5.5% on Stripe credit purchases with a $0.80 minimum, or 5% via crypto. A separate 5% BYOK fee applies only once monthly BYOK-routed spend exceeds $25,000 on pay-as-you-go or $200,000 on the enterprise tier.',
+              'text': 'Not directly. OpenRouter’s fee is on funding your account: roughly 5.5% on Stripe credit purchases with a $0.80 minimum, or 5% via crypto. A separate 5% BYOK fee applies only once monthly BYOK-routed spend exceeds $25,000 on pay-as-you-go or a custom allowance on the enterprise tier.',
             },
           },
           {
@@ -504,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Is OpenRouter still an independent company?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No. Stripe reportedly agreed to acquire OpenRouter in a deal reported at more than $7 billion, announced in August 2026. As of this writing no pricing, fee, or product changes have been announced as a result of the deal, but — as with Portkey above — treat OpenRouter’s roadmap and terms as subject to change once the acquisition integrates, and re-verify current pricing directly with OpenRouter before budgeting against it.',
+              'text': 'No. Stripe announced the acquisition of OpenRouter on 19 August 2026, and it was reported closed on 10 November 2026. Check the current fee schedule before you commit, because a new owner can change it.',
             },
           },
           {
@@ -512,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Which gateway supports the most providers?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'OpenRouter lists 380+ models on its own site. LiteLLM’s documentation describes 100+ provider integrations — a different unit, since one provider exposes many models. Portkey’s gateway repository has previously advertised 1,600+ LLMs, though that figure should be re-verified given the acquisition.',
+              'text': 'As of 11 December 2026, OpenRouter’s pricing page lists 700+ models. LiteLLM’s documentation describes 100+ provider integrations — a different unit, since one provider exposes many models. Portkey’s gateway repository has previously advertised 1,600+ LLMs, though that figure should be re-verified given the acquisition.',
             },
           },
           {
@@ -544,12 +545,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Best LLM API Gateways (August 2026)',
+      name: 'Best LLM API Gateways (2026)',
       inLanguage: 'en',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: 'Best overall — free open-source self-hosted proxy, 100+ provider APIs, no per-request markup' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Best zero-setup gateway — 380+ models from one API key, ~5.5% fee on funded credits; Stripe reportedly agreed to acquire it in August 2026' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Best zero-setup gateway — 700+ models from one API key, ~5.5% fee on funded credits; owned by Stripe since November 2026' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'Enterprise security buy — $49/mo Production tier, now part of Palo Alto Networks Prisma AIRS' },
       ],
     },
@@ -557,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   de: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs. OpenRouter vs. Portkey: Bestes LLM-Gateway 2026',
@@ -567,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Entwicklerinnen und Entwickler, die Multi-Modell-LLM-Anwendungen bauen',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11 Min. Lesezeit',
     primaryTerm: 'LLM-API-Gateway',
     targetKeywords: [
@@ -577,18 +578,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'selbst gehosteter LLM-Proxy',
       'OpenRouter Gebühren',
     ],
-    leadAnswerBlock: '**LiteLLM ist 2026 für die meisten Entwicklerteams das beste LLM-API-Gateway: Der Open-Source-Proxy ist kostenlos, selbst gehostet und leitet über 100 Anbieter-APIs über eine einzige OpenAI-kompatible Schnittstelle — ohne Aufschlag pro Anfrage. OpenRouter ist die bessere Wahl, wenn Sie heute über 380 Modelle ohne eigene Infrastruktur nutzen wollen; dafür fallen rund 5,5 % auf Guthabenkäufe per Stripe an. Portkey ist kein eigenständiges Gateway mehr: Palo Alto Networks hat die Übernahme am 29. Mai 2026 abgeschlossen und integriert das Produkt in die Sicherheitsplattform Prisma AIRS. Auch OpenRouter selbst ist nicht mehr unabhängig: Stripe hat Berichten zufolge im August 2026 die Übernahme angekündigt, in einer Transaktion, die mit über 7 Milliarden US-Dollar beziffert wurde.**',
+    leadAnswerBlock: '**LiteLLM ist 2026 für die meisten Entwicklerteams das beste LLM-API-Gateway: Der Open-Source-Proxy ist kostenlos, selbst gehostet und leitet über 100 Anbieter-APIs über eine einzige OpenAI-kompatible Schnittstelle — ohne Aufschlag pro Anfrage. OpenRouter ist die bessere Wahl, wenn Sie heute über 700 Modelle ohne eigene Infrastruktur nutzen wollen; dafür fallen rund 5,5 % auf Guthabenkäufe per Stripe an. Portkey ist kein eigenständiges Gateway mehr: Palo Alto Networks hat die Übernahme am 29. Mai 2026 abgeschlossen und integriert das Produkt in die Sicherheitsplattform Prisma AIRS. Auch OpenRouter selbst ist nicht mehr unabhängig: Stripe kündigte die Übernahme am 19. August 2026 an; laut Berichten wurde sie am 10. November 2026 abgeschlossen.**',
     quickAnswerTop: {
       question: 'Was ist 2026 das beste LLM-API-Gateway?',
-      answer: '**LiteLLM gewinnt für Teams, die einen Dienst betreiben können; OpenRouter für Teams, die das nicht können.** LiteLLMs Open-Source-Kern kostet unabhängig vom Volumen nichts und behält Routing-Logik sowie Datenhaltung in Ihrer Kontrolle. OpenRouter nimmt Ihnen die gesamte Infrastrukturarbeit ab und berechnet dafür ca. 5,5 % auf Stripe-Guthabenkäufe (5 % per Krypto) plus 5 % BYOK-Gebühr oberhalb des Freikontingents — und wird selbst Berichten zufolge gerade von Stripe übernommen, in einer im August 2026 gemeldeten Transaktion mit über 7 Milliarden US-Dollar Volumen. Portkey ist nur noch als AI-Gateway innerhalb der Prisma-AIRS-Plattform von Palo Alto Networks erhältlich — bewerten Sie es als Enterprise-Security-Kauf, nicht als schlankes Einzelwerkzeug.',
+      answer: '**LiteLLM gewinnt für Teams, die einen Dienst betreiben können; OpenRouter für Teams, die das nicht können.** LiteLLMs Open-Source-Kern kostet unabhängig vom Volumen nichts und behält Routing-Logik sowie Datenhaltung in Ihrer Kontrolle. OpenRouter nimmt Ihnen die gesamte Infrastrukturarbeit ab und berechnet dafür ca. 5,5 % auf Stripe-Guthabenkäufe (5 % per Krypto) plus 5 % BYOK-Gebühr oberhalb des Freikontingents — und gehört inzwischen selbst zu Stripe (Abschluss laut Berichten am 10. November 2026). Portkey ist nur noch als AI-Gateway innerhalb der Prisma-AIRS-Plattform von Palo Alto Networks erhältlich — bewerten Sie es als Enterprise-Security-Kauf, nicht als schlankes Einzelwerkzeug.',
       bullets: [
-        '**Bester Gesamtsieger:** LiteLLM — kostenlos, selbst gehostet, ca. 57,5k GitHub-Sterne, über 100 Anbieter-APIs',
-        '**Ohne Setup am besten:** OpenRouter — über 380 Modelle mit einem API-Schlüssel, ca. 5,5 % Gebühr auf Guthaben, wird Berichten zufolge gerade von Stripe übernommen',
+        '**Bester Gesamtsieger:** LiteLLM — kostenlos, selbst gehostet, ca. 65k GitHub-Sterne, über 100 Anbieter-APIs',
+        '**Ohne Setup am besten:** OpenRouter — über 700 Modelle mit einem API-Schlüssel, ca. 5,5 % Gebühr auf Guthaben, gehört inzwischen zu Stripe',
         '**Enterprise-Security-Kauf:** Portkey / Prisma AIRS — 49 $/Monat Production-Tarif, jetzt Palo Alto',
         '**Der Kipppunkt:** Selbst-Hosting lohnt sich, sobald 5,5 % Ihrer monatlichen Modellkosten Ihre Proxy-Hosting-Rechnung übersteigen',
         '⚠️ Keiner der drei Anbieter hat ein öffentliches Partner- oder Empfehlungsprogramm — alle Links hier sind reine Produktlinks',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
@@ -614,11 +615,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**LiteLLMs Open-Source-Proxy ist bei jedem Volumen kostenlos** — über 100 Anbieter-APIs hinter einem OpenAI-kompatiblen Endpunkt, inklusive Kostenerfassung, Budgets und Rate-Limiting im kostenlosen Tarif.',
-          'OpenRouter verlangt kein Abonnement, nimmt aber ca. 5,5 % auf Stripe-Guthabenkäufe (Mindestbetrag 0,80 $), 5 % per Krypto sowie 5 % BYOK-Gebühr oberhalb von 25.000 $/Monat (Pay-as-you-go) bzw. 200.000 $/Monat (Enterprise).',
-          'Stripe hat Berichten zufolge im August 2026 die Übernahme von OpenRouter angekündigt, mit einem berichteten Volumen von über 7 Milliarden US-Dollar — bislang wurden keine Preis- oder Produktänderungen angekündigt, behandeln Sie den Anbieter aber wie jeden neu übernommenen Dienstleister.',
+          'OpenRouter verlangt kein Abonnement, nimmt aber ca. 5,5 % auf Stripe-Guthabenkäufe (Mindestbetrag 0,80 $), 5 % per Krypto sowie 5 % BYOK-Gebühr oberhalb von 25.000 $/Monat (Pay-as-you-go) bzw. ein individuelles Kontingent (Enterprise).',
+          'Stripe kündigte die Übernahme von OpenRouter am 19. August 2026 an; laut Berichten wurde sie am 10. November 2026 abgeschlossen. Behandeln Sie den Anbieter aber wie jeden neu übernommenen Dienstleister.',
           'Portkey wurde von Palo Alto Networks übernommen (abgeschlossen am 29. Mai 2026) und geht in Prisma AIRS auf — behandeln Sie es jetzt als Enterprise-Security-Kauf.',
-          'LiteLLMs GitHub-Repository zählt im August 2026 rund 57,5k Sterne und 11,0k Forks — das klarste öffentliche Verbreitungssignal der drei.',
-          'OpenRouter listet über 380 Modelle und ist der schnellste Weg von der Anmeldung zum funktionierenden Multi-Modell-Aufruf.',
+          'LiteLLMs GitHub-Repository zählt am 11. Dezember 2026 rund 65k Sterne und 14k Forks — das klarste öffentliche Verbreitungssignal der drei.',
+          'OpenRouter listet über 700 Modelle und ist der schnellste Weg von der Anmeldung zum funktionierenden Multi-Modell-Aufruf.',
           'Der ehrliche Kipppunkt: Selbst-Hosting ist günstiger, sobald 5,5 % Ihrer monatlichen Modellkosten den Betrieb des Proxys übersteigen.',
           '**Verzichten Sie ganz auf ein Gateway**, wenn Sie einen einzigen Anbieter mit geringem, planbarem Volumen nutzen und kein zweiter Anbieter geplant ist.',
         ],
@@ -632,18 +633,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Sie betreiben ohnehin Dienste und können einen Proxy pflegen — LiteLLM erhebt bei keinem Volumen einen Aufschlag',
             'Ihre monatlichen Modellkosten sind hoch genug, dass 5 % echtes Geld sind (ab etwa 500 $/Monat übersteigt das die meisten kleinen Hosting-Rechnungen)',
-            'Sie müssen genau steuern, welcher Anbieter eine fehlgeschlagene Anfrage übernimmt — etwa innerhalb einer EU-Datenresidenz-Grenze',
+            'Routing-Regeln und Protokolle sollen auf Ihrer eigenen Infrastruktur liegen — etwa um eine EU-Datengrenze zu dokumentieren',
             'Sie brauchen einen Air-Gap-Betrieb (LiteLLM Enterprise unterstützt das ausdrücklich)',
           ],
           cloudIf: [
             'Sie haben keine DevOps-Kapazität und wollen keinen laufenden Dienst verantworten',
-            'Sie wollen binnen einer Stunde über 380 Modelle ansprechen — OpenRouter braucht nur einen API-Schlüssel',
+            'Sie wollen binnen einer Stunde über 700 Modelle ansprechen — OpenRouter braucht nur einen API-Schlüssel',
             'Ihre Ausgaben sind gering genug, dass ca. 5,5 % auf Guthaben gegenüber der gesparten Zeit kaum ins Gewicht fallen',
             'Sie kaufen ohnehin Sicherheitswerkzeuge von Palo Alto Networks und wollen das Gateway innerhalb von Prisma AIRS steuern',
           ],
           quick: [
-            'Kostenlos und selbst gehostet → **LiteLLM** (Apache-lizenzierter OSS-Kern, ca. 57,5k Sterne)',
-            'Keine Infrastruktur, Modelle sofort → **OpenRouter** (über 380 Modelle, ca. 5,5 % Guthabengebühr)',
+            'Kostenlos und selbst gehostet → **LiteLLM** (MIT-lizenzierter OSS-Kern, ca. 65k Sterne)',
+            'Keine Infrastruktur, Modelle sofort → **OpenRouter** (über 700 Modelle, ca. 5,5 % Guthabengebühr)',
             'Enterprise-AI-Security-Governance → **Portkey / Prisma AIRS** (49 $/Monat Production, Enterprise auf Anfrage)',
             'Ein Anbieter, geringes Volumen → **kein Gateway** — rufen Sie das SDK direkt auf',
           ],
@@ -691,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Kriterium: 'Am besten für', LiteLLM: 'Selbst hostende Teams mit voller Kontrolle, ohne Gebühren', OpenRouter: 'Schnelle Multi-Modell-Arbeit ohne Infrastruktur', 'Portkey (Prisma AIRS)': 'Unternehmen, die ohnehin Palo-Alto-Security kaufen' },
           { Kriterium: 'Preis', LiteLLM: 'Kostenlos (OSS-Kern); Enterprise jährlich auf Anfrage', OpenRouter: 'Kein Abo; ca. 5,5 % Stripe-Guthabengebühr, 5 % Krypto', 'Portkey (Prisma AIRS)': 'Kostenlos 10k Logs/Monat; 49 $/Monat Production; Enterprise auf Anfrage' },
           { Kriterium: 'Selbst-Hosting', LiteLLM: 'Ja — Kernprinzip, plus optionaler Managed-Proxy', OpenRouter: 'Nein — reiner gehosteter API-Zugang', 'Portkey (Prisma AIRS)': 'Private-Cloud-Deployment im Enterprise-Tarif' },
-          { Kriterium: 'Anbieter / Modelle', LiteLLM: 'Über 100 Anbieter-APIs', OpenRouter: 'Über 500 gelistete Modelle', 'Portkey (Prisma AIRS)': 'Gateway-Repo warb zuvor mit über 1.600 LLMs' },
+          { Kriterium: 'Anbieter / Modelle', LiteLLM: 'Über 100 Anbieter-APIs', OpenRouter: 'Über 700 gelistete Modelle', 'Portkey (Prisma AIRS)': 'Gateway-Repo warb zuvor mit über 1.600 LLMs' },
           { Kriterium: 'Failover', LiteLLM: 'Ja — konfigurierbare Ketten im OSS-Tarif', OpenRouter: 'Ja — automatisch auf Plattformebene', 'Portkey (Prisma AIRS)': 'Ja — Fallbacks und Load-Balancing in allen Tarifen' },
           { Kriterium: 'Kostenerfassung', LiteLLM: 'Ja — Ausgabenerfassung und Budgets im OSS-Tarif', OpenRouter: 'Ja — Guthaben-Dashboard pro Anfrage', 'Portkey (Prisma AIRS)': 'Ja — Kostenzuordnung, Budgets je virtuellem Schlüssel' },
           { Kriterium: 'Rate-Limiting', LiteLLM: 'Ja — OSS-Tarif', OpenRouter: 'Global auf Kontoebene (nicht selbst konfigurierbar)', 'Portkey (Prisma AIRS)': 'Granulare Steuerung im Enterprise-Tarif' },
@@ -700,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Preisangaben von vor Mai 2026 beschreiben Portkey nicht mehr. Lassen Sie sich die aktuellen Prisma-AIRS-Konditionen von Palo Alto Networks bestätigen, bevor Sie eine Zahl aus einem älteren Artikel oder Screenshot übernehmen.',
+            text: 'Preisangaben von vor Mai 2026 beschreiben Portkey nicht mehr. Lassen Sie sich die aktuellen Prisma-AIRS-Konditionen von Palo Alto Networks bestätigen, bevor Sie eine Zahl aus einem älteren Artikel oder Screenshot übernehmen. Am 11. Dezember 2026 leitet portkey.ai/pricing auf eine Seite von Palo Alto Networks ohne Preisangaben weiter; die Portkey-Preise hier stammen vom 27. August 2026.',
           },
         ],
       },
@@ -718,8 +719,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — bestes Gateway insgesamt',
-            tagline: 'Kostenlos, selbst gehostet, ca. 57,5k GitHub-Sterne — am nächsten an einem Standard',
-            verdict: 'LiteLLMs Kern-Proxy ist kostenlos und quelloffen und leitet über 100 Anbieter-APIs über einen OpenAI-kompatiblen Endpunkt. Es ist die einzige Option hier ohne prozentualen Aufschlag auf die Modellkosten — genau das macht sie bei relevantem Volumen in absoluten Zahlen zur günstigsten Wahl. Die rund 57,5k Sterne und 11,0k Forks (August 2026) sind das stärkste öffentliche Wartungssignal der drei Werkzeuge — relevant, wenn Sie eine produktive Routing-Schicht auf ein Projekt setzen, das auch in zwei Jahren noch gepflegt werden soll. Der Preis, den Sie zahlen, ist operativ: Sie betreiben, überwachen und aktualisieren einen Dienst.',
+            tagline: 'Kostenlos, selbst gehostet, ca. 65k GitHub-Sterne — am nächsten an einem Standard',
+            verdict: 'LiteLLMs Kern-Proxy ist kostenlos und quelloffen und leitet über 100 Anbieter-APIs über einen OpenAI-kompatiblen Endpunkt. Es ist die einzige Option hier ohne prozentualen Aufschlag auf die Modellkosten — genau das macht sie bei relevantem Volumen in absoluten Zahlen zur günstigsten Wahl. Die rund 65k Sterne und 14k Forks (11. Dezember 2026) sind das stärkste öffentliche Wartungssignal der drei Werkzeuge — relevant, wenn Sie eine produktive Routing-Schicht auf ein Projekt setzen, das auch in zwei Jahren noch gepflegt werden soll. Der Preis, den Sie zahlen, ist operativ: Sie betreiben, überwachen und aktualisieren einen Dienst.',
             pros: [
               'Keine Gebühr pro Anfrage und kein Prozentsatz — bei jedem Volumen kostenlos',
               'Failover-Ketten, Budgets und Rate-Limits allesamt im kostenlosen OSS-Tarif',
@@ -759,19 +760,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — bestes Gateway ohne Setup',
-            tagline: 'Über 380 Modelle mit einem API-Schlüssel, kein eigener Server',
-            verdict: 'OpenRouter ist der schnellste Weg von null zu einer funktionierenden Multi-Modell-Anwendung: anmelden, API-Schlüssel holen, noch am selben Tag über 380 gelistete Modelle aufrufen. Es gibt kein Abonnement — die Gebühr sitzt auf dem Aufladen des Kontos, bei rund 5,5 % auf Stripe-Guthabenkäufe (Mindestbetrag 0,80 $) oder 5 % per Krypto. Die BYOK-Gebühr von 5 % greift erst, wenn die monatlich über BYOK geleiteten Ausgaben 25.000 $ (Pay-as-you-go) bzw. 200.000 $ (Enterprise) übersteigen; leichte Nutzung zahlt dort also nichts extra. Das Failover ist automatisch, aber auf Plattformebene: Fällt ein Anbieter aus, kann OpenRouter auf ein gleichwertiges Modell umleiten, ohne dass Sie die Kette konfigurieren. OpenRouter selbst hat 2026 den Besitzer gewechselt: Stripe kündigte Berichten zufolge im August die Übernahme an, in einer mit über 7 Milliarden US-Dollar bezifferten Transaktion. Bislang wurden dadurch keine Preis- oder API-Änderungen angekündigt, aber dieselbe Vorsicht bei der Nachprüfung, die weiter unten für Portkey gilt, gilt jetzt auch hier.',
+            tagline: 'Über 700 Modelle mit einem API-Schlüssel, kein eigener Server',
+            verdict: 'OpenRouter ist der schnellste Weg von null zu einer funktionierenden Multi-Modell-Anwendung: anmelden, API-Schlüssel holen, noch am selben Tag über 700 gelistete Modelle aufrufen. Es gibt kein Abonnement — die Gebühr sitzt auf dem Aufladen des Kontos, bei rund 5,5 % auf Stripe-Guthabenkäufe (Mindestbetrag 0,80 $) oder 5 % per Krypto. Die BYOK-Gebühr von 5 % greift erst, wenn die monatlich über BYOK geleiteten Ausgaben 25.000 $ (Pay-as-you-go) bzw. ein individuelles Kontingent (Enterprise) übersteigen; leichte Nutzung zahlt dort also nichts extra. Das Failover ist automatisch, aber auf Plattformebene: Fällt ein Anbieter aus, kann OpenRouter auf ein gleichwertiges Modell umleiten, ohne dass Sie die Kette konfigurieren. OpenRouter selbst hat 2026 den Besitzer gewechselt: Stripe kündigte die Übernahme am 19. August an; laut Berichten wurde sie am 10. November abgeschlossen. Klären Sie die aktuellen Konditionen direkt mit OpenRouter, denn der neue Eigentümer kann sie ändern.',
             pros: [
               'Gar keine Infrastruktur — ein API-Schlüssel ist das gesamte Setup',
-              'Über 500 gelistete Modelle, weit mehr als Sie von Hand integrieren würden',
+              'Über 700 gelistete Modelle, weit mehr als Sie von Hand integrieren würden',
               'Kein Abo; leichte BYOK-Nutzung bleibt im Freikontingent',
               'Automatisches Anbieter-Failover ohne Konfiguration',
             ],
             cons: [
               'Die Gebühr von ca. 5,5 % summiert sich und wird bei hohem Volumen teuer',
               'Rate-Limiting ist global auf Kontoebene und nicht selbst konfigurierbar',
-              'Weniger Kontrolle darüber, welcher Anbieter eine fehlgeschlagene Anfrage übernimmt — ein Problem bei strengen Datenresidenz-Vorgaben',
-              'Nicht mehr unabhängig — Stripe hat 2026 Berichten zufolge die Übernahme von OpenRouter angekündigt, Preise und Roadmap können sich mit der Integration ändern',
+              'Das Routing wird pro Anfrage oder Konto in einem gehosteten Dienst eingestellt, nicht auf eigener Infrastruktur',
+              'Nicht mehr unabhängig — Stripe hat OpenRouter 2026 übernommen, Preise und Roadmap können sich ändern',
             ],
             affiliateLinks: [
               {
@@ -841,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: 'Die Gebühr fällt auf gekauftes Guthaben an, nicht auf jede Anfrage — und OpenRouters separate BYOK-Gebühr von 5 % beginnt erst oberhalb von 25.000 $/Monat an BYOK-geleiteten Ausgaben (Pay-as-you-go) bzw. 200.000 $/Monat (Enterprise). Darunter kostet BYOK nichts zusätzlich.',
+            text: 'Die Gebühr fällt auf gekauftes Guthaben an, nicht auf jede Anfrage — und OpenRouters separate BYOK-Gebühr von 5 % beginnt erst oberhalb von 25.000 $/Monat an BYOK-geleiteten Ausgaben (Pay-as-you-go) bzw. ein individuelles Kontingent (Enterprise). Darunter kostet BYOK nichts zusätzlich. OpenRouter führt außerdem einen Business-Tarif mit 8 % Gebühr auf Guthabenkäufe; die Tabelle rechnet mit den 5,5 % des Standard-Tarifs.',
           },
         ],
         note: 'Nutzen Sie LiteLLM, wenn Ihre monatlichen Modellkosten hoch genug sind, dass ein Aufschlag von 5 % absolut betrachtet ins Gewicht fällt. Nutzen Sie OpenRouter, wenn die Gebühr weniger kostet als die Entwicklerstunden für den Proxy-Betrieb. Dieselbe Rechnung für Hardware finden Sie im [Kostenrechner für lokale LLMs](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -861,20 +862,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: 'Wie fängt jedes Gateway Ausfälle ab?',
-        content: '**Alle drei unterstützen automatisches Failover bei Anbieterausfall — der Unterschied liegt darin, wer die Failover-Regel schreibt.** LiteLLM und Portkey lassen Sie Failover-Ketten und Load-Balancing-Regeln in einer Konfiguration definieren, die Sie kontrollieren. OpenRouter erledigt das auf Plattformebene: Fällt ein Anbieter aus, kann automatisch auf ein gleichwertiges Modell umgeleitet werden — mit weniger granularer Kontrolle darüber, auf welches.',
+        content: '**Alle drei unterstützen automatisches Fallback, wenn ein Anbieter ausfällt — der Unterschied ist, wo die Failover-Regeln liegen.** LiteLLM hält sie in der Konfiguration auf Ihren eigenen Servern, Portkey auf seiner Plattform. OpenRouter routet standardmäßig automatisch; in den Provider-Routing-Einstellungen können Sie die Reihenfolge der Anbieter festlegen, Anbieter einschränken oder das Fallback abschalten.',
         items: [
           '**LiteLLM** — Failover-Ketten in Ihrer eigenen Konfiguration; die meiste Kontrolle darüber, welches Ersatzmodell eine fehlgeschlagene Anfrage übernimmt',
           '**Portkey / Prisma AIRS** — automatische Fallbacks und Load-Balancing in allen Tarifen, konfiguriert in der Plattform',
-          '**OpenRouter** — automatisches Anbieter-Failover auf Plattformebene; keine Kette zu konfigurieren und keine Zusage, welcher Anbieter übernimmt',
+          '**OpenRouter** — standardmäßig automatisches Anbieter-Fallback; Reihenfolge und erlaubte Anbieter sind einstellbar, das Fallback ist abschaltbar',
         ],
-        note: 'Für Teams mit harter Vorgabe, welches Ersatzmodell eine fehlgeschlagene Anfrage bedient — etwa innerhalb einer EU-Datenresidenz-Grenze — ist LiteLLMs selbst gehostete Konfiguration die einzige der drei, in der Sie diese Regel selbst formulieren können.',
+        note: 'Bei strengen Vorgaben zur Datenresidenz prüfen Sie jede Option schriftlich: LiteLLM läuft auf Ihren eigenen Servern, OpenRouter dokumentiert einen EU-Endpunkt (eu.openrouter.ai) und Anbieterbeschränkungen. Siehe [OpenRouter Provider-Routing](https://openrouter.ai/docs/guides/routing/provider-selection).',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Für wen ist welches Gateway geeignet?',
         content: '**Teams mit eigener Infrastruktur sollten standardmäßig LiteLLM wählen; Teams, die No-Ops-Multi-Modell-Zugang wollen, OpenRouter; Unternehmen innerhalb eines Palo-Alto-Stacks sollten Prisma AIRS prüfen.** Darüber hinaus entscheiden Teamgröße, Compliance-Anforderungen und die Toleranz für Betriebsaufwand.',
         items: [
-          '**Einzelentwickler und kleine Start-ups im Prototyping über mehrere Modelle** → OpenRouter. Ein API-Schlüssel, über 380 Modelle, kein Server zu betreuen. Nicht geeignet bei hoher Kostensensibilität und großem Volumen — die Guthabengebühr summiert sich.',
+          '**Einzelentwickler und kleine Start-ups im Prototyping über mehrere Modelle** → OpenRouter. Ein API-Schlüssel, über 700 Modelle, kein Server zu betreuen. Nicht geeignet bei hoher Kostensensibilität und großem Volumen — die Guthabengebühr summiert sich.',
           '**Plattform-Teams mit produktiven Multi-Modell-Anwendungen** → selbst gehostetes LiteLLM. Kostenlos, Community-Standard, und Routing wie Datenresidenz bleiben bei Ihnen. Nicht geeignet ohne Kapazität für den Dienstbetrieb.',
           '**Unternehmen, die bereits Palo-Alto-Networks-Produkte beschaffen** → Portkey innerhalb von Prisma AIRS. Es wird jetzt als Governance- und Security-Schicht ausgeliefert, der Pitch ist also ein anderer als noch vor einem Jahr.',
           '**Regulierte Branchen mit Air-Gap-Anforderung** → LiteLLM Enterprise unterstützt das ausdrücklich; lassen Sie sich aktuelle Prisma-AIRS-Deployment-Optionen direkt von Palo Alto Networks bestätigen, da Integrationen nach Übernahmen das Angebot kurzfristig verändern. Siehe auch [Enterprise-Compliance für lokale LLMs](/de/local-llms/enterprise-compliance-local-llms).',
@@ -884,11 +885,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'LLM-Gateways in der EU, in Japan und in China',
-        content: 'Wo das Gateway läuft, entscheidet darüber, wohin Ihre Prompts gehen. Damit ist die Gateway-Wahl in drei großen Märkten eine Compliance-Entscheidung und nicht nur eine Kostenfrage.',
+        content: 'Wo das Gateway läuft, entscheidet darüber, wohin Ihre Prompts gehen. Damit ist die Gateway-Wahl in drei großen Märkten eine Compliance-Entscheidung und nicht nur eine Kostenfrage. Dies sind allgemeine Informationen, keine Rechtsberatung.',
         subsections: [
           {
             title: 'Europäische Union und DACH',
-            content: 'Ein gehostetes Gateway leitet Prompt-Inhalte an den jeweils ausgewählten Anbieter weiter; sitzt dieser außerhalb des EWR, kann das eine Drittlandübermittlung nach Art. 44–49 DSGVO darstellen. Eine selbst gehostete LiteLLM-Instanz erlaubt es, die Failover-Kette ausschließlich auf EU-Endpunkte festzulegen und genau zu protokollieren, was die Grenze verlassen hat — genau das macht die Datenminimierung nach Art. 5 DSGVO im Audit belegbar. Für deutsche Organisationen kommt hinzu: Die BSI-Grundschutz-Kataloge und die BSI-Empfehlungen zur Cloud-Nutzung erwarten eine dokumentierte, technisch erzwungene Routing-Regel; eine automatische Modellsubstitution durch den Anbieter erfüllt das nicht. Auch in Österreich und der Schweiz gilt: Für Auftragsverarbeitung nach Art. 28 DSGVO bzw. nach revidiertem CH-DSG brauchen Sie eine belastbare Aussage darüber, wer welche Anfrage verarbeitet hat.',
+            content: 'Ein gehostetes Gateway leitet Prompt-Inhalte an den jeweils ausgewählten Anbieter weiter; sitzt dieser außerhalb des EWR, kann das eine Drittlandübermittlung nach Art. 44–49 DSGVO darstellen. Eine selbst gehostete LiteLLM-Instanz erlaubt es, die Failover-Kette ausschließlich auf EU-Endpunkte festzulegen und genau zu protokollieren, was die Grenze verlassen hat — genau das macht die Datenminimierung nach Art. 5 DSGVO im Audit belegbar. Für deutsche Organisationen gilt zusätzlich: Eine dokumentierte, technisch durchgesetzte Routing-Regel erleichtert den Nachweis im Audit; welche BSI-Vorgaben für Sie gelten, sollten Sie fachlich prüfen lassen. Auch in Österreich und der Schweiz gilt: Für Auftragsverarbeitung nach Art. 28 DSGVO bzw. nach revidiertem CH-DSG brauchen Sie eine belastbare Aussage darüber, wer welche Anfrage verarbeitet hat.',
           },
           {
             title: 'Japan',
@@ -896,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'China',
-            content: 'Nach dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Datenübermittlung ist das Weiterleiten von Prompt-Inhalten an ausländische Modellanbieter das Compliance-Problem — nicht das Gateway selbst. Deployments für Nutzer auf dem Festland betreiben das Gateway üblicherweise auf inländischer Infrastruktur und leiten ausschließlich an konforme heimische Modelle wie Qwen2.5 oder Baichuan weiter. LiteLLMs selbst gehosteter Proxy ist hier die praktikable Option; OpenRouters automatisches Routing an den jeweils verfügbaren Anbieter ist genau das Verhalten, das die CAC-Regeln nicht zulassen.',
+            content: 'Nach dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Datenübermittlung ist das Weiterleiten von Prompt-Inhalten an ausländische Modellanbieter das Compliance-Problem — nicht das Gateway selbst. Deployments für Nutzer auf dem Festland betreiben das Gateway üblicherweise auf inländischer Infrastruktur und leiten ausschließlich an konforme heimische Modelle wie Qwen2.5 oder Baichuan weiter. Ein selbst gehosteter Proxy wie LiteLLM macht es leichter, das Routing auf zugelassene inländische Anbieter zu beschränken; lassen Sie Ihr Setup von einer Anwaltskanzlei prüfen, die die CAC-Regeln kennt.',
           },
         ],
         note: 'Nutzen Sie ein selbst gehostetes Gateway in jedem Markt, in dem Sie schriftlich belegen müssen, welcher Anbieter eine bestimmte Anfrage bearbeitet hat. Ein gehostetes Gateway genügt dort, wo für Ihre Daten keine Beschränkung der Drittlandübermittlung gilt.',
@@ -923,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'GitHub-Sterne als Funktionsvergleich lesen',
-            whyItMatters: 'LiteLLMs ca. 57,5k Sterne zeigen Community-Vertrauen und die Wahrscheinlichkeit, dass das Projekt in zwei Jahren noch gepflegt wird — nicht, dass es mehr Funktionen hätte als Portkey oder OpenRouter. Nutzen Sie die Vergleichstabelle, nicht das Verbreitungssignal.',
+            whyItMatters: 'LiteLLMs ca. 65k Sterne zeigen Community-Vertrauen und die Wahrscheinlichkeit, dass das Projekt in zwei Jahren noch gepflegt wird — nicht, dass es mehr Funktionen hätte als Portkey oder OpenRouter. Nutzen Sie die Vergleichstabelle, nicht das Verbreitungssignal.',
           },
         ],
       },
@@ -944,15 +945,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'Was ist ein LLM-API-Gateway?', a: 'Es ist eine Routing-Schicht, die Ihrer Anwendung eine einheitliche API für den Aufruf mehrerer LLM-Anbieter gibt und dabei üblicherweise Failover, Kostenerfassung und Rate-Limiting ergänzt. Sie rufen das Gateway auf; es kümmert sich um anbieterspezifische Formate und Authentifizierung. Der Nutzen entsteht erst, wenn mehr als ein Anbieter produktiv läuft.' },
             { q: 'Ist LiteLLM wirklich kostenlos?', a: 'Der Open-Source-Kern ist kostenlos und selbst gehostet, ohne Lizenzgebühr — so die eigene Preisseite von LiteLLM im August 2026. Es gibt bei keinem Volumen einen Aufschlag pro Anfrage. Der Enterprise-Tarif mit SSO, SCIM, dediziertem Support und Air-Gap-Betrieb wird jährlich nach Anfragevolumen bepreist und enthält eine 30-tägige Testphase.' },
-            { q: 'Berechnet OpenRouter eine Gebühr pro Anfrage?', a: 'Nicht direkt. OpenRouters Gebühr fällt beim Aufladen des Kontos an: rund 5,5 % auf Stripe-Guthabenkäufe mit einem Mindestbetrag von 0,80 $ oder 5 % per Krypto. Eine separate BYOK-Gebühr von 5 % greift erst, wenn die monatlich über BYOK geleiteten Ausgaben 25.000 $ (Pay-as-you-go) bzw. 200.000 $ (Enterprise) übersteigen.' },
+            { q: 'Berechnet OpenRouter eine Gebühr pro Anfrage?', a: 'Nicht direkt. OpenRouters Gebühr fällt beim Aufladen des Kontos an: rund 5,5 % auf Stripe-Guthabenkäufe mit einem Mindestbetrag von 0,80 $ oder 5 % per Krypto. Eine separate BYOK-Gebühr von 5 % greift erst, wenn die monatlich über BYOK geleiteten Ausgaben 25.000 $ (Pay-as-you-go) bzw. ein individuelles Kontingent (Enterprise) übersteigen.' },
             { q: 'Ist Portkey noch ein unabhängiges Unternehmen?', a: 'Nein. Palo Alto Networks hat die Übernahme von Portkey am 29. Mai 2026 abgeschlossen und integriert es laut eigener Pressemitteilung als zentrales AI-Gateway in die Sicherheitsplattform Prisma AIRS. Behandeln Sie Preis- und Roadmap-Angaben von vor Mai 2026 als potenziell überholt.' },
-            { q: 'Ist OpenRouter noch ein unabhängiges Unternehmen?', a: 'Nein. Stripe hat Berichten zufolge im August 2026 die Übernahme von OpenRouter angekündigt, in einer Transaktion, die mit über 7 Milliarden US-Dollar beziffert wurde. Bislang wurden dadurch keine Preis-, Gebühren- oder Produktänderungen angekündigt — behandeln Sie Roadmap und Konditionen von OpenRouter aber, wie bei Portkey oben, als potenziell im Wandel, sobald die Integration fortschreitet, und lassen Sie sich aktuelle Preise vor einer Budgetplanung direkt bei OpenRouter bestätigen.' },
-            { q: 'Welches Gateway unterstützt die meisten Anbieter?', a: 'OpenRouter listet im August 2026 über 380 Modelle auf der eigenen Website. LiteLLMs Dokumentation nennt über 100 Anbieter-Integrationen — eine andere Einheit, da ein Anbieter viele Modelle bereitstellt. Portkeys Gateway-Repository warb zuvor mit über 1.600 LLMs; diese Zahl sollte angesichts der Übernahme neu geprüft werden.' },
+            { q: 'Ist OpenRouter noch ein unabhängiges Unternehmen?', a: 'Nein. Stripe kündigte die Übernahme von OpenRouter am 19. August 2026 an; laut Berichten wurde sie am 10. November 2026 abgeschlossen. Klären Sie die aktuellen Konditionen direkt mit OpenRouter, denn der neue Eigentümer kann sie ändern.' },
+            { q: 'Welches Gateway unterstützt die meisten Anbieter?', a: 'Am 11. Dezember 2026 nennt die Preisseite von OpenRouter über 700 Modelle. LiteLLMs Dokumentation nennt über 100 Anbieter-Integrationen — eine andere Einheit, da ein Anbieter viele Modelle bereitstellt. Portkeys Gateway-Repository warb zuvor mit über 1.600 LLMs; diese Zahl sollte angesichts der Übernahme neu geprüft werden.' },
             { q: 'Kann ich Portkey selbst hosten?', a: 'Portkey/Prisma AIRS bot laut den Preisseiten vor der Übernahme ein Private-Cloud-Deployment im Enterprise-Tarif an. Lassen Sie sich die aktuellen Bedingungen zum Selbst-Hosting direkt von Palo Alto Networks bestätigen, da Integrationen nach Übernahmen die Deployment-Optionen im ersten Jahr häufig verändern.' },
             { q: 'Hat einer der drei Anbieter ein Partnerprogramm?', a: 'Für LiteLLM, Portkey und OpenRouter war im August 2026 kein öffentlich prüfbares Partner- oder Empfehlungsprogramm auffindbar. Jeder Produktlink auf dieser Seite ist ein einfacher, offengelegter Link, der PromptQuorum nichts einbringt. Sollte sich das ändern, wird diese Seite mit einer Offenlegung angepasst, die den tatsächlichen Programmbedingungen entspricht.' },
             { q: 'Wie entscheide ich zwischen Selbst-Hosting und einem gehosteten Gateway?', a: 'Vergleichen Sie 5,5 % Ihrer monatlichen Modellkosten mit dem, was Sie der Betrieb eines kleinen Dauerdienstes kostet. Unterhalb dieses Kipppunkts ist OpenRouter günstiger, sobald Ihre Zeit mitgerechnet wird; darüber gewinnt selbst gehostetes LiteLLM in absoluten Zahlen. Ergänzen Sie einen zweiten Test für Compliance: Wenn Sie belegen müssen, welcher Anbieter eine Anfrage bearbeitet hat, hosten Sie unabhängig von der Rechnung selbst.' },
-            { q: 'Muss ich bei der Verwendung eines LLM-Gateways die DSGVO beachten?', a: 'Ja. Sobald Prompt-Inhalte personenbezogene Daten enthalten, brauchen Sie für jeden Modellanbieter im Routing-Pfad einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und jede Weiterleitung an einen Anbieter außerhalb des EWR ist eine Drittlandübermittlung nach Art. 44–49. Ein selbst gehostetes LiteLLM erleichtert beides erheblich: Sie legen die Anbieterliste selbst fest, können Failover ausschließlich auf EU-Endpunkte begrenzen und erzeugen die Protokolle, die eine Aufsichtsbehörde sehen will. Die BSI-Grundschutz-Kataloge erwarten dabei eine technisch erzwungene, dokumentierte Routing-Regel — nicht die Zusage eines Anbieters, „meist" in der EU zu bleiben.' },
-            { q: 'Ist ein LLM-Gateway für den deutschen Mittelstand geeignet?', a: 'Für mittelständische Unternehmen ist der kostenlose LiteLLM-Kern meist die pragmatischste Wahl: keine laufenden Lizenzkosten, Betrieb auf vorhandener Infrastruktur und volle Kontrolle darüber, welche Daten das Haus verlassen — was Prüfungen nach BSI-Grundschutz und Kundenaudits deutlich vereinfacht. Voraussetzung ist eine IT, die einen zusätzlichen Dienst betreiben und aktuell halten kann; fehlt diese Kapazität, ist OpenRouter mit rund 5,5 % Guthabengebühr bei kleinem Volumen der ehrlichere Weg. Rechnen Sie in beiden Fällen mit Abrechnung in US-Dollar und klären Sie das Reverse-Charge-Verfahren mit Ihrer Buchhaltung.' },
+            { q: 'Muss ich bei der Verwendung eines LLM-Gateways die DSGVO beachten?', a: 'Ja. Sobald Prompt-Inhalte personenbezogene Daten enthalten, brauchen Sie für jeden Modellanbieter im Routing-Pfad einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und jede Weiterleitung an einen Anbieter außerhalb des EWR ist eine Drittlandübermittlung nach Art. 44–49. Ein selbst gehostetes LiteLLM erleichtert beides erheblich: Sie legen die Anbieterliste selbst fest, können Failover ausschließlich auf EU-Endpunkte begrenzen und erzeugen die Protokolle, die eine Aufsichtsbehörde sehen will. Eine technisch durchgesetzte, dokumentierte Routing-Regel ist dabei leichter nachzuweisen als eine Zusage, „meist" in der EU zu bleiben. Dies ist keine Rechtsberatung.' },
+            { q: 'Ist ein LLM-Gateway für den deutschen Mittelstand geeignet?', a: 'Für mittelständische Unternehmen ist der kostenlose LiteLLM-Kern meist die pragmatischste Wahl: keine laufenden Lizenzkosten, Betrieb auf vorhandener Infrastruktur und volle Kontrolle darüber, welche Daten das Haus verlassen — was Prüfungen und Kundenaudits vereinfachen kann. Voraussetzung ist eine IT, die einen zusätzlichen Dienst betreiben und aktuell halten kann; fehlt diese Kapazität, ist OpenRouter mit rund 5,5 % Guthabengebühr bei kleinem Volumen der ehrlichere Weg. Rechnen Sie in beiden Fällen mit Abrechnung in US-Dollar und klären Sie das Reverse-Charge-Verfahren mit Ihrer Buchhaltung.' },
           ],
       },
       verdict: {
@@ -978,6 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks schließt Portkey-Übernahme ab', description: 'Abschlussdatum der Übernahme und Integrationsplan für Prisma AIRS.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway auf GitHub', description: 'Open-Source-Gateway-Repository und Angaben zur Anbieterzahl.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Berichterstattung zur Stripe-Übernahme von OpenRouter, Transaktionsvolumen und genannter Begründung.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Bericht über den Abschluss der Übernahme am 10. November 2026.' },
         ],
       },
       relatedReading: {
@@ -996,9 +998,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs. OpenRouter vs. Portkey: Bestes LLM-Gateway 2026',
-      description: 'Vergleich von LiteLLM, OpenRouter und Portkey/Prisma AIRS als LLM-API-Gateways: echte Preise, Selbst-Hosting-Optionen, Failover-Kontrolle sowie die Übernahmen — Palo Alto Networks kauft Portkey, Stripe kündigt Berichten zufolge die Übernahme von OpenRouter an —, die die Kategorie beider gehosteten Anbieter verändert haben.',
+      description: 'Vergleich von LiteLLM, OpenRouter und Portkey/Prisma AIRS als LLM-API-Gateways: echte Preise, Selbst-Hosting-Optionen, Failover-Kontrolle sowie die Übernahmen — Palo Alto Networks kauft Portkey, Stripe übernimmt OpenRouter —, die die Kategorie beider gehosteten Anbieter verändert haben.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/de/local-llms/best-llm-api-gateway',
       inLanguage: 'de',
       proficiencyLevel: 'Advanced',
@@ -1042,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Berechnet OpenRouter eine Gebühr pro Anfrage?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Nicht direkt. OpenRouters Gebühr fällt beim Aufladen des Kontos an: rund 5,5 % auf Stripe-Guthabenkäufe mit einem Mindestbetrag von 0,80 $ oder 5 % per Krypto. Eine separate BYOK-Gebühr von 5 % greift erst, wenn die monatlich über BYOK geleiteten Ausgaben 25.000 $ (Pay-as-you-go) bzw. 200.000 $ (Enterprise) übersteigen.',
+              'text': 'Nicht direkt. OpenRouters Gebühr fällt beim Aufladen des Kontos an: rund 5,5 % auf Stripe-Guthabenkäufe mit einem Mindestbetrag von 0,80 $ oder 5 % per Krypto. Eine separate BYOK-Gebühr von 5 % greift erst, wenn die monatlich über BYOK geleiteten Ausgaben 25.000 $ (Pay-as-you-go) bzw. ein individuelles Kontingent (Enterprise) übersteigen.',
             },
           },
           {
@@ -1058,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist OpenRouter noch ein unabhängiges Unternehmen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Nein. Stripe hat Berichten zufolge im August 2026 die Übernahme von OpenRouter angekündigt, in einer Transaktion, die mit über 7 Milliarden US-Dollar beziffert wurde. Bislang wurden dadurch keine Preis-, Gebühren- oder Produktänderungen angekündigt — behandeln Sie Roadmap und Konditionen von OpenRouter aber, wie bei Portkey oben, als potenziell im Wandel, sobald die Integration fortschreitet, und lassen Sie sich aktuelle Preise vor einer Budgetplanung direkt bei OpenRouter bestätigen.',
+              'text': 'Nein. Stripe kündigte die Übernahme von OpenRouter am 19. August 2026 an; laut Berichten wurde sie am 10. November 2026 abgeschlossen. Klären Sie die aktuellen Konditionen direkt mit OpenRouter, denn der neue Eigentümer kann sie ändern.',
             },
           },
           {
@@ -1066,7 +1068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Welches Gateway unterstützt die meisten Anbieter?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'OpenRouter listet im August 2026 über 380 Modelle auf der eigenen Website. LiteLLMs Dokumentation nennt über 100 Anbieter-Integrationen — eine andere Einheit, da ein Anbieter viele Modelle bereitstellt. Portkeys Gateway-Repository warb zuvor mit über 1.600 LLMs; diese Zahl sollte angesichts der Übernahme neu geprüft werden.',
+              'text': 'Am 11. Dezember 2026 nennt die Preisseite von OpenRouter über 700 Modelle. LiteLLMs Dokumentation nennt über 100 Anbieter-Integrationen — eine andere Einheit, da ein Anbieter viele Modelle bereitstellt. Portkeys Gateway-Repository warb zuvor mit über 1.600 LLMs; diese Zahl sollte angesichts der Übernahme neu geprüft werden.',
             },
           },
           {
@@ -1098,7 +1100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Muss ich bei der Verwendung eines LLM-Gateways die DSGVO beachten?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja. Sobald Prompt-Inhalte personenbezogene Daten enthalten, brauchen Sie für jeden Modellanbieter im Routing-Pfad einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und jede Weiterleitung an einen Anbieter außerhalb des EWR ist eine Drittlandübermittlung nach Art. 44–49. Ein selbst gehostetes LiteLLM erleichtert beides erheblich: Sie legen die Anbieterliste selbst fest, können Failover ausschließlich auf EU-Endpunkte begrenzen und erzeugen die Protokolle, die eine Aufsichtsbehörde sehen will. Die BSI-Grundschutz-Kataloge erwarten dabei eine technisch erzwungene, dokumentierte Routing-Regel — nicht die Zusage eines Anbieters, „meist" in der EU zu bleiben.',
+              'text': 'Ja. Sobald Prompt-Inhalte personenbezogene Daten enthalten, brauchen Sie für jeden Modellanbieter im Routing-Pfad einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und jede Weiterleitung an einen Anbieter außerhalb des EWR ist eine Drittlandübermittlung nach Art. 44–49. Ein selbst gehostetes LiteLLM erleichtert beides erheblich: Sie legen die Anbieterliste selbst fest, können Failover ausschließlich auf EU-Endpunkte begrenzen und erzeugen die Protokolle, die eine Aufsichtsbehörde sehen will. Eine technisch durchgesetzte, dokumentierte Routing-Regel ist dabei leichter nachzuweisen als eine Zusage, „meist" in der EU zu bleiben. Dies ist keine Rechtsberatung.',
             },
           },
           {
@@ -1106,7 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist ein LLM-Gateway für den deutschen Mittelstand geeignet?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Für mittelständische Unternehmen ist der kostenlose LiteLLM-Kern meist die pragmatischste Wahl: keine laufenden Lizenzkosten, Betrieb auf vorhandener Infrastruktur und volle Kontrolle darüber, welche Daten das Haus verlassen — was Prüfungen nach BSI-Grundschutz und Kundenaudits deutlich vereinfacht. Voraussetzung ist eine IT, die einen zusätzlichen Dienst betreiben und aktuell halten kann; fehlt diese Kapazität, ist OpenRouter mit rund 5,5 % Guthabengebühr bei kleinem Volumen der ehrlichere Weg. Rechnen Sie in beiden Fällen mit Abrechnung in US-Dollar und klären Sie das Reverse-Charge-Verfahren mit Ihrer Buchhaltung.',
+              'text': 'Für mittelständische Unternehmen ist der kostenlose LiteLLM-Kern meist die pragmatischste Wahl: keine laufenden Lizenzkosten, Betrieb auf vorhandener Infrastruktur und volle Kontrolle darüber, welche Daten das Haus verlassen — was Prüfungen und Kundenaudits vereinfachen kann. Voraussetzung ist eine IT, die einen zusätzlichen Dienst betreiben und aktuell halten kann; fehlt diese Kapazität, ist OpenRouter mit rund 5,5 % Guthabengebühr bei kleinem Volumen der ehrlichere Weg. Rechnen Sie in beiden Fällen mit Abrechnung in US-Dollar und klären Sie das Reverse-Charge-Verfahren mit Ihrer Buchhaltung.',
             },
           },
         ],
@@ -1114,12 +1116,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Die besten LLM-API-Gateways (August 2026)',
+      name: 'Die besten LLM-API-Gateways (2026)',
       inLanguage: 'de',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: 'Bester Gesamtsieger — kostenloser, selbst gehosteter Open-Source-Proxy, über 100 Anbieter-APIs, kein Aufschlag pro Anfrage' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Bestes Gateway ohne Setup — über 380 Modelle mit einem API-Schlüssel, ca. 5,5 % Gebühr auf aufgeladenes Guthaben; Stripe kündigte Berichten zufolge im August 2026 die Übernahme an' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Bestes Gateway ohne Setup — über 700 Modelle mit einem API-Schlüssel, ca. 5,5 % Gebühr auf aufgeladenes Guthaben; seit November 2026 Teil von Stripe' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'Enterprise-Security-Kauf — 49 $/Monat Production-Tarif, jetzt Teil von Palo Alto Networks Prisma AIRS' },
       ],
     },
@@ -1127,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   es: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey: mejor gateway LLM 2026',
@@ -1137,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desarrolladores que crean aplicaciones LLM multimodelo',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11 min de lectura',
     primaryTerm: 'gateway de API LLM',
     targetKeywords: [
@@ -1147,18 +1149,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'proxy LLM autoalojado',
       'comisiones OpenRouter',
     ],
-    leadAnswerBlock: '**LiteLLM es el mejor gateway de API LLM para la mayoría de desarrolladores en 2026: el proxy open source es gratis, autoalojado y enruta más de 100 APIs de proveedores a través de una única interfaz compatible con OpenAI, sin recargo por petición. OpenRouter es la mejor opción si quieres 500+ modelos hoy mismo sin infraestructura: a cambio cobra alrededor del 5.5% sobre las compras de saldo con Stripe. Portkey ya no es un gateway independiente: Palo Alto Networks completó su adquisición el 29 de mayo de 2026 y lo está integrando en la plataforma de seguridad Prisma AIRS. OpenRouter tampoco es ya independiente: Stripe habría acordado adquirirlo en una operación valorada en más de 7,000 millones de dólares, anunciada en agosto de 2026.**',
+    leadAnswerBlock: '**LiteLLM es el mejor gateway de API LLM para la mayoría de desarrolladores en 2026: el proxy open source es gratis, autoalojado y enruta más de 100 APIs de proveedores a través de una única interfaz compatible con OpenAI, sin recargo por petición. OpenRouter es la mejor opción si quieres 700+ modelos hoy mismo sin infraestructura: a cambio cobra alrededor del 5.5% sobre las compras de saldo con Stripe. Portkey ya no es un gateway independiente: Palo Alto Networks completó su adquisición el 29 de mayo de 2026 y lo está integrando en la plataforma de seguridad Prisma AIRS. OpenRouter tampoco es ya independiente: Stripe anunció la compra el 19 de agosto de 2026 y, según la prensa, se cerró el 10 de noviembre de 2026.**',
     quickAnswerTop: {
       question: '¿Cuál es el mejor gateway de API LLM en 2026?',
-      answer: '**LiteLLM gana para equipos que pueden operar un servicio; OpenRouter gana para los que no.** El núcleo open source de LiteLLM no cuesta nada sin importar el volumen y mantiene bajo tu control la lógica de enrutamiento y la residencia de datos. OpenRouter elimina todo el trabajo de infraestructura y cobra ~5.5% sobre compras de saldo con Stripe (5% con cripto) más una comisión BYOK del 5% por encima de su cupo gratuito — y a su vez estaría siendo adquirido por Stripe, en una operación valorada en más de 7,000 millones de dólares (anunciada en agosto de 2026). Portkey solo se ofrece ya como el gateway de IA dentro de Prisma AIRS de Palo Alto Networks: evalúalo como una compra de seguridad empresarial, no como una herramienta ligera.',
+      answer: '**LiteLLM gana para equipos que pueden operar un servicio; OpenRouter gana para los que no.** El núcleo open source de LiteLLM no cuesta nada sin importar el volumen y mantiene bajo tu control la lógica de enrutamiento y la residencia de datos. OpenRouter elimina todo el trabajo de infraestructura y cobra ~5.5% sobre compras de saldo con Stripe (5% con cripto) más una comisión BYOK del 5% por encima de su cupo gratuito — y ahora pertenece a Stripe (cierre publicado el 10 de noviembre de 2026). Portkey solo se ofrece ya como el gateway de IA dentro de Prisma AIRS de Palo Alto Networks: evalúalo como una compra de seguridad empresarial, no como una herramienta ligera.',
       bullets: [
-        '**Mejor en general:** LiteLLM — gratis, autoalojado, ~57.5k estrellas en GitHub, 100+ APIs de proveedores',
-        '**Mejor sin configuración:** OpenRouter — 500+ modelos con una sola API key, comisión ~5.5% sobre el saldo, en proceso de adquisición por Stripe (según informes)',
+        '**Mejor en general:** LiteLLM — gratis, autoalojado, ~65k estrellas en GitHub, 100+ APIs de proveedores',
+        '**Mejor sin configuración:** OpenRouter — 700+ modelos con una sola API key, comisión ~5.5% sobre el saldo, ahora propiedad de Stripe',
         '**Compra de seguridad empresarial:** Portkey / Prisma AIRS — $49/mes en el plan Production, ahora de Palo Alto',
         '**Punto de cruce:** autoalojar gana en cuanto el 5.5% de tu gasto mensual en modelos supera tu factura de hosting del proxy',
         '⚠️ Ninguno de los tres tiene programa público de afiliados o referidos: todos los enlaces aquí son enlaces de producto',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
@@ -1184,11 +1186,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**El proxy open source de LiteLLM es gratis a cualquier volumen**: 100+ APIs de proveedores tras un único endpoint compatible con OpenAI, con seguimiento de gasto, presupuestos y rate limiting incluidos en el plan gratuito.',
-          'OpenRouter no cobra suscripción, pero se lleva ~5.5% sobre las compras de saldo con Stripe (mínimo $0.80), 5% con cripto, más una comisión BYOK del 5% por encima de $25,000/mes (pago por uso) o $200,000/mes (empresarial).',
-          'Stripe habría acordado adquirir OpenRouter en una operación valorada en más de 7,000 millones de dólares (anunciada en agosto de 2026): aún no se ha anunciado ningún cambio de precios ni de producto, pero trátalo como tratarías a cualquier proveedor recién adquirido.',
+          'OpenRouter no cobra suscripción, pero se lleva ~5.5% sobre las compras de saldo con Stripe (mínimo $0.80), 5% con cripto, más una comisión BYOK del 5% por encima de $25,000/mes (pago por uso) o un cupo personalizado (plan empresarial).',
+          'Stripe anunció la compra de OpenRouter el 19 de agosto de 2026 y, según la prensa, se cerró el 10 de noviembre de 2026. Trátalo como tratarías a cualquier proveedor recién adquirido.',
           'Palo Alto Networks adquirió Portkey (operación cerrada el 29 de mayo de 2026) y lo está integrando en Prisma AIRS: trátalo ya como una compra de seguridad empresarial.',
-          'El repositorio de LiteLLM en GitHub acumula ~57.5k estrellas y ~11.0k forks en agosto de 2026, la señal pública de adopción más clara de los tres.',
-          'OpenRouter lista más de 380 modelos y es el camino más rápido desde el registro hasta una llamada multimodelo funcionando.',
+          'El repositorio de LiteLLM en GitHub acumula ~65k estrellas y ~14k forks a 11 de diciembre de 2026, la señal pública de adopción más clara de los tres.',
+          'OpenRouter lista más de 700 modelos y es el camino más rápido desde el registro hasta una llamada multimodelo funcionando.',
           'El punto de cruce honesto: autoalojar sale más barato en cuanto el 5.5% de tu gasto mensual en modelos supera lo que te cuesta operar el proxy.',
           '**Sáltate el gateway por completo** si llamas a un único proveedor con volumen bajo y predecible y no tienes previsto añadir un segundo.',
         ],
@@ -1202,18 +1204,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Ya operas servicios y puedes parchear un proxy: LiteLLM no añade recargo a ningún volumen',
             'Tu gasto mensual en modelos es lo bastante alto como para que un 5% sea dinero real (por encima de unos $500/mes supera la mayoría de facturas de hosting pequeñas)',
-            'Necesitas controlar exactamente qué proveedor atiende una petición fallida, por ejemplo para no salir de un límite de residencia de datos en la UE',
+            'Quieres que las reglas de enrutamiento y los registros estén en tu propia infraestructura, por ejemplo para documentar un límite de residencia de datos en la UE',
             'Necesitas despliegue aislado de red (LiteLLM Enterprise lo soporta explícitamente)',
           ],
           cloudIf: [
             'No tienes capacidad de DevOps y no quieres hacerte cargo de un servicio en marcha',
-            'Quieres estar llamando a 500+ modelos dentro de una hora: OpenRouter solo necesita una API key',
+            'Quieres estar llamando a 700+ modelos dentro de una hora: OpenRouter solo necesita una API key',
             'Tu gasto es lo bastante moderado como para que ese ~5.5% sea irrelevante frente al tiempo que ahorras',
             'Ya compras herramientas de seguridad de Palo Alto Networks y quieres gobernar el gateway dentro de Prisma AIRS',
           ],
           quick: [
-            'Gratis y autoalojado → **LiteLLM** (núcleo OSS con licencia Apache, ~57.5k estrellas)',
-            'Cero infraestructura, modelos hoy → **OpenRouter** (500+ modelos, comisión ~5.5% sobre saldo)',
+            'Gratis y autoalojado → **LiteLLM** (núcleo OSS con licencia MIT, ~65k estrellas)',
+            'Cero infraestructura, modelos hoy → **OpenRouter** (700+ modelos, comisión ~5.5% sobre saldo)',
             'Gobernanza de seguridad empresarial → **Portkey / Prisma AIRS** ($49/mes Production, Enterprise a medida)',
             'Un proveedor, poco volumen → **ningún gateway**: llama al SDK directamente',
           ],
@@ -1261,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Factor: 'Mejor para', LiteLLM: 'Equipos que autoalojan y quieren control total sin comisiones', OpenRouter: 'Trabajo multimodelo rápido sin infraestructura', 'Portkey (Prisma AIRS)': 'Empresas que ya compran seguridad de Palo Alto' },
           { Factor: 'Precio', LiteLLM: 'Gratis (núcleo OSS); Enterprise anual a medida', OpenRouter: 'Sin suscripción; ~5.5% con Stripe, 5% con cripto', 'Portkey (Prisma AIRS)': 'Gratis 10k logs/mes; $49/mes Production; Enterprise a medida' },
           { Factor: 'Autoalojamiento', LiteLLM: 'Sí — es su diseño base, más un proxy gestionado opcional', OpenRouter: 'No — solo acceso por API alojada', 'Portkey (Prisma AIRS)': 'Despliegue en nube privada en Enterprise' },
-          { Factor: 'Proveedores / modelos', LiteLLM: 'Más de 100 APIs de proveedores', OpenRouter: 'Más de 380 modelos listados', 'Portkey (Prisma AIRS)': 'Su repo anunciaba antes más de 1,600 LLM' },
+          { Factor: 'Proveedores / modelos', LiteLLM: 'Más de 100 APIs de proveedores', OpenRouter: 'Más de 700 modelos listados', 'Portkey (Prisma AIRS)': 'Su repo anunciaba antes más de 1,600 LLM' },
           { Factor: 'Failover', LiteLLM: 'Sí — cadenas configurables en el plan OSS', OpenRouter: 'Sí — automático, a nivel de plataforma', 'Portkey (Prisma AIRS)': 'Sí — fallbacks y balanceo en todos los planes' },
           { Factor: 'Control de costes', LiteLLM: 'Sí — seguimiento de gasto y presupuestos en OSS', OpenRouter: 'Sí — panel de saldo por petición', 'Portkey (Prisma AIRS)': 'Sí — atribución de coste y presupuestos por clave virtual' },
           { Factor: 'Rate limiting', LiteLLM: 'Sí — plan OSS', OpenRouter: 'Global, a nivel de cuenta (no configurable)', 'Portkey (Prisma AIRS)': 'Control granular en Enterprise' },
@@ -1270,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Los precios capturados antes de mayo de 2026 ya no describen a Portkey. Confirma las condiciones actuales de Prisma AIRS con Palo Alto Networks antes de citar una cifra de un artículo o captura antiguos.',
+            text: 'Los precios capturados antes de mayo de 2026 ya no describen a Portkey. Confirma las condiciones actuales de Prisma AIRS con Palo Alto Networks antes de citar una cifra de un artículo o captura antiguos. A 11 de diciembre de 2026, portkey.ai/pricing redirige a una página de Palo Alto Networks sin precios, así que los precios de Portkey aquí son del 27 de agosto de 2026.',
           },
         ],
       },
@@ -1288,8 +1290,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — el mejor gateway en general',
-            tagline: 'Gratis, autoalojado, ~57.5k estrellas en GitHub: lo más parecido a un estándar',
-            verdict: 'El proxy central de LiteLLM es gratis y open source, y enruta más de 100 APIs de proveedores a través de un endpoint compatible con OpenAI. Es la única opción aquí sin recargo porcentual sobre el gasto en modelos, y eso es lo que la convierte en la más barata en dólares absolutos con volumen relevante. Sus ~57.5k estrellas y ~11.0k forks (agosto de 2026) son la señal pública de mantenimiento más fuerte de las tres herramientas, algo relevante cuando apuestas una capa de enrutamiento en producción a que el proyecto siga vivo dentro de dos años. Lo que sí pagas es operativo: tú ejecutas, monitorizas y actualizas un servicio.',
+            tagline: 'Gratis, autoalojado, ~65k estrellas en GitHub: lo más parecido a un estándar',
+            verdict: 'El proxy central de LiteLLM es gratis y open source, y enruta más de 100 APIs de proveedores a través de un endpoint compatible con OpenAI. Es la única opción aquí sin recargo porcentual sobre el gasto en modelos, y eso es lo que la convierte en la más barata en dólares absolutos con volumen relevante. Sus ~65k estrellas y ~14k forks (11 de diciembre de 2026) son la señal pública de mantenimiento más fuerte de las tres herramientas, algo relevante cuando apuestas una capa de enrutamiento en producción a que el proyecto siga vivo dentro de dos años. Lo que sí pagas es operativo: tú ejecutas, monitorizas y actualizas un servicio.',
             pros: [
               'Sin comisión por petición ni porcentaje: gratis a cualquier volumen',
               'Cadenas de failover, presupuestos y rate limits, todo en el plan OSS gratuito',
@@ -1329,19 +1331,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — el mejor gateway sin configuración',
-            tagline: '500+ modelos con una API key y ningún servidor que mantener',
-            verdict: 'OpenRouter es el camino más rápido desde cero hasta una aplicación multimodelo funcionando: te registras, coges una API key y llamas el mismo día a más de 380 modelos listados. No hay suscripción: la comisión está en cargar la cuenta, en torno al 5.5% sobre compras de saldo con Stripe (mínimo $0.80) o 5% con cripto. Su comisión BYOK del 5% solo se aplica cuando el gasto mensual enrutado por BYOK supera $25,000 (pago por uso) o $200,000 (plan empresarial), así que un uso ligero no paga nada extra ahí. El failover es automático pero a nivel de plataforma: si un proveedor falla, OpenRouter puede enrutar a un modelo equivalente sin que tú configures la cadena. OpenRouter también habría cambiado de dueño en 2026: Stripe anunció en agosto la adquisición, en una operación valorada en más de 7,000 millones de dólares, aunque ninguna de las dos empresas la ha confirmado oficialmente. Por ahora no se han anunciado cambios de precios ni de API, pero la misma cautela de reverificación que aplica a Portkey más abajo aplica también aquí.',
+            tagline: '700+ modelos con una API key y ningún servidor que mantener',
+            verdict: 'OpenRouter es el camino más rápido desde cero hasta una aplicación multimodelo funcionando: te registras, coges una API key y llamas el mismo día a más de 700 modelos listados. No hay suscripción: la comisión está en cargar la cuenta, en torno al 5.5% sobre compras de saldo con Stripe (mínimo $0.80) o 5% con cripto. Su comisión BYOK del 5% solo se aplica cuando el gasto mensual enrutado por BYOK supera $25,000 (pago por uso) o un cupo personalizado (plan empresarial), así que un uso ligero no paga nada extra ahí. El failover es automático pero a nivel de plataforma: si un proveedor falla, OpenRouter puede enrutar a un modelo equivalente sin que tú configures la cadena. OpenRouter también cambió de dueño en 2026: Stripe anunció la compra en agosto y, según la prensa, se cerró el 10 de noviembre. Confirma las condiciones actuales con OpenRouter, porque el nuevo propietario puede cambiarlas.',
             pros: [
               'Cero infraestructura: una API key es toda la puesta en marcha',
-              'Más de 380 modelos listados, muchos más de los que integrarías a mano',
+              'Más de 700 modelos listados, muchos más de los que integrarías a mano',
               'Sin suscripción; el uso ligero de BYOK se queda dentro del cupo gratuito',
               'Failover automático entre proveedores sin configuración',
             ],
             cons: [
               'La comisión de ~5.5% se acumula y se vuelve cara con volumen alto',
               'El rate limiting es global y a nivel de cuenta, no configurable por ti',
-              'Menos control sobre qué proveedor atiende una petición fallida, un problema con reglas estrictas de residencia de datos',
-              'Ya no es independiente: Stripe habría acordado adquirir OpenRouter en 2026, y los precios y la hoja de ruta pueden cambiar con la integración',
+              'El enrutamiento se configura por petición o cuenta en un servicio alojado, no en infraestructura propia',
+              'Ya no es independiente: Stripe adquirió OpenRouter en 2026, y los precios y la hoja de ruta pueden cambiar',
             ],
             affiliateLinks: [
               {
@@ -1411,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: 'La comisión se aplica al saldo que compras, no a cada petición, y la comisión BYOK separada del 5% solo empieza por encima de $25,000/mes de gasto enrutado por BYOK (pago por uso) o $200,000/mes (empresarial). Por debajo de ese cupo, BYOK no añade nada.',
+            text: 'La comisión se aplica al saldo que compras, no a cada petición, y la comisión BYOK separada del 5% solo empieza por encima de $25,000/mes de gasto enrutado por BYOK (pago por uso) o un cupo personalizado (plan empresarial). Por debajo de ese cupo, BYOK no añade nada. OpenRouter también ofrece un plan Business con una comisión del 8% sobre las compras de saldo; la tabla usa el 5.5% del plan Standard.',
           },
         ],
         note: 'Usa LiteLLM si tu gasto mensual en modelos es lo bastante alto como para que un recargo del 5% pese en términos absolutos. Usa OpenRouter si la comisión cuesta menos que las horas de ingeniería de operar un proxy. Para esta misma aritmética aplicada al hardware, consulta la [calculadora de costes de LLM locales](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -1431,20 +1433,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: '¿Cómo gestiona cada gateway el failover?',
-        content: '**Los tres soportan failover automático cuando un proveedor falla; la diferencia está en quién escribe la política de failover.** LiteLLM y Portkey te permiten definir cadenas de failover y reglas de balanceo en una configuración que tú controlas. OpenRouter lo resuelve a nivel de plataforma: si un proveedor da error, puede enrutar automáticamente a un modelo equivalente, con menos control granular sobre cuál.',
+        content: '**Los tres admiten failover automático cuando falla un proveedor; la diferencia es dónde vive la política.** LiteLLM la guarda en la configuración de tus servidores y Portkey en su plataforma. OpenRouter enruta automáticamente por defecto, y sus ajustes de enrutamiento permiten fijar el orden de proveedores, limitarlos o desactivar el failover.',
         items: [
           '**LiteLLM** — cadenas de failover definidas en tu propia configuración; el mayor control sobre qué modelo de reserva atiende una petición fallida',
           '**Portkey / Prisma AIRS** — fallbacks automáticos y balanceo de carga disponibles en todos los planes, configurados en la plataforma',
-          '**OpenRouter** — failover automático entre proveedores a nivel de plataforma; ninguna cadena que configurar y ninguna garantía sobre qué proveedor toma el relevo',
+          '**OpenRouter** — failover automático por defecto; el orden y la lista de proveedores permitidos son configurables y el failover se puede desactivar',
         ],
-        note: 'Para equipos con un requisito estricto sobre qué modelo de reserva atiende una petición fallida —por ejemplo, no salir de un límite de residencia de datos en la UE—, la configuración autoalojada de LiteLLM es la única de las tres que te deja escribir esa política.',
+        note: 'Si tienes un requisito estricto de residencia de datos, verifica cada opción por escrito: LiteLLM funciona en tus servidores, y OpenRouter documenta un endpoint en la UE (eu.openrouter.ai) y restricciones de proveedores. Consulta el [enrutamiento de proveedores de OpenRouter](https://openrouter.ai/docs/guides/routing/provider-selection).',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '¿Quién debería usar cada gateway?',
         content: '**Los desarrolladores con infraestructura deberían optar por defecto por LiteLLM; los equipos que quieren acceso multimodelo sin operaciones, por OpenRouter; las empresas dentro de un stack de Palo Alto, por Prisma AIRS.** Más allá de esa división, deciden el tamaño del equipo, los requisitos de cumplimiento y la tolerancia a la carga operativa.',
         items: [
-          '**Desarrolladores en solitario y startups pequeñas prototipando con varios modelos** → OpenRouter. Una API key, 500+ modelos y ningún servidor que cuidar. Sáltatelo si eres muy sensible al coste con volumen alto: la comisión se acumula.',
+          '**Desarrolladores en solitario y startups pequeñas prototipando con varios modelos** → OpenRouter. Una API key, 700+ modelos y ningún servidor que cuidar. Sáltatelo si eres muy sensible al coste con volumen alto: la comisión se acumula.',
           '**Equipos de plataforma con aplicaciones multimodelo en producción** → LiteLLM autoalojado. Gratis, es el estándar de la comunidad y mantienes el control del enrutamiento y la residencia de datos. Evítalo sin capacidad para operar un servicio.',
           '**Empresas que ya adquieren productos de Palo Alto Networks** → Portkey dentro de Prisma AIRS. Ahora se entrega como capa de gobernanza y seguridad, así que la propuesta es distinta de la de hace un año.',
           '**Sectores regulados que necesitan despliegue aislado de red** → LiteLLM Enterprise lo soporta explícitamente; verifica las opciones actuales de despliegue de Prisma AIRS directamente con Palo Alto Networks, porque las integraciones tras una adquisición cambian la oferta a corto plazo. Consulta también [cumplimiento empresarial con LLM locales](/es/local-llms/enterprise-compliance-local-llms).',
@@ -1454,11 +1456,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Gateways LLM en la UE, Japón y China',
-        content: 'Dónde se ejecuta el gateway decide adónde van tus prompts. Eso convierte la elección de gateway en una decisión de cumplimiento en tres mercados grandes, no solo en una cuestión de coste.',
+        content: 'Dónde se ejecuta el gateway decide adónde van tus prompts. Eso convierte la elección de gateway en una decisión de cumplimiento en tres mercados grandes, no solo en una cuestión de coste. Esto es información general, no asesoramiento legal.',
         subsections: [
           {
             title: 'Unión Europea',
-            content: 'Un gateway alojado enruta el contenido de los prompts al proveedor que él seleccione, y si ese proveedor está fuera del EEE puede constituir una transferencia internacional bajo los artículos 44–49 del RGPD. Una instancia autoalojada de LiteLLM te permite fijar la cadena de failover únicamente a endpoints de la región UE y registrar exactamente qué salió del perímetro, que es también lo que hace defendible en una auditoría la minimización de datos del artículo 5. En España, la AEPD espera que esa política de enrutamiento esté documentada y forzada técnicamente, no delegada en la sustitución automática de modelos que haga un proveedor.',
+            content: 'Un gateway alojado enruta el contenido de los prompts al proveedor que él seleccione, y si ese proveedor está fuera del EEE puede constituir una transferencia internacional bajo los artículos 44–49 del RGPD. Una instancia autoalojada de LiteLLM te permite fijar la cadena de failover únicamente a endpoints de la región UE y registrar exactamente qué salió del perímetro, que es también lo que hace defendible en una auditoría la minimización de datos del artículo 5. En España, documentar y forzar técnicamente esa política de enrutamiento facilita justificarla ante una auditoría; consulta con un asesor de protección de datos qué exige tu caso.',
           },
           {
             title: 'Japón',
@@ -1466,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'China',
-            content: 'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencia transfronteriza, el problema de cumplimiento es enrutar el contenido de los prompts a proveedores de modelos extranjeros, no el gateway en sí. Los despliegues que sirven a usuarios de China continental suelen ejecutar el gateway en infraestructura doméstica y enrutar solo a modelos locales conformes como Qwen2.5 o Baichuan. El proxy autoalojado de LiteLLM es la opción viable aquí; el enrutamiento automático de OpenRouter hacia el proveedor que esté disponible es exactamente el comportamiento que las normas de la CAC no permiten.',
+            content: 'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencia transfronteriza, el problema de cumplimiento es enrutar el contenido de los prompts a proveedores de modelos extranjeros, no el gateway en sí. Los despliegues que sirven a usuarios de China continental suelen ejecutar el gateway en infraestructura doméstica y enrutar solo a modelos locales conformes como Qwen2.5 o Baichuan. Un proxy autoalojado como LiteLLM facilita limitar el enrutamiento a proveedores nacionales aprobados; confirma tu configuración con un abogado que conozca las normas de la CAC.',
           },
         ],
         note: 'Usa un gateway autoalojado en cualquier mercado donde tengas que poder declarar por escrito qué proveedor atendió cada petición. Usa uno alojado donde no se aplique ninguna restricción de transferencia internacional a tus datos.',
@@ -1493,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Tratar las estrellas de GitHub como una comparativa de funciones',
-            whyItMatters: 'Las ~57.5k estrellas de LiteLLM indican confianza de la comunidad y probabilidad de que el proyecto siga mantenido dentro de dos años, no que tenga más funciones que Portkey u OpenRouter. Mira la tabla comparativa, no la señal de adopción.',
+            whyItMatters: 'Las ~65k estrellas de LiteLLM indican confianza de la comunidad y probabilidad de que el proyecto siga mantenido dentro de dos años, no que tenga más funciones que Portkey u OpenRouter. Mira la tabla comparativa, no la señal de adopción.',
           },
         ],
       },
@@ -1514,10 +1516,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: '¿Qué es un gateway de API LLM?', a: 'Es una capa de enrutamiento que da a tu aplicación una única API coherente para llamar a varios proveedores de LLM, y que normalmente añade failover, seguimiento de costes y rate limiting sobre las APIs originales. Tú llamas al gateway; él gestiona el formato específico de cada proveedor y la autenticación. El beneficio solo se materializa cuando tienes más de un proveedor en producción.' },
             { q: '¿LiteLLM es realmente gratis?', a: 'El núcleo open source es gratis y autoalojado, sin coste de licencia, según la propia página de precios de LiteLLM en agosto de 2026. No hay recargo por petición a ningún volumen. El plan Enterprise —SSO, SCIM, soporte dedicado y despliegue aislado de red— tiene precio anual a medida según tu volumen de peticiones e incluye una prueba de 30 días.' },
-            { q: '¿OpenRouter cobra por petición?', a: 'No directamente. La comisión de OpenRouter está en cargar la cuenta: en torno al 5.5% sobre compras de saldo con Stripe con un mínimo de $0.80, o 5% con cripto. Una comisión BYOK separada del 5% se aplica solo cuando el gasto mensual enrutado por BYOK supera $25,000 en pago por uso o $200,000 en el plan empresarial.' },
+            { q: '¿OpenRouter cobra por petición?', a: 'No directamente. La comisión de OpenRouter está en cargar la cuenta: en torno al 5.5% sobre compras de saldo con Stripe con un mínimo de $0.80, o 5% con cripto. Una comisión BYOK separada del 5% se aplica solo cuando el gasto mensual enrutado por BYOK supera $25,000 en pago por uso o un cupo personalizado en el plan empresarial.' },
             { q: '¿Portkey sigue siendo una empresa independiente?', a: 'No. Palo Alto Networks completó la adquisición de Portkey el 29 de mayo de 2026 y lo está integrando como el gateway de IA central de su plataforma de seguridad Prisma AIRS, según la nota de prensa de la propia Palo Alto Networks. Trata cualquier información de precios o de hoja de ruta anterior a mayo de 2026 como potencialmente desfasada.' },
-            { q: '¿OpenRouter sigue siendo una empresa independiente?', a: 'No. Stripe habría acordado adquirir OpenRouter en agosto de 2026, en una operación valorada en más de 7,000 millones de dólares. Por ahora no se ha anunciado ningún cambio de precios, comisiones o producto como resultado, pero —igual que con Portkey más arriba— trata la hoja de ruta y las condiciones de OpenRouter como potencialmente cambiantes a medida que avance la integración, y confirma los precios actuales directamente con OpenRouter antes de presupuestar con ellos.' },
-            { q: '¿Qué gateway soporta más proveedores?', a: 'OpenRouter lista más de 380 modelos en su propio sitio en agosto de 2026. La documentación de LiteLLM describe más de 100 integraciones de proveedores, que es una unidad distinta, ya que un proveedor expone muchos modelos. El repositorio de Portkey anunciaba antes más de 1,600 LLM, aunque esa cifra debería reverificarse tras la adquisición.' },
+            { q: '¿OpenRouter sigue siendo una empresa independiente?', a: 'No. Stripe anunció la compra de OpenRouter el 19 de agosto de 2026 y, según la prensa, se cerró el 10 de noviembre de 2026. Confirma las condiciones actuales con OpenRouter, porque el nuevo propietario puede cambiarlas.' },
+            { q: '¿Qué gateway soporta más proveedores?', a: 'El 11 de diciembre de 2026, la página de precios de OpenRouter indica más de 700 modelos. La documentación de LiteLLM describe más de 100 integraciones de proveedores, que es una unidad distinta, ya que un proveedor expone muchos modelos. El repositorio de Portkey anunciaba antes más de 1,600 LLM, aunque esa cifra debería reverificarse tras la adquisición.' },
             { q: '¿Puedo autoalojar Portkey?', a: 'Portkey/Prisma AIRS ofrecía despliegue en nube privada en el plan Enterprise según las páginas de precios previas a la adquisición. Confirma las condiciones actuales de autoalojamiento directamente con Palo Alto Networks, porque las integraciones tras una adquisición cambian con frecuencia las opciones de despliegue durante el primer año.' },
             { q: '¿Alguno de los tres tiene programa de afiliados?', a: 'En agosto de 2026 no se encontró ningún programa público y verificable de afiliados o referidos para LiteLLM, Portkey ni OpenRouter. Todos los enlaces de producto de esta página son enlaces simples y declarados que no generan ingresos a PromptQuorum. Si eso cambia, actualizaremos la página con una declaración acorde a las condiciones reales del programa.' },
             { q: '¿Cómo decido entre autoalojar y usar un gateway alojado?', a: 'Compara el 5.5% de tu gasto mensual en modelos con lo que te cuesta operar un servicio pequeño y permanente. Por debajo de ese punto de cruce, OpenRouter sale más barato una vez cuentas tu tiempo; por encima, gana LiteLLM autoalojado en dólares absolutos. Añade una segunda prueba de cumplimiento: si tienes que poder declarar qué proveedor atendió una petición, autoaloja al margen de la aritmética.' },
@@ -1546,6 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks completa la adquisición de Portkey', description: 'Fecha de cierre de la adquisición y plan de integración en Prisma AIRS.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway en GitHub', description: 'Repositorio open source del gateway y cifras declaradas de proveedores.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Cobertura de la adquisición de OpenRouter por Stripe, valor de la operación y motivos declarados.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Noticia sobre el cierre de la compra el 10 de noviembre de 2026.' },
         ],
       },
       relatedReading: {
@@ -1564,9 +1567,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey: mejor gateway LLM 2026',
-      description: 'Comparativa de LiteLLM, OpenRouter y Portkey/Prisma AIRS como gateways de API LLM: precios reales, opciones de autoalojamiento, control del failover y las adquisiciones —Palo Alto Networks compra Portkey, Stripe habría acordado comprar OpenRouter, según informes— que cambiaron la categoría de ambos proveedores alojados.',
+      description: 'Comparativa de LiteLLM, OpenRouter y Portkey/Prisma AIRS como gateways de API LLM: precios reales, opciones de autoalojamiento, control del failover y las adquisiciones —Palo Alto Networks compra Portkey, Stripe compra OpenRouter— que cambiaron la categoría de ambos proveedores alojados.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/es/local-llms/best-llm-api-gateway',
       inLanguage: 'es',
       proficiencyLevel: 'Advanced',
@@ -1610,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿OpenRouter cobra por petición?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No directamente. La comisión de OpenRouter está en cargar la cuenta: en torno al 5.5% sobre compras de saldo con Stripe con un mínimo de $0.80, o 5% con cripto. Una comisión BYOK separada del 5% se aplica solo cuando el gasto mensual enrutado por BYOK supera $25,000 en pago por uso o $200,000 en el plan empresarial.',
+              'text': 'No directamente. La comisión de OpenRouter está en cargar la cuenta: en torno al 5.5% sobre compras de saldo con Stripe con un mínimo de $0.80, o 5% con cripto. Una comisión BYOK separada del 5% se aplica solo cuando el gasto mensual enrutado por BYOK supera $25,000 en pago por uso o un cupo personalizado en el plan empresarial.',
             },
           },
           {
@@ -1626,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿OpenRouter sigue siendo una empresa independiente?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No. Stripe habría acordado adquirir OpenRouter en agosto de 2026, en una operación valorada en más de 7,000 millones de dólares. Por ahora no se ha anunciado ningún cambio de precios, comisiones o producto como resultado, pero —igual que con Portkey más arriba— trata la hoja de ruta y las condiciones de OpenRouter como potencialmente cambiantes a medida que avance la integración, y confirma los precios actuales directamente con OpenRouter antes de presupuestar con ellos.',
+              'text': 'No. Stripe anunció la compra de OpenRouter el 19 de agosto de 2026 y, según la prensa, se cerró el 10 de noviembre de 2026. Confirma las condiciones actuales con OpenRouter, porque el nuevo propietario puede cambiarlas.',
             },
           },
           {
@@ -1634,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Qué gateway soporta más proveedores?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'OpenRouter lista más de 380 modelos en su propio sitio en agosto de 2026. La documentación de LiteLLM describe más de 100 integraciones de proveedores, que es una unidad distinta, ya que un proveedor expone muchos modelos. El repositorio de Portkey anunciaba antes más de 1,600 LLM, aunque esa cifra debería reverificarse tras la adquisición.',
+              'text': 'El 11 de diciembre de 2026, la página de precios de OpenRouter indica más de 700 modelos. La documentación de LiteLLM describe más de 100 integraciones de proveedores, que es una unidad distinta, ya que un proveedor expone muchos modelos. El repositorio de Portkey anunciaba antes más de 1,600 LLM, aunque esa cifra debería reverificarse tras la adquisición.',
             },
           },
           {
@@ -1666,12 +1669,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Mejores gateways de API LLM (agosto de 2026)',
+      name: 'Mejores gateways de API LLM (2026)',
       inLanguage: 'es',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: 'Mejor en general — proxy open source gratuito y autoalojado, 100+ APIs de proveedores, sin recargo por petición' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Mejor gateway sin configuración — 500+ modelos con una API key, comisión ~5.5% sobre el saldo cargado; Stripe habría acordado adquirirlo en agosto de 2026' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Mejor gateway sin configuración — 700+ modelos con una API key, comisión ~5.5% sobre el saldo cargado; propiedad de Stripe desde noviembre de 2026' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'Compra de seguridad empresarial — plan Production de $49/mes, ahora parte de Prisma AIRS de Palo Alto Networks' },
       ],
     },
@@ -1679,17 +1682,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   fr: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey : meilleure passerelle LLM 2026',
     seoTitle: 'Meilleure passerelle API LLM 2026 : LiteLLM ou OpenRouter',
-    metaDescription: 'Le proxy LiteLLM est gratuit et auto-heberge, OpenRouter prend environ 5,5 % sur le credit achete, et Portkey appartient desormais a Prisma AIRS de Palo Alto. Aout 2026.',
+    metaDescription: 'Le proxy LiteLLM est gratuit et auto-hébergé, OpenRouter prend environ 5,5 % sur le crédit acheté, et Portkey fait partie de Prisma AIRS (Palo Alto).',
     educationalLevel: 'Advanced',
     audience: 'Developpeurs construisant des applications LLM multi-modeles',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11 min de lecture',
     primaryTerm: 'passerelle API LLM',
     targetKeywords: [
@@ -1699,18 +1702,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'proxy LLM auto-heberge',
       'frais OpenRouter',
     ],
-    leadAnswerBlock: '**LiteLLM est la meilleure passerelle API LLM pour la plupart des developpeurs en 2026 : le proxy open source est gratuit, auto-heberge et route plus de 100 API de fournisseurs via une seule interface compatible OpenAI, sans majoration par requete. OpenRouter est le meilleur choix si vous voulez plus de 380 modeles des aujourd\'hui sans aucune infrastructure : il preleve environ 5,5 % sur les achats de credit via Stripe. Portkey n\'est plus une passerelle independante : Palo Alto Networks a finalise son acquisition le 29 mai 2026 et l\'integre a la plateforme de securite Prisma AIRS. OpenRouter n\'est lui non plus plus independant : Stripe aurait annonce en aout 2026 son rachat, dans une operation evaluee a plus de 7 milliards de dollars.**',
+    leadAnswerBlock: '**LiteLLM est la meilleure passerelle API LLM pour la plupart des developpeurs en 2026 : le proxy open source est gratuit, auto-heberge et route plus de 100 API de fournisseurs via une seule interface compatible OpenAI, sans majoration par requete. OpenRouter est le meilleur choix si vous voulez plus de 700 modeles des aujourd\'hui sans aucune infrastructure : il preleve environ 5,5 % sur les achats de credit via Stripe. Portkey n\'est plus une passerelle independante : Palo Alto Networks a finalise son acquisition le 29 mai 2026 et l\'integre a la plateforme de securite Prisma AIRS. OpenRouter n\'est lui non plus plus independant : Stripe a annoncé son rachat le 19 août 2026, et la presse indique qu\'il a été finalisé le 10 novembre 2026.**',
     quickAnswerTop: {
       question: 'Quelle est la meilleure passerelle API LLM en 2026 ?',
-      answer: '**LiteLLM gagne pour les equipes capables d\'exploiter un service ; OpenRouter pour celles qui ne le peuvent pas.** Le coeur open source de LiteLLM ne coute rien quel que soit le volume et garde la logique de routage et la residence des donnees sous votre controle. OpenRouter supprime tout le travail d\'infrastructure et facture environ 5,5 % sur les achats de credit via Stripe (5 % en crypto), plus des frais BYOK de 5 % au-dela de son quota gratuit — et serait lui-meme en cours de rachat par Stripe, dans une operation evaluee a plus de 7 milliards de dollars (annoncee en aout 2026, non confirmee officiellement par les deux entreprises). Portkey n\'est plus disponible que comme passerelle IA au sein de Prisma AIRS de Palo Alto Networks : evaluez-le comme un achat de securite d\'entreprise, pas comme un outil leger.',
+      answer: '**LiteLLM gagne pour les equipes capables d\'exploiter un service ; OpenRouter pour celles qui ne le peuvent pas.** Le coeur open source de LiteLLM ne coute rien quel que soit le volume et garde la logique de routage et la residence des donnees sous votre controle. OpenRouter supprime tout le travail d\'infrastructure et facture environ 5,5 % sur les achats de credit via Stripe (5 % en crypto), plus des frais BYOK de 5 % au-dela de son quota gratuit — et appartient désormais à Stripe (finalisation rapportée le 10 novembre 2026). Portkey n\'est plus disponible que comme passerelle IA au sein de Prisma AIRS de Palo Alto Networks : evaluez-le comme un achat de securite d\'entreprise, pas comme un outil leger.',
       bullets: [
-        '**Meilleur choix global :** LiteLLM — gratuit, auto-heberge, environ 57,5k etoiles GitHub, plus de 100 API de fournisseurs',
-        '**Meilleur sans configuration :** OpenRouter — plus de 380 modeles avec une seule cle API, frais d\'environ 5,5 % sur le credit, rachat par Stripe annonce (non confirme)',
+        '**Meilleur choix global :** LiteLLM — gratuit, auto-heberge, environ 65k etoiles GitHub, plus de 100 API de fournisseurs',
+        '**Meilleur sans configuration :** OpenRouter — plus de 700 modeles avec une seule cle API, frais d\'environ 5,5 % sur le credit, désormais propriété de Stripe',
         '**Achat securite d\'entreprise :** Portkey / Prisma AIRS — 49 $/mois en Production, desormais Palo Alto',
         '**Point de bascule :** l\'auto-hebergement gagne des que 5,5 % de vos depenses mensuelles en modeles depassent votre facture d\'hebergement du proxy',
         '⚠️ Aucun des trois n\'a de programme d\'affiliation public : tous les liens ci-dessous sont de simples liens produit',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: 'L\'essentiel', anchor: 'tldr' },
@@ -1736,11 +1739,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Le proxy open source de LiteLLM est gratuit quel que soit le volume** — plus de 100 API de fournisseurs derriere un unique point de terminaison compatible OpenAI, avec suivi des depenses, budgets et limitation de debit inclus dans l\'offre gratuite.',
-          'OpenRouter ne facture aucun abonnement mais preleve environ 5,5 % sur les achats de credit via Stripe (minimum 0,80 $), 5 % en crypto, plus des frais BYOK de 5 % au-dela de 25 000 $/mois (paiement a l\'usage) ou 200 000 $/mois (entreprise).',
-          'Stripe aurait annonce en aout 2026 le rachat d\'OpenRouter, dans une operation evaluee a plus de 7 milliards de dollars : aucun changement de tarif ni de produit n\'a ete annonce a ce jour, mais traitez ce fournisseur comme n\'importe quel autre venant d\'etre rachete.',
+          'OpenRouter ne facture aucun abonnement mais preleve environ 5,5 % sur les achats de credit via Stripe (minimum 0,80 $), 5 % en crypto, plus des frais BYOK de 5 % au-dela de 25 000 $/mois (paiement a l\'usage) ou un quota sur mesure (offre entreprise).',
+          'Stripe a annoncé le rachat d\'OpenRouter le 19 août 2026, finalisé le 10 novembre 2026 selon la presse. Traitez ce fournisseur comme n\'importe quel autre venant d\'etre rachete.',
           'Portkey a ete rachete par Palo Alto Networks (operation finalisee le 29 mai 2026) et est integre a Prisma AIRS : traitez-le desormais comme un achat de securite d\'entreprise.',
-          'Le depot GitHub de LiteLLM compte environ 57,5k etoiles et 11,0k forks en aout 2026 — le signal d\'adoption publique le plus clair des trois.',
-          'OpenRouter liste plus de 380 modeles et constitue le chemin le plus rapide entre l\'inscription et un appel multi-modeles fonctionnel.',
+          'Le depot GitHub de LiteLLM compte environ 65k etoiles et 14k forks au 11 décembre 2026 — le signal d\'adoption publique le plus clair des trois.',
+          'OpenRouter liste plus de 700 modeles et constitue le chemin le plus rapide entre l\'inscription et un appel multi-modeles fonctionnel.',
           'Le vrai point de bascule : l\'auto-hebergement devient moins cher des que 5,5 % de vos depenses mensuelles en modeles depassent le cout d\'exploitation du proxy.',
           '**Passez completement de la passerelle** si vous appelez un seul fournisseur a volume faible et previsible, sans projet d\'en ajouter un second.',
         ],
@@ -1754,18 +1757,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Vous exploitez deja des services et pouvez maintenir un proxy — LiteLLM n\'ajoute aucune majoration, quel que soit le volume',
             'Vos depenses mensuelles en modeles sont assez elevees pour que 5 % represente une somme reelle (au-dela d\'environ 500 $/mois, cela depasse la plupart des petites factures d\'hebergement)',
-            'Vous devez controler precisement quel fournisseur traite une requete echouee, par exemple pour rester dans une frontiere de residence des donnees de l\'UE',
+            'Vous voulez que les règles de routage et les journaux restent sur votre propre infrastructure, par exemple pour documenter une frontière de résidence des données dans l\'UE',
             'Vous avez besoin d\'un deploiement isole du reseau (LiteLLM Enterprise le prend en charge explicitement)',
           ],
           cloudIf: [
             'Vous n\'avez pas de capacite DevOps et ne voulez pas assumer un service en fonctionnement',
-            'Vous voulez appeler plus de 380 modeles dans l\'heure — OpenRouter ne demande qu\'une cle API',
+            'Vous voulez appeler plus de 700 modeles dans l\'heure — OpenRouter ne demande qu\'une cle API',
             'Vos depenses sont assez modestes pour que ces 5,5 % pesent peu face au temps gagne',
             'Vous achetez deja des outils de securite Palo Alto Networks et voulez gouverner la passerelle dans Prisma AIRS',
           ],
           quick: [
-            'Gratuit et auto-heberge → **LiteLLM** (coeur open source sous licence Apache, environ 57,5k etoiles)',
-            'Zero infrastructure, des modeles aujourd\'hui → **OpenRouter** (plus de 380 modeles, frais d\'environ 5,5 %)',
+            'Gratuit et auto-heberge → **LiteLLM** (coeur open source sous licence MIT, environ 65k etoiles)',
+            'Zero infrastructure, des modeles aujourd\'hui → **OpenRouter** (plus de 700 modeles, frais d\'environ 5,5 %)',
             'Gouvernance securite d\'entreprise → **Portkey / Prisma AIRS** (49 $/mois Production, Enterprise sur devis)',
             'Un fournisseur, faible volume → **aucune passerelle** : appelez directement le SDK',
           ],
@@ -1813,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Critere: 'Ideal pour', LiteLLM: 'Equipes auto-hebergeant, controle total, sans frais', OpenRouter: 'Travail multi-modeles rapide sans infrastructure', 'Portkey (Prisma AIRS)': 'Entreprises achetant deja de la securite Palo Alto' },
           { Critere: 'Tarif', LiteLLM: 'Gratuit (OSS) ; Enterprise annuel sur devis', OpenRouter: 'Sans abonnement ; environ 5,5 % Stripe, 5 % crypto', 'Portkey (Prisma AIRS)': 'Gratuit 10k logs/mois ; 49 $/mois Production ; Enterprise sur devis' },
           { Critere: 'Auto-hebergement', LiteLLM: 'Oui — conception de base, plus un proxy gere en option', OpenRouter: 'Non — acces API heberge uniquement', 'Portkey (Prisma AIRS)': 'Deploiement cloud prive en Enterprise' },
-          { Critere: 'Fournisseurs / modeles', LiteLLM: 'Plus de 100 API de fournisseurs', OpenRouter: 'Plus de 500 modeles listes', 'Portkey (Prisma AIRS)': 'Le depot annoncait plus de 1 600 LLM' },
+          { Critere: 'Fournisseurs / modeles', LiteLLM: 'Plus de 100 API de fournisseurs', OpenRouter: 'Plus de 700 modeles listes', 'Portkey (Prisma AIRS)': 'Le depot annoncait plus de 1 600 LLM' },
           { Critere: 'Failover', LiteLLM: 'Oui — chaines configurables dans l\'offre OSS', OpenRouter: 'Oui — automatique, au niveau plateforme', 'Portkey (Prisma AIRS)': 'Oui — fallbacks et repartition sur toutes les offres' },
           { Critere: 'Suivi des couts', LiteLLM: 'Oui — depenses et budgets dans l\'offre OSS', OpenRouter: 'Oui — tableau de bord du credit par requete', 'Portkey (Prisma AIRS)': 'Oui — attribution des couts, budgets par cle virtuelle' },
           { Critere: 'Limitation de debit', LiteLLM: 'Oui — offre OSS', OpenRouter: 'Globale, au niveau du compte (non configurable)', 'Portkey (Prisma AIRS)': 'Controle granulaire en Enterprise' },
@@ -1822,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Les tarifs releves avant mai 2026 ne decrivent plus Portkey. Faites confirmer les conditions actuelles de Prisma AIRS par Palo Alto Networks avant de citer un chiffre issu d\'un article ou d\'une capture anciens.',
+            text: 'Les tarifs releves avant mai 2026 ne decrivent plus Portkey. Faites confirmer les conditions actuelles de Prisma AIRS par Palo Alto Networks avant de citer un chiffre issu d\'un article ou d\'une capture anciens. Au 11 décembre 2026, portkey.ai/pricing redirige vers une page de Palo Alto Networks sans tarifs ; les prix Portkey indiqués ici datent du 27 août 2026.',
           },
         ],
       },
@@ -1840,8 +1843,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — meilleure passerelle globale',
-            tagline: 'Gratuite, auto-hebergee, environ 57,5k etoiles GitHub : ce qui ressemble le plus a un standard',
-            verdict: 'Le proxy central de LiteLLM est gratuit et open source, et route plus de 100 API de fournisseurs via un point de terminaison compatible OpenAI. C\'est la seule option ici sans majoration en pourcentage sur les depenses de modeles, ce qui en fait la moins chere en valeur absolue des que le volume compte. Ses quelque 57,5k etoiles et 11,0k forks (aout 2026) constituent le signal de maintenance publique le plus fort des trois outils, ce qui compte quand vous pariez une couche de routage en production sur un projet encore maintenu dans deux ans. Le cout que vous payez est operationnel : vous exploitez, surveillez et mettez a jour un service.',
+            tagline: 'Gratuite, auto-hebergee, environ 65k etoiles GitHub : ce qui ressemble le plus a un standard',
+            verdict: 'Le proxy central de LiteLLM est gratuit et open source, et route plus de 100 API de fournisseurs via un point de terminaison compatible OpenAI. C\'est la seule option ici sans majoration en pourcentage sur les depenses de modeles, ce qui en fait la moins chere en valeur absolue des que le volume compte. Ses quelque 65k etoiles et 14k forks (11 décembre 2026) constituent le signal de maintenance publique le plus fort des trois outils, ce qui compte quand vous pariez une couche de routage en production sur un projet encore maintenu dans deux ans. Le cout que vous payez est operationnel : vous exploitez, surveillez et mettez a jour un service.',
             pros: [
               'Aucun frais par requete ni pourcentage — gratuit quel que soit le volume',
               'Chaines de failover, budgets et limites de debit tous dans l\'offre OSS gratuite',
@@ -1881,19 +1884,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — meilleure passerelle sans configuration',
-            tagline: 'Plus de 500 modeles avec une cle API, aucun serveur a exploiter',
-            verdict: 'OpenRouter est le chemin le plus rapide entre rien et une application multi-modeles fonctionnelle : inscrivez-vous, prenez une cle API et appelez le jour meme plus de 380 modeles listes. Il n\'y a pas d\'abonnement : la commission porte sur l\'alimentation du compte, soit environ 5,5 % sur les achats de credit via Stripe (minimum 0,80 $) ou 5 % en crypto. Ses frais BYOK de 5 % ne s\'appliquent qu\'au-dela de 25 000 $ de depenses mensuelles routees en BYOK (paiement a l\'usage) ou 200 000 $ (offre entreprise) : un usage leger ne paie donc rien de plus. Le failover est automatique mais au niveau plateforme : si un fournisseur echoue, OpenRouter peut router vers un modele equivalent sans que vous configuriez la chaine. OpenRouter aurait lui aussi change de proprietaire en 2026 : Stripe a annonce en aout le rachat, dans une operation evaluee a plus de 7 milliards de dollars, information que ni l\'une ni l\'autre entreprise n\'a confirmee officiellement. Aucun changement de tarif ni d\'API n\'a ete annonce a ce jour, mais la meme prudence de reverification qui s\'applique a Portkey ci-dessous s\'applique desormais ici aussi.',
+            tagline: 'Plus de 700 modeles avec une cle API, aucun serveur a exploiter',
+            verdict: 'OpenRouter est le chemin le plus rapide entre rien et une application multi-modeles fonctionnelle : inscrivez-vous, prenez une cle API et appelez le jour meme plus de 700 modeles listes. Il n\'y a pas d\'abonnement : la commission porte sur l\'alimentation du compte, soit environ 5,5 % sur les achats de credit via Stripe (minimum 0,80 $) ou 5 % en crypto. Ses frais BYOK de 5 % ne s\'appliquent qu\'au-dela de 25 000 $ de depenses mensuelles routees en BYOK (paiement a l\'usage) ou un quota sur mesure (offre entreprise) : un usage leger ne paie donc rien de plus. Le failover est automatique mais au niveau plateforme : si un fournisseur echoue, OpenRouter peut router vers un modele equivalent sans que vous configuriez la chaine. OpenRouter a lui aussi changé de propriétaire en 2026 : Stripe a annoncé le rachat en août, finalisé le 10 novembre selon la presse. Vérifiez les conditions actuelles auprès d\'OpenRouter, car le nouveau propriétaire peut les modifier.',
             pros: [
               'Aucune infrastructure : une cle API constitue toute la mise en place',
-              'Plus de 500 modeles listes, bien plus que ce que vous integreriez a la main',
+              'Plus de 700 modeles listes, bien plus que ce que vous integreriez a la main',
               'Sans abonnement ; un usage BYOK leger reste dans le quota gratuit',
               'Failover automatique entre fournisseurs, sans configuration',
             ],
             cons: [
               'La commission d\'environ 5,5 % s\'accumule et devient couteuse a volume eleve',
               'La limitation de debit est globale, au niveau du compte, et non configurable',
-              'Moins de controle sur le fournisseur qui traite une requete echouee : un probleme sous des regles strictes de residence des donnees',
-              'Plus independant : Stripe aurait annonce le rachat d\'OpenRouter en 2026, les tarifs et la feuille de route pouvant evoluer avec l\'integration',
+              'Le routage se configure par requête ou par compte dans un service hébergé, pas sur votre propre infrastructure',
+              'Plus independant : Stripe a racheté OpenRouter en 2026, les tarifs et la feuille de route peuvent évoluer',
             ],
             affiliateLinks: [
               {
@@ -1963,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: 'Les frais portent sur le credit achete, pas sur chaque requete — et les frais BYOK distincts de 5 % ne commencent qu\'au-dela de 25 000 $/mois de depenses routees en BYOK (paiement a l\'usage) ou 200 000 $/mois (entreprise). En dessous de ce quota, le BYOK ne coute rien de plus.',
+            text: 'Les frais portent sur le credit achete, pas sur chaque requete — et les frais BYOK distincts de 5 % ne commencent qu\'au-dela de 25 000 $/mois de depenses routees en BYOK (paiement a l\'usage) ou un quota sur mesure (offre entreprise). En dessous de ce quota, le BYOK ne coute rien de plus. OpenRouter propose aussi une offre Business avec 8 % de frais sur les achats de crédit ; le tableau utilise les 5,5 % de l\'offre Standard.',
           },
         ],
         note: 'Utilisez LiteLLM si vos depenses mensuelles en modeles sont assez elevees pour qu\'une majoration de 5 % pese en valeur absolue. Utilisez OpenRouter si cette commission coute moins que les heures d\'ingenierie necessaires a l\'exploitation d\'un proxy. Pour la meme arithmetique appliquee au materiel, voyez le [calculateur de couts pour LLM locaux](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -1983,20 +1986,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: 'Comment chaque passerelle gere-t-elle le failover ?',
-        content: '**Les trois prennent en charge un failover automatique en cas de panne d\'un fournisseur ; la difference est de savoir qui ecrit la politique de failover.** LiteLLM et Portkey vous laissent definir des chaines de failover et des regles de repartition dans une configuration que vous controlez. OpenRouter le traite au niveau de la plateforme : si un fournisseur echoue, il peut router automatiquement vers un modele equivalent, avec un controle moins fin sur lequel.',
+        content: '**Les trois gèrent le basculement automatique quand un fournisseur tombe ; la différence est l\'endroit où se trouve la règle.** LiteLLM la garde dans la configuration de vos serveurs, Portkey dans sa plateforme. OpenRouter route automatiquement par défaut, et ses réglages permettent de fixer l\'ordre des fournisseurs, de les restreindre ou de désactiver le basculement.',
         items: [
           '**LiteLLM** — chaines de failover definies dans votre propre configuration ; le plus grand controle sur le modele de secours qui traite une requete echouee',
           '**Portkey / Prisma AIRS** — fallbacks automatiques et repartition de charge disponibles sur toutes les offres, configures dans la plateforme',
-          '**OpenRouter** — failover automatique entre fournisseurs au niveau plateforme ; aucune chaine a configurer et aucune garantie sur le fournisseur qui prend le relais',
+          '**OpenRouter** — basculement automatique par défaut ; ordre et fournisseurs autorisés configurables, basculement désactivable',
         ],
-        note: 'Pour les equipes soumises a une exigence stricte sur le modele de secours qui sert une requete echouee — rester dans une frontiere de residence des donnees de l\'UE, par exemple — la configuration auto-hebergee de LiteLLM est la seule des trois qui vous laisse ecrire cette politique.',
+        note: 'En cas d\'exigence stricte de résidence des données, vérifiez chaque option par écrit : LiteLLM tourne sur vos serveurs, et OpenRouter documente un point d\'accès dans l\'UE (eu.openrouter.ai) et des restrictions de fournisseurs. Voir le [routage des fournisseurs OpenRouter](https://openrouter.ai/docs/guides/routing/provider-selection).',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Qui devrait utiliser quelle passerelle ?',
         content: '**Les developpeurs disposant d\'infrastructure devraient choisir LiteLLM par defaut ; les equipes voulant un acces multi-modeles sans exploitation, OpenRouter ; les entreprises deja dans un socle Palo Alto, Prisma AIRS.** Au-dela de ce partage, la taille de l\'equipe, les exigences de conformite et la tolerance a la charge operationnelle decident du reste.',
         items: [
-          '**Developpeurs seuls et petites startups prototypant sur plusieurs modeles** → OpenRouter. Une cle API, plus de 380 modeles, aucun serveur a surveiller. A eviter si vous etes tres sensible au cout a volume eleve : la commission s\'accumule.',
+          '**Developpeurs seuls et petites startups prototypant sur plusieurs modeles** → OpenRouter. Une cle API, plus de 700 modeles, aucun serveur a surveiller. A eviter si vous etes tres sensible au cout a volume eleve : la commission s\'accumule.',
           '**Equipes plateforme avec des applications multi-modeles en production** → LiteLLM auto-heberge. Gratuit, standard de la communaute, et vous gardez le controle du routage et de la residence des donnees. A eviter sans capacite d\'exploiter un service.',
           '**Entreprises achetant deja des produits Palo Alto Networks** → Portkey dans Prisma AIRS. Il est desormais livre comme couche de gouvernance et de securite : l\'argumentaire n\'est plus celui d\'il y a un an.',
           '**Secteurs regules exigeant un deploiement isole du reseau** → LiteLLM Enterprise le prend en charge explicitement ; faites confirmer les options actuelles de deploiement de Prisma AIRS directement par Palo Alto Networks, les integrations post-acquisition modifiant l\'offre a court terme. Voyez aussi [la conformite en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms).',
@@ -2006,11 +2009,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Les passerelles LLM dans l\'UE, au Japon et en Chine',
-        content: 'L\'endroit ou tourne la passerelle determine ou vont vos prompts. Cela fait du choix de passerelle une decision de conformite sur trois grands marches, et pas seulement une question de cout.',
+        content: 'L\'endroit ou tourne la passerelle determine ou vont vos prompts. Cela fait du choix de passerelle une decision de conformite sur trois grands marches, et pas seulement une question de cout. Il s\'agit d\'informations générales, pas d\'un conseil juridique.',
         subsections: [
           {
             title: 'Union europeenne',
-            content: 'Une passerelle hebergee route le contenu des prompts vers le fournisseur qu\'elle selectionne ; si celui-ci se trouve hors de l\'EEE, cela peut constituer un transfert hors UE au sens des articles 44 a 49 du RGPD. Une instance LiteLLM auto-hebergee vous permet de fixer la chaine de failover uniquement sur des points de terminaison en region UE et de journaliser precisement ce qui a quitte le perimetre, ce qui rend aussi defendable en audit la minimisation des donnees de l\'article 5. La CNIL attend que cette politique de routage soit documentee et techniquement imposee, et non deleguee a la substitution automatique de modeles par un fournisseur ; sa recommandation d\'une IA locale pour les donnees professionnelles sensibles (financieres, medicales, juridiques) va dans le meme sens.',
+            content: 'Une passerelle hebergee route le contenu des prompts vers le fournisseur qu\'elle selectionne ; si celui-ci se trouve hors de l\'EEE, cela peut constituer un transfert hors UE au sens des articles 44 a 49 du RGPD. Une instance LiteLLM auto-hebergee vous permet de fixer la chaine de failover uniquement sur des points de terminaison en region UE et de journaliser precisement ce qui a quitte le perimetre, ce qui rend aussi defendable en audit la minimisation des donnees de l\'article 5. Documenter et imposer techniquement cette règle de routage facilite sa justification en cas de contrôle ; faites vérifier par un conseil les attentes de la CNIL pour votre cas.',
           },
           {
             title: 'Japon',
@@ -2018,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Chine',
-            content: 'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est le routage du contenu des prompts vers des fournisseurs de modeles etrangers, pas la passerelle elle-meme. Les deploiements servant des utilisateurs de Chine continentale font generalement tourner la passerelle sur une infrastructure nationale et ne routent que vers des modeles domestiques conformes comme Qwen2.5 ou Baichuan. Le proxy auto-heberge de LiteLLM est ici l\'option viable ; le routage automatique d\'OpenRouter vers le fournisseur disponible est exactement le comportement que les regles de la CAC n\'autorisent pas.',
+            content: 'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est le routage du contenu des prompts vers des fournisseurs de modeles etrangers, pas la passerelle elle-meme. Les deploiements servant des utilisateurs de Chine continentale font generalement tourner la passerelle sur une infrastructure nationale et ne routent que vers des modeles domestiques conformes comme Qwen2.5 ou Baichuan. Un proxy auto-hébergé comme LiteLLM permet plus facilement de limiter le routage aux fournisseurs nationaux autorisés ; faites valider votre configuration par un juriste qui connaît les règles de la CAC.',
           },
         ],
         note: 'Utilisez une passerelle auto-hebergee sur tout marche ou vous devez pouvoir declarer par ecrit quel fournisseur a traite une requete donnee. Une passerelle hebergee suffit la ou aucune restriction de transfert hors frontieres ne s\'applique a vos donnees.',
@@ -2045,7 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Lire les etoiles GitHub comme un comparatif de fonctionnalites',
-            whyItMatters: 'Les quelque 57,5k etoiles de LiteLLM traduisent la confiance de la communaute et la probabilite que le projet soit encore maintenu dans deux ans, pas qu\'il ait plus de fonctionnalites que Portkey ou OpenRouter. Fiez-vous au tableau comparatif, pas au signal d\'adoption.',
+            whyItMatters: 'Les quelque 65k etoiles de LiteLLM traduisent la confiance de la communaute et la probabilite que le projet soit encore maintenu dans deux ans, pas qu\'il ait plus de fonctionnalites que Portkey ou OpenRouter. Fiez-vous au tableau comparatif, pas au signal d\'adoption.',
           },
         ],
       },
@@ -2066,10 +2069,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'Qu\'est-ce qu\'une passerelle API LLM ?', a: 'C\'est une couche de routage qui donne a votre application une API unique et coherente pour appeler plusieurs fournisseurs de LLM, en ajoutant generalement failover, suivi des couts et limitation de debit par-dessus les API d\'origine. Vous appelez la passerelle ; elle gere le format propre a chaque fournisseur et l\'authentification. Le benefice n\'apparait qu\'a partir de deux fournisseurs en production.' },
             { q: 'LiteLLM est-il vraiment gratuit ?', a: 'Le coeur open source est gratuit et auto-heberge, sans cout de licence, d\'apres la page tarifaire de LiteLLM en aout 2026. Il n\'y a aucune majoration par requete, quel que soit le volume. L\'offre Enterprise — SSO, SCIM, support dedie, deploiement isole du reseau — est tarifee annuellement sur devis selon votre volume de requetes et inclut un essai de 30 jours.' },
-            { q: 'OpenRouter facture-t-il a la requete ?', a: 'Pas directement. La commission d\'OpenRouter porte sur l\'alimentation du compte : environ 5,5 % sur les achats de credit via Stripe avec un minimum de 0,80 $, ou 5 % en crypto. Des frais BYOK distincts de 5 % ne s\'appliquent qu\'au-dela de 25 000 $ de depenses mensuelles routees en BYOK en paiement a l\'usage, ou 200 000 $ sur l\'offre entreprise.' },
+            { q: 'OpenRouter facture-t-il a la requete ?', a: 'Pas directement. La commission d\'OpenRouter porte sur l\'alimentation du compte : environ 5,5 % sur les achats de credit via Stripe avec un minimum de 0,80 $, ou 5 % en crypto. Des frais BYOK distincts de 5 % ne s\'appliquent qu\'au-dela de 25 000 $ de depenses mensuelles routees en BYOK en paiement a l\'usage, ou un quota sur mesure sur l\'offre entreprise.' },
             { q: 'Portkey est-il encore une entreprise independante ?', a: 'Non. Palo Alto Networks a finalise l\'acquisition de Portkey le 29 mai 2026 et l\'integre comme passerelle IA centrale de sa plateforme de securite Prisma AIRS, selon le communique de Palo Alto Networks. Considerez toute information tarifaire ou de feuille de route anterieure a mai 2026 comme potentiellement perimee.' },
-            { q: 'OpenRouter est-il encore une entreprise independante ?', a: 'Non. Stripe aurait annonce en aout 2026 le rachat d\'OpenRouter, dans une operation evaluee a plus de 7 milliards de dollars. Aucun changement de tarifs, de commissions ou de produit n\'a ete annonce a ce jour, mais — comme pour Portkey ci-dessus — considerez la feuille de route et les conditions d\'OpenRouter comme susceptibles d\'evoluer avec l\'integration, et faites confirmer les tarifs actuels directement aupres d\'OpenRouter avant de budgeter sur cette base.' },
-            { q: 'Quelle passerelle prend en charge le plus de fournisseurs ?', a: 'OpenRouter liste plus de 380 modeles sur son propre site en aout 2026. La documentation de LiteLLM decrit plus de 100 integrations de fournisseurs, ce qui est une unite differente puisqu\'un fournisseur expose plusieurs modeles. Le depot de Portkey annoncait plus de 1 600 LLM, chiffre qu\'il convient de reverifier apres l\'acquisition.' },
+            { q: 'OpenRouter est-il encore une entreprise independante ?', a: 'Non. Stripe a annoncé le rachat d\'OpenRouter le 19 août 2026, finalisé le 10 novembre 2026 selon la presse. Vérifiez les conditions actuelles auprès d\'OpenRouter, car le nouveau propriétaire peut les modifier.' },
+            { q: 'Quelle passerelle prend en charge le plus de fournisseurs ?', a: 'Au 11 décembre 2026, la page tarifs d\'OpenRouter indique plus de 700 modèles. La documentation de LiteLLM decrit plus de 100 integrations de fournisseurs, ce qui est une unite differente puisqu\'un fournisseur expose plusieurs modeles. Le depot de Portkey annoncait plus de 1 600 LLM, chiffre qu\'il convient de reverifier apres l\'acquisition.' },
             { q: 'Puis-je auto-heberger Portkey ?', a: 'Portkey/Prisma AIRS proposait un deploiement en cloud prive sur l\'offre Enterprise d\'apres les pages tarifaires anterieures a l\'acquisition. Faites confirmer les conditions actuelles d\'auto-hebergement directement par Palo Alto Networks : les integrations post-acquisition modifient souvent les options de deploiement la premiere annee.' },
             { q: 'L\'un de ces trois a-t-il un programme d\'affiliation ?', a: 'Aucun programme d\'affiliation ou de parrainage public et verifiable n\'a ete trouve pour LiteLLM, Portkey ou OpenRouter en aout 2026. Tous les liens produit de cette page sont de simples liens declares qui ne rapportent rien a PromptQuorum. Si cela change, la page sera mise a jour avec une mention conforme aux conditions reelles du programme.' },
             { q: 'Comment choisir entre auto-hebergement et passerelle hebergee ?', a: 'Comparez 5,5 % de vos depenses mensuelles en modeles au cout d\'exploitation d\'un petit service permanent. En dessous de ce point de bascule, OpenRouter revient moins cher une fois votre temps compte ; au-dessus, LiteLLM auto-heberge gagne en valeur absolue. Ajoutez un second test de conformite : si vous devez pouvoir declarer quel fournisseur a traite une requete, auto-hebergez quelle que soit l\'arithmetique.' },
@@ -2098,6 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks finalise l\'acquisition de Portkey', description: 'Date de finalisation de l\'acquisition et plan d\'integration a Prisma AIRS.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway sur GitHub', description: 'Depot open source de la passerelle et chiffres annonces de fournisseurs.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Couverture du rachat d\'OpenRouter par Stripe, montant de l\'operation et justification annoncee.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Article sur la finalisation du rachat le 10 novembre 2026.' },
         ],
       },
       relatedReading: {
@@ -2116,9 +2120,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey : meilleure passerelle LLM 2026',
-      description: 'Comparatif de LiteLLM, OpenRouter et Portkey/Prisma AIRS comme passerelles API LLM : tarifs reels, options d\'auto-hebergement, controle du failover et les rachats — Palo Alto Networks acquiert Portkey, Stripe aurait annonce le rachat d\'OpenRouter — qui ont change la categorie des deux fournisseurs heberges. Verifie en aout 2026.',
+      description: 'Comparatif de LiteLLM, OpenRouter et Portkey/Prisma AIRS comme passerelles API LLM : tarifs reels, options d\'auto-hebergement, controle du failover et les rachats — Palo Alto Networks acquiert Portkey, Stripe rachète OpenRouter — qui ont change la categorie des deux fournisseurs heberges.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/fr/local-llms/best-llm-api-gateway',
       inLanguage: 'fr',
       proficiencyLevel: 'Advanced',
@@ -2162,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouter facture-t-il a la requete ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Pas directement. La commission d\'OpenRouter porte sur l\'alimentation du compte : environ 5,5 % sur les achats de credit via Stripe avec un minimum de 0,80 $, ou 5 % en crypto. Des frais BYOK distincts de 5 % ne s\'appliquent qu\'au-dela de 25 000 $ de depenses mensuelles routees en BYOK en paiement a l\'usage, ou 200 000 $ sur l\'offre entreprise.',
+              'text': 'Pas directement. La commission d\'OpenRouter porte sur l\'alimentation du compte : environ 5,5 % sur les achats de credit via Stripe avec un minimum de 0,80 $, ou 5 % en crypto. Des frais BYOK distincts de 5 % ne s\'appliquent qu\'au-dela de 25 000 $ de depenses mensuelles routees en BYOK en paiement a l\'usage, ou un quota sur mesure sur l\'offre entreprise.',
             },
           },
           {
@@ -2178,7 +2182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouter est-il encore une entreprise independante ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Non. Stripe aurait annonce en aout 2026 le rachat d\'OpenRouter, dans une operation evaluee a plus de 7 milliards de dollars. Aucun changement de tarifs, de commissions ou de produit n\'a ete annonce a ce jour, mais — comme pour Portkey ci-dessus — considerez la feuille de route et les conditions d\'OpenRouter comme susceptibles d\'evoluer avec l\'integration, et faites confirmer les tarifs actuels directement aupres d\'OpenRouter avant de budgeter sur cette base.',
+              'text': 'Non. Stripe a annoncé le rachat d\'OpenRouter le 19 août 2026, finalisé le 10 novembre 2026 selon la presse. Vérifiez les conditions actuelles auprès d\'OpenRouter, car le nouveau propriétaire peut les modifier.',
             },
           },
           {
@@ -2186,7 +2190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quelle passerelle prend en charge le plus de fournisseurs ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'OpenRouter liste plus de 380 modeles sur son propre site en aout 2026. La documentation de LiteLLM decrit plus de 100 integrations de fournisseurs, ce qui est une unite differente puisqu\'un fournisseur expose plusieurs modeles. Le depot de Portkey annoncait plus de 1 600 LLM, chiffre qu\'il convient de reverifier apres l\'acquisition.',
+              'text': 'Au 11 décembre 2026, la page tarifs d\'OpenRouter indique plus de 700 modèles. La documentation de LiteLLM decrit plus de 100 integrations de fournisseurs, ce qui est une unite differente puisqu\'un fournisseur expose plusieurs modeles. Le depot de Portkey annoncait plus de 1 600 LLM, chiffre qu\'il convient de reverifier apres l\'acquisition.',
             },
           },
           {
@@ -2218,12 +2222,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Meilleures passerelles API LLM (aout 2026)',
+      name: 'Meilleures passerelles API LLM (2026)',
       inLanguage: 'fr',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: 'Meilleur choix global — proxy open source gratuit et auto-heberge, plus de 100 API de fournisseurs, aucune majoration par requete' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Meilleure passerelle sans configuration — plus de 380 modeles avec une cle API, commission d\'environ 5,5 % sur le credit ; rachat par Stripe annonce en aout 2026, non confirme officiellement' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Meilleure passerelle sans configuration — plus de 700 modeles avec une cle API, commission d\'environ 5,5 % sur le credit ; propriété de Stripe depuis novembre 2026' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'Achat securite d\'entreprise — offre Production a 49 $/mois, desormais integree a Prisma AIRS de Palo Alto Networks' },
       ],
     },
@@ -2231,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   pt: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey: melhor gateway LLM 2026',
@@ -2241,7 +2245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desenvolvedores que criam aplicações LLM multimodelo',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11 min de leitura',
     primaryTerm: 'gateway de API LLM',
     targetKeywords: [
@@ -2251,18 +2255,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'proxy LLM auto-hospedado',
       'taxas OpenRouter',
     ],
-    leadAnswerBlock: '**O LiteLLM é o melhor gateway de API LLM para a maioria dos desenvolvedores em 2026: o proxy open source é gratuito, auto-hospedado e roteia mais de 100 APIs de provedores por uma única interface compatível com OpenAI, sem acréscimo por requisição. O OpenRouter é a melhor escolha se você quer mais de 380 modelos hoje sem nenhuma infraestrutura — em troca, cobra cerca de 5,5% sobre compras de saldo via Stripe. O Portkey não é mais um gateway independente: a Palo Alto Networks concluiu a aquisição em 29 de maio de 2026 e está integrando-o à plataforma de segurança Prisma AIRS. O próprio OpenRouter também deixou de ser independente: segundo veículos de imprensa, a Stripe anunciou em agosto de 2026 a aquisição, em uma operação avaliada em mais de US$ 7 bilhões, ainda não confirmada oficialmente por nenhuma das duas empresas.**',
+    leadAnswerBlock: '**O LiteLLM é o melhor gateway de API LLM para a maioria dos desenvolvedores em 2026: o proxy open source é gratuito, auto-hospedado e roteia mais de 100 APIs de provedores por uma única interface compatível com OpenAI, sem acréscimo por requisição. O OpenRouter é a melhor escolha se você quer mais de 700 modelos hoje sem nenhuma infraestrutura — em troca, cobra cerca de 5,5% sobre compras de saldo via Stripe. O Portkey não é mais um gateway independente: a Palo Alto Networks concluiu a aquisição em 29 de maio de 2026 e está integrando-o à plataforma de segurança Prisma AIRS. O próprio OpenRouter também deixou de ser independente: a Stripe anunciou a aquisição em 19 de agosto de 2026 e, segundo a imprensa, ela foi concluída em 10 de novembro de 2026.**',
     quickAnswerTop: {
       question: 'Qual é o melhor gateway de API LLM em 2026?',
-      answer: '**O LiteLLM vence para times que conseguem operar um serviço; o OpenRouter para os que não conseguem.** O núcleo open source do LiteLLM não custa nada independentemente do volume e mantém a lógica de roteamento e a residência dos dados sob seu controle. O OpenRouter elimina todo o trabalho de infraestrutura e cobra ~5,5% sobre compras de saldo via Stripe (5% em cripto), mais uma taxa BYOK de 5% acima da franquia gratuita — e estaria sendo adquirido pela própria Stripe, segundo veículos de imprensa, em uma operação avaliada em mais de US$ 7 bilhões (anunciada em agosto de 2026). O Portkey só existe hoje como o gateway de IA dentro do Prisma AIRS da Palo Alto Networks — avalie-o como uma compra de segurança corporativa, não como uma ferramenta leve.',
+      answer: '**O LiteLLM vence para times que conseguem operar um serviço; o OpenRouter para os que não conseguem.** O núcleo open source do LiteLLM não custa nada independentemente do volume e mantém a lógica de roteamento e a residência dos dados sob seu controle. O OpenRouter elimina todo o trabalho de infraestrutura e cobra ~5,5% sobre compras de saldo via Stripe (5% em cripto), mais uma taxa BYOK de 5% acima da franquia gratuita — e agora pertence à própria Stripe (conclusão noticiada em 10 de novembro de 2026). O Portkey só existe hoje como o gateway de IA dentro do Prisma AIRS da Palo Alto Networks — avalie-o como uma compra de segurança corporativa, não como uma ferramenta leve.',
       bullets: [
-        '**Melhor no geral:** LiteLLM — gratuito, auto-hospedado, ~53,8 mil estrelas no GitHub, mais de 100 APIs de provedores',
-        '**Melhor sem configuração:** OpenRouter — mais de 380 modelos com uma única API key, taxa de ~5,5% sobre o saldo, aquisição pela Stripe anunciada (não confirmada)',
+        '**Melhor no geral:** LiteLLM — gratuito, auto-hospedado, ~65 mil estrelas no GitHub, mais de 100 APIs de provedores',
+        '**Melhor sem configuração:** OpenRouter — mais de 700 modelos com uma única API key, taxa de ~5,5% sobre o saldo, agora pertence à Stripe',
         '**Compra de segurança corporativa:** Portkey / Prisma AIRS — US$ 49/mês no plano Production, agora da Palo Alto',
         '**Ponto de virada:** auto-hospedar vence assim que 5,5% do seu gasto mensal com modelos superar a conta de hospedagem do proxy',
         '⚠️ Nenhum dos três tem programa público de afiliados — todos os links aqui são links de produto',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: 'Resumo', anchor: 'tldr' },
@@ -2288,11 +2292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**O proxy open source do LiteLLM é gratuito em qualquer volume** — mais de 100 APIs de provedores atrás de um único endpoint compatível com OpenAI, com controle de gastos, orçamentos e rate limiting já no plano gratuito.',
-          'O OpenRouter não cobra assinatura, mas fica com ~5,5% sobre compras de saldo via Stripe (mínimo US$ 0,80), 5% em cripto, mais taxa BYOK de 5% acima de US$ 25.000/mês (pagamento por uso) ou US$ 200.000/mês (corporativo).',
-          'Segundo veículos de imprensa, a Stripe anunciou em agosto de 2026 a aquisição do OpenRouter, em uma operação avaliada em mais de US$ 7 bilhões — nenhuma mudança de preço ou de produto foi anunciada até agora, mas trate o fornecedor como trataria qualquer empresa recém-adquirida.',
+          'O OpenRouter não cobra assinatura, mas fica com ~5,5% sobre compras de saldo via Stripe (mínimo US$ 0,80), 5% em cripto, mais taxa BYOK de 5% acima de US$ 25.000/mês (pagamento por uso) ou uma franquia personalizada (plano corporativo).',
+          'A Stripe anunciou a aquisição do OpenRouter em 19 de agosto de 2026 e, segundo a imprensa, ela foi concluída em 10 de novembro de 2026. Trate o fornecedor como trataria qualquer empresa recém-adquirida.',
           'O Portkey foi adquirido pela Palo Alto Networks (concluída em 29 de maio de 2026) e está sendo integrado ao Prisma AIRS — trate-o agora como compra de segurança corporativa.',
-          'O repositório do LiteLLM no GitHub tem ~53,8 mil estrelas e ~9,8 mil forks em agosto de 2026 — o sinal público de adoção mais claro entre os três.',
-          'O OpenRouter lista mais de 380 modelos e é o caminho mais rápido entre o cadastro e uma chamada multimodelo funcionando.',
+          'O repositório do LiteLLM no GitHub tem ~65 mil estrelas e ~14 mil forks em 11 de dezembro de 2026 — o sinal público de adoção mais claro entre os três.',
+          'O OpenRouter lista mais de 700 modelos e é o caminho mais rápido entre o cadastro e uma chamada multimodelo funcionando.',
           'O ponto de virada honesto: auto-hospedar fica mais barato assim que 5,5% do seu gasto mensal com modelos superar o custo de operar o proxy.',
           '**Dispense o gateway por completo** se você chama um único provedor com volume baixo e previsível e não planeja adicionar um segundo.',
         ],
@@ -2306,18 +2310,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Você já opera serviços e consegue manter um proxy — o LiteLLM não acrescenta nenhum percentual, em nenhum volume',
             'Seu gasto mensal com modelos é alto o bastante para que 5% seja dinheiro de verdade (acima de cerca de US$ 500/mês isso supera a maioria das contas de hospedagem pequenas)',
-            'Você precisa controlar exatamente qual provedor atende uma requisição que falhou — por exemplo, para permanecer dentro de um limite de residência de dados da UE',
+            'Você quer que as regras de roteamento e os logs fiquem na sua própria infraestrutura — por exemplo, para documentar um limite de residência de dados na UE',
             'Você precisa de implantação isolada de rede (o LiteLLM Enterprise suporta isso explicitamente)',
           ],
           cloudIf: [
             'Você não tem capacidade de DevOps e não quer assumir um serviço em operação',
-            'Você quer estar chamando mais de 380 modelos dentro de uma hora — o OpenRouter só exige uma API key',
+            'Você quer estar chamando mais de 700 modelos dentro de uma hora — o OpenRouter só exige uma API key',
             'Seu gasto é modesto o bastante para que ~5,5% seja irrelevante diante do tempo economizado',
             'Você já compra ferramentas de segurança da Palo Alto Networks e quer governar o gateway dentro do Prisma AIRS',
           ],
           quick: [
-            'Gratuito e auto-hospedado → **LiteLLM** (núcleo OSS sob licença Apache, ~53,8 mil estrelas)',
-            'Zero infraestrutura, modelos hoje → **OpenRouter** (mais de 380 modelos, taxa de ~5,5% sobre o saldo)',
+            'Gratuito e auto-hospedado → **LiteLLM** (núcleo OSS sob licença MIT, ~65 mil estrelas)',
+            'Zero infraestrutura, modelos hoje → **OpenRouter** (mais de 700 modelos, taxa de ~5,5% sobre o saldo)',
             'Governança de segurança corporativa → **Portkey / Prisma AIRS** (US$ 49/mês Production, Enterprise sob consulta)',
             'Um provedor, volume baixo → **nenhum gateway** — chame o SDK diretamente',
           ],
@@ -2365,7 +2369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Critério: 'Melhor para', LiteLLM: 'Times que auto-hospedam, controle total, sem taxas', OpenRouter: 'Trabalho multimodelo rápido sem infraestrutura', 'Portkey (Prisma AIRS)': 'Empresas que já compram segurança da Palo Alto' },
           { Critério: 'Preço', LiteLLM: 'Gratuito (OSS); Enterprise anual sob consulta', OpenRouter: 'Sem assinatura; ~5,5% via Stripe, 5% em cripto', 'Portkey (Prisma AIRS)': 'Grátis 10 mil logs/mês; US$ 49/mês Production; Enterprise sob consulta' },
           { Critério: 'Auto-hospedagem', LiteLLM: 'Sim — é o desenho base, mais um proxy gerenciado opcional', OpenRouter: 'Não — apenas acesso por API hospedada', 'Portkey (Prisma AIRS)': 'Implantação em nuvem privada no Enterprise' },
-          { Critério: 'Provedores / modelos', LiteLLM: 'Mais de 100 APIs de provedores', OpenRouter: 'Mais de 380 modelos listados', 'Portkey (Prisma AIRS)': 'O repositório já anunciou mais de 1.600 LLMs' },
+          { Critério: 'Provedores / modelos', LiteLLM: 'Mais de 100 APIs de provedores', OpenRouter: 'Mais de 700 modelos listados', 'Portkey (Prisma AIRS)': 'O repositório já anunciou mais de 1.600 LLMs' },
           { Critério: 'Failover', LiteLLM: 'Sim — cadeias configuráveis no plano OSS', OpenRouter: 'Sim — automático, no nível da plataforma', 'Portkey (Prisma AIRS)': 'Sim — fallbacks e balanceamento em todos os planos' },
           { Critério: 'Controle de custos', LiteLLM: 'Sim — gastos e orçamentos no plano OSS', OpenRouter: 'Sim — painel de saldo por requisição', 'Portkey (Prisma AIRS)': 'Sim — atribuição de custo e orçamento por chave virtual' },
           { Critério: 'Rate limiting', LiteLLM: 'Sim — plano OSS', OpenRouter: 'Global, no nível da conta (não configurável)', 'Portkey (Prisma AIRS)': 'Controle granular no Enterprise' },
@@ -2374,7 +2378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Preços capturados antes de maio de 2026 já não descrevem o Portkey. Confirme as condições atuais do Prisma AIRS com a Palo Alto Networks antes de citar um número de artigo ou captura antigos.',
+            text: 'Preços capturados antes de maio de 2026 já não descrevem o Portkey. Confirme as condições atuais do Prisma AIRS com a Palo Alto Networks antes de citar um número de artigo ou captura antigos. Em 11 de dezembro de 2026, portkey.ai/pricing redireciona para uma página da Palo Alto Networks sem preços, portanto os preços da Portkey aqui são de 27 de agosto de 2026.',
           },
         ],
       },
@@ -2392,8 +2396,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — melhor gateway no geral',
-            tagline: 'Gratuito, auto-hospedado, ~53,8 mil estrelas no GitHub — o mais próximo de um padrão',
-            verdict: 'O proxy central do LiteLLM é gratuito e open source e roteia mais de 100 APIs de provedores por um endpoint compatível com OpenAI. É a única opção aqui sem acréscimo percentual sobre o gasto com modelos, e é isso que a torna a mais barata em valores absolutos quando o volume importa. Suas ~53,8 mil estrelas e ~9,8 mil forks (agosto de 2026) são o sinal público de manutenção mais forte entre as três ferramentas — relevante quando você aposta uma camada de roteamento em produção em um projeto que precisa continuar mantido daqui a dois anos. O custo que você paga é operacional: você opera, monitora e atualiza um serviço.',
+            tagline: 'Gratuito, auto-hospedado, ~65 mil estrelas no GitHub — o mais próximo de um padrão',
+            verdict: 'O proxy central do LiteLLM é gratuito e open source e roteia mais de 100 APIs de provedores por um endpoint compatível com OpenAI. É a única opção aqui sem acréscimo percentual sobre o gasto com modelos, e é isso que a torna a mais barata em valores absolutos quando o volume importa. Suas ~65 mil estrelas e ~14 mil forks (11 de dezembro de 2026) são o sinal público de manutenção mais forte entre as três ferramentas — relevante quando você aposta uma camada de roteamento em produção em um projeto que precisa continuar mantido daqui a dois anos. O custo que você paga é operacional: você opera, monitora e atualiza um serviço.',
             pros: [
               'Sem taxa por requisição nem percentual — gratuito em qualquer volume',
               'Cadeias de failover, orçamentos e limites de taxa, tudo no plano OSS gratuito',
@@ -2433,19 +2437,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — melhor gateway sem configuração',
-            tagline: 'Mais de 380 modelos com uma API key, nenhum servidor para operar',
-            verdict: 'O OpenRouter é o caminho mais rápido entre o zero e uma aplicação multimodelo funcionando: cadastre-se, pegue uma API key e chame no mesmo dia mais de 380 modelos listados. Não há assinatura — a taxa incide sobre a recarga da conta, em torno de 5,5% sobre compras de saldo via Stripe (mínimo US$ 0,80) ou 5% em cripto. A taxa BYOK de 5% só vale acima de US$ 25.000 de gasto mensal roteado por BYOK (pagamento por uso) ou US$ 200.000 (plano corporativo), então uso leve não paga nada a mais ali. O failover é automático, mas no nível da plataforma: se um provedor falha, o OpenRouter pode rotear para um modelo equivalente sem que você configure a cadeia. O próprio OpenRouter teria mudado de dono em 2026: a Stripe anunciou em agosto a aquisição, em uma operação avaliada em mais de US$ 7 bilhões, informação ainda não confirmada oficialmente por nenhuma das duas empresas. Até agora nenhuma mudança de preço ou de API foi anunciada, mas a mesma cautela de reverificação que vale para o Portkey abaixo agora vale aqui também.',
+            tagline: 'Mais de 700 modelos com uma API key, nenhum servidor para operar',
+            verdict: 'O OpenRouter é o caminho mais rápido entre o zero e uma aplicação multimodelo funcionando: cadastre-se, pegue uma API key e chame no mesmo dia mais de 700 modelos listados. Não há assinatura — a taxa incide sobre a recarga da conta, em torno de 5,5% sobre compras de saldo via Stripe (mínimo US$ 0,80) ou 5% em cripto. A taxa BYOK de 5% só vale acima de US$ 25.000 de gasto mensal roteado por BYOK (pagamento por uso) ou uma franquia personalizada (plano corporativo), então uso leve não paga nada a mais ali. O failover é automático, mas no nível da plataforma: se um provedor falha, o OpenRouter pode rotear para um modelo equivalente sem que você configure a cadeia. O próprio OpenRouter mudou de dono em 2026: a Stripe anunciou a aquisição em agosto e, segundo a imprensa, ela foi concluída em 10 de novembro. Confirme as condições atuais com o OpenRouter, pois o novo dono pode mudá-las.',
             pros: [
               'Nenhuma infraestrutura — uma API key é toda a configuração',
-              'Mais de 380 modelos listados, muito além do que você integraria manualmente',
+              'Mais de 700 modelos listados, muito além do que você integraria manualmente',
               'Sem assinatura; uso leve de BYOK fica dentro da franquia gratuita',
               'Failover automático entre provedores, sem configuração',
             ],
             cons: [
               'A taxa de ~5,5% se acumula e fica cara em volume alto',
               'O rate limiting é global, no nível da conta, e não configurável por você',
-              'Menos controle sobre qual provedor atende uma requisição que falhou — um problema sob regras estritas de residência de dados',
-              'Não é mais independente — a Stripe teria anunciado a aquisição do OpenRouter em 2026, e preços e roadmap podem mudar conforme a integração avança',
+              'O roteamento é configurado por requisição ou conta em um serviço hospedado, não na sua própria infraestrutura',
+              'Não é mais independente — a Stripe adquiriu o OpenRouter em 2026, e preços e roadmap podem mudar',
             ],
             affiliateLinks: [
               {
@@ -2515,7 +2519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: 'A taxa incide sobre o saldo que você compra, não sobre cada requisição — e a taxa BYOK separada de 5% só começa acima de US$ 25.000/mês de gasto roteado por BYOK (pagamento por uso) ou US$ 200.000/mês (corporativo). Abaixo dessa franquia, BYOK não custa nada a mais.',
+            text: 'A taxa incide sobre o saldo que você compra, não sobre cada requisição — e a taxa BYOK separada de 5% só começa acima de US$ 25.000/mês de gasto roteado por BYOK (pagamento por uso) ou uma franquia personalizada (plano corporativo). Abaixo dessa franquia, BYOK não custa nada a mais. O OpenRouter também oferece um plano Business com taxa de 8% sobre compras de saldo; a tabela usa os 5,5% do plano Standard.',
           },
         ],
         note: 'Use o LiteLLM se o gasto mensal com modelos for alto o bastante para que um acréscimo de 5% pese em termos absolutos. Use o OpenRouter se a taxa custar menos que as horas de engenharia para operar um proxy. Para a mesma aritmética aplicada a hardware, veja a [calculadora de custos de LLMs locais](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -2535,20 +2539,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: 'Como cada gateway lida com o failover?',
-        content: '**Os três suportam failover automático quando um provedor falha — a diferença está em quem escreve a política de failover.** LiteLLM e Portkey permitem definir cadeias de failover e regras de balanceamento em uma configuração que você controla. O OpenRouter resolve isso no nível da plataforma: se um provedor dá erro, ele pode rotear automaticamente para um modelo equivalente, com menos controle fino sobre qual.',
+        content: '**Os três oferecem failover automático quando um provedor falha — a diferença é onde fica a política.** O LiteLLM a mantém na configuração dos seus servidores; o Portkey, na própria plataforma. O OpenRouter roteia automaticamente por padrão, e suas configurações permitem definir a ordem dos provedores, restringi-los ou desativar o failover.',
         items: [
           '**LiteLLM** — cadeias de failover definidas na sua própria configuração; o maior controle sobre qual modelo reserva atende uma requisição que falhou',
           '**Portkey / Prisma AIRS** — fallbacks automáticos e balanceamento de carga disponíveis em todos os planos, configurados na plataforma',
-          '**OpenRouter** — failover automático entre provedores no nível da plataforma; nenhuma cadeia para configurar e nenhuma garantia sobre qual provedor assume',
+          '**OpenRouter** — failover automático por padrão; ordem e lista de provedores permitidos são configuráveis, e o failover pode ser desativado',
         ],
-        note: 'Para times com exigência rígida sobre qual modelo reserva atende uma requisição que falhou — permanecer dentro de um limite de residência de dados da UE, por exemplo — a configuração auto-hospedada do LiteLLM é a única das três que permite escrever essa política.',
+        note: 'Se você tem uma exigência rígida de residência de dados, confirme cada opção por escrito: o LiteLLM roda nos seus servidores, e o OpenRouter documenta um endpoint na UE (eu.openrouter.ai) e restrições de provedores. Veja o [roteamento de provedores do OpenRouter](https://openrouter.ai/docs/guides/routing/provider-selection).',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Quem deve usar cada gateway?',
         content: '**Desenvolvedores com infraestrutura devem escolher o LiteLLM por padrão; times que querem acesso multimodelo sem operação, o OpenRouter; empresas dentro de um stack da Palo Alto devem avaliar o Prisma AIRS.** Além dessa divisão, o tamanho do time, os requisitos de conformidade e a tolerância à carga operacional decidem o resto.',
         items: [
-          '**Desenvolvedores solo e startups pequenas prototipando com vários modelos** → OpenRouter. Uma API key, mais de 380 modelos, nenhum servidor para cuidar. Dispense se for muito sensível a custo em volume alto: a taxa se acumula.',
+          '**Desenvolvedores solo e startups pequenas prototipando com vários modelos** → OpenRouter. Uma API key, mais de 700 modelos, nenhum servidor para cuidar. Dispense se for muito sensível a custo em volume alto: a taxa se acumula.',
           '**Times de plataforma com aplicações multimodelo em produção** → LiteLLM auto-hospedado. Gratuito, é o padrão da comunidade, e você mantém o controle do roteamento e da residência dos dados. Evite sem capacidade de operar um serviço.',
           '**Empresas que já adquirem produtos da Palo Alto Networks** → Portkey dentro do Prisma AIRS. Agora ele é entregue como camada de governança e segurança, então a proposta é outra em relação a um ano atrás.',
           '**Setores regulados que precisam de implantação isolada de rede** → o LiteLLM Enterprise suporta isso explicitamente; confirme as opções atuais de implantação do Prisma AIRS diretamente com a Palo Alto Networks, já que integrações pós-aquisição mudam a oferta no curto prazo. Veja também [conformidade corporativa com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms).',
@@ -2558,11 +2562,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Gateways LLM na UE, no Japão e na China',
-        content: 'Onde o gateway roda determina para onde vão seus prompts. Isso torna a escolha do gateway uma decisão de conformidade em três grandes mercados, não apenas uma questão de custo.',
+        content: 'Onde o gateway roda determina para onde vão seus prompts. Isso torna a escolha do gateway uma decisão de conformidade em três grandes mercados, não apenas uma questão de custo. Estas são informações gerais, não aconselhamento jurídico.',
         subsections: [
           {
             title: 'União Europeia',
-            content: 'Um gateway hospedado roteia o conteúdo dos prompts para o provedor que ele selecionar e, se esse provedor estiver fora do EEE, isso pode constituir transferência internacional sob os artigos 44 a 49 do RGPD. Uma instância auto-hospedada do LiteLLM permite fixar a cadeia de failover apenas em endpoints da região da UE e registrar exatamente o que saiu do perímetro — que é também o que torna defensável em auditoria a minimização de dados do artigo 5. Organizações que respondem a autoridades europeias normalmente precisam dessa política de roteamento documentada e imposta tecnicamente, não delegada à substituição automática de modelos por um fornecedor.',
+            content: 'Um gateway hospedado roteia o conteúdo dos prompts para o provedor que ele selecionar e, se esse provedor estiver fora do EEE, isso pode constituir transferência internacional sob os artigos 44 a 49 do RGPD. Uma instância auto-hospedada do LiteLLM permite fixar a cadeia de failover apenas em endpoints da região da UE e registrar exatamente o que saiu do perímetro — que é também o que torna defensável em auditoria a minimização de dados do artigo 5. Documentar e impor tecnicamente essa política de roteamento facilita justificá-la em uma auditoria; confirme com um especialista em proteção de dados o que se aplica ao seu caso.',
           },
           {
             title: 'Japão',
@@ -2570,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'China',
-            content: 'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferência transfronteiriça, o problema de conformidade é rotear o conteúdo dos prompts para provedores de modelos estrangeiros — não o gateway em si. Implantações que atendem usuários da China continental normalmente rodam o gateway em infraestrutura doméstica e roteiam apenas para modelos locais em conformidade, como Qwen2.5 ou Baichuan. O proxy auto-hospedado do LiteLLM é a opção viável aqui; o roteamento automático do OpenRouter para o provedor que estiver disponível é exatamente o comportamento que as regras da CAC não permitem.',
+            content: 'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferência transfronteiriça, o problema de conformidade é rotear o conteúdo dos prompts para provedores de modelos estrangeiros — não o gateway em si. Implantações que atendem usuários da China continental normalmente rodam o gateway em infraestrutura doméstica e roteiam apenas para modelos locais em conformidade, como Qwen2.5 ou Baichuan. Um proxy auto-hospedado como o LiteLLM facilita restringir o roteamento a provedores domésticos aprovados; confirme sua configuração com um advogado que conheça as regras da CAC.',
           },
         ],
         note: 'Use um gateway auto-hospedado em qualquer mercado onde você precise declarar por escrito qual provedor atendeu determinada requisição. Use um hospedado onde nenhuma restrição de transferência internacional se aplique aos seus dados.',
@@ -2597,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Tratar estrelas do GitHub como comparativo de recursos',
-            whyItMatters: 'As ~53,8 mil estrelas do LiteLLM indicam confiança da comunidade e a probabilidade de o projeto seguir mantido daqui a dois anos — não que ele tenha mais recursos que Portkey ou OpenRouter. Use a tabela comparativa, não o sinal de adoção.',
+            whyItMatters: 'As ~65 mil estrelas do LiteLLM indicam confiança da comunidade e a probabilidade de o projeto seguir mantido daqui a dois anos — não que ele tenha mais recursos que Portkey ou OpenRouter. Use a tabela comparativa, não o sinal de adoção.',
           },
         ],
       },
@@ -2618,10 +2622,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'O que é um gateway de API LLM?', a: 'É uma camada de roteamento que dá à sua aplicação uma única API consistente para chamar vários provedores de LLM, normalmente acrescentando failover, controle de custos e rate limiting sobre as APIs originais. Você chama o gateway; ele cuida do formato específico de cada provedor e da autenticação. O benefício só se materializa quando há mais de um provedor em produção.' },
             { q: 'O LiteLLM é realmente gratuito?', a: 'O núcleo open source é gratuito e auto-hospedado, sem custo de licença, conforme a própria página de preços do LiteLLM em agosto de 2026. Não há acréscimo por requisição em nenhum volume. O plano Enterprise — SSO, SCIM, suporte dedicado e implantação isolada de rede — tem preço anual sob consulta conforme o volume de requisições e inclui teste de 30 dias.' },
-            { q: 'O OpenRouter cobra por requisição?', a: 'Não diretamente. A taxa do OpenRouter incide sobre a recarga da conta: cerca de 5,5% sobre compras de saldo via Stripe, com mínimo de US$ 0,80, ou 5% em cripto. Uma taxa BYOK separada de 5% se aplica apenas quando o gasto mensal roteado por BYOK ultrapassa US$ 25.000 no pagamento por uso, ou US$ 200.000 no plano corporativo.' },
+            { q: 'O OpenRouter cobra por requisição?', a: 'Não diretamente. A taxa do OpenRouter incide sobre a recarga da conta: cerca de 5,5% sobre compras de saldo via Stripe, com mínimo de US$ 0,80, ou 5% em cripto. Uma taxa BYOK separada de 5% se aplica apenas quando o gasto mensal roteado por BYOK ultrapassa US$ 25.000 no pagamento por uso, ou uma franquia personalizada no plano corporativo.' },
             { q: 'O Portkey ainda é uma empresa independente?', a: 'Não. A Palo Alto Networks concluiu a aquisição do Portkey em 29 de maio de 2026 e o está integrando como gateway de IA central da sua plataforma de segurança Prisma AIRS, conforme o comunicado da própria Palo Alto Networks. Trate qualquer informação de preço ou roadmap anterior a maio de 2026 como potencialmente defasada.' },
-            { q: 'O OpenRouter ainda é uma empresa independente?', a: 'Não. Segundo veículos de imprensa, a Stripe anunciou em agosto de 2026 a aquisição do OpenRouter, em uma operação avaliada em mais de US$ 7 bilhões. Até agora nenhuma mudança de preços, taxas ou produto foi anunciada como resultado, mas — assim como no caso do Portkey acima — trate o roadmap e as condições do OpenRouter como potencialmente sujeitos a mudança conforme a integração avança, e confirme os preços atuais diretamente com o OpenRouter antes de orçar com base neles.' },
-            { q: 'Qual gateway suporta mais provedores?', a: 'O OpenRouter lista mais de 380 modelos no próprio site em agosto de 2026. A documentação do LiteLLM descreve mais de 100 integrações de provedores — uma unidade diferente, já que um provedor expõe muitos modelos. O repositório do Portkey já anunciou mais de 1.600 LLMs, número que deveria ser reverificado após a aquisição.' },
+            { q: 'O OpenRouter ainda é uma empresa independente?', a: 'Não. A Stripe anunciou a aquisição do OpenRouter em 19 de agosto de 2026 e, segundo a imprensa, ela foi concluída em 10 de novembro de 2026. Confirme as condições atuais com o OpenRouter, pois o novo dono pode mudá-las.' },
+            { q: 'Qual gateway suporta mais provedores?', a: 'Em 11 de dezembro de 2026, a página de preços do OpenRouter indica mais de 700 modelos. A documentação do LiteLLM descreve mais de 100 integrações de provedores — uma unidade diferente, já que um provedor expõe muitos modelos. O repositório do Portkey já anunciou mais de 1.600 LLMs, número que deveria ser reverificado após a aquisição.' },
             { q: 'Posso auto-hospedar o Portkey?', a: 'O Portkey/Prisma AIRS oferecia implantação em nuvem privada no plano Enterprise conforme as páginas de preços anteriores à aquisição. Confirme as condições atuais de auto-hospedagem diretamente com a Palo Alto Networks, já que integrações pós-aquisição costumam mudar as opções de implantação no primeiro ano.' },
             { q: 'Algum dos três tem programa de afiliados?', a: 'Nenhum programa público e verificável de afiliados ou indicação foi encontrado para LiteLLM, Portkey ou OpenRouter em agosto de 2026. Todos os links de produto desta página são links simples e declarados que não rendem nada à PromptQuorum. Se isso mudar, a página será atualizada com uma divulgação compatível com os termos reais do programa.' },
             { q: 'Como decidir entre auto-hospedar e um gateway hospedado?', a: 'Compare 5,5% do seu gasto mensal com modelos ao custo de operar um serviço pequeno e permanente. Abaixo desse ponto de virada, o OpenRouter sai mais barato depois de contar o seu tempo; acima dele, o LiteLLM auto-hospedado vence em valores absolutos. Acrescente um segundo teste de conformidade: se você precisa declarar qual provedor atendeu uma requisição, auto-hospede independentemente da aritmética.' },
@@ -2650,6 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks conclui a aquisição do Portkey', description: 'Data de conclusão da aquisição e plano de integração ao Prisma AIRS.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway no GitHub', description: 'Repositório open source do gateway e números declarados de provedores.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Cobertura da aquisição do OpenRouter pela Stripe, valor da operação e motivação declarada.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Notícia sobre a conclusão da aquisição em 10 de novembro de 2026.' },
         ],
       },
       relatedReading: {
@@ -2668,9 +2673,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey: melhor gateway LLM 2026',
-      description: 'Comparativo de LiteLLM, OpenRouter e Portkey/Prisma AIRS como gateways de API LLM: preços reais, opções de auto-hospedagem, controle de failover e as aquisições — Palo Alto Networks compra o Portkey, Stripe teria anunciado a aquisição do OpenRouter, segundo a imprensa — que mudaram a categoria dos dois fornecedores hospedados.',
+      description: 'Comparativo de LiteLLM, OpenRouter e Portkey/Prisma AIRS como gateways de API LLM: preços reais, opções de auto-hospedagem, controle de failover e as aquisições — Palo Alto Networks compra o Portkey, Stripe adquire o OpenRouter — que mudaram a categoria dos dois fornecedores hospedados.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/pt/local-llms/best-llm-api-gateway',
       inLanguage: 'pt-BR',
       proficiencyLevel: 'Advanced',
@@ -2714,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'O OpenRouter cobra por requisição?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Não diretamente. A taxa do OpenRouter incide sobre a recarga da conta: cerca de 5,5% sobre compras de saldo via Stripe, com mínimo de US$ 0,80, ou 5% em cripto. Uma taxa BYOK separada de 5% se aplica apenas quando o gasto mensal roteado por BYOK ultrapassa US$ 25.000 no pagamento por uso, ou US$ 200.000 no plano corporativo.',
+              'text': 'Não diretamente. A taxa do OpenRouter incide sobre a recarga da conta: cerca de 5,5% sobre compras de saldo via Stripe, com mínimo de US$ 0,80, ou 5% em cripto. Uma taxa BYOK separada de 5% se aplica apenas quando o gasto mensal roteado por BYOK ultrapassa US$ 25.000 no pagamento por uso, ou uma franquia personalizada no plano corporativo.',
             },
           },
           {
@@ -2730,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'O OpenRouter ainda é uma empresa independente?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Não. Segundo veículos de imprensa, a Stripe anunciou em agosto de 2026 a aquisição do OpenRouter, em uma operação avaliada em mais de US$ 7 bilhões. Até agora nenhuma mudança de preços, taxas ou produto foi anunciada como resultado, mas — assim como no caso do Portkey acima — trate o roadmap e as condições do OpenRouter como potencialmente sujeitos a mudança conforme a integração avança, e confirme os preços atuais diretamente com o OpenRouter antes de orçar com base neles.',
+              'text': 'Não. A Stripe anunciou a aquisição do OpenRouter em 19 de agosto de 2026 e, segundo a imprensa, ela foi concluída em 10 de novembro de 2026. Confirme as condições atuais com o OpenRouter, pois o novo dono pode mudá-las.',
             },
           },
           {
@@ -2738,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Qual gateway suporta mais provedores?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'O OpenRouter lista mais de 380 modelos no próprio site em agosto de 2026. A documentação do LiteLLM descreve mais de 100 integrações de provedores — uma unidade diferente, já que um provedor expõe muitos modelos. O repositório do Portkey já anunciou mais de 1.600 LLMs, número que deveria ser reverificado após a aquisição.',
+              'text': 'Em 11 de dezembro de 2026, a página de preços do OpenRouter indica mais de 700 modelos. A documentação do LiteLLM descreve mais de 100 integrações de provedores — uma unidade diferente, já que um provedor expõe muitos modelos. O repositório do Portkey já anunciou mais de 1.600 LLMs, número que deveria ser reverificado após a aquisição.',
             },
           },
           {
@@ -2770,12 +2775,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Melhores gateways de API LLM (agosto de 2026)',
+      name: 'Melhores gateways de API LLM (2026)',
       inLanguage: 'pt-BR',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: 'Melhor no geral — proxy open source gratuito e auto-hospedado, mais de 100 APIs de provedores, sem acréscimo por requisição' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Melhor gateway sem configuração — mais de 380 modelos com uma API key, taxa de ~5,5% sobre o saldo creditado; a Stripe teria anunciado a aquisição em agosto de 2026, ainda não confirmada oficialmente' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'Melhor gateway sem configuração — mais de 700 modelos com uma API key, taxa de ~5,5% sobre o saldo creditado; pertence à Stripe desde novembro de 2026' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'Compra de segurança corporativa — plano Production de US$ 49/mês, agora parte do Prisma AIRS da Palo Alto Networks' },
       ],
     },
@@ -2783,17 +2788,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   ja: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey：最適なLLMゲートウェイ 2026',
-    seoTitle: '最適なLLM APIゲートウェイ2026：LiteLLMかOpenRouterか',
+    seoTitle: 'LLM APIゲートウェイ比較2026：LiteLLMほか',
     metaDescription: 'LiteLLMのプロキシは無料・セルフホスト、OpenRouterはクレジット購入に約5.5%、Portkeyは現在Palo AltoのPrisma AIRSの一部。',
     educationalLevel: 'Advanced',
     audience: 'マルチモデルLLMアプリケーションを構築する開発者',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11分で読める',
     primaryTerm: 'LLM APIゲートウェイ',
     targetKeywords: [
@@ -2803,18 +2808,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'セルフホスト LLMプロキシ',
       'OpenRouter 手数料',
     ],
-    leadAnswerBlock: '**2026年、ほとんどの開発者にとって最適なLLM APIゲートウェイはLiteLLMです。オープンソースのプロキシは無料・セルフホストで、100以上のプロバイダーAPIを単一のOpenAI互換インターフェース経由でルーティングし、リクエストごとの上乗せがありません。インフラを一切用意せず今日から380以上のモデルを使いたい場合はOpenRouterが最適で、その代わりStripeでのクレジット購入に約5.5%がかかります。Portkeyはすでに独立したゲートウェイではありません。Palo Alto Networksが2026年5月29日に買収を完了し、セキュリティ基盤Prisma AIRSへ統合を進めています。OpenRouter自体もすでに独立していません。Stripeが2026年8月に70億ドル超の規模で買収を発表したと報じられていますが、両社とも公式には確認していません。**',
+    leadAnswerBlock: '**2026年、ほとんどの開発者にとって最適なLLM APIゲートウェイはLiteLLMです。オープンソースのプロキシは無料・セルフホストで、100以上のプロバイダーAPIを単一のOpenAI互換インターフェース経由でルーティングし、リクエストごとの上乗せがありません。インフラを一切用意せず今日から700以上のモデルを使いたい場合はOpenRouterが最適で、その代わりStripeでのクレジット購入に約5.5%がかかります。Portkeyはすでに独立したゲートウェイではありません。Palo Alto Networksが2026年5月29日に買収を完了し、セキュリティ基盤Prisma AIRSへ統合を進めています。OpenRouter自体もすでに独立していません。Stripeは2026年8月19日に買収を発表し、2026年11月10日に完了したと報じられています。**',
     quickAnswerTop: {
       question: '2026年に最適なLLM APIゲートウェイはどれですか？',
-      answer: '**サービスを運用できるチームにはLiteLLM、運用できないチームにはOpenRouterが向きます。** LiteLLMのオープンソース中核は利用量にかかわらず無料で、ルーティングロジックとデータ所在地を自社の管理下に保てます。OpenRouterはインフラ作業を完全に不要にする代わり、Stripeでのクレジット購入に約5.5%（暗号資産では5%）、さらに無料枠を超えた分に5%のBYOK手数料を課します。そのOpenRouter自体も、70億ドル超と報じられる規模でStripeに買収される途上にあるとされています（2026年8月に報道されたが未確認）。PortkeyはPalo Alto NetworksのPrisma AIRS内のAIゲートウェイとしてのみ提供されており、軽量ツールではなくエンタープライズ・セキュリティ製品として評価してください。',
+      answer: '**サービスを運用できるチームにはLiteLLM、運用できないチームにはOpenRouterが向きます。** LiteLLMのオープンソース中核は利用量にかかわらず無料で、ルーティングロジックとデータ所在地を自社の管理下に保てます。OpenRouterはインフラ作業を完全に不要にする代わり、Stripeでのクレジット購入に約5.5%（暗号資産では5%）、さらに無料枠を超えた分に5%のBYOK手数料を課します。そのOpenRouter自体も現在はStripeの傘下です（2026年11月10日に買収完了と報道）。PortkeyはPalo Alto NetworksのPrisma AIRS内のAIゲートウェイとしてのみ提供されており、軽量ツールではなくエンタープライズ・セキュリティ製品として評価してください。',
       bullets: [
-        '**総合最良：** LiteLLM — 無料・セルフホスト、GitHubスター約57.5k、100以上のプロバイダーAPI',
-        '**設定不要で最良：** OpenRouter — APIキー1つで380以上のモデル、クレジットに約5.5%の手数料、Stripeによる買収が報じられている（未確認）',
+        '**総合最良：** LiteLLM — 無料・セルフホスト、GitHubスター約65k、100以上のプロバイダーAPI',
+        '**設定不要で最良：** OpenRouter — APIキー1つで700以上のモデル、クレジットに約5.5%の手数料、現在はStripe傘下',
         '**エンタープライズ・セキュリティ購入：** Portkey / Prisma AIRS — Production版は月額49ドル、現在はPalo Alto傘下',
         '**損益分岐点：** 月間モデル費用の5.5%がプロキシのホスティング費用を上回った時点でセルフホストが有利',
         '⚠️ 3社とも公開されたアフィリエイト／紹介プログラムはありません。本記事のリンクはすべて通常の製品リンクです',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: '要点', anchor: 'tldr' },
@@ -2840,11 +2845,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**LiteLLMのオープンソース・プロキシは利用量にかかわらず無料** — 単一のOpenAI互換エンドポイントの背後に100以上のプロバイダーAPIを置き、支出追跡・予算・レート制限まで無料枠に含まれます。',
-          'OpenRouterはサブスクリプション不要ですが、Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産で5%、さらに月額25,000ドル（従量課金）または200,000ドル（エンタープライズ）を超える分に5%のBYOK手数料がかかります。',
-          'Stripeは2026年8月、OpenRouterの買収を発表したと報じられています（両社とも公式には確認していません）。規模は70億ドル超と報じられています。今のところ価格や製品面の変更は発表されていませんが、買収されたばかりのベンダーとして扱ってください。',
+          'OpenRouterはサブスクリプション不要ですが、Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産で5%、さらに月額25,000ドル（従量課金）または個別設定の枠（エンタープライズ）を超える分に5%のBYOK手数料がかかります。',
+          'Stripeは2026年8月19日にOpenRouterの買収を発表し、2026年11月10日に完了したと報じられています。規模は70億ドル超と報じられています。新しい所有者が条件を変更する可能性があるため、最新の条件はOpenRouterに直接確認してください。',
           'PortkeyはPalo Alto Networksに買収され（2026年5月29日完了）、Prisma AIRSへ統合されています。現在はエンタープライズ・セキュリティ購入として扱ってください。',
-          'LiteLLMのGitHubリポジトリは2026年8月時点でスター約57.5k、フォーク約11.0k — 3者の中で最も明確な普及シグナルです。',
-          'OpenRouterは380以上のモデルを掲載しており、登録からマルチモデル呼び出しの動作までが最短です。',
+          'LiteLLMのGitHubリポジトリは2026年12月11日時点でスター約65k、フォーク約14k — 3者の中で最も明確な普及シグナルです。',
+          'OpenRouterは700以上のモデルを掲載しており、登録からマルチモデル呼び出しの動作までが最短です。',
           '正直な損益分岐点：月間モデル費用の5.5%がプロキシ運用コストを上回った時点で、セルフホストのほうが安くなります。',
           '**ゲートウェイ自体を見送るべき場合**：単一プロバイダーを低頻度かつ予測可能な量で呼び出しており、2社目の予定がないとき。',
         ],
@@ -2858,18 +2863,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'すでにサービスを運用しており、プロキシの保守ができる — LiteLLMはどの利用量でも上乗せなし',
             '月間モデル費用が十分に大きく、5%が実額として効いてくる（月500ドルを超えると、多くの小規模ホスティング費用を上回ります）',
-            '失敗したリクエストをどのプロバイダーが処理するかを正確に制御する必要がある（EUのデータ所在地の境界内に留めるなど）',
+            'ルーティング規則とログを自社インフラに置きたい（EU域内のデータ所在を文書化する場合など）',
             'エアギャップ環境での導入が必要（LiteLLM Enterpriseが明示的に対応）',
           ],
           cloudIf: [
             'DevOpsの余力がなく、稼働中のサービスを抱えたくない',
-            '1時間以内に380以上のモデルを呼び出したい — OpenRouterに必要なのはAPIキーだけ',
+            '1時間以内に700以上のモデルを呼び出したい — OpenRouterに必要なのはAPIキーだけ',
             '支出が控えめで、節約できる時間に比べれば約5.5%は誤差の範囲',
             'すでにPalo Alto Networksのセキュリティ製品を購入しており、Prisma AIRS内でゲートウェイを統制したい',
           ],
           quick: [
-            '無料でセルフホスト → **LiteLLM**（Apacheライセンスのオープンソース中核、スター約57.5k）',
-            'インフラ不要、今日からモデルを → **OpenRouter**（380以上のモデル、クレジットに約5.5%）',
+            '無料でセルフホスト → **LiteLLM**（MITライセンスのオープンソース中核、スター約65k）',
+            'インフラ不要、今日からモデルを → **OpenRouter**（700以上のモデル、クレジットに約5.5%）',
             'エンタープライズのAIセキュリティ統制 → **Portkey / Prisma AIRS**（Production月額49ドル、Enterpriseは要問い合わせ）',
             'プロバイダー1社・低頻度 → **ゲートウェイ不要** — SDKを直接呼び出してください',
           ],
@@ -2917,7 +2922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 評価軸: '最適な対象', LiteLLM: 'セルフホストで完全な制御を求め、手数料を避けたいチーム', OpenRouter: 'インフラなしで素早くマルチモデルを扱いたい場合', 'Portkey (Prisma AIRS)': 'すでにPalo Altoのセキュリティを購入している企業' },
           { 評価軸: '価格', LiteLLM: '無料（OSS）／Enterpriseは年額・要問い合わせ', OpenRouter: 'サブスクなし。Stripeで約5.5%、暗号資産で5%', 'Portkey (Prisma AIRS)': '無料枠は月1万ログ／Production月額49ドル／Enterpriseは要問い合わせ' },
           { 評価軸: 'セルフホスト', LiteLLM: '可 — 設計の中心。マネージドプロキシも選択可', OpenRouter: '不可 — ホスト型APIのみ', 'Portkey (Prisma AIRS)': 'Enterpriseでプライベートクラウド導入が可能' },
-          { 評価軸: 'プロバイダー／モデル', LiteLLM: '100以上のプロバイダーAPI', OpenRouter: '380以上のモデルを掲載', 'Portkey (Prisma AIRS)': 'リポジトリは以前1,600以上のLLMを掲げていた' },
+          { 評価軸: 'プロバイダー／モデル', LiteLLM: '100以上のプロバイダーAPI', OpenRouter: '700以上のモデルを掲載', 'Portkey (Prisma AIRS)': 'リポジトリは以前1,600以上のLLMを掲げていた' },
           { 評価軸: 'フェイルオーバー', LiteLLM: '可 — OSS版で設定可能なチェーン', OpenRouter: '可 — プラットフォーム側で自動', 'Portkey (Prisma AIRS)': '可 — 全プランでフォールバックと負荷分散' },
           { 評価軸: 'コスト追跡', LiteLLM: '可 — OSS版で支出追跡と予算', OpenRouter: '可 — リクエスト単位のクレジット画面', 'Portkey (Prisma AIRS)': '可 — コスト按分と仮想キー単位の予算' },
           { 評価軸: 'レート制限', LiteLLM: '可 — OSS版', OpenRouter: 'アカウント単位でグローバル（利用者側で設定不可）', 'Portkey (Prisma AIRS)': 'Enterpriseで細かな制御' },
@@ -2926,7 +2931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '2026年5月より前に取得した価格情報は、もはやPortkeyの実態を表していません。古い記事やスクリーンショットの数字を引用する前に、Prisma AIRSの現行条件をPalo Alto Networksに確認してください。',
+            text: '2026年5月より前に取得した価格情報は、もはやPortkeyの実態を表していません。古い記事やスクリーンショットの数字を引用する前に、Prisma AIRSの現行条件をPalo Alto Networksに確認してください。2026年12月11日時点でportkey.ai/pricingは価格の記載がないPalo Alto Networksのページに転送されるため、本記事のPortkeyの価格は2026年8月27日時点のものです。',
           },
         ],
       },
@@ -2944,8 +2949,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — 総合的に最良のゲートウェイ',
-            tagline: '無料・セルフホスト・GitHubスター約57.5k — 事実上の標準に最も近い存在',
-            verdict: 'LiteLLMの中核プロキシは無料かつオープンソースで、100以上のプロバイダーAPIをOpenAI互換エンドポイント経由でルーティングします。ここで唯一、モデル費用に対する割合上乗せがない選択肢であり、相応の利用量になれば絶対額で最も安くなる理由もそこにあります。約57.5kのスターと約11.0kのフォーク（2026年8月）は3ツール中で最も強い保守継続シグナルで、本番のルーティング層を2年後も保守されている前提で預けるなら重要な指標です。支払う対価は運用面にあります。サービスを運用し、監視し、更新するのは自分たちです。',
+            tagline: '無料・セルフホスト・GitHubスター約65k — 事実上の標準に最も近い存在',
+            verdict: 'LiteLLMの中核プロキシは無料かつオープンソースで、100以上のプロバイダーAPIをOpenAI互換エンドポイント経由でルーティングします。ここで唯一、モデル費用に対する割合上乗せがない選択肢であり、相応の利用量になれば絶対額で最も安くなる理由もそこにあります。約65kのスターと約14kのフォーク（2026年12月11日）は3ツール中で最も強い保守継続シグナルで、本番のルーティング層を2年後も保守されている前提で預けるなら重要な指標です。支払う対価は運用面にあります。サービスを運用し、監視し、更新するのは自分たちです。',
             pros: [
               'リクエスト単位の課金も割合上乗せもなし — どの利用量でも無料',
               'フェイルオーバー・チェーン、予算、レート制限がすべて無料のOSS版に含まれる',
@@ -2985,19 +2990,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — 設定不要で最良のゲートウェイ',
-            tagline: 'APIキー1つで380以上のモデル、運用するサーバーはゼロ',
-            verdict: 'OpenRouterは、ゼロの状態から動くマルチモデル・アプリケーションまでが最短の経路です。登録してAPIキーを取得すれば、その日のうちに掲載された380以上のモデルを呼び出せます。サブスクリプションはなく、手数料はアカウントへの入金にかかります。Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産では5%です。5%のBYOK手数料は、BYOK経由の月間支出が25,000ドル（従量課金）または200,000ドル（エンタープライズ）を超えて初めて発生するため、軽い利用では追加費用は生じません。フェイルオーバーは自動ですがプラットフォーム側の処理で、プロバイダーがエラーを返すと、こちらでチェーンを設定しなくても同等モデルへ振り替えられます。OpenRouter自体も2026年に資本が変わりました。Stripeが8月に買収を発表し、規模は70億ドル超と報じられています。今のところ価格やAPIの変更は発表されていませんが、下のPortkeyについて述べているのと同じ再確認の慎重さが、いまやここにも当てはまります。',
+            tagline: 'APIキー1つで700以上のモデル、運用するサーバーはゼロ',
+            verdict: 'OpenRouterは、ゼロの状態から動くマルチモデル・アプリケーションまでが最短の経路です。登録してAPIキーを取得すれば、その日のうちに掲載された700以上のモデルを呼び出せます。サブスクリプションはなく、手数料はアカウントへの入金にかかります。Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産では5%です。5%のBYOK手数料は、BYOK経由の月間支出が25,000ドル（従量課金）または個別設定の枠（エンタープライズ）を超えて初めて発生するため、軽い利用では追加費用は生じません。フェイルオーバーは自動ですがプラットフォーム側の処理で、プロバイダーがエラーを返すと、こちらでチェーンを設定しなくても同等モデルへ振り替えられます。OpenRouter自体も2026年に資本が変わりました。Stripeが8月19日に買収を発表し、11月10日に完了したと報じられています。新しい所有者が条件を変更する可能性があるため、最新の条件はOpenRouterに直接確認してください。',
             pros: [
               'インフラは一切不要 — APIキーがあれば準備は完了',
-              '掲載モデルは380以上。手作業で統合できる数をはるかに超える',
+              '掲載モデルは700以上。手作業で統合できる数をはるかに超える',
               'サブスク不要。BYOKの軽い利用は無料枠に収まる',
               '設定不要でプロバイダー間の自動フェイルオーバー',
             ],
             cons: [
               '約5.5%の手数料は積み上がり、利用量が大きいと高くつく',
               'レート制限はアカウント単位でグローバル、利用者側では設定できない',
-              '失敗したリクエストをどのプロバイダーが処理するかの制御が弱く、厳格なデータ所在地要件では問題になる',
-              'すでに独立ではない — Stripeが2026年にOpenRouterの買収を発表しており、統合が進むにつれ価格やロードマップが変わる可能性がある',
+              'ルーティングは自社インフラではなく、ホスト型サービス上でリクエストやアカウントごとに設定する',
+              'すでに独立ではない — Stripeが2026年にOpenRouterを買収しており、今後価格やロードマップが変わる可能性がある',
             ],
             affiliateLinks: [
               {
@@ -3067,7 +3072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: '手数料は購入したクレジットにかかるもので、リクエストごとではありません。別枠の5%のBYOK手数料も、BYOK経由の月間支出が25,000ドル（従量課金）または200,000ドル（エンタープライズ）を超えて初めて発生します。その枠内であればBYOKに追加費用はかかりません。',
+            text: '手数料は購入したクレジットにかかるもので、リクエストごとではありません。別枠の5%のBYOK手数料も、BYOK経由の月間支出が25,000ドル（従量課金）または個別設定の枠（エンタープライズ）を超えて初めて発生します。その枠内であればBYOKに追加費用はかかりません。OpenRouterにはクレジット購入に8%の手数料がかかるBusinessプランもあります。表はStandardプランの5.5%で計算しています。',
           },
         ],
         note: '月間モデル費用が十分に大きく、5%超の上乗せが絶対額として効いてくるならLiteLLMを選んでください。手数料がプロキシ運用に要するエンジニア工数より安いならOpenRouterが妥当です。同じ計算をハードウェアに当てはめたものは[ローカルLLMのコスト計算](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)にあります。',
@@ -3087,20 +3092,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: '各ゲートウェイはフェイルオーバーをどう扱うか',
-        content: '**3つともプロバイダー障害時の自動フェイルオーバーに対応していますが、違いはフェイルオーバー方針を誰が書くかにあります。** LiteLLMとPortkeyは、フェイルオーバー・チェーンと負荷分散ルールを自分の管理下の設定で定義できます。OpenRouterはプラットフォーム側で処理し、プロバイダーがエラーを返すと自動的に同等モデルへ振り替えますが、どのモデルになるかの細かな制御はできません。',
+        content: '**3つともプロバイダー障害時の自動フォールバックに対応し、違いは方針をどこに置くかです。**LiteLLMは自社サーバーの設定に、Portkeyは同社のプラットフォーム上に置きます。OpenRouterは既定で自動ルーティングし、設定でプロバイダーの順序指定、利用先の限定、フォールバックの無効化ができます。',
         items: [
           '**LiteLLM** — 自分の設定ファイルで定義するフェイルオーバー・チェーン。失敗したリクエストをどの代替モデルが処理するかを最も細かく制御できる',
           '**Portkey / Prisma AIRS** — 全プランで自動フォールバックと負荷分散が利用でき、プラットフォーム上で設定する',
-          '**OpenRouter** — プラットフォーム側でのプロバイダー自動フェイルオーバー。設定するチェーンはなく、どのプロバイダーが引き継ぐかの保証もない',
+          '**OpenRouter** — 既定でプロバイダーを自動フォールバック。順序や許可リストは設定可能で、無効化もできる',
         ],
-        note: '失敗したリクエストをどの代替モデルが処理するかに厳格な要件があるチーム — たとえばEUのデータ所在地の境界内に留める必要がある場合 — にとって、その方針を自ら書けるのは3つのうちLiteLLMのセルフホスト設定だけです。',
+        note: 'データ所在の要件が厳しい場合は、各選択肢を書面で確認してください。LiteLLMは自社サーバーで動き、OpenRouterはEUエンドポイント（eu.openrouter.ai）とプロバイダー制限を公開しています。[OpenRouterのプロバイダールーティング](https://openrouter.ai/docs/guides/routing/provider-selection)を参照してください。',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'どのゲートウェイを誰が使うべきか',
         content: '**インフラを持つ開発者は既定でLiteLLM、運用不要のマルチモデル利用を求めるチームはOpenRouter、Palo Altoの基盤内にいる企業はPrisma AIRSを検討してください。** その先は、チーム規模、コンプライアンス要件、運用負荷への許容度が決めます。',
         items: [
-          '**複数モデルで試作する個人開発者や小規模スタートアップ** → OpenRouter。APIキー1つ、380以上のモデル、面倒を見るサーバーはゼロ。利用量が大きくコストに敏感な場合は不向きで、手数料が積み上がります。',
+          '**複数モデルで試作する個人開発者や小規模スタートアップ** → OpenRouter。APIキー1つ、700以上のモデル、面倒を見るサーバーはゼロ。利用量が大きくコストに敏感な場合は不向きで、手数料が積み上がります。',
           '**本番でマルチモデル・アプリを運用するプラットフォームチーム** → セルフホストのLiteLLM。無料でコミュニティの既定、ルーティングとデータ所在地の制御も手元に残ります。サービスを運用する余力がなければ避けてください。',
           '**すでにPalo Alto Networks製品を調達している企業** → Prisma AIRS内のPortkey。現在は統制・セキュリティ層として提供されるため、1年前とは提案内容が異なります。',
           '**エアギャップ導入が必要な規制業種** → LiteLLM Enterpriseが明示的に対応。Prisma AIRSの現行の導入形態はPalo Alto Networksに直接確認してください。買収後の統合では短期的に提供内容が変わります。[ローカルLLMのエンタープライズ・コンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)も参照してください。',
@@ -3110,7 +3115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'EU・日本・中国におけるLLMゲートウェイ',
-        content: 'ゲートウェイがどこで動くかが、プロンプトの行き先を決めます。そのため主要3市場では、ゲートウェイ選定はコストだけでなくコンプライアンスの判断になります。',
+        content: 'ゲートウェイがどこで動くかが、プロンプトの行き先を決めます。そのため主要3市場では、ゲートウェイ選定はコストだけでなくコンプライアンスの判断になります。これは一般的な情報であり、法的助言ではありません。',
         subsections: [
           {
             title: '日本',
@@ -3122,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'グローバル運用',
-            content: '金融・医療・法務など規制の厳しい業種では、プロンプト内容が国外のモデルプロバイダーへ渡ること自体が問題になります。中国本土向けの展開では、データセキュリティ法（数据安全法）とCACの越境データ規則の下、通常はゲートウェイを国内インフラで運用し、Qwen2.5やBaichuanなど適合する国内モデルにのみルーティングします。LiteLLMのセルフホスト・プロキシが現実的な選択肢であり、利用可能なプロバイダーへ自動で振り替えるOpenRouterの挙動は、まさにCAC規則が認めないものです。',
+            content: '金融・医療・法務など規制の厳しい業種では、プロンプト内容が国外のモデルプロバイダーへ渡ること自体が問題になります。中国本土向けの展開では、データセキュリティ法（数据安全法）とCACの越境データ規則の下、通常はゲートウェイを国内インフラで運用し、Qwen2.5やBaichuanなど適合する国内モデルにのみルーティングします。LiteLLMのようなセルフホスト型プロキシなら、承認された国内プロバイダーに限定しやすくなります。構成はCACの規則に詳しい法律の専門家に確認してください。',
           },
         ],
         note: 'どのプロバイダーが特定のリクエストを処理したかを書面で示す必要がある市場では、セルフホストのゲートウェイを使ってください。自社データに越境移転の制限がかからない市場では、ホスト型で問題ありません。',
@@ -3149,7 +3154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'GitHubスターを機能比較として読む',
-            whyItMatters: 'LiteLLMの約57.5kのスターは、コミュニティの信頼と、2年後もプロジェクトが保守されている見込みを示すものであって、PortkeyやOpenRouterより機能が多いことを意味しません。普及シグナルではなく比較表を見てください。',
+            whyItMatters: 'LiteLLMの約65kのスターは、コミュニティの信頼と、2年後もプロジェクトが保守されている見込みを示すものであって、PortkeyやOpenRouterより機能が多いことを意味しません。普及シグナルではなく比較表を見てください。',
           },
         ],
       },
@@ -3170,10 +3175,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'LLM APIゲートウェイとは何ですか？', a: '複数のLLMプロバイダーを呼び出すための単一で一貫したAPIをアプリケーションに提供するルーティング層で、通常は元のAPIの上にフェイルオーバー、コスト追跡、レート制限を追加します。呼び出すのはゲートウェイで、プロバイダー固有のフォーマットと認証はそちらが処理します。この利点は、本番でプロバイダーが2社以上になって初めて現れます。' },
             { q: 'LiteLLMは本当に無料ですか？', a: '2026年8月時点のLiteLLM公式の価格ページによれば、オープンソース中核は無料かつセルフホストで、ライセンス費用はかかりません。どの利用量でもリクエストごとの上乗せはありません。SSO、SCIM、専任サポート、エアギャップ導入を含むEnterpriseは、リクエスト量に応じた年額の個別見積もりで、30日間の試用が付きます。' },
-            { q: 'OpenRouterはリクエストごとに課金しますか？', a: '直接には課金しません。OpenRouterの手数料はアカウントへの入金にかかり、Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産では5%です。別枠の5%のBYOK手数料は、BYOK経由の月間支出が従量課金で25,000ドル、エンタープライズで200,000ドルを超えた場合にのみ適用されます。' },
+            { q: 'OpenRouterはリクエストごとに課金しますか？', a: '直接には課金しません。OpenRouterの手数料はアカウントへの入金にかかり、Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産では5%です。別枠の5%のBYOK手数料は、BYOK経由の月間支出が従量課金で25,000ドル、エンタープライズで個別設定の枠を超えた場合にのみ適用されます。' },
             { q: 'Portkeyはまだ独立企業ですか？', a: 'いいえ。Palo Alto Networks自身のプレスリリースによれば、同社は2026年5月29日にPortkeyの買収を完了し、セキュリティ基盤Prisma AIRSの中核AIゲートウェイとして統合を進めています。2026年5月より前の価格やロードマップの情報は、古くなっている可能性があるものとして扱ってください。' },
-            { q: 'OpenRouterはまだ独立企業ですか？', a: 'いいえ。Stripeは2026年8月、OpenRouterの買収を発表したと報じられています（両社とも公式には確認していません）。規模は70億ドル超と報じられています。今のところ価格・手数料・製品面での変更は発表されていませんが、上のPortkeyの場合と同様、統合が進むにつれてOpenRouterのロードマップや条件も変わり得るものとして扱い、予算を組む前に最新の価格をOpenRouter自身に直接確認してください。' },
-            { q: '最も多くのプロバイダーに対応しているのはどれですか？', a: 'OpenRouterは2026年8月時点で自社サイトに380以上のモデルを掲載しています。LiteLLMのドキュメントは100以上のプロバイダー統合を挙げていますが、1つのプロバイダーが多数のモデルを提供するため、単位が異なります。Portkeyのゲートウェイ・リポジトリは以前1,600以上のLLMを掲げていましたが、買収を踏まえて再確認すべき数字です。' },
+            { q: 'OpenRouterはまだ独立企業ですか？', a: 'いいえ。Stripeは2026年8月19日にOpenRouterの買収を発表し、2026年11月10日に完了したと報じられています。規模は70億ドル超と報じられています。新しい所有者が条件を変更する可能性があるため、最新の条件はOpenRouterに直接確認してください。' },
+            { q: '最も多くのプロバイダーに対応しているのはどれですか？', a: 'OpenRouterの価格ページは2026年12月11日時点で700以上のモデルを掲載しています。LiteLLMのドキュメントは100以上のプロバイダー統合を挙げていますが、1つのプロバイダーが多数のモデルを提供するため、単位が異なります。Portkeyのゲートウェイ・リポジトリは以前1,600以上のLLMを掲げていましたが、買収を踏まえて再確認すべき数字です。' },
             { q: 'Portkeyをセルフホストできますか？', a: '買収前の価格ページによれば、Portkey/Prisma AIRSはEnterpriseプランでプライベートクラウド導入を提供していました。買収後の統合では初年度に導入形態が変わることが多いため、現行のセルフホスト条件はPalo Alto Networksに直接確認してください。' },
             { q: '3社のいずれかにアフィリエイト・プログラムはありますか？', a: '2026年8月時点で、LiteLLM、Portkey、OpenRouterのいずれについても、公開され確認可能なアフィリエイトや紹介プログラムは見つかりませんでした。本ページの製品リンクはすべて、PromptQuorumに収益をもたらさない通常の開示済みリンクです。状況が変われば、実際のプログラム条件に沿った開示を加えて本ページを更新します。' },
             { q: 'セルフホストとホスト型ゲートウェイはどう選び分けますか？', a: '月間モデル費用の5.5%と、小さな常駐サービスを運用する費用を比べてください。この損益分岐点より下なら、自分の時間を計算に入れるとOpenRouterのほうが安く済みます。上回るなら、絶対額ではセルフホストのLiteLLMが有利です。コンプライアンスの観点でもう一つの基準を加えてください。どのプロバイダーがリクエストを処理したかを示す必要があるなら、計算にかかわらずセルフホストです。' },
@@ -3202,6 +3207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto NetworksによるPortkey買収完了の発表', description: '買収完了日とPrisma AIRSへの統合方針。' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'GitHub上のPortkey-AI/gateway', description: 'オープンソースのゲートウェイ・リポジトリとプロバイダー数の記載。' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'StripeによるOpenRouter買収に関する報道。買収規模と表明された狙い。' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: '2026年11月10日の買収完了を伝える記事。' },
         ],
       },
       relatedReading: {
@@ -3220,9 +3226,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey：最適なLLMゲートウェイ 2026',
-      description: 'LLM APIゲートウェイとしてのLiteLLM、OpenRouter、Portkey/Prisma AIRSの比較。実際の価格、セルフホストの選択肢、フェイルオーバー制御、そして両ホスト型ベンダーのカテゴリーを変えた買収——Palo Alto NetworksによるPortkey買収と、StripeによるOpenRouter買収の発表。',
+      description: 'LLM APIゲートウェイとしてのLiteLLM、OpenRouter、Portkey/Prisma AIRSの比較。実際の価格、セルフホストの選択肢、フェイルオーバー制御、そして両ホスト型ベンダーのカテゴリーを変えた買収——Palo Alto NetworksによるPortkey買収と、StripeによるOpenRouter買収。',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/ja/local-llms/best-llm-api-gateway',
       inLanguage: 'ja',
       proficiencyLevel: 'Advanced',
@@ -3266,7 +3272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouterはリクエストごとに課金しますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '直接には課金しません。OpenRouterの手数料はアカウントへの入金にかかり、Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産では5%です。別枠の5%のBYOK手数料は、BYOK経由の月間支出が従量課金で25,000ドル、エンタープライズで200,000ドルを超えた場合にのみ適用されます。',
+              'text': '直接には課金しません。OpenRouterの手数料はアカウントへの入金にかかり、Stripeでのクレジット購入に約5.5%（最低0.80ドル）、暗号資産では5%です。別枠の5%のBYOK手数料は、BYOK経由の月間支出が従量課金で25,000ドル、エンタープライズで個別設定の枠を超えた場合にのみ適用されます。',
             },
           },
           {
@@ -3282,7 +3288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouterはまだ独立企業ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'いいえ。Stripeは2026年8月、OpenRouterの買収を発表したと報じられています（両社とも公式には確認していません）。規模は70億ドル超と報じられています。今のところ価格・手数料・製品面での変更は発表されていませんが、上のPortkeyの場合と同様、統合が進むにつれてOpenRouterのロードマップや条件も変わり得るものとして扱い、予算を組む前に最新の価格をOpenRouter自身に直接確認してください。',
+              'text': 'いいえ。Stripeは2026年8月19日にOpenRouterの買収を発表し、2026年11月10日に完了したと報じられています。規模は70億ドル超と報じられています。新しい所有者が条件を変更する可能性があるため、最新の条件はOpenRouterに直接確認してください。',
             },
           },
           {
@@ -3290,7 +3296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '最も多くのプロバイダーに対応しているのはどれですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'OpenRouterは2026年8月時点で自社サイトに380以上のモデルを掲載しています。LiteLLMのドキュメントは100以上のプロバイダー統合を挙げていますが、1つのプロバイダーが多数のモデルを提供するため、単位が異なります。Portkeyのゲートウェイ・リポジトリは以前1,600以上のLLMを掲げていましたが、買収を踏まえて再確認すべき数字です。',
+              'text': 'OpenRouterの価格ページは2026年12月11日時点で700以上のモデルを掲載しています。LiteLLMのドキュメントは100以上のプロバイダー統合を挙げていますが、1つのプロバイダーが多数のモデルを提供するため、単位が異なります。Portkeyのゲートウェイ・リポジトリは以前1,600以上のLLMを掲げていましたが、買収を踏まえて再確認すべき数字です。',
             },
           },
           {
@@ -3322,12 +3328,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: '最適なLLM APIゲートウェイ（2026年8月）',
+      name: '最適なLLM APIゲートウェイ（2026年）',
       inLanguage: 'ja',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: '総合最良 — 無料でセルフホストのオープンソース・プロキシ、100以上のプロバイダーAPI、リクエストごとの上乗せなし' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: '設定不要で最良のゲートウェイ — APIキー1つで380以上のモデル、入金額に約5.5%の手数料。2026年8月にStripeによる買収を発表' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: '設定不要で最良のゲートウェイ — APIキー1つで700以上のモデル、入金額に約5.5%の手数料。2026年11月からStripe傘下' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'エンタープライズ・セキュリティ購入 — Production版は月額49ドル、現在はPalo Alto NetworksのPrisma AIRSの一部' },
       ],
     },
@@ -3335,17 +3341,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   zh: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey：2026年最佳LLM网关',
-    seoTitle: '2026年最佳LLM API网关：选LiteLLM还是OpenRouter',
+    seoTitle: '2026最佳LLM API网关：LiteLLM等对比',
     metaDescription: 'LiteLLM的代理免费且可自托管，OpenRouter对充值收取约5.5%，Portkey现已并入Palo Alto的Prisma AIRS。',
     educationalLevel: 'Advanced',
     audience: '构建多模型LLM应用的开发者',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '阅读约11分钟',
     primaryTerm: 'LLM API网关',
     targetKeywords: [
@@ -3355,18 +3361,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '自托管LLM代理',
       'OpenRouter 手续费',
     ],
-    leadAnswerBlock: '**2026年，对多数开发者而言最佳的LLM API网关是LiteLLM：其开源代理免费、可自托管，通过一个兼容OpenAI的接口路由100多个提供方API，且不对每次请求加价。如果你想今天就用上380多个模型且完全不搭建基础设施，OpenRouter是更好的选择，代价是通过Stripe充值时约收取5.5%。Portkey已不再是独立网关：Palo Alto Networks于2026年5月29日完成收购，正将其并入Prisma AIRS安全平台。OpenRouter自己同样不再独立：据媒体报道，Stripe于2026年8月宣布收购OpenRouter（双方均未正式确认），交易规模据报超过70亿美元。**',
+    leadAnswerBlock: '**2026年，对多数开发者而言最佳的LLM API网关是LiteLLM：其开源代理免费、可自托管，通过一个兼容OpenAI的接口路由100多个提供方API，且不对每次请求加价。如果你想今天就用上700多个模型且完全不搭建基础设施，OpenRouter是更好的选择，代价是通过Stripe充值时约收取5.5%。Portkey已不再是独立网关：Palo Alto Networks于2026年5月29日完成收购，正将其并入Prisma AIRS安全平台。OpenRouter自己同样不再独立：Stripe于2026年8月19日宣布收购OpenRouter，据报道收购已于2026年11月10日完成。**',
     quickAnswerTop: {
       question: '2026年最佳的LLM API网关是哪一个？',
-      answer: '**能运维一个服务的团队选LiteLLM，不能的选OpenRouter。** LiteLLM的开源核心无论用量多大都不收费，并把路由逻辑与数据驻留留在你自己手中。OpenRouter免去全部基础设施工作，代价是对Stripe充值收取约5.5%（加密货币5%），以及超出免费额度后5%的BYOK费用——据媒体报道，它自己也正被Stripe收购，交易规模据报超过70亿美元（2026年8月报道，双方均未正式确认）。Portkey如今只作为Palo Alto Networks旗下Prisma AIRS平台内的AI网关提供——请把它当作企业安全采购来评估，而不是一款轻量工具。',
+      answer: '**能运维一个服务的团队选LiteLLM，不能的选OpenRouter。** LiteLLM的开源核心无论用量多大都不收费，并把路由逻辑与数据驻留留在你自己手中。OpenRouter免去全部基础设施工作，代价是对Stripe充值收取约5.5%（加密货币5%），以及超出免费额度后5%的BYOK费用——它自己现在也归Stripe所有（据报道收购于2026年11月10日完成）。Portkey如今只作为Palo Alto Networks旗下Prisma AIRS平台内的AI网关提供——请把它当作企业安全采购来评估，而不是一款轻量工具。',
       bullets: [
-        '**综合最佳：** LiteLLM — 免费、自托管，GitHub约5.75万星，100多个提供方API',
-        '**零配置最佳：** OpenRouter — 一个API密钥即可调用380多个模型，充值约收5.5%，据报道正被Stripe收购（未正式确认）',
+        '**综合最佳：** LiteLLM — 免费、自托管，GitHub约6.5万星，100多个提供方API',
+        '**零配置最佳：** OpenRouter — 一个API密钥即可调用700多个模型，充值约收5.5%，现归Stripe所有',
         '**企业安全采购：** Portkey / Prisma AIRS — Production版每月49美元，现属Palo Alto',
         '**盈亏平衡点：** 当每月模型支出的5.5%超过你的代理托管费用时，自托管更划算',
         '⚠️ 三家均无公开的联盟或推荐计划——本文所有链接均为普通产品链接',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: '核心要点', anchor: 'tldr' },
@@ -3392,11 +3398,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**LiteLLM的开源代理在任何用量下都免费** — 一个兼容OpenAI的端点背后接入100多个提供方API，支出跟踪、预算和限流都包含在免费版中。',
-          'OpenRouter不收订阅费，但对Stripe充值收取约5.5%（最低0.80美元）、加密货币5%，并在每月超过25,000美元（按量付费）或200,000美元（企业版）后收取5%的BYOK费用。',
-          '据媒体报道，Stripe于2026年8月宣布收购OpenRouter（双方均未正式确认），交易规模据报超过70亿美元——目前尚未宣布任何价格或产品变动，但应把它当作一家刚被收购的供应商来看待。',
+          'OpenRouter不收订阅费，但对Stripe充值收取约5.5%（最低0.80美元）、加密货币5%，并在每月超过25,000美元（按量付费）或定制额度（企业版）后收取5%的BYOK费用。',
+          'Stripe于2026年8月19日宣布收购OpenRouter，据报道收购已于2026年11月10日完成——新东家可能调整条款，请直接向OpenRouter确认现行条件。',
           'Portkey已被Palo Alto Networks收购（2026年5月29日完成），正并入Prisma AIRS——现在请把它当作企业安全采购。',
-          '截至2026年8月，LiteLLM的GitHub仓库约有5.75万星和1.1万个分支，是三者中最清晰的公开采用信号。',
-          'OpenRouter列出380多个模型，是从注册到跑通多模型调用最快的路径。',
+          '截至2026年12月11日，LiteLLM的GitHub仓库约有6.5万星和1.4万个分支，是三者中最清晰的公开采用信号。',
+          'OpenRouter列出700多个模型，是从注册到跑通多模型调用最快的路径。',
           '真实的盈亏平衡点：当每月模型支出的5.5%超过运维代理的成本时，自托管就更便宜。',
           '**完全不用网关的情况**：你只调用一个提供方，用量低且可预测，且没有接入第二家的计划。',
         ],
@@ -3410,18 +3416,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             '你本来就在运维服务，能够为代理打补丁——LiteLLM在任何用量下都不加价',
             '你每月的模型支出足够高，5%已是实打实的钱（超过约500美元/月时，就超过了多数小型托管账单）',
-            '你需要精确控制由哪个提供方处理失败请求——例如必须留在欧盟数据驻留边界内',
+            '希望路由规则和日志保存在自己的基础设施上（例如用于记录欧盟数据驻留边界）',
             '你需要气隙部署（LiteLLM Enterprise明确支持）',
           ],
           cloudIf: [
             '你没有DevOps人力，也不想背负一个在跑的服务',
-            '你想在一小时内调用380多个模型——OpenRouter只需要一个API密钥',
+            '你想在一小时内调用700多个模型——OpenRouter只需要一个API密钥',
             '你的支出足够小，相比省下的时间，约5.5%微不足道',
             '你本来就在采购Palo Alto Networks的安全产品，希望在Prisma AIRS内统一治理网关',
           ],
           quick: [
-            '免费且自托管 → **LiteLLM**（Apache许可的开源核心，约5.75万星）',
-            '零基础设施、今天就要模型 → **OpenRouter**（380多个模型，充值约5.5%）',
+            '免费且自托管 → **LiteLLM**（MIT许可的开源核心，约6.5万星）',
+            '零基础设施、今天就要模型 → **OpenRouter**（700多个模型，充值约5.5%）',
             '企业级AI安全治理 → **Portkey / Prisma AIRS**（Production每月49美元，Enterprise需咨询）',
             '一个提供方、低用量 → **不用网关** — 直接调用SDK',
           ],
@@ -3469,7 +3475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 维度: '最适合', LiteLLM: '希望完全掌控且不付手续费的自托管团队', OpenRouter: '无基础设施、快速开展多模型工作', 'Portkey (Prisma AIRS)': '已在采购Palo Alto安全产品的企业' },
           { 维度: '价格', LiteLLM: '免费（开源）；Enterprise按年、需咨询', OpenRouter: '无订阅；Stripe约5.5%，加密货币5%', 'Portkey (Prisma AIRS)': '免费版每月1万条日志；Production每月49美元；Enterprise需咨询' },
           { 维度: '自托管', LiteLLM: '支持——本就是核心设计，另有托管代理可选', OpenRouter: '不支持——仅托管API访问', 'Portkey (Prisma AIRS)': 'Enterprise提供私有云部署' },
-          { 维度: '提供方/模型', LiteLLM: '100多个提供方API', OpenRouter: '列出380多个模型', 'Portkey (Prisma AIRS)': '其仓库曾宣称超过1,600个LLM' },
+          { 维度: '提供方/模型', LiteLLM: '100多个提供方API', OpenRouter: '列出700多个模型', 'Portkey (Prisma AIRS)': '其仓库曾宣称超过1,600个LLM' },
           { 维度: '故障转移', LiteLLM: '支持——开源版可配置链路', OpenRouter: '支持——平台层自动处理', 'Portkey (Prisma AIRS)': '支持——所有档位均有回退与负载均衡' },
           { 维度: '成本跟踪', LiteLLM: '支持——开源版含支出跟踪与预算', OpenRouter: '支持——按请求的额度面板', 'Portkey (Prisma AIRS)': '支持——成本归因与虚拟密钥预算' },
           { 维度: '限流', LiteLLM: '支持——开源版', OpenRouter: '账户级全局限流（用户不可配置）', 'Portkey (Prisma AIRS)': 'Enterprise提供细粒度控制' },
@@ -3478,7 +3484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '2026年5月之前记录的价格已不再适用于Portkey。在引用旧文章或截图中的数字之前，请向Palo Alto Networks确认Prisma AIRS的现行条款。',
+            text: '2026年5月之前记录的价格已不再适用于Portkey。在引用旧文章或截图中的数字之前，请向Palo Alto Networks确认Prisma AIRS的现行条款。截至2026年12月11日，portkey.ai/pricing会跳转到一个未标价格的Palo Alto Networks页面，因此本文的Portkey价格为2026年8月27日的数据。',
           },
         ],
       },
@@ -3496,8 +3502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — 综合最佳网关',
-            tagline: '免费、自托管、GitHub约5.75万星——最接近事实标准的存在',
-            verdict: 'LiteLLM的核心代理免费且开源，通过一个兼容OpenAI的端点路由100多个提供方API。它是这里唯一不对模型支出按比例加价的选项，这正是它在有意义的用量下按绝对金额算最便宜的原因。约5.75万星和1.1万个分支（2026年8月）是三款工具中最强的维护信号——当你要把生产环境的路由层押注在一个两年后仍需有人维护的项目上时，这一点很重要。你确实要付出的成本是运维层面的：服务由你来跑、来监控、来升级。',
+            tagline: '免费、自托管、GitHub约6.5万星——最接近事实标准的存在',
+            verdict: 'LiteLLM的核心代理免费且开源，通过一个兼容OpenAI的端点路由100多个提供方API。它是这里唯一不对模型支出按比例加价的选项，这正是它在有意义的用量下按绝对金额算最便宜的原因。约6.5万星和1.4万个分支（2026年12月11日）是三款工具中最强的维护信号——当你要把生产环境的路由层押注在一个两年后仍需有人维护的项目上时，这一点很重要。你确实要付出的成本是运维层面的：服务由你来跑、来监控、来升级。',
             pros: [
               '没有按请求收费，也没有比例加价——任何用量下都免费',
               '故障转移链路、预算和限流全部包含在免费的开源版中',
@@ -3537,19 +3543,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — 零配置的最佳网关',
-            tagline: '一个API密钥调用380多个模型，无需运维任何服务器',
-            verdict: 'OpenRouter是从零到跑通一个多模型应用最快的路径：注册、拿到API密钥，当天就能调用其列出的380多个模型。这里没有订阅费——费用发生在给账户充值时，通过Stripe购买额度约收5.5%（最低0.80美元），用加密货币则为5%。5%的BYOK费用只有在每月经BYOK路由的支出超过25,000美元（按量付费）或200,000美元（企业版）后才开始计收，因此轻度使用不会产生额外费用。故障转移是自动的，但发生在平台层：某个提供方报错时，OpenRouter可以在你不配置任何链路的情况下转到等效模型。OpenRouter自己在2026年也据报易主了：据媒体报道，Stripe于8月宣布收购，交易规模据报超过70亿美元，但双方均未正式确认。目前尚未因此宣布任何价格或API变动，但下文对Portkey的那份复核提醒，如今同样适用于OpenRouter。',
+            tagline: '一个API密钥调用700多个模型，无需运维任何服务器',
+            verdict: 'OpenRouter是从零到跑通一个多模型应用最快的路径：注册、拿到API密钥，当天就能调用其列出的700多个模型。这里没有订阅费——费用发生在给账户充值时，通过Stripe购买额度约收5.5%（最低0.80美元），用加密货币则为5%。5%的BYOK费用只有在每月经BYOK路由的支出超过25,000美元（按量付费）或定制额度（企业版）后才开始计收，因此轻度使用不会产生额外费用。故障转移是自动的，但发生在平台层：某个提供方报错时，OpenRouter可以在你不配置任何链路的情况下转到等效模型。OpenRouter自己在2026年也易主了：Stripe于8月宣布收购，据报道已于11月10日完成。新东家可能调整条款，因此下文对Portkey的那份复核提醒，如今同样适用于OpenRouter。',
             pros: [
               '完全无需基础设施——一个API密钥就是全部准备工作',
-              '列出380多个模型，远超你手工能对接的数量',
+              '列出700多个模型，远超你手工能对接的数量',
               '无订阅费；轻度BYOK使用仍在免费额度内',
               '提供方之间自动故障转移，无需配置',
             ],
             cons: [
               '约5.5%的费用会累积，用量大时开销可观',
               '限流是账户级全局设置，用户无法自行配置',
-              '对由哪个提供方处理失败请求控制较弱——在严格的数据驻留要求下会成为问题',
-              '不再独立——据报道Stripe已于2026年宣布收购OpenRouter，随着整合推进，价格与路线图可能发生变化',
+              '路由是在托管服务上按请求或账户配置的，而非在你自己的基础设施上',
+              '不再独立——Stripe已于2026年收购OpenRouter，价格与路线图可能发生变化',
             ],
             affiliateLinks: [
               {
@@ -3619,7 +3625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: '该费用针对你购买的额度，而非每一次请求——OpenRouter另行计算的5%的BYOK费用，也只有在每月经BYOK路由的支出超过25,000美元（按量付费）或200,000美元（企业版）后才开始。在额度以内，BYOK不产生额外费用。',
+            text: '该费用针对你购买的额度，而非每一次请求——OpenRouter另行计算的5%的BYOK费用，也只有在每月经BYOK路由的支出超过25,000美元（按量付费）或定制额度（企业版）后才开始。在额度以内，BYOK不产生额外费用。OpenRouter还设有Business套餐，充值手续费为8%；表格按Standard套餐的5.5%计算。',
           },
         ],
         note: '如果你的每月模型支出高到让5%以上的加价在绝对金额上显著，就选LiteLLM。如果这笔费用低于运维一个代理所需的工程工时，就选OpenRouter。把同样的算术套用到硬件上，见[本地LLM成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
@@ -3639,20 +3645,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: '各网关如何处理故障转移？',
-        content: '**三者都支持提供方故障时的自动转移，区别在于由谁来写这条故障转移策略。** LiteLLM和Portkey都允许你在自己掌控的配置中定义故障转移链路与负载均衡规则。OpenRouter在平台层处理：某个提供方报错时，它可以自动转到等效模型，但你对具体转到哪一个控制得更粗。',
+        content: '**三者都支持在提供方故障时自动故障转移，区别在于策略放在哪里。**LiteLLM放在你自己服务器的配置中，Portkey放在其平台上。OpenRouter默认自动路由，也可以在设置中指定提供方顺序、限定可用提供方或关闭故障转移。',
         items: [
           '**LiteLLM** — 在你自己的配置中定义故障转移链路；对由哪个备用模型承接失败请求的控制最细',
           '**Portkey / Prisma AIRS** — 所有档位均提供自动回退与负载均衡，在平台上配置',
-          '**OpenRouter** — 平台层的提供方自动故障转移；没有链路需要配置，也不保证由哪个提供方接手',
+          '**OpenRouter** — 默认自动在提供方之间故障转移；顺序和允许名单可配置，也可关闭',
         ],
-        note: '对于必须严格规定由哪个备用模型承接失败请求的团队——例如必须留在欧盟数据驻留边界内——三者之中只有LiteLLM的自托管配置允许你自己写下这条策略。',
+        note: '如果对数据驻留有硬性要求，请逐项书面确认：LiteLLM运行在你自己的服务器上，OpenRouter的文档提供欧盟端点（eu.openrouter.ai）和提供方限制功能。参见[OpenRouter提供方路由](https://openrouter.ai/docs/guides/routing/provider-selection)。',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '谁该用哪个网关？',
         content: '**有基础设施的开发者应默认选择LiteLLM；想要免运维多模型访问的团队选OpenRouter；已处在Palo Alto技术栈内的企业应评估Prisma AIRS。** 在此之外，团队规模、合规要求以及对运维负担的容忍度决定其余部分。',
         items: [
-          '**跨多个模型做原型的独立开发者与小型初创** → OpenRouter。一个API密钥、380多个模型、没有服务器要照看。如果你用量大且对成本极敏感就别用，费用会累积。',
+          '**跨多个模型做原型的独立开发者与小型初创** → OpenRouter。一个API密钥、700多个模型、没有服务器要照看。如果你用量大且对成本极敏感就别用，费用会累积。',
           '**在生产环境运行多模型应用的平台团队** → 自托管LiteLLM。免费、社区默认，路由与数据驻留的控制权都留在你手上。没有运维服务的人力就别选。',
           '**已在采购Palo Alto Networks产品的企业** → Prisma AIRS内的Portkey。它现在是作为治理与安全层交付的，因此卖点与一年前不同。',
           '**需要气隙部署的受监管行业** → LiteLLM Enterprise明确支持；请直接向Palo Alto Networks确认Prisma AIRS当前的部署选项，因为收购后的整合会在短期内改变可提供的内容。另见[本地LLM的企业合规](/zh/local-llms/enterprise-compliance-local-llms)。',
@@ -3662,11 +3668,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: '欧盟、日本与中国的LLM网关',
-        content: '网关在哪里运行，决定了你的提示词去往何处。这使得在三大市场中，网关选型是一个合规决策，而不只是成本问题。',
+        content: '网关在哪里运行，决定了你的提示词去往何处。这使得在三大市场中，网关选型是一个合规决策，而不只是成本问题。以上为一般信息，不构成法律意见。',
         subsections: [
           {
             title: '中国（数据安全法）',
-            content: '在《数据安全法》与网信办（CAC）跨境数据规则之下，合规问题在于把提示词内容路由给境外模型提供方，而不在网关本身。面向中国大陆用户的部署通常在境内基础设施上运行网关，并且只路由到合规的境内模型，例如Qwen2.5或Baichuan。LiteLLM的自托管代理是这里可行的选项；OpenRouter自动转到任意可用提供方的行为，恰恰是CAC规则所不允许的。',
+            content: '在《数据安全法》与网信办（CAC）跨境数据规则之下，合规问题在于把提示词内容路由给境外模型提供方，而不在网关本身。面向中国大陆用户的部署通常在境内基础设施上运行网关，并且只路由到合规的境内模型，例如Qwen2.5或Baichuan。像LiteLLM这样的自托管代理更便于把路由限制在经批准的境内提供方；请让熟悉网信办（CAC）规定的律师确认你的方案。',
           },
           {
             title: '亚太地区（数据跨境）',
@@ -3701,7 +3707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '把GitHub星标当作功能对比',
-            whyItMatters: 'LiteLLM约5.75万星表明的是社区信任度，以及该项目两年后仍被维护的可能性，而不是它的功能比Portkey或OpenRouter更多。请看对比表，而不是采用度信号。',
+            whyItMatters: 'LiteLLM约6.5万星表明的是社区信任度，以及该项目两年后仍被维护的可能性，而不是它的功能比Portkey或OpenRouter更多。请看对比表，而不是采用度信号。',
           },
         ],
       },
@@ -3722,10 +3728,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: '什么是LLM API网关？', a: '它是一个路由层，为你的应用提供调用多个LLM提供方的统一一致API，通常还在原始API之上补充故障转移、成本跟踪与限流。你调用网关，由它处理各提供方特有的格式与认证。只有当生产环境中有不止一个提供方时，这份收益才会真正体现。' },
             { q: 'LiteLLM真的免费吗？', a: '根据LiteLLM自家价格页在2026年8月的说明，开源核心免费且可自托管，没有许可费用，任何用量下也不对每次请求加价。Enterprise档位（SSO、SCIM、专属支持、气隙部署）按你的请求量以年度定制报价，并包含30天试用。' },
-            { q: 'OpenRouter按请求收费吗？', a: '并非直接按请求收费。OpenRouter的费用发生在给账户充值时：通过Stripe购买额度约收5.5%，最低0.80美元；用加密货币则为5%。另有5%的BYOK费用，仅当每月经BYOK路由的支出在按量付费下超过25,000美元、或在企业版下超过200,000美元时才适用。' },
+            { q: 'OpenRouter按请求收费吗？', a: '并非直接按请求收费。OpenRouter的费用发生在给账户充值时：通过Stripe购买额度约收5.5%，最低0.80美元；用加密货币则为5%。另有5%的BYOK费用，仅当每月经BYOK路由的支出在按量付费下超过25,000美元、或在企业版下超过定制额度时才适用。' },
             { q: 'Portkey还是一家独立公司吗？', a: '不是。根据Palo Alto Networks自己的新闻稿，该公司已于2026年5月29日完成对Portkey的收购，并正将其作为核心AI网关并入Prisma AIRS安全平台。请把2026年5月之前的任何价格或路线图信息视为可能已经过时。' },
-            { q: 'OpenRouter还是一家独立公司吗？', a: '不是。据媒体报道，Stripe于2026年8月宣布收购OpenRouter（双方均未正式确认），交易规模据报超过70亿美元。目前尚未因此宣布任何价格、费率或产品变动，但与上文的Portkey一样，应将OpenRouter的路线图与条款视为可能随整合推进而改变，在据此做预算之前，请直接向OpenRouter确认当前价格。' },
-            { q: '哪个网关支持的提供方最多？', a: '截至2026年8月，OpenRouter在自家网站上列出380多个模型。LiteLLM的文档描述了100多个提供方集成——这是不同的计量单位，因为一个提供方会暴露许多模型。Portkey的网关仓库此前曾宣称超过1,600个LLM，但考虑到此次收购，这个数字应当重新核实。' },
+            { q: 'OpenRouter还是一家独立公司吗？', a: '不是。Stripe于2026年8月19日宣布收购OpenRouter，据报道收购已于2026年11月10日完成。与上文的Portkey一样，应将OpenRouter的路线图与条款视为可能随整合推进而改变，在据此做预算之前，请直接向OpenRouter确认当前价格。' },
+            { q: '哪个网关支持的提供方最多？', a: '截至2026年12月11日，OpenRouter价格页列出700多个模型。LiteLLM的文档描述了100多个提供方集成——这是不同的计量单位，因为一个提供方会暴露许多模型。Portkey的网关仓库此前曾宣称超过1,600个LLM，但考虑到此次收购，这个数字应当重新核实。' },
             { q: '可以自托管Portkey吗？', a: '根据收购前的价格页，Portkey/Prisma AIRS在Enterprise档位提供私有云部署。请直接向Palo Alto Networks确认当前的自托管条款，因为收购后的整合常常在第一年内改变部署选项。' },
             { q: '这三家有联盟计划吗？', a: '截至2026年8月，未发现LiteLLM、Portkey或OpenRouter有公开且可核查的联盟或推荐计划。本页所有产品链接都是普通的、已声明的链接，不会为PromptQuorum带来任何收益。若情况变化，本页会更新为与实际计划条款一致的披露说明。' },
             { q: '如何在自托管与托管网关之间做选择？', a: '把每月模型支出的5.5%与运维一个常驻小服务的成本相比较。低于这个盈亏平衡点时，把你的时间算进去后OpenRouter更便宜；高于它时，自托管的LiteLLM在绝对金额上取胜。再加一条合规判据：如果你必须能够说明由哪个提供方处理了某次请求，那么无论算术结果如何都应自托管。' },
@@ -3754,6 +3760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks完成对Portkey的收购', description: '收购完成日期与并入Prisma AIRS的整合计划。' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'GitHub上的Portkey-AI/gateway', description: '开源网关仓库及其宣称的提供方数量。' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: '关于Stripe收购OpenRouter的报道，含交易规模与公开说明的动机。' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: '关于收购于2026年11月10日完成的报道。' },
         ],
       },
       relatedReading: {
@@ -3772,9 +3779,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey：2026年最佳LLM网关',
-      description: '把LiteLLM、OpenRouter与Portkey/Prisma AIRS作为LLM API网关进行对比：真实价格、自托管选项、故障转移控制，以及改变了两家托管厂商品类的收购案——Palo Alto Networks收购Portkey，以及据报道Stripe收购OpenRouter（未正式确认）。',
+      description: '把LiteLLM、OpenRouter与Portkey/Prisma AIRS作为LLM API网关进行对比：真实价格、自托管选项、故障转移控制，以及改变了两家托管厂商品类的收购案——Palo Alto Networks收购Portkey，以及Stripe收购OpenRouter。',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/zh/local-llms/best-llm-api-gateway',
       inLanguage: 'zh',
       proficiencyLevel: 'Advanced',
@@ -3818,7 +3825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouter按请求收费吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '并非直接按请求收费。OpenRouter的费用发生在给账户充值时：通过Stripe购买额度约收5.5%，最低0.80美元；用加密货币则为5%。另有5%的BYOK费用，仅当每月经BYOK路由的支出在按量付费下超过25,000美元、或在企业版下超过200,000美元时才适用。',
+              'text': '并非直接按请求收费。OpenRouter的费用发生在给账户充值时：通过Stripe购买额度约收5.5%，最低0.80美元；用加密货币则为5%。另有5%的BYOK费用，仅当每月经BYOK路由的支出在按量付费下超过25,000美元、或在企业版下超过定制额度时才适用。',
             },
           },
           {
@@ -3834,7 +3841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouter还是一家独立公司吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '不是。据媒体报道，Stripe于2026年8月宣布收购OpenRouter（双方均未正式确认），交易规模据报超过70亿美元。目前尚未因此宣布任何价格、费率或产品变动，但与上文的Portkey一样，应将OpenRouter的路线图与条款视为可能随整合推进而改变，在据此做预算之前，请直接向OpenRouter确认当前价格。',
+              'text': '不是。Stripe于2026年8月19日宣布收购OpenRouter，据报道收购已于2026年11月10日完成。与上文的Portkey一样，应将OpenRouter的路线图与条款视为可能随整合推进而改变，在据此做预算之前，请直接向OpenRouter确认当前价格。',
             },
           },
           {
@@ -3842,7 +3849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '哪个网关支持的提供方最多？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '截至2026年8月，OpenRouter在自家网站上列出380多个模型。LiteLLM的文档描述了100多个提供方集成——这是不同的计量单位，因为一个提供方会暴露许多模型。Portkey的网关仓库此前曾宣称超过1,600个LLM，但考虑到此次收购，这个数字应当重新核实。',
+              'text': '截至2026年12月11日，OpenRouter价格页列出700多个模型。LiteLLM的文档描述了100多个提供方集成——这是不同的计量单位，因为一个提供方会暴露许多模型。Portkey的网关仓库此前曾宣称超过1,600个LLM，但考虑到此次收购，这个数字应当重新核实。',
             },
           },
           {
@@ -3874,12 +3881,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: '最佳LLM API网关（2026年8月）',
+      name: '最佳LLM API网关（2026年）',
       inLanguage: 'zh',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: '综合最佳 — 免费、可自托管的开源代理，100多个提供方API，不按请求加价' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: '零配置最佳网关 — 一个API密钥调用380多个模型，充值约收5.5%；据报道Stripe于2026年8月宣布收购（未正式确认）' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: '零配置最佳网关 — 一个API密钥调用700多个模型，充值约收5.5%；2026年11月起归Stripe所有' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: '企业安全采购 — Production版每月49美元，现为Palo Alto Networks Prisma AIRS的一部分' },
       ],
     },
@@ -3887,17 +3894,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   ar: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM مقابل OpenRouter مقابل Portkey: أفضل بوابة LLM 2026',
     seoTitle: 'أفضل بوابة API لنماذج LLM 2026: LiteLLM أم OpenRouter',
-    metaDescription: 'وكيل LiteLLM مجاني وذاتي الاستضافة، وOpenRouter يقتطع نحو 5.5% عند شراء الرصيد، وPortkey صار جزءاً من Prisma AIRS لدى Palo Alto. تحقّق: أغسطس 2026.',
+    metaDescription: 'وكيل LiteLLM مجاني وذاتي الاستضافة، وOpenRouter يقتطع نحو 5.5% عند شراء الرصيد، وPortkey صار جزءاً من Prisma AIRS لدى Palo Alto.',
     educationalLevel: 'Advanced',
     audience: 'المطوّرون الذين يبنون تطبيقات LLM متعددة النماذج',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11 دقائق للقراءة',
     primaryTerm: 'بوابة API لنماذج LLM',
     targetKeywords: [
@@ -3907,18 +3914,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'وكيل LLM ذاتي الاستضافة',
       'رسوم OpenRouter',
     ],
-    leadAnswerBlock: '**‏LiteLLM هو أفضل بوابة API لنماذج LLM لمعظم المطوّرين في 2026: الوكيل مفتوح المصدر مجاني وذاتي الاستضافة، ويوجّه أكثر من 100 واجهة برمجية لمزوّدين عبر واجهة واحدة متوافقة مع OpenAI، دون أي هامش إضافي لكل طلب. أما OpenRouter فهو الخيار الأفضل إن أردت الوصول اليوم إلى أكثر من 380 نموذجاً بلا أي بنية تحتية، مقابل نحو 5.5% على مشتريات الرصيد عبر Stripe. ولم يعد Portkey بوابة مستقلة: أتمّت Palo Alto Networks الاستحواذ عليه في 29 مايو 2026 وتدمجه ضمن منصّة الأمن Prisma AIRS. ولم يعد OpenRouter نفسه مستقلاً كذلك: أفادت تقارير إعلامية بأن Stripe أعلنت في أغسطس 2026 استحواذها عليه في صفقة قُدِّرت بأكثر من 7 مليارات دولار، لم تؤكّدها أي من الشركتين رسمياً.**',
+    leadAnswerBlock: '**‏LiteLLM هو أفضل بوابة API لنماذج LLM لمعظم المطوّرين في 2026: الوكيل مفتوح المصدر مجاني وذاتي الاستضافة، ويوجّه أكثر من 100 واجهة برمجية لمزوّدين عبر واجهة واحدة متوافقة مع OpenAI، دون أي هامش إضافي لكل طلب. أما OpenRouter فهو الخيار الأفضل إن أردت الوصول اليوم إلى أكثر من 700 نموذجاً بلا أي بنية تحتية، مقابل نحو 5.5% على مشتريات الرصيد عبر Stripe. ولم يعد Portkey بوابة مستقلة: أتمّت Palo Alto Networks الاستحواذ عليه في 29 مايو 2026 وتدمجه ضمن منصّة الأمن Prisma AIRS. ولم يعد OpenRouter نفسه مستقلاً كذلك: أعلنت Stripe استحواذها عليه في 19 أغسطس 2026، وأفادت تقارير بأن الصفقة اكتملت في 10 نوفمبر 2026.**',
     quickAnswerTop: {
       question: 'ما أفضل بوابة API لنماذج LLM في 2026؟',
-      answer: '**‏LiteLLM هو الأنسب للفرق القادرة على تشغيل خدمة، وOpenRouter للفرق غير القادرة على ذلك.** لا تكلّف نواة LiteLLM مفتوحة المصدر شيئاً مهما بلغ حجم الاستخدام، وتُبقي منطق التوجيه ومكان بقاء البيانات تحت سيطرتك. ويُلغي OpenRouter عمل البنية التحتية بالكامل مقابل نحو 5.5% على مشتريات الرصيد عبر Stripe (و5% عبر العملات الرقمية)، إضافة إلى رسوم BYOK بنسبة 5% فوق الحد المجاني — وهو نفسه بصدد استحواذ مُتداوَل من Stripe وفق تقارير إعلامية، في صفقة قُدِّرت بأكثر من 7 مليارات دولار (أُفيد بها في أغسطس 2026، دون تأكيد رسمي). ولا يتوفّر Portkey اليوم إلا كبوابة ذكاء اصطناعي داخل منصّة Prisma AIRS التابعة لـPalo Alto Networks، فقيّمه بوصفه شراءً أمنياً مؤسسياً لا أداة خفيفة.',
+      answer: '**‏LiteLLM هو الأنسب للفرق القادرة على تشغيل خدمة، وOpenRouter للفرق غير القادرة على ذلك.** لا تكلّف نواة LiteLLM مفتوحة المصدر شيئاً مهما بلغ حجم الاستخدام، وتُبقي منطق التوجيه ومكان بقاء البيانات تحت سيطرتك. ويُلغي OpenRouter عمل البنية التحتية بالكامل مقابل نحو 5.5% على مشتريات الرصيد عبر Stripe (و5% عبر العملات الرقمية)، إضافة إلى رسوم BYOK بنسبة 5% فوق الحد المجاني — وهو نفسه مملوك الآن لشركة Stripe (أُفيد باكتمال الصفقة في 10 نوفمبر 2026). ولا يتوفّر Portkey اليوم إلا كبوابة ذكاء اصطناعي داخل منصّة Prisma AIRS التابعة لـPalo Alto Networks، فقيّمه بوصفه شراءً أمنياً مؤسسياً لا أداة خفيفة.',
       bullets: [
-        '**الأفضل إجمالاً:** LiteLLM — مجاني وذاتي الاستضافة، نحو 57.5 ألف نجمة على GitHub، وأكثر من 100 واجهة برمجية لمزوّدين',
-        '**الأفضل بلا إعداد:** OpenRouter — أكثر من 380 نموذجاً بمفتاح API واحد، برسوم نحو 5.5% على الرصيد، واستحواذ Stripe عليه متداول إعلامياً (غير مؤكَّد)',
+        '**الأفضل إجمالاً:** LiteLLM — مجاني وذاتي الاستضافة، نحو 65 ألف نجمة على GitHub، وأكثر من 100 واجهة برمجية لمزوّدين',
+        '**الأفضل بلا إعداد:** OpenRouter — أكثر من 700 نموذجاً بمفتاح API واحد، برسوم نحو 5.5% على الرصيد، وهو مملوك الآن لشركة Stripe',
         '**شراء أمني مؤسسي:** Portkey / Prisma AIRS — 49 دولاراً شهرياً لخطة Production، وهو الآن ضمن Palo Alto',
         '**نقطة التعادل:** تصبح الاستضافة الذاتية أوفر حين تتجاوز نسبة 5.5% من إنفاقك الشهري على النماذج فاتورة استضافة الوكيل',
         '⚠️ لا يملك أي من الثلاثة برنامج إحالة أو شراكة عامّاً — وكل الروابط هنا روابط منتج عادية',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: 'الخلاصة', anchor: 'tldr' },
@@ -3944,11 +3951,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**وكيل LiteLLM مفتوح المصدر مجاني عند أي حجم استخدام** — أكثر من 100 واجهة برمجية لمزوّدين خلف نقطة نهاية واحدة متوافقة مع OpenAI، مع تتبّع الإنفاق والميزانيات وتحديد المعدّل ضمن الخطة المجانية.',
-          'لا يفرض OpenRouter اشتراكاً، لكنه يقتطع نحو 5.5% على مشتريات الرصيد عبر Stripe (بحد أدنى 0.80 دولار)، و5% عبر العملات الرقمية، إضافة إلى رسوم BYOK بنسبة 5% فوق 25,000 دولار شهرياً (الدفع حسب الاستخدام) أو 200,000 دولار شهرياً (للمؤسسات).',
-          'أفادت تقارير إعلامية بأن Stripe أعلنت في أغسطس 2026 استحواذها على OpenRouter (لم تؤكّد أي من الشركتين ذلك رسمياً) في صفقة قُدِّرت بأكثر من 7 مليارات دولار — لم يُعلَن حتى الآن عن أي تغيير في الأسعار أو المنتج، لكن تعامل مع المزوّد كما تتعامل مع أي جهة استُحوذ عليها حديثاً.',
+          'لا يفرض OpenRouter اشتراكاً، لكنه يقتطع نحو 5.5% على مشتريات الرصيد عبر Stripe (بحد أدنى 0.80 دولار)، و5% عبر العملات الرقمية، إضافة إلى رسوم BYOK بنسبة 5% فوق 25,000 دولار شهرياً (الدفع حسب الاستخدام) أو حدّ مخصّص (للمؤسسات).',
+          'أعلنت Stripe استحواذها على OpenRouter في 19 أغسطس 2026، وأفادت تقارير بأن الصفقة اكتملت في 10 نوفمبر 2026 — تعامل مع المزوّد كما تتعامل مع أي جهة استُحوذ عليها حديثاً.',
           'استحوذت Palo Alto Networks على Portkey (اكتمل في 29 مايو 2026) وتدمجه في Prisma AIRS — تعامل معه الآن بوصفه شراءً أمنياً مؤسسياً.',
-          'يضمّ مستودع LiteLLM على GitHub نحو 57.5 ألف نجمة و11 ألف نسخة معدّلة حتى أغسطس 2026 — وهو أوضح مؤشر عام على التبنّي بين الثلاثة.',
-          'يعرض OpenRouter أكثر من 380 نموذجاً، وهو أسرع طريق من التسجيل إلى استدعاء متعدد النماذج يعمل فعلياً.',
+          'يضمّ مستودع LiteLLM على GitHub نحو 65 ألف نجمة و14 ألف نسخة معدّلة حتى 11 ديسمبر 2026 — وهو أوضح مؤشر عام على التبنّي بين الثلاثة.',
+          'يعرض OpenRouter أكثر من 700 نموذجاً، وهو أسرع طريق من التسجيل إلى استدعاء متعدد النماذج يعمل فعلياً.',
           'نقطة التعادل الصادقة: تصبح الاستضافة الذاتية أرخص فور أن تتجاوز نسبة 5.5% من إنفاقك الشهري على النماذج تكلفة تشغيل الوكيل.',
           '**استغنِ عن البوابة تماماً** إن كنت تستدعي مزوّداً واحداً بحجم منخفض ويمكن التنبؤ به، ولا تخطّط لإضافة مزوّد ثانٍ.',
         ],
@@ -3962,18 +3969,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'أنت تشغّل خدمات بالفعل وتستطيع صيانة وكيل — لا يضيف LiteLLM أي هامش عند أي حجم',
             'إنفاقك الشهري على النماذج مرتفع بما يكفي ليصبح 5% مبلغاً حقيقياً (فوق نحو 500 دولار شهرياً يتجاوز ذلك معظم فواتير الاستضافة الصغيرة)',
-            'تحتاج إلى تحديد المزوّد الذي يعالج الطلب الفاشل بدقّة — مثل البقاء داخل حدود إقامة البيانات في الاتحاد الأوروبي',
+            'تريد أن تبقى قواعد التوجيه والسجلات على بنيتك التحتية، مثلاً لتوثيق حدود إقامة البيانات داخل الاتحاد الأوروبي',
             'تحتاج إلى نشر معزول عن الشبكة (يدعمه LiteLLM Enterprise صراحةً)',
           ],
           cloudIf: [
             'لا تملك طاقة DevOps ولا ترغب في تحمّل خدمة قيد التشغيل',
-            'تريد استدعاء أكثر من 380 نموذجاً خلال ساعة — لا يحتاج OpenRouter سوى مفتاح API',
+            'تريد استدعاء أكثر من 700 نموذجاً خلال ساعة — لا يحتاج OpenRouter سوى مفتاح API',
             'إنفاقك متواضع بما يكفي ليصبح نحو 5.5% أمراً هامشياً مقابل الوقت الموفَّر',
             'أنت تشتري بالفعل أدوات أمن من Palo Alto Networks وتريد حوكمة البوابة داخل Prisma AIRS',
           ],
           quick: [
-            'مجاني وذاتي الاستضافة → **LiteLLM** (نواة مفتوحة المصدر برخصة Apache، نحو 57.5 ألف نجمة)',
-            'بلا بنية تحتية ونماذج اليوم → **OpenRouter** (أكثر من 380 نموذجاً، رسوم نحو 5.5% على الرصيد)',
+            'مجاني وذاتي الاستضافة → **LiteLLM** (نواة مفتوحة المصدر برخصة MIT، نحو 65 ألف نجمة)',
+            'بلا بنية تحتية ونماذج اليوم → **OpenRouter** (أكثر من 700 نموذجاً، رسوم نحو 5.5% على الرصيد)',
             'حوكمة أمن الذكاء الاصطناعي للمؤسسات → **Portkey / Prisma AIRS** (49 دولاراً شهرياً لخطة Production، والمؤسسات بالطلب)',
             'مزوّد واحد وحجم منخفض → **بلا بوابة** — استدعِ حزمة التطوير مباشرةً',
           ],
@@ -4021,7 +4028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { المعيار: 'الأنسب لـ', LiteLLM: 'فرق تستضيف ذاتياً وتريد تحكّماً كاملاً بلا رسوم', OpenRouter: 'عمل سريع متعدد النماذج بلا بنية تحتية', 'Portkey (Prisma AIRS)': 'مؤسسات تشتري بالفعل أمن Palo Alto' },
           { المعيار: 'السعر', LiteLLM: 'مجاني (مفتوح المصدر)؛ والمؤسسات سنوياً بالطلب', OpenRouter: 'بلا اشتراك؛ نحو 5.5% عبر Stripe و5% بالعملات الرقمية', 'Portkey (Prisma AIRS)': 'مجاني 10 آلاف سجل شهرياً؛ 49 دولاراً شهرياً لـProduction؛ والمؤسسات بالطلب' },
           { المعيار: 'الاستضافة الذاتية', LiteLLM: 'نعم — هي التصميم الأساسي، مع وكيل مُدار اختياري', OpenRouter: 'لا — وصول عبر واجهة مُستضافة فقط', 'Portkey (Prisma AIRS)': 'نشر على سحابة خاصة في خطة المؤسسات' },
-          { المعيار: 'المزوّدون / النماذج', LiteLLM: 'أكثر من 100 واجهة برمجية لمزوّدين', OpenRouter: 'أكثر من 380 نموذجاً معروضاً', 'Portkey (Prisma AIRS)': 'أعلن مستودعه سابقاً أكثر من 1600 نموذج' },
+          { المعيار: 'المزوّدون / النماذج', LiteLLM: 'أكثر من 100 واجهة برمجية لمزوّدين', OpenRouter: 'أكثر من 700 نموذجاً معروضاً', 'Portkey (Prisma AIRS)': 'أعلن مستودعه سابقاً أكثر من 1600 نموذج' },
           { المعيار: 'التحويل عند الأعطال', LiteLLM: 'نعم — سلاسل قابلة للضبط في النسخة المفتوحة', OpenRouter: 'نعم — تلقائي على مستوى المنصّة', 'Portkey (Prisma AIRS)': 'نعم — بدائل وموازنة حمل في كل الخطط' },
           { المعيار: 'تتبّع التكلفة', LiteLLM: 'نعم — تتبّع للإنفاق وميزانيات في النسخة المفتوحة', OpenRouter: 'نعم — لوحة رصيد لكل طلب', 'Portkey (Prisma AIRS)': 'نعم — توزيع للتكلفة وميزانيات لكل مفتاح افتراضي' },
           { المعيار: 'تحديد المعدّل', LiteLLM: 'نعم — في النسخة المفتوحة', OpenRouter: 'عام على مستوى الحساب (غير قابل للضبط)', 'Portkey (Prisma AIRS)': 'تحكّم دقيق في خطة المؤسسات' },
@@ -4030,7 +4037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'الأسعار المسجَّلة قبل مايو 2026 لم تعد تصف Portkey. تأكّد من شروط Prisma AIRS الحالية لدى Palo Alto Networks قبل اقتباس أي رقم من مقال أو لقطة شاشة قديمة.',
+            text: 'الأسعار المسجَّلة قبل مايو 2026 لم تعد تصف Portkey. تأكّد من شروط Prisma AIRS الحالية لدى Palo Alto Networks قبل اقتباس أي رقم من مقال أو لقطة شاشة قديمة. حتى 11 ديسمبر 2026 يعيد الرابط portkey.ai/pricing التوجيه إلى صفحة لدى Palo Alto Networks لا تعرض أسعاراً، لذا فأسعار Portkey هنا تعود إلى 27 أغسطس 2026.',
           },
         ],
       },
@@ -4048,8 +4055,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — أفضل بوابة إجمالاً',
-            tagline: 'مجاني وذاتي الاستضافة، نحو 57.5 ألف نجمة على GitHub — الأقرب إلى معيار فعلي',
-            verdict: 'وكيل LiteLLM الأساسي مجاني ومفتوح المصدر، ويوجّه أكثر من 100 واجهة برمجية لمزوّدين عبر نقطة نهاية متوافقة مع OpenAI. وهو الخيار الوحيد هنا بلا هامش نسبي على إنفاق النماذج، وهذا تحديداً ما يجعله الأرخص بالقيمة المطلقة عند أي حجم استخدام معتبر. ونحو 57.5 ألف نجمة و11 ألف نسخة معدّلة (أغسطس 2026) هي أقوى مؤشر عام على استمرار الصيانة بين الأدوات الثلاث — وهو أمر يهمّ حين تراهن بطبقة توجيه إنتاجية على مشروع يُفترض أن يظلّ مصاناً بعد عامين. أما الكلفة التي تدفعها فعلاً فتشغيلية: أنت من يشغّل الخدمة ويراقبها ويحدّثها.',
+            tagline: 'مجاني وذاتي الاستضافة، نحو 65 ألف نجمة على GitHub — الأقرب إلى معيار فعلي',
+            verdict: 'وكيل LiteLLM الأساسي مجاني ومفتوح المصدر، ويوجّه أكثر من 100 واجهة برمجية لمزوّدين عبر نقطة نهاية متوافقة مع OpenAI. وهو الخيار الوحيد هنا بلا هامش نسبي على إنفاق النماذج، وهذا تحديداً ما يجعله الأرخص بالقيمة المطلقة عند أي حجم استخدام معتبر. ونحو 65 ألف نجمة و14 ألف نسخة معدّلة (11 ديسمبر 2026) هي أقوى مؤشر عام على استمرار الصيانة بين الأدوات الثلاث — وهو أمر يهمّ حين تراهن بطبقة توجيه إنتاجية على مشروع يُفترض أن يظلّ مصاناً بعد عامين. أما الكلفة التي تدفعها فعلاً فتشغيلية: أنت من يشغّل الخدمة ويراقبها ويحدّثها.',
             pros: [
               'لا رسوم لكل طلب ولا نسبة مئوية — مجاني عند أي حجم',
               'سلاسل التحويل عند الأعطال والميزانيات وحدود المعدّل كلها في النسخة المجانية مفتوحة المصدر',
@@ -4089,19 +4096,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — أفضل بوابة بلا إعداد',
-            tagline: 'أكثر من 380 نموذجاً بمفتاح API واحد، وبلا أي خادم تشغّله',
-            verdict: 'يمثّل OpenRouter أسرع طريق من الصفر إلى تطبيق متعدد النماذج يعمل فعلياً: سجّل، واحصل على مفتاح API، واستدعِ في اليوم نفسه أكثر من 380 نموذجاً معروضاً. ولا يوجد اشتراك — فالرسم يقع على شحن الحساب، بنحو 5.5% على مشتريات الرصيد عبر Stripe (بحد أدنى 0.80 دولار) أو 5% عبر العملات الرقمية. أما رسم BYOK البالغ 5% فلا يُطبَّق إلا بعد تجاوز الإنفاق الشهري المُوجَّه عبر BYOK حاجز 25,000 دولار (الدفع حسب الاستخدام) أو 200,000 دولار (خطة المؤسسات)، أي أن الاستخدام الخفيف لا يدفع شيئاً إضافياً هناك. والتحويل عند الأعطال تلقائي لكنه على مستوى المنصّة: فحين يفشل مزوّد، يستطيع OpenRouter التوجيه إلى نموذج مكافئ دون أن تضبط أنت السلسلة. وقد تغيّرت ملكية OpenRouter نفسه في 2026 وفق تقارير إعلامية: أفادت التقارير بأن Stripe أعلنت في أغسطس استحواذها عليه في صفقة قُدِّرت بأكثر من 7 مليارات دولار، لم تؤكّدها أي من الشركتين رسمياً. ولم يُعلَن حتى الآن عن أي تغيير في الأسعار أو الواجهة البرمجية، لكن الحذر نفسه في إعادة التحقّق الذي ينطبق على Portkey أدناه صار ينطبق هنا أيضاً.',
+            tagline: 'أكثر من 700 نموذجاً بمفتاح API واحد، وبلا أي خادم تشغّله',
+            verdict: 'يمثّل OpenRouter أسرع طريق من الصفر إلى تطبيق متعدد النماذج يعمل فعلياً: سجّل، واحصل على مفتاح API، واستدعِ في اليوم نفسه أكثر من 700 نموذجاً معروضاً. ولا يوجد اشتراك — فالرسم يقع على شحن الحساب، بنحو 5.5% على مشتريات الرصيد عبر Stripe (بحد أدنى 0.80 دولار) أو 5% عبر العملات الرقمية. أما رسم BYOK البالغ 5% فلا يُطبَّق إلا بعد تجاوز الإنفاق الشهري المُوجَّه عبر BYOK حاجز 25,000 دولار (الدفع حسب الاستخدام) أو حدّ مخصّص (خطة المؤسسات)، أي أن الاستخدام الخفيف لا يدفع شيئاً إضافياً هناك. والتحويل عند الأعطال تلقائي لكنه على مستوى المنصّة: فحين يفشل مزوّد، يستطيع OpenRouter التوجيه إلى نموذج مكافئ دون أن تضبط أنت السلسلة. وقد تغيّرت ملكية OpenRouter نفسه في 2026: أعلنت Stripe الاستحواذ في أغسطس، وأفادت تقارير باكتماله في 10 نوفمبر. تأكّد من الشروط الحالية مباشرةً لدى OpenRouter، فقد يغيّرها المالك الجديد.',
             pros: [
               'بلا أي بنية تحتية — مفتاح API واحد هو كل الإعداد',
-              'أكثر من 380 نموذجاً معروضاً، وهو أكثر بكثير مما ستدمجه يدوياً',
+              'أكثر من 700 نموذجاً معروضاً، وهو أكثر بكثير مما ستدمجه يدوياً',
               'بلا اشتراك؛ والاستخدام الخفيف لـBYOK يبقى ضمن الحد المجاني',
               'تحويل تلقائي بين المزوّدين عند الأعطال بلا أي ضبط',
             ],
             cons: [
               'رسم الـ5.5% تقريباً يتراكم ويصبح مكلفاً عند الحجم الكبير',
               'تحديد المعدّل عام على مستوى الحساب وغير قابل للضبط من جانبك',
-              'تحكّم أقل بالمزوّد الذي يعالج الطلب الفاشل — وهي مشكلة تحت قواعد صارمة لإقامة البيانات',
-              'لم يعد مستقلاً — أفادت تقارير بأن Stripe أعلنت استحواذها على OpenRouter في 2026، وقد تتغيّر الأسعار وخارطة الطريق مع تقدّم الدمج',
+              'يُضبط التوجيه لكل طلب أو حساب في خدمة مستضافة، لا على بنية تحتية تديرها بنفسك',
+              'لم يعد مستقلاً — استحوذت Stripe على OpenRouter في 2026، وقد تتغيّر الأسعار وخارطة الطريق',
             ],
             affiliateLinks: [
               {
@@ -4171,7 +4178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: 'يُطبَّق الرسم على الرصيد الذي تشتريه لا على كل طلب — كما أن رسم BYOK المنفصل البالغ 5% لا يبدأ إلا فوق 25,000 دولار شهرياً من الإنفاق المُوجَّه عبر BYOK (الدفع حسب الاستخدام) أو 200,000 دولار شهرياً (للمؤسسات). ودون هذا الحد لا يكلّف BYOK شيئاً إضافياً.',
+            text: 'يُطبَّق الرسم على الرصيد الذي تشتريه لا على كل طلب — كما أن رسم BYOK المنفصل البالغ 5% لا يبدأ إلا فوق 25,000 دولار شهرياً من الإنفاق المُوجَّه عبر BYOK (الدفع حسب الاستخدام) أو حدّ مخصّص (للمؤسسات). ودون هذا الحد لا يكلّف BYOK شيئاً إضافياً. لدى OpenRouter أيضاً خطة Business برسوم 8% على مشتريات الرصيد؛ ويستند الجدول إلى رسوم خطة Standard البالغة 5.5%.',
           },
         ],
         note: 'استخدم LiteLLM إن كان إنفاقك الشهري على النماذج مرتفعاً بما يكفي ليصبح هامش 5% وأكثر مبلغاً معتبراً بالقيمة المطلقة. واستخدم OpenRouter إن كان الرسم أقل من ساعات الهندسة اللازمة لتشغيل وكيل. ولتطبيق الحساب نفسه على العتاد، راجع [حاسبة تكلفة نماذج LLM المحلية](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -4191,20 +4198,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: 'كيف تعالج كل بوابة التحويل عند الأعطال؟',
-        content: '**الثلاث جميعها تدعم التحويل التلقائي عند فشل مزوّد، والفرق في من يكتب سياسة التحويل.** فـLiteLLM وPortkey يتيحان لك تعريف سلاسل التحويل وقواعد موازنة الحمل في إعداد تتحكّم أنت به. أما OpenRouter فيعالج ذلك على مستوى المنصّة: فحين يفشل مزوّد يمكنه التوجيه تلقائياً إلى نموذج مكافئ، مع تحكّم أقل دقّة في تحديد أيّها.',
+        content: '**تدعم الثلاثة التحويل التلقائي عند تعطّل مزوّد، والفرق هو مكان حفظ السياسة.** يحفظها LiteLLM في إعدادات خوادمك، ويحفظها Portkey في منصته. أما OpenRouter فيوجّه تلقائياً افتراضياً، وتتيح إعداداته تحديد ترتيب المزوّدين أو حصرهم أو إيقاف التحويل.',
         items: [
           '**LiteLLM** — سلاسل تحويل مُعرَّفة في إعدادك أنت؛ وأدقّ تحكّم بالنموذج البديل الذي يعالج الطلب الفاشل',
           '**Portkey / Prisma AIRS** — بدائل تلقائية وموازنة حمل متاحة في كل الخطط، وتُضبط من المنصّة',
-          '**OpenRouter** — تحويل تلقائي بين المزوّدين على مستوى المنصّة؛ بلا سلسلة تضبطها وبلا ضمان بشأن المزوّد الذي يتولّى المهمّة',
+          '**OpenRouter** — تحويل تلقائي بين المزوّدين افتراضياً؛ الترتيب وقائمة المسموح بهم قابلان للضبط، ويمكن إيقاف التحويل',
         ],
-        note: 'للفرق التي لديها اشتراط صارم بشأن النموذج البديل الذي يخدم طلباً فاشلاً — كالبقاء داخل حدود إقامة البيانات في الاتحاد الأوروبي مثلاً — فإن الإعداد ذاتي الاستضافة لـLiteLLM هو الوحيد بين الثلاثة الذي يتيح لك كتابة تلك السياسة بنفسك.',
+        note: 'إن كان لديك شرط صارم لإقامة البيانات فتحقّق من كل خيار كتابياً: يعمل LiteLLM على خوادمك، ويوثّق OpenRouter نقطة نهاية أوروبية (eu.openrouter.ai) وقيوداً على المزوّدين. راجع [توجيه المزوّدين في OpenRouter](https://openrouter.ai/docs/guides/routing/provider-selection).',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'من ينبغي أن يستخدم كل بوابة؟',
         content: '**ينبغي للمطوّرين الذين يملكون بنية تحتية أن يختاروا LiteLLM افتراضياً؛ وللفرق التي تريد وصولاً متعدد النماذج بلا تشغيل أن تختار OpenRouter؛ وللمؤسسات داخل منظومة Palo Alto أن تقيّم Prisma AIRS.** وما عدا ذلك يحسمه حجم الفريق ومتطلبات الامتثال ومدى احتمال العبء التشغيلي.',
         items: [
-          '**المطوّرون المنفردون والشركات الناشئة الصغيرة الذين يجرّبون عدّة نماذج** ← OpenRouter. مفتاح API واحد، وأكثر من 380 نموذجاً، وبلا خادم ترعاه. تجنّبه إن كنت شديد الحساسية للتكلفة عند حجم كبير، فالرسم يتراكم.',
+          '**المطوّرون المنفردون والشركات الناشئة الصغيرة الذين يجرّبون عدّة نماذج** ← OpenRouter. مفتاح API واحد، وأكثر من 700 نموذجاً، وبلا خادم ترعاه. تجنّبه إن كنت شديد الحساسية للتكلفة عند حجم كبير، فالرسم يتراكم.',
           '**فرق المنصّات التي تشغّل تطبيقات متعددة النماذج في الإنتاج** ← LiteLLM ذاتي الاستضافة. مجاني، وهو خيار المجتمع الافتراضي، وتحتفظ بالتحكّم بالتوجيه وبمكان بقاء البيانات. تجنّبه إن لم تكن لديك طاقة لتشغيل خدمة.',
           '**المؤسسات التي تشتري بالفعل منتجات Palo Alto Networks** ← Portkey داخل Prisma AIRS. فهو يُقدَّم الآن طبقةَ حوكمة وأمن، أي أن العرض يختلف عمّا كان قبل عام.',
           '**القطاعات الخاضعة للتنظيم التي تحتاج نشراً معزولاً عن الشبكة** ← يدعم LiteLLM Enterprise ذلك صراحةً؛ وتأكّد من خيارات نشر Prisma AIRS الحالية مباشرةً لدى Palo Alto Networks، فعمليات الدمج بعد الاستحواذ تغيّر المعروض على المدى القصير. راجع أيضاً [الامتثال المؤسسي مع نماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms).',
@@ -4214,11 +4221,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'بوابات LLM في الاتحاد الأوروبي واليابان والصين',
-        content: 'المكان الذي تعمل فيه البوابة هو ما يحدّد وجهة موجّهاتك. وهذا يجعل اختيار البوابة قراراً يتعلّق بالامتثال في ثلاثة أسواق كبرى، لا مجرّد مسألة تكلفة.',
+        content: 'المكان الذي تعمل فيه البوابة هو ما يحدّد وجهة موجّهاتك. وهذا يجعل اختيار البوابة قراراً يتعلّق بالامتثال في ثلاثة أسواق كبرى، لا مجرّد مسألة تكلفة. هذه معلومات عامة وليست استشارة قانونية.',
         subsections: [
           {
             title: 'الاتحاد الأوروبي',
-            content: 'توجّه البوابة المُستضافة محتوى الموجّهات إلى المزوّد الذي تختاره هي، وإن كان ذلك المزوّد خارج المنطقة الاقتصادية الأوروبية فقد يشكّل ذلك نقلاً عابراً للحدود بموجب المواد 44 إلى 49 من اللائحة العامة لحماية البيانات. أما نسخة LiteLLM ذاتية الاستضافة فتتيح لك تثبيت سلسلة التحويل على نقاط نهاية داخل الاتحاد الأوروبي حصراً، وتسجيل ما غادر النطاق بدقّة — وهو أيضاً ما يجعل مبدأ تقليل البيانات في المادة 5 قابلاً للدفاع عنه أمام التدقيق. وتتوقّع الجهات الرقابية الأوروبية أن تكون سياسة التوجيه هذه موثّقة ومفروضة تقنياً، لا متروكة لاستبدال تلقائي للنماذج من طرف مزوّد.',
+            content: 'توجّه البوابة المُستضافة محتوى الموجّهات إلى المزوّد الذي تختاره هي، وإن كان ذلك المزوّد خارج المنطقة الاقتصادية الأوروبية فقد يشكّل ذلك نقلاً عابراً للحدود بموجب المواد 44 إلى 49 من اللائحة العامة لحماية البيانات. أما نسخة LiteLLM ذاتية الاستضافة فتتيح لك تثبيت سلسلة التحويل على نقاط نهاية داخل الاتحاد الأوروبي حصراً، وتسجيل ما غادر النطاق بدقّة — وهو أيضاً ما يجعل مبدأ تقليل البيانات في المادة 5 قابلاً للدفاع عنه أمام التدقيق. ويسهّل توثيق سياسة التوجيه هذه وفرضها تقنياً تبريرها أمام التدقيق؛ تأكّد من المتطلبات المنطبقة عليك مع مختص في حماية البيانات.',
           },
           {
             title: 'اليابان',
@@ -4226,7 +4233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'الصين',
-            content: 'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء السيبراني (CAC) لنقل البيانات عبر الحدود، تكمن مشكلة الامتثال في توجيه محتوى الموجّهات إلى مزوّدي نماذج خارج البلاد، لا في البوابة نفسها. وعادةً ما تشغّل عمليات النشر التي تخدم مستخدمي البرّ الرئيسي البوابةَ على بنية تحتية محلية، ولا توجّه إلا إلى نماذج محلية متوافقة مثل Qwen2.5 أو Baichuan. ووكيل LiteLLM ذاتي الاستضافة هو الخيار العملي هنا؛ أما توجيه OpenRouter التلقائي إلى أي مزوّد متاح فهو بالضبط السلوك الذي لا تسمح به قواعد CAC.',
+            content: 'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء السيبراني (CAC) لنقل البيانات عبر الحدود، تكمن مشكلة الامتثال في توجيه محتوى الموجّهات إلى مزوّدي نماذج خارج البلاد، لا في البوابة نفسها. وعادةً ما تشغّل عمليات النشر التي تخدم مستخدمي البرّ الرئيسي البوابةَ على بنية تحتية محلية، ولا توجّه إلا إلى نماذج محلية متوافقة مثل Qwen2.5 أو Baichuan. يسهّل وكيل ذاتي الاستضافة مثل LiteLLM حصر التوجيه في مزوّدين محليين معتمدين؛ تأكّد من إعدادك مع محامٍ مطّلع على قواعد CAC.',
           },
         ],
         note: 'استخدم بوابة ذاتية الاستضافة في أي سوق يلزمك فيه أن تُثبت كتابةً أي مزوّد عالج طلباً بعينه. واستخدم بوابة مُستضافة حيث لا ينطبق على بياناتك أي قيد على النقل عبر الحدود.',
@@ -4253,7 +4260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'قراءة نجوم GitHub بوصفها مقارنة ميزات',
-            whyItMatters: 'نحو 57.5 ألف نجمة لـLiteLLM تدلّ على ثقة المجتمع وعلى احتمال بقاء المشروع مصاناً بعد عامين، لا على أنه يملك ميزات أكثر من Portkey أو OpenRouter. راجع جدول المقارنة لا مؤشر التبنّي.',
+            whyItMatters: 'نحو 65 ألف نجمة لـLiteLLM تدلّ على ثقة المجتمع وعلى احتمال بقاء المشروع مصاناً بعد عامين، لا على أنه يملك ميزات أكثر من Portkey أو OpenRouter. راجع جدول المقارنة لا مؤشر التبنّي.',
           },
         ],
       },
@@ -4274,10 +4281,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'ما بوابة API لنماذج LLM؟', a: 'هي طبقة توجيه تمنح تطبيقك واجهة برمجية واحدة متسقة لاستدعاء عدّة مزوّدي LLM، وتضيف عادةً فوق الواجهات الأصلية تحويلاً عند الأعطال وتتبّعاً للتكلفة وتحديداً للمعدّل. أنت تستدعي البوابة، وهي تتولّى الصيغ الخاصة بكل مزوّد والمصادقة. ولا تتحقّق الفائدة إلا حين يصبح لديك أكثر من مزوّد في الإنتاج.' },
             { q: 'هل LiteLLM مجاني فعلاً؟', a: 'النواة مفتوحة المصدر مجانية وذاتية الاستضافة بلا رسوم ترخيص، وفق صفحة أسعار LiteLLM نفسها في أغسطس 2026. ولا يوجد هامش لكل طلب عند أي حجم. أما خطة المؤسسات — تسجيل الدخول الموحّد وSCIM والدعم المخصّص والنشر المعزول عن الشبكة — فتُسعَّر سنوياً بالطلب بحسب حجم طلباتك وتشمل تجربة لمدة 30 يوماً.' },
-            { q: 'هل يفرض OpenRouter رسماً على كل طلب؟', a: 'ليس مباشرةً. فرسم OpenRouter يقع على شحن الحساب: نحو 5.5% على مشتريات الرصيد عبر Stripe بحد أدنى 0.80 دولار، أو 5% عبر العملات الرقمية. أما رسم BYOK المنفصل البالغ 5% فينطبق فقط حين يتجاوز الإنفاق الشهري المُوجَّه عبر BYOK حاجز 25,000 دولار في الدفع حسب الاستخدام، أو 200,000 دولار في خطة المؤسسات.' },
+            { q: 'هل يفرض OpenRouter رسماً على كل طلب؟', a: 'ليس مباشرةً. فرسم OpenRouter يقع على شحن الحساب: نحو 5.5% على مشتريات الرصيد عبر Stripe بحد أدنى 0.80 دولار، أو 5% عبر العملات الرقمية. أما رسم BYOK المنفصل البالغ 5% فينطبق فقط حين يتجاوز الإنفاق الشهري المُوجَّه عبر BYOK حاجز 25,000 دولار في الدفع حسب الاستخدام، أو حدّ مخصّص في خطة المؤسسات.' },
             { q: 'هل ما زال Portkey شركة مستقلة؟', a: 'لا. فقد أتمّت Palo Alto Networks الاستحواذ على Portkey في 29 مايو 2026 وتدمجه بوصفه بوابة الذكاء الاصطناعي الأساسية داخل منصّة الأمن Prisma AIRS، وفق البيان الصحفي لـPalo Alto Networks نفسها. وتعامل مع أي معلومات أسعار أو خارطة طريق سابقة لمايو 2026 على أنها قد تكون تجاوزها الزمن.' },
-            { q: 'هل ما زال OpenRouter شركة مستقلة؟', a: 'لا. أفادت تقارير إعلامية بأن Stripe أعلنت في أغسطس 2026 استحواذها على OpenRouter (لم تؤكّد أي من الشركتين ذلك رسمياً) في صفقة قُدِّرت بأكثر من 7 مليارات دولار. ولم يُعلَن حتى الآن عن أي تغيير في الأسعار أو الرسوم أو المنتج نتيجة لذلك، لكن — كما هي الحال مع Portkey أعلاه — تعامل مع خارطة طريق OpenRouter وشروطه على أنها قابلة للتغيّر مع تقدّم الدمج، وتأكّد من الأسعار الحالية مباشرةً لدى OpenRouter قبل بناء ميزانيتك عليها.' },
-            { q: 'أي بوابة تدعم أكبر عدد من المزوّدين؟', a: 'يعرض OpenRouter أكثر من 380 نموذجاً على موقعه في أغسطس 2026. وتصف وثائق LiteLLM أكثر من 100 تكامل مع مزوّدين — وهي وحدة قياس مختلفة، إذ يعرض المزوّد الواحد نماذج كثيرة. أما مستودع بوابة Portkey فقد أعلن سابقاً أكثر من 1600 نموذج، وهو رقم ينبغي إعادة التحقّق منه في ضوء الاستحواذ.' },
+            { q: 'هل ما زال OpenRouter شركة مستقلة؟', a: 'لا. أعلنت Stripe استحواذها على OpenRouter في 19 أغسطس 2026، وأفادت تقارير بأن الصفقة اكتملت في 10 نوفمبر 2026. تأكّد من الشروط الحالية مباشرةً لدى OpenRouter، فقد يغيّرها المالك الجديد.' },
+            { q: 'أي بوابة تدعم أكبر عدد من المزوّدين؟', a: 'في 11 ديسمبر 2026 تذكر صفحة أسعار OpenRouter أكثر من 700 نموذج. وتصف وثائق LiteLLM أكثر من 100 تكامل مع مزوّدين — وهي وحدة قياس مختلفة، إذ يعرض المزوّد الواحد نماذج كثيرة. أما مستودع بوابة Portkey فقد أعلن سابقاً أكثر من 1600 نموذج، وهو رقم ينبغي إعادة التحقّق منه في ضوء الاستحواذ.' },
             { q: 'هل يمكنني استضافة Portkey ذاتياً؟', a: 'كان Portkey/Prisma AIRS يوفّر نشراً على سحابة خاصة في خطة المؤسسات وفق صفحات الأسعار السابقة للاستحواذ. تأكّد من شروط الاستضافة الذاتية الحالية مباشرةً لدى Palo Alto Networks، فعمليات الدمج بعد الاستحواذ كثيراً ما تغيّر خيارات النشر في السنة الأولى.' },
             { q: 'هل لدى أي من الثلاثة برنامج إحالة؟', a: 'لم يُعثر على أي برنامج إحالة أو شراكة عام وقابل للتحقّق لـLiteLLM أو Portkey أو OpenRouter حتى أغسطس 2026. وكل روابط المنتجات في هذه الصفحة روابط عادية معلَنة لا تدرّ على PromptQuorum شيئاً. وإن تغيّر ذلك فستُحدَّث الصفحة بإفصاح يطابق شروط البرنامج الفعلية.' },
             { q: 'كيف أختار بين الاستضافة الذاتية والبوابة المُستضافة؟', a: 'قارن نسبة 5.5% من إنفاقك الشهري على النماذج بتكلفة تشغيل خدمة صغيرة دائمة. فدون نقطة التعادل يكون OpenRouter أرخص متى احتسبت وقتك؛ وفوقها يتفوّق LiteLLM ذاتي الاستضافة بالقيمة المطلقة. وأضف اختباراً ثانياً للامتثال: إن لزمك أن تُثبت أي مزوّد عالج طلباً بعينه، فاستضف ذاتياً بصرف النظر عن الحساب.' },
@@ -4306,6 +4313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'إتمام Palo Alto Networks الاستحواذ على Portkey', description: 'تاريخ إتمام الاستحواذ وخطة الدمج في Prisma AIRS.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway على GitHub', description: 'مستودع البوابة مفتوح المصدر وأرقام المزوّدين المعلَنة.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'تغطية إعلامية لاستحواذ Stripe على OpenRouter، وحجم الصفقة والدوافع المُعلَنة.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'تقرير عن اكتمال الاستحواذ في 10 نوفمبر 2026.' },
         ],
       },
       relatedReading: {
@@ -4324,9 +4332,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM مقابل OpenRouter مقابل Portkey: أفضل بوابة LLM 2026',
-      description: 'مقارنة بين LiteLLM وOpenRouter وPortkey/Prisma AIRS بوصفها بوابات API لنماذج LLM: أسعار حقيقية، وخيارات استضافة ذاتية، وتحكّم في التحويل عند الأعطال، وعمليات الاستحواذ — استحواذ Palo Alto Networks على Portkey، واستحواذ Stripe المتداول إعلامياً على OpenRouter — التي غيّرت فئة كلا المزوّدَين المُستضافَين. تحقّق: أغسطس 2026.',
+      description: 'مقارنة بين LiteLLM وOpenRouter وPortkey/Prisma AIRS بوصفها بوابات API لنماذج LLM: أسعار حقيقية، وخيارات استضافة ذاتية، وتحكّم في التحويل عند الأعطال، وعمليات الاستحواذ — استحواذ Palo Alto Networks على Portkey، واستحواذ Stripe على OpenRouter — التي غيّرت فئة كلا المزوّدَين المُستضافَين.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/ar/local-llms/best-llm-api-gateway',
       inLanguage: 'ar',
       proficiencyLevel: 'Advanced',
@@ -4370,7 +4378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل يفرض OpenRouter رسماً على كل طلب؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ليس مباشرةً. فرسم OpenRouter يقع على شحن الحساب: نحو 5.5% على مشتريات الرصيد عبر Stripe بحد أدنى 0.80 دولار، أو 5% عبر العملات الرقمية. أما رسم BYOK المنفصل البالغ 5% فينطبق فقط حين يتجاوز الإنفاق الشهري المُوجَّه عبر BYOK حاجز 25,000 دولار في الدفع حسب الاستخدام، أو 200,000 دولار في خطة المؤسسات.',
+              'text': 'ليس مباشرةً. فرسم OpenRouter يقع على شحن الحساب: نحو 5.5% على مشتريات الرصيد عبر Stripe بحد أدنى 0.80 دولار، أو 5% عبر العملات الرقمية. أما رسم BYOK المنفصل البالغ 5% فينطبق فقط حين يتجاوز الإنفاق الشهري المُوجَّه عبر BYOK حاجز 25,000 دولار في الدفع حسب الاستخدام، أو حدّ مخصّص في خطة المؤسسات.',
             },
           },
           {
@@ -4386,7 +4394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل ما زال OpenRouter شركة مستقلة؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'لا. أفادت تقارير إعلامية بأن Stripe أعلنت في أغسطس 2026 استحواذها على OpenRouter (لم تؤكّد أي من الشركتين ذلك رسمياً) في صفقة قُدِّرت بأكثر من 7 مليارات دولار. ولم يُعلَن حتى الآن عن أي تغيير في الأسعار أو الرسوم أو المنتج نتيجة لذلك، لكن — كما هي الحال مع Portkey أعلاه — تعامل مع خارطة طريق OpenRouter وشروطه على أنها قابلة للتغيّر مع تقدّم الدمج، وتأكّد من الأسعار الحالية مباشرةً لدى OpenRouter قبل بناء ميزانيتك عليها.',
+              'text': 'لا. أعلنت Stripe استحواذها على OpenRouter في 19 أغسطس 2026، وأفادت تقارير بأن الصفقة اكتملت في 10 نوفمبر 2026. تأكّد من الشروط الحالية مباشرةً لدى OpenRouter، فقد يغيّرها المالك الجديد.',
             },
           },
           {
@@ -4394,7 +4402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'أي بوابة تدعم أكبر عدد من المزوّدين؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'يعرض OpenRouter أكثر من 380 نموذجاً على موقعه في أغسطس 2026. وتصف وثائق LiteLLM أكثر من 100 تكامل مع مزوّدين — وهي وحدة قياس مختلفة، إذ يعرض المزوّد الواحد نماذج كثيرة. أما مستودع بوابة Portkey فقد أعلن سابقاً أكثر من 1600 نموذج، وهو رقم ينبغي إعادة التحقّق منه في ضوء الاستحواذ.',
+              'text': 'في 11 ديسمبر 2026 تذكر صفحة أسعار OpenRouter أكثر من 700 نموذج. وتصف وثائق LiteLLM أكثر من 100 تكامل مع مزوّدين — وهي وحدة قياس مختلفة، إذ يعرض المزوّد الواحد نماذج كثيرة. أما مستودع بوابة Portkey فقد أعلن سابقاً أكثر من 1600 نموذج، وهو رقم ينبغي إعادة التحقّق منه في ضوء الاستحواذ.',
             },
           },
           {
@@ -4426,12 +4434,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'أفضل بوابات API لنماذج LLM (أغسطس 2026)',
+      name: 'أفضل بوابات API لنماذج LLM (2026)',
       inLanguage: 'ar',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: 'الأفضل إجمالاً — وكيل مفتوح المصدر مجاني وذاتي الاستضافة، وأكثر من 100 واجهة برمجية لمزوّدين، وبلا هامش لكل طلب' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'أفضل بوابة بلا إعداد — أكثر من 380 نموذجاً بمفتاح API واحد، ورسوم نحو 5.5% على الرصيد المشحون؛ استحواذ Stripe عليه متداول إعلامياً في أغسطس 2026 (غير مؤكَّد رسمياً)' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: 'أفضل بوابة بلا إعداد — أكثر من 700 نموذجاً بمفتاح API واحد، ورسوم نحو 5.5% على الرصيد المشحون؛ مملوك لشركة Stripe منذ نوفمبر 2026' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: 'شراء أمني مؤسسي — خطة Production بـ49 دولاراً شهرياً، وهو الآن جزء من Prisma AIRS لدى Palo Alto Networks' },
       ],
     },
@@ -4439,17 +4447,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   ko: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-27',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     title: 'LiteLLM vs OpenRouter vs Portkey: 최고의 LLM 게이트웨이 2026',
-    seoTitle: '2026 최고의 LLM API 게이트웨이: LiteLLM인가 OpenRouter인가',
+    seoTitle: '2026 LLM API 게이트웨이 비교: LiteLLM 외',
     metaDescription: 'LiteLLM 프록시는 무료이며 셀프 호스팅이 가능하고, OpenRouter는 충전 금액의 약 5.5%를 받으며, Portkey는 이제 Palo Alto의 Prisma AIRS에 속합니다.',
     educationalLevel: 'Advanced',
     audience: '멀티모델 LLM 애플리케이션을 개발하는 개발자',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-11',
     readTime: '11분 읽기',
     primaryTerm: 'LLM API 게이트웨이',
     targetKeywords: [
@@ -4459,18 +4467,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '셀프 호스팅 LLM 프록시',
       'OpenRouter 수수료',
     ],
-    leadAnswerBlock: '**2026년 대다수 개발자에게 최적의 LLM API 게이트웨이는 LiteLLM입니다. 오픈소스 프록시는 무료이고 셀프 호스팅이 가능하며, 100개가 넘는 공급자 API를 OpenAI 호환 인터페이스 하나로 라우팅하면서 요청당 추가 비용을 붙이지 않습니다. 인프라를 전혀 두지 않고 오늘 바로 380개 이상의 모델을 쓰고 싶다면 OpenRouter가 더 낫고, 대신 Stripe 충전액의 약 5.5%가 부과됩니다. Portkey는 더 이상 독립 게이트웨이가 아닙니다. Palo Alto Networks가 2026년 5월 29일 인수를 완료했고 보안 플랫폼 Prisma AIRS에 통합하고 있습니다. OpenRouter 역시 더 이상 독립 회사가 아닌 것으로 보입니다. 언론 보도에 따르면 Stripe가 2026년 8월 인수를 발표했고 거래 규모는 70억 달러를 넘는 것으로 알려졌지만, 양사 모두 공식 확인하지 않았습니다.**',
+    leadAnswerBlock: '**2026년 대다수 개발자에게 최적의 LLM API 게이트웨이는 LiteLLM입니다. 오픈소스 프록시는 무료이고 셀프 호스팅이 가능하며, 100개가 넘는 공급자 API를 OpenAI 호환 인터페이스 하나로 라우팅하면서 요청당 추가 비용을 붙이지 않습니다. 인프라를 전혀 두지 않고 오늘 바로 700개 이상의 모델을 쓰고 싶다면 OpenRouter가 더 낫고, 대신 Stripe 충전액의 약 5.5%가 부과됩니다. Portkey는 더 이상 독립 게이트웨이가 아닙니다. Palo Alto Networks가 2026년 5월 29일 인수를 완료했고 보안 플랫폼 Prisma AIRS에 통합하고 있습니다. OpenRouter 역시 더 이상 독립 회사가 아닌 것으로 보입니다. Stripe는 2026년 8월 19일 인수를 발표했고, 2026년 11월 10일 인수가 완료됐다고 보도됐습니다.**',
     quickAnswerTop: {
       question: '2026년 최고의 LLM API 게이트웨이는 무엇입니까?',
-      answer: '**서비스를 운영할 수 있는 팀에는 LiteLLM이, 그렇지 못한 팀에는 OpenRouter가 적합합니다.** LiteLLM의 오픈소스 코어는 사용량과 무관하게 비용이 들지 않으며, 라우팅 로직과 데이터 소재지를 여러분의 통제 아래 둡니다. OpenRouter는 인프라 작업을 전부 없애 주는 대신 Stripe 충전액의 약 5.5%(암호화폐는 5%)와 무료 한도를 초과한 부분에 5%의 BYOK 수수료를 부과합니다. 그리고 언론 보도에 따르면 OpenRouter 자신도 Stripe에 인수되는 중이며, 거래 규모는 70억 달러를 넘는 것으로 알려졌습니다(2026년 8월 보도, 공식 확인은 없음). Portkey는 이제 Palo Alto Networks의 Prisma AIRS 플랫폼 안에 있는 AI 게이트웨이로만 제공되므로, 가벼운 도구가 아니라 엔터프라이즈 보안 구매로 평가하십시오.',
+      answer: '**서비스를 운영할 수 있는 팀에는 LiteLLM이, 그렇지 못한 팀에는 OpenRouter가 적합합니다.** LiteLLM의 오픈소스 코어는 사용량과 무관하게 비용이 들지 않으며, 라우팅 로직과 데이터 소재지를 여러분의 통제 아래 둡니다. OpenRouter는 인프라 작업을 전부 없애 주는 대신 Stripe 충전액의 약 5.5%(암호화폐는 5%)와 무료 한도를 초과한 부분에 5%의 BYOK 수수료를 부과합니다. 그리고 OpenRouter 자신도 이제 Stripe 소유입니다(2026년 11월 10일 인수 완료 보도). Portkey는 이제 Palo Alto Networks의 Prisma AIRS 플랫폼 안에 있는 AI 게이트웨이로만 제공되므로, 가벼운 도구가 아니라 엔터프라이즈 보안 구매로 평가하십시오.',
       bullets: [
-        '**종합 최적:** LiteLLM — 무료, 셀프 호스팅, GitHub 스타 약 5.75만 개, 100개 이상의 공급자 API',
-        '**설정 없이 최적:** OpenRouter — API 키 하나로 380개 이상의 모델, 충전액에 약 5.5% 수수료, Stripe 인수설 보도(미확인)',
+        '**종합 최적:** LiteLLM — 무료, 셀프 호스팅, GitHub 스타 약 6.5만 개, 100개 이상의 공급자 API',
+        '**설정 없이 최적:** OpenRouter — API 키 하나로 700개 이상의 모델, 충전액에 약 5.5% 수수료, 현재 Stripe 소유',
         '**엔터프라이즈 보안 구매:** Portkey / Prisma AIRS — Production 요금제 월 49달러, 현재 Palo Alto 소속',
         '**손익분기점:** 월 모델 지출의 5.5%가 프록시 호스팅 비용을 넘어서는 순간부터 셀프 호스팅이 유리',
         '⚠️ 세 곳 모두 공개된 제휴·추천 프로그램이 없습니다. 이 글의 모든 링크는 일반 제품 링크입니다',
       ],
-      updatedDate: '2026-09-03',
+      updatedDate: '2026-12-11',
     },
     toc: [
       { label: '핵심 내용', anchor: 'tldr' },
@@ -4496,11 +4504,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**LiteLLM의 오픈소스 프록시는 사용량과 무관하게 무료입니다** — OpenAI 호환 엔드포인트 하나 뒤에 100개 이상의 공급자 API를 두고, 지출 추적·예산·레이트 리밋까지 무료 요금제에 포함됩니다.',
-          'OpenRouter는 구독료를 받지 않지만 Stripe 충전액의 약 5.5%(최소 0.80달러), 암호화폐는 5%를 가져가며, 월 25,000달러(종량제) 또는 200,000달러(엔터프라이즈)를 넘는 부분에 5%의 BYOK 수수료가 붙습니다.',
-          '언론 보도에 따르면 Stripe는 2026년 8월 OpenRouter 인수를 발표했으며, 거래 규모는 70억 달러를 넘는 것으로 알려졌지만 양사 모두 공식 확인하지 않았습니다. 지금까지 가격이나 제품 변경은 발표되지 않았지만, 방금 인수된 공급사를 대하듯 다루십시오.',
+          'OpenRouter는 구독료를 받지 않지만 Stripe 충전액의 약 5.5%(최소 0.80달러), 암호화폐는 5%를 가져가며, 월 25,000달러(종량제) 또는 맞춤 한도(엔터프라이즈)를 넘는 부분에 5%의 BYOK 수수료가 붙습니다.',
+          'Stripe는 2026년 8월 19일 OpenRouter 인수를 발표했고, 2026년 11월 10일 인수가 완료됐다고 보도됐습니다. 새 소유주가 조건을 바꿀 수 있으므로 현행 조건은 OpenRouter에 직접 확인하십시오.',
           'Portkey는 Palo Alto Networks에 인수되었고(2026년 5월 29일 완료) Prisma AIRS에 통합되는 중입니다. 이제는 엔터프라이즈 보안 구매로 다루십시오.',
-          'LiteLLM의 GitHub 저장소는 2026년 8월 기준 약 5.75만 개의 스타와 1.1만 개의 포크를 보유하고 있으며, 세 제품 중 가장 명확한 공개 채택 지표입니다.',
-          'OpenRouter는 380개 이상의 모델을 제공하며, 가입에서 멀티모델 호출이 실제로 동작하기까지 가장 빠른 경로입니다.',
+          'LiteLLM의 GitHub 저장소는 2026년 12월 11일 기준 약 6.5만 개의 스타와 1.4만 개의 포크를 보유하고 있으며, 세 제품 중 가장 명확한 공개 채택 지표입니다.',
+          'OpenRouter는 700개 이상의 모델을 제공하며, 가입에서 멀티모델 호출이 실제로 동작하기까지 가장 빠른 경로입니다.',
           '솔직한 손익분기점: 월 모델 지출의 5.5%가 프록시 운영 비용을 넘어서는 순간부터 셀프 호스팅이 더 저렴해집니다.',
           '**게이트웨이 자체를 건너뛰어야 하는 경우:** 단일 공급자를 낮고 예측 가능한 사용량으로 호출하고 있으며, 두 번째 공급자를 추가할 계획이 없을 때입니다.',
         ],
@@ -4514,18 +4522,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             '이미 서비스를 운영하고 있고 프록시를 유지 보수할 수 있음 — LiteLLM은 어떤 사용량에서도 추가 요금이 없습니다',
             '월 모델 지출이 충분히 커서 5%가 실제 금액으로 다가옴(월 500달러를 넘으면 대부분의 소규모 호스팅 비용을 초과합니다)',
-            '실패한 요청을 어느 공급자가 처리할지 정확히 통제해야 함 — 예를 들어 EU 데이터 소재지 경계 안에 머물러야 하는 경우',
+            '라우팅 규칙과 로그를 자체 인프라에 두고 싶음(예: EU 데이터 상주 경계를 문서화할 때)',
             '망 분리 환경 배포가 필요함(LiteLLM Enterprise가 명시적으로 지원)',
           ],
           cloudIf: [
             'DevOps 여력이 없고 운영 중인 서비스를 떠안고 싶지 않음',
-            '한 시간 안에 380개 이상의 모델을 호출하고 싶음 — OpenRouter에 필요한 것은 API 키 하나뿐입니다',
+            '한 시간 안에 700개 이상의 모델을 호출하고 싶음 — OpenRouter에 필요한 것은 API 키 하나뿐입니다',
             '지출 규모가 작아서 절약되는 시간에 비하면 약 5.5%가 미미함',
             '이미 Palo Alto Networks 보안 제품을 구매하고 있고 Prisma AIRS 안에서 게이트웨이를 통제하고 싶음',
           ],
           quick: [
-            '무료이며 셀프 호스팅 → **LiteLLM**(Apache 라이선스 오픈소스 코어, 스타 약 5.75만 개)',
-            '인프라 없이 오늘 바로 모델을 → **OpenRouter**(380개 이상의 모델, 충전액에 약 5.5%)',
+            '무료이며 셀프 호스팅 → **LiteLLM**(MIT 라이선스 오픈소스 코어, 스타 약 6.5만 개)',
+            '인프라 없이 오늘 바로 모델을 → **OpenRouter**(700개 이상의 모델, 충전액에 약 5.5%)',
             '엔터프라이즈 AI 보안 거버넌스 → **Portkey / Prisma AIRS**(Production 월 49달러, Enterprise는 문의)',
             '공급자 한 곳, 낮은 사용량 → **게이트웨이 불필요** — SDK를 직접 호출하십시오',
           ],
@@ -4573,7 +4581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 기준: '적합 대상', LiteLLM: '완전한 통제를 원하고 수수료를 피하려는 셀프 호스팅 팀', OpenRouter: '인프라 없이 빠르게 멀티모델 작업', 'Portkey (Prisma AIRS)': '이미 Palo Alto 보안을 구매 중인 기업' },
           { 기준: '가격', LiteLLM: '무료(오픈소스); Enterprise는 연간·문의', OpenRouter: '구독 없음; Stripe 약 5.5%, 암호화폐 5%', 'Portkey (Prisma AIRS)': '무료 월 1만 로그; Production 월 49달러; Enterprise 문의' },
           { 기준: '셀프 호스팅', LiteLLM: '가능 — 핵심 설계이며 매니지드 프록시도 선택 가능', OpenRouter: '불가 — 호스팅 API 접근만 제공', 'Portkey (Prisma AIRS)': 'Enterprise에서 프라이빗 클라우드 배포 가능' },
-          { 기준: '공급자 / 모델', LiteLLM: '100개 이상의 공급자 API', OpenRouter: '380개 이상의 모델 제공', 'Portkey (Prisma AIRS)': '저장소가 이전에 1,600개 이상 LLM을 표방' },
+          { 기준: '공급자 / 모델', LiteLLM: '100개 이상의 공급자 API', OpenRouter: '700개 이상의 모델 제공', 'Portkey (Prisma AIRS)': '저장소가 이전에 1,600개 이상 LLM을 표방' },
           { 기준: '장애 대응', LiteLLM: '가능 — 오픈소스 버전에서 체인 설정 가능', OpenRouter: '가능 — 플랫폼 차원에서 자동 처리', 'Portkey (Prisma AIRS)': '가능 — 모든 요금제에서 폴백과 부하 분산' },
           { 기준: '비용 추적', LiteLLM: '가능 — 오픈소스 버전에 지출 추적과 예산 포함', OpenRouter: '가능 — 요청별 크레딧 대시보드', 'Portkey (Prisma AIRS)': '가능 — 비용 배분과 가상 키별 예산' },
           { 기준: '레이트 리밋', LiteLLM: '가능 — 오픈소스 버전', OpenRouter: '계정 단위 전역(사용자 설정 불가)', 'Portkey (Prisma AIRS)': 'Enterprise에서 세밀한 제어' },
@@ -4582,7 +4590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '2026년 5월 이전에 기록된 가격은 더 이상 Portkey를 설명하지 못합니다. 오래된 기사나 스크린샷의 수치를 인용하기 전에 Prisma AIRS의 현행 조건을 Palo Alto Networks에 확인하십시오.',
+            text: '2026년 5월 이전에 기록된 가격은 더 이상 Portkey를 설명하지 못합니다. 오래된 기사나 스크린샷의 수치를 인용하기 전에 Prisma AIRS의 현행 조건을 Palo Alto Networks에 확인하십시오. 2026년 12월 11일 기준 portkey.ai/pricing은 가격이 없는 Palo Alto Networks 페이지로 이동하므로, 이 글의 Portkey 가격은 2026년 8월 27일 기준입니다.',
           },
         ],
       },
@@ -4600,8 +4608,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'LiteLLM — 종합적으로 최적의 게이트웨이',
-            tagline: '무료, 셀프 호스팅, GitHub 스타 약 5.75만 개 — 사실상의 표준에 가장 가까운 존재',
-            verdict: 'LiteLLM의 핵심 프록시는 무료이자 오픈소스이며, 100개가 넘는 공급자 API를 OpenAI 호환 엔드포인트로 라우팅합니다. 여기서 유일하게 모델 지출에 비율 가산을 붙이지 않는 선택지이고, 의미 있는 사용량에서 절대 금액 기준으로 가장 저렴한 이유도 바로 그것입니다. 약 5.75만 개의 스타와 1.1만 개의 포크(2026년 8월)는 세 도구 중 가장 강력한 유지 보수 지표로, 프로덕션 라우팅 계층을 2년 뒤에도 관리될 프로젝트에 맡기는 상황에서는 중요한 신호입니다. 실제로 지불하는 대가는 운영입니다. 서비스를 돌리고 모니터링하고 업데이트하는 것은 여러분입니다.',
+            tagline: '무료, 셀프 호스팅, GitHub 스타 약 6.5만 개 — 사실상의 표준에 가장 가까운 존재',
+            verdict: 'LiteLLM의 핵심 프록시는 무료이자 오픈소스이며, 100개가 넘는 공급자 API를 OpenAI 호환 엔드포인트로 라우팅합니다. 여기서 유일하게 모델 지출에 비율 가산을 붙이지 않는 선택지이고, 의미 있는 사용량에서 절대 금액 기준으로 가장 저렴한 이유도 바로 그것입니다. 약 6.5만 개의 스타와 1.4만 개의 포크(2026년 12월 11일)는 세 도구 중 가장 강력한 유지 보수 지표로, 프로덕션 라우팅 계층을 2년 뒤에도 관리될 프로젝트에 맡기는 상황에서는 중요한 신호입니다. 실제로 지불하는 대가는 운영입니다. 서비스를 돌리고 모니터링하고 업데이트하는 것은 여러분입니다.',
             pros: [
               '요청당 과금도 비율 가산도 없음 — 어떤 사용량에서도 무료',
               '장애 대응 체인, 예산, 레이트 리밋이 모두 무료 오픈소스 버전에 포함',
@@ -4641,19 +4649,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             name: 'OpenRouter — 설정이 필요 없는 최적의 게이트웨이',
-            tagline: 'API 키 하나로 380개 이상의 모델, 운영할 서버는 없음',
-            verdict: 'OpenRouter는 아무것도 없는 상태에서 동작하는 멀티모델 애플리케이션까지 가는 가장 빠른 경로입니다. 가입하고 API 키를 받으면 같은 날 380개 이상의 모델을 호출할 수 있습니다. 구독료는 없고 수수료는 계정 충전에 붙습니다. Stripe 크레딧 구매 시 약 5.5%(최소 0.80달러), 암호화폐는 5%입니다. 5%의 BYOK 수수료는 BYOK로 라우팅된 월 지출이 25,000달러(종량제) 또는 200,000달러(엔터프라이즈)를 넘어야 발생하므로, 가벼운 사용에서는 추가 비용이 없습니다. 장애 대응은 자동이지만 플랫폼 차원에서 이뤄집니다. 공급자에 오류가 나면 여러분이 체인을 설정하지 않아도 동등한 모델로 넘길 수 있습니다. OpenRouter 역시 2026년 소유권이 바뀐 것으로 보도되었습니다. 언론 보도에 따르면 Stripe가 8월 인수를 발표했고, 거래 규모는 70억 달러를 넘는 것으로 알려졌지만 양사 모두 공식 확인하지 않았습니다. 지금까지 가격이나 API 변경은 발표되지 않았지만, 아래 Portkey에 적용되는 것과 같은 재확인의 신중함이 이제 여기에도 적용됩니다.',
+            tagline: 'API 키 하나로 700개 이상의 모델, 운영할 서버는 없음',
+            verdict: 'OpenRouter는 아무것도 없는 상태에서 동작하는 멀티모델 애플리케이션까지 가는 가장 빠른 경로입니다. 가입하고 API 키를 받으면 같은 날 700개 이상의 모델을 호출할 수 있습니다. 구독료는 없고 수수료는 계정 충전에 붙습니다. Stripe 크레딧 구매 시 약 5.5%(최소 0.80달러), 암호화폐는 5%입니다. 5%의 BYOK 수수료는 BYOK로 라우팅된 월 지출이 25,000달러(종량제) 또는 맞춤 한도(엔터프라이즈)를 넘어야 발생하므로, 가벼운 사용에서는 추가 비용이 없습니다. 장애 대응은 자동이지만 플랫폼 차원에서 이뤄집니다. 공급자에 오류가 나면 여러분이 체인을 설정하지 않아도 동등한 모델로 넘길 수 있습니다. OpenRouter 역시 2026년 소유권이 바뀐 것으로 보도되었습니다. Stripe가 8월 19일 인수를 발표했고, 11월 10일 완료됐다고 보도됐습니다. 새 소유주가 조건을 바꿀 수 있으므로 현행 조건은 OpenRouter에 직접 확인하십시오.',
             pros: [
               '인프라가 전혀 필요 없음 — API 키 하나가 준비의 전부',
-              '380개 이상의 모델 제공으로, 수작업으로 연동할 수 있는 수를 훨씬 넘어섬',
+              '700개 이상의 모델 제공으로, 수작업으로 연동할 수 있는 수를 훨씬 넘어섬',
               '구독 없음; 가벼운 BYOK 사용은 무료 한도 안에 머무름',
               '설정 없이 공급자 간 자동 장애 대응',
             ],
             cons: [
               '약 5.5%의 수수료가 누적되어 사용량이 크면 부담이 커짐',
               '레이트 리밋이 계정 단위 전역이라 사용자가 직접 설정할 수 없음',
-              '실패한 요청을 어느 공급자가 처리하는지에 대한 통제가 약해, 엄격한 데이터 소재지 규정에서는 문제가 됨',
-              '더 이상 독립적이지 않음 — 보도에 따르면 Stripe가 2026년 OpenRouter 인수를 발표했고, 통합이 진행되면서 가격과 로드맵이 바뀔 수 있음',
+              '라우팅을 자체 인프라가 아니라 호스팅 서비스에서 요청이나 계정 단위로 설정함',
+              '더 이상 독립적이지 않음 — Stripe가 2026년 OpenRouter를 인수했고, 앞으로 가격과 로드맵이 바뀔 수 있음',
             ],
             affiliateLinks: [
               {
@@ -4723,7 +4731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'info',
-            text: '수수료는 구매한 크레딧에 부과되며 요청 건마다 붙지 않습니다. 별도의 5% BYOK 수수료도 BYOK로 라우팅된 월 지출이 25,000달러(종량제) 또는 200,000달러(엔터프라이즈)를 넘어야 시작됩니다. 그 한도 안에서는 BYOK에 추가 비용이 없습니다.',
+            text: '수수료는 구매한 크레딧에 부과되며 요청 건마다 붙지 않습니다. 별도의 5% BYOK 수수료도 BYOK로 라우팅된 월 지출이 25,000달러(종량제) 또는 맞춤 한도(엔터프라이즈)를 넘어야 시작됩니다. 그 한도 안에서는 BYOK에 추가 비용이 없습니다. OpenRouter에는 충전액에 8% 수수료가 붙는 Business 요금제도 있으며, 표는 Standard 요금제의 5.5%를 기준으로 합니다.',
           },
         ],
         note: '월 모델 지출이 충분히 커서 5% 이상의 가산이 절대 금액으로 유의미하다면 LiteLLM을 쓰십시오. 그 수수료가 프록시 운영에 드는 엔지니어링 시간보다 저렴하다면 OpenRouter를 쓰십시오. 같은 계산을 하드웨어에 적용한 내용은 [로컬 LLM 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)에 있습니다.',
@@ -4743,20 +4751,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       failover: {
         id: 'failover',
         title: '각 게이트웨이는 장애 대응을 어떻게 처리합니까',
-        content: '**세 제품 모두 공급자 장애 시 자동 전환을 지원하며, 차이는 그 정책을 누가 작성하는가에 있습니다.** LiteLLM과 Portkey는 장애 대응 체인과 부하 분산 규칙을 여러분이 통제하는 설정에서 정의할 수 있게 합니다. OpenRouter는 플랫폼 차원에서 처리합니다. 공급자에 오류가 나면 자동으로 동등한 모델로 넘길 수 있지만, 어느 모델로 넘길지에 대한 통제는 덜 정밀합니다.',
+        content: '**세 도구 모두 공급자 장애 시 자동 대체를 지원하며, 차이는 정책이 어디에 있느냐입니다.** LiteLLM은 자체 서버의 설정에, Portkey는 자사 플랫폼에 둡니다. OpenRouter는 기본적으로 자동 라우팅하며, 설정에서 공급자 순서를 지정하거나 사용 공급자를 제한하거나 대체를 끌 수 있습니다.',
         items: [
           '**LiteLLM** — 자체 설정에서 정의하는 장애 대응 체인; 실패한 요청을 어느 대체 모델이 처리할지에 대해 가장 정밀한 통제 제공',
           '**Portkey / Prisma AIRS** — 전 요금제에서 자동 폴백과 부하 분산을 제공하며 플랫폼에서 설정',
-          '**OpenRouter** — 플랫폼 차원의 공급자 자동 전환; 설정할 체인도 없고 어느 공급자가 넘겨받을지에 대한 보장도 없음',
+          '**OpenRouter** — 기본적으로 공급자 자동 대체. 순서와 허용 목록을 설정할 수 있고 끌 수도 있음',
         ],
-        note: '실패한 요청을 어느 대체 모델이 처리할지에 엄격한 요건이 있는 팀 — 예컨대 EU 데이터 소재지 경계 안에 머물러야 하는 경우 — 에게는 세 제품 중 그 정책을 직접 작성할 수 있는 것은 LiteLLM의 셀프 호스팅 설정뿐입니다.',
+        note: '데이터 상주 요건이 엄격하다면 각 선택지를 서면으로 확인하십시오. LiteLLM은 자체 서버에서 실행되고, OpenRouter는 EU 엔드포인트(eu.openrouter.ai)와 공급자 제한을 문서화하고 있습니다. [OpenRouter 공급자 라우팅](https://openrouter.ai/docs/guides/routing/provider-selection)을 참고하십시오.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '누가 어떤 게이트웨이를 써야 합니까',
         content: '**인프라를 갖춘 개발자는 기본적으로 LiteLLM을, 운영 부담 없는 멀티모델 접근을 원하는 팀은 OpenRouter를, Palo Alto 스택 안에 있는 기업은 Prisma AIRS를 검토해야 합니다.** 그 이후는 팀 규모, 컴플라이언스 요건, 운영 부담에 대한 감내 수준이 결정합니다.',
         items: [
-          '**여러 모델로 시제품을 만드는 1인 개발자와 소규모 스타트업** → OpenRouter. API 키 하나, 380개 이상의 모델, 돌볼 서버 없음. 사용량이 크고 비용에 매우 민감하다면 피하십시오. 수수료가 누적됩니다.',
+          '**여러 모델로 시제품을 만드는 1인 개발자와 소규모 스타트업** → OpenRouter. API 키 하나, 700개 이상의 모델, 돌볼 서버 없음. 사용량이 크고 비용에 매우 민감하다면 피하십시오. 수수료가 누적됩니다.',
           '**프로덕션에서 멀티모델 애플리케이션을 운영하는 플랫폼 팀** → 셀프 호스팅 LiteLLM. 무료이고 커뮤니티의 기본 선택이며, 라우팅과 데이터 소재지 통제권을 유지합니다. 서비스를 운영할 여력이 없다면 피하십시오.',
           '**이미 Palo Alto Networks 제품을 도입 중인 기업** → Prisma AIRS 안의 Portkey. 이제 거버넌스·보안 계층으로 제공되므로 1년 전과는 제안 내용이 다릅니다.',
           '**망 분리 배포가 필요한 규제 산업** → LiteLLM Enterprise가 명시적으로 지원합니다. Prisma AIRS의 현행 배포 옵션은 Palo Alto Networks에 직접 확인하십시오. 인수 후 통합은 단기적으로 제공 범위를 바꿉니다. [로컬 LLM의 엔터프라이즈 컴플라이언스](/ko/local-llms/enterprise-compliance-local-llms)도 참고하십시오.',
@@ -4766,11 +4774,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'EU, 일본, 중국의 LLM 게이트웨이',
-        content: '게이트웨이가 어디서 동작하는지가 프롬프트의 행선지를 결정합니다. 그래서 세 주요 시장에서 게이트웨이 선택은 비용 문제가 아니라 컴플라이언스 결정이 됩니다.',
+        content: '게이트웨이가 어디서 동작하는지가 프롬프트의 행선지를 결정합니다. 그래서 세 주요 시장에서 게이트웨이 선택은 비용 문제가 아니라 컴플라이언스 결정이 됩니다. 이 내용은 일반 정보이며 법률 자문이 아닙니다.',
         subsections: [
           {
             title: '유럽연합',
-            content: '호스팅형 게이트웨이는 프롬프트 내용을 자신이 선택한 공급자로 라우팅하며, 그 공급자가 유럽경제지역 밖에 있다면 GDPR 제44조에서 제49조에 따른 국외 이전에 해당할 수 있습니다. 셀프 호스팅 LiteLLM 인스턴스는 장애 대응 체인을 EU 리전 엔드포인트로만 고정하고 경계를 벗어난 내용을 정확히 기록할 수 있게 하며, 이는 제5조의 데이터 최소화 원칙을 감사에서 방어 가능하게 만드는 근거이기도 합니다. 유럽 감독기관은 이러한 라우팅 정책이 문서화되고 기술적으로 강제되기를 기대하며, 공급자의 자동 모델 대체에 맡기는 방식을 인정하지 않습니다.',
+            content: '호스팅형 게이트웨이는 프롬프트 내용을 자신이 선택한 공급자로 라우팅하며, 그 공급자가 유럽경제지역 밖에 있다면 GDPR 제44조에서 제49조에 따른 국외 이전에 해당할 수 있습니다. 셀프 호스팅 LiteLLM 인스턴스는 장애 대응 체인을 EU 리전 엔드포인트로만 고정하고 경계를 벗어난 내용을 정확히 기록할 수 있게 하며, 이는 제5조의 데이터 최소화 원칙을 감사에서 방어 가능하게 만드는 근거이기도 합니다. 이러한 라우팅 정책을 문서화하고 기술적으로 강제해 두면 감사에서 설명하기가 쉬워집니다. 적용되는 요건은 개인정보 보호 전문가에게 확인하십시오.',
           },
           {
             title: '일본',
@@ -4778,7 +4786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '중국',
-            content: '데이터보안법(数据安全法)과 국가인터넷정보판공실(CAC)의 국경 간 데이터 규정 아래에서는 프롬프트 내용을 해외 모델 공급자로 라우팅하는 것이 컴플라이언스 문제이며, 게이트웨이 자체가 문제인 것은 아닙니다. 중국 본토 사용자를 대상으로 하는 배포는 대개 국내 인프라에서 게이트웨이를 운영하고 Qwen2.5나 Baichuan 같은 규정 준수 국내 모델로만 라우팅합니다. 여기서 현실적인 선택지는 LiteLLM의 셀프 호스팅 프록시이며, 사용 가능한 공급자로 자동 전환하는 OpenRouter의 동작이야말로 CAC 규정이 허용하지 않는 바로 그 방식입니다.',
+            content: '데이터보안법(数据安全法)과 국가인터넷정보판공실(CAC)의 국경 간 데이터 규정 아래에서는 프롬프트 내용을 해외 모델 공급자로 라우팅하는 것이 컴플라이언스 문제이며, 게이트웨이 자체가 문제인 것은 아닙니다. 중국 본토 사용자를 대상으로 하는 배포는 대개 국내 인프라에서 게이트웨이를 운영하고 Qwen2.5나 Baichuan 같은 규정 준수 국내 모델로만 라우팅합니다. LiteLLM 같은 셀프 호스팅 프록시를 쓰면 승인된 국내 공급자로 라우팅을 제한하기가 더 쉽습니다. 구성은 CAC 규정을 아는 법률 전문가에게 확인하십시오.',
           },
         ],
         note: '특정 요청을 어느 공급자가 처리했는지 서면으로 밝혀야 하는 시장에서는 셀프 호스팅 게이트웨이를 쓰십시오. 여러분의 데이터에 국경 간 이전 제한이 적용되지 않는 시장에서는 호스팅형으로 충분합니다.',
@@ -4805,7 +4813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'GitHub 스타를 기능 비교로 읽는 것',
-            whyItMatters: 'LiteLLM의 약 5.75만 개 스타는 커뮤니티 신뢰와 2년 뒤에도 프로젝트가 관리될 가능성을 뜻하는 것이지, Portkey나 OpenRouter보다 기능이 많다는 뜻이 아닙니다. 채택 지표가 아니라 비교표를 보십시오.',
+            whyItMatters: 'LiteLLM의 약 6.5만 개 스타는 커뮤니티 신뢰와 2년 뒤에도 프로젝트가 관리될 가능성을 뜻하는 것이지, Portkey나 OpenRouter보다 기능이 많다는 뜻이 아닙니다. 채택 지표가 아니라 비교표를 보십시오.',
           },
         ],
       },
@@ -4826,10 +4834,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
             { q: 'LLM API 게이트웨이란 무엇입니까?', a: '여러 LLM 공급자를 호출하기 위한 일관된 단일 API를 애플리케이션에 제공하는 라우팅 계층이며, 대개 원래 API 위에 장애 대응, 비용 추적, 레이트 리밋을 더합니다. 여러분은 게이트웨이를 호출하고, 공급자별 형식과 인증은 게이트웨이가 처리합니다. 이 이점은 프로덕션에 공급자가 둘 이상일 때에만 실현됩니다.' },
             { q: 'LiteLLM은 정말 무료입니까?', a: '2026년 8월 기준 LiteLLM 자체 가격 페이지에 따르면 오픈소스 코어는 무료이자 셀프 호스팅이며 라이선스 비용이 없습니다. 어떤 사용량에서도 요청당 가산이 없습니다. Enterprise 요금제(SSO, SCIM, 전담 지원, 망 분리 배포)는 요청 규모에 맞춘 연간 맞춤 가격이며 30일 체험이 포함됩니다.' },
-            { q: 'OpenRouter는 요청 건당 과금합니까?', a: '직접 과금하지는 않습니다. OpenRouter의 수수료는 계정 충전에 부과되며, Stripe 크레딧 구매 시 약 5.5%(최소 0.80달러), 암호화폐는 5%입니다. 별도의 5% BYOK 수수료는 BYOK로 라우팅된 월 지출이 종량제에서 25,000달러, 엔터프라이즈에서 200,000달러를 넘을 때에만 적용됩니다.' },
+            { q: 'OpenRouter는 요청 건당 과금합니까?', a: '직접 과금하지는 않습니다. OpenRouter의 수수료는 계정 충전에 부과되며, Stripe 크레딧 구매 시 약 5.5%(최소 0.80달러), 암호화폐는 5%입니다. 별도의 5% BYOK 수수료는 BYOK로 라우팅된 월 지출이 종량제에서 25,000달러, 엔터프라이즈에서 맞춤 한도를 넘을 때에만 적용됩니다.' },
             { q: 'Portkey는 아직 독립 회사입니까?', a: '아닙니다. Palo Alto Networks 자체 보도자료에 따르면 이 회사는 2026년 5월 29일 Portkey 인수를 완료했으며, 이를 보안 플랫폼 Prisma AIRS의 핵심 AI 게이트웨이로 통합하고 있습니다. 2026년 5월 이전의 가격이나 로드맵 정보는 낡았을 수 있는 것으로 다루십시오.' },
-            { q: 'OpenRouter는 아직 독립 회사입니까?', a: '아닙니다. 언론 보도에 따르면 Stripe는 2026년 8월 OpenRouter 인수를 발표했으며, 거래 규모는 70억 달러를 넘는 것으로 알려졌지만 양사 모두 공식 확인하지 않았습니다. 지금까지 이로 인한 가격·수수료·제품 변경은 발표되지 않았지만, 위의 Portkey와 마찬가지로 통합이 진행되면서 OpenRouter의 로드맵과 조건이 바뀔 수 있다고 보고, 예산을 세우기 전에 현행 가격을 OpenRouter에 직접 확인하십시오.' },
-            { q: '가장 많은 공급자를 지원하는 게이트웨이는 무엇입니까?', a: 'OpenRouter는 2026년 8월 기준 자체 사이트에 380개 이상의 모델을 게시하고 있습니다. LiteLLM 문서는 100개 이상의 공급자 연동을 설명하는데, 공급자 하나가 여러 모델을 제공하므로 단위가 다릅니다. Portkey의 게이트웨이 저장소는 이전에 1,600개 이상의 LLM을 표방했으나, 인수를 고려하면 다시 확인해야 할 수치입니다.' },
+            { q: 'OpenRouter는 아직 독립 회사입니까?', a: '아닙니다. Stripe는 2026년 8월 19일 OpenRouter 인수를 발표했고, 2026년 11월 10일 인수가 완료됐다고 보도됐습니다. 새 소유주가 조건을 바꿀 수 있으므로 현행 조건은 OpenRouter에 직접 확인하십시오.' },
+            { q: '가장 많은 공급자를 지원하는 게이트웨이는 무엇입니까?', a: 'OpenRouter 가격 페이지는 2026년 12월 11일 기준 700개 이상의 모델을 게시하고 있습니다. LiteLLM 문서는 100개 이상의 공급자 연동을 설명하는데, 공급자 하나가 여러 모델을 제공하므로 단위가 다릅니다. Portkey의 게이트웨이 저장소는 이전에 1,600개 이상의 LLM을 표방했으나, 인수를 고려하면 다시 확인해야 할 수치입니다.' },
             { q: 'Portkey를 셀프 호스팅할 수 있습니까?', a: '인수 이전 가격 페이지에 따르면 Portkey/Prisma AIRS는 Enterprise 요금제에서 프라이빗 클라우드 배포를 제공했습니다. 인수 후 통합은 첫해에 배포 옵션을 자주 바꾸므로, 현행 셀프 호스팅 조건은 Palo Alto Networks에 직접 확인하십시오.' },
             { q: '세 곳 중 제휴 프로그램이 있는 곳이 있습니까?', a: '2026년 8월 기준 LiteLLM, Portkey, OpenRouter 어디에서도 공개되고 확인 가능한 제휴나 추천 프로그램을 찾지 못했습니다. 이 페이지의 모든 제품 링크는 PromptQuorum에 아무런 수익도 발생시키지 않는 일반 공개 링크입니다. 상황이 바뀌면 실제 프로그램 조건에 맞는 고지를 담아 이 페이지를 갱신하겠습니다.' },
             { q: '셀프 호스팅과 호스팅형 게이트웨이 중 무엇을 골라야 합니까?', a: '월 모델 지출의 5.5%를 상시 구동되는 작은 서비스의 운영 비용과 비교하십시오. 손익분기점 아래에서는 여러분의 시간까지 계산에 넣으면 OpenRouter가 더 저렴하고, 그 위에서는 셀프 호스팅 LiteLLM이 절대 금액에서 앞섭니다. 컴플라이언스 기준을 하나 더 더하십시오. 어느 공급자가 요청을 처리했는지 밝혀야 한다면 계산과 무관하게 셀프 호스팅입니다.' },
@@ -4858,6 +4866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks의 Portkey 인수 완료', description: '인수 완료일과 Prisma AIRS 통합 계획.' },
           { url: 'https://github.com/portkey-ai/gateway', title: 'GitHub의 Portkey-AI/gateway', description: '오픈소스 게이트웨이 저장소와 공급자 수 주장.' },
           { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Stripe의 OpenRouter 인수에 대한 보도. 거래 규모와 공개된 인수 배경.' },
+          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: '2026년 11월 10일 인수 완료를 전한 보도.' },
         ],
       },
       relatedReading: {
@@ -4876,9 +4885,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'LiteLLM vs OpenRouter vs Portkey: 최고의 LLM 게이트웨이 2026',
-      description: 'LLM API 게이트웨이로서 LiteLLM, OpenRouter, Portkey/Prisma AIRS 비교: 실제 가격, 셀프 호스팅 옵션, 장애 대응 통제, 그리고 두 호스팅형 공급사의 범주를 바꾼 인수 — Palo Alto Networks의 Portkey 인수와, 보도된 Stripe의 OpenRouter 인수(미확인).',
+      description: 'LLM API 게이트웨이로서 LiteLLM, OpenRouter, Portkey/Prisma AIRS 비교: 실제 가격, 셀프 호스팅 옵션, 장애 대응 통제, 그리고 두 호스팅형 공급사의 범주를 바꾼 인수 — Palo Alto Networks의 Portkey 인수와, Stripe의 OpenRouter 인수.',
       datePublished: '2026-08-27',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-11',
       url: 'https://www.promptquorum.com/ko/local-llms/best-llm-api-gateway',
       inLanguage: 'ko',
       proficiencyLevel: 'Advanced',
@@ -4922,7 +4931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouter는 요청 건당 과금합니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '직접 과금하지는 않습니다. OpenRouter의 수수료는 계정 충전에 부과되며, Stripe 크레딧 구매 시 약 5.5%(최소 0.80달러), 암호화폐는 5%입니다. 별도의 5% BYOK 수수료는 BYOK로 라우팅된 월 지출이 종량제에서 25,000달러, 엔터프라이즈에서 200,000달러를 넘을 때에만 적용됩니다.',
+              'text': '직접 과금하지는 않습니다. OpenRouter의 수수료는 계정 충전에 부과되며, Stripe 크레딧 구매 시 약 5.5%(최소 0.80달러), 암호화폐는 5%입니다. 별도의 5% BYOK 수수료는 BYOK로 라우팅된 월 지출이 종량제에서 25,000달러, 엔터프라이즈에서 맞춤 한도를 넘을 때에만 적용됩니다.',
             },
           },
           {
@@ -4938,7 +4947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'OpenRouter는 아직 독립 회사입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '아닙니다. 언론 보도에 따르면 Stripe는 2026년 8월 OpenRouter 인수를 발표했으며, 거래 규모는 70억 달러를 넘는 것으로 알려졌지만 양사 모두 공식 확인하지 않았습니다. 지금까지 이로 인한 가격·수수료·제품 변경은 발표되지 않았지만, 위의 Portkey와 마찬가지로 통합이 진행되면서 OpenRouter의 로드맵과 조건이 바뀔 수 있다고 보고, 예산을 세우기 전에 현행 가격을 OpenRouter에 직접 확인하십시오.',
+              'text': '아닙니다. Stripe는 2026년 8월 19일 OpenRouter 인수를 발표했고, 2026년 11월 10일 인수가 완료됐다고 보도됐습니다. 새 소유주가 조건을 바꿀 수 있으므로 현행 조건은 OpenRouter에 직접 확인하십시오.',
             },
           },
           {
@@ -4946,7 +4955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '가장 많은 공급자를 지원하는 게이트웨이는 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'OpenRouter는 2026년 8월 기준 자체 사이트에 380개 이상의 모델을 게시하고 있습니다. LiteLLM 문서는 100개 이상의 공급자 연동을 설명하는데, 공급자 하나가 여러 모델을 제공하므로 단위가 다릅니다. Portkey의 게이트웨이 저장소는 이전에 1,600개 이상의 LLM을 표방했으나, 인수를 고려하면 다시 확인해야 할 수치입니다.',
+              'text': 'OpenRouter 가격 페이지는 2026년 12월 11일 기준 700개 이상의 모델을 게시하고 있습니다. LiteLLM 문서는 100개 이상의 공급자 연동을 설명하는데, 공급자 하나가 여러 모델을 제공하므로 단위가 다릅니다. Portkey의 게이트웨이 저장소는 이전에 1,600개 이상의 LLM을 표방했으나, 인수를 고려하면 다시 확인해야 할 수치입니다.',
             },
           },
           {
@@ -4978,12 +4987,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: '최고의 LLM API 게이트웨이(2026년 8월)',
+      name: '최고의 LLM API 게이트웨이(2026년)',
       inLanguage: 'ko',
       numberOfItems: 3,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'LiteLLM', description: '종합 최적 — 무료 셀프 호스팅 오픈소스 프록시, 100개 이상의 공급자 API, 요청당 가산 없음' },
-        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: '설정이 필요 없는 최적의 게이트웨이 — API 키 하나로 380개 이상의 모델, 충전액에 약 5.5% 수수료. Stripe의 2026년 8월 인수설이 보도됨(미확인)' },
+        { '@type': 'ListItem', position: 2, name: 'OpenRouter', description: '설정이 필요 없는 최적의 게이트웨이 — API 키 하나로 700개 이상의 모델, 충전액에 약 5.5% 수수료. 2026년 11월부터 Stripe 소유' },
         { '@type': 'ListItem', position: 3, name: 'Portkey (Prisma AIRS)', description: '엔터프라이즈 보안 구매 — Production 요금제 월 49달러, 현재 Palo Alto Networks Prisma AIRS의 일부' },
       ],
     },
