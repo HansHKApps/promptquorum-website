@@ -1,0 +1,386 @@
+
+## 2026-12-11 (vs HEAD)
+- Prompt test tools compared: Promptfoo for CI/CD tests, Braintrust for evals with human review, DeepEval for RAG, LangSmith for tracing, Phoenix for monitoring.
+- Promptfoo, Braintrust or DeepEval: Which Prompt Test Do You Need?
+- A model grading its own output is not an independent check. The stack compared: Promptfoo → Braintrust → DeepEval → LangSmith → Phoenix.
+- **Prompt testing splits into two jobs: fast regression tests on every commit (Promptfoo) and deeper evaluations on larger datasets with human review (Braintrust).** Promptfoo runs in CI/CD and flags regressions before you merge.\n\n**Braintrust combines automated scorers with human review.** DeepEva
+- How Promptfoo, Braintrust, DeepEval, LangSmith and Phoenix differ: CI/CD regression tests, evaluations with human review, RAG metrics, tracing and monitoring.
+- Promptfoo is an open-source CLI tool built around config files and CI/CD pipelines. Braintrust is a hosted platform for experiments on datasets with LLM judges, human review and a shared web interface. Both can run in CI.
+- RAGAS is a set of metrics for RAG pipelines. In DeepEval, the RAGAS score is the average of answer relevancy, faithfulness, contextual precision and contextual recall.
+- Promptfoo is open-source and free. DeepEval and Phoenix are free. Braintrust and LangSmith offer free tiers. Phoenix uses the Elastic License 2.0, which is not an OSI-approved open-source license.
+- Promptfoo vs DeepEval: which should I use?
+- Use Promptfoo if you want to define tests in a YAML file and run them from the command line against several models. Use DeepEval if your team writes Python and wants Pytest-style tests with ready-made RAG metrics. Both are open source and run in CI/CD.
+- Have any of these tools changed owners?
+- Yes. OpenAI announced in March 2026 that it is acquiring Promptfoo, and Promptfoo says it remains MIT-licensed open source. Dynatrace completed its acquisition of Arize AI, the company behind Phoenix, in 2026 and says Phoenix remains an open-source project.
+- Use Braintrust for final evaluation (larger datasets, human + LLM scoring, baseline comparison)
+- **This guide focuses on testing and evaluation tools only.** For the full prompt engineering tools landscape, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools-2026). For team collaboration features, see [Best Prompt Optimization Tools for Teams](/prompt-engi
+- Shipping without prompt tests means learning about regressions from users instead of from CI. Even a handful of test cases per prompt is better than none.
+- **Promptfoo is open-source, CLI-first, and built for CI/CD pipelines.** It runs in seconds, catches regressions on every commit, and fails the build if scores drop. Write a YAML config with prompts and test cases, run promptfoo eval, and get a score. Promptfoo supports string similarity, regex, LLM-
+- Promptfoo is a short path to CI/CD prompt testing: one YAML file and one CLI command, which you can add to an existing GitHub Actions pipeline.
+- **Use Braintrust if you need human review and baseline tracking before production.** It is a hosted platform for running experiments on datasets, scoring outputs with code, LLM judges or human reviewers, comparing runs side by side, and tracking regressions against a baseline. Evaluations can also r
+- Pricing: Free Starter plan (1 GB processed data and 10,000 scores per month); Pro $249/mo
+- **Use DeepEval if you build [RAG pipelines](/prompt-engineering/rag-explained) and need separate scores for retrieval and generation quality.** DeepEval is an open-source Python library (Apache 2.0) from the founders of Confident AI. It scores the retriever (contextual relevancy, precision, recall) 
+- LangSmith is a LangChain product, and its cloud plans send your traces to LangChain-managed servers (US or EU region). If your prompts contain personal or proprietary data, check the data location settings or the self-hosted option on the Enterprise plan.
+- Pricing: Free Developer plan (up to 5,000 base traces/month); Plus $39 per seat/month plus usage
+- **Use Phoenix if you need observability: tracing and evaluating prompts in a running application.** Phoenix logs prompts, responses, embeddings and latency, and supports evaluations, datasets and experiments. It can be self-hosted. It is built by Arize AI, which [Dynatrace acquired in 2026](https://
+- Free to self-host; source-available under the Elastic License 2.0
+- **Use PromptQuorum to compare how the same prompt performs across GPT-5.6, Claude, Gemini, and local LLMs in a single dispatch — before committing to a model for your test suite.** It is our own product. It is built for side-by-side comparison by a person, not for automated pass/fail gates in CI, so
+- Pricing: Free public beta; cloud models need your own API keys
+- Edge cases (empty input, very long input, conflicting instructions) are where many production failures hide.
+- A model may favor its own style of answer. GPT-5.6 rating GPT-5.6 output is not independent verification.
+- Track quality, latency, AND cost per output. Tracing tools such as LangSmith or Phoenix can show cost and latency.
+- Promptfoo is an open-source CLI tool built around config files and CI/CD pipelines. Braintrust is a hosted platform for experiments on datasets with LLM judges, human review and a shared web interface. Both can run in CI.
+- RAGAS is a set of metrics for RAG pipelines. In DeepEval, the RAGAS score is the average of answer relevancy, faithfulness, contextual precision and contextual recall.
+- Promptfoo is open-source and free. DeepEval is free with optional paid cloud evals. Phoenix is open-source and free. Braintrust and LangSmith offer free tiers. Phoenix uses the Elastic License 2.0, which is not an OSI-approved open-source license.
+- Promptfoo vs DeepEval: which should I use?
+- Use Promptfoo if you want to define tests in a YAML file and run them from the command line against several models. Use DeepEval if your team writes Python and wants Pytest-style tests with ready-made RAG metrics. Both are open source and run in CI/CD.
+- Have any of these tools changed owners?
+- Yes. OpenAI announced in March 2026 that it is acquiring Promptfoo, and Promptfoo says it remains MIT-licensed open source. Dynatrace completed its acquisition of Arize AI, the company behind Phoenix, in 2026 and says Phoenix remains an open-source project.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — what the RAGAS score is made of
+- [Phoenix](https://arize.com/docs/phoenix) — tracing, evaluation and annotation features
+- [OpenAI: OpenAI to acquire Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — announcement of the acquisition
+- [Dynatrace: acquisition of Arize completed](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — ownership and status of Phoenix
+- [Braintrust pricing](https://www.braintrust.dev/pricing) — plan limits and prices
+- [LangSmith pricing](https://www.langchain.com/pricing) — plan limits and prices
+- Prompt-Test-Tools im Vergleich: Promptfoo, Braintrust, DeepEval, LangSmith und Phoenix. Welches Tool die Prompt-Performance wofür misst.
+- Promptfoo, Braintrust oder DeepEval: Welchen Prompt-Test brauchen Sie?
+- Ein Modell, das sich selbst bewertet, ist keine unabhängige Prüfung. Der Stack im Vergleich: Promptfoo → Braintrust → DeepEval → LangSmith → Phoenix.
+- **Prompt-Testing hat zwei Aufgaben: schnelle Regressionstests bei jedem Commit (Promptfoo) und gründlichere Evaluierungen auf größeren Datensätzen mit menschlicher Prüfung (Braintrust).** Promptfoo läuft in CI/CD und meldet Regressionen vor dem Merge.\n\n**Braintrust verbindet automatische Scorer mi
+- Worin sich Promptfoo, Braintrust, DeepEval, LangSmith und Phoenix unterscheiden: CI/CD-Regressionstests, Evaluierung mit menschlicher Prüfung, RAG-Metriken, Tracing und Monitoring.
+- Promptfoo ist ein Open-Source-CLI-Tool, das auf Konfigurationsdateien und CI/CD-Pipelines ausgelegt ist. Braintrust ist eine gehostete Plattform für Experimente auf Datensätzen mit LLM-Judges, menschlicher Prüfung und gemeinsamer Weboberfläche. Beide können in der CI laufen.
+- RAGAS ist ein Satz von Metriken für RAG-Pipelines. In DeepEval ist der RAGAS-Wert der Durchschnitt aus Antwortrelevanz, Faktentreue, Kontextpräzision und Kontext-Recall.
+- Promptfoo ist Open-Source und kostenlos. DeepEval und Phoenix sind kostenlos. Braintrust und LangSmith bieten kostenlose Tiers. Phoenix steht unter der Elastic License 2.0, die keine von der OSI anerkannte Open-Source-Lizenz ist.
+- Ja, sobald Testdaten personenbezogene Daten enthalten. Wenn ein externer Dienst diese Daten für Sie verarbeitet, regelt Art. 28 DSGVO die Auftragsverarbeitung. Promptfoo läuft auf Ihrem Rechner, sendet Prompts aber an das konfigurierte Modell; bei einem Cloud-Modell verlassen die Daten also Ihre Umg
+- Für viele Teams ja. Promptfoo ist kostenlos, Open Source (MIT-Lizenz), läuft lokal und in CI/CD. Ob Daten Ihre Infrastruktur verlassen, hängt vom gewählten Modell ab: Mit einem lokalen Modell bleiben Prompts im Haus. Bei mehrstufigen Pipelines können Sie später ein Tracing-Tool wie LangSmith ergänze
+- Promptfoo oder DeepEval: Was sollte ich nutzen?
+- Nutzen Sie Promptfoo, wenn Sie Tests in einer YAML-Datei definieren und per Kommandozeile gegen mehrere Modelle ausführen wollen. Nutzen Sie DeepEval, wenn Ihr Team in Python arbeitet und Tests im Pytest-Stil mit fertigen RAG-Metriken möchte. Beide sind Open Source und laufen in CI/CD.
+- Haben einige dieser Tools den Eigentümer gewechselt?
+- Ja. OpenAI hat im März 2026 die Übernahme von Promptfoo angekündigt; laut Promptfoo bleibt es Open Source unter MIT-Lizenz. Dynatrace hat 2026 die Übernahme von Arize AI, dem Unternehmen hinter Phoenix, abgeschlossen und erklärt, dass Phoenix ein Open-Source-Projekt bleibt.
+- Nutzen Sie Braintrust für die finale Evaluierung (größere Datensätze, Bewertung durch Menschen und LLMs, Baseline-Vergleich)
+- **Diese Anleitung konzentriert sich auf Test- und Evaluierungstools.** Eine umfassende Übersicht finden Sie unter [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026). Für Team-Kollaborationsfunktionen siehe [Beste Prompt-Optimierungs-Tools für Teams](/de/
+- Wer ohne Prompt-Tests ausliefert, erfährt von Regressionen durch Nutzer statt durch die CI. Schon wenige Testfälle pro Prompt sind besser als keine.
+- **Promptfoo ist Open-Source, CLI-first und für CI/CD-Pipelines optimiert.** Es läuft in Sekunden, fängt Regressionen bei jedem Commit und lässt den Build fehlschlagen, wenn Scores fallen. Schreiben Sie eine YAML-Konfiguration mit Prompts und Test-Cases, führen Sie promptfoo eval aus und erhalten ein
+- Promptfoo ist ein kurzer Weg zum Prompt-Testing in CI/CD: eine YAML-Datei und ein CLI-Befehl, die sich in eine bestehende GitHub-Actions-Pipeline einbauen lassen.
+- **Nutzen Sie Braintrust, wenn Sie vor der Produktion menschliche Prüfung und Baseline-Tracking brauchen.** Es ist eine gehostete Plattform, mit der Sie Experimente auf Datensätzen ausführen, Ausgaben per Code, LLM-Judge oder durch Menschen bewerten, Läufe nebeneinander vergleichen und Regressionen g
+- LLM-Judges sind schneller als menschliche Prüfer, können aber systematisch anders bewerten. Kalibrieren Sie den Judge an einer Stichprobe, die Menschen bewertet haben, und skalieren Sie dann.
+- Preise: kostenloser Starter-Plan (1 GB verarbeitete Daten und 10.000 Scores pro Monat); Pro $249/Monat
+- **Nutzen Sie DeepEval, wenn Sie [RAG-Pipelines](/de/prompt-engineering/rag-explained) bauen und getrennte Scores für Abruf- und Antwortqualität brauchen.** DeepEval ist eine Open-Source-Bibliothek für Python (Apache 2.0) von den Gründern von Confident AI. Sie bewertet den Retriever (Kontextrelevanz,
+- LangSmith ist ein Produkt von LangChain; in den Cloud-Plänen gehen Ihre Traces an von LangChain betriebene Server (Region USA oder EU). Enthalten Ihre Prompts personenbezogene oder vertrauliche Daten, prüfen Sie den Datenstandort oder die Self-Hosting-Option im Enterprise-Plan.
+- Preise: kostenloser Developer-Plan (bis 5.000 Basis-Traces/Monat); Plus $39 pro Nutzer/Monat zzgl. Verbrauch
+- **Nutzen Sie Phoenix für Observability: Tracing und Bewertung von Prompts in einer laufenden Anwendung.** Phoenix protokolliert Prompts, Antworten, Embeddings und Latenz und unterstützt Evaluierungen, Datensätze und Experimente. Es lässt sich selbst hosten. Entwickelt wird es von Arize AI, das [2026
+- Phoenix lässt sich selbst hosten, etwa lokal mit `docker run -p 6006:6006 arizephoenix/phoenix`. Die Traces liegen dann auf Ihrer Infrastruktur; Aufrufe an Cloud-Modelle gehen weiterhin an den jeweiligen Anbieter.
+- Kostenlos selbst hostbar; Quellcode unter Elastic License 2.0
+- **Nutzen Sie PromptQuorum, um denselben Prompt mit GPT-5.6, Claude, Gemini und lokalen LLMs in einem Durchgang zu vergleichen – bevor Sie sich für Ihre Test-Suite auf ein Modell festlegen.** Es ist unser eigenes Produkt. Es ist für den Vergleich durch einen Menschen gedacht, nicht für automatische P
+- Preise: kostenlose öffentliche Beta; für Cloud-Modelle sind eigene API-Schlüssel nötig
+- **So unterscheiden sich die Funktionen:**
+- Gratis / $39 pro Nutzer/Monat
+- Gratis selbst gehostet (ELv2)
+- Ergänzen Sie Tools nacheinander. Beginnen Sie mit Promptfoo und nehmen Sie das nächste Tool erst hinzu, wenn Sie eine konkrete Lücke haben.
+- Lassen Sie ein Modell möglichst nicht die eigene Ausgabe bewerten. Nutzen Sie ein anderes Modell als Judge oder kalibrieren Sie mit menschlicher Prüfung.
+- In Edge Cases (leere Eingabe, sehr lange Eingabe, widersprüchliche Anweisungen) verstecken sich viele Fehler im Betrieb.
+- Ein Modell kann den eigenen Antwortstil bevorzugen. Wenn GPT-5.6 die Ausgabe von GPT-5.6 bewertet, ist das keine unabhängige Prüfung.
+- Verfolgen Sie Qualität, Latenz UND Kosten pro Ausgabe. Tracing-Tools wie LangSmith oder Phoenix machen Kosten und Latenz sichtbar.
+- Promptfoo ist ein Open-Source-CLI-Tool, das auf Konfigurationsdateien und CI/CD-Pipelines ausgelegt ist. Braintrust ist eine gehostete Plattform für Experimente auf Datensätzen mit LLM-Judges, menschlicher Prüfung und gemeinsamer Weboberfläche. Beide können in der CI laufen.
+- RAGAS ist ein Satz von Metriken für RAG-Pipelines. In DeepEval ist der RAGAS-Wert der Durchschnitt aus Antwortrelevanz, Faktentreue, Kontextpräzision und Kontext-Recall.
+- Promptfoo ist Open-Source und kostenlos. DeepEval ist kostenlos mit optionalen bezahlten Cloud-Evaluierungen. Phoenix ist Open-Source und kostenlos. Braintrust und LangSmith bieten kostenlose Tiers. Phoenix steht unter der Elastic License 2.0, die keine von der OSI anerkannte Open-Source-Lizenz ist.
+- Ja, sobald Testdaten personenbezogene Daten enthalten. Wenn ein externer Dienst diese Daten für Sie verarbeitet, regelt Art. 28 DSGVO die Auftragsverarbeitung. Promptfoo läuft auf Ihrem Rechner, sendet Prompts aber an das konfigurierte Modell; bei einem Cloud-Modell verlassen die Daten also Ihre Umg
+- Für viele Teams ja. Promptfoo ist kostenlos, Open Source (MIT-Lizenz), läuft lokal und in CI/CD. Ob Daten Ihre Infrastruktur verlassen, hängt vom gewählten Modell ab: Mit einem lokalen Modell bleiben Prompts im Haus. Bei mehrstufigen Pipelines können Sie später ein Tracing-Tool wie LangSmith ergänze
+- Promptfoo oder DeepEval: Was sollte ich nutzen?
+- Nutzen Sie Promptfoo, wenn Sie Tests in einer YAML-Datei definieren und per Kommandozeile gegen mehrere Modelle ausführen wollen. Nutzen Sie DeepEval, wenn Ihr Team in Python arbeitet und Tests im Pytest-Stil mit fertigen RAG-Metriken möchte. Beide sind Open Source und laufen in CI/CD.
+- Haben einige dieser Tools den Eigentümer gewechselt?
+- Ja. OpenAI hat im März 2026 die Übernahme von Promptfoo angekündigt; laut Promptfoo bleibt es Open Source unter MIT-Lizenz. Dynatrace hat 2026 die Übernahme von Arize AI, dem Unternehmen hinter Phoenix, abgeschlossen und erklärt, dass Phoenix ein Open-Source-Projekt bleibt.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — Bestandteile des RAGAS-Werts
+- [Phoenix](https://arize.com/docs/phoenix) — Funktionen für Tracing, Evaluierung und Annotation
+- [OpenAI: Übernahme von Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — Ankündigung der Übernahme
+- [Dynatrace: Übernahme von Arize abgeschlossen](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — Eigentümer und Status von Phoenix
+- [Braintrust-Preise](https://www.braintrust.dev/pricing) — Planlimits und Preise
+- [LangSmith-Preise](https://www.langchain.com/pricing) — Planlimits und Preise
+- Prompt test: compara Promptfoo, Braintrust, DeepEval, LangSmith y Phoenix. Qué herramienta mide el rendimiento de tus prompts en cada fase.
+- Promptfoo, Braintrust o DeepEval: ¿qué test de prompts necesitas?
+- Que un modelo puntúe su propia respuesta no es una comprobación independiente. El stack comparado: Promptfoo → Braintrust → DeepEval → LangSmith → Phoenix.
+- **El testing de prompts tiene dos tareas: tests de regresión rápidos en cada commit (Promptfoo) y evaluaciones más profundas sobre datasets grandes con revisión humana (Braintrust).** Promptfoo se ejecuta en CI/CD y avisa de regresiones antes del merge.\n\n**Braintrust combina puntuadores automático
+- En qué se diferencian Promptfoo, Braintrust, DeepEval, LangSmith y Phoenix: tests de regresión en CI/CD, evaluación con revisión humana, métricas RAG, trazas y monitorización.
+- Promptfoo es una herramienta CLI open source basada en archivos de configuración y pipelines CI/CD. Braintrust es una plataforma alojada para experimentos sobre datasets con jueces LLM, revisión humana y una interfaz web compartida. Ambas pueden ejecutarse en CI.
+- RAGAS es un conjunto de métricas para pipelines RAG. En DeepEval, la puntuación RAGAS es la media de relevancia de la respuesta, fidelidad, precisión del contexto y recall del contexto.
+- Promptfoo es open-source y gratuito. DeepEval es gratuito con evals cloud de pago opcionales. Phoenix es open-source y gratuito. Braintrust y LangSmith ofrecen tiers gratuitos. Phoenix usa la Elastic License 2.0, que no es una licencia open source aprobada por la OSI.
+- Promptfoo vs DeepEval: ¿cuál uso?
+- Usa Promptfoo si quieres definir los tests en un archivo YAML y ejecutarlos desde la línea de comandos contra varios modelos. Usa DeepEval si tu equipo trabaja en Python y quiere tests al estilo Pytest con métricas RAG ya preparadas. Ambos son open source y funcionan en CI/CD.
+- ¿Alguna de estas herramientas ha cambiado de dueño?
+- Sí. OpenAI anunció en marzo de 2026 que va a adquirir Promptfoo, y Promptfoo indica que sigue siendo open source con licencia MIT. Dynatrace completó en 2026 la compra de Arize AI, la empresa detrás de Phoenix, y afirma que Phoenix sigue siendo un proyecto open source.
+- Usa Braintrust para la evaluación final (datasets grandes, puntuación humana y de LLM, comparación con la línea base)
+- **Esta guía se centra exclusivamente en herramientas de testing y evaluación.** Para el panorama completo de herramientas de prompt engineering, consulta [Mejores herramientas de prompt engineering 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026). Para características de colaboración
+- Desplegar sin tests de prompts significa enterarte de las regresiones por los usuarios y no por el CI. Unos pocos casos de test por prompt ya son mejor que ninguno.
+- **Promptfoo es open-source, CLI-first y construido para pipelines CI/CD.** Se ejecuta en segundos, detecta regresiones en cada commit y falla el build si los scores caen. Escribe una configuración YAML con prompts y casos de test, ejecuta promptfoo eval y obtén un score. Promptfoo soporta similitud 
+- Promptfoo es un camino corto hacia el testing de prompts en CI/CD: un archivo YAML y un comando CLI que puedes añadir a un pipeline de GitHub Actions existente.
+- **Usa Braintrust si necesitas revisión humana y seguimiento de una línea base antes de producción.** Es una plataforma alojada para ejecutar experimentos sobre datasets, puntuar respuestas con código, jueces LLM o revisores humanos, comparar ejecuciones lado a lado y detectar regresiones frente a la
+- Precios: plan Starter gratuito (1 GB de datos procesados y 10.000 puntuaciones al mes); Pro $249/mes
+- **Usa DeepEval si construyes [pipelines RAG](/es/prompt-engineering/rag-explained) y necesitas puntuaciones separadas para recuperación y generación.** DeepEval es una biblioteca Python open source (Apache 2.0) de los fundadores de Confident AI. Puntúa el recuperador (relevancia, precisión y recall 
+- LangSmith es un producto de LangChain y sus planes en la nube envían tus trazas a servidores gestionados por LangChain (región de EE. UU. o UE). Si tus prompts contienen datos personales o propietarios, revisa la ubicación de los datos o la opción autoalojada del plan Enterprise.
+- Precios: plan Developer gratuito (hasta 5.000 trazas base al mes); Plus $39 por usuario/mes más consumo
+- **Usa Phoenix si necesitas observabilidad: trazar y evaluar prompts en una aplicación en marcha.** Phoenix registra prompts, respuestas, embeddings y latencia, y admite evaluaciones, datasets y experimentos. Se puede autoalojar. Lo desarrolla Arize AI, [adquirida por Dynatrace en 2026](https://www.d
+- Gratis en autoalojamiento; código disponible bajo Elastic License 2.0
+- **Usa PromptQuorum para comparar el mismo prompt en GPT-5.6, Claude, Gemini y LLMs locales en un solo envío, antes de elegir un modelo para tu suite de tests.** Es nuestro propio producto. Está pensado para que una persona compare respuestas, no para bloquear un build en CI, así que úsalo junto a un
+- Precios: beta pública gratuita; los modelos en la nube requieren tus propias claves API
+- **Este es el desglose de características:**
+- Gratis / $39 por usuario/mes
+- Gratis autoalojado (ELv2)
+- Muchos fallos en producción se esconden en los casos límite (entrada vacía, entrada muy larga, instrucciones contradictorias).
+- Un modelo puede favorecer su propio estilo de respuesta. Que GPT-5.6 puntúe la salida de GPT-5.6 no es una verificación independiente.
+- Sigue la calidad, la latencia Y el coste por respuesta. Herramientas de trazas como LangSmith o Phoenix muestran coste y latencia.
+- Promptfoo es una herramienta CLI open source basada en archivos de configuración y pipelines CI/CD. Braintrust es una plataforma alojada para experimentos sobre datasets con jueces LLM, revisión humana y una interfaz web compartida. Ambas pueden ejecutarse en CI.
+- RAGAS es un conjunto de métricas para pipelines RAG. En DeepEval, la puntuación RAGAS es la media de relevancia de la respuesta, fidelidad, precisión del contexto y recall del contexto.
+- Promptfoo es open-source y gratuito. DeepEval es gratuito con evals cloud de pago opcionales. Phoenix es open-source y gratuito. Braintrust y LangSmith ofrecen tiers gratuitos. Phoenix usa la Elastic License 2.0, que no es una licencia open source aprobada por la OSI.
+- Promptfoo vs DeepEval: ¿cuál uso?
+- Usa Promptfoo si quieres definir los tests en un archivo YAML y ejecutarlos desde la línea de comandos contra varios modelos. Usa DeepEval si tu equipo trabaja en Python y quiere tests al estilo Pytest con métricas RAG ya preparadas. Ambos son open source y funcionan en CI/CD.
+- ¿Alguna de estas herramientas ha cambiado de dueño?
+- Sí. OpenAI anunció en marzo de 2026 que va a adquirir Promptfoo, y Promptfoo indica que sigue siendo open source con licencia MIT. Dynatrace completó en 2026 la compra de Arize AI, la empresa detrás de Phoenix, y afirma que Phoenix sigue siendo un proyecto open source.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — qué compone la puntuación RAGAS
+- [Phoenix](https://arize.com/docs/phoenix) — funciones de trazas, evaluación y anotación
+- [OpenAI: adquisición de Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — anuncio de la compra
+- [Dynatrace: compra de Arize completada](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — propiedad y estado de Phoenix
+- [Precios de Braintrust](https://www.braintrust.dev/pricing) — límites y precios de los planes
+- [Precios de LangSmith](https://www.langchain.com/pricing) — límites y precios de los planes
+- Promptfoo أم Braintrust أم DeepEval: أي اختبار للبرامج النصية تحتاج؟
+- تقييم النموذج لإجابته ليس تحققًا مستقلًا. مقارنة المكدس: Promptfoo ← Braintrust ← DeepEval ← LangSmith ← Phoenix.
+- **لاختبار البرامج النصية مهمتان: اختبارات تراجع سريعة مع كل عملية إيداع (Promptfoo)، وتقييمات أعمق على مجموعات بيانات أكبر مع مراجعة بشرية (Braintrust).** يعمل Promptfoo ضمن CI/CD وينبّه إلى التراجعات قبل الدمج.\n\n**يجمع Braintrust بين التقييم الآلي والمراجعة البشرية.** ويضيف DeepEval معايير RAG، و
+- الفروق بين Promptfoo وBraintrust وDeepEval وLangSmith وPhoenix: اختبارات التراجع في CI/CD، والتقييم مع مراجعة بشرية، ومعايير RAG، والتتبع والمراقبة.
+- Promptfoo أداة سطر أوامر مفتوحة المصدر تعتمد على ملفات الإعداد وخطوط CI/CD. أما Braintrust فمنصة مستضافة للتجارب على مجموعات البيانات، مع محكّمي LLM ومراجعة بشرية وواجهة ويب مشتركة. ويمكن تشغيل كليهما في CI.
+- RAGAS مجموعة معايير لخطوط RAG. وفي DeepEval تكون درجة RAGAS متوسط ملاءمة الإجابة وأمانتها ودقة السياق واستدعاء السياق.
+- Promptfoo مفتوح المصدر ومجاني. DeepEval مجاني مع تقييمات سحابية مدفوعة اختيارية. Phoenix مفتوح المصدر ومجاني. يوفر Braintrust وLangSmith مستويات مجانية. يخضع Phoenix لرخصة Elastic License 2.0، وهي ليست رخصة مفتوحة المصدر معتمدة من OSI.
+- Promptfoo أم DeepEval: أيهما أستخدم؟
+- استخدم Promptfoo إذا أردت تعريف الاختبارات في ملف YAML وتشغيلها من سطر الأوامر على عدة نماذج. واستخدم DeepEval إذا كان فريقك يعمل بلغة Python ويريد اختبارات بأسلوب Pytest مع معايير RAG جاهزة. كلاهما مفتوح المصدر ويعمل في CI/CD.
+- هل تغيّرت ملكية أي من هذه الأدوات؟
+- نعم. أعلنت OpenAI في مارس 2026 أنها ستستحوذ على Promptfoo، ويقول Promptfoo إنه يبقى مفتوح المصدر برخصة MIT. وأتمت Dynatrace في 2026 استحواذها على Arize AI المطوّرة لـ Phoenix، وتقول إن Phoenix يبقى مشروعًا مفتوح المصدر.
+- استخدم Braintrust للتقييم النهائي (مجموعات بيانات أكبر، وتقييم بشري وآلي، ومقارنة بخط الأساس)
+- **يركز هذا الدليل حصرًا على أدوات الاختبار والتقييم.** للحصول على الصورة الكاملة لأدوات هندسة البرامج النصية، راجع [أفضل أدوات هندسة البرامج النصية 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026). لميزات التعاون الجماعي، راجع [أفضل أدوات تحسين البرامج النصية للفرق](/ar/prompt-engine
+- النشر دون اختبار البرامج النصية يعني أن تعرف بالتراجعات من المستخدمين لا من CI. وحتى عدد قليل من حالات الاختبار لكل برنامج نصي أفضل من لا شيء.
+- **Promptfoo مفتوح المصدر، يعتمد على واجهة الأوامر، ومبني لخطوط CI/CD.** يعمل في ثوانٍ، ويكتشف التراجعات في كل عملية إيداع، ويُفشل البناء إذا انخفضت النتائج. اكتب إعداد YAML ببرامجك النصية وحالات الاختبار، نفّذ promptfoo eval واحصل على نتيجة. يدعم Promptfoo تشابه السلاسل، regex، LLM-as-judge والمقيّم
+- Promptfoo طريق قصير لاختبار البرامج النصية في CI/CD: ملف YAML واحد وأمر CLI واحد يمكنك إضافتهما إلى خط GitHub Actions موجود.
+- **استخدم Braintrust إذا كنت بحاجة إلى مراجعة بشرية وتتبع لخط الأساس قبل الإنتاج.** إنه منصة مستضافة لتشغيل التجارب على مجموعات البيانات، وتقييم المخرجات بالكود أو بمحكّم LLM أو بمراجعين بشريين، ومقارنة عمليات التشغيل جنبًا إلى جنب، وتتبع التراجعات مقارنة بخط الأساس. ويمكن تشغيل التقييمات في CI/CD أي
+- التسعير: خطة Starter مجانية (1 GB من البيانات المعالجة و10,000 تقييم شهريًا)؛ وPro بسعر 249 دولارًا شهريًا
+- **استخدم DeepEval إذا كنت تبني [خطوط RAG](/ar/prompt-engineering/rag-explained) وتحتاج إلى درجات منفصلة للاسترجاع والتوليد.** DeepEval مكتبة Python مفتوحة المصدر (Apache 2.0) من مؤسسي Confident AI. تقيّم جانب الاسترجاع (ملاءمة السياق ودقته واستدعاؤه) وجانب التوليد (ملاءمة الإجابة وأمانتها)، وتوفر مع
+- LangSmith منتج من شركة LangChain، وخططه السحابية ترسل آثار التتبع إلى خوادم تديرها LangChain (في الولايات المتحدة أو الاتحاد الأوروبي). إذا كانت برامجك النصية تتضمن بيانات شخصية أو سرية، فتحقق من موقع البيانات أو من خيار الاستضافة الذاتية في خطة Enterprise.
+- التسعير: خطة Developer مجانية (حتى 5,000 أثر أساسي شهريًا)؛ وPlus بسعر 39 دولارًا لكل مستخدم شهريًا إضافة إلى الاستهلاك
+- **استخدم Phoenix إذا كنت بحاجة إلى المراقبة: تتبع البرامج النصية وتقييمها داخل تطبيق قيد التشغيل.** يسجّل Phoenix البرامج النصية والاستجابات والتضمينات والكمون، ويدعم التقييمات ومجموعات البيانات والتجارب، ويمكن استضافته ذاتيًا. تطوره شركة Arize AI التي [استحوذت عليها Dynatrace في 2026](https://www.d
+- مجاني عند الاستضافة الذاتية؛ والشيفرة متاحة برخصة Elastic License 2.0
+- **استخدم PromptQuorum لمقارنة البرنامج النصي نفسه على GPT-5.6 وClaude وGemini ونماذج LLM المحلية في إرسال واحد، قبل اختيار نموذج لمجموعة اختباراتك.** وهو منتجنا الخاص. صُمّم ليقارن الإنسان بين الإجابات، لا لإصدار حكم نجاح أو فشل آلي في CI، لذا استخدمه مع أداة اختبار.
+- التسعير: نسخة تجريبية عامة مجانية؛ وتتطلب النماذج السحابية مفاتيح API خاصة بك
+- **هذا هو تفصيل الميزات:**
+- مجاني / 39$ للمستخدم شهريًا
+- مجاني باستضافة ذاتية (ELv2)
+- تختبئ أسباب كثير من إخفاقات الإنتاج في الحالات الحدية (إدخال فارغ، أو طويل جدًا، أو تعليمات متعارضة).
+- قد يفضّل النموذج أسلوبه في الإجابة. فتقييم GPT-5.6 لمخرجات GPT-5.6 ليس تحققًا مستقلًا.
+- تتبع الجودة والكمون والتكلفة لكل مخرج. ويمكن لأدوات التتبع مثل LangSmith أو Phoenix إظهار التكلفة والكمون.
+- Promptfoo أداة سطر أوامر مفتوحة المصدر تعتمد على ملفات الإعداد وخطوط CI/CD. أما Braintrust فمنصة مستضافة للتجارب على مجموعات البيانات، مع محكّمي LLM ومراجعة بشرية وواجهة ويب مشتركة. ويمكن تشغيل كليهما في CI.
+- RAGAS مجموعة معايير لخطوط RAG. وفي DeepEval تكون درجة RAGAS متوسط ملاءمة الإجابة وأمانتها ودقة السياق واستدعاء السياق.
+- Promptfoo مفتوح المصدر ومجاني. DeepEval مجاني مع تقييمات سحابية مدفوعة اختيارية. Phoenix مفتوح المصدر ومجاني. يوفر Braintrust وLangSmith مستويات مجانية. يخضع Phoenix لرخصة Elastic License 2.0، وهي ليست رخصة مفتوحة المصدر معتمدة من OSI.
+- Promptfoo أم DeepEval: أيهما أستخدم؟
+- استخدم Promptfoo إذا أردت تعريف الاختبارات في ملف YAML وتشغيلها من سطر الأوامر على عدة نماذج. واستخدم DeepEval إذا كان فريقك يعمل بلغة Python ويريد اختبارات بأسلوب Pytest مع معايير RAG جاهزة. كلاهما مفتوح المصدر ويعمل في CI/CD.
+- هل تغيّرت ملكية أي من هذه الأدوات؟
+- نعم. أعلنت OpenAI في مارس 2026 أنها ستستحوذ على Promptfoo، ويقول Promptfoo إنه يبقى مفتوح المصدر برخصة MIT. وأتمت Dynatrace في 2026 استحواذها على Arize AI المطوّرة لـ Phoenix، وتقول إن Phoenix يبقى مشروعًا مفتوح المصدر.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — مكونات درجة RAGAS
+- [Phoenix](https://arize.com/docs/phoenix) — التتبع والتقييم والتعليقات التوضيحية
+- [OpenAI: الاستحواذ على Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — إعلان الاستحواذ
+- [Dynatrace: اكتمال الاستحواذ على Arize](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — ملكية Phoenix ووضعه
+- [أسعار Braintrust](https://www.braintrust.dev/pricing) — حدود الخطط وأسعارها
+- [أسعار LangSmith](https://www.langchain.com/pricing) — حدود الخطط وأسعارها
+- Promptfoo, Braintrust ou DeepEval: de qual teste de prompt você precisa?
+- Um modelo que avalia a própria resposta não é uma checagem independente. A stack comparada: Promptfoo → Braintrust → DeepEval → LangSmith → Phoenix.
+- **O teste de prompts tem duas tarefas: testes de regressão rápidos a cada commit (Promptfoo) e avaliações mais profundas em datasets maiores com revisão humana (Braintrust).** O Promptfoo roda no CI/CD e aponta regressões antes do merge.\n\n**O Braintrust combina avaliadores automáticos com revisão 
+- Como Promptfoo, Braintrust, DeepEval, LangSmith e Phoenix se diferenciam: testes de regressão no CI/CD, avaliação com revisão humana, métricas RAG, tracing e monitoramento.
+- O Promptfoo é uma ferramenta CLI open source baseada em arquivos de configuração e pipelines CI/CD. O Braintrust é uma plataforma hospedada para experimentos em datasets com juízes LLM, revisão humana e interface web compartilhada. Os dois podem rodar no CI.
+- RAGAS é um conjunto de métricas para pipelines RAG. No DeepEval, a nota RAGAS é a média de relevância da resposta, fidelidade, precisão do contexto e recall do contexto.
+- O Promptfoo é open-source e gratuito. O DeepEval é gratuito com evals na nuvem pagos opcionais. O Phoenix é open-source e gratuito. O Braintrust e o LangSmith oferecem tiers gratuitos. O Phoenix usa a Elastic License 2.0, que não é uma licença open source aprovada pela OSI.
+- Promptfoo vs DeepEval: qual devo usar?
+- Use o Promptfoo se quiser definir os testes em um arquivo YAML e rodá-los pela linha de comando contra vários modelos. Use o DeepEval se sua equipe programa em Python e quer testes no estilo Pytest com métricas RAG prontas. Os dois são open source e rodam no CI/CD.
+- Alguma dessas ferramentas mudou de dono?
+- Sim. A OpenAI anunciou em março de 2026 que está adquirindo o Promptfoo, que informa continuar open source sob a licença MIT. A Dynatrace concluiu em 2026 a aquisição da Arize AI, empresa por trás do Phoenix, e afirma que o Phoenix continua sendo um projeto open source.
+- Use o Braintrust para a avaliação final (datasets maiores, pontuação humana e por LLM, comparação com baseline)
+- **Este guia foca exclusivamente em ferramentas de teste e avaliação.** Para o panorama completo de ferramentas de prompt engineering, consulte [Melhores ferramentas de prompt engineering 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026). Para recursos de colaboração em equipe, consult
+- Publicar sem testes de prompt significa descobrir regressões pelos usuários, e não pelo CI. Alguns poucos casos de teste por prompt já são melhores do que nenhum.
+- **O Promptfoo é open-source, CLI-first e construído para pipelines CI/CD.** Roda em segundos, detecta regressões a cada commit e faz o build falhar se os scores caírem. Escreva uma configuração YAML com prompts e casos de teste, execute promptfoo eval e obtenha um score. O Promptfoo suporta similari
+- O Promptfoo é um caminho curto para testar prompts no CI/CD: um arquivo YAML e um comando CLI que você pode adicionar a um pipeline existente do GitHub Actions.
+- **Use o Braintrust se você precisa de revisão humana e acompanhamento de baseline antes da produção.** É uma plataforma hospedada para rodar experimentos em datasets, pontuar respostas com código, juízes LLM ou revisores humanos, comparar execuções lado a lado e acompanhar regressões em relação a um
+- Preços: plano Starter gratuito (1 GB de dados processados e 10.000 scores por mês); Pro $249/mês
+- **Use o DeepEval se você constrói [pipelines RAG](/pt/prompt-engineering/rag-explained) e precisa de notas separadas para recuperação e geração.** O DeepEval é uma biblioteca Python open source (Apache 2.0) dos fundadores da Confident AI. Ele avalia o recuperador (relevância, precisão e recall do co
+- O LangSmith é um produto da LangChain, e os planos em nuvem enviam seus traces para servidores gerenciados pela LangChain (região dos EUA ou da UE). Se seus prompts contêm dados pessoais ou proprietários, confira o local dos dados ou a opção auto-hospedada do plano Enterprise.
+- Preços: plano Developer gratuito (até 5.000 traces base por mês); Plus $39 por usuário/mês mais uso
+- **Use o Phoenix se você precisa de observabilidade: rastrear e avaliar prompts em uma aplicação em funcionamento.** O Phoenix registra prompts, respostas, embeddings e latência e oferece avaliações, datasets e experimentos. Pode ser auto-hospedado. É desenvolvido pela Arize AI, [adquirida pela Dynat
+- Grátis para auto-hospedar; código disponível sob a Elastic License 2.0
+- **Use o PromptQuorum para comparar o mesmo prompt no GPT-5.6, Claude, Gemini e LLMs locais em um único envio, antes de escolher um modelo para sua suíte de testes.** É um produto nosso. Ele serve para uma pessoa comparar respostas, não para bloquear um build no CI; use junto com uma ferramenta de te
+- Preços: beta pública gratuita; modelos em nuvem exigem suas próprias chaves de API
+- **Este é o detalhamento dos recursos:**
+- Grátis / $39 por usuário/mês
+- Grátis auto-hospedado (ELv2)
+- Muitas falhas em produção se escondem nos casos extremos (entrada vazia, entrada muito longa, instruções conflitantes).
+- Um modelo pode favorecer o próprio estilo de resposta. O GPT-5.6 avaliando a saída do GPT-5.6 não é verificação independente.
+- Acompanhe qualidade, latência E custo por resposta. Ferramentas de tracing como LangSmith ou Phoenix mostram custo e latência.
+- O Promptfoo é uma ferramenta CLI open source baseada em arquivos de configuração e pipelines CI/CD. O Braintrust é uma plataforma hospedada para experimentos em datasets com juízes LLM, revisão humana e interface web compartilhada. Os dois podem rodar no CI.
+- RAGAS é um conjunto de métricas para pipelines RAG. No DeepEval, a nota RAGAS é a média de relevância da resposta, fidelidade, precisão do contexto e recall do contexto.
+- O Promptfoo é open-source e gratuito. O DeepEval é gratuito com evals na nuvem pagos opcionais. O Phoenix é open-source e gratuito. O Braintrust e o LangSmith oferecem tiers gratuitos. O Phoenix usa a Elastic License 2.0, que não é uma licença open source aprovada pela OSI.
+- Promptfoo vs DeepEval: qual devo usar?
+- Use o Promptfoo se quiser definir os testes em um arquivo YAML e rodá-los pela linha de comando contra vários modelos. Use o DeepEval se sua equipe programa em Python e quer testes no estilo Pytest com métricas RAG prontas. Os dois são open source e rodam no CI/CD.
+- Alguma dessas ferramentas mudou de dono?
+- Sim. A OpenAI anunciou em março de 2026 que está adquirindo o Promptfoo, que informa continuar open source sob a licença MIT. A Dynatrace concluiu em 2026 a aquisição da Arize AI, empresa por trás do Phoenix, e afirma que o Phoenix continua sendo um projeto open source.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — o que compõe a nota RAGAS
+- [Phoenix](https://arize.com/docs/phoenix) — tracing, avaliação e anotação
+- [OpenAI: aquisição do Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — anúncio da compra
+- [Dynatrace: aquisição da Arize concluída](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — propriedade e status do Phoenix
+- [Preços do Braintrust](https://www.braintrust.dev/pricing) — limites e valores dos planos
+- [Preços do LangSmith](https://www.langchain.com/pricing) — limites e valores dos planos
+- Promptfoo, Braintrust ou DeepEval : quel test de prompts vous faut-il ?
+- Un modèle qui note sa propre réponse n’est pas un contrôle indépendant. La pile comparée : Promptfoo → Braintrust → DeepEval → LangSmith → Phoenix.
+- **Le test de prompts couvre deux tâches : des tests de régression rapides à chaque commit (Promptfoo) et des évaluations plus poussées sur de grands jeux de données avec relecture humaine (Braintrust).** Promptfoo s’exécute en CI/CD et signale les régressions avant la fusion.\n\n**Braintrust associe
+- Ce qui distingue Promptfoo, Braintrust, DeepEval, LangSmith et Phoenix : tests de régression en CI/CD, évaluation avec relecture humaine, métriques RAG, traçage et supervision.
+- Promptfoo est un outil en ligne de commande open source, basé sur des fichiers de configuration et pensé pour la CI/CD. Braintrust est une plateforme hébergée pour des expériences sur des jeux de données, avec juges LLM, relecture humaine et interface web partagée. Les deux peuvent tourner en CI.
+- RAGAS est un ensemble de métriques pour les pipelines RAG. Dans DeepEval, le score RAGAS est la moyenne de la pertinence de la réponse, de sa fidélité, de la précision du contexte et du rappel du contexte.
+- Promptfoo est open-source et gratuit. DeepEval est gratuit avec évaluations cloud payantes optionnelles. Phoenix est open-source et gratuit. Braintrust et LangSmith proposent des niveaux gratuits. Phoenix est sous Elastic License 2.0, qui n’est pas une licence open source approuvée par l’OSI.
+- Oui, dès que les données de test contiennent des données personnelles : le RGPD exige notamment une base légale (article 6). Promptfoo s’exécute sur votre machine mais envoie les prompts au modèle configuré ; avec un modèle cloud, les données quittent donc votre environnement. Utilisez des données a
+- Promptfoo ou DeepEval : lequel choisir ?
+- Choisissez Promptfoo si vous voulez définir vos tests dans un fichier YAML et les lancer en ligne de commande sur plusieurs modèles. Choisissez DeepEval si votre équipe travaille en Python et souhaite des tests de type Pytest avec des métriques RAG prêtes à l’emploi. Les deux sont open source et fon
+- Certains de ces outils ont-ils changé de propriétaire ?
+- Oui. OpenAI a annoncé en mars 2026 l’acquisition de Promptfoo, qui indique rester open source sous licence MIT. Dynatrace a finalisé en 2026 le rachat d’Arize AI, l’entreprise derrière Phoenix, et précise que Phoenix reste un projet open source.
+- Utilisez Braintrust pour l’évaluation finale (grands jeux de données, notation humaine et LLM, comparaison à une référence)
+- **Ce guide se concentre sur les outils de test et d\'évaluation uniquement.** Pour la vue d\'ensemble complète des outils d\'engineering de prompts, consultez [Meilleurs outils d\'engineering de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026). Pour les fonctionnalités de col
+- **Promptfoo est open-source, CLI-first et optimisé pour les pipelines CI/CD.** Il s\'exécute en secondes, détecte les régressions à chaque commit et échoue la build si les scores baissent. Écrivez une configuration YAML avec des prompts et cas de test, exécutez promptfoo eval et obtenez un score. Pr
+- **Utilisez Braintrust si vous avez besoin d’une relecture humaine et d’un suivi de référence avant la production.** C’est une plateforme hébergée qui permet de lancer des expériences sur des jeux de données, de noter les réponses par code, juge LLM ou relecteur humain, de comparer les exécutions côt
+- Prix : offre Starter gratuite (1 Go de données traitées et 10 000 scores par mois) ; Pro 249 $/mois
+- **Utilisez DeepEval si vous construisez des [pipelines RAG](/fr/prompt-engineering/rag-explained) et voulez des scores séparés pour la récupération et la génération.** DeepEval est une bibliothèque Python open source (Apache 2.0) créée par les fondateurs de Confident AI. Elle note le récupérateur (p
+- Prix : offre Developer gratuite (jusqu’à 5 000 traces de base par mois) ; Plus 39 $ par utilisateur/mois, plus la consommation
+- **Utilisez Phoenix pour l’observabilité : tracer et évaluer les prompts d’une application en service.** Phoenix enregistre prompts, réponses, embeddings et latence, et gère évaluations, jeux de données et expériences. Il peut être auto-hébergé. Il est développé par Arize AI, [rachetée par Dynatrace 
+- Gratuit en auto-hébergement ; code disponible sous Elastic License 2.0
+- **Utilisez PromptQuorum pour comparer le même prompt sur GPT-5.6, Claude, Gemini et des LLM locaux en un seul envoi, avant de choisir un modèle pour votre suite de tests.** C’est notre propre produit. Il sert à comparer les réponses à l’œil, pas à bloquer un build en CI : utilisez-le avec un outil d
+- Prix : bêta publique gratuite ; les modèles cloud nécessitent vos propres clés API
+- **Voici la comparaison des fonctionnalités :**
+- Gratuit / 39 $/utilisateur/mois
+- Gratuit auto-hébergé (ELv2)
+- Les cas limites (entrée vide, entrée très longue, instructions contradictoires) cachent beaucoup de défaillances en production.
+- Un modèle peut favoriser son propre style de réponse. GPT-5.6 notant une sortie de GPT-5.6 n’est pas une vérification indépendante.
+- Suivez la qualité, la latence ET le coût par réponse. Des outils de traçage comme LangSmith ou Phoenix affichent coût et latence.
+- Promptfoo est un outil en ligne de commande open source, basé sur des fichiers de configuration et pensé pour la CI/CD. Braintrust est une plateforme hébergée pour des expériences sur des jeux de données, avec juges LLM, relecture humaine et interface web partagée. Les deux peuvent tourner en CI.
+- RAGAS est un ensemble de métriques pour les pipelines RAG. Dans DeepEval, le score RAGAS est la moyenne de la pertinence de la réponse, de sa fidélité, de la précision du contexte et du rappel du contexte.
+- Promptfoo est open-source et gratuit. DeepEval est gratuit avec évaluations cloud payantes optionnelles. Phoenix est open-source et gratuit. Braintrust et LangSmith proposent des niveaux gratuits. Phoenix est sous Elastic License 2.0, qui n’est pas une licence open source approuvée par l’OSI.
+- Oui, dès que les données de test contiennent des données personnelles : le RGPD exige notamment une base légale (article 6). Promptfoo s’exécute sur votre machine mais envoie les prompts au modèle configuré ; avec un modèle cloud, les données quittent donc votre environnement. Utilisez des données a
+- Promptfoo ou DeepEval : lequel choisir ?
+- Choisissez Promptfoo si vous voulez définir vos tests dans un fichier YAML et les lancer en ligne de commande sur plusieurs modèles. Choisissez DeepEval si votre équipe travaille en Python et souhaite des tests de type Pytest avec des métriques RAG prêtes à l’emploi. Les deux sont open source et fon
+- Certains de ces outils ont-ils changé de propriétaire ?
+- Oui. OpenAI a annoncé en mars 2026 l’acquisition de Promptfoo, qui indique rester open source sous licence MIT. Dynatrace a finalisé en 2026 le rachat d’Arize AI, l’entreprise derrière Phoenix, et précise que Phoenix reste un projet open source.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — composition du score RAGAS
+- [Phoenix](https://arize.com/docs/phoenix) — traçage, évaluation et annotation
+- [OpenAI : acquisition de Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — annonce du rachat
+- [Dynatrace : rachat d’Arize finalisé](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — propriété et statut de Phoenix
+- [Tarifs Braintrust](https://www.braintrust.dev/pricing) — limites et prix des offres
+- [Tarifs LangSmith](https://www.langchain.com/pricing) — limites et prix des offres
+- Promptfoo・Braintrust・DeepEval：必要なプロンプトテストはどれ？
+- モデルによる自己採点は独立した検証になりません。Promptfoo→Braintrust→DeepEval→LangSmith→Phoenixの構成を比較します。
+- **プロンプトテストの役割は2つです。コミットごとの高速な回帰テスト（Promptfoo）と、大きなデータセットを人のレビュー付きで詳しく調べる評価（Braintrust）です。** PromptfooはCI/CDで実行され、マージ前に回帰を知らせます。\n\n**Braintrustは自動スコアラーと人のレビューを組み合わせます。** DeepEvalはRAGAS スコアを含むRAG指標を追加します。このガイドでは、どのツールをいつ使い、どう組み合わせるかを説明します。
+- Promptfoo、Braintrust、DeepEval、LangSmith、Phoenixの違い：CI/CDの回帰テスト、人のレビュー付き評価、RAG指標、トレーシング、監視。
+- Promptfooは設定ファイルとCI/CDパイプラインを中心にしたオープンソースのCLIツールです。Braintrustは、LLMジャッジ、人のレビュー、共有Web画面を備え、データセットで実験するホスト型プラットフォームです。どちらもCIで実行できます。
+- RAGASはRAGパイプライン向けの評価指標群です。DeepEvalのRAGASスコアは、回答の関連性、忠実性、コンテキスト適合率、コンテキスト再現率の平均です。
+- Promptfoo はオープンソース、無料。DeepEval と Phoenix は無料。Braintrust と LangSmith は無料ティアを提供します。PhoenixのライセンスはElastic License 2.0で、OSI承認のオープンソースライセンスではありません。
+- PromptfooとDeepEvalはどちらを使うべきですか？
+- YAMLファイルでテストを定義し、コマンドラインから複数のモデルに対して実行したい場合はPromptfooです。Pythonで開発していて、Pytest形式のテストと用意済みのRAG指標がほしい場合はDeepEvalです。どちらもオープンソースで、CI/CDで実行できます。
+- はい。OpenAIは2026年3月にPromptfooの買収を発表し、PromptfooはMITライセンスのオープンソースを維持するとしています。Dynatraceは2026年にPhoenixの開発元Arize AIの買収を完了し、Phoenixはオープンソースプロジェクトであり続けるとしています。
+- 最終評価にはBraintrustを使用（大きなデータセット、人とLLMによる採点、ベースライン比較）
+- **本ガイドはテストおよび評価ツールのみに焦点を当てています。** プロンプトエンジニアリングツール全体の概要については、[2026年ベストプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026)を参照してください。チーム協業機能については、[2026年チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。\n\n**プロンプトの変更は本番環境に影響することがあります。*
+- **Promptfoo はオープンソース、CLI ファースト、CI/CD パイプライン向けに構築されています。** 秒単位で実行され、コミットごとにリグレッションをキャッチし、スコア低下時にビルドを失敗させます。プロンプトとテストケースを含む YAML 設定を記述し、promptfoo eval を実行してスコアを取得します。Promptfoo は文字列類似性、正規表現、LLM-as-Judge、カスタムグレーダーに対応しています。OpenAIは[2026年3月にPromptfooの買収を発表](https://openai.com/index/openai-to-acquire-prompt
+- **本番前に人のレビューとベースライン追跡が必要な場合は、Braintrustを使用してください。** ホスト型のプラットフォームで、データセットに対する実験を実行し、コード・LLMジャッジ・人のレビューで出力を採点し、実行結果を並べて比較して、ベースラインからの回帰を追跡できます。評価はCI/CDでも実行できます。所要時間はデータセットの規模、モデルの応答時間、手作業のレビュー量で変わります。
+- 価格：無料のStarterプラン（月あたり処理データ1 GB、スコア10,000件）、Proは月額249ドル
+- **[RAGパイプライン](/ja/prompt-engineering/rag-explained)を構築し、検索と生成を別々に採点したい場合はDeepEvalを使用してください。** DeepEvalはConfident AIの創業者によるオープンソースのPythonライブラリ（Apache 2.0）です。検索側（コンテキストの関連性・適合率・再現率）と生成側（回答の関連性・忠実性）を採点し、まとめたRAGAS指標も備え、PytestでCI/CDに組み込めます。WebプラットフォームのConfident AIは任意です。
+- 価格：無料のDeveloperプラン（月5,000件のベーストレースまで）、Plusは1ユーザー月額39ドル＋従量料金
+- **オブザーバビリティ（稼働中アプリのプロンプトのトレースと評価）が必要な場合はPhoenixを使用してください。** Phoenixはプロンプト、応答、埋め込み、レイテンシーを記録し、評価・データセット・実験に対応します。セルフホストが可能です。開発元のArize AIは[2026年にDynatraceに買収されました](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize)。DynatraceはPhoenixを引き続きオープンソースプロジェクトとして提供するとしています。
+- セルフホストは無料。ソースはElastic License 2.0で公開
+- **テストスイートで使うモデルを決める前に、PromptQuorumで同じプロンプトをGPT-5.6、Claude、Gemini、ローカルLLMに一度に送って比較できます。** PromptQuorumは当サイトの自社製品です。人が回答を見比べるためのもので、CIの自動合否判定用ではないため、テストツールと併用してください。
+- 価格：無料のパブリックベータ。クラウドモデルは自分のAPIキーが必要
+- エッジケース（空の入力、非常に長い入力、矛盾した指示）には、本番障害の原因が多く潜んでいます。
+- モデルは自分の回答の書き方を高く評価することがあります。GPT-5.6がGPT-5.6の出力を採点しても、独立した検証にはなりません。
+- 出力ごとの品質、レイテンシー、コストを追跡してください。LangSmithやPhoenixなどのトレーシングツールでコストとレイテンシーを確認できます。
+- Promptfooは設定ファイルとCI/CDパイプラインを中心にしたオープンソースのCLIツールです。Braintrustは、LLMジャッジ、人のレビュー、共有Web画面を備え、データセットで実験するホスト型プラットフォームです。どちらもCIで実行できます。
+- RAGASはRAGパイプライン向けの評価指標群です。DeepEvalのRAGASスコアは、回答の関連性、忠実性、コンテキスト適合率、コンテキスト再現率の平均です。
+- Promptfoo はオープンソース、無料。DeepEval は無料（オプションの有料クラウド評価付き）。Phoenix はオープンソース、無料。Braintrust と LangSmith は無料ティアを提供します。PhoenixのライセンスはElastic License 2.0で、OSI承認のオープンソースライセンスではありません。
+- PromptfooとDeepEvalはどちらを使うべきですか？
+- YAMLファイルでテストを定義し、コマンドラインから複数のモデルに対して実行したい場合はPromptfooです。Pythonで開発していて、Pytest形式のテストと用意済みのRAG指標がほしい場合はDeepEvalです。どちらもオープンソースで、CI/CDで実行できます。
+- はい。OpenAIは2026年3月にPromptfooの買収を発表し、PromptfooはMITライセンスのオープンソースを維持するとしています。Dynatraceは2026年にPhoenixの開発元Arize AIの買収を完了し、Phoenixはオープンソースプロジェクトであり続けるとしています。
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — RAGASスコアの構成
+- [Phoenix](https://arize.com/docs/phoenix) — トレーシング、評価、アノテーション機能
+- [OpenAI：Promptfooの買収](https://openai.com/index/openai-to-acquire-promptfoo/) — 買収の発表
+- [Dynatrace：Arizeの買収完了](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — Phoenixの所有者と状況
+- [Braintrustの料金](https://www.braintrust.dev/pricing) — プランの上限と価格
+- [LangSmithの料金](https://www.langchain.com/pricing) — プランの上限と価格
+- Promptfoo、Braintrust还是DeepEval：你需要哪种提示词测试？
+- 让模型给自己打分不算独立验证。对比整套工具：Promptfoo→Braintrust→DeepEval→LangSmith→Phoenix。
+- **提示词测试有两项任务：每次提交时的快速回归测试（Promptfoo），以及在更大数据集上、带人工审核的深入评估（Braintrust）。** Promptfoo在CI/CD中运行，在合并前提示回归问题。\n\n**Braintrust把自动评分器与人工审核结合起来。** DeepEval补充RAG指标，包括RAGAS分数。本指南说明何时使用哪个工具以及如何配合。
+- Promptfoo、Braintrust、DeepEval、LangSmith和Phoenix有何不同：CI/CD回归测试、带人工审核的评估、RAG指标、链路追踪与监控。
+- Promptfoo是以配置文件和CI/CD流水线为核心的开源CLI工具。Braintrust是托管平台，用于在数据集上做实验，提供LLM评审、人工审核和共享网页界面。两者都能在CI中运行。
+- RAGAS是一组用于RAG管道的评估指标。在DeepEval中，RAGAS分数是答案相关性、忠实度、上下文精确率和上下文召回率的平均值。
+- Promptfoo是开源和免费的。DeepEval免费，可选付费云评估。Phoenix是开源和免费的。Braintrust和LangSmith提供免费层级。Phoenix采用Elastic License 2.0，该许可证并非OSI认可的开源许可证。
+- 只要测试数据涉及个人信息或受监管数据，就需要考虑《数据安全法》和《个人信息保护法》。Promptfoo在本机运行，但会把提示词发送给所配置的模型；使用云端模型时，数据会离开本地环境。建议使用匿名化数据或本地模型，具体合规问题请咨询法律专业人士。
+- 搭配本地模型时，提示词可以保留在组织内部，这有助于减少数据跨境传输。但本地部署本身并不等于合规，数据分类、访问控制和适用的行业规定仍需单独评估，请咨询法律专业人士。
+- 如果想在YAML文件中定义测试，并通过命令行针对多个模型运行，请用Promptfoo。如果团队使用Python，希望以Pytest方式编写测试并使用现成的RAG指标，请用DeepEval。两者都开源，也都能在CI/CD中运行。
+- 有。OpenAI于2026年3月宣布收购Promptfoo，Promptfoo表示仍以MIT许可证开源。Dynatrace在2026年完成了对Phoenix开发商Arize AI的收购，并表示Phoenix仍是开源项目。
+- 使用Braintrust做最终评估（更大的数据集、人工与LLM评分、基线对比）
+- **本指南仅关注测试和评估工具。** 有关完整的提示词工程工具景观，请参见[2026年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026)。有关团队协作功能，请参见[2026年团队最佳提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。\n\n**修改提示词可能影响生产环境。** 换一种措辞就可能降低准确性、漏掉边界情况或改变语气。测试能在问题到达用户之前发现回归。两种流程互相配合：CI/CD中的快速测试（用例少、
+- **Promptfoo是开源的、CLI优先的，为CI/CD管道构建。** 它在秒内运行，在每次提交时捕获回归，如果分数下降则使构建失败。使用提示和测试用例编写YAML配置，运行promptfoo eval，获得分数。Promptfoo支持字符串相似度、正则表达式、LLM-as-Judge和自定义评估器。OpenAI于[2026年3月宣布](https://openai.com/index/openai-to-acquire-promptfoo/)收购Promptfoo；该项目表示仍以MIT许可证开源。
+- **如果发布到生产前需要人工审核和基线跟踪，请使用Braintrust。** 它是一个托管平台，可在数据集上运行实验，用代码、LLM评审或人工审核给输出评分，并排比较多次运行，并跟踪相对基线的回归。评估也可以在CI/CD中运行。耗时取决于数据集规模、模型延迟和人工审核量。
+- 定价：免费Starter版（每月1 GB处理数据和10,000次评分）；Pro版249美元/月
+- **如果您构建[RAG管道](/zh/prompt-engineering/rag-explained)并需要分别评估检索和生成质量，请使用DeepEval。** DeepEval是由Confident AI创始团队开发的开源Python库（Apache 2.0）。它评估检索端（上下文相关性、精确率、召回率）和生成端（答案相关性、忠实度），提供组合的RAGAS指标，并可通过Pytest在CI/CD中运行。Confident AI网页平台为可选项。
+- 定价：免费Developer版（每月最多5,000条基础追踪）；Plus版每席位39美元/月，另加用量费用
+- **如果您需要可观测性，即追踪和评估运行中应用的提示词，请使用Phoenix。** Phoenix记录提示词、响应、嵌入和延迟，支持评估、数据集和实验，可自托管。它由Arize AI开发，该公司[于2026年被Dynatrace收购](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize)；Dynatrace表示Phoenix仍将作为开源项目提供。
+- 自托管免费；源代码按Elastic License 2.0公开
+- **在为测试套件确定模型之前，可以用PromptQuorum把同一提示词一次发送给GPT-5.6、Claude、Gemini和本地LLM进行比较。** 这是我们自己的产品。它用于人工对比回答，而不是在CI中自动判定通过与否，因此请与测试工具配合使用。
+- 许多生产故障藏在边界情况里（空输入、超长输入、相互矛盾的指令）。
+- 模型可能偏好自己的回答风格。用GPT-5.6评价GPT-5.6的输出不算独立验证。
+- 追踪每个输出的质量、延迟和成本。LangSmith或Phoenix等追踪工具可以显示成本和延迟。
+- Promptfoo是以配置文件和CI/CD流水线为核心的开源CLI工具。Braintrust是托管平台，用于在数据集上做实验，提供LLM评审、人工审核和共享网页界面。两者都能在CI中运行。
+- RAGAS是一组用于RAG管道的评估指标。在DeepEval中，RAGAS分数是答案相关性、忠实度、上下文精确率和上下文召回率的平均值。
+- Promptfoo是开源和免费的。DeepEval免费，可选付费云评估。Phoenix是开源和免费的。Braintrust和LangSmith提供免费层级。Phoenix采用Elastic License 2.0，该许可证并非OSI认可的开源许可证。
+- 只要测试数据涉及个人信息或受监管数据，就需要考虑《数据安全法》和《个人信息保护法》。Promptfoo在本机运行，但会把提示词发送给所配置的模型；使用云端模型时，数据会离开本地环境。建议使用匿名化数据或本地模型，具体合规问题请咨询法律专业人士。
+- 搭配本地模型时，提示词可以保留在组织内部，这有助于减少数据跨境传输。但本地部署本身并不等于合规，数据分类、访问控制和适用的行业规定仍需单独评估，请咨询法律专业人士。
+- 如果想在YAML文件中定义测试，并通过命令行针对多个模型运行，请用Promptfoo。如果团队使用Python，希望以Pytest方式编写测试并使用现成的RAG指标，请用DeepEval。两者都开源，也都能在CI/CD中运行。
+- 有。OpenAI于2026年3月宣布收购Promptfoo，Promptfoo表示仍以MIT许可证开源。Dynatrace在2026年完成了对Phoenix开发商Arize AI的收购，并表示Phoenix仍是开源项目。
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — RAGAS分数的构成
+- [Phoenix](https://arize.com/docs/phoenix) — 追踪、评估与标注功能
+- [OpenAI：收购Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — 收购公告
+- [Dynatrace：完成收购Arize](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — Phoenix的归属与现状
+- [Braintrust定价](https://www.braintrust.dev/pricing) — 各套餐限额与价格
+- [LangSmith定价](https://www.langchain.com/pricing) — 各套餐限额与价格
+- 프롬프트 테스트 도구 비교: Promptfoo, Braintrust, DeepEval, LangSmith, Phoenix. AI 성능 테스트를 CI/CD, 평가, 모니터링 단계별로 정리했습니다.
+- Promptfoo, Braintrust, DeepEval: 어떤 프롬프트 테스트가 필요합니까?
+- 모델이 자기 답변을 채점하는 것은 독립적인 검증이 아닙니다. Promptfoo → Braintrust → DeepEval → LangSmith → Phoenix 구성을 비교합니다.
+- **프롬프트 테스트에는 두 가지 작업이 있습니다. 커밋마다 실행하는 빠른 회귀 테스트(Promptfoo)와, 더 큰 데이터셋을 사람의 검토와 함께 평가하는 작업(Braintrust)입니다.** Promptfoo는 CI/CD에서 실행되며 병합 전에 회귀를 알려 줍니다.\n\n**Braintrust는 자동 채점기와 사람의 검토를 결합합니다.** DeepEval은 RAGAS 점수를 포함한 RAG 지표를 추가합니다. 이 가이드는 각 도구를 언제 쓰고 어떻게 함께 사용하는지 설명합니다.
+- Promptfoo, Braintrust, DeepEval, LangSmith, Phoenix의 차이: CI/CD 회귀 테스트, 사람의 검토를 포함한 평가, RAG 지표, 트레이싱, 모니터링.
+- Promptfoo는 설정 파일과 CI/CD 파이프라인 중심의 오픈 소스 CLI 도구입니다. Braintrust는 LLM 심사자, 사람의 검토, 공유 웹 인터페이스를 갖추고 데이터셋 실험을 하는 호스팅 플랫폼입니다. 둘 다 CI에서 실행할 수 있습니다.
+- RAGAS는 RAG 파이프라인용 평가 지표 모음입니다. DeepEval의 RAGAS 점수는 답변 관련성, 충실도, 컨텍스트 정밀도, 컨텍스트 재현율의 평균입니다.
+- Promptfoo는 오픈 소스이며 무료입니다. DeepEval은 선택적 유료 클라우드 평가와 함께 무료입니다. Phoenix는 오픈 소스이며 무료입니다. Braintrust와 LangSmith는 무료 티어를 제공합니다. Phoenix는 Elastic License 2.0을 사용하며, 이는 OSI가 승인한 오픈 소스 라이선스가 아닙니다.
+- Promptfoo와 DeepEval 중 무엇을 써야 합니까?
+- YAML 파일에 테스트를 정의하고 명령줄에서 여러 모델을 대상으로 실행하려면 Promptfoo를 사용하십시오. 팀이 Python을 쓰고 Pytest 방식의 테스트와 준비된 RAG 지표를 원하면 DeepEval을 사용하십시오. 둘 다 오픈 소스이며 CI/CD에서 실행됩니다.
+- 있습니다. OpenAI는 2026년 3월 Promptfoo 인수를 발표했고, Promptfoo는 MIT 라이선스 오픈 소스로 유지된다고 밝혔습니다. Dynatrace는 2026년 Phoenix 개발사 Arize AI 인수를 완료했으며 Phoenix는 오픈 소스 프로젝트로 유지된다고 밝혔습니다.
+- 최종 평가에는 Braintrust를 사용하십시오(더 큰 데이터셋, 사람과 LLM 채점, 기준선 비교)
+- **이 가이드는 테스트 및 평가 도구에만 초점을 맞춥니다.** 프롬프트 엔지니어링 도구의 전체 개요는 [최고의 프롬프트 엔지니어링 도구 2026](/ko/prompt-engineering/best-prompt-engineering-tools-2026)을 참조하십시오. 팀 협업 기능은 [팀을 위한 최고의 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참조하십시오.\n\n**프롬프트 변경은 프로덕션에 문제를 일으킬 수 있습니다.** 표현을 한
+- 프롬프트 테스트 없이 배포하면 CI가 아니라 사용자를 통해 회귀를 알게 됩니다. 프롬프트당 테스트 케이스가 몇 개만 있어도 없는 것보다 낫습니다.
+- **Promptfoo는 오픈 소스, CLI 기반으로 CI/CD 파이프라인용으로 만들어졌습니다.** 초 단위로 실행되고, 모든 커밋에서 회귀를 감지하며, 점수가 떨어지면 빌드를 실패시킵니다. 프롬프트와 테스트 케이스가 포함된 YAML 구성을 작성하고, promptfoo eval을 실행하면 점수를 얻을 수 있습니다. Promptfoo는 문자열 유사도, regex, LLM-as-judge 및 사용자 정의 평가기를 지원합니다. OpenAI는 [2026년 3월 Promptfoo 인수를 발표](https://openai.com/index/op
+- Promptfoo는 CI/CD 프롬프트 테스트를 시작하는 빠른 방법입니다. YAML 파일 하나와 CLI 명령 하나를 기존 GitHub Actions 파이프라인에 추가하면 됩니다.
+- **프로덕션 전에 사람의 검토와 기준선 추적이 필요하면 Braintrust를 사용하십시오.** 호스팅 플랫폼으로, 데이터셋에서 실험을 실행하고 코드, LLM 심사자 또는 사람이 출력을 채점하며, 실행 결과를 나란히 비교하고 기준선 대비 회귀를 추적합니다. 평가는 CI/CD에서도 실행할 수 있습니다. 소요 시간은 데이터셋 크기, 모델 지연 시간, 수동 검토 분량에 따라 달라집니다.
+- 가격: 무료 Starter 플랜(월 처리 데이터 1 GB, 점수 10,000건); Pro 월 $249
+- **[RAG 파이프라인](/ko/prompt-engineering/rag-explained)을 구축하고 검색과 생성 품질을 따로 채점해야 한다면 DeepEval을 사용하십시오.** DeepEval은 Confident AI 창업자들이 만든 오픈 소스 Python 라이브러리(Apache 2.0)입니다. 검색기(컨텍스트 관련성, 정밀도, 재현율)와 생성기(답변 관련성, 충실도)를 채점하고, 통합 RAGAS 지표를 제공하며, Pytest로 CI/CD에서 실행됩니다. Confident AI 웹 플랫폼은 선택 사항입니다.
+- LangSmith는 LangChain의 제품이며, 클라우드 플랜에서는 추적 데이터가 LangChain이 관리하는 서버(미국 또는 EU 리전)로 전송됩니다. 프롬프트에 개인정보나 기밀 데이터가 있다면 데이터 저장 위치나 Enterprise 플랜의 자체 호스팅 옵션을 확인하십시오.
+- 가격: 무료 Developer 플랜(월 기본 트레이스 5,000건까지); Plus 사용자당 월 $39 + 사용량
+- **관찰 가능성, 즉 운영 중인 애플리케이션의 프롬프트 추적과 평가가 필요하면 Phoenix를 사용하십시오.** Phoenix는 프롬프트, 응답, 임베딩, 지연 시간을 기록하고 평가, 데이터셋, 실험을 지원하며 자체 호스팅할 수 있습니다. 개발사 Arize AI는 [2026년 Dynatrace에 인수](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize)되었고, Dynatrace는 Phoenix가 오픈 소스 프로젝트로 계속 제공된다고 밝혔습니다.
+- 자체 호스팅 무료; Elastic License 2.0으로 소스 공개
+- **테스트 스위트에 사용할 모델을 정하기 전에 PromptQuorum으로 같은 프롬프트를 GPT-5.6, Claude, Gemini, 로컬 LLM에 한 번에 보내 비교할 수 있습니다.** PromptQuorum은 당사 제품입니다. 사람이 답변을 비교하기 위한 도구이며 CI의 자동 합격/불합격 판정용이 아니므로 테스트 도구와 함께 사용하십시오.
+- 가격: 무료 퍼블릭 베타; 클라우드 모델은 본인 API 키 필요
+- 엣지 케이스(빈 입력, 매우 긴 입력, 상충하는 지시)에는 프로덕션 실패 원인이 많이 숨어 있습니다.
+- 모델은 자신의 답변 방식을 선호할 수 있습니다. GPT-5.6이 GPT-5.6의 출력을 채점하는 것은 독립적인 검증이 아닙니다.
+- 출력별 품질, 지연 시간, 비용을 추적하십시오. LangSmith나 Phoenix 같은 트레이싱 도구로 비용과 지연 시간을 확인할 수 있습니다.
+- Promptfoo는 설정 파일과 CI/CD 파이프라인 중심의 오픈 소스 CLI 도구입니다. Braintrust는 LLM 심사자, 사람의 검토, 공유 웹 인터페이스를 갖추고 데이터셋 실험을 하는 호스팅 플랫폼입니다. 둘 다 CI에서 실행할 수 있습니다.
+- RAGAS는 RAG 파이프라인용 평가 지표 모음입니다. DeepEval의 RAGAS 점수는 답변 관련성, 충실도, 컨텍스트 정밀도, 컨텍스트 재현율의 평균입니다.
+- Promptfoo는 오픈 소스이며 무료입니다. DeepEval은 선택적 유료 클라우드 평가와 함께 무료입니다. Phoenix는 오픈 소스이며 무료입니다. Braintrust와 LangSmith는 무료 티어를 제공합니다. Phoenix는 Elastic License 2.0을 사용하며, 이는 OSI가 승인한 오픈 소스 라이선스가 아닙니다.
+- Promptfoo와 DeepEval 중 무엇을 써야 합니까?
+- YAML 파일에 테스트를 정의하고 명령줄에서 여러 모델을 대상으로 실행하려면 Promptfoo를 사용하십시오. 팀이 Python을 쓰고 Pytest 방식의 테스트와 준비된 RAG 지표를 원하면 DeepEval을 사용하십시오. 둘 다 오픈 소스이며 CI/CD에서 실행됩니다.
+- 있습니다. OpenAI는 2026년 3월 Promptfoo 인수를 발표했고, Promptfoo는 MIT 라이선스 오픈 소스로 유지된다고 밝혔습니다. Dynatrace는 2026년 Phoenix 개발사 Arize AI 인수를 완료했으며 Phoenix는 오픈 소스 프로젝트로 유지된다고 밝혔습니다.
+- [DeepEval RAGAS](https://deepeval.com/docs/metrics-ragas) — RAGAS 점수의 구성
+- [Phoenix](https://arize.com/docs/phoenix) — 트레이싱, 평가, 어노테이션 기능
+- [OpenAI: Promptfoo 인수](https://openai.com/index/openai-to-acquire-promptfoo/) — 인수 발표
+- [Dynatrace: Arize 인수 완료](https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize) — Phoenix의 소유와 현황
+- [Braintrust 가격](https://www.braintrust.dev/pricing) — 플랜 한도와 가격
+- [LangSmith 가격](https://www.langchain.com/pricing) — 플랜 한도와 가격

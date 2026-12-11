@@ -1,0 +1,852 @@
+
+## 2026-12-11 (vs HEAD)
+- How to Test Prompts Across Multiple AI Models (2026)
+- The efficient way to test prompts across AI models: one prompt, one test set, automatic pass/fail checks, then pick the cheapest model that still passes.
+- One Prompt, Several Models: How to Test Which One Passes
+- Run the same prompt and test set on GPT, Claude, Gemini and a local model, score each output with automatic checks, and compare pass rate, cost and latency.
+- Test One Prompt on GPT, Claude and Gemini
+- One test set, automatic pass/fail checks, cost per run: how to compare models on your own prompts.
+- **The same prompt can pass on one model and fail on another.** Output format, instruction following and refusal behavior differ between models and between versions of one model. This guide shows how to test one prompt across several models, which tools can run the comparison, and how to choose the c
+- The most efficient way to test prompts across different AI models: fix one prompt and 10–20 test cases, run them unchanged on every model, score the outputs with automatic pass/fail checks, and pick the cheapest model that clears your bar.
+- Start with 10–20 test cases that mix typical inputs, edge cases and adversarial inputs
+- Keep prompt text, test cases and settings the same; change only the model
+- List price for 1,000 requests of 2,000 input and 500 output tokens: $9 on GPT-6.2 Sol, $18 on Claude Opus 5.5, $10 on Gemini 3.1 Pro Preview
+- Record three numbers per model: pass rate, cost per passing answer and latency
+- How to Pick the Cheapest Model That Still Passes
+- What Differs Between Models: Price, Context Window, Cost per Run
+- Which Tools Run the Same Prompt Across GPT, Claude and Gemini?
+- Cost vs Quality: Route Easy Requests to a Cheaper Model
+- Use one prompt and one test set for every model, so differences in results come from the model
+- Score with code where possible (valid JSON, required fields, exact labels) and review the rest by hand
+- To save money, test the cheaper model first and move up only where it fails your pass bar
+- Run the test again whenever you change the prompt or a provider releases a new model version
+- Promptfoo, LangSmith, Braintrust or your own script can run test sets; PromptQuorum sends one prompt to several models for side-by-side review
+- **Models differ in how they follow instructions, format output and handle borderline requests.** A prompt tuned on one model can produce output on another that looks fine but breaks your parser or skips a constraint. See [how to evaluate prompt quality](/prompt-engineering/how-to-evaluate-prompt-qua
+- These differences come from training data and alignment choices, and they change between model versions. Published benchmarks do not tell you how a model behaves on your prompt, so measure it on your own inputs.
+- **Multi-model testing runs the same prompt and test set on several models, then compares the outputs against one scoring rubric.** The process: prepare 10–20 representative inputs (typical, edge and adversarial); keep the prompt unchanged; run every model; score each output; compare pass rate, cost 
+- Multi-model prompt testing runs the same prompt and test cases on several models and scores the outputs to show which model passes at what cost.
+- Write down your pass bar: which checks every output must meet
+- Collect 10–20 test inputs, for example 10 typical, 6 edge cases and 4 adversarial
+- Write one model-neutral prompt with an explicit output format
+- Pick 3–4 models, including at least one cheaper model
+- Run every case on every model with the same settings, several times each
+- Score with code first (valid JSON, required fields, expected labels), then review the rest by hand
+- Compare pass rate, cost per passing answer and latency
+- Pick the cheapest model that passes, and rerun the test set after every prompt or model change
+- Ten cases are enough to find obvious failures. Add a new case every time you see a failure in production.
+- How to Pick the Cheapest Model That Still Passes
+- **Set the pass bar before you run anything, then test models from cheapest to most expensive and stop at the first one that clears it.** For example: 100% valid JSON, at least 18 of 20 cases correct, no failure on a safety case.
+- **Compare cost per passing answer, not price per token.** Divide the total cost of a run, including retries, by the number of passing outputs. A cheap model that needs retries can cost more than its list price suggests.
+- **Run each case several times.** Outputs vary between runs, so one pass is weak evidence. Rerun the comparison when prices or model versions change.
+- What Differs Between Models: Price, Context Window, Cost per Run
+- List prices from the providers\' own pages, checked December 11, 2026 (standard tier). The last column is our arithmetic for 1,000 requests with 2,000 input and 500 output tokens each, without caching or batch discounts.
+- Gemini 3.1 Pro Preview (≤200K)
+- No API fee (own hardware)
+- No API fee (own hardware)
+- Price and context window are published. JSON reliability, refusal rate and latency on your task are not: take them from your own test run.
+- Which Tools Run the Same Prompt Across GPT, Claude and Gemini?
+- **Pick by how you work: a command-line test runner, a hosted evaluation platform, a single API gateway or a desktop app.** The descriptions come from each vendor\'s own pages.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- Open-source eval CLI and library
+- You want tests in your repository and CI
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- Playground that runs a prompt over a dataset
+- Your team already uses LangSmith
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- Hosted datasets, scorers and experiments
+- You want shared results in a web UI
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- One API for many providers\' models
+- You write your own test script
+- Free desktop app (beta), one prompt to many models
+- You want to compare answers by hand
+- OpenAI announced on March 9, 2026 that it agreed to acquire Promptfoo; Promptfoo said the project stays open source. OpenAI\'s own hosted Evals platform was scheduled to shut down on November 30, 2026.
+- **3. Avoid model-specific phrasing.** Phrases like "As a GPT-4 AI" or "You are Claude" tie the prompt to one model and can confuse another. Describe the task, not the model.
+- Avoid phrases like "As a GPT-4 AI" or "You are Claude." They make the prompt harder to move to another model.
+- Cost vs Quality: Route Easy Requests to a Cheaper Model
+- **If a cheaper model passes your typical cases but fails the hard ones, split the traffic.** Send routine requests to the cheaper model and hard or high-risk requests to the stronger one. This is called tier routing.
+- Check that the routing rule itself is tested, including the fallback model you would use during an outage. For automating these checks in deployment, see [build quality checks in CI/CD](/prompt-engineering/build-quality-checks).
+- A fallback model that never ran your test set is an untested production path.
+- **PromptQuorum, our own product, sends one prompt to several AI models and puts the answers next to each other.** It works with your own API keys or a local model, and its Quorum analysis flags where the answers agree and contradict each other. It is a free desktop beta for macOS, Windows and Linux 
+- Use it to explore how models answer a prompt. For repeatable regression tests with pass/fail assertions, use a test runner such as Promptfoo or your own script. Prompts sent to a cloud provider are processed by that provider.
+- Typical inputs often pass on several models. Differences tend to show up on edge cases, adversarial inputs and constraint violations.
+- **Testing across providers means sending the same data to several companies.** Use synthetic or anonymized test inputs where you can.
+- **EU (GDPR):** where a provider processes personal data on your behalf, Article 28 requires a data processing agreement. Check each provider\'s terms, data location and retention settings before using real data.
+- **US and other markets:** if your rules require audit reports such as SOC 2, or FedRAMP authorization, check each provider\'s trust page for the exact service you call.
+- This is general information, not legal advice.
+- What is the most efficient way to test prompts across different AI models?
+- Fix one prompt and 10–20 test cases, run them unchanged on every model, and score the outputs with automatic checks. Review by hand only what code cannot judge. A test runner or a short script avoids copying prompts between chat windows.
+- Which tools can run the same prompt across GPT, Claude and Gemini side by side?
+- Options include Promptfoo (open-source CLI), the LangSmith playground, Braintrust, a script against a gateway such as OpenRouter, and PromptQuorum for side-by-side review on the desktop. Check current features and pricing on each vendor\'s site.
+- How do I pick the cheapest model that still passes?
+- Define the pass bar first, run your test set from the cheapest model upward, and stop at the first model that clears it. Compare cost per passing answer, including retries.
+- Models differ in instruction following, output format and refusal behavior. A prompt that passes on one model can fail on another without raising an error.
+- Specify the output format explicitly, separate system instructions from the user input, avoid naming a model, add a few examples that cover edge cases, and validate the output in code.
+- How do I test prompts that must return JSON?
+- Parse every output and validate it against your schema, counting each failure as a failed case. OpenAI, Anthropic and Google offer structured-output modes; still handle refusals and cut-off responses, and check that the values are correct.
+- How much does a cross-model test run cost?
+- At list prices checked on December 11, 2026, 1,000 requests of 2,000 input and 500 output tokens cost about $9 on GPT-6.2 Sol or Claude Sonnet 5.5, $10 on Gemini 3.1 Pro Preview and $18 on Claude Opus 5.5. A 20-case test is a small fraction of that.
+- Should I write test cases by hand or generate them with a model?
+- Do both. Write the first cases by hand from real inputs, then let a model draft variations and check each one yourself. A fast, cheaper model is usually enough for drafting; the expected answers need your review.
+- We are switching models. How do we test the new one before moving traffic?
+- Run your existing test set on the old and the new model, compare failures case by case, adjust the prompt if needed, then move a small share of traffic first and keep the old model as a fallback.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- Prompt-Test: Prompts über mehrere LLMs vergleichen (2026)
+- So testen Sie Prompts über mehrere LLMs: ein Prompt, ein Testset, automatische Prüfungen – und dann das günstigste Modell wählen, das noch besteht.
+- Ein Prompt, mehrere Modelle: So testen Sie, welches besteht
+- Denselben Prompt und dasselbe Testset auf GPT, Claude, Gemini und einem lokalen Modell ausführen, automatisch prüfen und Bestehensquote, Kosten und Latenz vergleichen.
+- Einen Prompt auf GPT, Claude und Gemini testen
+- Ein Testset, automatische Prüfungen, Kosten pro Lauf: So vergleichen Sie Modelle mit Ihren eigenen Prompts.
+- **Derselbe Prompt kann bei einem Modell bestehen und bei einem anderen scheitern.** Ausgabeformat, Befolgen von Anweisungen und Ablehnungsverhalten unterscheiden sich zwischen Modellen und zwischen Versionen eines Modells. Dieser Leitfaden zeigt, wie Sie einen Prompt über mehrere LLMs testen, welche
+- Am effizientesten testen Sie Prompts über mehrere KI-Modelle so: einen Prompt und 10–20 Testfälle festlegen, unverändert auf jedem Modell ausführen, die Ausgaben automatisch auf bestanden/nicht bestanden prüfen und das günstigste Modell wählen, das Ihre Schwelle erreicht.
+- Beginnen Sie mit 10–20 Testfällen aus typischen Eingaben, Randfällen und Angriffseingaben
+- Prompt, Testfälle und Einstellungen bleiben gleich; nur das Modell wechselt
+- Listenpreis für 1.000 Anfragen mit je 2.000 Eingabe- und 500 Ausgabe-Tokens: 9 $ mit GPT-6.2 Sol, 18 $ mit Claude Opus 5.5, 10 $ mit Gemini 3.1 Pro Preview
+- Pro Modell drei Werte erfassen: Bestehensquote, Kosten pro bestandener Antwort und Latenz
+- So finden Sie das günstigste Modell, das noch besteht
+- Was Modelle unterscheidet: Preis, Kontextfenster, Kosten pro Lauf
+- Welche Tools testen denselben Prompt auf GPT, Claude und Gemini?
+- Kosten vs. Qualität: einfache Anfragen an das günstigere Modell
+- Wofür PromptQuorum geeignet ist
+- Ein Prompt und ein Testset für alle Modelle: So stammen Unterschiede vom Modell
+- Wo möglich per Code prüfen (gültiges JSON, Pflichtfelder, exakte Labels), den Rest von Hand
+- Um Geld zu sparen, zuerst das günstigere Modell testen und nur dort wechseln, wo es die Schwelle verfehlt
+- Den Test nach jeder Prompt-Änderung und bei neuen Modellversionen wiederholen
+- Promptfoo, LangSmith, Braintrust oder ein eigenes Skript führen Testsets aus; PromptQuorum schickt einen Prompt an mehrere Modelle zum direkten Vergleich
+- **Modelle unterscheiden sich darin, wie sie Anweisungen befolgen, Ausgaben formatieren und Grenzfälle behandeln.** Ein auf ein Modell abgestimmter Prompt kann bei einem anderen eine Ausgabe liefern, die gut aussieht, aber Ihren Parser bricht oder eine Vorgabe auslässt. Was Sie bewerten sollten, steh
+- Die Unterschiede entstehen durch Trainingsdaten und Alignment und ändern sich zwischen Modellversionen. Veröffentlichte Benchmarks zeigen nicht, wie sich ein Modell mit Ihrem Prompt verhält. Messen Sie das mit eigenen Eingaben.
+- **Beim Multi-Modell-Testing laufen derselbe Prompt und dasselbe Testset auf mehreren Modellen, und die Ausgaben werden nach einem Bewertungsraster verglichen.** Ablauf: 10–20 repräsentative Eingaben vorbereiten (typisch, Randfall, Angriff); Prompt unverändert lassen; alle Modelle ausführen; jede Aus
+- Multi-Modell-Prompt-Testing führt denselben Prompt mit denselben Testfällen auf mehreren Modellen aus und zeigt, welches Modell zu welchen Kosten besteht.
+- Bestehensschwelle notieren: Welche Prüfungen muss jede Ausgabe erfüllen?
+- 10–20 Testeingaben sammeln, z. B. 10 typische, 6 Randfälle und 4 Angriffseingaben
+- Einen modellneutralen Prompt mit explizitem Ausgabeformat schreiben
+- 3–4 Modelle wählen, darunter mindestens ein günstigeres
+- Jeden Fall auf jedem Modell mit gleichen Einstellungen mehrmals ausführen
+- Zuerst per Code prüfen (gültiges JSON, Pflichtfelder, erwartete Labels), den Rest von Hand
+- Bestehensquote, Kosten pro bestandener Antwort und Latenz vergleichen
+- Das günstigste bestehende Modell wählen und den Test nach jeder Prompt- oder Modelländerung wiederholen
+- Zehn Fälle reichen, um offensichtliche Fehler zu finden. Ergänzen Sie für jeden Fehler aus der Produktion einen neuen Fall.
+- So finden Sie das günstigste Modell, das noch besteht
+- **Legen Sie die Bestehensschwelle vorab fest, testen Sie dann vom günstigsten zum teuersten Modell und stoppen Sie beim ersten, das sie erreicht.** Beispiel: 100 % gültiges JSON, mindestens 18 von 20 Fällen korrekt, kein Fehler bei einem Sicherheitsfall.
+- **Vergleichen Sie die Kosten pro bestandener Antwort, nicht den Tokenpreis.** Teilen Sie die Gesamtkosten eines Laufs inklusive Wiederholungen durch die Zahl der bestandenen Ausgaben. Ein günstiges Modell mit vielen Wiederholungen kann mehr kosten, als der Listenpreis vermuten lässt.
+- **Führen Sie jeden Fall mehrmals aus.** Ausgaben schwanken, ein einzelner Erfolg sagt wenig. Wiederholen Sie den Vergleich, wenn sich Preise oder Modellversionen ändern.
+- Was Modelle unterscheidet: Preis, Kontextfenster, Kosten pro Lauf
+- Listenpreise von den Seiten der Anbieter, geprüft am 11. Dezember 2026 (Standardtarif). Die letzte Spalte ist unsere Rechnung für 1.000 Anfragen mit je 2.000 Eingabe- und 500 Ausgabe-Tokens, ohne Caching- oder Batch-Rabatte.
+- Gemini 3.1 Pro Preview (≤200K)
+- Keine API-Gebühr (eigene Hardware)
+- Keine API-Gebühr (eigene Hardware)
+- Preis und Kontextfenster sind veröffentlicht. JSON-Zuverlässigkeit, Ablehnungsquote und Latenz bei Ihrer Aufgabe nicht: Die liefert nur Ihr eigener Testlauf.
+- Welche Tools testen denselben Prompt auf GPT, Claude und Gemini?
+- **Wählen Sie nach Arbeitsweise: Kommandozeilen-Tool, gehostete Evaluationsplattform, API-Gateway oder Desktop-App.** Die Beschreibungen stammen von den Seiten der Anbieter.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- Open-Source-CLI und Bibliothek für Evals
+- Tests ins Repository und in CI sollen
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- Playground, der Prompts über Datensätze laufen lässt
+- Ihr Team schon LangSmith nutzt
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- Gehostete Datensätze, Scorer und Experimente
+- Ergebnisse im Web geteilt werden sollen
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- Eine API für Modelle vieler Anbieter
+- Sie ein eigenes Testskript schreiben
+- Kostenlose Desktop-App (Beta), ein Prompt an viele
+- Sie Antworten von Hand vergleichen
+- Übernahmen und Abschaltungen
+- OpenAI gab am 9. März 2026 bekannt, die Übernahme von Promptfoo vereinbart zu haben; laut Promptfoo bleibt das Projekt Open Source. Die gehostete Evals-Plattform von OpenAI sollte am 30. November 2026 abgeschaltet werden.
+- **3. Modellspezifische Formulierungen vermeiden.** Phrasen wie „Als GPT-4-KI" oder „Du bist Claude" binden den Prompt an ein Modell und können ein anderes verwirren. Beschreiben Sie die Aufgabe, nicht das Modell.
+- Vermeiden Sie Phrasen wie „Als GPT-4-KI" oder „Du bist Claude". Sie erschweren den Wechsel auf ein anderes Modell.
+- Kosten vs. Qualität: einfache Anfragen an das günstigere Modell
+- **Besteht ein günstigeres Modell die typischen, aber nicht die schwierigen Fälle, teilen Sie den Verkehr auf.** Routineanfragen gehen an das günstigere Modell, schwierige oder riskante an das stärkere. Das nennt man Tier-Routing.
+- Testen Sie auch die Routing-Regel und das Ersatzmodell für Ausfälle. Wie Sie diese Prüfungen automatisieren, steht unter [Qualitätschecks in CI/CD](/de/prompt-engineering/build-quality-checks).
+- Ein Ersatzmodell, das Ihr Testset nie durchlaufen hat, ist ein ungetesteter Produktionspfad.
+- Wofür PromptQuorum geeignet ist
+- **PromptQuorum, unser eigenes Produkt, schickt einen Prompt an mehrere KI-Modelle und stellt die Antworten nebeneinander.** Es arbeitet mit Ihren API-Schlüsseln oder einem lokalen Modell; die Quorum-Analyse markiert Übereinstimmungen und Widersprüche. Es ist eine kostenlose Desktop-Beta für macOS, W
+- Nutzen Sie es, um zu erkunden, wie Modelle auf einen Prompt antworten. Für wiederholbare Regressionstests mit Bestanden/Nicht-bestanden-Prüfungen eignet sich ein Test-Tool wie Promptfoo oder ein eigenes Skript. Prompts an Cloud-Anbieter werden von diesen verarbeitet.
+- Typische Eingaben bestehen oft auf mehreren Modellen. Unterschiede zeigen sich eher bei Randfällen, Angriffseingaben und Verstößen gegen Vorgaben.
+- **Tests über mehrere Anbieter bedeuten, dass dieselben Daten an mehrere Unternehmen gehen.** Nutzen Sie möglichst synthetische oder anonymisierte Testeingaben.
+- **EU (DSGVO):** Verarbeitet ein Anbieter personenbezogene Daten in Ihrem Auftrag, verlangt Art. 28 einen Auftragsverarbeitungsvertrag. Prüfen Sie vor dem Einsatz echter Daten Bedingungen, Speicherort und Aufbewahrung jedes Anbieters.
+- **Andere Märkte:** Verlangen Ihre Vorgaben Prüfberichte wie SOC 2, prüfen Sie die Trust-Seite jedes Anbieters für genau den genutzten Dienst.
+- Allgemeine Information, keine Rechtsberatung.
+- Wie testet man Prompts am effizientesten über verschiedene KI-Modelle?
+- Einen Prompt und 10–20 Testfälle festlegen, unverändert auf jedem Modell ausführen und automatisch prüfen. Von Hand nur bewerten, was Code nicht beurteilen kann. Ein Test-Tool oder kurzes Skript erspart das Kopieren zwischen Chatfenstern.
+- Welche Tools testen denselben Prompt parallel auf GPT, Claude und Gemini?
+- Zum Beispiel Promptfoo (Open-Source-CLI), der LangSmith-Playground, Braintrust, ein Skript über ein Gateway wie OpenRouter oder PromptQuorum zum Vergleich am Desktop. Funktionen und Preise stehen auf den Anbieterseiten.
+- Wie finde ich das günstigste Modell, das noch besteht?
+- Zuerst die Schwelle festlegen, dann das Testset vom günstigsten Modell aufwärts ausführen und beim ersten bestehenden stoppen. Vergleichen Sie die Kosten pro bestandener Antwort inklusive Wiederholungen.
+- Warum sollte man Prompts auf mehreren Modellen testen?
+- Modelle unterscheiden sich beim Befolgen von Anweisungen, beim Ausgabeformat und bei Ablehnungen. Ein Prompt kann auf einem Modell bestehen und auf einem anderen ohne Fehlermeldung scheitern.
+- Wie schreibt man KI-Prompts, die über mehrere LLMs hinweg gut funktionieren?
+- Ausgabeformat explizit vorgeben, Systemanweisung und Nutzereingabe trennen, kein Modell beim Namen nennen, wenige Beispiele mit Randfällen ergänzen und die Ausgabe per Code validieren.
+- Wie testet man Prompts, die JSON liefern müssen?
+- Jede Ausgabe parsen und gegen das Schema validieren; jeder Verstoß zählt als nicht bestanden. OpenAI, Anthropic und Google bieten Modi für strukturierte Ausgaben; Ablehnungen und abgeschnittene Antworten müssen Sie trotzdem abfangen und die Werte prüfen.
+- Was kostet ein Testlauf über mehrere Modelle?
+- Nach Listenpreisen vom 11. Dezember 2026 kosten 1.000 Anfragen mit je 2.000 Eingabe- und 500 Ausgabe-Tokens etwa 9 $ mit GPT-6.2 Sol oder Claude Sonnet 5.5, 10 $ mit Gemini 3.1 Pro Preview und 18 $ mit Claude Opus 5.5. Ein Test mit 20 Fällen kostet nur einen Bruchteil davon.
+- Testfälle selbst schreiben oder von einem Modell erzeugen lassen?
+- Beides. Schreiben Sie die ersten Fälle aus echten Eingaben selbst, lassen Sie dann ein Modell Varianten entwerfen und prüfen Sie jede. Zum Entwerfen reicht meist ein schnelles, günstiges Modell; die erwarteten Antworten sollten Sie kontrollieren.
+- Wir wechseln das Modell. Wie testen wir das neue vor der Umstellung?
+- Das vorhandene Testset auf altem und neuem Modell ausführen, Fehler Fall für Fall vergleichen, den Prompt bei Bedarf anpassen, dann zuerst einen kleinen Teil des Verkehrs umstellen und das alte Modell als Fallback behalten.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- Cómo probar prompts en varios modelos de IA (2026)
+- La forma eficiente de probar prompts en varios modelos de IA: un prompt, un conjunto de casos, controles automáticos y el modelo más barato que apruebe.
+- Un prompt, varios modelos: cómo saber cuál aprueba
+- Ejecuta el mismo prompt y los mismos casos en GPT, Claude, Gemini y un modelo local, puntúa cada salida y compara tasa de aprobados, coste y latencia.
+- Prueba un prompt en GPT, Claude y Gemini
+- Un conjunto de casos, comprobaciones automáticas y coste por ejecución: así se comparan modelos con tus propios prompts.
+- **El mismo prompt puede aprobar en un modelo y fallar en otro.** El formato de salida, el seguimiento de instrucciones y los rechazos varían entre modelos y entre versiones de un mismo modelo. Esta guía muestra cómo probar un prompt en varios modelos, qué herramientas ejecutan la comparación y cómo 
+- La forma más eficiente de probar prompts en distintos modelos de IA: fija un prompt y 10–20 casos de prueba, ejecútalos sin cambios en cada modelo, puntúa las salidas con comprobaciones automáticas y elige el modelo más barato que supere tu umbral.
+- Empieza con 10–20 casos que mezclen entradas típicas, casos límite y entradas adversarias
+- Mantén iguales el prompt, los casos y los ajustes; cambia solo el modelo
+- Precio de lista de 1.000 solicitudes con 2.000 tokens de entrada y 500 de salida: 9 $ con GPT-6.2 Sol, 18 $ con Claude Opus 5.5, 10 $ con Gemini 3.1 Pro Preview
+- Anota tres cifras por modelo: tasa de aprobados, coste por respuesta aprobada y latencia
+- Cómo elegir el modelo más barato que siga aprobando
+- En qué se diferencian los modelos: precio, contexto y coste
+- Qué herramientas prueban un prompt en GPT, Claude y Gemini
+- Coste frente a calidad: envía lo fácil al modelo más barato
+- Dónde encaja PromptQuorum
+- Usa un solo prompt y un solo conjunto de casos para que las diferencias vengan del modelo
+- Puntúa con código cuando puedas (JSON válido, campos obligatorios, etiquetas exactas) y revisa el resto a mano
+- Para ahorrar, prueba primero el modelo barato y sube solo donde no alcance tu umbral
+- Repite la prueba cada vez que cambies el prompt o salga una nueva versión de un modelo
+- Promptfoo, LangSmith, Braintrust o un script propio ejecutan conjuntos de casos; PromptQuorum envía un prompt a varios modelos para compararlos lado a lado
+- **Los modelos difieren en cómo siguen instrucciones, formatean la salida y tratan las solicitudes dudosas.** Un prompt ajustado en un modelo puede dar en otro una salida que parece correcta pero rompe tu parser u omite una restricción. Consulta [cómo evaluar la calidad de un prompt](/es/prompt-engin
+- Estas diferencias vienen de los datos de entrenamiento y la alineación, y cambian entre versiones. Los benchmarks publicados no dicen cómo se comportará un modelo con tu prompt: mídelo con tus propias entradas.
+- **La prueba multi-modelo ejecuta el mismo prompt y los mismos casos en varios modelos y compara las salidas con una sola rúbrica.** El proceso: prepara 10–20 entradas representativas (típicas, límite y adversarias); no cambies el prompt; ejecuta cada modelo; puntúa cada salida; compara aprobados, co
+- La prueba multi-modelo ejecuta el mismo prompt con los mismos casos en varios modelos y muestra cuál aprueba y a qué coste.
+- Escribe tu umbral: qué comprobaciones debe cumplir cada salida
+- Reúne 10–20 entradas, por ejemplo 10 típicas, 6 casos límite y 4 adversarias
+- Escribe un prompt neutral con un formato de salida explícito
+- Elige 3–4 modelos, al menos uno barato
+- Ejecuta cada caso en cada modelo con los mismos ajustes, varias veces
+- Puntúa primero con código (JSON válido, campos, etiquetas) y revisa el resto a mano
+- Compara aprobados, coste por respuesta aprobada y latencia
+- Elige el modelo más barato que apruebe y repite la prueba tras cada cambio
+- Diez casos bastan para encontrar fallos evidentes. Añade un caso nuevo por cada fallo que veas en producción.
+- Cómo elegir el modelo más barato que siga aprobando
+- **Fija el umbral antes de ejecutar nada, prueba los modelos del más barato al más caro y detente en el primero que lo supere.** Por ejemplo: 100 % de JSON válido, al menos 18 de 20 casos correctos y ningún fallo en un caso de seguridad.
+- **Compara el coste por respuesta aprobada, no el precio por token.** Divide el coste total de la ejecución, con reintentos, entre el número de salidas aprobadas. Un modelo barato que necesita reintentos puede costar más de lo que sugiere su precio de lista.
+- **Ejecuta cada caso varias veces.** Las salidas varían, así que un solo acierto prueba poco. Repite la comparación cuando cambien precios o versiones.
+- En qué se diferencian los modelos: precio, contexto y coste
+- Precios de lista de las páginas de cada proveedor, consultados el 11 de diciembre de 2026 (tarifa estándar). La última columna es nuestro cálculo para 1.000 solicitudes de 2.000 tokens de entrada y 500 de salida, sin descuentos por caché ni por lotes.
+- Gemini 3.1 Pro Preview (≤200K)
+- Sin tarifa de API (equipo propio)
+- Sin tarifa de API (equipo propio)
+- El precio y la ventana de contexto se publican. La fiabilidad del JSON, los rechazos y la latencia en tu tarea no: sácalos de tu propia prueba.
+- Qué herramientas prueban un prompt en GPT, Claude y Gemini
+- **Elige según tu forma de trabajar: línea de comandos, plataforma alojada, pasarela de API o aplicación de escritorio.** Las descripciones proceden de las páginas de cada proveedor.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- CLI y librería de evaluación de código abierto
+- Quieres pruebas en tu repositorio y en CI
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- Playground que ejecuta prompts sobre datasets
+- Tu equipo ya usa LangSmith
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- Datasets, puntuadores y experimentos alojados
+- Quieres compartir resultados en la web
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- Una API para modelos de muchos proveedores
+- Escribes tu propio script de pruebas
+- App de escritorio gratis (beta), un prompt a varios
+- Quieres comparar respuestas a mano
+- OpenAI anunció el 9 de marzo de 2026 un acuerdo para adquirir Promptfoo; Promptfoo afirmó que el proyecto sigue siendo de código abierto. El cierre de la plataforma Evals alojada de OpenAI estaba previsto para el 30 de noviembre de 2026.
+- **3. Evita frases específicas de un modelo.** Expresiones como «Como IA GPT-4» o «Eres Claude» atan el prompt a un modelo y pueden confundir a otro. Describe la tarea, no el modelo.
+- Evita expresiones como «Como IA GPT-4» o «Eres Claude»: dificultan llevar el prompt a otro modelo.
+- Coste frente a calidad: envía lo fácil al modelo más barato
+- **Si un modelo barato aprueba los casos típicos pero falla los difíciles, reparte el tráfico.** Las solicitudes rutinarias van al barato y las difíciles o de alto riesgo al más capaz. Se llama enrutamiento por niveles.
+- Prueba también la regla de enrutamiento y el modelo de respaldo. Para automatizarlo, consulta [controles de calidad en CI/CD](/es/prompt-engineering/build-quality-checks).
+- Prueba también el respaldo
+- Un modelo de respaldo que nunca ha pasado tus casos es una ruta de producción sin probar.
+- Dónde encaja PromptQuorum
+- **PromptQuorum, nuestro propio producto, envía un prompt a varios modelos de IA y muestra las respuestas juntas.** Funciona con tus claves de API o con un modelo local, y su análisis Quorum señala coincidencias y contradicciones. Es una beta de escritorio gratuita para macOS, Windows y Linux ([desca
+- Úsalo para explorar cómo responden los modelos. Para pruebas de regresión repetibles con aprobado o suspenso, usa un ejecutor como Promptfoo o tu propio script. Los prompts enviados a un proveedor en la nube los procesa ese proveedor.
+- Las entradas típicas suelen aprobar en varios modelos. Las diferencias aparecen más en casos límite, entradas adversarias e incumplimientos de restricciones.
+- **Probar con varios proveedores implica enviar los mismos datos a varias empresas.** Usa datos sintéticos o anonimizados siempre que puedas.
+- **UE (RGPD):** cuando un proveedor trata datos personales por tu cuenta, el artículo 28 exige un contrato de encargo del tratamiento. Revisa condiciones, ubicación y conservación de cada proveedor antes de usar datos reales.
+- **Otros mercados:** si tus normas exigen informes como SOC 2, consulta la página de confianza de cada proveedor para el servicio exacto que uses.
+- Información general, no asesoramiento legal.
+- ¿Cuál es la forma más eficiente de probar prompts en distintos modelos de IA?
+- Fija un prompt y 10–20 casos, ejecútalos sin cambios en cada modelo y puntúa con comprobaciones automáticas. Revisa a mano solo lo que el código no pueda juzgar.
+- ¿Qué herramientas ejecutan el mismo prompt en GPT, Claude y Gemini?
+- Por ejemplo Promptfoo (CLI de código abierto), el playground de LangSmith, Braintrust, un script contra una pasarela como OpenRouter o PromptQuorum para comparar en el escritorio. Consulta funciones y precios en cada web.
+- ¿Cómo elijo el modelo más barato que siga aprobando?
+- Define el umbral, ejecuta los casos empezando por el modelo más barato y detente en el primero que lo supere. Compara el coste por respuesta aprobada, con reintentos.
+- ¿Por qué hay que probar un prompt en varios modelos?
+- Los modelos difieren al seguir instrucciones, formatear la salida y rechazar solicitudes. Un prompt puede aprobar en uno y fallar en otro sin mostrar ningún error.
+- ¿Cómo escribir un prompt que funcione en todos los modelos?
+- Indica el formato de salida, separa las instrucciones de sistema de la entrada del usuario, no nombres ningún modelo, añade ejemplos con casos límite y valida la salida con código.
+- ¿Cómo pruebo prompts que deben devolver JSON?
+- Analiza cada salida y valídala contra tu esquema; cada fallo cuenta como suspenso. OpenAI, Anthropic y Google ofrecen salidas estructuradas; aun así gestiona rechazos y respuestas cortadas y revisa los valores.
+- ¿Cuánto cuesta una prueba con varios modelos?
+- Con los precios de lista del 11 de diciembre de 2026, 1.000 solicitudes de 2.000 tokens de entrada y 500 de salida cuestan unos 9 $ con GPT-6.2 Sol o Claude Sonnet 5.5, 10 $ con Gemini 3.1 Pro Preview y 18 $ con Claude Opus 5.5. Una prueba de 20 casos es una pequeña fracción.
+- ¿Escribo los casos a mano o los genero con un modelo?
+- Ambas cosas. Escribe los primeros a partir de entradas reales, pide a un modelo variaciones y revisa cada una. Para redactarlos suele bastar un modelo rápido y barato.
+- Vamos a cambiar de modelo. ¿Cómo lo probamos antes de mover el tráfico?
+- Ejecuta tus casos en el modelo antiguo y el nuevo, compara los fallos uno a uno, ajusta el prompt, mueve primero una pequeña parte del tráfico y deja el antiguo como respaldo.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- Como testar prompts em vários modelos de IA (2026)
+- O jeito eficiente de testar prompts em vários modelos de IA: um prompt, um conjunto de casos, checagens automáticas e o modelo mais barato que passa.
+- Um prompt, vários modelos: como saber qual passa
+- Rode o mesmo prompt e os mesmos casos no GPT, Claude, Gemini e em um modelo local, avalie cada saída e compare taxa de aprovação, custo e latência.
+- Teste um prompt no GPT, Claude e Gemini
+- Um conjunto de casos, checagens automáticas e custo por rodada: como comparar modelos com os seus próprios prompts.
+- **O mesmo prompt pode passar em um modelo e falhar em outro.** O formato de saída, o cumprimento de instruções e as recusas variam entre modelos e entre versões do mesmo modelo. Este guia mostra como testar um prompt em vários modelos, quais ferramentas fazem a comparação e como escolher o modelo ma
+- O jeito mais eficiente de testar prompts em diferentes modelos de IA: fixe um prompt e 10–20 casos de teste, rode-os sem alterações em cada modelo, avalie as saídas com checagens automáticas e escolha o modelo mais barato que atinge seu critério.
+- Comece com 10–20 casos que misturem entradas típicas, casos extremos e entradas adversariais
+- Mantenha o prompt, os casos e as configurações; mude só o modelo
+- Preço de tabela de 1.000 requisições com 2.000 tokens de entrada e 500 de saída: US$ 9 no GPT-6.2 Sol, US$ 18 no Claude Opus 5.5, US$ 10 no Gemini 3.1 Pro Preview
+- Registre três números por modelo: taxa de aprovação, custo por resposta aprovada e latência
+- Como escolher o modelo mais barato que ainda passa
+- O que muda entre modelos: preço, contexto e custo por rodada
+- Quais ferramentas testam um prompt no GPT, Claude e Gemini?
+- Custo x qualidade: mande o fácil para o modelo mais barato
+- Onde o PromptQuorum se encaixa
+- Use um único prompt e um único conjunto de casos, para que as diferenças venham do modelo
+- Avalie com código quando possível (JSON válido, campos obrigatórios, rótulos exatos) e revise o resto à mão
+- Para economizar, teste primeiro o modelo mais barato e suba apenas onde ele não atingir o critério
+- Repita o teste sempre que mudar o prompt ou sair uma nova versão de modelo
+- Promptfoo, LangSmith, Braintrust ou um script próprio rodam conjuntos de casos; o PromptQuorum envia um prompt a vários modelos para comparação lado a lado
+- **Os modelos diferem em como seguem instruções, formatam a saída e tratam pedidos limítrofes.** Um prompt ajustado em um modelo pode gerar em outro uma saída que parece boa, mas quebra seu parser ou ignora uma restrição. Veja [como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-eval
+- Essas diferenças vêm dos dados de treinamento e do alinhamento e mudam entre versões. Benchmarks publicados não mostram como um modelo se comporta com o seu prompt: meça com as suas entradas.
+- **O teste multi-modelo roda o mesmo prompt e os mesmos casos em vários modelos e compara as saídas com um único critério.** O processo: prepare 10–20 entradas representativas (típicas, extremas e adversariais); não mude o prompt; rode todos os modelos; avalie cada saída; compare aprovação, custo e l
+- O teste multi-modelo roda o mesmo prompt com os mesmos casos em vários modelos e mostra qual passa e a que custo.
+- Anote o critério: quais checagens cada saída precisa cumprir
+- Reúna 10–20 entradas, por exemplo 10 típicas, 6 extremas e 4 adversariais
+- Escreva um prompt neutro com formato de saída explícito
+- Escolha 3–4 modelos, incluindo pelo menos um mais barato
+- Rode cada caso em cada modelo com as mesmas configurações, várias vezes
+- Avalie primeiro com código (JSON válido, campos, rótulos) e revise o resto à mão
+- Compare aprovação, custo por resposta aprovada e latência
+- Escolha o modelo mais barato que passa e repita o teste a cada mudança
+- Dez casos bastam para achar falhas óbvias. Adicione um caso novo a cada falha vista em produção.
+- Como escolher o modelo mais barato que ainda passa
+- **Defina o critério antes de rodar qualquer coisa, teste do modelo mais barato ao mais caro e pare no primeiro que o atingir.** Por exemplo: 100% de JSON válido, pelo menos 18 de 20 casos corretos e nenhuma falha em caso de segurança.
+- **Compare o custo por resposta aprovada, não o preço por token.** Divida o custo total da rodada, com novas tentativas, pelo número de saídas aprovadas. Um modelo barato que exige repetições pode custar mais do que o preço de tabela sugere.
+- **Rode cada caso várias vezes.** As saídas variam, então um único acerto prova pouco. Repita a comparação quando preços ou versões mudarem.
+- O que muda entre modelos: preço, contexto e custo por rodada
+- Preços de tabela das páginas dos próprios provedores, verificados em 11 de dezembro de 2026 (plano padrão). A última coluna é o nosso cálculo para 1.000 requisições com 2.000 tokens de entrada e 500 de saída, sem descontos de cache ou lote.
+- Gemini 3.1 Pro Preview (≤200K)
+- Sem taxa de API (hardware próprio)
+- Sem taxa de API (hardware próprio)
+- Preço e janela de contexto são publicados. Confiabilidade do JSON, recusas e latência na sua tarefa não: tire-os do seu próprio teste.
+- Quais ferramentas testam um prompt no GPT, Claude e Gemini?
+- **Escolha pelo seu jeito de trabalhar: linha de comando, plataforma hospedada, gateway de API ou app de desktop.** As descrições vêm das páginas de cada fornecedor.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- CLI e biblioteca de avaliação de código aberto
+- Você quer testes no repositório e no CI
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- Playground que roda prompts sobre datasets
+- Sua equipe já usa o LangSmith
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- Datasets, avaliadores e experimentos hospedados
+- Você quer compartilhar resultados na web
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- Uma API para modelos de vários provedores
+- Você escreve seu próprio script
+- App de desktop grátis (beta), um prompt para vários
+- Você quer comparar respostas manualmente
+- Aquisições e encerramentos
+- A OpenAI anunciou em 9 de março de 2026 um acordo para adquirir a Promptfoo; a Promptfoo afirmou que o projeto continua de código aberto. O encerramento da plataforma Evals hospedada da OpenAI estava previsto para 30 de novembro de 2026.
+- **3. Evite frases específicas de um modelo.** Expressões como "Como uma IA GPT-4" ou "Você é o Claude" prendem o prompt a um modelo e podem confundir outro. Descreva a tarefa, não o modelo.
+- Evite expressões como "Como uma IA GPT-4" ou "Você é o Claude": elas dificultam levar o prompt para outro modelo.
+- Custo x qualidade: mande o fácil para o modelo mais barato
+- **Se um modelo barato passa nos casos típicos mas falha nos difíceis, divida o tráfego.** Pedidos rotineiros vão para o barato; os difíceis ou arriscados, para o mais forte. Isso se chama roteamento por níveis.
+- Teste também a regra de roteamento e o modelo reserva. Para automatizar, veja [verificações de qualidade em CI/CD](/pt/prompt-engineering/build-quality-checks).
+- Um modelo reserva que nunca rodou seus casos é um caminho de produção não testado.
+- Onde o PromptQuorum se encaixa
+- **O PromptQuorum, nosso próprio produto, envia um prompt a vários modelos de IA e coloca as respostas lado a lado.** Funciona com suas chaves de API ou com um modelo local, e a análise Quorum aponta concordâncias e contradições. É um beta gratuito para desktop em macOS, Windows e Linux ([download](/
+- Use-o para explorar como os modelos respondem. Para testes de regressão repetíveis com aprovação ou reprovação, use um executor como o Promptfoo ou um script próprio. Prompts enviados a um provedor na nuvem são processados por ele.
+- Entradas típicas costumam passar em vários modelos. As diferenças aparecem mais em casos extremos, entradas adversariais e violações de restrições.
+- **Testar com vários provedores significa enviar os mesmos dados a várias empresas.** Use dados sintéticos ou anonimizados sempre que possível.
+- **Brasil (LGPD):** a lei tem regras para transferência internacional de dados pessoais. Verifique contrato, local de processamento e retenção de cada provedor antes de usar dados reais.
+- **UE (RGPD):** quando um provedor trata dados pessoais em seu nome, o artigo 28 exige um acordo de tratamento de dados.
+- Informação geral, não é aconselhamento jurídico.
+- Qual é o jeito mais eficiente de testar prompts em diferentes modelos de IA?
+- Fixe um prompt e 10–20 casos, rode sem alterações em cada modelo e avalie com checagens automáticas. Revise à mão só o que o código não consegue julgar.
+- Quais ferramentas rodam o mesmo prompt no GPT, Claude e Gemini?
+- Por exemplo Promptfoo (CLI de código aberto), o playground do LangSmith, Braintrust, um script via gateway como o OpenRouter ou o PromptQuorum para comparar no desktop. Confira recursos e preços em cada site.
+- Como escolho o modelo mais barato que ainda passa?
+- Defina o critério, rode os casos começando pelo modelo mais barato e pare no primeiro que o atingir. Compare o custo por resposta aprovada, com repetições.
+- Por que testar um prompt em vários modelos?
+- Os modelos diferem ao seguir instruções, formatar a saída e recusar pedidos. Um prompt pode passar em um e falhar em outro sem nenhum erro.
+- Como escrever um prompt que funcione em todos os modelos?
+- Defina o formato de saída, separe a instrução de sistema da entrada do usuário, não cite nenhum modelo, inclua exemplos com casos extremos e valide a saída com código.
+- Como testar prompts que precisam retornar JSON?
+- Faça o parse de cada saída e valide contra o esquema; cada falha conta como reprovação. OpenAI, Anthropic e Google oferecem saídas estruturadas; ainda assim trate recusas e respostas cortadas e confira os valores.
+- Quanto custa um teste com vários modelos?
+- Pelos preços de tabela de 11 de dezembro de 2026, 1.000 requisições com 2.000 tokens de entrada e 500 de saída custam cerca de US$ 9 no GPT-6.2 Sol ou no Claude Sonnet 5.5, US$ 10 no Gemini 3.1 Pro Preview e US$ 18 no Claude Opus 5.5. Um teste de 20 casos é uma pequena fração disso.
+- Escrevo os casos à mão ou gero com um modelo?
+- Os dois. Escreva os primeiros a partir de entradas reais, peça variações a um modelo e revise cada uma. Para rascunhar, um modelo rápido e barato costuma bastar.
+- Vamos trocar de modelo. Como testar antes de migrar o tráfego?
+- Rode seus casos no modelo antigo e no novo, compare as falhas uma a uma, ajuste o prompt, migre primeiro uma pequena parte do tráfego e mantenha o antigo como reserva.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- Tester un prompt sur plusieurs modèles d’IA (2026)
+- Tester un prompt sur plusieurs modèles d’IA : un jeu de tests, des contrôles automatiques et le modèle le moins cher qui réussit.
+- Un prompt, plusieurs modèles : lequel réussit ?
+- Exécutez le même prompt et les mêmes cas sur GPT, Claude, Gemini et un modèle local, notez chaque réponse et comparez taux de réussite, coût et latence.
+- Tester un prompt sur GPT, Claude et Gemini
+- Un jeu de tests, des contrôles automatiques et le coût par exécution : comparez les modèles sur vos propres prompts.
+- **Un même prompt peut réussir sur un modèle et échouer sur un autre.** Le format de sortie, le respect des consignes et les refus varient d’un modèle à l’autre et d’une version à l’autre. Ce guide montre comment tester un prompt sur plusieurs modèles, quels outils exécutent la comparaison et comment
+- La façon la plus efficace de tester des prompts sur différents modèles d’IA : fixez un prompt et 10 à 20 cas de test, exécutez-les sans changement sur chaque modèle, notez les sorties avec des contrôles automatiques et choisissez le modèle le moins cher qui atteint votre seuil.
+- Commencez avec 10 à 20 cas : entrées courantes, cas limites et entrées hostiles
+- Gardez le même prompt, les mêmes cas et réglages ; seul le modèle change
+- Tarif public pour 1 000 requêtes de 2 000 tokens en entrée et 500 en sortie : 9 $ avec GPT-6.2 Sol, 18 $ avec Claude Opus 5.5, 10 $ avec Gemini 3.1 Pro Preview
+- Notez trois chiffres par modèle : taux de réussite, coût par réponse réussie et latence
+- Choisir le modèle le moins cher qui réussit encore
+- Ce qui distingue les modèles : prix, contexte et coût
+- Quels outils testent un prompt sur GPT, Claude et Gemini ?
+- Coût et qualité : confier le simple au modèle moins cher
+- Un seul prompt et un seul jeu de tests : les écarts viennent alors du modèle
+- Notez par code quand c’est possible (JSON valide, champs obligatoires, étiquettes exactes) et relisez le reste
+- Pour économiser, testez d’abord le modèle le moins cher et ne montez en gamme que là où il échoue
+- Relancez le test à chaque modification du prompt ou nouvelle version de modèle
+- Promptfoo, LangSmith, Braintrust ou un script maison exécutent des jeux de tests ; PromptQuorum envoie un prompt à plusieurs modèles pour les comparer côte à côte
+- **Les modèles diffèrent dans le suivi des consignes, la mise en forme et le traitement des demandes limites.** Un prompt réglé sur un modèle peut produire ailleurs une réponse d’apparence correcte qui casse votre parseur ou oublie une contrainte. Voir [évaluer la qualité d’un prompt](/fr/prompt-engi
+- Ces écarts viennent des données d’entraînement et de l’alignement, et changent d’une version à l’autre. Les benchmarks publiés ne disent pas comment un modèle réagit à votre prompt : mesurez-le sur vos entrées.
+- **Le test multi-modèles exécute le même prompt et les mêmes cas sur plusieurs modèles, puis compare les sorties avec une grille unique.** Étapes : préparer 10 à 20 entrées représentatives ; ne pas modifier le prompt ; exécuter chaque modèle ; noter chaque sortie ; comparer réussite, coût et latence.
+- Le test multi-modèles exécute le même prompt et les mêmes cas sur plusieurs modèles pour montrer lequel réussit et à quel coût.
+- Notez votre seuil : les contrôles que chaque sortie doit passer
+- Rassemblez 10 à 20 entrées, par exemple 10 courantes, 6 cas limites et 4 hostiles
+- Rédigez un prompt neutre avec un format de sortie explicite
+- Choisissez 3 ou 4 modèles, dont au moins un moins cher
+- Exécutez chaque cas sur chaque modèle avec les mêmes réglages, plusieurs fois
+- Notez d’abord par code (JSON valide, champs, étiquettes), puis relisez le reste
+- Comparez réussite, coût par réponse réussie et latence
+- Retenez le modèle le moins cher qui réussit et relancez après chaque changement
+- Dix cas suffisent à révéler les échecs évidents. Ajoutez un cas à chaque échec observé en production.
+- Choisir le modèle le moins cher qui réussit encore
+- **Fixez le seuil avant de lancer quoi que ce soit, testez du modèle le moins cher au plus cher et arrêtez-vous au premier qui l’atteint.** Par exemple : 100 % de JSON valide, au moins 18 cas corrects sur 20, aucun échec sur un cas de sécurité.
+- **Comparez le coût par réponse réussie, pas le prix au token.** Divisez le coût total, reprises comprises, par le nombre de réponses réussies. Un modèle bon marché qui exige des reprises peut coûter plus que son tarif ne le laisse penser.
+- **Exécutez chaque cas plusieurs fois.** Les sorties varient : une seule réussite prouve peu. Refaites la comparaison quand les prix ou les versions changent.
+- Ce qui distingue les modèles : prix, contexte et coût
+- Tarifs publics relevés sur les pages des fournisseurs le 11 décembre 2026 (offre standard). La dernière colonne est notre calcul pour 1 000 requêtes de 2 000 tokens en entrée et 500 en sortie, sans remise de cache ni de traitement par lots.
+- Gemini 3.1 Pro Preview (≤200K)
+- Sans frais d’API (matériel propre)
+- Sans frais d’API (matériel propre)
+- Le prix et la fenêtre de contexte sont publiés. La fiabilité du JSON, les refus et la latence sur votre tâche ne le sont pas : seul votre test les donne.
+- Quels outils testent un prompt sur GPT, Claude et Gemini ?
+- **Choisissez selon votre façon de travailler : ligne de commande, plateforme hébergée, passerelle d’API ou application de bureau.** Les descriptions viennent des pages des éditeurs.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- CLI et bibliothèque d’évaluation open source
+- Vous voulez des tests dans le dépôt et la CI
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- Playground exécutant un prompt sur un jeu de données
+- Votre équipe utilise déjà LangSmith
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- Jeux de données, notation et essais hébergés
+- Vous voulez partager les résultats en ligne
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- Une API pour les modèles de nombreux fournisseurs
+- Vous écrivez votre propre script
+- App de bureau gratuite (bêta), un prompt à plusieurs
+- Vous comparez les réponses à la main
+- OpenAI a annoncé le 9 mars 2026 un accord pour acquérir Promptfoo ; Promptfoo a indiqué que le projet reste open source. La plateforme Evals hébergée d’OpenAI devait fermer le 30 novembre 2026.
+- **3. Évitez les formulations propres à un modèle.** « En tant qu’IA GPT-4 » ou « Tu es Claude » lient le prompt à un modèle et peuvent en dérouter un autre. Décrivez la tâche, pas le modèle.
+- Évitez « En tant qu’IA GPT-4 » ou « Tu es Claude » : le prompt devient plus difficile à réutiliser ailleurs.
+- Coût et qualité : confier le simple au modèle moins cher
+- **Si un modèle économique réussit les cas courants mais pas les cas difficiles, répartissez le trafic.** Les demandes de routine vont au modèle économique, les cas difficiles ou sensibles au plus performant. C’est le routage par niveaux.
+- Testez aussi la règle de routage et le modèle de secours. Pour automatiser, voir [les contrôles qualité en CI/CD](/fr/prompt-engineering/build-quality-checks).
+- Un modèle de secours jamais passé sur vos cas est un chemin de production non testé.
+- **PromptQuorum, notre propre produit, envoie un prompt à plusieurs modèles d’IA et place les réponses côte à côte.** Il fonctionne avec vos clés d’API ou un modèle local, et son analyse Quorum signale accords et contradictions. C’est une bêta de bureau gratuite pour macOS, Windows et Linux ([télécha
+- Servez-vous-en pour explorer les réponses des modèles. Pour des tests de régression reproductibles avec réussite ou échec, utilisez un outil comme Promptfoo ou un script. Les prompts envoyés à un fournisseur cloud sont traités par lui.
+- Les entrées courantes réussissent souvent sur plusieurs modèles. Les écarts apparaissent plutôt sur les cas limites, les entrées hostiles et les violations de contraintes.
+- **Tester plusieurs fournisseurs revient à envoyer les mêmes données à plusieurs entreprises.** Utilisez autant que possible des données synthétiques ou anonymisées.
+- **UE (RGPD) :** lorsqu’un fournisseur traite des données personnelles pour votre compte, l’article 28 exige un contrat de sous-traitance. Vérifiez conditions, localisation et conservation avant d’utiliser des données réelles.
+- **Autres marchés :** si vos règles exigent des rapports comme SOC 2, consultez la page de confiance de chaque fournisseur pour le service précis utilisé.
+- Information générale, pas un conseil juridique.
+- Quelle est la façon la plus efficace de tester un prompt sur différents modèles d’IA ?
+- Fixez un prompt et 10 à 20 cas, exécutez-les sans changement sur chaque modèle et notez avec des contrôles automatiques. Ne relisez à la main que ce que le code ne peut pas juger.
+- Quels outils exécutent le même prompt sur GPT, Claude et Gemini ?
+- Par exemple Promptfoo (CLI open source), le playground de LangSmith, Braintrust, un script via une passerelle comme OpenRouter, ou PromptQuorum pour comparer sur ordinateur. Vérifiez fonctions et tarifs chez chaque éditeur.
+- Comment choisir le modèle le moins cher qui réussit ?
+- Définissez le seuil, exécutez vos cas en partant du modèle le moins cher et arrêtez-vous au premier qui l’atteint. Comparez le coût par réponse réussie, reprises comprises.
+- Pourquoi tester un prompt sur plusieurs modèles ?
+- Les modèles diffèrent sur le respect des consignes, le format et les refus. Un prompt peut réussir sur l’un et échouer sur l’autre sans aucun message d’erreur.
+- Précisez le format de sortie, séparez consignes système et saisie utilisateur, ne nommez aucun modèle, ajoutez des exemples de cas limites et validez la sortie par code.
+- Comment tester des prompts qui doivent renvoyer du JSON ?
+- Analysez chaque sortie et validez-la selon votre schéma ; chaque écart compte comme un échec. OpenAI, Anthropic et Google proposent des sorties structurées ; gérez quand même les refus et réponses tronquées, et vérifiez les valeurs.
+- Combien coûte un test sur plusieurs modèles ?
+- Aux tarifs publics du 11 décembre 2026, 1 000 requêtes de 2 000 tokens en entrée et 500 en sortie coûtent environ 9 $ avec GPT-6.2 Sol ou Claude Sonnet 5.5, 10 $ avec Gemini 3.1 Pro Preview et 18 $ avec Claude Opus 5.5. Un test de 20 cas n’en représente qu’une petite fraction.
+- Faut-il écrire les cas de test ou les générer avec un modèle ?
+- Les deux. Rédigez les premiers à partir d’entrées réelles, demandez des variantes à un modèle et vérifiez chacune. Un modèle rapide et peu coûteux suffit souvent pour les ébauches.
+- Nous changeons de modèle. Comment tester avant de basculer le trafic ?
+- Exécutez vos cas sur l’ancien et le nouveau modèle, comparez les échecs un par un, ajustez le prompt, basculez d’abord une petite part du trafic et gardez l’ancien en secours.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- 複数のAIモデルでプロンプトをテストする方法（2026）
+- 複数のAIモデルでプロンプトを効率よくテストする方法を解説。1つのプロンプトと同じテストケースを自動チェックし、合格する中で最も安いモデルを選びます。GPT・Claude・Geminiの料金比較付き。
+- 同じプロンプトとテストケースをGPT、Claude、Gemini、ローカルモデルで実行し、合格率・コスト・レイテンシを比較します。
+- GPT・Claude・Geminiで同じプロンプトをテスト
+- 1つのテストセット、自動チェック、実行コスト。自分のプロンプトでモデルを比較する方法です。
+- **同じプロンプトでも、あるモデルでは合格し、別のモデルでは失敗することがあります。** 出力形式、指示の守り方、拒否の挙動はモデルやバージョンによって異なります。本ガイドでは、複数モデルでのテスト方法、比較に使えるツール、合格する中で最も安いモデルの選び方を説明します。
+- 異なるAIモデルでプロンプトを最も効率よくテストする方法は、プロンプト1つとテストケース10〜20件を固定し、全モデルで変更せずに実行し、自動の合否チェックで採点して、基準を満たす中で最も安いモデルを選ぶことです。
+- まず典型的な入力、境界ケース、敵対的入力を混ぜた10〜20件から始める
+- プロンプト、テストケース、設定は固定し、モデルだけを変える
+- 入力2,000・出力500トークンのリクエスト1,000件の定価：GPT-6.2 Solは$9、Claude Opus 5.5は$18、Gemini 3.1 Pro Previewは$10
+- モデルごとに合格率、合格1件あたりのコスト、レイテンシの3つを記録する
+- GPT・Claude・Geminiで同じプロンプトを試せるツール
+- 全モデルで同じプロンプトと同じテストセットを使えば、差はモデルに由来する
+- 可能な部分はコードで採点し（有効なJSON、必須項目、正確なラベル）、残りは人が確認する
+- コストを抑えるには安いモデルから試し、基準に届かない部分だけ上位モデルにする
+- プロンプトを変えたときや新しいモデルが出たときは再テストする
+- テストセットの実行にはPromptfoo、LangSmith、Braintrust、自作スクリプトが使え、PromptQuorumは1つのプロンプトを複数モデルに送って並べて比較する
+- **モデルは指示の守り方、出力の整形、判断の難しい依頼への対応が異なります。** あるモデル向けに調整したプロンプトは、別のモデルでは一見正しくてもパーサーを壊したり制約を落としたりします。採点項目は[プロンプト品質の評価方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality)を参照してください。
+- こうした差は学習データやアラインメントに由来し、バージョンごとに変わります。公開ベンチマークでは自分のプロンプトでの挙動は分からないため、自分の入力で測定します。
+- **マルチモデルテストは、同じプロンプトとテストセットを複数モデルで実行し、1つの採点基準で出力を比較する方法です。** 手順は、代表的な入力を10〜20件用意する、プロンプトは変えない、全モデルで実行する、各出力を採点する、合格率・コスト・レイテンシを比べる、です。
+- マルチモデルプロンプトテストは、同じプロンプトとテストケースを複数モデルで実行し、どのモデルがいくらで合格するかを調べる方法です。
+- 合格基準を書き出す：すべての出力が満たすべきチェック
+- テスト入力を10〜20件集める（例：典型10、境界6、敵対的4）
+- 出力形式を明示した、モデルに依存しないプロンプトを書く
+- まずコードで採点し（JSON、必須項目、期待ラベル）、残りを人が確認する
+- 合格率、合格1件あたりのコスト、レイテンシを比べる
+- 合格する中で最も安いモデルを選び、変更のたびに再テストする
+- 明らかな失敗を見つけるには10件で十分です。本番で失敗が出るたびにケースを追加してください。
+- **実行前に合格基準を決め、安いモデルから順に試して、最初に基準を満たしたところで止めます。** 例：JSONが100%有効、20件中18件以上が正解、安全性ケースの失敗ゼロ。
+- **トークン単価ではなく、合格した回答1件あたりのコストで比べます。** 再試行を含む総コストを合格数で割ります。再試行が多い安価なモデルは、定価の印象より高くつくことがあります。
+- **各ケースは複数回実行します。** 出力は毎回変わるため、1回の合格は根拠として弱いものです。料金やバージョンが変わったら再比較します。
+- 各社公式ページの定価（標準プラン、2026年12月11日確認）です。右端の列は、入力2,000・出力500トークンのリクエスト1,000件を当サイトで計算した値で、キャッシュやバッチ割引は含みません。
+- Gemini 3.1 Pro Preview (≤200K)
+- 料金とコンテキスト長は公開されていますが、自分のタスクでのJSONの安定性、拒否率、レイテンシは公開されていません。自分のテストで確認してください。
+- GPT・Claude・Geminiで同じプロンプトを試せるツール
+- **作業スタイルで選びます：コマンドライン、ホスト型評価サービス、APIゲートウェイ、デスクトップアプリ。** 説明は各社の公式ページに基づきます。
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- データセットにプロンプトを実行できるPlayground
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- OpenAIは2026年3月9日、Promptfooの買収に合意したと発表し、Promptfooはオープンソースを継続するとしています。OpenAIのホスト型Evalsは2026年11月30日に終了する予定とされていました。
+- **3. モデル固有の言い回しを避ける。** 「GPT-4のAIとして」「あなたはClaudeです」といった表現はプロンプトを特定モデルに縛り、別のモデルを混乱させることがあります。モデルではなくタスクを説明してください。
+- 「GPT-4のAIとして」「あなたはClaudeです」のような表現は避けてください。別のモデルへの移行が難しくなります。
+- **安いモデルが典型ケースに合格し、難しいケースで失敗するなら、振り分けます。** 定型の依頼は安いモデル、難しい依頼やリスクの高い依頼は上位モデルに送ります（階層ルーティング）。
+- 振り分けルールと障害時の代替モデルもテストしてください。自動化は[CI/CDの品質チェック](/ja/prompt-engineering/build-quality-checks)を参照してください。
+- テストセットを一度も実行していない代替モデルは、未検証の本番経路です。
+- **当社製品のPromptQuorumは、1つのプロンプトを複数のAIモデルに送り、回答を並べて表示します。** 自分のAPIキーやローカルモデルで利用でき、Quorum分析が一致点と矛盾点を示します。macOS、Windows、Linux向けの無料デスクトップベータ版です（[ダウンロード](/ja/download)）。
+- モデルごとの回答を探る用途に向きます。合否判定を伴う再現可能な回帰テストには、Promptfooなどのツールや自作スクリプトを使ってください。クラウドに送ったプロンプトは各事業者が処理します。
+- 典型的な入力は複数のモデルで合格しがちです。差は境界ケース、敵対的入力、制約違反で現れやすくなります。
+- **複数事業者でテストするということは、同じデータを複数の企業に送ることです。** できるだけ合成データや匿名化データを使ってください。
+- **日本（個人情報保護法）：** 外国にある第三者への個人データ提供には規定があります。実データを使う前に、各事業者の契約条件、処理場所、保存期間を確認してください。
+- **EU（GDPR）：** 事業者があなたに代わって個人データを処理する場合、第28条により処理契約が必要です。
+- 異なるAIモデルでプロンプトを効率よくテストするには？
+- プロンプト1つとテストケース10〜20件を固定し、全モデルで変えずに実行して自動チェックで採点します。コードで判定できない部分だけ人が確認します。
+- GPT・Claude・Geminiで同じプロンプトを実行できるツールは？
+- Promptfoo（オープンソースCLI）、LangSmithのPlayground、Braintrust、OpenRouterなどのゲートウェイを使うスクリプト、デスクトップで比較するPromptQuorumなどがあります。機能と料金は各社サイトで確認してください。
+- 先に合格基準を決め、安いモデルから順に実行し、最初に満たしたモデルを選びます。再試行を含む合格1件あたりのコストで比べます。
+- 指示の守り方、出力形式、拒否の挙動がモデルごとに違うためです。エラーが出ないまま失敗することもあります。
+- 出力形式を明示し、システム指示とユーザー入力を分け、モデル名を書かず、境界ケースの例を加え、出力をコードで検証します。
+- すべての出力をパースしてスキーマで検証し、違反は不合格にします。OpenAI、Anthropic、Googleには構造化出力の機能がありますが、拒否や途中で切れた応答への対処と値の確認は必要です。
+- 2026年12月11日確認の定価では、入力2,000・出力500トークンのリクエスト1,000件が、GPT-6.2 SolかClaude Sonnet 5.5で約$9、Gemini 3.1 Pro Previewで$10、Claude Opus 5.5で$18です。20件のテストはそのごく一部です。
+- テストケースは手で書くべきですか、モデルに生成させるべきですか？
+- 両方です。最初は実際の入力から手で書き、次にモデルに変形版を作らせて1件ずつ確認します。下書きには高速で安価なモデルで足りることが多いです。
+- モデルを切り替える前に、新モデルをどうテストしますか？
+- 既存のテストセットを新旧両方で実行し、失敗を1件ずつ比べ、必要ならプロンプトを直し、まず少量のトラフィックを移して旧モデルを予備に残します。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- 如何用同一提示词测试多个AI模型：方法与工具（2026）
+- 高效测试多模型提示词的方法：固定一个提示词和一组测试用例，用自动检查判定通过与否，再选出仍能通过且最便宜的模型。附GPT、Claude、Gemini的官方价格与成本对比。
+- 在GPT、Claude、Gemini和本地模型上运行相同的提示词与测试用例，比较通过率、成本和延迟。
+- 用同一提示词测试GPT、Claude和Gemini
+- 一组测试用例、自动检查、每次运行的成本：用你自己的提示词比较模型。
+- **同一个提示词可能在一个模型上通过，在另一个模型上失败。** 输出格式、指令遵循和拒答行为因模型和版本而异。本指南介绍如何跨模型测试提示词、哪些工具可以运行对比，以及如何选出仍能通过且最便宜的模型。
+- 跨不同AI模型测试提示词的最高效方法：固定一个提示词和10–20个测试用例，在每个模型上原样运行，用自动检查判定通过或失败，然后选出达到标准且最便宜的模型。
+- 先准备10–20个用例，包含常规输入、边界情况和对抗性输入
+- 1,000次请求（每次2,000输入、500输出token）的标价：GPT-6.2 Sol为$9，Claude Opus 5.5为$18，Gemini 3.1 Pro Preview为$10
+- 每个模型记录三项：通过率、每个通过回答的成本、延迟
+- 哪些工具能在GPT、Claude和Gemini上运行同一提示词
+- 所有模型使用同一提示词和同一测试集，这样差异来自模型本身
+- 能用代码评分的就用代码（JSON有效、必填字段、准确标签），其余人工复核
+- Promptfoo、LangSmith、Braintrust或自写脚本可以运行测试集；PromptQuorum把一个提示词发给多个模型并排对比
+- **模型在遵循指令、输出格式和处理边缘请求方面各不相同。** 针对某个模型调好的提示词，换一个模型可能输出看似正常，却让解析器出错或漏掉约束。评分维度参见[如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality)。
+- 这些差异来自训练数据和对齐方式，并随版本变化。公开基准无法说明模型在你的提示词上表现如何，需要用自己的输入实测。
+- **多模型测试是在多个模型上运行同一提示词和测试集，并按同一评分标准比较输出。** 流程：准备10–20个有代表性的输入；提示词保持不变；运行所有模型；给每个输出打分；比较通过率、成本和延迟。
+- 多模型提示词测试是在多个模型上运行相同的提示词和用例，找出哪个模型能以什么成本通过。
+- 收集10–20个测试输入，例如10个常规、6个边界、4个对抗性
+- 先用代码评分（JSON有效、必填字段、预期标签），其余人工复核
+- 10个用例足以发现明显问题。生产中每遇到一次失败，就补充一个用例。
+- **先定好通过标准，再按从便宜到贵的顺序测试，遇到第一个达标的模型就停止。** 例如：JSON 100%有效、20个用例至少18个正确、安全用例零失败。
+- **比较每个通过回答的成本，而不是token单价。** 用含重试在内的总成本除以通过数量。需要多次重试的便宜模型，实际花费可能高于标价给人的印象。
+- **每个用例运行多次。** 输出会波动，单次通过说明不了太多。价格或版本变化后重新对比。
+- 价格来自各服务商官方页面（标准档，2026年12月11日查询）。最后一列是我们按1,000次请求（每次2,000输入、500输出token）计算的结果，未计缓存或批量折扣。
+- Gemini 3.1 Pro Preview (≤200K)
+- 价格和上下文窗口是公开的，但你的任务上的JSON稳定性、拒答率和延迟并不公开，只能靠自己测试。
+- 哪些工具能在GPT、Claude和Gemini上运行同一提示词
+- **按工作方式选择：命令行工具、托管评测平台、API网关或桌面应用。** 以下描述来自各厂商官方页面。
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- OpenAI于2026年3月9日宣布已同意收购Promptfoo；Promptfoo表示项目将继续开源。OpenAI托管的Evals平台原定于2026年11月30日关闭。
+- **3. 避免针对特定模型的措辞。** “作为GPT-4 AI”或“你是Claude”之类的说法会把提示词绑定到某个模型，并可能让其他模型困惑。应描述任务，而不是模型。
+- 避免使用“作为GPT-4 AI”或“你是Claude”之类的措辞，否则提示词很难迁移到其他模型。
+- **如果便宜模型能通过常规用例但过不了难例，就分流。** 常规请求发给便宜模型，困难或高风险请求发给更强的模型，这叫分层路由。
+- 路由规则和故障时的备用模型也要测试。自动化方法见[在CI/CD中构建质量检查](/zh/prompt-engineering/build-quality-checks)。
+- 从未跑过测试集的备用模型，是一条未经测试的生产路径。
+- **PromptQuorum是我们自己的产品，它把一个提示词发给多个AI模型，并把回答并排显示。** 可使用自己的API密钥或本地模型，Quorum分析会标出一致与矛盾之处。目前是适用于macOS、Windows和Linux的免费桌面测试版（[下载](/zh/download)）。
+- 适合探索不同模型如何回答。需要带通过/失败断言的可重复回归测试时，请使用Promptfoo之类的工具或自写脚本。发给云服务商的提示词由该服务商处理。
+- 常规输入往往在多个模型上都能通过，差异更多出现在边界情况、对抗性输入和违反约束的场景。
+- **跨服务商测试意味着同样的数据会发给多家公司。** 尽量使用合成或匿名化的测试数据。
+- **中国（个人信息保护法、数据安全法）：** 向境外提供个人信息有专门要求。使用真实数据前，请确认适用的出境条件，以及各服务商的处理地点和保存期限。
+- **欧盟（GDPR）：** 服务商代你处理个人数据时，第28条要求签订数据处理协议。
+- 固定一个提示词和10–20个用例，在每个模型上原样运行并用自动检查评分，只人工复核代码判断不了的部分。
+- 哪些工具能在GPT、Claude和Gemini上运行同一提示词？
+- 例如Promptfoo（开源命令行工具）、LangSmith的Playground、Braintrust、通过OpenRouter等网关编写脚本，或用PromptQuorum在桌面端对比。功能和价格请查看各自官网。
+- 先定通过标准，从最便宜的模型开始运行测试集，选第一个达标的。比较时按含重试的每个通过回答成本计算。
+- 模型在指令遵循、输出格式和拒答上各不相同，提示词可能在没有任何报错的情况下失败。
+- 明确输出格式，分开系统指令与用户输入，不写模型名称，加入覆盖边界情况的示例，并用代码校验输出。
+- 解析每个输出并按schema校验，不符即判失败。OpenAI、Anthropic和Google提供结构化输出功能，但仍需处理拒答和截断，并检查内容是否正确。
+- 按2026年12月11日查询的标价，1,000次请求（每次2,000输入、500输出token）在GPT-6.2 Sol或Claude Sonnet 5.5上约$9，Gemini 3.1 Pro Preview为$10，Claude Opus 5.5为$18。20个用例的测试只占其中很小一部分。
+- 两者结合。先根据真实输入手写，再让模型生成变体并逐条检查。起草用快速、便宜的模型通常就够了。
+- 用现有测试集同时运行新旧模型，逐条比较失败项，必要时调整提示词，先切小部分流量并保留旧模型作为备用。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- كيف تختبر البرومبت على عدة نماذج ذكاء اصطناعي (2026)
+- الطريقة الفعّالة لاختبار البرومبت على عدة نماذج: برومبت واحد ومجموعة حالات واحدة وفحوص آلية، ثم اختيار أرخص نموذج ينجح في الاختبار.
+- برومبت واحد وعدة نماذج: أيها ينجح؟
+- شغّل البرومبت نفسه وحالات الاختبار نفسها على GPT وClaude وGemini ونموذج محلي، وقارن نسبة النجاح والتكلفة وزمن الاستجابة.
+- اختبر برومبت واحداً على GPT وClaude وGemini
+- مجموعة اختبار واحدة وفحوص آلية وتكلفة كل تشغيل: هكذا تقارن النماذج ببرومبتاتك.
+- **قد ينجح البرومبت نفسه على نموذج ويفشل على آخر.** يختلف تنسيق المخرجات واتباع التعليمات ورفض الطلبات بين النماذج وبين إصدارات النموذج الواحد. يوضح هذا الدليل كيف تختبر برومبت على عدة نماذج، وما الأدوات التي تشغّل المقارنة، وكيف تختار أرخص نموذج ينجح.
+- أكفأ طريقة لاختبار البرومبت على نماذج ذكاء اصطناعي مختلفة: ثبّت برومبت واحداً و10 إلى 20 حالة اختبار، وشغّلها دون تغيير على كل نموذج، وقيّم المخرجات بفحوص آلية، ثم اختر أرخص نموذج يبلغ معيارك.
+- ابدأ بـ10 إلى 20 حالة تجمع المدخلات المعتادة والحالات الحدّية والمدخلات العدائية
+- أبقِ البرومبت والحالات والإعدادات كما هي، وغيّر النموذج فقط
+- السعر المعلن لـ1000 طلب بواقع 2000 رمز إدخال و500 رمز إخراج: ‏9$ مع GPT-6.2 Sol و18$ مع Claude Opus 5.5 و10$ مع Gemini 3.1 Pro Preview
+- سجّل ثلاثة أرقام لكل نموذج: نسبة النجاح وتكلفة كل إجابة ناجحة وزمن الاستجابة
+- كيف تختار أرخص نموذج ينجح في الاختبار
+- ما الذي يختلف بين النماذج: السعر ونافذة السياق وتكلفة التشغيل
+- ما الأدوات التي تشغّل البرومبت على GPT وClaude وGemini؟
+- التكلفة مقابل الجودة: وجّه الطلبات السهلة إلى النموذج الأرخص
+- استخدم برومبت واحداً ومجموعة اختبار واحدة حتى تكون الفروق راجعة إلى النموذج
+- قيّم بالكود حيث أمكن (JSON صالح وحقول إلزامية وتسميات دقيقة) وراجع الباقي يدوياً
+- لتوفير المال اختبر النموذج الأرخص أولاً، وانتقل إلى الأقوى حيث يفشل فقط
+- أعد الاختبار كلما غيّرت البرومبت أو صدر إصدار جديد من نموذج
+- يمكن تشغيل مجموعات الاختبار بـPromptfoo أو LangSmith أو Braintrust أو سكربت خاص، ويرسل PromptQuorum برومبت واحداً إلى عدة نماذج للمقارنة جنباً إلى جنب
+- **تختلف النماذج في اتباع التعليمات وتنسيق المخرجات والتعامل مع الطلبات الملتبسة.** فالبرومبت المضبوط على نموذج قد يعطي على غيره مخرجاً يبدو سليماً لكنه يعطّل المحلل أو يتجاهل قيداً. راجع [كيف تقيّم جودة البرومبت](/ar/prompt-engineering/how-to-evaluate-prompt-quality).
+- تنشأ هذه الفروق من بيانات التدريب والمواءمة وتتغير بين الإصدارات. والاختبارات المعيارية المنشورة لا تخبرك بسلوك النموذج مع برومبتك، فقِسه بمدخلاتك.
+- **الاختبار متعدد النماذج يشغّل البرومبت نفسه ومجموعة الاختبار نفسها على عدة نماذج ويقارن المخرجات بمعيار واحد.** الخطوات: جهّز 10 إلى 20 مدخلاً ممثلاً، ولا تغيّر البرومبت، وشغّل كل النماذج، وقيّم كل مخرج، ثم قارن النجاح والتكلفة والزمن.
+- الاختبار متعدد النماذج يشغّل البرومبت نفسه والحالات نفسها على عدة نماذج ليبيّن أيها ينجح وبأي تكلفة.
+- اكتب معيار النجاح: الفحوص التي يجب أن يجتازها كل مخرج
+- اجمع 10 إلى 20 مدخلاً، مثلاً 10 معتادة و6 حدّية و4 عدائية
+- اكتب برومبت محايداً بين النماذج بتنسيق إخراج صريح
+- اختر 3 أو 4 نماذج بينها نموذج أرخص على الأقل
+- شغّل كل حالة على كل نموذج بالإعدادات نفسها عدة مرات
+- قيّم بالكود أولاً (JSON والحقول والتسميات) ثم راجع الباقي يدوياً
+- قارن نسبة النجاح وتكلفة الإجابة الناجحة وزمن الاستجابة
+- اختر أرخص نموذج ناجح وأعد الاختبار بعد كل تغيير
+- عشر حالات تكفي لكشف الأخطاء الواضحة. أضف حالة جديدة مع كل إخفاق تراه في الإنتاج.
+- كيف تختار أرخص نموذج ينجح في الاختبار
+- **حدّد معيار النجاح قبل التشغيل، ثم اختبر النماذج من الأرخص إلى الأغلى وتوقف عند أول نموذج يبلغه.** مثال: JSON صالح بنسبة 100%، و18 حالة صحيحة على الأقل من 20، ولا إخفاق في حالة سلامة.
+- **قارن تكلفة كل إجابة ناجحة لا سعر الرمز.** اقسم التكلفة الإجمالية مع إعادة المحاولات على عدد المخرجات الناجحة. فالنموذج الرخيص كثير الإعادة قد يكلف أكثر مما يوحي به سعره.
+- **شغّل كل حالة عدة مرات.** المخرجات تتغير، فنجاح واحد دليل ضعيف. وأعد المقارنة عند تغيّر الأسعار أو الإصدارات.
+- ما الذي يختلف بين النماذج: السعر ونافذة السياق وتكلفة التشغيل
+- أسعار معلنة من صفحات المزودين، اطُّلع عليها في 11 ديسمبر 2026 (الفئة القياسية). العمود الأخير حسابنا لـ1000 طلب بواقع 2000 رمز إدخال و500 رمز إخراج، دون خصومات التخزين المؤقت أو الدفعات.
+- Gemini 3.1 Pro Preview (≤200K)
+- دون رسوم API (عتادك الخاص)
+- دون رسوم API (عتادك الخاص)
+- السعر ونافذة السياق منشوران. أما ثبات JSON ونسبة الرفض وزمن الاستجابة في مهمتك فلا تعرفها إلا من اختبارك.
+- ما الأدوات التي تشغّل البرومبت على GPT وClaude وGemini؟
+- **اختر حسب طريقة عملك: سطر أوامر أو منصة تقييم مستضافة أو بوابة API أو تطبيق سطح مكتب.** الأوصاف مأخوذة من صفحات المزودين.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- أداة ومكتبة تقييم مفتوحة المصدر
+- أردت الاختبارات داخل المستودع وCI
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- ساحة تجربة تشغّل البرومبت على مجموعة بيانات
+- كان فريقك يستخدم LangSmith
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- مجموعات بيانات ومقيّمات وتجارب مستضافة
+- أردت مشاركة النتائج على الويب
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- واجهة API واحدة لنماذج مزودين كثيرين
+- كنت تكتب سكربت الاختبار بنفسك
+- تطبيق مكتبي مجاني (تجريبي) لعدة نماذج
+- أردت مقارنة الإجابات يدوياً
+- أعلنت OpenAI في 9 مارس 2026 اتفاقها على الاستحواذ على Promptfoo، وقالت Promptfoo إن المشروع يبقى مفتوح المصدر. وكان من المقرر إغلاق منصة Evals المستضافة لدى OpenAI في 30 نوفمبر 2026.
+- **3. تجنّب العبارات الخاصة بنموذج.** عبارات مثل «بصفتك GPT-4» أو «أنت Claude» تربط البرومبت بنموذج واحد وقد تربك غيره. صِف المهمة لا النموذج.
+- تجنّب عبارات مثل «بصفتك GPT-4» أو «أنت Claude»، فهي تصعّب نقل البرومبت إلى نموذج آخر.
+- التكلفة مقابل الجودة: وجّه الطلبات السهلة إلى النموذج الأرخص
+- **إذا نجح النموذج الأرخص في الحالات المعتادة وفشل في الصعبة فقسّم الطلبات.** الروتينية للأرخص، والصعبة أو عالية المخاطر للأقوى. يسمى هذا التوجيه حسب المستويات.
+- اختبر قاعدة التوجيه والنموذج الاحتياطي أيضاً. وللأتمتة راجع [فحوص الجودة في CI/CD](/ar/prompt-engineering/build-quality-checks).
+- النموذج الاحتياطي الذي لم يمرّ على اختباراتك مسار إنتاج غير مختبر.
+- **PromptQuorum، وهو منتجنا، يرسل برومبت واحداً إلى عدة نماذج ويعرض الإجابات جنباً إلى جنب.** يعمل بمفاتيح API الخاصة بك أو بنموذج محلي، ويبيّن تحليل Quorum مواضع الاتفاق والتناقض. وهو نسخة تجريبية مجانية لسطح المكتب على macOS وWindows وLinux ([التنزيل](/ar/download)).
+- استخدمه لاستكشاف إجابات النماذج. ولاختبارات الانحدار القابلة للتكرار بنتيجة نجاح أو فشل استخدم أداة مثل Promptfoo أو سكربت خاصاً. والبرومبت المرسل إلى مزود سحابي يعالجه ذلك المزود.
+- كثيراً ما تنجح المدخلات المعتادة على عدة نماذج، وتظهر الفروق غالباً في الحالات الحدّية والمدخلات العدائية ومخالفة القيود.
+- **الاختبار عبر عدة مزودين يعني إرسال البيانات نفسها إلى عدة شركات.** استخدم بيانات اصطناعية أو مجهّلة ما أمكن.
+- **الخليج العربي (مثل نظام حماية البيانات الشخصية السعودي):** توجد قواعد لنقل البيانات الشخصية خارج الدولة. تحقق من شروط كل مزود ومكان المعالجة ومدة الاحتفاظ قبل استخدام بيانات حقيقية.
+- **الاتحاد الأوروبي (GDPR):** عندما يعالج المزود بيانات شخصية نيابةً عنك تشترط المادة 28 اتفاقية معالجة بيانات.
+- هذه معلومات عامة وليست استشارة قانونية.
+- ما أكفأ طريقة لاختبار البرومبت على نماذج مختلفة؟
+- ثبّت برومبت واحداً و10 إلى 20 حالة، وشغّلها دون تغيير على كل نموذج، وقيّم بفحوص آلية. راجع يدوياً ما لا يستطيع الكود الحكم عليه فقط.
+- ما الأدوات التي تشغّل البرومبت نفسه على GPT وClaude وGemini؟
+- منها Promptfoo (مفتوح المصدر)، وساحة LangSmith، وBraintrust، وسكربت عبر بوابة مثل OpenRouter، وPromptQuorum للمقارنة على سطح المكتب. تحقق من المزايا والأسعار في موقع كل منها.
+- كيف أختار أرخص نموذج ينجح؟
+- حدّد المعيار أولاً، وشغّل الحالات بدءاً بالأرخص، وتوقف عند أول نموذج يبلغه. قارن تكلفة الإجابة الناجحة مع إعادة المحاولات.
+- لماذا نختبر البرومبت على عدة نماذج؟
+- لأن النماذج تختلف في اتباع التعليمات وتنسيق المخرجات والرفض، وقد يفشل البرومبت دون أي رسالة خطأ.
+- كيف أكتب برومبت يعمل على كل النماذج؟
+- حدّد تنسيق الإخراج، وافصل تعليمات النظام عن مدخل المستخدم، ولا تذكر اسم نموذج، وأضف أمثلة للحالات الحدّية، وتحقق من المخرج بالكود.
+- كيف أختبر برومبت يجب أن يعيد JSON؟
+- حلّل كل مخرج وتحقق منه وفق المخطط، واعتبر كل مخالفة إخفاقاً. توفر OpenAI وAnthropic وGoogle مخرجات منظمة، ومع ذلك عالج الرفض والإجابات المبتورة وتحقق من القيم.
+- كم يكلف الاختبار على عدة نماذج؟
+- بالأسعار المعلنة في 11 ديسمبر 2026 تكلف 1000 طلب بواقع 2000 رمز إدخال و500 إخراج نحو 9$ مع GPT-6.2 Sol أو Claude Sonnet 5.5، و10$ مع Gemini 3.1 Pro Preview، و18$ مع Claude Opus 5.5. واختبار من 20 حالة جزء صغير من ذلك.
+- هل أكتب حالات الاختبار بنفسي أم يولّدها نموذج؟
+- الأمران معاً. اكتب الأولى من مدخلات حقيقية، ثم اطلب من نموذج تنويعات وراجع كل واحدة. وغالباً يكفي نموذج سريع ورخيص للصياغة الأولى.
+- سنغيّر النموذج، كيف نختبر الجديد قبل نقل الطلبات؟
+- شغّل مجموعة الاختبار على القديم والجديد، وقارن الإخفاقات حالة بحالة، وعدّل البرومبت، وانقل نسبة صغيرة أولاً مع إبقاء القديم احتياطياً.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)
+- 여러 AI 모델에서 프롬프트 테스트하는 방법 (2026)
+- 여러 AI 모델에서 프롬프트를 효율적으로 테스트하는 방법: 하나의 프롬프트와 테스트 케이스를 자동 검사하고, 통과하는 모델 중 가장 저렴한 것을 고릅니다.
+- 하나의 프롬프트, 여러 모델: 어느 것이 통과할까
+- 같은 프롬프트와 테스트 케이스를 GPT, Claude, Gemini, 로컬 모델에서 실행하고 통과율, 비용, 지연 시간을 비교합니다.
+- GPT, Claude, Gemini에서 프롬프트 테스트
+- 테스트 세트 하나, 자동 검사, 실행당 비용: 내 프롬프트로 모델을 비교하는 방법.
+- **같은 프롬프트가 어떤 모델에서는 통과하고 다른 모델에서는 실패할 수 있습니다.** 출력 형식, 지시 준수, 거절 동작은 모델과 버전마다 다릅니다. 이 가이드는 여러 모델에서 프롬프트를 테스트하는 방법, 비교에 쓸 수 있는 도구, 통과하는 가장 저렴한 모델을 고르는 방법을 설명합니다.
+- 여러 AI 모델에서 프롬프트를 가장 효율적으로 테스트하는 방법은 프롬프트 하나와 테스트 케이스 10~20개를 고정하고, 모든 모델에서 그대로 실행한 뒤 자동 합격/불합격 검사로 채점해 기준을 넘는 가장 저렴한 모델을 고르는 것입니다.
+- 일반 입력, 경계 사례, 적대적 입력을 섞은 10~20개 케이스로 시작
+- 프롬프트, 케이스, 설정은 그대로 두고 모델만 변경
+- 입력 2,000·출력 500 토큰 요청 1,000건의 정가: GPT-6.2 Sol $9, Claude Opus 5.5 $18, Gemini 3.1 Pro Preview $10
+- 모델마다 통과율, 통과 응답당 비용, 지연 시간을 기록
+- 모델별 차이: 가격, 컨텍스트 길이, 실행 비용
+- GPT, Claude, Gemini에서 같은 프롬프트를 실행하는 도구
+- 모든 모델에 같은 프롬프트와 테스트 세트를 써야 차이가 모델에서 비롯됩니다
+- 가능한 부분은 코드로 채점하고(유효한 JSON, 필수 필드, 정확한 레이블) 나머지는 직접 검토합니다
+- 비용을 줄이려면 저렴한 모델부터 테스트하고 기준에 못 미치는 곳만 상위 모델을 씁니다
+- 프롬프트를 바꾸거나 새 모델 버전이 나오면 다시 테스트합니다
+- Promptfoo, LangSmith, Braintrust 또는 직접 만든 스크립트로 테스트 세트를 실행할 수 있고, PromptQuorum은 하나의 프롬프트를 여러 모델에 보내 나란히 비교합니다
+- **모델은 지시를 따르는 방식, 출력 형식, 애매한 요청 처리 방식이 다릅니다.** 한 모델에 맞춘 프롬프트는 다른 모델에서 멀쩡해 보이지만 파서를 깨뜨리거나 제약을 빠뜨릴 수 있습니다. 평가 항목은 [프롬프트 품질 평가 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality)을 참고하세요.
+- 이 차이는 학습 데이터와 정렬 방식에서 생기며 버전마다 달라집니다. 공개 벤치마크는 내 프롬프트에서의 동작을 알려 주지 않으므로 직접 측정해야 합니다.
+- **멀티 모델 테스트는 같은 프롬프트와 테스트 세트를 여러 모델에서 실행하고 하나의 기준으로 출력을 비교합니다.** 절차: 대표 입력 10~20개 준비, 프롬프트 고정, 모든 모델 실행, 각 출력 채점, 통과율·비용·지연 시간 비교.
+- 멀티 모델 프롬프트 테스트는 같은 프롬프트와 케이스를 여러 모델에서 실행해 어떤 모델이 어떤 비용으로 통과하는지 확인하는 방법입니다.
+- 합격 기준 작성: 모든 출력이 통과해야 할 검사
+- 테스트 입력 10~20개 수집(예: 일반 10, 경계 6, 적대적 4)
+- 출력 형식을 명시한 모델 중립적 프롬프트 작성
+- 같은 설정으로 모든 케이스를 모든 모델에서 여러 번 실행
+- 먼저 코드로 채점(JSON, 필수 필드, 예상 레이블)하고 나머지는 직접 검토
+- 통과하는 가장 저렴한 모델을 고르고 변경할 때마다 재실행
+- 눈에 띄는 실패를 찾는 데는 10개면 충분합니다. 운영 중 실패가 생길 때마다 케이스를 추가하세요.
+- **실행 전에 합격 기준을 정하고, 저렴한 모델부터 테스트해 처음으로 기준을 넘는 모델에서 멈춥니다.** 예: JSON 100% 유효, 20개 중 18개 이상 정답, 안전 사례 실패 0건.
+- **토큰 단가가 아니라 통과 응답당 비용을 비교합니다.** 재시도를 포함한 총비용을 통과한 출력 수로 나눕니다. 재시도가 많은 저렴한 모델은 정가에서 예상한 것보다 비쌀 수 있습니다.
+- **각 케이스를 여러 번 실행합니다.** 출력은 매번 달라서 한 번의 통과는 근거가 약합니다. 가격이나 버전이 바뀌면 다시 비교하세요.
+- 모델별 차이: 가격, 컨텍스트 길이, 실행 비용
+- 각 제공업체 공식 페이지의 정가입니다(표준 요금제, 2026년 12월 11일 확인). 마지막 열은 입력 2,000·출력 500 토큰 요청 1,000건을 자체 계산한 값이며 캐시나 배치 할인은 제외했습니다.
+- Gemini 3.1 Pro Preview (≤200K)
+- 가격과 컨텍스트 길이는 공개되어 있지만, 내 작업에서의 JSON 안정성, 거절률, 지연 시간은 직접 테스트해야 알 수 있습니다.
+- GPT, Claude, Gemini에서 같은 프롬프트를 실행하는 도구
+- **작업 방식에 맞게 고르세요: 명령줄 도구, 호스팅 평가 플랫폼, API 게이트웨이, 데스크톱 앱.** 설명은 각 업체의 공식 페이지를 따릅니다.
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/)
+- [LangSmith](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- 데이터셋에 프롬프트를 실행하는 Playground
+- [Braintrust](https://www.braintrust.dev/articles/testing-models-with-prompts-guide)
+- [OpenRouter](https://openrouter.ai/docs/quickstart)
+- OpenAI는 2026년 3월 9일 Promptfoo 인수에 합의했다고 발표했고, Promptfoo는 오픈소스를 유지한다고 밝혔습니다. OpenAI의 호스팅 Evals 플랫폼은 2026년 11월 30일 종료될 예정이었습니다.
+- **3. 특정 모델용 표현을 피하세요.** "GPT-4 AI로서"나 "너는 Claude야" 같은 표현은 프롬프트를 한 모델에 묶고 다른 모델을 혼란스럽게 할 수 있습니다. 모델이 아니라 작업을 설명하세요.
+- "GPT-4 AI로서"나 "너는 Claude야" 같은 표현은 피하세요. 다른 모델로 옮기기 어려워집니다.
+- **저렴한 모델이 일반 사례는 통과하고 어려운 사례에서 실패하면 트래픽을 나누세요.** 일상적인 요청은 저렴한 모델, 어렵거나 위험한 요청은 상위 모델로 보냅니다. 이를 계층 라우팅이라고 합니다.
+- 라우팅 규칙과 장애 시 대체 모델도 테스트하세요. 자동화는 [CI/CD 품질 검사 구축](/ko/prompt-engineering/build-quality-checks)을 참고하세요.
+- 테스트 세트를 한 번도 실행하지 않은 대체 모델은 검증되지 않은 운영 경로입니다.
+- **자사 제품인 PromptQuorum은 하나의 프롬프트를 여러 AI 모델에 보내고 답변을 나란히 보여 줍니다.** 자신의 API 키나 로컬 모델로 사용할 수 있고, Quorum 분석이 일치와 모순을 표시합니다. macOS, Windows, Linux용 무료 데스크톱 베타입니다([다운로드](/ko/download)).
+- 모델별 답변을 살펴볼 때 사용하세요. 합격/불합격 판정이 있는 반복 가능한 회귀 테스트에는 Promptfoo 같은 도구나 직접 만든 스크립트를 쓰세요. 클라우드 업체에 보낸 프롬프트는 해당 업체가 처리합니다.
+- 일반 입력은 여러 모델에서 통과하는 경우가 많습니다. 차이는 경계 사례, 적대적 입력, 제약 위반에서 주로 드러납니다.
+- **여러 업체에서 테스트하면 같은 데이터가 여러 회사로 전송됩니다.** 가능하면 합성 데이터나 익명화한 데이터를 사용하세요.
+- **한국(개인정보 보호법):** 개인정보의 국외 이전에는 별도 요건이 있습니다. 실제 데이터를 쓰기 전에 적용 요건과 각 업체의 처리 위치, 보관 기간을 확인하세요.
+- **EU(GDPR):** 업체가 귀하를 대신해 개인정보를 처리하면 제28조에 따라 데이터 처리 계약이 필요합니다.
+- 여러 AI 모델에서 프롬프트를 가장 효율적으로 테스트하는 방법은?
+- 프롬프트 하나와 케이스 10~20개를 고정해 모든 모델에서 그대로 실행하고 자동 검사로 채점합니다. 코드로 판단할 수 없는 부분만 직접 검토합니다.
+- GPT, Claude, Gemini에서 같은 프롬프트를 실행할 수 있는 도구는?
+- Promptfoo(오픈소스 CLI), LangSmith Playground, Braintrust, OpenRouter 같은 게이트웨이를 쓰는 스크립트, 데스크톱에서 비교하는 PromptQuorum 등이 있습니다. 기능과 가격은 각 사이트에서 확인하세요.
+- 통과하는 가장 저렴한 모델은 어떻게 고르나요?
+- 합격 기준을 먼저 정하고 가장 저렴한 모델부터 실행해 처음 기준을 넘는 모델을 고릅니다. 재시도를 포함한 통과 응답당 비용을 비교하세요.
+- 모델마다 지시 준수, 출력 형식, 거절 동작이 다릅니다. 오류 메시지 없이 실패할 수도 있습니다.
+- 모든 모델에서 작동하는 프롬프트는 어떻게 쓰나요?
+- 출력 형식을 명시하고, 시스템 지시와 사용자 입력을 분리하고, 모델 이름을 쓰지 않고, 경계 사례 예시를 넣고, 출력을 코드로 검증합니다.
+- JSON을 반환해야 하는 프롬프트는 어떻게 테스트하나요?
+- 모든 출력을 파싱해 스키마로 검증하고 위반은 실패로 처리합니다. OpenAI, Anthropic, Google은 구조화 출력 기능을 제공하지만 거절과 잘린 응답은 따로 처리하고 값도 확인해야 합니다.
+- 2026년 12월 11일 확인한 정가 기준으로 입력 2,000·출력 500 토큰 요청 1,000건은 GPT-6.2 Sol 또는 Claude Sonnet 5.5에서 약 $9, Gemini 3.1 Pro Preview에서 $10, Claude Opus 5.5에서 $18입니다. 20개 케이스 테스트는 그 일부에 불과합니다.
+- 테스트 케이스는 직접 쓸까요, 모델로 생성할까요?
+- 둘 다 하세요. 처음에는 실제 입력으로 직접 쓰고, 모델에게 변형을 만들게 한 뒤 하나씩 확인합니다. 초안에는 빠르고 저렴한 모델이면 대개 충분합니다.
+- 모델을 바꾸려 합니다. 트래픽 전환 전에 어떻게 테스트하나요?
+- 기존 테스트 세트를 이전 모델과 새 모델에서 실행해 실패를 하나씩 비교하고, 프롬프트를 조정한 뒤, 먼저 일부 트래픽만 전환하고 이전 모델을 대체용으로 유지합니다.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Meta: Llama 3.3 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)
+- [Anthropic: define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [OpenAI: Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Promptfoo: assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/)
+- [Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
+- [LangSmith prompt engineering quickstart](https://docs.langchain.com/langsmith/prompt-engineering-quickstart)
+- [OpenRouter quickstart](https://openrouter.ai/docs/quickstart)

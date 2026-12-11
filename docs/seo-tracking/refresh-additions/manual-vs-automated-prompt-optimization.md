@@ -1,0 +1,848 @@
+
+## 2026-12-11 (vs HEAD)
+- **Prompt optimization can be manual (you rewrite the prompt) or automated (a framework rewrites it for you).** Manual optimization gives you control but scales only to ~50 production prompts. Automated optimization (DSPy, TextGrad) scales to 100+ prompts but requires labeled training data and metric
+- Cost rule of thumb: from about 50 prompts, automation is worth considering. This is an estimate, not a measured break-even.
+- **Three main tools support automated or semi-automated optimization:** OpenAI [announced in March 2026](https://openai.com/index/openai-to-acquire-promptfoo/) that it is acquiring Promptfoo and said the project stays open source.
+- Open source; last GitHub release Dec 2024
+- Open source (MIT); part of OpenAI
+- **The cost figures below are illustrative assumptions, not measurements.** On these numbers, automation overtakes manual work after only a few prompts. In practice, labeled data and a reliable metric decide when it pays off, which is why this page uses about 50 prompts as a rule of thumb.
+- Worked example at 60 prompts: automated = $2,000 + (60 × $200) = $14,000. Manual = 60 × $3,000 = $180,000, about 13× more on these assumptions.
+- Few prompts and no labeled data yet: manual work is the simpler route, because you can start the same day.
+- Your break-even depends mostly on labeling effort and API spend. Put your own numbers into the calculation before deciding.
+- Expecting automation to fix a badly defined task — DSPy optimizers can rewrite instructions and add few-shot examples, but you still define the task (signature) and the program structure, such as whether to use chain-of-thought.
+- Setting up automation too early — Setup, labeling and metric work can take longer than hand-editing a handful of prompts. Below about 30 prompts, manual iteration is usually the quicker route.
+- What is the difference between manual and automated prompt optimization?
+- In manual optimization, you read the failed outputs and rewrite the prompt yourself. In automated optimization, a program generates prompt variants, scores them against examples with a metric and keeps the best one. Manual work needs no dataset; automation needs examples and a metric.
+- DSPy connects to many model providers, including OpenAI, Anthropic, Google and local models served with Ollama. It also has an image input type (dspy.Image) for vision-capable models. Check the DSPy documentation for current support.
+- It depends on the optimizer, the model and the number of examples. The [DSPy documentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) says simple optimizers such as BootstrapFewShot cost almost nothing, while GEPA and MIPROv2 can spend hundreds of dollars in model calls on a sing
+- Yes. DSPy can save the optimized instructions and few-shot examples to a JSON file, which you load back into the same DSPy program in production. If you copy the instructions into another system by hand, test again, because DSPy adds its own formatting to the prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy documentation: choosing an optimizer: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **Prompt-Optimierung kann manuell erfolgen (Sie schreiben den Prompt um) oder automatisiert (ein Framework schreibt ihn für Sie um).** Manuelle Optimierung gibt Ihnen Kontrolle, skaliert aber nur bis ~50 Produktions-Prompts. Automatisierte Optimierung (DSPy, TextGrad) skaliert auf 100+ Prompts, erfo
+- Faustregel zu den Kosten: Ab etwa 50 Prompts lohnt es sich, Automatisierung zu prüfen. Das ist eine Schätzung, kein gemessener Breakeven.
+- **Drei Hauptwerkzeuge unterstützen automatisierte oder semi-automatisierte Optimierung:** OpenAI hat [im März 2026 angekündigt](https://openai.com/index/openai-to-acquire-promptfoo/), Promptfoo zu übernehmen, und erklärt, dass das Projekt Open Source bleibt.
+- Open Source; letztes GitHub-Release Dez. 2024
+- Open Source (MIT); Teil von OpenAI
+- **Die folgenden Kosten sind beispielhafte Annahmen, keine Messwerte.** Rechnerisch überholt die Automatisierung die manuelle Arbeit schon nach wenigen Prompts. In der Praxis entscheiden gelabelte Daten und eine verlässliche Metrik, wann sie sich lohnt. Deshalb nutzt diese Seite etwa 50 Prompts als F
+- Rechenbeispiel mit 60 Prompts: automatisiert = 2.000 EUR + (60 × 200 EUR) = 14.000 EUR. Manuell = 60 × 3.000 EUR = 180.000 EUR, unter diesen Annahmen rund 13-mal so viel.
+- Wenige Prompts und noch keine gelabelten Daten: Manuelle Arbeit ist der einfachere Weg, weil Sie noch am selben Tag beginnen können.
+- Ihr Breakeven hängt vor allem vom Labeling-Aufwand und den API-Ausgaben ab. Rechnen Sie mit Ihren eigenen Zahlen, bevor Sie entscheiden.
+- Erwarten, dass Automatisierung eine schlecht definierte Aufgabe repariert — DSPy-Optimierer können Anweisungen umschreiben und Few-Shot-Beispiele ergänzen, aber Aufgabe (Signature) und Programmstruktur, etwa den Einsatz von Chain-of-Thought, legen Sie selbst fest.
+- Zu früh automatisieren — Setup, Labeling und Metrik-Arbeit können länger dauern, als eine Handvoll Prompts manuell zu überarbeiten. Unter etwa 30 Prompts ist manuelle Iteration meist der schnellere Weg.
+- Was ist der Unterschied zwischen manueller und automatisierter Prompt-Optimierung?
+- Bei der manuellen Optimierung lesen Sie die fehlerhaften Ausgaben und schreiben den Prompt selbst um. Bei der automatisierten Optimierung erzeugt ein Programm Prompt-Varianten, bewertet sie anhand von Beispielen mit einer Metrik und behält die beste. Manuell geht ohne Datensatz; die Automatisierung 
+- DSPy lässt sich mit vielen Modellanbietern verbinden, darunter OpenAI, Anthropic, Google und lokale Modelle über Ollama. Für bildfähige Modelle gibt es zudem einen Bild-Eingabetyp (dspy.Image). Den aktuellen Stand finden Sie in der DSPy-Dokumentation.
+- Das hängt vom Optimierer, vom Modell und von der Zahl der Beispiele ab. Laut [DSPy-Dokumentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) kosten einfache Optimierer wie BootstrapFewShot fast nichts, während GEPA und MIPROv2 in einem einzigen Lauf Hunderte Dollar an Modellaufruf
+- Ja. DSPy kann die optimierten Anweisungen und Few-Shot-Beispiele in einer JSON-Datei speichern, die Sie in der Produktion wieder in dasselbe DSPy-Programm laden. Wenn Sie die Anweisungen von Hand in ein anderes System kopieren, testen Sie erneut, denn DSPy ergänzt den Prompt um eigene Formatierung.
+- Ja, sobald Ihre Beispiele personenbezogene Daten enthalten. Verarbeitet ein externer API-Anbieter diese Daten in Ihrem Auftrag, ist in der Regel ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig. Dokumentieren Sie, wo die Daten liegen, wer darauf zugreift und wie lange sie gespeichert werden
+- Ja, wenn genügend gelabelte Beispiele und eine klare Metrik vorliegen. Sinnvoll ist ein hybrider Einstieg: Kern-Prompts manuell, DSPy sobald etwa 50 Beispiele vorhanden sind. Welche Sicherheits- oder Branchenanforderungen gelten, hängt vom Einsatz ab und sollte vorab geprüft werden.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI: „OpenAI to acquire Promptfoo“: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy-Dokumentation: Wahl des Optimierers: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **La optimización de prompts puede ser manual (tú reescribes el prompt) o automatizada (un framework lo reescribe por ti).** La optimización manual te da control pero escala solo hasta ~50 prompts en producción. La optimización automatizada (DSPy, TextGrad) escala a 100+ prompts pero requiere datos 
+- Regla orientativa de coste: a partir de unos 50 prompts conviene plantearse la automatización. Es una estimación, no un punto de equilibrio medido.
+- **Tres herramientas principales soportan la optimización automatizada o semi-automatizada:** OpenAI [anunció en marzo de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que va a adquirir Promptfoo y señaló que el proyecto seguirá siendo open source.
+- Open source; última versión en GitHub: dic. 2024
+- Open source (MIT); parte de OpenAI
+- **Los costes siguientes son supuestos ilustrativos, no mediciones.** Con estas cifras, la automatización supera al trabajo manual tras muy pocos prompts. En la práctica, los datos etiquetados y una métrica fiable deciden cuándo compensa; por eso esta página usa unos 50 prompts como regla orientativa
+- Ejemplo con 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, unas 13 veces más con estos supuestos.
+- Pocos prompts y sin datos etiquetados todavía: el trabajo manual es la vía más sencilla, porque puedes empezar el mismo día.
+- Tu punto de equilibrio depende sobre todo del esfuerzo de etiquetado y del gasto en API. Haz el cálculo con tus propias cifras antes de decidir.
+- Esperar que la automatización arregle una tarea mal definida — los optimizadores de DSPy pueden reescribir instrucciones y añadir ejemplos few-shot, pero tú sigues definiendo la tarea (firma) y la estructura del programa, por ejemplo si usar chain-of-thought.
+- Automatizar demasiado pronto — configurar, etiquetar y definir métricas puede llevar más tiempo que editar a mano unos pocos prompts. Por debajo de unos 30 prompts, la iteración manual suele ser más rápida.
+- ¿Cuál es la diferencia entre la optimización manual y la automatizada de prompts?
+- En la optimización manual lees las respuestas fallidas y reescribes tú el prompt. En la automatizada, un programa genera variantes, las puntúa con una métrica sobre ejemplos y conserva la mejor. La manual no necesita datos; la automatizada necesita ejemplos y una métrica.
+- DSPy se conecta con muchos proveedores de modelos, entre ellos OpenAI, Anthropic, Google y modelos locales servidos con Ollama. También tiene un tipo de entrada de imagen (dspy.Image) para modelos con visión. Consulta la documentación de DSPy para ver el soporte actual.
+- Depende del optimizador, del modelo y del número de ejemplos. La [documentación de DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indica que los optimizadores sencillos como BootstrapFewShot cuestan casi nada, mientras que GEPA y MIPROv2 pueden gastar cientos de dólares en llama
+- Sí. DSPy puede guardar las instrucciones optimizadas y los ejemplos few-shot en un archivo JSON, que vuelves a cargar en el mismo programa DSPy en producción. Si copias las instrucciones a mano en otro sistema, vuelve a probarlas, porque DSPy añade su propio formato al prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentación de DSPy: elección del optimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **A otimização de prompts pode ser manual (você reescreve o prompt) ou automatizada (um framework reescreve por você).** A otimização manual oferece controle, mas escala somente até ~50 prompts em produção. A otimização automatizada (DSPy, TextGrad) escala para 100+ prompts, mas requer dados de trei
+- Regra prática de custo: a partir de uns 50 prompts, vale a pena considerar a automação. É uma estimativa, não um ponto de equilíbrio medido.
+- **Três ferramentas principais suportam a otimização automatizada ou semi-automatizada:** A OpenAI [anunciou em março de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que vai adquirir o Promptfoo e afirmou que o projeto continua open source.
+- Código aberto; última versão no GitHub: dez. 2024
+- Código aberto (MIT); parte da OpenAI
+- **Os custos abaixo são premissas ilustrativas, não medições.** Com esses números, a automação supera o trabalho manual depois de poucos prompts. Na prática, dados rotulados e uma métrica confiável definem quando ela compensa; por isso esta página usa uns 50 prompts como regra prática.
+- Exemplo com 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, cerca de 13 vezes mais com essas premissas.
+- Poucos prompts e ainda sem dados rotulados: o trabalho manual é o caminho mais simples, porque você pode começar no mesmo dia.
+- Seu ponto de equilíbrio depende principalmente do esforço de rotulagem e do gasto com API. Faça a conta com seus próprios números antes de decidir.
+- Esperar que a automação conserte uma tarefa mal definida — os otimizadores do DSPy podem reescrever instruções e adicionar exemplos few-shot, mas você ainda define a tarefa (assinatura) e a estrutura do programa, como usar ou não chain-of-thought.
+- Automatizar cedo demais — configuração, rotulagem e métricas podem levar mais tempo do que editar à mão alguns prompts. Abaixo de uns 30 prompts, a iteração manual costuma ser mais rápida.
+- Qual é a diferença entre otimização manual e automatizada de prompts?
+- Na otimização manual, você lê as saídas com falha e reescreve o prompt. Na automatizada, um programa gera variantes, avalia cada uma com uma métrica sobre exemplos e mantém a melhor. A manual não precisa de dados; a automatizada precisa de exemplos e de uma métrica.
+- O DSPy se conecta a vários provedores de modelos, incluindo OpenAI, Anthropic, Google e modelos locais servidos com Ollama. Também tem um tipo de entrada de imagem (dspy.Image) para modelos com visão. Consulte a documentação do DSPy para ver o suporte atual.
+- Depende do otimizador, do modelo e do número de exemplos. A [documentação do DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) diz que otimizadores simples, como o BootstrapFewShot, custam quase nada, enquanto GEPA e MIPROv2 podem gastar centenas de dólares em chamadas ao modelo em
+- Sim. O DSPy pode salvar as instruções otimizadas e os exemplos few-shot em um arquivo JSON, que você carrega no mesmo programa DSPy em produção. Se copiar as instruções à mão para outro sistema, teste novamente, porque o DSPy adiciona a própria formatação ao prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentação do DSPy: escolha do otimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **L\'optimisation de prompts peut être manuelle (vous réécrivez le prompt) ou automatisée (un framework le réécrit pour vous).** L\'optimisation manuelle vous donne du contrôle mais ne s\'étend qu\'à ~50 prompts de production. L\'optimisation automatisée (DSPy, TextGrad) s\'étend à 100+ prompts mais
+- Repère de coût : à partir d\'environ 50 prompts, l\'automatisation mérite d\'être envisagée. C\'est une estimation, pas un seuil de rentabilité mesuré.
+- **Trois outils principaux supportent l\'optimisation automatisée ou semi-automatisée :** OpenAI a [annoncé en mars 2026](https://openai.com/index/openai-to-acquire-promptfoo/) l\'acquisition de Promptfoo et indiqué que le projet reste open source.
+- Open source ; dernière version GitHub : déc. 2024
+- Open source (MIT) ; fait partie d\'OpenAI
+- **Les coûts ci-dessous sont des hypothèses illustratives, pas des mesures.** Avec ces chiffres, l\'automatisation dépasse le travail manuel après quelques prompts seulement. En pratique, les données étiquetées et une métrique fiable décident du moment où elle devient rentable ; cette page retient do
+- Exemple avec 60 prompts : automatisé = 2 000 EUR + (60 × 200 EUR) = 14 000 EUR. Manuel = 60 × 3 000 EUR = 180 000 EUR, soit environ 13 fois plus avec ces hypothèses.
+- Peu de prompts et pas encore de données étiquetées : le travail manuel est la voie la plus simple, car vous pouvez commencer le jour même.
+- Votre seuil de rentabilité dépend surtout de l\'effort d\'étiquetage et des dépenses d\'API. Faites le calcul avec vos propres chiffres avant de décider.
+- Attendre de l\'automatisation qu\'elle répare une tâche mal définie — les optimiseurs DSPy peuvent réécrire les instructions et ajouter des exemples few-shot, mais vous définissez toujours la tâche (signature) et la structure du programme, par exemple l\'usage du chain-of-thought.
+- Automatiser trop tôt — la mise en place, l\'étiquetage et la métrique peuvent prendre plus de temps que retoucher à la main quelques prompts. Sous environ 30 prompts, l\'itération manuelle est généralement plus rapide.
+- Quelle est la différence entre optimisation manuelle et automatisée des prompts ?
+- En optimisation manuelle, vous lisez les réponses ratées et réécrivez vous-même le prompt. En optimisation automatisée, un programme génère des variantes, les note sur des exemples avec une métrique et garde la meilleure. Le manuel ne demande aucun jeu de données ; l\'automatisation exige des exempl
+- DSPy se connecte à de nombreux fournisseurs, dont OpenAI, Anthropic, Google et des modèles locaux servis par Ollama. Il propose aussi un type d\'entrée image (dspy.Image) pour les modèles dotés de vision. Consultez la documentation DSPy pour la prise en charge actuelle.
+- Cela dépend de l\'optimiseur, du modèle et du nombre d\'exemples. La [documentation DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indique que les optimiseurs simples comme BootstrapFewShot ne coûtent presque rien, alors que GEPA et MIPROv2 peuvent dépenser des centaines de doll
+- Oui. DSPy peut enregistrer les instructions optimisées et les exemples few-shot dans un fichier JSON, que vous rechargez dans le même programme DSPy en production. Si vous copiez les instructions à la main dans un autre système, testez à nouveau, car DSPy ajoute sa propre mise en forme au prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI : « OpenAI to acquire Promptfoo »: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentation DSPy : choisir un optimiseur: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **プロンプト最適化はマニュアル（自分で書き直す）か自動（フレームワークが書き直す）です。** マニュアルは完全な制御が得られますが、~50個の本番プロンプトまでしかスケールしません。自動最適化（DSPy、TextGrad）は100個以上にスケールしますが、ラベル付きトレーニングデータとメトリクス定義が必要です。このガイドでは、どちらをいつ使うか、どう組み合わせるかを説明します。
+- コストの目安：プロンプトが50件前後になったら自動化を検討する価値があります。これは推定であり、実測した損益分岐点ではありません。
+- **自動または半自動最適化をサポート3つの主ツール：**OpenAIは[2026年3月に](https://openai.com/index/openai-to-acquire-promptfoo/)Promptfooの買収を発表し、プロジェクトはオープンソースのままにすると述べています。
+- オープンソース。GitHub最新リリースは2024年12月
+- **以下の費用は説明用の仮定で、実測値ではありません。** この数字では、数件のプロンプトで自動化のほうが安くなります。実際には、ラベル付きデータと信頼できる評価指標がそろうかで採算が決まります。そのため本ページでは約50件を目安にしています。
+- 60件の計算例：自動化 = $2,000 + (60 × $200) = $14,000。マニュアル = 60 × $3,000 = $180,000で、この仮定では約13倍です。
+- プロンプトが少なく、ラベル付きデータもまだない場合：その日から始められるマニュアル作業のほうが簡単です。
+- 損益分岐点は主にラベル付けの手間とAPI費用で決まります。判断する前に自社の数字で計算してください。
+- 定義があいまいなタスクを自動化で直せると期待する — DSPyのオプティマイザは指示文の書き換えやfew-shot例の追加ができますが、タスク（シグネチャ）やchain-of-thoughtを使うかといったプログラム構造は自分で定義します。
+- 早すぎる自動化 — セットアップ、ラベル付け、評価指標の作成は、数件のプロンプトを手で直すより時間がかかることがあります。30件未満なら、マニュアルの反復のほうが通常は早く済みます。
+- マニュアルと自動のプロンプト最適化の違いは何ですか？
+- マニュアル最適化では、失敗した出力を読んで自分でプロンプトを書き直します。自動最適化では、プログラムが複数の案を生成し、例と評価指標で採点して最良のものを残します。マニュアルはデータ不要ですが、自動化には例と評価指標が必要です。
+- DSPyはOpenAI、Anthropic、Google、Ollamaで動かすローカルモデルなど、多くのモデル提供元に接続できます。画像対応モデル向けの画像入力型（dspy.Image）もあります。最新の対応状況はDSPyのドキュメントで確認してください。
+- オプティマイザ、モデル、例の数によって異なります。[DSPyのドキュメント](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)によると、BootstrapFewShotのような単純なオプティマイザはほとんど費用がかからない一方、GEPAやMIPROv2は1回の実行でモデル呼び出しに数百ドルを使うことがあります。開始前に予算を決めてください。
+- はい。DSPyは最適化した指示とfew-shot例をJSONファイルに保存でき、本番で同じDSPyプログラムに読み込めます。指示を手作業で別のシステムにコピーする場合は、DSPyがプロンプトに独自の書式を加えるため、再テストしてください。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI「OpenAI to acquire Promptfoo」: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPyドキュメント：オプティマイザの選び方: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **提示词优化可以是手动（自己重写提示词）或自动（框架为你重写）。** 手动优化让你拥有完全控制，但只能扩展到约50个生产提示词。自动优化（DSPy、TextGrad）能扩展到100个以上，但需要标记的训练数据和指标定义。本指南展示何时使用每种方法，以及它们如何协作。
+- 成本经验法则：提示词达到约50个时，值得考虑自动化。这是估计值，并非实测的盈亏平衡点。
+- **三个主要工具支持自动或半自动优化：**OpenAI于[2026年3月宣布](https://openai.com/index/openai-to-acquire-promptfoo/)收购Promptfoo，并表示该项目将继续开源。
+- **以下成本为示例假设，并非实测数据。** 按这些数字计算，只需几个提示词，自动化就比手动便宜。实际上，能否划算取决于是否有标注数据和可靠的指标，因此本页以约50个提示词作为经验法则。
+- 以60个提示词为例：自动化 = $2,000 + (60 × $200) = $14,000。手动 = 60 × $3,000 = $180,000，按此假设约为13倍。
+- 提示词很少且还没有标注数据：手动方式更简单，当天就能开始。
+- 盈亏平衡点主要取决于标注工作量和API开销。决定之前，请用自己的数字算一遍。
+- 指望自动化修好定义不清的任务——DSPy优化器可以改写指令并添加few-shot示例，但任务（签名）和程序结构（例如是否使用思维链）仍需你来定义。
+- 过早自动化——搭建、标注和制定指标花的时间，可能超过手动修改几个提示词。少于约30个提示词时，手动迭代通常更快。
+- 手动优化是你查看失败的输出，然后自己改写提示词。自动优化是由程序生成多个提示词版本，用示例和指标打分，保留最好的一个。手动不需要数据集；自动化需要示例和指标。
+- DSPy可连接多家模型提供商，包括OpenAI、Anthropic、Google，以及通过Ollama运行的本地模型。它还提供图像输入类型（dspy.Image），用于支持视觉的模型。当前支持情况请查阅DSPy文档。
+- 取决于优化器、模型和示例数量。[DSPy文档](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)称，BootstrapFewShot这类简单优化器几乎不花钱，而GEPA和MIPROv2单次运行的模型调用费用可达数百美元。开始前请先设定预算。
+- 能。DSPy可以把优化后的指令和few-shot示例保存为JSON文件，在生产环境中加载回同一个DSPy程序。如果手动把指令复制到其他系统，请重新测试，因为DSPy会在提示词中加入自己的格式。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI：《OpenAI to acquire Promptfoo》: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy文档：如何选择优化器: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **يمكن تحسين الـ prompts يدويًا (تُعيد أنت كتابة الـ prompt) أو تلقائيًا (يُعيد framework كتابته نيابةً عنك).** التحسين اليدوي يمنحك تحكمًا كاملًا لكنه لا يتوسع إلا حتى ~50 prompt في الإنتاج. التحسين الآلي (DSPy وTextGrad) يتوسع لـ 100+ prompt لكنه يستلزم بيانات تدريب مُصنَّفة وتعريفات مقاييس واضحة.
+- قاعدة تقريبية للتكلفة: ابتداءً من نحو 50 prompt يستحق الأمر التفكير في الأتمتة. هذا تقدير وليس نقطة تعادل مقيسة.
+- **ثلاثة أدوات رئيسية تدعم التحسين الآلي أو شبه الآلي:** [أعلنت OpenAI في مارس 2026](https://openai.com/index/openai-to-acquire-promptfoo/) أنها ستستحوذ على Promptfoo، وذكرت أن المشروع سيبقى مفتوح المصدر.
+- مفتوحة المصدر؛ آخر إصدار على GitHub: ديسمبر 2024
+- مفتوحة المصدر (MIT)؛ جزء من OpenAI
+- **التكاليف التالية افتراضات توضيحية وليست قياسات.** وفق هذه الأرقام تتفوق الأتمتة على العمل اليدوي بعد عدد قليل من الـ prompts. عمليًا، تحدد البيانات المُصنَّفة والمقياس الموثوق متى تصبح مجدية، ولذلك تعتمد هذه الصفحة نحو 50 prompt قاعدةً تقريبية.
+- مثال على 60 prompt: الآلي = 2,000 + (60 × 200) = 14,000 دولار. اليدوي = 60 × 3,000 = 180,000 دولار، أي نحو 13 ضعفًا وفق هذه الافتراضات.
+- عدد قليل من الـ prompts ولا بيانات مُصنَّفة بعد: العمل اليدوي هو الطريق الأبسط، لأنك تستطيع البدء في اليوم نفسه.
+- تعتمد نقطة التعادل لديك أساسًا على جهد التصنيف وتكلفة API. احسبها بأرقامك قبل أن تقرر.
+- توقع أن تصلح الأتمتة مهمة سيئة التعريف — تستطيع أدوات التحسين في DSPy إعادة كتابة التعليمات وإضافة أمثلة few-shot، لكنك أنت من يحدد المهمة (التوقيع) وبنية البرنامج، مثل استخدام chain-of-thought.
+- الأتمتة قبل أوانها — قد يستغرق الإعداد والتصنيف وبناء المقياس وقتًا أطول من تعديل بضعة prompts يدويًا. دون نحو 30 prompt يكون التكرار اليدوي أسرع عادةً.
+- ما الفرق بين التحسين اليدوي والآلي للـ prompts؟
+- في التحسين اليدوي تقرأ المخرجات الفاشلة وتعيد كتابة الـ prompt بنفسك. في التحسين الآلي يولّد برنامج صيغًا متعددة ويقيّمها على أمثلة باستخدام مقياس ويحتفظ بأفضلها. اليدوي لا يحتاج إلى بيانات، أما الآلي فيحتاج إلى أمثلة ومقياس.
+- يتصل DSPy بمزودي نماذج كثيرين، منهم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. ويوفر أيضًا نوع إدخال للصور (dspy.Image) للنماذج التي تدعم الرؤية. راجع توثيق DSPy لمعرفة الدعم الحالي.
+- يتوقف ذلك على أداة التحسين والنموذج وعدد الأمثلة. يذكر [توثيق DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) أن الأدوات البسيطة مثل BootstrapFewShot لا تكلّف شيئًا يُذكر، بينما قد تنفق GEPA وMIPROv2 مئات الدولارات على استدعاءات النموذج في تشغيل واحد. حدّد ميزانية قبل البدء.
+- نعم. يستطيع DSPy حفظ التعليمات المُحسَّنة وأمثلة few-shot في ملف JSON تعيد تحميله في برنامج DSPy نفسه في الإنتاج. وإذا نسخت التعليمات يدويًا إلى نظام آخر فأعد الاختبار، لأن DSPy يضيف تنسيقه الخاص إلى الـ prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- توثيق DSPy: اختيار أداة التحسين: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **프롬프트 최적화는 수동(직접 프롬프트를 재작성)이나 자동(프레임워크가 재작성)으로 수행할 수 있습니다.** 수동 최적화는 완전한 제어권을 제공하지만 프로덕션 프롬프트 ~50개까지만 확장됩니다. 자동 최적화(DSPy, TextGrad)는 100개 이상으로 확장되지만 레이블이 지정된 학습 데이터와 메트릭 정의가 필요합니다. 이 가이드는 각 방법을 언제 사용할지, 그리고 어떻게 함께 활용할지 설명합니다.
+- 비용에 대한 경험칙: 프롬프트가 약 50개가 되면 자동화를 검토할 만합니다. 이는 추정치이며 측정한 손익분기점이 아닙니다.
+- **자동 또는 반자동 최적화를 지원하는 세 가지 주요 도구:** OpenAI는 [2026년 3월](https://openai.com/index/openai-to-acquire-promptfoo/) Promptfoo 인수를 발표했으며, 프로젝트는 오픈소스로 유지된다고 밝혔습니다.
+- 오픈소스, GitHub 최신 릴리스 2024년 12월
+- **아래 비용은 설명을 위한 가정이며 측정값이 아닙니다.** 이 수치로 계산하면 프롬프트 몇 개만으로도 자동화가 수동 작업보다 저렴해집니다. 실제로는 레이블 데이터와 신뢰할 수 있는 메트릭이 있는지가 손익을 좌우하므로, 이 페이지는 약 50개를 경험칙으로 사용합니다.
+- 60개 프롬프트 계산 예: 자동화 = $2,000 + (60 × $200) = $14,000. 수동 = 60 × $3,000 = $180,000으로, 이 가정에서는 약 13배입니다.
+- 프롬프트가 적고 레이블 데이터가 아직 없다면, 당일 바로 시작할 수 있는 수동 작업이 더 간단합니다.
+- 손익분기점은 주로 레이블링 작업량과 API 비용에 달려 있습니다. 결정하기 전에 자체 수치로 계산하십시오.
+- 정의가 부실한 태스크를 자동화가 고쳐 줄 것이라는 기대 — DSPy 옵티마이저는 지시문을 다시 쓰고 few-shot 예시를 추가할 수 있지만, 태스크(시그니처)와 chain-of-thought 사용 여부 같은 프로그램 구조는 직접 정의해야 합니다.
+- 너무 이른 자동화 — 설정, 레이블링, 메트릭 작업은 프롬프트 몇 개를 손으로 고치는 것보다 오래 걸릴 수 있습니다. 약 30개 미만이면 대개 수동 반복이 더 빠릅니다.
+- 수동 프롬프트 최적화와 자동 최적화의 차이는 무엇입니까?
+- 수동 최적화에서는 실패한 출력을 읽고 직접 프롬프트를 다시 씁니다. 자동 최적화에서는 프로그램이 여러 변형을 생성하고 예시와 메트릭으로 점수를 매겨 가장 좋은 것을 남깁니다. 수동은 데이터가 필요 없지만 자동화에는 예시와 메트릭이 필요합니다.
+- DSPy는 OpenAI, Anthropic, Google, Ollama로 실행하는 로컬 모델 등 여러 모델 제공업체에 연결됩니다. 비전 지원 모델을 위한 이미지 입력 타입(dspy.Image)도 있습니다. 최신 지원 범위는 DSPy 문서에서 확인하십시오.
+- 옵티마이저, 모델, 예시 수에 따라 다릅니다. [DSPy 문서](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)에 따르면 BootstrapFewShot 같은 단순한 옵티마이저는 비용이 거의 들지 않지만, GEPA와 MIPROv2는 한 번의 실행에서 모델 호출에 수백 달러를 쓸 수 있습니다. 시작 전에 예산을 정하십시오.
+- 예. DSPy는 최적화된 지시문과 few-shot 예시를 JSON 파일로 저장할 수 있으며, 프로덕션에서 동일한 DSPy 프로그램에 다시 불러옵니다. 지시문을 다른 시스템에 직접 복사한다면 DSPy가 프롬프트에 자체 형식을 더하므로 다시 테스트하십시오.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy 문서: 옵티마이저 선택: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+
+## 2026-12-11 (vs HEAD)
+- **Prompt optimization can be manual (you rewrite the prompt) or automated (a framework rewrites it for you).** Manual optimization gives you control but scales only to ~50 production prompts. Automated optimization (DSPy, TextGrad) scales to 100+ prompts but requires labeled training data and metric
+- DSPy optimizers generate candidate prompts and keep the ones that score higher on your metric, without manual rewriting
+- Stanford framework that optimizes prompts against a metric. Scales to 100+ prompts. Requires metric.
+- Tools: DSPy (our suggestion for research and scale), TextGrad (advanced/research), Promptfoo (testing + manual, not full automation).
+- Cost rule of thumb: from about 50 prompts, automation is worth considering. This is an estimate, not a measured break-even.
+- **Choose based on three factors: prompt count, evaluation data, and scaling needs.** Manual optimization is rewriting a prompt based on test failures — it is direct control but does not scale beyond ~50 production prompts. Automated optimization uses frameworks (DSPy, TextGrad) to rewrite prompts al
+- **Three main tools support automated or semi-automated optimization:** OpenAI [announced in March 2026](https://openai.com/index/openai-to-acquire-promptfoo/) that it is acquiring Promptfoo and said the project stays open source.
+- Open source; last GitHub release Dec 2024
+- Open source (MIT); part of OpenAI
+- **The cost figures below are illustrative assumptions, not measurements.** On these numbers, automation overtakes manual work after only a few prompts. In practice, labeled data and a reliable metric decide when it pays off, which is why this page uses about 50 prompts as a rule of thumb.
+- Worked example at 60 prompts: automated = $2,000 + (60 × $200) = $14,000. Manual = 60 × $3,000 = $180,000, about 13× more on these assumptions.
+- Few prompts and no labeled data yet: manual work is the simpler route, because you can start the same day.
+- Your break-even depends mostly on labeling effort and API spend. Put your own numbers into the calculation before deciding.
+- Expecting automation to fix a badly defined task — DSPy optimizers can rewrite instructions and add few-shot examples, but you still define the task (signature) and the program structure, such as whether to use chain-of-thought.
+- Setting up automation too early — Setup, labeling and metric work can take longer than hand-editing a handful of prompts. Below about 30 prompts, manual iteration is usually the quicker route.
+- What is the difference between manual and automated prompt optimization?
+- In manual optimization, you read the failed outputs and rewrite the prompt yourself. In automated optimization, a program generates prompt variants, scores them against examples with a metric and keeps the best one. Manual work needs no dataset; automation needs examples and a metric.
+- DSPy connects to many model providers, including OpenAI, Anthropic, Google and local models served with Ollama. It also has an image input type (dspy.Image) for vision-capable models. Check the DSPy documentation for current support.
+- It depends on the optimizer, the model and the number of examples. The [DSPy documentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) says simple optimizers such as BootstrapFewShot cost almost nothing, while GEPA and MIPROv2 can spend hundreds of dollars in model calls on a sing
+- Yes. DSPy can save the optimized instructions and few-shot examples to a JSON file, which you load back into the same DSPy program in production. If you copy the instructions into another system by hand, test again, because DSPy adds its own formatting to the prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy documentation: choosing an optimizer: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **Prompt-Optimierung kann manuell erfolgen (Sie schreiben den Prompt um) oder automatisiert (ein Framework schreibt ihn für Sie um).** Manuelle Optimierung gibt Ihnen Kontrolle, skaliert aber nur bis ~50 Produktions-Prompts. Automatisierte Optimierung (DSPy, TextGrad) skaliert auf 100+ Prompts, erfo
+- DSPy-Optimierer erzeugen Prompt-Kandidaten und behalten die, die bei Ihrer Metrik besser abschneiden, ohne manuelles Umschreiben
+- Stanford-Framework, das Prompts anhand einer Metrik optimiert. Skaliert auf 100+ Prompts. Erfordert Metrik.
+- Tools: DSPy (unsere Empfehlung für Forschung und Skalierung), TextGrad (fortgeschritten/Forschung), Promptfoo (Testen + manuell, nicht vollständige Automatisierung).
+- Faustregel zu den Kosten: Ab etwa 50 Prompts lohnt es sich, Automatisierung zu prüfen. Das ist eine Schätzung, kein gemessener Breakeven.
+- **Drei Hauptwerkzeuge unterstützen automatisierte oder semi-automatisierte Optimierung:** OpenAI hat [im März 2026 angekündigt](https://openai.com/index/openai-to-acquire-promptfoo/), Promptfoo zu übernehmen, und erklärt, dass das Projekt Open Source bleibt.
+- Open Source; letztes GitHub-Release Dez. 2024
+- Open Source (MIT); Teil von OpenAI
+- **Die folgenden Kosten sind beispielhafte Annahmen, keine Messwerte.** Rechnerisch überholt die Automatisierung die manuelle Arbeit schon nach wenigen Prompts. In der Praxis entscheiden gelabelte Daten und eine verlässliche Metrik, wann sie sich lohnt. Deshalb nutzt diese Seite etwa 50 Prompts als F
+- Rechenbeispiel mit 60 Prompts: automatisiert = 2.000 EUR + (60 × 200 EUR) = 14.000 EUR. Manuell = 60 × 3.000 EUR = 180.000 EUR, unter diesen Annahmen rund 13-mal so viel.
+- Wenige Prompts und noch keine gelabelten Daten: Manuelle Arbeit ist der einfachere Weg, weil Sie noch am selben Tag beginnen können.
+- Ihr Breakeven hängt vor allem vom Labeling-Aufwand und den API-Ausgaben ab. Rechnen Sie mit Ihren eigenen Zahlen, bevor Sie entscheiden.
+- Erwarten, dass Automatisierung eine schlecht definierte Aufgabe repariert — DSPy-Optimierer können Anweisungen umschreiben und Few-Shot-Beispiele ergänzen, aber Aufgabe (Signature) und Programmstruktur, etwa den Einsatz von Chain-of-Thought, legen Sie selbst fest.
+- Zu früh automatisieren — Setup, Labeling und Metrik-Arbeit können länger dauern, als eine Handvoll Prompts manuell zu überarbeiten. Unter etwa 30 Prompts ist manuelle Iteration meist der schnellere Weg.
+- Was ist der Unterschied zwischen manueller und automatisierter Prompt-Optimierung?
+- Bei der manuellen Optimierung lesen Sie die fehlerhaften Ausgaben und schreiben den Prompt selbst um. Bei der automatisierten Optimierung erzeugt ein Programm Prompt-Varianten, bewertet sie anhand von Beispielen mit einer Metrik und behält die beste. Manuell geht ohne Datensatz; die Automatisierung 
+- DSPy lässt sich mit vielen Modellanbietern verbinden, darunter OpenAI, Anthropic, Google und lokale Modelle über Ollama. Für bildfähige Modelle gibt es zudem einen Bild-Eingabetyp (dspy.Image). Den aktuellen Stand finden Sie in der DSPy-Dokumentation.
+- Das hängt vom Optimierer, vom Modell und von der Zahl der Beispiele ab. Laut [DSPy-Dokumentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) kosten einfache Optimierer wie BootstrapFewShot fast nichts, während GEPA und MIPROv2 in einem einzigen Lauf Hunderte Dollar an Modellaufruf
+- Ja. DSPy kann die optimierten Anweisungen und Few-Shot-Beispiele in einer JSON-Datei speichern, die Sie in der Produktion wieder in dasselbe DSPy-Programm laden. Wenn Sie die Anweisungen von Hand in ein anderes System kopieren, testen Sie erneut, denn DSPy ergänzt den Prompt um eigene Formatierung.
+- Ja, sobald Ihre Beispiele personenbezogene Daten enthalten. Verarbeitet ein externer API-Anbieter diese Daten in Ihrem Auftrag, ist in der Regel ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig. Dokumentieren Sie, wo die Daten liegen, wer darauf zugreift und wie lange sie gespeichert werden
+- Ja, wenn genügend gelabelte Beispiele und eine klare Metrik vorliegen. Sinnvoll ist ein hybrider Einstieg: Kern-Prompts manuell, DSPy sobald etwa 50 Beispiele vorhanden sind. Welche Sicherheits- oder Branchenanforderungen gelten, hängt vom Einsatz ab und sollte vorab geprüft werden.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: „OpenAI to acquire Promptfoo“: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy-Dokumentation: Wahl des Optimierers: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **La optimización de prompts puede ser manual (tú reescribes el prompt) o automatizada (un framework lo reescribe por ti).** La optimización manual te da control pero escala solo hasta ~50 prompts en producción. La optimización automatizada (DSPy, TextGrad) escala a 100+ prompts pero requiere datos 
+- Los optimizadores de DSPy generan prompts candidatos y conservan los que puntúan mejor en tu métrica, sin reescritura manual
+- Framework de Stanford que optimiza prompts según una métrica. Escala a 100+ prompts. Requiere una métrica.
+- Herramientas: DSPy (nuestra sugerencia para investigación y escala), TextGrad (avanzado/investigación), Promptfoo (testing + manual, no automatización completa).
+- Regla orientativa de coste: a partir de unos 50 prompts conviene plantearse la automatización. Es una estimación, no un punto de equilibrio medido.
+- **Elige según tres factores: número de prompts, datos de evaluación y necesidades de escala.** La optimización manual es reescribir un prompt basado en fallos de tests — es control directo pero no escala más allá de ~50 prompts en producción. La optimización automatizada usa frameworks (DSPy, TextGr
+- **Tres herramientas principales soportan la optimización automatizada o semi-automatizada:** OpenAI [anunció en marzo de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que va a adquirir Promptfoo y señaló que el proyecto seguirá siendo open source.
+- Open source; última versión en GitHub: dic. 2024
+- Open source (MIT); parte de OpenAI
+- **Los costes siguientes son supuestos ilustrativos, no mediciones.** Con estas cifras, la automatización supera al trabajo manual tras muy pocos prompts. En la práctica, los datos etiquetados y una métrica fiable deciden cuándo compensa; por eso esta página usa unos 50 prompts como regla orientativa
+- Ejemplo con 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, unas 13 veces más con estos supuestos.
+- Pocos prompts y sin datos etiquetados todavía: el trabajo manual es la vía más sencilla, porque puedes empezar el mismo día.
+- Tu punto de equilibrio depende sobre todo del esfuerzo de etiquetado y del gasto en API. Haz el cálculo con tus propias cifras antes de decidir.
+- Esperar que la automatización arregle una tarea mal definida — los optimizadores de DSPy pueden reescribir instrucciones y añadir ejemplos few-shot, pero tú sigues definiendo la tarea (firma) y la estructura del programa, por ejemplo si usar chain-of-thought.
+- Automatizar demasiado pronto — configurar, etiquetar y definir métricas puede llevar más tiempo que editar a mano unos pocos prompts. Por debajo de unos 30 prompts, la iteración manual suele ser más rápida.
+- ¿Cuál es la diferencia entre la optimización manual y la automatizada de prompts?
+- En la optimización manual lees las respuestas fallidas y reescribes tú el prompt. En la automatizada, un programa genera variantes, las puntúa con una métrica sobre ejemplos y conserva la mejor. La manual no necesita datos; la automatizada necesita ejemplos y una métrica.
+- DSPy se conecta con muchos proveedores de modelos, entre ellos OpenAI, Anthropic, Google y modelos locales servidos con Ollama. También tiene un tipo de entrada de imagen (dspy.Image) para modelos con visión. Consulta la documentación de DSPy para ver el soporte actual.
+- Depende del optimizador, del modelo y del número de ejemplos. La [documentación de DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indica que los optimizadores sencillos como BootstrapFewShot cuestan casi nada, mientras que GEPA y MIPROv2 pueden gastar cientos de dólares en llama
+- Sí. DSPy puede guardar las instrucciones optimizadas y los ejemplos few-shot en un archivo JSON, que vuelves a cargar en el mismo programa DSPy en producción. Si copias las instrucciones a mano en otro sistema, vuelve a probarlas, porque DSPy añade su propio formato al prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentación de DSPy: elección del optimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **A otimização de prompts pode ser manual (você reescreve o prompt) ou automatizada (um framework reescreve por você).** A otimização manual oferece controle, mas escala somente até ~50 prompts em produção. A otimização automatizada (DSPy, TextGrad) escala para 100+ prompts, mas requer dados de trei
+- Os otimizadores do DSPy geram prompts candidatos e mantêm os que pontuam melhor na sua métrica, sem reescrita manual
+- Framework de Stanford que otimiza prompts com base em uma métrica. Escala para 100+ prompts. Requer uma métrica.
+- Ferramentas: DSPy (nossa sugestão para pesquisa e escala), TextGrad (avançado/pesquisa), Promptfoo (testes + manual, não automação completa).
+- Regra prática de custo: a partir de uns 50 prompts, vale a pena considerar a automação. É uma estimativa, não um ponto de equilíbrio medido.
+- **Escolha com base em três fatores: número de prompts, dados de avaliação e necessidades de escala.** A otimização manual é reescrever um prompt com base em falhas de testes — é controle direto, mas não escala além de ~50 prompts em produção. A otimização automatizada usa frameworks (DSPy, TextGrad)
+- **Três ferramentas principais suportam a otimização automatizada ou semi-automatizada:** A OpenAI [anunciou em março de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que vai adquirir o Promptfoo e afirmou que o projeto continua open source.
+- Código aberto; última versão no GitHub: dez. 2024
+- Código aberto (MIT); parte da OpenAI
+- **Os custos abaixo são premissas ilustrativas, não medições.** Com esses números, a automação supera o trabalho manual depois de poucos prompts. Na prática, dados rotulados e uma métrica confiável definem quando ela compensa; por isso esta página usa uns 50 prompts como regra prática.
+- Exemplo com 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, cerca de 13 vezes mais com essas premissas.
+- Poucos prompts e ainda sem dados rotulados: o trabalho manual é o caminho mais simples, porque você pode começar no mesmo dia.
+- Seu ponto de equilíbrio depende principalmente do esforço de rotulagem e do gasto com API. Faça a conta com seus próprios números antes de decidir.
+- Esperar que a automação conserte uma tarefa mal definida — os otimizadores do DSPy podem reescrever instruções e adicionar exemplos few-shot, mas você ainda define a tarefa (assinatura) e a estrutura do programa, como usar ou não chain-of-thought.
+- Automatizar cedo demais — configuração, rotulagem e métricas podem levar mais tempo do que editar à mão alguns prompts. Abaixo de uns 30 prompts, a iteração manual costuma ser mais rápida.
+- Qual é a diferença entre otimização manual e automatizada de prompts?
+- Na otimização manual, você lê as saídas com falha e reescreve o prompt. Na automatizada, um programa gera variantes, avalia cada uma com uma métrica sobre exemplos e mantém a melhor. A manual não precisa de dados; a automatizada precisa de exemplos e de uma métrica.
+- O DSPy se conecta a vários provedores de modelos, incluindo OpenAI, Anthropic, Google e modelos locais servidos com Ollama. Também tem um tipo de entrada de imagem (dspy.Image) para modelos com visão. Consulte a documentação do DSPy para ver o suporte atual.
+- Depende do otimizador, do modelo e do número de exemplos. A [documentação do DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) diz que otimizadores simples, como o BootstrapFewShot, custam quase nada, enquanto GEPA e MIPROv2 podem gastar centenas de dólares em chamadas ao modelo em
+- Sim. O DSPy pode salvar as instruções otimizadas e os exemplos few-shot em um arquivo JSON, que você carrega no mesmo programa DSPy em produção. Se copiar as instruções à mão para outro sistema, teste novamente, porque o DSPy adiciona a própria formatação ao prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentação do DSPy: escolha do otimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **L\'optimisation de prompts peut être manuelle (vous réécrivez le prompt) ou automatisée (un framework le réécrit pour vous).** L\'optimisation manuelle vous donne du contrôle mais ne s\'étend qu\'à ~50 prompts de production. L\'optimisation automatisée (DSPy, TextGrad) s\'étend à 100+ prompts mais
+- Les optimiseurs DSPy génèrent des prompts candidats et gardent ceux qui obtiennent un meilleur score sur votre métrique, sans réécriture manuelle
+- Framework de Stanford qui optimise les prompts selon une métrique. S\'étend à 100+ prompts. Nécessite une métrique.
+- Outils : DSPy (notre suggestion pour la recherche et le passage à l\'échelle), TextGrad (avancé/recherche), Promptfoo (test + manuel, pas automatisation complète).
+- Repère de coût : à partir d\'environ 50 prompts, l\'automatisation mérite d\'être envisagée. C\'est une estimation, pas un seuil de rentabilité mesuré.
+- **Trois outils principaux supportent l\'optimisation automatisée ou semi-automatisée :** OpenAI a [annoncé en mars 2026](https://openai.com/index/openai-to-acquire-promptfoo/) l\'acquisition de Promptfoo et indiqué que le projet reste open source.
+- Open source ; dernière version GitHub : déc. 2024
+- Open source (MIT) ; fait partie d\'OpenAI
+- **Les coûts ci-dessous sont des hypothèses illustratives, pas des mesures.** Avec ces chiffres, l\'automatisation dépasse le travail manuel après quelques prompts seulement. En pratique, les données étiquetées et une métrique fiable décident du moment où elle devient rentable ; cette page retient do
+- Exemple avec 60 prompts : automatisé = 2 000 EUR + (60 × 200 EUR) = 14 000 EUR. Manuel = 60 × 3 000 EUR = 180 000 EUR, soit environ 13 fois plus avec ces hypothèses.
+- Peu de prompts et pas encore de données étiquetées : le travail manuel est la voie la plus simple, car vous pouvez commencer le jour même.
+- Votre seuil de rentabilité dépend surtout de l\'effort d\'étiquetage et des dépenses d\'API. Faites le calcul avec vos propres chiffres avant de décider.
+- Attendre de l\'automatisation qu\'elle répare une tâche mal définie — les optimiseurs DSPy peuvent réécrire les instructions et ajouter des exemples few-shot, mais vous définissez toujours la tâche (signature) et la structure du programme, par exemple l\'usage du chain-of-thought.
+- Automatiser trop tôt — la mise en place, l\'étiquetage et la métrique peuvent prendre plus de temps que retoucher à la main quelques prompts. Sous environ 30 prompts, l\'itération manuelle est généralement plus rapide.
+- Quelle est la différence entre optimisation manuelle et automatisée des prompts ?
+- En optimisation manuelle, vous lisez les réponses ratées et réécrivez vous-même le prompt. En optimisation automatisée, un programme génère des variantes, les note sur des exemples avec une métrique et garde la meilleure. Le manuel ne demande aucun jeu de données ; l\'automatisation exige des exempl
+- DSPy se connecte à de nombreux fournisseurs, dont OpenAI, Anthropic, Google et des modèles locaux servis par Ollama. Il propose aussi un type d\'entrée image (dspy.Image) pour les modèles dotés de vision. Consultez la documentation DSPy pour la prise en charge actuelle.
+- Cela dépend de l\'optimiseur, du modèle et du nombre d\'exemples. La [documentation DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indique que les optimiseurs simples comme BootstrapFewShot ne coûtent presque rien, alors que GEPA et MIPROv2 peuvent dépenser des centaines de doll
+- Oui. DSPy peut enregistrer les instructions optimisées et les exemples few-shot dans un fichier JSON, que vous rechargez dans le même programme DSPy en production. Si vous copiez les instructions à la main dans un autre système, testez à nouveau, car DSPy ajoute sa propre mise en forme au prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI : « OpenAI to acquire Promptfoo »: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentation DSPy : choisir un optimiseur: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **プロンプト最適化はマニュアル（自分で書き直す）か自動（フレームワークが書き直す）です。** マニュアルは完全な制御が得られますが、~50個の本番プロンプトまでしかスケールしません。自動最適化（DSPy、TextGrad）は100個以上にスケールしますが、ラベル付きトレーニングデータとメトリクス定義が必要です。このガイドでは、どちらをいつ使うか、どう組み合わせるかを説明します。
+- DSPyのオプティマイザは候補プロンプトを生成し、評価指標のスコアが高いものを残します。手作業の書き直しは不要です
+- 評価指標に基づいてプロンプトを最適化するスタンフォード大学のフレームワーク。100個以上のプロンプトにスケール。メトリクス必須。
+- ツール：DSPy(研究とスケーリングにおすすめ)、TextGrad(先進的・研究)、Promptfoo(テスト + マニュアル、完全自動化ではない)。
+- コストの目安：プロンプトが50件前後になったら自動化を検討する価値があります。これは推定であり、実測した損益分岐点ではありません。
+- **自動または半自動最適化をサポート3つの主ツール：**OpenAIは[2026年3月に](https://openai.com/index/openai-to-acquire-promptfoo/)Promptfooの買収を発表し、プロジェクトはオープンソースのままにすると述べています。
+- オープンソース。GitHub最新リリースは2024年12月
+- **以下の費用は説明用の仮定で、実測値ではありません。** この数字では、数件のプロンプトで自動化のほうが安くなります。実際には、ラベル付きデータと信頼できる評価指標がそろうかで採算が決まります。そのため本ページでは約50件を目安にしています。
+- 60件の計算例：自動化 = $2,000 + (60 × $200) = $14,000。マニュアル = 60 × $3,000 = $180,000で、この仮定では約13倍です。
+- プロンプトが少なく、ラベル付きデータもまだない場合：その日から始められるマニュアル作業のほうが簡単です。
+- 損益分岐点は主にラベル付けの手間とAPI費用で決まります。判断する前に自社の数字で計算してください。
+- 定義があいまいなタスクを自動化で直せると期待する — DSPyのオプティマイザは指示文の書き換えやfew-shot例の追加ができますが、タスク（シグネチャ）やchain-of-thoughtを使うかといったプログラム構造は自分で定義します。
+- 早すぎる自動化 — セットアップ、ラベル付け、評価指標の作成は、数件のプロンプトを手で直すより時間がかかることがあります。30件未満なら、マニュアルの反復のほうが通常は早く済みます。
+- マニュアルと自動のプロンプト最適化の違いは何ですか？
+- マニュアル最適化では、失敗した出力を読んで自分でプロンプトを書き直します。自動最適化では、プログラムが複数の案を生成し、例と評価指標で採点して最良のものを残します。マニュアルはデータ不要ですが、自動化には例と評価指標が必要です。
+- DSPyはOpenAI、Anthropic、Google、Ollamaで動かすローカルモデルなど、多くのモデル提供元に接続できます。画像対応モデル向けの画像入力型（dspy.Image）もあります。最新の対応状況はDSPyのドキュメントで確認してください。
+- オプティマイザ、モデル、例の数によって異なります。[DSPyのドキュメント](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)によると、BootstrapFewShotのような単純なオプティマイザはほとんど費用がかからない一方、GEPAやMIPROv2は1回の実行でモデル呼び出しに数百ドルを使うことがあります。開始前に予算を決めてください。
+- はい。DSPyは最適化した指示とfew-shot例をJSONファイルに保存でき、本番で同じDSPyプログラムに読み込めます。指示を手作業で別のシステムにコピーする場合は、DSPyがプロンプトに独自の書式を加えるため、再テストしてください。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI「OpenAI to acquire Promptfoo」: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPyドキュメント：オプティマイザの選び方: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **提示词优化可以是手动（自己重写提示词）或自动（框架为你重写）。** 手动优化让你拥有完全控制，但只能扩展到约50个生产提示词。自动优化（DSPy、TextGrad）能扩展到100个以上，但需要标记的训练数据和指标定义。本指南展示何时使用每种方法，以及它们如何协作。
+- DSPy优化器会生成候选提示词，保留在你的指标上得分更高的版本，无需手动改写
+- 根据指标优化提示词的斯坦福框架。扩展到100个以上提示词。需要指标。
+- 工具：DSPy（研究和扩展场景推荐）、TextGrad（先进/研究）、Promptfoo（测试 + 手动，不是完全自动化）。
+- 成本经验法则：提示词达到约50个时，值得考虑自动化。这是估计值，并非实测的盈亏平衡点。
+- **三个主要工具支持自动或半自动优化：**OpenAI于[2026年3月宣布](https://openai.com/index/openai-to-acquire-promptfoo/)收购Promptfoo，并表示该项目将继续开源。
+- **以下成本为示例假设，并非实测数据。** 按这些数字计算，只需几个提示词，自动化就比手动便宜。实际上，能否划算取决于是否有标注数据和可靠的指标，因此本页以约50个提示词作为经验法则。
+- 以60个提示词为例：自动化 = $2,000 + (60 × $200) = $14,000。手动 = 60 × $3,000 = $180,000，按此假设约为13倍。
+- 提示词很少且还没有标注数据：手动方式更简单，当天就能开始。
+- 盈亏平衡点主要取决于标注工作量和API开销。决定之前，请用自己的数字算一遍。
+- 指望自动化修好定义不清的任务——DSPy优化器可以改写指令并添加few-shot示例，但任务（签名）和程序结构（例如是否使用思维链）仍需你来定义。
+- 过早自动化——搭建、标注和制定指标花的时间，可能超过手动修改几个提示词。少于约30个提示词时，手动迭代通常更快。
+- 手动优化是你查看失败的输出，然后自己改写提示词。自动优化是由程序生成多个提示词版本，用示例和指标打分，保留最好的一个。手动不需要数据集；自动化需要示例和指标。
+- DSPy可连接多家模型提供商，包括OpenAI、Anthropic、Google，以及通过Ollama运行的本地模型。它还提供图像输入类型（dspy.Image），用于支持视觉的模型。当前支持情况请查阅DSPy文档。
+- 取决于优化器、模型和示例数量。[DSPy文档](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)称，BootstrapFewShot这类简单优化器几乎不花钱，而GEPA和MIPROv2单次运行的模型调用费用可达数百美元。开始前请先设定预算。
+- 能。DSPy可以把优化后的指令和few-shot示例保存为JSON文件，在生产环境中加载回同一个DSPy程序。如果手动把指令复制到其他系统，请重新测试，因为DSPy会在提示词中加入自己的格式。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI：《OpenAI to acquire Promptfoo》: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy文档：如何选择优化器: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **يمكن تحسين الـ prompts يدويًا (تُعيد أنت كتابة الـ prompt) أو تلقائيًا (يُعيد framework كتابته نيابةً عنك).** التحسين اليدوي يمنحك تحكمًا كاملًا لكنه لا يتوسع إلا حتى ~50 prompt في الإنتاج. التحسين الآلي (DSPy وTextGrad) يتوسع لـ 100+ prompt لكنه يستلزم بيانات تدريب مُصنَّفة وتعريفات مقاييس واضحة.
+- تولّد أدوات التحسين في DSPy صيغًا مرشحة وتحتفظ بالأعلى درجة على مقياسك، دون إعادة كتابة يدوية
+- إطار من Stanford يحسّن الـ prompts وفق مقياس. يتوسع لـ 100+ prompt. يتطلب مقياسًا واحدًا.
+- الأدوات: DSPy (اقتراحنا للأبحاث والتوسع)، TextGrad (متقدم/أبحاث)، Promptfoo (اختبار + يدوي، ليس أتمتة كاملة).
+- قاعدة تقريبية للتكلفة: ابتداءً من نحو 50 prompt يستحق الأمر التفكير في الأتمتة. هذا تقدير وليس نقطة تعادل مقيسة.
+- **اختر وفق ثلاثة عوامل: عدد الـ prompts، وبيانات التقييم، واحتياجات التوسع.** التحسين اليدوي يعني إعادة كتابة الـ prompt بناءً على إخفاقات الاختبارات — تحكم مباشر لكنه لا يتوسع فوق ~50 prompt في الإنتاج. التحسين الآلي يستخدم frameworks (DSPy وTextGrad) لإعادة كتابة الـ prompts خوارزميًا — يتوسع لـ 1
+- **ثلاثة أدوات رئيسية تدعم التحسين الآلي أو شبه الآلي:** [أعلنت OpenAI في مارس 2026](https://openai.com/index/openai-to-acquire-promptfoo/) أنها ستستحوذ على Promptfoo، وذكرت أن المشروع سيبقى مفتوح المصدر.
+- مفتوحة المصدر؛ آخر إصدار على GitHub: ديسمبر 2024
+- مفتوحة المصدر (MIT)؛ جزء من OpenAI
+- **التكاليف التالية افتراضات توضيحية وليست قياسات.** وفق هذه الأرقام تتفوق الأتمتة على العمل اليدوي بعد عدد قليل من الـ prompts. عمليًا، تحدد البيانات المُصنَّفة والمقياس الموثوق متى تصبح مجدية، ولذلك تعتمد هذه الصفحة نحو 50 prompt قاعدةً تقريبية.
+- مثال على 60 prompt: الآلي = 2,000 + (60 × 200) = 14,000 دولار. اليدوي = 60 × 3,000 = 180,000 دولار، أي نحو 13 ضعفًا وفق هذه الافتراضات.
+- عدد قليل من الـ prompts ولا بيانات مُصنَّفة بعد: العمل اليدوي هو الطريق الأبسط، لأنك تستطيع البدء في اليوم نفسه.
+- تعتمد نقطة التعادل لديك أساسًا على جهد التصنيف وتكلفة API. احسبها بأرقامك قبل أن تقرر.
+- توقع أن تصلح الأتمتة مهمة سيئة التعريف — تستطيع أدوات التحسين في DSPy إعادة كتابة التعليمات وإضافة أمثلة few-shot، لكنك أنت من يحدد المهمة (التوقيع) وبنية البرنامج، مثل استخدام chain-of-thought.
+- الأتمتة قبل أوانها — قد يستغرق الإعداد والتصنيف وبناء المقياس وقتًا أطول من تعديل بضعة prompts يدويًا. دون نحو 30 prompt يكون التكرار اليدوي أسرع عادةً.
+- ما الفرق بين التحسين اليدوي والآلي للـ prompts؟
+- في التحسين اليدوي تقرأ المخرجات الفاشلة وتعيد كتابة الـ prompt بنفسك. في التحسين الآلي يولّد برنامج صيغًا متعددة ويقيّمها على أمثلة باستخدام مقياس ويحتفظ بأفضلها. اليدوي لا يحتاج إلى بيانات، أما الآلي فيحتاج إلى أمثلة ومقياس.
+- يتصل DSPy بمزودي نماذج كثيرين، منهم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. ويوفر أيضًا نوع إدخال للصور (dspy.Image) للنماذج التي تدعم الرؤية. راجع توثيق DSPy لمعرفة الدعم الحالي.
+- يتوقف ذلك على أداة التحسين والنموذج وعدد الأمثلة. يذكر [توثيق DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) أن الأدوات البسيطة مثل BootstrapFewShot لا تكلّف شيئًا يُذكر، بينما قد تنفق GEPA وMIPROv2 مئات الدولارات على استدعاءات النموذج في تشغيل واحد. حدّد ميزانية قبل البدء.
+- نعم. يستطيع DSPy حفظ التعليمات المُحسَّنة وأمثلة few-shot في ملف JSON تعيد تحميله في برنامج DSPy نفسه في الإنتاج. وإذا نسخت التعليمات يدويًا إلى نظام آخر فأعد الاختبار، لأن DSPy يضيف تنسيقه الخاص إلى الـ prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff، س.، وآخرون (2024). "تقرير الـ Prompt: مسح منهجي لتقنيات الـ Prompting." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- توثيق DSPy: اختيار أداة التحسين: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **프롬프트 최적화는 수동(직접 프롬프트를 재작성)이나 자동(프레임워크가 재작성)으로 수행할 수 있습니다.** 수동 최적화는 완전한 제어권을 제공하지만 프로덕션 프롬프트 ~50개까지만 확장됩니다. 자동 최적화(DSPy, TextGrad)는 100개 이상으로 확장되지만 레이블이 지정된 학습 데이터와 메트릭 정의가 필요합니다. 이 가이드는 각 방법을 언제 사용할지, 그리고 어떻게 함께 활용할지 설명합니다.
+- DSPy 옵티마이저는 후보 프롬프트를 생성하고 메트릭 점수가 더 높은 것을 남기며, 수동 재작성이 필요 없습니다
+- 메트릭을 기준으로 프롬프트를 최적화하는 Stanford 프레임워크. 프롬프트 100개 이상으로 확장. 메트릭 필요.
+- 도구: DSPy(연구 및 확장에 권장), TextGrad(고급/연구), Promptfoo(테스트 + 수동, 완전 자동화 아님).
+- 비용에 대한 경험칙: 프롬프트가 약 50개가 되면 자동화를 검토할 만합니다. 이는 추정치이며 측정한 손익분기점이 아닙니다.
+- **세 가지 요소를 기준으로 선택하십시오: 프롬프트 수, 평가 데이터, 확장 필요성.** 수동 최적화는 테스트 실패를 기반으로 프롬프트를 재작성하는 것으로, 직접 제어할 수 있지만 프로덕션 프롬프트 ~50개 이상으로는 확장되지 않습니다. 자동 최적화는 프레임워크(DSPy, TextGrad)를 사용하여 알고리즘으로 프롬프트를 재작성하며, 100개 이상으로 확장되지만 레이블 데이터와 메트릭이 필요합니다. 세 번째 검증 단계—[프롬프트 최적화 플랫폼](/features)을 이용해 동일한 프롬프트를 여러 모델에서 실행—은 프로덕션으로 확정
+- **자동 또는 반자동 최적화를 지원하는 세 가지 주요 도구:** OpenAI는 [2026년 3월](https://openai.com/index/openai-to-acquire-promptfoo/) Promptfoo 인수를 발표했으며, 프로젝트는 오픈소스로 유지된다고 밝혔습니다.
+- 오픈소스, GitHub 최신 릴리스 2024년 12월
+- **아래 비용은 설명을 위한 가정이며 측정값이 아닙니다.** 이 수치로 계산하면 프롬프트 몇 개만으로도 자동화가 수동 작업보다 저렴해집니다. 실제로는 레이블 데이터와 신뢰할 수 있는 메트릭이 있는지가 손익을 좌우하므로, 이 페이지는 약 50개를 경험칙으로 사용합니다.
+- 60개 프롬프트 계산 예: 자동화 = $2,000 + (60 × $200) = $14,000. 수동 = 60 × $3,000 = $180,000으로, 이 가정에서는 약 13배입니다.
+- 프롬프트가 적고 레이블 데이터가 아직 없다면, 당일 바로 시작할 수 있는 수동 작업이 더 간단합니다.
+- 손익분기점은 주로 레이블링 작업량과 API 비용에 달려 있습니다. 결정하기 전에 자체 수치로 계산하십시오.
+- 정의가 부실한 태스크를 자동화가 고쳐 줄 것이라는 기대 — DSPy 옵티마이저는 지시문을 다시 쓰고 few-shot 예시를 추가할 수 있지만, 태스크(시그니처)와 chain-of-thought 사용 여부 같은 프로그램 구조는 직접 정의해야 합니다.
+- 너무 이른 자동화 — 설정, 레이블링, 메트릭 작업은 프롬프트 몇 개를 손으로 고치는 것보다 오래 걸릴 수 있습니다. 약 30개 미만이면 대개 수동 반복이 더 빠릅니다.
+- 수동 프롬프트 최적화와 자동 최적화의 차이는 무엇입니까?
+- 수동 최적화에서는 실패한 출력을 읽고 직접 프롬프트를 다시 씁니다. 자동 최적화에서는 프로그램이 여러 변형을 생성하고 예시와 메트릭으로 점수를 매겨 가장 좋은 것을 남깁니다. 수동은 데이터가 필요 없지만 자동화에는 예시와 메트릭이 필요합니다.
+- DSPy는 OpenAI, Anthropic, Google, Ollama로 실행하는 로컬 모델 등 여러 모델 제공업체에 연결됩니다. 비전 지원 모델을 위한 이미지 입력 타입(dspy.Image)도 있습니다. 최신 지원 범위는 DSPy 문서에서 확인하십시오.
+- 옵티마이저, 모델, 예시 수에 따라 다릅니다. [DSPy 문서](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)에 따르면 BootstrapFewShot 같은 단순한 옵티마이저는 비용이 거의 들지 않지만, GEPA와 MIPROv2는 한 번의 실행에서 모델 호출에 수백 달러를 쓸 수 있습니다. 시작 전에 예산을 정하십시오.
+- 예. DSPy는 최적화된 지시문과 few-shot 예시를 JSON 파일로 저장할 수 있으며, 프로덕션에서 동일한 DSPy 프로그램에 다시 불러옵니다. 지시문을 다른 시스템에 직접 복사한다면 DSPy가 프롬프트에 자체 형식을 더하므로 다시 테스트하십시오.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy 문서: 옵티마이저 선택: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+
+## 2026-12-11 (vs HEAD)
+- Manual vs automated prompt optimization: when to iterate by hand and when to automate, based on prompt count and data. Decision framework and comparison.
+- **Prompt optimization can be manual (you rewrite the prompt) or automated (a framework rewrites it for you).** Manual optimization gives you control but scales only to ~50 production prompts. Automated optimization (DSPy, TextGrad) scales to 100+ prompts but requires labeled training data and metric
+- DSPy optimizers generate candidate prompts and keep the ones that score higher on your metric, without manual rewriting
+- Stanford framework that optimizes prompts against a metric. Scales to 100+ prompts. Requires metric.
+- Tools: DSPy (our suggestion for research and scale), TextGrad (advanced/research), Promptfoo (testing + manual, not full automation).
+- Cost rule of thumb: from about 50 prompts, automation is worth considering. This is an estimate, not a measured break-even.
+- **Choose based on three factors: prompt count, evaluation data, and scaling needs.** Manual optimization is rewriting a prompt based on test failures — it is direct control but does not scale beyond ~50 production prompts. Automated optimization uses frameworks (DSPy, TextGrad) to rewrite prompts al
+- **Three main tools support automated or semi-automated optimization:** OpenAI [announced in March 2026](https://openai.com/index/openai-to-acquire-promptfoo/) that it is acquiring Promptfoo and said the project stays open source.
+- Open source; last GitHub release Dec 2024
+- Open source (MIT); part of OpenAI
+- **The cost figures below are illustrative assumptions, not measurements.** On these numbers, automation overtakes manual work after only a few prompts. In practice, labeled data and a reliable metric decide when it pays off, which is why this page uses about 50 prompts as a rule of thumb.
+- Worked example at 60 prompts: automated = $2,000 + (60 × $200) = $14,000. Manual = 60 × $3,000 = $180,000, about 13× more on these assumptions.
+- Few prompts and no labeled data yet: manual work is the simpler route, because you can start the same day.
+- Your break-even depends mostly on labeling effort and API spend. Put your own numbers into the calculation before deciding.
+- Expecting automation to fix a badly defined task — DSPy optimizers can rewrite instructions and add few-shot examples, but you still define the task (signature) and the program structure, such as whether to use chain-of-thought.
+- Setting up automation too early — Setup, labeling and metric work can take longer than hand-editing a handful of prompts. Below about 30 prompts, manual iteration is usually the quicker route.
+- What is the difference between manual and automated prompt optimization?
+- In manual optimization, you read the failed outputs and rewrite the prompt yourself. In automated optimization, a program generates prompt variants, scores them against examples with a metric and keeps the best one. Manual work needs no dataset; automation needs examples and a metric.
+- DSPy connects to many model providers, including OpenAI, Anthropic, Google and local models served with Ollama. It also has an image input type (dspy.Image) for vision-capable models. Check the DSPy documentation for current support.
+- It depends on the optimizer, the model and the number of examples. The [DSPy documentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) says simple optimizers such as BootstrapFewShot cost almost nothing, while GEPA and MIPROv2 can spend hundreds of dollars in model calls on a sing
+- Yes. DSPy can save the optimized instructions and few-shot examples to a JSON file, which you load back into the same DSPy program in production. If you copy the instructions into another system by hand, test again, because DSPy adds its own formatting to the prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy documentation: choosing an optimizer: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- Manuelle vs automatisierte Prompt-Optimierung: Wann Sie von Hand optimieren und wann Sie automatisieren, je nach Prompt-Anzahl und Daten. Mit Vergleich.
+- **Prompt-Optimierung kann manuell erfolgen (Sie schreiben den Prompt um) oder automatisiert (ein Framework schreibt ihn für Sie um).** Manuelle Optimierung gibt Ihnen Kontrolle, skaliert aber nur bis ~50 Produktions-Prompts. Automatisierte Optimierung (DSPy, TextGrad) skaliert auf 100+ Prompts, erfo
+- DSPy-Optimierer erzeugen Prompt-Kandidaten und behalten die, die bei Ihrer Metrik besser abschneiden, ohne manuelles Umschreiben
+- Stanford-Framework, das Prompts anhand einer Metrik optimiert. Skaliert auf 100+ Prompts. Erfordert Metrik.
+- Tools: DSPy (unsere Empfehlung für Forschung und Skalierung), TextGrad (fortgeschritten/Forschung), Promptfoo (Testen + manuell, nicht vollständige Automatisierung).
+- Faustregel zu den Kosten: Ab etwa 50 Prompts lohnt es sich, Automatisierung zu prüfen. Das ist eine Schätzung, kein gemessener Breakeven.
+- **Drei Hauptwerkzeuge unterstützen automatisierte oder semi-automatisierte Optimierung:** OpenAI hat [im März 2026 angekündigt](https://openai.com/index/openai-to-acquire-promptfoo/), Promptfoo zu übernehmen, und erklärt, dass das Projekt Open Source bleibt.
+- Open Source; letztes GitHub-Release Dez. 2024
+- Open Source (MIT); Teil von OpenAI
+- **Die folgenden Kosten sind beispielhafte Annahmen, keine Messwerte.** Rechnerisch überholt die Automatisierung die manuelle Arbeit schon nach wenigen Prompts. In der Praxis entscheiden gelabelte Daten und eine verlässliche Metrik, wann sie sich lohnt. Deshalb nutzt diese Seite etwa 50 Prompts als F
+- Rechenbeispiel mit 60 Prompts: automatisiert = 2.000 EUR + (60 × 200 EUR) = 14.000 EUR. Manuell = 60 × 3.000 EUR = 180.000 EUR, unter diesen Annahmen rund 13-mal so viel.
+- Wenige Prompts und noch keine gelabelten Daten: Manuelle Arbeit ist der einfachere Weg, weil Sie noch am selben Tag beginnen können.
+- Ihr Breakeven hängt vor allem vom Labeling-Aufwand und den API-Ausgaben ab. Rechnen Sie mit Ihren eigenen Zahlen, bevor Sie entscheiden.
+- Erwarten, dass Automatisierung eine schlecht definierte Aufgabe repariert — DSPy-Optimierer können Anweisungen umschreiben und Few-Shot-Beispiele ergänzen, aber Aufgabe (Signature) und Programmstruktur, etwa den Einsatz von Chain-of-Thought, legen Sie selbst fest.
+- Zu früh automatisieren — Setup, Labeling und Metrik-Arbeit können länger dauern, als eine Handvoll Prompts manuell zu überarbeiten. Unter etwa 30 Prompts ist manuelle Iteration meist der schnellere Weg.
+- Was ist der Unterschied zwischen manueller und automatisierter Prompt-Optimierung?
+- Bei der manuellen Optimierung lesen Sie die fehlerhaften Ausgaben und schreiben den Prompt selbst um. Bei der automatisierten Optimierung erzeugt ein Programm Prompt-Varianten, bewertet sie anhand von Beispielen mit einer Metrik und behält die beste. Manuell geht ohne Datensatz; die Automatisierung 
+- DSPy lässt sich mit vielen Modellanbietern verbinden, darunter OpenAI, Anthropic, Google und lokale Modelle über Ollama. Für bildfähige Modelle gibt es zudem einen Bild-Eingabetyp (dspy.Image). Den aktuellen Stand finden Sie in der DSPy-Dokumentation.
+- Das hängt vom Optimierer, vom Modell und von der Zahl der Beispiele ab. Laut [DSPy-Dokumentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) kosten einfache Optimierer wie BootstrapFewShot fast nichts, während GEPA und MIPROv2 in einem einzigen Lauf Hunderte Dollar an Modellaufruf
+- Ja. DSPy kann die optimierten Anweisungen und Few-Shot-Beispiele in einer JSON-Datei speichern, die Sie in der Produktion wieder in dasselbe DSPy-Programm laden. Wenn Sie die Anweisungen von Hand in ein anderes System kopieren, testen Sie erneut, denn DSPy ergänzt den Prompt um eigene Formatierung.
+- Ja, sobald Ihre Beispiele personenbezogene Daten enthalten. Verarbeitet ein externer API-Anbieter diese Daten in Ihrem Auftrag, ist in der Regel ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig. Dokumentieren Sie, wo die Daten liegen, wer darauf zugreift und wie lange sie gespeichert werden
+- Ja, wenn genügend gelabelte Beispiele und eine klare Metrik vorliegen. Sinnvoll ist ein hybrider Einstieg: Kern-Prompts manuell, DSPy sobald etwa 50 Beispiele vorhanden sind. Welche Sicherheits- oder Branchenanforderungen gelten, hängt vom Einsatz ab und sollte vorab geprüft werden.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: „OpenAI to acquire Promptfoo“: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy-Dokumentation: Wahl des Optimierers: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **La optimización de prompts puede ser manual (tú reescribes el prompt) o automatizada (un framework lo reescribe por ti).** La optimización manual te da control pero escala solo hasta ~50 prompts en producción. La optimización automatizada (DSPy, TextGrad) escala a 100+ prompts pero requiere datos 
+- Los optimizadores de DSPy generan prompts candidatos y conservan los que puntúan mejor en tu métrica, sin reescritura manual
+- Framework de Stanford que optimiza prompts según una métrica. Escala a 100+ prompts. Requiere una métrica.
+- Herramientas: DSPy (nuestra sugerencia para investigación y escala), TextGrad (avanzado/investigación), Promptfoo (testing + manual, no automatización completa).
+- Regla orientativa de coste: a partir de unos 50 prompts conviene plantearse la automatización. Es una estimación, no un punto de equilibrio medido.
+- **Elige según tres factores: número de prompts, datos de evaluación y necesidades de escala.** La optimización manual es reescribir un prompt basado en fallos de tests — es control directo pero no escala más allá de ~50 prompts en producción. La optimización automatizada usa frameworks (DSPy, TextGr
+- **Tres herramientas principales soportan la optimización automatizada o semi-automatizada:** OpenAI [anunció en marzo de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que va a adquirir Promptfoo y señaló que el proyecto seguirá siendo open source.
+- Open source; última versión en GitHub: dic. 2024
+- Open source (MIT); parte de OpenAI
+- **Los costes siguientes son supuestos ilustrativos, no mediciones.** Con estas cifras, la automatización supera al trabajo manual tras muy pocos prompts. En la práctica, los datos etiquetados y una métrica fiable deciden cuándo compensa; por eso esta página usa unos 50 prompts como regla orientativa
+- Ejemplo con 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, unas 13 veces más con estos supuestos.
+- Pocos prompts y sin datos etiquetados todavía: el trabajo manual es la vía más sencilla, porque puedes empezar el mismo día.
+- Tu punto de equilibrio depende sobre todo del esfuerzo de etiquetado y del gasto en API. Haz el cálculo con tus propias cifras antes de decidir.
+- Esperar que la automatización arregle una tarea mal definida — los optimizadores de DSPy pueden reescribir instrucciones y añadir ejemplos few-shot, pero tú sigues definiendo la tarea (firma) y la estructura del programa, por ejemplo si usar chain-of-thought.
+- Automatizar demasiado pronto — configurar, etiquetar y definir métricas puede llevar más tiempo que editar a mano unos pocos prompts. Por debajo de unos 30 prompts, la iteración manual suele ser más rápida.
+- ¿Cuál es la diferencia entre la optimización manual y la automatizada de prompts?
+- En la optimización manual lees las respuestas fallidas y reescribes tú el prompt. En la automatizada, un programa genera variantes, las puntúa con una métrica sobre ejemplos y conserva la mejor. La manual no necesita datos; la automatizada necesita ejemplos y una métrica.
+- DSPy se conecta con muchos proveedores de modelos, entre ellos OpenAI, Anthropic, Google y modelos locales servidos con Ollama. También tiene un tipo de entrada de imagen (dspy.Image) para modelos con visión. Consulta la documentación de DSPy para ver el soporte actual.
+- Depende del optimizador, del modelo y del número de ejemplos. La [documentación de DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indica que los optimizadores sencillos como BootstrapFewShot cuestan casi nada, mientras que GEPA y MIPROv2 pueden gastar cientos de dólares en llama
+- Sí. DSPy puede guardar las instrucciones optimizadas y los ejemplos few-shot en un archivo JSON, que vuelves a cargar en el mismo programa DSPy en producción. Si copias las instrucciones a mano en otro sistema, vuelve a probarlas, porque DSPy añade su propio formato al prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentación de DSPy: elección del optimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- Otimização manual vs automatizada de prompts: quando iterar à mão e quando automatizar, conforme o número de prompts e os dados. Com comparação.
+- **A otimização de prompts pode ser manual (você reescreve o prompt) ou automatizada (um framework reescreve por você).** A otimização manual oferece controle, mas escala somente até ~50 prompts em produção. A otimização automatizada (DSPy, TextGrad) escala para 100+ prompts, mas requer dados de trei
+- Os otimizadores do DSPy geram prompts candidatos e mantêm os que pontuam melhor na sua métrica, sem reescrita manual
+- Framework de Stanford que otimiza prompts com base em uma métrica. Escala para 100+ prompts. Requer uma métrica.
+- Ferramentas: DSPy (nossa sugestão para pesquisa e escala), TextGrad (avançado/pesquisa), Promptfoo (testes + manual, não automação completa).
+- Regra prática de custo: a partir de uns 50 prompts, vale a pena considerar a automação. É uma estimativa, não um ponto de equilíbrio medido.
+- **Escolha com base em três fatores: número de prompts, dados de avaliação e necessidades de escala.** A otimização manual é reescrever um prompt com base em falhas de testes — é controle direto, mas não escala além de ~50 prompts em produção. A otimização automatizada usa frameworks (DSPy, TextGrad)
+- **Três ferramentas principais suportam a otimização automatizada ou semi-automatizada:** A OpenAI [anunciou em março de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que vai adquirir o Promptfoo e afirmou que o projeto continua open source.
+- Código aberto; última versão no GitHub: dez. 2024
+- Código aberto (MIT); parte da OpenAI
+- **Os custos abaixo são premissas ilustrativas, não medições.** Com esses números, a automação supera o trabalho manual depois de poucos prompts. Na prática, dados rotulados e uma métrica confiável definem quando ela compensa; por isso esta página usa uns 50 prompts como regra prática.
+- Exemplo com 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, cerca de 13 vezes mais com essas premissas.
+- Poucos prompts e ainda sem dados rotulados: o trabalho manual é o caminho mais simples, porque você pode começar no mesmo dia.
+- Seu ponto de equilíbrio depende principalmente do esforço de rotulagem e do gasto com API. Faça a conta com seus próprios números antes de decidir.
+- Esperar que a automação conserte uma tarefa mal definida — os otimizadores do DSPy podem reescrever instruções e adicionar exemplos few-shot, mas você ainda define a tarefa (assinatura) e a estrutura do programa, como usar ou não chain-of-thought.
+- Automatizar cedo demais — configuração, rotulagem e métricas podem levar mais tempo do que editar à mão alguns prompts. Abaixo de uns 30 prompts, a iteração manual costuma ser mais rápida.
+- Qual é a diferença entre otimização manual e automatizada de prompts?
+- Na otimização manual, você lê as saídas com falha e reescreve o prompt. Na automatizada, um programa gera variantes, avalia cada uma com uma métrica sobre exemplos e mantém a melhor. A manual não precisa de dados; a automatizada precisa de exemplos e de uma métrica.
+- O DSPy se conecta a vários provedores de modelos, incluindo OpenAI, Anthropic, Google e modelos locais servidos com Ollama. Também tem um tipo de entrada de imagem (dspy.Image) para modelos com visão. Consulte a documentação do DSPy para ver o suporte atual.
+- Depende do otimizador, do modelo e do número de exemplos. A [documentação do DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) diz que otimizadores simples, como o BootstrapFewShot, custam quase nada, enquanto GEPA e MIPROv2 podem gastar centenas de dólares em chamadas ao modelo em
+- Sim. O DSPy pode salvar as instruções otimizadas e os exemplos few-shot em um arquivo JSON, que você carrega no mesmo programa DSPy em produção. Se copiar as instruções à mão para outro sistema, teste novamente, porque o DSPy adiciona a própria formatação ao prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentação do DSPy: escolha do otimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- Optimisation de prompts manuelle ou automatisée : quand itérer à la main et quand automatiser, selon le nombre de prompts et vos données.
+- **L\'optimisation de prompts peut être manuelle (vous réécrivez le prompt) ou automatisée (un framework le réécrit pour vous).** L\'optimisation manuelle vous donne du contrôle mais ne s\'étend qu\'à ~50 prompts de production. L\'optimisation automatisée (DSPy, TextGrad) s\'étend à 100+ prompts mais
+- Les optimiseurs DSPy génèrent des prompts candidats et gardent ceux qui obtiennent un meilleur score sur votre métrique, sans réécriture manuelle
+- Framework de Stanford qui optimise les prompts selon une métrique. S\'étend à 100+ prompts. Nécessite une métrique.
+- Outils : DSPy (notre suggestion pour la recherche et le passage à l\'échelle), TextGrad (avancé/recherche), Promptfoo (test + manuel, pas automatisation complète).
+- Repère de coût : à partir d\'environ 50 prompts, l\'automatisation mérite d\'être envisagée. C\'est une estimation, pas un seuil de rentabilité mesuré.
+- **Trois outils principaux supportent l\'optimisation automatisée ou semi-automatisée :** OpenAI a [annoncé en mars 2026](https://openai.com/index/openai-to-acquire-promptfoo/) l\'acquisition de Promptfoo et indiqué que le projet reste open source.
+- Open source ; dernière version GitHub : déc. 2024
+- Open source (MIT) ; fait partie d\'OpenAI
+- **Les coûts ci-dessous sont des hypothèses illustratives, pas des mesures.** Avec ces chiffres, l\'automatisation dépasse le travail manuel après quelques prompts seulement. En pratique, les données étiquetées et une métrique fiable décident du moment où elle devient rentable ; cette page retient do
+- Exemple avec 60 prompts : automatisé = 2 000 EUR + (60 × 200 EUR) = 14 000 EUR. Manuel = 60 × 3 000 EUR = 180 000 EUR, soit environ 13 fois plus avec ces hypothèses.
+- Peu de prompts et pas encore de données étiquetées : le travail manuel est la voie la plus simple, car vous pouvez commencer le jour même.
+- Votre seuil de rentabilité dépend surtout de l\'effort d\'étiquetage et des dépenses d\'API. Faites le calcul avec vos propres chiffres avant de décider.
+- Attendre de l\'automatisation qu\'elle répare une tâche mal définie — les optimiseurs DSPy peuvent réécrire les instructions et ajouter des exemples few-shot, mais vous définissez toujours la tâche (signature) et la structure du programme, par exemple l\'usage du chain-of-thought.
+- Automatiser trop tôt — la mise en place, l\'étiquetage et la métrique peuvent prendre plus de temps que retoucher à la main quelques prompts. Sous environ 30 prompts, l\'itération manuelle est généralement plus rapide.
+- Quelle est la différence entre optimisation manuelle et automatisée des prompts ?
+- En optimisation manuelle, vous lisez les réponses ratées et réécrivez vous-même le prompt. En optimisation automatisée, un programme génère des variantes, les note sur des exemples avec une métrique et garde la meilleure. Le manuel ne demande aucun jeu de données ; l\'automatisation exige des exempl
+- DSPy se connecte à de nombreux fournisseurs, dont OpenAI, Anthropic, Google et des modèles locaux servis par Ollama. Il propose aussi un type d\'entrée image (dspy.Image) pour les modèles dotés de vision. Consultez la documentation DSPy pour la prise en charge actuelle.
+- Cela dépend de l\'optimiseur, du modèle et du nombre d\'exemples. La [documentation DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indique que les optimiseurs simples comme BootstrapFewShot ne coûtent presque rien, alors que GEPA et MIPROv2 peuvent dépenser des centaines de doll
+- Oui. DSPy peut enregistrer les instructions optimisées et les exemples few-shot dans un fichier JSON, que vous rechargez dans le même programme DSPy en production. Si vous copiez les instructions à la main dans un autre système, testez à nouveau, car DSPy ajoute sa propre mise en forme au prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI : « OpenAI to acquire Promptfoo »: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentation DSPy : choisir un optimiseur: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **プロンプト最適化はマニュアル（自分で書き直す）か自動（フレームワークが書き直す）です。** マニュアルは完全な制御が得られますが、~50個の本番プロンプトまでしかスケールしません。自動最適化（DSPy、TextGrad）は100個以上にスケールしますが、ラベル付きトレーニングデータとメトリクス定義が必要です。このガイドでは、どちらをいつ使うか、どう組み合わせるかを説明します。
+- DSPyのオプティマイザは候補プロンプトを生成し、評価指標のスコアが高いものを残します。手作業の書き直しは不要です
+- 評価指標に基づいてプロンプトを最適化するスタンフォード大学のフレームワーク。100個以上のプロンプトにスケール。メトリクス必須。
+- ツール：DSPy(研究とスケーリングにおすすめ)、TextGrad(先進的・研究)、Promptfoo(テスト + マニュアル、完全自動化ではない)。
+- コストの目安：プロンプトが50件前後になったら自動化を検討する価値があります。これは推定であり、実測した損益分岐点ではありません。
+- **自動または半自動最適化をサポート3つの主ツール：**OpenAIは[2026年3月に](https://openai.com/index/openai-to-acquire-promptfoo/)Promptfooの買収を発表し、プロジェクトはオープンソースのままにすると述べています。
+- オープンソース。GitHub最新リリースは2024年12月
+- **以下の費用は説明用の仮定で、実測値ではありません。** この数字では、数件のプロンプトで自動化のほうが安くなります。実際には、ラベル付きデータと信頼できる評価指標がそろうかで採算が決まります。そのため本ページでは約50件を目安にしています。
+- 60件の計算例：自動化 = $2,000 + (60 × $200) = $14,000。マニュアル = 60 × $3,000 = $180,000で、この仮定では約13倍です。
+- プロンプトが少なく、ラベル付きデータもまだない場合：その日から始められるマニュアル作業のほうが簡単です。
+- 損益分岐点は主にラベル付けの手間とAPI費用で決まります。判断する前に自社の数字で計算してください。
+- 定義があいまいなタスクを自動化で直せると期待する — DSPyのオプティマイザは指示文の書き換えやfew-shot例の追加ができますが、タスク（シグネチャ）やchain-of-thoughtを使うかといったプログラム構造は自分で定義します。
+- 早すぎる自動化 — セットアップ、ラベル付け、評価指標の作成は、数件のプロンプトを手で直すより時間がかかることがあります。30件未満なら、マニュアルの反復のほうが通常は早く済みます。
+- マニュアルと自動のプロンプト最適化の違いは何ですか？
+- マニュアル最適化では、失敗した出力を読んで自分でプロンプトを書き直します。自動最適化では、プログラムが複数の案を生成し、例と評価指標で採点して最良のものを残します。マニュアルはデータ不要ですが、自動化には例と評価指標が必要です。
+- DSPyはOpenAI、Anthropic、Google、Ollamaで動かすローカルモデルなど、多くのモデル提供元に接続できます。画像対応モデル向けの画像入力型（dspy.Image）もあります。最新の対応状況はDSPyのドキュメントで確認してください。
+- オプティマイザ、モデル、例の数によって異なります。[DSPyのドキュメント](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)によると、BootstrapFewShotのような単純なオプティマイザはほとんど費用がかからない一方、GEPAやMIPROv2は1回の実行でモデル呼び出しに数百ドルを使うことがあります。開始前に予算を決めてください。
+- はい。DSPyは最適化した指示とfew-shot例をJSONファイルに保存でき、本番で同じDSPyプログラムに読み込めます。指示を手作業で別のシステムにコピーする場合は、DSPyがプロンプトに独自の書式を加えるため、再テストしてください。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI「OpenAI to acquire Promptfoo」: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPyドキュメント：オプティマイザの選び方: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **提示词优化可以是手动（自己重写提示词）或自动（框架为你重写）。** 手动优化让你拥有完全控制，但只能扩展到约50个生产提示词。自动优化（DSPy、TextGrad）能扩展到100个以上，但需要标记的训练数据和指标定义。本指南展示何时使用每种方法，以及它们如何协作。
+- DSPy优化器会生成候选提示词，保留在你的指标上得分更高的版本，无需手动改写
+- 根据指标优化提示词的斯坦福框架。扩展到100个以上提示词。需要指标。
+- 工具：DSPy（研究和扩展场景推荐）、TextGrad（先进/研究）、Promptfoo（测试 + 手动，不是完全自动化）。
+- 成本经验法则：提示词达到约50个时，值得考虑自动化。这是估计值，并非实测的盈亏平衡点。
+- **三个主要工具支持自动或半自动优化：**OpenAI于[2026年3月宣布](https://openai.com/index/openai-to-acquire-promptfoo/)收购Promptfoo，并表示该项目将继续开源。
+- **以下成本为示例假设，并非实测数据。** 按这些数字计算，只需几个提示词，自动化就比手动便宜。实际上，能否划算取决于是否有标注数据和可靠的指标，因此本页以约50个提示词作为经验法则。
+- 以60个提示词为例：自动化 = $2,000 + (60 × $200) = $14,000。手动 = 60 × $3,000 = $180,000，按此假设约为13倍。
+- 提示词很少且还没有标注数据：手动方式更简单，当天就能开始。
+- 盈亏平衡点主要取决于标注工作量和API开销。决定之前，请用自己的数字算一遍。
+- 指望自动化修好定义不清的任务——DSPy优化器可以改写指令并添加few-shot示例，但任务（签名）和程序结构（例如是否使用思维链）仍需你来定义。
+- 过早自动化——搭建、标注和制定指标花的时间，可能超过手动修改几个提示词。少于约30个提示词时，手动迭代通常更快。
+- 手动优化是你查看失败的输出，然后自己改写提示词。自动优化是由程序生成多个提示词版本，用示例和指标打分，保留最好的一个。手动不需要数据集；自动化需要示例和指标。
+- DSPy可连接多家模型提供商，包括OpenAI、Anthropic、Google，以及通过Ollama运行的本地模型。它还提供图像输入类型（dspy.Image），用于支持视觉的模型。当前支持情况请查阅DSPy文档。
+- 取决于优化器、模型和示例数量。[DSPy文档](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)称，BootstrapFewShot这类简单优化器几乎不花钱，而GEPA和MIPROv2单次运行的模型调用费用可达数百美元。开始前请先设定预算。
+- 能。DSPy可以把优化后的指令和few-shot示例保存为JSON文件，在生产环境中加载回同一个DSPy程序。如果手动把指令复制到其他系统，请重新测试，因为DSPy会在提示词中加入自己的格式。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI：《OpenAI to acquire Promptfoo》: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy文档：如何选择优化器: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **يمكن تحسين الـ prompts يدويًا (تُعيد أنت كتابة الـ prompt) أو تلقائيًا (يُعيد framework كتابته نيابةً عنك).** التحسين اليدوي يمنحك تحكمًا كاملًا لكنه لا يتوسع إلا حتى ~50 prompt في الإنتاج. التحسين الآلي (DSPy وTextGrad) يتوسع لـ 100+ prompt لكنه يستلزم بيانات تدريب مُصنَّفة وتعريفات مقاييس واضحة.
+- تولّد أدوات التحسين في DSPy صيغًا مرشحة وتحتفظ بالأعلى درجة على مقياسك، دون إعادة كتابة يدوية
+- إطار من Stanford يحسّن الـ prompts وفق مقياس. يتوسع لـ 100+ prompt. يتطلب مقياسًا واحدًا.
+- الأدوات: DSPy (اقتراحنا للأبحاث والتوسع)، TextGrad (متقدم/أبحاث)، Promptfoo (اختبار + يدوي، ليس أتمتة كاملة).
+- قاعدة تقريبية للتكلفة: ابتداءً من نحو 50 prompt يستحق الأمر التفكير في الأتمتة. هذا تقدير وليس نقطة تعادل مقيسة.
+- **اختر وفق ثلاثة عوامل: عدد الـ prompts، وبيانات التقييم، واحتياجات التوسع.** التحسين اليدوي يعني إعادة كتابة الـ prompt بناءً على إخفاقات الاختبارات — تحكم مباشر لكنه لا يتوسع فوق ~50 prompt في الإنتاج. التحسين الآلي يستخدم frameworks (DSPy وTextGrad) لإعادة كتابة الـ prompts خوارزميًا — يتوسع لـ 1
+- **ثلاثة أدوات رئيسية تدعم التحسين الآلي أو شبه الآلي:** [أعلنت OpenAI في مارس 2026](https://openai.com/index/openai-to-acquire-promptfoo/) أنها ستستحوذ على Promptfoo، وذكرت أن المشروع سيبقى مفتوح المصدر.
+- مفتوحة المصدر؛ آخر إصدار على GitHub: ديسمبر 2024
+- مفتوحة المصدر (MIT)؛ جزء من OpenAI
+- **التكاليف التالية افتراضات توضيحية وليست قياسات.** وفق هذه الأرقام تتفوق الأتمتة على العمل اليدوي بعد عدد قليل من الـ prompts. عمليًا، تحدد البيانات المُصنَّفة والمقياس الموثوق متى تصبح مجدية، ولذلك تعتمد هذه الصفحة نحو 50 prompt قاعدةً تقريبية.
+- مثال على 60 prompt: الآلي = 2,000 + (60 × 200) = 14,000 دولار. اليدوي = 60 × 3,000 = 180,000 دولار، أي نحو 13 ضعفًا وفق هذه الافتراضات.
+- عدد قليل من الـ prompts ولا بيانات مُصنَّفة بعد: العمل اليدوي هو الطريق الأبسط، لأنك تستطيع البدء في اليوم نفسه.
+- تعتمد نقطة التعادل لديك أساسًا على جهد التصنيف وتكلفة API. احسبها بأرقامك قبل أن تقرر.
+- توقع أن تصلح الأتمتة مهمة سيئة التعريف — تستطيع أدوات التحسين في DSPy إعادة كتابة التعليمات وإضافة أمثلة few-shot، لكنك أنت من يحدد المهمة (التوقيع) وبنية البرنامج، مثل استخدام chain-of-thought.
+- الأتمتة قبل أوانها — قد يستغرق الإعداد والتصنيف وبناء المقياس وقتًا أطول من تعديل بضعة prompts يدويًا. دون نحو 30 prompt يكون التكرار اليدوي أسرع عادةً.
+- ما الفرق بين التحسين اليدوي والآلي للـ prompts؟
+- في التحسين اليدوي تقرأ المخرجات الفاشلة وتعيد كتابة الـ prompt بنفسك. في التحسين الآلي يولّد برنامج صيغًا متعددة ويقيّمها على أمثلة باستخدام مقياس ويحتفظ بأفضلها. اليدوي لا يحتاج إلى بيانات، أما الآلي فيحتاج إلى أمثلة ومقياس.
+- يتصل DSPy بمزودي نماذج كثيرين، منهم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. ويوفر أيضًا نوع إدخال للصور (dspy.Image) للنماذج التي تدعم الرؤية. راجع توثيق DSPy لمعرفة الدعم الحالي.
+- يتوقف ذلك على أداة التحسين والنموذج وعدد الأمثلة. يذكر [توثيق DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) أن الأدوات البسيطة مثل BootstrapFewShot لا تكلّف شيئًا يُذكر، بينما قد تنفق GEPA وMIPROv2 مئات الدولارات على استدعاءات النموذج في تشغيل واحد. حدّد ميزانية قبل البدء.
+- نعم. يستطيع DSPy حفظ التعليمات المُحسَّنة وأمثلة few-shot في ملف JSON تعيد تحميله في برنامج DSPy نفسه في الإنتاج. وإذا نسخت التعليمات يدويًا إلى نظام آخر فأعد الاختبار، لأن DSPy يضيف تنسيقه الخاص إلى الـ prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff، س.، وآخرون (2024). "تقرير الـ Prompt: مسح منهجي لتقنيات الـ Prompting." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- توثيق DSPy: اختيار أداة التحسين: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **프롬프트 최적화는 수동(직접 프롬프트를 재작성)이나 자동(프레임워크가 재작성)으로 수행할 수 있습니다.** 수동 최적화는 완전한 제어권을 제공하지만 프로덕션 프롬프트 ~50개까지만 확장됩니다. 자동 최적화(DSPy, TextGrad)는 100개 이상으로 확장되지만 레이블이 지정된 학습 데이터와 메트릭 정의가 필요합니다. 이 가이드는 각 방법을 언제 사용할지, 그리고 어떻게 함께 활용할지 설명합니다.
+- DSPy 옵티마이저는 후보 프롬프트를 생성하고 메트릭 점수가 더 높은 것을 남기며, 수동 재작성이 필요 없습니다
+- 메트릭을 기준으로 프롬프트를 최적화하는 Stanford 프레임워크. 프롬프트 100개 이상으로 확장. 메트릭 필요.
+- 도구: DSPy(연구 및 확장에 권장), TextGrad(고급/연구), Promptfoo(테스트 + 수동, 완전 자동화 아님).
+- 비용에 대한 경험칙: 프롬프트가 약 50개가 되면 자동화를 검토할 만합니다. 이는 추정치이며 측정한 손익분기점이 아닙니다.
+- **세 가지 요소를 기준으로 선택하십시오: 프롬프트 수, 평가 데이터, 확장 필요성.** 수동 최적화는 테스트 실패를 기반으로 프롬프트를 재작성하는 것으로, 직접 제어할 수 있지만 프로덕션 프롬프트 ~50개 이상으로는 확장되지 않습니다. 자동 최적화는 프레임워크(DSPy, TextGrad)를 사용하여 알고리즘으로 프롬프트를 재작성하며, 100개 이상으로 확장되지만 레이블 데이터와 메트릭이 필요합니다. 세 번째 검증 단계—[프롬프트 최적화 플랫폼](/features)을 이용해 동일한 프롬프트를 여러 모델에서 실행—은 프로덕션으로 확정
+- **자동 또는 반자동 최적화를 지원하는 세 가지 주요 도구:** OpenAI는 [2026년 3월](https://openai.com/index/openai-to-acquire-promptfoo/) Promptfoo 인수를 발표했으며, 프로젝트는 오픈소스로 유지된다고 밝혔습니다.
+- 오픈소스, GitHub 최신 릴리스 2024년 12월
+- **아래 비용은 설명을 위한 가정이며 측정값이 아닙니다.** 이 수치로 계산하면 프롬프트 몇 개만으로도 자동화가 수동 작업보다 저렴해집니다. 실제로는 레이블 데이터와 신뢰할 수 있는 메트릭이 있는지가 손익을 좌우하므로, 이 페이지는 약 50개를 경험칙으로 사용합니다.
+- 60개 프롬프트 계산 예: 자동화 = $2,000 + (60 × $200) = $14,000. 수동 = 60 × $3,000 = $180,000으로, 이 가정에서는 약 13배입니다.
+- 프롬프트가 적고 레이블 데이터가 아직 없다면, 당일 바로 시작할 수 있는 수동 작업이 더 간단합니다.
+- 손익분기점은 주로 레이블링 작업량과 API 비용에 달려 있습니다. 결정하기 전에 자체 수치로 계산하십시오.
+- 정의가 부실한 태스크를 자동화가 고쳐 줄 것이라는 기대 — DSPy 옵티마이저는 지시문을 다시 쓰고 few-shot 예시를 추가할 수 있지만, 태스크(시그니처)와 chain-of-thought 사용 여부 같은 프로그램 구조는 직접 정의해야 합니다.
+- 너무 이른 자동화 — 설정, 레이블링, 메트릭 작업은 프롬프트 몇 개를 손으로 고치는 것보다 오래 걸릴 수 있습니다. 약 30개 미만이면 대개 수동 반복이 더 빠릅니다.
+- 수동 프롬프트 최적화와 자동 최적화의 차이는 무엇입니까?
+- 수동 최적화에서는 실패한 출력을 읽고 직접 프롬프트를 다시 씁니다. 자동 최적화에서는 프로그램이 여러 변형을 생성하고 예시와 메트릭으로 점수를 매겨 가장 좋은 것을 남깁니다. 수동은 데이터가 필요 없지만 자동화에는 예시와 메트릭이 필요합니다.
+- DSPy는 OpenAI, Anthropic, Google, Ollama로 실행하는 로컬 모델 등 여러 모델 제공업체에 연결됩니다. 비전 지원 모델을 위한 이미지 입력 타입(dspy.Image)도 있습니다. 최신 지원 범위는 DSPy 문서에서 확인하십시오.
+- 옵티마이저, 모델, 예시 수에 따라 다릅니다. [DSPy 문서](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)에 따르면 BootstrapFewShot 같은 단순한 옵티마이저는 비용이 거의 들지 않지만, GEPA와 MIPROv2는 한 번의 실행에서 모델 호출에 수백 달러를 쓸 수 있습니다. 시작 전에 예산을 정하십시오.
+- 예. DSPy는 최적화된 지시문과 few-shot 예시를 JSON 파일로 저장할 수 있으며, 프로덕션에서 동일한 DSPy 프로그램에 다시 불러옵니다. 지시문을 다른 시스템에 직접 복사한다면 DSPy가 프롬프트에 자체 형식을 더하므로 다시 테스트하십시오.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy 문서: 옵티마이저 선택: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+
+## 2026-12-11 (vs HEAD)
+- Manual vs automated prompt optimization: when to iterate by hand and when to automate, based on prompt count and data. Decision framework and comparison.
+- **Prompt optimization can be manual (you rewrite the prompt) or automated (a framework rewrites it for you).** Manual optimization gives you control but scales only to ~50 production prompts. Automated optimization (DSPy, TextGrad) scales to 100+ prompts but requires labeled training data and metric
+- DSPy optimizers generate candidate prompts and keep the ones that score higher on your metric, without manual rewriting
+- Stanford framework that optimizes prompts against a metric. Scales to 100+ prompts. Requires metric.
+- Tools: DSPy (our suggestion for research and scale), TextGrad (advanced/research), Promptfoo (testing + manual, not full automation).
+- Cost rule of thumb: from about 50 prompts, automation is worth considering. This is an estimate, not a measured break-even.
+- **Choose based on three factors: prompt count, evaluation data, and scaling needs.** Manual optimization is rewriting a prompt based on test failures — it is direct control but does not scale beyond ~50 production prompts. Automated optimization uses frameworks (DSPy, TextGrad) to rewrite prompts al
+- **Three main tools support automated or semi-automated optimization:** OpenAI [announced in March 2026](https://openai.com/index/openai-to-acquire-promptfoo/) that it is acquiring Promptfoo and said the project stays open source.
+- Open source; last GitHub release Dec 2024
+- Open source (MIT); part of OpenAI
+- **The cost figures below are illustrative assumptions, not measurements.** On these numbers, automation overtakes manual work after only a few prompts. In practice, labeled data and a reliable metric decide when it pays off, which is why this page uses about 50 prompts as a rule of thumb.
+- Worked example at 60 prompts: automated = $2,000 + (60 × $200) = $14,000. Manual = 60 × $3,000 = $180,000, about 13× more on these assumptions.
+- Few prompts and no labeled data yet: manual work is the simpler route, because you can start the same day.
+- Your break-even depends mostly on labeling effort and API spend. Put your own numbers into the calculation before deciding.
+- Expecting automation to fix a badly defined task — DSPy optimizers can rewrite instructions and add few-shot examples, but you still define the task (signature) and the program structure, such as whether to use chain-of-thought.
+- Setting up automation too early — Setup, labeling and metric work can take longer than hand-editing a handful of prompts. Below about 30 prompts, manual iteration is usually the quicker route.
+- What is the difference between manual and automated prompt optimization?
+- In manual optimization, you read the failed outputs and rewrite the prompt yourself. In automated optimization, a program generates prompt variants, scores them against examples with a metric and keeps the best one. Manual work needs no dataset; automation needs examples and a metric.
+- DSPy connects to many model providers, including OpenAI, Anthropic, Google and local models served with Ollama. It also has an image input type (dspy.Image) for vision-capable models. Check the DSPy documentation for current support.
+- It depends on the optimizer, the model and the number of examples. The [DSPy documentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) says simple optimizers such as BootstrapFewShot cost almost nothing, while GEPA and MIPROv2 can spend hundreds of dollars in model calls on a sing
+- Yes. DSPy can save the optimized instructions and few-shot examples to a JSON file, which you load back into the same DSPy program in production. If you copy the instructions into another system by hand, test again, because DSPy adds its own formatting to the prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy documentation: choosing an optimizer: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- Manuelle vs automatisierte Prompt-Optimierung: Wann Sie von Hand optimieren und wann Sie automatisieren, je nach Prompt-Anzahl und Daten. Mit Vergleich.
+- **Prompt-Optimierung kann manuell erfolgen (Sie schreiben den Prompt um) oder automatisiert (ein Framework schreibt ihn für Sie um).** Manuelle Optimierung gibt Ihnen Kontrolle, skaliert aber nur bis ~50 Produktions-Prompts. Automatisierte Optimierung (DSPy, TextGrad) skaliert auf 100+ Prompts, erfo
+- DSPy-Optimierer erzeugen Prompt-Kandidaten und behalten die, die bei Ihrer Metrik besser abschneiden, ohne manuelles Umschreiben
+- Stanford-Framework, das Prompts anhand einer Metrik optimiert. Skaliert auf 100+ Prompts. Erfordert Metrik.
+- Tools: DSPy (unsere Empfehlung für Forschung und Skalierung), TextGrad (fortgeschritten/Forschung), Promptfoo (Testen + manuell, nicht vollständige Automatisierung).
+- Faustregel zu den Kosten: Ab etwa 50 Prompts lohnt es sich, Automatisierung zu prüfen. Das ist eine Schätzung, kein gemessener Breakeven.
+- **Drei Hauptwerkzeuge unterstützen automatisierte oder semi-automatisierte Optimierung:** OpenAI hat [im März 2026 angekündigt](https://openai.com/index/openai-to-acquire-promptfoo/), Promptfoo zu übernehmen, und erklärt, dass das Projekt Open Source bleibt.
+- Open Source; letztes GitHub-Release Dez. 2024
+- Open Source (MIT); Teil von OpenAI
+- **Die folgenden Kosten sind beispielhafte Annahmen, keine Messwerte.** Rechnerisch überholt die Automatisierung die manuelle Arbeit schon nach wenigen Prompts. In der Praxis entscheiden gelabelte Daten und eine verlässliche Metrik, wann sie sich lohnt. Deshalb nutzt diese Seite etwa 50 Prompts als F
+- Rechenbeispiel mit 60 Prompts: automatisiert = 2.000 EUR + (60 × 200 EUR) = 14.000 EUR. Manuell = 60 × 3.000 EUR = 180.000 EUR, unter diesen Annahmen rund 13-mal so viel.
+- Wenige Prompts und noch keine gelabelten Daten: Manuelle Arbeit ist der einfachere Weg, weil Sie noch am selben Tag beginnen können.
+- Ihr Breakeven hängt vor allem vom Labeling-Aufwand und den API-Ausgaben ab. Rechnen Sie mit Ihren eigenen Zahlen, bevor Sie entscheiden.
+- Erwarten, dass Automatisierung eine schlecht definierte Aufgabe repariert — DSPy-Optimierer können Anweisungen umschreiben und Few-Shot-Beispiele ergänzen, aber Aufgabe (Signature) und Programmstruktur, etwa den Einsatz von Chain-of-Thought, legen Sie selbst fest.
+- Zu früh automatisieren — Setup, Labeling und Metrik-Arbeit können länger dauern, als eine Handvoll Prompts manuell zu überarbeiten. Unter etwa 30 Prompts ist manuelle Iteration meist der schnellere Weg.
+- Was ist der Unterschied zwischen manueller und automatisierter Prompt-Optimierung?
+- Bei der manuellen Optimierung lesen Sie die fehlerhaften Ausgaben und schreiben den Prompt selbst um. Bei der automatisierten Optimierung erzeugt ein Programm Prompt-Varianten, bewertet sie anhand von Beispielen mit einer Metrik und behält die beste. Manuell geht ohne Datensatz; die Automatisierung 
+- DSPy lässt sich mit vielen Modellanbietern verbinden, darunter OpenAI, Anthropic, Google und lokale Modelle über Ollama. Für bildfähige Modelle gibt es zudem einen Bild-Eingabetyp (dspy.Image). Den aktuellen Stand finden Sie in der DSPy-Dokumentation.
+- Das hängt vom Optimierer, vom Modell und von der Zahl der Beispiele ab. Laut [DSPy-Dokumentation](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) kosten einfache Optimierer wie BootstrapFewShot fast nichts, während GEPA und MIPROv2 in einem einzigen Lauf Hunderte Dollar an Modellaufruf
+- Ja. DSPy kann die optimierten Anweisungen und Few-Shot-Beispiele in einer JSON-Datei speichern, die Sie in der Produktion wieder in dasselbe DSPy-Programm laden. Wenn Sie die Anweisungen von Hand in ein anderes System kopieren, testen Sie erneut, denn DSPy ergänzt den Prompt um eigene Formatierung.
+- Ja, sobald Ihre Beispiele personenbezogene Daten enthalten. Verarbeitet ein externer API-Anbieter diese Daten in Ihrem Auftrag, ist in der Regel ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig. Dokumentieren Sie, wo die Daten liegen, wer darauf zugreift und wie lange sie gespeichert werden
+- Ja, wenn genügend gelabelte Beispiele und eine klare Metrik vorliegen. Sinnvoll ist ein hybrider Einstieg: Kern-Prompts manuell, DSPy sobald etwa 50 Beispiele vorhanden sind. Welche Sicherheits- oder Branchenanforderungen gelten, hängt vom Einsatz ab und sollte vorab geprüft werden.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: „OpenAI to acquire Promptfoo“: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy-Dokumentation: Wahl des Optimierers: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **La optimización de prompts puede ser manual (tú reescribes el prompt) o automatizada (un framework lo reescribe por ti).** La optimización manual te da control pero escala solo hasta ~50 prompts en producción. La optimización automatizada (DSPy, TextGrad) escala a 100+ prompts pero requiere datos 
+- Los optimizadores de DSPy generan prompts candidatos y conservan los que puntúan mejor en tu métrica, sin reescritura manual
+- Framework de Stanford que optimiza prompts según una métrica. Escala a 100+ prompts. Requiere una métrica.
+- Herramientas: DSPy (nuestra sugerencia para investigación y escala), TextGrad (avanzado/investigación), Promptfoo (testing + manual, no automatización completa).
+- Regla orientativa de coste: a partir de unos 50 prompts conviene plantearse la automatización. Es una estimación, no un punto de equilibrio medido.
+- **Elige según tres factores: número de prompts, datos de evaluación y necesidades de escala.** La optimización manual es reescribir un prompt basado en fallos de tests — es control directo pero no escala más allá de ~50 prompts en producción. La optimización automatizada usa frameworks (DSPy, TextGr
+- **Tres herramientas principales soportan la optimización automatizada o semi-automatizada:** OpenAI [anunció en marzo de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que va a adquirir Promptfoo y señaló que el proyecto seguirá siendo open source.
+- Open source; última versión en GitHub: dic. 2024
+- Open source (MIT); parte de OpenAI
+- **Los costes siguientes son supuestos ilustrativos, no mediciones.** Con estas cifras, la automatización supera al trabajo manual tras muy pocos prompts. En la práctica, los datos etiquetados y una métrica fiable deciden cuándo compensa; por eso esta página usa unos 50 prompts como regla orientativa
+- Ejemplo con 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, unas 13 veces más con estos supuestos.
+- Pocos prompts y sin datos etiquetados todavía: el trabajo manual es la vía más sencilla, porque puedes empezar el mismo día.
+- Tu punto de equilibrio depende sobre todo del esfuerzo de etiquetado y del gasto en API. Haz el cálculo con tus propias cifras antes de decidir.
+- Esperar que la automatización arregle una tarea mal definida — los optimizadores de DSPy pueden reescribir instrucciones y añadir ejemplos few-shot, pero tú sigues definiendo la tarea (firma) y la estructura del programa, por ejemplo si usar chain-of-thought.
+- Automatizar demasiado pronto — configurar, etiquetar y definir métricas puede llevar más tiempo que editar a mano unos pocos prompts. Por debajo de unos 30 prompts, la iteración manual suele ser más rápida.
+- ¿Cuál es la diferencia entre la optimización manual y la automatizada de prompts?
+- En la optimización manual lees las respuestas fallidas y reescribes tú el prompt. En la automatizada, un programa genera variantes, las puntúa con una métrica sobre ejemplos y conserva la mejor. La manual no necesita datos; la automatizada necesita ejemplos y una métrica.
+- DSPy se conecta con muchos proveedores de modelos, entre ellos OpenAI, Anthropic, Google y modelos locales servidos con Ollama. También tiene un tipo de entrada de imagen (dspy.Image) para modelos con visión. Consulta la documentación de DSPy para ver el soporte actual.
+- Depende del optimizador, del modelo y del número de ejemplos. La [documentación de DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indica que los optimizadores sencillos como BootstrapFewShot cuestan casi nada, mientras que GEPA y MIPROv2 pueden gastar cientos de dólares en llama
+- Sí. DSPy puede guardar las instrucciones optimizadas y los ejemplos few-shot en un archivo JSON, que vuelves a cargar en el mismo programa DSPy en producción. Si copias las instrucciones a mano en otro sistema, vuelve a probarlas, porque DSPy añade su propio formato al prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentación de DSPy: elección del optimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- Otimização manual vs automatizada de prompts: quando iterar à mão e quando automatizar, conforme o número de prompts e os dados. Com comparação.
+- **A otimização de prompts pode ser manual (você reescreve o prompt) ou automatizada (um framework reescreve por você).** A otimização manual oferece controle, mas escala somente até ~50 prompts em produção. A otimização automatizada (DSPy, TextGrad) escala para 100+ prompts, mas requer dados de trei
+- Os otimizadores do DSPy geram prompts candidatos e mantêm os que pontuam melhor na sua métrica, sem reescrita manual
+- Framework de Stanford que otimiza prompts com base em uma métrica. Escala para 100+ prompts. Requer uma métrica.
+- Ferramentas: DSPy (nossa sugestão para pesquisa e escala), TextGrad (avançado/pesquisa), Promptfoo (testes + manual, não automação completa).
+- Regra prática de custo: a partir de uns 50 prompts, vale a pena considerar a automação. É uma estimativa, não um ponto de equilíbrio medido.
+- **Escolha com base em três fatores: número de prompts, dados de avaliação e necessidades de escala.** A otimização manual é reescrever um prompt com base em falhas de testes — é controle direto, mas não escala além de ~50 prompts em produção. A otimização automatizada usa frameworks (DSPy, TextGrad)
+- **Três ferramentas principais suportam a otimização automatizada ou semi-automatizada:** A OpenAI [anunciou em março de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) que vai adquirir o Promptfoo e afirmou que o projeto continua open source.
+- Código aberto; última versão no GitHub: dez. 2024
+- Código aberto (MIT); parte da OpenAI
+- **Os custos abaixo são premissas ilustrativas, não medições.** Com esses números, a automação supera o trabalho manual depois de poucos prompts. Na prática, dados rotulados e uma métrica confiável definem quando ela compensa; por isso esta página usa uns 50 prompts como regra prática.
+- Exemplo com 60 prompts: automatizado = $2.000 + (60 × $200) = $14.000. Manual = 60 × $3.000 = $180.000, cerca de 13 vezes mais com essas premissas.
+- Poucos prompts e ainda sem dados rotulados: o trabalho manual é o caminho mais simples, porque você pode começar no mesmo dia.
+- Seu ponto de equilíbrio depende principalmente do esforço de rotulagem e do gasto com API. Faça a conta com seus próprios números antes de decidir.
+- Esperar que a automação conserte uma tarefa mal definida — os otimizadores do DSPy podem reescrever instruções e adicionar exemplos few-shot, mas você ainda define a tarefa (assinatura) e a estrutura do programa, como usar ou não chain-of-thought.
+- Automatizar cedo demais — configuração, rotulagem e métricas podem levar mais tempo do que editar à mão alguns prompts. Abaixo de uns 30 prompts, a iteração manual costuma ser mais rápida.
+- Qual é a diferença entre otimização manual e automatizada de prompts?
+- Na otimização manual, você lê as saídas com falha e reescreve o prompt. Na automatizada, um programa gera variantes, avalia cada uma com uma métrica sobre exemplos e mantém a melhor. A manual não precisa de dados; a automatizada precisa de exemplos e de uma métrica.
+- O DSPy se conecta a vários provedores de modelos, incluindo OpenAI, Anthropic, Google e modelos locais servidos com Ollama. Também tem um tipo de entrada de imagem (dspy.Image) para modelos com visão. Consulte a documentação do DSPy para ver o suporte atual.
+- Depende do otimizador, do modelo e do número de exemplos. A [documentação do DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) diz que otimizadores simples, como o BootstrapFewShot, custam quase nada, enquanto GEPA e MIPROv2 podem gastar centenas de dólares em chamadas ao modelo em
+- Sim. O DSPy pode salvar as instruções otimizadas e os exemplos few-shot em um arquivo JSON, que você carrega no mesmo programa DSPy em produção. Se copiar as instruções à mão para outro sistema, teste novamente, porque o DSPy adiciona a própria formatação ao prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentação do DSPy: escolha do otimizador: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- Optimisation de prompts manuelle ou automatisée : quand itérer à la main et quand automatiser, selon le nombre de prompts et vos données.
+- **L\'optimisation de prompts peut être manuelle (vous réécrivez le prompt) ou automatisée (un framework le réécrit pour vous).** L\'optimisation manuelle vous donne du contrôle mais ne s\'étend qu\'à ~50 prompts de production. L\'optimisation automatisée (DSPy, TextGrad) s\'étend à 100+ prompts mais
+- Les optimiseurs DSPy génèrent des prompts candidats et gardent ceux qui obtiennent un meilleur score sur votre métrique, sans réécriture manuelle
+- Framework de Stanford qui optimise les prompts selon une métrique. S\'étend à 100+ prompts. Nécessite une métrique.
+- Outils : DSPy (notre suggestion pour la recherche et le passage à l\'échelle), TextGrad (avancé/recherche), Promptfoo (test + manuel, pas automatisation complète).
+- Repère de coût : à partir d\'environ 50 prompts, l\'automatisation mérite d\'être envisagée. C\'est une estimation, pas un seuil de rentabilité mesuré.
+- **Trois outils principaux supportent l\'optimisation automatisée ou semi-automatisée :** OpenAI a [annoncé en mars 2026](https://openai.com/index/openai-to-acquire-promptfoo/) l\'acquisition de Promptfoo et indiqué que le projet reste open source.
+- Open source ; dernière version GitHub : déc. 2024
+- Open source (MIT) ; fait partie d\'OpenAI
+- **Les coûts ci-dessous sont des hypothèses illustratives, pas des mesures.** Avec ces chiffres, l\'automatisation dépasse le travail manuel après quelques prompts seulement. En pratique, les données étiquetées et une métrique fiable décident du moment où elle devient rentable ; cette page retient do
+- Exemple avec 60 prompts : automatisé = 2 000 EUR + (60 × 200 EUR) = 14 000 EUR. Manuel = 60 × 3 000 EUR = 180 000 EUR, soit environ 13 fois plus avec ces hypothèses.
+- Peu de prompts et pas encore de données étiquetées : le travail manuel est la voie la plus simple, car vous pouvez commencer le jour même.
+- Votre seuil de rentabilité dépend surtout de l\'effort d\'étiquetage et des dépenses d\'API. Faites le calcul avec vos propres chiffres avant de décider.
+- Exécuter DSPy sans données étiquetées — DSPy apprend des exemples. Sans 50+ paires (entrée, sortie) étiquetées, il entraîne sur bruit. Commencez par 10–20 optimisations manuelles, documentez paires, utilisez-les comme ensemble d\'entraînement.
+- Attendre de l\'automatisation qu\'elle répare une tâche mal définie — les optimiseurs DSPy peuvent réécrire les instructions et ajouter des exemples few-shot, mais vous définissez toujours la tâche (signature) et la structure du programme, par exemple l\'usage du chain-of-thought.
+- Automatiser trop tôt — la mise en place, l\'étiquetage et la métrique peuvent prendre plus de temps que retoucher à la main quelques prompts. Sous environ 30 prompts, l\'itération manuelle est généralement plus rapide.
+- Quelle est la différence entre optimisation manuelle et automatisée des prompts ?
+- En optimisation manuelle, vous lisez les réponses ratées et réécrivez vous-même le prompt. En optimisation automatisée, un programme génère des variantes, les note sur des exemples avec une métrique et garde la meilleure. Le manuel ne demande aucun jeu de données ; l\'automatisation exige des exempl
+- DSPy se connecte à de nombreux fournisseurs, dont OpenAI, Anthropic, Google et des modèles locaux servis par Ollama. Il propose aussi un type d\'entrée image (dspy.Image) pour les modèles dotés de vision. Consultez la documentation DSPy pour la prise en charge actuelle.
+- Cela dépend de l\'optimiseur, du modèle et du nombre d\'exemples. La [documentation DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) indique que les optimiseurs simples comme BootstrapFewShot ne coûtent presque rien, alors que GEPA et MIPROv2 peuvent dépenser des centaines de doll
+- Oui. DSPy peut enregistrer les instructions optimisées et les exemples few-shot dans un fichier JSON, que vous rechargez dans le même programme DSPy en production. Si vous copiez les instructions à la main dans un autre système, testez à nouveau, car DSPy ajoute sa propre mise en forme au prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI : « OpenAI to acquire Promptfoo »: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- Documentation DSPy : choisir un optimiseur: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **プロンプト最適化はマニュアル（自分で書き直す）か自動（フレームワークが書き直す）です。** マニュアルは完全な制御が得られますが、~50個の本番プロンプトまでしかスケールしません。自動最適化（DSPy、TextGrad）は100個以上にスケールしますが、ラベル付きトレーニングデータとメトリクス定義が必要です。このガイドでは、どちらをいつ使うか、どう組み合わせるかを説明します。
+- DSPyのオプティマイザは候補プロンプトを生成し、評価指標のスコアが高いものを残します。手作業の書き直しは不要です
+- 評価指標に基づいてプロンプトを最適化するスタンフォード大学のフレームワーク。100個以上のプロンプトにスケール。メトリクス必須。
+- ツール：DSPy(研究とスケーリングにおすすめ)、TextGrad(先進的・研究)、Promptfoo(テスト + マニュアル、完全自動化ではない)。
+- コストの目安：プロンプトが50件前後になったら自動化を検討する価値があります。これは推定であり、実測した損益分岐点ではありません。
+- **自動または半自動最適化をサポート3つの主ツール：**OpenAIは[2026年3月に](https://openai.com/index/openai-to-acquire-promptfoo/)Promptfooの買収を発表し、プロジェクトはオープンソースのままにすると述べています。
+- オープンソース。GitHub最新リリースは2024年12月
+- **以下の費用は説明用の仮定で、実測値ではありません。** この数字では、数件のプロンプトで自動化のほうが安くなります。実際には、ラベル付きデータと信頼できる評価指標がそろうかで採算が決まります。そのため本ページでは約50件を目安にしています。
+- 60件の計算例：自動化 = $2,000 + (60 × $200) = $14,000。マニュアル = 60 × $3,000 = $180,000で、この仮定では約13倍です。
+- プロンプトが少なく、ラベル付きデータもまだない場合：その日から始められるマニュアル作業のほうが簡単です。
+- 損益分岐点は主にラベル付けの手間とAPI費用で決まります。判断する前に自社の数字で計算してください。
+- 定義があいまいなタスクを自動化で直せると期待する — DSPyのオプティマイザは指示文の書き換えやfew-shot例の追加ができますが、タスク（シグネチャ）やchain-of-thoughtを使うかといったプログラム構造は自分で定義します。
+- 早すぎる自動化 — セットアップ、ラベル付け、評価指標の作成は、数件のプロンプトを手で直すより時間がかかることがあります。30件未満なら、マニュアルの反復のほうが通常は早く済みます。
+- マニュアルと自動のプロンプト最適化の違いは何ですか？
+- マニュアル最適化では、失敗した出力を読んで自分でプロンプトを書き直します。自動最適化では、プログラムが複数の案を生成し、例と評価指標で採点して最良のものを残します。マニュアルはデータ不要ですが、自動化には例と評価指標が必要です。
+- DSPyはOpenAI、Anthropic、Google、Ollamaで動かすローカルモデルなど、多くのモデル提供元に接続できます。画像対応モデル向けの画像入力型（dspy.Image）もあります。最新の対応状況はDSPyのドキュメントで確認してください。
+- オプティマイザ、モデル、例の数によって異なります。[DSPyのドキュメント](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)によると、BootstrapFewShotのような単純なオプティマイザはほとんど費用がかからない一方、GEPAやMIPROv2は1回の実行でモデル呼び出しに数百ドルを使うことがあります。開始前に予算を決めてください。
+- はい。DSPyは最適化した指示とfew-shot例をJSONファイルに保存でき、本番で同じDSPyプログラムに読み込めます。指示を手作業で別のシステムにコピーする場合は、DSPyがプロンプトに独自の書式を加えるため、再テストしてください。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI「OpenAI to acquire Promptfoo」: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPyドキュメント：オプティマイザの選び方: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **提示词优化可以是手动（自己重写提示词）或自动（框架为你重写）。** 手动优化让你拥有完全控制，但只能扩展到约50个生产提示词。自动优化（DSPy、TextGrad）能扩展到100个以上，但需要标记的训练数据和指标定义。本指南展示何时使用每种方法，以及它们如何协作。
+- DSPy优化器会生成候选提示词，保留在你的指标上得分更高的版本，无需手动改写
+- 根据指标优化提示词的斯坦福框架。扩展到100个以上提示词。需要指标。
+- 工具：DSPy（研究和扩展场景推荐）、TextGrad（先进/研究）、Promptfoo（测试 + 手动，不是完全自动化）。
+- 成本经验法则：提示词达到约50个时，值得考虑自动化。这是估计值，并非实测的盈亏平衡点。
+- **三个主要工具支持自动或半自动优化：**OpenAI于[2026年3月宣布](https://openai.com/index/openai-to-acquire-promptfoo/)收购Promptfoo，并表示该项目将继续开源。
+- **以下成本为示例假设，并非实测数据。** 按这些数字计算，只需几个提示词，自动化就比手动便宜。实际上，能否划算取决于是否有标注数据和可靠的指标，因此本页以约50个提示词作为经验法则。
+- 以60个提示词为例：自动化 = $2,000 + (60 × $200) = $14,000。手动 = 60 × $3,000 = $180,000，按此假设约为13倍。
+- 提示词很少且还没有标注数据：手动方式更简单，当天就能开始。
+- 盈亏平衡点主要取决于标注工作量和API开销。决定之前，请用自己的数字算一遍。
+- 指望自动化修好定义不清的任务——DSPy优化器可以改写指令并添加few-shot示例，但任务（签名）和程序结构（例如是否使用思维链）仍需你来定义。
+- 过早自动化——搭建、标注和制定指标花的时间，可能超过手动修改几个提示词。少于约30个提示词时，手动迭代通常更快。
+- 手动优化是你查看失败的输出，然后自己改写提示词。自动优化是由程序生成多个提示词版本，用示例和指标打分，保留最好的一个。手动不需要数据集；自动化需要示例和指标。
+- DSPy可连接多家模型提供商，包括OpenAI、Anthropic、Google，以及通过Ollama运行的本地模型。它还提供图像输入类型（dspy.Image），用于支持视觉的模型。当前支持情况请查阅DSPy文档。
+- 取决于优化器、模型和示例数量。[DSPy文档](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)称，BootstrapFewShot这类简单优化器几乎不花钱，而GEPA和MIPROv2单次运行的模型调用费用可达数百美元。开始前请先设定预算。
+- 能。DSPy可以把优化后的指令和few-shot示例保存为JSON文件，在生产环境中加载回同一个DSPy程序。如果手动把指令复制到其他系统，请重新测试，因为DSPy会在提示词中加入自己的格式。
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI：《OpenAI to acquire Promptfoo》: [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy文档：如何选择优化器: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **يمكن تحسين الـ prompts يدويًا (تُعيد أنت كتابة الـ prompt) أو تلقائيًا (يُعيد framework كتابته نيابةً عنك).** التحسين اليدوي يمنحك تحكمًا كاملًا لكنه لا يتوسع إلا حتى ~50 prompt في الإنتاج. التحسين الآلي (DSPy وTextGrad) يتوسع لـ 100+ prompt لكنه يستلزم بيانات تدريب مُصنَّفة وتعريفات مقاييس واضحة.
+- تولّد أدوات التحسين في DSPy صيغًا مرشحة وتحتفظ بالأعلى درجة على مقياسك، دون إعادة كتابة يدوية
+- إطار من Stanford يحسّن الـ prompts وفق مقياس. يتوسع لـ 100+ prompt. يتطلب مقياسًا واحدًا.
+- الأدوات: DSPy (اقتراحنا للأبحاث والتوسع)، TextGrad (متقدم/أبحاث)، Promptfoo (اختبار + يدوي، ليس أتمتة كاملة).
+- قاعدة تقريبية للتكلفة: ابتداءً من نحو 50 prompt يستحق الأمر التفكير في الأتمتة. هذا تقدير وليس نقطة تعادل مقيسة.
+- **اختر وفق ثلاثة عوامل: عدد الـ prompts، وبيانات التقييم، واحتياجات التوسع.** التحسين اليدوي يعني إعادة كتابة الـ prompt بناءً على إخفاقات الاختبارات — تحكم مباشر لكنه لا يتوسع فوق ~50 prompt في الإنتاج. التحسين الآلي يستخدم frameworks (DSPy وTextGrad) لإعادة كتابة الـ prompts خوارزميًا — يتوسع لـ 1
+- **ثلاثة أدوات رئيسية تدعم التحسين الآلي أو شبه الآلي:** [أعلنت OpenAI في مارس 2026](https://openai.com/index/openai-to-acquire-promptfoo/) أنها ستستحوذ على Promptfoo، وذكرت أن المشروع سيبقى مفتوح المصدر.
+- مفتوحة المصدر؛ آخر إصدار على GitHub: ديسمبر 2024
+- مفتوحة المصدر (MIT)؛ جزء من OpenAI
+- **التكاليف التالية افتراضات توضيحية وليست قياسات.** وفق هذه الأرقام تتفوق الأتمتة على العمل اليدوي بعد عدد قليل من الـ prompts. عمليًا، تحدد البيانات المُصنَّفة والمقياس الموثوق متى تصبح مجدية، ولذلك تعتمد هذه الصفحة نحو 50 prompt قاعدةً تقريبية.
+- مثال على 60 prompt: الآلي = 2,000 + (60 × 200) = 14,000 دولار. اليدوي = 60 × 3,000 = 180,000 دولار، أي نحو 13 ضعفًا وفق هذه الافتراضات.
+- عدد قليل من الـ prompts ولا بيانات مُصنَّفة بعد: العمل اليدوي هو الطريق الأبسط، لأنك تستطيع البدء في اليوم نفسه.
+- تعتمد نقطة التعادل لديك أساسًا على جهد التصنيف وتكلفة API. احسبها بأرقامك قبل أن تقرر.
+- توقع أن تصلح الأتمتة مهمة سيئة التعريف — تستطيع أدوات التحسين في DSPy إعادة كتابة التعليمات وإضافة أمثلة few-shot، لكنك أنت من يحدد المهمة (التوقيع) وبنية البرنامج، مثل استخدام chain-of-thought.
+- الأتمتة قبل أوانها — قد يستغرق الإعداد والتصنيف وبناء المقياس وقتًا أطول من تعديل بضعة prompts يدويًا. دون نحو 30 prompt يكون التكرار اليدوي أسرع عادةً.
+- ما الفرق بين التحسين اليدوي والآلي للـ prompts؟
+- في التحسين اليدوي تقرأ المخرجات الفاشلة وتعيد كتابة الـ prompt بنفسك. في التحسين الآلي يولّد برنامج صيغًا متعددة ويقيّمها على أمثلة باستخدام مقياس ويحتفظ بأفضلها. اليدوي لا يحتاج إلى بيانات، أما الآلي فيحتاج إلى أمثلة ومقياس.
+- يتصل DSPy بمزودي نماذج كثيرين، منهم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. ويوفر أيضًا نوع إدخال للصور (dspy.Image) للنماذج التي تدعم الرؤية. راجع توثيق DSPy لمعرفة الدعم الحالي.
+- يتوقف ذلك على أداة التحسين والنموذج وعدد الأمثلة. يذكر [توثيق DSPy](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/) أن الأدوات البسيطة مثل BootstrapFewShot لا تكلّف شيئًا يُذكر، بينما قد تنفق GEPA وMIPROv2 مئات الدولارات على استدعاءات النموذج في تشغيل واحد. حدّد ميزانية قبل البدء.
+- نعم. يستطيع DSPy حفظ التعليمات المُحسَّنة وأمثلة few-shot في ملف JSON تعيد تحميله في برنامج DSPy نفسه في الإنتاج. وإذا نسخت التعليمات يدويًا إلى نظام آخر فأعد الاختبار، لأن DSPy يضيف تنسيقه الخاص إلى الـ prompt.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff، س.، وآخرون (2024). "تقرير الـ Prompt: مسح منهجي لتقنيات الـ Prompting." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- توثيق DSPy: اختيار أداة التحسين: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
+- **프롬프트 최적화는 수동(직접 프롬프트를 재작성)이나 자동(프레임워크가 재작성)으로 수행할 수 있습니다.** 수동 최적화는 완전한 제어권을 제공하지만 프로덕션 프롬프트 ~50개까지만 확장됩니다. 자동 최적화(DSPy, TextGrad)는 100개 이상으로 확장되지만 레이블이 지정된 학습 데이터와 메트릭 정의가 필요합니다. 이 가이드는 각 방법을 언제 사용할지, 그리고 어떻게 함께 활용할지 설명합니다.
+- DSPy 옵티마이저는 후보 프롬프트를 생성하고 메트릭 점수가 더 높은 것을 남기며, 수동 재작성이 필요 없습니다
+- 메트릭을 기준으로 프롬프트를 최적화하는 Stanford 프레임워크. 프롬프트 100개 이상으로 확장. 메트릭 필요.
+- 도구: DSPy(연구 및 확장에 권장), TextGrad(고급/연구), Promptfoo(테스트 + 수동, 완전 자동화 아님).
+- 비용에 대한 경험칙: 프롬프트가 약 50개가 되면 자동화를 검토할 만합니다. 이는 추정치이며 측정한 손익분기점이 아닙니다.
+- **세 가지 요소를 기준으로 선택하십시오: 프롬프트 수, 평가 데이터, 확장 필요성.** 수동 최적화는 테스트 실패를 기반으로 프롬프트를 재작성하는 것으로, 직접 제어할 수 있지만 프로덕션 프롬프트 ~50개 이상으로는 확장되지 않습니다. 자동 최적화는 프레임워크(DSPy, TextGrad)를 사용하여 알고리즘으로 프롬프트를 재작성하며, 100개 이상으로 확장되지만 레이블 데이터와 메트릭이 필요합니다. 세 번째 검증 단계—[프롬프트 최적화 플랫폼](/features)을 이용해 동일한 프롬프트를 여러 모델에서 실행—은 프로덕션으로 확정
+- **자동 또는 반자동 최적화를 지원하는 세 가지 주요 도구:** OpenAI는 [2026년 3월](https://openai.com/index/openai-to-acquire-promptfoo/) Promptfoo 인수를 발표했으며, 프로젝트는 오픈소스로 유지된다고 밝혔습니다.
+- 오픈소스, GitHub 최신 릴리스 2024년 12월
+- **아래 비용은 설명을 위한 가정이며 측정값이 아닙니다.** 이 수치로 계산하면 프롬프트 몇 개만으로도 자동화가 수동 작업보다 저렴해집니다. 실제로는 레이블 데이터와 신뢰할 수 있는 메트릭이 있는지가 손익을 좌우하므로, 이 페이지는 약 50개를 경험칙으로 사용합니다.
+- 60개 프롬프트 계산 예: 자동화 = $2,000 + (60 × $200) = $14,000. 수동 = 60 × $3,000 = $180,000으로, 이 가정에서는 약 13배입니다.
+- 프롬프트가 적고 레이블 데이터가 아직 없다면, 당일 바로 시작할 수 있는 수동 작업이 더 간단합니다.
+- 손익분기점은 주로 레이블링 작업량과 API 비용에 달려 있습니다. 결정하기 전에 자체 수치로 계산하십시오.
+- 정의가 부실한 태스크를 자동화가 고쳐 줄 것이라는 기대 — DSPy 옵티마이저는 지시문을 다시 쓰고 few-shot 예시를 추가할 수 있지만, 태스크(시그니처)와 chain-of-thought 사용 여부 같은 프로그램 구조는 직접 정의해야 합니다.
+- 너무 이른 자동화 — 설정, 레이블링, 메트릭 작업은 프롬프트 몇 개를 손으로 고치는 것보다 오래 걸릴 수 있습니다. 약 30개 미만이면 대개 수동 반복이 더 빠릅니다.
+- 수동 프롬프트 최적화와 자동 최적화의 차이는 무엇입니까?
+- 수동 최적화에서는 실패한 출력을 읽고 직접 프롬프트를 다시 씁니다. 자동 최적화에서는 프로그램이 여러 변형을 생성하고 예시와 메트릭으로 점수를 매겨 가장 좋은 것을 남깁니다. 수동은 데이터가 필요 없지만 자동화에는 예시와 메트릭이 필요합니다.
+- DSPy는 OpenAI, Anthropic, Google, Ollama로 실행하는 로컬 모델 등 여러 모델 제공업체에 연결됩니다. 비전 지원 모델을 위한 이미지 입력 타입(dspy.Image)도 있습니다. 최신 지원 범위는 DSPy 문서에서 확인하십시오.
+- 옵티마이저, 모델, 예시 수에 따라 다릅니다. [DSPy 문서](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)에 따르면 BootstrapFewShot 같은 단순한 옵티마이저는 비용이 거의 들지 않지만, GEPA와 MIPROv2는 한 번의 실행에서 모델 호출에 수백 달러를 쓸 수 있습니다. 시작 전에 예산을 정하십시오.
+- 예. DSPy는 최적화된 지시문과 few-shot 예시를 JSON 파일로 저장할 수 있으며, 프로덕션에서 동일한 DSPy 프로그램에 다시 불러옵니다. 지시문을 다른 시스템에 직접 복사한다면 DSPy가 프롬프트에 자체 형식을 더하므로 다시 테스트하십시오.
+- Khattab, O., et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." [arXiv:2310.03714](https://arxiv.org/abs/2310.03714)
+- Yuksekgonul, M., et al. (2024). "TextGrad: Automatic "Differentiation" via Text." [arXiv:2406.07496](https://arxiv.org/abs/2406.07496)
+- Schulhoff, S., et al. (2024). "The Prompt Report: A Systematic Survey of Prompting Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608)
+- OpenAI: "OpenAI to acquire Promptfoo": [openai.com](https://openai.com/index/openai-to-acquire-promptfoo/)
+- DSPy 문서: 옵티마이저 선택: [dspy.ai](https://dspy.ai/current/diving-deeper/choosing-an-optimizer/)
