@@ -61224,5 +61224,32 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "fa433b16-5588-4042-9435-75a07ad9ca1b",
+    "slug": "/local-llms/local-llm-openai-compatible-api",
+    "date": "2026-12-11T18:15:26.114Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Official LM Studio & Ollama OpenAI API Docs (2026)",
+        "new": "LM Studio & Ollama OpenAI-Compatible API Guide (2026)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: title/meta cover vLLM and llama-server, GSC queries on localhost:1234 / llama-server / LM Studio API / exposing a local API",
+    "queries": [
+      "http://localhost:1234/v1",
+      "lm studio api",
+      "llama-server openai compatible api",
+      "how do i expose a local llm api?"
+    ],
+    "baseline": {
+      "position": 10.97,
+      "impressions": 8871,
+      "clicks": 8,
+      "ctr": 0.0009018149024912637,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
