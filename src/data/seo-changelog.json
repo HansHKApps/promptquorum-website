@@ -50115,5 +50115,40 @@
       "period": "90d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "b7058320-8429-4c68-91da-890e8e0f75bf",
+    "slug": "/prompt-bites/best-vpn-downloading-ai-models",
+    "date": "2026-12-11T17:13:21.287Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "5 Best VPNs for Downloading AI Models (2026)",
+        "new": "Best VPN for AI Model Downloads: 5 Compared (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Top 5 VPNs for AI model downloads 2026: ProtonVPN (audited, free tier), Mullvad (anonymous), NordVPN (9,300+ servers, 137+ countries), Surfshark (cheapest ~$2.49/mo), ExpressVPN (fastest, from $2.49/mo).",
+        "new": "Five VPNs for AI model downloads compared: ProtonVPN, Mullvad, NordVPN, Surfshark and ExpressVPN, with audits, server counts, prices and legal limits."
+      },
+      {
+        "field": "faq",
+        "old": "6 FAQs",
+        "new": "7 FAQs; added legality question, rewrote free-VPN, speed and server-count answers"
+      }
+    ],
+    "reason": "full refresh: vendor facts corrected, speed claim removed, local-law note and legality FAQ added",
+    "queries": [
+      "best vpn for ai",
+      "vpn for ai"
+    ],
+    "baseline": {
+      "position": 5.47,
+      "impressions": 876,
+      "clicks": 9,
+      "ctr": 0.010273972602739725,
+      "period": "90d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
