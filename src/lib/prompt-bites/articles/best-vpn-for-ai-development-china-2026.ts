@@ -1,4 +1,4 @@
-// Prompt Bite — Best VPN for AI Development in China 2026
+// Prompt Bite — VPN rules in China for AI developers (informational; no VPN promotion, owner 2026-12-11)
 // Slug: best-vpn-for-ai-development-china-2026
 // DOES NOT OVERLAP WITH: best-vpn-ai-privacy-local-llm-2026 (privacy focus, not China access)
 // THIS PAGE: VPN for accessing HuggingFace, GitHub, Docker Hub from China
@@ -11,9 +11,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-en.webp',
-    title: 'Best VPN for AI Development in China 2026',
-    seoTitle: 'Best VPN for AI Dev China 2026: GitHub + HuggingFace',
-    metaDescription: 'VPNs for AI developers in China in 2026: what mainland law says, which AI services exclude China, domestic mirrors, and how three VPNs compare on features.',
+    title: 'VPN Rules in China: What AI Developers Should Know',
+    seoTitle: 'China VPN Rules 2026: What AI Developers Should Know',
+    metaDescription: 'What China\'s VPN rules say in 2026, which AI services exclude China, which domestic mirrors work without a VPN, and how three VPNs differ on features.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -27,20 +27,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'AI developers and researchers in mainland China, or travelling there, who need to understand the legal limits, domestic mirrors, and what a VPN can and cannot do for developer tools.',
     affiliateDisclosure: true,
     affiliatePage: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**In mainland China, using a VPN that is not state-approved to reach the international internet breaks national rules and can be fined, so read the legal section first. On published features, NordVPN is our first pick of three consumer VPNs because it documents servers for restricted networks; ExpressVPN and Surfshark are the alternatives. We have not tested any of them from China, none is guaranteed to connect, and for many model and package downloads a domestic mirror needs no VPN.**',
+    leadAnswerBlock: '**In mainland China, using a VPN that is not state-approved to reach the international internet breaks national rules and can be fined, so read the legal section first. This page describes the published features of NordVPN, ExpressVPN and Surfshark for information only and does not recommend any of them. We have not tested any of them from China, none is guaranteed to connect, and for many model and package downloads a domestic mirror needs no VPN.**',
     toc: [
       {
         label: 'Legal Position',
         anchor: '#legal',
       },
       {
-        label: 'VPN Comparison Picks',
+        label: 'VPN Feature Comparison',
         anchor: '#best-pick',
       },
       {
@@ -67,8 +66,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: 'AI developers in mainland China often find Hugging Face, Docker Hub and parts of GitHub unreachable or slow. This guide covers what Chinese rules say about VPNs, which AI services do not allow use from China, which domestic mirrors replace a VPN for downloads, and how NordVPN, ExpressVPN and Surfshark compare on their published features. It is general information, not legal advice.',
     quickAnswerTop: {
       en: {
-        question: 'Which VPN works best for AI development in China in 2026?',
-        answer: 'No VPN is guaranteed to work in mainland China, and consumer VPNs that are not state-approved are not permitted there. Comparing published features only, NordVPN comes first because it documents Obfuscated Servers for restricted networks, ExpressVPN suits people who want a simple multi-platform app, and Surfshark covers unlimited devices. Check the legal risk and domestic mirrors before buying anything.',
+        question: 'What do China\'s VPN rules mean for AI developers in 2026?',
+        answer: 'Consumer VPNs that are not state-approved are not permitted in mainland China, and no VPN is guaranteed to work there. On published features, NordVPN documents Obfuscated Servers for restricted networks, ExpressVPN offers apps for several platforms, and Surfshark allows unlimited devices. This is not a recommendation to use any of them; check the legal risk and try domestic mirrors first.',
         bullets: [
           'Law: unapproved cross-border connections can be stopped by police and fined up to RMB 15,000',
           'NordVPN: Obfuscated Servers for restricted networks, now running on the NordWhisper protocol',
@@ -79,8 +78,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-12',
       },
       de: {
-        question: 'Welches VPN funktioniert 2026 am besten für KI-Entwicklung in China?',
-        answer: 'Kein VPN funktioniert in Festlandchina garantiert, und nicht staatlich genehmigte Verbraucher-VPNs sind dort nicht erlaubt. Allein nach veröffentlichten Funktionen steht NordVPN vorn, weil der Anbieter Obfuscated Servers für eingeschränkte Netze dokumentiert; ExpressVPN passt zu allen, die eine einfache App auf vielen Plattformen wollen, und Surfshark deckt unbegrenzt viele Geräte ab. Prüfen Sie vor jedem Kauf das Rechtsrisiko und die heimischen Spiegelserver.',
+        question: 'Was bedeuten Chinas VPN-Regeln 2026 für KI-Entwickler?',
+        answer: 'Nicht staatlich genehmigte Verbraucher-VPNs sind in Festlandchina nicht erlaubt, und kein VPN funktioniert dort garantiert. Laut den Herstellerangaben dokumentiert NordVPN Obfuscated Servers für eingeschränkte Netze, ExpressVPN bietet Apps für mehrere Plattformen und Surfshark erlaubt unbegrenzt viele Geräte. Das ist keine Empfehlung, eines davon zu nutzen; prüfen Sie zuerst das Rechtsrisiko und die heimischen Spiegelserver.',
         bullets: [
           'Recht: Nicht genehmigte grenzüberschreitende Verbindungen kann die Polizei beenden und mit bis zu 15.000 RMB ahnden',
           'NordVPN: Obfuscated Servers für eingeschränkte Netze, jetzt mit dem Protokoll NordWhisper',
@@ -91,8 +90,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-12',
       },
       fr: {
-        question: 'Quel VPN fonctionne le mieux pour le développement IA en Chine en 2026 ?',
-        answer: 'Aucun VPN n\'est garanti en Chine continentale, et les VPN grand public non approuvés par l\'État n\'y sont pas autorisés. Sur les seules fonctions publiées, NordVPN arrive en tête car il documente des serveurs obfusqués pour réseaux restreints ; ExpressVPN convient à qui veut une application simple sur plusieurs plateformes, et Surfshark couvre un nombre illimité d\'appareils. Avant tout achat, évaluez le risque juridique et essayez les miroirs locaux.',
+        question: 'Que signifient les règles chinoises sur les VPN pour les développeurs IA en 2026 ?',
+        answer: 'Les VPN grand public non approuvés par l\'État ne sont pas autorisés en Chine continentale, et aucun VPN n\'y est garanti. Selon les informations publiées, NordVPN documente des serveurs obfusqués pour réseaux restreints, ExpressVPN propose des applications sur plusieurs plateformes et Surfshark autorise un nombre illimité d\'appareils. Ce n\'est pas une recommandation d\'usage : évaluez d\'abord le risque juridique et essayez les miroirs locaux.',
         bullets: [
           'Loi : une connexion transfrontalière non approuvée peut être coupée par la police et punie d\'une amende jusqu\'à 15 000 RMB',
           'NordVPN : serveurs obfusqués pour réseaux restreints, désormais sous le protocole NordWhisper',
@@ -103,8 +102,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-12',
       },
       ja: {
-        question: '2026年、中国でのAI開発に最適なVPNは？',
-        answer: '中国本土で動作が保証されるVPNはなく、国の承認を受けていない個人向けVPNは認められていません。公開機能だけで比べると、制限ネットワーク向けの難読化サーバーを明記するNordVPNが第一候補です。ExpressVPNは複数プラットフォームで簡単に使いたい方向け、Surfsharkは接続台数無制限です。購入前に法的リスクと国内ミラーを確認してください。',
+        question: '中国のVPN規制は2026年のAI開発者にどう影響しますか？',
+        answer: '国の承認を受けていない個人向けVPNは中国本土では認められておらず、動作が保証されるVPNもありません。公開情報では、NordVPNは制限ネットワーク向けの難読化サーバーを明記し、ExpressVPNは複数プラットフォーム向けアプリを提供し、Surfsharkは接続台数が無制限です。いずれの利用も勧めるものではありません。まず法的リスクと国内ミラーを確認してください。',
         bullets: [
           '法律：未承認の国際接続は公安機関が停止を命じ、最高15,000元の罰金を科せます',
           'NordVPN：制限ネットワーク向けの難読化サーバー。現在はNordWhisperプロトコルで動作',
@@ -115,8 +114,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-12',
       },
       zh: {
-        question: '2026年在中国做AI开发，哪款VPN最好？',
-        answer: '没有任何VPN能保证在中国大陆可用，未经国家批准的消费级VPN在当地也不被允许。仅比较公开功能：NordVPN公开说明了面向受限网络的混淆服务器，排第一；ExpressVPN适合想要简单多平台应用的人；Surfshark支持无限设备。购买任何产品之前，请先看清法律风险，并先试国内镜像。',
+        question: '2026年中国的VPN规定对AI开发者意味着什么？',
+        answer: '未经国家批准的消费级VPN在中国大陆不被允许，也没有任何VPN能保证可用。按公开信息：NordVPN说明了面向受限网络的混淆服务器，ExpressVPN提供多平台应用，Surfshark支持无限设备。本文并不建议使用其中任何一款；请先看清法律风险，并先试国内镜像。',
         bullets: [
           '法律：未经批准的跨境联网可被公安机关责令停止，并处最高15000元罚款',
           'NordVPN：面向受限网络的混淆服务器，现基于NordWhisper协议',
@@ -132,7 +131,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: 'Quick Summary',
-        content: 'A consumer VPN in mainland China carries legal risk and no reliability guarantee. Domestic mirrors cover many downloads without one. Among three VPNs compared on published features, NordVPN is our first pick.',
+        content: 'A consumer VPN in mainland China carries legal risk and no reliability guarantee. Domestic mirrors cover many downloads without one. This page also compares the published features of three VPNs, without recommending any.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -148,7 +147,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**No guarantee:** we have not tested these VPNs from China, and any of them can stop connecting.',
           '**Mirrors first:** ModelScope, hf-mirror.com, TUNA (PyPI) and npmmirror need no VPN.',
           '**AI services:** a VPN does not make Claude, OpenAI or Gemini use from China permitted.',
-          '**Feature comparison:** NordVPN first, ExpressVPN for simplicity, Surfshark for many devices.',
+          '**Features differ:** NordVPN documents obfuscated servers, ExpressVPN lists a 10 to 14 device range, Surfshark allows unlimited devices.',
         ],
       },
       legal: {
@@ -164,31 +163,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Three VPNs Compared on Published Features',
-        content: '**This ranking rests on what each vendor publishes, not on tests from China.** It is not a recommendation to break local rules; check that you are permitted to use a VPN where you are.',
+        content: '**This comparison rests on what each vendor publishes, not on tests from China, and is not a ranking.** It is not a recommendation to break local rules; check that you are permitted to use a VPN where you are.',
         items: [
-          '**NordVPN: our first pick on documented features.** NordVPN states that its [Obfuscated Servers now run on the NordWhisper protocol](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) instead of OpenVPN. It also offers a kill switch and a Linux app. Limitation: manual OpenVPN setups can no longer reach those servers, and a documented feature does not mean it will connect in China.',
-          '**ExpressVPN: alternative for a simple multi-platform setup.** ExpressVPN uses its own Lightway protocol and offers apps for Windows, macOS, Linux, mobile and routers. Its plans allow 10, 12 or 14 simultaneous devices. Limitation: Lightway is a speed and reconnection protocol, so do not read it as a promise of access on restricted networks.',
-          '**Surfshark: alternative for many devices.** Surfshark allows unlimited simultaneous connections and offers a [NoBorders mode](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) for restricted networks on Android, iOS, macOS and Windows. It has usually been priced below NordVPN and ExpressVPN on comparable plans; check current prices. Limitation: that help page does not list Linux for NoBorders.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'Compare NordVPN plans →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'Compare ExpressVPN plans →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Compare Surfshark plans →',
-          },
+          '**NordVPN: documented features.** NordVPN states that its [Obfuscated Servers now run on the NordWhisper protocol](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) instead of OpenVPN. It also offers a kill switch and a Linux app. Limitation: manual OpenVPN setups can no longer reach those servers, and a documented feature does not mean it will connect in China.',
+          '**ExpressVPN: documented features.** ExpressVPN uses its own Lightway protocol and offers apps for Windows, macOS, Linux, mobile and routers. Its plans allow 10, 12 or 14 simultaneous devices. Limitation: Lightway is a speed and reconnection protocol, so do not read it as a promise of access on restricted networks.',
+          '**Surfshark: documented features.** Surfshark allows unlimited simultaneous connections and offers a [NoBorders mode](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) for restricted networks on Android, iOS, macOS and Windows. It has usually been priced below NordVPN and ExpressVPN on comparable plans; check current prices. Limitation: that help page does not list Linux for NoBorders.',
         ],
       },
       whatYouNeed: {
@@ -236,9 +215,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**Vendor-published features, not tested from China.**',
         columns: [
           'Feature',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -260,7 +239,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': 'Unlimited',
           },
           {
-            '0': 'Best for',
+            '0': 'Main documented point',
             '1': 'Documented restricted-network servers',
             '2': 'Simple setup',
             '3': 'Multiple devices, budget',
@@ -315,7 +294,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Related Guides',
         items: [
-          '[Best VPN for Downloading AI Models](/prompt-bites/best-vpn-downloading-ai-models) -- VPN for AI downloads',
           '[Is DeepSeek GDPR-Safe?](/prompt-bites/is-deepseek-gdpr-safe) -- GDPR compliance check',
           '[Is Qwen GDPR-Compliant?](/prompt-bites/is-qwen-gdpr-compliant) -- Qwen GDPR guide',
           '[DeepSeek Local: China Data Privacy 2026](/local-llms/deepseek-local-china-data-privacy-2026) -- privacy guide',
@@ -379,7 +357,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Best VPN for AI Development in China 2026',
+      headline: 'VPN Rules in China: What AI Developers Should Know',
       description: 'VPNs for AI developers in China: the legal position, AI service region terms, domestic mirrors, and a feature comparison of NordVPN, ExpressVPN and Surfshark.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -402,9 +380,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-de.webp',
-    title: 'Bestes VPN für KI-Entwicklung in China 2026',
-    seoTitle: 'VPN für KI-Entwicklung in China 2026: Recht & GitHub',
-    metaDescription: 'VPN für KI-Entwickler in China 2026: was das Recht sagt, welche KI-Dienste China ausschließen, welche Spiegel ohne VPN gehen und drei VPNs im Vergleich.',
+    title: 'VPN in China: Was KI-Entwickler wissen sollten',
+    seoTitle: 'VPN-Regeln in China 2026: Was KI-Entwickler wissen müssen',
+    metaDescription: 'Was Chinas VPN-Regeln 2026 besagen, welche KI-Dienste China ausschließen, welche Spiegelserver ohne VPN gehen und worin sich drei VPNs unterscheiden.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -417,20 +395,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'KI-Entwickler und Forschende, die in Festlandchina leben oder dorthin reisen und die rechtlichen Grenzen, heimische Spiegelserver und die Möglichkeiten eines VPN verstehen müssen.',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**In Festlandchina verstößt die Nutzung eines nicht staatlich genehmigten VPN für den Zugang zum internationalen Internet gegen nationale Vorschriften und kann mit Bußgeld geahndet werden. Lesen Sie deshalb zuerst den Rechtsabschnitt. Nach den veröffentlichten Funktionen ist NordVPN unter drei Verbraucher-VPNs unsere erste Wahl, weil der Anbieter Server für eingeschränkte Netze dokumentiert; ExpressVPN und Surfshark sind die Alternativen. Wir haben keinen davon aus China getestet, keiner verbindet garantiert, und viele Modell- und Paket-Downloads gehen über heimische Spiegelserver ohne VPN.**',
+    leadAnswerBlock: '**In Festlandchina verstößt die Nutzung eines nicht staatlich genehmigten VPN für den Zugang zum internationalen Internet gegen nationale Vorschriften und kann mit Bußgeld geahndet werden. Lesen Sie deshalb zuerst den Rechtsabschnitt. Die veröffentlichten Funktionen von NordVPN, ExpressVPN und Surfshark beschreibt diese Seite nur zur Information; sie empfiehlt keinen der Anbieter. Wir haben keinen davon aus China getestet, keiner verbindet garantiert, und viele Modell- und Paket-Downloads gehen über heimische Spiegelserver ohne VPN.**',
     toc: [
       {
         label: 'Rechtslage',
         anchor: '#legal',
       },
       {
-        label: 'VPN-Auswahl',
+        label: 'VPN-Funktionsvergleich',
         anchor: '#best-pick',
       },
       {
@@ -457,8 +434,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: 'KI-Entwickler in Festlandchina erleben oft, dass Hugging Face, Docker Hub und Teile von GitHub nicht erreichbar oder langsam sind. Dieser Leitfaden erklärt, was die chinesischen Vorschriften zu VPNs sagen, welche KI-Dienste die Nutzung aus China nicht erlauben, welche heimischen Spiegelserver beim Download ein VPN ersetzen und wie sich NordVPN, ExpressVPN und Surfshark nach veröffentlichten Funktionen unterscheiden. Dies sind allgemeine Informationen, keine Rechtsberatung.',
     quickAnswerTop: {
       de: {
-        question: 'Welches VPN funktioniert 2026 am besten für KI-Entwicklung in China?',
-        answer: 'Kein VPN funktioniert in Festlandchina garantiert, und nicht staatlich genehmigte Verbraucher-VPNs sind dort nicht erlaubt. Allein nach veröffentlichten Funktionen steht NordVPN vorn, weil der Anbieter Obfuscated Servers für eingeschränkte Netze dokumentiert; ExpressVPN passt zu allen, die eine einfache App auf vielen Plattformen wollen, und Surfshark deckt unbegrenzt viele Geräte ab. Prüfen Sie vor jedem Kauf das Rechtsrisiko und die heimischen Spiegelserver.',
+        question: 'Was bedeuten Chinas VPN-Regeln 2026 für KI-Entwickler?',
+        answer: 'Nicht staatlich genehmigte Verbraucher-VPNs sind in Festlandchina nicht erlaubt, und kein VPN funktioniert dort garantiert. Laut den Herstellerangaben dokumentiert NordVPN Obfuscated Servers für eingeschränkte Netze, ExpressVPN bietet Apps für mehrere Plattformen und Surfshark erlaubt unbegrenzt viele Geräte. Das ist keine Empfehlung, eines davon zu nutzen; prüfen Sie zuerst das Rechtsrisiko und die heimischen Spiegelserver.',
         bullets: [
           'Recht: Nicht genehmigte grenzüberschreitende Verbindungen kann die Polizei beenden und mit bis zu 15.000 RMB ahnden',
           'NordVPN: Obfuscated Servers für eingeschränkte Netze, jetzt mit dem Protokoll NordWhisper',
@@ -474,7 +451,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: 'Zusammenfassung',
-        content: 'Ein Verbraucher-VPN in Festlandchina bringt ein Rechtsrisiko mit sich und keine Verbindungsgarantie. Viele Downloads gehen über heimische Spiegelserver. Unter drei VPNs, verglichen nach veröffentlichten Funktionen, ist NordVPN unsere erste Wahl.',
+        content: 'Ein Verbraucher-VPN in Festlandchina bringt ein Rechtsrisiko mit sich und keine Verbindungsgarantie. Viele Downloads gehen über heimische Spiegelserver. Die Seite vergleicht außerdem die veröffentlichten Funktionen von drei VPNs, ohne eines zu empfehlen.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -490,7 +467,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Keine Garantie:** Wir haben diese VPNs nicht aus China getestet; jedes kann ausfallen.',
           '**Zuerst Spiegelserver:** ModelScope, hf-mirror.com, TUNA (PyPI) und npmmirror brauchen kein VPN.',
           '**KI-Dienste:** Ein VPN macht die Nutzung von Claude, OpenAI oder Gemini aus China nicht zulässig.',
-          '**Funktionsvergleich:** NordVPN vorn, ExpressVPN für einfache Bedienung, Surfshark für viele Geräte.',
+          '**Unterschiede:** NordVPN dokumentiert verschleierte Server, ExpressVPN nennt 10 bis 14 Geräte, Surfshark erlaubt unbegrenzt viele.',
         ],
       },
       legal: {
@@ -506,31 +483,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Drei VPNs nach veröffentlichten Funktionen verglichen',
-        content: '**Die Reihenfolge beruht auf Herstellerangaben, nicht auf Tests aus China.** Sie ist keine Empfehlung, örtliche Vorschriften zu verletzen; prüfen Sie, ob Sie an Ihrem Ort ein VPN nutzen dürfen.',
+        content: '**Der Vergleich beruht auf Herstellerangaben, nicht auf Tests aus China, und ist keine Rangfolge.** Er ist keine Empfehlung, örtliche Vorschriften zu verletzen; prüfen Sie, ob Sie an Ihrem Ort ein VPN nutzen dürfen.',
         items: [
-          '**NordVPN: erste Wahl nach dokumentierten Funktionen.** Laut NordVPN laufen die [Obfuscated Servers jetzt mit dem Protokoll NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) statt mit OpenVPN. Dazu kommen ein Kill Switch und eine Linux-App. Einschränkung: Manuelle OpenVPN-Verbindungen erreichen diese Server nicht mehr, und eine dokumentierte Funktion heißt nicht, dass sie in China verbindet.',
-          '**ExpressVPN: Alternative für eine einfache Einrichtung auf vielen Plattformen.** ExpressVPN nutzt das eigene Lightway-Protokoll und bietet Apps für Windows, macOS, Linux, Mobilgeräte und Router. Die Tarife erlauben 10, 12 oder 14 Geräte gleichzeitig. Einschränkung: Lightway zielt auf Tempo und schnelle Wiederverbindung und ist keine Zusage für den Zugang aus eingeschränkten Netzen.',
-          '**Surfshark: Alternative für viele Geräte.** Surfshark erlaubt unbegrenzt viele gleichzeitige Verbindungen und bietet unter Android, iOS, macOS und Windows einen [NoBorders-Modus](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) für eingeschränkte Netze. Bei vergleichbaren Tarifen war es bisher meist günstiger als NordVPN und ExpressVPN; prüfen Sie die aktuellen Preise. Einschränkung: Die Hilfeseite nennt Linux nicht für NoBorders.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'NordVPN-Tarife vergleichen →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'ExpressVPN-Tarife vergleichen →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Surfshark-Tarife vergleichen →',
-          },
+          '**NordVPN: dokumentierte Funktionen.** Laut NordVPN laufen die [Obfuscated Servers jetzt mit dem Protokoll NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) statt mit OpenVPN. Dazu kommen ein Kill Switch und eine Linux-App. Einschränkung: Manuelle OpenVPN-Verbindungen erreichen diese Server nicht mehr, und eine dokumentierte Funktion heißt nicht, dass sie in China verbindet.',
+          '**ExpressVPN: dokumentierte Funktionen.** ExpressVPN nutzt das eigene Lightway-Protokoll und bietet Apps für Windows, macOS, Linux, Mobilgeräte und Router. Die Tarife erlauben 10, 12 oder 14 Geräte gleichzeitig. Einschränkung: Lightway zielt auf Tempo und schnelle Wiederverbindung und ist keine Zusage für den Zugang aus eingeschränkten Netzen.',
+          '**Surfshark: dokumentierte Funktionen.** Surfshark erlaubt unbegrenzt viele gleichzeitige Verbindungen und bietet unter Android, iOS, macOS und Windows einen [NoBorders-Modus](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) für eingeschränkte Netze. Bei vergleichbaren Tarifen war es bisher meist günstiger als NordVPN und ExpressVPN; prüfen Sie die aktuellen Preise. Einschränkung: Die Hilfeseite nennt Linux nicht für NoBorders.',
         ],
       },
       whatYouNeed: {
@@ -578,9 +535,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**Herstellerangaben, nicht aus China getestet.**',
         columns: [
           'Funktion',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -602,7 +559,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': 'Unbegrenzt',
           },
           {
-            '0': 'Am besten für',
+            '0': 'Dokumentierter Schwerpunkt',
             '1': 'Dokumentierte Server dafür',
             '2': 'Einfache Einrichtung',
             '3': 'Mehrere Geräte, Budget',
@@ -657,7 +614,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Verwandte Leitfäden',
         items: [
-          '[Welches VPN für den Download von KI-Modellen?](/de/prompt-bites/best-vpn-downloading-ai-models)',
           '[Ist DeepSeek DSGVO-konform nutzbar?](/de/prompt-bites/is-deepseek-gdpr-safe)',
           '[Ist Qwen DSGVO-konform nutzbar?](/de/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek lokal: Datenschutz und China](/de/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -721,7 +677,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Bestes VPN für KI-Entwicklung in China 2026',
+      headline: 'VPN in China: Was KI-Entwickler wissen sollten',
       description: 'VPN für KI-Entwickler in China: Rechtslage, Regionsbedingungen von KI-Diensten, heimische Spiegelserver und ein Funktionsvergleich von NordVPN, ExpressVPN und Surfshark.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -744,9 +700,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-fr.webp',
-    title: 'Meilleur VPN pour le développement IA en Chine 2026',
-    seoTitle: 'Meilleur VPN IA Chine 2026 : GitHub + HuggingFace',
-    metaDescription: 'VPN pour développeurs IA en Chine en 2026 : ce que dit la loi, les services IA qui excluent la Chine, les miroirs sans VPN et trois VPN comparés entre eux.',
+    title: 'VPN en Chine : ce que les développeurs IA doivent savoir',
+    seoTitle: 'VPN en Chine 2026 : les règles pour les développeurs IA',
+    metaDescription: 'Règles chinoises sur les VPN en 2026 : services d\'IA qui excluent la Chine, miroirs utilisables sans VPN et fonctions publiées de trois VPN comparées.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -759,20 +715,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Développeurs et chercheurs en IA vivant ou voyageant en Chine continentale, qui doivent comprendre les limites légales, les miroirs locaux et ce qu\'un VPN permet ou non.',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**En Chine continentale, utiliser un VPN non approuvé par l\'État pour accéder à l\'internet international enfreint la réglementation nationale et peut être puni d\'une amende : lisez d\'abord la partie juridique. Sur les fonctions publiées, NordVPN est notre premier choix parmi trois VPN grand public, car il documente des serveurs pour réseaux restreints ; ExpressVPN et Surfshark sont les alternatives. Nous n\'en avons testé aucun depuis la Chine, aucun n\'est garanti, et beaucoup de téléchargements de modèles et de paquets passent par des miroirs locaux sans VPN.**',
+    leadAnswerBlock: '**En Chine continentale, utiliser un VPN non approuvé par l\'État pour accéder à l\'internet international enfreint la réglementation nationale et peut être puni d\'une amende : lisez d\'abord la partie juridique. Cette page décrit à titre d\'information les fonctions publiées de NordVPN, ExpressVPN et Surfshark, sans en recommander aucun. Nous n\'en avons testé aucun depuis la Chine, aucun n\'est garanti, et beaucoup de téléchargements de modèles et de paquets passent par des miroirs locaux sans VPN.**',
     toc: [
       {
         label: 'Cadre légal',
         anchor: '#legal',
       },
       {
-        label: 'Les VPN comparés',
+        label: 'Fonctions de trois VPN',
         anchor: '#best-pick',
       },
       {
@@ -799,8 +754,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: 'En Chine continentale, les développeurs IA trouvent souvent Hugging Face, Docker Hub et une partie de GitHub inaccessibles ou lents. Ce guide explique ce que dit la réglementation chinoise sur les VPN, quels services d\'IA n\'autorisent pas l\'usage depuis la Chine, quels miroirs locaux remplacent un VPN pour les téléchargements, et compare NordVPN, ExpressVPN et Surfshark sur leurs fonctions publiées. Il s\'agit d\'informations générales, pas d\'un conseil juridique.',
     quickAnswerTop: {
       fr: {
-        question: 'Quel VPN fonctionne le mieux pour le développement IA en Chine en 2026 ?',
-        answer: 'Aucun VPN n\'est garanti en Chine continentale, et les VPN grand public non approuvés par l\'État n\'y sont pas autorisés. Sur les seules fonctions publiées, NordVPN arrive en tête car il documente des serveurs obfusqués pour réseaux restreints ; ExpressVPN convient à qui veut une application simple sur plusieurs plateformes, et Surfshark couvre un nombre illimité d\'appareils. Avant tout achat, évaluez le risque juridique et essayez les miroirs locaux.',
+        question: 'Que signifient les règles chinoises sur les VPN pour les développeurs IA en 2026 ?',
+        answer: 'Les VPN grand public non approuvés par l\'État ne sont pas autorisés en Chine continentale, et aucun VPN n\'y est garanti. Selon les informations publiées, NordVPN documente des serveurs obfusqués pour réseaux restreints, ExpressVPN propose des applications sur plusieurs plateformes et Surfshark autorise un nombre illimité d\'appareils. Ce n\'est pas une recommandation d\'usage : évaluez d\'abord le risque juridique et essayez les miroirs locaux.',
         bullets: [
           'Loi : une connexion transfrontalière non approuvée peut être coupée par la police et punie d\'une amende jusqu\'à 15 000 RMB',
           'NordVPN : serveurs obfusqués pour réseaux restreints, désormais sous le protocole NordWhisper',
@@ -816,7 +771,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: 'Points clés',
-        content: 'Un VPN grand public en Chine continentale comporte un risque juridique et aucune garantie de connexion. Des miroirs locaux couvrent beaucoup de téléchargements. Parmi trois VPN comparés sur leurs fonctions publiées, NordVPN est notre premier choix.',
+        content: 'Un VPN grand public en Chine continentale comporte un risque juridique et aucune garantie de connexion. Des miroirs locaux couvrent beaucoup de téléchargements. Cette page compare aussi les fonctions publiées de trois VPN, sans en recommander aucun.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -832,7 +787,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Aucune garantie :** nous n\'avons pas testé ces VPN depuis la Chine ; chacun peut cesser de se connecter.',
           '**Les miroirs d\'abord :** ModelScope, hf-mirror.com, TUNA (PyPI) et npmmirror fonctionnent sans VPN.',
           '**Services IA :** un VPN ne rend pas permis l\'usage de Claude, d\'OpenAI ou de Gemini depuis la Chine.',
-          '**Fonctions :** NordVPN en tête, ExpressVPN pour la simplicité, Surfshark pour de nombreux appareils.',
+          '**Différences :** NordVPN documente des serveurs obfusqués, ExpressVPN indique 10 à 14 appareils, Surfshark n\'a pas de limite.',
         ],
       },
       legal: {
@@ -848,31 +803,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Trois VPN comparés sur leurs fonctions publiées',
-        content: '**Ce classement repose sur les informations des éditeurs, pas sur des tests depuis la Chine.** Il ne vous invite pas à enfreindre la réglementation locale ; vérifiez que vous avez le droit d\'utiliser un VPN là où vous êtes.',
+        content: '**Cette comparaison repose sur les informations des éditeurs, pas sur des tests depuis la Chine, et n\'est pas un classement.** Elle ne vous invite pas à enfreindre la réglementation locale ; vérifiez que vous avez le droit d\'utiliser un VPN là où vous êtes.',
         items: [
-          '**NordVPN : premier choix sur les fonctions documentées.** NordVPN indique que ses [serveurs obfusqués utilisent désormais le protocole NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) à la place d\'OpenVPN. Il propose aussi un kill switch et une application Linux. Limite : les connexions OpenVPN manuelles n\'atteignent plus ces serveurs, et une fonction documentée ne signifie pas qu\'elle se connectera en Chine.',
-          '**ExpressVPN : alternative simple sur plusieurs plateformes.** ExpressVPN utilise son protocole Lightway et propose des applications pour Windows, macOS, Linux, mobiles et routeurs. Ses offres permettent 10, 12 ou 14 appareils simultanés. Limite : Lightway vise la vitesse et la reconnexion, ce n\'est pas une promesse d\'accès sur un réseau restreint.',
-          '**Surfshark : alternative pour de nombreux appareils.** Surfshark autorise un nombre illimité de connexions et propose un [mode NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) pour réseaux restreints sur Android, iOS, macOS et Windows. À offre comparable, il est généralement moins cher que NordVPN et ExpressVPN ; vérifiez les tarifs actuels. Limite : cette page d\'aide ne cite pas Linux pour NoBorders.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'Comparer les offres NordVPN →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'Comparer les offres ExpressVPN →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Comparer les offres Surfshark →',
-          },
+          '**NordVPN : fonctions documentées.** NordVPN indique que ses [serveurs obfusqués utilisent désormais le protocole NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) à la place d\'OpenVPN. Il propose aussi un kill switch et une application Linux. Limite : les connexions OpenVPN manuelles n\'atteignent plus ces serveurs, et une fonction documentée ne signifie pas qu\'elle se connectera en Chine.',
+          '**ExpressVPN : fonctions documentées.** ExpressVPN utilise son protocole Lightway et propose des applications pour Windows, macOS, Linux, mobiles et routeurs. Ses offres permettent 10, 12 ou 14 appareils simultanés. Limite : Lightway vise la vitesse et la reconnexion, ce n\'est pas une promesse d\'accès sur un réseau restreint.',
+          '**Surfshark : fonctions documentées.** Surfshark autorise un nombre illimité de connexions et propose un [mode NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) pour réseaux restreints sur Android, iOS, macOS et Windows. À offre comparable, il est généralement moins cher que NordVPN et ExpressVPN ; vérifiez les tarifs actuels. Limite : cette page d\'aide ne cite pas Linux pour NoBorders.',
         ],
       },
       whatYouNeed: {
@@ -920,9 +855,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**Fonctions publiées par les éditeurs, non testées depuis la Chine.**',
         columns: [
           'Fonction',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -944,7 +879,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': 'Illimité',
           },
           {
-            '0': 'Idéal pour',
+            '0': 'Point principal documenté',
             '1': 'Serveurs documentés',
             '2': 'Configuration simple',
             '3': 'Plusieurs appareils, budget',
@@ -999,7 +934,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guides associés',
         items: [
-          '[Quel VPN pour télécharger des modèles d\'IA ?](/fr/prompt-bites/best-vpn-downloading-ai-models)',
           '[DeepSeek est-il compatible avec le RGPD ?](/fr/prompt-bites/is-deepseek-gdpr-safe)',
           '[Qwen est-il compatible avec le RGPD ?](/fr/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek en local : confidentialité et Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -1063,7 +997,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Meilleur VPN pour le développement IA en Chine 2026',
+      headline: 'VPN en Chine : ce que les développeurs IA doivent savoir',
       description: 'VPN pour développeurs IA en Chine : cadre légal, conditions régionales des services d\'IA, miroirs locaux et comparatif des fonctions de NordVPN, ExpressVPN et Surfshark.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -1086,9 +1020,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-ja.webp',
-    title: '中国でのAI開発に最適なVPN 2026',
-    seoTitle: '中国AI開発向けVPN 2026：法規制とGitHub接続',
-    metaDescription: '中国でのAI開発向けVPN（2026年）。中国本土の法規制、中国を対象外とするAIサービス、VPNなしで使える国内ミラー、3社のVPNの公開機能の比較をまとめて解説します。',
+    title: '中国のVPN規制：AI開発者が知っておくべきこと',
+    seoTitle: '中国のVPN規制2026：AI開発者が知るべきこと',
+    metaDescription: '2026年の中国のVPN規制の内容、中国を対象外とするAIサービス、VPNなしで使える国内ミラー、3社のVPNの公開機能の違いを整理します。利用を勧めるものではなく、法的助言でもない一般的な情報です。',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -1101,20 +1035,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '中国本土に住む、または渡航するAI開発者・研究者で、法的な制限、国内ミラー、VPNでできることとできないことを把握する必要がある方。',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**中国本土では、国の承認を受けていないVPNで国際インターネットに接続することは規定違反で、罰金の対象になり得ます。まず法律の節をお読みください。公開されている機能で比べると、制限されたネットワーク向けサーバーを明記しているNordVPNが3社のうち第一候補で、ExpressVPNとSurfsharkが代替です。いずれも中国からは検証しておらず、接続は保証されません。モデルやパッケージの多くは、VPNなしで国内ミラーから取得できます。**',
+    leadAnswerBlock: '**中国本土では、国の承認を受けていないVPNで国際インターネットに接続することは規定違反で、罰金の対象になり得ます。まず法律の節をお読みください。本ページはNordVPN・ExpressVPN・Surfsharkの公開機能を情報として紹介するもので、いずれも推奨しません。いずれも中国からは検証しておらず、接続は保証されません。モデルやパッケージの多くは、VPNなしで国内ミラーから取得できます。**',
     toc: [
       {
         label: '法的な位置づけ',
         anchor: '#legal',
       },
       {
-        label: 'VPNの比較と選択',
+        label: 'VPNの公開機能の比較',
         anchor: '#best-pick',
       },
       {
@@ -1141,8 +1074,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: '中国本土のAI開発者は、Hugging Face、Docker Hub、GitHubの一部に接続できない、または遅いという状況によく直面します。本ガイドでは、中国のVPN規制、中国からの利用を認めていないAIサービス、VPNの代わりになる国内ミラー、そしてNordVPN・ExpressVPN・Surfsharkの公開機能の比較を扱います。一般的な情報であり、法的助言ではありません。',
     quickAnswerTop: {
       ja: {
-        question: '2026年、中国でのAI開発に最適なVPNは？',
-        answer: '中国本土で動作が保証されるVPNはなく、国の承認を受けていない個人向けVPNは認められていません。公開機能だけで比べると、制限ネットワーク向けの難読化サーバーを明記するNordVPNが第一候補です。ExpressVPNは複数プラットフォームで簡単に使いたい方向け、Surfsharkは接続台数無制限です。購入前に法的リスクと国内ミラーを確認してください。',
+        question: '中国のVPN規制は2026年のAI開発者にどう影響しますか？',
+        answer: '国の承認を受けていない個人向けVPNは中国本土では認められておらず、動作が保証されるVPNもありません。公開情報では、NordVPNは制限ネットワーク向けの難読化サーバーを明記し、ExpressVPNは複数プラットフォーム向けアプリを提供し、Surfsharkは接続台数が無制限です。いずれの利用も勧めるものではありません。まず法的リスクと国内ミラーを確認してください。',
         bullets: [
           '法律：未承認の国際接続は公安機関が停止を命じ、最高15,000元の罰金を科せます',
           'NordVPN：制限ネットワーク向けの難読化サーバー。現在はNordWhisperプロトコルで動作',
@@ -1158,7 +1091,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: '重要ポイント',
-        content: '中国本土で個人向けVPNを使うには法的リスクがあり、接続の保証もありません。多くのダウンロードは国内ミラーで足ります。公開機能で比較した3社では、NordVPNが第一候補です。',
+        content: '中国本土で個人向けVPNを使うには法的リスクがあり、接続の保証もありません。多くのダウンロードは国内ミラーで足ります。本ページでは3社の公開機能も比較しますが、いずれも推奨しません。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1174,7 +1107,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**保証なし：**中国からは未検証で、どのVPNも接続できなくなる可能性があります。',
           '**まずミラー：**ModelScope、hf-mirror.com、TUNA（PyPI）、npmmirrorはVPN不要です。',
           '**AIサービス：**VPNを使っても、中国からのClaude・OpenAI・Geminiの利用が認められるわけではありません。',
-          '**機能比較：**第一候補はNordVPN、手軽さならExpressVPN、台数が多ければSurfsharkです。',
+          '**機能の違い：**NordVPNは難読化サーバーを明記、ExpressVPNは10〜14台、Surfsharkは台数無制限です。',
         ],
       },
       legal: {
@@ -1190,31 +1123,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: '3社のVPNを公開機能で比較',
-        content: '**この順位は各社の公開情報に基づくもので、中国での実測ではありません。**現地の規定に反することを勧めるものではありません。滞在先でVPNの利用が認められるか確認してください。',
+        content: '**この比較は各社の公開情報に基づくもので、中国での実測でも順位付けでもありません。**現地の規定に反することを勧めるものではありません。滞在先でVPNの利用が認められるか確認してください。',
         items: [
-          '**NordVPN：公開機能では第一候補。**NordVPNは、[難読化サーバーがOpenVPNに代わりNordWhisperプロトコルで動作する](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed)と説明しています。キルスイッチとLinuxアプリもあります。制限：手動のOpenVPN接続ではこれらのサーバーに届かず、機能があっても中国でつながるとは限りません。',
-          '**ExpressVPN：複数プラットフォームで簡単に使える代替。**独自のLightwayプロトコルを使い、Windows、macOS、Linux、モバイル、ルーターに対応します。同時接続はプランにより10、12、14台です。制限：Lightwayは速度と再接続向けで、制限ネットワークでの接続を約束するものではありません。',
-          '**Surfshark：台数が多い方向けの代替。**同時接続数が無制限で、Android、iOS、macOS、Windowsに制限ネットワーク向けの[NoBordersモード](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders)があります。同等プランではNordVPNやExpressVPNより安いことが多いですが、最新の価格をご確認ください。制限：このヘルプページはNoBordersの対応先にLinuxを挙げていません。',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'NordVPNのプランを比較 →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'ExpressVPNのプランを比較 →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Surfsharkのプランを比較 →',
-          },
+          '**NordVPN：公開されている機能。**NordVPNは、[難読化サーバーがOpenVPNに代わりNordWhisperプロトコルで動作する](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed)と説明しています。キルスイッチとLinuxアプリもあります。制限：手動のOpenVPN接続ではこれらのサーバーに届かず、機能があっても中国でつながるとは限りません。',
+          '**ExpressVPN：公開されている機能。**独自のLightwayプロトコルを使い、Windows、macOS、Linux、モバイル、ルーターに対応します。同時接続はプランにより10、12、14台です。制限：Lightwayは速度と再接続向けで、制限ネットワークでの接続を約束するものではありません。',
+          '**Surfshark：公開されている機能。**同時接続数が無制限で、Android、iOS、macOS、Windowsに制限ネットワーク向けの[NoBordersモード](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders)があります。同等プランではNordVPNやExpressVPNより安いことが多いですが、最新の価格をご確認ください。制限：このヘルプページはNoBordersの対応先にLinuxを挙げていません。',
         ],
       },
       whatYouNeed: {
@@ -1262,9 +1175,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**各社の公開機能です。中国では未検証です。**',
         columns: [
           '機能',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -1286,7 +1199,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': '無制限',
           },
           {
-            '0': '向いている用途',
+            '0': '主な公開上の特徴',
             '1': '専用サーバーの明記',
             '2': '簡単な設定',
             '3': '複数台・低予算',
@@ -1341,7 +1254,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '関連ガイド',
         items: [
-          '[AIモデルのダウンロードに使うVPN](/ja/prompt-bites/best-vpn-downloading-ai-models)',
           '[DeepSeekはGDPR上安全か](/ja/prompt-bites/is-deepseek-gdpr-safe)',
           '[QwenはGDPRに対応しているか](/ja/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeekのローカル利用と中国のデータ問題](/ja/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -1405,7 +1317,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '中国でのAI開発に最適なVPN 2026',
+      headline: '中国のVPN規制：AI開発者が知っておくべきこと',
       description: '中国のAI開発者向けVPNガイド。法的な位置づけ、AIサービスの地域規約、国内ミラー、NordVPN・ExpressVPN・Surfsharkの機能比較。',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -1427,9 +1339,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-zh.webp',
-    title: '2026年中国AI开发最佳VPN推荐',
-    seoTitle: 'GitHub VPN推荐2026：中国AI开发的法律风险与替代',
-    metaDescription: '2026年GitHub与AI开发VPN推荐前先看清风险：在中国大陆使用未经批准的VPN违反规定并可能被罚款。本文说明法规、不支持中国的AI服务、免VPN的国内镜像，以及三款VPN公开功能对比。',
+    title: '中国的VPN规定：AI开发者需要了解什么',
+    seoTitle: '中国VPN规定2026：AI开发者需要了解的法律风险',
+    metaDescription: '2026年中国对VPN的规定是什么：在中国大陆使用未经批准的VPN违反规定并可能被罚款。本文说明相关法规、不支持中国的AI服务、无需VPN的国内镜像，以及三款VPN公开功能的差异。内容仅供参考，不构成法律建议。',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -1442,24 +1354,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '身在中国大陆或将前往中国大陆、需要了解法律限制、国内镜像以及VPN对开发工具能做什么和不能做什么的AI开发者与研究人员。',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**在中国大陆使用未经国家批准的VPN连接国际互联网违反国家规定，可能被罚款，请先阅读法律部分。仅就公开功能而言，三款消费级VPN中我们首选NordVPN，因为它公开说明了面向受限网络的服务器；ExpressVPN和Surfshark是备选。我们没有在中国境内测试过任何一款，没有哪一款能保证连得上，而许多模型和软件包下载用国内镜像即可，无需VPN。**',
+    leadAnswerBlock: '**在中国大陆使用未经国家批准的VPN连接国际互联网违反国家规定，可能被罚款，请先阅读法律部分。本页仅为提供信息而介绍NordVPN、ExpressVPN和Surfshark的公开功能，不推荐其中任何一款。我们没有在中国境内测试过任何一款，没有哪一款能保证连得上，而许多模型和软件包下载用国内镜像即可，无需VPN。**',
     toc: [
       {
         label: '法律规定',
         anchor: '#legal',
       },
       {
-        label: '三款VPN推荐对比',
+        label: '三款VPN功能对比',
         anchor: '#best-pick',
       },
       {
-        label: '购买前检查',
+        label: '使用前须核实',
         anchor: '#what-you-need',
       },
       {
@@ -1482,8 +1393,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: '中国大陆的AI开发者常常遇到Hugging Face、Docker Hub以及GitHub部分功能无法访问或速度很慢。本文介绍中国对VPN的规定、哪些AI服务不允许在中国使用、哪些国内镜像可以代替VPN下载，以及NordVPN、ExpressVPN和Surfshark公开功能的对比。内容仅供参考，不构成法律建议。',
     quickAnswerTop: {
       zh: {
-        question: '2026年在中国做AI开发，哪款VPN最好？',
-        answer: '没有任何VPN能保证在中国大陆可用，未经国家批准的消费级VPN在当地也不被允许。仅比较公开功能：NordVPN公开说明了面向受限网络的混淆服务器，排第一；ExpressVPN适合想要简单多平台应用的人；Surfshark支持无限设备。购买任何产品之前，请先看清法律风险，并先试国内镜像。',
+        question: '2026年中国的VPN规定对AI开发者意味着什么？',
+        answer: '未经国家批准的消费级VPN在中国大陆不被允许，也没有任何VPN能保证可用。按公开信息：NordVPN说明了面向受限网络的混淆服务器，ExpressVPN提供多平台应用，Surfshark支持无限设备。本文并不建议使用其中任何一款；请先看清法律风险，并先试国内镜像。',
         bullets: [
           '法律：未经批准的跨境联网可被公安机关责令停止，并处最高15000元罚款',
           'NordVPN：面向受限网络的混淆服务器，现基于NordWhisper协议',
@@ -1499,7 +1410,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: '核心要点',
-        content: '在中国大陆使用消费级VPN有法律风险，也没有可用性保证。许多下载用国内镜像即可。按公开功能比较三款VPN，我们首选NordVPN。',
+        content: '在中国大陆使用消费级VPN有法律风险，也没有可用性保证。许多下载用国内镜像即可。本页也比较三款VPN的公开功能，但不作推荐。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1515,7 +1426,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**没有保证：**我们未在中国测试过这些VPN，任何一款都可能连不上。',
           '**先用镜像：**ModelScope、hf-mirror.com、清华TUNA（PyPI）和npmmirror无需VPN。',
           '**AI服务：**使用VPN并不会让在中国使用Claude、OpenAI或Gemini变得合规。',
-          '**功能对比：**首选NordVPN，求简单选ExpressVPN，设备多选Surfshark。',
+          '**功能差异：**NordVPN说明了混淆服务器，ExpressVPN支持10至14台设备，Surfshark设备数无限。',
         ],
       },
       legal: {
@@ -1531,31 +1442,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: '按公开功能对比三款VPN',
-        content: '**本排序依据各厂商公开的信息，而非在中国的实测。**本文并不建议违反当地规定；请先确认你所在地是否允许使用VPN。',
+        content: '**本对比依据各厂商公开的信息，并非在中国的实测，也不是排名。**本文并不建议违反当地规定；请先确认你所在地是否允许使用VPN。',
         items: [
-          '**NordVPN：按公开功能首选。**NordVPN说明其[混淆服务器现已基于NordWhisper协议](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed)而非OpenVPN。另提供终止开关和Linux应用。局限：手动配置的OpenVPN已无法连接这些服务器；有公开功能也不代表在中国一定连得上。',
-          '**ExpressVPN：多平台、设置简单的备选。**使用自研Lightway协议，提供Windows、macOS、Linux、移动端和路由器应用；各套餐支持10、12或14台设备同时连接。局限：Lightway主打速度与重连，不应理解为对受限网络访问的承诺。',
-          '**Surfshark：适合多设备的备选。**支持无限设备同时连接，并在Android、iOS、macOS和Windows上提供面向受限网络的[NoBorders模式](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders)。同等级套餐价格通常低于NordVPN和ExpressVPN，请以当前价格为准。局限：该帮助页面未把Linux列入NoBorders支持范围。',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: '比较NordVPN套餐 →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: '比较ExpressVPN套餐 →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: '比较Surfshark套餐 →',
-          },
+          '**NordVPN：公开说明的功能。**NordVPN说明其[混淆服务器现已基于NordWhisper协议](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed)而非OpenVPN。另提供终止开关和Linux应用。局限：手动配置的OpenVPN已无法连接这些服务器；有公开功能也不代表在中国一定连得上。',
+          '**ExpressVPN：公开说明的功能。**使用自研Lightway协议，提供Windows、macOS、Linux、移动端和路由器应用；各套餐支持10、12或14台设备同时连接。局限：Lightway主打速度与重连，不应理解为对受限网络访问的承诺。',
+          '**Surfshark：公开说明的功能。**支持无限设备同时连接，并在Android、iOS、macOS和Windows上提供面向受限网络的[NoBorders模式](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders)。同等级套餐价格通常低于NordVPN和ExpressVPN，请以当前价格为准。局限：该帮助页面未把Linux列入NoBorders支持范围。',
         ],
       },
       whatYouNeed: {
@@ -1603,9 +1494,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**厂商公开的功能，未在中国实测。**',
         columns: [
           '功能',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -1627,7 +1518,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': '无限',
           },
           {
-            '0': '最适合',
+            '0': '主要公开特点',
             '1': '公开说明的受限网络服务器',
             '2': '设置简单',
             '3': '多设备、预算有限',
@@ -1682,7 +1573,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '相关指南',
         items: [
-          '[下载AI模型用哪款VPN](/zh/prompt-bites/best-vpn-downloading-ai-models)',
           '[DeepSeek是否符合GDPR？](/zh/prompt-bites/is-deepseek-gdpr-safe)',
           '[Qwen是否符合GDPR？](/zh/prompt-bites/is-qwen-gdpr-compliant)',
           '[本地运行DeepSeek：中国数据隐私](/zh/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -1746,7 +1636,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '2026年中国AI开发最佳VPN推荐',
+      headline: '中国的VPN规定：AI开发者需要了解什么',
       description: '中国AI开发者的VPN指南：法律规定、AI服务的地区条款、免VPN的国内镜像，以及NordVPN、ExpressVPN、Surfshark公开功能对比。',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -1769,9 +1659,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-pt.webp',
-    title: 'Melhor VPN para Desenvolvimento de IA na China em 2026',
-    seoTitle: 'Melhor VPN para IA na China 2026: GitHub + HuggingFace',
-    metaDescription: 'VPN para desenvolvedores de IA na China em 2026: o que diz a lei, quais serviços de IA excluem a China, espelhos sem VPN e três VPNs comparadas.',
+    title: 'VPN na China: o que desenvolvedores de IA precisam saber',
+    seoTitle: 'VPN na China 2026: as regras para desenvolvedores de IA',
+    metaDescription: 'O que dizem as regras chinesas sobre VPN em 2026, quais serviços de IA excluem a China, quais espelhos funcionam sem VPN e como três VPNs se diferenciam.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -1784,20 +1674,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e pesquisadores de IA que moram ou viajam para a China continental e precisam entender os limites legais, os espelhos locais e o que uma VPN pode ou não fazer.',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**Na China continental, usar uma VPN não aprovada pelo Estado para acessar a internet internacional viola normas nacionais e pode gerar multa, por isso leia primeiro a parte jurídica. Pelos recursos publicados, o NordVPN é nossa primeira escolha entre três VPNs de consumo porque documenta servidores para redes restritas; ExpressVPN e Surfshark são as alternativas. Não testamos nenhuma a partir da China, nenhuma garante a conexão e muitos downloads de modelos e pacotes podem ser feitos por espelhos locais, sem VPN.**',
+    leadAnswerBlock: '**Na China continental, usar uma VPN não aprovada pelo Estado para acessar a internet internacional viola normas nacionais e pode gerar multa, por isso leia primeiro a parte jurídica. Esta página descreve apenas a título informativo os recursos publicados de NordVPN, ExpressVPN e Surfshark, sem recomendar nenhuma. Não testamos nenhuma a partir da China, nenhuma garante a conexão e muitos downloads de modelos e pacotes podem ser feitos por espelhos locais, sem VPN.**',
     toc: [
       {
         label: 'Situação legal',
         anchor: '#legal',
       },
       {
-        label: 'VPNs comparadas',
+        label: 'Recursos de três VPNs',
         anchor: '#best-pick',
       },
       {
@@ -1824,8 +1713,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: 'Desenvolvedores de IA na China continental muitas vezes encontram o Hugging Face, o Docker Hub e partes do GitHub inacessíveis ou lentos. Este guia explica o que as normas chinesas dizem sobre VPNs, quais serviços de IA não permitem uso a partir da China, quais espelhos locais substituem uma VPN nos downloads, e compara NordVPN, ExpressVPN e Surfshark pelos recursos publicados. É informação geral, não aconselhamento jurídico.',
     quickAnswerTop: {
       pt: {
-        question: 'Qual VPN funciona melhor para desenvolvimento de IA na China em 2026?',
-        answer: 'Nenhuma VPN tem funcionamento garantido na China continental, e VPNs de consumo não aprovadas pelo Estado não são permitidas lá. Comparando apenas os recursos publicados, o NordVPN fica em primeiro porque documenta servidores ofuscados para redes restritas; o ExpressVPN serve para quem quer um app simples em várias plataformas e o Surfshark cobre dispositivos ilimitados. Antes de comprar, avalie o risco jurídico e tente os espelhos locais.',
+        question: 'O que as regras chinesas sobre VPN significam para desenvolvedores de IA em 2026?',
+        answer: 'VPNs de consumo não aprovadas pelo Estado não são permitidas na China continental, e nenhuma VPN tem funcionamento garantido lá. Segundo o que é publicado, a NordVPN documenta servidores ofuscados para redes restritas, a ExpressVPN tem apps para várias plataformas e a Surfshark permite dispositivos ilimitados. Isso não é recomendação de uso: avalie antes o risco jurídico e tente os espelhos locais.',
         bullets: [
           'Lei: a polícia pode interromper uma conexão internacional não aprovada e multar em até 15.000 RMB',
           'NordVPN: servidores ofuscados para redes restritas, agora com o protocolo NordWhisper',
@@ -1841,7 +1730,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: 'Pontos principais',
-        content: 'Uma VPN de consumo na China continental traz risco jurídico e nenhuma garantia de conexão. Espelhos locais cobrem muitos downloads. Entre três VPNs comparadas pelos recursos publicados, o NordVPN é nossa primeira escolha.',
+        content: 'Uma VPN de consumo na China continental traz risco jurídico e nenhuma garantia de conexão. Espelhos locais cobrem muitos downloads. A página também compara os recursos publicados de três VPNs, sem recomendar nenhuma.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1857,7 +1746,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Sem garantia:** não testamos essas VPNs a partir da China, e qualquer uma pode parar de conectar.',
           '**Primeiro os espelhos:** ModelScope, hf-mirror.com, TUNA (PyPI) e npmmirror dispensam VPN.',
           '**Serviços de IA:** uma VPN não torna permitido usar Claude, OpenAI ou Gemini a partir da China.',
-          '**Recursos:** NordVPN em primeiro, ExpressVPN pela simplicidade, Surfshark para muitos dispositivos.',
+          '**Diferenças:** a NordVPN documenta servidores ofuscados, a ExpressVPN informa de 10 a 14 dispositivos e a Surfshark não impõe limite.',
         ],
       },
       legal: {
@@ -1873,31 +1762,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Três VPNs comparadas pelos recursos publicados',
-        content: '**Esta ordem se baseia no que cada empresa publica, não em testes a partir da China.** Não é um convite a descumprir normas locais; confirme que você pode usar VPN onde está.',
+        content: '**Esta comparação se baseia no que cada empresa publica, não em testes a partir da China, e não é um ranking.** Não é um convite a descumprir normas locais; confirme que você pode usar VPN onde está.',
         items: [
-          '**NordVPN: primeira escolha pelos recursos documentados.** A NordVPN informa que seus [servidores ofuscados agora usam o protocolo NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) em vez do OpenVPN. Também oferece kill switch e app para Linux. Limitação: conexões OpenVPN manuais não alcançam mais esses servidores, e um recurso documentado não significa que vai conectar na China.',
-          '**ExpressVPN: alternativa simples em várias plataformas.** O ExpressVPN usa o protocolo próprio Lightway e tem apps para Windows, macOS, Linux, celulares e roteadores. Os planos permitem 10, 12 ou 14 dispositivos simultâneos. Limitação: o Lightway foca em velocidade e reconexão, não é promessa de acesso em redes restritas.',
-          '**Surfshark: alternativa para muitos dispositivos.** O Surfshark permite conexões ilimitadas e oferece o [modo NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) para redes restritas no Android, iOS, macOS e Windows. Em planos comparáveis, costuma custar menos que NordVPN e ExpressVPN; confira os preços atuais. Limitação: essa página de ajuda não cita Linux para o NoBorders.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'Comparar planos da NordVPN →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'Comparar planos da ExpressVPN →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Comparar planos da Surfshark →',
-          },
+          '**NordVPN: recursos documentados.** A NordVPN informa que seus [servidores ofuscados agora usam o protocolo NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) em vez do OpenVPN. Também oferece kill switch e app para Linux. Limitação: conexões OpenVPN manuais não alcançam mais esses servidores, e um recurso documentado não significa que vai conectar na China.',
+          '**ExpressVPN: recursos documentados.** O ExpressVPN usa o protocolo próprio Lightway e tem apps para Windows, macOS, Linux, celulares e roteadores. Os planos permitem 10, 12 ou 14 dispositivos simultâneos. Limitação: o Lightway foca em velocidade e reconexão, não é promessa de acesso em redes restritas.',
+          '**Surfshark: recursos documentados.** O Surfshark permite conexões ilimitadas e oferece o [modo NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) para redes restritas no Android, iOS, macOS e Windows. Em planos comparáveis, costuma custar menos que NordVPN e ExpressVPN; confira os preços atuais. Limitação: essa página de ajuda não cita Linux para o NoBorders.',
         ],
       },
       whatYouNeed: {
@@ -1945,9 +1814,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**Recursos publicados pelas empresas, não testados a partir da China.**',
         columns: [
           'Recurso',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -1969,7 +1838,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': 'Ilimitados',
           },
           {
-            '0': 'Melhor para',
+            '0': 'Principal ponto documentado',
             '1': 'Servidores documentados',
             '2': 'Configuração simples',
             '3': 'Vários dispositivos, economia',
@@ -2024,7 +1893,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guias relacionados',
         items: [
-          '[Qual VPN usar para baixar modelos de IA](/pt/prompt-bites/best-vpn-downloading-ai-models)',
           '[O DeepSeek é compatível com o GDPR?](/pt/prompt-bites/is-deepseek-gdpr-safe)',
           '[O Qwen é compatível com o GDPR?](/pt/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek local: privacidade de dados e China](/pt/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -2088,7 +1956,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Melhor VPN para Desenvolvimento de IA na China em 2026',
+      headline: 'VPN na China: o que desenvolvedores de IA precisam saber',
       description: 'VPN para desenvolvedores de IA na China: situação legal, regras regionais dos serviços de IA, espelhos locais e comparação de recursos de NordVPN, ExpressVPN e Surfshark.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -2111,9 +1979,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-es.webp',
-    title: 'Mejor VPN para desarrollo de IA en China 2026',
-    seoTitle: 'Mejor VPN para IA en China 2026: GitHub y HuggingFace',
-    metaDescription: 'VPN para desarrolladores de IA en China en 2026: qué dice la ley, qué servicios de IA excluyen a China, qué espejos no requieren VPN y tres VPN comparadas.',
+    title: 'VPN en China: lo que deben saber los desarrolladores de IA',
+    seoTitle: 'VPN en China 2026: las normas para desarrolladores de IA',
+    metaDescription: 'Qué dicen las normas chinas sobre las VPN en 2026, qué servicios de IA excluyen a China, qué espejos funcionan sin VPN y en qué se diferencian tres VPN.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -2126,20 +1994,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores e investigadores de IA que viven o viajan a China continental y necesitan entender los límites legales, los espejos locales y lo que una VPN puede y no puede hacer.',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**En China continental, usar una VPN no aprobada por el Estado para acceder a internet internacional infringe la normativa nacional y puede acarrear multas, así que lee primero la parte legal. Según las funciones publicadas, NordVPN es nuestra primera opción entre tres VPN de consumo porque documenta servidores para redes restringidas; ExpressVPN y Surfshark son las alternativas. No hemos probado ninguna desde China, ninguna garantiza la conexión y muchas descargas de modelos y paquetes se pueden hacer con espejos locales, sin VPN.**',
+    leadAnswerBlock: '**En China continental, usar una VPN no aprobada por el Estado para acceder a internet internacional infringe la normativa nacional y puede acarrear multas, así que lee primero la parte legal. Esta página describe solo a título informativo las funciones publicadas de NordVPN, ExpressVPN y Surfshark, sin recomendar ninguna. No hemos probado ninguna desde China, ninguna garantiza la conexión y muchas descargas de modelos y paquetes se pueden hacer con espejos locales, sin VPN.**',
     toc: [
       {
         label: 'Situación legal',
         anchor: '#legal',
       },
       {
-        label: 'VPN comparadas',
+        label: 'Funciones de tres VPN',
         anchor: '#best-pick',
       },
       {
@@ -2166,8 +2033,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: 'Los desarrolladores de IA en China continental a menudo encuentran Hugging Face, Docker Hub y partes de GitHub inaccesibles o lentos. Esta guía explica qué dicen las normas chinas sobre las VPN, qué servicios de IA no permiten el uso desde China, qué espejos locales sustituyen a una VPN para descargar, y compara NordVPN, ExpressVPN y Surfshark según sus funciones publicadas. Es información general, no asesoramiento legal.',
     quickAnswerTop: {
       es: {
-        question: '¿Qué VPN funciona mejor para desarrollo de IA en China en 2026?',
-        answer: 'Ninguna VPN tiene garantizado el funcionamiento en China continental, y las VPN de consumo no aprobadas por el Estado no están permitidas allí. Comparando solo las funciones publicadas, NordVPN queda primera porque documenta servidores ofuscados para redes restringidas; ExpressVPN sirve si quieres una aplicación sencilla en varias plataformas y Surfshark cubre dispositivos ilimitados. Antes de comprar, valora el riesgo legal y prueba los espejos locales.',
+        question: '¿Qué implican las normas chinas sobre VPN para los desarrolladores de IA en 2026?',
+        answer: 'Las VPN de consumo no aprobadas por el Estado no están permitidas en China continental, y ninguna VPN tiene garantizado el funcionamiento allí. Según lo publicado, NordVPN documenta servidores ofuscados para redes restringidas, ExpressVPN ofrece aplicaciones para varias plataformas y Surfshark permite dispositivos ilimitados. No es una recomendación de usar ninguna: valora antes el riesgo legal y prueba los espejos locales.',
         bullets: [
           'Ley: la policía puede cortar una conexión transfronteriza no aprobada y multar con hasta 15.000 RMB',
           'NordVPN: servidores ofuscados para redes restringidas, ahora con el protocolo NordWhisper',
@@ -2183,7 +2050,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: 'Puntos clave',
-        content: 'Una VPN de consumo en China continental implica riesgo legal y ninguna garantía de conexión. Los espejos locales cubren muchas descargas. Entre tres VPN comparadas por sus funciones publicadas, NordVPN es nuestra primera opción.',
+        content: 'Una VPN de consumo en China continental implica riesgo legal y ninguna garantía de conexión. Los espejos locales cubren muchas descargas. La página también compara las funciones publicadas de tres VPN, sin recomendar ninguna.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2199,7 +2066,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Sin garantía:** no hemos probado estas VPN desde China y cualquiera puede dejar de conectar.',
           '**Primero los espejos:** ModelScope, hf-mirror.com, TUNA (PyPI) y npmmirror no requieren VPN.',
           '**Servicios de IA:** una VPN no hace que usar Claude, OpenAI o Gemini desde China esté permitido.',
-          '**Funciones:** NordVPN primero, ExpressVPN por sencillez, Surfshark para muchos dispositivos.',
+          '**Diferencias:** NordVPN documenta servidores ofuscados, ExpressVPN indica de 10 a 14 dispositivos y Surfshark no pone límite.',
         ],
       },
       legal: {
@@ -2215,31 +2082,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Tres VPN comparadas por sus funciones publicadas',
-        content: '**Este orden se basa en lo que publica cada proveedor, no en pruebas desde China.** No es una invitación a incumplir las normas locales; comprueba que puedes usar una VPN donde estás.',
+        content: '**Esta comparación se basa en lo que publica cada proveedor, no en pruebas desde China, y no es una clasificación.** No es una invitación a incumplir las normas locales; comprueba que puedes usar una VPN donde estás.',
         items: [
-          '**NordVPN: primera opción por funciones documentadas.** NordVPN indica que sus [servidores ofuscados ahora usan el protocolo NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) en lugar de OpenVPN. También ofrece kill switch y aplicación para Linux. Limitación: las conexiones OpenVPN manuales ya no llegan a esos servidores, y una función documentada no significa que conecte en China.',
-          '**ExpressVPN: alternativa sencilla en varias plataformas.** ExpressVPN usa su protocolo Lightway y tiene aplicaciones para Windows, macOS, Linux, móviles y routers. Sus planes permiten 10, 12 o 14 dispositivos a la vez. Limitación: Lightway busca velocidad y reconexión, no promete acceso en redes restringidas.',
-          '**Surfshark: alternativa para muchos dispositivos.** Surfshark permite conexiones ilimitadas y ofrece un [modo NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) para redes restringidas en Android, iOS, macOS y Windows. En planes comparables suele costar menos que NordVPN y ExpressVPN; revisa los precios actuales. Limitación: esa página de ayuda no menciona Linux para NoBorders.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'Comparar planes de NordVPN →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'Comparar planes de ExpressVPN →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Comparar planes de Surfshark →',
-          },
+          '**NordVPN: funciones documentadas.** NordVPN indica que sus [servidores ofuscados ahora usan el protocolo NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) en lugar de OpenVPN. También ofrece kill switch y aplicación para Linux. Limitación: las conexiones OpenVPN manuales ya no llegan a esos servidores, y una función documentada no significa que conecte en China.',
+          '**ExpressVPN: funciones documentadas.** ExpressVPN usa su protocolo Lightway y tiene aplicaciones para Windows, macOS, Linux, móviles y routers. Sus planes permiten 10, 12 o 14 dispositivos a la vez. Limitación: Lightway busca velocidad y reconexión, no promete acceso en redes restringidas.',
+          '**Surfshark: funciones documentadas.** Surfshark permite conexiones ilimitadas y ofrece un [modo NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) para redes restringidas en Android, iOS, macOS y Windows. En planes comparables suele costar menos que NordVPN y ExpressVPN; revisa los precios actuales. Limitación: esa página de ayuda no menciona Linux para NoBorders.',
         ],
       },
       whatYouNeed: {
@@ -2287,9 +2134,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**Funciones publicadas por los proveedores, no probadas desde China.**',
         columns: [
           'Función',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -2311,7 +2158,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': 'Ilimitados',
           },
           {
-            '0': 'Ideal para',
+            '0': 'Punto principal documentado',
             '1': 'Servidores documentados',
             '2': 'Configuración sencilla',
             '3': 'Varios dispositivos, ahorro',
@@ -2366,7 +2213,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guías relacionadas',
         items: [
-          '[Qué VPN usar para descargar modelos de IA](/es/prompt-bites/best-vpn-downloading-ai-models)',
           '[¿DeepSeek cumple el RGPD?](/es/prompt-bites/is-deepseek-gdpr-safe)',
           '[¿Qwen cumple el RGPD?](/es/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek en local: privacidad de datos y China](/es/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -2430,7 +2276,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Mejor VPN para desarrollo de IA en China 2026',
+      headline: 'VPN en China: lo que deben saber los desarrolladores de IA',
       description: 'VPN para desarrolladores de IA en China: situación legal, condiciones regionales de los servicios de IA, espejos locales y comparativa de funciones de NordVPN, ExpressVPN y Surfshark.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -2453,9 +2299,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-ar.webp',
-    title: 'أفضل VPN لتطوير الذكاء الاصطناعي في الصين 2026',
-    seoTitle: 'VPN لتطوير الذكاء الاصطناعي في الصين 2026',
-    metaDescription: 'VPN لمطوري الذكاء الاصطناعي في الصين 2026: ماذا يقول القانون، وأي الخدمات تستثني الصين، والمرايا التي تغني عن VPN، ومقارنة ميزات ثلاثة مزودين.',
+    title: 'قواعد VPN في الصين: ما يجب أن يعرفه مطورو الذكاء الاصطناعي',
+    seoTitle: 'قواعد VPN في الصين 2026: دليل مطوري الذكاء الاصطناعي',
+    metaDescription: 'ماذا تقول قواعد VPN في الصين عام 2026، وأي خدمات الذكاء الاصطناعي تستثني الصين، وأي المرايا المحلية تعمل دون VPN، وكيف تختلف ثلاث خدمات في ميزاتها.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -2468,20 +2314,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'مطورو الذكاء الاصطناعي والباحثون المقيمون في بر الصين الرئيسي أو المسافرون إليه ممن يحتاجون إلى فهم القيود القانونية والمرايا المحلية وما يمكن لشبكة VPN فعله وما لا يمكنها.',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
-    leadAnswerBlock: '**في بر الصين الرئيسي، يخالف استخدام VPN غير معتمد من الدولة للوصول إلى الإنترنت الدولي اللوائح الوطنية وقد يعرّضك لغرامة، لذا اقرأ القسم القانوني أولاً. من حيث الميزات المنشورة، NordVPN هو خيارنا الأول بين ثلاث خدمات للمستهلكين لأنه يوثّق خوادم للشبكات المقيّدة، وExpressVPN وSurfshark بديلان. لم نختبر أياً منها من داخل الصين، ولا يضمن أي منها الاتصال، ويمكن تنزيل كثير من النماذج والحزم من مرايا محلية دون VPN.**',
+    leadAnswerBlock: '**في بر الصين الرئيسي، يخالف استخدام VPN غير معتمد من الدولة للوصول إلى الإنترنت الدولي اللوائح الوطنية وقد يعرّضك لغرامة، لذا اقرأ القسم القانوني أولاً. وتعرض هذه الصفحة الميزات المنشورة لخدمات NordVPN وExpressVPN وSurfshark للعلم فقط، دون التوصية بأي منها. لم نختبر أياً منها من داخل الصين، ولا يضمن أي منها الاتصال، ويمكن تنزيل كثير من النماذج والحزم من مرايا محلية دون VPN.**',
     toc: [
       {
         label: 'الوضع القانوني',
         anchor: '#legal',
       },
       {
-        label: 'مقارنة خدمات VPN',
+        label: 'ميزات ثلاث خدمات VPN',
         anchor: '#best-pick',
       },
       {
@@ -2508,8 +2353,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: 'كثيراً ما يجد مطورو الذكاء الاصطناعي في بر الصين الرئيسي أن Hugging Face وDocker Hub وأجزاء من GitHub غير متاحة أو بطيئة. يشرح هذا الدليل ما تقوله اللوائح الصينية عن VPN، وأي خدمات الذكاء الاصطناعي لا تسمح بالاستخدام من الصين، وأي المرايا المحلية تغني عن VPN في التنزيل، ويقارن NordVPN وExpressVPN وSurfshark وفق ميزاتها المنشورة. هذه معلومات عامة وليست استشارة قانونية.',
     quickAnswerTop: {
       ar: {
-        question: 'ما أفضل VPN لتطوير الذكاء الاصطناعي في الصين عام 2026؟',
-        answer: 'لا توجد خدمة VPN مضمونة العمل في بر الصين الرئيسي، وخدمات المستهلكين غير المعتمدة من الدولة غير مسموح بها هناك. وفق الميزات المنشورة فقط، يأتي NordVPN أولاً لأنه يوثّق خوادم مموّهة للشبكات المقيّدة، ويناسب ExpressVPN من يريد تطبيقاً بسيطاً على عدة منصات، ويغطي Surfshark عدداً غير محدود من الأجهزة. قبل الشراء، قيّم الخطر القانوني وجرّب المرايا المحلية.',
+        question: 'ماذا تعني قواعد VPN في الصين لمطوري الذكاء الاصطناعي في 2026؟',
+        answer: 'خدمات VPN للمستهلكين غير المعتمدة من الدولة غير مسموح بها في بر الصين الرئيسي، ولا توجد خدمة مضمونة العمل هناك. وفق المنشور، توثّق NordVPN خوادم مموّهة للشبكات المقيّدة، وتوفر ExpressVPN تطبيقات لعدة منصات، وتتيح Surfshark عدداً غير محدود من الأجهزة. هذه ليست توصية باستخدام أي منها؛ قيّم الخطر القانوني أولاً وجرّب المرايا المحلية.',
         bullets: [
           'القانون: يمكن للشرطة إيقاف الاتصال الدولي غير المعتمد وفرض غرامة تصل إلى 15,000 يوان',
           'NordVPN: خوادم مموّهة للشبكات المقيّدة تعمل الآن ببروتوكول NordWhisper',
@@ -2525,7 +2370,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: 'النقاط الرئيسية',
-        content: 'استخدام VPN للمستهلكين في بر الصين الرئيسي ينطوي على خطر قانوني ولا يضمن الاتصال. تغطي المرايا المحلية كثيراً من التنزيلات. وبين ثلاث خدمات قورنت بميزاتها المنشورة، NordVPN هو خيارنا الأول.',
+        content: 'استخدام VPN للمستهلكين في بر الصين الرئيسي ينطوي على خطر قانوني ولا يضمن الاتصال. تغطي المرايا المحلية كثيراً من التنزيلات. وتقارن الصفحة أيضاً الميزات المنشورة لثلاث خدمات دون التوصية بأي منها.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2541,7 +2386,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**لا ضمان:** لم نختبر هذه الخدمات من الصين، وقد تتوقف أي منها عن الاتصال.',
           '**المرايا أولاً:** ‏ModelScope وhf-mirror.com وTUNA (لحزم PyPI) وnpmmirror لا تحتاج إلى VPN.',
           '**خدمات الذكاء الاصطناعي:** لا يجعل VPN استخدام Claude أو OpenAI أو Gemini من الصين مسموحاً.',
-          '**مقارنة الميزات:** NordVPN أولاً، وExpressVPN للبساطة، وSurfshark لتعدد الأجهزة.',
+          '**الفروق:** توثّق NordVPN خوادم مموّهة، وتتيح ExpressVPN من 10 إلى 14 جهازاً، ولا تضع Surfshark حداً للأجهزة.',
         ],
       },
       legal: {
@@ -2557,31 +2402,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'ثلاث خدمات VPN وفق ميزاتها المنشورة',
-        content: '**يستند هذا الترتيب إلى ما تنشره الشركات، لا إلى اختبارات من داخل الصين.** وليس دعوة إلى مخالفة اللوائح المحلية؛ تأكد من أن استخدام VPN مسموح لك حيث أنت.',
+        content: '**تستند هذه المقارنة إلى ما تنشره الشركات، لا إلى اختبارات من داخل الصين، وليست ترتيباً.** وليست دعوة إلى مخالفة اللوائح المحلية؛ تأكد من أن استخدام VPN مسموح لك حيث أنت.',
         items: [
-          '**NordVPN: الخيار الأول وفق الميزات الموثقة.** تقول NordVPN إن [خوادمها المموّهة تعمل الآن ببروتوكول NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) بدلاً من OpenVPN. وتوفر أيضاً مفتاح إيقاف وتطبيقاً لنظام Linux. القيد: لم تعد اتصالات OpenVPN اليدوية تصل إلى هذه الخوادم، ووجود الميزة لا يعني أنها ستتصل في الصين.',
-          '**ExpressVPN: بديل بسيط على عدة منصات.** يستخدم بروتوكوله Lightway ويوفر تطبيقات لأنظمة Windows وmacOS وLinux والهواتف وأجهزة التوجيه. وتتيح باقاته 10 أو 12 أو 14 جهازاً في آن واحد. القيد: يركز Lightway على السرعة وإعادة الاتصال وليس وعداً بالوصول عبر الشبكات المقيّدة.',
-          '**Surfshark: بديل لتعدد الأجهزة.** يتيح اتصالات غير محدودة ويوفر [وضع NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) للشبكات المقيّدة على Android وiOS وmacOS وWindows. وعادة ما يكون سعره أقل من NordVPN وExpressVPN في الباقات المماثلة، فتحقق من الأسعار الحالية. القيد: لا تذكر صفحة المساعدة نظام Linux لوضع NoBorders.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'قارن خطط NordVPN ←',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'قارن خطط ExpressVPN ←',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'قارن خطط Surfshark ←',
-          },
+          '**NordVPN: الميزات الموثقة.** تقول NordVPN إن [خوادمها المموّهة تعمل الآن ببروتوكول NordWhisper](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed) بدلاً من OpenVPN. وتوفر أيضاً مفتاح إيقاف وتطبيقاً لنظام Linux. القيد: لم تعد اتصالات OpenVPN اليدوية تصل إلى هذه الخوادم، ووجود الميزة لا يعني أنها ستتصل في الصين.',
+          '**ExpressVPN: الميزات الموثقة.** يستخدم بروتوكوله Lightway ويوفر تطبيقات لأنظمة Windows وmacOS وLinux والهواتف وأجهزة التوجيه. وتتيح باقاته 10 أو 12 أو 14 جهازاً في آن واحد. القيد: يركز Lightway على السرعة وإعادة الاتصال وليس وعداً بالوصول عبر الشبكات المقيّدة.',
+          '**Surfshark: الميزات الموثقة.** يتيح اتصالات غير محدودة ويوفر [وضع NoBorders](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders) للشبكات المقيّدة على Android وiOS وmacOS وWindows. وعادة ما يكون سعره أقل من NordVPN وExpressVPN في الباقات المماثلة، فتحقق من الأسعار الحالية. القيد: لا تذكر صفحة المساعدة نظام Linux لوضع NoBorders.',
         ],
       },
       whatYouNeed: {
@@ -2629,9 +2454,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**ميزات منشورة من الشركات ولم تُختبر من الصين.**',
         columns: [
           'الميزة',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -2653,7 +2478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': 'غير محدود',
           },
           {
-            '0': 'الأنسب لـ',
+            '0': 'أبرز نقطة موثقة',
             '1': 'خوادم موثقة لهذا الغرض',
             '2': 'إعداد بسيط',
             '3': 'أجهزة متعددة وميزانية أقل',
@@ -2708,7 +2533,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'أدلة ذات صلة',
         items: [
-          '[أي VPN لتنزيل نماذج الذكاء الاصطناعي](/ar/prompt-bites/best-vpn-downloading-ai-models)',
           '[هل DeepSeek متوافق مع GDPR؟](/ar/prompt-bites/is-deepseek-gdpr-safe)',
           '[هل Qwen متوافق مع GDPR؟](/ar/prompt-bites/is-qwen-gdpr-compliant)',
           '[تشغيل DeepSeek محلياً وخصوصية البيانات](/ar/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -2772,7 +2596,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'أفضل VPN لتطوير الذكاء الاصطناعي في الصين 2026',
+      headline: 'قواعد VPN في الصين: ما يجب أن يعرفه مطورو الذكاء الاصطناعي',
       description: 'VPN لمطوري الذكاء الاصطناعي في الصين: الوضع القانوني، وشروط المناطق في خدمات الذكاء الاصطناعي، والمرايا المحلية، ومقارنة ميزات NordVPN وExpressVPN وSurfshark.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -2794,9 +2618,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Privacy & Security',
     heroImage: '/images/best-vpn-for-ai-development-china-2026-overview-hero-ko.webp',
-    title: '중국 AI 개발을 위한 최고의 VPN 2026',
-    seoTitle: '중국 AI 개발용 VPN 2026: 법적 위험과 GitHub 접속',
-    metaDescription: '2026년 중국 AI 개발용 VPN: 중국 본토의 법 규정, 중국을 지원하지 않는 AI 서비스, VPN 없이 쓰는 현지 미러, 세 가지 VPN의 공개 기능 비교를 정리했습니다.',
+    title: '중국의 VPN 규정: AI 개발자가 알아야 할 사항',
+    seoTitle: '중국 VPN 규정 2026: AI 개발자가 알아야 할 사항',
+    metaDescription: '2026년 중국의 VPN 규정, 중국을 지원하지 않는 AI 서비스, VPN 없이 쓰는 현지 미러, 세 가지 VPN의 공개 기능 차이를 정리했습니다. 이용 권유나 법률 자문이 아닌 일반 정보입니다.',
     publishDate: '2026-05-26',
     dateModified: '2026-12-11',
     freshness_tier: 'monthly',
@@ -2809,9 +2633,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '중국 본토에 거주하거나 방문하며 법적 한계, 현지 미러, VPN으로 할 수 있는 일과 없는 일을 알아야 하는 AI 개발자와 연구자.',
     affiliateDisclosure: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
     siblingBites: [
-      'best-vpn-downloading-ai-models',
+      'is-deepseek-gdpr-safe',
       'is-qwen-gdpr-compliant',
     ],
     is_living_page: true,
@@ -2823,14 +2646,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       '중국 AI 개발 도구 VPN 추천',
     ],
     readTime: '4분 분량',
-    leadAnswerBlock: '**중국 본토에서 국가 승인을 받지 않은 VPN으로 국제 인터넷에 접속하는 것은 규정 위반이며 벌금이 부과될 수 있으므로 법률 항목을 먼저 읽으십시오. 공개된 기능만 보면 제한된 네트워크용 서버를 명시한 NordVPN이 세 가지 소비자용 VPN 중 첫 번째 선택이며, ExpressVPN과 Surfshark가 대안입니다. 어느 것도 중국에서 시험하지 않았고 접속은 보장되지 않으며, 많은 모델과 패키지는 VPN 없이 현지 미러에서 받을 수 있습니다.**',
+    leadAnswerBlock: '**중국 본토에서 국가 승인을 받지 않은 VPN으로 국제 인터넷에 접속하는 것은 규정 위반이며 벌금이 부과될 수 있으므로 법률 항목을 먼저 읽으십시오. 이 페이지는 NordVPN, ExpressVPN, Surfshark의 공개 기능을 정보 제공 목적으로만 설명하며 어느 것도 권장하지 않습니다. 어느 것도 중국에서 시험하지 않았고 접속은 보장되지 않으며, 많은 모델과 패키지는 VPN 없이 현지 미러에서 받을 수 있습니다.**',
     toc: [
       {
         label: '법적 상황',
         anchor: '#legal',
       },
       {
-        label: 'VPN 비교 선택',
+        label: 'VPN 기능 비교',
         anchor: '#best-pick',
       },
       {
@@ -2857,8 +2680,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     intro: '중국 본토의 AI 개발자는 Hugging Face, Docker Hub, GitHub의 일부가 접속되지 않거나 느린 상황을 자주 겪습니다. 이 가이드는 중국의 VPN 규정, 중국에서의 이용을 허용하지 않는 AI 서비스, 다운로드에서 VPN을 대신하는 현지 미러, 그리고 NordVPN·ExpressVPN·Surfshark의 공개 기능 비교를 다룹니다. 일반 정보이며 법률 자문이 아닙니다.',
     quickAnswerTop: {
       ko: {
-        question: '2026년 중국에서 AI 개발에 가장 적합한 VPN은 무엇입니까?',
-        answer: '중국 본토에서 작동이 보장되는 VPN은 없으며, 국가 승인을 받지 않은 소비자용 VPN은 허용되지 않습니다. 공개 기능만 비교하면 제한된 네트워크용 난독화 서버를 명시한 NordVPN이 첫 번째이고, ExpressVPN은 여러 플랫폼에서 간단히 쓰려는 경우에, Surfshark는 기기 수 무제한이 필요한 경우에 맞습니다. 구매 전에 법적 위험과 현지 미러를 먼저 확인하십시오.',
+        question: '중국의 VPN 규정은 2026년 AI 개발자에게 어떤 의미입니까?',
+        answer: '국가 승인을 받지 않은 소비자용 VPN은 중국 본토에서 허용되지 않으며, 작동이 보장되는 VPN도 없습니다. 공개 정보에 따르면 NordVPN은 제한된 네트워크용 난독화 서버를 명시하고, ExpressVPN은 여러 플랫폼용 앱을 제공하며, Surfshark는 기기 수에 제한이 없습니다. 어느 것의 이용도 권하지 않으며, 법적 위험과 현지 미러를 먼저 확인하십시오.',
         bullets: [
           '법률: 승인되지 않은 국제 접속은 공안이 중단시키고 최대 15,000위안의 벌금을 부과할 수 있습니다',
           'NordVPN: 제한된 네트워크용 난독화 서버, 현재 NordWhisper 프로토콜로 작동',
@@ -2874,7 +2697,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'tldr',
         isTldr: true,
         title: '핵심 내용',
-        content: '중국 본토에서 소비자용 VPN을 쓰면 법적 위험이 있고 접속도 보장되지 않습니다. 많은 다운로드는 현지 미러로 가능합니다. 공개 기능으로 비교한 세 VPN 중에서는 NordVPN이 첫 번째 선택입니다.',
+        content: '중국 본토에서 소비자용 VPN을 쓰면 법적 위험이 있고 접속도 보장되지 않습니다. 많은 다운로드는 현지 미러로 가능합니다. 이 페이지는 세 VPN의 공개 기능도 비교하지만 어느 것도 권장하지 않습니다.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2890,7 +2713,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**보장 없음:** 중국에서 시험하지 않았으며 어떤 VPN이든 접속이 끊길 수 있습니다.',
           '**미러 우선:** ModelScope, hf-mirror.com, TUNA(PyPI), npmmirror는 VPN이 필요 없습니다.',
           '**AI 서비스:** VPN을 써도 중국에서의 Claude, OpenAI, Gemini 이용이 허용되는 것은 아닙니다.',
-          '**기능 비교:** NordVPN이 첫 번째, 간편함은 ExpressVPN, 기기가 많으면 Surfshark입니다.',
+          '**기능 차이:** NordVPN은 난독화 서버를 명시하고, ExpressVPN은 10~14대, Surfshark는 기기 수 무제한입니다.',
         ],
       },
       legal: {
@@ -2906,31 +2729,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: '공개 기능으로 비교한 세 가지 VPN',
-        content: '**이 순서는 각 업체의 공개 정보에 근거하며 중국에서의 시험 결과가 아닙니다.** 현지 규정을 어기라는 권유가 아니므로, 머무는 곳에서 VPN 이용이 허용되는지 확인하십시오.',
+        content: '**이 비교는 각 업체의 공개 정보에 근거하며 중국에서의 시험 결과나 순위가 아닙니다.** 현지 규정을 어기라는 권유가 아니므로, 머무는 곳에서 VPN 이용이 허용되는지 확인하십시오.',
         items: [
-          '**NordVPN: 공개 기능 기준 첫 번째 선택.** NordVPN은 [난독화 서버가 OpenVPN 대신 NordWhisper 프로토콜로 작동한다](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed)고 설명합니다. 킬 스위치와 Linux 앱도 제공합니다. 한계: 수동 OpenVPN 연결로는 이 서버에 접속할 수 없고, 기능이 있다고 중국에서 연결된다는 뜻은 아닙니다.',
-          '**ExpressVPN: 여러 플랫폼에서 간편한 대안.** 자체 Lightway 프로토콜을 사용하며 Windows, macOS, Linux, 모바일, 라우터를 지원합니다. 요금제에 따라 10, 12, 14대를 동시에 연결합니다. 한계: Lightway는 속도와 재연결을 위한 것으로 제한된 네트워크에서의 접속을 약속하지 않습니다.',
-          '**Surfshark: 기기가 많을 때의 대안.** 동시 연결 수가 무제한이며 Android, iOS, macOS, Windows에서 제한된 네트워크용 [NoBorders 모드](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders)를 제공합니다. 비슷한 요금제에서는 대체로 NordVPN이나 ExpressVPN보다 저렴하지만 현재 가격을 확인하십시오. 한계: 해당 도움말은 NoBorders 지원 대상에 Linux를 적지 않았습니다.',
-        ],
-        affiliateLinks: [
-          {
-            url: 'https://nordvpn.com',
-            productName: 'NordVPN',
-            productCategory: 'vpn',
-            label: 'NordVPN 플랜 비교 →',
-          },
-          {
-            url: 'https://www.expressvpn.com',
-            productName: 'ExpressVPN',
-            productCategory: 'vpn',
-            label: 'ExpressVPN 플랜 비교 →',
-          },
-          {
-            url: 'https://surfshark.com',
-            productName: 'Surfshark',
-            productCategory: 'vpn',
-            label: 'Surfshark 플랜 비교 →',
-          },
+          '**NordVPN: 공개된 기능.** NordVPN은 [난독화 서버가 OpenVPN 대신 NordWhisper 프로토콜로 작동한다](https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed)고 설명합니다. 킬 스위치와 Linux 앱도 제공합니다. 한계: 수동 OpenVPN 연결로는 이 서버에 접속할 수 없고, 기능이 있다고 중국에서 연결된다는 뜻은 아닙니다.',
+          '**ExpressVPN: 공개된 기능.** 자체 Lightway 프로토콜을 사용하며 Windows, macOS, Linux, 모바일, 라우터를 지원합니다. 요금제에 따라 10, 12, 14대를 동시에 연결합니다. 한계: Lightway는 속도와 재연결을 위한 것으로 제한된 네트워크에서의 접속을 약속하지 않습니다.',
+          '**Surfshark: 공개된 기능.** 동시 연결 수가 무제한이며 Android, iOS, macOS, Windows에서 제한된 네트워크용 [NoBorders 모드](https://support.surfshark.com/hc/en-us/articles/360010423359-How-to-use-Surfshark-NoBorders)를 제공합니다. 비슷한 요금제에서는 대체로 NordVPN이나 ExpressVPN보다 저렴하지만 현재 가격을 확인하십시오. 한계: 해당 도움말은 NoBorders 지원 대상에 Linux를 적지 않았습니다.',
         ],
       },
       whatYouNeed: {
@@ -2978,9 +2781,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: '**업체가 공개한 기능이며 중국에서 시험하지 않았습니다.**',
         columns: [
           '기능',
-          '[NordVPN](https://nordvpn.com)',
-          '[ExpressVPN](https://www.expressvpn.com)',
-          '[Surfshark](https://surfshark.com)',
+          'NordVPN',
+          'ExpressVPN',
+          'Surfshark',
         ],
         rows: [
           {
@@ -3002,7 +2805,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '3': '무제한',
           },
           {
-            '0': '적합한 용도',
+            '0': '주요 공개 특징',
             '1': '문서화된 전용 서버',
             '2': '간단한 설정',
             '3': '여러 기기, 절약',
@@ -3057,7 +2860,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '관련 가이드',
         items: [
-          '[AI 모델 다운로드용 VPN](/ko/prompt-bites/best-vpn-downloading-ai-models)',
           '[DeepSeek는 GDPR상 안전한가](/ko/prompt-bites/is-deepseek-gdpr-safe)',
           '[Qwen은 GDPR을 준수하는가](/ko/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek 로컬 실행과 중국 데이터 문제](/ko/local-llms/deepseek-local-china-data-privacy-2026)',
@@ -3121,7 +2923,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '중국 AI 개발을 위한 최고의 VPN 2026',
+      headline: '중국의 VPN 규정: AI 개발자가 알아야 할 사항',
       description: '중국 AI 개발자를 위한 VPN 안내: 법적 상황, AI 서비스의 지역 약관, 현지 미러, NordVPN·ExpressVPN·Surfshark 기능 비교.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-11',
@@ -3158,7 +2960,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: '중국 AI 개발을 위한 최고의 VPN 2026',
+          name: '중국의 VPN 규정: AI 개발자가 알아야 할 사항',
           item: 'https://www.promptquorum.com/ko/prompt-bites/best-vpn-for-ai-development-china-2026',
         },
       ],
