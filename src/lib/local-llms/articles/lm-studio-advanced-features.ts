@@ -75,7 +75,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "Does LM Studio support LoRA adapters?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "As of December 2026, we found no option in the LM Studio documentation to load a separate LoRA adapter or to train one. You can merge the adapter into its base model with llama.cpp and import the resulting GGUF file."
+              "text": "We found no option in the LM Studio documentation to load a separate LoRA adapter or to train one. You can merge the adapter into its base model with llama.cpp and import the resulting GGUF file."
             }
           },
           {
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "LoRA adapters need to be merged before LM Studio can use them",
-          content: "As of December 2026, we found no LoRA training and no option to load a separate adapter in the LM Studio documentation.",
+          content: "We found no LoRA training and no option to load a separate adapter in the LM Studio documentation.",
           items: [
             "Train the adapter with a training tool such as Unsloth.",
             "Convert the adapter to GGUF with the conversion script from llama.cpp.",
@@ -257,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "Frequently asked questions",
           faqs: [
-            { q: "Does LM Studio support LoRA adapters?", a: "As of December 2026, we found no option in the LM Studio documentation to load a separate LoRA adapter or to train one. You can merge the adapter into its base model with llama.cpp and import the resulting GGUF file." },
+            { q: "Does LM Studio support LoRA adapters?", a: "We found no option in the LM Studio documentation to load a separate LoRA adapter or to train one. You can merge the adapter into its base model with llama.cpp and import the resulting GGUF file." },
             { q: "Where are the GPU settings in LM Studio?", a: "In the load settings that appear when you load a model. You can save them as defaults per model under My Models." },
             { q: "How do I start the LM Studio API server?", a: "Open the Developer tab and turn on Start server, or run lms server start in a terminal." },
             { q: "Which port does the LM Studio API use?", a: "The documentation examples use port 1234. You can choose another one with lms server start --port." },
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "Unterstützt LM Studio LoRA-Adapter?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Stand Dezember 2026 haben wir in der Dokumentation keine Option gefunden, einen separaten LoRA-Adapter zu laden oder zu trainieren. Sie können den Adapter mit llama.cpp in das Basismodell einrechnen und die GGUF-Datei importieren."
+              "text": "In der Dokumentation haben wir keine Option gefunden, einen separaten LoRA-Adapter zu laden oder zu trainieren. Sie können den Adapter mit llama.cpp in das Basismodell einrechnen und die GGUF-Datei importieren."
             }
           },
           {
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "LoRA-Adapter müssen vor der Nutzung in LM Studio zusammengeführt werden",
-          content: "Stand Dezember 2026 haben wir in der Dokumentation von LM Studio weder LoRA-Training noch eine Option zum Laden eines separaten Adapters gefunden.",
+          content: "In der Dokumentation von LM Studio haben wir weder LoRA-Training noch eine Option zum Laden eines separaten Adapters gefunden.",
           items: [
             "Trainieren Sie den Adapter mit einem Trainingswerkzeug wie Unsloth.",
             "Wandeln Sie den Adapter mit dem Konvertierungsskript von llama.cpp in GGUF um.",
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "Häufig gestellte Fragen",
           faqs: [
-            { q: "Unterstützt LM Studio LoRA-Adapter?", a: "Stand Dezember 2026 haben wir in der Dokumentation keine Option gefunden, einen separaten LoRA-Adapter zu laden oder zu trainieren. Sie können den Adapter mit llama.cpp in das Basismodell einrechnen und die GGUF-Datei importieren." },
+            { q: "Unterstützt LM Studio LoRA-Adapter?", a: "In der Dokumentation haben wir keine Option gefunden, einen separaten LoRA-Adapter zu laden oder zu trainieren. Sie können den Adapter mit llama.cpp in das Basismodell einrechnen und die GGUF-Datei importieren." },
             { q: "Wo sind die GPU-Einstellungen in LM Studio?", a: "In den Ladeeinstellungen, die beim Laden eines Modells erscheinen. Unter My Models lassen sie sich pro Modell als Standard speichern." },
             { q: "Wie starte ich den API-Server von LM Studio?", a: "Öffnen Sie den Developer-Tab und aktivieren Sie Start server, oder führen Sie lms server start im Terminal aus." },
             { q: "Welchen Port nutzt die API von LM Studio?", a: "Die Beispiele der Dokumentation nutzen Port 1234. Mit lms server start --port wählen Sie einen anderen." },
@@ -643,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studio prend-il en charge les adaptateurs LoRA ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En décembre 2026, nous n’avons trouvé dans la documentation aucune option pour charger ou entraîner un adaptateur LoRA séparé. Vous pouvez le fusionner avec son modèle de base avec llama.cpp puis importer le fichier GGUF."
+              "text": "Nous n’avons trouvé dans la documentation aucune option pour charger ou entraîner un adaptateur LoRA séparé. Vous pouvez le fusionner avec son modèle de base avec llama.cpp puis importer le fichier GGUF."
             }
           },
           {
@@ -790,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "Les adaptateurs LoRA doivent être fusionnés avant d’être utilisés dans LM Studio",
-          content: "En décembre 2026, nous n’avons trouvé dans la documentation de LM Studio ni entraînement LoRA ni option pour charger un adaptateur séparé.",
+          content: "Nous n’avons trouvé dans la documentation de LM Studio ni entraînement LoRA ni option pour charger un adaptateur séparé.",
           items: [
             "Entraînez l’adaptateur avec un outil comme Unsloth.",
             "Convertissez-le en GGUF avec le script de conversion de llama.cpp.",
@@ -825,7 +825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "Questions fréquentes",
           faqs: [
-            { q: "LM Studio prend-il en charge les adaptateurs LoRA ?", a: "En décembre 2026, nous n’avons trouvé dans la documentation aucune option pour charger ou entraîner un adaptateur LoRA séparé. Vous pouvez le fusionner avec son modèle de base avec llama.cpp puis importer le fichier GGUF." },
+            { q: "LM Studio prend-il en charge les adaptateurs LoRA ?", a: "Nous n’avons trouvé dans la documentation aucune option pour charger ou entraîner un adaptateur LoRA séparé. Vous pouvez le fusionner avec son modèle de base avec llama.cpp puis importer le fichier GGUF." },
             { q: "Où sont les réglages GPU dans LM Studio ?", a: "Dans les paramètres affichés au chargement d’un modèle. Vous pouvez les enregistrer par modèle dans My Models." },
             { q: "Comment démarrer le serveur API de LM Studio ?", a: "Ouvrez l’onglet Developer et activez Start server, ou lancez lms server start dans un terminal." },
             { q: "Quel port utilise l’API de LM Studio ?", a: "Les exemples de la documentation utilisent le port 1234. Vous pouvez en choisir un autre avec lms server start --port." },
@@ -926,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM StudioはLoRAアダプターに対応していますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2026年12月時点で、ドキュメントには個別のLoRAアダプターを読み込む・学習する機能は見当たりませんでした。llama.cppでベースモデルに統合し、できたGGUFファイルを取り込めます。"
+              "text": "ドキュメントには個別のLoRAアダプターを読み込む・学習する機能は見当たりませんでした。llama.cppでベースモデルに統合し、できたGGUFファイルを取り込めます。"
             }
           },
           {
@@ -1073,7 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "LoRAアダプターはLM Studioで使う前に統合が必要",
-          content: "2026年12月時点で、LM Studioのドキュメントには、LoRAの学習や個別アダプターを読み込む機能は見当たりませんでした。",
+          content: "LM Studioのドキュメントには、LoRAの学習や個別アダプターを読み込む機能は見当たりませんでした。",
           items: [
             "Unslothなどの学習ツールでアダプターを作成します。",
             "llama.cppの変換スクリプトでアダプターをGGUFに変換します。",
@@ -1108,7 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "よくある質問",
           faqs: [
-            { q: "LM StudioはLoRAアダプターに対応していますか？", a: "2026年12月時点で、ドキュメントには個別のLoRAアダプターを読み込む・学習する機能は見当たりませんでした。llama.cppでベースモデルに統合し、できたGGUFファイルを取り込めます。" },
+            { q: "LM StudioはLoRAアダプターに対応していますか？", a: "ドキュメントには個別のLoRAアダプターを読み込む・学習する機能は見当たりませんでした。llama.cppでベースモデルに統合し、できたGGUFファイルを取り込めます。" },
             { q: "LM StudioのGPU設定はどこにありますか？", a: "モデルを読み込むときに表示される読み込み設定にあります。My Modelsでモデルごとに保存できます。" },
             { q: "LM StudioのAPIサーバーはどう起動しますか？", a: "DeveloperタブでStart serverをオンにするか、ターミナルで lms server start を実行します。" },
             { q: "LM StudioのAPIはどのポートを使いますか？", a: "ドキュメントの例はポート1234です。lms server start --port で変更できます。" },
@@ -1209,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studio 支持 LoRA 适配器吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "截至 2026 年 12 月，我们在文档中没有找到单独加载或训练 LoRA 适配器的选项。可以用 llama.cpp 把它合并进基础模型，再导入生成的 GGUF 文件。"
+              "text": "我们在文档中没有找到单独加载或训练 LoRA 适配器的选项。可以用 llama.cpp 把它合并进基础模型，再导入生成的 GGUF 文件。"
             }
           },
           {
@@ -1356,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "LoRA 适配器需要先合并才能在 LM Studio 中使用",
-          content: "截至 2026 年 12 月，我们在 LM Studio 文档中没有找到 LoRA 训练功能，也没有单独加载适配器的选项。",
+          content: "我们在 LM Studio 文档中没有找到 LoRA 训练功能，也没有单独加载适配器的选项。",
           items: [
             "用 Unsloth 等训练工具训练适配器。",
             "用 llama.cpp 的转换脚本把适配器转为 GGUF。",
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "常见问题",
           faqs: [
-            { q: "LM Studio 支持 LoRA 适配器吗？", a: "截至 2026 年 12 月，我们在文档中没有找到单独加载或训练 LoRA 适配器的选项。可以用 llama.cpp 把它合并进基础模型，再导入生成的 GGUF 文件。" },
+            { q: "LM Studio 支持 LoRA 适配器吗？", a: "我们在文档中没有找到单独加载或训练 LoRA 适配器的选项。可以用 llama.cpp 把它合并进基础模型，再导入生成的 GGUF 文件。" },
             { q: "LM Studio 的 GPU 设置在哪里？", a: "在加载模型时出现的加载设置中，也可以在 My Models 里按模型保存。" },
             { q: "如何启动 LM Studio 的 API 服务器？", a: "打开 Developer 标签页并开启 Start server，或在终端运行 lms server start。" },
             { q: "LM Studio 的 API 使用哪个端口？", a: "文档示例使用 1234 端口，可以用 lms server start --port 指定其他端口。" },
@@ -1494,7 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "¿LM Studio admite adaptadores LoRA?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En diciembre de 2026 no encontramos en la documentación ninguna opción para cargar o entrenar un adaptador LoRA por separado. Puedes fusionarlo con su modelo base con llama.cpp e importar el archivo GGUF."
+              "text": "No encontramos en la documentación ninguna opción para cargar o entrenar un adaptador LoRA por separado. Puedes fusionarlo con su modelo base con llama.cpp e importar el archivo GGUF."
             }
           },
           {
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "Los adaptadores LoRA deben fusionarse antes de usarlos en LM Studio",
-          content: "En diciembre de 2026 no encontramos en la documentación de LM Studio entrenamiento LoRA ni una opción para cargar un adaptador por separado.",
+          content: "No encontramos en la documentación de LM Studio entrenamiento LoRA ni una opción para cargar un adaptador por separado.",
           items: [
             "Entrena el adaptador con una herramienta como Unsloth.",
             "Conviértelo a GGUF con el script de conversión de llama.cpp.",
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "Preguntas frecuentes",
           faqs: [
-            { q: "¿LM Studio admite adaptadores LoRA?", a: "En diciembre de 2026 no encontramos en la documentación ninguna opción para cargar o entrenar un adaptador LoRA por separado. Puedes fusionarlo con su modelo base con llama.cpp e importar el archivo GGUF." },
+            { q: "¿LM Studio admite adaptadores LoRA?", a: "No encontramos en la documentación ninguna opción para cargar o entrenar un adaptador LoRA por separado. Puedes fusionarlo con su modelo base con llama.cpp e importar el archivo GGUF." },
             { q: "¿Dónde están los ajustes de GPU en LM Studio?", a: "En los ajustes de carga que aparecen al cargar un modelo. En My Models puedes guardarlos por modelo." },
             { q: "¿Cómo inicio el servidor API de LM Studio?", a: "Abre la pestaña Developer y activa Start server, o ejecuta lms server start en un terminal." },
             { q: "¿Qué puerto usa la API de LM Studio?", a: "Los ejemplos de la documentación usan el puerto 1234. Puedes elegir otro con lms server start --port." },
@@ -1779,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "هل يدعم LM Studio محولات LoRA؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "حتى ديسمبر 2026 لم نجد في الوثائق خياراً لتحميل محول LoRA منفصل أو تدريبه. يمكنك دمجه مع نموذجه الأساسي باستخدام llama.cpp ثم استيراد ملف GGUF الناتج."
+              "text": "لم نجد في الوثائق خياراً لتحميل محول LoRA منفصل أو تدريبه. يمكنك دمجه مع نموذجه الأساسي باستخدام llama.cpp ثم استيراد ملف GGUF الناتج."
             }
           },
           {
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "محولات LoRA يجب دمجها قبل استخدامها في LM Studio",
-          content: "حتى ديسمبر 2026 لم نجد في وثائق LM Studio تدريباً لمحولات LoRA ولا خياراً لتحميل محول منفصل.",
+          content: "لم نجد في وثائق LM Studio تدريباً لمحولات LoRA ولا خياراً لتحميل محول منفصل.",
           items: [
             "درّب المحول بأداة تدريب مثل Unsloth.",
             "حوّله إلى صيغة GGUF بسكربت التحويل من llama.cpp.",
@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "الأسئلة الشائعة",
           faqs: [
-            { q: "هل يدعم LM Studio محولات LoRA؟", a: "حتى ديسمبر 2026 لم نجد في الوثائق خياراً لتحميل محول LoRA منفصل أو تدريبه. يمكنك دمجه مع نموذجه الأساسي باستخدام llama.cpp ثم استيراد ملف GGUF الناتج." },
+            { q: "هل يدعم LM Studio محولات LoRA؟", a: "لم نجد في الوثائق خياراً لتحميل محول LoRA منفصل أو تدريبه. يمكنك دمجه مع نموذجه الأساسي باستخدام llama.cpp ثم استيراد ملف GGUF الناتج." },
             { q: "أين توجد إعدادات بطاقة الرسومات في LM Studio؟", a: "في إعدادات التحميل التي تظهر عند تحميل نموذج، ويمكن حفظها لكل نموذج من My Models." },
             { q: "كيف أشغّل خادم API في LM Studio؟", a: "افتح تبويب Developer وفعّل Start server، أو نفّذ lms server start في الطرفية." },
             { q: "ما المنفذ الذي تستخدمه واجهة LM Studio؟", a: "تستخدم أمثلة الوثائق المنفذ 1234، ويمكنك اختيار غيره بالأمر lms server start --port." },
@@ -2064,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "O LM Studio aceita adaptadores LoRA?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Em dezembro de 2026, não encontramos na documentação opção para carregar ou treinar um adaptador LoRA separado. Você pode mesclá-lo ao modelo base com o llama.cpp e importar o arquivo GGUF."
+              "text": "Não encontramos na documentação opção para carregar ou treinar um adaptador LoRA separado. Você pode mesclá-lo ao modelo base com o llama.cpp e importar o arquivo GGUF."
             }
           },
           {
@@ -2211,7 +2211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "Adaptadores LoRA precisam ser mesclados antes de usar no LM Studio",
-          content: "Em dezembro de 2026, não encontramos na documentação do LM Studio treinamento LoRA nem opção para carregar um adaptador separado.",
+          content: "Não encontramos na documentação do LM Studio treinamento LoRA nem opção para carregar um adaptador separado.",
           items: [
             "Treine o adaptador com uma ferramenta como o Unsloth.",
             "Converta-o para GGUF com o script de conversão do llama.cpp.",
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "Perguntas frequentes",
           faqs: [
-            { q: "O LM Studio aceita adaptadores LoRA?", a: "Em dezembro de 2026, não encontramos na documentação opção para carregar ou treinar um adaptador LoRA separado. Você pode mesclá-lo ao modelo base com o llama.cpp e importar o arquivo GGUF." },
+            { q: "O LM Studio aceita adaptadores LoRA?", a: "Não encontramos na documentação opção para carregar ou treinar um adaptador LoRA separado. Você pode mesclá-lo ao modelo base com o llama.cpp e importar o arquivo GGUF." },
             { q: "Onde ficam as configurações de GPU no LM Studio?", a: "Nas opções que aparecem ao carregar um modelo. Em My Models você pode salvá-las por modelo." },
             { q: "Como inicio o servidor API do LM Studio?", a: "Abra a aba Developer e ative Start server, ou execute lms server start no terminal." },
             { q: "Qual porta a API do LM Studio usa?", a: "Os exemplos da documentação usam a porta 1234. Você pode escolher outra com lms server start --port." },
@@ -2349,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studio는 LoRA 어댑터를 지원하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2026년 12월 기준 문서에서 별도의 LoRA 어댑터를 불러오거나 학습하는 옵션을 찾지 못했습니다. llama.cpp로 베이스 모델에 병합한 뒤 GGUF 파일을 가져오면 됩니다."
+              "text": "문서에서 별도의 LoRA 어댑터를 불러오거나 학습하는 옵션을 찾지 못했습니다. llama.cpp로 베이스 모델에 병합한 뒤 GGUF 파일을 가져오면 됩니다."
             }
           },
           {
@@ -2496,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         lora: {
           id: "lora-finetuning",
           title: "LoRA 어댑터는 LM Studio에서 쓰기 전에 병합해야 한다",
-          content: "2026년 12월 기준으로 LM Studio 문서에서 LoRA 학습이나 별도 어댑터를 불러오는 옵션을 찾지 못했습니다.",
+          content: "LM Studio 문서에서 LoRA 학습이나 별도 어댑터를 불러오는 옵션을 찾지 못했습니다.",
           items: [
             "Unsloth 같은 학습 도구로 어댑터를 학습합니다.",
             "llama.cpp의 변환 스크립트로 어댑터를 GGUF로 변환합니다.",
@@ -2531,7 +2531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: "faq",
           title: "자주 묻는 질문",
           faqs: [
-            { q: "LM Studio는 LoRA 어댑터를 지원하나요?", a: "2026년 12월 기준 문서에서 별도의 LoRA 어댑터를 불러오거나 학습하는 옵션을 찾지 못했습니다. llama.cpp로 베이스 모델에 병합한 뒤 GGUF 파일을 가져오면 됩니다." },
+            { q: "LM Studio는 LoRA 어댑터를 지원하나요?", a: "문서에서 별도의 LoRA 어댑터를 불러오거나 학습하는 옵션을 찾지 못했습니다. llama.cpp로 베이스 모델에 병합한 뒤 GGUF 파일을 가져오면 됩니다." },
             { q: "LM Studio의 GPU 설정은 어디에 있나요?", a: "모델을 불러올 때 나타나는 로드 설정에 있으며, My Models에서 모델별로 저장할 수 있습니다." },
             { q: "LM Studio API 서버는 어떻게 시작하나요?", a: "Developer 탭에서 Start server를 켜거나 터미널에서 lms server start를 실행합니다." },
             { q: "LM Studio API는 어떤 포트를 쓰나요?", a: "문서 예시는 1234 포트를 사용합니다. lms server start --port로 바꿀 수 있습니다." },
