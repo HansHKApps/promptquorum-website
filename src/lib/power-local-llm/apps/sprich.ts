@@ -16,6 +16,8 @@
 // 2026-11-10 maker update (Jakob, co-founder): Parakeet + fine-tuned post-processing model on the Mac, Whisper not used (policy entry outdated); Windows = cloud beta for Mac+Windows (Helsinki, RAM only, no storage/training), local app sends no audio;
 // Parakeet ~25 European languages (the 57-language site-markup figure is removed everywhere); dictation optimized for German; UI German only. `founder` set (maker note); `founderReviewedDate` set 2026-11-10 (owner decision: Jakob approved the text indirectly).
 
+// 2026-12-11 founder round 2 (Jakob, co-founder/CTO): English app + site; Windows out of beta; cloud on own EU server, in memory only; local Mac app unchanged. Prices re-read on sprich.ai/en.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -23,12 +25,12 @@ export const app: ToolRecord = {
   name: 'Sprich',
   categories: ['dictation', 'speech-to-text'],
   interfaces: ['desktop'],
-  locality: 'local', // maker's home page + privacy policy: the macOS app transcribes on the Mac; account sign-in, free-tier word counts, model downloads and optional statistics use the network (see header)
-  platforms: ['mac'], // macOS 15+ on Apple Silicon only (/download: Intel Macs not supported); Windows/iOS/Android are waitlist-only on the home page
+  locality: 'hybrid', // Sprich Lokal (Mac) runs on the device per the maker; Sprich Cloud (Windows + Mac) processes audio on the maker's EU server (sprich.ai/en/terms, 2026-12-11)
+  platforms: ['mac', 'win'], // Local app: Apple Silicon, macOS 15+. Cloud app: Windows 10 22H2/11 and Apple Silicon macOS 14+ (sprich.ai/en/download, 2026-12-11)
   worksWith: [],
   engine: 'builtin', // ships its own on-device models: Parakeet + a fine-tuned post-processing model (maker, 2026-11-10; Whisper is not used, the policy entry is outdated); downloaded inside the app
   license: 'Proprietary (closed source)', // no source repo or licence statement found; the site does not say "closed source" in words
-  price: 'freemium', // Free 0 € (2,000 words/week) · Pro 8 €/month (6 € billed yearly) · Lifetime 150 € once
+  price: 'freemium', // 2026-12-11: Free 2,000 words/week · Pro 9.99 €/month or 119.90 €/year (cloud) · Team 99.90 €/person/year · Lifetime 150 € once (local Mac)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // /download: Apple Silicon (M1 or newer) + macOS 15 or newer; no RAM figure stated
   stars: null, // no public repository found
   addedDate: '2026-11-09',
@@ -41,30 +43,31 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'sprich.ai/download checked 2026-11-09: "Version 2.2.4 · Apple Silicon · 18.2 MB · macOS 15+", ".dmg öffnen → Sprich in Programme ziehen → loslegen"; no terminal step; Intel Macs not supported',
   tagline: {
-    en: 'German-made Mac dictation app that, per its maker, transcribes on your Apple Silicon Mac and types into any app; free tier, German-first, site in German only',
-    de: 'Diktier-App aus Deutschland für den Mac, die laut Hersteller auf Ihrem Apple-Silicon-Mac transkribiert und in jede App schreibt; Gratis-Tarif, auf Deutsch ausgerichtet, Website nur auf Deutsch',
-    fr: 'Application de dictée allemande pour Mac qui, selon son éditeur, transcrit sur votre Mac Apple Silicon et écrit dans n’importe quelle application ; offre gratuite, pensée d’abord pour l’allemand, site uniquement en allemand',
-    ja: 'ドイツ製のMac用音声入力アプリ。開発元によればApple SiliconのMac上で文字起こしし、任意のアプリに入力します。無料プランあり、ドイツ語優先、サイトはドイツ語のみ',
-    zh: '德国制造的 Mac 听写应用，据开发者称在你的 Apple Silicon Mac 上转写并输入到任意应用；有免费套餐，以德语为先，网站仅有德语版',
-    es: 'App de dictado alemana para Mac que, según su desarrollador, transcribe en tu Mac con Apple Silicon y escribe en cualquier aplicación; plan gratuito, orientada primero al alemán, web solo en alemán',
-    pt: 'App de ditado alemão para Mac que, segundo o desenvolvedor, transcreve no seu Mac com Apple Silicon e escreve em qualquer aplicativo; plano gratuito, voltado primeiro ao alemão, site só em alemão',
-    ar: 'تطبيق إملاء ألماني الصنع لأجهزة Mac يُجري التحويل بحسب مطوّره على جهاز Mac بمعالج Apple Silicon ويكتب في أي تطبيق؛ خطة مجانية، يركّز أولًا على الألمانية، والموقع بالألمانية فقط',
-    ko: '독일에서 만든 Mac용 받아쓰기 앱으로, 개발사에 따르면 Apple Silicon Mac에서 변환하여 어떤 앱에든 입력합니다. 무료 요금제, 독일어 우선, 웹사이트는 독일어만 제공',
+    en: 'German-made dictation app: local on Apple Silicon Macs, or via the maker’s EU cloud on Windows and Mac; types into any app, free tier, German and English',
+    de: 'Diktier-App aus Deutschland: lokal auf Apple-Silicon-Macs oder über die EU-Cloud des Herstellers unter Windows und Mac; schreibt in jede App, Gratis-Tarif, Deutsch und Englisch',
+    fr: 'App de dictée allemande : en local sur Mac Apple Silicon ou via le cloud UE de l’éditeur sous Windows et Mac ; écrit dans toute application, offre gratuite, allemand et anglais',
+    ja: 'ドイツ製の音声入力アプリ。Apple Silicon Macではローカル、WindowsとMacでは開発元のEUクラウドでも利用可能。どのアプリにも入力、無料プランあり、ドイツ語と英語',
+    zh: '德国听写应用：在 Apple Silicon Mac 上本地运行，或在 Windows 和 Mac 上使用开发者的欧盟云端；可输入到任意应用，有免费套餐，支持德语和英语',
+    es: 'App de dictado alemana: local en Mac con Apple Silicon o mediante la nube en la UE del desarrollador en Windows y Mac; escribe en cualquier app, plan gratuito, alemán e inglés',
+    pt: 'App de ditado alemão: local em Macs com Apple Silicon ou pela nuvem na UE do desenvolvedor no Windows e Mac; escreve em qualquer app, plano gratuito, alemão e inglês',
+    ar: 'تطبيق إملاء ألماني: يعمل محليًا على Mac بمعالج Apple Silicon أو عبر سحابة المطوّر الأوروبية على Windows وMac؛ يكتب في أي تطبيق، بخطة مجانية، بالألمانية والإنجليزية',
+    ko: '독일산 받아쓰기 앱: Apple Silicon Mac에서는 로컬로, Windows와 Mac에서는 개발사의 EU 클라우드로 사용. 어떤 앱에든 입력, 무료 요금제, 독일어·영어 지원',
   },
   // Comparison attributes. languages = 25: the maker (Jakob, 2026-11-10) states Parakeet understands about 25 European languages (selectable for file transcription); the earlier "57 languages" site-markup figure was removed on 2026-11-10 at the owner's request;
   // speakerLabels = meeting mode "erkennt nach dem Ende die einzelnen Sprecher" (changelog v2.2.0); a missing key = not stated, never false.
-  compare: { languages: 25, speakerLabels: true },
+  compare: { languages: 2, speakerLabels: true },
   reviewSlug: 'sprich-review',
   pqReview: {
-    date: '2026-11-10',
+    date: '2026-12-11',
     version: '2.2.4',
     versionSourceUrl: 'https://www.sprich.ai/changelog',
   },
-  verdict: 'Best for German-speaking Mac users on Apple Silicon who want push-to-talk dictation into any app, a free tier and a one-off Lifetime option, and who accept a German-only interface and a closed-source app; limited by macOS 15 on Apple Silicon only (Windows is a cloud beta), about 25 European languages and privacy claims PromptQuorum did not test.',
-  lastVerifiedDate: '2026-11-10',
-  lastUpstreamUpdate: '2026-10-22', // sprich.ai/changelog: v2.2.4 dated 2026-10-22 is still the newest entry; re-read 2026-11-10 (19 days, stale warning OFF)
-  lastUpstreamUpdateSource: 'https://www.sprich.ai/changelog',
-  founderReviewedDate: '2026-11-10', // Owner decision 2026-11-10: Jakob (co-founder) approved the review indirectly; drives the Founder-reviewed banner + star. Single review, so no founderReviewDates.
+  verdict: 'Best for people dictating in German or English who want a choice between local processing on an Apple Silicon Mac and an EU-hosted cloud app on Windows or Mac; limited by a closed-source app, cloud-only Windows support and privacy claims PromptQuorum did not test.',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-09', // sprich.ai/en/changelog: Windows 1.0.3 and Mac cloud 1.0.6, both 2026-12-09; local app still 2.2.4 (2026-10-22)
+  lastUpstreamUpdateSource: 'https://sprich.ai/en/changelog',
+  founderReviewedDate: '2026-12-11', // second round: Jakob's December update, integrated one-to-one (founder re-review rule)
+  founderReviewDates: ['2026-11-10', '2026-12-11'],
   founder: {
     who: {
       en: 'Jakob, co-founder',
