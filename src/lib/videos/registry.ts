@@ -86,40 +86,6 @@ export const VIDEOS: Record<string, ArticleVideo> = {
     aspect: '16:9',
     uploadDate: '2026-12-07',
   },
-  '9iCkSkjoNvA': {
-    id: '9iCkSkjoNvA',
-    title: 'Local AI in 2026: few chickens, even fewer eggs (2 min)',
-    description: 'A short video summary of The State of Local AI, Report 01 (Q4 2026).',
-    durationIso: 'PT1M43S',
-    aspect: '16:9',
-    uploadDate: '2026-12-10',
-    slot: 'twoMin',
-  },
-  'JEc3ALEVlaw': {
-    id: 'JEc3ALEVlaw',
-    title: 'The State of Local AI, Q4 2026',
-    description: 'The full video version of The State of Local AI, Report 01 (Q4 2026).',
-    durationIso: 'PT3M10S',
-    aspect: '16:9',
-    uploadDate: '2026-12-10',
-    slot: 'full',
-  },
-  'XN7iLKrCDwE': {
-    id: 'XN7iLKrCDwE',
-    title: 'Only 5.5% of gaming PCs have 24 GB of graphics memory',
-    description: 'A short video on graphics memory figures from The State of Local AI, Report 01 (Q4 2026).',
-    durationIso: 'PT30S',
-    aspect: '9:16',
-    uploadDate: '2026-12-10',
-  },
-  '6FpnHCCvlbw': {
-    id: '6FpnHCCvlbw',
-    title: 'We tested 9 local AI apps: 4 of 8 did their one job poorly',
-    description: 'A short video on the hands-on app tests in The State of Local AI, Report 01 (Q4 2026).',
-    durationIso: 'PT29S',
-    aspect: '9:16',
-    uploadDate: '2026-12-10',
-  },
 }
 
 /** 'afterIntro' = directly under the intro paragraph; otherwise the section key after which the video renders. */
@@ -131,8 +97,6 @@ export interface PageVideo {
 }
 
 export const PAGE_VIDEOS: Record<string, PageVideo[]> = {
-  // Report page, not an article: rendered by components/state-of-local-ai/IssueView.tsx.
-  'state-of-local-ai-2026-q4': ['9iCkSkjoNvA', 'JEc3ALEVlaw', 'XN7iLKrCDwE', '6FpnHCCvlbw'].map((videoId) => ({ videoId, placement: 'afterIntro' })),
   'local-llm-hardware-guide': [
     { videoId: 'D3xPxCc2RrU', placement: 'afterIntro' },
     { videoId: 'dxblvnTSEss', placement: 'vramTiers' },

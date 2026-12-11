@@ -17,6 +17,10 @@ interface Props {
   slot?: 'twoMin' | 'full' | 'short'
   /** The page's own localized H1. */
   topic?: string
+  /** Part of a group that has its own heading and AI note: the caption shows only the kind. */
+  grouped?: boolean
+  /** The video is spoken in the page's language, so no "narration in English" note. */
+  ownLanguage?: boolean
 }
 
 /**
@@ -25,13 +29,15 @@ interface Props {
  * youtube-nocookie.com, is created only after the click. The aspect-ratio box is reserved
  * up front so layout shift is zero.
  */
-export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = 'en', slot, topic }: Props) {
+export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = 'en', slot, topic, grouped, ownLanguage }: Props) {
   const [active, setActive] = useState(false)
   const labels = VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en']
   const pv = slot ? PAGE_VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en'] : null
   const kind = pv ? { twoMin: pv.kindTwoMin, full: pv.kindFull, short: pv.kindShort }[slot!] : ''
   const vertical = aspect === '9:16'
-  const label = pv ? `${kind} · ${pv.englishNarration} · ${pv.aiNote}` : (caption ?? labels.caption)
+  const label = pv
+    ? [kind, !ownLanguage && pv.englishNarration, !grouped && pv.aiNote].filter(Boolean).join(' · ')
+    : (caption ?? labels.caption)
   const heading = pv && topic ? `${kind}: ${topic}` : title
   const mins = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(durationIso)
   const duration = mins ? `${mins[1] ?? '0'}:${String(mins[2] ?? '0').padStart(2, '0')}` : ''
@@ -48,7 +54,7 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
 
   return (
     <>
-    {pv && slot === 'twoMin' && (
+    {pv && slot === 'twoMin' && !grouped && (
       <h2 className="mt-8 mb-0 text-xl font-semibold text-text-primary" dir={lang === 'ar' ? 'rtl' : undefined}>{pv.sectionHeading}</h2>
     )}
     <figure
