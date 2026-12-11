@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true },
-  stars: 23014, // github.com/jundot/omlx via GitHub API, read 2026-10-23 (~110 stars at the March 2026 ml-explore/mlx discussion announcement)
+  stars: 25460, // github.com/jundot/omlx via GitHub API, read 2026-10-23 (~110 stars at the March 2026 ml-explore/mlx discussion announcement)
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['serve', 'code'],
@@ -31,7 +31,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/jundot/omlx',
   },
   installEffort: 'installer', // see InstallEffortKey in ./types.ts
-  installEvidence: 'GitHub Releases v0.7.2 ships oMLX-0.7.2-macos15-sequoia.dmg and oMLX-0.7.2-macos26-27.dmg (plus cp311-cp313 wheels); README Install section lists the macOS app, Homebrew and source. checked 2026-10-23',
+  installEvidence: 'GitHub Releases v0.8.5 ships oMLX-0.8.5-macos15-sequoia.dmg and oMLX-0.8.5-macos26-27.dmg (plus cp311-cp313 wheels); README Install section lists the macOS app, Homebrew and source. checked 2026-12-11',
   tagline: {
     en: 'MLX-based local inference server for Apple Silicon with paged SSD caching, built to power local coding agents',
     de: 'MLX-basierter lokaler Inferenzserver für Apple Silicon mit seitenweisem SSD-Caching, entwickelt zum Antrieb lokaler Coding-Agenten',
@@ -44,10 +44,10 @@ export const app: ToolRecord = {
     ko: 'Apple Silicon용 MLX 기반 로컬 추론 서버로, 페이지 단위 SSD 캐싱을 지원하며 로컬 코딩 에이전트 구동을 위해 설계됨',
   },
   reviewSlug: 'omlx-review', // dedicated PromptQuorum review — added 2026-09-18
-  pqReview: { date: '2026-10-23', version: 'v0.7.2', versionSourceUrl: 'https://github.com/jundot/omlx/releases/tag/v0.7.2' },
+  pqReview: { date: '2026-12-11', version: 'v0.8.5', versionSourceUrl: 'https://github.com/jundot/omlx/releases/tag/v0.8.5' },
   // Comparison attributes: each value re-verified against the project's official README on 2026-10-23 (OpenAI/Anthropic API endpoints, Apple Silicon-only, experimental multi-Mac inference); a missing key = not stated there, never false.
   compare: { openaiApi: true, appleSilicon: true, distributed: true },
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-23', // GitHub API pushed_at 2026-10-23 (latest release v0.7.2 published 2026-10-21), read 2026-10-23
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-11', // GitHub API pushed_at 2026-12-11 (latest stable v0.8.5 published 2026-12-04; v0.8.6rc1 2026-12-07), read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/jundot/omlx',
 }

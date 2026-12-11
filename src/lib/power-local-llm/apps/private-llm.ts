@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   reviewSlug: 'private-llm-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true },
-  lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-09-14', // App Store version history, read 2026-10-16
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-10-28', // App Store (iTunes lookup) v1.9.18 released 2026-10-28, read 2026-12-11
   lastUpstreamUpdateSource: 'https://apps.apple.com/app/apple-store/id6448106860',
 }

@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Advanced Techniques',
       title: 'Multimodal Local LLMs: Vision, Audio, and Text Processing',
       heroImage: '/images/multimodal-local-llms-overview-hero-en.webp',
-      dateModified: '2026-10-20',
+      dateModified: '2026-12-11',
       seoTitle: 'Best Local Vision Models 2026: LLaVA, Qwen-VL & Ollama',
       intro: 'Multimodal models process images, text, and audio. Llama 3.2 Vision, Gemma 4, and Qwen2.5-VL are practical multimodal models for local deployment. They enable document OCR, image analysis, and visual question-answering without cloud APIs.',
       metaDescription: 'Best local vision models 2026: LLaVA, Qwen-VL, and Llama 3.2 Vision compared for OCR, image analysis, and visual Q&A — no cloud APIs needed.',
@@ -93,6 +93,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Product analysis:** Analyze product images in e-commerce (category, condition, defects).',
             '**Research:** Analyze scientific charts and diagrams.',
           ],
+        },
+        newerModels: {
+          id: 'newer-models',
+          title: 'Newer Qwen Vision Models Are Available',
+          content: 'Yes. The [Ollama library](https://ollama.com/library/qwen3-vl) lists Qwen3-VL in 2B, 4B, 8B, 30B, 32B and 235B sizes with vision, tools and thinking tags, and describes Qwen 3.5 ([Ollama library](https://ollama.com/library/qwen3.5)) as an open-source multimodal family from 0.8B to 122B. Both were updated about a month before this check. The models named in this article still work for local image tasks; the newer Qwen entries are worth testing on your own documents, and the VRAM figures in the table above were not re-measured.',
         },
         performance: {
           id: 'performance',
@@ -215,6 +220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Investigación:** Analiza gráficos y diagramas científicos.',
           ],
         },
+        newerModels: {
+          id: 'newer-models',
+          title: 'Hay modelos de visión Qwen más nuevos',
+          content: 'Sí. La [biblioteca de Ollama](https://ollama.com/library/qwen3-vl) lista Qwen3-VL en tamaños 2B, 4B, 8B, 30B, 32B y 235B con las etiquetas vision, tools y thinking, y describe Qwen 3.5 ([biblioteca de Ollama](https://ollama.com/library/qwen3.5)) como una familia multimodal de código abierto de 0,8B a 122B. Ambos se actualizaron aproximadamente un mes antes de esta comprobación. Los modelos de este artículo siguen sirviendo para tareas de imagen locales; las entradas Qwen más nuevas merecen una prueba con sus propios documentos. Las cifras de VRAM de la tabla anterior no se volvieron a medir.',
+        },
         performance: {
           id: 'performance',
           title: 'Rendimiento y limitaciones',
@@ -259,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com/es/local-llms/multimodal-local-llms',
         inLanguage: 'es',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-20',
+        dateModified: '2026-12-11',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate to Advanced',
@@ -350,6 +360,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**البحث:** يحلّل الرسوم البيانية والمخططات العلمية.',
           ],
         },
+        newerModels: {
+          id: 'newer-models',
+          title: 'تتوفر نماذج رؤية Qwen أحدث',
+          content: 'نعم. تُدرج [مكتبة Ollama](https://ollama.com/library/qwen3-vl) النموذج Qwen3-VL بأحجام 2B و4B و8B و30B و32B و235B مع وسوم vision وtools وthinking، وتصف Qwen 3.5 ([مكتبة Ollama](https://ollama.com/library/qwen3.5)) بأنها عائلة نماذج متعددة الوسائط مفتوحة المصدر من 0.8B إلى 122B. حُدّث كلاهما قبل هذا الفحص بنحو شهر. ما زالت النماذج المذكورة في هذه المقالة صالحة لمهام الصور المحلية؛ ويستحق إدخالا Qwen الأحدث تجربة على مستنداتك. لم تُعَد قياسات VRAM في الجدول أعلاه.',
+        },
         performance: {
           id: 'performance',
           title: 'الأداء والقيود',
@@ -394,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com/ar/local-llms/multimodal-local-llms',
         inLanguage: 'ar',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-20',
+        dateModified: '2026-12-11',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate to Advanced',
@@ -485,6 +500,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Produktanalyse:** Produktbilder im E-Commerce analysieren (Kategorie, Zustand, Mängel).',
             '**Forschung:** Wissenschaftliche Diagramme und Schaubilder analysieren.',
           ],
+        },
+        newerModels: {
+          id: 'newer-models',
+          title: 'Neuere Qwen-Vision-Modelle sind verfügbar',
+          content: 'Ja. Die [Ollama-Bibliothek](https://ollama.com/library/qwen3-vl) Qwen3-VL in den Größen 2B, 4B, 8B, 30B, 32B und 235B mit den Tags Vision, Tools und Thinking, und beschreibt Qwen 3.5 ([Ollama-Bibliothek](https://ollama.com/library/qwen3.5)) als quelloffene multimodale Familie von 0,8B bis 122B. Beide wurden etwa einen Monat vor dieser Prüfung aktualisiert. Die in diesem Artikel genannten Modelle funktionieren weiterhin für lokale Bildaufgaben; die neueren Qwen-Einträge lohnen einen Test mit eigenen Dokumenten. Die VRAM-Werte in der Tabelle oben wurden nicht neu gemessen.',
         },
         performance: {
           id: 'performance',
@@ -609,6 +629,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Recherche :** Analysez diagrammes et graphiques scientifiques.',
           ],
         },
+        newerModels: {
+          id: 'newer-models',
+          title: 'De nouveaux modèles de vision Qwen sont disponibles',
+          content: 'Oui. La [bibliothèque Ollama](https://ollama.com/library/qwen3-vl) liste Qwen3-VL en tailles 2B, 4B, 8B, 30B, 32B et 235B avec les étiquettes vision, tools et thinking, et décrit Qwen 3.5 ([bibliothèque Ollama](https://ollama.com/library/qwen3.5)) comme une famille multimodale open source de 0,8B à 122B. Les deux ont été mis à jour environ un mois avant cette vérification. Les modèles cités dans cet article fonctionnent toujours pour les tâches d\'image locales ; les nouvelles entrées Qwen méritent un essai sur vos propres documents. Les chiffres de VRAM du tableau ci-dessus n\'ont pas été remesurés.',
+        },
         performance: {
           id: 'performance',
           title: 'Performance et limitations',
@@ -731,6 +756,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**製品分析:** eコマースで製品画像を分析 (カテゴリー、状態、欠陥)。',
             '**研究:** 科学図表やダイアグラムを分析。',
           ],
+        },
+        newerModels: {
+          id: 'newer-models',
+          title: '新しいQwenビジョンモデルが利用可能',
+          content: 'はい。[Ollamaライブラリ](https://ollama.com/library/qwen3-vl)にはQwen3-VLが2B・4B・8B・30B・32B・235Bのサイズで掲載され、vision・tools・thinkingのタグが付いています。また、Qwen 3.5（[Ollamaライブラリ](https://ollama.com/library/qwen3.5)）は0.8Bから122Bまでのオープンソースのマルチモーダルファミリーとして説明されています。どちらもこの確認の約1か月前に更新されています。本記事で紹介したモデルも引き続きローカルの画像タスクに使えますが、新しいQwenはご自身の文書で試す価値があります。上の表のVRAM値は再測定していません。',
         },
         performance: {
           id: 'performance',
@@ -855,6 +885,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**研究：** 分析科学图表和图解。',
           ],
         },
+        newerModels: {
+          id: 'newer-models',
+          title: '更新的Qwen视觉模型已经可用',
+          content: '有。[Ollama库](https://ollama.com/library/qwen3-vl)列出了Qwen3-VL，提供2B、4B、8B、30B、32B和235B规格，带有vision、tools和thinking标签；Qwen 3.5（[Ollama库](https://ollama.com/library/qwen3.5)）被描述为0.8B至122B的开源多模态系列。两者都在本次核查前约一个月更新。本文提到的模型仍可用于本地图像任务；较新的Qwen条目值得用你自己的文档试一试。上表中的显存数据未重新测量。',
+        },
         performance: {
           id: 'performance',
           title: '性能和限制',
@@ -977,6 +1012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Pesquisa:** Analisa gráficos e diagramas científicos.',
           ],
         },
+        newerModels: {
+          id: 'newer-models',
+          title: 'Já existem modelos de visão Qwen mais novos',
+          content: 'Sim. A [biblioteca do Ollama](https://ollama.com/library/qwen3-vl) lista o Qwen3-VL nos tamanhos 2B, 4B, 8B, 30B, 32B e 235B com as etiquetas vision, tools e thinking, e descreve o Qwen 3.5 ([biblioteca do Ollama](https://ollama.com/library/qwen3.5)) como uma família multimodal de código aberto de 0,8B a 122B. Ambos foram atualizados cerca de um mês antes desta verificação. Os modelos deste artigo continuam servindo para tarefas de imagem locais; as entradas Qwen mais novas merecem um teste com seus próprios documentos. Os valores de VRAM da tabela acima não foram medidos de novo.',
+        },
         performance: {
           id: 'performance',
           title: 'Desempenho e limitações',
@@ -1021,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com/pt/local-llms/multimodal-local-llms',
         inLanguage: 'pt-BR',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-20',
+        dateModified: '2026-12-11',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate to Advanced',
@@ -1111,6 +1151,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**제품 분석:** 전자 상거래에서 제품 이미지를 분석합니다 (카테고리, 상태, 결함).',
             '**연구:** 과학적 차트 및 다이어그램을 분석합니다.',
           ],
+        },
+        newerModels: {
+          id: 'newer-models',
+          title: '더 새로운 Qwen 비전 모델이 나와 있습니다',
+          content: '네. [Ollama 라이브러리](https://ollama.com/library/qwen3-vl)에는 Qwen3-VL이 2B, 4B, 8B, 30B, 32B, 235B 크기로 vision, tools, thinking 태그와 함께 올라와 있고, Qwen 3.5([Ollama 라이브러리](https://ollama.com/library/qwen3.5))는 0.8B~122B의 오픈소스 멀티모달 계열로 설명됩니다. 둘 다 이번 확인 약 한 달 전에 업데이트되었습니다. 이 글에서 다룬 모델도 로컬 이미지 작업에 여전히 쓸 수 있으며, 새로운 Qwen 항목은 직접 가진 문서로 시험해 볼 만합니다. 위 표의 VRAM 수치는 다시 측정하지 않았습니다.',
         },
         performance: {
           id: 'performance',
