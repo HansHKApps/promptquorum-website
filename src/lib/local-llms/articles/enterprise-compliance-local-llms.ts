@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Brazil, LGPD (Lei 13.709/2018):** enforced by the ANPD; international transfers are regulated in Art. 33-36; administrative fines are up to 2% of revenue in Brazil, capped at BRL 50 million per infraction (Art. 52).",
           "**China, PIPL (in force 1 November 2021):** cross-border provision of personal information requires a basis such as a security assessment, certification or standard contract (Art. 38); fines can reach RMB 50 million or 5% of the previous year's turnover (Art. 66). The Data Security Law and Cybersecurity Law also apply to many deployments.",
-          "**Regional guidance:** regulators publish non-binding AI guidance, for example the CNIL (France), the AEPD (Spain), the BSI (Germany) and Japan's METI/MIC AI Guidelines for Business. Guidance is not law; check whether a binding rule applies to you.",
+          "**Regional guidance:** authorities and agencies publish non-binding AI guidance, for example the data protection authorities CNIL (France) and AEPD (Spain), the federal cybersecurity agency BSI (Germany) and Japan's METI/MIC AI Guidelines for Business. Guidance is not law; check whether a binding rule applies to you.",
           "**Other jurisdictions:** many countries have comparable data-protection laws, for example Korea (PIPA), Saudi Arabia (PDPL) and the UAE (Federal Decree-Law 45/2021). Check the one that applies to the people whose data you process."
         ]
       },
@@ -213,8 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) -- Compliance verification steps.",
           "[SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments](/local-llms/soc2-iso27001-self-hosted-llm-compliance) -- deep dive into Trust Services Criteria and Annex A controls beyond this GDPR/HIPAA/SOC2 overview.",
           "[Data Residency & Sovereign AI: EU/GDPR Enterprise LLM Deployment](/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) -- Schrems II exposure and a multinational deployment decision framework for this GDPR requirement specifically.",
-          "[Local LLM Licensing Guide for Businesses (2026)](/local-llms/local-llm-commercial-license-guide-business) -- commercial license terms for Llama, Qwen, Mistral, and Gemma, a compliance question distinct from but adjacent to GDPR/HIPAA/SOC2.",
-          "[Conformidade de LLMs Locais para Empresas (Português)](/pt/local-llms/enterprise-compliance-local-llms) — versão em português deste guia"
+          "[Local LLM Licensing Guide for Businesses (2026)](/local-llms/local-llm-commercial-license-guide-business) -- commercial license terms for Llama, Qwen, Mistral, and Gemma, a compliance question distinct from but adjacent to GDPR/HIPAA/SOC2."
         ]
       },
       "sources": {
@@ -228,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -569,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -910,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -1252,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -1595,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -1935,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -2275,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -2614,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
@@ -2954,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[HIPAA Security and Privacy Rules, 45 CFR Part 164 (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164)",
           "[HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)",
           "[LGPD, Lei 13.709/2018 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)",
-          "[PIPL, National People's Congress](https://www.npc.gov.cn/)",
+          "[PIPL text, National People's Congress (npc.gov.cn)](http://www.npc.gov.cn/npc/c2597/c5854/bfflywwb/202311/t20231117_433007.html) -- adopted 2021-08-20, in force 2021-11-01",
           "[SOC 2, AICPA & CIMA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)"
         ]
       }
