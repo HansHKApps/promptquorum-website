@@ -61004,5 +61004,41 @@
       "period": "90d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "29144afa-bf59-492b-91ba-721b92705ce0",
+    "slug": "/local-llms/double-local-llm-speed",
+    "date": "2026-12-11T18:16:54.888Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "Ollama defaults to 4096 tokens; split is the most common cause of slow output",
+        "new": "Ollama default context depends on VRAM (4k/32k/256k); split is a frequent cause"
+      }
+    ],
+    "reason": "Review fix 2026-12-11: GPU/CPU split wording softened, Ollama default context now VRAM-dependent per docs",
+    "queries": [
+      "how to speed up local llm"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5283436a-07b3-4d18-9e95-ba0b5cf31b1b",
+    "slug": "/local-llms/troubleshooting-local-llm-setup",
+    "date": "2026-12-11T18:16:54.941Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "context limit wording (4096 vs 2048)",
+        "new": "context default depends on VRAM; set explicitly"
+      }
+    ],
+    "reason": "Review fix 2026-12-11: sudo precondition comment, context default wording",
+    "queries": [
+      "0 gpus detected lm studio"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

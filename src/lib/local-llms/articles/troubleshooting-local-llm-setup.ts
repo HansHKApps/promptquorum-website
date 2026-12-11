@@ -206,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Containers:** test with `docker run --gpus all ubuntu nvidia-smi` before blaming Ollama.",
           "**A second GPU crashes the runtime:** start Ollama with `CUDA_VISIBLE_DEVICES=0` to use only the first GPU."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "Error 10: Model Stops Generating Mid-Response",
-        "content": "**A model that stops mid-answer has usually hit the context limit, a low `num_predict`, a stop sequence, or a client timeout.** Ollama's FAQ states a default context of 4096 tokens, while the Modelfile reference page lists 2048 for `num_ctx`; the two pages disagree, so set the value explicitly if it matters.",
+        "content": "**A model that stops mid-answer has usually hit the context limit, a low `num_predict`, a stop sequence, or a client timeout.** Ollama's default context depends on VRAM: 4k below 24 GiB, 32k from 24 GiB and 256k from 48 GiB ([Ollama docs](https://docs.ollama.com/context-length), read 2026-12-11). `OLLAMA_CONTEXT_LENGTH` or `num_ctx` overrides it; set one explicitly if it matters.",
         "items": [
           "**Raise the context length** with `OLLAMA_CONTEXT_LENGTH`, `/set parameter num_ctx` or `PARAMETER num_ctx` in a Modelfile. A larger context uses more memory.",
           "**Check `num_predict`:** its documented default is -1 (unlimited); a low value cuts output.",
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Container:** testen Sie mit `docker run --gpus all ubuntu nvidia-smi`, bevor Sie Ollama verdächtigen.",
           "**Eine zweite GPU lässt die Runtime abstürzen:** starten Sie Ollama mit `CUDA_VISIBLE_DEVICES=0`, um nur die erste GPU zu nutzen."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Zuerst Ollama und alle CUDA-Programme beenden (sudo systemctl stop ollama); rmmod schlägt fehl, solange das Modul benutzt wird. Nur Linux; bei weiterem Fehler neu starten.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "Fehler 10: Modell stoppt mitten in der Antwort",
-        "content": "**Ein Modell, das mitten in der Antwort stoppt, hat meist das Kontextlimit, ein niedriges `num_predict`, eine Stoppsequenz oder ein Client-Timeout erreicht.** Die FAQ von Ollama nennt einen Standardkontext von 4096 Tokens, die Modelfile-Referenz führt für `num_ctx` dagegen 2048; die beiden Seiten widersprechen sich, setzen Sie den Wert also ausdrücklich, wenn es darauf ankommt.",
+        "content": "**Ein Modell, das mitten in der Antwort stoppt, hat meist das Kontextlimit, ein niedriges `num_predict`, eine Stoppsequenz oder ein Client-Timeout erreicht.** Der Standardkontext von Ollama hängt vom VRAM ab: 4k unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB ([Ollama-Dokumentation](https://docs.ollama.com/context-length), gelesen am 2026-12-11). `OLLAMA_CONTEXT_LENGTH` oder `num_ctx` überschreibt ihn; setzen Sie einen der beiden ausdrücklich, wenn es darauf ankommt.",
         "items": [
           "**Erhöhen Sie die Kontextlänge** mit `OLLAMA_CONTEXT_LENGTH`, `/set parameter num_ctx` oder `PARAMETER num_ctx` in einem Modelfile. Ein größerer Kontext braucht mehr Speicher.",
           "**Prüfen Sie `num_predict`:** Der dokumentierte Standard ist -1 (unbegrenzt); ein niedriger Wert schneidet die Ausgabe ab.",
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Conteneurs :** testez avec `docker run --gpus all ubuntu nvidia-smi` avant d'incriminer Ollama.",
           "**Un second GPU fait planter le runtime :** démarrez Ollama avec `CUDA_VISIBLE_DEVICES=0` pour n'utiliser que le premier GPU."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "Erreur 10 : le modèle s'arrête en pleine réponse",
-        "content": "**Un modèle qui s'arrête en pleine réponse a généralement atteint la limite de contexte, un `num_predict` bas, une séquence d'arrêt ou un délai d'expiration du client.** La FAQ d'Ollama indique un contexte par défaut de 4096 tokens, tandis que la page de référence du Modelfile liste 2048 pour `num_ctx` ; les deux pages se contredisent, fixez donc la valeur explicitement si cela compte.",
+        "content": "**Un modèle qui s'arrête en pleine réponse a généralement atteint la limite de contexte, un `num_predict` bas, une séquence d'arrêt ou un délai d'expiration du client.** Le contexte par défaut d'Ollama dépend de la VRAM : 4k sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB ([documentation Ollama](https://docs.ollama.com/context-length), lue le 2026-12-11). `OLLAMA_CONTEXT_LENGTH` ou `num_ctx` le remplace ; fixez l'un des deux explicitement si cela compte.",
         "items": [
           "**Augmentez la longueur de contexte** avec `OLLAMA_CONTEXT_LENGTH`, `/set parameter num_ctx` ou `PARAMETER num_ctx` dans un Modelfile. Un contexte plus grand utilise plus de mémoire.",
           "**Vérifiez `num_predict` :** sa valeur par défaut documentée est -1 (illimité) ; une valeur basse coupe la sortie.",
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Contenedores:** prueba con `docker run --gpus all ubuntu nvidia-smi` antes de culpar a Ollama.",
           "**Una segunda GPU hace fallar el runtime:** inicia Ollama con `CUDA_VISIBLE_DEVICES=0` para usar solo la primera GPU."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -1251,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "Error 10: el modelo se detiene a mitad de respuesta",
-        "content": "**Un modelo que se detiene a mitad de respuesta suele haber alcanzado el límite de contexto, un `num_predict` bajo, una secuencia de parada o un tiempo de espera del cliente.** La FAQ de Ollama indica un contexto por defecto de 4096 tokens, mientras que la página de referencia del Modelfile lista 2048 para `num_ctx`; las dos páginas se contradicen, así que fija el valor explícitamente si importa.",
+        "content": "**Un modelo que se detiene a mitad de respuesta suele haber alcanzado el límite de contexto, un `num_predict` bajo, una secuencia de parada o un tiempo de espera del cliente.** El contexto por defecto de Ollama depende de la VRAM: 4k por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB ([documentación de Ollama](https://docs.ollama.com/context-length), leída el 2026-12-11). `OLLAMA_CONTEXT_LENGTH` o `num_ctx` lo sustituye; fija uno de los dos explícitamente si importa.",
         "items": [
           "**Aumenta la longitud de contexto** con `OLLAMA_CONTEXT_LENGTH`, `/set parameter num_ctx` o `PARAMETER num_ctx` en un Modelfile. Un contexto mayor usa más memoria.",
           "**Revisa `num_predict`:** su valor por defecto documentado es -1 (ilimitado); un valor bajo corta la salida.",
@@ -1570,7 +1570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Contêineres:** teste com `docker run --gpus all ubuntu nvidia-smi` antes de culpar o Ollama.",
           "**Uma segunda GPU derruba o runtime:** inicie o Ollama com `CUDA_VISIBLE_DEVICES=0` para usar só a primeira GPU."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -1592,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "Erro 10: o modelo para no meio da resposta",
-        "content": "**Um modelo que para no meio da resposta geralmente atingiu o limite de contexto, um `num_predict` baixo, uma sequência de parada ou um timeout do cliente.** O FAQ do Ollama indica um contexto padrão de 4096 tokens, enquanto a página de referência do Modelfile lista 2048 para `num_ctx`; as duas páginas divergem, então defina o valor explicitamente se isso importar.",
+        "content": "**Um modelo que para no meio da resposta geralmente atingiu o limite de contexto, um `num_predict` baixo, uma sequência de parada ou um timeout do cliente.** O contexto padrão do Ollama depende da VRAM: 4k abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB ([documentação do Ollama](https://docs.ollama.com/context-length), lida em 2026-12-11). `OLLAMA_CONTEXT_LENGTH` ou `num_ctx` o substitui; defina um dos dois explicitamente se isso importar.",
         "items": [
           "**Aumente o tamanho do contexto** com `OLLAMA_CONTEXT_LENGTH`, `/set parameter num_ctx` ou `PARAMETER num_ctx` em um Modelfile. Um contexto maior usa mais memória.",
           "**Verifique `num_predict`:** o padrão documentado é -1 (ilimitado); um valor baixo corta a saída.",
@@ -1911,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**コンテナ：** Ollamaを疑う前に、`docker run --gpus all ubuntu nvidia-smi` でテストします。",
           "**2枚目のGPUでランタイムがクラッシュする：** `CUDA_VISIBLE_DEVICES=0` を付けてOllamaを起動し、最初のGPUだけを使います。"
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -1933,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "エラー10：回答の途中でモデルが止まる（Ollamaが途中で止まる）",
-        "content": "**回答の途中で止まるモデルは、コンテキストの上限、低い `num_predict`、停止シーケンス、またはクライアントのタイムアウトに達していることが多いです。** OllamaのFAQは既定のコンテキストを4096トークンとしていますが、Modelfileのリファレンスは `num_ctx` を2048としています。2つのページが食い違っているため、重要な場合は値を明示的に設定してください。",
+        "content": "**回答の途中で止まるモデルは、コンテキストの上限、低い `num_predict`、停止シーケンス、またはクライアントのタイムアウトに達していることが多いです。** Ollamaの既定のコンテキストはVRAMで決まります。24 GiB未満は4k、24 GiB以上は32k、48 GiB以上は256kです（[Ollamaドキュメント](https://docs.ollama.com/context-length)、2026-12-11確認）。`OLLAMA_CONTEXT_LENGTH` または `num_ctx` で上書きでき、重要な場合はどちらかを明示的に設定してください。",
         "items": [
           "**コンテキスト長を増やします。** `OLLAMA_CONTEXT_LENGTH`、`/set parameter num_ctx`、またはModelfileの `PARAMETER num_ctx` を使います。コンテキストを大きくするとメモリが増えます。",
           "**`num_predict` を確認します。** 文書化された既定値は-1（無制限）で、小さい値だと出力が途中で切れます。",
@@ -2252,7 +2252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**容器：** 在怀疑Ollama之前，先用 `docker run --gpus all ubuntu nvidia-smi` 测试。",
           "**第二块GPU导致运行时崩溃：** 用 `CUDA_VISIBLE_DEVICES=0` 启动Ollama，只使用第一块GPU。"
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -2274,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "错误10：模型回答中途停止",
-        "content": "**回答中途停止的模型，通常是达到了上下文上限、`num_predict` 过低、遇到停止序列，或客户端超时。** Ollama的FAQ写明默认上下文为4096个token，而Modelfile参考页面把 `num_ctx` 列为2048；两个页面互相矛盾，所以如果这很重要，请显式设置该值。",
+        "content": "**回答中途停止的模型，通常是达到了上下文上限、`num_predict` 过低、遇到停止序列，或客户端超时。** Ollama的默认上下文取决于显存：低于24 GiB为4k，24 GiB起为32k，48 GiB起为256k（[Ollama文档](https://docs.ollama.com/context-length)，2026-12-11查阅）。可用 `OLLAMA_CONTEXT_LENGTH` 或 `num_ctx` 覆盖；如有影响，请显式设置其中之一。",
         "items": [
           "**增大上下文长度：** 使用 `OLLAMA_CONTEXT_LENGTH`、`/set parameter num_ctx`，或Modelfile中的 `PARAMETER num_ctx`。上下文越大，占用内存越多。",
           "**检查 `num_predict`：** 文档中的默认值为-1（不限制）；值过低会截断输出。",
@@ -2593,7 +2593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الحاويات:** اختبر بالأمر `docker run --gpus all ubuntu nvidia-smi` قبل الاشتباه في Ollama.",
           "**بطاقة ثانية تعطّل بيئة التشغيل:** شغّل Ollama مع `CUDA_VISIBLE_DEVICES=0` لاستخدام أول GPU فقط."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -2615,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "الخطأ 10: يتوقف النموذج في منتصف الإجابة",
-        "content": "**النموذج الذي يتوقف في منتصف الإجابة بلغ عادةً حد السياق أو قيمة `num_predict` منخفضة أو تسلسل إيقاف أو مهلة العميل.** تذكر الأسئلة الشائعة في Ollama أن السياق الافتراضي 4096 رمزًا، بينما تذكر صفحة مرجع Modelfile القيمة 2048 لـ `num_ctx`. الصفحتان متعارضتان، لذا اضبط القيمة صراحةً إذا كانت مهمة.",
+        "content": "**النموذج الذي يتوقف في منتصف الإجابة بلغ عادةً حد السياق أو قيمة `num_predict` منخفضة أو تسلسل إيقاف أو مهلة العميل.** يعتمد السياق الافتراضي في Ollama على VRAM: 4k تحت 24 GiB، و32k من 24 GiB، و256k من 48 GiB ([وثائق Ollama](https://docs.ollama.com/context-length)، قُرئت في 2026-12-11). يمكن تجاوزه بـ `OLLAMA_CONTEXT_LENGTH` أو `num_ctx`؛ اضبط أحدهما صراحةً إذا كان الأمر مهمًا.",
         "items": [
           "**ارفع طول السياق.** استخدم `OLLAMA_CONTEXT_LENGTH` أو `/set parameter num_ctx` أو `PARAMETER num_ctx` في Modelfile. السياق الأكبر يحتاج ذاكرة أكثر.",
           "**تحقق من `num_predict`.** القيمة الافتراضية الموثقة هي -1 (بلا حد)، والقيمة المنخفضة تقطع الإخراج.",
@@ -2934,7 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**컨테이너:** Ollama를 의심하기 전에 `docker run --gpus all ubuntu nvidia-smi`로 테스트하십시오.",
           "**두 번째 GPU 때문에 런타임이 중단됨:** `CUDA_VISIBLE_DEVICES=0`으로 Ollama를 시작해 첫 번째 GPU만 사용하십시오."
         ],
-        "codeBlock": "# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
+        "codeBlock": "# Stop Ollama and any CUDA programs first (sudo systemctl stop ollama); rmmod fails while the module is in use. Linux only; reboot if it still fails.\n# NVIDIA on Linux: reload the unified-memory driver, then retry\nsudo nvidia-modprobe -u\nsudo rmmod nvidia_uvm\nsudo modprobe nvidia_uvm\n\n# More detail on CUDA errors, then read the kernel log\nCUDA_ERROR_LEVEL=50 ollama serve\nsudo dmesg | grep -i nvrm\nsudo dmesg | grep -i nvidia\n\n# Use only the first GPU (helps when a second GPU crashes the runtime)\nCUDA_VISIBLE_DEVICES=0 ollama serve\n\n# AMD on Linux: more detail\nAMD_LOG_LEVEL=3 OLLAMA_DEBUG=1 ollama serve\nsudo dmesg | grep -i amdgpu\nsudo dmesg | grep -i kfd\n\n# Logs: macOS\ncat ~/.ollama/logs/server.log\n# Logs: Linux with systemd\njournalctl -u ollama --no-pager --follow --pager-end",
         "codeLanguage": "bash"
       },
       "error8": {
@@ -2956,7 +2956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "error10": {
         "id": "error-10-model-stops-mid-response",
         "title": "오류 10: 답변 도중 모델이 멈춤",
-        "content": "**답변 도중 멈추는 모델은 대개 컨텍스트 한계, 낮은 `num_predict`, 중지 시퀀스 또는 클라이언트 시간 초과에 도달한 것입니다.** Ollama FAQ는 기본 컨텍스트를 4096 토큰으로 명시하지만 Modelfile 참조 페이지는 `num_ctx`를 2048로 표기합니다. 두 페이지가 서로 어긋나므로 중요하다면 값을 명시적으로 설정하십시오.",
+        "content": "**답변 도중 멈추는 모델은 대개 컨텍스트 한계, 낮은 `num_predict`, 중지 시퀀스 또는 클라이언트 시간 초과에 도달한 것입니다.** Ollama의 기본 컨텍스트는 VRAM에 따라 달라집니다. 24 GiB 미만은 4k, 24 GiB부터 32k, 48 GiB부터 256k입니다([Ollama 문서](https://docs.ollama.com/context-length), 2026-12-11 확인). `OLLAMA_CONTEXT_LENGTH` 또는 `num_ctx`로 덮어쓸 수 있으며, 중요하다면 둘 중 하나를 명시적으로 설정하십시오.",
         "items": [
           "**컨텍스트 길이를 늘리십시오.** `OLLAMA_CONTEXT_LENGTH`, `/set parameter num_ctx` 또는 Modelfile의 `PARAMETER num_ctx`를 사용합니다. 컨텍스트가 커지면 메모리가 더 필요합니다.",
           "**`num_predict`를 확인하십시오.** 문서화된 기본값은 -1(무제한)이며, 값이 낮으면 출력이 잘립니다.",
