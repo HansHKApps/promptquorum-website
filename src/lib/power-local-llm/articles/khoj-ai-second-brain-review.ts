@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Individuals building a personal AI second brain who want to chat with and search their Obsidian notes and Notion workspace using local or cloud LLMs, and self-hosters evaluating AGPL-licensed alternatives to Notion AI or cloud RAG tools',
     primaryTerm: 'Khoj',
@@ -26,11 +26,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'Khoj AGPL license',
     ],
-    leadAnswerBlock: 'Khoj is a free, open-source (AGPL 3.0) personal AI assistant that indexes your notes, PDFs, and Notion workspace so you can chat with and search them using local or cloud LLMs — self-hostable via Docker or pip, with a browser app, Obsidian plugin, Emacs client, desktop app, and WhatsApp integration. Khoj Cloud, the paid hosted version, was sunset in 2026; self-hosting is now the only supported way to run it.',
+    leadAnswerBlock: '⚠️ **No update since 2 August 2026: Khoj has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** Khoj is a free, open-source (AGPL 3.0) personal AI assistant that indexes your notes, PDFs, and Notion workspace so you can chat with and search them using local or cloud LLMs — self-hostable via Docker or pip, with a browser app, Obsidian plugin, Emacs client, desktop app, and WhatsApp integration. Khoj Cloud, the paid hosted version, was sunset in 2026; self-hosting is now the only supported way to run it.',
     quickAnswerTop: {
       en: {
         question: 'Is Khoj still maintained, and can I still use it?',
-        answer: 'Yes. The open-source Khoj project on GitHub is actively developed — Khoj Cloud, the paid hosted version, was sunset on April 15, 2026, but self-hosting via Docker or pip is fully supported and is now the only way to run Khoj.',
+        answer: 'Check before relying on it. The most recent commit on GitHub is dated 2 August 2026, more than three months before our check on 11 December 2026, so Khoj may be unmaintained. Khoj Cloud, the paid hosted version, was sunset on April 15, 2026; self-hosting via Docker or pip is now the only way to run Khoj.',
         bullets: [
           'Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)) sunset: April 15, 2026',
           'GitHub repository: over 36,000 stars, not archived, commits continuing',
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Is Khoj still maintained?', a: 'Yes. The open-source Khoj project on GitHub is actively developed, with commits continuing past the April 15, 2026 shutdown of Khoj Cloud, the paid hosted version. Only the hosted product was discontinued — the self-hosted software was not.' },
+          { q: 'Is Khoj still maintained?', a: 'Check before relying on it. The most recent commit on GitHub is dated 2 August 2026, more than three months before our check on 11 December 2026, so Khoj may be unmaintained. Khoj Cloud, the paid hosted version, was sunset on April 15, 2026; self-hosting via Docker or pip is now the only way to run Khoj.' },
           { q: 'What happened to Khoj Cloud?', a: 'Khoj Cloud, the hosted version at app.khoj.dev, was sunset on April 15, 2026. The team stated the underlying project "remains fully open-source" and pointed users to self-hosting via docs.khoj.dev instead.' },
           { q: 'What license is Khoj released under?', a: 'AGPL 3.0 (GNU Affero General Public License version 3), a copyleft license. Self-hosting privately does not obligate you to publish anything; offering a modified version of Khoj as a network service to others does require releasing your modified source, under AGPL Section 13.' },
           { q: 'Is AGPL 3.0 the same as GPL?', a: 'No. Standard GPL only requires releasing source if you distribute the software itself. AGPL adds a network-use clause: running a modified version as a service others interact with over a network also triggers the source-release requirement, closing what is sometimes called the SaaS loophole.' },
@@ -223,6 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What are the minimum hardware requirements to self-host Khoj?', a: 'Khoj\'s documented minimums are 8 GB RAM and 5 GB free disk space. A GPU is optional; the project suggests 16 GB of VRAM if you want to run larger local models comfortably.' },
           { q: 'How is Khoj different from Notion AI?', a: 'Notion AI is a proprietary, cloud-only feature built into Notion itself. Khoj is a separate, self-hosted, open-source application that can sync with Notion (and Obsidian, and plain files) and lets you choose which LLM — local or cloud — answers your questions.' },
           { q: 'Is Khoj free to use?', a: 'The self-hosted, open-source version is free — there is no license fee to run it. You are responsible for your own hosting, and for any API costs if you choose to connect a paid cloud LLM provider instead of a local model.' },
+          { q: "What is the latest version of Khoj?", a: "The latest release on GitHub is [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28), published on 26 March 2026. The repository's most recent commit is dated 2 August 2026. Checked on 11 December 2026. Changes made after the version this review describes are not covered here." },
         ],
       },
       sources: {
@@ -256,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Personen, die ein persönliches KI-„zweites Gehirn" aufbauen und mit ihren Obsidian-Notizen und ihrem Notion-Workspace über lokale oder Cloud-LLMs chatten und suchen möchten, sowie Self-Hoster, die AGPL-lizenzierte Alternativen zu Notion AI oder Cloud-RAG-Tools prüfen',
     primaryTerm: 'Khoj',
@@ -273,11 +274,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'Khoj AGPL Lizenz',
     ],
-    leadAnswerBlock: 'Khoj ist ein kostenloser, quelloffener (AGPL 3.0) persönlicher KI-Assistent, der Notizen, PDFs und den Notion-Workspace indexiert, damit Sie per lokalem oder Cloud-LLM damit chatten und darin suchen können — selbst hostbar über Docker oder pip, mit Browser-App, Obsidian-Plugin, Emacs-Client, Desktop-App und WhatsApp-Integration. Khoj Cloud, die kostenpflichtige gehostete Version, wurde 2026 eingestellt; Self-Hosting ist inzwischen der einzige unterstützte Weg, Khoj zu betreiben.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 2. August 2026: Bei Khoj hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** Khoj ist ein kostenloser, quelloffener (AGPL 3.0) persönlicher KI-Assistent, der Notizen, PDFs und den Notion-Workspace indexiert, damit Sie per lokalem oder Cloud-LLM damit chatten und darin suchen können — selbst hostbar über Docker oder pip, mit Browser-App, Obsidian-Plugin, Emacs-Client, Desktop-App und WhatsApp-Integration. Khoj Cloud, die kostenpflichtige gehostete Version, wurde 2026 eingestellt; Self-Hosting ist inzwischen der einzige unterstützte Weg, Khoj zu betreiben.',
     quickAnswerTop: {
       de: {
         question: 'Wird Khoj noch gepflegt, und kann ich es noch nutzen?',
-        answer: 'Ja. Das quelloffene Khoj-Projekt auf GitHub wird aktiv weiterentwickelt — Khoj Cloud, die kostenpflichtige gehostete Version, wurde am 15. April 2026 eingestellt, aber Self-Hosting über Docker oder pip wird vollständig unterstützt und ist inzwischen der einzige Weg, Khoj zu betreiben.',
+        answer: 'Prüfen Sie das vor dem Einsatz. Der jüngste Commit auf GitHub stammt vom 2. August 2026, mehr als drei Monate vor unserer Prüfung am 11. Dezember 2026; Khoj wird also möglicherweise nicht mehr gepflegt. Khoj Cloud, die kostenpflichtige gehostete Version, wurde am 15. April 2026 eingestellt; Self-Hosting über Docker oder pip ist inzwischen der einzige Weg, Khoj zu betreiben.',
         bullets: [
           'Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)) eingestellt: 15. April 2026',
           'GitHub-Repository: über 36.000 Sterne, nicht archiviert, Commits laufen weiter',
@@ -460,7 +461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Wird Khoj noch gepflegt?', a: 'Ja. Das quelloffene Khoj-Projekt auf GitHub wird aktiv weiterentwickelt, mit Commits, die nach der Einstellung von Khoj Cloud am 15. April 2026 weiterliefen. Nur das gehostete Produkt wurde eingestellt — die selbst gehostete Software nicht.' },
+          { q: 'Wird Khoj noch gepflegt?', a: 'Prüfen Sie das vor dem Einsatz. Der jüngste Commit auf GitHub stammt vom 2. August 2026, mehr als drei Monate vor unserer Prüfung am 11. Dezember 2026; Khoj wird also möglicherweise nicht mehr gepflegt. Khoj Cloud, die kostenpflichtige gehostete Version, wurde am 15. April 2026 eingestellt; Self-Hosting über Docker oder pip ist inzwischen der einzige Weg, Khoj zu betreiben.' },
           { q: 'Was ist mit Khoj Cloud passiert?', a: 'Khoj Cloud, die gehostete Version unter app.khoj.dev, wurde am 15. April 2026 eingestellt. Das Team erklärte, das zugrunde liegende Projekt „bleibt vollständig quelloffen", und verwies Nutzer stattdessen auf Self-Hosting über docs.khoj.dev.' },
           { q: 'Unter welcher Lizenz steht Khoj?', a: 'AGPL 3.0 (GNU Affero General Public License Version 3), eine Copyleft-Lizenz. Privates Self-Hosting verpflichtet zu keiner Veröffentlichung; wer eine modifizierte Khoj-Version anderen als Netzwerkdienst anbietet, muss den modifizierten Quellcode nach AGPL Abschnitt 13 veröffentlichen.' },
           { q: 'Ist AGPL 3.0 dasselbe wie GPL?', a: 'Nein. Standard-GPL verlangt nur eine Quellcode-Veröffentlichung, wenn die Software selbst verbreitet wird. AGPL fügt eine Netzwerknutzungsklausel hinzu: Auch der Betrieb einer modifizierten Version als Dienst, mit dem andere über ein Netzwerk interagieren, löst die Veröffentlichungspflicht aus — das schließt das sogenannte SaaS-Schlupfloch.' },
@@ -472,6 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ist Khoj kostenlos nutzbar?', a: 'Die selbst gehostete, quelloffene Version ist kostenlos — es gibt keine Lizenzgebühr für den Betrieb. Für das eigene Hosting sowie für API-Kosten bei Anbindung eines kostenpflichtigen Cloud-LLM-Anbieters statt eines lokalen Modells ist man selbst verantwortlich.' },
           { q: 'Muss ich bei selbst gehostetem Khoj die DSGVO beachten?', a: 'Bei Self-Hosting auf eigener Infrastruktur in der EU/DACH-Region verarbeiten Sie die Daten selbst, was Artikel 28 DSGVO (Auftragsverarbeitung) grundsätzlich vereinfacht, solange keine externen LLM-APIs außerhalb der EU angebunden werden. Wird ein Cloud-LLM-Anbieter mit Servern außerhalb der EU verwendet, gelten die üblichen Anforderungen an Drittlandtransfers unabhängig von der AGPL-Lizenz. Dies ist keine Rechtsberatung; lassen Sie die konkrete datenschutzrechtliche Einordnung für Ihren Anwendungsfall von einem Datenschutzbeauftragten oder einer Kanzlei prüfen.' },
           { q: 'Ist Khoj für den deutschen Mittelstand geeignet?', a: 'Für einzelne Nutzer und kleine Teams mit eigener IT-Kompetenz ist Self-Hosting praktikabel und kostenlos. Ohne kommerziellen Support, SLA oder Managed-Hosting-Option eignet sich Khoj derzeit eher für Pilotprojekte und persönliche Wissensverwaltung als für unternehmensweite, produktive Einsätze mit Compliance-Anforderungen.' },
+          { q: "Was ist die neueste Version von Khoj?", a: "Die neueste Version auf GitHub ist [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28), veröffentlicht am 26. März 2026. Der jüngste Commit im Repository stammt vom 2. August 2026. Stand: 11. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
         ],
       },
       sources: {
@@ -505,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Personnes qui construisent un « second cerveau » IA personnel et veulent discuter avec leurs notes Obsidian et leur espace Notion via des LLM locaux ou cloud, et autohébergeurs qui évaluent des alternatives sous licence AGPL à Notion AI ou aux outils RAG cloud',
     primaryTerm: 'Khoj',
@@ -522,11 +524,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'licence AGPL Khoj',
     ],
-    leadAnswerBlock: 'Khoj est un assistant IA personnel gratuit et open source (AGPL 3.0) qui indexe vos notes, PDF et espace Notion pour que vous puissiez y discuter et y chercher via des LLM locaux ou cloud — autohébergeable via Docker ou pip, avec une appli web, un plugin Obsidian, un client Emacs, une appli de bureau et une intégration WhatsApp. Khoj Cloud, la version hébergée payante, a fermé en 2026 ; l\'autohébergement est désormais le seul moyen pris en charge d\'utiliser Khoj.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 2 août 2026 : Khoj est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** Khoj est un assistant IA personnel gratuit et open source (AGPL 3.0) qui indexe vos notes, PDF et espace Notion pour que vous puissiez y discuter et y chercher via des LLM locaux ou cloud — autohébergeable via Docker ou pip, avec une appli web, un plugin Obsidian, un client Emacs, une appli de bureau et une intégration WhatsApp. Khoj Cloud, la version hébergée payante, a fermé en 2026 ; l\'autohébergement est désormais le seul moyen pris en charge d\'utiliser Khoj.',
     quickAnswerTop: {
       fr: {
         question: 'Khoj est-il encore maintenu, et puis-je encore l\'utiliser ?',
-        answer: 'Oui. Le projet open source Khoj sur GitHub est activement développé — Khoj Cloud, la version hébergée payante, a fermé le 15 avril 2026, mais l\'autohébergement via Docker ou pip est pleinement pris en charge et constitue désormais le seul moyen d\'utiliser Khoj.',
+        answer: 'Vérifiez avant de vous y fier. Le dernier commit sur GitHub date du 2 août 2026, plus de trois mois avant notre vérification du 11 décembre 2026 : Khoj n’est peut-être plus maintenu. Khoj Cloud, la version hébergée payante, a fermé le 15 avril 2026 ; l’autohébergement via Docker ou pip est désormais le seul moyen d’utiliser Khoj.',
         bullets: [
           'Fermeture de Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)) : 15 avril 2026',
           'Dépôt GitHub : plus de 36 000 étoiles, non archivé, commits en cours',
@@ -709,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Khoj est-il encore maintenu ?', a: 'Oui. Le projet open source Khoj sur GitHub est activement développé, avec des commits qui ont continué après la fermeture de Khoj Cloud le 15 avril 2026. Seul le produit hébergé a été arrêté — pas le logiciel autohébergé.' },
+          { q: 'Khoj est-il encore maintenu ?', a: 'Vérifiez avant de vous y fier. Le dernier commit sur GitHub date du 2 août 2026, plus de trois mois avant notre vérification du 11 décembre 2026 : Khoj n’est peut-être plus maintenu. Khoj Cloud, la version hébergée payante, a fermé le 15 avril 2026 ; l’autohébergement via Docker ou pip est désormais le seul moyen d’utiliser Khoj.' },
           { q: 'Qu\'est-il arrivé à Khoj Cloud ?', a: 'Khoj Cloud, la version hébergée sur app.khoj.dev, a fermé le 15 avril 2026. L\'équipe a déclaré que le projet sous-jacent « reste entièrement open source » et a orienté les utilisateurs vers l\'autohébergement via docs.khoj.dev.' },
           { q: 'Sous quelle licence Khoj est-il publié ?', a: 'AGPL 3.0 (GNU Affero General Public License version 3), une licence copyleft. L\'autohébergement privé n\'oblige à rien publier ; proposer une version modifiée de Khoj comme service réseau à d\'autres oblige à publier le code source modifié, selon la section 13 de l\'AGPL.' },
           { q: 'AGPL 3.0 est-elle la même chose que GPL ?', a: 'Non. La GPL standard exige la publication du code source uniquement en cas de distribution du logiciel lui-même. L\'AGPL ajoute une clause d\'usage réseau : faire tourner une version modifiée comme service avec lequel d\'autres interagissent via un réseau déclenche aussi l\'obligation de publication — ce qui referme la « faille SaaS ».' },
@@ -719,6 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quelles sont les exigences matérielles minimales pour autohéberger Khoj ?', a: 'Les minimums documentés sont 8 Go de RAM et 5 Go d\'espace disque libre. Un GPU est optionnel ; le projet suggère 16 Go de VRAM pour faire tourner confortablement des modèles locaux plus grands.' },
           { q: 'En quoi Khoj diffère-t-il de Notion AI ?', a: 'Notion AI est une fonctionnalité propriétaire, uniquement cloud, intégrée à Notion. Khoj est une application distincte, autohébergée et open source, qui peut se synchroniser avec Notion (et Obsidian, et de simples fichiers) et laisse le choix du LLM — local ou cloud — qui répond aux questions.' },
           { q: 'Khoj est-il gratuit ?', a: 'La version autohébergée et open source est gratuite — il n\'y a pas de frais de licence pour l\'utiliser. Vous êtes responsable de votre propre hébergement, et de tout coût API si vous connectez un fournisseur LLM cloud payant plutôt qu\'un modèle local.' },
+          { q: "Quelle est la dernière version de Khoj ?", a: "La dernière version publiée sur GitHub est [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28), datée du 26 mars 2026. Le dernier commit du dépôt date du 2 août 2026. Vérifié le 11 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
         ],
       },
       sources: {
@@ -752,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Personas que construyen un "segundo cerebro" de IA personal y quieren chatear y buscar en sus notas de Obsidian y su espacio de Notion con LLM locales o en la nube, y quienes se autoalojan y evalúan alternativas con licencia AGPL a Notion AI o a herramientas RAG en la nube',
     primaryTerm: 'Khoj',
@@ -769,11 +772,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'licencia AGPL Khoj',
     ],
-    leadAnswerBlock: 'Khoj es un asistente de IA personal gratuito y de código abierto (AGPL 3.0) que indexa tus notas, PDF y espacio de Notion para que puedas chatear y buscar en ellos con LLM locales o en la nube — autoalojable vía Docker o pip, con app web, plugin de Obsidian, cliente de Emacs, app de escritorio e integración con WhatsApp. Khoj Cloud, la versión de pago alojada, fue discontinuada en 2026; el autoalojamiento es ahora la única forma compatible de usar Khoj.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 2 de agosto de 2026: Khoj lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** Khoj es un asistente de IA personal gratuito y de código abierto (AGPL 3.0) que indexa tus notas, PDF y espacio de Notion para que puedas chatear y buscar en ellos con LLM locales o en la nube — autoalojable vía Docker o pip, con app web, plugin de Obsidian, cliente de Emacs, app de escritorio e integración con WhatsApp. Khoj Cloud, la versión de pago alojada, fue discontinuada en 2026; el autoalojamiento es ahora la única forma compatible de usar Khoj.',
     quickAnswerTop: {
       es: {
         question: '¿Khoj sigue manteniéndose y todavía se puede usar?',
-        answer: 'Sí. El proyecto de código abierto Khoj en GitHub se desarrolla activamente — Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026, pero el autoalojamiento vía Docker o pip cuenta con soporte completo y es ahora la única forma de usar Khoj.',
+        answer: 'Compruébelo antes de depender de él. El último commit en GitHub es del 2 de agosto de 2026, más de tres meses antes de nuestra revisión del 11 de diciembre de 2026, así que Khoj podría estar sin mantenimiento. Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026; el autoalojamiento con Docker o pip es ahora la única forma de usar Khoj.',
         bullets: [
           'Cierre de Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)): 15 de abril de 2026',
           'Repositorio de GitHub: más de 36.000 estrellas, no archivado, con commits continuos',
@@ -956,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Khoj sigue manteniéndose?', a: 'Sí. El proyecto de código abierto Khoj en GitHub se desarrolla activamente, con commits que continuaron tras el cierre de Khoj Cloud el 15 de abril de 2026. Solo se discontinuó el producto alojado — no el software autoalojado.' },
+          { q: '¿Khoj sigue manteniéndose?', a: 'Compruébelo antes de depender de él. El último commit en GitHub es del 2 de agosto de 2026, más de tres meses antes de nuestra revisión del 11 de diciembre de 2026, así que Khoj podría estar sin mantenimiento. Khoj Cloud, la versión de pago alojada, cerró el 15 de abril de 2026; el autoalojamiento con Docker o pip es ahora la única forma de usar Khoj.' },
           { q: '¿Qué pasó con Khoj Cloud?', a: 'Khoj Cloud, la versión alojada en app.khoj.dev, cerró el 15 de abril de 2026. El equipo afirmó que el proyecto subyacente "sigue siendo totalmente de código abierto" y dirigió a los usuarios al autoalojamiento vía docs.khoj.dev.' },
           { q: '¿Bajo qué licencia se publica Khoj?', a: 'AGPL 3.0 (GNU Affero General Public License versión 3), una licencia copyleft. Autoalojar de forma privada no obliga a publicar nada; ofrecer una versión modificada de Khoj como servicio de red a otros sí obliga a publicar el código fuente modificado, según la sección 13 de la AGPL.' },
           { q: '¿Es AGPL 3.0 lo mismo que GPL?', a: 'No. La GPL estándar solo exige publicar el código fuente si distribuyes el software en sí. La AGPL añade una cláusula de uso en red: ejecutar una versión modificada como servicio con el que otros interactúan por red también activa la obligación de publicar — cerrando el llamado vacío legal del SaaS.' },
@@ -966,6 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Cuáles son los requisitos mínimos de hardware para autoalojar Khoj?', a: 'Los mínimos documentados son 8 GB de RAM y 5 GB de espacio libre en disco. Una GPU es opcional; el proyecto sugiere 16 GB de VRAM para ejecutar cómodamente modelos locales más grandes.' },
           { q: '¿En qué se diferencia Khoj de Notion AI?', a: 'Notion AI es una función propietaria, solo en la nube, integrada en Notion. Khoj es una aplicación distinta, autoalojada y de código abierto, que puede sincronizar con Notion (y Obsidian, y archivos simples) y deja elegir qué LLM — local o en la nube — responde tus preguntas.' },
           { q: '¿Khoj es gratis?', a: 'La versión autoalojada y de código abierto es gratuita — no hay cuota de licencia por usarla. Eres responsable de tu propio alojamiento, y de cualquier coste de API si conectas un proveedor de LLM en la nube de pago en vez de un modelo local.' },
+          { q: "¿Cuál es la última versión de Khoj?", a: "La última versión publicada en GitHub es [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28), del 26 de marzo de 2026. El commit más reciente del repositorio es del 2 de agosto de 2026. Comprobado el 11 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
         ],
       },
       sources: {
@@ -999,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Pessoas que estão construindo um "segundo cérebro" de IA pessoal e querem conversar e buscar em suas notas do Obsidian e no espaço do Notion usando LLMs locais ou na nuvem, e quem faz self-hosting e avalia alternativas com licença AGPL ao Notion AI ou a ferramentas de RAG na nuvem',
     primaryTerm: 'Khoj',
@@ -1016,11 +1020,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'licença AGPL Khoj',
     ],
-    leadAnswerBlock: 'O Khoj é um assistente de IA pessoal gratuito e open source (AGPL 3.0) que indexa suas notas, PDFs e espaço do Notion para que você converse e busque neles com LLMs locais ou na nuvem — auto-hospedável via Docker ou pip, com app web, plugin para Obsidian, cliente Emacs, app desktop e integração com WhatsApp. O Khoj Cloud, a versão paga hospedada, foi descontinuado em 2026; o self-hosting agora é a única forma suportada de usar o Khoj.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 2 de agosto de 2026: o Khoj está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** O Khoj é um assistente de IA pessoal gratuito e open source (AGPL 3.0) que indexa suas notas, PDFs e espaço do Notion para que você converse e busque neles com LLMs locais ou na nuvem — auto-hospedável via Docker ou pip, com app web, plugin para Obsidian, cliente Emacs, app desktop e integração com WhatsApp. O Khoj Cloud, a versão paga hospedada, foi descontinuado em 2026; o self-hosting agora é a única forma suportada de usar o Khoj.',
     quickAnswerTop: {
       pt: {
         question: 'O Khoj ainda é mantido, e ainda dá para usar?',
-        answer: 'Sim. O projeto open source Khoj no GitHub é desenvolvido ativamente — o Khoj Cloud, a versão paga hospedada, foi encerrado em 15 de abril de 2026, mas o self-hosting via Docker ou pip é totalmente suportado e agora é a única forma de rodar o Khoj.',
+        answer: 'Verifique antes de depender dele. O commit mais recente no GitHub é de 2 de agosto de 2026, mais de três meses antes da nossa verificação em 11 de dezembro de 2026, então o Khoj pode estar sem manutenção. O Khoj Cloud, a versão paga hospedada, foi encerrado em 15 de abril de 2026; o self-hosting via Docker ou pip é agora a única forma de rodar o Khoj.',
         bullets: [
           'Encerramento do Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)): 15 de abril de 2026',
           'Repositório no GitHub: mais de 36.000 estrelas, não arquivado, commits contínuos',
@@ -1203,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'O Khoj ainda é mantido?', a: 'Sim. O projeto open source Khoj no GitHub é desenvolvido ativamente, com commits que continuaram após o encerramento do Khoj Cloud em 15 de abril de 2026. Só o produto hospedado foi descontinuado — o software self-hosted não.' },
+          { q: 'O Khoj ainda é mantido?', a: 'Verifique antes de depender dele. O commit mais recente no GitHub é de 2 de agosto de 2026, mais de três meses antes da nossa verificação em 11 de dezembro de 2026, então o Khoj pode estar sem manutenção. O Khoj Cloud, a versão paga hospedada, foi encerrado em 15 de abril de 2026; o self-hosting via Docker ou pip é agora a única forma de rodar o Khoj.' },
           { q: 'O que aconteceu com o Khoj Cloud?', a: 'O Khoj Cloud, a versão hospedada em app.khoj.dev, foi encerrado em 15 de abril de 2026. A equipe afirmou que o projeto original "continua totalmente open source" e direcionou os usuários para o self-hosting via docs.khoj.dev.' },
           { q: 'Sob qual licença o Khoj é publicado?', a: 'AGPL 3.0 (GNU Affero General Public License versão 3), uma licença copyleft. Fazer self-hosting de forma privada não obriga a publicar nada; oferecer uma versão modificada do Khoj como serviço de rede a terceiros obriga a publicar o código-fonte modificado, conforme a seção 13 da AGPL.' },
           { q: 'AGPL 3.0 é a mesma coisa que GPL?', a: 'Não. A GPL padrão só exige a publicação do código-fonte se você distribuir o software em si. A AGPL adiciona uma cláusula de uso em rede: rodar uma versão modificada como serviço com o qual outros interagem por rede também aciona a obrigação de publicação — fechando a chamada brecha do SaaS.' },
@@ -1213,6 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quais são os requisitos mínimos de hardware para self-hosting do Khoj?', a: 'Os mínimos documentados são 8 GB de RAM e 5 GB de espaço livre em disco. Uma GPU é opcional; o projeto sugere 16 GB de VRAM para rodar modelos locais maiores com conforto.' },
           { q: 'Em que o Khoj se diferencia do Notion AI?', a: 'O Notion AI é um recurso proprietário, só na nuvem, integrado ao Notion. O Khoj é uma aplicação separada, self-hosted e open source, que pode sincronizar com o Notion (e o Obsidian, e arquivos simples) e deixa você escolher qual LLM — local ou na nuvem — responde suas perguntas.' },
           { q: 'O Khoj é gratuito?', a: 'A versão self-hosted e open source é gratuita — não há taxa de licença para usá-la. Você é responsável pela sua própria hospedagem, e por quaisquer custos de API caso conecte um provedor de LLM na nuvem pago em vez de um modelo local.' },
+          { q: "Qual é a versão mais recente do Khoj?", a: "A versão mais recente no GitHub é a [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28), publicada em 26 de março de 2026. O commit mais recente do repositório é de 2 de agosto de 2026. Verificado em 11 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
         ],
       },
       sources: {
@@ -1246,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'ObsidianのノートやNotionワークスペースをローカルまたはクラウドLLMでチャット・検索できる個人用AI「セカンドブレイン」を構築したい人、およびNotion AIやクラウドRAGツールの代替としてAGPLライセンスのツールを検討しているセルフホスティング利用者',
     primaryTerm: 'Khoj',
@@ -1263,11 +1268,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'Khoj AGPL ライセンス',
     ],
-    leadAnswerBlock: 'Khojは無料のオープンソース(AGPL 3.0)個人用AIアシスタントで、ノート・PDF・Notionワークスペースをインデックス化し、ローカルまたはクラウドLLMでチャット・検索できるようにする——Dockerまたはpipでセルフホストでき、Webアプリ、Obsidianプラグイン、Emacsクライアント、デスクトップアプリ、WhatsApp連携を備える。有料のホスト版だったKhoj Cloudは2026年に終了し、現在サポートされているKhojの利用方法はセルフホストのみとなっている。',
+    leadAnswerBlock: '⚠️ **2026年8月2日以降更新がありません。Khojは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** Khojは無料のオープンソース(AGPL 3.0)個人用AIアシスタントで、ノート・PDF・Notionワークスペースをインデックス化し、ローカルまたはクラウドLLMでチャット・検索できるようにする——Dockerまたはpipでセルフホストでき、Webアプリ、Obsidianプラグイン、Emacsクライアント、デスクトップアプリ、WhatsApp連携を備える。有料のホスト版だったKhoj Cloudは2026年に終了し、現在サポートされているKhojの利用方法はセルフホストのみとなっている。',
     quickAnswerTop: {
       ja: {
         question: 'Khojはまだメンテナンスされていて、今でも使える?',
-        answer: 'はい。GitHub上のオープンソースKhojプロジェクトは活発に開発が続いている——有料ホスト版のKhoj Cloudは2026年4月15日に終了したが、Dockerまたはpipによるセルフホストは完全にサポートされており、現在はそれがKhojを使う唯一の方法になっている。',
+        answer: '利用する前に確認してください。GitHubの最新コミットは2026年8月2日付で、当サイトが確認した2026年12月11日の3か月以上前のため、Khojはメンテナンスされていない可能性があります。有料ホスト版のKhoj Cloudは2026年4月15日に終了しており、現在Khojを使う方法はDockerまたはpipによるセルフホストのみです。',
         bullets: [
           'Khoj Cloud([app.khoj.dev](https://app.khoj.dev))終了:2026年4月15日',
           'GitHubリポジトリ:スター36,000超、アーカイブされておらずコミットも継続中',
@@ -1450,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'Khojはまだメンテナンスされている?', a: 'はい。GitHub上のオープンソースKhojプロジェクトは活発に開発が続いており、2026年4月15日の有料ホスト版Khoj Cloud終了後もコミットは続いている。終了したのはホスト製品だけで、セルフホスト用ソフトウェアは終了していない。' },
+          { q: 'Khojはまだメンテナンスされている?', a: '利用する前に確認してください。GitHubの最新コミットは2026年8月2日付で、当サイトが確認した2026年12月11日の3か月以上前のため、Khojはメンテナンスされていない可能性があります。有料ホスト版のKhoj Cloudは2026年4月15日に終了しており、現在Khojを使う方法はDockerまたはpipによるセルフホストのみです。' },
           { q: 'Khoj Cloudはどうなった?', a: 'app.khoj.devのホスト版であるKhoj Cloudは2026年4月15日に終了した。チームは基盤プロジェクトが「引き続き完全にオープンソースのまま」であるとし、ユーザーにdocs.khoj.dev経由のセルフホストを案内した。' },
           { q: 'Khojはどのライセンスで公開されている?', a: 'AGPL 3.0(GNU Affero General Public License バージョン3)というコピーレフトライセンスだ。私的なセルフホストには公開義務はないが、Khojの改変版を他者にネットワークサービスとして提供する場合は、AGPLセクション13に基づき改変済みソースコードの公開が必要になる。' },
           { q: 'AGPL 3.0はGPLと同じもの?', a: 'いいえ。標準のGPLはソフトウェア自体を配布する場合にのみソースコード公開を求める。AGPLはネットワーク利用条項を追加しており、改変版を他者がネットワーク経由で操作するサービスとして稼働させることも公開義務のトリガーになる — いわゆる「SaaSの抜け穴」を塞ぐものだ。' },
@@ -1460,6 +1465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Khojをセルフホストする最低限のハードウェア要件は?', a: '公表されている最小要件はRAM 8GB、空きディスク容量5GBだ。GPUは任意だが、プロジェクトはより大きなローカルモデルを快適に動かすためにVRAM 16GBを推奨している。' },
           { q: 'KhojとNotion AIはどう違う?', a: 'Notion AIはNotionに組み込まれた独自のクラウド専用機能だ。Khojは独立したセルフホスト型のオープンソースアプリケーションで、Notion(やObsidian、普通のファイル)と同期でき、質問に答えるLLMをローカルかクラウドか自分で選べる。' },
           { q: 'Khojは無料で使える?', a: 'セルフホストのオープンソース版は無料で、利用にライセンス料はかからない。自分でホスティングを用意する必要があり、ローカルモデルの代わりに有料のクラウドLLMプロバイダーを接続する場合はそのAPI費用も自己負担となる。' },
+          { q: "Khojの最新バージョンは？", a: "GitHubの最新リリースは2026年3月26日公開の[2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28)です。リポジトリの直近のコミットは2026年8月2日です。2026年12月11日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
         ],
       },
       sources: {
@@ -1493,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '希望用本地或云端LLM与自己的Obsidian笔记和Notion工作区聊天、搜索,构建个人AI"第二大脑"的用户,以及正在评估AGPL许可的Notion AI或云端RAG工具替代方案的自托管用户',
     primaryTerm: 'Khoj',
@@ -1510,11 +1516,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'Khoj AGPL 许可证',
     ],
-    leadAnswerBlock: 'Khoj是一款免费开源(AGPL 3.0)的个人AI助手,可对笔记、PDF和Notion工作区建立索引,让你用本地或云端LLM与之聊天、搜索——可通过Docker或pip自托管,提供网页应用、Obsidian插件、Emacs客户端、桌面应用和WhatsApp集成。此前收费的托管版Khoj Cloud已于2026年停止服务;自托管现已成为运行Khoj唯一受支持的方式。',
+    leadAnswerBlock: '⚠️ **自 2026年8月2日 以来没有更新：Khoj 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** Khoj是一款免费开源(AGPL 3.0)的个人AI助手,可对笔记、PDF和Notion工作区建立索引,让你用本地或云端LLM与之聊天、搜索——可通过Docker或pip自托管,提供网页应用、Obsidian插件、Emacs客户端、桌面应用和WhatsApp集成。此前收费的托管版Khoj Cloud已于2026年停止服务;自托管现已成为运行Khoj唯一受支持的方式。',
     quickAnswerTop: {
       zh: {
         question: 'Khoj还有人维护吗?现在还能用吗?',
-        answer: '是的。GitHub上的开源Khoj项目仍在积极开发——收费托管版Khoj Cloud已于2026年4月15日停止服务,但通过Docker或pip进行自托管完全受支持,现已成为运行Khoj的唯一方式。',
+        answer: '使用前请先核实。GitHub 上最近一次提交为 2026年8月2日，距我们在 2026年12月11日的核查已超过三个月，因此 Khoj 可能已无人维护。收费托管版 Khoj Cloud 已于 2026年4月15日停止服务；现在只能通过 Docker 或 pip 自托管运行 Khoj。',
         bullets: [
           'Khoj Cloud([app.khoj.dev](https://app.khoj.dev))停止服务:2026年4月15日',
           'GitHub仓库:星标超36,000,未被归档,提交仍在持续',
@@ -1697,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: 'Khoj还有人维护吗?', a: '是的。GitHub上的开源Khoj项目仍在积极开发,2026年4月15日收费托管版Khoj Cloud停止服务后,提交仍在继续。只有托管产品被停止,自托管软件本身没有停止。' },
+          { q: 'Khoj还有人维护吗?', a: '使用前请先核实。GitHub 上最近一次提交为 2026年8月2日，距我们在 2026年12月11日的核查已超过三个月，因此 Khoj 可能已无人维护。收费托管版 Khoj Cloud 已于 2026年4月15日停止服务；现在只能通过 Docker 或 pip 自托管运行 Khoj。' },
           { q: 'Khoj Cloud发生了什么?', a: 'app.khoj.dev上的托管版Khoj Cloud已于2026年4月15日停止服务。团队表示底层项目"仍完全保持开源",并引导用户改为通过docs.khoj.dev进行自托管。' },
           { q: 'Khoj采用什么许可证发布?', a: 'AGPL 3.0(GNU Affero通用公共许可证第3版),一种著佐权许可证。私下自托管不产生公开义务;但根据AGPL第13条,若将Khoj的修改版作为网络服务提供给他人,则必须公开修改后的源代码。' },
           { q: 'AGPL 3.0和GPL是一回事吗?', a: '不是。标准GPL只在你分发软件本身时才要求公开源代码。AGPL增加了网络使用条款:将修改版作为供他人通过网络交互的服务运行,同样会触发源代码公开义务——这正是所谓"SaaS漏洞"被堵上的地方。' },
@@ -1707,6 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '自托管Khoj的最低硬件要求是什么?', a: '官方文档给出的最低要求是8GB内存和5GB可用磁盘空间。GPU是可选的;该项目建议如需舒适运行更大的本地模型,配备16GB显存。' },
           { q: 'Khoj与Notion AI有什么区别?', a: 'Notion AI是内置于Notion中的专有、纯云端功能。Khoj则是一款独立的、自托管的开源应用,可以与Notion(以及Obsidian和普通文件)同步,并让你自行选择由本地还是云端LLM来回答问题。' },
           { q: 'Khoj免费吗?', a: '自托管的开源版本是免费的——运行它不需要支付许可费用。你需要自行负责托管,并且如果选择连接付费云端LLM提供商而非本地模型,还需自行承担相应的API费用。' },
+          { q: "Khoj 的最新版本是什么？", a: "GitHub 上的最新版本是 [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28)，发布于 2026年3月26日。代码仓库最近一次提交的日期是 2026年8月2日。核查日期：2026年12月11日。本评测所述版本之后的变化未包含在内。" },
         ],
       },
       sources: {
@@ -1740,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'الأفراد الذين يبنون "دماغًا ثانيًا" شخصيًا بالذكاء الاصطناعي ويريدون الدردشة والبحث في ملاحظات Obsidian ومساحة عمل Notion باستخدام نماذج لغوية محلية أو سحابية، والمستضيفون ذاتيًا الذين يقيّمون بدائل مرخّصة بـ AGPL لـ Notion AI أو أدوات RAG السحابية',
     primaryTerm: 'Khoj',
@@ -1757,11 +1764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj مقابل AnythingLLM',
       'ترخيص Khoj AGPL',
     ],
-    leadAnswerBlock: 'Khoj مساعد ذكاء اصطناعي شخصي مجاني ومفتوح المصدر (AGPL 3.0) يفهرس ملاحظاتك وملفات PDF ومساحة عمل Notion لتتمكن من الدردشة معها والبحث فيها عبر نماذج لغوية محلية أو سحابية — قابل للاستضافة الذاتية عبر Docker أو pip، مع تطبيق ويب وإضافة لـ Obsidian وعميل Emacs وتطبيق سطح مكتب وتكامل مع WhatsApp. توقفت النسخة المستضافة المدفوعة Khoj Cloud في 2026؛ أصبحت الاستضافة الذاتية الآن الطريقة الوحيدة المدعومة لتشغيل Khoj.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 2 أغسطس 2026: لم يشهد Khoj أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** Khoj مساعد ذكاء اصطناعي شخصي مجاني ومفتوح المصدر (AGPL 3.0) يفهرس ملاحظاتك وملفات PDF ومساحة عمل Notion لتتمكن من الدردشة معها والبحث فيها عبر نماذج لغوية محلية أو سحابية — قابل للاستضافة الذاتية عبر Docker أو pip، مع تطبيق ويب وإضافة لـ Obsidian وعميل Emacs وتطبيق سطح مكتب وتكامل مع WhatsApp. توقفت النسخة المستضافة المدفوعة Khoj Cloud في 2026؛ أصبحت الاستضافة الذاتية الآن الطريقة الوحيدة المدعومة لتشغيل Khoj.',
     quickAnswerTop: {
       ar: {
         question: 'هل Khoj ما زالت تُصان، وهل ما زال بإمكاني استخدامها؟',
-        answer: 'نعم. مشروع Khoj مفتوح المصدر على GitHub قيد التطوير النشط — توقفت النسخة المستضافة المدفوعة Khoj Cloud في 15 أبريل 2026، لكن الاستضافة الذاتية عبر Docker أو pip مدعومة بالكامل، وهي الآن الطريقة الوحيدة لتشغيل Khoj.',
+        answer: 'تحقّق قبل الاعتماد عليه. تاريخ آخر commit على GitHub هو 2 أغسطس 2026، أي قبل أكثر من ثلاثة أشهر من تحققنا في 11 ديسمبر 2026، لذا ربما لم يعد Khoj يُصان. توقفت النسخة المستضافة المدفوعة Khoj Cloud في 15 أبريل 2026، والاستضافة الذاتية عبر Docker أو pip هي الآن الطريقة الوحيدة لتشغيل Khoj.',
         bullets: [
           'توقف Khoj Cloud ([app.khoj.dev](https://app.khoj.dev)): 15 أبريل 2026',
           'مستودع GitHub: أكثر من 36,000 نجمة، غير مؤرشف، والالتزامات (commits) مستمرة',
@@ -1944,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'هل ما زالت Khoj تُصان؟', a: 'نعم. مشروع Khoj مفتوح المصدر على GitHub قيد التطوير النشط، واستمرت الالتزامات بعد توقف Khoj Cloud المدفوعة في 15 أبريل 2026. توقف المنتج المستضاف فقط — لا البرمجية المستضافة ذاتيًا.' },
+          { q: 'هل ما زالت Khoj تُصان؟', a: 'تحقّق قبل الاعتماد عليه. تاريخ آخر commit على GitHub هو 2 أغسطس 2026، أي قبل أكثر من ثلاثة أشهر من تحققنا في 11 ديسمبر 2026، لذا ربما لم يعد Khoj يُصان. توقفت النسخة المستضافة المدفوعة Khoj Cloud في 15 أبريل 2026، والاستضافة الذاتية عبر Docker أو pip هي الآن الطريقة الوحيدة لتشغيل Khoj.' },
           { q: 'ماذا حدث لـ Khoj Cloud؟', a: 'توقفت النسخة المستضافة Khoj Cloud على app.khoj.dev في 15 أبريل 2026. وذكر الفريق أن المشروع الأساسي "يظل مفتوح المصدر بالكامل"، ووجّه المستخدمين إلى الاستضافة الذاتية عبر docs.khoj.dev بدلاً من ذلك.' },
           { q: 'ما الترخيص الذي تصدر بموجبه Khoj؟', a: 'AGPL 3.0 (GNU Affero General Public License الإصدار 3)، وهو ترخيص كوبي-لفت. الاستضافة الذاتية الخاصة لا تُلزمك بنشر أي شيء؛ أما تقديم نسخة معدّلة من Khoj كخدمة شبكية لآخرين فيتطلب نشر كود المصدر المعدّل بموجب البند 13 من AGPL.' },
           { q: 'هل AGPL 3.0 هو نفسه GPL؟', a: 'لا. تتطلب GPL القياسية نشر الكود المصدري فقط عند توزيع البرمجية نفسها. تضيف AGPL بندًا لاستخدام الشبكة: تشغيل نسخة معدّلة كخدمة يتفاعل معها آخرون عبر شبكة يفعّل أيضًا التزام النشر — وهو ما يغلق ما يُعرف بثغرة SaaS.' },
@@ -1954,6 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما الحد الأدنى من متطلبات الأجهزة لاستضافة Khoj ذاتيًا؟', a: 'الحد الأدنى الموثّق هو 8 جيجابايت من الذاكرة العشوائية و5 جيجابايت من مساحة القرص المتاحة. وحدة معالجة الرسومات اختيارية؛ ويقترح المشروع 16 جيجابايت من VRAM لتشغيل نماذج محلية أكبر بشكل مريح.' },
           { q: 'كيف تختلف Khoj عن Notion AI؟', a: 'Notion AI ميزة مملوكة وسحابية بالكامل ومدمجة في Notion نفسه. أما Khoj فهي تطبيق منفصل ومستضاف ذاتيًا ومفتوح المصدر، يمكنه المزامنة مع Notion (وObsidian وملفات عادية)، ويترك لك اختيار النموذج اللغوي — محليًا كان أم سحابيًا — الذي يجيب عن أسئلتك.' },
           { q: 'هل Khoj مجانية الاستخدام؟', a: 'النسخة المستضافة ذاتيًا ومفتوحة المصدر مجانية — لا توجد رسوم ترخيص لتشغيلها. أنت مسؤول عن استضافتك الخاصة، وعن أي تكاليف API إذا اخترت ربط مزوّد نموذج لغوي سحابي مدفوع بدلاً من نموذج محلي.' },
+          { q: "ما أحدث إصدار من Khoj؟", a: "أحدث إصدار على GitHub هو [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28) المنشور في 26 مارس 2026. ويعود أحدث commit في المستودع إلى 2 أغسطس 2026. تم التحقق في 11 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
         ],
       },
       sources: {
@@ -1987,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '로컬 또는 클라우드 LLM으로 Obsidian 노트와 Notion 워크스페이스와 채팅하고 검색하는 개인용 AI "세컨드 브레인"을 구축하려는 사람들, 그리고 Notion AI나 클라우드 RAG 도구의 AGPL 라이선스 대안을 검토 중인 셀프 호스팅 사용자',
     primaryTerm: 'Khoj',
@@ -2004,11 +2012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Khoj vs AnythingLLM',
       'Khoj AGPL 라이선스',
     ],
-    leadAnswerBlock: 'Khoj는 무료 오픈소스(AGPL 3.0) 개인용 AI 어시스턴트로, 노트·PDF·Notion 워크스페이스를 인덱싱해 로컬 또는 클라우드 LLM으로 채팅하고 검색할 수 있게 해준다 — Docker나 pip로 셀프 호스팅 가능하며, 웹 앱·Obsidian 플러그인·Emacs 클라이언트·데스크톱 앱·WhatsApp 연동을 제공한다. 유료 호스팅 버전이던 Khoj Cloud는 2026년에 종료되었으며, 이제 셀프 호스팅이 Khoj를 사용하는 유일하게 지원되는 방법이다.',
+    leadAnswerBlock: '⚠️ **2026년 8월 2일 이후 업데이트가 없습니다. Khoj은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** Khoj는 무료 오픈소스(AGPL 3.0) 개인용 AI 어시스턴트로, 노트·PDF·Notion 워크스페이스를 인덱싱해 로컬 또는 클라우드 LLM으로 채팅하고 검색할 수 있게 해준다 — Docker나 pip로 셀프 호스팅 가능하며, 웹 앱·Obsidian 플러그인·Emacs 클라이언트·데스크톱 앱·WhatsApp 연동을 제공한다. 유료 호스팅 버전이던 Khoj Cloud는 2026년에 종료되었으며, 이제 셀프 호스팅이 Khoj를 사용하는 유일하게 지원되는 방법이다.',
     quickAnswerTop: {
       ko: {
         question: 'Khoj는 아직 유지보수되고 있으며 지금도 사용할 수 있나요?',
-        answer: '네. GitHub의 오픈소스 Khoj 프로젝트는 활발히 개발되고 있습니다 — 유료 호스팅 버전인 Khoj Cloud는 2026년 4월 15일 종료되었지만, Docker나 pip를 통한 셀프 호스팅은 완전히 지원되며 이제 Khoj를 사용하는 유일한 방법입니다.',
+        answer: '사용하기 전에 확인하세요. GitHub의 최신 커밋은 2026년 8월 2일자로, 2026년 12월 11일 확인 시점보다 3개월 이상 전이어서 Khoj는 유지보수가 중단되었을 수 있습니다. 유료 호스팅 버전인 Khoj Cloud는 2026년 4월 15일 종료되었으며, 이제 Docker나 pip를 통한 셀프 호스팅이 Khoj를 사용하는 유일한 방법입니다.',
         bullets: [
           'Khoj Cloud([app.khoj.dev](https://app.khoj.dev)) 종료: 2026년 4월 15일',
           'GitHub 저장소: 스타 36,000개 이상, 아카이브되지 않음, 커밋 계속 진행 중',
@@ -2191,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: 'Khoj는 아직 유지보수되고 있나요?', a: '네. GitHub의 오픈소스 Khoj 프로젝트는 활발히 개발되고 있으며, 2026년 4월 15일 유료 호스팅 버전인 Khoj Cloud 종료 이후에도 커밋이 계속되었습니다. 호스팅 제품만 종료되었을 뿐 셀프 호스팅 소프트웨어는 종료되지 않았습니다.' },
+          { q: 'Khoj는 아직 유지보수되고 있나요?', a: '사용하기 전에 확인하세요. GitHub의 최신 커밋은 2026년 8월 2일자로, 2026년 12월 11일 확인 시점보다 3개월 이상 전이어서 Khoj는 유지보수가 중단되었을 수 있습니다. 유료 호스팅 버전인 Khoj Cloud는 2026년 4월 15일 종료되었으며, 이제 Docker나 pip를 통한 셀프 호스팅이 Khoj를 사용하는 유일한 방법입니다.' },
           { q: 'Khoj Cloud는 어떻게 되었나요?', a: 'app.khoj.dev의 호스팅 버전인 Khoj Cloud는 2026년 4월 15일 종료되었습니다. 팀은 근간 프로젝트가 "여전히 완전한 오픈소스로 남아 있다"고 밝히며 사용자들에게 docs.khoj.dev를 통한 셀프 호스팅을 안내했습니다.' },
           { q: 'Khoj는 어떤 라이선스로 배포되나요?', a: 'AGPL 3.0(GNU Affero General Public License 버전 3)이라는 카피레프트 라이선스입니다. 비공개 셀프 호스팅은 아무것도 공개할 의무를 발생시키지 않지만, Khoj의 수정 버전을 다른 사람에게 네트워크 서비스로 제공하는 경우 AGPL 13조에 따라 수정한 소스 코드를 공개해야 합니다.' },
           { q: 'AGPL 3.0은 GPL과 같은 것인가요?', a: '아닙니다. 표준 GPL은 소프트웨어 자체를 배포할 때만 소스 코드 공개를 요구합니다. AGPL은 네트워크 사용 조항을 추가하는데, 수정 버전을 다른 사람이 네트워크로 상호작용하는 서비스로 운영하는 것도 공개 의무를 발동시킵니다 — 이른바 SaaS 허점을 막는 조항입니다.' },
@@ -2201,6 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Khoj를 셀프 호스팅하기 위한 최소 하드웨어 요구 사항은 무엇인가요?', a: '문서화된 최소 사양은 RAM 8GB와 여유 디스크 공간 5GB입니다. GPU는 선택 사항이며, 프로젝트는 더 큰 로컬 모델을 편안하게 실행하려면 VRAM 16GB를 제안합니다.' },
           { q: 'Khoj는 Notion AI와 어떻게 다른가요?', a: 'Notion AI는 Notion에 내장된 독점적이고 클라우드 전용인 기능입니다. Khoj는 별도의 셀프 호스팅 오픈소스 애플리케이션으로, Notion(및 Obsidian, 일반 파일)과 동기화할 수 있으며 질문에 답하는 LLM을 로컬이든 클라우드든 직접 선택할 수 있게 해줍니다.' },
           { q: 'Khoj는 무료인가요?', a: '셀프 호스팅 오픈소스 버전은 무료이며, 사용에 라이선스 비용이 들지 않습니다. 자신의 호스팅은 스스로 책임져야 하며, 로컬 모델 대신 유료 클라우드 LLM 제공업체를 연결하는 경우 그에 따른 API 비용도 본인 부담입니다.' },
+          { q: "Khoj의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2026년 3월 26일에 공개된 [2.0.0-beta.28](https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28)입니다. 저장소의 가장 최근 커밋 날짜는 2026년 8월 2일입니다. 2026년 12월 11일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
         ],
       },
       sources: {

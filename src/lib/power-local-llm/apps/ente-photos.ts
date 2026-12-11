@@ -64,6 +64,6 @@ export const app: ToolRecord = {
   compare: { ocr: true }, // Detect Text: on-device OCR on iOS and Android (help page "Detect Text (OCR)")
   verdict: 'Best for people who want an encrypted cloud photo library with optional face and natural-language search done on their own devices; limited by the need to back photos up to Ente first, a mobile-or-desktop-only AI layer, store prices and encryption claims PromptQuorum could not check, and no hands-on testing.',
   lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-21', // GitHub release photos-v1.3.66 published 2026-10-21T14:53Z; App Store v1.3.66 released 2026-10-21; read 2026-10-24
-  lastUpstreamUpdateSource: 'https://github.com/ente-io/ente/releases/tag/photos-v1.3.66',
+  lastUpstreamUpdate: '2026-11-30', // GitHub release photos-v1.3.71 published 2026-11-30; App Store v1.3.71 released 2026-12-01; read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/ente-io/ente/releases/tag/photos-v1.3.71',
 }

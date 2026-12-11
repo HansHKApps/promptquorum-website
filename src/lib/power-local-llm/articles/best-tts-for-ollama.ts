@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -21,11 +21,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup',
     seoTitle: 'Best TTS for Ollama 2026: Add Voice Output',
     intro:
-      'Ollama runs large language models locally and returns text — it has no built-in text-to-speech or audio output, and a request to add native TTS support ([GitHub issue #11021](https://github.com/ollama/ollama/issues/11021)) remains unresolved as of this writing, closed as a duplicate of an older, still-open feature request. To hear an Ollama model speak, you pipe its text output to a separate local TTS engine: Ollama\'s [REST API](https://github.com/ollama/ollama/blob/main/docs/api.md) returns a JSON response, your code extracts the `response` text, and that string is passed to a TTS engine\'s CLI or Python API to synthesize audio. This guide ranks the realistic local TTS engines for that pairing — [Piper](/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/power-local-llm/xtts-v2-review), [Coqui TTS](/power-local-llm/coqui-tts-review), [Bark](/power-local-llm/bark-tts-review), and [Chatterbox](https://github.com/resemble-ai/chatterbox) — on the criteria that actually matter when a TTS engine has to share a machine with an LLM that is already running: resource use, latency, how easy the engine is to pipe into, and license.',
+      "Ollama added built-in text-to-speech on 24 October 2026 with the [Phonon speech models](https://ollama.com/blog/speech-models), which so far run only on macOS with Apple Silicon; Ollama says Windows and Linux support is coming. To hear an Ollama model speak, you pipe its text output to a separate local TTS engine: Ollama's [REST API](https://github.com/ollama/ollama/blob/main/docs/api.md) returns a JSON response, your code extracts the `response` text, and that string is passed to a TTS engine's CLI or Python API to synthesize audio. This guide ranks the realistic local TTS engines for that pairing — [Piper](/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/power-local-llm/xtts-v2-review), [Coqui TTS](/power-local-llm/coqui-tts-review), [Bark](/power-local-llm/bark-tts-review), and [Chatterbox](https://github.com/resemble-ai/chatterbox) — on the criteria that actually matter when a TTS engine has to share a machine with an LLM that is already running: resource use, latency, how easy the engine is to pipe into, and license.",
     metaDescription:
-      'Ollama has no built-in text-to-speech. Compare Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox on resource use, latency, and license to pick the right local TTS engine to pipe your Ollama output through.',
+      "Ollama has built-in text-to-speech with Phonon on Apple Silicon Macs. Compare it with Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox for other setups.",
     twitterDescription:
-      'Ollama generates text only — it has no built-in TTS. Here is how to pipe its output to a local voice engine, and a ranked comparison of Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox for the job.',
+      "Ollama now speaks through Phonon on Apple Silicon Macs. For Windows, Linux, voice cloning, or other needs, here is a ranked comparison of local TTS engines.",
     audience:
       'Developers building a local voice assistant, audiobook narrator, or accessibility read-aloud tool on top of an existing Ollama installation, who need to choose a TTS engine that will not compete with the LLM for resources.',
     readTime: '13 min read',
@@ -44,14 +44,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollama has no built-in text-to-speech — it only generates text, so you pipe that text to a separate local TTS engine to add voice output.** For most Ollama setups, [Piper](/power-local-llm/piper-tts-review) is the easiest pairing: it is CPU-only, runs in real time (even on a Raspberry Pi), and adds almost no resource load on top of the LLM already running. Choose [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) if you want noticeably higher speech quality from a still-small, Apache-2.0-licensed 82-million-parameter model. Choose [XTTS v2](/power-local-llm/xtts-v2-review) or [Chatterbox](https://github.com/resemble-ai/chatterbox) only if you specifically need voice cloning and can spare a GPU alongside your LLM.',
+      "**Ollama has built-in text-to-speech through its Phonon models, so far only on Apple Silicon Macs; on Windows and Linux you still pipe Ollama's text to a separate local TTS engine.** For most Ollama setups, [Piper](/power-local-llm/piper-tts-review) is the easiest pairing: it is CPU-only, runs in real time (even on a Raspberry Pi), and adds almost no resource load on top of the LLM already running. Choose [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) if you want noticeably higher speech quality from a still-small, Apache-2.0-licensed 82-million-parameter model. Choose [XTTS v2](/power-local-llm/xtts-v2-review) or [Chatterbox](https://github.com/resemble-ai/chatterbox) only if you specifically need voice cloning and can spare a GPU alongside your LLM.",
     quickAnswerTop: {
       en: {
         question: 'What is the best TTS engine to pair with Ollama?',
         answer:
           'Piper is the best default TTS engine to pair with Ollama for most local voice setups: it is CPU-only, GPL-3.0-or-later licensed, runs in real time on modest hardware including a Raspberry Pi, and pipes into a text pipeline with a single CLI call — so it does not compete with Ollama for GPU memory. Use Kokoro instead if you want higher perceived audio quality from a still-lightweight, 82-million-parameter, Apache-2.0-licensed model that also runs without a GPU. Use XTTS v2 or Chatterbox only if your project specifically needs voice cloning from a short reference clip — both need a GPU alongside the LLM for real-time use, and XTTS v2\'s license (the Coqui Public Model License) is non-commercial, while Chatterbox is MIT-licensed and commercial-use-eligible. Use Bark only for expressive, non-speech audio (laughter, sighs, ambient sound) rather than as your primary voice, since its public repository has had no commits since April 5, 2024.',
         bullets: [
-          'Ollama has no native TTS; a feature request for one (GitHub issue #11021) is unresolved as of this writing.',
+          "Ollama has built-in TTS (Phonon) on Apple Silicon Macs since 24 October 2026; Windows and Linux support is announced but not yet released.",
           'Piper: GPL-3.0-or-later, CPU-only, real-time on a Raspberry Pi — the lowest-resource-cost pairing.',
           'Kokoro: Apache-2.0, 82 million parameters, CPU-capable, higher perceived quality than Piper per its own release benchmarks.',
           'XTTS v2: non-commercial CPML license, voice cloning from 6 seconds of audio, GPU recommended.',
@@ -81,15 +81,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollama has no built-in text-to-speech, so adding voice output means piping its text response to a separate local TTS engine — Piper for the lowest resource cost, Kokoro for higher quality at a similar footprint, XTTS v2 or Chatterbox for voice cloning, and Bark only for expressive non-speech audio.',
+            text: "On an Apple Silicon Mac, Ollama can speak text itself with its Phonon model. Elsewhere, or if you need another voice engine, pipe Ollama's text response to a separate local TTS engine: Piper for the lowest resource cost, Kokoro for higher quality at a similar footprint, XTTS v2 or Chatterbox for voice cloning, and Bark only for expressive non-speech audio.",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama is the part that thinks and writes the reply; a TTS engine is a separate program that turns that written reply into spoken audio. You connect the two yourself with a few lines of code — there is no single button that does both.',
+            text: "Ollama writes the reply, and a speech model turns it into audio. On an Apple Silicon Mac, Ollama's own Phonon model can do the second step. On Windows or Linux, you connect a separate speech program with a few lines of code.",
           },
         ],
         items: [
-          'Ollama generates text only; a request for native TTS support (GitHub issue #11021) is unresolved as of this writing.',
+          "Built-in TTS in Ollama (Phonon) currently requires an Apple Silicon Mac and Ollama 0.40.11 or later.",
           'Piper is the lowest-resource pairing: CPU-only, real-time even on a Raspberry Pi, GPL-3.0-or-later license.',
           'Kokoro (82M parameters, Apache-2.0) trades a small amount of speed for noticeably better perceived speech quality.',
           'XTTS v2 and Chatterbox both clone a voice from a short reference clip, but XTTS v2\'s license is non-commercial while Chatterbox is MIT.',
@@ -107,14 +107,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama-tts-gap',
         title: 'Does Ollama Have Built-In Text-to-Speech?',
         content: [
-          '**No — Ollama has no built-in text-to-speech or audio-output capability.** [Ollama](https://ollama.com) is a local runtime for large language models: it loads a model, exposes it over a local [REST API](https://github.com/ollama/ollama/blob/main/docs/api.md) and CLI, and returns text. It does not synthesize speech, and it does not ship a TTS model.',
-          'A GitHub issue requesting native TTS support, [#11021](https://github.com/ollama/ollama/issues/11021), proposed loading audio-generation models directly and adding an OpenAI-compatible `POST /v1/audio/speech` endpoint. It was closed as a duplicate of an earlier, still-open request (issue #5424) — as of this writing, Ollama has not shipped native TTS, and there is no committed timeline for it.',
-          'This is why every local voice setup built on Ollama — a voice assistant, an audiobook narrator for LLM output, or an accessibility read-aloud tool — chains Ollama to a **separate** TTS engine rather than relying on any single "Ollama TTS mode." Community glue projects already exist for this: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), with 378 GitHub stars at the time of writing, chains Whisper for transcription, Ollama for the reply, and `pyttsx3` — a wrapper around your operating system\'s own built-in voices, not a neural TTS model — for output. That project demonstrates the pattern; it is not itself a recommendation for pyttsx3\'s audio quality, which trails every neural engine compared in this guide.',
+          "**Yes, on Apple Silicon Macs: Ollama can turn text into speech with Phonon, a family of small speech models from Gradium.** According to [Ollama's announcement](https://ollama.com/blog/speech-models) of 24 October 2026, you need Ollama 0.40.11 or later; run `ollama pull phonon`, then `ollama run phonon \"Hello from Ollama.\"`. Windows and Linux support is described as coming soon.",
+          "Apps that use OpenAI's speech format can call Phonon at `/v1/audio/speech`. By default, the `phonon` model speaks English and is released under Apache 2.0. The 40M models for French, German, Spanish, Portuguese, and a five-language multilingual version are released under CC BY-NC 4.0, which limits them to noncommercial use.",
+          "A **separate** TTS engine is still the way to go on Windows and Linux, for languages Phonon does not cover, or when you want a specific engine's voices or voice cloning. Community glue projects already exist for this: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), with 378 GitHub stars at the time of writing, chains Whisper for transcription, Ollama for the reply, and `pyttsx3` — a wrapper around your operating system's own built-in voices, not a neural TTS model — for output. That project demonstrates the pattern; it is not itself a recommendation for pyttsx3's audio quality, which trails every neural engine compared in this guide.",
         ],
         faqs: [
           {
             q: 'Is there an official Ollama text-to-speech feature?',
-            a: 'No. Ollama generates text only. A community feature request to add native TTS support (GitHub issue #11021) is unresolved as of this writing, closed as a duplicate of an earlier, still-open request. Voice output requires piping Ollama\'s text response to a separate TTS engine.',
+            a: "Yes. Ollama added speech generation with its Phonon models on 24 October 2026. It currently runs on Apple Silicon Macs with Ollama 0.40.11 or later; versions for Windows and Linux are announced but not yet out.",
           },
         ],
       },
@@ -122,7 +122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-it-works',
         title: 'How to Pipe Ollama Output to a Local TTS Engine',
         content: [
-          '**Every Ollama-plus-TTS pipeline follows the same four steps: ask Ollama for text, extract that text from the JSON response, pass it to a TTS engine, and play or save the resulting audio.** There is no official integration between Ollama and any TTS engine — this is glue code you write yourself, typically under 20 lines.',
+          "**A pipeline with an external TTS engine follows four steps: ask Ollama for text, extract that text from the JSON response, pass it to the TTS engine, and play or save the resulting audio.** For the engines in this guide, you write this glue code yourself, typically under 20 lines. If you use the built-in Phonon model, you do not need it.",
         ],
         numberedItems: [
           { title: 'Start Ollama and pull a model', whyItMatters: 'Ollama must already be running (`ollama serve`, or the desktop app) with at least one model pulled (`ollama pull llama3.1`) before it can answer requests over its REST API.' },
@@ -157,7 +157,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: 'Swap the synthesis step for any engine in this guide — the Ollama half of the pipeline (steps 1–2) never changes. Piper\'s CLI accepts text over stdin; Kokoro, XTTS v2, Chatterbox, Bark, and the Coqui TTS toolkit all expose a Python API instead. See each engine\'s own review, linked in the comparison below, for its exact install and API commands.',
         items: [
-          '**Ollama\'s API does not know or care what happens to its text output.** There is no callback, webhook, or plugin system connecting Ollama to any TTS engine — your code is the only thing joining them.',
+          "**With an external engine, your code is what joins Ollama's text output to the speech synthesis.** The built-in Phonon models are the exception, since Ollama runs them itself.",
           '**Streaming mode (`"stream": true`) lowers perceived latency** by returning tokens as they generate, letting you start synthesizing audio for the first sentence before the model finishes the full reply — useful for interactive voice assistants, more complex to implement than the non-streaming example above.',
         ],
       },
@@ -257,7 +257,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'Does Ollama have built-in text-to-speech?',
-            a: 'No. Ollama generates text only and has no native audio output. A GitHub feature request for native TTS support (issue #11021) is unresolved as of this writing. Voice output requires piping Ollama\'s text response to a separate local TTS engine.',
+            a: "Yes, on Apple Silicon Macs. Since 24 October 2026, Ollama can generate speech with its Phonon models (Ollama 0.40.11 or later). On Windows and Linux, you currently pipe Ollama's text to a separate local TTS engine.",
           },
           {
             q: 'What is the best TTS engine to pair with Ollama?',
@@ -281,7 +281,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'Is there an official integration between Ollama and any TTS engine?',
-            a: 'No. There is no official plugin, callback, or built-in bridge connecting Ollama to any TTS engine. Every pairing described in this guide is glue code you write yourself — typically under 20 lines calling Ollama\'s REST API and then a TTS engine\'s own CLI or Python API.',
+            a: "Not for the engines compared here: you connect them yourself, typically with under 20 lines of code that call Ollama's REST API and then the engine's CLI or Python API. Ollama's own built-in option is the separate Phonon model family.",
           },
           {
             q: 'What is the difference between Kokoro and Piper for an Ollama pipeline?',
@@ -297,13 +297,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Ollama\'s lack of native text-to-speech is not a gap you work around with a plugin — it is a design choice that keeps Ollama scoped to language-model inference, and every voice pipeline built on it chains in a separate engine. For most readers, that engine should be [Piper](/power-local-llm/piper-tts-review): it costs almost nothing in resources alongside an already-running LLM, it pipes into a shell script or Python subprocess in one line, and it runs in real time on hardware as modest as a Raspberry Pi. If Piper\'s audio quality is not enough, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) is the next step up at a similar resource footprint. Reach for [XTTS v2](/power-local-llm/xtts-v2-review) or [Chatterbox](https://github.com/resemble-ai/chatterbox) only when voice cloning is a genuine requirement, budget a GPU for it, and — for XTTS v2 specifically — confirm the non-commercial CPML license fits your use case before you build on it. If unsure where to start, install Piper first: it is the fastest way to hear an Ollama model speak, and switching to a heavier engine later is a smaller change than starting with one.',
+          "Ollama's built-in Phonon models are the shortest route to a spoken reply on an Apple Silicon Mac; everywhere else, you chain in a separate engine. For most readers, that engine should be [Piper](/power-local-llm/piper-tts-review): it costs almost nothing in resources alongside an already-running LLM, it pipes into a shell script or Python subprocess in one line, and it runs in real time on hardware as modest as a Raspberry Pi. If Piper's audio quality is not enough, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) is the next step up at a similar resource footprint. Reach for [XTTS v2](/power-local-llm/xtts-v2-review) or [Chatterbox](https://github.com/resemble-ai/chatterbox) only when voice cloning is a genuine requirement, budget a GPU for it, and — for XTTS v2 specifically — confirm the non-commercial CPML license fits your use case before you build on it. If unsure where to start, install Piper first: it is the fastest way to hear an Ollama model speak, and switching to a heavier engine later is a smaller change than starting with one.",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Ollama GitHub Issue #11021](https://github.com/ollama/ollama/issues/11021) — the feature request for native TTS support, closed as a duplicate of an earlier, still-open issue.',
+          "[Ollama blog: Speech models in Ollama](https://ollama.com/blog/speech-models): the announcement of built-in text-to-speech, 24 October 2026.",
           '[Ollama REST API documentation](https://github.com/ollama/ollama/blob/main/docs/api.md) — the `/api/generate` endpoint used in this guide\'s pipeline examples.',
           '[maudoin/ollama-voice on GitHub](https://github.com/maudoin/ollama-voice) — a community project chaining Whisper, Ollama, and pyttsx3; 378 stars at the time of writing.',
           '[Kokoro-82M model card on Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — parameter count, license, and architecture.',
@@ -331,11 +331,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup',
       description:
-        'Ollama has no built-in text-to-speech. Compare Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox on resource use, latency, and license to pick the right local TTS engine to pipe your Ollama output through.',
+        "Ollama has built-in text-to-speech with Phonon on Apple Silicon Macs. Compare it with Piper, Kokoro, XTTS v2, Coqui TTS, Bark, and Chatterbox for other setups.",
       url: 'https://www.promptquorum.com/power-local-llm/best-tts-for-ollama',
       inLanguage: 'en',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -363,7 +363,7 @@ sf.write("response.wav", samples, sample_rate)`,
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -371,11 +371,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Beste TTS für Ollama (2026): Sprachausgabe für ein lokales LLM-Setup',
     seoTitle: 'Beste TTS für Ollama 2026: Sprachausgabe',
     intro:
-      'Ollama führt große Sprachmodelle lokal aus und liefert Text — es hat keine eingebaute Text-zu-Sprache- oder Audioausgabe, und eine Anfrage zur Ergänzung nativer TTS-Unterstützung ([GitHub-Issue #11021](https://github.com/ollama/ollama/issues/11021)) ist zum Zeitpunkt der Erstellung dieses Artikels ungelöst und wurde als Duplikat einer älteren, weiterhin offenen Anfrage geschlossen. Um ein Ollama-Modell sprechen zu lassen, leiten Sie dessen Textausgabe an eine separate lokale TTS-Engine weiter: Die [REST-API](https://github.com/ollama/ollama/blob/main/docs/api.md) von Ollama liefert eine JSON-Antwort, Ihr Code extrahiert den Text aus dem Feld `response`, und diese Zeichenkette wird an die CLI oder Python-API einer TTS-Engine übergeben, um Audio zu synthetisieren. Dieser Leitfaden bewertet die realistischen lokalen TTS-Engines für diese Kombination — [Piper](/de/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/de/power-local-llm/xtts-v2-review), [Coqui TTS](/de/power-local-llm/coqui-tts-review), [Bark](/de/power-local-llm/bark-tts-review) und [Chatterbox](https://github.com/resemble-ai/chatterbox) — nach den Kriterien, die tatsächlich zählen, wenn eine TTS-Engine sich einen Rechner mit einem bereits laufenden LLM teilen muss: Ressourcenverbrauch, Latenz, wie einfach sich die Engine anbinden lässt, und Lizenz.',
+      "Ollama hat am 24. Oktober 2026 eine eingebaute Sprachausgabe mit den [Phonon-Sprachmodellen](https://ollama.com/blog/speech-models) eingeführt, die bisher nur unter macOS mit Apple Silicon läuft; Unterstützung für Windows und Linux ist laut Ollama geplant. Um ein Ollama-Modell sprechen zu lassen, leiten Sie dessen Textausgabe an eine separate lokale TTS-Engine weiter: Die [REST-API](https://github.com/ollama/ollama/blob/main/docs/api.md) von Ollama liefert eine JSON-Antwort, Ihr Code extrahiert den Text aus dem Feld `response`, und diese Zeichenkette wird an die CLI oder Python-API einer TTS-Engine übergeben, um Audio zu synthetisieren. Dieser Leitfaden bewertet die realistischen lokalen TTS-Engines für diese Kombination — [Piper](/de/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/de/power-local-llm/xtts-v2-review), [Coqui TTS](/de/power-local-llm/coqui-tts-review), [Bark](/de/power-local-llm/bark-tts-review) und [Chatterbox](https://github.com/resemble-ai/chatterbox) — nach den Kriterien, die tatsächlich zählen, wenn eine TTS-Engine sich einen Rechner mit einem bereits laufenden LLM teilen muss: Ressourcenverbrauch, Latenz, wie einfach sich die Engine anbinden lässt, und Lizenz.",
     metaDescription:
-      'Ollama hat keine eingebaute Text-zu-Sprache-Funktion. Vergleich von Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox nach Ressourcenverbrauch, Latenz und Lizenz, um die richtige lokale TTS-Engine für Ihre Ollama-Ausgabe zu finden.',
+      "Ollama hat mit Phonon eine eingebaute Sprachausgabe für Macs mit Apple Silicon. Vergleich mit Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox.",
     twitterDescription:
-      'Ollama erzeugt nur Text — keine eingebaute TTS-Funktion. So leiten Sie die Ausgabe an eine lokale Sprach-Engine weiter, plus ein bewerteter Vergleich von Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox für diese Aufgabe.',
+      "Ollama spricht jetzt mit Phonon auf Macs mit Apple Silicon. Für Windows, Linux oder Voice Cloning: lokale TTS-Engines im Vergleich.",
     audience:
       'Entwickler, die einen lokalen Sprachassistenten, einen Hörbuch-Vorleser für LLM-Ausgaben oder ein Barrierefreiheits-Vorlesewerkzeug auf einer bestehenden Ollama-Installation aufbauen und eine TTS-Engine benötigen, die nicht mit dem LLM um Ressourcen konkurriert.',
     readTime: '13 Min. Lesezeit',
@@ -394,14 +394,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollama hat keine eingebaute Text-zu-Sprache-Funktion — es erzeugt nur Text, den Sie an eine separate lokale TTS-Engine weiterleiten, um Sprachausgabe zu ergänzen.** Für die meisten Ollama-Setups ist [Piper](/de/power-local-llm/piper-tts-review) die einfachste Kombination: reines CPU, läuft in Echtzeit (sogar auf einem Raspberry Pi) und belastet die Ressourcen kaum zusätzlich zum bereits laufenden LLM. Wählen Sie [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), wenn Sie eine merklich höhere Sprachqualität aus einem weiterhin kleinen, Apache-2.0-lizenzierten 82-Millionen-Parameter-Modell wünschen. Wählen Sie [XTTS v2](/de/power-local-llm/xtts-v2-review) oder [Chatterbox](https://github.com/resemble-ai/chatterbox) nur, wenn Sie speziell Voice-Cloning benötigen und eine GPU neben Ihrem LLM entbehren können.',
+      "**Ollama hat mit den Phonon-Modellen eine eingebaute Sprachausgabe, bisher nur auf Macs mit Apple Silicon; unter Windows und Linux leiten Sie den Text weiterhin an eine separate lokale TTS-Engine weiter.** Für die meisten Ollama-Setups ist [Piper](/de/power-local-llm/piper-tts-review) die einfachste Kombination: reines CPU, läuft in Echtzeit (sogar auf einem Raspberry Pi) und belastet die Ressourcen kaum zusätzlich zum bereits laufenden LLM. Wählen Sie [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), wenn Sie eine merklich höhere Sprachqualität aus einem weiterhin kleinen, Apache-2.0-lizenzierten 82-Millionen-Parameter-Modell wünschen. Wählen Sie [XTTS v2](/de/power-local-llm/xtts-v2-review) oder [Chatterbox](https://github.com/resemble-ai/chatterbox) nur, wenn Sie speziell Voice-Cloning benötigen und eine GPU neben Ihrem LLM entbehren können.",
     quickAnswerTop: {
       de: {
         question: 'Was ist die beste TTS-Engine für Ollama?',
         answer:
           'Piper ist für die meisten lokalen Sprach-Setups die beste Standard-TTS-Engine für Ollama: reines CPU, GPL-3.0-or-later-lizenziert, läuft in Echtzeit auf bescheidener Hardware einschließlich eines Raspberry Pi, und lässt sich mit einem einzigen CLI-Aufruf in eine Textpipeline einbinden — konkurriert also nicht mit Ollama um GPU-Speicher. Nutzen Sie stattdessen Kokoro, wenn Sie eine höhere wahrgenommene Audioqualität aus einem weiterhin leichten, 82-Millionen-Parameter-, Apache-2.0-lizenzierten Modell wollen, das ebenfalls ohne GPU läuft. Nutzen Sie XTTS v2 oder Chatterbox nur, wenn Ihr Projekt speziell Voice-Cloning aus einem kurzen Referenzclip benötigt — beide brauchen eine GPU neben dem LLM für Echtzeitnutzung, und die Lizenz von XTTS v2 (die Coqui Public Model License) ist nicht-kommerziell, während Chatterbox MIT-lizenziert und kommerziell nutzbar ist. Nutzen Sie Bark nur für ausdrucksstarkes, nicht-sprachliches Audio (Lachen, Seufzer, Umgebungsgeräusche) statt als primäre Stimme, da sein öffentliches Repository seit dem 5. April 2024 keine Commits mehr erhalten hat.',
         bullets: [
-          'Ollama hat kein natives TTS; eine Funktionsanfrage dafür (GitHub-Issue #11021) ist zum Zeitpunkt der Erstellung ungelöst.',
+          "Ollama bietet seit dem 24. Oktober 2026 eingebautes TTS (Phonon) auf Macs mit Apple Silicon; Windows und Linux sind angekündigt, aber noch nicht verfügbar.",
           'Piper: GPL-3.0-or-later, reines CPU, Echtzeit auf einem Raspberry Pi — die ressourcenschonendste Kombination.',
           'Kokoro: Apache-2.0, 82 Millionen Parameter, CPU-fähig, laut eigenen Release-Benchmarks höhere wahrgenommene Qualität als Piper.',
           'XTTS v2: nicht-kommerzielle CPML-Lizenz, Voice-Cloning aus 6 Sekunden Audio, GPU empfohlen.',
@@ -431,15 +431,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollama hat keine eingebaute Text-zu-Sprache-Funktion. Sprachausgabe bedeutet, die Textantwort an eine separate lokale TTS-Engine weiterzuleiten — Piper für die geringsten Ressourcenkosten, Kokoro für höhere Qualität bei ähnlichem Fußabdruck, XTTS v2 oder Chatterbox für Voice-Cloning und Bark nur für ausdrucksstarkes, nicht-sprachliches Audio.',
+            text: "Auf einem Mac mit Apple Silicon kann Ollama Text mit seinem Phonon-Modell selbst vorlesen. Sonst, oder wenn Sie eine andere Stimme brauchen, leiten Sie die Textantwort an eine separate lokale TTS-Engine weiter: Piper für den geringsten Ressourcenbedarf, Kokoro für höhere Qualität bei ähnlichem Bedarf, XTTS v2 oder Chatterbox für Voice Cloning und Bark nur für ausdrucksstarke nichtsprachliche Töne.",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama ist der Teil, der denkt und die Antwort schreibt; eine TTS-Engine ist ein separates Programm, das diese geschriebene Antwort in gesprochenes Audio verwandelt. Sie verbinden beide selbst mit ein paar Zeilen Code — es gibt keinen einzelnen Knopf, der beides erledigt.',
+            text: "Ollama schreibt die Antwort, ein Sprachmodell macht daraus Audio. Auf einem Mac mit Apple Silicon übernimmt Ollamas eigenes Phonon-Modell den zweiten Schritt. Unter Windows oder Linux verbinden Sie ein separates Sprachprogramm mit ein paar Zeilen Code.",
           },
         ],
         items: [
-          'Ollama erzeugt nur Text; eine Anfrage für natives TTS (GitHub-Issue #11021) ist zum Zeitpunkt der Erstellung ungelöst.',
+          "Das eingebaute TTS in Ollama (Phonon) erfordert derzeit einen Mac mit Apple Silicon und Ollama 0.40.11 oder neuer.",
           'Piper ist die ressourcenschonendste Kombination: reines CPU, echtzeitfähig sogar auf einem Raspberry Pi, GPL-3.0-or-later-Lizenz.',
           'Kokoro (82M Parameter, Apache-2.0) tauscht etwas Geschwindigkeit gegen merklich bessere wahrgenommene Sprachqualität.',
           'XTTS v2 und Chatterbox klonen beide eine Stimme aus einem kurzen Referenzclip, doch die Lizenz von XTTS v2 ist nicht-kommerziell, während Chatterbox MIT-lizenziert ist.',
@@ -457,14 +457,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'Hat Ollama eine eingebaute Text-zu-Sprache-Funktion?',
         content: [
-          '**Nein — Ollama hat keine eingebaute Text-zu-Sprache- oder Audioausgabefunktion.** [Ollama](https://ollama.com) ist eine lokale Laufzeitumgebung für große Sprachmodelle: Es lädt ein Modell, stellt es über eine lokale [REST-API](https://github.com/ollama/ollama/blob/main/docs/api.md) und CLI bereit und liefert Text. Es synthetisiert keine Sprache und liefert kein TTS-Modell mit.',
-          'Ein GitHub-Issue, das native TTS-Unterstützung anfragt, [#11021](https://github.com/ollama/ollama/issues/11021), schlug vor, Audio-Generierungsmodelle direkt zu laden und einen OpenAI-kompatiblen Endpunkt `POST /v1/audio/speech` zu ergänzen. Es wurde als Duplikat einer früheren, weiterhin offenen Anfrage (Issue #5424) geschlossen — zum Zeitpunkt der Erstellung dieses Artikels hat Ollama kein natives TTS ausgeliefert, und es gibt keinen zugesagten Zeitplan dafür.',
-          'Deshalb bindet jedes lokale Sprach-Setup auf Ollama-Basis — ein Sprachassistent, ein Hörbuch-Vorleser für LLM-Ausgaben oder ein Barrierefreiheits-Vorlesewerkzeug — Ollama an eine **separate** TTS-Engine an, statt sich auf einen „Ollama-TTS-Modus" zu verlassen. Community-Verbindungsprojekte existieren dafür bereits: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), mit 378 GitHub-Sternen zum Zeitpunkt der Erstellung, verbindet Whisper für die Transkription, Ollama für die Antwort und `pyttsx3` — einen Wrapper um die eingebauten Stimmen Ihres Betriebssystems, kein neuronales TTS-Modell — für die Ausgabe. Dieses Projekt zeigt das Muster; es ist keine Empfehlung für die Audioqualität von pyttsx3, die hinter jeder in diesem Leitfaden verglichenen neuronalen Engine zurückbleibt.',
+          "**Ja, auf Macs mit Apple Silicon: Ollama kann Text mit Phonon, einer Familie kleiner Sprachmodelle von Gradium, in Sprache umwandeln.** Laut [Ollamas Ankündigung](https://ollama.com/blog/speech-models) vom 24. Oktober 2026 brauchen Sie Ollama 0.40.11 oder neuer; führen Sie `ollama pull phonon` und dann `ollama run phonon \"Hello from Ollama.\"` aus. Windows- und Linux-Unterstützung soll bald folgen.",
+          "Phonon funktioniert auch mit dem OpenAI-kompatiblen Endpunkt `/v1/audio/speech`. Das Standardmodell `phonon` spricht Englisch und steht unter Apache 2.0. Die 40M-Modelle für Französisch, Deutsch, Spanisch, Portugiesisch und eine mehrsprachige Version mit allen fünf Sprachen stehen unter CC BY-NC 4.0 und sind damit nur nichtkommerziell nutzbar. Das gilt also auch für die deutsche Stimme.",
+          "Eine **separate** TTS-Engine bleibt der Weg unter Windows und Linux, für Sprachen, die Phonon nicht abdeckt, oder wenn Sie die Stimmen oder das Voice Cloning einer bestimmten Engine möchten. Community-Verbindungsprojekte existieren dafür bereits: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), mit 378 GitHub-Sternen zum Zeitpunkt der Erstellung, verbindet Whisper für die Transkription, Ollama für die Antwort und `pyttsx3` — einen Wrapper um die eingebauten Stimmen Ihres Betriebssystems, kein neuronales TTS-Modell — für die Ausgabe. Dieses Projekt zeigt das Muster; es ist keine Empfehlung für die Audioqualität von pyttsx3, die hinter jeder in diesem Leitfaden verglichenen neuronalen Engine zurückbleibt.",
         ],
         faqs: [
           {
             q: 'Gibt es eine offizielle Text-zu-Sprache-Funktion für Ollama?',
-            a: 'Nein. Ollama erzeugt nur Text. Eine Community-Funktionsanfrage zur Ergänzung nativer TTS-Unterstützung (GitHub-Issue #11021) ist zum Zeitpunkt der Erstellung ungelöst und wurde als Duplikat einer früheren, weiterhin offenen Anfrage geschlossen. Sprachausgabe erfordert das Weiterleiten der Textantwort von Ollama an eine separate TTS-Engine.',
+            a: "Ja. Ollama hat am 24. Oktober 2026 die Spracherzeugung mit den Phonon-Modellen eingeführt. Sie läuft derzeit auf Macs mit Apple Silicon ab Ollama 0.40.11; Windows und Linux sollen laut Ollama bald folgen.",
           },
         ],
       },
@@ -472,7 +472,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'Ollama-Ausgabe an eine lokale TTS-Engine weiterleiten',
         content: [
-          '**Jede Ollama-plus-TTS-Pipeline folgt denselben vier Schritten: Ollama um Text bitten, diesen Text aus der JSON-Antwort extrahieren, ihn an eine TTS-Engine übergeben und das resultierende Audio abspielen oder speichern.** Es gibt keine offizielle Integration zwischen Ollama und einer TTS-Engine — das ist Verbindungscode, den Sie selbst schreiben, typischerweise unter 20 Zeilen.',
+          "**Eine Pipeline mit externer TTS-Engine besteht aus vier Schritten: Text bei Ollama anfragen, ihn aus der JSON-Antwort auslesen, an die TTS-Engine übergeben und das Audio abspielen oder speichern.** Für die Engines in diesem Ratgeber schreiben Sie diesen Verbindungscode selbst, meist unter 20 Zeilen. Mit dem eingebauten Phonon-Modell brauchen Sie ihn nicht.",
         ],
         numberedItems: [
           { title: 'Ollama starten und ein Modell laden', whyItMatters: 'Ollama muss bereits laufen (`ollama serve` oder die Desktop-App) mit mindestens einem geladenen Modell (`ollama pull llama3.1`), bevor es Anfragen über seine REST-API beantworten kann.' },
@@ -507,7 +507,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: 'Tauschen Sie den Synthese-Schritt gegen jede Engine in diesem Leitfaden aus — die Ollama-Hälfte der Pipeline (Schritte 1–2) ändert sich nie. Die CLI von Piper akzeptiert Text über stdin; Kokoro, XTTS v2, Chatterbox, Bark und das Coqui-TTS-Toolkit stellen stattdessen alle eine Python-API bereit. Die genauen Installations- und API-Befehle finden Sie in der jeweiligen, im Vergleich unten verlinkten Engine-Rezension.',
         items: [
-          '**Die API von Ollama kennt und kümmert sich nicht darum, was mit ihrer Textausgabe geschieht.** Es gibt keinen Callback, Webhook oder Plugin-System, das Ollama mit einer TTS-Engine verbindet — Ihr Code ist das Einzige, das beide verbindet.',
+          "**Bei einer externen Engine verbindet Ihr Code die Textausgabe von Ollama mit der Sprachsynthese.** Die Ausnahme sind die eingebauten Phonon-Modelle, die Ollama selbst ausführt.",
           '**Streaming-Modus (`"stream": true`) senkt die wahrgenommene Latenz**, indem Token bei der Generierung zurückgegeben werden, sodass Sie mit der Synthese des ersten Satzes beginnen können, bevor das Modell die vollständige Antwort abgeschlossen hat — nützlich für interaktive Sprachassistenten, komplexer umzusetzen als das nicht-streamende Beispiel oben.',
         ],
       },
@@ -607,7 +607,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'Hat Ollama eine eingebaute Text-zu-Sprache-Funktion?',
-            a: 'Nein. Ollama erzeugt nur Text und hat keine native Audioausgabe. Eine GitHub-Funktionsanfrage für natives TTS (Issue #11021) ist zum Zeitpunkt der Erstellung ungelöst. Sprachausgabe erfordert das Weiterleiten der Textantwort von Ollama an eine separate lokale TTS-Engine.',
+            a: "Ja, auf Macs mit Apple Silicon. Seit dem 24. Oktober 2026 kann Ollama mit den Phonon-Modellen Sprache erzeugen (ab Ollama 0.40.11). Unter Windows und Linux leiten Sie den Text derzeit an eine separate lokale TTS-Engine weiter.",
           },
           {
             q: 'Was ist die beste TTS-Engine für Ollama?',
@@ -631,7 +631,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'Gibt es eine offizielle Integration zwischen Ollama und einer TTS-Engine?',
-            a: 'Nein. Es gibt kein offizielles Plugin, keinen Callback und keine eingebaute Brücke, die Ollama mit einer TTS-Engine verbindet. Jede in diesem Leitfaden beschriebene Kombination ist Verbindungscode, den Sie selbst schreiben — typischerweise unter 20 Zeilen, die die REST-API von Ollama und anschließend die eigene CLI oder Python-API einer TTS-Engine aufrufen.',
+            a: "Nicht für die hier verglichenen Engines: Sie verbinden sie selbst, meist mit weniger als 20 Zeilen Code, die die REST-API von Ollama und dann die CLI oder Python-API der Engine aufrufen. Ollamas eigene eingebaute Option ist die Modellfamilie Phonon.",
           },
           {
             q: 'Was ist der Unterschied zwischen Kokoro und Piper für eine Ollama-Pipeline?',
@@ -647,13 +647,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Das Fehlen nativer Text-zu-Sprache-Funktion bei Ollama ist keine Lücke, die man mit einem Plugin umgeht — es ist eine Designentscheidung, die Ollama auf Sprachmodell-Inferenz beschränkt, und jede darauf aufgebaute Sprachpipeline bindet eine separate Engine an. Für die meisten Leser sollte diese Engine [Piper](/de/power-local-llm/piper-tts-review) sein: Es kostet fast keine Ressourcen neben einem bereits laufenden LLM, lässt sich mit einer Zeile in ein Shell-Skript oder einen Python-Subprocess einbinden und läuft in Echtzeit auf Hardware so bescheiden wie einem Raspberry Pi. Reicht die Audioqualität von Piper nicht aus, ist [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) die nächste Stufe bei ähnlichem Ressourcenbedarf. Greifen Sie nur dann zu [XTTS v2](/de/power-local-llm/xtts-v2-review) oder [Chatterbox](https://github.com/resemble-ai/chatterbox), wenn Voice-Cloning eine echte Anforderung ist, planen Sie dafür eine GPU ein, und bestätigen Sie — speziell bei XTTS v2 — dass die nicht-kommerzielle CPML-Lizenz zu Ihrem Anwendungsfall passt, bevor Sie darauf aufbauen. Im Zweifel installieren Sie zuerst Piper: Es ist der schnellste Weg, ein Ollama-Modell sprechen zu hören, und der spätere Wechsel zu einer schwereren Engine ist eine kleinere Änderung, als gleich damit zu beginnen.',
+          "Auf einem Mac mit Apple Silicon sind Ollamas eingebaute Phonon-Modelle der kürzeste Weg zur gesprochenen Antwort; überall sonst binden Sie eine separate Engine ein. Für die meisten Leser sollte diese Engine [Piper](/de/power-local-llm/piper-tts-review) sein: Es kostet fast keine Ressourcen neben einem bereits laufenden LLM, lässt sich mit einer Zeile in ein Shell-Skript oder einen Python-Subprocess einbinden und läuft in Echtzeit auf Hardware so bescheiden wie einem Raspberry Pi. Reicht die Audioqualität von Piper nicht aus, ist [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) die nächste Stufe bei ähnlichem Ressourcenbedarf. Greifen Sie nur dann zu [XTTS v2](/de/power-local-llm/xtts-v2-review) oder [Chatterbox](https://github.com/resemble-ai/chatterbox), wenn Voice-Cloning eine echte Anforderung ist, planen Sie dafür eine GPU ein, und bestätigen Sie — speziell bei XTTS v2 — dass die nicht-kommerzielle CPML-Lizenz zu Ihrem Anwendungsfall passt, bevor Sie darauf aufbauen. Im Zweifel installieren Sie zuerst Piper: Es ist der schnellste Weg, ein Ollama-Modell sprechen zu hören, und der spätere Wechsel zu einer schwereren Engine ist eine kleinere Änderung, als gleich damit zu beginnen.",
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Ollama GitHub-Issue #11021](https://github.com/ollama/ollama/issues/11021) — die Funktionsanfrage für natives TTS, als Duplikat einer früheren, weiterhin offenen Anfrage geschlossen.',
+          "[Ollama-Blog: Speech models in Ollama](https://ollama.com/blog/speech-models): Ankündigung der eingebauten Sprachausgabe vom 24. Oktober 2026.",
           '[Ollama-REST-API-Dokumentation](https://github.com/ollama/ollama/blob/main/docs/api.md) — der in den Pipeline-Beispielen dieses Leitfadens verwendete Endpunkt `/api/generate`.',
           '[maudoin/ollama-voice auf GitHub](https://github.com/maudoin/ollama-voice) — ein Community-Projekt, das Whisper, Ollama und pyttsx3 verbindet; 378 Sterne zum Zeitpunkt der Erstellung.',
           '[Kokoro-82M-Modellkarte auf Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — Parameteranzahl, Lizenz und Architektur.',
@@ -681,11 +681,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Beste TTS für Ollama (2026): Sprachausgabe für ein lokales LLM-Setup',
       description:
-        'Ollama hat keine eingebaute Text-zu-Sprache-Funktion. Vergleich von Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox nach Ressourcenverbrauch, Latenz und Lizenz, um die richtige lokale TTS-Engine für Ihre Ollama-Ausgabe zu finden.',
+        "Ollama hat mit Phonon eine eingebaute Sprachausgabe für Macs mit Apple Silicon. Vergleich mit Piper, Kokoro, XTTS v2, Coqui TTS, Bark und Chatterbox.",
       url: 'https://www.promptquorum.com/de/power-local-llm/best-tts-for-ollama',
       inLanguage: 'de',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -713,7 +713,7 @@ sf.write("response.wav", samples, sample_rate)`,
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -721,11 +721,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Meilleur TTS pour Ollama (2026) : ajouter une sortie vocale à un LLM local',
     seoTitle: 'Meilleur TTS pour Ollama 2026 : sortie vocale',
     intro:
-      'Ollama exécute des modèles de langage en local et renvoie du texte — il n\'a pas de synthèse vocale ni de sortie audio intégrée, et une demande d\'ajout d\'un support TTS natif ([issue GitHub #11021](https://github.com/ollama/ollama/issues/11021)) reste non résolue à l\'heure où ces lignes sont écrites, fermée comme doublon d\'une demande plus ancienne toujours ouverte. Pour faire parler un modèle Ollama, vous transmettez sa sortie texte à un moteur TTS local distinct : l\'[API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) d\'Ollama renvoie une réponse JSON, votre code en extrait le texte du champ `response`, et cette chaîne est transmise à la CLI ou à l\'API Python d\'un moteur TTS pour synthétiser l\'audio. Ce guide classe les moteurs TTS locaux réalistes pour cette association — [Piper](/fr/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/fr/power-local-llm/xtts-v2-review), [Coqui TTS](/fr/power-local-llm/coqui-tts-review), [Bark](/fr/power-local-llm/bark-tts-review) et [Chatterbox](https://github.com/resemble-ai/chatterbox) — selon les critères qui comptent vraiment lorsqu\'un moteur TTS doit partager une machine avec un LLM déjà en cours d\'exécution : consommation de ressources, latence, facilité d\'intégration et licence.',
+      "Ollama a ajouté le 24 octobre 2026 une synthèse vocale intégrée avec les [modèles Phonon](https://ollama.com/blog/speech-models), qui ne fonctionnent pour l'instant que sous macOS avec Apple Silicon ; Ollama annonce la prise en charge prochaine de Windows et Linux. Pour faire parler un modèle Ollama, vous transmettez sa sortie texte à un moteur TTS local distinct : l'[API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) d'Ollama renvoie une réponse JSON, votre code en extrait le texte du champ `response`, et cette chaîne est transmise à la CLI ou à l'API Python d'un moteur TTS pour synthétiser l'audio. Ce guide classe les moteurs TTS locaux réalistes pour cette association — [Piper](/fr/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/fr/power-local-llm/xtts-v2-review), [Coqui TTS](/fr/power-local-llm/coqui-tts-review), [Bark](/fr/power-local-llm/bark-tts-review) et [Chatterbox](https://github.com/resemble-ai/chatterbox) — selon les critères qui comptent vraiment lorsqu'un moteur TTS doit partager une machine avec un LLM déjà en cours d'exécution : consommation de ressources, latence, facilité d'intégration et licence.",
     metaDescription:
-      'Ollama n\'a pas de synthèse vocale intégrée. Comparez Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox selon la consommation de ressources, la latence et la licence pour choisir le bon moteur TTS local avec Ollama.',
+      "Ollama intègre la synthèse vocale avec Phonon sur Mac Apple Silicon. Comparez avec Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox.",
     twitterDescription:
-      'Ollama ne génère que du texte — pas de TTS intégré. Voici comment transmettre sa sortie à un moteur vocal local, avec un comparatif de Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox pour cette tâche.',
+      "Ollama parle désormais avec Phonon sur Mac Apple Silicon. Pour Windows, Linux ou le clonage vocal : les moteurs TTS locaux comparés.",
     audience:
       'Développeurs qui construisent un assistant vocal local, un narrateur de livre audio pour la sortie d\'un LLM ou un outil de lecture à voix haute pour l\'accessibilité, sur une installation Ollama existante, et qui doivent choisir un moteur TTS qui ne concurrence pas le LLM pour les ressources.',
     readTime: '11 min de lecture',
@@ -744,14 +744,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollama n\'a pas de synthèse vocale intégrée — il ne génère que du texte, qu\'il faut transmettre à un moteur TTS local distinct pour obtenir une sortie vocale.** Pour la plupart des configurations Ollama, [Piper](/fr/power-local-llm/piper-tts-review) est l\'association la plus simple : uniquement CPU, fonctionne en temps réel (même sur un Raspberry Pi), et ajoute une charge de ressources quasi nulle en plus du LLM déjà en cours d\'exécution. Choisissez [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) si vous voulez une qualité vocale nettement supérieure avec un modèle encore compact de 82 millions de paramètres, sous licence Apache-2.0. Réservez [XTTS v2](/fr/power-local-llm/xtts-v2-review) ou [Chatterbox](https://github.com/resemble-ai/chatterbox) aux cas où vous avez réellement besoin de clonage vocal et pouvez consacrer un GPU en plus de votre LLM.',
+      "**Ollama dispose d'une synthèse vocale intégrée avec ses modèles Phonon, pour l'instant uniquement sur Mac Apple Silicon ; sous Windows et Linux, il faut toujours envoyer le texte d'Ollama vers un moteur TTS local distinct.** Pour la plupart des configurations Ollama, [Piper](/fr/power-local-llm/piper-tts-review) est l'association la plus simple : uniquement CPU, fonctionne en temps réel (même sur un Raspberry Pi), et ajoute une charge de ressources quasi nulle en plus du LLM déjà en cours d'exécution. Choisissez [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) si vous voulez une qualité vocale nettement supérieure avec un modèle encore compact de 82 millions de paramètres, sous licence Apache-2.0. Réservez [XTTS v2](/fr/power-local-llm/xtts-v2-review) ou [Chatterbox](https://github.com/resemble-ai/chatterbox) aux cas où vous avez réellement besoin de clonage vocal et pouvez consacrer un GPU en plus de votre LLM.",
     quickAnswerTop: {
       fr: {
         question: 'Quel est le meilleur moteur TTS à associer à Ollama ?',
         answer:
           'Piper est le meilleur moteur TTS par défaut pour la plupart des configurations vocales locales avec Ollama : uniquement CPU, sous licence GPL-3.0-or-later, fonctionne en temps réel sur du matériel modeste, y compris un Raspberry Pi, et s\'intègre à un pipeline texte avec un simple appel CLI — il ne concurrence donc pas Ollama pour la mémoire GPU. Utilisez plutôt Kokoro si vous voulez une qualité audio perçue plus élevée avec un modèle encore léger, de 82 millions de paramètres, sous licence Apache-2.0, qui fonctionne aussi sans GPU. N\'utilisez XTTS v2 ou Chatterbox que si votre projet a spécifiquement besoin de clonage vocal à partir d\'un court extrait de référence — les deux nécessitent un GPU en plus du LLM pour un usage en temps réel, et la licence de XTTS v2 (la Coqui Public Model License) est non commerciale, tandis que Chatterbox est sous licence MIT et éligible à un usage commercial. N\'utilisez Bark que pour de l\'audio expressif non vocal (rires, soupirs, sons d\'ambiance) plutôt que comme voix principale, car son dépôt public n\'a reçu aucun commit depuis le 5 avril 2024.',
         bullets: [
-          'Ollama n\'a pas de TTS natif ; une demande de fonctionnalité en ce sens (issue GitHub #11021) reste non résolue à l\'heure où ces lignes sont écrites.',
+          "Ollama intègre un TTS (Phonon) sur Mac Apple Silicon depuis le 24 octobre 2026 ; Windows et Linux sont annoncés mais pas encore disponibles.",
           'Piper : GPL-3.0-or-later, uniquement CPU, temps réel sur un Raspberry Pi — l\'association la moins coûteuse en ressources.',
           'Kokoro : Apache-2.0, 82 millions de paramètres, compatible CPU, qualité perçue supérieure à Piper selon ses propres benchmarks de sortie.',
           'XTTS v2 : licence CPML non commerciale, clonage vocal à partir de 6 secondes d\'audio, GPU recommandé.',
@@ -781,15 +781,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollama n\'a pas de synthèse vocale intégrée : ajouter une sortie vocale signifie transmettre sa réponse texte à un moteur TTS local distinct — Piper pour le coût en ressources le plus bas, Kokoro pour une qualité supérieure à empreinte similaire, XTTS v2 ou Chatterbox pour le clonage vocal, et Bark uniquement pour de l\'audio expressif non vocal.',
+            text: "Sur un Mac Apple Silicon, Ollama peut lire un texte lui-même avec son modèle Phonon. Ailleurs, ou si vous avez besoin d'un autre moteur, envoyez la réponse texte vers un moteur TTS local distinct : Piper pour la consommation la plus faible, Kokoro pour une meilleure qualité à empreinte similaire, XTTS v2 ou Chatterbox pour le clonage vocal, et Bark uniquement pour les sons expressifs non verbaux.",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama est la partie qui réfléchit et rédige la réponse ; un moteur TTS est un programme distinct qui transforme cette réponse écrite en audio parlé. Vous connectez les deux vous-même avec quelques lignes de code — il n\'existe pas de bouton unique qui fait les deux.',
+            text: "Ollama rédige la réponse, un modèle vocal la transforme en audio. Sur un Mac Apple Silicon, le modèle Phonon d'Ollama peut assurer la seconde étape. Sous Windows ou Linux, vous reliez un programme vocal distinct avec quelques lignes de code.",
           },
         ],
         items: [
-          'Ollama génère uniquement du texte ; une demande de TTS natif (issue GitHub #11021) reste non résolue à l\'heure où ces lignes sont écrites.',
+          "Le TTS intégré à Ollama (Phonon) nécessite actuellement un Mac Apple Silicon et Ollama 0.40.11 ou une version ultérieure.",
           'Piper est l\'association la moins coûteuse en ressources : uniquement CPU, temps réel même sur un Raspberry Pi, licence GPL-3.0-or-later.',
           'Kokoro (82M de paramètres, Apache-2.0) échange un peu de vitesse contre une qualité vocale perçue nettement meilleure.',
           'XTTS v2 et Chatterbox clonent tous deux une voix à partir d\'un court extrait de référence, mais la licence de XTTS v2 est non commerciale alors que Chatterbox est sous licence MIT.',
@@ -807,14 +807,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'Ollama dispose-t-il d\'une synthèse vocale intégrée ?',
         content: [
-          '**Non — Ollama n\'a pas de synthèse vocale ni de sortie audio intégrée.** [Ollama](https://ollama.com) est un environnement d\'exécution local pour grands modèles de langage : il charge un modèle, l\'expose via une [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) locale et une CLI, et renvoie du texte. Il ne synthétise pas la parole et ne fournit aucun modèle TTS.',
-          'Une issue GitHub demandant un support TTS natif, [#11021](https://github.com/ollama/ollama/issues/11021), proposait de charger directement des modèles de génération audio et d\'ajouter un point de terminaison compatible OpenAI `POST /v1/audio/speech`. Elle a été fermée comme doublon d\'une demande antérieure toujours ouverte (issue #5424) — à l\'heure où ces lignes sont écrites, Ollama n\'a pas livré de TTS natif, et aucun calendrier n\'est engagé.',
-          'C\'est pourquoi toute configuration vocale locale bâtie sur Ollama — assistant vocal, narrateur de livre audio pour la sortie d\'un LLM, ou outil de lecture à voix haute pour l\'accessibilité — associe Ollama à un moteur TTS **distinct** plutôt que de s\'appuyer sur un quelconque « mode TTS Ollama ». Des projets communautaires de liaison existent déjà : [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), avec 378 étoiles GitHub au moment de la rédaction, enchaîne Whisper pour la transcription, Ollama pour la réponse, et `pyttsx3` — un enrobage des voix intégrées de votre système d\'exploitation, pas un modèle TTS neuronal — pour la sortie. Ce projet illustre le schéma ; il ne constitue pas une recommandation pour la qualité audio de pyttsx3, qui reste en retrait sur chaque moteur neuronal comparé dans ce guide.',
+          "**Oui, sur les Mac Apple Silicon : Ollama peut transformer du texte en parole avec Phonon, une famille de petits modèles vocaux de Gradium.** Selon [l'annonce d'Ollama](https://ollama.com/blog/speech-models) du 24 octobre 2026, il faut Ollama 0.40.11 ou plus récent ; lancez `ollama pull phonon`, puis `ollama run phonon \"Hello from Ollama.\"`. La prise en charge de Windows et Linux est annoncée pour bientôt.",
+          "Phonon fonctionne aussi avec le point de terminaison `/v1/audio/speech` compatible OpenAI. Le modèle par défaut `phonon` parle anglais et est publié sous Apache 2.0. Les modèles 40M pour le français, l'allemand, l'espagnol, le portugais et la version multilingue sont publiés sous CC BY-NC 4.0, ce qui les limite à un usage non commercial.",
+          "Un moteur TTS **distinct** reste la solution sous Windows et Linux, pour les langues que Phonon ne couvre pas, ou si vous voulez les voix ou le clonage vocal d'un moteur précis. Des projets communautaires de liaison existent déjà : [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), avec 378 étoiles GitHub au moment de la rédaction, enchaîne Whisper pour la transcription, Ollama pour la réponse, et `pyttsx3` — un enrobage des voix intégrées de votre système d'exploitation, pas un modèle TTS neuronal — pour la sortie. Ce projet illustre le schéma ; il ne constitue pas une recommandation pour la qualité audio de pyttsx3, qui reste en retrait sur chaque moteur neuronal comparé dans ce guide.",
         ],
         faqs: [
           {
             q: 'Existe-t-il une fonctionnalité de synthèse vocale officielle pour Ollama ?',
-            a: 'Non. Ollama ne génère que du texte. Une demande de fonctionnalité communautaire visant à ajouter un support TTS natif (issue GitHub #11021) reste non résolue à l\'heure où ces lignes sont écrites, fermée comme doublon d\'une demande antérieure toujours ouverte. La sortie vocale nécessite de transmettre la réponse texte d\'Ollama à un moteur TTS distinct.',
+            a: "Oui. Ollama a ajouté la génération de parole avec ses modèles Phonon le 24 octobre 2026. Elle fonctionne actuellement sur Mac Apple Silicon avec Ollama 0.40.11 ou plus récent ; Windows et Linux sont annoncés pour bientôt.",
           },
         ],
       },
@@ -822,7 +822,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'Transmettre la sortie d\'Ollama à un moteur TTS local',
         content: [
-          '**Chaque pipeline Ollama-plus-TTS suit les quatre mêmes étapes : demander du texte à Ollama, extraire ce texte de la réponse JSON, le transmettre à un moteur TTS, puis lire ou enregistrer l\'audio obtenu.** Il n\'existe aucune intégration officielle entre Ollama et un moteur TTS — c\'est du code de liaison que vous écrivez vous-même, généralement moins de 20 lignes.',
+          "**Un pipeline avec un moteur TTS externe suit quatre étapes : demander un texte à Ollama, l'extraire de la réponse JSON, le transmettre au moteur TTS, puis lire ou enregistrer l'audio.** Pour les moteurs de ce guide, vous écrivez vous-même ce code de liaison, en général moins de 20 lignes. Avec le modèle Phonon intégré, il est inutile.",
         ],
         numberedItems: [
           { title: 'Démarrer Ollama et charger un modèle', whyItMatters: 'Ollama doit déjà être en cours d\'exécution (`ollama serve`, ou l\'application de bureau) avec au moins un modèle chargé (`ollama pull llama3.1`) avant de pouvoir répondre aux requêtes via son API REST.' },
@@ -857,7 +857,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: 'Remplacez l\'étape de synthèse par n\'importe quel moteur de ce guide — la moitié Ollama du pipeline (étapes 1-2) ne change jamais. La CLI de Piper accepte le texte via stdin ; Kokoro, XTTS v2, Chatterbox, Bark et le toolkit Coqui TTS exposent tous une API Python à la place. Consultez la revue de chaque moteur, liée dans le comparatif ci-dessous, pour ses commandes exactes d\'installation et d\'API.',
         items: [
-          '**L\'API d\'Ollama ne sait pas, et ne se soucie pas, de ce qu\'il advient de sa sortie texte.** Il n\'existe ni callback, ni webhook, ni système de plugin reliant Ollama à un moteur TTS — votre code est la seule chose qui les relie.',
+          "**Avec un moteur externe, c'est votre code qui relie la sortie texte d'Ollama à la synthèse vocale.** Les modèles Phonon intégrés font exception, puisqu'Ollama les exécute lui-même.",
           '**Le mode streaming (`"stream": true`) réduit la latence perçue** en renvoyant les tokens au fur et à mesure de leur génération, ce qui permet de commencer à synthétiser l\'audio de la première phrase avant que le modèle n\'ait terminé sa réponse complète — utile pour les assistants vocaux interactifs, plus complexe à mettre en œuvre que l\'exemple sans streaming ci-dessus.',
         ],
       },
@@ -957,7 +957,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'Ollama dispose-t-il d\'une synthèse vocale intégrée ?',
-            a: 'Non. Ollama ne génère que du texte et n\'a pas de sortie audio native. Une demande de fonctionnalité GitHub pour un TTS natif (issue #11021) reste non résolue à l\'heure où ces lignes sont écrites. La sortie vocale nécessite de transmettre la réponse texte d\'Ollama à un moteur TTS local distinct.',
+            a: "Oui, sur les Mac Apple Silicon. Depuis le 24 octobre 2026, Ollama peut générer de la parole avec ses modèles Phonon (Ollama 0.40.11 ou plus récent). Sous Windows et Linux, il faut pour l'instant envoyer le texte vers un moteur TTS local distinct.",
           },
           {
             q: 'Quel est le meilleur moteur TTS à associer à Ollama ?',
@@ -981,7 +981,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'Existe-t-il une intégration officielle entre Ollama et un moteur TTS ?',
-            a: 'Non. Il n\'existe aucun plugin officiel, callback ou pont intégré reliant Ollama à un moteur TTS. Chaque association décrite dans ce guide est du code de liaison que vous écrivez vous-même — généralement moins de 20 lignes appelant l\'API REST d\'Ollama puis la CLI ou l\'API Python propre au moteur TTS.',
+            a: "Pas pour les moteurs comparés ici : vous les reliez vous-même, en général avec moins de 20 lignes de code qui appellent l'API REST d'Ollama puis la CLI ou l'API Python du moteur. L'option intégrée d'Ollama est la famille de modèles Phonon.",
           },
           {
             q: 'Quelle est la différence entre Kokoro et Piper pour un pipeline Ollama ?',
@@ -997,13 +997,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: 'Verdict',
         content:
-          'L\'absence de synthèse vocale native chez Ollama n\'est pas une lacune à contourner avec un plugin — c\'est un choix de conception qui recentre Ollama sur l\'inférence de modèle de langage, et chaque pipeline vocal bâti dessus y associe un moteur distinct. Pour la plupart des lecteurs, ce moteur devrait être [Piper](/fr/power-local-llm/piper-tts-review) : il coûte presque rien en ressources aux côtés d\'un LLM déjà en cours d\'exécution, s\'intègre en une ligne dans un script shell ou un subprocess Python, et fonctionne en temps réel sur du matériel aussi modeste qu\'un Raspberry Pi. Si la qualité audio de Piper ne suffit pas, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) constitue l\'étape suivante à empreinte de ressources similaire. Réservez [XTTS v2](/fr/power-local-llm/xtts-v2-review) ou [Chatterbox](https://github.com/resemble-ai/chatterbox) aux cas où le clonage vocal est un besoin réel, budgétez un GPU pour cela, et — pour XTTS v2 en particulier — confirmez que la licence CPML non commerciale correspond à votre usage avant de construire dessus. En cas de doute, installez d\'abord Piper : c\'est le moyen le plus rapide d\'entendre un modèle Ollama parler, et passer plus tard à un moteur plus lourd est un changement plus simple que de commencer par lui.',
+          "Sur un Mac Apple Silicon, les modèles Phonon intégrés à Ollama sont le chemin le plus court vers une réponse parlée ; partout ailleurs, vous ajoutez un moteur distinct. Pour la plupart des lecteurs, ce moteur devrait être [Piper](/fr/power-local-llm/piper-tts-review) : il coûte presque rien en ressources aux côtés d'un LLM déjà en cours d'exécution, s'intègre en une ligne dans un script shell ou un subprocess Python, et fonctionne en temps réel sur du matériel aussi modeste qu'un Raspberry Pi. Si la qualité audio de Piper ne suffit pas, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) constitue l'étape suivante à empreinte de ressources similaire. Réservez [XTTS v2](/fr/power-local-llm/xtts-v2-review) ou [Chatterbox](https://github.com/resemble-ai/chatterbox) aux cas où le clonage vocal est un besoin réel, budgétez un GPU pour cela, et — pour XTTS v2 en particulier — confirmez que la licence CPML non commerciale correspond à votre usage avant de construire dessus. En cas de doute, installez d'abord Piper : c'est le moyen le plus rapide d'entendre un modèle Ollama parler, et passer plus tard à un moteur plus lourd est un changement plus simple que de commencer par lui.",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Issue GitHub #11021 d\'Ollama](https://github.com/ollama/ollama/issues/11021) — la demande de fonctionnalité pour un support TTS natif, fermée comme doublon d\'une issue antérieure toujours ouverte.',
+          "[Blog Ollama : Speech models in Ollama](https://ollama.com/blog/speech-models) : annonce de la synthèse vocale intégrée, 24 octobre 2026.",
           '[Documentation de l\'API REST d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md) — le point de terminaison `/api/generate` utilisé dans les exemples de pipeline de ce guide.',
           '[maudoin/ollama-voice sur GitHub](https://github.com/maudoin/ollama-voice) — un projet communautaire enchaînant Whisper, Ollama et pyttsx3 ; 378 étoiles au moment de la rédaction.',
           '[Fiche modèle Kokoro-82M sur Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — nombre de paramètres, licence et architecture.',
@@ -1031,11 +1031,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Meilleur TTS pour Ollama (2026) : ajouter une sortie vocale à un LLM local',
       description:
-        'Ollama n\'a pas de synthèse vocale intégrée. Comparez Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox selon la consommation de ressources, la latence et la licence pour choisir le bon moteur TTS local avec Ollama.',
+        "Ollama intègre la synthèse vocale avec Phonon sur Mac Apple Silicon. Comparez avec Piper, Kokoro, XTTS v2, Coqui TTS, Bark et Chatterbox.",
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-tts-for-ollama',
       inLanguage: 'fr',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1063,7 +1063,7 @@ sf.write("response.wav", samples, sample_rate)`,
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -1071,11 +1071,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Mejor TTS para Ollama (2026): añade salida de voz a tu LLM local',
     seoTitle: 'Mejor TTS para Ollama 2026: salida de voz',
     intro:
-      'Ollama ejecuta modelos de lenguaje en local y devuelve texto — no tiene síntesis de voz ni salida de audio integrada, y una solicitud para añadir soporte TTS nativo ([issue de GitHub #11021](https://github.com/ollama/ollama/issues/11021)) sigue sin resolverse a fecha de esta publicación, cerrada como duplicado de una solicitud anterior aún abierta. Para que un modelo de Ollama hable, conectas su salida de texto a un motor TTS local independiente: la [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) de Ollama devuelve una respuesta JSON, tu código extrae el texto del campo `response`, y esa cadena se pasa a la CLI o API de Python de un motor TTS para sintetizar audio. Esta guía clasifica los motores TTS locales realistas para esa combinación — [Piper](/es/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/es/power-local-llm/xtts-v2-review), [Coqui TTS](/es/power-local-llm/coqui-tts-review), [Bark](/es/power-local-llm/bark-tts-review) y [Chatterbox](https://github.com/resemble-ai/chatterbox) — según los criterios que realmente importan cuando un motor TTS tiene que compartir equipo con un LLM que ya está en ejecución: uso de recursos, latencia, facilidad de integración y licencia.',
+      "Ollama incorporó el 24 de octubre de 2026 la conversión de texto a voz con los [modelos Phonon](https://ollama.com/blog/speech-models), que por ahora solo funcionan en macOS con Apple Silicon; Ollama indica que Windows y Linux llegarán próximamente. Para que un modelo de Ollama hable, conectas su salida de texto a un motor TTS local independiente: la [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) de Ollama devuelve una respuesta JSON, tu código extrae el texto del campo `response`, y esa cadena se pasa a la CLI o API de Python de un motor TTS para sintetizar audio. Esta guía clasifica los motores TTS locales realistas para esa combinación — [Piper](/es/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/es/power-local-llm/xtts-v2-review), [Coqui TTS](/es/power-local-llm/coqui-tts-review), [Bark](/es/power-local-llm/bark-tts-review) y [Chatterbox](https://github.com/resemble-ai/chatterbox) — según los criterios que realmente importan cuando un motor TTS tiene que compartir equipo con un LLM que ya está en ejecución: uso de recursos, latencia, facilidad de integración y licencia.",
     metaDescription:
-      'Ollama no tiene síntesis de voz integrada. Compara Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox por uso de recursos, latencia y licencia para elegir el motor TTS local adecuado para conectar a Ollama.',
+      "Ollama tiene texto a voz integrado con Phonon en Mac con Apple Silicon. Compáralo con Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox.",
     twitterDescription:
-      'Ollama solo genera texto — no tiene TTS integrado. Así se conecta su salida a un motor de voz local, con una comparación de Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox para esta tarea.',
+      "Ollama ya habla con Phonon en Mac con Apple Silicon. Para Windows, Linux o clonación de voz: motores TTS locales comparados.",
     audience:
       'Desarrolladores que construyen un asistente de voz local, un narrador de audiolibros para la salida de un LLM o una herramienta de lectura en voz alta para accesibilidad sobre una instalación de Ollama existente, y que necesitan elegir un motor TTS que no compita con el LLM por recursos.',
     readTime: '11 min de lectura',
@@ -1094,14 +1094,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollama no tiene síntesis de voz integrada — solo genera texto, así que conectas ese texto a un motor TTS local independiente para añadir salida de voz.** Para la mayoría de configuraciones con Ollama, [Piper](/es/power-local-llm/piper-tts-review) es la combinación más sencilla: funciona solo con CPU, corre en tiempo real (incluso en una Raspberry Pi) y añade una carga de recursos casi nula sobre el LLM que ya está en marcha. Elige [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) si quieres una calidad de voz notablemente superior con un modelo aún pequeño de 82 millones de parámetros, con licencia Apache-2.0. Reserva [XTTS v2](/es/power-local-llm/xtts-v2-review) o [Chatterbox](https://github.com/resemble-ai/chatterbox) solo para cuando necesites específicamente clonación de voz y puedas dedicar una GPU además de tu LLM.',
+      "**Ollama tiene texto a voz integrado con sus modelos Phonon, por ahora solo en Mac con Apple Silicon; en Windows y Linux todavía hay que enviar el texto de Ollama a un motor TTS local aparte.** Para la mayoría de configuraciones con Ollama, [Piper](/es/power-local-llm/piper-tts-review) es la combinación más sencilla: funciona solo con CPU, corre en tiempo real (incluso en una Raspberry Pi) y añade una carga de recursos casi nula sobre el LLM que ya está en marcha. Elige [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) si quieres una calidad de voz notablemente superior con un modelo aún pequeño de 82 millones de parámetros, con licencia Apache-2.0. Reserva [XTTS v2](/es/power-local-llm/xtts-v2-review) o [Chatterbox](https://github.com/resemble-ai/chatterbox) solo para cuando necesites específicamente clonación de voz y puedas dedicar una GPU además de tu LLM.",
     quickAnswerTop: {
       es: {
         question: '¿Cuál es el mejor motor TTS para combinar con Ollama?',
         answer:
           'Piper es el mejor motor TTS por defecto para combinar con Ollama en la mayoría de configuraciones de voz local: funciona solo con CPU, tiene licencia GPL-3.0-or-later, corre en tiempo real en hardware modesto, incluida una Raspberry Pi, y se integra en un pipeline de texto con una sola llamada CLI — así que no compite con Ollama por memoria de GPU. Usa Kokoro en su lugar si quieres mayor calidad de audio percibida con un modelo todavía ligero, de 82 millones de parámetros, con licencia Apache-2.0, que también funciona sin GPU. Usa XTTS v2 o Chatterbox solo si tu proyecto necesita específicamente clonación de voz a partir de un clip de referencia corto — ambos necesitan una GPU además del LLM para uso en tiempo real, y la licencia de XTTS v2 (la Coqui Public Model License) es no comercial, mientras que Chatterbox tiene licencia MIT y permite uso comercial. Usa Bark solo para audio expresivo no vocal (risas, suspiros, sonido ambiente) en lugar de como voz principal, ya que su repositorio público no ha recibido commits desde el 5 de abril de 2024.',
         bullets: [
-          'Ollama no tiene TTS nativo; una solicitud de esta función (issue de GitHub #11021) sigue sin resolverse a fecha de esta publicación.',
+          "Ollama tiene TTS integrado (Phonon) en Mac con Apple Silicon desde el 24 de octubre de 2026; Windows y Linux están anunciados pero aún no disponibles.",
           'Piper: GPL-3.0-or-later, solo CPU, tiempo real en una Raspberry Pi — la combinación con menor coste de recursos.',
           'Kokoro: Apache-2.0, 82 millones de parámetros, compatible con CPU, calidad percibida superior a Piper según sus propios puntos de referencia de lanzamiento.',
           'XTTS v2: licencia CPML no comercial, clonación de voz a partir de 6 segundos de audio, GPU recomendada.',
@@ -1131,15 +1131,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollama no tiene síntesis de voz integrada, así que añadir salida de voz significa conectar su respuesta de texto a un motor TTS local independiente — Piper para el menor coste de recursos, Kokoro para mayor calidad con un tamaño similar, XTTS v2 o Chatterbox para clonación de voz, y Bark solo para audio expresivo no vocal.',
+            text: "En un Mac con Apple Silicon, Ollama puede leer texto por sí mismo con su modelo Phonon. En otros equipos, o si necesitas otro motor, envía la respuesta de texto a un motor TTS local aparte: Piper para el menor consumo de recursos, Kokoro para más calidad con un consumo similar, XTTS v2 o Chatterbox para clonar voces y Bark solo para sonidos expresivos que no son habla.",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama es la parte que piensa y escribe la respuesta; un motor TTS es un programa aparte que convierte esa respuesta escrita en audio hablado. Tú conectas ambos con unas pocas líneas de código — no existe un único botón que haga las dos cosas.',
+            text: "Ollama escribe la respuesta y un modelo de voz la convierte en audio. En un Mac con Apple Silicon, el modelo Phonon de Ollama puede hacer el segundo paso. En Windows o Linux, conectas un programa de voz aparte con unas pocas líneas de código.",
           },
         ],
         items: [
-          'Ollama genera solo texto; una solicitud de TTS nativo (issue de GitHub #11021) sigue sin resolverse a fecha de esta publicación.',
+          "El TTS integrado de Ollama (Phonon) requiere actualmente un Mac con Apple Silicon y Ollama 0.40.11 o posterior.",
           'Piper es la combinación con menor coste de recursos: solo CPU, tiempo real incluso en una Raspberry Pi, licencia GPL-3.0-or-later.',
           'Kokoro (82M de parámetros, Apache-2.0) cambia algo de velocidad por una calidad de voz percibida notablemente mejor.',
           'XTTS v2 y Chatterbox clonan ambos una voz a partir de un clip de referencia corto, pero la licencia de XTTS v2 es no comercial mientras que Chatterbox tiene licencia MIT.',
@@ -1157,14 +1157,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: '¿Tiene Ollama síntesis de voz integrada?',
         content: [
-          '**No — Ollama no tiene síntesis de voz ni salida de audio integrada.** [Ollama](https://ollama.com) es un entorno de ejecución local para grandes modelos de lenguaje: carga un modelo, lo expone mediante una [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) local y una CLI, y devuelve texto. No sintetiza voz ni incluye ningún modelo TTS.',
-          'Un issue de GitHub que solicitaba soporte TTS nativo, [#11021](https://github.com/ollama/ollama/issues/11021), proponía cargar modelos de generación de audio directamente y añadir un endpoint compatible con OpenAI, `POST /v1/audio/speech`. Se cerró como duplicado de una solicitud anterior aún abierta (issue #5424) — a fecha de esta publicación, Ollama no ha lanzado TTS nativo y no hay un calendario comprometido para ello.',
-          'Por eso, cualquier configuración de voz local construida sobre Ollama — un asistente de voz, un narrador de audiolibros para la salida de un LLM, o una herramienta de lectura en voz alta para accesibilidad — conecta Ollama a un motor TTS **independiente** en lugar de depender de ningún "modo TTS de Ollama". Ya existen proyectos comunitarios de conexión para esto: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), con 378 estrellas en GitHub a fecha de esta publicación, encadena Whisper para la transcripción, Ollama para la respuesta y `pyttsx3` — un envoltorio de las voces integradas de tu sistema operativo, no un modelo TTS neuronal — para la salida. Ese proyecto demuestra el patrón; no es en sí una recomendación de la calidad de audio de pyttsx3, que queda por detrás de todos los motores neuronales comparados en esta guía.',
+          "**Sí, en Mac con Apple Silicon: Ollama puede convertir texto en voz con Phonon, una familia de pequeños modelos de voz de Gradium.** Según el [anuncio de Ollama](https://ollama.com/blog/speech-models) del 24 de octubre de 2026, necesitas Ollama 0.40.11 o posterior; ejecuta `ollama pull phonon` y después `ollama run phonon \"Hello from Ollama.\"`. El soporte para Windows y Linux se anuncia para pronto.",
+          "Phonon también funciona con el endpoint `/v1/audio/speech` compatible con OpenAI. El modelo por defecto `phonon` habla inglés y se publica bajo Apache 2.0. Los modelos 40M para francés, alemán, español, portugués y la versión multilingüe se publican bajo CC BY-NC 4.0, que los limita a usos no comerciales.",
+          "Un motor TTS **aparte** sigue siendo la opción en Windows y Linux, para idiomas que Phonon no cubre o si quieres las voces o la clonación de un motor concreto. Ya existen proyectos comunitarios de conexión para esto: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), con 378 estrellas en GitHub a fecha de esta publicación, encadena Whisper para la transcripción, Ollama para la respuesta y `pyttsx3` — un envoltorio de las voces integradas de tu sistema operativo, no un modelo TTS neuronal — para la salida. Ese proyecto demuestra el patrón; no es en sí una recomendación de la calidad de audio de pyttsx3, que queda por detrás de todos los motores neuronales comparados en esta guía.",
         ],
         faqs: [
           {
             q: '¿Existe una función oficial de texto a voz para Ollama?',
-            a: 'No. Ollama solo genera texto. Una solicitud de función comunitaria para añadir soporte TTS nativo (issue de GitHub #11021) sigue sin resolverse a fecha de esta publicación, cerrada como duplicado de una solicitud anterior aún abierta. La salida de voz requiere conectar la respuesta de texto de Ollama a un motor TTS independiente.',
+            a: "Sí. Ollama añadió la generación de voz con sus modelos Phonon el 24 de octubre de 2026. Actualmente funciona en Mac con Apple Silicon con Ollama 0.40.11 o posterior; Windows y Linux se anuncian para pronto.",
           },
         ],
       },
@@ -1172,7 +1172,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'Cómo conectar la salida de Ollama a un motor TTS local',
         content: [
-          '**Todo pipeline de Ollama más TTS sigue los mismos cuatro pasos: pedir texto a Ollama, extraer ese texto de la respuesta JSON, pasarlo a un motor TTS, y reproducir o guardar el audio resultante.** No existe una integración oficial entre Ollama y ningún motor TTS — este es código de conexión que escribes tú mismo, normalmente menos de 20 líneas.',
+          "**Un pipeline con un motor TTS externo sigue cuatro pasos: pedir texto a Ollama, extraerlo de la respuesta JSON, pasarlo al motor TTS y reproducir o guardar el audio.** Para los motores de esta guía, escribes tú ese código de enlace, normalmente menos de 20 líneas. Con el modelo Phonon integrado no lo necesitas.",
         ],
         numberedItems: [
           { title: 'Inicia Ollama y descarga un modelo', whyItMatters: 'Ollama debe estar ya en ejecución (`ollama serve`, o la aplicación de escritorio) con al menos un modelo descargado (`ollama pull llama3.1`) antes de poder responder solicitudes a través de su API REST.' },
@@ -1207,7 +1207,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: 'Sustituye el paso de síntesis por cualquier motor de esta guía — la mitad de Ollama del pipeline (pasos 1-2) nunca cambia. La CLI de Piper acepta texto por stdin; Kokoro, XTTS v2, Chatterbox, Bark y el toolkit Coqui TTS exponen en su lugar una API de Python. Consulta la reseña de cada motor, enlazada en la comparación de abajo, para sus comandos exactos de instalación y API.',
         items: [
-          '**La API de Ollama no sabe ni le importa qué pasa con su salida de texto.** No existe ningún callback, webhook o sistema de plugins que conecte Ollama con un motor TTS — tu código es lo único que los une.',
+          "**Con un motor externo, tu código es lo que une la salida de texto de Ollama con la síntesis de voz.** Los modelos Phonon integrados son la excepción, porque Ollama los ejecuta directamente.",
           '**El modo streaming (`"stream": true`) reduce la latencia percibida** al devolver tokens a medida que se generan, permitiéndote empezar a sintetizar audio de la primera frase antes de que el modelo termine la respuesta completa — útil para asistentes de voz interactivos, más complejo de implementar que el ejemplo sin streaming de arriba.',
         ],
       },
@@ -1307,7 +1307,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: '¿Tiene Ollama síntesis de voz integrada?',
-            a: 'No. Ollama solo genera texto y no tiene salida de audio nativa. Una solicitud de función en GitHub para TTS nativo (issue #11021) sigue sin resolverse a fecha de esta publicación. La salida de voz requiere conectar la respuesta de texto de Ollama a un motor TTS local independiente.',
+            a: "Sí, en Mac con Apple Silicon. Desde el 24 de octubre de 2026, Ollama puede generar voz con sus modelos Phonon (Ollama 0.40.11 o posterior). En Windows y Linux, por ahora hay que enviar el texto a un motor TTS local aparte.",
           },
           {
             q: '¿Cuál es el mejor motor TTS para combinar con Ollama?',
@@ -1331,7 +1331,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: '¿Existe una integración oficial entre Ollama y algún motor TTS?',
-            a: 'No. No existe ningún plugin oficial, callback o puente integrado que conecte Ollama con un motor TTS. Cada combinación descrita en esta guía es código de conexión que escribes tú mismo — normalmente menos de 20 líneas que llaman a la API REST de Ollama y luego a la CLI o API de Python propia del motor TTS.',
+            a: "No para los motores comparados aquí: los conectas tú, normalmente con menos de 20 líneas de código que llaman a la API REST de Ollama y luego a la CLI o la API de Python del motor. La opción integrada de Ollama es la familia de modelos Phonon.",
           },
           {
             q: '¿Cuál es la diferencia entre Kokoro y Piper para un pipeline con Ollama?',
@@ -1347,13 +1347,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'La falta de síntesis de voz nativa en Ollama no es una carencia que se resuelva con un plugin — es una decisión de diseño que mantiene a Ollama centrado en la inferencia de modelos de lenguaje, y cada pipeline de voz construido sobre él conecta un motor independiente. Para la mayoría de lectores, ese motor debería ser [Piper](/es/power-local-llm/piper-tts-review): cuesta casi nada en recursos junto a un LLM ya en marcha, se conecta en una línea a un script de shell o un subprocess de Python, y corre en tiempo real en hardware tan modesto como una Raspberry Pi. Si la calidad de audio de Piper no es suficiente, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) es el siguiente paso con un uso de recursos similar. Recurre a [XTTS v2](/es/power-local-llm/xtts-v2-review) o [Chatterbox](https://github.com/resemble-ai/chatterbox) solo cuando la clonación de voz sea una necesidad real, presupuesta una GPU para ello, y — específicamente para XTTS v2 — confirma que la licencia CPML no comercial encaja con tu caso de uso antes de construir sobre él. Si tienes dudas, instala Piper primero: es la forma más rápida de oír hablar a un modelo de Ollama, y pasar después a un motor más pesado es un cambio menor que empezar directamente por él.',
+          "En un Mac con Apple Silicon, los modelos Phonon integrados en Ollama son el camino más corto hacia una respuesta hablada; en el resto de casos, añades un motor aparte. Para la mayoría de lectores, ese motor debería ser [Piper](/es/power-local-llm/piper-tts-review): cuesta casi nada en recursos junto a un LLM ya en marcha, se conecta en una línea a un script de shell o un subprocess de Python, y corre en tiempo real en hardware tan modesto como una Raspberry Pi. Si la calidad de audio de Piper no es suficiente, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) es el siguiente paso con un uso de recursos similar. Recurre a [XTTS v2](/es/power-local-llm/xtts-v2-review) o [Chatterbox](https://github.com/resemble-ai/chatterbox) solo cuando la clonación de voz sea una necesidad real, presupuesta una GPU para ello, y — específicamente para XTTS v2 — confirma que la licencia CPML no comercial encaja con tu caso de uso antes de construir sobre él. Si tienes dudas, instala Piper primero: es la forma más rápida de oír hablar a un modelo de Ollama, y pasar después a un motor más pesado es un cambio menor que empezar directamente por él.",
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Issue de GitHub #11021 de Ollama](https://github.com/ollama/ollama/issues/11021) — la solicitud de función para soporte TTS nativo, cerrada como duplicado de una issue anterior aún abierta.',
+          "[Blog de Ollama: Speech models in Ollama](https://ollama.com/blog/speech-models): anuncio del texto a voz integrado, 24 de octubre de 2026.",
           '[Documentación de la API REST de Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md) — el endpoint `/api/generate` usado en los ejemplos de pipeline de esta guía.',
           '[maudoin/ollama-voice en GitHub](https://github.com/maudoin/ollama-voice) — un proyecto comunitario que encadena Whisper, Ollama y pyttsx3; 378 estrellas a fecha de esta publicación.',
           '[Ficha del modelo Kokoro-82M en Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — número de parámetros, licencia y arquitectura.',
@@ -1381,11 +1381,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Mejor TTS para Ollama (2026): añade salida de voz a tu LLM local',
       description:
-        'Ollama no tiene síntesis de voz integrada. Compara Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox por uso de recursos, latencia y licencia para elegir el motor TTS local adecuado para conectar a Ollama.',
+        "Ollama tiene texto a voz integrado con Phonon en Mac con Apple Silicon. Compáralo con Piper, Kokoro, XTTS v2, Coqui TTS, Bark y Chatterbox.",
       url: 'https://www.promptquorum.com/es/power-local-llm/best-tts-for-ollama',
       inLanguage: 'es',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1413,7 +1413,7 @@ sf.write("response.wav", samples, sample_rate)`,
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -1421,11 +1421,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Ollamaに最適なTTSエンジン(2026年):ローカルLLMに音声出力を追加する方法',
     seoTitle: 'Ollama向け最適TTS 2026:音声出力を追加',
     intro:
-      'Ollamaはローカルで大規模言語モデルを実行してテキストを返しますが、テキスト読み上げ(TTS)や音声出力の機能は組み込まれていません。ネイティブTTS対応を求める要望([GitHub issue #11021](https://github.com/ollama/ollama/issues/11021))は本記事執筆時点で未解決のまま、より古い未解決の要望への重複としてクローズされています。Ollamaのモデルに発話させるには、テキスト出力を別のローカルTTSエンジンに渡す必要があります。Ollamaの[REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)はJSON形式で応答を返し、コード側で`response`フィールドからテキストを抽出し、その文字列をTTSエンジンのCLIまたはPython APIに渡して音声を合成します。本ガイドでは、この組み合わせに現実的に使えるローカルTTSエンジン—[Piper](/ja/power-local-llm/piper-tts-review)、[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)、[XTTS v2](/ja/power-local-llm/xtts-v2-review)、[Coqui TTS](/ja/power-local-llm/coqui-tts-review)、[Bark](/ja/power-local-llm/bark-tts-review)、[Chatterbox](https://github.com/resemble-ai/chatterbox)—を、すでに稼働しているLLMと同じマシンで共存させる際に本当に重要な基準(リソース消費量、レイテンシ、連携のしやすさ、ライセンス)でランキングします。',
+      "Ollamaは2026年10月24日に[Phononという音声モデル](https://ollama.com/blog/speech-models)によるテキスト読み上げ機能を追加しました。現時点ではApple Silicon搭載のmacOSでのみ動作し、WindowsとLinuxには近日対応予定とされています。Ollamaのモデルに発話させるには、テキスト出力を別のローカルTTSエンジンに渡す必要があります。Ollamaの[REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)はJSON形式で応答を返し、コード側で`response`フィールドからテキストを抽出し、その文字列をTTSエンジンのCLIまたはPython APIに渡して音声を合成します。本ガイドでは、この組み合わせに現実的に使えるローカルTTSエンジン—[Piper](/ja/power-local-llm/piper-tts-review)、[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)、[XTTS v2](/ja/power-local-llm/xtts-v2-review)、[Coqui TTS](/ja/power-local-llm/coqui-tts-review)、[Bark](/ja/power-local-llm/bark-tts-review)、[Chatterbox](https://github.com/resemble-ai/chatterbox)—を、すでに稼働しているLLMと同じマシンで共存させる際に本当に重要な基準(リソース消費量、レイテンシ、連携のしやすさ、ライセンス)でランキングします。",
     metaDescription:
-      'OllamaにはTTS機能が組み込まれていません。Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxをリソース消費量、レイテンシ、ライセンスで比較し、Ollamaの出力を渡すのに適したローカルTTSエンジンを選びます。',
+      "OllamaはApple Silicon搭載MacでPhononによる読み上げに対応。Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxと比較します。",
     twitterDescription:
-      'Ollamaはテキストしか生成しません—TTSは組み込まれていません。出力をローカル音声エンジンに渡す方法と、Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxの比較を紹介します。',
+      "OllamaがApple Silicon搭載MacでPhononによる読み上げに対応。Windows、Linux、音声クローン向けのローカルTTSエンジンも比較します。",
     audience:
       '既存のOllama環境の上にローカル音声アシスタント、LLM出力のオーディオブック読み上げ、またはアクセシビリティ向けの読み上げツールを構築する開発者で、LLMとリソースを奪い合わないTTSエンジンを選ぶ必要がある方。',
     readTime: '12分で読める',
@@ -1444,14 +1444,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollamaにはテキスト読み上げ機能が組み込まれていません—テキストを生成するだけなので、音声出力を追加するにはそのテキストを別のローカルTTSエンジンに渡す必要があります。** ほとんどのOllama環境では、[Piper](/ja/power-local-llm/piper-tts-review)が最も組み合わせやすい選択肢です。CPUのみで動作し、Raspberry Piでもリアルタイムに動き、すでに稼働しているLLMへのリソース負荷をほとんど増やしません。[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)は、Apache-2.0ライセンスの8,200万パラメータという小規模モデルながら、明らかに高い音声品質が欲しい場合に選びます。[XTTS v2](/ja/power-local-llm/xtts-v2-review)や[Chatterbox](https://github.com/resemble-ai/chatterbox)は、音声クローニングが特に必要で、LLMに加えてGPUを割り当てられる場合にのみ選んでください。',
+      "**OllamaにはPhononモデルによる内蔵の読み上げ機能がありますが、現時点ではApple Silicon搭載Macのみです。WindowsとLinuxでは、引き続きOllamaのテキストを別のローカルTTSエンジンに渡します。**ほとんどのOllama環境では、[Piper](/ja/power-local-llm/piper-tts-review)が最も組み合わせやすい選択肢です。CPUのみで動作し、Raspberry Piでもリアルタイムに動き、すでに稼働しているLLMへのリソース負荷をほとんど増やしません。[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)は、Apache-2.0ライセンスの8,200万パラメータという小規模モデルながら、明らかに高い音声品質が欲しい場合に選びます。[XTTS v2](/ja/power-local-llm/xtts-v2-review)や[Chatterbox](https://github.com/resemble-ai/chatterbox)は、音声クローニングが特に必要で、LLMに加えてGPUを割り当てられる場合にのみ選んでください。",
     quickAnswerTop: {
       ja: {
         question: 'Ollamaと組み合わせるのに最適なTTSエンジンは?',
         answer:
           'ほとんどのローカル音声環境では、PiperがOllamaと組み合わせる最適なデフォルトのTTSエンジンです。CPUのみで動作し、GPL-3.0-or-laterライセンスで、Raspberry Piを含む控えめなハードウェアでもリアルタイムに動作し、CLI呼び出し1回でテキストパイプラインに組み込めるため、GPUメモリをOllamaと奪い合いません。GPUなしでも動く、軽量な8,200万パラメータのApache-2.0ライセンスモデルながら、より高い知覚音質が欲しい場合はKokoroを使ってください。XTTS v2またはChatterboxは、短い参照音声からの音声クローニングがプロジェクトに特に必要な場合にのみ使用します。どちらもリアルタイム利用にはLLMに加えてGPUが必要で、XTTS v2のライセンス(Coqui Public Model License)は非商用ですが、ChatterboxはMITライセンスで商用利用が可能です。Barkは主要な声としてではなく、表現力豊かな非音声オーディオ(笑い声、ため息、環境音)にのみ使ってください。公開リポジトリは2024年4月5日以降コミットがありません。',
         bullets: [
-          'Ollamaにはネイティブなテキスト読み上げ機能がなく、その追加要望(GitHub issue #11021)は本記事執筆時点で未解決です。',
+          "Ollamaは2026年10月24日からApple Silicon搭載Macで内蔵TTS(Phonon)に対応。WindowsとLinuxは予告されていますが未提供です。",
           'Piper:GPL-3.0-or-later、CPUのみ、Raspberry Piでもリアルタイム—リソースコストが最も低い組み合わせです。',
           'Kokoro:Apache-2.0、8,200万パラメータ、CPU対応、自社のリリース時ベンチマークによればPiperより高い知覚音質です。',
           'XTTS v2:非商用のCPMLライセンス、6秒の音声からの音声クローニング、GPUを推奨します。',
@@ -1481,15 +1481,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollamaにはテキスト読み上げ機能が組み込まれていないため、音声出力を追加するにはテキスト応答を別のローカルTTSエンジンに渡す必要があります—リソースコストが最も低いPiper、同程度の規模で音質が高いKokoro、音声クローニング向けのXTTS v2やChatterbox、表現力豊かな非音声オーディオのみのBarkです。',
+            text: "Apple Silicon搭載Macでは、OllamaがPhononモデルで自らテキストを読み上げられます。それ以外の環境や別のエンジンが必要な場合は、テキスト応答を別のローカルTTSエンジンに渡します。最も軽いのはPiper、同程度の負荷で高音質ならKokoro、音声クローンならXTTS v2かChatterbox、Barkは言葉以外の表現豊かな音に限ります。",
           },
           {
             type: 'plain-terms',
-            text: 'Ollamaは考えて応答を書く部分で、TTSエンジンはその書かれた応答を発話音声に変換する別のプログラムです。両者は自分で数行のコードをつないで接続する必要があり、両方をこなす単一のボタンは存在しません。',
+            text: "Ollamaが返答を書き、音声モデルがそれを音声にします。Apple Silicon搭載Macなら、後半はOllama自身のPhononモデルで行えます。WindowsやLinuxでは、数行のコードで別の音声プログラムをつなぎます。",
           },
         ],
         items: [
-          'Ollamaはテキストしか生成せず、ネイティブTTSの要望(GitHub issue #11021)は本記事執筆時点で未解決です。',
+          "Ollamaの内蔵TTS(Phonon)には、現時点でApple Silicon搭載MacとOllama 0.40.11以降が必要です。",
           'Piperはリソースコストが最も低い組み合わせです。CPUのみ、Raspberry Piでもリアルタイム、GPL-3.0-or-laterライセンスです。',
           'Kokoro(8,200万パラメータ、Apache-2.0)は多少の速度と引き換えに明らかに知覚音質が向上します。',
           'XTTS v2とChatterboxはどちらも短い参照クリップから声をクローンしますが、XTTS v2のライセンスは非商用で、Chatterboxは MITライセンスです。',
@@ -1507,14 +1507,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'Ollamaにテキスト読み上げは組み込まれているか?',
         content: [
-          '**いいえ—Ollamaにはテキスト読み上げや音声出力の機能は組み込まれていません。** [Ollama](https://ollama.com)は大規模言語モデル向けのローカル実行環境で、モデルを読み込み、ローカルの[REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)とCLIを通じて公開し、テキストを返します。音声を合成せず、TTSモデルも同梱していません。',
-          'ネイティブTTS対応を求めるGitHub issue、[#11021](https://github.com/ollama/ollama/issues/11021)は、音声生成モデルを直接読み込み、OpenAI互換の`POST /v1/audio/speech`エンドポイントを追加することを提案していました。より古い未解決のissue(#5424)への重複としてクローズされました—本記事執筆時点で、Ollamaはネイティブ TTSをリリースしておらず、確定したスケジュールもありません。',
-          'そのため、Ollamaを基盤とするあらゆるローカル音声環境—音声アシスタント、LLM出力のオーディオブック読み上げ、アクセシビリティ向けの読み上げツール—は、単一の「Ollama TTSモード」に頼るのではなく、Ollamaを**別の**TTSエンジンにつなぎます。この用途向けのコミュニティ製連携プロジェクトはすでに存在します。[maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)(本記事執筆時点で378のGitHubスター)は、文字起こしにWhisper、応答にOllama、出力に`pyttsx3`(ニューラルTTSモデルではなく、お使いのOSに組み込まれた音声を包むラッパー)を連結しています。このプロジェクトはパターンを示すものであり、pyttsx3の音質そのものを推奨しているわけではありません。本ガイドで比較したどのニューラルエンジンにも音質面で劣ります。',
+          "**はい、Apple Silicon搭載Macで使えます。OllamaはGradiumの小型音声モデル群Phononでテキストを音声に変換できます。** 2026年10月24日の[Ollamaの発表](https://ollama.com/blog/speech-models)によると、Ollama 0.40.11以降が必要です。`ollama pull phonon`を実行してから、`ollama run phonon \"Hello from Ollama.\"`を実行します。WindowsとLinuxへの対応は近日予定とされています。",
+          "PhononはOpenAI互換の`/v1/audio/speech`エンドポイントでも使えます。標準の`phonon`モデルは英語用で、Apache 2.0ライセンスです。フランス語、ドイツ語、スペイン語、ポルトガル語、多言語版の40MモデルはCC BY-NC 4.0で、非商用利用に限られます。発表された対応言語に日本語は含まれていません。",
+          "WindowsやLinux、Phononが対応していない言語(日本語を含む)、特定エンジンの声や音声クローンが必要な場合は、引き続き**別の**TTSエンジンを使います。この用途向けのコミュニティ製連携プロジェクトはすでに存在します。[maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)(本記事執筆時点で378のGitHubスター)は、文字起こしにWhisper、応答にOllama、出力に`pyttsx3`(ニューラルTTSモデルではなく、お使いのOSに組み込まれた音声を包むラッパー)を連結しています。このプロジェクトはパターンを示すものであり、pyttsx3の音質そのものを推奨しているわけではありません。本ガイドで比較したどのニューラルエンジンにも音質面で劣ります。",
         ],
         faqs: [
           {
             q: 'Ollamaの公式なテキスト読み上げ機能はありますか?',
-            a: 'いいえ。Ollamaはテキストしか生成しません。ネイティブTTS対応を求めるコミュニティの要望(GitHub issue #11021)は本記事執筆時点で未解決で、より古い未解決の要望への重複としてクローズされています。音声出力にはOllamaのテキスト応答を別のTTSエンジンに渡す必要があります。',
+            a: "はい。Ollamaは2026年10月24日にPhononモデルによる音声生成を追加しました。現時点ではApple Silicon搭載MacとOllama 0.40.11以降で動作し、WindowsとLinuxは近日対応予定とされています。",
           },
         ],
       },
@@ -1522,7 +1522,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'Ollamaの出力をローカルTTSエンジンに渡す方法',
         content: [
-          '**Ollama+TTSのパイプラインはすべて同じ4つのステップをたどります。Ollamaにテキストを要求し、そのテキストをJSON応答から抽出し、TTSエンジンに渡し、得られた音声を再生または保存します。** OllamaとどのTTSエンジンとの間にも公式な連携はなく、これは自分で書く連携コードであり、通常は20行未満です。',
+          "**外部TTSエンジンを使うパイプラインは4ステップです。Ollamaにテキストを要求し、JSON応答から取り出し、TTSエンジンに渡して、音声を再生または保存します。** このガイドのエンジンでは、このつなぎのコードを自分で書きます(通常20行未満)。内蔵のPhononモデルなら不要です。",
         ],
         numberedItems: [
           { title: 'Ollamaを起動しモデルを取得する', whyItMatters: 'REST API経由のリクエストに応答できるようになる前に、Ollamaがすでに稼働している(`ollama serve`、またはデスクトップアプリ)必要があり、少なくとも1つのモデルが取得済み(`ollama pull llama3.1`)である必要があります。' },
@@ -1557,7 +1557,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: '合成ステップは本ガイドのどのエンジンにも置き換え可能です。パイプラインのOllama側(ステップ1〜2)は変わりません。PiperのCLIは標準入力でテキストを受け付けますが、Kokoro、XTTS v2、Chatterbox、Bark、Coqui TTSツールキットはいずれもPython APIを公開しています。正確なインストールとAPIコマンドは、下の比較表からリンクされている各エンジンのレビューを参照してください。',
         items: [
-          '**Ollamaのテキスト出力がその後どう扱われるかについて、OllamaのAPIは関知しません。** OllamaをTTSエンジンに接続するコールバック、Webhook、プラグインの仕組みは存在せず、両者をつなぐのはあなたのコードだけです。',
+          "**外部エンジンの場合、Ollamaのテキスト出力と音声合成をつなぐのは自分のコードです。** 内蔵のPhononモデルは例外で、Ollama自体が実行します。",
           '**ストリーミングモード(`"stream": true`)は、トークンを生成しながら返すことで知覚レイテンシを下げます。** モデルが応答全体を完了する前に最初の文の音声合成を始められるため、対話型音声アシスタントに有用ですが、上記の非ストリーミング例より実装が複雑になります。',
         ],
       },
@@ -1657,7 +1657,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'Ollamaにテキスト読み上げは組み込まれていますか?',
-            a: 'いいえ。Ollamaはテキストしか生成せず、ネイティブな音声出力はありません。ネイティブTTSを求めるGitHubの機能要望(issue #11021)は本記事執筆時点で未解決です。音声出力にはOllamaのテキスト応答を別のローカルTTSエンジンに渡す必要があります。',
+            a: "はい、Apple Silicon搭載Macで使えます。2026年10月24日から、OllamaはPhononモデルで音声を生成できます(Ollama 0.40.11以降)。WindowsとLinuxでは、現時点ではテキストを別のローカルTTSエンジンに渡します。",
           },
           {
             q: 'Ollamaと組み合わせるのに最適なTTSエンジンは?',
@@ -1681,7 +1681,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'OllamaとTTSエンジンの間に公式な連携はありますか?',
-            a: 'いいえ。OllamaをTTSエンジンに接続する公式なプラグイン、コールバック、組み込みブリッジは存在しません。本ガイドで説明した組み合わせはすべて自分で書く連携コードであり、通常はOllamaのREST APIを呼び出し、続けてTTSエンジン独自のCLIまたはPython APIを呼び出す20行未満のコードです。',
+            a: "ここで比較しているエンジンにはありません。OllamaのREST APIを呼び、次にエンジンのCLIかPython APIを呼ぶコード(通常20行未満)で自分でつなぎます。Ollama自体の内蔵機能はPhononモデル群です。",
           },
           {
             q: 'Ollamaパイプラインにおいて、KokoroとPiperの違いは何ですか?',
@@ -1697,13 +1697,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: '総評',
         content:
-          'Ollamaにネイティブなテキスト読み上げ機能がないのは、プラグインで回避すべき欠落ではありません。Ollamaを言語モデルの推論に特化させる設計判断であり、その上に構築されるあらゆる音声パイプラインは別のエンジンを連結します。ほとんどの読者にとって、そのエンジンは[Piper](/ja/power-local-llm/piper-tts-review)であるべきです。すでに稼働しているLLMのそばでほとんどリソースを消費せず、シェルスクリプトやPythonのサブプロセスに1行で組み込め、Raspberry Piほど控えめなハードウェアでもリアルタイムに動作します。Piperの音質で不十分な場合は、[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)が同程度のリソース消費での次のステップです。[XTTS v2](/ja/power-local-llm/xtts-v2-review)や[Chatterbox](https://github.com/resemble-ai/chatterbox)は、音声クローニングが本当に必要な場合にのみ利用し、そのためのGPU予算を確保し、特にXTTS v2については、構築を始める前に非商用のCPMLライセンスが自分の用途に合っているか確認してください。迷ったら、まずPiperを導入してください。Ollamaのモデルの発話を最も早く聞ける方法であり、後でより重いエンジンに切り替える方が、最初からそれで始めるより小さな変更で済みます。',
+          "Apple Silicon搭載Macなら、Ollama内蔵のPhononモデルが返答を読み上げる最短の方法です。それ以外では別のエンジンを組み合わせます。ほとんどの読者にとって、そのエンジンは[Piper](/ja/power-local-llm/piper-tts-review)であるべきです。すでに稼働しているLLMのそばでほとんどリソースを消費せず、シェルスクリプトやPythonのサブプロセスに1行で組み込め、Raspberry Piほど控えめなハードウェアでもリアルタイムに動作します。Piperの音質で不十分な場合は、[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)が同程度のリソース消費での次のステップです。[XTTS v2](/ja/power-local-llm/xtts-v2-review)や[Chatterbox](https://github.com/resemble-ai/chatterbox)は、音声クローニングが本当に必要な場合にのみ利用し、そのためのGPU予算を確保し、特にXTTS v2については、構築を始める前に非商用のCPMLライセンスが自分の用途に合っているか確認してください。迷ったら、まずPiperを導入してください。Ollamaのモデルの発話を最も早く聞ける方法であり、後でより重いエンジンに切り替える方が、最初からそれで始めるより小さな変更で済みます。",
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Ollama GitHub issue #11021](https://github.com/ollama/ollama/issues/11021) — ネイティブTTS対応の機能要望。より古い未解決issueへの重複としてクローズ。',
+          "[Ollamaブログ: Speech models in Ollama](https://ollama.com/blog/speech-models) — 内蔵読み上げ機能の発表(2026年10月24日)。",
           '[Ollama REST APIドキュメント](https://github.com/ollama/ollama/blob/main/docs/api.md) — 本ガイドのパイプライン例で使用している`/api/generate`エンドポイント。',
           '[GitHub上のmaudoin/ollama-voice](https://github.com/maudoin/ollama-voice) — Whisper、Ollama、pyttsx3を連結するコミュニティプロジェクト。本記事執筆時点で378スター。',
           '[Hugging Face上のKokoro-82Mモデルカード](https://huggingface.co/hexgrad/Kokoro-82M) — パラメータ数、ライセンス、アーキテクチャ。',
@@ -1731,11 +1731,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Ollamaに最適なTTSエンジン(2026年):ローカルLLMに音声出力を追加する方法',
       description:
-        'OllamaにはTTS機能が組み込まれていません。Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxをリソース消費量、レイテンシ、ライセンスで比較し、Ollamaの出力を渡すのに適したローカルTTSエンジンを選びます。',
+        "OllamaはApple Silicon搭載MacでPhononによる読み上げに対応。Piper、Kokoro、XTTS v2、Coqui TTS、Bark、Chatterboxと比較します。",
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-tts-for-ollama',
       inLanguage: 'ja',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1764,7 +1764,7 @@ sf.write("response.wav", samples, sample_rate)`,
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -1772,11 +1772,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Ollama最佳TTS引擎(2026):为本地LLM添加语音输出',
     seoTitle: 'Ollama最佳TTS 2026:添加语音输出',
     intro:
-      'Ollama在本地运行大语言模型并返回文本——它没有内置的文本转语音或音频输出功能,而一项要求添加原生TTS支持的请求([GitHub issue #11021](https://github.com/ollama/ollama/issues/11021))截至本文撰写时仍未解决,已作为一个更早的、仍处于开放状态的请求的重复项被关闭。要让Ollama模型开口说话,你需要把它的文本输出接入一个独立的本地TTS引擎:Ollama的[REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)返回JSON响应,你的代码从`response`字段中提取文本,再把这段字符串传给某个TTS引擎的CLI或Python API来合成音频。本指南按照TTS引擎与已在运行的LLM共享同一台机器时真正重要的标准——资源占用、延迟、接入难易度和许可证——对现实可用的候选本地TTS引擎进行排名:[Piper](/zh/power-local-llm/piper-tts-review)、[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)、[XTTS v2](/zh/power-local-llm/xtts-v2-review)、[Coqui TTS](/zh/power-local-llm/coqui-tts-review)、[Bark](/zh/power-local-llm/bark-tts-review)和[Chatterbox](https://github.com/resemble-ai/chatterbox)。',
+      "Ollama 于 2026 年 10 月 24 日通过 [Phonon 语音模型](https://ollama.com/blog/speech-models)加入了内置文本转语音功能，目前仅支持搭载 Apple Silicon 的 macOS；Ollama 表示 Windows 和 Linux 支持即将推出。要让Ollama模型开口说话,你需要把它的文本输出接入一个独立的本地TTS引擎:Ollama的[REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)返回JSON响应,你的代码从`response`字段中提取文本,再把这段字符串传给某个TTS引擎的CLI或Python API来合成音频。本指南按照TTS引擎与已在运行的LLM共享同一台机器时真正重要的标准——资源占用、延迟、接入难易度和许可证——对现实可用的候选本地TTS引擎进行排名:[Piper](/zh/power-local-llm/piper-tts-review)、[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)、[XTTS v2](/zh/power-local-llm/xtts-v2-review)、[Coqui TTS](/zh/power-local-llm/coqui-tts-review)、[Bark](/zh/power-local-llm/bark-tts-review)和[Chatterbox](https://github.com/resemble-ai/chatterbox)。",
     metaDescription:
-      'Ollama没有内置文本转语音功能。按资源占用、延迟和许可证比较Piper、Kokoro、XTTS v2、Coqui TTS、Bark和Chatterbox,为Ollama输出选择合适的本地TTS引擎。',
+      "Ollama 在 Apple Silicon Mac 上通过 Phonon 内置了文本转语音。对比 Piper、Kokoro、XTTS v2、Coqui TTS、Bark 和 Chatterbox。",
     twitterDescription:
-      'Ollama只生成文本——没有内置TTS。本文介绍如何把输出接入本地语音引擎,并对Piper、Kokoro、XTTS v2、Coqui TTS、Bark和Chatterbox进行了任务导向的比较。',
+      "Ollama 现可在 Apple Silicon Mac 上用 Phonon 朗读。Windows、Linux 或声音克隆需求，请看本地 TTS 引擎对比。",
     audience:
       '在现有Ollama环境之上构建本地语音助手、为LLM输出制作有声读物旁白或搭建无障碍朗读工具的开发者,需要选择一款不会与LLM争抢资源的TTS引擎。',
     readTime: '阅读约12分钟',
@@ -1795,14 +1795,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollama没有内置文本转语音功能——它只生成文本,因此需要把该文本接入一个独立的本地TTS引擎才能获得语音输出。** 对大多数Ollama环境来说,[Piper](/zh/power-local-llm/piper-tts-review)是最容易搭配的选择:仅用CPU即可、能实时运行(即便在Raspberry Pi上),并且在已运行的LLM之外几乎不增加额外资源负担。如果你想要在仍然较小的8,200万参数、Apache-2.0许可模型上获得明显更高的语音质量,可以选择[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)。只有在确实需要语音克隆、并且能在LLM之外分出一块GPU时,才选择[XTTS v2](/zh/power-local-llm/xtts-v2-review)或[Chatterbox](https://github.com/resemble-ai/chatterbox)。',
+      "**Ollama 通过 Phonon 模型内置了文本转语音，目前仅限 Apple Silicon Mac；在 Windows 和 Linux 上，仍需把 Ollama 的文本交给单独的本地 TTS 引擎。**对大多数Ollama环境来说,[Piper](/zh/power-local-llm/piper-tts-review)是最容易搭配的选择:仅用CPU即可、能实时运行(即便在Raspberry Pi上),并且在已运行的LLM之外几乎不增加额外资源负担。如果你想要在仍然较小的8,200万参数、Apache-2.0许可模型上获得明显更高的语音质量,可以选择[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)。只有在确实需要语音克隆、并且能在LLM之外分出一块GPU时,才选择[XTTS v2](/zh/power-local-llm/xtts-v2-review)或[Chatterbox](https://github.com/resemble-ai/chatterbox)。",
     quickAnswerTop: {
       zh: {
         question: '与Ollama搭配的最佳TTS引擎是什么?',
         answer:
           '对大多数本地语音搭建来说,Piper是与Ollama搭配的最佳默认TTS引擎:仅用CPU、采用GPL-3.0-or-later许可证,能在包括Raspberry Pi在内的普通硬件上实时运行,并且只需一次CLI调用即可接入文本流程——因此不会与Ollama争抢GPU显存。如果你想要更高的感知音质,又希望模型依然保持轻量(8,200万参数、Apache-2.0许可、同样无需GPU),可以改用Kokoro。只有当项目确实需要从一段简短参考音频中克隆声音时,才使用XTTS v2或Chatterbox——两者在实时使用时都需要在LLM之外配备GPU,而XTTS v2的许可证(Coqui Public Model License)为非商业性质,Chatterbox则采用MIT许可证,可用于商业用途。Bark只适合用来生成富有表现力的非语音音频(笑声、叹息、环境声),而不适合作为主力语音,因为其公开代码仓库自2024年4月5日起就没有新的提交。',
         bullets: [
-          'Ollama没有原生TTS;一项相关功能请求(GitHub issue #11021)截至本文撰写时仍未解决。',
+          "自 2026 年 10 月 24 日起，Ollama 在 Apple Silicon Mac 上内置 TTS（Phonon）；Windows 和 Linux 支持已预告但尚未发布。",
           'Piper:GPL-3.0-or-later许可证,仅用CPU,在Raspberry Pi上也能实时运行——资源成本最低的搭配。',
           'Kokoro:Apache-2.0许可证,8,200万参数,支持CPU运行,根据其自身发布时的基准测试,感知音质优于Piper。',
           'XTTS v2:非商业性质的CPML许可证,可从6秒音频克隆声音,建议使用GPU。',
@@ -1832,15 +1832,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollama没有内置文本转语音功能,添加语音输出意味着把它的文本回复接入一个独立的本地TTS引擎——资源成本最低选Piper,追求相近体量下更高音质选Kokoro,需要语音克隆选XTTS v2或Chatterbox,只需富有表现力的非语音音频选Bark。',
+            text: "在 Apple Silicon Mac 上，Ollama 可以用 Phonon 模型直接朗读文本。在其他系统上，或需要别的引擎时，请把文本回复交给单独的本地 TTS 引擎：资源占用最低选 Piper，占用相近而音质更好选 Kokoro，声音克隆选 XTTS v2 或 Chatterbox，Bark 仅用于富有表现力的非语音声音。",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama负责思考并写出回复,TTS引擎是一个独立的程序,把这段书面回复转换成朗读音频。你需要自己用几行代码把两者连接起来——不存在一个按钮就能同时完成这两件事。',
+            text: "Ollama 负责写出回复，语音模型把它变成声音。在 Apple Silicon Mac 上，Ollama 自带的 Phonon 模型可以完成第二步；在 Windows 或 Linux 上，则需要用几行代码接入单独的语音程序。",
           },
         ],
         items: [
-          'Ollama只生成文本;一项原生TTS的功能请求(GitHub issue #11021)截至本文撰写时仍未解决。',
+          "Ollama 内置 TTS（Phonon）目前需要 Apple Silicon Mac 和 Ollama 0.40.11 或更高版本。",
           'Piper是资源成本最低的搭配:仅用CPU,即便在Raspberry Pi上也能实时运行,采用GPL-3.0-or-later许可证。',
           'Kokoro(8,200万参数,Apache-2.0许可证)用少量速度换取明显更好的感知语音质量。',
           'XTTS v2和Chatterbox都能从简短参考片段克隆声音,但XTTS v2的许可证为非商业性质,Chatterbox则采用MIT许可证。',
@@ -1858,14 +1858,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'Ollama是否内置文本转语音功能?',
         content: [
-          '**不——Ollama没有内置的文本转语音或音频输出功能。** [Ollama](https://ollama.com)是一个面向大语言模型的本地运行环境:它加载模型,通过本地[REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)和CLI对外提供服务,并返回文本。它不合成语音,也不附带任何TTS模型。',
-          '一项请求添加原生TTS支持的GitHub issue,[#11021](https://github.com/ollama/ollama/issues/11021),提议直接加载音频生成模型,并新增一个兼容OpenAI的`POST /v1/audio/speech`接口。该issue作为一个更早的、仍处于开放状态的请求(issue #5424)的重复项被关闭——截至本文撰写时,Ollama尚未推出原生TTS,也没有确定的时间表。',
-          '这正是为什么每一个基于Ollama构建的本地语音环境——语音助手、LLM输出的有声读物旁白、或无障碍朗读工具——都会把Ollama连接到一个**独立的**TTS引擎,而不是依赖某种单一的"Ollama TTS模式"。已有社区连接项目演示了这种做法:[maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)在本文撰写时拥有378个GitHub星标,它把用于转录的Whisper、用于生成回复的Ollama以及用于输出的`pyttsx3`(操作系统内置语音的封装库,而非神经网络TTS模型)串联起来。这个项目展示的是连接模式本身,并不代表对pyttsx3音质的推荐——它的音质落后于本指南比较的所有神经网络引擎。',
+          "**有，限 Apple Silicon Mac：Ollama 可以用 Gradium 的小型语音模型系列 Phonon 把文本转成语音。** 根据 2026 年 10 月 24 日的 [Ollama 公告](https://ollama.com/blog/speech-models)，需要 Ollama 0.40.11 或更高版本；先运行 `ollama pull phonon`，再运行 `ollama run phonon \"Hello from Ollama.\"`。Windows 和 Linux 支持据称即将推出。",
+          "Phonon 也支持兼容 OpenAI 的 `/v1/audio/speech` 接口。默认的 `phonon` 模型说英语，采用 Apache 2.0 许可。法语、德语、西班牙语、葡萄牙语及多语言版的 40M 模型采用 CC BY-NC 4.0 许可，仅限非商业使用。公告列出的语言中不包括中文。",
+          "在 Windows 和 Linux 上、需要 Phonon 未覆盖的语言（包括中文），或想要某个引擎的音色或声音克隆时，仍应使用**单独的** TTS 引擎。已有社区连接项目演示了这种做法:[maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)在本文撰写时拥有378个GitHub星标,它把用于转录的Whisper、用于生成回复的Ollama以及用于输出的`pyttsx3`(操作系统内置语音的封装库,而非神经网络TTS模型)串联起来。这个项目展示的是连接模式本身,并不代表对pyttsx3音质的推荐——它的音质落后于本指南比较的所有神经网络引擎。",
         ],
         faqs: [
           {
             q: 'Ollama有官方的文本转语音功能吗?',
-            a: '没有。Ollama只生成文本。一项要求添加原生TTS支持的社区功能请求(GitHub issue #11021)截至本文撰写时仍未解决,已作为一个更早的、仍处于开放状态的请求的重复项被关闭。语音输出需要把Ollama的文本回复接入一个独立的TTS引擎。',
+            a: "有。Ollama 于 2026 年 10 月 24 日通过 Phonon 模型加入了语音生成。目前可在 Apple Silicon Mac 上使用（Ollama 0.40.11 或更高版本）；Ollama 表示 Windows 和 Linux 支持即将推出。",
           },
         ],
       },
@@ -1873,7 +1873,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: '如何把Ollama输出接入本地TTS引擎',
         content: [
-          '**每一套Ollama加TTS的流程都遵循相同的四个步骤:向Ollama请求文本、从JSON响应中提取该文本、把它传给一个TTS引擎、播放或保存生成的音频。** Ollama与任何TTS引擎之间都没有官方集成——这是你自己编写的连接代码,通常不到20行。',
+          "**使用外部 TTS 引擎的流程分四步：向 Ollama 请求文本、从 JSON 响应中提取、交给 TTS 引擎、播放或保存音频。** 对本指南中的引擎，这段衔接代码需要自己编写，通常不到 20 行。使用内置的 Phonon 模型则不需要。",
         ],
         numberedItems: [
           { title: '启动Ollama并拉取一个模型', whyItMatters: '在能够通过REST API响应请求之前,Ollama必须已经在运行(`ollama serve`,或桌面应用),并且至少已拉取一个模型(`ollama pull llama3.1`)。' },
@@ -1908,7 +1908,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: '合成步骤可以替换成本指南中的任意引擎——流程中Ollama的部分(步骤1-2)始终不变。Piper的CLI通过标准输入接收文本;Kokoro、XTTS v2、Chatterbox、Bark和Coqui TTS工具包则都提供Python API。具体的安装和API命令,请参阅下方比较表中链接的各引擎评测。',
         items: [
-          '**Ollama的API并不知道、也不关心它的文本输出之后会发生什么。** 没有任何回调、Webhook或插件机制把Ollama和某个TTS引擎连接起来——只有你的代码才能把两者连接在一起。',
+          "**使用外部引擎时，是你的代码把 Ollama 的文本输出和语音合成连接起来。** 内置的 Phonon 模型是例外，因为它由 Ollama 直接运行。",
           '**流式模式(`"stream": true`)通过在生成时逐步返回token来降低感知延迟,** 让你能在模型完成完整回复之前就开始合成第一句话的音频——这对交互式语音助手很有用,但比上面的非流式示例实现起来更复杂。',
         ],
       },
@@ -2008,7 +2008,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'Ollama是否内置文本转语音功能?',
-            a: '没有。Ollama只生成文本,没有原生音频输出。一项要求原生TTS的GitHub功能请求(issue #11021)截至本文撰写时仍未解决。语音输出需要把Ollama的文本回复接入一个独立的本地TTS引擎。',
+            a: "有，限 Apple Silicon Mac。自 2026 年 10 月 24 日起，Ollama 可以用 Phonon 模型生成语音（Ollama 0.40.11 或更高版本）。在 Windows 和 Linux 上，目前仍需把文本交给单独的本地 TTS 引擎。",
           },
           {
             q: '与Ollama搭配的最佳TTS引擎是什么?',
@@ -2032,7 +2032,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'Ollama与任何TTS引擎之间存在官方集成吗?',
-            a: '没有。没有任何官方插件、回调或内置桥接机制把Ollama与某个TTS引擎连接起来。本指南描述的每一种搭配都是你自己编写的连接代码——通常不到20行,先调用Ollama的REST API,再调用TTS引擎自身的CLI或Python API。',
+            a: "本文对比的引擎没有：需要自己连接，通常用不到 20 行代码先调用 Ollama 的 REST API，再调用引擎的命令行或 Python API。Ollama 自带的内置方案是 Phonon 模型系列。",
           },
           {
             q: '在Ollama流程中,Kokoro和Piper有什么区别?',
@@ -2048,13 +2048,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: '结论',
         content:
-          'Ollama缺少原生文本转语音功能,并不是一个需要靠插件绕开的缺陷——这是一种设计选择,让Ollama专注于语言模型推理,而在此基础上构建的每一套语音流程都会连接一个独立的引擎。对大多数读者来说,这个引擎应该是[Piper](/zh/power-local-llm/piper-tts-review):在已运行的LLM旁边几乎不消耗额外资源,一行代码即可接入Shell脚本或Python子进程,并且能在Raspberry Pi这样简陋的硬件上实时运行。如果Piper的音质不够,[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)是资源占用相近情况下的下一个选择。只有在语音克隆确实是刚需时,才考虑[XTTS v2](/zh/power-local-llm/xtts-v2-review)或[Chatterbox](https://github.com/resemble-ai/chatterbox),为此预留一块GPU,并且——尤其对XTTS v2而言——在动手构建之前先确认其非商业性质的CPML许可证是否符合你的使用场景。如果拿不定主意,先安装Piper:这是听到Ollama模型开口说话最快的方式,之后再切换到更重的引擎,也比一开始就用它要容易得多。',
+          "在 Apple Silicon Mac 上，Ollama 内置的 Phonon 模型是让回复开口说话的最短路径；其他情况下则需要接入单独的引擎。对大多数读者来说,这个引擎应该是[Piper](/zh/power-local-llm/piper-tts-review):在已运行的LLM旁边几乎不消耗额外资源,一行代码即可接入Shell脚本或Python子进程,并且能在Raspberry Pi这样简陋的硬件上实时运行。如果Piper的音质不够,[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)是资源占用相近情况下的下一个选择。只有在语音克隆确实是刚需时,才考虑[XTTS v2](/zh/power-local-llm/xtts-v2-review)或[Chatterbox](https://github.com/resemble-ai/chatterbox),为此预留一块GPU,并且——尤其对XTTS v2而言——在动手构建之前先确认其非商业性质的CPML许可证是否符合你的使用场景。如果拿不定主意,先安装Piper:这是听到Ollama模型开口说话最快的方式,之后再切换到更重的引擎,也比一开始就用它要容易得多。",
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Ollama GitHub issue #11021](https://github.com/ollama/ollama/issues/11021) —— 要求原生TTS支持的功能请求,作为一个更早的、仍处于开放状态的issue的重复项被关闭。',
+          "[Ollama 博客：Speech models in Ollama](https://ollama.com/blog/speech-models)——内置文本转语音的公告，2026 年 10 月 24 日。",
           '[Ollama REST API文档](https://github.com/ollama/ollama/blob/main/docs/api.md) —— 本指南流程示例中使用的`/api/generate`接口。',
           '[GitHub上的maudoin/ollama-voice](https://github.com/maudoin/ollama-voice) —— 一个把Whisper、Ollama和pyttsx3连接起来的社区项目;本文撰写时拥有378个星标。',
           '[Hugging Face上的Kokoro-82M模型卡片](https://huggingface.co/hexgrad/Kokoro-82M) —— 参数量、许可证和架构。',
@@ -2082,11 +2082,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Ollama最佳TTS引擎(2026):为本地LLM添加语音输出',
       description:
-        'Ollama没有内置文本转语音功能。按资源占用、延迟和许可证比较Piper、Kokoro、XTTS v2、Coqui TTS、Bark和Chatterbox,为Ollama输出选择合适的本地TTS引擎。',
+        "Ollama 在 Apple Silicon Mac 上通过 Phonon 内置了文本转语音。对比 Piper、Kokoro、XTTS v2、Coqui TTS、Bark 和 Chatterbox。",
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-tts-for-ollama',
       inLanguage: 'zh',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2115,7 +2115,7 @@ sf.write("response.wav", samples, sample_rate)`,
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -2123,11 +2123,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Melhor TTS para Ollama (2026): adicione saída de voz ao seu LLM local',
     seoTitle: 'Melhor TTS para Ollama 2026: saída de voz',
     intro:
-      'O Ollama executa modelos de linguagem localmente e retorna texto — ele não tem síntese de voz nem saída de áudio embutida, e um pedido para adicionar suporte nativo a TTS ([issue do GitHub #11021](https://github.com/ollama/ollama/issues/11021)) continua sem solução até o momento desta publicação, fechado como duplicata de um pedido mais antigo que ainda está aberto. Para fazer um modelo do Ollama falar, você encaminha a saída de texto dele para um mecanismo TTS local separado: a [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) do Ollama retorna uma resposta em JSON, seu código extrai o texto do campo `response`, e essa string é passada para a CLI ou API Python de um mecanismo TTS para sintetizar o áudio. Este guia classifica os mecanismos TTS locais realistas para essa combinação — [Piper](/pt/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/pt/power-local-llm/xtts-v2-review), [Coqui TTS](/pt/power-local-llm/coqui-tts-review), [Bark](/pt/power-local-llm/bark-tts-review) e [Chatterbox](https://github.com/resemble-ai/chatterbox) — pelos critérios que realmente importam quando um mecanismo TTS precisa dividir a máquina com um LLM já em execução: uso de recursos, latência, facilidade de integração e licença.',
+      "Em 24 de outubro de 2026, o Ollama ganhou conversão de texto em fala com os [modelos Phonon](https://ollama.com/blog/speech-models), que por enquanto rodam apenas no macOS com Apple Silicon; o Ollama informa que Windows e Linux virão em breve. Para fazer um modelo do Ollama falar, você encaminha a saída de texto dele para um mecanismo TTS local separado: a [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) do Ollama retorna uma resposta em JSON, seu código extrai o texto do campo `response`, e essa string é passada para a CLI ou API Python de um mecanismo TTS para sintetizar o áudio. Este guia classifica os mecanismos TTS locais realistas para essa combinação — [Piper](/pt/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/pt/power-local-llm/xtts-v2-review), [Coqui TTS](/pt/power-local-llm/coqui-tts-review), [Bark](/pt/power-local-llm/bark-tts-review) e [Chatterbox](https://github.com/resemble-ai/chatterbox) — pelos critérios que realmente importam quando um mecanismo TTS precisa dividir a máquina com um LLM já em execução: uso de recursos, latência, facilidade de integração e licença.",
     metaDescription:
-      'O Ollama não tem síntese de voz embutida. Compare Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox por uso de recursos, latência e licença para escolher o mecanismo TTS local certo para a saída do Ollama.',
+      "O Ollama tem texto para fala nativo com o Phonon em Macs com Apple Silicon. Compare com Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox.",
     twitterDescription:
-      'O Ollama só gera texto — sem TTS embutido. Veja como encaminhar a saída dele para um mecanismo de voz local, com uma comparação de Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox para essa tarefa.',
+      "O Ollama agora fala com o Phonon em Macs com Apple Silicon. Para Windows, Linux ou clonagem de voz: motores TTS locais comparados.",
     audience:
       'Desenvolvedores que constroem um assistente de voz local, um narrador de audiolivro para a saída de um LLM ou uma ferramenta de leitura em voz alta para acessibilidade sobre uma instalação existente do Ollama, e que precisam escolher um mecanismo TTS que não dispute recursos com o LLM.',
     readTime: '12 min de leitura',
@@ -2146,14 +2146,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**O Ollama não tem síntese de voz embutida — ele só gera texto, então você encaminha esse texto para um mecanismo TTS local separado para adicionar saída de voz.** Para a maioria das configurações com Ollama, o [Piper](/pt/power-local-llm/piper-tts-review) é a combinação mais simples: roda só com CPU, funciona em tempo real (até em um Raspberry Pi) e adiciona uma carga de recursos quase nula além do LLM que já está em execução. Escolha o [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) se quiser uma qualidade de voz visivelmente superior com um modelo ainda pequeno, de 82 milhões de parâmetros, licenciado sob Apache-2.0. Reserve o [XTTS v2](/pt/power-local-llm/xtts-v2-review) ou o [Chatterbox](https://github.com/resemble-ai/chatterbox) apenas para quando você precisar especificamente de clonagem de voz e puder dedicar uma GPU além do seu LLM.',
+      "**O Ollama tem texto para fala nativo com os modelos Phonon, por enquanto só em Macs com Apple Silicon; no Windows e no Linux, ainda é preciso enviar o texto do Ollama para um motor TTS local separado.** Para a maioria das configurações com Ollama, o [Piper](/pt/power-local-llm/piper-tts-review) é a combinação mais simples: roda só com CPU, funciona em tempo real (até em um Raspberry Pi) e adiciona uma carga de recursos quase nula além do LLM que já está em execução. Escolha o [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) se quiser uma qualidade de voz visivelmente superior com um modelo ainda pequeno, de 82 milhões de parâmetros, licenciado sob Apache-2.0. Reserve o [XTTS v2](/pt/power-local-llm/xtts-v2-review) ou o [Chatterbox](https://github.com/resemble-ai/chatterbox) apenas para quando você precisar especificamente de clonagem de voz e puder dedicar uma GPU além do seu LLM.",
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor mecanismo TTS para combinar com o Ollama?',
         answer:
           'O Piper é o melhor mecanismo TTS padrão para combinar com o Ollama na maioria das configurações de voz local: roda só com CPU, tem licença GPL-3.0-or-later, funciona em tempo real em hardware modesto, incluindo um Raspberry Pi, e se integra a um pipeline de texto com uma única chamada de CLI — portanto não disputa memória de GPU com o Ollama. Use o Kokoro em vez disso se quiser maior qualidade de áudio percebida em um modelo ainda leve, de 82 milhões de parâmetros, licenciado sob Apache-2.0, que também roda sem GPU. Use o XTTS v2 ou o Chatterbox apenas se seu projeto precisar especificamente de clonagem de voz a partir de um clipe de referência curto — os dois precisam de uma GPU além do LLM para uso em tempo real, e a licença do XTTS v2 (a Coqui Public Model License) é não comercial, enquanto o Chatterbox tem licença MIT e permite uso comercial. Use o Bark apenas para áudio expressivo não vocal (risadas, suspiros, som ambiente) em vez de voz principal, já que seu repositório público não recebe commits desde 5 de abril de 2024.',
         bullets: [
-          'O Ollama não tem TTS nativo; um pedido de funcionalidade para isso (issue do GitHub #11021) continua sem solução até o momento desta publicação.',
+          "O Ollama tem TTS nativo (Phonon) em Macs com Apple Silicon desde 24 de outubro de 2026; Windows e Linux foram anunciados, mas ainda não estão disponíveis.",
           'Piper: GPL-3.0-or-later, só CPU, tempo real em um Raspberry Pi — a combinação com menor custo de recursos.',
           'Kokoro: Apache-2.0, 82 milhões de parâmetros, compatível com CPU, qualidade percebida superior ao Piper segundo seus próprios benchmarks de lançamento.',
           'XTTS v2: licença CPML não comercial, clonagem de voz a partir de 6 segundos de áudio, GPU recomendada.',
@@ -2183,15 +2183,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O Ollama não tem síntese de voz embutida, então adicionar saída de voz significa encaminhar sua resposta em texto para um mecanismo TTS local separado — Piper para o menor custo de recursos, Kokoro para qualidade superior com tamanho semelhante, XTTS v2 ou Chatterbox para clonagem de voz, e Bark apenas para áudio expressivo não vocal.',
+            text: "Em um Mac com Apple Silicon, o Ollama consegue ler o texto sozinho com o modelo Phonon. Em outros sistemas, ou se você precisar de outro motor, envie a resposta em texto para um motor TTS local separado: Piper para o menor consumo de recursos, Kokoro para mais qualidade com consumo parecido, XTTS v2 ou Chatterbox para clonagem de voz e Bark apenas para sons expressivos que não são fala.",
           },
           {
             type: 'plain-terms',
-            text: 'O Ollama é a parte que pensa e escreve a resposta; um mecanismo TTS é um programa separado que transforma essa resposta escrita em áudio falado. Você conecta os dois com algumas linhas de código — não existe um único botão que faça as duas coisas.',
+            text: "O Ollama escreve a resposta e um modelo de voz a transforma em áudio. Em um Mac com Apple Silicon, o modelo Phonon do próprio Ollama pode fazer a segunda etapa. No Windows ou no Linux, você conecta um programa de voz separado com poucas linhas de código.",
           },
         ],
         items: [
-          'O Ollama gera apenas texto; um pedido de TTS nativo (issue do GitHub #11021) continua sem solução até o momento desta publicação.',
+          "O TTS nativo do Ollama (Phonon) exige atualmente um Mac com Apple Silicon e o Ollama 0.40.11 ou mais recente.",
           'O Piper é a combinação com menor custo de recursos: só CPU, tempo real até em um Raspberry Pi, licença GPL-3.0-or-later.',
           'O Kokoro (82M de parâmetros, Apache-2.0) troca um pouco de velocidade por uma qualidade de voz percebida visivelmente melhor.',
           'XTTS v2 e Chatterbox clonam vozes a partir de um clipe de referência curto, mas a licença do XTTS v2 é não comercial, enquanto o Chatterbox tem licença MIT.',
@@ -2209,14 +2209,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'O Ollama tem síntese de voz embutida?',
         content: [
-          '**Não — o Ollama não tem síntese de voz nem saída de áudio embutida.** O [Ollama](https://ollama.com) é um ambiente de execução local para grandes modelos de linguagem: ele carrega um modelo, o expõe por uma [API REST](https://github.com/ollama/ollama/blob/main/docs/api.md) local e uma CLI, e retorna texto. Ele não sintetiza fala nem inclui nenhum modelo TTS.',
-          'Uma issue do GitHub que pede suporte nativo a TTS, [#11021](https://github.com/ollama/ollama/issues/11021), propôs carregar modelos de geração de áudio diretamente e adicionar um endpoint compatível com a OpenAI, `POST /v1/audio/speech`. Ela foi fechada como duplicata de um pedido anterior que ainda está aberto (issue #5424) — até o momento desta publicação, o Ollama não lançou TTS nativo, e não há um cronograma definido para isso.',
-          'É por isso que toda configuração de voz local construída sobre o Ollama — um assistente de voz, um narrador de audiolivro para a saída de um LLM, ou uma ferramenta de leitura em voz alta para acessibilidade — conecta o Ollama a um mecanismo TTS **separado**, em vez de depender de algum "modo TTS do Ollama". Já existem projetos comunitários de integração para isso: o [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), com 378 estrelas no GitHub no momento desta publicação, encadeia o Whisper para transcrição, o Ollama para a resposta, e o `pyttsx3` — um wrapper para as vozes embutidas do seu sistema operacional, não um modelo TTS neural — para a saída. Esse projeto demonstra o padrão; não é em si uma recomendação da qualidade de áudio do pyttsx3, que fica atrás de todos os mecanismos neurais comparados neste guia.',
+          "**Sim, em Macs com Apple Silicon: o Ollama transforma texto em fala com o Phonon, uma família de pequenos modelos de voz da Gradium.** Segundo o [anúncio do Ollama](https://ollama.com/blog/speech-models) de 24 de outubro de 2026, é preciso o Ollama 0.40.11 ou mais recente; execute `ollama pull phonon` e depois `ollama run phonon \"Hello from Ollama.\"`. O suporte a Windows e Linux foi anunciado para breve.",
+          "O Phonon também funciona com o endpoint `/v1/audio/speech` compatível com a OpenAI. O modelo padrão `phonon` fala inglês e é publicado sob Apache 2.0. Os modelos 40M para francês, alemão, espanhol, português e a versão multilíngue são publicados sob CC BY-NC 4.0, que os limita a uso não comercial.",
+          "Um motor TTS **separado** continua sendo o caminho no Windows e no Linux, para idiomas que o Phonon não cobre ou quando você quer as vozes ou a clonagem de um motor específico. Já existem projetos comunitários de integração para isso: o [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice), com 378 estrelas no GitHub no momento desta publicação, encadeia o Whisper para transcrição, o Ollama para a resposta, e o `pyttsx3` — um wrapper para as vozes embutidas do seu sistema operacional, não um modelo TTS neural — para a saída. Esse projeto demonstra o padrão; não é em si uma recomendação da qualidade de áudio do pyttsx3, que fica atrás de todos os mecanismos neurais comparados neste guia.",
         ],
         faqs: [
           {
             q: 'Existe uma funcionalidade oficial de texto para voz no Ollama?',
-            a: 'Não. O Ollama gera apenas texto. Um pedido de funcionalidade da comunidade para adicionar suporte nativo a TTS (issue do GitHub #11021) continua sem solução até o momento desta publicação, fechado como duplicata de um pedido anterior que ainda está aberto. A saída de voz exige encaminhar a resposta em texto do Ollama para um mecanismo TTS separado.',
+            a: "Sim. O Ollama adicionou a geração de fala com os modelos Phonon em 24 de outubro de 2026. Atualmente funciona em Macs com Apple Silicon com o Ollama 0.40.11 ou mais recente; Windows e Linux foram anunciados para breve.",
           },
         ],
       },
@@ -2224,7 +2224,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'Como encaminhar a saída do Ollama para um mecanismo TTS local',
         content: [
-          '**Todo pipeline Ollama mais TTS segue os mesmos quatro passos: pedir texto ao Ollama, extrair esse texto da resposta em JSON, passá-lo para um mecanismo TTS, e reproduzir ou salvar o áudio resultante.** Não existe integração oficial entre o Ollama e nenhum mecanismo TTS — isso é código de conexão que você mesmo escreve, geralmente com menos de 20 linhas.',
+          "**Um pipeline com um motor TTS externo segue quatro etapas: pedir o texto ao Ollama, extraí-lo da resposta JSON, passá-lo ao motor TTS e reproduzir ou salvar o áudio.** Para os motores deste guia, você mesmo escreve esse código de ligação, normalmente com menos de 20 linhas. Com o modelo Phonon nativo, ele não é necessário.",
         ],
         numberedItems: [
           { title: 'Inicie o Ollama e baixe um modelo', whyItMatters: 'O Ollama precisa já estar em execução (`ollama serve`, ou o aplicativo de desktop) com pelo menos um modelo baixado (`ollama pull llama3.1`) antes de conseguir responder a solicitações pela sua API REST.' },
@@ -2259,7 +2259,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: 'Troque a etapa de síntese por qualquer mecanismo deste guia — a metade do Ollama no pipeline (passos 1-2) nunca muda. A CLI do Piper aceita texto via stdin; Kokoro, XTTS v2, Chatterbox, Bark e o toolkit Coqui TTS expõem uma API Python em vez disso. Veja a análise de cada mecanismo, linkada na comparação abaixo, para os comandos exatos de instalação e API.',
         items: [
-          '**A API do Ollama não sabe nem se importa com o que acontece com a saída de texto dela.** Não existe callback, webhook ou sistema de plugins conectando o Ollama a um mecanismo TTS — seu código é a única coisa que os une.',
+          "**Com um motor externo, é o seu código que liga a saída de texto do Ollama à síntese de voz.** Os modelos Phonon nativos são a exceção, porque o próprio Ollama os executa.",
           '**O modo de streaming (`"stream": true`) reduz a latência percebida** ao retornar tokens conforme são gerados, permitindo começar a sintetizar o áudio da primeira frase antes de o modelo terminar a resposta completa — útil para assistentes de voz interativos, mais complexo de implementar do que o exemplo sem streaming acima.',
         ],
       },
@@ -2359,7 +2359,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'O Ollama tem síntese de voz embutida?',
-            a: 'Não. O Ollama gera apenas texto e não tem saída de áudio nativa. Um pedido de funcionalidade no GitHub para TTS nativo (issue #11021) continua sem solução até o momento desta publicação. A saída de voz exige encaminhar a resposta em texto do Ollama para um mecanismo TTS local separado.',
+            a: "Sim, em Macs com Apple Silicon. Desde 24 de outubro de 2026, o Ollama gera fala com os modelos Phonon (Ollama 0.40.11 ou mais recente). No Windows e no Linux, por enquanto é preciso enviar o texto para um motor TTS local separado.",
           },
           {
             q: 'Qual é o melhor mecanismo TTS para combinar com o Ollama?',
@@ -2383,7 +2383,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'Existe uma integração oficial entre o Ollama e algum mecanismo TTS?',
-            a: 'Não. Não existe plugin oficial, callback ou ponte embutida conectando o Ollama a nenhum mecanismo TTS. Toda combinação descrita neste guia é código de conexão que você mesmo escreve — geralmente com menos de 20 linhas chamando a API REST do Ollama e, em seguida, a própria CLI ou API Python do mecanismo TTS.',
+            a: "Não para os motores comparados aqui: você mesmo os conecta, normalmente com menos de 20 linhas de código que chamam a API REST do Ollama e depois a CLI ou a API Python do motor. A opção nativa do Ollama é a família de modelos Phonon.",
           },
           {
             q: 'Qual é a diferença entre Kokoro e Piper para um pipeline com Ollama?',
@@ -2399,13 +2399,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: 'Veredito',
         content:
-          'A falta de síntese de voz nativa no Ollama não é uma lacuna para contornar com um plugin — é uma decisão de design que mantém o Ollama focado em inferência de modelo de linguagem, e todo pipeline de voz construído sobre ele conecta um mecanismo separado. Para a maioria dos leitores, esse mecanismo deveria ser o [Piper](/pt/power-local-llm/piper-tts-review): custa quase nada em recursos ao lado de um LLM já em execução, se integra em uma linha a um script shell ou um subprocesso em Python, e roda em tempo real em hardware tão modesto quanto um Raspberry Pi. Se a qualidade de áudio do Piper não for suficiente, o [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) é o próximo passo com uso de recursos semelhante. Recorra ao [XTTS v2](/pt/power-local-llm/xtts-v2-review) ou ao [Chatterbox](https://github.com/resemble-ai/chatterbox) apenas quando a clonagem de voz for uma necessidade real, reserve uma GPU para isso, e — especificamente para o XTTS v2 — confirme que a licença CPML não comercial se encaixa no seu caso de uso antes de construir sobre ela. Na dúvida, instale o Piper primeiro: é a forma mais rápida de ouvir um modelo do Ollama falando, e trocar depois para um mecanismo mais pesado é uma mudança menor do que começar direto com ele.',
+          "Em um Mac com Apple Silicon, os modelos Phonon nativos do Ollama são o caminho mais curto para uma resposta falada; nos outros casos, você adiciona um motor separado. Para a maioria dos leitores, esse mecanismo deveria ser o [Piper](/pt/power-local-llm/piper-tts-review): custa quase nada em recursos ao lado de um LLM já em execução, se integra em uma linha a um script shell ou um subprocesso em Python, e roda em tempo real em hardware tão modesto quanto um Raspberry Pi. Se a qualidade de áudio do Piper não for suficiente, o [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) é o próximo passo com uso de recursos semelhante. Recorra ao [XTTS v2](/pt/power-local-llm/xtts-v2-review) ou ao [Chatterbox](https://github.com/resemble-ai/chatterbox) apenas quando a clonagem de voz for uma necessidade real, reserve uma GPU para isso, e — especificamente para o XTTS v2 — confirme que a licença CPML não comercial se encaixa no seu caso de uso antes de construir sobre ela. Na dúvida, instale o Piper primeiro: é a forma mais rápida de ouvir um modelo do Ollama falando, e trocar depois para um mecanismo mais pesado é uma mudança menor do que começar direto com ele.",
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Issue #11021 do GitHub do Ollama](https://github.com/ollama/ollama/issues/11021) — o pedido de funcionalidade para suporte nativo a TTS, fechado como duplicata de uma issue anterior que ainda está aberta.',
+          "[Blog do Ollama: Speech models in Ollama](https://ollama.com/blog/speech-models): anúncio do texto para fala nativo, 24 de outubro de 2026.",
           '[Documentação da API REST do Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md) — o endpoint `/api/generate` usado nos exemplos de pipeline deste guia.',
           '[maudoin/ollama-voice no GitHub](https://github.com/maudoin/ollama-voice) — um projeto comunitário que encadeia Whisper, Ollama e pyttsx3; 378 estrelas no momento desta publicação.',
           '[Cartão do modelo Kokoro-82M no Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — número de parâmetros, licença e arquitetura.',
@@ -2433,11 +2433,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Melhor TTS para Ollama (2026): adicione saída de voz ao seu LLM local',
       description:
-        'O Ollama não tem síntese de voz embutida. Compare Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox por uso de recursos, latência e licença para escolher o mecanismo TTS local certo para a saída do Ollama.',
+        "O Ollama tem texto para fala nativo com o Phonon em Macs com Apple Silicon. Compare com Piper, Kokoro, XTTS v2, Coqui TTS, Bark e Chatterbox.",
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-tts-for-ollama',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2465,7 +2465,7 @@ sf.write("response.wav", samples, sample_rate)`,
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -2473,11 +2473,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'أفضل محرك TTS لـ Ollama (2026): إضافة مخرجات صوتية إلى نموذج LLM محلي',
     seoTitle: 'أفضل TTS لـ Ollama 2026: مخرجات صوتية',
     intro:
-      'يشغّل Ollama نماذج اللغة الكبيرة محليًا ويعيد نصًا فقط — فهو لا يملك تحويل نص إلى كلام أو مخرجات صوتية مدمجة، وطلب إضافة دعم TTS أصلي ([GitHub issue #11021](https://github.com/ollama/ollama/issues/11021)) لا يزال دون حل حتى وقت كتابة هذا المقال، وقد أُغلق باعتباره نسخة مكررة من طلب أقدم لا يزال مفتوحًا. لجعل نموذج Ollama يتحدث، عليك توجيه مخرجاته النصية إلى محرك TTS محلي منفصل: تُعيد [واجهة REST API](https://github.com/ollama/ollama/blob/main/docs/api.md) الخاصة بـ Ollama استجابة بصيغة JSON، ويستخرج الكود النص من حقل `response`، ثم تُمرَّر هذه السلسلة النصية إلى واجهة سطر الأوامر أو واجهة Python لمحرك TTS لتوليد الصوت. يصنّف هذا الدليل محركات TTS المحلية الواقعية لهذا الاقتران — [Piper](/ar/power-local-llm/piper-tts-review) و[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) و[XTTS v2](/ar/power-local-llm/xtts-v2-review) و[Coqui TTS](/ar/power-local-llm/coqui-tts-review) و[Bark](/ar/power-local-llm/bark-tts-review) و[Chatterbox](https://github.com/resemble-ai/chatterbox) — وفق المعايير المهمة فعليًا عندما يتعين على محرك TTS مشاركة الجهاز نفسه مع نموذج LLM يعمل بالفعل: استهلاك الموارد، وزمن الاستجابة، وسهولة الربط، والترخيص.',
+      "أضاف Ollama في 24 أكتوبر 2026 ميزة تحويل النص إلى كلام عبر [نماذج Phonon](https://ollama.com/blog/speech-models)، وهي تعمل حاليًا على macOS مع Apple Silicon فقط، ويقول Ollama إن دعم Windows وLinux قادم قريبًا. لجعل نموذج Ollama يتحدث، عليك توجيه مخرجاته النصية إلى محرك TTS محلي منفصل: تُعيد [واجهة REST API](https://github.com/ollama/ollama/blob/main/docs/api.md) الخاصة بـ Ollama استجابة بصيغة JSON، ويستخرج الكود النص من حقل `response`، ثم تُمرَّر هذه السلسلة النصية إلى واجهة سطر الأوامر أو واجهة Python لمحرك TTS لتوليد الصوت. يصنّف هذا الدليل محركات TTS المحلية الواقعية لهذا الاقتران — [Piper](/ar/power-local-llm/piper-tts-review) و[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) و[XTTS v2](/ar/power-local-llm/xtts-v2-review) و[Coqui TTS](/ar/power-local-llm/coqui-tts-review) و[Bark](/ar/power-local-llm/bark-tts-review) و[Chatterbox](https://github.com/resemble-ai/chatterbox) — وفق المعايير المهمة فعليًا عندما يتعين على محرك TTS مشاركة الجهاز نفسه مع نموذج LLM يعمل بالفعل: استهلاك الموارد، وزمن الاستجابة، وسهولة الربط، والترخيص.",
     metaDescription:
-      'لا يملك Ollama تحويل نص إلى كلام مدمج. قارن بين Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox من حيث استهلاك الموارد وزمن الاستجابة والترخيص لاختيار محرك TTS المحلي المناسب لمخرجات Ollama.',
+      "يوفر Ollama تحويل النص إلى كلام عبر Phonon على أجهزة Mac بمعالج Apple Silicon. قارنه مع Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox.",
     twitterDescription:
-      'يولّد Ollama نصًا فقط — بلا TTS مدمج. إليك كيفية توجيه مخرجاته إلى محرك صوت محلي، مع مقارنة بين Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox لهذه المهمة.',
+      "أصبح Ollama يتحدث عبر Phonon على أجهزة Mac بمعالج Apple Silicon. وهنا مقارنة محركات TTS المحلية لـ Windows وLinux واستنساخ الصوت.",
     audience:
       'المطورون الذين يبنون مساعدًا صوتيًا محليًا، أو راويًا لكتاب صوتي لمخرجات نموذج LLM، أو أداة قراءة بصوت عالٍ لإمكانية الوصول فوق تثبيت Ollama قائم، ويحتاجون إلى اختيار محرك TTS لا ينافس نموذج LLM على الموارد.',
     readTime: '12 دقائق للقراءة',
@@ -2496,14 +2496,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**لا يملك Ollama تحويل نص إلى كلام مدمجًا — فهو يولّد نصًا فقط، لذا عليك توجيه هذا النص إلى محرك TTS محلي منفصل لإضافة مخرجات صوتية.** بالنسبة لمعظم إعدادات Ollama، يُعد [Piper](/ar/power-local-llm/piper-tts-review) الاقتران الأسهل: يعمل على CPU فقط، ويعمل بزمن حقيقي (حتى على Raspberry Pi)، ويضيف عبئًا شبه معدوم على الموارد فوق نموذج LLM الذي يعمل بالفعل. اختر [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) إذا أردت جودة صوت أعلى بشكل ملحوظ من نموذج لا يزال صغيرًا بـ82 مليون معامل، مرخّص بموجب Apache-2.0. اختر [XTTS v2](/ar/power-local-llm/xtts-v2-review) أو [Chatterbox](https://github.com/resemble-ai/chatterbox) فقط إذا كنت تحتاج تحديدًا إلى استنساخ الصوت وتستطيع تخصيص وحدة GPU بالإضافة إلى نموذج LLM لديك.',
+      "**يتضمن Ollama تحويلًا مدمجًا للنص إلى كلام عبر نماذج Phonon، لكنه حاليًا على أجهزة Mac بمعالج Apple Silicon فقط؛ أما على Windows وLinux فلا تزال تمرر نص Ollama إلى محرك TTS محلي منفصل.** بالنسبة لمعظم إعدادات Ollama، يُعد [Piper](/ar/power-local-llm/piper-tts-review) الاقتران الأسهل: يعمل على CPU فقط، ويعمل بزمن حقيقي (حتى على Raspberry Pi)، ويضيف عبئًا شبه معدوم على الموارد فوق نموذج LLM الذي يعمل بالفعل. اختر [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) إذا أردت جودة صوت أعلى بشكل ملحوظ من نموذج لا يزال صغيرًا بـ82 مليون معامل، مرخّص بموجب Apache-2.0. اختر [XTTS v2](/ar/power-local-llm/xtts-v2-review) أو [Chatterbox](https://github.com/resemble-ai/chatterbox) فقط إذا كنت تحتاج تحديدًا إلى استنساخ الصوت وتستطيع تخصيص وحدة GPU بالإضافة إلى نموذج LLM لديك.",
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل محرك TTS لاقترانه بـ Ollama؟',
         answer:
           'Piper هو أفضل محرك TTS افتراضي لاقترانه بـ Ollama في معظم إعدادات الصوت المحلية: يعمل على CPU فقط، ومرخّص بموجب GPL-3.0-or-later، ويعمل بزمن حقيقي على أجهزة متواضعة بما فيها Raspberry Pi، ويُدمج في خط أنابيب نصي باستدعاء واحد لسطر الأوامر — فهو لا ينافس Ollama على ذاكرة GPU. استخدم Kokoro بدلاً من ذلك إذا أردت جودة صوت مُدركة أعلى من نموذج لا يزال خفيفًا بـ82 مليون معامل، مرخّص بموجب Apache-2.0، ويعمل أيضًا دون GPU. استخدم XTTS v2 أو Chatterbox فقط إذا كان مشروعك يحتاج تحديدًا إلى استنساخ الصوت من مقطع مرجعي قصير — يحتاج كلاهما إلى GPU بجانب نموذج LLM للاستخدام بزمن حقيقي، وترخيص XTTS v2 (رخصة Coqui Public Model License) غير تجاري، بينما Chatterbox مرخّص بموجب MIT ومؤهل للاستخدام التجاري. استخدم Bark فقط للصوت غير الكلامي المعبّر (الضحك، التنهد، الصوت المحيطي) بدلاً من كونه الصوت الأساسي، لأن مستودعه العام لم يتلقَّ أي تعديلات (commits) منذ 5 أبريل 2024.',
         bullets: [
-          'لا يملك Ollama محرك TTS أصلي؛ طلب ميزة لذلك (GitHub issue #11021) لا يزال دون حل حتى وقت كتابة هذا المقال.',
+          "يوفر Ollama ميزة TTS مدمجة (Phonon) على أجهزة Mac بمعالج Apple Silicon منذ 24 أكتوبر 2026؛ ودعم Windows وLinux معلن لكنه لم يصدر بعد.",
           'Piper: GPL-3.0-or-later، CPU فقط، زمن حقيقي على Raspberry Pi — الاقتران الأقل تكلفة من حيث الموارد.',
           'Kokoro: Apache-2.0، 82 مليون معامل، متوافق مع CPU، جودة مُدركة أعلى من Piper وفق معايير الإصدار الخاصة به.',
           'XTTS v2: رخصة CPML غير تجارية، استنساخ الصوت من 6 ثوانٍ من الصوت، يُنصح باستخدام GPU.',
@@ -2533,15 +2533,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'لا يملك Ollama تحويل نص إلى كلام مدمجًا، لذا فإن إضافة مخرجات صوتية تعني توجيه رده النصي إلى محرك TTS محلي منفصل — Piper لأقل تكلفة موارد، وKokoro لجودة أعلى بحجم مماثل، وXTTS v2 أو Chatterbox لاستنساخ الصوت، وBark فقط للصوت غير الكلامي المعبّر.',
+            text: "على جهاز Mac بمعالج Apple Silicon يستطيع Ollama قراءة النص بنفسه عبر نموذج Phonon. وفي غير ذلك، أو إذا احتجت محركًا آخر، مرر الرد النصي إلى محرك TTS محلي منفصل: Piper لأقل استهلاك للموارد، وKokoro لجودة أعلى بحجم مشابه، وXTTS v2 أو Chatterbox لاستنساخ الصوت، وBark للأصوات التعبيرية غير الكلامية فقط.",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama هو الجزء الذي يفكّر ويكتب الرد؛ ومحرك TTS برنامج منفصل يحوّل هذا الرد المكتوب إلى صوت منطوق. أنت من يربط الاثنين بنفسك بضعة أسطر من الكود — لا يوجد زر واحد يؤدي المهمتين معًا.',
+            text: "يكتب Ollama الرد، ثم يحوله نموذج صوتي إلى صوت. على جهاز Mac بمعالج Apple Silicon يمكن لنموذج Phonon التابع لـ Ollama تنفيذ الخطوة الثانية. أما على Windows أو Linux فتربط برنامجًا صوتيًا منفصلًا ببضعة أسطر من الشيفرة.",
           },
         ],
         items: [
-          'يولّد Ollama نصًا فقط؛ طلب TTS أصلي (GitHub issue #11021) لا يزال دون حل حتى وقت كتابة هذا المقال.',
+          "تتطلب ميزة TTS المدمجة في Ollama (أي Phonon) حاليًا جهاز Mac بمعالج Apple Silicon وإصدار Ollama 0.40.11 أو أحدث.",
           'Piper هو الاقتران الأقل تكلفة من حيث الموارد: CPU فقط، زمن حقيقي حتى على Raspberry Pi، رخصة GPL-3.0-or-later.',
           'يستبدل Kokoro (82 مليون معامل، Apache-2.0) بعض السرعة بجودة صوت مُدركة أفضل بشكل ملحوظ.',
           'يستنسخ كل من XTTS v2 وChatterbox صوتًا من مقطع مرجعي قصير، لكن ترخيص XTTS v2 غير تجاري بينما Chatterbox مرخّص بموجب MIT.',
@@ -2559,14 +2559,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'هل يملك Ollama تحويل نص إلى كلام مدمج؟',
         content: [
-          '**لا — لا يملك Ollama تحويل نص إلى كلام أو مخرجات صوتية مدمجة.** [Ollama](https://ollama.com) هو بيئة تشغيل محلية لنماذج اللغة الكبيرة: يحمّل نموذجًا، ويعرضه عبر [واجهة REST API](https://github.com/ollama/ollama/blob/main/docs/api.md) محلية وواجهة سطر أوامر، ويعيد نصًا. إنه لا يولّد كلامًا، ولا يشتمل على أي نموذج TTS.',
-          'اقترحت issue على GitHub تطلب دعم TTS أصلي، [#11021](https://github.com/ollama/ollama/issues/11021)، تحميل نماذج توليد الصوت مباشرة وإضافة نقطة نهاية متوافقة مع OpenAI، `POST /v1/audio/speech`. أُغلقت باعتبارها نسخة مكررة من طلب أقدم لا يزال مفتوحًا (issue #5424) — حتى وقت كتابة هذا المقال، لم يُطلق Ollama محرك TTS أصلي، ولا يوجد جدول زمني ملتزم به لذلك.',
-          'لهذا السبب، يربط كل إعداد صوت محلي مبني على Ollama — مساعد صوتي، أو راوٍ لكتاب صوتي لمخرجات نموذج LLM، أو أداة قراءة بصوت عالٍ لإمكانية الوصول — نموذج Ollama بمحرك TTS **منفصل** بدلاً من الاعتماد على أي "وضع TTS خاص بـ Ollama". توجد بالفعل مشاريع مجتمعية للربط بهذا الغرض: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)، بـ378 نجمة على GitHub وقت كتابة هذا المقال، يربط Whisper للنسخ الصوتي، وOllama للرد، و`pyttsx3` — وهو غلاف حول الأصوات المدمجة في نظام التشغيل لديك، وليس نموذج TTS عصبيًا — للمخرجات. يوضّح هذا المشروع النمط؛ وهو ليس بحد ذاته توصية بجودة صوت pyttsx3، التي تتخلف عن كل محرك عصبي جرت مقارنته في هذا الدليل.',
+          "**نعم، على أجهزة Mac بمعالج Apple Silicon: يستطيع Ollama تحويل النص إلى كلام عبر Phonon، وهي عائلة نماذج صوتية صغيرة من Gradium.** وفقًا لـ [إعلان Ollama](https://ollama.com/blog/speech-models) بتاريخ 24 أكتوبر 2026، تحتاج إلى Ollama 0.40.11 أو أحدث؛ شغّل `ollama pull phonon` ثم `ollama run phonon \"Hello from Ollama.\"`. ودعم Windows وLinux قادم قريبًا بحسب الإعلان.",
+          "يعمل Phonon أيضًا مع نقطة النهاية `/v1/audio/speech` المتوافقة مع OpenAI. النموذج الافتراضي `phonon` يتحدث الإنجليزية وهو مرخص بموجب Apache 2.0. أما نماذج 40M للفرنسية والألمانية والإسبانية والبرتغالية والنسخة متعددة اللغات فمرخصة بموجب CC BY-NC 4.0 الذي يقصرها على الاستخدام غير التجاري. ولا تشمل اللغات المعلنة اللغة العربية.",
+          "يظل محرك TTS **المنفصل** هو الحل على Windows وLinux، وللغات التي لا يغطيها Phonon (ومنها العربية)، أو عندما تريد أصوات محرك بعينه أو استنساخ الصوت فيه. توجد بالفعل مشاريع مجتمعية للربط بهذا الغرض: [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)، بـ378 نجمة على GitHub وقت كتابة هذا المقال، يربط Whisper للنسخ الصوتي، وOllama للرد، و`pyttsx3` — وهو غلاف حول الأصوات المدمجة في نظام التشغيل لديك، وليس نموذج TTS عصبيًا — للمخرجات. يوضّح هذا المشروع النمط؛ وهو ليس بحد ذاته توصية بجودة صوت pyttsx3، التي تتخلف عن كل محرك عصبي جرت مقارنته في هذا الدليل.",
         ],
         faqs: [
           {
             q: 'هل توجد ميزة تحويل نص إلى كلام رسمية في Ollama؟',
-            a: 'لا. يولّد Ollama نصًا فقط. طلب ميزة مجتمعي لإضافة دعم TTS أصلي (GitHub issue #11021) لا يزال دون حل حتى وقت كتابة هذا المقال، وقد أُغلق باعتباره نسخة مكررة من طلب أقدم لا يزال مفتوحًا. تتطلب المخرجات الصوتية توجيه رد Ollama النصي إلى محرك TTS منفصل.',
+            a: "نعم. أضاف Ollama توليد الكلام عبر نماذج Phonon في 24 أكتوبر 2026. ويعمل حاليًا على أجهزة Mac بمعالج Apple Silicon مع Ollama 0.40.11 أو أحدث، ويقول Ollama إن دعم Windows وLinux قادم قريبًا.",
           },
         ],
       },
@@ -2574,7 +2574,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'كيفية توجيه مخرجات Ollama إلى محرك TTS محلي',
         content: [
-          '**يتبع كل خط أنابيب يجمع Ollama وTTS الخطوات الأربع نفسها: طلب نص من Ollama، واستخراج ذلك النص من استجابة JSON، وتمريره إلى محرك TTS، وتشغيل الصوت الناتج أو حفظه.** لا يوجد تكامل رسمي بين Ollama وأي محرك TTS — هذا كود ربط تكتبه بنفسك، عادةً أقل من 20 سطرًا.',
+          "**يتبع خط العمل مع محرك TTS خارجي أربع خطوات: اطلب النص من Ollama، واستخرجه من استجابة JSON، ومرره إلى محرك TTS، ثم شغّل الصوت أو احفظه.** بالنسبة للمحركات في هذا الدليل تكتب شيفرة الربط بنفسك، وهي عادة أقل من 20 سطرًا. ولا تحتاج إليها مع نموذج Phonon المدمج.",
         ],
         numberedItems: [
           { title: 'شغّل Ollama واسحب نموذجًا', whyItMatters: 'يجب أن يكون Ollama يعمل بالفعل (`ollama serve`، أو تطبيق سطح المكتب) مع نموذج واحد على الأقل تم سحبه (`ollama pull llama3.1`) قبل أن يتمكن من الرد على الطلبات عبر واجهة REST API الخاصة به.' },
@@ -2609,7 +2609,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: 'استبدل خطوة التوليد الصوتي بأي محرك من هذا الدليل — لا يتغير نصف Ollama في خط الأنابيب (الخطوتان 1-2) أبدًا. تقبل واجهة سطر أوامر Piper النص عبر stdin؛ بينما تعرض Kokoro وXTTS v2 وChatterbox وBark ومجموعة أدوات Coqui TTS جميعها واجهة Python بدلاً من ذلك. راجع مراجعة كل محرك، المرتبطة في المقارنة أدناه، للحصول على أوامر التثبيت وواجهة API الدقيقة.',
         items: [
-          '**لا تعرف واجهة API الخاصة بـ Ollama، ولا تهتم، بما يحدث لمخرجاتها النصية.** لا يوجد callback أو webhook أو نظام إضافات (plugin) يربط Ollama بمحرك TTS — الكود الخاص بك هو الشيء الوحيد الذي يربط بينهما.',
+          "**مع المحرك الخارجي، شيفرتك هي التي تربط خرج Ollama النصي بتوليد الصوت.** وتُستثنى نماذج Phonon المدمجة لأن Ollama يشغلها بنفسه.",
           '**يقلّل وضع البث (`"stream": true`) زمن الاستجابة المُدرك** عبر إعادة الرموز (tokens) أثناء توليدها، مما يتيح لك البدء بتوليد صوت الجملة الأولى قبل أن ينهي النموذج ردّه الكامل — مفيد للمساعدات الصوتية التفاعلية، وأكثر تعقيدًا في التنفيذ من المثال غير المُبثّ أعلاه.',
         ],
       },
@@ -2709,7 +2709,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'هل يملك Ollama تحويل نص إلى كلام مدمج؟',
-            a: 'لا. يولّد Ollama نصًا فقط ولا يملك مخرجات صوتية أصلية. طلب ميزة على GitHub لدعم TTS أصلي (issue #11021) لا يزال دون حل حتى وقت كتابة هذا المقال. تتطلب المخرجات الصوتية توجيه رد Ollama النصي إلى محرك TTS محلي منفصل.',
+            a: "نعم، على أجهزة Mac بمعالج Apple Silicon. منذ 24 أكتوبر 2026 يستطيع Ollama توليد الكلام عبر نماذج Phonon (إصدار 0.40.11 أو أحدث). أما على Windows وLinux فتمرر النص حاليًا إلى محرك TTS محلي منفصل.",
           },
           {
             q: 'ما هو أفضل محرك TTS لاقترانه بـ Ollama؟',
@@ -2733,7 +2733,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'هل يوجد تكامل رسمي بين Ollama وأي محرك TTS؟',
-            a: 'لا. لا يوجد إضافة (plugin) رسمية أو callback أو جسر مدمج يربط Ollama بأي محرك TTS. كل اقتران موصوف في هذا الدليل هو كود ربط تكتبه بنفسك — عادةً أقل من 20 سطرًا يستدعي واجهة REST API الخاصة بـ Ollama ثم واجهة سطر الأوامر أو واجهة Python الخاصة بمحرك TTS.',
+            a: "ليس للمحركات المقارنة هنا: عليك ربطها بنفسك، عادة بأقل من 20 سطرًا تستدعي واجهة REST في Ollama ثم أداة المحرك أو واجهته في Python. أما خيار Ollama المدمج فهو عائلة نماذج Phonon.",
           },
           {
             q: 'ما الفرق بين Kokoro وPiper لخط أنابيب مع Ollama؟',
@@ -2749,13 +2749,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'غياب تحويل النص إلى كلام الأصلي في Ollama ليس ثغرة يجب التحايل عليها بإضافة — إنه قرار تصميمي يبقي Ollama مركّزًا على استدلال نماذج اللغة، وكل خط أنابيب صوتي مبني عليه يربط محركًا منفصلًا. لمعظم القراء، ينبغي أن يكون هذا المحرك [Piper](/ar/power-local-llm/piper-tts-review): يكلّف موارد شبه معدومة بجانب نموذج LLM يعمل بالفعل، ويُربط بسطر واحد في سكربت shell أو عملية فرعية بلغة Python، ويعمل بزمن حقيقي على أجهزة متواضعة مثل Raspberry Pi. إذا لم تكن جودة صوت Piper كافية، فإن [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) هو الخطوة التالية باستهلاك موارد مماثل. لا تلجأ إلى [XTTS v2](/ar/power-local-llm/xtts-v2-review) أو [Chatterbox](https://github.com/resemble-ai/chatterbox) إلا عندما يكون استنساخ الصوت حاجة حقيقية، وخصص GPU لذلك، وتأكد — خصوصًا بالنسبة لـXTTS v2 — من أن رخصة CPML غير التجارية تناسب حالة استخدامك قبل البناء عليها. عند الشك، ثبّت Piper أولاً: إنه أسرع طريقة لسماع نموذج Ollama يتحدث، والانتقال لاحقًا إلى محرك أثقل تغيير أصغر من البدء به مباشرة.',
+          "على جهاز Mac بمعالج Apple Silicon تُعد نماذج Phonon المدمجة في Ollama أقصر طريق إلى رد منطوق، وفي غير ذلك تضيف محركًا منفصلًا. لمعظم القراء، ينبغي أن يكون هذا المحرك [Piper](/ar/power-local-llm/piper-tts-review): يكلّف موارد شبه معدومة بجانب نموذج LLM يعمل بالفعل، ويُربط بسطر واحد في سكربت shell أو عملية فرعية بلغة Python، ويعمل بزمن حقيقي على أجهزة متواضعة مثل Raspberry Pi. إذا لم تكن جودة صوت Piper كافية، فإن [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) هو الخطوة التالية باستهلاك موارد مماثل. لا تلجأ إلى [XTTS v2](/ar/power-local-llm/xtts-v2-review) أو [Chatterbox](https://github.com/resemble-ai/chatterbox) إلا عندما يكون استنساخ الصوت حاجة حقيقية، وخصص GPU لذلك، وتأكد — خصوصًا بالنسبة لـXTTS v2 — من أن رخصة CPML غير التجارية تناسب حالة استخدامك قبل البناء عليها. عند الشك، ثبّت Piper أولاً: إنه أسرع طريقة لسماع نموذج Ollama يتحدث، والانتقال لاحقًا إلى محرك أثقل تغيير أصغر من البدء به مباشرة.",
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[GitHub issue #11021 الخاص بـ Ollama](https://github.com/ollama/ollama/issues/11021) — طلب الميزة لدعم TTS أصلي، أُغلق باعتباره نسخة مكررة من issue أقدم لا يزال مفتوحًا.',
+          "[مدونة Ollama: ‏Speech models in Ollama](https://ollama.com/blog/speech-models) — إعلان ميزة تحويل النص إلى كلام المدمجة، 24 أكتوبر 2026.",
           '[توثيق واجهة REST API الخاصة بـ Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md) — نقطة النهاية `/api/generate` المستخدمة في أمثلة خط الأنابيب في هذا الدليل.',
           '[maudoin/ollama-voice على GitHub](https://github.com/maudoin/ollama-voice) — مشروع مجتمعي يربط Whisper وOllama وpyttsx3؛ 378 نجمة وقت كتابة هذا المقال.',
           '[بطاقة نموذج Kokoro-82M على Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — عدد المعاملات، والترخيص، والبنية.',
@@ -2783,11 +2783,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'أفضل محرك TTS لـ Ollama (2026): إضافة مخرجات صوتية إلى نموذج LLM محلي',
       description:
-        'لا يملك Ollama تحويل نص إلى كلام مدمج. قارن بين Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox من حيث استهلاك الموارد وزمن الاستجابة والترخيص لاختيار محرك TTS المحلي المناسب لمخرجات Ollama.',
+        "يوفر Ollama تحويل النص إلى كلام عبر Phonon على أجهزة Mac بمعالج Apple Silicon. قارنه مع Piper وKokoro وXTTS v2 وCoqui TTS وBark وChatterbox.",
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-tts-for-ollama',
       inLanguage: 'ar',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2815,7 +2815,7 @@ sf.write("response.wav", samples, sample_rate)`,
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -2823,11 +2823,11 @@ sf.write("response.wav", samples, sample_rate)`,
     title: 'Ollama에 가장 적합한 TTS(2026년): 로컬 LLM에 음성 출력 추가하기',
     seoTitle: 'Ollama 최적 TTS 2026: 음성 출력 추가',
     intro:
-      'Ollama는 대규모 언어 모델을 로컬에서 실행하고 텍스트를 반환합니다. 텍스트 음성 변환(TTS)이나 오디오 출력 기능은 내장되어 있지 않으며, 네이티브 TTS 지원을 요청하는 사안([GitHub 이슈 #11021](https://github.com/ollama/ollama/issues/11021))은 본 글 작성 시점까지 해결되지 않은 채, 여전히 열려 있는 더 오래된 요청의 중복으로 종료되었습니다. Ollama 모델이 말하게 하려면 텍스트 출력을 별도의 로컬 TTS 엔진으로 전달해야 합니다. Ollama의 [REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)는 JSON 응답을 반환하고, 코드에서 `response` 필드의 텍스트를 추출한 뒤, 이 문자열을 TTS 엔진의 CLI나 Python API에 전달해 오디오를 합성합니다. 이 가이드는 이러한 조합에 현실적으로 쓸 수 있는 로컬 TTS 엔진—[Piper](/ko/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/ko/power-local-llm/xtts-v2-review), [Coqui TTS](/ko/power-local-llm/coqui-tts-review), [Bark](/ko/power-local-llm/bark-tts-review), [Chatterbox](https://github.com/resemble-ai/chatterbox)—를 이미 실행 중인 LLM과 같은 머신을 공유할 때 실제로 중요한 기준인 리소스 사용량, 지연 시간, 연동 용이성, 라이선스를 기준으로 순위를 매깁니다.',
+      "Ollama는 2026년 10월 24일 [Phonon 음성 모델](https://ollama.com/blog/speech-models)로 텍스트 음성 변환 기능을 내장했습니다. 현재는 Apple Silicon을 탑재한 macOS에서만 작동하며, Windows와 Linux 지원은 곧 제공될 예정이라고 밝혔습니다. Ollama 모델이 말하게 하려면 텍스트 출력을 별도의 로컬 TTS 엔진으로 전달해야 합니다. Ollama의 [REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)는 JSON 응답을 반환하고, 코드에서 `response` 필드의 텍스트를 추출한 뒤, 이 문자열을 TTS 엔진의 CLI나 Python API에 전달해 오디오를 합성합니다. 이 가이드는 이러한 조합에 현실적으로 쓸 수 있는 로컬 TTS 엔진—[Piper](/ko/power-local-llm/piper-tts-review), [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), [XTTS v2](/ko/power-local-llm/xtts-v2-review), [Coqui TTS](/ko/power-local-llm/coqui-tts-review), [Bark](/ko/power-local-llm/bark-tts-review), [Chatterbox](https://github.com/resemble-ai/chatterbox)—를 이미 실행 중인 LLM과 같은 머신을 공유할 때 실제로 중요한 기준인 리소스 사용량, 지연 시간, 연동 용이성, 라이선스를 기준으로 순위를 매깁니다.",
     metaDescription:
-      'Ollama에는 텍스트 음성 변환 기능이 내장되어 있지 않습니다. Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox를 리소스 사용량, 지연 시간, 라이선스 기준으로 비교하여 Ollama 출력에 연결할 로컬 TTS 엔진을 선택하세요.',
+      "Ollama는 Apple Silicon Mac에서 Phonon으로 음성 변환을 지원합니다. Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox와 비교합니다.",
     twitterDescription:
-      'Ollama는 텍스트만 생성합니다—내장 TTS는 없습니다. 출력을 로컬 음성 엔진으로 전달하는 방법과 이를 위한 Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox 비교를 소개합니다.',
+      "Ollama가 Apple Silicon Mac에서 Phonon으로 말합니다. Windows, Linux, 음성 복제용 로컬 TTS 엔진도 비교합니다.",
     audience:
       '기존 Ollama 설치 위에 로컬 음성 어시스턴트, LLM 출력용 오디오북 내레이터, 또는 접근성을 위한 소리 내어 읽기 도구를 구축하는 개발자로, LLM과 리소스를 놓고 경쟁하지 않는 TTS 엔진을 선택해야 하는 분들.',
     readTime: '12분 읽기',
@@ -2846,14 +2846,14 @@ sf.write("response.wav", samples, sample_rate)`,
     current_models_mentioned: ['Piper', 'Kokoro', 'XTTS v2', 'Coqui TTS', 'Bark', 'Chatterbox'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU', 'Raspberry Pi'],
     leadAnswerBlock:
-      '**Ollama에는 텍스트 음성 변환 기능이 내장되어 있지 않습니다. 텍스트만 생성하므로, 음성 출력을 추가하려면 이 텍스트를 별도의 로컬 TTS 엔진으로 전달해야 합니다.** 대부분의 Ollama 환경에서는 [Piper](/ko/power-local-llm/piper-tts-review)가 가장 쉬운 조합입니다. CPU만으로 동작하고, Raspberry Pi에서도 실시간으로 작동하며, 이미 실행 중인 LLM 위에 거의 리소스 부담을 추가하지 않습니다. Apache-2.0 라이선스의 여전히 작은 8,200만 파라미터 모델에서 눈에 띄게 더 나은 음성 품질을 원한다면 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)를 선택하세요. [XTTS v2](/ko/power-local-llm/xtts-v2-review)나 [Chatterbox](https://github.com/resemble-ai/chatterbox)는 음성 복제가 특별히 필요하고 LLM 외에 GPU를 추가로 할당할 수 있는 경우에만 선택하십시오.',
+      "**Ollama에는 Phonon 모델을 이용한 내장 음성 변환 기능이 있지만 현재는 Apple Silicon Mac에서만 됩니다. Windows와 Linux에서는 여전히 Ollama의 텍스트를 별도의 로컬 TTS 엔진에 전달해야 합니다.** 대부분의 Ollama 환경에서는 [Piper](/ko/power-local-llm/piper-tts-review)가 가장 쉬운 조합입니다. CPU만으로 동작하고, Raspberry Pi에서도 실시간으로 작동하며, 이미 실행 중인 LLM 위에 거의 리소스 부담을 추가하지 않습니다. Apache-2.0 라이선스의 여전히 작은 8,200만 파라미터 모델에서 눈에 띄게 더 나은 음성 품질을 원한다면 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)를 선택하세요. [XTTS v2](/ko/power-local-llm/xtts-v2-review)나 [Chatterbox](https://github.com/resemble-ai/chatterbox)는 음성 복제가 특별히 필요하고 LLM 외에 GPU를 추가로 할당할 수 있는 경우에만 선택하십시오.",
     quickAnswerTop: {
       ko: {
         question: 'Ollama와 조합하기에 가장 적합한 TTS 엔진은 무엇입니까?',
         answer:
           '대부분의 로컬 음성 환경에서 Piper는 Ollama와 조합하기에 가장 적합한 기본 TTS 엔진입니다. CPU만으로 동작하고, GPL-3.0-or-later 라이선스이며, Raspberry Pi를 포함한 보급형 하드웨어에서도 실시간으로 동작하고, CLI 호출 한 번으로 텍스트 파이프라인에 연결할 수 있어 GPU 메모리를 두고 Ollama와 경쟁하지 않습니다. GPU 없이도 동작하는, 여전히 가벼운 8,200만 파라미터 Apache-2.0 라이선스 모델에서 더 높은 체감 음질을 원한다면 대신 Kokoro를 사용하십시오. XTTS v2나 Chatterbox는 프로젝트에 짧은 참조 클립으로부터의 음성 복제가 특별히 필요한 경우에만 사용하십시오. 두 엔진 모두 실시간 사용을 위해 LLM 외에 GPU가 필요하며, XTTS v2의 라이선스(Coqui Public Model License)는 비상업용인 반면 Chatterbox는 MIT 라이선스로 상업적 사용이 가능합니다. Bark는 공개 저장소가 2024년 4월 5일 이후 커밋이 없으므로, 주요 음성이 아니라 표현력이 풍부한 비언어 오디오(웃음, 한숨, 주변음)에만 사용하십시오.',
         bullets: [
-          'Ollama에는 네이티브 TTS가 없으며, 이를 요청하는 기능 요청(GitHub 이슈 #11021)은 본 글 작성 시점까지 해결되지 않았습니다.',
+          "Ollama는 2026년 10월 24일부터 Apple Silicon Mac에서 내장 TTS(Phonon)를 제공합니다. Windows와 Linux는 예고되었지만 아직 출시되지 않았습니다.",
           'Piper: GPL-3.0-or-later, CPU 전용, Raspberry Pi에서도 실시간—리소스 비용이 가장 낮은 조합입니다.',
           'Kokoro: Apache-2.0, 8,200만 파라미터, CPU 지원, 자체 출시 벤치마크 기준 Piper보다 체감 품질이 높습니다.',
           'XTTS v2: 비상업용 CPML 라이선스, 6초 오디오로부터 음성 복제, GPU 권장.',
@@ -2883,15 +2883,15 @@ sf.write("response.wav", samples, sample_rate)`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ollama에는 텍스트 음성 변환 기능이 내장되어 있지 않으므로, 음성 출력을 추가한다는 것은 텍스트 응답을 별도의 로컬 TTS 엔진으로 전달한다는 의미입니다. 리소스 비용이 가장 낮은 Piper, 비슷한 규모에서 더 높은 품질을 제공하는 Kokoro, 음성 복제를 위한 XTTS v2나 Chatterbox, 표현력이 풍부한 비언어 오디오만을 위한 Bark 중에서 선택할 수 있습니다.',
+            text: "Apple Silicon Mac에서는 Ollama가 Phonon 모델로 직접 텍스트를 읽어 줄 수 있습니다. 그 밖의 환경이나 다른 엔진이 필요하면 텍스트 응답을 별도의 로컬 TTS 엔진에 전달하세요. 자원 사용이 가장 적은 것은 Piper, 비슷한 부담에 더 좋은 음질은 Kokoro, 음성 복제는 XTTS v2나 Chatterbox, Bark는 말이 아닌 표현음에만 적합합니다.",
           },
           {
             type: 'plain-terms',
-            text: 'Ollama는 생각하고 응답을 작성하는 부분이고, TTS 엔진은 그 작성된 응답을 발화 오디오로 바꾸는 별도의 프로그램입니다. 두 가지를 코드 몇 줄로 직접 연결해야 하며, 두 가지를 모두 처리하는 단일 버튼은 존재하지 않습니다.',
+            text: "Ollama가 답변을 쓰고 음성 모델이 이를 소리로 바꿉니다. Apple Silicon Mac에서는 Ollama 자체의 Phonon 모델이 두 번째 단계를 맡을 수 있습니다. Windows나 Linux에서는 몇 줄의 코드로 별도의 음성 프로그램을 연결합니다.",
           },
         ],
         items: [
-          'Ollama는 텍스트만 생성하며, 네이티브 TTS 요청(GitHub 이슈 #11021)은 본 글 작성 시점까지 해결되지 않았습니다.',
+          "Ollama의 내장 TTS(Phonon)는 현재 Apple Silicon Mac과 Ollama 0.40.11 이상이 필요합니다.",
           'Piper는 리소스 비용이 가장 낮은 조합입니다. CPU 전용이며, Raspberry Pi에서도 실시간으로 동작하고, GPL-3.0-or-later 라이선스입니다.',
           'Kokoro(8,200만 파라미터, Apache-2.0)는 약간의 속도를 희생하는 대신 눈에 띄게 더 나은 체감 음성 품질을 제공합니다.',
           'XTTS v2와 Chatterbox는 모두 짧은 참조 클립으로부터 음성을 복제하지만, XTTS v2의 라이선스는 비상업용인 반면 Chatterbox는 MIT 라이선스입니다.',
@@ -2909,14 +2909,14 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'ollama-tts-gap',
         title: 'Ollama에 텍스트 음성 변환이 내장되어 있습니까?',
         content: [
-          '**아니요—Ollama에는 텍스트 음성 변환이나 오디오 출력 기능이 내장되어 있지 않습니다.** [Ollama](https://ollama.com)는 대규모 언어 모델을 위한 로컬 실행 환경입니다. 모델을 로드하고, 로컬 [REST API](https://github.com/ollama/ollama/blob/main/docs/api.md)와 CLI로 이를 노출하며, 텍스트를 반환합니다. 음성을 합성하지 않으며, 어떤 TTS 모델도 함께 제공하지 않습니다.',
-          '네이티브 TTS 지원을 요청하는 GitHub 이슈 [#11021](https://github.com/ollama/ollama/issues/11021)은 오디오 생성 모델을 직접 로드하고 OpenAI 호환 엔드포인트 `POST /v1/audio/speech`를 추가하는 방안을 제안했습니다. 이는 여전히 열려 있는 더 오래된 요청(이슈 #5424)의 중복으로 종료되었습니다. 본 글 작성 시점까지 Ollama는 네이티브 TTS를 출시하지 않았으며, 확정된 일정도 없습니다.',
-          '이런 이유로 Ollama를 기반으로 한 모든 로컬 음성 환경—음성 어시스턴트, LLM 출력용 오디오북 내레이터, 접근성을 위한 소리 내어 읽기 도구—은 단일한 "Ollama TTS 모드"에 의존하는 대신 Ollama를 **별도의** TTS 엔진에 연결합니다. 이를 위한 커뮤니티 연결 프로젝트는 이미 존재합니다. 본 글 작성 시점 기준 GitHub 스타 378개를 보유한 [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)는 텍스트 변환에는 Whisper를, 응답에는 Ollama를, 출력에는 신경망 TTS 모델이 아니라 운영체제에 내장된 음성을 감싸는 래퍼인 `pyttsx3`를 연결합니다. 이 프로젝트는 연결 패턴을 보여줄 뿐, pyttsx3의 음질을 추천하는 것은 아닙니다. 이 가이드에서 비교한 모든 신경망 엔진보다 음질이 떨어집니다.',
+          "**네, Apple Silicon Mac에서 가능합니다. Ollama는 Gradium의 소형 음성 모델 제품군 Phonon으로 텍스트를 음성으로 바꿀 수 있습니다.** 2026년 10월 24일 [Ollama 발표](https://ollama.com/blog/speech-models)에 따르면 Ollama 0.40.11 이상이 필요합니다. `ollama pull phonon`을 실행한 뒤 `ollama run phonon \"Hello from Ollama.\"`을 실행하세요. Windows와 Linux 지원은 곧 제공될 예정입니다.",
+          "Phonon은 OpenAI 호환 `/v1/audio/speech` 엔드포인트에서도 작동합니다. 기본 `phonon` 모델은 영어를 말하며 Apache 2.0 라이선스입니다. 프랑스어, 독일어, 스페인어, 포르투갈어 및 다국어 40M 모델은 CC BY-NC 4.0 라이선스로 비상업적 용도로만 쓸 수 있습니다. 발표된 지원 언어에 한국어는 없습니다.",
+          "Windows와 Linux, Phonon이 지원하지 않는 언어(한국어 포함), 특정 엔진의 목소리나 음성 복제가 필요한 경우에는 여전히 **별도의** TTS 엔진을 사용합니다. 이를 위한 커뮤니티 연결 프로젝트는 이미 존재합니다. 본 글 작성 시점 기준 GitHub 스타 378개를 보유한 [maudoin/ollama-voice](https://github.com/maudoin/ollama-voice)는 텍스트 변환에는 Whisper를, 응답에는 Ollama를, 출력에는 신경망 TTS 모델이 아니라 운영체제에 내장된 음성을 감싸는 래퍼인 `pyttsx3`를 연결합니다. 이 프로젝트는 연결 패턴을 보여줄 뿐, pyttsx3의 음질을 추천하는 것은 아닙니다. 이 가이드에서 비교한 모든 신경망 엔진보다 음질이 떨어집니다.",
         ],
         faqs: [
           {
             q: 'Ollama에 공식적인 텍스트 음성 변환 기능이 있습니까?',
-            a: '없습니다. Ollama는 텍스트만 생성합니다. 네이티브 TTS 지원을 추가해달라는 커뮤니티 기능 요청(GitHub 이슈 #11021)은 본 글 작성 시점까지 해결되지 않았으며, 여전히 열려 있는 더 오래된 요청의 중복으로 종료되었습니다. 음성 출력을 위해서는 Ollama의 텍스트 응답을 별도의 TTS 엔진으로 전달해야 합니다.',
+            a: "네. Ollama는 2026년 10월 24일 Phonon 모델을 이용한 음성 생성을 추가했습니다. 현재 Apple Silicon Mac에서 Ollama 0.40.11 이상으로 작동하며, Windows와 Linux 지원은 곧 제공될 예정입니다.",
           },
         ],
       },
@@ -2924,7 +2924,7 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'how-it-works',
         title: 'Ollama 출력을 로컬 TTS 엔진으로 전달하는 방법',
         content: [
-          '**Ollama와 TTS를 결합하는 모든 파이프라인은 동일한 네 단계를 따릅니다. Ollama에 텍스트를 요청하고, JSON 응답에서 그 텍스트를 추출하고, TTS 엔진에 전달하고, 생성된 오디오를 재생하거나 저장합니다.** Ollama와 어떤 TTS 엔진 사이에도 공식적인 통합은 존재하지 않습니다. 이는 직접 작성하는 연결 코드로, 보통 20줄 미만입니다.',
+          "**외부 TTS 엔진을 쓰는 파이프라인은 네 단계입니다. Ollama에 텍스트를 요청하고, JSON 응답에서 추출해, TTS 엔진에 전달한 뒤, 오디오를 재생하거나 저장합니다.** 이 가이드의 엔진은 이 연결 코드를 직접 작성해야 하며 보통 20줄 미만입니다. 내장 Phonon 모델을 쓰면 필요 없습니다.",
         ],
         numberedItems: [
           { title: 'Ollama를 시작하고 모델을 내려받는다', whyItMatters: 'REST API를 통해 요청에 응답할 수 있으려면 Ollama가 이미 실행 중이어야 하고(`ollama serve` 또는 데스크톱 앱), 최소한 하나의 모델이 내려받아져 있어야 합니다(`ollama pull llama3.1`).' },
@@ -2959,7 +2959,7 @@ sf.write("response.wav", samples, sample_rate)`,
         codeLanguage: 'bash',
         note: '합성 단계는 이 가이드의 어떤 엔진으로도 교체할 수 있습니다. 파이프라인의 Ollama 쪽 절반(1~2단계)은 절대 바뀌지 않습니다. Piper의 CLI는 표준 입력으로 텍스트를 받아들이는 반면, Kokoro, XTTS v2, Chatterbox, Bark, Coqui TTS 툴킷은 모두 대신 Python API를 제공합니다. 정확한 설치 및 API 명령은 아래 비교표에 링크된 각 엔진의 리뷰를 참고하십시오.',
         items: [
-          '**Ollama의 API는 자신의 텍스트 출력이 이후 어떻게 쓰이는지 알지도, 관여하지도 않습니다.** Ollama를 TTS 엔진에 연결하는 콜백, 웹훅, 플러그인 시스템은 존재하지 않으며, 둘을 연결하는 것은 오직 직접 작성한 코드뿐입니다.',
+          "**외부 엔진을 쓸 때는 직접 작성한 코드가 Ollama의 텍스트 출력과 음성 합성을 연결합니다.** 내장 Phonon 모델은 Ollama가 직접 실행하므로 예외입니다.",
           '**스트리밍 모드(`"stream": true`)는 토큰이 생성되는 대로 반환함으로써 체감 지연 시간을 줄여줍니다.** 모델이 전체 응답을 완료하기 전에 첫 문장의 오디오 합성을 시작할 수 있어 대화형 음성 어시스턴트에 유용하지만, 위의 비스트리밍 예제보다 구현이 더 복잡합니다.',
         ],
       },
@@ -3059,7 +3059,7 @@ sf.write("response.wav", samples, sample_rate)`,
         faqs: [
           {
             q: 'Ollama에 텍스트 음성 변환이 내장되어 있습니까?',
-            a: '아니요. Ollama는 텍스트만 생성하며 네이티브 오디오 출력이 없습니다. 네이티브 TTS를 요청하는 GitHub 기능 요청(이슈 #11021)은 본 글 작성 시점까지 해결되지 않았습니다. 음성 출력을 위해서는 Ollama의 텍스트 응답을 별도의 로컬 TTS 엔진으로 전달해야 합니다.',
+            a: "네, Apple Silicon Mac에서 가능합니다. 2026년 10월 24일부터 Ollama는 Phonon 모델로 음성을 생성할 수 있습니다(Ollama 0.40.11 이상). Windows와 Linux에서는 현재 텍스트를 별도의 로컬 TTS 엔진에 전달해야 합니다.",
           },
           {
             q: 'Ollama와 조합하기에 가장 적합한 TTS 엔진은 무엇입니까?',
@@ -3083,7 +3083,7 @@ sf.write("response.wav", samples, sample_rate)`,
           },
           {
             q: 'Ollama와 어떤 TTS 엔진 사이에 공식적인 통합이 있습니까?',
-            a: '없습니다. Ollama를 어떤 TTS 엔진에든 연결하는 공식 플러그인, 콜백, 내장 브리지는 존재하지 않습니다. 이 가이드에서 설명한 모든 조합은 직접 작성하는 연결 코드이며, 일반적으로 Ollama의 REST API를 호출한 뒤 TTS 엔진 자체의 CLI나 Python API를 호출하는 20줄 미만의 코드입니다.',
+            a: "여기서 비교한 엔진에는 없습니다. Ollama의 REST API를 호출한 다음 엔진의 CLI나 Python API를 호출하는 코드(보통 20줄 미만)로 직접 연결합니다. Ollama의 자체 내장 옵션은 Phonon 모델 제품군입니다.",
           },
           {
             q: 'Ollama 파이프라인에서 Kokoro와 Piper의 차이는 무엇입니까?',
@@ -3099,13 +3099,13 @@ sf.write("response.wav", samples, sample_rate)`,
         id: 'verdict',
         title: '결론',
         content:
-          'Ollama에 네이티브 텍스트 음성 변환 기능이 없는 것은 플러그인으로 우회해야 할 결함이 아닙니다. 이는 Ollama를 언어 모델 추론에 집중시키는 설계상의 선택이며, 그 위에 구축되는 모든 음성 파이프라인은 별도의 엔진을 연결합니다. 대부분의 독자에게는 그 엔진이 [Piper](/ko/power-local-llm/piper-tts-review)여야 합니다. 이미 실행 중인 LLM 옆에서 거의 리소스를 소비하지 않고, 셸 스크립트나 Python 서브프로세스에 한 줄로 연동되며, Raspberry Pi만큼 보급형인 하드웨어에서도 실시간으로 동작합니다. Piper의 음질로 충분하지 않다면 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)가 비슷한 리소스 사용량에서 다음 단계가 됩니다. [XTTS v2](/ko/power-local-llm/xtts-v2-review)나 [Chatterbox](https://github.com/resemble-ai/chatterbox)는 음성 복제가 실제로 필요한 경우에만 사용하고, 이를 위한 GPU 예산을 확보하며, 특히 XTTS v2의 경우 구축을 시작하기 전에 비상업용 CPML 라이선스가 자신의 사용 사례에 맞는지 확인하십시오. 확신이 서지 않는다면 우선 Piper를 설치하십시오. Ollama 모델이 말하는 것을 가장 빨리 들을 수 있는 방법이며, 나중에 더 무거운 엔진으로 전환하는 것이 처음부터 그것으로 시작하는 것보다 더 작은 변경입니다.',
+          "Apple Silicon Mac에서는 Ollama의 내장 Phonon 모델이 답변을 음성으로 듣는 가장 짧은 길이며, 그 밖의 경우에는 별도의 엔진을 연결합니다. 대부분의 독자에게는 그 엔진이 [Piper](/ko/power-local-llm/piper-tts-review)여야 합니다. 이미 실행 중인 LLM 옆에서 거의 리소스를 소비하지 않고, 셸 스크립트나 Python 서브프로세스에 한 줄로 연동되며, Raspberry Pi만큼 보급형인 하드웨어에서도 실시간으로 동작합니다. Piper의 음질로 충분하지 않다면 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)가 비슷한 리소스 사용량에서 다음 단계가 됩니다. [XTTS v2](/ko/power-local-llm/xtts-v2-review)나 [Chatterbox](https://github.com/resemble-ai/chatterbox)는 음성 복제가 실제로 필요한 경우에만 사용하고, 이를 위한 GPU 예산을 확보하며, 특히 XTTS v2의 경우 구축을 시작하기 전에 비상업용 CPML 라이선스가 자신의 사용 사례에 맞는지 확인하십시오. 확신이 서지 않는다면 우선 Piper를 설치하십시오. Ollama 모델이 말하는 것을 가장 빨리 들을 수 있는 방법이며, 나중에 더 무거운 엔진으로 전환하는 것이 처음부터 그것으로 시작하는 것보다 더 작은 변경입니다.",
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Ollama GitHub 이슈 #11021](https://github.com/ollama/ollama/issues/11021) — 네이티브 TTS 지원 기능 요청. 여전히 열려 있는 더 오래된 이슈의 중복으로 종료됨.',
+          "[Ollama 블로그: Speech models in Ollama](https://ollama.com/blog/speech-models) — 내장 음성 변환 발표(2026년 10월 24일).",
           '[Ollama REST API 문서](https://github.com/ollama/ollama/blob/main/docs/api.md) — 이 가이드의 파이프라인 예제에서 사용한 `/api/generate` 엔드포인트.',
           '[GitHub의 maudoin/ollama-voice](https://github.com/maudoin/ollama-voice) — Whisper, Ollama, pyttsx3를 연결하는 커뮤니티 프로젝트. 본 글 작성 시점 기준 스타 378개.',
           '[Hugging Face의 Kokoro-82M 모델 카드](https://huggingface.co/hexgrad/Kokoro-82M) — 파라미터 수, 라이선스, 아키텍처.',
@@ -3133,11 +3133,11 @@ sf.write("response.wav", samples, sample_rate)`,
       '@type': 'TechArticle',
       headline: 'Ollama에 가장 적합한 TTS(2026년): 로컬 LLM에 음성 출력 추가하기',
       description:
-        'Ollama에는 텍스트 음성 변환 기능이 내장되어 있지 않습니다. Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox를 리소스 사용량, 지연 시간, 라이선스 기준으로 비교하여 Ollama 출력에 연결할 로컬 TTS 엔진을 선택하세요.',
+        "Ollama는 Apple Silicon Mac에서 Phonon으로 음성 변환을 지원합니다. Piper, Kokoro, XTTS v2, Coqui TTS, Bark, Chatterbox와 비교합니다.",
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-tts-for-ollama',
       inLanguage: 'ko',
       datePublished: '2026-09-11',
-      dateModified: '2026-09-11',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',

@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   compare: { voice: true, offline: true, importModels: true, modelDownloads: true, visionInput: true },
   pqReview: { date: '2026-10-26', version: '1.0.13', versionSourceUrl: 'https://apps.apple.com/us/app/google-ai-edge-gallery/id6749645337' }, // iOS App Store version history: 1.0.13 on Oct 8 (listing shows no year); Android GitHub release is 1.0.20 (2026-10-06)
   lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-26', // GitHub API (latest release 1.0.20 on 2026-10-06; repo pushed 2026-10-26, whichever is newer), read 2026-10-26
-  lastUpstreamUpdateSource: 'https://github.com/google-ai-edge/gallery',
+  lastUpstreamUpdate: '2026-12-11', // GitHub release/last commit, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/google-ai-edge/gallery/commits',
 }

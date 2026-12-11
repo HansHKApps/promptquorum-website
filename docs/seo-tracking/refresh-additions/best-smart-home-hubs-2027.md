@@ -1,0 +1,38 @@
+
+## 2026-12-11 (vs 5f5ad6262)
+- Is there a successor to Home Assistant Green?
+- A successor is planned but has not been released. In an [interview with The Verge](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out) published on 2 October 2026, Home Assistant founder Paulus Schoutsen said the team wants a new hub that is easier to set
+- Is there a successor to Home Assistant Green?
+- A successor is planned but has not been released. In an interview with The Verge published on 2 October 2026, Home Assistant founder Paulus Schoutsen said the team wants a new hub that is easier to set up, closer to adding a Philips Hue hub, and The Verge reports that the launch is planned for 2027.
+- Gibt es einen Nachfolger für den Home Assistant Green?
+- Ein Nachfolger ist geplant, aber noch nicht erschienen. In einem [Interview mit The Verge](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out), veröffentlicht am 2. Oktober 2026, sagte Home-Assistant-Gründer Paulus Schoutsen, das Team wolle einen neuen Hu
+- Gibt es einen Nachfolger für den Home Assistant Green?
+- Ein Nachfolger ist geplant, aber noch nicht erschienen. In einem Interview mit The Verge, veröffentlicht am 2. Oktober 2026, sagte Home-Assistant-Gründer Paulus Schoutsen, das Team wolle einen neuen Hub, der sich einfacher einrichten lässt, ähnlich wie ein Philips-Hue-Hub. Laut The Verge ist der Sta
+- Existe-t-il un successeur au Home Assistant Green ?
+- Un successeur est prévu, mais il n'est pas encore sorti. Dans une [interview accordée à The Verge](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out), publiée le 2 octobre 2026, Paulus Schoutsen, fondateur de Home Assistant, explique que l'équipe veut un
+- Existe-t-il un successeur au Home Assistant Green ?
+- Un successeur est prévu, mais il n'est pas encore sorti. Dans une interview accordée à The Verge, publiée le 2 octobre 2026, Paulus Schoutsen, fondateur de Home Assistant, explique que l'équipe veut un nouveau hub plus simple à configurer, comparable à l'ajout d'un pont Philips Hue. Selon The Verge,
+- ¿Habrá un sucesor del Home Assistant Green?
+- Hay un sucesor previsto, pero todavía no está a la venta. En una [entrevista con The Verge](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out) publicada el 2 de octubre de 2026, Paulus Schoutsen, fundador de Home Assistant, dijo que el equipo quiere un n
+- ¿Habrá un sucesor del Home Assistant Green?
+- Hay un sucesor previsto, pero todavía no está a la venta. En una entrevista con The Verge publicada el 2 de octubre de 2026, Paulus Schoutsen, fundador de Home Assistant, dijo que el equipo quiere un nuevo hub más fácil de configurar, parecido a añadir un puente Philips Hue. Según The Verge, el lanz
+- O Home Assistant Green vai ter um sucessor?
+- Há um sucessor planejado, mas ele ainda não foi lançado. Em uma [entrevista ao The Verge](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out) publicada em 2 de outubro de 2026, Paulus Schoutsen, fundador do Home Assistant, disse que a equipe quer um novo 
+- O Home Assistant Green vai ter um sucessor?
+- Há um sucessor planejado, mas ele ainda não foi lançado. Em uma entrevista ao The Verge publicada em 2 de outubro de 2026, Paulus Schoutsen, fundador do Home Assistant, disse que a equipe quer um novo hub mais fácil de configurar, parecido com adicionar uma central Philips Hue. Segundo o The Verge, 
+- Home Assistant Green 会有继任产品吗？
+- 继任产品已在计划中，但尚未发布。在 2026 年 10 月 2 日发布的 [The Verge 采访](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out)中，Home Assistant 创始人 Paulus Schoutsen 表示，团队希望推出设置更简单的新中枢，让配置过程更接近添加一个 Philips Hue 网关。据 The Verge 报道，计划于 2027 年推出。该报道未提及规格、价格或发布日期。
+- Home Assistant Green 会有继任产品吗？
+- 继任产品已在计划中，但尚未发布。在 2026 年 10 月 2 日发布的 The Verge 采访中，Home Assistant 创始人 Paulus Schoutsen 表示，团队希望推出设置更简单的新中枢，让配置过程更接近添加一个 Philips Hue 网关。据 The Verge 报道，计划于 2027 年推出。该报道未提及规格、价格或发布日期。
+- Home Assistant Greenの後継機は出ますか？
+- 後継機は計画されていますが、まだ発売されていません。2026年10月2日公開の[The Vergeのインタビュー](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out)で、Home Assistant創設者のPaulus Schoutsen氏は、Philips Hueのハブを追加するときのように簡単に設定できる新しいハブを目指すと語っています。The Vergeによると、発売は2027年の予定です。仕様、価格、発売日は記事では示されていません。
+- Home Assistant Greenの後継機は出ますか？
+- 後継機は計画されていますが、まだ発売されていません。2026年10月2日公開のThe Vergeのインタビューで、Home Assistant創設者のPaulus Schoutsen氏は、Philips Hueのハブを追加するときのように簡単に設定できる新しいハブを目指すと語っています。The Vergeによると、発売は2027年の予定です。仕様、価格、発売日は記事では示されていません。
+- Home Assistant Green의 후속 모델이 나오나요?
+- 후속 모델이 계획되어 있지만 아직 출시되지 않았습니다. 2026년 10월 2일에 게재된 [The Verge 인터뷰](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out)에서 Home Assistant 창립자 Paulus Schoutsen은 Philips Hue 허브를 추가하듯 더 쉽게 설정할 수 있는 새 허브를 원한다고 말했습니다. The Verge에 따르면 출시는 2027년으로 예정되어 있습니다. 사양, 가격, 
+- Home Assistant Green의 후속 모델이 나오나요?
+- 후속 모델이 계획되어 있지만 아직 출시되지 않았습니다. 2026년 10월 2일에 게재된 The Verge 인터뷰에서 Home Assistant 창립자 Paulus Schoutsen은 Philips Hue 허브를 추가하듯 더 쉽게 설정할 수 있는 새 허브를 원한다고 말했습니다. The Verge에 따르면 출시는 2027년으로 예정되어 있습니다. 사양, 가격, 출시일은 기사에 나오지 않습니다.
+- هل سيصدر خليفة لجهاز Home Assistant Green؟
+- هناك خليفة مخطط له لكنه لم يصدر بعد. في [مقابلة مع The Verge](https://www.theverge.com/tech/1003936/home-assistant-says-big-tech-ruined-the-cloud-so-were-out) نُشرت في 2 أكتوبر 2026، قال Paulus Schoutsen مؤسس Home Assistant إن الفريق يريد محورًا جديدًا أسهل في الإعداد، أقرب إلى إضافة محور Philips Hu
+- هل سيصدر خليفة لجهاز Home Assistant Green؟
+- هناك خليفة مخطط له لكنه لم يصدر بعد. في مقابلة مع The Verge نُشرت في 2 أكتوبر 2026، قال Paulus Schoutsen مؤسس Home Assistant إن الفريق يريد محورًا جديدًا أسهل في الإعداد، أقرب إلى إضافة محور Philips Hue. ووفقًا لموقع The Verge، من المخطط إطلاقه في 2027. ولا يذكر المقال المواصفات أو السعر أو تاريخ ال

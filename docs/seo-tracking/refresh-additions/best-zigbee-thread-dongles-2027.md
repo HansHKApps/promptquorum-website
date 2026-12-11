@@ -1,0 +1,103 @@
+
+## 2026-12-11 (vs 5f5ad6262)
+- How do I set up the ZBT-2 as a Thread border router in Home Assistant?
+- Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The [Home Assistant Thread documentation](https://www.home-assistant.io/integrations/thread/) has the full steps. While the stick is u
+- How do I set up the ZBT-2 as a Thread border router in Home Assistant?
+- Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The Home Assistant Thread documentation has the full steps. While the stick is used for Thread, it does not serve your Zigbee devices.
+- Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?
+- Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der [Thread-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/thr
+- Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?
+- Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der Thread-Dokumentation von Home Assistant. Solange der Stick für Thread genutzt wird, bedi
+- Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?
+- Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La [documentation Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) détaille les étapes. T
+- Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?
+- Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La documentation Thread de Home Assistant détaille les étapes. Tant que la clé sert à Thread, elle ne gère pas vos app
+- ¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?
+- Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La [documentación de Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) explica todos los pasos. Mientra
+- ¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?
+- Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La documentación de Thread de Home Assistant explica todos los pasos. Mientras el adaptador se use para Thread, no atiende tus disp
+- Home AssistantでZBT-2をThreadボーダールーターとして設定するには？
+- OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順は[Home AssistantのThreadドキュメント](https://www.home-assistant.io/integrations/thread/)にあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。
+- Home AssistantでZBT-2をThreadボーダールーターとして設定するには？
+- OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順はHome AssistantのThreadドキュメントにあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。
+- 如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？
+- 安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 [Home Assistant 的 Thread 文档](https://www.home-assistant.io/integrations/thread/)。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。
+- 如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？
+- 安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 Home Assistant 的 Thread 文档。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。
+- Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?
+- Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A [documentação de Thread do Home Assistant](https://www.home-assistant.io/integrations/thread/) traz o passo a passo. Enquant
+- Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?
+- Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A documentação de Thread do Home Assistant traz o passo a passo. Enquanto o adaptador estiver em uso para Thread, ele não aten
+- كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟
+- ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في [توثيق Thread في Home Assistant](https://www.home-assistant.io/integrations/thread/). وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigb
+- كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟
+- ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في توثيق Thread في Home Assistant. وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigbee لديك.
+- Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?
+- OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 [Home Assistant Thread 문서](https://www.home-assistant.io/integrations/thread/)에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다.
+- Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?
+- OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 Home Assistant Thread 문서에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다.
+
+## 2026-12-11 (vs 5f5ad6262)
+- ⚠️ Before you buy it for this: Home Assistant [no longer supports its multiprotocol app](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md), which ran Zigbee and Thread on one radio, and says it will be removed. Running both on this stick relies on setups outside th
+- No — confirmed on Home Assistant\'s own FAQ, the ZBT-2 runs one protocol at a time. For simultaneous Zigbee+Thread on one dongle, buy the SONOFF Dongle Plus MG24 instead. Note that Home Assistant no longer supports multiprotocol operation, so for a supported setup use one stick per protocol.
+- How do I set up the ZBT-2 as a Thread border router in Home Assistant?
+- Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The [Home Assistant Thread documentation](https://www.home-assistant.io/integrations/thread/) has the full steps. While the stick is u
+- No — it runs one protocol at a time. The SONOFF Dongle Plus MG24 supports both simultaneously. Note that Home Assistant no longer supports multiprotocol operation, so for a supported setup use one stick per protocol.
+- How do I set up the ZBT-2 as a Thread border router in Home Assistant?
+- Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The Home Assistant Thread documentation has the full steps. While the stick is used for Thread, it does not serve your Zigbee devices.
+- ⚠️ Vor dem Kauf zu diesem Zweck: Home Assistant [unterstützt seine Multiprotocol-App nicht mehr](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md), die Zigbee und Thread auf einem Funkmodul betrieben hat, und kündigt ihre Entfernung an. Beides auf diesem Stick zu b
+- Nein — bestätigt in Home Assistants eigener FAQ läuft der ZBT-2 mit einem Protokoll nach dem anderen. Für gleichzeitiges Zigbee+Thread auf einem Dongle stattdessen den SONOFF Dongle Plus MG24 kaufen. Hinweis: Home Assistant unterstützt den Multiprotocol-Betrieb nicht mehr; für ein unterstütztes Setu
+- Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?
+- Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der [Thread-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/thr
+- Nein — er läuft mit einem Protokoll nach dem anderen. Der SONOFF Dongle Plus MG24 unterstützt beides gleichzeitig. Hinweis: Home Assistant unterstützt den Multiprotocol-Betrieb nicht mehr; für ein unterstütztes Setup nimm je Protokoll einen eigenen Stick.
+- Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?
+- Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der Thread-Dokumentation von Home Assistant. Solange der Stick für Thread genutzt wird, bedi
+- ⚠️ Avant de l'acheter pour cela : Home Assistant [ne prend plus en charge son application multiprotocole](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md), qui faisait fonctionner Zigbee et Thread sur une seule radio, et annonce son retrait. Utiliser les deux sur 
+- Non — confirmé dans la FAQ officielle de Home Assistant, le ZBT-2 fonctionne avec un protocole à la fois. Pour Zigbee+Thread simultané sur un dongle, achetez plutôt le SONOFF Dongle Plus MG24. À noter : Home Assistant ne prend plus en charge le fonctionnement multiprotocole ; pour une configuration 
+- Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?
+- Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La [documentation Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) détaille les étapes. T
+- Non — il fonctionne avec un protocole à la fois. Le SONOFF Dongle Plus MG24 supporte les deux simultanément. À noter : Home Assistant ne prend plus en charge le fonctionnement multiprotocole ; pour une configuration prise en charge, utilisez une clé par protocole.
+- Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?
+- Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La documentation Thread de Home Assistant détaille les étapes. Tant que la clé sert à Thread, elle ne gère pas vos app
+- ⚠️ Antes de comprarlo para esto: Home Assistant [ya no da soporte a su aplicación multiprotocolo](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md), que ejecutaba Zigbee y Thread en una sola radio, y anuncia que la eliminará. Usar ambos en este adaptador queda fuer
+- No — confirmado en las propias preguntas frecuentes de Home Assistant, el ZBT-2 funciona con un protocolo a la vez. Para Zigbee+Thread simultáneo en un dongle, compra en su lugar el SONOFF Dongle Plus MG24. Ten en cuenta que Home Assistant ya no da soporte al funcionamiento multiprotocolo; para una 
+- ¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?
+- Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La [documentación de Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) explica todos los pasos. Mientra
+- No — funciona con un protocolo a la vez. El SONOFF Dongle Plus MG24 soporta ambos simultáneamente. Ten en cuenta que Home Assistant ya no da soporte al funcionamiento multiprotocolo; para una configuración con soporte, usa un adaptador por protocolo.
+- ¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?
+- Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La documentación de Thread de Home Assistant explica todos los pasos. Mientras el adaptador se use para Thread, no atiende tus disp
+- ⚠️ この用途で購入する前に：Home Assistantは、1つの無線でZigbeeとThreadを同時に動かす[マルチプロトコルアプリのサポートを終了しており](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md)、削除予定としています。このドングルで両方を動かすのは公式サポート外です。サポートされる構成にするには、プロトコルごとに1本ずつ使ってください。
+- いいえ — Home Assistant自身のFAQで確認されている通り、ZBT-2は一度に1つのプロトコルで動作します。1台のドングルでZigbee+Threadを同時利用するには、代わりにSONOFF Dongle Plus MG24を購入してください。なお、Home Assistantはマルチプロトコル動作をサポートしなくなったため、サポートされる構成にはプロトコルごとに1本ずつ使ってください。
+- Home AssistantでZBT-2をThreadボーダールーターとして設定するには？
+- OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順は[Home AssistantのThreadドキュメント](https://www.home-assistant.io/integrations/thread/)にあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。
+- いいえ — 一度に1つのプロトコルで動作します。SONOFF Dongle Plus MG24は両方を同時にサポートします。なお、Home Assistantはマルチプロトコル動作をサポートしなくなったため、サポートされる構成にはプロトコルごとに1本ずつ使ってください。
+- Home AssistantでZBT-2をThreadボーダールーターとして設定するには？
+- OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順はHome AssistantのThreadドキュメントにあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。
+- ⚠️ 为此购买前请注意：Home Assistant [已不再支持其多协议应用](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md)（该应用用单个无线模块同时运行 Zigbee 和 Thread），并表示将移除它。在这个适配器上同时运行两种协议不在官方支持范围内；如需受支持的方案，请每种协议各用一个适配器。
+- 不支持——Home Assistant官方FAQ已确认,ZBT-2一次只能运行一种协议。若需要一个加密狗同时支持Zigbee+Thread,请改为购买SONOFF Dongle Plus MG24。请注意，Home Assistant 已不再支持多协议运行；如需受支持的方案，请每种协议各用一个适配器。
+- 如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？
+- 安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 [Home Assistant 的 Thread 文档](https://www.home-assistant.io/integrations/thread/)。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。
+- 不支持——它一次只能运行一种协议。SONOFF Dongle Plus MG24支持同时运行两者。请注意，Home Assistant 已不再支持多协议运行；如需受支持的方案，请每种协议各用一个适配器。
+- 如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？
+- 安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 Home Assistant 的 Thread 文档。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。
+- ⚠️ Antes de comprar para isso: o Home Assistant [não oferece mais suporte ao seu aplicativo multiprotocolo](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md), que rodava Zigbee e Thread em um único rádio, e informa que ele será removido. Usar os dois neste adaptado
+- Não — confirmado nas próprias perguntas frequentes da Home Assistant, o ZBT-2 roda um protocolo por vez. Para Zigbee+Thread simultâneo em um dongle, compre o SONOFF Dongle Plus MG24 em vez disso. Atenção: o Home Assistant não oferece mais suporte à operação multiprotocolo; para uma configuração com 
+- Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?
+- Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A [documentação de Thread do Home Assistant](https://www.home-assistant.io/integrations/thread/) traz o passo a passo. Enquant
+- Não — ele roda um protocolo por vez. O SONOFF Dongle Plus MG24 suporta os dois simultaneamente. Atenção: o Home Assistant não oferece mais suporte à operação multiprotocolo; para uma configuração com suporte, use um adaptador por protocolo.
+- Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?
+- Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A documentação de Thread do Home Assistant traz o passo a passo. Enquanto o adaptador estiver em uso para Thread, ele não aten
+- ⚠️ قبل شرائه لهذا الغرض: لم يعد Home Assistant [يدعم تطبيق البروتوكولات المتعددة](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md) الذي كان يشغّل Zigbee وThread على وحدة راديو واحدة، ويقول إنه سيُزال. تشغيلهما معًا على هذه القطعة يقع خارج الدعم الرسمي؛ وللحصول على
+- لا — مؤكد في الأسئلة الشائعة الرسمية لـ Home Assistant، يعمل محول ZBT-2 ببروتوكول واحد في كل مرة. لتشغيل Zigbee+Thread في آن واحد على محول واحد، اشترِ بدلاً من ذلك محول SONOFF Dongle Plus MG24. ملاحظة: لم يعد Home Assistant يدعم التشغيل متعدد البروتوكولات، وللحصول على إعداد مدعوم استخدم قطعة لكل برو
+- كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟
+- ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في [توثيق Thread في Home Assistant](https://www.home-assistant.io/integrations/thread/). وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigb
+- لا — يعمل ببروتوكول واحد في كل مرة. يدعم محول SONOFF Dongle Plus MG24 كليهما في آن واحد. ملاحظة: لم يعد Home Assistant يدعم التشغيل متعدد البروتوكولات، وللحصول على إعداد مدعوم استخدم قطعة لكل بروتوكول.
+- كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟
+- ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في توثيق Thread في Home Assistant. وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigbee لديك.
+- ⚠️ 이 용도로 구매하기 전에: Home Assistant는 하나의 무선 칩에서 Zigbee와 Thread를 함께 실행하던 [멀티프로토콜 앱을 더 이상 지원하지 않으며](https://github.com/home-assistant/addons/blob/master/silabs-multiprotocol/README.md) 제거할 예정이라고 밝혔습니다. 이 동글에서 둘을 동시에 실행하는 것은 공식 지원 범위 밖이므로, 지원되는 구성을 원하면 프로토콜마다 동글을 하나씩 사용하세요.
+- 아니요 — Home Assistant 자체 FAQ에서 확인된 대로, ZBT-2는 한 번에 한 프로토콜만 실행됩니다. 하나의 동글로 Zigbee+Thread를 동시에 사용하려면 대신 SONOFF Dongle Plus MG24를 구매하세요. 참고로 Home Assistant는 멀티프로토콜 동작을 더 이상 지원하지 않으므로, 지원되는 구성을 원하면 프로토콜마다 동글을 하나씩 사용하세요.
+- Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?
+- OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 [Home Assistant Thread 문서](https://www.home-assistant.io/integrations/thread/)에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다.
+- 아니요 — 한 번에 한 프로토콜만 실행됩니다. SONOFF Dongle Plus MG24는 둘 다 동시에 지원합니다. 참고로 Home Assistant는 멀티프로토콜 동작을 더 이상 지원하지 않으므로, 지원되는 구성을 원하면 프로토콜마다 동글을 하나씩 사용하세요.
+- Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?
+- OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 Home Assistant Thread 문서에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다.

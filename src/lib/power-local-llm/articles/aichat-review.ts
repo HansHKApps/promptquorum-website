@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Developers who want one terminal AI tool that connects to 20+ model providers, with RAG and shell assistance built in',
     primaryTerm: 'aichat',
@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat install cargo',
     ],
-    leadAnswerBlock: '**aichat is a free, open-source (dual MIT/Apache 2.0), Rust-based command-line tool that combines a chat REPL, a natural-language shell command assistant, retrieval-augmented generation (RAG), and function calling, connecting to more than 20 AI model providers from a single binary.** It is built by a maintainer known by the GitHub handle sigoden and has over 10,400 GitHub stars — not to be confused with several unrelated products also called "AI Chat" or "AIChat."',
+    leadAnswerBlock: '⚠️ **No update since 23 February 2026: AIChat has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **aichat is a free, open-source (dual MIT/Apache 2.0), Rust-based command-line tool that combines a chat REPL, a natural-language shell command assistant, retrieval-augmented generation (RAG), and function calling, connecting to more than 20 AI model providers from a single binary.** It is built by a maintainer known by the GitHub handle sigoden and has over 10,400 GitHub stars — not to be confused with several unrelated products also called "AI Chat" or "AIChat."',
     quickAnswerTop: {
       en: {
         question: 'What is aichat and how many AI providers does it support?',
@@ -228,6 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Does aichat support RAG (retrieval-augmented generation)?', a: 'Yes, RAG is one of its core built-in features, alongside chat, shell assistance, and function calling.' },
           { q: 'Is aichat an autonomous coding agent like Cline or OpenHands?', a: 'No, aichat offers chat, shell command generation, and RAG, not multi-file autonomous coding agent behavior.' },
           { q: 'Has PromptQuorum independently tested aichat\'s claims?', a: 'This review is based on aichat\'s own GitHub repository, its README, and its wiki, rather than hands-on benchmarking by PromptQuorum.' },
+          { q: "What is the latest version of AIChat?", a: "The latest release on GitHub is [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0), published on 6 July 2025. The repository's most recent commit is dated 23 February 2026. Checked on 11 December 2026. Changes made after the version this review describes are not covered here." },
         ],
       },
       sources: {
@@ -257,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler, die ein einziges Terminal-KI-Tool möchten, das sich mit 20+ Modellanbietern verbindet, inklusive RAG und Shell-Unterstützung',
     primaryTerm: 'aichat',
@@ -273,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat installieren cargo',
     ],
-    leadAnswerBlock: '**aichat ist ein kostenloses, quelloffenes (dual MIT/Apache 2.0), in Rust geschriebenes Kommandozeilen-Tool, das eine Chat-REPL, einen natürlichsprachlichen Shell-Befehlsassistenten, Retrieval-Augmented Generation (RAG) und Function Calling kombiniert und sich von einer einzigen Binärdatei aus mit mehr als 20 KI-Modellanbietern verbindet.** Es wird von einem Maintainer entwickelt, der unter dem GitHub-Handle sigoden bekannt ist, und hat über 10.400 GitHub-Stars — nicht zu verwechseln mit mehreren unabhängigen Produkten, die ebenfalls „AI Chat" oder „AIChat" heißen.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 23. Februar 2026: Bei AIChat hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **aichat ist ein kostenloses, quelloffenes (dual MIT/Apache 2.0), in Rust geschriebenes Kommandozeilen-Tool, das eine Chat-REPL, einen natürlichsprachlichen Shell-Befehlsassistenten, Retrieval-Augmented Generation (RAG) und Function Calling kombiniert und sich von einer einzigen Binärdatei aus mit mehr als 20 KI-Modellanbietern verbindet.** Es wird von einem Maintainer entwickelt, der unter dem GitHub-Handle sigoden bekannt ist, und hat über 10.400 GitHub-Stars — nicht zu verwechseln mit mehreren unabhängigen Produkten, die ebenfalls „AI Chat" oder „AIChat" heißen.',
     quickAnswerTop: {
       de: {
         question: 'Was ist aichat und wie viele KI-Anbieter unterstützt es?',
@@ -476,6 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Unterstützt aichat RAG (Retrieval-Augmented Generation)?', a: 'Ja, RAG ist eine der Kernfunktionen, neben Chat, Shell-Unterstützung und Function Calling.' },
           { q: 'Ist aichat ein autonomer Coding-Agent wie Cline oder OpenHands?', a: 'Nein, aichat bietet Chat, Shell-Befehlsgenerierung und RAG, kein autonomes Coding-Agenten-Verhalten über mehrere Dateien.' },
           { q: 'Hat PromptQuorum aichats Angaben unabhängig getestet?', a: 'Diese Review basiert auf dem eigenen GitHub-Repository von aichat, dessen README und dem Wiki, statt auf praktischem Benchmarking durch PromptQuorum.' },
+          { q: "Was ist die neueste Version von AIChat?", a: "Die neueste Version auf GitHub ist [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0), veröffentlicht am 6. Juli 2025. Der jüngste Commit im Repository stammt vom 23. Februar 2026. Stand: 11. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
         ],
       },
       sources: {
@@ -505,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs qui souhaitent un seul outil IA de terminal connecté à 20+ fournisseurs de modèles, avec RAG et assistance shell intégrés',
     primaryTerm: 'aichat',
@@ -521,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat installer cargo',
     ],
-    leadAnswerBlock: '**aichat est un outil en ligne de commande gratuit, open source (double licence MIT/Apache 2.0), écrit en Rust, qui combine un REPL de chat, un assistant shell en langage naturel, la génération augmentée par récupération (RAG) et l\'appel de fonctions, et se connecte à plus de 20 fournisseurs de modèles IA depuis un seul binaire.** Il est développé par un mainteneur connu sous le pseudonyme GitHub sigoden et compte plus de 10 400 étoiles GitHub — à ne pas confondre avec plusieurs produits sans rapport également appelés « AI Chat » ou « AIChat ».',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 23 février 2026 : AIChat est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **aichat est un outil en ligne de commande gratuit, open source (double licence MIT/Apache 2.0), écrit en Rust, qui combine un REPL de chat, un assistant shell en langage naturel, la génération augmentée par récupération (RAG) et l\'appel de fonctions, et se connecte à plus de 20 fournisseurs de modèles IA depuis un seul binaire.** Il est développé par un mainteneur connu sous le pseudonyme GitHub sigoden et compte plus de 10 400 étoiles GitHub — à ne pas confondre avec plusieurs produits sans rapport également appelés « AI Chat » ou « AIChat ».',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'aichat et combien de fournisseurs IA prend-il en charge ?',
@@ -724,6 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'aichat prend-il en charge le RAG (génération augmentée par récupération) ?', a: 'Oui, le RAG est l\'une de ses fonctionnalités intégrées de base, aux côtés du chat, de l\'assistance shell et de l\'appel de fonctions.' },
           { q: 'aichat est-il un agent de codage autonome comme Cline ou OpenHands ?', a: 'Non, aichat offre du chat, de la génération de commandes shell et du RAG, pas un comportement d\'agent de codage autonome multi-fichiers.' },
           { q: 'PromptQuorum a-t-il testé de façon indépendante les affirmations d\'aichat ?', a: 'Cette review s\'appuie sur le propre dépôt GitHub d\'aichat, son README et son wiki, plutôt que sur un benchmarking pratique par PromptQuorum.' },
+          { q: "Quelle est la dernière version de AIChat ?", a: "La dernière version publiée sur GitHub est [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0), datée du 6 juillet 2025. Le dernier commit du dépôt date du 23 février 2026. Vérifié le 11 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
         ],
       },
       sources: {
@@ -753,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '20以上のモデルプロバイダーに接続でき、RAGとシェル支援を備えたターミナルAIツールを1つにまとめたい開発者',
     primaryTerm: 'aichat',
@@ -769,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat インストール cargo',
     ],
-    leadAnswerBlock: '**aichatは、チャットREPL、自然言語シェルコマンドアシスタント、検索拡張生成（RAG）、Function Callingを組み合わせた無料・オープンソース（デュアルMIT/Apache 2.0）のRust製コマンドラインツールで、1つのバイナリから20以上のAIモデルプロバイダーに接続します。** GitHubハンドル「sigoden」として知られるメンテナーによって開発され、GitHubスターは10,400を超えています——「AI Chat」や「AIChat」と名乗る複数の無関係な製品と混同しないよう注意してください。',
+    leadAnswerBlock: '⚠️ **2026年2月23日以降更新がありません。AIChatは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **aichatは、チャットREPL、自然言語シェルコマンドアシスタント、検索拡張生成（RAG）、Function Callingを組み合わせた無料・オープンソース（デュアルMIT/Apache 2.0）のRust製コマンドラインツールで、1つのバイナリから20以上のAIモデルプロバイダーに接続します。** GitHubハンドル「sigoden」として知られるメンテナーによって開発され、GitHubスターは10,400を超えています——「AI Chat」や「AIChat」と名乗る複数の無関係な製品と混同しないよう注意してください。',
     quickAnswerTop: {
       ja: {
         question: 'aichatとは何ですか。いくつのAIプロバイダーに対応していますか。',
@@ -972,6 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'aichatはRAG（検索拡張生成）に対応していますか。', a: 'はい、RAGはチャットやシェル支援、Function Callingと並ぶ中核的な組み込み機能の1つです。' },
           { q: 'aichatはClineやOpenHandsのような自律的なコーディングエージェントですか。', a: 'いいえ、aichatはチャット、シェルコマンド生成、RAGを提供するものであり、マルチファイルの自律的なコーディングエージェント動作ではありません。' },
           { q: 'PromptQuorumはaichatの主張を独自に検証しましたか。', a: 'このレビューはPromptQuorumによる実機ベンチマークではなく、aichat自身のGitHubリポジトリ、README、Wikiに基づいています。' },
+          { q: "AIChatの最新バージョンは？", a: "GitHubの最新リリースは2025年7月6日公開の[v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0)です。リポジトリの直近のコミットは2026年2月23日です。2026年12月11日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
         ],
       },
       sources: {
@@ -1001,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '希望用一个终端AI工具连接20多个模型提供商、并内置RAG和Shell辅助功能的开发者',
     primaryTerm: 'aichat',
@@ -1017,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat 安装 cargo',
     ],
-    leadAnswerBlock: '**aichat是一款免费、开源（双重MIT/Apache 2.0许可）、基于Rust的命令行工具，集成了聊天REPL、自然语言Shell命令助手、检索增强生成（RAG）和函数调用，从单一二进制文件连接到20多个AI模型提供商。** 它由GitHub昵称为sigoden的维护者开发，GitHub星标数超过10,400——请勿与多个同样叫作"AI Chat"或"AIChat"的无关产品混淆。',
+    leadAnswerBlock: '⚠️ **自 2026年2月23日 以来没有更新：AIChat 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **aichat是一款免费、开源（双重MIT/Apache 2.0许可）、基于Rust的命令行工具，集成了聊天REPL、自然语言Shell命令助手、检索增强生成（RAG）和函数调用，从单一二进制文件连接到20多个AI模型提供商。** 它由GitHub昵称为sigoden的维护者开发，GitHub星标数超过10,400——请勿与多个同样叫作"AI Chat"或"AIChat"的无关产品混淆。',
     quickAnswerTop: {
       zh: {
         question: 'aichat是什么？它支持多少个AI提供商？',
@@ -1220,6 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'aichat支持RAG（检索增强生成）吗？', a: '支持，RAG是其核心内置功能之一，与聊天、Shell辅助和函数调用并列。' },
           { q: 'aichat是像Cline或OpenHands那样的自主编码代理吗？', a: '不是，aichat提供聊天、Shell命令生成和RAG，而不是多文件的自主编码代理行为。' },
           { q: 'PromptQuorum是否独立测试过aichat的说法？', a: '本评测基于aichat自身的GitHub仓库、自述文件和Wiki，而非PromptQuorum的实际动手基准测试。' },
+          { q: "AIChat 的最新版本是什么？", a: "GitHub 上的最新版本是 [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0)，发布于 2025年7月6日。代码仓库最近一次提交的日期是 2026年2月23日。核查日期：2026年12月11日。本评测所述版本之后的变化未包含在内。" },
         ],
       },
       sources: {
@@ -1249,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores que quieren una sola herramienta de IA en terminal conectada a más de 20 proveedores de modelos, con RAG y asistencia de shell integrados',
     primaryTerm: 'aichat',
@@ -1265,7 +1270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat instalar cargo',
     ],
-    leadAnswerBlock: '**aichat es una herramienta de línea de comandos gratuita y de código abierto (doble licencia MIT/Apache 2.0), escrita en Rust, que combina un REPL de chat, un asistente de comandos de shell en lenguaje natural, generación aumentada por recuperación (RAG) y llamadas a funciones, conectándose a más de 20 proveedores de modelos de IA desde un solo binario.** Está construida por un mantenedor conocido por el usuario de GitHub sigoden y tiene más de 10.400 estrellas en GitHub — no confundir con varios productos no relacionados también llamados "AI Chat" o "AIChat".',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 23 de febrero de 2026: AIChat lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **aichat es una herramienta de línea de comandos gratuita y de código abierto (doble licencia MIT/Apache 2.0), escrita en Rust, que combina un REPL de chat, un asistente de comandos de shell en lenguaje natural, generación aumentada por recuperación (RAG) y llamadas a funciones, conectándose a más de 20 proveedores de modelos de IA desde un solo binario.** Está construida por un mantenedor conocido por el usuario de GitHub sigoden y tiene más de 10.400 estrellas en GitHub — no confundir con varios productos no relacionados también llamados "AI Chat" o "AIChat".',
     quickAnswerTop: {
       es: {
         question: '¿Qué es aichat y a cuántos proveedores de IA admite?',
@@ -1468,6 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿aichat admite RAG (generación aumentada por recuperación)?', a: 'Sí, RAG es una de sus funciones básicas integradas, junto con chat, asistencia de shell y llamadas a funciones.' },
           { q: '¿Es aichat un agente de codificación autónomo como Cline u OpenHands?', a: 'No, aichat ofrece chat, generación de comandos de shell y RAG, no comportamiento de agente de codificación autónomo multiarchivo.' },
           { q: '¿PromptQuorum probó de forma independiente las afirmaciones de aichat?', a: 'Esta reseña se basa en el propio repositorio de GitHub de aichat, su README y su wiki, en lugar de pruebas prácticas realizadas por PromptQuorum.' },
+          { q: "¿Cuál es la última versión de AIChat?", a: "La última versión publicada en GitHub es [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0), del 6 de julio de 2025. El commit más reciente del repositorio es del 23 de febrero de 2026. Comprobado el 11 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
         ],
       },
       sources: {
@@ -1497,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores que querem uma única ferramenta de IA para terminal conectada a mais de 20 provedores de modelos, com RAG e assistência de shell embutidos',
     primaryTerm: 'aichat',
@@ -1513,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat instalar cargo',
     ],
-    leadAnswerBlock: '**O aichat é uma ferramenta de linha de comando gratuita e de código aberto (dupla licença MIT/Apache 2.0), escrita em Rust, que combina um REPL de chat, um assistente de comandos de shell em linguagem natural, geração aumentada por recuperação (RAG) e chamadas de função, conectando-se a mais de 20 provedores de modelos de IA a partir de um único binário.** É desenvolvido por um mantenedor conhecido pelo usuário do GitHub sigoden e tem mais de 10.400 estrelas no GitHub — não confundir com vários produtos não relacionados também chamados "AI Chat" ou "AIChat".',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 23 de fevereiro de 2026: o AIChat está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O aichat é uma ferramenta de linha de comando gratuita e de código aberto (dupla licença MIT/Apache 2.0), escrita em Rust, que combina um REPL de chat, um assistente de comandos de shell em linguagem natural, geração aumentada por recuperação (RAG) e chamadas de função, conectando-se a mais de 20 provedores de modelos de IA a partir de um único binário.** É desenvolvido por um mantenedor conhecido pelo usuário do GitHub sigoden e tem mais de 10.400 estrelas no GitHub — não confundir com vários produtos não relacionados também chamados "AI Chat" ou "AIChat".',
     quickAnswerTop: {
       pt: {
         question: 'O que é o aichat e quantos provedores de IA ele suporta?',
@@ -1716,6 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O aichat suporta RAG (geração aumentada por recuperação)?', a: 'Sim, o RAG é um de seus recursos essenciais embutidos, ao lado de chat, assistência de shell e chamadas de função.' },
           { q: 'O aichat é um agente de codificação autônomo como Cline ou OpenHands?', a: 'Não, o aichat oferece chat, geração de comandos de shell e RAG, não comportamento de agente de codificação autônomo multiarquivo.' },
           { q: 'A PromptQuorum testou de forma independente as afirmações do aichat?', a: 'Esta review é baseada no próprio repositório GitHub do aichat, seu README e seu wiki, em vez de benchmarking prático pela PromptQuorum.' },
+          { q: "Qual é a versão mais recente do AIChat?", a: "A versão mais recente no GitHub é a [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0), publicada em 6 de julho de 2025. O commit mais recente do repositório é de 23 de fevereiro de 2026. Verificado em 11 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
         ],
       },
       sources: {
@@ -1745,7 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'المطورون الذين يريدون أداة ذكاء اصطناعي واحدة في الطرفية تتصل بأكثر من 20 مزوّد نماذج، مع RAG ومساعدة shell مدمجة',
     primaryTerm: 'aichat',
@@ -1761,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat install cargo',
     ],
-    leadAnswerBlock: '**aichat هي أداة سطر أوامر مجانية ومفتوحة المصدر (ترخيص مزدوج MIT/Apache 2.0)، مكتوبة بلغة Rust، تجمع بين REPL للمحادثة، ومساعد أوامر shell بلغة طبيعية، والتوليد المعزز بالاسترجاع (RAG)، واستدعاء الوظائف، وتتصل بأكثر من 20 مزوّد نماذج ذكاء اصطناعي من ملف تنفيذي واحد.** طوّرها مطوّر معروف باسم مستخدم GitHub sigoden، ولديها أكثر من 10,400 نجمة على GitHub — لا يجب الخلط بينها وبين عدة منتجات غير ذات صلة تحمل أيضاً اسم "AI Chat" أو "AIChat".',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 23 فبراير 2026: لم يشهد AIChat أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **aichat هي أداة سطر أوامر مجانية ومفتوحة المصدر (ترخيص مزدوج MIT/Apache 2.0)، مكتوبة بلغة Rust، تجمع بين REPL للمحادثة، ومساعد أوامر shell بلغة طبيعية، والتوليد المعزز بالاسترجاع (RAG)، واستدعاء الوظائف، وتتصل بأكثر من 20 مزوّد نماذج ذكاء اصطناعي من ملف تنفيذي واحد.** طوّرها مطوّر معروف باسم مستخدم GitHub sigoden، ولديها أكثر من 10,400 نجمة على GitHub — لا يجب الخلط بينها وبين عدة منتجات غير ذات صلة تحمل أيضاً اسم "AI Chat" أو "AIChat".',
     quickAnswerTop: {
       ar: {
         question: 'ما هي aichat وكم عدد مزوّدي الذكاء الاصطناعي التي تدعمها؟',
@@ -1964,6 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل تدعم aichat RAG (التوليد المعزز بالاسترجاع)؟', a: 'نعم، RAG هي إحدى الميزات الأساسية المدمجة فيها، إلى جانب المحادثة ومساعدة shell واستدعاء الوظائف.' },
           { q: 'هل aichat وكيل برمجة مستقل مثل Cline أو OpenHands؟', a: 'لا، تقدم aichat محادثة وتوليد أوامر shell وRAG، وليس سلوك وكيل برمجة مستقل متعدد الملفات.' },
           { q: 'هل اختبرت PromptQuorum ادعاءات aichat بشكل مستقل؟', a: 'تستند هذه المراجعة إلى مستودع GitHub الخاص بـ aichat، وملف README الخاص به، وويكي، بدلاً من اختبارات عملية أجرتها PromptQuorum.' },
+          { q: "ما أحدث إصدار من AIChat؟", a: "أحدث إصدار على GitHub هو [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0) المنشور في 6 يوليو 2025. ويعود أحدث commit في المستودع إلى 23 فبراير 2026. تم التحقق في 11 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
         ],
       },
       sources: {
@@ -1993,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '20개 이상의 모델 제공업체에 연결되고 RAG와 셸 지원이 내장된 하나의 터미널 AI 도구를 원하는 개발자',
     primaryTerm: 'aichat',
@@ -2009,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'aichat vs shell-gpt',
       'aichat 설치 cargo',
     ],
-    leadAnswerBlock: '**aichat은 채팅 REPL, 자연어 셸 명령어 어시스턴트, 검색 증강 생성(RAG), 함수 호출을 결합한 무료 오픈소스(듀얼 MIT/Apache 2.0 라이선스) Rust 기반 명령줄 도구로, 단일 바이너리에서 20개 이상의 AI 모델 제공업체에 연결됩니다.** GitHub 핸들 sigoden으로 알려진 메인테이너가 개발했으며, GitHub 스타는 10,400개를 넘습니다 — "AI Chat" 또는 "AIChat"이라는 이름을 사용하는 여러 관련 없는 제품과 혼동해서는 안 됩니다.',
+    leadAnswerBlock: '⚠️ **2026년 2월 23일 이후 업데이트가 없습니다. AIChat은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **aichat은 채팅 REPL, 자연어 셸 명령어 어시스턴트, 검색 증강 생성(RAG), 함수 호출을 결합한 무료 오픈소스(듀얼 MIT/Apache 2.0 라이선스) Rust 기반 명령줄 도구로, 단일 바이너리에서 20개 이상의 AI 모델 제공업체에 연결됩니다.** GitHub 핸들 sigoden으로 알려진 메인테이너가 개발했으며, GitHub 스타는 10,400개를 넘습니다 — "AI Chat" 또는 "AIChat"이라는 이름을 사용하는 여러 관련 없는 제품과 혼동해서는 안 됩니다.',
     quickAnswerTop: {
       ko: {
         question: 'aichat이란 무엇이며, 몇 개의 AI 제공업체를 지원합니까?',
@@ -2212,6 +2220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'aichat은 RAG(검색 증강 생성)를 지원합니까?', a: '예, RAG는 채팅, 셸 지원, 함수 호출과 함께 핵심 내장 기능 중 하나입니다.' },
           { q: 'aichat은 Cline이나 OpenHands 같은 자율 코딩 에이전트입니까?', a: '아닙니다. aichat은 채팅, 셸 명령어 생성, RAG를 제공할 뿐, 여러 파일에 걸친 자율 코딩 에이전트 동작은 아닙니다.' },
           { q: 'PromptQuorum은 aichat의 주장을 독자적으로 검증했습니까?', a: '이 리뷰는 PromptQuorum의 실제 벤치마크가 아니라 aichat 자체의 GitHub 저장소, README, 위키를 바탕으로 작성되었습니다.' },
+          { q: "AIChat의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2025년 7월 6일에 공개된 [v0.30.0](https://github.com/sigoden/aichat/releases/tag/v0.30.0)입니다. 저장소의 가장 최근 커밋 날짜는 2026년 2월 23일입니다. 2026년 12월 11일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
         ],
       },
       sources: {

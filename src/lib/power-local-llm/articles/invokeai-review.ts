@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -328,6 +328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'What happened to Invoke\'s paid subscription plans?',
             a: 'They were discontinued. Invoke, the company that sold paid cloud-hosted subscription tiers alongside the free open-source software, was acquired by Adobe in October 2025, and its hosted commercial service ceased operations on October 31, 2025. Older articles or cached pricing pages describing "Starter," "Indie," "Professional," or "Enterprise" plans describe a service that no longer exists as of 2026.',
           },
+          { q: "What is the latest version of InvokeAI?", a: "The latest release on GitHub is [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0), published on 6 December 2026. Checked on 11 December 2026. Changes made after the version this review describes are not covered here." },
         ],
       },
       verdict: {
@@ -365,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -657,6 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Was ist mit Invokes kostenpflichtigen Abo-Plänen passiert?',
             a: 'Sie wurden eingestellt. Invoke, das Unternehmen, das neben der kostenlosen Open-Source-Software kostenpflichtige, cloudgehostete Abo-Stufen verkaufte, wurde im Oktober 2025 von Adobe übernommen, und dessen gehosteter kommerzieller Dienst stellte den Betrieb am 31. Oktober 2025 ein. Ältere Artikel oder zwischengespeicherte Preisseiten, die "Starter-", "Indie-", "Professional-" oder "Enterprise"-Pläne beschreiben, beschreiben Stand 2026 einen Dienst, den es nicht mehr gibt.',
           },
+          { q: "Was ist die neueste Version von InvokeAI?", a: "Die neueste Version auf GitHub ist [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0), veröffentlicht am 6. Dezember 2026. Stand: 11. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
         ],
       },
       verdict: {
@@ -693,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -985,6 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué pasó con los planes de suscripción de pago de Invoke?',
             a: 'Se descontinuaron. Invoke, la empresa que vendía niveles de suscripción de pago alojados en la nube junto al software gratuito de código abierto, fue adquirida por Adobe en octubre de 2025, y su servicio comercial alojado dejó de operar el 31 de octubre de 2025. Los artículos antiguos o las páginas de precios en caché que describen planes "Starter", "Indie", "Professional" o "Enterprise" describen, a fecha de 2026, un servicio que ya no existe.',
           },
+          { q: "¿Cuál es la última versión de InvokeAI?", a: "La última versión publicada en GitHub es [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0), del 6 de diciembre de 2026. Comprobado el 11 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
         ],
       },
       verdict: {
@@ -1021,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1313,6 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Qu\'est-il advenu des abonnements payants d\'Invoke ?',
             a: 'Ils ont été abandonnés. Invoke, l\'entreprise qui vendait des paliers d\'abonnement payants hébergés dans le cloud aux côtés du logiciel gratuit open source, a été rachetée par Adobe en octobre 2025, et son service commercial hébergé a cessé ses activités le 31 octobre 2025. Les articles anciens ou les pages de tarifs mises en cache décrivant des offres « Starter », « Indie », « Professional » ou « Enterprise » décrivent, en 2026, un service qui n\'existe plus.',
           },
+          { q: "Quelle est la dernière version de InvokeAI ?", a: "La dernière version publiée sur GitHub est [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0), datée du 6 décembre 2026. Vérifié le 11 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
         ],
       },
       verdict: {
@@ -1349,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1641,6 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Invokeの有料サブスクリプションプランはどうなりましたか?',
             a: '終了しました。無料のオープンソースソフトウェアと並行して有料のクラウドホスティングサブスクリプション階層を販売していたInvokeは、2025年10月にAdobeに買収され、その商用ホスティングサービスは2025年10月31日に運用を終了しました。「Starter」「Indie」「Professional」「Enterprise」プランを説明する古い記事やキャッシュされた料金ページは、2026年時点でもはや存在しないサービスを説明しています。',
           },
+          { q: "InvokeAIの最新バージョンは？", a: "GitHubの最新リリースは2026年12月6日公開の[v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0)です。2026年12月11日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
         ],
       },
       verdict: {
@@ -1677,7 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1969,6 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O que aconteceu com os planos de assinatura pagos da Invoke?',
             a: 'Foram descontinuados. A Invoke, a empresa que vendia níveis de assinatura pagos hospedados na nuvem ao lado do software gratuito de código aberto, foi adquirida pela Adobe em outubro de 2025, e seu serviço comercial hospedado encerrou as operações em 31 de outubro de 2025. Artigos antigos ou páginas de preços em cache descrevendo planos "Starter", "Indie", "Professional" ou "Enterprise" descrevem, em 2026, um serviço que não existe mais.',
           },
+          { q: "Qual é a versão mais recente do InvokeAI?", a: "A versão mais recente no GitHub é a [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0), publicada em 6 de dezembro de 2026. Verificado em 11 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
         ],
       },
       verdict: {
@@ -2005,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2297,6 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ماذا حدث لخطط الاشتراك المدفوعة الخاصة بـ Invoke؟',
             a: 'تم إيقافها. Invoke، الشركة التي كانت تبيع مستويات اشتراك مدفوعة مستضافة على السحابة إلى جانب البرنامج المجاني مفتوح المصدر، استحوذت عليها Adobe في أكتوبر 2025، وتوقفت خدمتها التجارية المستضافة عن العمل في 31 أكتوبر 2025. المقالات القديمة أو صفحات الأسعار المحفوظة التي تصف خططاً بمسميات "Starter" أو "Indie" أو "Professional" أو "Enterprise" تصف، اعتباراً من عام 2026، خدمة لم تعد موجودة.',
           },
+          { q: "ما أحدث إصدار من InvokeAI؟", a: "أحدث إصدار على GitHub هو [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0) المنشور في 6 ديسمبر 2026. تم التحقق في 11 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
         ],
       },
       verdict: {
@@ -2333,7 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2625,6 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Invoke的付费订阅方案怎么了?',
             a: '已经终止。曾在免费开源软件之外销售付费云托管订阅套餐的Invoke公司,已于2025年10月被Adobe收购,其商业托管服务已于2025年10月31日停止运营。描述"Starter"、"Indie"、"Professional"或"Enterprise"方案的旧文章或缓存的定价页面,截至2026年描述的都是一项已不复存在的服务。',
           },
+          { q: "InvokeAI 的最新版本是什么？", a: "GitHub 上的最新版本是 [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0)，发布于 2026年12月6日。核查日期：2026年12月11日。本评测所述版本之后的变化未包含在内。" },
         ],
       },
       verdict: {
@@ -2661,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2953,6 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Invoke의 유료 구독 요금제는 어떻게 되었나요?',
             a: '중단되었습니다. 무료 오픈소스 소프트웨어와 함께 유료 클라우드 호스팅 구독 등급을 판매하던 Invoke는 2025년 10월 Adobe에 인수되었으며, 상용 호스팅 서비스는 2025년 10월 31일에 운영을 종료했습니다. "Starter", "Indie", "Professional", "Enterprise" 요금제를 설명하는 오래된 기사나 캐시된 가격 페이지는 2026년 기준으로 더 이상 존재하지 않는 서비스를 설명하는 것입니다.',
           },
+          { q: "InvokeAI의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2026년 12월 6일에 공개된 [v7.0.0](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0)입니다. 2026년 12월 11일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
         ],
       },
       verdict: {
