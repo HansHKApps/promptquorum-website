@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people with a gaming PC (32 GB of RAM plus graphics memory) who want one very large open model behind a local OpenAI- and Anthropic-compatible API; limited by a single supported model family, an 80 GB disk need, a project that is only a month old and unverified privacy and speed claims.',
   lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-21', // GitHub: release v0.2.2 published 2026-10-21T11:10:21Z (latest push 2026-10-21T10:46:11Z), read via the GitHub API 2026-10-23
-  lastUpstreamUpdateSource: 'https://github.com/Niko1221/Strata/releases/tag/v0.2.2',
+  lastUpstreamUpdate: '2026-12-09', // GitHub release/last commit, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/Niko1221/Strata/commits',
 }

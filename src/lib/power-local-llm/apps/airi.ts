@@ -62,6 +62,6 @@ export const app: ToolRecord = {
   compare: { customLlm: true }, // README "Support of LLM API Providers" lists OpenAI-compatible APIs, Ollama, vLLM (read 2026-11-18); other attributes are not stated
   verdict: 'Best for tinkerers who want a free, open-source AI companion with voice chat, Live2D or VRM characters and optional game integrations; limited by an early-stage project status per its own README, provider-dependent privacy (cloud or local), no published privacy policy found and quality claims PromptQuorum could not check.',
   lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-18', // latest commit on the default branch (GitHub API, 2026-11-18); latest stable release v0.15.4 published 2026-11-12, pre-release v0.15.5 2026-11-14
-  lastUpstreamUpdateSource: 'https://github.com/moeru-ai/airi (last commit 2026-11-18; latest stable release 2026-11-12)',
+  lastUpstreamUpdate: '2026-12-11', // GitHub release/last commit, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/moeru-ai/airi/commits',
 }

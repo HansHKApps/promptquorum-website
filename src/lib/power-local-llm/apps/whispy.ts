@@ -59,8 +59,8 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for Mac (Apple Silicon) and Windows users who transcribe interviews, lectures and meetings and want, per the maker, the work done on their own computer, with a free core app and an optional Pro plan ($12 a month, $8 a month billed yearly, or $79 once) for speaker labels and batch processing; limited by a young 0.1.x version, closed source, no Intel Mac, Linux or mobile app, and privacy and accuracy claims PromptQuorum could not verify.',
   lastVerifiedDate: '2026-11-20',
-  lastUpstreamUpdate: '2026-11-17', // GitHub Releases v0.1.11 published 2026-11-17; read 2026-11-20
-  lastUpstreamUpdateSource: 'https://github.com/fzsheik/whispy-releases/releases/latest',
+  lastUpstreamUpdate: '2026-11-25', // GitHub release/last commit, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/fzsheik/whispy-releases/commits',
   founder: {
     who: {
       en: 'Fawaz Sheik, maker of Whispy',

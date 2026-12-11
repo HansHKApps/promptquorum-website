@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -394,6 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How does Google AI Edge Gallery compare to PocketPal AI?',
             a: 'Both are free and open source. Google AI Edge Gallery loads LiteRT-format models and adds Google-built modes such as Agent Skills and Thinking Mode, while [PocketPal AI](/power-local-llm/pocketpal-ai-review) loads any GGUF file you source yourself and is not tied to Gemma or LiteRT-LM. Choose Google AI Edge Gallery for Google\'s own models and features, and PocketPal AI for a wider model pool.',
           },
+          { q: "What is the latest version of Google AI Edge Gallery?", a: "The latest release on GitHub is [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24), published on 8 December 2026. Checked on 11 December 2026. Changes made after the version this review describes are not covered here." },
         ],
       },
       verdict: {
@@ -431,7 +432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -816,6 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie schneidet Google AI Edge Gallery im Vergleich zu PocketPal AI ab?',
             a: 'Beide sind kostenlos und Open Source. Google AI Edge Gallery lädt Modelle im LiteRT-Format und ergänzt von Google entwickelte Modi wie Agent Skills und Thinking Mode, während [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) jede GGUF-Datei lädt, die Sie selbst beschaffen, und nicht an Gemma oder LiteRT-LM gebunden ist. Wählen Sie Google AI Edge Gallery für Googles eigene Modelle und Funktionen, PocketPal AI für einen größeren Modellpool.',
           },
+          { q: "Was ist die neueste Version von Google AI Edge Gallery?", a: "Die neueste Version auf GitHub ist [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24), veröffentlicht am 8. Dezember 2026. Stand: 11. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
         ],
       },
       verdict: {
@@ -853,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1238,6 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Comment Google AI Edge Gallery se compare-t-elle à PocketPal AI ?',
             a: 'Les deux sont gratuites et open source. Google AI Edge Gallery charge des modèles au format LiteRT et ajoute des modes conçus par Google comme Agent Skills et Thinking Mode, tandis que [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) charge tout fichier GGUF que vous vous procurez et n\'est lié ni à Gemma ni à LiteRT-LM. Choisissez Google AI Edge Gallery pour les modèles et fonctions de Google, PocketPal AI pour un choix de modèles plus large.',
           },
+          { q: "Quelle est la dernière version de Google AI Edge Gallery ?", a: "La dernière version publiée sur GitHub est [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24), datée du 8 décembre 2026. Vérifié le 11 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
         ],
       },
       verdict: {
@@ -1275,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1660,6 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cómo se compara Google AI Edge Gallery con PocketPal AI?',
             a: 'Ambas son gratuitas y de código abierto. Google AI Edge Gallery carga modelos en formato LiteRT y añade modos creados por Google como Agent Skills y Thinking Mode, mientras que [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) carga cualquier archivo GGUF que consigas tú mismo y no está ligada a Gemma ni a LiteRT-LM. Elige Google AI Edge Gallery por los modelos y funciones de Google, y PocketPal AI por un abanico de modelos más amplio.',
           },
+          { q: "¿Cuál es la última versión de Google AI Edge Gallery?", a: "La última versión publicada en GitHub es [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24), del 8 de diciembre de 2026. Comprobado el 11 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
         ],
       },
       verdict: {
@@ -1697,7 +1701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2082,6 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Como o Google AI Edge Gallery se compara ao PocketPal AI?',
             a: 'Ambos são gratuitos e de código aberto. O Google AI Edge Gallery carrega modelos no formato LiteRT e acrescenta modos criados pela Google, como Agent Skills e Thinking Mode, enquanto o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) carrega qualquer arquivo GGUF que você mesmo obtiver e não está preso ao Gemma nem ao LiteRT-LM. Escolha o Google AI Edge Gallery pelos modelos e recursos da Google, e o PocketPal AI por um leque de modelos maior.',
           },
+          { q: "Qual é a versão mais recente do Google AI Edge Gallery?", a: "A versão mais recente no GitHub é a [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24), publicada em 8 de dezembro de 2026. Verificado em 11 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
         ],
       },
       verdict: {
@@ -2119,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2504,6 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Google AI Edge GalleryはPocketPal AIとどう違いますか？',
             a: 'どちらも無料でオープンソースです。Google AI Edge GalleryはLiteRT形式のモデルを読み込み、Agent SkillsやThinking ModeといったGoogle製のモードを備えています。一方、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はユーザーが自分で入手した任意のGGUFファイルを読み込み、GemmaやLiteRT-LMには縛られません。Googleのモデルと機能ならGoogle AI Edge Gallery、より幅広いモデルから選ぶならPocketPal AIです。',
           },
+          { q: "Google AI Edge Galleryの最新バージョンは？", a: "GitHubの最新リリースは2026年12月8日公開の[1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24)です。2026年12月11日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
         ],
       },
       verdict: {
@@ -2541,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2926,6 +2932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Google AI Edge Gallery 与 PocketPal AI 相比如何？',
             a: '两者都免费且开源。Google AI Edge Gallery 加载 LiteRT 格式的模型，并提供 Agent Skills 和思考模式等谷歌打造的模式；[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 则加载你自己获取的任何 GGUF 文件，不绑定 Gemma 或 LiteRT-LM。想用谷歌自己的模型和功能，选 Google AI Edge Gallery；想要更广的模型选择，选 PocketPal AI。',
           },
+          { q: "Google AI Edge Gallery 的最新版本是什么？", a: "GitHub 上的最新版本是 [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24)，发布于 2026年12月8日。核查日期：2026年12月11日。本评测所述版本之后的变化未包含在内。" },
         ],
       },
       verdict: {
@@ -2963,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3348,6 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف يقارَن Google AI Edge Gallery بـPocketPal AI؟',
             a: 'كلاهما مجاني ومفتوح المصدر. يحمّل Google AI Edge Gallery نماذج بصيغة LiteRT ويضيف أوضاعاً من تصميم جوجل مثل Agent Skills ووضع التفكير، بينما يحمّل [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أي ملف GGUF تحصل عليه بنفسك وليس مرتبطاً بـGemma أو LiteRT-LM. اختر Google AI Edge Gallery لنماذج جوجل وميزاتها، واختر PocketPal AI لمجموعة نماذج أوسع.',
           },
+          { q: "ما أحدث إصدار من Google AI Edge Gallery؟", a: "أحدث إصدار على GitHub هو [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24) المنشور في 8 ديسمبر 2026. تم التحقق في 11 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
         ],
       },
       verdict: {
@@ -3385,7 +3393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-04-26',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3770,6 +3778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Google AI Edge Gallery와 PocketPal AI는 어떻게 비교되나요?',
             a: '둘 다 무료이며 오픈소스입니다. Google AI Edge Gallery는 LiteRT 형식의 모델을 불러오고 Agent Skills와 씽킹 모드 같은 구글이 만든 모드를 더하는 반면, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 사용자가 직접 구한 모든 GGUF 파일을 불러오며 Gemma나 LiteRT-LM에 묶여 있지 않습니다. 구글의 모델과 기능을 원한다면 Google AI Edge Gallery를, 더 넓은 모델 선택을 원한다면 PocketPal AI를 선택하십시오.',
           },
+          { q: "Google AI Edge Gallery의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2026년 12월 8일에 공개된 [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24)입니다. 2026년 12월 11일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
         ],
       },
       verdict: {
