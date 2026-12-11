@@ -130,7 +130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Tool: '[Open WebUI](https://openwebui.com)',
             Type: 'Web app (Docker)',
             'Best for': 'Chat with file upload',
-            Licence: 'BSD-3-based + branding condition',
+            Licence: 'Open WebUI License (BSD-3-based, branding clause)',
             'Version · last update': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**Licence:** Open WebUI\'s LICENSE is BSD-3-based and adds a condition that its branding must not be altered or removed, except for deployments with up to 50 end users in 30 days, with written permission, or other cases listed in the file. Read it before building a product on it.',
-          '**Network:** per the Open WebUI docs, Ollama on the host must listen on 0.0.0.0 for the container to reach it. That makes Ollama reachable from your network without authentication, so restrict the port with a firewall.',
+          '**Network:** on Linux with `--add-host=host.docker.internal:host-gateway`, Ollama may need to listen on 0.0.0.0 for the container to reach it (per the Open WebUI docs). That makes Ollama reachable from your network without authentication, so restrict the port with a firewall. On Docker Desktop this is usually not needed.',
           '**Accounts:** the first account becomes the administrator and sign-up then turns off; new users stay pending until approved.',
         ],
       },
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Herramienta: '[Open WebUI](https://openwebui.com)',
             Tipo: 'App web (Docker)',
             'Ideal para': 'Chat con carga de archivos',
-            Licencia: 'Basada en BSD-3 + condición de marca',
+            Licencia: 'Open WebUI License (basada en BSD-3, cláusula de marca)',
             'Versión · última actualización': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**Licencia:** la LICENSE de Open WebUI se basa en BSD-3 y añade la condición de no alterar ni eliminar su marca, salvo en despliegues de hasta 50 usuarios finales en 30 días, con permiso por escrito u otros casos indicados en el archivo. Léela antes de construir un producto sobre ella.',
-          '**Red:** según la documentación de Open WebUI, Ollama en el host debe escuchar en 0.0.0.0 para que el contenedor lo alcance. Eso hace que Ollama sea accesible desde tu red sin autenticación, así que restringe el puerto con un firewall.',
+          '**Red:** en Linux con `--add-host=host.docker.internal:host-gateway`, puede que Ollama deba escuchar en 0.0.0.0 para que el contenedor lo alcance (según la documentación de Open WebUI). Eso hace que Ollama sea accesible desde tu red sin autenticación, así que restringe el puerto con un cortafuegos. En Docker Desktop normalmente no hace falta.',
           '**Cuentas:** la primera cuenta pasa a ser administradora y luego se desactiva el registro; los usuarios nuevos quedan pendientes hasta que se aprueban.',
         ],
       },
@@ -774,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الأداة': '[Open WebUI](https://openwebui.com)',
             'النوع': 'تطبيق ويب (Docker)',
             'مناسبة لـ': 'دردشة مع رفع الملفات',
-            'الترخيص': 'مبني على BSD-3 + شرط العلامة التجارية',
+            'الترخيص': 'Open WebUI License (مبني على BSD-3، بند العلامة التجارية)',
             'الإصدار · آخر تحديث': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**الترخيص:** ترخيص Open WebUI مبني على BSD-3 ويضيف شرط عدم تغيير علامته التجارية أو إزالتها، باستثناء عمليات النشر لما لا يزيد على 50 مستخدمًا نهائيًا خلال 30 يومًا أو بإذن كتابي أو في الحالات الأخرى المذكورة في الملف. اقرأه قبل بناء منتج عليه.',
-          '**الشبكة:** بحسب وثائق Open WebUI يجب أن يستمع Ollama على المضيف إلى 0.0.0.0 كي تصل إليه الحاوية. وهذا يجعل Ollama متاحًا من شبكتك دون مصادقة، فقيّد المنفذ بجدار حماية.',
+          '**الشبكة:** على Linux مع `--add-host=host.docker.internal:host-gateway` قد يحتاج Ollama إلى الاستماع على 0.0.0.0 كي تصل إليه الحاوية (بحسب وثائق Open WebUI). وهذا يجعل Ollama متاحًا من شبكتك دون مصادقة، فقيّد المنفذ بجدار حماية. على Docker Desktop لا يلزم ذلك عادةً.',
           '**الحسابات:** يصبح أول حساب هو المسؤول ثم يُغلق التسجيل؛ ويبقى المستخدمون الجدد معلقين حتى تتم الموافقة عليهم.',
         ],
       },
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Ferramenta: '[Open WebUI](https://openwebui.com)',
             Tipo: 'App web (Docker)',
             'Indicada para': 'Chat com envio de arquivos',
-            'Licença': 'Baseada em BSD-3 + condição de marca',
+            'Licença': 'Open WebUI License (baseada em BSD-3, cláusula de marca)',
             'Versão · última atualização': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**Licença:** a LICENSE do Open WebUI é baseada em BSD-3 e acrescenta a condição de não alterar nem remover a marca, exceto em implantações de até 50 usuários finais em 30 dias, com permissão por escrito ou nos demais casos listados no arquivo. Leia-a antes de construir um produto sobre ela.',
-          '**Rede:** segundo a documentação do Open WebUI, o Ollama no host precisa escutar em 0.0.0.0 para o contêiner alcançá-lo. Isso deixa o Ollama acessível da sua rede sem autenticação; restrinja a porta com um firewall.',
+          '**Rede:** no Linux com `--add-host=host.docker.internal:host-gateway`, o Ollama pode precisar escutar em 0.0.0.0 para o contêiner alcançá-lo (segundo a documentação do Open WebUI). Isso torna o Ollama acessível da sua rede sem autenticação, então restrinja a porta com firewall. No Docker Desktop isso normalmente não é necessário.',
           '**Contas:** a primeira conta vira administradora e o cadastro é desativado; novos usuários ficam pendentes até serem aprovados.',
         ],
       },
@@ -1418,7 +1418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Tool: '[Open WebUI](https://openwebui.com)',
             Typ: 'Web-App (Docker)',
             'Geeignet für': 'Chat mit Datei-Upload',
-            Lizenz: 'BSD-3-basiert + Branding-Bedingung',
+            Lizenz: 'Open WebUI License (BSD-3-basiert, Branding-Klausel)',
             'Version · letztes Update': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -1497,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**Lizenz:** Die LICENSE von Open WebUI ist BSD-3-basiert und verlangt, dass das Branding nicht verändert oder entfernt wird, außer bei Deployments mit bis zu 50 Endnutzern in 30 Tagen, mit schriftlicher Erlaubnis oder in weiteren in der Datei genannten Fällen. Lesen Sie sie, bevor Sie ein Produkt darauf aufbauen.',
-          '**Netzwerk:** Laut Open-WebUI-Dokumentation muss Ollama auf dem Host auf 0.0.0.0 lauschen, damit der Container es erreicht. Dadurch ist Ollama ohne Authentifizierung aus Ihrem Netzwerk erreichbar; beschränken Sie den Port per Firewall.',
+          '**Netzwerk:** Unter Linux mit `--add-host=host.docker.internal:host-gateway` muss Ollama laut Open-WebUI-Dokumentation ggf. auf 0.0.0.0 lauschen. Dann ist es ohne Authentifizierung aus Ihrem Netzwerk erreichbar; beschränken Sie den Port per Firewall. Unter Docker Desktop ist das meist nicht nötig.',
           '**Konten:** Das erste Konto wird Administrator, danach wird die Registrierung deaktiviert; neue Nutzer bleiben ausstehend, bis sie freigegeben werden.',
         ],
       },
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Outil: '[Open WebUI](https://openwebui.com)',
             Type: 'Application web (Docker)',
             'Adapté à': 'Chat avec import de fichiers',
-            Licence: 'Dérivée de BSD-3 + condition de marque',
+            Licence: 'Open WebUI License (dérivée de BSD-3, clause de marque)',
             'Version · dernière mise à jour': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**Licence :** la LICENSE d\'Open WebUI dérive de BSD-3 et ajoute la condition de ne pas modifier ni retirer sa marque, sauf pour les déploiements jusqu\'à 50 utilisateurs finaux sur 30 jours, avec autorisation écrite ou dans d\'autres cas listés dans le fichier. Lisez-la avant de bâtir un produit dessus.',
-          '**Réseau :** d\'après la documentation d\'Open WebUI, Ollama sur l\'hôte doit écouter sur 0.0.0.0 pour que le conteneur l\'atteigne. Ollama devient alors joignable depuis votre réseau sans authentification ; restreignez le port avec un pare-feu.',
+          '**Réseau :** sous Linux avec `--add-host=host.docker.internal:host-gateway`, Ollama peut devoir écouter sur 0.0.0.0 pour que le conteneur l\'atteigne (selon la documentation d\'Open WebUI). Ollama devient alors accessible depuis votre réseau sans authentification : restreignez le port avec un pare-feu. Sous Docker Desktop, ce n\'est généralement pas nécessaire.',
           '**Comptes :** le premier compte devient administrateur puis l\'inscription se désactive ; les nouveaux utilisateurs restent en attente jusqu\'à approbation.',
         ],
       },
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ツール': '[Open WebUI](https://openwebui.com)',
             '種類': 'Webアプリ（Docker）',
             '向いている用途': 'ファイル添付付きチャット',
-            'ライセンス': 'BSD-3ベース＋ブランド条件',
+            'ライセンス': 'Open WebUI License（BSD-3ベース、ブランド条項）',
             'バージョン・最終更新': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -2141,7 +2141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**ライセンス：** Open WebUIのLICENSEはBSD-3ベースで、ブランドの変更・削除を禁じる条件が付いています。30日間のエンドユーザーが50人以下の展開、書面による許可がある場合、ファイルに記載されたその他の場合は除きます。製品の基盤にする前にお読みください。',
-          '**ネットワーク：** Open WebUIのドキュメントによると、コンテナからホストのOllamaに届くには、Ollamaが0.0.0.0で待ち受ける必要があります。その場合、Ollamaは認証なしでネットワークから到達可能になるため、ファイアウォールでポートを制限してください。',
+          '**ネットワーク：** `--add-host=host.docker.internal:host-gateway`を使うLinuxでは、コンテナから到達できるようにOllamaを0.0.0.0で待ち受けさせる必要がある場合があります（Open WebUIのドキュメントによる）。その場合Ollamaは認証なしでネットワークから到達可能になるため、ファイアウォールでポートを制限してください。Docker Desktopでは通常不要です。',
           '**アカウント：** 最初のアカウントが管理者になり、その後は新規登録がオフになります。新しいユーザーは承認されるまで保留状態です。',
         ],
       },
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '工具': '[Open WebUI](https://openwebui.com)',
             '类型': 'Web应用（Docker）',
             '适用场景': '支持上传文件的聊天',
-            '许可证': '基于BSD-3 + 品牌条件',
+            '许可证': 'Open WebUI License（基于BSD-3，含品牌条款）',
             '版本 · 最近更新': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -2463,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**许可证：** Open WebUI的LICENSE基于BSD-3，并附加条件：不得更改或移除其品牌标识，但30天内终端用户不超过50人的部署、取得书面许可或文件中列出的其他情形除外。在以其为基础构建产品之前请先阅读。',
-          '**网络：** 据Open WebUI文档，宿主机上的Ollama需要监听0.0.0.0，容器才能访问。这会使Ollama在无身份验证的情况下可从你的网络访问，请用防火墙限制该端口。',
+          '**网络：** 在使用`--add-host=host.docker.internal:host-gateway`的Linux上，Ollama可能需要监听0.0.0.0，容器才能访问它（依据Open WebUI文档）。这会让Ollama无需认证即可从你的网络访问，因此请用防火墙限制该端口。在Docker Desktop上通常不需要。',
           '**账户：** 第一个账户成为管理员，之后注册功能自动关闭；新用户在获批前处于待审状态。',
         ],
       },
@@ -2706,7 +2706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '도구': '[Open WebUI](https://openwebui.com)',
             '유형': '웹 앱(Docker)',
             '적합한 용도': '파일 업로드가 있는 채팅',
-            '라이선스': 'BSD-3 기반 + 브랜딩 조건',
+            '라이선스': 'Open WebUI License (BSD-3 기반, 브랜딩 조항)',
             '버전 · 마지막 업데이트': 'v0.14.0 · 2026-12-11',
           },
           {
@@ -2785,7 +2785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeLanguage: 'bash',
         items: [
           '**라이선스:** Open WebUI의 LICENSE는 BSD-3 기반이며 브랜딩을 변경하거나 제거하지 않아야 한다는 조건이 붙습니다. 30일간 최종 사용자 50명 이하의 배포, 서면 허가, 파일에 명시된 기타 경우는 예외입니다. 제품의 기반으로 삼기 전에 읽어 보십시오.',
-          '**네트워크:** Open WebUI 문서에 따르면 컨테이너가 호스트의 Ollama에 접근하려면 Ollama가 0.0.0.0에서 수신해야 합니다. 그러면 Ollama가 인증 없이 네트워크에서 접근 가능해지므로 방화벽으로 포트를 제한하십시오.',
+          '**네트워크:** `--add-host=host.docker.internal:host-gateway`를 사용하는 Linux에서는 컨테이너가 접근할 수 있도록 Ollama가 0.0.0.0에서 수신해야 할 수 있습니다(Open WebUI 문서 기준). 그러면 Ollama가 인증 없이 네트워크에서 접근 가능해지므로 방화벽으로 포트를 제한하십시오. Docker Desktop에서는 보통 필요하지 않습니다.',
           '**계정:** 첫 번째 계정이 관리자가 되고 이후 가입은 꺼집니다. 새 사용자는 승인될 때까지 대기 상태입니다.',
         ],
       },
