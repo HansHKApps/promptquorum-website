@@ -1,0 +1,882 @@
+
+## 2026-12-11 (vs f8e311816a62b4493811068244660da8bd39d3bf)
+- Ollama is a command-line tool, and a handful of its commands cover most day-to-day use: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` and `ollama serve`. This guide also covers `ollama launch`, Modelfiles, quantization tags, embeddings and the environment variab
+- Ollama commands 2026: pull, run, list, rm, ps, stop, serve, launch and create, with current model tags plus Modelfile and environment variable examples.
+- **Ollama is a command-line tool, and a handful of commands cover most use: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` and `ollama serve`. Models are addressed as `name:tag`; the tag selects size and quantization (for example `llama3.2:3b`, a 2.0 GB download a
+- The essential Ollama commands are `ollama pull` (download a model), `ollama run` (chat with it), `ollama list` (see what is installed), `ollama rm` (delete it), `ollama ps` (see what is loaded) and `ollama serve` (start the API); `ollama launch` connects supported coding tools to Ollama models.
+- `ollama pull <model>` -- Download a model (for example `ollama pull llama3.2:3b`, 2.0 GB per the Ollama library).
+- `ollama list` (alias `ollama ls`) -- Show all downloaded models and their sizes.
+- `ollama ps` -- Show loaded models, their memory use, the CPU/GPU split and the context length.
+- `ollama stop <model>` -- Unload a model from memory without waiting for the keep-alive timeout.
+- `ollama serve` -- Start the Ollama server (the desktop app starts it for you on macOS and Windows).
+- `ollama launch` -- Configure and start supported tools (Claude Code, Codex, OpenCode, VS Code, Droid) with Ollama models.
+- **`ollama list`** (alias `ollama ls`) -- Show downloaded models, disk usage and modification date.
+- **`ollama pull <model>`** -- Download a model by name and tag (for example `ollama pull qwen3:8b`).
+- **`ollama ps`** -- Show loaded models, memory use, CPU/GPU split and context length (useful for debugging memory problems).
+- **`ollama stop <model>`** -- Unload a model from memory immediately (the default keep-alive is 5 minutes).
+- **`ollama serve`** -- Start the REST API server (the desktop app and the Linux service normally do this for you).
+- **`ollama launch`** -- Configure and start a supported external tool with Ollama models (Claude Code, Codex, OpenCode, VS Code, Droid).
+- **`ollama signin` / `ollama signout`** -- Sign in to or out of ollama.com, which cloud models require.
+- **`ollama show --modelfile <model>`** -- Print the Modelfile of an installed model.
+- Ollama command lifecycle: pull downloads a model (llama3.2:3b is about 2.0 GB), run starts an interactive chat, list shows what is installed, and rm frees the disk space.
+- **Model management in Ollama is command-based, and `name:tag` selects the exact build.** `ollama pull llama3.2` without a tag downloads the `latest` tag, which for llama3.2 is the 3B build (2.0 GB per the Ollama library).
+- To update a model you already have, run `ollama pull <model>` again ([It\'s FOSS](https://itsfoss.com/ollama-commands/) describes this). The same action is available over HTTP as `POST /api/pull` ([Ollama API docs](https://docs.ollama.com/api/pull)).
+- # List installed models\nollama list\n\n# Download models (name:tag picks the size and quantization)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4-bit, 6.6 GB\nollama pull gemma4:e4b-it-q8_0        # 8-bit, 
+- **Use `ollama run` for the terminal and the server for applications.** The server listens on 127.0.0.1:11434 by default; change the bind address with `OLLAMA_HOST` ([Ollama FAQ](https://docs.ollama.com/faq)).
+- # 1. Interactive chat (type /bye to exit)\nollama run llama3.2:3b\n\n# 2. One-shot prompt\nollama run llama3.2:3b "Explain GGUF in one sentence"\n\n# 3. Start the server (the desktop app does this on macOS and Windows)\nollama serve\n# Native API: http://localhost:11434/api/...  OpenAI-compatible AP
+- **A Modelfile is a configuration file (like a Dockerfile) that defines a custom model: a base model plus a system prompt and parameters.**
+- Ollama uses a 4096-token context window by default on machines with less than 24 GiB of VRAM; set `PARAMETER num_ctx` in the Modelfile, or `OLLAMA_CONTEXT_LENGTH` for the server ([context length docs](https://docs.ollama.com/context-length)). A larger context needs more memory.
+- # Create a file named Modelfile\nFROM llama3.2:3b\n\n# Add a system prompt\nSYSTEM """\nYou are a helpful expert in machine learning.\nAlways explain complex concepts in simple terms.\n"""\n\n# Adjust parameters\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8192\n\n# Build the c
+- **Quantization stores model weights with fewer bits to shrink the download and the memory footprint.** The table lists the Gemma 4 E4B tags as shown in the [Ollama library](https://ollama.com/library/gemma4/tags) to illustrate how much the tag changes the size.
+- Lower-bit tags are smaller and can lose some output quality; how much depends on the model and task, and PromptQuorum has not benchmarked it here.
+- **Embeddings are numerical representations of text, used for retrieval (RAG) and semantic search.**
+- # Pull an embedding model\nollama pull nomic-embed-text\n\n# Generate embeddings through the OpenAI-compatible endpoint\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# Or from t
+- **Environment variables change how the server behaves.** Run `ollama serve --help` to list the variables your version supports.
+- `OLLAMA_HOST` -- Bind address (default `127.0.0.1:11434`). `0.0.0.0:11434` makes the API reachable from other devices on your network.
+- `OLLAMA_MODELS` -- Where models are stored (see the storage FAQ for the default paths).
+- `OLLAMA_KEEP_ALIVE` -- How long a model stays loaded after its last request (default 5 minutes).
+- `OLLAMA_CONTEXT_LENGTH` -- Default context window in tokens (default depends on VRAM: 4k under 24 GiB, 32k from 24 GiB, 256k from 48 GiB).
+- `OLLAMA_NUM_PARALLEL` -- Parallel requests per model (1 on most backends unless set; more parallelism needs more memory).
+- `OLLAMA_MAX_LOADED_MODELS` -- Maximum models loaded at once (default 3 per GPU, or 3 for CPU inference, if they fit in memory).
+- `OLLAMA_FLASH_ATTENTION` -- Set to `1` to force Flash Attention on, `0` to turn it off (Ollama normally decides itself).
+- `OLLAMA_KV_CACHE_TYPE` -- Quantization of the K/V cache: `f16` (default), `q8_0` or `q4_0`; it requires Flash Attention.
+- **Leaving out the tag.** `ollama pull llama3.2` downloads the `latest` tag, which is the 3B build, not the largest. Use an explicit tag such as `llama3.2:3b` or `qwen3:8b` so you know the size.
+- **Expecting bare `ollama` to print help.** Since v0.32.0 the bare command opens an interactive agent; use `ollama help` for the command list.
+- **Running `ollama serve` when a server is already running.** The desktop app and the Linux service start the server themselves, so a second `ollama serve` can fail because port 11434 is taken.
+- **Pulling a tag that does not fit in memory.** Compare the size shown by `ollama list` with your free VRAM or RAM, and check the CPU/GPU split with `ollama ps`.
+- **Expecting pulls to work offline.** Ollama runs offline once a model is downloaded, but `ollama pull` needs a network connection, and cloud models need internet access and sign-in.
+- **Not noticing the 4k default context.** Below 24 GiB of VRAM the default is 4096 tokens, which long prompts and agent tools can exceed; raise it with `OLLAMA_CONTEXT_LENGTH` or `num_ctx`.
+- macOS: `~/.ollama/models`. Linux (service install): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, inside the `%USERPROFILE%\\.ollama` folder. Set `OLLAMA_MODELS` to use another directory (source: Ollama FAQ).
+- What does the ollama pull command do?
+- `ollama pull <model>:<tag>` downloads a model from the Ollama library to your machine so `ollama run` can use it. Without a tag it uses `latest`. Running it again updates the model, and the same action is available over HTTP as `POST /api/pull`.
+- How do I update a downloaded model?
+- Run `ollama pull <model>:<tag>` again for each model you want to refresh ([It\'s FOSS](https://itsfoss.com/ollama-commands/) describes this approach).
+- Use `ollama ps`: it lists loaded models with their size, CPU/GPU split and context length. Models unload after 5 minutes of inactivity by default (`OLLAMA_KEEP_ALIVE`).
+- Yes, as long as they fit in memory. `OLLAMA_MAX_LOADED_MODELS` caps the count (default 3 per GPU, or 3 for CPU inference), and each loaded model uses its own memory.
+- How do I change the context length?
+- The default depends on VRAM (4k under 24 GiB, 32k from 24 GiB, 256k from 48 GiB). Start the server with `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, set `PARAMETER num_ctx` in a Modelfile, or use `/set parameter num_ctx 8192` inside `ollama run`.
+- GGUF is a single-file format for quantized models. Besides library models, a Modelfile `FROM` line can build a model from a GGUF file or a Safetensors directory ([Modelfile reference](https://docs.ollama.com/modelfile)).
+- Copying the models directory to the same location on another computer is a common approach; check the result with `ollama list`, and pull the model again if it does not appear.
+- `ollama serve` exposes an OpenAI-compatible API on `localhost:11434/v1`. Point any OpenAI SDK at that URL; see the [OpenAI-compatible API guide](/local-llms/local-llm-openai-compatible-api).
+- [Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- Use the Ollama API from code.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- Commands including `ollama launch`, `ollama ps`, `ollama stop` and `ollama serve`.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Model storage paths, keep-alive, default context window, concurrency and cache variables.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- Default context length by VRAM.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM, PARAMETER, SYSTEM and `ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- The `POST /api/pull` endpoint.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- The bare `ollama` command opens an interactive agent (released July 11, 2026). Latest release checked: v0.40.22 (December 5, 2026).
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- Tag names and download sizes for llama3.2, qwen3 and gemma4.
+- Ollama. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- Describes updating a model by running `ollama pull` again.
+- Ollama commands 2026: pull, run, list, rm, ps, stop, serve, launch and create, with current model tags plus Modelfile and environment variable examples.
+- macOS: `~/.ollama/models`. Linux (service install): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, inside the `%USERPROFILE%\\.ollama` folder. Set `OLLAMA_MODELS` to use another directory (source: Ollama FAQ).
+- What does the ollama pull command do?
+- `ollama pull <model>:<tag>` downloads a model from the Ollama library to your machine so `ollama run` can use it. Without a tag it uses `latest`. Running it again updates the model, and the same action is available over HTTP as `POST /api/pull`.
+- How do I update a downloaded model?
+- Run `ollama pull <model>:<tag>` again for each model you want to refresh ([It\'s FOSS](https://itsfoss.com/ollama-commands/) describes this approach).
+- Use `ollama ps`: it lists loaded models with their size, CPU/GPU split and context length. Models unload after 5 minutes of inactivity by default (`OLLAMA_KEEP_ALIVE`).
+- Yes, as long as they fit in memory. `OLLAMA_MAX_LOADED_MODELS` caps the count (default 3 per GPU, or 3 for CPU inference), and each loaded model uses its own memory.
+- How do I change the context length?
+- The default depends on VRAM (4k under 24 GiB, 32k from 24 GiB, 256k from 48 GiB). Start the server with `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, set `PARAMETER num_ctx` in a Modelfile, or use `/set parameter num_ctx 8192` inside `ollama run`.
+- GGUF is a single-file format for quantized models. Besides library models, a Modelfile `FROM` line can build a model from a GGUF file or a Safetensors directory ([Modelfile reference](https://docs.ollama.com/modelfile)).
+- Copying the models directory to the same location on another computer is a common approach; check the result with `ollama list`, and pull the model again if it does not appear.
+- `ollama serve` exposes an OpenAI-compatible API on `localhost:11434/v1`. Point any OpenAI SDK at that URL; see the [OpenAI-compatible API guide](/local-llms/local-llm-openai-compatible-api).
+- `ollama pull <model>` -- Download a model (for example `ollama pull llama3.2:3b`, 2.0 GB per the Ollama library).
+- `ollama list` (alias `ollama ls`) -- Show all downloaded models and their sizes.
+- `ollama ps` -- Show loaded models, their memory use, the CPU/GPU split and the context length.
+- `ollama stop <model>` -- Unload a model from memory without waiting for the keep-alive timeout.
+- `ollama serve` -- Start the Ollama server (the desktop app starts it for you on macOS and Windows).
+- `ollama launch` -- Configure and start supported tools (Claude Code, Codex, OpenCode, VS Code, Droid) with Ollama models.
+- Onde o Ollama armazena os modelos?
+- macOS: `~/.ollama/models`. Linux (instalação como serviço): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, dentro da pasta `%USERPROFILE%\\.ollama`. Defina `OLLAMA_MODELS` para usar outro diretório (fonte: FAQ do Ollama).
+- O que o comando ollama pull faz?
+- `ollama pull <model>:<tag>` baixa um modelo da biblioteca do Ollama para a sua máquina para que o `ollama run` possa usá-lo. Sem tag, usa `latest`. Executá-lo de novo atualiza o modelo, e a mesma ação existe via HTTP como `POST /api/pull`.
+- Como atualizo um modelo baixado?
+- Execute `ollama pull <model>:<tag>` novamente para cada modelo que quiser atualizar ([It\'s FOSS](https://itsfoss.com/ollama-commands/) descreve essa abordagem).
+- Como vejo o uso de memória dos modelos ativos?
+- Use `ollama ps`: ele lista os modelos carregados com tamanho, divisão CPU/GPU e comprimento de contexto. Por padrão, os modelos são descarregados após 5 minutos de inatividade (`OLLAMA_KEEP_ALIVE`).
+- Posso executar vários modelos ao mesmo tempo?
+- Sim, desde que caibam na memória. `OLLAMA_MAX_LOADED_MODELS` limita a quantidade (padrão 3 por GPU, ou 3 em inferência por CPU), e cada modelo carregado usa a sua própria memória.
+- Como altero o comprimento de contexto?
+- O padrão depende da VRAM (4k abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB). Inicie o servidor com `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, defina `PARAMETER num_ctx` em um Modelfile ou use `/set parameter num_ctx 8192` dentro do `ollama run`.
+- Qual a diferença entre GGUF e outros formatos de modelo?
+- GGUF é um formato de arquivo único para modelos quantizados. Além dos modelos da biblioteca, uma linha `FROM` de um Modelfile pode criar um modelo a partir de um arquivo GGUF ou de um diretório Safetensors ([referência do Modelfile](https://docs.ollama.com/modelfile)).
+- Posso mover modelos entre computadores?
+- Copiar o diretório de modelos para o mesmo local em outro computador é uma abordagem comum; confira o resultado com `ollama list` e baixe o modelo de novo se ele não aparecer.
+- Como uso os modelos do Ollama no meu próprio aplicativo?
+- `ollama serve` expõe uma API compatível com a OpenAI em `localhost:11434/v1`. Aponte qualquer SDK da OpenAI para essa URL; veja o [guia da API compatível com a OpenAI](/pt/local-llms/local-llm-openai-compatible-api).
+- O Ollama é uma ferramenta de linha de comando, e poucos comandos cobrem o uso diário: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` e `ollama serve`. Este guia também aborda `ollama launch`, Modelfiles, tags de quantização, embeddings e as variáveis de ambiente 
+- Comandos do Ollama 2026: pull, run, list, rm, ps, stop, serve, launch e create, com tags de modelos atuais e exemplos de Modelfile e variáveis de ambiente.
+- **O Ollama é uma ferramenta de linha de comando, e poucos comandos cobrem a maior parte do uso: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` e `ollama serve`. Os modelos são indicados como `nome:tag`; a tag define o tamanho e a quantização (por exemplo `llama3.
+- Os comandos essenciais do Ollama são `ollama pull` (baixar um modelo), `ollama run` (conversar com ele), `ollama list` (ver o que está instalado), `ollama rm` (apagá-lo), `ollama ps` (ver o que está carregado) e `ollama serve` (iniciar a API); `ollama launch` conecta ferramentas de programação compa
+- `ollama pull <model>` -- Baixar um modelo (por exemplo `ollama pull llama3.2:3b`, 2.0 GB segundo a biblioteca do Ollama).
+- `ollama run <model>` -- Iniciar um chat com um modelo.
+- `ollama list` (alias `ollama ls`) -- Mostrar todos os modelos baixados e seus tamanhos.
+- `ollama rm <model>` -- Apagar um modelo baixado.
+- `ollama ps` -- Mostrar os modelos carregados, o uso de memória, a divisão CPU/GPU e o comprimento de contexto.
+- `ollama stop <model>` -- Descarregar um modelo da memória sem esperar o tempo de keep-alive.
+- `ollama serve` -- Iniciar o servidor do Ollama (o aplicativo de desktop o inicia sozinho no macOS e no Windows).
+- `ollama create <name> -f Modelfile` -- Criar um modelo personalizado a partir de um Modelfile.
+- `ollama launch` -- Configurar e iniciar ferramentas compatíveis (Claude Code, Codex, OpenCode, VS Code, Droid) com modelos do Ollama.
+- **`ollama list`** (alias `ollama ls`) -- Mostrar os modelos baixados, o espaço em disco e a data de modificação.
+- **`ollama pull <model>`** -- Baixar um modelo por nome e tag (por exemplo `ollama pull qwen3:8b`).
+- **`ollama run <model>`** -- Iniciar uma sessão de chat com um modelo.
+- **`ollama rm <model>`** -- Apagar um modelo e liberar espaço em disco.
+- **`ollama ps`** -- Mostrar os modelos carregados, o uso de memória, a divisão CPU/GPU e o comprimento de contexto (útil para depurar problemas de memória).
+- **`ollama stop <model>`** -- Descarregar um modelo da memória imediatamente (o keep-alive padrão é de 5 minutos).
+- **`ollama serve`** -- Iniciar o servidor da API REST (o aplicativo de desktop e o serviço do Linux normalmente fazem isso por você).
+- **`ollama launch`** -- Configurar e iniciar uma ferramenta externa compatível com modelos do Ollama (Claude Code, Codex, OpenCode, VS Code, Droid).
+- **`ollama signin` / `ollama signout`** -- Entrar ou sair do ollama.com; os modelos na nuvem exigem isso.
+- **`ollama show --modelfile <model>`** -- Mostrar o Modelfile de um modelo instalado.
+- **`ollama help`** -- Mostrar todos os comandos disponíveis.
+- Ciclo de vida dos comandos do Ollama: pull baixa um modelo (llama3.2:3b tem cerca de 2.0 GB), run inicia um chat interativo, list mostra o que está instalado e rm libera espaço em disco.
+- **O gerenciamento de modelos no Ollama é feito por comandos, e `nome:tag` escolhe a versão exata.** `ollama pull llama3.2` sem tag baixa a tag `latest`, que no llama3.2 é a versão de 3B (2.0 GB segundo a biblioteca do Ollama).
+- Para atualizar um modelo que você já tem, execute `ollama pull <model>` novamente ([It\'s FOSS](https://itsfoss.com/ollama-commands/) descreve isso). A mesma ação existe via HTTP como `POST /api/pull` ([documentação da API do Ollama](https://docs.ollama.com/api/pull)).
+- # Listar os modelos instalados\nollama list\n\n# Baixar modelos (nome:tag escolhe o tamanho e a quantização)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4 bits, 6.6 GB\nollama pull gemma4:e4b-it-q8_0        
+- **Use `ollama run` no terminal e o servidor para aplicativos.** O servidor escuta por padrão em 127.0.0.1:11434; altere o endereço com `OLLAMA_HOST` ([FAQ do Ollama](https://docs.ollama.com/faq)).
+- # 1. Chat interativo (/bye para sair)\nollama run llama3.2:3b\n\n# 2. Pergunta única\nollama run llama3.2:3b "Explique o GGUF em uma frase"\n\n# 3. Iniciar o servidor (o aplicativo de desktop faz isso no macOS e no Windows)\nollama serve\n# API nativa: http://localhost:11434/api/...  API compatível 
+- **Um Modelfile é um arquivo de configuração (como um Dockerfile) que define um modelo personalizado: um modelo base mais um prompt de sistema e parâmetros.**
+- Em máquinas com menos de 24 GiB de VRAM, o Ollama usa por padrão uma janela de contexto de 4096 tokens; defina `PARAMETER num_ctx` no Modelfile ou `OLLAMA_CONTEXT_LENGTH` para o servidor ([documentação sobre o comprimento de contexto](https://docs.ollama.com/context-length)). Um contexto maior exige
+- # Criar um Modelfile\ncat > Modelfile << \'EOF\'\nFROM llama3.2:3b\n\nSYSTEM """\nVocê é um assistente técnico especializado em desenvolvimento de software.\nResponda sempre em português do Brasil.\nSeja conciso e direto.\n"""\n\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8192
+- **A quantização armazena os pesos do modelo com menos bits para reduzir o download e o uso de memória.** A tabela mostra as tags do Gemma 4 E4B conforme a [biblioteca do Ollama](https://ollama.com/library/gemma4/tags) para ilustrar o quanto a tag muda o tamanho.
+- Tags com menos bits são menores e podem perder um pouco de qualidade na saída; o quanto depende do modelo e da tarefa, e a PromptQuorum não mediu isso aqui.
+- ciente de quantização (QAT)
+- **Embeddings são representações numéricas de texto, usadas para recuperação (RAG) e busca semântica.**
+- # Baixar um modelo de embeddings\nollama pull nomic-embed-text\n\n# Gerar embeddings pelo endpoint compatível com a OpenAI\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# Ou pel
+- `OLLAMA_HOST` -- Endereço de escuta (padrão `127.0.0.1:11434`). `0.0.0.0:11434` torna a API acessível a outros dispositivos da rede.
+- `OLLAMA_MODELS` -- Onde os modelos ficam armazenados (caminhos padrão na FAQ sobre armazenamento).
+- `OLLAMA_KEEP_ALIVE` -- Por quanto tempo um modelo permanece carregado após a última requisição (padrão 5 minutos).
+- `OLLAMA_CONTEXT_LENGTH` -- Janela de contexto padrão em tokens (depende da VRAM: 4k abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB).
+- `OLLAMA_NUM_PARALLEL` -- Requisições paralelas por modelo (1 na maioria dos backends se não definido; mais paralelismo exige mais memória).
+- `OLLAMA_MAX_LOADED_MODELS` -- Máximo de modelos carregados ao mesmo tempo (padrão 3 por GPU, ou 3 em inferência por CPU, se couberem na memória).
+- `OLLAMA_FLASH_ATTENTION` -- `1` força o Flash Attention, `0` o desativa (normalmente o Ollama decide sozinho).
+- `OLLAMA_KV_CACHE_TYPE` -- Quantização do cache K/V: `f16` (padrão), `q8_0` ou `q4_0`; requer Flash Attention.
+- **As variáveis de ambiente alteram o comportamento do servidor.** Execute `ollama serve --help` para listar as variáveis que a sua versão aceita.
+- **Esquecer a tag.** `ollama pull llama3.2` baixa a tag `latest`, que é a versão de 3B e não a maior. Use uma tag explícita como `llama3.2:3b` ou `qwen3:8b` para saber o tamanho.
+- **Esperar que `ollama` sozinho mostre a ajuda.** Desde a v0.32.0, o comando sem subcomando abre um agente interativo; `ollama help` mostra a lista de comandos.
+- **Executar `ollama serve` quando já há um servidor rodando.** O aplicativo de desktop e o serviço do Linux iniciam o servidor sozinhos; um segundo `ollama serve` pode falhar porque a porta 11434 está ocupada.
+- **Baixar uma tag que não cabe na memória.** Compare o tamanho mostrado por `ollama list` com a sua VRAM ou RAM livre e verifique a divisão CPU/GPU com `ollama ps`.
+- **Esperar que downloads funcionem offline.** O Ollama funciona offline depois que o modelo é baixado, mas `ollama pull` precisa de rede, e modelos na nuvem exigem internet e login.
+- **Não perceber o contexto padrão de 4k.** Abaixo de 24 GiB de VRAM são 4096 tokens, que prompts longos e ferramentas de agentes podem ultrapassar; aumente com `OLLAMA_CONTEXT_LENGTH` ou `num_ctx`.
+- Onde o Ollama armazena os modelos?
+- macOS: `~/.ollama/models`. Linux (instalação como serviço): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, dentro da pasta `%USERPROFILE%\\.ollama`. Defina `OLLAMA_MODELS` para usar outro diretório (fonte: FAQ do Ollama).
+- O que o comando ollama pull faz?
+- `ollama pull <model>:<tag>` baixa um modelo da biblioteca do Ollama para a sua máquina para que o `ollama run` possa usá-lo. Sem tag, usa `latest`. Executá-lo de novo atualiza o modelo, e a mesma ação existe via HTTP como `POST /api/pull`.
+- Como atualizo um modelo baixado?
+- Execute `ollama pull <model>:<tag>` novamente para cada modelo que quiser atualizar ([It\'s FOSS](https://itsfoss.com/ollama-commands/) descreve essa abordagem).
+- Como vejo o uso de memória dos modelos ativos?
+- Use `ollama ps`: ele lista os modelos carregados com tamanho, divisão CPU/GPU e comprimento de contexto. Por padrão, os modelos são descarregados após 5 minutos de inatividade (`OLLAMA_KEEP_ALIVE`).
+- Posso executar vários modelos ao mesmo tempo?
+- Sim, desde que caibam na memória. `OLLAMA_MAX_LOADED_MODELS` limita a quantidade (padrão 3 por GPU, ou 3 em inferência por CPU), e cada modelo carregado usa a sua própria memória.
+- Como altero o comprimento de contexto?
+- O padrão depende da VRAM (4k abaixo de 24 GiB, 32k a partir de 24 GiB, 256k a partir de 48 GiB). Inicie o servidor com `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, defina `PARAMETER num_ctx` em um Modelfile ou use `/set parameter num_ctx 8192` dentro do `ollama run`.
+- Qual a diferença entre GGUF e outros formatos de modelo?
+- GGUF é um formato de arquivo único para modelos quantizados. Além dos modelos da biblioteca, uma linha `FROM` de um Modelfile pode criar um modelo a partir de um arquivo GGUF ou de um diretório Safetensors ([referência do Modelfile](https://docs.ollama.com/modelfile)).
+- Posso mover modelos entre computadores?
+- Copiar o diretório de modelos para o mesmo local em outro computador é uma abordagem comum; confira o resultado com `ollama list` e baixe o modelo de novo se ele não aparecer.
+- Como uso os modelos do Ollama no meu próprio aplicativo?
+- `ollama serve` expõe uma API compatível com a OpenAI em `localhost:11434/v1`. Aponte qualquer SDK da OpenAI para essa URL; veja o [guia da API compatível com a OpenAI](/pt/local-llms/local-llm-openai-compatible-api).
+- [API compatível com a OpenAI para LLMs locais](/pt/local-llms/local-llm-openai-compatible-api) -- Usar a API do Ollama a partir de código.
+- [Melhores interfaces para LLMs locais](/pt/local-llms/best-local-llm-frontends) -- Interfaces de chat para o Ollama.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- Comandos, incluindo `ollama launch`, `ollama ps`, `ollama stop` e `ollama serve`.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Caminhos de armazenamento de modelos, keep-alive, janela de contexto padrão, concorrência e variáveis de cache.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- Comprimento de contexto padrão conforme a VRAM.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM, PARAMETER, SYSTEM e `ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- O endpoint `POST /api/pull`.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- `ollama` sem subcomando abre um agente interativo (lançado em 11 de julho de 2026). Última versão verificada: v0.40.22 (5 de dezembro de 2026).
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- Nomes de tags e tamanhos de download de llama3.2, qwen3 e gemma4.
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- Descreve como atualizar um modelo executando `ollama pull` de novo.
+- Comandos do Ollama 2026: pull, run, list, rm, ps, stop, serve, launch e create, com tags de modelos atuais e exemplos de Modelfile e variáveis de ambiente.
+- `ollama pull <model>` -- Baixar um modelo (por exemplo `ollama pull llama3.2:3b`, 2.0 GB segundo a biblioteca do Ollama).
+- `ollama run <model>` -- Iniciar um chat com um modelo.
+- `ollama list` (alias `ollama ls`) -- Mostrar todos os modelos baixados e seus tamanhos.
+- `ollama rm <model>` -- Apagar um modelo baixado.
+- `ollama ps` -- Mostrar os modelos carregados, o uso de memória, a divisão CPU/GPU e o comprimento de contexto.
+- `ollama stop <model>` -- Descarregar um modelo da memória sem esperar o tempo de keep-alive.
+- `ollama serve` -- Iniciar o servidor do Ollama (o aplicativo de desktop o inicia sozinho no macOS e no Windows).
+- `ollama create <name> -f Modelfile` -- Criar um modelo personalizado a partir de um Modelfile.
+- `ollama launch` -- Configurar e iniciar ferramentas compatíveis (Claude Code, Codex, OpenCode, VS Code, Droid) com modelos do Ollama.
+- Ollama ist ein Kommandozeilen-Werkzeug, und eine Handvoll Befehle deckt den Alltag ab: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` und `ollama serve`. Diese Anleitung behandelt außerdem `ollama launch`, Modelfiles, Quantisierungs-Tags, Embeddings und die Umgeb
+- Ollama-Befehle 2026: pull, run, list, rm, ps, stop, serve, launch und create mit Modell-Tags sowie Beispielen zu Modelfile und Umgebungsvariablen.
+- **Ollama ist ein Kommandozeilen-Werkzeug, und eine Handvoll Befehle deckt die meisten Fälle ab: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` und `ollama serve`. Modelle werden als `name:tag` angesprochen; der Tag legt Größe und Quantisierung fest (zum Beispiel 
+- Die wichtigsten Ollama-Befehle sind `ollama pull` (Modell herunterladen), `ollama run` (mit ihm chatten), `ollama list` (Installiertes anzeigen), `ollama rm` (löschen), `ollama ps` (Geladenes anzeigen) und `ollama serve` (API starten); `ollama launch` verbindet unterstützte Coding-Werkzeuge mit Olla
+- `ollama pull <model>` -- Modell herunterladen (zum Beispiel `ollama pull llama3.2:3b`, laut Ollama-Bibliothek 2,0 GB).
+- `ollama run <model>` -- Chat mit einem Modell starten.
+- `ollama list` (Alias `ollama ls`) -- Alle heruntergeladenen Modelle und ihre Größen anzeigen.
+- `ollama ps` -- Geladene Modelle, Speichernutzung, CPU/GPU-Verteilung und Kontextlänge anzeigen.
+- `ollama stop <model>` -- Ein Modell sofort aus dem Speicher entladen, ohne die Keep-alive-Zeit abzuwarten.
+- `ollama serve` -- Den Ollama-Server starten (die Desktop-App startet ihn unter macOS und Windows selbst).
+- `ollama create <name> -f Modelfile` -- Ein eigenes Modell aus einem Modelfile bauen.
+- `ollama launch` -- Unterstützte Werkzeuge (Claude Code, Codex, OpenCode, VS Code, Droid) mit Ollama-Modellen konfigurieren und starten.
+- **`ollama list`** (Alias `ollama ls`) -- Heruntergeladene Modelle, Speicherplatz und Änderungsdatum anzeigen.
+- **`ollama pull <model>`** -- Modell nach Name und Tag herunterladen (zum Beispiel `ollama pull qwen3:8b`).
+- **`ollama ps`** -- Geladene Modelle, Speichernutzung, CPU/GPU-Verteilung und Kontextlänge anzeigen (hilfreich bei Speicherproblemen).
+- **`ollama stop <model>`** -- Modell sofort aus dem Speicher entladen (Standard-Keep-alive: 5 Minuten).
+- **`ollama serve`** -- REST-API-Server starten (die Desktop-App und der Linux-Dienst erledigen das normalerweise).
+- **`ollama launch`** -- Ein unterstütztes externes Werkzeug mit Ollama-Modellen konfigurieren und starten (Claude Code, Codex, OpenCode, VS Code, Droid).
+- **`ollama signin` / `ollama signout`** -- Bei ollama.com an- oder abmelden; Cloud-Modelle setzen die Anmeldung voraus.
+- **`ollama show --modelfile <model>`** -- Das Modelfile eines installierten Modells ausgeben.
+- Ollama-Befehlszyklus: pull lädt ein Modell herunter (llama3.2:3b hat rund 2,0 GB), run startet einen interaktiven Chat, list zeigt Installiertes, und rm gibt Speicherplatz frei.
+- **Die Modellverwaltung in Ollama läuft über Befehle, und `name:tag` wählt die genaue Variante.** `ollama pull llama3.2` ohne Tag lädt den Tag `latest`, bei llama3.2 die 3B-Variante (laut Ollama-Bibliothek 2,0 GB).
+- Um ein vorhandenes Modell zu aktualisieren, führen Sie `ollama pull <model>` erneut aus (so beschreibt es [It\'s FOSS](https://itsfoss.com/ollama-commands/)). Dieselbe Aktion gibt es per HTTP als `POST /api/pull` ([Ollama-API-Dokumentation](https://docs.ollama.com/api/pull)).
+- # Installierte Modelle auflisten\nollama list\n\n# Modelle herunterladen (name:tag wählt Größe und Quantisierung)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4-Bit, 6.6 GB\nollama pull gemma4:e4b-it-q8_0    
+- **Nutzen Sie `ollama run` im Terminal und den Server für Anwendungen.** Der Server lauscht standardmäßig auf 127.0.0.1:11434; die Adresse ändern Sie mit `OLLAMA_HOST` ([Ollama-FAQ](https://docs.ollama.com/faq)).
+- # 1. Interaktiver Chat (mit /bye beenden)\nollama run llama3.2:3b\n\n# 2. Einmalige Anfrage\nollama run llama3.2:3b "Erkläre GGUF in einem Satz"\n\n# 3. Server starten (die Desktop-App macht das unter macOS und Windows)\nollama serve\n# Native API: http://localhost:11434/api/...  OpenAI-kompatible A
+- **Ein Modelfile ist eine Konfigurationsdatei (wie ein Dockerfile), die ein eigenes Modell definiert: ein Basismodell plus System-Prompt und Parameter.**
+- Auf Rechnern mit weniger als 24 GiB VRAM nutzt Ollama standardmäßig ein Kontextfenster von 4096 Token; setzen Sie `PARAMETER num_ctx` im Modelfile oder `OLLAMA_CONTEXT_LENGTH` für den Server ([Dokumentation zur Kontextlänge](https://docs.ollama.com/context-length)). Ein größerer Kontext braucht mehr
+- # Erstellen Sie eine Datei mit dem Namen Modelfile\nFROM llama3.2:3b\n\n# Fügen Sie einen System-Prompt hinzu\nSYSTEM """\nSie sind ein hilfreicher Experte im Bereich maschinelles Lernen.\nErklären Sie komplexe Konzepte immer in einfachen Worten.\n"""\n\n# Parameter anpassen\nPARAMETER temperature 0
+- **Quantisierung speichert Modellgewichte mit weniger Bits und verkleinert so Download und Speicherbedarf.** Die Tabelle zeigt die Gemma-4-E4B-Tags laut [Ollama-Bibliothek](https://ollama.com/library/gemma4/tags), um zu verdeutlichen, wie stark der Tag die Größe ändert.
+- Tags mit weniger Bits sind kleiner und können etwas Ausgabequalität verlieren; wie viel, hängt von Modell und Aufgabe ab, und PromptQuorum hat das hier nicht gemessen.
+- quantisierungsbewusst (QAT)
+- **Embeddings sind numerische Darstellungen von Text, die für Retrieval (RAG) und semantische Suche genutzt werden.**
+- # Embedding-Modell herunterladen\nollama pull nomic-embed-text\n\n# Embeddings über den OpenAI-kompatiblen Endpunkt erzeugen\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# Oder
+- **Umgebungsvariablen ändern das Verhalten des Servers.** Mit `ollama serve --help` listen Sie die Variablen auf, die Ihre Version unterstützt.
+- `OLLAMA_HOST` -- Bindeadresse (Standard `127.0.0.1:11434`). Mit `0.0.0.0:11434` ist die API von anderen Geräten im Netzwerk erreichbar.
+- `OLLAMA_MODELS` -- Speicherort der Modelle (Standardpfade siehe FAQ zum Speicherort).
+- `OLLAMA_KEEP_ALIVE` -- Wie lange ein Modell nach der letzten Anfrage geladen bleibt (Standard 5 Minuten).
+- `OLLAMA_CONTEXT_LENGTH` -- Standard-Kontextfenster in Token (Standard abhängig vom VRAM: 4k unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB).
+- `OLLAMA_NUM_PARALLEL` -- Parallele Anfragen pro Modell (auf den meisten Backends 1, solange nichts gesetzt ist; mehr Parallelität braucht mehr Speicher).
+- `OLLAMA_MAX_LOADED_MODELS` -- Höchstzahl gleichzeitig geladener Modelle (Standard 3 pro GPU bzw. 3 bei CPU-Inferenz, sofern sie in den Speicher passen).
+- `OLLAMA_FLASH_ATTENTION` -- `1` erzwingt Flash Attention, `0` schaltet es ab (normalerweise entscheidet Ollama selbst).
+- `OLLAMA_KV_CACHE_TYPE` -- Quantisierung des K/V-Caches: `f16` (Standard), `q8_0` oder `q4_0`; setzt Flash Attention voraus.
+- **Den Tag weglassen.** `ollama pull llama3.2` lädt den Tag `latest`, also die 3B-Variante und nicht die größte. Nutzen Sie einen expliziten Tag wie `llama3.2:3b` oder `qwen3:8b`, damit Sie die Größe kennen.
+- **Erwarten, dass `ollama` allein die Hilfe zeigt.** Seit v0.32.0 öffnet der Aufruf ohne Unterbefehl einen interaktiven Agenten; die Befehlsliste zeigt `ollama help`.
+- **`ollama serve` starten, obwohl schon ein Server läuft.** Die Desktop-App und der Linux-Dienst starten den Server selbst; ein zweites `ollama serve` kann scheitern, weil Port 11434 belegt ist.
+- **Einen Tag laden, der nicht in den Speicher passt.** Vergleichen Sie die Größe aus `ollama list` mit Ihrem freien VRAM oder RAM und prüfen Sie die CPU/GPU-Verteilung mit `ollama ps`.
+- **Erwarten, dass Pulls offline funktionieren.** Ollama läuft offline, sobald ein Modell heruntergeladen ist, aber `ollama pull` braucht eine Netzwerkverbindung; Cloud-Modelle brauchen Internet und Anmeldung.
+- **Den 4k-Standardkontext übersehen.** Unter 24 GiB VRAM sind es standardmäßig 4096 Token, was lange Prompts und Agenten-Werkzeuge überschreiten können; erhöhen Sie ihn mit `OLLAMA_CONTEXT_LENGTH` oder `num_ctx`.
+- Wo speichert Ollama die Modelle?
+- macOS: `~/.ollama/models`. Linux (Dienst-Installation): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, also im Ordner `%USERPROFILE%\\.ollama`. Mit `OLLAMA_MODELS` legen Sie ein anderes Verzeichnis fest (Quelle: Ollama-FAQ).
+- Was macht der Befehl ollama pull?
+- `ollama pull <model>:<tag>` lädt ein Modell aus der Ollama-Bibliothek auf Ihren Rechner, damit `ollama run` es nutzen kann. Ohne Tag gilt `latest`. Erneut ausgeführt aktualisiert er das Modell; per HTTP gibt es dieselbe Aktion als `POST /api/pull`.
+- Führen Sie `ollama pull <model>:<tag>` für jedes Modell, das Sie auffrischen möchten, erneut aus ([It\'s FOSS](https://itsfoss.com/ollama-commands/) beschreibt dieses Vorgehen).
+- Wie sehe ich die aktive Speichernutzung der Modelle?
+- Mit `ollama ps`: Der Befehl listet geladene Modelle mit Größe, CPU/GPU-Verteilung und Kontextlänge. Standardmäßig werden Modelle nach 5 Minuten Inaktivität entladen (`OLLAMA_KEEP_ALIVE`).
+- Ja, solange sie in den Speicher passen. `OLLAMA_MAX_LOADED_MODELS` begrenzt die Anzahl (Standard 3 pro GPU bzw. 3 bei CPU-Inferenz), und jedes geladene Modell belegt eigenen Speicher.
+- Wie ändere ich die Kontextlänge?
+- Der Standard hängt vom VRAM ab (4k unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB). Starten Sie den Server mit `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, setzen Sie `PARAMETER num_ctx` in einem Modelfile oder nutzen Sie `/set parameter num_ctx 8192` in `ollama run`.
+- Was ist der Unterschied zwischen GGUF und anderen Modellformaten?
+- GGUF ist ein Einzeldatei-Format für quantisierte Modelle. Neben Bibliotheksmodellen kann eine `FROM`-Zeile im Modelfile ein Modell aus einer GGUF-Datei oder einem Safetensors-Verzeichnis bauen ([Modelfile-Referenz](https://docs.ollama.com/modelfile)).
+- Kann ich Modelle zwischen Computern verschieben?
+- Das Modellverzeichnis an denselben Ort auf einem anderen Rechner zu kopieren, ist ein gängiger Weg; prüfen Sie das Ergebnis mit `ollama list` und laden Sie das Modell neu, falls es nicht erscheint.
+- Wie nutze ich Ollama-Modelle in meiner eigenen Anwendung?
+- `ollama serve` stellt eine OpenAI-kompatible API unter `localhost:11434/v1` bereit. Richten Sie ein beliebiges OpenAI-SDK auf diese URL; siehe die [Anleitung zur OpenAI-kompatiblen API](/de/local-llms/local-llm-openai-compatible-api).
+- Muss ich bei der Nutzung von Ollama die DSGVO beachten?
+- Ja, sobald Sie personenbezogene Daten verarbeiten. Bei lokaler Inferenz gehen Prompts an das Modell auf Ihrem eigenen Rechner statt an einen Cloud-Anbieter; das ändert aber nichts an Ihren Pflichten als Verantwortlicher, etwa zu Rechtsgrundlage, Zugriffsschutz und Löschkonzept. Cloud-Modelle (`ollam
+- Ist Ollama für den deutschen Mittelstand geeignet?
+- Ollama ist ein quelloffenes Werkzeug (MIT-Lizenz laut GitHub-Repository), das lokal betrieben werden kann. Ob es zu Ihrem Unternehmen passt, hängt von Hardware, IT-Sicherheitsvorgaben (zum Beispiel BSI-Grundschutz) und Betrieb ab: Der Server hat standardmäßig keine eigene Anmeldung, daher gehören Fi
+- [OpenAI-kompatible API für lokale LLMs](/de/local-llms/local-llm-openai-compatible-api) -- Die Ollama-API aus Code nutzen.
+- [Beste Frontends für lokale LLMs](/de/local-llms/best-local-llm-frontends) -- Chat-Oberflächen für Ollama.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- Befehle einschließlich `ollama launch`, `ollama ps`, `ollama stop` und `ollama serve`.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Speicherpfade der Modelle, Keep-alive, Standard-Kontextfenster, Parallelität und Cache-Variablen.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- Standard-Kontextlänge je nach VRAM.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM, PARAMETER, SYSTEM und `ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- Der Endpunkt `POST /api/pull`.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- Der Aufruf von `ollama` ohne Unterbefehl öffnet einen interaktiven Agenten (veröffentlicht am 11. Juli 2026). Zuletzt geprüfte Version: v0.40.22 (5. Dezem
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- Tag-Namen und Download-Größen für llama3.2, qwen3 und gemma4.
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- Beschreibt das Aktualisieren eines Modells durch erneutes `ollama pull`.
+- Ollama-Befehle 2026: pull, run, list, rm, ps, stop, serve, launch und create mit Modell-Tags sowie Beispielen zu Modelfile und Umgebungsvariablen.
+- Wo speichert Ollama die Modelle?
+- macOS: `~/.ollama/models`. Linux (Dienst-Installation): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, also im Ordner `%USERPROFILE%\\.ollama`. Mit `OLLAMA_MODELS` legen Sie ein anderes Verzeichnis fest (Quelle: Ollama-FAQ).
+- Was macht der Befehl ollama pull?
+- `ollama pull <model>:<tag>` lädt ein Modell aus der Ollama-Bibliothek auf Ihren Rechner, damit `ollama run` es nutzen kann. Ohne Tag gilt `latest`. Erneut ausgeführt aktualisiert er das Modell; per HTTP gibt es dieselbe Aktion als `POST /api/pull`.
+- Führen Sie `ollama pull <model>:<tag>` für jedes Modell, das Sie auffrischen möchten, erneut aus ([It\'s FOSS](https://itsfoss.com/ollama-commands/) beschreibt dieses Vorgehen).
+- Wie sehe ich die aktive Speichernutzung der Modelle?
+- Mit `ollama ps`: Der Befehl listet geladene Modelle mit Größe, CPU/GPU-Verteilung und Kontextlänge. Standardmäßig werden Modelle nach 5 Minuten Inaktivität entladen (`OLLAMA_KEEP_ALIVE`).
+- Ja, solange sie in den Speicher passen. `OLLAMA_MAX_LOADED_MODELS` begrenzt die Anzahl (Standard 3 pro GPU bzw. 3 bei CPU-Inferenz), und jedes geladene Modell belegt eigenen Speicher.
+- Wie ändere ich die Kontextlänge?
+- Der Standard hängt vom VRAM ab (4k unter 24 GiB, 32k ab 24 GiB, 256k ab 48 GiB). Starten Sie den Server mit `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, setzen Sie `PARAMETER num_ctx` in einem Modelfile oder nutzen Sie `/set parameter num_ctx 8192` in `ollama run`.
+- Was ist der Unterschied zwischen GGUF und anderen Modellformaten?
+- GGUF ist ein Einzeldatei-Format für quantisierte Modelle. Neben Bibliotheksmodellen kann eine `FROM`-Zeile im Modelfile ein Modell aus einer GGUF-Datei oder einem Safetensors-Verzeichnis bauen ([Modelfile-Referenz](https://docs.ollama.com/modelfile)).
+- Kann ich Modelle zwischen Computern verschieben?
+- Das Modellverzeichnis an denselben Ort auf einem anderen Rechner zu kopieren, ist ein gängiger Weg; prüfen Sie das Ergebnis mit `ollama list` und laden Sie das Modell neu, falls es nicht erscheint.
+- Wie nutze ich Ollama-Modelle in meiner eigenen Anwendung?
+- `ollama serve` stellt eine OpenAI-kompatible API unter `localhost:11434/v1` bereit. Richten Sie ein beliebiges OpenAI-SDK auf diese URL; siehe die [Anleitung zur OpenAI-kompatiblen API](/de/local-llms/local-llm-openai-compatible-api).
+- Muss ich bei der Nutzung von Ollama die DSGVO beachten?
+- Ja, sobald Sie personenbezogene Daten verarbeiten. Bei lokaler Inferenz gehen Prompts an das Modell auf Ihrem eigenen Rechner statt an einen Cloud-Anbieter; das ändert aber nichts an Ihren Pflichten als Verantwortlicher, etwa zu Rechtsgrundlage, Zugriffsschutz und Löschkonzept. Cloud-Modelle (`ollam
+- Ist Ollama für den deutschen Mittelstand geeignet?
+- Ollama ist ein quelloffenes Werkzeug (MIT-Lizenz laut GitHub-Repository), das lokal betrieben werden kann. Ob es zu Ihrem Unternehmen passt, hängt von Hardware, IT-Sicherheitsvorgaben (zum Beispiel BSI-Grundschutz) und Betrieb ab: Der Server hat standardmäßig keine eigene Anmeldung, daher gehören Fi
+- `ollama pull <model>` -- Modell herunterladen (zum Beispiel `ollama pull llama3.2:3b`, laut Ollama-Bibliothek 2,0 GB).
+- `ollama run <model>` -- Chat mit einem Modell starten.
+- `ollama list` (Alias `ollama ls`) -- Alle heruntergeladenen Modelle und ihre Größen anzeigen.
+- `ollama ps` -- Geladene Modelle, Speichernutzung, CPU/GPU-Verteilung und Kontextlänge anzeigen.
+- `ollama stop <model>` -- Ein Modell sofort aus dem Speicher entladen, ohne die Keep-alive-Zeit abzuwarten.
+- `ollama serve` -- Den Ollama-Server starten (die Desktop-App startet ihn unter macOS und Windows selbst).
+- `ollama create <name> -f Modelfile` -- Ein eigenes Modell aus einem Modelfile bauen.
+- `ollama launch` -- Unterstützte Werkzeuge (Claude Code, Codex, OpenCode, VS Code, Droid) mit Ollama-Modellen konfigurieren und starten.
+- Ollama est un outil en ligne de commande, et une poignée de commandes couvre l\'usage quotidien : `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` et `ollama serve`. Ce guide aborde aussi `ollama launch`, les Modelfiles, les tags de quantification, les embeddings e
+- Commandes Ollama 2026 : pull, run, list, rm, ps, stop, serve, launch, create, avec tags de modèles, exemples de Modelfile et variables d\'environnement.
+- **Ollama est un outil en ligne de commande, et une poignée de commandes couvre l\'essentiel : `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` et `ollama serve`. Les modèles s\'indiquent sous la forme `nom:tag` ; le tag définit la taille et la quantification (par e
+- Les commandes Ollama essentielles sont `ollama pull` (télécharger un modèle), `ollama run` (discuter avec lui), `ollama list` (voir ce qui est installé), `ollama rm` (le supprimer), `ollama ps` (voir ce qui est chargé) et `ollama serve` (démarrer l\'API) ; `ollama launch` relie des outils de code co
+- `ollama pull <model>` -- Télécharger un modèle (par exemple `ollama pull llama3.2:3b`, 2.0 GB d\'après la bibliothèque Ollama).
+- `ollama list` (alias `ollama ls`) -- Afficher tous les modèles téléchargés et leur taille.
+- `ollama ps` -- Afficher les modèles chargés, leur mémoire, la répartition CPU/GPU et la longueur de contexte.
+- `ollama stop <model>` -- Décharger un modèle de la mémoire sans attendre le délai de keep-alive.
+- `ollama serve` -- Démarrer le serveur Ollama (l\'application de bureau le lance elle-même sous macOS et Windows).
+- `ollama launch` -- Configurer et démarrer des outils compatibles (Claude Code, Codex, OpenCode, VS Code, Droid) avec des modèles Ollama.
+- **`ollama list`** (alias `ollama ls`) -- Afficher les modèles téléchargés, l\'espace disque et la date de modification.
+- **`ollama pull <model>`** -- Télécharger un modèle par nom et tag (par exemple `ollama pull qwen3:8b`).
+- **`ollama run <model>`** -- Démarrer une session de chat avec un modèle.
+- **`ollama rm <model>`** -- Supprimer un modèle et libérer de l\'espace disque.
+- **`ollama ps`** -- Afficher les modèles chargés, la mémoire utilisée, la répartition CPU/GPU et la longueur de contexte (utile pour diagnostiquer les problèmes de mémoire).
+- **`ollama stop <model>`** -- Décharger immédiatement un modèle de la mémoire (keep-alive par défaut : 5 minutes).
+- **`ollama serve`** -- Démarrer le serveur d\'API REST (l\'application de bureau et le service Linux s\'en chargent normalement).
+- **`ollama launch`** -- Configurer et démarrer un outil externe compatible avec des modèles Ollama (Claude Code, Codex, OpenCode, VS Code, Droid).
+- **`ollama signin` / `ollama signout`** -- Se connecter à ollama.com ou s\'en déconnecter ; les modèles cloud l\'exigent.
+- **`ollama show --modelfile <model>`** -- Afficher le Modelfile d\'un modèle installé.
+- Cycle de vie des commandes Ollama : pull télécharge un modèle (llama3.2:3b pèse environ 2.0 GB), run lance un chat interactif, list montre ce qui est installé et rm libère l\'espace disque.
+- **La gestion des modèles Ollama passe par des commandes, et `nom:tag` désigne la version exacte.** `ollama pull llama3.2` sans tag télécharge le tag `latest`, qui correspond pour llama3.2 à la version 3B (2.0 GB d\'après la bibliothèque Ollama).
+- Pour mettre à jour un modèle déjà présent, relancez `ollama pull <model>` ([It\'s FOSS](https://itsfoss.com/ollama-commands/) décrit cette méthode). La même action existe en HTTP sous la forme `POST /api/pull` ([documentation de l\'API Ollama](https://docs.ollama.com/api/pull)).
+- # Lister les modèles installés\nollama list\n\n# Télécharger des modèles (nom:tag choisit la taille et la quantification)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4 bits, 6.6 GB\nollama pull gemma4:e4b-it
+- **Utilisez `ollama run` dans le terminal et le serveur pour vos applications.** Le serveur écoute par défaut sur 127.0.0.1:11434 ; modifiez l\'adresse avec `OLLAMA_HOST` ([FAQ Ollama](https://docs.ollama.com/faq)).
+- # 1. Chat interactif (/bye pour quitter)\nollama run llama3.2:3b\n\n# 2. Requête unique\nollama run llama3.2:3b "Explique GGUF en une phrase"\n\n# 3. Démarrer le serveur (l\'application de bureau le fait sous macOS et Windows)\nollama serve\n# API native : http://localhost:11434/api/...  API compati
+- **Un Modelfile est un fichier de configuration (comme un Dockerfile) qui définit un modèle personnalisé : un modèle de base, un prompt système et des paramètres.**
+- Sur les machines de moins de 24 GiB de VRAM, Ollama utilise par défaut une fenêtre de contexte de 4096 tokens ; définissez `PARAMETER num_ctx` dans le Modelfile ou `OLLAMA_CONTEXT_LENGTH` pour le serveur ([documentation sur la longueur de contexte](https://docs.ollama.com/context-length)). Un contex
+- # Créer un fichier nommé Modelfile\nFROM llama3.2:3b\n\n# Ajouter une invite système\nSYSTEM """\nVous êtes un expert utile en apprentissage automatique.\nExpliquez toujours les concepts complexes en termes simples.\n"""\n\n# Ajuster les paramètres\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPA
+- **La quantification stocke les poids du modèle avec moins de bits pour réduire le téléchargement et l\'empreinte mémoire.** Le tableau reprend les tags Gemma 4 E4B de la [bibliothèque Ollama](https://ollama.com/library/gemma4/tags) pour illustrer l\'effet du tag sur la taille.
+- Les tags à moins de bits sont plus petits et peuvent perdre un peu de qualité de sortie ; l\'ampleur dépend du modèle et de la tâche, et PromptQuorum ne l\'a pas mesurée ici.
+- sensible à la quantification (QAT)
+- **Les embeddings sont des représentations numériques de texte, utilisées pour la recherche (RAG) et la recherche sémantique.**
+- # Télécharger un modèle d\'embedding\nollama pull nomic-embed-text\n\n# Générer des embeddings via le point de terminaison compatible OpenAI\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jum
+- **Les variables d\'environnement modifient le comportement du serveur.** Lancez `ollama serve --help` pour lister celles que votre version prend en charge.
+- `OLLAMA_HOST` -- Adresse d\'écoute (par défaut `127.0.0.1:11434`). `0.0.0.0:11434` rend l\'API accessible depuis d\'autres appareils du réseau.
+- `OLLAMA_MODELS` -- Emplacement de stockage des modèles (chemins par défaut dans la FAQ sur le stockage).
+- `OLLAMA_KEEP_ALIVE` -- Durée pendant laquelle un modèle reste chargé après la dernière requête (par défaut 5 minutes).
+- `OLLAMA_CONTEXT_LENGTH` -- Fenêtre de contexte par défaut en tokens (dépend de la VRAM : 4k sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB).
+- `OLLAMA_NUM_PARALLEL` -- Requêtes parallèles par modèle (1 sur la plupart des backends si non défini ; plus de parallélisme demande plus de mémoire).
+- `OLLAMA_MAX_LOADED_MODELS` -- Nombre maximal de modèles chargés en même temps (par défaut 3 par GPU, ou 3 en inférence CPU, s\'ils tiennent en mémoire).
+- `OLLAMA_FLASH_ATTENTION` -- `1` force Flash Attention, `0` la désactive (Ollama décide normalement lui-même).
+- `OLLAMA_KV_CACHE_TYPE` -- Quantification du cache K/V : `f16` (par défaut), `q8_0` ou `q4_0` ; nécessite Flash Attention.
+- **Oublier le tag.** `ollama pull llama3.2` télécharge le tag `latest`, soit la version 3B et non la plus grande. Utilisez un tag explicite comme `llama3.2:3b` ou `qwen3:8b` pour connaître la taille.
+- **Croire que `ollama` seul affiche l\'aide.** Depuis la v0.32.0, la commande seule ouvre un agent interactif ; `ollama help` affiche la liste des commandes.
+- **Lancer `ollama serve` alors qu\'un serveur tourne déjà.** L\'application de bureau et le service Linux démarrent le serveur eux-mêmes ; un second `ollama serve` peut échouer car le port 11434 est occupé.
+- **Télécharger un tag trop grand pour la mémoire.** Comparez la taille affichée par `ollama list` avec votre VRAM ou RAM libre et vérifiez la répartition CPU/GPU avec `ollama ps`.
+- **Croire que les téléchargements fonctionnent hors ligne.** Ollama fonctionne hors ligne une fois le modèle téléchargé, mais `ollama pull` exige une connexion réseau, et les modèles cloud demandent Internet et une connexion à un compte.
+- **Ne pas voir le contexte par défaut de 4k.** Sous 24 GiB de VRAM, il est de 4096 tokens, ce que de longs prompts et des outils d\'agent peuvent dépasser ; augmentez-le avec `OLLAMA_CONTEXT_LENGTH` ou `num_ctx`.
+- Où Ollama stocke-t-il les modèles ?
+- macOS : `~/.ollama/models`. Linux (installation en service) : `/usr/share/ollama/.ollama/models`. Windows : `C:\\Users\\%username%\\.ollama\\models`, dans le dossier `%USERPROFILE%\\.ollama`. Définissez `OLLAMA_MODELS` pour utiliser un autre répertoire (source : FAQ Ollama).
+- Que fait la commande ollama pull ?
+- `ollama pull <model>:<tag>` télécharge un modèle de la bibliothèque Ollama sur votre machine pour que `ollama run` puisse l\'utiliser. Sans tag, c\'est `latest`. La relancer met le modèle à jour, et la même action existe en HTTP sous la forme `POST /api/pull`.
+- Relancez `ollama pull <model>:<tag>` pour chaque modèle à actualiser ([It\'s FOSS](https://itsfoss.com/ollama-commands/) décrit cette approche).
+- Comment voir la mémoire utilisée par les modèles actifs ?
+- Utilisez `ollama ps` : la commande liste les modèles chargés avec leur taille, la répartition CPU/GPU et la longueur de contexte. Par défaut, les modèles sont déchargés après 5 minutes d\'inactivité (`OLLAMA_KEEP_ALIVE`).
+- Oui, tant qu\'ils tiennent en mémoire. `OLLAMA_MAX_LOADED_MODELS` limite leur nombre (par défaut 3 par GPU, ou 3 en inférence CPU), et chaque modèle chargé occupe sa propre mémoire.
+- Comment modifier la longueur de contexte ?
+- La valeur par défaut dépend de la VRAM (4k sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB). Démarrez le serveur avec `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, définissez `PARAMETER num_ctx` dans un Modelfile ou utilisez `/set parameter num_ctx 8192` dans `ollama run`.
+- Quelle est la différence entre GGUF et les autres formats de modèle ?
+- GGUF est un format à fichier unique pour les modèles quantifiés. Outre les modèles de la bibliothèque, une ligne `FROM` de Modelfile peut créer un modèle à partir d\'un fichier GGUF ou d\'un répertoire Safetensors ([référence du Modelfile](https://docs.ollama.com/modelfile)).
+- Puis-je déplacer des modèles d\'un ordinateur à l\'autre ?
+- Copier le répertoire des modèles au même emplacement sur un autre ordinateur est une approche courante ; vérifiez le résultat avec `ollama list` et retéléchargez le modèle s\'il n\'apparaît pas.
+- Comment utiliser les modèles Ollama dans ma propre application ?
+- `ollama serve` expose une API compatible OpenAI sur `localhost:11434/v1`. Pointez n\'importe quel SDK OpenAI vers cette URL ; voir le [guide de l\'API compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api).
+- [API compatible OpenAI pour LLM locaux](/fr/local-llms/local-llm-openai-compatible-api) -- Utiliser l\'API Ollama depuis du code.
+- [Meilleures interfaces pour LLM locaux](/fr/local-llms/best-local-llm-frontends) -- Interfaces de chat pour Ollama.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- Commandes dont `ollama launch`, `ollama ps`, `ollama stop` et `ollama serve`.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Chemins de stockage des modèles, keep-alive, fenêtre de contexte par défaut, concurrence et variables de cache.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- Longueur de contexte par défaut selon la VRAM.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM, PARAMETER, SYSTEM et `ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- Le point de terminaison `POST /api/pull`.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- La commande `ollama` seule ouvre un agent interactif (publiée le 11 juillet 2026). Dernière version vérifiée : v0.40.22 (5 décembre 2026).
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- Noms de tags et tailles de téléchargement pour llama3.2, qwen3 et gemma4.
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- Décrit la mise à jour d\'un modèle en relançant `ollama pull`.
+- Commandes Ollama 2026 : pull, run, list, rm, ps, stop, serve, launch, create, avec tags de modèles, exemples de Modelfile et variables d\'environnement.
+- Où Ollama stocke-t-il les modèles ?
+- macOS : `~/.ollama/models`. Linux (installation en service) : `/usr/share/ollama/.ollama/models`. Windows : `C:\\Users\\%username%\\.ollama\\models`, dans le dossier `%USERPROFILE%\\.ollama`. Définissez `OLLAMA_MODELS` pour utiliser un autre répertoire (source : FAQ Ollama).
+- Que fait la commande ollama pull ?
+- `ollama pull <model>:<tag>` télécharge un modèle de la bibliothèque Ollama sur votre machine pour que `ollama run` puisse l\'utiliser. Sans tag, c\'est `latest`. La relancer met le modèle à jour, et la même action existe en HTTP sous la forme `POST /api/pull`.
+- Relancez `ollama pull <model>:<tag>` pour chaque modèle à actualiser ([It\'s FOSS](https://itsfoss.com/ollama-commands/) décrit cette approche).
+- Comment voir la mémoire utilisée par les modèles actifs ?
+- Utilisez `ollama ps` : la commande liste les modèles chargés avec leur taille, la répartition CPU/GPU et la longueur de contexte. Par défaut, les modèles sont déchargés après 5 minutes d\'inactivité (`OLLAMA_KEEP_ALIVE`).
+- Oui, tant qu\'ils tiennent en mémoire. `OLLAMA_MAX_LOADED_MODELS` limite leur nombre (par défaut 3 par GPU, ou 3 en inférence CPU), et chaque modèle chargé occupe sa propre mémoire.
+- Comment modifier la longueur de contexte ?
+- La valeur par défaut dépend de la VRAM (4k sous 24 GiB, 32k à partir de 24 GiB, 256k à partir de 48 GiB). Démarrez le serveur avec `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, définissez `PARAMETER num_ctx` dans un Modelfile ou utilisez `/set parameter num_ctx 8192` dans `ollama run`.
+- Quelle est la différence entre GGUF et les autres formats de modèle ?
+- GGUF est un format à fichier unique pour les modèles quantifiés. Outre les modèles de la bibliothèque, une ligne `FROM` de Modelfile peut créer un modèle à partir d\'un fichier GGUF ou d\'un répertoire Safetensors ([référence du Modelfile](https://docs.ollama.com/modelfile)).
+- Puis-je déplacer des modèles d\'un ordinateur à l\'autre ?
+- Copier le répertoire des modèles au même emplacement sur un autre ordinateur est une approche courante ; vérifiez le résultat avec `ollama list` et retéléchargez le modèle s\'il n\'apparaît pas.
+- Comment utiliser les modèles Ollama dans ma propre application ?
+- `ollama serve` expose une API compatible OpenAI sur `localhost:11434/v1`. Pointez n\'importe quel SDK OpenAI vers cette URL ; voir le [guide de l\'API compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api).
+- `ollama pull <model>` -- Télécharger un modèle (par exemple `ollama pull llama3.2:3b`, 2.0 GB d\'après la bibliothèque Ollama).
+- `ollama list` (alias `ollama ls`) -- Afficher tous les modèles téléchargés et leur taille.
+- `ollama ps` -- Afficher les modèles chargés, leur mémoire, la répartition CPU/GPU et la longueur de contexte.
+- `ollama stop <model>` -- Décharger un modèle de la mémoire sans attendre le délai de keep-alive.
+- `ollama serve` -- Démarrer le serveur Ollama (l\'application de bureau le lance elle-même sous macOS et Windows).
+- `ollama launch` -- Configurer et démarrer des outils compatibles (Claude Code, Codex, OpenCode, VS Code, Droid) avec des modèles Ollama.
+- Ollama はコマンドラインツールで、日常的な用途は少数のコマンドでほぼ足ります: `ollama pull`、`ollama run`、`ollama list`、`ollama rm`、`ollama ps`、`ollama stop`、`ollama serve`。本ガイドでは `ollama launch`、Modelfile、量子化タグ、Embedding、サーバーの動作を変える環境変数も扱います。Ollama v0.32.0（2026年7月11日公開）以降、サブコマンドなしで `ollama` だけを実行するとヘルプではなく対話型エージェントが起動します。通常のモデルとのチャット
+- Ollama コマンド解説 2026：pull・run・list・rm・ps・stop・serve・launch・create を、現行のモデルタグと Modelfile・環境変数の例とともに紹介します。
+- **Ollama はコマンドラインツールで、少数のコマンドで多くの用途をカバーできます: `ollama pull`、`ollama run`、`ollama list`、`ollama rm`、`ollama ps`、`ollama stop`、`ollama serve`。モデルは `名前:タグ` で指定し、タグがサイズと量子化を決めます（例: `llama3.2:3b`、Ollama ライブラリによるダウンロードサイズは 2.0 GB）。**
+- Ollama の基本コマンドは `ollama pull`（モデルのダウンロード）、`ollama run`（チャット）、`ollama list`（インストール済みの確認）、`ollama rm`（削除）、`ollama ps`（ロード中のモデルの確認）、`ollama serve`（API の起動）です。`ollama launch` は対応するコーディングツールを Ollama のモデルに接続します。
+- `ollama pull <model>` -- モデルをダウンロード（例: `ollama pull llama3.2:3b`、Ollama ライブラリ上で 2.0 GB）。
+- `ollama run <model>` -- モデルとのチャットを開始。
+- `ollama list`（別名 `ollama ls`）-- ダウンロード済みモデルとサイズを表示。
+- `ollama ps` -- ロード中のモデル、メモリ使用量、CPU/GPU の割り当て、コンテキスト長を表示。
+- `ollama stop <model>` -- keep-alive の時間を待たずにモデルをメモリから解放。
+- `ollama serve` -- Ollama サーバーを起動（macOS と Windows ではデスクトップアプリが自動で起動）。
+- `ollama launch` -- 対応ツール（Claude Code、Codex、OpenCode、VS Code、Droid）を Ollama のモデルで設定・起動。
+- **`ollama list`**（別名 `ollama ls`）-- ダウンロード済みモデル、ディスク使用量、更新日を表示。
+- **`ollama pull <model>`** -- 名前とタグを指定してモデルをダウンロード（例: `ollama pull qwen3:8b`）。
+- **`ollama run <model>`** -- モデルとのチャットセッションを開始。
+- **`ollama ps`** -- ロード中のモデル、メモリ使用量、CPU/GPU の割り当て、コンテキスト長を表示（メモリ問題の切り分けに便利）。
+- **`ollama stop <model>`** -- モデルを即座にメモリから解放（keep-alive の既定値は 5 分）。
+- **`ollama serve`** -- REST API サーバーを起動（通常はデスクトップアプリや Linux のサービスが自動で行います）。
+- **`ollama launch`** -- 対応する外部ツール（Claude Code、Codex、OpenCode、VS Code、Droid）を Ollama のモデルで設定・起動。
+- **`ollama signin` / `ollama signout`** -- ollama.com へのサインイン／サインアウト。クラウドモデルの利用に必要です。
+- **`ollama show --modelfile <model>`** -- インストール済みモデルの Modelfile を表示。
+- **`ollama help`** -- 利用可能なコマンドの一覧を表示。
+- Ollama コマンドのライフサイクル: pull はモデルをダウンロード（llama3.2:3b は約 2.0 GB）、run は対話型チャットを開始、list はインストール済みモデルを表示、rm はディスク容量を解放します。
+- **Ollama のモデル管理はコマンドで行い、`名前:タグ` で正確なビルドを指定します。** タグなしの `ollama pull llama3.2` は `latest` タグをダウンロードし、llama3.2 では 3B 版（Ollama ライブラリ上で 2.0 GB）です。
+- すでにあるモデルを更新するには `ollama pull <model>` を再実行します（[It\'s FOSS](https://itsfoss.com/ollama-commands/) の説明）。同じ操作は HTTP でも `POST /api/pull` として使えます（[Ollama API ドキュメント](https://docs.ollama.com/api/pull)）。
+- # インストール済みモデルを一覧表示\nollama list\n\n# モデルをダウンロード（名前:タグでサイズと量子化を指定）\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4-bit, 6.6 GB\nollama pull gemma4:e4b-it-q8_0        # 8-bit, 9.0 GB\n\n# インストール済みモデルの Modelfile 
+- **ターミナルでは `ollama run`、アプリケーションからはサーバーを使います。** サーバーは既定で 127.0.0.1:11434 で待ち受けます。アドレスは `OLLAMA_HOST` で変更できます（[Ollama FAQ](https://docs.ollama.com/faq)）。
+- # 1. 対話型チャット（/bye で終了）\nollama run llama3.2:3b\n\n# 2. 1 回だけのプロンプト\nollama run llama3.2:3b "GGUF を 1 文で説明して"\n\n# 3. サーバーを起動（macOS と Windows ではデスクトップアプリが行います）\nollama serve\n# ネイティブ API: http://localhost:11434/api/...  OpenAI 互換 API: http://localhost:11434/v1/...\n\n# 4. 別のターミナルで OpenAI 互換エンドポイントを呼び
+- **Modelfile は設定ファイル（Dockerfile に似たもの）で、ベースモデルにシステムプロンプトとパラメータを加えたカスタムモデルを定義します。**
+- VRAM が 24 GiB 未満のマシンでは、Ollama の既定のコンテキストウィンドウは 4096 トークンです。Modelfile の `PARAMETER num_ctx`、またはサーバー側の `OLLAMA_CONTEXT_LENGTH` で変更できます（[コンテキスト長のドキュメント](https://docs.ollama.com/context-length)）。コンテキストを大きくするとメモリが増えます。
+- # Modelfile という名前のファイルを作成\nFROM llama3.2:3b\n\n# システムプロンプトを追加\nSYSTEM """\nあなたは機械学習の専門家です。\n複雑な概念は常に簡単な言葉で説明してください。\n"""\n\n# パラメータを調整\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8192\n\n# カスタムモデルをビルド\nollama create ml-expert -f Modelfile\n\n# 使用\nollama run ml-expert
+- **量子化は、モデルの重みをより少ないビット数で保存して、ダウンロードサイズとメモリ使用量を減らす手法です。** 下の表は [Ollama ライブラリ](https://ollama.com/library/gemma4/tags)に掲載されている Gemma 4 E4B のタグで、タグによってサイズがどれだけ変わるかを示す例です。
+- ビット数の少ないタグは小さくなりますが、出力品質が多少低下することがあります。その程度はモデルとタスクによって異なり、PromptQuorum ではここで測定していません。
+- **Embedding はテキストを数値ベクトルで表したもので、検索拡張（RAG）やセマンティック検索に使われます。**
+- # Embedding モデルを取得\nollama pull nomic-embed-text\n\n# OpenAI 互換エンドポイントで Embedding を生成\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# または CLI から（出力は JSON 配列）\necho "Hello world"
+- **環境変数でサーバーの動作を変更できます。** `ollama serve --help` を実行すると、お使いのバージョンが対応する環境変数を確認できます。
+- `OLLAMA_HOST` -- 待ち受けアドレス（既定 `127.0.0.1:11434`）。`0.0.0.0:11434` にすると同じネットワーク上の他のデバイスから API に接続できます。
+- `OLLAMA_MODELS` -- モデルの保存先（既定のパスはモデルの保存場所の FAQ を参照）。
+- `OLLAMA_KEEP_ALIVE` -- 最後のリクエスト後にモデルをロードしたままにする時間（既定 5 分）。
+- `OLLAMA_CONTEXT_LENGTH` -- 既定のコンテキストウィンドウ（トークン数）。VRAM により変わります（24 GiB 未満は 4k、24 GiB 以上は 32k、48 GiB 以上は 256k）。
+- `OLLAMA_NUM_PARALLEL` -- モデルごとの並列リクエスト数（未設定の場合、多くのバックエンドでは 1。並列数を増やすとメモリも増えます）。
+- `OLLAMA_MAX_LOADED_MODELS` -- 同時にロードできるモデルの最大数（メモリに収まる場合、既定は GPU あたり 3、CPU 推論では 3）。
+- `OLLAMA_FLASH_ATTENTION` -- `1` で Flash Attention を強制的に有効、`0` で無効（通常は Ollama が自動で判断）。
+- `OLLAMA_KV_CACHE_TYPE` -- K/V キャッシュの量子化: `f16`（既定）、`q8_0`、`q4_0`。Flash Attention が必要です。
+- **タグを省略する。** `ollama pull llama3.2` は `latest` タグ、つまり最大ではなく 3B 版をダウンロードします。サイズが分かるよう `llama3.2:3b` や `qwen3:8b` のようにタグを明示してください。
+- **`ollama` だけでヘルプが表示されると思い込む。** v0.32.0 以降、サブコマンドなしの `ollama` は対話型エージェントを開きます。コマンド一覧は `ollama help` で確認します。
+- **サーバーが動いているのに `ollama serve` を実行する。** デスクトップアプリや Linux のサービスがサーバーを自動で起動するため、2 つ目の `ollama serve` はポート 11434 が使用中で失敗することがあります。
+- **メモリに収まらないタグをダウンロードする。** `ollama list` に表示されるサイズと空き VRAM／RAM を比べ、`ollama ps` で CPU/GPU の割り当てを確認してください。
+- **オフラインでもダウンロードできると思う。** モデルをダウンロードした後の Ollama はオフラインで動作しますが、`ollama pull` にはネットワーク接続が必要で、クラウドモデルにはインターネット接続とサインインが必要です。
+- **既定の 4k コンテキストに気づかない。** VRAM が 24 GiB 未満の場合、既定は 4096 トークンで、長いプロンプトやエージェント系ツールでは足りなくなることがあります。`OLLAMA_CONTEXT_LENGTH` や `num_ctx` で増やしてください。
+- macOS: `~/.ollama/models`。Linux（サービスとしてインストールした場合）: `/usr/share/ollama/.ollama/models`。Windows: `C:\\Users\\%username%\\.ollama\\models`（`%USERPROFILE%\\.ollama` フォルダ内）。別のディレクトリを使うには `OLLAMA_MODELS` を設定します（出典: Ollama FAQ）。
+- `ollama pull <model>:<tag>` は Ollama ライブラリからモデルをお使いのマシンにダウンロードし、`ollama run` で使えるようにします。タグを省略すると `latest` になります。再実行するとモデルが更新され、同じ操作は HTTP では `POST /api/pull` として利用できます。
+- 更新したいモデルごとに `ollama pull <model>:<tag>` をもう一度実行します（[It\'s FOSS](https://itsfoss.com/ollama-commands/) がこの方法を説明しています）。
+- `ollama ps` を使います。ロード中のモデルのサイズ、CPU/GPU の割り当て、コンテキスト長が一覧表示されます。既定では、5 分間使われないとモデルはアンロードされます（`OLLAMA_KEEP_ALIVE`）。
+- メモリに収まる限り可能です。`OLLAMA_MAX_LOADED_MODELS` で同時数の上限を設定でき（既定は GPU あたり 3、CPU 推論では 3）、ロードした各モデルはそれぞれメモリを使います。
+- 既定値は VRAM によって決まります（24 GiB 未満は 4k、24 GiB 以上は 32k、48 GiB 以上は 256k）。`OLLAMA_CONTEXT_LENGTH=8192 ollama serve` でサーバーを起動するか、Modelfile に `PARAMETER num_ctx` を指定するか、`ollama run` 内で `/set parameter num_ctx 8192` を使います。
+- GGUF は量子化モデル向けの単一ファイル形式です。ライブラリのモデルのほか、Modelfile の `FROM` 行で GGUF ファイルや Safetensors ディレクトリからモデルを作成することもできます（[Modelfile リファレンス](https://docs.ollama.com/modelfile)）。
+- モデルのディレクトリを別のコンピューターの同じ場所にコピーする方法が一般的です。`ollama list` で結果を確認し、表示されない場合はモデルを再度ダウンロードしてください。
+- 自分のアプリケーションから Ollama のモデルを使うには？
+- `ollama serve` は `localhost:11434/v1` で OpenAI 互換 API を提供します。任意の OpenAI SDK をこの URL に向けてください。詳しくは [OpenAI 互換 API ガイド](/ja/local-llms/local-llm-openai-compatible-api)を参照してください。
+- [ローカル LLM の OpenAI 互換 API](/ja/local-llms/local-llm-openai-compatible-api) -- コードから Ollama の API を使う。
+- [ローカル LLM のフロントエンド比較](/ja/local-llms/best-local-llm-frontends) -- Ollama 向けのチャット UI。
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- `ollama launch`、`ollama ps`、`ollama stop`、`ollama serve` などのコマンド。
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- モデルの保存パス、keep-alive、既定のコンテキストウィンドウ、同時実行数、キャッシュ関連の環境変数。
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- VRAM ごとの既定のコンテキスト長。
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM、PARAMETER、SYSTEM、`ollama show --modelfile`。
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- `POST /api/pull` エンドポイント。
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- サブコマンドなしの `ollama` が対話型エージェントを開く（2026年7月11日公開）。確認した最新リリース: v0.40.22（2026年12月5日）。
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- llama3.2、qwen3、gemma4 のタグ名とダウンロードサイズ。
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- `ollama pull` を再実行してモデルを更新する方法の説明。
+- Ollama コマンド解説 2026：pull・run・list・rm・ps・stop・serve・launch・create を、現行のモデルタグと Modelfile・環境変数の例とともに紹介します。
+- macOS: `~/.ollama/models`。Linux（サービスとしてインストールした場合）: `/usr/share/ollama/.ollama/models`。Windows: `C:\\Users\\%username%\\.ollama\\models`（`%USERPROFILE%\\.ollama` フォルダ内）。別のディレクトリを使うには `OLLAMA_MODELS` を設定します（出典: Ollama FAQ）。
+- `ollama pull <model>:<tag>` は Ollama ライブラリからモデルをお使いのマシンにダウンロードし、`ollama run` で使えるようにします。タグを省略すると `latest` になります。再実行するとモデルが更新され、同じ操作は HTTP では `POST /api/pull` として利用できます。
+- 更新したいモデルごとに `ollama pull <model>:<tag>` をもう一度実行します（[It\'s FOSS](https://itsfoss.com/ollama-commands/) がこの方法を説明しています）。
+- `ollama ps` を使います。ロード中のモデルのサイズ、CPU/GPU の割り当て、コンテキスト長が一覧表示されます。既定では、5 分間使われないとモデルはアンロードされます（`OLLAMA_KEEP_ALIVE`）。
+- メモリに収まる限り可能です。`OLLAMA_MAX_LOADED_MODELS` で同時数の上限を設定でき（既定は GPU あたり 3、CPU 推論では 3）、ロードした各モデルはそれぞれメモリを使います。
+- 既定値は VRAM によって決まります（24 GiB 未満は 4k、24 GiB 以上は 32k、48 GiB 以上は 256k）。`OLLAMA_CONTEXT_LENGTH=8192 ollama serve` でサーバーを起動するか、Modelfile に `PARAMETER num_ctx` を指定するか、`ollama run` 内で `/set parameter num_ctx 8192` を使います。
+- GGUF は量子化モデル向けの単一ファイル形式です。ライブラリのモデルのほか、Modelfile の `FROM` 行で GGUF ファイルや Safetensors ディレクトリからモデルを作成することもできます（[Modelfile リファレンス](https://docs.ollama.com/modelfile)）。
+- モデルのディレクトリを別のコンピューターの同じ場所にコピーする方法が一般的です。`ollama list` で結果を確認し、表示されない場合はモデルを再度ダウンロードしてください。
+- 自分のアプリケーションから Ollama のモデルを使うには？
+- `ollama serve` は `localhost:11434/v1` で OpenAI 互換 API を提供します。任意の OpenAI SDK をこの URL に向けてください。詳しくは [OpenAI 互換 API ガイド](/ja/local-llms/local-llm-openai-compatible-api)を参照してください。
+- `ollama pull <model>` -- モデルをダウンロード（例: `ollama pull llama3.2:3b`、Ollama ライブラリ上で 2.0 GB）。
+- `ollama run <model>` -- モデルとのチャットを開始。
+- `ollama list`（別名 `ollama ls`）-- ダウンロード済みモデルとサイズを表示。
+- `ollama ps` -- ロード中のモデル、メモリ使用量、CPU/GPU の割り当て、コンテキスト長を表示。
+- `ollama stop <model>` -- keep-alive の時間を待たずにモデルをメモリから解放。
+- `ollama serve` -- Ollama サーバーを起動（macOS と Windows ではデスクトップアプリが自動で起動）。
+- `ollama launch` -- 対応ツール（Claude Code、Codex、OpenCode、VS Code、Droid）を Ollama のモデルで設定・起動。
+- Ollama es una herramienta de línea de comandos, y unos pocos comandos cubren el uso diario: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` y `ollama serve`. Esta guía también trata `ollama launch`, los Modelfiles, las etiquetas de cuantización, los embeddings y l
+- Comandos de Ollama 2026: pull, run, list, rm, ps, stop, serve, launch y create, con etiquetas de modelos y ejemplos de Modelfile y variables de entorno.
+- **Ollama es una herramienta de línea de comandos, y unos pocos comandos cubren casi todo: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop` y `ollama serve`. Los modelos se indican como `nombre:etiqueta`; la etiqueta define el tamaño y la cuantización (por ejemplo `
+- Los comandos esenciales de Ollama son `ollama pull` (descargar un modelo), `ollama run` (chatear con él), `ollama list` (ver lo instalado), `ollama rm` (borrarlo), `ollama ps` (ver lo cargado) y `ollama serve` (iniciar la API); `ollama launch` conecta herramientas de programación compatibles con mod
+- `ollama pull <model>` -- Descargar un modelo (por ejemplo `ollama pull llama3.2:3b`, 2.0 GB según la biblioteca de Ollama).
+- `ollama run <model>` -- Iniciar un chat con un modelo.
+- `ollama list` (alias `ollama ls`) -- Mostrar todos los modelos descargados y su tamaño.
+- `ollama rm <model>` -- Borrar un modelo descargado.
+- `ollama ps` -- Mostrar los modelos cargados, su uso de memoria, el reparto CPU/GPU y la longitud de contexto.
+- `ollama stop <model>` -- Descargar un modelo de la memoria sin esperar al tiempo de keep-alive.
+- `ollama serve` -- Iniciar el servidor de Ollama (la aplicación de escritorio lo inicia sola en macOS y Windows).
+- `ollama create <name> -f Modelfile` -- Crear un modelo personalizado a partir de un Modelfile.
+- `ollama launch` -- Configurar e iniciar herramientas compatibles (Claude Code, Codex, OpenCode, VS Code, Droid) con modelos de Ollama.
+- **`ollama list`** (alias `ollama ls`) -- Mostrar los modelos descargados, el espacio en disco y la fecha de modificación.
+- **`ollama pull <model>`** -- Descargar un modelo por nombre y etiqueta (por ejemplo `ollama pull qwen3:8b`).
+- **`ollama run <model>`** -- Iniciar una sesión de chat con un modelo.
+- **`ollama rm <model>`** -- Borrar un modelo y liberar espacio en disco.
+- **`ollama ps`** -- Mostrar los modelos cargados, el uso de memoria, el reparto CPU/GPU y la longitud de contexto (útil para depurar problemas de memoria).
+- **`ollama stop <model>`** -- Descargar un modelo de la memoria de inmediato (el keep-alive por defecto es de 5 minutos).
+- **`ollama serve`** -- Iniciar el servidor de la API REST (la aplicación de escritorio y el servicio de Linux normalmente lo hacen por ti).
+- **`ollama launch`** -- Configurar e iniciar una herramienta externa compatible con modelos de Ollama (Claude Code, Codex, OpenCode, VS Code, Droid).
+- **`ollama signin` / `ollama signout`** -- Iniciar o cerrar sesión en ollama.com; los modelos en la nube lo requieren.
+- **`ollama show --modelfile <model>`** -- Mostrar el Modelfile de un modelo instalado.
+- **`ollama help`** -- Mostrar todos los comandos disponibles.
+- Ciclo de vida de los comandos de Ollama: pull descarga un modelo (llama3.2:3b ocupa unos 2.0 GB), run inicia un chat interactivo, list muestra lo instalado y rm libera espacio en disco.
+- **La gestión de modelos en Ollama se hace con comandos, y `nombre:etiqueta` elige la versión exacta.** `ollama pull llama3.2` sin etiqueta descarga la etiqueta `latest`, que en llama3.2 es la versión de 3B (2.0 GB según la biblioteca de Ollama).
+- Para actualizar un modelo que ya tienes, ejecuta de nuevo `ollama pull <model>` ([It\'s FOSS](https://itsfoss.com/ollama-commands/) lo describe). La misma acción existe por HTTP como `POST /api/pull` ([documentación de la API de Ollama](https://docs.ollama.com/api/pull)).
+- # Listar los modelos instalados\nollama list\n\n# Descargar modelos (nombre:etiqueta elige el tamaño y la cuantización)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4 bits, 6.6 GB\nollama pull gemma4:e4b-it-q
+- **Usa `ollama run` en la terminal y el servidor para las aplicaciones.** El servidor escucha por defecto en 127.0.0.1:11434; cambia la dirección con `OLLAMA_HOST` ([FAQ de Ollama](https://docs.ollama.com/faq)).
+- # 1. Chat interactivo (/bye para salir)\nollama run llama3.2:3b\n\n# 2. Consulta única\nollama run llama3.2:3b "Explica GGUF en una frase"\n\n# 3. Iniciar el servidor (la aplicación de escritorio lo hace en macOS y Windows)\nollama serve\n# API nativa: http://localhost:11434/api/...  API compatible 
+- **Un Modelfile es un archivo de configuración (como un Dockerfile) que define un modelo personalizado: un modelo base más un prompt de sistema y parámetros.**
+- En equipos con menos de 24 GiB de VRAM, Ollama usa por defecto una ventana de contexto de 4096 tokens; define `PARAMETER num_ctx` en el Modelfile u `OLLAMA_CONTEXT_LENGTH` para el servidor ([documentación sobre la longitud de contexto](https://docs.ollama.com/context-length)). Un contexto mayor requ
+- # Crear un archivo llamado Modelfile\nFROM llama3.2:3b\n\n# Añadir un system prompt\nSYSTEM """\nEres un experto útil en aprendizaje automático.\nSiempre explica conceptos complejos en términos simples.\n"""\n\n# Ajustar parámetros\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8
+- **La cuantización guarda los pesos del modelo con menos bits para reducir la descarga y el uso de memoria.** La tabla muestra las etiquetas de Gemma 4 E4B según la [biblioteca de Ollama](https://ollama.com/library/gemma4/tags) para ilustrar cuánto cambia el tamaño con la etiqueta.
+- Las etiquetas con menos bits son más pequeñas y pueden perder algo de calidad en la salida; cuánto depende del modelo y la tarea, y PromptQuorum no lo ha medido aquí.
+- consciente de la cuantización (QAT)
+- **Los embeddings son representaciones numéricas de texto que se usan para recuperación (RAG) y búsqueda semántica.**
+- # Descargar un modelo de embeddings\nollama pull nomic-embed-text\n\n# Generar embeddings con el endpoint compatible con OpenAI\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# O
+- **Las variables de entorno cambian el comportamiento del servidor.** Ejecuta `ollama serve --help` para ver las variables que admite tu versión.
+- `OLLAMA_HOST` -- Dirección de escucha (por defecto `127.0.0.1:11434`). `0.0.0.0:11434` hace que la API sea accesible desde otros dispositivos de la red.
+- `OLLAMA_MODELS` -- Dónde se guardan los modelos (rutas por defecto en la FAQ sobre almacenamiento).
+- `OLLAMA_KEEP_ALIVE` -- Cuánto tiempo sigue cargado un modelo tras la última petición (por defecto 5 minutos).
+- `OLLAMA_CONTEXT_LENGTH` -- Ventana de contexto por defecto en tokens (depende de la VRAM: 4k por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB).
+- `OLLAMA_NUM_PARALLEL` -- Peticiones paralelas por modelo (1 en la mayoría de backends si no se define; más paralelismo necesita más memoria).
+- `OLLAMA_MAX_LOADED_MODELS` -- Máximo de modelos cargados a la vez (por defecto 3 por GPU, o 3 en inferencia por CPU, si caben en memoria).
+- `OLLAMA_FLASH_ATTENTION` -- `1` fuerza Flash Attention, `0` la desactiva (normalmente Ollama decide por sí mismo).
+- `OLLAMA_KV_CACHE_TYPE` -- Cuantización de la caché K/V: `f16` (por defecto), `q8_0` o `q4_0`; requiere Flash Attention.
+- **Olvidar la etiqueta.** `ollama pull llama3.2` descarga la etiqueta `latest`, que es la versión de 3B y no la más grande. Usa una etiqueta explícita como `llama3.2:3b` o `qwen3:8b` para saber el tamaño.
+- **Esperar que `ollama` a secas muestre la ayuda.** Desde la v0.32.0, el comando sin subcomando abre un agente interactivo; `ollama help` muestra la lista de comandos.
+- **Ejecutar `ollama serve` cuando ya hay un servidor en marcha.** La aplicación de escritorio y el servicio de Linux inician el servidor por sí solos; un segundo `ollama serve` puede fallar porque el puerto 11434 está ocupado.
+- **Descargar una etiqueta que no cabe en la memoria.** Compara el tamaño de `ollama list` con tu VRAM o RAM libre y revisa el reparto CPU/GPU con `ollama ps`.
+- **Esperar que las descargas funcionen sin conexión.** Ollama funciona sin conexión una vez descargado el modelo, pero `ollama pull` necesita red, y los modelos en la nube requieren internet e iniciar sesión.
+- **No notar el contexto por defecto de 4k.** Por debajo de 24 GiB de VRAM son 4096 tokens, que los prompts largos y las herramientas de agentes pueden superar; amplíalo con `OLLAMA_CONTEXT_LENGTH` o `num_ctx`.
+- ¿Dónde guarda Ollama los modelos?
+- macOS: `~/.ollama/models`. Linux (instalación como servicio): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, dentro de la carpeta `%USERPROFILE%\\.ollama`. Define `OLLAMA_MODELS` para usar otro directorio (fuente: FAQ de Ollama).
+- ¿Qué hace el comando ollama pull?
+- `ollama pull <model>:<etiqueta>` descarga un modelo de la biblioteca de Ollama a tu equipo para que `ollama run` pueda usarlo. Sin etiqueta usa `latest`. Ejecutarlo de nuevo actualiza el modelo, y la misma acción existe por HTTP como `POST /api/pull`.
+- ¿Cómo actualizo un modelo descargado?
+- Ejecuta de nuevo `ollama pull <model>:<etiqueta>` para cada modelo que quieras refrescar ([It\'s FOSS](https://itsfoss.com/ollama-commands/) describe este método).
+- Usa `ollama ps`: lista los modelos cargados con su tamaño, el reparto CPU/GPU y la longitud de contexto. Por defecto, los modelos se descargan tras 5 minutos de inactividad (`OLLAMA_KEEP_ALIVE`).
+- ¿Puedo ejecutar varios modelos a la vez?
+- Sí, mientras quepan en memoria. `OLLAMA_MAX_LOADED_MODELS` limita la cantidad (por defecto 3 por GPU, o 3 en inferencia por CPU), y cada modelo cargado usa su propia memoria.
+- ¿Cómo cambio la longitud de contexto?
+- El valor por defecto depende de la VRAM (4k por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB). Inicia el servidor con `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, define `PARAMETER num_ctx` en un Modelfile o usa `/set parameter num_ctx 8192` dentro de `ollama run`.
+- ¿Qué diferencia hay entre GGUF y otros formatos de modelo?
+- GGUF es un formato de un solo archivo para modelos cuantizados. Además de los modelos de la biblioteca, una línea `FROM` de un Modelfile puede crear un modelo a partir de un archivo GGUF o de un directorio Safetensors ([referencia del Modelfile](https://docs.ollama.com/modelfile)).
+- ¿Puedo mover modelos entre equipos?
+- Copiar el directorio de modelos a la misma ubicación en otro equipo es un método habitual; comprueba el resultado con `ollama list` y vuelve a descargar el modelo si no aparece.
+- `ollama serve` expone una API compatible con OpenAI en `localhost:11434/v1`. Apunta cualquier SDK de OpenAI a esa URL; consulta la [guía de la API compatible con OpenAI](/es/local-llms/local-llm-openai-compatible-api).
+- [API compatible con OpenAI para LLM locales](/es/local-llms/local-llm-openai-compatible-api) -- Usar la API de Ollama desde código.
+- [Mejores interfaces para LLM locales](/es/local-llms/best-local-llm-frontends) -- Interfaces de chat para Ollama.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- Comandos, incluidos `ollama launch`, `ollama ps`, `ollama stop` y `ollama serve`.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Rutas de almacenamiento de modelos, keep-alive, ventana de contexto por defecto, concurrencia y variables de caché.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- Longitud de contexto por defecto según la VRAM.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM, PARAMETER, SYSTEM y `ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- El endpoint `POST /api/pull`.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- `ollama` sin subcomando abre un agente interactivo (publicada el 11 de julio de 2026). Última versión comprobada: v0.40.22 (5 de diciembre de 2026).
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- Nombres de etiquetas y tamaños de descarga de llama3.2, qwen3 y gemma4.
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- Describe cómo actualizar un modelo ejecutando de nuevo `ollama pull`.
+- Comandos de Ollama 2026: pull, run, list, rm, ps, stop, serve, launch y create, con etiquetas de modelos y ejemplos de Modelfile y variables de entorno.
+- ¿Dónde guarda Ollama los modelos?
+- macOS: `~/.ollama/models`. Linux (instalación como servicio): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`, dentro de la carpeta `%USERPROFILE%\\.ollama`. Define `OLLAMA_MODELS` para usar otro directorio (fuente: FAQ de Ollama).
+- ¿Qué hace el comando ollama pull?
+- `ollama pull <model>:<etiqueta>` descarga un modelo de la biblioteca de Ollama a tu equipo para que `ollama run` pueda usarlo. Sin etiqueta usa `latest`. Ejecutarlo de nuevo actualiza el modelo, y la misma acción existe por HTTP como `POST /api/pull`.
+- ¿Cómo actualizo un modelo descargado?
+- Ejecuta de nuevo `ollama pull <model>:<etiqueta>` para cada modelo que quieras refrescar ([It\'s FOSS](https://itsfoss.com/ollama-commands/) describe este método).
+- Usa `ollama ps`: lista los modelos cargados con su tamaño, el reparto CPU/GPU y la longitud de contexto. Por defecto, los modelos se descargan tras 5 minutos de inactividad (`OLLAMA_KEEP_ALIVE`).
+- ¿Puedo ejecutar varios modelos a la vez?
+- Sí, mientras quepan en memoria. `OLLAMA_MAX_LOADED_MODELS` limita la cantidad (por defecto 3 por GPU, o 3 en inferencia por CPU), y cada modelo cargado usa su propia memoria.
+- ¿Cómo cambio la longitud de contexto?
+- El valor por defecto depende de la VRAM (4k por debajo de 24 GiB, 32k desde 24 GiB, 256k desde 48 GiB). Inicia el servidor con `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`, define `PARAMETER num_ctx` en un Modelfile o usa `/set parameter num_ctx 8192` dentro de `ollama run`.
+- ¿Qué diferencia hay entre GGUF y otros formatos de modelo?
+- GGUF es un formato de un solo archivo para modelos cuantizados. Además de los modelos de la biblioteca, una línea `FROM` de un Modelfile puede crear un modelo a partir de un archivo GGUF o de un directorio Safetensors ([referencia del Modelfile](https://docs.ollama.com/modelfile)).
+- ¿Puedo mover modelos entre equipos?
+- Copiar el directorio de modelos a la misma ubicación en otro equipo es un método habitual; comprueba el resultado con `ollama list` y vuelve a descargar el modelo si no aparece.
+- `ollama serve` expone una API compatible con OpenAI en `localhost:11434/v1`. Apunta cualquier SDK de OpenAI a esa URL; consulta la [guía de la API compatible con OpenAI](/es/local-llms/local-llm-openai-compatible-api).
+- `ollama pull <model>` -- Descargar un modelo (por ejemplo `ollama pull llama3.2:3b`, 2.0 GB según la biblioteca de Ollama).
+- `ollama run <model>` -- Iniciar un chat con un modelo.
+- `ollama list` (alias `ollama ls`) -- Mostrar todos los modelos descargados y su tamaño.
+- `ollama rm <model>` -- Borrar un modelo descargado.
+- `ollama ps` -- Mostrar los modelos cargados, su uso de memoria, el reparto CPU/GPU y la longitud de contexto.
+- `ollama stop <model>` -- Descargar un modelo de la memoria sin esperar al tiempo de keep-alive.
+- `ollama serve` -- Iniciar el servidor de Ollama (la aplicación de escritorio lo inicia sola en macOS y Windows).
+- `ollama create <name> -f Modelfile` -- Crear un modelo personalizado a partir de un Modelfile.
+- `ollama launch` -- Configurar e iniciar herramientas compatibles (Claude Code, Codex, OpenCode, VS Code, Droid) con modelos de Ollama.
+- Ollama أداة بسطر الأوامر، وتكفي بضعة أوامر منها للاستخدام اليومي: `ollama pull` و`ollama run` و`ollama list` و`ollama rm` و`ollama ps` و`ollama stop` و`ollama serve`. يتناول هذا الدليل أيضًا `ollama launch` وملفات Modelfile ووسوم التكميم (quantization) والتضمينات (embeddings) ومتغيرات البيئة التي تغ
+- أوامر Ollama 2026: pull وrun وlist وrm وps وstop وserve وlaunch وcreate، مع وسوم النماذج الحالية وأمثلة على Modelfile ومتغيرات البيئة.
+- **Ollama أداة بسطر الأوامر، وتغطي بضعة أوامر معظم الاستخدام: `ollama pull` و`ollama run` و`ollama list` و`ollama rm` و`ollama ps` و`ollama stop` و`ollama serve`. تُحدَّد النماذج بالصيغة `الاسم:الوسم`، ويحدد الوسم الحجم والتكميم (مثل `llama3.2:3b`، وحجم تنزيله 2.0 GB وفق مكتبة Ollama).**
+- أوامر Ollama الأساسية هي `ollama pull` (تنزيل نموذج) و`ollama run` (محادثته) و`ollama list` (عرض المثبّت) و`ollama rm` (حذفه) و`ollama ps` (عرض المحمَّل) و`ollama serve` (تشغيل واجهة API)؛ ويربط `ollama launch` أدوات البرمجة المدعومة بنماذج Ollama.
+- `ollama pull <model>` -- تنزيل نموذج (مثل `ollama pull llama3.2:3b`، وحجمه 2.0 GB وفق مكتبة Ollama).
+- `ollama run <model>` -- بدء محادثة مع نموذج.
+- `ollama list` (الاسم البديل `ollama ls`) -- عرض كل النماذج المنزّلة وأحجامها.
+- `ollama rm <model>` -- حذف نموذج منزّل.
+- `ollama ps` -- عرض النماذج المحمَّلة واستهلاك الذاكرة وتوزيع CPU/GPU وطول السياق.
+- `ollama stop <model>` -- إلغاء تحميل نموذج من الذاكرة دون انتظار مهلة keep-alive.
+- `ollama serve` -- تشغيل خادم Ollama (يشغّله تطبيق سطح المكتب تلقائيًا على macOS وWindows).
+- `ollama create <name> -f Modelfile` -- بناء نموذج مخصص من ملف Modelfile.
+- `ollama launch` -- إعداد الأدوات المدعومة (Claude Code وCodex وOpenCode وVS Code وDroid) وتشغيلها مع نماذج Ollama.
+- **`ollama list`** (الاسم البديل `ollama ls`) -- عرض النماذج المنزّلة ومساحة القرص وتاريخ التعديل.
+- **`ollama pull <model>`** -- تنزيل نموذج بالاسم والوسم (مثل `ollama pull qwen3:8b`).
+- **`ollama run <model>`** -- بدء جلسة محادثة مع نموذج.
+- **`ollama rm <model>`** -- حذف نموذج وتحرير مساحة القرص.
+- **`ollama ps`** -- عرض النماذج المحمَّلة واستهلاك الذاكرة وتوزيع CPU/GPU وطول السياق (مفيد لتشخيص مشكلات الذاكرة).
+- **`ollama stop <model>`** -- إلغاء تحميل نموذج من الذاكرة فورًا (مهلة keep-alive الافتراضية 5 دقائق).
+- **`ollama serve`** -- تشغيل خادم REST API (يقوم بذلك عادةً تطبيق سطح المكتب أو خدمة Linux).
+- **`ollama launch`** -- إعداد أداة خارجية مدعومة وتشغيلها مع نماذج Ollama (Claude Code وCodex وOpenCode وVS Code وDroid).
+- **`ollama signin` / `ollama signout`** -- تسجيل الدخول إلى ollama.com أو الخروج منه؛ وتتطلب النماذج السحابية ذلك.
+- **`ollama show --modelfile <model>`** -- عرض Modelfile الخاص بنموذج مثبّت.
+- **`ollama help`** -- عرض كل الأوامر المتاحة.
+- دورة حياة أوامر Ollama: يُنزّل pull نموذجًا (حجم llama3.2:3b نحو 2.0 GB)، ويبدأ run محادثة تفاعلية، ويعرض list المثبّت، ويحرر rm مساحة القرص.
+- **تتم إدارة النماذج في Ollama بالأوامر، ويحدد `الاسم:الوسم` الإصدار بدقة.** ينزّل `ollama pull llama3.2` بلا وسم الوسم `latest`، وهو في llama3.2 إصدار 3B (حجمه 2.0 GB وفق مكتبة Ollama).
+- لتحديث نموذج موجود لديك، شغّل `ollama pull <model>` مرة أخرى (كما يصف [It\'s FOSS](https://itsfoss.com/ollama-commands/)). وتتوفر الإجراء نفسه عبر HTTP بالصيغة `POST /api/pull` ([توثيق واجهة Ollama](https://docs.ollama.com/api/pull)).
+- # عرض النماذج المثبّتة\nollama list\n\n# تنزيل النماذج (الاسم:الوسم يحدد الحجم والتكميم)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4-bit, 6.6 GB\nollama pull gemma4:e4b-it-q8_0        # 8-bit, 9.0 GB\n\n# 
+- **استخدم `ollama run` في الطرفية والخادم للتطبيقات.** يستمع الخادم افتراضيًا على 127.0.0.1:11434؛ وغيّر العنوان عبر `OLLAMA_HOST` ([الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)).
+- # 1. محادثة تفاعلية (اكتب /bye للخروج)\nollama run llama3.2:3b\n\n# 2. سؤال واحد\nollama run llama3.2:3b "اشرح GGUF في جملة واحدة"\n\n# 3. تشغيل الخادم (يفعل تطبيق سطح المكتب ذلك على macOS وWindows)\nollama serve\n# API الأصلية: http://localhost:11434/api/...  API المتوافقة مع OpenAI: http://localho
+- **ملف Modelfile هو ملف إعدادات (مثل Dockerfile) يعرّف نموذجًا مخصصًا: نموذجًا أساسيًا مع موجّه نظام ومعلمات.**
+- على الأجهزة ذات ذاكرة فيديو أقل من 24 GiB يستخدم Ollama افتراضيًا نافذة سياق من 4096 رمزًا؛ اضبط `PARAMETER num_ctx` في Modelfile أو `OLLAMA_CONTEXT_LENGTH` للخادم ([توثيق طول السياق](https://docs.ollama.com/context-length)). والسياق الأكبر يحتاج ذاكرة أكثر.
+- # Crear un archivo llamado Modelfile\nFROM llama3.2:3b\n\n# Añadir un system prompt\nSYSTEM """\nEres un experto útil en aprendizaje automático.\nSiempre explica conceptos complejos en términos simples.\n"""\n\n# Ajustar parámetros\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8
+- **يخزّن التكميم أوزان النموذج بعدد أقل من البتات لتقليص حجم التنزيل واستهلاك الذاكرة.** يعرض الجدول وسوم Gemma 4 E4B كما تظهر في [مكتبة Ollama](https://ollama.com/library/gemma4/tags) لتوضيح مقدار تغيّر الحجم بتغيّر الوسم.
+- الوسوم الأقل بتات أصغر حجمًا وقد تفقد بعضًا من جودة المخرجات؛ ويتوقف المقدار على النموذج والمهمة، ولم تقِسه PromptQuorum هنا.
+- **التضمينات (embeddings) تمثيلات رقمية للنص تُستخدم في الاسترجاع (RAG) والبحث الدلالي.**
+- # تنزيل نموذج تضمين\nollama pull nomic-embed-text\n\n# توليد التضمينات عبر نقطة النهاية المتوافقة مع OpenAI\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# أو من سطر الأوامر (ال
+- **تغيّر متغيرات البيئة سلوك الخادم.** شغّل `ollama serve --help` لعرض المتغيرات التي يدعمها إصدارك.
+- `OLLAMA_HOST` -- عنوان الاستماع (الافتراضي `127.0.0.1:11434`). يجعل `0.0.0.0:11434` الواجهة متاحة للأجهزة الأخرى في شبكتك.
+- `OLLAMA_MODELS` -- مكان تخزين النماذج (المسارات الافتراضية في سؤال مكان التخزين).
+- `OLLAMA_KEEP_ALIVE` -- مدة بقاء النموذج محمَّلًا بعد آخر طلب (الافتراضي 5 دقائق).
+- `OLLAMA_CONTEXT_LENGTH` -- نافذة السياق الافتراضية بالرموز (تعتمد على ذاكرة الفيديو: 4k دون 24 GiB، و32k من 24 GiB، و256k من 48 GiB).
+- `OLLAMA_NUM_PARALLEL` -- عدد الطلبات المتوازية لكل نموذج (1 في معظم الواجهات الخلفية ما لم يُضبط؛ والمزيد من التوازي يحتاج ذاكرة أكثر).
+- `OLLAMA_MAX_LOADED_MODELS` -- الحد الأقصى للنماذج المحمَّلة معًا (الافتراضي 3 لكل GPU أو 3 للاستدلال على CPU، إن اتسعت الذاكرة).
+- `OLLAMA_FLASH_ATTENTION` -- القيمة `1` تفرض تفعيل Flash Attention و`0` تعطّله (يقرر Ollama عادةً بنفسه).
+- `OLLAMA_KV_CACHE_TYPE` -- تكميم ذاكرة K/V المؤقتة: `f16` (الافتراضي) أو `q8_0` أو `q4_0`؛ ويتطلب Flash Attention.
+- **إغفال الوسم.** ينزّل `ollama pull llama3.2` الوسم `latest`، وهو إصدار 3B وليس الأكبر. استخدم وسمًا صريحًا مثل `llama3.2:3b` أو `qwen3:8b` لتعرف الحجم.
+- **توقّع أن يعرض `ollama` وحده المساعدة.** منذ v0.32.0 يفتح الأمر بلا أمر فرعي وكيلًا تفاعليًا؛ وقائمة الأوامر تعرضها `ollama help`.
+- **تشغيل `ollama serve` والخادم يعمل بالفعل.** يشغّل تطبيق سطح المكتب وخدمة Linux الخادم تلقائيًا، وقد يفشل `ollama serve` ثانٍ لأن المنفذ 11434 مشغول.
+- **تنزيل وسم لا يتسع في الذاكرة.** قارن الحجم الذي يعرضه `ollama list` بذاكرة الفيديو أو الذاكرة الحرة، وراجع توزيع CPU/GPU بـ `ollama ps`.
+- **توقّع عمل التنزيل دون اتصال.** يعمل Ollama دون اتصال بعد تنزيل النموذج، لكن `ollama pull` يحتاج إلى اتصال بالشبكة، وتحتاج النماذج السحابية إلى الإنترنت وتسجيل الدخول.
+- **عدم الانتباه إلى سياق 4k الافتراضي.** دون 24 GiB من ذاكرة الفيديو يكون الافتراضي 4096 رمزًا، وقد تتجاوزه المطالبات الطويلة وأدوات الوكلاء؛ ارفعه بـ `OLLAMA_CONTEXT_LENGTH` أو `num_ctx`.
+- أين يخزّن Ollama النماذج؟
+- macOS: `~/.ollama/models`. Linux (التثبيت كخدمة): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models` داخل المجلد `%USERPROFILE%\\.ollama`. اضبط `OLLAMA_MODELS` لاستخدام مجلد آخر (المصدر: الأسئلة الشائعة لـ Ollama).
+- ماذا يفعل الأمر ollama pull؟
+- ينزّل `ollama pull <model>:<tag>` نموذجًا من مكتبة Ollama إلى جهازك ليستخدمه `ollama run`. وبلا وسم يُستخدم `latest`. وتشغيله مرة أخرى يحدّث النموذج، والإجراء نفسه متاح عبر HTTP بالصيغة `POST /api/pull`.
+- كيف أحدّث نموذجًا منزّلًا؟
+- شغّل `ollama pull <model>:<tag>` مرة أخرى لكل نموذج تريد تحديثه (يصف [It\'s FOSS](https://itsfoss.com/ollama-commands/) هذا الأسلوب).
+- كيف أرى استهلاك الذاكرة للنماذج النشطة؟
+- استخدم `ollama ps`: يعرض النماذج المحمَّلة مع حجمها وتوزيع CPU/GPU وطول السياق. وتُلغى النماذج افتراضيًا بعد 5 دقائق من الخمول (`OLLAMA_KEEP_ALIVE`).
+- هل يمكنني تشغيل عدة نماذج في وقت واحد؟
+- نعم، ما دامت تتسع في الذاكرة. يحدّ `OLLAMA_MAX_LOADED_MODELS` من العدد (الافتراضي 3 لكل GPU أو 3 للاستدلال على CPU)، ويستهلك كل نموذج محمَّل ذاكرته الخاصة.
+- تعتمد القيمة الافتراضية على ذاكرة الفيديو (4k دون 24 GiB، و32k من 24 GiB، و256k من 48 GiB). شغّل الخادم بـ `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`، أو اضبط `PARAMETER num_ctx` في Modelfile، أو استخدم `/set parameter num_ctx 8192` داخل `ollama run`.
+- GGUF صيغة ملف واحد للنماذج المكمَّمة. وإلى جانب نماذج المكتبة، يمكن لسطر `FROM` في Modelfile بناء نموذج من ملف GGUF أو من مجلد Safetensors ([مرجع Modelfile](https://docs.ollama.com/modelfile)).
+- نسخ مجلد النماذج إلى المكان نفسه في حاسوب آخر أسلوب شائع؛ تحقق من النتيجة بـ `ollama list` ونزّل النموذج من جديد إن لم يظهر.
+- كيف أستخدم نماذج Ollama في تطبيقي؟
+- يوفّر `ollama serve` واجهة API متوافقة مع OpenAI على `localhost:11434/v1`. وجّه أي SDK من OpenAI إلى هذا العنوان؛ راجع [دليل واجهة API المتوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api).
+- [واجهة API المتوافقة مع OpenAI للنماذج المحلية](/ar/local-llms/local-llm-openai-compatible-api) -- استخدام واجهة Ollama البرمجية من الشيفرة.
+- [أفضل الواجهات للنماذج المحلية](/ar/local-llms/best-local-llm-frontends) -- واجهات محادثة لـ Ollama.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- الأوامر، ومنها `ollama launch` و`ollama ps` و`ollama stop` و`ollama serve`.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- مسارات تخزين النماذج وkeep-alive ونافذة السياق الافتراضية والتزامن ومتغيرات الذاكرة المؤقتة.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- طول السياق الافتراضي بحسب ذاكرة الفيديو.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM وPARAMETER وSYSTEM و`ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- نقطة النهاية `POST /api/pull`.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- تشغيل `ollama` بلا أمر فرعي يفتح وكيلًا تفاعليًا (صدر في 11 يوليو 2026). آخر إصدار جرى التحقق منه: v0.40.22 (5 ديسمبر 2026).
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- أسماء الوسوم وأحجام التنزيل لـ llama3.2 وqwen3 وgemma4.
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- يصف تحديث نموذج بتشغيل `ollama pull` مرة أخرى.
+- أوامر Ollama 2026: pull وrun وlist وrm وps وstop وserve وlaunch وcreate، مع وسوم النماذج الحالية وأمثلة على Modelfile ومتغيرات البيئة.
+- أين يخزّن Ollama النماذج؟
+- macOS: `~/.ollama/models`. Linux (التثبيت كخدمة): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models` داخل المجلد `%USERPROFILE%\\.ollama`. اضبط `OLLAMA_MODELS` لاستخدام مجلد آخر (المصدر: الأسئلة الشائعة لـ Ollama).
+- ماذا يفعل الأمر ollama pull؟
+- ينزّل `ollama pull <model>:<tag>` نموذجًا من مكتبة Ollama إلى جهازك ليستخدمه `ollama run`. وبلا وسم يُستخدم `latest`. وتشغيله مرة أخرى يحدّث النموذج، والإجراء نفسه متاح عبر HTTP بالصيغة `POST /api/pull`.
+- كيف أحدّث نموذجًا منزّلًا؟
+- شغّل `ollama pull <model>:<tag>` مرة أخرى لكل نموذج تريد تحديثه (يصف [It\'s FOSS](https://itsfoss.com/ollama-commands/) هذا الأسلوب).
+- كيف أرى استهلاك الذاكرة للنماذج النشطة؟
+- استخدم `ollama ps`: يعرض النماذج المحمَّلة مع حجمها وتوزيع CPU/GPU وطول السياق. وتُلغى النماذج افتراضيًا بعد 5 دقائق من الخمول (`OLLAMA_KEEP_ALIVE`).
+- هل يمكنني تشغيل عدة نماذج في وقت واحد؟
+- نعم، ما دامت تتسع في الذاكرة. يحدّ `OLLAMA_MAX_LOADED_MODELS` من العدد (الافتراضي 3 لكل GPU أو 3 للاستدلال على CPU)، ويستهلك كل نموذج محمَّل ذاكرته الخاصة.
+- تعتمد القيمة الافتراضية على ذاكرة الفيديو (4k دون 24 GiB، و32k من 24 GiB، و256k من 48 GiB). شغّل الخادم بـ `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`، أو اضبط `PARAMETER num_ctx` في Modelfile، أو استخدم `/set parameter num_ctx 8192` داخل `ollama run`.
+- GGUF صيغة ملف واحد للنماذج المكمَّمة. وإلى جانب نماذج المكتبة، يمكن لسطر `FROM` في Modelfile بناء نموذج من ملف GGUF أو من مجلد Safetensors ([مرجع Modelfile](https://docs.ollama.com/modelfile)).
+- نسخ مجلد النماذج إلى المكان نفسه في حاسوب آخر أسلوب شائع؛ تحقق من النتيجة بـ `ollama list` ونزّل النموذج من جديد إن لم يظهر.
+- كيف أستخدم نماذج Ollama في تطبيقي؟
+- يوفّر `ollama serve` واجهة API متوافقة مع OpenAI على `localhost:11434/v1`. وجّه أي SDK من OpenAI إلى هذا العنوان؛ راجع [دليل واجهة API المتوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api).
+- `ollama pull <model>` -- تنزيل نموذج (مثل `ollama pull llama3.2:3b`، وحجمه 2.0 GB وفق مكتبة Ollama).
+- `ollama run <model>` -- بدء محادثة مع نموذج.
+- `ollama list` (الاسم البديل `ollama ls`) -- عرض كل النماذج المنزّلة وأحجامها.
+- `ollama rm <model>` -- حذف نموذج منزّل.
+- `ollama ps` -- عرض النماذج المحمَّلة واستهلاك الذاكرة وتوزيع CPU/GPU وطول السياق.
+- `ollama stop <model>` -- إلغاء تحميل نموذج من الذاكرة دون انتظار مهلة keep-alive.
+- `ollama serve` -- تشغيل خادم Ollama (يشغّله تطبيق سطح المكتب تلقائيًا على macOS وWindows).
+- `ollama create <name> -f Modelfile` -- بناء نموذج مخصص من ملف Modelfile.
+- `ollama launch` -- إعداد الأدوات المدعومة (Claude Code وCodex وOpenCode وVS Code وDroid) وتشغيلها مع نماذج Ollama.
+- Ollama 是一个命令行工具，少数几个命令就能覆盖日常使用：`ollama pull`、`ollama run`、`ollama list`、`ollama rm`、`ollama ps`、`ollama stop` 和 `ollama serve`。本指南还介绍 `ollama launch`、Modelfile、量化标签、嵌入（embedding）以及会改变服务器行为的环境变量。自 Ollama v0.32.0（2026年7月11日发布）起，不带子命令直接运行 `ollama` 会打开交互式智能体，而不是显示帮助——纯模型对话请使用 `ollama run <model>`，查看命令列表
+- Ollama 命令详解 2026：pull、run、list、rm、ps、stop、serve、launch、create，附当前模型标签以及 Modelfile 和环境变量示例。
+- **Ollama 是一个命令行工具，少数几个命令即可覆盖大部分用法：`ollama pull`、`ollama run`、`ollama list`、`ollama rm`、`ollama ps`、`ollama stop` 和 `ollama serve`。模型以 `名称:标签` 的形式指定，标签决定大小和量化方式（例如 `llama3.2:3b`，据 Ollama 模型库其下载大小为 2.0 GB）。**
+- Ollama 的核心命令是 `ollama pull`（下载模型）、`ollama run`（与模型对话）、`ollama list`（查看已安装模型）、`ollama rm`（删除模型）、`ollama ps`（查看已加载模型）和 `ollama serve`（启动 API）；`ollama launch` 可将受支持的编程工具连接到 Ollama 模型。
+- `ollama pull <model>` -- 下载模型（例如 `ollama pull llama3.2:3b`，据 Ollama 模型库为 2.0 GB）。
+- `ollama run <model>` -- 开始与模型对话。
+- `ollama list`（别名 `ollama ls`）-- 显示所有已下载的模型及其大小。
+- `ollama rm <model>` -- 删除已下载的模型。
+- `ollama ps` -- 显示已加载的模型、内存占用、CPU/GPU 分配和上下文长度。
+- `ollama stop <model>` -- 无需等待 keep-alive 超时，立即从内存中卸载模型。
+- `ollama serve` -- 启动 Ollama 服务器（在 macOS 和 Windows 上由桌面应用自动启动）。
+- `ollama create <name> -f Modelfile` -- 根据 Modelfile 构建自定义模型。
+- `ollama launch` -- 使用 Ollama 模型配置并启动受支持的工具（Claude Code、Codex、OpenCode、VS Code、Droid）。
+- **`ollama list`**（别名 `ollama ls`）-- 显示已下载的模型、磁盘占用和修改日期。
+- **`ollama pull <model>`** -- 按名称和标签下载模型（例如 `ollama pull qwen3:8b`）。
+- **`ollama run <model>`** -- 开始与模型的聊天会话。
+- **`ollama ps`** -- 显示已加载的模型、内存占用、CPU/GPU 分配和上下文长度（便于排查内存问题）。
+- **`ollama stop <model>`** -- 立即从内存中卸载模型（keep-alive 默认 5 分钟）。
+- **`ollama serve`** -- 启动 REST API 服务器（通常由桌面应用或 Linux 服务自动完成）。
+- **`ollama launch`** -- 使用 Ollama 模型配置并启动受支持的外部工具（Claude Code、Codex、OpenCode、VS Code、Droid）。
+- **`ollama signin` / `ollama signout`** -- 登录或退出 ollama.com；使用云端模型需要登录。
+- **`ollama show --modelfile <model>`** -- 输出已安装模型的 Modelfile。
+- Ollama 命令生命周期：pull 下载模型（llama3.2:3b 约 2.0 GB），run 启动交互式聊天，list 显示已安装的模型，rm 释放磁盘空间。
+- **Ollama 的模型管理通过命令完成，`名称:标签` 指定具体版本。** 不带标签的 `ollama pull llama3.2` 会下载 `latest` 标签，对 llama3.2 而言就是 3B 版本（据 Ollama 模型库为 2.0 GB）。
+- 要更新已有的模型，请再次运行 `ollama pull <model>`（[It\'s FOSS](https://itsfoss.com/ollama-commands/) 对此有说明）。同样的操作也可通过 HTTP 的 `POST /api/pull` 完成（[Ollama API 文档](https://docs.ollama.com/api/pull)）。
+- # 列出已安装的模型\nollama list\n\n# 下载模型（名称:标签决定大小和量化）\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4-bit, 6.6 GB\nollama pull gemma4:e4b-it-q8_0        # 8-bit, 9.0 GB\n\n# 查看已安装模型的 Modelfile\nollama show --modelfi
+- **在终端里用 `ollama run`，在应用程序里用服务器。** 服务器默认监听 127.0.0.1:11434；可用 `OLLAMA_HOST` 修改绑定地址（[Ollama FAQ](https://docs.ollama.com/faq)）。
+- # 1. 交互式聊天（输入 /bye 退出）\nollama run llama3.2:3b\n\n# 2. 一次性提问\nollama run llama3.2:3b "用一句话解释 GGUF"\n\n# 3. 启动服务器（macOS 和 Windows 上由桌面应用完成）\nollama serve\n# 原生 API：http://localhost:11434/api/...  OpenAI 兼容 API：http://localhost:11434/v1/...\n\n# 4. 在另一个终端中调用 OpenAI 兼容端点\ncurl http://localhost:11434/v1
+- **Modelfile 是一种配置文件（类似 Dockerfile），用于定义自定义模型：基础模型加上系统提示词和参数。**
+- 在显存低于 24 GiB 的机器上，Ollama 默认的上下文窗口为 4096 个 token；可在 Modelfile 中设置 `PARAMETER num_ctx`，或为服务器设置 `OLLAMA_CONTEXT_LENGTH`（[上下文长度文档](https://docs.ollama.com/context-length)）。更大的上下文需要更多内存。
+- # 创建名为 Modelfile 的文件\nFROM llama3.2:3b\n\n# 添加系统提示\nSYSTEM """\nYou are a helpful expert in machine learning.\nAlways explain complex concepts in simple terms.\n"""\n\n# 调整参数\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8192\n\n# 构建自定义模型\nollama create ml-expert -f Modelfile\n\
+- **量化是用更少的比特位存储模型权重，从而缩小下载体积和内存占用。** 下表列出 [Ollama 模型库](https://ollama.com/library/gemma4/tags)中 Gemma 4 E4B 的各个标签，用来说明标签对体积的影响。
+- 比特数更低的标签体积更小，输出质量可能略有下降；下降多少取决于模型和任务，PromptQuorum 在此未做测试。
+- **嵌入（embedding）是文本的数值表示，用于检索（RAG）和语义搜索。**
+- # 下载嵌入模型\nollama pull nomic-embed-text\n\n# 通过 OpenAI 兼容端点生成嵌入\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# 或通过命令行（输出为 JSON 数组）\necho "Hello world" | ollama run nomic-embed-t
+- **环境变量可以改变服务器的行为。** 运行 `ollama serve --help` 可列出你所用版本支持的变量。
+- `OLLAMA_HOST` -- 绑定地址（默认 `127.0.0.1:11434`）。设为 `0.0.0.0:11434` 后，网络中的其他设备也能访问该 API。
+- `OLLAMA_MODELS` -- 模型的存放位置（默认路径见存储位置的 FAQ）。
+- `OLLAMA_KEEP_ALIVE` -- 最后一次请求后模型保持加载的时间（默认 5 分钟）。
+- `OLLAMA_CONTEXT_LENGTH` -- 默认上下文窗口（token 数）；默认值取决于显存（低于 24 GiB 为 4k，24 GiB 起为 32k，48 GiB 起为 256k）。
+- `OLLAMA_NUM_PARALLEL` -- 每个模型的并行请求数（未设置时多数后端为 1；并行度越高，占用内存越多）。
+- `OLLAMA_MAX_LOADED_MODELS` -- 同时加载的模型数量上限（在内存放得下的前提下，默认每块 GPU 3 个，CPU 推理为 3 个）。
+- `OLLAMA_FLASH_ATTENTION` -- 设为 `1` 强制启用 Flash Attention，设为 `0` 关闭（通常由 Ollama 自行判断）。
+- `OLLAMA_KV_CACHE_TYPE` -- K/V 缓存的量化类型：`f16`（默认）、`q8_0` 或 `q4_0`；需要启用 Flash Attention。
+- **省略标签。** `ollama pull llama3.2` 下载的是 `latest` 标签，即 3B 版本，而不是最大的版本。请使用明确的标签，例如 `llama3.2:3b` 或 `qwen3:8b`，以便清楚体积。
+- **以为单独的 `ollama` 会显示帮助。** 自 v0.32.0 起，不带子命令的 `ollama` 会打开交互式智能体；命令列表请用 `ollama help` 查看。
+- **服务器已在运行时又执行 `ollama serve`。** 桌面应用和 Linux 服务会自行启动服务器，再执行一次 `ollama serve` 可能因端口 11434 已被占用而失败。
+- **下载了内存放不下的标签。** 把 `ollama list` 显示的大小与可用显存或内存对比，并用 `ollama ps` 查看 CPU/GPU 分配。
+- **以为下载可以离线进行。** 模型下载完成后 Ollama 可以离线运行，但 `ollama pull` 需要网络连接，云端模型还需要联网和登录。
+- **没注意到默认的 4k 上下文。** 显存低于 24 GiB 时默认是 4096 个 token，长提示词和智能体工具可能会超出；可用 `OLLAMA_CONTEXT_LENGTH` 或 `num_ctx` 调大。
+- macOS：`~/.ollama/models`。Linux（以服务方式安装）：`/usr/share/ollama/.ollama/models`。Windows：`C:\\Users\\%username%\\.ollama\\models`，位于 `%USERPROFILE%\\.ollama` 文件夹内。设置 `OLLAMA_MODELS` 可改用其他目录（来源：Ollama FAQ）。
+- `ollama pull <model>:<tag>` 会把 Ollama 模型库中的模型下载到你的机器，供 `ollama run` 使用。不带标签时使用 `latest`。再次运行即可更新模型；同样的操作通过 HTTP 对应 `POST /api/pull`。
+- 对每个想更新的模型再次运行 `ollama pull <model>:<tag>`（[It\'s FOSS](https://itsfoss.com/ollama-commands/) 介绍了这种做法）。
+- 使用 `ollama ps`：它会列出已加载的模型及其大小、CPU/GPU 分配和上下文长度。默认情况下，模型在闲置 5 分钟后卸载（`OLLAMA_KEEP_ALIVE`）。
+- 可以，只要内存放得下。`OLLAMA_MAX_LOADED_MODELS` 限制数量（默认每块 GPU 3 个，CPU 推理为 3 个），每个已加载的模型各自占用内存。
+- 默认值取决于显存（低于 24 GiB 为 4k，24 GiB 起为 32k，48 GiB 起为 256k）。可用 `OLLAMA_CONTEXT_LENGTH=8192 ollama serve` 启动服务器，在 Modelfile 中设置 `PARAMETER num_ctx`，或在 `ollama run` 中使用 `/set parameter num_ctx 8192`。
+- GGUF 是量化模型使用的单文件格式。除模型库中的模型外，也可以在 Modelfile 的 `FROM` 行中基于 GGUF 文件或 Safetensors 目录构建模型（[Modelfile 参考](https://docs.ollama.com/modelfile)）。
+- 把模型目录复制到另一台电脑的相同位置是一种常见做法；用 `ollama list` 检查结果，如果没有出现，请重新下载该模型。
+- `ollama serve` 会在 `localhost:11434/v1` 提供 OpenAI 兼容 API。把任意 OpenAI SDK 指向该 URL 即可；详见 [OpenAI 兼容 API 指南](/zh/local-llms/local-llm-openai-compatible-api)。
+- [本地 LLM 的 OpenAI 兼容 API](/zh/local-llms/local-llm-openai-compatible-api) -- 在代码中使用 Ollama API。
+- [本地 LLM 前端对比](/zh/local-llms/best-local-llm-frontends) -- 适用于 Ollama 的聊天界面。
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- 命令说明，包括 `ollama launch`、`ollama ps`、`ollama stop` 和 `ollama serve`。
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 模型存放路径、keep-alive、默认上下文窗口、并发和缓存相关变量。
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- 按显存划分的默认上下文长度。
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM、PARAMETER、SYSTEM 和 `ollama show --modelfile`。
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- `POST /api/pull` 端点。
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- 不带子命令的 `ollama` 会打开交互式智能体（2026年7月11日发布）。已核对的最新版本：v0.40.22（2026年12月5日）。
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- llama3.2、qwen3 和 gemma4 的标签名称与下载大小。
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- 介绍通过再次运行 `ollama pull` 来更新模型。
+- Ollama 命令详解 2026：pull、run、list、rm、ps、stop、serve、launch、create，附当前模型标签以及 Modelfile 和环境变量示例。
+- macOS：`~/.ollama/models`。Linux（以服务方式安装）：`/usr/share/ollama/.ollama/models`。Windows：`C:\\Users\\%username%\\.ollama\\models`，位于 `%USERPROFILE%\\.ollama` 文件夹内。设置 `OLLAMA_MODELS` 可改用其他目录（来源：Ollama FAQ）。
+- `ollama pull <model>:<tag>` 会把 Ollama 模型库中的模型下载到你的机器，供 `ollama run` 使用。不带标签时使用 `latest`。再次运行即可更新模型；同样的操作通过 HTTP 对应 `POST /api/pull`。
+- 对每个想更新的模型再次运行 `ollama pull <model>:<tag>`（[It\'s FOSS](https://itsfoss.com/ollama-commands/) 介绍了这种做法）。
+- 使用 `ollama ps`：它会列出已加载的模型及其大小、CPU/GPU 分配和上下文长度。默认情况下，模型在闲置 5 分钟后卸载（`OLLAMA_KEEP_ALIVE`）。
+- 可以，只要内存放得下。`OLLAMA_MAX_LOADED_MODELS` 限制数量（默认每块 GPU 3 个，CPU 推理为 3 个），每个已加载的模型各自占用内存。
+- 默认值取决于显存（低于 24 GiB 为 4k，24 GiB 起为 32k，48 GiB 起为 256k）。可用 `OLLAMA_CONTEXT_LENGTH=8192 ollama serve` 启动服务器，在 Modelfile 中设置 `PARAMETER num_ctx`，或在 `ollama run` 中使用 `/set parameter num_ctx 8192`。
+- GGUF 是量化模型使用的单文件格式。除模型库中的模型外，也可以在 Modelfile 的 `FROM` 行中基于 GGUF 文件或 Safetensors 目录构建模型（[Modelfile 参考](https://docs.ollama.com/modelfile)）。
+- 把模型目录复制到另一台电脑的相同位置是一种常见做法；用 `ollama list` 检查结果，如果没有出现，请重新下载该模型。
+- `ollama serve` 会在 `localhost:11434/v1` 提供 OpenAI 兼容 API。把任意 OpenAI SDK 指向该 URL 即可；详见 [OpenAI 兼容 API 指南](/zh/local-llms/local-llm-openai-compatible-api)。
+- `ollama pull <model>` -- 下载模型（例如 `ollama pull llama3.2:3b`，据 Ollama 模型库为 2.0 GB）。
+- `ollama run <model>` -- 开始与模型对话。
+- `ollama list`（别名 `ollama ls`）-- 显示所有已下载的模型及其大小。
+- `ollama rm <model>` -- 删除已下载的模型。
+- `ollama ps` -- 显示已加载的模型、内存占用、CPU/GPU 分配和上下文长度。
+- `ollama stop <model>` -- 无需等待 keep-alive 超时，立即从内存中卸载模型。
+- `ollama serve` -- 启动 Ollama 服务器（在 macOS 和 Windows 上由桌面应用自动启动）。
+- `ollama create <name> -f Modelfile` -- 根据 Modelfile 构建自定义模型。
+- `ollama launch` -- 使用 Ollama 模型配置并启动受支持的工具（Claude Code、Codex、OpenCode、VS Code、Droid）。
+- macOS: `~/.ollama/models`. Linux(서비스로 설치한 경우): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`(`%USERPROFILE%\\.ollama` 폴더 안). 다른 디렉터리를 쓰려면 `OLLAMA_MODELS`를 설정합니다(출처: Ollama FAQ).
+- `ollama pull <model>:<tag>`는 Ollama 라이브러리의 모델을 내 컴퓨터로 내려받아 `ollama run`에서 쓸 수 있게 합니다. 태그를 생략하면 `latest`입니다. 다시 실행하면 모델이 업데이트되며, 같은 동작을 HTTP에서는 `POST /api/pull`로 사용할 수 있습니다.
+- 다운로드한 모델을 업데이트하려면 어떻게 하나요?
+- 업데이트할 모델마다 `ollama pull <model>:<tag>`를 다시 실행합니다([It\'s FOSS](https://itsfoss.com/ollama-commands/)에서 이 방법을 설명합니다).
+- 실행 중인 모델의 메모리 사용량은 어떻게 확인하나요?
+- `ollama ps`를 사용합니다. 로드된 모델의 크기, CPU/GPU 분배, 컨텍스트 길이가 표시됩니다. 기본적으로 5분 동안 사용하지 않으면 모델이 해제됩니다(`OLLAMA_KEEP_ALIVE`).
+- 메모리에 들어가는 한 가능합니다. `OLLAMA_MAX_LOADED_MODELS`가 개수를 제한하며(기본값은 GPU당 3개, CPU 추론은 3개), 로드된 모델은 각각 자체 메모리를 사용합니다.
+- 기본값은 VRAM에 따라 달라집니다(24 GiB 미만 4k, 24 GiB부터 32k, 48 GiB부터 256k). `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`로 서버를 시작하거나, Modelfile에 `PARAMETER num_ctx`를 지정하거나, `ollama run` 안에서 `/set parameter num_ctx 8192`를 사용합니다.
+- GGUF와 다른 모델 형식은 무엇이 다른가요?
+- GGUF는 양자화된 모델을 위한 단일 파일 형식입니다. 라이브러리 모델 외에도 Modelfile의 `FROM` 줄로 GGUF 파일이나 Safetensors 디렉터리에서 모델을 만들 수 있습니다([Modelfile 참조](https://docs.ollama.com/modelfile)).
+- 모델 디렉터리를 다른 컴퓨터의 같은 위치로 복사하는 것이 일반적인 방법입니다. `ollama list`로 결과를 확인하고, 보이지 않으면 모델을 다시 받으십시오.
+- 내 애플리케이션에서 Ollama 모델을 사용하려면 어떻게 하나요?
+- `ollama serve`는 `localhost:11434/v1`에서 OpenAI 호환 API를 제공합니다. 아무 OpenAI SDK나 이 URL로 지정하면 됩니다. 자세한 내용은 [OpenAI 호환 API 가이드](/ko/local-llms/local-llm-openai-compatible-api)를 참조하십시오.
+- Ollama는 명령줄 도구이며, 몇 가지 명령만으로 일상적인 사용 대부분을 처리할 수 있습니다: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop`, `ollama serve`. 이 가이드는 `ollama launch`, Modelfile, 양자화 태그, 임베딩, 서버 동작을 바꾸는 환경 변수도 다룹니다. Ollama v0.32.0(2026년 7월 11일 출시)부터는 하위 명령 없이 `ollama`만 실행하면 도움말 대신 대화형 에이전
+- Ollama 명령어 2026: pull, run, list, rm, ps, stop, serve, launch, create를 최신 모델 태그와 Modelfile·환경 변수 예제와 함께 설명합니다.
+- **Ollama는 명령줄 도구이며, 몇 가지 명령으로 대부분의 사용을 처리할 수 있습니다: `ollama pull`, `ollama run`, `ollama list`, `ollama rm`, `ollama ps`, `ollama stop`, `ollama serve`. 모델은 `이름:태그` 형식으로 지정하며, 태그가 크기와 양자화를 결정합니다(예: `llama3.2:3b`, Ollama 라이브러리 기준 다운로드 크기 2.0 GB).**
+- Ollama의 핵심 명령은 `ollama pull`(모델 다운로드), `ollama run`(채팅), `ollama list`(설치된 모델 확인), `ollama rm`(삭제), `ollama ps`(로드된 모델 확인), `ollama serve`(API 시작)입니다. `ollama launch`는 지원되는 코딩 도구를 Ollama 모델에 연결합니다.
+- `ollama pull <model>` -- 모델 다운로드(예: `ollama pull llama3.2:3b`, Ollama 라이브러리 기준 2.0 GB).
+- `ollama run <model>` -- 모델과 채팅 시작.
+- `ollama list`(별칭 `ollama ls`) -- 다운로드한 모든 모델과 크기 표시.
+- `ollama rm <model>` -- 다운로드한 모델 삭제.
+- `ollama ps` -- 로드된 모델, 메모리 사용량, CPU/GPU 분배, 컨텍스트 길이 표시.
+- `ollama stop <model>` -- keep-alive 시간을 기다리지 않고 모델을 메모리에서 즉시 해제.
+- `ollama serve` -- Ollama 서버 시작(macOS와 Windows에서는 데스크톱 앱이 자동으로 시작).
+- `ollama create <name> -f Modelfile` -- Modelfile로 사용자 지정 모델 생성.
+- `ollama launch` -- 지원되는 도구(Claude Code, Codex, OpenCode, VS Code, Droid)를 Ollama 모델로 설정하고 실행.
+- **`ollama list`**(별칭 `ollama ls`) -- 다운로드한 모델, 디스크 사용량, 수정 날짜 표시.
+- **`ollama pull <model>`** -- 이름과 태그로 모델 다운로드(예: `ollama pull qwen3:8b`).
+- **`ollama run <model>`** -- 모델과 채팅 세션 시작.
+- **`ollama rm <model>`** -- 모델을 삭제하고 디스크 공간 확보.
+- **`ollama ps`** -- 로드된 모델, 메모리 사용량, CPU/GPU 분배, 컨텍스트 길이 표시(메모리 문제 진단에 유용).
+- **`ollama stop <model>`** -- 모델을 메모리에서 즉시 해제(keep-alive 기본값은 5분).
+- **`ollama serve`** -- REST API 서버 시작(보통 데스크톱 앱이나 Linux 서비스가 자동으로 수행).
+- **`ollama launch`** -- 지원되는 외부 도구(Claude Code, Codex, OpenCode, VS Code, Droid)를 Ollama 모델로 설정하고 실행.
+- **`ollama signin` / `ollama signout`** -- ollama.com 로그인/로그아웃. 클라우드 모델에 필요합니다.
+- **`ollama show --modelfile <model>`** -- 설치된 모델의 Modelfile 출력.
+- **`ollama help`** -- 사용 가능한 모든 명령 표시.
+- Ollama 명령 수명 주기: pull은 모델을 다운로드하고(llama3.2:3b는 약 2.0 GB), run은 대화형 채팅을 시작하며, list는 설치된 모델을 보여 주고, rm은 디스크 공간을 확보합니다.
+- **Ollama의 모델 관리는 명령으로 이루어지며, `이름:태그`가 정확한 빌드를 지정합니다.** 태그 없이 `ollama pull llama3.2`를 실행하면 `latest` 태그를 받으며, llama3.2에서는 3B 버전입니다(Ollama 라이브러리 기준 2.0 GB).
+- 이미 가진 모델을 업데이트하려면 `ollama pull <model>`을 다시 실행합니다([It\'s FOSS](https://itsfoss.com/ollama-commands/)에 설명되어 있습니다). 같은 동작을 HTTP에서는 `POST /api/pull`로 사용할 수 있습니다([Ollama API 문서](https://docs.ollama.com/api/pull)).
+- # 설치된 모델 목록 보기\nollama list\n\n# 모델 다운로드(이름:태그로 크기와 양자화 선택)\nollama pull llama3.2:3b               # 2.0 GB\nollama pull qwen3:8b                  # 5.2 GB\nollama pull gemma4:e4b-it-q4_K_M      # 4-bit, 6.6 GB\nollama pull gemma4:e4b-it-q8_0        # 8-bit, 9.0 GB\n\n# 설치된 모델의 Modelfile 보기\nollama 
+- **터미널에서는 `ollama run`, 애플리케이션에서는 서버를 사용합니다.** 서버는 기본적으로 127.0.0.1:11434에서 수신하며, 주소는 `OLLAMA_HOST`로 바꿀 수 있습니다([Ollama FAQ](https://docs.ollama.com/faq)).
+- # 1. 대화형 채팅(/bye로 종료)\nollama run llama3.2:3b\n\n# 2. 한 번만 묻기\nollama run llama3.2:3b "GGUF를 한 문장으로 설명해 줘"\n\n# 3. 서버 시작(macOS와 Windows에서는 데스크톱 앱이 수행)\nollama serve\n# 기본 API: http://localhost:11434/api/...  OpenAI 호환 API: http://localhost:11434/v1/...\n\n# 4. 다른 터미널에서 OpenAI 호환 엔드포인트 호출\ncurl http:
+- **Modelfile은 Dockerfile과 비슷한 설정 파일로, 기본 모델에 시스템 프롬프트와 매개변수를 더해 사용자 지정 모델을 정의합니다.**
+- VRAM이 24 GiB 미만인 컴퓨터에서 Ollama의 기본 컨텍스트 창은 4096토큰입니다. Modelfile의 `PARAMETER num_ctx` 또는 서버의 `OLLAMA_CONTEXT_LENGTH`로 바꿀 수 있습니다([컨텍스트 길이 문서](https://docs.ollama.com/context-length)). 컨텍스트가 클수록 메모리가 더 필요합니다.
+- # Modelfile이라는 파일 생성\nFROM llama3.2:3b\n\n# 시스템 프롬프트 추가\nSYSTEM """\nYou are a helpful expert in machine learning.\nAlways explain complex concepts in simple terms.\n"""\n\n# 파라미터 조정\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER num_ctx 8192\n\n# 커스텀 모델 빌드\nollama create ml-expert -f Mo
+- **양자화는 모델 가중치를 더 적은 비트로 저장해 다운로드 크기와 메모리 사용량을 줄이는 방법입니다.** 아래 표는 [Ollama 라이브러리](https://ollama.com/library/gemma4/tags)에 표시된 Gemma 4 E4B 태그로, 태그에 따라 크기가 얼마나 달라지는지 보여 줍니다.
+- 비트 수가 적은 태그는 크기가 작지만 출력 품질이 다소 떨어질 수 있습니다. 정도는 모델과 작업에 따라 다르며, PromptQuorum은 여기서 이를 측정하지 않았습니다.
+- **임베딩은 텍스트를 숫자 벡터로 표현한 것으로, 검색 증강(RAG)과 의미 검색에 사용됩니다.**
+- # 임베딩 모델 받기\nollama pull nomic-embed-text\n\n# OpenAI 호환 엔드포인트로 임베딩 생성\ncurl http://localhost:11434/v1/embeddings \\\n  -H "Content-Type: application/json" \\\n  -d \'{"model": "nomic-embed-text", "input": "The quick brown fox jumps"}\'\n\n# 또는 CLI에서(출력은 JSON 배열)\necho "Hello world" | ollama run nom
+- **환경 변수로 서버 동작을 바꿀 수 있습니다.** `ollama serve --help`를 실행하면 사용 중인 버전이 지원하는 변수를 볼 수 있습니다.
+- `OLLAMA_HOST` -- 바인딩 주소(기본값 `127.0.0.1:11434`). `0.0.0.0:11434`로 설정하면 같은 네트워크의 다른 기기에서 API에 접근할 수 있습니다.
+- `OLLAMA_MODELS` -- 모델 저장 위치(기본 경로는 저장 위치 FAQ 참조).
+- `OLLAMA_KEEP_ALIVE` -- 마지막 요청 후 모델을 로드된 상태로 유지하는 시간(기본값 5분).
+- `OLLAMA_CONTEXT_LENGTH` -- 기본 컨텍스트 창(토큰 수). 기본값은 VRAM에 따라 달라집니다(24 GiB 미만 4k, 24 GiB부터 32k, 48 GiB부터 256k).
+- `OLLAMA_NUM_PARALLEL` -- 모델당 병렬 요청 수(설정하지 않으면 대부분의 백엔드에서 1이며, 병렬 수가 늘면 메모리도 더 필요).
+- `OLLAMA_MAX_LOADED_MODELS` -- 동시에 로드할 수 있는 최대 모델 수(메모리에 들어간다면 기본값은 GPU당 3개, CPU 추론은 3개).
+- `OLLAMA_FLASH_ATTENTION` -- `1`이면 Flash Attention을 강제로 켜고 `0`이면 끕니다(보통은 Ollama가 스스로 판단).
+- `OLLAMA_KV_CACHE_TYPE` -- K/V 캐시 양자화: `f16`(기본값), `q8_0`, `q4_0`. Flash Attention이 필요합니다.
+- **태그를 생략함.** `ollama pull llama3.2`는 `latest` 태그, 즉 가장 큰 모델이 아닌 3B 버전을 받습니다. 크기를 알 수 있도록 `llama3.2:3b`나 `qwen3:8b`처럼 태그를 명시하십시오.
+- **`ollama`만 입력하면 도움말이 나온다고 생각함.** v0.32.0부터 하위 명령 없는 `ollama`는 대화형 에이전트를 엽니다. 명령 목록은 `ollama help`로 확인합니다.
+- **서버가 이미 실행 중인데 `ollama serve`를 실행함.** 데스크톱 앱과 Linux 서비스가 서버를 직접 시작하므로, 두 번째 `ollama serve`는 11434 포트가 사용 중이어서 실패할 수 있습니다.
+- **메모리에 맞지 않는 태그를 받음.** `ollama list`에 표시된 크기를 남은 VRAM 또는 RAM과 비교하고, `ollama ps`로 CPU/GPU 분배를 확인하십시오.
+- **다운로드가 오프라인에서도 된다고 생각함.** 모델을 받은 뒤에는 Ollama를 오프라인으로 쓸 수 있지만, `ollama pull`에는 네트워크 연결이 필요하며 클라우드 모델은 인터넷과 로그인이 필요합니다.
+- **기본 4k 컨텍스트를 놓침.** VRAM이 24 GiB 미만이면 기본값이 4096토큰이라 긴 프롬프트나 에이전트 도구에서는 부족할 수 있습니다. `OLLAMA_CONTEXT_LENGTH` 또는 `num_ctx`로 늘리십시오.
+- macOS: `~/.ollama/models`. Linux(서비스로 설치한 경우): `/usr/share/ollama/.ollama/models`. Windows: `C:\\Users\\%username%\\.ollama\\models`(`%USERPROFILE%\\.ollama` 폴더 안). 다른 디렉터리를 쓰려면 `OLLAMA_MODELS`를 설정합니다(출처: Ollama FAQ).
+- `ollama pull <model>:<tag>`는 Ollama 라이브러리의 모델을 내 컴퓨터로 내려받아 `ollama run`에서 쓸 수 있게 합니다. 태그를 생략하면 `latest`입니다. 다시 실행하면 모델이 업데이트되며, 같은 동작을 HTTP에서는 `POST /api/pull`로 사용할 수 있습니다.
+- 다운로드한 모델을 업데이트하려면 어떻게 하나요?
+- 업데이트할 모델마다 `ollama pull <model>:<tag>`를 다시 실행합니다([It\'s FOSS](https://itsfoss.com/ollama-commands/)에서 이 방법을 설명합니다).
+- 실행 중인 모델의 메모리 사용량은 어떻게 확인하나요?
+- `ollama ps`를 사용합니다. 로드된 모델의 크기, CPU/GPU 분배, 컨텍스트 길이가 표시됩니다. 기본적으로 5분 동안 사용하지 않으면 모델이 해제됩니다(`OLLAMA_KEEP_ALIVE`).
+- 메모리에 들어가는 한 가능합니다. `OLLAMA_MAX_LOADED_MODELS`가 개수를 제한하며(기본값은 GPU당 3개, CPU 추론은 3개), 로드된 모델은 각각 자체 메모리를 사용합니다.
+- 기본값은 VRAM에 따라 달라집니다(24 GiB 미만 4k, 24 GiB부터 32k, 48 GiB부터 256k). `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`로 서버를 시작하거나, Modelfile에 `PARAMETER num_ctx`를 지정하거나, `ollama run` 안에서 `/set parameter num_ctx 8192`를 사용합니다.
+- GGUF와 다른 모델 형식은 무엇이 다른가요?
+- GGUF는 양자화된 모델을 위한 단일 파일 형식입니다. 라이브러리 모델 외에도 Modelfile의 `FROM` 줄로 GGUF 파일이나 Safetensors 디렉터리에서 모델을 만들 수 있습니다([Modelfile 참조](https://docs.ollama.com/modelfile)).
+- 모델 디렉터리를 다른 컴퓨터의 같은 위치로 복사하는 것이 일반적인 방법입니다. `ollama list`로 결과를 확인하고, 보이지 않으면 모델을 다시 받으십시오.
+- 내 애플리케이션에서 Ollama 모델을 사용하려면 어떻게 하나요?
+- `ollama serve`는 `localhost:11434/v1`에서 OpenAI 호환 API를 제공합니다. 아무 OpenAI SDK나 이 URL로 지정하면 됩니다. 자세한 내용은 [OpenAI 호환 API 가이드](/ko/local-llms/local-llm-openai-compatible-api)를 참조하십시오.
+- [로컬 LLM용 OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 코드에서 Ollama API 사용하기.
+- [로컬 LLM 프런트엔드 비교](/ko/local-llms/best-local-llm-frontends) -- Ollama용 채팅 UI.
+- Ollama. "CLI reference." [docs.ollama.com/cli](https://docs.ollama.com/cli) -- `ollama launch`, `ollama ps`, `ollama stop`, `ollama serve` 등 명령 설명.
+- Ollama. "FAQ." [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 모델 저장 경로, keep-alive, 기본 컨텍스트 창, 동시성, 캐시 관련 변수.
+- Ollama. "Context length." [docs.ollama.com/context-length](https://docs.ollama.com/context-length) -- VRAM별 기본 컨텍스트 길이.
+- Ollama. "Modelfile reference." [docs.ollama.com/modelfile](https://docs.ollama.com/modelfile) -- FROM, PARAMETER, SYSTEM, `ollama show --modelfile`.
+- Ollama. "Pull a model (API)." [docs.ollama.com/api/pull](https://docs.ollama.com/api/pull) -- `POST /api/pull` 엔드포인트.
+- Ollama. "Ollama v0.32.0 release notes." [github.com/ollama/ollama/releases/tag/v0.32.0](https://github.com/ollama/ollama/releases/tag/v0.32.0) -- 하위 명령 없는 `ollama`가 대화형 에이전트를 엽니다(2026년 7월 11일 출시). 확인한 최신 릴리스: v0.40.22(2026년 12월 5일).
+- Ollama. "Model library." [ollama.com/library](https://ollama.com/library) -- llama3.2, qwen3, gemma4의 태그 이름과 다운로드 크기.
+- It\'s FOSS. "Must Know Ollama Commands for Managing LLMs locally." [itsfoss.com/ollama-commands](https://itsfoss.com/ollama-commands) -- `ollama pull`을 다시 실행해 모델을 업데이트하는 방법을 설명합니다.
+- `ollama pull <model>` -- 모델 다운로드(예: `ollama pull llama3.2:3b`, Ollama 라이브러리 기준 2.0 GB).
+- `ollama run <model>` -- 모델과 채팅 시작.
+- `ollama list`(별칭 `ollama ls`) -- 다운로드한 모든 모델과 크기 표시.
+- `ollama rm <model>` -- 다운로드한 모델 삭제.
+- `ollama ps` -- 로드된 모델, 메모리 사용량, CPU/GPU 분배, 컨텍스트 길이 표시.
+- `ollama stop <model>` -- keep-alive 시간을 기다리지 않고 모델을 메모리에서 즉시 해제.
+- `ollama serve` -- Ollama 서버 시작(macOS와 Windows에서는 데스크톱 앱이 자동으로 시작).
+- `ollama create <name> -f Modelfile` -- Modelfile로 사용자 지정 모델 생성.
+- `ollama launch` -- 지원되는 도구(Claude Code, Codex, OpenCode, VS Code, Droid)를 Ollama 모델로 설정하고 실행.
