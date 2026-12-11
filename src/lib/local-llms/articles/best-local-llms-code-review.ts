@@ -15,12 +15,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-15",
     "last_seo_review": "2026-12-11",
-    "seoTitle": "Best Local LLMs for Code Review 2026: What the Scores Show",
-    "intro": "**No public benchmark measures how well local models review code, so this page lists open-weights coding models with their licences, sizes and vendor-reported agentic-coding scores instead of a ranking.** Qwen3.6-35B-A3B (73.4 on SWE-bench Verified, per Qwen) and Devstral Small 2 (68.0, per Mistral) publish scores on their model cards; try them on your own diffs.",
+    "seoTitle": "Local LLMs for Code Review 2026: Models, Licences, Reported Scores",
+    "intro": "**We found no public benchmark that measures how well local models review code, so this page lists open-weights coding models with their licences, sizes and vendor-reported agentic-coding scores instead of a ranking.** Four of the cards we checked list a SWE-bench Verified score: Qwen3.6-35B-A3B (73.4, per Qwen), Qwen3-Coder-Next (70.6, per Qwen), Devstral Small 2 (68.0, per Mistral) and gpt-oss-20b (53.2, per OpenAI's card), each with its own scaffold or settings; try two or three on your own diffs.",
     "metaDescription": "Local coding models for code review: licences, sizes, Ollama downloads and vendor-reported SWE-bench scores, plus what those scores do not measure.",
     "heroImage": "/images/best-local-llms-code-review-hero-en.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**No public benchmark measures how well local models review code, so this page lists open-weights coding models with their licences, sizes and vendor-reported agentic-coding scores instead of a ranking.** Qwen3.6-35B-A3B (73.4 on SWE-bench Verified, per Qwen) and Devstral Small 2 (68.0, per Mistral) publish scores on their model cards; try them on your own diffs.",
+    "leadAnswerBlock": "**We found no public benchmark that measures how well local models review code, so this page lists open-weights coding models with their licences, sizes and vendor-reported agentic-coding scores instead of a ranking.** Four of the cards we checked list a SWE-bench Verified score: Qwen3.6-35B-A3B (73.4, per Qwen), Qwen3-Coder-Next (70.6, per Qwen), Devstral Small 2 (68.0, per Mistral) and gpt-oss-20b (53.2, per OpenAI's card), each with its own scaffold or settings; try two or three on your own diffs.",
     "audience": "Developers familiar with Ollama or LM Studio optimizing local LLM workflows",
     "readTime": "8 min read",
     "educationalLevel": "Intermediate",
@@ -71,7 +71,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "No public benchmark measures code review quality for local models, so this page compares open-weights coding models by licence, size and the SWE-bench scores their makers report, and recommends testing two or three on your own diffs."
+            "text": "We found no public benchmark that measures code review quality for local models, so this page compares open-weights coding models by licence, size and the SWE-bench scores their makers report, and recommends testing two or three on your own diffs."
           },
           {
             "type": "plain-terms",
@@ -82,7 +82,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**No review benchmark:** the scores below measure agents resolving GitHub issues (SWE-bench), reported by the model makers. We did not run them.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B total / 3B active parameters, 73.4 on SWE-bench Verified per Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B parameters, 68.0 on SWE-bench Verified per Mistral; 15 GB Ollama download.",
-          "**Scaffolds differ:** each vendor used its own agent setup, so the two scores are not a head-to-head result.",
+          "**Scaffolds differ:** each vendor used its own agent setup, so 73.4, 70.6, 68.0 and 53.2 are not a head-to-head result.",
           "**Memory:** Ollama downloads for the listed models range from 14 GB to 65 GB; context length adds to that.",
           "**Method:** try two or three models on your own diffs and compare the findings by hand.",
           "**Role:** treat model output as suggestions; a human still reviews and tests the change."
@@ -118,21 +118,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Parameters": "80B / 3B active",
             "Licence": "Apache 2.0",
             "Ollama download": "52 GB",
-            "Reported score": "—"
+            "Reported score": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "Model": "gpt-oss-20b",
             "Parameters": "21B / 3.6B active",
             "Licence": "Apache 2.0",
             "Ollama download": "14 GB",
-            "Reported score": "—"
+            "Reported score": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "Model": "gpt-oss-120b",
             "Parameters": "117B / 5.1B active",
             "Licence": "Apache 2.0",
             "Ollama download": "65 GB",
-            "Reported score": "—"
+            "Reported score": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "Model": "Qwen2.5-Coder-32B",
@@ -156,16 +156,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama download",
           "Reported score"
         ],
-        "note": "\"—\" means the model card we cite shows no score table. SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; scores come from each vendor and use different agent scaffolds. Dates and sources are listed under Sources."
+        "note": "\"—\" means the card we cite shows no SWE-bench score. The gpt-oss cells repeat entries from the Hugging Face cards (20b with reasoning set to medium). SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; scores come from each vendor and use different agent scaffolds. Dates and sources are listed under Sources."
       },
       "scores": {
         "id": "scores",
         "title": "What the Scores Measure",
         "items": [
           "**Task:** SWE-bench Verified measures whether an agent resolves real GitHub issues in a test harness ([swebench.com](https://www.swebench.com/)). It does not measure how many bugs a model finds when it reviews a diff.",
-          "**Source and harness:** Qwen reports its scores with an internal agent scaffold (bash and file-edit tools, 200K context), per the Qwen3.6-35B-A3B model card. Mistral publishes the 68.0 figure for Devstral Small 2 on its own card. Harnesses differ, so do not compare the two as equals.",
+          "**Source and harness:** Qwen reports its Qwen3.6-35B-A3B scores with an internal agent scaffold (bash and file-edit tools, 200K context), per that model card. Mistral publishes 68.0 for Devstral Small 2 on its own card, and the Qwen3-Coder-Next card lists 70.6. The 70.6, 73.4 and 68.0 figures come from different scaffolds, so do not compare them as equals.",
           "**Newer is not always higher:** on the same Qwen card, Qwen3.5-27B is listed at 75.0 on SWE-bench Verified, above Qwen3.6-35B-A3B at 73.4.",
-          "**Not coding-specific:** gpt-oss-20b and gpt-oss-120b are general reasoning models from OpenAI; we cite no coding score for them.",
+          "**Not coding-specific:** gpt-oss-20b and gpt-oss-120b are general reasoning models from OpenAI. Their Hugging Face cards list evaluation results, including SWE-bench Verified 53.2 for gpt-oss-20b (reasoning set to medium) and SWE-bench Pro 16.2 for gpt-oss-120b; we did not check the settings behind the 120b figure.",
           "**Older models:** Qwen2.5-Coder-32B (Apache 2.0) and Llama 3.3 70B (Llama 3.3 Community Licence) are kept as reference points; we cite no score for them.",
           "**Licences:** Apache 2.0 permits commercial use, modification and redistribution under its conditions, such as keeping notices. The Llama 3.3 Community Licence has its own terms; read the licence text, this is not legal advice."
         ]
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollama listens on 127.0.0.1 by default. If you set `OLLAMA_HOST=0.0.0.0` to share it, the API has no authentication: anyone who can reach the port can use it. Keep it behind a firewall or an authenticating proxy."
+        "note": "Ollama listens on 127.0.0.1 by default. If you set `OLLAMA_HOST=0.0.0.0` to share it, be aware that Ollama's local API does not require authentication ([docs](https://docs.ollama.com/api/authentication)): anyone who can reach the port can use it. Keep it behind a firewall or an authenticating proxy."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Which local model is best for code review?",
-            "a": "No public benchmark ranks local models on code review, so we do not name a winner. Of the models listed, two publish SWE-bench Verified scores on the cards we checked: Qwen3.6-35B-A3B (73.4, per Qwen) and Devstral Small 2 (68.0, per Mistral), measured with different scaffolds. Test two or three on your own diffs."
+            "a": "We found no public benchmark that ranks local models on code review, so we do not name a winner. Four of the cards we checked list a SWE-bench Verified score: Qwen3.6-35B-A3B (73.4, per Qwen), Qwen3-Coder-Next (70.6, per Qwen), Devstral Small 2 (68.0, per Mistral) and gpt-oss-20b (53.2, per OpenAI's card), measured with different scaffolds or settings. Test two or three on your own diffs."
           },
           {
             "q": "Is a SWE-bench score a code review score?",
@@ -269,7 +269,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- Default download sizes of the listed models (retrieved 2026-12-11).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- Default context length by VRAM (retrieved 2026-12-11).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, released 2026-12-05.",
-          "[SWE-bench](https://www.swebench.com/) -- Description of the SWE-bench benchmark."
+          "[SWE-bench](https://www.swebench.com/) -- Description of the SWE-bench benchmark.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Licence and model details for Qwen2.5-Coder-32B-Instruct (retrieved 2026-12-11).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Licence and terms for Llama 3.3 70B Instruct (gated access; retrieved 2026-12-11)."
         ]
       }
     },
@@ -329,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Which local model is best for code review?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No public benchmark ranks local models on code review, so we do not name a winner. Of the models listed, two publish SWE-bench Verified scores on the cards we checked: Qwen3.6-35B-A3B (73.4, per Qwen) and Devstral Small 2 (68.0, per Mistral), measured with different scaffolds. Test two or three on your own diffs."
+            "text": "We found no public benchmark that ranks local models on code review, so we do not name a winner. Four of the cards we checked list a SWE-bench Verified score: Qwen3.6-35B-A3B (73.4, per Qwen), Qwen3-Coder-Next (70.6, per Qwen), Devstral Small 2 (68.0, per Mistral) and gpt-oss-20b (53.2, per OpenAI's card), measured with different scaffolds or settings. Test two or three on your own diffs."
           }
         },
         {
@@ -485,12 +487,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "LLM locales para revisión de código en 2026: modelos, licencias y puntuaciones publicadas",
-    "seoTitle": "Mejores LLM locales para revisión de código 2026: puntuaciones",
-    "intro": "**Ningún benchmark público mide cómo revisan código los modelos locales, así que esta página enumera modelos de código de pesos abiertos con su licencia, tamaño y las puntuaciones de agentes que publican sus fabricantes, sin establecer un ranking.** Qwen3.6-35B-A3B (73.4 en SWE-bench Verified según Qwen) y Devstral Small 2 (68.0 según Mistral) publican puntuaciones en sus fichas; pruébalos con tus propios diffs.",
+    "seoTitle": "LLM locales para revisión de código 2026: modelos, licencias, puntuaciones",
+    "intro": "**No encontramos ningún benchmark público que mida cómo revisan código los modelos locales, así que esta página enumera modelos de código de pesos abiertos con su licencia, tamaño y las puntuaciones de agentes que publican sus fabricantes, sin establecer un ranking.** En cuatro de las fichas que comprobamos figura una puntuación SWE-bench Verified: Qwen3.6-35B-A3B (73.4 según Qwen), Qwen3-Coder-Next (70.6 según Qwen), Devstral Small 2 (68.0 según Mistral) y gpt-oss-20b (53.2 según la ficha de OpenAI), cada una con su propio entorno o ajustes; prueba dos o tres con tus propios diffs.",
     "metaDescription": "Modelos de código locales para revisión de código: licencias, tamaños, descargas en Ollama y puntuaciones SWE-bench de los fabricantes, y lo que no miden.",
     "heroImage": "/images/best-local-llms-code-review-hero-es.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**Ningún benchmark público mide cómo revisan código los modelos locales, así que esta página enumera modelos de código de pesos abiertos con su licencia, tamaño y las puntuaciones de agentes que publican sus fabricantes, sin establecer un ranking.** Qwen3.6-35B-A3B (73.4 en SWE-bench Verified según Qwen) y Devstral Small 2 (68.0 según Mistral) publican puntuaciones en sus fichas; pruébalos con tus propios diffs.",
+    "leadAnswerBlock": "**No encontramos ningún benchmark público que mida cómo revisan código los modelos locales, así que esta página enumera modelos de código de pesos abiertos con su licencia, tamaño y las puntuaciones de agentes que publican sus fabricantes, sin establecer un ranking.** En cuatro de las fichas que comprobamos figura una puntuación SWE-bench Verified: Qwen3.6-35B-A3B (73.4 según Qwen), Qwen3-Coder-Next (70.6 según Qwen), Devstral Small 2 (68.0 según Mistral) y gpt-oss-20b (53.2 según la ficha de OpenAI), cada una con su propio entorno o ajustes; prueba dos o tres con tus propios diffs.",
     "readTime": "8 min de lectura",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -540,7 +542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Ningún benchmark público mide la calidad de revisión de código de los modelos locales; esta página compara modelos de código de pesos abiertos por licencia, tamaño y puntuaciones SWE-bench de sus fabricantes, y recomienda probar dos o tres con tus propios diffs."
+            "text": "No encontramos ningún benchmark público que mida la calidad de revisión de código de los modelos locales; esta página compara modelos de código de pesos abiertos por licencia, tamaño y puntuaciones SWE-bench de sus fabricantes, y recomienda probar dos o tres con tus propios diffs."
           },
           {
             "type": "plain-terms",
@@ -551,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sin benchmark de revisión:** las puntuaciones de abajo miden agentes que resuelven issues de GitHub (SWE-bench), publicadas por los fabricantes. No las hemos ejecutado.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B parámetros en total / 3B activos, 73.4 en SWE-bench Verified según Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B parámetros, 68.0 en SWE-bench Verified según Mistral; descarga de 15 GB en Ollama.",
-          "**Montajes distintos:** cada fabricante usó su propio agente, por lo que las dos puntuaciones no son un duelo directo.",
+          "**Entornos distintos:** cada fabricante usó su propio agente; 73.4, 70.6, 68.0 y 53.2 no son un resultado cara a cara.",
           "**Memoria:** las descargas de Ollama de los modelos listados van de 14 GB a 65 GB; la longitud de contexto se suma.",
           "**Método:** prueba dos o tres modelos con tus propios diffs y compara los hallazgos a mano.",
           "**Papel:** trata la salida como sugerencias; una persona sigue revisando y probando el cambio."
@@ -587,21 +589,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Parámetros": "80B / 3B active",
             "Licencia": "Apache 2.0",
             "Descarga en Ollama": "52 GB",
-            "Puntuación publicada": "—"
+            "Puntuación publicada": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "Modelo": "gpt-oss-20b",
             "Parámetros": "21B / 3.6B active",
             "Licencia": "Apache 2.0",
             "Descarga en Ollama": "14 GB",
-            "Puntuación publicada": "—"
+            "Puntuación publicada": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "Modelo": "gpt-oss-120b",
             "Parámetros": "117B / 5.1B active",
             "Licencia": "Apache 2.0",
             "Descarga en Ollama": "65 GB",
-            "Puntuación publicada": "—"
+            "Puntuación publicada": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "Modelo": "Qwen2.5-Coder-32B",
@@ -625,16 +627,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Descarga en Ollama",
           "Puntuación publicada"
         ],
-        "note": "«—» significa que la ficha citada no muestra tabla de puntuaciones. SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; las puntuaciones son de cada fabricante y usan agentes distintos. Las fechas y fuentes están en Fuentes."
+        "note": "«—» significa que la ficha citada no muestra ninguna puntuación SWE-bench. Las celdas de gpt-oss reproducen entradas de las fichas de Hugging Face (20b con razonamiento en medium). SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; las puntuaciones son de cada fabricante y usan agentes distintos. Las fechas y fuentes están en Fuentes."
       },
       "scores": {
         "id": "scores",
         "title": "Qué miden las puntuaciones",
         "items": [
           "**Tarea:** SWE-bench Verified mide si un agente resuelve issues reales de GitHub en un entorno de pruebas ([swebench.com](https://www.swebench.com/)). No mide cuántos errores encuentra un modelo al revisar un diff.",
-          "**Fuente y entorno:** según la ficha de Qwen3.6-35B-A3B, Qwen publica sus puntuaciones con un agente interno (herramientas de bash y edición de archivos, contexto de 200K). Mistral publica el 68.0 de Devstral Small 2 en su propia ficha. Los entornos difieren, así que no compares ambos como equivalentes.",
+          "**Fuente y entorno:** según la ficha de Qwen3.6-35B-A3B, Qwen publica sus puntuaciones con un agente interno (herramientas de bash y edición de archivos, contexto de 200K). Mistral publica el 68.0 de Devstral Small 2 en su propia ficha y la ficha de Qwen3-Coder-Next indica 70.6. Las cifras 70.6, 73.4 y 68.0 proceden de entornos distintos, así que no las compares como equivalentes.",
           "**Más nuevo no siempre es más alto:** en la misma ficha de Qwen, Qwen3.5-27B aparece con 75.0 en SWE-bench Verified, por encima de Qwen3.6-35B-A3B con 73.4.",
-          "**No especializados en código:** gpt-oss-20b y gpt-oss-120b son modelos de razonamiento generales de OpenAI; no citamos ninguna puntuación de código para ellos.",
+          "**No especializados en código:** gpt-oss-20b y gpt-oss-120b son modelos de razonamiento generales de OpenAI. Sus fichas de Hugging Face enumeran resultados de evaluación, entre ellos SWE-bench Verified 53.2 para gpt-oss-20b (razonamiento en medium) y SWE-bench Pro 16.2 para gpt-oss-120b; no comprobamos los ajustes detrás de la cifra del 120b.",
           "**Modelos más antiguos:** Qwen2.5-Coder-32B (Apache 2.0) y Llama 3.3 70B (Llama 3.3 Community License) se mantienen como referencia; no citamos puntuación para ellos.",
           "**Licencias:** Apache 2.0 permite el uso comercial, la modificación y la redistribución bajo sus condiciones, como conservar los avisos. La Llama 3.3 Community License tiene sus propios términos; lee el texto de la licencia, esto no es asesoramiento legal."
         ]
@@ -661,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollama escucha por defecto en 127.0.0.1. Si configuras `OLLAMA_HOST=0.0.0.0` para compartirlo, la API no tiene autenticación: cualquiera que alcance el puerto puede usarla. Mantenla tras un cortafuegos o un proxy con autenticación."
+        "note": "Ollama escucha por defecto en 127.0.0.1. Si configuras `OLLAMA_HOST=0.0.0.0` para compartirlo, ten en cuenta que la API local de Ollama no requiere autenticación ([documentación](https://docs.ollama.com/api/authentication)): cualquiera que alcance el puerto puede usarla. Mantenla tras un cortafuegos o un proxy con autenticación."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -694,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Qué modelo local es mejor para revisar código?",
-            "a": "Ningún benchmark público clasifica modelos locales en revisión de código, así que no nombramos un ganador. De los modelos listados, dos publican puntuaciones SWE-bench Verified en las fichas que comprobamos: Qwen3.6-35B-A3B (73.4 según Qwen) y Devstral Small 2 (68.0 según Mistral), medidas con montajes distintos. Prueba dos o tres con tus diffs."
+            "a": "No encontramos ningún benchmark público que clasifique modelos locales en revisión de código, así que no nombramos un ganador. En cuatro de las fichas que comprobamos figura una puntuación SWE-bench Verified: Qwen3.6-35B-A3B (73.4 según Qwen), Qwen3-Coder-Next (70.6 según Qwen), Devstral Small 2 (68.0 según Mistral) y gpt-oss-20b (53.2 según la ficha de OpenAI), medidas con entornos o ajustes distintos. Prueba dos o tres con tus diffs."
           },
           {
             "q": "¿Es una puntuación SWE-bench una puntuación de revisión de código?",
@@ -738,7 +740,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- Tamaños de descarga predeterminados de los modelos listados (consultado el 2026-12-11).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- Longitud de contexto predeterminada según la VRAM (consultado el 2026-12-11).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, publicada el 2026-12-05.",
-          "[SWE-bench](https://www.swebench.com/) -- Descripción del benchmark SWE-bench."
+          "[SWE-bench](https://www.swebench.com/) -- Descripción del benchmark SWE-bench.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Licencia y detalles del modelo Qwen2.5-Coder-32B-Instruct (consultado el 2026-12-11).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Licencia y condiciones de Llama 3.3 70B Instruct (acceso bajo solicitud; consultado el 2026-12-11)."
         ]
       }
     },
@@ -798,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Qué modelo local es mejor para revisar código?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ningún benchmark público clasifica modelos locales en revisión de código, así que no nombramos un ganador. De los modelos listados, dos publican puntuaciones SWE-bench Verified en las fichas que comprobamos: Qwen3.6-35B-A3B (73.4 según Qwen) y Devstral Small 2 (68.0 según Mistral), medidas con montajes distintos. Prueba dos o tres con tus diffs."
+            "text": "No encontramos ningún benchmark público que clasifique modelos locales en revisión de código, así que no nombramos un ganador. En cuatro de las fichas que comprobamos figura una puntuación SWE-bench Verified: Qwen3.6-35B-A3B (73.4 según Qwen), Qwen3-Coder-Next (70.6 según Qwen), Devstral Small 2 (68.0 según Mistral) y gpt-oss-20b (53.2 según la ficha de OpenAI), medidas con entornos o ajustes distintos. Prueba dos o tres con tus diffs."
           }
         },
         {
@@ -954,12 +958,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "نماذج LLM المحلية لمراجعة الشيفرة في 2026: النماذج والتراخيص والدرجات المعلنة",
-    "seoTitle": "أفضل نماذج LLM المحلية لمراجعة الشيفرة 2026: الدرجات",
-    "intro": "**لا يوجد اختبار عام يقيس جودة مراجعة النماذج المحلية للشيفرة، لذلك تعرض هذه الصفحة نماذج برمجة مفتوحة الأوزان مع تراخيصها وأحجامها ودرجات الوكلاء التي أعلنتها الشركات المطورة، بدل ترتيب.** يعلن Qwen3.6-35B-A3B (القيمة 73.4 في SWE-bench Verified بحسب Qwen) وDevstral Small 2 (القيمة 68.0 بحسب Mistral) درجات في بطاقتيهما؛ جرّبهما على فروق الشيفرة (diffs) الخاصة بك.",
+    "seoTitle": "نماذج LLM المحلية لمراجعة الشيفرة 2026: النماذج والتراخيص والدرجات المعلنة",
+    "intro": "**لم نجد اختبارًا عامًا يقيس جودة مراجعة النماذج المحلية للشيفرة، لذلك تعرض هذه الصفحة نماذج برمجة مفتوحة الأوزان مع تراخيصها وأحجامها ودرجات الوكلاء التي أعلنتها الشركات المطورة، بدل ترتيب.** في أربع من البطاقات التي فحصناها درجة SWE-bench Verified: Qwen3.6-35B-A3B (73.4 بحسب Qwen) وQwen3-Coder-Next (70.6 بحسب Qwen) وDevstral Small 2 (68.0 بحسب Mistral) وgpt-oss-20b (53.2 بحسب بطاقة OpenAI)، ولكلٍّ منها إعداد اختبار خاص؛ جرّب نموذجين أو ثلاثة على فروق الشيفرة (diffs) الخاصة بك.",
     "metaDescription": "نماذج برمجة محلية لمراجعة الشيفرة: التراخيص والأحجام وتنزيلات Ollama ودرجات SWE-bench التي تعلنها الشركات، وما لا تقيسه هذه الدرجات.",
     "heroImage": "/images/best-local-llms-code-review-hero-ar.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**لا يوجد اختبار عام يقيس جودة مراجعة النماذج المحلية للشيفرة، لذلك تعرض هذه الصفحة نماذج برمجة مفتوحة الأوزان مع تراخيصها وأحجامها ودرجات الوكلاء التي أعلنتها الشركات المطورة، بدل ترتيب.** يعلن Qwen3.6-35B-A3B (القيمة 73.4 في SWE-bench Verified بحسب Qwen) وDevstral Small 2 (القيمة 68.0 بحسب Mistral) درجات في بطاقتيهما؛ جرّبهما على فروق الشيفرة (diffs) الخاصة بك.",
+    "leadAnswerBlock": "**لم نجد اختبارًا عامًا يقيس جودة مراجعة النماذج المحلية للشيفرة، لذلك تعرض هذه الصفحة نماذج برمجة مفتوحة الأوزان مع تراخيصها وأحجامها ودرجات الوكلاء التي أعلنتها الشركات المطورة، بدل ترتيب.** في أربع من البطاقات التي فحصناها درجة SWE-bench Verified: Qwen3.6-35B-A3B (73.4 بحسب Qwen) وQwen3-Coder-Next (70.6 بحسب Qwen) وDevstral Small 2 (68.0 بحسب Mistral) وgpt-oss-20b (53.2 بحسب بطاقة OpenAI)، ولكلٍّ منها إعداد اختبار خاص؛ جرّب نموذجين أو ثلاثة على فروق الشيفرة (diffs) الخاصة بك.",
     "readTime": "8 دقائق للقراءة",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -1009,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "لا يوجد اختبار عام يقيس جودة مراجعة الشيفرة للنماذج المحلية؛ لذلك تقارن هذه الصفحة نماذج البرمجة مفتوحة الأوزان بحسب الترخيص والحجم ودرجات SWE-bench التي تعلنها شركاتها، وتوصي بتجربة نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك."
+            "text": "لم نجد اختبارًا عامًا يقيس جودة مراجعة الشيفرة للنماذج المحلية؛ لذلك تقارن هذه الصفحة نماذج البرمجة مفتوحة الأوزان بحسب الترخيص والحجم ودرجات SWE-bench التي تعلنها شركاتها، وتوصي بتجربة نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك."
           },
           {
             "type": "plain-terms",
@@ -1020,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**لا اختبار خاصًّا بالمراجعة:** الدرجات أدناه تقيس وكلاء يحلّون مشكلات GitHub (SWE-bench) وتعلنها الشركات المطورة. لم نشغّلها نحن.",
           "**Qwen3.6-35B-A3B:** ترخيص Apache 2.0، ‏35B معامل إجمالًا / 3B نشطة، والقيمة 73.4 في SWE-bench Verified بحسب Qwen.",
           "**Devstral Small 2:** ترخيص Apache 2.0، ‏24B معامل، والقيمة 68.0 في SWE-bench Verified بحسب Mistral؛ تنزيل Ollama بحجم 15 GB.",
-          "**اختلاف بيئات الاختبار:** استخدمت كل شركة إعداد وكيل خاصًّا بها، فالدرجتان ليستا مقارنة مباشرة.",
+          "**إعدادات مختلفة:** استخدمت كل شركة إعداد وكيل خاصًا بها؛ فالقيم 73.4 و70.6 و68.0 و53.2 ليست مقارنة مباشرة.",
           "**الذاكرة:** تتراوح تنزيلات Ollama للنماذج المدرجة بين 14 GB و65 GB، ويُضاف إليها طول السياق.",
           "**الطريقة:** جرّب نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك وقارن الملاحظات يدويًّا.",
           "**الدور:** تعامل مع المخرجات على أنها اقتراحات؛ يبقى مراجع بشري يفحص التغيير ويختبره."
@@ -1056,21 +1060,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "المعاملات": "80B / 3B active",
             "الترخيص": "Apache 2.0",
             "تنزيل Ollama": "52 GB",
-            "الدرجة المعلنة": "—"
+            "الدرجة المعلنة": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "النموذج": "gpt-oss-20b",
             "المعاملات": "21B / 3.6B active",
             "الترخيص": "Apache 2.0",
             "تنزيل Ollama": "14 GB",
-            "الدرجة المعلنة": "—"
+            "الدرجة المعلنة": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "النموذج": "gpt-oss-120b",
             "المعاملات": "117B / 5.1B active",
             "الترخيص": "Apache 2.0",
             "تنزيل Ollama": "65 GB",
-            "الدرجة المعلنة": "—"
+            "الدرجة المعلنة": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "النموذج": "Qwen2.5-Coder-32B",
@@ -1094,16 +1098,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تنزيل Ollama",
           "الدرجة المعلنة"
         ],
-        "note": "تعني «—» أن البطاقة التي نستشهد بها لا تعرض جدول درجات. SWE-V = SWE-bench Verified، وPro = SWE-bench Pro؛ الدرجات من الشركات نفسها وبإعدادات وكلاء مختلفة. التواريخ والمصادر مذكورة في قسم المصادر."
+        "note": "تعني «—» أن البطاقة التي نستشهد بها لا تعرض أي درجة SWE-bench. تعرض خلايا gpt-oss إدخالات من بطاقات Hugging Face (20b مع الاستدلال على medium). SWE-V = SWE-bench Verified، وPro = SWE-bench Pro؛ الدرجات من الشركات نفسها وبإعدادات وكلاء مختلفة. التواريخ والمصادر مذكورة في قسم المصادر."
       },
       "scores": {
         "id": "scores",
         "title": "ماذا تقيس الدرجات",
         "items": [
           "**المهمة:** يقيس SWE-bench Verified ما إذا كان وكيل يحلّ مشكلات GitHub حقيقية داخل بيئة اختبار ([swebench.com](https://www.swebench.com/)). ولا يقيس عدد الأخطاء التي يجدها نموذج عند مراجعة diff.",
-          "**المصدر وبيئة الاختبار:** بحسب بطاقة Qwen3.6-35B-A3B، تعلن Qwen درجاتها بإعداد وكيل داخلي (أدوات bash وتحرير الملفات وسياق 200K). وتنشر Mistral القيمة 68.0 لـ Devstral Small 2 في بطاقتها. تختلف البيئات، فلا تقارن الدرجتين على أنهما متكافئتان.",
+          "**المصدر وبيئة الاختبار:** بحسب بطاقة Qwen3.6-35B-A3B، تعلن Qwen درجاتها بإعداد وكيل داخلي (أدوات bash وتحرير الملفات وسياق 200K). وتنشر Mistral القيمة 68.0 لـ Devstral Small 2 في بطاقتها، وتذكر بطاقة Qwen3-Coder-Next القيمة 70.6. القيم 70.6 و73.4 و68.0 جاءت من إعدادات مختلفة، فلا تقارنها على أنها متكافئة.",
           "**الأحدث ليس دائمًا الأعلى:** في بطاقة Qwen نفسها، يظهر Qwen3.5-27B بالقيمة 75.0 في SWE-bench Verified، أعلى من Qwen3.6-35B-A3B بالقيمة 73.4.",
-          "**ليست متخصصة في البرمجة:** gpt-oss-20b وgpt-oss-120b نموذجا استدلال عامان من OpenAI؛ ولا نذكر لهما درجة برمجة.",
+          "**ليست متخصصة في البرمجة:** gpt-oss-20b وgpt-oss-120b نموذجا استدلال عامان من OpenAI. تعرض بطاقتاهما على Hugging Face نتائج تقييم، منها SWE-bench Verified بقيمة 53.2 لـ gpt-oss-20b (الاستدلال على medium) وSWE-bench Pro بقيمة 16.2 لـ gpt-oss-120b؛ ولم نتحقق من الإعدادات وراء قيمة 120b.",
           "**نماذج أقدم:** نُبقي Qwen2.5-Coder-32B (ترخيص Apache 2.0) وLlama 3.3 70B (ترخيص Llama 3.3 Community License) كنقاط مرجعية؛ ولا نذكر لهما درجة.",
           "**التراخيص:** يسمح Apache 2.0 بالاستخدام التجاري والتعديل وإعادة التوزيع وفق شروطه، مثل الإبقاء على الإشعارات. أما Llama 3.3 Community License فله شروطه الخاصة؛ اقرأ نص الترخيص، وهذا ليس استشارة قانونية."
         ]
@@ -1130,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "تستمع Ollama افتراضيًّا على 127.0.0.1. إذا ضبطت `OLLAMA_HOST=0.0.0.0` لمشاركتها، فلا توجد مصادقة على الواجهة: يمكن لأي شخص يصل إلى المنفذ استخدامها. أبقِها خلف جدار ناري أو وكيل يفرض المصادقة."
+        "note": "تستمع Ollama افتراضيًّا على 127.0.0.1. إذا ضبطت `OLLAMA_HOST=0.0.0.0` لمشاركتها، فاعلم أن واجهة Ollama المحلية لا تتطلب مصادقة ([الوثائق](https://docs.ollama.com/api/authentication))؛ يمكن لأي شخص يصل إلى المنفذ استخدامها. أبقِها خلف جدار ناري أو وكيل يفرض المصادقة."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -1163,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ما النموذج المحلي الأنسب لمراجعة الشيفرة؟",
-            "a": "لا يوجد اختبار عام يرتّب النماذج المحلية في مراجعة الشيفرة، لذلك لا نسمّي فائزًا. من النماذج المدرجة ينشر اثنان درجات SWE-bench Verified في البطاقات التي فحصناها: Qwen3.6-35B-A3B (73.4 بحسب Qwen) وDevstral Small 2 (68.0 بحسب Mistral)، بإعدادات قياس مختلفة. جرّب نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك."
+            "a": "لم نجد اختبارًا عامًا يرتّب النماذج المحلية في مراجعة الشيفرة، لذلك لا نسمّي فائزًا. في أربع من البطاقات التي فحصناها درجة SWE-bench Verified: Qwen3.6-35B-A3B (73.4 بحسب Qwen) وQwen3-Coder-Next (70.6 بحسب Qwen) وDevstral Small 2 (68.0 بحسب Mistral) وgpt-oss-20b (53.2 بحسب بطاقة OpenAI)، بإعدادات قياس مختلفة. جرّب نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك."
           },
           {
             "q": "هل درجة SWE-bench هي درجة مراجعة شيفرة؟",
@@ -1207,7 +1211,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- أحجام التنزيل الافتراضية للنماذج المدرجة (تم الاطلاع في 2026-12-11).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- طول السياق الافتراضي بحسب VRAM (تم الاطلاع في 2026-12-11).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22، صدر في 2026-12-05.",
-          "[SWE-bench](https://www.swebench.com/) -- وصف اختبار SWE-bench."
+          "[SWE-bench](https://www.swebench.com/) -- وصف اختبار SWE-bench.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- الترخيص وتفاصيل النموذج Qwen2.5-Coder-32B-Instruct (تم الاطلاع في 2026-12-11).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- الترخيص وشروط Llama 3.3 70B Instruct (الوصول بعد طلب؛ تم الاطلاع في 2026-12-11)."
         ]
       }
     },
@@ -1267,7 +1273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "ما النموذج المحلي الأنسب لمراجعة الشيفرة؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "لا يوجد اختبار عام يرتّب النماذج المحلية في مراجعة الشيفرة، لذلك لا نسمّي فائزًا. من النماذج المدرجة ينشر اثنان درجات SWE-bench Verified في البطاقات التي فحصناها: Qwen3.6-35B-A3B (73.4 بحسب Qwen) وDevstral Small 2 (68.0 بحسب Mistral)، بإعدادات قياس مختلفة. جرّب نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك."
+            "text": "لم نجد اختبارًا عامًا يرتّب النماذج المحلية في مراجعة الشيفرة، لذلك لا نسمّي فائزًا. في أربع من البطاقات التي فحصناها درجة SWE-bench Verified: Qwen3.6-35B-A3B (73.4 بحسب Qwen) وQwen3-Coder-Next (70.6 بحسب Qwen) وDevstral Small 2 (68.0 بحسب Mistral) وgpt-oss-20b (53.2 بحسب بطاقة OpenAI)، بإعدادات قياس مختلفة. جرّب نموذجين أو ثلاثة على فروق الشيفرة الخاصة بك."
           }
         },
         {
@@ -1423,12 +1429,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "Lokale LLMs für Code Review 2026: Modelle, Lizenzen und gemeldete Benchmark-Werte",
-    "seoTitle": "Beste lokale LLMs für Code Review 2026: Was die Werte zeigen",
-    "intro": "**Kein öffentlicher Benchmark misst, wie gut lokale Modelle Code prüfen. Diese Seite listet deshalb Open-Weights-Coding-Modelle mit Lizenz, Größe und den vom Hersteller gemeldeten Agenten-Werten statt einer Rangliste.** Qwen3.6-35B-A3B (73,4 auf SWE-bench Verified laut Qwen) und Devstral Small 2 (68,0 laut Mistral) veröffentlichen Werte auf ihren Modellkarten; testen Sie beide an Ihren eigenen Diffs.",
+    "seoTitle": "Lokale LLMs für Code Review 2026: Modelle, Lizenzen, gemeldete Werte",
+    "intro": "**Wir haben keinen öffentlichen Benchmark gefunden, der misst, wie gut lokale Modelle Code prüfen; diese Seite listet deshalb Open-Weights-Coding-Modelle mit Lizenz, Größe und den vom Hersteller gemeldeten Agenten-Werten statt einer Rangliste.** Auf vier der geprüften Karten steht ein SWE-bench-Verified-Wert: Qwen3.6-35B-A3B (73,4 laut Qwen), Qwen3-Coder-Next (70,6 laut Qwen), Devstral Small 2 (68,0 laut Mistral) und gpt-oss-20b (53,2 laut OpenAI-Karte), jeweils mit eigenem Testaufbau oder eigenen Einstellungen; testen Sie zwei oder drei an Ihren eigenen Diffs.",
     "metaDescription": "Lokale Coding-Modelle für Code Review: Lizenzen, Größen, Ollama-Downloads und vom Hersteller gemeldete SWE-bench-Werte – und was diese Werte nicht messen.",
     "heroImage": "/images/best-local-llms-code-review-hero-de.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**Kein öffentlicher Benchmark misst, wie gut lokale Modelle Code prüfen. Diese Seite listet deshalb Open-Weights-Coding-Modelle mit Lizenz, Größe und den vom Hersteller gemeldeten Agenten-Werten statt einer Rangliste.** Qwen3.6-35B-A3B (73,4 auf SWE-bench Verified laut Qwen) und Devstral Small 2 (68,0 laut Mistral) veröffentlichen Werte auf ihren Modellkarten; testen Sie beide an Ihren eigenen Diffs.",
+    "leadAnswerBlock": "**Wir haben keinen öffentlichen Benchmark gefunden, der misst, wie gut lokale Modelle Code prüfen; diese Seite listet deshalb Open-Weights-Coding-Modelle mit Lizenz, Größe und den vom Hersteller gemeldeten Agenten-Werten statt einer Rangliste.** Auf vier der geprüften Karten steht ein SWE-bench-Verified-Wert: Qwen3.6-35B-A3B (73,4 laut Qwen), Qwen3-Coder-Next (70,6 laut Qwen), Devstral Small 2 (68,0 laut Mistral) und gpt-oss-20b (53,2 laut OpenAI-Karte), jeweils mit eigenem Testaufbau oder eigenen Einstellungen; testen Sie zwei oder drei an Ihren eigenen Diffs.",
     "readTime": "8 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -1478,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Kein öffentlicher Benchmark misst die Code-Review-Qualität lokaler Modelle; diese Seite vergleicht Open-Weights-Coding-Modelle daher nach Lizenz, Größe und den vom Hersteller gemeldeten SWE-bench-Werten und empfiehlt, zwei oder drei Modelle an eigenen Diffs zu testen."
+            "text": "Wir haben keinen öffentlichen Benchmark gefunden, der die Code-Review-Qualität lokaler Modelle misst; diese Seite vergleicht Open-Weights-Coding-Modelle daher nach Lizenz, Größe und den vom Hersteller gemeldeten SWE-bench-Werten und empfiehlt, zwei oder drei Modelle an eigenen Diffs zu testen."
           },
           {
             "type": "plain-terms",
@@ -1489,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kein Review-Benchmark:** Die Werte unten messen Agenten, die GitHub-Issues lösen (SWE-bench), gemeldet von den Modellherstellern. Wir haben sie nicht selbst gemessen.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B Parameter gesamt / 3B aktiv, 73,4 auf SWE-bench Verified laut Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B Parameter, 68,0 auf SWE-bench Verified laut Mistral; 15 GB Ollama-Download.",
-          "**Unterschiedliche Testaufbauten:** Jeder Hersteller nutzte sein eigenes Agenten-Setup; die beiden Werte sind kein direkter Vergleich.",
+          "**Unterschiedliche Testaufbauten:** Jeder Hersteller nutzte sein eigenes Agenten-Setup; 73,4, 70,6, 68,0 und 53,2 sind kein direkter Vergleich.",
           "**Speicher:** Die Ollama-Downloads der gelisteten Modelle liegen zwischen 14 GB und 65 GB; die Kontextlänge kommt hinzu.",
           "**Vorgehen:** Testen Sie zwei oder drei Modelle an eigenen Diffs und vergleichen Sie die Befunde von Hand.",
           "**Rolle:** Behandeln Sie die Ausgabe als Vorschläge; ein Mensch prüft und testet die Änderung weiterhin."
@@ -1525,21 +1531,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Parameter": "80B / 3B active",
             "Lizenz": "Apache 2.0",
             "Ollama-Download": "52 GB",
-            "Gemeldeter Wert": "—"
+            "Gemeldeter Wert": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "Modell": "gpt-oss-20b",
             "Parameter": "21B / 3.6B active",
             "Lizenz": "Apache 2.0",
             "Ollama-Download": "14 GB",
-            "Gemeldeter Wert": "—"
+            "Gemeldeter Wert": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "Modell": "gpt-oss-120b",
             "Parameter": "117B / 5.1B active",
             "Lizenz": "Apache 2.0",
             "Ollama-Download": "65 GB",
-            "Gemeldeter Wert": "—"
+            "Gemeldeter Wert": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "Modell": "Qwen2.5-Coder-32B",
@@ -1563,16 +1569,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama-Download",
           "Gemeldeter Wert"
         ],
-        "note": "„—“ heißt: Die zitierte Modellkarte zeigt keine Wertetabelle. SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; die Werte stammen von den Herstellern und nutzen unterschiedliche Agenten-Setups. Daten und Quellen stehen unter Quellen."
+        "note": "„—“ heißt: Die zitierte Modellkarte zeigt keinen SWE-bench-Wert. Die gpt-oss-Zellen geben Einträge der Hugging-Face-Karten wieder (20b mit Reasoning auf „medium“). SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; die Werte stammen von den Herstellern und nutzen unterschiedliche Agenten-Setups. Daten und Quellen stehen unter Quellen."
       },
       "scores": {
         "id": "scores",
         "title": "Was die Werte messen",
         "items": [
           "**Aufgabe:** SWE-bench Verified misst, ob ein Agent echte GitHub-Issues in einer Testumgebung löst ([swebench.com](https://www.swebench.com/)). Es misst nicht, wie viele Fehler ein Modell beim Prüfen eines Diffs findet.",
-          "**Quelle und Testaufbau:** Qwen meldet seine Werte laut Modellkarte von Qwen3.6-35B-A3B mit einem internen Agenten-Setup (Bash- und Datei-Editier-Werkzeuge, 200K Kontext). Mistral veröffentlicht die 68,0 für Devstral Small 2 auf der eigenen Karte. Die Setups unterscheiden sich; vergleichen Sie die beiden nicht als gleichwertig.",
+          "**Quelle und Testaufbau:** Qwen meldet die Werte für Qwen3.6-35B-A3B laut Modellkarte mit einem internen Agenten-Setup (Bash- und Datei-Editier-Werkzeuge, 200K Kontext). Mistral veröffentlicht die 68,0 für Devstral Small 2 auf der eigenen Karte, die Karte von Qwen3-Coder-Next nennt 70,6. Die Werte 70,6, 73,4 und 68,0 stammen aus unterschiedlichen Setups; vergleichen Sie sie nicht als gleichwertig.",
           "**Neuer heißt nicht immer höher:** Auf derselben Qwen-Karte steht Qwen3.5-27B mit 75,0 auf SWE-bench Verified, über Qwen3.6-35B-A3B mit 73,4.",
-          "**Nicht auf Coding spezialisiert:** gpt-oss-20b und gpt-oss-120b sind allgemeine Reasoning-Modelle von OpenAI; wir nennen dafür keinen Coding-Wert.",
+          "**Nicht auf Coding spezialisiert:** gpt-oss-20b und gpt-oss-120b sind allgemeine Reasoning-Modelle von OpenAI. Ihre Hugging-Face-Karten listen Evaluierungsergebnisse, darunter SWE-bench Verified 53,2 für gpt-oss-20b (Reasoning auf „medium“) und SWE-bench Pro 16,2 für gpt-oss-120b; die Einstellungen hinter dem 120b-Wert haben wir nicht geprüft.",
           "**Ältere Modelle:** Qwen2.5-Coder-32B (Apache 2.0) und Llama 3.3 70B (Llama 3.3 Community License) dienen als Referenzpunkte; wir nennen dafür keinen Wert.",
           "**Lizenzen:** Apache 2.0 erlaubt kommerzielle Nutzung, Änderung und Weitergabe unter den Bedingungen der Lizenz, etwa dem Beibehalten von Hinweisen. Die Llama 3.3 Community License hat eigene Bedingungen; lesen Sie den Lizenztext. Das ist keine Rechtsberatung."
         ]
@@ -1599,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollama lauscht standardmäßig auf 127.0.0.1. Wenn Sie `OLLAMA_HOST=0.0.0.0` setzen, um den Dienst freizugeben, hat die API keine Authentifizierung: Jeder, der den Port erreicht, kann sie nutzen. Betreiben Sie sie hinter einer Firewall oder einem authentifizierenden Proxy."
+        "note": "Ollama lauscht standardmäßig auf 127.0.0.1. Wenn Sie `OLLAMA_HOST=0.0.0.0` setzen, um den Dienst freizugeben, beachten Sie: Die lokale API von Ollama erfordert keine Authentifizierung ([Doku](https://docs.ollama.com/api/authentication)); jeder, der den Port erreicht, kann sie nutzen. Betreiben Sie sie hinter einer Firewall oder einem authentifizierenden Proxy."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -1632,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Welches lokale Modell ist für Code Review am besten geeignet?",
-            "a": "Kein öffentlicher Benchmark ordnet lokale Modelle nach Code Review, deshalb nennen wir keinen Sieger. Von den gelisteten Modellen veröffentlichen zwei SWE-bench-Verified-Werte auf den geprüften Karten: Qwen3.6-35B-A3B (73,4 laut Qwen) und Devstral Small 2 (68,0 laut Mistral), gemessen mit unterschiedlichen Setups. Testen Sie zwei oder drei an eigenen Diffs."
+            "a": "Wir haben keinen öffentlichen Benchmark gefunden, der lokale Modelle nach Code Review ordnet, deshalb nennen wir keinen Sieger. Auf vier der geprüften Karten steht ein SWE-bench-Verified-Wert: Qwen3.6-35B-A3B (73,4 laut Qwen), Qwen3-Coder-Next (70,6 laut Qwen), Devstral Small 2 (68,0 laut Mistral) und gpt-oss-20b (53,2 laut OpenAI-Karte), gemessen mit unterschiedlichen Setups oder Einstellungen. Testen Sie zwei oder drei an eigenen Diffs."
           },
           {
             "q": "Ist ein SWE-bench-Wert ein Code-Review-Wert?",
@@ -1676,7 +1682,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- Standard-Downloadgrößen der gelisteten Modelle (abgerufen am 2026-12-11).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- Standard-Kontextlänge nach VRAM (abgerufen am 2026-12-11).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, veröffentlicht am 2026-12-05.",
-          "[SWE-bench](https://www.swebench.com/) -- Beschreibung des SWE-bench-Benchmarks."
+          "[SWE-bench](https://www.swebench.com/) -- Beschreibung des SWE-bench-Benchmarks.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Lizenz und Modellangaben für Qwen2.5-Coder-32B-Instruct (abgerufen am 2026-12-11).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Lizenz und Bedingungen für Llama 3.3 70B Instruct (Zugriff nur nach Freigabe; abgerufen am 2026-12-11)."
         ]
       }
     },
@@ -1736,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Welches lokale Modell ist für Code Review am besten geeignet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kein öffentlicher Benchmark ordnet lokale Modelle nach Code Review, deshalb nennen wir keinen Sieger. Von den gelisteten Modellen veröffentlichen zwei SWE-bench-Verified-Werte auf den geprüften Karten: Qwen3.6-35B-A3B (73,4 laut Qwen) und Devstral Small 2 (68,0 laut Mistral), gemessen mit unterschiedlichen Setups. Testen Sie zwei oder drei an eigenen Diffs."
+            "text": "Wir haben keinen öffentlichen Benchmark gefunden, der lokale Modelle nach Code Review ordnet, deshalb nennen wir keinen Sieger. Auf vier der geprüften Karten steht ein SWE-bench-Verified-Wert: Qwen3.6-35B-A3B (73,4 laut Qwen), Qwen3-Coder-Next (70,6 laut Qwen), Devstral Small 2 (68,0 laut Mistral) und gpt-oss-20b (53,2 laut OpenAI-Karte), gemessen mit unterschiedlichen Setups oder Einstellungen. Testen Sie zwei oder drei an eigenen Diffs."
           }
         },
         {
@@ -1892,12 +1900,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "LLM locaux pour la revue de code en 2026 : modèles, licences et scores publiés",
-    "seoTitle": "Meilleurs LLM locaux pour la revue de code 2026 : les scores",
-    "intro": "**Aucun benchmark public ne mesure la qualité de la revue de code des modèles locaux ; cette page présente donc des modèles de code à poids ouverts avec leur licence, leur taille et les scores d’agents publiés par leurs éditeurs, sans classement.** Qwen3.6-35B-A3B (73.4 sur SWE-bench Verified selon Qwen) et Devstral Small 2 (68.0 selon Mistral) publient des scores sur leurs fiches ; testez-les sur vos propres diffs.",
+    "seoTitle": "LLM locaux pour la revue de code 2026 : modèles, licences, scores publiés",
+    "intro": "**Nous n’avons trouvé aucun benchmark public mesurant la qualité de la revue de code des modèles locaux ; cette page présente donc des modèles de code à poids ouverts avec leur licence, leur taille et les scores d’agents publiés par leurs éditeurs, sans classement.** Sur quatre des fiches vérifiées figure un score SWE-bench Verified : Qwen3.6-35B-A3B (73.4 selon Qwen), Qwen3-Coder-Next (70.6 selon Qwen), Devstral Small 2 (68.0 selon Mistral) et gpt-oss-20b (53.2 selon la fiche d’OpenAI), chacun avec son propre montage ou ses réglages ; testez-en deux ou trois sur vos propres diffs.",
     "metaDescription": "Modèles de code locaux pour la revue de code : licences, tailles, téléchargements Ollama et scores SWE-bench publiés par les éditeurs, et ce qu’ils ne mesurent pas.",
     "heroImage": "/images/best-local-llms-code-review-hero-fr.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**Aucun benchmark public ne mesure la qualité de la revue de code des modèles locaux ; cette page présente donc des modèles de code à poids ouverts avec leur licence, leur taille et les scores d’agents publiés par leurs éditeurs, sans classement.** Qwen3.6-35B-A3B (73.4 sur SWE-bench Verified selon Qwen) et Devstral Small 2 (68.0 selon Mistral) publient des scores sur leurs fiches ; testez-les sur vos propres diffs.",
+    "leadAnswerBlock": "**Nous n’avons trouvé aucun benchmark public mesurant la qualité de la revue de code des modèles locaux ; cette page présente donc des modèles de code à poids ouverts avec leur licence, leur taille et les scores d’agents publiés par leurs éditeurs, sans classement.** Sur quatre des fiches vérifiées figure un score SWE-bench Verified : Qwen3.6-35B-A3B (73.4 selon Qwen), Qwen3-Coder-Next (70.6 selon Qwen), Devstral Small 2 (68.0 selon Mistral) et gpt-oss-20b (53.2 selon la fiche d’OpenAI), chacun avec son propre montage ou ses réglages ; testez-en deux ou trois sur vos propres diffs.",
     "readTime": "8 min de lecture",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -1947,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Aucun benchmark public ne mesure la qualité de la revue de code des modèles locaux ; cette page compare donc des modèles de code à poids ouverts par licence, taille et scores SWE-bench publiés par leurs éditeurs, et recommande d’en tester deux ou trois sur vos propres diffs."
+            "text": "Nous n’avons trouvé aucun benchmark public mesurant la qualité de la revue de code des modèles locaux ; cette page compare donc des modèles de code à poids ouverts par licence, taille et scores SWE-bench publiés par leurs éditeurs, et recommande d’en tester deux ou trois sur vos propres diffs."
           },
           {
             "type": "plain-terms",
@@ -1958,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pas de benchmark de revue :** les scores ci-dessous mesurent des agents qui résolvent des tickets GitHub (SWE-bench), publiés par les éditeurs. Nous ne les avons pas exécutés.",
           "**Qwen3.6-35B-A3B :** Apache 2.0, 35B de paramètres au total / 3B actifs, 73.4 sur SWE-bench Verified selon Qwen.",
           "**Devstral Small 2 :** Apache 2.0, 24B de paramètres, 68.0 sur SWE-bench Verified selon Mistral ; téléchargement Ollama de 15 GB.",
-          "**Montages différents :** chaque éditeur a utilisé son propre agent ; les deux scores ne forment pas un duel direct.",
+          "**Montages différents :** chaque éditeur a utilisé son propre agent ; 73.4, 70.6, 68.0 et 53.2 ne forment pas un duel direct.",
           "**Mémoire :** les téléchargements Ollama des modèles listés vont de 14 GB à 65 GB ; la longueur de contexte s’y ajoute.",
           "**Méthode :** testez deux ou trois modèles sur vos propres diffs et comparez les remarques à la main.",
           "**Rôle :** considérez la sortie comme des suggestions ; une personne relit et teste toujours la modification."
@@ -1994,21 +2002,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Paramètres": "80B / 3B active",
             "Licence": "Apache 2.0",
             "Téléchargement Ollama": "52 GB",
-            "Score publié": "—"
+            "Score publié": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "Modèle": "gpt-oss-20b",
             "Paramètres": "21B / 3.6B active",
             "Licence": "Apache 2.0",
             "Téléchargement Ollama": "14 GB",
-            "Score publié": "—"
+            "Score publié": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "Modèle": "gpt-oss-120b",
             "Paramètres": "117B / 5.1B active",
             "Licence": "Apache 2.0",
             "Téléchargement Ollama": "65 GB",
-            "Score publié": "—"
+            "Score publié": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "Modèle": "Qwen2.5-Coder-32B",
@@ -2032,16 +2040,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Téléchargement Ollama",
           "Score publié"
         ],
-        "note": "« — » signifie que la fiche citée ne contient pas de tableau de scores. SWE-V = SWE-bench Verified, Pro = SWE-bench Pro ; les scores viennent des éditeurs et reposent sur des agents différents. Dates et sources figurent sous Sources."
+        "note": "« — » signifie que la fiche citée n’affiche aucun score SWE-bench. Les cellules gpt-oss reprennent des entrées des fiches Hugging Face (20b avec raisonnement sur medium). SWE-V = SWE-bench Verified, Pro = SWE-bench Pro ; les scores viennent des éditeurs et reposent sur des agents différents. Dates et sources figurent sous Sources."
       },
       "scores": {
         "id": "scores",
         "title": "Ce que mesurent les scores",
         "items": [
           "**Tâche :** SWE-bench Verified mesure si un agent résout de vrais tickets GitHub dans un banc de test ([swebench.com](https://www.swebench.com/)). Il ne mesure pas combien de bugs un modèle trouve en relisant un diff.",
-          "**Source et banc de test :** selon la fiche de Qwen3.6-35B-A3B, Qwen publie ses scores avec un agent interne (outils bash et d’édition de fichiers, contexte de 200K). Mistral publie le 68.0 de Devstral Small 2 sur sa propre fiche. Les bancs diffèrent : ne comparez pas les deux comme équivalents.",
+          "**Source et banc de test :** selon la fiche de Qwen3.6-35B-A3B, Qwen publie ses scores avec un agent interne (outils bash et d’édition de fichiers, contexte de 200K). Mistral publie le 68.0 de Devstral Small 2 sur sa propre fiche, et la fiche de Qwen3-Coder-Next indique 70.6. Les chiffres 70.6, 73.4 et 68.0 viennent de montages différents : ne les comparez pas comme équivalents.",
           "**Plus récent ne veut pas dire plus haut :** sur la même fiche Qwen, Qwen3.5-27B affiche 75.0 sur SWE-bench Verified, au-dessus de Qwen3.6-35B-A3B à 73.4.",
-          "**Pas spécialisés en code :** gpt-oss-20b et gpt-oss-120b sont des modèles de raisonnement généralistes d’OpenAI ; nous ne citons aucun score de code pour eux.",
+          "**Pas spécialisés en code :** gpt-oss-20b et gpt-oss-120b sont des modèles de raisonnement généralistes d’OpenAI. Leurs fiches Hugging Face listent des résultats d’évaluation, dont SWE-bench Verified 53.2 pour gpt-oss-20b (raisonnement réglé sur medium) et SWE-bench Pro 16.2 pour gpt-oss-120b ; nous n’avons pas vérifié les réglages derrière le chiffre du 120b.",
           "**Modèles plus anciens :** Qwen2.5-Coder-32B (Apache 2.0) et Llama 3.3 70B (Llama 3.3 Community License) servent de repères ; nous ne citons aucun score pour eux.",
           "**Licences :** Apache 2.0 autorise l’usage commercial, la modification et la redistribution selon ses conditions, comme la conservation des mentions. La Llama 3.3 Community License a ses propres termes ; lisez le texte de la licence, ceci n’est pas un avis juridique."
         ]
@@ -2068,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollama écoute par défaut sur 127.0.0.1. Si vous définissez `OLLAMA_HOST=0.0.0.0` pour le partager, l’API n’a aucune authentification : toute personne qui atteint le port peut l’utiliser. Placez-la derrière un pare-feu ou un proxy d’authentification."
+        "note": "Ollama écoute par défaut sur 127.0.0.1. Si vous définissez `OLLAMA_HOST=0.0.0.0` pour le partager, sachez que l’API locale d’Ollama n’exige pas d’authentification ([doc](https://docs.ollama.com/api/authentication)) : toute personne qui atteint le port peut l’utiliser. Placez-la derrière un pare-feu ou un proxy d’authentification."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -2101,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Quel modèle local convient le mieux à la revue de code ?",
-            "a": "Aucun benchmark public ne classe les modèles locaux en revue de code ; nous ne désignons donc pas de gagnant. Parmi les modèles listés, deux publient des scores SWE-bench Verified sur les fiches vérifiées : Qwen3.6-35B-A3B (73.4 selon Qwen) et Devstral Small 2 (68.0 selon Mistral), mesurés avec des montages différents. Testez-en deux ou trois sur vos diffs."
+            "a": "Nous n’avons trouvé aucun benchmark public classant les modèles locaux en revue de code ; nous ne désignons donc pas de gagnant. Quatre des fiches vérifiées affichent un score SWE-bench Verified : Qwen3.6-35B-A3B (73.4 selon Qwen), Qwen3-Coder-Next (70.6 selon Qwen), Devstral Small 2 (68.0 selon Mistral) et gpt-oss-20b (53.2 selon la fiche d’OpenAI), mesurés avec des montages ou réglages différents. Testez-en deux ou trois sur vos diffs."
           },
           {
             "q": "Un score SWE-bench est-il un score de revue de code ?",
@@ -2145,7 +2153,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- Tailles de téléchargement par défaut des modèles listés (consulté le 2026-12-11).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- Longueur de contexte par défaut selon la VRAM (consulté le 2026-12-11).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, publiée le 2026-12-05.",
-          "[SWE-bench](https://www.swebench.com/) -- Description du benchmark SWE-bench."
+          "[SWE-bench](https://www.swebench.com/) -- Description du benchmark SWE-bench.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Licence et détails du modèle Qwen2.5-Coder-32B-Instruct (consulté le 2026-12-11).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Licence et conditions de Llama 3.3 70B Instruct (accès sur demande ; consulté le 2026-12-11)."
         ]
       }
     },
@@ -2205,7 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Quel modèle local convient le mieux à la revue de code ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Aucun benchmark public ne classe les modèles locaux en revue de code ; nous ne désignons donc pas de gagnant. Parmi les modèles listés, deux publient des scores SWE-bench Verified sur les fiches vérifiées : Qwen3.6-35B-A3B (73.4 selon Qwen) et Devstral Small 2 (68.0 selon Mistral), mesurés avec des montages différents. Testez-en deux ou trois sur vos diffs."
+            "text": "Nous n’avons trouvé aucun benchmark public classant les modèles locaux en revue de code ; nous ne désignons donc pas de gagnant. Quatre des fiches vérifiées affichent un score SWE-bench Verified : Qwen3.6-35B-A3B (73.4 selon Qwen), Qwen3-Coder-Next (70.6 selon Qwen), Devstral Small 2 (68.0 selon Mistral) et gpt-oss-20b (53.2 selon la fiche d’OpenAI), mesurés avec des montages ou réglages différents. Testez-en deux ou trois sur vos diffs."
           }
         },
         {
@@ -2361,12 +2371,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "2026年のコードレビュー向けローカルLLM：モデル、ライセンス、公表スコア",
-    "seoTitle": "コードレビュー向けローカルLLM 2026：スコアの読み方",
-    "intro": "**ローカルモデルのコードレビュー品質を測る公開ベンチマークはないため、本ページは順位付けではなく、オープンウェイトのコーディングモデルをライセンス、サイズ、各社が公表したエージェント系スコアで整理します。** Qwen3.6-35B-A3B（Qwen公表でSWE-bench Verified 73.4）とDevstral Small 2（Mistral公表で68.0）はモデルカードにスコアを載せています。自分のdiffで試してください。",
+    "seoTitle": "コードレビュー向けローカルLLM 2026：モデル・ライセンス・公表スコア",
+    "intro": "**ローカルモデルのコードレビュー品質を測る公開ベンチマークは見つからなかったため、本ページは順位付けではなく、オープンウェイトのコーディングモデルをライセンス、サイズ、各社が公表したエージェント系スコアで整理します。** 確認した4枚のモデルカードにSWE-bench Verifiedのスコアがありました。Qwen3.6-35B-A3B（Qwen公表で73.4）、Qwen3-Coder-Next（Qwen公表で70.6）、Devstral Small 2（Mistral公表で68.0）、gpt-oss-20b（OpenAIのカードで53.2）で、それぞれ測定構成が異なります。自分のdiffで2〜3モデルを試してください。",
     "metaDescription": "コードレビュー向けローカルコーディングモデル：ライセンス、サイズ、Ollamaのダウンロード容量、各社公表のSWE-benchスコアと、その限界。",
     "heroImage": "/images/best-local-llms-code-review-hero-ja.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**ローカルモデルのコードレビュー品質を測る公開ベンチマークはないため、本ページは順位付けではなく、オープンウェイトのコーディングモデルをライセンス、サイズ、各社が公表したエージェント系スコアで整理します。** Qwen3.6-35B-A3B（Qwen公表でSWE-bench Verified 73.4）とDevstral Small 2（Mistral公表で68.0）はモデルカードにスコアを載せています。自分のdiffで試してください。",
+    "leadAnswerBlock": "**ローカルモデルのコードレビュー品質を測る公開ベンチマークは見つからなかったため、本ページは順位付けではなく、オープンウェイトのコーディングモデルをライセンス、サイズ、各社が公表したエージェント系スコアで整理します。** 確認した4枚のモデルカードにSWE-bench Verifiedのスコアがありました。Qwen3.6-35B-A3B（Qwen公表で73.4）、Qwen3-Coder-Next（Qwen公表で70.6）、Devstral Small 2（Mistral公表で68.0）、gpt-oss-20b（OpenAIのカードで53.2）で、それぞれ測定構成が異なります。自分のdiffで2〜3モデルを試してください。",
     "readTime": "8分で読める",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -2416,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "ローカルモデルのコードレビュー品質を測る公開ベンチマークはないため、本ページはオープンウェイトのコーディングモデルをライセンス、サイズ、各社公表のSWE-benchスコアで比較し、自分のdiffで2〜3モデルを試すことを勧めます。"
+            "text": "ローカルモデルのコードレビュー品質を測る公開ベンチマークは見つからなかったため、本ページはオープンウェイトのコーディングモデルをライセンス、サイズ、各社公表のSWE-benchスコアで比較し、自分のdiffで2〜3モデルを試すことを勧めます。"
           },
           {
             "type": "plain-terms",
@@ -2427,7 +2437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**レビュー用ベンチマークはない：** 下のスコアはGitHub issueを解決するエージェントを測るもの（SWE-bench）で、モデル提供元が公表した値です。当サイトでは実行していません。",
           "**Qwen3.6-35B-A3B：** Apache 2.0、総パラメータ35B／アクティブ3B、Qwen公表でSWE-bench Verified 73.4。",
           "**Devstral Small 2：** Apache 2.0、24Bパラメータ、Mistral公表でSWE-bench Verified 68.0。Ollamaのダウンロードは15 GB。",
-          "**測定環境が異なる：** 各社が独自のエージェント構成を使っており、2つのスコアは直接対決ではありません。",
+          "**構成が異なる：** 各社が独自のエージェント構成を使ったため、73.4、70.6、68.0、53.2は直接の比較結果ではありません。",
           "**メモリ：** 掲載モデルのOllamaダウンロード容量は14 GB〜65 GBで、コンテキスト長の分が加わります。",
           "**進め方：** 自分のdiffで2〜3モデルを試し、指摘内容を手で比較します。",
           "**役割：** 出力は提案として扱い、変更の確認とテストは人が行います。"
@@ -2463,21 +2473,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "パラメータ": "80B / 3B active",
             "ライセンス": "Apache 2.0",
             "Ollamaの容量": "52 GB",
-            "公表スコア": "—"
+            "公表スコア": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "モデル": "gpt-oss-20b",
             "パラメータ": "21B / 3.6B active",
             "ライセンス": "Apache 2.0",
             "Ollamaの容量": "14 GB",
-            "公表スコア": "—"
+            "公表スコア": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "モデル": "gpt-oss-120b",
             "パラメータ": "117B / 5.1B active",
             "ライセンス": "Apache 2.0",
             "Ollamaの容量": "65 GB",
-            "公表スコア": "—"
+            "公表スコア": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "モデル": "Qwen2.5-Coder-32B",
@@ -2501,16 +2511,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollamaの容量",
           "公表スコア"
         ],
-        "note": "「—」は、引用したモデルカードにスコア表がないことを示します。SWE-V＝SWE-bench Verified、Pro＝SWE-bench Pro。スコアは各社の公表値で、エージェント構成が異なります。日付と出典は「出典」に記載しています。"
+        "note": "「—」は、引用したモデルカードにSWE-benchのスコアがないことを示します。gpt-ossのセルはHugging Faceのカードの記載です（20bは推論設定medium）。SWE-V＝SWE-bench Verified、Pro＝SWE-bench Pro。スコアは各社の公表値で、エージェント構成が異なります。日付と出典は「出典」に記載しています。"
       },
       "scores": {
         "id": "scores",
         "title": "スコアが測るもの",
         "items": [
           "**タスク：** SWE-bench Verifiedは、エージェントがテスト環境で実際のGitHub issueを解決できるかを測ります（[swebench.com](https://www.swebench.com/)）。diffをレビューしたときにモデルが何件のバグを見つけるかは測っていません。",
-          "**出典と測定環境：** Qwen3.6-35B-A3Bのモデルカードによると、Qwenは社内のエージェント構成（bashとファイル編集ツール、200Kコンテキスト）でスコアを公表しています。MistralはDevstral Small 2の68.0を自社のカードで公表しています。構成が異なるため、両者を同等として比較しないでください。",
+          "**出典と測定環境：** Qwen3.6-35B-A3Bのモデルカードによると、Qwenは社内のエージェント構成（bashとファイル編集ツール、200Kコンテキスト）でスコアを公表しています。MistralはDevstral Small 2の68.0を自社のカードで公表し、Qwen3-Coder-Nextのカードには70.6が載っています。70.6、73.4、68.0は異なる構成による値のため、同等として比較しないでください。",
           "**新しいほど高いとは限らない：** 同じQwenのカードでは、Qwen3.5-27BがSWE-bench Verified 75.0で、73.4のQwen3.6-35B-A3Bを上回っています。",
-          "**コーディング特化ではない：** gpt-oss-20bとgpt-oss-120bはOpenAIの汎用推論モデルで、コーディングのスコアは引用していません。",
+          "**コーディング特化ではない：** gpt-oss-20bとgpt-oss-120bはOpenAIの汎用推論モデルです。Hugging Faceのカードには評価結果が載っており、gpt-oss-20bはSWE-bench Verified 53.2（推論設定はmedium）、gpt-oss-120bはSWE-bench Pro 16.2です。120bの値の設定は確認していません。",
           "**旧モデル：** Qwen2.5-Coder-32B（Apache 2.0）とLlama 3.3 70B（Llama 3.3 Community License）は参考として残しています。スコアは引用していません。",
           "**ライセンス：** Apache 2.0は、告知の保持などの条件のもとで商用利用、改変、再配布を認めています。Llama 3.3 Community Licenseには独自の条件があります。ライセンス本文を確認してください。法的助言ではありません。"
         ]
@@ -2537,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollamaは標準で127.0.0.1で待ち受けます。共有のために`OLLAMA_HOST=0.0.0.0`を設定すると、APIには認証がなく、ポートに到達できる人なら誰でも使えます。ファイアウォールまたは認証付きプロキシの内側で運用してください。"
+        "note": "Ollamaは標準で127.0.0.1で待ち受けます。共有のために`OLLAMA_HOST=0.0.0.0`を設定する場合、OllamaのローカルAPIは認証を必要としない点に注意してください（[ドキュメント](https://docs.ollama.com/api/authentication)）。ポートに到達できる人なら誰でも使えます。ファイアウォールまたは認証付きプロキシの内側で運用してください。"
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -2570,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "コードレビューに向いているローカルモデルはどれですか？",
-            "a": "ローカルモデルをコードレビューで順位付けする公開ベンチマークはないため、1位は挙げません。掲載モデルのうち、確認したカードでSWE-bench Verifiedのスコアを公表しているのは、Qwen3.6-35B-A3B（Qwen公表で73.4）とDevstral Small 2（Mistral公表で68.0）の2つで、測定構成は異なります。自分のdiffで2〜3モデルを試してください。"
+            "a": "ローカルモデルをコードレビューで順位付けする公開ベンチマークは見つからなかったため、1位は挙げません。確認した4枚のカードにSWE-bench Verifiedのスコアがあります。Qwen3.6-35B-A3B（Qwen公表で73.4）、Qwen3-Coder-Next（Qwen公表で70.6）、Devstral Small 2（Mistral公表で68.0）、gpt-oss-20b（OpenAIのカードで53.2）で、測定構成や設定は異なります。自分のdiffで2〜3モデルを試してください。"
           },
           {
             "q": "SWE-benchのスコアはコードレビューのスコアですか？",
@@ -2614,7 +2624,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- 掲載モデルの標準ダウンロード容量（2026-12-11閲覧）。",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- VRAM別の標準コンテキスト長（2026-12-11閲覧）。",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22、2026-12-05リリース。",
-          "[SWE-bench](https://www.swebench.com/) -- SWE-benchベンチマークの説明。"
+          "[SWE-bench](https://www.swebench.com/) -- SWE-benchベンチマークの説明。",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Qwen2.5-Coder-32B-Instructのライセンスとモデルの詳細（2026-12-11閲覧）。",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Llama 3.3 70B Instructのライセンスと条件（利用には申請が必要、2026-12-11閲覧）。"
         ]
       }
     },
@@ -2674,7 +2686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "コードレビューに向いているローカルモデルはどれですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ローカルモデルをコードレビューで順位付けする公開ベンチマークはないため、1位は挙げません。掲載モデルのうち、確認したカードでSWE-bench Verifiedのスコアを公表しているのは、Qwen3.6-35B-A3B（Qwen公表で73.4）とDevstral Small 2（Mistral公表で68.0）の2つで、測定構成は異なります。自分のdiffで2〜3モデルを試してください。"
+            "text": "ローカルモデルをコードレビューで順位付けする公開ベンチマークは見つからなかったため、1位は挙げません。確認した4枚のカードにSWE-bench Verifiedのスコアがあります。Qwen3.6-35B-A3B（Qwen公表で73.4）、Qwen3-Coder-Next（Qwen公表で70.6）、Devstral Small 2（Mistral公表で68.0）、gpt-oss-20b（OpenAIのカードで53.2）で、測定構成や設定は異なります。自分のdiffで2〜3モデルを試してください。"
           }
         },
         {
@@ -2830,12 +2842,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "2026年代码评审用本地LLM：模型、许可证与已公布得分",
-    "seoTitle": "代码评审本地LLM推荐2026：得分说明了什么",
-    "intro": "**目前没有公开基准测试衡量本地模型的代码评审能力，因此本页不做排名，而是列出开放权重编程模型的许可证、体积和厂商公布的智能体得分。** Qwen3.6-35B-A3B（Qwen公布SWE-bench Verified为73.4）和Devstral Small 2（Mistral公布为68.0）在模型卡中给出了得分；请用自己的diff试一试。",
+    "seoTitle": "代码评审本地LLM 2026：模型、许可证与公布得分",
+    "intro": "**我们没有找到衡量本地模型代码评审能力的公开基准测试，因此本页不做排名，而是列出开放权重编程模型的许可证、体积和厂商公布的智能体得分。** 我们查看的模型卡中有四张列出了SWE-bench Verified得分：Qwen3.6-35B-A3B（Qwen公布73.4）、Qwen3-Coder-Next（Qwen公布70.6）、Devstral Small 2（Mistral公布68.0）和gpt-oss-20b（OpenAI模型卡53.2），各自的测试配置不同；请用自己的diff测试两到三个。",
     "metaDescription": "代码评审可用的本地编程模型：许可证、体积、Ollama下载大小和厂商公布的SWE-bench得分，以及这些得分没有衡量的内容。",
     "heroImage": "/images/best-local-llms-code-review-hero-zh.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**目前没有公开基准测试衡量本地模型的代码评审能力，因此本页不做排名，而是列出开放权重编程模型的许可证、体积和厂商公布的智能体得分。** Qwen3.6-35B-A3B（Qwen公布SWE-bench Verified为73.4）和Devstral Small 2（Mistral公布为68.0）在模型卡中给出了得分；请用自己的diff试一试。",
+    "leadAnswerBlock": "**我们没有找到衡量本地模型代码评审能力的公开基准测试，因此本页不做排名，而是列出开放权重编程模型的许可证、体积和厂商公布的智能体得分。** 我们查看的模型卡中有四张列出了SWE-bench Verified得分：Qwen3.6-35B-A3B（Qwen公布73.4）、Qwen3-Coder-Next（Qwen公布70.6）、Devstral Small 2（Mistral公布68.0）和gpt-oss-20b（OpenAI模型卡53.2），各自的测试配置不同；请用自己的diff测试两到三个。",
     "readTime": "阅读约8分钟",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -2885,7 +2897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "目前没有公开基准测试衡量本地模型的代码评审质量；本页按许可证、体积和厂商公布的SWE-bench得分对比开放权重编程模型，并建议用自己的diff测试两到三个模型。"
+            "text": "我们没有找到衡量本地模型代码评审质量的公开基准测试；本页按许可证、体积和厂商公布的SWE-bench得分对比开放权重编程模型，并建议用自己的diff测试两到三个模型。"
           },
           {
             "type": "plain-terms",
@@ -2896,7 +2908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**没有评审类基准：** 下列得分衡量的是智能体解决GitHub issue的能力（SWE-bench），由模型厂商公布。我们没有自行运行。",
           "**Qwen3.6-35B-A3B：** Apache 2.0，总参数35B／激活3B，Qwen公布SWE-bench Verified为73.4。",
           "**Devstral Small 2：** Apache 2.0，24B参数，Mistral公布SWE-bench Verified为68.0；Ollama下载15 GB。",
-          "**测试配置不同：** 各厂商使用各自的智能体配置，两个得分不是直接对比。",
+          "**配置不同：** 各厂商使用各自的智能体配置，因此73.4、70.6、68.0和53.2并非直接对比结果。",
           "**内存：** 所列模型的Ollama下载大小在14 GB到65 GB之间，上下文长度还要额外占用内存。",
           "**方法：** 用自己的diff测试两到三个模型，并手动比较它们的发现。",
           "**角色：** 把输出当作建议；变更仍需由人审查和测试。"
@@ -2932,21 +2944,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "参数": "80B / 3B active",
             "许可证": "Apache 2.0",
             "Ollama下载": "52 GB",
-            "公布得分": "—"
+            "公布得分": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "模型": "gpt-oss-20b",
             "参数": "21B / 3.6B active",
             "许可证": "Apache 2.0",
             "Ollama下载": "14 GB",
-            "公布得分": "—"
+            "公布得分": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "模型": "gpt-oss-120b",
             "参数": "117B / 5.1B active",
             "许可证": "Apache 2.0",
             "Ollama下载": "65 GB",
-            "公布得分": "—"
+            "公布得分": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "模型": "Qwen2.5-Coder-32B",
@@ -2970,16 +2982,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama下载",
           "公布得分"
         ],
-        "note": "“—”表示所引用的模型卡没有得分表。SWE-V＝SWE-bench Verified，Pro＝SWE-bench Pro；得分来自各厂商，使用的智能体配置不同。日期与来源见“来源”。"
+        "note": "“—”表示所引用的模型卡没有列出SWE-bench得分。gpt-oss的单元格取自Hugging Face模型卡的条目（20b的推理设为medium）。SWE-V＝SWE-bench Verified，Pro＝SWE-bench Pro；得分来自各厂商，使用的智能体配置不同。日期与来源见“来源”。"
       },
       "scores": {
         "id": "scores",
         "title": "得分衡量什么",
         "items": [
           "**任务：** SWE-bench Verified衡量智能体能否在测试环境中解决真实的GitHub issue（[swebench.com](https://www.swebench.com/)）。它不衡量模型评审diff时能发现多少缺陷。",
-          "**来源与测试配置：** 根据Qwen3.6-35B-A3B的模型卡，Qwen使用内部智能体配置（bash和文件编辑工具，200K上下文）公布得分。Mistral在自家模型卡上公布了Devstral Small 2的68.0。两者配置不同，请勿视为同等条件下的对比。",
+          "**来源与测试配置：** 根据Qwen3.6-35B-A3B的模型卡，Qwen使用内部智能体配置（bash和文件编辑工具，200K上下文）公布得分。Mistral在自家模型卡上公布了Devstral Small 2的68.0，Qwen3-Coder-Next的模型卡列出70.6。70.6、73.4和68.0来自不同配置，请勿视为同等条件下的对比。",
           "**更新不一定更高：** 在同一张Qwen模型卡上，Qwen3.5-27B的SWE-bench Verified为75.0，高于Qwen3.6-35B-A3B的73.4。",
-          "**并非专为编程设计：** gpt-oss-20b和gpt-oss-120b是OpenAI的通用推理模型；我们没有为它们引用编程得分。",
+          "**并非专为编程设计：** gpt-oss-20b和gpt-oss-120b是OpenAI的通用推理模型。它们在Hugging Face的模型卡列出了评测结果，包括gpt-oss-20b的SWE-bench Verified 53.2（推理设为medium）和gpt-oss-120b的SWE-bench Pro 16.2；我们没有核对120b数值背后的设置。",
           "**较早的模型：** Qwen2.5-Coder-32B（Apache 2.0）和Llama 3.3 70B（Llama 3.3 Community License）仅作参照；我们没有为它们引用得分。",
           "**许可证：** Apache 2.0在满足其条件（例如保留声明）的前提下允许商用、修改和再分发。Llama 3.3 Community License有自己的条款；请阅读许可证原文。本文不构成法律意见。"
         ]
@@ -3006,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollama默认监听127.0.0.1。如果为了共享而设置`OLLAMA_HOST=0.0.0.0`，该API没有身份验证：任何能访问该端口的人都可以使用。请将其置于防火墙或带身份验证的代理之后。"
+        "note": "Ollama默认监听127.0.0.1。如果为了共享而设置`OLLAMA_HOST=0.0.0.0`，请注意Ollama的本地API不要求身份验证（[文档](https://docs.ollama.com/api/authentication)）：任何能访问该端口的人都可以使用。请将其置于防火墙或带身份验证的代理之后。"
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -3039,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "哪个本地模型最适合代码评审？",
-            "a": "目前没有公开基准测试对本地模型的代码评审能力排名，所以我们不指定“冠军”。在所列模型中，有两个在我们查看的模型卡上公布了SWE-bench Verified得分：Qwen3.6-35B-A3B（Qwen公布73.4）和Devstral Small 2（Mistral公布68.0），测试配置不同。请用自己的diff测试两到三个。"
+            "a": "我们没有找到对本地模型代码评审能力排名的公开基准测试，所以不指定“冠军”。在我们查看的模型卡中，有四张列出了SWE-bench Verified得分：Qwen3.6-35B-A3B（Qwen公布73.4）、Qwen3-Coder-Next（Qwen公布70.6）、Devstral Small 2（Mistral公布68.0）和gpt-oss-20b（OpenAI模型卡53.2），测试配置或设置不同。请用自己的diff测试两到三个。"
           },
           {
             "q": "SWE-bench得分就是代码评审得分吗？",
@@ -3083,7 +3095,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- 所列模型的默认下载大小（2026-12-11查阅）。",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- 按显存划分的默认上下文长度（2026-12-11查阅）。",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22，发布于2026-12-05。",
-          "[SWE-bench](https://www.swebench.com/) -- SWE-bench基准的说明。"
+          "[SWE-bench](https://www.swebench.com/) -- SWE-bench基准的说明。",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Qwen2.5-Coder-32B-Instruct的许可证和模型详情（2026-12-11查阅）。",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Llama 3.3 70B Instruct的许可证和条款（需申请访问，2026-12-11查阅）。"
         ]
       }
     },
@@ -3143,7 +3157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "哪个本地模型最适合代码评审？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "目前没有公开基准测试对本地模型的代码评审能力排名，所以我们不指定“冠军”。在所列模型中，有两个在我们查看的模型卡上公布了SWE-bench Verified得分：Qwen3.6-35B-A3B（Qwen公布73.4）和Devstral Small 2（Mistral公布68.0），测试配置不同。请用自己的diff测试两到三个。"
+            "text": "我们没有找到对本地模型代码评审能力排名的公开基准测试，所以不指定“冠军”。在我们查看的模型卡中，有四张列出了SWE-bench Verified得分：Qwen3.6-35B-A3B（Qwen公布73.4）、Qwen3-Coder-Next（Qwen公布70.6）、Devstral Small 2（Mistral公布68.0）和gpt-oss-20b（OpenAI模型卡53.2），测试配置或设置不同。请用自己的diff测试两到三个。"
           }
         },
         {
@@ -3299,12 +3313,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "LLMs locais para revisão de código em 2026: modelos, licenças e pontuações divulgadas",
-    "seoTitle": "Melhores LLMs locais para revisão de código 2026: pontuações",
-    "intro": "**Nenhum benchmark público mede como modelos locais revisam código; por isso esta página lista modelos de código de pesos abertos com licença, tamanho e as pontuações de agentes divulgadas por seus fabricantes, sem montar um ranking.** O Qwen3.6-35B-A3B (73.4 no SWE-bench Verified, segundo a Qwen) e o Devstral Small 2 (68.0, segundo a Mistral) divulgam pontuações em suas fichas; teste os dois nos seus próprios diffs.",
+    "seoTitle": "LLMs locais para revisão de código 2026: modelos, licenças, pontuações",
+    "intro": "**Não encontramos nenhum benchmark público que meça como modelos locais revisam código; por isso esta página lista modelos de código de pesos abertos com licença, tamanho e as pontuações de agentes divulgadas por seus fabricantes, sem montar um ranking.** Em quatro das fichas que conferimos há uma pontuação SWE-bench Verified: Qwen3.6-35B-A3B (73.4, segundo a Qwen), Qwen3-Coder-Next (70.6, segundo a Qwen), Devstral Small 2 (68.0, segundo a Mistral) e gpt-oss-20b (53.2, segundo a ficha da OpenAI), cada uma com seu próprio ambiente ou configuração; teste dois ou três nos seus próprios diffs.",
     "metaDescription": "Modelos de código locais para revisão de código: licenças, tamanhos, downloads no Ollama e pontuações SWE-bench dos fabricantes, e o que elas não medem.",
     "heroImage": "/images/best-local-llms-code-review-hero-pt.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**Nenhum benchmark público mede como modelos locais revisam código; por isso esta página lista modelos de código de pesos abertos com licença, tamanho e as pontuações de agentes divulgadas por seus fabricantes, sem montar um ranking.** O Qwen3.6-35B-A3B (73.4 no SWE-bench Verified, segundo a Qwen) e o Devstral Small 2 (68.0, segundo a Mistral) divulgam pontuações em suas fichas; teste os dois nos seus próprios diffs.",
+    "leadAnswerBlock": "**Não encontramos nenhum benchmark público que meça como modelos locais revisam código; por isso esta página lista modelos de código de pesos abertos com licença, tamanho e as pontuações de agentes divulgadas por seus fabricantes, sem montar um ranking.** Em quatro das fichas que conferimos há uma pontuação SWE-bench Verified: Qwen3.6-35B-A3B (73.4, segundo a Qwen), Qwen3-Coder-Next (70.6, segundo a Qwen), Devstral Small 2 (68.0, segundo a Mistral) e gpt-oss-20b (53.2, segundo a ficha da OpenAI), cada uma com seu próprio ambiente ou configuração; teste dois ou três nos seus próprios diffs.",
     "readTime": "8 min de leitura",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -3354,7 +3368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Nenhum benchmark público mede a qualidade de revisão de código de modelos locais; esta página compara modelos de código de pesos abertos por licença, tamanho e pontuações SWE-bench divulgadas pelos fabricantes, e recomenda testar dois ou três nos seus próprios diffs."
+            "text": "Não encontramos nenhum benchmark público que meça a qualidade de revisão de código de modelos locais; esta página compara modelos de código de pesos abertos por licença, tamanho e pontuações SWE-bench divulgadas pelos fabricantes, e recomenda testar dois ou três nos seus próprios diffs."
           },
           {
             "type": "plain-terms",
@@ -3365,7 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sem benchmark de revisão:** as pontuações abaixo medem agentes que resolvem issues do GitHub (SWE-bench), divulgadas pelos fabricantes. Nós não as executamos.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B parâmetros no total / 3B ativos, 73.4 no SWE-bench Verified segundo a Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B parâmetros, 68.0 no SWE-bench Verified segundo a Mistral; download de 15 GB no Ollama.",
-          "**Montagens diferentes:** cada fabricante usou seu próprio agente, então as duas pontuações não são um confronto direto.",
+          "**Ambientes diferentes:** cada fabricante usou seu próprio agente; 73.4, 70.6, 68.0 e 53.2 não são um confronto direto.",
           "**Memória:** os downloads do Ollama dos modelos listados vão de 14 GB a 65 GB; o tamanho do contexto se soma.",
           "**Método:** teste dois ou três modelos nos seus próprios diffs e compare os achados manualmente.",
           "**Papel:** trate a saída como sugestões; uma pessoa continua revisando e testando a mudança."
@@ -3401,21 +3415,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Parâmetros": "80B / 3B active",
             "Licença": "Apache 2.0",
             "Download no Ollama": "52 GB",
-            "Pontuação divulgada": "—"
+            "Pontuação divulgada": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "Modelo": "gpt-oss-20b",
             "Parâmetros": "21B / 3.6B active",
             "Licença": "Apache 2.0",
             "Download no Ollama": "14 GB",
-            "Pontuação divulgada": "—"
+            "Pontuação divulgada": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "Modelo": "gpt-oss-120b",
             "Parâmetros": "117B / 5.1B active",
             "Licença": "Apache 2.0",
             "Download no Ollama": "65 GB",
-            "Pontuação divulgada": "—"
+            "Pontuação divulgada": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "Modelo": "Qwen2.5-Coder-32B",
@@ -3439,16 +3453,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Download no Ollama",
           "Pontuação divulgada"
         ],
-        "note": "“—” significa que a ficha citada não traz tabela de pontuações. SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; as pontuações vêm de cada fabricante e usam agentes diferentes. Datas e fontes estão em Fontes."
+        "note": "“—” significa que a ficha citada não traz nenhuma pontuação SWE-bench. As células do gpt-oss reproduzem entradas das fichas do Hugging Face (20b com raciocínio em medium). SWE-V = SWE-bench Verified, Pro = SWE-bench Pro; as pontuações vêm de cada fabricante e usam agentes diferentes. Datas e fontes estão em Fontes."
       },
       "scores": {
         "id": "scores",
         "title": "O que as pontuações medem",
         "items": [
           "**Tarefa:** o SWE-bench Verified mede se um agente resolve issues reais do GitHub em um ambiente de teste ([swebench.com](https://www.swebench.com/)). Ele não mede quantos bugs um modelo encontra ao revisar um diff.",
-          "**Fonte e ambiente:** segundo a ficha do Qwen3.6-35B-A3B, a Qwen divulga suas pontuações com um agente interno (ferramentas de bash e edição de arquivos, contexto de 200K). A Mistral divulga o 68.0 do Devstral Small 2 na própria ficha. Os ambientes diferem, então não compare os dois como equivalentes.",
+          "**Fonte e ambiente:** segundo a ficha do Qwen3.6-35B-A3B, a Qwen divulga suas pontuações com um agente interno (ferramentas de bash e edição de arquivos, contexto de 200K). A Mistral divulga o 68.0 do Devstral Small 2 na própria ficha, e a ficha do Qwen3-Coder-Next traz 70.6. Os números 70.6, 73.4 e 68.0 vêm de ambientes diferentes, então não os compare como equivalentes.",
           "**Mais novo nem sempre é mais alto:** na mesma ficha da Qwen, o Qwen3.5-27B aparece com 75.0 no SWE-bench Verified, acima do Qwen3.6-35B-A3B com 73.4.",
-          "**Sem foco em código:** gpt-oss-20b e gpt-oss-120b são modelos de raciocínio gerais da OpenAI; não citamos pontuação de código para eles.",
+          "**Sem foco em código:** gpt-oss-20b e gpt-oss-120b são modelos de raciocínio gerais da OpenAI. Suas fichas no Hugging Face listam resultados de avaliação, entre eles SWE-bench Verified 53.2 para o gpt-oss-20b (raciocínio em medium) e SWE-bench Pro 16.2 para o gpt-oss-120b; não conferimos as configurações por trás do valor do 120b.",
           "**Modelos mais antigos:** Qwen2.5-Coder-32B (Apache 2.0) e Llama 3.3 70B (Llama 3.3 Community License) ficam como referência; não citamos pontuação para eles.",
           "**Licenças:** a Apache 2.0 permite uso comercial, modificação e redistribuição sob suas condições, como manter os avisos. A Llama 3.3 Community License tem termos próprios; leia o texto da licença, isto não é aconselhamento jurídico."
         ]
@@ -3475,7 +3489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "O Ollama escuta por padrão em 127.0.0.1. Se você definir `OLLAMA_HOST=0.0.0.0` para compartilhá-lo, a API não tem autenticação: qualquer pessoa que alcance a porta pode usá-la. Mantenha-a atrás de um firewall ou de um proxy com autenticação."
+        "note": "O Ollama escuta por padrão em 127.0.0.1. Se você definir `OLLAMA_HOST=0.0.0.0` para compartilhá-lo, saiba que a API local do Ollama não exige autenticação ([documentação](https://docs.ollama.com/api/authentication)): qualquer pessoa que alcance a porta pode usá-la. Mantenha-a atrás de um firewall ou de um proxy com autenticação."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -3508,7 +3522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Qual modelo local é melhor para revisão de código?",
-            "a": "Nenhum benchmark público classifica modelos locais em revisão de código, então não apontamos um vencedor. Dos modelos listados, dois divulgam pontuações SWE-bench Verified nas fichas que conferimos: Qwen3.6-35B-A3B (73.4, segundo a Qwen) e Devstral Small 2 (68.0, segundo a Mistral), medidas com montagens diferentes. Teste dois ou três nos seus diffs."
+            "a": "Não encontramos nenhum benchmark público que classifique modelos locais em revisão de código, então não apontamos um vencedor. Em quatro das fichas que conferimos há uma pontuação SWE-bench Verified: Qwen3.6-35B-A3B (73.4, segundo a Qwen), Qwen3-Coder-Next (70.6, segundo a Qwen), Devstral Small 2 (68.0, segundo a Mistral) e gpt-oss-20b (53.2, segundo a ficha da OpenAI), medidas com ambientes ou configurações diferentes. Teste dois ou três nos seus diffs."
           },
           {
             "q": "Uma pontuação SWE-bench é uma pontuação de revisão de código?",
@@ -3552,7 +3566,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- Tamanhos de download padrão dos modelos listados (consultado em 2026-12-11).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- Tamanho de contexto padrão conforme a VRAM (consultado em 2026-12-11).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, lançado em 2026-12-05.",
-          "[SWE-bench](https://www.swebench.com/) -- Descrição do benchmark SWE-bench."
+          "[SWE-bench](https://www.swebench.com/) -- Descrição do benchmark SWE-bench.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Licença e detalhes do modelo Qwen2.5-Coder-32B-Instruct (consultado em 2026-12-11).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Licença e termos do Llama 3.3 70B Instruct (acesso sob solicitação; consultado em 2026-12-11)."
         ]
       }
     },
@@ -3612,7 +3628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Qual modelo local é melhor para revisão de código?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nenhum benchmark público classifica modelos locais em revisão de código, então não apontamos um vencedor. Dos modelos listados, dois divulgam pontuações SWE-bench Verified nas fichas que conferimos: Qwen3.6-35B-A3B (73.4, segundo a Qwen) e Devstral Small 2 (68.0, segundo a Mistral), medidas com montagens diferentes. Teste dois ou três nos seus diffs."
+            "text": "Não encontramos nenhum benchmark público que classifique modelos locais em revisão de código, então não apontamos um vencedor. Em quatro das fichas que conferimos há uma pontuação SWE-bench Verified: Qwen3.6-35B-A3B (73.4, segundo a Qwen), Qwen3-Coder-Next (70.6, segundo a Qwen), Devstral Small 2 (68.0, segundo a Mistral) e gpt-oss-20b (53.2, segundo a ficha da OpenAI), medidas com ambientes ou configurações diferentes. Teste dois ou três nos seus diffs."
           }
         },
         {
@@ -3768,12 +3784,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "theme": "Models by Use Case",
     "title": "2026년 코드 리뷰용 로컬 LLM: 모델, 라이선스, 공개된 점수",
-    "seoTitle": "코드 리뷰용 로컬 LLM 2026: 점수가 말해 주는 것",
-    "intro": "**로컬 모델의 코드 리뷰 품질을 재는 공개 벤치마크는 없으므로, 이 페이지는 순위 대신 오픈 웨이트 코딩 모델을 라이선스, 크기, 제작사가 공개한 에이전트 점수로 정리합니다.** Qwen3.6-35B-A3B(Qwen 공개 SWE-bench Verified 73.4)와 Devstral Small 2(Mistral 공개 68.0)는 모델 카드에 점수를 게시했습니다. 자신의 diff로 직접 시험해 보시기 바랍니다.",
+    "seoTitle": "코드 리뷰용 로컬 LLM 2026: 모델, 라이선스, 공개 점수",
+    "intro": "**로컬 모델의 코드 리뷰 품질을 재는 공개 벤치마크를 찾지 못했으므로, 이 페이지는 순위 대신 오픈 웨이트 코딩 모델을 라이선스, 크기, 제작사가 공개한 에이전트 점수로 정리합니다.** 확인한 모델 카드 중 네 곳에 SWE-bench Verified 점수가 있습니다. Qwen3.6-35B-A3B(Qwen 공개 73.4), Qwen3-Coder-Next(Qwen 공개 70.6), Devstral Small 2(Mistral 공개 68.0), gpt-oss-20b(OpenAI 카드 53.2)이며 측정 구성은 각각 다릅니다. 자신의 diff로 두세 개 모델을 시험해 보시기 바랍니다.",
     "metaDescription": "코드 리뷰용 로컬 코딩 모델: 라이선스, 크기, Ollama 다운로드 용량, 제작사가 공개한 SWE-bench 점수와 그 한계.",
     "heroImage": "/images/best-local-llms-code-review-hero-ko.webp",
     "publishDate": "2026-04-05",
-    "leadAnswerBlock": "**로컬 모델의 코드 리뷰 품질을 재는 공개 벤치마크는 없으므로, 이 페이지는 순위 대신 오픈 웨이트 코딩 모델을 라이선스, 크기, 제작사가 공개한 에이전트 점수로 정리합니다.** Qwen3.6-35B-A3B(Qwen 공개 SWE-bench Verified 73.4)와 Devstral Small 2(Mistral 공개 68.0)는 모델 카드에 점수를 게시했습니다. 자신의 diff로 직접 시험해 보시기 바랍니다.",
+    "leadAnswerBlock": "**로컬 모델의 코드 리뷰 품질을 재는 공개 벤치마크를 찾지 못했으므로, 이 페이지는 순위 대신 오픈 웨이트 코딩 모델을 라이선스, 크기, 제작사가 공개한 에이전트 점수로 정리합니다.** 확인한 모델 카드 중 네 곳에 SWE-bench Verified 점수가 있습니다. Qwen3.6-35B-A3B(Qwen 공개 73.4), Qwen3-Coder-Next(Qwen 공개 70.6), Devstral Small 2(Mistral 공개 68.0), gpt-oss-20b(OpenAI 카드 53.2)이며 측정 구성은 각각 다릅니다. 자신의 diff로 두세 개 모델을 시험해 보시기 바랍니다.",
     "readTime": "8분 읽기",
     "educationalLevel": "Intermediate",
     "primaryTerm": "Code Review LLM",
@@ -3823,7 +3839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "로컬 모델의 코드 리뷰 품질을 재는 공개 벤치마크는 없으므로, 이 페이지는 오픈 웨이트 코딩 모델을 라이선스, 크기, 제작사가 공개한 SWE-bench 점수로 비교하고 자신의 diff로 두세 개 모델을 시험할 것을 권합니다."
+            "text": "로컬 모델의 코드 리뷰 품질을 재는 공개 벤치마크를 찾지 못했으므로, 이 페이지는 오픈 웨이트 코딩 모델을 라이선스, 크기, 제작사가 공개한 SWE-bench 점수로 비교하고 자신의 diff로 두세 개 모델을 시험할 것을 권합니다."
           },
           {
             "type": "plain-terms",
@@ -3834,7 +3850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**리뷰용 벤치마크 없음:** 아래 점수는 GitHub 이슈를 해결하는 에이전트를 재는 것(SWE-bench)이며 모델 제작사가 공개한 값입니다. 저희가 직접 실행하지 않았습니다.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 전체 35B / 활성 3B 파라미터, Qwen 공개 SWE-bench Verified 73.4.",
           "**Devstral Small 2:** Apache 2.0, 24B 파라미터, Mistral 공개 SWE-bench Verified 68.0, Ollama 다운로드 15 GB.",
-          "**측정 구성이 다름:** 제작사마다 자체 에이전트 구성을 사용했으므로 두 점수는 직접 대결 결과가 아닙니다.",
+          "**구성이 다름:** 제작사마다 자체 에이전트 구성을 썼으므로 73.4, 70.6, 68.0, 53.2는 직접 비교 결과가 아닙니다.",
           "**메모리:** 나열된 모델의 Ollama 다운로드 용량은 14 GB에서 65 GB이며, 여기에 컨텍스트 길이만큼이 더해집니다.",
           "**방법:** 자신의 diff로 두세 개 모델을 시험하고 지적 사항을 직접 비교합니다.",
           "**역할:** 출력은 제안으로 취급하고, 변경 사항의 검토와 테스트는 사람이 계속 맡습니다."
@@ -3870,21 +3886,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "파라미터": "80B / 3B active",
             "라이선스": "Apache 2.0",
             "Ollama 용량": "52 GB",
-            "공개 점수": "—"
+            "공개 점수": "SWE-V 70.6, Pro 44.3 (Qwen)"
           },
           {
             "모델": "gpt-oss-20b",
             "파라미터": "21B / 3.6B active",
             "라이선스": "Apache 2.0",
             "Ollama 용량": "14 GB",
-            "공개 점수": "—"
+            "공개 점수": "SWE-V 53.2 (OpenAI card)"
           },
           {
             "모델": "gpt-oss-120b",
             "파라미터": "117B / 5.1B active",
             "라이선스": "Apache 2.0",
             "Ollama 용량": "65 GB",
-            "공개 점수": "—"
+            "공개 점수": "SWE-Pro 16.2 (OpenAI card)"
           },
           {
             "모델": "Qwen2.5-Coder-32B",
@@ -3908,16 +3924,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama 용량",
           "공개 점수"
         ],
-        "note": "“—”는 인용한 모델 카드에 점수 표가 없다는 뜻입니다. SWE-V = SWE-bench Verified, Pro = SWE-bench Pro이며, 점수는 각 제작사가 공개한 값으로 에이전트 구성이 서로 다릅니다. 날짜와 출처는 출처 항목에 있습니다."
+        "note": "“—”는 인용한 모델 카드에 SWE-bench 점수가 없다는 뜻입니다. gpt-oss 셀은 Hugging Face 카드의 항목입니다(20b는 추론 설정 medium). SWE-V = SWE-bench Verified, Pro = SWE-bench Pro이며, 점수는 각 제작사가 공개한 값으로 에이전트 구성이 서로 다릅니다. 날짜와 출처는 출처 항목에 있습니다."
       },
       "scores": {
         "id": "scores",
         "title": "점수가 측정하는 것",
         "items": [
           "**과제:** SWE-bench Verified는 에이전트가 테스트 환경에서 실제 GitHub 이슈를 해결하는지를 측정합니다([swebench.com](https://www.swebench.com/)). diff를 리뷰할 때 모델이 버그를 몇 개 찾는지는 측정하지 않습니다.",
-          "**출처와 측정 환경:** Qwen3.6-35B-A3B 모델 카드에 따르면 Qwen은 내부 에이전트 구성(bash와 파일 편집 도구, 200K 컨텍스트)으로 점수를 공개했습니다. Mistral은 Devstral Small 2의 68.0을 자사 카드에 공개했습니다. 구성이 다르므로 두 값을 동등하게 비교하지 마십시오.",
+          "**출처와 측정 환경:** Qwen3.6-35B-A3B 모델 카드에 따르면 Qwen은 내부 에이전트 구성(bash와 파일 편집 도구, 200K 컨텍스트)으로 점수를 공개했습니다. Mistral은 Devstral Small 2의 68.0을 자사 카드에 공개했고, Qwen3-Coder-Next 카드에는 70.6이 있습니다. 70.6, 73.4, 68.0은 서로 다른 구성의 값이므로 동등하게 비교하지 마십시오.",
           "**최신이 항상 높은 것은 아님:** 같은 Qwen 카드에서 Qwen3.5-27B는 SWE-bench Verified 75.0으로, 73.4인 Qwen3.6-35B-A3B보다 높습니다.",
-          "**코딩 특화 아님:** gpt-oss-20b와 gpt-oss-120b는 OpenAI의 범용 추론 모델이며, 코딩 점수는 인용하지 않습니다.",
+          "**코딩 특화 아님:** gpt-oss-20b와 gpt-oss-120b는 OpenAI의 범용 추론 모델입니다. Hugging Face 카드에는 평가 결과가 있으며, gpt-oss-20b는 SWE-bench Verified 53.2(추론 설정 medium), gpt-oss-120b는 SWE-bench Pro 16.2입니다. 120b 값의 설정은 확인하지 않았습니다.",
           "**이전 모델:** Qwen2.5-Coder-32B(Apache 2.0)와 Llama 3.3 70B(Llama 3.3 Community License)는 참고용으로 남겼으며 점수는 인용하지 않습니다.",
           "**라이선스:** Apache 2.0은 고지 유지 등 조건 아래 상업적 이용, 수정, 재배포를 허용합니다. Llama 3.3 Community License에는 별도 조건이 있으니 라이선스 원문을 읽으시기 바랍니다. 법률 자문이 아닙니다."
         ]
@@ -3944,7 +3960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "codeBlock": "import json\nimport subprocess\nimport urllib.request\n\ndiff = subprocess.run([\"git\", \"diff\", \"--staged\"], capture_output=True, text=True).stdout\npayload = {\n    \"model\": \"devstral-small-2\",\n    \"stream\": False,\n    \"options\": {\"num_ctx\": 32768},\n    \"messages\": [\n        {\"role\": \"system\", \"content\": \"You are a careful code reviewer.\"},\n        {\"role\": \"user\", \"content\": \"Review this diff for bugs, security issues and unclear logic. \"\n            \"For each finding give file, line, severity (high/medium/low) and a suggested fix. \"\n            \"If you find nothing, say so.\\n\\n\" + diff},\n    ],\n}\nreq = urllib.request.Request(\n    \"http://127.0.0.1:11434/api/chat\",\n    data=json.dumps(payload).encode(),\n    headers={\"Content-Type\": \"application/json\"},\n)\nprint(json.load(urllib.request.urlopen(req))[\"message\"][\"content\"])",
         "codeLanguage": "python",
-        "note": "Ollama는 기본적으로 127.0.0.1에서 수신합니다. 공유하려고 `OLLAMA_HOST=0.0.0.0`을 설정하면 API에는 인증이 없어, 해당 포트에 접근할 수 있는 누구나 사용할 수 있습니다. 방화벽 뒤나 인증 프록시 뒤에 두십시오."
+        "note": "Ollama는 기본적으로 127.0.0.1에서 수신합니다. 공유하려고 `OLLAMA_HOST=0.0.0.0`을 설정한다면, Ollama의 로컬 API는 인증을 요구하지 않는다는 점에 유의하십시오([문서](https://docs.ollama.com/api/authentication)). 해당 포트에 접근할 수 있는 누구나 사용할 수 있습니다. 방화벽 뒤나 인증 프록시 뒤에 두십시오."
       },
       "common-mistakes": {
         "id": "common-mistakes",
@@ -3977,7 +3993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "코드 리뷰에는 어떤 로컬 모델이 좋습니까?",
-            "a": "로컬 모델을 코드 리뷰로 순위 매기는 공개 벤치마크가 없으므로 우승자를 지목하지 않습니다. 나열한 모델 중 저희가 확인한 카드에 SWE-bench Verified 점수를 공개한 것은 둘입니다. Qwen3.6-35B-A3B(Qwen 공개 73.4)와 Devstral Small 2(Mistral 공개 68.0)이며, 측정 구성은 서로 다릅니다. 자신의 diff로 두세 개를 시험해 보십시오."
+            "a": "로컬 모델을 코드 리뷰로 순위 매기는 공개 벤치마크를 찾지 못했으므로 우승자를 지목하지 않습니다. 저희가 확인한 카드 중 네 곳에 SWE-bench Verified 점수가 있습니다. Qwen3.6-35B-A3B(Qwen 공개 73.4), Qwen3-Coder-Next(Qwen 공개 70.6), Devstral Small 2(Mistral 공개 68.0), gpt-oss-20b(OpenAI 카드 53.2)이며, 측정 구성이나 설정은 서로 다릅니다. 자신의 diff로 두세 개를 시험해 보십시오."
           },
           {
             "q": "SWE-bench 점수는 코드 리뷰 점수입니까?",
@@ -4021,7 +4037,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Ollama library: qwen3.6, devstral-small-2, qwen3-coder, gpt-oss, qwen2.5-coder, llama3.3](https://ollama.com/library) -- 나열한 모델의 기본 다운로드 용량(2026-12-11 확인).",
           "[Ollama documentation: context length](https://docs.ollama.com/context-length) -- VRAM별 기본 컨텍스트 길이(2026-12-11 확인).",
           "[Ollama releases (GitHub)](https://github.com/ollama/ollama/releases) -- Ollama v0.40.22, 2026-12-05 릴리스.",
-          "[SWE-bench](https://www.swebench.com/) -- SWE-bench 벤치마크 설명."
+          "[SWE-bench](https://www.swebench.com/) -- SWE-bench 벤치마크 설명.",
+          "[Qwen2.5-Coder-32B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) -- Qwen2.5-Coder-32B-Instruct의 라이선스와 모델 세부 정보(2026-12-11 확인).",
+          "[Llama 3.3 70B Instruct model card (Hugging Face)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Llama 3.3 70B Instruct의 라이선스와 약관(접근 신청 필요, 2026-12-11 확인)."
         ]
       }
     },
@@ -4081,7 +4099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "코드 리뷰에는 어떤 로컬 모델이 좋습니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "로컬 모델을 코드 리뷰로 순위 매기는 공개 벤치마크가 없으므로 우승자를 지목하지 않습니다. 나열한 모델 중 저희가 확인한 카드에 SWE-bench Verified 점수를 공개한 것은 둘입니다. Qwen3.6-35B-A3B(Qwen 공개 73.4)와 Devstral Small 2(Mistral 공개 68.0)이며, 측정 구성은 서로 다릅니다. 자신의 diff로 두세 개를 시험해 보십시오."
+            "text": "로컬 모델을 코드 리뷰로 순위 매기는 공개 벤치마크를 찾지 못했으므로 우승자를 지목하지 않습니다. 저희가 확인한 카드 중 네 곳에 SWE-bench Verified 점수가 있습니다. Qwen3.6-35B-A3B(Qwen 공개 73.4), Qwen3-Coder-Next(Qwen 공개 70.6), Devstral Small 2(Mistral 공개 68.0), gpt-oss-20b(OpenAI 카드 53.2)이며, 측정 구성이나 설정은 서로 다릅니다. 자신의 diff로 두세 개를 시험해 보십시오."
           }
         },
         {
