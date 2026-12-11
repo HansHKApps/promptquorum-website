@@ -1,0 +1,38 @@
+
+## 2026-12-11 (vs 5f5ad6262)
+- How do I set up the ZBT-2 as a Thread border router in Home Assistant?
+- Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The [Home Assistant Thread documentation](https://www.home-assistant.io/integrations/thread/) has the full steps. While the stick is u
+- How do I set up the ZBT-2 as a Thread border router in Home Assistant?
+- Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The Home Assistant Thread documentation has the full steps. While the stick is used for Thread, it does not serve your Zigbee devices.
+- Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?
+- Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der [Thread-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/thr
+- Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?
+- Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der Thread-Dokumentation von Home Assistant. Solange der Stick für Thread genutzt wird, bedi
+- Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?
+- Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La [documentation Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) détaille les étapes. T
+- Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?
+- Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La documentation Thread de Home Assistant détaille les étapes. Tant que la clé sert à Thread, elle ne gère pas vos app
+- ¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?
+- Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La [documentación de Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) explica todos los pasos. Mientra
+- ¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?
+- Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La documentación de Thread de Home Assistant explica todos los pasos. Mientras el adaptador se use para Thread, no atiende tus disp
+- Home AssistantでZBT-2をThreadボーダールーターとして設定するには？
+- OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順は[Home AssistantのThreadドキュメント](https://www.home-assistant.io/integrations/thread/)にあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。
+- Home AssistantでZBT-2をThreadボーダールーターとして設定するには？
+- OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順はHome AssistantのThreadドキュメントにあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。
+- 如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？
+- 安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 [Home Assistant 的 Thread 文档](https://www.home-assistant.io/integrations/thread/)。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。
+- 如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？
+- 安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 Home Assistant 的 Thread 文档。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。
+- Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?
+- Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A [documentação de Thread do Home Assistant](https://www.home-assistant.io/integrations/thread/) traz o passo a passo. Enquant
+- Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?
+- Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A documentação de Thread do Home Assistant traz o passo a passo. Enquanto o adaptador estiver em uso para Thread, ele não aten
+- كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟
+- ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في [توثيق Thread في Home Assistant](https://www.home-assistant.io/integrations/thread/). وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigb
+- كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟
+- ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في توثيق Thread في Home Assistant. وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigbee لديك.
+- Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?
+- OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 [Home Assistant Thread 문서](https://www.home-assistant.io/integrations/thread/)에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다.
+- Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?
+- OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 Home Assistant Thread 문서에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다.
