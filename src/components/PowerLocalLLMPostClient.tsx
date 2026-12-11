@@ -12,7 +12,8 @@
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { videosFor } from '@/lib/videos/registry'
-import { VideoGuides } from '@/components/local-ai-directory/VideoGuides'
+import { VideoBlock } from '@/components/VideoBlock'
+import { DIRECTORY_VIDEOS } from '@/data/site-videos'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
@@ -1671,6 +1672,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
 
+        {isDirectoryPage && <VideoBlock videos={DIRECTORY_VIDEOS} lang={lang} className="mb-10" />}
+
         {/* Local AI App Directory: the interactive hub renders full-bleed
             directly under the header/intro, ahead of every other content
             block — the audit's "directory is the page" fix (page-redesign-v2.md
@@ -1915,7 +1918,6 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                     key === 'relatedReading' ? <AffiliateBannerSlot key={`${key}-ap3`} at="AP3" /> : null,
                     key === 'relatedReading' ? <AdTestSlot key={`${key}-t3`} at="P3" /> : null,
                     el,
-                    isDirectoryPage && lang === 'en' && key === 'stacks' ? <VideoGuides key="video-guides" /> : null,
                     ...videosFor(slug, key, lang).map((v) => (
                       <YouTubeEmbed key={`${key}-yt-${v.id}`} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
                     )),

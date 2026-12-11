@@ -3,7 +3,7 @@
 // the metadata + JSON-LD + page JSX logic lives in exactly one place.
 
 import { buildVideoObjects } from '@/lib/videos/registry'
-import { directoryVideoObjects } from '@/data/directory-videos'
+import { DIRECTORY_VIDEOS, videoObjects } from '@/data/site-videos'
 import { CATEGORY_COMPARE_ARTICLE } from '@/lib/power-local-llm/apps/compare-schema'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
 import type { CategoryGroupKey } from '@/lib/power-local-llm/apps/categories'
@@ -480,7 +480,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {itemListSchemas.map((schema, i) => (
         <script key={`itemlist-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
-      {isLocalAiDirectory && lang === 'en' && directoryVideoObjects().map((v) => (
+      {isLocalAiDirectory && videoObjects(DIRECTORY_VIDEOS, 'the PromptQuorum Local AI App Directory').map((v) => (
         <script key={`dir-video-${v.contentUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
       {buildVideoObjects(slug).map((v) => (

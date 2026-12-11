@@ -29,3 +29,16 @@ export const PAGE_VIDEO_LABELS: Record<VideoLabelLang, {
   ar: { sectionHeading: 'شاهد الفيديو: ملخص وشرح كامل', kindTwoMin: 'ملخص في دقيقتين', kindFull: 'الفيديو الكامل', kindShort: 'نسخة في 30 ثانية', playLabel: 'تشغيل الفيديو', watchOnYouTube: 'شاهد على YouTube', englishNarration: 'التعليق الصوتي بالإنجليزية', aiNote: 'التعليق والصور مُنشأة بالذكاء الاصطناعي', thumbAltPrefix: 'الصورة المصغّرة للفيديو' },
   ko: { sectionHeading: '영상으로 보기: 요약과 전체 가이드', kindTwoMin: '2분 요약', kindFull: '전체 영상', kindShort: '30초 버전', playLabel: '영상 재생', watchOnYouTube: 'YouTube에서 보기', englishNarration: '영어 내레이션', aiNote: '내레이션과 영상은 AI로 생성', thumbAltPrefix: '동영상 썸네일' },
 }
+
+// Heading and language note for the video block (directory + Academy). The videos themselves are English only.
+export const VIDEO_BLOCK_LABELS: Record<VideoLabelLang, { heading: string; inEnglish: string }> = {
+  en: { heading: 'Videos', inEnglish: 'Video in English' },
+  de: { heading: 'Videos', inEnglish: 'Video auf Englisch' },
+  fr: { heading: 'Vidéos', inEnglish: 'Vidéo en anglais' },
+  ja: { heading: '動画', inEnglish: '動画は英語です' },
+  zh: { heading: '视频', inEnglish: '视频为英语' },
+  es: { heading: 'Vídeos', inEnglish: 'Vídeo en inglés' },
+  pt: { heading: 'Vídeos', inEnglish: 'Vídeo em inglês' },
+  ar: { heading: 'الفيديوهات', inEnglish: 'الفيديو باللغة الإنجليزية' },
+  ko: { heading: '동영상', inEnglish: '영어 동영상입니다' },
+}
