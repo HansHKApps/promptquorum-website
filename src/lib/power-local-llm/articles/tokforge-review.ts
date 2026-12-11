@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'Version 1.3.9.11, shown on Google Play on 11 December 2026; the developer's own what's-new page, last verified 24 November 2026, listed 1.3.9.10, and older pages may still show 1.0.',
+        note: 'Version 1.3.9.11, shown on Google Play on 11 December 2026; the developer\'s own what\'s-new page, last verified 24 November 2026, listed 1.3.9.10, and older pages may still show 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1621,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: 'バージョン1.3.9.11(2026年12月11日にGoogle Playに表示)。開発者自身の「What's new」ページ(最終確認2026年11月24日)は1.3.9.10と記載しており、古いページや掲載情報には、まだ1.0と表示されている場合があります。',
+        note: 'バージョン1.3.9.11(2026年12月11日にGoogle Playに表示)。開発者自身の「What\'s new」ページ(最終確認2026年11月24日)は1.3.9.10と記載しており、古いページや掲載情報には、まだ1.0と表示されている場合があります。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1727,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '利点': 'Android版はGoogle Playで公開中',
-            '実際の使用での意味': '開発者の「What's new」ページ(最終確認2026年11月24日)ではバージョン1.3.9.10がGoogle Play版とされており、Playの掲載情報は現在1.3.9.11を表示しています。',
+            '実際の使用での意味': '開発者の「What\'s new」ページ(最終確認2026年11月24日)ではバージョン1.3.9.10がGoogle Play版とされており、Playの掲載情報は現在1.3.9.11を表示しています。',
             '制約・注意点': 'インストール数は少なく(10K+)、iPhone版はベータ。',
           },
         ],
