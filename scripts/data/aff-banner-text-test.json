@@ -5,6 +5,7 @@
   "T1",
   "T2",
   "T3",
+  "T4",
   "P1"
  ],
  "pages": {
@@ -29,127 +30,127 @@
    "tier": "high"
   },
   "/balcony-solar/allpowers-balcony-solar": {
-   "arm": "P1",
+   "arm": "T4",
    "cluster": "balcony-solar",
    "tier": "medium"
   },
   "/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar": {
-   "arm": "C",
+   "arm": "P1",
    "cluster": "balcony-solar",
    "tier": "medium"
   },
   "/balcony-solar/best-balcony-solar-home-battery-us-2026": {
-   "arm": "T1",
+   "arm": "C",
    "cluster": "balcony-solar",
    "tier": "medium"
   },
   "/balcony-solar/bluetti-balcony-solar": {
-   "arm": "T2",
+   "arm": "T1",
    "cluster": "balcony-solar",
    "tier": "medium"
   },
   "/balcony-solar/renogy-balcony-solar": {
-   "arm": "T3",
+   "arm": "T2",
    "cluster": "balcony-solar",
    "tier": "medium"
   },
   "/local-llms/best-budget-gpus-local-llm": {
-   "arm": "P1",
+   "arm": "T3",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026": {
-   "arm": "C",
+   "arm": "T4",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/best-amd-gpus-local-llm": {
-   "arm": "T1",
+   "arm": "P1",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/local-llm-pc-build-2000": {
-   "arm": "T2",
+   "arm": "C",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/multi-gpu-local-llms": {
-   "arm": "T3",
+   "arm": "T1",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/rtx-5090-vs-rtx-4090-local-llm": {
-   "arm": "P1",
+   "arm": "T2",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/best-gpus-for-local-llms": {
-   "arm": "C",
+   "arm": "T3",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/enterprise-gpu-server-buying-guide": {
-   "arm": "T1",
+   "arm": "T4",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/qwen-local-deployment-guide-2026": {
-   "arm": "T2",
+   "arm": "P1",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/best-laptops-local-llm": {
-   "arm": "T3",
+   "arm": "C",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/best-llm-fine-tuning-framework": {
-   "arm": "P1",
+   "arm": "T1",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/local-llm-hardware-guide": {
-   "arm": "C",
+   "arm": "T2",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/best-amd-mini-pc-local-llm-2026": {
-   "arm": "T1",
+   "arm": "T3",
    "cluster": "local-llms",
    "tier": "high"
   },
   "/local-llms/best-gpu-for-llm-inference-under-500-2026": {
-   "arm": "T2",
+   "arm": "T4",
    "cluster": "local-llms",
    "tier": "medium"
   },
   "/local-llms/best-ai-code-review-tools": {
-   "arm": "T3",
-   "cluster": "local-llms",
-   "tier": "medium"
-  },
-  "/local-llms/best-vector-database": {
    "arm": "P1",
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/local-llms/best-ai-agent-framework": {
+  "/local-llms/best-vector-database": {
    "arm": "C",
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/local-llms/local-llm-cost-calculator-build-vs-rent-2026": {
+  "/local-llms/best-ai-agent-framework": {
    "arm": "T1",
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/local-llms/best-mini-pcs-local-llm": {
+  "/local-llms/local-llm-cost-calculator-build-vs-rent-2026": {
    "arm": "T2",
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/local-llms/best-llm-evaluation-tools": {
+  "/local-llms/best-mini-pcs-local-llm": {
    "arm": "T3",
+   "cluster": "local-llms",
+   "tier": "medium"
+  },
+  "/local-llms/best-llm-evaluation-tools": {
+   "arm": "T4",
    "cluster": "local-llms",
    "tier": "medium"
   },
@@ -179,127 +180,127 @@
    "tier": "medium"
   },
   "/local-llms/soc2-iso27001-self-hosted-llm-compliance": {
-   "arm": "P1",
+   "arm": "T4",
    "cluster": "local-llms",
    "tier": "medium"
   },
   "/local-llms/eu-cloud-gpu-gdpr-2026": {
-   "arm": "C",
+   "arm": "P1",
    "cluster": "local-llms",
    "tier": "medium"
   },
   "/local-llms/best-llm-api-gateway": {
-   "arm": "T1",
+   "arm": "C",
    "cluster": "local-llms",
    "tier": "medium"
   },
   "/power-local-llm/local-llm-run-serve-compared": {
-   "arm": "T2",
+   "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/asus-mini-pc-local-ai": {
-   "arm": "T3",
+   "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/vast-ai-review": {
-   "arm": "P1",
+   "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/locally-ai-review": {
-   "arm": "C",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/best-ai-coding-tools-comparison-2026": {
-   "arm": "T1",
+   "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/rtx-3090-local-llm-buy-or-rent": {
-   "arm": "T2",
+   "arm": "C",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline": {
-   "arm": "T3",
+   "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/best-mac-for-local-ai-2026": {
-   "arm": "P1",
+   "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/local-ai-video-generation-vs-cloud": {
-   "arm": "C",
+   "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/best-monitors-ai-development-2026": {
-   "arm": "T1",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/deepseek-vs-qwen-coding-local-2026": {
-   "arm": "T2",
+   "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/deepseek-offline-china-self-hosted-2026": {
-   "arm": "T3",
+   "arm": "C",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/local-llm-voice-audio-compared": {
-   "arm": "P1",
+   "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "high"
   },
   "/power-local-llm/local-llm-images-video-compared": {
-   "arm": "C",
+   "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/chatterbox-vs-elevenlabs": {
-   "arm": "T1",
+   "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/local-ai-workstation-build-guide": {
-   "arm": "T2",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/local-pdf-parsers-compared": {
-   "arm": "T3",
-   "cluster": "power-local-llm",
-   "tier": "medium"
-  },
-  "/power-local-llm/best-local-llm-ide-plugins-2026": {
    "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/animatediff-video-generation-guide": {
+  "/power-local-llm/best-local-llm-ide-plugins-2026": {
    "arm": "C",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud": {
+  "/power-local-llm/animatediff-video-generation-guide": {
    "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/best-nas-storage-local-ai-models-2026": {
+  "/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud": {
    "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/aquavoice-review": {
+  "/power-local-llm/best-nas-storage-local-ai-models-2026": {
    "arm": "T3",
+   "cluster": "power-local-llm",
+   "tier": "medium"
+  },
+  "/power-local-llm/aquavoice-review": {
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
@@ -329,127 +330,127 @@
    "tier": "medium"
   },
   "/power-local-llm/novita-ai-review": {
-   "arm": "P1",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/local-llm-electricity-cost-balcony-solar": {
-   "arm": "C",
+   "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies": {
-   "arm": "T1",
+   "arm": "C",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/local-llm-knowledge-retrieval-compared": {
-   "arm": "T2",
+   "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-web-hosting": {
-   "arm": "T3",
+   "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-affiliate-tools-ai-developers-2026": {
-   "arm": "P1",
+   "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma": {
-   "arm": "C",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/loci-ai-review-offline-local-ai": {
-   "arm": "T1",
+   "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-gpu-buying-guide-local-llm-2026": {
-   "arm": "T2",
+   "arm": "C",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-vpn-ai-privacy-local-llm-2026": {
-   "arm": "T3",
+   "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/agnai-review": {
-   "arm": "P1",
+   "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise": {
-   "arm": "C",
+   "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/enterprise-rag-vector-database-deployment-guide": {
-   "arm": "T1",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-workstation-build-local-ai-2026": {
-   "arm": "T2",
+   "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/elevenlabs-vs-local-tts-piper-xtts": {
-   "arm": "T3",
+   "arm": "C",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/aori-ai-personal-agent-review": {
-   "arm": "P1",
+   "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026": {
-   "arm": "C",
+   "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart": {
-   "arm": "T1",
+   "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-laptop-for-local-llm": {
-   "arm": "T2",
+   "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
   "/power-local-llm/best-ai-marketing-software-enterprise": {
-   "arm": "T3",
-   "cluster": "power-local-llm",
-   "tier": "medium"
-  },
-  "/power-local-llm/best-ai-courses-certifications-2026": {
    "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/voice-ai-writers-cloud-vs-local": {
+  "/power-local-llm/best-ai-courses-certifications-2026": {
    "arm": "C",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/clore-ai-review": {
+  "/power-local-llm/voice-ai-writers-cloud-vs-local": {
    "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots": {
+  "/power-local-llm/clore-ai-review": {
    "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/prompt-bites/best-intel-arc-gpu-local-llm": {
+  "/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots": {
    "arm": "T3",
+   "cluster": "power-local-llm",
+   "tier": "medium"
+  },
+  "/prompt-bites/best-intel-arc-gpu-local-llm": {
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "high"
   },
@@ -479,127 +480,127 @@
    "tier": "high"
   },
   "/prompt-bites/mac-mini-m4-local-llm": {
-   "arm": "P1",
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "high"
   },
   "/prompt-bites/best-local-llm-32gb-unified-memory-mac": {
-   "arm": "C",
+   "arm": "P1",
    "cluster": "prompt-bites",
    "tier": "high"
   },
   "/prompt-bites/best-windows-laptop-local-llm-under-1500": {
-   "arm": "T1",
+   "arm": "C",
    "cluster": "prompt-bites",
    "tier": "high"
   },
   "/prompt-bites/best-local-llm-benchmarking-tool": {
-   "arm": "T2",
+   "arm": "T1",
    "cluster": "prompt-bites",
    "tier": "high"
   },
   "/prompt-bites/local-llm-raspberry-pi-5": {
-   "arm": "T3",
+   "arm": "T2",
    "cluster": "prompt-bites",
    "tier": "high"
   },
   "/prompt-bites/m4-max-vs-m4-pro-local-llm": {
-   "arm": "P1",
+   "arm": "T3",
    "cluster": "prompt-bites",
    "tier": "high"
   },
   "/prompt-bites/best-vpn-for-ai-development-china-2026": {
-   "arm": "C",
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-connecticut": {
-   "arm": "T1",
+   "arm": "P1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-new-york": {
-   "arm": "T2",
+   "arm": "C",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-maine": {
-   "arm": "T3",
+   "arm": "T1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/best-gpu-under-1000-local-llm": {
-   "arm": "P1",
+   "arm": "T2",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-maryland": {
-   "arm": "C",
+   "arm": "T3",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/best-gpu-local-llm-uae-price": {
-   "arm": "T1",
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/best-model-merging-tool-mergekit": {
-   "arm": "T2",
+   "arm": "P1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/cloud-gpu-cost-per-hour": {
-   "arm": "T3",
+   "arm": "C",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-virginia": {
-   "arm": "P1",
+   "arm": "T1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/deepseek-r1-distill-vram-cheatsheet": {
-   "arm": "C",
+   "arm": "T2",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/best-local-llm-legal-medical-privacy": {
-   "arm": "T1",
+   "arm": "T3",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-vermont": {
-   "arm": "T2",
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/cheapest-way-to-run-70b-model-locally": {
-   "arm": "T3",
-   "cluster": "prompt-bites",
-   "tier": "medium"
-  },
-  "/prompt-bites/best-pii-redaction-tool-local-llm": {
    "arm": "P1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
-  "/prompt-bites/is-balcony-solar-legal-new-hampshire": {
+  "/prompt-bites/best-pii-redaction-tool-local-llm": {
    "arm": "C",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
-  "/prompt-bites/is-balcony-solar-legal-utah": {
+  "/prompt-bites/is-balcony-solar-legal-new-hampshire": {
    "arm": "T1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
-  "/prompt-bites/best-gpu-local-llm-japan-price": {
+  "/prompt-bites/is-balcony-solar-legal-utah": {
    "arm": "T2",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
-  "/prompt-bites/is-balcony-solar-legal-colorado": {
+  "/prompt-bites/best-gpu-local-llm-japan-price": {
    "arm": "T3",
+   "cluster": "prompt-bites",
+   "tier": "medium"
+  },
+  "/prompt-bites/is-balcony-solar-legal-colorado": {
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
@@ -629,82 +630,82 @@
    "tier": "medium"
   },
   "/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour": {
-   "arm": "P1",
+   "arm": "T4",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/is-balcony-solar-legal-california": {
-   "arm": "C",
+   "arm": "P1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/best-local-llm-reasoning-ui": {
-   "arm": "T1",
+   "arm": "C",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/rtx-4060-vs-rtx-3060-12gb": {
-   "arm": "T2",
+   "arm": "T1",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/best-rtx-4090-setup-70b-models": {
-   "arm": "T3",
+   "arm": "T2",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/prompt-bites/runpod-vs-vastai-pricing": {
-   "arm": "P1",
+   "arm": "T3",
    "cluster": "prompt-bites",
    "tier": "medium"
   },
   "/smart-home/best-mini-pc-home-assistant-local-ai": {
-   "arm": "C",
+   "arm": "T4",
    "cluster": "smart-home",
    "tier": "high"
   },
   "/smart-home/best-zigbee-thread-dongles-2027": {
-   "arm": "T1",
+   "arm": "P1",
    "cluster": "smart-home",
    "tier": "high"
   },
   "/smart-home/beelink-ser8-local-ai-review": {
-   "arm": "T2",
-   "cluster": "smart-home",
-   "tier": "high"
-  },
-  "/smart-home/gmktec-g3-plus-local-ai-review": {
-   "arm": "T3",
-   "cluster": "smart-home",
-   "tier": "high"
-  },
-  "/smart-home/minisforum-um890-pro-local-ai-review": {
-   "arm": "P1",
-   "cluster": "smart-home",
-   "tier": "high"
-  },
-  "/smart-home/best-energy-monitoring-smart-plugs-2027": {
    "arm": "C",
    "cluster": "smart-home",
    "tier": "high"
   },
-  "/smart-home/beelink-eq14-local-ai-review": {
+  "/smart-home/gmktec-g3-plus-local-ai-review": {
    "arm": "T1",
+   "cluster": "smart-home",
+   "tier": "high"
+  },
+  "/smart-home/minisforum-um890-pro-local-ai-review": {
+   "arm": "T2",
+   "cluster": "smart-home",
+   "tier": "high"
+  },
+  "/smart-home/best-energy-monitoring-smart-plugs-2027": {
+   "arm": "T3",
+   "cluster": "smart-home",
+   "tier": "high"
+  },
+  "/smart-home/beelink-eq14-local-ai-review": {
+   "arm": "T4",
    "cluster": "smart-home",
    "tier": "medium"
   },
   "/smart-home/best-smart-home-hubs-2027": {
-   "arm": "T2",
+   "arm": "P1",
    "cluster": "smart-home",
    "tier": "medium"
   },
   "/smart-home/geekom-a9-max-local-ai-review": {
-   "arm": "T3",
+   "arm": "C",
    "cluster": "smart-home",
    "tier": "medium"
   },
   "/smart-home/best-smart-thermostats-local-ai-2027": {
-   "arm": "P1",
+   "arm": "T1",
    "cluster": "smart-home",
    "tier": "medium"
   }
