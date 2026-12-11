@@ -8,22 +8,23 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-en.webp',
     title: 'MLC Chat Review: The Mobile App Built on MLC LLM, Assessed Honestly',
-    seoTitle: 'MLC Chat Review: iOS, Android & Cross-Platform Setup',
+    seoTitle: "MLC Chat Review: Android APK, iPhone Download & Setup",
     intro:
       'MLC Chat is the consumer-facing chat app built on top of the [MLC LLM](https://github.com/mlc-ai/mlc-llm) compiler and runtime — the project PromptQuorum covers in depth in [MLC LLM Explained](/power-local-llm/mlc-llm-explained). This review focuses specifically on the app experience: real download channels, actual setup steps, which models it ships with, and honest limitations, rather than re-explaining the underlying compilation technology. If you want the deeper technical picture of how MLC LLM compiles models for GPU-accelerated inference across platforms, read [MLC LLM Explained](/power-local-llm/mlc-llm-explained) first; this article assumes that context and stays focused on the app itself.',
     metaDescription:
-      'MLC Chat review 2026: the mobile/desktop chat app built on MLC LLM. Real iOS App Store and Android APK download channels, actual setup steps, Apache-2.0 license, and honest limitations for on-device AI chat.',
+      "MLC Chat on Android and iPhone: where to get the APK or App Store version, how to set it up, its limits, and why the app has had no update since 2024.",
     twitterDescription:
       'MLC Chat review 2026: the consumer chat app built on the MLC LLM compiler. Real download channels (iOS App Store, Android APK), actual setup steps, and an honest look at where it is — and is not — a good fit. Final entry in PromptQuorum\'s local AI tools review series.',
     audience:
@@ -44,21 +45,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat is a free, cross-platform chat app for running large language models directly on your own device**, built by the MLC AI team on top of their [MLC LLM](https://github.com/mlc-ai/mlc-llm) compiler and runtime, released under the Apache-2.0 license. It is available on the [iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) and as a directly downloadable [Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) from MLC\'s own GitHub releases; desktop use is available through MLC LLM\'s Python, REST, and CLI interfaces rather than a separate packaged desktop app. Its distinguishing feature is GPU-accelerated on-device inference achieved through machine-learning compilation — compiling a model ahead of time for a specific hardware target (Metal on Apple GPUs, OpenCL on Android GPUs, Vulkan/CUDA/ROCm on desktop) — rather than relying on a single generic runtime. As of this review, MLC Chat does not officially support vision-language (image-input) models. For the deeper technical explanation of how the underlying compiler works, see PromptQuorum\'s [MLC LLM Explained](/power-local-llm/mlc-llm-explained).',
+      `**Note: the MLC Chat app has not been updated since ${formatDisplayDate('2024-09-27', 'en')}.** ` + '**MLC Chat is a free, cross-platform chat app for running large language models directly on your own device**, built by the MLC AI team on top of their [MLC LLM](https://github.com/mlc-ai/mlc-llm) compiler and runtime, released under the Apache-2.0 license. It is available on the [iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) and as a directly downloadable [Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) from MLC\'s own GitHub releases; desktop use is available through MLC LLM\'s Python, REST, and CLI interfaces rather than a separate packaged desktop app. Its distinguishing feature is GPU-accelerated on-device inference achieved through machine-learning compilation — compiling a model ahead of time for a specific hardware target (Metal on Apple GPUs, OpenCL on Android GPUs, Vulkan/CUDA/ROCm on desktop) — rather than relying on a single generic runtime. As of this review, MLC Chat does not officially support vision-language (image-input) models. For the deeper technical explanation of how the underlying compiler works, see PromptQuorum\'s [MLC LLM Explained](/power-local-llm/mlc-llm-explained).',
     quickAnswerTop: {
       en: {
         question: 'What is MLC Chat and how do I actually download and set it up?',
         answer:
-          'MLC Chat is a free chat app that runs large language models locally on your device, built on the MLC LLM compiler and runtime from the MLC AI team, and licensed under Apache-2.0. On iOS, download it directly from the [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). On Android, MLC does not currently list it on Google Play; download the APK directly from [MLC\'s own GitHub releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — this requires enabling installs from unknown sources, and the Android build depends on OpenCL GPU support, which is confirmed working on some devices (such as Samsung Galaxy models) but not reliably on others (such as Google Pixel phones). There is no separate packaged desktop app; on desktop, MLC LLM is used through its Python package, REST server, or command-line interface, documented at [llm.mlc.ai](https://llm.mlc.ai). MLC Chat currently supports text-based chat only — it does not officially support vision-language (image-input) models as of this review.',
+          'MLC Chat is a free chat app that runs large language models locally on your device, built on the MLC LLM compiler and runtime from the MLC AI team, and licensed under Apache-2.0. On iOS, download it directly from the [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). On Android, MLC does not currently list it on Google Play; download the APK directly from [MLC\'s own GitHub releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — this requires enabling installs from unknown sources, and the Android build depends on OpenCL GPU support, which is confirmed working on some devices (such as Samsung Galaxy models) but not reliably on others. There is no separate packaged desktop app; on desktop, MLC LLM is used through its Python package, REST server, or command-line interface, documented at [llm.mlc.ai](https://llm.mlc.ai). MLC Chat currently supports text-based chat only — it does not officially support vision-language (image-input) models as of this review.',
         bullets: [
+          `**Last app update: ${formatDisplayDate('2024-09-27', 'en')}** (iOS version 1.6). The app may be unmaintained, even though the MLC LLM engine behind it is still developed. MLC’s documentation says the Android demo APK is built for the Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS: available directly on the [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937).',
           'Android: no Google Play listing confirmed; download the APK directly from [MLC\'s GitHub releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk).',
-          'Android depends on OpenCL GPU support — confirmed working on some devices, not reliably on others (e.g., some Google Pixel models).',
+          'Android depends on OpenCL GPU support — confirmed working on some devices, not reliably on others.',
           'Desktop: no separate packaged app; use MLC LLM\'s Python package, REST server, or CLI directly.',
           'License: Apache-2.0, per the [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) repository.',
           'No official vision-language (image-input) model support as of this review — text chat only.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -90,6 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**Last app update: ${formatDisplayDate('2024-09-27', 'en')}** (iOS version 1.6). The app may be unmaintained, even though the MLC LLM engine behind it is still developed. MLC’s documentation says the Android demo APK is built for the Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS: available directly on the App Store; Android: no confirmed Google Play listing, download the APK directly from MLC\'s GitHub releases.',
           'Distinguishing feature: models are compiled ahead-of-time for a specific hardware target (Metal, OpenCL, Vulkan, CUDA, ROCm) via machine-learning compilation, not run through one generic interpreter.',
           'License: Apache-2.0, per the mlc-ai/mlc-llm GitHub repository.',
@@ -151,7 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Check Android GPU compatibility before relying on it.',
-            whyItMatters: 'The Android build depends on OpenCL GPU support. This has been confirmed working on some devices (such as certain Samsung Galaxy models) but not reliably on others (such as some Google Pixel models with limited OpenCL support) — verify your specific device before assuming full GPU acceleration.',
+            whyItMatters: 'The Android build depends on OpenCL GPU support. This has been confirmed working on some devices (such as certain Samsung Galaxy models) but not reliably on others — verify your specific device before assuming full GPU acceleration.',
           },
           {
             title: 'Desktop: use MLC LLM\'s Python package, REST server, or CLI directly.',
@@ -288,11 +291,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'MLC Chat Review (2026): The Mobile App Built on MLC LLM, Assessed Honestly',
       description:
-        'MLC Chat review 2026: the mobile/desktop chat app built on MLC LLM. Real iOS App Store and Android APK download channels, actual setup steps, Apache-2.0 license, and honest limitations for on-device AI chat.',
+        "MLC Chat on Android and iPhone: where to get the APK or App Store version, how to set it up, its limits, and why the app has had no update since 2024.",
       url: 'https://www.promptquorum.com/power-local-llm/mlc-chat-review',
       inLanguage: 'en',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -319,17 +322,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-de.webp',
     title: 'MLC-Chat-Rezension: Die mobile App auf Basis von MLC LLM, ehrlich bewertet',
-    seoTitle: 'MLC-Chat-Rezension: iOS, Android & plattformübergreifendes Setup',
+    seoTitle: "MLC Chat Test: Android-APK, iPhone-Download, Setup",
     intro:
       'MLC Chat ist die für Endnutzer gedachte Chat-App, die auf dem [MLC LLM](https://github.com/mlc-ai/mlc-llm)-Compiler und der zugehörigen Laufzeitumgebung aufbaut — dem Projekt, das PromptQuorum ausführlich in [MLC LLM erklärt](/de/power-local-llm/mlc-llm-explained) behandelt. Diese Rezension konzentriert sich speziell auf das App-Erlebnis: echte Download-Kanäle, tatsächliche Einrichtungsschritte, mit welchen Modellen sie ausgeliefert wird, und ehrliche Einschränkungen, statt die zugrunde liegende Kompilierungstechnologie erneut zu erklären. Wer das tiefere technische Bild davon möchte, wie MLC LLM Modelle für GPU-beschleunigte Inferenz plattformübergreifend kompiliert, sollte zuerst [MLC LLM erklärt](/de/power-local-llm/mlc-llm-explained) lesen; dieser Artikel setzt diesen Kontext voraus und konzentriert sich auf die App selbst.',
     metaDescription:
-      'MLC-Chat-Test 2026: die Mobile-/Desktop-Chat-App auf Basis von MLC LLM. Echte iOS-App-Store- und Android-APK-Download-Kanäle, tatsächliche Einrichtungsschritte, Apache-2.0-Lizenz und ehrliche Einschränkungen für KI-Chat auf dem Gerät.',
+      "MLC Chat für Android und iPhone: wo es die APK und die App-Store-Version gibt, wie die Einrichtung klappt und warum die App seit 2024 kein Update erhielt.",
     twitterDescription:
       'MLC-Chat-Test 2026: die Endnutzer-Chat-App auf Basis des MLC-LLM-Compilers. Echte Download-Kanäle (iOS App Store, Android-APK), tatsächliche Einrichtungsschritte, und ein ehrlicher Blick darauf, wo sie passt — und wo nicht. Letzter Teil von PromptQuorums Serie zu lokalen KI-Tools.',
     audience:
@@ -350,13 +353,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat ist eine kostenlose, plattformübergreifende Chat-App zum Ausführen großer Sprachmodelle direkt auf dem eigenen Gerät**, entwickelt vom MLC-AI-Team auf Basis des eigenen [MLC LLM](https://github.com/mlc-ai/mlc-llm)-Compilers und der Laufzeitumgebung, veröffentlicht unter der Apache-2.0-Lizenz. Sie ist im [iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) verfügbar und als direkt herunterladbare [Android-APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) über MLCs eigene GitHub-Releases; die Desktop-Nutzung erfolgt über MLC LLMs Python-, REST- und CLI-Schnittstellen statt über eine separat verpackte Desktop-App. Ihr Alleinstellungsmerkmal ist GPU-beschleunigte Inferenz auf dem Gerät, erreicht durch Machine-Learning-Kompilierung — ein Modell wird im Voraus für ein bestimmtes Hardware-Ziel kompiliert (Metal auf Apple-GPUs, OpenCL auf Android-GPUs, Vulkan/CUDA/ROCm auf dem Desktop) — statt sich auf eine einzige generische Laufzeitumgebung zu verlassen. Zum Zeitpunkt dieser Rezension unterstützt MLC Chat offiziell keine Vision-Language-Modelle (Bildeingabe). Für die tiefere technische Erklärung, wie der zugrunde liegende Compiler funktioniert, siehe PromptQuorums [MLC LLM erklärt](/de/power-local-llm/mlc-llm-explained).',
+      `**Hinweis: Die App MLC Chat wurde seit dem ${formatDisplayDate('2024-09-27', 'de')} nicht mehr aktualisiert.** ` + '**MLC Chat ist eine kostenlose, plattformübergreifende Chat-App zum Ausführen großer Sprachmodelle direkt auf dem eigenen Gerät**, entwickelt vom MLC-AI-Team auf Basis des eigenen [MLC LLM](https://github.com/mlc-ai/mlc-llm)-Compilers und der Laufzeitumgebung, veröffentlicht unter der Apache-2.0-Lizenz. Sie ist im [iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) verfügbar und als direkt herunterladbare [Android-APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) über MLCs eigene GitHub-Releases; die Desktop-Nutzung erfolgt über MLC LLMs Python-, REST- und CLI-Schnittstellen statt über eine separat verpackte Desktop-App. Ihr Alleinstellungsmerkmal ist GPU-beschleunigte Inferenz auf dem Gerät, erreicht durch Machine-Learning-Kompilierung — ein Modell wird im Voraus für ein bestimmtes Hardware-Ziel kompiliert (Metal auf Apple-GPUs, OpenCL auf Android-GPUs, Vulkan/CUDA/ROCm auf dem Desktop) — statt sich auf eine einzige generische Laufzeitumgebung zu verlassen. Zum Zeitpunkt dieser Rezension unterstützt MLC Chat offiziell keine Vision-Language-Modelle (Bildeingabe). Für die tiefere technische Erklärung, wie der zugrunde liegende Compiler funktioniert, siehe PromptQuorums [MLC LLM erklärt](/de/power-local-llm/mlc-llm-explained).',
     quickAnswerTop: {
       en: {
         question: 'Was ist MLC Chat und wie lade ich es tatsächlich herunter und richte es ein?',
         answer:
-          'MLC Chat ist eine kostenlose Chat-App, die große Sprachmodelle lokal auf Ihrem Gerät ausführt, aufgebaut auf dem MLC-LLM-Compiler und der Laufzeitumgebung des MLC-AI-Teams, lizenziert unter Apache-2.0. Auf iOS laden Sie sie direkt aus dem [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) herunter. Auf Android listet MLC sie derzeit nicht im Google Play Store; laden Sie die APK direkt von [MLCs eigenen GitHub-Releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) herunter — dies erfordert die Aktivierung von Installationen aus unbekannten Quellen, und der Android-Build ist von OpenCL-GPU-Unterstützung abhängig, die auf manchen Geräten (etwa bestimmten Samsung-Galaxy-Modellen) bestätigt funktioniert, auf anderen (etwa manchen Google-Pixel-Modellen) jedoch nicht zuverlässig. Es gibt keine separat verpackte Desktop-App; auf dem Desktop wird MLC LLM über sein Python-Paket, einen REST-Server oder die Kommandozeile genutzt, dokumentiert unter [llm.mlc.ai](https://llm.mlc.ai). MLC Chat unterstützt derzeit nur textbasierten Chat — es unterstützt zum Zeitpunkt dieser Rezension offiziell keine Vision-Language-Modelle (Bildeingabe).',
+          'MLC Chat ist eine kostenlose Chat-App, die große Sprachmodelle lokal auf Ihrem Gerät ausführt, aufgebaut auf dem MLC-LLM-Compiler und der Laufzeitumgebung des MLC-AI-Teams, lizenziert unter Apache-2.0. Auf iOS laden Sie sie direkt aus dem [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) herunter. Auf Android listet MLC sie derzeit nicht im Google Play Store; laden Sie die APK direkt von [MLCs eigenen GitHub-Releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) herunter — dies erfordert die Aktivierung von Installationen aus unbekannten Quellen, und der Android-Build ist von OpenCL-GPU-Unterstützung abhängig, die auf manchen Geräten (etwa bestimmten Samsung-Galaxy-Modellen) bestätigt funktioniert, auf anderen jedoch nicht zuverlässig. Es gibt keine separat verpackte Desktop-App; auf dem Desktop wird MLC LLM über sein Python-Paket, einen REST-Server oder die Kommandozeile genutzt, dokumentiert unter [llm.mlc.ai](https://llm.mlc.ai). MLC Chat unterstützt derzeit nur textbasierten Chat — es unterstützt zum Zeitpunkt dieser Rezension offiziell keine Vision-Language-Modelle (Bildeingabe).',
         bullets: [
+          `**Letztes App-Update: ${formatDisplayDate('2024-09-27', 'de')}** (iOS-Version 1.6). Die App wird möglicherweise nicht mehr gepflegt, obwohl die zugrunde liegende Engine MLC LLM weiterentwickelt wird. Laut MLC-Dokumentation ist die Android-Demo-APK für das Samsung S23 (Snapdragon 8 Gen 2) gebaut.`,
           'iOS: direkt im [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) verfügbar.',
           'Android: kein bestätigter Google-Play-Eintrag; APK direkt von [MLCs GitHub-Releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) herunterladen.',
           'Android ist von OpenCL-GPU-Unterstützung abhängig — auf manchen Geräten bestätigt funktionierend, auf anderen nicht zuverlässig.',
@@ -364,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenz: Apache-2.0, gemäß dem [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)-Repository.',
           'Zum Zeitpunkt dieser Rezension keine offizielle Unterstützung für Vision-Language-Modelle (Bildeingabe) — nur Text-Chat.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -396,6 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**Letztes App-Update: ${formatDisplayDate('2024-09-27', 'de')}** (iOS-Version 1.6). Die App wird möglicherweise nicht mehr gepflegt, obwohl die zugrunde liegende Engine MLC LLM weiterentwickelt wird. Laut MLC-Dokumentation ist die Android-Demo-APK für das Samsung S23 (Snapdragon 8 Gen 2) gebaut.`,
           'iOS: direkt im App Store verfügbar; Android: kein bestätigter Google-Play-Eintrag, APK direkt von MLCs GitHub-Releases herunterladen.',
           'Alleinstellungsmerkmal: Modelle werden im Voraus für ein bestimmtes Hardware-Ziel kompiliert (Metal, OpenCL, Vulkan, CUDA, ROCm) mittels Machine-Learning-Kompilierung, statt über einen generischen Interpreter zu laufen.',
           'Lizenz: Apache-2.0, gemäß dem GitHub-Repository mlc-ai/mlc-llm.',
@@ -457,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Android-GPU-Kompatibilität prüfen, bevor Sie sich darauf verlassen.',
-            whyItMatters: 'Der Android-Build ist von OpenCL-GPU-Unterstützung abhängig. Dies wurde auf manchen Geräten (etwa bestimmten Samsung-Galaxy-Modellen) als funktionierend bestätigt, jedoch nicht zuverlässig auf anderen (etwa manchen Google-Pixel-Modellen mit eingeschränkter OpenCL-Unterstützung) — überprüfen Sie Ihr spezifisches Gerät, bevor Sie von voller GPU-Beschleunigung ausgehen.',
+            whyItMatters: 'Der Android-Build ist von OpenCL-GPU-Unterstützung abhängig. Dies wurde auf manchen Geräten (etwa bestimmten Samsung-Galaxy-Modellen) als funktionierend bestätigt, jedoch nicht zuverlässig auf anderen — überprüfen Sie Ihr spezifisches Gerät, bevor Sie von voller GPU-Beschleunigung ausgehen.',
           },
           {
             title: 'Desktop: MLC LLMs Python-Paket, REST-Server oder CLI direkt nutzen.',
@@ -594,11 +599,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'MLC-Chat-Test (2026): Die mobile App auf Basis von MLC LLM, ehrlich bewertet',
       description:
-        'MLC-Chat-Test 2026: die Mobile-/Desktop-Chat-App auf Basis von MLC LLM. Echte iOS-App-Store- und Android-APK-Download-Kanäle, tatsächliche Einrichtungsschritte, Apache-2.0-Lizenz und ehrliche Einschränkungen für KI-Chat auf dem Gerät.',
+        "MLC Chat für Android und iPhone: wo es die APK und die App-Store-Version gibt, wie die Einrichtung klappt und warum die App seit 2024 kein Update erhielt.",
       url: 'https://www.promptquorum.com/de/power-local-llm/mlc-chat-review',
       inLanguage: 'de',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -625,17 +630,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-fr.webp',
     title: 'Avis sur MLC Chat: l\'application mobile construite sur MLC LLM, évaluée honnêtement',
-    seoTitle: 'Avis MLC Chat: iOS, Android & configuration multiplateforme',
+    seoTitle: "MLC Chat : APK Android, version iPhone et installation",
     intro:
       'MLC Chat est l\'application de chat grand public construite au-dessus du compilateur et de l\'environnement d\'exécution [MLC LLM](https://github.com/mlc-ai/mlc-llm) — le projet que PromptQuorum couvre en profondeur dans [MLC LLM expliqué](/fr/power-local-llm/mlc-llm-explained). Cet avis se concentre spécifiquement sur l\'expérience de l\'application : les canaux de téléchargement réels, les étapes de configuration effectives, les modèles fournis, et des limites honnêtes, plutôt que de réexpliquer la technologie de compilation sous-jacente. Pour la vision technique plus approfondie de la façon dont MLC LLM compile les modèles pour une inférence accélérée par GPU sur plusieurs plateformes, lisez d\'abord [MLC LLM expliqué](/fr/power-local-llm/mlc-llm-explained) ; cet article suppose ce contexte acquis et reste concentré sur l\'application elle-même.',
     metaDescription:
-      'Avis MLC Chat 2026 : l\'application de chat mobile/desktop construite sur MLC LLM. Canaux de téléchargement réels App Store iOS et APK Android, étapes de configuration effectives, licence Apache-2.0, et limites honnêtes pour le chat IA sur l\'appareil.',
+      "MLC Chat sur Android et iPhone : où trouver l’APK ou la version App Store, comment l’installer, ses limites et l’absence de mise à jour depuis 2024.",
     twitterDescription:
       'Avis MLC Chat 2026 : l\'application de chat grand public construite sur le compilateur MLC LLM. Canaux de téléchargement réels (App Store iOS, APK Android), étapes de configuration effectives, et un regard honnête sur où elle convient — et où non. Dernier article de la série de PromptQuorum sur les outils d\'IA locale.',
     audience:
@@ -656,13 +661,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat est une application de chat gratuite et multiplateforme pour exécuter de grands modèles de langage directement sur votre propre appareil**, construite par l\'équipe MLC AI au-dessus de son compilateur et environnement d\'exécution [MLC LLM](https://github.com/mlc-ai/mlc-llm), publiée sous licence Apache-2.0. Elle est disponible sur l\'[App Store iOS](https://apps.apple.com/us/app/mlc-chat/id6448482937) et sous forme d\'[APK Android](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) directement téléchargeable depuis les propres publications GitHub de MLC ; l\'usage sur desktop se fait via les interfaces Python, REST et CLI de MLC LLM plutôt que via une application desktop packagée séparément. Sa caractéristique distinctive est l\'inférence accélérée par GPU sur l\'appareil, obtenue par compilation d\'apprentissage automatique — compiler un modèle à l\'avance pour une cible matérielle spécifique (Metal sur les GPU Apple, OpenCL sur les GPU Android, Vulkan/CUDA/ROCm sur desktop) — plutôt que de s\'appuyer sur un environnement d\'exécution générique unique. Au moment de cet avis, MLC Chat ne prend pas officiellement en charge les modèles vision-langage (entrée d\'image). Pour l\'explication technique plus approfondie du fonctionnement du compilateur sous-jacent, voir [MLC LLM expliqué](/fr/power-local-llm/mlc-llm-explained) de PromptQuorum.',
+      `**À noter : l’application MLC Chat n’a pas été mise à jour depuis le ${formatDisplayDate('2024-09-27', 'fr')}.** ` + '**MLC Chat est une application de chat gratuite et multiplateforme pour exécuter de grands modèles de langage directement sur votre propre appareil**, construite par l\'équipe MLC AI au-dessus de son compilateur et environnement d\'exécution [MLC LLM](https://github.com/mlc-ai/mlc-llm), publiée sous licence Apache-2.0. Elle est disponible sur l\'[App Store iOS](https://apps.apple.com/us/app/mlc-chat/id6448482937) et sous forme d\'[APK Android](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) directement téléchargeable depuis les propres publications GitHub de MLC ; l\'usage sur desktop se fait via les interfaces Python, REST et CLI de MLC LLM plutôt que via une application desktop packagée séparément. Sa caractéristique distinctive est l\'inférence accélérée par GPU sur l\'appareil, obtenue par compilation d\'apprentissage automatique — compiler un modèle à l\'avance pour une cible matérielle spécifique (Metal sur les GPU Apple, OpenCL sur les GPU Android, Vulkan/CUDA/ROCm sur desktop) — plutôt que de s\'appuyer sur un environnement d\'exécution générique unique. Au moment de cet avis, MLC Chat ne prend pas officiellement en charge les modèles vision-langage (entrée d\'image). Pour l\'explication technique plus approfondie du fonctionnement du compilateur sous-jacent, voir [MLC LLM expliqué](/fr/power-local-llm/mlc-llm-explained) de PromptQuorum.',
     quickAnswerTop: {
       en: {
         question: 'Qu\'est-ce que MLC Chat et comment le télécharger et le configurer réellement ?',
         answer:
-          'MLC Chat est une application de chat gratuite qui exécute de grands modèles de langage localement sur votre appareil, construite sur le compilateur et l\'environnement d\'exécution MLC LLM de l\'équipe MLC AI, et sous licence Apache-2.0. Sur iOS, téléchargez-la directement depuis l\'[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). Sur Android, MLC ne la répertorie pas actuellement sur Google Play ; téléchargez l\'APK directement depuis les [propres publications GitHub de MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — cela nécessite d\'activer l\'installation depuis des sources inconnues, et la version Android dépend du support GPU OpenCL, confirmé fonctionnel sur certains appareils (comme certains modèles Samsung Galaxy) mais pas de manière fiable sur d\'autres (comme certains téléphones Google Pixel). Il n\'existe pas d\'application desktop packagée séparément ; sur desktop, MLC LLM s\'utilise via son paquet Python, son serveur REST ou son interface en ligne de commande, documentés sur [llm.mlc.ai](https://llm.mlc.ai). MLC Chat prend actuellement en charge uniquement le chat textuel — il ne prend pas officiellement en charge les modèles vision-langage (entrée d\'image) au moment de cet avis.',
+          'MLC Chat est une application de chat gratuite qui exécute de grands modèles de langage localement sur votre appareil, construite sur le compilateur et l\'environnement d\'exécution MLC LLM de l\'équipe MLC AI, et sous licence Apache-2.0. Sur iOS, téléchargez-la directement depuis l\'[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). Sur Android, MLC ne la répertorie pas actuellement sur Google Play ; téléchargez l\'APK directement depuis les [propres publications GitHub de MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — cela nécessite d\'activer l\'installation depuis des sources inconnues, et la version Android dépend du support GPU OpenCL, confirmé fonctionnel sur certains appareils (comme certains modèles Samsung Galaxy) mais pas de manière fiable sur d\'autres. Il n\'existe pas d\'application desktop packagée séparément ; sur desktop, MLC LLM s\'utilise via son paquet Python, son serveur REST ou son interface en ligne de commande, documentés sur [llm.mlc.ai](https://llm.mlc.ai). MLC Chat prend actuellement en charge uniquement le chat textuel — il ne prend pas officiellement en charge les modèles vision-langage (entrée d\'image) au moment de cet avis.',
         bullets: [
+          `**Dernière mise à jour de l’application : ${formatDisplayDate('2024-09-27', 'fr')}** (version iOS 1.6). L’application n’est peut-être plus maintenue, même si le moteur MLC LLM continue d’évoluer. Selon la documentation de MLC, l’APK de démonstration Android est conçu pour le Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS : disponible directement sur l\'[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937).',
           'Android : aucune fiche Google Play confirmée ; téléchargez l\'APK directement depuis les [publications GitHub de MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk).',
           'Android dépend du support GPU OpenCL — confirmé fonctionnel sur certains appareils, pas de manière fiable sur d\'autres.',
@@ -670,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licence : Apache-2.0, selon le dépôt [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm).',
           'Aucune prise en charge officielle des modèles vision-langage (entrée d\'image) au moment de cet avis — chat textuel uniquement.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -702,6 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**Dernière mise à jour de l’application : ${formatDisplayDate('2024-09-27', 'fr')}** (version iOS 1.6). L’application n’est peut-être plus maintenue, même si le moteur MLC LLM continue d’évoluer. Selon la documentation de MLC, l’APK de démonstration Android est conçu pour le Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS : disponible directement sur l\'App Store ; Android : aucune fiche Google Play confirmée, téléchargez l\'APK directement depuis les publications GitHub de MLC.',
           'Caractéristique distinctive : les modèles sont compilés à l\'avance pour une cible matérielle spécifique (Metal, OpenCL, Vulkan, CUDA, ROCm) via la compilation d\'apprentissage automatique, plutôt qu\'exécutés via un interpréteur générique.',
           'Licence : Apache-2.0, selon le dépôt GitHub mlc-ai/mlc-llm.',
@@ -763,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Vérifiez la compatibilité GPU Android avant de vous y fier.',
-            whyItMatters: 'La version Android dépend du support GPU OpenCL. Cela a été confirmé fonctionnel sur certains appareils (comme certains modèles Samsung Galaxy) mais pas de manière fiable sur d\'autres (comme certains modèles Google Pixel au support OpenCL limité) — vérifiez votre appareil spécifique avant de supposer une accélération GPU complète.',
+            whyItMatters: 'La version Android dépend du support GPU OpenCL. Cela a été confirmé fonctionnel sur certains appareils (comme certains modèles Samsung Galaxy) mais pas de manière fiable sur d\'autres — vérifiez votre appareil spécifique avant de supposer une accélération GPU complète.',
           },
           {
             title: 'Desktop : utilisez directement le paquet Python, le serveur REST ou la CLI de MLC LLM.',
@@ -900,11 +907,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Avis sur MLC Chat (2026) : l\'application mobile construite sur MLC LLM, évaluée honnêtement',
       description:
-        'Avis MLC Chat 2026 : l\'application de chat mobile/desktop construite sur MLC LLM. Canaux de téléchargement réels App Store iOS et APK Android, étapes de configuration effectives, licence Apache-2.0, et limites honnêtes pour le chat IA sur l\'appareil.',
+        "MLC Chat sur Android et iPhone : où trouver l’APK ou la version App Store, comment l’installer, ses limites et l’absence de mise à jour depuis 2024.",
       url: 'https://www.promptquorum.com/fr/power-local-llm/mlc-chat-review',
       inLanguage: 'fr',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -931,17 +938,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-es.webp',
     title: 'Análisis de MLC Chat: la app móvil construida sobre MLC LLM, evaluada con honestidad',
-    seoTitle: 'Análisis de MLC Chat: iOS, Android y configuración multiplataforma',
+    seoTitle: "MLC Chat: APK para Android, descarga en iPhone y ajustes",
     intro:
       'MLC Chat es la aplicación de chat orientada al consumidor construida sobre el compilador y runtime [MLC LLM](https://github.com/mlc-ai/mlc-llm) — el proyecto que PromptQuorum cubre en profundidad en [MLC LLM explicado](/es/power-local-llm/mlc-llm-explained). Este análisis se centra específicamente en la experiencia de la app: canales de descarga reales, pasos de configuración reales, con qué modelos viene, y limitaciones honestas, en lugar de volver a explicar la tecnología de compilación subyacente. Si quieres la explicación técnica más profunda de cómo MLC LLM compila modelos para inferencia acelerada por GPU en distintas plataformas, lee primero [MLC LLM explicado](/es/power-local-llm/mlc-llm-explained); este artículo asume ese contexto y se centra en la app en sí.',
     metaDescription:
-      'Análisis de MLC Chat 2026: la app de chat móvil/de escritorio construida sobre MLC LLM. Canales reales de descarga en App Store de iOS y APK de Android, pasos de configuración reales, licencia Apache-2.0 y limitaciones honestas para el chat de IA en el dispositivo.',
+      "MLC Chat en Android y iPhone: dónde conseguir el APK o la versión de App Store, cómo instalarla, sus límites y por qué no se actualiza desde 2024.",
     twitterDescription:
       'Análisis de MLC Chat 2026: la app de chat para el consumidor construida sobre el compilador MLC LLM. Canales de descarga reales (App Store de iOS, APK de Android), pasos de configuración reales, y una mirada honesta a dónde encaja y dónde no. Último artículo de la serie de PromptQuorum sobre herramientas de IA local.',
     audience:
@@ -962,13 +969,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat es una app de chat gratuita y multiplataforma para ejecutar modelos de lenguaje grandes directamente en tu propio dispositivo**, construida por el equipo de MLC AI sobre su compilador y runtime [MLC LLM](https://github.com/mlc-ai/mlc-llm), publicada bajo la licencia Apache-2.0. Está disponible en la [App Store de iOS](https://apps.apple.com/us/app/mlc-chat/id6448482937) y como [APK de Android](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) descargable directamente desde los propios lanzamientos de GitHub de MLC; el uso en escritorio se realiza mediante las interfaces Python, REST y CLI de MLC LLM en lugar de una app de escritorio empaquetada por separado. Su característica distintiva es la inferencia acelerada por GPU en el dispositivo, lograda mediante compilación de aprendizaje automático — compilar un modelo por adelantado para un objetivo de hardware específico (Metal en GPU de Apple, OpenCL en GPU de Android, Vulkan/CUDA/ROCm en escritorio) — en lugar de depender de un único runtime genérico. Al momento de este análisis, MLC Chat no admite oficialmente modelos de visión-lenguaje (entrada de imagen). Para la explicación técnica más profunda de cómo funciona el compilador subyacente, consulta [MLC LLM explicado](/es/power-local-llm/mlc-llm-explained) de PromptQuorum.',
+      `**Aviso: la aplicación MLC Chat no se actualiza desde el ${formatDisplayDate('2024-09-27', 'es')}.** ` + '**MLC Chat es una app de chat gratuita y multiplataforma para ejecutar modelos de lenguaje grandes directamente en tu propio dispositivo**, construida por el equipo de MLC AI sobre su compilador y runtime [MLC LLM](https://github.com/mlc-ai/mlc-llm), publicada bajo la licencia Apache-2.0. Está disponible en la [App Store de iOS](https://apps.apple.com/us/app/mlc-chat/id6448482937) y como [APK de Android](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) descargable directamente desde los propios lanzamientos de GitHub de MLC; el uso en escritorio se realiza mediante las interfaces Python, REST y CLI de MLC LLM en lugar de una app de escritorio empaquetada por separado. Su característica distintiva es la inferencia acelerada por GPU en el dispositivo, lograda mediante compilación de aprendizaje automático — compilar un modelo por adelantado para un objetivo de hardware específico (Metal en GPU de Apple, OpenCL en GPU de Android, Vulkan/CUDA/ROCm en escritorio) — en lugar de depender de un único runtime genérico. Al momento de este análisis, MLC Chat no admite oficialmente modelos de visión-lenguaje (entrada de imagen). Para la explicación técnica más profunda de cómo funciona el compilador subyacente, consulta [MLC LLM explicado](/es/power-local-llm/mlc-llm-explained) de PromptQuorum.',
     quickAnswerTop: {
       en: {
         question: '¿Qué es MLC Chat y cómo lo descargo y configuro realmente?',
         answer:
-          'MLC Chat es una app de chat gratuita que ejecuta modelos de lenguaje grandes localmente en tu dispositivo, construida sobre el compilador y runtime MLC LLM del equipo de MLC AI, y licenciada bajo Apache-2.0. En iOS, descárgala directamente desde la [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). En Android, MLC no la incluye actualmente en Google Play; descarga el APK directamente desde los [propios lanzamientos de GitHub de MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — esto requiere habilitar la instalación desde fuentes desconocidas, y la versión de Android depende del soporte de GPU OpenCL, confirmado funcional en algunos dispositivos (como ciertos modelos Samsung Galaxy) pero no de forma fiable en otros (como algunos modelos Google Pixel). No existe una app de escritorio empaquetada por separado; en escritorio, MLC LLM se usa a través de su paquete de Python, un servidor REST, o su interfaz de línea de comandos, documentados en [llm.mlc.ai](https://llm.mlc.ai). MLC Chat actualmente solo admite chat basado en texto — no admite oficialmente modelos de visión-lenguaje (entrada de imagen) al momento de este análisis.',
+          'MLC Chat es una app de chat gratuita que ejecuta modelos de lenguaje grandes localmente en tu dispositivo, construida sobre el compilador y runtime MLC LLM del equipo de MLC AI, y licenciada bajo Apache-2.0. En iOS, descárgala directamente desde la [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). En Android, MLC no la incluye actualmente en Google Play; descarga el APK directamente desde los [propios lanzamientos de GitHub de MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — esto requiere habilitar la instalación desde fuentes desconocidas, y la versión de Android depende del soporte de GPU OpenCL, confirmado funcional en algunos dispositivos (como ciertos modelos Samsung Galaxy) pero no de forma fiable en otros. No existe una app de escritorio empaquetada por separado; en escritorio, MLC LLM se usa a través de su paquete de Python, un servidor REST, o su interfaz de línea de comandos, documentados en [llm.mlc.ai](https://llm.mlc.ai). MLC Chat actualmente solo admite chat basado en texto — no admite oficialmente modelos de visión-lenguaje (entrada de imagen) al momento de este análisis.',
         bullets: [
+          `**Última actualización de la aplicación: ${formatDisplayDate('2024-09-27', 'es')}** (versión 1.6 para iOS). Puede que la aplicación ya no se mantenga, aunque el motor MLC LLM sigue en desarrollo. Según la documentación de MLC, el APK de demostración para Android está compilado para el Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS: disponible directamente en la [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937).',
           'Android: sin listado confirmado en Google Play; descarga el APK directamente desde los [lanzamientos de GitHub de MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk).',
           'Android depende del soporte de GPU OpenCL — confirmado funcional en algunos dispositivos, no de forma fiable en otros.',
@@ -976,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licencia: Apache-2.0, según el repositorio [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm).',
           'Sin soporte oficial para modelos de visión-lenguaje (entrada de imagen) al momento de este análisis — solo chat de texto.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1008,6 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**Última actualización de la aplicación: ${formatDisplayDate('2024-09-27', 'es')}** (versión 1.6 para iOS). Puede que la aplicación ya no se mantenga, aunque el motor MLC LLM sigue en desarrollo. Según la documentación de MLC, el APK de demostración para Android está compilado para el Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS: disponible directamente en la App Store; Android: sin listado confirmado en Google Play, descarga el APK directamente desde los lanzamientos de GitHub de MLC.',
           'Característica distintiva: los modelos se compilan por adelantado para un objetivo de hardware específico (Metal, OpenCL, Vulkan, CUDA, ROCm) mediante compilación de aprendizaje automático, en lugar de ejecutarse a través de un intérprete genérico.',
           'Licencia: Apache-2.0, según el repositorio de GitHub mlc-ai/mlc-llm.',
@@ -1069,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Verifica la compatibilidad de GPU en Android antes de depender de ella.',
-            whyItMatters: 'La versión de Android depende del soporte de GPU OpenCL. Esto se ha confirmado funcional en algunos dispositivos (como ciertos modelos Samsung Galaxy) pero no de forma fiable en otros (como algunos modelos Google Pixel con soporte limitado de OpenCL) — verifica tu dispositivo específico antes de asumir aceleración total por GPU.',
+            whyItMatters: 'La versión de Android depende del soporte de GPU OpenCL. Esto se ha confirmado funcional en algunos dispositivos (como ciertos modelos Samsung Galaxy) pero no de forma fiable en otros — verifica tu dispositivo específico antes de asumir aceleración total por GPU.',
           },
           {
             title: 'Escritorio: usa directamente el paquete de Python, el servidor REST o la CLI de MLC LLM.',
@@ -1206,11 +1215,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Análisis de MLC Chat (2026): la app móvil construida sobre MLC LLM, evaluada con honestidad',
       description:
-        'Análisis de MLC Chat 2026: la app de chat móvil/de escritorio construida sobre MLC LLM. Canales reales de descarga en App Store de iOS y APK de Android, pasos de configuración reales, licencia Apache-2.0 y limitaciones honestas para el chat de IA en el dispositivo.',
+        "MLC Chat en Android y iPhone: dónde conseguir el APK o la versión de App Store, cómo instalarla, sus límites y por qué no se actualiza desde 2024.",
       url: 'https://www.promptquorum.com/es/power-local-llm/mlc-chat-review',
       inLanguage: 'es',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -1237,17 +1246,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-ja.webp',
     title: 'MLC Chat レビュー:MLC LLM上に構築されたモバイルアプリを正直に評価する',
-    seoTitle: 'MLC Chat レビュー:iOS、Android & クロスプラットフォームセットアップ',
+    seoTitle: "MLC Chatレビュー：APKとiPhone版の入手方法",
     intro:
       'MLC Chatは、[MLC LLM](https://github.com/mlc-ai/mlc-llm)コンパイラとランタイムの上に構築された、一般ユーザー向けのチャットアプリだ——このプロジェクト自体はPromptQuorumの[MLC LLM解説](/ja/power-local-llm/mlc-llm-explained)で詳しく扱っている。本レビューは、基盤となるコンパイル技術を再度説明するのではなく、アプリ体験そのものに焦点を当てる:実際のダウンロード経路、実際のセットアップ手順、同梱されているモデル、そして正直な限界について扱う。MLC LLMがプラットフォーム横断でGPUアクセラレーテッド推論のためにモデルをどうコンパイルするかという、より深い技術的な全体像を知りたい場合は、先に[MLC LLM解説](/ja/power-local-llm/mlc-llm-explained)を読んでほしい。本記事はその文脈を前提とし、アプリ自体に焦点を絞る。',
     metaDescription:
-      'MLC Chat レビュー2026:MLC LLM上に構築されたモバイル/デスクトップチャットアプリ。実際のiOS App StoreとAndroid APKのダウンロード経路、実際のセットアップ手順、Apache-2.0ライセンス、オンデバイスAIチャットの正直な限界。',
+      "MLC ChatをAndroidとiPhoneで使う方法。APKとApp Store版の入手先、設定手順、制限点に加え、アプリが2024年から更新されていないことも解説します。",
     twitterDescription:
       'MLC Chat レビュー2026:MLC LLMコンパイラ上に構築された一般ユーザー向けチャットアプリ。実際のダウンロード経路(iOS App Store、Android APK)、実際のセットアップ手順、そしてどこに向いていてどこに向いていないかの正直な考察。PromptQuorumのローカルAIツールレビューシリーズの最終回。',
     audience:
@@ -1268,13 +1277,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chatは、自分のデバイス上で直接大規模言語モデルを実行するための、無料でクロスプラットフォームなチャットアプリだ**。MLC AIチームが自社の[MLC LLM](https://github.com/mlc-ai/mlc-llm)コンパイラとランタイムの上に構築し、Apache-2.0ライセンスの下で公開している。[iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)で利用可能なほか、MLC自身のGitHubリリースから直接ダウンロードできる[Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)としても提供されている。デスクトップでの利用は、独立したパッケージ化されたデスクトップアプリではなく、MLC LLMのPython、REST、CLIインターフェースを通じて行う。その際立った特徴は、機械学習コンパイルによって実現されるGPUアクセラレーテッドなオンデバイス推論だ——単一の汎用ランタイムに頼るのではなく、特定のハードウェアターゲット(AppleのGPU向けMetal、AndroidのGPU向けOpenCL、デスクトップ向けVulkan/CUDA/ROCm)向けにモデルを事前にコンパイルする。本レビュー時点で、MLC Chatはビジョン言語モデル(画像入力)を公式にはサポートしていない。基盤となるコンパイラの仕組みについてのより深い技術的説明は、PromptQuorumの[MLC LLM解説](/ja/power-local-llm/mlc-llm-explained)を参照してほしい。',
+      `**注意：MLC Chatアプリは${formatDisplayDate('2024-09-27', 'ja')}以降更新されていません。** ` + '**MLC Chatは、自分のデバイス上で直接大規模言語モデルを実行するための、無料でクロスプラットフォームなチャットアプリだ**。MLC AIチームが自社の[MLC LLM](https://github.com/mlc-ai/mlc-llm)コンパイラとランタイムの上に構築し、Apache-2.0ライセンスの下で公開している。[iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)で利用可能なほか、MLC自身のGitHubリリースから直接ダウンロードできる[Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)としても提供されている。デスクトップでの利用は、独立したパッケージ化されたデスクトップアプリではなく、MLC LLMのPython、REST、CLIインターフェースを通じて行う。その際立った特徴は、機械学習コンパイルによって実現されるGPUアクセラレーテッドなオンデバイス推論だ——単一の汎用ランタイムに頼るのではなく、特定のハードウェアターゲット(AppleのGPU向けMetal、AndroidのGPU向けOpenCL、デスクトップ向けVulkan/CUDA/ROCm)向けにモデルを事前にコンパイルする。本レビュー時点で、MLC Chatはビジョン言語モデル(画像入力)を公式にはサポートしていない。基盤となるコンパイラの仕組みについてのより深い技術的説明は、PromptQuorumの[MLC LLM解説](/ja/power-local-llm/mlc-llm-explained)を参照してほしい。',
     quickAnswerTop: {
       en: {
         question: 'MLC Chatとは何か。実際にどうダウンロードしてセットアップすればよいか?',
         answer:
-          'MLC ChatはMLC AIチームによるMLC LLMコンパイラとランタイムの上に構築された、デバイス上でローカルに大規模言語モデルを実行する無料のチャットアプリで、Apache-2.0の下でライセンスされている。iOSでは[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)から直接ダウンロードできる。Androidでは、MLCは現在Google Playに掲載していない。[MLC自身のGitHubリリース](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)からAPKを直接ダウンロードする必要があり、「提供元不明のアプリ」のインストールを有効にする必要がある。またAndroid版はOpenCLのGPUサポートに依存しており、一部の端末(特定のSamsung Galaxyモデルなど)では動作が確認されているが、他の端末(一部のGoogle Pixelモデルなど)では確実に動作するとは限らない。独立したパッケージ化されたデスクトップアプリは存在しない。デスクトップでは、MLC LLMをPythonパッケージ、RESTサーバー、またはコマンドラインインターフェース経由で使用し、[llm.mlc.ai](https://llm.mlc.ai)に文書化されている。MLC Chatは現在テキストベースのチャットのみに対応しており、本レビュー時点でビジョン言語モデル(画像入力)は公式にはサポートしていない。',
+          'MLC ChatはMLC AIチームによるMLC LLMコンパイラとランタイムの上に構築された、デバイス上でローカルに大規模言語モデルを実行する無料のチャットアプリで、Apache-2.0の下でライセンスされている。iOSでは[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)から直接ダウンロードできる。Androidでは、MLCは現在Google Playに掲載していない。[MLC自身のGitHubリリース](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)からAPKを直接ダウンロードする必要があり、「提供元不明のアプリ」のインストールを有効にする必要がある。またAndroid版はOpenCLのGPUサポートに依存しており、一部の端末(特定のSamsung Galaxyモデルなど)では動作が確認されているが、他の端末では確実に動作するとは限らない。独立したパッケージ化されたデスクトップアプリは存在しない。デスクトップでは、MLC LLMをPythonパッケージ、RESTサーバー、またはコマンドラインインターフェース経由で使用し、[llm.mlc.ai](https://llm.mlc.ai)に文書化されている。MLC Chatは現在テキストベースのチャットのみに対応しており、本レビュー時点でビジョン言語モデル(画像入力)は公式にはサポートしていない。',
         bullets: [
+          `**アプリの最終更新：${formatDisplayDate('2024-09-27', 'ja')}**（iOS版1.6）。基盤エンジンのMLC LLMは開発が続いていますが、アプリはメンテナンスされていない可能性があります。MLCのドキュメントによると、AndroidのデモAPKはSamsung S23（Snapdragon 8 Gen 2）向けにビルドされています。`,
           'iOS:[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)から直接利用可能。',
           'Android:Google Playへの掲載は確認されていない;[MLCのGitHubリリース](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)からAPKを直接ダウンロードする。',
           'AndroidはOpenCLのGPUサポートに依存しており、一部の端末では動作確認済みだが他では確実ではない。',
@@ -1282,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ライセンス:[mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)リポジトリによればApache-2.0。',
           '本レビュー時点でビジョン言語モデル(画像入力)の公式サポートはなし——テキストチャットのみ。',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1314,6 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**アプリの最終更新：${formatDisplayDate('2024-09-27', 'ja')}**（iOS版1.6）。基盤エンジンのMLC LLMは開発が続いていますが、アプリはメンテナンスされていない可能性があります。MLCのドキュメントによると、AndroidのデモAPKはSamsung S23（Snapdragon 8 Gen 2）向けにビルドされています。`,
           'iOS:App Storeから直接利用可能;Android:Google Playへの掲載は確認されておらず、MLCのGitHubリリースからAPKを直接ダウンロードする。',
           '際立った特徴:モデルは汎用インタープリターを通じて動作するのではなく、機械学習コンパイルによって特定のハードウェアターゲット(Metal、OpenCL、Vulkan、CUDA、ROCm)向けに事前にコンパイルされる。',
           'ライセンス:mlc-ai/mlc-llm GitHubリポジトリによればApache-2.0。',
@@ -1375,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '依存する前にAndroidのGPU互換性を確認する。',
-            whyItMatters: 'Android版はOpenCLのGPUサポートに依存している。これは一部の端末(特定のSamsung Galaxyモデルなど)では動作が確認されているが、他の端末(OpenCLサポートが限定的な一部のGoogle Pixelモデルなど)では確実に動作するとは限らない——完全なGPUアクセラレーションを前提とする前に、自分の端末を確認してほしい。',
+            whyItMatters: 'Android版はOpenCLのGPUサポートに依存している。これは一部の端末(特定のSamsung Galaxyモデルなど)では動作が確認されているが、他の端末では確実に動作するとは限らない——完全なGPUアクセラレーションを前提とする前に、自分の端末を確認してほしい。',
           },
           {
             title: 'デスクトップ:MLC LLMのPythonパッケージ、RESTサーバー、CLIを直接使用する。',
@@ -1512,11 +1523,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'MLC Chat レビュー(2026):MLC LLM上に構築されたモバイルアプリを正直に評価する',
       description:
-        'MLC Chat レビュー2026:MLC LLM上に構築されたモバイル/デスクトップチャットアプリ。実際のiOS App StoreとAndroid APKのダウンロード経路、実際のセットアップ手順、Apache-2.0ライセンス、オンデバイスAIチャットの正直な限界。',
+        "MLC ChatをAndroidとiPhoneで使う方法。APKとApp Store版の入手先、設定手順、制限点に加え、アプリが2024年から更新されていないことも解説します。",
       url: 'https://www.promptquorum.com/ja/power-local-llm/mlc-chat-review',
       inLanguage: 'ja',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -1543,17 +1554,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-pt.webp',
     title: 'Análise do MLC Chat: o app móvel construído sobre o MLC LLM, avaliado com honestidade',
-    seoTitle: 'Análise do MLC Chat: iOS, Android e configuração multiplataforma',
+    seoTitle: "MLC Chat: APK para Android, download no iPhone e uso",
     intro:
       'O MLC Chat é o app de chat voltado ao consumidor, construído sobre o compilador e runtime [MLC LLM](https://github.com/mlc-ai/mlc-llm) — o projeto que o PromptQuorum cobre em profundidade em [MLC LLM Explicado](/pt/power-local-llm/mlc-llm-explained). Esta análise foca especificamente na experiência do app: canais reais de download, passos reais de configuração, quais modelos ele traz, e limitações honestas, em vez de reexplicar a tecnologia de compilação subjacente. Se você quer o panorama técnico mais profundo de como o MLC LLM compila modelos para inferência acelerada por GPU em várias plataformas, leia primeiro [MLC LLM Explicado](/pt/power-local-llm/mlc-llm-explained); este artigo assume esse contexto e mantém o foco no próprio app.',
     metaDescription:
-      'Análise do MLC Chat 2026: o app de chat móvel/desktop construído sobre o MLC LLM. Canais reais de download na App Store da Apple e APK do Android, passos reais de configuração, licença Apache-2.0 e limitações honestas para chat de IA no dispositivo.',
+      "MLC Chat no Android e no iPhone: onde baixar o APK ou a versão da App Store, como configurar, os limites e por que o app não é atualizado desde 2024.",
     twitterDescription:
       'Análise do MLC Chat 2026: o app de chat para consumidores construído sobre o compilador MLC LLM. Canais reais de download (App Store da Apple, APK do Android), passos reais de configuração, e um olhar honesto sobre onde ele funciona bem — e onde não. Último artigo da série do PromptQuorum sobre ferramentas de IA local.',
     audience:
@@ -1574,13 +1585,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**O MLC Chat é um app de chat gratuito e multiplataforma para rodar modelos de linguagem grandes diretamente no seu próprio dispositivo**, construído pela equipe MLC AI sobre seu compilador e runtime [MLC LLM](https://github.com/mlc-ai/mlc-llm), lançado sob a licença Apache-2.0. Está disponível na [App Store da Apple](https://apps.apple.com/us/app/mlc-chat/id6448482937) e como um [APK do Android](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) diretamente baixável a partir dos próprios lançamentos no GitHub da MLC; o uso em desktop é feito por meio das interfaces Python, REST e CLI do MLC LLM, em vez de um app de desktop empacotado separadamente. Sua característica distintiva é a inferência acelerada por GPU no dispositivo, alcançada por meio de compilação de aprendizado de máquina — compilar um modelo antecipadamente para um alvo de hardware específico (Metal em GPUs da Apple, OpenCL em GPUs Android, Vulkan/CUDA/ROCm em desktop) — em vez de depender de um único runtime genérico. No momento desta análise, o MLC Chat não oferece suporte oficial a modelos de visão-linguagem (entrada de imagem). Para a explicação técnica mais profunda de como o compilador subjacente funciona, veja [MLC LLM Explicado](/pt/power-local-llm/mlc-llm-explained) do PromptQuorum.',
+      `**Atenção: o app MLC Chat não é atualizado desde ${formatDisplayDate('2024-09-27', 'pt')}.** ` + '**O MLC Chat é um app de chat gratuito e multiplataforma para rodar modelos de linguagem grandes diretamente no seu próprio dispositivo**, construído pela equipe MLC AI sobre seu compilador e runtime [MLC LLM](https://github.com/mlc-ai/mlc-llm), lançado sob a licença Apache-2.0. Está disponível na [App Store da Apple](https://apps.apple.com/us/app/mlc-chat/id6448482937) e como um [APK do Android](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) diretamente baixável a partir dos próprios lançamentos no GitHub da MLC; o uso em desktop é feito por meio das interfaces Python, REST e CLI do MLC LLM, em vez de um app de desktop empacotado separadamente. Sua característica distintiva é a inferência acelerada por GPU no dispositivo, alcançada por meio de compilação de aprendizado de máquina — compilar um modelo antecipadamente para um alvo de hardware específico (Metal em GPUs da Apple, OpenCL em GPUs Android, Vulkan/CUDA/ROCm em desktop) — em vez de depender de um único runtime genérico. No momento desta análise, o MLC Chat não oferece suporte oficial a modelos de visão-linguagem (entrada de imagem). Para a explicação técnica mais profunda de como o compilador subjacente funciona, veja [MLC LLM Explicado](/pt/power-local-llm/mlc-llm-explained) do PromptQuorum.',
     quickAnswerTop: {
       en: {
         question: 'O que é o MLC Chat e como faço para baixá-lo e configurá-lo de fato?',
         answer:
-          'O MLC Chat é um app de chat gratuito que roda modelos de linguagem grandes localmente no seu dispositivo, construído sobre o compilador e runtime MLC LLM da equipe MLC AI, e licenciado sob Apache-2.0. No iOS, baixe-o diretamente da [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). No Android, a MLC atualmente não o lista na Google Play; baixe o APK diretamente dos [próprios lançamentos no GitHub da MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — isso exige habilitar a instalação de fontes desconhecidas, e a versão Android depende de suporte a GPU via OpenCL, confirmado funcionando em alguns aparelhos (como certos modelos Samsung Galaxy) mas não de forma confiável em outros (como alguns modelos Google Pixel). Não há um app de desktop empacotado separadamente; no desktop, o MLC LLM é usado por meio de seu pacote Python, servidor REST, ou interface de linha de comando, documentados em [llm.mlc.ai](https://llm.mlc.ai). O MLC Chat atualmente só oferece suporte a chat baseado em texto — ele não oferece suporte oficial a modelos de visão-linguagem (entrada de imagem) no momento desta análise.',
+          'O MLC Chat é um app de chat gratuito que roda modelos de linguagem grandes localmente no seu dispositivo, construído sobre o compilador e runtime MLC LLM da equipe MLC AI, e licenciado sob Apache-2.0. No iOS, baixe-o diretamente da [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). No Android, a MLC atualmente não o lista na Google Play; baixe o APK diretamente dos [próprios lançamentos no GitHub da MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — isso exige habilitar a instalação de fontes desconhecidas, e a versão Android depende de suporte a GPU via OpenCL, confirmado funcionando em alguns aparelhos (como certos modelos Samsung Galaxy) mas não de forma confiável em outros. Não há um app de desktop empacotado separadamente; no desktop, o MLC LLM é usado por meio de seu pacote Python, servidor REST, ou interface de linha de comando, documentados em [llm.mlc.ai](https://llm.mlc.ai). O MLC Chat atualmente só oferece suporte a chat baseado em texto — ele não oferece suporte oficial a modelos de visão-linguagem (entrada de imagem) no momento desta análise.',
         bullets: [
+          `**Última atualização do app: ${formatDisplayDate('2024-09-27', 'pt')}** (versão 1.6 para iOS). O app pode não ter mais manutenção, embora o motor MLC LLM continue sendo desenvolvido. Segundo a documentação do MLC, o APK de demonstração para Android é compilado para o Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS: disponível diretamente na [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937).',
           'Android: sem listagem confirmada na Google Play; baixe o APK diretamente dos [lançamentos no GitHub da MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk).',
           'O Android depende de suporte a GPU via OpenCL — confirmado funcionando em alguns aparelhos, não de forma confiável em outros.',
@@ -1588,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença: Apache-2.0, conforme o repositório [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm).',
           'Sem suporte oficial a modelos de visão-linguagem (entrada de imagem) no momento desta análise — apenas chat de texto.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1620,6 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**Última atualização do app: ${formatDisplayDate('2024-09-27', 'pt')}** (versão 1.6 para iOS). O app pode não ter mais manutenção, embora o motor MLC LLM continue sendo desenvolvido. Segundo a documentação do MLC, o APK de demonstração para Android é compilado para o Samsung S23 (Snapdragon 8 Gen 2).`,
           'iOS: disponível diretamente na App Store; Android: sem listagem confirmada na Google Play, baixe o APK diretamente dos lançamentos no GitHub da MLC.',
           'Característica distintiva: os modelos são compilados antecipadamente para um alvo de hardware específico (Metal, OpenCL, Vulkan, CUDA, ROCm) via compilação de aprendizado de máquina, em vez de rodarem por meio de um interpretador genérico.',
           'Licença: Apache-2.0, conforme o repositório GitHub mlc-ai/mlc-llm.',
@@ -1681,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Verifique a compatibilidade de GPU no Android antes de depender dela.',
-            whyItMatters: 'A versão Android depende de suporte a GPU via OpenCL. Isso foi confirmado funcionando em alguns aparelhos (como certos modelos Samsung Galaxy) mas não de forma confiável em outros (como alguns modelos Google Pixel com suporte limitado a OpenCL) — verifique seu aparelho específico antes de presumir aceleração total por GPU.',
+            whyItMatters: 'A versão Android depende de suporte a GPU via OpenCL. Isso foi confirmado funcionando em alguns aparelhos (como certos modelos Samsung Galaxy) mas não de forma confiável em outros — verifique seu aparelho específico antes de presumir aceleração total por GPU.',
           },
           {
             title: 'Desktop: use diretamente o pacote Python, servidor REST, ou CLI do MLC LLM.',
@@ -1818,11 +1831,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Análise do MLC Chat (2026): o app móvel construído sobre o MLC LLM, avaliado com honestidade',
       description:
-        'Análise do MLC Chat 2026: o app de chat móvel/desktop construído sobre o MLC LLM. Canais reais de download na App Store da Apple e APK do Android, passos reais de configuração, licença Apache-2.0 e limitações honestas para chat de IA no dispositivo.',
+        "MLC Chat no Android e no iPhone: onde baixar o APK ou a versão da App Store, como configurar, os limites e por que o app não é atualizado desde 2024.",
       url: 'https://www.promptquorum.com/pt/power-local-llm/mlc-chat-review',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -1849,17 +1862,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-ar.webp',
     title: 'مراجعة MLC Chat: تطبيق الجوال المبني على MLC LLM، بتقييم صريح',
-    seoTitle: 'مراجعة MLC Chat: iOS وAndroid وإعداد متعدد المنصات',
+    seoTitle: "مراجعة MLC Chat: تحميل APK لأندرويد ونسخة آيفون",
     intro:
       'MLC Chat هو تطبيق الدردشة الموجّه للمستهلكين والمبني فوق مُصرّف ومحرك تشغيل [MLC LLM](https://github.com/mlc-ai/mlc-llm) — المشروع الذي يتناوله PromptQuorum بعمق في [شرح MLC LLM](/ar/power-local-llm/mlc-llm-explained). تركز هذه المراجعة تحديدًا على تجربة التطبيق: قنوات التنزيل الحقيقية، خطوات الإعداد الفعلية، النماذج المرفقة معه، والقيود الصريحة، بدلًا من إعادة شرح تقنية التصريف الأساسية. إذا أردت الصورة التقنية الأعمق لكيفية تصريف MLC LLM للنماذج من أجل استدلال مُسرَّع بواسطة GPU عبر المنصات، اقرأ أولًا [شرح MLC LLM](/ar/power-local-llm/mlc-llm-explained)؛ يفترض هذا المقال ذلك السياق ويظل مركّزًا على التطبيق نفسه.',
     metaDescription:
-      'مراجعة MLC Chat 2026: تطبيق الدردشة للجوال/سطح المكتب المبني على MLC LLM. قنوات تنزيل حقيقية من App Store لنظام iOS وملف APK لأندرويد، خطوات إعداد فعلية، رخصة Apache-2.0، وقيود صريحة لدردشة الذكاء الاصطناعي على الجهاز.',
+      "تطبيق MLC Chat على أندرويد وآيفون: من أين تحمّل ملف APK أو نسخة App Store، وكيف تضبطه، وما حدوده، ولماذا لم يتلقَّ تحديثًا منذ 2024.",
     twitterDescription:
       'مراجعة MLC Chat 2026: تطبيق الدردشة الموجّه للمستهلكين والمبني على مُصرّف MLC LLM. قنوات تنزيل حقيقية (App Store لنظام iOS، ملف APK لأندرويد)، خطوات إعداد فعلية، ونظرة صريحة على أين يناسب — وأين لا يناسب. المقال الأخير في سلسلة PromptQuorum لمراجعة أدوات الذكاء الاصطناعي المحلية.',
     audience:
@@ -1880,13 +1893,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat تطبيق دردشة مجاني ومتعدد المنصات لتشغيل نماذج اللغة الكبيرة مباشرة على جهازك الخاص**، طوّره فريق MLC AI فوق مُصرّف ومحرك تشغيل [MLC LLM](https://github.com/mlc-ai/mlc-llm) الخاص بهم، ونُشر بموجب رخصة Apache-2.0. يتوفر على [متجر تطبيقات iOS](https://apps.apple.com/us/app/mlc-chat/id6448482937) وكملف [APK لأندرويد](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) قابل للتنزيل مباشرة من إصدارات GitHub الخاصة بـ MLC نفسها؛ ويتم استخدامه على سطح المكتب عبر واجهات Python وREST وسطر الأوامر الخاصة بـ MLC LLM بدلًا من تطبيق سطح مكتب مُعبّأ بشكل منفصل. تكمن ميزته المميزة في الاستدلال المُسرَّع بواسطة GPU على الجهاز، الذي يتحقق عبر تصريف تعلم الآلة — تصريف نموذج مسبقًا لهدف عتاد محدد (Metal على وحدات معالجة رسوميات Apple، وOpenCL على وحدات معالجة رسوميات أندرويد، وVulkan/CUDA/ROCm على سطح المكتب) — بدلًا من الاعتماد على محرك تشغيل عام واحد. حتى وقت هذه المراجعة، لا يدعم MLC Chat رسميًا نماذج الرؤية-اللغة (إدخال الصور). للاطلاع على الشرح التقني الأعمق لكيفية عمل المُصرّف الأساسي، راجع [شرح MLC LLM](/ar/power-local-llm/mlc-llm-explained) من PromptQuorum.',
+      `**تنبيه: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ ${formatDisplayDate('2024-09-27', 'ar')}.** ` + '**MLC Chat تطبيق دردشة مجاني ومتعدد المنصات لتشغيل نماذج اللغة الكبيرة مباشرة على جهازك الخاص**، طوّره فريق MLC AI فوق مُصرّف ومحرك تشغيل [MLC LLM](https://github.com/mlc-ai/mlc-llm) الخاص بهم، ونُشر بموجب رخصة Apache-2.0. يتوفر على [متجر تطبيقات iOS](https://apps.apple.com/us/app/mlc-chat/id6448482937) وكملف [APK لأندرويد](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) قابل للتنزيل مباشرة من إصدارات GitHub الخاصة بـ MLC نفسها؛ ويتم استخدامه على سطح المكتب عبر واجهات Python وREST وسطر الأوامر الخاصة بـ MLC LLM بدلًا من تطبيق سطح مكتب مُعبّأ بشكل منفصل. تكمن ميزته المميزة في الاستدلال المُسرَّع بواسطة GPU على الجهاز، الذي يتحقق عبر تصريف تعلم الآلة — تصريف نموذج مسبقًا لهدف عتاد محدد (Metal على وحدات معالجة رسوميات Apple، وOpenCL على وحدات معالجة رسوميات أندرويد، وVulkan/CUDA/ROCm على سطح المكتب) — بدلًا من الاعتماد على محرك تشغيل عام واحد. حتى وقت هذه المراجعة، لا يدعم MLC Chat رسميًا نماذج الرؤية-اللغة (إدخال الصور). للاطلاع على الشرح التقني الأعمق لكيفية عمل المُصرّف الأساسي، راجع [شرح MLC LLM](/ar/power-local-llm/mlc-llm-explained) من PromptQuorum.',
     quickAnswerTop: {
       en: {
         question: 'ما هو MLC Chat وكيف أُنزّله وأُعدّه فعليًا؟',
         answer:
-          'MLC Chat تطبيق دردشة مجاني يُشغّل نماذج اللغة الكبيرة محليًا على جهازك، مبني على مُصرّف ومحرك تشغيل MLC LLM من فريق MLC AI، ومرخّص بموجب Apache-2.0. على iOS، نزّله مباشرة من [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). على أندرويد، لا تُدرجه MLC حاليًا في Google Play؛ نزّل ملف APK مباشرة من [إصدارات GitHub الخاصة بـ MLC نفسها](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — يتطلب هذا تفعيل التثبيت من مصادر غير معروفة، ويعتمد إصدار أندرويد على دعم GPU عبر OpenCL، الذي تأكد عمله على بعض الأجهزة (مثل بعض طرازات Samsung Galaxy) لكن ليس بشكل موثوق على أجهزة أخرى (مثل بعض طرازات Google Pixel). لا يوجد تطبيق سطح مكتب مُعبّأ بشكل منفصل؛ على سطح المكتب، يُستخدم MLC LLM عبر حزمة Python الخاصة به أو خادم REST أو واجهة سطر الأوامر، الموثقة في [llm.mlc.ai](https://llm.mlc.ai). يدعم MLC Chat حاليًا الدردشة النصية فقط — ولا يدعم رسميًا نماذج الرؤية-اللغة (إدخال الصور) حتى وقت هذه المراجعة.',
+          'MLC Chat تطبيق دردشة مجاني يُشغّل نماذج اللغة الكبيرة محليًا على جهازك، مبني على مُصرّف ومحرك تشغيل MLC LLM من فريق MLC AI، ومرخّص بموجب Apache-2.0. على iOS، نزّله مباشرة من [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937). على أندرويد، لا تُدرجه MLC حاليًا في Google Play؛ نزّل ملف APK مباشرة من [إصدارات GitHub الخاصة بـ MLC نفسها](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk) — يتطلب هذا تفعيل التثبيت من مصادر غير معروفة، ويعتمد إصدار أندرويد على دعم GPU عبر OpenCL، الذي تأكد عمله على بعض الأجهزة (مثل بعض طرازات Samsung Galaxy) لكن ليس بشكل موثوق على أجهزة أخرى. لا يوجد تطبيق سطح مكتب مُعبّأ بشكل منفصل؛ على سطح المكتب، يُستخدم MLC LLM عبر حزمة Python الخاصة به أو خادم REST أو واجهة سطر الأوامر، الموثقة في [llm.mlc.ai](https://llm.mlc.ai). يدعم MLC Chat حاليًا الدردشة النصية فقط — ولا يدعم رسميًا نماذج الرؤية-اللغة (إدخال الصور) حتى وقت هذه المراجعة.',
         bullets: [
+          `**آخر تحديث للتطبيق: ${formatDisplayDate('2024-09-27', 'ar')}** (الإصدار 1.6 على iOS). قد يكون التطبيق بلا صيانة، رغم أن محرك MLC LLM الذي يقوم عليه ما زال يتطور. وفق وثائق MLC، فإن ملف APK التجريبي لأندرويد مبني لهاتف Samsung S23 (معالج Snapdragon 8 Gen 2).`,
           'iOS: متاح مباشرة على [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937).',
           'أندرويد: لا يوجد إدراج مؤكد على Google Play؛ نزّل ملف APK مباشرة من [إصدارات GitHub الخاصة بـ MLC](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk).',
           'يعتمد أندرويد على دعم GPU عبر OpenCL — مؤكد على بعض الأجهزة، وغير موثوق على أخرى.',
@@ -1894,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الرخصة: Apache-2.0، وفق مستودع [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm).',
           'لا يوجد دعم رسمي لنماذج الرؤية-اللغة (إدخال الصور) حتى وقت هذه المراجعة — دردشة نصية فقط.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1926,6 +1940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**آخر تحديث للتطبيق: ${formatDisplayDate('2024-09-27', 'ar')}** (الإصدار 1.6 على iOS). قد يكون التطبيق بلا صيانة، رغم أن محرك MLC LLM الذي يقوم عليه ما زال يتطور. وفق وثائق MLC، فإن ملف APK التجريبي لأندرويد مبني لهاتف Samsung S23 (معالج Snapdragon 8 Gen 2).`,
           'iOS: متاح مباشرة على App Store؛ أندرويد: لا يوجد إدراج مؤكد على Google Play، نزّل ملف APK مباشرة من إصدارات GitHub الخاصة بـ MLC.',
           'الميزة المميزة: تُصرَّف النماذج مسبقًا لهدف عتاد محدد (Metal، وOpenCL، وVulkan، وCUDA، وROCm) عبر تصريف تعلم الآلة، بدلًا من تشغيلها عبر مُفسِّر عام.',
           'الرخصة: Apache-2.0، وفق مستودع GitHub الخاص بـ mlc-ai/mlc-llm.',
@@ -1987,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'تحقق من توافق GPU على أندرويد قبل الاعتماد عليه.',
-            whyItMatters: 'يعتمد إصدار أندرويد على دعم GPU عبر OpenCL. تأكد عمل هذا على بعض الأجهزة (مثل بعض طرازات Samsung Galaxy) لكن ليس بشكل موثوق على أخرى (مثل بعض طرازات Google Pixel ذات دعم OpenCL المحدود) — تحقق من جهازك المحدد قبل افتراض تسريع GPU الكامل.',
+            whyItMatters: 'يعتمد إصدار أندرويد على دعم GPU عبر OpenCL. تأكد عمل هذا على بعض الأجهزة (مثل بعض طرازات Samsung Galaxy) لكن ليس بشكل موثوق على أخرى — تحقق من جهازك المحدد قبل افتراض تسريع GPU الكامل.',
           },
           {
             title: 'سطح المكتب: استخدم حزمة Python أو خادم REST أو سطر الأوامر الخاص بـ MLC LLM مباشرة.',
@@ -2124,11 +2139,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'مراجعة MLC Chat (2026): تطبيق الجوال المبني على MLC LLM، بتقييم صريح',
       description:
-        'مراجعة MLC Chat 2026: تطبيق الدردشة للجوال/سطح المكتب المبني على MLC LLM. قنوات تنزيل حقيقية من App Store لنظام iOS وملف APK لأندرويد، خطوات إعداد فعلية، رخصة Apache-2.0، وقيود صريحة لدردشة الذكاء الاصطناعي على الجهاز.',
+        "تطبيق MLC Chat على أندرويد وآيفون: من أين تحمّل ملف APK أو نسخة App Store، وكيف تضبطه، وما حدوده، ولماذا لم يتلقَّ تحديثًا منذ 2024.",
       url: 'https://www.promptquorum.com/ar/power-local-llm/mlc-chat-review',
       inLanguage: 'ar',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -2155,17 +2170,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-zh.webp',
     title: 'MLC Chat评测:基于MLC LLM构建的手机应用,诚实评估',
-    seoTitle: 'MLC Chat评测:iOS、Android与跨平台配置',
+    seoTitle: "MLC Chat评测：安卓APK下载、iPhone版与设置方法",
     intro:
       'MLC Chat是构建在[MLC LLM](https://github.com/mlc-ai/mlc-llm)编译器与运行时之上的面向消费者的聊天应用——这个项目本身,PromptQuorum已在[MLC LLM详解](/zh/power-local-llm/mlc-llm-explained)中做了深入介绍。本评测专门聚焦于应用体验本身:真实的下载渠道、实际的配置步骤、随附的模型,以及诚实的局限性,而不是重新讲解底层的编译技术。如果你想了解MLC LLM如何跨平台为GPU加速推理编译模型的更深入技术图景,请先阅读[MLC LLM详解](/zh/power-local-llm/mlc-llm-explained);本文默认你已掌握该背景,并专注于应用本身。',
     metaDescription:
-      'MLC Chat评测2026:基于MLC LLM构建的手机/桌面聊天应用。真实的iOS App Store和Android APK下载渠道、实际配置步骤、Apache-2.0许可证,以及端侧AI聊天的诚实局限性。',
+      "在安卓和iPhone上使用MLC Chat：APK与App Store版本的下载渠道、设置步骤和使用限制。需要注意的是，该应用自2024年以来一直没有更新。",
     twitterDescription:
       'MLC Chat评测2026:基于MLC LLM编译器构建的消费级聊天应用。真实下载渠道(iOS App Store、Android APK)、实际配置步骤,以及关于它适合与不适合哪些场景的诚实分析。PromptQuorum本地AI工具评测系列的最后一篇。',
     audience:
@@ -2186,13 +2201,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat是一款免费、跨平台的聊天应用,可以直接在你自己的设备上运行大语言模型**,由MLC AI团队基于自家的[MLC LLM](https://github.com/mlc-ai/mlc-llm)编译器与运行时构建,以Apache-2.0许可证发布。它可在[iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)获取,也可作为[Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)直接从MLC自己的GitHub发布页下载;桌面端的使用则通过MLC LLM的Python、REST和CLI接口进行,而非一个独立打包的桌面应用。它的独特之处在于通过机器学习编译实现的GPU加速端侧推理——针对特定硬件目标(Apple GPU上的Metal、Android GPU上的OpenCL、桌面端的Vulkan/CUDA/ROCm)预先编译模型,而不是依赖单一的通用运行时。截至本次评测,MLC Chat官方并不支持视觉语言(图像输入)模型。若想了解底层编译器工作原理的更深入技术解释,请参阅PromptQuorum的[MLC LLM详解](/zh/power-local-llm/mlc-llm-explained)。',
+      `**注意：MLC Chat应用自${formatDisplayDate('2024-09-27', 'zh')}以来没有更新过。** ` + '**MLC Chat是一款免费、跨平台的聊天应用,可以直接在你自己的设备上运行大语言模型**,由MLC AI团队基于自家的[MLC LLM](https://github.com/mlc-ai/mlc-llm)编译器与运行时构建,以Apache-2.0许可证发布。它可在[iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)获取,也可作为[Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)直接从MLC自己的GitHub发布页下载;桌面端的使用则通过MLC LLM的Python、REST和CLI接口进行,而非一个独立打包的桌面应用。它的独特之处在于通过机器学习编译实现的GPU加速端侧推理——针对特定硬件目标(Apple GPU上的Metal、Android GPU上的OpenCL、桌面端的Vulkan/CUDA/ROCm)预先编译模型,而不是依赖单一的通用运行时。截至本次评测,MLC Chat官方并不支持视觉语言(图像输入)模型。若想了解底层编译器工作原理的更深入技术解释,请参阅PromptQuorum的[MLC LLM详解](/zh/power-local-llm/mlc-llm-explained)。',
     quickAnswerTop: {
       en: {
         question: 'MLC Chat是什么?我究竟该如何下载并配置它?',
         answer:
-          'MLC Chat是一款免费的聊天应用,可以在你的设备上本地运行大语言模型,基于MLC AI团队的MLC LLM编译器与运行时构建,以Apache-2.0许可证授权。在iOS上,直接从[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)下载即可。在Android上,MLC目前并未将其上架Google Play;需要直接从[MLC自己的GitHub发布页](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)下载APK——这需要开启"允许安装未知来源应用",而且Android版本依赖OpenCL GPU支持,在部分设备上(例如某些三星Galaxy机型)已确认可用,但在其他设备(例如部分谷歌Pixel机型)上并不稳定。目前没有单独打包的桌面应用;在桌面端,MLC LLM是通过其Python包、REST服务器或命令行界面使用的,文档见[llm.mlc.ai](https://llm.mlc.ai)。MLC Chat目前只支持基于文本的聊天——截至本次评测,它官方并不支持视觉语言(图像输入)模型。',
+          'MLC Chat是一款免费的聊天应用,可以在你的设备上本地运行大语言模型,基于MLC AI团队的MLC LLM编译器与运行时构建,以Apache-2.0许可证授权。在iOS上,直接从[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)下载即可。在Android上,MLC目前并未将其上架Google Play;需要直接从[MLC自己的GitHub发布页](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)下载APK——这需要开启"允许安装未知来源应用",而且Android版本依赖OpenCL GPU支持,在部分设备上(例如某些三星Galaxy机型)已确认可用,但在其他设备上并不稳定。目前没有单独打包的桌面应用;在桌面端,MLC LLM是通过其Python包、REST服务器或命令行界面使用的,文档见[llm.mlc.ai](https://llm.mlc.ai)。MLC Chat目前只支持基于文本的聊天——截至本次评测,它官方并不支持视觉语言(图像输入)模型。',
         bullets: [
+          `**应用最后更新：${formatDisplayDate('2024-09-27', 'zh')}**（iOS版1.6）。底层引擎MLC LLM仍在开发，但该应用可能已无人维护。据MLC文档，安卓演示版APK是针对三星S23（骁龙8 Gen 2）构建的。`,
           'iOS:可直接在[App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)获取。',
           'Android:未确认有Google Play上架;需直接从[MLC的GitHub发布页](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)下载APK。',
           'Android依赖OpenCL GPU支持——在部分设备上已确认可用,在其他设备上并不稳定。',
@@ -2200,7 +2216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '许可证:Apache-2.0,依据[mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)仓库。',
           '截至本次评测,官方不支持视觉语言(图像输入)模型——仅支持文本聊天。',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2232,6 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**应用最后更新：${formatDisplayDate('2024-09-27', 'zh')}**（iOS版1.6）。底层引擎MLC LLM仍在开发，但该应用可能已无人维护。据MLC文档，安卓演示版APK是针对三星S23（骁龙8 Gen 2）构建的。`,
           'iOS:可直接在App Store获取;Android:未确认有Google Play上架,需直接从MLC的GitHub发布页下载APK。',
           '独特之处:模型通过机器学习编译针对特定硬件目标(Metal、OpenCL、Vulkan、CUDA、ROCm)预先编译,而非通过通用解释器运行。',
           '许可证:Apache-2.0,依据mlc-ai/mlc-llm的GitHub仓库。',
@@ -2293,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '在依赖之前检查Android GPU兼容性。',
-            whyItMatters: 'Android版本依赖OpenCL GPU支持。这在部分设备上(例如某些三星Galaxy机型)已确认可用,但在其他设备上(例如部分OpenCL支持有限的谷歌Pixel机型)并不稳定——在假定拥有完整GPU加速之前,请核实你的具体设备。',
+            whyItMatters: 'Android版本依赖OpenCL GPU支持。这在部分设备上(例如某些三星Galaxy机型)已确认可用,但在其他设备上并不稳定——在假定拥有完整GPU加速之前,请核实你的具体设备。',
           },
           {
             title: '桌面端:直接使用MLC LLM的Python包、REST服务器或CLI。',
@@ -2430,11 +2447,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'MLC Chat评测(2026):基于MLC LLM构建的手机应用,诚实评估',
       description:
-        'MLC Chat评测2026:基于MLC LLM构建的手机/桌面聊天应用。真实的iOS App Store和Android APK下载渠道、实际配置步骤、Apache-2.0许可证,以及端侧AI聊天的诚实局限性。',
+        "在安卓和iPhone上使用MLC Chat：APK与App Store版本的下载渠道、设置步骤和使用限制。需要注意的是，该应用自2024年以来一直没有更新。",
       url: 'https://www.promptquorum.com/zh/power-local-llm/mlc-chat-review',
       inLanguage: 'zh',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -2461,17 +2478,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-09-07',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/mlc-chat-review-hero-ko.webp',
     title: 'MLC Chat 리뷰: MLC LLM 위에 구축된 모바일 앱, 솔직하게 평가하다',
-    seoTitle: 'MLC Chat 리뷰: iOS, Android & 크로스플랫폼 설정',
+    seoTitle: "MLC Chat 리뷰: 안드로이드 APK, 아이폰 설치와 설정",
     intro:
       'MLC Chat은 [MLC LLM](https://github.com/mlc-ai/mlc-llm) 컴파일러 및 런타임 위에 구축된 소비자용 채팅 앱이다 — 이 프로젝트 자체는 PromptQuorum이 [MLC LLM 설명](/ko/power-local-llm/mlc-llm-explained)에서 깊이 다루고 있다. 이 리뷰는 기반이 되는 컴파일 기술을 다시 설명하는 대신, 앱 경험 자체에 특히 초점을 맞춘다: 실제 다운로드 경로, 실제 설정 단계, 함께 제공되는 모델, 솔직한 한계. MLC LLM이 여러 플랫폼에서 GPU 가속 추론을 위해 모델을 어떻게 컴파일하는지에 대한 더 깊은 기술적 그림을 원한다면, 먼저 [MLC LLM 설명](/ko/power-local-llm/mlc-llm-explained)을 읽어보라; 이 글은 그 맥락을 전제로 하고 앱 자체에 초점을 맞춘다.',
     metaDescription:
-      'MLC Chat 리뷰 2026: MLC LLM 위에 구축된 모바일/데스크톱 채팅 앱. 실제 iOS App Store 및 Android APK 다운로드 경로, 실제 설정 단계, Apache-2.0 라이선스, 온디바이스 AI 채팅의 솔직한 한계.',
+      "안드로이드와 아이폰에서 MLC Chat을 쓰는 방법. APK와 App Store 버전을 받는 곳, 설정 단계, 한계를 정리했습니다. 이 앱은 2024년 이후 업데이트가 없습니다.",
     twitterDescription:
       'MLC Chat 리뷰 2026: MLC LLM 컴파일러 위에 구축된 소비자용 채팅 앱. 실제 다운로드 경로(iOS App Store, Android APK), 실제 설정 단계, 어디에 적합하고 어디에 적합하지 않은지에 대한 솔직한 평가. PromptQuorum의 로컬 AI 도구 리뷰 시리즈의 마지막 편.',
     audience:
@@ -2492,13 +2509,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama 3'],
     current_hardware_mentioned: ['iOS', 'Android', 'NVIDIA GPU', 'AMD GPU', 'Apple Silicon'],
     leadAnswerBlock:
-      '**MLC Chat은 자신의 기기에서 직접 대규모 언어 모델을 실행할 수 있는 무료 크로스플랫폼 채팅 앱이다.** MLC AI 팀이 자체 [MLC LLM](https://github.com/mlc-ai/mlc-llm) 컴파일러 및 런타임 위에 만들었으며, Apache-2.0 라이선스로 공개되어 있다. [iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)에서 이용 가능하며, MLC 자체 GitHub 릴리스에서 직접 다운로드할 수 있는 [Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)로도 제공된다; 데스크톱 사용은 별도로 패키징된 데스크톱 앱이 아니라 MLC LLM의 Python, REST, CLI 인터페이스를 통해 이루어진다. 이 앱의 특징적인 점은 머신러닝 컴파일을 통해 구현되는 GPU 가속 온디바이스 추론이다 — 단일 범용 런타임에 의존하는 대신, 특정 하드웨어 타깃(Apple GPU의 Metal, Android GPU의 OpenCL, 데스크톱의 Vulkan/CUDA/ROCm)에 맞춰 모델을 미리 컴파일한다. 본 리뷰 작성 시점 기준, MLC Chat은 비전-언어(이미지 입력) 모델을 공식적으로 지원하지 않는다. 기반 컴파일러가 어떻게 작동하는지에 대한 더 깊은 기술적 설명은 PromptQuorum의 [MLC LLM 설명](/ko/power-local-llm/mlc-llm-explained)을 참고하라.',
+      `**주의: MLC Chat 앱은 ${formatDisplayDate('2024-09-27', 'ko')} 이후 업데이트되지 않았습니다.** ` + '**MLC Chat은 자신의 기기에서 직접 대규모 언어 모델을 실행할 수 있는 무료 크로스플랫폼 채팅 앱이다.** MLC AI 팀이 자체 [MLC LLM](https://github.com/mlc-ai/mlc-llm) 컴파일러 및 런타임 위에 만들었으며, Apache-2.0 라이선스로 공개되어 있다. [iOS App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)에서 이용 가능하며, MLC 자체 GitHub 릴리스에서 직접 다운로드할 수 있는 [Android APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)로도 제공된다; 데스크톱 사용은 별도로 패키징된 데스크톱 앱이 아니라 MLC LLM의 Python, REST, CLI 인터페이스를 통해 이루어진다. 이 앱의 특징적인 점은 머신러닝 컴파일을 통해 구현되는 GPU 가속 온디바이스 추론이다 — 단일 범용 런타임에 의존하는 대신, 특정 하드웨어 타깃(Apple GPU의 Metal, Android GPU의 OpenCL, 데스크톱의 Vulkan/CUDA/ROCm)에 맞춰 모델을 미리 컴파일한다. 본 리뷰 작성 시점 기준, MLC Chat은 비전-언어(이미지 입력) 모델을 공식적으로 지원하지 않는다. 기반 컴파일러가 어떻게 작동하는지에 대한 더 깊은 기술적 설명은 PromptQuorum의 [MLC LLM 설명](/ko/power-local-llm/mlc-llm-explained)을 참고하라.',
     quickAnswerTop: {
       en: {
         question: 'MLC Chat이란 무엇이며, 실제로 어떻게 다운로드하고 설정하는가?',
         answer:
           'MLC Chat은 MLC AI 팀의 MLC LLM 컴파일러 및 런타임 위에 구축된, 기기에서 대규모 언어 모델을 로컬로 실행하는 무료 채팅 앱으로, Apache-2.0 라이선스를 따른다. iOS에서는 [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)에서 직접 다운로드한다. Android에서는 MLC가 현재 Google Play에 등록하지 않았다; [MLC 자체 GitHub 릴리스](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)에서 APK를 직접 다운로드해야 하며, 이를 위해서는 출처를 알 수 없는 앱 설치를 허용해야 한다. 또한 Android 빌드는 OpenCL GPU 지원에 의존하는데, 일부 기기(특정 삼성 갤럭시 모델 등)에서는 작동이 확인되었지만 다른 기기(일부 구글 픽셀 모델 등)에서는 안정적으로 작동하지 않는다. 별도로 패키징된 데스크톱 애플리케이션은 없다; 데스크톱에서는 [llm.mlc.ai](https://llm.mlc.ai)에 문서화된 대로 MLC LLM을 Python 패키지, REST 서버, 또는 명령줄 인터페이스를 통해 사용한다. MLC Chat은 현재 텍스트 기반 채팅만 지원하며, 본 리뷰 작성 시점 기준 비전-언어(이미지 입력) 모델은 공식적으로 지원하지 않는다.',
         bullets: [
+          `**앱 마지막 업데이트: ${formatDisplayDate('2024-09-27', 'ko')}** (iOS 1.6 버전). 기반 엔진인 MLC LLM은 계속 개발되지만 앱은 유지보수되지 않을 수 있습니다. MLC 문서에 따르면 안드로이드 데모 APK는 삼성 S23(스냅드래곤 8 Gen 2)용으로 빌드되었습니다.`,
           'iOS: [App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937)에서 직접 이용 가능.',
           'Android: 확인된 Google Play 등록 없음; [MLC의 GitHub 릴리스](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android/mlc-chat.apk)에서 APK를 직접 다운로드.',
           'Android는 OpenCL GPU 지원에 의존하며 — 일부 기기에서는 작동 확인, 다른 기기에서는 안정적이지 않음.',
@@ -2506,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '라이선스: [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) 저장소에 따라 Apache-2.0.',
           '본 리뷰 작성 시점 기준 비전-언어(이미지 입력) 모델의 공식 지원 없음 — 텍스트 채팅만 가능.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2538,6 +2556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
+          `**앱 마지막 업데이트: ${formatDisplayDate('2024-09-27', 'ko')}** (iOS 1.6 버전). 기반 엔진인 MLC LLM은 계속 개발되지만 앱은 유지보수되지 않을 수 있습니다. MLC 문서에 따르면 안드로이드 데모 APK는 삼성 S23(스냅드래곤 8 Gen 2)용으로 빌드되었습니다.`,
           'iOS: App Store에서 직접 이용 가능; Android: 확인된 Google Play 등록 없음, MLC의 GitHub 릴리스에서 APK를 직접 다운로드.',
           '차별화 요소: 모델은 범용 인터프리터를 통해 실행되는 대신, 머신러닝 컴파일을 통해 특정 하드웨어 타깃(Metal, OpenCL, Vulkan, CUDA, ROCm)에 맞춰 미리 컴파일된다.',
           '라이선스: mlc-ai/mlc-llm GitHub 저장소에 따라 Apache-2.0.',
@@ -2736,11 +2755,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'MLC Chat 리뷰(2026): MLC LLM 위에 구축된 모바일 앱, 솔직하게 평가하다',
       description:
-        'MLC Chat 리뷰 2026: MLC LLM 위에 구축된 모바일/데스크톱 채팅 앱. 실제 iOS App Store 및 Android APK 다운로드 경로, 실제 설정 단계, Apache-2.0 라이선스, 온디바이스 AI 채팅의 솔직한 한계.',
+        "안드로이드와 아이폰에서 MLC Chat을 쓰는 방법. APK와 App Store 버전을 받는 곳, 설정 단계, 한계를 정리했습니다. 이 앱은 2024년 이후 업데이트가 없습니다.",
       url: 'https://www.promptquorum.com/ko/power-local-llm/mlc-chat-review',
       inLanguage: 'ko',
       datePublished: '2026-09-07',
-      dateModified: '2026-09-07',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
