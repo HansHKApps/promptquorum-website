@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -61828,6 +61828,210 @@
       "0 gpus detected lm studio"
     ],
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "59d5b103-5c8f-4c67-ab0c-c0e927b4d2f1",
+    "slug": "/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.590Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Create Custom Local LLMs 2026: Fine-Tune for 00 vs 0K Pre-Train",
+        "new": "Custom Local LLMs 2026: Fine-Tune, GGUF, Ollama Modelfile"
+      }
+    ],
+    "queries": [
+      "custom llm",
+      "train custom llm affordable",
+      "how to run custom models with low overhead"
+    ],
+    "baseline": {
+      "position": 9.71,
+      "impressions": 336,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "85f94531-32dd-410c-86d8-720a83cedd9b",
+    "slug": "/de/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.650Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Eigene lokale LLMs 2026: Fine-Tuning vs. Pre-Training",
+        "new": "Eigenes lokales LLM 2026: Fine-Tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "llm modell trainieren",
+      "eigenes llm trainieren"
+    ],
+    "baseline": {
+      "position": 8.4,
+      "impressions": 102,
+      "clicks": 2,
+      "ctr": 0.0196078431372549,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9085e7e8-7ff1-49de-9d79-4064a6fb83e2",
+    "slug": "/fr/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.701Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Créer des LLMs locaux 2026 : Fine-Tuning 500 $ vs Pré-entraînement 50K $",
+        "new": "LLM local personnalisé 2026 : fine-tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "personnalisation llm",
+      "fine tuning modele ia sur mesure"
+    ],
+    "baseline": {
+      "position": 10.96,
+      "impressions": 83,
+      "clicks": 1,
+      "ctr": 0.012048192771084338,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f21abd82-a18f-403a-bf00-f7b8c7e28c49",
+    "slug": "/es/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.758Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Crear LLMs locales personalizados: fine-tune vs pre-training",
+        "new": "LLM local personalizado 2026: fine-tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "local llm"
+    ],
+    "baseline": {
+      "position": 9.18,
+      "impressions": 118,
+      "clicks": 2,
+      "ctr": 0.01694915254237288,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b664338e-9899-4c97-bc8a-76a82be1fba4",
+    "slug": "/pt/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.826Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "Criar LLMs locais personalizados: fine-tune vs pré-treinamento",
+        "new": "LLM local personalizado 2026: fine-tuning, GGUF, Modelfile"
+      }
+    ],
+    "queries": [
+      "personalização de llm",
+      "servidor para treinar llm"
+    ],
+    "baseline": {
+      "position": 10.31,
+      "impressions": 45,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8c1da684-27b8-4b17-8311-0b2957534acd",
+    "slug": "/ja/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.875Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "カスタムローカルLLM作成2026：Fine-Tuning 00 vs 事前訓練 0K",
+        "new": "カスタムローカルLLM：LoRA・GGUF・Ollama"
+      }
+    ],
+    "baseline": {
+      "position": 6.33,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d69a3e12-0aff-4bdd-85da-fc4e00c6e584",
+    "slug": "/zh/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.922Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "创建自定义本地LLM 2026：微调00对比预训练0K",
+        "new": "自定义本地LLM：LoRA、GGUF与Ollama"
+      }
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d0bd8f0a-9caa-45ec-8646-339767ae6a2f",
+    "slug": "/ar/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:16.975Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "ضبط LLM المحلية بـ LoRA: 500 مثال وVRAM بـ 8 GB",
+        "new": "نموذج LLM محلي مخصص: ضبط دقيق وGGUF وModelfile"
+      }
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-14..2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "330884ec-d34f-43b7-b890-47abd1522f18",
+    "slug": "/ko/local-llms/create-custom-local-models",
+    "date": "2026-12-11T18:48:17.022Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+faqs",
+        "old": "커스텀 로컬 LLM 만들기 2026: 00 파인튜닝 vs 만 사전학습 비교",
+        "new": "로컬 LLM 커스터마이징: 파인튜닝·GGUF·Ollama"
+      }
+    ],
+    "queries": [
+      "llm 커스터마이징",
+      "로컬 llm 파인튜닝"
+    ],
+    "baseline": {
+      "position": 9.11,
+      "impressions": 273,
+      "clicks": 5,
+      "ctr": 0.018315018315018316,
+      "period": "2026-11-14..2026-12-11"
+    },
     "deployedAt": null
   }
 ]

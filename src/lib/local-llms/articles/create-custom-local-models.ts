@@ -1,3248 +1,4421 @@
-// Auto-generated from src/lib/local-llms/content.ts
-// Slug: create-custom-local-models
-// Generated: 2026-05-03T11:33:08.370Z
-
 import type { Language } from "@/lib/blog/blogContent";
 
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/create-custom-local-models-overview-hero-en.webp',
-      title: 'Create Custom Local LLMs 2026: Fine-Tuning vs Pre-Training with Unsloth and Ollama',
-      seoTitle: 'Create Custom Local LLMs 2026: Fine-Tune for $500 vs $50K Pre-Train',
-      intro: 'Creating custom local LLMs means fine-tuning an existing model or pre-training from scratch. Fine-tuning with LoRA is practical on consumer hardware: 500 examples, 8 GB VRAM, 1–2 hours, $100–500. Pre-training costs $50K–500K and requires 10B+ tokens — justified only for rare proprietary needs. This guide covers both approaches: the 7-step fine-tuning path with Unsloth, the decision matrix for fine-tuning vs pre-training vs RAG, and deployment to [Ollama](https://ollama.com/).',
-      metaDescription: 'Fine-tune Llama 3.1 8B with LoRA: 500 examples, 8 GB VRAM, 1–2 hours, $100–500. Pre-training: 10B+ tokens, weeks, $50K–500K. Decision matrix and Ollama deployment guide.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: 'Creating custom local LLMs means fine-tuning an existing model or pre-training from scratch. Fine-tuning with LoRA is practical on consumer hardware: 500 examples, 8 GB VRAM, 1–2 hours, $100–500. Pre-training costs $50K–500K and requires 10B+ tokens — justified only for rare proprietary needs. This guide covers both approaches: the 7-step fine-tuning path with Unsloth, the decision matrix for fine-tuning vs pre-training vs RAG, and deployment to Ollama.',
-      audience: 'Engineers deploying local LLMs in production or enterprise environments',
-      readTime: '12 min read',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'model creation',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Create Custom Local LLMs 2026: Fine-Tuning vs Pre-Training with Unsloth',
-        description: 'Fine-tune a 7B model with LoRA: 500 examples, 8 GB VRAM, 1–2 hours, $100–500. Pre-training: 10B+ tokens, $50K–500K. Decision matrix, Unsloth setup, and Ollama deployment included.',
-        author: {
-          '@type': 'Person',
-          name: 'Hans Kuepper',
-          url: 'https://www.promptquorum.com/about',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'Custom LLM fine-tuning' },
-          { '@type': 'Thing', 'name': 'LoRA domain adaptation' },
-          { '@type': 'Thing', 'name': 'Unsloth fine-tuning' },
-          { '@type': 'Thing', 'name': 'Pre-training vs fine-tuning cost' },
-          { '@type': 'Thing', 'name': 'GGUF Ollama deployment' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro'],
-        },
+  en: {
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-11',
+    current_models_mentioned: [
+      'Qwen3-8B',
+    ],
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-en.webp',
+    title: 'Create Custom Local LLMs 2026: Fine-Tune, Convert to GGUF, Run in Ollama',
+    seoTitle: 'Custom Local LLMs 2026: Fine-Tune, GGUF, Ollama Modelfile',
+    intro: 'A custom local LLM comes from one of three things: a Modelfile that changes how an existing model behaves, fine-tuning that changes its weights, or pre-training that builds a new model from scratch. This guide covers the practical path: fine-tune with LoRA, merge, convert to GGUF with llama.cpp, quantize, and run the result in [Ollama](https://ollama.com/) with a Modelfile.',
+    metaDescription: 'Create a custom local LLM: fine-tune with LoRA, convert to GGUF with llama.cpp, quantize and run it in Ollama via a Modelfile. Commands from official docs.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'A custom local LLM comes from one of three things: a Modelfile that changes how an existing model behaves, fine-tuning that changes its weights, or pre-training that builds a new model from scratch. For most projects the practical path is LoRA fine-tuning, merging the adapter, converting to GGUF with llama.cpp, quantizing with llama-quantize, and running the file in Ollama through a Modelfile.',
+    audience: 'Engineers building custom local LLMs for production or internal use',
+    readTime: '12 min read',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: 'Key Takeaways',
+        anchor: '#key-takeaways',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
+      {
+        label: 'Customization Approaches',
+        anchor: '#approaches',
+      },
+      {
+        label: 'Fine-Tuning Path',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA vs Full Fine-Tuning',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'Convert to GGUF',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'Quantize the GGUF',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Write the Modelfile',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: 'Create and Run',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'Import Safetensors',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'Adapter Route',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Modelfile Instructions',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'Parameter Defaults',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: 'Pre-Training Basics',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: 'Evaluation',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'Common Mistakes',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Data and Licences',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'Tool Versions',
+        anchor: '#tool-versions',
+      },
+      {
+        label: 'Related Reading',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            name: 'Can fine-tuning match pre-trained model quality?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Fine-tuned models can exceed base model performance on your specific domain, but they won\'t match the breadth of knowledge in a larger pre-trained model. Llama 3.1 8B fine-tuned on legal documents will outperform Llama 3.3 70B on legal tasks, but underperform on general knowledge. Fine-tune when domain-specific accuracy matters more than breadth.',
-            },
+            type: 'one-sentence',
+            text: 'A Modelfile packages an existing model with a system prompt, parameters and a template, fine-tuning with LoRA changes its weights, and pre-training builds a new model from scratch; for most projects the practical path is LoRA fine-tuning, GGUF conversion with llama.cpp, quantization with llama-quantize, and ollama create.',
           },
           {
-            '@type': 'Question',
-            name: 'How much data do I need to fine-tune effectively?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Minimum 500–1,000 examples for a usable model; 5,000+ for production quality. Data quality matters more than quantity — 1,000 high-quality examples beat 50,000 low-quality ones. Use LoRA for small datasets (500–2,000 examples) and full fine-tuning only with 10,000+ examples.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'What\'s the difference between LoRA and full fine-tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'LoRA (Low-Rank Adaptation) updates only a small fraction of weights (~1–2% of model size), making it 4× faster and requiring 80–90% less VRAM. Full fine-tuning updates all weights and gives marginally better results (~2–5% accuracy improvement) but requires significant compute. Use LoRA for most projects; full fine-tuning only when you have the budget.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'When should I consider pre-training instead of fine-tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Only if: (1) you have >10 billion tokens of unique data, (2) fine-tuning consistently fails to reach your accuracy target, (3) budget is >$50,000, and (4) you need a proprietary model for competitive advantage. For 99% of organizations, fine-tuning is the right choice.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'How do I evaluate if my custom model is production-ready?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Test on 3 dimensions: (1) Task-specific metrics (accuracy, F1, BLEU), (2) Benchmark comparison (run on MMLU or HumanEval to compare against base model), (3) Business metrics (does it improve actual outcomes?). If your fine-tuned model outperforms the base model by 5–10% on your task, it\'s production-ready.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Can I combine fine-tuning with prompt engineering for better results?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Yes — this is best practice. Fine-tuning handles structural changes (domain language, format); prompt engineering handles specific use cases. A fine-tuned legal model + good prompt engineering will outperform either alone. Start with prompt optimization (free), then fine-tune if needed.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'What framework should I use for fine-tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Unsloth (up to 2× faster, [per unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexible), and Hugging Face Transformers (official, most documented) are the main options. Unsloth is recommended for speed; Axolotl for multi-GPU setups. All support LoRA and work with Ollama for deployment.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'How do I know if pre-training is worth the cost?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Do this math: (1) Estimate fine-tuning quality gap on your task (e.g., fine-tuning reaches 85%, pre-training might reach 92%). (2) Quantify business value per accuracy point (e.g., +1% accuracy = $10k revenue). (3) If ($50k pre-training cost) < (value of 7% improvement), then pre-train. If not, fine-tune.',
-            },
+            type: 'plain-terms',
+            text: 'You do not need to train anything to get a custom Ollama model: a Modelfile can set a system prompt and parameters on a model you already have. Train only when the model must learn your data, style or output format. After training, the model has to be converted to GGUF and quantized before Ollama can run it as a single file.',
           },
         ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'How to Create and Deploy a Custom Local LLM',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': 'Collect 500–5,000 domain-specific examples', 'text': 'Each example = input + expected output in JSON/JSONL format' },
-          { '@type': 'HowToStep', 'position': 2, 'name': 'Choose base model (Llama 3.1 8B or Qwen3 8B)', 'text': 'Use instruction-tuned variant for best results' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Train with LoRA using Unsloth (4× faster)', 'text': 'lora_r=16, learning_rate=2e-4, 3 epochs, 8 GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': 'Evaluate on held-out test set', 'text': 'Measure accuracy, F1, or task-specific metrics on unseen data' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'Merge LoRA adapter into base model', 'text': 'model.merge_and_unload() creates single model file' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'Convert to GGUF and quantize', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'Deploy to Ollama', 'text': 'Create Modelfile with FROM ./model.gguf, then ollama create my-model -f Modelfile' },
+        items: [
+          '**Modelfile:** `ollama create` builds a named model from a `FROM` line plus optional `PARAMETER`, `TEMPLATE` and `SYSTEM` lines. It does not train the model.',
+          '**Fine-tuning:** LoRA trains small adapter weights on your examples; Unsloth documents fine-tuning with as little as 3 GB VRAM using its notebooks.',
+          '**Export:** `convert_hf_to_gguf.py` writes f32, f16, bf16 or q8_0 files; for Q4_K_M, run `llama-quantize` afterwards. Ollama does not quantize GGUF files during import.',
+          '**Context:** set `num_ctx` explicitly. Ollama documents defaults of 4k below 24 GiB VRAM, 32k from 24 GiB and 256k from 48 GiB, while the Modelfile reference lists 2048.',
+          '**Pre-training:** needs a very large corpus and a GPU cluster; try prompting, RAG and LoRA first.',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Custom LLM Approaches: Decision Matrix',
-        numberOfItems: 3,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Fine-Tuning (Recommended)',
-            description: 'Fine-tune an existing model with 500–5,000 domain-specific examples. Cost: $100–500, Time: 1–4 hours, VRAM: 8 GB. The most practical approach for most organisations with domain-specific data.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (Free)',
-            description: 'Retrieval-Augmented Generation: no training required. Cost: $0, Time: immediate, VRAM: minimal. Best for rapid iteration and organizations with no labeled training data.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Pre-Training (Rare)',
-            description: 'Train from scratch on 100B+ tokens of raw data. Cost: $50K–500K, Time: weeks–months, VRAM: 100+ GB. Only justified for proprietary models with massive budgets.',
-          },
+      approaches: {
+        id: 'approaches',
+        title: 'Customization Approaches: Modelfile, RAG, LoRA, Pre-Training',
+        content: [
+          'Start with the cheapest approach that can solve the problem. Each step down the table changes more of the system and needs more data and compute.',
         ],
-      },
-      toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'Fine-Tuning vs Pre-Training', anchor: '#finetuning-vs-pretraining' },
-        { label: 'Fine-Tuning Path', anchor: '#finetuning-path' },
-        { label: 'LoRA vs Full Fine-Tuning', anchor: '#lora-vs-full-finetuning' },
-        { label: 'VRAM Requirements', anchor: '#vram-requirements-finetuning' },
-        { label: 'Ollama Deployment', anchor: '#ollama-deployment' },
-        { label: 'Pre-Training Basics', anchor: '#pretraining-basics' },
-        { label: 'Decision Matrix', anchor: '#decision-matrix' },
-        { label: 'Domain Adaptation Strategies', anchor: '#domain-adaptation' },
-        { label: 'Evaluation Metrics', anchor: '#evaluation' },
-        { label: 'Common Mistakes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: 'The slide deck covers: fine-tuning vs pre-training analysis, 7-step Unsloth path, GGUF deployment, and production readiness metrics. Download as custom LLM fine-tuning reference card.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Creating a custom local LLM means either fine-tuning an existing model with LoRA (500 examples, 8 GB VRAM, 1-2 hours, $100-500) or pre-training from scratch ($50K-500K, 10B+ tokens) -- fine-tuning is the practical choice for almost everyone, while pre-training is justified only for rare proprietary needs.' },
-            { type: 'plain-terms', text: "Most people who want a custom AI model should fine-tune, not pre-train. Fine-tuning takes an existing model and nudges it toward your specific data or style using a few hundred examples, on a single consumer GPU, in an afternoon. Pre-training builds a model from nothing and costs as much as a house -- it only makes sense if you have a truly unique need that no existing model can be adapted to meet." },
-          ],
-          items: [
-            '**Fine-tuning (recommended):** 8 GB VRAM, 500+ training examples, 1-4 hours. Cost: $100-500.',
-            '**Pre-training:** 8+ GPUs, 100B+ tokens, weeks of training. Cost: $50k-500k.',
-            'Most organizations should fine-tune, not pre-train. Diminishing returns for custom pre-training.',
-            'Best approach: Start with fine-tuning on your domain data, then evaluate if pre-training is justified.',
-            'Pre-training is rarely justified unless you need proprietary model.',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: 'Fine-Tuning vs Pre-Training',
-          rows: [
-            { 'Aspect': 'Training time', 'Fine-Tuning': '1-4 hours', 'Pre-Training': 'Weeks-months' },
-            { 'Aspect': 'VRAM required', 'Fine-Tuning': '8 GB', 'Pre-Training': '100+ GB (multi-GPU)' },
-            { 'Aspect': 'Data required', 'Fine-Tuning': '500-5k examples', 'Pre-Training': '100B+ tokens' },
-            { 'Aspect': 'Cost', 'Fine-Tuning': '$100-500', 'Pre-Training': '$50k-500k' },
-            { 'Aspect': 'Customization', 'Fine-Tuning': 'Domain knowledge', 'Pre-Training': 'Proprietary model' },
-            { 'Aspect': 'When to use', 'Fine-Tuning': '99% of cases', 'Pre-Training': 'Rare, specialized needs' },
-          ],
-          columns: ['Aspect', 'Fine-Tuning', 'Pre-Training'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-en.svg',
-          imageCaption: 'Fine-tuning (1–4 hours, $100–500, 8 GB VRAM) vs pre-training (weeks–months, $50K–500K, 100+ GB): comparison of training time, cost, data requirements, and when to use each approach.',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: 'Fine-Tuning Path (Recommended)',
-          numberedItems: [
-            'Collect 500-5000 domain-specific examples (high quality matters).',
-            'Choose base model (Llama 3.1 8B, Qwen 7B, etc.).',
-            'Use LoRA for efficient training (4× faster, same quality).',
-            'Train for 3-5 epochs on GPU.',
-            'Evaluate on test set (precision, recall, custom metrics).',
-            'Merge LoRA adapter into base model.',
-            'Deploy as production model.',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-en.svg',
-          imageCaption: '7-step fine-tuning workflow: collect data → choose base model → train with LoRA (3–5 epochs, 8 GB VRAM) → evaluate → merge → convert to GGUF → deploy to Ollama. Total time: 1–4 hours.',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA vs Full Fine-Tuning: Which to Choose?',
-          content: [
-            'LoRA (Low-Rank Adaptation) updates only 1–2% of model weights, making it 4× faster and requiring 80–90% less VRAM than full fine-tuning. Full fine-tuning updates all weights and gives marginally better results (2–5% accuracy improvement) but requires 64+ GB VRAM and significant compute.',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-en.svg',
-          imageCaption: 'LoRA (4× faster, 8 GB VRAM, 95–98% accuracy) vs full fine-tuning (baseline speed, 64+ GB VRAM, +2–5% gain): speed-accuracy tradeoff and VRAM requirements comparison.',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: 'VRAM Requirements by Model Size',
-          content: [
-            'Not all models fit in 8 GB VRAM for LoRA fine-tuning. Here\'s what you can run:',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-en.svg',
-          imageCaption: 'Fine-tuning VRAM compatibility: 3B–8B models ✓ work on 8 GB, 13B ✓ works but tight, 32B requires 64+ GB, 70B not feasible. LoRA adds ~25% overhead for batch training.',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: 'Deploying Your Custom Model to Ollama',
-          content: [
-            'After merging the LoRA adapter, deploy to Ollama in 3 steps:',
-          ],
-          numberedItems: [
-            '**Step 1 — Export to GGUF:** Use llama.cpp\'s convert script to convert your merged model from PyTorch/safetensors format to GGUF. This is essential for Ollama and llama.cpp compatibility.\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**Step 2 — Create Ollama Modelfile:** Define your model\'s system prompt, parameters, and inference settings.\n```\nFROM ./my-custom-model.gguf\nSYSTEM "You are a [your domain] expert..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**Step 3 — Register and run:** Load your model into Ollama for local or API access.\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\nYour fine-tuned model is now accessible via Ollama\'s OpenAI-compatible API at localhost:11434 — identical to any standard Ollama model. Use with Continue.dev, Open WebUI, or your own application via the Python/Node.js OpenAI SDK.',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: 'Pre-Training: When and Why',
-          content: [
-            '**Pre-training means learning from raw data (books, documents, code).** Only justified if:',
-            '1. You have >10 billion tokens of unique, valuable data.',
-            '2. Pre-trained models consistently fail on your domain.',
-            '3. Budget is >$50k (realistic cost).',
-            '4. You need proprietary model (competitive advantage).',
-            'Example: A genomics company with 500GB of private research data might justify custom pre-training.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: 'Decision Matrix: Which Approach to Use?',
-          content: [
-            'Three main approaches exist for custom models. Choose based on your data, budget, and timeline:',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-en.svg',
-          imageCaption: 'Decision matrix: use RAG if you have no training data ($0), fine-tuning if you have 500+ examples ($100–500, 1–4 hours), or pre-training if you have 100B+ tokens ($50K–500K, weeks–months).',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: 'Domain Adaptation Strategies',
-          content: [
-            '**Without full pre-training, improve model performance on your domain:**',
-          ],
-          items: [
-            '**Continued pre-training:** Take base model, train on your domain data (10B+ tokens). Cheaper than full pre-training.',
-            '**LoRA fine-tuning:** Most practical. Tune on 500+ examples.',
-            '**Prompt engineering:** Craft good prompts. Free, but limited.',
-            '**RAG:** Retrieve documents, provide context. Works without retraining.',
-            '**Ensemble:** Combine multiple models.',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: 'Evaluation Metrics',
-          content: [
-            'Measure model quality:',
-          ],
-          items: [
-            '**Task-specific metrics:** Accuracy, F1 score, BLEU (for text generation).',
-            '**Benchmark tests:** Run on standard benchmarks (MMLU, HumanEval).',
-            '**Human evaluation:** Manual scoring (time-consuming but accurate).',
-            '**Business metrics:** Does model improve actual business outcomes?',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Common Mistakes',
-          items: [
-            '**Pre-training without sufficient data.** <10B tokens is wasted compute. Fine-tune instead.',
-            '**Not evaluating properly.** Only training loss is misleading. Test on unseen data.',
-            '**Expecting custom model to match GPT-4.** Gap between open models and frontier models is large.',
-            '**Ignoring inference costs.** Larger custom models = higher inference costs. Consider trade-off.',
-            '**Skipping the GGUF conversion step.** After fine-tuning with Unsloth or HuggingFace, your model is in PyTorch/safetensors format. Ollama and llama.cpp require GGUF. Use llama.cpp\'s `convert_hf_to_gguf.py` to convert. Without this step, your fine-tuned model cannot run in Ollama, LM Studio, or any GGUF-based inference engine. Always quantize during conversion (Q4_K_M recommended) to reduce file size 3–4×.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Frequently Asked Questions',
-          faqs: [
-            {
-              q: 'Can fine-tuning match pre-trained model quality?',
-              a: 'Fine-tuned models can exceed base model performance on your specific domain, but they won\'t match the breadth of knowledge in a larger pre-trained model. Llama 3.1 8B fine-tuned on legal documents will outperform Llama 3.3 70B on legal tasks, but underperform on general knowledge. Fine-tune when domain-specific accuracy matters more than breadth.',
-            },
-            {
-              q: 'How much data do I need to fine-tune effectively?',
-              a: 'Minimum 500–1,000 examples for a usable model; 5,000+ for production quality. Data quality matters more than quantity — 1,000 high-quality examples beat 50,000 low-quality ones. Use LoRA for small datasets (500–2,000 examples) and full fine-tuning only with 10,000+ examples.',
-            },
-            {
-              q: 'What\'s the difference between LoRA and full fine-tuning?',
-              a: 'LoRA (Low-Rank Adaptation) updates only a small fraction of weights (~1–2% of model size), making it 4× faster and requiring 80–90% less VRAM. Full fine-tuning updates all weights and gives marginally better results (~2–5% accuracy improvement) but requires significant compute. Use LoRA for most projects; full fine-tuning only when you have the budget.',
-            },
-            {
-              q: 'When should I consider pre-training instead of fine-tuning?',
-              a: 'Only if: (1) you have >10 billion tokens of unique data, (2) fine-tuning consistently fails to reach your accuracy target, (3) budget is >$50,000, and (4) you need a proprietary model for competitive advantage. For 99% of organizations, fine-tuning is the right choice.',
-            },
-            {
-              q: 'How do I evaluate if my custom model is production-ready?',
-              a: 'Test on 3 dimensions: (1) Task-specific metrics (accuracy, F1, BLEU), (2) Benchmark comparison (run on MMLU or HumanEval to compare against base model), (3) Business metrics (does it improve actual outcomes?). If your fine-tuned model outperforms the base model by 5–10% on your task, it\'s production-ready.',
-            },
-            {
-              q: 'Can I combine fine-tuning with prompt engineering for better results?',
-              a: 'Yes — this is best practice. Fine-tuning handles structural changes (domain language, format); prompt engineering handles specific use cases. A fine-tuned legal model + good prompt engineering will outperform either alone. Start with prompt optimization (free), then fine-tune if needed.',
-            },
-            {
-              q: 'What framework should I use for fine-tuning?',
-              a: 'Unsloth (up to 2× faster, [per unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexible), and Hugging Face Transformers (official, most documented) are the main options. Unsloth is recommended for speed; Axolotl for multi-GPU setups. All support LoRA and work with Ollama for deployment.',
-            },
-            {
-              q: 'How do I know if pre-training is worth the cost?',
-              a: 'Do this math: (1) Estimate fine-tuning quality gap on your task (e.g., fine-tuning reaches 85%, pre-training might reach 92%). (2) Quantify business value per accuracy point (e.g., +1% accuracy = $10k revenue). (3) If ($50k pre-training cost) < (value of 7% improvement), then pre-train. If not, fine-tune.',
-            },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Regional Considerations for Custom Models',
-          content: [
-            '**Custom models present data privacy and regulatory implications that vary by region. Before deploying a fine-tuned or pre-trained model, understand regional compliance requirements:**',
-          ],
-          items: [
-            '**Europe (GDPR):** Fine-tuning your model on personal data requires data subject consent and documented processing agreements. GDPR Article 5 (data minimization) suggests fine-tuning on anonymized or synthetic data when possible. Pre-trained models on non-EU data may require additional governance before deployment in EU regions.',
-            '**Japan (APPI):** Japan\'s Personal Information Protection Act requires explicit consent for training on personal data. Custom models for healthcare or financial services require data residency (processing must occur within Japan). Consider on-premises fine-tuning and deployment.',
-            '**China (DSL + CAC):** China\'s Data Security Law and Cyberspace Administration rules require local processing for personal and industrial data. Custom models trained on Chinese data must be trained on Chinese infrastructure. Pre-training models for deployment in China require CAC registration.',
-            '**United States:** No federal LLM regulation. State-level rules vary; California\'s laws focus on algorithmic transparency. For financial/healthcare models, regulatory bodies (SEC, FDA, CMS) may impose documentation requirements. Consider audit trails for model changes.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
-          items: [
-            '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) -- Step-by-step guide to efficient fine-tuning.',
-            '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- Recommended base models for fine-tuning.',
-            '[Quantization for Local Models](/local-llms/llm-quantization-explained) -- Reduce model size without losing quality.',
-            '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- GPU, Apple Silicon, and CPU requirements.',
-            'How to Evaluate Local LLMs -- Benchmarking and testing frameworks.',
-            '[Prompt Engineering Guide](/prompt-engineering) -- Alternative approach without retraining models.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- Optimal compute allocation for training and inference.',
-            '[Instruction Tuning Survey](https://arxiv.org/abs/2308.10792) -- Comprehensive review of fine-tuning approaches.',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- Efficient fine-tuning method.',
-            '[Hugging Face Fine-Tuning Guide](https://huggingface.co/docs/transformers/training) -- Official fine-tuning documentation.',
-          ],
-        },
-      },
-    },
-    es: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/create-custom-local-models-overview-hero-es.webp',
-      title: 'Crear LLMs Locales Personalizados 2026: Fine-Tuning vs Pre-Training con Unsloth y Ollama',
-      seoTitle: 'Crear LLMs locales personalizados: fine-tune vs pre-training',
-      intro: 'Crear LLMs locales personalizados significa hacer fine-tuning de un modelo existente o pre-entrenar desde cero. El fine-tuning con LoRA es práctico en hardware de consumo: 500 ejemplos, 8 GB VRAM, 1–2 horas, $100–500. El pre-training cuesta $50K–500K y requiere más de 10B tokens — justificado solo para necesidades propietarias excepcionales. Esta guía cubre ambos enfoques: el camino de fine-tuning en 7 pasos con Unsloth, la matriz de decisión entre fine-tuning vs pre-training vs RAG, y el despliegue en [Ollama](https://ollama.com/).',
-      metaDescription: 'Fine-tune Llama 3.1 8B con LoRA: 500 ejemplos, 8 GB VRAM, 1–2 h, $100–500. Pre-training: 10B+ tokens, semanas, $50K–500K. Con matriz de decisión.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: 'Crear LLMs locales personalizados significa hacer fine-tuning de un modelo existente o pre-entrenar desde cero. El fine-tuning con LoRA es práctico en hardware de consumo: 500 ejemplos, 8 GB VRAM, 1–2 horas, $100–500. El pre-training cuesta $50K–500K y requiere más de 10B tokens — justificado solo para necesidades propietarias excepcionales. Esta guía cubre ambos enfoques: el camino de fine-tuning en 7 pasos con Unsloth, la matriz de decisión entre fine-tuning vs pre-training vs RAG, y el despliegue en Ollama.',
-      audience: 'Ingenieros que despliegan LLMs locales en entornos de producción o empresa',
-      readTime: '12 min de lectura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'model creation',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        inLanguage: 'es',
-        url: 'https://www.promptquorum.com/es/local-llms/create-custom-local-models',
-        headline: 'Crear LLMs Locales Personalizados 2026: Fine-Tuning vs Pre-Training con Unsloth y Ollama',
-        description: 'Fine-tune un modelo 7B con LoRA: 500 ejemplos, 8 GB VRAM, 1–2 horas, $100–500. Pre-training: 10B+ tokens, $50K–500K. Incluye matriz de decisión, configuración de Unsloth y despliegue en Ollama.',
-        author: {
-          '@type': 'Person',
-          name: 'Hans Kuepper',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'Fine-tuning de LLM personalizado' },
-          { '@type': 'Thing', 'name': 'Adaptación de dominio con LoRA' },
-          { '@type': 'Thing', 'name': 'Fine-tuning con Unsloth' },
-          { '@type': 'Thing', 'name': 'Costo pre-training vs fine-tuning' },
-          { '@type': 'Thing', 'name': 'Despliegue GGUF en Ollama' },
+        columns: [
+          'Approach',
+          'What changes',
+          'Needs',
+          'Best for',
         ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro', '.key-takeaways'],
-        },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'es',
-        mainEntity: [
+        rows: [
           {
-            '@type': 'Question',
-            name: '¿Puede el fine-tuning igualar la calidad de un modelo pre-entrenado?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Los modelos con fine-tuning pueden superar el rendimiento del modelo base en tu dominio específico, pero no alcanzarán la amplitud de conocimiento de un modelo pre-entrenado más grande. Llama 3.1 8B con fine-tuning en documentos legales superará a Llama 3.3 70B en tareas legales, pero tendrá peor desempeño en conocimiento general. Haz fine-tuning cuando la precisión específica del dominio importa más que la amplitud.',
-            },
+            Approach: 'Modelfile (SYSTEM, PARAMETER)',
+            "What changes": 'Instructions and settings',
+            Needs: 'A base model',
+            "Best for": 'Tone, format, fixed rules',
           },
           {
-            '@type': 'Question',
-            name: '¿Cuántos datos necesito para hacer fine-tuning de manera efectiva?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Mínimo 500–1,000 ejemplos para un modelo utilizable; 5,000+ para calidad de producción. La calidad de los datos importa más que la cantidad — 1,000 ejemplos de alta calidad superan a 50,000 de baja calidad. Usa LoRA para datasets pequeños (500–2,000 ejemplos) y fine-tuning completo solo con 10,000+ ejemplos.',
-            },
+            Approach: 'RAG',
+            "What changes": 'Documents added to the prompt',
+            Needs: 'Embedding model, search index',
+            "Best for": 'Facts that change often',
           },
           {
-            '@type': 'Question',
-            name: '¿Cuál es la diferencia entre LoRA y el fine-tuning completo?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'LoRA (Low-Rank Adaptation) actualiza solo una pequeña fracción de los pesos (~1–2% del tamaño del modelo), haciéndolo 4× más rápido y requiriendo 80–90% menos VRAM. El fine-tuning completo actualiza todos los pesos y da resultados marginalmente mejores (~2–5% de mejora en precisión) pero requiere cómputo significativo. Usa LoRA para la mayoría de los proyectos; fine-tuning completo solo cuando tengas el presupuesto.',
-            },
+            Approach: 'LoRA / QLoRA fine-tuning',
+            "What changes": 'Small adapter weights',
+            Needs: 'Labeled examples, one GPU',
+            "Best for": 'Style, format, domain wording',
           },
           {
-            '@type': 'Question',
-            name: '¿Cuándo debería considerar el pre-training en lugar del fine-tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Solo si: (1) tienes más de 10 mil millones de tokens de datos únicos, (2) el fine-tuning falla consistentemente en alcanzar tu objetivo de precisión, (3) el presupuesto es mayor a $50,000, y (4) necesitas un modelo propietario para ventaja competitiva. Para el 99% de las organizaciones, el fine-tuning es la elección correcta.',
-            },
+            Approach: 'Full fine-tuning',
+            "What changes": 'All model weights',
+            Needs: 'Much more GPU memory',
+            "Best for": 'When LoRA falls short',
           },
           {
-            '@type': 'Question',
-            name: '¿Cómo evalúo si mi modelo personalizado está listo para producción?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Prueba en 3 dimensiones: (1) Métricas específicas de la tarea (precisión, F1, BLEU), (2) Comparación con benchmarks (ejecuta en MMLU o HumanEval para comparar contra el modelo base), (3) Métricas de negocio (¿mejora los resultados reales?). Si tu modelo con fine-tuning supera al modelo base en un 5–10% en tu tarea, está listo para producción.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Puedo combinar fine-tuning con prompt engineering para mejores resultados?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Sí — esta es la mejor práctica. El fine-tuning maneja cambios estructurales (lenguaje del dominio, formato); el prompt engineering maneja casos de uso específicos. Un modelo legal con fine-tuning + buen prompt engineering superará a cualquiera de los dos por separado. Empieza con optimización de prompts (gratis), luego haz fine-tuning si es necesario.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué framework debería usar para el fine-tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Unsloth (hasta 2× más rápido, [según unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexible) y Hugging Face Transformers (oficial, más documentado) son las principales opciones. Unsloth es recomendado por velocidad; Axolotl para configuraciones multi-GPU. Todos soportan LoRA y funcionan con Ollama para el despliegue.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cómo sé si el pre-training vale el costo?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Haz este cálculo: (1) Estima la brecha de calidad entre fine-tuning y pre-training en tu tarea (ej. fine-tuning llega al 85%, pre-training podría llegar al 92%). (2) Cuantifica el valor de negocio por punto de precisión (ej. +1% de precisión = $10k de ingresos). (3) Si ($50k costo de pre-training) < (valor de la mejora del 7%), entonces haz pre-training. Si no, haz fine-tuning.',
-            },
+            Approach: 'Pre-training',
+            "What changes": 'A new base model',
+            Needs: 'Huge corpus, GPU cluster',
+            "Best for": 'New base models',
           },
         ],
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'es',
-        name: 'Cómo crear y desplegar un LLM local personalizado',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': 'Recolecta 500–5,000 ejemplos específicos del dominio', 'text': 'Cada ejemplo = entrada + salida esperada en formato JSON/JSONL' },
-          { '@type': 'HowToStep', 'position': 2, 'name': 'Elige el modelo base (Llama 3.1 8B o Qwen3 8B)', 'text': 'Usa la variante instruction-tuned para mejores resultados' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Entrena con LoRA usando Unsloth (4× más rápido)', 'text': 'lora_r=16, learning_rate=2e-4, 3 epochs, 8 GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': 'Evalúa en el conjunto de prueba reservado', 'text': 'Mide precisión, F1 o métricas específicas de la tarea en datos no vistos' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'Fusiona el adaptador LoRA en el modelo base', 'text': 'model.merge_and_unload() crea un único archivo de modelo' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'Convierte a GGUF y cuantiza', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'Despliega en Ollama', 'text': 'Crea el Modelfile con FROM ./model.gguf, luego ejecuta ollama create my-model -f Modelfile' },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'Fine-Tuning Path With LoRA',
+        numberedItems: [
+          'Collect examples in the format your model expects (input plus the answer you want), and clean them: data quality largely shapes the result.',
+          'Choose an instruction-tuned base model whose licence allows your use, and note its exact name and chat template.',
+          'Hold out about 20% of the examples as a test set (the split Unsloth suggests for testing).',
+          'Train a LoRA adapter, for example with [Unsloth](https://unsloth.ai/), Axolotl or Hugging Face Transformers and PEFT. Unsloth lists a default learning rate of 2e-4 and recommends 1-3 epochs to limit overfitting.',
+          'Evaluate the adapter on the held-out set and compare it with the unchanged base model on the same prompts.',
+          'Merge the adapter into the base model and save 16-bit safetensors weights (for example with PEFT\'s `merge_and_unload()`), or use your framework\'s merged-save option.',
+          'Convert the merged model to GGUF, quantize it, and import it into Ollama (next sections).',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'es',
-        url: 'https://www.promptquorum.com/es/local-llms/create-custom-local-models',
-        name: 'Enfoques de LLM Personalizado: Matriz de Decisión',
-        numberOfItems: 3,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Fine-Tuning (Recomendado)',
-            description: 'Haz fine-tuning de un modelo existente con 500–5,000 ejemplos específicos del dominio. Costo: $100–500, Tiempo: 1–4 horas, VRAM: 8 GB. El enfoque más práctico para la mayoría de las organizaciones con datos específicos del dominio.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (Gratuito)',
-            description: 'Retrieval-Augmented Generation: no requiere entrenamiento. Costo: $0, Tiempo: inmediato, VRAM: mínimo. Ideal para iteración rápida y organizaciones sin datos de entrenamiento etiquetados.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Pre-Training (Poco común)',
-            description: 'Entrena desde cero con 100B+ tokens de datos en bruto. Costo: $50K–500K, Tiempo: semanas–meses, VRAM: 100+ GB. Solo justificado para modelos propietarios con presupuestos grandes.',
-          },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA vs Full Fine-Tuning',
+        content: [
+          'LoRA freezes the original weights and trains small low-rank matrices instead. The LoRA paper reports that, compared with fine-tuning GPT-3 175B with Adam, it reduces trainable parameters by 10,000 times and GPU memory by 3 times; savings for small models differ.',
+          'QLoRA adds 4-bit quantization of the frozen base weights. Unsloth states that 4-bit quantization saves 75% memory and that its notebooks can fine-tune with just 3 GB VRAM.',
+          'Full fine-tuning updates every weight and needs far more memory. Use it only if LoRA adapters trained on your data do not reach your target on a held-out test.',
         ],
       },
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'Fine-Tuning vs Pre-Training', anchor: '#finetuning-vs-pretraining' },
-        { label: 'Camino de Fine-Tuning', anchor: '#finetuning-path' },
-        { label: 'LoRA vs Fine-Tuning Completo', anchor: '#lora-vs-full-finetuning' },
-        { label: 'Requisitos de VRAM', anchor: '#vram-requirements-finetuning' },
-        { label: 'Despliegue en Ollama', anchor: '#ollama-deployment' },
-        { label: 'Conceptos de Pre-Training', anchor: '#pretraining-basics' },
-        { label: 'Matriz de Decisión', anchor: '#decision-matrix' },
-        { label: 'Estrategias de Adaptación de Dominio', anchor: '#domain-adaptation' },
-        { label: 'Métricas de Evaluación', anchor: '#evaluation' },
-        { label: 'Errores Comunes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Lecturas Relacionadas', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: 'Las diapositivas cubren: análisis fine-tuning vs pre-training, el camino de 7 pasos con Unsloth, despliegue GGUF y métricas de preparación para producción. Descarga como tarjeta de referencia de fine-tuning de LLM personalizado.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Crear un LLM local personalizado significa hacer fine-tuning de un modelo existente con LoRA (500 ejemplos, 8 GB VRAM, 1-2 horas, $100-500) o pre-entrenar desde cero ($50K-500K, más de 10B tokens) -- el fine-tuning es la opción práctica para casi todos, mientras que el pre-training solo se justifica para necesidades propietarias excepcionales.' },
-            { type: 'plain-terms', text: 'La mayoría de las personas que quieren un modelo de IA personalizado deberían hacer fine-tuning, no pre-training. El fine-tuning toma un modelo existente y lo orienta hacia tus datos o estilo específicos usando unos pocos cientos de ejemplos, en una sola GPU de consumo, en una tarde. El pre-training construye un modelo desde cero y cuesta tanto como una casa -- solo tiene sentido si tienes una necesidad realmente única que ningún modelo existente puede cubrir mediante adaptación.' },
-          ],
-          items: [
-            '**Fine-tuning (recomendado):** 8 GB VRAM, 500+ ejemplos de entrenamiento, 1–4 horas. Costo: $100–500.',
-            '**Pre-training:** 8+ GPU, 100B+ tokens, semanas de entrenamiento. Costo: $50K–500K.',
-            'La mayoría de las organizaciones debería hacer fine-tuning, no pre-training. Rendimientos decrecientes para el pre-training personalizado.',
-            'Mejor enfoque: Empieza con fine-tuning en tus datos de dominio, luego evalúa si el pre-training está justificado.',
-            'El pre-training rara vez está justificado a menos que necesites un modelo propietario.',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: 'Fine-Tuning vs Pre-Training',
-          rows: [
-            { 'Aspecto': 'Tiempo de entrenamiento', 'Fine-Tuning': '1–4 horas', 'Pre-Training': 'Semanas–meses' },
-            { 'Aspecto': 'VRAM requerida', 'Fine-Tuning': '8 GB', 'Pre-Training': '100+ GB (multi-GPU)' },
-            { 'Aspecto': 'Datos requeridos', 'Fine-Tuning': '500–5k ejemplos', 'Pre-Training': '100B+ tokens' },
-            { 'Aspecto': 'Costo', 'Fine-Tuning': '$100–500', 'Pre-Training': '$50K–500K' },
-            { 'Aspecto': 'Personalización', 'Fine-Tuning': 'Conocimiento de dominio', 'Pre-Training': 'Modelo propietario' },
-            { 'Aspecto': 'Cuándo usar', 'Fine-Tuning': '99% de los casos', 'Pre-Training': 'Necesidades especializadas raras' },
-          ],
-          columns: ['Aspecto', 'Fine-Tuning', 'Pre-Training'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-es.svg',
-          imageCaption: 'Fine-tuning (1–4 horas, $100–500, 8 GB VRAM) vs pre-training (semanas–meses, $50K–500K, 100+ GB): comparación de tiempo de entrenamiento, costo, requisitos de datos y cuándo usar cada enfoque.',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: 'Camino de Fine-Tuning (Recomendado)',
-          numberedItems: [
-            'Recolecta 500–5,000 ejemplos específicos del dominio (la calidad importa).',
-            'Elige el modelo base (Llama 3.1 8B, Qwen 7B, etc.).',
-            'Usa LoRA para entrenamiento eficiente (4× más rápido, misma calidad).',
-            'Entrena durante 3–5 epochs en GPU.',
-            'Evalúa en el conjunto de prueba (precisión, recall, métricas personalizadas).',
-            'Fusiona el adaptador LoRA en el modelo base.',
-            'Despliega como modelo de producción.',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-es.svg',
-          imageCaption: 'Flujo de trabajo de fine-tuning en 7 pasos: recolectar datos → elegir modelo base → entrenar con LoRA (3–5 epochs, 8 GB VRAM) → evaluar → fusionar → convertir a GGUF → desplegar en Ollama. Tiempo total: 1–4 horas.',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA vs Fine-Tuning Completo: ¿Cuál elegir?',
-          content: [
-            'LoRA (Low-Rank Adaptation) actualiza solo el 1–2% de los pesos del modelo, haciéndolo 4× más rápido y requiriendo 80–90% menos VRAM que el fine-tuning completo. El fine-tuning completo actualiza todos los pesos y ofrece resultados marginalmente mejores (2–5% de mejora en precisión) pero requiere 64+ GB VRAM y cómputo significativo.',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-es.svg',
-          imageCaption: 'LoRA (4× más rápido, 8 GB VRAM, 95–98% de precisión) vs fine-tuning completo (velocidad base, 64+ GB VRAM, +2–5% de ganancia): comparación del compromiso velocidad-precisión y requisitos de VRAM.',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: 'Requisitos de VRAM por Tamaño de Modelo',
-          content: [
-            'No todos los modelos caben en 8 GB VRAM para fine-tuning con LoRA. Esto es lo que puedes ejecutar:',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-es.svg',
-          imageCaption: 'Compatibilidad de VRAM para fine-tuning: modelos 3B–8B ✓ funcionan en 8 GB, 13B ✓ funciona pero ajustado, 32B requiere 64+ GB, 70B no es viable. LoRA añade ~25% de overhead para entrenamiento por lotes.',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: 'Desplegando tu Modelo Personalizado en Ollama',
-          content: [
-            'Después de fusionar el adaptador LoRA, despliega en Ollama en 3 pasos:',
-          ],
-          numberedItems: [
-            '**Paso 1 — Exportar a GGUF:** Usa el script de conversión de llama.cpp para convertir tu modelo fusionado del formato PyTorch/safetensors a GGUF. Esto es esencial para la compatibilidad con Ollama y llama.cpp.\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**Paso 2 — Crear el Ollama Modelfile:** Define el system prompt, parámetros y configuración de inferencia de tu modelo.\n```\nFROM ./my-custom-model.gguf\nSYSTEM "You are a [your domain] expert..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**Paso 3 — Registrar y ejecutar:** Carga tu modelo en Ollama para acceso local o vía API.\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\nTu modelo con fine-tuning ahora es accesible a través de la API compatible con OpenAI de Ollama en localhost:11434 — idéntico a cualquier modelo estándar de Ollama. Úsalo con Continue.dev, Open WebUI o tu propia aplicación mediante el SDK OpenAI de Python/Node.js.',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: 'Pre-Training: Cuándo y Por Qué',
-          content: [
-            '**El pre-training significa aprender de datos en bruto (libros, documentos, código).** Solo está justificado si:',
-            '1. Tienes más de 10 mil millones de tokens de datos únicos y valiosos.',
-            '2. Los modelos pre-entrenados fallan consistentemente en tu dominio.',
-            '3. El presupuesto es mayor a $50K (costo realista).',
-            '4. Necesitas un modelo propietario (ventaja competitiva).',
-            'Ejemplo: Una empresa de genómica con 500 GB de datos de investigación privados podría justificar el pre-training personalizado.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: 'Matriz de Decisión: ¿Qué Enfoque Usar?',
-          content: [
-            'Existen tres enfoques principales para modelos personalizados. Elige según tus datos, presupuesto y plazos:',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-es.svg',
-          imageCaption: 'Matriz de decisión: usa RAG si no tienes datos de entrenamiento ($0), fine-tuning si tienes 500+ ejemplos ($100–500, 1–4 horas), o pre-training si tienes 100B+ tokens ($50K–500K, semanas–meses).',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: 'Estrategias de Adaptación de Dominio',
-          content: [
-            '**Sin hacer pre-training completo, mejora el rendimiento del modelo en tu dominio:**',
-          ],
-          items: [
-            '**Pre-training continuado:** Toma el modelo base, entrena en tus datos de dominio (10B+ tokens). Más barato que el pre-training completo.',
-            '**Fine-tuning con LoRA:** El más práctico. Ajusta con 500+ ejemplos.',
-            '**Prompt engineering:** Diseña buenos prompts. Gratis, pero limitado.',
-            '**RAG:** Recupera documentos, proporciona contexto. Funciona sin reentrenamiento.',
-            '**Ensemble:** Combina múltiples modelos.',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: 'Métricas de Evaluación',
-          content: [
-            'Mide la calidad del modelo:',
-          ],
-          items: [
-            '**Métricas específicas de la tarea:** Precisión, F1 score, BLEU (para generación de texto).',
-            '**Pruebas de benchmark:** Ejecuta en benchmarks estándar (MMLU, HumanEval).',
-            '**Evaluación humana:** Puntuación manual (consume tiempo pero es precisa).',
-            '**Métricas de negocio:** ¿El modelo mejora los resultados reales del negocio?',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Errores Comunes',
-          items: [
-            '**Pre-training sin datos suficientes.** Menos de 10B tokens es cómputo desperdiciado. Haz fine-tuning en su lugar.',
-            '**No evaluar correctamente.** Solo la pérdida de entrenamiento es engañosa. Prueba con datos no vistos.',
-            '**Esperar que el modelo personalizado iguale a GPT-4.** La brecha entre modelos abiertos y modelos de frontera es grande.',
-            '**Ignorar los costos de inferencia.** Modelos personalizados más grandes = costos de inferencia más altos. Considera el compromiso.',
-            '**Omitir el paso de conversión a GGUF.** Después de hacer fine-tuning con Unsloth o HuggingFace, tu modelo está en formato PyTorch/safetensors. Ollama y llama.cpp requieren GGUF. Usa `convert_hf_to_gguf.py` de llama.cpp para convertir. Sin este paso, tu modelo con fine-tuning no puede ejecutarse en Ollama, LM Studio ni ningún motor de inferencia basado en GGUF. Siempre cuantiza durante la conversión (se recomienda Q4_K_M) para reducir el tamaño del archivo 3–4×.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Preguntas Frecuentes',
-          faqs: [
-            {
-              q: '¿Puede el fine-tuning igualar la calidad de un modelo pre-entrenado?',
-              a: 'Los modelos con fine-tuning pueden superar el rendimiento del modelo base en tu dominio específico, pero no alcanzarán la amplitud de conocimiento de un modelo pre-entrenado más grande. Llama 3.1 8B con fine-tuning en documentos legales superará a Llama 3.3 70B en tareas legales, pero tendrá peor desempeño en conocimiento general. Haz fine-tuning cuando la precisión específica del dominio importa más que la amplitud.',
-            },
-            {
-              q: '¿Cuántos datos necesito para hacer fine-tuning de manera efectiva?',
-              a: 'Mínimo 500–1,000 ejemplos para un modelo utilizable; 5,000+ para calidad de producción. La calidad de los datos importa más que la cantidad — 1,000 ejemplos de alta calidad superan a 50,000 de baja calidad. Usa LoRA para datasets pequeños (500–2,000 ejemplos) y fine-tuning completo solo con 10,000+ ejemplos.',
-            },
-            {
-              q: '¿Cuál es la diferencia entre LoRA y el fine-tuning completo?',
-              a: 'LoRA (Low-Rank Adaptation) actualiza solo una pequeña fracción de los pesos (~1–2% del tamaño del modelo), haciéndolo 4× más rápido y requiriendo 80–90% menos VRAM. El fine-tuning completo actualiza todos los pesos y da resultados marginalmente mejores (~2–5% de mejora en precisión) pero requiere cómputo significativo. Usa LoRA para la mayoría de los proyectos; fine-tuning completo solo cuando tengas el presupuesto.',
-            },
-            {
-              q: '¿Cuándo debería considerar el pre-training en lugar del fine-tuning?',
-              a: 'Solo si: (1) tienes más de 10 mil millones de tokens de datos únicos, (2) el fine-tuning falla consistentemente en alcanzar tu objetivo de precisión, (3) el presupuesto es mayor a $50,000, y (4) necesitas un modelo propietario para ventaja competitiva. Para el 99% de las organizaciones, el fine-tuning es la elección correcta.',
-            },
-            {
-              q: '¿Cómo evalúo si mi modelo personalizado está listo para producción?',
-              a: 'Prueba en 3 dimensiones: (1) Métricas específicas de la tarea (precisión, F1, BLEU), (2) Comparación con benchmarks (ejecuta en MMLU o HumanEval para comparar contra el modelo base), (3) Métricas de negocio (¿mejora los resultados reales?). Si tu modelo con fine-tuning supera al modelo base en un 5–10% en tu tarea, está listo para producción.',
-            },
-            {
-              q: '¿Puedo combinar fine-tuning con prompt engineering para mejores resultados?',
-              a: 'Sí — esta es la mejor práctica. El fine-tuning maneja cambios estructurales (lenguaje del dominio, formato); el prompt engineering maneja casos de uso específicos. Un modelo legal con fine-tuning + buen prompt engineering superará a cualquiera de los dos por separado. Empieza con optimización de prompts (gratis), luego haz fine-tuning si es necesario.',
-            },
-            {
-              q: '¿Qué framework debería usar para el fine-tuning?',
-              a: 'Unsloth (hasta 2× más rápido, [según unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexible) y Hugging Face Transformers (oficial, más documentado) son las principales opciones. Unsloth es recomendado por velocidad; Axolotl para configuraciones multi-GPU. Todos soportan LoRA y funcionan con Ollama para el despliegue.',
-            },
-            {
-              q: '¿Cómo sé si el pre-training vale el costo?',
-              a: 'Haz este cálculo: (1) Estima la brecha de calidad entre fine-tuning y pre-training en tu tarea (ej. fine-tuning llega al 85%, pre-training podría llegar al 92%). (2) Cuantifica el valor de negocio por punto de precisión (ej. +1% de precisión = $10k de ingresos). (3) Si ($50k costo de pre-training) < (valor de la mejora del 7%), entonces haz pre-training. Si no, haz fine-tuning.',
-            },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Consideraciones Regionales para Modelos Personalizados',
-          content: [
-            '**Los modelos personalizados presentan implicaciones de privacidad de datos y cumplimiento normativo que varían por región. Antes de desplegar un modelo con fine-tuning o pre-entrenado, comprende los requisitos de cumplimiento de tu región:**',
-          ],
-          items: [
-            '**Europa (RGPD/GDPR):** El fine-tuning con datos personales requiere consentimiento de los titulares y acuerdos documentados de procesamiento. El artículo 5 del RGPD (minimización de datos) sugiere hacer fine-tuning con datos anonimizados o sintéticos siempre que sea posible. Los modelos pre-entrenados en datos fuera de la UE pueden requerir gobernanza adicional antes del despliegue en regiones de la UE.',
-            '**México (LFPDPPP):** La Ley Federal de Protección de Datos Personales en Posesión de los Particulares exige el consentimiento explícito para el entrenamiento con datos personales. Para modelos en sectores de salud y finanzas, se recomiendan infraestructuras locales y documentación del propósito del tratamiento.',
-            '**Argentina (Ley 25.326) y Colombia (Ley 1581):** Ambas legislaciones de protección de datos establecen principios de finalidad, calidad y seguridad. El fine-tuning con datos de ciudadanos requiere bases legales claras y registro ante la autoridad competente. Se recomienda el fine-tuning on-premises para modelos que procesen datos sensibles.',
-            '**Estados Unidos:** Sin regulación federal de LLM (a partir de agosto de 2026). Las reglas a nivel estatal varían; las leyes de California se centran en la transparencia algorítmica. Para modelos financieros o de salud, los organismos reguladores (SEC, FDA, CMS) pueden imponer requisitos de documentación. Considera auditorías de los cambios en el modelo.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lecturas Relacionadas',
-          items: [
-            '[Fine-Tuning de LLMs Locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) -- Guía paso a paso para fine-tuning eficiente.',
-            '[Mejores LLMs Locales 2026](/es/local-llms/best-local-llms-2026) -- Modelos base recomendados para fine-tuning.',
-            '[Cuantización para Modelos Locales](/es/local-llms/llm-quantization-explained) -- Reduce el tamaño del modelo sin perder calidad.',
-            '[Guía de Hardware para LLM Local](/es/local-llms/local-llm-hardware-guide) -- Requisitos de GPU, Apple Silicon y CPU.',
-            'Cómo Evaluar LLMs Locales -- Frameworks de benchmarking y pruebas.',
-            '[Guía de Prompt Engineering](/es/prompt-engineering) -- Enfoque alternativo sin reentrenar modelos.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- Asignación óptima de cómputo para entrenamiento e inferencia.',
-            '[Instruction Tuning Survey](https://arxiv.org/abs/2308.10792) -- Revisión exhaustiva de enfoques de fine-tuning.',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- Método de fine-tuning eficiente.',
-            '[Hugging Face Fine-Tuning Guide](https://huggingface.co/docs/transformers/training) -- Documentación oficial de fine-tuning.',
-          ],
-        },
-      },
-    },
-    ar: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/create-custom-local-models-overview-hero-ar.webp',
-      title: 'إنشاء نماذج ⁨LLM⁩ محلية مخصصة ⁨2026⁩: الضبط الدقيق مقابل التدريب المسبق بـ ⁨Unsloth⁩ و⁨Ollama⁩',
-      seoTitle: 'ضبط ⁨LLM⁩ المحلية بـ ⁨LoRA⁩: ⁨500⁩ مثال و⁨VRAM⁩ بـ ⁨8 GB⁩',
-      intro: 'إنشاء نماذج LLM محلية مخصصة يعني الضبط الدقيق لنموذج موجود أو التدريب المسبق من الصفر. الضبط الدقيق بـ LoRA عملي على العتاد الاستهلاكي: 500 مثال، 8 GB VRAM، 1–2 ساعة، 100–500 دولار. يكلّف التدريب المسبق 50 ألف–500 ألف دولار ويتطلب أكثر من 10 مليارات رمز — مبرَّر فقط للاحتياجات المملوكة الاستثنائية. يغطي هذا الدليل النهجين: مسار الضبط الدقيق بـ 7 خطوات مع Unsloth، ومصفوفة القرار بين الضبط الدقيق والتدريب المسبق وRAG، والنشر على [Ollama](https://ollama.com/).',
-      metaDescription: 'الضبط بـ ⁨LoRA⁩ على ⁨Llama 3.1 8B⁩: ⁨500⁩ مثال، ⁨8 GB VRAM⁩، ⁨1⁩–⁨2⁩ ساعة، ⁨100⁩–⁨500⁩$. التدريب المسبق: ⁨10B⁩+ رمز وأسابيع ويكلّف ⁨50⁩,⁨000⁩–⁨500⁩,⁨000⁩$.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: 'إنشاء نماذج LLM محلية مخصصة يعني الضبط الدقيق لنموذج موجود أو التدريب المسبق من الصفر. الضبط الدقيق بـ LoRA عملي على العتاد الاستهلاكي: 500 مثال، 8 GB VRAM، 1–2 ساعة، 100–500 دولار. يكلّف التدريب المسبق 50 ألف–500 ألف دولار ويتطلب أكثر من 10 مليارات رمز — مبرَّر فقط للاحتياجات المملوكة الاستثنائية. يغطي هذا الدليل النهجين: مسار الضبط الدقيق بـ 7 خطوات مع Unsloth، ومصفوفة القرار بين الضبط الدقيق والتدريب المسبق وRAG، والنشر على Ollama.',
-      audience: 'المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات',
-      readTime: '12 دقيقة للقراءة',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'إنشاء النماذج',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        inLanguage: 'ar',
-        url: 'https://www.promptquorum.com/ar/local-llms/create-custom-local-models',
-        headline: 'إنشاء نماذج LLM محلية مخصصة 2026: الضبط الدقيق مقابل التدريب المسبق بـ Unsloth وOllama',
-        description: 'اضبط نموذج 7B بـ LoRA: 500 مثال، 8 GB VRAM، 1–2 ساعة، 100–500 دولار. التدريب المسبق: 10B+ رمز، 50 ألف–500 ألف دولار. يشمل مصفوفة قرار وإعداد Unsloth والنشر على Ollama.',
-        author: {
-          '@type': 'Person',
-          name: 'Hans Kuepper',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'الضبط الدقيق لـ LLM مخصص' },
-          { '@type': 'Thing', 'name': 'تكييف المجال بـ LoRA' },
-          { '@type': 'Thing', 'name': 'الضبط الدقيق بـ Unsloth' },
-          { '@type': 'Thing', 'name': 'تكلفة التدريب المسبق مقابل الضبط الدقيق' },
-          { '@type': 'Thing', 'name': 'نشر GGUF على Ollama' },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'Convert the Merged Model to GGUF',
+        content: [
+          'Run these commands in a shell. Preconditions: git, Python 3 and pip are installed, and a folder named merged-model next to where you run them holds the merged safetensors weights and tokenizer files.',
+          '`convert_hf_to_gguf.py` accepts the `--outtype` values f32, f16, bf16, q8_0, tq1_0, tq2_0 and auto. It cannot write Q4_K_M, so convert to bf16 first and quantize in the next step.',
         ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro', '.key-takeaways'],
-        },
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        mainEntity: [
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'Quantize the GGUF With llama-quantize',
+        content: [
+          'Run these commands from the llama.cpp folder created in the previous step. Preconditions: CMake and a C++ compiler are installed.',
+          'llama.cpp\'s quantize tool takes a high-precision GGUF such as F32 or BF16 and writes a smaller quantized file. Its README notes that quantization may cause some accuracy loss, so test the quantized file, not only the bf16 one.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Write the Modelfile',
+        content: [
+          'Save this text as a file named Modelfile in the folder that contains the .gguf files (the parent of the llama.cpp folder). It is Modelfile syntax, not a shell script.',
+          '`FROM` accepts a model name, a .gguf path (absolute or relative to the Modelfile) or a safetensors directory. If answers look broken, add a `TEMPLATE` that matches the chat template used during training: Unsloth says poor or endless output on Ollama usually comes from an incorrect chat template.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Create and Run the Model in Ollama',
+        content: [
+          'Run these commands in a shell from the folder that contains the Modelfile. `cd ..` assumes you are still inside the llama.cpp folder from the previous steps.',
+          'Ollama serves its API on 127.0.0.1 port 11434 by default. If you change `OLLAMA_HOST` to 0.0.0.0 to reach it from other machines, anyone who can reach that port can use the API: the Ollama FAQ describes no authentication, so restrict the port with a firewall or VPN.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'Import Safetensors Weights Directly',
+        content: [
+          'You can skip GGUF conversion for supported architectures: put a Modelfile with this single line in the directory that holds the safetensors weights (use `FROM .` there), then run `ollama create my-model` from that directory.',
+          'The Ollama docs say the directory must contain weights for a supported architecture and list no further compatibility details, so check the Ollama import page for your model family.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'Adapter Route: ADAPTER and convert_lora_to_gguf.py',
+        content: [
+          'Ollama\'s Modelfile parser accepts an `ADAPTER` instruction, but the current Modelfile reference table does not list it and the import page does not describe adapter imports, so verify it against your Ollama version before relying on it. We did not test this route.',
+          'llama.cpp ships `convert_lora_to_gguf.py` (converts a LoRA adapter to GGUF, with `--base` pointing to the base model) and `llama-export-lora` (applies adapters to a base model and exports the result). An adapter only works with the exact base model it was trained on.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Modelfile Instructions at a Glance',
+        content: [
+          'Instructions are not case sensitive and can appear in any order, according to the Ollama Modelfile reference. `FROM` is the only required one.',
+        ],
+        columns: [
+          'Instruction',
+          'What it does',
+        ],
+        rows: [
           {
-            '@type': 'Question',
-            name: 'هل يمكن للضبط الدقيق مضاهاة جودة نموذج مدرَّب مسبقاً؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'يمكن للنماذج المضبوطة دقيقاً تجاوز أداء النموذج الأساسي في مجالك المحدد، لكنها لن تبلغ اتساع معرفة نموذج مدرَّب مسبقاً أكبر. Llama 3.1 8B المضبوط دقيقاً على مستندات قانونية سيتفوق على Llama 3.3 70B في المهام القانونية، لكن أداؤه سيكون أسوأ في المعرفة العامة. اضبط دقيقاً عندما تكون الدقة الخاصة بالمجال أهم من الاتساع.',
-            },
+            Instruction: 'FROM',
+            "What it does": 'Base model, .gguf file or safetensors folder',
           },
           {
-            '@type': 'Question',
-            name: 'كم بياناً أحتاج للضبط الدقيق بفعالية؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'الحد الأدنى 500–1,000 مثال لنموذج قابل للاستخدام؛ 5,000+ لجودة الإنتاج. جودة البيانات أهم من الكمية — 1,000 مثال عالي الجودة يتفوق على 50,000 منخفض الجودة. استخدم LoRA لمجموعات البيانات الصغيرة (500–2,000 مثال) والضبط الدقيق الكامل فقط مع 10,000+ مثال.',
-            },
+            Instruction: 'PARAMETER',
+            "What it does": 'Sets a runtime parameter',
           },
           {
-            '@type': 'Question',
-            name: 'ما الفرق بين LoRA والضبط الدقيق الكامل؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'يحدّث LoRA (Low-Rank Adaptation) جزءاً صغيراً فقط من الأوزان (~1–2% من حجم النموذج)، مما يجعله أسرع بـ 4× ويتطلب 80–90% أقل من VRAM. يحدّث الضبط الدقيق الكامل جميع الأوزان ويعطي نتائج أفضل بشكل هامشي (~2–5% تحسّن في الدقة) لكنه يتطلب حوسبة كبيرة. استخدم LoRA لمعظم المشاريع؛ الضبط الدقيق الكامل فقط عندما تملك الميزانية.',
-            },
+            Instruction: 'TEMPLATE',
+            "What it does": 'Full prompt template (Go template syntax)',
           },
           {
-            '@type': 'Question',
-            name: 'متى ينبغي أن أفكر في التدريب المسبق بدلاً من الضبط الدقيق؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'فقط إن: (1) كان لديك أكثر من 10 مليارات رمز من بيانات فريدة، (2) فشل الضبط الدقيق باستمرار في بلوغ هدف دقتك، (3) كانت الميزانية أكبر من 50,000 دولار، و(4) كنت تحتاج نموذجاً مملوكاً لميزة تنافسية. لـ 99% من المؤسسات، الضبط الدقيق هو الخيار الصحيح.',
-            },
+            Instruction: 'SYSTEM',
+            "What it does": 'System message used in the template',
           },
           {
-            '@type': 'Question',
-            name: 'كيف أقيّم إن كان نموذجي المخصص جاهزاً للإنتاج؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'اختبر على 3 أبعاد: (1) مقاييس خاصة بالمهمة (الدقة، F1، BLEU)، (2) مقارنة بالمعايير (شغّل على MMLU أو HumanEval للمقارنة بالنموذج الأساسي)، (3) مقاييس العمل (هل يحسّن النتائج الحقيقية؟). إن تفوّق نموذجك المضبوط دقيقاً على النموذج الأساسي بنسبة 5–10% في مهمتك، فهو جاهز للإنتاج.',
-            },
+            Instruction: 'ADAPTER',
+            "What it does": 'LoRA adapter path (parser only, see above)',
           },
           {
-            '@type': 'Question',
-            name: 'هل يمكنني دمج الضبط الدقيق مع هندسة المطالبات لنتائج أفضل؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'نعم — هذه أفضل ممارسة. يتعامل الضبط الدقيق مع التغييرات البنيوية (لغة المجال، التنسيق)؛ تتعامل هندسة المطالبات مع حالات استخدام محددة. نموذج قانوني مضبوط دقيقاً + هندسة مطالبات جيدة سيتفوق على كلٍ منهما منفرداً. ابدأ بتحسين المطالبات (مجاني)، ثم اضبط دقيقاً إن لزم.',
-            },
+            Instruction: 'LICENSE',
+            "What it does": 'Licence text for the shared model',
           },
           {
-            '@type': 'Question',
-            name: 'أي إطار ينبغي أن أستخدم للضبط الدقيق؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Unsloth (حتى 2× أسرع)، Axolotl (مرن)، وHugging Face Transformers (رسمي، الأكثر توثيقاً) هي الخيارات الرئيسية. يُوصى بـ Unsloth للسرعة؛ Axolotl لتكوينات متعددة GPU. كلها تدعم LoRA وتعمل مع Ollama للنشر.',
-            },
+            Instruction: 'MESSAGE',
+            "What it does": 'Preset conversation history',
           },
           {
-            '@type': 'Question',
-            name: 'كيف أعرف إن كان التدريب المسبق يستحق التكلفة؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'أجرِ هذا الحساب: (1) قدّر فجوة الجودة بين الضبط الدقيق والتدريب المسبق في مهمتك (مثلاً يبلغ الضبط الدقيق 85%، قد يبلغ التدريب المسبق 92%). (2) كمّ قيمة العمل لكل نقطة دقة (مثلاً +1% دقة = 10 آلاف دولار إيراد). (3) إن كانت (50 ألف دولار تكلفة التدريب المسبق) < (قيمة تحسّن 7%)، فأجرِ التدريب المسبق. وإلا، اضبط دقيقاً.',
-            },
+            Instruction: 'REQUIRES',
+            "What it does": 'Minimum Ollama version',
+          },
+          {
+            Instruction: 'CAPABILITY',
+            "What it does": 'Declares an extra model capability',
           },
         ],
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'ar',
-        name: 'كيف تنشئ وتنشر نموذج LLM محلياً مخصصاً',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': 'اجمع 500–5,000 مثال خاص بالمجال', 'text': 'كل مثال = مدخل + المخرج المتوقَّع بصيغة JSON/JSONL' },
-          { '@type': 'HowToStep', 'position': 2, 'name': 'اختر النموذج الأساسي (Llama 3.1 8B أو Qwen3 8B)', 'text': 'استخدم إصدار instruction-tuned لنتائج أفضل' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'درّب بـ LoRA باستخدام Unsloth (أسرع بـ 4×)', 'text': 'lora_r=16, learning_rate=2e-4, 3 epochs, 8 GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': 'قيّم على مجموعة الاختبار المحجوزة', 'text': 'قِس الدقة أو F1 أو مقاييس خاصة بالمهمة على بيانات غير مرئية' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'ادمج محوّل LoRA في النموذج الأساسي', 'text': 'model.merge_and_unload() ينشئ ملف نموذج واحداً' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'حوّل إلى GGUF وكمّم', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'انشر على Ollama', 'text': 'أنشئ Modelfile بـ FROM ./model.gguf، ثم شغّل ollama create my-model -f Modelfile' },
+      params: {
+        id: 'parameter-defaults',
+        title: 'Parameter Defaults and the Context Length Conflict',
+        content: [
+          'The values below are the defaults listed in the Ollama Modelfile reference. Set any value you depend on explicitly.',
+          'Context length is documented twice with different values. The Ollama context-length page gives defaults by VRAM: 4k below 24 GiB, 32k from 24 to 48 GiB and 256k from 48 GiB. The Modelfile reference lists `num_ctx` as 2048. Do not assume either: set `PARAMETER num_ctx` and check `ollama ps` after loading.',
         ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'ar',
-        url: 'https://www.promptquorum.com/ar/local-llms/create-custom-local-models',
-        name: 'نُهُج LLM المخصص: مصفوفة القرار',
-        numberOfItems: 3,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'الضبط الدقيق (موصى به)',
-            description: 'اضبط نموذجاً موجوداً دقيقاً بـ 500–5,000 مثال خاص بالمجال. التكلفة: 100–500 دولار، الوقت: 1–4 ساعات، VRAM: 8 GB. النهج الأكثر عملية لمعظم المنظمات التي تمتلك بيانات خاصة بمجال معين.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (مجاني)',
-            description: 'التوليد المعزَّز بالاسترجاع: لا يتطلب تدريباً. التكلفة: 0 دولار، الوقت: فوري، VRAM: ضئيل. مثالي للتكرار السريع والمؤسسات دون بيانات تدريب مُعنونة.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'التدريب المسبق (نادر)',
-            description: 'درّب من الصفر بـ 100B+ رمز من البيانات الخام. التكلفة: 50 ألف–500 ألف دولار، الوقت: أسابيع–أشهر، VRAM: 100+ GB. مبرَّر فقط للنماذج المملوكة بميزانيات كبيرة.',
-          },
+        columns: [
+          'Parameter',
+          'Documented default',
         ],
-      },
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'الضبط الدقيق مقابل التدريب المسبق', anchor: '#finetuning-vs-pretraining' },
-        { label: 'مسار الضبط الدقيق', anchor: '#finetuning-path' },
-        { label: 'LoRA مقابل الضبط الدقيق الكامل', anchor: '#lora-vs-full-finetuning' },
-        { label: 'متطلبات VRAM', anchor: '#vram-requirements-finetuning' },
-        { label: 'النشر على Ollama', anchor: '#ollama-deployment' },
-        { label: 'مفاهيم التدريب المسبق', anchor: '#pretraining-basics' },
-        { label: 'مصفوفة القرار', anchor: '#decision-matrix' },
-        { label: 'استراتيجيات تكييف المجال', anchor: '#domain-adaptation' },
-        { label: 'مقاييس التقييم', anchor: '#evaluation' },
-        { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: 'تغطي الشرائح: تحليل الضبط الدقيق مقابل التدريب المسبق، مسار 7 خطوات مع Unsloth، نشر GGUF ومقاييس الجاهزية للإنتاج. نزّلها كبطاقة مرجعية للضبط الدقيق لـ LLM مخصص.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'إنشاء نموذج LLM محلي مخصص يعني إما الضبط الدقيق لنموذج موجود باستخدام LoRA (500 مثال، 8 GB VRAM، 1-2 ساعة، 100-500 دولار) أو التدريب المسبق من الصفر (50 ألف-500 ألف دولار، أكثر من 10 مليارات رمز) -- الضبط الدقيق هو الخيار العملي لمعظم الناس، بينما يُبرَّر التدريب المسبق فقط للاحتياجات المملوكة الاستثنائية.' },
-            { type: 'plain-terms', text: 'معظم من يريدون نموذج ذكاء اصطناعي مخصص يجب أن يختاروا الضبط الدقيق، لا التدريب المسبق. يأخذ الضبط الدقيق نموذجاً موجوداً ويوجّهه نحو بياناتك أو أسلوبك المحدد باستخدام بضع مئات من الأمثلة، على بطاقة GPU استهلاكية واحدة، في فترة بعد ظهر واحدة. أما التدريب المسبق فيبني نموذجاً من الصفر ويكلّف بقدر ثمن منزل -- ولا معنى له إلا إذا كانت لديك حاجة فريدة حقاً لا يمكن لأي نموذج موجود تلبيتها عبر التكييف.' },
-          ],
-          items: [
-            '**الضبط الدقيق (موصى به):** 8 GB VRAM، 500+ مثال تدريب، 1–4 ساعات. التكلفة: 100–500 دولار.',
-            '**التدريب المسبق:** 8+ GPU، 100B+ رمز، أسابيع من التدريب. التكلفة: 50 ألف–500 ألف دولار.',
-            'ينبغي لمعظم المؤسسات الضبط الدقيق، لا التدريب المسبق. عوائد متناقصة للتدريب المسبق المخصص.',
-            'أفضل نهج: ابدأ بالضبط الدقيق على بيانات مجالك، ثم قيّم إن كان التدريب المسبق مبرَّراً.',
-            'نادراً ما يكون التدريب المسبق مبرَّراً ما لم تحتج نموذجاً مملوكاً.',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: 'الضبط الدقيق مقابل التدريب المسبق',
-          rows: [
-            { 'الجانب': 'وقت التدريب', 'الضبط الدقيق': '1–4 ساعات', 'التدريب المسبق': 'أسابيع–أشهر' },
-            { 'الجانب': 'VRAM المطلوبة', 'الضبط الدقيق': '8 GB', 'التدريب المسبق': '100+ GB (متعدد GPU)' },
-            { 'الجانب': 'البيانات المطلوبة', 'الضبط الدقيق': '500–5k مثال', 'التدريب المسبق': '100B+ رمز' },
-            { 'الجانب': 'التكلفة', 'الضبط الدقيق': '100–500 دولار', 'التدريب المسبق': '50 ألف–500 ألف دولار' },
-            { 'الجانب': 'التخصيص', 'الضبط الدقيق': 'معرفة المجال', 'التدريب المسبق': 'نموذج مملوك' },
-            { 'الجانب': 'متى تستخدم', 'الضبط الدقيق': '99% من الحالات', 'التدريب المسبق': 'احتياجات متخصصة نادرة' },
-          ],
-          columns: ['الجانب', 'الضبط الدقيق', 'التدريب المسبق'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-es.svg',
-          imageCaption: 'الضبط الدقيق (1–4 ساعات، 100–500 دولار، 8 GB VRAM) مقابل التدريب المسبق (أسابيع–أشهر، 50 ألف–500 ألف دولار، 100+ GB): مقارنة وقت التدريب والتكلفة ومتطلبات البيانات ومتى تستخدم كل نهج.',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: 'مسار الضبط الدقيق (موصى به)',
-          numberedItems: [
-            'اجمع 500–5,000 مثال خاص بالمجال (الجودة مهمة).',
-            'اختر النموذج الأساسي (Llama 3.1 8B، Qwen 7B، إلخ).',
-            'استخدم LoRA للتدريب الفعّال (أسرع بـ 4×، الجودة نفسها).',
-            'درّب لمدة 3–5 epochs على GPU.',
-            'قيّم على مجموعة الاختبار (الدقة، الاستدعاء، مقاييس مخصصة).',
-            'ادمج محوّل LoRA في النموذج الأساسي.',
-            'انشر كنموذج إنتاج.',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-es.svg',
-          imageCaption: 'سير عمل الضبط الدقيق بـ 7 خطوات: جمع البيانات ← اختيار النموذج الأساسي ← التدريب بـ LoRA (3–5 epochs، 8 GB VRAM) ← التقييم ← الدمج ← التحويل إلى GGUF ← النشر على Ollama. الوقت الإجمالي: 1–4 ساعات.',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA مقابل الضبط الدقيق الكامل: أيهما تختار؟',
-          content: [
-            'يحدّث LoRA (Low-Rank Adaptation) 1–2% فقط من أوزان النموذج، مما يجعله أسرع بـ 4× ويتطلب 80–90% أقل من VRAM من الضبط الدقيق الكامل. يحدّث الضبط الدقيق الكامل جميع الأوزان ويقدّم نتائج أفضل بشكل هامشي (2–5% تحسّن في الدقة) لكنه يتطلب 64+ GB VRAM وحوسبة كبيرة.',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-es.svg',
-          imageCaption: 'LoRA (أسرع بـ 4×، 8 GB VRAM، دقة 95–98%) مقابل الضبط الدقيق الكامل (سرعة أساسية، 64+ GB VRAM، +2–5% مكسب): مقارنة المفاضلة بين السرعة والدقة ومتطلبات VRAM.',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: 'متطلبات VRAM حسب حجم النموذج',
-          content: [
-            'لا تتناسب جميع النماذج مع 8 GB VRAM للضبط الدقيق بـ LoRA. إليك ما يمكنك تشغيله:',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-es.svg',
-          imageCaption: 'توافق VRAM للضبط الدقيق: نماذج 3B–8B ✓ تعمل على 8 GB، 13B ✓ تعمل لكن بإحكام، 32B تتطلب 64+ GB، 70B غير عملية. يضيف LoRA ~25% حملاً إضافياً للتدريب الدفعي.',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: 'نشر نموذجك المخصص على Ollama',
-          content: [
-            'بعد دمج محوّل LoRA، انشر على Ollama في 3 خطوات:',
-          ],
-          numberedItems: [
-            '**الخطوة 1 — التصدير إلى GGUF:** استخدم سكربت التحويل في llama.cpp لتحويل نموذجك المدموج من صيغة PyTorch/safetensors إلى GGUF. هذا ضروري للتوافق مع Ollama وllama.cpp.\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**الخطوة 2 — إنشاء Ollama Modelfile:** عرّف مطالبة النظام والمعاملات وإعدادات الاستدلال لنموذجك.\n```\nFROM ./my-custom-model.gguf\nSYSTEM "You are a [your domain] expert..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**الخطوة 3 — التسجيل والتشغيل:** حمّل نموذجك في Ollama للوصول المحلي أو عبر API.\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\nأصبح نموذجك المضبوط دقيقاً الآن متاحاً عبر API المتوافق مع OpenAI في Ollama على localhost:11434 — مطابق لأي نموذج Ollama قياسي. استخدمه مع Continue.dev أو Open WebUI أو تطبيقك الخاص عبر SDK من OpenAI لـ Python/Node.js.',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: 'التدريب المسبق: متى ولماذا',
-          content: [
-            '**يعني التدريب المسبق التعلّم من بيانات خام (كتب، مستندات، كود).** مبرَّر فقط إن:',
-            '1. كان لديك أكثر من 10 مليارات رمز من بيانات فريدة وقيّمة.',
-            '2. فشلت النماذج المدرَّبة مسبقاً باستمرار في مجالك.',
-            '3. كانت الميزانية أكبر من 50 ألف دولار (تكلفة واقعية).',
-            '4. كنت تحتاج نموذجاً مملوكاً (ميزة تنافسية).',
-            'مثال: شركة جينوميات بـ 500 GB من بيانات بحث خاصة قد تبرّر التدريب المسبق المخصص.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: 'مصفوفة القرار: أي نهج تستخدم؟',
-          content: [
-            'توجد ثلاثة نُهُج رئيسية للنماذج المخصصة. اختر حسب بياناتك وميزانيتك ومواعيدك:',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-es.svg',
-          imageCaption: 'مصفوفة القرار: استخدم RAG إن لم تملك بيانات تدريب (0 دولار)، الضبط الدقيق إن ملكت 500+ مثال (100–500 دولار، 1–4 ساعات)، أو التدريب المسبق إن ملكت 100B+ رمز (50 ألف–500 ألف دولار، أسابيع–أشهر).',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: 'استراتيجيات تكييف المجال',
-          content: [
-            '**دون إجراء تدريب مسبق كامل، حسّن أداء النموذج في مجالك:**',
-          ],
-          items: [
-            '**التدريب المسبق المستمر:** خذ النموذج الأساسي، درّب على بيانات مجالك (10B+ رمز). أرخص من التدريب المسبق الكامل.',
-            '**الضبط الدقيق بـ LoRA:** الأكثر عملية. اضبط بـ 500+ مثال.',
-            '**هندسة المطالبات:** صمّم مطالبات جيدة. مجانية، لكن محدودة.',
-            '**RAG:** استرجع المستندات، وفّر السياق. تعمل دون إعادة تدريب.',
-            '**التجميع:** ادمج نماذج متعددة.',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: 'مقاييس التقييم',
-          content: [
-            'قِس جودة النموذج:',
-          ],
-          items: [
-            '**مقاييس خاصة بالمهمة:** الدقة، درجة F1، BLEU (لتوليد النص).',
-            '**اختبارات المعايير:** شغّل على معايير قياسية (MMLU، HumanEval).',
-            '**التقييم البشري:** تسجيل يدوي (يستهلك وقتاً لكنه دقيق).',
-            '**مقاييس العمل:** هل يحسّن النموذج نتائج العمل الحقيقية؟',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'الأخطاء الشائعة',
-          items: [
-            '**التدريب المسبق دون بيانات كافية.** أقل من 10B رمز حوسبة مهدورة. اضبط دقيقاً بدلاً من ذلك.',
-            '**عدم التقييم بشكل صحيح.** خسارة التدريب وحدها مضلّلة. اختبر ببيانات غير مرئية.',
-            '**توقّع أن يضاهي النموذج المخصص GPT-4.** الفجوة بين النماذج المفتوحة ونماذج الحدود كبيرة.',
-            '**تجاهل تكاليف الاستدلال.** نماذج مخصصة أكبر = تكاليف استدلال أعلى. وازن المفاضلة.',
-            '**تخطّي خطوة التحويل إلى GGUF.** بعد الضبط الدقيق بـ Unsloth أو HuggingFace، يكون نموذجك بصيغة PyTorch/safetensors. يتطلب Ollama وllama.cpp صيغة GGUF. استخدم `convert_hf_to_gguf.py` من llama.cpp للتحويل. دون هذه الخطوة، لا يمكن تشغيل نموذجك المضبوط دقيقاً على Ollama أو LM Studio أو أي محرك استدلال قائم على GGUF. كمّم دائماً أثناء التحويل (يُوصى بـ Q4_K_M) لتقليل حجم الملف بـ 3–4×.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'الأسئلة الشائعة',
-          faqs: [
-            {
-              q: 'هل يمكن للضبط الدقيق مضاهاة جودة نموذج مدرَّب مسبقاً؟',
-              a: 'يمكن للنماذج المضبوطة دقيقاً تجاوز أداء النموذج الأساسي في مجالك المحدد، لكنها لن تبلغ اتساع معرفة نموذج مدرَّب مسبقاً أكبر. Llama 3.1 8B المضبوط دقيقاً على مستندات قانونية سيتفوق على Llama 3.3 70B في المهام القانونية، لكن أداؤه سيكون أسوأ في المعرفة العامة. اضبط دقيقاً عندما تكون الدقة الخاصة بالمجال أهم من الاتساع.',
-            },
-            {
-              q: 'كم بياناً أحتاج للضبط الدقيق بفعالية؟',
-              a: 'الحد الأدنى 500–1,000 مثال لنموذج قابل للاستخدام؛ 5,000+ لجودة الإنتاج. جودة البيانات أهم من الكمية — 1,000 مثال عالي الجودة يتفوق على 50,000 منخفض الجودة. استخدم LoRA لمجموعات البيانات الصغيرة (500–2,000 مثال) والضبط الدقيق الكامل فقط مع 10,000+ مثال.',
-            },
-            {
-              q: 'ما الفرق بين LoRA والضبط الدقيق الكامل؟',
-              a: 'يحدّث LoRA (Low-Rank Adaptation) جزءاً صغيراً فقط من الأوزان (~1–2% من حجم النموذج)، مما يجعله أسرع بـ 4× ويتطلب 80–90% أقل من VRAM. يحدّث الضبط الدقيق الكامل جميع الأوزان ويعطي نتائج أفضل بشكل هامشي (~2–5% تحسّن في الدقة) لكنه يتطلب حوسبة كبيرة. استخدم LoRA لمعظم المشاريع؛ الضبط الدقيق الكامل فقط عندما تملك الميزانية.',
-            },
-            {
-              q: 'متى ينبغي أن أفكر في التدريب المسبق بدلاً من الضبط الدقيق؟',
-              a: 'فقط إن: (1) كان لديك أكثر من 10 مليارات رمز من بيانات فريدة، (2) فشل الضبط الدقيق باستمرار في بلوغ هدف دقتك، (3) كانت الميزانية أكبر من 50,000 دولار، و(4) كنت تحتاج نموذجاً مملوكاً لميزة تنافسية. لـ 99% من المؤسسات، الضبط الدقيق هو الخيار الصحيح.',
-            },
-            {
-              q: 'كيف أقيّم إن كان نموذجي المخصص جاهزاً للإنتاج؟',
-              a: 'اختبر على 3 أبعاد: (1) مقاييس خاصة بالمهمة (الدقة، F1، BLEU)، (2) مقارنة بالمعايير (شغّل على MMLU أو HumanEval للمقارنة بالنموذج الأساسي)، (3) مقاييس العمل (هل يحسّن النتائج الحقيقية؟). إن تفوّق نموذجك المضبوط دقيقاً على النموذج الأساسي بنسبة 5–10% في مهمتك، فهو جاهز للإنتاج.',
-            },
-            {
-              q: 'هل يمكنني دمج الضبط الدقيق مع هندسة المطالبات لنتائج أفضل؟',
-              a: 'نعم — هذه أفضل ممارسة. يتعامل الضبط الدقيق مع التغييرات البنيوية (لغة المجال، التنسيق)؛ تتعامل هندسة المطالبات مع حالات استخدام محددة. نموذج قانوني مضبوط دقيقاً + هندسة مطالبات جيدة سيتفوق على كلٍ منهما منفرداً. ابدأ بتحسين المطالبات (مجاني)، ثم اضبط دقيقاً إن لزم.',
-            },
-            {
-              q: 'أي إطار ينبغي أن أستخدم للضبط الدقيق؟',
-              a: 'Unsloth (حتى 2× أسرع)، Axolotl (مرن)، وHugging Face Transformers (رسمي، الأكثر توثيقاً) هي الخيارات الرئيسية. يُوصى بـ Unsloth للسرعة؛ Axolotl لتكوينات متعددة GPU. كلها تدعم LoRA وتعمل مع Ollama للنشر.',
-            },
-            {
-              q: 'كيف أعرف إن كان التدريب المسبق يستحق التكلفة؟',
-              a: 'أجرِ هذا الحساب: (1) قدّر فجوة الجودة بين الضبط الدقيق والتدريب المسبق في مهمتك (مثلاً يبلغ الضبط الدقيق 85%، قد يبلغ التدريب المسبق 92%). (2) كمّ قيمة العمل لكل نقطة دقة (مثلاً +1% دقة = 10 آلاف دولار إيراد). (3) إن كانت (50 ألف دولار تكلفة التدريب المسبق) < (قيمة تحسّن 7%)، فأجرِ التدريب المسبق. وإلا، اضبط دقيقاً.',
-            },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'اعتبارات إقليمية للنماذج المخصصة',
-          content: [
-            '**تطرح النماذج المخصصة آثاراً على خصوصية البيانات والامتثال التنظيمي تختلف حسب المنطقة. قبل نشر نموذج مضبوط دقيقاً أو مدرَّب مسبقاً، افهم متطلبات الامتثال في منطقتك:**',
-          ],
-          items: [
-            '**أوروبا (GDPR):** يتطلب الضبط الدقيق ببيانات شخصية موافقة أصحاب البيانات واتفاقيات معالجة موثقة. تقترح المادة 5 من GDPR (تقليل البيانات) الضبط الدقيق ببيانات مجهولة الهوية أو اصطناعية كلما أمكن. قد تتطلب النماذج المدرَّبة مسبقاً على بيانات خارج الاتحاد الأوروبي حوكمة إضافية قبل النشر في مناطق الاتحاد.',
-            '**المكسيك (LFPDPPP):** يقتضي القانون الفيدرالي لحماية البيانات الشخصية بحوزة الأطراف الخاصة موافقة صريحة للتدريب ببيانات شخصية. للنماذج في قطاعي الصحة والمال، يُوصى ببنى تحتية محلية وتوثيق غرض المعالجة.',
-            '**الأرجنتين (القانون 25.326) وكولومبيا (القانون 1581):** يرسي كلا تشريعي حماية البيانات مبادئ الغرض والجودة والأمن. يتطلب الضبط الدقيق ببيانات المواطنين أسساً قانونية واضحة وتسجيلاً لدى السلطة المختصة. يُوصى بالضبط الدقيق داخل المنشأة للنماذج التي تعالج بيانات حساسة.',
-            '**الولايات المتحدة:** لا تنظيم فيدرالي لـ LLM (اعتباراً من أغسطس 2026). تختلف القواعد على مستوى الولايات؛ تركّز قوانين كاليفورنيا على شفافية الخوارزميات. للنماذج المالية أو الصحية، قد تفرض الجهات التنظيمية (SEC، FDA، CMS) متطلبات توثيق. فكّر في تدقيق التغييرات على النموذج.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[الضبط الدقيق لنماذج LLM المحلية بـ LoRA](/ar/local-llms/fine-tuning-local-llms-lora) -- دليل خطوة بخطوة للضبط الدقيق الفعّال.',
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- نماذج أساسية موصى بها للضبط الدقيق.',
-            '[التكميم للنماذج المحلية](/ar/local-llms/llm-quantization-explained) -- قلّل حجم النموذج دون فقدان الجودة.',
-            '[دليل عتاد LLM المحلي](/ar/local-llms/local-llm-hardware-guide) -- متطلبات GPU وApple Silicon وCPU.',
-            'كيف تقيّم نماذج LLM المحلية -- أطر المعايرة والاختبار.',
-            '[دليل هندسة المطالبات](/ar/prompt-engineering) -- نهج بديل دون إعادة تدريب النماذج.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- التخصيص الأمثل للحوسبة للتدريب والاستدلال.',
-            '[Instruction Tuning Survey](https://arxiv.org/abs/2308.10792) -- مراجعة شاملة لنُهُج الضبط الدقيق.',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- طريقة ضبط دقيق فعّالة.',
-            '[Hugging Face Fine-Tuning Guide](https://huggingface.co/docs/transformers/training) -- الوثائق الرسمية للضبط الدقيق.',
-          ],
-        },
-      },
-    },
-    pt: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/create-custom-local-models-overview-hero-pt.webp',
-      title: 'Criar LLMs Locais Personalizados 2026: Fine-Tuning vs Pré-Treinamento com Unsloth e Ollama',
-      seoTitle: 'Criar LLMs locais personalizados: fine-tune vs pré-treinamento',
-      intro: 'Criar LLMs locais personalizados significa fazer fine-tuning de um modelo existente ou pré-treinar do zero. O fine-tuning com LoRA é prático em hardware de consumo: 500 exemplos, 8 GB VRAM, 1–2 horas, $100–500. O pré-treinamento custa $50K–500K e requer mais de 10B de tokens — justificado apenas para necessidades proprietárias excepcionais. Este guia cobre ambas as abordagens: o caminho de fine-tuning em 7 passos com Unsloth, a matriz de decisão entre fine-tuning vs pré-treinamento vs RAG, e o deploy no Ollama.',
-      metaDescription: 'Fine-tune Llama 3.1 8B com LoRA: 500 exemplos, 8 GB VRAM, 1–2 h, $100–500. Pré-treinamento: 10B+ tokens, semanas, $50K–500K. Com matriz de decisão.',
-      publishDate: '2026-04-04',
-      leadAnswerBlock: 'Criar LLMs locais personalizados significa fazer fine-tuning de um modelo existente ou pré-treinar do zero. O fine-tuning com LoRA é prático em hardware de consumo: 500 exemplos, 8 GB VRAM, 1–2 horas, $100–500. O pré-treinamento custa $50K–500K e requer mais de 10B de tokens — justificado apenas para necessidades proprietárias excepcionais.',
-      audience: 'Engenheiros implantando LLMs locais em ambientes de produção ou empresa',
-      readTime: '12 min de leitura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'model creation',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Criar um LLM local personalizado significa fazer fine-tuning de um modelo existente com LoRA (500 exemplos, 8 GB VRAM, 1-2 horas, $100-500) ou pré-treinar do zero ($50K-500K, mais de 10B tokens) -- o fine-tuning é a escolha prática para quase todos, enquanto o pré-treinamento só se justifica para necessidades proprietárias excepcionais.' },
-            { type: 'plain-terms', text: 'A maioria das pessoas que quer um modelo de IA personalizado deveria fazer fine-tuning, não pré-treinamento. O fine-tuning pega um modelo existente e o direciona para seus dados ou estilo específicos usando algumas centenas de exemplos, em uma única GPU de consumo, em uma tarde. O pré-treinamento constrói um modelo do zero e custa tanto quanto uma casa -- só faz sentido se você tem uma necessidade verdadeiramente única que nenhum modelo existente pode atender por adaptação.' },
-          ],
-          items: [
-            '**Fine-tuning com LoRA:** 500 exemplos, 8 GB VRAM, 1–2 horas, $100–500. A abordagem mais prática para a maioria das organizações com dados específicos do domínio.',
-            '**Pré-treinamento:** 10B+ tokens, semanas de computação, $50K–500K. Apenas para necessidades proprietárias excepcionais.',
-            '**Unsloth** é 4× mais rápido que o treinamento HuggingFace padrão para fine-tuning LoRA.',
-            '**RAG** é a alternativa ao fine-tuning quando os documentos mudam frequentemente.',
-            'Deploy do modelo com fine-tuning no Ollama: exporte para GGUF e use `ollama create`.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: 'Matriz de decisão: fine-tuning vs pré-treinamento vs RAG',
-          rows: [
-            { 'Critério': 'Dados disponíveis', 'Fine-tuning LoRA': '500–50K exemplos', 'Pré-treinamento': '10B+ tokens', 'RAG': 'Qualquer tamanho' },
-            { 'Critério': 'Custo', 'Fine-tuning LoRA': '$100–500', 'Pré-treinamento': '$50K–500K', 'RAG': '$0 (local)' },
-            { 'Critério': 'Tempo', 'Fine-tuning LoRA': '1–24 horas', 'Pré-treinamento': 'Semanas', 'RAG': 'Horas' },
-            { 'Critério': 'Hardware necessário', 'Fine-tuning LoRA': '8 GB VRAM', 'Pré-treinamento': 'Cluster de GPU', 'RAG': 'Qualquer' },
-            { 'Critério': 'Documentos mudam', 'Fine-tuning LoRA': 'Não ideal', 'Pré-treinamento': 'Não ideal', 'RAG': 'Ideal' },
-            { 'Critério': 'Mudança de estilo/tom', 'Fine-tuning LoRA': 'Ideal', 'Pré-treinamento': 'Ideal', 'RAG': 'Não resolve' },
-          ],
-          columns: ['Critério', 'Fine-tuning LoRA', 'Pré-treinamento', 'RAG'],
-        },
-        unslothSetup: {
-          id: 'unsloth-setup',
-          title: 'Configuração do Unsloth para fine-tuning LoRA (7 passos)',
-          numberedItems: [
-            '**Instale o Unsloth:** `pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"`',
-            '**Carregue o modelo base quantizado em 4 bits** com `FastLanguageModel.from_pretrained()`.',
-            '**Adicione adaptadores LoRA** com `FastLanguageModel.get_peft_model()` (rank=16, lora_alpha=16).',
-            '**Prepare o dataset** no formato de instrução: `{"instruction": "...", "output": "..."}`.',
-            '**Treine** com `SFTTrainer` do pacote trl. Tempo: 1–2 horas para 500 exemplos em 8 GB VRAM.',
-            '**Avalie** o modelo treinado com exemplos do seu domínio.',
-            '**Exporte para GGUF** e importe no Ollama: `ollama create meu-modelo -f Modelfile`.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Perguntas frequentes sobre criação de LLMs personalizados',
-          faqs: [
-            { q: 'O fine-tuning consegue igualar a qualidade de um modelo pré-treinado?', a: 'Modelos com fine-tuning podem superar o desempenho do modelo base em seu domínio específico, mas não alcançarão a amplitude de conhecimento de um modelo pré-treinado maior. Faça fine-tuning quando a precisão específica do domínio importa mais que a amplitude.' },
-            { q: 'Quantos dados preciso para fazer fine-tuning de forma eficaz?', a: 'Mínimo 500–1.000 exemplos para um modelo utilizável; 5.000+ para qualidade de produção. A qualidade dos dados importa mais que a quantidade.' },
-            { q: 'Posso fazer fine-tuning em português?', a: 'Sim. Use dados de treinamento em PT-BR. Modelos multilíngues (Aya, Qwen) são melhores pontos de partida para fine-tuning em português do que modelos treinados principalmente em inglês.' },
-            { q: 'Quando devo considerar o pré-treinamento em vez do fine-tuning?', a: 'Apenas se: (1) você tem mais de 10 bilhões de tokens de dados únicos, (2) o fine-tuning falha consistentemente em atingir seu objetivo de precisão, (3) o orçamento é maior que $50.000, e (4) você precisa de um modelo proprietário para vantagem competitiva. Para 99% das organizações, o fine-tuning é a escolha correta.' },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Leituras relacionadas',
-          items: [
-            '[Fine-Tuning LoRA para LLMs Locais](/pt/local-llms/fine-tuning-local-llms-lora) -- Tutorial detalhado do Unsloth.',
-            '[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) -- Quando usar RAG em vez de fine-tuning.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        inLanguage: 'pt-BR',
-        url: 'https://www.promptquorum.com/pt/local-llms/create-custom-local-models',
-        headline: 'Criar LLMs Locais Personalizados 2026: Fine-Tuning vs Pré-Treinamento com Unsloth e Ollama',
-        description: 'Fine-tune um modelo 7B com LoRA: 500 exemplos, 8 GB VRAM, 1–2 horas, $100–500. Pré-treinamento: 10B+ tokens, $50K–500K. Inclui matriz de decisão, configuração do Unsloth e deploy no Ollama.',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        datePublished: '2026-04-04',
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'pt-BR',
-        name: 'Abordagens de LLM Personalizado: Matriz de Decisão',
-        numberOfItems: 3,
-        itemListElement: [
+        rows: [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Fine-Tuning (Recomendado)',
-            description: 'Faça fine-tuning de um modelo existente com 500–5.000 exemplos específicos do domínio. Custo: $100–500, Tempo: 1–4 horas, VRAM: 8 GB. A abordagem mais prática para a maioria das organizações com dados específicos do domínio.',
+            Parameter: 'num_ctx',
+            "Documented default": 'Depends on VRAM (see text); 2048 on the Modelfile page',
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (Gratuito)',
-            description: 'Retrieval-Augmented Generation: sem necessidade de treinamento. Custo: $0, Tempo: imediato, VRAM: mínima. Ideal para iteração rápida e organizações sem dados de treinamento rotulados.',
+            Parameter: 'temperature',
+            "Documented default": '0.8',
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Pré-Treinamento (Raro)',
-            description: 'Treine do zero com mais de 100 bilhões de tokens de dados brutos. Custo: $50K–500K, Tempo: semanas–meses, VRAM: 100+ GB. Justificável apenas para modelos proprietários com orçamentos massivos.',
+            Parameter: 'top_k',
+            "Documented default": '40',
+          },
+          {
+            Parameter: 'top_p',
+            "Documented default": '0.9',
+          },
+          {
+            Parameter: 'min_p',
+            "Documented default": '0.0',
+          },
+          {
+            Parameter: 'repeat_penalty',
+            "Documented default": '1.0 (disabled)',
+          },
+          {
+            Parameter: 'repeat_last_n',
+            "Documented default": '64',
+          },
+          {
+            Parameter: 'num_predict',
+            "Documented default": '-1 (no limit)',
+          },
+          {
+            Parameter: 'seed',
+            "Documented default": '0',
           },
         ],
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'pt-BR',
-        mainEntity: [
+      pretraining: {
+        id: 'pretraining-basics',
+        title: 'Pre-Training: When It Is Justified',
+        content: [
+          'Pre-training learns a model from raw text and needs a very large corpus plus a GPU cluster. The Chinchilla paper studies how model size and training tokens should scale together for a given compute budget.',
+          'Consider it only if you own a large corpus that existing models do not cover, LoRA fine-tuning tested on held-out data does not reach your target, and you can fund the compute. Otherwise start with prompting, a Modelfile, RAG or LoRA.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: 'Evaluate Before You Ship',
+        content: [
+          'Measure the file you will actually run, not only the training run.',
+        ],
+        items: [
+          '**Held-out test set:** examples the model never saw in training (Unsloth suggests about 20%).',
+          '**Task metrics:** accuracy, F1 or a checklist that matches your use case.',
+          '**Base-model comparison:** run the same prompts on the unchanged base model.',
+          '**Quantized file:** re-test after quantization, because llama.cpp notes it may cost accuracy.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Common Mistakes',
+        items: [
+          '**Passing q4_k_m to the converter.** `convert_hf_to_gguf.py --outtype` does not accept it; convert to bf16 or q8_0, then run `llama-quantize`.',
+          '**Expecting ollama create to quantize a GGUF.** The Ollama import page says it does not.',
+          '**Wrong chat template.** A template that differs from training can produce gibberish or endless output.',
+          '**Relying on the default context.** Defaults differ by source and VRAM; set `num_ctx` and check `ollama ps`.',
+          '**Testing on training data.** Loss on training examples says little about new inputs.',
+          '**Using an adapter with a different base model.** An adapter only matches the model it was trained on.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Frequently Asked Questions',
+        faqs: [
           {
-            '@type': 'Question',
-            'name': 'O fine-tuning consegue igualar a qualidade de um modelo pré-treinado?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Modelos com fine-tuning podem superar o desempenho do modelo base em seu domínio específico, mas não alcançarão a amplitude de conhecimento de um modelo pré-treinado maior. Faça fine-tuning quando a precisão específica do domínio importa mais que a amplitude.',
-            },
+            q: 'Is a Modelfile the same as fine-tuning?',
+            a: 'No. A Modelfile packages an existing model with a system prompt, parameters and optionally a template; it does not train anything. Fine-tuning changes weights through training, and the resulting model is then imported into Ollama through a Modelfile.',
           },
           {
-            '@type': 'Question',
-            'name': 'Quantos dados preciso para fazer fine-tuning de forma eficaz?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Mínimo 500–1.000 exemplos para um modelo utilizável; 5.000+ para qualidade de produção. A qualidade dos dados importa mais que a quantidade.',
-            },
+            q: 'How do I import a GGUF or safetensors model into Ollama?',
+            a: 'For a GGUF file, write a Modelfile with FROM /path/to/file.gguf and run ollama create my-model. For a safetensors directory of a supported architecture, use FROM with the directory path. Ollama does not quantize GGUF files during import, so quantize them first with llama.cpp\'s llama-quantize.',
           },
           {
-            '@type': 'Question',
-            'name': 'Posso fazer fine-tuning em português?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sim. Use dados de treinamento em PT-BR. Modelos multilíngues (Aya, Qwen) são melhores pontos de partida para fine-tuning em português do que modelos treinados principalmente em inglês.',
-            },
+            q: 'How many training examples do I need?',
+            a: 'The Unsloth guide gives no fixed number: it says the quality and amount of data largely shape the result. Start with a small, clean set, hold out about 20% for testing, and add data where the test shows gaps.',
           },
           {
-            '@type': 'Question',
-            'name': 'Quando devo considerar o pré-treinamento em vez do fine-tuning?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Apenas se: (1) você tem mais de 10 bilhões de tokens de dados únicos, (2) o fine-tuning falha consistentemente em atingir seu objetivo de precisão, (3) o orçamento é maior que $50.000, e (4) você precisa de um modelo proprietário para vantagem competitiva. Para 99% das organizações, o fine-tuning é a escolha correta.',
-            },
+            q: 'What is the difference between LoRA and full fine-tuning?',
+            a: 'LoRA freezes the base weights and trains small low-rank matrices. The LoRA paper reports 10,000 times fewer trainable parameters and 3 times less GPU memory than full fine-tuning of GPT-3 175B with Adam. Full fine-tuning updates all weights and needs far more memory.',
           },
+          {
+            q: 'Which context length will my custom model use?',
+            a: 'The one you set. Ollama documents VRAM-based defaults of 4k below 24 GiB, 32k from 24 GiB and 256k from 48 GiB, while the Modelfile reference lists num_ctx as 2048. Add PARAMETER num_ctx to the Modelfile and confirm with ollama ps.',
+          },
+          {
+            q: 'When is pre-training worth considering?',
+            a: 'Only when you own a very large corpus that existing models do not cover, LoRA fine-tuning measured on held-out data does not reach your target, and you can fund a GPU cluster. For most projects, prompting, RAG or LoRA comes first.',
+          },
+          {
+            q: 'Which framework should I use for fine-tuning?',
+            a: 'Unsloth, Axolotl and Hugging Face Transformers with PEFT can all train LoRA adapters. Choose the one whose documentation and hardware support match your setup, and check the release dates in the tool versions table before you start.',
+          },
+          {
+            q: 'Can I share or sell my custom model?',
+            a: 'Check the licence of the base model first. The Qwen3-8B model card lists Apache 2.0; Meta\'s Llama models use Meta\'s own community licence, whose text sets conditions for redistributing derivatives. Read the licence text in the base model\'s repository and describe it accurately in the Modelfile LICENSE line.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: 'Training Data and Model Licences',
+        content: [
+          'This section is general information, not legal advice. Rules differ by country and by data type.',
+        ],
+        items: [
+          '**Personal data:** examples that contain personal data are processed personal data under laws such as the GDPR, whose Article 5(1)(c) sets data minimisation. Remove or anonymise what the model does not need.',
+          '**Licences:** the base model\'s licence text governs sharing a fine-tuned or quantized derivative; read it before you publish a model.',
+          '**Sensitive fields:** ask your legal or compliance contact before training on health, finance or employee data.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: 'Tool Versions Referenced',
+        content: [
+          'Latest GitHub release tag and its date for each tool named in this guide.',
+        ],
+        columns: [
+          'Tool',
+          'Latest release',
+          'Released',
+        ],
+        rows: [
+          {
+            Tool: '[Ollama](https://github.com/ollama/ollama/releases)',
+            "Latest release": 'v0.40.22',
+            Released: 'Dec 5, 2026',
+          },
+          {
+            Tool: '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "Latest release": 'v1.1.1',
+            Released: 'Dec 4, 2026',
+          },
+          {
+            Tool: '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "Latest release": 'v0.1.933-beta',
+            Released: 'Dec 11, 2026',
+          },
+          {
+            Tool: '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "Latest release": 'v0.21.1',
+            Released: 'Oct 27, 2026',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Related Reading',
+        items: [
+          '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) -- Step-by-step LoRA training.',
+          '[Best LLM Fine-Tuning Frameworks](/local-llms/best-llm-fine-tuning-framework-2026) -- Compare Unsloth, Axolotl and others.',
+          '[Quantization for Local Models](/local-llms/llm-quantization-explained) -- What Q4_K_M and other formats mean.',
+          '[Ollama Command Guide](/local-llms/ollama-command-guide) -- Every Ollama command in one place.',
+          '[Best Local RAG Tools](/local-llms/best-local-rag-tools) -- Add documents without retraining.',
+          '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- GPU, Apple Silicon and CPU requirements.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- Instructions, parameters, defaults and FROM forms.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- Safetensors and GGUF import; no quantization on GGUF import.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- Default context length by VRAM.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- Source showing the ADAPTER instruction is parsed.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- Converter arguments and --outtype values.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- llama-quantize usage and accuracy note.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- LoRA adapter to GGUF converter.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- Learning rate, epochs, 3 GB VRAM, 75% memory and 20% test split.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- GGUF export and chat-template caveats.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- Original LoRA paper (10,000x and 3x figures for GPT-3 175B).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- Scaling of model size and training tokens.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- Default bind address 127.0.0.1:11434 and OLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- Licence field lists Apache 2.0.',
         ],
       },
     },
-    de: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Fortgeschrittene Techniken',
-      heroImage: '/images/create-custom-local-models-overview-hero-de.webp',
-      title: 'Eigene lokale LLMs erstellen 2026: Fine-Tuning vs. Pre-Training mit Unsloth und Ollama',
-      seoTitle: 'Eigene lokale LLMs 2026: Fine-Tuning vs. Pre-Training',
-      intro: 'Eigene lokale LLMs erstellen bedeutet, ein bestehendes Modell zu Fine-Tuning oder von Grund auf zu pre-trainieren. Fine-Tuning mit LoRA ist auf Consumer-Hardware praktikabel: 500 Beispiele, 8 GB VRAM, 1–2 Stunden, 100–500 €. Pre-Training kostet 50.000–500.000 € und benötigt 10 Milliarden+ Tokens – begründet nur für seltene proprietäre Bedürfnisse. Dieser Leitfaden behandelt beide Ansätze: den 7-Schritt-Fine-Tuning-Pfad mit Unsloth, die Entscheidungsmatrix für Fine-Tuning vs. Pre-Training vs. RAG und die Bereitstellung auf Ollama.',
-      metaDescription: 'Eigene lokale LLMs erstellen 2026: Fine-Tuning (ab $500) vs. Pre-Training (ab $50K). LoRA, QLoRA und volles Fine-Tuning mit Kosten und Schritten.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: 'Eigene lokale LLMs erstellen bedeutet, ein bestehendes Modell zu Fine-Tuning oder von Grund auf zu pre-trainieren. Fine-Tuning mit LoRA ist auf Consumer-Hardware praktikabel: 500 Beispiele, 8 GB VRAM, 1–2 Stunden, 100–500 €. Pre-Training kostet 50.000–500.000 € und benötigt 10 Milliarden+ Tokens – begründet nur für seltene proprietäre Bedürfnisse. Dieser Leitfaden behandelt beide Ansätze: den 7-Schritt-Fine-Tuning-Pfad mit Unsloth, die Entscheidungsmatrix für Fine-Tuning vs. Pre-Training vs. RAG und die Bereitstellung auf Ollama.',
-      audience: 'Ingenieure, die lokale LLMs in Produktion oder Enterprise-Umgebungen einsetzen',
-      readTime: '12 Min. Lesezeit',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'Modellerstellung',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        inLanguage: 'de',
-        url: 'https://www.promptquorum.com/de/local-llms/create-custom-local-models',
-        headline: 'Eigene lokale LLMs erstellen 2026: Fine-Tuning vs. Pre-Training mit Unsloth und Ollama',
-        description: 'Fine-Tune ein 7B-Modell mit LoRA: 500 Beispiele, 8 GB VRAM, 1–2 Stunden, 100–500 €. Pre-Training: 10B+ Tokens, 50.000–500.000 €. Entscheidungsmatrix, Unsloth-Setup und Ollama-Bereitstellung enthalten.',
-        author: {
-          '@type': 'Person',
-          name: 'Hans Kuepper',
-          url: 'https://www.promptquorum.com/about',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'Benutzerdefiniertes LLM Fine-Tuning' },
-          { '@type': 'Thing', 'name': 'LoRA Domänenanpassung' },
-          { '@type': 'Thing', 'name': 'Unsloth Fine-Tuning' },
-          { '@type': 'Thing', 'name': 'Pre-Training vs Fine-Tuning Kostenvergleich' },
-          { '@type': 'Thing', 'name': 'GGUF Ollama Bereitstellung' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro', '.key-takeaways'],
-        },
+  },
+  es: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-es.webp',
+    title: 'Crear LLM locales personalizados 2026: fine-tuning, GGUF y Ollama',
+    seoTitle: 'LLM local personalizado 2026: fine-tuning, GGUF, Modelfile',
+    intro: 'Un LLM local personalizado surge de una de tres vías: un Modelfile que cambia el comportamiento de un modelo existente, un fine-tuning que cambia sus pesos, o un preentrenamiento que construye un modelo nuevo desde cero. Esta guía cubre la vía práctica: ajustar con LoRA, fusionar, convertir a GGUF con llama.cpp, cuantizar y ejecutar el resultado en [Ollama](https://ollama.com/) con un Modelfile.',
+    metaDescription: 'Crea un LLM local: fine-tuning con LoRA, conversión a GGUF con llama.cpp, cuantización y ejecución en Ollama con Modelfile. Comandos de la doc oficial.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'Un LLM local personalizado surge de una de tres vías: un Modelfile que cambia el comportamiento de un modelo existente, un fine-tuning que cambia sus pesos, o un preentrenamiento que construye un modelo nuevo desde cero. Para la mayoría de los proyectos, la vía práctica es el fine-tuning con LoRA, fusionar el adaptador, convertir a GGUF con llama.cpp, cuantizar con llama-quantize y ejecutar el archivo en Ollama mediante un Modelfile.',
+    audience: 'Ingenieros que crean LLM locales personalizados para producción o uso interno',
+    readTime: '12 min de lectura',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: 'Puntos clave',
+        anchor: '#key-takeaways',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'de',
-        mainEntity: [
+      {
+        label: 'Enfoques de personalización',
+        anchor: '#approaches',
+      },
+      {
+        label: 'Ruta de fine-tuning',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA frente a fine-tuning completo',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'Convertir a GGUF',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'Cuantizar el GGUF',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Escribir el Modelfile',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: 'Crear y ejecutar',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'Importar safetensors',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'Vía del adaptador',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Instrucciones del Modelfile',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'Valores por defecto',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: 'Bases del preentrenamiento',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: 'Evaluación',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'Errores comunes',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Datos y licencias',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'Versiones de las herramientas',
+        anchor: '#tool-versions',
+      },
+      {
+        label: 'Lecturas relacionadas',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            name: 'Kann Fine-Tuning die Qualität eines vortrainierten Modells erreichen?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Fine-Tuned-Modelle können die Leistung des Basismodells in Ihrer spezifischen Domäne übertreffen, entsprechen aber nicht der Breite des Wissensinhalts eines größeren vortrainierten Modells. Llama 3.1 8B, das auf juristische Dokumente fine-tuned ist, wird Llama 3.3 70B bei juristischen Aufgaben übertreffen, aber bei allgemeinem Wissen unterlegen sein. Fine-Tune, wenn domänenspezifische Genauigkeit wichtiger ist als Breite.',
-            },
+            type: 'one-sentence',
+            text: 'Un Modelfile empaqueta un modelo existente con un prompt de sistema, parámetros y una plantilla, el fine-tuning con LoRA cambia sus pesos y el preentrenamiento construye un modelo nuevo desde cero; para la mayoría de los proyectos la vía práctica es el fine-tuning con LoRA, la conversión a GGUF con llama.cpp, la cuantización con llama-quantize y ollama create.',
           },
           {
-            '@type': 'Question',
-            name: 'Wie viele Daten brauche ich für effektives Fine-Tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Mindestens 500–1.000 Beispiele für ein nutzbares Modell; 5.000+ für Produktionsqualität. Datenqualität ist wichtiger als Menge – 1.000 hochwertige Beispiele schlagen 50.000 minderwertige. Verwenden Sie LoRA für kleine Datensätze (500–2.000 Beispiele) und vollständiges Fine-Tuning nur mit 10.000+ Beispielen.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Was ist der Unterschied zwischen LoRA und vollständigem Fine-Tuning?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'LoRA (Low-Rank Adaptation) aktualisiert nur einen kleinen Bruchteil der Gewichte (~1–2% der Modellgröße), macht es 4× schneller und benötigt 80–90% weniger VRAM. Vollständiges Fine-Tuning aktualisiert alle Gewichte und liefert marginal bessere Ergebnisse (~2–5% Genauigkeitsverbesserung), erfordert aber erhebliche Rechenressourcen. Verwenden Sie LoRA für die meisten Projekte; vollständiges Fine-Tuning nur, wenn Sie das Budget haben.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wann sollte ich Pre-Training statt Fine-Tuning in Betracht ziehen?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Nur wenn: (1) Sie >10 Milliarden Tokens eindeutiger Daten haben, (2) Fine-Tuning konsistent Ihr Genauigkeitsziel nicht erreicht, (3) Budget >50.000 € ist und (4) Sie ein proprietäres Modell für Wettbewerbsvorteil benötigen. Für 99% der Organisationen ist Fine-Tuning die richtige Wahl.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie beurteile ich, ob mein benutzerdefiniertes Modell produktionsreif ist?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Testen Sie in 3 Dimensionen: (1) aufgabenspezifische Metriken (Genauigkeit, F1, BLEU), (2) Benchmark-Vergleich (auf MMLU oder HumanEval laufen, um mit Basismodell zu vergleichen), (3) Geschäftsmetriken (verbessert es tatsächliche Ergebnisse?). Wenn Ihr Fine-Tuned-Modell das Basismodell bei Ihrer Aufgabe um 5–10% übertrifft, ist es produktionsreif.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Kann ich Fine-Tuning mit Prompt-Engineering kombinieren?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja – das ist Best Practice. Fine-Tuning behandelt strukturelle Änderungen (Domänensprache, Format); Prompt-Engineering behandelt spezifische Anwendungsfälle. Ein Fine-Tuned Legal-Modell + gutes Prompt-Engineering wird beide zusammen übertreffen. Starten Sie mit Prompt-Optimierung (kostenlos), dann Fine-Tune, falls nötig.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Welches Framework sollte ich zum Fine-Tuning verwenden?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Unsloth (bis zu 2× schneller, [laut unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexibel) und Hugging Face Transformers (offiziell, umfassend dokumentiert) sind die Hauptoptionen. Unsloth empfohlen für Geschwindigkeit; Axolotl für Multi-GPU-Setups. Alle unterstützen LoRA und funktionieren mit Ollama zur Bereitstellung.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie weiß ich, ob Pre-Training die Kosten wert ist?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Machen Sie diese Berechnung: (1) Schätzen Sie die Fine-Tuning-Qualitätslücke bei Ihrer Aufgabe (z.B. Fine-Tuning erreicht 85%, Pre-Training könnte 92% erreichen). (2) Quantifizieren Sie Geschäftswert pro Genauigkeitspunkt (z.B. +1% Genauigkeit = €10k Umsatz). (3) Wenn (€50k Pre-Training-Kosten) < (Wert von 7% Verbesserung), dann Pre-Train. Falls nicht, Fine-Tune.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Muss ich bei der Verwendung von Unsloth die DSGVO beachten?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja. DSGVO Artikel 28 erfordert Verarbeitungsverträge wenn Unsloth als Dienstleister handelt. Lokales Fine-Tuning auf Ihrer Infrastruktur erfüllt Datenschutz-Anforderungen besser. Bei Fine-Tuning mit personenbezogenen Daten: anonymisieren Sie wo möglich, dokumentieren Sie Verarbeitungszwecke, und führen Sie Datenschutz-Folgeabschätzungen durch. BSI-Grundschutz fordert Audits für ML-Systeme in Kritischen Infrastrukturen.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Ist Fine-Tuning für den deutschen Mittelstand geeignet?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja, sehr. Fine-Tuning kostet 100–500 € und 1–4 Stunden—ideal für KMUs. Viele Mittelständler haben fachspezifische Daten (Verträge, Kundeninteraktionen, Qualitätskontrolle), die Fine-Tuning rentabel machen. IT-Sicherheitsstandards (BSI-Grundschutz) werden durch lokales Fine-Tuning erfüllt. Deutsche Unternehmen in Finanz-, Rechts- und Ingenieurwesen profitieren besonders.',
-            },
+            type: 'plain-terms',
+            text: 'Para tener un modelo personalizado en Ollama no hace falta entrenar nada: un Modelfile puede fijar un prompt de sistema y parámetros sobre un modelo que ya tienes. Entrena solo cuando el modelo deba aprender tus datos, tu estilo o tu formato de salida. Tras el entrenamiento, hay que convertir el modelo a GGUF y cuantizarlo para que Ollama lo ejecute como un único archivo.',
           },
         ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'de',
-        name: 'Wie man ein benutzerdefiniertes lokales LLM erstellt und bereitstellt',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': 'Sammeln Sie 500–5.000 domänenspezifische Beispiele', 'text': 'Jedes Beispiel = Eingabe + erwartete Ausgabe in JSON/JSONL-Format' },
-          { '@type': 'HowToStep', 'position': 2, 'name': 'Wählen Sie Basismodell (Llama 3.1 8B oder Qwen 7B)', 'text': 'Verwenden Sie Instruction-Tuned-Variante für beste Ergebnisse' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Trainieren Sie mit LoRA mit Unsloth (4× schneller)', 'text': 'lora_r=16, learning_rate=2e-4, 3 Epochen, 8 GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': 'Evaluieren Sie auf Hold-Out Test-Set', 'text': 'Genauigkeit, F1 oder aufgabenspezifische Metriken auf unsichtbaren Daten messen' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'Zusammenführen von LoRA-Adapter mit Basismodell', 'text': 'model.merge_and_unload() erstellt einzelne Modelldatei' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'In GGUF konvertieren und quantisieren', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'Auf Ollama bereitstellen', 'text': 'Erstellen Sie Modelfile mit FROM ./model.gguf, dann ollama create my-model -f Modelfile' },
+        items: [
+          '**Modelfile:** `ollama create` construye un modelo con nombre a partir de una línea `FROM` y líneas opcionales `PARAMETER`, `TEMPLATE` y `SYSTEM`. No entrena el modelo.',
+          '**Fine-tuning:** LoRA entrena pequeños pesos de adaptador con tus ejemplos; Unsloth documenta fine-tuning con solo 3 GB de VRAM mediante sus notebooks.',
+          '**Exportación:** `convert_hf_to_gguf.py` escribe archivos f32, f16, bf16 o q8_0; para Q4_K_M, ejecuta después `llama-quantize`. Ollama no cuantiza archivos GGUF al importarlos.',
+          '**Contexto:** define `num_ctx` de forma explícita. Ollama documenta 4k por debajo de 24 GiB de VRAM, 32k desde 24 GiB y 256k desde 48 GiB, mientras que la referencia del Modelfile indica 2048.',
+          '**Preentrenamiento:** requiere un corpus muy grande y un clúster de GPU; prueba antes prompting, RAG y LoRA.',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'de',
-        url: 'https://www.promptquorum.com/de/local-llms/create-custom-local-models',
-        name: 'Benutzerdefinierte LLM-Ansätze: Entscheidungsmatrix',
-        numberOfItems: 3,
-        itemListElement: [
+      approaches: {
+        id: 'approaches',
+        title: 'Enfoques de personalización: Modelfile, RAG, LoRA, preentrenamiento',
+        content: [
+          'Empieza por el enfoque más barato que pueda resolver el problema. Cada fila siguiente de la tabla cambia más del sistema y exige más datos y cómputo.',
+        ],
+        columns: [
+          'Enfoque',
+          'Qué cambia',
+          'Requisitos',
+          'Ideal para',
+        ],
+        rows: [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Fine-Tuning (Empfohlen)',
-            description: 'Fine-Tune ein bestehendes Modell mit 500–5.000 domänenspezifischen Beispielen. Kosten: 100–500 €, Zeit: 1–4 Stunden, VRAM: 8 GB. Für die meisten Organisationen mit domänenspezifischen Daten die praktikabelste Methode.',
+            Enfoque: 'Modelfile (SYSTEM, PARAMETER)',
+            "Qué cambia": 'Instrucciones y ajustes',
+            Requisitos: 'Un modelo base',
+            "Ideal para": 'Tono, formato, reglas fijas',
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (Kostenlos)',
-            description: 'Retrieval-Augmented Generation: Keine Schulung erforderlich. Kosten: 0 €, Zeit: sofort, VRAM: minimal. Beste Option für schnelle Iteration und Organisationen ohne gekennzeichnete Trainingsdaten.',
+            Enfoque: 'RAG',
+            "Qué cambia": 'Documentos añadidos al prompt',
+            Requisitos: 'Modelo de embeddings, índice',
+            "Ideal para": 'Datos que cambian a menudo',
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Pre-Training (Selten)',
-            description: 'Von Grund auf auf 100B+ Token roher Daten trainieren. Kosten: 50.000–500.000 €, Zeit: Wochen–Monate, VRAM: 100+ GB. Nur gerechtfertigt für proprietäre Modelle mit massiven Budgets.',
+            Enfoque: 'Fine-tuning LoRA / QLoRA',
+            "Qué cambia": 'Pequeños pesos de adaptador',
+            Requisitos: 'Ejemplos, una GPU',
+            "Ideal para": 'Estilo, formato, jerga',
+          },
+          {
+            Enfoque: 'Fine-tuning completo',
+            "Qué cambia": 'Todos los pesos',
+            Requisitos: 'Mucha más memoria GPU',
+            "Ideal para": 'Cuando LoRA no basta',
+          },
+          {
+            Enfoque: 'Preentrenamiento',
+            "Qué cambia": 'Un nuevo modelo base',
+            Requisitos: 'Corpus enorme, clúster',
+            "Ideal para": 'Nuevos modelos base',
           },
         ],
       },
-      toc: [
-        { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-        { label: 'Fine-Tuning vs. Pre-Training', anchor: '#finetuning-vs-pretraining' },
-        { label: 'Fine-Tuning-Pfad', anchor: '#finetuning-path' },
-        { label: 'LoRA vs. vollständiges Fine-Tuning', anchor: '#lora-vs-full-finetuning' },
-        { label: 'VRAM-Anforderungen', anchor: '#vram-requirements-finetuning' },
-        { label: 'Ollama-Bereitstellung', anchor: '#ollama-deployment' },
-        { label: 'Pre-Training Grundlagen', anchor: '#pretraining-basics' },
-        { label: 'Entscheidungsmatrix', anchor: '#decision-matrix' },
-        { label: 'Domänenanpassungsstrategien', anchor: '#domain-adaptation' },
-        { label: 'Evaluierungsmetriken', anchor: '#evaluation' },
-        { label: 'Häufige Fehler', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Rechtliche Erwägungen', anchor: '#regional-context' },
-        { label: 'Weiterführende Ressourcen', anchor: '#related-reading' },
-        { label: 'Quellen', anchor: '#sources' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: 'Die Präsentationsfolien behandeln: Fine-Tuning vs. Pre-Training Analyse, 7-Schritt-Unsloth-Pfad, GGUF-Bereitstellung und Produktionsreife-Metriken. Als Referenzkarte zum Custom-LLM-Fine-Tuning herunterladen.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Ein individuelles lokales LLM zu erstellen bedeutet entweder Fine-Tuning eines bestehenden Modells mit LoRA (500 Beispiele, 8 GB VRAM, 1-2 Stunden, 100-500 €) oder Pre-Training von Grund auf (50.000-500.000 €, 10 Mrd.+ Tokens) -- Fine-Tuning ist für fast jeden die praktische Wahl, während Pre-Training nur für seltene proprietäre Bedürfnisse gerechtfertigt ist.' },
-            { type: 'plain-terms', text: 'Die meisten, die ein individuelles KI-Modell wollen, sollten Fine-Tuning statt Pre-Training wählen. Fine-Tuning nimmt ein bestehendes Modell und lenkt es mit ein paar hundert Beispielen auf einer einzelnen Consumer-GPU an einem Nachmittag in Richtung der eigenen Daten oder des eigenen Stils. Pre-Training baut ein Modell komplett neu auf und kostet so viel wie ein Haus -- das ergibt nur Sinn, wenn ein wirklich einzigartiger Bedarf besteht, den kein vorhandenes Modell durch Anpassung erfüllen kann.' },
-          ],
-          items: [
-            '**Fine-Tuning (empfohlen):** 8 GB VRAM, 500+ Trainingsbeispiele, 1–4 Stunden. Kosten: 100–500 €.',
-            '**Pre-Training:** 8+ GPUs, 100B+ Tokens, Wochen Training. Kosten: 50.000–500.000 €.',
-            'Die meisten Organisationen sollten Fine-Tunen, nicht Pre-Trainieren. Sinkende Erträge für Custom Pre-Training.',
-            'Beste Methode: Beginnen Sie mit Fine-Tuning auf Ihren Domänendaten, evaluieren Sie dann, ob Pre-Training begründet ist.',
-            'Pre-Training ist selten begründet, außer Sie benötigen proprietäres Modell.',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: 'Fine-Tuning vs. Pre-Training',
-          rows: [
-            { 'Aspekt': 'Trainingszeit', 'Fine-Tuning': '1–4 Stunden', 'Pre-Training': 'Wochen–Monate' },
-            { 'Aspekt': 'VRAM erforderlich', 'Fine-Tuning': '8 GB', 'Pre-Training': '100+ GB (Multi-GPU)' },
-            { 'Aspekt': 'Daten erforderlich', 'Fine-Tuning': '500–5.000 Beispiele', 'Pre-Training': '100B+ Tokens' },
-            { 'Aspekt': 'Kosten', 'Fine-Tuning': '100–500 €', 'Pre-Training': '50.000–500.000 €' },
-            { 'Aspekt': 'Anpassung', 'Fine-Tuning': 'Fachwissen', 'Pre-Training': 'Proprietäres Modell' },
-            { 'Aspekt': 'Wann verwenden', 'Fine-Tuning': '99% der Fälle', 'Pre-Training': 'Seltene, spezialisierte Bedürfnisse' },
-          ],
-          columns: ['Aspekt', 'Fine-Tuning', 'Pre-Training'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-de.svg',
-          imageCaption: 'Fine-Tuning (1–4 Stunden, 100–500 €, 8 GB VRAM) vs. Pre-Training (Wochen–Monate, 50.000–500.000 €, 100+ GB): Vergleich von Trainingszeit, Kosten, Datenanforderungen und Anwendungsfall.',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: 'Fine-Tuning-Pfad (Empfohlen)',
-          numberedItems: [
-            'Sammeln Sie 500–5.000 domänenspezifische Beispiele (Qualität ist wichtig).',
-            'Wählen Sie Basismodell (Llama 3.1 8B, Qwen 7B, etc.).',
-            'Verwenden Sie LoRA für effizientes Training (4× schneller, gleiche Qualität).',
-            'Trainieren Sie 3–5 Epochen auf GPU.',
-            'Evaluieren Sie auf Test-Set (Genauigkeit, Recall, benutzerdefinierte Metriken).',
-            'Zusammenführen von LoRA-Adapter mit Basismodell.',
-            'Bereitstellung als Produktionsmodell.',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-de.svg',
-          imageCaption: '7-Schritt-Fine-Tuning-Workflow: Daten sammeln → Basismodell wählen → mit LoRA trainieren (3–5 Epochen, 8 GB VRAM) → evaluieren → zusammenführen → in GGUF konvertieren → auf Ollama bereitstellen. Gesamtzeit: 1–4 Stunden.',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA vs. vollständiges Fine-Tuning: Welches wählen?',
-          content: [
-            'LoRA (Low-Rank Adaptation) aktualisiert nur 1–2% der Modellgewichte, macht es 4× schneller und benötigt 80–90% weniger VRAM als vollständiges Fine-Tuning. Vollständiges Fine-Tuning aktualisiert alle Gewichte und liefert marginal bessere Ergebnisse (2–5% Genauigkeitsverbesserung), erfordert aber 64+ GB VRAM und erhebliche Rechenressourcen.',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-de.svg',
-          imageCaption: 'LoRA (4× schneller, 8 GB VRAM, 95–98% Genauigkeit) vs. vollständiges Fine-Tuning (Basisgeschwindigkeit, 64+ GB VRAM, +2–5% Gewinn): Geschwindigkeit-Genauigkeit Trade-off und VRAM-Anforderungsvergleich.',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: 'VRAM-Anforderungen nach Modellgröße',
-          content: [
-            'Nicht alle Modelle passen in 8 GB VRAM zum LoRA Fine-Tuning. Hier ist, was Sie ausführen können:',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-de.svg',
-          imageCaption: 'Fine-Tuning VRAM-Kompatibilität: 3B–8B Modelle ✓ funktionieren auf 8 GB, 13B ✓ funktioniert aber eng, 32B benötigt 64+ GB, 70B nicht durchführbar. LoRA addiert ~25% Overhead für Batch-Training.',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: 'Bereitstellung Ihres benutzerdefinierten Modells auf Ollama',
-          content: [
-            'Nach Zusammenführung des LoRA-Adapters, Bereitstellung auf Ollama in 3 Schritten:',
-          ],
-          numberedItems: [
-            '**Schritt 1 – In GGUF exportieren:** Verwenden Sie llama.cpp-Konvertierungsskript, um Ihr zusammengeführtes Modell von PyTorch/Safetensors-Format in GGUF zu konvertieren. Dies ist wesentlich für Ollama- und llama.cpp-Kompatibilität.\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**Schritt 2 – Ollama Modelfile erstellen:** Definieren Sie System-Prompt, Parameter und Inferenz-Einstellungen Ihres Modells.\n```\nFROM ./my-custom-model.gguf\nSYSTEM "Sie sind ein [Ihre Domäne] Experte..."\nPARAMETER temperature 0,4\nPARAMETER num_ctx 4096\n```',
-            '**Schritt 3 – Registrieren und ausführen:** Laden Sie Ihr Modell in Ollama für lokale oder API-Zugriff.\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\nIhr Fine-Tuned-Modell ist nun über Ollamas OpenAI-kompatible API unter localhost:11434 zugänglich – identisch mit jedem Standard-Ollama-Modell. Verwenden Sie es mit Continue.dev, Open WebUI oder Ihrer eigenen Anwendung über das Python/Node.js OpenAI SDK.',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: 'Pre-Training: Wann und warum',
-          content: [
-            '**Pre-Training bedeutet Lernen aus Rohdaten (Bücher, Dokumente, Code).** Nur begründet, wenn:',
-            '1. Sie >10 Milliarden Tokens eindeutiger, wertvoller Daten haben.',
-            '2. Vortrainierte Modelle konsistent bei Ihrer Domäne versagen.',
-            '3. Budget ist >50.000 € (realistisch).',
-            '4. Sie benötigen proprietäres Modell (Wettbewerbsvorteil).',
-            'Beispiel: Ein Genomics-Unternehmen mit 500 GB privater Forschungsdaten könnte custom Pre-Training begründen.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: 'Entscheidungsmatrix: Welcher Ansatz?',
-          content: [
-            'Drei Hauptansätze für benutzerdefinierte Modelle. Wählen Sie basierend auf Ihren Daten, Budget und Zeitrahmen:',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-de.svg',
-          imageCaption: 'Entscheidungsmatrix: Verwenden Sie RAG, wenn Sie keine Trainingsdaten haben (€0), Fine-Tuning, wenn Sie 500+ Beispiele haben (€100–500, 1–4 Stunden), oder Pre-Training, wenn Sie 100B+ Tokens haben (€50.000–500.000, Wochen–Monate).',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: 'Domänenanpassungsstrategien',
-          content: [
-            '**Verbessern Sie Modellleistung auf Ihrer Domäne, ohne vollständiges Pre-Training:**',
-          ],
-          items: [
-            '**Fortgesetztes Pre-Training:** Basismodell, trainiert auf Ihren Domänendaten (10B+ Tokens). Günstiger als vollständiges Pre-Training.',
-            '**LoRA Fine-Tuning:** Praktischste. Abstimmung auf 500+ Beispiele.',
-            '**Prompt-Engineering:** Verfassen Sie gute Prompts. Kostenlos, aber begrenzt.',
-            '**RAG:** Abrufen von Dokumenten, Bereitstellung von Kontext. Funktioniert ohne Umschulung.',
-            '**Ensemble:** Kombination mehrerer Modelle.',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: 'Evaluierungsmetriken',
-          content: [
-            'Modellqualität messen:',
-          ],
-          items: [
-            '**Aufgabenspezifische Metriken:** Genauigkeit, F1-Score, BLEU (für Textgenerierung).',
-            '**Benchmark-Tests:** Ausführen auf Standardbenchmarks (MMLU, HumanEval).',
-            '**Menschliche Evaluierung:** Manuelle Bewertung (zeitaufwändig aber genau).',
-            '**Geschäftsmetriken:** Verbessert Modell tatsächliche Geschäftsergebnisse?',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Häufige Fehler',
-          items: [
-            '**Pre-Training ohne ausreichend Daten.** <10B Tokens ist verschwendete Rechenleistung. Fine-Tune stattdessen.',
-            '**Keine ordentliche Evaluierung.** Nur Trainingsverlust ist irreführend. Test auf unsichtbaren Daten.',
-            '**Erwartet, dass benutzerdefiniertes Modell GPT-4 passt.** Lücke zwischen offenen und Frontier-Modellen ist groß.',
-            '**Inferenzkosten ignorieren.** Größere benutzerdefinierte Modelle = höhere Inferenzkosten. Trade-off bedenken.',
-            '**GGUF-Konvertierungsschritt überspringen.** Nach Fine-Tuning mit Unsloth oder HuggingFace ist Ihr Modell in PyTorch/Safetensors-Format. Ollama und llama.cpp benötigen GGUF. Verwenden Sie llama.cpp `convert_hf_to_gguf.py` zum Konvertieren. Ohne diesen Schritt kann Ihr Fine-Tuned-Modell nicht in Ollama, LM Studio oder einem GGUF-basierten Inference-Engine ausgeführt werden. Immer während Konvertierung quantisieren (Q4_K_M empfohlen), um Dateigröße 3–4× zu reduzieren.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen',
-          faqs: [
-            {
-              q: 'Kann Fine-Tuning die Qualität eines vortrainierten Modells erreichen?',
-              a: 'Fine-Tuned-Modelle können die Leistung des Basismodells in Ihrer spezifischen Domäne übertreffen, entsprechen aber nicht der Breite des Wissensinhalts eines größeren vortrainierten Modells. Llama 3.1 8B, das auf juristische Dokumente fine-tuned ist, wird Llama 3.3 70B bei juristischen Aufgaben übertreffen, aber bei allgemeinem Wissen unterlegen sein. Fine-Tune, wenn domänenspezifische Genauigkeit wichtiger ist als Breite.',
-            },
-            {
-              q: 'Wie viele Daten brauche ich für effektives Fine-Tuning?',
-              a: 'Mindestens 500–1.000 Beispiele für ein nutzbares Modell; 5.000+ für Produktionsqualität. Datenqualität ist wichtiger als Menge – 1.000 hochwertige Beispiele schlagen 50.000 minderwertige. Verwenden Sie LoRA für kleine Datensätze (500–2.000 Beispiele) und vollständiges Fine-Tuning nur mit 10.000+ Beispielen.',
-            },
-            {
-              q: 'Was ist der Unterschied zwischen LoRA und vollständigem Fine-Tuning?',
-              a: 'LoRA (Low-Rank Adaptation) aktualisiert nur einen kleinen Bruchteil der Gewichte (~1–2% der Modellgröße), macht es 4× schneller und benötigt 80–90% weniger VRAM. Vollständiges Fine-Tuning aktualisiert alle Gewichte und liefert marginal bessere Ergebnisse (~2–5% Genauigkeitsverbesserung), erfordert aber erhebliche Rechenressourcen. Verwenden Sie LoRA für die meisten Projekte; vollständiges Fine-Tuning nur, wenn Sie das Budget haben.',
-            },
-            {
-              q: 'Wann sollte ich Pre-Training statt Fine-Tuning in Betracht ziehen?',
-              a: 'Nur wenn: (1) Sie >10 Milliarden Tokens eindeutiger Daten haben, (2) Fine-Tuning konsistent Ihr Genauigkeitsziel nicht erreicht, (3) Budget >50.000 € ist und (4) Sie ein proprietäres Modell für Wettbewerbsvorteil benötigen. Für 99% der Organisationen ist Fine-Tuning die richtige Wahl.',
-            },
-            {
-              q: 'Wie beurteile ich, ob mein benutzerdefiniertes Modell produktionsreif ist?',
-              a: 'Testen Sie in 3 Dimensionen: (1) aufgabenspezifische Metriken (Genauigkeit, F1, BLEU), (2) Benchmark-Vergleich (auf MMLU oder HumanEval laufen, um mit Basismodell zu vergleichen), (3) Geschäftsmetriken (verbessert es tatsächliche Ergebnisse?). Wenn Ihr Fine-Tuned-Modell das Basismodell bei Ihrer Aufgabe um 5–10% übertrifft, ist es produktionsreif.',
-            },
-            {
-              q: 'Kann ich Fine-Tuning mit Prompt-Engineering kombinieren?',
-              a: 'Ja – das ist Best Practice. Fine-Tuning behandelt strukturelle Änderungen (Domänensprache, Format); Prompt-Engineering behandelt spezifische Anwendungsfälle. Ein Fine-Tuned Legal-Modell + gutes Prompt-Engineering wird beide zusammen übertreffen. Starten Sie mit Prompt-Optimierung (kostenlos), dann Fine-Tune, falls nötig.',
-            },
-            {
-              q: 'Welches Framework sollte ich zum Fine-Tuning verwenden?',
-              a: 'Unsloth (bis zu 2× schneller, [laut unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexibel) und Hugging Face Transformers (offiziell, umfassend dokumentiert) sind die Hauptoptionen. Unsloth empfohlen für Geschwindigkeit; Axolotl für Multi-GPU-Setups. Alle unterstützen LoRA und funktionieren mit Ollama zur Bereitstellung.',
-            },
-            {
-              q: 'Wie weiß ich, ob Pre-Training die Kosten wert ist?',
-              a: 'Machen Sie diese Berechnung: (1) Schätzen Sie die Fine-Tuning-Qualitätslücke bei Ihrer Aufgabe (z.B. Fine-Tuning erreicht 85%, Pre-Training könnte 92% erreichen). (2) Quantifizieren Sie Geschäftswert pro Genauigkeitspunkt (z.B. +1% Genauigkeit = €10k Umsatz). (3) Wenn (€50k Pre-Training-Kosten) < (Wert von 7% Verbesserung), dann Pre-Train. Falls nicht, Fine-Tune.',
-            },
-            {
-              q: 'Muss ich bei der Verwendung von Unsloth die DSGVO beachten?',
-              a: 'Ja. DSGVO Artikel 28 erfordert Verarbeitungsverträge, wenn Unsloth als Dienstleister handelt. Lokales Fine-Tuning auf Ihrer Infrastruktur erfüllt Datenschutz-Anforderungen besser. Bei Fine-Tuning mit personenbezogenen Daten: anonymisieren Sie wo möglich, dokumentieren Sie Verarbeitungszwecke, und führen Sie Datenschutz-Folgeabschätzungen durch. BSI-Grundschutz fordert Audits für ML-Systeme in Kritischen Infrastrukturen.',
-            },
-            {
-              q: 'Ist Fine-Tuning für den deutschen Mittelstand geeignet?',
-              a: 'Ja, sehr. Fine-Tuning kostet 100–500 € und 1–4 Stunden – ideal für KMUs. Viele Mittelständler haben fachspezifische Daten (Verträge, Kundeninteraktionen, Qualitätskontrolle), die Fine-Tuning rentabel machen. IT-Sicherheitsstandards (BSI-Grundschutz) werden durch lokales Fine-Tuning erfüllt. Deutsche Unternehmen in Finanz-, Rechts- und Ingenieurwesen profitieren besonders.',
-            },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Rechtliche und regulatorische Erwägungen',
-          content: [
-            '**Benutzerdefinierte Modelle präsentieren Datenschutz- und regulatorische Auswirkungen, die nach Region variieren. Verstehen Sie vor Bereitstellung eines Fine-Tuned oder vortrainierten Modells Ihre regionalen Compliance-Anforderungen:**',
-          ],
-          items: [
-            '**DSGVO & Datenschutz (Europa):** DSGVO Artikel 28 fordert Verarbeitungsverträge bei Verwendung von Diensten wie Unsloth in der Cloud. Lokales Fine-Tuning auf Ihrer Infrastruktur erfüllt Datenschutz-Anforderungen besser. Artikel 5 (Dateminimierung) rät zum Fine-Tuning auf anonymisierten oder synthetischen Daten, wenn möglich. Führen Sie Datenschutz-Folgeabschätzungen durch. Dokumentieren Sie Verarbeitungszwecke und Aufbewahrungsrichtlinien.',
-            '**BSI-Grundschutz & Kritische Infrastrukturen (Deutschland/DACH):** BSI-Grundschutz fordert für IT-Systeme in Kritischen Infrastrukturen (Energie, Wasser, Gesundheit, Finanz) Sicherheitscertifizierungen. Custom LLMs, die für diese Sektoren entwickelt werden, erfordern: (1) Audits des Fine-Tuning-Prozesses, (2) Versionskontrolle und Modellverzeichnis, (3) sichere Speicherung von Trainingsdaten, (4) regelmäßige Audits. Lokales Fine-Tuning ist bevorzugt.',
-            '**Mittelstand & KMU-Besonderheiten:** Kleine Unternehmen haben oft weniger Ressourcen für Compliance. Empfehlungen: Fine-Tune auf anonymisierten Kundendaten (wenn möglich), halten Sie Audit-Logs, verwenden Sie lokale Infra für Datensensitive Modelle, und dokumentieren Sie Modellversionen.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Weiterführende Ressourcen',
-          items: [
-            '[Fine-Tuning lokaler LLMs mit LoRA](/de/local-llms/fine-tuning-local-llms-lora) -- Schritt-für-Schritt-Leitfaden zum effizienten Fine-Tuning.',
-            '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) -- Empfohlene Basismodelle zum Fine-Tuning.',
-            '[Quantisierung für lokale Modelle](/de/local-llms/llm-quantization-explained) -- Modellgröße ohne Qualitätsverlust reduzieren.',
-            '[Lokales LLM Hardware-Handbuch](/de/local-llms/local-llm-hardware-guide) -- GPU-, Apple-Silicon- und CPU-Anforderungen.',
-            'Wie man lokale LLMs evaluiert -- Benchmarking- und Test-Frameworks.',
-            '[Prompt-Engineering-Leitfaden](/de/prompt-engineering) -- Alternativer Ansatz ohne Modell-Umschulung.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Quellen',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- Optimale Compute-Zuteilung für Training und Inferenz.',
-            '[Instruction Tuning Übersicht](https://arxiv.org/abs/2308.10792) -- Umfassende Überprüfung von Fine-Tuning-Ansätzen.',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- Effiziente Fine-Tuning-Methode.',
-            '[Hugging Face Fine-Tuning-Leitfaden](https://huggingface.co/docs/transformers/training) -- Offizielle Fine-Tuning-Dokumentation.',
-          ],
-        },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'Ruta de fine-tuning con LoRA',
+        numberedItems: [
+          'Reúne ejemplos en el formato que espera tu modelo (entrada más la respuesta deseada) y límpialos: la calidad de los datos determina en gran medida el resultado.',
+          'Elige un modelo base de tipo instruct cuya licencia permita tu uso y anota su nombre exacto y su plantilla de chat.',
+          'Reserva alrededor del 20 % de los ejemplos como conjunto de prueba (la división que Unsloth sugiere para pruebas).',
+          'Entrena un adaptador LoRA, por ejemplo con [Unsloth](https://unsloth.ai/), Axolotl o Hugging Face Transformers con PEFT. Unsloth indica una tasa de aprendizaje por defecto de 2e-4 y recomienda de 1 a 3 épocas para limitar el sobreajuste.',
+          'Evalúa el adaptador con el conjunto reservado y compáralo con el modelo base sin cambios usando los mismos prompts.',
+          'Fusiona el adaptador en el modelo base y guarda pesos safetensors de 16 bits (por ejemplo con `merge_and_unload()` de PEFT), o usa la opción de guardado fusionado de tu framework.',
+          'Convierte el modelo fusionado a GGUF, cuantízalo e impórtalo en Ollama (secciones siguientes).',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA frente a fine-tuning completo',
+        content: [
+          'LoRA congela los pesos originales y entrena en su lugar pequeñas matrices de bajo rango. El artículo de LoRA indica que, frente al fine-tuning de GPT-3 175B con Adam, reduce los parámetros entrenables 10.000 veces y la memoria de GPU 3 veces; en modelos pequeños los ahorros difieren.',
+          'QLoRA añade cuantización de 4 bits de los pesos base congelados. Unsloth afirma que la cuantización de 4 bits ahorra un 75 % de memoria y que sus notebooks permiten hacer fine-tuning con solo 3 GB de VRAM.',
+          'El fine-tuning completo actualiza todos los pesos y necesita mucha más memoria. Úsalo solo si los adaptadores LoRA entrenados con tus datos no alcanzan tu objetivo en una prueba con datos reservados.',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'Convertir el modelo fusionado a GGUF',
+        content: [
+          'Ejecuta estos comandos en una shell. Requisitos previos: git, Python 3 y pip están instalados, y una carpeta llamada merged-model junto al lugar donde los ejecutas contiene los pesos safetensors fusionados y los archivos del tokenizer.',
+          '`convert_hf_to_gguf.py` acepta para `--outtype` los valores f32, f16, bf16, q8_0, tq1_0, tq2_0 y auto. No puede escribir Q4_K_M: convierte primero a bf16 y cuantiza en el paso siguiente.',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'Cuantizar el GGUF con llama-quantize',
+        content: [
+          'Ejecuta estos comandos desde la carpeta llama.cpp creada en el paso anterior. Requisitos previos: CMake y un compilador de C++ están instalados.',
+          'La herramienta de cuantización de llama.cpp toma un GGUF de alta precisión como F32 o BF16 y escribe un archivo cuantizado más pequeño. Su README señala que la cuantización puede causar cierta pérdida de precisión, así que prueba el archivo cuantizado y no solo la versión bf16.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Escribir el Modelfile',
+        content: [
+          'Guarda este texto en un archivo llamado Modelfile, dentro de la carpeta que contiene los archivos .gguf (la carpeta superior de llama.cpp). Es sintaxis de Modelfile, no un script de shell.',
+          '`FROM` acepta un nombre de modelo, una ruta .gguf (absoluta o relativa al Modelfile) o un directorio safetensors. Si las respuestas parecen rotas, añade un `TEMPLATE` que coincida con la plantilla de chat usada en el entrenamiento: según Unsloth, las salidas malas o interminables en Ollama suelen venir de una plantilla de chat incorrecta.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Crear y ejecutar el modelo en Ollama',
+        content: [
+          'Ejecuta estos comandos en una shell desde la carpeta que contiene el Modelfile. `cd ..` supone que sigues dentro de la carpeta llama.cpp de los pasos anteriores.',
+          'Ollama sirve su API por defecto en 127.0.0.1, puerto 11434. Si cambias `OLLAMA_HOST` a 0.0.0.0 para acceder desde otras máquinas, cualquiera que alcance ese puerto puede usar la API: la FAQ de Ollama no describe autenticación, así que restringe el puerto con un cortafuegos o una VPN.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'Importar pesos safetensors directamente',
+        content: [
+          'En arquitecturas compatibles puedes omitir la conversión a GGUF: coloca un Modelfile con esta única línea en el directorio de los pesos safetensors (allí usa `FROM .`) y ejecuta `ollama create my-model` desde ese directorio.',
+          'La documentación de Ollama indica que el directorio debe contener pesos de una arquitectura compatible y no da más detalles de compatibilidad, así que consulta la página de importación de Ollama para tu familia de modelos.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'Vía del adaptador: ADAPTER y convert_lora_to_gguf.py',
+        content: [
+          'El analizador de Modelfile de Ollama acepta una instrucción `ADAPTER`, pero la tabla actual de la referencia del Modelfile no la lista y la página de importación no describe la importación de adaptadores, así que verifícala con tu versión de Ollama antes de depender de ella. No hemos probado esta vía.',
+          'llama.cpp incluye `convert_lora_to_gguf.py` (convierte un adaptador LoRA a GGUF, con `--base` apuntando al modelo base) y `llama-export-lora` (aplica adaptadores a un modelo base y exporta el resultado). Un adaptador solo funciona con el modelo base exacto con el que se entrenó.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Las instrucciones del Modelfile de un vistazo',
+        content: [
+          'Según la referencia del Modelfile de Ollama, las instrucciones no distinguen mayúsculas de minúsculas y pueden aparecer en cualquier orden. Solo `FROM` es obligatoria.',
+        ],
+        columns: [
+          'Instrucción',
+          'Qué hace',
+        ],
+        rows: [
+          {
+            "Instrucción": 'FROM',
+            "Qué hace": 'Modelo base, archivo .gguf o carpeta safetensors',
+          },
+          {
+            "Instrucción": 'PARAMETER',
+            "Qué hace": 'Fija un parámetro de ejecución',
+          },
+          {
+            "Instrucción": 'TEMPLATE',
+            "Qué hace": 'Plantilla de prompt completa (sintaxis Go)',
+          },
+          {
+            "Instrucción": 'SYSTEM',
+            "Qué hace": 'Mensaje de sistema usado en la plantilla',
+          },
+          {
+            "Instrucción": 'ADAPTER',
+            "Qué hace": 'Ruta de adaptador LoRA (solo analizador, ver arriba)',
+          },
+          {
+            "Instrucción": 'LICENSE',
+            "Qué hace": 'Texto de licencia del modelo compartido',
+          },
+          {
+            "Instrucción": 'MESSAGE',
+            "Qué hace": 'Historial de conversación predefinido',
+          },
+          {
+            "Instrucción": 'REQUIRES',
+            "Qué hace": 'Versión mínima de Ollama',
+          },
+          {
+            "Instrucción": 'CAPABILITY',
+            "Qué hace": 'Declara una capacidad adicional',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: 'Valores por defecto y el conflicto de la longitud de contexto',
+        content: [
+          'Los valores siguientes son los que lista por defecto la referencia del Modelfile de Ollama. Fija de forma explícita cualquier valor del que dependas.',
+          'La longitud de contexto está documentada dos veces con valores distintos. La página de Ollama sobre longitud de contexto da valores por VRAM: 4k por debajo de 24 GiB, 32k de 24 a 48 GiB y 256k desde 48 GiB. La referencia del Modelfile indica 2048 para `num_ctx`. No des por bueno ninguno: fija `PARAMETER num_ctx` y comprueba con `ollama ps` tras la carga.',
+        ],
+        columns: [
+          'Parámetro',
+          'Valor por defecto documentado',
+        ],
+        rows: [
+          {
+            "Parámetro": 'num_ctx',
+            "Valor por defecto documentado": 'Según la VRAM (ver texto); 2048 en la página Modelfile',
+          },
+          {
+            "Parámetro": 'temperature',
+            "Valor por defecto documentado": '0.8',
+          },
+          {
+            "Parámetro": 'top_k',
+            "Valor por defecto documentado": '40',
+          },
+          {
+            "Parámetro": 'top_p',
+            "Valor por defecto documentado": '0.9',
+          },
+          {
+            "Parámetro": 'min_p',
+            "Valor por defecto documentado": '0.0',
+          },
+          {
+            "Parámetro": 'repeat_penalty',
+            "Valor por defecto documentado": '1.0 (desactivado)',
+          },
+          {
+            "Parámetro": 'repeat_last_n',
+            "Valor por defecto documentado": '64',
+          },
+          {
+            "Parámetro": 'num_predict',
+            "Valor por defecto documentado": '-1 (sin límite)',
+          },
+          {
+            "Parámetro": 'seed',
+            "Valor por defecto documentado": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: 'Preentrenamiento: cuándo está justificado',
+        content: [
+          'El preentrenamiento aprende un modelo a partir de texto en bruto y requiere un corpus muy grande y un clúster de GPU. El artículo de Chinchilla estudia cómo deben escalar juntos el tamaño del modelo y los tokens de entrenamiento para un presupuesto de cómputo dado.',
+          'Considéralo solo si posees un corpus grande que los modelos existentes no cubren, el fine-tuning con LoRA probado con datos reservados no alcanza tu objetivo y puedes financiar el cómputo. De lo contrario, empieza por prompting, un Modelfile, RAG o LoRA.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: 'Evaluar antes de entregar',
+        content: [
+          'Mide el archivo que de verdad vas a ejecutar, no solo la ejecución de entrenamiento.',
+        ],
+        items: [
+          '**Conjunto de prueba reservado:** ejemplos que el modelo nunca vio al entrenar (Unsloth sugiere alrededor del 20 %).',
+          '**Métricas de la tarea:** exactitud, F1 o una lista de comprobación acorde con tu caso de uso.',
+          '**Comparación con el modelo base:** los mismos prompts sobre el modelo base sin cambios.',
+          '**Archivo cuantizado:** vuelve a probar tras la cuantización, porque llama.cpp señala que puede costar precisión.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Errores comunes',
+        items: [
+          '**Pasar q4_k_m al conversor.** `convert_hf_to_gguf.py --outtype` no lo acepta; convierte a bf16 o q8_0 y luego ejecuta `llama-quantize`.',
+          '**Esperar que ollama create cuantice un GGUF.** La página de importación de Ollama dice que no lo hace.',
+          '**Plantilla de chat equivocada.** Una plantilla distinta de la del entrenamiento puede producir texto sin sentido o salidas interminables.',
+          '**Confiar en el contexto por defecto.** Los valores por defecto difieren según la fuente y la VRAM; fija `num_ctx` y comprueba con `ollama ps`.',
+          '**Probar con los datos de entrenamiento.** La pérdida sobre los ejemplos de entrenamiento dice poco sobre entradas nuevas.',
+          '**Usar un adaptador con otro modelo base.** Un adaptador solo encaja con el modelo con el que se entrenó.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Preguntas frecuentes',
+        faqs: [
+          {
+            q: '¿Un Modelfile es lo mismo que el fine-tuning?',
+            a: 'No. Un Modelfile empaqueta un modelo existente con un prompt de sistema, parámetros y, opcionalmente, una plantilla; no entrena nada. El fine-tuning cambia los pesos mediante entrenamiento, y el modelo resultante se importa después en Ollama mediante un Modelfile.',
+          },
+          {
+            q: '¿Cómo importo un modelo GGUF o safetensors en Ollama?',
+            a: 'Para un archivo GGUF, escribe un Modelfile con FROM /ruta/al/archivo.gguf y ejecuta ollama create my-model. Para un directorio safetensors de una arquitectura compatible, usa FROM con la ruta del directorio. Ollama no cuantiza archivos GGUF al importarlos; cuantízalos antes con llama-quantize de llama.cpp.',
+          },
+          {
+            q: '¿Cuántos ejemplos de entrenamiento necesito?',
+            a: 'La guía de Unsloth no da una cifra fija: la calidad y la cantidad de los datos determinan en gran medida el resultado. Empieza con un conjunto pequeño y limpio, reserva alrededor del 20 % para pruebas y añade datos donde la prueba muestre carencias.',
+          },
+          {
+            q: '¿Cuál es la diferencia entre LoRA y el fine-tuning completo?',
+            a: 'LoRA congela los pesos base y entrena pequeñas matrices de bajo rango. El artículo de LoRA indica 10.000 veces menos parámetros entrenables y 3 veces menos memoria de GPU que el fine-tuning completo de GPT-3 175B con Adam. El fine-tuning completo actualiza todos los pesos y necesita mucha más memoria.',
+          },
+          {
+            q: '¿Qué longitud de contexto usará mi modelo personalizado?',
+            a: 'La que fijes. Ollama documenta valores por defecto según la VRAM: 4k por debajo de 24 GiB, 32k desde 24 GiB y 256k desde 48 GiB, mientras que la referencia del Modelfile indica 2048 para num_ctx. Añade PARAMETER num_ctx al Modelfile y comprueba con ollama ps.',
+          },
+          {
+            q: '¿Cuándo vale la pena considerar el preentrenamiento?',
+            a: 'Solo si posees un corpus muy grande que los modelos existentes no cubren, el fine-tuning con LoRA medido con datos reservados no alcanza tu objetivo y puedes financiar un clúster de GPU. En la mayoría de los proyectos, primero van el prompting, RAG o LoRA.',
+          },
+          {
+            q: '¿Qué framework debo usar para el fine-tuning?',
+            a: 'Unsloth, Axolotl y Hugging Face Transformers con PEFT pueden entrenar adaptadores LoRA. Elige el que tenga documentación y soporte de hardware acordes con tu configuración, y revisa las fechas de lanzamiento de la tabla de versiones antes de empezar.',
+          },
+          {
+            q: '¿Puedo compartir o vender mi modelo personalizado?',
+            a: 'Comprueba primero la licencia del modelo base. La ficha de Qwen3-8B indica Apache 2.0; los modelos Llama de Meta usan la licencia comunitaria propia de Meta, cuyo texto fija condiciones para redistribuir derivados. Lee el texto de la licencia en el repositorio del modelo base y refléjalo con exactitud en la línea LICENSE del Modelfile.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: 'Datos de entrenamiento y licencias de modelos',
+        content: [
+          'Esta sección es información general, no asesoramiento jurídico. Las normas varían según el país y el tipo de datos.',
+        ],
+        items: [
+          '**Datos personales:** los ejemplos que contienen datos personales son tratamiento de datos personales según leyes como el RGPD, cuyo artículo 5, apartado 1, letra c, establece la minimización de datos. Elimina o anonimiza lo que el modelo no necesite.',
+          '**Licencias:** el texto de licencia del modelo base rige la distribución de un derivado ajustado o cuantizado; léelo antes de publicar un modelo.',
+          '**Datos sensibles:** consulta a tu contacto jurídico o de cumplimiento antes de entrenar con datos de salud, financieros o de empleados.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: 'Versiones de las herramientas citadas',
+        content: [
+          'Última etiqueta de release de GitHub y su fecha para cada herramienta citada en esta guía.',
+        ],
+        columns: [
+          'Herramienta',
+          'Última release',
+          'Publicada',
+        ],
+        rows: [
+          {
+            Herramienta: '[Ollama](https://github.com/ollama/ollama/releases)',
+            "Última release": 'v0.40.22',
+            Publicada: '5 dic 2026',
+          },
+          {
+            Herramienta: '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "Última release": 'v1.1.1',
+            Publicada: '4 dic 2026',
+          },
+          {
+            Herramienta: '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "Última release": 'v0.1.933-beta',
+            Publicada: '11 dic 2026',
+          },
+          {
+            Herramienta: '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "Última release": 'v0.21.1',
+            Publicada: '27 oct 2026',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Lecturas relacionadas',
+        items: [
+          '[Fine-tuning de LLM locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) -- Entrenamiento LoRA paso a paso.',
+          '[Mejores frameworks de fine-tuning](/es/local-llms/best-llm-fine-tuning-framework-2026) -- Comparativa de Unsloth, Axolotl y otros.',
+          '[Cuantización de modelos locales](/es/local-llms/llm-quantization-explained) -- Qué significan Q4_K_M y otros formatos.',
+          '[Guía de comandos de Ollama](/es/local-llms/ollama-command-guide) -- Todos los comandos de Ollama en un lugar.',
+          '[Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) -- Añadir documentos sin reentrenar.',
+          '[Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) -- Requisitos de GPU, Apple Silicon y CPU.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- Instrucciones, parámetros, valores por defecto y formas de FROM.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- Importación de safetensors y GGUF; sin cuantización al importar GGUF.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- Longitud de contexto por defecto según la VRAM.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- Código fuente que muestra que ADAPTER se analiza.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- Argumentos del conversor y valores de --outtype.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- Uso de llama-quantize y nota sobre la precisión.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- Conversor de adaptador LoRA a GGUF.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- Tasa de aprendizaje, épocas, 3 GB de VRAM, 75 % de memoria y 20 % de prueba.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- Exportación a GGUF y advertencias sobre la plantilla de chat.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- Artículo original de LoRA (factores 10.000 y 3 para GPT-3 175B).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- Escalado del tamaño del modelo y de los tokens de entrenamiento.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- Dirección de enlace por defecto 127.0.0.1:11434 y OLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- El campo de licencia indica Apache 2.0.',
+        ],
       },
     },
-    fr: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Techniques avancées',
-      heroImage: '/images/create-custom-local-models-overview-hero-fr.webp',
-      title: 'Créer des LLMs locaux personnalisés en 2026 : Fine-tuning vs. Pre-training avec Unsloth et Ollama',
-      seoTitle: 'Créer des LLMs locaux 2026 : Fine-Tuning 500 $ vs Pré-entraînement 50K $',
-      intro: 'Créer des LLMs locaux personnalisés signifie affiner un modèle existant ou pré-entraîner à partir de zéro. Le fine-tuning avec LoRA est pratique sur du matériel grand public : 500 exemples, 8 GB VRAM, 1–2 heures, 100–500 €. Le pré-entraînement coûte 50 000–500 000 € et nécessite 10 milliards+ tokens — justifié uniquement pour les besoins propriétaires rares. Ce guide couvre les deux approches : le chemin de fine-tuning en 7 étapes avec Unsloth, la matrice de décision fine-tuning vs. pré-entraînement vs. RAG, et le déploiement sur Ollama.',
-      metaDescription: 'Fine-tuner Llama 3.1 8B avec LoRA : 500 exemples, 8 Go VRAM, 1–2h, 100–500 $. Pré-entraînement : 10B+ tokens, semaines, 50K–500K $. Matrice de décision + Ollama.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: 'Créer des LLMs locaux personnalisés signifie affiner un modèle existant ou pré-entraîner à partir de zéro. Le fine-tuning avec LoRA est pratique sur du matériel grand public : 500 exemples, 8 GB VRAM, 1–2 heures, 100–500 €.',
-      audience: 'Ingénieurs déployant des LLMs locaux en production ou environnements d\'entreprise',
-      readTime: '12 min de lecture',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'création de modèle',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Créer des LLMs locaux personnalisés en 2026 : Fine-tuning vs. Pre-training',
-        description: 'Fine-tuner un modèle 7B avec LoRA : 500 exemples, 8 GB VRAM, 1–2 heures, 100–500 €. Pre-training : 10B+ tokens, 50 000–500 000 €.',
-        author: {
-          '@type': 'Person',
-          name: 'Hans Kuepper',
-          url: 'https://www.promptquorum.com/about',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        inLanguage: 'fr',
-        url: 'https://www.promptquorum.com/fr/local-llms/create-custom-local-models',
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'Fine-tuning LLM personnalisé' },
-          { '@type': 'Thing', 'name': 'Adaptation domaine LoRA' },
-          { '@type': 'Thing', 'name': 'Fine-tuning Unsloth' },
-          { '@type': 'Thing', 'name': 'Coût pre-training vs fine-tuning' },
-          { '@type': 'Thing', 'name': 'Déploiement GGUF Ollama' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro'],
-        },
+  },
+  ar: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-ar.webp',
+    title: 'إنشاء نماذج LLM محلية مخصصة 2026: الضبط الدقيق وGGUF وOllama',
+    seoTitle: 'نموذج LLM محلي مخصص: ضبط دقيق وGGUF وModelfile',
+    intro: 'يُنشأ نموذج LLM محلي مخصص بإحدى ثلاث طرق: ملف Modelfile يغيّر سلوك نموذج موجود، أو ضبط دقيق (fine-tuning) يغيّر أوزانه، أو تدريب مسبق (pre-training) يبني نموذجًا جديدًا من الصفر. يغطي هذا الدليل المسار العملي: الضبط الدقيق بتقنية LoRA، ثم الدمج، ثم التحويل إلى GGUF باستخدام llama.cpp، ثم التكميم، وتشغيل النتيجة في [Ollama](https://ollama.com/) عبر Modelfile.',
+    metaDescription: 'أنشئ نموذج LLM محليًا: ضبط دقيق بـ LoRA وتحويل إلى GGUF عبر llama.cpp وتكميم وتشغيل في Ollama عبر Modelfile. الأوامر وفق الوثائق الرسمية.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'يُنشأ نموذج LLM محلي مخصص بإحدى ثلاث طرق: ملف Modelfile يغيّر سلوك نموذج موجود، أو ضبط دقيق يغيّر أوزانه، أو تدريب مسبق يبني نموذجًا جديدًا من الصفر. في معظم المشاريع يكون المسار العملي هو الضبط الدقيق بتقنية LoRA، ثم دمج المحوّل، ثم التحويل إلى GGUF عبر llama.cpp، ثم التكميم بأداة llama-quantize، ثم تشغيل الملف في Ollama عبر Modelfile.',
+    audience: 'مهندسون يبنون نماذج LLM محلية مخصصة للإنتاج أو للاستخدام الداخلي',
+    readTime: '12 دقائق للقراءة',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: 'النقاط الرئيسية',
+        anchor: '#key-takeaways',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'fr',
-        mainEntity: [
+      {
+        label: 'أساليب التخصيص',
+        anchor: '#approaches',
+      },
+      {
+        label: 'مسار الضبط الدقيق',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA مقابل الضبط الكامل',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'التحويل إلى GGUF',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'تكميم GGUF',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'كتابة Modelfile',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: 'الإنشاء والتشغيل',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'استيراد Safetensors',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'مسار المحوّل',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'تعليمات Modelfile',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'القيم الافتراضية للمعاملات',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: 'أساسيات التدريب المسبق',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: 'التقييم',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'أخطاء شائعة',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'الأسئلة الشائعة',
+        anchor: '#faq',
+      },
+      {
+        label: 'البيانات والتراخيص',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'إصدارات الأدوات',
+        anchor: '#tool-versions',
+      },
+      {
+        label: 'قراءات ذات صلة',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            'name': 'Le fine-tuning peut-il égaler la qualité d\'un modèle pré-entraîné ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Les modèles fine-tunés peuvent surpasser modèle base votre domaine spécifique, mais ne correspondent pas largeur connaissance modèle pré-entraîné plus grand. Llama 3.1 8B fine-tuné sur documents juridiques surpassera Llama 3.3 70B sur tâches juridiques, mais sous-performera sur connaissances générales. Fine-tuner quand précision domaine compte plus que largeur.',
-            },
+            type: 'one-sentence',
+            text: 'يغلّف ملف Modelfile نموذجًا موجودًا مع موجّه نظام ومعاملات وقالب، ويغيّر الضبط الدقيق بتقنية LoRA أوزانه، ويبني التدريب المسبق نموذجًا جديدًا من الصفر؛ وفي معظم المشاريع يكون المسار العملي: ضبط LoRA، ثم تحويل GGUF بواسطة llama.cpp، ثم التكميم بـ llama-quantize، ثم ollama create.',
           },
           {
-            '@type': 'Question',
-            'name': 'Combien de données me dois-je utiliser pour fine-tuner efficacement ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Minimum 500–1 000 exemples modèle utilisable ; 5 000+ qualité production. Qualité données compte plus quantité — 1 000 exemples haute qualité dépassent 50 000 faible qualité. Utilisez LoRA petits ensembles (500–2 000 exemples) et fine-tuning complet seulement 10 000+ exemples.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quelle est la différence entre LoRA et le fine-tuning complet ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LoRA (Low-Rank Adaptation) met à jour seulement 1–2% poids modèle, le rendant 4× plus rapide et nécessitant 80–90% moins VRAM. Fine-tuning complet met à jour tous poids et offre meilleurs résultats marginaux (~2–5% amélioration) mais nécessite calcul significatif. Utilisez LoRA plupart projets ; fine-tuning complet seulement budget.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quand devrais-je considérer le pre-training au lieu du fine-tuning ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Seulement si : (1) vous avez >10 milliards tokens données uniques, (2) fine-tuning échoue régulièrement atteindre votre cible précision, (3) budget >50 000 €, (4) vous avez besoin modèle propriétaire avantage compétitif. Pour 99% organisations, fine-tuning est le bon choix.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment évaluer si mon modèle personnalisé est prêt production ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Testez sur 3 dimensions : (1) Métriques spécifiques tâche (précision, F1, BLEU), (2) Comparaison benchmark (exécutez sur MMLU ou HumanEval pour comparer modèle base), (3) Métriques métier (améliore-t-il vraiment résultats ?). Si votre modèle fine-tuné surpasse modèle base 5–10% votre tâche, c\'est prêt production.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Puis-je combiner fine-tuning et prompt engineering pour meilleurs résultats ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui — c\'est meilleure pratique. Fine-tuning gère changements structurels (langage domaine, format) ; prompt engineering gère cas spécifiques. Modèle juridique fine-tuné + bonne ingénierie prompt surpassera l\'un ou l\'autre seul. Commencez optimisation prompt (gratuit), puis fine-tuning si nécessaire.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quel framework devrais-je utiliser pour fine-tuning ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Unsloth (jusqu\'à 2× plus rapide, [selon unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexible), et Hugging Face Transformers (officiel, très documenté) sont options principales. Unsloth recommandé pour vitesse ; Axolotl pour configurations multi-GPU. Tous supportent LoRA et fonctionnent avec Ollama déploiement.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment savoir si pre-training vaut le coût ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Faites ce calcul : (1) Estimez écart qualité fine-tuning votre tâche (ex. fine-tuning atteint 85%, pre-training pourrait 92%). (2) Quantifiez valeur métier par point précision (ex. +1% = 10 000€ revenue). (3) Si (50 000€ coût pre-training) < (valeur 7% amélioration), pré-entraîner. Sinon, fine-tuner.',
-            },
+            type: 'plain-terms',
+            text: 'لا تحتاج إلى تدريب أي شيء للحصول على نموذج Ollama مخصص: يستطيع Modelfile ضبط موجّه نظام ومعاملات على نموذج لديك أصلًا. لا تدرّب إلا إذا كان على النموذج أن يتعلم بياناتك أو أسلوبك أو صيغة إخراجك. بعد التدريب يجب تحويل النموذج إلى GGUF وتكميمه كي يشغّله Ollama كملف واحد.',
           },
         ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Comment créer et déployer un LLM local personnalisé',
-        inLanguage: 'fr',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': 'Collectez 500–5 000 exemples spécifiques au domaine', 'text': 'Chaque exemple = entrée + sortie attendue au format JSON/JSONL' },
-          { '@type': 'HowToStep', 'position': 2, 'name': 'Choisissez modèle base (Llama 3.1 8B ou Qwen3 8B)', 'text': 'Utilisez variante instruction-tuned meilleurs résultats' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Entraînez avec LoRA via Unsloth (4× plus rapide)', 'text': 'lora_r=16, learning_rate=2e-4, 3 epochs, 8 GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': 'Évaluez sur ensemble test détenu', 'text': 'Mesurez précision, F1, ou métriques spécifiques tâche sur données non vues' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'Fusionnez adaptateur LoRA dans modèle base', 'text': 'model.merge_and_unload() crée fichier modèle unique' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'Convertissez en GGUF et quantifiez', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'Déployez sur Ollama', 'text': 'Créez Modelfile avec FROM ./model.gguf, puis ollama create my-model -f Modelfile' },
+        items: [
+          '**Modelfile:** يبني الأمر `ollama create` نموذجًا مسمّى من سطر `FROM` وأسطر اختيارية `PARAMETER` و`TEMPLATE` و`SYSTEM`. ولا يدرّب النموذج.',
+          '**الضبط الدقيق:** تدرّب LoRA أوزان محوّل صغيرة على أمثلتك؛ وتوثّق Unsloth إمكانية الضبط الدقيق بذاكرة VRAM لا تتجاوز 3 GB عبر دفاترها.',
+          '**التصدير:** يكتب `convert_hf_to_gguf.py` ملفات f32 أو f16 أو bf16 أو q8_0؛ وللحصول على Q4_K_M شغّل `llama-quantize` بعد ذلك. لا يكمّم Ollama ملفات GGUF أثناء الاستيراد.',
+          '**السياق:** اضبط `num_ctx` صراحةً. توثّق Ollama القيمة 4k تحت 24 GiB من VRAM و32k من 24 GiB و256k من 48 GiB، بينما يذكر مرجع Modelfile القيمة 2048.',
+          '**التدريب المسبق:** يتطلب مجموعة بيانات ضخمة جدًا وعنقود GPU؛ جرّب أولًا الموجّهات وRAG وLoRA.',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'fr',
-        url: 'https://www.promptquorum.com/fr/local-llms/create-custom-local-models',
-        name: 'Approches LLM Personnalisées : Matrice de Décision',
-        numberOfItems: 3,
-        itemListElement: [
+      approaches: {
+        id: 'approaches',
+        title: 'أساليب التخصيص: Modelfile وRAG وLoRA والتدريب المسبق',
+        content: [
+          'ابدأ بأرخص أسلوب يستطيع حل المشكلة. كل صف يلي في الجدول يغيّر جزءًا أكبر من النظام ويتطلب بيانات وقدرة حوسبة أكثر.',
+        ],
+        columns: [
+          'الأسلوب',
+          'ما الذي يتغير',
+          'المتطلبات',
+          'الأنسب لـ',
+        ],
+        rows: [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Fine-Tuning (Recommandé)',
-            description: 'Affinez un modèle existant avec 500–5 000 exemples spécifiques au domaine. Coût : 100–500 €, Temps : 1–4 heures, VRAM : 8 GB. L\'approche la plus pratique pour la plupart des organisations disposant de données spécifiques à leur domaine.',
+            "الأسلوب": 'Modelfile (SYSTEM، PARAMETER)',
+            "ما الذي يتغير": 'التعليمات والإعدادات',
+            "المتطلبات": 'نموذج أساسي',
+            "الأنسب لـ": 'النبرة والصيغة والقواعد الثابتة',
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (Gratuit)',
-            description: 'Retrieval-Augmented Generation : aucun entraînement requis. Coût : 0 €, Temps : immédiat, VRAM : minimal. Meilleur pour itération rapide et organisations sans données d\'entraînement étiquetées.',
+            "الأسلوب": 'RAG',
+            "ما الذي يتغير": 'مستندات تُضاف إلى الموجّه',
+            "المتطلبات": 'نموذج تضمين، فهرس بحث',
+            "الأنسب لـ": 'حقائق كثيرة التغيّر',
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Pré-Entraînement (Rare)',
-            description: 'Entraîner de zéro sur 100B+ tokens données brutes. Coût : 50 000–500 000 €, Temps : semaines–mois, VRAM : 100+ GB. Uniquement justifié pour modèles propriétaires budgets massifs.',
+            "الأسلوب": 'ضبط LoRA / QLoRA',
+            "ما الذي يتغير": 'أوزان محوّل صغيرة',
+            "المتطلبات": 'أمثلة، وحدة GPU واحدة',
+            "الأنسب لـ": 'الأسلوب والصيغة ومصطلحات المجال',
+          },
+          {
+            "الأسلوب": 'ضبط دقيق كامل',
+            "ما الذي يتغير": 'جميع أوزان النموذج',
+            "المتطلبات": 'ذاكرة GPU أكبر بكثير',
+            "الأنسب لـ": 'حين لا تكفي LoRA',
+          },
+          {
+            "الأسلوب": 'تدريب مسبق',
+            "ما الذي يتغير": 'نموذج أساسي جديد',
+            "المتطلبات": 'بيانات ضخمة، عنقود GPU',
+            "الأنسب لـ": 'بناء نماذج أساسية جديدة',
           },
         ],
       },
-      toc: [
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'Fine-Tuning vs Pre-Training', anchor: '#finetuning-vs-pretraining' },
-        { label: 'Chemin Fine-Tuning', anchor: '#finetuning-path' },
-        { label: 'LoRA vs Fine-Tuning Complet', anchor: '#lora-vs-full-finetuning' },
-        { label: 'Exigences VRAM', anchor: '#vram-requirements-finetuning' },
-        { label: 'Déploiement Ollama', anchor: '#ollama-deployment' },
-        { label: 'Bases Pre-Training', anchor: '#pretraining-basics' },
-        { label: 'Matrice de Décision', anchor: '#decision-matrix' },
-        { label: 'Stratégies Adaptation Domaine', anchor: '#domain-adaptation' },
-        { label: 'Métriques Évaluation', anchor: '#evaluation' },
-        { label: 'Erreurs Courantes', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Lectures Connexes', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: 'Le diaporama couvre : analyse fine-tuning vs pre-training, chemin 7 étapes Unsloth, déploiement GGUF, métriques prêt production. Téléchargez comme carte référence fine-tuning LLM personnalisé.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "Créer un LLM local personnalisé signifie soit affiner un modèle existant avec LoRA (500 exemples, 8 Go de VRAM, 1-2 heures, 100-500 €) soit pré-entraîner à partir de zéro (50 000-500 000 €, plus de 10 milliards de tokens) -- le fine-tuning est le choix pratique pour presque tout le monde, tandis que le pré-entraînement ne se justifie que pour des besoins propriétaires rares." },
-            { type: 'plain-terms', text: "La plupart des gens qui veulent un modèle d'IA personnalisé devraient faire du fine-tuning, pas du pré-entraînement. Le fine-tuning prend un modèle existant et l'oriente vers vos données ou votre style spécifique avec quelques centaines d'exemples, sur un seul GPU grand public, en un après-midi. Le pré-entraînement construit un modèle à partir de rien et coûte autant qu'une maison -- cela n'a de sens que si vous avez un besoin vraiment unique qu'aucun modèle existant ne peut satisfaire par adaptation." },
-          ],
-          items: [
-            '**Fine-tuning (recommandé) :** 8 GB VRAM, 500+ exemples d\'entraînement, 1-4 heures. Coût : 100-500 €.',
-            '**Pre-training :** 8+ GPUs, 100B+ tokens, semaines d\'entraînement. Coût : 50 000-500 000 €.',
-            'Plupart organisations devraient fine-tuner, pas pre-trainer. Rendements décroissants pre-training personnalisé.',
-            'Meilleure approche : Commencez fine-tuning données domaine, puis évaluez si pre-training justifié.',
-            'Avril 2026, pre-training rarement justifié sauf si vous avez besoin modèle propriétaire.',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: 'Fine-Tuning vs Pre-Training',
-          rows: [
-            { 'Aspect': 'Temps entraînement', 'Fine-Tuning': '1-4 heures', 'Pre-Training': 'Semaines-mois' },
-            { 'Aspect': 'VRAM requis', 'Fine-Tuning': '8 GB', 'Pre-Training': '100+ GB (multi-GPU)' },
-            { 'Aspect': 'Données requises', 'Fine-Tuning': '500-5k exemples', 'Pre-Training': '100B+ tokens' },
-            { 'Aspect': 'Coût', 'Fine-Tuning': '100-500 €', 'Pre-Training': '50 000-500 000 €' },
-            { 'Aspect': 'Personnalisation', 'Fine-Tuning': 'Connaissance domaine', 'Pre-Training': 'Modèle propriétaire' },
-            { 'Aspect': 'Quand l\'utiliser', 'Fine-Tuning': '99% cas', 'Pre-Training': 'Besoins spécialisés rares' },
-          ],
-          columns: ['Aspect', 'Fine-Tuning', 'Pre-Training'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-fr.svg',
-          imageCaption: 'Fine-tuning (1–4 heures, 100–500 €, 8 GB VRAM) vs pre-training (semaines–mois, 50 000–500 000 €, 100+ GB) : comparaison temps, coût, exigences données et quand utiliser chaque approche.',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: 'Chemin Fine-Tuning (Recommandé)',
-          numberedItems: [
-            'Collectez 500-5 000 exemples spécifiques domaine (qualité importe).',
-            'Choisissez modèle base (Llama 3.1 8B, Qwen 7B, etc.).',
-            'Utilisez LoRA entraînement efficace (4× plus rapide, même qualité).',
-            'Entraînez 3-5 epochs sur GPU.',
-            'Évaluez sur ensemble test (précision, rappel, métriques personnalisées).',
-            'Fusionnez adaptateur LoRA dans modèle base.',
-            'Déployez comme modèle production.',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-fr.svg',
-          imageCaption: 'Workflow fine-tuning 7 étapes : collecter données → choisir modèle base → entraîner LoRA (3–5 epochs, 8 GB VRAM) → évaluer → fusionner → convertir GGUF → déployer Ollama. Temps total : 1–4 heures.',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA vs Fine-Tuning Complet : Lequel Choisir ?',
-          content: [
-            'LoRA (Low-Rank Adaptation) met à jour seulement 1–2% poids modèle, le rendant 4× plus rapide et nécessitant 80–90% moins VRAM que fine-tuning complet. Fine-tuning complet met à jour tous poids et offre meilleurs résultats marginaux (2–5% amélioration précision) mais nécessite 64+ GB VRAM compute significatif.',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-fr.svg',
-          imageCaption: 'LoRA (4× plus rapide, 8 GB VRAM, 95–98% précision) vs fine-tuning complet (vitesse baseline, 64+ GB VRAM, +2–5% gain) : tradeoff vitesse-précision exigences VRAM comparaison.',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: 'Exigences VRAM par Taille Modèle',
-          content: [
-            'Pas tous modèles correspondent 8 GB VRAM pour LoRA fine-tuning. Voici ce que vous pouvez exécuter :',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-fr.svg',
-          imageCaption: 'Compatibilité VRAM fine-tuning : modèles 3B–8B ✓ travaillent sur 8 GB, 13B ✓ travaille mais serré, 32B nécessite 64+ GB, 70B non faisable. LoRA ajoute ~25% surcharge entraînement batch.',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: 'Déployez Votre Modèle Personnalisé sur Ollama',
-          content: [
-            'Après fusionner adaptateur LoRA, déployez sur Ollama en 3 étapes :',
-          ],
-          numberedItems: [
-            '**Étape 1 — Exportez vers GGUF :** Utilisez script conversion llama.cpp pour convertir modèle fusionné format PyTorch/safetensors vers GGUF. Essentiel compatibilité Ollama llama.cpp.\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**Étape 2 — Créez Ollama Modelfile :** Définissez system prompt, paramètres, settings inférence modèle.\n```\nFROM ./my-custom-model.gguf\nSYSTEM "Vous êtes expert [votre domaine]..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**Étape 3 — Enregistrez exécutez :** Chargez votre modèle Ollama accès local ou API.\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\nVotre modèle fine-tuné maintenant accessible via API compatible OpenAI Ollama localhost:11434 — identique tout modèle Ollama standard. Utilisez avec Continue.dev, Open WebUI, ou votre application via SDK OpenAI Python/Node.js.',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: 'Pre-Training : Quand et Pourquoi',
-          content: [
-            '**Pre-training signifie apprendre données brutes (livres, documents, code).** Justifié seulement si :',
-            '1. Vous avez >10 milliards tokens données uniques, précieuses.',
-            '2. Modèles pré-entraînés échouent régulièrement votre domaine.',
-            '3. Budget >50 000 € (coût réaliste).',
-            '4. Vous avez besoin modèle propriétaire (avantage compétitif).',
-            'Exemple : Entreprise génomique avec 500GB données recherche privées pourrait justifier pre-training personnalisé.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: 'Matrice Décision : Quelle Approche Utiliser ?',
-          content: [
-            'Trois approches principales existent modèles personnalisés. Choisissez selon vos données, budget, timeline :',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-fr.svg',
-          imageCaption: 'Matrice décision : utilisez RAG pas données entraînement (0 €), fine-tuning si 500+ exemples (100–500 €, 1–4 heures), ou pre-training si 100B+ tokens (50 000–500 000 €, semaines–mois).',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: 'Stratégies Adaptation Domaine',
-          content: [
-            '**Sans pre-training complet, améliorez performance modèle votre domaine :**',
-          ],
-          items: [
-            '**Pre-training continuée :** Prenez modèle base, entraînez données domaine (10B+ tokens). Moins cher que pre-training complet.',
-            '**LoRA fine-tuning :** Plus pratique. Tune sur 500+ exemples.',
-            '**Prompt engineering :** Créez prompts. Gratuit, mais limité.',
-            '**RAG :** Récupérez documents, fournissez contexte. Travaille sans retraining.',
-            '**Ensemble :** Combinez modèles multiples.',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: 'Métriques Évaluation',
-          content: [
-            'Mesurez qualité modèle :',
-          ],
-          items: [
-            '**Métriques spécifiques tâche :** Précision, score F1, BLEU (génération texte).',
-            '**Tests benchmark :** Exécutez sur benchmarks standards (MMLU, HumanEval).',
-            '**Évaluation humaine :** Scoring manuel (consomme temps mais précis).',
-            '**Métriques métier :** Le modèle améliore-t-il vraiment résultats métier ?',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erreurs Courantes',
-          items: [
-            '**Pre-training données insuffisantes.** <10B tokens compute gaspillé. Fine-tuner plutôt.',
-            '**Pas évaluer correctement.** Loss entraînement seul trompeur. Testez données non vues.',
-            '**Attendre modèle personnalisé correspondre GPT-4.** Écart modèles ouverts vs frontier models grand.',
-            '**Ignorer coûts inférence.** Plus grands modèles personnalisés = coûts inférence plus élevés. Considérez tradeoff.',
-            '**Sauter étape conversion GGUF.** Après fine-tuning Unsloth ou HuggingFace, modèle format PyTorch/safetensors. Ollama llama.cpp requièrent GGUF. Utilisez llama.cpp `convert_hf_to_gguf.py` convertir. Sans cette étape, modèle fine-tuné ne peut pas exécuter Ollama, LM Studio, ou moteur inférence basé GGUF. Toujours quantifiez pendant conversion (Q4_K_M recommandé) réduire taille fichier 3–4×.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Questions Fréquemment Posées',
-          faqs: [
-            { q: 'Le fine-tuning peut-il égaler la qualité d\'un modèle pré-entraîné ?', a: 'Les modèles fine-tunés peuvent surpasser modèle base votre domaine spécifique, mais ne correspondent pas largeur connaissance modèle pré-entraîné plus grand. Llama 3.1 8B fine-tuné sur documents juridiques surpassera Llama 3.3 70B sur tâches juridiques, mais sous-performera sur connaissances générales. Fine-tuner quand précision domaine compte plus que largeur.' },
-            { q: 'Combien de données me dois-je utiliser pour fine-tuner efficacement ?', a: 'Minimum 500–1 000 exemples modèle utilisable ; 5 000+ qualité production. Qualité données compte plus quantité — 1 000 exemples haute qualité dépassent 50 000 faible qualité. Utilisez LoRA petits ensembles (500–2 000 exemples) et fine-tuning complet seulement 10 000+ exemples.' },
-            { q: 'Quelle est la différence entre LoRA et le fine-tuning complet ?', a: 'LoRA (Low-Rank Adaptation) met à jour seulement 1–2% poids modèle, le rendant 4× plus rapide et nécessitant 80–90% moins VRAM. Fine-tuning complet met à jour tous poids et offre meilleurs résultats marginaux (~2–5% amélioration) mais nécessite calcul significatif. Utilisez LoRA plupart projets ; fine-tuning complet seulement budget.' },
-            { q: 'Quand devrais-je considérer le pre-training au lieu du fine-tuning ?', a: 'Seulement si : (1) vous avez >10 milliards tokens données uniques, (2) fine-tuning échoue régulièrement atteindre votre cible précision, (3) budget >50 000 €, (4) vous avez besoin modèle propriétaire avantage compétitif. Pour 99% organisations, fine-tuning est le bon choix.' },
-            { q: 'Comment évaluer si mon modèle personnalisé est prêt production ?', a: 'Testez sur 3 dimensions : (1) Métriques spécifiques tâche (précision, F1, BLEU), (2) Comparaison benchmark (exécutez sur MMLU ou HumanEval pour comparer modèle base), (3) Métriques métier (améliore-t-il vraiment résultats ?). Si votre modèle fine-tuné surpasse modèle base 5–10% votre tâche, c\'est prêt production.' },
-            { q: 'Puis-je combiner fine-tuning et prompt engineering pour meilleurs résultats ?', a: 'Oui — c\'est meilleure pratique. Fine-tuning gère changements structurels (langage domaine, format) ; prompt engineering gère cas spécifiques. Modèle juridique fine-tuné + bonne ingénierie prompt surpassera l\'un ou l\'autre seul. Commencez optimisation prompt (gratuit), puis fine-tuning si nécessaire.' },
-            { q: 'Quel framework devrais-je utiliser pour fine-tuning ?', a: 'Unsloth (jusqu\'à 2× plus rapide, [selon unsloth.ai](https://github.com/unslothai/unsloth)), Axolotl (flexible), et Hugging Face Transformers (officiel, très documenté) sont options principales. Unsloth recommandé pour vitesse ; Axolotl pour configurations multi-GPU. Tous supportent LoRA et fonctionnent avec Ollama déploiement.' },
-            { q: 'Comment savoir si pre-training vaut le coût ?', a: 'Faites ce calcul : (1) Estimez écart qualité fine-tuning votre tâche (ex. fine-tuning atteint 85%, pre-training pourrait 92%). (2) Quantifiez valeur métier par point précision (ex. +1% = 10 000€ revenue). (3) Si (50 000€ coût pre-training) < (valeur 7% amélioration), pré-entraîner. Sinon, fine-tuner.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Considérations Régionales pour Modèles Personnalisés',
-          content: [
-            '**Modèles personnalisés présentent implications privacy données et conformité réglementaire varient par région. Avant déployer modèle fine-tuné ou pré-entraîné, comprenez exigences conformité régionale :**',
-          ],
-          items: [
-            '**Europe (RGPD) :** Fine-tuning modèle données personnelles requiert consentement sujets données et accords traitement documentés. RGPD Article 5 (minimisation données) suggère fine-tuning données anonymisées ou synthétiques si possible. Modèles pré-entraînés données non-UE peuvent requérir gouvernance supplémentaire avant déploiement régions UE.',
-            '**Japon (APPI) :** Loi Protection Informations Personnelles Japon requiert consentement explicite pour entraînement données personnelles. Modèles personnalisés services santé ou financiers requièrent résidence données (traitement doit occurrence au Japon). Considérez fine-tuning on-premises et déploiement.',
-            '**Chine (DSL + CAC) :** Loi Sécurité Données Chine et règles Administration Cyberespace requièrent traitement local données personnelles et industrielles. Modèles personnalisés entraînés données chinoises doivent entraînés infrastructure chinoise. Modèles pré-entraînement pour déploiement Chine requièrent enregistrement CAC.',
-            '**États-Unis :** Pas régulation LLM fédérale (août 2026). Règles niveau état varient ; lois Californie focus transparence algorithmique. Pour modèles finance/santé, organismes réglementaires (SEC, FDA, CMS) peuvent imposer exigences documentation. Considérez pistes audit pour changements modèle.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectures Connexes',
-          items: [
-            '[Fine-Tuning LLMs Locaux LoRA](/fr/local-llms/fine-tuning-local-llms-lora) -- Guide étape par étape fine-tuning efficace.',
-            '[Meilleurs LLMs Locaux 2026](/fr/local-llms/best-local-llms-2026) -- Modèles base recommandés fine-tuning.',
-            '[Quantification Modèles Locaux](/fr/local-llms/llm-quantization-explained) -- Réduisez taille modèle sans perdre qualité.',
-            '[Guide Matériel LLM Local](/fr/local-llms/local-llm-hardware-guide) -- GPU, Apple Silicon, exigences CPU.',
-            'Comment Évaluer LLMs Locaux -- Benchmarking frameworks test.',
-            '[Guide Prompt Engineering](/fr/prompt-engineering) -- Approche alternative sans retraining modèles.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- Allocation calcul optimale entraînement inférence.',
-            '[Instruction Tuning Survey](https://arxiv.org/abs/2308.10792) -- Revue exhaustive approches fine-tuning.',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- Méthode fine-tuning efficace.',
-            '[Guide Fine-Tuning Hugging Face](https://huggingface.co/docs/transformers/training) -- Documentation fine-tuning officielle.',
-          ],
-        },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'مسار الضبط الدقيق باستخدام LoRA',
+        numberedItems: [
+          'اجمع أمثلة بالصيغة التي يتوقعها نموذجك (المدخل مع الإجابة المطلوبة) ونظّفها: جودة البيانات تشكّل النتيجة إلى حد كبير.',
+          'اختر نموذجًا أساسيًا من نوع instruct يسمح ترخيصه باستخدامك، ودوّن اسمه الدقيق وقالب المحادثة الخاص به.',
+          'احتفظ بنحو 20% من الأمثلة كمجموعة اختبار (النسبة التي تقترحها Unsloth للاختبار).',
+          'درّب محوّل LoRA، مثلًا باستخدام [Unsloth](https://unsloth.ai/) أو Axolotl أو Hugging Face Transformers مع PEFT. تذكر Unsloth معدل تعلّم افتراضيًا هو 2e-4 وتوصي بـ 1-3 حقب (epochs) للحد من فرط التخصيص.',
+          'قيّم المحوّل على مجموعة الاختبار المحجوزة وقارنه بالنموذج الأساسي غير المعدّل بالموجّهات نفسها.',
+          'ادمج المحوّل في النموذج الأساسي واحفظ أوزان safetensors بدقة 16 بت (مثلًا باستخدام `merge_and_unload()` في PEFT أو خيار الحفظ المدمج في إطار العمل لديك).',
+          'حوّل النموذج المدمج إلى GGUF وكمّمه ثم استورده في Ollama (الأقسام التالية).',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA مقابل الضبط الدقيق الكامل',
+        content: [
+          'تجمّد LoRA الأوزان الأصلية وتدرّب بدلًا منها مصفوفات صغيرة منخفضة الرتبة. تفيد ورقة LoRA بأنها، مقارنة بالضبط الدقيق لنموذج GPT-3 175B باستخدام Adam، تخفض المعاملات القابلة للتدريب بمقدار 10,000 مرة وذاكرة GPU بمقدار 3 مرات؛ وتختلف الوفورات في النماذج الصغيرة.',
+          'تضيف QLoRA تكميمًا بدقة 4 بت للأوزان الأساسية المجمّدة. تذكر Unsloth أن التكميم بـ 4 بت يوفر 75% من الذاكرة وأن دفاترها تتيح الضبط الدقيق بذاكرة VRAM لا تتجاوز 3 GB.',
+          'يحدّث الضبط الدقيق الكامل كل وزن ويحتاج إلى ذاكرة أكبر بكثير. استخدمه فقط إذا لم تبلغ محوّلات LoRA المدرَّبة على بياناتك هدفك في اختبار على بيانات محجوزة.',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'تحويل النموذج المدمج إلى GGUF',
+        content: [
+          'شغّل هذه الأوامر في الطرفية (shell). الشروط المسبقة: تثبيت git وPython 3 وpip، ووجود مجلد باسم merged-model بجوار مكان التشغيل يحوي أوزان safetensors المدمجة وملفات المحلّل اللغوي (tokenizer).',
+          'يقبل `convert_hf_to_gguf.py` للخيار `--outtype` القيم f32 وf16 وbf16 وq8_0 وtq1_0 وtq2_0 وauto. ولا يستطيع كتابة Q4_K_M: حوّل أولًا إلى bf16 ثم كمّم في الخطوة التالية.',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'تكميم GGUF باستخدام llama-quantize',
+        content: [
+          'شغّل هذه الأوامر من مجلد llama.cpp الذي أُنشئ في الخطوة السابقة. الشروط المسبقة: تثبيت CMake ومترجم C++.',
+          'تأخذ أداة التكميم في llama.cpp ملف GGUF عالي الدقة مثل F32 أو BF16 وتكتب ملفًا مكمَّمًا أصغر. يذكر ملف README أن التكميم قد يسبب بعض فقدان الدقة، لذا اختبر الملف المكمَّم وليس نسخة bf16 فقط.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'كتابة Modelfile',
+        content: [
+          'احفظ هذا النص في ملف باسم Modelfile داخل المجلد الذي يحوي ملفات .gguf (المجلد الأب لمجلد llama.cpp). هذه صياغة Modelfile وليست سكربت shell.',
+          'يقبل `FROM` اسم نموذج أو مسار .gguf (مطلقًا أو نسبةً إلى Modelfile) أو مجلد safetensors. إذا بدت الإجابات معطوبة فأضف `TEMPLATE` يطابق قالب المحادثة المستخدم في التدريب: تقول Unsloth إن المخرجات الرديئة أو اللانهائية في Ollama تنشأ عادةً من قالب محادثة غير صحيح.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'إنشاء النموذج وتشغيله في Ollama',
+        content: [
+          'شغّل هذه الأوامر في الطرفية من المجلد الذي يحوي Modelfile. يفترض `cd ..` أنك ما زلت داخل مجلد llama.cpp من الخطوات السابقة.',
+          'يقدّم Ollama واجهة API افتراضيًا على 127.0.0.1 والمنفذ 11434. إذا غيّرت `OLLAMA_HOST` إلى 0.0.0.0 للوصول من أجهزة أخرى، فبإمكان أي شخص يصل إلى هذا المنفذ استخدام الواجهة: لا تصف الأسئلة الشائعة في Ollama أي مصادقة، لذا قيّد المنفذ بجدار حماية أو VPN.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'استيراد أوزان Safetensors مباشرة',
+        content: [
+          'يمكنك تخطي تحويل GGUF للبنى المدعومة: ضع ملف Modelfile بهذا السطر الوحيد في المجلد الذي يحوي أوزان safetensors (استخدم هناك `FROM .`) ثم شغّل `ollama create my-model` من ذلك المجلد.',
+          'تذكر وثائق Ollama أن المجلد يجب أن يحوي أوزان بنية مدعومة ولا تقدّم تفاصيل توافق إضافية، لذا راجع صفحة الاستيراد في Ollama لعائلة النموذج التي تستخدمها.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'مسار المحوّل: ADAPTER وconvert_lora_to_gguf.py',
+        content: [
+          'يقبل محلّل Modelfile في Ollama التعليمة `ADAPTER`، لكن جدول مرجع Modelfile الحالي لا يدرجها وصفحة الاستيراد لا تصف استيراد المحوّلات، فتحقق منها على إصدار Ollama لديك قبل الاعتماد عليها. لم نختبر هذا المسار.',
+          'يتضمن llama.cpp الأداة `convert_lora_to_gguf.py` (تحوّل محوّل LoRA إلى GGUF، ويشير `--base` إلى النموذج الأساسي) والأداة `llama-export-lora` (تطبّق المحوّلات على نموذج أساسي وتصدّر النتيجة). لا يعمل المحوّل إلا مع النموذج الأساسي نفسه الذي دُرّب عليه.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'تعليمات Modelfile بنظرة سريعة',
+        content: [
+          'وفق مرجع Modelfile في Ollama، لا تتأثر التعليمات بحالة الأحرف ويمكن أن ترد بأي ترتيب. التعليمة `FROM` وحدها إلزامية.',
+        ],
+        columns: [
+          'التعليمة',
+          'وظيفتها',
+        ],
+        rows: [
+          {
+            "التعليمة": 'FROM',
+            "وظيفتها": 'نموذج أساسي أو ملف .gguf أو مجلد safetensors',
+          },
+          {
+            "التعليمة": 'PARAMETER',
+            "وظيفتها": 'يضبط معاملًا وقت التشغيل',
+          },
+          {
+            "التعليمة": 'TEMPLATE',
+            "وظيفتها": 'قالب الموجّه الكامل (صياغة Go)',
+          },
+          {
+            "التعليمة": 'SYSTEM',
+            "وظيفتها": 'رسالة النظام المستخدمة في القالب',
+          },
+          {
+            "التعليمة": 'ADAPTER',
+            "وظيفتها": 'مسار محوّل LoRA (المحلّل فقط، انظر أعلاه)',
+          },
+          {
+            "التعليمة": 'LICENSE',
+            "وظيفتها": 'نص ترخيص النموذج المشارَك',
+          },
+          {
+            "التعليمة": 'MESSAGE',
+            "وظيفتها": 'سجل محادثة مُعدّ مسبقًا',
+          },
+          {
+            "التعليمة": 'REQUIRES',
+            "وظيفتها": 'الحد الأدنى لإصدار Ollama',
+          },
+          {
+            "التعليمة": 'CAPABILITY',
+            "وظيفتها": 'يعلن قدرة إضافية للنموذج',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: 'القيم الافتراضية للمعاملات وتعارض طول السياق',
+        content: [
+          'القيم أدناه هي القيم الافتراضية المدرجة في مرجع Modelfile في Ollama. اضبط صراحةً أي قيمة تعتمد عليها.',
+          'طول السياق موثّق مرتين بقيم مختلفة. تعطي صفحة طول السياق في Ollama قيمًا افتراضية بحسب VRAM: 4k تحت 24 GiB و32k من 24 إلى 48 GiB و256k من 48 GiB. أما مرجع Modelfile فيذكر `num_ctx` بقيمة 2048. لا تفترض أيًّا منهما: اضبط `PARAMETER num_ctx` وتحقق بالأمر `ollama ps` بعد التحميل.',
+        ],
+        columns: [
+          'المعامل',
+          'القيمة الافتراضية الموثّقة',
+        ],
+        rows: [
+          {
+            "المعامل": 'num_ctx',
+            "القيمة الافتراضية الموثّقة": 'بحسب VRAM (انظر النص)؛ 2048 في صفحة Modelfile',
+          },
+          {
+            "المعامل": 'temperature',
+            "القيمة الافتراضية الموثّقة": '0.8',
+          },
+          {
+            "المعامل": 'top_k',
+            "القيمة الافتراضية الموثّقة": '40',
+          },
+          {
+            "المعامل": 'top_p',
+            "القيمة الافتراضية الموثّقة": '0.9',
+          },
+          {
+            "المعامل": 'min_p',
+            "القيمة الافتراضية الموثّقة": '0.0',
+          },
+          {
+            "المعامل": 'repeat_penalty',
+            "القيمة الافتراضية الموثّقة": '1.0 (معطّل)',
+          },
+          {
+            "المعامل": 'repeat_last_n',
+            "القيمة الافتراضية الموثّقة": '64',
+          },
+          {
+            "المعامل": 'num_predict',
+            "القيمة الافتراضية الموثّقة": '-1 (بلا حد)',
+          },
+          {
+            "المعامل": 'seed',
+            "القيمة الافتراضية الموثّقة": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: 'التدريب المسبق: متى يكون له ما يبرره',
+        content: [
+          'يتعلم التدريب المسبق نموذجًا من نص خام ويتطلب مجموعة بيانات ضخمة جدًا وعنقود GPU. تدرس ورقة Chinchilla كيف ينبغي أن يتناسب حجم النموذج مع عدد رموز التدريب (tokens) لميزانية حوسبة معيّنة.',
+          'فكّر فيه فقط إذا كنت تملك مجموعة بيانات كبيرة لا تغطيها النماذج الموجودة، ولم يبلغ الضبط الدقيق بـ LoRA هدفك عند اختباره على بيانات محجوزة، وكنت قادرًا على تمويل الحوسبة. وإلا فابدأ بالموجّهات أو Modelfile أو RAG أو LoRA.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: 'قيّم قبل الإطلاق',
+        content: [
+          'قِس الملف الذي ستشغّله فعلًا، وليس جولة التدريب فقط.',
+        ],
+        items: [
+          '**مجموعة اختبار محجوزة:** أمثلة لم يرَها النموذج أثناء التدريب (تقترح Unsloth نحو 20%).',
+          '**مقاييس المهمة:** الدقة أو F1 أو قائمة تحقق تناسب حالة استخدامك.',
+          '**المقارنة بالنموذج الأساسي:** شغّل الموجّهات نفسها على النموذج الأساسي غير المعدّل.',
+          '**الملف المكمَّم:** أعد الاختبار بعد التكميم لأن llama.cpp يذكر أنه قد يكلّف دقة.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'أخطاء شائعة',
+        items: [
+          '**تمرير q4_k_m إلى أداة التحويل.** لا يقبلها `convert_hf_to_gguf.py --outtype`؛ حوّل إلى bf16 أو q8_0 ثم شغّل `llama-quantize`.',
+          '**توقّع أن يكمّم ollama create ملف GGUF.** تذكر صفحة الاستيراد في Ollama أنه لا يفعل.',
+          '**قالب محادثة خاطئ.** قد يؤدي قالب يختلف عن قالب التدريب إلى مخرجات غير مفهومة أو لا تنتهي.',
+          '**الاعتماد على السياق الافتراضي.** تختلف القيم الافتراضية بحسب المصدر وVRAM؛ اضبط `num_ctx` وتحقق بالأمر `ollama ps`.',
+          '**الاختبار على بيانات التدريب.** الخسارة على أمثلة التدريب لا تكشف إلا القليل عن المدخلات الجديدة.',
+          '**استخدام محوّل مع نموذج أساسي مختلف.** يطابق المحوّل النموذج الذي دُرّب عليه فقط.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'الأسئلة الشائعة',
+        faqs: [
+          {
+            q: 'هل Modelfile هو نفسه الضبط الدقيق؟',
+            a: 'لا. يغلّف Modelfile نموذجًا موجودًا مع موجّه نظام ومعاملات وقالب اختياري، ولا يدرّب شيئًا. أما الضبط الدقيق فيغيّر الأوزان عبر التدريب، ثم يُستورد النموذج الناتج في Ollama عبر Modelfile.',
+          },
+          {
+            q: 'كيف أستورد نموذج GGUF أو safetensors إلى Ollama؟',
+            a: 'لملف GGUF اكتب Modelfile يحوي FROM /path/to/file.gguf ثم شغّل ollama create my-model. ولمجلد safetensors لبنية مدعومة استخدم FROM مع مسار المجلد. لا يكمّم Ollama ملفات GGUF أثناء الاستيراد، فكمّمها أولًا بأداة llama-quantize من llama.cpp.',
+          },
+          {
+            q: 'كم مثال تدريب أحتاج؟',
+            a: 'لا يذكر دليل Unsloth رقمًا ثابتًا: فهو يقول إن جودة البيانات وكميتها تشكّلان النتيجة إلى حد كبير. ابدأ بمجموعة صغيرة نظيفة، واحتفظ بنحو 20% للاختبار، وأضف بيانات حيث يُظهر الاختبار ثغرات.',
+          },
+          {
+            q: 'ما الفرق بين LoRA والضبط الدقيق الكامل؟',
+            a: 'تجمّد LoRA الأوزان الأساسية وتدرّب مصفوفات صغيرة منخفضة الرتبة. تفيد ورقة LoRA بتقليل المعاملات القابلة للتدريب بمقدار 10,000 مرة وذاكرة GPU بمقدار 3 مرات مقارنة بالضبط الكامل لنموذج GPT-3 175B باستخدام Adam. أما الضبط الكامل فيحدّث كل الأوزان ويحتاج ذاكرة أكبر بكثير.',
+          },
+          {
+            q: 'ما طول السياق الذي سيستخدمه نموذجي المخصص؟',
+            a: 'الذي تضبطه أنت. توثّق Ollama قيمًا افتراضية بحسب VRAM: 4k تحت 24 GiB و32k من 24 GiB و256k من 48 GiB، بينما يذكر مرجع Modelfile القيمة 2048 لـ num_ctx. أضف PARAMETER num_ctx إلى Modelfile وتحقق بالأمر ollama ps.',
+          },
+          {
+            q: 'متى يستحق التدريب المسبق النظر فيه؟',
+            a: 'فقط إذا كنت تملك مجموعة بيانات ضخمة جدًا لا تغطيها النماذج الموجودة، ولم يبلغ الضبط الدقيق بـ LoRA المقيس على بيانات محجوزة هدفك، وكنت قادرًا على تمويل عنقود GPU. في معظم المشاريع تأتي الموجّهات أو RAG أو LoRA أولًا.',
+          },
+          {
+            q: 'أي إطار عمل أستخدم للضبط الدقيق؟',
+            a: 'يستطيع كل من Unsloth وAxolotl وHugging Face Transformers مع PEFT تدريب محوّلات LoRA. اختر ما تناسب وثائقه ودعمه للعتاد إعدادك، وراجع تواريخ الإصدار في جدول إصدارات الأدوات قبل البدء.',
+          },
+          {
+            q: 'هل يمكنني مشاركة نموذجي المخصص أو بيعه؟',
+            a: 'تحقق أولًا من ترخيص النموذج الأساسي. تذكر بطاقة نموذج Qwen3-8B الترخيص Apache 2.0؛ أما نماذج Llama من Meta فتستخدم ترخيص المجتمع الخاص بـ Meta الذي يضع نصه شروطًا لإعادة توزيع الأعمال المشتقة. اقرأ نص الترخيص في مستودع النموذج الأساسي وأدرجه بدقة في سطر LICENSE في Modelfile.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: 'بيانات التدريب وتراخيص النماذج',
+        content: [
+          'هذا القسم معلومات عامة وليس استشارة قانونية. تختلف القواعد بحسب البلد ونوع البيانات.',
+        ],
+        items: [
+          '**البيانات الشخصية:** الأمثلة التي تحوي بيانات شخصية تُعد معالجة لبيانات شخصية بموجب قوانين مثل GDPR، وتنص المادة 5(1)(c) منه على تقليل البيانات. احذف أو أخفِ هوية ما لا يحتاجه النموذج.',
+          '**التراخيص:** يحدد نص ترخيص النموذج الأساسي إمكانية مشاركة نسخة مشتقة مضبوطة أو مكمَّمة؛ اقرأه قبل نشر أي نموذج.',
+          '**الحقول الحساسة:** استشر جهة الشؤون القانونية أو الامتثال لديك قبل التدريب على بيانات صحية أو مالية أو بيانات موظفين.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: 'إصدارات الأدوات المذكورة',
+        content: [
+          'أحدث وسم إصدار على GitHub وتاريخه لكل أداة مذكورة في هذا الدليل.',
+        ],
+        columns: [
+          'الأداة',
+          'أحدث إصدار',
+          'تاريخ الإصدار',
+        ],
+        rows: [
+          {
+            "الأداة": '[Ollama](https://github.com/ollama/ollama/releases)',
+            "أحدث إصدار": 'v0.40.22',
+            "تاريخ الإصدار": '5 ديسمبر 2026',
+          },
+          {
+            "الأداة": '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "أحدث إصدار": 'v1.1.1',
+            "تاريخ الإصدار": '4 ديسمبر 2026',
+          },
+          {
+            "الأداة": '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "أحدث إصدار": 'v0.1.933-beta',
+            "تاريخ الإصدار": '11 ديسمبر 2026',
+          },
+          {
+            "الأداة": '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "أحدث إصدار": 'v0.21.1',
+            "تاريخ الإصدار": '27 أكتوبر 2026',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'قراءات ذات صلة',
+        items: [
+          '[الضبط الدقيق لنماذج LLM المحلية باستخدام LoRA](/ar/local-llms/fine-tuning-local-llms-lora) -- تدريب LoRA خطوة بخطوة.',
+          '[أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026) -- مقارنة Unsloth وAxolotl وغيرهما.',
+          '[تكميم النماذج المحلية](/ar/local-llms/llm-quantization-explained) -- معنى Q4_K_M وصيغ أخرى.',
+          '[دليل أوامر Ollama](/ar/local-llms/ollama-command-guide) -- كل أوامر Ollama في مكان واحد.',
+          '[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) -- إضافة مستندات دون إعادة تدريب.',
+          '[دليل عتاد LLM المحلية](/ar/local-llms/local-llm-hardware-guide) -- متطلبات GPU وApple Silicon وCPU.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- التعليمات والمعاملات والقيم الافتراضية وصيغ FROM.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- استيراد safetensors وGGUF؛ بلا تكميم عند استيراد GGUF.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- طول السياق الافتراضي بحسب VRAM.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- شيفرة مصدرية تُظهر أن ADAPTER تُحلَّل.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- وسائط أداة التحويل وقيم --outtype.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- استخدام llama-quantize وملاحظة الدقة.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- أداة تحويل محوّل LoRA إلى GGUF.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- معدل التعلّم والحقب و3 GB من VRAM و75% من الذاكرة وتقسيم اختبار 20%.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- تصدير GGUF وتنبيهات قالب المحادثة.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- ورقة LoRA الأصلية (عاملا 10,000 و3 لنموذج GPT-3 175B).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- تناسب حجم النموذج مع رموز التدريب.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- عنوان الربط الافتراضي 127.0.0.1:11434 وOLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- حقل الترخيص يذكر Apache 2.0.',
+        ],
       },
     },
-    ja: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: '高度な技術',
-      heroImage: '/images/create-custom-local-models-overview-hero-ja.webp',
-      title: 'カスタム ローカル LLM を構築する 2026 年版：Unsloth と Ollama による Fine-tuning vs. Pre-training',
-      seoTitle: 'カスタムローカルLLM作成2026：Fine-Tuning $500 vs 事前訓練 $50K',
-      intro: 'カスタム ローカル LLM を構築するとは、既存モデルを fine-tune するか、ゼロから pre-train することを意味します。LoRA による fine-tuning はコンシューマー ハードウェアで実用的です：500 サンプル、8 GB VRAM、1～2 時間、¥15,000～30,000。Pre-training には ¥6,000,000～60,000,000 かかり、100 億+ トークンが必要です—稀な独自ニーズのみ正当化されます。このガイドは両方のアプローチをカバーしています：Unsloth を使用した 7 ステップ fine-tuning パス、fine-tuning vs. pre-training vs. RAG の決定マトリックス、および Ollama への デプロイメント。',
-      metaDescription: 'Llama 3.1 8BをLoRAで微調整：500例、8GB VRAM、1–2時間、$100–500。事前訓練：10B+トークン、数週間、$50K–500K。判断マトリクスとOllamaデプロイ手順付き。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: 'カスタム ローカル LLM を構築するとは、既存モデルを fine-tune するか、ゼロから pre-train することを意味します。LoRA による fine-tuning はコンシューマー ハードウェアで実用的です：500 サンプル、8 GB VRAM、1～2 時間、¥15,000～30,000。',
-      audience: 'エンタープライズ環境でローカル LLM をデプロイするエンジニア',
-      readTime: '12分で読める',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'モデル作成',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'カスタム ローカル LLM を構築する 2026 年版：Fine-tuning vs. Pre-training',
-        description: '7B モデルを LoRA で Fine-tune：500 サンプル、8 GB VRAM、1～2 時間、¥15,000～30,000。Pre-training：100 億+ トークン、¥6,000,000～60,000,000。決定マトリックス、Unsloth セットアップ、Ollama デプロイメント含む。',
-        author: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        inLanguage: 'ja',
-        url: 'https://www.promptquorum.com/ja/local-llms/create-custom-local-models',
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'カスタム LLM fine-tuning' },
-          { '@type': 'Thing', 'name': 'LoRA ドメイン適応' },
-          { '@type': 'Thing', 'name': 'Unsloth fine-tuning' },
-          { '@type': 'Thing', 'name': 'Pre-training vs fine-tuning コスト' },
-          { '@type': 'Thing', 'name': 'GGUF Ollama デプロイメント' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro'],
-        },
+  },
+  pt: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-pt.webp',
+    title: 'Criar LLMs locais personalizados 2026: fine-tuning, GGUF e Ollama',
+    seoTitle: 'LLM local personalizado 2026: fine-tuning, GGUF, Modelfile',
+    intro: 'Um LLM local personalizado surge de um destes três caminhos: um Modelfile que muda o comportamento de um modelo existente, um fine-tuning que muda seus pesos, ou um pré-treinamento que constrói um modelo novo do zero. Este guia cobre o caminho prático: ajustar com LoRA, mesclar, converter para GGUF com o llama.cpp, quantizar e executar o resultado no [Ollama](https://ollama.com/) com um Modelfile.',
+    metaDescription: 'Crie um LLM local: fine-tuning com LoRA, conversão para GGUF com llama.cpp, quantização e execução no Ollama com Modelfile. Comandos da doc oficial.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'Um LLM local personalizado surge de um destes três caminhos: um Modelfile que muda o comportamento de um modelo existente, um fine-tuning que muda seus pesos, ou um pré-treinamento que constrói um modelo novo do zero. Para a maioria dos projetos, o caminho prático é o fine-tuning com LoRA, mesclar o adaptador, converter para GGUF com o llama.cpp, quantizar com o llama-quantize e executar o arquivo no Ollama por meio de um Modelfile.',
+    audience: 'Engenheiros que criam LLMs locais personalizados para produção ou uso interno',
+    readTime: '12 min de leitura',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: 'Pontos principais',
+        anchor: '#key-takeaways',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ja',
-        mainEntity: [
+      {
+        label: 'Abordagens de personalização',
+        anchor: '#approaches',
+      },
+      {
+        label: 'Caminho do fine-tuning',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA vs fine-tuning completo',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'Converter para GGUF',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'Quantizar o GGUF',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Escrever o Modelfile',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: 'Criar e executar',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'Importar safetensors',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'Caminho por adaptador',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Instruções do Modelfile',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'Valores padrão',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: 'Noções de pré-treinamento',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: 'Avaliação',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'Erros comuns',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Dados e licenças',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'Versões das ferramentas',
+        anchor: '#tool-versions',
+      },
+      {
+        label: 'Leituras relacionadas',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            'name': 'Fine-tuning はプレトレーニングモデルの品質に匹敵できますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Fine-tune モデルは特定ドメインでベースモデル機能を上回ることができますが、より大きいプレトレーニングモデルの知識幅には及びません。法律ドキュメント上で fine-tune した Llama 3.1 8B は法律タスクで Llama 3.3 70B を上回りますが、一般知識では下回ります。ドメイン固有精度が幅より重要な場合、fine-tune してください。',
-            },
+            type: 'one-sentence',
+            text: 'Um Modelfile empacota um modelo existente com prompt de sistema, parâmetros e template, o fine-tuning com LoRA muda seus pesos e o pré-treinamento constrói um modelo novo do zero; para a maioria dos projetos, o caminho prático é fine-tuning com LoRA, conversão para GGUF com o llama.cpp, quantização com o llama-quantize e ollama create.',
           },
           {
-            '@type': 'Question',
-            'name': '効果的に fine-tune するにはどのくらいデータが必要ですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '最小 500～1,000 サンプルで使用可能なモデル；5,000+ は本番品質。データ品質は量より重要—1,000 高品質サンプルは 50,000 低品質サンプルに勝ります。小さいデータセット（500～2,000 サンプル）では LoRA、10,000+ サンプルでのみ完全な fine-tuning を使用。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LoRA と完全な fine-tuning の違いは何ですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LoRA（Low-Rank Adaptation）はモデルウェイトの 1～2% のみ更新し、4 倍高速で 80～90% 少ない VRAM が必要。完全な fine-tuning はすべてのウェイトを更新し、わずかに良い結果（~2～5% 精度向上）を与えますが大量計算が必要。ほとんどのプロジェクトでは LoRA；完全な fine-tuning は予算がある場合のみ。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'fine-tuning ではなく pre-training を検討すべきですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '次の場合のみ：(1) 100 億以上ユニークトークンがある、(2) fine-tuning が精度目標に達しない、(3) 予算が 50,000 ドル以上、(4) 競争上の優位性が必要。99% の組織では fine-tuning が正しい選択。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'カスタムモデルが本番対応かどうかを評価するにはどうすればよいですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '3 つの次元でテスト：(1) タスク固有メトリクス（精度、F1、BLEU）、(2) ベンチマーク比較（MMLU または HumanEval で実行）、(3) ビジネスメトリクス（実際の結果を改善していますか？）。Fine-tune モデルがベースモデルを 5-10% 上回る場合、本番対応。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Fine-tuning とプロンプトエンジニアリングを組み合わせてより良い結果を得ることができますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい—ベストプラクティス。Fine-tuning は構造的変更（ドメイン言語、形式）を処理；プロンプトエンジニアリングは特定ユースケース処理。Fine-tune 法的モデル + 優れたプロンプトエンジニアリングはどちらか単独より優れています。プロンプト最適化（無料）で始め、必要に応じて fine-tune。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Fine-tuning に使用すべきフレームワークは何ですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Unsloth（最大2×高速、[unsloth.ai参照](https://github.com/unslothai/unsloth)）、Axolotl（柔軟）、Hugging Face Transformers（公式、最も文書化）が主要オプション。速度なら Unsloth；マルチ GPU セットアップなら Axolotl 推奨。すべて LoRA サポート、Ollama デプロイメント対応。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Pre-training がコスト価値があるかどうかを知るにはどうすればよいですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'この計算を実行：(1) タスク上の fine-tuning 品質ギャップを推定（ex. fine-tuning は 85%、pre-training は 92%）。(2) 精度ポイントごとのビジネス価値を定量化（ex. +1% = $10k 収入）。(3) ($50k pre-training コスト) < (7% 改善価値) なら pre-train。そうでなければ fine-tune。',
-            },
+            type: 'plain-terms',
+            text: 'Para ter um modelo personalizado no Ollama você não precisa treinar nada: um Modelfile pode definir um prompt de sistema e parâmetros em um modelo que você já tem. Treine apenas quando o modelo precisar aprender seus dados, seu estilo ou seu formato de saída. Depois do treino, o modelo precisa ser convertido para GGUF e quantizado para o Ollama executá-lo como um único arquivo.',
           },
         ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'カスタムローカル LLM を作成してデプロイする方法',
-        inLanguage: 'ja',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': '500～5,000 ドメイン固有例を収集', 'text': '各例 = JSON/JSONL 形式の入力 + 期待される出力' },
-          { '@type': 'HowToStep', 'position': 2, 'name': 'ベースモデルを選択（Llama 3.1 8B または Qwen3 8B）', 'text': '最良の結果には命令チューン版を使用' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Unsloth を使用した LoRA でトレーニング（4 倍高速）', 'text': 'lora_r=16、learning_rate=2e-4、3 epochs、8 GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': 'ホールドアウトテストセットで評価', 'text': '見ていないデータで精度、F1、またはタスク固有メトリクスを測定' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'LoRA アダプターをベースモデルにマージ', 'text': 'model.merge_and_unload() は単一モデルファイルを作成' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'GGUF に変換して量子化', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'Ollama にデプロイ', 'text': '`FROM ./model.gguf` で Modelfile を作成し、`ollama create my-model -f Modelfile` を実行' },
+        items: [
+          '**Modelfile:** `ollama create` monta um modelo com nome a partir de uma linha `FROM` e linhas opcionais `PARAMETER`, `TEMPLATE` e `SYSTEM`. Ele não treina o modelo.',
+          '**Fine-tuning:** o LoRA treina pequenos pesos de adaptador com seus exemplos; a Unsloth documenta fine-tuning com apenas 3 GB de VRAM em seus notebooks.',
+          '**Exportação:** `convert_hf_to_gguf.py` grava arquivos f32, f16, bf16 ou q8_0; para Q4_K_M, execute `llama-quantize` depois. O Ollama não quantiza arquivos GGUF na importação.',
+          '**Contexto:** defina `num_ctx` explicitamente. O Ollama documenta 4k abaixo de 24 GiB de VRAM, 32k a partir de 24 GiB e 256k a partir de 48 GiB, enquanto a referência do Modelfile informa 2048.',
+          '**Pré-treinamento:** exige um corpus muito grande e um cluster de GPUs; tente antes prompting, RAG e LoRA.',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'ja',
-        url: 'https://www.promptquorum.com/ja/local-llms/create-custom-local-models',
-        name: 'カスタム LLM アプローチ：決定マトリックス',
-        numberOfItems: 3,
-        itemListElement: [
+      approaches: {
+        id: 'approaches',
+        title: 'Abordagens de personalização: Modelfile, RAG, LoRA, pré-treinamento',
+        content: [
+          'Comece pela abordagem mais barata que resolva o problema. Cada linha seguinte da tabela muda mais do sistema e exige mais dados e computação.',
+        ],
+        columns: [
+          'Abordagem',
+          'O que muda',
+          'Requisitos',
+          'Melhor para',
+        ],
+        rows: [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Fine-Tuning（推奨）',
-            description: '500～5,000 個のドメイン固有の例を使用して既存モデルを fine-tune します。コスト：¥15,000～30,000、時間：1～4 時間、VRAM：8 GB。ドメイン固有のデータを持つほとんどの組織にとって最も実用的な方法です。',
+            Abordagem: 'Modelfile (SYSTEM, PARAMETER)',
+            "O que muda": 'Instruções e ajustes',
+            Requisitos: 'Um modelo base',
+            "Melhor para": 'Tom, formato, regras fixas',
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG（無料）',
-            description: 'Retrieval-Augmented Generation：トレーニングは不要です。コスト：¥0、時間：即時、VRAM：最小限。迅速なイテレーションとラベル付きトレーニング データがない組織に最適です。',
+            Abordagem: 'RAG',
+            "O que muda": 'Documentos no prompt',
+            Requisitos: 'Modelo de embeddings, índice',
+            "Melhor para": 'Fatos que mudam muito',
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Pre-Training（稀）',
-            description: '100B+ トークンの生データからゼロからトレーニングします。コスト：¥6,000,000～60,000,000、時間：数週間～数ヶ月、VRAM：100+ GB。大規模な予算を持つ独自モデルでのみ正当化されます。',
+            Abordagem: 'Fine-tuning LoRA / QLoRA',
+            "O que muda": 'Pequenos pesos de adaptador',
+            Requisitos: 'Exemplos, uma GPU',
+            "Melhor para": 'Estilo, formato, jargão',
+          },
+          {
+            Abordagem: 'Fine-tuning completo',
+            "O que muda": 'Todos os pesos',
+            Requisitos: 'Muito mais memória de GPU',
+            "Melhor para": 'Quando o LoRA não basta',
+          },
+          {
+            Abordagem: 'Pré-treinamento',
+            "O que muda": 'Um novo modelo base',
+            Requisitos: 'Corpus enorme, cluster',
+            "Melhor para": 'Novos modelos base',
           },
         ],
       },
-      toc: [
-        { label: '重要ポイント', anchor: '#key-takeaways' },
-        { label: 'Fine-Tuning と Pre-Training', anchor: '#finetuning-vs-pretraining' },
-        { label: 'Fine-Tuning パス', anchor: '#finetuning-path' },
-        { label: 'LoRA と完全な Fine-Tuning', anchor: '#lora-vs-full-finetuning' },
-        { label: 'VRAM 要件', anchor: '#vram-requirements-finetuning' },
-        { label: 'Ollama デプロイメント', anchor: '#ollama-deployment' },
-        { label: 'Pre-Training 基礎', anchor: '#pretraining-basics' },
-        { label: '決定マトリックス', anchor: '#decision-matrix' },
-        { label: 'ドメイン適応戦略', anchor: '#domain-adaptation' },
-        { label: '評価メトリクス', anchor: '#evaluation' },
-        { label: '一般的なミス', anchor: '#common-mistakes' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: '関連読書', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: 'スライドデッキは以下をカバーしています：fine-tuning vs pre-training コスト分析、Unsloth 7 ステップパス、GGUF デプロイメント、本番対応性メトリクス。カスタム LLM fine-tuning リファレンスカードとしてダウンロード。',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'カスタムローカルLLMを作成するには、LoRAで既存モデルをfine-tuningする（500サンプル、8GB VRAM、1〜2時間、$100〜500）か、ゼロからpre-trainingする（5万〜50万ドル、100億トークン以上）方法があります。ほぼ全員にとってfine-tuningが実用的な選択肢であり、pre-trainingは稀な独自ニーズにのみ正当化されます。' },
-            { type: 'plain-terms', text: 'カスタムAIモデルを求めるほとんどの人は、pre-trainingではなくfine-tuningをすべきです。Fine-tuningは既存モデルを取り、数百のサンプルを使って、1台のコンシューマー向けGPUで午後のうちにあなた固有のデータやスタイルに近づけます。Pre-trainingはゼロからモデルを構築し、家一軒分の費用がかかります -- 既存のモデルを調整しても満たせない本当に独自のニーズがある場合にのみ意味があります。' },
-          ],
-          items: [
-            '**Fine-tuning（推奨）：** 8 GB VRAM、500+ トレーニング例、1-4 時間。コスト：¥15,000-30,000。',
-            '**Pre-training：** 8+ GPU、100B+ トークン、数週間のトレーニング。コスト：¥6,000,000-60,000,000。',
-            'ほとんどの組織は pre-train ではなく fine-tune すべき。カスタム pre-training で収益逓減。',
-            'ベストアプローチ：ドメインデータで fine-tuning を開始してから、pre-training が正当化されるかどうかを評価します。',
-            '2026 年 8 月時点では、proprietary モデルが必要でない限り pre-training はほぼ正当化されません。',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: 'Fine-Tuning と Pre-Training',
-          rows: [
-            { 'Aspect': 'トレーニング時間', 'Fine-Tuning': '1-4 時間', 'Pre-Training': '数週間-数ヶ月' },
-            { 'Aspect': '必要 VRAM', 'Fine-Tuning': '8 GB', 'Pre-Training': '100+ GB（マルチ GPU）' },
-            { 'Aspect': '必要データ', 'Fine-Tuning': '500-5k 例', 'Pre-Training': '100B+ トークン' },
-            { 'Aspect': 'コスト', 'Fine-Tuning': '¥15,000-30,000', 'Pre-Training': '¥6,000,000-60,000,000' },
-            { 'Aspect': 'カスタマイズ', 'Fine-Tuning': 'ドメイン知識', 'Pre-Training': 'Proprietary モデル' },
-            { 'Aspect': '使用する時', 'Fine-Tuning': '99% ケース', 'Pre-Training': 'レア、専門的ニーズ' },
-          ],
-          columns: ['Aspect', 'Fine-Tuning', 'Pre-Training'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-ja.svg',
-          imageCaption: 'Fine-tuning（1～4 時間、¥15,000-30,000、8 GB VRAM）vs pre-training（数週間-数ヶ月、¥6,000,000-60,000,000、100+ GB）：トレーニング時間、コスト、データ要件、各アプローチを使用する時期の比較。',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: 'Fine-Tuning パス（推奨）',
-          numberedItems: [
-            '500-5000 ドメイン固有サンプルを収集（高品質が重要）。',
-            'ベースモデルを選択（Llama 3.1 8B、Qwen 7B など）。',
-            '効率的なトレーニングに LoRA を使用（4 倍高速、同じ品質）。',
-            'GPU で 3-5 epoch トレーニング。',
-            'テストセットで評価（精度、再現率、カスタムメトリクス）。',
-            'LoRA アダプターをベースモデルにマージ。',
-            '本番モデルとしてデプロイ。',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-ja.svg',
-          imageCaption: '7 ステップ fine-tuning ワークフロー：データ収集→ベースモデル選択→LoRA トレーニング（3～5 epoch、8 GB VRAM）→評価→マージ→GGUF 変換→Ollama デプロイ。総時間：1～4 時間。',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA と完全な Fine-Tuning：どちらを選ぶ？',
-          content: [
-            'LoRA（Low-Rank Adaptation）はモデルウェイトの 1～2% のみ更新し、4 倍高速で完全な fine-tuning より 80～90% 少ない VRAM を必要とします。完全な fine-tuning はすべてのウェイトを更新し、わずかに良い結果（2～5% 精度向上）を与えますが、64+ GB VRAM と大量の計算が必要です。',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-ja.svg',
-          imageCaption: 'LoRA（4 倍高速、8 GB VRAM、95-98% 精度）vs 完全な fine-tuning（ベース速度、64+ GB VRAM、+2-5% ゲイン）：速度-精度トレードオフ VRAM 要件比較。',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: 'モデルサイズ別 VRAM 要件',
-          content: [
-            'すべてのモデルが LoRA fine-tuning で 8 GB VRAM に収まるわけではありません。実行できるものは以下の通りです：',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-ja.svg',
-          imageCaption: 'Fine-tuning VRAM 互換性：3B-8B モデル ✓ 8 GB で動作、13B ✓ 動作するがきつい、32B には 64+ GB が必要、70B は不可能。LoRA はバッチトレーニングに ~25% オーバーヘッドを追加。',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: 'カスタムモデルを Ollama にデプロイ',
-          content: [
-            'LoRA アダプターをマージした後、3 ステップで Ollama にデプロイ：',
-          ],
-          numberedItems: [
-            '**ステップ 1 — GGUF にエクスポート：** llama.cpp の変換スクリプトを使用してマージモデルを PyTorch/safetensors 形式から GGUF に変換します。Ollama と llama.cpp の互換性に不可欠です。\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**ステップ 2 — Ollama Modelfile を作成：** モデルのシステムプロンプト、パラメーター、推論設定を定義します。\n```\nFROM ./my-custom-model.gguf\nSYSTEM "あなたは[ドメイン]エキスパート..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**ステップ 3 — 登録して実行：** モデルをローカルまたは API アクセス用に Ollama にロード。\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\nFine-tune モデルは localhost:11434 で Ollama の OpenAI 互換 API 経由でアクセス可能—標準 Ollama モデルと同じ。Python/Node.js OpenAI SDK を使用して Continue.dev、Open WebUI、またはアプリで使用。',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: 'Pre-Training：いつ、なぜ',
-          content: [
-            '**Pre-training はraw データ（書籍、ドキュメント、コード）から学習を意味します。** 次の場合のみ正当化されます：',
-            '1. 100 億以上トークンのユニークで貴重なデータがある。',
-            '2. Pre-train モデルがドメイン上で定期的に失敗する。',
-            '3. 予算が 50,000 ドル以上（現実的コスト）。',
-            '4. 競争上の優位性のための proprietary モデルが必要。',
-            'こんにちは：ゲノミクス企業 500GB 私有研究データがカスタム pre-training を正当化するかもしれません。',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: '決定マトリックス：どのアプローチを使用するか？',
-          content: [
-            'カスタムモデルには 3 つの主要なアプローチが存在します。データ、予算、スケジュールに基づいて選択：',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-ja.svg',
-          imageCaption: '決定マトリックス：トレーニングデータがない場合は RAG（0 円）を使用、500+ サンプルがある場合は fine-tuning（¥15,000-30,000、1～4 時間）、100B+ トークンがある場合は pre-training（¥6,000,000-60,000,000、数週間-数ヶ月）。',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: 'ドメイン適応戦略',
-          content: [
-            '**完全な pre-training なしで、ドメイン上のモデルパフォーマンスを改善：**',
-          ],
-          items: [
-            '**継続 pre-training：** ベースモデルを取り、ドメインデータでトレーニング（10B+ トークン）。完全な pre-training より安価。',
-            '**LoRA fine-tuning：** 最も実用的。500+ サンプルで微調整。',
-            '**Prompt engineering：** 優れたプロンプトを作成。無料ですが制限される。',
-            '**RAG：** ドキュメントを取得、コンテキストを提供。リトレーニングなしで動作。',
-            '**Ensemble：** 複数のモデルを組み合わせる。',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: '評価メトリクス',
-          content: [
-            'モデル品質を測定：',
-          ],
-          items: [
-            '**タスク固有メトリクス：** 精度、F1 スコア、BLEU（テキスト生成）。',
-            '**ベンチマークテスト：** 標準ベンチマーク（MMLU、HumanEval）で実行。',
-            '**人間評価：** 手動スコアリング（時間消費するが正確）。',
-            '**ビジネスメトリクス：** モデルは実際のビジネス結果を改善していますか？',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '一般的なミス',
-          items: [
-            '**データ不足での pre-training。** <10B トークンは計算が無駄。代わりに fine-tune。',
-            '**正しく評価しない。** トレーニング loss だけでは誤解。見ていないデータでテスト。',
-            '**カスタムモデルが GPT-4 に匹敵することを期待。** Open モデルとフロンティアモデル間のギャップは大きい。',
-            '**推論コストを無視。** より大きいカスタムモデル = より高い推論コスト。トレードオフを検討。',
-            '**GGUF 変換ステップをスキップ。** Unsloth または HuggingFace での fine-tuning 後、モデルは PyTorch/safetensors 形式。Ollama と llama.cpp は GGUF が必要。llama.cpp の `convert_hf_to_gguf.py` を使用して変換。このステップなしでは、fine-tune モデルは Ollama、LM Studio、または GGUF ベースの推論エンジンで実行できません。変換中に常に量子化（Q4_K_M 推奨）してファイルサイズを 3-4 倍削減。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'よくある質問',
-          faqs: [
-            { q: 'Fine-tuning はプレトレーニングモデルの品質に匹敵できますか？', a: 'Fine-tune モデルは特定ドメインでベースモデル機能を上回ることができますが、より大きいプレトレーニングモデルの知識幅には及びません。法律ドキュメント上で fine-tune した Llama 3.1 8B は法律タスクで Llama 3.3 70B を上回りますが、一般知識では下回ります。ドメイン固有精度が幅より重要な場合、fine-tune してください。' },
-            { q: '効果的に fine-tune するにはどのくらいデータが必要ですか？', a: '最小 500～1,000 サンプルで使用可能なモデル；5,000+ は本番品質。データ品質は量より重要—1,000 高品質サンプルは 50,000 低品質サンプルに勝ります。小さいデータセット（500～2,000 サンプル）では LoRA、10,000+ サンプルでのみ完全な fine-tuning を使用。' },
-            { q: 'LoRA と完全な fine-tuning の違いは何ですか？', a: 'LoRA（Low-Rank Adaptation）はモデルウェイトの 1～2% のみ更新し、4 倍高速で 80～90% 少ない VRAM が必要。完全な fine-tuning はすべてのウェイトを更新し、わずかに良い結果（~2～5% 精度向上）を与えますが大量計算が必要。ほとんどのプロジェクトでは LoRA；完全な fine-tuning は予算がある場合のみ。' },
-            { q: 'fine-tuning ではなく pre-training を検討すべきですか？', a: '次の場合のみ：(1) 100 億以上ユニークトークンがある、(2) fine-tuning が精度目標に達しない、(3) 予算が 50,000 ドル以上、(4) 競争上の優位性が必要。99% の組織では fine-tuning が正しい選択。' },
-            { q: 'カスタムモデルが本番対応かどうかを評価するにはどうすればよいですか？', a: '3 つの次元でテスト：(1) タスク固有メトリクス（精度、F1、BLEU）、(2) ベンチマーク比較（MMLU または HumanEval で実行）、(3) ビジネスメトリクス（実際の結果を改善していますか？）。Fine-tune モデルがベースモデルを 5-10% 上回る場合、本番対応。' },
-            { q: 'Fine-tuning とプロンプトエンジニアリングを組み合わせてより良い結果を得ることができますか？', a: 'はい—ベストプラクティス。Fine-tuning は構造的変更（ドメイン言語、形式）を処理；プロンプトエンジニアリングは特定ユースケース処理。Fine-tune 法的モデル + 優れたプロンプトエンジニアリングはどちらか単独より優れています。プロンプト最適化（無料）で始め、必要に応じて fine-tune。' },
-            { q: 'Fine-tuning に使用すべきフレームワークは何ですか？', a: 'Unsloth（最大2×高速、[unsloth.ai参照](https://github.com/unslothai/unsloth)）、Axolotl（柔軟）、Hugging Face Transformers（公式、最も文書化）が主要オプション。速度なら Unsloth；マルチ GPU セットアップなら Axolotl 推奨。すべて LoRA サポート、Ollama デプロイメント対応。' },
-            { q: 'Pre-training がコスト価値があるかどうかを知るにはどうすればよいですか？', a: 'この計算を実行：(1) タスク上の fine-tuning 品質ギャップを推定（ex. fine-tuning は 85%、pre-training は 92%）。(2) 精度ポイントごとのビジネス価値を定量化（ex. +1% = $10k 収入）。(3) ($50k pre-training コスト) < (7% 改善価値) なら pre-train。そうでなければ fine-tune。' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'カスタムモデルの地域別考慮事項',
-          content: [
-            '**カスタムモデルはデータプライバシーと規制上の影響が地域によって異なります。Fine-tune またはプレトレーニングモデルをデプロイする前に、地域別のコンプライアンス要件を理解してください：**',
-          ],
-          items: [
-            '**日本（APPI）：** 日本の個人情報保護法は個人データの訓練に明示的な同意を要求します。医療または金融サービス用カスタムモデルはデータレジデンシーを要求します（処理は日本で行う必要があります）。オンプレミス fine-tuning とデプロイメントを検討。',
-            '**アジア太平洋（データ跨域）：** ASEAN/APAC データレジデンシーフレームワーク、MLAI（マルチ ASEAN/APAC）コンプライアンスパターン。',
-            '**中国（DSL + CAC）：** 中国のデータセキュリティ法とサイバースペース規制は個人および産業データの地元処理を要求。中国データで訓練したカスタムモデルは中国インフラで訓練される必要があります。中国へのデプロイ用プレトレーニングモデルは CAC 登録が必要。',
-            '**米国：** 連邦 LLM 規制なし（2026 年 8 月現在）。州レベルのルールは異なります；カリフォルニア法は アルゴリズム透明性に焦点。金融/医療モデルについては、規制機関（SEC、FDA、CMS）がドキュメンテーション要件を課す可能性。モデル変更の監査証跡を検討。',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '関連読書',
-          items: [
-            '[LoRA を使用したローカル LLM の Fine-Tuning](/ja/local-llms/fine-tuning-local-llms-lora) -- 効率的な fine-tuning のステップバイステップガイド。',
-            '[ベストローカル LLM 2026](/ja/local-llms/best-local-llms-2026) -- Fine-tuning 向けの推奨ベースモデル。',
-            '[ローカルモデルの量子化](/ja/local-llms/llm-quantization-explained) -- 品質を失わないモデルサイズ削減。',
-            '[ローカル LLM ハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- GPU、Apple Silicon、CPU 要件。',
-            'ローカル LLM を評価する方法 -- ベンチマークとテストフレームワーク。',
-            '[Prompt Engineering ガイド](/ja/prompt-engineering) -- モデルをリトレーニングしない代替アプローチ。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'ソース',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- 訓練と推論のための最適な計算配分。',
-            '[Instruction Tuning Survey](https://arxiv.org/abs/2308.10792) -- Fine-tuning アプローチの包括的レビュー。',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- 効率的な fine-tuning 方法。',
-            '[Hugging Face Fine-Tuning ガイド](https://huggingface.co/docs/transformers/training) -- 公式 fine-tuning ドキュメント。',
-          ],
-        },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'Caminho do fine-tuning com LoRA',
+        numberedItems: [
+          'Reúna exemplos no formato que o modelo espera (entrada mais a resposta desejada) e limpe-os: a qualidade dos dados molda em grande parte o resultado.',
+          'Escolha um modelo base do tipo instruct cuja licença permita seu uso e anote o nome exato e o template de chat.',
+          'Separe cerca de 20 % dos exemplos como conjunto de teste (a divisão que a Unsloth sugere para testes).',
+          'Treine um adaptador LoRA, por exemplo com a [Unsloth](https://unsloth.ai/), o Axolotl ou o Hugging Face Transformers com PEFT. A Unsloth lista uma taxa de aprendizado padrão de 2e-4 e recomenda de 1 a 3 épocas para limitar o overfitting.',
+          'Avalie o adaptador no conjunto separado e compare-o com o modelo base sem alterações usando os mesmos prompts.',
+          'Mescle o adaptador no modelo base e salve pesos safetensors de 16 bits (por exemplo com `merge_and_unload()` do PEFT) ou use a opção de salvar mesclado do seu framework.',
+          'Converta o modelo mesclado para GGUF, quantize-o e importe-o no Ollama (próximas seções).',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA vs fine-tuning completo',
+        content: [
+          'O LoRA congela os pesos originais e treina pequenas matrizes de baixo posto no lugar. O artigo do LoRA informa que, em comparação com o fine-tuning do GPT-3 175B com Adam, ele reduz os parâmetros treináveis em 10.000 vezes e a memória de GPU em 3 vezes; em modelos pequenos a economia é diferente.',
+          'O QLoRA acrescenta quantização de 4 bits dos pesos base congelados. A Unsloth afirma que a quantização de 4 bits economiza 75 % de memória e que seus notebooks permitem fazer fine-tuning com apenas 3 GB de VRAM.',
+          'O fine-tuning completo atualiza todos os pesos e exige muito mais memória. Use-o somente se adaptadores LoRA treinados com seus dados não atingirem sua meta em um teste com dados separados.',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'Converter o modelo mesclado para GGUF',
+        content: [
+          'Execute estes comandos em um shell. Pré-requisitos: git, Python 3 e pip estão instalados, e uma pasta chamada merged-model ao lado de onde você os executa contém os pesos safetensors mesclados e os arquivos do tokenizer.',
+          '`convert_hf_to_gguf.py` aceita em `--outtype` os valores f32, f16, bf16, q8_0, tq1_0, tq2_0 e auto. Ele não grava Q4_K_M: converta primeiro para bf16 e quantize na próxima etapa.',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'Quantizar o GGUF com o llama-quantize',
+        content: [
+          'Execute estes comandos a partir da pasta llama.cpp criada na etapa anterior. Pré-requisitos: CMake e um compilador C++ estão instalados.',
+          'A ferramenta de quantização do llama.cpp recebe um GGUF de alta precisão, como F32 ou BF16, e grava um arquivo quantizado menor. O README informa que a quantização pode causar alguma perda de precisão; por isso teste o arquivo quantizado, não apenas a versão bf16.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Escrever o Modelfile',
+        content: [
+          'Salve este texto em um arquivo chamado Modelfile, na pasta que contém os arquivos .gguf (a pasta pai do llama.cpp). É sintaxe de Modelfile, não um script de shell.',
+          '`FROM` aceita um nome de modelo, um caminho .gguf (absoluto ou relativo ao Modelfile) ou um diretório safetensors. Se as respostas parecerem quebradas, adicione um `TEMPLATE` que corresponda ao template de chat usado no treinamento: segundo a Unsloth, saídas ruins ou sem fim no Ollama costumam vir de um template de chat incorreto.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Criar e executar o modelo no Ollama',
+        content: [
+          'Execute estes comandos em um shell, a partir da pasta que contém o Modelfile. `cd ..` pressupõe que você ainda está na pasta llama.cpp das etapas anteriores.',
+          'O Ollama serve sua API por padrão em 127.0.0.1, porta 11434. Se você mudar `OLLAMA_HOST` para 0.0.0.0 para acessá-lo de outras máquinas, qualquer pessoa que alcance essa porta pode usar a API: a FAQ do Ollama não descreve autenticação, então restrinja a porta com firewall ou VPN.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'Importar pesos safetensors diretamente',
+        content: [
+          'Em arquiteturas compatíveis, você pode pular a conversão para GGUF: coloque um Modelfile com esta única linha no diretório dos pesos safetensors (ali use `FROM .`) e execute `ollama create my-model` nesse diretório.',
+          'A documentação do Ollama diz que o diretório deve conter pesos de uma arquitetura compatível e não traz mais detalhes de compatibilidade; consulte a página de importação do Ollama para a sua família de modelos.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'Caminho por adaptador: ADAPTER e convert_lora_to_gguf.py',
+        content: [
+          'O analisador de Modelfile do Ollama aceita uma instrução `ADAPTER`, mas a tabela atual da referência do Modelfile não a lista e a página de importação não descreve a importação de adaptadores; verifique-a na sua versão do Ollama antes de depender dela. Não testamos este caminho.',
+          'O llama.cpp inclui `convert_lora_to_gguf.py` (converte um adaptador LoRA para GGUF, com `--base` apontando para o modelo base) e `llama-export-lora` (aplica adaptadores a um modelo base e exporta o resultado). Um adaptador só funciona com o modelo base exato em que foi treinado.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'As instruções do Modelfile em resumo',
+        content: [
+          'Segundo a referência do Modelfile do Ollama, as instruções não diferenciam maiúsculas de minúsculas e podem aparecer em qualquer ordem. Somente `FROM` é obrigatória.',
+        ],
+        columns: [
+          'Instrução',
+          'O que faz',
+        ],
+        rows: [
+          {
+            "Instrução": 'FROM',
+            "O que faz": 'Modelo base, arquivo .gguf ou pasta safetensors',
+          },
+          {
+            "Instrução": 'PARAMETER',
+            "O que faz": 'Define um parâmetro de execução',
+          },
+          {
+            "Instrução": 'TEMPLATE',
+            "O que faz": 'Template de prompt completo (sintaxe Go)',
+          },
+          {
+            "Instrução": 'SYSTEM',
+            "O que faz": 'Mensagem de sistema usada no template',
+          },
+          {
+            "Instrução": 'ADAPTER',
+            "O que faz": 'Caminho do adaptador LoRA (só analisador, ver acima)',
+          },
+          {
+            "Instrução": 'LICENSE',
+            "O que faz": 'Texto de licença do modelo compartilhado',
+          },
+          {
+            "Instrução": 'MESSAGE',
+            "O que faz": 'Histórico de conversa predefinido',
+          },
+          {
+            "Instrução": 'REQUIRES',
+            "O que faz": 'Versão mínima do Ollama',
+          },
+          {
+            "Instrução": 'CAPABILITY',
+            "O que faz": 'Declara uma capacidade extra',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: 'Valores padrão e o conflito do tamanho de contexto',
+        content: [
+          'Os valores abaixo são os padrões listados na referência do Modelfile do Ollama. Defina explicitamente qualquer valor do qual você dependa.',
+          'O tamanho de contexto está documentado duas vezes com valores diferentes. A página do Ollama sobre tamanho de contexto dá padrões por VRAM: 4k abaixo de 24 GiB, 32k de 24 a 48 GiB e 256k a partir de 48 GiB. A referência do Modelfile lista `num_ctx` como 2048. Não presuma nenhum dos dois: defina `PARAMETER num_ctx` e confira com `ollama ps` após o carregamento.',
+        ],
+        columns: [
+          'Parâmetro',
+          'Padrão documentado',
+        ],
+        rows: [
+          {
+            "Parâmetro": 'num_ctx',
+            "Padrão documentado": 'Depende da VRAM (ver texto); 2048 na página Modelfile',
+          },
+          {
+            "Parâmetro": 'temperature',
+            "Padrão documentado": '0.8',
+          },
+          {
+            "Parâmetro": 'top_k',
+            "Padrão documentado": '40',
+          },
+          {
+            "Parâmetro": 'top_p',
+            "Padrão documentado": '0.9',
+          },
+          {
+            "Parâmetro": 'min_p',
+            "Padrão documentado": '0.0',
+          },
+          {
+            "Parâmetro": 'repeat_penalty',
+            "Padrão documentado": '1.0 (desativado)',
+          },
+          {
+            "Parâmetro": 'repeat_last_n',
+            "Padrão documentado": '64',
+          },
+          {
+            "Parâmetro": 'num_predict',
+            "Padrão documentado": '-1 (sem limite)',
+          },
+          {
+            "Parâmetro": 'seed',
+            "Padrão documentado": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: 'Pré-treinamento: quando se justifica',
+        content: [
+          'O pré-treinamento aprende um modelo a partir de texto bruto e exige um corpus muito grande e um cluster de GPUs. O artigo Chinchilla estuda como o tamanho do modelo e os tokens de treinamento devem crescer juntos para um dado orçamento de computação.',
+          'Considere-o somente se você possui um corpus grande que os modelos existentes não cobrem, o fine-tuning com LoRA testado em dados separados não atinge sua meta e você consegue financiar a computação. Caso contrário, comece por prompting, Modelfile, RAG ou LoRA.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: 'Avaliar antes de entregar',
+        content: [
+          'Meça o arquivo que você de fato vai executar, não apenas a execução do treinamento.',
+        ],
+        items: [
+          '**Conjunto de teste separado:** exemplos que o modelo nunca viu no treinamento (a Unsloth sugere cerca de 20 %).',
+          '**Métricas da tarefa:** acurácia, F1 ou uma lista de verificação que reflita seu caso de uso.',
+          '**Comparação com o modelo base:** os mesmos prompts no modelo base sem alterações.',
+          '**Arquivo quantizado:** teste de novo após a quantização, pois o llama.cpp informa que ela pode custar precisão.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Erros comuns',
+        items: [
+          '**Passar q4_k_m ao conversor.** `convert_hf_to_gguf.py --outtype` não o aceita; converta para bf16 ou q8_0 e depois execute `llama-quantize`.',
+          '**Esperar que o ollama create quantize um GGUF.** A página de importação do Ollama diz que ele não faz isso.',
+          '**Template de chat errado.** Um template diferente do usado no treinamento pode gerar texto sem sentido ou saídas sem fim.',
+          '**Confiar no contexto padrão.** Os padrões diferem conforme a fonte e a VRAM; defina `num_ctx` e confira com `ollama ps`.',
+          '**Testar com os dados de treinamento.** A perda nos exemplos de treinamento diz pouco sobre entradas novas.',
+          '**Usar um adaptador com outro modelo base.** Um adaptador só combina com o modelo em que foi treinado.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Perguntas frequentes',
+        faqs: [
+          {
+            q: 'Um Modelfile é o mesmo que fine-tuning?',
+            a: 'Não. Um Modelfile empacota um modelo existente com prompt de sistema, parâmetros e, opcionalmente, um template; ele não treina nada. O fine-tuning muda os pesos por meio de treinamento, e o modelo resultante é depois importado no Ollama por um Modelfile.',
+          },
+          {
+            q: 'Como importo um modelo GGUF ou safetensors no Ollama?',
+            a: 'Para um arquivo GGUF, escreva um Modelfile com FROM /caminho/para/arquivo.gguf e execute ollama create my-model. Para um diretório safetensors de uma arquitetura compatível, use FROM com o caminho do diretório. O Ollama não quantiza arquivos GGUF na importação; quantize-os antes com o llama-quantize do llama.cpp.',
+          },
+          {
+            q: 'De quantos exemplos de treinamento eu preciso?',
+            a: 'O guia da Unsloth não dá um número fixo: a qualidade e a quantidade dos dados moldam em grande parte o resultado. Comece com um conjunto pequeno e limpo, separe cerca de 20 % para testes e adicione dados onde o teste mostrar lacunas.',
+          },
+          {
+            q: 'Qual é a diferença entre LoRA e fine-tuning completo?',
+            a: 'O LoRA congela os pesos base e treina pequenas matrizes de baixo posto. O artigo do LoRA informa 10.000 vezes menos parâmetros treináveis e 3 vezes menos memória de GPU do que o fine-tuning completo do GPT-3 175B com Adam. O fine-tuning completo atualiza todos os pesos e exige muito mais memória.',
+          },
+          {
+            q: 'Qual tamanho de contexto meu modelo personalizado usará?',
+            a: 'O que você definir. O Ollama documenta padrões por VRAM: 4k abaixo de 24 GiB, 32k a partir de 24 GiB e 256k a partir de 48 GiB, enquanto a referência do Modelfile lista num_ctx como 2048. Adicione PARAMETER num_ctx ao Modelfile e confira com ollama ps.',
+          },
+          {
+            q: 'Quando vale a pena considerar o pré-treinamento?',
+            a: 'Somente se você possui um corpus muito grande que os modelos existentes não cobrem, o fine-tuning com LoRA medido em dados separados não atinge sua meta e você consegue financiar um cluster de GPUs. Na maioria dos projetos, prompting, RAG ou LoRA vêm primeiro.',
+          },
+          {
+            q: 'Qual framework devo usar para o fine-tuning?',
+            a: 'Unsloth, Axolotl e Hugging Face Transformers com PEFT conseguem treinar adaptadores LoRA. Escolha aquele cuja documentação e suporte de hardware combinem com a sua configuração e confira as datas de lançamento na tabela de versões antes de começar.',
+          },
+          {
+            q: 'Posso compartilhar ou vender meu modelo personalizado?',
+            a: 'Verifique primeiro a licença do modelo base. O model card do Qwen3-8B lista Apache 2.0; os modelos Llama da Meta usam a licença comunitária própria da Meta, cujo texto define condições para redistribuir derivados. Leia o texto da licença no repositório do modelo base e descreva-o com exatidão na linha LICENSE do Modelfile.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: 'Dados de treinamento e licenças de modelos',
+        content: [
+          'Esta seção traz informações gerais e não constitui aconselhamento jurídico. As regras variam conforme o país e o tipo de dado.',
+        ],
+        items: [
+          '**Dados pessoais:** exemplos com dados pessoais são tratamento de dados pessoais segundo leis como a LGPD e o GDPR; o artigo 5(1)(c) do GDPR trata da minimização de dados. Remova ou anonimize o que o modelo não precisa.',
+          '**Licenças:** o texto de licença do modelo base rege o compartilhamento de um derivado ajustado ou quantizado; leia-o antes de publicar um modelo.',
+          '**Dados sensíveis:** consulte seu contato jurídico ou de conformidade antes de treinar com dados de saúde, financeiros ou de funcionários.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: 'Versões das ferramentas citadas',
+        content: [
+          'Última tag de release no GitHub e sua data para cada ferramenta citada neste guia.',
+        ],
+        columns: [
+          'Ferramenta',
+          'Última release',
+          'Publicada em',
+        ],
+        rows: [
+          {
+            Ferramenta: '[Ollama](https://github.com/ollama/ollama/releases)',
+            "Última release": 'v0.40.22',
+            "Publicada em": '5 dez. 2026',
+          },
+          {
+            Ferramenta: '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "Última release": 'v1.1.1',
+            "Publicada em": '4 dez. 2026',
+          },
+          {
+            Ferramenta: '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "Última release": 'v0.1.933-beta',
+            "Publicada em": '11 dez. 2026',
+          },
+          {
+            Ferramenta: '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "Última release": 'v0.21.1',
+            "Publicada em": '27 out. 2026',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Leituras relacionadas',
+        items: [
+          '[Fine-tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) -- Treinamento LoRA passo a passo.',
+          '[Melhores frameworks de fine-tuning](/pt/local-llms/best-llm-fine-tuning-framework-2026) -- Comparativo de Unsloth, Axolotl e outros.',
+          '[Quantização de modelos locais](/pt/local-llms/llm-quantization-explained) -- O que significam Q4_K_M e outros formatos.',
+          '[Guia de comandos do Ollama](/pt/local-llms/ollama-command-guide) -- Todos os comandos do Ollama em um lugar.',
+          '[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) -- Adicionar documentos sem retreinar.',
+          '[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) -- Requisitos de GPU, Apple Silicon e CPU.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- Instruções, parâmetros, padrões e formas de FROM.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- Importação de safetensors e GGUF; sem quantização na importação de GGUF.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- Tamanho de contexto padrão por VRAM.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- Código-fonte que mostra que ADAPTER é analisada.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- Argumentos do conversor e valores de --outtype.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- Uso do llama-quantize e nota sobre precisão.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- Conversor de adaptador LoRA para GGUF.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- Taxa de aprendizado, épocas, 3 GB de VRAM, 75 % de memória e 20 % de teste.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- Exportação para GGUF e alertas sobre o template de chat.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- Artigo original do LoRA (fatores 10.000 e 3 para o GPT-3 175B).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- Escala do tamanho do modelo e dos tokens de treinamento.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- Endereço de escuta padrão 127.0.0.1:11434 e OLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- O campo de licença lista Apache 2.0.',
+        ],
       },
     },
-    zh: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: '高级技术',
-      heroImage: '/images/create-custom-local-models-overview-hero-zh.webp',
-      title: '创建自定义本地 LLM 2026：使用 Unsloth 和 Ollama 进行微调与预训练',
-      seoTitle: '创建自定义本地LLM 2026：微调$500对比预训练$50K',
-      intro: '创建自定义本地 LLM 意味着微调现有模型或从零开始预训练。使用 LoRA 的微调在消费级硬件上可行：500 个样本、8GB VRAM、1-2 小时、$100-500。预训练成本为 $50,000-500,000，需要 100 亿+ tokens——仅对罕见的专有需求合理。本指南涵盖两种方法：使用 Unsloth 的 7 步微调路径、微调 vs. 预训练 vs. RAG 决策矩阵以及 Ollama 部署。',
-      metaDescription: '用LoRA微调Llama 3.1 8B：500个样本，8GB显存，1–2小时，$100–500。预训练：10B+令牌，数周，$50K–500K。含决策矩阵与Ollama部署指南。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '创建自定义本地 LLM 意味着微调现有模型或从零开始预训练。使用 LoRA 的微调在消费级硬件上可行：500 个样本、8GB VRAM、1-2 小时、$100-500。',
-      audience: '在生产或企业环境中部署本地 LLM 的工程师',
-      readTime: '阅读约 12 分钟',
-      educationalLevel: 'Advanced',
-      primaryTerm: '模型创建',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        inLanguage: 'zh',
-        url: 'https://www.promptquorum.com/zh/local-llms/create-custom-local-models',
-        headline: '创建自定义本地 LLM 2026：使用 Unsloth 和 Ollama 进行微调与预训练',
-        description: '使用 LoRA 微调 7B 模型：500 个样本、8GB VRAM、1-2 小时、$100-500。预训练：100 亿+ tokens、$50,000-500,000。包括决策矩阵、Unsloth 设置和 Ollama 部署。',
-        author: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': '自定义 LLM 微调' },
-          { '@type': 'Thing', 'name': 'LoRA 领域适配' },
-          { '@type': 'Thing', 'name': 'Unsloth 微调' },
-          { '@type': 'Thing', 'name': '预训练 vs 微调成本' },
-          { '@type': 'Thing', 'name': 'GGUF Ollama 部署' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro', '.key-takeaways'],
-        },
+  },
+  de: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-de.webp',
+    title: 'Eigene lokale LLMs erstellen 2026: Fine-Tuning, GGUF-Konvertierung, Ollama',
+    seoTitle: 'Eigenes lokales LLM 2026: Fine-Tuning, GGUF, Modelfile',
+    intro: 'Ein eigenes lokales LLM entsteht auf einem von drei Wegen: ein Modelfile, das das Verhalten eines vorhandenen Modells ändert, Fine-Tuning, das seine Gewichte ändert, oder Pre-Training, das ein neues Modell von Grund auf baut. Dieser Leitfaden beschreibt den praktischen Weg: mit LoRA feinabstimmen, zusammenführen, mit llama.cpp in GGUF konvertieren, quantisieren und das Ergebnis in [Ollama](https://ollama.com/) mit einem Modelfile ausführen.',
+    metaDescription: 'Eigenes lokales LLM erstellen: LoRA-Fine-Tuning, GGUF-Konvertierung mit llama.cpp, Quantisierung und Start in Ollama per Modelfile. Befehle aus der Doku.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'Ein eigenes lokales LLM entsteht auf einem von drei Wegen: ein Modelfile, das das Verhalten eines vorhandenen Modells ändert, Fine-Tuning, das seine Gewichte ändert, oder Pre-Training, das ein neues Modell von Grund auf baut. Für die meisten Projekte ist der praktische Weg: LoRA-Fine-Tuning, Adapter zusammenführen, mit llama.cpp in GGUF konvertieren, mit llama-quantize quantisieren und die Datei über ein Modelfile in Ollama ausführen.',
+    audience: 'Entwickler, die eigene lokale LLMs für Produktion oder interne Nutzung bauen',
+    readTime: '12 Min. Lesezeit',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: 'Zusammenfassung',
+        anchor: '#key-takeaways',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'zh',
-        mainEntity: [
+      {
+        label: 'Anpassungsansätze',
+        anchor: '#approaches',
+      },
+      {
+        label: 'Fine-Tuning-Ablauf',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA vs. Full Fine-Tuning',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'In GGUF konvertieren',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'GGUF quantisieren',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Modelfile schreiben',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: 'Erstellen und starten',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'Safetensors importieren',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'Adapter-Weg',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Modelfile-Anweisungen',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'Parameter-Standardwerte',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: 'Pre-Training Grundlagen',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: 'Evaluation',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'Häufige Fehler',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Daten und Lizenzen',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'Tool-Versionen',
+        anchor: '#tool-versions',
+      },
+      {
+        label: 'Weiterführende Artikel',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            name: '微调能否匹配预训练模型的质量？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '经过微调的模型在您的特定领域可能超过基础模型的性能，但不会达到更大预训练模型的知识广度。在法律文件上微调的 Llama 3.1 8B 会在法律任务上优于 Llama 3.3 70B，但在一般知识上表现不佳。当领域特定的准确性比广度更重要时，选择微调。',
-            },
+            type: 'one-sentence',
+            text: 'Ein Modelfile verpackt ein vorhandenes Modell mit Systemprompt, Parametern und Template, LoRA-Fine-Tuning ändert seine Gewichte, und Pre-Training baut ein neues Modell von Grund auf; für die meisten Projekte ist der praktische Weg LoRA-Fine-Tuning, GGUF-Konvertierung mit llama.cpp, Quantisierung mit llama-quantize und ollama create.',
           },
           {
-            '@type': 'Question',
-            name: '有效微调需要多少数据？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '可用模型最少需要 500-1,000 个样本；生产质量需要 5,000+。数据质量比数量更重要——1,000 个高质量样本优于 50,000 个低质量样本。对于小数据集（500-2,000 个样本），使用 LoRA；仅当有 10,000+ 个样本时才进行完整微调。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'LoRA 和完整微调有什么区别？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'LoRA（低秩适配）仅更新约 1-2% 的模型权重，使其速度快 4 倍，VRAM 需求少 80-90%。完整微调更新所有权重，精度提升边际（约 2-5%），但需要大量计算资源。大多数项目使用 LoRA；仅当有预算时才进行完整微调。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '何时应考虑预训练而不是微调？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '仅当：(1) 有超过 100 亿个 tokens 的独特数据，(2) 微调未能持续达到准确性目标，(3) 预算超过 $50,000，(4) 需要专有模型获得竞争优势时。对于 99% 的组织，微调才是正确选择。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '如何评估自定义模型是否可用于生产？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '在 3 个维度上测试：(1) 任务特定指标（准确性、F1、BLEU），(2) 基准对比（在 MMLU 或 HumanEval 上运行与基础模型比较），(3) 业务指标（是否改进实际成果？）。如果微调模型在您的任务上比基础模型性能提升 5-10%，则可用于生产。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '能否结合微调和提示工程获得更好的结果？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '是的——这是最佳实践。微调处理结构性变化（领域语言、格式）；提示工程处理特定用例。经过微调的法律模型加上良好的提示工程会优于单独使用任何一种。从提示优化开始（免费），然后根据需要进行微调。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '微调应使用哪个框架？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Unsloth（最高快2×，[参见unsloth.ai](https://github.com/unslothai/unsloth)）、Axolotl（灵活）和 Hugging Face Transformers（官方、文档最全）是主要选择。Unsloth 推荐用于速度；Axolotl 推荐用于多 GPU 设置。所有都支持 LoRA 并可与 Ollama 集成进行部署。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '如何判断预训练成本是否值得？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '计算：(1) 估计微调与预训练在您任务上的质量差距（例如微调达到 85%，预训练可能达到 92%），(2) 量化精度点的业务价值（例如 +1% 准确性 = $10,000 收入），(3) 如果（$50,000 预训练成本）<（7% 改进的价值），则预训练。否则，微调。',
-            },
+            type: 'plain-terms',
+            text: 'Für ein eigenes Ollama-Modell müssen Sie nichts trainieren: Ein Modelfile kann auf einem vorhandenen Modell einen Systemprompt und Parameter setzen. Trainieren Sie nur, wenn das Modell Ihre Daten, Ihren Stil oder Ihr Ausgabeformat lernen soll. Nach dem Training muss das Modell in GGUF konvertiert und quantisiert werden, damit Ollama es als einzelne Datei ausführen kann.',
           },
         ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'zh',
-        name: '如何创建和部署自定义本地 LLM',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': '收集 500-5,000 个领域特定样本', 'text': '每个样本 = JSON/JSONL 格式的输入 + 预期输出' },
-          { '@type': 'HowToStep', 'position': 2, 'name': '选择基础模型（Llama 3.1 8B 或 Qwen3 8B）', 'text': '使用指令调优变体以获得最佳结果' },
-          { '@type': 'HowToStep', 'position': 3, 'name': '使用 Unsloth 通过 LoRA 训练（快 4 倍）', 'text': 'lora_r=16, learning_rate=2e-4, 3 个 epoch, 8GB VRAM' },
-          { '@type': 'HowToStep', 'position': 4, 'name': '在保留的测试集上评估', 'text': '在未见过的数据上测量准确性、F1 或特定任务指标' },
-          { '@type': 'HowToStep', 'position': 5, 'name': '将 LoRA 适配器合并到基础模型中', 'text': 'model.merge_and_unload() 创建单个模型文件' },
-          { '@type': 'HowToStep', 'position': 6, 'name': '转换为 GGUF 并量化', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': '部署到 Ollama', 'text': '创建带有 FROM ./model.gguf 的 Modelfile，然后运行 ollama create my-model -f Modelfile' },
+        items: [
+          '**Modelfile:** `ollama create` baut aus einer `FROM`-Zeile plus optionalen Zeilen `PARAMETER`, `TEMPLATE` und `SYSTEM` ein benanntes Modell. Es trainiert das Modell nicht.',
+          '**Fine-Tuning:** LoRA trainiert kleine Adapter-Gewichte auf Ihren Beispielen; Unsloth dokumentiert Fine-Tuning mit nur 3 GB VRAM über seine Notebooks.',
+          '**Export:** `convert_hf_to_gguf.py` schreibt f32-, f16-, bf16- oder q8_0-Dateien; für Q4_K_M folgt anschließend `llama-quantize`. Ollama quantisiert GGUF-Dateien beim Import nicht.',
+          '**Kontext:** Setzen Sie `num_ctx` ausdrücklich. Ollama dokumentiert Standardwerte von 4k unter 24 GiB VRAM, 32k ab 24 GiB und 256k ab 48 GiB, die Modelfile-Referenz nennt 2048.',
+          '**Pre-Training:** braucht einen sehr großen Datenbestand und einen GPU-Cluster; probieren Sie zuerst Prompting, RAG und LoRA.',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        inLanguage: 'zh',
-        url: 'https://www.promptquorum.com/zh/local-llms/create-custom-local-models',
-        name: '自定义 LLM 方法：决策矩阵',
-        numberOfItems: 3,
-        itemListElement: [
+      approaches: {
+        id: 'approaches',
+        title: 'Anpassungsansätze: Modelfile, RAG, LoRA, Pre-Training',
+        content: [
+          'Beginnen Sie mit dem günstigsten Ansatz, der das Problem lösen kann. Jede weitere Zeile der Tabelle verändert mehr am System und braucht mehr Daten und Rechenleistung.',
+        ],
+        columns: [
+          'Ansatz',
+          'Was sich ändert',
+          'Benötigt',
+          'Geeignet für',
+        ],
+        rows: [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: '微调（推荐）',
-            description: '用 500～5,000 个特定领域的样本微调现有模型。成本：$100-500，时间：1-4 小时，VRAM：8GB。对于大多数拥有领域特定数据的组织来说，最实用的方法。',
+            Ansatz: 'Modelfile (SYSTEM, PARAMETER)',
+            "Was sich ändert": 'Anweisungen und Einstellungen',
+            "Benötigt": 'Ein Basismodell',
+            "Geeignet für": 'Ton, Format, feste Regeln',
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG（免费）',
-            description: '检索增强生成：无需培训。成本：$0，时间：即时，VRAM：最小。适合快速迭代和没有标记训练数据的组织。',
+            Ansatz: 'RAG',
+            "Was sich ändert": 'Dokumente im Prompt',
+            "Benötigt": 'Embedding-Modell, Suchindex',
+            "Geeignet für": 'Sich oft ändernde Fakten',
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: '预训练（罕见）',
-            description: '从头开始在 100B+ token 原始数据上训练。成本：$50,000-500,000，时间：数周-数月，VRAM：100+ GB。仅适用于拥有大量预算的专有模型。',
+            Ansatz: 'LoRA / QLoRA Fine-Tuning',
+            "Was sich ändert": 'Kleine Adapter-Gewichte',
+            "Benötigt": 'Beispiele, eine GPU',
+            "Geeignet für": 'Stil, Format, Fachsprache',
+          },
+          {
+            Ansatz: 'Full Fine-Tuning',
+            "Was sich ändert": 'Alle Modellgewichte',
+            "Benötigt": 'Deutlich mehr GPU-Speicher',
+            "Geeignet für": 'Wenn LoRA nicht reicht',
+          },
+          {
+            Ansatz: 'Pre-Training',
+            "Was sich ändert": 'Ein neues Basismodell',
+            "Benötigt": 'Riesiger Datensatz, Cluster',
+            "Geeignet für": 'Neue Basismodelle',
           },
         ],
       },
-      toc: [
-        { label: '核心要点', anchor: '#key-takeaways' },
-        { label: '微调与预训练', anchor: '#finetuning-vs-pretraining' },
-        { label: '微调路径', anchor: '#finetuning-path' },
-        { label: 'LoRA 对比完整微调', anchor: '#lora-vs-full-finetuning' },
-        { label: 'VRAM 需求', anchor: '#vram-requirements-finetuning' },
-        { label: 'Ollama 部署', anchor: '#ollama-deployment' },
-        { label: '预训练基础', anchor: '#pretraining-basics' },
-        { label: '决策矩阵', anchor: '#decision-matrix' },
-        { label: '领域适配策略', anchor: '#domain-adaptation' },
-        { label: '评估指标', anchor: '#evaluation' },
-        { label: '常见错误', anchor: '#common-mistakes' },
-        { label: '常见问题', anchor: '#faq' },
-        { label: '相关阅读', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: '幻灯片涵盖微调与预训练成本分析、Unsloth 7 步路径、GGUF 量化和 Ollama 部署步骤。下载为自定义 LLM 微调参考卡。',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '定制本地LLM意味着要么用LoRA对现有模型进行微调（500个样本、8GB显存、1-2小时、100-500美元），要么从零开始预训练（5万-50万美元、100亿以上tokens）——对几乎所有人来说，微调都是实用的选择，而预训练只在罕见的专有需求下才合理。' },
-            { type: 'plain-terms', text: '大多数想要定制AI模型的人应该选择微调，而不是预训练。微调是拿一个现成模型，用几百个样本，在一块消费级GPU上，花一个下午的时间让它贴近你的特定数据或风格。预训练则是从零构建一个模型，成本堪比一套房子——只有当你有真正独特、任何现有模型都无法通过调整满足的需求时，才值得这样做。' },
-          ],
-          items: [
-            '**微调（推荐）：** 8GB VRAM、500+ 样本、1-4 小时。成本：$100-500。',
-            '**预训练：** 8+ GPU、100B+ tokens、数周。成本：$50,000-500,000。',
-            '大多数组织应该微调，不应预训练。自定义预训练的收益递减。',
-            '最佳方法：先在领域数据上进行微调，然后评估预训练是否合理。',
-            '截至 2026 年 8 月，除非需要专有模型，否则预训练很少正当。',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: '微调与预训练对比',
-          columns: ['方面', '微调', '预训练'],
-          rows: [
-            { '方面': '训练时间', '微调': '1-4 小时', '预训练': '数周-数月' },
-            { '方面': 'VRAM 需求', '微调': '8GB', '预训练': '100+ GB（多 GPU）' },
-            { '方面': '数据需求', '微调': '500-5k 个样本', '预训练': '100B+ tokens' },
-            { '方面': '成本', '微调': '$100-500', '预训练': '$50,000-500,000' },
-            { '方面': '定制化', '微调': '领域知识', '预训练': '专有模型' },
-            { '方面': '适用时机', '微调': '99% 的情况', '预训练': '罕见、特殊需求' },
-          ],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-zh.svg',
-          imageCaption: '微调（1-4 小时、$100-500、8GB VRAM）vs 预训练（数周-数月、$50,000-500,000、100+ GB）：训练时间、成本、数据需求和适用场景对比。',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: '微调路径（推荐）',
-          numberedItems: [
-            '收集 500-5,000 个高质量领域特定样本。',
-            '选择基础模型（Llama 3.1 8B、Qwen 7B 等）。',
-            '使用 LoRA 进行高效训练（快 4 倍，质量相同）。',
-            '在 GPU 上训练 3-5 个 epoch。',
-            '在测试集上评估（精确率、召回率、自定义指标）。',
-            '将 LoRA 适配器合并到基础模型中。',
-            '部署为生产模型。',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-zh.svg',
-          imageCaption: '7 步微调工作流：收集数据 → 选择基础模型 → 使用 LoRA 训练（3-5 epoch、8GB VRAM）→ 评估 → 合并 → 转换为 GGUF → 部署到 Ollama。总时间：1-4 小时。',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA 与完整微调：选择哪个？',
-          content: [
-            'LoRA（低秩适配）仅更新 1-2% 的模型权重，使其速度快 4 倍，VRAM 需求少 80-90%。完整微调更新所有权重，精度略有提升（2-5% 改进），但需要 64+ GB VRAM 和大量计算资源。',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-zh.svg',
-          imageCaption: 'LoRA（快 4 倍、8GB VRAM、95-98% 准确率）vs 完整微调（基线速度、64+ GB VRAM、+2-5% 增益）：速度-精度权衡和 VRAM 需求对比。',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: '按模型大小的 VRAM 需求',
-          content: [
-            '并非所有模型都能在 8GB VRAM 上进行 LoRA 微调。以下是您可以运行的：',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-zh.svg',
-          imageCaption: '微调 VRAM 兼容性：3B-8B 模型 ✓ 在 8GB 上运行、13B ✓ 运行但紧张、32B 需要 64+ GB、70B 不可行。LoRA 批量训练增加约 25% 开销。',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: '将自定义模型部署到 Ollama',
-          content: [
-            '合并 LoRA 适配器后，分 3 步部署到 Ollama：',
-          ],
-          numberedItems: [
-            '**第 1 步——导出为 GGUF：** 使用 llama.cpp 的转换脚本将合并的模型从 PyTorch/safetensors 格式转换为 GGUF。这对 Ollama 和 llama.cpp 兼容性至关重要。\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**第 2 步——创建 Ollama Modelfile：** 定义模型的系统提示、参数和推理设置。\n```\nFROM ./my-custom-model.gguf\nSYSTEM "You are a [your domain] expert..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**第 3 步——注册和运行：** 将模型加载到 Ollama 以供本地或 API 访问。\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\n您的微调模型现在可通过位于 localhost:11434 的 Ollama OpenAI 兼容 API 访问——与任何标准 Ollama 模型相同。与 Continue.dev、Open WebUI 或通过 Python/Node.js OpenAI SDK 的自定义应用配合使用。',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: '预训练：何时以及为什么',
-          content: [
-            '**预训练是指从原始数据（书籍、文件、代码）中学习。** 仅在以下情况下合理：',
-            '1. 拥有超过 100 亿个 tokens 的独特有价值数据。',
-            '2. 预训练模型在您的领域中表现不佳。',
-            '3. 预算超过 $50,000（现实成本）。',
-            '4. 需要专有模型（竞争优势）。',
-            '示例：拥有 500GB 私有研究数据的基因组公司可能需要自定义预训练。',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: '决策矩阵：选择哪种方法？',
-          content: [
-            '存在三种主要的自定义模型方法。根据您的数据、预算和时间表选择：',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-zh.svg',
-          imageCaption: '决策矩阵：无训练数据时使用 RAG（$0）、有 500+ 样本时使用微调（$100-500、1-4 小时）、有 100B+ tokens 时使用预训练（$50,000-500,000、数周-数月）。',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: '领域适配策略',
-          content: [
-            '**不进行完整预训练的情况下，改进模型在您领域的性能：**',
-          ],
-          items: [
-            '**继续预训练：** 获取基础模型，在领域数据上训练（10B+ tokens）。比完整预训练更便宜。',
-            '**LoRA 微调：** 最实用。在 500+ 样本上调优。',
-            '**提示工程：** 精心设计提示。免费，但有局限。',
-            '**RAG：** 检索文档，提供上下文。无需重训就能工作。',
-            '**集合：** 组合多个模型。',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: '评估指标',
-          content: [
-            '衡量模型质量：',
-          ],
-          items: [
-            '**任务特定指标：** 准确性、F1 分数、BLEU（文本生成）。',
-            '**基准测试：** 在标准基准上运行（MMLU、HumanEval）。',
-            '**人工评估：** 手动评分（耗时但准确）。',
-            '**业务指标：** 模型是否改进实际业务成果？',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '常见错误',
-          items: [
-            '**数据不足的预训练。** <10B tokens 会浪费计算。改用微调。',
-            '**评估不充分。** 仅看训练损失会误导。在未见过的数据上测试。',
-            '**期望自定义模型与 GPT-4 相当。** 开源模型与前沿模型之间的差距很大。',
-            '**忽视推理成本。** 更大的自定义模型 = 更高的推理成本。考虑权衡。',
-            '**跳过 GGUF 转换步骤。** 使用 Unsloth 或 HuggingFace 微调后，模型为 PyTorch/safetensors 格式。Ollama 和 llama.cpp 需要 GGUF。使用 llama.cpp 的 `convert_hf_to_gguf.py` 进行转换。没有此步骤，微调模型无法在 Ollama、LM Studio 或任何基于 GGUF 的推理引擎中运行。始终在转换时量化（推荐 Q4_K_M）以将文件大小减少 3-4 倍。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '常见问题',
-          faqs: [
-            {
-              q: '微调能否匹配预训练模型的质量？',
-              a: '经过微调的模型在您的特定领域可能超过基础模型的性能，但不会达到更大预训练模型的知识广度。在法律文件上微调的 Llama 3.1 8B 会在法律任务上优于 Llama 3.3 70B，但在一般知识上表现不佳。当领域特定的准确性比广度更重要时，选择微调。',
-            },
-            {
-              q: '有效微调需要多少数据？',
-              a: '可用模型最少需要 500-1,000 个样本；生产质量需要 5,000+。数据质量比数量更重要——1,000 个高质量样本优于 50,000 个低质量样本。对于小数据集（500-2,000 个样本），使用 LoRA；仅当有 10,000+ 个样本时才进行完整微调。',
-            },
-            {
-              q: 'LoRA 和完整微调有什么区别？',
-              a: 'LoRA（低秩适配）仅更新约 1-2% 的模型权重，使其速度快 4 倍，VRAM 需求少 80-90%。完整微调更新所有权重，精度提升边际（约 2-5%），但需要大量计算资源。大多数项目使用 LoRA；仅当有预算时才进行完整微调。',
-            },
-            {
-              q: '何时应考虑预训练而不是微调？',
-              a: '仅当：(1) 有超过 100 亿个 tokens 的独特数据，(2) 微调未能持续达到准确性目标，(3) 预算超过 $50,000，(4) 需要专有模型获得竞争优势时。对于 99% 的组织，微调才是正确选择。',
-            },
-            {
-              q: '如何评估自定义模型是否可用于生产？',
-              a: '在 3 个维度上测试：(1) 任务特定指标（准确性、F1、BLEU），(2) 基准对比（在 MMLU 或 HumanEval 上运行与基础模型比较），(3) 业务指标（是否改进实际成果？）。如果微调模型在您的任务上比基础模型性能提升 5-10%，则可用于生产。',
-            },
-            {
-              q: '能否结合微调和提示工程获得更好的结果？',
-              a: '是的——这是最佳实践。微调处理结构性变化（领域语言、格式）；提示工程处理特定用例。经过微调的法律模型加上良好的提示工程会优于单独使用任何一种。从提示优化开始（免费），然后根据需要进行微调。',
-            },
-            {
-              q: '微调应使用哪个框架？',
-              a: 'Unsloth（最高快2×，[参见unsloth.ai](https://github.com/unslothai/unsloth)）、Axolotl（灵活）和 Hugging Face Transformers（官方、文档最全）是主要选择。Unsloth 推荐用于速度；Axolotl 推荐用于多 GPU 设置。所有都支持 LoRA 并可与 Ollama 集成进行部署。',
-            },
-            {
-              q: '如何判断预训练成本是否值得？',
-              a: '计算：(1) 估计微调与预训练在您任务上的质量差距（例如微调达到 85%，预训练可能达到 92%），(2) 量化精度点的业务价值（例如 +1% 准确性 = $10,000 收入），(3) 如果（$50,000 预训练成本）<（7% 改进的价值），则预训练。否则，微调。',
-            },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: '地区考虑事项',
-          content: [
-            '**自定义模型涉及因地区而异的数据隐私和监管影响。在部署微调或预训练模型之前，理解地区合规要求至关重要。**',
-          ],
-          items: [
-            '**中国（数据安全法、网络空间管理）：** 中国《数据安全法》和网络空间管理规则要求对个人和工业数据进行本地处理。在中国数据上训练的自定义模型必须在中国基础设施上训练。为在中国部署的预训练模型需要网络空间管理注册。考虑在华本地微调和部署。',
-            '**亚太地区（数据跨境）：** 新加坡、韩国和澳大利亚等地有数据驻留框架。自定义模型在多个 APAC 国家部署需要评估各自的数据本地化义务。一些国家（泰国、菲律宾）要求个人数据由当地运营商处理。设计支持地区部署的模型管道。',
-            '**企业部署（金融/医疗/法律）：** 部署在受管制行业（银行、医疗、律师事务所）的微调模型需要审计跟踪和模型变更文档。许多企业使用本地推理来满足数据驻留和客户隐私要求。实施模型版本控制、评估日志和访问控制。',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '相关阅读',
-          items: [
-            '[使用 LoRA 微调本地 LLM](/zh/local-llms/fine-tuning-local-llms-lora) -- 高效微调的分步指南。',
-            '[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms-2026) -- 推荐用于微调的基础模型。',
-            '[本地模型量化](/zh/local-llms/llm-quantization-explained) -- 在不损失质量的情况下减小模型大小。',
-            '[本地 LLM 硬件指南](/zh/local-llms/local-llm-hardware-guide) -- GPU、Apple Silicon 和 CPU 需求。',
-            '如何评估本地 LLM -- 基准和测试框架。',
-            '[提示工程指南](/zh/prompt-engineering) -- 无需重训模型的替代方法。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '参考资源',
-          items: [
-            '[Chinchilla 缩放规律](https://arxiv.org/abs/2203.15556) -- 训练和推理的最优计算分配。',
-            '[指令调优综述](https://arxiv.org/abs/2308.10792) -- 微调方法的综合评述。',
-            '[LoRA：低秩适配](https://arxiv.org/abs/2106.09685) -- 高效的微调方法。',
-            '[Hugging Face 微调指南](https://huggingface.co/docs/transformers/training) -- 官方微调文档。',
-          ],
-        },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'Fine-Tuning-Ablauf mit LoRA',
+        numberedItems: [
+          'Sammeln Sie Beispiele im Format, das Ihr Modell erwartet (Eingabe plus gewünschte Antwort) und bereinigen Sie sie: Die Datenqualität prägt das Ergebnis maßgeblich.',
+          'Wählen Sie ein instruktionsfeinabgestimmtes Basismodell, dessen Lizenz Ihre Nutzung erlaubt, und notieren Sie den genauen Namen und das Chat-Template.',
+          'Halten Sie etwa 20 % der Beispiele als Testset zurück (die Aufteilung, die Unsloth für Tests vorschlägt).',
+          'Trainieren Sie einen LoRA-Adapter, zum Beispiel mit [Unsloth](https://unsloth.ai/), Axolotl oder Hugging Face Transformers mit PEFT. Unsloth nennt eine Standard-Lernrate von 2e-4 und empfiehlt 1-3 Epochen, um Überanpassung zu begrenzen.',
+          'Bewerten Sie den Adapter auf dem zurückgehaltenen Testset und vergleichen Sie ihn mit dem unveränderten Basismodell bei denselben Prompts.',
+          'Führen Sie den Adapter mit dem Basismodell zusammen und speichern Sie 16-Bit-Safetensors-Gewichte (zum Beispiel mit `merge_and_unload()` aus PEFT) oder nutzen Sie die Merge-Speicherfunktion Ihres Frameworks.',
+          'Konvertieren Sie das zusammengeführte Modell in GGUF, quantisieren Sie es und importieren Sie es in Ollama (nächste Abschnitte).',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA vs. Full Fine-Tuning',
+        content: [
+          'LoRA friert die ursprünglichen Gewichte ein und trainiert stattdessen kleine Low-Rank-Matrizen. Das LoRA-Paper berichtet, dass es im Vergleich zum Fine-Tuning von GPT-3 175B mit Adam die trainierbaren Parameter um das 10.000-Fache und den GPU-Speicher um das 3-Fache senkt; bei kleinen Modellen fallen die Einsparungen anders aus.',
+          'QLoRA ergänzt eine 4-Bit-Quantisierung der eingefrorenen Basisgewichte. Unsloth gibt an, dass 4-Bit-Quantisierung 75 % Speicher spart und dass seine Notebooks mit nur 3 GB VRAM feinabstimmen können.',
+          'Full Fine-Tuning aktualisiert jedes Gewicht und braucht weit mehr Speicher. Nutzen Sie es nur, wenn mit Ihren Daten trainierte LoRA-Adapter Ihr Ziel auf einem zurückgehaltenen Test nicht erreichen.',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'Das zusammengeführte Modell in GGUF konvertieren',
+        content: [
+          'Führen Sie diese Befehle in einer Shell aus. Voraussetzungen: git, Python 3 und pip sind installiert, und ein Ordner namens merged-model neben dem Ausführungsort enthält die zusammengeführten Safetensors-Gewichte und die Tokenizer-Dateien.',
+          '`convert_hf_to_gguf.py` akzeptiert für `--outtype` die Werte f32, f16, bf16, q8_0, tq1_0, tq2_0 und auto. Q4_K_M kann es nicht schreiben: konvertieren Sie zuerst nach bf16 und quantisieren Sie im nächsten Schritt.',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'GGUF mit llama-quantize quantisieren',
+        content: [
+          'Führen Sie diese Befehle im llama.cpp-Ordner aus dem vorigen Schritt aus. Voraussetzungen: CMake und ein C++-Compiler sind installiert.',
+          'Das Quantize-Tool von llama.cpp nimmt eine hochpräzise GGUF-Datei wie F32 oder BF16 und schreibt eine kleinere quantisierte Datei. Laut README kann Quantisierung Genauigkeit kosten, testen Sie daher die quantisierte Datei und nicht nur die bf16-Version.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Das Modelfile schreiben',
+        content: [
+          'Speichern Sie diesen Text als Datei namens Modelfile in dem Ordner, der die .gguf-Dateien enthält (dem übergeordneten Ordner von llama.cpp). Es ist Modelfile-Syntax, kein Shell-Skript.',
+          '`FROM` akzeptiert einen Modellnamen, einen .gguf-Pfad (absolut oder relativ zum Modelfile) oder ein Safetensors-Verzeichnis. Wirken Antworten fehlerhaft, ergänzen Sie ein `TEMPLATE`, das zum Chat-Template des Trainings passt: Laut Unsloth stammen schlechte oder endlose Ausgaben in Ollama meist von einem falschen Chat-Template.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Das Modell in Ollama erstellen und starten',
+        content: [
+          'Führen Sie diese Befehle in einer Shell im Ordner mit dem Modelfile aus. `cd ..` setzt voraus, dass Sie sich noch im llama.cpp-Ordner der vorigen Schritte befinden.',
+          'Ollama stellt seine API standardmäßig auf 127.0.0.1 Port 11434 bereit. Setzen Sie `OLLAMA_HOST` auf 0.0.0.0, um von anderen Rechnern zuzugreifen, kann jeder, der diesen Port erreicht, die API nutzen: Die Ollama-FAQ beschreibt keine Authentifizierung, beschränken Sie den Port daher per Firewall oder VPN.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'Safetensors-Gewichte direkt importieren',
+        content: [
+          'Bei unterstützten Architekturen können Sie die GGUF-Konvertierung überspringen: Legen Sie ein Modelfile mit dieser einen Zeile in das Verzeichnis mit den Safetensors-Gewichten (dort gilt `FROM .`) und führen Sie in diesem Verzeichnis `ollama create my-model` aus.',
+          'Laut Ollama-Doku muss das Verzeichnis Gewichte einer unterstützten Architektur enthalten; weitere Kompatibilitätsangaben fehlen, prüfen Sie daher die Ollama-Importseite für Ihre Modellfamilie.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'Adapter-Weg: ADAPTER und convert_lora_to_gguf.py',
+        content: [
+          'Der Modelfile-Parser von Ollama akzeptiert eine `ADAPTER`-Anweisung, doch die aktuelle Modelfile-Referenz führt sie nicht auf, und die Importseite beschreibt keine Adapter-Importe. Prüfen Sie sie daher gegen Ihre Ollama-Version. Diesen Weg haben wir nicht getestet.',
+          'llama.cpp enthält `convert_lora_to_gguf.py` (wandelt einen LoRA-Adapter in GGUF um, `--base` zeigt auf das Basismodell) und `llama-export-lora` (wendet Adapter auf ein Basismodell an und exportiert das Ergebnis). Ein Adapter funktioniert nur mit genau dem Basismodell, auf dem er trainiert wurde.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Modelfile-Anweisungen im Überblick',
+        content: [
+          'Laut Ollama-Modelfile-Referenz sind Anweisungen nicht groß-/kleinschreibungsabhängig und in beliebiger Reihenfolge möglich. Nur `FROM` ist Pflicht.',
+        ],
+        columns: [
+          'Anweisung',
+          'Funktion',
+        ],
+        rows: [
+          {
+            Anweisung: 'FROM',
+            Funktion: 'Basismodell, .gguf-Datei oder Safetensors-Ordner',
+          },
+          {
+            Anweisung: 'PARAMETER',
+            Funktion: 'Setzt einen Laufzeitparameter',
+          },
+          {
+            Anweisung: 'TEMPLATE',
+            Funktion: 'Vollständiges Prompt-Template (Go-Syntax)',
+          },
+          {
+            Anweisung: 'SYSTEM',
+            Funktion: 'Systemnachricht im Template',
+          },
+          {
+            Anweisung: 'ADAPTER',
+            Funktion: 'LoRA-Adapter-Pfad (nur Parser, siehe oben)',
+          },
+          {
+            Anweisung: 'LICENSE',
+            Funktion: 'Lizenztext des geteilten Modells',
+          },
+          {
+            Anweisung: 'MESSAGE',
+            Funktion: 'Vorgegebener Gesprächsverlauf',
+          },
+          {
+            Anweisung: 'REQUIRES',
+            Funktion: 'Mindestversion von Ollama',
+          },
+          {
+            Anweisung: 'CAPABILITY',
+            Funktion: 'Deklariert eine zusätzliche Fähigkeit',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: 'Parameter-Standardwerte und der Konflikt bei der Kontextlänge',
+        content: [
+          'Die folgenden Werte sind die in der Ollama-Modelfile-Referenz genannten Standardwerte. Setzen Sie jeden Wert, auf den Sie sich verlassen, ausdrücklich.',
+          'Die Kontextlänge ist zweimal mit unterschiedlichen Werten dokumentiert. Die Ollama-Seite zur Kontextlänge nennt Standardwerte nach VRAM: 4k unter 24 GiB, 32k von 24 bis 48 GiB und 256k ab 48 GiB. Die Modelfile-Referenz nennt für `num_ctx` 2048. Verlassen Sie sich auf keinen der beiden: Setzen Sie `PARAMETER num_ctx` und prüfen Sie nach dem Laden mit `ollama ps`.',
+        ],
+        columns: [
+          'Parameter',
+          'Dokumentierter Standard',
+        ],
+        rows: [
+          {
+            Parameter: 'num_ctx',
+            "Dokumentierter Standard": 'Je nach VRAM (siehe Text); 2048 laut Modelfile-Seite',
+          },
+          {
+            Parameter: 'temperature',
+            "Dokumentierter Standard": '0,8',
+          },
+          {
+            Parameter: 'top_k',
+            "Dokumentierter Standard": '40',
+          },
+          {
+            Parameter: 'top_p',
+            "Dokumentierter Standard": '0,9',
+          },
+          {
+            Parameter: 'min_p',
+            "Dokumentierter Standard": '0,0',
+          },
+          {
+            Parameter: 'repeat_penalty',
+            "Dokumentierter Standard": '1,0 (deaktiviert)',
+          },
+          {
+            Parameter: 'repeat_last_n',
+            "Dokumentierter Standard": '64',
+          },
+          {
+            Parameter: 'num_predict',
+            "Dokumentierter Standard": '-1 (unbegrenzt)',
+          },
+          {
+            Parameter: 'seed',
+            "Dokumentierter Standard": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: 'Pre-Training: wann es gerechtfertigt ist',
+        content: [
+          'Pre-Training lernt ein Modell aus Rohtext und braucht einen sehr großen Datenbestand sowie einen GPU-Cluster. Das Chinchilla-Paper untersucht, wie Modellgröße und Trainings-Tokens bei gegebenem Rechenbudget gemeinsam skalieren sollten.',
+          'Erwägen Sie es nur, wenn Sie einen großen Datenbestand besitzen, den vorhandene Modelle nicht abdecken, LoRA-Fine-Tuning auf zurückgehaltenen Daten Ihr Ziel nicht erreicht und Sie die Rechenleistung finanzieren können. Beginnen Sie sonst mit Prompting, Modelfile, RAG oder LoRA.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: 'Vor dem Einsatz evaluieren',
+        content: [
+          'Messen Sie die Datei, die Sie tatsächlich ausführen, nicht nur den Trainingslauf.',
+        ],
+        items: [
+          '**Zurückgehaltenes Testset:** Beispiele, die das Modell im Training nie gesehen hat (Unsloth schlägt etwa 20 % vor).',
+          '**Aufgabenmetriken:** Genauigkeit, F1 oder eine Checkliste passend zu Ihrem Anwendungsfall.',
+          '**Vergleich mit dem Basismodell:** dieselben Prompts auf dem unveränderten Basismodell.',
+          '**Quantisierte Datei:** nach der Quantisierung erneut testen, denn laut llama.cpp kann sie Genauigkeit kosten.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Häufige Fehler',
+        items: [
+          '**q4_k_m an den Konverter übergeben.** `convert_hf_to_gguf.py --outtype` akzeptiert das nicht; nach bf16 oder q8_0 konvertieren, dann `llama-quantize` ausführen.',
+          '**Erwarten, dass ollama create eine GGUF-Datei quantisiert.** Laut Ollama-Importseite tut es das nicht.',
+          '**Falsches Chat-Template.** Ein vom Training abweichendes Template kann unsinnige oder endlose Ausgaben erzeugen.',
+          '**Auf den Standard-Kontext vertrauen.** Standardwerte unterscheiden sich nach Quelle und VRAM; `num_ctx` setzen und mit `ollama ps` prüfen.',
+          '**Auf Trainingsdaten testen.** Der Verlust auf Trainingsbeispielen sagt wenig über neue Eingaben.',
+          '**Adapter mit anderem Basismodell nutzen.** Ein Adapter passt nur zu dem Modell, auf dem er trainiert wurde.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Häufig gestellte Fragen',
+        faqs: [
+          {
+            q: 'Ist ein Modelfile dasselbe wie Fine-Tuning?',
+            a: 'Nein. Ein Modelfile verpackt ein vorhandenes Modell mit Systemprompt, Parametern und optional einem Template; es trainiert nichts. Fine-Tuning verändert Gewichte durch Training, und das Ergebnis wird anschließend über ein Modelfile in Ollama importiert.',
+          },
+          {
+            q: 'Wie importiere ich ein GGUF- oder Safetensors-Modell in Ollama?',
+            a: 'Für eine GGUF-Datei schreiben Sie ein Modelfile mit FROM /pfad/zur/datei.gguf und führen ollama create my-model aus. Für ein Safetensors-Verzeichnis einer unterstützten Architektur verwenden Sie FROM mit dem Verzeichnispfad. Ollama quantisiert GGUF-Dateien beim Import nicht; quantisieren Sie sie vorher mit llama-quantize von llama.cpp.',
+          },
+          {
+            q: 'Wie viele Trainingsbeispiele brauche ich?',
+            a: 'Die Unsloth-Anleitung nennt keine feste Zahl: Qualität und Menge der Daten prägen das Ergebnis maßgeblich. Beginnen Sie mit einem kleinen, sauberen Satz, halten Sie etwa 20 % für Tests zurück und ergänzen Sie Daten dort, wo der Test Lücken zeigt.',
+          },
+          {
+            q: 'Was ist der Unterschied zwischen LoRA und Full Fine-Tuning?',
+            a: 'LoRA friert die Basisgewichte ein und trainiert kleine Low-Rank-Matrizen. Das LoRA-Paper berichtet 10.000-mal weniger trainierbare Parameter und 3-mal weniger GPU-Speicher als beim vollständigen Fine-Tuning von GPT-3 175B mit Adam. Full Fine-Tuning aktualisiert alle Gewichte und braucht weit mehr Speicher.',
+          },
+          {
+            q: 'Welche Kontextlänge nutzt mein eigenes Modell?',
+            a: 'Die, die Sie setzen. Ollama dokumentiert VRAM-abhängige Standardwerte von 4k unter 24 GiB, 32k ab 24 GiB und 256k ab 48 GiB, die Modelfile-Referenz nennt für num_ctx 2048. Ergänzen Sie PARAMETER num_ctx im Modelfile und prüfen Sie mit ollama ps.',
+          },
+          {
+            q: 'Wann lohnt sich Pre-Training?',
+            a: 'Nur wenn Sie einen sehr großen Datenbestand besitzen, den vorhandene Modelle nicht abdecken, LoRA-Fine-Tuning auf zurückgehaltenen Daten Ihr Ziel nicht erreicht und Sie einen GPU-Cluster finanzieren können. Bei den meisten Projekten kommen Prompting, RAG oder LoRA zuerst.',
+          },
+          {
+            q: 'Welches Framework sollte ich für das Fine-Tuning nutzen?',
+            a: 'Unsloth, Axolotl und Hugging Face Transformers mit PEFT können alle LoRA-Adapter trainieren. Wählen Sie das Framework, dessen Dokumentation und Hardware-Unterstützung zu Ihrem Setup passen, und prüfen Sie vorher die Veröffentlichungsdaten in der Tabelle der Tool-Versionen.',
+          },
+          {
+            q: 'Darf ich mein eigenes Modell weitergeben oder verkaufen?',
+            a: 'Prüfen Sie zuerst die Lizenz des Basismodells. Die Modellkarte von Qwen3-8B nennt Apache 2.0; Metas Llama-Modelle stehen unter Metas eigener Community-Lizenz, deren Text Bedingungen für die Weitergabe von Ableitungen enthält. Lesen Sie den Lizenztext im Repository des Basismodells und geben Sie ihn in der LICENSE-Zeile des Modelfiles korrekt an.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: 'Trainingsdaten und Modelllizenzen',
+        content: [
+          'Dieser Abschnitt ist eine allgemeine Information und keine Rechtsberatung. Die Regeln unterscheiden sich nach Land und Datenart.',
+        ],
+        items: [
+          '**Personenbezogene Daten:** Beispiele mit personenbezogenen Daten sind verarbeitete personenbezogene Daten im Sinne von Gesetzen wie der DSGVO, deren Artikel 5 Absatz 1 Buchstabe c die Datenminimierung regelt. Entfernen oder anonymisieren Sie, was das Modell nicht braucht.',
+          '**Lizenzen:** Der Lizenztext des Basismodells bestimmt, ob und wie eine feinabgestimmte oder quantisierte Ableitung weitergegeben werden darf; lesen Sie ihn vor der Veröffentlichung.',
+          '**Sensible Felder:** Fragen Sie Ihre Rechts- oder Compliance-Stelle, bevor Sie mit Gesundheits-, Finanz- oder Mitarbeiterdaten trainieren.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: 'Referenzierte Tool-Versionen',
+        content: [
+          'Aktuelles GitHub-Release-Tag und sein Datum für jedes in diesem Leitfaden genannte Tool.',
+        ],
+        columns: [
+          'Tool',
+          'Aktuelles Release',
+          'Veröffentlicht',
+        ],
+        rows: [
+          {
+            Tool: '[Ollama](https://github.com/ollama/ollama/releases)',
+            "Aktuelles Release": 'v0.40.22',
+            "Veröffentlicht": '5. Dez. 2026',
+          },
+          {
+            Tool: '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "Aktuelles Release": 'v1.1.1',
+            "Veröffentlicht": '4. Dez. 2026',
+          },
+          {
+            Tool: '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "Aktuelles Release": 'v0.1.933-beta',
+            "Veröffentlicht": '11. Dez. 2026',
+          },
+          {
+            Tool: '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "Aktuelles Release": 'v0.21.1',
+            "Veröffentlicht": '27. Okt. 2026',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Weiterführende Artikel',
+        items: [
+          '[Lokale LLMs mit LoRA feinabstimmen](/de/local-llms/fine-tuning-local-llms-lora) -- LoRA-Training Schritt für Schritt.',
+          '[Beste Frameworks für LLM-Fine-Tuning](/de/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth, Axolotl und weitere im Vergleich.',
+          '[Quantisierung für lokale Modelle](/de/local-llms/llm-quantization-explained) -- Was Q4_K_M und andere Formate bedeuten.',
+          '[Ollama-Befehlsübersicht](/de/local-llms/ollama-command-guide) -- Alle Ollama-Befehle an einem Ort.',
+          '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) -- Dokumente ohne erneutes Training einbinden.',
+          '[Hardware-Guide für lokale LLMs](/de/local-llms/local-llm-hardware-guide) -- Anforderungen an GPU, Apple Silicon und CPU.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- Anweisungen, Parameter, Standardwerte und FROM-Formen.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- Import von Safetensors und GGUF; keine Quantisierung beim GGUF-Import.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- Standard-Kontextlänge nach VRAM.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- Quelltext, der zeigt, dass ADAPTER geparst wird.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- Konverter-Argumente und --outtype-Werte.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- Nutzung von llama-quantize und Hinweis zur Genauigkeit.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- Konverter von LoRA-Adapter zu GGUF.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- Lernrate, Epochen, 3 GB VRAM, 75 % Speicher und 20 % Testsplit.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- GGUF-Export und Hinweise zum Chat-Template.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- Original-LoRA-Paper (Faktoren 10.000 und 3 für GPT-3 175B).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- Skalierung von Modellgröße und Trainings-Tokens.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- Standard-Bindeadresse 127.0.0.1:11434 und OLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- Lizenzfeld nennt Apache 2.0.',
+        ],
       },
     },
+  },
+  fr: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-fr.webp',
+    title: 'Créer des LLM locaux personnalisés 2026 : fine-tuning, GGUF, Ollama',
+    seoTitle: 'LLM local personnalisé 2026 : fine-tuning, GGUF, Modelfile',
+    intro: 'Un LLM local personnalisé naît de l\'une de ces trois voies : un Modelfile qui change le comportement d\'un modèle existant, un fine-tuning qui modifie ses poids, ou un pré-entraînement qui construit un nouveau modèle de zéro. Ce guide décrit la voie pratique : affiner avec LoRA, fusionner, convertir en GGUF avec llama.cpp, quantifier, puis exécuter le résultat dans [Ollama](https://ollama.com/) avec un Modelfile.',
+    metaDescription: 'Créer un LLM local : fine-tuning LoRA, conversion GGUF avec llama.cpp, quantification et exécution dans Ollama via Modelfile. Commandes de la doc.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'Un LLM local personnalisé naît de l\'une de ces trois voies : un Modelfile qui change le comportement d\'un modèle existant, un fine-tuning qui modifie ses poids, ou un pré-entraînement qui construit un nouveau modèle de zéro. Pour la plupart des projets, la voie pratique est le fine-tuning LoRA, la fusion de l\'adaptateur, la conversion en GGUF avec llama.cpp, la quantification avec llama-quantize et l\'exécution du fichier dans Ollama via un Modelfile.',
+    audience: 'Ingénieurs qui créent des LLM locaux personnalisés pour la production ou un usage interne',
+    readTime: '12 min de lecture',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: 'Points clés',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'Approches de personnalisation',
+        anchor: '#approaches',
+      },
+      {
+        label: 'Parcours de fine-tuning',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA ou fine-tuning complet',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'Convertir en GGUF',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'Quantifier le GGUF',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Écrire le Modelfile',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: 'Créer et lancer',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'Importer des safetensors',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'Voie par adaptateur',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Instructions du Modelfile',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'Valeurs par défaut',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: 'Bases du pré-entraînement',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: 'Évaluation',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'Erreurs courantes',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Données et licences',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'Versions des outils',
+        anchor: '#tool-versions',
+      },
+      {
+        label: 'Lectures associées',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Un Modelfile empaquette un modèle existant avec un prompt système, des paramètres et un template, le fine-tuning LoRA modifie ses poids et le pré-entraînement construit un nouveau modèle de zéro ; pour la plupart des projets, la voie pratique est le fine-tuning LoRA, la conversion GGUF avec llama.cpp, la quantification avec llama-quantize puis ollama create.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Pour obtenir un modèle Ollama personnalisé, il n\'est pas nécessaire d\'entraîner quoi que ce soit : un Modelfile peut définir un prompt système et des paramètres sur un modèle déjà présent. N\'entraînez que si le modèle doit apprendre vos données, votre style ou votre format de sortie. Après l\'entraînement, il faut convertir le modèle en GGUF et le quantifier pour qu\'Ollama l\'exécute comme un fichier unique.',
+          },
+        ],
+        items: [
+          '**Modelfile :** `ollama create` construit un modèle nommé à partir d\'une ligne `FROM` et de lignes `PARAMETER`, `TEMPLATE` et `SYSTEM` facultatives. Il n\'entraîne pas le modèle.',
+          '**Fine-tuning :** LoRA entraîne de petits poids d\'adaptateur sur vos exemples ; Unsloth documente un fine-tuning avec seulement 3 Go de VRAM via ses notebooks.',
+          '**Export :** `convert_hf_to_gguf.py` écrit des fichiers f32, f16, bf16 ou q8_0 ; pour Q4_K_M, lancez ensuite `llama-quantize`. Ollama ne quantifie pas les fichiers GGUF à l\'import.',
+          '**Contexte :** définissez `num_ctx` explicitement. Ollama documente 4k sous 24 GiB de VRAM, 32k à partir de 24 GiB et 256k à partir de 48 GiB, alors que la référence du Modelfile indique 2048.',
+          '**Pré-entraînement :** exige un très grand corpus et un cluster de GPU ; essayez d\'abord le prompting, le RAG et LoRA.',
+        ],
+      },
+      approaches: {
+        id: 'approaches',
+        title: 'Approches de personnalisation : Modelfile, RAG, LoRA, pré-entraînement',
+        content: [
+          'Commencez par l\'approche la moins coûteuse capable de résoudre le problème. Chaque ligne suivante du tableau modifie davantage le système et exige plus de données et de calcul.',
+        ],
+        columns: [
+          'Approche',
+          'Ce qui change',
+          'Prérequis',
+          'Idéal pour',
+        ],
+        rows: [
+          {
+            Approche: 'Modelfile (SYSTEM, PARAMETER)',
+            "Ce qui change": 'Consignes et réglages',
+            "Prérequis": 'Un modèle de base',
+            "Idéal pour": 'Ton, format, règles fixes',
+          },
+          {
+            Approche: 'RAG',
+            "Ce qui change": 'Documents ajoutés au prompt',
+            "Prérequis": 'Modèle d\'embedding, index',
+            "Idéal pour": 'Faits qui changent souvent',
+          },
+          {
+            Approche: 'Fine-tuning LoRA / QLoRA',
+            "Ce qui change": 'Petits poids d\'adaptateur',
+            "Prérequis": 'Exemples, un GPU',
+            "Idéal pour": 'Style, format, jargon métier',
+          },
+          {
+            Approche: 'Fine-tuning complet',
+            "Ce qui change": 'Tous les poids',
+            "Prérequis": 'Bien plus de mémoire GPU',
+            "Idéal pour": 'Quand LoRA ne suffit pas',
+          },
+          {
+            Approche: 'Pré-entraînement',
+            "Ce qui change": 'Un nouveau modèle de base',
+            "Prérequis": 'Énorme corpus, cluster',
+            "Idéal pour": 'Nouveaux modèles de base',
+          },
+        ],
+      },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'Parcours de fine-tuning avec LoRA',
+        numberedItems: [
+          'Rassemblez des exemples au format attendu par votre modèle (entrée plus réponse souhaitée) et nettoyez-les : la qualité des données façonne en grande partie le résultat.',
+          'Choisissez un modèle de base de type instruct dont la licence autorise votre usage, et notez son nom exact et son template de chat.',
+          'Gardez environ 20 % des exemples comme jeu de test (la répartition que suggère Unsloth pour les tests).',
+          'Entraînez un adaptateur LoRA, par exemple avec [Unsloth](https://unsloth.ai/), Axolotl ou Hugging Face Transformers avec PEFT. Unsloth indique un taux d\'apprentissage par défaut de 2e-4 et recommande 1 à 3 époques pour limiter le surapprentissage.',
+          'Évaluez l\'adaptateur sur le jeu de test mis de côté et comparez-le au modèle de base inchangé avec les mêmes prompts.',
+          'Fusionnez l\'adaptateur dans le modèle de base et enregistrez des poids safetensors en 16 bits (par exemple avec `merge_and_unload()` de PEFT), ou utilisez l\'option de sauvegarde fusionnée de votre framework.',
+          'Convertissez le modèle fusionné en GGUF, quantifiez-le et importez-le dans Ollama (sections suivantes).',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA ou fine-tuning complet',
+        content: [
+          'LoRA gèle les poids d\'origine et entraîne à la place de petites matrices de faible rang. L\'article LoRA indique que, par rapport au fine-tuning de GPT-3 175B avec Adam, il réduit les paramètres entraînables d\'un facteur 10 000 et la mémoire GPU d\'un facteur 3 ; pour de petits modèles, les gains diffèrent.',
+          'QLoRA ajoute une quantification 4 bits des poids de base gelés. Unsloth indique que la quantification 4 bits économise 75 % de mémoire et que ses notebooks permettent de fine-tuner avec seulement 3 Go de VRAM.',
+          'Le fine-tuning complet met à jour chaque poids et exige beaucoup plus de mémoire. Ne l\'utilisez que si des adaptateurs LoRA entraînés sur vos données n\'atteignent pas votre objectif sur un test mis de côté.',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'Convertir le modèle fusionné en GGUF',
+        content: [
+          'Exécutez ces commandes dans un shell. Prérequis : git, Python 3 et pip sont installés, et un dossier nommé merged-model, à côté de l\'endroit où vous les lancez, contient les poids safetensors fusionnés et les fichiers du tokenizer.',
+          '`convert_hf_to_gguf.py` accepte pour `--outtype` les valeurs f32, f16, bf16, q8_0, tq1_0, tq2_0 et auto. Il ne sait pas écrire du Q4_K_M : convertissez d\'abord en bf16, puis quantifiez à l\'étape suivante.',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'Quantifier le GGUF avec llama-quantize',
+        content: [
+          'Exécutez ces commandes depuis le dossier llama.cpp créé à l\'étape précédente. Prérequis : CMake et un compilateur C++ sont installés.',
+          'L\'outil de quantification de llama.cpp prend un GGUF haute précision (F32 ou BF16) et écrit un fichier quantifié plus petit. Son README précise que la quantification peut entraîner une perte de précision : testez donc le fichier quantifié, pas seulement la version bf16.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Écrire le Modelfile',
+        content: [
+          'Enregistrez ce texte dans un fichier nommé Modelfile, dans le dossier qui contient les fichiers .gguf (le parent du dossier llama.cpp). C\'est de la syntaxe Modelfile, pas un script shell.',
+          '`FROM` accepte un nom de modèle, un chemin .gguf (absolu ou relatif au Modelfile) ou un dossier safetensors. Si les réponses semblent défaillantes, ajoutez un `TEMPLATE` correspondant au template de chat utilisé à l\'entraînement : selon Unsloth, des sorties médiocres ou sans fin sur Ollama viennent généralement d\'un template de chat incorrect.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Créer et lancer le modèle dans Ollama',
+        content: [
+          'Exécutez ces commandes dans un shell, depuis le dossier qui contient le Modelfile. `cd ..` suppose que vous êtes encore dans le dossier llama.cpp des étapes précédentes.',
+          'Ollama expose son API par défaut sur 127.0.0.1, port 11434. Si vous remplacez `OLLAMA_HOST` par 0.0.0.0 pour y accéder depuis d\'autres machines, toute personne pouvant atteindre ce port peut utiliser l\'API : la FAQ d\'Ollama ne décrit aucune authentification, restreignez donc le port avec un pare-feu ou un VPN.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'Importer directement des poids safetensors',
+        content: [
+          'Pour les architectures prises en charge, vous pouvez sauter la conversion GGUF : placez un Modelfile contenant cette seule ligne dans le dossier des poids safetensors (utilisez-y `FROM .`), puis lancez `ollama create my-model` depuis ce dossier.',
+          'La documentation d\'Ollama précise que le dossier doit contenir des poids d\'une architecture prise en charge sans donner d\'autres détails de compatibilité : consultez la page d\'import d\'Ollama pour votre famille de modèles.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'Voie par adaptateur : ADAPTER et convert_lora_to_gguf.py',
+        content: [
+          'L\'analyseur de Modelfile d\'Ollama accepte une instruction `ADAPTER`, mais le tableau actuel de la référence du Modelfile ne la liste pas et la page d\'import ne décrit pas l\'import d\'adaptateurs : vérifiez-la sur votre version d\'Ollama avant de vous y fier. Nous n\'avons pas testé cette voie.',
+          'llama.cpp fournit `convert_lora_to_gguf.py` (convertit un adaptateur LoRA en GGUF, `--base` désigne le modèle de base) et `llama-export-lora` (applique des adaptateurs à un modèle de base et exporte le résultat). Un adaptateur ne fonctionne qu\'avec le modèle de base exact sur lequel il a été entraîné.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Les instructions du Modelfile en un coup d\'œil',
+        content: [
+          'Selon la référence du Modelfile d\'Ollama, les instructions ne sont pas sensibles à la casse et peuvent apparaître dans n\'importe quel ordre. Seule `FROM` est obligatoire.',
+        ],
+        columns: [
+          'Instruction',
+          'Rôle',
+        ],
+        rows: [
+          {
+            Instruction: 'FROM',
+            "Rôle": 'Modèle de base, fichier .gguf ou dossier safetensors',
+          },
+          {
+            Instruction: 'PARAMETER',
+            "Rôle": 'Définit un paramètre d\'exécution',
+          },
+          {
+            Instruction: 'TEMPLATE',
+            "Rôle": 'Template de prompt complet (syntaxe Go)',
+          },
+          {
+            Instruction: 'SYSTEM',
+            "Rôle": 'Message système utilisé dans le template',
+          },
+          {
+            Instruction: 'ADAPTER',
+            "Rôle": 'Chemin d\'adaptateur LoRA (analyseur, voir ci-dessus)',
+          },
+          {
+            Instruction: 'LICENSE',
+            "Rôle": 'Texte de licence du modèle partagé',
+          },
+          {
+            Instruction: 'MESSAGE',
+            "Rôle": 'Historique de conversation prédéfini',
+          },
+          {
+            Instruction: 'REQUIRES',
+            "Rôle": 'Version minimale d\'Ollama',
+          },
+          {
+            Instruction: 'CAPABILITY',
+            "Rôle": 'Déclare une capacité supplémentaire',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: 'Valeurs par défaut et conflit sur la longueur de contexte',
+        content: [
+          'Les valeurs ci-dessous sont les valeurs par défaut indiquées dans la référence du Modelfile d\'Ollama. Définissez explicitement toute valeur dont vous dépendez.',
+          'La longueur de contexte est documentée deux fois avec des valeurs différentes. La page d\'Ollama sur la longueur de contexte donne des valeurs par VRAM : 4k sous 24 GiB, 32k de 24 à 48 GiB et 256k à partir de 48 GiB. La référence du Modelfile indique 2048 pour `num_ctx`. Ne vous fiez à aucune des deux : définissez `PARAMETER num_ctx` et vérifiez avec `ollama ps` après le chargement.',
+        ],
+        columns: [
+          'Paramètre',
+          'Valeur par défaut documentée',
+        ],
+        rows: [
+          {
+            "Paramètre": 'num_ctx',
+            "Valeur par défaut documentée": 'Selon la VRAM (voir texte) ; 2048 sur la page Modelfile',
+          },
+          {
+            "Paramètre": 'temperature',
+            "Valeur par défaut documentée": '0.8',
+          },
+          {
+            "Paramètre": 'top_k',
+            "Valeur par défaut documentée": '40',
+          },
+          {
+            "Paramètre": 'top_p',
+            "Valeur par défaut documentée": '0.9',
+          },
+          {
+            "Paramètre": 'min_p',
+            "Valeur par défaut documentée": '0.0',
+          },
+          {
+            "Paramètre": 'repeat_penalty',
+            "Valeur par défaut documentée": '1.0 (désactivé)',
+          },
+          {
+            "Paramètre": 'repeat_last_n',
+            "Valeur par défaut documentée": '64',
+          },
+          {
+            "Paramètre": 'num_predict',
+            "Valeur par défaut documentée": '-1 (illimité)',
+          },
+          {
+            "Paramètre": 'seed',
+            "Valeur par défaut documentée": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: 'Pré-entraînement : quand est-il justifié ?',
+        content: [
+          'Le pré-entraînement apprend un modèle à partir de texte brut et exige un très grand corpus ainsi qu\'un cluster de GPU. L\'article Chinchilla étudie comment la taille du modèle et le nombre de tokens d\'entraînement doivent évoluer ensemble pour un budget de calcul donné.',
+          'Ne l\'envisagez que si vous possédez un grand corpus que les modèles existants ne couvrent pas, si le fine-tuning LoRA testé sur des données mises de côté n\'atteint pas votre objectif et si vous pouvez financer le calcul. Sinon, commencez par le prompting, un Modelfile, le RAG ou LoRA.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: 'Évaluer avant de livrer',
+        content: [
+          'Mesurez le fichier que vous exécuterez réellement, pas seulement l\'entraînement.',
+        ],
+        items: [
+          '**Jeu de test mis de côté :** des exemples que le modèle n\'a jamais vus à l\'entraînement (Unsloth suggère environ 20 %).',
+          '**Métriques de la tâche :** exactitude, F1 ou une liste de contrôle adaptée à votre cas d\'usage.',
+          '**Comparaison avec le modèle de base :** les mêmes prompts sur le modèle de base inchangé.',
+          '**Fichier quantifié :** retestez après la quantification, car llama.cpp indique qu\'elle peut coûter de la précision.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Erreurs courantes',
+        items: [
+          '**Passer q4_k_m au convertisseur.** `convert_hf_to_gguf.py --outtype` ne l\'accepte pas ; convertissez en bf16 ou q8_0, puis lancez `llama-quantize`.',
+          '**Attendre d\'ollama create qu\'il quantifie un GGUF.** La page d\'import d\'Ollama indique que ce n\'est pas le cas.',
+          '**Mauvais template de chat.** Un template différent de celui de l\'entraînement peut produire du charabia ou des sorties sans fin.',
+          '**Se fier au contexte par défaut.** Les valeurs par défaut diffèrent selon la source et la VRAM ; définissez `num_ctx` et vérifiez avec `ollama ps`.',
+          '**Tester sur les données d\'entraînement.** La perte sur les exemples d\'entraînement dit peu de choses sur de nouvelles entrées.',
+          '**Utiliser un adaptateur avec un autre modèle de base.** Un adaptateur ne correspond qu\'au modèle sur lequel il a été entraîné.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Questions fréquentes',
+        faqs: [
+          {
+            q: 'Un Modelfile, est-ce la même chose que le fine-tuning ?',
+            a: 'Non. Un Modelfile empaquette un modèle existant avec un prompt système, des paramètres et éventuellement un template ; il n\'entraîne rien. Le fine-tuning modifie les poids par l\'entraînement, et le modèle obtenu est ensuite importé dans Ollama via un Modelfile.',
+          },
+          {
+            q: 'Comment importer un modèle GGUF ou safetensors dans Ollama ?',
+            a: 'Pour un fichier GGUF, écrivez un Modelfile avec FROM /chemin/vers/fichier.gguf puis lancez ollama create my-model. Pour un dossier safetensors d\'une architecture prise en charge, utilisez FROM avec le chemin du dossier. Ollama ne quantifie pas les GGUF à l\'import ; quantifiez-les d\'abord avec llama-quantize de llama.cpp.',
+          },
+          {
+            q: 'De combien d\'exemples d\'entraînement ai-je besoin ?',
+            a: 'Le guide d\'Unsloth ne donne aucun nombre fixe : la qualité et la quantité des données façonnent en grande partie le résultat. Commencez par un petit jeu propre, gardez environ 20 % pour les tests et ajoutez des données là où le test révèle des lacunes.',
+          },
+          {
+            q: 'Quelle différence entre LoRA et le fine-tuning complet ?',
+            a: 'LoRA gèle les poids de base et entraîne de petites matrices de faible rang. L\'article LoRA indique 10 000 fois moins de paramètres entraînables et 3 fois moins de mémoire GPU que le fine-tuning complet de GPT-3 175B avec Adam. Le fine-tuning complet met à jour tous les poids et exige bien plus de mémoire.',
+          },
+          {
+            q: 'Quelle longueur de contexte mon modèle personnalisé utilisera-t-il ?',
+            a: 'Celle que vous définissez. Ollama documente des valeurs par défaut selon la VRAM : 4k sous 24 GiB, 32k à partir de 24 GiB et 256k à partir de 48 GiB, alors que la référence du Modelfile indique 2048 pour num_ctx. Ajoutez PARAMETER num_ctx au Modelfile et vérifiez avec ollama ps.',
+          },
+          {
+            q: 'Quand envisager le pré-entraînement ?',
+            a: 'Seulement si vous possédez un très grand corpus que les modèles existants ne couvrent pas, si le fine-tuning LoRA mesuré sur des données mises de côté n\'atteint pas votre objectif et si vous pouvez financer un cluster de GPU. Pour la plupart des projets, le prompting, le RAG ou LoRA passent d\'abord.',
+          },
+          {
+            q: 'Quel framework utiliser pour le fine-tuning ?',
+            a: 'Unsloth, Axolotl et Hugging Face Transformers avec PEFT savent tous entraîner des adaptateurs LoRA. Choisissez celui dont la documentation et la prise en charge matérielle correspondent à votre configuration, et consultez les dates de publication du tableau des versions avant de commencer.',
+          },
+          {
+            q: 'Puis-je partager ou vendre mon modèle personnalisé ?',
+            a: 'Vérifiez d\'abord la licence du modèle de base. La fiche de Qwen3-8B indique Apache 2.0 ; les modèles Llama de Meta relèvent de la licence communautaire propre à Meta, dont le texte fixe des conditions pour redistribuer les dérivés. Lisez le texte de la licence dans le dépôt du modèle de base et reprenez-le fidèlement dans la ligne LICENSE du Modelfile.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: 'Données d\'entraînement et licences de modèles',
+        content: [
+          'Cette section donne des informations générales et ne constitue pas un conseil juridique. Les règles varient selon le pays et le type de données.',
+        ],
+        items: [
+          '**Données personnelles :** des exemples contenant des données personnelles constituent un traitement de données personnelles au sens de lois comme le RGPD, dont l\'article 5, paragraphe 1, point c, prévoit la minimisation des données. Supprimez ou anonymisez ce dont le modèle n\'a pas besoin.',
+          '**Licences :** le texte de licence du modèle de base régit le partage d\'un dérivé affiné ou quantifié ; lisez-le avant de publier un modèle.',
+          '**Données sensibles :** demandez à votre interlocuteur juridique ou conformité avant d\'entraîner sur des données de santé, financières ou de salariés.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: 'Versions des outils citées',
+        content: [
+          'Dernier tag de release GitHub et sa date pour chaque outil cité dans ce guide.',
+        ],
+        columns: [
+          'Outil',
+          'Dernière release',
+          'Publiée le',
+        ],
+        rows: [
+          {
+            Outil: '[Ollama](https://github.com/ollama/ollama/releases)',
+            "Dernière release": 'v0.40.22',
+            "Publiée le": '5 déc. 2026',
+          },
+          {
+            Outil: '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "Dernière release": 'v1.1.1',
+            "Publiée le": '4 déc. 2026',
+          },
+          {
+            Outil: '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "Dernière release": 'v0.1.933-beta',
+            "Publiée le": '11 déc. 2026',
+          },
+          {
+            Outil: '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "Dernière release": 'v0.21.1',
+            "Publiée le": '27 oct. 2026',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Lectures associées',
+        items: [
+          '[Fine-tuning de LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) -- Entraînement LoRA pas à pas.',
+          '[Meilleurs frameworks de fine-tuning](/fr/local-llms/best-llm-fine-tuning-framework-2026) -- Comparatif Unsloth, Axolotl et autres.',
+          '[Quantification des modèles locaux](/fr/local-llms/llm-quantization-explained) -- Ce que signifient Q4_K_M et les autres formats.',
+          '[Guide des commandes Ollama](/fr/local-llms/ollama-command-guide) -- Toutes les commandes Ollama au même endroit.',
+          '[Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) -- Ajouter des documents sans réentraîner.',
+          '[Guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide) -- Besoins en GPU, Apple Silicon et CPU.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- Instructions, paramètres, valeurs par défaut et formes de FROM.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- Import safetensors et GGUF ; pas de quantification à l\'import GGUF.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- Longueur de contexte par défaut selon la VRAM.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- Code source montrant que ADAPTER est analysée.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- Arguments du convertisseur et valeurs de --outtype.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- Usage de llama-quantize et remarque sur la précision.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- Convertisseur d\'adaptateur LoRA vers GGUF.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- Taux d\'apprentissage, époques, 3 Go de VRAM, 75 % de mémoire et 20 % de test.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- Export GGUF et mises en garde sur le template de chat.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- Article LoRA d\'origine (facteurs 10 000 et 3 pour GPT-3 175B).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- Mise à l\'échelle de la taille du modèle et des tokens d\'entraînement.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- Adresse d\'écoute par défaut 127.0.0.1:11434 et OLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- Le champ de licence indique Apache 2.0.',
+        ],
+      },
+    },
+  },
+  ja: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-ja.webp',
+    title: 'カスタムローカルLLMの作り方2026：ファインチューニング、GGUF変換、Ollama',
+    seoTitle: 'カスタムローカルLLM：LoRA・GGUF・Ollama',
+    intro: 'カスタムローカルLLMは、既存モデルの動作を変えるModelfile、重みを変えるファインチューニング、ゼロからモデルを作る事前学習の3つのいずれかで作れます。このガイドでは実用的な手順を説明します。LoRAでファインチューニングし、マージし、llama.cppでGGUFに変換して量子化し、結果を[Ollama](https://ollama.com/)でModelfileから実行します。',
+    metaDescription: 'カスタムローカルLLMの作り方。LoRAでファインチューニングし、llama.cppでGGUFに変換、量子化して、OllamaのModelfileで実行します。コマンドは公式ドキュメントに準拠。',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: 'カスタムローカルLLMは、既存モデルの動作を変えるModelfile、重みを変えるファインチューニング、ゼロからモデルを作る事前学習の3つのいずれかで作れます。多くのプロジェクトでは、LoRAでファインチューニングし、アダプターをマージし、llama.cppでGGUFに変換し、llama-quantizeで量子化して、Modelfile経由でOllamaで実行するのが実用的な手順です。',
+    audience: '本番または社内利用向けにカスタムローカルLLMを構築するエンジニア',
+    readTime: '12分で読める',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: '重要ポイント',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'カスタマイズの選択肢',
+        anchor: '#approaches',
+      },
+      {
+        label: 'ファインチューニングの手順',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRAとフルファインチューニング',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'GGUFへ変換',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'GGUFを量子化',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Modelfileを書く',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: '作成して実行',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'safetensorsをインポート',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: 'アダプター経由',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Modelfileの命令',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: 'パラメーターの既定値',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: '事前学習の基礎',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: '評価',
+        anchor: '#evaluation',
+      },
+      {
+        label: 'よくある間違い',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'データとライセンス',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: 'ツールのバージョン',
+        anchor: '#tool-versions',
+      },
+      {
+        label: '関連記事',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Modelfileは既存モデルにシステムプロンプト、パラメーター、テンプレートを加えてまとめ、LoRAファインチューニングは重みを変え、事前学習は新しいモデルをゼロから作ります。多くのプロジェクトでは、LoRAファインチューニング、llama.cppによるGGUF変換、llama-quantizeによる量子化、ollama createが実用的な流れです。',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Ollamaのカスタムモデルを作るために、必ずしも学習は要りません。Modelfileで手元のモデルにシステムプロンプトとパラメーターを設定できます。学習が必要なのは、モデルに自分のデータ、文体、出力形式を覚えさせたいときだけです。学習後は、Ollamaが単一ファイルとして実行できるように、GGUFへ変換して量子化する必要があります。',
+          },
+        ],
+        items: [
+          '**Modelfile：** `ollama create`は`FROM`行と、任意の`PARAMETER`、`TEMPLATE`、`SYSTEM`行から名前付きモデルを作ります。モデルは学習しません。',
+          '**ファインチューニング：** LoRAは小さなアダプターの重みをあなたの例で学習します。Unslothはノートブックを使えば3 GBのVRAMでも可能と記載しています。',
+          '**エクスポート：** `convert_hf_to_gguf.py`はf32、f16、bf16、q8_0のファイルを出力します。Q4_K_Mにするには続けて`llama-quantize`を実行します。OllamaはインポートでGGUFを量子化しません。',
+          '**コンテキスト：** `num_ctx`は明示的に設定してください。Ollamaのドキュメントは24 GiB未満のVRAMで4k、24 GiB以上で32k、48 GiB以上で256kとしていますが、Modelfileリファレンスは2048です。',
+          '**事前学習：** 非常に大規模なコーパスとGPUクラスターが必要です。先にプロンプト、RAG、LoRAを試してください。',
+        ],
+      },
+      approaches: {
+        id: 'approaches',
+        title: 'カスタマイズの選択肢：Modelfile、RAG、LoRA、事前学習',
+        content: [
+          '問題を解決できる最も手軽な方法から始めてください。表の下に進むほど、変更範囲が広がり、データと計算資源も多く必要になります。',
+        ],
+        columns: [
+          '方法',
+          '変わるもの',
+          '必要なもの',
+          '向いている用途',
+        ],
+        rows: [
+          {
+            "方法": 'Modelfile（SYSTEM、PARAMETER）',
+            "変わるもの": '指示と設定',
+            "必要なもの": 'ベースモデル',
+            "向いている用途": '口調、形式、固定ルール',
+          },
+          {
+            "方法": 'RAG',
+            "変わるもの": 'プロンプトに追加する文書',
+            "必要なもの": '埋め込みモデル、検索索引',
+            "向いている用途": '頻繁に変わる事実',
+          },
+          {
+            "方法": 'LoRA / QLoRAファインチューニング',
+            "変わるもの": '小さなアダプターの重み',
+            "必要なもの": '学習例、GPU 1枚',
+            "向いている用途": '文体、形式、専門用語',
+          },
+          {
+            "方法": 'フルファインチューニング',
+            "変わるもの": 'すべての重み',
+            "必要なもの": 'はるかに多いGPUメモリ',
+            "向いている用途": 'LoRAで足りないとき',
+          },
+          {
+            "方法": '事前学習',
+            "変わるもの": '新しいベースモデル',
+            "必要なもの": '巨大なコーパス、クラスター',
+            "向いている用途": '新しいベースモデル作成',
+          },
+        ],
+      },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'LoRAによるファインチューニングの手順',
+        numberedItems: [
+          'モデルが期待する形式（入力と望ましい回答）で学習例を集め、整えます。データの質が結果を大きく左右します。',
+          '利用目的がライセンスで許可されている、instruct系のベースモデルを選び、正確な名前とチャットテンプレートを控えます。',
+          '学習例の約20%をテスト用に取り分けます（Unslothがテスト用に提案している割合です）。',
+          '[Unsloth](https://unsloth.ai/)、Axolotl、またはHugging Face TransformersとPEFTなどでLoRAアダプターを学習します。Unslothは既定の学習率を2e-4とし、過学習を抑えるため1〜3エポックを推奨しています。',
+          '取り分けたテストセットでアダプターを評価し、同じプロンプトで変更なしのベースモデルと比較します。',
+          'アダプターをベースモデルにマージし、16ビットのsafetensors重みとして保存します（例：PEFTの`merge_and_unload()`、またはフレームワークのマージ保存機能）。',
+          'マージしたモデルをGGUFに変換して量子化し、Ollamaにインポートします（次のセクション）。',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRAとフルファインチューニング',
+        content: [
+          'LoRAは元の重みを固定し、代わりに小さな低ランク行列を学習します。LoRA論文は、Adamを使ったGPT-3 175Bのファインチューニングと比べ、学習可能パラメーターを1万分の1、GPUメモリを3分の1に減らせると報告しています。小さなモデルでは削減幅が異なります。',
+          'QLoRAは固定したベース重みを4ビットに量子化します。Unslothは、4ビット量子化でメモリを75%節約でき、ノートブックなら3 GBのVRAMでファインチューニングできると述べています。',
+          'フルファインチューニングはすべての重みを更新し、はるかに多くのメモリを必要とします。自分のデータで学習したLoRAアダプターが、取り分けたテストで目標に届かない場合にだけ使ってください。',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: 'マージしたモデルをGGUFに変換する',
+        content: [
+          'これらのコマンドはシェルで実行します。前提：git、Python 3、pipがインストール済みで、実行する場所の隣にmerged-modelフォルダーがあり、マージ済みのsafetensors重みとトークナイザーファイルが入っていること。',
+          '`convert_hf_to_gguf.py`の`--outtype`はf32、f16、bf16、q8_0、tq1_0、tq2_0、autoを受け付けます。Q4_K_Mは書き出せないため、まずbf16に変換し、次の手順で量子化します。',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'llama-quantizeでGGUFを量子化する',
+        content: [
+          'これらのコマンドは、前の手順で作成したllama.cppフォルダーから実行します。前提：CMakeとC++コンパイラーがインストール済みであること。',
+          'llama.cppのquantizeツールは、F32やBF16などの高精度なGGUFを受け取り、より小さい量子化ファイルを書き出します。READMEには、量子化で精度が多少落ちる場合があると書かれているため、bf16版だけでなく量子化後のファイルもテストしてください。',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Modelfileを書く',
+        content: [
+          'このテキストを、.ggufファイルがあるフォルダー（llama.cppフォルダーの親）にModelfileという名前で保存します。シェルスクリプトではなく、Modelfileの構文です。',
+          '`FROM`にはモデル名、.ggufのパス（絶対パス、またはModelfileからの相対パス）、safetensorsのディレクトリを指定できます。応答がおかしい場合は、学習時のチャットテンプレートに合う`TEMPLATE`を追加してください。Unslothによると、Ollamaでの低品質な出力や終わらない出力は、たいていチャットテンプレートの誤りが原因です。',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Ollamaでモデルを作成して実行する',
+        content: [
+          'これらのコマンドは、Modelfileがあるフォルダーからシェルで実行します。`cd ..`は、前の手順のllama.cppフォルダー内にいることを前提にしています。',
+          'OllamaのAPIは既定で127.0.0.1のポート11434で待ち受けます。他のマシンから使うために`OLLAMA_HOST`を0.0.0.0に変更すると、そのポートに到達できる誰もがAPIを使えます。OllamaのFAQには認証の記載がないため、ファイアウォールやVPNでポートを制限してください。',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'safetensorsの重みを直接インポートする',
+        content: [
+          'サポートされているアーキテクチャなら、GGUF変換を省略できます。safetensorsの重みがあるディレクトリにこの1行だけのModelfileを置き（そこでは`FROM .`を使えます）、そのディレクトリで`ollama create my-model`を実行します。',
+          'Ollamaのドキュメントには、ディレクトリにはサポート対象アーキテクチャの重みが必要とあるだけで、互換性の詳細はありません。お使いのモデルファミリーについてはOllamaのインポートページを確認してください。',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: 'アダプター経由：ADAPTERとconvert_lora_to_gguf.py',
+        content: [
+          'OllamaのModelfileパーサーは`ADAPTER`命令を受け付けますが、現在のModelfileリファレンスの表には載っておらず、インポートのページにもアダプターのインポート説明はありません。使う前にお使いのOllamaのバージョンで確認してください。この経路は当社では検証していません。',
+          'llama.cppには、`convert_lora_to_gguf.py`（LoRAアダプターをGGUFに変換。`--base`でベースモデルを指定）と、`llama-export-lora`（アダプターをベースモデルに適用して書き出す）が含まれます。アダプターは、学習に使ったベースモデルとまったく同じモデルでのみ動作します。',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Modelfileの命令一覧',
+        content: [
+          'OllamaのModelfileリファレンスによると、命令は大文字小文字を区別せず、任意の順序で書けます。必須なのは`FROM`だけです。',
+        ],
+        columns: [
+          '命令',
+          '役割',
+        ],
+        rows: [
+          {
+            "命令": 'FROM',
+            "役割": 'ベースモデル、.ggufファイル、safetensorsフォルダー',
+          },
+          {
+            "命令": 'PARAMETER',
+            "役割": '実行時パラメーターを設定',
+          },
+          {
+            "命令": 'TEMPLATE',
+            "役割": '完全なプロンプトテンプレート（Go構文）',
+          },
+          {
+            "命令": 'SYSTEM',
+            "役割": 'テンプレートで使うシステムメッセージ',
+          },
+          {
+            "命令": 'ADAPTER',
+            "役割": 'LoRAアダプターのパス（パーサーのみ。上記参照）',
+          },
+          {
+            "命令": 'LICENSE',
+            "役割": '共有するモデルのライセンス文',
+          },
+          {
+            "命令": 'MESSAGE',
+            "役割": '会話履歴の事前設定',
+          },
+          {
+            "命令": 'REQUIRES',
+            "役割": '必要な最小Ollamaバージョン',
+          },
+          {
+            "命令": 'CAPABILITY',
+            "役割": '追加の機能を宣言',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: 'パラメーターの既定値とコンテキスト長の食い違い',
+        content: [
+          '以下は、OllamaのModelfileリファレンスに記載されている既定値です。頼りにする値は明示的に設定してください。',
+          'コンテキスト長は、異なる値で2か所に記載されています。Ollamaのコンテキスト長のページはVRAM別の既定値を示しており、24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kです。Modelfileリファレンスは`num_ctx`を2048としています。どちらも前提にせず、`PARAMETER num_ctx`を設定し、読み込み後に`ollama ps`で確認してください。',
+        ],
+        columns: [
+          'パラメーター',
+          '文書上の既定値',
+        ],
+        rows: [
+          {
+            "パラメーター": 'num_ctx',
+            "文書上の既定値": 'VRAMにより異なる（本文参照）。Modelfileページでは2048',
+          },
+          {
+            "パラメーター": 'temperature',
+            "文書上の既定値": '0.8',
+          },
+          {
+            "パラメーター": 'top_k',
+            "文書上の既定値": '40',
+          },
+          {
+            "パラメーター": 'top_p',
+            "文書上の既定値": '0.9',
+          },
+          {
+            "パラメーター": 'min_p',
+            "文書上の既定値": '0.0',
+          },
+          {
+            "パラメーター": 'repeat_penalty',
+            "文書上の既定値": '1.0（無効）',
+          },
+          {
+            "パラメーター": 'repeat_last_n',
+            "文書上の既定値": '64',
+          },
+          {
+            "パラメーター": 'num_predict',
+            "文書上の既定値": '-1（無制限）',
+          },
+          {
+            "パラメーター": 'seed',
+            "文書上の既定値": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: '事前学習が正当化されるのはどんなときか',
+        content: [
+          '事前学習は生のテキストからモデルを学習する方法で、非常に大規模なコーパスとGPUクラスターが必要です。Chinchilla論文は、与えられた計算予算に対して、モデルサイズと学習トークン数をどう一緒に増やすべきかを検討しています。',
+          '検討するのは、既存モデルがカバーしない大規模なコーパスを持ち、取り分けたデータで試したLoRAファインチューニングが目標に届かず、計算資源の費用を賄える場合だけです。そうでなければ、プロンプト、Modelfile、RAG、LoRAから始めてください。',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: '公開前に評価する',
+        content: [
+          '学習の実行結果だけでなく、実際に動かすファイルを測定してください。',
+        ],
+        items: [
+          '**取り分けたテストセット：** 学習で一度も見せていない例（Unslothは約20%を提案）。',
+          '**タスク指標：** 正解率、F1、または用途に合ったチェックリスト。',
+          '**ベースモデルとの比較：** 変更なしのベースモデルで同じプロンプトを実行。',
+          '**量子化後のファイル：** llama.cppが精度低下の可能性を挙げているため、量子化後に再テスト。',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'よくある間違い',
+        items: [
+          '**q4_k_mをコンバーターに渡す。** `convert_hf_to_gguf.py --outtype`は受け付けません。bf16かq8_0に変換してから`llama-quantize`を実行します。',
+          '**ollama createがGGUFを量子化すると期待する。** Ollamaのインポートページには、量子化しないと書かれています。',
+          '**チャットテンプレートの誤り。** 学習時と異なるテンプレートは、意味不明な出力や終わらない出力の原因になります。',
+          '**既定のコンテキストに頼る。** 既定値は情報源やVRAMで異なります。`num_ctx`を設定し、`ollama ps`で確認します。',
+          '**学習データでテストする。** 学習例での損失は、新しい入力での性能をほとんど示しません。',
+          '**別のベースモデルでアダプターを使う。** アダプターは学習に使ったモデルにしか合いません。',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'よくある質問',
+        faqs: [
+          {
+            q: 'Modelfileはファインチューニングと同じですか？',
+            a: 'いいえ。Modelfileは既存モデルにシステムプロンプト、パラメーター、任意でテンプレートを加えてまとめるもので、学習は行いません。ファインチューニングは学習で重みを変え、できたモデルをModelfile経由でOllamaにインポートします。',
+          },
+          {
+            q: 'GGUFやsafetensorsのモデルをOllamaにインポートするには？',
+            a: 'GGUFファイルなら、FROM /path/to/file.ggufと書いたModelfileを作り、ollama create my-modelを実行します。サポート対象アーキテクチャのsafetensorsディレクトリなら、FROMにディレクトリのパスを指定します。OllamaはインポートでGGUFを量子化しないため、先にllama.cppのllama-quantizeで量子化してください。',
+          },
+          {
+            q: '学習例は何件必要ですか？',
+            a: 'Unslothのガイドは固定の件数を示しておらず、データの質と量が結果を大きく左右するとしています。小さくきれいなセットから始め、約20%をテスト用に取り分け、テストで不足が見えた部分にデータを足してください。',
+          },
+          {
+            q: 'LoRAとフルファインチューニングの違いは？',
+            a: 'LoRAはベースの重みを固定し、小さな低ランク行列を学習します。LoRA論文は、Adamを使ったGPT-3 175Bのフルファインチューニングと比べ、学習可能パラメーターが1万分の1、GPUメモリが3分の1と報告しています。フルファインチューニングは全重みを更新し、はるかに多くのメモリが必要です。',
+          },
+          {
+            q: 'カスタムモデルのコンテキスト長はどうなりますか？',
+            a: '設定した値になります。Ollamaは24 GiB未満のVRAMで4k、24 GiB以上で32k、48 GiB以上で256kという既定値を示していますが、Modelfileリファレンスはnum_ctxを2048としています。ModelfileにPARAMETER num_ctxを追加し、ollama psで確認してください。',
+          },
+          {
+            q: '事前学習を検討すべきなのはどんなときですか？',
+            a: '既存モデルがカバーしない非常に大規模なコーパスがあり、取り分けたデータで測ったLoRAファインチューニングが目標に届かず、GPUクラスターの費用を賄える場合だけです。多くのプロジェクトでは、プロンプト、RAG、LoRAが先です。',
+          },
+          {
+            q: 'ファインチューニングにはどのフレームワークを使うべきですか？',
+            a: 'Unsloth、Axolotl、PEFTを組み合わせたHugging Face Transformersは、いずれもLoRAアダプターを学習できます。ドキュメントとハードウェア対応が自分の環境に合うものを選び、始める前にツールのバージョン表でリリース日を確認してください。',
+          },
+          {
+            q: 'カスタムモデルを共有したり販売したりできますか？',
+            a: 'まずベースモデルのライセンスを確認してください。Qwen3-8Bのモデルカードの表記はApache 2.0です。MetaのLlamaモデルはMeta独自のコミュニティライセンスで、その本文に派生モデルを再配布する際の条件が定められています。ベースモデルのリポジトリにあるライセンス本文を読み、ModelfileのLICENSE行にも正確に記載してください。',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: '学習データとモデルのライセンス',
+        content: [
+          'このセクションは一般的な情報であり、法的助言ではありません。ルールは国やデータの種類によって異なります。',
+        ],
+        items: [
+          '**個人データ：** 個人データを含む学習例は、GDPRなどの法律の下では個人データの処理にあたります。GDPR第5条1項(c)はデータ最小化を定めています。モデルに不要なものは削除または匿名化してください。',
+          '**ライセンス：** ファインチューニングや量子化をした派生モデルを共有できるかどうかは、ベースモデルのライセンス本文に従います。公開前に読んでください。',
+          '**機微な項目：** 健康、金融、従業員のデータで学習する前に、法務またはコンプライアンスの担当者に確認してください。',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: '本文で言及したツールのバージョン',
+        content: [
+          'このガイドで挙げた各ツールの、GitHubの最新リリースタグとその日付です。',
+        ],
+        columns: [
+          'ツール',
+          '最新リリース',
+          '公開日',
+        ],
+        rows: [
+          {
+            "ツール": '[Ollama](https://github.com/ollama/ollama/releases)',
+            "最新リリース": 'v0.40.22',
+            "公開日": '2026年12月5日',
+          },
+          {
+            "ツール": '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "最新リリース": 'v1.1.1',
+            "公開日": '2026年12月4日',
+          },
+          {
+            "ツール": '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "最新リリース": 'v0.1.933-beta',
+            "公開日": '2026年12月11日',
+          },
+          {
+            "ツール": '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "最新リリース": 'v0.21.1',
+            "公開日": '2026年10月27日',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '関連記事',
+        items: [
+          '[LoRAでローカルLLMをファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora) -- LoRA学習をステップごとに解説。',
+          '[LLMファインチューニングフレームワーク比較](/ja/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth、Axolotlなどを比較。',
+          '[ローカルモデルの量子化](/ja/local-llms/llm-quantization-explained) -- Q4_K_Mなどの形式の意味。',
+          '[Ollamaコマンドガイド](/ja/local-llms/ollama-command-guide) -- Ollamaのコマンドを一覧で。',
+          '[ローカルRAGツール比較](/ja/local-llms/best-local-rag-tools) -- 再学習なしで文書を追加。',
+          '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- GPU、Apple Silicon、CPUの要件。',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- 命令、パラメーター、既定値、FROMの書式。',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- safetensorsとGGUFのインポート。GGUFのインポート時は量子化なし。',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- VRAM別の既定コンテキスト長。',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- ADAPTERが解析されることを示すソースコード。',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- コンバーターの引数と--outtypeの値。',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- llama-quantizeの使い方と精度に関する注記。',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- LoRAアダプターをGGUFに変換するコンバーター。',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- 学習率、エポック数、3 GBのVRAM、75%のメモリ、20%のテスト分割。',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- GGUFエクスポートとチャットテンプレートの注意点。',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- LoRA原論文（GPT-3 175Bでの1万分の1と3分の1）。',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- モデルサイズと学習トークン数のスケーリング。',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- 既定のバインドアドレス127.0.0.1:11434とOLLAMA_HOST。',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- ライセンス欄はApache 2.0と記載。',
+        ],
+      },
+    },
+  },
+  zh: {
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
+    heroImage: '/images/create-custom-local-models-overview-hero-zh.webp',
+    title: '创建自定义本地 LLM（2026）：微调、转换为 GGUF、在 Ollama 中运行',
+    seoTitle: '自定义本地LLM：LoRA、GGUF与Ollama',
+    intro: '自定义本地 LLM 有三种做法：用 Modelfile 改变现有模型的行为，用微调改变其权重，或用预训练从零构建新模型。本指南介绍实用路径：用 LoRA 微调、合并、用 llama.cpp 转换为 GGUF、量化，再通过 Modelfile 在 [Ollama](https://ollama.com/) 中运行结果。',
+    metaDescription: '创建自定义本地 LLM：用 LoRA 微调，用 llama.cpp 转换为 GGUF 并量化，再通过 Modelfile 在 Ollama 中运行。命令均依据官方文档。',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: '自定义本地 LLM 有三种做法：用 Modelfile 改变现有模型的行为，用微调改变其权重，或用预训练从零构建新模型。对大多数项目而言，实用路径是：LoRA 微调、合并适配器、用 llama.cpp 转换为 GGUF、用 llama-quantize 量化，再通过 Modelfile 在 Ollama 中运行该文件。',
+    audience: '为生产或内部使用构建自定义本地 LLM 的工程师',
+    readTime: '阅读约12分钟',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: '核心要点',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: '定制方式对比',
+        anchor: '#approaches',
+      },
+      {
+        label: '微调流程',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA 与全量微调',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: '转换为 GGUF',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: '量化 GGUF',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: '编写 Modelfile',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: '创建并运行',
+        anchor: '#create-and-run',
+      },
+      {
+        label: '导入 Safetensors',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: '适配器路线',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Modelfile 指令',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: '参数默认值',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: '预训练基础',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: '评估',
+        anchor: '#evaluation',
+      },
+      {
+        label: '常见错误',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: '数据与许可证',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: '工具版本',
+        anchor: '#tool-versions',
+      },
+      {
+        label: '相关阅读',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Modelfile 把现有模型与系统提示词、参数和模板打包在一起，LoRA 微调会改变其权重，预训练则从零构建新模型；对大多数项目而言，实用路径是 LoRA 微调、用 llama.cpp 转换为 GGUF、用 llama-quantize 量化，再执行 ollama create。',
+          },
+          {
+            type: 'plain-terms',
+            text: '要得到自定义的 Ollama 模型，不一定要训练：Modelfile 可以为你已有的模型设置系统提示词和参数。只有当模型需要学会你的数据、风格或输出格式时才需要训练。训练之后，必须先把模型转换为 GGUF 并量化，Ollama 才能把它当作单个文件运行。',
+          },
+        ],
+        items: [
+          '**Modelfile：** `ollama create` 根据一行 `FROM` 以及可选的 `PARAMETER`、`TEMPLATE`、`SYSTEM` 行构建命名模型，不会训练模型。',
+          '**微调：** LoRA 用你的样本训练小型适配器权重；Unsloth 的文档称使用其 notebook 仅需 3 GB 显存即可微调。',
+          '**导出：** `convert_hf_to_gguf.py` 可输出 f32、f16、bf16 或 q8_0 文件；要得到 Q4_K_M，需再运行 `llama-quantize`。Ollama 在导入时不会量化 GGUF 文件。',
+          '**上下文：** 请显式设置 `num_ctx`。Ollama 文档给出的默认值为：显存低于 24 GiB 时 4k，24 GiB 起 32k，48 GiB 起 256k；而 Modelfile 参考页写的是 2048。',
+          '**预训练：** 需要非常庞大的语料和 GPU 集群；请先尝试提示词、RAG 和 LoRA。',
+        ],
+      },
+      approaches: {
+        id: 'approaches',
+        title: '定制方式对比：Modelfile、RAG、LoRA、预训练',
+        content: [
+          '先从能解决问题的最低成本方式入手。表格越往下，改动的系统部分越多，所需数据和算力也越多。',
+        ],
+        columns: [
+          '方式',
+          '改变什么',
+          '需要什么',
+          '适合场景',
+        ],
+        rows: [
+          {
+            "方式": 'Modelfile（SYSTEM、PARAMETER）',
+            "改变什么": '指令与设置',
+            "需要什么": '一个基础模型',
+            "适合场景": '语气、格式、固定规则',
+          },
+          {
+            "方式": 'RAG',
+            "改变什么": '加入提示词的文档',
+            "需要什么": '嵌入模型、检索索引',
+            "适合场景": '经常变化的事实',
+          },
+          {
+            "方式": 'LoRA / QLoRA 微调',
+            "改变什么": '小型适配器权重',
+            "需要什么": '标注样本、一块 GPU',
+            "适合场景": '风格、格式、领域用语',
+          },
+          {
+            "方式": '全量微调',
+            "改变什么": '全部模型权重',
+            "需要什么": '多得多的 GPU 显存',
+            "适合场景": 'LoRA 不够用时',
+          },
+          {
+            "方式": '预训练',
+            "改变什么": '全新的基础模型',
+            "需要什么": '海量语料、GPU 集群',
+            "适合场景": '构建新的基础模型',
+          },
+        ],
+      },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: '使用 LoRA 的微调流程',
+        numberedItems: [
+          '按模型期望的格式（输入加上期望的回答）收集样本并清洗：数据质量在很大程度上决定结果。',
+          '选择一个许可证允许你用途的 instruct 基础模型，并记下它的准确名称和聊天模板。',
+          '留出约 20% 的样本作为测试集（Unsloth 建议用于测试的比例）。',
+          '训练 LoRA 适配器，例如使用 [Unsloth](https://unsloth.ai/)、Axolotl，或 Hugging Face Transformers 加 PEFT。Unsloth 给出的默认学习率为 2e-4，并建议训练 1-3 个 epoch 以限制过拟合。',
+          '在留出的测试集上评估适配器，并用相同提示词与未改动的基础模型对比。',
+          '把适配器合并进基础模型，并保存 16 位 safetensors 权重（例如使用 PEFT 的 `merge_and_unload()`，或框架自带的合并保存选项）。',
+          '把合并后的模型转换为 GGUF、量化，并导入 Ollama（见后续章节）。',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA 与全量微调',
+        content: [
+          'LoRA 冻结原始权重，转而训练小型低秩矩阵。LoRA 论文报告称，与使用 Adam 微调 GPT-3 175B 相比，它可将可训练参数减少到万分之一，将 GPU 显存需求降至三分之一；对小模型，节省幅度会不同。',
+          'QLoRA 在此基础上对冻结的基础权重做 4 位量化。Unsloth 表示，4 位量化可节省 75% 的显存，其 notebook 仅需 3 GB 显存即可微调。',
+          '全量微调会更新每个权重，需要多得多的显存。只有当用你的数据训练的 LoRA 适配器在留出测试中达不到目标时才使用它。',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: '把合并后的模型转换为 GGUF',
+        content: [
+          '在 shell 中运行这些命令。前提：已安装 git、Python 3 和 pip，并且在运行命令的位置旁有一个名为 merged-model 的文件夹，里面是合并后的 safetensors 权重和分词器文件。',
+          '`convert_hf_to_gguf.py` 的 `--outtype` 接受 f32、f16、bf16、q8_0、tq1_0、tq2_0 和 auto。它不能直接写出 Q4_K_M：请先转换为 bf16，再在下一步量化。',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: '用 llama-quantize 量化 GGUF',
+        content: [
+          '在上一步创建的 llama.cpp 文件夹中运行这些命令。前提：已安装 CMake 和 C++ 编译器。',
+          'llama.cpp 的 quantize 工具读取 F32 或 BF16 等高精度 GGUF，并写出更小的量化文件。其 README 指出量化可能带来一定的精度损失，因此请测试量化后的文件，而不只是 bf16 版本。',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: '编写 Modelfile',
+        content: [
+          '把这段文字保存为名为 Modelfile 的文件，放在包含 .gguf 文件的文件夹中（llama.cpp 文件夹的上一级）。这是 Modelfile 语法，不是 shell 脚本。',
+          '`FROM` 接受模型名称、.gguf 路径（绝对路径或相对 Modelfile 的路径）或 safetensors 目录。如果回答看起来不正常，请添加与训练时聊天模板一致的 `TEMPLATE`：Unsloth 指出，在 Ollama 中输出质量差或无休止生成，通常源于聊天模板不正确。',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: '在 Ollama 中创建并运行模型',
+        content: [
+          '在包含 Modelfile 的文件夹中，用 shell 运行这些命令。`cd ..` 假设你仍位于前面步骤的 llama.cpp 文件夹内。',
+          'Ollama 默认在 127.0.0.1 的 11434 端口提供 API。如果为了从其他机器访问而把 `OLLAMA_HOST` 改成 0.0.0.0，任何能访问该端口的人都可以使用该 API：Ollama 的 FAQ 没有描述任何身份验证，请用防火墙或 VPN 限制该端口。',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: '直接导入 Safetensors 权重',
+        content: [
+          '对受支持的架构，可以跳过 GGUF 转换：在存放 safetensors 权重的目录中放一个只含这一行的 Modelfile（在该目录里使用 `FROM .`），然后在该目录运行 `ollama create my-model`。',
+          'Ollama 文档只说明目录中必须包含受支持架构的权重，没有更多兼容性细节，请针对你的模型系列查看 Ollama 的导入页面。',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: '适配器路线：ADAPTER 与 convert_lora_to_gguf.py',
+        content: [
+          'Ollama 的 Modelfile 解析器接受 `ADAPTER` 指令，但当前的 Modelfile 参考表没有列出它，导入页面也没有描述适配器导入，因此使用前请在你的 Ollama 版本上验证。我们没有测试过这条路线。',
+          'llama.cpp 提供 `convert_lora_to_gguf.py`（把 LoRA 适配器转换为 GGUF，`--base` 指向基础模型）和 `llama-export-lora`（把适配器应用到基础模型并导出结果）。适配器只能配合训练它时所用的那个基础模型。',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Modelfile 指令速览',
+        content: [
+          '根据 Ollama 的 Modelfile 参考页，指令不区分大小写，可以按任意顺序出现。只有 `FROM` 是必需的。',
+        ],
+        columns: [
+          '指令',
+          '作用',
+        ],
+        rows: [
+          {
+            "指令": 'FROM',
+            "作用": '基础模型、.gguf 文件或 safetensors 文件夹',
+          },
+          {
+            "指令": 'PARAMETER',
+            "作用": '设置运行时参数',
+          },
+          {
+            "指令": 'TEMPLATE',
+            "作用": '完整的提示词模板（Go 模板语法）',
+          },
+          {
+            "指令": 'SYSTEM',
+            "作用": '模板中使用的系统消息',
+          },
+          {
+            "指令": 'ADAPTER',
+            "作用": 'LoRA 适配器路径（仅解析器支持，见上文）',
+          },
+          {
+            "指令": 'LICENSE',
+            "作用": '所分享模型的许可证文本',
+          },
+          {
+            "指令": 'MESSAGE',
+            "作用": '预设的对话历史',
+          },
+          {
+            "指令": 'REQUIRES',
+            "作用": '所需的最低 Ollama 版本',
+          },
+          {
+            "指令": 'CAPABILITY',
+            "作用": '声明额外的模型能力',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: '参数默认值与上下文长度的冲突',
+        content: [
+          '下表是 Ollama 的 Modelfile 参考页列出的默认值。凡是你依赖的值，请显式设置。',
+          '上下文长度在文档中出现了两次，数值不同。Ollama 的上下文长度页面按显存给出默认值：低于 24 GiB 为 4k，24 到 48 GiB 为 32k，48 GiB 起为 256k。Modelfile 参考页则把 `num_ctx` 写作 2048。不要想当然地采用任何一个：请设置 `PARAMETER num_ctx`，加载后用 `ollama ps` 核对。',
+        ],
+        columns: [
+          '参数',
+          '文档中的默认值',
+        ],
+        rows: [
+          {
+            "参数": 'num_ctx',
+            "文档中的默认值": '取决于显存（见正文）；Modelfile 页为 2048',
+          },
+          {
+            "参数": 'temperature',
+            "文档中的默认值": '0.8',
+          },
+          {
+            "参数": 'top_k',
+            "文档中的默认值": '40',
+          },
+          {
+            "参数": 'top_p',
+            "文档中的默认值": '0.9',
+          },
+          {
+            "参数": 'min_p',
+            "文档中的默认值": '0.0',
+          },
+          {
+            "参数": 'repeat_penalty',
+            "文档中的默认值": '1.0（关闭）',
+          },
+          {
+            "参数": 'repeat_last_n',
+            "文档中的默认值": '64',
+          },
+          {
+            "参数": 'num_predict',
+            "文档中的默认值": '-1（不限制）',
+          },
+          {
+            "参数": 'seed',
+            "文档中的默认值": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: '预训练：何时才有必要',
+        content: [
+          '预训练从原始文本中学习出一个模型，需要非常庞大的语料和 GPU 集群。Chinchilla 论文研究了在给定算力预算下，模型规模与训练 token 数应如何同步增长。',
+          '只有在你拥有现有模型未覆盖的大规模语料、在留出数据上测试的 LoRA 微调达不到目标、并且能承担算力成本时才考虑它。否则请先从提示词、Modelfile、RAG 或 LoRA 开始。',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: '上线前先评估',
+        content: [
+          '要测量你实际运行的那个文件，而不仅是训练过程。',
+        ],
+        items: [
+          '**留出的测试集：** 模型训练时从未见过的样本（Unsloth 建议约 20%）。',
+          '**任务指标：** 准确率、F1，或与你的用例相符的检查清单。',
+          '**与基础模型对比：** 用同样的提示词运行未改动的基础模型。',
+          '**量化后的文件：** 量化后重新测试，因为 llama.cpp 指出量化可能损失精度。',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: '常见错误',
+        items: [
+          '**把 q4_k_m 传给转换脚本。** `convert_hf_to_gguf.py --outtype` 不接受它；请转换为 bf16 或 q8_0，再运行 `llama-quantize`。',
+          '**以为 ollama create 会量化 GGUF。** Ollama 导入页面说明它不会。',
+          '**聊天模板错误。** 与训练时不一致的模板可能产生乱码或无休止的输出。',
+          '**依赖默认上下文。** 默认值因来源和显存而异；请设置 `num_ctx` 并用 `ollama ps` 核对。',
+          '**用训练数据做测试。** 训练样本上的损失很难说明模型对新输入的表现。',
+          '**把适配器用在另一个基础模型上。** 适配器只匹配训练它时所用的模型。',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: '常见问题',
+        faqs: [
+          {
+            q: 'Modelfile 和微调是一回事吗？',
+            a: '不是。Modelfile 把现有模型与系统提示词、参数以及可选的模板打包在一起，不会训练任何东西。微调通过训练改变权重，得到的模型随后通过 Modelfile 导入 Ollama。',
+          },
+          {
+            q: '如何把 GGUF 或 safetensors 模型导入 Ollama？',
+            a: '对于 GGUF 文件，写一个包含 FROM /path/to/file.gguf 的 Modelfile，然后运行 ollama create my-model。对于受支持架构的 safetensors 目录，则在 FROM 中填写目录路径。Ollama 在导入时不会量化 GGUF 文件，请先用 llama.cpp 的 llama-quantize 量化。',
+          },
+          {
+            q: '我需要多少训练样本？',
+            a: 'Unsloth 的指南没有给出固定数字：它指出数据的质量和数量在很大程度上决定结果。先从一小批干净的数据开始，留出约 20% 用于测试，并在测试暴露不足的地方补充数据。',
+          },
+          {
+            q: 'LoRA 与全量微调有什么区别？',
+            a: 'LoRA 冻结基础权重，训练小型低秩矩阵。LoRA 论文报告称，与使用 Adam 对 GPT-3 175B 做全量微调相比，可训练参数减少到万分之一，GPU 显存减少到三分之一。全量微调更新全部权重，需要多得多的显存。',
+          },
+          {
+            q: '我的自定义模型会使用多长的上下文？',
+            a: '取决于你设置的值。Ollama 文档给出按显存划分的默认值：低于 24 GiB 为 4k，24 GiB 起 32k，48 GiB 起 256k；Modelfile 参考页则把 num_ctx 写作 2048。请在 Modelfile 中添加 PARAMETER num_ctx，并用 ollama ps 核对。',
+          },
+          {
+            q: '什么时候值得考虑预训练？',
+            a: '只有当你拥有现有模型未覆盖的超大语料、在留出数据上测得的 LoRA 微调达不到目标、并且能承担 GPU 集群费用时。对大多数项目来说，应先用提示词、RAG 或 LoRA。',
+          },
+          {
+            q: '微调应该选哪个框架？',
+            a: 'Unsloth、Axolotl 以及搭配 PEFT 的 Hugging Face Transformers 都能训练 LoRA 适配器。请选择文档和硬件支持与你的环境相符的那个，并在开始前查看工具版本表中的发布日期。',
+          },
+          {
+            q: '我可以分享或出售自己的自定义模型吗？',
+            a: '先查看基础模型的许可证。Qwen3-8B 的模型卡标注为 Apache 2.0；Meta 的 Llama 模型使用 Meta 自己的社区许可证，其文本对再分发衍生模型设定了条件。请阅读基础模型仓库中的许可证全文，并在 Modelfile 的 LICENSE 行中准确标注。',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: '训练数据与模型许可证',
+        content: [
+          '本节为一般性信息，不构成法律意见。规则因国家和数据类型而异。',
+        ],
+        items: [
+          '**个人数据：** 含有个人数据的训练样本，在 GDPR 等法律下属于对个人数据的处理，其中第 5 条第 1 款(c)项规定了数据最小化。请删除或匿名化模型不需要的内容。',
+          '**许可证：** 基础模型的许可证文本决定能否分享微调或量化后的衍生模型；发布模型前请先阅读。',
+          '**敏感字段：** 在使用健康、金融或员工数据训练之前，请先咨询法务或合规人员。',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: '文中提到的工具版本',
+        content: [
+          '本指南提到的每个工具在 GitHub 上的最新发布标签及其日期。',
+        ],
+        columns: [
+          '工具',
+          '最新发布',
+          '发布日期',
+        ],
+        rows: [
+          {
+            "工具": '[Ollama](https://github.com/ollama/ollama/releases)',
+            "最新发布": 'v0.40.22',
+            "发布日期": '2026年12月5日',
+          },
+          {
+            "工具": '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "最新发布": 'v1.1.1',
+            "发布日期": '2026年12月4日',
+          },
+          {
+            "工具": '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "最新发布": 'v0.1.933-beta',
+            "发布日期": '2026年12月11日',
+          },
+          {
+            "工具": '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "最新发布": 'v0.21.1',
+            "发布日期": '2026年10月27日',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '相关阅读',
+        items: [
+          '[用 LoRA 微调本地 LLM](/zh/local-llms/fine-tuning-local-llms-lora) -- LoRA 训练分步说明。',
+          '[最佳 LLM 微调框架](/zh/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth、Axolotl 等对比。',
+          '[本地模型的量化](/zh/local-llms/llm-quantization-explained) -- Q4_K_M 等格式的含义。',
+          '[Ollama 命令指南](/zh/local-llms/ollama-command-guide) -- 所有 Ollama 命令集中查看。',
+          '[最佳本地 RAG 工具](/zh/local-llms/best-local-rag-tools) -- 无需重新训练即可加入文档。',
+          '[本地 LLM 硬件指南](/zh/local-llms/local-llm-hardware-guide) -- GPU、Apple Silicon 和 CPU 的要求。',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '来源',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- 指令、参数、默认值和 FROM 的写法。',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- safetensors 与 GGUF 导入；GGUF 导入时不做量化。',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- 按显存划分的默认上下文长度。',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- 显示 ADAPTER 会被解析的源代码。',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- 转换脚本的参数与 --outtype 取值。',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- llama-quantize 的用法与精度说明。',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- LoRA 适配器转 GGUF 的转换脚本。',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- 学习率、epoch、3 GB 显存、75% 显存节省和 20% 测试划分。',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- GGUF 导出与聊天模板注意事项。',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- LoRA 原始论文（针对 GPT-3 175B 的万分之一和三分之一）。',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- 模型规模与训练 token 数的缩放关系。',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- 默认绑定地址 127.0.0.1:11434 与 OLLAMA_HOST。',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- 许可证字段标注为 Apache 2.0。',
+        ],
+      },
+    },
+  },
   ko: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
+    freshness_tier: 'semi_annual',
+    designSkin: 'hub',
+    theme: 'Advanced Techniques',
     heroImage: '/images/create-custom-local-models-overview-hero-ko.webp',
-      title: '커스텀 로컬 LLM 만들기 2026: Unsloth와 Ollama를 활용한 파인튜닝 vs 사전학습',
-      seoTitle: '커스텀 로컬 LLM 만들기 2026: $500 파인튜닝 vs $5만 사전학습 비교',
-      intro: '커스텀 로컬 LLM을 만드는 방법은 기존 모델을 파인튜닝하거나 처음부터 사전학습하는 두 가지가 있습니다. LoRA를 활용한 파인튜닝은 소비자용 하드웨어에서도 실용적입니다: 예시 500개, VRAM 8 GB, 1~2시간, $100~500. 사전학습은 $5만~50만이 소요되며 100억 개 이상의 토큰이 필요합니다 — 특수한 독점 목적에만 정당화됩니다. 이 가이드에서는 두 가지 접근 방식을 모두 다룹니다: Unsloth를 활용한 7단계 파인튜닝 경로, 파인튜닝 vs 사전학습 vs RAG 의사결정 매트릭스, 그리고 [Ollama](https://ollama.com/) 배포 방법.',
-      metaDescription: 'LoRA로 Llama 3.1 8B 파인튜닝: 예시 500개, VRAM 8 GB, 1~2시간, $100~500. 사전학습: 토큰 100억 개 이상, 수 주, $5만~50만. 의사결정 매트릭스 및 Ollama 배포 가이드.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '커스텀 로컬 LLM을 만드는 방법은 기존 모델을 파인튜닝하거나 처음부터 사전학습하는 두 가지가 있습니다. LoRA를 활용한 파인튜닝은 소비자용 하드웨어에서도 실용적입니다: 예시 500개, VRAM 8 GB, 1~2시간, $100~500. 사전학습은 $5만~50만이 소요되며 100억 개 이상의 토큰이 필요합니다 — 특수한 독점 목적에만 정당화됩니다. 이 가이드에서는 Unsloth를 활용한 7단계 파인튜닝 경로, 파인튜닝 vs 사전학습 vs RAG 의사결정 매트릭스, 그리고 Ollama 배포 방법을 다룹니다.',
-      audience: '프로덕션 또는 엔터프라이즈 환경에서 로컬 LLM을 배포하는 엔지니어',
-      readTime: '12분 읽기',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'model creation',
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: '커스텀 로컬 LLM 만들기 2026: Unsloth를 활용한 파인튜닝 vs 사전학습',
-        description: 'LoRA로 7B 모델 파인튜닝: 예시 500개, VRAM 8 GB, 1~2시간, $100~500. 사전학습: 토큰 100억 개 이상, $5만~50만. 의사결정 매트릭스, Unsloth 설정, Ollama 배포 포함.',
-        author: {
-          '@type': 'Person',
-          name: 'Hans Kuepper',
-          url: 'https://www.promptquorum.com/about',
-        },
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        publisher: {
-          '@type': 'Organization',
-          name: 'PromptQuorum',
-          url: 'https://www.promptquorum.com',
-        },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', 'name': 'Custom LLM fine-tuning' },
-          { '@type': 'Thing', 'name': 'LoRA domain adaptation' },
-          { '@type': 'Thing', 'name': 'Unsloth fine-tuning' },
-          { '@type': 'Thing', 'name': '사전 학습 대 미세 조정 비용' },
-          { '@type': 'Thing', 'name': 'GGUF Ollama deployment' },
-        ],
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['.article-intro'],
-        },
+    title: '로컬 LLM 커스터마이징 2026: 파인튜닝, GGUF 변환, Ollama 실행',
+    seoTitle: '로컬 LLM 커스터마이징: 파인튜닝·GGUF·Ollama',
+    intro: '로컬 LLM 커스터마이징은 세 가지 방법으로 이루어집니다. 기존 모델의 동작을 바꾸는 Modelfile, 가중치를 바꾸는 파인튜닝, 처음부터 새 모델을 만드는 사전학습입니다. 이 가이드는 실용적인 경로를 다룹니다. LoRA로 파인튜닝하고, 병합하고, llama.cpp로 GGUF로 변환해 양자화한 뒤, 결과를 [Ollama](https://ollama.com/)에서 Modelfile로 실행합니다.',
+    metaDescription: '로컬 LLM 커스터마이징 방법. LoRA 파인튜닝, llama.cpp로 GGUF 변환과 양자화, Ollama Modelfile 실행까지 공식 문서 기준 명령어로 설명합니다.',
+    publishDate: '2026-04-04',
+    dateModified: '2026-12-11',
+    leadAnswerBlock: '로컬 LLM 커스터마이징은 세 가지 방법으로 이루어집니다. 기존 모델의 동작을 바꾸는 Modelfile, 가중치를 바꾸는 파인튜닝, 처음부터 새 모델을 만드는 사전학습입니다. 대부분의 프로젝트에서는 LoRA 파인튜닝, 어댑터 병합, llama.cpp로 GGUF 변환, llama-quantize로 양자화, 그리고 Modelfile을 통한 Ollama 실행이 실용적인 경로입니다.',
+    audience: '프로덕션 또는 내부용 커스텀 로컬 LLM을 구축하는 엔지니어',
+    readTime: '12분 읽기',
+    educationalLevel: 'Advanced',
+    primaryTerm: 'model creation',
+    toc: [
+      {
+        label: '핵심 내용',
+        anchor: '#key-takeaways',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
+      {
+        label: '커스터마이징 방식 비교',
+        anchor: '#approaches',
+      },
+      {
+        label: '파인튜닝 경로',
+        anchor: '#finetuning-path',
+      },
+      {
+        label: 'LoRA와 전체 파인튜닝',
+        anchor: '#lora-vs-full-finetuning',
+      },
+      {
+        label: 'GGUF로 변환',
+        anchor: '#convert-to-gguf',
+      },
+      {
+        label: 'GGUF 양자화',
+        anchor: '#quantize-gguf',
+      },
+      {
+        label: 'Modelfile 작성',
+        anchor: '#write-modelfile',
+      },
+      {
+        label: '생성 및 실행',
+        anchor: '#create-and-run',
+      },
+      {
+        label: 'Safetensors 가져오기',
+        anchor: '#import-safetensors',
+      },
+      {
+        label: '어댑터 경로',
+        anchor: '#adapter-route',
+      },
+      {
+        label: 'Modelfile 명령어',
+        anchor: '#modelfile-reference',
+      },
+      {
+        label: '파라미터 기본값',
+        anchor: '#parameter-defaults',
+      },
+      {
+        label: '사전학습 기초',
+        anchor: '#pretraining-basics',
+      },
+      {
+        label: '평가',
+        anchor: '#evaluation',
+      },
+      {
+        label: '흔한 실수',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: '데이터와 라이선스',
+        anchor: '#data-and-licences',
+      },
+      {
+        label: '도구 버전',
+        anchor: '#tool-versions',
+      },
+      {
+        label: '관련 글',
+        anchor: '#related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            name: '파인튜닝이 사전학습 모델의 품질에 필적할 수 있습니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '파인튜닝된 모델은 특정 도메인에서 기본 모델의 성능을 능가할 수 있지만, 더 큰 사전학습 모델의 광범위한 지식에는 미치지 못합니다. 법률 문서로 파인튜닝된 Llama 3.1 8B는 법률 과제에서 Llama 3.3 70B를 능가하지만, 일반 지식에서는 성능이 낮습니다. 도메인 특화 정확도가 폭넓은 지식보다 중요할 때 파인튜닝을 선택하십시오.',
-            },
+            type: 'one-sentence',
+            text: 'Modelfile은 기존 모델에 시스템 프롬프트, 파라미터, 템플릿을 묶어 주고, LoRA 파인튜닝은 가중치를 바꾸며, 사전학습은 새 모델을 처음부터 만듭니다. 대부분의 프로젝트에서는 LoRA 파인튜닝, llama.cpp GGUF 변환, llama-quantize 양자화, ollama create가 실용적인 경로입니다.',
           },
           {
-            '@type': 'Question',
-            name: '효과적으로 파인튜닝하려면 얼마나 많은 데이터가 필요합니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '사용 가능한 모델을 위해 최소 500~1,000개의 예시가 필요하며, 프로덕션 품질을 위해서는 5,000개 이상이 필요합니다. 양보다 품질이 더 중요합니다 — 고품질 예시 1,000개가 저품질 예시 50,000개보다 낫습니다. 소규모 데이터셋(500~2,000개)에는 LoRA를 사용하고, 전체 파인튜닝은 10,000개 이상의 예시가 있을 때만 사용하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'LoRA와 전체 파인튜닝의 차이는 무엇입니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'LoRA(Low-Rank Adaptation)는 전체 파인튜닝에 비해 가중치의 약 1~2%만 업데이트하여 4배 빠르고 VRAM을 80~90% 덜 사용합니다. 전체 파인튜닝은 모든 가중치를 업데이트하여 약간 더 나은 결과(정확도 2~5% 향상)를 제공하지만 상당한 연산 자원이 필요합니다. 대부분의 프로젝트에는 LoRA를 사용하고, 전체 파인튜닝은 예산이 충분할 때만 사용하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '파인튜닝 대신 사전학습을 고려해야 하는 경우는 언제입니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '다음 경우에만 해당합니다: (1) 고유한 데이터가 100억 토큰 이상 있을 때, (2) 파인튜닝으로 목표 정확도에 지속적으로 도달하지 못할 때, (3) 예산이 $5만 이상일 때, (4) 경쟁 우위를 위한 독점 모델이 필요할 때. 99%의 조직에는 파인튜닝이 올바른 선택입니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '커스텀 모델이 프로덕션 준비가 되었는지 어떻게 평가합니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '3가지 차원에서 테스트하십시오: (1) 과제별 지표(정확도, F1, BLEU), (2) 벤치마크 비교(MMLU 또는 HumanEval로 기본 모델과 비교), (3) 비즈니스 지표(실제 결과를 개선합니까?). 파인튜닝된 모델이 해당 과제에서 기본 모델보다 5~10% 우수하다면 프로덕션 준비가 된 것입니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '더 나은 결과를 위해 파인튜닝과 프롬프트 엔지니어링을 결합할 수 있습니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '예 — 이것이 모범 사례입니다. 파인튜닝은 구조적 변화(도메인 언어, 형식)를 처리하고, 프롬프트 엔지니어링은 특정 사용 사례를 처리합니다. 파인튜닝된 법률 모델과 좋은 프롬프트 엔지니어링을 결합하면 둘 중 하나만 사용하는 것보다 성능이 뛰어납니다. 먼저 프롬프트 최적화(무료)로 시작한 다음 필요에 따라 파인튜닝하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '파인튜닝에 어떤 프레임워크를 사용해야 합니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Unsloth(가장 빠름), Axolotl(유연함), Hugging Face Transformers(공식, 가장 문서화됨)가 주요 선택지입니다. 속도를 위해서는 Unsloth를 권장하고, 멀티 GPU 설정에는 Axolotl을 권장합니다. 모두 LoRA를 지원하며 Ollama 배포와 호환됩니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '사전학습이 비용 대비 가치가 있는지 어떻게 알 수 있습니까?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '다음 계산을 수행하십시오: (1) 과제에서 파인튜닝 품질 격차를 추정합니다(예: 파인튜닝 85%, 사전학습 92% 도달 가능). (2) 정확도 포인트당 비즈니스 가치를 정량화합니다(예: 정확도 +1% = 수익 $1만). (3) ($5만 사전학습 비용) < (7% 향상의 가치)이면 사전학습하고, 그렇지 않으면 파인튜닝하십시오.',
-            },
+            type: 'plain-terms',
+            text: '커스텀 Ollama 모델을 얻기 위해 반드시 학습해야 하는 것은 아닙니다. Modelfile로 이미 가진 모델에 시스템 프롬프트와 파라미터를 설정할 수 있습니다. 모델이 내 데이터, 문체, 출력 형식을 배워야 할 때만 학습하십시오. 학습 후에는 Ollama가 단일 파일로 실행할 수 있도록 모델을 GGUF로 변환하고 양자화해야 합니다.',
           },
         ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '커스텀 로컬 LLM을 만들고 배포하는 방법',
-        totalTime: 'PT3H',
-        step: [
-          { '@type': 'HowToStep', 'position': 1, 'name': '도메인 특화 예시 500~5,000개 수집', 'text': '각 예시 = JSON/JSONL 형식의 입력 + 예상 출력' },
-          { '@type': 'HowToStep', 'position': 2, 'name': '기본 모델 선택 (Llama 3.1 8B 또는 Qwen3 8B)', 'text': '최상의 결과를 위해 instruction-tuned 변형 사용' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Unsloth를 사용하여 LoRA로 학습 (4배 빠름)', 'text': 'lora_r=16, learning_rate=2e-4, 3 에포크, VRAM 8 GB' },
-          { '@type': 'HowToStep', 'position': 4, 'name': '홀드아웃 테스트 세트에서 평가', 'text': '미공개 데이터에서 정확도, F1 또는 과제별 지표 측정' },
-          { '@type': 'HowToStep', 'position': 5, 'name': 'LoRA 어댑터를 기본 모델에 병합', 'text': 'model.merge_and_unload()로 단일 모델 파일 생성' },
-          { '@type': 'HowToStep', 'position': 6, 'name': 'GGUF로 변환 및 양자화', 'text': 'python convert_hf_to_gguf.py --outtype q4_k_m' },
-          { '@type': 'HowToStep', 'position': 7, 'name': 'Ollama에 배포', 'text': 'FROM ./model.gguf로 Modelfile 생성 후 ollama create my-model -f Modelfile 실행' },
+        items: [
+          '**Modelfile:** `ollama create`는 `FROM` 줄과 선택적인 `PARAMETER`, `TEMPLATE`, `SYSTEM` 줄로 이름 있는 모델을 만듭니다. 모델을 학습하지는 않습니다.',
+          '**파인튜닝:** LoRA는 작은 어댑터 가중치를 내 예제로 학습합니다. Unsloth는 노트북을 사용하면 3 GB VRAM만으로도 파인튜닝할 수 있다고 안내합니다.',
+          '**내보내기:** `convert_hf_to_gguf.py`는 f32, f16, bf16, q8_0 파일을 만듭니다. Q4_K_M이 필요하면 이후에 `llama-quantize`를 실행합니다. Ollama는 가져오기 시 GGUF 파일을 양자화하지 않습니다.',
+          '**컨텍스트:** `num_ctx`를 명시적으로 설정하십시오. Ollama 문서는 VRAM 24 GiB 미만에서 4k, 24 GiB부터 32k, 48 GiB부터 256k를 안내하지만 Modelfile 레퍼런스는 2048로 표기합니다.',
+          '**사전학습:** 매우 큰 코퍼스와 GPU 클러스터가 필요합니다. 먼저 프롬프트, RAG, LoRA를 시도하십시오.',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: '커스텀 LLM 접근 방식: 의사결정 매트릭스',
-        numberOfItems: 3,
-        itemListElement: [
+      approaches: {
+        id: 'approaches',
+        title: '커스터마이징 방식 비교: Modelfile, RAG, LoRA, 사전학습',
+        content: [
+          '문제를 해결할 수 있는 가장 저렴한 방식부터 시작하십시오. 표에서 아래로 갈수록 시스템을 더 많이 바꾸고 더 많은 데이터와 연산이 필요합니다.',
+        ],
+        columns: [
+          '방식',
+          '바뀌는 것',
+          '필요한 것',
+          '적합한 용도',
+        ],
+        rows: [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: '파인튜닝 (권장)',
-            description: '도메인 특화 예시 500~5,000개로 기존 모델 파인튜닝. 비용: $100~500, 시간: 1~4시간, VRAM: 8 GB. 도메인 특화 데이터가 있는 99%의 조직에 최적.',
+            "방식": 'Modelfile (SYSTEM, PARAMETER)',
+            "바뀌는 것": '지시문과 설정',
+            "필요한 것": '기본 모델',
+            "적합한 용도": '어투, 형식, 고정 규칙',
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'RAG (무료)',
-            description: '검색 증강 생성: 학습 불필요. 비용: $0, 시간: 즉시, VRAM: 최소. 빠른 반복 및 레이블된 학습 데이터가 없는 조직에 최적.',
+            "방식": 'RAG',
+            "바뀌는 것": '프롬프트에 추가되는 문서',
+            "필요한 것": '임베딩 모델, 검색 인덱스',
+            "적합한 용도": '자주 바뀌는 사실',
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: '사전학습 (드문 경우)',
-            description: '원시 데이터 1,000억 개 이상의 토큰으로 처음부터 학습. 비용: $5만~50만, 시간: 수 주~수 개월, VRAM: 100+ GB. 대규모 예산의 독점 모델에만 정당화.',
+            "방식": 'LoRA / QLoRA 파인튜닝',
+            "바뀌는 것": '작은 어댑터 가중치',
+            "필요한 것": '학습 예제, GPU 1장',
+            "적합한 용도": '문체, 형식, 도메인 용어',
+          },
+          {
+            "방식": '전체 파인튜닝',
+            "바뀌는 것": '모든 가중치',
+            "필요한 것": '훨씬 많은 GPU 메모리',
+            "적합한 용도": 'LoRA로 부족할 때',
+          },
+          {
+            "방식": '사전학습',
+            "바뀌는 것": '새로운 기본 모델',
+            "필요한 것": '방대한 코퍼스, 클러스터',
+            "적합한 용도": '새 기본 모델 제작',
           },
         ],
       },
-      toc: [
-        { label: '핵심 요점', anchor: '#key-takeaways' },
-        { label: '파인튜닝 vs 사전학습', anchor: '#finetuning-vs-pretraining' },
-        { label: '파인튜닝 경로', anchor: '#finetuning-path' },
-        { label: 'LoRA vs 전체 파인튜닝', anchor: '#lora-vs-full-finetuning' },
-        { label: 'VRAM 요구사항', anchor: '#vram-requirements-finetuning' },
-        { label: 'Ollama 배포', anchor: '#ollama-deployment' },
-        { label: '사전학습 기초', anchor: '#pretraining-basics' },
-        { label: '의사결정 매트릭스', anchor: '#decision-matrix' },
-        { label: '도메인 적응 전략', anchor: '#domain-adaptation' },
-        { label: '평가 지표', anchor: '#evaluation' },
-        { label: '흔한 실수', anchor: '#common-mistakes' },
-        { label: '자주 묻는 질문', anchor: '#faq' },
-        { label: '관련 읽기', anchor: '#related-reading' },
-      ],
-      gammaEmbedUrl: '/presentations/create-custom-local-models-static.html',
-      gammaDescription: '슬라이드 덱은 파인튜닝 vs 사전학습 분석, 7단계 Unsloth 경로, GGUF 배포, 프로덕션 준비 지표를 다룹니다. 커스텀 LLM 파인튜닝 참조 카드로 다운로드하십시오.',
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: '커스텀 로컬 LLM을 만드는 방법은 LoRA로 기존 모델을 파인튜닝하거나(예시 500개, VRAM 8GB, 1~2시간, $100~500) 처음부터 사전학습하는(5만~50만 달러, 100억+ 토큰) 방법이 있습니다 -- 거의 모든 사람에게 파인튜닝이 실용적인 선택이며, 사전학습은 특수한 독점적 필요에만 정당화됩니다.' },
-            { type: 'plain-terms', text: '커스텀 AI 모델을 원하는 대부분의 사람은 사전학습이 아니라 파인튜닝을 해야 합니다. 파인튜닝은 기존 모델을 가져와 몇백 개의 예시만으로 소비자용 GPU 한 대에서 오후 한나절 만에 여러분의 특정 데이터나 스타일에 맞게 조정합니다. 사전학습은 모델을 처음부터 만드는 것으로 집 한 채 값이 듭니다 -- 기존 모델을 조정해서는 충족할 수 없는 정말 독특한 필요가 있을 때만 의미가 있습니다.' },
-          ],
-          items: [
-            '**파인튜닝(권장):** VRAM 8 GB, 학습 예시 500개 이상, 1~4시간. 비용: $100~500.',
-            '**사전학습:** GPU 8개 이상, 토큰 1,000억 개 이상, 수 주간 학습. 비용: $5만~50만.',
-            '대부분의 조직은 사전학습이 아닌 파인튜닝을 해야 합니다. 커스텀 사전학습은 수확 체감이 발생합니다.',
-            '최선의 접근 방식: 도메인 데이터로 파인튜닝을 시작한 다음 사전학습이 정당화되는지 평가하십시오.',
-            '독점 모델이 필요한 경우가 아니면 사전학습은 거의 정당화되지 않습니다.',
-          ],
-        },
-        ftVsPt: {
-          id: 'finetuning-vs-pretraining',
-          title: '파인튜닝 vs 사전학습',
-          rows: [
-            { 'Aspect': '학습 시간', 'Fine-Tuning': '1~4시간', 'Pre-Training': '수 주~수 개월' },
-            { 'Aspect': '필요 VRAM', 'Fine-Tuning': '8 GB', 'Pre-Training': '100+ GB (멀티 GPU)' },
-            { 'Aspect': '필요 데이터', 'Fine-Tuning': '예시 500~5,000개', 'Pre-Training': '토큰 1,000억 개 이상' },
-            { 'Aspect': '비용', 'Fine-Tuning': '$100~500', 'Pre-Training': '$5만~50만' },
-            { 'Aspect': '커스터마이제이션', 'Fine-Tuning': '도메인 지식', 'Pre-Training': '독점 모델' },
-            { 'Aspect': '사용 시기', 'Fine-Tuning': '99%의 경우', 'Pre-Training': '드물고 특수한 필요' },
-          ],
-          columns: ['Aspect', 'Fine-Tuning', 'Pre-Training'],
-          image: '/images/create-custom-local-models-finetuning-vs-pretraining-comparison-en.svg',
-          imageCaption: '파인튜닝(1~4시간, $100~500, VRAM 8 GB) vs 사전학습(수 주~수 개월, $5만~50만, 100+ GB): 학습 시간, 비용, 데이터 요구사항 및 사용 시기 비교.',
-        },
-        finetuningPath: {
-          id: 'finetuning-path',
-          title: '파인튜닝 경로 (권장)',
-          numberedItems: [
-            '도메인 특화 예시 500~5,000개 수집 (품질이 중요합니다).',
-            '기본 모델 선택 (Llama 3.1 8B, Qwen 7B 등).',
-            '효율적인 학습을 위해 LoRA 사용 (4배 빠름, 동일한 품질).',
-            'GPU에서 3~5 에포크 학습.',
-            '테스트 세트에서 평가 (정밀도, 재현율, 커스텀 지표).',
-            'LoRA 어댑터를 기본 모델에 병합.',
-            '프로덕션 모델로 배포.',
-          ],
-          image: '/images/create-custom-local-models-7step-finetuning-path-en.svg',
-          imageCaption: '7단계 파인튜닝 워크플로우: 데이터 수집 → 기본 모델 선택 → LoRA로 학습(3~5 에포크, VRAM 8 GB) → 평가 → 병합 → GGUF 변환 → Ollama 배포. 총 소요 시간: 1~4시간.',
-        },
-        loraVsFull: {
-          id: 'lora-vs-full-finetuning',
-          title: 'LoRA vs 전체 파인튜닝: 무엇을 선택해야 합니까?',
-          content: [
-            'LoRA(Low-Rank Adaptation)는 모델 가중치의 1~2%만 업데이트하여 전체 파인튜닝보다 4배 빠르고 VRAM을 80~90% 덜 사용합니다. 전체 파인튜닝은 모든 가중치를 업데이트하여 약간 더 나은 결과(정확도 2~5% 향상)를 제공하지만 VRAM 64+ GB와 상당한 연산 자원이 필요합니다.',
-          ],
-          image: '/images/create-custom-local-models-lora-vs-fulltuning-comparison-en.svg',
-          imageCaption: 'LoRA(4배 빠름, VRAM 8 GB, 정확도 95~98%) vs 전체 파인튜닝(기준 속도, VRAM 64+ GB, +2~5% 향상): 속도-정확도 트레이드오프 및 VRAM 요구사항 비교.',
-        },
-        vramRequirements: {
-          id: 'vram-requirements-finetuning',
-          title: '모델 크기별 VRAM 요구사항',
-          content: [
-            'LoRA 파인튜닝을 위해 모든 모델이 VRAM 8 GB에 맞는 것은 아닙니다. 실행 가능한 것은 다음과 같습니다:',
-          ],
-          image: '/images/create-custom-local-models-vram-by-model-en.svg',
-          imageCaption: '파인튜닝 VRAM 호환성: 3B~8B 모델 ✓ 8 GB에서 작동, 13B ✓ 작동하나 빡빡함, 32B는 64+ GB 필요, 70B는 불가능. LoRA는 배치 학습에 약 25% 오버헤드 추가.',
-        },
-        ollamaDeployment: {
-          id: 'ollama-deployment',
-          title: '커스텀 모델을 Ollama에 배포하기',
-          content: [
-            'LoRA 어댑터 병합 후 3단계로 Ollama에 배포하십시오:',
-          ],
-          numberedItems: [
-            '**1단계 — GGUF로 내보내기:** llama.cpp의 변환 스크립트를 사용하여 병합된 모델을 PyTorch/safetensors 형식에서 GGUF로 변환하십시오. 이는 Ollama 및 llama.cpp 호환성에 필수적입니다.\n```bash\npython convert_hf_to_gguf.py \\\n  --model ./merged-model \\\n  --outfile ./my-custom-model.gguf \\\n  --outtype q4_k_m\n```',
-            '**2단계 — Ollama Modelfile 생성:** 모델의 시스템 프롬프트, 파라미터 및 추론 설정을 정의하십시오.\n```\nFROM ./my-custom-model.gguf\nSYSTEM "You are a [your domain] expert..."\nPARAMETER temperature 0.4\nPARAMETER num_ctx 4096\n```',
-            '**3단계 — 등록 및 실행:** 로컬 또는 API 접근을 위해 모델을 Ollama에 로드하십시오.\n```bash\nollama create my-custom-model -f Modelfile\nollama run my-custom-model\n```\n\n파인튜닝된 모델이 이제 localhost:11434에서 Ollama의 OpenAI 호환 API를 통해 접근 가능합니다 — 표준 Ollama 모델과 동일합니다. Continue.dev, Open WebUI 또는 Python/Node.js OpenAI SDK를 통한 자체 애플리케이션과 함께 사용하십시오.',
-          ],
-        },
-        pretraining: {
-          id: 'pretraining-basics',
-          title: '사전학습: 언제 그리고 왜',
-          content: [
-            '**사전학습은 원시 데이터(책, 문서, 코드)에서 학습하는 것을 의미합니다.** 다음 경우에만 정당화됩니다:',
-            '1. 고유하고 가치 있는 데이터가 100억 토큰 이상 있을 때.',
-            '2. 사전학습된 모델이 귀하의 도메인에서 지속적으로 실패할 때.',
-            '3. 예산이 $5만 이상일 때 (현실적인 비용).',
-            '4. 경쟁 우위를 위한 독점 모델이 필요할 때.',
-            '예시: 500GB의 비공개 연구 데이터를 보유한 유전체학 회사는 커스텀 사전학습을 정당화할 수 있습니다.',
-          ],
-        },
-        decisionMatrix: {
-          id: 'decision-matrix',
-          title: '의사결정 매트릭스: 어떤 접근 방식을 사용해야 합니까?',
-          content: [
-            '커스텀 모델을 위한 세 가지 주요 접근 방식이 있습니다. 데이터, 예산 및 일정에 따라 선택하십시오:',
-          ],
-          image: '/images/create-custom-local-models-cost-benefit-matrix-en.svg',
-          imageCaption: '의사결정 매트릭스: 학습 데이터가 없으면 RAG($0), 예시 500개 이상이면 파인튜닝($100~500, 1~4시간), 토큰 1,000억 개 이상이면 사전학습($5만~50만, 수 주~수 개월).',
-        },
-        domainAdaptation: {
-          id: 'domain-adaptation',
-          title: '도메인 적응 전략',
-          content: [
-            '**전체 사전학습 없이 도메인에서 모델 성능을 향상시키는 방법:**',
-          ],
-          items: [
-            '**지속적 사전학습:** 기본 모델을 가져와 도메인 데이터(100억 토큰 이상)로 학습. 전체 사전학습보다 저렴합니다.',
-            '**LoRA 파인튜닝:** 가장 실용적입니다. 예시 500개 이상으로 튜닝.',
-            '**프롬프트 엔지니어링:** 좋은 프롬프트 제작. 무료이나 한계가 있습니다.',
-            '**RAG:** 문서 검색, 컨텍스트 제공. 재학습 없이 작동합니다.',
-            '**앙상블:** 여러 모델 결합.',
-          ],
-        },
-        evaluation: {
-          id: 'evaluation',
-          title: '평가 지표',
-          content: [
-            '모델 품질 측정:',
-          ],
-          items: [
-            '**과제별 지표:** 정확도, F1 점수, BLEU (텍스트 생성용).',
-            '**벤치마크 테스트:** 표준 벤치마크(MMLU, HumanEval)에서 실행.',
-            '**인간 평가:** 수동 채점 (시간 소모적이나 정확함).',
-            '**비즈니스 지표:** 모델이 실제 비즈니스 결과를 개선합니까?',
-          ],
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '흔한 실수',
-          items: [
-            '**충분한 데이터 없이 사전학습.** 토큰 100억 개 미만은 연산 자원 낭비입니다. 파인튜닝을 대신 사용하십시오.',
-            '**올바르게 평가하지 않음.** 학습 손실만 보는 것은 오해를 불러일으킵니다. 미공개 데이터에서 테스트하십시오.',
-            '**커스텀 모델이 GPT-4와 동일할 것이라는 기대.** 오픈 모델과 프론티어 모델 간의 격차는 큽니다.',
-            '**추론 비용 무시.** 더 큰 커스텀 모델 = 더 높은 추론 비용. 트레이드오프를 고려하십시오.',
-            '**GGUF 변환 단계 건너뜀.** Unsloth 또는 HuggingFace로 파인튜닝 후 모델은 PyTorch/safetensors 형식입니다. Ollama와 llama.cpp는 GGUF를 요구합니다. llama.cpp의 `convert_hf_to_gguf.py`를 사용하여 변환하십시오. 이 단계 없이는 파인튜닝된 모델이 Ollama, LM Studio 또는 GGUF 기반 추론 엔진에서 실행될 수 없습니다. 파일 크기를 3~4배 줄이기 위해 변환 중에 항상 양자화하십시오(Q4_K_M 권장).',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '자주 묻는 질문',
-          faqs: [
-            {
-              q: '파인튜닝이 사전학습 모델의 품질에 필적할 수 있습니까?',
-              a: '파인튜닝된 모델은 특정 도메인에서 기본 모델의 성능을 능가할 수 있지만, 더 큰 사전학습 모델의 광범위한 지식에는 미치지 못합니다. 법률 문서로 파인튜닝된 Llama 3.1 8B는 법률 과제에서 Llama 3.3 70B를 능가하지만, 일반 지식에서는 성능이 낮습니다. 도메인 특화 정확도가 폭넓은 지식보다 중요할 때 파인튜닝을 선택하십시오.',
-            },
-            {
-              q: '효과적으로 파인튜닝하려면 얼마나 많은 데이터가 필요합니까?',
-              a: '사용 가능한 모델을 위해 최소 500~1,000개의 예시가 필요하며, 프로덕션 품질을 위해서는 5,000개 이상이 필요합니다. 양보다 품질이 더 중요합니다 — 고품질 예시 1,000개가 저품질 예시 50,000개보다 낫습니다. 소규모 데이터셋(500~2,000개)에는 LoRA를 사용하고, 전체 파인튜닝은 10,000개 이상의 예시가 있을 때만 사용하십시오.',
-            },
-            {
-              q: 'LoRA와 전체 파인튜닝의 차이는 무엇입니까?',
-              a: 'LoRA(Low-Rank Adaptation)는 전체 파인튜닝에 비해 가중치의 약 1~2%만 업데이트하여 4배 빠르고 VRAM을 80~90% 덜 사용합니다. 전체 파인튜닝은 모든 가중치를 업데이트하여 약간 더 나은 결과(정확도 2~5% 향상)를 제공하지만 상당한 연산 자원이 필요합니다. 대부분의 프로젝트에는 LoRA를 사용하고, 전체 파인튜닝은 예산이 충분할 때만 사용하십시오.',
-            },
-            {
-              q: '파인튜닝 대신 사전학습을 고려해야 하는 경우는 언제입니까?',
-              a: '다음 경우에만 해당합니다: (1) 고유한 데이터가 100억 토큰 이상 있을 때, (2) 파인튜닝으로 목표 정확도에 지속적으로 도달하지 못할 때, (3) 예산이 $5만 이상일 때, (4) 경쟁 우위를 위한 독점 모델이 필요할 때. 99%의 조직에는 파인튜닝이 올바른 선택입니다.',
-            },
-            {
-              q: '커스텀 모델이 프로덕션 준비가 되었는지 어떻게 평가합니까?',
-              a: '3가지 차원에서 테스트하십시오: (1) 과제별 지표(정확도, F1, BLEU), (2) 벤치마크 비교(MMLU 또는 HumanEval로 기본 모델과 비교), (3) 비즈니스 지표(실제 결과를 개선합니까?). 파인튜닝된 모델이 해당 과제에서 기본 모델보다 5~10% 우수하다면 프로덕션 준비가 된 것입니다.',
-            },
-            {
-              q: '더 나은 결과를 위해 파인튜닝과 프롬프트 엔지니어링을 결합할 수 있습니까?',
-              a: '예 — 이것이 모범 사례입니다. 파인튜닝은 구조적 변화(도메인 언어, 형식)를 처리하고, 프롬프트 엔지니어링은 특정 사용 사례를 처리합니다. 파인튜닝된 법률 모델과 좋은 프롬프트 엔지니어링을 결합하면 둘 중 하나만 사용하는 것보다 성능이 뛰어납니다. 먼저 프롬프트 최적화(무료)로 시작한 다음 필요에 따라 파인튜닝하십시오.',
-            },
-            {
-              q: '파인튜닝에 어떤 프레임워크를 사용해야 합니까?',
-              a: 'Unsloth(가장 빠름), Axolotl(유연함), Hugging Face Transformers(공식, 가장 문서화됨)가 주요 선택지입니다. 속도를 위해서는 Unsloth를 권장하고, 멀티 GPU 설정에는 Axolotl을 권장합니다. 모두 LoRA를 지원하며 Ollama 배포와 호환됩니다.',
-            },
-            {
-              q: '사전학습이 비용 대비 가치가 있는지 어떻게 알 수 있습니까?',
-              a: '다음 계산을 수행하십시오: (1) 과제에서 파인튜닝 품질 격차를 추정합니다(예: 파인튜닝 85%, 사전학습 92% 도달 가능). (2) 정확도 포인트당 비즈니스 가치를 정량화합니다(예: 정확도 +1% = 수익 $1만). (3) ($5만 사전학습 비용) < (7% 향상의 가치)이면 사전학습하고, 그렇지 않으면 파인튜닝하십시오.',
-            },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: '커스텀 모델에 대한 지역별 고려사항',
-          content: [
-            '**커스텀 모델은 지역에 따라 다른 데이터 프라이버시 및 규제적 함의를 가집니다. 파인튜닝되거나 사전학습된 모델을 배포하기 전에 지역별 컴플라이언스 요구사항을 이해하십시오:**',
-          ],
-          items: [
-            '**유럽 (GDPR):** 개인 데이터로 모델을 파인튜닝하려면 정보 주체의 동의와 처리 계약 문서화가 필요합니다. GDPR 제5조(데이터 최소화)는 가능한 경우 익명화되거나 합성된 데이터로 파인튜닝할 것을 권장합니다. 비EU 데이터로 사전학습된 모델은 EU 지역 배포 전에 추가 거버넌스가 필요할 수 있습니다.',
-            '**일본 (APPI):** 일본의 개인정보 보호법은 개인 데이터 학습에 대한 명시적 동의를 요구합니다. 의료 또는 금융 서비스를 위한 커스텀 모델은 데이터 거주(처리가 일본 내에서 이루어져야 함)가 필요합니다. 온프레미스 파인튜닝 및 배포를 고려하십시오.',
-            '**중국 (DSL + CAC):** 중국의 데이터 보안법 및 사이버공간관리국 규정은 개인 및 산업 데이터의 로컬 처리를 요구합니다. 중국 데이터로 학습된 커스텀 모델은 중국 인프라에서 학습되어야 합니다. 중국 배포를 위한 사전학습 모델은 CAC 등록이 필요합니다.',
-            '**미국:** 연방 LLM 규정 없음 (2026년 8월 기준). 주 수준 규정은 다양하며, 캘리포니아 법률은 알고리즘 투명성에 초점을 맞춥니다. 금융/의료 모델의 경우 규제 기관(SEC, FDA, CMS)이 문서화 요구사항을 부과할 수 있습니다. 모델 변경에 대한 감사 추적을 고려하십시오.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '관련 읽기',
-          items: [
-            '[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) -- 효율적인 파인튜닝 단계별 가이드.',
-            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) -- 파인튜닝을 위한 권장 기본 모델.',
-            '[로컬 모델 양자화](/ko/local-llms/llm-quantization-explained) -- 품질 손실 없이 모델 크기 줄이기.',
-            '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- GPU, Apple Silicon 및 CPU 요구사항.',
-            '로컬 LLM 평가 방법 -- 벤치마킹 및 테스트 프레임워크.',
-            '[프롬프트 엔지니어링 가이드](/prompt-engineering) -- 모델 재학습 없는 대안적 접근 방식.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '출처',
-          items: [
-            '[Chinchilla Scaling Laws](https://arxiv.org/abs/2203.15556) -- 학습 및 추론을 위한 최적 연산 할당.',
-            '[Instruction Tuning Survey](https://arxiv.org/abs/2308.10792) -- 파인튜닝 접근 방식의 포괄적 리뷰.',
-            '[LoRA: Low-Rank Adaptation](https://arxiv.org/abs/2106.09685) -- 효율적인 파인튜닝 방법.',
-            '[Hugging Face Fine-Tuning Guide](https://huggingface.co/docs/transformers/training) -- 공식 파인튜닝 문서.',
-          ],
-        },
+      finetuningPath: {
+        id: 'finetuning-path',
+        title: 'LoRA 파인튜닝 경로',
+        numberedItems: [
+          '모델이 기대하는 형식(입력과 원하는 답변)으로 예제를 모으고 정제하십시오. 데이터 품질이 결과를 크게 좌우합니다.',
+          '라이선스가 내 용도를 허용하는 instruct 계열 기본 모델을 고르고, 정확한 이름과 채팅 템플릿을 기록하십시오.',
+          '예제의 약 20%를 테스트용으로 따로 보관하십시오(Unsloth가 테스트용으로 제안하는 비율입니다).',
+          '[Unsloth](https://unsloth.ai/), Axolotl 또는 PEFT를 사용한 Hugging Face Transformers 등으로 LoRA 어댑터를 학습합니다. Unsloth는 기본 학습률을 2e-4로 안내하고, 과적합을 줄이기 위해 1~3 에폭을 권장합니다.',
+          '보관해 둔 테스트 세트로 어댑터를 평가하고, 같은 프롬프트로 변경하지 않은 기본 모델과 비교하십시오.',
+          '어댑터를 기본 모델에 병합하고 16비트 safetensors 가중치로 저장합니다(예: PEFT의 `merge_and_unload()` 또는 프레임워크의 병합 저장 옵션).',
+          '병합한 모델을 GGUF로 변환하고 양자화한 뒤 Ollama로 가져옵니다(다음 섹션).',
+        ],
+      },
+      loraVsFull: {
+        id: 'lora-vs-full-finetuning',
+        title: 'LoRA와 전체 파인튜닝',
+        content: [
+          'LoRA는 원래 가중치를 고정하고 대신 작은 저랭크 행렬을 학습합니다. LoRA 논문은 Adam으로 GPT-3 175B를 파인튜닝하는 것과 비교해 학습 가능한 파라미터를 1만 배, GPU 메모리를 3배 줄일 수 있다고 보고합니다. 작은 모델에서는 절감 폭이 다릅니다.',
+          'QLoRA는 고정된 기본 가중치를 4비트로 양자화합니다. Unsloth는 4비트 양자화가 메모리를 75% 절약하며, 노트북으로 3 GB VRAM만으로 파인튜닝할 수 있다고 설명합니다.',
+          '전체 파인튜닝은 모든 가중치를 갱신하며 훨씬 많은 메모리가 필요합니다. 내 데이터로 학습한 LoRA 어댑터가 보관한 테스트에서 목표에 미치지 못할 때만 사용하십시오.',
+        ],
+      },
+      convert: {
+        id: 'convert-to-gguf',
+        title: '병합한 모델을 GGUF로 변환',
+        content: [
+          '이 명령은 셸에서 실행합니다. 사전 조건: git, Python 3, pip가 설치되어 있고, 명령을 실행하는 위치 옆에 병합된 safetensors 가중치와 토크나이저 파일이 든 merged-model 폴더가 있어야 합니다.',
+          '`convert_hf_to_gguf.py`의 `--outtype`은 f32, f16, bf16, q8_0, tq1_0, tq2_0, auto를 받습니다. Q4_K_M은 직접 만들 수 없으므로 먼저 bf16으로 변환하고 다음 단계에서 양자화합니다.',
+        ],
+        codeBlock: 'git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npip install -r requirements.txt\npython convert_hf_to_gguf.py ../merged-model --outfile ../my-custom-model-bf16.gguf --outtype bf16',
+        codeLanguage: 'bash',
+      },
+      quantize: {
+        id: 'quantize-gguf',
+        title: 'llama-quantize로 GGUF 양자화',
+        content: [
+          '이 명령은 이전 단계에서 만든 llama.cpp 폴더에서 실행합니다. 사전 조건: CMake와 C++ 컴파일러가 설치되어 있어야 합니다.',
+          'llama.cpp의 quantize 도구는 F32나 BF16 같은 고정밀 GGUF를 받아 더 작은 양자화 파일을 만듭니다. README는 양자화로 정확도가 다소 떨어질 수 있다고 밝히므로, bf16 버전만이 아니라 양자화된 파일도 테스트하십시오.',
+        ],
+        codeBlock: 'cmake -B build\ncmake --build build --config Release --target llama-quantize\n./build/bin/llama-quantize ../my-custom-model-bf16.gguf ../my-custom-model-Q4_K_M.gguf Q4_K_M',
+        codeLanguage: 'bash',
+      },
+      modelfile: {
+        id: 'write-modelfile',
+        title: 'Modelfile 작성',
+        content: [
+          '이 텍스트를 .gguf 파일이 있는 폴더(llama.cpp 폴더의 상위 폴더)에 Modelfile이라는 이름으로 저장하십시오. 셸 스크립트가 아니라 Modelfile 문법입니다.',
+          '`FROM`에는 모델 이름, .gguf 경로(절대 경로 또는 Modelfile 기준 상대 경로), safetensors 디렉터리를 쓸 수 있습니다. 답변이 이상하면 학습 때 쓴 채팅 템플릿과 일치하는 `TEMPLATE`을 추가하십시오. Unsloth는 Ollama에서 품질이 낮거나 끝없이 이어지는 출력이 대개 잘못된 채팅 템플릿에서 비롯된다고 설명합니다.',
+        ],
+        codeBlock: 'FROM ./my-custom-model-Q4_K_M.gguf\nPARAMETER num_ctx 8192\nPARAMETER temperature 0.4\nSYSTEM """You are a support assistant for ACME billing questions. Answer briefly."""',
+        codeLanguage: 'dockerfile',
+      },
+      createRun: {
+        id: 'create-and-run',
+        title: 'Ollama에서 모델 생성 및 실행',
+        content: [
+          '이 명령은 Modelfile이 있는 폴더에서 셸로 실행합니다. `cd ..`는 이전 단계의 llama.cpp 폴더 안에 있다고 가정합니다.',
+          'Ollama는 기본적으로 127.0.0.1의 11434 포트에서 API를 제공합니다. 다른 컴퓨터에서 접근하려고 `OLLAMA_HOST`를 0.0.0.0으로 바꾸면 그 포트에 닿는 누구나 API를 사용할 수 있습니다. Ollama FAQ에는 인증에 관한 설명이 없으므로 방화벽이나 VPN으로 포트를 제한하십시오.',
+        ],
+        codeBlock: 'cd ..\nollama create my-custom-model -f Modelfile\nollama run my-custom-model',
+        codeLanguage: 'bash',
+      },
+      safetensors: {
+        id: 'import-safetensors',
+        title: 'Safetensors 가중치 직접 가져오기',
+        content: [
+          '지원되는 아키텍처라면 GGUF 변환을 건너뛸 수 있습니다. safetensors 가중치가 있는 디렉터리에 이 한 줄짜리 Modelfile을 두고(그 안에서는 `FROM .`을 사용), 해당 디렉터리에서 `ollama create my-model`을 실행합니다.',
+          'Ollama 문서는 디렉터리에 지원되는 아키텍처의 가중치가 있어야 한다고만 하고 호환성 세부 정보는 제공하지 않으므로, 사용하려는 모델 계열은 Ollama 가져오기 페이지에서 확인하십시오.',
+        ],
+        codeBlock: 'FROM /path/to/safetensors/directory',
+        codeLanguage: 'dockerfile',
+      },
+      adapter: {
+        id: 'adapter-route',
+        title: '어댑터 경로: ADAPTER와 convert_lora_to_gguf.py',
+        content: [
+          'Ollama의 Modelfile 파서는 `ADAPTER` 명령을 받아들이지만, 현재 Modelfile 레퍼런스 표에는 나와 있지 않고 가져오기 페이지도 어댑터 가져오기를 설명하지 않습니다. 사용 전에 본인의 Ollama 버전에서 확인하십시오. 이 경로는 저희가 테스트하지 않았습니다.',
+          'llama.cpp에는 `convert_lora_to_gguf.py`(LoRA 어댑터를 GGUF로 변환, `--base`로 기본 모델 지정)와 `llama-export-lora`(어댑터를 기본 모델에 적용해 내보내기)가 들어 있습니다. 어댑터는 학습에 쓴 바로 그 기본 모델에서만 동작합니다.',
+        ],
+      },
+      modelfileRef: {
+        id: 'modelfile-reference',
+        title: 'Modelfile 명령어 한눈에 보기',
+        content: [
+          'Ollama Modelfile 레퍼런스에 따르면 명령어는 대소문자를 구분하지 않으며 순서에 상관없이 쓸 수 있습니다. 필수는 `FROM`뿐입니다.',
+        ],
+        columns: [
+          '명령어',
+          '역할',
+        ],
+        rows: [
+          {
+            "명령어": 'FROM',
+            "역할": '기본 모델, .gguf 파일, safetensors 폴더',
+          },
+          {
+            "명령어": 'PARAMETER',
+            "역할": '실행 파라미터 설정',
+          },
+          {
+            "명령어": 'TEMPLATE',
+            "역할": '전체 프롬프트 템플릿(Go 문법)',
+          },
+          {
+            "명령어": 'SYSTEM',
+            "역할": '템플릿에 쓰이는 시스템 메시지',
+          },
+          {
+            "명령어": 'ADAPTER',
+            "역할": 'LoRA 어댑터 경로(파서만 지원, 위 참고)',
+          },
+          {
+            "명령어": 'LICENSE',
+            "역할": '공유하는 모델의 라이선스 문구',
+          },
+          {
+            "명령어": 'MESSAGE',
+            "역할": '미리 지정한 대화 기록',
+          },
+          {
+            "명령어": 'REQUIRES',
+            "역할": '필요한 최소 Ollama 버전',
+          },
+          {
+            "명령어": 'CAPABILITY',
+            "역할": '추가 모델 기능 선언',
+          },
+        ],
+      },
+      params: {
+        id: 'parameter-defaults',
+        title: '파라미터 기본값과 컨텍스트 길이 불일치',
+        content: [
+          '아래 값은 Ollama Modelfile 레퍼런스에 적힌 기본값입니다. 의존하는 값은 명시적으로 설정하십시오.',
+          '컨텍스트 길이는 서로 다른 값으로 두 번 문서화되어 있습니다. Ollama 컨텍스트 길이 페이지는 VRAM별 기본값을 제시합니다. 24 GiB 미만은 4k, 24~48 GiB는 32k, 48 GiB부터는 256k입니다. Modelfile 레퍼런스는 `num_ctx`를 2048로 표기합니다. 어느 쪽도 가정하지 말고 `PARAMETER num_ctx`를 설정한 뒤, 로드한 후 `ollama ps`로 확인하십시오.',
+        ],
+        columns: [
+          '파라미터',
+          '문서상 기본값',
+        ],
+        rows: [
+          {
+            "파라미터": 'num_ctx',
+            "문서상 기본값": 'VRAM에 따름(본문 참고), Modelfile 페이지는 2048',
+          },
+          {
+            "파라미터": 'temperature',
+            "문서상 기본값": '0.8',
+          },
+          {
+            "파라미터": 'top_k',
+            "문서상 기본값": '40',
+          },
+          {
+            "파라미터": 'top_p',
+            "문서상 기본값": '0.9',
+          },
+          {
+            "파라미터": 'min_p',
+            "문서상 기본값": '0.0',
+          },
+          {
+            "파라미터": 'repeat_penalty',
+            "문서상 기본값": '1.0(비활성)',
+          },
+          {
+            "파라미터": 'repeat_last_n',
+            "문서상 기본값": '64',
+          },
+          {
+            "파라미터": 'num_predict',
+            "문서상 기본값": '-1(제한 없음)',
+          },
+          {
+            "파라미터": 'seed',
+            "문서상 기본값": '0',
+          },
+        ],
+      },
+      pretraining: {
+        id: 'pretraining-basics',
+        title: '사전학습이 타당한 경우',
+        content: [
+          '사전학습은 원시 텍스트에서 모델을 학습하는 방식이며 매우 큰 코퍼스와 GPU 클러스터가 필요합니다. Chinchilla 논문은 주어진 연산 예산에서 모델 크기와 학습 토큰 수를 함께 어떻게 늘려야 하는지를 다룹니다.',
+          '기존 모델이 다루지 못하는 대규모 코퍼스를 보유하고 있고, 보관한 데이터로 테스트한 LoRA 파인튜닝이 목표에 미치지 못하며, 연산 비용을 감당할 수 있을 때만 고려하십시오. 그렇지 않다면 프롬프트, Modelfile, RAG, LoRA부터 시작하십시오.',
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: '배포 전 평가',
+        content: [
+          '학습 실행만이 아니라 실제로 구동할 파일을 측정하십시오.',
+        ],
+        items: [
+          '**보관한 테스트 세트:** 학습 중 모델이 본 적 없는 예제입니다(Unsloth는 약 20%를 제안).',
+          '**작업 지표:** 정확도, F1 또는 사용 사례에 맞는 체크리스트.',
+          '**기본 모델과 비교:** 변경하지 않은 기본 모델에 같은 프롬프트를 실행합니다.',
+          '**양자화된 파일:** llama.cpp가 정확도 저하 가능성을 밝히므로 양자화 후 다시 테스트하십시오.',
+        ],
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: '흔한 실수',
+        items: [
+          '**q4_k_m을 변환기에 전달.** `convert_hf_to_gguf.py --outtype`은 이를 받지 않습니다. bf16 또는 q8_0으로 변환한 뒤 `llama-quantize`를 실행하십시오.',
+          '**ollama create가 GGUF를 양자화한다고 기대.** Ollama 가져오기 페이지는 양자화하지 않는다고 설명합니다.',
+          '**잘못된 채팅 템플릿.** 학습 때와 다른 템플릿은 알아볼 수 없는 출력이나 끝없는 출력을 만들 수 있습니다.',
+          '**기본 컨텍스트에 의존.** 기본값은 출처와 VRAM에 따라 다릅니다. `num_ctx`를 설정하고 `ollama ps`로 확인하십시오.',
+          '**학습 데이터로 테스트.** 학습 예제의 손실은 새로운 입력에 대한 성능을 거의 알려 주지 않습니다.',
+          '**다른 기본 모델에 어댑터 사용.** 어댑터는 학습에 쓴 모델에만 맞습니다.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: '자주 묻는 질문',
+        faqs: [
+          {
+            q: 'Modelfile은 파인튜닝과 같은 것인가요?',
+            a: '아닙니다. Modelfile은 기존 모델에 시스템 프롬프트, 파라미터, 선택적으로 템플릿을 묶어 주며 아무것도 학습하지 않습니다. 파인튜닝은 학습으로 가중치를 바꾸고, 그 결과 모델을 Modelfile을 통해 Ollama로 가져옵니다.',
+          },
+          {
+            q: 'GGUF나 safetensors 모델을 Ollama로 가져오려면 어떻게 하나요?',
+            a: 'GGUF 파일은 FROM /path/to/file.gguf가 들어간 Modelfile을 만들고 ollama create my-model을 실행합니다. 지원되는 아키텍처의 safetensors 디렉터리는 FROM에 디렉터리 경로를 지정합니다. Ollama는 가져오기 시 GGUF를 양자화하지 않으므로, 먼저 llama.cpp의 llama-quantize로 양자화하십시오.',
+          },
+          {
+            q: '학습 예제는 몇 개나 필요한가요?',
+            a: 'Unsloth 가이드는 고정된 숫자를 제시하지 않고, 데이터의 품질과 양이 결과를 크게 좌우한다고만 설명합니다. 작고 깨끗한 세트로 시작해 약 20%를 테스트용으로 보관하고, 테스트에서 부족한 부분에 데이터를 추가하십시오.',
+          },
+          {
+            q: 'LoRA와 전체 파인튜닝의 차이는 무엇인가요?',
+            a: 'LoRA는 기본 가중치를 고정하고 작은 저랭크 행렬을 학습합니다. LoRA 논문은 Adam으로 GPT-3 175B를 전체 파인튜닝하는 것과 비교해 학습 가능한 파라미터가 1만 분의 1, GPU 메모리가 3분의 1이라고 보고합니다. 전체 파인튜닝은 모든 가중치를 갱신하며 훨씬 많은 메모리가 필요합니다.',
+          },
+          {
+            q: '커스텀 모델은 어떤 컨텍스트 길이를 사용하나요?',
+            a: '직접 설정한 값을 사용합니다. Ollama는 VRAM 24 GiB 미만 4k, 24 GiB부터 32k, 48 GiB부터 256k의 기본값을 안내하지만 Modelfile 레퍼런스는 num_ctx를 2048로 표기합니다. Modelfile에 PARAMETER num_ctx를 추가하고 ollama ps로 확인하십시오.',
+          },
+          {
+            q: '사전학습은 언제 고려할 만한가요?',
+            a: '기존 모델이 다루지 못하는 매우 큰 코퍼스가 있고, 보관한 데이터로 측정한 LoRA 파인튜닝이 목표에 미치지 못하며, GPU 클러스터 비용을 감당할 수 있을 때만입니다. 대부분의 프로젝트에서는 프롬프트, RAG, LoRA가 먼저입니다.',
+          },
+          {
+            q: '파인튜닝에는 어떤 프레임워크를 써야 하나요?',
+            a: 'Unsloth, Axolotl, PEFT를 함께 쓰는 Hugging Face Transformers는 모두 LoRA 어댑터를 학습할 수 있습니다. 문서와 하드웨어 지원이 내 환경에 맞는 것을 고르고, 시작 전에 도구 버전 표에서 릴리스 날짜를 확인하십시오.',
+          },
+          {
+            q: '커스텀 모델을 공유하거나 판매해도 되나요?',
+            a: '먼저 기본 모델의 라이선스를 확인하십시오. Qwen3-8B 모델 카드에는 Apache 2.0으로 표기되어 있습니다. Meta의 Llama 모델은 Meta 자체 커뮤니티 라이선스를 사용하며, 그 본문에 파생 모델 재배포 조건이 정해져 있습니다. 기본 모델 저장소의 라이선스 본문을 읽고 Modelfile의 LICENSE 줄에도 정확하게 기재하십시오.',
+          },
+        ],
+      },
+      dataAndLicences: {
+        id: 'data-and-licences',
+        title: '학습 데이터와 모델 라이선스',
+        content: [
+          '이 섹션은 일반적인 정보이며 법률 자문이 아닙니다. 규정은 국가와 데이터 유형에 따라 다릅니다.',
+        ],
+        items: [
+          '**개인정보:** 개인정보가 포함된 예제는 GDPR 같은 법률에서 개인정보 처리에 해당하며, GDPR 제5조 제1항 (c)호는 데이터 최소화를 규정합니다. 모델에 필요하지 않은 정보는 삭제하거나 익명화하십시오.',
+          '**라이선스:** 파인튜닝하거나 양자화한 파생 모델을 공유할 수 있는지는 기본 모델의 라이선스 본문에 따릅니다. 모델을 공개하기 전에 읽어 보십시오.',
+          '**민감한 항목:** 건강, 금융, 직원 데이터로 학습하기 전에 법무 또는 컴플라이언스 담당자에게 문의하십시오.',
+        ],
+      },
+      versions: {
+        id: 'tool-versions',
+        title: '본문에서 언급한 도구 버전',
+        content: [
+          '이 가이드에서 언급한 각 도구의 최신 GitHub 릴리스 태그와 날짜입니다.',
+        ],
+        columns: [
+          '도구',
+          '최신 릴리스',
+          '공개일',
+        ],
+        rows: [
+          {
+            "도구": '[Ollama](https://github.com/ollama/ollama/releases)',
+            "최신 릴리스": 'v0.40.22',
+            "공개일": '2026년 12월 5일',
+          },
+          {
+            "도구": '[llama.cpp](https://github.com/ggml-org/llama.cpp/releases)',
+            "최신 릴리스": 'v1.1.1',
+            "공개일": '2026년 12월 4일',
+          },
+          {
+            "도구": '[Unsloth](https://github.com/unslothai/unsloth/releases)',
+            "최신 릴리스": 'v0.1.933-beta',
+            "공개일": '2026년 12월 11일',
+          },
+          {
+            "도구": '[Axolotl](https://github.com/axolotl-ai-cloud/axolotl/releases)',
+            "최신 릴리스": 'v0.21.1',
+            "공개일": '2026년 10월 27일',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '관련 글',
+        items: [
+          '[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) -- LoRA 학습 단계별 안내.',
+          '[최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth, Axolotl 등 비교.',
+          '[로컬 모델 양자화](/ko/local-llms/llm-quantization-explained) -- Q4_K_M 등 형식의 의미.',
+          '[Ollama 명령어 가이드](/ko/local-llms/ollama-command-guide) -- Ollama 명령어 모음.',
+          '[최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) -- 재학습 없이 문서 추가.',
+          '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- GPU, Apple Silicon, CPU 요구 사항.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[Ollama Modelfile reference](https://docs.ollama.com/modelfile) -- 명령어, 파라미터, 기본값, FROM 형식.',
+          '[Ollama: Importing a model](https://docs.ollama.com/import) -- safetensors와 GGUF 가져오기. GGUF 가져오기 시 양자화 없음.',
+          '[Ollama: Context length](https://docs.ollama.com/context-length) -- VRAM별 기본 컨텍스트 길이.',
+          '[Ollama Modelfile parser (parser.go)](https://github.com/ollama/ollama/blob/main/parser/parser.go) -- ADAPTER가 파싱됨을 보여 주는 소스 코드.',
+          '[llama.cpp convert_hf_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_hf_to_gguf.py) -- 변환기 인자와 --outtype 값.',
+          '[llama.cpp quantize tool](https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize) -- llama-quantize 사용법과 정확도 관련 주석.',
+          '[llama.cpp convert_lora_to_gguf.py](https://github.com/ggml-org/llama.cpp/blob/master/convert_lora_to_gguf.py) -- LoRA 어댑터를 GGUF로 바꾸는 변환기.',
+          '[Unsloth fine-tuning guide](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) -- 학습률, 에폭, 3 GB VRAM, 75% 메모리, 20% 테스트 분할.',
+          '[Unsloth: saving to Ollama](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-ollama) -- GGUF 내보내기와 채팅 템플릿 주의 사항.',
+          '[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) -- LoRA 원 논문(GPT-3 175B 기준 1만 배, 3배).',
+          '[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) -- 모델 크기와 학습 토큰 수의 스케일링.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) -- 기본 바인드 주소 127.0.0.1:11434와 OLLAMA_HOST.',
+          '[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) -- 라이선스 항목에 Apache 2.0 표기.',
+        ],
       },
     },
-  };
+  },
+}
