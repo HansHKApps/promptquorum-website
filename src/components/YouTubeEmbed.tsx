@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { VIDEO_LABELS, PAGE_VIDEO_LABELS, type VideoLabelLang } from '@/lib/videos/labels'
 import type { VideoAspect } from '@/lib/videos/registry'
+import { trackVideoPlay, type VideoFormat } from '@/lib/tracking/video'
 
 interface Props {
   id: string
@@ -13,7 +14,7 @@ interface Props {
   caption?: string
   lang?: string
   /** Page-video mode (page-videos.json): localized kind label, thumbnail alt, caption and a plain YouTube link. */
-  slot?: 'twoMin' | 'full'
+  slot?: 'twoMin' | 'full' | 'short'
   /** The page's own localized H1. */
   topic?: string
 }
@@ -28,12 +29,22 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
   const [active, setActive] = useState(false)
   const labels = VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en']
   const pv = slot ? PAGE_VIDEO_LABELS[(lang as VideoLabelLang) in VIDEO_LABELS ? (lang as VideoLabelLang) : 'en'] : null
-  const kind = pv ? (slot === 'full' ? pv.kindFull : pv.kindTwoMin) : ''
+  const kind = pv ? { twoMin: pv.kindTwoMin, full: pv.kindFull, short: pv.kindShort }[slot!] : ''
   const vertical = aspect === '9:16'
   const label = pv ? `${kind} · ${pv.englishNarration} · ${pv.aiNote}` : (caption ?? labels.caption)
   const heading = pv && topic ? `${kind}: ${topic}` : title
   const mins = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(durationIso)
   const duration = mins ? `${mins[1] ?? '0'}:${String(mins[2] ?? '0').padStart(2, '0')}` : ''
+
+  // Embeds without a slot (registry.ts) are classed by shape and length.
+  const seconds = mins ? Number(mins[1] ?? 0) * 60 + Number(mins[2] ?? 0) : 0
+  const format: VideoFormat = slot
+    ? ({ twoMin: '2min', full: 'full', short: 'short' } as const)[slot]
+    : vertical || seconds <= 60 ? 'short' : seconds <= 150 ? '2min' : 'full'
+  const play = () => {
+    setActive(true)
+    trackVideoPlay(id, format)
+  }
 
   return (
     <>
@@ -62,7 +73,7 @@ export function YouTubeEmbed({ id, title, durationIso, aspect, caption, lang = '
         ) : (
           <button
             type="button"
-            onClick={() => setActive(true)}
+            onClick={play}
             aria-label={pv && topic ? `${pv.playLabel}: ${kind} – ${topic}` : `${labels.play}: ${title}${duration ? ` (${duration})` : ''}`}
             className="group absolute inset-0 h-full w-full cursor-pointer focus:outline-none focus-visible:ring-4 focus-visible:ring-blue-500"
           >

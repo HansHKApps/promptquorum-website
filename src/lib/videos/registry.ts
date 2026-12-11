@@ -18,7 +18,7 @@ export interface ArticleVideo {
   aspect: VideoAspect
   uploadDate: string
   /** Set for entries from page-videos.json: drives the localized kind label, alt text and the YouTube fallback link. */
-  slot?: 'twoMin' | 'full'
+  slot?: 'twoMin' | 'full' | 'short'
 }
 
 export const VIDEOS: Record<string, ArticleVideo> = {
@@ -164,6 +164,12 @@ for (const [slug, entry] of Object.entries(pageVideos as Record<string, any>)) {
     if (!e?.id) continue
     VIDEOS[e.id] = { id: e.id, title: e.title, description: e.description, durationIso: isoDuration(e.durationSeconds), aspect: '16:9', uploadDate: e.uploadDate, slot }
     list.push({ videoId: e.id, placement })
+    // The one Short a page shows (`embedShort`) sits directly after the 2-minute embed. The `shorts` lists are not rendered.
+    const sh = entry.embedShort
+    if (slot === 'twoMin' && sh?.id) {
+      VIDEOS[sh.id] = { id: sh.id, title: sh.title, description: '', durationIso: isoDuration(sh.durationSeconds), aspect: '9:16', uploadDate: '', slot: 'short' }
+      list.push({ videoId: sh.id, placement })
+    }
   }
 }
 
@@ -180,7 +186,8 @@ export function allVideosFor(slug: string): ArticleVideo[] {
 
 /** VideoObject JSON-LD nodes for a page (same for every locale; name/description stay English like the video). */
 export function buildVideoObjects(slug: string, inLanguage = 'en') {
-  return allVideosFor(slug).map((v) => ({
+  // Embedded Shorts carry no VideoObject markup (no verified upload date or description).
+  return allVideosFor(slug).filter((v) => v.slot !== 'short').map((v) => ({
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name: v.title,

@@ -33,6 +33,17 @@ for (const [slug, v] of Object.entries(data)) {
     const hits = alts.reduce((n, key) => n + (text.match(new RegExp(`^\\s*['"]?${key}['"]?\\s*:\\s*\\{`, 'gm')) || []).length, 0)
     if (!alts.length || hits < 9) errors.push(`${slug}.full: placement "${v.full.placement}" found in ${hits}/9 locale blocks of ${file}`)
   }
+  if (v.embedShort) {
+    const sh = v.embedShort
+    if (!/^[A-Za-z0-9_-]{11}$/.test(sh.id || '')) errors.push(`${slug}.embedShort: malformed id ${JSON.stringify(sh.id)}`)
+    else {
+      if (seen.has(sh.id)) errors.push(`${slug}.embedShort: duplicate id ${sh.id} (also ${seen.get(sh.id)})`)
+      seen.set(sh.id, `${slug}.embedShort`)
+      if (!fs.existsSync(path.join('public/video-thumbs', `${sh.id}.jpg`))) errors.push(`${slug}.embedShort: public/video-thumbs/${sh.id}.jpg missing`)
+    }
+    if (!sh.title) errors.push(`${slug}.embedShort: title missing`)
+    if (!Number.isInteger(sh.durationSeconds) || sh.durationSeconds <= 0) errors.push(`${slug}.embedShort: durationSeconds must be a positive integer`)
+  }
   if (Array.isArray(v.shorts)) for (const sh of v.shorts) if (!/^[A-Za-z0-9_-]{11}$/.test(sh.id || '')) errors.push(`${slug}.shorts: malformed id ${JSON.stringify(sh.id)}`)
 }
 if (errors.length) { console.error(`validate-page-videos: ${errors.length} problem(s)\n - ` + errors.join('\n - ')); process.exit(1) }

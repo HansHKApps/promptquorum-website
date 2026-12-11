@@ -1,6 +1,7 @@
 'use client'
 
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { videosFor } from '@/lib/videos/registry'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
@@ -722,7 +723,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
       {section.youtubeUrl && (
         <div className="my-8">
           <div className="relative w-full overflow-hidden rounded-lg shadow-md bg-black" style={{ paddingBottom: '56.25%' }}>
-            <iframe
+            <TrackedYouTubeIframe
               src={section.youtubeUrl.replace('youtube.com/watch?v=', 'youtube-nocookie.com/embed/').split('&')[0]}
               title="Video tutorial"
               className="absolute top-0 left-0 w-full h-full"
