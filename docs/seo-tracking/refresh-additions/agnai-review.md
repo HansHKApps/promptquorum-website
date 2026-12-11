@@ -1,0 +1,38 @@
+
+## 2026-12-11 (vs 393144d70)
+- Compare with [SillyTavern](/local-llms/sillytavern-review), [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026), and [RisuAI](/power-local-llm/risuai-review) — companion entry in the [Local LLM Software Directory](https://www.promptquorum.com/directory).
+- [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Reader who wants a single-player desktop app with zero configuration.** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026) filled this role but has shut down, so no zero-configuration desktop option remains in this comparison.
+- [Backyard AI Review: Local AI Character Chat and Roleplay (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.
+- Vergleich mit [SillyTavern](/de/local-llms/sillytavern-review), [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) und [RisuAI](/de/power-local-llm/risuai-review) — Begleiteintrag im [Local LLM Software Directory](https://www.promptquorum.com/directory).
+- [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Leser, die eine Einzelspieler-Desktop-App ohne Konfiguration wollen.** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) hat diese Rolle erfüllt, wurde aber eingestellt; in diesem Vergleich bleibt keine Desktop-Option ohne Konfiguration übrig.
+- [Backyard-AI-Rezension: Lokaler KI-Charakter-Chat und Rollenspiel (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- Comparaison avec [SillyTavern](/fr/local-llms/sillytavern-review), [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) et [RisuAI](/fr/power-local-llm/risuai-review) — fiche complémentaire dans le [Répertoire de logiciels LLM locaux](https://www.promptquorum.com/directo
+- [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Lecteur qui veut une application de bureau solo sans configuration.** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) remplissait ce rôle mais a fermé ; il ne reste plus d’option de bureau sans configuration dans cette comparaison.
+- [Avis Backyard AI : Chat de Personnage IA Local et Jeu de Rôle (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.
+- Comparación con [SillyTavern](/es/local-llms/sillytavern-review), [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) y [RisuAI](/es/power-local-llm/risuai-review) — ficha complementaria en el [Directorio de software de LLM locales](https://www.promptquorum.com/direct
+- [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Lector que quiere una app de escritorio para un solo jugador sin configuración.** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) cumplía ese papel, pero ha cerrado; en esta comparación ya no queda ninguna opción de escritorio sin configuración.
+- [Reseña de Backyard AI: Chat de Personajes IA Local y Rol (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.
+- Comparação com [SillyTavern](/pt/local-llms/sillytavern-review), [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) e [RisuAI](/pt/power-local-llm/risuai-review) — ficha complementar no [Diretório de Software de LLMs Locais](https://www.promptquorum.com/directory).
+- [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Leitor que quer um app de desktop para um jogador, sem configuração.** O [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) cumpria esse papel, mas foi encerrado; nesta comparação não resta nenhuma opção de desktop sem configuração.
+- [Análise do Backyard AI: Chat de Personagens IA Local e Roleplay (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.
+- [SillyTavern](/ja/local-llms/sillytavern-review)、[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)、[RisuAI](/ja/power-local-llm/risuai-review)との比較 — [ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)内の関連エントリー。
+- [Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **設定不要の一人用デスクトップアプリがほしい読者。** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)がその役割を担っていましたがサービスを終了したため、この比較に設定不要のデスクトップ選択肢は残っていません。
+- [Backyard AIレビュー:ローカルAIキャラクターチャットとロールプレイ (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.
+- 与[SillyTavern](/zh/local-llms/sillytavern-review)、[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)和[RisuAI](/zh/power-local-llm/risuai-review)的比较——[本地LLM软件目录](https://www.promptquorum.com/directory)中的配套条目。
+- [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **想要无需配置的单人桌面应用的读者。** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) 曾承担这一角色，但已停止服务，因此本对比中不再有无需配置的桌面选项。
+- [Backyard AI评测:本地AI角色聊天与角色扮演 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.
+- مقارنة مع [SillyTavern](/ar/local-llms/sillytavern-review)، و[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)، و[RisuAI](/ar/power-local-llm/risuai-review) — مدخل مكمّل في [دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory).
+- [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **القارئ الذي يريد تطبيق سطح مكتب فرديًا دون أي إعداد.** كان [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) يؤدي هذا الدور لكنه توقف، فلم يبقَ في هذه المقارنة خيار سطح مكتب بلا إعداد.
+- [مراجعة Backyard AI: دردشة شخصيات محلية وتقمص أدوار بالذكاء الاصطناعي (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- [SillyTavern](/ko/local-llms/sillytavern-review), [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026), [RisuAI](/ko/power-local-llm/risuai-review)와의 비교 — [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory) 내 관련 항목.
+- [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **설정 없이 쓰는 1인용 데스크톱 앱을 원하는 독자.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)가 그 역할을 했지만 서비스를 종료해, 이 비교에는 설정이 필요 없는 데스크톱 선택지가 남아 있지 않습니다.
+- [Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.

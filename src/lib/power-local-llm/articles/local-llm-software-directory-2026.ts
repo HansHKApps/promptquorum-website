@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[**AnythingLLM**](/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Description': 'RAG and document chat with built-in vector store', 'License': 'MIT' },
           { 'Tool': '**Msty**', 'Link': '[msty.app](https://msty.app)', 'Description': 'Clean consumer UX, multi-provider support', 'License': 'Closed source' },
           { 'Tool': '[**Cherry Studio**](/local-llms/cherry-studio-ai-desktop-client)', 'Link': '[cherryai.com](https://cherryai.com)', 'Description': 'Multi-provider desktop AI with extensive customization', 'License': 'AGPL 3.0' },
-          { 'Tool': '[**Backyard AI**](/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Description': 'Character chat and roleplay desktop client', 'License': 'Closed source' },
+          { 'Tool': '[**Backyard AI** (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Description': 'Character chat and roleplay desktop client', 'License': 'Closed source' },
           { 'Tool': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', 'Description': 'Native macOS/iOS minimal Ollama client', 'License': 'Apache 2.0', 'Stars': '6k'},
           { 'Tool': '[**h2oGPT**](/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', 'Description': 'Enterprise-feature-heavy desktop and server', 'License': 'Apache 2.0', 'Stars': '12k'},
           { 'Tool': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', 'Description': 'Lets local LLM control your computer and execute code', 'License': 'Apache 2.0', 'Stars': '68.2k'},
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Are any of these commercial-licensed (not free for commercial use)?',
-            a: 'A handful: LM Studio, Msty, Backyard AI, Layla, and Cursor are closed-source — generally free to use but not redistributable, and commercial terms vary. Private LLM is paid. AGPL-licensed tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) are free for any use including commercial, but the AGPL terms require source disclosure if you modify and host them publicly. Apache 2.0 and MIT projects (the majority) are usable in any context including commercial without attribution constraints beyond the licence text.',
+            a: 'A handful: LM Studio, Msty, Layla, and Cursor are closed-source — generally free to use but not redistributable, and commercial terms vary. Private LLM is paid. AGPL-licensed tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) are free for any use including commercial, but the AGPL terms require source disclosure if you modify and host them publicly. Apache 2.0 and MIT projects (the majority) are usable in any context including commercial without attribution constraints beyond the licence text.',
           },
           {
             q: 'Which tools support Apple Silicon (M-series chips) natively?',
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[**AnythingLLM**](/de/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Beschreibung': 'RAG und Dokumenten-Chat mit integriertem Vektorspeicher', 'Lizenz': 'MIT' },
           { 'Tool': '**Msty**', 'Link': '[msty.app](https://msty.app)', 'Beschreibung': 'Übersichtliche Consumer-UX, Multi-Provider-Unterstützung', 'Lizenz': 'Closed source' },
           { 'Tool': '[**Cherry Studio**](/de/local-llms/cherry-studio-ai-desktop-client)', 'Link': '[cherryai.com](https://cherryai.com)', 'Beschreibung': 'Multi-Provider-Desktop-KI mit umfangreicher Anpassbarkeit', 'Lizenz': 'AGPL 3.0' },
-          { 'Tool': '[**Backyard AI**](/de/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Beschreibung': 'Desktop-Client für Charakter-Chat und Rollenspiel', 'Lizenz': 'Closed source' },
+          { 'Tool': '[**Backyard AI** (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Beschreibung': 'Desktop-Client für Charakter-Chat und Rollenspiel', 'Lizenz': 'Closed source' },
           { 'Tool': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', 'Beschreibung': 'Nativer macOS/iOS-Minimal-Client für Ollama', 'Lizenz': 'Apache 2.0', 'Sterne': '6k'},
           { 'Tool': '[**h2oGPT**](/de/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', 'Beschreibung': 'Funktionsreiche Enterprise-Desktop- und Serveranwendung', 'Lizenz': 'Apache 2.0', 'Sterne': '12k'},
           { 'Tool': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', 'Beschreibung': 'Erlaubt einem lokalen LLM, Ihren Computer zu steuern und Code auszuführen', 'Lizenz': 'Apache 2.0', 'Sterne': '68.2k'},
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind einige dieser Tools kommerziell lizenziert (nicht frei für kommerzielle Nutzung)?',
-            a: 'Eine Handvoll: LM Studio, Msty, Backyard AI, Layla und Cursor sind proprietär — in der Regel kostenlos nutzbar, aber nicht weiterverteilbar; kommerzielle Konditionen variieren je Anbieter. Private LLM ist kostenpflichtig. AGPL-lizenzierte Tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) sind für jeden Zweck einschließlich kommerzieller Nutzung frei, die AGPL-Bedingungen verlangen jedoch Quelloffenlegung, wenn Sie sie modifiziert öffentlich hosten. Apache-2.0- und MIT-Projekte (die Mehrheit) sind in jedem Kontext einschließlich kommerzieller Nutzung ohne wesentliche Auflagen verwendbar.',
+            a: 'Eine Handvoll: LM Studio, Msty, Layla und Cursor sind proprietär — in der Regel kostenlos nutzbar, aber nicht weiterverteilbar; kommerzielle Konditionen variieren je Anbieter. Private LLM ist kostenpflichtig. AGPL-lizenzierte Tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) sind für jeden Zweck einschließlich kommerzieller Nutzung frei, die AGPL-Bedingungen verlangen jedoch Quelloffenlegung, wenn Sie sie modifiziert öffentlich hosten. Apache-2.0- und MIT-Projekte (die Mehrheit) sind in jedem Kontext einschließlich kommerzieller Nutzung ohne wesentliche Auflagen verwendbar.',
           },
           {
             q: 'Welche Tools unterstützen Apple Silicon (M-Serie) nativ?',
@@ -1400,7 +1400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[**AnythingLLM**](/fr/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Description': 'RAG et chat sur documents avec store vectoriel intégré', 'Licence': 'MIT' },
           { 'Tool': '**Msty**', 'Link': '[msty.app](https://msty.app)', 'Description': 'UX grand public épurée, support multi-fournisseurs', 'Licence': 'Closed source' },
           { 'Tool': '[**Cherry Studio**](/fr/local-llms/cherry-studio-ai-desktop-client)', 'Link': '[cherryai.com](https://cherryai.com)', 'Description': 'IA bureau multi-fournisseurs avec personnalisation étendue', 'Licence': 'AGPL 3.0' },
-          { 'Tool': '[**Backyard AI**](/fr/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Description': 'Client bureau pour le chat de personnages et le jeu de rôle', 'Licence': 'Closed source' },
+          { 'Tool': '[**Backyard AI** (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Description': 'Client bureau pour le chat de personnages et le jeu de rôle', 'Licence': 'Closed source' },
           { 'Tool': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', 'Description': 'Client Ollama minimal natif macOS/iOS', 'Licence': 'Apache 2.0', 'Étoiles': '6k'},
           { 'Tool': '[**h2oGPT**](/fr/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', 'Description': 'Application bureau et serveur riche en fonctionnalités enterprise', 'Licence': 'Apache 2.0', 'Étoiles': '12k'},
           { 'Tool': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', 'Description': 'Permet à un LLM local de contrôler votre ordinateur et d\'exécuter du code', 'Licence': 'Apache 2.0', 'Étoiles': '68.2k'},
@@ -1768,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Certains de ces outils sont-ils sous licence commerciale (non libres pour un usage commercial) ?',
-            a: 'Quelques-uns : LM Studio, Msty, Backyard AI, Layla et Cursor sont propriétaires — généralement gratuits à l\'usage mais non redistribuables, et les conditions commerciales varient. Private LLM est payant. Les outils sous licence AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) sont libres pour tout usage y compris commercial, mais les conditions AGPL exigent la divulgation du code source si vous les modifiez et les hébergez publiquement. Les projets Apache 2.0 et MIT (la majorité) sont utilisables dans tout contexte sans contraintes significatives.',
+            a: 'Quelques-uns : LM Studio, Msty, Layla et Cursor sont propriétaires — généralement gratuits à l\'usage mais non redistribuables, et les conditions commerciales varient. Private LLM est payant. Les outils sous licence AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) sont libres pour tout usage y compris commercial, mais les conditions AGPL exigent la divulgation du code source si vous les modifiez et les hébergez publiquement. Les projets Apache 2.0 et MIT (la majorité) sont utilisables dans tout contexte sans contraintes significatives.',
           },
           {
             q: 'Quels outils supportent Apple Silicon (puces M) nativement ?',
@@ -2007,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[**AnythingLLM**](/ja/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', '概要': 'ベクターストア内蔵のRAGとドキュメントチャット', 'ライセンス': 'MIT' },
           { 'Tool': '**Msty**', 'Link': '[msty.app](https://msty.app)', '概要': 'すっきりしたコンシューマーUX。マルチプロバイダー対応', 'ライセンス': 'Closed source' },
           { 'Tool': '[**Cherry Studio**](/ja/local-llms/cherry-studio-ai-desktop-client)', 'Link': '[cherryai.com](https://cherryai.com)', '概要': '豊富なカスタマイズのマルチプロバイダーデスクトップAI', 'ライセンス': 'AGPL 3.0' },
-          { 'Tool': '[**Backyard AI**](/ja/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', '概要': 'キャラクターチャットとロールプレイ向けデスクトップクライアント', 'ライセンス': 'Closed source' },
+          { 'Tool': '[**Backyard AI** (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', '概要': 'キャラクターチャットとロールプレイ向けデスクトップクライアント', 'ライセンス': 'Closed source' },
           { 'Tool': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', '概要': 'ネイティブmacOS/iOS向け最小限のOllamaクライアント', 'ライセンス': 'Apache 2.0', 'スター': '6k'},
           { 'Tool': '[**h2oGPT**](/ja/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', '概要': 'エンタープライズ機能が充実したデスクトップ・サーバーアプリ', 'ライセンス': 'Apache 2.0', 'スター': '12k'},
           { 'Tool': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', '概要': 'ローカルLLMがコンピュータを操作しコードを実行できる', 'ライセンス': 'Apache 2.0', 'スター': '68.2k'},
@@ -2377,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '商用ライセンス（商用利用不可）のツールはありますか？',
-            a: '一部あります：LM Studio、Msty、Backyard AI、Layla、Cursorはプロプライエタリ — 通常は無料使用可能ですが再配布不可で、商用条件はベンダーによって異なります。Private LLMは有料です。AGPLライセンスのツール（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）は商用を含むあらゆる目的に無料ですが、変更して公開ホスティングする場合はソースコードの開示が必要です。Apache 2.0とMITプロジェクト（大多数）は商用を含むあらゆる場面で実質的な制約なく使用できます。',
+            a: '一部あります：LM Studio、Msty、Layla、Cursorはプロプライエタリ — 通常は無料使用可能ですが再配布不可で、商用条件はベンダーによって異なります。Private LLMは有料です。AGPLライセンスのツール（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）は商用を含むあらゆる目的に無料ですが、変更して公開ホスティングする場合はソースコードの開示が必要です。Apache 2.0とMITプロジェクト（大多数）は商用を含むあらゆる場面で実質的な制約なく使用できます。',
           },
           {
             q: 'Apple Silicon（Mシリーズ）をネイティブサポートするツールはどれですか？',
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[**AnythingLLM**](/zh/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', '描述': '内置向量存储的RAG与文档问答工具', '许可证': 'MIT' },
           { 'Tool': '**Msty**', 'Link': '[msty.app](https://msty.app)', '描述': '简洁的消费级UX，支持多提供商', '许可证': 'Closed source' },
           { 'Tool': '[**Cherry Studio**](/zh/local-llms/cherry-studio-ai-desktop-client)', 'Link': '[cherryai.com](https://cherryai.com)', '描述': '支持多提供商、高度可定制的桌面AI工具', '许可证': 'AGPL 3.0' },
-          { 'Tool': '[**Backyard AI**](/zh/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', '描述': '角色聊天与角色扮演桌面客户端', '许可证': 'Closed source' },
+          { 'Tool': '[**Backyard AI** (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', '描述': '角色聊天与角色扮演桌面客户端', '许可证': 'Closed source' },
           { 'Tool': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', '描述': 'macOS/iOS原生的极简Ollama客户端', '许可证': 'Apache 2.0', '星标': '6k'},
           { 'Tool': '[**h2oGPT**](/zh/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', '描述': '企业功能丰富的桌面与服务器方案', '许可证': 'Apache 2.0', '星标': '12k'},
           { 'Tool': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', '描述': '允许本地LLM操控电脑并执行代码', '许可证': 'Apache 2.0', '星标': '68.2k'},
@@ -2986,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这些工具中是否有商业许可限制？',
-            a: '部分工具有限制：LM Studio、Msty、Backyard AI、Layla和Cursor是闭源软件——通常免费使用但不可再分发，商业条款各异。Private LLM需付费。AGPL许可工具（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）可用于任何用途包括商业用途，但AGPL条款要求在公开托管修改版本时披露源代码。Apache 2.0和MIT项目（占多数）在任何场景下均可使用，无需超出许可证文本范围的归因要求。',
+            a: '部分工具有限制：LM Studio、Msty、Layla和Cursor是闭源软件——通常免费使用但不可再分发，商业条款各异。Private LLM需付费。AGPL许可工具（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）可用于任何用途包括商业用途，但AGPL条款要求在公开托管修改版本时披露源代码。Apache 2.0和MIT项目（占多数）在任何场景下均可使用，无需超出许可证文本范围的归因要求。',
           },
           {
             q: '哪些工具原生支持Apple Silicon（M系列芯片）？',
@@ -3225,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[**AnythingLLM**](/es/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Descripción': 'RAG y chat de documentos con almacén vectorial integrado', 'Licencia': 'MIT' },
           { 'Tool': '**Msty**', 'Link': '[msty.app](https://msty.app)', 'Descripción': 'UX de consumidor limpia, soporte multi-proveedor', 'Licencia': 'Closed source' },
           { 'Tool': '[**Cherry Studio**](/es/local-llms/cherry-studio-ai-desktop-client)', 'Link': '[cherryai.com](https://cherryai.com)', 'Descripción': 'IA de escritorio multi-proveedor con personalización extensa', 'Licencia': 'AGPL 3.0' },
-          { 'Tool': '[**Backyard AI**](/es/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Descripción': 'Cliente de escritorio para chat de personajes y juego de rol', 'Licencia': 'Closed source' },
+          { 'Tool': '[**Backyard AI** (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)', 'Link': '[backyard.ai](https://backyard.ai)', 'Descripción': 'Cliente de escritorio para chat de personajes y juego de rol', 'Licencia': 'Closed source' },
           { 'Tool': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', 'Descripción': 'Cliente Ollama mínimo nativo de macOS/iOS', 'Licencia': 'Apache 2.0', 'Estrellas': '6k'},
           { 'Tool': '[**h2oGPT**](/es/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', 'Descripción': 'Escritorio y servidor con muchas funciones enterprise', 'Licencia': 'Apache 2.0', 'Estrellas': '12k'},
           { 'Tool': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', 'Descripción': 'Permite que un LLM local controle tu computadora y ejecute código', 'Licencia': 'Apache 2.0', 'Estrellas': '68.2k'},
@@ -3595,7 +3595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Alguna de estas herramientas tiene licencia comercial (no gratuita para uso comercial)?',
-            a: 'Algunas: LM Studio, Msty, Backyard AI, Layla y Cursor son de código cerrado — generalmente gratuitas para usar pero no redistribuibles, y los términos comerciales varían. Private LLM es de pago. Las herramientas con licencia AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) son gratuitas para cualquier uso incluyendo comercial, pero los términos AGPL requieren divulgar el código fuente si las modificas y las alojas públicamente. Los proyectos Apache 2.0 y MIT (la mayoría) son utilizables en cualquier contexto incluyendo comercial sin restricciones de atribución más allá del texto de la licencia.',
+            a: 'Algunas: LM Studio, Msty, Layla y Cursor son de código cerrado — generalmente gratuitas para usar pero no redistribuibles, y los términos comerciales varían. Private LLM es de pago. Las herramientas con licencia AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) son gratuitas para cualquier uso incluyendo comercial, pero los términos AGPL requieren divulgar el código fuente si las modificas y las alojas públicamente. Los proyectos Apache 2.0 y MIT (la mayoría) son utilizables en cualquier contexto incluyendo comercial sin restricciones de atribución más allá del texto de la licencia.',
           },
           {
             q: '¿Qué herramientas soportan Apple Silicon (chips de la serie M) de forma nativa?',
@@ -3848,7 +3848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '[**AnythingLLM**](/pt/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Descrição': 'RAG e chat de documentos com armazenamento vetorial integrado', 'Licença': 'MIT' },
           { 'Ferramenta': '**Msty**', 'Link': '[msty.app](https://msty.app)', 'Descrição': 'UX de consumidor limpa, suporte multi-provedor', 'Licença': 'Closed source' },
           { 'Ferramenta': '**Cherry Studio**', 'Link': '[cherryai.com](https://cherryai.com)', 'Descrição': 'IA de desktop multi-provedor com personalização extensiva', 'Licença': 'AGPL 3.0' },
-          { 'Ferramenta': '**Backyard AI**', 'Link': '[backyard.ai](https://backyard.ai)', 'Descrição': 'Cliente de desktop para chat de personagens e roleplay', 'Licença': 'Closed source' },
+          { 'Ferramenta': '**Backyard AI (encerrado)**', 'Link': '[backyard.ai](https://backyard.ai)', 'Descrição': 'Cliente de desktop para chat de personagens e roleplay', 'Licença': 'Closed source' },
           { 'Ferramenta': '**Enchanted**', 'Link': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', 'Descrição': 'Cliente Ollama mínimo nativo de macOS/iOS', 'Licença': 'Apache 2.0', 'Estrelas': '6k'},
           { 'Ferramenta': '[**h2oGPT**](/pt/power-local-llm/h2ogpt-review)', 'Link': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', 'Descrição': 'Desktop e servidor com muitos recursos enterprise', 'Licença': 'Apache 2.0', 'Estrelas': '12k'},
           { 'Ferramenta': '**Open Interpreter**', 'Link': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', 'Descrição': 'Permite que um LLM local controle seu computador e execute código', 'Licença': 'Apache 2.0', 'Estrelas': '68.2k'},
@@ -4218,7 +4218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Alguma dessas ferramentas tem licença comercial (não gratuita para uso comercial)?',
-            a: 'Algumas: LM Studio, Msty, Backyard AI, Layla e Cursor são de código fechado — geralmente gratuitas para usar mas não redistribuíveis, e os termos comerciais variam. Private LLM é pago. As ferramentas com licença AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) são gratuitas para qualquer uso incluindo comercial, mas os termos AGPL exigem divulgar o código-fonte se você as modificar e hospedar publicamente. Os projetos Apache 2.0 e MIT (a maioria) são utilizáveis em qualquer contexto incluindo comercial sem restrições de atribuição além do texto da licença.',
+            a: 'Algumas: LM Studio, Msty, Layla e Cursor são de código fechado — geralmente gratuitas para usar mas não redistribuíveis, e os termos comerciais variam. Private LLM é pago. As ferramentas com licença AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) são gratuitas para qualquer uso incluindo comercial, mas os termos AGPL exigem divulgar o código-fonte se você as modificar e hospedar publicamente. Os projetos Apache 2.0 e MIT (a maioria) são utilizáveis em qualquer contexto incluindo comercial sem restrições de atribuição além do texto da licença.',
           },
           {
             q: 'Quais ferramentas suportam Apple Silicon (chips da série M) nativamente?',
@@ -4470,7 +4470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الأداة': '[**AnythingLLM**](/ar/power-local-llm/anythingllm-review)', 'الرابط': '[anythingllm.com](https://anythingllm.com)', 'الوصف': 'RAG ودردشة مستندات مع مخزن متجهات مدمج', 'الترخيص': 'MIT' },
           { 'الأداة': '**Msty**', 'الرابط': '[msty.app](https://msty.app)', 'الوصف': 'تجربة مستخدم استهلاكية نظيفة، دعم متعدد المزودين', 'الترخيص': 'Closed source' },
           { 'الأداة': '**Cherry Studio**', 'الرابط': '[cherryai.com](https://cherryai.com)', 'الوصف': 'ذكاء اصطناعي متعدد المزودين لسطح المكتب مع تخصيص واسع', 'الترخيص': 'AGPL 3.0' },
-          { 'الأداة': '**Backyard AI**', 'الرابط': '[backyard.ai](https://backyard.ai)', 'الوصف': 'عميل سطح مكتب لدردشة الشخصيات ولعب الأدوار', 'الترخيص': 'Closed source' },
+          { 'الأداة': '**Backyard AI (متوقف)**', 'الرابط': '[backyard.ai](https://backyard.ai)', 'الوصف': 'عميل سطح مكتب لدردشة الشخصيات ولعب الأدوار', 'الترخيص': 'Closed source' },
           { 'الأداة': '**Enchanted**', 'الرابط': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', 'الوصف': 'عميل Ollama أدنى حجماً أصلي لـmacOS/iOS', 'الترخيص': 'Apache 2.0', 'النجوم': '6k'},
           { 'الأداة': '[**h2oGPT**](/ar/power-local-llm/h2ogpt-review)', 'الرابط': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', 'الوصف': 'سطح مكتب وخادم مع ميزات مؤسسية كثيرة', 'الترخيص': 'Apache 2.0', 'النجوم': '12k'},
           { 'الأداة': '**Open Interpreter**', 'الرابط': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', 'الوصف': 'يتيح لنموذج لغوي محلي التحكم في جهازك وتنفيذ الكود', 'الترخيص': 'Apache 2.0', 'النجوم': '68.2k'},
@@ -4840,7 +4840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل أي من هذه الأدوات مرخصة تجارياً (غير مجانية للاستخدام التجاري)؟',
-            a: 'بعضها: LM Studio وMsty وBackyard AI وLayla وCursor هي مغلقة المصدر — مجانية للاستخدام عموماً لكن غير قابلة لإعادة التوزيع. Private LLM مدفوعة. الأدوات برخصة AGPL (KoboldCpp وtext-generation-webui وSillyTavern وKhoj وCopilot for Obsidian) مجانية لأي استخدام بما فيه التجاري، لكن شروط AGPL تتطلب الكشف عن الكود المصدري إذا عدَّلتها واستضفتها علناً.',
+            a: 'بعضها: LM Studio وMsty وLayla وCursor هي مغلقة المصدر — مجانية للاستخدام عموماً لكن غير قابلة لإعادة التوزيع. Private LLM مدفوعة. الأدوات برخصة AGPL (KoboldCpp وtext-generation-webui وSillyTavern وKhoj وCopilot for Obsidian) مجانية لأي استخدام بما فيه التجاري، لكن شروط AGPL تتطلب الكشف عن الكود المصدري إذا عدَّلتها واستضفتها علناً.',
           },
           {
             q: 'ما الأدوات التي تدعم Apple Silicon (رقائق سلسلة M) بشكل أصلي؟',
@@ -5096,7 +5096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '도구': '[**AnythingLLM**](/ko/power-local-llm/anythingllm-review)', '링크': '[anythingllm.com](https://anythingllm.com)', '설명': '내장 벡터 저장소를 갖춘 RAG 및 문서 채팅', '라이선스': 'MIT' },
           { '도구': '**Msty**', '링크': '[msty.app](https://msty.app)', '설명': '깔끔한 소비자 UX, 멀티 제공자 지원', '라이선스': 'Closed source' },
           { '도구': '**Cherry Studio**', '링크': '[cherryai.com](https://cherryai.com)', '설명': '광범위한 커스터마이징을 갖춘 멀티 제공자 데스크톱 AI', '라이선스': 'AGPL 3.0' },
-          { '도구': '**Backyard AI**', '링크': '[backyard.ai](https://backyard.ai)', '설명': '캐릭터 채팅 및 롤플레이용 데스크톱 클라이언트', '라이선스': 'Closed source' },
+          { '도구': '**Backyard AI (서비스 종료)**', '링크': '[backyard.ai](https://backyard.ai)', '설명': '캐릭터 채팅 및 롤플레이용 데스크톱 클라이언트', '라이선스': 'Closed source' },
           { '도구': '**Enchanted**', '링크': '[github.com/AugustDev/enchanted](https://github.com/AugustDev/enchanted)', '설명': '최소한의 macOS/iOS 네이티브 Ollama 클라이언트', '라이선스': 'Apache 2.0', '스타': '6k'},
           { '도구': '[**h2oGPT**](/ko/power-local-llm/h2ogpt-review)', '링크': '[github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)', '설명': '많은 엔터프라이즈 기능을 갖춘 데스크톱 및 서버', '라이선스': 'Apache 2.0', '스타': '12k'},
           { '도구': '**Open Interpreter**', '링크': '[github.com/OpenInterpreter/open-interpreter](https://github.com/OpenInterpreter/open-interpreter)', '설명': '로컬 LLM이 컴퓨터를 제어하고 코드를 실행하도록 허용', '라이선스': 'Apache 2.0', '스타': '68.2k'},
@@ -5466,7 +5466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 도구 중 일부는 상업적 라이선스(상업적 사용에 무료가 아닌)가 있습니까?',
-            a: '일부 있습니다: LM Studio, Msty, Backyard AI, Layla, Cursor는 비공개 소스 — 일반적으로 사용하기 무료이지만 재배포할 수 없으며 상업적 약관은 다릅니다. Private LLM은 유료입니다. AGPL 라이선스 도구(KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian)는 상업적 사용을 포함한 모든 사용에 무료이지만 AGPL 약관은 수정하여 공개적으로 호스팅할 경우 소스 코드 공개를 요구합니다. Apache 2.0 및 MIT 프로젝트(대부분)는 라이선스 텍스트 이상의 귀속 제한 없이 상업적 맥락을 포함한 모든 맥락에서 사용 가능합니다.',
+            a: '일부 있습니다: LM Studio, Msty, Layla, Cursor는 비공개 소스 — 일반적으로 사용하기 무료이지만 재배포할 수 없으며 상업적 약관은 다릅니다. Private LLM은 유료입니다. AGPL 라이선스 도구(KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian)는 상업적 사용을 포함한 모든 사용에 무료이지만 AGPL 약관은 수정하여 공개적으로 호스팅할 경우 소스 코드 공개를 요구합니다. Apache 2.0 및 MIT 프로젝트(대부분)는 라이선스 텍스트 이상의 귀속 제한 없이 상업적 맥락을 포함한 모든 맥락에서 사용 가능합니다.',
           },
           {
             q: '네이티브로 Apple Silicon(M 시리즈 칩)을 지원하는 도구는 무엇입니까?',

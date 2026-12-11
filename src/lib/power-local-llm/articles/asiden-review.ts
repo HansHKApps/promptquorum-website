@@ -291,7 +291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay)",
+            "App": "[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)",
             "Platforms": "Windows, macOS",
             "Price / license": "Freemium / Closed source",
             "Key difference": "Local character chat and roleplay desktop client"
@@ -332,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Asiden is a young, frequently updated Windows 11 companion whose pitch is local chat and memory for a one-off price, with paid cloud AI as an option. Its limits are early-access status, a solo developer, closed source, an NVIDIA-only local mode, a very large download, and privacy and safety statements that come from the maker. It suits NVIDIA-equipped Windows users who want to try a persistent companion; anyone who needs open source or other platforms should compare [RisuAI](/power-local-llm/risuai-review) or [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay)."
+        "content": "Asiden is a young, frequently updated Windows 11 companion whose pitch is local chat and memory for a one-off price, with paid cloud AI as an option. Its limits are early-access status, a solo developer, closed source, an NVIDIA-only local mode, a very large download, and privacy and safety statements that come from the maker. It suits NVIDIA-equipped Windows users who want to try a persistent companion; anyone who needs open source or other platforms should compare [RisuAI](/power-local-llm/risuai-review) or [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)."
       },
       "sources": {
         "id": "sources",
@@ -352,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Related Reading",
         "items": [
-          "[Backyard AI Review](/power-local-llm/backyard-ai-review-local-roleplay) — a local desktop client for character chat and roleplay.",
+          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.",
           "[RisuAI Review](/power-local-llm/risuai-review) — an open-source roleplay chat frontend.",
           "[Castmates Review](/power-local-llm/castmates-review) — an offline AI character chat app for the iPhone.",
           "[SillyTavern vs Agnai vs RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — a comparison of local roleplay frontends."
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay)",
+            "App": "[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)",
             "Plattformen": "Windows, macOS",
             "Preis / Lizenz": "Freemium / Closed Source",
             "Wesentlicher Unterschied": "Lokaler Desktop-Client für Charakter-Chat und Rollenspiel"
@@ -739,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Asiden ist ein junger, häufig aktualisierter Windows-11-Begleiter, dessen Versprechen lokaler Chat und Gedächtnis zum Einmalpreis sind, mit kostenpflichtiger Cloud-KI als Option. Grenzen sind der Early-Access-Status, ein Einzelentwickler, nicht quelloffener Code, ein nur auf NVIDIA verfügbarer lokaler Modus, ein sehr großer Download sowie Datenschutz- und Sicherheitsangaben, die vom Hersteller stammen. Die App eignet sich für Windows-Nutzer mit NVIDIA-Hardware, die einen dauerhaften Begleiter ausprobieren möchten; wer Open Source oder andere Plattformen braucht, sollte [RisuAI](/de/power-local-llm/risuai-review) oder [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) vergleichen."
+        "content": "Asiden ist ein junger, häufig aktualisierter Windows-11-Begleiter, dessen Versprechen lokaler Chat und Gedächtnis zum Einmalpreis sind, mit kostenpflichtiger Cloud-KI als Option. Grenzen sind der Early-Access-Status, ein Einzelentwickler, nicht quelloffener Code, ein nur auf NVIDIA verfügbarer lokaler Modus, ein sehr großer Download sowie Datenschutz- und Sicherheitsangaben, die vom Hersteller stammen. Die App eignet sich für Windows-Nutzer mit NVIDIA-Hardware, die einen dauerhaften Begleiter ausprobieren möchten; wer Open Source oder andere Plattformen braucht, sollte [RisuAI](/de/power-local-llm/risuai-review) oder [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) vergleichen."
       },
       "sources": {
         "id": "sources",
@@ -759,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Backyard-AI-Rezension](/de/power-local-llm/backyard-ai-review-local-roleplay) — ein lokaler Desktop-Client für Charakter-Chat und Rollenspiel.",
+          "[Backyard-AI-Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           "[RisuAI-Rezension](/de/power-local-llm/risuai-review) — eine quelloffene Chat-Oberfläche für Rollenspiel.",
           "[Castmates-Rezension](/de/power-local-llm/castmates-review) — eine Offline-KI-Chat-App mit Charakteren für das iPhone.",
           "[SillyTavern vs Agnai vs RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — ein Vergleich lokaler Rollenspiel-Oberflächen."
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay)",
+            "App": "[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)",
             "Plataformas": "Windows, macOS",
             "Precio / licencia": "Freemium / código cerrado",
             "Diferencia clave": "Cliente de escritorio local para chat de personajes y rol"
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Asiden es un compañero joven y actualizado con frecuencia para Windows 11, cuya propuesta es chat y memoria locales por un pago único, con IA en la nube de pago como opción. Sus límites son el acceso anticipado, un desarrollador en solitario, el código cerrado, un modo local solo con NVIDIA, una descarga muy grande y unas afirmaciones de privacidad y seguridad que proceden del creador. Encaja con usuarios de Windows con hardware NVIDIA que quieran probar un compañero persistente; quien necesite código abierto u otras plataformas debería comparar [RisuAI](/es/power-local-llm/risuai-review) o [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay)."
+        "content": "Asiden es un compañero joven y actualizado con frecuencia para Windows 11, cuya propuesta es chat y memoria locales por un pago único, con IA en la nube de pago como opción. Sus límites son el acceso anticipado, un desarrollador en solitario, el código cerrado, un modo local solo con NVIDIA, una descarga muy grande y unas afirmaciones de privacidad y seguridad que proceden del creador. Encaja con usuarios de Windows con hardware NVIDIA que quieran probar un compañero persistente; quien necesite código abierto u otras plataformas debería comparar [RisuAI](/es/power-local-llm/risuai-review) o [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)."
       },
       "sources": {
         "id": "sources",
@@ -1098,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lecturas relacionadas",
         "items": [
-          "[Análisis de Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) — un cliente de escritorio local para chat de personajes y rol.",
+          "[Análisis de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.",
           "[Reseña de RisuAI](/es/power-local-llm/risuai-review) — una interfaz de chat de rol de código abierto.",
           "[Reseña de Castmates](/es/power-local-llm/castmates-review) — una app de chat de personajes con IA sin conexión para iPhone.",
           "[SillyTavern vs Agnai vs RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — una comparación de interfaces locales de rol."
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Application": "[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay)",
+            "Application": "[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)",
             "Plateformes": "Windows, macOS",
             "Prix / licence": "Freemium / code fermé",
             "Différence clé": "Client de bureau local de chat de personnages et de jeu de rôle"
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Asiden est un compagnon Windows 11 récent et mis à jour fréquemment, dont l’argument est un chat et une mémoire locaux à prix unique, avec une IA cloud payante en option. Ses limites : l’accès anticipé, un développeur indépendant, le code fermé, un mode local réservé à NVIDIA, un téléchargement très volumineux, et des affirmations sur la confidentialité et la sécurité qui viennent de l’éditeur. Il convient aux utilisateurs Windows équipés NVIDIA qui veulent essayer un compagnon durable ; ceux qui ont besoin d’open source ou d’autres plateformes devraient comparer [RisuAI](/fr/power-local-llm/risuai-review) ou [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay)."
+        "content": "Asiden est un compagnon Windows 11 récent et mis à jour fréquemment, dont l’argument est un chat et une mémoire locaux à prix unique, avec une IA cloud payante en option. Ses limites : l’accès anticipé, un développeur indépendant, le code fermé, un mode local réservé à NVIDIA, un téléchargement très volumineux, et des affirmations sur la confidentialité et la sécurité qui viennent de l’éditeur. Il convient aux utilisateurs Windows équipés NVIDIA qui veulent essayer un compagnon durable ; ceux qui ont besoin d’open source ou d’autres plateformes devraient comparer [RisuAI](/fr/power-local-llm/risuai-review) ou [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)."
       },
       "sources": {
         "id": "sources",
@@ -1437,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures complémentaires",
         "items": [
-          "[Avis sur Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) — un client de bureau local de chat de personnages et de jeu de rôle.",
+          "[Avis sur Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
           "[Avis sur RisuAI](/fr/power-local-llm/risuai-review) — une interface de chat de jeu de rôle open source.",
           "[Test de Castmates](/fr/power-local-llm/castmates-review) — une application de chat de personnages IA hors ligne pour iPhone.",
           "[SillyTavern vs Agnai vs RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — une comparaison d’interfaces locales de jeu de rôle."
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "アプリ": "[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)",
+            "アプリ": "[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)",
             "プラットフォーム": "Windows、macOS",
             "価格 / ライセンス": "無料プランあり / クローズドソース",
             "主な違い": "キャラクターチャットとロールプレイ向けのローカルデスクトップクライアント"
@@ -1756,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "Asidenは、買い切り価格でのローカルチャットと記憶を売りにし、有料クラウドAIを選択肢とする、更新の多い新しいWindows 11コンパニオンです。限界は、アーリーアクセスであること、個人開発者、クローズドソース、NVIDIA限定のローカルモード、非常に大きなダウンロード、そして開発元自身によるプライバシーと安全性の説明です。NVIDIA搭載のWindowsユーザーで常駐型コンパニオンを試したい方に向きます。オープンソースや他のプラットフォームが必要な方は、[RisuAI](/ja/power-local-llm/risuai-review)や[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)も比較してください。"
+        "content": "Asidenは、買い切り価格でのローカルチャットと記憶を売りにし、有料クラウドAIを選択肢とする、更新の多い新しいWindows 11コンパニオンです。限界は、アーリーアクセスであること、個人開発者、クローズドソース、NVIDIA限定のローカルモード、非常に大きなダウンロード、そして開発元自身によるプライバシーと安全性の説明です。NVIDIA搭載のWindowsユーザーで常駐型コンパニオンを試したい方に向きます。オープンソースや他のプラットフォームが必要な方は、[RisuAI](/ja/power-local-llm/risuai-review)や[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)も比較してください。"
       },
       "sources": {
         "id": "sources",
@@ -1776,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "関連記事",
         "items": [
-          "[Backyard AIレビュー](/ja/power-local-llm/backyard-ai-review-local-roleplay) — キャラクターチャットとロールプレイ向けのローカルデスクトップクライアント。",
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
           "[RisuAIレビュー](/ja/power-local-llm/risuai-review) — オープンソースのロールプレイ用チャットフロントエンド。",
           "[Castmatesレビュー](/ja/power-local-llm/castmates-review) — iPhone向けのオフラインAIキャラクターチャットアプリ。",
           "[SillyTavern vs Agnai vs RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — ローカルのロールプレイ用フロントエンドの比較。"
@@ -2054,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay)",
+            "App": "[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)",
             "Plataformas": "Windows, macOS",
             "Preço / licença": "Freemium / Código fechado",
             "Diferença principal": "Cliente de desktop local para chat de personagens e roleplay"
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Asiden é um companheiro jovem e atualizado com frequência para Windows 11, cuja proposta é chat e memória locais por um preço único, com IA paga na nuvem como opção. Seus limites são o acesso antecipado, um desenvolvedor solo, o código fechado, um modo local só com NVIDIA, um download muito grande e afirmações de privacidade e segurança que vêm do próprio criador. Serve a usuários de Windows com hardware NVIDIA que queiram testar um companheiro persistente; quem precisa de código aberto ou de outras plataformas deve comparar o [RisuAI](/pt/power-local-llm/risuai-review) ou o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay)."
+        "content": "O Asiden é um companheiro jovem e atualizado com frequência para Windows 11, cuja proposta é chat e memória locais por um preço único, com IA paga na nuvem como opção. Seus limites são o acesso antecipado, um desenvolvedor solo, o código fechado, um modo local só com NVIDIA, um download muito grande e afirmações de privacidade e segurança que vêm do próprio criador. Serve a usuários de Windows com hardware NVIDIA que queiram testar um companheiro persistente; quem precisa de código aberto ou de outras plataformas deve comparar o [RisuAI](/pt/power-local-llm/risuai-review) ou o [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)."
       },
       "sources": {
         "id": "sources",
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Leituras relacionadas",
         "items": [
-          "[Análise do Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) — um cliente de desktop local para chat de personagens e roleplay.",
+          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.",
           "[Análise do RisuAI](/pt/power-local-llm/risuai-review) — uma interface de chat de roleplay de código aberto.",
           "[Análise do Castmates](/pt/power-local-llm/castmates-review) — um app de chat de personagens com IA offline para iPhone.",
           "[SillyTavern vs Agnai vs RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — uma comparação de interfaces locais de roleplay."
@@ -2393,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "التطبيق": "[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)",
+            "التطبيق": "[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)",
             "المنصات": "Windows وmacOS",
             "السعر / الترخيص": "مجاني جزئياً / مغلق المصدر",
             "الفرق الرئيسي": "عميل سطح مكتب محلي لمحادثة الشخصيات ولعب الأدوار"
@@ -2434,7 +2434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Asiden رفيق شاب لـ Windows 11 يُحدَّث كثيراً، وعرضه محادثة وذاكرة محليتان بسعر لمرة واحدة مع ذكاء اصطناعي سحابي مدفوع كخيار. حدوده هي الوصول المبكر ومطوّر منفرد والشيفرة المغلقة ووضع محلي لا يعمل إلا على NVIDIA وتنزيل كبير جداً وعبارات الخصوصية والسلامة التي مصدرها الجهة المطوّرة. يناسب مستخدمي Windows الذين يملكون عتاد NVIDIA ويريدون تجربة رفيق دائم؛ ومن يحتاج إلى مصدر مفتوح أو منصات أخرى فعليه مقارنة [RisuAI](/ar/power-local-llm/risuai-review) أو [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)."
+        "content": "Asiden رفيق شاب لـ Windows 11 يُحدَّث كثيراً، وعرضه محادثة وذاكرة محليتان بسعر لمرة واحدة مع ذكاء اصطناعي سحابي مدفوع كخيار. حدوده هي الوصول المبكر ومطوّر منفرد والشيفرة المغلقة ووضع محلي لا يعمل إلا على NVIDIA وتنزيل كبير جداً وعبارات الخصوصية والسلامة التي مصدرها الجهة المطوّرة. يناسب مستخدمي Windows الذين يملكون عتاد NVIDIA ويريدون تجربة رفيق دائم؛ ومن يحتاج إلى مصدر مفتوح أو منصات أخرى فعليه مقارنة [RisuAI](/ar/power-local-llm/risuai-review) أو [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)."
       },
       "sources": {
         "id": "sources",
@@ -2454,7 +2454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "قراءات ذات صلة",
         "items": [
-          "[مراجعة Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) — عميل سطح مكتب محلي لمحادثة الشخصيات ولعب الأدوار.",
+          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           "[مراجعة RisuAI](/ar/power-local-llm/risuai-review) — واجهة محادثة مفتوحة المصدر للعب الأدوار.",
           "[مراجعة Castmates](/ar/power-local-llm/castmates-review) — تطبيق محادثة شخصيات بالذكاء الاصطناعي دون إنترنت لـ iPhone.",
           "[SillyTavern vs Agnai vs RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — مقارنة بين واجهات لعب الأدوار المحلية."
@@ -2732,7 +2732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "应用": "[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay)",
+            "应用": "[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)",
             "平台": "Windows、macOS",
             "价格 / 许可证": "免费增值 / 闭源",
             "主要区别": "用于角色聊天和角色扮演的本地桌面客户端"
@@ -2773,7 +2773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Asiden 是一款较新、更新频繁的 Windows 11 伴侣应用，卖点是一次性买断的本地聊天和记忆，并以付费云端 AI 作为选项。它的局限包括：抢先体验阶段、独立开发者、闭源、仅限 NVIDIA 的本地模式、体积很大的下载，以及来自开发方自己的隐私和安全说法。它适合想尝试常驻伴侣的 NVIDIA 显卡 Windows 用户；需要开源或其他平台的用户，可对比 [RisuAI](/zh/power-local-llm/risuai-review) 或 [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay)。"
+        "content": "Asiden 是一款较新、更新频繁的 Windows 11 伴侣应用，卖点是一次性买断的本地聊天和记忆，并以付费云端 AI 作为选项。它的局限包括：抢先体验阶段、独立开发者、闭源、仅限 NVIDIA 的本地模式、体积很大的下载，以及来自开发方自己的隐私和安全说法。它适合想尝试常驻伴侣的 NVIDIA 显卡 Windows 用户；需要开源或其他平台的用户，可对比 [RisuAI](/zh/power-local-llm/risuai-review) 或 [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)。"
       },
       "sources": {
         "id": "sources",
@@ -2793,7 +2793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "延伸阅读",
         "items": [
-          "[Backyard AI评测](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 用于角色聊天和角色扮演的本地桌面客户端。",
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.",
           "[RisuAI评测](/zh/power-local-llm/risuai-review) — 开源的角色扮演聊天前端。",
           "[Castmates 评测](/zh/power-local-llm/castmates-review) — 适用于 iPhone 的离线 AI 角色聊天应用。",
           "[SillyTavern vs Agnai vs RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 本地角色扮演前端的对比。"
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "앱": "[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)",
+            "앱": "[Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)",
             "플랫폼": "Windows, macOS",
             "가격 / 라이선스": "부분 무료 / 클로즈드 소스",
             "핵심 차이": "캐릭터 채팅과 롤플레이용 로컬 데스크톱 클라이언트"
@@ -3112,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "Asiden은 1회 구매 가격의 로컬 채팅과 기억을 내세우고 유료 클라우드 AI를 선택지로 둔, 업데이트가 잦은 신생 Windows 11 컴패니언입니다. 한계는 얼리 액세스, 1인 개발자, 클로즈드 소스, NVIDIA 전용 로컬 모드, 매우 큰 내려받기 용량, 그리고 제작사에서 나온 개인정보·안전 설명입니다. 상주형 컴패니언을 써 보고 싶은 NVIDIA 탑재 Windows 사용자에게 맞고, 오픈소스나 다른 플랫폼이 필요하다면 [RisuAI](/ko/power-local-llm/risuai-review)나 [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)를 비교해 보시기 바랍니다."
+        "content": "Asiden은 1회 구매 가격의 로컬 채팅과 기억을 내세우고 유료 클라우드 AI를 선택지로 둔, 업데이트가 잦은 신생 Windows 11 컴패니언입니다. 한계는 얼리 액세스, 1인 개발자, 클로즈드 소스, NVIDIA 전용 로컬 모드, 매우 큰 내려받기 용량, 그리고 제작사에서 나온 개인정보·안전 설명입니다. 상주형 컴패니언을 써 보고 싶은 NVIDIA 탑재 Windows 사용자에게 맞고, 오픈소스나 다른 플랫폼이 필요하다면 [RisuAI](/ko/power-local-llm/risuai-review)나 [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)를 비교해 보시기 바랍니다."
       },
       "sources": {
         "id": "sources",
@@ -3132,7 +3132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "관련 읽을거리",
         "items": [
-          "[Backyard AI 리뷰](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 캐릭터 채팅과 롤플레이용 로컬 데스크톱 클라이언트.",
+          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           "[RisuAI 리뷰](/ko/power-local-llm/risuai-review) — 오픈소스 롤플레이 채팅 프런트엔드.",
           "[Castmates 리뷰](/ko/power-local-llm/castmates-review) — iPhone용 오프라인 AI 캐릭터 채팅 앱.",
           "[SillyTavern vs Agnai vs RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 로컬 롤플레이 프런트엔드 비교."

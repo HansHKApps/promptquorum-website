@@ -1,0 +1,29 @@
+
+## 2026-12-11 (vs 393144d70)
+- [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden is a young, frequently updated Windows 11 companion whose pitch is local chat and memory for a one-off price, with paid cloud AI as an option. Its limits are early-access status, a solo developer, closed source, an NVIDIA-only local mode, a very large download, and privacy and safety statemen
+- [Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.
+- [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden ist ein junger, häufig aktualisierter Windows-11-Begleiter, dessen Versprechen lokaler Chat und Gedächtnis zum Einmalpreis sind, mit kostenpflichtiger Cloud-KI als Option. Grenzen sind der Early-Access-Status, ein Einzelentwickler, nicht quelloffener Code, ein nur auf NVIDIA verfügbarer lokal
+- [Backyard-AI-Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden es un compañero joven y actualizado con frecuencia para Windows 11, cuya propuesta es chat y memoria locales por un pago único, con IA en la nube de pago como opción. Sus límites son el acceso anticipado, un desarrollador en solitario, el código cerrado, un modo local solo con NVIDIA, una des
+- [Análisis de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.
+- [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden est un compagnon Windows 11 récent et mis à jour fréquemment, dont l’argument est un chat et une mémoire locaux à prix unique, avec une IA cloud payante en option. Ses limites : l’accès anticipé, un développeur indépendant, le code fermé, un mode local réservé à NVIDIA, un téléchargement très
+- [Avis sur Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.
+- [Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)
+- Asidenは、買い切り価格でのローカルチャットと記憶を売りにし、有料クラウドAIを選択肢とする、更新の多い新しいWindows 11コンパニオンです。限界は、アーリーアクセスであること、個人開発者、クローズドソース、NVIDIA限定のローカルモード、非常に大きなダウンロード、そして開発元自身によるプライバシーと安全性の説明です。NVIDIA搭載のWindowsユーザーで常駐型コンパニオンを試したい方に向きます。オープンソースや他のプラットフォームが必要な方は、[RisuAI](/ja/power-local-llm/risuai-review)や[Backyard AI (サービス終了)](
+- [Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.
+- [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)
+- O Asiden é um companheiro jovem e atualizado com frequência para Windows 11, cuja proposta é chat e memória locais por um preço único, com IA paga na nuvem como opção. Seus limites são o acesso antecipado, um desenvolvedor solo, o código fechado, um modo local só com NVIDIA, um download muito grande
+- [Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.
+- [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden رفيق شاب لـ Windows 11 يُحدَّث كثيراً، وعرضه محادثة وذاكرة محليتان بسعر لمرة واحدة مع ذكاء اصطناعي سحابي مدفوع كخيار. حدوده هي الوصول المبكر ومطوّر منفرد والشيفرة المغلقة ووضع محلي لا يعمل إلا على NVIDIA وتنزيل كبير جداً وعبارات الخصوصية والسلامة التي مصدرها الجهة المطوّرة. يناسب مستخدمي Wind
+- [مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden 是一款较新、更新频繁的 Windows 11 伴侣应用，卖点是一次性买断的本地聊天和记忆，并以付费云端 AI 作为选项。它的局限包括：抢先体验阶段、独立开发者、闭源、仅限 NVIDIA 的本地模式、体积很大的下载，以及来自开发方自己的隐私和安全说法。它适合想尝试常驻伴侣的 NVIDIA 显卡 Windows 用户；需要开源或其他平台的用户，可对比 [RisuAI](/zh/power-local-llm/risuai-review) 或 [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-rolepla
+- [Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.
+- [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)
+- Asiden은 1회 구매 가격의 로컬 채팅과 기억을 내세우고 유료 클라우드 AI를 선택지로 둔, 업데이트가 잦은 신생 Windows 11 컴패니언입니다. 한계는 얼리 액세스, 1인 개발자, 클로즈드 소스, NVIDIA 전용 로컬 모드, 매우 큰 내려받기 용량, 그리고 제작사에서 나온 개인정보·안전 설명입니다. 상주형 컴패니언을 써 보고 싶은 NVIDIA 탑재 Windows 사용자에게 맞고, 오픈소스나 다른 플랫폼이 필요하다면 [RisuAI](/ko/power-local-llm/risuai-review)나 [Backyard AI (서
+- [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.

@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Wait, or look elsewhere, if',
             list: [
               'You want the single widest list of directly supported self-hosted backends (including Ollama, KoboldCpp, and llama.cpp) in one client — [SillyTavern](/local-llms/sillytavern-review) documents broader backend support',
-              'You want a fully closed, point-and-click desktop app with a built-in character library and no self-hosting or API-key setup at all — see [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026) for that model',
+              "You want a fully closed, point-and-click desktop app with a built-in character library and no self-hosting or API-key setup at all — [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026) offered that, but it has shut down",
               'You need an officially supported, GPL-compatible alternative desktop-first client to compare against — see [Agnai](/power-local-llm/agnai-review)',
               'You need enterprise support, an SLA, or a vendor to contact for issues — RisuAI\'s support channel is its GitHub issue tracker, typical of a community open-source project rather than a commercial vendor',
             ],
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAI sits in the same roleplay and character-chat client segment as several other frontends. Here is how it compares with the closest alternatives — see the [Local LLM Software Directory](https://www.promptquorum.com/directory) for the full catalog of local AI tools.',
         items: [
           '**[SillyTavern](/local-llms/sillytavern-review)** — the closest direct comparison: a free, self-hosted-only roleplay frontend with a wider list of directly supported inference backends and a large community extension ecosystem, at the cost of no official hosted web app.',
-          '**[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026)** — a closed-source desktop app (Windows/Mac) built for point-and-click simplicity, with a built-in Character Hub, and an optional paid cloud tier — a lower-configuration alternative to RisuAI\'s open-source, backend-agnostic approach.',
+          "**[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026)** (shut down) — a closed-source desktop app (Windows/Mac) that offered point-and-click simplicity with a built-in Character Hub; it was a lower-configuration alternative to RisuAI's open-source, backend-agnostic approach.",
           '**[Agnai](/power-local-llm/agnai-review)** — another open-source roleplay and character-chat client covering similar ground, worth comparing directly on license terms, hosted-vs-self-hosted options, and backend support.',
         ],
         note: 'This is not an exhaustive list of roleplay frontends — see the [Local LLM Software Directory](https://www.promptquorum.com/directory) for the full, regularly updated catalog, including RisuAI\'s own directory entry.',
@@ -324,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat Review](/power-local-llm/rin-chat-review) — a free, closed-source Windows and Linux desktop app that opens SillyTavern character cards and adds game-master dice.',
           '[SillyTavern Review](/local-llms/sillytavern-review) — the closest open-source alternative, with a wider list of directly supported self-hosted backends.',
-          '[Backyard AI Review](/power-local-llm/backyard-ai-review-local-roleplay-2026) — a closed-source, point-and-click desktop alternative with a built-in character library.',
+          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.",
           '[Agnai Review](/power-local-llm/agnai-review) — another open-source roleplay and character-chat client for comparison.',
           '[Uncensored Local LLMs for Creative Writing: Ethics, Legality & Best Practices](/power-local-llm/uncensored-local-llm-creative-writing-ethics) — model-level guidance that applies to any local roleplay frontend, RisuAI included.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — the full catalog of local AI tools this article belongs to, including RisuAI\'s directory entry.',
@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Warten Sie oder schauen Sie sich anderswo um, wenn',
             list: [
               'Sie die insgesamt breiteste Liste direkt unterstützter selbst gehosteter Backends (einschließlich Ollama, KoboldCpp und llama.cpp) in einem Client wollen — [SillyTavern](/de/local-llms/sillytavern-review) dokumentiert breitere Backend-Unterstützung',
-              'Sie eine vollständig geschlossene Point-and-Click-Desktop-App mit eingebauter Charakterbibliothek und ganz ohne Self-Hosting oder API-Key-Einrichtung wollen — siehe [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) für dieses Modell',
+              "Sie wollen eine vollständig geschlossene Point-and-click-Desktop-App mit eingebauter Charakterbibliothek und ganz ohne Self-Hosting oder API-Schlüssel — [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) bot das, wurde aber eingestellt",
               'Sie eine offiziell unterstützte, GPL-kompatible alternative Desktop-first-Client zum Vergleich benötigen — siehe [Agnai](/de/power-local-llm/agnai-review)',
               'Sie Enterprise-Support, ein SLA oder einen Anbieter zum Kontaktieren bei Problemen benötigen — RisuAIs Support-Kanal ist der GitHub-Issue-Tracker, typisch für ein Community-Open-Source-Projekt statt einen kommerziellen Anbieter',
             ],
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAI befindet sich im selben Rollenspiel- und Charakter-Chat-Client-Segment wie mehrere andere Frontends. So schneidet es im Vergleich zu den nächstliegenden Alternativen ab — siehe das [Local LLM Software Directory](https://www.promptquorum.com/directory) für den vollständigen Katalog lokaler KI-Tools.',
         items: [
           '**[SillyTavern](/de/local-llms/sillytavern-review)** — der direkteste Vergleich: ein kostenloses, nur selbst gehostetes Rollenspiel-Frontend mit einer breiteren Liste direkt unterstützter Inferenz-Backends und einem großen Community-Erweiterungs-Ökosystem, allerdings ohne offizielle gehostete Web-App.',
-          '**[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)** — eine Closed-Source-Desktop-App (Windows/Mac) für Point-and-Click-Einfachheit, mit eingebautem Character Hub und optionaler kostenpflichtiger Cloud-Stufe — eine Alternative mit weniger Konfigurationsaufwand zu RisuAIs quelloffenem, backend-agnostischem Ansatz.',
+          "**[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)** (eingestellt) — eine Closed-Source-Desktop-App (Windows/Mac) mit Point-and-click-Bedienung und eingebautem Character Hub; sie war eine konfigurationsärmere Alternative zu RisuAIs Open-Source-Ansatz, der jedes Backend unterstützt.",
           '**[Agnai](/de/power-local-llm/agnai-review)** — ein weiterer quelloffener Rollenspiel- und Charakter-Chat-Client mit ähnlichem Funktionsumfang, den direkten Vergleich hinsichtlich Lizenzbedingungen, gehosteten vs. selbst gehosteten Optionen und Backend-Unterstützung wert.',
         ],
         note: 'Dies ist keine erschöpfende Liste an Rollenspiel-Frontends — siehe das [Local LLM Software Directory](https://www.promptquorum.com/directory) für den vollständigen, regelmäßig aktualisierten Katalog, einschließlich RisuAIs eigenem Directory-Eintrag.',
@@ -641,7 +641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat Rezension](/de/power-local-llm/rin-chat-review) — kostenlose Desktop-App (Closed Source) für Windows und Linux, die SillyTavern-Charakterkarten öffnet und Würfel für Spielleiter ergänzt.',
           '[SillyTavern Review](/de/local-llms/sillytavern-review) — die nächstliegende quelloffene Alternative mit einer breiteren Liste direkt unterstützter selbst gehosteter Backends.',
-          '[Backyard AI Review](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — eine Closed-Source, Point-and-Click-Desktop-Alternative mit eingebauter Charakterbibliothek.',
+          "[Backyard AI Review (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[Agnai Review](/de/power-local-llm/agnai-review) — ein weiterer quelloffener Rollenspiel- und Charakter-Chat-Client zum Vergleich.',
           '[Unzensierte lokale LLMs für kreatives Schreiben: Ethik, Legalität & Best Practices](/de/power-local-llm/uncensored-local-llm-creative-writing-ethics) — modellseitige Hinweise, die für jedes lokale Rollenspiel-Frontend gelten, RisuAI eingeschlossen.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich RisuAIs eigenem Directory-Eintrag.',
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Attendez, ou cherchez ailleurs, si',
             list: [
               'Vous voulez la plus large liste de backends auto-hébergés directement pris en charge (y compris Ollama, KoboldCpp et llama.cpp) dans un seul client — [SillyTavern](/fr/local-llms/sillytavern-review) documente un support backend plus large',
-              'Vous voulez une application de bureau entièrement fermée, point-and-click, avec une bibliothèque de personnages intégrée et aucune configuration d\'auto-hébergement ou de clé API — voir [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) pour ce modèle',
+              "Vous voulez une application de bureau fermée, en quelques clics, avec une bibliothèque de personnages intégrée et sans auto-hébergement ni clé d’API — [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) l’offrait, mais a fermé",
               'Vous avez besoin d\'une alternative client de bureau officiellement supportée et compatible GPL à comparer — voir [Agnai](/fr/power-local-llm/agnai-review)',
               'Vous avez besoin d\'un support entreprise, d\'un SLA ou d\'un fournisseur à contacter en cas de problème — le canal de support de RisuAI est son suivi de tickets GitHub, typique d\'un projet communautaire open source plutôt que d\'un fournisseur commercial',
             ],
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAI se situe dans le même segment de clients de jeu de rôle et de chat de personnages que plusieurs autres frontends. Voici comment il se compare aux alternatives les plus proches — consultez le [Local LLM Software Directory](https://www.promptquorum.com/directory) pour le catalogue complet d\'outils d\'IA locale.',
         items: [
           '**[SillyTavern](/fr/local-llms/sillytavern-review)** — la comparaison directe la plus proche : un frontend de jeu de rôle gratuit, uniquement auto-hébergé, avec une liste plus large de backends d\'inférence directement pris en charge et un vaste écosystème d\'extensions communautaires, au prix de l\'absence d\'application web hébergée officielle.',
-          '**[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)** — une application de bureau à code fermé (Windows/Mac) conçue pour la simplicité point-and-click, avec un Character Hub intégré et une offre cloud payante optionnelle — une alternative moins exigeante en configuration à l\'approche open source et agnostique au backend de RisuAI.',
+          "**[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)** (fermé) — une application de bureau propriétaire (Windows/Mac) en quelques clics avec un Character Hub intégré ; c’était une alternative plus simple à configurer que l’approche open source et indépendante du backend de RisuAI.",
           '**[Agnai](/fr/power-local-llm/agnai-review)** — un autre client de jeu de rôle et de chat de personnages open source couvrant un terrain similaire, à comparer directement sur les conditions de licence, les options hébergées vs auto-hébergées, et le support backend.',
         ],
         note: 'Ceci n\'est pas une liste exhaustive de frontends de jeu de rôle — consultez le [Local LLM Software Directory](https://www.promptquorum.com/directory) pour le catalogue complet et régulièrement mis à jour, y compris l\'entrée propre de RisuAI dans l\'annuaire.',
@@ -958,7 +958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test de Rin Chat](/fr/power-local-llm/rin-chat-review) — application de bureau gratuite et propriétaire pour Windows et Linux, qui ouvre les cartes de personnage SillyTavern et ajoute des dés de maître du jeu.',
           '[Avis SillyTavern](/fr/local-llms/sillytavern-review) — l\'alternative open source la plus proche, avec une liste plus large de backends auto-hébergés directement pris en charge.',
-          '[Avis Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — une alternative de bureau à code fermé, point-and-click, avec une bibliothèque de personnages intégrée.',
+          "[Avis Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.",
           '[Avis Agnai](/fr/power-local-llm/agnai-review) — un autre client de jeu de rôle et de chat de personnages open source à comparer.',
           '[LLM locaux sans censure pour l\'écriture créative : éthique, légalité et bonnes pratiques](/fr/power-local-llm/uncensored-local-llm-creative-writing-ethics) — recommandations au niveau du modèle applicables à tout frontend de jeu de rôle local, RisuAI compris.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — le catalogue complet d\'outils d\'IA locale auquel appartient cet article, y compris l\'entrée propre de RisuAI dans l\'annuaire.',
@@ -1196,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Espera, o busca otra opción, si',
             list: [
               'Quieres la lista más amplia posible de backends autoalojados directamente compatibles (incluidos Ollama, KoboldCpp y llama.cpp) en un solo cliente — [SillyTavern](/es/local-llms/sillytavern-review) documenta un soporte de backend más amplio',
-              'Quieres una app de escritorio totalmente cerrada, de tipo apuntar y hacer clic, con una biblioteca de personajes integrada y sin ninguna configuración de autoalojamiento o claves API — consulta [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) para ese modelo',
+              "Quieres una app de escritorio totalmente cerrada, de apuntar y hacer clic, con biblioteca de personajes integrada y sin autoalojamiento ni claves de API — [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) la ofrecía, pero ha cerrado",
               'Necesitas una alternativa de cliente de escritorio compatible con GPL y con soporte oficial para comparar — consulta [Agnai](/es/power-local-llm/agnai-review)',
               'Necesitas soporte empresarial, un SLA o un proveedor al que contactar ante problemas — el canal de soporte de RisuAI es su seguimiento de issues en GitHub, típico de un proyecto comunitario de código abierto y no de un proveedor comercial',
             ],
@@ -1209,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAI se ubica en el mismo segmento de clientes de rol y chat de personajes que otros varios frontends. Así se compara con las alternativas más cercanas — consulta el [Local LLM Software Directory](https://www.promptquorum.com/directory) para el catálogo completo de herramientas de IA local.',
         items: [
           '**[SillyTavern](/es/local-llms/sillytavern-review)** — la comparación directa más cercana: un frontend de rol gratuito y solo autoalojado con una lista más amplia de backends de inferencia directamente compatibles y un gran ecosistema de extensiones comunitarias, a costa de no tener una app web alojada oficial.',
-          '**[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)** — una app de escritorio de código cerrado (Windows/Mac) pensada para la simplicidad de apuntar y hacer clic, con un Character Hub integrado y un nivel de nube de pago opcional — una alternativa con menos configuración frente al enfoque abierto y agnóstico de backend de RisuAI.',
+          "**[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)** (cerrado) — una app de escritorio de código cerrado (Windows/Mac) de apuntar y hacer clic con un Character Hub integrado; era una alternativa con menos configuración que el enfoque de código abierto y agnóstico de backend de RisuAI.",
           '**[Agnai](/es/power-local-llm/agnai-review)** — otro cliente de rol y chat de personajes de código abierto que cubre un terreno similar, y merece la pena comparar directamente en términos de licencia, opciones alojadas frente a autoalojadas, y soporte de backend.',
         ],
         note: 'Esta no es una lista exhaustiva de frontends de rol — consulta el [Local LLM Software Directory](https://www.promptquorum.com/directory) para el catálogo completo y actualizado con regularidad, incluida la propia entrada de RisuAI en el directorio.',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de Rin Chat](/es/power-local-llm/rin-chat-review) — app de escritorio gratuita y de código cerrado para Windows y Linux que abre las tarjetas de personaje de SillyTavern y añade dados de director de juego.',
           '[Reseña de SillyTavern](/es/local-llms/sillytavern-review) — la alternativa de código abierto más cercana, con una lista más amplia de backends autoalojados directamente compatibles.',
-          '[Reseña de Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — una alternativa de escritorio de código cerrado y apuntar-y-hacer-clic con una biblioteca de personajes integrada.',
+          "[Reseña de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.",
           '[Reseña de Agnai](/es/power-local-llm/agnai-review) — otro cliente de rol y chat de personajes de código abierto para comparar.',
           '[LLMs locales sin censura para escritura creativa: ética, legalidad y buenas prácticas](/es/power-local-llm/uncensored-local-llm-creative-writing-ethics) — orientación a nivel de modelo aplicable a cualquier frontend de rol local, RisuAI incluido.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la propia entrada de RisuAI en el directorio.',
@@ -1513,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Espere, ou procure outra opção, se',
             list: [
               'Você quer a lista mais ampla possível de backends autogerenciados diretamente suportados (incluindo Ollama, KoboldCpp e llama.cpp) em um único cliente — o [SillyTavern](/pt/local-llms/sillytavern-review) documenta suporte mais amplo a backends',
-              'Você quer um app desktop totalmente fechado, do tipo apontar e clicar, com biblioteca de personagens integrada e nenhuma configuração de autogerenciamento ou chave de API — veja o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) para esse modelo',
+              "Você quer um app de desktop totalmente fechado, de apontar e clicar, com biblioteca de personagens embutida e sem self-hosting nem chave de API — o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) oferecia isso, mas foi encerrado",
               'Você precisa de uma alternativa de cliente desktop com suporte oficial e compatível com GPL para comparar — veja o [Agnai](/pt/power-local-llm/agnai-review)',
               'Você precisa de suporte empresarial, um SLA ou um fornecedor para contatar em caso de problemas — o canal de suporte do RisuAI é o rastreador de issues do GitHub, típico de um projeto comunitário open source, não de um fornecedor comercial',
             ],
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'O RisuAI está no mesmo segmento de clientes de roleplay e chat de personagens que vários outros frontends. Veja como ele se compara com as alternativas mais próximas — consulte o [Local LLM Software Directory](https://www.promptquorum.com/directory) para o catálogo completo de ferramentas de IA local.',
         items: [
           '**[SillyTavern](/pt/local-llms/sillytavern-review)** — a comparação direta mais próxima: um frontend de roleplay gratuito e apenas autogerenciado, com uma lista mais ampla de backends de inferência diretamente suportados e um grande ecossistema de extensões da comunidade, ao custo de não ter um app web hospedado oficial.',
-          '**[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)** — um app desktop de código fechado (Windows/Mac) construído para simplicidade de apontar e clicar, com um Character Hub integrado, e um nível de nuvem pago opcional — uma alternativa de menor configuração à abordagem open source e agnóstica de backend do RisuAI.',
+          "**[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)** (encerrado) — um app de desktop de código fechado (Windows/Mac) de apontar e clicar, com Character Hub embutido; era uma alternativa com menos configuração que a abordagem open source e agnóstica de backend do RisuAI.",
           '**[Agnai](/pt/power-local-llm/agnai-review)** — outro cliente de roleplay e chat de personagens open source cobrindo terreno semelhante, que vale comparar diretamente quanto a termos de licença, opções hospedadas vs. autogerenciadas, e suporte a backends.',
         ],
         note: 'Esta não é uma lista exaustiva de frontends de roleplay — consulte o [Local LLM Software Directory](https://www.promptquorum.com/directory) para o catálogo completo e atualizado regularmente, incluindo a própria entrada do RisuAI no diretório.',
@@ -1592,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do Rin Chat](/pt/power-local-llm/rin-chat-review) — app de desktop gratuito e de código fechado para Windows e Linux que abre os cartões de personagem do SillyTavern e adiciona dados de mestre de jogo.',
           '[Análise do SillyTavern](/pt/local-llms/sillytavern-review) — a alternativa open source mais próxima, com uma lista mais ampla de backends autogerenciados diretamente suportados.',
-          '[Análise do Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — uma alternativa desktop de código fechado e apontar-e-clicar com biblioteca de personagens integrada.',
+          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.",
           '[Análise do Agnai](/pt/power-local-llm/agnai-review) — outro cliente de roleplay e chat de personagens open source para comparar.',
           '[LLMs locais sem censura para escrita criativa: ética, legalidade e boas práticas](/pt/power-local-llm/uncensored-local-llm-creative-writing-ethics) — orientações no nível do modelo aplicáveis a qualquer frontend de roleplay local, incluindo o RisuAI.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a própria entrada do RisuAI no diretório.',
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'こんな場合は様子を見るか他を検討',
             list: [
               '1つのクライアントで、Ollama、KoboldCpp、llama.cppを含む直接サポートされるセルフホスト型バックエンドの最も幅広いリストがほしい——[SillyTavern](/ja/local-llms/sillytavern-review)はより広いバックエンドサポートを文書化しています',
-              '組み込みのキャラクターライブラリを備え、セルフホストやAPIキー設定が一切不要な、完全にクローズドなポイント&クリック型デスクトップアプリがほしい——そのモデルは[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)を参照',
+              "完全クローズドでクリックだけで使えるデスクトップアプリ（キャラクターライブラリ内蔵、セルフホストやAPIキーの設定は一切なし）がほしい場合——[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)がそれを提供していましたが、サービスを終了しました",
               '比較対象として、公式にサポートされGPL互換の代替デスクトップファーストクライアントが必要——[Agnai](/ja/power-local-llm/agnai-review)を参照',
               'エンタープライズサポート、SLA、または問題発生時に連絡できるベンダーが必要——RisuAIのサポートチャネルはGitHubのissueトラッカーであり、商用ベンダーというよりコミュニティのオープンソースプロジェクトとして典型的なものです',
             ],
@@ -1843,7 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAIは、他のいくつかのフロントエンドと同じロールプレイ・キャラクターチャットクライアントのセグメントに位置しています。最も近い代替案との比較は以下の通りです——ローカルAIツールの完全なカタログは[Local LLM Software Directory](https://www.promptquorum.com/directory)をご覧ください。',
         items: [
           '**[SillyTavern](/ja/local-llms/sillytavern-review)** — 最も近い直接比較対象:直接サポートされる推論バックエンドの幅広いリストと大規模なコミュニティ拡張エコシステムを持つ、無料でセルフホスト専用のロールプレイフロントエンドですが、公式のホスト型ウェブアプリはありません。',
-          '**[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)** — ポイント&クリックの簡便さのために構築されたクローズドソースのデスクトップアプリ(Windows/Mac)で、組み込みのCharacter Hubとオプションの有料クラウドプランを備えています——RisuAIのオープンソースでバックエンドに依存しないアプローチに対して、設定がより簡単な代替案です。',
+          "**[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)**（サービス終了）——クリックだけで使えるクローズドソースのデスクトップアプリ（Windows/Mac）で、Character Hubを内蔵していました。RisuAIのオープンソースでバックエンドを選ばない方式より設定の少ない代替でした。",
           '**[Agnai](/ja/power-local-llm/agnai-review)** — 同様の領域をカバーする、もう一つのオープンソースのロールプレイ・キャラクターチャットクライアントで、ライセンス条件、ホスト型対セルフホスト型のオプション、バックエンドサポートについて直接比較する価値があります。',
         ],
         note: 'これはロールプレイフロントエンドの網羅的なリストではありません——RisuAI自身のディレクトリエントリーを含む、完全かつ定期的に更新されるカタログは[Local LLM Software Directory](https://www.promptquorum.com/directory)をご覧ください。',
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat レビュー](/ja/power-local-llm/rin-chat-review) — SillyTavernのキャラクターカードを開け、ゲームマスター用ダイスを備えた、Windows・Linux向けの無料のクローズドソースのデスクトップアプリ。',
           '[SillyTavernレビュー](/ja/local-llms/sillytavern-review) — 直接サポートされるセルフホスト型バックエンドのより幅広いリストを持つ、最も近いオープンソースの代替案。',
-          '[Backyard AIレビュー](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — 組み込みのキャラクターライブラリを持つ、クローズドソースでポイント&クリック型のデスクトップ代替案。',
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.",
           '[Agnaiレビュー](/ja/power-local-llm/agnai-review) — 比較対象となる、もう一つのオープンソースのロールプレイ・キャラクターチャットクライアント。',
           '[創作のための検閲なしローカルLLM:倫理・合法性・ベストプラクティス](/ja/power-local-llm/uncensored-local-llm-creative-writing-ethics) — RisuAIを含む、あらゆるローカルロールプレイフロントエンドに適用されるモデルレベルのガイダンス。',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — この記事が属する、RisuAI自身のディレクトリエントリーを含むローカルAIツールの完全なカタログ。',
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '在以下情况建议等待或考虑其他方案',
             list: [
               '你想要在单一客户端中获得直接支持的自托管后端最广泛的列表(包括Ollama、KoboldCpp和llama.cpp)——[SillyTavern](/zh/local-llms/sillytavern-review)记录了更广泛的后端支持',
-              '你想要一款完全封闭、点击即用的桌面应用,内置角色库,完全无需自托管或API密钥配置——请参阅[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)了解这种模式',
+              "你想要完全封闭、点击即用、内置角色库、完全不需要自托管或 API 密钥的桌面应用——[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) 曾提供这样的体验，但已停止服务",
               '你需要一个官方支持、与GPL兼容的桌面优先客户端作为比较对象——请参阅[Agnai](/zh/power-local-llm/agnai-review)',
               '你需要企业支持、SLA或可在出现问题时联系的供应商——RisuAI的支持渠道是其GitHub issue跟踪器,这是社区开源项目而非商业供应商的典型做法',
             ],
@@ -2160,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAI与其他若干前端处于同一角色扮演和角色聊天客户端细分领域。以下是它与最相近替代方案的对比——完整的本地AI工具目录请参阅[Local LLM Software Directory](https://www.promptquorum.com/directory)。',
         items: [
           '**[SillyTavern](/zh/local-llms/sillytavern-review)** — 最接近的直接对比对象:一款免费、仅限自托管的角色扮演前端,直接支持的推理后端列表更广,拥有庞大的社区扩展生态系统,但代价是没有官方托管网页应用。',
-          '**[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)** — 一款闭源桌面应用(Windows/Mac),专为点击即用的简便性而打造,内置Character Hub,并提供可选的付费云端套餐——相较于RisuAI开源、不依赖特定后端的方式,这是一种配置要求更低的替代方案。',
+          "**[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)**（已停服）——一款闭源桌面应用（Windows/Mac），点击即用并内置 Character Hub；它曾是比 RisuAI 的开源、后端无关方案配置更少的替代选择。",
           '**[Agnai](/zh/power-local-llm/agnai-review)** — 另一款覆盖类似领域的开源角色扮演与角色聊天客户端,值得在许可证条款、托管与自托管选项以及后端支持方面进行直接比较。',
         ],
         note: '这并非角色扮演前端的详尽列表——完整且定期更新的目录(包括RisuAI自身的目录条目)请参阅[Local LLM Software Directory](https://www.promptquorum.com/directory)。',
@@ -2226,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat评测](/zh/power-local-llm/rin-chat-review) — 适用于 Windows 和 Linux 的免费闭源桌面应用，可直接打开 SillyTavern 角色卡，并提供游戏主持人骰子。',
           '[SillyTavern评测](/zh/local-llms/sillytavern-review) — 最接近的开源替代方案,拥有更广泛的直接支持自托管后端列表。',
-          '[Backyard AI评测](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 一款闭源、点击即用的桌面替代方案,内置角色库。',
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.",
           '[Agnai评测](/zh/power-local-llm/agnai-review) — 另一款可供比较的开源角色扮演与角色聊天客户端。',
           '[创意写作的无审查本地LLM:伦理、合法性与最佳实践](/zh/power-local-llm/uncensored-local-llm-creative-writing-ethics) — 适用于包括RisuAI在内的任何本地角色扮演前端的模型层面指导。',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — 本文所属的本地AI工具完整目录,包括RisuAI自身的目录条目。',
@@ -2464,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'انتظر، أو ابحث في مكان آخر، إذا',
             list: [
               'أردت أوسع قائمة ممكنة من الخلفيات المستضافة ذاتيًا المدعومة مباشرة (بما في ذلك Ollama وKoboldCpp وllama.cpp) في عميل واحد — يوثّق [SillyTavern](/ar/local-llms/sillytavern-review) دعمًا أوسع للخلفيات',
-              'أردت تطبيق سطح مكتب مغلقًا بالكامل بطريقة النقر والتوجيه، مع مكتبة شخصيات مدمجة ودون أي إعداد للاستضافة الذاتية أو مفاتيح واجهة برمجة التطبيقات — راجع [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) لهذا النموذج',
+              "إذا كنت تريد تطبيق سطح مكتب مغلقًا بالكامل بنقرات بسيطة ومكتبة شخصيات مدمجة ودون أي استضافة ذاتية أو مفاتيح API — فقد قدّم [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) ذلك لكنه توقف",
               'احتجت إلى بديل عميل سطح مكتب مدعوم رسميًا ومتوافق مع GPL للمقارنة — راجع [Agnai](/ar/power-local-llm/agnai-review)',
               'احتجت إلى دعم للشركات، أو اتفاقية مستوى خدمة، أو مزوّد يمكنك التواصل معه عند وجود مشاكل — قناة دعم RisuAI هي متتبع مشاكل GitHub، وهو أمر معتاد لمشروع مجتمعي مفتوح المصدر وليس مزوّدًا تجاريًا',
             ],
@@ -2477,7 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'يقع RisuAI في نفس شريحة عملاء لعب الأدوار ودردشة الشخصيات جنبًا إلى جنب مع عدة واجهات أمامية أخرى. إليك كيف يقارن بأقرب البدائل — راجع [دليل برامج LLM المحلية](https://www.promptquorum.com/directory) للحصول على الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية.',
         items: [
           '**[SillyTavern](/ar/local-llms/sillytavern-review)** — أقرب مقارنة مباشرة: واجهة أمامية مجانية ومستضافة ذاتيًا فقط للعب الأدوار مع قائمة أوسع من خلفيات الاستدلال المدعومة مباشرة ومنظومة إضافات مجتمعية كبيرة، مقابل عدم وجود تطبيق ويب مستضاف رسمي.',
-          '**[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)** — تطبيق سطح مكتب مغلق المصدر (Windows/Mac) مصمم للبساطة بالنقر والتوجيه، مع Character Hub مدمج وخطة سحابية مدفوعة اختيارية — بديل أقل تعقيدًا في الإعداد مقارنة بنهج RisuAI المفتوح المصدر وغير المرتبط بخلفية معينة.',
+          "**[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)** (متوقف) — تطبيق سطح مكتب مغلق المصدر (Windows/Mac) ببساطة النقر ومعه Character Hub مدمج؛ وكان بديلًا أقل إعدادًا من نهج RisuAI المفتوح المصدر والمستقل عن الخلفية.",
           '**[Agnai](/ar/power-local-llm/agnai-review)** — عميل آخر مفتوح المصدر للعب الأدوار ودردشة الشخصيات يغطي مجالًا مشابهًا، يستحق المقارنة المباشرة من حيث شروط الترخيص وخيارات الاستضافة مقابل الاستضافة الذاتية ودعم الخلفية.',
         ],
         note: 'هذه ليست قائمة شاملة لواجهات لعب الأدوار — راجع [دليل برامج LLM المحلية](https://www.promptquorum.com/directory) للحصول على الكتالوج الكامل والمحدَّث بانتظام، بما في ذلك إدخال RisuAI الخاص في الدليل.',
@@ -2543,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Rin Chat](/ar/power-local-llm/rin-chat-review) — تطبيق مكتبي مجاني مغلق المصدر لويندوز ولينكس يفتح بطاقات شخصيات SillyTavern ويضيف زهر مدير اللعبة.',
           '[مراجعة SillyTavern](/ar/local-llms/sillytavern-review) — أقرب بديل مفتوح المصدر، مع قائمة أوسع من الخلفيات المستضافة ذاتيًا المدعومة مباشرة.',
-          '[مراجعة Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — بديل سطح مكتب مغلق المصدر بطريقة النقر والتوجيه، مع مكتبة شخصيات مدمجة.',
+          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[مراجعة Agnai](/ar/power-local-llm/agnai-review) — عميل آخر مفتوح المصدر للعب الأدوار ودردشة الشخصيات للمقارنة.',
           '[نماذج LLM المحلية غير الخاضعة للرقابة للكتابة الإبداعية: الأخلاقيات والقانونية وأفضل الممارسات](/ar/power-local-llm/uncensored-local-llm-creative-writing-ethics) — إرشادات على مستوى النموذج تنطبق على أي واجهة أمامية للعب الأدوار المحلي، بما في ذلك RisuAI.',
           '[دليل برامج LLM المحلية](https://www.promptquorum.com/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك إدخال RisuAI الخاص في الدليل.',
@@ -2782,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '다음의 경우 기다리거나 다른 곳을 찾아보세요',
             list: [
               'Ollama, KoboldCpp, llama.cpp를 포함해 단일 클라이언트에서 직접 지원되는 가장 넓은 범위의 자체 호스팅 백엔드를 원하는 경우 — [SillyTavern](/ko/local-llms/sillytavern-review)이 더 폭넓은 백엔드 지원을 문서화하고 있음',
-              '내장 캐릭터 라이브러리를 갖추고 자체 호스팅이나 API 키 설정이 전혀 필요 없는 완전히 폐쇄형인 포인트 앤드 클릭 데스크톱 앱을 원하는 경우 — 그러한 모델은 [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)를 참고',
+              "완전히 폐쇄형이고 클릭만으로 쓰는, 캐릭터 라이브러리가 내장되고 셀프 호스팅이나 API 키 설정이 전혀 없는 데스크톱 앱을 원한다면 — [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)가 그런 앱이었지만 서비스를 종료했습니다",
               '비교할 공식 지원되고 GPL 호환되는 대체 데스크톱 우선 클라이언트가 필요한 경우 — [Agnai](/ko/power-local-llm/agnai-review) 참고',
               '엔터프라이즈 지원, SLA, 또는 문제 발생 시 연락할 공급업체가 필요한 경우 — RisuAI의 지원 채널은 GitHub 이슈 트래커로, 상업적 공급업체가 아닌 커뮤니티 오픈소스 프로젝트에 전형적인 방식',
             ],
@@ -2795,7 +2795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RisuAI는 여러 다른 프런트엔드와 같은 롤플레이 및 캐릭터 채팅 클라이언트 세그먼트에 속해 있습니다. 가장 가까운 대안과 어떻게 비교되는지 살펴보겠습니다 — 로컬 AI 도구의 전체 카탈로그는 [로컬 LLM 소프트웨어 디렉토리](https://www.promptquorum.com/directory)를 참고하세요.',
         items: [
           '**[SillyTavern](/ko/local-llms/sillytavern-review)** — 가장 가까운 직접 비교 대상: 직접 지원되는 추론 백엔드의 더 넓은 목록과 대규모 커뮤니티 확장 생태계를 갖춘 무료, 자체 호스팅 전용 롤플레이 프런트엔드지만 공식 호스팅 웹 앱은 없음.',
-          '**[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)** — 포인트 앤드 클릭 단순성을 위해 만들어진 폐쇄형 소스 데스크톱 앱(Windows/Mac)으로, 내장 Character Hub와 선택적 유료 클라우드 요금제를 제공 — RisuAI의 오픈소스, 백엔드 무관적 접근 방식에 비해 설정이 덜 필요한 대안.',
+          "**[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)**(서비스 종료) — 클릭만으로 쓰는 폐쇄형 데스크톱 앱(Windows/Mac)으로 Character Hub가 내장되어 있었습니다. RisuAI의 오픈소스, 백엔드 무관 방식보다 설정이 적은 대안이었습니다.",
           '**[Agnai](/ko/power-local-llm/agnai-review)** — 비슷한 영역을 다루는 또 다른 오픈소스 롤플레이 및 캐릭터 채팅 클라이언트로, 라이선스 조건, 호스팅 대 자체 호스팅 옵션, 백엔드 지원 측면에서 직접 비교할 가치가 있음.',
         ],
         note: '이는 롤플레이 프런트엔드의 전체 목록이 아닙니다 — RisuAI 자체의 디렉토리 항목을 포함한 전체적이고 정기적으로 업데이트되는 카탈로그는 [로컬 LLM 소프트웨어 디렉토리](https://www.promptquorum.com/directory)를 참고하세요.',
@@ -2861,7 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat 리뷰](/ko/power-local-llm/rin-chat-review) — SillyTavern 캐릭터 카드를 열고 게임 마스터용 주사위를 더한 Windows·Linux용 무료 비공개 소스 데스크톱 앱입니다.',
           '[SillyTavern 리뷰](/ko/local-llms/sillytavern-review) — 직접 지원되는 자체 호스팅 백엔드의 더 넓은 목록을 갖춘 가장 가까운 오픈소스 대안.',
-          '[Backyard AI 리뷰](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 내장 캐릭터 라이브러리를 갖춘 폐쇄형 소스, 포인트 앤드 클릭 데스크톱 대안.',
+          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[Agnai 리뷰](/ko/power-local-llm/agnai-review) — 비교할 만한 또 다른 오픈소스 롤플레이 및 캐릭터 채팅 클라이언트.',
           '[검열 없는 로컬 LLM 창작 글쓰기: 윤리, 합법성, 모범 사례](/ko/power-local-llm/uncensored-local-llm-creative-writing-ethics) — RisuAI를 포함한 모든 로컬 롤플레이 프런트엔드에 적용되는 모델 수준 가이드.',
           '[로컬 LLM 소프트웨어 디렉토리](https://www.promptquorum.com/directory) — 이 글이 속한, RisuAI 자체의 디렉토리 항목을 포함한 로컬 AI 도구의 전체 카탈로그.',

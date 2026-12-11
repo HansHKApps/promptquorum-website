@@ -300,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Shared-server mode; open source',
           },
           {
-            App: '[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay)',
+            App: '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)',
             Platforms: 'Windows, Mac, Linux',
             'Price and license': 'Free tier, proprietary',
             Role: 'Desktop character chat',
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAI Review](/power-local-llm/risuai-review) — an open-source roleplay frontend for web, desktop and mobile.',
           '[Agnai Review](/power-local-llm/agnai-review) — a multi-user roleplay frontend.',
-          '[Backyard AI Review](/power-local-llm/backyard-ai-review-local-roleplay) — a desktop character-chat app with a built-in character hub.',
+          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.",
           '[SillyTavern vs Agnai vs RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — the three main roleplay frontends compared.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local AI tools across platforms.',
         ],
@@ -688,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Gemeinsamer Server-Modus; Open Source',
           },
           {
-            App: '[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay)',
+            App: '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)',
             Plattformen: 'Windows, Mac, Linux',
             'Preis und Lizenz': 'Gratis-Tarif, proprietär',
             Rolle: 'Desktop-Charakter-Chat',
@@ -780,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAI Rezension](/de/power-local-llm/risuai-review) — ein Open-Source-Rollenspiel-Frontend für Web, Desktop und Mobilgeräte.',
           '[Agnai Rezension](/de/power-local-llm/agnai-review) — ein Rollenspiel-Frontend für mehrere Nutzer.',
-          '[Backyard AI Rezension](/de/power-local-llm/backyard-ai-review-local-roleplay) — eine Desktop-App für Charakter-Chat mit eingebautem Charakter-Hub.',
+          "[Backyard AI Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[SillyTavern vs Agnai vs RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — die drei wichtigsten Rollenspiel-Frontends im Vergleich.',
           '[Das vollständige Local LLM Software Directory](/de/directory) — ein breiteres Verzeichnis lokaler KI-Werkzeuge über Plattformen hinweg.',
         ],
@@ -1076,7 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Mode serveur partagé ; open source',
           },
           {
-            Application: '[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay)',
+            Application: '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)',
             Plateformes: 'Windows, Mac, Linux',
             'Prix et licence': 'Offre gratuite, propriétaire',
             Rôle: 'Discussion de personnages sur le bureau',
@@ -1168,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Test de RisuAI](/fr/power-local-llm/risuai-review) — une interface de jeu de rôle open source pour le web, le bureau et le mobile.",
           "[Test d'Agnai](/fr/power-local-llm/agnai-review) — une interface de jeu de rôle multi-utilisateurs.",
-          "[Test de Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) — une application de bureau de discussion avec personnages et hub de personnages intégré.",
+          "[Test de Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
           "[SillyTavern vs Agnai vs RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — les trois principales interfaces de jeu de rôle comparées.",
           "[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — un répertoire plus large des outils d'IA locale, toutes plateformes.",
         ],
@@ -1464,7 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '共有サーバーモード。オープンソース',
           },
           {
-            'アプリ': '[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)',
+            'アプリ': '[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)',
             '対応': 'Windows、Mac、Linux',
             '価格とライセンス': '無料枠あり、プロプライエタリ',
             '役割': 'デスクトップのキャラクターチャット',
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAIレビュー](/ja/power-local-llm/risuai-review) — Web、デスクトップ、モバイル向けのオープンソースのロールプレイ用フロントエンド。',
           '[Agnaiレビュー](/ja/power-local-llm/agnai-review) — マルチユーザー対応のロールプレイ用フロントエンド。',
-          '[Backyard AIレビュー](/ja/power-local-llm/backyard-ai-review-local-roleplay) — キャラクターハブを内蔵したデスクトップのキャラクターチャットアプリ。',
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
           '[SillyTavern vs Agnai vs RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 主要な3つのロールプレイ用フロントエンドの比較。',
           '[Local LLM Software Directory全体](/ja/directory) — プラットフォームを横断してローカルAIツールを集めた、より広いディレクトリ。',
         ],
@@ -1852,7 +1852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '共享服务器模式；开源',
           },
           {
-            '应用': '[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay)',
+            '应用': '[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)',
             '平台': 'Windows、Mac、Linux',
             '价格与许可': '有免费版，专有',
             '定位': '桌面角色聊天',
@@ -1944,7 +1944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAI评测](/zh/power-local-llm/risuai-review) — 适用于网页、桌面和移动端的开源角色扮演前端。',
           '[Agnai评测](/zh/power-local-llm/agnai-review) — 一款多用户角色扮演前端。',
-          '[Backyard AI评测](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 内置角色中心的桌面角色聊天应用。',
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.",
           '[SillyTavern vs Agnai vs RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 三大主要角色扮演前端的对比。',
           '[完整的Local LLM Software Directory](/zh/directory) — 涵盖多个平台的本地AI工具的更广泛目录。',
         ],
@@ -2240,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Modo de servidor compartido; código abierto',
           },
           {
-            App: '[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay)',
+            App: '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)',
             Plataformas: 'Windows, Mac, Linux',
             'Precio y licencia': 'Plan gratis, propietaria',
             Papel: 'Chat con personajes de escritorio',
@@ -2332,7 +2332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de RisuAI](/es/power-local-llm/risuai-review) — un frontend de rol de código abierto para web, escritorio y móvil.',
           '[Reseña de Agnai](/es/power-local-llm/agnai-review) — un frontend de rol multiusuario.',
-          '[Reseña de Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) — una app de chat con personajes de escritorio con un centro de personajes integrado.',
+          "[Reseña de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.",
           '[SillyTavern vs Agnai vs RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparación de los tres frontends de rol principales.',
           '[El Local LLM Software Directory completo](/es/directory) — un directorio más amplio de herramientas de IA local para todas las plataformas.',
         ],
@@ -2628,7 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Modo de servidor compartilhado; código aberto',
           },
           {
-            App: '[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay)',
+            App: '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)',
             Plataformas: 'Windows, Mac, Linux',
             'Preço e licença': 'Plano grátis, proprietário',
             Função: 'Chat com personagens de desktop',
@@ -2720,7 +2720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do RisuAI](/pt/power-local-llm/risuai-review) — um frontend de roleplay de código aberto para web, desktop e celular.',
           '[Análise do Agnai](/pt/power-local-llm/agnai-review) — um frontend de roleplay multiusuário.',
-          '[Análise do Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) — um app de chat com personagens de desktop com um hub de personagens integrado.',
+          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.",
           '[SillyTavern vs Agnai vs RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparação dos três principais frontends de roleplay.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de IA local em várias plataformas.',
         ],
@@ -3016,7 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الرئيسي': 'وضع خادم مشترك؛ مفتوح المصدر',
           },
           {
-            'التطبيق': '[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)',
+            'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)',
             'المنصات': 'Windows وMac وLinux',
             'السعر والترخيص': 'نسخة مجانية، مملوك',
             'الدور': 'محادثة شخصيات مكتبية',
@@ -3108,7 +3108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة RisuAI](/ar/power-local-llm/risuai-review) — واجهة لعب أدوار مفتوحة المصدر للويب وسطح المكتب والجوال.',
           '[مراجعة Agnai](/ar/power-local-llm/agnai-review) — واجهة لعب أدوار متعددة المستخدمين.',
-          '[مراجعة Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) — تطبيق مكتبي لمحادثة الشخصيات بمركز شخصيات مدمج.',
+          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[SillyTavern مقابل Agnai مقابل RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — مقارنة بين أهم ثلاث واجهات للعب الأدوار.',
           '[دليل برمجيات النماذج اللغوية المحلية الكامل](/ar/directory) — دليل أوسع لأدوات الذكاء الاصطناعي المحلي عبر المنصات.',
         ],
@@ -3404,7 +3404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '주요 차이': '공유 서버 모드, 오픈 소스',
           },
           {
-            '앱': '[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)',
+            '앱': '[Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)',
             '플랫폼': 'Windows, Mac, Linux',
             '가격과 라이선스': '무료 플랜, 독점',
             '역할': '데스크톱 캐릭터 채팅',
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAI 리뷰](/ko/power-local-llm/risuai-review) — 웹, 데스크톱, 모바일용 오픈 소스 롤플레이 프런트엔드.',
           '[Agnai 리뷰](/ko/power-local-llm/agnai-review) — 다중 사용자 롤플레이 프런트엔드.',
-          '[Backyard AI 리뷰](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 캐릭터 허브가 내장된 데스크톱 캐릭터 채팅 앱.',
+          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[SillyTavern vs Agnai vs RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 세 가지 주요 롤플레이 프런트엔드 비교.',
           '[로컬 LLM 소프트웨어 종합 디렉터리](/ko/directory) — 여러 플랫폼의 로컬 AI 도구를 폭넓게 모은 디렉터리.',
         ],
