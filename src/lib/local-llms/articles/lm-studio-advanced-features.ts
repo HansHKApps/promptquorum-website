@@ -9,1438 +9,1420 @@ import type { LLMArticle } from "@/lib/local-llms/types";
 export const article: Partial<Record<Language, LLMArticle>> = {
     en: {
       freshness_tier: 'semi_annual',
+      next_refresh_due: '2027-06-11',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-en.webp',
-      title: 'LM Studio Advanced Features in 2026: GPU Settings, LoRA, and Fine-Tuning',
-      dateModified: '2026-08-28',
-      seoTitle: 'LM Studio vs Ollama: API Server, GPU Layers & LoRA 2026',
-      intro: 'LM Studio is primarily a chat app, but it also includes advanced features for developers: GPU memory configuration, context window adjustment, OpenAI-compatible API, and integration with fine-tuning tools. LM Studio is expanding beyond chat to support professional workflows like LoRA fine-tuning and batch inference.',
-      metaDescription: "LM Studio's API server (port 1234), GPU layers slider, context window tuning, LoRA load/unload, and batch inference: advanced guide for 2026.",
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-en.webp",
+      title: "LM Studio Advanced Settings: GPU Offload, API Server and LoRA",
+      seoTitle: "LM Studio Advanced Settings: GPU, API Server and LoRA",
+      intro: "LM Studio is a desktop app for running local language models, and it has more controls than the chat window suggests. This guide covers GPU offload, context length, the local API server, parallel requests, speculative decoding and what to do with a LoRA adapter.",
+      metaDescription: "LM Studio advanced settings: GPU offload, context length, the local API server on port 1234, parallel requests, speculative decoding and LoRA adapters.",
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**LM Studio is primarily a chat app, but it also includes advanced features for developers: GPU memory configuration, context window adjustment, OpenAI-compatible API, and integration with fine-tuning t.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**The settings that matter most in LM Studio are GPU offload and context length, which decide whether a model fits in memory. The local API server is started from the Developer tab and can process several requests in parallel.**",
       audience: 'Engineers deploying local LLMs in production or enterprise environments',
-      readTime: '9 min read',
+      readTime: '5 min read',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio advanced',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LM Studio Advanced Features 2026: GPU, API, Fine-Tuning',
-        'description': 'LM Studio advanced features: GPU optimization, context window, API, and batch inference. Developer guide for local LLM production workflows. 2026.',
-        'url': 'https://www.promptquorum.com/local-llms/lm-studio-advanced-features',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'about': [
-          { '@type': 'Thing', 'name': 'LM Studio' },
-          { '@type': 'Thing', 'name': 'GPU optimization' },
-          { '@type': 'Thing', 'name': 'LoRA fine-tuning' },
-          { '@type': 'Thing', 'name': 'local LLM inference' },
-        ],
-        'speakable': {
-          '@type': 'SpeakableSpecification',
-          'cssSelector': ['.article-intro', '.key-takeaways', 'h2'],
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "LM Studio Advanced Settings: GPU, API Server and LoRA",
+        "description": "LM Studio advanced settings: GPU offload, context length, the local API server on port 1234, parallel requests, speculative decoding and LoRA adapters.",
+        "url": "https://www.promptquorum.com/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
         },
-        'educationalLevel': 'Advanced',
-        'proficiencyLevel': 'Advanced',
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "en"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Configure LM Studio Advanced Features',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Configure GPU Memory', 'text': 'Open Settings → GPU acceleration slider. Adjust from 10-100% of VRAM. Lower values free GPU for other apps; higher values maximize inference speed.' },
-          { '@type': 'HowToStep', 'name': 'Adjust Context Window', 'text': 'In Settings, increase context length up to model limits. More context uses more VRAM but allows longer conversations without losing history.' },
-          { '@type': 'HowToStep', 'name': 'Enable Local API (Beta)', 'text': 'Activate Local API in Settings to expose OpenAI-compatible endpoints at localhost:1234. Integrate with any OpenAI-compatible client.' },
-          { '@type': 'HowToStep', 'name': 'Set LoRA Fine-Tuning', 'text': 'LoRA fine-tuning is not built into LM Studio. Use Text-Generation-WebUI or training scripts for fine-tuning workflows.' },
-          { '@type': 'HowToStep', 'name': 'Run Batch Inference', 'text': 'Process multiple prompts at once using batch mode. Useful for evaluation, testing, and large-scale inference tasks.' },
-          { '@type': 'HowToStep', 'name': 'Benchmark Performance', 'text': 'Use the Performance tab to measure tokens/second, latency, and VRAM usage. Benchmark after GPU/context changes to validate improvements.' }
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "The local API server connects other apps to your model",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Open the Developer tab",
+            "text": "Download a model first, then switch to the Developer tab in LM Studio."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Start the server",
+            "text": "Turn on the Start server switch, or run `lms server start` in a terminal."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Point your app to it",
+            "text": "Use http://localhost:1234/v1 as the base URL in your OpenAI client."
+          }
         ]
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'What is the difference between LM Studio API and Ollama API?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Both expose OpenAI-compatible endpoints. LM Studio API is on localhost:1234, Ollama on localhost:11434. Both work similarly. Choose whichever tool you prefer for chatting.',
-            },
+            "@type": "Question",
+            "name": "Does LM Studio support LoRA adapters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We found no option in the LM Studio documentation to load a separate LoRA adapter or to train one. You can merge the adapter into its base model with llama.cpp and import the resulting GGUF file."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Can I use the LM Studio API in production?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'It works, but Ollama API is more mature. LM Studio API is in beta. For production, Ollama is the safer choice.',
-            },
+            "@type": "Question",
+            "name": "Where are the GPU settings in LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the load settings that appear when you load a model. You can save them as defaults per model under My Models."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Does lowering GPU allocation reduce VRAM requirements?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Lowering GPU allocation to 50% roughly halves VRAM usage, but inference is 2-5× slower because the model runs partially on CPU.',
-            },
+            "@type": "Question",
+            "name": "How do I start the LM Studio API server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open the Developer tab and turn on Start server, or run lms server start in a terminal."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'What is the impact of increasing the context window in LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Longer context allows models to remember more conversation history, but increases VRAM usage and latency. A 2K context uses ~2× the VRAM of a 512-token context. Benchmark after each change.',
-            },
+            "@type": "Question",
+            "name": "Which port does the LM Studio API use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The documentation examples use port 1234. You can choose another one with lms server start --port."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Should I use 100% GPU acceleration in LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Not always. Use 100% for maximum speed if only running LM Studio. Reduce to 50-75% if you need VRAM headroom for browsers, IDEs, or other GPU tasks. Measure inference speed at each level.',
-            },
+            "@type": "Question",
+            "name": "Can LM Studio handle several requests at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Since version 0.4.0 the llama.cpp engine processes parallel requests; Max Concurrent Predictions is 4 by default."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'How do I use LM Studio as a backend for other apps?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Enable Local Server in Settings. It exposes OpenAI-compatible endpoints at localhost:1234. Point any OpenAI SDK (Python, Node.js) to this URL as base_url to use local models.',
-            },
+            "@type": "Question",
+            "name": "How is the LM Studio API different from the Ollama API?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both offer OpenAI-compatible endpoints. LM Studio uses port 1234 in its examples, Ollama uses port 11434 by default."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'Does LM Studio support LoRA fine-tuning?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LoRA fine-tuning is not built into LM Studio. Use Unsloth or llama.cpp training scripts for fine-tuning. LM Studio can load and run LoRA adapter files from disk.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'How do I run batch inference in LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Use the LM Studio Local API with a loop. Send multiple POST requests to /v1/chat/completions with different prompts. LM Studio processes each request sequentially.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'How do I benchmark my model speed in LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LM Studio shows tokens/sec in the status bar during inference. The Performance tab provides latency metrics, VRAM usage, and generation speed. Run a long prompt to get stable benchmarks.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Can I adjust temperature and top-p in LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Click the Settings icon (gear) on the chat panel to access temperature, top-p, top-k, and repeat penalty sliders. Temperature 0.7 is default; lower values give more deterministic output.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'How do I load a custom GGUF model in LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Download the .gguf file manually and place it in your LM Studio models directory (~/.lmstudio/models on macOS/Linux). LM Studio scans this folder and lists custom models in the model selector.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'What LM Studio settings improve speed for coding tasks?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Use Q4_K_M quantization for fastest inference. Set context window to 4K (enough for code files). Enable 100% GPU offload. Use a model with strong coding support (Qwen3-Coder, DeepSeek-Coder).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Can I disable chat history in LM Studio for testing?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Click "New Chat" to start fresh. For API-based testing, omit previous messages from the messages array and only send a system prompt + user message. This simulates zero-context inference.',
-            },
-          },
+            "@type": "Question",
+            "name": "Where do I put a GGUF file I downloaded myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run lms import with the file path, or place it under ~/.lmstudio/models/publisher/model/."
+            }
+          }
         ]
       },
-
       toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'GPU Memory Configuration', anchor: '#gpu-memory' },
-        { label: 'Context Window Adjustment', anchor: '#context-window' },
-        { label: 'LM Studio Local API (Beta)', anchor: '#local-api' },
-        { label: 'Watch: Running Claude Code with LM Studio', anchor: '#video-walkthrough' },
-        { label: 'LoRA and Fine-Tuning', anchor: '#lora-finetuning' },
-        { label: 'Batch Inference', anchor: '#batch-inference' },
-        { label: 'Performance Benchmarking', anchor: '#benchmarking' },
-        { label: 'Common Mistakes', anchor: '#common-mistakes' },
-        { label: 'Common Questions', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-        { label: 'Sources', anchor: '#sources' },
+        { label: "Key Takeaways", anchor: "#key-takeaways" },
+        { label: "GPU offload decides how much of the model runs on your graphics card", anchor: "#gpu-memory" },
+        { label: "Context length trades memory for longer conversations", anchor: "#context-window" },
+        { label: "The local API server connects other apps to your model", anchor: "#local-api" },
+        { label: "Parallel requests replace waiting in a queue", anchor: "#parallel-requests" },
+        { label: "Watch: Claude Code with LM Studio on local hardware", anchor: "#video-walkthrough" },
+        { label: "LoRA adapters need to be merged before LM Studio can use them", anchor: "#lora-finetuning" },
+        { label: "Speculative decoding can make answers arrive faster", anchor: "#speed" },
+        { label: "Common mistakes slow a model down or stop it from loading", anchor: "#common-mistakes" },
+        { label: "Frequently asked questions", anchor: "#faq" },
+        { label: "Related reading", anchor: "#related-reading" },
+        { label: "Sources", anchor: "#sources" },
       ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
-
+          id: "key-takeaways",
+          title: "Key Takeaways",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: "LM Studio's advanced features for developers include GPU memory configuration, context window adjustment, an OpenAI-compatible local API server, and the ability to load pre-trained LoRA adapters -- though LoRA training itself is not built in." },
-            { type: 'plain-terms', text: "Beyond its chat window, LM Studio has settings meant for developers: how much of the model runs on your GPU, how long a conversation it can remember, and a local API server other apps can connect to. It can also load a LoRA adapter someone else trained, though you can't train one from inside LM Studio itself -- that still requires a separate tool." },
+            { type: "one-sentence", text: "LM Studio lets you set GPU offload and context length per model, serve models through an OpenAI-compatible API, and process requests in parallel; its documentation describes no LoRA training or adapter loading." },
+            { type: "plain-terms", text: "Beyond chatting, you can decide how much of a model runs on your graphics card, how much text it can keep in view, and let other programs on your computer use it." },
           ],
           items: [
-            'LM Studio has advanced settings in the Settings → Server tab (GPU options, context length).',
-            'GPU memory can be manually set from 10% to 100% of VRAM -- lower values free up GPU for other apps.',
-            'Context window (number of tokens the model can see) can be extended up to model limits, but it uses more VRAM.',
-            'Local API (beta) exposes OpenAI-compatible endpoints at localhost:1234 for integration.',
-            'LoRA fine-tuning is not yet built into LM Studio; use Text-Generation-WebUI or training scripts instead.',
+            "GPU offload controls how much of the model runs on the graphics card; the rest runs on the CPU and is slower.",
+            "A longer context length needs more memory.",
+            "The API server starts from the Developer tab or with `lms server start`; the examples in the docs use port 1234.",
+            "Since version 0.4.0 the llama.cpp engine can process requests in parallel (default: 4).",
+            "We found no LoRA training or adapter loading in the LM Studio docs; merge the adapter into the model first.",
           ],
         },
         gpuMemory: {
-          id: 'gpu-memory',
-          title: 'How Do You Configure GPU Memory in LM Studio?',
-          content: 'LM Studio lets you control how much GPU VRAM the model uses:',
+          id: "gpu-memory",
+          title: "GPU offload decides how much of the model runs on your graphics card",
+          content: "You set it when loading a model, in the load settings or on the command line.",
           items: [
-            '1. Click **Settings** (bottom-left gear icon).',
-            '2. Find **GPU acceleration** slider (default: 100%).',
-            '3. Slide to 50% if you want the GPU to use 50% of VRAM, freeing up the rest for other applications.',
-            '4. Lower GPU allocation = slower inference speed, but more headroom for simultaneous apps.',
-            '5. Click **Restart** to apply changes.',
+            "**Full offload** is usually fastest if the whole model and its context fit in video memory.",
+            "**Partial offload** lets a larger model run, with some layers on the CPU. Expect lower speed.",
+            "**Per-model defaults:** open My Models, click the gear icon next to a model and save your load settings.",
+            "**CPU thread pool size** in the advanced load settings sets how many CPU threads work on the part that is not on the GPU.",
+            "**Estimate first:** `--estimate-only` prints the expected memory use without loading the model.",
           ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'LM Studio GPU allocation tradeoff: 100% and 80% run at near-baseline speed, 50% is 2-5x slower, and 10% is 5-10x slower -- 80% is the recommended starting point.',
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          id: 'context-window',
-          title: 'How Do You Extend Context Window?',
-          content: 'Context window is the maximum number of tokens (text) the model can read. Extending it allows longer conversations but uses more VRAM.',
+          id: "context-window",
+          title: "Context length trades memory for longer conversations",
+          content: "The context length is the number of tokens the model can take into account at once.",
           items: [
-            '1. Open Settings → Server.',
-            '2. Look for **Context length** (default: model\'s built-in limit).',
-            '3. Increase to 4k, 8k, 16k, or 32k (depending on model support).',
-            '4. Each doubling of context length roughly doubles VRAM usage.',
-            '5. Test your extended context by starting a chat and providing long prompts.',
+            "Set it in the load settings or with `--context-length`.",
+            "A larger value needs more memory, so a model that fitted before may spill over to the CPU.",
+            "Each model has a maximum; check its model card.",
+            "Start with 8,192 tokens and raise it only when your documents or code need it.",
           ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'Context window VRAM scaling in LM Studio: 4K tokens uses ~2 GB KV cache, 8K ~4 GB, 16K ~8 GB, and 32K ~16 GB, so context past 16K typically needs a 24 GB+ GPU.',
         },
-        localAPI: {
-          id: 'local-api',
-          title: 'How Do You Enable LM Studio\'s Local API (Beta)?',
-          content: 'LM Studio\'s local API (beta) mimics OpenAI\'s API:',
-          codeBlock: '# 1. Open LM Studio Settings → Server\n# 2. Turn on "Enable local API server"\n# 3. API runs at http://localhost:1234/v1\n\n# 4. Use it like Ollama:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="not-needed"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Hello"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "The local API server connects other apps to your model",
+          content: "LM Studio serves OpenAI-compatible endpoints (models, chat completions, completions, embeddings, responses) and also Anthropic-compatible ones.",
+          numberedItems: [
+            "Open the Developer tab: Download a model first, then switch to the Developer tab in LM Studio.",
+            "Start the server: Turn on the Start server switch, or run `lms server start` in a terminal.",
+            "Point your app to it: Use http://localhost:1234/v1 as the base URL in your OpenAI client.",
+          ],
+          items: [
+            "By default the server listens only on your own computer (127.0.0.1).",
+            "If you open it to your network, turn on authentication, as the LM Studio docs recommend.",
+            "For machines without a screen, LM Studio offers the headless daemon llmster.",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "Parallel requests replace waiting in a queue",
+          content: "Since LM Studio 0.4.0, several requests to the same model can be processed together (continuous batching).",
+          items: [
+            "Set **Max Concurrent Predictions** in the advanced load settings; the default is 4.",
+            "The documentation lists this for the llama.cpp engine, with MLX support announced.",
+            "This helps batch jobs and agents. Each single answer may arrive more slowly when many run at once.",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
         },
         videoWalkthrough: {
-          id: 'video-walkthrough',
-          title: 'Watch: Running Claude Code with LM Studio on Local Hardware',
-          content: 'In this community walkthrough, a developer demonstrates running Claude Code with Qwen 3.5 on an RTX 5090, using LM Studio Link to connect a Linux GPU machine to a MacBook — no cloud API keys required. The video covers the full setup and builds a Next.js dashboard from scratch using only local AI inference.',
-          youtubeUrl: 'https://www.youtube.com/watch?v=3zSANOIBHYw',
+          id: "video-walkthrough",
+          title: "Watch: Claude Code with LM Studio on local hardware",
+          content: "In this community video, a developer runs Claude Code with a Qwen model on their own GPU machine and reaches it from a MacBook through LM Link. It is a third-party video, not our test.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: 'Can You Fine-Tune Models With LM Studio?',
-          content: [
-            '**LM Studio does not have built-in LoRA fine-tuning.** For fine-tuning, use:',
-            '- **Text-Generation-WebUI** (easiest for LoRA)',
-            '- **LLaMA-Factory** (advanced, production-grade)',
-            '- **unsloth** (fastest, optimal for VRAM usage)',
-            'LM Studio is suitable for applying pre-trained LoRA adapters but not for training new ones. Future versions may add LoRA training directly.',
-          ],
-        },
-        batch: {
-          id: 'batch-inference',
-          title: 'How Do You Run Batch Inference in LM Studio?',
-          content: [
-            '**Batch inference means processing multiple prompts without waiting for responses between them.** LM Studio does not have a built-in batch mode, but you can simulate it via the API or Python loop:',
-          ],
-          codeBlock: '# Python: batch inference via LM Studio API\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "What is 2+2?",\n  "Explain quantum computing",\n  "How do transformers work?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: 'How Do You Benchmark Model Speed in LM Studio?',
-          content: 'LM Studio includes a built-in benchmark tool:',
+          id: "lora-finetuning",
+          title: "LoRA adapters need to be merged before LM Studio can use them",
+          content: "We found no LoRA training and no option to load a separate adapter in the LM Studio documentation.",
           items: [
-            '1. Load a model in LM Studio.',
-            '2. Click **Settings** → **Benchmark** tab.',
-            '3. Click **Run benchmark** -- it measures tokens/second for your specific hardware.',
-            '4. Results show baseline performance without chat overhead.',
-            'This helps you understand expected speed before deploying to production.',
+            "Train the adapter with a training tool such as Unsloth.",
+            "Convert the adapter to GGUF with the conversion script from llama.cpp.",
+            "Merge it into the matching base model with `llama-export-lora`.",
+            "Import the merged file with `lms import` and load it like any other model.",
+            "Use exactly the base model the adapter was trained on.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "Speculative decoding can make answers arrive faster",
+          content: "A small draft model proposes tokens and the large model checks them.",
+          items: [
+            "The draft model must use the same vocabulary as the main model.",
+            "In Power User mode or higher, pick it under Speculative Decoding in the chat sidebar.",
+            "The gain depends on the model pair and the task, so compare tokens per second with and without it.",
           ],
         },
         commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Common Mistakes With LM Studio Advanced Features',
+          id: "common-mistakes",
+          title: "Common mistakes slow a model down or stop it from loading",
           items: [
-            '**Lowering GPU allocation too much and blaming slowness on the model.** If you set GPU to 10%, inference will be 5-10× slower because it is running mostly on CPU. Test with 80%+ GPU allocation first.',
-            '**Extending context window beyond model support.** Models have maximum supported context lengths. Extending beyond that does not add capability; it just wastes VRAM.',
-            '**Expecting LoRA training in LM Studio.** It is not available. Use Text-Generation-WebUI or training libraries.',
-            '**Forgetting that API needs explicit enable.** The local API is off by default. Enable it in Settings → Server.',
+            "**Setting a very long context by default.** It uses memory you may need for the model itself.",
+            "**Offloading more than fits in video memory.** Run the estimate or lower the offload value.",
+            "**Opening the server to the network without authentication.** Others on the network could use it.",
+            "**Trying to load a LoRA file on its own.** Merge it into the base model first.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'Common Questions About LM Studio Advanced Features',
+          id: "faq",
+          title: "Frequently asked questions",
           faqs: [
-            { q: 'What is the difference between LM Studio API and Ollama API?', a: 'Both expose OpenAI-compatible endpoints. LM Studio API is on localhost:1234, Ollama on localhost:11434. Both work similarly. Choose whichever tool you prefer for chatting.' },
-            { q: 'Can I use the LM Studio API in production?', a: 'It works, but Ollama API is more mature. LM Studio API is in beta. For production, Ollama is the safer choice.' },
-            { q: 'Does lowering GPU allocation reduce VRAM requirements?', a: 'Yes. Lowering GPU allocation to 50% roughly halves VRAM usage, but inference is 2-5× slower because the model runs partially on CPU.' },
-            { q: 'What is the impact of increasing the context window in LM Studio?', a: 'Longer context allows models to remember more conversation history, but increases VRAM usage and latency. A 2K context uses ~2× the VRAM of a 512-token context. Benchmark after each change.' },
-            { q: 'Should I use 100% GPU acceleration in LM Studio?', a: 'Not always. Use 100% for maximum speed if only running LM Studio. Reduce to 50-75% if you need VRAM headroom for browsers, IDEs, or other GPU tasks. Measure inference speed at each level.' },
-            { q: 'How do I use LM Studio as a backend for other apps?', a: 'Enable Local Server in Settings. It exposes OpenAI-compatible endpoints at localhost:1234. Point any OpenAI SDK (Python, Node.js) to this URL as base_url to use local models.' },
-            { q: 'Does LM Studio support LoRA fine-tuning?', a: 'LoRA fine-tuning is not built into LM Studio. Use Unsloth or llama.cpp training scripts for fine-tuning. LM Studio can load and run LoRA adapter files from disk.' },
-            { q: 'How do I run batch inference in LM Studio?', a: 'Use the LM Studio Local API with a loop. Send multiple POST requests to /v1/chat/completions with different prompts. LM Studio processes each request sequentially.' },
-            { q: 'How do I benchmark my model speed in LM Studio?', a: 'LM Studio shows tokens/sec in the status bar during inference. The Performance tab provides latency metrics, VRAM usage, and generation speed. Run a long prompt to get stable benchmarks.' },
-            { q: 'Can I adjust temperature and top-p in LM Studio?', a: 'Yes. Click the Settings icon (gear) on the chat panel to access temperature, top-p, top-k, and repeat penalty sliders. Temperature 0.7 is default; lower values give more deterministic output.' },
-            { q: 'How do I load a custom GGUF model in LM Studio?', a: 'Download the .gguf file manually and place it in your LM Studio models directory (~/.lmstudio/models on macOS/Linux). LM Studio scans this folder and lists custom models in the model selector.' },
-            { q: 'What LM Studio settings improve speed for coding tasks?', a: 'Use Q4_K_M quantization for fastest inference. Set context window to 4K (enough for code files). Enable 100% GPU offload. Use a model with strong coding support (Qwen3-Coder, DeepSeek-Coder).' },
-            { q: 'Can I disable chat history in LM Studio for testing?', a: 'Yes. Click "New Chat" to start fresh. For API-based testing, omit previous messages from the messages array and only send a system prompt + user message. This simulates zero-context inference.' },
+            { q: "Does LM Studio support LoRA adapters?", a: "We found no option in the LM Studio documentation to load a separate LoRA adapter or to train one. You can merge the adapter into its base model with llama.cpp and import the resulting GGUF file." },
+            { q: "Where are the GPU settings in LM Studio?", a: "In the load settings that appear when you load a model. You can save them as defaults per model under My Models." },
+            { q: "How do I start the LM Studio API server?", a: "Open the Developer tab and turn on Start server, or run lms server start in a terminal." },
+            { q: "Which port does the LM Studio API use?", a: "The documentation examples use port 1234. You can choose another one with lms server start --port." },
+            { q: "Can LM Studio handle several requests at once?", a: "Yes. Since version 0.4.0 the llama.cpp engine processes parallel requests; Max Concurrent Predictions is 4 by default." },
+            { q: "How is the LM Studio API different from the Ollama API?", a: "Both offer OpenAI-compatible endpoints. LM Studio uses port 1234 in its examples, Ollama uses port 11434 by default." },
+            { q: "Where do I put a GGUF file I downloaded myself?", a: "Run lms import with the file path, or place it under ~/.lmstudio/models/publisher/model/." },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
+          id: "related-reading",
+          title: "Related reading",
           items: [
-            '[How to Install LM Studio](/local-llms/how-to-install-lm-studio) -- Setup guide.',
-            '[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) -- Detailed comparison.',
-            '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- API documentation.',
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Inference engines.',
+            "[How to install LM Studio](/local-llms/how-to-install-lm-studio)",
+            "[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio)",
+            "[OpenAI-compatible local APIs](/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui vs vLLM vs llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: 'Sources',
+          id: "sources",
+          title: "Sources",
           items: [
-            'LM Studio Documentation -- lmstudio.ai/docs',
-            'LM Studio Local Server (Beta) -- lmstudio.ai/docs/local-server/overview',
-            'OpenAI API Compatibility -- platform.openai.com/docs/api-reference',
-            'Advanced model parameters enable advanced prompting techniques. To unlock them: [chain-of-thought prompting](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting) shows how to structure multi-step reasoning in local models.',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
     },
     de: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-de.webp',
-      title: 'LM Studio erweiterte Funktionen 2026: GPU-Einstellungen, LoRA und Fine-Tuning',
-      seoTitle: 'LM Studio 2026: GPU, Kontextfenster und API konfigurieren',
-      intro: '**Aktivieren Sie die lokale API (localhost:1234), konfigurieren Sie GPU-Speicher für Ihre Hardware, erweitern Sie das Kontextfenster bei Bedarf. Überspringen Sie LoRA--verwenden Sie stattdessen Text-Generation-WebUI.** LM Studio\'s erweiterte Einstellungen ermöglichen es Ihnen, für Produktions-Workloads zu optimieren, VRAM für andere Apps freizugeben und über REST-Endpunkte mit externen Tools zu integrieren.',
-      metaDescription: 'Konfigurieren Sie GPU-Speicher (10-100% VRAM), erweitern Sie den Kontext bis 32k, nutzen Sie Q4_K_M für 40% weniger VRAM. Schritt-für-Schritt-Anleitung 2026.',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-de.webp",
+      title: "LM Studio für Fortgeschrittene: GPU-Offload, API-Server und LoRA",
+      seoTitle: "LM Studio Einstellungen: GPU, API-Server und LoRA",
+      intro: "LM Studio ist eine Desktop-App für lokale Sprachmodelle und bietet mehr Einstellungen, als das Chatfenster vermuten lässt. Dieser Leitfaden erklärt GPU-Offload, Kontextlänge, den lokalen API-Server, parallele Anfragen, Speculative Decoding und den Umgang mit LoRA-Adaptern.",
+      metaDescription: "LM Studio für Fortgeschrittene: GPU-Offload, Kontextlänge, lokaler API-Server auf Port 1234, parallele Anfragen, Speculative Decoding und LoRA-Adapter.",
       publishDate: '2026-04-04',
-      readTime: '10 Min. Lesezeit',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Die wichtigsten Einstellungen in LM Studio sind GPU-Offload und Kontextlänge, denn sie entscheiden, ob ein Modell in den Speicher passt. Der lokale API-Server wird im Developer-Tab gestartet und kann mehrere Anfragen parallel bearbeiten.**",
+      readTime: '5 Min. Lesezeit',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio erweiterte Funktionen',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "LM Studio Einstellungen: GPU, API-Server und LoRA",
+        "description": "LM Studio für Fortgeschrittene: GPU-Offload, Kontextlänge, lokaler API-Server auf Port 1234, parallele Anfragen, Speculative Decoding und LoRA-Adapter.",
+        "url": "https://www.promptquorum.com/de/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "de"
+      },
+      howToSchema: {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Der lokale API-Server verbindet andere Apps mit Ihrem Modell",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Developer-Tab öffnen",
+            "text": "Laden Sie zuerst ein Modell herunter und wechseln Sie in LM Studio zum Developer-Tab."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Server starten",
+            "text": "Aktivieren Sie den Schalter Start server oder führen Sie `lms server start` im Terminal aus."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "App verbinden",
+            "text": "Tragen Sie http://localhost:1234/v1 als Base-URL in Ihrem OpenAI-Client ein."
+          }
+        ]
+      },
+      faqSchema: {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Unterstützt LM Studio LoRA-Adapter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In der Dokumentation haben wir keine Option gefunden, einen separaten LoRA-Adapter zu laden oder zu trainieren. Sie können den Adapter mit llama.cpp in das Basismodell einrechnen und die GGUF-Datei importieren."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wo sind die GPU-Einstellungen in LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In den Ladeeinstellungen, die beim Laden eines Modells erscheinen. Unter My Models lassen sie sich pro Modell als Standard speichern."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie starte ich den API-Server von LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Öffnen Sie den Developer-Tab und aktivieren Sie Start server, oder führen Sie lms server start im Terminal aus."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welchen Port nutzt die API von LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Beispiele der Dokumentation nutzen Port 1234. Mit lms server start --port wählen Sie einen anderen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann LM Studio mehrere Anfragen gleichzeitig bearbeiten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Seit Version 0.4.0 verarbeitet die llama.cpp-Engine parallele Anfragen; Max Concurrent Predictions steht standardmäßig auf 4."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Worin unterscheidet sich die API von LM Studio von der Ollama-API?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Beide bieten OpenAI-kompatible Endpunkte. LM Studio nutzt in den Beispielen Port 1234, Ollama standardmäßig Port 11434."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wohin gehört eine selbst heruntergeladene GGUF-Datei?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Führen Sie lms import mit dem Dateipfad aus oder legen Sie sie unter ~/.lmstudio/models/publisher/model/ ab."
+            }
+          }
+        ]
+      },
       toc: [
-        { label: 'Zusammenfassung', anchor: '#zusammenfassung' },
-        { label: 'Schnelle Übersicht', anchor: '#schnelle-uebersicht' },
-        { label: 'Schnelle Entscheidungen', anchor: '#schnelle-entscheidungen' },
-        { label: 'Welche Funktionen sind wichtig?', anchor: '#wichtige-funktionen' },
-        { label: 'Wann sollten Sie erweiterte Funktionen NICHT nutzen?', anchor: '#wann-nicht-nutzen' },
-        { label: 'GPU-Speicherkonfiguration', anchor: '#gpu-speicher' },
-        { label: 'Kontextfenstergröße anpassen', anchor: '#kontext-fenster' },
-        { label: 'LM Studio lokale API (Beta)', anchor: '#lokale-api' },
-        { label: 'LoRA und Fine-Tuning', anchor: '#lora-finetuning' },
-        { label: 'Batch-Inferenz', anchor: '#batch-inferenz' },
-        { label: 'Performance-Benchmarking', anchor: '#benchmarking' },
-        { label: 'Häufige Fehler', anchor: '#haeufige-fehler' },
-        { label: 'Häufig gestellte Fragen', anchor: '#faq' },
-        { label: 'Weiterführende Ressourcen', anchor: '#related-reading' },
-        { label: 'Quellen', anchor: '#quellen' },
+        { label: "Das Wichtigste in Kürze", anchor: "#key-takeaways" },
+        { label: "Der GPU-Offload bestimmt, wie viel vom Modell auf der Grafikkarte läuft", anchor: "#gpu-memory" },
+        { label: "Die Kontextlänge tauscht Speicher gegen längere Gespräche", anchor: "#context-window" },
+        { label: "Der lokale API-Server verbindet andere Apps mit Ihrem Modell", anchor: "#local-api" },
+        { label: "Parallele Anfragen ersetzen die Warteschlange", anchor: "#parallel-requests" },
+        { label: "Video: Claude Code mit LM Studio auf eigener Hardware", anchor: "#video-walkthrough" },
+        { label: "LoRA-Adapter müssen vor der Nutzung in LM Studio zusammengeführt werden", anchor: "#lora-finetuning" },
+        { label: "Speculative Decoding kann Antworten beschleunigen", anchor: "#speed" },
+        { label: "Typische Fehler bremsen das Modell oder verhindern das Laden", anchor: "#common-mistakes" },
+        { label: "Häufig gestellte Fragen", anchor: "#faq" },
+        { label: "Weiterführende Artikel", anchor: "#related-reading" },
+        { label: "Quellen", anchor: "#sources" },
       ],
       sections: {
-        zusammenfassung: {
-          id: 'zusammenfassung',
+        tldr: {
+          id: "key-takeaways",
+          title: "Das Wichtigste in Kürze",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Las funciones avanzadas de LM Studio para desarrolladores incluyen configuración de memoria GPU, ajuste de la ventana de contexto, un servidor API local compatible con OpenAI, y la capacidad de cargar adaptadores LoRA ya entrenados -- aunque el entrenamiento LoRA en sí no está integrado.' },
-            { type: 'plain-terms', text: 'Más allá de su ventana de chat, LM Studio tiene ajustes pensados para desarrolladores: cuánto del modelo se ejecuta en tu GPU, cuánto puede recordar una conversación, y un servidor API local al que otras apps pueden conectarse. También puede cargar un adaptador LoRA ya entrenado por otra persona, aunque no puedes entrenar uno desde dentro de LM Studio -- eso todavía requiere una herramienta aparte.' },
+            { type: "one-sentence", text: "In LM Studio stellen Sie GPU-Offload und Kontextlänge pro Modell ein, stellen Modelle über eine OpenAI-kompatible API bereit und verarbeiten Anfragen parallel; die Dokumentation beschreibt weder LoRA-Training noch das Laden von Adaptern." },
+            { type: "plain-terms", text: "Neben dem Chatten bestimmen Sie, wie viel vom Modell auf der Grafikkarte läuft, wie viel Text es im Blick behält, und lassen andere Programme auf Ihrem Rechner darauf zugreifen." },
           ],
           items: [
-            'LM Studio hat erweiterte Einstellungen im Register Einstellungen → Server (GPU-Optionen, Kontextlänge).',
-            'GPU-Speicher kann manuell von 10 % bis 100 % des VRAM eingestellt werden - niedrigere Werte geben GPU für andere Anwendungen frei.',
-            'Das Kontextfenster (Anzahl der Token, die das Modell verarbeiten kann) kann bis zu den Modellgrenzen erweitert werden, verbraucht aber mehr VRAM.',
-            'Lokale API (Beta) stellt OpenAI-kompatible Endpunkte unter localhost:1234 zur Verfügung.',
-            'Seit April 2026 ist LoRA Fine-Tuning nicht in LM Studio integriert; verwenden Sie Text-Generation-WebUI oder Trainings-Skripte.',
+            "GPU-Offload legt fest, wie viel vom Modell auf der Grafikkarte läuft; der Rest läuft langsamer auf der CPU.",
+            "Eine größere Kontextlänge braucht mehr Speicher.",
+            "Den API-Server starten Sie im Developer-Tab oder mit `lms server start`; die Beispiele der Dokumentation nutzen Port 1234.",
+            "Seit Version 0.4.0 kann die llama.cpp-Engine Anfragen parallel verarbeiten (Standard: 4).",
+            "LoRA-Training oder das Laden von Adaptern haben wir in der Dokumentation nicht gefunden; führen Sie den Adapter vorher mit dem Modell zusammen.",
           ],
         },
-        schnelleFakten: {
-          title: 'Schnelle Fakten: LM Studio Performance-Metriken',
+        gpuMemory: {
+          id: "gpu-memory",
+          title: "Der GPU-Offload bestimmt, wie viel vom Modell auf der Grafikkarte läuft",
+          content: "Sie stellen ihn beim Laden eines Modells ein, in den Ladeeinstellungen oder auf der Kommandozeile.",
           items: [
-            '**GPU-Speicher:** Einstellbar von 10 % bis 100 % des VRAM; 50 %-Zuweisung halbiert ungefähr den VRAM-Verbrauch',
-            '**Kontextfenster:** Erweiterbar vom Modellstandard auf 4k, 8k, 16k oder 32k Token; doppelter Kontext = doppelter VRAM',
-            '**Quantisierungsauswirkung:** Q4_K_M nutzt ~40 % weniger VRAM als FP16 bei <1 % Qualitätsverlust',
-            '**API-Latenz:** LM Studio lokale API getestet bei 120-180 ms für Llama 3.2 3B, 280-420 ms für 7B, 680-950 ms für 13B auf RTX 3080',
-            '**Batch-Verarbeitung:** Via API-Schleife, erreicht 8-12 Token/Sek. Durchsatz pro gleichzeitiger Anfrage',
-            '**GPU-Zuweisung:** Unterschreitung von 50 % kann die Geschwindigkeit um 5-10× reduzieren (CPU-Fallback-Overhead)',
+            "**Vollständiger Offload** ist meist am schnellsten, wenn Modell und Kontext komplett in den Grafikspeicher passen.",
+            "**Teilweiser Offload** ermöglicht größere Modelle, mit einigen Schichten auf der CPU. Dann sinkt die Geschwindigkeit.",
+            "**Standardwerte pro Modell:** Öffnen Sie My Models, klicken Sie auf das Zahnrad neben dem Modell und speichern Sie die Ladeeinstellungen.",
+            "**CPU Thread Pool Size** in den erweiterten Ladeeinstellungen legt fest, wie viele CPU-Threads den Teil berechnen, der nicht auf der GPU liegt.",
+            "**Vorher schätzen:** `--estimate-only` zeigt den erwarteten Speicherbedarf, ohne das Modell zu laden.",
           ],
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
-        wasAreAdvanced: {
-          title: 'Was sind LM Studio erweiterte Funktionen?',
-          content: 'LM Studio erweiterte Funktionen sind Konfigurationsoptionen und Tools, mit denen Sie die Modellleistung optimieren, Ressourcen verwalten und lokale LLM-Workflows über die Standard-Chat-Schnittstelle hinaus anpassen können. Diese Funktionen entsperren Funktionen auf Entwickler-Ebene, einschließlich GPU-Speicherverwaltung, Kontextfensteroptimierung, OpenAI-kompatible APIs und Integration mit Fine-Tuning-Pipelines.',
-        },
-        wasKoennen: {
-          title: 'Was können Sie mit LM Studio erweiterten Funktionen tatsächlich tun?',
+        contextWindow: {
+          id: "context-window",
+          title: "Die Kontextlänge tauscht Speicher gegen längere Gespräche",
+          content: "Die Kontextlänge ist die Zahl der Tokens, die das Modell gleichzeitig berücksichtigen kann.",
           items: [
-            '**Inferenzgeschwindigkeit verbessern** - Passen Sie die GPU-Speicherzuweisung, Quantisierungseinstellungen und Batch-Verarbeitung an, um schnellere Token-Generierung und niedrigere Latenz zu erreichen.',
-            '**Multi-Modell-Workflows aktivieren** - Laden Sie mehrere Modelle gleichzeitig, wechseln Sie zwischen Modellen unterwegs und leiten Sie verschiedene Aufgaben an verschiedene Modelle weiter.',
-            '**Speichernutzung optimieren** - Kontrollieren Sie die VRAM-Zuweisung pro Modell, erweitern oder beschränken Sie die Kontextlänge und verwalten Sie Systemressourcen für Multitasking.',
-            '**Produktions-APIs erstellen** - Stellen Sie lokale Modelle über OpenAI-kompatible REST-Endpunkte zur Verfügung für nahtlose Integration mit bestehenden Anwendungen.',
-            '**Modelle lokal fine-tunen** - Nutzen Sie Batch-Inferenz und API-Modi zur Datenvorbereitung und zum Ausführen von Trainings-Schleifen ohne Upload zu Cloud-Services.',
+            "Stellen Sie sie in den Ladeeinstellungen oder mit `--context-length` ein.",
+            "Ein größerer Wert braucht mehr Speicher; ein Modell, das vorher passte, kann dann teilweise auf die CPU ausweichen.",
+            "Jedes Modell hat ein Maximum; es steht in der Modellkarte.",
+            "Beginnen Sie mit 8.192 Tokens und erhöhen Sie nur, wenn Dokumente oder Code es erfordern.",
           ],
         },
-        schnelleUebersicht: {
-          id: 'schnelle-uebersicht',
-          title: 'Schnelle Übersicht',
-          content: 'Erweiterte Funktionen verbessern Leistung und Kontrolle:',
-          items: [
-            '**Wichtigste Bereiche**: Speicheroptimierung, Batching, Quantisierung, Kontextlänge, Modellverwaltung',
-            '**Geeignet für**: fortgeschrittene Benutzer, Entwickler, Produktionsbereitstellungen',
-            '**Konkrete Beispiele**:',
-          ],
+        localApi: {
+          id: "local-api",
+          title: "Der lokale API-Server verbindet andere Apps mit Ihrem Modell",
+          content: "LM Studio bietet OpenAI-kompatible Endpunkte (Modelle, Chat Completions, Completions, Embeddings, Responses) und auch Anthropic-kompatible.",
           numberedItems: [
-            'Batch-Größe erhöhen → höherer Durchsatz (mehr Token/Sek.)',
-            'Quantisierungsauswahl → niedrigerer VRAM-Verbrauch (Q4_K_M nutzt ~40 % weniger VRAM als FP16)',
-            'Kontextlänge erweitern → besseres Reasoning bei langen Dokumenten (aber 2× Kontext = 2× VRAM)',
-            'GPU-Zuweisungsschieber → VRAM für andere Anwendungen freigeben (50 % GPU = 50 % VRAM genutzt)',
+            "Developer-Tab öffnen: Laden Sie zuerst ein Modell herunter und wechseln Sie in LM Studio zum Developer-Tab.",
+            "Server starten: Aktivieren Sie den Schalter Start server oder führen Sie `lms server start` im Terminal aus.",
+            "App verbinden: Tragen Sie http://localhost:1234/v1 als Base-URL in Ihrem OpenAI-Client ein.",
           ],
-        },
-        schnelleEntscheidungen: {
-          id: 'schnelle-entscheidungen',
-          title: 'Schnelle Entscheidungen: Welche Funktionen sollten Sie nutzen?',
           items: [
-            '✅ **Nutzen Sie GPU-Speicher-Konfiguration wenn:**\n- Sie VRAM für andere Apps freigeben möchten\n- Verschiedene Einstellungen benchmarken\n→ Empfohlen: Beginnen Sie bei 80%, reduzieren Sie nur bei Bedarf',
-            '✅ **Nutzen Sie Kontextfenster-Erweiterung wenn:**\n- Ihr Use Case 8k+ Token erfordert\n- Sie 16GB+ VRAM haben\n→ Empfohlen: Testen Sie zuerst mit Modell-Standard',
-            '✅ **Nutzen Sie lokale API wenn:**\n- Sie Produktionsanwendungen bauen\n- Sie Integration mit Python/JavaScript benötigen\n→ Empfohlen: Nutzen Sie statt Chat für Bereitstellungen',
-            '❌ **Überspringen Sie LoRA Fine-Tuning in LM Studio:**\n- Nicht implementiert (April 2026)\n- Nutzen Sie Text-Generation-WebUI stattdessen\n→ Empfohlen: Wechseln Sie Tools für Training-Workflows',
+            "Standardmäßig ist der Server nur auf Ihrem eigenen Rechner erreichbar (127.0.0.1).",
+            "Wenn Sie ihn im Netzwerk freigeben, aktivieren Sie die Authentifizierung, wie es die Dokumentation empfiehlt.",
+            "Für Rechner ohne Bildschirm gibt es den Headless-Daemon llmster.",
           ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
         },
-        wichtigeFunktionen: {
-          id: 'wichtige-funktionen',
-          itemHeadings: true,
-          title: 'Welche LM Studio Funktionen sind am wichtigsten?',
-          content: 'Nicht alle erweiterten Funktionen sind für jeden Benutzer relevant. Ihre Kompetenzstufe und Ihr Anwendungsfall bestimmen, welche Funktionen Sie tatsächlich anpassen sollten.',
-          rows: [
-            {
-              'Kompetenzstufe': 'Anfänger',
-              'Worauf Sie sich konzentrieren sollten': 'Modellauswahl + Chat',
-              'Was Sie ignorieren sollten': 'Quantisierung, Kontextlänge, Batching, GPU-Zuweisung',
-              'Empfehlung': 'Laden Sie Llama 3.2 3B, Qwen3 8B oder Mistral Small über den Browser herunter, beginnen Sie zu chatten. Lassen Sie alle Einstellungen auf den Standardwerten. Die App übernimmt die Ressourcenverwaltung für Sie.',
-              'Grund': 'Das Ändern von Einstellungen ohne Verständnis führt zu Abstürzen, CUDA-Fehlern oder unerwartetem Verlangsamen.',
-            },
-            {
-              'Kompetenzstufe': 'Fortgeschrittene',
-              'Worauf Sie sich konzentrieren sollten': 'Quantisierung + Kontextlänge',
-              'Was Sie ignorieren sollten': 'Batch-Inferenz, Fine-Tuning, benutzerdefinierte GPU-Zuweisung',
-              'Empfehlung': 'Passen Sie die Quantisierung (Q4_K_M vs. Q5_K_M) auf Llama 3.2 3B, Qwen3 8B oder Phi-3.5 14B je nach verfügbarem VRAM an. Erweitern Sie die Kontextlänge auf 4k-8k, wenn Ihr Computer 16+ GB RAM hat. Testen Sie eine Änderung nach der anderen.',
-              'Grund': 'Quantisierung beeinflusst direkt die Qualität-gegen-Geschwindigkeit Abwägung. Kontextlänge ermöglicht Ihnen, mit längeren Dokumenten zu arbeiten. Dies sind die höchsten Auswirkungen-Einstellungen.',
-            },
-            {
-              'Kompetenzstufe': 'Fortgeschrittene',
-              'Worauf Sie sich konzentrieren sollten': 'GPU-Zuweisung + Batch-Verarbeitung + API-Modus',
-              'Was Sie ignorieren sollten': 'Nichts - Sie verstehen die Abwägungen und testen systematisch',
-              'Empfehlung': 'Stimmen Sie den GPU-Speicherschieber ab, nutzen Sie Batch-Inferenz für Durchsatz, aktivieren Sie lokale API für Integration mit Tools. Benchmarken Sie verschiedene Konfigurationen und dokumentieren Sie die Ergebnisse.',
-              'Grund': 'Auf dieser Ebene optimieren Sie wahrscheinlich für Produktions-Workflows, Inferenzgeschwindigkeit oder ressourcenbegrenzte Bereitstellungen. Kleine Anpassungen summieren sich.',
-            },
-          ],
-          columns: ['Kompetenzstufe', 'Worauf Sie sich konzentrieren sollten', 'Was Sie ignorieren sollten', 'Empfehlung', 'Grund'],
-        },
-        wannNichtNutzen: {
-          id: 'wann-nicht-nutzen',
-          title: 'Wann sollten Sie erweiterte Funktionen NICHT nutzen?',
-          content: 'Erweiterte Funktionen können zu Instabilität, Abstürzen oder unerwartetem Verhalten führen, wenn sie falsch angewendet werden. Wissen Sie, wann Sie sie vermeiden sollten.',
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "Parallele Anfragen ersetzen die Warteschlange",
+          content: "Seit LM Studio 0.4.0 können mehrere Anfragen an dasselbe Modell gemeinsam verarbeitet werden (Continuous Batching).",
           items: [
-            '**Wenn Sie neu in lokalen LLMs sind:** Ihre Priorität ist das Verständnis, wie Modelle funktionieren, nicht ihre Optimierung. Verwenden Sie 1-2 Wochen lang die Standardeinstellungen, bevor Sie die Einstellungen anfassen. Vorzeitige Optimierung führt zu Verwirrung (\"Warum ist mein Modell langsam? Welche Einstellung hat es verursacht?\").',
-            '**Wenn die Standardeinstellungen bereits funktionieren:** Wenn Ihr Modell lädt, Chat responsiv ist und der Kontext für Ihren Anwendungsfall ausreichend ist, ändern Sie nichts. Das Sprichwort gilt: \"Wenn es nicht kaputt ist, reparieren Sie es nicht.\" Jede Einstellung, die Sie anpassen, fügt eine Variable hinzu, die die Stabilität beeinträchtigen könnte.',
-            '**Wenn Stabilität wichtiger ist als Leistung:** Wenn Sie LM Studio in der Produktion verwenden (API-Endpunkt, geplante Inferenz, Headless-Modus), halten Sie die Einstellungen konservativ. Ein 10 % Leistungsgewinn ist nutzlos, wenn es nach 12 Stunden Betrieb abstürzt.',
-            '**Wenn Sie keine Zeit für Benchmarking haben:** Erweiterte Funktionen helfen Ihnen nur, wenn Sie sie systematisch testen. Wenn Sie 3 Einstellungen gleichzeitig ändern und die App abstürzt, wissen Sie nicht, welche es verursacht hat. Investieren Sie die Zeit, eine Variable zu ändern, zu testen, zu messen, aufzuzeichnen und dann weiterzumachen.',
-            '**Wenn CUDA- oder Speicherfehler auftreten:** Fügen Sie keine weiteren Modelle hinzu, erhöhen Sie nicht die Kontextlänge, und reduzieren Sie nicht die GPU-Zuweisung. Reduzieren Sie stattdessen die GPU-Zuweisung auf 50 %, starten Sie LM Studio neu, und testen Sie mit einem kleineren Modell (3B statt 7B). Fehler deuten auf Ressourcenbeschränkungen hin; erweiterte Funktionen werden es nur schlimmer machen.',
+            "Stellen Sie **Max Concurrent Predictions** in den erweiterten Ladeeinstellungen ein; Standard ist 4.",
+            "Die Dokumentation nennt dies für die llama.cpp-Engine; MLX-Unterstützung ist angekündigt.",
+            "Das hilft bei Stapelaufgaben und Agenten. Die einzelne Antwort kann langsamer kommen, wenn viele gleichzeitig laufen.",
           ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
         },
-        gpuSpeicher: {
-          id: 'gpu-speicher',
-          title: 'Wie konfigurieren Sie GPU-Speicher in LM Studio?',
-          content: 'LM Studio lässt Sie kontrollieren, wie viel GPU VRAM das Modell verwendet. Informationen zu VRAM-Anforderungen nach Modell finden Sie unter [How Much VRAM for Local LLMs](/de/local-llms/how-much-vram-local-llm):',
-          items: [
-            '1. Klicken Sie auf **Einstellungen** (Zahnradsymbol unten links).',
-            '2. Finden Sie den **GPU-Beschleunigung**-Schieber (Standard: 100 %).',
-            '3. Schieben Sie auf 50 %, wenn Sie möchten, dass die GPU 50 % des VRAM nutzt und den Rest für andere Anwendungen freigeben.',
-            '4. Niedrigere GPU-Zuweisung = langsamere Inferenzgeschwindigkeit, aber mehr Kopfraum für gleichzeitige Apps.',
-            '5. Klicken Sie auf **Neu starten**, um die Änderungen zu übernehmen.',
-          ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'LM Studio GPU-Zuweisung im Vergleich: 100 % und 80 % laufen nahe der Basisgeschwindigkeit, 50 % ist 2-5× langsamer, 10 % ist 5-10× langsamer -- 80 % ist der empfohlene Startwert.',
-        },
-        kontextFenster: {
-          id: 'kontext-fenster',
-          title: 'Wie erweitern Sie das Kontextfenster?',
-          content: 'Das Kontextfenster ist die maximale Anzahl der Token (Text), die das Modell lesen kann. Das Erweitern ermöglicht längere Konversationen, verbraucht aber mehr VRAM. Hinweise zu modellspezifischen Kontextgrenzen finden Sie in der [Qwen vs Llama vs Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) Vergleich.',
-          items: [
-            '1. Öffnen Sie Einstellungen → Server.',
-            '2. Suchen Sie nach **Kontextlänge** (Standard: integrierte Modellgrenze).',
-            '3. Erhöhen Sie auf 4k, 8k, 16k oder 32k (je nach Modellunterstützung).',
-            '4. Eine Verdoppelung der Kontextlänge verdoppelt ungefähr die VRAM-Nutzung.',
-            '5. Testen Sie Ihr erweitertes Kontextfenster, indem Sie einen Chat starten und lange Aufforderungen bereitstellen.',
-          ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'VRAM-Skalierung des Kontextfensters in LM Studio: 4k Token benötigen ca. 2 GB KV-Cache, 8k ca. 4 GB, 16k ca. 8 GB und 32k ca. 16 GB -- ab 16k Token wird meist eine GPU mit 24 GB+ benötigt.',
-        },
-        lokaleAPI: {
-          id: 'lokale-api',
-          title: 'Wie aktivieren Sie die lokale API von LM Studio (Beta)?',
-          content: 'Die lokale API von LM Studio (Beta seit April 2026) ahmt die API von OpenAI nach. Weitere Informationen zu lokalem API-Setup und Alternativen finden Sie unter [Local LLM OpenAI-Compatible API](/de/local-llms/local-llm-openai-compatible-api):',
-          codeBlock: '# 1. Öffnen Sie LM Studio Einstellungen → Server\n# 2. Schalten Sie "Enable local API server" ein\n# 3. API läuft unter http://localhost:1234/v1\n\n# 4. Verwenden Sie es wie Ollama:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="nicht-erforderlich"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Hallo"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        videoWalkthrough: {
+          id: "video-walkthrough",
+          title: "Video: Claude Code mit LM Studio auf eigener Hardware",
+          content: "In diesem Community-Video betreibt ein Entwickler Claude Code mit einem Qwen-Modell auf dem eigenen GPU-Rechner und greift über LM Link vom MacBook darauf zu. Es ist ein Video von Dritten, kein Test von uns.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: 'Können Sie Modelle mit LM Studio fine-tunen?',
-          content: [
-            '**Seit April 2026 ist LoRA Fine-Tuning nicht in LM Studio integriert.** Für Fine-Tuning verwenden Sie:',
-            '- **Text-Generation-WebUI** (am einfachsten für LoRA)',
-            '- **LLaMA-Factory** (fortgeschrittene, produktionsreife)',
-            '- **unsloth** (schnellste, optimal für VRAM-Nutzung)',
-            'LM Studio eignet sich für die Anwendung vortrainierter LoRA-Adapter, nicht jedoch für das Training neuer. Zukünftige Versionen können LoRA-Training direkt hinzufügen.',
-          ],
-        },
-        batchInferenz: {
-          id: 'batch-inferenz',
-          title: 'Wie führen Sie Batch-Inferenz in LM Studio durch?',
-          content: [
-            '**Batch-Inferenz bedeutet die Verarbeitung mehrerer Aufforderungen, ohne auf Antworten zu warten.** LM Studio hat keinen integrierten Batch-Modus, aber Sie können ihn über die API oder Python-Schleife simulieren:',
-          ],
-          codeBlock: '# Python: Batch-Inferenz über LM Studio API\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "Was ist 2+2?",\n  "Erklären Sie Quantencomputing",\n  "Wie funktionieren Transformer?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: 'Wie benchmarken Sie die Modellgeschwindigkeit in LM Studio?',
-          content: 'LM Studio hat ein integriertes Benchmark-Tool:',
+          id: "lora-finetuning",
+          title: "LoRA-Adapter müssen vor der Nutzung in LM Studio zusammengeführt werden",
+          content: "In der Dokumentation von LM Studio haben wir weder LoRA-Training noch eine Option zum Laden eines separaten Adapters gefunden.",
           items: [
-            '1. Laden Sie ein Modell in LM Studio.',
-            '2. Klicken Sie auf **Einstellungen** → **Benchmark** Reiter.',
-            '3. Klicken Sie auf **Run benchmark** - misst Token/Sekunde für Ihre spezifische Hardware.',
-            '4. Ergebnisse zeigen die Basisleistung ohne Chat-Overhead.',
-            'Dies hilft Ihnen, die erwartete Geschwindigkeit vor der Bereitstellung in der Produktion zu verstehen.',
+            "Trainieren Sie den Adapter mit einem Trainingswerkzeug wie Unsloth.",
+            "Wandeln Sie den Adapter mit dem Konvertierungsskript von llama.cpp in GGUF um.",
+            "Führen Sie ihn mit `llama-export-lora` mit dem passenden Basismodell zusammen.",
+            "Importieren Sie die Datei mit `lms import` und laden Sie sie wie jedes andere Modell.",
+            "Verwenden Sie genau das Basismodell, mit dem der Adapter trainiert wurde.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "Speculative Decoding kann Antworten beschleunigen",
+          content: "Ein kleines Entwurfsmodell schlägt Tokens vor, das große Modell prüft sie.",
+          items: [
+            "Das Entwurfsmodell muss dasselbe Vokabular wie das Hauptmodell verwenden.",
+            "Ab dem Power-User-Modus wählen Sie es in der Chat-Seitenleiste unter Speculative Decoding.",
+            "Der Gewinn hängt von Modellpaar und Aufgabe ab; vergleichen Sie Tokens pro Sekunde mit und ohne.",
           ],
         },
-        haeufigeFehler: {
-          id: 'haeufige-fehler',
-          title: 'Häufige Fehler mit LM Studio erweiterten Funktionen',
+        commonMistakes: {
+          id: "common-mistakes",
+          title: "Typische Fehler bremsen das Modell oder verhindern das Laden",
           items: [
-            '**GPU-Zuweisung zu stark reduzieren und Langsamkeit dem Modell zuschreiben.** Wenn Sie GPU auf 10 % stellen, wird die Inferenz 5-10× langsamer, weil sie hauptsächlich auf der CPU läuft. Testen Sie zuerst mit 80%+ GPU-Zuweisung.',
-            '**Kontextfenster über die Modellunterstützung hinaus erweitern.** Modelle haben maximale unterstützte Kontextlängen. Das Erweitern darüber hinaus fügt keine Fähigkeit hinzu; es verschwendet nur VRAM.',
-            '**LoRA-Training in LM Studio erwarten.** Seit April 2026 ist es nicht verfügbar. Verwenden Sie Text-Generation-WebUI oder Trainings-Bibliotheken.',
-            '**Vergessen, dass die API explizit aktiviert sein muss.** Die lokale API ist standardmäßig ausgeschaltet. Aktivieren Sie sie unter Einstellungen → Server.',
+            "**Standardmäßig einen sehr langen Kontext einstellen.** Das belegt Speicher, den vielleicht das Modell selbst braucht.",
+            "**Mehr auslagern, als in den Grafikspeicher passt.** Nutzen Sie die Schätzung oder senken Sie den Offload.",
+            "**Den Server ohne Authentifizierung im Netzwerk freigeben.** Andere im Netz könnten ihn nutzen.",
+            "**Eine LoRA-Datei einzeln laden wollen.** Führen Sie sie zuerst mit dem Basismodell zusammen.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen zu LM Studio erweiterten Funktionen',
+          id: "faq",
+          title: "Häufig gestellte Fragen",
           faqs: [
-            {
-              q: 'Was ist der Unterschied zwischen LM Studio API und Ollama API?',
-              a: 'Beide stellen OpenAI-kompatible Endpunkte zur Verfügung. LM Studio API ist auf localhost:1234, Ollama auf localhost:11434. Beide laufen mit vergleichbarer Geschwindigkeit auf derselben Basis. Wählen Sie das Tool, das Sie lieber chatten möchten.',
-            },
-            {
-              q: 'Kann ich die LM Studio API in der Produktion verwenden?',
-              a: 'Es funktioniert, aber Ollama API ist reifer. LM Studio API ist Beta. Für die Produktion ist Ollama die sicherere Wahl.',
-            },
-            {
-              q: 'Reduziert die Verringerung der GPU-Zuweisung die VRAM-Anforderungen?',
-              a: 'Ja. Eine Verringerung der GPU-Zuweisung auf 50 % halbiert ungefähr die VRAM-Nutzung, aber die Inferenz ist 2-5× langsamer, weil das Modell teilweise auf der CPU läuft.',
-            },
-            {
-              q: 'Wann sollte ich das Kontextfenster erweitern?',
-              a: 'Erweitern Sie das Kontextfenster, wenn Ihr Use Case die Verarbeitung von Dokumenten oder Konversationen länger als der Modell-Standard (üblicherweise 2k-4k Token) erfordert. Für Dokumentenanalyse, Code-Review oder mehrteilige Konversationen werden 8k-16k Kontext empfohlen. Erweitern Sie nur, wenn Sie ausreichend VRAM haben (16GB+ RAM empfohlen).',
-            },
-            {
-              q: 'Welche GPU-Zuweisung sollte ich verwenden?',
-              a: 'Beginnen Sie mit 80 % GPU-Zuweisung für beste Leistung. Wenn Sie andere Anwendungen gleichzeitig nutzen müssen, reduzieren Sie auf 50-70 %. Für Entwicklung mit mehreren Modellen nutzen Sie 40-50 %. Überwachen Sie den VRAM-Verbrauch und passen Sie basierend auf Ihrer Workload an. Gehen Sie nie unter 30 % außer auf eingeschränkter Hardware.',
-            },
-            {
-              q: 'Sollte ich LM Studio API oder Ollama für Produktion nutzen?',
-              a: 'Nutzen Sie Ollama API für Produktionsbereitstellungen. Ollama ist reifer, stabiler und speziell für das Servieren von Modellen ausgelegt. Nutzen Sie LM Studio API für Entwicklung und Tests. Wenn Sie die LM Studio-UI bevorzugen, kann Ollama im Hintergrund laufen, während Sie LM Studio für Chat und Erkundung nutzen.',
-            },
-            {
-              q: 'Welche Quantisierung sollte ich für meine Hardware wählen?',
-              a: 'Q4_K_M ist für die meisten Benutzer die beste Balance: ~40 % weniger VRAM als FP16 mit minimalem Qualitätsverlust. Q5_K_M bietet etwas bessere Qualität mit 25 % weniger VRAM. Für 8GB VRAM nutzen Sie Q4_K_M oder Q3_K_M. Für 16GB+, Q5_K_M oder FP16. Testen Sie ein Modell mit verschiedenen Quantisierungen, um auf Ihrer Hardware zu benchmarken.',
-            },
-            {
-              q: 'Muss ich bei der Verwendung von LM Studio die DSGVO beachten?',
-              a: 'Ja. Da LM Studio Modelle lokal auf Ihrem Computer ausführt, werden alle Daten auf Ihrem Gerät verarbeitet. Dies erfüllt die DSGVO-Anforderungen an Datenschutz durch Design und Datenspeicherung. Sie müssen jedoch Zugriff und Verschlüsselung steuern. Ein Datenschutzbeauftragter sollte Ihre Implementierung überprüfen, insbesondere wenn Sie APIs exponieren.',
-            },
-            {
-              q: 'Ist LM Studio für deutsche Mittelstandsunternehmen geeignet?',
-              a: 'Ja. LM Studio ist ideal für Mittelstandsunternehmen, die lokale KI-Inferenz ohne Abhängigkeit von Cloud-Anbietern wünschen. Es erfüllt BSI-Grundschutz durch vollständig lokale Datenverarbeitung, ist kostenlos und Open-Source für interne Nutzung geeignet. IT-Sicherheit und Compliance-Teams können die lokale Architektur genehmigen, ohne auf Cloud-Dienste zu warten.',
-            },
+            { q: "Unterstützt LM Studio LoRA-Adapter?", a: "In der Dokumentation haben wir keine Option gefunden, einen separaten LoRA-Adapter zu laden oder zu trainieren. Sie können den Adapter mit llama.cpp in das Basismodell einrechnen und die GGUF-Datei importieren." },
+            { q: "Wo sind die GPU-Einstellungen in LM Studio?", a: "In den Ladeeinstellungen, die beim Laden eines Modells erscheinen. Unter My Models lassen sie sich pro Modell als Standard speichern." },
+            { q: "Wie starte ich den API-Server von LM Studio?", a: "Öffnen Sie den Developer-Tab und aktivieren Sie Start server, oder führen Sie lms server start im Terminal aus." },
+            { q: "Welchen Port nutzt die API von LM Studio?", a: "Die Beispiele der Dokumentation nutzen Port 1234. Mit lms server start --port wählen Sie einen anderen." },
+            { q: "Kann LM Studio mehrere Anfragen gleichzeitig bearbeiten?", a: "Ja. Seit Version 0.4.0 verarbeitet die llama.cpp-Engine parallele Anfragen; Max Concurrent Predictions steht standardmäßig auf 4." },
+            { q: "Worin unterscheidet sich die API von LM Studio von der Ollama-API?", a: "Beide bieten OpenAI-kompatible Endpunkte. LM Studio nutzt in den Beispielen Port 1234, Ollama standardmäßig Port 11434." },
+            { q: "Wohin gehört eine selbst heruntergeladene GGUF-Datei?", a: "Führen Sie lms import mit dem Dateipfad aus oder legen Sie sie unter ~/.lmstudio/models/publisher/model/ ab." },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: 'Weiterführende Ressourcen',
+          id: "related-reading",
+          title: "Weiterführende Artikel",
           items: [
-            '[Wie man LM Studio installiert](/de/local-llms/how-to-install-lm-studio) - Vollständige Installationsanleitung für macOS, Windows und Linux.',
-            '[Wie viel VRAM für lokale LLMs](/de/local-llms/how-much-vram-local-llm) - Hardware-Anforderungen und VRAM-Planung für verschiedene Modellgrößen.',
-            '[Lokaler LLM Hardware-Leitfaden](/de/local-llms/local-llm-hardware-guide) - GPU-, CPU- und RAM-Empfehlungen für optimale Leistung.',
-            '[Qwen vs Llama vs Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) - Modellvergleich und Qualitäts-Benchmarks zur Auswahl helfen.',
-            '[Die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding) - Spezialisierte Modell-Rankings für Code-Vervollständigung.',
-            '[How to Install LM Studio](/de/local-llms/how-to-install-lm-studio) - Feature-Vergleich zwischen den zwei beliebtesten Tools.',
-            '[Lokale LLM OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api) - So stellen Sie Ihr lokales Modell als API zur Verfügung.',
-            '[Local LLM Hardware Guide](/de/local-llms/local-llm-hardware-guide) - Alternative Inferenz-Engines und deren Abwägungen.',
+            "[LM Studio installieren](/de/local-llms/how-to-install-lm-studio)",
+            "[Ollama vs LM Studio](/de/local-llms/ollama-vs-lm-studio)",
+            "[OpenAI-kompatible lokale APIs](/de/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui vs vLLM vs llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: 'Quellen',
+          id: "sources",
+          title: "Quellen",
           items: [
-            'LM Studio Dokumentation -- lmstudio.ai/docs',
-            'LM Studio lokaler Server (Beta) -- lmstudio.ai/docs/local-server/overview',
-            'OpenAI API Kompatibilität -- platform.openai.com/docs/api-reference',
-            'BSI Grundschutz Kataloge -- bsi.bund.de/grundschutz',
-            'DSGVO Datenschutz durch Design -- eur-lex.europa.eu/eli/reg/2016/679',
-          ],
-        },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Was ist der Unterschied zwischen LM Studio API und Ollama API?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Beide stellen OpenAI-kompatible Endpunkte zur Verfügung. LM Studio API ist auf localhost:1234, Ollama auf localhost:11434. Beide laufen mit vergleichbarer Geschwindigkeit auf derselben Basis. Wählen Sie das Tool, das Sie lieber chatten möchten.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Kann ich die LM Studio API in der Produktion verwenden?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Es funktioniert, aber Ollama API ist reifer. LM Studio API ist Beta. Für die Produktion ist Ollama die sicherere Wahl.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Reduziert die Verringerung der GPU-Zuweisung die VRAM-Anforderungen?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja. Eine Verringerung der GPU-Zuweisung auf 50 % halbiert ungefähr die VRAM-Nutzung, aber die Inferenz ist 2-5× langsamer, weil das Modell teilweise auf der CPU läuft.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Muss ich bei der Verwendung von LM Studio die DSGVO beachten?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja. Da LM Studio Modelle lokal auf Ihrem Computer ausführt, werden alle Daten auf Ihrem Gerät verarbeitet. Dies erfüllt die DSGVO-Anforderungen an Datenschutz durch Design und Datenspeicherung. Sie müssen jedoch Zugriff und Verschlüsselung steuern. Ein Datenschutzbeauftragter sollte Ihre Implementierung überprüfen.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Ist LM Studio für deutsche Mittelstandsunternehmen geeignet?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja. LM Studio ist ideal für Mittelstandsunternehmen, die lokale KI-Inferenz ohne Abhängigkeit von Cloud-Anbietern wünschen. Es erfüllt BSI-Grundschutz durch vollständig lokale Datenverarbeitung und ist kostenlos und Open-Source.',
-            },
-          },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Wie man GPU-Speicher und Kontextfenster in LM Studio konfiguriert',
-        description: 'Schritt-für-Schritt-Anleitung zur Optimierung der GPU-Speicherzuweisung, Kontextlänge, API-Setup, Batch-Inferenz und Benchmarking in LM Studio.',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'de',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'GPU-Speicherzuweisung konfigurieren',
-            text: 'Öffnen Sie Einstellungen (Zahnradsymbol unten links), finden Sie den GPU-Beschleunigungsschieber (Standard: 100 %), und schieben Sie zu Ihrer gewünschten Zuweisung (z. B. 50 % zum Freigeben von GPU für andere Apps). Klicken Sie auf Neu starten, um Änderungen zu übernehmen.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Kontextfenster erweitern',
-            text: 'Öffnen Sie Einstellungen → Server, suchen Sie das Feld Kontextlänge (Standard: integrierte Modellgrenze), erhöhen Sie auf 4k, 8k, 16k oder 32k je nach Modellunterstützung. Eine Verdoppelung der Kontextlänge verdoppelt die VRAM-Nutzung.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Lokale API von LM Studio aktivieren',
-            text: 'Öffnen Sie Einstellungen → Server, aktivieren Sie "Enable local API server", API läuft unter http://localhost:1234/v1. Verwenden Sie es mit OpenAI Python SDK, indem Sie base_url auf localhost:1234/v1 setzen.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Batch-Inferenz via API ausführen',
-            text: 'Verwenden Sie OpenAI Python SDK in einer Schleife, um mehrere Aufforderungen nacheinander zu senden. Jede Antwort wird an eine Ergebnisliste angehängt, dann in JSON speichern.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'Modellgeschwindigkeit benchmarken',
-            text: 'Laden Sie ein Modell, klicken Sie auf Einstellungen → Benchmark-Reiter, klicken Sie auf Run benchmark. Ergebnisse zeigen Token/Sekunde für Ihre Hardware ohne Chat-Overhead.',
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LM Studio erweiterte Funktionen 2026: GPU-Einstellungen, LoRA und Fine-Tuning',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'de',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'LM Studio hat erweiterte Einstellungen im Register Einstellungen → Server (GPU-Optionen, Kontextlänge).' },
-          { '@type': 'ListItem', position: 2, name: 'GPU-Speicher kann manuell von 10 % bis 100 % des VRAM eingestellt werden - niedrigere Werte geben GPU für andere Anwendungen frei.' },
-          { '@type': 'ListItem', position: 3, name: 'Das Kontextfenster (Anzahl der Token, die das Modell verarbeiten kann) kann bis zu den Modellgrenzen erweitert werden, verbraucht aber mehr VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'Lokale API (Beta) stellt OpenAI-kompatible Endpunkte unter localhost:1234 zur Verfügung.' },
-          { '@type': 'ListItem', position: 5, name: 'Seit April 2026 ist LoRA Fine-Tuning nicht in LM Studio integriert; verwenden Sie Text-Generation-WebUI oder Trainings-Skripte.' },
-        ],
-        regionalContext: {
-          title: 'Regionale Adoption und Compliance-Kontext',
-          content: [
-            '**Deutsche Unternehmen wählen lokale LLM-Tools basierend auf DSGVO-Compliance-Fähigkeiten aus.** Tools, die Daten vollständig lokal verarbeiten (Ollama, LM Studio, llama.cpp), erfüllen DSGVO-Anforderungen an Datenspeicherung standardmäßig. Organisationen in Deutschland bevorzugen Tools ohne Telemetrie, ohne Cloud-Sync und mit Air-Gapped-Bereitstellungsunterstützung. Mittelstandsunternehmen evaluieren Tools gegen BSI-Grundschutz-Kataloge für IT-Sicherheit. PromptQuorum verbindet sich mit lokalen Tool-Endpunkten, ohne Daten über externe Server zu leiten.',
-            '**DSGVO Artikel 28 Anforderungen:** Bei der Bereitstellung als Dienst müssen Datenverarbeitungsverträge (AVV) vorhanden sein. LM Studio als Open-Source-Tool für interne Nutzung erfordert keinen Vertrag. Externe API-Exposition erfordert Zugriffskontrolle und Audit-Logging nach BSI-Standard.',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
     },
     fr: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-fr.webp',
-      title: 'LM Studio : Fonctionnalités avancées 2026 (Paramètres GPU, LoRA et Fine-Tuning)',
-      seoTitle: 'LM Studio 2026 : GPU, fenêtre de contexte et API locale',
-      intro: '**Activez l\'API locale (localhost:1234), configurez la mémoire GPU pour votre matériel, étendez la fenêtre de contexte si nécessaire. Ignorez LoRA--utilisez plutôt Text-Generation-WebUI.** Les paramètres avancés de LM Studio vous permettent d\'optimiser pour les charges de travail en production, libérer le VRAM pour d\'autres applications et intégrer avec les outils externes via les points de terminaison REST.',
-      metaDescription: 'Configurez la mémoire GPU, les fenêtres de contexte, API locale. Utilisez API pour la production, pas pour le fine-tuning. Décisions étape par étape pour tous les cas d\'usage.',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-fr.webp",
+      title: "Réglages avancés de LM Studio : GPU, serveur API et LoRA",
+      seoTitle: "Réglages avancés LM Studio : GPU, serveur API et LoRA",
+      intro: "LM Studio est une application de bureau pour exécuter des modèles de langage en local, avec plus de réglages que la fenêtre de discussion ne le laisse penser. Ce guide couvre le déchargement GPU, la longueur de contexte, le serveur API local, les requêtes parallèles, le décodage spéculatif et les adaptateurs LoRA.",
+      metaDescription: "Réglages avancés de LM Studio : déchargement GPU, longueur de contexte, serveur API local sur le port 1234, requêtes parallèles et adaptateurs LoRA.",
       publishDate: '2026-04-04',
-      readTime: '9 min de lecture',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Les réglages les plus importants de LM Studio sont le déchargement GPU et la longueur de contexte, qui déterminent si un modèle tient en mémoire. Le serveur API local se lance depuis l’onglet Developer et peut traiter plusieurs requêtes en parallèle.**",
+      readTime: '5 min de lecture',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio fonctionnalités avancées',
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Réglages avancés LM Studio : GPU, serveur API et LoRA",
+        "description": "Réglages avancés de LM Studio : déchargement GPU, longueur de contexte, serveur API local sur le port 1234, requêtes parallèles et adaptateurs LoRA.",
+        "url": "https://www.promptquorum.com/fr/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "fr"
+      },
+      howToSchema: {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Le serveur API local relie d’autres applications à votre modèle",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Ouvrir l’onglet Developer",
+            "text": "Téléchargez d’abord un modèle, puis passez à l’onglet Developer dans LM Studio."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Démarrer le serveur",
+            "text": "Activez l’interrupteur Start server, ou lancez `lms server start` dans un terminal."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Connecter votre application",
+            "text": "Indiquez http://localhost:1234/v1 comme URL de base dans votre client OpenAI."
+          }
+        ]
+      },
+      faqSchema: {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "LM Studio prend-il en charge les adaptateurs LoRA ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nous n’avons trouvé dans la documentation aucune option pour charger ou entraîner un adaptateur LoRA séparé. Vous pouvez le fusionner avec son modèle de base avec llama.cpp puis importer le fichier GGUF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où sont les réglages GPU dans LM Studio ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dans les paramètres affichés au chargement d’un modèle. Vous pouvez les enregistrer par modèle dans My Models."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment démarrer le serveur API de LM Studio ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ouvrez l’onglet Developer et activez Start server, ou lancez lms server start dans un terminal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quel port utilise l’API de LM Studio ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les exemples de la documentation utilisent le port 1234. Vous pouvez en choisir un autre avec lms server start --port."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM Studio peut-il traiter plusieurs requêtes à la fois ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes parallèles ; Max Concurrent Predictions vaut 4 par défaut."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle différence entre l’API de LM Studio et celle d’Ollama ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les deux offrent des points d’accès compatibles OpenAI. LM Studio utilise le port 1234 dans ses exemples, Ollama le port 11434 par défaut."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où placer un fichier GGUF téléchargé soi-même ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lancez lms import avec le chemin du fichier, ou placez-le sous ~/.lmstudio/models/publisher/model/."
+            }
+          }
+        ]
+      },
       toc: [
-        { label: 'Points clés', anchor: '#points-cles' },
-        { label: 'Que sont les fonctionnalités avancées ?', anchor: '#que-sont' },
-        { label: 'Que pouvez-vous faire ?', anchor: '#que-faire' },
-        { label: 'Résumé rapide', anchor: '#resume-rapide' },
-        { label: 'Décisions rapides', anchor: '#decisions-rapides' },
-        { label: 'Quelles fonctionnalités comptent vraiment ?', anchor: '#fonctionnalites-importantes' },
-        { label: 'Quand NE PAS utiliser les fonctionnalités avancées ?', anchor: '#quand-ne-pas' },
-        { label: 'Configuration mémoire GPU', anchor: '#gpu-memoire' },
-        { label: 'Ajustement fenêtre de contexte', anchor: '#fenetre-contexte' },
-        { label: 'API locale LM Studio (Beta)', anchor: '#api-locale' },
-        { label: 'LoRA et fine-tuning', anchor: '#lora-finetuning' },
-        { label: 'Inférence batch', anchor: '#inference-batch' },
-        { label: 'Benchmarking performance', anchor: '#benchmarking' },
-        { label: 'Erreurs courantes', anchor: '#erreurs-courantes' },
-        { label: 'Questions fréquentes', anchor: '#faq' },
-        { label: 'Ressources connexes', anchor: '#ressources' },
-        { label: 'Sources', anchor: '#sources' },
+        { label: "L’essentiel", anchor: "#key-takeaways" },
+        { label: "Le déchargement GPU fixe la part du modèle exécutée sur la carte graphique", anchor: "#gpu-memory" },
+        { label: "La longueur de contexte échange de la mémoire contre des échanges plus longs", anchor: "#context-window" },
+        { label: "Le serveur API local relie d’autres applications à votre modèle", anchor: "#local-api" },
+        { label: "Les requêtes parallèles remplacent la file d’attente", anchor: "#parallel-requests" },
+        { label: "Vidéo : Claude Code avec LM Studio sur son propre matériel", anchor: "#video-walkthrough" },
+        { label: "Les adaptateurs LoRA doivent être fusionnés avant d’être utilisés dans LM Studio", anchor: "#lora-finetuning" },
+        { label: "Le décodage spéculatif peut accélérer les réponses", anchor: "#speed" },
+        { label: "Les erreurs courantes ralentissent le modèle ou empêchent son chargement", anchor: "#common-mistakes" },
+        { label: "Questions fréquentes", anchor: "#faq" },
+        { label: "À lire aussi", anchor: "#related-reading" },
+        { label: "Sources", anchor: "#sources" },
       ],
       sections: {
-        pointsCles: {
-          id: 'points-cles',
+        tldr: {
+          id: "key-takeaways",
+          title: "L’essentiel",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'تشمل الميزات المتقدمة لـ LM Studio للمطورين إعداد ذاكرة GPU، وضبط نافذة السياق، وخادم API محلي متوافق مع OpenAI، والقدرة على تحميل محوّلات LoRA مدرّبة مسبقاً -- رغم أن تدريب LoRA نفسه غير مدمج.' },
-            { type: 'plain-terms', text: 'إلى جانب نافذة المحادثة، يمتلك LM Studio إعدادات موجهة للمطورين: مقدار ما يعمل من النموذج على GPU لديك، ومدة تذكّره للمحادثة، وخادم API محلي يمكن لتطبيقات أخرى الاتصال به. يمكنه أيضاً تحميل محوّل LoRA دربه شخص آخر، لكن لا يمكنك تدريب واحد من داخل LM Studio نفسه -- ما زال ذلك يتطلب أداة منفصلة.' },
+            { type: "one-sentence", text: "LM Studio permet de régler le déchargement GPU et le contexte pour chaque modèle, de servir des modèles via une API compatible OpenAI et de traiter des requêtes en parallèle ; sa documentation ne décrit ni entraînement ni chargement d’adaptateurs LoRA." },
+            { type: "plain-terms", text: "Au-delà de la discussion, vous décidez quelle part du modèle tourne sur la carte graphique, combien de texte il garde en vue, et vous laissez d’autres programmes de votre ordinateur l’utiliser." },
           ],
           items: [
-            'LM Studio offre des paramètres avancés : Paramètres → Serveur (options GPU, longueur contexte).',
-            'La mémoire GPU est réglable de 10 % à 100 % du VRAM - les valeurs basses libèrent GPU pour autres apps.',
-            'La fenêtre de contexte s\'étend jusqu\'aux limites du modèle, mais consomme plus de VRAM.',
-            'L\'API locale (Beta) expose des points de terminaison compatibles OpenAI sur localhost:1234.',
-            'Depuis avril 2026, le fine-tuning LoRA n\'est pas intégré ; utilisez Text-Generation-WebUI ou scripts.',
+            "Le déchargement GPU fixe la part du modèle exécutée sur la carte graphique ; le reste tourne plus lentement sur le processeur.",
+            "Un contexte plus long demande plus de mémoire.",
+            "Le serveur API se lance depuis l’onglet Developer ou avec `lms server start` ; les exemples de la documentation utilisent le port 1234.",
+            "Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes en parallèle (4 par défaut).",
+            "Nous n’avons trouvé ni entraînement ni chargement d’adaptateur LoRA dans la documentation ; fusionnez d’abord l’adaptateur avec le modèle.",
           ],
         },
-        faitRapides: {
-          title: 'Faits rapides : Métriques de performance LM Studio',
+        gpuMemory: {
+          id: "gpu-memory",
+          title: "Le déchargement GPU fixe la part du modèle exécutée sur la carte graphique",
+          content: "Il se règle au chargement du modèle, dans les paramètres de chargement ou en ligne de commande.",
           items: [
-            '**Mémoire GPU :** Réglable de 10 % à 100 % du VRAM ; allocation 50 % réduit VRAM d\'environ moitié',
-            '**Fenêtre contexte :** Extensible de défaut modèle à 4k, 8k, 16k ou 32k tokens ; contexte 2× = VRAM 2×',
-            '**Impact quantification :** Q4_K_M utilise ~40 % moins VRAM que FP16 avec <1 % perte qualité',
-            '**Latence API :** API locale testée à 120-180ms pour Llama 3.2 3B, 280-420ms pour 7B, 680-950ms pour 13B (RTX 3080)',
-            '**Traitement batch :** Via boucle API, atteint 8-12 tokens/sec de débit par requête simultanée',
-            '**Allocation GPU :** En dessous de 50 %, la vitesse peut réduire 5-10× (surcharge CPU fallback)',
+            "**Le déchargement complet** est généralement le plus rapide si le modèle et son contexte tiennent dans la mémoire vidéo.",
+            "**Le déchargement partiel** permet un modèle plus grand, avec certaines couches sur le processeur. La vitesse baisse.",
+            "**Valeurs par défaut par modèle :** ouvrez My Models, cliquez sur l’engrenage à côté du modèle et enregistrez vos réglages.",
+            "**CPU Thread Pool Size**, dans les réglages avancés, fixe le nombre de threads du processeur pour la partie qui n’est pas sur le GPU.",
+            "**Estimez d’abord :** `--estimate-only` affiche la mémoire attendue sans charger le modèle.",
           ],
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
-        queSontFonctionnalites: {
-          id: 'que-sont',
-          title: 'Que sont les fonctionnalités avancées LM Studio ?',
-          content: 'Les fonctionnalités avancées LM Studio sont des options de configuration et outils pour optimiser la performance modèle, gérer les ressources et personnaliser les workflows LLM au-delà de l\'interface chat. Ces fonctionnalités offrent capacités niveau développeur : gestion mémoire GPU, optimisation fenêtre contexte, APIs compatibles OpenAI et intégration pipelines fine-tuning.',
-        },
-        quePouvezVousFaire: {
-          id: 'que-faire',
-          title: 'Que pouvez-vous vraiment faire avec les fonctionnalités avancées LM Studio ?',
+        contextWindow: {
+          id: "context-window",
+          title: "La longueur de contexte échange de la mémoire contre des échanges plus longs",
+          content: "La longueur de contexte est le nombre de tokens que le modèle peut prendre en compte à la fois.",
           items: [
-            '**Améliorer vitesse inférence** - Ajustez allocation GPU, paramètres quantification, traitement batch pour obtenir génération tokens plus rapide et latence réduite.',
-            '**Activer workflows multi-modèles** - Chargez plusieurs modèles simultanément, basculez rapidement entre modèles et routez différentes tâches vers différents modèles.',
-            '**Optimiser utilisation mémoire** - Contrôlez allocation VRAM par modèle, étendez ou limitez longueur contexte et gérez ressources système pour multitâche.',
-            '**Créer APIs de production** - Exposez modèles locaux via points de terminaison REST compatibles OpenAI pour intégration transparente avec applications existantes.',
-            '**Fine-tuner modèles localement** - Utilisez inférence batch et modes API pour préparation données et boucles d\'entraînement sans upload cloud.',
+            "Réglez-la dans les paramètres de chargement ou avec `--context-length`.",
+            "Une valeur plus élevée demande plus de mémoire ; un modèle qui tenait auparavant peut déborder sur le processeur.",
+            "Chaque modèle a un maximum, indiqué sur sa fiche.",
+            "Commencez à 8 192 tokens et augmentez seulement si vos documents ou votre code l’exigent.",
           ],
         },
-        resumeRapide: {
-          id: 'resume-rapide',
-          title: 'Résumé rapide',
-          content: 'Les fonctionnalités avancées améliorent performance et contrôle :',
-          items: [
-            '**Domaines clés** : optimisation mémoire, batching, quantification, longueur contexte, gestion modèles',
-            '**Idéal pour** : utilisateurs avancés, développeurs, déploiements production',
-            '**Exemples concrets** :',
-          ],
+        localApi: {
+          id: "local-api",
+          title: "Le serveur API local relie d’autres applications à votre modèle",
+          content: "LM Studio expose des points d’accès compatibles OpenAI (modèles, chat completions, completions, embeddings, responses) et aussi compatibles Anthropic.",
           numberedItems: [
-            'Augmentez taille batch → débit supérieur (plus tokens/sec)',
-            'Sélectionnez quantification → moins VRAM (Q4_K_M utilise ~40 % moins que FP16)',
-            'Étendez longueur contexte → meilleur raisonnement documents longs (mais 2× contexte = 2× VRAM)',
-            'Ajustez curseur GPU → libérez VRAM pour autres apps (50 % GPU = 50 % VRAM utilisé)',
+            "Ouvrir l’onglet Developer: Téléchargez d’abord un modèle, puis passez à l’onglet Developer dans LM Studio.",
+            "Démarrer le serveur: Activez l’interrupteur Start server, ou lancez `lms server start` dans un terminal.",
+            "Connecter votre application: Indiquez http://localhost:1234/v1 comme URL de base dans votre client OpenAI.",
           ],
-                },
-        decisionsRapides: {
-          id: 'decisions-rapides',
-          title: 'Décisions rapides : Quelles fonctionnalités devrais-je utiliser ?',
           items: [
-            '✅ **Utilisez Configuration mémoire GPU si :**\n- Voulez libérer VRAM pour autres apps\n- Effectuez des benchmarks de différents paramétrages\n→ Recommandé : Commencez à 80%, baissez seulement si nécessaire',
-            '✅ **Utilisez Extension fenêtre contexte si :**\n- Use case nécessite 8k+ tokens\n- Avez 16GB+ VRAM\n→ Recommandé : Testez d\'abord avec standard modèle',
-            '✅ **Utilisez API locale si :**\n- Construisez applications production\n- Besoin d\'intégration avec Python/JavaScript\n→ Recommandé : Utilisez plutôt que chat pour déploiements',
-            '❌ **Ignorez LoRA Fine-Tuning dans LM Studio :**\n- Pas encore implémenté (avril 2026)\n- Utilisez Text-Generation-WebUI à la place\n→ Recommandé : Changez d\'outils pour workflows d\'entraînement',
+            "Par défaut, le serveur n’écoute que sur votre ordinateur (127.0.0.1).",
+            "Si vous l’ouvrez au réseau, activez l’authentification, comme le recommande la documentation.",
+            "Pour les machines sans écran, LM Studio propose le démon llmster.",
           ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
         },
-        fonctionnalitesImportantes: {
-          id: 'fonctionnalites-importantes',
-          itemHeadings: true,
-          title: 'Quelles fonctionnalités LM Studio comptent vraiment ?',
-          content: 'Toutes les fonctionnalités avancées ne sont pas pertinentes pour chaque utilisateur. Votre niveau compétence et cas usage déterminent quelles fonctionnalités ajuster.',
-          rows: [
-            {
-              'Niveau': 'Débutants',
-              'Concentrez-vous sur': 'Sélection modèle + chat',
-              'Ignorez': 'Quantification, contexte, batching, allocation GPU',
-              'Recommandation': 'Téléchargez Llama 3.2 3B, Qwen3 8B ou Mistral Small, commencez à chatter. Laissez tous les paramètres par défaut. L\'app gère ressources pour vous.',
-              'Pourquoi': 'Modifier paramètres sans compréhension cause crashes, erreurs CUDA ou ralentissements inattendus.',
-            },
-            {
-              'Niveau': 'Intermédiaires',
-              'Concentrez-vous sur': 'Quantification + contexte',
-              'Ignorez': 'Inférence batch, fine-tuning, allocation GPU personnalisée',
-              'Recommandation': 'Ajustez quantification (Q4_K_M vs Q5_K_M) sur Llama 3.2 3B, Qwen3 8B ou Phi-3.5 14B selon VRAM. Étendez contexte à 4k-8k si machine a 16+ GB RAM. Testez un changement à la fois.',
-              'Pourquoi': 'Quantification impacte directement compromis qualité-vitesse. Contexte permet travailler documents plus longs. Plus grand impact.',
-            },
-            {
-              'Niveau': 'Avancés',
-              'Concentrez-vous sur': 'Allocation GPU + batch + mode API',
-              'Ignorez': 'Rien - vous comprenez compromis et testez systématiquement',
-              'Recommandation': 'Ajustez curseur GPU, utilisez batch pour débit, activez API locale pour intégration outils. Benchmarkez configurations différentes et documentez résultats.',
-              'Pourquoi': 'À ce niveau, vous optimisez workflows production, vitesse inférence ou déploiements ressources limitées. Petits ajustements cumulent.',
-            },
-          ],
-          columns: ['Niveau', 'Concentrez-vous sur', 'Ignorez', 'Recommandation', 'Pourquoi'],
-        },
-        quandNePas: {
-          id: 'quand-ne-pas',
-          title: 'Quand NE PAS utiliser les fonctionnalités avancées',
-          content: 'Les fonctionnalités avancées peuvent causer instabilité, crashes ou comportements inattendus. Sachez quand les éviter.',
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "Les requêtes parallèles remplacent la file d’attente",
+          content: "Depuis LM Studio 0.4.0, plusieurs requêtes adressées au même modèle peuvent être traitées ensemble (continuous batching).",
           items: [
-            '**Si nouveau aux LLMs locaux :** Votre priorité est comprendre modèles, pas les optimiser. Utilisez 1-2 semaines paramètres défaut avant de toucher. Optimisation prématurée cause confusion.',
-            '**Si paramètres défaut fonctionnent :** Si modèle charge, chat répond vite et contexte suffit, ne changez rien. L\'adage s\'applique : \"Si ce n\'est pas cassé, ne le réparez pas.\"',
-            '**Si stabilité plus importante que performance :** En production (API, inférence plannifiée, mode headless), gardez paramètres conservateurs. Gain 10 % performance est inutile si crash après 12h.',
-            '**Si pas de temps pour benchmarking :** Fonctionnalités aident seulement si testées systématiquement. Changez une variable, testez, mesurez, enregistrez, puis continuez.',
-            '**Si erreurs CUDA ou mémoire :** Ne réduisez pas allocation GPU. Réduisez à 50 %, redémarrez, testez plus petit modèle (3B vs 7B). Erreurs indiquent limites ressources.',
+            "Réglez **Max Concurrent Predictions** dans les paramètres avancés ; la valeur par défaut est 4.",
+            "La documentation l’indique pour le moteur llama.cpp, avec une prise en charge de MLX annoncée.",
+            "Utile pour les traitements par lots et les agents. Chaque réponse peut arriver plus lentement quand elles sont nombreuses.",
           ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
         },
-        gpuMemoire: {
-          id: 'gpu-memoire',
-          title: 'Comment configurer mémoire GPU dans LM Studio ?',
-          content: 'LM Studio contrôle combien VRAM le modèle utilise. Pour besoins VRAM par modèle, voir [How Much VRAM for Local LLMs](/fr/local-llms/how-much-vram-local-llm):',
-          items: [
-            '1. Cliquez **Paramètres** (icône engrenage bas-gauche).',
-            '2. Trouvez curseur **Accélération GPU** (défaut : 100 %).',
-            '3. Réglez à 50 % si vous voulez que GPU utilise 50 % VRAM, libérant reste pour autres apps.',
-            '4. Allocation GPU basse = inférence lente, mais plus de marge pour apps simultanées.',
-            '5. Cliquez **Redémarrer** pour appliquer changements.',
-          ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'Compromis d\'allocation GPU dans LM Studio : 100 % et 80 % tournent près de la vitesse de base, 50 % est 2 à 5× plus lent, 10 % est 5 à 10× plus lent -- 80 % est le point de départ recommandé.',
-        },
-        fenetrContexte: {
-          id: 'fenetre-contexte',
-          title: 'Comment étendre la fenêtre de contexte ?',
-          content: 'La fenêtre contexte est nombre maximum de tokens (texte) que le modèle lit. L\'étendre permet conversations plus longues mais utilise plus VRAM. Pour limites contexte par modèle, voir comparaison [Qwen vs Llama vs Mistral](/fr/local-llms/qwen-vs-llama-vs-mistral).',
-          items: [
-            '1. Ouvrez Paramètres → Serveur.',
-            '2. Cherchez **Longueur contexte** (défaut : limite modèle intégrée).',
-            '3. Augmentez à 4k, 8k, 16k ou 32k (selon support modèle).',
-            '4. Doubler contexte double approximativement VRAM utilisé.',
-            '5. Testez contexte étendu : démarrez chat et fournissez prompts longs.',
-          ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'Mise à l\'échelle VRAM de la fenêtre de contexte dans LM Studio : 4K tokens utilise ~2 Go de cache KV, 8K ~4 Go, 16K ~8 Go, 32K ~16 Go -- au-delà de 16K, un GPU de 24 Go+ est généralement nécessaire.',
-        },
-        apiLocale: {
-          id: 'api-locale',
-          title: 'Comment activer l\'API locale LM Studio (Beta) ?',
-          content: 'L\'API locale LM Studio (Beta depuis avril 2026) imite l\'API OpenAI. Pour plus sur setup API locale et alternatives, voir [Local LLM OpenAI-Compatible API](/fr/local-llms/local-llm-openai-compatible-api):',
-          codeBlock: '# 1. Ouvrez LM Studio Paramètres → Serveur\n# 2. Activez "Enable local API server"\n# 3. API tourne sur http://localhost:1234/v1\n\n# 4. Utilisez comme Ollama:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="pas-requis"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Bonjour"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        videoWalkthrough: {
+          id: "video-walkthrough",
+          title: "Vidéo : Claude Code avec LM Studio sur son propre matériel",
+          content: "Dans cette vidéo de la communauté, un développeur fait tourner Claude Code avec un modèle Qwen sur sa machine GPU et y accède depuis un MacBook via LM Link. C’est une vidéo tierce, pas un test de notre part.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: 'Pouvez-vous fine-tuner des modèles avec LM Studio ?',
-          content: [
-            '**Depuis avril 2026, le fine-tuning LoRA n\'est pas intégré.** Pour fine-tuning, utilisez :',
-            '- **Text-Generation-WebUI** (plus facile pour LoRA)',
-            '- **LLaMA-Factory** (avancé, production)',
-            '- **unsloth** (plus rapide, optimal pour VRAM)',
-            'LM Studio convient pour appliquer adaptateurs LoRA pré-entraînés, pas pour en entraîner de nouveaux. Versions futures peuvent ajouter training LoRA.',
-          ],
-        },
-        inferenceBatch: {
-          id: 'inference-batch',
-          title: 'Comment exécuter l\'inférence batch dans LM Studio ?',
-          content: [
-            '**L\'inférence batch traite plusieurs prompts sans attendre réponses.** LM Studio n\'a pas mode batch intégré, mais vous pouvez le simuler via API ou boucle Python :',
-          ],
-          codeBlock: '# Python: inférence batch via API LM Studio\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "Que est 2+2?",\n  "Expliquez l\'informatique quantique",\n  "Comment fonctionnent les transformers?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: 'Comment benchmarker vitesse modèle dans LM Studio ?',
-          content: 'LM Studio inclut un outil benchmark intégré :',
+          id: "lora-finetuning",
+          title: "Les adaptateurs LoRA doivent être fusionnés avant d’être utilisés dans LM Studio",
+          content: "Nous n’avons trouvé dans la documentation de LM Studio ni entraînement LoRA ni option pour charger un adaptateur séparé.",
           items: [
-            '1. Chargez un modèle dans LM Studio.',
-            '2. Cliquez **Paramètres** → onglet **Benchmark**.',
-            '3. Cliquez **Run benchmark** - mesure tokens/seconde pour votre hardware.',
-            '4. Résultats montrent performance baseline sans overhead chat.',
-            'Cela aide comprendre vitesse attendue avant déploiement production.',
+            "Entraînez l’adaptateur avec un outil comme Unsloth.",
+            "Convertissez-le en GGUF avec le script de conversion de llama.cpp.",
+            "Fusionnez-le avec le modèle de base correspondant avec `llama-export-lora`.",
+            "Importez le fichier avec `lms import` et chargez-le comme un autre modèle.",
+            "Utilisez exactement le modèle de base sur lequel l’adaptateur a été entraîné.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "Le décodage spéculatif peut accélérer les réponses",
+          content: "Un petit modèle brouillon propose des tokens et le grand modèle les vérifie.",
+          items: [
+            "Le modèle brouillon doit utiliser le même vocabulaire que le modèle principal.",
+            "En mode Power User ou supérieur, choisissez-le sous Speculative Decoding dans la barre latérale.",
+            "Le gain dépend du couple de modèles et de la tâche ; comparez les tokens par seconde avec et sans.",
           ],
         },
-        erreursCourantes: {
-          id: 'erreurs-courantes',
-          title: 'Erreurs courantes avec les fonctionnalités avancées LM Studio',
+        commonMistakes: {
+          id: "common-mistakes",
+          title: "Les erreurs courantes ralentissent le modèle ou empêchent son chargement",
           items: [
-            '**Réduire allocation GPU trop et blâmer modèle.** Allocation 10 % rend inférence 5-10× lente (CPU fallback). Testez d\'abord 80%+ GPU.',
-            '**Étendre fenêtre contexte au-delà du support modèle.** Les modèles ont limites contexte max. Dépasser cela ne gagne rien, gaspille juste VRAM.',
-            '**Attendre training LoRA dans LM Studio.** Pas disponible avril 2026. Utilisez Text-Generation-WebUI ou librairies training.',
-            '**Oublier que API demande activation explicite.** API locale est désactivée par défaut. Activez dans Paramètres → Serveur.',
+            "**Fixer un contexte très long par défaut.** Il occupe une mémoire dont le modèle peut avoir besoin.",
+            "**Décharger plus que la mémoire vidéo ne contient.** Utilisez l’estimation ou réduisez la valeur.",
+            "**Ouvrir le serveur au réseau sans authentification.** D’autres personnes du réseau pourraient l’utiliser.",
+            "**Charger un fichier LoRA seul.** Fusionnez-le d’abord avec le modèle de base.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'Questions fréquemment posées sur LM Studio',
+          id: "faq",
+          title: "Questions fréquentes",
           faqs: [
-            {
-              q: 'Quelle est la différence entre API LM Studio et API Ollama ?',
-              a: 'Les deux exposent des points de terminaison compatibles OpenAI. API LM Studio sur localhost:1234, Ollama sur localhost:11434. Les deux fonctionnent à des vitesses comparables sur la même base. Choisissez l\'outil que vous préférez.',
-            },
-            {
-              q: 'Puis-je utiliser API LM Studio en production ?',
-              a: 'Oui, mais API Ollama est plus mature. API LM Studio est Beta. Pour production, Ollama est le choix plus sûr.',
-            },
-            {
-              q: 'Réduire allocation GPU réduit-il besoins VRAM ?',
-              a: 'Oui. Réduire allocation à 50 % divise par deux VRAM approximativement, mais inférence est 2-5× lente car modèle tourne partiellement sur CPU.',
-            },
-            {
-              q: 'Quand dois-je augmenter la fenêtre de contexte ?',
-              a: 'Augmentez la fenêtre contexte si votre cas d\'usage demande traiter documents ou conversations plus longs que défaut modèle (typiquement 2k-4k tokens). Pour analyse documents, revue code ou conversations multi-tours, 8k-16k contexte recommandé. Augmentez seulement si VRAM suffisant (16GB+ RAM recommandé).',
-            },
-            {
-              q: 'Quelle allocation GPU dois-je utiliser ?',
-              a: 'Commencez à 80 % allocation GPU pour meilleure performance. Si besoin exécuter autres applications simultanément, réduisez à 50-70 %. Pour développement avec modèles multiples, utilisez 40-50 %. Surveillez consommation VRAM et ajustez selon workload. Ne descendez jamais sous 30 % sauf hardware limité.',
-            },
-            {
-              q: 'Dois-je utiliser API LM Studio ou Ollama pour production ?',
-              a: 'Utilisez API Ollama pour déploiements production. Ollama plus mature, stable et conçu pour servir modèles. Utilisez API LM Studio pour développement et tests. Si vous préférez UI LM Studio, Ollama peut tourner arrière-plan tandis que vous utilisez LM Studio pour chat et exploration.',
-            },
-            {
-              q: 'Quelle quantification dois-je choisir pour mon hardware ?',
-              a: 'Q4_K_M meilleur équilibre pour plupart utilisateurs : ~40 % moins VRAM que FP16 avec perte qualité minimale. Q5_K_M offre qualité légèrement meilleure avec 25 % moins VRAM. Pour 8GB VRAM, utilisez Q4_K_M ou Q3_K_M. Pour 16GB+, Q5_K_M ou FP16. Testez un modèle avec différentes quantifications pour benchmarker sur votre hardware.',
-            },
+            { q: "LM Studio prend-il en charge les adaptateurs LoRA ?", a: "Nous n’avons trouvé dans la documentation aucune option pour charger ou entraîner un adaptateur LoRA séparé. Vous pouvez le fusionner avec son modèle de base avec llama.cpp puis importer le fichier GGUF." },
+            { q: "Où sont les réglages GPU dans LM Studio ?", a: "Dans les paramètres affichés au chargement d’un modèle. Vous pouvez les enregistrer par modèle dans My Models." },
+            { q: "Comment démarrer le serveur API de LM Studio ?", a: "Ouvrez l’onglet Developer et activez Start server, ou lancez lms server start dans un terminal." },
+            { q: "Quel port utilise l’API de LM Studio ?", a: "Les exemples de la documentation utilisent le port 1234. Vous pouvez en choisir un autre avec lms server start --port." },
+            { q: "LM Studio peut-il traiter plusieurs requêtes à la fois ?", a: "Oui. Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes parallèles ; Max Concurrent Predictions vaut 4 par défaut." },
+            { q: "Quelle différence entre l’API de LM Studio et celle d’Ollama ?", a: "Les deux offrent des points d’accès compatibles OpenAI. LM Studio utilise le port 1234 dans ses exemples, Ollama le port 11434 par défaut." },
+            { q: "Où placer un fichier GGUF téléchargé soi-même ?", a: "Lancez lms import avec le chemin du fichier, ou placez-le sous ~/.lmstudio/models/publisher/model/." },
           ],
         },
         relatedReading: {
-          id: 'ressources',
-          title: 'Ressources connexes',
+          id: "related-reading",
+          title: "À lire aussi",
           items: [
-            '[Comment installer LM Studio](/fr/local-llms/how-to-install-lm-studio) - Guide complet pour macOS, Windows et Linux.',
-            '[Combien VRAM pour LLMs locaux](/fr/local-llms/how-much-vram-local-llm) - Besoins hardware et planification VRAM pour différentes tailles modèles.',
-            '[Guide hardware LLM local](/fr/local-llms/local-llm-hardware-guide) - Recommandations GPU, CPU, RAM pour performance optimale.',
-            '[Qwen vs Llama vs Mistral](/fr/local-llms/qwen-vs-llama-vs-mistral) - Comparaison modèles et benchmarks qualité pour choisir.',
-            '[Meilleurs LLMs locaux pour programmation](/fr/local-llms/best-local-llms-for-coding) - Classements modèles spécialisés pour complétion code.',
-            '[How to Install LM Studio](/fr/local-llms/how-to-install-lm-studio) - Comparaison fonctionnalités entre deux outils populaires.',
-            '[API locale LLM compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api) - Comment exposer votre modèle local en tant qu\'API.',
-            '[Local LLM Hardware Guide](/fr/local-llms/local-llm-hardware-guide) - Moteurs inférence alternatifs et compromis.',
+            "[Installer LM Studio](/fr/local-llms/how-to-install-lm-studio)",
+            "[Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)",
+            "[API locales compatibles OpenAI](/fr/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui vs vLLM vs llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          title: 'Sources',
+          id: "sources",
+          title: "Sources",
           items: [
-            'Documentation LM Studio -- lmstudio.ai/docs',
-            'Serveur local LM Studio (Beta) -- lmstudio.ai/docs/local-server/overview',
-            'Compatibilité API OpenAI -- platform.openai.com/docs/api-reference',
-            'CNIL AI Governance -- cnil.fr/en',
-            'Données personnelles et IA -- edpb.ec.europa.eu',
-          ],
-        },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Quelle est la différence entre API LM Studio et API Ollama ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Les deux exposent des points de terminaison compatibles OpenAI. API LM Studio sur localhost:1234, Ollama sur localhost:11434. Les deux fonctionnent à des vitesses comparables sur la même base. Choisissez l\'outil que vous préférez.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Puis-je utiliser API LM Studio en production ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Oui, mais API Ollama est plus mature. API LM Studio est Beta. Pour production, Ollama est le choix plus sûr.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Réduire allocation GPU réduit-il besoins VRAM ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Oui. Réduire allocation à 50 % divise par deux VRAM approximativement, mais inférence est 2-5× lente car modèle tourne partiellement sur CPU.',
-            },
-          },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Comment configurer mémoire GPU et fenêtre contexte dans LM Studio',
-        description: 'Guide étape par étape pour optimiser allocation GPU, longueur contexte, setup API, inférence batch et benchmarking dans LM Studio.',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'fr',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Configurer allocation mémoire GPU',
-            text: 'Ouvrez Paramètres (icône engrenage bas-gauche), trouvez curseur accélération GPU (défaut : 100 %), réglez à allocation désirée (ex. 50 % pour libérer GPU). Cliquez Redémarrer pour appliquer.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Étendre fenêtre contexte',
-            text: 'Ouvrez Paramètres → Serveur, trouvez champ longueur contexte (défaut : limite modèle), augmentez à 4k, 8k, 16k ou 32k selon support. Doubler contexte double VRAM.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Activer API locale LM Studio',
-            text: 'Ouvrez Paramètres → Serveur, activez "Enable local API server", API tourne sur http://localhost:1234/v1. Utilisez avec SDK OpenAI Python en réglant base_url sur localhost:1234/v1.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Exécuter inférence batch via API',
-            text: 'Utilisez SDK OpenAI Python en boucle pour envoyer plusieurs prompts séquentiellement. Chaque réponse s\'ajoute à liste résultats, puis sauvegardez en JSON.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'Benchmarker vitesse modèle',
-            text: 'Chargez modèle, cliquez Paramètres → onglet Benchmark, cliquez Run benchmark. Résultats montrent tokens/seconde pour votre hardware sans overhead chat.',
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'LM Studio : Fonctionnalités avancées 2026 (Paramètres GPU, LoRA et Fine-Tuning)',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        inLanguage: 'fr',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'LM Studio offre paramètres avancés : Paramètres → Serveur (options GPU, longueur contexte).' },
-          { '@type': 'ListItem', position: 2, name: 'Mémoire GPU réglable de 10 % à 100 % VRAM - valeurs basses libèrent GPU pour autres apps.' },
-          { '@type': 'ListItem', position: 3, name: 'Fenêtre contexte s\'étend jusqu\'aux limites modèle, mais consomme plus VRAM.' },
-          { '@type': 'ListItem', position: 4, name: 'API locale (Beta) expose points de terminaison compatibles OpenAI sur localhost:1234.' },
-          { '@type': 'ListItem', position: 5, name: 'Depuis avril 2026, fine-tuning LoRA n\'est pas intégré ; utilisez Text-Generation-WebUI ou scripts.' },
-        ],
-        regionalContext: {
-          title: 'Contexte adoption régionale et conformité',
-          content: [
-            '**Les entreprises françaises évaluent outils LLM locaux pour conformité données.** La CNIL recommande outils qui traitent données entièrement en local (Ollama, LM Studio, llama.cpp) pour données professionnelles sensibles. Les organisations en France, Belgique et Suisse privilégient outils sans télémétrie cloud et support déploiement air-gapped. PromptQuorum se connecte à points de terminaison outils locaux sans router données par serveurs externes.',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
     },
     ja: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-ja.webp',
-      title: 'LM Studio高度な機能 2026: GPU設定、LoRA、ファインチューニング',
-      seoTitle: 'LM Studio高度な機能 2026: GPU、API、ファインチューニング',
-      metaDescription: 'LM Studio高度な機能：GPU最適化、コンテキストウィンドウ、API、LoRAファインチューニング、バッチ推論。デベロッパーガイド。無料。',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-ja.webp",
+      title: "LM Studio詳細設定：GPUオフロード、APIサーバー、LoRA",
+      seoTitle: "LM Studio詳細設定：GPU・APIサーバー・LoRA",
+      intro: "LM Studioはローカルで言語モデルを動かすデスクトップアプリで、チャット画面の印象より多くの設定があります。このガイドではGPUオフロード、コンテキスト長、ローカルAPIサーバー、並列リクエスト、投機的デコード、LoRAアダプターの扱い方を説明します。",
+      metaDescription: "LM Studioの詳細設定を解説。GPUオフロード、コンテキスト長、ポート1234のローカルAPIサーバー、並列リクエスト、投機的デコード、LoRAアダプターの扱い方まで。",
       publishDate: '2026-04-04',
-      readTime: '9 min read',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**LM Studioで特に重要な設定はGPUオフロードとコンテキスト長で、モデルがメモリに収まるかを左右します。ローカルAPIサーバーはDeveloperタブから起動し、複数のリクエストを並列に処理できます。**",
+      readTime: '5 min read',
       educationalLevel: 'Advanced',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/ja/local-llms/lm-studio-advanced-features',
-        'headline': 'LM Studio高度な機能 2026: GPU、API、ファインチューニング',
-        'description': 'LM Studio高度な機能：GPU最適化、コンテキストウィンドウ、API、LoRAファインチューニング、バッチ推論。デベロッパーガイド。無料--2026年4月。',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' }
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "LM Studio詳細設定：GPU・APIサーバー・LoRA",
+        "description": "LM Studioの詳細設定を解説。GPUオフロード、コンテキスト長、ポート1234のローカルAPIサーバー、並列リクエスト、投機的デコード、LoRAアダプターの扱い方まで。",
+        "url": "https://www.promptquorum.com/ja/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "ja"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'LM Studioの高度な機能を設定する方法',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'GPUメモリを設定する', 'text': '「設定」→GPUアクセラレーションのスライダーを開きます。VRAMの10〜100%の範囲で調整します。値を低くすると他のアプリ用にGPUを解放でき、値を高くすると推論速度が最大化されます。' },
-          { '@type': 'HowToStep', 'name': 'コンテキストウィンドウを調整する', 'text': '「設定」でコンテキスト長をモデルの上限まで増やします。コンテキストが長くなるほどVRAM使用量は増えますが、履歴を失わずに長い会話が可能になります。' },
-          { '@type': 'HowToStep', 'name': 'ローカルAPI（ベータ版）を有効にする', 'text': '「設定」でローカルAPIを有効にすると、localhost:1234でOpenAI互換のエンドポイントが公開されます。OpenAI互換の任意のクライアントと連携できます。' },
-          { '@type': 'HowToStep', 'name': 'LoRAファインチューニングを設定する', 'text': '2026年4月時点で、LoRAファインチューニングはLM Studioに組み込まれていません。ファインチューニングのワークフローにはText-Generation-WebUIまたはトレーニングスクリプトを使用してください。' },
-          { '@type': 'HowToStep', 'name': 'バッチ推論を実行する', 'text': 'バッチモードを使用して複数のプロンプトを一度に処理します。評価、テスト、大規模な推論タスクに役立ちます。' },
-          { '@type': 'HowToStep', 'name': 'パフォーマンスをベンチマークする', 'text': '「パフォーマンス」タブでトークン/秒、レイテンシ、VRAM使用量を測定します。GPU/コンテキストを変更した後にベンチマークを実行し、改善を確認してください。' }
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "ローカルAPIサーバーで他のアプリからモデルを使える",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Developerタブを開く",
+            "text": "先にモデルをダウンロードし、LM StudioのDeveloperタブに切り替えます。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "サーバーを起動する",
+            "text": "Start serverのスイッチをオンにするか、ターミナルで `lms server start` を実行します。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "アプリを接続する",
+            "text": "OpenAIクライアントのベースURLに http://localhost:1234/v1 を指定します。"
+          }
         ]
       },
+      faqSchema: {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "LM StudioはLoRAアダプターに対応していますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ドキュメントには個別のLoRAアダプターを読み込む・学習する機能は見当たりませんでした。llama.cppでベースモデルに統合し、できたGGUFファイルを取り込めます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM StudioのGPU設定はどこにありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "モデルを読み込むときに表示される読み込み設定にあります。My Modelsでモデルごとに保存できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM StudioのAPIサーバーはどう起動しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DeveloperタブでStart serverをオンにするか、ターミナルで lms server start を実行します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM StudioのAPIはどのポートを使いますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ドキュメントの例はポート1234です。lms server start --port で変更できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM Studioは複数のリクエストを同時に処理できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。バージョン0.4.0以降、llama.cppエンジンは並列処理に対応し、Max Concurrent Predictionsの初期値は4です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM StudioのAPIとOllamaのAPIの違いは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "どちらもOpenAI互換です。LM Studioの例はポート1234、Ollamaの初期ポートは11434です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "自分でダウンロードしたGGUFファイルはどこに置きますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "lms import にファイルパスを指定するか、~/.lmstudio/models/publisher/model/ に配置します。"
+            }
+          }
+        ]
+      },
+      toc: [
+        { label: "要点まとめ", anchor: "#key-takeaways" },
+        { label: "GPUオフロードでモデルのどれだけをGPUで動かすかが決まる", anchor: "#gpu-memory" },
+        { label: "コンテキスト長はメモリと引き換えに長い会話を可能にする", anchor: "#context-window" },
+        { label: "ローカルAPIサーバーで他のアプリからモデルを使える", anchor: "#local-api" },
+        { label: "並列リクエストで順番待ちが不要になる", anchor: "#parallel-requests" },
+        { label: "動画：自分のハードウェアでLM StudioとClaude Codeを使う", anchor: "#video-walkthrough" },
+        { label: "LoRAアダプターはLM Studioで使う前に統合が必要", anchor: "#lora-finetuning" },
+        { label: "投機的デコードで応答が速くなることがある", anchor: "#speed" },
+        { label: "よくある設定ミスは速度低下や読み込み失敗を招く", anchor: "#common-mistakes" },
+        { label: "よくある質問", anchor: "#faq" },
+        { label: "関連記事", anchor: "#related-reading" },
+        { label: "出典", anchor: "#sources" },
+      ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
+          id: "key-takeaways",
+          title: "要点まとめ",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'O LM Studioの開発者向け高度な機能には、GPUメモリ設定、コンテキストウィンドウ調整、OpenAI互換のローカルAPIサーバー、そして事前学習済みLoRAアダプターの読み込み機能が含まれます -- ただしLoRAトレーニング自体は組み込まれていません。' },
-            { type: 'plain-terms', text: 'チャットウィンドウの他に、LM Studioには開発者向けの設定があります：モデルのどれだけをGPUで実行するか、会話をどれだけ記憶できるか、そして他のアプリが接続できるローカルAPIサーバーです。他の人が訓練したLoRAアダプターを読み込むこともできますが、LM Studio自体の中でLoRAを訓練することはできません -- それには依然として別のツールが必要です。' },
+            { type: "one-sentence", text: "LM Studioではモデルごとにオフロードとコンテキスト長を設定し、OpenAI互換APIで提供して並列処理できますが、公式ドキュメントにLoRAの学習やアダプター読み込みの説明はありません。" },
+            { type: "plain-terms", text: "チャットのほかに、モデルのどれだけをグラフィックボードで動かすか、どれだけの文章を参照させるかを決め、他のアプリから使えるようにできます。" },
           ],
           items: [
-            'LM Studioの高度な設定は「設定」→「サーバー」タブにあります（GPUオプション、コンテキスト長）。',
-            'GPUメモリはVRAMの10%から100%まで手動で設定できます。値を下げると他のアプリ用にGPUが解放されます。',
-            'コンテキストウィンドウ（モデルが処理できるトークン数）はモデルの上限まで拡張できますが、VRAMを多く消費します。',
-            'ローカルAPI（ベータ版）はlocalhost:1234でOpenAI互換エンドポイントを公開します。',
-            '2026年4月現在、LM StudioにはLoRAファインチューニングが搭載されていません。代わりにText-Generation-WebUIやトレーニングスクリプトを使用してください。',
-          ],
-        },
-        quickFacts: {
-          title: 'パフォーマンス指標クイック一覧',
-          items: [
-            '**GPUメモリ：** VRAMの10%から100%まで調整可能。50%割り当てでVRAM消費を約半分に削減',
-            '**コンテキストウィンドウ：** モデルデフォルトから4k、8k、16k、32kトークンに拡張可能。コンテキスト2倍 = VRAM2倍',
-            '**量子化の影響：** Q4_K_MはFP16比で約40%少ないVRAM、品質損失は<1%',
-            '**APIレイテンシ：** Llama 3.2 3Bで120-180ms、7Bで280-420ms、13Bで680-950ms（RTX 3080）',
-            '**バッチ処理：** APIループ経由で同時リクエストあたり8-12トークン/秒のスループット',
-            '**GPU割り当て：** 50%未満では速度が5-10倍低下（CPUフォールバックのオーバーヘッド）',
+            "GPUオフロードはモデルのどれだけをGPUで動かすかを決めます。残りはCPUで動き、遅くなります。",
+            "コンテキスト長を長くするほどメモリが必要です。",
+            "APIサーバーはDeveloperタブか `lms server start` で起動します。ドキュメントの例はポート1234です。",
+            "バージョン0.4.0以降、llama.cppエンジンはリクエストを並列処理できます（初期値4）。",
+            "ドキュメントにLoRAの学習やアダプター読み込みは見当たりません。先にモデルへ統合してください。",
           ],
         },
         gpuMemory: {
-          title: 'LM StudioでGPUメモリを設定する方法',
-          content: 'LM StudioはモデルのGPU VRAMの使用量を制御できます。',
+          id: "gpu-memory",
+          title: "GPUオフロードでモデルのどれだけをGPUで動かすかが決まる",
+          content: "モデルを読み込むときに、読み込み設定かコマンドラインで指定します。",
           items: [
-            '1. **設定**をクリック（左下の歯車アイコン）。',
-            '2. **GPU加速**スライダーを見つける（デフォルト：100%）。',
-            '3. 50%にスライドすると、GPUはVRAMの50%を使用し、残りを他のアプリケーション用に解放します。',
-            '4. GPU割り当て低下 = 推論速度が遅くなるが、同時実行アプリのヘッドルームが増える。',
-            '5. **再起動**をクリックして変更を適用します。',
+            "**全オフロード**は、モデルとコンテキストがVRAMに収まる場合、通常もっとも高速です。",
+            "**部分オフロード**なら一部の層をCPUに回して大きなモデルを動かせますが、速度は下がります。",
+            "**モデルごとの初期値：** My Modelsを開き、モデル横の歯車アイコンから読み込み設定を保存します。",
+            "詳細設定の**CPU Thread Pool Size**は、GPUに載らない部分を処理するCPUスレッド数です。",
+            "**事前に見積もる：** `--estimate-only` はモデルを読み込まずに必要メモリを表示します。",
           ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'LM StudioのGPU割り当てトレードオフ：100%と80%はほぼベースライン速度、50%は2〜5倍遅く、10%は5〜10倍遅くなる。80%が推奨される開始点。',
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          title: 'コンテキストウィンドウを拡張する方法',
-          content: 'コンテキストウィンドウはモデルが読み取れる最大トークン（テキスト）数です。拡張すると長い会話が可能になりますが、VRAMを多く消費します。',
+          id: "context-window",
+          title: "コンテキスト長はメモリと引き換えに長い会話を可能にする",
+          content: "コンテキスト長は、モデルが一度に参照できるトークン数です。",
           items: [
-            '1. 設定 → サーバーを開く。',
-            '2. **コンテキスト長**を探す（デフォルト：モデルの組み込み制限）。',
-            '3. 4k、8k、16k、32kに増やす（モデルのサポートに依存）。',
-            '4. コンテキスト長を2倍にするとVRAM使用量が約2倍になります。',
-            '5. 長いプロンプトでチャットを開始して拡張コンテキストをテストします。',
+            "読み込み設定か `--context-length` で指定します。",
+            "値を大きくするとメモリが増え、以前は収まったモデルの一部がCPUに回ることがあります。",
+            "モデルごとに上限があり、モデルカードで確認できます。",
+            "まず8,192トークンから始め、文書やコードで必要な場合だけ増やします。",
           ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'LM Studioのコンテキストウィンドウ VRAMスケーリング：4kトークンで約2GBのKVキャッシュ、8kで約4GB、16kで約8GB、32kで約16GB。16kを超えると通常24GB以上のGPUが必要。',
         },
-        localAPI: {
-          title: 'LM Studioのローカルリローカルオルバースト（ベータ）を有効にする方法',
-          content: 'LM Studioのローカルリ（2026年4月時点でベータ版）はOpenAIのAPIを模倣します。',
-          codeBlock: '# 1. LM Studio 設定 → サーバーを開く\n# 2. "Enable local API server" をオンにする\n# 3. APIはhttp://localhost:1234/v1で動作\n\n# 4. Ollamaと同様に使用：\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="不要"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "こんにちは"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "ローカルAPIサーバーで他のアプリからモデルを使える",
+          content: "LM StudioはOpenAI互換のエンドポイント（models、chat completions、completions、embeddings、responses）とAnthropic互換のエンドポイントを提供します。",
+          numberedItems: [
+            "Developerタブを開く: 先にモデルをダウンロードし、LM StudioのDeveloperタブに切り替えます。",
+            "サーバーを起動する: Start serverのスイッチをオンにするか、ターミナルで `lms server start` を実行します。",
+            "アプリを接続する: OpenAIクライアントのベースURLに http://localhost:1234/v1 を指定します。",
+          ],
+          items: [
+            "初期状態ではサーバーは自分のパソコン（127.0.0.1）からのみ接続できます。",
+            "ネットワークに公開する場合は、ドキュメントの推奨どおり認証を有効にしてください。",
+            "画面のないマシン向けには、ヘッドレス版のllmsterがあります。",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "並列リクエストで順番待ちが不要になる",
+          content: "LM Studio 0.4.0以降、同じモデルへの複数リクエストをまとめて処理できます（continuous batching）。",
+          items: [
+            "読み込みの詳細設定にある**Max Concurrent Predictions**で指定します。初期値は4です。",
+            "ドキュメントではllama.cppエンジンが対象で、MLX対応は予告されています。",
+            "バッチ処理やエージェントに便利です。同時実行が多いと、個々の応答は遅くなることがあります。",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
+        },
+        videoWalkthrough: {
+          id: "video-walkthrough",
+          title: "動画：自分のハードウェアでLM StudioとClaude Codeを使う",
+          content: "このコミュニティ動画では、開発者がGPUマシン上のQwenモデルでClaude Codeを動かし、LM Link経由でMacBookから接続しています。第三者の動画であり、当サイトの検証ではありません。",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          title: 'LM Studioでモデルをファインチューニングできますか？',
-          content: [
-            '**2026年4月現在、LM StudioにはLoRAファインチューニングが搭載されていません。** ファインチューニングには以下を使用してください：',
-            '- **Text-Generation-WebUI**（LoRAに最も簡単）',
-            '- **LLaMA-Factory**（高度、本番向け）',
-            '- **unsloth**（最速、VRAM使用最適化）',
-            'LM Studioは事前トレーニング済みLoRAアダプターを適用するのに適していますが、新しいものをトレーニングするためではありません。将来のバージョンでLoRAトレーニングが追加される可能性があります。',
-          ],
-        },
-        batch: {
-          title: 'LM Studioでバッチ推論を実行する方法',
-          content: [
-            '**バッチ推論とは、レスポンスを待たずに複数のプロンプトを処理することです。** LM Studioには組み込みのバッチモードがありませんが、APIまたはPythonループでシミュレートできます：',
-          ],
-          codeBlock: '# Python: LM Studio API経由でバッチ推論\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "2+2は何ですか？",\n  "量子コンピューティングを説明して",\n  "トランスフォーマーの仕組みは？"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          title: 'LM Studioでモデル速度をベンチマークする方法',
-          content: 'LM Studioには組み込みのベンチマークツールがあります：',
+          id: "lora-finetuning",
+          title: "LoRAアダプターはLM Studioで使う前に統合が必要",
+          content: "LM Studioのドキュメントには、LoRAの学習や個別アダプターを読み込む機能は見当たりませんでした。",
           items: [
-            '1. LM Studioでモデルをロードします。',
-            '2. **設定** → **ベンチマーク**タブをクリック。',
-            '3. **ベンチマーク実行**をクリック - あなたの特定のハードウェアのトークン/秒を測定します。',
-            '4. 結果はチャットのオーバーヘッドなしのベースラインパフォーマンスを示します。',
-            'これにより、本番環境にデプロイする前の期待速度を理解できます。',
+            "Unslothなどの学習ツールでアダプターを作成します。",
+            "llama.cppの変換スクリプトでアダプターをGGUFに変換します。",
+            "`llama-export-lora` で対応するベースモデルに統合します。",
+            "`lms import` で取り込み、通常のモデルと同じように読み込みます。",
+            "アダプターの学習に使ったものと同じベースモデルを使ってください。",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "投機的デコードで応答が速くなることがある",
+          content: "小さなドラフトモデルがトークンを提案し、大きなモデルが確認します。",
+          items: [
+            "ドラフトモデルはメインモデルと同じ語彙を持つ必要があります。",
+            "Power Userモード以上で、チャットのサイドバーのSpeculative Decodingから選びます。",
+            "効果はモデルの組み合わせと作業内容によるため、有効・無効でトークン毎秒を比べてください。",
           ],
         },
         commonMistakes: {
-          title: 'LM Studio高度な機能の一般的なミス',
+          id: "common-mistakes",
+          title: "よくある設定ミスは速度低下や読み込み失敗を招く",
           items: [
-            '**GPU割り当てを下げすぎてモデルのせいにする。** GPUを10%に設定すると、ほとんどCPUで動作するため推論が5-10倍遅くなります。まず80%以上のGPU割り当てでテストしてください。',
-            '**モデルのサポート範囲を超えてコンテキストウィンドウを拡張する。** モデルには最大サポートコンテキスト長があります。それを超えても機能が追加されず、VRAMを無駄に使うだけです。',
-            '**LM StudioでLoRAトレーニングを期待する。** 2026年4月現在、利用できません。Text-Generation-WebUIやトレーニングライブラリを使用してください。',
-            '**APIには明示的な有効化が必要なことを忘れる。** ローカルAPIはデフォルトでオフです。設定 → サーバーで有効にしてください。',
+            "**常に非常に長いコンテキストにする。** モデル本体に必要なメモリを圧迫します。",
+            "**VRAMに収まらない量をオフロードする。** 見積もりを確認するか、値を下げてください。",
+            "**認証なしでサーバーをネットワークに公開する。** 同じネットワークの他人が使える可能性があります。",
+            "**LoRAファイルを単体で読み込もうとする。** 先にベースモデルへ統合してください。",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'LM Studio高度な機能についてのよくある質問',
+          id: "faq",
+          title: "よくある質問",
           faqs: [
-            {
-              q: 'LM Studio APIとOllama APIの違いは何ですか？',
-              a: '両方ともOpenAI互換エンドポイントを公開します。LM Studio APIはlocalhost:1234、Ollamaはlocalhost:11434で動作します。どちらも同様に機能します。チャットに好みのツールを選んでください。',
-            },
-            {
-              q: 'LM Studio APIを本番環境で使用できますか？',
-              a: '動作しますが、Ollama APIの方が成熟しています。LM Studio APIはベータ版です。本番環境では、Ollamaの方が安全な選択肢です。',
-            },
-            {
-              q: 'GPU割り当てを下げるとVRAM要件が下がりますか？',
-              a: 'はい。GPU割り当てを50%に下げると、VRAMの使用量が約半分になりますが、モデルが部分的にCPUで動作するため推論が2-5倍遅くなります。',
-            },
-            {
-              q: 'コンテキストウィンドウをいつ拡張すべきですか？',
-              a: 'ユースケースがモデルのデフォルト（通常2k-4kトークン）より長いドキュメントや会話を必要とする場合に拡張します。ドキュメント分析、コードレビュー、複数ターンの会話には8k-16kコンテキストが推奨されます。十分なVRAMがある場合のみ拡張してください（16GB以上のRAM推奨）。',
-            },
-            {
-              q: '本番環境にはLM Studio APIとOllamaのどちらを使うべきですか？',
-              a: '本番デプロイにはOllama APIを使用してください。Ollamaはより成熟して安定しており、モデルサービング専用に設計されています。LM Studio APIは開発とテスト向けです。LM Studio UIを好む場合、OllamaをバックグラウンドでLM StudioのチャットとExploration用に並行して実行できます。',
-            },
+            { q: "LM StudioはLoRAアダプターに対応していますか？", a: "ドキュメントには個別のLoRAアダプターを読み込む・学習する機能は見当たりませんでした。llama.cppでベースモデルに統合し、できたGGUFファイルを取り込めます。" },
+            { q: "LM StudioのGPU設定はどこにありますか？", a: "モデルを読み込むときに表示される読み込み設定にあります。My Modelsでモデルごとに保存できます。" },
+            { q: "LM StudioのAPIサーバーはどう起動しますか？", a: "DeveloperタブでStart serverをオンにするか、ターミナルで lms server start を実行します。" },
+            { q: "LM StudioのAPIはどのポートを使いますか？", a: "ドキュメントの例はポート1234です。lms server start --port で変更できます。" },
+            { q: "LM Studioは複数のリクエストを同時に処理できますか？", a: "はい。バージョン0.4.0以降、llama.cppエンジンは並列処理に対応し、Max Concurrent Predictionsの初期値は4です。" },
+            { q: "LM StudioのAPIとOllamaのAPIの違いは？", a: "どちらもOpenAI互換です。LM Studioの例はポート1234、Ollamaの初期ポートは11434です。" },
+            { q: "自分でダウンロードしたGGUFファイルはどこに置きますか？", a: "lms import にファイルパスを指定するか、~/.lmstudio/models/publisher/model/ に配置します。" },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: '関連資料',
+          id: "related-reading",
+          title: "関連記事",
           items: [
-            '[LM Studioのインストール方法](/ja/local-llms/how-to-install-lm-studio) -- macOS、Windows、Linuxの完全インストールガイド。',
-            '[ローカルLLMに必要なVRAM量](/ja/local-llms/how-much-vram-local-llm) -- 異なるモデルサイズのハードウェア要件とVRAM計画。',
-            '[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio) -- 詳細な比較。',
-            '[ローカルLLM OpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) -- APIドキュメント。',
+            "[LM Studioのインストール方法](/ja/local-llms/how-to-install-lm-studio)",
+            "[OllamaとLM Studioの比較](/ja/local-llms/ollama-vs-lm-studio)",
+            "[OpenAI互換のローカルAPI](/ja/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui・vLLM・llama.cppの比較](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: '出典',
+          id: "sources",
+          title: "出典",
           items: [
-            'LM Studioドキュメント -- lmstudio.ai/docs',
-            'LM Studioローカルサーバー（ベータ版）-- lmstudio.ai/docs/local-server/overview',
-            'OpenAI API互換性 -- platform.openai.com/docs/api-reference',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
     },
     zh: {
+      freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-zh.webp',
-      title: 'LM Studio 高级功能 2026：GPU 设置、LoRA 与微调',
-      seoTitle: 'LM Studio高级功能 2026: GPU、API、微调',
-      metaDescription: 'LM Studio高级功能：GPU优化、上下文窗口、API、LoRA微调和批量推理。开发者指南。免费。',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-zh.webp",
+      title: "LM Studio 高级设置：GPU 卸载、API 服务器与 LoRA",
+      seoTitle: "LM Studio 高级设置：GPU、API 服务器与 LoRA",
+      intro: "LM Studio 是在本地运行语言模型的桌面应用，可调的选项比聊天窗口看上去更多。本指南介绍 GPU 卸载、上下文长度、本地 API 服务器、并行请求、推测解码，以及如何处理 LoRA 适配器。",
+      metaDescription: "详解 LM Studio 高级设置：GPU 卸载、上下文长度、使用 1234 端口的本地 API 服务器、并行请求、推测解码，以及 LoRA 适配器的处理方法和常见错误。",
       publishDate: '2026-04-04',
-      readTime: '9 min read',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**LM Studio 中最重要的设置是 GPU 卸载和上下文长度，它们决定模型能否装进内存。本地 API 服务器在 Developer 标签页启动，并且可以并行处理多个请求。**",
+      readTime: '5 min read',
       educationalLevel: 'Advanced',
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/zh/local-llms/lm-studio-advanced-features',
-        'headline': 'LM Studio高级功能 2026: GPU、API、微调',
-        'description': 'LM Studio高级功能：GPU优化、上下文窗口、API、LoRA微调和批量推理。开发者指南。免费--2026年4月。',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Organization', 'name': 'PromptQuorum' }
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "LM Studio 高级设置：GPU、API 服务器与 LoRA",
+        "description": "详解 LM Studio 高级设置：GPU 卸载、上下文长度、使用 1234 端口的本地 API 服务器、并行请求、推测解码，以及 LoRA 适配器的处理方法和常见错误。",
+        "url": "https://www.promptquorum.com/zh/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "zh"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': '如何配置 LM Studio 的高级功能',
-        'step': [
-          { '@type': 'HowToStep', 'name': '配置 GPU 内存', 'text': '打开"设置" → GPU 加速滑块。将其调整为 VRAM 的 10%-100%。数值越低，越能为其他应用释放 GPU；数值越高，推理速度越快。' },
-          { '@type': 'HowToStep', 'name': '调整上下文窗口', 'text': '在"设置"中，将上下文长度增加到模型上限。上下文越长，占用的 VRAM 越多，但可以在不丢失历史记录的情况下进行更长的对话。' },
-          { '@type': 'HowToStep', 'name': '启用本地 API（测试版）', 'text': '在"设置"中启用本地 API，即可在 localhost:1234 上暴露与 OpenAI 兼容的接口。可与任何兼容 OpenAI 的客户端集成。' },
-          { '@type': 'HowToStep', 'name': '设置 LoRA 微调', 'text': '截至 2026 年 4 月，LM Studio 尚未内置 LoRA 微调功能。微调工作流请使用 Text-Generation-WebUI 或训练脚本。' },
-          { '@type': 'HowToStep', 'name': '运行批量推理', 'text': '使用批处理模式一次处理多个提示词，适用于评估、测试和大规模推理任务。' },
-          { '@type': 'HowToStep', 'name': '进行性能基准测试', 'text': '在"性能"选项卡中测量每秒生成的 token 数、延迟和 VRAM 使用情况。在更改 GPU/上下文设置后运行基准测试以验证改进效果。' }
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "本地 API 服务器让其他应用使用你的模型",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "打开 Developer 标签页",
+            "text": "先下载一个模型，然后在 LM Studio 中切换到 Developer 标签页。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "启动服务器",
+            "text": "打开 Start server 开关，或在终端运行 `lms server start`。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "连接你的应用",
+            "text": "在 OpenAI 客户端中把基础地址设为 http://localhost:1234/v1。"
+          }
         ]
       },
+      faqSchema: {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "LM Studio 支持 LoRA 适配器吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "我们在文档中没有找到单独加载或训练 LoRA 适配器的选项。可以用 llama.cpp 把它合并进基础模型，再导入生成的 GGUF 文件。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM Studio 的 GPU 设置在哪里？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在加载模型时出现的加载设置中，也可以在 My Models 里按模型保存。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何启动 LM Studio 的 API 服务器？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "打开 Developer 标签页并开启 Start server，或在终端运行 lms server start。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM Studio 的 API 使用哪个端口？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "文档示例使用 1234 端口，可以用 lms server start --port 指定其他端口。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM Studio 能同时处理多个请求吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。自 0.4.0 版起 llama.cpp 引擎支持并行请求，Max Concurrent Predictions 默认是 4。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "LM Studio 的 API 和 Ollama 的 API 有什么区别？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "两者都提供兼容 OpenAI 的接口。LM Studio 示例使用 1234 端口，Ollama 默认使用 11434 端口。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "自己下载的 GGUF 文件应放在哪里？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "运行 lms import 并指定文件路径，或放到 ~/.lmstudio/models/publisher/model/ 下。"
+            }
+          }
+        ]
+      },
+      toc: [
+        { label: "要点速览", anchor: "#key-takeaways" },
+        { label: "GPU 卸载决定模型有多少在显卡上运行", anchor: "#gpu-memory" },
+        { label: "上下文长度用内存换取更长的对话", anchor: "#context-window" },
+        { label: "本地 API 服务器让其他应用使用你的模型", anchor: "#local-api" },
+        { label: "并行请求让任务不必排队", anchor: "#parallel-requests" },
+        { label: "视频：在本地硬件上用 LM Studio 运行 Claude Code", anchor: "#video-walkthrough" },
+        { label: "LoRA 适配器需要先合并才能在 LM Studio 中使用", anchor: "#lora-finetuning" },
+        { label: "推测解码可能让回答更快", anchor: "#speed" },
+        { label: "常见错误会拖慢模型或导致无法加载", anchor: "#common-mistakes" },
+        { label: "常见问题", anchor: "#faq" },
+        { label: "相关阅读", anchor: "#related-reading" },
+        { label: "来源", anchor: "#sources" },
+      ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
+          id: "key-takeaways",
+          title: "要点速览",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'LM Studio面向开发者的高级功能包括GPU内存配置、上下文窗口调整、兼容OpenAI的本地API服务器，以及加载预训练LoRA适配器的能力——不过LoRA训练本身并未内置。' },
-            { type: 'plain-terms', text: '除了聊天窗口，LM Studio还提供面向开发者的设置：模型有多少部分运行在GPU上、对话能记住多长时间，以及一个供其他应用连接的本地API服务器。它还可以加载别人训练好的LoRA适配器，但你无法在LM Studio内部训练LoRA——这仍需要单独的工具。' },
+            { type: "one-sentence", text: "LM Studio 可以按模型设置 GPU 卸载和上下文长度，通过兼容 OpenAI 的 API 提供模型并并行处理请求；其文档未介绍 LoRA 训练或适配器加载。" },
+            { type: "plain-terms", text: "除了聊天，你还可以决定模型有多少部分在显卡上运行、能同时参考多少文字，并让电脑上的其他程序使用它。" },
           ],
           items: [
-            'LM Studio高级设置位于"设置"→"服务器"选项卡（GPU选项、上下文长度）。',
-            'GPU内存可从VRAM的10%手动设置到100%——较低值可为其他应用释放GPU空间。',
-            '上下文窗口（模型能处理的令牌数）可扩展到模型上限，但会消耗更多VRAM。',
-            '本地API（测试版）在localhost:1234暴露OpenAI兼容端点，可用于集成。',
-            '截至2026年4月，LoRA微调尚未内置于LM Studio；请改用Text-Generation-WebUI或训练脚本。',
-          ],
-        },
-        quickFacts: {
-          title: '性能指标速览',
-          items: [
-            '**GPU内存：** 可从VRAM的10%调整至100%；50%分配可将VRAM消耗减少约一半',
-            '**上下文窗口：** 可从模型默认值扩展到4k、8k、16k或32k令牌；上下文翻倍 = VRAM翻倍',
-            '**量化影响：** Q4_K_M比FP16少用约40% VRAM，质量损失<1%',
-            '**API延迟：** Llama 3.2 3B约120-180ms，7B约280-420ms，13B约680-950ms（RTX 3080）',
-            '**批量处理：** 通过API循环，每个并发请求吞吐量可达8-12令牌/秒',
-            '**GPU分配：** 低于50%会导致速度降低5-10倍（CPU回退开销）',
+            "GPU 卸载决定模型有多少在显卡上运行，其余部分在 CPU 上运行，速度更慢。",
+            "上下文越长，需要的内存越多。",
+            "API 服务器可在 Developer 标签页或用 `lms server start` 启动；文档示例使用 1234 端口。",
+            "自 0.4.0 版起，llama.cpp 引擎可以并行处理请求（默认 4 个）。",
+            "我们在文档中没有找到 LoRA 训练或适配器加载功能，请先把适配器合并进模型。",
           ],
         },
         gpuMemory: {
-          title: '如何在LM Studio中配置GPU内存',
-          content: 'LM Studio允许您控制模型使用多少GPU VRAM：',
+          id: "gpu-memory",
+          title: "GPU 卸载决定模型有多少在显卡上运行",
+          content: "在加载模型时，通过加载设置或命令行指定。",
           items: [
-            '1. 点击**设置**（左下角齿轮图标）。',
-            '2. 找到**GPU加速**滑块（默认：100%）。',
-            '3. 滑动到50%，如果您希望GPU使用50%的VRAM，将其余部分释放给其他应用程序。',
-            '4. GPU分配越低 = 推理速度越慢，但为同时运行的应用留出更多余量。',
-            '5. 点击**重启**以应用更改。',
+            "**完全卸载**：如果模型和上下文都能放进显存，通常速度最快。",
+            "**部分卸载**：把部分层留在 CPU 上，可以运行更大的模型，但速度会下降。",
+            "**按模型保存默认值：** 打开 My Models，点击模型旁的齿轮图标并保存加载设置。",
+            "高级加载设置中的 **CPU Thread Pool Size** 决定用多少 CPU 线程处理不在 GPU 上的部分。",
+            "**先估算：** `--estimate-only` 只显示预计内存占用，不加载模型。",
           ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'LM Studio GPU分配权衡：100%和80%接近基线速度，50%慢2-5倍，10%慢5-10倍——推荐从80%开始。',
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          title: '如何扩展上下文窗口',
-          content: '上下文窗口是模型可以读取的最大令牌（文本）数量。扩展它可以进行更长的对话，但会消耗更多VRAM。',
+          id: "context-window",
+          title: "上下文长度用内存换取更长的对话",
+          content: "上下文长度是模型一次能够参考的 token 数量。",
           items: [
-            '1. 打开设置 → 服务器。',
-            '2. 查找**上下文长度**（默认：模型内置限制）。',
-            '3. 增加到4k、8k、16k或32k（取决于模型支持）。',
-            '4. 上下文长度每翻倍，VRAM使用量大约也翻倍。',
-            '5. 通过开始聊天并提供长提示来测试您的扩展上下文。',
+            "在加载设置中或用 `--context-length` 指定。",
+            "数值越大占用内存越多，原本放得下的模型可能有一部分转到 CPU。",
+            "每个模型都有上限，请查看模型说明页。",
+            "建议从 8192 开始，只有文档或代码确实需要时再调高。",
           ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'LM Studio上下文窗口VRAM扩展：4K令牌约需2GB KV缓存，8K约4GB，16K约8GB，32K约16GB——超过16K通常需要24GB以上的GPU。',
         },
-        localAPI: {
-          title: '如何启用LM Studio的本地API（测试版）',
-          content: 'LM Studio的本地API（截至2026年4月为测试版）模仿OpenAI的API：',
-          codeBlock: '# 1. 打开LM Studio 设置 → 服务器\n# 2. 打开"启用本地API服务器"\n# 3. API运行在http://localhost:1234/v1\n\n# 4. 像使用Ollama一样使用：\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="不需要"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "你好"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "本地 API 服务器让其他应用使用你的模型",
+          content: "LM Studio 提供兼容 OpenAI 的接口（models、chat completions、completions、embeddings、responses），也提供兼容 Anthropic 的接口。",
+          numberedItems: [
+            "打开 Developer 标签页: 先下载一个模型，然后在 LM Studio 中切换到 Developer 标签页。",
+            "启动服务器: 打开 Start server 开关，或在终端运行 `lms server start`。",
+            "连接你的应用: 在 OpenAI 客户端中把基础地址设为 http://localhost:1234/v1。",
+          ],
+          items: [
+            "默认情况下服务器只接受本机连接（127.0.0.1）。",
+            "如果开放到局域网，请按照文档建议启用身份验证。",
+            "对于没有显示器的机器，可以使用无界面守护进程 llmster。",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "并行请求让任务不必排队",
+          content: "自 LM Studio 0.4.0 起，发给同一模型的多个请求可以一起处理（continuous batching）。",
+          items: [
+            "在高级加载设置中调整 **Max Concurrent Predictions**，默认值为 4。",
+            "文档说明该功能用于 llama.cpp 引擎，MLX 支持已预告。",
+            "适合批量任务和智能体。同时请求很多时，单个回答可能变慢。",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
+        },
+        videoWalkthrough: {
+          id: "video-walkthrough",
+          title: "视频：在本地硬件上用 LM Studio 运行 Claude Code",
+          content: "在这段社区视频中，一位开发者在自己的 GPU 主机上用 Qwen 模型运行 Claude Code，并通过 LM Link 从 MacBook 访问。这是第三方视频，并非本站测试。",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          title: '可以用LM Studio微调模型吗？',
-          content: [
-            '**截至2026年4月，LM Studio尚未内置LoRA微调功能。** 如需微调，请使用：',
-            '- **Text-Generation-WebUI**（LoRA最简单选择）',
-            '- **LLaMA-Factory**（高级，生产级别）',
-            '- **unsloth**（最快，VRAM使用最优）',
-            'LM Studio适合应用预训练的LoRA适配器，但不适合训练新的。未来版本可能会直接添加LoRA训练功能。',
-          ],
-        },
-        batch: {
-          title: '如何在LM Studio中运行批量推理',
-          content: [
-            '**批量推理是指在不等待响应的情况下处理多个提示。** LM Studio没有内置批量模式，但您可以通过API或Python循环模拟：',
-          ],
-          codeBlock: '# Python: 通过LM Studio API进行批量推理\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "2+2等于多少？",\n  "解释量子计算",\n  "Transformer是如何工作的？"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          title: '如何在LM Studio中对模型速度进行基准测试',
-          content: 'LM Studio包含内置基准测试工具：',
+          id: "lora-finetuning",
+          title: "LoRA 适配器需要先合并才能在 LM Studio 中使用",
+          content: "我们在 LM Studio 文档中没有找到 LoRA 训练功能，也没有单独加载适配器的选项。",
           items: [
-            '1. 在LM Studio中加载模型。',
-            '2. 点击**设置** → **基准测试**选项卡。',
-            '3. 点击**运行基准测试** -- 测量您特定硬件的令牌/秒。',
-            '4. 结果显示无聊天开销的基线性能。',
-            '这有助于您在部署到生产环境之前了解预期速度。',
+            "用 Unsloth 等训练工具训练适配器。",
+            "用 llama.cpp 的转换脚本把适配器转为 GGUF。",
+            "用 `llama-export-lora` 把它合并到对应的基础模型。",
+            "用 `lms import` 导入合并后的文件，像普通模型一样加载。",
+            "必须使用训练该适配器时所用的同一个基础模型。",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "推测解码可能让回答更快",
+          content: "一个小的草稿模型先提出 token，大模型再进行校验。",
+          items: [
+            "草稿模型必须与主模型使用相同的词表。",
+            "在 Power User 或更高模式下，于聊天侧栏的 Speculative Decoding 中选择。",
+            "提速效果取决于模型组合和任务，请对比开启与关闭时的每秒 token 数。",
           ],
         },
         commonMistakes: {
-          title: 'LM Studio高级功能的常见错误',
+          id: "common-mistakes",
+          title: "常见错误会拖慢模型或导致无法加载",
           items: [
-            '**将GPU分配降得太低，然后怪罪模型速度慢。** 如果将GPU设置为10%，推理速度会慢5-10倍，因为主要在CPU上运行。先用80%以上的GPU分配测试。',
-            '**将上下文窗口扩展到超出模型支持范围。** 模型有最大支持的上下文长度。超过该限制不会增加功能，只会浪费VRAM。',
-            '**期望在LM Studio中进行LoRA训练。** 截至2026年4月，该功能不可用。请使用Text-Generation-WebUI或训练库。',
-            '**忘记API需要明确启用。** 本地API默认关闭。请在设置 → 服务器中启用它。',
+            "**默认设置超长上下文。** 会占用模型本身可能需要的内存。",
+            "**卸载量超过显存容量。** 请先估算或调低数值。",
+            "**未启用身份验证就向网络开放服务器。** 网络中的其他人可能会使用它。",
+            "**试图单独加载 LoRA 文件。** 请先合并到基础模型。",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'LM Studio高级功能常见问题',
+          id: "faq",
+          title: "常见问题",
           faqs: [
-            {
-              q: 'LM Studio API和Ollama API有什么区别？',
-              a: '两者都暴露OpenAI兼容端点。LM Studio API在localhost:1234，Ollama在localhost:11434。两者功能相同。选择您更偏好的聊天工具。',
-            },
-            {
-              q: '可以在生产环境中使用LM Studio API吗？',
-              a: '可以运行，但Ollama API更成熟。LM Studio API处于测试阶段。对于生产环境，Ollama是更安全的选择。',
-            },
-            {
-              q: '降低GPU分配会减少VRAM需求吗？',
-              a: '是的。将GPU分配降低到50%大约会将VRAM使用量减半，但推理速度会慢2-5倍，因为模型部分在CPU上运行。',
-            },
-            {
-              q: '什么时候应该扩展上下文窗口？',
-              a: '当您的用例需要处理比模型默认值（通常2k-4k令牌）更长的文档或对话时扩展。文档分析、代码审查或多轮对话建议使用8k-16k上下文。仅在有足够VRAM时扩展（建议16GB以上RAM）。',
-            },
-            {
-              q: '生产环境应该用LM Studio API还是Ollama？',
-              a: '生产部署使用Ollama API。Ollama更成熟、稳定，专为模型服务设计。LM Studio API适合开发和测试。如果您喜欢LM Studio界面，可以让Ollama在后台运行，同时用LM Studio进行聊天探索。',
-            },
+            { q: "LM Studio 支持 LoRA 适配器吗？", a: "我们在文档中没有找到单独加载或训练 LoRA 适配器的选项。可以用 llama.cpp 把它合并进基础模型，再导入生成的 GGUF 文件。" },
+            { q: "LM Studio 的 GPU 设置在哪里？", a: "在加载模型时出现的加载设置中，也可以在 My Models 里按模型保存。" },
+            { q: "如何启动 LM Studio 的 API 服务器？", a: "打开 Developer 标签页并开启 Start server，或在终端运行 lms server start。" },
+            { q: "LM Studio 的 API 使用哪个端口？", a: "文档示例使用 1234 端口，可以用 lms server start --port 指定其他端口。" },
+            { q: "LM Studio 能同时处理多个请求吗？", a: "可以。自 0.4.0 版起 llama.cpp 引擎支持并行请求，Max Concurrent Predictions 默认是 4。" },
+            { q: "LM Studio 的 API 和 Ollama 的 API 有什么区别？", a: "两者都提供兼容 OpenAI 的接口。LM Studio 示例使用 1234 端口，Ollama 默认使用 11434 端口。" },
+            { q: "自己下载的 GGUF 文件应放在哪里？", a: "运行 lms import 并指定文件路径，或放到 ~/.lmstudio/models/publisher/model/ 下。" },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: '相关阅读',
+          id: "related-reading",
+          title: "相关阅读",
           items: [
-            '[如何安装LM Studio](/zh/local-llms/how-to-install-lm-studio) -- macOS、Windows和Linux的完整安装指南。',
-            '[本地LLM需要多少VRAM](/zh/local-llms/how-much-vram-local-llm) -- 不同模型大小的硬件要求和VRAM规划。',
-            '[Ollama vs LM Studio](/zh/local-llms/ollama-vs-lm-studio) -- 详细比较。',
-            '[本地LLM OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- API文档。',
+            "[如何安装 LM Studio](/zh/local-llms/how-to-install-lm-studio)",
+            "[Ollama 与 LM Studio 对比](/zh/local-llms/ollama-vs-lm-studio)",
+            "[兼容 OpenAI 的本地 API](/zh/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui、vLLM 与 llama.cpp 对比](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: '参考资料',
+          id: "sources",
+          title: "来源",
           items: [
-            'LM Studio文档 -- lmstudio.ai/docs',
-            'LM Studio本地服务器（测试版）-- lmstudio.ai/docs/local-server/overview',
-            'OpenAI API兼容性 -- platform.openai.com/docs/api-reference',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
@@ -1449,318 +1431,283 @@ schema: {
       freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-es.webp',
-      title: 'LM Studio: Funciones avanzadas 2026 (GPU, LoRA y ajuste fino)',
-      seoTitle: 'LM Studio 2026: API local, capas GPU y LoRA explicados',
-      intro: 'LM Studio es principalmente una app de chat, pero también incluye funciones avanzadas para desarrolladores: configuración de memoria GPU, ajuste de ventana de contexto, API compatible con OpenAI e integración con herramientas de ajuste fino. LM Studio está expandiéndose más allá del chat para soportar flujos de trabajo profesionales como ajuste fino con LoRA e inferencia por lotes.',
-      metaDescription: 'Servidor API de LM Studio (puerto 1234), control de capas GPU, ajuste de la ventana de contexto, carga de LoRA e inferencia por lotes: guía avanzada 2026.',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-es.webp",
+      title: "Ajustes avanzados de LM Studio: GPU, servidor API y LoRA",
+      seoTitle: "Ajustes avanzados de LM Studio: GPU, API local y LoRA",
+      intro: "LM Studio es una aplicación de escritorio para ejecutar modelos de lenguaje en local y tiene más controles de lo que sugiere la ventana de chat. Esta guía explica la descarga en GPU, la longitud de contexto, el servidor API local, las peticiones en paralelo, la decodificación especulativa y qué hacer con un adaptador LoRA.",
+      metaDescription: "Ajustes avanzados de LM Studio: descarga en GPU, longitud de contexto, servidor API local en el puerto 1234, peticiones en paralelo y adaptadores LoRA.",
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**LM Studio es principalmente una app de chat, pero también incluye funciones avanzadas para desarrolladores: configuración de memoria GPU, ajuste de ventana de contexto, API compatible con OpenAI e integración con herramientas de ajuste fino.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**Los ajustes más importantes de LM Studio son la descarga en GPU y la longitud de contexto, que deciden si un modelo cabe en memoria. El servidor API local se inicia desde la pestaña Developer y puede atender varias peticiones en paralelo.**",
       audience: 'Ingenieros que despliegan LLMs locales en entornos de producción o empresariales',
-      readTime: '9 min de lectura',
+      readTime: '5 min de lectura',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio avanzado',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LM Studio: Funciones avanzadas 2026 (GPU, API y ajuste fino)',
-        'description': 'Funciones avanzadas de LM Studio: optimización de GPU, ventana de contexto, API e inferencia por lotes. Guía para desarrolladores en flujos de trabajo locales de LLM en producción. 2026.',
-        'url': 'https://www.promptquorum.com/es/local-llms/lm-studio-advanced-features',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'about': [
-          { '@type': 'Thing', 'name': 'LM Studio' },
-          { '@type': 'Thing', 'name': 'Optimización de GPU' },
-          { '@type': 'Thing', 'name': 'Ajuste fino con LoRA' },
-          { '@type': 'Thing', 'name': 'Inferencia local de LLM' },
-        ],
-        'speakable': {
-          '@type': 'SpeakableSpecification',
-          'cssSelector': ['.article-intro', '.key-takeaways'],
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Ajustes avanzados de LM Studio: GPU, API local y LoRA",
+        "description": "Ajustes avanzados de LM Studio: descarga en GPU, longitud de contexto, servidor API local en el puerto 1234, peticiones en paralelo y adaptadores LoRA.",
+        "url": "https://www.promptquorum.com/es/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
         },
-        'educationalLevel': 'Advanced',
-        'proficiencyLevel': 'Advanced',
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "es"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Configurar las funciones avanzadas de LM Studio',
-        'description': 'Guía paso a paso para optimizar la asignación de GPU, la longitud del contexto, la configuración de la API, la inferencia por lotes y el benchmarking en LM Studio.',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Configurar la memoria GPU', 'text': 'Abre Configuración → control deslizante de aceleración GPU. Ajusta del 10 al 100 % del VRAM. Valores menores liberan GPU para otras apps; valores mayores maximizan la velocidad de inferencia.' },
-          { '@type': 'HowToStep', 'name': 'Ajustar la ventana de contexto', 'text': 'En Configuración, aumenta la longitud del contexto hasta el límite del modelo. Más contexto consume más VRAM, pero permite conversaciones más largas sin perder historial.' },
-          { '@type': 'HowToStep', 'name': 'Activar la API local (Beta)', 'text': 'Activa el Servidor local en Configuración para exponer endpoints compatibles con OpenAI en localhost:1234. Intégralo con cualquier cliente compatible con OpenAI.' },
-          { '@type': 'HowToStep', 'name': 'Configurar el ajuste fino con LoRA', 'text': 'A partir de abril de 2026, el ajuste fino con LoRA no está integrado en LM Studio. Usa Text-Generation-WebUI o scripts de entrenamiento para flujos de trabajo de ajuste fino.' },
-          { '@type': 'HowToStep', 'name': 'Ejecutar inferencia por lotes', 'text': 'Procesa múltiples prompts a la vez usando el modo por lotes. Útil para evaluaciones, pruebas y tareas de inferencia a gran escala.' },
-          { '@type': 'HowToStep', 'name': 'Medir el rendimiento', 'text': 'Usa la pestaña Rendimiento para medir tokens/segundo, latencia y uso de VRAM. Realiza benchmarks después de cambios de GPU/contexto para validar mejoras.' },
-        ],
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "El servidor API local conecta otras aplicaciones con tu modelo",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Abre la pestaña Developer",
+            "text": "Descarga primero un modelo y cambia a la pestaña Developer de LM Studio."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Inicia el servidor",
+            "text": "Activa el interruptor Start server o ejecuta `lms server start` en un terminal."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Conecta tu aplicación",
+            "text": "Usa http://localhost:1234/v1 como URL base en tu cliente de OpenAI."
+          }
+        ]
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        mainEntity: [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': '¿Cuál es la diferencia entre la API de LM Studio y la API de Ollama?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ambas exponen endpoints compatibles con OpenAI. La API de LM Studio usa localhost:1234, la de Ollama usa localhost:11434. Ambas funcionan de forma idéntica. Elige la herramienta que prefieras para chatear.',
-            },
+            "@type": "Question",
+            "name": "¿LM Studio admite adaptadores LoRA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No encontramos en la documentación ninguna opción para cargar o entrenar un adaptador LoRA por separado. Puedes fusionarlo con su modelo base con llama.cpp e importar el archivo GGUF."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Puedo usar la API de LM Studio en producción?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Funciona, pero la API de Ollama es más madura. La API de LM Studio está en beta. Para producción, Ollama es la opción más segura.',
-            },
+            "@type": "Question",
+            "name": "¿Dónde están los ajustes de GPU en LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En los ajustes de carga que aparecen al cargar un modelo. En My Models puedes guardarlos por modelo."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Reducir la asignación de GPU reduce los requisitos de VRAM?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí. Reducir la asignación de GPU al 50 % aproximadamente reduce a la mitad el uso de VRAM, pero la inferencia es 2-5× más lenta porque el modelo se ejecuta parcialmente en la CPU.',
-            },
+            "@type": "Question",
+            "name": "¿Cómo inicio el servidor API de LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Abre la pestaña Developer y activa Start server, o ejecuta lms server start en un terminal."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Cuál es el impacto de aumentar la ventana de contexto en LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Un contexto más largo permite que los modelos recuerden más historial de conversación, pero aumenta el uso de VRAM y la latencia. Un contexto de 2K usa aproximadamente el doble de VRAM que uno de 512 tokens. Haz benchmarks tras cada cambio.',
-            },
+            "@type": "Question",
+            "name": "¿Qué puerto usa la API de LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los ejemplos de la documentación usan el puerto 1234. Puedes elegir otro con lms server start --port."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Debo usar el 100 % de aceleración GPU en LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No siempre. Usa el 100 % para máxima velocidad si solo ejecutas LM Studio. Reduce al 50-75 % si necesitas margen de VRAM para navegadores, IDEs u otras tareas de GPU. Mide la velocidad de inferencia en cada nivel.',
-            },
+            "@type": "Question",
+            "name": "¿LM Studio puede atender varias peticiones a la vez?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Desde la versión 0.4.0 el motor llama.cpp procesa peticiones en paralelo; Max Concurrent Predictions es 4 por defecto."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿Cómo uso LM Studio como backend para otras aplicaciones?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Activa el Servidor local en Configuración. Expone endpoints compatibles con OpenAI en localhost:1234. Apunta cualquier SDK de OpenAI (Python, Node.js) a esta URL como base_url para usar modelos locales.',
-            },
+            "@type": "Question",
+            "name": "¿En qué se diferencia la API de LM Studio de la de Ollama?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ambas ofrecen endpoints compatibles con OpenAI. LM Studio usa el puerto 1234 en sus ejemplos y Ollama el 11434 por defecto."
+            }
           },
           {
-            '@type': 'Question',
-            'name': '¿LM Studio soporta el ajuste fino con LoRA?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'A partir de abril de 2026, el ajuste fino con LoRA no está integrado en LM Studio. Usa Unsloth o scripts de entrenamiento de llama.cpp para flujos de ajuste fino. LM Studio puede cargar y ejecutar archivos de adaptadores LoRA desde el disco.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cómo ejecuto inferencia por lotes en LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Usa la API local de LM Studio con un bucle. Envía múltiples solicitudes POST a /v1/chat/completions con distintos prompts. LM Studio procesa cada solicitud de forma secuencial a partir de abril de 2026.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cómo mido la velocidad de mi modelo en LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LM Studio muestra tokens/segundo en la barra de estado durante la inferencia. La pestaña Rendimiento ofrece métricas de latencia, uso de VRAM y velocidad de generación. Ejecuta un prompt largo para obtener benchmarks estables.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Puedo ajustar temperatura y top-p en LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí. Haz clic en el icono de Configuración (engranaje) del panel de chat para acceder a los controles de temperatura, top-p, top-k y penalización por repetición. La temperatura 0.7 es el valor predeterminado; valores menores producen resultados más deterministas.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cómo cargo un modelo GGUF personalizado en LM Studio?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Descarga el archivo .gguf manualmente y colócalo en el directorio de modelos de LM Studio (~/.lmstudio/models en macOS/Linux). LM Studio escanea esta carpeta y lista los modelos personalizados en el selector de modelos.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Qué configuraciones de LM Studio mejoran la velocidad en tareas de programación?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Usa cuantización Q4_K_M para la inferencia más rápida. Establece la ventana de contexto en 4K (suficiente para archivos de código). Activa el 100 % de descarga en GPU. Usa un modelo con buen soporte para programación (Qwen3-Coder, DeepSeek-Coder).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Puedo desactivar el historial de chat en LM Studio para pruebas?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí. Haz clic en "Nuevo chat" para comenzar de cero. Para pruebas basadas en API, omite los mensajes anteriores del array de mensajes y envía solo un system prompt + mensaje de usuario. Esto simula la inferencia sin contexto previo.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "¿Dónde pongo un archivo GGUF que descargué yo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ejecuta lms import con la ruta del archivo o colócalo en ~/.lmstudio/models/publisher/model/."
+            }
+          }
+        ]
       },
       toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'Configuración de memoria GPU', anchor: '#gpu-memory' },
-        { label: 'Ajuste de la ventana de contexto', anchor: '#context-window' },
-        { label: 'API local de LM Studio (Beta)', anchor: '#local-api' },
-        { label: 'Ver: Ejecutar Claude Code con LM Studio', anchor: '#video-walkthrough' },
-        { label: 'LoRA y ajuste fino', anchor: '#lora-finetuning' },
-        { label: 'Inferencia por lotes', anchor: '#batch-inference' },
-        { label: 'Benchmarking de rendimiento', anchor: '#benchmarking' },
-        { label: 'Errores comunes', anchor: '#common-mistakes' },
-        { label: 'Preguntas frecuentes', anchor: '#faq' },
-        { label: 'Lecturas relacionadas', anchor: '#related-reading' },
-        { label: 'Fuentes', anchor: '#sources' },
+        { label: "Puntos clave", anchor: "#key-takeaways" },
+        { label: "La descarga en GPU decide qué parte del modelo usa la tarjeta gráfica", anchor: "#gpu-memory" },
+        { label: "La longitud de contexto cambia memoria por conversaciones más largas", anchor: "#context-window" },
+        { label: "El servidor API local conecta otras aplicaciones con tu modelo", anchor: "#local-api" },
+        { label: "Las peticiones en paralelo sustituyen a la cola de espera", anchor: "#parallel-requests" },
+        { label: "Vídeo: Claude Code con LM Studio en hardware propio", anchor: "#video-walkthrough" },
+        { label: "Los adaptadores LoRA deben fusionarse antes de usarlos en LM Studio", anchor: "#lora-finetuning" },
+        { label: "La decodificación especulativa puede acelerar las respuestas", anchor: "#speed" },
+        { label: "Los errores habituales frenan el modelo o impiden cargarlo", anchor: "#common-mistakes" },
+        { label: "Preguntas frecuentes", anchor: "#faq" },
+        { label: "Lecturas relacionadas", anchor: "#related-reading" },
+        { label: "Fuentes", anchor: "#sources" },
       ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
+          id: "key-takeaways",
+          title: "Puntos clave",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: "Die erweiterten Funktionen von LM Studio für Entwickler umfassen GPU-Speicherkonfiguration, Anpassung des Kontextfensters, einen OpenAI-kompatiblen lokalen API-Server und die Möglichkeit, vortrainierte LoRA-Adapter zu laden -- das LoRA-Training selbst ist jedoch nicht eingebaut." },
-            { type: 'plain-terms', text: 'Neben dem Chat-Fenster bietet LM Studio Einstellungen für Entwickler: wie viel des Modells auf der GPU läuft, wie lange sich eine Unterhaltung merken lässt, und einen lokalen API-Server, mit dem sich andere Apps verbinden können. Es kann auch einen von jemand anderem trainierten LoRA-Adapter laden, aber man kann keinen direkt in LM Studio trainieren -- dafür ist weiterhin ein separates Tool nötig.' },
+            { type: "one-sentence", text: "LM Studio permite ajustar la descarga en GPU y el contexto de cada modelo, servir modelos con una API compatible con OpenAI y procesar peticiones en paralelo; su documentación no describe entrenamiento ni carga de adaptadores LoRA." },
+            { type: "plain-terms", text: "Además de chatear, puedes decidir qué parte del modelo se ejecuta en la tarjeta gráfica, cuánto texto tiene presente y dejar que otros programas de tu equipo lo usen." },
           ],
           items: [
-            'LM Studio tiene configuración avanzada en la pestaña Configuración → Servidor (opciones de GPU, longitud de contexto).',
-            'La memoria GPU puede ajustarse manualmente del 10 % al 100 % del VRAM -- valores más bajos liberan GPU para otras apps.',
-            'La ventana de contexto (número de tokens que el modelo puede ver) puede extenderse hasta el límite del modelo, pero consume más VRAM.',
-            'La API local (beta) expone endpoints compatibles con OpenAI en localhost:1234 para integración.',
-            'A partir de abril de 2026, el ajuste fino con LoRA no está integrado en LM Studio; usa Text-Generation-WebUI o scripts de entrenamiento.',
+            "La descarga en GPU decide qué parte del modelo se ejecuta en la tarjeta gráfica; el resto va más lento en el procesador.",
+            "Un contexto más largo necesita más memoria.",
+            "El servidor API se inicia desde la pestaña Developer o con `lms server start`; los ejemplos de la documentación usan el puerto 1234.",
+            "Desde la versión 0.4.0, el motor llama.cpp procesa peticiones en paralelo (4 por defecto).",
+            "No encontramos entrenamiento ni carga de adaptadores LoRA en la documentación; primero fusiona el adaptador con el modelo.",
           ],
         },
         gpuMemory: {
-          id: 'gpu-memory',
-          title: '¿Cómo configuras la memoria GPU en LM Studio?',
-          content: 'LM Studio te permite controlar cuánta VRAM de GPU usa el modelo:',
+          id: "gpu-memory",
+          title: "La descarga en GPU decide qué parte del modelo usa la tarjeta gráfica",
+          content: "Se ajusta al cargar el modelo, en los ajustes de carga o en la línea de comandos.",
           items: [
-            '1. Haz clic en **Configuración** (icono de engranaje en la parte inferior izquierda).',
-            '2. Encuentra el control deslizante de **Aceleración GPU** (predeterminado: 100 %).',
-            '3. Desliza al 50 % si quieres que la GPU use el 50 % del VRAM, liberando el resto para otras aplicaciones.',
-            '4. Menor asignación de GPU = menor velocidad de inferencia, pero más margen para apps simultáneas.',
-            '5. Haz clic en **Reiniciar** para aplicar los cambios.',
+            "**La descarga completa** suele ser la más rápida si el modelo y su contexto caben en la memoria de vídeo.",
+            "**La descarga parcial** permite un modelo mayor, con algunas capas en el procesador. La velocidad baja.",
+            "**Valores por modelo:** abre My Models, pulsa el engranaje junto al modelo y guarda tus ajustes de carga.",
+            "**CPU Thread Pool Size**, en los ajustes avanzados, fija cuántos hilos del procesador trabajan en la parte que no está en la GPU.",
+            "**Calcula antes:** `--estimate-only` muestra la memoria prevista sin cargar el modelo.",
           ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'Compensación de asignación de GPU en LM Studio: 100% y 80% funcionan casi a velocidad base, 50% es 2-5x más lento, 10% es 5-10x más lento -- 80% es el punto de partida recomendado.',
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          id: 'context-window',
-          title: '¿Cómo extiendes la ventana de contexto?',
-          content: 'La ventana de contexto es el número máximo de tokens (texto) que el modelo puede leer. Extenderla permite conversaciones más largas, pero consume más VRAM.',
+          id: "context-window",
+          title: "La longitud de contexto cambia memoria por conversaciones más largas",
+          content: "La longitud de contexto es el número de tokens que el modelo puede tener en cuenta a la vez.",
           items: [
-            '1. Abre Configuración → Servidor.',
-            '2. Busca **Longitud de contexto** (predeterminado: límite integrado del modelo).',
-            '3. Aumenta a 4k, 8k, 16k o 32k (según el soporte del modelo).',
-            '4. Cada duplicación de la longitud de contexto duplica aproximadamente el uso de VRAM.',
-            '5. Prueba tu contexto extendido iniciando un chat y proporcionando prompts largos.',
+            "Ajústala en la carga del modelo o con `--context-length`.",
+            "Un valor mayor necesita más memoria; un modelo que antes cabía puede pasar en parte al procesador.",
+            "Cada modelo tiene un máximo, indicado en su ficha.",
+            "Empieza con 8.192 tokens y súbelo solo si tus documentos o tu código lo necesitan.",
           ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'Escalado de VRAM de la ventana de contexto en LM Studio: 4K tokens usa ~2 GB de caché KV, 8K ~4 GB, 16K ~8 GB, y 32K ~16 GB -- superar 16K normalmente requiere una GPU de 24 GB+.',
         },
-        localAPI: {
-          id: 'local-api',
-          title: '¿Cómo activas la API local de LM Studio (Beta)?',
-          content: 'La API local de LM Studio (beta a partir de abril de 2026) imita la API de OpenAI:',
-          codeBlock: '# 1. Open LM Studio Settings → Server\n# 2. Turn on "Enable local API server"\n# 3. API runs at http://localhost:1234/v1\n\n# 4. Use it like Ollama:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="not-needed"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Hello"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "El servidor API local conecta otras aplicaciones con tu modelo",
+          content: "LM Studio ofrece endpoints compatibles con OpenAI (modelos, chat completions, completions, embeddings, responses) y también compatibles con Anthropic.",
+          numberedItems: [
+            "Abre la pestaña Developer: Descarga primero un modelo y cambia a la pestaña Developer de LM Studio.",
+            "Inicia el servidor: Activa el interruptor Start server o ejecuta `lms server start` en un terminal.",
+            "Conecta tu aplicación: Usa http://localhost:1234/v1 como URL base en tu cliente de OpenAI.",
+          ],
+          items: [
+            "Por defecto, el servidor solo escucha en tu propio equipo (127.0.0.1).",
+            "Si lo abres a la red, activa la autenticación, como recomienda la documentación.",
+            "Para equipos sin pantalla, LM Studio ofrece el servicio llmster.",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "Las peticiones en paralelo sustituyen a la cola de espera",
+          content: "Desde LM Studio 0.4.0, varias peticiones al mismo modelo pueden procesarse juntas (continuous batching).",
+          items: [
+            "Ajusta **Max Concurrent Predictions** en los ajustes avanzados de carga; por defecto es 4.",
+            "La documentación lo indica para el motor llama.cpp, con soporte para MLX anunciado.",
+            "Ayuda en trabajos por lotes y con agentes. Cada respuesta puede tardar más cuando hay muchas a la vez.",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
         },
         videoWalkthrough: {
-          id: 'video-walkthrough',
-          title: 'Ver: Ejecutar Claude Code con LM Studio en hardware local',
-          content: 'En este tutorial de la comunidad, un desarrollador demuestra cómo ejecutar Claude Code con Qwen 3.5 en una RTX 5090, usando LM Studio Link para conectar una máquina Linux con GPU a un MacBook, sin necesidad de claves de API en la nube. El video cubre la configuración completa y construye un panel de control en Next.js usando únicamente inferencia local de IA.',
-          youtubeUrl: 'https://www.youtube.com/watch?v=3zSANOIBHYw',
+          id: "video-walkthrough",
+          title: "Vídeo: Claude Code con LM Studio en hardware propio",
+          content: "En este vídeo de la comunidad, un desarrollador ejecuta Claude Code con un modelo Qwen en su equipo con GPU y accede desde un MacBook mediante LM Link. Es un vídeo de terceros, no una prueba nuestra.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: '¿Puedes ajustar fino modelos con LM Studio?',
-          content: [
-            '**A partir de abril de 2026, LM Studio no tiene ajuste fino con LoRA integrado.** Para ajuste fino, usa:',
-            '- **Text-Generation-WebUI** (la opción más sencilla para LoRA)',
-            '- **LLaMA-Factory** (avanzado, de nivel producción)',
-            '- **unsloth** (el más rápido, óptimo para el uso de VRAM)',
-            'LM Studio es adecuado para aplicar adaptadores LoRA preentrenados, pero no para entrenar nuevos. Las versiones futuras pueden añadir el entrenamiento LoRA directamente.',
-          ],
-        },
-        batch: {
-          id: 'batch-inference',
-          title: '¿Cómo ejecutas inferencia por lotes en LM Studio?',
-          content: [
-            '**La inferencia por lotes significa procesar múltiples prompts sin esperar las respuestas entre ellos.** LM Studio no tiene un modo por lotes integrado, pero puedes simularlo mediante la API o un bucle en Python:',
-          ],
-          codeBlock: '# Python: batch inference via LM Studio API\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "What is 2+2?",\n  "Explain quantum computing",\n  "How do transformers work?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: '¿Cómo mides el rendimiento del modelo en LM Studio?',
-          content: 'LM Studio incluye una herramienta de benchmark integrada:',
+          id: "lora-finetuning",
+          title: "Los adaptadores LoRA deben fusionarse antes de usarlos en LM Studio",
+          content: "No encontramos en la documentación de LM Studio entrenamiento LoRA ni una opción para cargar un adaptador por separado.",
           items: [
-            '1. Carga un modelo en LM Studio.',
-            '2. Haz clic en **Configuración** → pestaña **Benchmark**.',
-            '3. Haz clic en **Ejecutar benchmark** -- mide tokens/segundo para tu hardware específico.',
-            '4. Los resultados muestran el rendimiento base sin la sobrecarga del chat.',
-            'Esto te ayuda a comprender la velocidad esperada antes de desplegar en producción.',
+            "Entrena el adaptador con una herramienta como Unsloth.",
+            "Conviértelo a GGUF con el script de conversión de llama.cpp.",
+            "Fusiónalo con su modelo base con `llama-export-lora`.",
+            "Importa el archivo con `lms import` y cárgalo como cualquier otro modelo.",
+            "Usa exactamente el modelo base con el que se entrenó el adaptador.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "La decodificación especulativa puede acelerar las respuestas",
+          content: "Un modelo borrador pequeño propone tokens y el modelo grande los comprueba.",
+          items: [
+            "El modelo borrador debe usar el mismo vocabulario que el principal.",
+            "En modo Power User o superior, elígelo en Speculative Decoding, en la barra lateral del chat.",
+            "La mejora depende de la pareja de modelos y la tarea; compara los tokens por segundo con y sin él.",
           ],
         },
         commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Errores comunes con las funciones avanzadas de LM Studio',
+          id: "common-mistakes",
+          title: "Los errores habituales frenan el modelo o impiden cargarlo",
           items: [
-            '**Reducir demasiado la asignación de GPU y culpar al modelo por la lentitud.** Si estableces la GPU al 10 %, la inferencia será 5-10× más lenta porque se ejecuta principalmente en la CPU. Primero prueba con una asignación de GPU del 80 % o más.',
-            '**Extender la ventana de contexto más allá del soporte del modelo.** Los modelos tienen longitudes de contexto máximas soportadas. Superar ese límite no añade capacidad; simplemente desperdicia VRAM.',
-            '**Esperar entrenamiento LoRA en LM Studio.** A partir de abril de 2026, no está disponible. Usa Text-Generation-WebUI o librerías de entrenamiento.',
-            '**Olvidar que la API necesita activarse explícitamente.** La API local está desactivada por defecto. Actívala en Configuración → Servidor.',
+            "**Fijar un contexto muy largo por defecto.** Ocupa memoria que el propio modelo puede necesitar.",
+            "**Descargar en la GPU más de lo que cabe.** Usa la estimación o reduce el valor.",
+            "**Abrir el servidor a la red sin autenticación.** Otras personas de la red podrían usarlo.",
+            "**Intentar cargar un archivo LoRA solo.** Fusiónalo antes con el modelo base.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'Preguntas frecuentes sobre las funciones avanzadas de LM Studio',
+          id: "faq",
+          title: "Preguntas frecuentes",
           faqs: [
-            { q: '¿Cuál es la diferencia entre la API de LM Studio y la API de Ollama?', a: 'Ambas exponen endpoints compatibles con OpenAI. La API de LM Studio usa localhost:1234, la de Ollama usa localhost:11434. Ambas funcionan de forma idéntica. Elige la herramienta que prefieras para chatear.' },
-            { q: '¿Puedo usar la API de LM Studio en producción?', a: 'Funciona, pero la API de Ollama es más madura. La API de LM Studio está en beta. Para producción, Ollama es la opción más segura.' },
-            { q: '¿Reducir la asignación de GPU reduce los requisitos de VRAM?', a: 'Sí. Reducir la asignación de GPU al 50 % aproximadamente reduce a la mitad el uso de VRAM, pero la inferencia es 2-5× más lenta porque el modelo se ejecuta parcialmente en la CPU.' },
-            { q: '¿Cuál es el impacto de aumentar la ventana de contexto en LM Studio?', a: 'Un contexto más largo permite que los modelos recuerden más historial de conversación, pero aumenta el uso de VRAM y la latencia. Un contexto de 2K usa aproximadamente el doble de VRAM que uno de 512 tokens. Haz benchmarks tras cada cambio.' },
-            { q: '¿Debo usar el 100 % de aceleración GPU en LM Studio?', a: 'No siempre. Usa el 100 % para máxima velocidad si solo ejecutas LM Studio. Reduce al 50-75 % si necesitas margen de VRAM para navegadores, IDEs u otras tareas de GPU. Mide la velocidad de inferencia en cada nivel.' },
-            { q: '¿Cómo uso LM Studio como backend para otras aplicaciones?', a: 'Activa el Servidor local en Configuración. Expone endpoints compatibles con OpenAI en localhost:1234. Apunta cualquier SDK de OpenAI (Python, Node.js) a esta URL como base_url para usar modelos locales.' },
-            { q: '¿LM Studio soporta el ajuste fino con LoRA?', a: 'A partir de abril de 2026, el ajuste fino con LoRA no está integrado en LM Studio. Usa Unsloth o scripts de entrenamiento de llama.cpp para flujos de ajuste fino. LM Studio puede cargar y ejecutar archivos de adaptadores LoRA desde el disco.' },
-            { q: '¿Cómo ejecuto inferencia por lotes en LM Studio?', a: 'Usa la API local de LM Studio con un bucle. Envía múltiples solicitudes POST a /v1/chat/completions con distintos prompts. LM Studio procesa cada solicitud de forma secuencial a partir de abril de 2026.' },
-            { q: '¿Cómo mido la velocidad de mi modelo en LM Studio?', a: 'LM Studio muestra tokens/segundo en la barra de estado durante la inferencia. La pestaña Rendimiento ofrece métricas de latencia, uso de VRAM y velocidad de generación. Ejecuta un prompt largo para obtener benchmarks estables.' },
-            { q: '¿Puedo ajustar temperatura y top-p en LM Studio?', a: 'Sí. Haz clic en el icono de Configuración (engranaje) del panel de chat para acceder a los controles de temperatura, top-p, top-k y penalización por repetición. La temperatura 0.7 es el valor predeterminado; valores menores producen resultados más deterministas.' },
-            { q: '¿Cómo cargo un modelo GGUF personalizado en LM Studio?', a: 'Descarga el archivo .gguf manualmente y colócalo en el directorio de modelos de LM Studio (~/.lmstudio/models en macOS/Linux). LM Studio escanea esta carpeta y lista los modelos personalizados en el selector de modelos.' },
-            { q: '¿Qué configuraciones de LM Studio mejoran la velocidad en tareas de programación?', a: 'Usa cuantización Q4_K_M para la inferencia más rápida. Establece la ventana de contexto en 4K (suficiente para archivos de código). Activa el 100 % de descarga en GPU. Usa un modelo con buen soporte para programación (Qwen3-Coder, DeepSeek-Coder).' },
-            { q: '¿Puedo desactivar el historial de chat en LM Studio para pruebas?', a: 'Sí. Haz clic en "Nuevo chat" para comenzar de cero. Para pruebas basadas en API, omite los mensajes anteriores del array de mensajes y envía solo un system prompt + mensaje de usuario. Esto simula la inferencia sin contexto previo.' },
+            { q: "¿LM Studio admite adaptadores LoRA?", a: "No encontramos en la documentación ninguna opción para cargar o entrenar un adaptador LoRA por separado. Puedes fusionarlo con su modelo base con llama.cpp e importar el archivo GGUF." },
+            { q: "¿Dónde están los ajustes de GPU en LM Studio?", a: "En los ajustes de carga que aparecen al cargar un modelo. En My Models puedes guardarlos por modelo." },
+            { q: "¿Cómo inicio el servidor API de LM Studio?", a: "Abre la pestaña Developer y activa Start server, o ejecuta lms server start en un terminal." },
+            { q: "¿Qué puerto usa la API de LM Studio?", a: "Los ejemplos de la documentación usan el puerto 1234. Puedes elegir otro con lms server start --port." },
+            { q: "¿LM Studio puede atender varias peticiones a la vez?", a: "Sí. Desde la versión 0.4.0 el motor llama.cpp procesa peticiones en paralelo; Max Concurrent Predictions es 4 por defecto." },
+            { q: "¿En qué se diferencia la API de LM Studio de la de Ollama?", a: "Ambas ofrecen endpoints compatibles con OpenAI. LM Studio usa el puerto 1234 en sus ejemplos y Ollama el 11434 por defecto." },
+            { q: "¿Dónde pongo un archivo GGUF que descargué yo?", a: "Ejecuta lms import con la ruta del archivo o colócalo en ~/.lmstudio/models/publisher/model/." },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: 'Lecturas relacionadas',
+          id: "related-reading",
+          title: "Lecturas relacionadas",
           items: [
-            '[Cómo instalar LM Studio](/es/local-llms/how-to-install-lm-studio) -- Guía de instalación.',
-            '[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio) -- Comparación detallada.',
-            '[API local de LLM compatible con OpenAI](/es/local-llms/local-llm-openai-compatible-api) -- Documentación de la API.',
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- Motores de inferencia.',
+            "[Cómo instalar LM Studio](/es/local-llms/how-to-install-lm-studio)",
+            "[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)",
+            "[APIs locales compatibles con OpenAI](/es/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui vs vLLM vs llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: 'Fuentes',
+          id: "sources",
+          title: "Fuentes",
           items: [
-            'Documentación de LM Studio -- lmstudio.ai/docs',
-            'LM Studio Local Server (Beta) -- lmstudio.ai/docs/local-server/overview',
-            'Compatibilidad con la API de OpenAI -- platform.openai.com/docs/api-reference',
-            'Los parámetros avanzados del modelo habilitan técnicas de prompting avanzadas. Para desbloquearlos: [prompting en cadena de pensamiento](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting) muestra cómo estructurar el razonamiento en varios pasos en modelos locales.',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
@@ -1769,321 +1716,283 @@ schema: {
       freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-ar.webp',
-      title: '⁨LM Studio⁩: الميزات المتقدمة ⁨2026⁩ (⁨GPU⁩ و⁨LoRA⁩ والضبط الدقيق)',
-      seoTitle: '⁨LM Studio⁩: ⁨GPU⁩ و⁨API⁩ و⁨LoRA⁩ — إعداد متقدم ⁨2026⁩',
-      intro: 'يُعد LM Studio في المقام الأول تطبيق محادثة، لكنه يتضمن أيضًا ميزات متقدمة للمطورين: إعداد ذاكرة GPU وضبط نافذة السياق وواجهة API متوافقة مع OpenAI والتكامل مع أدوات الضبط الدقيق. يتوسع LM Studio إلى ما بعد المحادثة لدعم سير العمل الاحترافي مثل الضبط الدقيق باستخدام LoRA والاستدلال على دفعات.',
-      metaDescription: 'خادم ⁨API⁩ على المنفذ ⁨1234⁩، تحكم دقيق في طبقات ⁨GPU⁩ من ⁨10%⁩ إلى ⁨100%⁩، توسيع نافذة السياق حتى ⁨32k⁩، وتحميل ⁨LoRA⁩ — دليل مطورين ⁨2026⁩.',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-ar.webp",
+      title: "إعدادات LM Studio المتقدمة: بطاقة الرسومات وخادم API وLoRA",
+      seoTitle: "إعدادات LM Studio المتقدمة: GPU وخادم API وLoRA",
+      intro: "LM Studio تطبيق مكتبي لتشغيل النماذج اللغوية محلياً، وفيه من الإعدادات أكثر مما توحي به نافذة المحادثة. يشرح هذا الدليل تحميل النموذج على بطاقة الرسومات وطول السياق وخادم API المحلي والطلبات المتوازية وفك الترميز التخميني والتعامل مع محولات LoRA.",
+      metaDescription: "إعدادات LM Studio المتقدمة: تحميل النموذج على بطاقة الرسومات، وطول السياق، وخادم API المحلي على المنفذ 1234، والطلبات المتوازية ومحولات LoRA.",
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**يُعد LM Studio في المقام الأول تطبيق محادثة، لكنه يتضمن أيضًا ميزات متقدمة للمطورين: إعداد ذاكرة GPU وضبط نافذة السياق وواجهة API متوافقة مع OpenAI والتكامل مع أدوات الضبط الدقيق.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**أهم إعدادين في LM Studio هما مقدار التحميل على بطاقة الرسومات وطول السياق، فهما يحددان ما إذا كان النموذج يتسع في الذاكرة. يُشغَّل خادم API المحلي من تبويب Developer ويمكنه معالجة عدة طلبات بالتوازي.**",
       audience: 'المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات',
-      readTime: '9 دقائق للقراءة',
+      readTime: '5 دقائق للقراءة',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio المتقدم',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LM Studio: الميزات المتقدمة 2026 (GPU وAPI والضبط الدقيق)',
-        'description': 'الميزات المتقدمة لـ LM Studio: تحسين GPU ونافذة السياق وواجهة API والاستدلال على دفعات. دليل للمطورين في سير عمل LLM المحلي بالإنتاج. 2026.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/lm-studio-advanced-features',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'ar',
-        'about': [
-          { '@type': 'Thing', 'name': 'LM Studio' },
-          { '@type': 'Thing', 'name': 'تحسين GPU' },
-          { '@type': 'Thing', 'name': 'الضبط الدقيق باستخدام LoRA' },
-          { '@type': 'Thing', 'name': 'الاستدلال المحلي لنماذج LLM' },
-        ],
-        'speakable': {
-          '@type': 'SpeakableSpecification',
-          'cssSelector': ['.article-intro', '.key-takeaways'],
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "إعدادات LM Studio المتقدمة: GPU وخادم API وLoRA",
+        "description": "إعدادات LM Studio المتقدمة: تحميل النموذج على بطاقة الرسومات، وطول السياق، وخادم API المحلي على المنفذ 1234، والطلبات المتوازية ومحولات LoRA.",
+        "url": "https://www.promptquorum.com/ar/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
         },
-        'educationalLevel': 'Advanced',
-        'proficiencyLevel': 'Advanced',
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "ar"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'إعداد الميزات المتقدمة في LM Studio',
-        'description': 'دليل خطوة بخطوة لتحسين تخصيص GPU وطول السياق وإعداد واجهة API والاستدلال على دفعات وقياس الأداء في LM Studio.',
-        'inLanguage': 'ar',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'إعداد ذاكرة GPU', 'text': 'افتح الإعدادات ← شريط تمرير تسريع GPU. اضبطه من 10 إلى 100% من VRAM. تُحرر القيم الأصغر GPU للتطبيقات الأخرى؛ بينما تُعظِّم القيم الأكبر سرعة الاستدلال.' },
-          { '@type': 'HowToStep', 'name': 'ضبط نافذة السياق', 'text': 'في الإعدادات، زِد طول السياق حتى حد النموذج. يستهلك السياق الأكبر مزيدًا من VRAM، لكنه يتيح محادثات أطول دون فقدان السجل.' },
-          { '@type': 'HowToStep', 'name': 'تفعيل واجهة API المحلية (تجريبية)', 'text': 'فعِّل الخادم المحلي في الإعدادات لعرض نقاط نهاية متوافقة مع OpenAI على localhost:1234. ادمجها مع أي عميل متوافق مع OpenAI.' },
-          { '@type': 'HowToStep', 'name': 'إعداد الضبط الدقيق باستخدام LoRA', 'text': 'اعتبارًا من أبريل 2026، الضبط الدقيق باستخدام LoRA غير مدمج في LM Studio. استخدم Text-Generation-WebUI أو سكربتات التدريب لسير عمل الضبط الدقيق.' },
-          { '@type': 'HowToStep', 'name': 'تشغيل الاستدلال على دفعات', 'text': 'عالِج عدة مطالبات في آن واحد باستخدام وضع الدفعات. مفيد للتقييمات والاختبارات ومهام الاستدلال واسعة النطاق.' },
-          { '@type': 'HowToStep', 'name': 'قياس الأداء', 'text': 'استخدم علامة تبويب الأداء لقياس عدد الـ token/الثانية وزمن الاستجابة واستخدام VRAM. أجرِ قياسات أداء بعد تغييرات GPU/السياق للتحقق من التحسينات.' },
-        ],
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "خادم API المحلي يربط تطبيقات أخرى بنموذجك",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "افتح تبويب Developer",
+            "text": "نزّل نموذجاً أولاً ثم انتقل إلى تبويب Developer في LM Studio."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "شغّل الخادم",
+            "text": "فعّل مفتاح Start server أو نفّذ `lms server start` في الطرفية."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "اربط تطبيقك",
+            "text": "استخدم http://localhost:1234/v1 عنواناً أساسياً في عميل OpenAI."
+          }
+        ]
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        mainEntity: [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'ما الفرق بين واجهة API الخاصة بـ LM Studio وواجهة API الخاصة بـ Ollama؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'كلتاهما تعرض نقاط نهاية متوافقة مع OpenAI. تستخدم واجهة API الخاصة بـ LM Studio العنوان localhost:1234، وتستخدم واجهة Ollama العنوان localhost:11434. كلتاهما تعملان بشكل متقارب. اختر الأداة التي تفضلها للمحادثة.',
-            },
+            "@type": "Question",
+            "name": "هل يدعم LM Studio محولات LoRA؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لم نجد في الوثائق خياراً لتحميل محول LoRA منفصل أو تدريبه. يمكنك دمجه مع نموذجه الأساسي باستخدام llama.cpp ثم استيراد ملف GGUF الناتج."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل يمكنني استخدام واجهة API الخاصة بـ LM Studio في الإنتاج؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'تعمل، لكن واجهة API الخاصة بـ Ollama أكثر نضجًا. واجهة API الخاصة بـ LM Studio في مرحلة تجريبية. للإنتاج، يُعد Ollama الخيار الأكثر أمانًا.',
-            },
+            "@type": "Question",
+            "name": "أين توجد إعدادات بطاقة الرسومات في LM Studio؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "في إعدادات التحميل التي تظهر عند تحميل نموذج، ويمكن حفظها لكل نموذج من My Models."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل يقلل خفض تخصيص GPU من متطلبات VRAM؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم. خفض تخصيص GPU إلى 50% تقريبًا يقلل استخدام VRAM إلى النصف، لكن الاستدلال يصبح أبطأ بمقدار 2-5× لأن النموذج يعمل جزئيًا على CPU.',
-            },
+            "@type": "Question",
+            "name": "كيف أشغّل خادم API في LM Studio؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "افتح تبويب Developer وفعّل Start server، أو نفّذ lms server start في الطرفية."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'ما تأثير زيادة نافذة السياق في LM Studio؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'يتيح السياق الأطول للنماذج تذكُّر مزيد من سجل المحادثة، لكنه يزيد من استخدام VRAM وزمن الاستجابة. يستخدم سياق 2K نحو ضعف VRAM مقارنةً بسياق 512 token. أجرِ قياس أداء بعد كل تغيير.',
-            },
+            "@type": "Question",
+            "name": "ما المنفذ الذي تستخدمه واجهة LM Studio؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "تستخدم أمثلة الوثائق المنفذ 1234، ويمكنك اختيار غيره بالأمر lms server start --port."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل ينبغي استخدام تسريع GPU بنسبة 100% في LM Studio؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'ليس دائمًا. استخدم 100% لأقصى سرعة إذا كنت تُشغِّل LM Studio فقط. اخفض إلى 50-75% إذا احتجت إلى هامش VRAM للمتصفحات أو بيئات IDE أو مهام GPU الأخرى. قِس سرعة الاستدلال عند كل مستوى.',
-            },
+            "@type": "Question",
+            "name": "هل يستطيع LM Studio معالجة عدة طلبات معاً؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم. منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي، والقيمة الافتراضية لـ Max Concurrent Predictions هي 4."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'كيف أستخدم LM Studio كخلفية لتطبيقات أخرى؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'فعِّل الخادم المحلي في الإعدادات. يعرض نقاط نهاية متوافقة مع OpenAI على localhost:1234. وجِّه أي SDK خاص بـ OpenAI (Python أو Node.js) إلى هذا العنوان بوصفه base_url لاستخدام النماذج المحلية.',
-            },
+            "@type": "Question",
+            "name": "ما الفرق بين واجهة LM Studio وواجهة Ollama؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "كلتاهما تقدم نقاط نهاية متوافقة مع OpenAI. يستخدم LM Studio المنفذ 1234 في أمثلته، ويستخدم Ollama المنفذ 11434 افتراضياً."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'هل يدعم LM Studio الضبط الدقيق باستخدام LoRA؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'اعتبارًا من أبريل 2026، الضبط الدقيق باستخدام LoRA غير مدمج في LM Studio. استخدم Unsloth أو سكربتات تدريب llama.cpp لسير عمل الضبط الدقيق. يمكن لـ LM Studio تحميل وتشغيل ملفات محوِّلات LoRA من القرص.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كيف أُشغِّل الاستدلال على دفعات في LM Studio؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'استخدم واجهة API المحلية لـ LM Studio مع حلقة. أرسل عدة طلبات POST إلى /v1/chat/completions بمطالبات مختلفة. يعالج LM Studio كل طلب على نحو متسلسل اعتبارًا من أبريل 2026.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كيف أقيس سرعة نموذجي في LM Studio؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'يعرض LM Studio عدد الـ token/الثانية في شريط الحالة أثناء الاستدلال. توفر علامة تبويب الأداء مقاييس لزمن الاستجابة واستخدام VRAM وسرعة التوليد. شغِّل مطالبة طويلة للحصول على قياسات أداء مستقرة.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل يمكنني ضبط temperature وtop-p في LM Studio؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم. انقر على أيقونة الإعدادات (الترس) في لوحة المحادثة للوصول إلى عناصر التحكم في temperature وtop-p وtop-k وعقوبة التكرار. القيمة الافتراضية لـ temperature هي 0.7؛ وتُنتج القيم الأصغر مخرجات أكثر حتمية.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كيف أُحمِّل نموذج GGUF مخصصًا في LM Studio؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نزِّل ملف .gguf يدويًا وضعه في دليل النماذج الخاص بـ LM Studio (‎~/.lmstudio/models على macOS/Linux). يفحص LM Studio هذا المجلد ويُدرج النماذج المخصصة في مُحدِّد النماذج.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ما إعدادات LM Studio التي تُحسِّن السرعة في مهام البرمجة؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'استخدم تكميم Q4_K_M لأسرع استدلال. اضبط نافذة السياق على 4K (كافية لملفات الكود). فعِّل التفريغ الكامل إلى GPU بنسبة 100%. استخدم نموذجًا بدعم جيد للبرمجة (Qwen3-Coder أو DeepSeek-Coder).',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل يمكنني تعطيل سجل المحادثة في LM Studio للاختبار؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم. انقر على "محادثة جديدة" للبدء من الصفر. للاختبار القائم على API، احذف الرسائل السابقة من مصفوفة الرسائل وأرسل system prompt + رسالة المستخدم فقط. هذا يُحاكي الاستدلال دون سياق سابق.',
-            },
-          },
-        ],
+            "@type": "Question",
+            "name": "أين أضع ملف GGUF نزّلته بنفسي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نفّذ lms import مع مسار الملف، أو ضعه داخل ~/.lmstudio/models/publisher/model/."
+            }
+          }
+        ]
       },
       toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'إعداد ذاكرة GPU', anchor: '#gpu-memory' },
-        { label: 'ضبط نافذة السياق', anchor: '#context-window' },
-        { label: 'واجهة API المحلية لـ LM Studio (تجريبية)', anchor: '#local-api' },
-        { label: 'شاهد: تشغيل Claude Code مع LM Studio', anchor: '#video-walkthrough' },
-        { label: 'LoRA والضبط الدقيق', anchor: '#lora-finetuning' },
-        { label: 'الاستدلال على دفعات', anchor: '#batch-inference' },
-        { label: 'قياس الأداء', anchor: '#benchmarking' },
-        { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
-        { label: 'المصادر', anchor: '#sources' },
+        { label: "النقاط الرئيسية", anchor: "#key-takeaways" },
+        { label: "التحميل على بطاقة الرسومات يحدد مقدار ما يعمل من النموذج عليها", anchor: "#gpu-memory" },
+        { label: "طول السياق يستهلك ذاكرة مقابل محادثات أطول", anchor: "#context-window" },
+        { label: "خادم API المحلي يربط تطبيقات أخرى بنموذجك", anchor: "#local-api" },
+        { label: "الطلبات المتوازية تغني عن الانتظار في الطابور", anchor: "#parallel-requests" },
+        { label: "فيديو: Claude Code مع LM Studio على عتاد محلي", anchor: "#video-walkthrough" },
+        { label: "محولات LoRA يجب دمجها قبل استخدامها في LM Studio", anchor: "#lora-finetuning" },
+        { label: "فك الترميز التخميني قد يسرّع الإجابات", anchor: "#speed" },
+        { label: "أخطاء شائعة تبطئ النموذج أو تمنع تحميله", anchor: "#common-mistakes" },
+        { label: "الأسئلة الشائعة", anchor: "#faq" },
+        { label: "قراءة ذات صلة", anchor: "#related-reading" },
+        { label: "المصادر", anchor: "#sources" },
       ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
+          id: "key-takeaways",
+          title: "النقاط الرئيسية",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: "Les fonctionnalités avancées de LM Studio pour les développeurs incluent la configuration de la mémoire GPU, l'ajustement de la fenêtre de contexte, un serveur API local compatible OpenAI, et la possibilité de charger des adaptateurs LoRA pré-entraînés -- même si l'entraînement LoRA lui-même n'est pas intégré." },
-            { type: 'plain-terms', text: "En plus de sa fenêtre de chat, LM Studio propose des réglages pensés pour les développeurs : la part du modèle qui tourne sur le GPU, la durée pendant laquelle une conversation peut être mémorisée, et un serveur API local auquel d'autres applications peuvent se connecter. Il peut aussi charger un adaptateur LoRA entraîné par quelqu'un d'autre, mais on ne peut pas en entraîner un directement dans LM Studio -- cela nécessite toujours un outil séparé." },
+            { type: "one-sentence", text: "يتيح LM Studio ضبط التحميل على بطاقة الرسومات وطول السياق لكل نموذج، وتقديم النماذج عبر واجهة متوافقة مع OpenAI ومعالجة الطلبات بالتوازي؛ ولا تصف وثائقه تدريب محولات LoRA أو تحميلها." },
+            { type: "plain-terms", text: "إضافة إلى المحادثة، يمكنك تحديد الجزء الذي يعمل من النموذج على بطاقة الرسومات، ومقدار النص الذي يأخذه في الاعتبار، والسماح لبرامج أخرى على جهازك باستخدامه." },
           ],
           items: [
-            'يحتوي LM Studio على إعدادات متقدمة في علامة تبويب الإعدادات ← الخادم (خيارات GPU وطول السياق).',
-            'يمكن ضبط ذاكرة GPU يدويًا من 10% إلى 100% من VRAM -- تُحرر القيم الأصغر GPU للتطبيقات الأخرى.',
-            'يمكن تمديد نافذة السياق (عدد الـ token التي يراها النموذج) حتى حد النموذج، لكنها تستهلك مزيدًا من VRAM.',
-            'تعرض واجهة API المحلية (التجريبية) نقاط نهاية متوافقة مع OpenAI على localhost:1234 للتكامل.',
-            'اعتبارًا من أبريل 2026، الضبط الدقيق باستخدام LoRA غير مدمج في LM Studio؛ استخدم Text-Generation-WebUI أو سكربتات التدريب.',
+            "يحدد التحميل على بطاقة الرسومات مقدار ما يعمل من النموذج عليها؛ والباقي يعمل على المعالج بسرعة أقل.",
+            "السياق الأطول يحتاج ذاكرة أكبر.",
+            "يُشغَّل خادم API من تبويب Developer أو بالأمر `lms server start`؛ وتستخدم أمثلة الوثائق المنفذ 1234.",
+            "منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي (الافتراضي: 4).",
+            "لم نجد في الوثائق تدريباً لمحولات LoRA أو تحميلاً لها؛ ادمج المحول بالنموذج أولاً.",
           ],
         },
         gpuMemory: {
-          id: 'gpu-memory',
-          title: 'كيف تُعِد ذاكرة GPU في LM Studio؟',
-          content: 'يتيح لك LM Studio التحكم في مقدار VRAM الخاص بـ GPU الذي يستخدمه النموذج:',
+          id: "gpu-memory",
+          title: "التحميل على بطاقة الرسومات يحدد مقدار ما يعمل من النموذج عليها",
+          content: "تضبطه عند تحميل النموذج، من إعدادات التحميل أو من سطر الأوامر.",
           items: [
-            '1. انقر على **الإعدادات** (أيقونة الترس في أسفل اليسار).',
-            '2. ابحث عن شريط تمرير **تسريع GPU** (الافتراضي: 100%).',
-            '3. اسحب إلى 50% إذا أردت أن تستخدم GPU نسبة 50% من VRAM، مُحررًا الباقي للتطبيقات الأخرى.',
-            '4. تخصيص أقل لـ GPU = سرعة استدلال أقل، لكن هامش أكبر للتطبيقات المتزامنة.',
-            '5. انقر على **إعادة التحميل** لتطبيق التغييرات.',
+            "**التحميل الكامل** هو الأسرع عادة إذا اتسعت ذاكرة الرسومات للنموذج وسياقه.",
+            "**التحميل الجزئي** يتيح نموذجاً أكبر مع بقاء بعض الطبقات على المعالج، فتنخفض السرعة.",
+            "**إعدادات افتراضية لكل نموذج:** افتح My Models واضغط رمز الترس بجانب النموذج واحفظ إعدادات التحميل.",
+            "**CPU Thread Pool Size** في الإعدادات المتقدمة يحدد عدد خيوط المعالج المخصصة للجزء غير الموجود على بطاقة الرسومات.",
+            "**قدّر أولاً:** الخيار `--estimate-only` يعرض الذاكرة المتوقعة دون تحميل النموذج.",
           ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'مفاضلة تخصيص GPU في LM Studio: تعمل نسبتا 100% و80% بسرعة قريبة من الأساس، بينما 50% أبطأ بـ 2-5 مرات، و10% أبطأ بـ 5-10 مرات -- 80% هي نقطة البداية الموصى بها.',
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          id: 'context-window',
-          title: 'كيف تُمدِّد نافذة السياق؟',
-          content: 'نافذة السياق هي الحد الأقصى لعدد الـ token (النص) التي يمكن للنموذج قراءتها. يتيح تمديدها محادثات أطول، لكنه يستهلك مزيدًا من VRAM.',
+          id: "context-window",
+          title: "طول السياق يستهلك ذاكرة مقابل محادثات أطول",
+          content: "طول السياق هو عدد الرموز التي يستطيع النموذج أخذها في الاعتبار دفعة واحدة.",
           items: [
-            '1. افتح الإعدادات ← الخادم.',
-            '2. ابحث عن **طول السياق** (الافتراضي: الحد المدمج للنموذج).',
-            '3. زِد إلى 4k أو 8k أو 16k أو 32k (وفقًا لدعم النموذج).',
-            '4. كل مضاعفة لطول السياق تُضاعف تقريبًا استخدام VRAM.',
-            '5. اختبر سياقك الممدَّد ببدء محادثة وتقديم مطالبات طويلة.',
+            "اضبطه من إعدادات التحميل أو بالخيار `--context-length`.",
+            "القيمة الأكبر تحتاج ذاكرة أكبر، وقد ينتقل جزء من نموذج كان يتسع سابقاً إلى المعالج.",
+            "لكل نموذج حد أقصى تذكره بطاقة النموذج.",
+            "ابدأ بـ 8192 رمزاً وارفع القيمة فقط عندما تتطلب مستنداتك أو شيفرتك ذلك.",
           ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'توسّع استخدام VRAM لنافذة السياق في LM Studio: تستهلك 4K توكن حوالي 2 جيجابايت من ذاكرة KV المؤقتة، و8K حوالي 4 جيجابايت، و16K حوالي 8 جيجابايت، و32K حوالي 16 جيجابايت -- تجاوز 16K يتطلب عادةً بطاقة GPU بسعة 24 جيجابايت أو أكثر.',
         },
-        localAPI: {
-          id: 'local-api',
-          title: 'كيف تُفعِّل واجهة API المحلية لـ LM Studio (تجريبية)؟',
-          content: 'تحاكي واجهة API المحلية لـ LM Studio (تجريبية اعتبارًا من أبريل 2026) واجهة OpenAI:',
-          codeBlock: '# 1. Open LM Studio Settings → Server\n# 2. Turn on "Enable local API server"\n# 3. API runs at http://localhost:1234/v1\n\n# 4. Use it like Ollama:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="not-needed"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Hello"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "خادم API المحلي يربط تطبيقات أخرى بنموذجك",
+          content: "يقدم LM Studio نقاط نهاية متوافقة مع OpenAI (النماذج وchat completions وcompletions وembeddings وresponses) وأخرى متوافقة مع Anthropic.",
+          numberedItems: [
+            "افتح تبويب Developer: نزّل نموذجاً أولاً ثم انتقل إلى تبويب Developer في LM Studio.",
+            "شغّل الخادم: فعّل مفتاح Start server أو نفّذ `lms server start` في الطرفية.",
+            "اربط تطبيقك: استخدم http://localhost:1234/v1 عنواناً أساسياً في عميل OpenAI.",
+          ],
+          items: [
+            "يستمع الخادم افتراضياً على جهازك فقط (127.0.0.1).",
+            "إذا فتحته للشبكة ففعّل المصادقة كما توصي الوثائق.",
+            "للأجهزة بلا شاشة يوفر LM Studio الخدمة الخلفية llmster.",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "الطلبات المتوازية تغني عن الانتظار في الطابور",
+          content: "منذ LM Studio 0.4.0 يمكن معالجة عدة طلبات للنموذج نفسه معاً (continuous batching).",
+          items: [
+            "اضبط **Max Concurrent Predictions** في إعدادات التحميل المتقدمة؛ القيمة الافتراضية 4.",
+            "تذكر الوثائق ذلك لمحرك llama.cpp مع الإعلان عن دعم MLX لاحقاً.",
+            "يفيد ذلك المهام المجمعة والوكلاء، لكن كل إجابة قد تتأخر عند تنفيذ الكثير معاً.",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
         },
         videoWalkthrough: {
-          id: 'video-walkthrough',
-          title: 'شاهد: تشغيل Claude Code مع LM Studio على أجهزة محلية',
-          content: 'في هذا الدليل المجتمعي، يوضح أحد المطورين كيفية تشغيل Claude Code مع Qwen 3.5 على RTX 5090، مستخدمًا LM Studio Link لربط جهاز Linux مزوَّد بـ GPU بجهاز MacBook، دون الحاجة إلى مفاتيح API سحابية. يغطي الفيديو الإعداد الكامل ويبني لوحة تحكم في Next.js باستخدام الاستدلال المحلي للذكاء الاصطناعي فقط.',
-          youtubeUrl: 'https://www.youtube.com/watch?v=3zSANOIBHYw',
+          id: "video-walkthrough",
+          title: "فيديو: Claude Code مع LM Studio على عتاد محلي",
+          content: "في هذا الفيديو من المجتمع يشغّل مطور Claude Code مع نموذج Qwen على جهازه المزود ببطاقة رسومات ويصل إليه من MacBook عبر LM Link. إنه فيديو لطرف ثالث وليس اختباراً أجريناه.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: 'هل يمكنك إجراء الضبط الدقيق للنماذج باستخدام LM Studio؟',
-          content: [
-            '**اعتبارًا من أبريل 2026، لا يحتوي LM Studio على ضبط دقيق مدمج باستخدام LoRA.** للضبط الدقيق، استخدم:',
-            '- **Text-Generation-WebUI** (الخيار الأبسط لـ LoRA)',
-            '- **LLaMA-Factory** (متقدم، بمستوى الإنتاج)',
-            '- **unsloth** (الأسرع، الأمثل لاستخدام VRAM)',
-            'يُعد LM Studio مناسبًا لتطبيق محوِّلات LoRA المُدرَّبة مسبقًا، لكن ليس لتدريب محوِّلات جديدة. قد تضيف الإصدارات المستقبلية تدريب LoRA مباشرةً.',
-          ],
-        },
-        batch: {
-          id: 'batch-inference',
-          title: 'كيف تُشغِّل الاستدلال على دفعات في LM Studio؟',
-          content: [
-            '**يعني الاستدلال على دفعات معالجة عدة مطالبات دون انتظار الردود فيما بينها.** لا يحتوي LM Studio على وضع دفعات مدمج، لكن يمكنك محاكاته عبر واجهة API أو حلقة في Python:',
-          ],
-          codeBlock: '# Python: batch inference via LM Studio API\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "What is 2+2?",\n  "Explain quantum computing",\n  "How do transformers work?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: 'كيف تقيس أداء النموذج في LM Studio؟',
-          content: 'يتضمن LM Studio أداة قياس أداء مدمجة:',
+          id: "lora-finetuning",
+          title: "محولات LoRA يجب دمجها قبل استخدامها في LM Studio",
+          content: "لم نجد في وثائق LM Studio تدريباً لمحولات LoRA ولا خياراً لتحميل محول منفصل.",
           items: [
-            '1. حمِّل نموذجًا في LM Studio.',
-            '2. انقر على **الإعدادات** ← علامة تبويب **Benchmark**.',
-            '3. انقر على **تشغيل قياس الأداء** -- يقيس عدد الـ token/الثانية لأجهزتك تحديدًا.',
-            '4. تُظهر النتائج الأداء الأساسي دون عبء المحادثة.',
-            'يساعدك هذا على فهم السرعة المتوقعة قبل النشر في الإنتاج.',
+            "درّب المحول بأداة تدريب مثل Unsloth.",
+            "حوّله إلى صيغة GGUF بسكربت التحويل من llama.cpp.",
+            "ادمجه مع النموذج الأساسي المطابق بالأداة `llama-export-lora`.",
+            "استورد الملف بالأمر `lms import` ثم حمّله كأي نموذج آخر.",
+            "استخدم النموذج الأساسي نفسه الذي دُرّب عليه المحول.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "فك الترميز التخميني قد يسرّع الإجابات",
+          content: "يقترح نموذج مساعد صغير الرموز ويتحقق منها النموذج الكبير.",
+          items: [
+            "يجب أن يستخدم النموذج المساعد مفردات النموذج الرئيسي نفسها.",
+            "في وضع Power User أو أعلى اختره تحت Speculative Decoding في الشريط الجانبي للمحادثة.",
+            "تعتمد الفائدة على زوج النماذج والمهمة، فقارن عدد الرموز في الثانية مع الميزة وبدونها.",
           ],
         },
         commonMistakes: {
-          id: 'common-mistakes',
-          title: 'الأخطاء الشائعة مع الميزات المتقدمة في LM Studio',
+          id: "common-mistakes",
+          title: "أخطاء شائعة تبطئ النموذج أو تمنع تحميله",
           items: [
-            '**خفض تخصيص GPU كثيرًا ولوم النموذج على البطء.** إذا ضبطت GPU على 10%، فسيكون الاستدلال أبطأ بمقدار 5-10× لأنه يعمل بشكل رئيسي على CPU. جرِّب أولًا تخصيص GPU بنسبة 80% أو أكثر.',
-            '**تمديد نافذة السياق إلى ما يتجاوز دعم النموذج.** للنماذج حدود قصوى مدعومة لطول السياق. تجاوز ذلك الحد لا يضيف سعة؛ بل يهدر VRAM فحسب.',
-            '**توقُّع تدريب LoRA في LM Studio.** اعتبارًا من أبريل 2026، غير متاح. استخدم Text-Generation-WebUI أو مكتبات التدريب.',
-            '**نسيان أن واجهة API تحتاج إلى تفعيل صريح.** واجهة API المحلية معطلة افتراضيًا. فعِّلها في الإعدادات ← الخادم.',
+            "**ضبط سياق طويل جداً افتراضياً.** يستهلك ذاكرة قد يحتاجها النموذج نفسه.",
+            "**تحميل أكثر مما تتسع له ذاكرة الرسومات.** استخدم التقدير أو خفّض القيمة.",
+            "**فتح الخادم للشبكة دون مصادقة.** قد يستخدمه آخرون على الشبكة.",
+            "**محاولة تحميل ملف LoRA وحده.** ادمجه أولاً مع النموذج الأساسي.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'الأسئلة الشائعة حول الميزات المتقدمة في LM Studio',
+          id: "faq",
+          title: "الأسئلة الشائعة",
           faqs: [
-            { q: 'ما الفرق بين واجهة API الخاصة بـ LM Studio وواجهة API الخاصة بـ Ollama؟', a: 'كلتاهما تعرض نقاط نهاية متوافقة مع OpenAI. تستخدم واجهة API الخاصة بـ LM Studio العنوان localhost:1234، وتستخدم واجهة Ollama العنوان localhost:11434. كلتاهما تعملان بشكل متقارب. اختر الأداة التي تفضلها للمحادثة.' },
-            { q: 'هل يمكنني استخدام واجهة API الخاصة بـ LM Studio في الإنتاج؟', a: 'تعمل، لكن واجهة API الخاصة بـ Ollama أكثر نضجًا. واجهة API الخاصة بـ LM Studio في مرحلة تجريبية. للإنتاج، يُعد Ollama الخيار الأكثر أمانًا.' },
-            { q: 'هل يقلل خفض تخصيص GPU من متطلبات VRAM؟', a: 'نعم. خفض تخصيص GPU إلى 50% تقريبًا يقلل استخدام VRAM إلى النصف، لكن الاستدلال يصبح أبطأ بمقدار 2-5× لأن النموذج يعمل جزئيًا على CPU.' },
-            { q: 'ما تأثير زيادة نافذة السياق في LM Studio؟', a: 'يتيح السياق الأطول للنماذج تذكُّر مزيد من سجل المحادثة، لكنه يزيد من استخدام VRAM وزمن الاستجابة. يستخدم سياق 2K نحو ضعف VRAM مقارنةً بسياق 512 token. أجرِ قياس أداء بعد كل تغيير.' },
-            { q: 'هل ينبغي استخدام تسريع GPU بنسبة 100% في LM Studio؟', a: 'ليس دائمًا. استخدم 100% لأقصى سرعة إذا كنت تُشغِّل LM Studio فقط. اخفض إلى 50-75% إذا احتجت إلى هامش VRAM للمتصفحات أو بيئات IDE أو مهام GPU الأخرى. قِس سرعة الاستدلال عند كل مستوى.' },
-            { q: 'كيف أستخدم LM Studio كخلفية لتطبيقات أخرى؟', a: 'فعِّل الخادم المحلي في الإعدادات. يعرض نقاط نهاية متوافقة مع OpenAI على localhost:1234. وجِّه أي SDK خاص بـ OpenAI (Python أو Node.js) إلى هذا العنوان بوصفه base_url لاستخدام النماذج المحلية.' },
-            { q: 'هل يدعم LM Studio الضبط الدقيق باستخدام LoRA؟', a: 'اعتبارًا من أبريل 2026، الضبط الدقيق باستخدام LoRA غير مدمج في LM Studio. استخدم Unsloth أو سكربتات تدريب llama.cpp لسير عمل الضبط الدقيق. يمكن لـ LM Studio تحميل وتشغيل ملفات محوِّلات LoRA من القرص.' },
-            { q: 'كيف أُشغِّل الاستدلال على دفعات في LM Studio؟', a: 'استخدم واجهة API المحلية لـ LM Studio مع حلقة. أرسل عدة طلبات POST إلى /v1/chat/completions بمطالبات مختلفة. يعالج LM Studio كل طلب على نحو متسلسل اعتبارًا من أبريل 2026.' },
-            { q: 'كيف أقيس سرعة نموذجي في LM Studio؟', a: 'يعرض LM Studio عدد الـ token/الثانية في شريط الحالة أثناء الاستدلال. توفر علامة تبويب الأداء مقاييس لزمن الاستجابة واستخدام VRAM وسرعة التوليد. شغِّل مطالبة طويلة للحصول على قياسات أداء مستقرة.' },
-            { q: 'هل يمكنني ضبط temperature وtop-p في LM Studio؟', a: 'نعم. انقر على أيقونة الإعدادات (الترس) في لوحة المحادثة للوصول إلى عناصر التحكم في temperature وtop-p وtop-k وعقوبة التكرار. القيمة الافتراضية لـ temperature هي 0.7؛ وتُنتج القيم الأصغر مخرجات أكثر حتمية.' },
-            { q: 'كيف أُحمِّل نموذج GGUF مخصصًا في LM Studio؟', a: 'نزِّل ملف .gguf يدويًا وضعه في دليل النماذج الخاص بـ LM Studio (‎~/.lmstudio/models على macOS/Linux). يفحص LM Studio هذا المجلد ويُدرج النماذج المخصصة في مُحدِّد النماذج.' },
-            { q: 'ما إعدادات LM Studio التي تُحسِّن السرعة في مهام البرمجة؟', a: 'استخدم تكميم Q4_K_M لأسرع استدلال. اضبط نافذة السياق على 4K (كافية لملفات الكود). فعِّل التفريغ الكامل إلى GPU بنسبة 100%. استخدم نموذجًا بدعم جيد للبرمجة (Qwen3-Coder أو DeepSeek-Coder).' },
-            { q: 'هل يمكنني تعطيل سجل المحادثة في LM Studio للاختبار؟', a: 'نعم. انقر على "محادثة جديدة" للبدء من الصفر. للاختبار القائم على API، احذف الرسائل السابقة من مصفوفة الرسائل وأرسل system prompt + رسالة المستخدم فقط. هذا يُحاكي الاستدلال دون سياق سابق.' },
+            { q: "هل يدعم LM Studio محولات LoRA؟", a: "لم نجد في الوثائق خياراً لتحميل محول LoRA منفصل أو تدريبه. يمكنك دمجه مع نموذجه الأساسي باستخدام llama.cpp ثم استيراد ملف GGUF الناتج." },
+            { q: "أين توجد إعدادات بطاقة الرسومات في LM Studio؟", a: "في إعدادات التحميل التي تظهر عند تحميل نموذج، ويمكن حفظها لكل نموذج من My Models." },
+            { q: "كيف أشغّل خادم API في LM Studio؟", a: "افتح تبويب Developer وفعّل Start server، أو نفّذ lms server start في الطرفية." },
+            { q: "ما المنفذ الذي تستخدمه واجهة LM Studio؟", a: "تستخدم أمثلة الوثائق المنفذ 1234، ويمكنك اختيار غيره بالأمر lms server start --port." },
+            { q: "هل يستطيع LM Studio معالجة عدة طلبات معاً؟", a: "نعم. منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي، والقيمة الافتراضية لـ Max Concurrent Predictions هي 4." },
+            { q: "ما الفرق بين واجهة LM Studio وواجهة Ollama؟", a: "كلتاهما تقدم نقاط نهاية متوافقة مع OpenAI. يستخدم LM Studio المنفذ 1234 في أمثلته، ويستخدم Ollama المنفذ 11434 افتراضياً." },
+            { q: "أين أضع ملف GGUF نزّلته بنفسي؟", a: "نفّذ lms import مع مسار الملف، أو ضعه داخل ~/.lmstudio/models/publisher/model/." },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
+          id: "related-reading",
+          title: "قراءة ذات صلة",
           items: [
-            '[كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio) -- دليل التثبيت.',
-            '[Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio) -- مقارنة تفصيلية.',
-            '[واجهة API محلية لـ LLM متوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api) -- توثيق واجهة API.',
-            '[Text-Generation-WebUI مقابل vLLM مقابل llama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- محركات الاستدلال.',
+            "[كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio)",
+            "[Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio)",
+            "[واجهات API محلية متوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui مقابل vLLM وllama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: 'المصادر',
+          id: "sources",
+          title: "المصادر",
           items: [
-            'توثيق LM Studio -- lmstudio.ai/docs',
-            'LM Studio Local Server (Beta) -- lmstudio.ai/docs/local-server/overview',
-            'توافق واجهة API الخاصة بـ OpenAI -- platform.openai.com/docs/api-reference',
-            'تُمكِّن معاملات النموذج المتقدمة من تقنيات المطالبة المتقدمة. لإطلاقها: [المطالبة بسلسلة التفكير](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting) يوضح كيفية هيكلة الاستدلال متعدد الخطوات في النماذج المحلية.',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
@@ -2092,494 +2001,568 @@ schema: {
       freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: 'Tools & Interfaces',
-      heroImage: '/images/lm-studio-advanced-features-overview-hero-pt.webp',
-      title: 'Recursos Avançados do LM Studio em 2026: GPU, LoRA e Fine-Tuning',
-      seoTitle: 'LM Studio 2026: servidor API, camadas GPU e LoRA',
-      intro: 'LM Studio é principalmente um aplicativo de chat, mas também inclui recursos avançados para desenvolvedores: configuração de memória GPU, ajuste de janela de contexto, API compatível com OpenAI e integração com ferramentas de fine-tuning. O LM Studio está se expandindo além do chat para suportar fluxos de trabalho profissionais como fine-tuning com LoRA e inferência em batch.',
-      metaDescription: 'Servidor API do LM Studio (porta 1234), controle de camadas GPU, ajuste da janela de contexto, carregamento de LoRA e inferência em batch: guia avançado 2026.',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-pt.webp",
+      title: "Configurações avançadas do LM Studio: GPU, servidor API e LoRA",
+      seoTitle: "Configurações avançadas do LM Studio: GPU, API e LoRA",
+      intro: "O LM Studio é um app desktop para rodar modelos de linguagem localmente e tem mais controles do que a janela de chat sugere. Este guia cobre offload na GPU, tamanho de contexto, servidor API local, requisições paralelas, decodificação especulativa e o que fazer com um adaptador LoRA.",
+      metaDescription: "Configurações avançadas do LM Studio: offload na GPU, tamanho de contexto, servidor API local na porta 1234, requisições paralelas e adaptadores LoRA.",
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**LM Studio é principalmente um aplicativo de chat, mas também inclui recursos avançados para desenvolvedores: configuração de memória GPU, ajuste de janela de contexto, API compatível com OpenAI e integração com ferramentas de fine-tuning.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**As configurações mais importantes do LM Studio são o offload na GPU e o tamanho de contexto, que definem se um modelo cabe na memória. O servidor API local é iniciado na aba Developer e pode atender várias requisições em paralelo.**",
       audience: 'Engenheiros que fazem deploy de LLMs locais em produção ou ambientes empresariais',
-      readTime: '9 min de leitura',
+      readTime: '5 min de leitura',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio avançado',
-      toc: [
-        { label: 'Pontos principais', anchor: '#key-takeaways' },
-        { label: 'Configuração de memória GPU', anchor: '#gpu-memory' },
-        { label: 'Ajuste da janela de contexto', anchor: '#context-window' },
-        { label: 'API local do LM Studio (Beta)', anchor: '#local-api' },
-        { label: 'LoRA e Fine-Tuning', anchor: '#lora-finetuning' },
-        { label: 'Inferência em batch', anchor: '#batch-inference' },
-        { label: 'Benchmarking de desempenho', anchor: '#benchmarking' },
-        { label: 'Erros comuns', anchor: '#common-mistakes' },
-        { label: 'Perguntas comuns', anchor: '#faq' },
-        { label: 'Leitura relacionada', anchor: '#related-reading' },
-        { label: 'Fontes', anchor: '#sources' },
-      ],
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Recursos Avançados do LM Studio 2026: GPU, API, Fine-Tuning',
-        'description': 'Recursos avançados do LM Studio: otimização de GPU, janela de contexto, API e inferência em batch. Guia de desenvolvedor para fluxos de trabalho de LLM local em produção. 2026.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/lm-studio-advanced-features',
-        'inLanguage': 'pt-BR',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'about': [
-          { '@type': 'Thing', 'name': 'LM Studio' },
-          { '@type': 'Thing', 'name': 'Otimização de GPU' },
-          { '@type': 'Thing', 'name': 'fine-tuning com LoRA' },
-          { '@type': 'Thing', 'name': 'inferência de LLM local' },
-        ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways', 'h2'] },
-        'educationalLevel': 'Advanced',
-        'proficiencyLevel': 'Advanced',
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Configurações avançadas do LM Studio: GPU, API e LoRA",
+        "description": "Configurações avançadas do LM Studio: offload na GPU, tamanho de contexto, servidor API local na porta 1234, requisições paralelas e adaptadores LoRA.",
+        "url": "https://www.promptquorum.com/pt/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "pt-BR"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Como configurar os recursos avançados do LM Studio',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Configurar a memória GPU', 'text': 'Abra Configurações → controle deslizante de aceleração GPU. Ajuste de 10% a 100% da VRAM. Valores mais baixos liberam a GPU para outros aplicativos; valores mais altos maximizam a velocidade de inferência.' },
-          { '@type': 'HowToStep', 'name': 'Ajustar a janela de contexto', 'text': 'Em Configurações, aumente o comprimento de contexto até o limite do modelo. Mais contexto usa mais VRAM, mas permite conversas mais longas sem perder o histórico.' },
-          { '@type': 'HowToStep', 'name': 'Ativar a API local (Beta)', 'text': 'Ative o Servidor local em Configurações para expor endpoints compatíveis com OpenAI em localhost:1234. Integre com qualquer cliente compatível com OpenAI.' },
-          { '@type': 'HowToStep', 'name': 'Configurar o fine-tuning com LoRA', 'text': 'A partir de abril de 2026, o fine-tuning com LoRA não está integrado ao LM Studio. Use o Text-Generation-WebUI ou scripts de treinamento para fluxos de fine-tuning.' },
-          { '@type': 'HowToStep', 'name': 'Executar inferência em batch', 'text': 'Processe múltiplos prompts de uma vez usando o modo batch. Útil para avaliações, testes e tarefas de inferência em larga escala.' },
-          { '@type': 'HowToStep', 'name': 'Medir o desempenho', 'text': 'Use a aba Desempenho para medir tokens/segundo, latência e uso de VRAM. Faça benchmarks após mudanças de GPU/contexto para validar melhorias.' }
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "O servidor API local conecta outros apps ao seu modelo",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Abra a aba Developer",
+            "text": "Baixe um modelo primeiro e depois abra a aba Developer no LM Studio."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Inicie o servidor",
+            "text": "Ative a chave Start server ou execute `lms server start` no terminal."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Conecte seu app",
+            "text": "Use http://localhost:1234/v1 como URL base no seu cliente OpenAI."
+          }
         ]
       },
+      faqSchema: {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O LM Studio aceita adaptadores LoRA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não encontramos na documentação opção para carregar ou treinar um adaptador LoRA separado. Você pode mesclá-lo ao modelo base com o llama.cpp e importar o arquivo GGUF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde ficam as configurações de GPU no LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nas opções que aparecem ao carregar um modelo. Em My Models você pode salvá-las por modelo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como inicio o servidor API do LM Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Abra a aba Developer e ative Start server, ou execute lms server start no terminal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual porta a API do LM Studio usa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Os exemplos da documentação usam a porta 1234. Você pode escolher outra com lms server start --port."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O LM Studio atende várias requisições ao mesmo tempo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Desde a versão 0.4.0, o motor llama.cpp processa requisições paralelas; Max Concurrent Predictions é 4 por padrão."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre a API do LM Studio e a do Ollama?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As duas oferecem endpoints compatíveis com OpenAI. O LM Studio usa a porta 1234 nos exemplos e o Ollama usa a 11434 por padrão."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde coloco um arquivo GGUF que baixei?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Execute lms import com o caminho do arquivo ou coloque-o em ~/.lmstudio/models/publisher/model/."
+            }
+          }
+        ]
+      },
+      toc: [
+        { label: "Principais pontos", anchor: "#key-takeaways" },
+        { label: "O offload na GPU define quanto do modelo roda na placa de vídeo", anchor: "#gpu-memory" },
+        { label: "O tamanho de contexto troca memória por conversas mais longas", anchor: "#context-window" },
+        { label: "O servidor API local conecta outros apps ao seu modelo", anchor: "#local-api" },
+        { label: "Requisições paralelas substituem a fila de espera", anchor: "#parallel-requests" },
+        { label: "Vídeo: Claude Code com LM Studio em hardware próprio", anchor: "#video-walkthrough" },
+        { label: "Adaptadores LoRA precisam ser mesclados antes de usar no LM Studio", anchor: "#lora-finetuning" },
+        { label: "A decodificação especulativa pode acelerar as respostas", anchor: "#speed" },
+        { label: "Erros comuns deixam o modelo lento ou impedem o carregamento", anchor: "#common-mistakes" },
+        { label: "Perguntas frequentes", anchor: "#faq" },
+        { label: "Leitura relacionada", anchor: "#related-reading" },
+        { label: "Fontes", anchor: "#sources" },
+      ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
+          id: "key-takeaways",
+          title: "Principais pontos",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Os recursos avançados do LM Studio para desenvolvedores incluem configuração de memória GPU, ajuste de janela de contexto, um servidor API local compatível com OpenAI, e a capacidade de carregar adaptadores LoRA pré-treinados -- embora o treinamento LoRA em si não esteja integrado.' },
-            { type: 'plain-terms', text: 'Além da janela de chat, o LM Studio tem configurações voltadas para desenvolvedores: quanto do modelo roda na GPU, por quanto tempo uma conversa pode ser lembrada, e um servidor API local ao qual outros aplicativos podem se conectar. Ele também pode carregar um adaptador LoRA treinado por outra pessoa, mas você não pode treinar um dentro do próprio LM Studio -- isso ainda exige uma ferramenta separada.' },
+            { type: "one-sentence", text: "O LM Studio permite ajustar o offload na GPU e o contexto de cada modelo, servir modelos por uma API compatível com OpenAI e processar requisições em paralelo; a documentação não descreve treinamento nem carregamento de adaptadores LoRA." },
+            { type: "plain-terms", text: "Além de conversar, você decide quanto do modelo roda na placa de vídeo, quanto texto ele considera e permite que outros programas do computador o usem." },
           ],
           items: [
-            'LM Studio tem configurações avançadas na aba Configurações → Servidor (opções de GPU, comprimento de contexto).',
-            'A memória GPU pode ser configurada manualmente de 10% a 100% da VRAM — valores menores liberam GPU para outros aplicativos.',
-            'A janela de contexto (número de tokens que o modelo pode ver) pode ser estendida até os limites do modelo, mas usa mais VRAM.',
-            'A API local (beta) expõe endpoints compatíveis com OpenAI em localhost:1234 para integração.',
-            'A partir de abril de 2026, o fine-tuning com LoRA ainda não está integrado ao LM Studio; use Text-Generation-WebUI ou scripts de treinamento.',
+            "O offload na GPU define quanto do modelo roda na placa de vídeo; o restante roda mais devagar no processador.",
+            "Um contexto maior precisa de mais memória.",
+            "O servidor API é iniciado na aba Developer ou com `lms server start`; os exemplos da documentação usam a porta 1234.",
+            "Desde a versão 0.4.0, o motor llama.cpp processa requisições em paralelo (padrão: 4).",
+            "Não encontramos treinamento nem carregamento de adaptadores LoRA na documentação; primeiro mescle o adaptador ao modelo.",
           ],
         },
         gpuMemory: {
-          id: 'gpu-memory',
-          title: 'Como configurar a memória GPU no LM Studio?',
-          content: 'O LM Studio permite controlar quanta VRAM da GPU o modelo usa:',
+          id: "gpu-memory",
+          title: "O offload na GPU define quanto do modelo roda na placa de vídeo",
+          content: "Você ajusta isso ao carregar o modelo, nas configurações de carregamento ou na linha de comando.",
           items: [
-            '1. Clique em **Configurações** (ícone de engrenagem no canto inferior esquerdo).',
-            '2. Encontre o controle deslizante **Aceleração GPU** (padrão: 100%).',
-            '3. Deslize para 50% se quiser que a GPU use 50% da VRAM, liberando o restante para outros aplicativos.',
-            '4. Menor alocação de GPU = inferência mais lenta, mas mais espaço para aplicativos simultâneos.',
-            '5. Clique em **Reiniciar** para aplicar as alterações.',
+            "**Offload completo** costuma ser o mais rápido se o modelo e o contexto cabem na memória de vídeo.",
+            "**Offload parcial** permite um modelo maior, com algumas camadas no processador. A velocidade cai.",
+            "**Padrões por modelo:** abra My Models, clique na engrenagem ao lado do modelo e salve as configurações.",
+            "**CPU Thread Pool Size**, nas opções avançadas, define quantas threads do processador cuidam da parte que não está na GPU.",
+            "**Estime antes:** `--estimate-only` mostra a memória prevista sem carregar o modelo.",
           ],
-          image: '/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg',
-          imageCaption: 'Tradeoff de alocação de GPU no LM Studio: 100% e 80% rodam perto da velocidade base, 50% é 2-5x mais lento, 10% é 5-10x mais lento -- 80% é o ponto de partida recomendado.',
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          id: 'context-window',
-          title: 'Como estender a janela de contexto?',
-          content: 'A janela de contexto é o número máximo de tokens (texto) que o modelo pode ler. Estendê-la permite conversas mais longas, mas usa mais VRAM.',
+          id: "context-window",
+          title: "O tamanho de contexto troca memória por conversas mais longas",
+          content: "O tamanho de contexto é o número de tokens que o modelo consegue considerar de uma vez.",
           items: [
-            '1. Abra Configurações → Servidor.',
-            '2. Procure por **Comprimento do contexto** (padrão: limite integrado do modelo).',
-            '3. Aumente para 4k, 8k, 16k ou 32k (dependendo do suporte do modelo).',
-            '4. Dobrar o comprimento do contexto aproximadamente dobra o uso de VRAM.',
-            '5. Teste seu contexto estendido iniciando um chat e fornecendo prompts longos.',
+            "Ajuste nas configurações de carregamento ou com `--context-length`.",
+            "Um valor maior exige mais memória; um modelo que cabia antes pode passar em parte para o processador.",
+            "Cada modelo tem um máximo, indicado na ficha dele.",
+            "Comece com 8.192 tokens e aumente só quando seus documentos ou código precisarem.",
           ],
-          image: '/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg',
-          imageCaption: 'Escalonamento de VRAM da janela de contexto no LM Studio: 4K tokens usa ~2 GB de cache KV, 8K ~4 GB, 16K ~8 GB, e 32K ~16 GB -- ultrapassar 16K geralmente exige uma GPU de 24 GB+.',
         },
-        localAPI: {
-          id: 'local-api',
-          title: 'Como habilitar a API local do LM Studio (Beta)?',
-          content: 'A API local do LM Studio (beta em abril de 2026) imita a API da OpenAI:',
-          codeBlock: '# 1. Abra LM Studio Configurações → Servidor\n# 2. Ative "Enable local API server"\n# 3. A API roda em http://localhost:1234/v1\n\n# 4. Use como o Ollama:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="nao-necessario"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Olá"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "O servidor API local conecta outros apps ao seu modelo",
+          content: "O LM Studio oferece endpoints compatíveis com OpenAI (modelos, chat completions, completions, embeddings, responses) e também compatíveis com Anthropic.",
+          numberedItems: [
+            "Abra a aba Developer: Baixe um modelo primeiro e depois abra a aba Developer no LM Studio.",
+            "Inicie o servidor: Ative a chave Start server ou execute `lms server start` no terminal.",
+            "Conecte seu app: Use http://localhost:1234/v1 como URL base no seu cliente OpenAI.",
+          ],
+          items: [
+            "Por padrão, o servidor só escuta no seu próprio computador (127.0.0.1).",
+            "Se abrir para a rede, ative a autenticação, como a documentação recomenda.",
+            "Para máquinas sem tela, há o serviço llmster.",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "Requisições paralelas substituem a fila de espera",
+          content: "Desde o LM Studio 0.4.0, várias requisições ao mesmo modelo podem ser processadas juntas (continuous batching).",
+          items: [
+            "Ajuste **Max Concurrent Predictions** nas opções avançadas de carregamento; o padrão é 4.",
+            "A documentação indica isso para o motor llama.cpp, com suporte a MLX anunciado.",
+            "Ajuda em tarefas em lote e com agentes. Cada resposta pode demorar mais quando há muitas ao mesmo tempo.",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
+        },
+        videoWalkthrough: {
+          id: "video-walkthrough",
+          title: "Vídeo: Claude Code com LM Studio em hardware próprio",
+          content: "Neste vídeo da comunidade, um desenvolvedor roda o Claude Code com um modelo Qwen na própria máquina com GPU e acessa de um MacBook pelo LM Link. É um vídeo de terceiros, não um teste nosso.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: 'Você pode fazer fine-tuning de modelos com o LM Studio?',
-          content: [
-            '**A partir de abril de 2026, o LM Studio não tem fine-tuning com LoRA integrado.** Para fine-tuning, use:',
-            '- **Text-Generation-WebUI** (mais fácil para LoRA)',
-            '- **LLaMA-Factory** (avançado, nível de produção)',
-            '- **unsloth** (mais rápido, ótimo para uso de VRAM)',
-            'O LM Studio é adequado para aplicar adaptadores LoRA pré-treinados, mas não para treinar novos. Versões futuras podem adicionar treinamento LoRA diretamente.',
-          ],
-        },
-        batch: {
-          id: 'batch-inference',
-          title: 'Como executar inferência em batch no LM Studio?',
-          content: [
-            '**Inferência em batch significa processar múltiplos prompts sem esperar por respostas entre eles.** O LM Studio não tem modo batch integrado, mas você pode simulá-lo via API ou loop Python:',
-          ],
-          codeBlock: '# Python: inferência em batch via API do LM Studio\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "Quanto é 2+2?",\n  "Explique computação quântica",\n  "Como funcionam os transformers?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: 'Como fazer benchmark da velocidade do modelo no LM Studio?',
-          content: 'O LM Studio inclui uma ferramenta de benchmark integrada:',
+          id: "lora-finetuning",
+          title: "Adaptadores LoRA precisam ser mesclados antes de usar no LM Studio",
+          content: "Não encontramos na documentação do LM Studio treinamento LoRA nem opção para carregar um adaptador separado.",
           items: [
-            '1. Carregue um modelo no LM Studio.',
-            '2. Clique em **Configurações** → aba **Benchmark**.',
-            '3. Clique em **Executar benchmark** — mede tokens/segundo para seu hardware específico.',
-            '4. Os resultados mostram o desempenho de base sem o overhead do chat.',
-            'Isso ajuda a entender a velocidade esperada antes de fazer deploy em produção.',
+            "Treine o adaptador com uma ferramenta como o Unsloth.",
+            "Converta-o para GGUF com o script de conversão do llama.cpp.",
+            "Mescle-o ao modelo base correspondente com `llama-export-lora`.",
+            "Importe o arquivo com `lms import` e carregue como qualquer outro modelo.",
+            "Use exatamente o modelo base em que o adaptador foi treinado.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "A decodificação especulativa pode acelerar as respostas",
+          content: "Um modelo rascunho pequeno propõe tokens e o modelo grande os confere.",
+          items: [
+            "O modelo rascunho precisa usar o mesmo vocabulário do principal.",
+            "No modo Power User ou superior, escolha-o em Speculative Decoding na barra lateral do chat.",
+            "O ganho depende do par de modelos e da tarefa; compare tokens por segundo com e sem ele.",
           ],
         },
         commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erros comuns com os recursos avançados do LM Studio',
+          id: "common-mistakes",
+          title: "Erros comuns deixam o modelo lento ou impedem o carregamento",
           items: [
-            '**Reduzir a alocação de GPU demais e culpar o modelo pela lentidão.** Se você definir a GPU para 10%, a inferência será 5–10× mais lenta porque está rodando principalmente na CPU. Teste primeiro com alocação de GPU de 80%+.',
-            '**Estender a janela de contexto além do suporte do modelo.** Os modelos têm comprimentos de contexto máximos suportados. Estender além disso não adiciona capacidade; apenas desperdiça VRAM.',
-            '**Esperar treinamento LoRA no LM Studio.** A partir de abril de 2026, não está disponível. Use Text-Generation-WebUI ou bibliotecas de treinamento.',
-            '**Esquecer que a API precisa ser habilitada explicitamente.** A API local está desativada por padrão. Habilite em Configurações → Servidor.',
+            "**Definir um contexto muito longo por padrão.** Ele ocupa memória que o próprio modelo pode precisar.",
+            "**Mandar para a GPU mais do que cabe.** Use a estimativa ou reduza o valor.",
+            "**Abrir o servidor para a rede sem autenticação.** Outras pessoas da rede poderiam usá-lo.",
+            "**Tentar carregar um arquivo LoRA sozinho.** Mescle-o antes ao modelo base.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'Perguntas comuns sobre os recursos avançados do LM Studio',
+          id: "faq",
+          title: "Perguntas frequentes",
           faqs: [
-            { q: 'Qual é a diferença entre a API do LM Studio e a API do Ollama?', a: 'Ambas expõem endpoints compatíveis com OpenAI. A API do LM Studio fica em localhost:1234, o Ollama em localhost:11434. Ambas funcionam de forma idêntica. Escolha a ferramenta que você preferir para chat.' },
-            { q: 'Posso usar a API do LM Studio em produção?', a: 'Funciona, mas a API do Ollama é mais madura. A API do LM Studio está em beta. Para produção, o Ollama é a escolha mais segura.' },
-            { q: 'Reduzir a alocação de GPU diminui os requisitos de VRAM?', a: 'Sim. Reduzir a alocação de GPU para 50% reduz o uso de VRAM aproximadamente pela metade, mas a inferência é 2–5× mais lenta porque o modelo roda parcialmente na CPU.' },
+            { q: "O LM Studio aceita adaptadores LoRA?", a: "Não encontramos na documentação opção para carregar ou treinar um adaptador LoRA separado. Você pode mesclá-lo ao modelo base com o llama.cpp e importar o arquivo GGUF." },
+            { q: "Onde ficam as configurações de GPU no LM Studio?", a: "Nas opções que aparecem ao carregar um modelo. Em My Models você pode salvá-las por modelo." },
+            { q: "Como inicio o servidor API do LM Studio?", a: "Abra a aba Developer e ative Start server, ou execute lms server start no terminal." },
+            { q: "Qual porta a API do LM Studio usa?", a: "Os exemplos da documentação usam a porta 1234. Você pode escolher outra com lms server start --port." },
+            { q: "O LM Studio atende várias requisições ao mesmo tempo?", a: "Sim. Desde a versão 0.4.0, o motor llama.cpp processa requisições paralelas; Max Concurrent Predictions é 4 por padrão." },
+            { q: "Qual a diferença entre a API do LM Studio e a do Ollama?", a: "As duas oferecem endpoints compatíveis com OpenAI. O LM Studio usa a porta 1234 nos exemplos e o Ollama usa a 11434 por padrão." },
+            { q: "Onde coloco um arquivo GGUF que baixei?", a: "Execute lms import com o caminho do arquivo ou coloque-o em ~/.lmstudio/models/publisher/model/." },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: 'Leitura relacionada',
+          id: "related-reading",
+          title: "Leitura relacionada",
           items: [
-            '[Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio) — Guia de configuração.',
-            '[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) — Comparativo detalhado.',
-            '[API de LLM local compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) — Documentação da API.',
+            "[Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio)",
+            "[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)",
+            "[APIs locais compatíveis com OpenAI](/pt/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui vs vLLM vs llama.cpp](/pt/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: 'Fontes',
+          id: "sources",
+          title: "Fontes",
           items: [
-            'Documentação do LM Studio — lmstudio.ai/docs',
-            'LM Studio Local Server (Beta) — lmstudio.ai/docs/local-server/overview',
-            'Compatibilidade com a API OpenAI — platform.openai.com/docs/api-reference',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },
     },
-  ko: {
+    ko: {
       freshness_tier: 'semi_annual',
       designSkin: 'hub',
       theme: '도구 및 인터페이스',
-    heroImage: '/images/lm-studio-advanced-features-overview-hero-ko.webp',
-      title: 'LM Studio 고급 기능 2026: GPU 설정, LoRA, 파인튜닝',
-      seoTitle: 'LM Studio vs Ollama: API 서버, GPU 레이어 & LoRA 2026',
-      intro: 'LM Studio는 기본적으로 채팅 앱이지만, 개발자를 위한 고급 기능도 포함하고 있습니다. GPU 메모리 구성, 컨텍스트 창 조정, OpenAI 호환 API, 파인튜닝 도구와의 통합이 가능합니다. LM Studio는 채팅을 넘어 LoRA 파인튜닝과 배치 추론 등 전문적인 워크플로우를 지원하는 방향으로 확장되고 있습니다.',
-      metaDescription: 'LM Studio의 API 서버(포트 1234), GPU 레이어 슬라이더, 컨텍스트 창 조정, LoRA 로드/언로드, 배치 추론에 대한 2026년 고급 가이드입니다.',
+      heroImage: "/images/lm-studio-advanced-features-overview-hero-ko.webp",
+      title: "LM Studio 고급 설정: GPU 오프로드, API, LoRA",
+      seoTitle: "LM Studio 고급 설정: GPU 오프로드, API, LoRA",
+      intro: "LM Studio는 로컬에서 언어 모델을 실행하는 데스크톱 앱으로, 채팅 창에서 보이는 것보다 설정이 많습니다. 이 가이드는 GPU 오프로드, 컨텍스트 길이, 로컬 API 서버, 병렬 요청, 추측 디코딩, LoRA 어댑터 처리 방법을 설명합니다.",
+      metaDescription: "LM Studio 고급 설정 안내: GPU 오프로드, 컨텍스트 길이, 1234 포트의 로컬 API 서버, 병렬 요청, 추측 디코딩, LoRA 어댑터 사용 방법까지 정리했습니다.",
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**LM Studio는 기본적으로 채팅 앱이지만, 개발자를 위한 고급 기능도 포함하고 있습니다. GPU 메모리 구성, 컨텍스트 창 조정, OpenAI 호환 API, 파인튜닝 도구와의 통합 기능을 제공합니다.**',
+      dateModified: '2026-12-11',
+      leadAnswerBlock: "**LM Studio에서 가장 중요한 설정은 GPU 오프로드와 컨텍스트 길이이며, 모델이 메모리에 들어가는지를 결정합니다. 로컬 API 서버는 Developer 탭에서 시작하며 여러 요청을 병렬로 처리할 수 있습니다.**",
       audience: '프로덕션 또는 엔터프라이즈 환경에서 로컬 LLM을 배포하는 엔지니어',
-      readTime: '9분 읽기',
+      readTime: '5분 읽기',
       educationalLevel: 'Advanced',
       primaryTerm: 'LM Studio 고급',
       schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LM Studio 고급 기능 2026: GPU, API, 파인튜닝',
-        'description': 'LM Studio 고급 기능: GPU 최적화, 컨텍스트 창, API, 배치 추론. 로컬 LLM 프로덕션 워크플로우를 위한 개발자 가이드 2026.',
-        'url': 'https://www.promptquorum.com/local-llms/lm-studio-advanced-features',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-08-28',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'about': [
-          { '@type': 'Thing', 'name': 'LM Studio' },
-          { '@type': 'Thing', 'name': 'GPU 최적화' },
-          { '@type': 'Thing', 'name': 'LoRA 파인튜닝' },
-          { '@type': 'Thing', 'name': '로컬 LLM 추론' },
-        ],
-        'speakable': {
-          '@type': 'SpeakableSpecification',
-          'cssSelector': ['.article-intro', '.key-takeaways', 'h2'],
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "LM Studio 고급 설정: GPU 오프로드, API, LoRA",
+        "description": "LM Studio 고급 설정 안내: GPU 오프로드, 컨텍스트 길이, 1234 포트의 로컬 API 서버, 병렬 요청, 추측 디코딩, LoRA 어댑터 사용 방법까지 정리했습니다.",
+        "url": "https://www.promptquorum.com/ko/local-llms/lm-studio-advanced-features",
+        "datePublished": "2026-04-04",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Person",
+          "name": "Hans Kuepper",
+          "sameAs": "https://www.linkedin.com/in/hanskuepper/"
         },
-        'educationalLevel': 'Advanced',
-        'proficiencyLevel': 'Advanced',
+        "publisher": {
+          "@type": "Organization",
+          "name": "PromptQuorum",
+          "url": "https://www.promptquorum.com"
+        },
+        "inLanguage": "ko"
       },
       howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'LM Studio 고급 기능 구성하기',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'GPU 메모리 구성', 'text': '설정 → GPU 가속 슬라이더를 엽니다. VRAM의 10~100% 범위에서 조정합니다. 낮은 값은 다른 앱을 위해 GPU를 확보하고, 높은 값은 추론 속도를 최대화합니다.' },
-          { '@type': 'HowToStep', 'name': '컨텍스트 창 조정', 'text': '설정에서 모델 한계까지 컨텍스트 길이를 늘립니다. 컨텍스트가 길수록 VRAM을 더 많이 사용하지만, 기록을 잃지 않고 더 긴 대화를 이어갈 수 있습니다.' },
-          { '@type': 'HowToStep', 'name': '로컬 API(베타) 활성화', 'text': '설정에서 로컬 API를 활성화하면 localhost:1234에 OpenAI 호환 엔드포인트가 노출됩니다. OpenAI 호환 클라이언트와 통합할 수 있습니다.' },
-          { '@type': 'HowToStep', 'name': 'LoRA 파인튜닝 설정', 'text': '2026년 4월 기준으로 LoRA 파인튜닝은 LM Studio에 내장되어 있지 않습니다. 파인튜닝 워크플로우에는 Text-Generation-WebUI 또는 학습 스크립트를 사용하십시오.' },
-          { '@type': 'HowToStep', 'name': '배치 추론 실행', 'text': '배치 모드를 사용하여 여러 프롬프트를 한 번에 처리합니다. 평가, 테스트, 대규모 추론 작업에 유용합니다.' },
-          { '@type': 'HowToStep', 'name': '성능 벤치마킹', 'text': '성능 탭에서 토큰/초, 지연 시간, VRAM 사용량을 측정합니다. GPU/컨텍스트 변경 후 개선 사항을 확인하기 위해 벤치마크를 실행하십시오.' }
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "로컬 API 서버는 다른 앱을 모델에 연결한다",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Developer 탭 열기",
+            "text": "먼저 모델을 내려받은 뒤 LM Studio의 Developer 탭으로 이동합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "서버 시작",
+            "text": "Start server 스위치를 켜거나 터미널에서 `lms server start`를 실행합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "앱 연결",
+            "text": "OpenAI 클라이언트의 기본 URL을 http://localhost:1234/v1로 지정합니다."
+          }
         ]
       },
       faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            '@type': 'Question',
-            'name': 'LM Studio API와 Ollama API의 차이점은 무엇입니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '둘 다 OpenAI 호환 엔드포인트를 노출합니다. LM Studio API는 localhost:1234에서, Ollama는 localhost:11434에서 실행됩니다. 동일하게 작동합니다. 채팅에 선호하는 도구를 선택하십시오.',
-            },
+            "@type": "Question",
+            "name": "LM Studio는 LoRA 어댑터를 지원하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "문서에서 별도의 LoRA 어댑터를 불러오거나 학습하는 옵션을 찾지 못했습니다. llama.cpp로 베이스 모델에 병합한 뒤 GGUF 파일을 가져오면 됩니다."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'LM Studio API를 프로덕션에서 사용할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '작동하지만 Ollama API가 더 성숙합니다. LM Studio API는 베타 상태입니다. 프로덕션에서는 Ollama가 더 안전한 선택입니다.',
-            },
+            "@type": "Question",
+            "name": "LM Studio의 GPU 설정은 어디에 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "모델을 불러올 때 나타나는 로드 설정에 있으며, My Models에서 모델별로 저장할 수 있습니다."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'GPU 할당을 낮추면 VRAM 요구 사항이 줄어듭니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '그렇습니다. GPU 할당을 50%로 낮추면 VRAM 사용량이 약 절반으로 줄어들지만, 모델이 부분적으로 CPU에서 실행되어 추론 속도가 2~5배 느려집니다.',
-            },
+            "@type": "Question",
+            "name": "LM Studio API 서버는 어떻게 시작하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Developer 탭에서 Start server를 켜거나 터미널에서 lms server start를 실행합니다."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'LM Studio에서 컨텍스트 창을 늘리면 어떤 영향이 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '컨텍스트가 길수록 모델이 더 많은 대화 기록을 기억할 수 있지만, VRAM 사용량과 지연 시간이 증가합니다. 2K 컨텍스트는 512 토큰 컨텍스트보다 약 2배의 VRAM을 사용합니다. 변경 후 반드시 벤치마크를 실행하십시오.',
-            },
+            "@type": "Question",
+            "name": "LM Studio API는 어떤 포트를 쓰나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "문서 예시는 1234 포트를 사용합니다. lms server start --port로 바꿀 수 있습니다."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'LM Studio에서 GPU 가속을 100%로 설정해야 합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '항상 그런 것은 아닙니다. LM Studio만 실행하는 경우 최대 속도를 위해 100%를 사용하십시오. 브라우저, IDE 또는 다른 GPU 작업을 위해 VRAM 여유가 필요하면 50~75%로 줄이십시오. 각 수준에서 추론 속도를 측정하십시오.',
-            },
+            "@type": "Question",
+            "name": "LM Studio는 여러 요청을 동시에 처리할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 0.4.0 버전부터 llama.cpp 엔진이 병렬 요청을 처리하며 Max Concurrent Predictions 기본값은 4입니다."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'LM Studio를 다른 앱의 백엔드로 어떻게 사용합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '설정에서 로컬 서버를 활성화하십시오. localhost:1234에 OpenAI 호환 엔드포인트가 노출됩니다. OpenAI SDK(Python, Node.js)에서 이 URL을 base_url로 지정하면 로컬 모델을 사용할 수 있습니다.',
-            },
+            "@type": "Question",
+            "name": "LM Studio API와 Ollama API의 차이는 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "둘 다 OpenAI 호환 엔드포인트를 제공합니다. LM Studio 예시는 1234 포트, Ollama 기본값은 11434 포트입니다."
+            }
           },
           {
-            '@type': 'Question',
-            'name': 'LM Studio는 LoRA 파인튜닝을 지원합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '2026년 4월 기준으로 LoRA 파인튜닝은 LM Studio에 내장되어 있지 않습니다. 파인튜닝에는 Unsloth 또는 llama.cpp 학습 스크립트를 사용하십시오. LM Studio는 디스크에서 LoRA 어댑터 파일을 로드하여 실행할 수 있습니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LM Studio에서 배치 추론은 어떻게 실행합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LM Studio 로컬 API와 루프를 사용하십시오. /v1/chat/completions에 다른 프롬프트로 여러 POST 요청을 전송합니다. 2026년 4월 기준으로 LM Studio는 각 요청을 순차적으로 처리합니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LM Studio에서 모델 속도를 어떻게 벤치마킹합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'LM Studio는 추론 중 상태 표시줄에 토큰/초를 표시합니다. 성능 탭에서 지연 시간 지표, VRAM 사용량, 생성 속도를 확인할 수 있습니다. 안정적인 벤치마크를 얻으려면 긴 프롬프트를 실행하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LM Studio에서 temperature와 top-p를 조정할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '가능합니다. 채팅 패널의 설정 아이콘(기어)을 클릭하면 temperature, top-p, top-k, 반복 페널티 슬라이더에 접근할 수 있습니다. temperature 기본값은 0.7이며, 낮을수록 더 결정론적인 출력을 제공합니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LM Studio에서 커스텀 GGUF 모델을 어떻게 로드합니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '.gguf 파일을 수동으로 다운로드하여 LM Studio 모델 디렉토리(macOS/Linux에서는 ~/.lmstudio/models)에 저장하십시오. LM Studio가 이 폴더를 스캔하여 모델 선택기에 커스텀 모델을 표시합니다.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LM Studio에서 코딩 작업 속도를 개선하는 설정은 무엇입니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '가장 빠른 추론을 위해 Q4_K_M 양자화를 사용하십시오. 컨텍스트 창을 4K로 설정하면 코드 파일에 충분합니다. GPU 오프로드를 100%로 활성화하십시오. 강력한 코딩 지원 모델(Qwen3-Coder, DeepSeek-Coder)을 사용하십시오.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'LM Studio에서 테스트를 위해 채팅 기록을 비활성화할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '가능합니다. "새 채팅"을 클릭하면 새로 시작할 수 있습니다. API 기반 테스트에서는 messages 배열에서 이전 메시지를 제거하고 시스템 프롬프트와 사용자 메시지만 전송하십시오. 이렇게 하면 제로 컨텍스트 추론을 시뮬레이션할 수 있습니다.',
-            },
-          },
+            "@type": "Question",
+            "name": "직접 내려받은 GGUF 파일은 어디에 두나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "파일 경로로 lms import를 실행하거나 ~/.lmstudio/models/publisher/model/ 아래에 둡니다."
+            }
+          }
         ]
       },
-
       toc: [
-        { label: '핵심 요약', anchor: '#key-takeaways' },
-        { label: 'GPU 메모리 구성', anchor: '#gpu-memory' },
-        { label: '컨텍스트 창 조정', anchor: '#context-window' },
-        { label: 'LM Studio 로컬 API(베타)', anchor: '#local-api' },
-        { label: '영상: LM Studio로 Claude Code 실행하기', anchor: '#video-walkthrough' },
-        { label: 'LoRA 및 파인튜닝', anchor: '#lora-finetuning' },
-        { label: '배치 추론', anchor: '#batch-inference' },
-        { label: '성능 벤치마킹', anchor: '#benchmarking' },
-        { label: '자주 하는 실수', anchor: '#common-mistakes' },
-        { label: '자주 묻는 질문', anchor: '#faq' },
-        { label: '관련 읽기', anchor: '#related-reading' },
-        { label: '출처', anchor: '#sources' },
+        { label: "핵심 요약", anchor: "#key-takeaways" },
+        { label: "GPU 오프로드는 모델의 어느 정도를 그래픽 카드에서 실행할지 정한다", anchor: "#gpu-memory" },
+        { label: "컨텍스트 길이는 메모리를 써서 더 긴 대화를 가능하게 한다", anchor: "#context-window" },
+        { label: "로컬 API 서버는 다른 앱을 모델에 연결한다", anchor: "#local-api" },
+        { label: "병렬 요청은 대기열을 없애 준다", anchor: "#parallel-requests" },
+        { label: "영상: 로컬 하드웨어에서 LM Studio로 Claude Code 사용하기", anchor: "#video-walkthrough" },
+        { label: "LoRA 어댑터는 LM Studio에서 쓰기 전에 병합해야 한다", anchor: "#lora-finetuning" },
+        { label: "추측 디코딩은 응답을 더 빠르게 할 수 있다", anchor: "#speed" },
+        { label: "흔한 실수는 모델을 느리게 하거나 로드를 막는다", anchor: "#common-mistakes" },
+        { label: "자주 묻는 질문", anchor: "#faq" },
+        { label: "관련 글", anchor: "#related-reading" },
+        { label: "출처", anchor: "#sources" },
       ],
       sections: {
         tldr: {
-          id: 'key-takeaways',
+          id: "key-takeaways",
+          title: "핵심 요약",
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'LM Studio의 개발자용 고급 기능에는 GPU 메모리 설정, 컨텍스트 창 조정, OpenAI 호환 로컬 API 서버, 그리고 사전 학습된 LoRA 어댑터를 불러오는 기능이 포함되지만, LoRA 학습 자체는 내장되어 있지 않습니다.' },
-            { type: 'plain-terms', text: '채팅 창 외에도 LM Studio에는 개발자를 위한 설정이 있습니다: 모델의 얼마만큼이 GPU에서 실행되는지, 대화를 얼마나 기억할 수 있는지, 그리고 다른 앱이 연결할 수 있는 로컬 API 서버입니다. 다른 사람이 학습시킨 LoRA 어댑터를 불러올 수도 있지만, LM Studio 내부에서 직접 LoRA를 학습시킬 수는 없습니다 -- 이를 위해서는 여전히 별도의 도구가 필요합니다.' },
+            { type: "one-sentence", text: "LM Studio는 모델별로 GPU 오프로드와 컨텍스트 길이를 설정하고 OpenAI 호환 API로 제공하며 요청을 병렬 처리할 수 있지만, 공식 문서에는 LoRA 학습이나 어댑터 로드 설명이 없습니다." },
+            { type: "plain-terms", text: "채팅 외에도 모델의 어느 정도를 그래픽 카드에서 실행할지, 얼마나 많은 글을 참고할지 정하고, 다른 프로그램이 모델을 쓰게 할 수 있습니다." },
           ],
           items: [
-            'LM Studio에는 설정 → 서버 탭에 고급 설정이 있습니다(GPU 옵션, 컨텍스트 길이).',
-            'GPU 메모리는 VRAM의 10%에서 100%까지 수동으로 설정할 수 있으며, 낮은 값으로 설정하면 다른 앱을 위해 GPU를 확보할 수 있습니다.',
-            '컨텍스트 창(모델이 볼 수 있는 토큰 수)은 모델 한계까지 확장할 수 있지만, VRAM을 더 많이 사용합니다.',
-            '로컬 API(베타)는 localhost:1234에 OpenAI 호환 엔드포인트를 노출하여 통합을 지원합니다.',
-            '2026년 4월 기준으로 LoRA 파인튜닝은 LM Studio에 아직 내장되어 있지 않습니다. Text-Generation-WebUI 또는 학습 스크립트를 대신 사용하십시오.',
+            "GPU 오프로드는 모델의 어느 정도를 그래픽 카드에서 실행할지 정합니다. 나머지는 CPU에서 더 느리게 실행됩니다.",
+            "컨텍스트가 길수록 메모리가 더 필요합니다.",
+            "API 서버는 Developer 탭이나 `lms server start`로 시작하며, 문서 예시는 1234 포트를 씁니다.",
+            "0.4.0 버전부터 llama.cpp 엔진이 요청을 병렬 처리합니다(기본값 4).",
+            "문서에서 LoRA 학습이나 어댑터 로드 기능을 찾지 못했습니다. 먼저 모델에 병합하세요.",
           ],
         },
         gpuMemory: {
-          id: 'gpu-memory',
-          title: 'LM Studio에서 GPU 메모리를 어떻게 구성합니까?',
-          content: 'LM Studio에서는 모델이 사용하는 GPU VRAM 양을 제어할 수 있습니다:',
+          id: "gpu-memory",
+          title: "GPU 오프로드는 모델의 어느 정도를 그래픽 카드에서 실행할지 정한다",
+          content: "모델을 불러올 때 로드 설정이나 명령줄에서 지정합니다.",
           items: [
-            '1. **설정**(왼쪽 하단 기어 아이콘)을 클릭합니다.',
-            '2. **GPU 가속** 슬라이더를 찾습니다(기본값: 100%).',
-            '3. VRAM의 50%를 GPU에 사용하려면 슬라이더를 50%로 조정합니다. 나머지는 다른 애플리케이션을 위해 확보됩니다.',
-            '4. GPU 할당을 낮추면 추론 속도는 느려지지만 동시에 실행되는 앱을 위한 여유 공간이 늘어납니다.',
-            '5. 변경 사항을 적용하려면 **재시작**을 클릭합니다.',
+            "**전체 오프로드**는 모델과 컨텍스트가 VRAM에 모두 들어가면 대체로 가장 빠릅니다.",
+            "**부분 오프로드**는 일부 레이어를 CPU에 두어 더 큰 모델을 실행하지만 속도가 떨어집니다.",
+            "**모델별 기본값:** My Models를 열고 모델 옆의 톱니바퀴를 눌러 로드 설정을 저장합니다.",
+            "고급 로드 설정의 **CPU Thread Pool Size**는 GPU에 올라가지 않은 부분을 처리할 CPU 스레드 수입니다.",
+            "**미리 추정:** `--estimate-only`는 모델을 불러오지 않고 예상 메모리를 보여줍니다.",
           ],
+          codeBlock: "lms ls\nlms load <model_key> --gpu max --context-length 8192\nlms load <model_key> --context-length 8192 --estimate-only",
+          codeLanguage: "bash",
         },
         contextWindow: {
-          id: 'context-window',
-          title: '컨텍스트 창을 어떻게 확장합니까?',
-          content: '컨텍스트 창은 모델이 읽을 수 있는 최대 토큰(텍스트) 수입니다. 확장하면 더 긴 대화가 가능하지만 VRAM을 더 많이 사용합니다.',
+          id: "context-window",
+          title: "컨텍스트 길이는 메모리를 써서 더 긴 대화를 가능하게 한다",
+          content: "컨텍스트 길이는 모델이 한 번에 참고할 수 있는 토큰 수입니다.",
           items: [
-            '1. 설정 → 서버를 엽니다.',
-            '2. **컨텍스트 길이**를 찾습니다(기본값: 모델 내장 한계).',
-            '3. 모델 지원에 따라 4k, 8k, 16k, 32k로 늘립니다.',
-            '4. 컨텍스트 길이를 두 배로 늘릴 때마다 VRAM 사용량도 약 두 배가 됩니다.',
-            '5. 채팅을 시작하고 긴 프롬프트를 제공하여 확장된 컨텍스트를 테스트하십시오.',
+            "로드 설정이나 `--context-length`로 지정합니다.",
+            "값이 크면 메모리가 더 필요해, 전에는 들어가던 모델의 일부가 CPU로 넘어갈 수 있습니다.",
+            "모델마다 최댓값이 있으며 모델 카드에서 확인합니다.",
+            "8,192 토큰으로 시작하고 문서나 코드에 필요할 때만 늘리세요.",
           ],
         },
-        localAPI: {
-          id: 'local-api',
-          title: 'LM Studio의 로컬 API(베타)를 어떻게 활성화합니까?',
-          content: 'LM Studio의 로컬 API(2026년 4월 기준 베타)는 OpenAI API를 모방합니다:',
-          codeBlock: '# 1. LM Studio 설정 → 서버를 엽니다\n# 2. "로컬 API 서버 활성화"를 켭니다\n# 3. API는 http://localhost:1234/v1에서 실행됩니다\n\n# 4. Ollama와 동일하게 사용합니다:\nfrom openai import OpenAI\nclient = OpenAI(\n  base_url="http://localhost:1234/v1",\n  api_key="not-needed"\n)\nresponse = client.chat.completions.create(\n  model="llama-3.2-3b-gguf",\n  messages=[{"role": "user", "content": "Hello"}]\n)\nprint(response.choices[0].message.content)',
-          codeLanguage: 'python',
+        localApi: {
+          id: "local-api",
+          title: "로컬 API 서버는 다른 앱을 모델에 연결한다",
+          content: "LM Studio는 OpenAI 호환 엔드포인트(models, chat completions, completions, embeddings, responses)와 Anthropic 호환 엔드포인트를 제공합니다.",
+          numberedItems: [
+            "Developer 탭 열기: 먼저 모델을 내려받은 뒤 LM Studio의 Developer 탭으로 이동합니다.",
+            "서버 시작: Start server 스위치를 켜거나 터미널에서 `lms server start`를 실행합니다.",
+            "앱 연결: OpenAI 클라이언트의 기본 URL을 http://localhost:1234/v1로 지정합니다.",
+          ],
+          items: [
+            "기본적으로 서버는 내 컴퓨터(127.0.0.1)에서만 접속할 수 있습니다.",
+            "네트워크에 공개한다면 문서 권장대로 인증을 켜세요.",
+            "화면이 없는 장비에는 헤드리스 데몬 llmster가 있습니다.",
+          ],
+          codeBlock: "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nreply = client.chat.completions.create(\n    model=\"<model_key>\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello\"}],\n)\nprint(reply.choices[0].message.content)",
+          codeLanguage: "python",
+        },
+        parallelRequests: {
+          id: "parallel-requests",
+          title: "병렬 요청은 대기열을 없애 준다",
+          content: "LM Studio 0.4.0부터 같은 모델에 보낸 여러 요청을 함께 처리할 수 있습니다(continuous batching).",
+          items: [
+            "고급 로드 설정의 **Max Concurrent Predictions**에서 지정하며 기본값은 4입니다.",
+            "문서상 llama.cpp 엔진에서 지원하며 MLX 지원은 예고되어 있습니다.",
+            "일괄 작업과 에이전트에 유용합니다. 동시에 많이 실행하면 개별 응답은 느려질 수 있습니다.",
+          ],
+          codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
+          codeLanguage: "python",
         },
         videoWalkthrough: {
-          id: 'video-walkthrough',
-          title: '영상: 로컬 하드웨어에서 LM Studio로 Claude Code 실행하기',
-          content: '이 커뮤니티 워크스루에서 한 개발자가 RTX 5090에서 Qwen 3.5를 사용해 Claude Code를 실행하는 방법을 시연합니다. LM Studio Link를 사용하여 Linux GPU 머신을 MacBook에 연결하며, 클라우드 API 키가 전혀 필요하지 않습니다. 이 영상은 전체 설정 과정을 다루며 로컬 AI 추론만을 사용하여 Next.js 대시보드를 처음부터 구축하는 과정을 보여줍니다.',
-          youtubeUrl: 'https://www.youtube.com/watch?v=3zSANOIBHYw',
+          id: "video-walkthrough",
+          title: "영상: 로컬 하드웨어에서 LM Studio로 Claude Code 사용하기",
+          content: "이 커뮤니티 영상에서는 개발자가 자신의 GPU 컴퓨터에서 Qwen 모델로 Claude Code를 실행하고 LM Link를 통해 MacBook에서 접속합니다. 제3자의 영상이며 저희가 직접 테스트한 것은 아닙니다.",
+          youtubeUrl: "https://www.youtube.com/watch?v=3zSANOIBHYw",
         },
         lora: {
-          id: 'lora-finetuning',
-          title: 'LM Studio로 모델을 파인튜닝할 수 있습니까?',
-          content: [
-            '**2026년 4월 기준으로 LM Studio에는 LoRA 파인튜닝 기능이 내장되어 있지 않습니다.** 파인튜닝에는 다음을 사용하십시오:',
-            '- **Text-Generation-WebUI** (LoRA에 가장 쉬운 방법)',
-            '- **LLaMA-Factory** (고급, 프로덕션 수준)',
-            '- **unsloth** (가장 빠르고 VRAM 사용 최적)',
-            'LM Studio는 사전 학습된 LoRA 어댑터를 적용하는 데는 적합하지만, 새로운 어댑터를 학습하는 데는 적합하지 않습니다. 향후 버전에서 LoRA 학습 기능이 추가될 수 있습니다.',
-          ],
-        },
-        batch: {
-          id: 'batch-inference',
-          title: 'LM Studio에서 배치 추론을 어떻게 실행합니까?',
-          content: [
-            '**배치 추론은 응답을 기다리지 않고 여러 프롬프트를 처리하는 것을 의미합니다.** LM Studio에는 내장된 배치 모드가 없지만, API나 Python 루프를 통해 시뮬레이션할 수 있습니다:',
-          ],
-          codeBlock: '# Python: LM Studio API를 통한 배치 추론\nfrom openai import OpenAI\nimport json\n\nclient = OpenAI(base_url="http://localhost:1234/v1", api_key="x")\n\nprompts = [\n  "What is 2+2?",\n  "Explain quantum computing",\n  "How do transformers work?"\n]\n\nresults = []\nfor prompt in prompts:\n  response = client.chat.completions.create(\n    model="llama-3.2-3b-gguf",\n    messages=[{"role": "user", "content": prompt}]\n  )\n  results.append({\n    "prompt": prompt,\n    "response": response.choices[0].message.content\n  })\n\nwith open("batch_results.json", "w") as f:\n  json.dump(results, f, indent=2)',
-          codeLanguage: 'python',
-        },
-        benchmarking: {
-          id: 'benchmarking',
-          title: 'LM Studio에서 모델 속도를 어떻게 벤치마킹합니까?',
-          content: 'LM Studio에는 내장 벤치마크 도구가 포함되어 있습니다:',
+          id: "lora-finetuning",
+          title: "LoRA 어댑터는 LM Studio에서 쓰기 전에 병합해야 한다",
+          content: "LM Studio 문서에서 LoRA 학습이나 별도 어댑터를 불러오는 옵션을 찾지 못했습니다.",
           items: [
-            '1. LM Studio에서 모델을 로드합니다.',
-            '2. **설정** → **벤치마크** 탭을 클릭합니다.',
-            '3. **벤치마크 실행**을 클릭합니다. 특정 하드웨어에 대한 토큰/초를 측정합니다.',
-            '4. 결과는 채팅 오버헤드 없이 기준 성능을 보여줍니다.',
-            '이를 통해 프로덕션에 배포하기 전에 예상 속도를 파악할 수 있습니다.',
+            "Unsloth 같은 학습 도구로 어댑터를 학습합니다.",
+            "llama.cpp의 변환 스크립트로 어댑터를 GGUF로 변환합니다.",
+            "`llama-export-lora`로 해당 베이스 모델에 병합합니다.",
+            "`lms import`로 가져온 뒤 다른 모델처럼 불러옵니다.",
+            "어댑터를 학습할 때 사용한 베이스 모델을 그대로 써야 합니다.",
+          ],
+          codeBlock: "llama-export-lora -m base-model.gguf --lora adapter.gguf -o merged.gguf\nlms import merged.gguf",
+          codeLanguage: "bash",
+        },
+        speed: {
+          id: "speed",
+          title: "추측 디코딩은 응답을 더 빠르게 할 수 있다",
+          content: "작은 초안 모델이 토큰을 제안하고 큰 모델이 이를 확인합니다.",
+          items: [
+            "초안 모델은 주 모델과 같은 어휘를 사용해야 합니다.",
+            "Power User 모드 이상에서 채팅 사이드바의 Speculative Decoding에서 선택합니다.",
+            "효과는 모델 조합과 작업에 따라 다르므로 켰을 때와 껐을 때의 초당 토큰 수를 비교하세요.",
           ],
         },
         commonMistakes: {
-          id: 'common-mistakes',
-          title: 'LM Studio 고급 기능에서 자주 하는 실수',
+          id: "common-mistakes",
+          title: "흔한 실수는 모델을 느리게 하거나 로드를 막는다",
           items: [
-            '**GPU 할당을 너무 낮게 설정하고 느린 속도를 모델 탓으로 돌리는 것.** GPU를 10%로 설정하면 대부분 CPU에서 실행되어 추론 속도가 5~10배 느려집니다. 먼저 GPU 할당을 80% 이상으로 테스트하십시오.',
-            '**모델 지원 범위를 초과하여 컨텍스트 창을 확장하는 것.** 모델에는 최대 지원 컨텍스트 길이가 있습니다. 그 이상으로 확장해도 기능이 추가되지 않으며 VRAM만 낭비됩니다.',
-            '**LM Studio에서 LoRA 학습을 기대하는 것.** 2026년 4월 기준으로 이 기능은 제공되지 않습니다. Text-Generation-WebUI 또는 학습 라이브러리를 사용하십시오.',
-            '**API를 명시적으로 활성화해야 한다는 것을 잊는 것.** 로컬 API는 기본적으로 꺼져 있습니다. 설정 → 서버에서 활성화하십시오.',
+            "**기본값을 지나치게 긴 컨텍스트로 두기.** 모델 자체에 필요한 메모리를 차지합니다.",
+            "**VRAM보다 많이 오프로드하기.** 추정값을 확인하거나 값을 낮추세요.",
+            "**인증 없이 서버를 네트워크에 공개하기.** 같은 네트워크의 다른 사람이 사용할 수 있습니다.",
+            "**LoRA 파일만 따로 불러오려 하기.** 먼저 베이스 모델에 병합하세요.",
           ],
         },
         faqSection: {
-          id: 'faq',
-          title: 'LM Studio 고급 기능에 대한 자주 묻는 질문',
+          id: "faq",
+          title: "자주 묻는 질문",
           faqs: [
-            { q: 'LM Studio API와 Ollama API의 차이점은 무엇입니까?', a: '둘 다 OpenAI 호환 엔드포인트를 노출합니다. LM Studio API는 localhost:1234에서, Ollama는 localhost:11434에서 실행됩니다. 동일하게 작동합니다. 채팅에 선호하는 도구를 선택하십시오.' },
-            { q: 'LM Studio API를 프로덕션에서 사용할 수 있습니까?', a: '작동하지만 Ollama API가 더 성숙합니다. LM Studio API는 베타 상태입니다. 프로덕션에서는 Ollama가 더 안전한 선택입니다.' },
-            { q: 'GPU 할당을 낮추면 VRAM 요구 사항이 줄어듭니까?', a: '그렇습니다. GPU 할당을 50%로 낮추면 VRAM 사용량이 약 절반으로 줄어들지만, 모델이 부분적으로 CPU에서 실행되어 추론 속도가 2~5배 느려집니다.' },
-            { q: 'LM Studio에서 컨텍스트 창을 늘리면 어떤 영향이 있습니까?', a: '컨텍스트가 길수록 모델이 더 많은 대화 기록을 기억할 수 있지만, VRAM 사용량과 지연 시간이 증가합니다. 2K 컨텍스트는 512 토큰 컨텍스트보다 약 2배의 VRAM을 사용합니다. 변경 후 반드시 벤치마크를 실행하십시오.' },
-            { q: 'LM Studio에서 GPU 가속을 100%로 설정해야 합니까?', a: '항상 그런 것은 아닙니다. LM Studio만 실행하는 경우 최대 속도를 위해 100%를 사용하십시오. 브라우저, IDE 또는 다른 GPU 작업을 위해 VRAM 여유가 필요하면 50~75%로 줄이십시오. 각 수준에서 추론 속도를 측정하십시오.' },
-            { q: 'LM Studio를 다른 앱의 백엔드로 어떻게 사용합니까?', a: '설정에서 로컬 서버를 활성화하십시오. localhost:1234에 OpenAI 호환 엔드포인트가 노출됩니다. OpenAI SDK(Python, Node.js)에서 이 URL을 base_url로 지정하면 로컬 모델을 사용할 수 있습니다.' },
-            { q: 'LM Studio는 LoRA 파인튜닝을 지원합니까?', a: '2026년 4월 기준으로 LoRA 파인튜닝은 LM Studio에 내장되어 있지 않습니다. 파인튜닝에는 Unsloth 또는 llama.cpp 학습 스크립트를 사용하십시오. LM Studio는 디스크에서 LoRA 어댑터 파일을 로드하여 실행할 수 있습니다.' },
-            { q: 'LM Studio에서 배치 추론은 어떻게 실행합니까?', a: 'LM Studio 로컬 API와 루프를 사용하십시오. /v1/chat/completions에 다른 프롬프트로 여러 POST 요청을 전송합니다. 2026년 4월 기준으로 LM Studio는 각 요청을 순차적으로 처리합니다.' },
-            { q: 'LM Studio에서 모델 속도를 어떻게 벤치마킹합니까?', a: 'LM Studio는 추론 중 상태 표시줄에 토큰/초를 표시합니다. 성능 탭에서 지연 시간 지표, VRAM 사용량, 생성 속도를 확인할 수 있습니다. 안정적인 벤치마크를 얻으려면 긴 프롬프트를 실행하십시오.' },
-            { q: 'LM Studio에서 temperature와 top-p를 조정할 수 있습니까?', a: '가능합니다. 채팅 패널의 설정 아이콘(기어)을 클릭하면 temperature, top-p, top-k, 반복 페널티 슬라이더에 접근할 수 있습니다. temperature 기본값은 0.7이며, 낮을수록 더 결정론적인 출력을 제공합니다.' },
-            { q: 'LM Studio에서 커스텀 GGUF 모델을 어떻게 로드합니까?', a: '.gguf 파일을 수동으로 다운로드하여 LM Studio 모델 디렉토리(macOS/Linux에서는 ~/.lmstudio/models)에 저장하십시오. LM Studio가 이 폴더를 스캔하여 모델 선택기에 커스텀 모델을 표시합니다.' },
-            { q: 'LM Studio에서 코딩 작업 속도를 개선하는 설정은 무엇입니까?', a: '가장 빠른 추론을 위해 Q4_K_M 양자화를 사용하십시오. 컨텍스트 창을 4K로 설정하면 코드 파일에 충분합니다. GPU 오프로드를 100%로 활성화하십시오. 강력한 코딩 지원 모델(Qwen3-Coder, DeepSeek-Coder)을 사용하십시오.' },
-            { q: 'LM Studio에서 테스트를 위해 채팅 기록을 비활성화할 수 있습니까?', a: '가능합니다. "새 채팅"을 클릭하면 새로 시작할 수 있습니다. API 기반 테스트에서는 messages 배열에서 이전 메시지를 제거하고 시스템 프롬프트와 사용자 메시지만 전송하십시오. 이렇게 하면 제로 컨텍스트 추론을 시뮬레이션할 수 있습니다.' },
+            { q: "LM Studio는 LoRA 어댑터를 지원하나요?", a: "문서에서 별도의 LoRA 어댑터를 불러오거나 학습하는 옵션을 찾지 못했습니다. llama.cpp로 베이스 모델에 병합한 뒤 GGUF 파일을 가져오면 됩니다." },
+            { q: "LM Studio의 GPU 설정은 어디에 있나요?", a: "모델을 불러올 때 나타나는 로드 설정에 있으며, My Models에서 모델별로 저장할 수 있습니다." },
+            { q: "LM Studio API 서버는 어떻게 시작하나요?", a: "Developer 탭에서 Start server를 켜거나 터미널에서 lms server start를 실행합니다." },
+            { q: "LM Studio API는 어떤 포트를 쓰나요?", a: "문서 예시는 1234 포트를 사용합니다. lms server start --port로 바꿀 수 있습니다." },
+            { q: "LM Studio는 여러 요청을 동시에 처리할 수 있나요?", a: "네. 0.4.0 버전부터 llama.cpp 엔진이 병렬 요청을 처리하며 Max Concurrent Predictions 기본값은 4입니다." },
+            { q: "LM Studio API와 Ollama API의 차이는 무엇인가요?", a: "둘 다 OpenAI 호환 엔드포인트를 제공합니다. LM Studio 예시는 1234 포트, Ollama 기본값은 11434 포트입니다." },
+            { q: "직접 내려받은 GGUF 파일은 어디에 두나요?", a: "파일 경로로 lms import를 실행하거나 ~/.lmstudio/models/publisher/model/ 아래에 둡니다." },
           ],
         },
         relatedReading: {
-          id: 'related-reading',
-          title: '관련 읽기',
+          id: "related-reading",
+          title: "관련 글",
           items: [
-            '[LM Studio 설치 방법](/ko/local-llms/how-to-install-lm-studio) -- 설치 가이드.',
-            '[Ollama vs LM Studio](/ko/local-llms/ollama-vs-lm-studio) -- 상세 비교.',
-            '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- API 문서.',
-            '[Text-Generation-WebUI vs vLLM vs llama.cpp](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp) -- 추론 엔진.',
+            "[LM Studio 설치 방법](/ko/local-llms/how-to-install-lm-studio)",
+            "[Ollama와 LM Studio 비교](/ko/local-llms/ollama-vs-lm-studio)",
+            "[OpenAI 호환 로컬 API](/ko/local-llms/local-llm-openai-compatible-api)",
+            "[text-generation-webui, vLLM, llama.cpp 비교](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)",
           ],
         },
         sources: {
-          id: 'sources',
-          title: '출처',
+          id: "sources",
+          title: "출처",
           items: [
-            'LM Studio 문서 -- lmstudio.ai/docs',
-            'LM Studio 로컬 서버(베타) -- lmstudio.ai/docs/local-server/overview',
-            'OpenAI API 호환성 -- platform.openai.com/docs/api-reference',
-            '고급 모델 파라미터는 고급 프롬프팅 기술을 가능하게 합니다. 잠금 해제 방법: [chain-of-thought prompting](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting)에서 로컬 모델에서 다단계 추론을 구성하는 방법을 안내합니다.',
+            "[LM Studio: local API server](https://lmstudio.ai/docs/developer/core/server)",
+            "[LM Studio: OpenAI-compatible endpoints](https://lmstudio.ai/docs/developer/openai-compat)",
+            "[LM Studio: lms load](https://lmstudio.ai/docs/cli/local-models/load)",
+            "[LM Studio: lms server start](https://lmstudio.ai/docs/cli/serve/server-start)",
+            "[LM Studio: parallel requests](https://lmstudio.ai/docs/app/advanced/parallel-requests)",
+            "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
+            "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
+            "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
       },

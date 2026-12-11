@@ -7,12 +7,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-en.webp',
     title: 'What Is the Latest Ollama Version?',
-    dateModified: '2026-08-28',
-    seoTitle: 'Latest Ollama Version 2026 | Prompt Bites | PromptQuorum',
-    metaDescription: 'Latest Ollama release on GitHub. Run ollama --version to check. Linux: rerun install script. Mac/Windows: download from ollama.com.',
+    dateModified: '2026-12-11',
+    seoTitle: 'Latest Ollama Version 2026: Check and Update Guide',
+    metaDescription: 'Latest Ollama version: v0.40.21, checked 11 December 2026. See yours with ollama --version and update on Mac, Windows or Linux while keeping your models.',
     publishDate: '2026-05-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Beginner',
@@ -23,13 +23,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'What is the latest Ollama version?',
-        answer: 'Check ollama.com or the Ollama GitHub releases page for the current version. On Linux, run the install script to update. On Mac/Windows, download the latest installer.',
+        answer: 'As of 11 December 2026, the latest stable Ollama release is v0.40.21 (published 4 December 2026). Check yours with ollama --version. On Mac and Windows, Ollama downloads updates automatically; on Linux, rerun the install script.',
         bullets: [
-          'Check: github.com/ollama/ollama/releases for the latest version',
+          'Latest stable release: v0.40.21 (checked 11 December 2026)',
           'Linux update: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: re-download installer from ollama.com',
+          'Mac/Windows: click the Ollama icon, then Restart to update',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -39,8 +39,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Run <code>ollama --version</code> to see your installed build; compare it to the GitHub releases page',
           'Linux update is one command: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac and Windows: re-download the installer from ollama.com — no command line needed',
-          'Updating never deletes your models — GGUF files are stored separately from the Ollama binary',
+          'Mac and Windows download updates automatically: click the menu bar or taskbar icon, then Restart to update',
+          'Your models are kept. Since v0.40.2, older models are converted on first run and a backup temporarily uses extra disk space',
         ],
       },
       body1: {
@@ -48,24 +48,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>The latest stable Ollama release is always listed at github.com/ollama/ollama/releases — that page shows the exact version number and release notes.</strong>',
           'Run <code>ollama --version</code> in a terminal to see your installed build. The output is one line. If the GitHub releases page shows a higher version number, your install is behind.',
-          'New model families — including gpt-oss and Qwen3.5 — require a minimum Ollama version to load correctly. Recent releases also include faster GGUF loading and better multi-GPU context handling — improvements that compound across daily use.',
+          'Two recent changes matter when you update: since v0.40.0, supported models run on MLX by default on Apple Silicon, and since <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a> models downloaded with earlier versions are upgraded in the background the first time you run them.',
         ],
       },
       body2: {
         title: 'How to Update Ollama Safely',
         content: [
-          '<strong>Updating is safe: your downloaded models are stored in a separate directory and are never removed by an Ollama update.</strong> The user-facing REST API has maintained backwards compatibility since version 0.1.',
-          'If you are several versions behind, run <code>ollama list</code> before updating to note your current models. Nothing will break, but this 30-second step eliminates uncertainty before a major version jump.',
+          '<strong>Updating keeps your downloaded models, but check your free disk space first.</strong> After the v0.40 model upgrade, Ollama keeps the original copy as a backup so you can downgrade safely. The <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2 release notes</a> say a future release will remove these backups automatically and give a command to remove them now.',
+          'If you are several versions behind, run <code>ollama list</code> before updating to note your current models. This takes a few seconds and lets you check afterwards that they all still run.',
           'For a complete changelog of what each Ollama release changed and which model families benefit, see the <a href="/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">local LLM model updates guide for 2026</a>.',
         ],
         columns: ['Platform', 'Update Method', 'Notes'],
         rows: [
           { 'Platform': 'Linux', 'Update Method': 'Run install script (one command)', 'Notes': 'Overwrites binary, keeps models' },
-          { 'Platform': 'macOS', 'Update Method': 'Re-download from ollama.com', 'Notes': 'Drag to Applications, models kept' },
-          { 'Platform': 'Windows', 'Update Method': 'Re-download .exe from ollama.com', 'Notes': 'Run installer, models kept' },
+          { 'Platform': 'macOS', 'Update Method': 'Restart to update from the menu bar', 'Notes': 'Or download from ollama.com' },
+          { 'Platform': 'Windows', 'Update Method': 'Restart to update from the taskbar', 'Notes': 'Or run the installer from ollama.com' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'This page intentionally does not pin a version number, since Ollama ships new releases continually. Always check github.com/ollama/ollama/releases for the current one.' }],
+        callouts: [{ type: 'info', text: 'Version number checked on 11 December 2026. Ollama releases often, so confirm on the <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">GitHub releases page</a>.' }],
       },
       faq: {
         id: 'faq',
@@ -77,7 +77,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Will updating Ollama delete my downloaded models?',
-            a: 'No. Ollama stores model files in <code>~/.ollama/models/</code> on Linux and macOS, separate from the application binary. Updates never touch that directory. See <a href="/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">the best Ollama models right now</a> if you want to add new ones after updating.',
+            a: 'No. Models are stored apart from the application: <code>~/.ollama/models</code> on macOS, <code>/usr/share/ollama/.ollama/models</code> on Linux with the standard installer, and your user folder under <code>.ollama\\models</code> on Windows (<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">Ollama FAQ</a>). Since v0.40.2 an upgraded model also keeps a backup copy for a while, which uses extra space.',
           },
           {
             q: 'Is it safe to skip multiple Ollama versions when updating?',
@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Does updating Ollama require updating my installed models?',
-            a: 'No. GGUF model files are forward-compatible. The same files you downloaded for an older Ollama version run on the current version without re-downloading.',
+            a: 'You do not need to do anything for most models: since v0.40.2 Ollama upgrades older downloads in the background on first run. If you remove the backups and later go back to a version older than 0.40, you have to download those models again. One exception: llama3.2-vision does not load on v0.30.0 or later.',
           },
         ],
       },
@@ -103,23 +103,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-de.webp',
     title: 'Was ist die neueste Ollama-Version?',
-    seoTitle: 'Neueste Ollama-Version 2026 | Prompt Bites | PromptQuorum',
-    metaDescription: 'Aktuelle Ollama-Version auf GitHub prüfen. Linux-Update: Installationsskript neu ausführen. Mac/Windows: Installer von ollama.com herunterladen.',
+    seoTitle: 'Neueste Ollama-Version 2026: prüfen und aktualisieren',
+    metaDescription: 'Neueste Ollama-Version: v0.40.21, Stand 11. Dezember 2026. Eigene Version mit ollama --version prüfen und unter Mac, Windows oder Linux aktualisieren.',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       de: {
         question: 'Was ist die neueste Ollama-Version?',
-        answer: 'Aktuelle Version auf ollama.com oder der Ollama GitHub-Releases-Seite prüfen. Unter Linux das Installationsskript ausführen. Auf Mac/Windows das neueste Installationsprogramm herunterladen.',
+        answer: 'Stand 11. Dezember 2026 ist v0.40.21 (veröffentlicht am 4. Dezember 2026) die neueste stabile Ollama-Version. Prüfen Sie Ihre mit ollama --version. Auf Mac und Windows lädt Ollama Updates automatisch herunter; unter Linux führen Sie das Installationsskript erneut aus.',
         bullets: [
-          'Prüfen: github.com/ollama/ollama/releases für die neueste Version',
+          'Neueste stabile Version: v0.40.21 (Stand 11. Dezember 2026)',
           'Linux-Update: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: Installationsprogramm von ollama.com erneut herunterladen',
+          'Mac/Windows: Ollama-Symbol anklicken, dann Neustart zum Aktualisieren',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -129,8 +129,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '<code>ollama --version</code> ausführen, um den installierten Build zu sehen; mit der GitHub-Releases-Seite vergleichen',
           'Linux-Update mit einem Befehl: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac und Windows: das Installationsprogramm von ollama.com erneut herunterladen — keine Kommandozeile erforderlich',
-          'Ein Update löscht keine Modelle — GGUF-Dateien werden separat vom Ollama-Binary gespeichert',
+          'Mac und Windows laden Updates automatisch: Symbol in Menü- oder Taskleiste anklicken, dann „Restart to update“',
+          'Ihre Modelle bleiben erhalten. Seit v0.40.2 werden ältere Modelle beim ersten Start umgewandelt; ein Backup belegt vorübergehend zusätzlichen Speicherplatz',
         ],
       },
       body1: {
@@ -138,24 +138,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Die jeweils neueste stabile Ollama-Version ist unter github.com/ollama/ollama/releases aufgeführt — dort finden Sie die genaue Versionsnummer und die Release-Notes.</strong>',
           '<code>ollama --version</code> in einem Terminal ausführen, um den installierten Build zu sehen. Die Ausgabe besteht aus einer Zeile. Wenn die GitHub-Releases-Seite eine höhere Versionsnummer anzeigt, ist Ihre Installation veraltet.',
-          'Neue Modellfamilien — darunter gpt-oss und Qwen3.5 — erfordern eine Mindestversion von Ollama, um korrekt geladen zu werden. Neuere Releases beinhalten auch schnelleres GGUF-Laden und bessere Multi-GPU-Kontextverarbeitung — Verbesserungen, die sich im täglichen Einsatz summieren.',
+          'Zwei neuere Änderungen sind beim Update wichtig: Seit v0.40.0 laufen unterstützte Modelle auf Apple Silicon standardmäßig mit MLX, und seit <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a> werden mit älteren Versionen heruntergeladene Modelle beim ersten Start im Hintergrund aktualisiert.',
         ],
       },
       body2: {
         title: 'Ollama sicher aktualisieren',
         content: [
-          '<strong>Ein Update ist sicher: Ihre heruntergeladenen Modelle werden in einem separaten Verzeichnis gespeichert und niemals durch ein Ollama-Update entfernt.</strong> Die REST-API für Benutzer hat seit Version 0.1 Abwärtskompatibilität gewahrt.',
-          'Wenn Sie mehrere Versionen im Rückstand sind, führen Sie vor dem Update <code>ollama list</code> aus, um Ihre aktuellen Modelle zu notieren. Nichts wird kaputt gehen, aber dieser 30-Sekunden-Schritt beseitigt Unsicherheit vor einem größeren Versionssprung.',
+          '<strong>Ein Update behält Ihre Modelle, prüfen Sie aber vorher den freien Speicherplatz.</strong> Nach der Modellaktualisierung seit v0.40 bewahrt Ollama die Originalkopie als Backup auf, damit ein Downgrade möglich bleibt. Laut den <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">Release-Notes zu v0.40.2</a> entfernt eine spätere Version diese Backups automatisch; dort steht auch ein Befehl zum sofortigen Löschen.',
+          'Wenn Sie mehrere Versionen zurückliegen, notieren Sie vor dem Update mit <code>ollama list</code> Ihre Modelle. Das dauert wenige Sekunden, und Sie können danach prüfen, ob alle noch laufen.',
           'Für ein vollständiges Changelog der Änderungen je Ollama-Release und welche Modellfamilien davon profitieren, lesen Sie den <a href="/de/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">Leitfaden zu lokalen LLM-Modell-Updates 2026</a>.',
         ],
         columns: ['Plattform', 'Updatemethode', 'Hinweise'],
         rows: [
           { 'Plattform': 'Linux', 'Updatemethode': 'Installationsskript ausführen (ein Befehl)', 'Hinweise': 'Überschreibt Binary, behält Modelle' },
-          { 'Plattform': 'macOS', 'Updatemethode': 'Von ollama.com erneut herunterladen', 'Hinweise': 'In Programme ziehen, Modelle bleiben erhalten' },
-          { 'Plattform': 'Windows', 'Updatemethode': '.exe von ollama.com erneut herunterladen', 'Hinweise': 'Installer ausführen, Modelle bleiben erhalten' },
+          { 'Plattform': 'macOS', 'Updatemethode': '„Restart to update“ in der Menüleiste', 'Hinweise': 'Oder von ollama.com laden' },
+          { 'Plattform': 'Windows', 'Updatemethode': '„Restart to update“ in der Taskleiste', 'Hinweise': 'Oder Installer von ollama.com ausführen' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'Diese Seite legt sich absichtlich nicht auf eine Versionsnummer fest, da Ollama laufend neue Releases veröffentlicht. Prüfen Sie stets github.com/ollama/ollama/releases für die aktuelle Version.' }],
+        callouts: [{ type: 'info', text: 'Versionsnummer geprüft am 11. Dezember 2026. Ollama veröffentlicht häufig neue Versionen, prüfen Sie daher die <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">GitHub-Releases-Seite</a>.' }],
       },
       faq: {
         id: 'faq',
@@ -167,7 +167,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Löscht ein Ollama-Update meine heruntergeladenen Modelle?',
-            a: 'Nein. Ollama speichert Modelldateien unter <code>~/.ollama/models/</code> auf Linux und macOS, getrennt vom Anwendungs-Binary. Updates berühren dieses Verzeichnis nie. Lesen Sie <a href="/de/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">die besten Ollama-Modelle aktuell</a>, wenn Sie nach dem Update neue hinzufügen möchten.',
+            a: 'Nein. Modelle liegen getrennt von der Anwendung: <code>~/.ollama/models</code> unter macOS, <code>/usr/share/ollama/.ollama/models</code> unter Linux mit dem Standard-Installer und unter Windows im Benutzerordner unter <code>.ollama\\models</code> (<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">Ollama-FAQ</a>). Seit v0.40.2 behält ein aktualisiertes Modell zudem vorübergehend eine Backup-Kopie, die zusätzlichen Platz belegt.',
           },
           {
             q: 'Ist es sicher, beim Update mehrere Ollama-Versionen zu überspringen?',
@@ -175,7 +175,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Muss ich nach einem Ollama-Update auch meine installierten Modelle aktualisieren?',
-            a: 'Nein. GGUF-Modelldateien sind vorwärtskompatibel. Dieselben Dateien, die Sie für eine ältere Ollama-Version heruntergeladen haben, laufen auf der aktuellen Version ohne erneuten Download.',
+            a: 'Bei den meisten Modellen müssen Sie nichts tun: Seit v0.40.2 aktualisiert Ollama ältere Downloads beim ersten Start im Hintergrund. Wenn Sie die Backups löschen und später zu einer Version vor 0.40 zurückkehren, müssen Sie diese Modelle erneut herunterladen. Eine Ausnahme: llama3.2-vision lädt ab v0.30.0 nicht mehr.',
           },
         ],
       },
@@ -193,23 +193,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-fr.webp',
     title: 'Quelle est la dernière version d\'Ollama ?',
-    seoTitle: 'Version Ollama actuelle 2026 | Prompt Bites | PromptQuorum',
-    metaDescription: 'Sur GitHub : dernière version Ollama. Linux : relancer le script d\'installation. Mac/Windows : réinstaller depuis ollama.com.',
+    seoTitle: 'Dernière version d’Ollama 2026 : vérifier et mettre à jour',
+    metaDescription: 'Dernière version d’Ollama : v0.40.21, vérifiée le 11 décembre 2026. Contrôlez la vôtre avec ollama --version et mettez à jour sur Mac, Windows ou Linux.',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       fr: {
         question: 'Quelle est la dernière version d\'Ollama ?',
-        answer: 'Consultez ollama.com ou la page des releases GitHub d\'Ollama pour la version actuelle. Sur Linux, exécutez le script d\'installation pour mettre à jour. Sur Mac/Windows, téléchargez le dernier installeur.',
+        answer: 'Au 11 décembre 2026, la dernière version stable d’Ollama est la v0.40.21 (publiée le 4 décembre 2026). Vérifiez la vôtre avec ollama --version. Sur Mac et Windows, Ollama télécharge les mises à jour automatiquement ; sous Linux, relancez le script d’installation.',
         bullets: [
-          'Vérifier : github.com/ollama/ollama/releases pour la dernière version',
+          'Dernière version stable : v0.40.21 (vérifiée le 11 décembre 2026)',
           'Mise à jour Linux : curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows : retélécharger l\'installeur depuis ollama.com',
+          'Mac/Windows : cliquez sur l’icône Ollama, puis « Restart to update »',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -219,8 +219,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Exécutez <code>ollama --version</code> pour voir votre build installé ; comparez-le à la page des releases GitHub',
           'Mise à jour Linux en une commande : <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac et Windows : retéléchargez l\'installeur depuis ollama.com — aucune ligne de commande nécessaire',
-          'Une mise à jour ne supprime jamais vos modèles — les fichiers GGUF sont stockés séparément du binaire Ollama',
+          'Mac et Windows téléchargent les mises à jour automatiquement : cliquez sur l’icône dans la barre des menus ou des tâches, puis « Restart to update »',
+          'Vos modèles sont conservés. Depuis la v0.40.2, les anciens modèles sont convertis au premier lancement et une sauvegarde occupe temporairement de l’espace disque',
         ],
       },
       body1: {
@@ -228,24 +228,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>La dernière version stable d\'Ollama est toujours listée sur github.com/ollama/ollama/releases — cette page affiche le numéro de version exact et les notes de release.</strong>',
           'Exécutez <code>ollama --version</code> dans un terminal pour voir votre build installé. La sortie tient sur une ligne. Si la page des releases GitHub affiche un numéro de version supérieur, votre installation est en retard.',
-          'Les nouvelles familles de modèles — dont gpt-oss et Qwen3.5 — nécessitent une version minimale d\'Ollama pour se charger correctement. Les versions récentes incluent également un chargement GGUF plus rapide et une meilleure gestion du contexte multi-GPU — des améliorations qui s\'accumulent à l\'usage quotidien.',
+          'Deux changements récents comptent lors d’une mise à jour : depuis la v0.40.0, les modèles pris en charge utilisent MLX par défaut sur Apple Silicon, et depuis la <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a> les modèles téléchargés avec d’anciennes versions sont mis à niveau en arrière-plan à leur premier lancement.',
         ],
       },
       body2: {
         title: 'Comment mettre à jour Ollama en toute sécurité',
         content: [
-          '<strong>La mise à jour est sans risque : vos modèles téléchargés sont stockés dans un répertoire séparé et ne sont jamais supprimés lors d\'une mise à jour d\'Ollama.</strong> L\'API REST côté utilisateur a maintenu la compatibilité ascendante depuis la version 0.1.',
-          'Si vous avez plusieurs versions de retard, exécutez <code>ollama list</code> avant de mettre à jour pour noter vos modèles actuels. Rien ne se cassera, mais cette étape de 30 secondes élimine toute incertitude avant un saut de version majeur.',
+          '<strong>La mise à jour conserve vos modèles, mais vérifiez d’abord l’espace disque libre.</strong> Après la mise à niveau des modèles introduite avec la v0.40, Ollama garde la copie d’origine en sauvegarde pour permettre un retour en arrière. Les <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">notes de la v0.40.2</a> indiquent qu’une future version supprimera ces sauvegardes automatiquement et donnent une commande pour le faire dès maintenant.',
+          'Si vous avez plusieurs versions de retard, lancez <code>ollama list</code> avant la mise à jour pour noter vos modèles. Cela prend quelques secondes et permet de vérifier ensuite qu’ils fonctionnent tous.',
           'Pour un journal complet des modifications de chaque release Ollama et des familles de modèles concernées, consultez le <a href="/fr/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">guide des mises à jour de modèles LLM locaux 2026</a>.',
         ],
         columns: ['Plateforme', 'Méthode de mise à jour', 'Remarques'],
         rows: [
           { 'Plateforme': 'Linux', 'Méthode de mise à jour': 'Exécuter le script d\'installation (une commande)', 'Remarques': 'Remplace le binaire, conserve les modèles' },
-          { 'Plateforme': 'macOS', 'Méthode de mise à jour': 'Retélécharger depuis ollama.com', 'Remarques': 'Glisser dans Applications, modèles conservés' },
-          { 'Plateforme': 'Windows', 'Méthode de mise à jour': 'Retélécharger le .exe depuis ollama.com', 'Remarques': 'Lancer l\'installeur, modèles conservés' },
+          { 'Plateforme': 'macOS', 'Méthode de mise à jour': '« Restart to update » (barre des menus)', 'Remarques': 'Ou télécharger sur ollama.com' },
+          { 'Plateforme': 'Windows', 'Méthode de mise à jour': '« Restart to update » (barre des tâches)', 'Remarques': 'Ou lancer l’installateur d’ollama.com' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'Cette page ne fige volontairement aucun numéro de version, car Ollama publie de nouvelles releases en continu. Consultez toujours github.com/ollama/ollama/releases pour la version actuelle.' }],
+        callouts: [{ type: 'info', text: 'Numéro de version vérifié le 11 décembre 2026. Ollama publie souvent, confirmez donc sur la <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">page des versions GitHub</a>.' }],
       },
       faq: {
         id: 'faq',
@@ -257,7 +257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'La mise à jour d\'Ollama supprime-t-elle mes modèles téléchargés ?',
-            a: 'Non. Ollama stocke les fichiers de modèles dans <code>~/.ollama/models/</code> sur Linux et macOS, séparément du binaire de l\'application. Les mises à jour ne touchent jamais ce répertoire. Consultez <a href="/fr/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">les meilleurs modèles Ollama en ce moment</a> si vous souhaitez en ajouter après la mise à jour.',
+            a: 'Non. Les modèles sont stockés à part de l’application : <code>~/.ollama/models</code> sur macOS, <code>/usr/share/ollama/.ollama/models</code> sous Linux avec l’installateur standard, et sous Windows dans votre dossier utilisateur, sous <code>.ollama\\models</code> (<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">FAQ d’Ollama</a>). Depuis la v0.40.2, un modèle mis à niveau garde aussi une copie de sauvegarde pendant un temps, qui occupe de la place.',
           },
           {
             q: 'Est-il sûr de sauter plusieurs versions Ollama lors d\'une mise à jour ?',
@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'La mise à jour d\'Ollama nécessite-t-elle de mettre à jour mes modèles installés ?',
-            a: 'Non. Les fichiers de modèles GGUF sont compatibles vers l\'avant. Les mêmes fichiers téléchargés pour une ancienne version d\'Ollama fonctionnent sur la version actuelle sans nouveau téléchargement.',
+            a: 'Pour la plupart des modèles, vous n’avez rien à faire : depuis la v0.40.2, Ollama met à niveau les anciens téléchargements en arrière-plan au premier lancement. Si vous supprimez les sauvegardes puis revenez à une version antérieure à 0.40, il faudra retélécharger ces modèles. Une exception : llama3.2-vision ne se charge plus à partir de la v0.30.0.',
           },
         ],
       },
@@ -283,23 +283,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-ja.webp',
     title: 'Ollamaの最新バージョンは？',
-    seoTitle: 'Ollama 2026最新バージョン確認 | Prompt Bites | PromptQuorum',
-    metaDescription: 'ollama --versionで現在のバージョンを確認できます。最新リリースはGitHubで公開。Linuxはインストールスクリプト再実行、Mac/Windowsはollama.comから再ダウンロード。',
+    seoTitle: 'Ollama最新バージョン2026：確認と更新方法',
+    metaDescription: 'Ollamaの最新版はv0.40.21（2026年12月11日確認）。ollama --versionで手元のバージョンを調べ、Mac・Windows・Linuxでモデルを残したまま更新する方法を解説します。',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       ja: {
         question: 'Ollamaの最新バージョンは？',
-        answer: 'ollama.comまたはOllama GitHubリリースページで現在のバージョンを確認してください。Linuxはインストールスクリプトを実行して更新。Mac/Windowsは最新インストーラーをダウンロードしてください。',
+        answer: '2026年12月11日時点で、Ollamaの最新安定版はv0.40.21（2026年12月4日公開）です。手元の版はollama --versionで確認できます。MacとWindowsでは更新が自動でダウンロードされ、Linuxではインストールスクリプトを再実行します。',
         bullets: [
-          '確認先: github.com/ollama/ollama/releases で最新バージョンをチェック',
+          '最新安定版：v0.40.21（2026年12月11日確認）',
           'Linux更新: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: ollama.comからインストーラーを再ダウンロード',
+          'Mac/Windows：Ollamaのアイコンから「Restart to update」',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -309,8 +309,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '<code>ollama --version</code> を実行してインストール済みのビルドを確認し、GitHubリリースページと比較してください',
           'Linux更新は1コマンド: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'MacとWindows: ollama.comからインストーラーを再ダウンロード — コマンドライン不要',
-          '更新でモデルは削除されません — GGUFファイルはOllamaバイナリとは別に保存されています',
+          'MacとWindowsは更新を自動でダウンロードします。メニューバーかタスクバーのアイコンから「Restart to update」を選びます',
+          'モデルは残ります。v0.40.2以降、古いモデルは初回実行時に変換され、バックアップが一時的にディスク容量を使います',
         ],
       },
       body1: {
@@ -318,24 +318,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>最新の安定版Ollamaリリースは常にgithub.com/ollama/ollama/releasesに掲載されています — 正確なバージョン番号とリリースノートが確認できます。</strong>',
           'ターミナルで <code>ollama --version</code> を実行して、インストール済みのビルドを確認してください。出力は1行です。GitHubリリースページがより高いバージョン番号を示している場合、インストールが古くなっています。',
-          'gpt-ossやQwen3.5を含む新しいモデルファミリーは、正しく読み込むために最低限のOllamaバージョンが必要です。最近のリリースには、より高速なGGUFロードとマルチGPUコンテキスト処理の改善も含まれており、日常的な使用での効果が蓄積されます。',
+          '更新時に知っておきたい変更は2つです。v0.40.0以降、Apple Siliconでは対応モデルが標準でMLXで動作します。また<a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a>以降、旧バージョンでダウンロードしたモデルは初回実行時にバックグラウンドで更新されます。',
         ],
       },
       body2: {
         title: 'Ollamaを安全に更新する方法',
         content: [
-          '<strong>更新は安全です: ダウンロード済みのモデルは別のディレクトリに保存されており、Ollamaの更新によって削除されることはありません。</strong> ユーザー向けREST APIはバージョン0.1以降、後方互換性を維持しています。',
-          '複数のバージョンが遅れている場合は、更新前に <code>ollama list</code> を実行して現在のモデルを確認しておくとよいでしょう。何も壊れませんが、この30秒のステップでメジャーバージョンアップ前の不確実性を解消できます。',
+          '<strong>更新してもモデルは残りますが、先に空き容量を確認してください。</strong>v0.40以降のモデル更新後、Ollamaはダウングレードできるように元のコピーをバックアップとして保持します。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2のリリースノート</a>によると、将来の版でこのバックアップは自動削除される予定で、今すぐ削除するコマンドも掲載されています。',
+          '何世代も古い版を使っている場合は、更新前に<code>ollama list</code>でモデルを控えておきましょう。数秒で済み、更新後にすべて動くか確認できます。',
           '各Ollamaリリースの変更内容と恩恵を受けるモデルファミリーの詳細については、<a href="/ja/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">2026年ローカルLLMモデル更新ガイド</a>をご覧ください。',
         ],
         columns: ['プラットフォーム', '更新方法', '備考'],
         rows: [
           { 'プラットフォーム': 'Linux', '更新方法': 'インストールスクリプトを実行（1コマンド）', '備考': 'バイナリを上書き、モデルは保持' },
-          { 'プラットフォーム': 'macOS', '更新方法': 'ollama.comから再ダウンロード', '備考': 'Applicationsにドラッグ、モデルは保持' },
-          { 'プラットフォーム': 'Windows', '更新方法': 'ollama.comから.exeを再ダウンロード', '備考': 'インストーラーを実行、モデルは保持' },
+          { 'プラットフォーム': 'macOS', '更新方法': 'メニューバーから「Restart to update」', '備考': 'またはollama.comから再ダウンロード' },
+          { 'プラットフォーム': 'Windows', '更新方法': 'タスクバーから「Restart to update」', '備考': 'またはollama.comのインストーラーを実行' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'Ollamaは継続的に新しいリリースを出すため、このページは意図的にバージョン番号を固定していません。常にgithub.com/ollama/ollama/releasesで最新版を確認してください。' }],
+        callouts: [{ type: 'info', text: 'バージョン番号は2026年12月11日に確認しました。Ollamaは頻繁にリリースするため、<a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">GitHubのリリースページ</a>で確認してください。' }],
       },
       faq: {
         id: 'faq',
@@ -347,7 +347,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ollamaを更新するとダウンロード済みのモデルは削除されますか？',
-            a: 'いいえ。OllamaはLinuxとmacOSで <code>~/.ollama/models/</code> にモデルファイルを保存しており、アプリケーションバイナリとは別になっています。更新でそのディレクトリが変更されることはありません。更新後に新しいモデルを追加したい場合は、<a href="/ja/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">今おすすめのOllamaモデル</a>をご覧ください。',
+            a: 'いいえ。モデルはアプリ本体とは別の場所に保存されます。macOSは<code>~/.ollama/models</code>、標準インストーラーのLinuxは<code>/usr/share/ollama/.ollama/models</code>、Windowsはユーザーフォルダー内の<code>.ollama\\models</code>です（<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">Ollama FAQ</a>）。v0.40.2以降、更新されたモデルはしばらくバックアップも保持するため、その分の容量を使います。',
           },
           {
             q: '更新時に複数のOllamaバージョンをスキップしても安全ですか？',
@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ollamaを更新する際にインストール済みのモデルも更新が必要ですか？',
-            a: 'いいえ。GGUFモデルファイルは前方互換性があります。古いOllamaバージョン用にダウンロードした同じファイルが、再ダウンロードなしで現在のバージョンで動作します。',
+            a: 'ほとんどのモデルでは何もする必要はありません。v0.40.2以降、古いダウンロードは初回実行時にバックグラウンドで更新されます。バックアップを削除した後に0.40より前の版へ戻す場合は、再ダウンロードが必要です。例外として、llama3.2-visionはv0.30.0以降では読み込めません。',
           },
         ],
       },
@@ -373,23 +373,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-zh.webp',
     title: 'Ollama最新版本是什么？',
-    seoTitle: 'Ollama 2026 最新版本查询 | Prompt Bites | PromptQuorum',
-    metaDescription: '在GitHub查看最新Ollama版本。运行ollama --version检查已安装版本。Linux重新运行安装脚本，Mac/Windows从ollama.com重新下载安装程序。',
+    seoTitle: 'Ollama最新版本2026：查看版本与更新方法',
+    metaDescription: 'Ollama最新版本为v0.40.21（2026年12月11日查证）。用ollama --version查看本机版本，并了解如何在Mac、Windows和Linux上更新且保留已下载的模型。',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       zh: {
         question: 'Ollama最新版本是什么？',
-        answer: '访问ollama.com或Ollama GitHub发布页面查看当前版本。Linux运行安装脚本更新，Mac/Windows下载最新安装程序。',
+        answer: '截至2026年12月11日，Ollama最新稳定版为v0.40.21（2026年12月4日发布）。用ollama --version查看本机版本。Mac和Windows会自动下载更新；Linux重新运行安装脚本即可。',
         bullets: [
-          '查看: github.com/ollama/ollama/releases 获取最新版本',
+          '最新稳定版：v0.40.21（2026年12月11日查证）',
           'Linux更新: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: 从ollama.com重新下载安装程序',
+          'Mac/Windows：点击Ollama图标，选择“Restart to update”',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -399,8 +399,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '运行 <code>ollama --version</code> 查看已安装的版本，与GitHub发布页面进行比较',
           'Linux一键更新: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac和Windows: 从ollama.com重新下载安装程序 — 无需命令行',
-          '更新不会删除模型 — GGUF文件与Ollama二进制文件分开存储',
+          'Mac和Windows会自动下载更新：点击菜单栏或任务栏图标，选择“Restart to update”',
+          '模型会保留。自v0.40.2起，旧模型首次运行时会被转换，备份会暂时占用额外磁盘空间',
         ],
       },
       body1: {
@@ -408,24 +408,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>最新稳定版 Ollama 始终发布在 github.com/ollama/ollama/releases — 该页面显示确切的版本号和发布说明。</strong>',
           '在终端运行 <code>ollama --version</code> 查看已安装的版本。输出只有一行。如果GitHub发布页面显示更高的版本号，说明您的安装已过时。',
-          '包括 gpt-oss 和 Qwen3.5 在内的新模型系列需要最低 Ollama 版本才能正确加载。最新版本还包括更快的 GGUF 加载和更好的多 GPU 上下文处理 — 日常使用中积累的改进效果明显。',
+          '更新时有两项近期变化需要注意：自v0.40.0起，Apple Silicon上受支持的模型默认使用MLX运行；自<a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a>起，旧版本下载的模型会在首次运行时于后台升级。',
         ],
       },
       body2: {
         title: '如何安全更新Ollama',
         content: [
-          '<strong>更新是安全的：下载的模型存储在单独的目录中，Ollama更新不会删除它们。</strong> 面向用户的REST API自版本0.1以来一直保持向后兼容。',
-          '如果落后多个版本，更新前运行 <code>ollama list</code> 记录当前模型。不会出现问题，但这个30秒的步骤能消除大版本跳级前的不确定性。',
+          '<strong>更新会保留已下载的模型，但请先检查剩余磁盘空间。</strong>v0.40的模型升级完成后，Ollama会保留原始副本作为备份，以便安全降级。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2发布说明</a>称，未来版本会自动删除这些备份，并给出了立即删除的命令。',
+          '如果落后了多个版本，更新前先运行<code>ollama list</code>记录现有模型。只需几秒钟，更新后即可逐一确认它们是否仍能运行。',
           '有关每个Ollama版本更改内容及受益模型系列的完整变更日志，请参阅<a href="/zh/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">2026年本地LLM模型更新指南</a>。',
         ],
         columns: ['平台', '更新方式', '备注'],
         rows: [
           { '平台': 'Linux', '更新方式': '运行安装脚本（一条命令）', '备注': '覆盖二进制文件，模型保留' },
-          { '平台': 'macOS', '更新方式': '从ollama.com重新下载', '备注': '拖入Applications，模型保留' },
-          { '平台': 'Windows', '更新方式': '从ollama.com重新下载.exe', '备注': '运行安装程序，模型保留' },
+          { '平台': 'macOS', '更新方式': '在菜单栏选择“Restart to update”', '备注': '或从ollama.com重新下载' },
+          { '平台': 'Windows', '更新方式': '在任务栏选择“Restart to update”', '备注': '或运行ollama.com的安装程序' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: '由于 Ollama 持续发布新版本，本页故意不固定具体版本号。请始终查看 github.com/ollama/ollama/releases 获取当前版本。' }],
+        callouts: [{ type: 'info', text: '版本号于2026年12月11日查证。Ollama发布频繁，请以<a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">GitHub发布页面</a>为准。' }],
       },
       faq: {
         id: 'faq',
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '更新Ollama会删除已下载的模型吗？',
-            a: '不会。Ollama在Linux和macOS上将模型文件存储在 <code>~/.ollama/models/</code>，与应用程序二进制文件分开。更新不会触及该目录。如果更新后想添加新模型，请参阅<a href="/zh/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">当前最佳Ollama模型</a>。',
+            a: '不会。模型与应用程序分开存放：macOS为<code>~/.ollama/models</code>，使用标准安装脚本的Linux为<code>/usr/share/ollama/.ollama/models</code>，Windows在用户目录下的<code>.ollama\\models</code>（<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">Ollama常见问题</a>）。自v0.40.2起，升级后的模型还会暂时保留一份备份，占用额外空间。',
           },
           {
             q: '更新时跳过多个Ollama版本安全吗？',
@@ -445,7 +445,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '更新Ollama需要同时更新已安装的模型吗？',
-            a: '不需要。GGUF模型文件具有前向兼容性。为旧版Ollama下载的同一文件无需重新下载即可在当前版本上运行。',
+            a: '大多数模型无需任何操作：自v0.40.2起，Ollama会在首次运行时于后台升级旧下载。如果删除了备份后又退回0.40之前的版本，需要重新下载这些模型。一个例外：llama3.2-vision在v0.30.0及以后版本无法加载。',
           },
         ],
       },
@@ -463,23 +463,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-pt.webp',
     title: 'Qual é a versão mais recente do Ollama?',
-    seoTitle: 'Versão mais recente do Ollama 2026 | PromptQuorum',
-    metaDescription: 'Verifique a versão atual do Ollama no GitHub. Execute ollama --version. Linux: execute novamente o script de instalação; Mac/Windows: baixe em ollama.com.',
+    seoTitle: 'Última versão do Ollama 2026: verificar e atualizar',
+    metaDescription: 'Última versão do Ollama: v0.40.21, verificada em 11 de dezembro de 2026. Veja a sua com ollama --version e atualize no Mac, Windows ou Linux.',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       pt: {
         question: 'Qual é a versão mais recente do Ollama?',
-        answer: 'Verifique ollama.com ou a página de lançamentos do GitHub do Ollama para a versão atual. No Linux, execute o script de instalação para atualizar. No Mac/Windows, baixe o instalador mais recente.',
+        answer: 'Em 11 de dezembro de 2026, a versão estável mais recente do Ollama é a v0.40.21 (publicada em 4 de dezembro de 2026). Verifique a sua com ollama --version. No Mac e no Windows, o Ollama baixa as atualizações automaticamente; no Linux, execute o script de instalação novamente.',
         bullets: [
-          'Verificar: github.com/ollama/ollama/releases para a versão mais recente',
+          'Versão estável mais recente: v0.40.21 (verificada em 11 de dezembro de 2026)',
           'Atualização no Linux: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: baixar novamente o instalador em ollama.com',
+          'Mac/Windows: clique no ícone do Ollama e em “Restart to update”',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -489,8 +489,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Execute <code>ollama --version</code> para ver sua versão instalada; compare com a página de lançamentos do GitHub',
           'Atualização no Linux com um único comando: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac e Windows: baixe novamente o instalador em ollama.com — sem linha de comando',
-          'As atualizações nunca excluem seus modelos — os arquivos GGUF são armazenados separadamente do binário do Ollama',
+          'Mac e Windows baixam atualizações automaticamente: clique no ícone na barra de menus ou de tarefas e em “Restart to update”',
+          'Seus modelos são mantidos. Desde a v0.40.2, os antigos são convertidos na primeira execução e um backup ocupa espaço extra temporariamente',
         ],
       },
       body1: {
@@ -498,24 +498,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>O lançamento estável mais recente do Ollama está sempre listado em github.com/ollama/ollama/releases — essa página mostra o número exato da versão e as notas de lançamento.</strong>',
           'Execute <code>ollama --version</code> em um terminal para ver sua versão instalada. A saída é uma única linha. Se a página de lançamentos do GitHub mostrar um número de versão mais alto, sua instalação está desatualizada.',
-          'Novas famílias de modelos — incluindo gpt-oss e Qwen3.5 — requerem uma versão mínima do Ollama para carregar corretamente. Lançamentos recentes também incluem carregamento GGUF mais rápido e melhor gerenciamento de contexto multi-GPU — melhorias que se acumulam no uso diário.',
+          'Duas mudanças recentes importam ao atualizar: desde a v0.40.0, os modelos compatíveis usam MLX por padrão no Apple Silicon, e desde a <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a> os modelos baixados com versões anteriores são atualizados em segundo plano na primeira execução.',
         ],
       },
       body2: {
         title: 'Como atualizar o Ollama com segurança',
         content: [
-          '<strong>A atualização é segura: seus modelos baixados são armazenados em um diretório separado e nunca são removidos por uma atualização do Ollama.</strong> A API REST voltada para o usuário manteve compatibilidade retroativa desde a versão 0.1.',
-          'Se você estiver vários lançamentos atrasado, execute <code>ollama list</code> antes de atualizar para registrar seus modelos atuais. Nada quebrará, mas esse passo de 30 segundos elimina a incerteza antes de um salto de versão principal.',
+          '<strong>A atualização mantém seus modelos, mas verifique antes o espaço livre em disco.</strong> Depois da atualização de modelos introduzida com a v0.40, o Ollama guarda a cópia original como backup para permitir voltar à versão anterior. As <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">notas da v0.40.2</a> dizem que uma versão futura removerá esses backups automaticamente e trazem um comando para removê-los agora.',
+          'Se você está várias versões atrás, execute <code>ollama list</code> antes de atualizar para anotar seus modelos. Leva poucos segundos e permite conferir depois se todos continuam funcionando.',
           'Para um registro completo de mudanças de cada lançamento do Ollama e quais famílias de modelos se beneficiam, consulte o <a href="/pt/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">guia de atualizações de modelos LLM locais para 2026</a>.',
         ],
         columns: ['Plataforma', 'Método de atualização', 'Notas'],
         rows: [
           { 'Plataforma': 'Linux', 'Método de atualização': 'Executar script de instalação (um comando)', 'Notas': 'Substitui o binário, mantém os modelos' },
-          { 'Plataforma': 'macOS', 'Método de atualização': 'Baixar novamente em ollama.com', 'Notas': 'Arraste para Aplicativos, modelos mantidos' },
-          { 'Plataforma': 'Windows', 'Método de atualização': 'Baixar novamente o .exe em ollama.com', 'Notas': 'Execute o instalador, modelos mantidos' },
+          { 'Plataforma': 'macOS', 'Método de atualização': '“Restart to update” na barra de menus', 'Notas': 'Ou baixar em ollama.com' },
+          { 'Plataforma': 'Windows', 'Método de atualização': '“Restart to update” na barra de tarefas', 'Notas': 'Ou executar o instalador de ollama.com' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'Esta página não fixa um número de versão de propósito, já que o Ollama lança novas versões continuamente. Sempre confira github.com/ollama/ollama/releases para a versão atual.' }],
+        callouts: [{ type: 'info', text: 'Número da versão verificado em 11 de dezembro de 2026. O Ollama lança versões com frequência, então confirme na <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">página de releases no GitHub</a>.' }],
       },
       faq: {
         id: 'faq',
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Atualizar o Ollama excluirá meus modelos baixados?',
-            a: 'Não. O Ollama armazena os arquivos de modelos em <code>~/.ollama/models/</code> no Linux e macOS, separados do binário do aplicativo. As atualizações nunca tocam nesse diretório. Consulte <a href="/pt/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">os melhores modelos do Ollama agora</a> se quiser adicionar novos após atualizar.',
+            a: 'Não. Os modelos ficam separados do aplicativo: <code>~/.ollama/models</code> no macOS, <code>/usr/share/ollama/.ollama/models</code> no Linux com o instalador padrão e, no Windows, na sua pasta de usuário em <code>.ollama\\models</code> (<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">FAQ do Ollama</a>). Desde a v0.40.2, um modelo atualizado também mantém uma cópia de backup por um tempo, que ocupa espaço.',
           },
           {
             q: 'É seguro pular várias versões do Ollama ao atualizar?',
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Atualizar o Ollama requer atualizar também os modelos instalados?',
-            a: 'Não. Os arquivos de modelos GGUF são compatíveis para frente. Os mesmos arquivos que você baixou para uma versão mais antiga do Ollama funcionam na versão atual sem necessidade de baixar novamente.',
+            a: 'Na maioria dos modelos você não precisa fazer nada: desde a v0.40.2, o Ollama atualiza downloads antigos em segundo plano na primeira execução. Se você remover os backups e depois voltar a uma versão anterior à 0.40, terá de baixar esses modelos novamente. Uma exceção: o llama3.2-vision não carrega a partir da v0.30.0.',
           },
         ],
       },
@@ -553,23 +553,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-es.webp',
     title: '¿Cuál es la versión más reciente de Ollama?',
-    seoTitle: 'Versión más reciente de Ollama 2026 | PromptQuorum',
-    metaDescription: 'Consulta la versión actual de Ollama en GitHub. Ejecuta ollama --version. Linux: relanza el script de instalación; Mac/Windows: descarga desde ollama.com.',
+    seoTitle: 'Última versión de Ollama 2026: comprobar y actualizar',
+    metaDescription: 'Última versión de Ollama: v0.40.21, comprobada el 11 de diciembre de 2026. Mira la tuya con ollama --version y actualiza en Mac, Windows o Linux.',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la versión más reciente de Ollama?',
-        answer: 'Comprueba ollama.com o la página de lanzamientos de GitHub de Ollama para la versión actual. En Linux, ejecuta el script de instalación para actualizar. En Mac/Windows, descarga el instalador más reciente.',
+        answer: 'A 11 de diciembre de 2026, la última versión estable de Ollama es la v0.40.21 (publicada el 4 de diciembre de 2026). Comprueba la tuya con ollama --version. En Mac y Windows, Ollama descarga las actualizaciones automáticamente; en Linux, vuelve a ejecutar el script de instalación.',
         bullets: [
-          'Comprobar: github.com/ollama/ollama/releases para la versión más reciente',
+          'Última versión estable: v0.40.21 (comprobada el 11 de diciembre de 2026)',
           'Actualización en Linux: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: volver a descargar el instalador desde ollama.com',
+          'Mac/Windows: haz clic en el icono de Ollama y en «Restart to update»',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -579,8 +579,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ejecuta <code>ollama --version</code> para ver tu versión instalada; compárala con la página de lanzamientos de GitHub',
           'Actualización en Linux con un solo comando: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac y Windows: vuelve a descargar el instalador desde ollama.com — sin línea de comandos',
-          'Las actualizaciones nunca eliminan tus modelos — los archivos GGUF se almacenan separados del binario de Ollama',
+          'Mac y Windows descargan las actualizaciones solos: haz clic en el icono de la barra de menús o de tareas y en «Restart to update»',
+          'Tus modelos se conservan. Desde la v0.40.2, los antiguos se convierten al ejecutarlos y una copia de seguridad ocupa espacio extra temporalmente',
         ],
       },
       body1: {
@@ -588,24 +588,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>La última versión estable de Ollama siempre está disponible en github.com/ollama/ollama/releases — esa página muestra el número de versión exacto y las notas de lanzamiento.</strong>',
           'Ejecuta <code>ollama --version</code> en una terminal para ver tu versión instalada. La salida es una sola línea. Si la página de lanzamientos de GitHub muestra un número de versión superior, tu instalación está desactualizada.',
-          'Las nuevas familias de modelos — incluyendo gpt-oss y Qwen3.5 — requieren una versión mínima de Ollama para cargarse correctamente. Los lanzamientos recientes también incluyen carga GGUF más rápida y mejor gestión de contexto multi-GPU — mejoras que se acumulan en el uso diario.',
+          'Dos cambios recientes importan al actualizar: desde la v0.40.0, los modelos compatibles usan MLX por defecto en Apple Silicon, y desde la <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a> los modelos descargados con versiones anteriores se actualizan en segundo plano la primera vez que los ejecutas.',
         ],
       },
       body2: {
         title: 'Cómo actualizar Ollama de forma segura',
         content: [
-          '<strong>La actualización es segura: tus modelos descargados se almacenan en un directorio separado y nunca son eliminados por una actualización de Ollama.</strong> La API REST para usuarios ha mantenido compatibilidad con versiones anteriores desde la versión 0.1.',
-          'Si estás varios lanzamientos atrasado, ejecuta <code>ollama list</code> antes de actualizar para anotar tus modelos actuales. Nada se romperá, pero este paso de 30 segundos elimina la incertidumbre antes de un salto de versión mayor.',
+          '<strong>Actualizar conserva tus modelos, pero comprueba antes el espacio libre en disco.</strong> Tras la actualización de modelos introducida con la v0.40, Ollama guarda la copia original como respaldo para poder volver atrás. Las <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">notas de la v0.40.2</a> dicen que una versión futura borrará estas copias automáticamente e incluyen un comando para borrarlas ya.',
+          'Si llevas varias versiones de retraso, ejecuta <code>ollama list</code> antes de actualizar para anotar tus modelos. Son unos segundos y así puedes comprobar después que todos siguen funcionando.',
           'Para un registro de cambios completo de cada lanzamiento de Ollama y qué familias de modelos se benefician, consulta la <a href="/es/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">guía de actualizaciones de modelos LLM locales para 2026</a>.',
         ],
         columns: ['Plataforma', 'Método de actualización', 'Notas'],
         rows: [
           { 'Plataforma': 'Linux', 'Método de actualización': 'Ejecutar script de instalación (un comando)', 'Notas': 'Sobrescribe el binario, conserva los modelos' },
-          { 'Plataforma': 'macOS', 'Método de actualización': 'Volver a descargar desde ollama.com', 'Notas': 'Arrastra a Aplicaciones, modelos conservados' },
-          { 'Plataforma': 'Windows', 'Método de actualización': 'Volver a descargar .exe desde ollama.com', 'Notas': 'Ejecuta el instalador, modelos conservados' },
+          { 'Plataforma': 'macOS', 'Método de actualización': '«Restart to update» en la barra de menús', 'Notas': 'O descargar desde ollama.com' },
+          { 'Plataforma': 'Windows', 'Método de actualización': '«Restart to update» en la barra de tareas', 'Notas': 'O ejecutar el instalador de ollama.com' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'Última verificación: mayo 2026. Si los datos anteriores parecen desactualizados, consulta la página oficial de lanzamientos de GitHub de Ollama o la biblioteca de modelos.' }],
+        callouts: [{ type: 'info', text: 'Número de versión comprobado el 11 de diciembre de 2026. Ollama publica a menudo, así que confírmalo en la <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">página de versiones de GitHub</a>.' }],
       },
       faq: {
         id: 'faq',
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Actualizar Ollama eliminará mis modelos descargados?',
-            a: 'No. Ollama almacena los archivos de modelos en <code>~/.ollama/models/</code> en Linux y macOS, separados del binario de la aplicación. Las actualizaciones nunca tocan ese directorio. Consulta <a href="/es/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">los mejores modelos de Ollama ahora mismo</a> si deseas añadir nuevos tras actualizar.',
+            a: 'No. Los modelos se guardan aparte de la aplicación: <code>~/.ollama/models</code> en macOS, <code>/usr/share/ollama/.ollama/models</code> en Linux con el instalador estándar y, en Windows, en tu carpeta de usuario bajo <code>.ollama\\models</code> (<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">FAQ de Ollama</a>). Desde la v0.40.2, un modelo actualizado conserva además una copia de seguridad durante un tiempo, que ocupa espacio.',
           },
           {
             q: '¿Es seguro omitir varias versiones de Ollama al actualizar?',
@@ -625,7 +625,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Actualizar Ollama requiere actualizar también los modelos instalados?',
-            a: 'No. Los archivos de modelos GGUF son compatibles hacia adelante. Los mismos archivos que descargaste para una versión antigua de Ollama funcionan con la versión actual sin necesidad de volver a descargarlos.',
+            a: 'Con la mayoría de modelos no tienes que hacer nada: desde la v0.40.2, Ollama actualiza las descargas antiguas en segundo plano al ejecutarlas por primera vez. Si borras las copias de seguridad y luego vuelves a una versión anterior a la 0.40, tendrás que descargar esos modelos otra vez. Una excepción: llama3.2-vision no carga desde la v0.30.0.',
           },
         ],
       },
@@ -643,23 +643,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-ar.webp',
     title: 'ما هو أحدث إصدار من ⁨Ollama⁩؟',
-    seoTitle: 'إصدار ⁨Ollama⁩ الأحدث ⁨2026⁩: فحص وتحديث سريع',
-    metaDescription: 'شغّل ⁨ollama --version⁩ لمعرفة إصدارك المثبّت. ⁨Linux⁩: أعد سكريبت التثبيت بأمر واحد. ⁨Mac⁩ و⁨Windows⁩: حمّل المثبّت من ⁨ollama.com⁩. النماذج لا تُحذف.',
+    seoTitle: 'أحدث إصدار من Ollama لعام 2026: التحقق والتحديث',
+    metaDescription: 'أحدث إصدار من Ollama هو v0.40.21 (تم التحقق في 11 ديسمبر 2026). اعرف إصدارك بالأمر ollama --version وحدّثه على Mac وWindows وLinux دون فقدان النماذج.',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       ar: {
         question: 'ما هو أحدث إصدار من Ollama؟',
-        answer: 'تحقق من ollama.com أو صفحة الإصدارات على GitHub لمعرفة الإصدار الحالي. على Linux، شغّل سكريبت التثبيت للتحديث. على Mac/Windows، نزّل أحدث مثبّت.',
+        answer: 'حتى 11 ديسمبر 2026، أحدث إصدار مستقر من Ollama هو v0.40.21 (صدر في 4 ديسمبر 2026). تحقق من إصدارك بالأمر ollama --version. على Mac وWindows ينزّل Ollama التحديثات تلقائياً، وعلى Linux أعد تشغيل سكربت التثبيت.',
         bullets: [
-          'للتحقق: github.com/ollama/ollama/releases للإصدار الأحدث',
+          'أحدث إصدار مستقر: v0.40.21 (تم التحقق في 11 ديسمبر 2026)',
           'التحديث على Linux: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: أعد تنزيل المثبّت من ollama.com',
+          'Mac وWindows: انقر أيقونة Ollama ثم Restart to update',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -669,8 +669,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'شغّل <code>ollama --version</code> لمعرفة إصدارك المثبّت؛ قارنه بصفحة الإصدارات على GitHub',
           'التحديث على Linux بأمر واحد: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac وWindows: أعد تنزيل المثبّت من ollama.com — بدون سطر أوامر',
-          'التحديثات لا تحذف نماذجك أبداً — ملفات GGUF مخزّنة بشكل منفصل عن ملف Ollama الثنائي',
+          'ينزّل Mac وWindows التحديثات تلقائياً: انقر الأيقونة في شريط القوائم أو شريط المهام ثم Restart to update',
+          'تبقى نماذجك. منذ v0.40.2 تُحوَّل النماذج القديمة عند أول تشغيل، وتشغل نسخة احتياطية مساحة إضافية مؤقتاً',
         ],
       },
       body1: {
@@ -678,24 +678,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>أحدث إصدار مستقر من Ollama متاح دائمًا على github.com/ollama/ollama/releases — تلك الصفحة تعرض رقم الإصدار الدقيق وملاحظات الإصدار.</strong>',
           'شغّل <code>ollama --version</code> في طرفية لمعرفة إصدارك المثبّت. المخرجات سطر واحد. إذا أظهرت صفحة إصدارات GitHub رقماً أعلى، فإصدارك قديم.',
-          'عائلات النماذج الجديدة — بما فيها gpt-oss وQwen3.5 — تتطلب حداً أدنى من إصدار Ollama لتُحمَّل بشكل صحيح. تتضمن الإصدارات الأخيرة أيضاً تحميلاً أسرع لـ GGUF وإدارة أفضل للسياق متعدد GPU — تحسينات تتراكم في الاستخدام اليومي.',
+          'تغييران حديثان مهمان عند التحديث: منذ v0.40.0 تعمل النماذج المدعومة عبر MLX افتراضياً على Apple Silicon، ومنذ <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a> تُرقّى النماذج المنزّلة بإصدارات سابقة في الخلفية عند أول تشغيل.',
         ],
       },
       body2: {
         title: 'كيفية تحديث Ollama بأمان',
         content: [
-          '<strong>التحديث آمن: نماذجك المنزّلة مخزّنة في مجلد منفصل ولا تُحذف أبداً بتحديث Ollama.</strong> واجهة REST API للمستخدمين حافظت على التوافق مع الإصدارات السابقة منذ الإصدار 0.1.',
-          'إذا تأخرت عدة إصدارات، شغّل <code>ollama list</code> قبل التحديث لتدوين نماذجك الحالية. لن يتعطل شيء، لكن هذه الخطوة التي تستغرق 30 ثانية تزيل الشك قبل قفزة إصدار كبيرة.',
+          '<strong>التحديث يحافظ على نماذجك، لكن تحقق أولاً من المساحة الحرة على القرص.</strong> بعد ترقية النماذج التي بدأت مع v0.40، يحتفظ Ollama بالنسخة الأصلية احتياطياً لتتمكن من الرجوع بأمان. تذكر <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">ملاحظات الإصدار v0.40.2</a> أن إصداراً لاحقاً سيحذف هذه النسخ تلقائياً، وتتضمن أمراً لحذفها الآن.',
+          'إذا كنت متأخراً بعدة إصدارات، فشغّل <code>ollama list</code> قبل التحديث لتسجيل نماذجك. يستغرق ذلك ثوانيَ، ويتيح لك التأكد بعدها من أنها ما زالت تعمل.',
           'للاطلاع على سجل التغييرات الكامل لكل إصدار من Ollama وما تستفيد منه عائلات النماذج، راجع <a href="/ar/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">دليل تحديثات نماذج LLM المحلية لعام 2026</a>.',
         ],
         columns: ['المنصة', 'طريقة التحديث', 'ملاحظات'],
         rows: [
           { 'المنصة': 'Linux', 'طريقة التحديث': 'تشغيل سكريبت التثبيت (أمر واحد)', 'ملاحظات': 'يستبدل الملف الثنائي، يحتفظ بالنماذج' },
-          { 'المنصة': 'macOS', 'طريقة التحديث': 'إعادة التنزيل من ollama.com', 'ملاحظات': 'اسحب إلى التطبيقات، النماذج محفوظة' },
-          { 'المنصة': 'Windows', 'طريقة التحديث': 'إعادة تنزيل .exe من ollama.com', 'ملاحظات': 'شغّل المثبّت، النماذج محفوظة' },
+          { 'المنصة': 'macOS', 'طريقة التحديث': 'Restart to update من شريط القوائم', 'ملاحظات': 'أو نزّل من ollama.com' },
+          { 'المنصة': 'Windows', 'طريقة التحديث': 'Restart to update من شريط المهام', 'ملاحظات': 'أو شغّل المثبّت من ollama.com' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'لا تُثبّت هذه الصفحة رقم إصدار عمدًا، لأن Ollama يصدر إصدارات جديدة باستمرار. راجع دائمًا github.com/ollama/ollama/releases للإصدار الحالي.' }],
+        callouts: [{ type: 'info', text: 'تم التحقق من رقم الإصدار في 11 ديسمبر 2026. يصدر Ollama إصدارات كثيرة، لذا تأكد من <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">صفحة الإصدارات على GitHub</a>.' }],
       },
       faq: {
         id: 'faq',
@@ -707,7 +707,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يحذف تحديث Ollama نماذجي المنزّلة؟',
-            a: 'لا. يخزّن Ollama ملفات النماذج في <code>~/.ollama/models/</code> على Linux وmacOS، منفصلةً عن الملف الثنائي للتطبيق. التحديثات لا تلمس هذا المجلد أبداً. راجع <a href="/ar/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">أفضل نماذج Ollama الآن</a> إذا أردت إضافة نماذج جديدة بعد التحديث.',
+            a: 'لا. تُخزَّن النماذج منفصلة عن التطبيق: <code>~/.ollama/models</code> على macOS، و<code>/usr/share/ollama/.ollama/models</code> على Linux مع المثبّت القياسي، وفي مجلد المستخدم ضمن <code>.ollama\\models</code> على Windows ‏(<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">الأسئلة الشائعة لـ Ollama</a>). ومنذ v0.40.2 يحتفظ النموذج المرقّى بنسخة احتياطية لفترة، ما يشغل مساحة إضافية.',
           },
           {
             q: 'هل من الآمن تخطّي عدة إصدارات من Ollama عند التحديث؟',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يستلزم تحديث Ollama تحديث النماذج المثبّتة أيضاً؟',
-            a: 'لا. ملفات النماذج GGUF متوافقة للأمام. الملفات التي نزّلتها لإصدار قديم من Ollama تعمل مع الإصدار الحالي دون الحاجة إلى إعادة التنزيل.',
+            a: 'لا تحتاج إلى فعل شيء مع معظم النماذج: منذ v0.40.2 يرقّي Ollama التنزيلات القديمة في الخلفية عند أول تشغيل. إذا حذفت النسخ الاحتياطية ثم عدت إلى إصدار أقدم من 0.40، فعليك تنزيل تلك النماذج مجدداً. استثناء واحد: لا يعمل llama3.2-vision على v0.30.0 وما بعده.',
           },
         ],
       },
@@ -733,23 +733,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-latest-version-overview-hero-ko.webp',
     title: 'Ollama 최신 버전은 무엇입니까?',
-    seoTitle: 'Ollama 최신 버전 2026 | Prompt Bites | PromptQuorum',
-    metaDescription: 'ollama --version 명령으로 설치된 버전을 확인하십시오. GitHub 릴리스 페이지에서 최신 버전을 확인할 수 있습니다. Linux는 설치 스크립트 재실행, Mac/Windows는 ollama.com에서 재다운로드하십시오.',
+    seoTitle: 'Ollama 최신 버전 2026: 확인과 업데이트 방법',
+    metaDescription: 'Ollama 최신 버전은 v0.40.21입니다(2026년 12월 11일 확인). ollama --version으로 확인하고 Mac·Windows·Linux에서 모델을 유지한 채 업데이트하세요.',
     publishDate: '2026-05-18',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-28',
+    next_refresh_due: '2027-06-11',
     is_living_page: true,
     quickAnswerTop: {
       ko: {
         question: 'Ollama 최신 버전은 무엇입니까?',
-        answer: '현재 버전은 ollama.com 또는 Ollama GitHub 릴리스 페이지에서 확인하십시오. Linux에서는 설치 스크립트를 실행하여 업데이트하십시오. Mac/Windows에서는 최신 설치 프로그램을 다운로드하십시오.',
+        answer: '2026년 12월 11일 기준 Ollama의 최신 안정 버전은 v0.40.21(2026년 12월 4일 공개)입니다. ollama --version으로 설치된 버전을 확인하십시오. Mac과 Windows는 업데이트를 자동으로 내려받으며, Linux는 설치 스크립트를 다시 실행하면 됩니다.',
         bullets: [
-          '확인 방법: github.com/ollama/ollama/releases에서 최신 버전 확인',
+          '최신 안정 버전: v0.40.21 (2026년 12월 11일 확인)',
           'Linux 업데이트: curl -fsSL https://ollama.com/install.sh | sh',
-          'Mac/Windows: ollama.com에서 설치 프로그램 재다운로드',
+          'Mac/Windows: Ollama 아이콘을 클릭한 뒤 Restart to update',
         ],
-        updatedDate: '2026-05',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -759,8 +759,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '<code>ollama --version</code>을 실행하여 설치된 빌드를 확인하고 GitHub 릴리스 페이지와 비교하십시오',
           'Linux 업데이트는 명령어 하나로 가능합니다: <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-          'Mac 및 Windows: ollama.com에서 설치 프로그램을 재다운로드하십시오 — 명령줄이 필요하지 않습니다',
-          '업데이트 시 모델 파일은 삭제되지 않습니다 — GGUF 파일은 Ollama 바이너리와 별도로 저장됩니다',
+          'Mac과 Windows는 업데이트를 자동으로 내려받습니다. 메뉴 막대나 작업 표시줄 아이콘에서 Restart to update를 선택하십시오',
+          '모델은 유지됩니다. v0.40.2부터 이전 모델은 처음 실행할 때 변환되며, 백업이 일시적으로 디스크 공간을 더 사용합니다',
         ],
       },
       body1: {
@@ -768,24 +768,24 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>최신 안정 버전 Ollama 릴리스는 항상 github.com/ollama/ollama/releases에서 확인할 수 있습니다 — 해당 페이지에서 정확한 버전 번호와 릴리스 노트를 볼 수 있습니다.</strong>',
           '터미널에서 <code>ollama --version</code>을 실행하면 설치된 빌드를 확인할 수 있습니다. 출력은 한 줄입니다. GitHub 릴리스 페이지에 더 높은 버전 번호가 표시되면 현재 설치가 오래된 것입니다.',
-          'gpt-oss 및 Qwen3.5를 포함한 새로운 모델 계열은 올바르게 로드하기 위해 최소 Ollama 버전이 필요합니다. 최신 릴리스에는 더 빠른 GGUF 로딩과 향상된 멀티 GPU 컨텍스트 처리가 포함되어 있으며, 이러한 개선 사항은 일상적인 사용에서 누적됩니다.',
+          '업데이트할 때 알아 둘 최근 변경은 두 가지입니다. v0.40.0부터 Apple Silicon에서는 지원 모델이 기본적으로 MLX로 실행되고, <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2</a>부터는 이전 버전에서 받은 모델이 처음 실행할 때 백그라운드에서 업그레이드됩니다.',
         ],
       },
       body2: {
         title: 'Ollama를 안전하게 업데이트하는 방법',
         content: [
-          '<strong>업데이트는 안전합니다: 다운로드된 모델은 별도의 디렉토리에 저장되며 Ollama 업데이트로 인해 삭제되지 않습니다.</strong> 사용자 대면 REST API는 버전 0.1 이후 하위 호환성을 유지하고 있습니다.',
-          '여러 버전이 뒤처져 있는 경우, 업데이트 전에 <code>ollama list</code>를 실행하여 현재 모델을 기록해 두십시오. 아무것도 손상되지 않지만, 이 30초짜리 단계는 주요 버전 업그레이드 전의 불확실성을 제거합니다.',
+          '<strong>업데이트해도 모델은 유지되지만, 먼저 디스크 여유 공간을 확인하십시오.</strong> v0.40의 모델 업그레이드 후 Ollama는 안전하게 다운그레이드할 수 있도록 원본을 백업으로 보관합니다. <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2 릴리스 노트</a>에 따르면 이후 버전에서 이 백업을 자동으로 삭제할 예정이며, 지금 삭제하는 명령도 안내되어 있습니다.',
+          '여러 버전이 뒤처져 있다면 업데이트 전에 <code>ollama list</code>로 현재 모델을 기록해 두십시오. 몇 초면 되고, 업데이트 후 모두 실행되는지 확인할 수 있습니다.',
           '각 Ollama 릴리스의 변경 내용과 혜택을 받는 모델 계열에 대한 전체 변경 로그는 <a href="/ko/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">2026년 로컬 LLM 모델 업데이트 가이드</a>를 참조하십시오.',
         ],
         columns: ['플랫폼', '업데이트 방법', '참고 사항'],
         rows: [
           { '플랫폼': 'Linux', '업데이트 방법': '설치 스크립트 실행 (명령어 하나)', '참고 사항': '바이너리 덮어쓰기, 모델 유지' },
-          { '플랫폼': 'macOS', '업데이트 방법': 'ollama.com에서 재다운로드', '참고 사항': 'Applications에 드래그, 모델 유지' },
-          { '플랫폼': 'Windows', '업데이트 방법': 'ollama.com에서 .exe 재다운로드', '참고 사항': '설치 프로그램 실행, 모델 유지' },
+          { '플랫폼': 'macOS', '업데이트 방법': '메뉴 막대에서 Restart to update', '참고 사항': '또는 ollama.com에서 다시 다운로드' },
+          { '플랫폼': 'Windows', '업데이트 방법': '작업 표시줄에서 Restart to update', '참고 사항': '또는 ollama.com 설치 프로그램 실행' },
         ],
         codeBlock: 'curl -fsSL https://ollama.com/install.sh | sh',
-        callouts: [{ type: 'info', text: 'Ollama가 지속적으로 새 버전을 출시하므로, 이 페이지는 의도적으로 특정 버전 번호를 고정하지 않습니다. 항상 github.com/ollama/ollama/releases에서 현재 버전을 확인하십시오.' }],
+        callouts: [{ type: 'info', text: '버전 번호는 2026년 12월 11일에 확인했습니다. Ollama는 자주 출시되므로 <a href="https://github.com/ollama/ollama/releases" class="text-primary hover:underline">GitHub 릴리스 페이지</a>에서 확인하십시오.' }],
       },
       faq: {
         id: 'faq',
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ollama를 업데이트하면 다운로드된 모델이 삭제됩니까?',
-            a: '아닙니다. Ollama는 Linux와 macOS에서 <code>~/.ollama/models/</code>에 모델 파일을 저장하며, 이는 애플리케이션 바이너리와 별도로 관리됩니다. 업데이트는 해당 디렉토리를 절대 건드리지 않습니다. 업데이트 후 새 모델을 추가하고 싶다면 <a href="/ko/prompt-bites/best-ollama-models-right-now" class="text-primary hover:underline">지금 가장 좋은 Ollama 모델</a>을 참조하십시오.',
+            a: '아닙니다. 모델은 앱과 별도로 저장됩니다. macOS는 <code>~/.ollama/models</code>, 표준 설치 프로그램을 쓴 Linux는 <code>/usr/share/ollama/.ollama/models</code>, Windows는 사용자 폴더의 <code>.ollama\\models</code>입니다(<a href="https://docs.ollama.com/faq" class="text-primary hover:underline">Ollama FAQ</a>). v0.40.2부터 업그레이드된 모델은 한동안 백업도 유지하므로 공간을 더 사용합니다.',
           },
           {
             q: 'Ollama 업데이트 시 여러 버전을 건너뛰어도 안전합니까?',
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ollama를 업데이트할 때 설치된 모델도 업데이트해야 합니까?',
-            a: '아닙니다. GGUF 모델 파일은 전방 호환됩니다. 이전 Ollama 버전용으로 다운로드한 동일한 파일이 재다운로드 없이 현재 버전에서 작동합니다.',
+            a: '대부분의 모델은 따로 할 일이 없습니다. v0.40.2부터 Ollama가 처음 실행할 때 이전 다운로드를 백그라운드에서 업그레이드합니다. 백업을 삭제한 뒤 0.40 이전 버전으로 돌아가면 해당 모델을 다시 받아야 합니다. 예외로 llama3.2-vision은 v0.30.0 이상에서 로드되지 않습니다.',
           },
         ],
       },

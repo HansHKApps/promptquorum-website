@@ -9,13 +9,13 @@ export const app: ToolRecord = {
   categories: ['meeting-notes', 'speech-to-text', 'personal-assistants'],
   interfaces: ['desktop'],
   locality: 'local', // README states "100% local processing, no cloud required" for both transcription and summarization, verified 2026-09-18
-  platforms: ['mac', 'win'],
+  platforms: ['mac', 'win', 'linux'],
   worksWith: ['Ollama', 'Whisper', 'Parakeet'],
   engine: 'both', // bundles its own local Parakeet/Whisper transcription engine and calls a local Ollama model for summarization, verified 2026-09-18
   license: 'MIT',
   price: 'freemium', // Community Edition is MIT/free; paid Meetily Pro tier exists (github.com/Zackriya-Solutions/meetily, review says $10/user/month) — verified 2026-09-20
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 30898, // github.com/Zackriya-Solutions/meetily, verified 2026-09-18
+  stars: 33424, // github.com/Zackriya-Solutions/meetily, verified 2026-12-11
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['audio', 'docs'],
@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-09-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-08', // GitHub API (latest release v0.5.0 2026-11-14, last push 2026-12-08), read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/Zackriya-Solutions/meetily',
 }

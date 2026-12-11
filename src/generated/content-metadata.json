@@ -528,7 +528,7 @@
       ]
     },
     "70b-models-consumer-hardware": {
-      "dateModified": "2026-10-29",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -859,7 +859,7 @@
       "images": []
     },
     "lobechat-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -949,7 +949,7 @@
       "images": []
     },
     "text-generation-webui-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -1096,7 +1096,7 @@
       "images": []
     },
     "lm-studio-advanced-features": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1111,16 +1111,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/lm-studio-advanced-features-gpu-allocation-tradeoff-en.svg",
-          "title": "LM Studio GPU allocation tradeoff: 100% and 80% run at near-baseline speed, 50% is 2-5x slower, and 10% is 5-10x slower -- 80% is the recommended starting point."
-        },
-        {
-          "url": "/images/lm-studio-advanced-features-context-window-vram-scaling-en.svg",
-          "title": "Context window VRAM scaling in LM Studio: 4K tokens uses ~2 GB KV cache, 8K ~4 GB, 16K ~8 GB, and 32K ~16 GB, so context past 16K typically needs a 24 GB+ GPU."
-        }
-      ]
+      "images": []
     },
     "ollama-command-guide": {
       "dateModified": "2026-08-28",
@@ -2133,7 +2124,7 @@
       ]
     },
     "lm-studio-vs-jan-ai": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2155,7 +2146,7 @@
         },
         {
           "url": "/images/lm-studio-vs-jan-ai-shared-backend-en.svg",
-          "title": "LM Studio 0.4.26 and Jan AI 0.8.6 both run models on llama.cpp-based engines, so tokens per second depends on GPU, model size and quantization rather than the app."
+          "title": "LM Studio 0.4.31 and Jan AI 0.8.8 both run models on llama.cpp-based engines, so tokens per second depends on GPU, model size and quantization rather than the app."
         }
       ]
     },
@@ -2187,7 +2178,7 @@
       ]
     },
     "llamacpp-vs-ollama-vs-vllm": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2202,20 +2193,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/llamacpp-ollama-vllm-speed-comparison-en.svg",
-          "title": "Speed & throughput comparison: llama.cpp 38 tok/s single-token (26ms), Ollama 36 tok/s, vLLM 34 tok/s single-request, but vLLM 250+ tok/s batched (10 concurrent requests)."
-        },
-        {
-          "url": "/images/mac-vs-windows-vs-linux-local-llm-setup-complexity-en.svg",
-          "title": "Local LLM setup time by OS: macOS takes 6 minutes with zero terminal commands; Windows takes 15–20 minutes with GUI; Linux Ubuntu requires 40–70 minutes including CUDA installation."
-        },
-        {
-          "url": "/images/llamacpp-ollama-vllm-backend-selection-en.svg",
-          "title": "Backend selection matrix: Ollama best for personal chat (1 user). llama.cpp for custom inference. vLLM only choice for production API with 10+ concurrent users. All three produce identical model outputs."
-        }
-      ]
+      "images": []
     },
     "local-llm-developer-stack": {
       "dateModified": "2026-08-28",
@@ -3430,7 +3408,7 @@
       ]
     },
     "best-llm-api-gateway-2026": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-08-27",
       "hasSections": true,
@@ -4546,7 +4524,7 @@
       "images": []
     },
     "zero-shot-vs-few-shot": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-11",
       "lastFactChecked": "2026-10-19",
       "publishDate": "2026-03-26",
       "hasSections": true,
@@ -5775,7 +5753,7 @@
       ]
     },
     "best-monitors-ai-development-2026": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -6724,7 +6702,7 @@
       ]
     },
     "replace-github-copilot-with-local-llm": {
-      "dateModified": "2026-08-27",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6741,12 +6719,8 @@
       ],
       "images": [
         {
-          "url": "/images/replace-github-copilot-with-local-llm-cost-comparison-en.svg",
-          "title": "Local stack costs $0/month vs GitHub Copilot Pro's $20/month; on an existing RTX 3060 12 GB, the 24-month total is $45 versus $480 — a $435 saving."
-        },
-        {
           "url": "/images/replace-github-copilot-with-local-llm-setup-flow-en.svg",
-          "title": "5-step local coding assistant setup: install Ollama, pull Qwen3-Coder 30B (~18 GB), install Continue.dev, connect to localhost:11434, then test autocomplete and chat — 20-30 minutes total."
+          "title": "Local coding assistant setup: install Ollama, pull the model, install the extension, connect to localhost:11434, then try completion and chat."
         }
       ]
     },
@@ -9478,7 +9452,7 @@
       "images": []
     },
     "exo-review": {
-      "dateModified": "2026-09-25",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9928,7 +9902,7 @@
       "images": []
     },
     "mlc-chat-review": {
-      "dateModified": "2026-09-07",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-07",
       "hasSections": true,
@@ -10216,7 +10190,7 @@
       "images": []
     },
     "exllamav2-explained": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -14230,7 +14204,7 @@
       "images": []
     },
     "zed-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14554,7 +14528,7 @@
       "images": []
     },
     "meetily-review": {
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-18",
       "hasSections": true,
@@ -16150,7 +16124,7 @@
       ]
     },
     "ollamaLatestVersion": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16240,7 +16214,7 @@
       "images": []
     },
     "whichOllamaModelsVision": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16681,7 +16655,7 @@
       "images": []
     },
     "bestSsdFastModelLoading": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -17401,7 +17375,7 @@
       "images": []
     },
     "bestLocalLlm32gbUnifiedMemoryMac": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -19471,7 +19445,7 @@
       "images": []
     },
     "best-balcony-solar-kits-2026": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,

@@ -7,13 +7,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-en.webp',
     title: 'Best Local LLM for a Mac with 32GB Unified Memory in 2026',
-    seoTitle: 'Best Local LLM for 32GB Unified Memory Mac 2026',
-    metaDescription: 'Best local LLM for a 32GB unified memory Mac: 32B models at Q4 (~18-20GB), with 8GB reserved for macOS. Mac mini vs MacBook Pro, and when to go 48GB or 64GB instead.',
+    seoTitle: 'Best Local LLM for a 32GB Unified Memory Mac 2026',
+    metaDescription: 'Best local LLM for a 32GB unified memory Mac: a 32B model at Q4 (about 18-20GB) with 8GB kept for macOS. Which Macs offer 32GB, and when to go bigger.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>On a 32GB unified memory Mac, the best local LLM is a 32B model — like Qwen3 32B — at Q4 quantization, which needs roughly 18-20GB and, after the 8GB reserved for macOS, leaves roughly 4-6GB for context.</strong> 32GB is a good practical target for 32B Q4 models, not a hard minimum — actual headroom depends on quantization, context length, and what else is running. For anything past 32B, 48GB or 64GB is the better choice. Checked August 26, 2026: Apple\'s Mac mini lineup just moved to M6/M5 Pro chips (shipping September 22), and MacBook Pro has moved to M5 Pro/M5 Max — buy on unified memory capacity, not a specific chip generation.',
+    leadAnswerBlock: '<strong>On a 32GB unified memory Mac, the best local LLM is a 32B model — like Qwen3 32B — at Q4 quantization, which needs roughly 18-20GB and, after the 8GB reserved for macOS, leaves roughly 4-6GB for context.</strong> 32GB is a good practical target for 32B Q4 models, not a hard minimum — actual headroom depends on quantization, context length, and what else is running. For anything past 32B, 48GB or 64GB is the better choice. Checked 11 December 2026 on Apple\'s spec pages: 32GB is offered on the M6 Mac mini, the M6 MacBook Pro and the M5 MacBook Air, while the M5 Pro models go from 24GB straight to 48GB.',
     toc: [
       { label: 'Best Pick: 32B Models at Q4', anchor: '#best-pick' },
       { label: 'Which 32GB Mac?', anchor: '#which-mac' },
@@ -36,13 +36,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'What is the best local LLM for a 32GB unified memory Mac?',
-        answer: 'Qwen3 32B at Q4 is the best fit for a 32GB unified memory Mac — it needs ~18-20GB, leaving roughly 4-6GB for context once 8GB is reserved for macOS. Buy the Mac for its unified memory capacity, not a specific chip generation: Apple\'s current lineup (checked August 26, 2026) spans M6/M5 Pro Mac minis and M5 Pro/M5 Max MacBook Pros, with 32GB available as a configuration option on several of them.',
+        answer: 'Qwen3 32B at Q4 is the best fit for a 32GB unified memory Mac — it needs ~18-20GB, leaving roughly 4-6GB for context once 8GB is reserved for macOS. Buy the Mac for its memory capacity: as checked on 11 December 2026, Apple offers 32GB on the M6 Mac mini, the M6 MacBook Pro and the M5 MacBook Air. The M5 Pro versions skip 32GB and go from 24GB to 48GB.',
         bullets: [
           'A 32B model at Q4_K_M needs roughly 18-20GB — fits on a 32GB Mac with roughly 4-6GB left for context after the 8GB macOS reserve.',
           'Always plan at least 8GB for macOS, so treat ~24GB as the practical usable ceiling, not the full 32GB.',
           'For 70B-class quality, 32GB is too tight at a useful quantization level — look at 48GB or 64GB instead.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -63,6 +63,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>A 32GB unified memory Mac is a good practical target for 32B-class models at Q4 quantization — the model needs roughly 18-20GB, leaving roughly 4-6GB for the context window and background apps once 8GB is reserved for macOS.</strong> This is the same unified-memory-equals-VRAM logic that applies across all Apple Silicon Macs: there is no separate GPU memory pool to worry about.',
           'Don\'t plan around the full 32GB figure on the spec sheet. Always plan at least 8GB for macOS itself, and background processes can add more. Treat roughly 24GB as the realistic usable ceiling for model plus context, not the advertised 32GB.',
           'A 70B model doesn\'t fit at a useful quantization level on 32GB: it needs about 40GB at Q4. If you specifically need 70B-class quality, look at a 48GB or 64GB unified memory configuration instead — don\'t buy 32GB expecting to run 70B.',
+          'Newer models in the same size class are worth trying too: the default downloads of [Qwen3.6 27B](https://ollama.com/library/qwen3.6) and [Gemma 4 31B](https://ollama.com/library/gemma4) are each around 20GB or less in the Ollama library, so they fit the same memory budget with a modest context window.',
         ],
         affiliateLinks: [
           {
@@ -83,8 +84,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: 'Which 32GB Mac?',
         content: [
-          '<strong>Mac mini — best value.</strong> A 32GB Mac mini gives you a compact, quiet local-AI machine at the lowest cost for the memory capacity. Checked August 26, 2026: Apple just refreshed the Mac mini lineup with M6 and M5 Pro chips (pre-orders open, shipping September 22, 2026) — memory is configured at purchase and cannot be upgraded later, so confirm the 32GB option is available on the specific chip tier you\'re looking at before buying.',
-          '<strong>MacBook Pro — best if you need mobility.</strong> Choose a 32GB MacBook Pro only if you actually need to run models on the go; otherwise the Mac mini is the better value for the same memory capacity. Apple\'s MacBook Pro lineup has moved to M5 Pro/M5 Max chips, with the older M4 Pro generation now typically found at closeout pricing.',
+          '<strong>Mac mini: the value pick.</strong> A 32GB Mac mini is a compact, quiet local AI machine. As checked on 11 December 2026 on [Apple\'s Mac mini spec page](https://www.apple.com/mac-mini/specs/), 32GB is an option on the M6 model; the M5 Pro model goes from 24GB to 48GB or 64GB. Memory is chosen at purchase and cannot be upgraded later.',
+          '<strong>MacBook Pro: if you need mobility.</strong> Choose it only if you need to run models away from a desk. [Apple\'s MacBook Pro spec page](https://www.apple.com/macbook-pro/specs/) lists 32GB on the M6 model, while M5 Pro and M5 Max start at other sizes (24GB or 36GB). The [M5 MacBook Air](https://www.apple.com/macbook-air/specs/) can also be configured with 32GB.',
           'Either way, buy for the unified memory figure, not the chip name — a 32GB config running Qwen3 32B performs similarly across recent Apple Silicon generations for this workload.',
         ],
         affiliateLinks: [
@@ -154,12 +155,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-ar.webp',
     title: 'أفضل LLM محلي لجهاز Mac بذاكرة موحدة 32GB في 2026',
     seoTitle: 'أفضل LLM محلي لجهاز Mac بذاكرة موحدة 32GB 2026',
-    metaDescription: 'أفضل LLM محلي لجهاز Mac بذاكرة موحدة 32GB: نماذج 32B بدقة Q4 (~18-20GB) مع حجز 8GB لنظام macOS. مقارنة Mac mini وMacBook Pro، ومتى تختار 48GB أو 64GB بدلاً من ذلك.',
+    metaDescription: 'أفضل LLM محلي لجهاز Mac بذاكرة 32GB: نموذج 32B بدقة Q4 (نحو 18-20GB) مع حجز 8GB لنظام macOS. أي أجهزة Mac توفر 32GB، ومتى تحتاج إلى سعة أكبر.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -170,7 +171,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>على جهاز Mac بذاكرة موحدة 32GB، أفضل LLM محلي هو نموذج 32B — مثل Qwen3 32B — بتكميم Q4، الذي يحتاج تقريبًا 18-20GB ويترك بعد حجز 8GB لنظام macOS نحو 4-6GB للسياق.</strong> تُعد 32GB هدفًا عمليًا جيدًا لنماذج 32B بدقة Q4، وليست حدًا أدنى صارمًا — يعتمد الهامش الفعلي المتاح على التكميم وطول السياق وما يعمل بالتوازي على الجهاز. لأي شيء يتجاوز 32B، يُعد 48GB أو 64GB الخيار الأفضل. تم التحقق في 26 أغسطس 2026: انتقلت تشكيلة Mac mini من آبل للتو إلى شرائح M6/M5 Pro (يبدأ الشحن 22 سبتمبر)، وانتقل MacBook Pro إلى M5 Pro/M5 Max — اشترِ بناءً على سعة الذاكرة الموحدة، وليس جيل شريحة معين.',
+    leadAnswerBlock: '<strong>على جهاز Mac بذاكرة موحدة 32GB، أفضل LLM محلي هو نموذج 32B — مثل Qwen3 32B — بتكميم Q4، الذي يحتاج تقريبًا 18-20GB ويترك بعد حجز 8GB لنظام macOS نحو 4-6GB للسياق.</strong> تُعد 32GB هدفًا عمليًا جيدًا لنماذج 32B بدقة Q4، وليست حدًا أدنى صارمًا — يعتمد الهامش الفعلي المتاح على التكميم وطول السياق وما يعمل بالتوازي على الجهاز. لأي شيء يتجاوز 32B، يُعد 48GB أو 64GB الخيار الأفضل. بحسب صفحات المواصفات لدى آبل بتاريخ 11 ديسمبر 2026، تتوفر 32GB في Mac mini بشريحة M6 وMacBook Pro بشريحة M6 وMacBook Air بشريحة M5، بينما تنتقل طرازات M5 Pro من 24GB مباشرة إلى 48GB.',
     toc: [
       { label: 'أفضل اختيار: نماذج 32B بدقة Q4', anchor: '#best-pick' },
       { label: 'أي جهاز Mac بذاكرة 32GB؟', anchor: '#which-mac' },
@@ -181,13 +182,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل LLM محلي لجهاز Mac بذاكرة موحدة 32GB؟',
-        answer: 'يُعد Qwen3 32B بدقة Q4 الأنسب لجهاز Mac بذاكرة موحدة 32GB — يحتاج ~18-20GB، مع ترك نحو 4-6GB للسياق بعد حجز 8GB لنظام macOS. اشترِ الجهاز بناءً على سعة الذاكرة الموحدة، وليس جيل شريحة معين: تشمل تشكيلة آبل الحالية (بحسب التحقق في 26 أغسطس 2026) أجهزة Mac mini بشرائح M6/M5 Pro وأجهزة MacBook Pro بشرائح M5 Pro/M5 Max، مع توفر خيار 32GB كإعداد اختياري على عدة طرازات منها.',
+        answer: 'يُعد Qwen3 32B بدقة Q4 الأنسب لجهاز Mac بذاكرة موحدة 32GB — يحتاج ~18-20GB، مع ترك نحو 4-6GB للسياق بعد حجز 8GB لنظام macOS. اختر الجهاز حسب سعة الذاكرة: حتى 11 ديسمبر 2026 تقدم آبل 32GB في Mac mini بشريحة M6 وMacBook Pro بشريحة M6 وMacBook Air بشريحة M5. أما نسخ M5 Pro فلا تتضمن خيار 32GB وتنتقل من 24GB إلى 48GB.',
         bullets: [
           'نموذج 32B بدقة Q4_K_M يحتاج تقريبًا 18-20GB — يستوعب على جهاز Mac بذاكرة 32GB مع بقاء نحو 4-6GB للسياق بعد حجز 8GB لنظام macOS.',
           'خطّط دائمًا لتخصيص 8GB على الأقل لنظام macOS، لذا عامل ~24GB كسقف الاستخدام العملي، وليس الـ32GB الكاملة.',
           'بالنسبة لجودة من فئة 70B، تُعد 32GB ضيقة جدًا عند مستوى تكميم مفيد — انظر إلى 48GB أو 64GB بدلاً من ذلك.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -208,6 +209,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>جهاز Mac بذاكرة موحدة 32GB هدف عملي جيد لنماذج من فئة 32B بتكميم Q4 — يحتاج النموذج تقريبًا 18-20GB، مع ترك نحو 4-6GB لنافذة السياق والتطبيقات الخلفية بعد حجز 8GB لنظام macOS.</strong> هذا نفس منطق "الذاكرة الموحدة تساوي VRAM" المطبّق عبر كل أجهزة Apple Silicon: لا يوجد مجمّع ذاكرة GPU منفصل يدعو للقلق بشأنه.',
           'لا تخطط حول رقم الـ32GB الكامل على ورقة المواصفات. خصّص دائمًا 8GB على الأقل لنظام macOS نفسه، وقد تضيف العمليات الخلفية المزيد. عامل تقريبًا 24GB كسقف واقعي قابل للاستخدام للنموذج بالإضافة إلى السياق، وليس الـ32GB المُعلنة.',
           'لا يستوعب نموذج 70B عند مستوى تكميم مفيد على 32GB: يحتاج حوالي 40GB بدقة Q4. إذا احتجت تحديدًا جودة من فئة 70B، فانظر إلى تكوين ذاكرة موحدة 48GB أو 64GB بدلًا من ذلك — لا تشترِ 32GB متوقعًا تشغيل 70B.',
+          'تستحق النماذج الأحدث من الفئة نفسها التجربة أيضاً: التنزيلات الافتراضية لكل من [Qwen3.6 27B](https://ollama.com/library/qwen3.6) و[Gemma 4 31B](https://ollama.com/library/gemma4) تبلغ نحو 20GB أو أقل في مكتبة Ollama، لذا تتسع ضمن ميزانية الذاكرة نفسها مع نافذة سياق معتدلة.',
         ],
         affiliateLinks: [
           {
@@ -228,8 +230,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: 'أي جهاز Mac بذاكرة 32GB؟',
         content: [
-          '<strong>Mac mini — أفضل قيمة.</strong> يمنحك جهاز Mac mini بذاكرة 32GB جهازًا مدمجًا وهادئًا للذكاء الاصطناعي المحلي بأقل تكلفة مقابل سعة الذاكرة. تم التحقق في 26 أغسطس 2026: أطلقت آبل للتو تشكيلة Mac mini المحدّثة بشرائح M6 وM5 Pro (الطلب المسبق متاح، ويبدأ الشحن 22 سبتمبر 2026) — تُحدَّد الذاكرة عند الشراء ولا يمكن ترقيتها لاحقًا، لذا تأكد من توفر خيار 32GB على فئة الشريحة المحددة التي تنظر إليها قبل الشراء.',
-          '<strong>MacBook Pro — الأفضل إذا احتجت التنقل.</strong> اختر MacBook Pro بذاكرة 32GB فقط إذا كنت فعلاً بحاجة لتشغيل النماذج أثناء التنقل؛ وإلا فإن Mac mini هو الخيار الأفضل قيمةً لنفس سعة الذاكرة. انتقلت تشكيلة MacBook Pro من آبل إلى شرائح M5 Pro/M5 Max، بينما يوجد جيل M4 Pro الأقدم عادةً في مخزون التصفية بأسعار مخفضة.',
+          '<strong>Mac mini: خيار القيمة.</strong> جهاز Mac mini بذاكرة 32GB حاسوب صغير وهادئ للذكاء الاصطناعي المحلي. بحسب [صفحة مواصفات Mac mini](https://www.apple.com/mac-mini/specs/) بتاريخ 11 ديسمبر 2026، تتوفر 32GB في طراز M6، بينما ينتقل طراز M5 Pro من 24GB إلى 48GB أو 64GB. تُحدَّد الذاكرة عند الشراء ولا يمكن ترقيتها لاحقاً.',
+          '<strong>MacBook Pro: إذا احتجت إلى التنقل.</strong> اختره فقط إذا كنت تحتاج إلى تشغيل النماذج بعيداً عن المكتب. تذكر [صفحة مواصفات MacBook Pro](https://www.apple.com/macbook-pro/specs/) سعة 32GB في طراز M6، أما M5 Pro وM5 Max فبسعات أخرى (بدءاً من 24GB أو 36GB). ويمكن أيضاً تهيئة [MacBook Air بشريحة M5](https://www.apple.com/macbook-air/specs/) بذاكرة 32GB.',
           'في الحالتين، اشترِ بناءً على رقم الذاكرة الموحدة، وليس اسم الشريحة — يعمل إعداد 32GB مع تشغيل Qwen3 32B بأداء متقارب عبر أجيال Apple Silicon الحديثة لهذا النوع من الأعباء.',
         ],
         affiliateLinks: [
@@ -299,12 +301,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-de.webp',
     title: 'Bestes lokales LLM für einen Mac mit 32 GB Unified Memory in 2026',
     seoTitle: 'Bestes lokales LLM für 32GB Unified Memory Mac 2026',
-    metaDescription: 'Bestes lokales LLM für einen Mac mit 32GB Unified Memory: 32B-Modelle bei Q4 (~18-20GB), mit Reserve für macOS. Mac mini vs. MacBook Pro, und wann sich 48GB oder 64GB mehr lohnen.',
+    metaDescription: 'Bestes lokales LLM für einen Mac mit 32 GB: ein 32B-Modell bei Q4 (ca. 18-20 GB), 8 GB bleiben für macOS. Welche Macs 32 GB bieten und wann mehr lohnt.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -315,7 +317,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Auf einem Mac mit 32 GB Unified Memory ist das beste lokale LLM ein 32B-Modell — etwa Qwen3 32B — bei Q4-Quantisierung, das rund 18-20 GB benötigt und nach 8 GB Reserve für macOS rund 4-6 GB für den Kontext übrig lässt.</strong> 32 GB sind ein guter praktischer Richtwert für 32B-Q4-Modelle, kein hartes Minimum — der tatsächliche Spielraum hängt von Quantisierung, Kontextlänge und laufenden Hintergrundprozessen ab. Für alles jenseits von 32B sind 48 GB oder 64 GB die bessere Wahl. Stand 26. August 2026: Apples Mac-mini-Reihe ist gerade auf M6/M5-Pro-Chips umgestiegen (Auslieferung ab 22. September), und das MacBook Pro nutzt jetzt M5 Pro/M5 Max — kaufen Sie nach Unified-Memory-Kapazität, nicht nach einer bestimmten Chip-Generation.',
+    leadAnswerBlock: '<strong>Auf einem Mac mit 32 GB Unified Memory ist das beste lokale LLM ein 32B-Modell — etwa Qwen3 32B — bei Q4-Quantisierung, das rund 18-20 GB benötigt und nach 8 GB Reserve für macOS rund 4-6 GB für den Kontext übrig lässt.</strong> 32 GB sind ein guter praktischer Richtwert für 32B-Q4-Modelle, kein hartes Minimum — der tatsächliche Spielraum hängt von Quantisierung, Kontextlänge und laufenden Hintergrundprozessen ab. Für alles jenseits von 32B sind 48 GB oder 64 GB die bessere Wahl. Stand 11. Dezember 2026 laut Apples technischen Daten: 32 GB gibt es beim M6 Mac mini, beim M6 MacBook Pro und beim M5 MacBook Air; die M5-Pro-Modelle springen von 24 GB direkt auf 48 GB.',
     toc: [
       { label: 'Beste Wahl: 32B-Modelle bei Q4', anchor: '#best-pick' },
       { label: 'Welcher 32-GB-Mac?', anchor: '#which-mac' },
@@ -326,13 +328,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Was ist das beste lokale LLM für einen Mac mit 32 GB Unified Memory?',
-        answer: 'Qwen3 32B bei Q4 passt am besten zu einem Mac mit 32 GB Unified Memory — es benötigt ~18-20 GB und lässt nach 8 GB Reserve für macOS rund 4-6 GB für den Kontext. Kaufen Sie den Mac nach seiner Unified-Memory-Kapazität, nicht nach einer bestimmten Chip-Generation: Apples aktuelle Reihe (Stand 26. August 2026) umfasst M6/M5-Pro-Mac-minis und M5-Pro/M5-Max-MacBook-Pros, bei denen 32 GB auf mehreren Modellen als Konfigurationsoption verfügbar sind.',
+        answer: 'Qwen3 32B bei Q4 passt am besten zu einem Mac mit 32 GB Unified Memory — es benötigt ~18-20 GB und lässt nach 8 GB Reserve für macOS rund 4-6 GB für den Kontext. Entscheidend ist die Speicherkapazität: Stand 11. Dezember 2026 bietet Apple 32 GB beim M6 Mac mini, beim M6 MacBook Pro und beim M5 MacBook Air an. Die M5-Pro-Versionen haben keine 32-GB-Option und springen von 24 GB auf 48 GB.',
         bullets: [
           'Ein 32B-Modell bei Q4_K_M benötigt rund 18-20 GB — passt auf einen 32-GB-Mac und lässt nach 8 GB Reserve für macOS rund 4-6 GB für den Kontext.',
           'Planen Sie immer mindestens 8 GB für macOS ein und rechnen Sie daher mit ~24 GB als praktischer Nutzobergrenze, nicht den vollen 32 GB.',
           'Für Qualität auf 70B-Niveau ist 32 GB bei einer sinnvollen Quantisierungsstufe zu knapp — greifen Sie stattdessen zu 48 GB oder 64 GB.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -353,6 +355,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Ein Mac mit 32 GB Unified Memory ist ein guter praktischer Richtwert für Modelle der 32B-Klasse bei Q4-Quantisierung — das Modell benötigt rund 18-20 GB und lässt nach 8 GB Reserve für macOS rund 4-6 GB für Kontextfenster und Hintergrund-Apps übrig.</strong> Das ist dieselbe Logik „Unified Memory gleich VRAM", die für alle Apple-Silicon-Macs gilt: Es gibt keinen separaten GPU-Speicherpool, um den man sich Sorgen machen müsste.',
           'Planen Sie nicht mit der vollen 32-GB-Zahl auf dem Datenblatt. Planen Sie immer mindestens 8 GB für macOS selbst ein; Hintergrundprozesse können mehr beanspruchen. Betrachten Sie rund 24 GB als realistische Nutzobergrenze für Modell plus Kontext, nicht die beworbenen 32 GB.',
           'Ein 70B-Modell passt bei keiner sinnvollen Quantisierungsstufe auf 32 GB: Es benötigt etwa 40 GB bei Q4. Wenn Sie speziell Qualität auf 70B-Niveau brauchen, greifen Sie stattdessen zu einer Konfiguration mit 48 GB oder 64 GB Unified Memory — kaufen Sie nicht 32 GB in der Erwartung, damit 70B zu betreiben.',
+          'Auch neuere Modelle derselben Größenklasse lohnen einen Versuch: Die Standard-Downloads von [Qwen3.6 27B](https://ollama.com/library/qwen3.6) und [Gemma 4 31B](https://ollama.com/library/gemma4) sind in der Ollama-Bibliothek jeweils rund 20 GB groß oder kleiner und passen mit moderatem Kontextfenster in dasselbe Speicherbudget.',
         ],
         affiliateLinks: [
           {
@@ -373,8 +376,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: 'Welcher 32-GB-Mac?',
         content: [
-          '<strong>Mac mini — bestes Preis-Leistungs-Verhältnis.</strong> Ein 32-GB-Mac-mini bietet eine kompakte, leise Maschine für lokale KI zum niedrigsten Preis für diese Speicherkapazität. Stand 26. August 2026: Apple hat die Mac-mini-Reihe gerade mit M6- und M5-Pro-Chips aufgefrischt (Vorbestellung möglich, Auslieferung ab 22. September 2026) — der Arbeitsspeicher wird beim Kauf konfiguriert und lässt sich später nicht nachrüsten, prüfen Sie also vor dem Kauf, ob die 32-GB-Option auf der jeweiligen Chip-Stufe verfügbar ist.',
-          '<strong>MacBook Pro — nur wenn Sie Mobilität brauchen.</strong> Wählen Sie ein 32-GB-MacBook-Pro nur, wenn Sie Modelle tatsächlich unterwegs ausführen müssen; ansonsten ist der Mac mini bei gleicher Speicherkapazität die bessere Wahl. Apples MacBook-Pro-Reihe ist auf M5-Pro/M5-Max-Chips umgestiegen, die ältere M4-Pro-Generation findet sich inzwischen meist als Restposten zu reduzierten Preisen.',
+          '<strong>Mac mini: die Preis-Leistungs-Wahl.</strong> Ein Mac mini mit 32 GB ist ein kompakter, leiser Rechner für lokale KI. Stand 11. Dezember 2026 gibt es laut [Apples Datenblatt zum Mac mini](https://www.apple.com/mac-mini/specs/) 32 GB beim M6-Modell; das M5-Pro-Modell springt von 24 GB auf 48 GB oder 64 GB. Der Speicher wird beim Kauf festgelegt und lässt sich nicht aufrüsten.',
+          '<strong>MacBook Pro: wenn Sie mobil sein müssen.</strong> Wählen Sie es nur, wenn Sie Modelle unterwegs ausführen. [Apples Datenblatt zum MacBook Pro](https://www.apple.com/macbook-pro/specs/) nennt 32 GB beim M6-Modell; M5 Pro und M5 Max gibt es in anderen Größen (ab 24 GB bzw. 36 GB). Auch das [MacBook Air mit M5](https://www.apple.com/macbook-air/specs/) lässt sich mit 32 GB konfigurieren.',
           'So oder so: Kaufen Sie nach der Unified-Memory-Zahl, nicht nach dem Chip-Namen — eine 32-GB-Konfiguration mit Qwen3 32B performt über mehrere aktuelle Apple-Silicon-Generationen hinweg bei dieser Aufgabe ähnlich.',
         ],
         affiliateLinks: [
@@ -444,12 +447,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-es.webp',
     title: 'El Mejor LLM Local para un Mac con 32GB de Memoria Unificada en 2026',
     seoTitle: 'Mejor LLM Local para Mac 32GB Memoria Unificada 2026',
-    metaDescription: 'Mejor LLM local para un Mac con 32GB de memoria unificada: modelos de 32B en Q4 (~18-20GB), con margen para macOS. Mac mini vs MacBook Pro, y cuándo elegir 48GB o 64GB.',
+    metaDescription: 'Mejor LLM local para un Mac de 32GB: un modelo de 32B en Q4 (unos 18-20GB), con 8GB para macOS. Qué Mac ofrecen 32GB y cuándo conviene tener más.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -460,7 +463,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>En un Mac con 32GB de memoria unificada, el mejor LLM local es un modelo de 32B — como Qwen3 32B — con cuantización Q4, que necesita aproximadamente 18-20GB y, tras reservar 8GB para macOS, deja unos 4-6GB para el contexto.</strong> 32GB es un buen objetivo práctico para modelos de 32B en Q4, no un mínimo estricto — el margen real depende de la cuantización, la longitud del contexto y qué más esté en ejecución. Para cualquier cosa más allá de 32B, 48GB o 64GB es la mejor opción. Verificado el 26 de agosto de 2026: la línea Mac mini de Apple acaba de pasar a chips M6/M5 Pro (con envíos el 22 de septiembre), y el MacBook Pro ha pasado a M5 Pro/M5 Max — compra según la capacidad de memoria unificada, no según una generación de chip específica.',
+    leadAnswerBlock: '<strong>En un Mac con 32GB de memoria unificada, el mejor LLM local es un modelo de 32B — como Qwen3 32B — con cuantización Q4, que necesita aproximadamente 18-20GB y, tras reservar 8GB para macOS, deja unos 4-6GB para el contexto.</strong> 32GB es un buen objetivo práctico para modelos de 32B en Q4, no un mínimo estricto — el margen real depende de la cuantización, la longitud del contexto y qué más esté en ejecución. Para cualquier cosa más allá de 32B, 48GB o 64GB es la mejor opción. Verificado el 11 de diciembre de 2026 en las especificaciones de Apple: hay 32GB en el Mac mini M6, el MacBook Pro M6 y el MacBook Air M5, mientras que los modelos M5 Pro saltan de 24GB a 48GB.',
     toc: [
       { label: 'Mejor Opción: Modelos de 32B en Q4', anchor: '#best-pick' },
       { label: '¿Qué Mac de 32GB?', anchor: '#which-mac' },
@@ -471,13 +474,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Cuál es el mejor LLM local para un Mac con 32GB de memoria unificada?',
-        answer: 'Qwen3 32B en Q4 es la mejor opción para un Mac con 32GB de memoria unificada — necesita ~18-20GB, dejando unos 4-6GB para el contexto tras reservar 8GB para macOS. Compra el Mac según su capacidad de memoria unificada, no según una generación de chip específica: la línea actual de Apple (verificada el 26 de agosto de 2026) abarca Mac mini M6/M5 Pro y MacBook Pro M5 Pro/M5 Max, con 32GB disponible como opción de configuración en varios de ellos.',
+        answer: 'Qwen3 32B en Q4 es la mejor opción para un Mac con 32GB de memoria unificada — necesita ~18-20GB, dejando unos 4-6GB para el contexto tras reservar 8GB para macOS. Elige el Mac por su capacidad de memoria: a 11 de diciembre de 2026, Apple ofrece 32GB en el Mac mini M6, el MacBook Pro M6 y el MacBook Air M5. Las versiones M5 Pro no tienen opción de 32GB y saltan de 24GB a 48GB.',
         bullets: [
           'Un modelo de 32B en Q4_K_M necesita aproximadamente 18-20GB — cabe en un Mac de 32GB y deja unos 4-6GB para el contexto tras reservar 8GB para macOS.',
           'Reserva siempre al menos 8GB para macOS, así que trata ~24GB como el techo práctico utilizable, no los 32GB completos.',
           'Para calidad de clase 70B, 32GB es demasiado ajustado a un nivel de cuantización útil — considera 48GB o 64GB en su lugar.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -498,6 +501,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Un Mac con 32GB de memoria unificada es un buen objetivo práctico para modelos de clase 32B con cuantización Q4 — el modelo necesita aproximadamente 18-20GB, dejando unos 4-6GB para la ventana de contexto y las aplicaciones en segundo plano tras reservar 8GB para macOS.</strong> Es la misma lógica de memoria-unificada-es-igual-a-VRAM que se aplica en todos los Mac con Apple Silicon: no hay un grupo de memoria de GPU separado del cual preocuparse.',
           'No planifiques en torno a la cifra completa de 32GB de la ficha técnica. Reserva siempre al menos 8GB para macOS en sí, y los procesos en segundo plano pueden añadir más. Trata aproximadamente 24GB como el techo utilizable realista para el modelo más el contexto, no los 32GB anunciados.',
           'Un modelo de 70B no cabe a un nivel de cuantización útil en 32GB: necesita cerca de 40GB en Q4. Si necesitas específicamente calidad de clase 70B, considera una configuración de memoria unificada de 48GB o 64GB en su lugar — no compres 32GB esperando ejecutar un 70B.',
+          'También merece la pena probar modelos más nuevos del mismo tamaño: las descargas por defecto de [Qwen3.6 27B](https://ollama.com/library/qwen3.6) y [Gemma 4 31B](https://ollama.com/library/gemma4) ocupan unos 20GB o menos en la biblioteca de Ollama, así que caben en el mismo presupuesto de memoria con un contexto moderado.',
         ],
         affiliateLinks: [
           {
@@ -518,8 +522,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: '¿Qué Mac de 32GB?',
         content: [
-          '<strong>Mac mini — la mejor relación calidad-precio.</strong> Un Mac mini de 32GB te da una máquina de IA local compacta y silenciosa al menor costo por la capacidad de memoria. Verificado el 26 de agosto de 2026: Apple acaba de renovar la línea Mac mini con chips M6 y M5 Pro (pedidos anticipados abiertos, con envíos el 22 de septiembre de 2026) — la memoria se configura en el momento de la compra y no se puede actualizar después, así que confirma que la opción de 32GB esté disponible en el nivel de chip específico que estás considerando antes de comprar.',
-          '<strong>MacBook Pro — mejor si necesitas movilidad.</strong> Elige un MacBook Pro de 32GB solo si realmente necesitas ejecutar modelos sobre la marcha; de lo contrario, el Mac mini ofrece mejor relación calidad-precio para la misma capacidad de memoria. La línea MacBook Pro de Apple ha pasado a chips M5 Pro/M5 Max, y la generación anterior M4 Pro se encuentra ahora típicamente en precios de liquidación.',
+          '<strong>Mac mini: la opción por relación calidad-precio.</strong> Un Mac mini de 32GB es un equipo de IA local compacto y silencioso. Según la [ficha técnica del Mac mini](https://www.apple.com/mac-mini/specs/), consultada el 11 de diciembre de 2026, los 32GB son opción en el modelo M6; el modelo M5 Pro salta de 24GB a 48GB o 64GB. La memoria se elige al comprar y no puede ampliarse después.',
+          '<strong>MacBook Pro: si necesitas movilidad.</strong> Elígelo solo si necesitas ejecutar modelos fuera del escritorio. La [ficha técnica del MacBook Pro](https://www.apple.com/macbook-pro/specs/) indica 32GB en el modelo M6; M5 Pro y M5 Max tienen otras capacidades (desde 24GB o 36GB). El [MacBook Air con M5](https://www.apple.com/macbook-air/specs/) también puede configurarse con 32GB.',
           'En cualquier caso, compra según la cifra de memoria unificada, no según el nombre del chip — una configuración de 32GB ejecutando Qwen3 32B tiene un rendimiento similar en generaciones recientes de Apple Silicon para esta carga de trabajo.',
         ],
         affiliateLinks: [
@@ -589,12 +593,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-fr.webp',
     title: 'Meilleur LLM Local pour un Mac à 32 Go de Mémoire Unifiée en 2026',
     seoTitle: 'Meilleur LLM local pour Mac 32 Go mémoire unifiée 2026',
-    metaDescription: 'Meilleur LLM local pour un Mac 32 Go de mémoire unifiée : modèles 32B en Q4 (~18-20 Go), avec 8 Go réservés à macOS. Mac mini ou MacBook Pro, et quand opter pour 48 ou 64 Go.',
+    metaDescription: 'Meilleur LLM local pour un Mac 32 Go : un modèle 32B en Q4 (environ 18-20 Go), 8 Go réservés à macOS. Quels Mac proposent 32 Go, et quand viser plus.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -605,7 +609,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Sur un Mac à 32 Go de mémoire unifiée, le meilleur LLM local est un modèle 32B — comme Qwen3 32B — en quantification Q4, qui nécessite environ 18-20 Go et laisse, après les 8 Go réservés à macOS, environ 4-6 Go pour le contexte.</strong> 32 Go est une cible pratique pour des modèles 32B en Q4, pas un minimum strict — la marge réelle dépend de la quantification, de la longueur du contexte et des autres processus actifs. Au-delà de 32B, optez plutôt pour 48 Go ou 64 Go. Vérifié le 26 août 2026 : la gamme Mac mini d\'Apple vient de passer aux puces M6/M5 Pro (livraison le 22 septembre), et le MacBook Pro est passé aux puces M5 Pro/M5 Max — achetez en fonction de la capacité de mémoire unifiée, pas d\'une génération de puce spécifique.',
+    leadAnswerBlock: '<strong>Sur un Mac à 32 Go de mémoire unifiée, le meilleur LLM local est un modèle 32B — comme Qwen3 32B — en quantification Q4, qui nécessite environ 18-20 Go et laisse, après les 8 Go réservés à macOS, environ 4-6 Go pour le contexte.</strong> 32 Go est une cible pratique pour des modèles 32B en Q4, pas un minimum strict — la marge réelle dépend de la quantification, de la longueur du contexte et des autres processus actifs. Au-delà de 32B, optez plutôt pour 48 Go ou 64 Go. Vérifié le 11 décembre 2026 sur les fiches techniques d’Apple : 32 Go sont proposés sur le Mac mini M6, le MacBook Pro M6 et le MacBook Air M5, tandis que les modèles M5 Pro passent directement de 24 Go à 48 Go.',
     toc: [
       { label: 'Meilleur choix : modèles 32B en Q4', anchor: '#best-pick' },
       { label: 'Quel Mac de 32 Go choisir ?', anchor: '#which-mac' },
@@ -616,13 +620,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Quel est le meilleur LLM local pour un Mac à 32 Go de mémoire unifiée ?',
-        answer: 'Qwen3 32B en Q4 est le meilleur choix pour un Mac à 32 Go de mémoire unifiée — il nécessite ~18-20 Go, laissant environ 4-6 Go pour le contexte une fois 8 Go réservés à macOS. Achetez le Mac pour sa capacité de mémoire unifiée, pas pour une génération de puce spécifique : la gamme actuelle d\'Apple (vérifiée le 26 août 2026) comprend des Mac mini M6/M5 Pro et des MacBook Pro M5 Pro/M5 Max, avec 32 Go disponibles en option de configuration sur plusieurs d\'entre eux.',
+        answer: 'Qwen3 32B en Q4 est le meilleur choix pour un Mac à 32 Go de mémoire unifiée — il nécessite ~18-20 Go, laissant environ 4-6 Go pour le contexte une fois 8 Go réservés à macOS. Choisissez le Mac selon sa capacité mémoire : au 11 décembre 2026, Apple propose 32 Go sur le Mac mini M6, le MacBook Pro M6 et le MacBook Air M5. Les versions M5 Pro n’ont pas d’option 32 Go et passent de 24 Go à 48 Go.',
         bullets: [
           'Un modèle 32B en Q4_K_M nécessite environ 18-20 Go — il tient sur un Mac de 32 Go et laisse environ 4-6 Go pour le contexte après les 8 Go réservés à macOS.',
           'Prévoyez toujours au moins 8 Go pour macOS, considérez donc ~24 Go comme le plafond réellement utilisable, pas les 32 Go complets.',
           'Pour une qualité de classe 70B, 32 Go est trop juste à un niveau de quantification utile — visez plutôt 48 Go ou 64 Go.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -643,6 +647,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Un Mac à 32 Go de mémoire unifiée est une cible pratique pour les modèles de classe 32B en quantification Q4 — le modèle nécessite environ 18-20 Go, laissant environ 4-6 Go pour la fenêtre de contexte et les applications en arrière-plan une fois 8 Go réservés à macOS.</strong> C\'est la même logique « mémoire unifiée égale VRAM » qui s\'applique à tous les Mac Apple Silicon : il n\'existe pas de pool de mémoire GPU distinct.',
           'Ne planifiez pas sur les 32 Go complets de la fiche technique. Prévoyez toujours au moins 8 Go pour macOS lui-même ; les processus en arrière-plan peuvent en consommer davantage. Considérez environ 24 Go comme le plafond réaliste pour le modèle et le contexte, et non les 32 Go annoncés.',
           'Un modèle 70B ne tient pas à un niveau de quantification utile sur 32 Go : il nécessite environ 40 Go en Q4. Si vous avez spécifiquement besoin d\'une qualité de classe 70B, optez plutôt pour une configuration de 48 Go ou 64 Go — n\'achetez pas 32 Go en espérant faire tourner un 70B.',
+          'Des modèles plus récents de la même catégorie méritent aussi un essai : les téléchargements par défaut de [Qwen3.6 27B](https://ollama.com/library/qwen3.6) et [Gemma 4 31B](https://ollama.com/library/gemma4) pèsent chacun environ 20 Go ou moins dans la bibliothèque Ollama et tiennent dans le même budget mémoire avec un contexte modéré.',
         ],
         affiliateLinks: [
           {
@@ -663,8 +668,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: 'Quel Mac de 32 Go choisir ?',
         content: [
-          '<strong>Mac mini — meilleur rapport qualité-prix.</strong> Un Mac mini 32 Go offre une machine d\'IA locale compacte et silencieuse au coût le plus bas pour cette capacité mémoire. Vérifié le 26 août 2026 : Apple vient de renouveler la gamme Mac mini avec des puces M6 et M5 Pro (précommandes ouvertes, livraison le 22 septembre 2026) — la mémoire est configurée à l\'achat et ne peut pas être mise à niveau ensuite, alors vérifiez que l\'option 32 Go est disponible sur le palier de puce visé avant d\'acheter.',
-          '<strong>MacBook Pro — pour la mobilité.</strong> Choisissez un MacBook Pro 32 Go uniquement si vous devez réellement exécuter des modèles en déplacement ; sinon, le Mac mini offre un meilleur rapport qualité-prix pour la même capacité mémoire. La gamme MacBook Pro d\'Apple est passée aux puces M5 Pro/M5 Max, l\'ancienne génération M4 Pro se trouvant désormais généralement en prix de liquidation.',
+          '<strong>Mac mini : le choix rapport qualité-prix.</strong> Un Mac mini 32 Go est une machine d’IA locale compacte et silencieuse. D’après la [fiche technique du Mac mini](https://www.apple.com/mac-mini/specs/), consultée le 11 décembre 2026, les 32 Go sont proposés sur le modèle M6 ; le modèle M5 Pro passe de 24 Go à 48 Go ou 64 Go. La mémoire se choisit à l’achat et ne peut pas être augmentée ensuite.',
+          '<strong>MacBook Pro : si vous avez besoin de mobilité.</strong> Ne le choisissez que si vous devez exécuter des modèles en déplacement. La [fiche technique du MacBook Pro](https://www.apple.com/macbook-pro/specs/) indique 32 Go sur le modèle M6 ; les M5 Pro et M5 Max existent dans d’autres capacités (à partir de 24 Go ou 36 Go). Le [MacBook Air M5](https://www.apple.com/macbook-air/specs/) peut aussi être configuré avec 32 Go.',
           'Dans les deux cas, achetez en fonction de la capacité de mémoire unifiée, pas du nom de la puce — une configuration 32 Go exécutant Qwen3 32B offre des performances similaires sur les générations récentes d\'Apple Silicon pour cette charge de travail.',
         ],
         affiliateLinks: [
@@ -736,10 +741,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '2026年版 32GB統合メモリMacに最適なローカルLLM',
     metaDescription: '32GB統合メモリMacに最適なローカルLLM: Q4量子化の32Bモデル(約18-20GB)でmacOS用に8GBを確保。Mac miniとMacBook Proの比較、48GBや64GBを検討すべきタイミングも解説。',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -750,7 +755,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>32GB統合メモリのMacでは、最適なローカルLLMは32Bモデル — Qwen3 32Bなど — をQ4量子化で動かすことです。必要容量は約18-20GBで、macOS用の8GBを確保した後、コンテキスト用に約4-6GBが残ります。</strong>32GBは32B・Q4モデルにとって現実的な目安であり、絶対的な最低条件ではありません。実際の余裕は量子化方式やコンテキスト長、他に何を動かしているかによって変わります。32Bを超えるモデルを使いたい場合は、48GBか64GBを選ぶ方が確実です。2026年8月26日時点の確認: AppleのMac miniラインナップはM6/M5 Proチップに移行したばかりで(出荷は9月22日)、MacBook ProもM5 Pro/M5 Maxに移行しています — 特定のチップ世代ではなく、統合メモリの容量で選んでください。',
+    leadAnswerBlock: '<strong>32GB統合メモリのMacでは、最適なローカルLLMは32Bモデル — Qwen3 32Bなど — をQ4量子化で動かすことです。必要容量は約18-20GBで、macOS用の8GBを確保した後、コンテキスト用に約4-6GBが残ります。</strong>32GBは32B・Q4モデルにとって現実的な目安であり、絶対的な最低条件ではありません。実際の余裕は量子化方式やコンテキスト長、他に何を動かしているかによって変わります。32Bを超えるモデルを使いたい場合は、48GBか64GBを選ぶ方が確実です。2026年12月11日にAppleの仕様ページで確認したところ、32GBを選べるのはM6のMac mini、M6のMacBook Pro、M5のMacBook Airで、M5 Proモデルは24GBの次が48GBです。',
     toc: [
       { label: 'ベストピック: Q4の32Bモデル', anchor: '#best-pick' },
       { label: 'どのMacを選ぶか?', anchor: '#which-mac' },
@@ -761,13 +766,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ja: {
         question: '32GB統合メモリMacに最適なローカルLLMは?',
-        answer: 'Q4のQwen3 32Bが32GB統合メモリMacに最適です — 必要容量は約18-20GBで、macOS用の8GBを確保した後、コンテキスト用に約4-6GBが残ります。Macは特定のチップ世代ではなく、統合メモリの容量で選んでください。Appleの現行ラインナップ(2026年8月26日時点)はM6/M5 Pro搭載のMac miniとM5 Pro/M5 Max搭載のMacBook Proにまたがり、いくつかのモデルで32GB構成を選択できます。',
+        answer: 'Q4のQwen3 32Bが32GB統合メモリMacに最適です — 必要容量は約18-20GBで、macOS用の8GBを確保した後、コンテキスト用に約4-6GBが残ります。Macはメモリ容量で選んでください。2026年12月11日時点で、Appleが32GBを用意しているのはM6のMac mini、M6のMacBook Pro、M5のMacBook Airです。M5 Pro版には32GBがなく、24GBの次は48GBです。',
         bullets: [
           '32BモデルはQ4_K_Mで約18-20GBが必要 — 32GB MacではmacOS用の8GBを確保した後、コンテキスト用に約4-6GBが残ります。',
           'macOS用に常に最低8GBを見込む必要があるため、フルの32GBではなく約24GBを実用上の上限と考えてください。',
           '70Bクラスの品質を求めるなら、実用的な量子化レベルでは32GBでは厳しすぎます — 代わりに48GBか64GBを検討してください。',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -788,6 +793,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>32GB統合メモリのMacは、Q4量子化の32Bクラスモデルにとって現実的な目安です — モデルは約18-20GBを必要とし、macOS用の8GBを確保した後、コンテキストウィンドウとバックグラウンドアプリ用に約4-6GBが残ります。</strong>これは、すべてのApple Silicon Macに共通する「統合メモリ=VRAM」という考え方と同じで、別個のGPUメモリプールを気にする必要はありません。',
           'スペックシート上のフルの32GBという数字を前提に計画しないでください。macOS自体には常に最低8GBを見込む必要があり、バックグラウンドプロセスがさらに追加されることもあります。広告されている32GBではなく、モデル+コンテキストの現実的な実用上の上限として約24GBを想定してください。',
           '70Bモデルは32GBでは実用的な量子化レベルで収まりません。Q4では約40GBが必要です。特に70Bクラスの品質が必要な場合は、代わりに48GBか64GBの統合メモリ構成を検討してください — 70Bを動かすつもりで32GBを購入しないでください。',
+          '同じサイズ帯の新しいモデルも試す価値があります。[Qwen3.6 27B](https://ollama.com/library/qwen3.6)と[Gemma 4 31B](https://ollama.com/library/gemma4)の標準ダウンロードはOllamaライブラリでいずれも約20GB以下で、控えめなコンテキスト長なら同じメモリ枠に収まります。',
         ],
         affiliateLinks: [
           {
@@ -808,8 +814,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: 'どのMacを選ぶか?',
         content: [
-          '<strong>Mac mini — 最もコストパフォーマンスが良い選択。</strong>32GBのMac miniは、そのメモリ容量に対して最も低コストで、コンパクトで静かなローカルAI用マシンです。2026年8月26日時点の確認: AppleはMac miniラインナップをM6・M5 Proチップに刷新したばかりです(予約受付中、出荷は2026年9月22日) — メモリは購入時に構成され、後からアップグレードできないため、購入前に検討しているチップ構成で32GBオプションが選択可能か確認してください。',
-          '<strong>MacBook Pro — 携帯性が必要な場合の選択。</strong>32GBのMacBook Proは、外出先でモデルを動かす必要が実際にある場合にのみ選んでください。そうでなければ、同じメモリ容量ならMac miniの方がコストパフォーマンスに優れています。AppleのMacBook ProラインナップはM5 Pro/M5 Maxチップに移行しており、旧世代のM4 Proは現在主にクリアランス価格で見つかります。',
+          '<strong>Mac mini：コストパフォーマンス重視の選択。</strong>32GBのMac miniは、小型で静かなローカルAIマシンです。2026年12月11日に[Mac miniの仕様ページ](https://www.apple.com/mac-mini/specs/)で確認したところ、32GBはM6モデルで選択でき、M5 Proモデルは24GBの次が48GBまたは64GBです。メモリは購入時に決まり、後から増設できません。',
+          '<strong>MacBook Pro：持ち運びが必要な場合。</strong>外出先でモデルを動かす必要がある場合に選んでください。[MacBook Proの仕様ページ](https://www.apple.com/macbook-pro/specs/)では32GBはM6モデルにあり、M5 ProとM5 Maxは別の容量（24GBまたは36GBから）です。[M5搭載MacBook Air](https://www.apple.com/macbook-air/specs/)も32GBに構成できます。',
           'いずれの場合も、チップ名ではなく統合メモリの数値で選んでください — Qwen3 32Bを動かす32GB構成であれば、この用途では近年のApple Silicon世代間で性能に大きな差はありません。',
         ],
         affiliateLinks: [
@@ -879,11 +885,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-ko.webp',
     title: '2026년 32GB 통합 메모리 Mac을 위한 최적의 로컬 LLM은?',
     seoTitle: '32GB 통합 메모리 Mac 최적 로컬 LLM 2026',
-    metaDescription: '32GB 통합 메모리 Mac을 위한 최적의 로컬 LLM: Q4의 32B 모델(약 18-20GB)로 macOS용 8GB를 확보합니다. Mac mini와 MacBook Pro 비교, 48GB나 64GB를 선택해야 하는 경우도 안내합니다.',
+    metaDescription: '32GB Mac에 맞는 로컬 LLM: Q4 32B 모델(약 18-20GB)을 쓰고 macOS용 8GB를 남깁니다. 32GB를 제공하는 Mac과 더 큰 용량이 필요한 경우를 정리합니다.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
+    next_refresh_due: '2027-01-11',
     current_models_mentioned: ['Qwen3 32B'],
     current_hardware_mentioned: ['Mac mini', 'MacBook Pro'],
     educationalLevel: 'Intermediate',
@@ -892,7 +898,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>32GB 통합 메모리 Mac에서 최적의 로컬 LLM은 Qwen3 32B와 같은 32B 모델을 Q4 양자화로 구동하는 것이며, 약 18-20GB가 필요해 macOS용 8GB를 확보하면 컨텍스트용으로 약 4-6GB가 남습니다.</strong> 32GB는 32B Q4 모델에 적합한 실질적인 목표치이지 절대적인 최소치는 아닙니다 — 실제 여유 공간은 양자화 수준, 컨텍스트 길이, 함께 실행 중인 다른 프로그램에 따라 달라집니다. 32B를 넘어서는 경우에는 48GB나 64GB가 더 나은 선택입니다. 2026년 8월 26일 기준: Apple의 Mac mini 라인업은 방금 M6/M5 Pro 칩으로 전환되었으며(9월 22일 출시), MacBook Pro는 M5 Pro/M5 Max로 전환되었습니다 — 특정 칩 세대가 아니라 통합 메모리 용량을 기준으로 구매하십시오.',
+    leadAnswerBlock: '<strong>32GB 통합 메모리 Mac에서 최적의 로컬 LLM은 Qwen3 32B와 같은 32B 모델을 Q4 양자화로 구동하는 것이며, 약 18-20GB가 필요해 macOS용 8GB를 확보하면 컨텍스트용으로 약 4-6GB가 남습니다.</strong> 32GB는 32B Q4 모델에 적합한 실질적인 목표치이지 절대적인 최소치는 아닙니다 — 실제 여유 공간은 양자화 수준, 컨텍스트 길이, 함께 실행 중인 다른 프로그램에 따라 달라집니다. 32B를 넘어서는 경우에는 48GB나 64GB가 더 나은 선택입니다. 2026년 12월 11일 Apple 사양 페이지 기준으로 32GB는 M6 Mac mini, M6 MacBook Pro, M5 MacBook Air에서 선택할 수 있으며, M5 Pro 모델은 24GB 다음이 48GB입니다.',
     toc: [
       { label: '최적의 선택: Q4의 32B 모델', anchor: '#best-pick' },
       { label: '어떤 32GB Mac을 선택할까?', anchor: '#which-mac' },
@@ -903,13 +909,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '32GB 통합 메모리 Mac을 위한 최적의 로컬 LLM은 무엇입니까?',
-        answer: 'Q4의 Qwen3 32B가 32GB 통합 메모리 Mac에 가장 적합합니다 — 약 18-20GB가 필요해 macOS용 8GB를 확보하면 컨텍스트용으로 약 4-6GB가 남습니다. 특정 칩 세대가 아니라 통합 메모리 용량을 기준으로 Mac을 구매하십시오. Apple의 현재 라인업(2026년 8월 26일 기준)은 M6/M5 Pro Mac mini와 M5 Pro/M5 Max MacBook Pro로 구성되며, 이 중 여러 모델에서 32GB를 구성 옵션으로 선택할 수 있습니다.',
+        answer: 'Q4의 Qwen3 32B가 32GB 통합 메모리 Mac에 가장 적합합니다 — 약 18-20GB가 필요해 macOS용 8GB를 확보하면 컨텍스트용으로 약 4-6GB가 남습니다. Mac은 메모리 용량을 기준으로 고르십시오. 2026년 12월 11일 기준으로 Apple은 M6 Mac mini, M6 MacBook Pro, M5 MacBook Air에서 32GB를 제공합니다. M5 Pro 버전에는 32GB 옵션이 없고 24GB 다음이 48GB입니다.',
         bullets: [
           'Q4_K_M의 32B 모델은 약 18-20GB가 필요합니다 — 32GB Mac에서 macOS용 8GB를 확보하면 컨텍스트용으로 약 4-6GB가 남습니다.',
           'macOS용으로 항상 최소 8GB를 확보해야 하므로, 전체 32GB가 아니라 약 24GB를 실질적인 사용 가능 한계로 취급하십시오.',
           '70B급 품질을 원한다면 32GB는 실용적인 양자화 수준에서 너무 빠듯합니다 — 대신 48GB나 64GB를 고려하십시오.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -930,6 +936,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>32GB 통합 메모리 Mac은 Q4 양자화의 32B급 모델에 적합한 실질적인 목표치입니다 — 모델은 약 18-20GB가 필요해 macOS용 8GB를 확보하면 컨텍스트 윈도우와 백그라운드 앱용으로 약 4-6GB가 남습니다.</strong> 이는 모든 Apple Silicon Mac에 적용되는 것과 동일한 통합 메모리가 곧 VRAM이라는 논리입니다 — 별도의 GPU 메모리 풀을 걱정할 필요가 없습니다.',
           '사양표의 전체 32GB 수치를 기준으로 계획하지 마십시오. macOS 자체를 위해 항상 최소 8GB를 확보해야 하며, 백그라운드 프로세스가 더 추가될 수 있습니다. 광고된 32GB가 아니라 모델과 컨텍스트를 합쳐 약 24GB를 현실적인 사용 가능 한계로 취급하십시오.',
           '70B 모델은 32GB에서 실용적인 양자화 수준으로 맞지 않습니다. Q4에서 약 40GB가 필요합니다. 70B급 품질이 특별히 필요하다면 48GB나 64GB 통합 메모리 구성을 대신 검토하십시오 — 70B를 구동할 것을 기대하며 32GB를 구매하지 마십시오.',
+          '같은 크기대의 최신 모델도 시도해 볼 만합니다. [Qwen3.6 27B](https://ollama.com/library/qwen3.6)와 [Gemma 4 31B](https://ollama.com/library/gemma4)의 기본 다운로드는 Ollama 라이브러리에서 각각 약 20GB 이하이므로, 컨텍스트를 적당히 잡으면 같은 메모리 예산에 들어갑니다.',
         ],
         affiliateLinks: [
           {
@@ -950,8 +957,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: '어떤 32GB Mac을 선택할까?',
         content: [
-          '<strong>Mac mini — 최고의 가성비.</strong> 32GB Mac mini는 메모리 용량 대비 가장 낮은 비용으로 컴팩트하고 조용한 로컬 AI 머신을 제공합니다. 2026년 8월 26일 기준: Apple은 방금 M6와 M5 Pro 칩으로 Mac mini 라인업을 새로 단장했습니다(사전 주문 시작, 2026년 9월 22일 출시) — 메모리는 구매 시 결정되며 이후 업그레이드할 수 없으므로, 구매 전에 원하는 칩 등급에서 32GB 옵션을 사용할 수 있는지 확인하십시오.',
-          '<strong>MacBook Pro — 이동성이 필요하다면.</strong> 실제로 이동 중에 모델을 구동해야 하는 경우에만 32GB MacBook Pro를 선택하십시오. 그렇지 않다면 동일한 메모리 용량 대비 Mac mini가 더 나은 가성비입니다. Apple의 MacBook Pro 라인업은 M5 Pro/M5 Max 칩으로 전환되었으며, 이전 세대인 M4 Pro는 이제 일반적으로 재고 정리 가격으로 판매됩니다.',
+          '<strong>Mac mini: 가성비 선택.</strong> 32GB Mac mini는 작고 조용한 로컬 AI 컴퓨터입니다. 2026년 12월 11일 [Mac mini 사양 페이지](https://www.apple.com/mac-mini/specs/) 기준으로 32GB는 M6 모델에서 선택할 수 있고, M5 Pro 모델은 24GB 다음이 48GB 또는 64GB입니다. 메모리는 구매할 때 정해지며 나중에 늘릴 수 없습니다.',
+          '<strong>MacBook Pro: 이동성이 필요한 경우.</strong> 책상 밖에서 모델을 구동해야 할 때만 선택하십시오. [MacBook Pro 사양 페이지](https://www.apple.com/macbook-pro/specs/)에는 M6 모델에 32GB가 있고, M5 Pro와 M5 Max는 다른 용량(24GB 또는 36GB부터)입니다. [M5 MacBook Air](https://www.apple.com/macbook-air/specs/)도 32GB로 구성할 수 있습니다.',
           '어느 쪽을 선택하든 칩 이름이 아니라 통합 메모리 수치를 기준으로 구매하십시오 — 이 작업 부하에서는 Qwen3 32B를 구동하는 32GB 구성이 최근 Apple Silicon 세대 전반에서 비슷한 성능을 보입니다.',
         ],
         affiliateLinks: [
@@ -1020,13 +1027,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-pt.webp',
     title: 'Melhor LLM Local para um Mac com 32GB de Memória Unificada em 2026',
-    seoTitle: 'Melhor LLM Local para Mac com 32GB de Memória Unificada 2026',
-    metaDescription: 'Melhor LLM local para um Mac com 32GB de memória unificada: modelos 32B em Q4 (~18-20GB), com espaço para o macOS. Mac Mini vs MacBook Pro, e quando optar por 48GB ou 64GB.',
+    seoTitle: 'Melhor LLM local para Mac com 32GB de memória 2026',
+    metaDescription: 'Melhor LLM local para um Mac de 32GB: um modelo 32B em Q4 (cerca de 18-20GB), com 8GB para o macOS. Quais Macs oferecem 32GB e quando vale ter mais.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -1037,7 +1044,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Em um Mac com 32GB de memória unificada, o melhor LLM local é um modelo de 32B — como o Qwen3 32B — em quantização Q4, que precisa de aproximadamente 18-20GB e, após os 8GB reservados para o macOS, deixa cerca de 4-6GB para o contexto.</strong> 32GB é um bom alvo prático para modelos 32B em Q4, não um mínimo rígido — a folga real depende da quantização, do tamanho do contexto e do que mais está rodando. Para qualquer coisa além de 32B, 48GB ou 64GB é a escolha melhor. Verificado em 26 de agosto de 2026: a linha Mac Mini da Apple acabou de migrar para os chips M6/M5 Pro (lançamento em 22 de setembro), e o MacBook Pro passou para M5 Pro/M5 Max — compre pela capacidade de memória unificada, não por uma geração específica de chip.',
+    leadAnswerBlock: '<strong>Em um Mac com 32GB de memória unificada, o melhor LLM local é um modelo de 32B — como o Qwen3 32B — em quantização Q4, que precisa de aproximadamente 18-20GB e, após os 8GB reservados para o macOS, deixa cerca de 4-6GB para o contexto.</strong> 32GB é um bom alvo prático para modelos 32B em Q4, não um mínimo rígido — a folga real depende da quantização, do tamanho do contexto e do que mais está rodando. Para qualquer coisa além de 32B, 48GB ou 64GB é a escolha melhor. Verificado em 11 de dezembro de 2026 nas especificações da Apple: há 32GB no Mac Mini M6, no MacBook Pro M6 e no MacBook Air M5, enquanto os modelos M5 Pro pulam de 24GB para 48GB.',
     toc: [
       { label: 'Melhor Escolha: Modelos de 32B em Q4', anchor: '#best-pick' },
       { label: 'Qual Mac de 32GB Escolher?', anchor: '#which-mac' },
@@ -1048,13 +1055,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor LLM local para um Mac com 32GB de memória unificada?',
-        answer: 'O Qwen3 32B em Q4 é o melhor ajuste para um Mac com 32GB de memória unificada — precisa de ~18-20GB, deixando cerca de 4-6GB para o contexto após reservar 8GB para o macOS. Compre o Mac pela capacidade de memória unificada, não por uma geração específica de chip: a linha atual da Apple (verificada em 26 de agosto de 2026) abrange Mac Minis M6/M5 Pro e MacBook Pros M5 Pro/M5 Max, com 32GB disponível como opção de configuração em vários deles.',
+        answer: 'O Qwen3 32B em Q4 é o melhor ajuste para um Mac com 32GB de memória unificada — precisa de ~18-20GB, deixando cerca de 4-6GB para o contexto após reservar 8GB para o macOS. Escolha o Mac pela capacidade de memória: em 11 de dezembro de 2026, a Apple oferece 32GB no Mac Mini M6, no MacBook Pro M6 e no MacBook Air M5. As versões M5 Pro não têm opção de 32GB e pulam de 24GB para 48GB.',
         bullets: [
           'Um modelo de 32B em Q4_K_M precisa de aproximadamente 18-20GB — cabe em um Mac de 32GB e deixa cerca de 4-6GB para o contexto após os 8GB reservados para o macOS.',
           'Reserve sempre pelo menos 8GB para o macOS, então trate ~24GB como o teto prático utilizável, não os 32GB completos.',
           'Para qualidade de classe 70B, 32GB é apertado demais em um nível de quantização útil — procure 48GB ou 64GB.',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1075,6 +1082,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Um Mac com 32GB de memória unificada é um bom alvo prático para modelos de classe 32B em quantização Q4 — o modelo precisa de aproximadamente 18-20GB, deixando cerca de 4-6GB para a janela de contexto e os apps em segundo plano após reservar 8GB para o macOS.</strong> Essa é a mesma lógica de memória-unificada-equivale-a-VRAM que se aplica em todos os Macs Apple Silicon: não há um pool de memória de GPU separado a se preocupar.',
           'Não planeje em torno do número completo de 32GB da ficha técnica. Reserve sempre pelo menos 8GB para o próprio macOS, e processos em segundo plano podem adicionar mais. Trate aproximadamente 24GB como o teto realista utilizável para modelo mais contexto, não os 32GB anunciados.',
           'Um modelo de 70B não cabe em um nível de quantização útil em 32GB: precisa de cerca de 40GB em Q4. Se você precisa especificamente de qualidade de classe 70B, procure uma configuração de memória unificada de 48GB ou 64GB — não compre 32GB esperando rodar 70B.',
+          'Vale testar também modelos mais novos do mesmo porte: os downloads padrão do [Qwen3.6 27B](https://ollama.com/library/qwen3.6) e do [Gemma 4 31B](https://ollama.com/library/gemma4) têm cerca de 20GB ou menos na biblioteca do Ollama e cabem no mesmo orçamento de memória com um contexto moderado.',
         ],
         affiliateLinks: [
           {
@@ -1095,8 +1103,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: 'Qual Mac de 32GB Escolher?',
         content: [
-          '<strong>Mac Mini — melhor custo-benefício.</strong> Um Mac Mini de 32GB oferece uma máquina compacta e silenciosa para IA local pelo menor custo pela capacidade de memória. Verificado em 26 de agosto de 2026: a Apple acabou de renovar a linha Mac Mini com chips M6 e M5 Pro (pré-vendas abertas, com lançamento em 22 de setembro de 2026) — a memória é configurada na compra e não pode ser atualizada depois, então confirme se a opção de 32GB está disponível no nível de chip específico que você está avaliando antes de comprar.',
-          '<strong>MacBook Pro — melhor se você precisa de mobilidade.</strong> Escolha um MacBook Pro de 32GB apenas se você realmente precisa rodar modelos fora de casa; caso contrário, o Mac Mini é a melhor opção de custo-benefício para a mesma capacidade de memória. A linha MacBook Pro da Apple passou para os chips M5 Pro/M5 Max, com a geração M4 Pro mais antiga geralmente encontrada em promoções de liquidação.',
+          '<strong>Mac Mini: a escolha de custo-benefício.</strong> Um Mac Mini de 32GB é uma máquina de IA local compacta e silenciosa. Segundo a [ficha técnica do Mac Mini](https://www.apple.com/mac-mini/specs/), consultada em 11 de dezembro de 2026, os 32GB são opção no modelo M6; o modelo M5 Pro pula de 24GB para 48GB ou 64GB. A memória é escolhida na compra e não pode ser ampliada depois.',
+          '<strong>MacBook Pro: se você precisa de mobilidade.</strong> Escolha-o apenas se precisar rodar modelos longe da mesa. A [ficha técnica do MacBook Pro](https://www.apple.com/macbook-pro/specs/) lista 32GB no modelo M6; M5 Pro e M5 Max têm outras capacidades (a partir de 24GB ou 36GB). O [MacBook Air com M5](https://www.apple.com/macbook-air/specs/) também pode ser configurado com 32GB.',
           'De qualquer forma, compre pelo valor de memória unificada, não pelo nome do chip — uma configuração de 32GB rodando o Qwen3 32B tem desempenho semelhante nas gerações recentes de Apple Silicon para essa carga de trabalho.',
         ],
         affiliateLinks: [
@@ -1165,13 +1173,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware-Specific',
     heroImage: '/images/best-local-llm-32gb-unified-memory-mac-overview-hero-zh.webp',
     title: '2026年32GB统一内存Mac的最佳本地LLM是什么？',
-    seoTitle: '2026年32GB统一内存Mac最佳本地LLM',
-    metaDescription: '2026年32GB统一内存Mac的最佳本地LLM：Q4下的32B模型（约18-20GB），并为macOS预留8GB。Mac mini对比MacBook Pro，以及何时该选48GB或64GB。',
+    seoTitle: '2026年32GB统一内存Mac最佳本地LLM怎么选',
+    metaDescription: '2026年32GB统一内存Mac的最佳本地LLM：Q4下的32B模型（约18-20GB），并为macOS预留8GB。Mac mini对比MacBook Pro，以及哪些机型提供32GB、何时直接选48GB或64GB。',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-09-26',
-    last_full_refresh: '2026-08-26',
+    next_refresh_due: '2027-01-11',
+    last_full_refresh: '2026-12-11',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-26',
     current_models_mentioned: ['Qwen3 32B'],
@@ -1182,7 +1190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-mac-for-local-ai-2026',
     siblingBites: ['mac-mini-m4-local-llm', 'best-local-llm-macbook-air-no-egpu'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>在32GB统一内存Mac上，最佳本地LLM是32B模型——例如Qwen3 32B——采用Q4量化，大约需要18-20GB，预留8GB给macOS后，还剩约4-6GB用于上下文。</strong>32GB是32B Q4模型的一个实用目标，而非硬性下限——实际余量取决于量化方式、上下文长度以及同时运行的其他程序。如果需要超过32B的模型，48GB或64GB是更好的选择。截至2026年8月26日：苹果的Mac mini系列刚刚换代为M6/M5 Pro芯片（9月22日发货），MacBook Pro已换代为M5 Pro/M5 Max芯片——购买时应关注统一内存容量，而非具体芯片世代。',
+    leadAnswerBlock: '<strong>在32GB统一内存Mac上，最佳本地LLM是32B模型——例如Qwen3 32B——采用Q4量化，大约需要18-20GB，预留8GB给macOS后，还剩约4-6GB用于上下文。</strong>32GB是32B Q4模型的一个实用目标，而非硬性下限——实际余量取决于量化方式、上下文长度以及同时运行的其他程序。如果需要超过32B的模型，48GB或64GB是更好的选择。据苹果规格页面（2026年12月11日查阅），M6版Mac mini、M6版MacBook Pro和M5版MacBook Air提供32GB，而M5 Pro机型从24GB直接跳到48GB。',
     toc: [
       { label: '最佳选择：Q4下的32B模型', anchor: '#best-pick' },
       { label: '该选哪款32GB Mac？', anchor: '#which-mac' },
@@ -1193,13 +1201,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '32GB统一内存Mac的最佳本地LLM是什么？',
-        answer: 'Q4版本的Qwen3 32B最适合32GB统一内存Mac——大约需要18-20GB，预留8GB给macOS后，还剩约4-6GB用于上下文。购买时应关注Mac的统一内存容量，而非具体芯片世代：苹果目前的产品线（截至2026年8月26日）涵盖搭载M6/M5 Pro芯片的Mac mini和搭载M5 Pro/M5 Max芯片的MacBook Pro，其中多款机型都提供32GB配置选项。',
+        answer: 'Q4版本的Qwen3 32B最适合32GB统一内存Mac——大约需要18-20GB，预留8GB给macOS后，还剩约4-6GB用于上下文。选购Mac应以内存容量为准：截至2026年12月11日，苹果在M6版Mac mini、M6版MacBook Pro和M5版MacBook Air上提供32GB。M5 Pro版本没有32GB选项，从24GB直接到48GB。',
         bullets: [
           '32B模型在Q4_K_M下大约需要18-20GB——在32GB Mac上可以装下，预留8GB给macOS后，还剩约4-6GB用于上下文。',
           '应始终为macOS至少预留8GB，因此应把约24GB视为实际可用上限，而非完整的32GB。',
           '对于70B级别的质量，32GB在实用的量化水平下过于紧张——应考虑48GB或64GB。',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1220,6 +1228,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>32GB统一内存Mac是Q4量化的32B级模型的一个实用目标——模型大约需要18-20GB，预留8GB给macOS后，为上下文窗口和后台应用留出约4-6GB。</strong>这与适用于所有Apple Silicon Mac的「统一内存等于显存」逻辑相同：不存在需要担心的独立GPU内存池。',
           '不要按规格表上完整的32GB数字来规划。应始终为macOS本身至少预留8GB，后台进程还可能占用更多。将大约24GB视为模型加上下文的实际可用上限，而非宣传的32GB。',
           '70B模型在实用的量化水平下无法装入32GB：它在Q4下大约需要40GB。如果你确实需要70B级别的质量，应改为选择48GB或64GB的统一内存配置——不要抱着运行70B的期望购买32GB机型。',
+          '同一级别的新模型也值得一试：[Qwen3.6 27B](https://ollama.com/library/qwen3.6)和[Gemma 4 31B](https://ollama.com/library/gemma4)在Ollama模型库中的默认下载大小都在20GB左右或以下，使用适中的上下文长度即可放进同样的内存预算。',
         ],
         affiliateLinks: [
           {
@@ -1240,8 +1249,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'which-mac',
         title: '该选哪款32GB Mac？',
         content: [
-          '<strong>Mac mini——最佳性价比。</strong>32GB的Mac mini为你提供了一台紧凑、安静的本地AI设备，在同等内存容量下成本最低。截至2026年8月26日：苹果刚刚推出了搭载M6和M5 Pro芯片的新款Mac mini（已开放预订，2026年9月22日发货）——内存在购买时配置、后续无法升级，因此在购买前请确认你所选芯片档位是否提供32GB选项。',
-          '<strong>MacBook Pro——需要移动性时选择。</strong>只有在你确实需要随时随地运行模型时才选32GB的MacBook Pro；否则，在同等内存容量下，Mac mini性价比更高。苹果的MacBook Pro系列已换代为M5 Pro/M5 Max芯片，较旧的M4 Pro一代目前通常以清仓价出售。',
+          '<strong>Mac mini：性价比之选。</strong>32GB的Mac mini是一台小巧安静的本地AI设备。据[Mac mini规格页面](https://www.apple.com/mac-mini/specs/)（2026年12月11日查阅），M6机型可选32GB；M5 Pro机型从24GB直接到48GB或64GB。内存在购买时确定，之后无法升级。',
+          '<strong>MacBook Pro：需要移动办公时选择。</strong>只有需要离开桌面运行模型时才选它。[MacBook Pro规格页面](https://www.apple.com/macbook-pro/specs/)显示M6机型提供32GB，M5 Pro和M5 Max则是其他容量（24GB或36GB起）。[M5版MacBook Air](https://www.apple.com/macbook-air/specs/)也可配置32GB。',
           '无论选哪款，购买时都应关注统一内存数字，而非芯片名称——运行Qwen3 32B时，32GB配置在近几代Apple Silicon上的表现相近。',
         ],
         affiliateLinks: [

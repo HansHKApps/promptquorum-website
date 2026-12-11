@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'AGPL 3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // per github.com/oobabooga/text-generation-webui README — ships an explicit CPU-only install path (`requirements_cpu_only.txt`, a "CPU only" PyTorch wheel row for Linux/WSL and Windows, and a CPU-only Docker Compose file) alongside NVIDIA/AMD/Intel/Apple GPU options; no fixed VRAM/RAM floor since it's model-dependent, verified 2026-09-13
-  stars: 47600,
+  stars: 47762,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['serve'],
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   reviewSlug: 'text-generation-webui-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, cpuInference: true },
-  lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-08-17', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-08-17', // GitHub API: last push 2026-08-17, latest release v4.9 2026-05-20, read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/oobabooga/textgen',
 }

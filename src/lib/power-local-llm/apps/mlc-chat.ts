@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: 6, vramGb: null, cpuOnly: false }, // per MLC's own official announcement (blog.mlc.ai/2023/05/22/bringing-open-large-language-models-to-consumer-devices, corroborated by Tom's Hardware and Digit.in coverage of the same post): MLC Chat's iOS build needs roughly 6GB of device RAM to run Vicuna-7B (4GB for the smaller RedPajama-3B), tested on iPhone 12 Pro/14 Pro/14 Pro Max; the app uses GPU-accelerated inference (Metal on iOS, Vulkan/OpenCL on Android) rather than CPU-only, verified 2026-09-13
-  stars: 23134,
+  stars: 23436,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['phone', 'chat'],
@@ -34,7 +34,7 @@ export const app: ToolRecord = {
     ko: '크로스플랫폼 모바일 LLM 런타임',
   },
   reviewSlug: 'mlc-chat-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  lastVerifiedDate: '2026-09-07', // Verified against the App Store listing, MLC's GitHub Android APK release, and mlc-ai/mlc-llm docs — see /power-local-llm/mlc-chat-review
+  lastVerifiedDate: '2026-12-11', // App Store listing (v1.6, 2024-09-27), APK link and llm.mlc.ai Android docs re-checked
   // The APP (not the engine) was last built Sept 2024: iOS v1.6 on 2024-09-27 (App Store version history), Android demo APK tagged Android-09262024. The mlc-ai/mlc-llm engine repo is still active (pushes into 2026-10, see the mlc-llm tile). Read 2026-10-23.
   lastUpstreamUpdate: '2024-09-27',
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/mlc-chat/id6448482937',
