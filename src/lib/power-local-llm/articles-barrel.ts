@@ -71,6 +71,7 @@ import { article as a_chattermate_review } from './articles/chattermate-review'
 import { article as a_pocketbot_review } from './articles/pocketbot-review'
 import { article as a_chocky_review } from './articles/chocky-review'
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
+import { article as a_phosphene_review } from './articles/phosphene-review'
 import { article as a_amical_review } from './articles/amical-review'
 import { article as a_argos_translate_review } from './articles/argos-translate-review'
 import { article as a_linguister_review } from './articles/linguister-review'
@@ -885,6 +886,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'pocketbot-review':                              a_pocketbot_review,
   'chocky-review':                                 a_chocky_review,
   'diffusionbear-review':                          a_diffusionbear_review,
+  'phosphene-review':                              a_phosphene_review,
   'amical-review':                                 a_amical_review,
   'argos-translate-review':                        a_argos_translate_review,
   'linguister-review':                             a_linguister_review,
