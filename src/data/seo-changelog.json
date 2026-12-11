@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -60742,6 +60742,246 @@
       }
     ],
     "reason": "Auto-logged from article diff e34d76d13..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "1e95dd20-41ea-4e54-9652-7da397211667",
+    "slug": "/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.019Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs web UI for local LLMs 2026: comparison on interfaces, features, sharing, scalability. When to use each for production deployment.",
+        "new": "Desktop app or web UI for local LLMs 2026: LM Studio, Jan, Open WebUI and Enchanted compared on setup, sharing, API access, licences and last update dates."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": {
+      "position": 11.03,
+      "impressions": 808,
+      "clicks": 3,
+      "ctr": 0.0037128712871287127,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fee37630-fe5b-470b-9a27-58bd8815c74a",
+    "slug": "/es/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.143Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs Web UI para LLMs locales 2026: compara interfaces, funciones, compatibilidad y escalabilidad. Cuándo usar cada uno en producción.",
+        "new": "App de escritorio o interfaz web para LLM locales 2026: LM Studio, Jan, Open WebUI y Enchanted comparados en instalación, API y licencias."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "47275993-9ce0-4c9f-96a7-c328741ab5f6",
+    "slug": "/ar/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.264Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "⁨LM Studio⁩ و⁨Jan AI⁩ أسهل للمستخدمين العامين. ⁨Open WebUI⁩ قابل للمشاركة وأقوى للإنتاج. قارن الميزات والتوافق وقابلية التوسّع في نشر ⁨LLM⁩ المحلي.",
+        "new": "تطبيق سطح المكتب أم واجهة ويب للنماذج المحلية: مقارنة LM Studio وJan وOpen WebUI وEnchanted في التثبيت والمشاركة وواجهة API والتراخيص وتواريخ التحديث."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c5d110b4-b6b1-4740-935f-7e42ff049925",
+    "slug": "/pt/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.385Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs Web UI para LLMs locais 2026: compare interfaces, recursos, compatibilidade e escalabilidade. Quando usar cada um em produção.",
+        "new": "App de desktop ou interface web para LLMs locais 2026: LM Studio, Jan, Open WebUI e Enchanted comparados em instalação, API e licenças."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3c4d6b29-f730-4d45-ac38-2cdbaf043f9f",
+    "slug": "/de/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.506Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Desktop vs Web-UI für lokale LLMs 2026: Vergleich von Oberflächen, Funktionen, Freigabe, Skalierbarkeit. Wann welche für Produktionsbereitstellung wählen.",
+        "new": "Desktop-App oder Web-UI für lokale LLMs 2026: LM Studio, Jan, Open WebUI und Enchanted im Vergleich zu Setup, Freigabe, API, Lizenzen und Update-Datum."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "baeab9ab-8e51-4515-bf5c-a2f7f18dadfa",
+    "slug": "/fr/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.626Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Bureau vs interface Web pour LLM locaux 2026: comparaison d'interfaces, fonctionnalités, partage, scalabilité. Quand utiliser chacun pour production.",
+        "new": "Application de bureau ou interface web pour LLM locaux 2026 : LM Studio, Jan, Open WebUI et Enchanted comparés (installation, API, licences, mises à jour)."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b01f4f79-461b-4524-bfff-81520cd25a69",
+    "slug": "/ja/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.746Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "デスクトップ対Webインターフェース 2026: インターフェース、機能、共有、スケーラビリティの比較。本番展開に各を使用する時期。",
+        "new": "ローカルLLMのデスクトップアプリとWeb UIを比較。LM Studio、Jan、Open WebUI、Enchantedの導入、共有、API、ライセンス、更新日を整理します。"
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d4b2c98e-265f-4c9f-a71e-e089922043f3",
+    "slug": "/zh/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.868Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "桌面应用对Web界面 2026: 界面、功能、共享、可扩展性比较。何时在本地LLM生产部署中使用各种。",
+        "new": "本地 LLM 桌面应用与 Web UI 对比:LM Studio、Jan、Open WebUI、Enchanted 的安装、共享、API、许可证与更新日期。"
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4394d821-1815-4640-b400-35acb5249e02",
+    "slug": "/ko/local-llms/desktop-vs-webui-local-llm",
+    "date": "2026-12-11T18:00:46.989Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "로컬 LLM용 데스크톱 vs 웹 UI 2026: 인터페이스, 기능, 공유, 확장성 비교. 프로덕션 배포 시 각 방식의 활용 시점을 안내합니다.",
+        "new": "로컬 LLM 데스크톱 앱 vs 웹 UI 비교: LM Studio, Jan, Open WebUI, Enchanted의 설치, 공유, API, 라이선스, 업데이트 날짜를 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "4 FAQ item(s)",
+        "new": "7 FAQ item(s), reworded"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: meta description reworded to match refreshed body; FAQ set changed",
+    "queries": [
+      "enchanted ui",
+      "llm gui",
+      "llm web ui",
+      "jan ai vs open webui"
+    ],
     "baseline": null,
     "deployedAt": null
   }
