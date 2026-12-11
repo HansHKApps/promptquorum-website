@@ -46,8 +46,8 @@ export const app: ToolRecord = {
     ar: 'تطبيق لـ iPhone وiPad يولّد الصور على الجهاز من وصف نصي أو صورة مع تكبيرها، بعد تنزيل النموذج مرة واحدة',
     ko: '모델을 한 번 내려받으면 텍스트나 사진으로 기기에서 직접 이미지를 생성하고 업스케일까지 하는 iPhone·iPad 앱',
   },
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-14', // App Store: version 1.0.0 released 2026-10-14 (iTunes lookup currentVersionReleaseDate), read 2026-10-24
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-11-22', // App Store: version 1.2.0 released 2026-11-22 (iTunes lookup currentVersionReleaseDate 2026-11-22T08:27Z), read 2026-12-11
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918',
   reviewSlug: 'genva-review',
   pqReview: {

@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API + LICENSE badge, verified 2026-10-23; the GitHub App is a separate hosted service
   price: 'freemium', // toolkit $0; GitHub App Free (public repos) and Pro $19 per seat per month per ecc.tools/pricing, verified 2026-10-23
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // Node.js 18+ and a coding-agent harness; no model of its own, no RAM/GPU floor stated
-  stars: 287224, // github.com/affaan-m/ECC, verified via GitHub API 2026-10-23
+  stars: 321247, // github.com/affaan-m/ECC, verified via GitHub API 2026-12-11
   addedDate: '2026-10-23',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -44,8 +44,8 @@ export const app: ToolRecord = {
     ko: 'Claude Code, Codex 등 코딩 에이전트를 위한 에이전트·스킬·훅·메모리 MIT 라이선스 툴킷으로, 선택형 유료 GitHub 앱이 함께 제공됩니다',
   },
   reviewSlug: 'ecc-review', // dedicated PromptQuorum review - added 2026-10-23
-  pqReview: { date: '2026-10-23', version: 'v2.2.3', versionSourceUrl: 'https://github.com/affaan-m/ECC/releases/tag/v2.2.3' },
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-20', // GitHub API: latest release v2.2.3 on 2026-10-01; last push 2026-10-20 (newer), read 2026-10-23 — 3 days, no stale warning
+  pqReview: { date: '2026-12-11', version: 'v2.2.3', versionSourceUrl: 'https://github.com/affaan-m/ECC/releases/tag/v2.2.3' },
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-10', // GitHub API: latest release v2.2.3 on 2026-10-01; last push 2026-12-10 (newer), read 2026-12-11 — 1 day, no stale warning
   lastUpstreamUpdateSource: 'https://github.com/affaan-m/ECC',
 }

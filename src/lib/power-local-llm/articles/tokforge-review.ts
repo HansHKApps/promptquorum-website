@@ -12,14 +12,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-en.webp',
     title: 'TokForge Review: Offline Android AI Chat with Roleplay and Image Generation',
     seoTitle: 'TokForge Review: Offline Android AI Chat App',
     intro:
-      'TokForge is a free Android app, published by a developer listed on Google Play as [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), that runs language models on the phone and combines them with roleplay characters, on-device image generation, text-to-speech with voice cloning, document Q&A, and a built-in benchmark that can post speeds to a public leaderboard. Version 1.3.6.1 is a production release on Google Play, while the iPhone and iPad version is a public TestFlight beta that anyone can join. The app is proprietary, closed-source software and its source code is not published. This review is based on the Google Play listing and the developer\'s own website at [tokforge.ai](https://tokforge.ai), checked on 3 October 2026; PromptQuorum has not tested the app hands-on.',
+      'TokForge is a free Android app, published by a developer listed on Google Play as [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), that runs language models on the phone and combines them with roleplay characters, on-device image generation, text-to-speech with voice cloning, document Q&A, and a built-in benchmark that can post speeds to a public leaderboard. Version 1.3.9.11 is a production release on Google Play, while the iPhone and iPad version is a public TestFlight beta that anyone can join. The app is proprietary, closed-source software and its source code is not published. This review is based on the Google Play listing and the developer\'s own website at [tokforge.ai](https://tokforge.ai), checked on 11 December 2026; PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'TokForge review: free offline AI chat for Android with roleplay characters, image generation, voice cloning and a speed leaderboard. Privacy and limits.',
     twitterDescription:
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge (version 1.3.6.1, confirmed by the developer on 9 October 2026) is a free Android app by Defcon-One that runs local language models through llama.cpp or MNN and adds roleplay characters, on-device image generation, voice, and document Q&A, with no account.** Its listing says conversations never leave the device, that web search is off by default, and that a benchmark can optionally post results to a public leaderboard. The app is proprietary closed-source software, the developer states it has no ads, in-app purchases, or subscriptions, and the iPhone and iPad version is a public TestFlight beta that is not yet on the App Store.',
+      '**TokForge (version 1.3.9.11, shown on Google Play on 11 December 2026) is a free Android app by Defcon-One that runs local language models through llama.cpp or MNN and adds roleplay characters, on-device image generation, voice, and document Q&A, with no account.** Its listing says conversations never leave the device, that web search is off by default, and that a benchmark can optionally post results to a public leaderboard. The app is proprietary closed-source software, the developer states it has no ads, in-app purchases, or subscriptions, and the iPhone and iPad version is a public TestFlight beta that is not yet on the App Store.',
     quickAnswerTop: {
       en: {
         question: 'Is TokForge free and does it run fully offline?',
@@ -52,9 +52,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free on [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge); the iPhone and iPad version is a public beta on TestFlight, not on the App Store.',
           'Three inference paths: llama.cpp for GGUF, MNN, or your own OpenAI-compatible server.',
           'Extras: roleplay characters with imported cards, on-device image generation, Kokoro voices with voice cloning, and document Q&A.',
-          'Version 1.3.6.1 (confirmed by the developer on 9 October 2026); 5K+ Google Play downloads and a listing last updated on 20 September 2026 (checked 3 October 2026).',
+          'Version 1.3.9.11 (shown on Google Play on 11 December 2026); 10K+ Google Play downloads and a listing last updated on 6 December 2026 (checked 11 December 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -95,12 +95,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Price and license: free with no ads, in-app purchases, subscriptions, or account according to the developer\'s [FAQ](https://tokforge.ai/faq/); proprietary and closed source, with the license in section 2 of the [terms](https://tokforge.ai/terms/).',
           'Engines: llama.cpp (GGUF) with OpenCL and Vulkan paths, MNN with OpenCL and Vulkan (which one is used depends on the phone), or an OpenAI-compatible server you connect yourself.',
           'Scope: roleplay characters, on-device images, Kokoro voices with cloning, document Q&A, a 52-model catalog with Hugging Face search, and an optional public speed leaderboard.',
-          'Signals: version 1.3.6.1 as confirmed by the developer on 9 October 2026, 5K+ Google Play downloads, and a listing updated on 20 September 2026 (checked 3 October 2026).',
+          'Signals: version 1.3.9.11 as shown on Google Play on 11 December 2026, 10K+ Google Play downloads, and a listing updated on 6 December 2026 (checked 11 December 2026).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the Google Play listing and the developer\'s own website, checked on 3 October 2026. Performance figures on the site are the developer\'s claims, and PromptQuorum has not tested or benchmarked the app.',
+            text: 'This review is based on the Google Play listing and the developer\'s own website, checked on 11 December 2026. Performance figures on the site are the developer\'s claims, and PromptQuorum has not tested or benchmarked the app.',
           },
         ],
       },
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'Version 1.3.6.1, confirmed by the developer on 9 October 2026; older pages and listings may still show 1.0.',
+        note: 'Version 1.3.9.11, shown on Google Play on 11 December 2026; the developer\'s own what\'s-new page, last verified 24 November 2026, listed 1.3.9.10, and older pages may still show 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -239,8 +239,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefit': 'Android version is live on Google Play',
-            'What it means in real use': 'The developer\'s FAQ lists version 1.3.6.1 as live on Google Play, with a newer beta on a separate track.',
-            'Limitation / caveat': 'Small install base (5K+), and the iPhone version is a beta.',
+            'What it means in real use': 'The developer\'s what\'s-new page (last verified 24 November 2026) lists version 1.3.9.10 as the Google Play release; the Play listing now shows 1.3.9.11.',
+            'Limitation / caveat': 'Small install base (10K+), and the iPhone version is a beta.',
           },
         ],
       },
@@ -337,20 +337,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How does it compare with PocketPal AI?',
             a: 'PocketPal AI is a free MIT-licensed chat client on iOS and Android, while TokForge is closed source with roleplay, image, and voice features on Android and an iPhone beta.',
           },
+          {
+            q: 'What has changed in TokForge since the first review, and which online features exist?',
+            a: 'On 11 December 2026 Google Play shows version 1.3.9.11 (updated 6 December 2026, 10K+ downloads). Its notes list faster startup, a crash fix for large character libraries and Chub search results, and a fix for a brief chat-opening freeze on phones with slow text-to-speech start-up; the earlier 1.3.9.9 and 1.3.9.10 updates added an instant starter chat while a model downloads, better recall of earlier facts in a chat, faster Qwen3.5 MTP GGUF replies on supported phones, and fixes for Android 8 and 9. The iPhone and iPad version is still a public TestFlight beta. The developer\'s FAQ says TokForge works offline once a model is downloaded and lists the optional online features you switch on yourself: model downloads and Hugging Face browsing, opt-in web search (off by default), agent tools that reach the web and a terminal with an internet switch (both from version 1.3.8), community character browsing, leaderboard submissions and an optional remote API. PromptQuorum has not tested any of this.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'TokForge packs roleplay characters, on-device images, voice cloning, document Q&A, and chip-aware engine routing into a free Android app that, per the developer, has no ads, in-app purchases, or subscriptions, and its public benchmark leaderboard is an unusual attempt at transparency about speed. Against that, the software is proprietary and closed source, the install base is small at 5K+, the iPhone and iPad version is a public TestFlight beta that is not yet on the App Store, performance figures come from the developer, and nothing here has been tested hands-on. It suits Android users who want a free offline roleplay-and-media app and accept those terms; readers who want auditable code can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
+          'TokForge packs roleplay characters, on-device images, voice cloning, document Q&A, and chip-aware engine routing into a free Android app that, per the developer, has no ads, in-app purchases, or subscriptions, and its public benchmark leaderboard is an unusual attempt at transparency about speed. Against that, the software is proprietary and closed source, the install base is small at 10K+, the iPhone and iPad version is a public TestFlight beta that is not yet on the App Store, performance figures come from the developer, and nothing here has been tested hands-on. It suits Android users who want a free offline roleplay-and-media app and accept those terms; readers who want auditable code can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[TokForge on Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — description, developer details, Data safety section, download count, and last-updated date, checked 3 October 2026.',
-          '[tokforge.ai](https://tokforge.ai) — version, platforms, hardware guidance, and the developer\'s own comparison guide, checked 3 October 2026.',
+          '[TokForge on Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — description, developer details, Data safety section, download count, and last-updated date, checked 11 December 2026.',
+          '[tokforge.ai](https://tokforge.ai) — version, platforms, hardware guidance, and the developer\'s own comparison guide, checked 11 December 2026.',
           '[TokForge terms](https://tokforge.ai/terms/) — license (section 2): proprietary software, checked 9 October 2026.',
           '[TokForge FAQ](https://tokforge.ai/faq/) — free, with no ads, in-app purchases, or subscriptions, and the public TestFlight beta, checked 9 October 2026.',
         ],
@@ -376,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/tokforge-review',
       inLanguage: 'en',
       datePublished: '2026-10-03',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -404,14 +408,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-de.webp',
     title: 'TokForge-Rezension: Offline-KI-Chat für Android mit Rollenspiel und Bildgenerierung',
     seoTitle: 'TokForge-Rezension: Offline-KI-Chat-App für Android',
     intro:
-      'TokForge ist eine kostenlose Android-App eines Entwicklers, der bei Google Play als [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge) geführt wird. Sie führt Sprachmodelle auf dem Smartphone aus und verbindet sie mit Rollenspiel-Charakteren, Bildgenerierung auf dem Gerät, Text-to-Speech mit Stimmklonen, Dokumenten-Q&A und einem integrierten Benchmark, der Geschwindigkeiten in einer öffentlichen Rangliste veröffentlichen kann. Version 1.3.6.1 ist eine Produktionsversion bei Google Play, während die Version für iPhone und iPad eine öffentliche TestFlight-Beta ist, an der jeder teilnehmen kann. Die App ist proprietäre Closed-Source-Software, ihr Quellcode ist nicht veröffentlicht. Diese Rezension stützt sich auf den Google-Play-Eintrag und die eigene Website des Entwicklers unter [tokforge.ai](https://tokforge.ai), geprüft am 3. Oktober 2026; PromptQuorum hat die App nicht praktisch getestet.',
+      'TokForge ist eine kostenlose Android-App eines Entwicklers, der bei Google Play als [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge) geführt wird. Sie führt Sprachmodelle auf dem Smartphone aus und verbindet sie mit Rollenspiel-Charakteren, Bildgenerierung auf dem Gerät, Text-to-Speech mit Stimmklonen, Dokumenten-Q&A und einem integrierten Benchmark, der Geschwindigkeiten in einer öffentlichen Rangliste veröffentlichen kann. Version 1.3.9.11 ist eine Produktionsversion bei Google Play, während die Version für iPhone und iPad eine öffentliche TestFlight-Beta ist, an der jeder teilnehmen kann. Die App ist proprietäre Closed-Source-Software, ihr Quellcode ist nicht veröffentlicht. Diese Rezension stützt sich auf den Google-Play-Eintrag und die eigene Website des Entwicklers unter [tokforge.ai](https://tokforge.ai), geprüft am 11. Dezember 2026; PromptQuorum hat die App nicht praktisch getestet.',
     metaDescription:
       'TokForge-Rezension: kostenlose Offline-KI-App für Android mit Rollenspiel, Bildgenerierung, Stimmklonen und Speed-Rangliste. Modelle, Datenschutz, Grenzen.',
     twitterDescription:
@@ -434,7 +438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge (Version 1.3.6.1, vom Entwickler am 9. Oktober 2026 bestätigt) ist eine kostenlose Android-App von Defcon-One, die lokale Sprachmodelle über llama.cpp oder MNN ausführt und Rollenspiel-Charaktere, Bildgenerierung auf dem Gerät, Sprache und Dokumenten-Q&A ergänzt, ohne Konto.** Laut Eintrag verlassen Unterhaltungen das Gerät nie, die Websuche ist standardmäßig aus, und ein Benchmark kann Ergebnisse optional in einer öffentlichen Rangliste veröffentlichen. Die App ist proprietäre Closed-Source-Software, laut Entwickler gibt es keine Werbung, In-App-Käufe oder Abos, und die Version für iPhone und iPad ist eine öffentliche TestFlight-Beta, die noch nicht im App Store ist.',
+      '**TokForge (Version 1.3.9.11, am 11. Dezember 2026 bei Google Play angezeigt) ist eine kostenlose Android-App von Defcon-One, die lokale Sprachmodelle über llama.cpp oder MNN ausführt und Rollenspiel-Charaktere, Bildgenerierung auf dem Gerät, Sprache und Dokumenten-Q&A ergänzt, ohne Konto.** Laut Eintrag verlassen Unterhaltungen das Gerät nie, die Websuche ist standardmäßig aus, und ein Benchmark kann Ergebnisse optional in einer öffentlichen Rangliste veröffentlichen. Die App ist proprietäre Closed-Source-Software, laut Entwickler gibt es keine Werbung, In-App-Käufe oder Abos, und die Version für iPhone und iPad ist eine öffentliche TestFlight-Beta, die noch nicht im App Store ist.',
     quickAnswerTop: {
       de: {
         question: 'Ist TokForge kostenlos, und läuft es vollständig offline?',
@@ -444,9 +448,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge); die Version für iPhone und iPad ist eine öffentliche Beta bei TestFlight, nicht im App Store.',
           'Drei Inferenzwege: llama.cpp für GGUF, MNN oder ein eigener OpenAI-kompatibler Server.',
           'Extras: Rollenspiel-Charaktere mit importierten Karten, Bildgenerierung auf dem Gerät, Kokoro-Stimmen mit Stimmklonen und Dokumenten-Q&A.',
-          'Version 1.3.6.1 (vom Entwickler am 9. Oktober 2026 bestätigt); 5K+ Downloads bei Google Play und ein Eintrag, zuletzt aktualisiert am 20. September 2026 (geprüft am 3. Oktober 2026).',
+          'Version 1.3.9.11 (am 11. Dezember 2026 bei Google Play angezeigt); 10K+ Downloads bei Google Play und ein Eintrag, zuletzt aktualisiert am 6. Dezember 2026 (geprüft am 11. Dezember 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -487,12 +491,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preis und Lizenz: laut [FAQ](https://tokforge.ai/faq/) des Entwicklers kostenlos, ohne Werbung, In-App-Käufe, Abos oder Konto; proprietär und Closed Source, die Lizenz steht in Abschnitt 2 der [Nutzungsbedingungen](https://tokforge.ai/terms/).',
           'Engines: llama.cpp (GGUF) mit OpenCL- und Vulkan-Pfaden, MNN mit OpenCL und Vulkan (je nach Smartphone) oder ein OpenAI-kompatibler Server, den Sie selbst anbinden.',
           'Umfang: Rollenspiel-Charaktere, Bilder auf dem Gerät, Kokoro-Stimmen mit Klonen, Dokumenten-Q&A, ein Katalog mit 52 Modellen samt Hugging-Face-Suche und eine optionale öffentliche Geschwindigkeits-Rangliste.',
-          'Signale: Version 1.3.6.1, vom Entwickler am 9. Oktober 2026 bestätigt, 5K+ Downloads bei Google Play und ein Eintrag, aktualisiert am 20. September 2026 (geprüft am 3. Oktober 2026).',
+          'Signale: Version 1.3.9.11, am 11. Dezember 2026 bei Google Play angezeigt, 10K+ Downloads bei Google Play und ein Eintrag, aktualisiert am 6. Dezember 2026 (geprüft am 11. Dezember 2026).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf den Google-Play-Eintrag und die eigene Website des Entwicklers, geprüft am 3. Oktober 2026. Leistungsangaben auf der Website sind Aussagen des Entwicklers, und PromptQuorum hat die App weder getestet noch einem Benchmark unterzogen.',
+            text: 'Diese Rezension stützt sich auf den Google-Play-Eintrag und die eigene Website des Entwicklers, geprüft am 11. Dezember 2026. Leistungsangaben auf der Website sind Aussagen des Entwicklers, und PromptQuorum hat die App weder getestet noch einem Benchmark unterzogen.',
           },
         ],
       },
@@ -525,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': 'Nicht veröffentlicht',
           },
         ],
-        note: 'Version 1.3.6.1, vom Entwickler am 9. Oktober 2026 bestätigt; ältere Seiten und Einträge zeigen möglicherweise noch 1.0.',
+        note: 'Version 1.3.9.11, am 11. Dezember 2026 bei Google Play angezeigt; die eigene „What\'s new“-Seite des Entwicklers (zuletzt geprüft am 24. November 2026) nannte 1.3.9.10, und ältere Seiten zeigen möglicherweise noch 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -631,8 +635,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vorteil': 'Android-Version ist bei Google Play verfügbar',
-            'Bedeutung in der Praxis': 'Laut FAQ des Entwicklers ist Version 1.3.6.1 bei Google Play verfügbar, eine neuere Beta läuft auf einem separaten Track.',
-            'Einschränkung / Hinweis': 'Kleine Nutzerbasis (5K+), und die iPhone-Version ist eine Beta.',
+            'Bedeutung in der Praxis': 'Laut der „What\'s new“-Seite des Entwicklers (zuletzt geprüft am 24. November 2026) ist Version 1.3.9.10 die Google-Play-Version; der Play-Eintrag zeigt inzwischen 1.3.9.11.',
+            'Einschränkung / Hinweis': 'Kleine Nutzerbasis (10K+), und die iPhone-Version ist eine Beta.',
           },
         ],
       },
@@ -729,20 +733,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie schneidet sie im Vergleich zu PocketPal AI ab?',
             a: 'PocketPal AI ist ein kostenloser, MIT-lizenzierter Chat-Client für iOS und Android, während TokForge Closed Source ist und Rollenspiel-, Bild- und Sprachfunktionen für Android sowie eine iPhone-Beta bietet.',
           },
+          {
+            q: 'Was hat sich bei TokForge seit der ersten Rezension geändert, und welche Online-Funktionen gibt es?',
+            a: 'Am 11. Dezember 2026 zeigt Google Play die Version 1.3.9.11 (aktualisiert am 6. Dezember 2026, mehr als 10.000 Downloads). Die Hinweise nennen schnelleren Start, eine Absturzbehebung bei großen Charakterbibliotheken und Chub-Suchergebnissen sowie die Behebung eines kurzen Einfrierens beim Öffnen eines Chats auf Geräten mit langsam startender Sprachausgabe; die früheren Updates 1.3.9.9 und 1.3.9.10 brachten einen sofortigen Starter-Chat während eines Modell-Downloads, besseres Erinnern früherer Fakten im Chat, schnellere Qwen3.5-MTP-GGUF-Antworten auf unterstützten Geräten und Korrekturen für Android 8 und 9. Die Version für iPhone und iPad ist weiterhin eine öffentliche TestFlight-Beta. Laut FAQ des Entwicklers funktioniert TokForge offline, sobald ein Modell heruntergeladen ist, und nennt optionale Online-Funktionen, die Sie selbst einschalten: Modell-Downloads und Hugging-Face-Suche, Websuche auf Wunsch (standardmäßig aus), Agenten-Tools mit Webzugriff und ein Terminal mit Internet-Schalter (beides ab Version 1.3.8), das Durchsuchen von Community-Charakteren, Einsendungen an die Rangliste und eine optionale Remote-API. PromptQuorum hat nichts davon getestet.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'TokForge packt Rollenspiel-Charaktere, Bilder auf dem Gerät, Stimmklonen, Dokumenten-Q&A und chipbezogene Engine-Zuweisung in eine kostenlose Android-App, die laut Entwickler keine Werbung, In-App-Käufe oder Abos hat, und die öffentliche Benchmark-Rangliste ist ein ungewöhnlicher Versuch, bei der Geschwindigkeit Transparenz zu schaffen. Dem stehen gegenüber: Die Software ist proprietär und Closed Source, die Nutzerbasis ist mit 5K+ klein, die iPhone- und iPad-Version ist eine öffentliche TestFlight-Beta und noch nicht im App Store, die Leistungsangaben stammen vom Entwickler, und nichts davon wurde praktisch getestet. Die App eignet sich für Android-Nutzer, die eine kostenlose Offline-App für Rollenspiel und Medien wollen und diese Bedingungen akzeptieren; wer prüfbaren Code möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
+          'TokForge packt Rollenspiel-Charaktere, Bilder auf dem Gerät, Stimmklonen, Dokumenten-Q&A und chipbezogene Engine-Zuweisung in eine kostenlose Android-App, die laut Entwickler keine Werbung, In-App-Käufe oder Abos hat, und die öffentliche Benchmark-Rangliste ist ein ungewöhnlicher Versuch, bei der Geschwindigkeit Transparenz zu schaffen. Dem stehen gegenüber: Die Software ist proprietär und Closed Source, die Nutzerbasis ist mit 10K+ klein, die iPhone- und iPad-Version ist eine öffentliche TestFlight-Beta und noch nicht im App Store, die Leistungsangaben stammen vom Entwickler, und nichts davon wurde praktisch getestet. Die App eignet sich für Android-Nutzer, die eine kostenlose Offline-App für Rollenspiel und Medien wollen und diese Bedingungen akzeptieren; wer prüfbaren Code möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[TokForge bei Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — Beschreibung, Entwicklerangaben, Abschnitt „Datensicherheit“, Download-Zahl und Datum der letzten Aktualisierung, geprüft am 3. Oktober 2026.',
-          '[tokforge.ai](https://tokforge.ai) — Version, Plattformen, Hardwarehinweise und der eigene Vergleichsratgeber des Entwicklers, geprüft am 3. Oktober 2026.',
+          '[TokForge bei Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — Beschreibung, Entwicklerangaben, Abschnitt „Datensicherheit“, Download-Zahl und Datum der letzten Aktualisierung, geprüft am 11. Dezember 2026.',
+          '[tokforge.ai](https://tokforge.ai) — Version, Plattformen, Hardwarehinweise und der eigene Vergleichsratgeber des Entwicklers, geprüft am 11. Dezember 2026.',
           '[TokForge-Nutzungsbedingungen](https://tokforge.ai/terms/) — Lizenz (Abschnitt 2): proprietäre Software, geprüft am 9. Oktober 2026.',
           '[TokForge-FAQ](https://tokforge.ai/faq/) — kostenlos, ohne Werbung, In-App-Käufe oder Abos, sowie die öffentliche TestFlight-Beta, geprüft am 9. Oktober 2026.',
         ],
@@ -764,14 +772,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-es.webp',
     title: 'Análisis de TokForge: chat de IA offline para Android con juegos de rol e imágenes',
     seoTitle: 'Análisis de TokForge: app de chat de IA offline',
     intro:
-      'TokForge es una app gratuita para Android, publicada por un desarrollador que figura en Google Play como [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), que ejecuta modelos de lenguaje en el teléfono y los combina con personajes de juegos de rol, generación de imágenes en el dispositivo, texto a voz con clonación de voz, preguntas sobre documentos y un benchmark integrado que puede publicar velocidades en un ranking público. La versión 1.3.6.1 es una versión de producción en Google Play, mientras que la versión para iPhone y iPad es una beta pública en TestFlight a la que puede unirse cualquiera. La app es software propietario de código cerrado y su código fuente no está publicado. Este análisis se basa en la ficha de Google Play y en el sitio web del propio desarrollador, [tokforge.ai](https://tokforge.ai), consultados el 3 de octubre de 2026; PromptQuorum no ha probado la app de forma práctica.',
+      'TokForge es una app gratuita para Android, publicada por un desarrollador que figura en Google Play como [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), que ejecuta modelos de lenguaje en el teléfono y los combina con personajes de juegos de rol, generación de imágenes en el dispositivo, texto a voz con clonación de voz, preguntas sobre documentos y un benchmark integrado que puede publicar velocidades en un ranking público. La versión 1.3.9.11 es una versión de producción en Google Play, mientras que la versión para iPhone y iPad es una beta pública en TestFlight a la que puede unirse cualquiera. La app es software propietario de código cerrado y su código fuente no está publicado. Este análisis se basa en la ficha de Google Play y en el sitio web del propio desarrollador, [tokforge.ai](https://tokforge.ai), consultados el 11 de diciembre de 2026; PromptQuorum no ha probado la app de forma práctica.',
     metaDescription:
       'Análisis de TokForge: app gratuita de chat de IA offline para Android con personajes de rol, imágenes, voz y ranking de velocidad. Privacidad y límites.',
     twitterDescription:
@@ -794,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge (versión 1.3.6.1, confirmada por el desarrollador el 9 de octubre de 2026) es una app gratuita para Android de Defcon-One que ejecuta modelos de lenguaje locales con llama.cpp o MNN y añade personajes de juegos de rol, generación de imágenes en el dispositivo, voz y preguntas sobre documentos, sin necesidad de cuenta.** Su ficha dice que las conversaciones nunca salen del dispositivo, que la búsqueda web está desactivada por defecto y que un benchmark puede publicar resultados, de forma opcional, en un ranking público. La app es software propietario de código cerrado, el desarrollador afirma que no tiene anuncios, compras dentro de la app ni suscripciones, y la versión para iPhone y iPad es una beta pública en TestFlight que aún no está en la App Store.',
+      '**TokForge (versión 1.3.9.11, mostrada en Google Play el 11 de diciembre de 2026) es una app gratuita para Android de Defcon-One que ejecuta modelos de lenguaje locales con llama.cpp o MNN y añade personajes de juegos de rol, generación de imágenes en el dispositivo, voz y preguntas sobre documentos, sin necesidad de cuenta.** Su ficha dice que las conversaciones nunca salen del dispositivo, que la búsqueda web está desactivada por defecto y que un benchmark puede publicar resultados, de forma opcional, en un ranking público. La app es software propietario de código cerrado, el desarrollador afirma que no tiene anuncios, compras dentro de la app ni suscripciones, y la versión para iPhone y iPad es una beta pública en TestFlight que aún no está en la App Store.',
     quickAnswerTop: {
       es: {
         question: '¿TokForge es gratis y funciona totalmente offline?',
@@ -804,9 +812,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratis en [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge); la versión para iPhone y iPad es una beta pública en TestFlight, no está en la App Store.',
           'Tres vías de inferencia: llama.cpp para GGUF, MNN o tu propio servidor compatible con OpenAI.',
           'Extras: personajes de rol con tarjetas importadas, generación de imágenes en el dispositivo, voces Kokoro con clonación de voz y preguntas sobre documentos.',
-          'Versión 1.3.6.1 (confirmada por el desarrollador el 9 de octubre de 2026); más de 5K descargas en Google Play y una ficha actualizada por última vez el 20 de septiembre de 2026 (consultada el 3 de octubre de 2026).',
+          'Versión 1.3.9.11 (mostrada en Google Play el 11 de diciembre de 2026); más de 10K descargas en Google Play y una ficha actualizada por última vez el 6 de diciembre de 2026 (consultada el 11 de diciembre de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -847,12 +855,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Precio y licencia: según las [preguntas frecuentes](https://tokforge.ai/faq/) del desarrollador, gratis, sin anuncios, compras dentro de la app, suscripciones ni cuenta; propietaria y de código cerrado, con la licencia en la sección 2 de los [términos](https://tokforge.ai/terms/).',
           'Motores: llama.cpp (GGUF) con vías OpenCL y Vulkan, MNN con OpenCL y Vulkan (según el teléfono), o un servidor compatible con OpenAI que conectas tú mismo.',
           'Alcance: personajes de rol, imágenes en el dispositivo, voces Kokoro con clonación, preguntas sobre documentos, un catálogo de 52 modelos con búsqueda en Hugging Face y un ranking público de velocidad opcional.',
-          'Indicadores: versión 1.3.6.1, confirmada por el desarrollador el 9 de octubre de 2026, más de 5K descargas en Google Play y una ficha actualizada el 20 de septiembre de 2026 (consultada el 3 de octubre de 2026).',
+          'Indicadores: versión 1.3.9.11, mostrada en Google Play el 11 de diciembre de 2026, más de 10K descargas en Google Play y una ficha actualizada el 6 de diciembre de 2026 (consultada el 11 de diciembre de 2026).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en la ficha de Google Play y en el sitio web del propio desarrollador, consultados el 3 de octubre de 2026. Las cifras de rendimiento del sitio son afirmaciones del desarrollador, y PromptQuorum no ha probado ni evaluado con pruebas comparativas la app.',
+            text: 'Este análisis se basa en la ficha de Google Play y en el sitio web del propio desarrollador, consultados el 11 de diciembre de 2026. Las cifras de rendimiento del sitio son afirmaciones del desarrollador, y PromptQuorum no ha probado ni evaluado con pruebas comparativas la app.',
           },
         ],
       },
@@ -885,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': 'No publicado',
           },
         ],
-        note: 'Versión 1.3.6.1, confirmada por el desarrollador el 9 de octubre de 2026; páginas y fichas antiguas pueden seguir mostrando 1.0.',
+        note: 'Versión 1.3.9.11, mostrada en Google Play el 11 de diciembre de 2026; la propia página «What\'s new» del desarrollador, verificada por última vez el 24 de noviembre de 2026, indicaba la 1.3.9.10, y las páginas antiguas pueden seguir mostrando 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -991,8 +999,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Ventaja': 'La versión de Android está disponible en Google Play',
-            'En el uso real': 'Las FAQ del desarrollador indican que la versión 1.3.6.1 está disponible en Google Play, con una beta más reciente en un canal aparte.',
-            'Limitación / salvedad': 'Base de instalaciones pequeña (5K+) y la versión para iPhone es una beta.',
+            'En el uso real': 'La página «What\'s new» del desarrollador (verificada por última vez el 24 de noviembre de 2026) indica la versión 1.3.9.10 como la de Google Play; la ficha de Play ya muestra la 1.3.9.11.',
+            'Limitación / salvedad': 'Base de instalaciones pequeña (10K+) y la versión para iPhone es una beta.',
           },
         ],
       },
@@ -1089,20 +1097,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cómo se compara con PocketPal AI?',
             a: 'PocketPal AI es un cliente de chat gratuito con licencia MIT para iOS y Android, mientras que TokForge es de código cerrado, con funciones de juegos de rol, imágenes y voz en Android y una beta para iPhone.',
           },
+          {
+            q: '¿Qué ha cambiado en TokForge desde la primera reseña y qué funciones en línea existen?',
+            a: 'El 11 de diciembre de 2026, Google Play muestra la versión 1.3.9.11 (actualizada el 6 de diciembre de 2026, más de 10K descargas). Sus notas mencionan un arranque más rápido, la corrección de un cierre inesperado con bibliotecas grandes de personajes y resultados de búsqueda de Chub, y la de un breve bloqueo al abrir un chat en teléfonos con inicio lento de la síntesis de voz; las actualizaciones 1.3.9.9 y 1.3.9.10 añadieron un chat inicial instantáneo mientras se descarga un modelo, mejor recuerdo de datos previos en un chat, respuestas más rápidas con Qwen3.5 MTP GGUF en teléfonos compatibles y correcciones para Android 8 y 9. La versión para iPhone y iPad sigue siendo una beta pública de TestFlight. Las FAQ del desarrollador indican que TokForge funciona sin conexión una vez descargado un modelo y enumeran las funciones en línea opcionales que activas tú mismo: descarga de modelos y búsqueda en Hugging Face, búsqueda web opcional (desactivada por defecto), herramientas de agente con acceso a la web y un terminal con interruptor de internet (ambos desde la versión 1.3.8), exploración de personajes de la comunidad, envío de resultados al ranking y una API remota opcional. PromptQuorum no ha probado nada de esto.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'TokForge reúne personajes de juegos de rol, imágenes en el dispositivo, clonación de voz, preguntas sobre documentos y un enrutamiento de motores adaptado al chip en una app gratuita para Android que, según el desarrollador, no tiene anuncios, compras dentro de la app ni suscripciones, y su ranking público de benchmark es un intento poco habitual de transparencia sobre la velocidad. En contra, el software es propietario y de código cerrado, la base de instalaciones es pequeña (5K+), la versión para iPhone y iPad es una beta pública en TestFlight que aún no está en la App Store, las cifras de rendimiento proceden del desarrollador y nada de esto se ha probado de forma práctica. Encaja con quienes usan Android y quieren una app gratuita y offline de juegos de rol y multimedia y aceptan esas condiciones; quienes quieran código auditable pueden comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
+          'TokForge reúne personajes de juegos de rol, imágenes en el dispositivo, clonación de voz, preguntas sobre documentos y un enrutamiento de motores adaptado al chip en una app gratuita para Android que, según el desarrollador, no tiene anuncios, compras dentro de la app ni suscripciones, y su ranking público de benchmark es un intento poco habitual de transparencia sobre la velocidad. En contra, el software es propietario y de código cerrado, la base de instalaciones es pequeña (10K+), la versión para iPhone y iPad es una beta pública en TestFlight que aún no está en la App Store, las cifras de rendimiento proceden del desarrollador y nada de esto se ha probado de forma práctica. Encaja con quienes usan Android y quieren una app gratuita y offline de juegos de rol y multimedia y aceptan esas condiciones; quienes quieran código auditable pueden comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[TokForge en Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — descripción, datos del desarrollador, sección Seguridad de los datos, número de descargas y fecha de última actualización, consultados el 3 de octubre de 2026.',
-          '[tokforge.ai](https://tokforge.ai) — versión, plataformas, orientación sobre hardware y la propia guía comparativa del desarrollador, consultados el 3 de octubre de 2026.',
+          '[TokForge en Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — descripción, datos del desarrollador, sección Seguridad de los datos, número de descargas y fecha de última actualización, consultados el 11 de diciembre de 2026.',
+          '[tokforge.ai](https://tokforge.ai) — versión, plataformas, orientación sobre hardware y la propia guía comparativa del desarrollador, consultados el 11 de diciembre de 2026.',
           '[Términos de TokForge](https://tokforge.ai/terms/) — licencia (sección 2): software propietario, consultado el 9 de octubre de 2026.',
           '[Preguntas frecuentes de TokForge](https://tokforge.ai/faq/) — gratis, sin anuncios, compras dentro de la app ni suscripciones, y la beta pública en TestFlight, consultado el 9 de octubre de 2026.',
         ],
@@ -1124,14 +1136,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-fr.webp',
     title: 'Avis TokForge : chat IA hors ligne sur Android avec jeu de rôle et génération d\'images',
     seoTitle: 'Avis TokForge : appli de chat IA hors ligne, Android',
     intro:
-      'TokForge est une application Android gratuite, publiée par un développeur indiqué sur Google Play sous le nom [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), qui exécute des modèles de langage sur le téléphone et y ajoute des personnages de jeu de rôle, la génération d\'images sur l\'appareil, la synthèse vocale avec clonage de voix, des questions-réponses sur documents et un benchmark intégré qui peut publier les vitesses sur un classement public. La version 1.3.6.1 est une version de production sur Google Play, tandis que la version pour iPhone et iPad est une bêta publique sur TestFlight que chacun peut rejoindre. L\'application est un logiciel propriétaire à code fermé et son code source n\'est pas publié. Cet avis se fonde sur la fiche Google Play et sur le site du développeur, [tokforge.ai](https://tokforge.ai), consultés le 3 octobre 2026 ; PromptQuorum n\'a pas testé l\'application en pratique.',
+      'TokForge est une application Android gratuite, publiée par un développeur indiqué sur Google Play sous le nom [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), qui exécute des modèles de langage sur le téléphone et y ajoute des personnages de jeu de rôle, la génération d\'images sur l\'appareil, la synthèse vocale avec clonage de voix, des questions-réponses sur documents et un benchmark intégré qui peut publier les vitesses sur un classement public. La version 1.3.9.11 est une version de production sur Google Play, tandis que la version pour iPhone et iPad est une bêta publique sur TestFlight que chacun peut rejoindre. L\'application est un logiciel propriétaire à code fermé et son code source n\'est pas publié. Cet avis se fonde sur la fiche Google Play et sur le site du développeur, [tokforge.ai](https://tokforge.ai), consultés le 11 décembre 2026 ; PromptQuorum n\'a pas testé l\'application en pratique.',
     metaDescription:
       'Avis TokForge : appli Android gratuite de chat IA hors ligne avec personnages de jeu de rôle, génération d\'images, clonage de voix et classement de vitesse.',
     twitterDescription:
@@ -1154,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge (version 1.3.6.1, confirmée par le développeur le 9 octobre 2026) est une application Android gratuite de Defcon-One qui exécute des modèles de langage locaux via llama.cpp ou MNN et ajoute des personnages de jeu de rôle, la génération d\'images sur l\'appareil, la voix et les questions-réponses sur documents, sans compte.** Selon sa fiche, les conversations ne quittent jamais l\'appareil, la recherche web est désactivée par défaut, et un benchmark peut, facultativement, publier ses résultats sur un classement public. L\'application est un logiciel propriétaire à code fermé, le développeur affirme qu\'elle n\'a ni publicité, ni achats intégrés, ni abonnement, et la version pour iPhone et iPad est une bêta publique sur TestFlight, pas encore sur l\'App Store.',
+      '**TokForge (version 1.3.9.11, affichée sur Google Play le 11 décembre 2026) est une application Android gratuite de Defcon-One qui exécute des modèles de langage locaux via llama.cpp ou MNN et ajoute des personnages de jeu de rôle, la génération d\'images sur l\'appareil, la voix et les questions-réponses sur documents, sans compte.** Selon sa fiche, les conversations ne quittent jamais l\'appareil, la recherche web est désactivée par défaut, et un benchmark peut, facultativement, publier ses résultats sur un classement public. L\'application est un logiciel propriétaire à code fermé, le développeur affirme qu\'elle n\'a ni publicité, ni achats intégrés, ni abonnement, et la version pour iPhone et iPad est une bêta publique sur TestFlight, pas encore sur l\'App Store.',
     quickAnswerTop: {
       fr: {
         question: 'TokForge est-elle gratuite et fonctionne-t-elle entièrement hors ligne ?',
@@ -1164,9 +1176,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) ; la version pour iPhone et iPad est une bêta publique sur TestFlight, pas sur l\'App Store.',
           'Trois voies d\'inférence : llama.cpp pour GGUF, MNN, ou votre propre serveur compatible OpenAI.',
           'Extras : personnages de jeu de rôle avec cartes importées, génération d\'images sur l\'appareil, voix Kokoro avec clonage de voix et questions-réponses sur documents.',
-          'Version 1.3.6.1 (confirmée par le développeur le 9 octobre 2026) ; plus de 5 000 téléchargements sur Google Play (5K+) et une fiche mise à jour pour la dernière fois le 20 septembre 2026 (consultée le 3 octobre 2026).',
+          'Version 1.3.9.11 (affichée sur Google Play le 11 décembre 2026) ; plus de 10 000 téléchargements sur Google Play (10K+) et une fiche mise à jour pour la dernière fois le 6 décembre 2026 (consultée le 11 décembre 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1207,12 +1219,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prix et licence : gratuite, sans publicité, achats intégrés, abonnement ni compte selon la [FAQ](https://tokforge.ai/faq/) du développeur ; propriétaire et à code fermé, avec la licence à la section 2 des [conditions d\'utilisation](https://tokforge.ai/terms/).',
           'Moteurs : llama.cpp (GGUF) avec des voies OpenCL et Vulkan, MNN avec OpenCL et Vulkan (selon le téléphone), ou un serveur compatible OpenAI que vous connectez vous-même.',
           'Périmètre : personnages de jeu de rôle, images sur l\'appareil, voix Kokoro avec clonage, questions-réponses sur documents, un catalogue de 52 modèles avec recherche Hugging Face et un classement public de vitesse facultatif.',
-          'Indicateurs : version 1.3.6.1, confirmée par le développeur le 9 octobre 2026, plus de 5 000 téléchargements sur Google Play (5K+) et une fiche mise à jour le 20 septembre 2026 (consultée le 3 octobre 2026).',
+          'Indicateurs : version 1.3.9.11, affichée sur Google Play le 11 décembre 2026, plus de 10 000 téléchargements sur Google Play (10K+) et une fiche mise à jour le 6 décembre 2026 (consultée le 11 décembre 2026).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis se fonde sur la fiche Google Play et sur le site du développeur, consultés le 3 octobre 2026. Les chiffres de performance du site sont des affirmations du développeur, et PromptQuorum n\'a ni testé ni évalué par benchmark l\'application.',
+            text: 'Cet avis se fonde sur la fiche Google Play et sur le site du développeur, consultés le 11 décembre 2026. Les chiffres de performance du site sont des affirmations du développeur, et PromptQuorum n\'a ni testé ni évalué par benchmark l\'application.',
           },
         ],
       },
@@ -1245,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': 'Non publié',
           },
         ],
-        note: 'Version 1.3.6.1, confirmée par le développeur le 9 octobre 2026 ; d\'anciennes pages et fiches peuvent encore afficher 1.0.',
+        note: 'Version 1.3.9.11, affichée sur Google Play le 11 décembre 2026 ; la page « What\'s new » du développeur, vérifiée pour la dernière fois le 24 novembre 2026, indiquait la 1.3.9.10, et d\'anciennes pages peuvent encore afficher 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1351,8 +1363,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Avantage': 'Version Android disponible sur Google Play',
-            'En pratique': 'La FAQ du développeur indique que la version 1.3.6.1 est disponible sur Google Play, avec une bêta plus récente sur une piste distincte.',
-            'Limite / réserve': 'Base d\'installations réduite (5K+), et la version iPhone est une bêta.',
+            'En pratique': 'La page « What\'s new » du développeur (vérifiée pour la dernière fois le 24 novembre 2026) indique la version 1.3.9.10 comme version Google Play ; la fiche Play affiche désormais la 1.3.9.11.',
+            'Limite / réserve': 'Base d\'installations réduite (10K+), et la version iPhone est une bêta.',
           },
         ],
       },
@@ -1449,20 +1461,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Comment se compare-t-elle à PocketPal AI ?',
             a: 'PocketPal AI est un client de chat gratuit sous licence MIT sur iOS et Android, tandis que TokForge est à code fermé, avec des fonctions de jeu de rôle, d\'image et de voix sur Android et une bêta pour iPhone.',
           },
+          {
+            q: 'Qu\'est-ce qui a changé dans TokForge depuis le premier test, et quelles fonctions en ligne existent ?',
+            a: 'Au 11 décembre 2026, Google Play affiche la version 1.3.9.11 (mise à jour le 6 décembre 2026, plus de 10 000 téléchargements). Ses notes citent un démarrage plus rapide, la correction d\'un plantage avec de grandes bibliothèques de personnages et les résultats de recherche Chub, et celle d\'un bref gel à l\'ouverture d\'un chat sur les téléphones dont la synthèse vocale démarre lentement ; les mises à jour 1.3.9.9 et 1.3.9.10 avaient ajouté un chat de démarrage immédiat pendant le téléchargement d\'un modèle, un meilleur rappel des faits d\'un chat, des réponses Qwen3.5 MTP GGUF plus rapides sur les téléphones compatibles et des correctifs pour Android 8 et 9. La version iPhone et iPad reste une bêta publique TestFlight. La FAQ du développeur indique que TokForge fonctionne hors ligne une fois un modèle téléchargé et énumère les fonctions en ligne facultatives que vous activez vous-même : téléchargement de modèles et recherche Hugging Face, recherche web sur option (désactivée par défaut), outils d\'agent accédant au web et terminal avec interrupteur internet (tous deux depuis la version 1.3.8), parcours des personnages de la communauté, envoi de résultats au classement et API distante facultative. PromptQuorum n\'a rien testé de tout cela.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'TokForge réunit des personnages de jeu de rôle, des images sur l\'appareil, le clonage de voix, des questions-réponses sur documents et un routage des moteurs adapté à la puce dans une application Android gratuite qui, selon le développeur, n\'a ni publicité, ni achats intégrés, ni abonnement, et son classement public de benchmark est une tentative peu courante de transparence sur la vitesse. En contrepartie, le logiciel est propriétaire et à code fermé, la base d\'installations est petite (5K+), la version pour iPhone et iPad est une bêta publique sur TestFlight pas encore sur l\'App Store, les chiffres de performance viennent du développeur et rien de tout cela n\'a été testé en pratique. Elle convient aux utilisateurs d\'Android qui veulent une application gratuite de jeu de rôle et de médias hors ligne et acceptent ces conditions ; ceux qui veulent un code vérifiable peuvent comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
+          'TokForge réunit des personnages de jeu de rôle, des images sur l\'appareil, le clonage de voix, des questions-réponses sur documents et un routage des moteurs adapté à la puce dans une application Android gratuite qui, selon le développeur, n\'a ni publicité, ni achats intégrés, ni abonnement, et son classement public de benchmark est une tentative peu courante de transparence sur la vitesse. En contrepartie, le logiciel est propriétaire et à code fermé, la base d\'installations est petite (10K+), la version pour iPhone et iPad est une bêta publique sur TestFlight pas encore sur l\'App Store, les chiffres de performance viennent du développeur et rien de tout cela n\'a été testé en pratique. Elle convient aux utilisateurs d\'Android qui veulent une application gratuite de jeu de rôle et de médias hors ligne et acceptent ces conditions ; ceux qui veulent un code vérifiable peuvent comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[TokForge sur Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — description, informations sur le développeur, section Sécurité des données, nombre de téléchargements et date de dernière mise à jour, consultés le 3 octobre 2026.',
-          '[tokforge.ai](https://tokforge.ai) — version, plateformes, indications matérielles et guide comparatif du développeur, consultés le 3 octobre 2026.',
+          '[TokForge sur Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — description, informations sur le développeur, section Sécurité des données, nombre de téléchargements et date de dernière mise à jour, consultés le 11 décembre 2026.',
+          '[tokforge.ai](https://tokforge.ai) — version, plateformes, indications matérielles et guide comparatif du développeur, consultés le 11 décembre 2026.',
           '[Conditions d\'utilisation de TokForge](https://tokforge.ai/terms/) — licence (section 2) : logiciel propriétaire, consultées le 9 octobre 2026.',
           '[FAQ de TokForge](https://tokforge.ai/faq/) — gratuite, sans publicité, achats intégrés ni abonnement, et la bêta publique TestFlight, consultée le 9 octobre 2026.',
         ],
@@ -1484,14 +1500,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-ja.webp',
     title: 'TokForgeレビュー:ロールプレイと画像生成を備えたオフラインのAndroid向けAIチャット',
     seoTitle: 'TokForgeレビュー:オフラインのAndroid向けAIチャットアプリ',
     intro:
-      'TokForgeは、Google Playで[Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge)と表記されている開発者が公開している無料のAndroidアプリで、スマートフォン上で言語モデルを動かし、ロールプレイのキャラクター、端末上での画像生成、音声クローンに対応したテキスト読み上げ、ドキュメントQ&A、そして速度を公開リーダーボードに投稿できる内蔵ベンチマークをひとまとめにしています。バージョン1.3.6.1はGoogle Playで公開されている通常の製品版で、iPhoneとiPad向けのバージョンは誰でも参加できるTestFlightの公開ベータです。アプリはプロプライエタリなクローズドソースのソフトウェアで、ソースコードは公開されていません。本レビューは、2026年10月3日に確認したGoogle Playの掲載情報と開発者自身のウェブサイト[tokforge.ai](https://tokforge.ai)に基づいており、PromptQuorumはアプリを実際には試していません。',
+      'TokForgeは、Google Playで[Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge)と表記されている開発者が公開している無料のAndroidアプリで、スマートフォン上で言語モデルを動かし、ロールプレイのキャラクター、端末上での画像生成、音声クローンに対応したテキスト読み上げ、ドキュメントQ&A、そして速度を公開リーダーボードに投稿できる内蔵ベンチマークをひとまとめにしています。バージョン1.3.9.11はGoogle Playで公開されている通常の製品版で、iPhoneとiPad向けのバージョンは誰でも参加できるTestFlightの公開ベータです。アプリはプロプライエタリなクローズドソースのソフトウェアで、ソースコードは公開されていません。本レビューは、2026年12月11日に確認したGoogle Playの掲載情報と開発者自身のウェブサイト[tokforge.ai](https://tokforge.ai)に基づいており、PromptQuorumはアプリを実際には試していません。',
     metaDescription:
       'TokForgeレビュー:ロールプレイ、画像生成、音声クローン、速度リーダーボードを備えた、Android向けの無料オフラインAIチャットアプリ。モデル、プライバシー、制約を解説します。',
     twitterDescription:
@@ -1514,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge(開発者が2026年10月9日に確認したバージョン1.3.6.1)は、Defcon-Oneによる無料のAndroidアプリで、llama.cppまたはMNNでローカルの言語モデルを動かし、ロールプレイのキャラクター、端末上での画像生成、音声、ドキュメントQ&Aを加えており、アカウントは不要です。** 掲載情報によれば、会話は端末の外に出ず、Web検索は初期状態でオフで、ベンチマークの結果を公開リーダーボードに投稿することもオプションです。アプリはプロプライエタリなクローズドソースのソフトウェアで、開発者は広告、アプリ内課金、サブスクリプションはないと述べており、iPhoneとiPad向けのバージョンはApp Storeにはまだなく、TestFlightの公開ベータです。',
+      '**TokForge(2026年12月11日にGoogle Playに表示されたバージョン1.3.9.11)は、Defcon-Oneによる無料のAndroidアプリで、llama.cppまたはMNNでローカルの言語モデルを動かし、ロールプレイのキャラクター、端末上での画像生成、音声、ドキュメントQ&Aを加えており、アカウントは不要です。** 掲載情報によれば、会話は端末の外に出ず、Web検索は初期状態でオフで、ベンチマークの結果を公開リーダーボードに投稿することもオプションです。アプリはプロプライエタリなクローズドソースのソフトウェアで、開発者は広告、アプリ内課金、サブスクリプションはないと述べており、iPhoneとiPad向けのバージョンはApp Storeにはまだなく、TestFlightの公開ベータです。',
     quickAnswerTop: {
       ja: {
         question: 'TokForgeは無料ですか。完全にオフラインで動きますか?',
@@ -1524,9 +1540,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play](https://play.google.com/store/apps/details?id=dev.tokforge)で無料。iPhoneとiPad向けのバージョンはTestFlightの公開ベータで、App Storeにはありません。',
           '3つの推論経路:GGUF向けのllama.cpp、MNN、またはご自身のOpenAI互換サーバー。',
           '追加機能:取り込んだカードによるロールプレイのキャラクター、端末上での画像生成、音声クローンに対応したKokoroの音声、ドキュメントQ&A。',
-          'バージョン1.3.6.1(開発者が2026年10月9日に確認)、Google Playで5K+ダウンロード、掲載情報の最終更新は2026年9月20日(2026年10月3日に確認)。',
+          'バージョン1.3.9.11(2026年12月11日にGoogle Playに表示)、Google Playで10K+ダウンロード、掲載情報の最終更新は2026年12月6日(2026年12月11日に確認)。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1567,12 +1583,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '価格とライセンス:開発者の[FAQ](https://tokforge.ai/faq/)によれば、無料で広告、アプリ内課金、サブスクリプション、アカウントはありません。プロプライエタリでクローズドソースであり、ライセンスは[利用規約](https://tokforge.ai/terms/)の第2項にあります。',
           'エンジン:OpenCLとVulkanの経路を持つllama.cpp(GGUF)、OpenCLとVulkanを使うMNN(どちらを使うかは端末次第)、またはご自身で接続するOpenAI互換サーバー。',
           '機能の範囲:ロールプレイのキャラクター、端末上での画像生成、音声クローンに対応したKokoroの音声、ドキュメントQ&A、Hugging Face検索付きの52モデルのカタログ、オプションの公開速度リーダーボード。',
-          '指標:開発者が2026年10月9日に確認したバージョン1.3.6.1、Google Playで5K+ダウンロード、掲載情報の更新は2026年9月20日(2026年10月3日に確認)。',
+          '指標:2026年12月11日にGoogle Playに表示されたバージョン1.3.9.11、Google Playで10K+ダウンロード、掲載情報の更新は2026年12月6日(2026年12月11日に確認)。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年10月3日に確認したGoogle Playの掲載情報と開発者自身のウェブサイトに基づいています。サイトに載っている性能の数値は開発者の主張であり、PromptQuorumはアプリのテストやベンチマークを行っていません。',
+            text: '本レビューは、2026年12月11日に確認したGoogle Playの掲載情報と開発者自身のウェブサイトに基づいています。サイトに載っている性能の数値は開発者の主張であり、PromptQuorumはアプリのテストやベンチマークを行っていません。',
           },
         ],
       },
@@ -1605,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: 'バージョン1.3.6.1(開発者が2026年10月9日に確認)。古いページや掲載情報には、まだ1.0と表示されている場合があります。',
+        note: 'バージョン1.3.9.11(2026年12月11日にGoogle Playに表示)。開発者自身の「What\'s new」ページ(最終確認2026年11月24日)は1.3.9.10と記載しており、古いページや掲載情報には、まだ1.0と表示されている場合があります。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1711,8 +1727,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '利点': 'Android版はGoogle Playで公開中',
-            '実際の使用での意味': '開発者のFAQによると、バージョン1.3.6.1がGoogle Playで公開されており、より新しいベータ版は別のトラックにあります。',
-            '制約・注意点': 'インストール数は少なく(5K+)、iPhone版はベータ。',
+            '実際の使用での意味': '開発者の「What\'s new」ページ(最終確認2026年11月24日)ではバージョン1.3.9.10がGoogle Play版とされており、Playの掲載情報は現在1.3.9.11を表示しています。',
+            '制約・注意点': 'インストール数は少なく(10K+)、iPhone版はベータ。',
           },
         ],
       },
@@ -1809,20 +1825,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AIとの違いは?',
             a: 'PocketPal AIはiOSとAndroidで使える、MITライセンスの無料チャットクライアントです。一方TokForgeはクローズドソースで、Androidでロールプレイ、画像、音声の機能を備え、iPhone版はベータです。',
           },
+          {
+            q: '最初のレビュー以降、TokForgeで何が変わり、どんなオンライン機能がありますか？',
+            a: '2026年12月11日時点で、Google Playにはバージョン1.3.9.11（2026年12月6日更新、10K+ダウンロード）が表示されています。更新内容には、起動の高速化、大きなキャラクターライブラリやChub検索結果での強制終了の修正、音声読み上げの初期化が遅い端末でチャットを開く際の短い停止の修正が挙げられています。それ以前の1.3.9.9と1.3.9.10では、モデルのダウンロード中に使えるスターターチャット、チャット内の過去の事実の記憶改善、対応端末でのQwen3.5 MTP GGUF応答の高速化、Android 8・9向け修正が加わりました。iPhone・iPad版は引き続きTestFlightの公開ベータです。開発者のFAQによると、TokForgeはモデルをダウンロードした後はオフラインで動作し、ユーザー自身がオンにする任意のオンライン機能として、モデルのダウンロードとHugging Face検索、オプトインのWeb検索（初期状態はオフ）、Webに接続するエージェントツールとインターネットスイッチ付きターミナル（いずれもバージョン1.3.8以降）、コミュニティキャラクターの閲覧、リーダーボードへの投稿、任意のリモートAPIが挙げられています。PromptQuorumはこれらを一切テストしていません。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
         content:
-          'TokForgeは、ロールプレイのキャラクター、端末上の画像生成、音声クローン、ドキュメントQ&A、チップに応じたエンジンの振り分けを、開発者によれば広告、アプリ内課金、サブスクリプションのない無料のAndroidアプリにまとめており、公開ベンチマークのリーダーボードは速度の透明性を高める珍しい試みです。一方で、ソフトウェアはプロプライエタリでクローズドソースであり、インストール数は5K+と少なく、iPhoneとiPad向けのバージョンはTestFlightの公開ベータでApp Storeにはまだなく、性能の数値は開発者によるもので、ここにあることは実機で試していません。検証可能なコードを求める読者は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比較できます。',
+          'TokForgeは、ロールプレイのキャラクター、端末上の画像生成、音声クローン、ドキュメントQ&A、チップに応じたエンジンの振り分けを、開発者によれば広告、アプリ内課金、サブスクリプションのない無料のAndroidアプリにまとめており、公開ベンチマークのリーダーボードは速度の透明性を高める珍しい試みです。一方で、ソフトウェアはプロプライエタリでクローズドソースであり、インストール数は10K+と少なく、iPhoneとiPad向けのバージョンはTestFlightの公開ベータでApp Storeにはまだなく、性能の数値は開発者によるもので、ここにあることは実機で試していません。検証可能なコードを求める読者は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比較できます。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Google PlayのTokForge](https://play.google.com/store/apps/details?id=dev.tokforge) — 説明、開発者の詳細、データセーフティのセクション、ダウンロード数、最終更新日。2026年10月3日確認。',
-          '[tokforge.ai](https://tokforge.ai) — バージョン、プラットフォーム、ハードウェアの目安、開発者自身の比較ガイド。2026年10月3日確認。',
+          '[Google PlayのTokForge](https://play.google.com/store/apps/details?id=dev.tokforge) — 説明、開発者の詳細、データセーフティのセクション、ダウンロード数、最終更新日。2026年12月11日確認。',
+          '[tokforge.ai](https://tokforge.ai) — バージョン、プラットフォーム、ハードウェアの目安、開発者自身の比較ガイド。2026年12月11日確認。',
           '[TokForgeの利用規約](https://tokforge.ai/terms/) — ライセンス(第2項):プロプライエタリソフトウェア。2026年10月9日確認。',
           '[TokForgeのFAQ](https://tokforge.ai/faq/) — 無料で広告、アプリ内課金、サブスクリプションなし、およびTestFlightの公開ベータ。2026年10月9日確認。',
         ],
@@ -1844,14 +1864,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-pt.webp',
     title: 'TokForge: Análise do App de Chat de IA Offline para Android com Roleplay e Imagens',
     seoTitle: 'TokForge Análise: App de Chat de IA Offline',
     intro:
-      'O TokForge é um app gratuito para Android, publicado por um desenvolvedor listado no Google Play como [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), que roda modelos de linguagem no celular e os combina com personagens de roleplay, geração de imagens no dispositivo, síntese de voz com clonagem de voz, perguntas sobre documentos e um benchmark integrado capaz de publicar velocidades em um ranking público. A versão 1.3.6.1 é uma versão de produção no Google Play, enquanto a versão para iPhone e iPad é um beta público no TestFlight do qual qualquer pessoa pode participar. O app é um software proprietário de código fechado e seu código-fonte não é publicado. Esta análise se baseia na ficha do Google Play e no site do próprio desenvolvedor, [tokforge.ai](https://tokforge.ai), consultados em 3 de outubro de 2026; a PromptQuorum não testou o app na prática.',
+      'O TokForge é um app gratuito para Android, publicado por um desenvolvedor listado no Google Play como [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge), que roda modelos de linguagem no celular e os combina com personagens de roleplay, geração de imagens no dispositivo, síntese de voz com clonagem de voz, perguntas sobre documentos e um benchmark integrado capaz de publicar velocidades em um ranking público. A versão 1.3.9.11 é uma versão de produção no Google Play, enquanto a versão para iPhone e iPad é um beta público no TestFlight do qual qualquer pessoa pode participar. O app é um software proprietário de código fechado e seu código-fonte não é publicado. Esta análise se baseia na ficha do Google Play e no site do próprio desenvolvedor, [tokforge.ai](https://tokforge.ai), consultados em 11 de dezembro de 2026; a PromptQuorum não testou o app na prática.',
     metaDescription:
       'Análise do TokForge: app gratuito de IA offline para Android com roleplay, imagens, clonagem de voz e ranking de velocidade. Privacidade, hardware e limites.',
     twitterDescription:
@@ -1874,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**O TokForge (versão 1.3.6.1, confirmada pelo desenvolvedor em 9 de outubro de 2026) é um app gratuito para Android, da Defcon-One, que roda modelos de linguagem locais por meio do llama.cpp ou do MNN e acrescenta personagens de roleplay, geração de imagens no dispositivo, voz e perguntas sobre documentos, sem conta.** Segundo sua ficha, as conversas nunca saem do dispositivo, a busca na web vem desligada por padrão e um benchmark pode, opcionalmente, publicar resultados em um ranking público. O app é um software proprietário de código fechado, o desenvolvedor afirma que não há anúncios, compras no app nem assinaturas, e a versão para iPhone e iPad é um beta público no TestFlight, ainda fora da App Store.',
+      '**O TokForge (versão 1.3.9.11, exibida no Google Play em 11 de dezembro de 2026) é um app gratuito para Android, da Defcon-One, que roda modelos de linguagem locais por meio do llama.cpp ou do MNN e acrescenta personagens de roleplay, geração de imagens no dispositivo, voz e perguntas sobre documentos, sem conta.** Segundo sua ficha, as conversas nunca saem do dispositivo, a busca na web vem desligada por padrão e um benchmark pode, opcionalmente, publicar resultados em um ranking público. O app é um software proprietário de código fechado, o desenvolvedor afirma que não há anúncios, compras no app nem assinaturas, e a versão para iPhone e iPad é um beta público no TestFlight, ainda fora da App Store.',
     quickAnswerTop: {
       pt: {
         question: 'O TokForge é gratuito e roda totalmente offline?',
@@ -1884,9 +1904,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuito no [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge); a versão para iPhone e iPad é um beta público no TestFlight, e não está na App Store.',
           'Três caminhos de inferência: llama.cpp para GGUF, MNN ou o seu próprio servidor compatível com OpenAI.',
           'Extras: personagens de roleplay com cartões importados, geração de imagens no dispositivo, vozes Kokoro com clonagem de voz e perguntas sobre documentos.',
-          'Versão 1.3.6.1 (confirmada pelo desenvolvedor em 9 de outubro de 2026); mais de 5K downloads no Google Play e uma ficha atualizada pela última vez em 20 de setembro de 2026 (consultada em 3 de outubro de 2026).',
+          'Versão 1.3.9.11 (exibida no Google Play em 11 de dezembro de 2026); mais de 10K downloads no Google Play e uma ficha atualizada pela última vez em 6 de dezembro de 2026 (consultada em 11 de dezembro de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1927,12 +1947,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preço e licença: gratuito, sem anúncios, compras no app, assinaturas ou conta, segundo a [FAQ](https://tokforge.ai/faq/) do desenvolvedor; proprietário e de código fechado, com a licença na seção 2 dos [termos](https://tokforge.ai/terms/).',
           'Motores: llama.cpp (GGUF) com caminhos OpenCL e Vulkan, MNN com OpenCL e Vulkan (conforme o celular) ou um servidor compatível com OpenAI que você mesmo conecta.',
           'Escopo: personagens de roleplay, imagens no dispositivo, vozes Kokoro com clonagem, perguntas sobre documentos, um catálogo de 52 modelos com busca no Hugging Face e um ranking público de velocidade opcional.',
-          'Indicadores: versão 1.3.6.1, confirmada pelo desenvolvedor em 9 de outubro de 2026, mais de 5K downloads no Google Play e uma ficha atualizada em 20 de setembro de 2026 (consultada em 3 de outubro de 2026).',
+          'Indicadores: versão 1.3.9.11, exibida no Google Play em 11 de dezembro de 2026, mais de 10K downloads no Google Play e uma ficha atualizada em 6 de dezembro de 2026 (consultada em 11 de dezembro de 2026).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia na ficha do Google Play e no site do próprio desenvolvedor, consultados em 3 de outubro de 2026. Os números de desempenho do site são afirmações do desenvolvedor, e a PromptQuorum não testou nem fez benchmarks do app.',
+            text: 'Esta análise se baseia na ficha do Google Play e no site do próprio desenvolvedor, consultados em 11 de dezembro de 2026. Os números de desempenho do site são afirmações do desenvolvedor, e a PromptQuorum não testou nem fez benchmarks do app.',
           },
         ],
       },
@@ -1965,7 +1985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': 'Não publicado',
           },
         ],
-        note: 'Versão 1.3.6.1, confirmada pelo desenvolvedor em 9 de outubro de 2026; páginas e fichas antigas ainda podem mostrar 1.0.',
+        note: 'Versão 1.3.9.11, exibida no Google Play em 11 de dezembro de 2026; a própria página "What\'s new" do desenvolvedor, verificada pela última vez em 24 de novembro de 2026, listava a 1.3.9.10, e páginas antigas ainda podem mostrar 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2071,7 +2091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefício': 'Versão Android disponível no Google Play',
-            'Na prática': 'O FAQ do desenvolvedor lista a versão 1.3.6.1 como disponível no Google Play, com um beta mais recente em uma faixa separada.',
+            'Na prática': 'A página "What\'s new" do desenvolvedor (verificada pela última vez em 24 de novembro de 2026) lista a versão 1.3.9.10 como a do Google Play; a ficha do Play agora mostra a 1.3.9.11.',
             'Limitação / ressalva': 'Base de instalações pequena (5 mil+) e a versão para iPhone é um beta.',
           },
         ],
@@ -2169,20 +2189,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Como ele se compara ao PocketPal AI?',
             a: 'O PocketPal AI é um cliente de chat gratuito com licença MIT para iOS e Android, enquanto o TokForge é de código fechado, com recursos de roleplay, imagem e voz no Android e um beta para iPhone.',
           },
+          {
+            q: 'O que mudou no TokForge desde a primeira análise e quais recursos online existem?',
+            a: 'Em 11 de dezembro de 2026, o Google Play mostra a versão 1.3.9.11 (atualizada em 6 de dezembro de 2026, mais de 10K downloads). As notas citam inicialização mais rápida, a correção de uma falha com bibliotecas grandes de personagens e resultados de busca do Chub, e a de um breve travamento ao abrir um chat em celulares com início lento da síntese de voz; as atualizações 1.3.9.9 e 1.3.9.10 acrescentaram um chat inicial instantâneo enquanto um modelo é baixado, melhor lembrança de fatos anteriores no chat, respostas mais rápidas do Qwen3.5 MTP GGUF em celulares compatíveis e correções para Android 8 e 9. A versão para iPhone e iPad continua sendo um beta público no TestFlight. O FAQ do desenvolvedor diz que o TokForge funciona offline depois que um modelo é baixado e lista os recursos online opcionais que você mesmo ativa: download de modelos e busca no Hugging Face, busca na web opcional (desativada por padrão), ferramentas de agente com acesso à web e um terminal com chave de internet (ambos desde a versão 1.3.8), navegação por personagens da comunidade, envio de resultados ao ranking e uma API remota opcional. O PromptQuorum não testou nada disso.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O TokForge reúne personagens de roleplay, imagens no dispositivo, clonagem de voz, perguntas sobre documentos e roteamento de motores adaptado ao chip em um app gratuito para Android que, segundo o desenvolvedor, não tem anúncios, compras no app nem assinaturas, e seu ranking público de benchmark é uma tentativa incomum de transparência sobre a velocidade. Em contrapartida, o software é proprietário e de código fechado, a base de instalações é pequena (5K+), a versão para iPhone e iPad é um beta público no TestFlight que ainda não está na App Store, os números de desempenho vêm do desenvolvedor e nada disso foi testado na prática. Ele serve a usuários de Android que querem um app gratuito de roleplay e mídia offline e aceitam esses termos; quem quer código auditável pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
+          'O TokForge reúne personagens de roleplay, imagens no dispositivo, clonagem de voz, perguntas sobre documentos e roteamento de motores adaptado ao chip em um app gratuito para Android que, segundo o desenvolvedor, não tem anúncios, compras no app nem assinaturas, e seu ranking público de benchmark é uma tentativa incomum de transparência sobre a velocidade. Em contrapartida, o software é proprietário e de código fechado, a base de instalações é pequena (10K+), a versão para iPhone e iPad é um beta público no TestFlight que ainda não está na App Store, os números de desempenho vêm do desenvolvedor e nada disso foi testado na prática. Ele serve a usuários de Android que querem um app gratuito de roleplay e mídia offline e aceitam esses termos; quem quer código auditável pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[TokForge no Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — descrição, dados do desenvolvedor, seção Segurança dos dados, número de downloads e data da última atualização, consultados em 3 de outubro de 2026.',
-          '[tokforge.ai](https://tokforge.ai) — versão, plataformas, orientações de hardware e o guia de comparação do próprio desenvolvedor, consultados em 3 de outubro de 2026.',
+          '[TokForge no Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — descrição, dados do desenvolvedor, seção Segurança dos dados, número de downloads e data da última atualização, consultados em 11 de dezembro de 2026.',
+          '[tokforge.ai](https://tokforge.ai) — versão, plataformas, orientações de hardware e o guia de comparação do próprio desenvolvedor, consultados em 11 de dezembro de 2026.',
           '[Termos do TokForge](https://tokforge.ai/terms/) — licença (seção 2): software proprietário, consultado em 9 de outubro de 2026.',
           '[FAQ do TokForge](https://tokforge.ai/faq/) — gratuito, sem anúncios, compras no app nem assinaturas, e o beta público no TestFlight, consultada em 9 de outubro de 2026.',
         ],
@@ -2204,14 +2228,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-ar.webp',
     title: 'مراجعة TokForge: دردشة ذكاء اصطناعي دون اتصال لأندرويد مع لعب الأدوار وتوليد الصور',
     seoTitle: 'مراجعة TokForge: دردشة ذكاء اصطناعي دون اتصال لأندرويد',
     intro:
-      'TokForge تطبيق مجاني لأندرويد ينشره مطوّر مدرج على Google Play باسم [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge)، ويشغّل النماذج اللغوية على الهاتف ويجمعها مع شخصيات لعب الأدوار، وتوليد الصور على الجهاز، وتحويل النص إلى كلام مع استنساخ الصوت، والأسئلة والأجوبة على المستندات، واختبار أداء مدمج يمكنه نشر السرعات على لوحة متصدرين عامة. الإصدار 1.3.6.1 إصدار إنتاجي متاح على Google Play، أما نسخة iPhone و iPad فهي نسخة تجريبية عامة على TestFlight يمكن لأي شخص الانضمام إليها. والتطبيق برنامج مملوك بكود مغلق، وكوده المصدري غير منشور. تستند هذه المراجعة إلى صفحة Google Play وإلى موقع المطوّر نفسه [tokforge.ai](https://tokforge.ai)، جرى التحقق منهما في 3 أكتوبر 2026؛ ولم تختبر PromptQuorum التطبيق عملياً.',
+      'TokForge تطبيق مجاني لأندرويد ينشره مطوّر مدرج على Google Play باسم [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge)، ويشغّل النماذج اللغوية على الهاتف ويجمعها مع شخصيات لعب الأدوار، وتوليد الصور على الجهاز، وتحويل النص إلى كلام مع استنساخ الصوت، والأسئلة والأجوبة على المستندات، واختبار أداء مدمج يمكنه نشر السرعات على لوحة متصدرين عامة. الإصدار 1.3.9.11 إصدار إنتاجي متاح على Google Play، أما نسخة iPhone و iPad فهي نسخة تجريبية عامة على TestFlight يمكن لأي شخص الانضمام إليها. والتطبيق برنامج مملوك بكود مغلق، وكوده المصدري غير منشور. تستند هذه المراجعة إلى صفحة Google Play وإلى موقع المطوّر نفسه [tokforge.ai](https://tokforge.ai)، جرى التحقق منهما في 11 ديسمبر 2026؛ ولم تختبر PromptQuorum التطبيق عملياً.',
     metaDescription:
       'مراجعة TokForge: تطبيق ذكاء اصطناعي مجاني دون اتصال لأندرويد بشخصيات لعب أدوار وتوليد صور واستنساخ صوت ولوحة متصدرين للسرعة. النماذج والخصوصية والقيود.',
     twitterDescription:
@@ -2234,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge (الإصدار 1.3.6.1، أكّده المطوّر في 9 أكتوبر 2026) تطبيق مجاني لأندرويد من Defcon-One يشغّل نماذج لغوية محلية عبر llama.cpp أو MNN ويضيف شخصيات لعب الأدوار وتوليد الصور على الجهاز والصوت والأسئلة والأجوبة على المستندات، دون حساب.** تذكر صفحته أن المحادثات لا تغادر الجهاز، وأن البحث على الويب معطَّل افتراضياً، وأن اختبار الأداء يمكنه اختيارياً نشر النتائج على لوحة متصدرين عامة. التطبيق برنامج مملوك بكود مغلق، ويذكر المطوّر أنه بلا إعلانات أو مشتريات داخل التطبيق أو اشتراكات، ونسخة iPhone و iPad نسخة تجريبية عامة على TestFlight وليست بعد على App Store.',
+      '**TokForge (الإصدار 1.3.9.11، المعروض على Google Play في 11 ديسمبر 2026) تطبيق مجاني لأندرويد من Defcon-One يشغّل نماذج لغوية محلية عبر llama.cpp أو MNN ويضيف شخصيات لعب الأدوار وتوليد الصور على الجهاز والصوت والأسئلة والأجوبة على المستندات، دون حساب.** تذكر صفحته أن المحادثات لا تغادر الجهاز، وأن البحث على الويب معطَّل افتراضياً، وأن اختبار الأداء يمكنه اختيارياً نشر النتائج على لوحة متصدرين عامة. التطبيق برنامج مملوك بكود مغلق، ويذكر المطوّر أنه بلا إعلانات أو مشتريات داخل التطبيق أو اشتراكات، ونسخة iPhone و iPad نسخة تجريبية عامة على TestFlight وليست بعد على App Store.',
     quickAnswerTop: {
       ar: {
         question: 'هل TokForge مجاني، وهل يعمل دون اتصال بالكامل؟',
@@ -2244,9 +2268,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مجاني على [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge)؛ ونسخة iPhone و iPad تجريبية عامة على TestFlight وليست على App Store.',
           'ثلاثة مسارات استدلال: llama.cpp لصيغة GGUF، أو MNN، أو خادمك المتوافق مع OpenAI.',
           'الإضافات: شخصيات لعب أدوار مع بطاقات مستوردة، وتوليد صور على الجهاز، وأصوات Kokoro مع استنساخ الصوت، وأسئلة وأجوبة على المستندات.',
-          'الإصدار 1.3.6.1 (أكّده المطوّر في 9 أكتوبر 2026)؛ أكثر من 5K تنزيل على Google Play، وصفحة جرى تحديثها آخر مرة في 20 سبتمبر 2026 (جرى التحقق في 3 أكتوبر 2026).',
+          'الإصدار 1.3.9.11 (المعروض على Google Play في 11 ديسمبر 2026)؛ أكثر من 10K تنزيل على Google Play، وصفحة جرى تحديثها آخر مرة في 6 ديسمبر 2026 (جرى التحقق في 11 ديسمبر 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2287,12 +2311,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'السعر والترخيص: مجاني بلا إعلانات أو مشتريات داخل التطبيق أو اشتراكات أو حساب بحسب [الأسئلة الشائعة](https://tokforge.ai/faq/) لدى المطوّر؛ برنامج مملوك بكود مغلق، والترخيص في البند 2 من [الشروط](https://tokforge.ai/terms/).',
           'المحركات: llama.cpp (GGUF) بمساري OpenCL وVulkan، وMNN مع OpenCL وVulkan (بحسب الهاتف)، أو خادم متوافق مع OpenAI تربطه بنفسك.',
           'النطاق: شخصيات لعب أدوار، وصور على الجهاز، وأصوات Kokoro مع الاستنساخ، وأسئلة وأجوبة على المستندات، وكتالوج من 52 نموذجاً مع بحث في Hugging Face، ولوحة متصدرين عامة اختيارية للسرعة.',
-          'المؤشرات: الإصدار 1.3.6.1 الذي أكّده المطوّر في 9 أكتوبر 2026، وأكثر من 5K تنزيل على Google Play، وصفحة جرى تحديثها في 20 سبتمبر 2026 (جرى التحقق في 3 أكتوبر 2026).',
+          'المؤشرات: الإصدار 1.3.9.11 المعروض على Google Play في 11 ديسمبر 2026، وأكثر من 10K تنزيل على Google Play، وصفحة جرى تحديثها في 6 ديسمبر 2026 (جرى التحقق في 11 ديسمبر 2026).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحة Google Play وإلى موقع المطوّر نفسه، جرى التحقق منهما في 3 أكتوبر 2026. أرقام الأداء على الموقع هي ادعاءات المطوّر، ولم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى صفحة Google Play وإلى موقع المطوّر نفسه، جرى التحقق منهما في 11 ديسمبر 2026. أرقام الأداء على الموقع هي ادعاءات المطوّر، ولم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
           },
         ],
       },
@@ -2325,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': 'غير منشور',
           },
         ],
-        note: 'الإصدار 1.3.6.1، أكّده المطوّر في 9 أكتوبر 2026؛ وقد تظهر في الصفحات والقوائم القديمة نسخة 1.0.',
+        note: 'الإصدار 1.3.9.11، المعروض على Google Play في 11 ديسمبر 2026؛ وكانت صفحة «What\'s new» الخاصة بالمطوّر (آخر تحقق في 24 نوفمبر 2026) تذكر 1.3.9.10، وقد تظهر في الصفحات القديمة نسخة 1.0.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2431,8 +2455,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'إصدار أندرويد متاح على Google Play',
-            'المعنى في الاستخدام': 'تذكر الأسئلة الشائعة للمطوّر أن الإصدار 1.3.6.1 متاح على Google Play، مع إصدار تجريبي أحدث على مسار منفصل.',
-            'القيد / التحفّظ': 'قاعدة تثبيت صغيرة (5K+)، ونسخة iPhone تجريبية.',
+            'المعنى في الاستخدام': 'تذكر صفحة «What\'s new» الخاصة بالمطوّر (آخر تحقق في 24 نوفمبر 2026) أن الإصدار 1.3.9.10 هو إصدار Google Play؛ وتعرض صفحة Play الآن 1.3.9.11.',
+            'القيد / التحفّظ': 'قاعدة تثبيت صغيرة (10K+)، ونسخة iPhone تجريبية.',
           },
         ],
       },
@@ -2529,20 +2553,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف يقارن بـ PocketPal AI؟',
             a: 'PocketPal AI عميل دردشة مجاني بترخيص MIT على iOS وأندرويد، بينما TokForge مغلق المصدر مع ميزات لعب الأدوار والصور والصوت على أندرويد ونسخة iPhone تجريبية.',
           },
+          {
+            q: 'ما الذي تغيّر في TokForge منذ المراجعة الأولى، وما الميزات المتصلة بالإنترنت؟',
+            a: 'في 11 ديسمبر 2026 يعرض Google Play الإصدار 1.3.9.11 (محدَّث في 6 ديسمبر 2026، أكثر من 10K تنزيل). وتذكر ملاحظاته بدءًا أسرع، وإصلاح انهيار مع مكتبات الشخصيات الكبيرة ونتائج بحث Chub، وإصلاح تجمّد قصير عند فتح محادثة على هواتف يتأخر فيها تشغيل محرك تحويل النص إلى كلام؛ أما التحديثان 1.3.9.9 و1.3.9.10 السابقان فأضافا محادثة بداية فورية أثناء تنزيل نموذج، وتذكّرًا أفضل للمعلومات السابقة في المحادثة، وردودًا أسرع من Qwen3.5 MTP GGUF على الهواتف المدعومة، وإصلاحات لـ Android 8 و9. ولا تزال نسخة iPhone وiPad نسخة تجريبية عامة على TestFlight. وتقول الأسئلة الشائعة للمطوّر إن TokForge يعمل دون اتصال بعد تنزيل النموذج، وتسرد الميزات الاختيارية المتصلة بالإنترنت التي تفعّلها بنفسك: تنزيل النماذج والتصفح في Hugging Face، والبحث على الويب عند التفعيل (معطّل افتراضيًا)، وأدوات الوكيل التي تصل إلى الويب ومحطة طرفية بمفتاح للإنترنت (كلاهما منذ الإصدار 1.3.8)، وتصفح شخصيات المجتمع، وإرسال النتائج إلى لوحة المتصدرين، وواجهة برمجية بعيدة اختيارية. لم تختبر PromptQuorum أيًّا من ذلك.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يجمع TokForge شخصيات لعب الأدوار وتوليد الصور على الجهاز واستنساخ الصوت والأسئلة والأجوبة على المستندات وتوجيه المحركات بحسب الشريحة في تطبيق أندرويد مجاني لا يحتوي، بحسب المطوّر، على إعلانات أو مشتريات داخل التطبيق أو اشتراكات، ولوحة المتصدرين العامة لاختبار الأداء محاولة غير معتادة للشفافية في السرعة. في المقابل، البرنامج مملوك بكود مغلق، وقاعدة التثبيت صغيرة (5K+)، ونسخة iPhone و iPad نسخة تجريبية عامة على TestFlight وليست بعد على App Store، وأرقام الأداء من المطوّر، ولم يُختبر شيء من ذلك عملياً. وهو يناسب مستخدمي أندرويد الذين يريدون تطبيق لعب أدوار ووسائط مجانياً دون اتصال ويقبلون هذه الشروط؛ أما من يريدون كوداً قابلاً للتدقيق فيمكنهم مقارنته بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
+          'يجمع TokForge شخصيات لعب الأدوار وتوليد الصور على الجهاز واستنساخ الصوت والأسئلة والأجوبة على المستندات وتوجيه المحركات بحسب الشريحة في تطبيق أندرويد مجاني لا يحتوي، بحسب المطوّر، على إعلانات أو مشتريات داخل التطبيق أو اشتراكات، ولوحة المتصدرين العامة لاختبار الأداء محاولة غير معتادة للشفافية في السرعة. في المقابل، البرنامج مملوك بكود مغلق، وقاعدة التثبيت صغيرة (10K+)، ونسخة iPhone و iPad نسخة تجريبية عامة على TestFlight وليست بعد على App Store، وأرقام الأداء من المطوّر، ولم يُختبر شيء من ذلك عملياً. وهو يناسب مستخدمي أندرويد الذين يريدون تطبيق لعب أدوار ووسائط مجانياً دون اتصال ويقبلون هذه الشروط؛ أما من يريدون كوداً قابلاً للتدقيق فيمكنهم مقارنته بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[TokForge على Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — الوصف وتفاصيل المطوّر وقسم أمان البيانات وعدد التنزيلات وتاريخ آخر تحديث، جرى التحقق منها في 3 أكتوبر 2026.',
-          '[tokforge.ai](https://tokforge.ai) — الإصدار والمنصات وإرشادات العتاد ودليل المقارنة الخاص بالمطوّر، جرى التحقق منها في 3 أكتوبر 2026.',
+          '[TokForge على Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) — الوصف وتفاصيل المطوّر وقسم أمان البيانات وعدد التنزيلات وتاريخ آخر تحديث، جرى التحقق منها في 11 ديسمبر 2026.',
+          '[tokforge.ai](https://tokforge.ai) — الإصدار والمنصات وإرشادات العتاد ودليل المقارنة الخاص بالمطوّر، جرى التحقق منها في 11 ديسمبر 2026.',
           '[شروط TokForge](https://tokforge.ai/terms/) — الترخيص (البند 2): برنامج مملوك، جرى التحقق في 9 أكتوبر 2026.',
           '[الأسئلة الشائعة لـ TokForge](https://tokforge.ai/faq/) — مجاني بلا إعلانات أو مشتريات داخل التطبيق أو اشتراكات، والنسخة التجريبية العامة على TestFlight، جرى التحقق في 9 أكتوبر 2026.',
         ],
@@ -2564,14 +2592,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-zh.webp',
     title: 'TokForge 评测:支持角色扮演与图像生成的 Android 离线 AI 聊天应用',
     seoTitle: 'TokForge 评测:Android 离线 AI 聊天应用',
     intro:
-      'TokForge 是一款免费的 Android 应用,由在 Google Play 上列为 [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge) 的开发者发布,在手机上运行语言模型,并整合了角色扮演角色、设备端图像生成、带声音克隆的文字转语音、文档问答,以及可将速度结果发布到公开排行榜的内置基准测试。版本 1.3.6.1 是 Google Play 上的正式发布版,而 iPhone 和 iPad 版本是任何人都可加入的 TestFlight 公开测试版。该应用是专有闭源软件,源代码未公开。本评测基于 Google Play 页面和开发者自己的网站 [tokforge.ai](https://tokforge.ai),核实于 2026 年 10 月 3 日;PromptQuorum 没有对该应用进行实测。',
+      'TokForge 是一款免费的 Android 应用,由在 Google Play 上列为 [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge) 的开发者发布,在手机上运行语言模型,并整合了角色扮演角色、设备端图像生成、带声音克隆的文字转语音、文档问答,以及可将速度结果发布到公开排行榜的内置基准测试。版本 1.3.9.11 是 Google Play 上的正式发布版,而 iPhone 和 iPad 版本是任何人都可加入的 TestFlight 公开测试版。该应用是专有闭源软件,源代码未公开。本评测基于 Google Play 页面和开发者自己的网站 [tokforge.ai](https://tokforge.ai),核实于 2026 年 12 月 11 日;PromptQuorum 没有对该应用进行实测。',
     metaDescription:
       'TokForge 评测:一款免费的 Android 离线 AI 聊天应用,含角色扮演、图像生成、声音克隆和速度排行榜。涵盖模型、隐私与局限。',
     twitterDescription:
@@ -2594,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge(版本 1.3.6.1,开发者于 2026 年 10 月 9 日确认)是 Defcon-One 开发的一款免费 Android 应用,通过 llama.cpp 或 MNN 运行本地语言模型,并附带角色扮演角色、设备端图像生成、语音和文档问答,无需账号。** 其页面称对话不会离开设备,网页搜索默认关闭,基准测试可选择将结果发布到公开排行榜。该应用是专有闭源软件,开发者称其没有广告、应用内购买或订阅,iPhone 和 iPad 版本是 TestFlight 上的公开测试版,尚未登陆 App Store。',
+      '**TokForge(版本 1.3.9.11,2026 年 12 月 11 日 Google Play 显示)是 Defcon-One 开发的一款免费 Android 应用,通过 llama.cpp 或 MNN 运行本地语言模型,并附带角色扮演角色、设备端图像生成、语音和文档问答,无需账号。** 其页面称对话不会离开设备,网页搜索默认关闭,基准测试可选择将结果发布到公开排行榜。该应用是专有闭源软件,开发者称其没有广告、应用内购买或订阅,iPhone 和 iPad 版本是 TestFlight 上的公开测试版,尚未登陆 App Store。',
     quickAnswerTop: {
       zh: {
         question: 'TokForge 免费吗?能完全离线运行吗?',
@@ -2604,9 +2632,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可在 [Google Play](https://play.google.com/store/apps/details?id=dev.tokforge) 免费获取;iPhone 和 iPad 版本是 TestFlight 上的公开测试版,不在 App Store 上架。',
           '三种推理路径:用于 GGUF 的 llama.cpp、MNN,或你自己的兼容 OpenAI 的服务器。',
           '附加功能:可导入角色卡的角色扮演、设备端图像生成、带声音克隆的 Kokoro 语音,以及文档问答。',
-          '版本 1.3.6.1(开发者于 2026 年 10 月 9 日确认);Google Play 下载量 5K+,页面最后更新于 2026 年 9 月 20 日(核实于 2026 年 10 月 3 日)。',
+          '版本 1.3.9.11(2026 年 12 月 11 日 Google Play 显示);Google Play 下载量 10K+,页面最后更新于 2026 年 12 月 6 日(核实于 2026 年 12 月 11 日)。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2647,12 +2675,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '价格与许可证:据开发者的[常见问题](https://tokforge.ai/faq/),免费,没有广告、应用内购买、订阅或账号;专有闭源,许可证见[条款](https://tokforge.ai/terms/)第 2 节。',
           '引擎:llama.cpp(GGUF),含 OpenCL 和 Vulkan 路径;MNN,支持 OpenCL 和 Vulkan(具体使用哪种取决于手机);或你自行连接的兼容 OpenAI 的服务器。',
           '范围:角色扮演角色、设备端图像、带克隆功能的 Kokoro 语音、文档问答、含 Hugging Face 搜索的 52 个模型目录,以及可选的公开速度排行榜。',
-          '指标:版本 1.3.6.1(开发者于 2026 年 10 月 9 日确认),Google Play 下载量 5K+,页面更新于 2026 年 9 月 20 日(核实于 2026 年 10 月 3 日)。',
+          '指标:版本 1.3.9.11(2026 年 12 月 11 日 Google Play 显示),Google Play 下载量 10K+,页面更新于 2026 年 12 月 6 日(核实于 2026 年 12 月 11 日)。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 Google Play 页面和开发者自己的网站,核实于 2026 年 10 月 3 日。网站上的性能数据是开发者的声明,PromptQuorum 没有对该应用进行实测或基准测试。',
+            text: '本评测基于 Google Play 页面和开发者自己的网站,核实于 2026 年 12 月 11 日。网站上的性能数据是开发者的声明,PromptQuorum 没有对该应用进行实测或基准测试。',
           },
         ],
       },
@@ -2685,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取途径': '未公开',
           },
         ],
-        note: '版本 1.3.6.1,开发者于 2026 年 10 月 9 日确认;较早的页面和商店页面可能仍显示 1.0。',
+        note: '版本 1.3.9.11,2026 年 12 月 11 日 Google Play 显示;开发者自己的“What\'s new”页面(最后核实于 2026 年 11 月 24 日)列出的是 1.3.9.10,较早的页面可能仍显示 1.0。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2791,8 +2819,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优点': 'Android 版已在 Google Play 上线',
-            '实际使用中的含义': '开发者的常见问题页称版本 1.3.6.1 已在 Google Play 上线，另有更新的测试版在单独的轨道上。',
-            '局限 / 注意事项': '安装基数较小(5K+),iPhone 版本是测试版。',
+            '实际使用中的含义': '开发者的“What\'s new”页面(最后核实于 2026 年 11 月 24 日)称 Google Play 版本为 1.3.9.10；Play 页面现已显示 1.3.9.11。',
+            '局限 / 注意事项': '安装基数较小(10K+),iPhone 版本是测试版。',
           },
         ],
       },
@@ -2889,20 +2917,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '它与 PocketPal AI 相比如何?',
             a: 'PocketPal AI 是 iOS 和 Android 上免费、MIT 许可的聊天客户端,而 TokForge 是闭源的,在 Android 上提供角色扮演、图像和语音功能,另有 iPhone 测试版。',
           },
+          {
+            q: '自首次评测以来 TokForge 有哪些变化，有哪些联网功能？',
+            a: '截至2026年12月11日，Google Play 显示版本 1.3.9.11（2026年12月6日更新，下载量 10K+）。更新说明列出了更快的启动、对大型角色库和 Chub 搜索结果崩溃的修复，以及对文字转语音启动缓慢的手机上打开聊天时短暂卡顿的修复；此前的 1.3.9.9 和 1.3.9.10 增加了模型下载期间即时可用的入门聊天、更好的聊天内早先事实记忆、受支持手机上更快的 Qwen3.5 MTP GGUF 回复，以及针对 Android 8 和 9 的修复。iPhone 和 iPad 版本仍是 TestFlight 公开测试版。开发者的常见问题页称，模型下载后 TokForge 可离线使用，并列出由用户自行开启的可选联网功能：模型下载和 Hugging Face 浏览、需主动开启的网页搜索（默认关闭）、可访问网络的智能体工具以及带联网开关的终端（均自 1.3.8 版起）、浏览社区角色、向排行榜提交结果，以及可选的远程 API。PromptQuorum 没有测试其中任何一项。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'TokForge 把角色扮演角色、设备端图像、声音克隆、文档问答和按芯片路由的引擎整合进一款免费的 Android 应用,据开发者称没有广告、应用内购买或订阅,其公开基准排行榜是在速度透明度上一次不寻常的尝试。另一方面,该软件是专有闭源的,安装基数仅 5K+,iPhone 和 iPad 版本是尚未登陆 App Store 的 TestFlight 公开测试版,性能数据来自开发者,这里的内容均未经实测。它适合希望使用免费离线角色扮演与媒体应用并接受这些条件的 Android 用户;希望使用可审计代码的读者可以对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
+          'TokForge 把角色扮演角色、设备端图像、声音克隆、文档问答和按芯片路由的引擎整合进一款免费的 Android 应用,据开发者称没有广告、应用内购买或订阅,其公开基准排行榜是在速度透明度上一次不寻常的尝试。另一方面,该软件是专有闭源的,安装基数仅 10K+,iPhone 和 iPad 版本是尚未登陆 App Store 的 TestFlight 公开测试版,性能数据来自开发者,这里的内容均未经实测。它适合希望使用免费离线角色扮演与媒体应用并接受这些条件的 Android 用户;希望使用可审计代码的读者可以对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Google Play 上的 TokForge](https://play.google.com/store/apps/details?id=dev.tokforge) — 描述、开发者信息、数据安全部分、下载量和最近更新日期,核实于 2026 年 10 月 3 日。',
-          '[tokforge.ai](https://tokforge.ai) — 版本、平台、硬件指引和开发者自己的对比指南,核实于 2026 年 10 月 3 日。',
+          '[Google Play 上的 TokForge](https://play.google.com/store/apps/details?id=dev.tokforge) — 描述、开发者信息、数据安全部分、下载量和最近更新日期,核实于 2026 年 12 月 11 日。',
+          '[tokforge.ai](https://tokforge.ai) — 版本、平台、硬件指引和开发者自己的对比指南,核实于 2026 年 12 月 11 日。',
           '[TokForge 条款](https://tokforge.ai/terms/) — 许可证(第 2 节):专有软件,核实于 2026 年 10 月 9 日。',
           '[TokForge 常见问题](https://tokforge.ai/faq/) — 免费,无广告、应用内购买或订阅,以及 TestFlight 公开测试版,核实于 2026 年 10 月 9 日。',
         ],
@@ -2924,14 +2956,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-03',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-03',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/tokforge-review-hero-ko.webp',
     title: 'TokForge 리뷰: 롤플레이와 이미지 생성을 갖춘 오프라인 Android AI 채팅 앱',
     seoTitle: 'TokForge 리뷰: 오프라인 Android AI 채팅 앱',
     intro:
-      'TokForge는 Google Play에 [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge)으로 표기된 개발자가 배포하는 무료 Android 앱으로, 휴대폰에서 언어 모델을 실행하고 롤플레이 캐릭터, 온디바이스 이미지 생성, 음성 복제를 지원하는 텍스트 음성 변환, 문서 Q&A, 그리고 속도를 공개 리더보드에 올릴 수 있는 내장 벤치마크를 하나로 묶었습니다. 버전 1.3.6.1은 Google Play의 정식 배포 버전이고, iPhone·iPad 버전은 누구나 참여할 수 있는 TestFlight 공개 베타입니다. 앱은 독점(비공개 소스) 소프트웨어이며 소스 코드는 공개되어 있지 않습니다. 이 리뷰는 2026년 10월 3일에 확인한 Google Play 게재 정보와 개발자 본인의 웹사이트 [tokforge.ai](https://tokforge.ai)를 근거로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
+      'TokForge는 Google Play에 [Defcon-One](https://play.google.com/store/apps/details?id=dev.tokforge)으로 표기된 개발자가 배포하는 무료 Android 앱으로, 휴대폰에서 언어 모델을 실행하고 롤플레이 캐릭터, 온디바이스 이미지 생성, 음성 복제를 지원하는 텍스트 음성 변환, 문서 Q&A, 그리고 속도를 공개 리더보드에 올릴 수 있는 내장 벤치마크를 하나로 묶었습니다. 버전 1.3.9.11은 Google Play의 정식 배포 버전이고, iPhone·iPad 버전은 누구나 참여할 수 있는 TestFlight 공개 베타입니다. 앱은 독점(비공개 소스) 소프트웨어이며 소스 코드는 공개되어 있지 않습니다. 이 리뷰는 2026년 12월 11일에 확인한 Google Play 게재 정보와 개발자 본인의 웹사이트 [tokforge.ai](https://tokforge.ai)를 근거로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
     metaDescription:
       'TokForge 리뷰: 롤플레이 캐릭터, 이미지 생성, 음성 복제, 속도 리더보드를 갖춘 무료 오프라인 Android AI 채팅 앱입니다. 지원 엔진과 모델, 하드웨어 요구 사항, 개인정보 처리, 클로즈드 소스라는 한계, 그리고 확인하지 못한 사항까지 출처 기준으로 정리했습니다.',
     twitterDescription:
@@ -2954,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Kokoro', 'GGUF models', 'MNN models'],
     current_hardware_mentioned: ['Android', 'Snapdragon', 'Adreno', 'Pixel 9 Pro XL'],
     leadAnswerBlock:
-      '**TokForge(개발자가 2026년 10월 9일에 확인한 버전 1.3.6.1)는 Defcon-One이 만든 무료 Android 앱으로, llama.cpp 또는 MNN으로 로컬 언어 모델을 실행하고 롤플레이 캐릭터, 온디바이스 이미지 생성, 음성, 문서 Q&A를 더했으며 계정이 필요 없습니다.** 게재 정보에 따르면 대화는 기기 밖으로 나가지 않고, 웹 검색은 기본적으로 꺼져 있으며, 벤치마크 결과는 선택에 따라 공개 리더보드에 올릴 수 있습니다. 앱은 독점 소프트웨어(비공개 소스)이며, 개발자는 광고, 인앱 결제, 구독이 없다고 밝혔고, iPhone·iPad 버전은 아직 App Store에 없는 TestFlight 공개 베타입니다.',
+      '**TokForge(2026년 12월 11일 Google Play에 표시된 버전 1.3.9.11)는 Defcon-One이 만든 무료 Android 앱으로, llama.cpp 또는 MNN으로 로컬 언어 모델을 실행하고 롤플레이 캐릭터, 온디바이스 이미지 생성, 음성, 문서 Q&A를 더했으며 계정이 필요 없습니다.** 게재 정보에 따르면 대화는 기기 밖으로 나가지 않고, 웹 검색은 기본적으로 꺼져 있으며, 벤치마크 결과는 선택에 따라 공개 리더보드에 올릴 수 있습니다. 앱은 독점 소프트웨어(비공개 소스)이며, 개발자는 광고, 인앱 결제, 구독이 없다고 밝혔고, iPhone·iPad 버전은 아직 App Store에 없는 TestFlight 공개 베타입니다.',
     quickAnswerTop: {
       ko: {
         question: 'TokForge는 무료이며 완전히 오프라인으로 실행됩니까?',
@@ -2964,9 +2996,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play](https://play.google.com/store/apps/details?id=dev.tokforge)에서 무료이며, iPhone·iPad 버전은 App Store가 아니라 TestFlight 공개 베타임.',
           '추론 경로 세 가지: GGUF용 llama.cpp, MNN, 또는 직접 연결하는 OpenAI 호환 서버.',
           '부가 기능: 가져온 카드를 쓰는 롤플레이 캐릭터, 온디바이스 이미지 생성, 음성 복제를 지원하는 Kokoro 음성, 문서 Q&A.',
-          '버전 1.3.6.1(개발자가 2026년 10월 9일에 확인), Google Play 다운로드 5K+, 게재 정보 최종 업데이트 2026년 9월 20일(2026년 10월 3일 확인).',
+          '버전 1.3.9.11(2026년 12월 11일 Google Play에 표시), Google Play 다운로드 10K+, 게재 정보 최종 업데이트 2026년 12월 6일(2026년 12월 11일 확인).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3007,12 +3039,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '가격과 라이선스: 개발자의 [FAQ](https://tokforge.ai/faq/)에 따르면 무료이며 광고, 인앱 결제, 구독, 계정이 없습니다. 독점·비공개 소스이며 라이선스는 [약관](https://tokforge.ai/terms/) 2항에 있습니다.',
           '엔진: OpenCL과 Vulkan 경로를 지원하는 llama.cpp(GGUF), OpenCL과 Vulkan을 지원하는 MNN(어느 쪽을 쓰는지는 휴대폰에 따라 다름), 또는 직접 연결하는 OpenAI 호환 서버.',
           '범위: 롤플레이 캐릭터, 온디바이스 이미지, 음성 복제를 지원하는 Kokoro 음성, 문서 Q&A, Hugging Face 검색이 되는 52개 모델 카탈로그, 선택형 공개 속도 리더보드.',
-          '지표: 개발자가 2026년 10월 9일에 확인한 버전 1.3.6.1, Google Play 다운로드 5K+, 2026년 9월 20일에 업데이트된 게재 정보(2026년 10월 3일 확인).',
+          '지표: 2026년 12월 11일 Google Play에 표시된 버전 1.3.9.11, Google Play 다운로드 10K+, 2026년 12월 6일에 업데이트된 게재 정보(2026년 12월 11일 확인).',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 3일에 확인한 Google Play 게재 정보와 개발자 본인의 웹사이트를 근거로 합니다. 사이트의 성능 수치는 개발자의 주장이며, PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 2026년 12월 11일에 확인한 Google Play 게재 정보와 개발자 본인의 웹사이트를 근거로 합니다. 사이트의 성능 수치는 개발자의 주장이며, PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -3045,7 +3077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '공개되지 않음',
           },
         ],
-        note: '버전 1.3.6.1(개발자가 2026년 10월 9일에 확인). 오래된 페이지와 스토어 정보에는 아직 1.0이 표시될 수 있습니다.',
+        note: '버전 1.3.9.11(2026년 12월 11일 Google Play에 표시). 개발자 자체 "What\'s new" 페이지(2026년 11월 24일 마지막 확인)에는 1.3.9.10으로 적혀 있었고, 오래된 페이지와 스토어 정보에는 아직 1.0이 표시될 수 있습니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3151,8 +3183,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '이점': 'Android 버전이 Google Play에 출시됨',
-            '실제 사용에서의 의미': '개발자 FAQ는 버전 1.3.6.1이 Google Play에 출시되어 있으며 더 새로운 베타가 별도 트랙에 있다고 안내합니다.',
-            '한계 / 유의사항': '설치 기반이 작고(5K+) iPhone 버전은 베타임.',
+            '실제 사용에서의 의미': '개발자의 "What\'s new" 페이지(2026년 11월 24일 마지막 확인)는 버전 1.3.9.10을 Google Play 버전으로 안내하며, Play 정보에는 현재 1.3.9.11이 표시됩니다.',
+            '한계 / 유의사항': '설치 기반이 작고(10K+) iPhone 버전은 베타임.',
           },
         ],
       },
@@ -3249,20 +3281,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AI와 비교하면 어떤가요?',
             a: 'PocketPal AI는 iOS와 Android의 MIT 라이선스 무료 채팅 클라이언트이고, TokForge는 클로즈드 소스이며 Android의 롤플레이, 이미지, 음성 기능과 iPhone 베타를 갖추고 있습니다.',
           },
+          {
+            q: '첫 리뷰 이후 TokForge에서 무엇이 바뀌었고 어떤 온라인 기능이 있나요?',
+            a: '2026년 12월 11일 기준 Google Play에는 버전 1.3.9.11(2026년 12월 6일 업데이트, 다운로드 10K+)이 표시됩니다. 업데이트 노트에는 더 빠른 시작, 큰 캐릭터 라이브러리와 Chub 검색 결과에서의 비정상 종료 수정, 텍스트 음성 변환 초기화가 느린 휴대폰에서 채팅을 열 때 잠시 멈추는 현상 수정이 적혀 있으며, 앞선 1.3.9.9와 1.3.9.10에서는 모델을 내려받는 동안 바로 쓸 수 있는 스타터 채팅, 채팅 속 이전 사실을 더 잘 기억하는 기능, 지원 휴대폰에서 더 빠른 Qwen3.5 MTP GGUF 응답, Android 8·9 수정이 추가되었습니다. iPhone·iPad 버전은 여전히 TestFlight 공개 베타입니다. 개발자 FAQ에 따르면 TokForge는 모델을 내려받은 뒤 오프라인으로 작동하며, 사용자가 직접 켜는 선택적 온라인 기능으로 모델 다운로드와 Hugging Face 탐색, 직접 켜야 하는 웹 검색(기본 꺼짐), 웹에 접근하는 에이전트 도구와 인터넷 스위치가 있는 터미널(둘 다 버전 1.3.8부터), 커뮤니티 캐릭터 탐색, 리더보드 결과 제출, 선택적 원격 API를 나열합니다. PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'TokForge는 롤플레이 캐릭터, 온디바이스 이미지, 음성 복제, 문서 Q&A, 칩 맞춤 엔진 라우팅을, 개발자에 따르면 광고·인앱 결제·구독이 없는 무료 Android 앱에 담았고, 공개 벤치마크 리더보드는 속도에 대한 투명성을 높이려는 드문 시도입니다. 반면 소프트웨어는 독점·비공개 소스이고, 설치 기반은 5K+로 작으며, iPhone·iPad 버전은 아직 App Store에 없는 TestFlight 공개 베타이고, 성능 수치는 개발자가 제시한 것이며, 여기 내용은 직접 테스트하지 않았습니다. 무료 오프라인 롤플레이·미디어 앱을 원하고 이런 조건을 받아들이는 Android 이용자에게 적합하며, 감사할 수 있는 코드를 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)와 비교해 볼 수 있습니다.',
+          'TokForge는 롤플레이 캐릭터, 온디바이스 이미지, 음성 복제, 문서 Q&A, 칩 맞춤 엔진 라우팅을, 개발자에 따르면 광고·인앱 결제·구독이 없는 무료 Android 앱에 담았고, 공개 벤치마크 리더보드는 속도에 대한 투명성을 높이려는 드문 시도입니다. 반면 소프트웨어는 독점·비공개 소스이고, 설치 기반은 10K+로 작으며, iPhone·iPad 버전은 아직 App Store에 없는 TestFlight 공개 베타이고, 성능 수치는 개발자가 제시한 것이며, 여기 내용은 직접 테스트하지 않았습니다. 무료 오프라인 롤플레이·미디어 앱을 원하고 이런 조건을 받아들이는 Android 이용자에게 적합하며, 감사할 수 있는 코드를 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)와 비교해 볼 수 있습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 TokForge](https://play.google.com/store/apps/details?id=dev.tokforge) — 설명, 개발자 정보, 데이터 보안 섹션, 다운로드 수, 최종 업데이트 날짜. 2026년 10월 3일 확인.',
-          '[tokforge.ai](https://tokforge.ai) — 버전, 플랫폼, 하드웨어 안내, 개발자 본인의 비교 가이드. 2026년 10월 3일 확인.',
+          '[Google Play의 TokForge](https://play.google.com/store/apps/details?id=dev.tokforge) — 설명, 개발자 정보, 데이터 보안 섹션, 다운로드 수, 최종 업데이트 날짜. 2026년 12월 11일 확인.',
+          '[tokforge.ai](https://tokforge.ai) — 버전, 플랫폼, 하드웨어 안내, 개발자 본인의 비교 가이드. 2026년 12월 11일 확인.',
           '[TokForge 약관](https://tokforge.ai/terms/) — 라이선스(2항): 독점 소프트웨어, 2026년 10월 9일 확인.',
           '[TokForge FAQ](https://tokforge.ai/faq/) — 무료, 광고·인앱 결제·구독 없음, TestFlight 공개 베타, 2026년 10월 9일 확인.',
         ],

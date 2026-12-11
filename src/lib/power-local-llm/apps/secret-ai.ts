@@ -58,13 +58,13 @@ export const app: ToolRecord = {
   // stay unset: neither is described.
   compare: { offline: true, modelDownloads: true, visionInput: true },
   mcpSupport: true, // the description and website describe MCP server support with a per-call approval prompt; not tested
-  lastVerifiedDate: '2026-10-19',
-  lastUpstreamUpdate: '2026-10-15', // Google Play updated-on (version 1.12.2), read 2026-10-19
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-10', // Google Play updated-on (version 1.12.3), read 2026-12-11
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=io.secretai.llm',
   reviewSlug: 'secret-ai-review',
   pqReview: {
-    date: '2026-10-19',
-    version: '1.12.2',
+    date: '2026-12-11',
+    version: '1.12.3',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=io.secretai.llm',
   },
   verdict:

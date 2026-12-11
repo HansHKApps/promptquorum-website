@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API spdx_id + README, verified 2026-10-23
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // README states no per-model minimum; Apple Silicon only, verified 2026-10-23
-  stars: 8095, // github.com/Blaizzy/mlx-audio via GitHub API, verified 2026-10-23
+  stars: 8427, // github.com/Blaizzy/mlx-audio (now Neywa-Labs/mlx-audio) via GitHub API, verified 2026-12-11
   addedDate: '2026-10-23',
   status: 'listed',
   uses: ['audio', 'serve'],
@@ -37,10 +37,10 @@ export const app: ToolRecord = {
     ko: 'MLX로 Apple 실리콘에서 음성 합성·음성 인식·음성 모델을 실행하는 라이브러리, OpenAI 호환 서버 포함.',
   },
   reviewSlug: 'mlx-audio-review',
-  pqReview: { date: '2026-10-23', version: 'v0.6.1', versionSourceUrl: 'https://github.com/Blaizzy/mlx-audio/releases/tag/v0.6.1' },
+  pqReview: { date: '2026-12-11', version: 'v0.6.10', versionSourceUrl: 'https://github.com/Blaizzy/mlx-audio/releases/tag/v0.6.10' },
   // Comparison attributes: each value read from the project's README/docs on 2026-10-23; a missing key = not stated there, never false.
   compare: { voiceCloning: true, streaming: true, apiServer: true },
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-23', // GitHub API pushed_at (newer than release v0.6.1, 2026-10-20), read 2026-10-23
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-10', // GitHub API pushed_at (newer than release v0.6.10, 2026-12-07), read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/Blaizzy/mlx-audio',
 }
