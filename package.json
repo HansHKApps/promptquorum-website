@@ -84,6 +84,7 @@
     "seo:measure": "node scripts/seo-measure.mjs",
     "seo:autolog": "node scripts/seo-autolog.mjs",
     "seo:baseline": "node scripts/seo-baseline-fill.mjs",
+    "seo:split": "node scripts/seo-lift-split.mjs",
     "test:article-skin": "npx -y tsx@4.21.0 scripts/test-article-skin.tsx",
     "test:affiliate-monetised": "npx -y tsx@4.21.0 scripts/test-affiliate-monetised.ts",
     "test:affiliate-routing": "npx -y tsx@4.21.0 scripts/test-affiliate-routing.ts",
